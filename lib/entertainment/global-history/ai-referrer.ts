@@ -154,7 +154,7 @@ export function historySeoConversionPayload(event: string, path: string, payload
     ...(target && typeof destination === "string" ? {
       destination_path: destination,
       target_test: destination,
-      test_slug: target.path.split("/").at(-1),
+      test_slug: target.path.slice(target.path.lastIndexOf("/") + 1),
       scale_code: target.scale,
       target_action: `entertainment_result_history_${target.key}`,
     } : {
