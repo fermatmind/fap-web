@@ -1,0 +1,549 @@
+{
+  "pairId": "political-scientists-vs-survey-researchers",
+  "locale": "zh-TW",
+  "title": "政治學研究人員 vs 調查研究員：問同一個政策問題，問卷能不能接成趨勢",
+  "description": "比較臺灣政治學研究人員與調查研究員。看問卷、抽樣、回收、分母和薪資，理解研究解讀與方法品質。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "兩份民調都問是否支持延長公共服務時間，但一份電訪、一份網路回收，題目也換了限定條件。政治學研究人員會先問，差異能否由制度、時點或政治參與解釋，交一份有條件的解讀。調查研究員會查抽樣框、題目、訪問訪問方式、有效分母及權重，交能由他人重查的方法說明。做兩職都可能用同一套統計工具，但一份工作成品要說明政策問題，一份要負責從問卷形成到統計交件的品質；要看你更想承擔哪種失誤。",
+    "roleA": {
+      "badgeTitle": "政治學研究人員",
+      "aliases": "政策研究、比較政治研究",
+      "keywords": "政治行為、政策解讀、制度比較",
+      "riasecLabel": "何倫 IAE"
+    },
+    "roleB": {
+      "badgeTitle": "調查研究員",
+      "aliases": "問卷研究員、調查方法研究",
+      "keywords": "抽樣框、問卷、有效分母、加權",
+      "riasecLabel": "何倫 ICE"
+    },
+    "interviewBoundaryTitle": "拿交件向雇主問兩句",
+    "interviewBoundaryQuestions": [
+      "我要寫論證還是對問卷與調查方法負責？",
+      "兩波結果有疑問時誰確定發布口徑？"
+    ],
+    "riasecBoundaryNote": "何倫碼用於探索工作興趣。能力、學歷、聘任、授權與待遇需分別查證。"
+  },
+  "topology": {
+    "title": "兩條工作線先對題目和分母",
+    "summary": "政策研究線辨別可解釋的差異。調查研究線核抽樣、問答及表格；交外部先定義可用範圍。",
+    "ariaLabel": "兩種職務的工作及交接",
+    "leftZoneTitle": "政治學研究人員",
+    "leftSteps": [
+      {
+        "title": "設定公共政策問題",
+        "detail": "把關心的制度、服務內容、群體和可比較時點說清，標資料能否支持政策變化。"
+      },
+      {
+        "title": "讀樣本和可比性",
+        "detail": "比較題目設定、訪問訪問方式和樣本。數字相差可描述，不直接推出原因或母體差異。"
+      },
+      {
+        "title": "交研究限制",
+        "detail": "形成政策摘要或研究圖表，清楚寫可引用及需補證之處，對外由有權人審查。"
+      }
+    ],
+    "centerZoneTitle": "交接與核可",
+    "upperBridge": {
+      "title": "政策研究",
+      "line1": "假設、制度和可用解讀",
+      "line2": "限制跟數字一起交"
+    },
+    "lowerBridge": {
+      "title": "調查方法",
+      "line1": "抽樣、回收及加權",
+      "line2": "重算交原始分母"
+    },
+    "rightZoneTitle": "調查研究員",
+    "rightSteps": [
+      {
+        "title": "核訪問設計",
+        "detail": "查問卷版本、抽樣框、可觸及對象、訪問流程與原題。區分受委託目標及調查報告可用資料。"
+      },
+      {
+        "title": "交方法表及校核欄",
+        "detail": "核回收、缺漏、有效分母及權重。回覆率與某一題的支持比例須分開，讓他人可以根據描述重算。原始與調整後結果要可分辨。"
+      },
+      {
+        "title": "核能否合併",
+        "detail": "不同波次、訪問模式或抽樣框由方法負責人確認能否接。同一題名不能取代範圍及權重。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "用成品、工具和工時比較",
+    "summary": "政策說法和調查品質要一起看。以最常交的報告、方法表和參與時段對照。",
+    "roleAColumn": "政治學研究人員",
+    "roleBColumn": "調查研究員",
+    "expandButtonLabel": "展開2項對照",
+    "collapseButtonLabel": "收合補充對照",
+    "rows": [
+      {
+        "dimension": "主要交付物",
+        "roleA": "研究計畫、政治制度與行為解讀、比較表、研究論文及政策短報。要能說明什麼情況下結論不成立。",
+        "roleB": "抽樣計畫、問卷、訪問流程、回收稽核及統計方法表；受限資料和公開結果各留範圍、日期和版次。",
+        "id": "row-1",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "第一線工具",
+        "roleA": "法規、會議資料、公開調查、文獻工具、試算表和統計軟體。工作重點是結合制度、時點及問題。",
+        "roleB": "電腦輔助電話訪問系統（CATI）、問卷平台、資料字典、加權程式、品質和拒答紀錄。評估方式按設計不同，資料不得任意移轉。",
+        "id": "row-2",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "典型雇主及週期",
+        "roleA": "研究所、大學、公共政策組織、智庫或受託團隊。跨年跟議題或學術審稿都需要抄存證據與方法。",
+        "roleB": "調查研究機構、學術計畫、公部門委託及市場研究公司。短期調查可能有密集回覆和結案，查何時待命。",
+        "id": "row-3",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "誰處理哪個核定",
+        "roleA": "設計研究、解讀，能建議是否比較。發表流程、署名及引用需照團隊權限，不代調查員更改底表。",
+        "roleB": "調查研究端核調查設計、樣本、問卷品質和發布口徑。訪員在訪問流程內作業，不同於負責抽樣及分析的人。",
+        "id": "row-4",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "工作環境與勸退代價",
+        "roleA": "反覆讀細節又要轉成容易理解的論證，發布時可能被追問定義與限制。不能把數字快速寫成故事。",
+        "roleB": "訪問期會碰到樣本不足、夜間工作、題目理解落差及品質抽查。重做權重會讓全部報表重跑，工時需估。",
+        "id": "row-5",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "學歷與轉職",
+        "roleA": "學術聘任可能要求博士及論文；政策研究依雇主看學歷與方法能力。可用證據完整的政策短報試門檻。",
+        "roleB": "獨立研究職可能要求博士及方法專長，受託專案或執行職依雇主看統計、社科、訪問和資料處理，與訪員職不同。",
+        "id": "row-6",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "待遇先拆開",
+        "roleA": "看受聘研究、案聘、外勤、發表或委託交件，並核研究內容能否納入職級。",
+        "roleB": "看職級、設計與調查管理、稽核、報告、夜間訪問是否納工時。若按批計價，問更換問卷要不要重做。",
+        "id": "row-7",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "兩份支持比例接不起來",
+    "summary": "假想公共服務的兩波調查分電話與網路，題目字面也不同。當期資料僅足夠檢查各自回收的原始比例。",
+    "triggerLabel": "情境起點：",
+    "triggerBody": "電話有效一百份、支持四十份；網路有效一百二十份、支持六十份。網路版換限定語，兩表均未加權。樣本及題意可比性未核，不能合稱趨勢。",
+    "triggerCaveat": "資料為合成，僅做算式及呈現，不進行訪問、政治動員或接觸個資。",
+    "rows": [
+      {
+        "stage": "查政策解讀",
+        "roleLabel": "政治研究端",
+        "tone": "roleA",
+        "verifiedFacts": "兩個訪問方式和題目條件都不同。",
+        "openGaps": "現有比例差是否能描述母體趨勢。",
+        "actionAndApproval": "研究員列限制，主持人核政策說明。"
+      },
+      {
+        "stage": "覆核分母與版本",
+        "roleLabel": "調查研究端",
+        "tone": "roleB",
+        "verifiedFacts": "各自有有效回收和支持份數。",
+        "openGaps": "權重、抽樣框及跨波次合併均待核。",
+        "actionAndApproval": "方法承辦算原始比例，調查主管核可用表。"
+      },
+      {
+        "stage": "交只供審視的結果",
+        "roleLabel": "資料窗口",
+        "tone": "neutral",
+        "verifiedFacts": "有兩份原始未加權比率。",
+        "openGaps": "是否能跨波或公開。",
+        "actionAndApproval": "標明各自分母，按核定範圍交，未核不得變趨勢。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "怎樣才算能交下去",
+    "recoveryAcceptanceCriteria": "兩波各算各的有效分母，附方式及題意版本。政治研究端避免趨勢結論；調查端標未核及資料限制，各負責人核對外稿表。",
+    "defenseLayerNote": "原始比率、加權結果與代表性分欄。單靠幾個支持數，不能得知同一總體的變化。"
+  },
+  "payAndCerts": {
+    "title": "薪資與資格：看清雇用與責任",
+    "summary": "調查研究無單列，訪談人員數只說執行端。先看自己應徵的職級與工作範圍。",
+    "salaryHeading": "這組臺灣數字可以怎麼用",
+    "salaryBody": "勞動部正式表 3「人文社會科學研究人員」65,108 元、95.2 萬元；表 15 研究發展服務業同列 65,170 元、95.1 萬元。兩個值依序是 114 年 7 月全時受僱平均經常性薪資新臺幣元，及 113 年全年均在職平均薪資所得新臺幣萬元，不含加班費等。調查研究員未單列，正式表 3「統計調查訪談人員」40,206 元、57.6 萬元和表 15 廣告業及市場研究業子欄同列 39,687 元、55.7 萬元是訪談執行背景。不能拿來當抽樣設計與方法研究的薪水，亦不能拿來相減。 該調查排除金門、連江及公共行政業，教育業不含小學以上各級公私立學校。\n\n受僱研究可按學位、資歷、負責計畫與分析交付。調查職則有月薪、專案管理、訪問品質和方法報告，亦可能負責夜間監看及委外。若雇主同時有訪員、督導與研究員，請列哪個時數算哪份工作，如何領差旅和額外給付。\n\n同城市相近級別比保證年額，核發表、案期、報告和逐筆抽查時間，調查旺季和空檔另估。接案按回收、報告、場次及增加波次報價時，把協作者和工具支出分帳，別以同一案總額當本人收入。",
+    "certs": [
+      {
+        "name": "政治學或政策研究聘任",
+        "officialScope": "學術聘任可能按學位、論文及專業領域，在不同雇主分學術或實務職務。研究無一般執照。",
+        "workplaceBoundary": "政府職位、受託、校內專任各有不同要求，代表單位發表需看授權。",
+        "verificationTips": "查當年簡章及工作範圍，要求一份交付例供核對。"
+      },
+      {
+        "name": "調查研究與訪問權限",
+        "officialScope": "中研院調查研究專任招募可見博士與方法實績；職場另可聘不同技術或訪問支援。",
+        "workplaceBoundary": "訪問、抽樣、清理、加權、公開及資料存取是不同的職責，遵守倫理、同意與雇主規則。",
+        "verificationTips": "核訪問管理原則、計畫職務書與訓練，查可接哪個版本的資料。"
+      }
+    ],
+    "interviewChecklistTitle": "面談前備妥待遇和資格問題",
+    "interviewChecklistQuestions": [
+      {
+        "label": "1",
+        "question": "夜間訪問管理有沒有津貼或補休？"
+      },
+      {
+        "label": "2",
+        "question": "會接觸權重及方法表，或主要輸入與電話聯繫？"
+      },
+      {
+        "label": "3",
+        "question": "獨立研究與專案執行的學歷看法是否不同？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "分開衡量能力和工作條件",
+    "summary": "先用同一題算各組結果，再看你更願意追問公務制度還是訪問過程。",
+    "skillsHeading": "技能與作品",
+    "skillsOptions": [
+      {
+        "track": "roleA",
+        "label": "把政策差異化成問題",
+        "summary": "拿兩份調查列制度、受訪範圍和可替代解釋。",
+        "id": "check-1",
+        "interviewQuestions": [
+          "報告要核政策建議還是研究結論？"
+        ]
+      },
+      {
+        "track": "roleA",
+        "label": "寫明不能推論之處",
+        "summary": "將已觀察、待證和需補題列清。",
+        "id": "check-2",
+        "interviewQuestions": [
+          "研究期間指標變動怎樣修稿？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "核問卷及有效分母",
+        "summary": "列有效樣本、跳答、缺漏、題目版本和採樣訪問方式。",
+        "id": "check-3",
+        "interviewQuestions": [
+          "有效樣本由誰作最後確認？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "回查加權和樣本文件",
+        "summary": "能說明誰被納入、是否有權重、能否重算。",
+        "id": "check-4",
+        "interviewQuestions": [
+          "有方法主管或資料管理制度嗎？"
+        ]
+      }
+    ],
+    "conditionsHeading": "實際工作條件",
+    "conditionsOptions": [
+      {
+        "track": "common",
+        "label": "接受多一輪驗證",
+        "summary": "數字與語意均有檢查，發布前可能重作。",
+        "id": "check-5",
+        "interviewQuestions": [
+          "各輪可以留多少時間？"
+        ]
+      },
+      {
+        "track": "roleA",
+        "label": "面對報告讀者",
+        "summary": "政策單位和學界會問不同事，需保留可重查脈絡。",
+        "id": "check-6",
+        "interviewQuestions": [
+          "誰核政策說明與發表？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "接受調查期工時壓力",
+        "summary": "問訪問晚間或週末、問卷的修正與換班。",
+        "id": "check-7",
+        "interviewQuestions": [
+          "需要管理訪員及稽核嗎？"
+        ]
+      },
+      {
+        "track": "common",
+        "label": "尊重資料限制",
+        "summary": "維護公開與受限文件，不為了快交件省略核可。",
+        "id": "check-8",
+        "interviewQuestions": [
+          "哪些表能供給委託單位？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "我要寫論證還是對問卷與調查方法負責？",
+      "兩波結果有疑問時誰確定發布口徑？"
+    ],
+    "crossTrackNote": "政治學常用調查資料，熟抽樣能豐富研究。調查研究也能學政策解讀，職缺練的深度各不同。",
+    "offlinePrintHint": "抄一件成品與一項工時條件，下一次面談帶去核。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：兩張民調表能畫同一條線嗎",
+    "summary": "任選一軌算比例、辨方法並交一張備忘。下面是中性的公共服務合成題，全部資料可離線重算。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公開文件：",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "政大選研中心｜電話訪問電話號碼抽取使用與管理原則",
+        "href": "https://esc.nccu.edu.tw/PageDoc/Detail?fid=13800&id=34482",
+        "note": "說明電話抽樣框、電腦輔助電話訪問及資料管理。"
+      },
+      {
+        "label": "中研院實證調查平台｜台灣選舉與民主化調查",
+        "href": "https://tesd.survey.sinica.edu.tw/database/teds",
+        "note": "波次及調查方法頁，公開欄可讀，原始資料依平台政策。"
+      }
+    ],
+    "factSummaryHeading": "題面與離線資料：",
+    "factSummary": "公開資料摘要：政大電話訪問管理原則列抽樣及電腦輔助電話訪問。TEDS 公開調查依波次列方法及日期。下面的回收數、題目和角色是合成。\n\n七月十五日十時，電話問卷一版有一百份有效、四十份支持。網路問卷二版有一百二十份有效、六十份支持；網路題修改限定語。電話與網路兩表均未加權，可比性未核。研究員查題意、主持人核摘要；方法承辦查分母及版本、調查主管核可用表。",
+    "taskA": {
+      "title": "A 軌｜寫研究備忘",
+      "instruction": "列時點、版次、分母與各比率，寫可否說趨勢、下一次查核及執行和批准人。"
+    },
+    "taskB": {
+      "title": "B 軌｜交調查重算表",
+      "instruction": "列時點、版次、兩個算式、目前權重和可比性，寫誰核誰查、何時追及表能否合併。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "任選一軌，共用兩項加上所選軌兩項都完成才算通過。",
+    "rubricItems": [
+      "共用：七月十五日十時，電話一版四十除一百得四成，網路二版六十除一百二十得五成。",
+      "共用：未加權、題意與訪問方式不同，可比性未核。",
+      "A軌：研究員查題意，主持人核摘要。",
+      "A軌：留下一次查核，兩個原始比率不畫成趨勢。",
+      "B軌：方法承辦查分母及版本，調查主管核可用表。",
+      "B軌：留下次查核，兩表分開且不可合併為同一口徑。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "七月十五日十時，電話一版四十除一百是四成；網路二版六十除一百二十是五成。兩表未加權，題意及訪問方式不同，可比性未核。研究員十一時查題意、主持人核摘要。只並列原始比例，現在不能寫支持度上升。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "七月十五日十時，電話一版四十除一百得四成，網路二版六十除一百二十得五成。兩表未加權，題意和訪問方式不同，可比性未核。方法承辦下午一時查分母及版次，調查主管核可用表。在此之前各表獨立，不合計。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 天作品",
+    "title": "四週做政策可比性研究或調查方法冊",
+    "summary": "每週交另一份紙上成果。可用公開波次及合成表，不必下載或處理真實個體資料。",
+    "tracks": [
+      {
+        "id": "portfolio-1",
+        "title": "政治學研究人員",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "從 TEDS 公開介紹取兩個波次，做可比性清單，標題目、時間、訪問方式及現有資料。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用合成表寫一頁研究假設與證據可支持的部分，請讀者指出有無把記錄說成因果。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "做一份公共服務研究摘要，並列數字和限制，保留待查和資料出處。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "寫審稿回覆單與修訂版，請同學用兩個條件判斷研究摘要是否能被引用。"
+          }
+        ]
+      },
+      {
+        "id": "portfolio-2",
+        "title": "調查研究員",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "從政大公開方法整理抽樣框及訪問責任，將方法與題面合成欄位分別標記。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "自造電話、網路兩份回收表，列有效、拒答和缺漏。練習規定有效回覆率分母為有處置紀錄的三類總數，包含拒答與缺漏；另列有效樣本的回答比率。交可重算雙表。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "做一次版本和題字比對，交資料字典與可改欄位，並記加權是否可採。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交方法說明、樣本表與待核規則，讓同學獨立重算一列後檢查是否可合併。"
+          }
+        ]
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "政治學研究人員都會安排電話訪問嗎？",
+      "answer": "不一定。有些使用公開統計或訪談，有些參與調查設計。職缺的主要交件可能是論證、研究方法、訪問執行或品質管理。",
+      "id": "faq-1"
+    },
+    {
+      "question": "兩種工作薪酬有哪些容易漏算？",
+      "answer": "拆固定、按件、報告或調查津貼及外勤。問獨立設計、加權、研究摘要、品質覆核有無計職級。只讀稿撥號或輸入而不能接核心成品的職務要問清。用同城同級保證年額、夜間工時和結案空檔折算，固浮按書面。",
+      "id": "faq-2"
+    },
+    {
+      "question": "調查研究員和訪員是同一個工作嗎？",
+      "answer": "訪員依問卷訪問及記錄；調查研究員負責方法、設計、資料、方案及研究輸出中的一部分。角色可合作，薪資列不可互套。",
+      "id": "faq-3"
+    },
+    {
+      "question": "非統計科系可以做調查研究嗎？",
+      "answer": "看雇主與職級。社會科學方法、問卷或調查實績可作證據；獨立學術聘任另查博士與研究要求。先試做公開方法卡。",
+      "id": "faq-4"
+    },
+    {
+      "question": "樣本比率能看出原因嗎？",
+      "answer": "先核題目、母體、抽樣方式、訪問方式及權重。即使可描述比率，不一定辨認因果，需要研究設計和替代解釋。",
+      "id": "faq-5"
+    },
+    {
+      "question": "2026 年問卷平台、統計軟體與 AI 可做什麼？",
+      "answer": "可驗跳題、抓不一致、彙整重算及整理公開問卷。人要核題意、抽樣、加權與發表時的資訊使用限制，不外傳可識別資料。",
+      "id": "faq-6"
+    }
+  ],
+  "tools": {
+    "title": "照你目前的任務挑工具",
+    "summary": "要確認班別或方法偏好，可先用職業探索工作表記下要談的問卷版本與調查時段。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "興趣｜60 題",
+        "meta": "興趣｜60 題",
+        "tone": "neutral",
+        "title": "何倫職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "purposeHint": "職涯面向尚未縮小",
+        "description": "看自己願意反覆投入哪些工作活動。",
+        "ctaLabel": "查看工作興趣"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式｜94 題",
+        "meta": "工作方式｜94 題",
+        "tone": "accent",
+        "title": "職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "purposeHint": "想核自己對工作方式的偏好",
+        "description": "把環境、合作與工時拿到職缺核對。",
+        "ctaLabel": "對照工作方式"
+      },
+      {
+        "id": "compare",
+        "badge": "任選兩職業",
+        "meta": "任選兩職業",
+        "tone": "roleA",
+        "title": "職業對照工具",
+        "href": "/zh-TW/career/compare",
+        "purposeHint": "想拿不同職務再比一次",
+        "description": "另選兩個職業，比它們日常要交什麼。",
+        "ctaLabel": "另選兩職業"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面談｜作品",
+        "meta": "面談｜作品",
+        "tone": "roleB",
+        "title": "職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet",
+        "purposeHint": "準備面談或整理成果",
+        "description": "記下技能、工作條件和要問的實例。",
+        "ctaLabel": "填職業探索工作表"
+      }
+    ],
+    "profileLinksLabel": "臺灣繁中職業檔案",
+    "profileLinks": [
+      {
+        "label": "政治學研究人員職業檔案",
+        "href": "/zh-TW/career/jobs/political-scientists"
+      },
+      {
+        "label": "調查研究員職業檔案",
+        "href": "/zh-TW/career/jobs/survey-researchers"
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "statistics",
+      "title": "臺灣勞動部原始統計",
+      "links": [
+        {
+          "label": "勞動部｜114 年職類別薪資調查報告",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "詳細統計表、調查範圍及名詞定義。"
+        },
+        {
+          "label": "勞動部｜114 年職類別薪資調查正式表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "詳細職類、全時受僱及兩種薪資口徑。"
+        },
+        {
+          "label": "勞動部｜114 年職類別薪資調查正式表 15",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435015.ods",
+          "note": "研究發展服務、廣告及市場研究、建築工程技術服務等子欄。"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "場域、制度及試做原件",
+      "links": [
+        {
+          "label": "政大選研中心｜電話訪問電話號碼抽取使用與管理原則",
+          "href": "https://esc.nccu.edu.tw/PageDoc/Detail?fid=13800&id=34482",
+          "note": "說明電話抽樣框、電腦輔助電話訪問及資料管理。"
+        },
+        {
+          "label": "中研院實證調查平台｜台灣選舉與民主化調查",
+          "href": "https://tesd.survey.sinica.edu.tw/database/teds",
+          "note": "波次及調查方法頁，公開欄可讀，原始資料依平台政策。"
+        },
+        {
+          "label": "中研院實證調查平台｜臺灣社會變遷基本調查",
+          "href": "https://tesd.survey.sinica.edu.tw/database/tscs",
+          "note": "背景與資料蒐集區，查波次、跨期題組、2020 年抽樣調整。"
+        },
+        {
+          "label": "中研院調研中心｜專任研究人員徵聘",
+          "href": "https://survey.sinica.edu.tw/?lang=zh&p=21653",
+          "note": "專任助研究員以上、博士與資料密集型研究。"
+        },
+        {
+          "label": "中央研究院政治學研究所｜專任研究人員徵才",
+          "href": "https://pa.ntpu.edu.tw/storage/app/media/uploaded-files/202207220852386595.pdf#page=1",
+          "note": "第 1 頁專任學術研究職、博士與研究計畫。歷史樣本。"
+        },
+        {
+          "label": "中央研究院｜人文社會科學研究倫理委員會審核要點",
+          "href": "https://file.apps.sinica.edu.tw/filepool/asweb/file/2024/04035EF93Re1sJVheqmH3sHn/%E4%B8%AD%E5%A4%AE%E7%A0%94%E7%A9%B6%E9%99%A2%E4%BA%BA%E6%96%87%E7%A4%BE%E6%9C%83%E7%A7%91%E5%AD%B8%E7%A0%94%E7%A9%B6%E5%80%AB%E7%90%86%E5%A7%94%E5%93%A1%E6%9C%83%E5%AF%A9%E6%A0%B8%E8%A6%81%E9%BB%9E.pdf#page=1",
+          "note": "中研院個資與人文社會研究倫理審核範圍。"
+        }
+      ]
+    }
+  ]
+}

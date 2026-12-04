@@ -1,0 +1,647 @@
+{
+  "pairId": "computer-systems-analysts-vs-information-security-engineers",
+  "locale": "en",
+  "title": "Computer Systems Analysts vs. Information Security Engineers: Who Signs Off on Access?",
+  "shortTitle": "Computer Systems Analysts vs. Information Security Engineers",
+  "description": "Compare U.S. systems analysts and information security engineers by workflow acceptance, defensive control evidence, pay benchmarks, and work conditions.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A manager opens the new expense report and sees her team's totals. Should a manager from another department see them too? A systems analyst specifies which people need the report and what they should be able to do. An information security engineer turns that policy into a protective control and supplies evidence that the control behaves as approved. If you want to resolve whose workflow comes first, start with systems analysis. If reviewing and maintaining the controls that enforce a policy is the work you want to own, explore security engineering.",
+    "roleA": {
+      "badgeTitle": "Computer Systems Analysts",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Business Systems Analyst, Applications Analyst",
+      "keywords": "Requirements traceability, user acceptance testing (UAT), reporting workflow, release criteria"
+    },
+    "roleB": {
+      "badgeTitle": "Information Security Engineers",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Information Security System Engineer, Infrastructure Security Engineer",
+      "keywords": "Role-based access control, audit trail, exception register, defensive verification"
+    },
+    "interviewBoundaryTitle": "Two questions to ask before applying",
+    "interviewBoundaryQuestions": [
+      "Who owns a dispute over the departments a report covers, and which acceptance record would I write?",
+      "When access is granted as an exception, who approves it and who verifies that its end date is enforced?"
+    ],
+    "riasecBoundaryNote": "The Holland badges rank FermatMind's three highest interest dimensions for each role. Use them to choose activities to explore. Qualifications, work conditions and a hiring decision require separate evidence."
+  },
+  "topology": {
+    "title": "How the work crosses team boundaries",
+    "summary": "The systems analyst addresses a workflow and its users. The engineer addresses a control, including the evidence needed to assess it later. They meet when a business rule touches access, retained records or an exception to policy. Ask for both records when a project labels the combined work as a security enhancement.",
+    "ariaLabel": "Computer Systems Analysts and Information Security Engineers exchange records for Employee reporting access.",
+    "leftZoneTitle": "Systems analysis",
+    "leftSteps": [
+      {
+        "title": "List legitimate users",
+        "detail": "Describe the report task and covered departments."
+      },
+      {
+        "title": "Write UAT criteria",
+        "detail": "Record allowed and disallowed business outcomes."
+      },
+      {
+        "title": "Get workflow acceptance",
+        "detail": "Have the process owner resolve policy questions."
+      }
+    ],
+    "centerZoneTitle": "Employee reporting access",
+    "upperBridge": {
+      "title": "Analyst to engineer",
+      "line1": "User-role matrix",
+      "line2": "Acceptance criteria"
+    },
+    "lowerBridge": {
+      "title": "Engineer to analyst",
+      "line1": "Versioned control record",
+      "line2": "Open exceptions"
+    },
+    "rightZoneTitle": "Information Security Engineers",
+    "rightSteps": [
+      {
+        "title": "Read the control objective",
+        "detail": "Separate approved access from time-limited exceptions."
+      },
+      {
+        "title": "Review verification evidence",
+        "detail": "Tie each observation to the approved rule and revision."
+      },
+      {
+        "title": "Route the exception",
+        "detail": "Return unresolved rows to the designated control owner."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare a day of work and the decisions it leaves behind",
+    "summary": "Start with deliverables, working settings and the practical cost of doing the work. Expand to check tools, entry and approval boundaries.",
+    "roleAColumn": "Computer Systems Analysts",
+    "roleBColumn": "Information Security Engineers",
+    "expandButtonLabel": "Show Tools and evidence, Entry and switching, and Approval boundaries (3 more)",
+    "collapseButtonLabel": "Hide Tools and evidence, Entry and switching, and Approval boundaries",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Main deliverable",
+        "roleA": "A role-and-action matrix tells a process owner how expense approvals, reporting and offboarding should behave. The analyst links each decision to acceptance criteria, then walks a business reviewer through disagreements about what a manager must see and when delegated access should end.",
+        "roleB": "A control record explains what enforces the permission rule, which expected behavior has evidence, and which exception remains open. Its reader should be able to identify the reviewed revision, accountable owner and relevant audit trail after the project team changes.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "ERP and identity governance",
+        "roleA": "Before a finance or HR migration, trace department membership, temporary assignments and source-of-truth questions back to process owners. The analyst turns ambiguous terms such as manager into rules with concrete examples for review.",
+        "roleB": "Map those rules to role-based access control and the organization's approved identity process. A policy may be sound on paper and still produce confusing evidence when departments use different role definitions. The engineer documents equivalence or returns the difference for a decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Product releases and audit readiness",
+        "roleA": "Protect workflow acceptance during a product release by preserving comparisons across versions. If a control exception remains, describe its effect on actual users and keep the business acceptance statement scoped to what was checked.",
+        "roleB": "Protect the evidence chain by keeping the policy, the change review and the observation attached to the same release. NIST CSF 2.0 gives the team outcomes for discussion. The engineer supplies organization-specific evidence and the control owner decides how to treat residual risk.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Employers and project cycles",
+        "roleA": "BLS identifies systems design, finance and insurance, and organizational IT as settings where analysts can work. A vendor rollout can involve multiple client reviews. An internal finance team may keep the role focused on maintenance and the next process change.",
+        "roleB": "Internal security teams may buy engineering work to protect a recurring service, while a consultancy delivers an agreed control package to a client. Product work ties reviews to release milestones. An audit-facing role may spend more time assembling records and tracking corrective actions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Work conditions",
+        "roleA": "Reviewing two department definitions can mean repeated meetings and rework as departmental ownership changes. If you want long independent blocks of time, look for an opening with a dedicated process owner and a calendar that protects requirements work.",
+        "roleB": "An unanswered approval or a delayed change window can stretch the time between responsible work and visible closure. Check who shares coverage, whether launch windows occur after hours and whether work includes incident response as a separate duty.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Tools and evidence",
+        "roleA": "Azure DevOps requirements traceability can keep a requirement, its acceptance check and related defect together. A spreadsheet role matrix is also useful when reviewers need to compare allowed activities by department before the work enters the delivery system.",
+        "roleB": "GitHub protected branches may retain approval status and required status checks for a proposed code change. That tells the reviewer about a particular repository action. The engineer keeps those records separate from the audit trail that addresses the access control itself.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Entry and switching",
+        "roleA": "Start with a real business process you can describe without confidential records. Write the edge cases and trace them through a launch decision. BLS lists a bachelor's degree as typical for computer systems analysts, while particular employers can specify alternatives and recognize operational experience.",
+        "roleB": "Build a portfolio around an approved control objective and a dated review record. A service desk or QA background can offer useful experience with permission requests and evidence. Prepare to explain how you would send a policy conflict back to its owner without silently broadening the permission.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "Approval boundaries",
+        "roleA": "The analyst can propose an acceptance rule, record an observation and collect the process owner's sign-off. A backlog item that moves to Done helps track implementation, while business acceptance and the authority to release remain explicit decisions.",
+        "roleB": "The engineer can prepare the control evidence and recommend a disposition. A named security or risk authority accepts an exception, and a designated change operator performs any approved production work. Use the written delegation when the team combines several of these responsibilities.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When two approval records get mixed up",
+    "summary": "In this simulated expense rollout, the revision that tells managers which reports they may request has been signed by finance. The roll-out folder also contains a separate security review about departmental permissions.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "Finance signs the reporting workflow, while the current control review still lists one delegation question. A meeting note asks the release coordinator to carry both items forward as approved.",
+    "triggerCaveat": "The process owner signs business acceptance. The organization's control owner decides the delegation exception. The assigned platform operator makes a change only after the release coordinator records the required approvals.",
+    "rows": [
+      {
+        "stage": "Read the business decision",
+        "roleLabel": "Reporting workflow owner",
+        "tone": "roleA",
+        "verifiedFacts": "The signed description covers departmental managers and gives the new report a release identifier.",
+        "openGaps": "The department owner has yet to name a backup during extended leave.",
+        "actionAndApproval": "The analyst logs the unresolved delegation and asks the process owner to choose the approved business route."
+      },
+      {
+        "stage": "Read the control record",
+        "roleLabel": "Information security engineer",
+        "tone": "roleB",
+        "verifiedFacts": "The review includes the version checked and an audit trail reference for the department scope.",
+        "openGaps": "The exception register still lacks a disposition for delegated access.",
+        "actionAndApproval": "The engineer forwards evidence to the control owner and attaches that owner's dated decision to the unresolved row when available."
+      },
+      {
+        "stage": "Decide on the release",
+        "roleLabel": "Release coordinator and assigned operator",
+        "tone": "roleA",
+        "verifiedFacts": "The coordinator can compare the approved requirements and control records against one release identifier.",
+        "openGaps": "Any missing approval stays visible even if another part of the release has been accepted.",
+        "actionAndApproval": "The coordinator records the released scope after both owners sign. The designated platform operator performs only the approved change."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Evidence required to close the handoff",
+    "recoveryAcceptanceCriteria": "A review closes when the workflow decision and control decision refer to the same release, based on dated observations and named approvers. If the owners agree to leave delegation out of this revision, keep the excluded work, follow-up due date and decision owner visible.",
+    "defenseLayerNote": "A permission policy, the control evidence that supports it and the release decision perform different jobs. Preserve each record across team boundaries so the next review can locate the approval basis."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay, entry conditions, and credentials",
+    "summary": "Compare the official categories first. Read the written offer and appointment rules against what the role actually lets you decide.",
+    "salaryHeading": "May 2025 employee wages and the cost of entry",
+    "salaryBody": "The broad computer group has a higher median and a lower 25th percentile than the analyst occupation. That spread is a property of the pooled group. The national May 2025 BLS OEWS figures at the 10th, 25th, 50th, 75th and 90th percentiles, in annual U.S. dollars, are $67,340 / $82,860 / $105,850 / $134,110 / $167,710 for the detailed Computer Systems Analysts series (15-1211), and $55,940 / $79,370 / $116,580 / $157,500 / $188,470 for the residual Computer Occupations, All Other series (15-1299). California medians in the same order are $127,720 and $134,440. For New York they are $109,610 and $116,990. The estimates use the same period, currency and annual unit within each geography. You can compare the published groups descriptively. Individual pay for the specialty cannot be isolated by subtracting their medians. Use a matched local offer to look for a specialty pay difference. OEWS reports straight-time gross pay for covered wage-and-salary employees. Overtime pay, shift differentials and employer-paid benefits are excluded. Self-employed earnings are outside the survey.\n\nIn an ERP or benefits team, a systems analyst may be priced on the breadth of the workflow and the number of integrations they own. In security engineering the written grade may distinguish supporting a control from being accountable for its evidence over time. Either employee offer can include base salary, a target bonus and a policy for call coverage. Treat security exceptions, change-window assignment and approval rights as separate responsibilities in the duty statement. In the U.S. the federal computer-employee overtime exemption depends on both compensation and primary duties. The job title alone cannot determine it. Keep guaranteed pay and uncertain incentive or coverage pay separate.\n\nAt year five, someone who took an analyst role after a four-year degree may have one year of full-time pay and debt payments. Someone who moved from paid technical support into a supervised control role could have several wage years, but should budget for time between grades and for training that the employer will not reimburse. When comparing same-city and same-level employee offers, put base pay, guaranteed paid weeks, realistic weekly hours, any eligible premiums and the bonus rule in separate lines. Then compare guaranteed cash and an expected case separately. Calculate net education price after grants and scholarships, track meals or commuting as costs and treat borrowing as financing. Record retirement, insurance and the cost of time on call separately from cash.",
+    "certs": [
+      {
+        "name": "Employer eligibility and delegated approval",
+        "officialScope": "California uses broad IT classifications that encompass Business Technology Management and Information Security Engineering assignments. Its Information Technology Associate exam bulletin gives an education route of 60 semester units, including 15 relevant units. New York’s Information Technology Specialist 2 open competitive standard includes a qualifying degree route and a four-year qualifying-experience route.",
+        "workplaceBoundary": "These public appointments illustrate state employer screening. An agency or company still defines assignment and approval privileges in the specific vacancy and project.",
+        "verificationTips": "Read both the classification and the vacancy. Identify qualifications, selection or appointment conditions, the assigned duties and who can sign the project's final decision.",
+        "officialLinks": [
+          {
+            "label": "California Department of Technology hiring guide",
+            "href": "https://www.cdt.ca.gov/wp-content/uploads/2023/02/CDT-Career-Opportunities-Guide.pdf#page=5",
+            "note": "State IT classification descriptions and hiring stages. Information Security Engineering, Business Technology Management and System Engineering are assignment domains."
+          },
+          {
+            "label": "California IT Associate exam bulletin",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=1749",
+            "note": "Education route for the associate classification, including 60 semester units with 15 relevant units, among other routes."
+          },
+          {
+            "label": "New York IT Specialist 1 and 2 class standard",
+            "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?speccode=0815200FMinimum",
+            "note": "Minimum Qualifications and illustrative duties. IT Specialist 2 open competitive paths include qualifying degrees or four years of qualifying experience."
+          }
+        ]
+      },
+      {
+        "name": "IIBA ECBA",
+        "officialScope": "Issuer scope and enrollment details for the foundational business analysis credential.",
+        "workplaceBoundary": "Business analysis vocabulary and foundational concepts are useful during a first move from operations to requirements work. The credential does not run a requirements review or approve a release.",
+        "verificationTips": "Ask for a redacted requirements-to-acceptance example and who actually assigns analysts to lead it. Confirm exam scope directly with IIBA.",
+        "officialLinks": [
+          {
+            "label": "IIBA Entry Certificate in Business Analysis",
+            "href": "https://www.iiba.org/business-analysis-certifications/ecba/",
+            "note": "Issuer scope and enrollment details for the foundational business analysis credential."
+          }
+        ]
+      },
+      {
+        "name": "ISC2 Certified in Cybersecurity",
+        "officialScope": "Issuer describes foundational cybersecurity concepts and an entry-level credential.",
+        "workplaceBoundary": "A foundations credential can support a conversation about controls and evidence. A manager or designated authority assigns the scope of paid work separately.",
+        "verificationTips": "Check whether the vacancy lists it as required, preferred or reimbursable and which documents require a second reviewer.",
+        "officialLinks": [
+          {
+            "label": "ISC2 Certified in Cybersecurity",
+            "href": "https://www.isc2.org/certifications/cc",
+            "note": "Issuer describes foundational cybersecurity concepts and an entry-level credential."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Offer terms to capture on the same page",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Hours",
+        "question": "What weekly hours are guaranteed, and how are work outside the schedule and coverage compensated?"
+      },
+      {
+        "label": "Scope",
+        "question": "Who owns a dispute over the departments a report covers, and which acceptance record would I write?"
+      },
+      {
+        "label": "Review",
+        "question": "When access is granted as an exception, who approves it and who verifies that its end date is enforced?"
+      },
+      {
+        "label": "Training",
+        "question": "What coursework or certifications are reimbursed, and are repayment terms written in the offer?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "What you want to learn and what you can live with",
+    "summary": "Pick skill practice and work conditions independently. Bring one concrete question from each list to an interview.",
+    "skillsHeading": "Skills worth trying",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Write a permission rule with a business example",
+        "summary": "Include a temporary employee or cross-department exception in a spreadsheet and identify the rule owner.",
+        "interviewQuestions": [
+          "Would I facilitate access workshops or mainly enter decisions?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Read a versioned control record",
+        "summary": "Connect two observations to the review that supports them.",
+        "interviewQuestions": [
+          "Who accepts evidence when control policies conflict?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "Draft an exception disposition",
+        "summary": "Distinguish the reason, owner, expiry and record needed at closure.",
+        "interviewQuestions": [
+          "Do engineers maintain the exception register and verify closure?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions to pin down",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Cross-department meetings",
+        "summary": "Compare meeting density and access to decision-makers.",
+        "interviewQuestions": [
+          "How many active rollout teams does one analyst support?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Coverage outside business hours",
+        "summary": "Compare reviews and production coverage separately.",
+        "interviewQuestions": [
+          "Is there scheduled release duty and who shares it?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "track": "roleB",
+        "label": "Audit deadlines",
+        "summary": "Check how long reviewers keep records and who assembles them.",
+        "interviewQuestions": [
+          "How will evidence maintenance be shared after launch?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who owns a dispute over the departments a report covers, and which acceptance record would I write?"
+    ],
+    "crossTrackNote": "Find a responsibility you would like to earn, then check whether the schedule and approval culture give you room to do it.",
+    "offlinePrintHint": "Save the posting and record your questions alongside the duties you checked."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Decide whether the permission review can close",
+    "summary": "Pick one track and take five minutes. Read the public source excerpt or its summary, then work only from the saved paper packet. Write a short note that another reviewer can check against the listed records.",
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "GitHub protected branches",
+        "href": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches",
+        "note": "Required pull request reviews and status checks depend on repository rules. The record has a specific scope."
+      }
+    ],
+    "factSummaryHeading": "Offline records: ",
+    "factSummary": "GitHub documents an optional rule requiring approving reviews for a protected branch. The rule governs the repository change and its review status. The packet below is a separate simulated finance release.\n\nThe release log lists FIN V3 as the review version. The records clerk lists four required review items, all ordered by ID. F1, manager's own department: verified, evidence W1. F2, payroll team totals: verified, evidence W2. F3, manager's other department restricted: verified, evidence C3. F4, temporary delegate after expiry: unknown, no review record. An email marks earlier FIN V2 complete. The process owner signs workflow acceptance. The control owner signs permission verification. A release coordinator may accept the packet after both approvals, and an assigned platform operator carries out the approved change. All four items are required.",
+    "taskA": {
+      "title": "Track A. Write the systems analyst's note",
+      "instruction": "Write a business acceptance note that tells finance what it can confirm about permitted report use and which role definition needs a decision."
+    },
+    "taskB": {
+      "title": "Track B. Write the specialist's note",
+      "instruction": "Write a control evidence entry giving the evidence for the department restriction and the review record still needed for delegated access."
+    },
+    "rubricTitle": "Review your note",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Pick one track. A complete response meets both common checks and both checks for your track.",
+    "rubricItems": [
+      "Common: Identify the current revision and calculate the count of verified items against the required list.",
+      "Common: Keep the unknown item open and identify who can close the combined packet and who implements after approval.",
+      "Track A: State the two supported workflow results with their evidence references.",
+      "Track A: Route the open delegate-role question to the process owner for workflow acceptance.",
+      "Track B: Tie the verified restriction to its evidence reference.",
+      "Track B: Route the missing delegation verification record to the control owner and keep the earlier review separate."
+    ],
+    "collapseAnswersInitially": true,
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "FIN V3 has three verified entries out of four required. The earlier FIN V2 email has a different revision. W1 supports own-department manager reporting and W2 supports payroll totals. F4 remains unknown. I need the process owner to rule on the delegate's workflow after expiry and sign that workflow decision. The coordinator can close the combined packet after the process owner and the control owner sign their parts. The assigned platform operator carries out the approved change.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "FIN V3 has three verified entries out of four required. C3 supports the other-department restriction. F4 is unknown pending a dated delegation verification record for FIN V3 and control-owner approval. The earlier FIN V2 email stays with its own release. The release coordinator can accept the combined packet after workflow and control owners sign. An assigned platform operator carries out the approved change. I would leave F4 open in the control record."
+  },
+  "tools": {
+    "title": "Pick your next career decision",
+    "summary": "Choose the resource that answers the question you have now.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "description": "Compare six RIASEC interest areas and a three-letter code.",
+        "purposeHint": "Start here if you are unsure which activities you would enjoy repeating.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and work conditions.",
+        "purposeHint": "Use it when schedule or collaboration conditions will decide between offers.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put two careers side by side",
+        "description": "Explore an adjacent role if the duties in an opening point somewhere else.",
+        "purposeHint": "Use when you have a second job title on your shortlist.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare an interview",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Record one interview action",
+        "description": "Save a question on deliverables, approval authority or an offer term to bring to a conversation.",
+        "purposeHint": "Use once you have a posting or job shadow lined up.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Computer Systems Analysts",
+        "href": "/en/career/jobs/computer-systems-analysts"
+      },
+      {
+        "label": "Information Security Engineers",
+        "href": "/en/career/jobs/information-security-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "question-1",
+      "question": "Which path is closer to an identity governance job?",
+      "answer": "Choose control engineering if you want to own the design and verification evidence behind permissions. Choose analysis if you want to define who needs access and what they do with the resulting information. With temporary access, find out whether the job owns the end date policy, evidence of closure, or both."
+    },
+    {
+      "id": "question-2",
+      "question": "How should I compare two written offers?",
+      "answer": "Price the responsibility for a workflow or a control. In a systems analyst offer, look for ownership of requirements and formal acceptance across departments. In engineering, check whether the grade recognizes control design, evidence ownership, and incident coverage as separate duties. Break the offer into base and paid coverage, incentive, and benefits. Ask for the bonus terms and the rule for call pay in writing. A role that only moves access requests between queues may provide little opportunity to design or verify controls. An analyst who only transcribes meeting notes may have the same problem with requirements. Normalize to the same city, level and paid hours. Subtract training and travel expenses, and compare what remains if the target bonus pays nothing."
+    },
+    {
+      "id": "question-3",
+      "question": "Is the BLS information security analyst median the engineer's salary benchmark?",
+      "answer": "Use the engineer's published mapping to the Computer Occupations, All Other series when you need the corresponding OEWS proxy. A separately named information security analyst series measures a different category. Use a locally scoped engineer posting to find its actual grade and compensation terms."
+    },
+    {
+      "id": "question-4",
+      "question": "What can review software automate in 2026?",
+      "answer": "GitHub protected branches can enforce configured review and status conditions for a repository change. The reviewer decides if the attached role matrix matches a business rule and if the separate permission evidence covers the relevant revision. A repository outcome carries no authority to approve a policy exception."
+    },
+    {
+      "id": "question-5",
+      "question": "What makes a useful first analyst work sample?",
+      "answer": "Use a service you can describe from public or simulated records and write one permission table with an exception trace. Show the data owner where two employee statuses produce different outcomes. Include who can accept each rule as part of the sample so it stays useful after a change in ownership."
+    },
+    {
+      "id": "question-6",
+      "question": "Is a security engineering title enough to tell me about on-call?",
+      "answer": "Treat the schedule as a separate working condition. A role named for engineering might own implementation and verification without an incident rotation. An opening that includes a rotation should identify escalation responsibilities, paid coverage or time back, and who makes a release decision outside core hours."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupation and documentation references",
+      "links": [
+        {
+          "label": "BLS Computer Systems Analysts handbook",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/computer-systems-analysts.htm",
+          "note": "Work settings, education and analyst project duties."
+        },
+        {
+          "label": "O*NET Computer Systems Analysts",
+          "href": "https://www.onetonline.org/link/summary/15-1211.00",
+          "note": "2026 tasks and example titles, including Business Systems Analyst and Applications Analyst."
+        },
+        {
+          "label": "Microsoft Azure DevOps requirements traceability",
+          "href": "https://learn.microsoft.com/en-us/azure/Devops/pipelines/test/requirements-traceability?view=azure-devops",
+          "note": "Requirements links to tests, defects and results. A linked item and the actual result are separate records."
+        },
+        {
+          "label": "Atlassian Jira workflows and statuses",
+          "href": "https://support.atlassian.com/jira-software-cloud/docs/workflows-and-statuses-for-boards-in-business-projects/",
+          "note": "Statuses and transitions, including organizational review states."
+        },
+        {
+          "label": "O*NET Information Security Engineers",
+          "href": "https://www.onetonline.org/link/summary/15-1299.05",
+          "note": "2026 occupational scope, title examples and tasks. The wage profile may map to a broader SOC group."
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "Industry standards and tools",
+      "links": [
+        {
+          "label": "NIST CSF 2.0",
+          "href": "https://www.nist.gov/publications/nist-cybersecurity-framework-csf-20",
+          "note": "February 2024, framework outcomes and accompanying guidance. A control outcome still requires organization-specific evidence."
+        },
+        {
+          "label": "GitHub protected branches",
+          "href": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches",
+          "note": "Required pull request reviews and status checks depend on repository rules. The record has a specific scope."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 statistics and offer comparisons",
+      "links": [
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey coverage, time frame, definitions and annualization. Employee wages exclude overtime pay, shift differentials and employer benefit costs."
+        },
+        {
+          "label": "Federal computer employee overtime regulation",
+          "href": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-541/subpart-E/section-541.400",
+          "note": "29 CFR 541.400, actual duties and compensation conditions."
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Compute net price after grants and scholarships and track loans separately."
+        },
+        {
+          "label": "Computer Systems Analysts national wage view",
+          "href": "https://www.onetonline.org/link/localwages/15-1211.00",
+          "note": "May 2025 OEWS, annual wage table, United States. Inspect the occupation label above the table."
+        },
+        {
+          "label": "Computer Systems Analysts California wage view",
+          "href": "https://www.onetonline.org/link/localwages/15-1211.00?st=CA",
+          "note": "May 2025 OEWS estimate. Annual wages table, California statewide row. Broader occupation label applies where displayed."
+        },
+        {
+          "label": "Computer Systems Analysts New York wage view",
+          "href": "https://www.onetonline.org/link/localwages/15-1211.00?st=NY",
+          "note": "May 2025 OEWS estimate. Annual wages table, New York statewide row. Broader occupation label applies where displayed."
+        },
+        {
+          "label": "Information Security Engineers national wage view",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.05",
+          "note": "May 2025 OEWS, annual wage table, United States. Inspect the occupation label above the table."
+        },
+        {
+          "label": "Information Security Engineers California wage view",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.05?st=CA",
+          "note": "May 2025 OEWS estimate. Annual wages table, California statewide row. Broader occupation label applies where displayed."
+        },
+        {
+          "label": "Information Security Engineers New York wage view",
+          "href": "https://www.onetonline.org/link/localwages/15-1299.05?st=NY",
+          "note": "May 2025 OEWS estimate. Annual wages table, New York statewide row. Broader occupation label applies where displayed."
+        }
+      ]
+    },
+    {
+      "id": "eligibility",
+      "title": "State appointment and credential sources",
+      "links": [
+        {
+          "label": "California Department of Technology hiring guide",
+          "href": "https://www.cdt.ca.gov/wp-content/uploads/2023/02/CDT-Career-Opportunities-Guide.pdf#page=5",
+          "note": "State IT classification descriptions and hiring stages. Information Security Engineering, Business Technology Management and System Engineering are assignment domains."
+        },
+        {
+          "label": "California IT Associate exam bulletin",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=1749",
+          "note": "Education route for the associate classification, including 60 semester units with 15 relevant units, among other routes."
+        },
+        {
+          "label": "New York IT Specialist 1 and 2 class standard",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?speccode=0815200FMinimum",
+          "note": "Minimum Qualifications and illustrative duties. IT Specialist 2 open competitive paths include qualifying degrees or four years of qualifying experience."
+        },
+        {
+          "label": "IIBA Entry Certificate in Business Analysis",
+          "href": "https://www.iiba.org/business-analysis-certifications/ecba/",
+          "note": "Issuer scope and enrollment details for the foundational business analysis credential."
+        },
+        {
+          "label": "ISC2 Certified in Cybersecurity",
+          "href": "https://www.isc2.org/certifications/cc",
+          "note": "Issuer describes foundational cybersecurity concepts and an entry-level credential."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a four-week work sample",
+    "summary": "Choose the work you want to try. Each week produces a separate artifact a reviewer can check using public documentation and simulated records for employee reporting access.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Computer Systems Analysts",
+        "badge": "Workflow evidence",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "From Microsoft’s public traceability article, make a two-column crosswalk for four simulated permission requirements. Each requirement links to a unique acceptance check."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draft a workflow role table for a simulated expense service. Include two departments, temporary assignment, end date and a named source for each rule."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the crosswalk to write an acceptance record for a new revision and its predecessor. Trace an unresolved question without mislabeling it as an observed outcome."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a one-page memo for finance showing accepted workflow behavior, one excluded scenario and the date and owner for follow-up."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Information Security Engineers",
+        "badge": "Specialist evidence",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the public NIST CSF 2.0 overview to write a control objective and reviewer-facing boundary. Identify the records that would support the objective."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Using GitHub's public branch-protection documentation, annotate a simulated review record. Distinguish change approval from protective behavior observed elsewhere."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a defensive audit evidence index with a version, author, approver and status for four synthetic records. Include one conflict visible to a second reader."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare an exception register with a distinct owner and expiry for each open item, plus a closure checklist the control owner can review without live access."
+          }
+        ]
+      }
+    ]
+  }
+}

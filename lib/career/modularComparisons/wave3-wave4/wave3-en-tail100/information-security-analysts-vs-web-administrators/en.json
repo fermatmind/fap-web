@@ -1,0 +1,604 @@
+{
+  "pairId": "information-security-analysts-vs-web-administrators",
+  "locale": "en",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "title": "Information Security Analysts vs. Web Administrators: Who Owns a Broken Checkout?",
+  "description": "Compare digital security evidence with website uptime, publishing and release recovery. Review U.S. salary data and try two five-minute paper exercises.",
+  "hero": {
+    "directAnswer": "The homepage loads, but checkout shows an error. Around the same time, a privileged account notification lands in the security queue. The web administrator needs to establish whether the customer journey works under the current release. The information security analyst needs to establish what the account record shows and who can classify it. A successful home-page check does not answer the first question, and an error code does not answer the second. Choose web administration if you want responsibility for the site people actually use, including routine publication and changes made outside peak hours. Choose security analysis if you enjoy reading records with incomplete context and explaining which conclusions a designated incident lead can draw.",
+    "roleA": {
+      "badgeTitle": "Information Security Analyst",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Cyber Security Analyst, Information Security Analyst",
+      "keywords": "SIEM, identity evidence, incident record"
+    },
+    "roleB": {
+      "badgeTitle": "Web Administrator",
+      "riasecLabel": "Holland CIE",
+      "aliases": "Webmaster, Web Technologies Administrator",
+      "keywords": "CMS, CDN, release acceptance, uptime"
+    },
+    "interviewBoundaryTitle": "Interview for a document you would own",
+    "interviewBoundaryQuestions": [
+      "Could a new analyst request the identity audit record, write the disposition recommendation and see how the reviewer decided?",
+      "Will I publish approved changes only, or will I also own the release checklist and availability handoff?"
+    ],
+    "riasecBoundaryNote": "Holland codes summarize interests. Work examples and the employer's entry requirements provide separate evidence about skills and fit."
+  },
+  "topology": {
+    "title": "From a reported problem to separate closeout records",
+    "summary": "The release owner and incident lead can share time windows and change identifiers. The website status and the account disposition can close on different schedules.",
+    "ariaLabel": "Three steps for security evidence on the left and three steps for release assurance on the right",
+    "leftZoneTitle": "Digital account evidence",
+    "leftSteps": [
+      {
+        "title": "Anchor the event",
+        "detail": "Start with the affected identity, recorded action, and source time. An Entra audit log can show what the identity system recorded. A release ticket shows which work was approved."
+      },
+      {
+        "title": "Make the record reviewable",
+        "detail": "Reference the event and ticket separately in a SIEM such as Microsoft Sentinel. Describe what missing scope or approval information would change your conclusion."
+      },
+      {
+        "title": "Request disposition",
+        "detail": "Send the evidence and question to the incident lead. Append the owner's answer and record who has authority to request and perform any change."
+      }
+    ],
+    "centerZoneTitle": "One web service",
+    "upperBridge": {
+      "title": "What reaches release operations",
+      "line1": "Time window and service context",
+      "line2": "No account conclusion needed for a service check"
+    },
+    "lowerBridge": {
+      "title": "What reaches incident review",
+      "line1": "Release scope and approval record",
+      "line2": "Website status cannot resolve identity authorization"
+    },
+    "rightZoneTitle": "Website operations",
+    "rightSteps": [
+      {
+        "title": "Identify the customer task",
+        "detail": "Match the ticket, release inventory and test notes to the action a customer reports. Check whether an apparently healthy page actually exercises the checkout service."
+      },
+      {
+        "title": "Read the status by endpoint",
+        "detail": "Compare completed availability reports, deployment slot evidence and an Azure Monitor summary or equivalent. Keep different paths and measurement windows distinct."
+      },
+      {
+        "title": "Document restoration",
+        "detail": "Ask the release owner to make the go or hold decision. Record the approved result, confirm the customer path was retested by its assigned team, and carry forward any failed condition."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Look beyond the job title",
+    "summary": "Both jobs can receive the same ticket link. The table shows what each team needs to produce and which parts of the week might make the offer a poor fit.",
+    "roleAColumn": "Information Security Analyst",
+    "roleBColumn": "Web Administrator",
+    "expandButtonLabel": "Show work environment, entry route, and progression",
+    "collapseButtonLabel": "Hide work environment, entry route, and progression",
+    "rows": [
+      {
+        "id": "main-deliverable",
+        "dimension": "Main deliverable",
+        "roleA": "A dated security case that another analyst can continue from the referenced evidence. In an operations role you may recommend a disposition. In a controls role you may prepare an assessment with supporting records and a gap list.",
+        "roleB": "An approved website change record, published content or an availability handoff. The record identifies what was changed, which checks ran, who accepted it, and what visitors can do now.",
+        "defaultVisible": true
+      },
+      {
+        "id": "frontline-tools-and-materials",
+        "dimension": "Frontline tools and materials",
+        "roleA": "A SIEM such as Microsoft Sentinel, underlying identity audit logs, incident case history, and an approved scope or change record. Keeping the audit entry distinct from an alert summary matters when the summary leaves out role details.",
+        "roleB": "A content management system (CMS), content delivery network (CDN) reports, uptime records, change ticket and release evidence. With Azure App Service, a deployment slot may hold a separate live staging app for approved checks.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer-and-release-cycle",
+        "dimension": "Employer and release cycle",
+        "roleA": "Think about where accountability sits. An internal analyst can work with the product owner's records. A consulting assignment may finish with a recommendation whose execution belongs to the client. BLS documents computer, consulting and financial employers.",
+        "roleB": "Government agency postings show both content administration and website platform operations. An online retailer or institutional site can assign publication, launch validation and accessibility review to different people. Ask which work the employer groups under this title.",
+        "defaultVisible": true
+      },
+      {
+        "id": "decision-rights",
+        "dimension": "Decision rights",
+        "roleA": "The analyst distinguishes an observed event from an unverified explanation. The authorized incident lead classifies the event, and a platform owner and authorized administrator handle separate control changes.",
+        "roleB": "The administrator may prepare evidence for a release, correct authorized content, or carry out an approved change. The release owner is responsible for the decision to continue, hold or restore service under that team's plan.",
+        "defaultVisible": true
+      },
+      {
+        "id": "completion-standard",
+        "dimension": "Completion standard",
+        "roleA": "The next reviewer can retrace each important fact to a record and identify the exact question remaining. A noisy alert does not need a dramatic explanation to justify a well-documented resolution.",
+        "roleB": "A successful smoke record covers the customer action that broke. A homepage success cannot establish a functioning transaction. A publishing-only job may instead require match to an approved asset, correct placement and accessibility checks.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-environment",
+        "dimension": "Work environment",
+        "roleA": "An analyst can spend several hours looking at records whose completeness is difficult to establish. Ask how the team divides queue interruptions from sustained assessment and who handles after-hours cases that reach the shift boundary.",
+        "roleB": "Release timing can affect evenings, and status messages can arrive from several stakeholders during a failed change. California public job examples include both an office-based assistant role and platform work with occasional extended hours. Verify the schedule for the vacancy.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry-route",
+        "dimension": "Entry route",
+        "roleA": "BLS identifies a bachelor's degree and related experience as typical for the analyst occupation. A support applicant can show how they handled a difficult access request, preserved the decision record and identified who could authorize the next step.",
+        "roleB": "The California and Texas examples define their own selection levels. If you have maintained a site, show an approved content change and a release log with an acceptance criterion, plus an example where you recognized a problem beyond your rights.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Progression",
+        "roleA": "Look for a change from copying alerts to examining scoped evidence, reconciling a finding with a control owner, or reviewing another analyst's disposition memo. Those duties give your grades more meaning than a change in job title.",
+        "roleB": "Look for a change from publishing routine assets to coordinating releases, documenting customer impact or owning shared hosting records. If you want platform responsibility, check when juniors can observe a real release review and prepare verification evidence.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The update went out and only one page looks healthy",
+    "summary": "A simulated public reservation site release shows how to handle a service problem and an account notification without joining unrelated evidence.",
+    "triggerLabel": "What the team sees: ",
+    "triggerBody": "The new reservation release went live this morning. A home-page availability report is green, an existing reservation check shows an HTTP 502, and an administrator notice refers to a role update in the release interval.",
+    "triggerCaveat": "HTTP 502 describes an invalid upstream response from the gateway's perspective. It does not identify the cause in this case. The identity notice has its own source and approval requirements.",
+    "rows": [
+      {
+        "stage": "Finish the account assessment",
+        "roleLabel": "Information Security Analyst",
+        "tone": "roleA",
+        "verifiedFacts": "An identity record confirms a role update in the release window. The approved release ticket lists a content and hosting change.",
+        "openGaps": "The owner has not supplied an approval for the account role update. The website error does not explain why the permission changed.",
+        "actionAndApproval": "Attach the identity record and release scope to the case. The incident lead decides disposition. If the identity owner approves a change, the authorized identity operator records execution."
+      },
+      {
+        "stage": "Restore the reservation flow",
+        "roleLabel": "Web Administrator",
+        "tone": "roleB",
+        "verifiedFacts": "The homepage check passed, but the existing reservation journey failed in the same release window. The release checklist says the journey is required.",
+        "openGaps": "The web report does not establish which upstream component failed or whether the previous release will pass after restoration.",
+        "actionAndApproval": "Recommend a hold and give the release owner the recorded results. The owner can approve rollback under the plan, and the authorized deployment operator records it. Retest the reservation flow before accepting."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Close on the correct evidence",
+    "recoveryAcceptanceCriteria": "The release owner signs off after the required reservation journey works and the completion record uses the intended release ID. A new source may close the identity question later. Record the account decision separately and keep the service ticket linked as context. If restoration leaves the reservation action broken, keep the release open and give the operator the failed check reference.",
+    "defenseLayerNote": "A change ticket provides shared context about what was approved. The service team can act on a failed customer check before security reaches its separate conclusion about an administrator's activity."
+  },
+  "payAndCerts": {
+    "title": "Read the pay scope and the job's actual coverage",
+    "summary": "Compare someone who examines identity evidence with someone who can defer an incomplete web release. The occupation rows offer context. The pay structure and hours in a specific offer tell you how the employer values those duties.",
+    "salaryHeading": "National wages and a first-job budget",
+    "salaryBody": "The upper quartile of the broad computer-occupations row exceeds the analyst median. In May 2025, U.S. BLS OEWS annual wages at the 10th, 25th, 50th, 75th and 90th percentiles were $75,090, $97,810, $129,180, $163,500 and $199,850 for Information Security Analysts, SOC 15-1212. Computer Occupations, All Other, SOC 15-1299, recorded $55,940, $79,370, $116,580, $157,500 and $188,470. Web Administrators, O*NET 15-1299.01, is one job profile in that residual group. The national period and annual units match, but the program does not provide a separate web administrator row, so the difference between the medians does not measure a wage gap between these two titles. OEWS is straight-time gross pay for covered employees, excluding overtime premiums and benefits.\n\nFor analyst jobs, total compensation can include an ordinary salary or hourly rate and separate coverage terms for nights, weekends and calls. A website team may treat scheduled releases as ordinary salaried work, offer paid shifts, or specify eligible overtime or contractor callout terms. In state government, the grade and published salary schedule set a framework, and vacancies differ in entry placement. Check whether a web support job pays for website publishing or has additional responsibility for production availability. A security job grade can distinguish collecting source records from recommending an incident disposition. Treat contingent pay according to the signed offer and overtime eligibility.\n\nFor a same-city, same-grade comparison, list annual base, guaranteed supplements, hours of scheduled coverage, benefits and discretionary compensation on separate lines. For a degree route, include ordinary expenses, net tuition after grants, borrowing costs, and income forgone while in school. For paid web support or IT support, count early earnings and budget for part-time study and a realistic interval before qualifying for your target job. Compare accumulated cash and unpaid debt at year five. Check the employer's education and experience rules before assuming a later promotion offsets an extra year of school.",
+    "certs": [
+      {
+        "name": "CompTIA Security+",
+        "officialScope": "CompTIA's Security+ covers foundational cybersecurity knowledge and skills.",
+        "workplaceBoundary": "It can show familiarity with security terminology and baseline duties. The employer gives permission to use case records or take a production action.",
+        "verificationTips": "Compare the current credential requirements and the actual posting. If the team wants writing and source review, prepare a case memo as well.",
+        "officialLinks": [
+          {
+            "label": "CompTIA Security+ credential guide",
+            "href": "https://comptiacdn.azureedge.net/webcontent/docs/default-source/public-documents/security-701-certification-guide_oct-final-%281%29.pdf"
+          }
+        ]
+      },
+      {
+        "name": "Azure Administrator Associate",
+        "officialScope": "Microsoft describes this credential around operating Azure environments, including compute, networking, storage, identity and governance.",
+        "workplaceBoundary": "It fits a hosting-facing vacancy that uses Azure. An editorial web job may place more weight on content workflows, accessibility or the platform it operates.",
+        "verificationTips": "Compare actual hosting duties and permissions with tested skills before paying for preparation.",
+        "officialLinks": [
+          {
+            "label": "Microsoft Azure Administrator Associate credential",
+            "href": "https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/"
+          }
+        ]
+      },
+      {
+        "name": "State job qualifications",
+        "officialScope": "Texas publishes Web Administrator levels. California state examples place Web Administrator duties within distinct information technology classes.",
+        "workplaceBoundary": "These are samples of public employment selection and grade. A state job class does not grant authority over another employer's production site, and platform control remains a separately assigned permission.",
+        "verificationTips": "Find the specific class and duty statement, check education or experience substitutions, and identify what the team lets someone at that level approve.",
+        "officialLinks": [
+          {
+            "label": "Texas Web Administrator public classification",
+            "href": "https://hr.sao.texas.gov/Compensation/JobDescriptions/0970.pdf"
+          },
+          {
+            "label": "California Franchise Tax Board Web Administrator posting",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=511229"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the working terms",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Coverage",
+        "question": "Who answers a failed checkout after a late release, and what does the offer say about compensation for that responsibility?"
+      },
+      {
+        "label": "Access",
+        "question": "Can I read the case evidence or release verification record, and who approves a production identity or platform action?"
+      },
+      {
+        "label": "Experience",
+        "question": "Which artifact from supervised work would count toward promotion at this employer, and who reviews it?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare proof of skill with the week you can sustain",
+    "summary": "An applicant can enjoy web work and dislike an unpredictable publication calendar. Someone who is comfortable with night coverage can still need practice preserving the difference between a record and a conclusion.",
+    "skillsHeading": "Show your work",
+    "skillsOptions": [
+      {
+        "id": "preserve-source-scope",
+        "track": "roleA",
+        "label": "Preserve source scope",
+        "summary": "Describe the account or permission, record owner, timestamp, and the evidence still required for a decision.",
+        "interviewQuestions": [
+          "Can I see an example of how an ambiguous alert is documented across shifts?"
+        ]
+      },
+      {
+        "id": "write-an-acceptance-requirement",
+        "track": "roleB",
+        "label": "Write an acceptance requirement",
+        "summary": "Define which visitor action must work and what record will prove it after a change.",
+        "interviewQuestions": [
+          "Who sets the required checks for a release, including any transaction or accessibility check?"
+        ]
+      },
+      {
+        "id": "communicate-a-release-hold",
+        "track": "roleB",
+        "label": "Communicate a release hold",
+        "summary": "Tell the business which service works, which failed, what decision is required and when the next evidence arrives.",
+        "interviewQuestions": [
+          "Would a junior web administrator draft the status message or monitor a dashboard until someone else owns the issue?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Check the conditions",
+    "conditionsOptions": [
+      {
+        "id": "unresolved-findings",
+        "track": "roleA",
+        "label": "Unresolved findings",
+        "summary": "Decide whether you can leave a case open with a precise follow-up while the rest of the queue keeps moving.",
+        "interviewQuestions": [
+          "Who owns the open evidence request when my coverage window ends?"
+        ]
+      },
+      {
+        "id": "outside-hours-changes",
+        "track": "roleB",
+        "label": "Outside-hours changes",
+        "summary": "Check how often a release is scheduled when visitors are away and whether a backup operator is on call.",
+        "interviewQuestions": [
+          "Could I see a sample release and backup coverage calendar?"
+        ]
+      },
+      {
+        "id": "stakeholder-pressure",
+        "track": "roleB",
+        "label": "Stakeholder pressure",
+        "summary": "Expect feedback from content owners, support and engineering when a deadline conflicts with a failed visitor task.",
+        "interviewQuestions": [
+          "Who has authority to hold a release when the published deadline is close?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which outcome would I need to own to progress beyond my first grade?"
+    ],
+    "crossTrackNote": "Use the skill notes to choose a work example and the conditions list to choose an interview question.",
+    "offlinePrintHint": "Bring both lines of evidence to interviews."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a checkout release record",
+    "summary": "Pick one track and set a five-minute timer. Spend one minute reading the desk inputs, three drafting, and one checking the note. All records below are simulated. The public sources explain how to read the underlying types of records. Complete the exercise on paper.",
+    "publicLinks": [
+      {
+        "label": "Microsoft Entra audit log overview",
+        "href": "https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-audit-logs"
+      },
+      {
+        "label": "RFC 9110, HTTP status semantics",
+        "href": "https://www.rfc-editor.org/rfc/rfc9110.html#name-502-bad-gateway"
+      },
+      {
+        "label": "Azure App Service deployment slots",
+        "href": "https://learn.microsoft.com/en-us/azure/app-service/deploy-staging-slots"
+      }
+    ],
+    "factSummary": "W-18 is a simulated reservation website release. The calendar and records use local time. Release R78 was approved for content and hosting work beginning at 15:00. The required customer journey must succeed before the release owner accepts R78. The duty chart assigns security and service decisions to different roles.\n\nIdentity rows: I1 records that account OP7 received a site publisher role at 15:04. I2 is the R78 approval for content and hosting. It does not mention a role change. The incident lead assigns the disposition after consulting the identity owner. The identity owner approves any corrective access change and the identity administrator executes it.\n\nService rows: W1 at 15:06 records homepage HTTP 200. W2 at 15:08 records reservation confirmation HTTP 502. The release owner decides whether to hold or restore, and the deployment operator performs authorized actions and returns verification records.",
+    "taskA": {
+      "title": "Draft the incident disposition request",
+      "instruction": "Include W-18, the two identity references and their scope, the missing source you need and who decides. State what the website failure can establish about OP7."
+    },
+    "taskB": {
+      "title": "Draft the release hold notice",
+      "instruction": "Include W-18, the two status checks and what each can establish. Recommend a release status, name who approves and executes any restoration, and describe the evidence needed to accept the release."
+    },
+    "rubricTitle": "Check the artifact for your track",
+    "rubricPassRule": "Check both Common items and both items for your chosen track.",
+    "rubricItems": [
+      "Common: Name W-18 and keep the account change separate from the service symptom.",
+      "Common: Name the missing evidence and its responsible owner.",
+      "Track A: Cite I1 with its recorded time and compare its role change with the scope of I2.",
+      "Track A: Separate incident disposition, access approval, and execution.",
+      "Track B: Cite W1 and W2 with both status codes and state the hold decision.",
+      "Track B: Name the release owner and operator and the check that unlocks acceptance."
+    ],
+    "sampleAnswerA": "W-18 security. I1 shows OP7 received the site publisher role at 15:04. I2 approves content and hosting work for R78 beginning at 15:00 but leaves authorization for OP7 unresolved. Request the role approval from the identity owner and send both references to the incident lead to decide disposition. W2 establishes a recorded service failure and says nothing about OP7's authorization or causing it. Any corrective access action requires the identity owner's approval and execution by the identity administrator.",
+    "sampleAnswerB": "W-18 web release. W1 records homepage 200 at 15:06. W2 records reservation confirmation 502 at 15:08. Keep R78 on hold because the required reservation journey failed. The account event is a separate issue. Ask the release owner to record the hold or approve restoration. The authorized deployment operator makes any approved change and supplies a new report showing that reservation confirmation passes on the intended release. Until then, a working homepage is insufficient evidence for acceptance.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "thirtyDayPlugin": {
+    "badge": "Portfolio practice",
+    "title": "Build a small portfolio around one work product",
+    "summary": "Each track uses invented records and public reference material. Choose four pieces that someone can review without signing into your employer's systems.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Security case records",
+        "badge": "Analysis",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the Entra audit overview to design a record index with actor, target, event, and authorization source. Populate it with six invented entries. A reader should be able to identify at least one case where context lives in another record."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the Sentinel incident documentation to prepare a one-page case timeline from two invented data sources. Include an entry whose time zone is unknown and show how uncertainty changes what can be concluded."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use NIST incident guidance to write a decision request with an observation, a competing interpretation and a verification owner. Write two versions for a reviewer and for a business owner and preserve the same source facts in both."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a reviewer checklist and apply it to two versions of your own case. Identify the evidence that justifies reopening a disposition versus adding context to an existing one. Document the choice in an audit trail."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Website release records",
+        "badge": "Operations",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the App Service staging and release documentation to sketch a visitor-facing website release workflow using two labeled slots. Attach a separate approval line and a list of which customer journeys must be confirmed."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use RFC 9110 to build a printed status reference showing one success and two unsuccessful outcomes for synthetic site examples. Explain why an individual response describes one request and leaves wider website health open."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a publishing acceptance sheet for an imaginary public services site. Include document owner, approved revision, expected link destination and a separate accessibility review field. Ask a classmate to flag an example where publication should wait."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a post-release evidence summary with one passing smoke check, a failed reservation journey and a status note for a business owner. Add a second summary after a simulated authorized recovery and preserve the previous evidence."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use the tool that answers your current question, or read the individual role profile.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest exploration",
+        "meta": "60 questions",
+        "tone": "accent",
+        "title": "Holland Career Interest Test",
+        "description": "Explore whether ownership of evidence or visitor experience holds more interest.",
+        "purposeHint": "Use when deciding what kind of work to explore.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work-style exploration",
+        "meta": "94 questions",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Think through planned changes, interrupts and the schedule you want.",
+        "purposeHint": "Use to compare working conditions.",
+        "ctaLabel": "Explore work preferences",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare careers",
+        "meta": "Two careers",
+        "tone": "roleA",
+        "title": "Career Comparison",
+        "description": "Compare either role with another job from your shortlist.",
+        "purposeHint": "Use if you have two more titles to review.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview preparation",
+        "meta": "Worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Record an interview question about approval authority and one about coverage.",
+        "purposeHint": "Use when booking an interview.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the two occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Information Security Analyst",
+        "href": "/en/career/jobs/information-security-analysts"
+      },
+      {
+        "label": "Web Administrator",
+        "href": "/en/career/jobs/web-administrators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "does-the-webmaster-own-website-cybersecurity",
+      "question": "Does the webmaster own website cybersecurity?",
+      "answer": "A web administrator can maintain safeguards within the team's platform authority. A security analyst looks at evidence across the assigned security scope. In some employers a webmaster primarily maintains content, reviews accessibility, and handles approvals. Elsewhere the post has a hosting and release responsibility. Check who investigates a privileged-access event and who changes a production service when an issue crosses those boundaries."
+    },
+    {
+      "id": "which-offer-would-pay-more-for-availability-or-security-work",
+      "question": "Which offer would pay more for availability or security work?",
+      "answer": "A web release role should specify base pay and any release window or callback pay. A security monitoring role should specify base pay and guaranteed shift terms. The next grade may reflect ownership of release health and change communication in one role, and the business consequences of disposition and control review in the other. Look for duties that let juniors write or verify the real artifact. Forwarding outages or publishing a prewritten status may give little practice in either lane. In the same city and grade, compare annual guaranteed amounts, target bonus separately, expected coverage, paid time off and benefit cost. Use the signed offer for the written split and schedule."
+    },
+    {
+      "id": "can-a-content-publisher-become-a-web-administrator",
+      "question": "Can a content publisher become a web administrator?",
+      "answer": "A publisher who has handled a CMS, approved asset versions and accessibility checks can use those records to pursue the content side of web administration. For platform operations, add evidence of release verification, content delivery records, and how you recognized a symptom beyond the team's authority. A move into security analysis requires a different proof point: a clear source trail, a defensible interpretation, and a review owner. Pick the destination before signing up for certification preparation."
+    },
+    {
+      "id": "do-the-jobs-require-a-professional-license",
+      "question": "Do the jobs require a professional license?",
+      "answer": "For the internal website and digital security duties described here, start with the employer's class specification, preparation requirements and delegated access. The Texas Web Administrator description and California state samples show public hiring classes, not an occupational authorization to run any organization's services. Vendor or industry credentials can signal skills. The approval to be on the publishing rota, release changes, or change someone else's access is delegated through the specific workplace."
+    },
+    {
+      "id": "what-can-automation-or-ai-handle-in-2026",
+      "question": "What can automation or AI handle in 2026?",
+      "answer": "Sentinel can generate a summary for a provisioned Security Copilot workflow, and web monitoring tools gather request and service metrics. A draft summary can help sort records, and a dashboard can show which check ran. The analyst still verifies the underlying account evidence and the incident lead decides classification. The web administrator still checks which customer path and release produced the measured outcome. The release owner can require a different verification when an indicator covers only a homepage."
+    },
+    {
+      "id": "can-i-choose-remote-work-to-avoid-incident-pressure",
+      "question": "Can I choose remote work to avoid incident pressure?",
+      "answer": "A content-focused website role may have predictable office hours, while a platform role may have service windows from home. A remote analyst can still monitor a time-sensitive queue. Ask for the required coverage blocks and the team that takes an urgent decision outside your workday. Distinguish a role's permission to work remotely from how often you have to respond, and whether someone can relieve you after a difficult shift."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-and-pay",
+      "title": "Occupations and pay",
+      "links": [
+        {
+          "label": "O*NET Information Security Analysts",
+          "href": "https://www.onetonline.org/link/summary/15-1212.00"
+        },
+        {
+          "label": "O*NET Web Administrators",
+          "href": "https://www.onetonline.org/link/details/15-1299.01"
+        },
+        {
+          "label": "BLS Information Security Analysts overview",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm"
+        },
+        {
+          "label": "OEWS May 2025 analyst occupation",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=150000&measure=01&occupation=151212&year=2025"
+        },
+        {
+          "label": "OEWS May 2025 Computer Occupations, All Other",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=150000&measure=01&occupation=151299&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS survey methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "Federal Student Aid net cost",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        },
+        {
+          "label": "U.S. Department of Labor overtime",
+          "href": "https://www.dol.gov/agencies/whd/overtime"
+        }
+      ]
+    },
+    {
+      "id": "job-samples-and-qualifications",
+      "title": "Job samples and qualifications",
+      "links": [
+        {
+          "label": "Texas Web Administrator public classification",
+          "href": "https://hr.sao.texas.gov/Compensation/JobDescriptions/0970.pdf"
+        },
+        {
+          "label": "California Franchise Tax Board Web Administrator posting",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=511229"
+        },
+        {
+          "label": "California Department of Insurance Web Administrator posting",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=538231"
+        },
+        {
+          "label": "California Highway Patrol Assistant Web Administrator posting",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=537486"
+        },
+        {
+          "label": "CompTIA Security+ credential guide",
+          "href": "https://comptiacdn.azureedge.net/webcontent/docs/default-source/public-documents/security-701-certification-guide_oct-final-%281%29.pdf"
+        },
+        {
+          "label": "Microsoft Azure Administrator Associate credential",
+          "href": "https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/"
+        }
+      ]
+    },
+    {
+      "id": "source-records-and-workflow",
+      "title": "Source records and workflow",
+      "links": [
+        {
+          "label": "Microsoft Sentinel incident investigation",
+          "href": "https://learn.microsoft.com/en-us/azure/sentinel/incident-investigation"
+        },
+        {
+          "label": "Microsoft Entra audit log overview",
+          "href": "https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-audit-logs"
+        },
+        {
+          "label": "Azure App Service deployment slots",
+          "href": "https://learn.microsoft.com/en-us/azure/app-service/deploy-staging-slots"
+        },
+        {
+          "label": "Azure App Service monitoring",
+          "href": "https://learn.microsoft.com/en-us/azure/app-service/monitor-app-service"
+        },
+        {
+          "label": "RFC 9110, HTTP status semantics",
+          "href": "https://www.rfc-editor.org/rfc/rfc9110.html#name-502-bad-gateway"
+        },
+        {
+          "label": "Microsoft Sentinel Security Copilot incident summaries",
+          "href": "https://learn.microsoft.com/en-us/azure/sentinel/sentinel-security-copilot-incident-summary"
+        },
+        {
+          "label": "NIST SP 800-61 Revision 3 incident-response guidance",
+          "href": "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,707 @@
+{
+  "pairId": "computer-systems-analysts-vs-information-security-analysts",
+  "locale": "en",
+  "title": "Computer Systems Analysts vs. Information Security Analysts: Test the Release or Evaluate Its Security Evidence?",
+  "shortTitle": "Computer Systems Analysts vs. Information Security Analysts",
+  "description": "Compare systems analysis, security operations and risk work through a release decision, May 2025 wages and a safe five-minute paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "An employee can finally see whether their request was approved. Then the release team learns that a security review still has an open question about who else can see it. A computer systems analyst checks that each intended employee or manager can finish their task. An information security analyst examines the evidence for the protective boundary and records what remains unknown. Explore systems analysis if you want to translate business needs into testable behavior. Explore security analysis if you want to review evidence under uncertainty, weigh risks and write a defensible recommendation. Ask whether a security opening focuses on incident triage, assurance or both.",
+    "roleA": {
+      "badgeTitle": "Computer Systems Analysts",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Business Systems Analyst, Applications Analyst, IT Systems Analyst",
+      "keywords": "Business Systems Analyst · Azure DevOps · user acceptance testing"
+    },
+    "roleB": {
+      "badgeTitle": "Information Security Analysts",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Information Security Analyst, Security Analyst, SOC Analyst in the California example",
+      "keywords": "SOC · SIEM · incident triage · NIST CSF 2.0"
+    },
+    "interviewBoundaryTitle": "Ask what you are expected to sign or submit",
+    "interviewBoundaryQuestions": [
+      "Which workflow results would I collect in user acceptance testing and who can accept an exception?",
+      "Does the security analyst own evidence triage, control review or risk recommendation, and who decides whether to release?"
+    ],
+    "riasecBoundaryNote": "Holland ICR and CIR describe occupational interests. Consider how comfortable you are clarifying business needs or reporting security uncertainty. Neither badge establishes suitability for access or approval authority."
+  },
+  "topology": {
+    "title": "Put the workflow result beside the security record",
+    "summary": "The same release packet can contain a valid acceptance test and an unresolved security question. A shared version and scope allow the two owners to compare their evidence before signing the right decision.",
+    "ariaLabel": "Three steps for each job and two handoffs between them.",
+    "leftZoneTitle": "Computer Systems Analysts",
+    "leftSteps": [
+      {
+        "title": "Map the workflow",
+        "detail": "Identify employees, managers and their permitted business tasks."
+      },
+      {
+        "title": "Write tests",
+        "detail": "Cover intended views, status changes and error outcomes."
+      },
+      {
+        "title": "Send acceptance evidence",
+        "detail": "Ask the product owner to sign the business behavior."
+      }
+    ],
+    "centerZoneTitle": "Release decision packet",
+    "upperBridge": {
+      "title": "Acceptance evidence",
+      "line1": "Expected roles and observations",
+      "line2": "Version and tested workflow"
+    },
+    "lowerBridge": {
+      "title": "Security assessment",
+      "line1": "Known scope and missing evidence",
+      "line2": "Recommendation and decision owner"
+    },
+    "rightZoneTitle": "Information Security Analysts",
+    "rightSteps": [
+      {
+        "title": "Review the evidence",
+        "detail": "State what is verified and which part is unresolved."
+      },
+      {
+        "title": "Assess the condition",
+        "detail": "Decide what evidence would narrow the question."
+      },
+      {
+        "title": "Escalate recommendation",
+        "detail": "Send the risk record to the designated authority."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Choose the work behind the word analyst",
+    "summary": "The same project can need both lines of evidence. Some security assignments are defensive shift work, others focus on planned control assurance or governance. Systems teams can sit on a rollout calendar or support an established service.",
+    "roleAColumn": "Computer Systems Analysts",
+    "roleBColumn": "Information Security Analysts",
+    "expandButtonLabel": "Show Review and authorization, Judgment under pressure, Next responsibility",
+    "collapseButtonLabel": "Hide Review and authorization, Judgment under pressure, Next responsibility",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "Deliverable",
+        "roleA": "A clear workflow definition, traceable tests and a written handoff that shows what users can do. A decision owner can see which conditions are met, what was excluded and which results are unresolved.",
+        "roleB": "A security evidence summary, risk or incident triage record, and a recommendation tied to the scope investigated. A reviewer can distinguish observed signals, corroborated findings and remaining uncertainty.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "Markets and teams",
+        "roleA": "Application operations, implementation consultancies and business process modernization. New launches add requirements workshops, user training and release coordination. Established programs may need incremental workflow and integration changes.",
+        "roleB": "Security operations centers, internal assurance programs and advisory teams. A SOC assignment can emphasize triage and handoff, while a control role tracks design, evidence and remediation commitments in a different rhythm.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "Tools and materials",
+        "roleA": "Azure DevOps work items, process maps and user acceptance testing records. Named use cases connect permitted business behavior to examples, constraints and evidence from the correct build.",
+        "roleB": "A security information and event management system (SIEM) or a tool such as Microsoft Defender XDR, plus a scope note, chronology and governance references. NIST CSF 2.0 can supply a structure for describing desired outcomes.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "Work environment and trade-offs",
+        "roleA": "Reopen decisions when business units disagree or a permission requirement changes just before release. Meeting load and deadlines may compete with focus time. Ask what a cutover actually requires.",
+        "roleB": "Defensive operations can have nights and holidays, as one California tax-agency vacancy illustrates. Review and assurance work can instead be planned around controls and deadlines. Alert ambiguity and handoff under pressure are distinct costs.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "Entry experience",
+        "roleA": "Support, QA or domain operations can supply evidence for business analysis if you can show a policy or user need changed a concrete test. Learn application and interface basics so technical partners can use your work.",
+        "roleB": "Supervised IT support, administration or control assessment can supply adjacent experience. Be able to write a timeline and say which information would corroborate a finding before an employer assigns greater responsibility.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "Review and authorization",
+        "roleA": "A product or process owner accepts business behavior. The analyst tests what was agreed, records gaps and supplies a recommendation to the release decision-maker.",
+        "roleB": "The analyst documents and escalates. Named security decision-makers own risk dispositions, a release owner approves the release, and a person with the assigned authority carries out any approved change.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "Judgment under pressure",
+        "roleA": "A plausible screen result can be misleading if the wrong role, version or conditions were used. Keep an observable baseline and a test for the exception with the most impact on users.",
+        "roleB": "A correlated cluster can be a useful queue entry while the scope remains unknown. Use the underlying evidence and time boundary to decide whether the escalation needs an incident owner or further review.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "Next responsibility",
+        "roleA": "Advance toward integration, implementation leadership or service ownership with evidence you can handle a disputed requirement and validate it through a release.",
+        "roleB": "Explore incident coordination, security engineering or control assurance. Portfolio evidence should match the track: a defensible incident record, a control evidence review or a governance decision.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One personnel portal, two release decisions",
+    "summary": "In a simulated U.S. employer, a new portal shows request status for workers and managers. Acceptance and security reviews share a release packet but use different evidence to sign their findings.",
+    "triggerLabel": "Why the release is still open: ",
+    "triggerBody": "A user test shows the expected status for the intended employee. The security queue contains correlated notices from the review window. Available evidence leaves whether other viewers were affected unresolved.",
+    "triggerCaveat": "The setup is a paper review. The owner assignments below apply to this case, and NIST guidance does not automatically assign those roles to specific employees.",
+    "rows": [
+      {
+        "stage": "Verify the service",
+        "roleLabel": "Computer Systems Analysts",
+        "tone": "roleA",
+        "verifiedFacts": "The expected employee workflow passed in the identified build. The analyst can trace the intended views and their expected outcomes.",
+        "openGaps": "The product owner must decide what work is eligible for acceptance if the other views have incomplete evidence. The successful case stops at the scenario actually tested.",
+        "actionAndApproval": "The analyst submits the traceability note. The product owner signs acceptance only for the verified business workflow and sends any missing scope to the release owner."
+      },
+      {
+        "stage": "Verify the control evidence",
+        "roleLabel": "Information Security Analysts",
+        "tone": "roleB",
+        "verifiedFacts": "Several paper notices share a case reference. The notices are leads that can be compared against the documented scope.",
+        "openGaps": "The security evidence owner still needs independent confirmation of the viewers or records involved. Correlation alone cannot resolve actual exposure.",
+        "actionAndApproval": "The security analyst submits an evidence and unknowns record to the security lead. The lead accepts the risk recommendation for escalation. The release owner decides the release, and the named engineer executes an approved rollout."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes the release review",
+    "recoveryAcceptanceCriteria": "Verify intended workflow behavior on the same build, document the security evidence scope and remaining gaps, and record the risk disposition from the assigned authority. The release owner must see both decisions before authorizing the planned rollout. Any authorized executor receives the same build and scope references.",
+    "defenseLayerNote": "A test pass belongs to the case that ran. A security report belongs to its evidence window. Keeping both limits visible makes it possible to reopen just the decision affected by new information."
+  },
+  "payAndCerts": {
+    "title": "Pay, work schedule and security qualifications",
+    "summary": "Across the U.S., employers set job qualifications for these occupational titles. A nationwide occupational license is not the entry route for these roles. Relevant degrees, supervised experience and vendor or professional credentials can support an application. Authority to accept business behavior, approve a controlled change or execute it comes from the organization’s documented assignment. Public-service class eligibility has its own process. A security analyst can work in operations or assurance. An employer may value a security credential for a particular assignment, while hiring and approval remain separate decisions.",
+    "salaryHeading": "May 2025 U.S. wage percentiles and two state examples",
+    "salaryBody": "Information security analysts have the higher national median, yet systems analysts at the 75th percentile earned $134,110, above the security analyst median of $129,180. California’s 10th percentile even runs in the opposite order from its medians. For May 2025, the five annual USD points (10th, 25th, 50th, 75th and 90th) were $67,340, $82,860, $105,850, $134,110, $167,710 for computer systems analysts (15-1211) and $75,090, $97,810, $129,180, $163,500, $199,850 for information security analysts (15-1212). These are two detailed occupations in the same national employee survey, May 2025 period and annual unit. The $23,330 national median difference is an occupational statistic, leaving same-city job-level pay unresolved. OEWS measures straight-time gross wages of covered employees. It leaves out self-employment, overtime premiums, shift differentials and employer benefit costs. It includes some forms of incentive pay under its wage definition. Percentiles describe a distribution, with no assignment to junior or senior levels.\n\nIn the same May 2025 state tables, California annual medians were $127,720 and $138,570 and New York medians were $109,610 and $134,660, in the same occupation order. California and New York estimates cover all surveyed employers in each state. A particular security vacancy still has its own level and salary schedule. The California Air Resources Board listed its Information Security Analyst as an IT Specialist II position at $8,625 to $11,557 monthly. The posting describes endpoint security and names a classification minimum for new state hires. Its published range excludes the 2025 Personal Leave Program adjustment: 3% less pay in exchange for five hours of leave credit each month. A separate Franchise Tax Board Tier 1 SOC posting shows that a different classification can carry an overnight schedule. The New York State Insurance Fund advertised an Albany Business Systems Analyst 1/trainee opening at $56,183 to $88,970 annually. Its NY HELPS route verifies qualifying experience and permits degree substitutions for some of it. The bulletin lists the bottom of the range for new state hires. The public pay examples have different levels and appointment rules. Break out base, documented shift differential, standby or overtime terms and bonus criteria. A public security pay range may use class steps. A private security operations offer can add coverage obligations, while a systems analyst position can involve go-live work outside regular hours.\n\nCompare a four-year degree with a paid bridge through technical support, internal assurance or a junior operations role. Track how long supervised work pays at the bridge level, when a certificate becomes useful, and whether an employer reimburses it. Estimating take-home cash is a separate task from comparing an analyst and a security headline median. Calculate net education cost from tuition, required fees and materials minus grants and scholarships. Track loans and their interest separately, alongside hours that you can earn through study. By year five, total actual cash received, tuition paid and debt service using your own dates. A paid bridge can bring wages in earlier; a slower route can still be worth it when it leads to a better-matched role. Normalize written offers to the same full-time equivalent, then list overtime and standby terms, variable pay, insurance and commuting separately.",
+    "certs": [
+      {
+        "name": "IIBA Entry Certificate in Business Analysis",
+        "officialScope": "IIBA’s ECBA covers foundational business analysis. The issuer lists no specific prerequisites to sit for the exam, with agreement to its professional and certification terms required.",
+        "workplaceBoundary": "An optional application signal. A hiring team may prefer evidence that a user need changed an actual test and that you kept the decision trail.",
+        "verificationTips": "Compare the current exam scope with the level in the posting and measure the value against a short artifact review.",
+        "officialLinks": [
+          {
+            "label": "IIBA: ECBA examination and eligibility",
+            "href": "https://www.iiba.org/business-analysis-certifications/certification-faq/",
+            "note": "IIBA lists no specific eligibility prerequisites to sit for the exam and requires attesting to its terms."
+          }
+        ]
+      },
+      {
+        "name": "ISC2 Systems Security Certified Practitioner (SSCP)",
+        "officialScope": "ISC2 describes relevant verified experience for certification and an Associate of ISC2 path for exam passers who still need to complete that experience.",
+        "workplaceBoundary": "Signals security operations knowledge and experience under issuer rules. The employer assigns access, review responsibility and the authority to approve action.",
+        "verificationTips": "Read the current experience domains and ask whether the employer requires the credential, prefers it or cares more about a documented work sample.",
+        "officialLinks": [
+          {
+            "label": "ISC2: SSCP experience requirements",
+            "href": "https://www.isc2.org/certifications/sscp/sscp-prerequisite-pathway",
+            "note": "Experience requirements and Associate of ISC2 path after passing without required experience."
+          }
+        ]
+      },
+      {
+        "name": "Hiring eligibility and delegated risk authority",
+        "officialScope": "New York’s sample business systems vacancy uses a NY HELPS entry path. California’s security vacancy uses the IT Specialist II class and its qualification standard. California lists an IT Specialist II pathway through prior state class service, or experience that includes a lead or expert year. Its degree substitutions apply to the general experience component.",
+        "workplaceBoundary": "Employment criteria qualify candidates for a job. Security escalation, risk disposition and release authority arise through defined assignments and approvals.",
+        "verificationTips": "Confirm the exact posting’s experience and coverage obligations and who accepts residual release risk.",
+        "officialLinks": [
+          {
+            "label": "New York State Insurance Fund: Business Systems Analyst 1/Trainee 1/2",
+            "href": "https://yi.statejobs.ny.gov/employees/vacancyDetailsPrint.cfm?id=229581",
+            "note": "2026 Albany posting. See duties, NY HELPS qualifications, salary and starting step."
+          },
+          {
+            "label": "CalCareers: Information Technology Specialist II",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=5591",
+            "note": "See Minimum Qualifications and the route’s eligibility conditions."
+          },
+          {
+            "label": "California Air Resources Board: Information Security Analyst",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=540641",
+            "note": "IT Specialist II. December 3, 2026 filing deadline. See endpoint security work, tool scope and pay."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Two questions about coverage and decisions",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Coverage",
+        "question": "When do service incidents and release reviews move onto nights or holidays, and how is that work scheduled?"
+      },
+      {
+        "label": "Risk decision",
+        "question": "Who signs an unresolved risk decision and who records the evidence used to approve it?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Four weeks of service and defensive security documents",
+    "summary": "Plan a simulated community program enrollment service on paper. Use the public documents below as references. Invent records and evidence summaries; the artifacts require only reading, writing and review.",
+    "tracks": [
+      {
+        "id": "systems-analysis",
+        "title": "Computer Systems Analysts",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use Digital.gov’s journey-mapping guide to draw an enrollment journey with a clerk and a participant. Include a delayed response and two handoffs. A reader should be able to identify a point where the participant might stop and the owner who can address it."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use U.S. Web Design System form guidance to sketch a status update and two error messages on paper. Re-read it against three simulated user needs. A reader should identify the next permitted action from each message."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the Azure DevOps requirements traceability guide to draft a six-row acceptance ledger. Keep the service requirement and outcome in different columns. Change a user role description and identify the two cases that need another review."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the Digital Services Playbook’s whole-experience and accountable-owner checklists to write a launch recommendation. Show what staff have accepted, a user communication issue and the owner who can approve the remaining risk."
+          }
+        ]
+      },
+      {
+        "id": "information-security-analysts",
+        "title": "Information Security Analysts",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use NIST CSF 2.0 to map five invented evidence statements to Govern, Detect or Respond outcomes. Document the coverage boundary for each row and leave one blank when nothing supports the outcome. A reviewer should reproduce the mapping from the statements."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use NIST SP 1301 to create a current and target profile for two selected outcomes at the imagined service. Produce a one-page priority sheet with a gap, proposed owner, verified evidence and a review date for each entry."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use NIST SP 800-61 Rev. 3 to draft a communication handoff for a simulated case. Include a chronology, confirmed facts, outstanding questions, responsible party and next update. Ask a reviewer to mark each inference and check its evidence."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use Microsoft’s Defender XDR incidents and alerts documentation for a paper grouping review. Invent four notice summaries. Record grouping by case label, where evidence might overlap and what remains unresolved. Deliver an escalation summary that never turns correlated records into a confirmed impact count."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check fit for release reviews or defensive analysis",
+    "summary": "Treat skills as things you can show and working conditions as things you have to live with. A strong paper review does not settle the question of night coverage.",
+    "skillsHeading": "Skills you can demonstrate",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "label": "Write an observable workflow test",
+        "summary": "Specify which role sees what status and what counts as a pass.",
+        "interviewQuestions": [
+          "How do analysts record the limits of user acceptance?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "skill-2",
+        "label": "Scope evidence before interpreting it",
+        "summary": "Write source, time and coverage for evidence statements. Separate the question from the inference you are tempted to make.",
+        "interviewQuestions": [
+          "What does a useful incident triage handoff look like here?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "skill-3",
+        "label": "Describe a named decision",
+        "summary": "Show which owner decides and when the record is reviewed again.",
+        "interviewQuestions": [
+          "Who signs the risk decision and who executes an approved release?"
+        ],
+        "track": "roleB"
+      }
+    ],
+    "conditionsHeading": "Working conditions you must be able to take",
+    "conditionsOptions": [
+      {
+        "id": "setting-1",
+        "label": "Handle late requirements changes",
+        "summary": "A change can reopen tests and require evidence before a planned rollout.",
+        "interviewQuestions": [
+          "Who can remove a feature or move the rollout if acceptance fails?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "setting-2",
+        "label": "Check rotation and handoffs",
+        "summary": "SOC schedules can include overnight work. Assurance assignments can have review deadlines and other interruptions.",
+        "interviewQuestions": [
+          "Who has first and second coverage, and how are pending questions transferred between shifts?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "setting-3",
+        "label": "Retain uncertainty in a fast review",
+        "summary": "The evidence may warrant more review without warranting an impact conclusion.",
+        "interviewQuestions": [
+          "Can the team record a risk as unresolved without declaring a case confirmed?"
+        ],
+        "track": "roleB"
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which person owns release approval?",
+      "Who sets the evidence coverage boundary?"
+    ],
+    "crossTrackNote": "One employer can place workflow review and control review in the same project. Check how the work, schedule and authority are assigned.",
+    "offlinePrintHint": "Save either the acceptance or evidence record along with the questions you would ask about initial responsibilities."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute exercise: write the release note",
+    "summary": "Choose one track. In five minutes write a paper acceptance note or security evidence summary. The service, notices and authority assignments are synthetic.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public source documents: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "NIST: Cybersecurity Framework 2.0",
+        "href": "https://www.nist.gov/publications/nist-cybersecurity-framework-csf-20",
+        "note": "See Detect and Respond outcomes."
+      },
+      {
+        "label": "Microsoft Learn: Azure DevOps requirements traceability",
+        "href": "https://learn.microsoft.com/en-us/azure/devops/pipelines/test/requirements-traceability?view=azure-devops",
+        "note": "See how to associate a workflow requirement with its test."
+      }
+    ],
+    "factSummaryHeading": "Offline case inputs: ",
+    "factSummary": "HR portal v4, paper review 15:00 Eastern. Three review notices, N1, N2 and N3. N1 and N2 share case C7. N3 is unlinked. The record does not establish affected employee count. The employee-view test observed the signed-in employee’s own request status, as required. A separate manager-view test is pending.\n\nThe evidence owner verifies missing scope. The product owner accepts user behavior, the security lead determines risk disposition, and the release owner approves rollout. The assigned release engineer executes an approved rollout.",
+    "factSummarySegments": [
+      {
+        "text": "HR portal v4, paper review 15:00 Eastern. Three review notices, N1, N2 and N3. N1 and N2 share case C7. N3 is unlinked. The record does not establish affected employee count. The employee-view test observed the signed-in employee’s own request status, as required. A separate manager-view test is pending."
+      },
+      {
+        "text": "\n\nThe evidence owner verifies missing scope. The product owner accepts user behavior, the security lead determines risk disposition, and the release owner approves rollout. The assigned release engineer executes an approved rollout."
+      }
+    ],
+    "taskA": {
+      "title": "Track A · Write acceptance evidence",
+      "instruction": "State the expected employee view and a pass outcome, classify the manager case, and name who accepts workflow and who can release."
+    },
+    "taskB": {
+      "title": "Track B · Write the triage note",
+      "instruction": "Give the count of notices in C7 without inferring how many events or people were affected. State what is unknown and who handles disposition."
+    },
+    "rubricTitle": "Self-check your work",
+    "rubricHeading": "Four checks for each track",
+    "rubricPassRule": "Choose one track. Pass all four checks for that track, two common and two for your chosen track.",
+    "rubricItems": [
+      "Common: State HR portal v4 at 15:00 Eastern and two of three notices in C7.",
+      "Common: Keep affected employee count unknown. Name the evidence owner, product owner, security lead, release owner and release engineer.",
+      "Track A: Give an observable employee-own-status result.",
+      "Track A: Keep the manager-view test pending.",
+      "Track B: Separate unlinked N3 from the two C7 notices.",
+      "Track B: Record that notice grouping alone cannot establish scope or impact."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "HR portal v4 at 15:00 Eastern has two of three notices in C7. The employee count is unknown, so the evidence owner must follow up. The employee-view test passes for the observed own-request status. The manager-view test stays pending. Send the result to the product owner for acceptance. The security lead records risk disposition and the release owner decides whether rollout can proceed. The assigned release engineer executes an approved rollout.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "At 15:00 Eastern for HR portal v4, two of three notices belong to C7, and N3 is unlinked. Grouping does not establish how many people were affected or the impact. Ask the evidence owner to verify missing scope and the security lead to determine risk disposition. The product owner accepts user behavior. The release owner approves any rollout, and the assigned release engineer carries it out after approval."
+  },
+  "tools": {
+    "title": "Find the work you want to try next",
+    "summary": "A broader shortlist can separate service, risk and operations jobs. Record the assignment and schedule in a way that you can verify at interview.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore whether investigating evidence or clarifying service activities sounds appealing.",
+        "purposeHint": "Use this when you are still choosing which kinds of activities to explore.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Compare interruption, uncertainty and user discussion with your work preferences.",
+        "purposeHint": "Use this when the real choice comes down to the way you work.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two career profiles",
+        "description": "Consider another security or systems role if the vacancy combines governance and operations.",
+        "purposeHint": "Use this when an adjacent title belongs on your shortlist.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Keep your next step",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Make an interview plan",
+        "description": "Record the rotation, expected artifact and decision owners you still need to confirm.",
+        "purposeHint": "Use this when you have a concrete claim or condition to verify.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read both career profiles",
+    "profileLinks": [
+      {
+        "label": "Computer Systems Analysts",
+        "href": "/en/career/jobs/computer-systems-analysts"
+      },
+      {
+        "label": "Information Security Analysts",
+        "href": "/en/career/jobs/information-security-analysts"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "path",
+      "question": "Should a systems analyst move straight into cybersecurity?",
+      "answer": "Start where your experience matches the assignment. Requirement traceability and process analysis can carry into control assurance. SOC work adds alert handling, evidence scope and shift handoffs. A portfolio of paper artifacts can help you find which work you enjoy, while a supervised assignment builds experience with real decisions."
+    },
+    {
+      "id": "same",
+      "question": "Do both roles work with permissions?",
+      "answer": "Yes, in different contexts. The systems analyst can specify which legitimate user role needs which view and how it should behave. The security analyst evaluates evidence of the protective boundary and raises uncertainty or observed deviations. A named policy owner decides permitted access."
+    },
+    {
+      "id": "shift",
+      "question": "Does an information security analyst always work nights?",
+      "answer": "No. Compare operations roles that support a wide coverage window with assignments in planned assurance or risk review. A published Tier 1 Franchise Tax Board example specified nights, weekends and holidays. Another organization’s rotation and premium terms depend on the actual assignment."
+    },
+    {
+      "id": "pay",
+      "question": "What makes two systems and security offers comparable?",
+      "answer": "Start with guaranteed base and work hours, then price bonus, scheduled shift pay and any standby agreement separately. Check whether responsibility for triage, an assurance program or cross-team release work maps to a specific grade. Avoid roles limited to queue forwarding or status updates if they provide no route into core review. For offers in a single city and level, normalize the workweek and compare bonus timing, benefits, paid leave and actual schedule."
+    },
+    {
+      "id": "automation",
+      "question": "What can defensive and testing tools automate in 2026?",
+      "answer": "Microsoft Defender XDR can correlate related alerts into incidents and present them for review. Azure DevOps can link requirements and test results. The security analyst still has to assess source coverage, impact and escalation from the evidence. The systems analyst still has to choose which behavior to test. A grouped incident or linked test does not convey release approval."
+    },
+    {
+      "id": "reports",
+      "question": "What should an analyst hand off when evidence is incomplete?",
+      "answer": "Give a bounded factual summary, the unresolved question, who can verify it and when the next update is due. Keep decisions assigned to their authorized owners. The release team then knows what can be accepted and what still requires a risk or evidence decision."
+    },
+    {
+      "id": "credential",
+      "question": "Will a security exam establish permission to handle live incidents?",
+      "answer": "No. A professional credential can be relevant to a role, and some have experience requirements. The employer assigns the actual field of work, training, access and escalation obligations. A candidate can demonstrate evidence reasoning on paper before working with sensitive systems."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "tasks",
+      "title": "Occupation duties and preparation",
+      "links": [
+        {
+          "label": "Computer Systems Analysts O*NET tasks",
+          "href": "https://www.onetonline.org/link/summary/15-1211.00#Tasks",
+          "note": "Tasks, related titles, work context and preparation."
+        },
+        {
+          "label": "Information Security Analysts O*NET tasks",
+          "href": "https://www.onetonline.org/link/summary/15-1212.00#Tasks",
+          "note": "Tasks, related titles, work context and preparation."
+        },
+        {
+          "label": "BLS Occupational Outlook Handbook: computer systems analysts",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/computer-systems-analysts.htm",
+          "note": "Work, industries and typical education. Use OEWS separately for May 2025 wages."
+        },
+        {
+          "label": "BLS: information security analysts",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm",
+          "note": "Work, preparation and scheduling context."
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "May 2025 wage distributions",
+      "links": [
+        {
+          "label": "BLS: May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "See wage definitions and survey scope for straight-time gross pay and excluded forms of compensation."
+        },
+        {
+          "label": "BLS: how to read wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Percentiles describe a wage distribution and should not be reinterpreted as career levels."
+        },
+        {
+          "label": "Computer Systems Analysts national percentiles",
+          "href": "https://www.onetonline.org/link/localwages/15-1211.00",
+          "note": "BLS May 2025, U.S. annual wages, detailed SOC 15-1211."
+        },
+        {
+          "label": "information security analysts national percentiles",
+          "href": "https://www.onetonline.org/link/localwages/15-1212.00",
+          "note": "BLS May 2025, U.S. annual wages, detailed information security analyst occupation."
+        },
+        {
+          "label": "Computer Systems Analysts in California",
+          "href": "https://www.onetonline.org/link/localwages/15-1211.00?st=CA",
+          "note": "May 2025 annual state wages, detailed SOC."
+        },
+        {
+          "label": "information security analysts in California",
+          "href": "https://www.onetonline.org/link/localwages/15-1212.00?st=CA",
+          "note": "May 2025 annual state wages, detailed information security analyst occupation."
+        },
+        {
+          "label": "Computer Systems Analysts in New York",
+          "href": "https://www.onetonline.org/link/localwages/15-1211.00?st=NY",
+          "note": "May 2025 annual state wages, detailed SOC."
+        },
+        {
+          "label": "information security analysts in New York",
+          "href": "https://www.onetonline.org/link/localwages/15-1212.00?st=NY",
+          "note": "May 2025 annual state wages, detailed information security analyst occupation."
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Hiring samples, credentials and costs",
+      "links": [
+        {
+          "label": "New York State Insurance Fund: Business Systems Analyst 1/Trainee 1/2",
+          "href": "https://yi.statejobs.ny.gov/employees/vacancyDetailsPrint.cfm?id=229581",
+          "note": "2026 Albany posting. See duties, NY HELPS qualifications, salary and starting step."
+        },
+        {
+          "label": "CalCareers: Information Technology Specialist II",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=5591",
+          "note": "See Minimum Qualifications and the route’s eligibility conditions."
+        },
+        {
+          "label": "California Air Resources Board: Information Security Analyst",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=540641",
+          "note": "IT Specialist II. December 3, 2026 filing deadline. See endpoint security work, tool scope and pay."
+        },
+        {
+          "label": "IIBA: ECBA examination and eligibility",
+          "href": "https://www.iiba.org/business-analysis-certifications/certification-faq/",
+          "note": "IIBA lists no specific eligibility prerequisites to sit for the exam and requires attesting to its terms."
+        },
+        {
+          "label": "ISC2: SSCP experience requirements",
+          "href": "https://www.isc2.org/certifications/sscp/sscp-prerequisite-pathway",
+          "note": "Experience requirements and Associate of ISC2 path after passing without required experience."
+        },
+        {
+          "label": "Federal Student Aid: evaluate financial aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Distinguish grants and scholarships from loans and work-study in the education budget."
+        },
+        {
+          "label": "U.S. Department of Labor: overtime pay",
+          "href": "https://www.dol.gov/agencies/whd/overtime",
+          "note": "FLSA threshold and regular-rate rule for covered nonexempt employees."
+        },
+        {
+          "label": "California Franchise Tax Board: Tier 1 SOC Analyst",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=534572",
+          "note": "Information Technology Associate sample, closed October 18, 2026. See coverage, grave shift and on-site requirements."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Public work references",
+      "links": [
+        {
+          "label": "Microsoft Learn: Azure DevOps requirements traceability",
+          "href": "https://learn.microsoft.com/en-us/azure/devops/pipelines/test/requirements-traceability?view=azure-devops",
+          "note": "Requirements can link to test cases, bugs and code changes."
+        },
+        {
+          "label": "NIST: Cybersecurity Framework 2.0",
+          "href": "https://www.nist.gov/publications/nist-cybersecurity-framework-csf-20",
+          "note": "February 2024. The CSF Core describes outcomes for governance, detection and response."
+        },
+        {
+          "label": "NIST SP 800-61 Rev. 3",
+          "href": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+          "note": "April 2025. See incident response governance, analysis and communication recommendations."
+        },
+        {
+          "label": "Microsoft Learn: Defender XDR incidents and alerts",
+          "href": "https://learn.microsoft.com/en-us/defender-xdr/incidents-overview",
+          "note": "See automatic grouping and correlation of alerts into incidents."
+        }
+      ]
+    },
+    {
+      "id": "portfolio",
+      "title": "Sources for the 30-day portfolio",
+      "links": [
+        {
+          "label": "Digital.gov: map users’ and systems’ journeys",
+          "href": "https://digital.gov/guides/research-collaboration/user-needs/journeys",
+          "note": "Use the journey mapping assignments to capture user actions and service handoffs."
+        },
+        {
+          "label": "U.S. Web Design System: form guidance",
+          "href": "https://designsystem.digital.gov/components/form/",
+          "note": "Use the usability and accessibility guidance to design paper success and error cases."
+        },
+        {
+          "label": "U.S. Digital Services Playbook: thirteen plays",
+          "href": "https://playbook.usds.gov/",
+          "note": "Use the user needs, whole experience and accountable ownership checklists."
+        },
+        {
+          "label": "NIST: Cybersecurity Framework 2.0",
+          "href": "https://www.nist.gov/publications/nist-cybersecurity-framework-csf-20",
+          "note": "February 2024. The CSF Core describes outcomes for governance, detection and response."
+        },
+        {
+          "label": "NIST SP 1301: organizational profiles quick-start guide",
+          "href": "https://csrc.nist.gov/pubs/sp/1301/final",
+          "note": "February 2024. See document current and target profiles and the action-plan step."
+        },
+        {
+          "label": "NIST SP 800-61 Rev. 3",
+          "href": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+          "note": "April 2025. See incident response governance, analysis and communication recommendations."
+        },
+        {
+          "label": "Microsoft Learn: Defender XDR incidents and alerts",
+          "href": "https://learn.microsoft.com/en-us/defender-xdr/incidents-overview",
+          "note": "See automatic grouping and correlation of alerts into incidents."
+        }
+      ],
+      "requiresPlugin": "thirtyDay"
+    }
+  ]
+}

@@ -1,0 +1,549 @@
+{
+  "pairId": "political-scientists-vs-social-science-research-assistants",
+  "locale": "zh-TW",
+  "title": "政治學研究人員 vs 社會科學研究助理：原始政策文件換版，研究結論與資料庫誰負責",
+  "description": "比較臺灣政治學研究人員與社會科學研究助理的研究責任、查證與編碼、學歷、計畫聘期和薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "下午要發研究摘要，助理收到一份改版公報，資料庫還引用舊版。政治學研究人員得判斷制度定義變動會不會改寫比較結論，交一份有證據和限制的研究論證。社會科學研究助理要先找原件、更新來源索引、保留兩版，依編碼手冊清楚標差異及待查。助理能提供能改變結論的證據，也可能參與分析或共同寫作；哪些工作可以獨立處理，要看計畫分工。遇到「研究助理」和「助研究員」近似的寫法，先查聘任職級與任務，再看學位。",
+    "roleA": {
+      "badgeTitle": "政治學研究人員",
+      "aliases": "政治學研究、公共政策研究",
+      "keywords": "比較政治、制度、研究計畫與政策分析",
+      "riasecLabel": "何倫 IAE"
+    },
+    "roleB": {
+      "badgeTitle": "社會科學研究助理",
+      "aliases": "專任研究助理、計畫研究助理",
+      "keywords": "文件蒐集、資料編碼、來源索引",
+      "riasecLabel": "何倫 ICS"
+    },
+    "interviewBoundaryTitle": "拿交件向雇主問兩句",
+    "interviewBoundaryQuestions": [
+      "政策定義有變時，誰核對外資料？",
+      "我能否看到編碼、摘要和版本會議？"
+    ],
+    "riasecBoundaryNote": "何倫碼用於探索工作興趣。能力、學歷、聘任、授權與待遇需分別查證。"
+  },
+  "topology": {
+    "title": "一份公開原件，經手的權限各不相同",
+    "summary": "兩邊都要回來源，有權人對外採用。研究人員處理比較與推論，助理留原件及編碼脈絡。",
+    "ariaLabel": "兩種職務的工作及交接",
+    "leftZoneTitle": "政治學研究人員",
+    "leftSteps": [
+      {
+        "title": "定義問題和比較單位",
+        "detail": "先找研究問題、要比較的制度與選入的案例，明列時間跨度及定義。把關鍵史料與補充資訊分開。"
+      },
+      {
+        "title": "追改版影響的分析",
+        "detail": "依原件查定義、施行日期及適用對象，說明哪些比較須重算。不足以支撐的結論先留待核。"
+      },
+      {
+        "title": "形成可審研究摘要",
+        "detail": "研究人員交論證、引用與限制，由組織或計畫指定人核備對外版本，與可用資料權分開。"
+      }
+    ],
+    "centerZoneTitle": "交接與核可",
+    "upperBridge": {
+      "title": "研究論證",
+      "line1": "問題、制度、案例與限制",
+      "line2": "研究摘要要核可"
+    },
+    "lowerBridge": {
+      "title": "資料支持",
+      "line1": "資料來源、欄位和改版",
+      "line2": "依授權更新"
+    },
+    "rightZoneTitle": "社會科學研究助理",
+    "rightSteps": [
+      {
+        "title": "留下來源版本與欄位",
+        "detail": "登錄公報、網址、日期、取得版本及對應編碼欄。原件存檔和工作副本分開。"
+      },
+      {
+        "title": "比對編碼並標疑義",
+        "detail": "依手冊試填可確認欄，用待查欄列出版本差異。無核定規則時避免自行覆蓋整批。"
+      },
+      {
+        "title": "交能重新讀回的表",
+        "detail": "交來源索引、待核列、變更紀錄及負責人，等有權者覆核後才更新。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "用成品、工具和工時比較",
+    "summary": "看誰決定方法、誰維護可重查的資料，再看交稿、會議與聘期。",
+    "roleAColumn": "政治學研究人員",
+    "roleBColumn": "社會科學研究助理",
+    "expandButtonLabel": "展開2項對照",
+    "collapseButtonLabel": "收合補充對照",
+    "rows": [
+      {
+        "dimension": "主要交付物",
+        "roleA": "比較政治或政策研究設計、文獻整理、制度分析、論文、政策短報和可查附件。對結論的限制、反例及用詞負責。",
+        "roleB": "來源索引、資料編碼、疑義表、圖表初稿與計畫協助紀錄。可能參與方法、分析及共同寫作，依各案聘約。",
+        "id": "row-1",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "一線工具與材料",
+        "roleA": "公報、政府統計、文獻矩陣、比較案例表、訪談或統計分析。決定怎樣檢驗論點，以及原件章節能否支持報告。",
+        "roleB": "以文件台帳、編碼手冊及版本紀錄保存讀寫歷程。中研院政治所一次比較政治計畫助理徵才把熟悉 R 或 Python 列為加分，未列必備；實作仍看各計畫。",
+        "id": "row-2",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "雇主與工作週期",
+        "roleA": "大學、研究機構、智庫或受託研究。論文送審和政策報告截稿不同，問主要交件及有無長期調查。",
+        "roleB": "大學與研究機構計畫、跨校研究團隊及政策專案。聘期可能依計畫或案件，先看多久結案及誰接後續。",
+        "id": "row-3",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "誰能批准",
+        "roleA": "研究負責人或組織指定人按同意及倫理規範核資料用途和對外解讀；作者責任與雇主發表授權可同時存在。",
+        "roleB": "助理能依訓練完成資料追溯、建檔及疑義分類；可否對外發稿、調整手冊、搬移資料或決定署名，以同意與權限查。",
+        "id": "row-4",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "工作環境與勸退代價",
+        "roleA": "長時間閱讀、反覆改論點、寫計畫和回應審稿。現場訪談或會議可能與研究期限擠在一起，重做分析要耐心。",
+        "roleB": "逐欄清理、對資料、追缺件及按要求文件交班。遇改版可能同一筆資料查好幾次，需接受重複及定期回報。",
+        "id": "row-5",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "學歷與轉職",
+        "roleA": "學術專任職可能要求博士及研究成果，先核聘任。政策分析職的碩士、工作方法與報告能力依雇主，學術職級沒有通用工作執照。",
+        "roleB": "有臺灣研究機構專任助理樣本接受相關學士或碩士。若想轉獨立研究，另準備研究設計、論文及方法訓練。",
+        "id": "row-6",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "薪資與計畫",
+        "roleA": "按常設聘任、研究計畫或顧問案比較，問研究工時、行政、教學、津貼、外勤和著作要求。",
+        "roleB": "按學歷、年資、工時、計畫型態與雇主敘薪，核受僱或兼任、延期及分配到多件計畫的條件。",
+        "id": "row-7",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "政策資料的兩版在截稿前碰頭",
+    "summary": "假想研究團隊整理兩份地方公共服務文件。一份新版文件抵達，合併報表與對外摘要仍指向舊來源。",
+    "triggerLabel": "情境起點：",
+    "triggerBody": "研究端收到文件第二版，工作資料庫一版。尚未核定兩版是否可比，也無新的對外摘要。",
+    "triggerCaveat": "研究公報、欄位及權責均是紙上題設。使用公開原件，不填真實受訪者或政治選擇。",
+    "rows": [
+      {
+        "stage": "核研究用途",
+        "roleLabel": "政治學研究人員",
+        "tone": "roleA",
+        "verifiedFacts": "新版文件已收到，摘要仍未核。",
+        "openGaps": "是否適用同一政策定義與時間範圍。",
+        "actionAndApproval": "研究員查原件，主持人核摘要。"
+      },
+      {
+        "stage": "核資料版本",
+        "roleLabel": "社會科學研究助理",
+        "tone": "roleB",
+        "verifiedFacts": "資料庫仍一版，兩版原件可分存。",
+        "openGaps": "變更欄是否須重編、待核規則。",
+        "actionAndApproval": "助理查索引及編碼手冊，資料負責人核更新。"
+      },
+      {
+        "stage": "交下一輪",
+        "roleLabel": "研究專案",
+        "tone": "neutral",
+        "verifiedFacts": "到件不代表可比或准發布。",
+        "openGaps": "是否已有更新及發布兩份許可。",
+        "actionAndApproval": "在合用表各列核定和更新時點，由指定人執行。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "怎樣才算能交下去",
+    "recoveryAcceptanceCriteria": "由研究端覆核是否有可比依據，助理保存原始版本、差分及核准，再依授權更新工作資料庫。對外摘要須另獲可核的批准。",
+    "defenseLayerNote": "分清文件到件、確認可比、採用資料與對外稿。來源列表應記時間、版本、引用欄及變更理由。"
+  },
+  "payAndCerts": {
+    "title": "薪資與資格：看清雇用與責任",
+    "summary": "研究職有受僱寬類可參考；助理待遇要按聘用制度及學位試算。",
+    "salaryHeading": "這組臺灣數字可以怎麼用",
+    "salaryBody": "勞動部正式表 3「人文社會科學研究人員」114 年 7 月平均經常性薪資新臺幣 65,108 元、113 年全年薪資所得 95.2 萬元；正式表 15 研究發展服務業子欄同列是 65,170 元、95.1 萬元。月為當月全時受僱，年為全年均在職且不含加班費等。政治學未單列，社科計畫研究助理也無單列，不能以研究員類替助理定價或相減。行政機關及不在調查內的學校，另查各機關或聘約。 該調查排除金門、連江及公共行政業，教育業不含小學以上各級公私立學校。\n\n研究端看常設或定期、月薪、專案責任、教學與研討會。助理端先按聘用來源分專任、部分工時或按件，確認學位敘薪、年資採計、差旅及計畫中斷。即使一張聘書寫兩個研究案，也要問各案工時、可用資料和任務調整。 例如中研院政治所民國 113 年一案，專任助理學士級月薪新臺幣 37,800 元起，碩士級 43,624 元起，可依相關經歷提敘。這是當年單一用人公告的級距，其他計畫要回各聘約。\n\n同地區相近資歷按保證年額折算，計入聘期、續約空檔、加班、參與發表與外勤。問採政府計畫標準、雇主自訂或另有津貼。自由接案則拆交件和修改次數，別把計畫總額當研究或助理個人薪資。",
+    "certs": [
+      {
+        "name": "學術研究人員聘任",
+        "officialScope": "中研院研究所組織規程對研究員、助研究員等有條件；公開學術招募可見博士與研究實績。",
+        "workplaceBoundary": "不同研究或政策職缺另定學歷及能力。共同寫作不自動改聘任職稱。",
+        "verificationTips": "核當期招聘要件、是否科研職級、期滿和育成條件。"
+      },
+      {
+        "name": "社科計畫助理與資料權限",
+        "officialScope": "研究助理招募可見社科學士或碩士及編碼任務。研究涉及人或可識別資料時，依適用審查及研究計畫規則。",
+        "workplaceBoundary": "可否讀原件、移轉資料或對外署名依授權及聘約。助研究員和以計畫支應的助理不同。",
+        "verificationTips": "同時讀工作與合約原件，問訓練責任、資料存取及外部交件。"
+      }
+    ],
+    "interviewChecklistTitle": "面談前備妥待遇和資格問題",
+    "interviewChecklistQuestions": [
+      {
+        "label": "1",
+        "question": "計畫與聘期何時結束？"
+      },
+      {
+        "label": "2",
+        "question": "外勤及研討會怎麼算工時？"
+      },
+      {
+        "label": "3",
+        "question": "助理可否帶一件公開成品求職？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "分開衡量能力和工作條件",
+    "summary": "從公開資料做證據清單與兩段論證，檢查兩種工作較願意做哪一段。",
+    "skillsHeading": "技能與作品",
+    "skillsOptions": [
+      {
+        "track": "roleA",
+        "label": "找到比較問題",
+        "summary": "寫下兩份制度文書分別能回答什麼，保留無法比較的理由。",
+        "id": "check-1",
+        "interviewQuestions": [
+          "研究摘要最初由誰定題？"
+        ]
+      },
+      {
+        "track": "roleA",
+        "label": "明確寫限制",
+        "summary": "練習用一個表列出可支持的結論、反例、面向和時間。",
+        "id": "check-2",
+        "interviewQuestions": [
+          "反例會有人共同覆核嗎？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "整理可追溯原件",
+        "summary": "留下文件來源與日期、取得路徑、版次。",
+        "id": "check-3",
+        "interviewQuestions": [
+          "照哪份手冊才能建檔？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "標編碼疑義",
+        "summary": "先列確定欄、疑問及法源，留流程讓他人核。",
+        "id": "check-4",
+        "interviewQuestions": [
+          "可以參與編碼規則修改嗎？"
+        ]
+      }
+    ],
+    "conditionsHeading": "實際工作條件",
+    "conditionsOptions": [
+      {
+        "track": "common",
+        "label": "適應長時閱讀",
+        "summary": "閱讀與待核交件不同時到期，看看如何安排不漏。",
+        "id": "check-5",
+        "interviewQuestions": [
+          "有分段交件與校對時間嗎？"
+        ]
+      },
+      {
+        "track": "roleA",
+        "label": "承擔對外摘要責任",
+        "summary": "面對編輯、委託端及審查，可能須重作方法。",
+        "id": "check-6",
+        "interviewQuestions": [
+          "對外結論最後誰負責？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "接受計畫聘期",
+        "summary": "工作固定或學期制、時數與福利看計畫。",
+        "id": "check-7",
+        "interviewQuestions": [
+          "工作跨兩案時怎樣管工時？"
+        ]
+      },
+      {
+        "track": "common",
+        "label": "遵守研究資料權限",
+        "summary": "不把受限資料或訪談傳給未授權人，每次交件查用途。",
+        "id": "check-8",
+        "interviewQuestions": [
+          "成品可帶去面試的範圍？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "政策定義有變時，誰核對外資料？",
+      "我能否看到編碼、摘要和版本會議？"
+    ],
+    "crossTrackNote": "已做助理的人可以從追來源成長到寫方法與報告，但各單位職務要求另查。",
+    "offlinePrintHint": "抄一件成品與一項工時條件，下一次面談帶去核。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：公報新到，哪一欄能改",
+    "summary": "任選一軌，交一張讓團隊能查回來源的紙面筆記。選題不收集意見，用合成文件、版次和人員。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公開文件：",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "中研院實證調查平台｜台灣選舉與民主化調查",
+        "href": "https://tesd.survey.sinica.edu.tw/database/teds",
+        "note": "波次及調查方法頁，公開欄可讀，原始資料依平台政策。"
+      },
+      {
+        "label": "中研院實證調查平台｜臺灣社會變遷基本調查",
+        "href": "https://tesd.survey.sinica.edu.tw/database/tscs",
+        "note": "背景與資料蒐集區，查波次、跨期題組、2020 年抽樣調整。"
+      }
+    ],
+    "factSummaryHeading": "題面與離線資料：",
+    "factSummary": "公開資料摘要：臺灣經驗實證調查平台按調查波次提供公開說明。離線抄來源、日期、版本、研究用途、資料寫入與對外核可欄；下面的公報和清冊全是合成。\n\n四月八日十時，來源公報二版已到，編碼簿一版。兩版定義能否比較未知，摘要未核對外。研究員查定義與日期，主持人核摘要；助理查來源與編碼簿，資料負責人核寫入。",
+    "taskA": {
+      "title": "A 軌｜給主持人一張可比性摘要",
+      "instruction": "寫時點、兩版及待核；列查核和批准人、下次查核與何時可對外。"
+    },
+    "taskB": {
+      "title": "B 軌｜留下編碼交班單",
+      "instruction": "寫時點、兩版、重編未知，列執行和核可人、下一次查核以及原件和更新分開。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "任選一軌，共用兩項加上所選軌兩項都完成才算通過。",
+    "rubricItems": [
+      "共用：四月八日十時，公報二版已到、編碼簿一版。",
+      "共用：版本可比性未知，摘要未核對外。",
+      "A軌：研究員查定義與日期，主持人核摘要。",
+      "A軌：有下次查核，摘要未核不對外。",
+      "B軌：助理查來源與編碼簿，資料負責人核寫入。",
+      "B軌：有下次查核，保留原件及舊版直到核准。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "四月八日十時收到公報二版，編碼簿仍一版。可比性未知，摘要不對外。研究員中午查原件定義和生效日期，主持人核摘要及更新後的對外措辭。先保留舊摘要，下一次核可後在稿上記可使用範圍與日期。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "四月八日十時，公報二版已到，編碼簿一版。定義是否可比、是否重編均待查，摘要未核。助理十一時查來源及編碼簿，留原件和二版索引；資料負責人核准後才寫入，舊版本保留。下一班可從待核列查回原件。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 天作品",
+    "title": "四週做研究短報或編碼證據",
+    "summary": "每週各交一件可檢查的成品，材料限公開原件、自製合成表格和不含個資的筆記。",
+    "tracks": [
+      {
+        "id": "portfolio-1",
+        "title": "政治學研究人員",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "從中研院政治研究群及臺灣社會變遷調查公開說明各找一個題材。做一張研究問題與定義卡，按來源段落標提問、對象及仍缺的定義。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀一份公開調查文件，做政治議題的兩個可反駁說法，另列一項不能由現有資料支持。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "寫兩頁政策研究備忘，來源與限制相鄰，請同學換案例檢查推論是否仍合理。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交研究摘要、回覆讀者疑問及授權說明。請讀者沿至少兩條引文回公開原件。"
+          }
+        ]
+      },
+      {
+        "id": "portfolio-2",
+        "title": "社會科學研究助理",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "用公開調查波次建一份來源索引，逐筆可見日期、語言、網址和使用限制。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "自造五筆文件代號，試填兩欄資料，再交第二人查三筆判斷，寫一處有爭議的編碼。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "做一次版次改動的追查，貼變更前後的欄位與理由，把原件和紙上合成內容分開。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交一包來源、編碼手冊、疑義和送核紀錄，請同學挑一列重走到來源，不提供真實私人紀錄。"
+          }
+        ]
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "政治學研究和社科研究助理差在哪？",
+      "answer": "政治研究人員追制度問題、方法與研究結論；助理維護可回查的證據、編碼與資料。部分助理也做分析，但要核能交什麼和誰批准。",
+      "id": "faq-1"
+    },
+    {
+      "question": "研究薪資和助理薪資怎樣問？",
+      "answer": "先拆固定、計畫聘期、兼任時數、出勤及津貼。問獨立研究、帶編碼、維護資料及署名有無列入職級。只輸入表格卻無法看完整證據的工作要核育成。用同地區近資歷保證年額、實際工時、空檔與交通對照，固浮依聘書。",
+      "id": "faq-2"
+    },
+    {
+      "question": "助理一定要碩士嗎？",
+      "answer": "有相關學士可應徵的臺灣樣本，也有只收碩士或在學者的計畫。大學學位、碩士、博士與助研究員職級可各自查。",
+      "id": "faq-3"
+    },
+    {
+      "question": "坐在辦公室是不是不用管研究倫理？",
+      "answer": "有使用原始訪談、可識別資料或執行研究時，應看計畫及適用審核。同一份資料可有公開摘要和受限原件，查存取及對外授權。",
+      "id": "faq-4"
+    },
+    {
+      "question": "助理可直接轉研究人員嗎？",
+      "answer": "可帶走方法、來源追查與團隊經驗。獨立學術路線另有成果、學位和聘任門檻；政策分析路線可先做證據短報看實務要求。",
+      "id": "faq-5"
+    },
+    {
+      "question": "2026 年文獻工具、試算表和 AI 可以幫哪些事？",
+      "answer": "能找重複引文、欄位缺漏或比對版次，核准工具可整理公開文件。手冊、引用、倫理、方法及要公開的研究結論都必須經人覆核。",
+      "id": "faq-6"
+    }
+  ],
+  "tools": {
+    "title": "照你目前的任務挑工具",
+    "summary": "要面談助理或研究職，記下自己希望保有哪類交件、能接受多久聘期。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "興趣｜60 題",
+        "meta": "興趣｜60 題",
+        "tone": "neutral",
+        "title": "何倫職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "purposeHint": "職涯面向尚未縮小",
+        "description": "看自己願意反覆投入哪些工作活動。",
+        "ctaLabel": "查看工作興趣"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式｜94 題",
+        "meta": "工作方式｜94 題",
+        "tone": "accent",
+        "title": "職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "purposeHint": "想核自己對工作方式的偏好",
+        "description": "把環境、合作與工時拿到職缺核對。",
+        "ctaLabel": "對照工作方式"
+      },
+      {
+        "id": "compare",
+        "badge": "任選兩職業",
+        "meta": "任選兩職業",
+        "tone": "roleA",
+        "title": "職業對照工具",
+        "href": "/zh-TW/career/compare",
+        "purposeHint": "想拿不同職務再比一次",
+        "description": "另選兩個職業，比它們日常要交什麼。",
+        "ctaLabel": "另選兩職業"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面談｜作品",
+        "meta": "面談｜作品",
+        "tone": "roleB",
+        "title": "職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet",
+        "purposeHint": "準備面談或整理成果",
+        "description": "記下技能、工作條件和要問的實例。",
+        "ctaLabel": "填職業探索工作表"
+      }
+    ],
+    "profileLinksLabel": "臺灣繁中職業檔案",
+    "profileLinks": [
+      {
+        "label": "政治學研究人員職業檔案",
+        "href": "/zh-TW/career/jobs/political-scientists"
+      },
+      {
+        "label": "社會科學研究助理職業檔案",
+        "href": "/zh-TW/career/jobs/social-science-research-assistants"
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "statistics",
+      "title": "臺灣勞動部原始統計",
+      "links": [
+        {
+          "label": "勞動部｜114 年職類別薪資調查報告",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "詳細統計表、調查範圍及名詞定義。"
+        },
+        {
+          "label": "勞動部｜114 年職類別薪資調查正式表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "詳細職類、全時受僱及兩種薪資口徑。"
+        },
+        {
+          "label": "勞動部｜114 年職類別薪資調查正式表 15",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435015.ods",
+          "note": "研究發展服務、廣告及市場研究、建築工程技術服務等子欄。"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "場域、制度及試做原件",
+      "links": [
+        {
+          "label": "中研院實證調查平台｜台灣選舉與民主化調查",
+          "href": "https://tesd.survey.sinica.edu.tw/database/teds",
+          "note": "波次及調查方法頁，公開欄可讀，原始資料依平台政策。"
+        },
+        {
+          "label": "中研院實證調查平台｜臺灣社會變遷基本調查",
+          "href": "https://tesd.survey.sinica.edu.tw/database/tscs",
+          "note": "背景與資料蒐集區，查波次、跨期題組、2020 年抽樣調整。"
+        },
+        {
+          "label": "中央研究院政治學研究所｜專任研究人員徵才",
+          "href": "https://pa.ntpu.edu.tw/storage/app/media/uploaded-files/202207220852386595.pdf#page=1",
+          "note": "第 1 頁專任學術研究職、博士與研究計畫。歷史樣本。"
+        },
+        {
+          "label": "中央研究院政治學研究所｜研究助理徵才",
+          "href": "https://pa.ntu.edu.tw/001/Upload/321/relfile/24213/235097/a8be1189-922d-4116-847b-d63758b2c6b7.pdf#page=1",
+          "note": "民國 113 年單一比較政治助理徵才，第 1 頁列專任學士、碩士不同月薪起額、經歷提敘；R 或 Python 為加分。"
+        },
+        {
+          "label": "中央研究院｜研究所組織規程",
+          "href": "https://file.apps.sinica.edu.tw/filepool/asweb/file/2023/29056C3hmaM6M34EQohW6pZG/%E4%B8%AD%E5%A4%AE%E7%A0%94%E7%A9%B6%E9%99%A2%E7%A0%94%E7%A9%B6%E6%89%80%E7%B5%84%E7%B9%94%E8%A6%8F%E7%A8%8B.pdf#page=3",
+          "note": "第 7–10 條研究職級資格，與計畫聘助理分辨。"
+        },
+        {
+          "label": "中央研究院｜人文社會科學研究倫理委員會審核要點",
+          "href": "https://file.apps.sinica.edu.tw/filepool/asweb/file/2024/04035EF93Re1sJVheqmH3sHn/%E4%B8%AD%E5%A4%AE%E7%A0%94%E7%A9%B6%E9%99%A2%E4%BA%BA%E6%96%87%E7%A4%BE%E6%9C%83%E7%A7%91%E5%AD%B8%E7%A0%94%E7%A9%B6%E5%80%AB%E7%90%86%E5%A7%94%E5%93%A1%E6%9C%83%E5%AF%A9%E6%A0%B8%E8%A6%81%E9%BB%9E.pdf#page=1",
+          "note": "中研院個資與人文社會研究倫理審核範圍。"
+        }
+      ]
+    }
+  ]
+}

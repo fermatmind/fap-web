@@ -1,0 +1,549 @@
+{
+  "pairId": "regulatory-affairs-managers-vs-regulatory-affairs-specialists",
+  "locale": "zh-TW",
+  "title": "法規事務經理 vs 產品法規事務專員：收執已到，誰查檔案、誰決定公司準備到哪一步",
+  "description": "比較臺灣法規事務經理與產品法規事務專員：內部核可、文件版次、查驗登記、收件與職涯待遇。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "一封收執進信箱，團隊問是不是已可對外說通過。法規事務經理先查案件類別、內部簽核及主管機關正式狀態，對時程和可做的承諾負責。產品法規事務專員把來源、申請檔、標籤版次、送件及缺件經過對好，留可追查的證據。兩職可能由一人兼，送出、收件與主管機關核准仍各有獨立依據。臺灣醫療器材有查驗登記或登錄等路徑，藥品查驗登記另依自身法規，職缺要看產品、地區及能否獨立承接。",
+    "roleA": {
+      "badgeTitle": "法規事務經理",
+      "aliases": "法規經理、法規事務主管",
+      "keywords": "產品分類、內部核可、案件時程",
+      "riasecLabel": "何倫 ECI"
+    },
+    "roleB": {
+      "badgeTitle": "產品法規事務專員",
+      "aliases": "法規專員、產品註冊或法規文件",
+      "keywords": "查驗登記、標籤、清冊、補件",
+      "riasecLabel": "何倫 CEI"
+    },
+    "interviewBoundaryTitle": "把實際交件問清楚",
+    "interviewBoundaryQuestions": [
+      "誰決定走哪種案件，誰實際查到件和附件？",
+      "補件、缺版與核准各由誰登記？"
+    ],
+    "riasecBoundaryNote": "何倫碼用於探索工作興趣。聘任、授權、資格與待遇需另逐項查。"
+  },
+  "topology": {
+    "title": "內部已核、機關收件和法定核准各看什麼",
+    "summary": "先確定案件及用途，再檢查文件與版本。專員交可追查清冊，經理核內部行動及對外口徑，法定核准由主管機關。",
+    "ariaLabel": "兩種工作如何交接",
+    "leftZoneTitle": "法規事務經理",
+    "leftSteps": [
+      {
+        "title": "查適用產品及案件",
+        "detail": "先辨藥品、醫療器材、申請類別、等級和市場，按主管機關現行規範確認。這一步決定後面的文件角色。"
+      },
+      {
+        "title": "做內部決策",
+        "detail": "分期限、責任及進度，核缺件是否影響提案、是否可用既有資訊及何時外部溝通。"
+      },
+      {
+        "title": "取得有權人支持",
+        "detail": "依公司程序核內部行動、送件時點與對外說法。另等主管機關的正式結果。"
+      }
+    ],
+    "centerZoneTitle": "交接與核可",
+    "upperBridge": {
+      "title": "經理內部決策",
+      "line1": "適用路徑、時程及授權",
+      "line2": "主管機關正式結果另核"
+    },
+    "lowerBridge": {
+      "title": "專員文件維護",
+      "line1": "清冊、送件、收執及待查",
+      "line2": "以原檔與日期證明"
+    },
+    "rightZoneTitle": "產品法規事務專員",
+    "rightSteps": [
+      {
+        "title": "維護來源與版次",
+        "detail": "將法源、公開資料、文件存檔、申請清冊、標籤和收件都標日期與版次。"
+      },
+      {
+        "title": "核收件與未決",
+        "detail": "保存案號及收執，另記補件、審查、正式核准與條件。版本有差異時不能把同名文件當同一件。"
+      },
+      {
+        "title": "交可以獨立重查的表",
+        "detail": "整理附件索引、缺件、來源及核准狀態，指定覆核窗口。變動後保留原件及日誌。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "比交件、工具與工時",
+    "summary": "用同一份收執與清冊看文件、決策和主管機關的角色，再比較雇主。",
+    "roleAColumn": "法規事務經理",
+    "roleBColumn": "產品法規事務專員",
+    "expandButtonLabel": "展開2項對照",
+    "collapseButtonLabel": "收合補充對照",
+    "rows": [
+      {
+        "dimension": "主要交件",
+        "roleA": "規劃法規路徑、權責和期限，交版本採用、補件優先順序與對外狀態。可協調品保、業務、法務與管理層。",
+        "roleB": "申請資料、變更摘要、標籤版本、文件索引、收件與缺件對照、對內交班。讓下一人能查原法源和已送版本。",
+        "id": "row-1",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "第一線工具",
+        "roleA": "主管機關公告、案況與期限表、責任圖、內部核稿及核准備忘。跨地區時避免把一地適用規則外推。",
+        "roleB": "文件管理系統、核發或登錄資料、收執、案件及版本案件紀錄、核准函與產品標示清單。工具使用依組織權限。",
+        "id": "row-2",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "雇主與工作週期",
+        "roleA": "醫材、藥品、服務商、代理或顧問，工作可能跨多案及上市後變更。問主要負責產品、區域及內部管理範圍。",
+        "roleB": "醫材與藥品公司、代理、顧問、醫院專案等，按案件備文、補件、變更或後續留存。有些角色專注單一類別的文件。",
+        "id": "row-3",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "權責與簽核",
+        "roleA": "可核內部優先順序、核可送件及外部說法，依公司授權分層。藥商、醫材商及適格專業人的法定資格另核。",
+        "roleB": "專員核資料完整與版本，按授權彙整或送件。不能把提交、收件或內部核准當成機關審查完成或產品獲准。",
+        "id": "row-4",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "工作環境與勸退代價",
+        "roleA": "法規變動、案件同時到期及不同內部需求會打斷工作。需拒絕無原證的時程承諾，也要能協調資源。",
+        "roleB": "需要長時間對附件及來源，收到補件或版本更替時可能重查整包。確認實際接觸原件、案件紀錄及回覆機會。",
+        "id": "row-5",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "學歷與轉職分水嶺",
+        "roleA": "雇主可能重相關專業經驗、獨立負責與跨部門。帶案、簽內部授權與管理職級不共用單一資格。",
+        "roleB": "永勝藥品法規專員／課長單次徵才列大學、相關科系和藥廠法規經驗。不同醫材職的專業和系統權限看用人條件。轉入時用原件證明可判讀規定、維護版次並交給下一位。",
+        "id": "row-6",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "薪資與責任",
+        "roleA": "按固定薪、主管津貼、案期與多市場時程。問是否真管人、決定案件或只是文件總承辦。",
+        "roleB": "按職級、案件複雜度、負責變更、外語與正式文件，另外查加班及外部顧問是否按件。",
+        "id": "row-7",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "公司清冊有新版，主管機關只確認舊版到件",
+    "summary": "合成醫療器材文件版本案例。內部備妥新版標籤草稿，但收執所列仍是舊版。",
+    "triggerLabel": "情境起點：",
+    "triggerBody": "送件清冊第二版在內部，機關收執對到第一版。新版內核未完成，主管機關核准亦尚無證據。",
+    "triggerCaveat": "僅合成文件與權責，無實際申請、醫材或藥品製造、臨床或生物操作。",
+    "rows": [
+      {
+        "stage": "確認內部行動",
+        "roleLabel": "經理端",
+        "tone": "roleA",
+        "verifiedFacts": "二版在內部，舊版已收。",
+        "openGaps": "二版是否核送、可否對外說明。",
+        "actionAndApproval": "法規經理查決策及期限，授權主管核內部送件。"
+      },
+      {
+        "stage": "比清冊與收執",
+        "roleLabel": "專員端",
+        "tone": "roleB",
+        "verifiedFacts": "清冊二版與收執第一版不同。",
+        "openGaps": "標籤、附件及補正要求是否同一版。",
+        "actionAndApproval": "專員查收執、清冊與標籤，文件主管覆核案件紀錄。"
+      },
+      {
+        "stage": "更新可信狀態",
+        "roleLabel": "交接端",
+        "tone": "neutral",
+        "verifiedFacts": "只有一版收件證據，無機關核准。",
+        "openGaps": "後續正式結果與更新責任尚待。",
+        "actionAndApproval": "依授權回覆，不代機關做核准或上市判斷。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "如何確認交接完成",
+    "recoveryAcceptanceCriteria": "經理核內部送件處理及可對外狀態；專員比收執和版次，保存舊件及會被替換的欄。需另見主管機關正式結果。",
+    "defenseLayerNote": "內部改版、已送達與機關核准各留時點和證據。只回已知狀態，未核時不說新版生效。"
+  },
+  "payAndCerts": {
+    "title": "薪資與資格：看實際工作和聘任",
+    "summary": "不同產品與管理責任無專門薪資原列，按工作與聘約核比較。",
+    "salaryHeading": "臺灣受僱原表能回答到哪裡",
+    "salaryBody": "勞動部正式表 3 沒有法規事務經理或產品法規事務專員的獨立列。「中階主管（經理）」為 98,774 元、162.5 萬元；表 5 藥品及醫用化學製品製造業子欄同列為 95,456 元、140.3 萬元。這是跨部門的主管背景，不是法規經理數字。若專員職有專案管理責任，表 3「專案管理師（含經營管理顧問）」為 67,709 元、103.5 萬元，表 5 同一子欄為 61,398 元、84.1 萬元，也不等同法規專員或醫材市場。前為 114 年 7 月全時受僱經常性平均薪資新臺幣元，後為 113 年全年均在職平均所得新臺幣萬元。無兩職同口徑差額。\n\n先拆固定薪、專案、責任津貼、上市後變更管理及案件狀態，問是否另有急件、不同市場、值勤或外語需求。專員看是否只整文件、能否碰原始證據與答覆；經理看實際管理、人力預算和何時可決定，與職稱分開談。\n\n以同城近職級的保證年額、每週工時、聘期和外務比較，將專案延期、補件、重做、文件翻譯或多市場工時列清。顧問合作需看改版責任與交付是否按件；同一雇主若一職跨藥品與醫材，務必核訓練和給付。",
+    "certs": [
+      {
+        "name": "醫材申請與具名責任",
+        "officialScope": "醫療器材管理法及現行準則依適用情形分查驗登記或登錄、許可證和年度申報。法規工作一般無通用證照。",
+        "workplaceBoundary": "申請主體、技術人員、內部核准及專員文件作業依各制度和用人規則。具名專業責任另查。",
+        "verificationTips": "看主管機關公開規定和實際受聘工作，分誰查、誰核及誰是申請主體。"
+      },
+      {
+        "name": "藥品查驗登記與雇主學歷",
+        "officialScope": "藥品查驗登記依藥品審查規定。永勝藥品單一職缺列大學藥學、化學或生物學相關科系、一年以上藥廠法規經驗及英文讀寫。",
+        "workplaceBoundary": "藥師及特定法定職務的資格不可推為所有法規職。職缺若涵蓋不同市場，需查當地法規及責任。",
+        "verificationTips": "先問產品與市場，再核職缺明列資格，釐清是否需要主管經歷和實際簽署。"
+      }
+    ],
+    "interviewChecklistTitle": "拿聘書問清責任和給付",
+    "interviewChecklistQuestions": [
+      {
+        "label": "1",
+        "question": "跨產品及海外地區需哪些能力與語言？"
+      },
+      {
+        "label": "2",
+        "question": "職缺是否真的管理人或決策？"
+      },
+      {
+        "label": "3",
+        "question": "急件、專案與備援怎樣算工時？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "分開評估工作技能和條件",
+    "summary": "用兩張紙看到工作是要追文件，還是要處理責任與預期；再看時間和領域。",
+    "skillsHeading": "可以練的技能",
+    "skillsOptions": [
+      {
+        "track": "roleA",
+        "label": "把法規路徑和期限分開",
+        "summary": "列產品類型、授權與時間，整理未核風險。",
+        "id": "check-1",
+        "interviewQuestions": [
+          "誰核可以送件或回外部？"
+        ]
+      },
+      {
+        "track": "roleA",
+        "label": "寫公司決策及限制",
+        "summary": "分明機關狀態、公司行動及條件，留明確責任。",
+        "id": "check-2",
+        "interviewQuestions": [
+          "有急件和不確定時怎樣停？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "核版次與清冊",
+        "summary": "查涉及哪些版本、索引、標籤及收件。",
+        "id": "check-3",
+        "interviewQuestions": [
+          "成品何時交文件主管？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "整理缺件與問題",
+        "summary": "按權限保留使用材料及補件狀態，不代寫完成。",
+        "id": "check-4",
+        "interviewQuestions": [
+          "能否接正式回覆或多只登記？"
+        ]
+      }
+    ],
+    "conditionsHeading": "願意承擔的條件",
+    "conditionsOptions": [
+      {
+        "track": "roleA",
+        "label": "接受決策與跨組協調",
+        "summary": "同時回產品、品保及法律，取捨需能回證。",
+        "id": "check-5",
+        "interviewQuestions": [
+          "是否有真實核准權與人力時間？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "接受法律資料及重複文書",
+        "summary": "必須核同一細節於多處，發現落差需追。",
+        "id": "check-6",
+        "interviewQuestions": [
+          "工作會有原檔與見習嗎？"
+        ]
+      },
+      {
+        "track": "common",
+        "label": "接受到期與驟增",
+        "summary": "期末或主管機關補件有尖峰，問怎樣報工時。",
+        "id": "check-7",
+        "interviewQuestions": [
+          "如急件有加班、補休或替手？"
+        ]
+      },
+      {
+        "track": "common",
+        "label": "維持受限文件",
+        "summary": "依保密、權責與系統管理交件，別用公開管道傳工作檔。",
+        "id": "check-8",
+        "interviewQuestions": [
+          "哪個系統可以存收執與草稿？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "誰決定走哪種案件，誰實際查到件和附件？",
+      "補件、缺版與核准各由誰登記？"
+    ],
+    "crossTrackNote": "法規專員可逐步參與協調及決策。進不同產品線時仍先讀原法規及用人條件。",
+    "offlinePrintHint": "寫一份最想練的成品和一個要請雇主證明的條件。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：收執上的版本能寫已核准嗎",
+    "summary": "任選一軌，僅做合成醫材文件狀態卡。不登入送件系統，也不處理樣品或臨床、製造操作。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公開文件：",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "食藥署｜115 年醫材線上審查試行公告",
+        "href": "https://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=31708",
+        "note": "115 年 10 月 1 日起試行，範圍及例外依公告。"
+      },
+      {
+        "label": "全國法規資料庫｜醫療器材許可證核發與登錄及年度申報準則",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030128",
+        "note": "查核發、登錄、不同法律程序及年度申報。"
+      }
+    ],
+    "factSummaryHeading": "題面與離線資料：",
+    "factSummary": "公開資料摘要：食藥署試行線上審查，合適案件的核定標示另看機關電子版本。離線欄為內部核可、收件、缺件與正式核定，不把它們合成一欄。\n\n十一月十五日十時，內部清冊二版及標籤草稿尚未核送；機關收執只到一版，未見核准。法規經理查期限與決策，授權主管核內送；專員比收執、清冊及標籤，文件主管覆核案件紀錄。獲授權後才可回已證狀態。",
+    "taskA": {
+      "title": "A 軌｜交內部決策備忘",
+      "instruction": "列時間、兩版、收件和未核。寫誰查誰核、下次查核及對外可怎麼說。"
+    },
+    "taskB": {
+      "title": "B 軌｜交文件差異單",
+      "instruction": "列時間、兩版及缺證、誰查誰核、下次查核，寫案件紀錄可以更新到哪裡。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "任選一軌，共用兩項加上所選軌兩項都完成才算通過。",
+    "rubricItems": [
+      "共用：十一月十五日十時，二版內核未完成，收執只對一版。",
+      "共用：尚未見機關核准，草稿與已收分存。",
+      "A軌：法規經理查期限與決策，授權主管核內送。",
+      "A軌：留下次查核，對外僅可回已證的一版到件。",
+      "B軌：專員比收執、清冊及標籤，文件主管覆核案件紀錄。",
+      "B軌：留下次查核，不把二版或核准寫為既成。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "十一月十五日十時，二版清冊及標籤草稿未核送；機關收執只對一版，尚未見核准。法規經理十一時核期限和決策，授權主管核內部送件。二版草稿與一版機關收執分開歸檔，案件紀錄標二版尚未核送、一版已到、正式核定待查，對外僅可依授權回一版到件，不說二版已送或核准。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "十一月十五日十時，內部清冊二版及標籤草稿未核送，收執只列一版，機關核准未見。專員十二時比收執、清冊和標籤；文件主管覆核案件紀錄。先分存兩版，僅在已收欄記一版及收執所載時間，未載時間則留待查，二版及機關核准保留待查。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 天作品",
+    "title": "四週做法規決策或文件管理作品",
+    "summary": "只用公開政策、法規與合成文件。用可追溯來源、時點及權責驗收。",
+    "tracks": [
+      {
+        "id": "portfolio-1",
+        "title": "法規事務經理",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "查食藥署及全國法規資料庫，交一頁醫材與藥品法源分布，另一人能找到兩個原件位置。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "做一張合成部門責任圖，分決策、查檔、進度回覆及外部主管，核不明欄不越權。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "寫一頁合成改版的範圍與時程決策，明列什麼會改期限、何時需要問誰。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交案件決策、期限和對外口徑樣張；另一人可指出哪句依公告、哪句等待內核。"
+          }
+        ]
+      },
+      {
+        "id": "portfolio-2",
+        "title": "產品法規事務專員",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "取公開準則建合成清冊，列法源、主文件、標籤、日期、版本及狀態，資料回讀可定位。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用三個自造檔名核已送、已收及待查，讓同學依一張索引找出一個版本錯配。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "用公開公告作一份變更追查表，分要求、適用條件及需確認欄，找人回到公告。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交模擬文件包，含清冊、缺證、舊版及回覆日，另一人只看便可追指定欄位。"
+          }
+        ]
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "法規事務經理和專員差在哪？",
+      "answer": "經理查適用法規、內部時程、資源與授權；專員做來源、清冊及收件追查。責任可重疊，需問何時要請人核。",
+      "id": "faq-1"
+    },
+    {
+      "question": "做法規經理和專員怎麼比薪水？",
+      "answer": "拆固定、專案、主管津貼與外務。問多產品及獨立文件責任是否納入定級。只收件、存檔而接不到原件的職缺要核成長。同城同級算保證年額、工時、補件、翻譯和外勤，固浮看書面。",
+      "id": "faq-2"
+    },
+    {
+      "question": "藥品與醫材使用同一套登錄流程嗎？",
+      "answer": "醫材依其法規有登錄或查驗登記等，藥品另依查驗登記審查。入行先問負責產品、申請種類和權限。",
+      "id": "faq-3"
+    },
+    {
+      "question": "一定要藥師才能做法規專員嗎？",
+      "answer": "一般法規事務職沒有統一藥師門檻。用人可有藥學或其他專業偏好；如職務包括法規另設的具名資格，須依規定。",
+      "id": "faq-4"
+    },
+    {
+      "question": "有電子收執即可寫已通過嗎？",
+      "answer": "收執先證明到件。內部核可、補正經過、主管機關正式核准是不同事件。需看正式文件及對應版次。",
+      "id": "faq-5"
+    },
+    {
+      "question": "2026 年文件軟體、線上審查及 AI 可以幫忙什麼？",
+      "answer": "可查版次、提醒欄位及整理公開公告。人仍核適用性、送件資料、權限、主管機關結果和對外狀態，不能用工具替機關核准。",
+      "id": "faq-6"
+    }
+  ],
+  "tools": {
+    "title": "用一個工具接下一步",
+    "summary": "要面談法規團隊時，把案件類別、核准人和可接受的工時記在工作表。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "興趣｜60 題",
+        "meta": "興趣｜60 題",
+        "tone": "neutral",
+        "title": "何倫職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "purposeHint": "想找到有興趣的活動",
+        "description": "先找想投時間的工作活動，縮窄方向。",
+        "ctaLabel": "查看工作興趣"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式｜94 題",
+        "meta": "工作方式｜94 題",
+        "tone": "accent",
+        "title": "職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "purposeHint": "在意環境與工時",
+        "description": "將工作方式和實際職缺條件並排。",
+        "ctaLabel": "對照工作方式"
+      },
+      {
+        "id": "compare",
+        "badge": "任選兩職業",
+        "meta": "任選兩職業",
+        "tone": "roleA",
+        "title": "職業對照工具",
+        "href": "/zh-TW/career/compare",
+        "purposeHint": "搜尋時看見另一種職務",
+        "description": "另選兩個職業查各自的工作產出。",
+        "ctaLabel": "另選兩職業"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面談及作品",
+        "meta": "面談及作品",
+        "tone": "roleB",
+        "title": "職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet",
+        "purposeHint": "要帶問題去找雇主",
+        "description": "留下面談要問的技能、職缺和查證動作。",
+        "ctaLabel": "填職業探索工作表"
+      }
+    ],
+    "profileLinksLabel": "臺灣繁中職業檔案",
+    "profileLinks": [
+      {
+        "label": "法規事務經理職業檔案",
+        "href": "/zh-TW/career/jobs/regulatory-affairs-managers"
+      },
+      {
+        "label": "產品法規事務專員職業檔案",
+        "href": "/zh-TW/career/jobs/regulatory-affairs-specialists"
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "statistics",
+      "title": "勞動部職類薪資原件",
+      "links": [
+        {
+          "label": "勞動部｜114 年職類別薪資調查報告",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "調查方法、詳細表及正式附註。"
+        },
+        {
+          "label": "勞動部｜114 年職類別薪資調查正式表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "全時受僱職業細類月薪與全年所得。"
+        },
+        {
+          "label": "勞動部｜114 年職類別薪資調查正式表 5",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435005.ods",
+          "note": "製造業依子行業，藥品及醫用化學製品製造業。"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "制度、實務及練習原件",
+      "links": [
+        {
+          "label": "全國法規資料庫｜醫療器材管理法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030106",
+          "note": "查驗登記或登錄、醫材商條件與申請主體。"
+        },
+        {
+          "label": "全國法規資料庫｜醫療器材許可證核發與登錄及年度申報準則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030128",
+          "note": "查核發、登錄、不同法律程序及年度申報。"
+        },
+        {
+          "label": "全國法規資料庫｜藥品查驗登記審查準則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030057",
+          "note": "藥品審查制度，依產品及申請類別另核。"
+        },
+        {
+          "label": "食藥署｜115 年醫材線上審查試行公告",
+          "href": "https://www.fda.gov.tw/tc/newsContent.aspx?cid=3&id=31708",
+          "note": "115 年 10 月 1 日起試行，範圍及例外依公告。"
+        },
+        {
+          "label": "經濟部發展／iCAP 收錄｜醫療器材產業法規人員",
+          "href": "https://icap.wda.gov.tw/ap/resources_datum_list_detail.php?I=LLS2619-001v4",
+          "note": "公開索引列 LLS2619-001v4、現行職能名稱與有效日期；法定責任另見醫材法，雇主資格見職缺原件。"
+        },
+        {
+          "label": "台灣就業通｜永勝藥品醫藥法規專員／課長",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/company_desc2.aspx?BRANCH_ID=&EMPLOYER_ID=115587",
+          "note": "永勝藥品工業單一徵才：大學，藥學、化學或生物學相關科系，一年以上藥廠法規經驗；專員月薪 32,000–43,000 元，課長面議。"
+        }
+      ]
+    }
+  ]
+}

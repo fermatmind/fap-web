@@ -1,0 +1,660 @@
+{
+  "pairId": "judicial-law-clerks-vs-probation-officers-and-correctional-treatment-specialists",
+  "locale": "en",
+  "title": "Judicial Law Clerks vs. Probation Officers: Research or Supervision?",
+  "shortTitle": "Judicial Law Clerks vs. Probation Officers",
+  "description": "Compare U.S. chambers research and community supervision, pay and entry requirements, then try a paper exercise using public federal forms.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A judge needs a clear answer to a legal question; a person under supervision has submitted a monthly financial report. The judicial law clerk researches the question and drafts a memorandum for chambers. The probation officer checks the report and records what is known or still missing. A correctional treatment specialist may instead build or coordinate a service plan. Choose between sustained legal analysis for a decision-maker and work that follows people, records, conditions and services over time. Both demand careful evidence, but a record is not a ruling.",
+    "roleA": {
+      "badgeTitle": "Judicial Law Clerk",
+      "riasecLabel": "Holland CEI",
+      "aliases": "Judicial law clerk; chambers law clerk",
+      "keywords": "Legal research, record review, memorandum, draft order"
+    },
+    "roleB": {
+      "badgeTitle": "Probation Officer or Correctional Treatment Specialist",
+      "riasecLabel": "Holland SCE",
+      "aliases": "Probation officer; community supervision officer; correctional treatment specialist",
+      "keywords": "Interviews, investigation, supervision conditions, service coordination"
+    },
+    "interviewBoundaryTitle": "What would I actually hand over?",
+    "interviewBoundaryQuestions": [
+      "Which legal question would a new clerk research, and who reviews the memorandum before it reaches the judge?",
+      "Would I investigate for sentencing, supervise a caseload, coordinate treatment, or combine those assignments?"
+    ],
+    "riasecBoundaryNote": "The badges rank the top three dimensions of FermatMind’s RIASEC vectors; the separate interest codes here are CEI and SCE. Interests describe activities worth exploring, not qualification or proof of ability."
+  },
+  "topology": {
+    "title": "One case, different work products",
+    "summary": "A federal judgment records the court’s decision and any imposed conditions. The following is a paper handoff to show the different contributions; actual access, assignments and procedures belong to the court and office.",
+    "ariaLabel": "A case record moves through legal research and supervision.",
+    "leftZoneTitle": "Chambers",
+    "leftSteps": [
+      {
+        "title": "Identify the question",
+        "detail": "Separate legal issue from asserted facts."
+      },
+      {
+        "title": "Research authority",
+        "detail": "Check the relevant law and citations."
+      },
+      {
+        "title": "Draft for review",
+        "detail": "The judge decides the question."
+      }
+    ],
+    "centerZoneTitle": "Case record",
+    "upperBridge": {
+      "title": "Court to supervision",
+      "line1": "Judgment",
+      "line2": "Imposed conditions"
+    },
+    "lowerBridge": {
+      "title": "Record to court",
+      "line1": "Verified facts",
+      "line2": "Remaining questions"
+    },
+    "rightZoneTitle": "Supervision",
+    "rightSteps": [
+      {
+        "title": "Read conditions",
+        "detail": "Identify the actual signed order."
+      },
+      {
+        "title": "Check report",
+        "detail": "Verify entries and supporting records."
+      },
+      {
+        "title": "Document and route",
+        "detail": "Follow the office’s review process."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the titles",
+    "summary": "Both work with records, but the deliverable, recipient and source of pressure differ. The occupation group on the right covers more than one assignment.",
+    "roleAColumn": "Judicial Law Clerk",
+    "roleBColumn": "Probation Officer or Correctional Treatment Specialist",
+    "expandButtonLabel": "Show 3 more dimensions",
+    "collapseButtonLabel": "Hide extra dimensions",
+    "rows": [
+      {
+        "id": "r0",
+        "dimension": "Court research",
+        "roleA": "Read briefs, check citations, research controlling law and draft a bench memorandum or proposed order. A chambers clerk supports the judge rather than deciding the case.",
+        "roleB": "An officer may prepare a presentence investigation and report for a court. The investigation assembles and verifies information; sentencing remains the judge’s decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r1",
+        "dimension": "Following a case",
+        "roleA": "An appellate or trial chambers assignment may involve different issues and documents. Ask whether the work is motion research, draft opinions, hearings or a mixture.",
+        "roleB": "A supervision assignment can include appointments, community visits, documentation and referrals. A correctional treatment role may focus on assessment and service planning, not every federal report.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r2",
+        "dimension": "Delivery and review",
+        "roleA": "Deliver a concise legal question, relevant facts, authority, competing arguments and a recommendation for the judge to review. Preserve uncertainty when the record does not establish a fact.",
+        "roleB": "Deliver a report or case note that distinguishes source, verification, outstanding questions and action taken. A supervisor or court receives information under the office’s procedures; the report does not itself decide a violation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r3",
+        "dimension": "Working conditions and friction",
+        "roleA": "A deadline for a hearing or opinion may require sustained desk research and repeated edits. A term appointment can end on a fixed date; ask about the length, workload, confidentiality and feedback.",
+        "roleB": "The role can combine office paperwork with interviews and travel into the community. Difficult conversations, documentation deadlines and safety protocols are part of the decision. Ask about caseload, field coverage, training and backup.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r4",
+        "dimension": "Tools and materials",
+        "roleA": "Use legal databases, citators, court rules, the record and a word processor to trace a proposition to authority. An incorrect quotation or citation can undermine an otherwise polished memo.",
+        "roleB": "Use the signed conditions, a supervision report, interview notes and agency case records. Confirm a document’s origin and date before interpreting an entry, and protect personal information.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r5",
+        "dimension": "Entry and switching",
+        "roleA": "Federal chambers hiring and individual judges set eligibility; legal education and writing matter. California’s appellate law clerk classification requires State Bar admission plus administrative or clerical experience, with a stated provisional-program substitute.",
+        "roleB": "BLS describes a bachelor’s degree as typical for the occupation; agencies set hiring and training requirements. Texas requires an accredited bachelor’s degree for the specified officers who supervise defendants on community supervision.",
+        "defaultVisible": false
+      },
+      {
+        "id": "r6",
+        "dimension": "Approval and authority",
+        "roleA": "A clerk’s draft or recommendation is not an order. The judge signs and decides; check who gives feedback and which matters a clerk may handle.",
+        "roleB": "The officer records and reports within assigned authority. A positive balance on a form does not establish what a person can pay or whether an order was violated. The judge decides matters requiring a ruling.",
+        "defaultVisible": false
+      },
+      {
+        "id": "r7",
+        "dimension": "Career direction",
+        "roleA": "A clerkship can build legal research, writing and court experience. A term role has an endpoint; compare the support and next-step network with its length and compensation.",
+        "roleB": "Compare a position centered on investigations, ongoing supervision or treatment coordination. Each develops a different portfolio; job titles alone do not reveal which work you will own.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A monthly report reaches a court team",
+    "summary": "This synthetic example uses no real case information. A judgment and a report are different documents, and the blank forms do not themselves establish a person’s obligations.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "A simulated signed judgment contains a financial reporting condition. The monthly report shows net earnings of $1,200, other cash inflows of $200 and outflows of $1,100. The arithmetic difference is $300; the payment terms and proof of the entries are not supplied.",
+    "triggerCaveat": "The $300 is a calculation from reported totals, not verified disposable income, a payment requirement or a finding of violation.",
+    "rows": [
+      {
+        "stage": "Check the source",
+        "roleLabel": "Probation officer",
+        "tone": "roleB",
+        "verifiedFacts": "The simulated form entries total $1,400 in cash inflows and $1,100 in outflows.",
+        "openGaps": "Supporting evidence, the signed condition and payment schedule remain to be checked.",
+        "actionAndApproval": "The officer records the arithmetic and requests verification through office procedures; the officer does not treat the difference as proof of a breach."
+      },
+      {
+        "stage": "Frame the issue",
+        "roleLabel": "Judicial law clerk",
+        "tone": "roleA",
+        "verifiedFacts": "The report gives entries, and the signed judgment supplies the actual condition.",
+        "openGaps": "The exact legal question and governing authority require review.",
+        "actionAndApproval": "Under the judge’s direction, the clerk prepares a legal research memorandum separating the verified record from assumptions; the judge decides any question requiring a ruling."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What makes the handoff usable?",
+    "recoveryAcceptanceCriteria": "Keep the original figures, source, calculated difference, unverified entries, exact signed condition and next owner visible. A reviewer should be able to reproduce the calculation and find the missing record without treating a draft as a court decision.",
+    "defenseLayerNote": "Only authorized personnel handle real case data. The exercise below uses synthetic values and requires no submission, access to a real case, or contact with a supervised person."
+  },
+  "payAndCerts": {
+    "title": "Pay, education and entry",
+    "summary": "A national wage distribution is a starting point, not an offer or an earnings forecast. Entry timing and education costs can change the comparison substantially.",
+    "salaryHeading": "National distribution and five-year cash illustration",
+    "salaryBody": "The 2025 U.S. median was $64,920 for judicial law clerks and $66,270 for probation officers and correctional treatment specialists. Yet the clerk 90th percentile of $113,140 exceeds the other group’s $107,790 threshold: medians do not rank every individual. At the 10th / 25th / 50th / 75th / 90th percentiles, annual wages were $46,180 / $52,870 / $64,920 / $80,420 / $113,140 for SOC 23-1012 and $46,840 / $54,250 / $66,270 / $84,780 / $107,790 for SOC 21-1092. Both are national May 2025 OEWS employee estimates in dollars per year. The second group includes different supervision and treatment roles. Straight-time gross wages exclude overtime premiums and employer-paid benefits. The national medians can be subtracted as descriptive thresholds, but the $1,350 difference is not a same-city offer or a causal effect of a career choice.\n\nA court or agency offer can combine a salary grade, paid leave and retirement or health contributions; extra pay depends on the position and written terms. Chambers appointments may have a defined term. Supervision roles can carry travel or on-call requirements. Verify the classification, paid hours and whether mileage, training and overtime are paid instead of assuming a benefit. Neither national distribution shows the net cost of a law degree or a person’s debt.\n\nFor an illustrative five-year comparison, start with a completed bachelor’s degree and ignore taxes, living costs, interest and borrowing. Assume the clerk route pays $20,000 net tuition per year for three years and then earns $65,000 in each of years four and five: $130,000 minus $60,000 equals $70,000 cumulative before the excluded costs. Assume the officer route costs $2,000 in training in year one and pays $50,000 each year for five years: $250,000 minus $2,000 equals $248,000. The difference is $178,000 under these invented inputs, not a prediction. Grants, debt interest, wages during study, an actual job offer and an existing law degree can materially change the result. Compare school net costs after grants, record loans separately, and recalculate with your own timeline.",
+    "certs": [
+      {
+        "name": "Legal education and court hiring",
+        "officialScope": "Federal chambers hiring is governed by judiciary qualifications and the appointing judge’s requirements. Check the announcement and whether degree completion, legal research and writing samples are required.",
+        "workplaceBoundary": "A law degree, admission to a bar and a court appointment are separate milestones. The clerk supports judicial decision-making; appointment does not confer judicial authority.",
+        "verificationTips": "Check the actual court and judge, appointment length and the qualifications as of the application date.",
+        "officialLinks": [
+          {
+            "label": "Judicial law clerk tasks",
+            "href": "https://www.onetonline.org/link/summary/23-1012.00",
+            "note": ""
+          },
+          {
+            "label": "California Courts of Appeal law clerk class",
+            "href": "https://courts.ca.gov/sites/default/files/courts/default/2024-12/appspec-2564.pdf",
+            "note": "Class 2564; revised 2020."
+          }
+        ]
+      },
+      {
+        "name": "California appellate clerk class",
+        "officialScope": "The Courts of Appeal law clerk classification requires admission to the California State Bar and one year of administrative or clerical experience. Its published specification permits participation in the California Provisional Bar Licensing Program as a substitute subject to its terms.",
+        "workplaceBoundary": "This is one California appellate classification, not a rule for every clerkship in the state.",
+        "verificationTips": "Read the class specification and current vacancy, including any program dates and conditions.",
+        "officialLinks": [
+          {
+            "label": "California Courts of Appeal law clerk class",
+            "href": "https://courts.ca.gov/sites/default/files/courts/default/2024-12/appspec-2564.pdf",
+            "note": "Class 2564; revised 2020."
+          }
+        ]
+      },
+      {
+        "name": "Community supervision appointment",
+        "officialScope": "Texas requires a qualifying bachelor’s degree for an officer supervising defendants placed on community supervision. Federal and other state offices have their own hiring and training rules.",
+        "workplaceBoundary": "The Texas rule applies to the defined appointment; it does not establish a universal credential for every treatment specialist.",
+        "verificationTips": "Check the agency, assignment, screening, training and degree requirements before paying for a credential.",
+        "officialLinks": [
+          {
+            "label": "Texas community supervision officers",
+            "href": "https://statutes.capitol.texas.gov/GetStatute.aspx?Code=GV&Value=76",
+            "note": "Section 76.005(b); defined supervision role."
+          },
+          {
+            "label": "Federal probation careers",
+            "href": "https://www.uscourts.gov/careers/who-works-judiciary/us-probation-pretrial-services-careers",
+            "note": ""
+          },
+          {
+            "label": "BLS probation occupation handbook",
+            "href": "https://www.bls.gov/ooh/community-and-social-service/probation-officers-and-correctional-treatment-specialists.htm",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare written offers",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay",
+        "question": "What is guaranteed annual cash, and what depends on overtime, on-call work or a discretionary payment?"
+      },
+      {
+        "label": "Grade",
+        "question": "Which level, experience and responsibilities determine the initial grade and later review?"
+      },
+      {
+        "label": "Core work",
+        "question": "When can a new hire draft a memo or document a supervised case with feedback, rather than perform only repetitive support?"
+      },
+      {
+        "label": "Costs",
+        "question": "What paid weeks, benefits, travel and education costs belong in a same-city comparison?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a 30-day work sample",
+    "summary": "Choose one track. Use free public originals and synthetic data only. Each week makes a distinct artifact that another person can check; do not send it to a court or include personal information.",
+    "tracks": [
+      {
+        "id": "chambers",
+        "title": "Chambers research",
+        "badge": "Clerk track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the public AO 245B judgment form and make a one-page index of its judgment, signature and supervision-condition sections. Identify each page or field and describe what the blank form does and does not establish."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Using the published California appellate law clerk specification, create a two-column duty map: research and memorandum tasks on one side, administrative tasks on the other. Cite the relevant section and identify who receives the work."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a one-page research plan for an invented question about a signed supervision condition. List the record needed, an issue to research, the source hierarchy and two unknowns. Do not invent a legal conclusion or cite a case you have not read."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble the index, duty map and research plan into a short chambers packet. Check that each factual assertion points to an original or is marked as an assumption, and that the proposed disposition remains for the judge."
+          }
+        ]
+      },
+      {
+        "id": "supervision",
+        "title": "Investigation and supervision",
+        "badge": "Officer track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the federal courts’ public presentence investigation description and draw a one-page sequence from investigation to report to sentencing. Label who collects information and who makes the sentencing decision."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a blank field dictionary from PROB 8 page 1 Part D. Record net earnings, other cash inflows and total cash inflows and outflows, with a page reference. Do not fill it with personal information."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a synthetic source log for a different invented month: identify the report entry, a document that could verify it, its status and a question for the assigned officer. Do not infer a violation or contact anyone."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Package the process map, field dictionary and source log. Have a reviewer trace each entry to its source or an explicit unknown, reproduce any arithmetic and identify what still needs verification before any report is routed."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Choose a skill to practice and independently decide which working conditions you can accept. A check in one column does not score the other.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "issue",
+        "track": "roleA",
+        "label": "Frame a legal issue",
+        "summary": "Turn a case record into a focused question and distinguish facts from disputed assertions.",
+        "interviewQuestions": [
+          "How is a new clerk’s first bench memorandum reviewed?"
+        ]
+      },
+      {
+        "id": "authority",
+        "track": "roleA",
+        "label": "Check authority",
+        "summary": "Trace a proposition to a current source and record an uncertainty.",
+        "interviewQuestions": [
+          "Which legal research tools and citation review support are provided?"
+        ]
+      },
+      {
+        "id": "verify",
+        "track": "roleB",
+        "label": "Verify a report",
+        "summary": "Keep a reported value, its source and verification status distinct.",
+        "interviewQuestions": [
+          "How does a new officer document missing supporting information?"
+        ]
+      },
+      {
+        "id": "services",
+        "track": "roleB",
+        "label": "Coordinate a handoff",
+        "summary": "Identify the service need, referral owner and follow-up record without promising an outcome.",
+        "interviewQuestions": [
+          "Which referrals and follow-up steps belong to this position?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to compare",
+    "conditionsOptions": [
+      {
+        "id": "term",
+        "track": "roleA",
+        "label": "Term and deadlines",
+        "summary": "Compare appointment length, renewal possibilities, judicial deadlines and feedback.",
+        "interviewQuestions": [
+          "What is the appointment term and how are urgent assignments handled?"
+        ]
+      },
+      {
+        "id": "desk",
+        "track": "roleA",
+        "label": "Sustained desk work",
+        "summary": "Consider extended reading and revision alongside the court’s schedule.",
+        "interviewQuestions": [
+          "How does the team divide hearings, research and drafting?"
+        ]
+      },
+      {
+        "id": "field",
+        "track": "roleB",
+        "label": "Community work and safety",
+        "summary": "Consider travel, field visits, difficult conversations and available backup.",
+        "interviewQuestions": [
+          "How are field visits planned and supported?"
+        ]
+      },
+      {
+        "id": "cases",
+        "track": "roleB",
+        "label": "Caseload and records",
+        "summary": "Compare case assignments, reporting deadlines and time for documenting contacts.",
+        "interviewQuestions": [
+          "How are caseloads assigned and reviewed?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring a vacancy and identify one deliverable, reviewer and working condition."
+    ],
+    "crossTrackNote": "Research and careful records are useful in both tracks. Work setting and authority remain independent decisions.",
+    "offlinePrintHint": "Save these questions with the specific vacancy you are comparing."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a five-minute court-record handoff",
+    "summary": "Choose one track. Read the public form fields and the complete synthetic card below, then write a short note on paper. No access to a real case, submission or contact is needed.",
+    "publicLinksHeading": "Public originals: ",
+    "publicLinks": [
+      {
+        "label": "Federal judgment form AO 245B",
+        "href": "https://www.uscourts.gov/sites/default/files/ao245b.pdf",
+        "note": "Rev. 11/25, conditions and judgment."
+      },
+      {
+        "label": "Monthly supervision form PROB 8",
+        "href": "https://www.arep.uscourts.gov/sites/arep/files/Form%20-%20Prob%208.pdf",
+        "note": "Rev. 7/04, page 1 Part D."
+      }
+    ],
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Exercise material: ",
+    "factSummary": "AO 245B is a blank federal judgment form with a judge’s signature and supervision-condition sections; an actual signed judgment supplies the particular conditions. PROB 8 page 1 Part D asks for net earnings from employment, other cash inflows, total monthly cash inflows and total monthly cash outflow.\n\nSynthetic card: an imaginary signed judgment includes a financial reporting condition, but the exact wording and payment schedule are unavailable. A monthly report lists net earnings $1,200, other cash inflows $200 and outflows $1,100. No supporting documents have been checked. The officer is assigned to verify the report; the judge decides questions requiring a ruling. The clerk has been asked to frame a legal research question for chambers.",
+    "taskA": {
+      "title": "Track A: chambers note",
+      "instruction": "Calculate the reported inflows and difference. Write the legal question and identify the precise order and authority the judge needs researched. Separate verified form fields from the invented entries; do not decide a violation."
+    },
+    "taskB": {
+      "title": "Track B: supervision note",
+      "instruction": "Calculate the reported inflows and difference. Record which entries and supporting documents require verification, and identify the condition or payment terms that remain missing. Do not treat the balance as proof of noncompliance."
+    },
+    "rubricTitle": "Check your note",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Use both shared checks and both checks for your selected track.",
+    "rubricItems": [
+      "Both: Show $1,200 plus $200 equals $1,400 and $1,400 minus $1,100 equals $300.",
+      "Both: Mark the entries unverified and avoid calling the difference a violation or payment obligation.",
+      "Track A: Frame a legal question and identify the signed judgment and governing authority to research.",
+      "Track A: Send the memorandum to the judge for decision rather than deciding it.",
+      "Track B: Identify earnings, other inflows and outflows for verification against supporting records.",
+      "Track B: Identify the missing exact condition and payment schedule and record the next verification step."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "The synthetic report lists $1,200 net earnings and $200 other inflows, totaling $1,400. Subtracting $1,100 reported outflows leaves $300; none of these entries has been verified, and the difference is not proof of a violation or amount due. For the judge, the research question is what the actual financial reporting condition requires and what legal standard governs an alleged failure. Obtain the signed judgment, payment schedule and relevant authority before assessing the question. I would submit the research memorandum to the judge, who decides any ruling.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "The synthetic report lists $1,200 in net earnings plus $200 in other inflows, or $1,400; less $1,100 in reported outflows, the difference is $300. The entries are unverified, so this is neither a finding of violation nor an amount due. I would seek proof of earnings, information supporting the other inflow and a breakdown or support for the outflows. I would obtain the exact signed reporting condition and payment schedule, record what remains unavailable, and route the verification note under office procedures."
+  },
+  "tools": {
+    "title": "Choose the next question",
+    "summary": "Use the one tool that matches your current decision.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland career interest test",
+        "description": "Explore the activities you want to try.",
+        "purposeHint": "Use this when you have not chosen a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career planning and work style test",
+        "description": "Reflect on work preferences and conditions.",
+        "purposeHint": "Use this when the work setting is the open question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put two other career profiles side by side.",
+        "purposeHint": "Use this when another occupation is on your shortlist.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Save interview questions",
+        "description": "Record your observations and next action.",
+        "purposeHint": "Use this when you have a vacancy to investigate.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read both profiles",
+    "profileLinks": [
+      {
+        "label": "Judicial Law Clerks",
+        "href": "/en/career/jobs/judicial-law-clerks"
+      },
+      {
+        "label": "Probation Officers and Correctional Treatment Specialists",
+        "href": "/en/career/jobs/probation-officers-and-correctional-treatment-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "Which offer is better paid?",
+      "answer": "Compare guaranteed cash and benefits at the same location and level. A chambers salary and a supervision salary may each be set by a grade, with paid leave and retirement contributions separate from base pay. Check whether overtime, on-call time, travel or a bonus changes the amount and what is guaranteed. The national median difference is descriptive, not an offer forecast. Ask whether a higher grade corresponds to substantive legal research or case responsibility and how progression is assessed. Avoid an opening that promises advancement while leaving the first year entirely in clerical copying or data entry: look for supervised opportunities to prepare an actual memorandum or verified case record. Add paid weeks, health and retirement costs, commuting and training to a same-city annual comparison, then run it again without uncertain extra pay."
+    },
+    {
+      "id": "education",
+      "question": "Can I enter without law school?",
+      "answer": "A probation or treatment position may be accessible with a qualifying bachelor’s degree, subject to the specific agency’s screening and training. A judicial law clerk position must be checked against that court’s requirements; California’s appellate clerk class requires California Bar admission or the stated provisional-program substitute and other listed experience. A bachelor’s and a law degree are different investments. Price tuition after grants, borrowing and years before full-time pay rather than assuming the national median will immediately apply."
+    },
+    {
+      "id": "judge",
+      "question": "Does the clerk decide the case?",
+      "answer": "No. A clerk researches the record and law and drafts for the judge. A proposed order or memorandum is a work product for review; a judicial decision belongs to the judge. The exact assignment and authority depend on the court and judge, so ask how drafts are reviewed and what the clerk handles independently."
+    },
+    {
+      "id": "report",
+      "question": "Does a positive monthly balance prove a violation?",
+      "answer": "No. The report’s inflow minus outflow is arithmetic based on reported entries. It does not establish verified income, available money, a payment schedule or noncompliance with an actual order. An officer checks records and conditions under office procedures; a judge decides matters requiring a ruling. Never submit a practice form or use someone’s real financial information."
+    },
+    {
+      "id": "state",
+      "question": "Are the qualifications the same across states?",
+      "answer": "No. Federal, state and local courts or agencies set different requirements. The California Courts of Appeal classification specifies a bar qualification for that class, while Texas law specifies a bachelor’s requirement for a defined community-supervision officer appointment. Neither example establishes a requirement for every position in its state. Read the current opening and the source named by its employer."
+    },
+    {
+      "id": "roles",
+      "question": "Do all correctional treatment specialists write presentence reports?",
+      "answer": "No. The occupational group includes different work assignments. Federal probation officers can investigate for sentencing and prepare a report; another position may emphasize assessment, a treatment plan, referrals or follow-up. Ask for the proportion of investigation, supervision and treatment coordination in the actual assignment, without assuming the occupational wage table distinguishes them."
+    },
+    {
+      "id": "automation",
+      "question": "What can software help with in 2026?",
+      "answer": "A word processor can organize a draft and a spreadsheet can add reported cash entries. Legal research tools can help locate authority; a case-management system can store records when the office authorizes it. A person must still verify the source and current authority, interpret an order, distinguish reported from verified facts and use the organization’s confidentiality rules. A generated answer or calculated balance does not make a judicial decision."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupations and national wages",
+      "links": [
+        {
+          "label": "Judicial law clerk tasks",
+          "href": "https://www.onetonline.org/link/summary/23-1012.00",
+          "note": ""
+        },
+        {
+          "label": "Probation and treatment tasks",
+          "href": "https://www.onetonline.org/link/summary/21-1092.00",
+          "note": ""
+        },
+        {
+          "label": "Judicial clerk national wages",
+          "href": "https://www.onetonline.org/link/localwages/23-1012.00",
+          "note": "May 2025 OEWS; SOC 23-1012."
+        },
+        {
+          "label": "Probation and treatment national wages",
+          "href": "https://www.onetonline.org/link/localwages/21-1092.00",
+          "note": "May 2025 OEWS; SOC 21-1092."
+        },
+        {
+          "label": "OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": ""
+        },
+        {
+          "label": "BLS probation occupation handbook",
+          "href": "https://www.bls.gov/ooh/community-and-social-service/probation-officers-and-correctional-treatment-specialists.htm",
+          "note": ""
+        },
+        {
+          "label": "BLS law clerk occupation overview",
+          "href": "https://www.bls.gov/ooh/about/data-for-occupations-not-covered-in-detail.htm",
+          "note": "Judicial law clerk entry education and work."
+        },
+        {
+          "label": "BLS wage percentile definitions",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Interpretation of occupational percentiles."
+        }
+      ]
+    },
+    {
+      "id": "case",
+      "title": "Federal forms and case process",
+      "links": [
+        {
+          "label": "Federal judgment form AO 245B",
+          "href": "https://www.uscourts.gov/sites/default/files/ao245b.pdf",
+          "note": "Rev. 11/25, conditions and judgment."
+        },
+        {
+          "label": "Monthly supervision form PROB 8",
+          "href": "https://www.arep.uscourts.gov/sites/arep/files/Form%20-%20Prob%208.pdf",
+          "note": "Rev. 7/04, page 1 Part D."
+        },
+        {
+          "label": "Federal probation careers",
+          "href": "https://www.uscourts.gov/careers/who-works-judiciary/us-probation-pretrial-services-careers",
+          "note": ""
+        },
+        {
+          "label": "Federal presentence investigations",
+          "href": "https://www.uscourts.gov/about-federal-courts/probation-and-pretrial-services/presentence-investigations",
+          "note": ""
+        },
+        {
+          "label": "Supervision conditions and authority",
+          "href": "https://www.uscourts.gov/about-federal-courts/probation-and-pretrial-services/post-conviction-supervision/overview-probation-and-supervised-release-conditions/chapter-1-authority-probation-and-supervised-release-conditions",
+          "note": "Judgment-specific conditions and district variation."
+        },
+        {
+          "label": "Instructions related to conditions",
+          "href": "https://www.uscourts.gov/about-federal-courts/probation-and-pretrial-services/post-conviction-supervision/overview-probation-and-supervised-release-conditions/chapter-2-following-instructions-related-conditions-supervision",
+          "note": "Scope of officer instructions."
+        }
+      ]
+    },
+    {
+      "id": "entry",
+      "title": "State examples and education",
+      "links": [
+        {
+          "label": "California Courts of Appeal law clerk class",
+          "href": "https://courts.ca.gov/sites/default/files/courts/default/2024-12/appspec-2564.pdf",
+          "note": "Class 2564; revised 2020."
+        },
+        {
+          "label": "Texas community supervision officers",
+          "href": "https://statutes.capitol.texas.gov/GetStatute.aspx?Code=GV&Value=76",
+          "note": "Section 76.005(b); defined supervision role."
+        },
+        {
+          "label": "Compare student aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": ""
+        },
+        {
+          "label": "Federal law clerk hiring standards",
+          "href": "https://www.ord.uscourts.gov/index.php/court-info/careers",
+          "note": "Law school and judicial hiring standards."
+        },
+        {
+          "label": "Federal law clerk handbook",
+          "href": "https://www.nhd.uscourts.gov/sites/default/files/pdf/HR/Law%20Clerk%20Handbook.pdf",
+          "note": "Fourth edition; confidentiality and chambers work."
+        },
+        {
+          "label": "Federal judicial legal careers",
+          "href": "https://www.uscourts.gov/careers/who-works-judiciary/legal-careers",
+          "note": "Law clerk and staff attorney work."
+        }
+      ]
+    }
+  ]
+}

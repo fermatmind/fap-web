@@ -1,0 +1,583 @@
+{
+  "pairId": "electrical-and-electronics-repairers-powerhouse-substation-and-relay-vs-power-distributors-and-dispatchers",
+  "locale": "en",
+  "title": "Substation and Relay Repairers vs. Power Distributors and Dispatchers: Equipment Repair or Grid Coordination?",
+  "description": "Compare relay repair and power dispatch by equipment, shift coordination, training, pay and working conditions.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A substation relay record is missing a test result while a control-room shift record has an unresolved status question. One role focuses on the equipment and its documented condition; the other watches the power system and coordinates its operation. Relay repairers work with assigned protection equipment, drawings and test records. Dispatchers monitor conditions, communicate with field crews and pass unresolved issues to the next shift. Neither title alone grants authority to switch equipment or return it to service.",
+    "roleA": {
+      "badgeTitle": "Substation and relay repairer",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Relay technician, substation technician",
+      "keywords": "Protective relay, test record, protection circuit, controlled drawing"
+    },
+    "roleB": {
+      "badgeTitle": "Power distributor and dispatcher",
+      "riasecLabel": "Holland RCE",
+      "aliases": "Power dispatcher, distribution system operator",
+      "keywords": "System status, control room, shift log, clearance"
+    },
+    "interviewBoundaryTitle": "Ask where the work and authority sit",
+    "interviewBoundaryQuestions": [
+      "Which relays and protection equipment would I be assigned, and who reviews test records and authorizes return to service?",
+      "Which system and real-time position would I monitor, and who controls clearances and shift handoffs?"
+    ],
+    "riasecBoundaryNote": "Holland labels rank the top three axes of FermatMind’s occupation vectors. O*NET’s separate interest codes are RCI and RC. Interests suggest activities to explore; they do not prove skill, certification or suitability."
+  },
+  "topology": {
+    "title": "One protection issue, two work streams",
+    "summary": "This fictional example follows a protection equipment question and a system-status question to their assigned leads. Neither note is an operating instruction.",
+    "ariaLabel": "Equipment records and system operations converge on an authorized handoff",
+    "leftZoneTitle": "Equipment record",
+    "leftSteps": [
+      {
+        "title": "Identify the equipment",
+        "detail": "Match the relay and its controlled drawing to the work record. A device name alone does not establish its condition or a test result."
+      },
+      {
+        "title": "Document the result",
+        "detail": "A qualified worker records the evidence from assigned work under employer procedures. Distinguish a relay’s functional output from the protection circuit."
+      },
+      {
+        "title": "Hand off for review",
+        "detail": "Send the record and any missing result to the equipment lead. The repairer’s note is not itself permission to restore equipment."
+      }
+    ],
+    "centerZoneTitle": "Shared handoff",
+    "upperBridge": {
+      "title": "Equipment evidence",
+      "line1": "Relay identity and documented result",
+      "line2": "Missing results stay open for review"
+    },
+    "lowerBridge": {
+      "title": "Operational evidence",
+      "line1": "System status and crew communication",
+      "line2": "Unconfirmed status stays open for review"
+    },
+    "rightZoneTitle": "System record",
+    "rightSteps": [
+      {
+        "title": "Read the system picture",
+        "detail": "A dispatcher records the reported status and time, separating a confirmed indication from an unresolved report or assumption."
+      },
+      {
+        "title": "Coordinate the handoff",
+        "detail": "Communicate with the relevant operations and field leads under the employer’s procedures. Keep clearances and authority with the assigned personnel."
+      },
+      {
+        "title": "Transfer the open issue",
+        "detail": "The next shift receives the status, missing evidence and responsible contact. Only the organization’s authorized personnel decide any actual operating action."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the titles",
+    "summary": "The same power system can require both equipment-specific evidence and a system-wide operating picture.",
+    "roleAColumn": "Relay repairer",
+    "roleBColumn": "Power dispatcher",
+    "expandButtonLabel": "Show 4 more rows: conditions, entry, authority and transition",
+    "collapseButtonLabel": "Hide 4 rows: conditions, entry, authority and transition",
+    "rows": [
+      {
+        "id": "object",
+        "dimension": "Work object",
+        "roleA": "Assigned powerhouses, substations and protective relays. A repairer reads drawings and settings, checks assigned equipment and documents results. Exact devices and procedures depend on the utility.",
+        "roleB": "An assigned power system and its operating conditions. A dispatcher monitors information, communicates with other operators and field crews, and records system status. The actual control boundary depends on the employer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "output",
+        "dimension": "Work product",
+        "roleA": "An equipment record connects a particular relay or component to the work performed, readings and unresolved questions. The record supports review; it is not a blanket declaration that the protection system is safe.",
+        "roleB": "A shift log or status handoff connects system indications, communications and open issues to the next responsible operator. A log preserves context but does not independently authorize a switching action.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Controlled drawings, relay settings, test instruments, equipment manuals and maintenance records are relevant to assigned work. Instrument use and protective procedures require employer training and authorization.",
+        "roleB": "System displays, communications equipment, operating procedures, status records and shift logs support the assigned operating position. A display requires interpretation and confirmation; a screen indication is not the whole field picture.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "Employer and work cycle",
+        "roleA": "Utility and power-system employers need equipment maintained through planned work and unforeseen problems. Ask how maintenance windows, outages and emergency callouts affect the actual position.",
+        "roleB": "A utility or system operator can staff a control room around the operating needs of its network. The Seattle classification describes rotating shifts and possible on-call work; it is one employer’s example, not a national frequency estimate.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Conditions and trade-offs",
+        "roleA": "Equipment access, field travel, detailed records and physical work around electrical infrastructure can be demanding. Ask about weather exposure, travel, on-call periods and the employer’s safety training before comparing a desk-based offer.",
+        "roleB": "Continuous attention, time-sensitive communications and shift handoffs can be demanding even when the work is indoors. Ask about nights, weekends, staffing, rest periods and responsibility for unresolved issues.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Preparation and entry",
+        "roleA": "Electrical or electronics knowledge, drawing literacy and supervised equipment training are relevant. A job posting can require experience or a specific credential; a general course alone does not qualify someone on a utility’s relay equipment.",
+        "roleB": "Compare system knowledge, communications, shift readiness and the employer’s position-specific training. Seattle’s third-level classification asks for two years at assistant level or stated equivalent; this is not an entry-level requirement for every dispatcher.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Review and responsibility",
+        "roleA": "Record evidence and identify missing results for the designated equipment lead. The employer’s procedures determine who reviews the work and who is authorized to approve return to service; the title alone does not transfer that authority.",
+        "roleB": "Keep system status and clearance information accurate and pass open items to the designated operations lead. A covered real-time position may have NERC requirements; the employer determines duties and authorized actions for the actual position.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transition",
+        "dimension": "Moving between paths",
+        "roleA": "Electrical diagrams and protection knowledge can help a move toward operations, but the new position can require additional system-specific training and authorization. Ask how prior experience is evaluated rather than assuming automatic transfer.",
+        "roleB": "System awareness and careful communication can help a move toward equipment work, but hands-on relay work needs equipment-specific preparation and the utility’s authorization. A control-room title is not evidence of field qualification.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One feeder crosses a shift",
+    "summary": "In this fictional case, a dispatcher and relay repairer coordinate records for the same feeder.",
+    "triggerLabel": "During a shift: ",
+    "triggerBody": "A fictional feeder F-14 has a protective relay identified in equipment note P-14. Its functional result is missing, and the dispatcher’s shift record shows the feeder status is unconfirmed. The repairer supplies the equipment record to the equipment lead and dispatcher. The dispatcher keeps the status and missing evidence visible for the operations lead and next shift; neither record proves the feeder is ready to return.",
+    "triggerCaveat": "The notes, leads and situation are fictional. No equipment work or operating action is requested.",
+    "rows": [
+      {
+        "stage": "Equipment evidence",
+        "roleLabel": "Relay repairer",
+        "tone": "roleA",
+        "verifiedFacts": "P-14 identifies the protective relay for fictional feeder F-14.",
+        "openGaps": "The functional result and equipment condition are not documented.",
+        "actionAndApproval": "The repairer sends the relay identifier, feeder reference and missing-result question to the equipment lead and dispatcher; no result or diagnosis is invented."
+      },
+      {
+        "stage": "Shift evidence",
+        "roleLabel": "Power dispatcher",
+        "tone": "roleB",
+        "verifiedFacts": "The shift record concerns that same fictional feeder F-14 and reports unconfirmed status.",
+        "openGaps": "The actual system status and reviewed protection result are not established.",
+        "actionAndApproval": "The dispatcher records the missing evidence and hands the feeder reference and repairer’s record to the operations lead and next shift. No switching or clearance is directed by this exercise."
+      },
+      {
+        "stage": "Decide and assign",
+        "roleLabel": "Operations lead",
+        "tone": "roleB",
+        "verifiedFacts": "Both discipline records refer to F-14, with unresolved equipment and status information.",
+        "openGaps": "Neither the equipment review nor the operational decision and authorized executor are documented.",
+        "actionAndApproval": "In this fictional case, the equipment lead reviews the repairer’s record, and the operations lead is the designated decision maker. After the required reviews, that lead assigns a qualified, authorized system operator any actual action under employer procedures."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What must be documented before a return decision?",
+    "recoveryAcceptanceCriteria": "The equipment lead must review the relay result against the organization’s previously approved acceptance criteria and record an acceptable result or resolution of exceptions for the correct F-14 record. The dispatcher must document confirmed feeder status and handoff to the next shift. Once those reviews and records are complete, the operations lead may record a return decision and identify the qualified, authorized operator for any actual action. Missing or unacceptable evidence keeps the decision open. This fictional scenario does not establish real equipment condition or replace employer procedures.",
+    "defenseLayerNote": "The feeder, leads and decision steps are fictional. A reader cannot infer equipment condition or authorization from this paper scenario."
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and position-specific requirements",
+    "summary": "National employee distributions are useful context; actual compensation and qualification depend on the position.",
+    "salaryHeading": "May 2025 annual employee wages",
+    "salaryBody": "The distributions overlap: the repairer 75th percentile exceeds the dispatcher 25th percentile, so the median difference does not determine an individual offer. For 49-2095, annual 10th, 25th, median, 75th and 90th percentiles were $65,730, $81,860, $103,020, $118,870 and $129,920. For 51-8012 they were $72,440, $90,200, $106,730, $130,940 and $154,270. The median difference is $3,710. Both are national May 2025 OEWS estimates for distinct occupational groups, in annual dollars; the figures can be subtracted descriptively, but do not predict a particular worker’s offer. OEWS covers wage and salary employees and excludes overtime premiums and employer benefits.\n\nA College Station, Texas relay technician posting listed a $33.32–$47.67 hourly hiring range; Seattle’s third-level power dispatcher classification lists $96.96–$103.86 hourly. These are two states, different employers, roles and experience levels, not matched offers or a geographic pay comparison. Base rates, scheduled hours, overtime, shift premiums, callout pay, pension and health benefits can differ by written agreement. Verify which premiums apply and whether training time is paid; a posted range is neither guaranteed hours nor a personal offer.\n\nFor similar local offers, compare the same 12 months of guaranteed pay and paid hours first, then list overtime, shift premiums, benefits and uncertain callouts separately. For a five-year cash-flow comparison, enter actual or written guaranteed pay month by month, including zero for unpaid study, and subtract tuition after aid, required equipment, fees, commuting and borrowing interest once. Compare a paid trainee route with any degree or other preparation using its actual duration and costs; do not assume either route guarantees a job, future raise or continued employment.",
+    "certs": [
+      {
+        "name": "NERC system operator certification",
+        "officialScope": "PER-003-2 specifies certification requirements for certain covered real-time positions and describes evidence for a Transmission Operator.",
+        "workplaceBoundary": "The standard’s scope and supervision provision matter. A dispatcher title alone does not establish that every position requires certification.",
+        "verificationTips": "Identify the employer’s registered function, position and assigned responsibilities; check the current standard and employer requirements.",
+        "officialLinks": [
+          {
+            "label": "NERC PER-003-2",
+            "href": "https://www.nerc.com/globalassets/standards/reliability-standards/per/per-003-2.pdf"
+          }
+        ]
+      },
+      {
+        "name": "California electrician certification",
+        "officialScope": "California’s certification program addresses electricians working for a C-10 contractor and identifies experience and examination routes.",
+        "workplaceBoundary": "This construction-related scope is not proof that every utility relay repairer or dispatcher needs the same credential.",
+        "verificationTips": "Check the contractor, work and current agency rules before buying a course.",
+        "officialLinks": [
+          {
+            "label": "California electrician certification",
+            "href": "https://www.dir.ca.gov/dlse/ecu/ElectricalTrade.html"
+          }
+        ]
+      },
+      {
+        "name": "Washington electrical construction",
+        "officialScope": "Washington L&I describes electrician certificates and trainee routes for the electrical construction trade.",
+        "workplaceBoundary": "A construction credential is distinct from a utility’s internal equipment qualification and NERC system operator certification.",
+        "verificationTips": "Check the exact work and employer with L&I; do not generalize the rule to all utility positions.",
+        "officialLinks": [
+          {
+            "label": "Washington electrician certification",
+            "href": "https://lni.wa.gov/licensing-permits/electrical/electrical-licensing-exams-education/electrician#apply"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about the actual job and compensation",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Equipment",
+        "question": "Which relays, training, review duties and callout arrangements belong to this position?"
+      },
+      {
+        "label": "Operations",
+        "question": "Which system, shift schedule and credential or supervision rules apply to this real-time position?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Use public documents and fictional records to explore preferences, not to qualify for physical or operating work.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "relay",
+        "track": "roleA",
+        "label": "Read an equipment description",
+        "summary": "Use a public relay description to identify protective purpose and the difference between relay output and a protection circuit.",
+        "interviewQuestions": [
+          "How are drawings and test records reviewed?"
+        ]
+      },
+      {
+        "id": "log",
+        "track": "roleB",
+        "label": "Write a shift handoff",
+        "summary": "Separate a reported status from a confirmed fact and identify the responsible operations contact.",
+        "interviewQuestions": [
+          "How are unresolved issues transferred between shifts?"
+        ]
+      },
+      {
+        "id": "evidence",
+        "track": "roleA",
+        "label": "Identify missing evidence",
+        "summary": "Mark what is absent from a fictional equipment or staffing record without assuming its result.",
+        "interviewQuestions": [
+          "Who determines whether a record is complete?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "field",
+        "track": "roleA",
+        "label": "Field and equipment access",
+        "summary": "Ask about travel, physical work, weather, paid safety instruction and callout arrangements.",
+        "interviewQuestions": [
+          "What portion of the role involves field assignments?"
+        ]
+      },
+      {
+        "id": "shift",
+        "track": "roleB",
+        "label": "Control-room schedule",
+        "summary": "Ask about rotating shifts, nights, weekends and handoff time.",
+        "interviewQuestions": [
+          "How are shifts scheduled and compensated?"
+        ]
+      },
+      {
+        "id": "training",
+        "track": "roleB",
+        "label": "Training and advancement",
+        "summary": "Compare paid training, qualification milestones, tuition costs and the actual job grade.",
+        "interviewQuestions": [
+          "What work can a trainee observe and document before qualification?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What evidence would a new employee prepare, who reviews it and what training is paid?"
+    ],
+    "crossTrackNote": "Both roles support a power system, but equipment qualification, operating authority and certification are separate.",
+    "offlinePrintHint": "Bring a fictional handoff and a specific question about training, hours or review."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Choose the next question you want to explore.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore activities",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore interests in practical equipment work and structured operational decisions.",
+        "purposeHint": "Use it when you have not chosen a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on your preferred activities, work style and conditions.",
+        "purposeHint": "Use it to consider work conditions and style.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare two careers",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another occupation",
+        "description": "Compare another power or technical occupation.",
+        "purposeHint": "Use it when another role is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare questions",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Record your employer questions",
+        "description": "Record questions about training, shifts and authority.",
+        "purposeHint": "Use it to prepare one conversation with an employer.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",
+        "href": "/en/career/jobs/electrical-and-electronics-repairers-powerhouse-substation-and-relay"
+      },
+      {
+        "label": "Power Distributors and Dispatchers",
+        "href": "/en/career/jobs/power-distributors-and-dispatchers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare the pay structure of two offers?",
+      "answer": "Compare guaranteed base pay and paid hours first. An employer can add shift, overtime or callout compensation under its written terms, while benefits and pension have separate value. Check whether equipment responsibility, operator qualification, supervisory scope or additional expertise affect the employer’s grade and progression; these are questions about its plan, not a proven universal income formula. Avoid a trainee role limited indefinitely to copying records without exposure to substantive work and review. For same-city, similar-level offers, calculate the same annual period, then separately compare premiums, training costs, required tools and benefits."
+    },
+    {
+      "id": "training",
+      "question": "Which path gets me earning sooner?",
+      "answer": "A paid trainee offer can provide wages while learning, whereas a degree or certificate may involve tuition and unpaid study. Neither job title guarantees a particular route. Calculate net tuition after aid, loan interest, fees and actual paid months through year five, and check the employer’s progression rules. Do not assume an unoffered raise or count the same unpaid months twice."
+    },
+    {
+      "id": "certification",
+      "question": "Does every dispatcher need NERC certification?",
+      "answer": "No universal conclusion follows from the title. PER-003-2 covers specified real-time positions and includes a supervision provision. Identify the registered entity, position and actual responsibilities, then check the current standard and the employer’s staffing rules. A state electrical construction certificate has a different scope."
+    },
+    {
+      "id": "field",
+      "question": "Is relay work always in the field?",
+      "answer": "The occupation includes equipment work in powerhouses and substations, but the mix of field travel, bench work, records and shifts depends on the assignment. Ask where equipment is located, how callouts are scheduled and what training and protective procedures the employer provides."
+    },
+    {
+      "id": "transfer",
+      "question": "Can a dispatcher move into relay repair?",
+      "answer": "System awareness and careful communication can be useful starting points. Equipment-specific electrical knowledge, practical training and employer authorization still have to be acquired and assessed. Similarly, a repairer moving into dispatch must learn the assigned system and position requirements."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "A permitted document tool can organize a shift-log draft or highlight missing fields in a maintenance record. A person must verify the source, equipment identity and current system status, and authorized personnel retain responsibility for decisions and physical actions. A generated summary cannot establish a relay result or approve switching."
+    },
+    {
+      "id": "explore",
+      "question": "How can I explore without touching equipment?",
+      "answer": "Read the public relay and NERC documents, then write a fictional handoff identifying a known fact, a missing fact and the correct lead. This exercise helps compare the style of reasoning; it does not qualify you to test, switch or operate a power system."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Build a paper equipment or operations portfolio",
+    "summary": "Choose either track. The linked O*NET, Reclamation and NERC documents are publicly available without login; use fictional records only and do not test, switch or operate equipment.",
+    "tracks": [
+      {
+        "id": "relay",
+        "title": "Relay equipment track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET repairer profile. Make a one-page map of three equipment-related tasks and distinguish each from an operating decision. Cite the profile and label any employer-specific question."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read Reclamation’s public relay description. Create a labeled concept card separating protective purpose, relay functional output and protection circuit; include one unknown that a device name alone cannot answer."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a fictional maintenance-record template with equipment identifier, source drawing, result, unresolved item and reviewer. Populate one example with a missing result and explicitly leave equipment condition unknown."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Compare the College Station relay technician posting with the O*NET profile. Produce a qualification and work-scope table with three documented duties, two job-specific requirements and two interview questions; distinguish the posting from a job offer."
+          }
+        ]
+      },
+      {
+        "id": "dispatch",
+        "title": "Power dispatch track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET dispatcher profile. Create a one-page map of three system-monitoring or communication tasks and identify what the source does not say about a particular employer’s authority."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read PER-003-2 pages 1–3. Make a scope card naming the covered functional entities, the Transmission Operator evidence described in R2/M2 and the direct-supervision footnote; do not infer compliance from a title."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a fictional shift log with time, reported status, source, open question and designated contact. Mark two unconfirmed items clearly and write a two-sentence handoff that does not direct switching."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read Seattle’s dispatcher classification. Build a table with its level, stated experience route, shift conditions and published pay, plus two questions for a current hiring manager. Label this a single employer example, not a national or entry-level offer."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Occupations and employer examples",
+      "links": [
+        {
+          "label": "O*NET relay repairers",
+          "href": "https://www.onetonline.org/link/summary/49-2095.00"
+        },
+        {
+          "label": "O*NET power dispatchers",
+          "href": "https://www.onetonline.org/link/summary/51-8012.00"
+        },
+        {
+          "label": "College Station relay technician posting",
+          "href": "https://www.governmentjobs.com/careers/cstx/jobs/newprint/4913541"
+        },
+        {
+          "label": "Seattle power dispatcher classification",
+          "href": "https://www.governmentjobs.com/careers/seattle/classspecs/755256"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 employee wage estimates",
+      "links": [
+        {
+          "label": "Relay repairer wages",
+          "href": "https://www.onetonline.org/link/localwages/49-2095.00"
+        },
+        {
+          "label": "Power dispatcher wages",
+          "href": "https://www.onetonline.org/link/localwages/51-8012.00"
+        },
+        {
+          "label": "OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "Standards and state scopes",
+      "links": [
+        {
+          "label": "NERC PER-003-2",
+          "href": "https://www.nerc.com/globalassets/standards/reliability-standards/per/per-003-2.pdf"
+        },
+        {
+          "label": "California electrician certification",
+          "href": "https://www.dir.ca.gov/dlse/ecu/ElectricalTrade.html"
+        },
+        {
+          "label": "Washington electrician certificates",
+          "href": "https://lni.wa.gov/licensing-permits/electrical/electrical-licensing-exams-education/electrician#apply"
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "Public practice sources",
+      "links": [
+        {
+          "label": "Reclamation FIST 4-1B, page 99",
+          "href": "https://www.usbr.gov/power/data/fist/FIST_4-1B_%2801-2026%29.pdf#page=99"
+        },
+        {
+          "label": "NERC PER-003-2, pages 1–3",
+          "href": "https://www.nerc.com/globalassets/standards/reliability-standards/per/per-003-2.pdf#page=2"
+        }
+      ]
+    }
+  ],
+  "desktopExercise": {
+    "sectionTitle": "An equipment note meets a control-room shift record",
+    "summary": "Choose one paper-only track. These fictional records do not authorize equipment work.",
+    "publicLinksHeading": "Public materials: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "U.S. Bureau of Reclamation FIST 4-1B, section 26.1, PDF page 99",
+        "href": "https://www.usbr.gov/power/data/fist/FIST_4-1B_%2801-2026%29.pdf#page=99",
+        "note": "Read the general description, not testing procedures."
+      },
+      {
+        "label": "NERC PER-003-2, PDF pages 1–3",
+        "href": "https://www.nerc.com/globalassets/standards/reliability-standards/per/per-003-2.pdf#page=2",
+        "note": "Read scope, staffing evidence and the supervision footnote."
+      }
+    ],
+    "factSummaryHeading": "Fictional record card: ",
+    "factSummarySegments": [
+      {
+        "text": "Relay equipment note P-14 names a protective relay but supplies no functional result. Reclamation’s general description says relays protect power-generation and delivery equipment in abnormal conditions and distinguishes relay functional output from the protection circuit. A note naming a device does not establish its condition or explain an event."
+      },
+      {
+        "text": "A separate fictional shift record S-14 describes a Transmission Operator real-time position but leaves the assigned worker’s credential and supervision undocumented. For covered Transmission Operator positions, NERC PER-003-2 describes certificate and staffing evidence, while its footnote addresses direct supervision of noncertified personnel performing reliability-related tasks. The shift record alone does not show who actually staffed the position or whether requirements were met. The employer assigns an equipment lead for P-14 and an operations lead for S-14."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: Relay-record handoff",
+      "instruction": "Explain the relay’s protective purpose and distinguish its functional output from the protection circuit. Identify P-14’s missing result and route it to the equipment lead."
+    },
+    "taskB": {
+      "title": "Track B: Shift-record handoff",
+      "instruction": "Use PER-003-2 pages 2–3 to identify S-14’s missing staffing or credential evidence. Explain why a title alone cannot establish compliance and route the gap to the operations lead."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common items and both items for the chosen track.",
+    "rubricItems": [
+      "Common: Keep P-14 and S-14 separate; do not invent a result, credential or safe equipment condition.",
+      "Common: Send the open question to the assigned lead without authorizing operation, switching or physical work.",
+      "Track A: Explain the protective purpose of relays and distinguish relay functional output from the protection circuit.",
+      "Track A: Identify P-14’s missing functional result.",
+      "Track B: Identify a missing staffing or credential record for the covered position without declaring compliance.",
+      "Track B: Distinguish the standard’s covered real-time roles and supervision footnote from an assumption that every dispatcher requires a NERC certificate."
+    ],
+    "sampleAnswerALabel": "Equipment note: ",
+    "sampleAnswerA": "Reclamation says protective relays protect power-generation and delivery equipment during abnormal conditions. A relay’s functional output is its action, such as a contact closing; the protection circuit uses that output to carry out a protective action. P-14 gives no functional result, so I would send the gap to the equipment lead. S-14 is a separate shift record. Neither establishes equipment condition or authorizes testing, operation or switching.",
+    "sampleAnswerBLabel": "Shift note: ",
+    "sampleAnswerB": "PER-003-2 covers specified real-time roles for Reliability Coordinators, Transmission Operators and Balancing Authorities, not every dispatcher title. For covered reliability tasks, noncertified personnel require direct supervision by a certified operator stationed at that position. S-14 omits the assigned worker’s credential or supervision, so I would send the gap to the operations lead without declaring compliance. P-14 is separate; neither note establishes safe condition or authorizes operation."
+  }
+}

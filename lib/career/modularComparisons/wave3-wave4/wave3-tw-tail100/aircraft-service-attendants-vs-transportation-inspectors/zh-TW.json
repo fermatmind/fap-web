@@ -1,0 +1,624 @@
+{
+  "pairId": "aircraft-service-attendants-vs-transportation-inspectors",
+  "locale": "zh-TW",
+  "title": "機坪航機勤務人員 vs 運輸檢查員：一筆勤務回覆，何時才算查核辦結？",
+  "shortTitle": "機坪航機勤務人員 vs 運輸檢查員",
+  "description": "比較臺灣航勤與運輸查核的交件、任用資格與待遇。用公開空白表，五分鐘寫班次交接或查核覆核。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "收到一筆「已回覆」，機坪航機勤務人員查這班有沒有把工作狀態交給下一班；運輸檢查員查回覆附的證明能否支持原缺失的辦結。想做有明確班次、當日能留下交件的人，可先看航空地勤。想查記錄、持續追補或協助監理案件，先選航空、鐵道或其他業態，再分雇主自查與主管機關任用。兩種文書都有確認人，確認的是不同的事。",
+    "roleA": {
+      "badgeTitle": "機坪航機勤務人員",
+      "riasecLabel": "何倫 RCE",
+      "aliases": "找航機勤務員、航空地勤相關職",
+      "keywords": "雇主、班次交接、待確認、回簽"
+    },
+    "roleB": {
+      "badgeTitle": "運輸檢查員",
+      "riasecLabel": "何倫 CRI",
+      "aliases": "找運輸稽查、運輸安全合規或監理職",
+      "keywords": "查核機關、缺失追蹤、改善證明、核銷"
+    },
+    "interviewBoundaryTitle": "面試問誰接班，誰可以辦結",
+    "interviewBoundaryQuestions": [
+      "本班只發送了通知，誰確認已接手，你的班次應保存什麼？",
+      "缺失已回覆但佐證不足時，何者能同意辦結，誰記錄原件及時間？"
+    ],
+    "riasecBoundaryNote": "何倫碼只提示可能偏好的活動。學經歷、工作條件及職務授權仍須逐一核對。"
+  },
+  "topology": {
+    "title": "從班次交接到查核案件的兩條文件線",
+    "summary": "勤務先確認有無接手。查核要由主責人確認改善證據，再更新案件。某班已回簽，不能推出已核銷。",
+    "ariaLabel": "機坪航機勤務人員與運輸檢查員交件對照",
+    "leftZoneTitle": "機坪航機勤務人員",
+    "leftSteps": [
+      {
+        "title": "留班次紀錄",
+        "detail": "補交件時間、狀態和記錄人"
+      },
+      {
+        "title": "辨識回簽",
+        "detail": "已發送與已確認分欄，保留原件"
+      },
+      {
+        "title": "交勤務主管",
+        "detail": "確認後由本班承辦更新"
+      }
+    ],
+    "centerZoneTitle": "交接證據",
+    "upperBridge": {
+      "title": "班次交接紀錄",
+      "line1": "時間、班別及確認人",
+      "line2": "內容依雇主勤務指派"
+    },
+    "lowerBridge": {
+      "title": "查核缺失追蹤",
+      "line1": "回覆、改善證明和核銷紀錄",
+      "line2": "權責依運具、雇主或機關"
+    },
+    "rightZoneTitle": "運輸檢查員",
+    "rightSteps": [
+      {
+        "title": "登原缺失",
+        "detail": "以同案號串回覆、證明及期限"
+      },
+      {
+        "title": "核佐證",
+        "detail": "回覆或補件仍可待審"
+      },
+      {
+        "title": "交查核主責",
+        "detail": "核銷後才更新狀態與時間"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "勤務文件與監理查核的八個分界",
+    "summary": "機坪勤務由實際雇主分派。航空、鐵道等運輸監理各有法規及機關分工，內部品質查核也和公權力查核分開。",
+    "roleAColumn": "機坪航機勤務人員",
+    "roleBColumn": "運輸檢查員",
+    "expandButtonLabel": "展開其餘 3 項",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "dimension": "交付重心",
+        "roleA": "班次交接紀錄要讓下班看出哪些狀態已有確認、哪些仍待回簽；異常按受權分派給主管，保留資料版本。",
+        "roleB": "交查核或監理案件的缺失追蹤表，指出哪一項還缺證據、哪一筆經有權人覆核，以及何時更新。",
+        "id": "row-1",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "學歷與經驗",
+        "roleA": "華夏航科地勤樣本列學歷不拘、無經驗可，且需輪班；資格條件要回個別公告。在雇主招募後再查班別、職務訓練及可負責範圍。",
+        "roleB": "民航局 115 年約聘的適航檢查員樣本列專科以上、檢定證、訓練證明與至少五年相關經驗；初始適航另有選項。業者內部品質或鐵道監理各看招募。",
+        "id": "row-2",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "法定權責",
+        "roleA": "航空站地勤業或運輸業自辦地勤依規則申請許可。公司許可、個人受雇和被指派到哪個班次，分別有不同依據。",
+        "roleB": "民航局航站管理組管地勤業設立給證與查核，飛航標準組有航空人員檢定等分工；鐵道另看鐵道局營運監理。受雇查表不會取得公權力。",
+        "id": "row-3",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "一線文件",
+        "roleA": "交接簿、班表、確認時間、待補記錄與文件版號。訊息平台顯示送出，留在送出欄，直到對方確實回簽。",
+        "roleB": "缺失單、回覆函、改善佐證目錄、覆核紀錄與期限。可用試算表對案號和日期，未覆核不先轉核銷。",
+        "id": "row-4",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "相互依賴",
+        "roleA": "班前期待知道這班負責哪張表，班末要容許尚有待覆核的欄。跨班遇缺件，把聯絡對象和最晚回報時點留在交接上。",
+        "roleB": "跨機構待補件須清楚指定承辦與有權審查者。用一致的狀態看舊案，別覆寫當初的回覆與版本。",
+        "id": "row-5",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "可帶走的能力",
+        "roleA": "倉管、客服或現場派班可帶來時間敏感、按表追溯和交接習慣；先確認輪班與通勤，並準備雇主要求的訓練。",
+        "roleB": "勤務工作可帶到業者內部品質追蹤；欲走監理，補運輸法規、書面理由與對應任用條件，先選運具和機關。",
+        "id": "row-6",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "現實代價",
+        "roleA": "大園地勤樣本列輪班及不同班別津貼，晚班交通和空班休息影響實領的生活成本；問能否固定班、候班時計不計薪。",
+        "roleB": "案件等補件或經不同單位傳簽，回覆可能跨月。想要當天清案，要先問平均結案期限、外勤比例及被覆核後怎麼更正。",
+        "id": "row-7",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "留下什麼工作證據",
+        "roleA": "一張班次表，能從交接時點回看收到何物、未交接何事及紀錄由誰確認。作品只用自編或有明確公開使用權的材料。",
+        "roleB": "一張案卷目錄配一頁覆核理由，讀者能用公開或自編材料追到原證，不放實際單位的受限資料。",
+        "id": "row-8",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "勤務兩筆待確認，查核三筆未核銷",
+    "summary": "紙面模擬，班次和查核的六筆、五筆不同母體。",
+    "triggerLabel": "十二月六日九時，同批行政例會收兩冊：",
+    "triggerBody": "勤務 D6 六筆：四筆有班次及確認紀錄、一筆僅發送通知、一筆未見回簽。查核 J5 五筆：兩筆有核銷紀錄、一筆已回覆待覆核、兩筆未補件。原件與 v1 留，v2 未核。",
+    "triggerCaveat": "地點、班次和案件代號均自編。",
+    "rows": [
+      {
+        "stage": "勤務交接",
+        "roleLabel": "機坪航機勤務人員",
+        "verifiedFacts": "本班六筆中有四筆有班次與確認。",
+        "openGaps": "通知發送、未見回簽各一筆。",
+        "actionAndApproval": "勤務主管確認，再由班次承辦更新。",
+        "tone": "roleA"
+      },
+      {
+        "stage": "查核追蹤",
+        "roleLabel": "運輸檢查員",
+        "verifiedFacts": "五筆中兩筆有核銷紀錄。",
+        "openGaps": "一已回覆待覆核、兩未補件。",
+        "actionAndApproval": "查核主責確認，再由紀錄承辦更新。",
+        "tone": "roleB"
+      },
+      {
+        "stage": "保留版本",
+        "roleLabel": "文件承辦",
+        "verifiedFacts": "原件及 v1 留作查對。",
+        "openGaps": "v2 未核、不同冊未併算。",
+        "actionAndApproval": "各冊分別保留改版依據與時間。",
+        "tone": "roleA"
+      }
+    ],
+    "recoveryAcceptanceTitle": "哪份文件可以支持狀態變更？",
+    "recoveryAcceptanceCriteria": "勤務需要取得有效回簽。查核須用相應證據，取得主責者覆核結果。接續人各就簽認時間及版本更新。",
+    "defenseLayerNote": "班次數與案卷數有各自分母；本題只練文書和權責。"
+  },
+  "payAndCerts": {
+    "title": "臺灣航空及其他運輸輔助業待遇",
+    "summary": "可比受僱職類與產業，須另外核真正的地勤缺、雇主自查職或公部門監理任用。",
+    "salaryHeading": "廣組、航空和運輸輔助分欄看",
+    "salaryBody": "勞動部 114 年職類別薪資調查表 3 運輸事務人員（含稽查、調度、管理、航務），114 年 7 月平均經常性薪資新臺幣 48,324 元，113 年全年均在職者平均薪資所得 77.0 萬元。表 10 同列的航空運輸業為 60,324 元、109.3 萬元，其他運輸輔助業為 44,848 元、67.9 萬元。這兩欄只是產業內的運輸事務廣組，並未拆出機坪航機勤務或各種運輸檢查員；公務任用也不能由這份受僱調查估算。兩個產業組的數字不能相減作為兩個精確職名的待遇差。\n\n先分正職月薪、約聘時薪或公部門職等，把夜工及班別津貼、經常性薪給、浮動獎金和加班分欄。地勤看書面保證工時、試用期以及夜間交通；跨業查核可能有出差核銷，需先查它是報支或給付，再併入預算。\n\n有年資的帶班責任、能獨立覆核案件的權限，先查公司職等是否因責任調整。下班通勤多二十分鐘，即使月薪相近也會改變可用工時；將同地區同級職缺列成保證年額、實際工時、夜勤津貼與交通四欄，再談可以接受的條件。",
+    "certs": [
+      {
+        "name": "航空站地勤業許可與勤務任用",
+        "officialScope": "航空站地勤業管理規則區分營業及業者自辦地勤的許可；職缺資格、雇主訓練及班別另外核。",
+        "workplaceBoundary": "公司持有許可，仍須查個人職務和主管授權；受聘勤務不直接轉為監理人員。",
+        "verificationTips": "先核是航空公司自辦或地勤服務業者聘用，再向雇主問班別和由誰確認交件。",
+        "officialLinks": [
+          {
+            "label": "航空站地勤業管理規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0090028"
+          },
+          {
+            "label": "台灣就業通｜華夏航科勤務徵才樣本",
+            "href": "https://job.taiwanjobs.gov.tw/internet/jobwanted/company_desc2.aspx?EMPLOYER_ID=220922&jumpArea=TuJobList",
+            "note": "查航機勤務巡邊員的學歷、經驗與班別欄。"
+          }
+        ]
+      },
+      {
+        "name": "航空與鐵道查核權責",
+        "officialScope": "民航局依交通部民用航空局處務規程分組；鐵道局的營運監理另依適用規定。",
+        "workplaceBoundary": "業者品質稽核查自己公司的改善；機關依法執掌查核，核可及核銷仍回該案承辦與受權人。",
+        "verificationTips": "先核任用公告與業態，問查核獨立性、職等與承辦可以簽到哪一層。",
+        "officialLinks": [
+          {
+            "label": "交通部民用航空局處務規程",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0000214"
+          },
+          {
+            "label": "民航局｜飛航標準組業務",
+            "href": "https://www.caa.gov.tw/article.aspx?a=389&lang=1"
+          },
+          {
+            "label": "民航局｜航空安全檢查員 115 年招聘簡章",
+            "href": "https://www.caa.gov.tw/FileAtt.ashx?id=41504&lang=1#page=2",
+            "note": "定位適航、初始適航兩個類組的應考資格。"
+          },
+          {
+            "label": "交通部鐵道局｜營運監理範圍",
+            "href": "https://www.rb.gov.tw/zh-TW/main/main_71/main_125/main_126/main_128/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "拿到聘用條件後逐項比",
+    "interviewChecklistQuestions": [
+      {
+        "label": "聘用",
+        "question": "這是固定月薪、時薪約聘，還是依職等聘用？"
+      },
+      {
+        "label": "工時",
+        "question": "大夜、跨班、通勤和加班分別怎麼計？"
+      },
+      {
+        "label": "權責",
+        "question": "具正式簽核責任會調職等，還是僅由主管簽？"
+      },
+      {
+        "label": "報支",
+        "question": "跨站交通、等待、出差補貼和結算依哪份文件？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "先選你願意花時間核的證據",
+    "summary": "一起確認班表與待結案件，面試時各問一次前手、下一手和更新依據。用真實職缺回讀輪班、任用和職涯方向。",
+    "skillsHeading": "技能｜想負責的成果",
+    "conditionsHeading": "條件｜想維持的安排",
+    "skillsOptions": [
+      {
+        "id": "item-1",
+        "track": "roleA",
+        "label": "能用班次表留待辦",
+        "summary": "讓下一班知道何時、哪一筆還沒有簽認。",
+        "interviewQuestions": [
+          "交班時是誰收件？"
+        ]
+      },
+      {
+        "id": "item-2",
+        "track": "roleA",
+        "label": "能照同一版本共同工作",
+        "summary": "記下本班用的有效版及生效時間。",
+        "interviewQuestions": [
+          "出現不同紀錄時如何提出？"
+        ]
+      },
+      {
+        "id": "item-3",
+        "track": "roleB",
+        "label": "會對缺失及證據",
+        "summary": "用案號串原缺失、回覆及覆核結果。",
+        "interviewQuestions": [
+          "如何留下改列狀態的證據？"
+        ]
+      },
+      {
+        "id": "item-4",
+        "track": "roleB",
+        "label": "願反覆追缺口",
+        "summary": "補件有之前的回覆，讀完還須覆核。",
+        "interviewQuestions": [
+          "查核及核銷是否由不同人？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "item-1",
+        "track": "roleA",
+        "label": "能配合實際排班",
+        "summary": "晚班、早班和休息可能影響往返安排。",
+        "interviewQuestions": [
+          "有哪些班別、多久換班？"
+        ]
+      },
+      {
+        "id": "item-2",
+        "track": "roleB",
+        "label": "能接受案件等待",
+        "summary": "一案要在不同機構回讀及確認。",
+        "interviewQuestions": [
+          "這職務要做哪種監理或品質工作？"
+        ]
+      },
+      {
+        "id": "item-3",
+        "track": "roleB",
+        "label": "願選交通業態再補資格",
+        "summary": "各監理及聘用的考科或專長要求不同。",
+        "interviewQuestions": [
+          "這是雇主任用或公務職缺？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "本班只發送了通知，誰確認已接手，你的班次應保存什麼？",
+      "缺失已回覆但佐證不足時，何者能同意辦結，誰記錄原件及時間？"
+    ],
+    "crossTrackNote": "兩邊都可先練日期、狀態及文件依據，再按班次勤務或運具監理分流。要從地勤轉入監理，查實際任用公告。",
+    "offlinePrintHint": "紙上各選一項技能和條件，拿實際職缺確認。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜用驗收表的簽認欄做兩張運輸文件",
+    "summary": "五分鐘做一軌。工程會驗收表供案號、日期、結果、簽章欄參考。地勤業規則第十九條載民航局有缺失時通知業者限期改善。班次和查核追蹤表為離線自編，既不當法定表單，也不指定現場操作。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開工作材料：",
+    "publicLinks": [
+      {
+        "label": "工程會｜驗收紀錄表",
+        "href": "https://www.pcc.gov.tw/downloadFile?fpath=VXBsb2FkLzI5Ny9yZWxmaWxlLzAvNTMxOC82YmI2NWZkMy1lZDMzLTQ0MGEtYTcxMC00MTFkN2E5MzNlMTgucGRm&sname=em27.pdf#page=1",
+        "note": "看日期、案號、標的名稱及數量摘要、驗收結果及簽章。"
+      },
+      {
+        "label": "全國法規資料庫｜航空站地勤業管理規則第 19 條",
+        "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0090028&flno=19",
+        "note": "缺失通知、限期改善與監督權。題面回覆／核銷各欄是自編。"
+      },
+      {
+        "label": "交通部民用航空局處務規程",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0000214"
+      },
+      {
+        "label": "交通部鐵道局｜營運監理範圍",
+        "href": "https://www.rb.gov.tw/zh-TW/main/main_71/main_125/main_126/main_128/"
+      }
+    ],
+    "factSummaryHeading": "離線資料：",
+    "factSummarySegments": [
+      {
+        "text": "共同卡：十二月六日九時，D6 六筆：四筆有班次與確認、一筆僅發通知、一筆未見回簽。J5 五筆：兩筆有核銷紀錄、一筆已回覆待覆核、兩筆未補件。原件及 v1 留，v2 未核。"
+      },
+      {
+        "text": "A 軌卡：勤務先把結果、時間、紀錄人和確認人分欄。以 D6 六筆為分母算可確認比，區分僅發通知和未見回簽。查勤務主管與承辦，已發通知勿填已交接。"
+      },
+      {
+        "text": "B 軌卡：查核分回覆與核銷。以 J5 五筆為分母算有核銷紀錄比，分列待覆核與未補件，未給原因就記待查，交查核主責確認，再由紀錄承辦更新。"
+      }
+    ],
+    "taskA": {
+      "title": "A 軌｜班次交接摘要",
+      "instruction": "寫時點、兩冊代號和全部狀態，留下原件與版本。算勤務可確認比，兩種未確認分列，註明核與更新人。"
+    },
+    "taskB": {
+      "title": "B 軌｜查核追蹤摘要",
+      "instruction": "寫時點、兩冊代號和全部狀態，留下原件與版本。算有核銷紀錄比，分已回覆待覆核及未補件，未給原因就註待查，註明核與更新人。"
+    },
+    "rubricTitle": "展開評分與雙軌樣答",
+    "rubricHeading": "各軌四個核對點",
+    "rubricPassRule": "所選軌道同時符合共用兩點及該軌兩點即可。",
+    "rubricItems": [
+      "共用：十二月六日九時；D6 六筆四確認、一通知、一無回簽；J5 五筆兩核銷、一回覆待覆核、兩未補。",
+      "共用：保留原件與 v1，v2 未核。",
+      "A軌：4÷6 約 66.7%；通知與無回簽仍待確認，均不可寫已交接。",
+      "A軌：勤務主管確認，班次承辦更新。",
+      "B軌：2÷5＝40%；一筆已回覆但還待覆核、兩筆未補件且原因未知，這三筆核銷未有依據。",
+      "B軌：查核主責核，紀錄承辦更新。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "十二月六日九時，D6 六筆、四筆有班次與確認、一僅發通知、一無回簽；J5 五筆、兩有核銷、一回覆待覆核、兩未補件。留原件與 v1，v2 未核。4÷6 約 66.7%；僅發通知及無回簽分別留待確認，不寫已交接。勤務主管確認，班次承辦更新。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "十二月六日九時，D6 六筆四筆有班次與確認、一僅發通知、一無回簽；J5 五筆兩有核銷、一已回覆待覆核、兩未補件。留原件與 v1，v2 未核。2÷5＝40%；一筆缺覆核、兩筆缺補件，原因未知，均無核銷依據。查核主責核，紀錄承辦更新。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週做勤務文件或運輸查核作品",
+    "summary": "兩軌使用公開空白表、機關職掌及自編紀錄。內容沒有真實班次或運輸作業細節。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "機坪航機勤務人員",
+        "badge": "機坪航機勤務人員",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交班次欄位卡。工程會空白表有日期、案號、結果、記錄及簽章。離線以這五欄改寫成班次編號、交件、確認、記錄人、時間。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交新舊班次的文件更新表。另造跨兩天共九件文書，分第一次收件、補回覆及保留前版。由同伴挑一筆回查原件與登錄時間。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交一頁人事條件比較。從地勤徵才樣本的學歷不拘、無經驗可、輪班，列雇主受聘、公司許可及簽認分工三欄。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交更版對照和交接摘要。讓同伴找出一筆正反例，指出哪版用於交接、誰能確認及由誰更新。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "運輸檢查員",
+        "badge": "運輸檢查員",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交運具權責圖。照民航局飛航標準組、航站管理組及鐵道局營運監理範圍，把人員檢定、地勤業查核及鐵道營運分欄。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交缺失通知與回覆索引。讀地勤業管理規則第 19 條的通知限期改善。另造四份行政來件，列通知日期、回覆版本、證據有無及覆核待辦；同伴找出一筆已回覆仍待核。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交待覆核備忘及狀態變更條件。用工程會表的驗收結果及簽章概念，分回覆已到、證據待補及已核銷。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交可追案卷。請同伴用原缺失、回覆、覆核與時間檢驗各一筆未結和已結；把疑問及修訂理由留在附件。"
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "把選擇落到下一步",
+    "summary": "先把班次條件或想做的查核業態帶進工作表，再決定要找哪個方向的任用公告。",
+    "cards": [
+      {
+        "id": "compare",
+        "href": "/zh-TW/career/compare",
+        "meta": "換職業",
+        "badge": "比較兩職",
+        "tone": "roleA",
+        "title": "另找相關運輸職涯",
+        "description": "對比地勤、物流品質或運輸監理的產物和班別。",
+        "purposeHint": "對比地勤、物流品質或運輸監理的產物和班別。",
+        "ctaLabel": "前往職業對比"
+      },
+      {
+        "id": "worksheet",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet",
+        "meta": "留證據",
+        "badge": "探索工作表",
+        "tone": "neutral",
+        "title": "留下交接或查核問題",
+        "description": "錄面試主管分工、夜班與跨站支援的回答。",
+        "purposeHint": "錄面試主管分工、夜班與跨站支援的回答。",
+        "ctaLabel": "填探索工作表"
+      },
+      {
+        "id": "holland",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "meta": "看興趣",
+        "badge": "何倫 60 題",
+        "tone": "accent",
+        "title": "看看更常選的活動",
+        "description": "用何倫 60 題看偏好實作、資料查核還是協調。",
+        "purposeHint": "用何倫 60 題看偏好實作、資料查核還是協調。",
+        "ctaLabel": "開始何倫 60 題"
+      },
+      {
+        "id": "career94",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "meta": "看條件",
+        "badge": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "比較能長做的排班",
+        "description": "想清楚輪班、通勤與不同時程的案件。",
+        "purposeHint": "想清楚輪班、通勤與不同時程的案件。",
+        "ctaLabel": "前往職業測試"
+      }
+    ],
+    "profileLinksLabel": "分別查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "機坪航機勤務人員",
+        "href": "/zh-TW/career/jobs/aircraft-service-attendants"
+      },
+      {
+        "label": "運輸檢查員",
+        "href": "/zh-TW/career/jobs/transportation-inspectors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "想比較機坪勤務與運輸檢查，先從哪裡切入？",
+      "answer": "先看你更想交當班紀錄還是長期追查核缺失。查核職還要選產業與任用單位，分業者自查與主管機關監理。"
+    },
+    {
+      "id": "entry",
+      "question": "要有什麼資格，才能從地勤轉查核？",
+      "answer": "航空站地勤業管理規則的許可適用於業者。個人報考、聘任及授權各依單位與職務；看民航局或鐵道局職掌後，逐缺核學歷、經驗、考試條件。"
+    },
+    {
+      "id": "authority",
+      "question": "已回覆等於查核結案嗎？",
+      "answer": "先看是否有相應改善證據及有權人的覆核結果。跟進回覆不會自動完結，核銷後才由紀錄承辦更新。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "夜班與查核職怎麼比待遇？",
+      "answer": "先用聘用書分固定月薪、時薪或職等給付，再列夜班津貼、報支及加班；確認帶班或正式覆核有無計入職等與調薪。只轉發班表或催收回條的缺，要查是否能參與完整交班或證據覆核。同城同級折保證年額、實際班時、通勤、夜津及未報支成本。"
+    },
+    {
+      "id": "workday",
+      "question": "都到機場上班嗎？",
+      "answer": "地勤職依雇主和設站安排；運輸查核可在航空、鐵道或其他運具機構，也有只看資料和跟進改善的內部品質職。"
+    },
+    {
+      "id": "transition",
+      "question": "如何展示從班次交接轉查核的能力？",
+      "answer": "交自編的五筆缺失追蹤，含原始證據版本、回覆、簽核者及日期。備一筆回覆已到但仍不能結案，說明還要哪份佐證。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年自動化工具 Power Query 能幫哪一步？",
+      "answer": "可以依案號合併回覆、抓沒有確認的欄，並保留來源列。回覆是否足以核銷、誰具權責，以及實際勤務安排仍依正式程序由人確認。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "職類別薪資調查",
+      "links": [
+        {
+          "label": "勞動部發布及調查定義",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "表 3｜運輸事務人員廣組",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=33"
+        },
+        {
+          "label": "表 10｜航空運輸業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=110"
+        },
+        {
+          "label": "表 10｜其他運輸輔助業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=111"
+        }
+      ]
+    },
+    {
+      "id": "terminal",
+      "title": "航空地勤及航站職權",
+      "links": [
+        {
+          "label": "航空站地勤業管理規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0090028",
+          "note": "第 2–4 條，經營及自辦許可；僅查資格與責任。"
+        },
+        {
+          "label": "台灣就業通｜華夏航科勤務徵才樣本",
+          "href": "https://job.taiwanjobs.gov.tw/internet/jobwanted/company_desc2.aspx?EMPLOYER_ID=220922&jumpArea=TuJobList",
+          "note": "查航機勤務巡邊員的學歷、經驗與班別欄。"
+        },
+        {
+          "label": "交通部民用航空局處務規程",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0000214",
+          "note": "第 7、9 條，飛航標準組與航站管理組分工。"
+        },
+        {
+          "label": "民航局｜飛航標準組業務",
+          "href": "https://www.caa.gov.tw/article.aspx?a=389&lang=1"
+        },
+        {
+          "label": "民航局｜航空安全檢查員 115 年招聘簡章",
+          "href": "https://www.caa.gov.tw/FileAtt.ashx?id=41504&lang=1#page=2",
+          "note": "定位適航、初始適航兩個類組的應考資格。"
+        }
+      ]
+    },
+    {
+      "id": "record",
+      "title": "鐵道監理與公開空白表",
+      "links": [
+        {
+          "label": "航空站地勤業管理規則第 19 條",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0090028&flno=19",
+          "note": "民航局查核與缺失時限期改善。題面的文件編號、承辦與核銷是自編行政案例。"
+        },
+        {
+          "label": "交通部鐵道局｜營運監理範圍",
+          "href": "https://www.rb.gov.tw/zh-TW/main/main_71/main_125/main_126/main_128/"
+        },
+        {
+          "label": "工程會｜驗收紀錄表",
+          "href": "https://www.pcc.gov.tw/downloadFile?fpath=VXBsb2FkLzI5Ny9yZWxmaWxlLzAvNTMxOC82YmI2NWZkMy1lZDMzLTQ0MGEtYTcxMC00MTFkN2E5MzNlMTgucGRm&sname=em27.pdf#page=1",
+          "note": "看日期、案號、標的名稱及數量摘要、驗收結果及簽章。"
+        },
+        {
+          "label": "Microsoft｜Power Query 合併查詢",
+          "href": "https://learn.microsoft.com/zh-tw/power-query/merge-queries-overview"
+        }
+      ]
+    }
+  ]
+}

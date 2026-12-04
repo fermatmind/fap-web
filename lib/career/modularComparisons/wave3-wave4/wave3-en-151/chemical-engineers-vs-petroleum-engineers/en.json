@@ -1,0 +1,623 @@
+{
+  "pairId": "chemical-engineers-vs-petroleum-engineers",
+  "locale": "en",
+  "title": "Chemical Engineer vs. Petroleum Engineer: Who Owns the Feed Forecast?",
+  "shortTitle": "Chemical Engineer vs. Petroleum Engineer",
+  "description": "Compare chemical and petroleum engineering by process design, well and reservoir work, U.S. pay, PE licensure, and the review of a feed forecast.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A plant expects more feed next month, but the forecast from the field comes in lower. Someone has to explain what the wells can supply. Someone else has to explain what the plant design assumed. Petroleum engineers work on the reservoir, wells and field production side. Chemical engineers work on the process, equipment and materials side. If both job ads say process or operations, look for the document the employer expects you to defend. The answer can tell you whether you would work on the source of the supply or what happens when it reaches the facility.",
+    "roleA": {
+      "badgeTitle": "Chemical Engineer",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Process Engineer, Process Control Engineer, Development Engineer",
+      "keywords": "Process design, manufacturing, pilot work, process controls"
+    },
+    "roleB": {
+      "badgeTitle": "Petroleum Engineer",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Reservoir Engineer, Drilling Engineer, Petroleum Production Engineer",
+      "keywords": "Oil and gas production, reservoir evaluation, field development, well planning"
+    },
+    "interviewBoundaryTitle": "Which part of the supply chain do you want to defend?",
+    "interviewBoundaryQuestions": [
+      "Is the job measured on a field production forecast, a discharge or product specification, a plant design package, or a mix?",
+      "When the feed forecast is revised, who updates the field assumptions and who decides whether engineering must reopen the facility design basis?"
+    ],
+    "riasecBoundaryNote": "The two occupations share a Holland RIC order in the FermatMind release. Realistic, Investigative and Conventional interests can describe work on either side of the supply handoff. Direction of interest does not establish design readiness, licensure or fit with a field schedule."
+  },
+  "topology": {
+    "title": "A revised forecast at the field-to-facility boundary",
+    "summary": "An upstream forecast describes expected production at a given boundary, date and basis. Facility engineers compare that forecast with the capacity or performance assumptions in the design basis. A forecast update and a decision to change the facility are separate artifacts with separate owners.",
+    "ariaLabel": "Chemical Engineer and Petroleum Engineer each follow three work stages. The exchange centers on the feed forecast.",
+    "leftZoneTitle": "Chemical Engineer",
+    "leftSteps": [
+      {
+        "title": "Fix the boundary",
+        "detail": "Identify where the design assumes the supply is measured."
+      },
+      {
+        "title": "Compare with the basis",
+        "detail": "Check time period, unit, revision and margin assumptions."
+      },
+      {
+        "title": "Route a change question",
+        "detail": "Send the design lead the verified comparison and open gaps."
+      }
+    ],
+    "centerZoneTitle": "The feed forecast",
+    "upperBridge": {
+      "title": "Field to plant",
+      "line1": "Production forecast",
+      "line2": "Reporting basis"
+    },
+    "lowerBridge": {
+      "title": "Plant to field",
+      "line1": "Boundary location",
+      "line2": "Design assumptions"
+    },
+    "rightZoneTitle": "Petroleum Engineer",
+    "rightSteps": [
+      {
+        "title": "Read production history",
+        "detail": "Separate measured values from forecast assumptions."
+      },
+      {
+        "title": "Explain a revision",
+        "detail": "State how the updated field case differs from the prior one."
+      },
+      {
+        "title": "Submit an upstream record",
+        "detail": "Give the plant team comparable dates, units and a boundary."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What chemical and petroleum engineers are asked to deliver",
+    "summary": "In a refinery or processing plant, an oil-related job can be chemical engineering. At an operator or a service company, an engineer can spend the day analyzing production records or visiting a field site. Use the job’s own deliverable to tell them apart.",
+    "roleAColumn": "Chemical Engineer",
+    "roleBColumn": "Petroleum Engineer",
+    "expandButtonLabel": "Show education, approval boundaries, and industry moves",
+    "collapseButtonLabel": "Hide education, approval boundaries, and industry moves",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "The core record",
+        "roleA": "A reviewed process design basis states what feeds, capacities and products the facility is designed around. The engineer can contribute process calculations, a material balance, equipment specifications or a change memo. Write down assumptions so that a later revision can be traced.",
+        "roleB": "A reservoir, completion, drilling or production assignment has a different endpoint. It can produce a field estimate, well program review or production analysis. The report needs to make clear which evidence is measured, which is forecast and where uncertainty affects the conclusion.",
+        "defaultVisible": true
+      },
+      {
+        "id": "industry",
+        "dimension": "Main industry settings",
+        "roleA": "Chemical manufacturing, specialty materials and engineering services give a chemical engineering graduate several ways to work outside upstream oil. Refineries and gas processing facilities offer another process environment. The design and production teams may have different schedules and project horizons.",
+        "roleB": "Oil and gas operators and support firms assign different parts of upstream planning and field work. A reservoir team can spend substantial time modeling and reviewing forecasts. A field-based drilling or completion assignment can include travel and time on location. Read the actual team name and scope.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and materials",
+        "roleA": "A P&ID is a controlled engineering drawing connecting equipment and instrumentation. A material balance, a simulator such as DWSIM and the design basis feed a review. Preserve boundary and input versions so a later reader can identify what the calculation actually used.",
+        "roleB": "Production history includes recorded volumes and time intervals. A reservoir model and decline curve can help evaluate a forecast against that history. Distinguish a reported monthly amount from the same quantity expressed in barrels per day across all calendar days.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Work conditions and career costs",
+        "roleA": "Plant support can bring weekend calls and the need to work on site. A large design assignment can cycle through lengthy review gates and procurement dependencies. Compare real location and coverage requirements even within jobs using the same engineering title.",
+        "roleB": "Travel, site time, remote assignments, or irregular hours can matter as much as pay. BLS describes travel and potential extended shifts in petroleum engineering. An office reservoir role has a different cost in long model reviews and revisions. Check whose rotation you would join before accepting a field premium.",
+        "defaultVisible": true
+      },
+      {
+        "id": "evidence",
+        "dimension": "A strong entry-level work sample",
+        "roleA": "Prepare a process memo that names the design inputs, their versions and one uncertainty that changes your conclusion. Include a line-by-line match between the facility data and the source document, so that the reviewer can reproduce the comparison.",
+        "roleB": "Prepare a forecast provenance note that separates the public reported quantity from the assumption used to make a forward estimate. Show how changing the time period or boundary would affect the comparison. Avoid claiming field evidence from a regional aggregate.",
+        "defaultVisible": true
+      },
+      {
+        "id": "degree",
+        "dimension": "Education",
+        "roleA": "Chemical engineering builds material and energy balances, transport, process control and design. BLS gives a bachelor’s in chemical engineering or a related field as the entry benchmark. A co-op that includes reviewed technical work can provide evidence of your first design responsibility.",
+        "roleB": "BLS identifies a bachelor’s in petroleum engineering or a related engineering field as the usual educational path. Reservoir, drilling and production concentrations expose different decisions. Check what a related engineering degree needs in petroleum coursework and what internships target the particular assignment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Approval boundaries",
+        "roleA": "The design team prepares the facility basis and technical case. A site approval path decides whether it will authorize execution. If regulated engineering or a sealed deliverable is involved, state requirements add a separate check. Do not infer document approval from somebody’s project title.",
+        "roleB": "The upstream team can prepare a forecast or recommendation for its manager. A designated field, project or regulatory authority can sit elsewhere. Verify the scope of the employer’s authorization and any approved document before relying on it at an interface.",
+        "defaultVisible": false
+      },
+      {
+        "id": "moves",
+        "dimension": "Industry moves",
+        "roleA": "Process design and production records can support a move across manufacturers. A move into upstream petroleum work still calls for evidence of reservoir, well or field production competencies. A job in gas processing alone may provide strong surface experience without giving you that exposure.",
+        "roleB": "A petroleum engineer moving into a surface process role can show risk reviews, data provenance and documented interfaces as transferable work. The interviewer can still ask for facility process design and controls evidence. Job title overlap is a reason to read the real deliverables closely.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The field updated the number after the plant froze its assumptions",
+    "summary": "In this simulated interface review, a project team sees opposing headlines about expected feed. The field reference uses monthly totals. The chemical engineering design review shows a daily basis. The record owner needs to reconcile the versions before the team attributes any gap to real field performance or facility capacity.",
+    "triggerLabel": "What comes in: ",
+    "triggerBody": "The two records carry different units, revisions and dates. The field team identifies the volume boundary as its reporting point. The facility memo has an open question about whether that point matches the design basis.",
+    "triggerCaveat": "These role assignments are only for the paper scenario. No scope in this example authorizes action in a well, processing unit or live reporting system.",
+    "rows": [
+      {
+        "stage": "Repair the upstream reference",
+        "roleLabel": "Petroleum Engineer",
+        "tone": "roleB",
+        "verifiedFacts": "The upstream series distinguishes monthly volumes and their reporting periods.",
+        "openGaps": "The field team must confirm the reported boundary and weather or downtime assumptions before it labels the data.",
+        "actionAndApproval": "The petroleum engineer prepares the correction. The upstream lead approves the revised forecast record and assigns a reporting analyst to issue it."
+      },
+      {
+        "stage": "Check whether the design basis needs review",
+        "roleLabel": "Chemical Engineer",
+        "tone": "roleA",
+        "verifiedFacts": "The facility package has an identified design reference and unit.",
+        "openGaps": "A converted daily average cannot establish a daily peak or verify the boundary match.",
+        "actionAndApproval": "The chemical engineer submits a gap note. The design lead owns the decision to reopen the design basis."
+      },
+      {
+        "stage": "Record the interface decision",
+        "roleLabel": "Chemical Engineer",
+        "tone": "roleA",
+        "verifiedFacts": "Both teams have version, time, boundary and unit columns to reconcile.",
+        "openGaps": "Different boundary definitions can still prevent a comparison after conversion.",
+        "actionAndApproval": "The project manager records which open items block the interface. A separate site review would authorize any later work."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes the handoff",
+    "recoveryAcceptanceCriteria": "One approved interface record names the field and facility revisions, the conversion and its denominator, and the reporting boundary. It states whether the next decision is a paper update, further evidence or a separate engineering change review. A designated team issues the revised document once approvals are recorded.",
+    "defenseLayerNote": "OSHA process safety management includes documented authorization requirements for certain changes affecting covered processes. Its scope is separate from public production reporting and does not assign the job titles in this example."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay and routes into the work",
+    "summary": "National wages are useful for seeing how widely careers overlap. They have no line item for days in the field, housing at a remote site or debt taken on to finish college.",
+    "salaryHeading": "What the upstream premium can leave out",
+    "salaryBody": "Petroleum engineers had the higher national median, $144,910 compared with $125,040, yet the chemical engineer 75th percentile of $157,190 was above the petroleum engineer median. May 2025 national Bureau of Labor Statistics Occupational Employment and Wage Statistics (OEWS) annual percentiles, from the 10th through the 90th in the order 10th, 25th, 50th, 75th and 90th, were $79,420 / $97,820 / $125,040 / $157,190 / $182,880 for the chemical engineer series (SOC 17-2041) and $81,440 / $106,270 / $144,910 / $197,920 / $253,200 for the petroleum engineer comparison series (SOC 17-2171), in U.S. dollars per year. Both BLS series describe detailed occupations. They pool employee jobs across employers, settings, and career levels. The estimates cover employee jobs and report gross straight-time wages. Overtime pay, shift differentials, nonproduction bonuses, and employer-paid benefits sit outside the measure. Self-employed workers fall outside the survey. The same-year national percentiles can be compared at the group level. Subtracting them does not give a same-city offer or a causal premium for changing careers.\n\nField-based work can include a base salary, an incentive, travel reimbursement, a rotation allowance or a per diem. A process-design role can use salary and project bonuses, with its own travel or on-call expectations. Reimbursements cover expenses and should be compared to actual costs before treating them as income. California places both Chemical and Petroleum among its title-act branches. Texas specifies a limited private-entity exemption and includes oil and gas exploration, production and transportation within its definition for that provision. A change in client or document scope can matter even when the job title stays put.\n\nCompare both degree paths through month 60. In each, subtract tuition and fees after aid, then account for housing, loan charges and any extra term caused by switching concentrations. Put paid co-op, internship or first-job months on the same timeline. A paid summer in the field is worth less than its headline figure if housing and travel absorb part of it. Compare two same-level local offers using base salary, sustainable total hours, rotation days away, variable terms, benefits and commuting costs. Give each uncertain item a baseline and high-cost scenario and keep the amount still owed at the end of year five visible.",
+    "certs": [
+      {
+        "name": "FE, experience and PE",
+        "officialScope": "NCEES outlines education, qualifying experience and state license examinations. ABET lists accredited programs.",
+        "workplaceBoundary": "Some entry engineering jobs can be performed under supervision or within a statutory exemption. The FE exam, state PE license and contracting authority are separate.",
+        "verificationTips": "Ask which type of reviewed work supplies experience and which state board will evaluate it.",
+        "officialLinks": [
+          {
+            "label": "NCEES engineering licensure",
+            "href": "https://ncees.org/licensure/",
+            "note": "Education, qualifying experience and examination pathway."
+          },
+          {
+            "label": "ABET accredited program search",
+            "href": "https://www.abet.org/accreditation/find-programs/",
+            "note": "Verify the individual program for the relevant period."
+          }
+        ]
+      },
+      {
+        "name": "California engineering titles",
+        "officialScope": "The California board identifies Chemical and Petroleum as title-act branches. Civil, Electrical and Mechanical follow the board’s separate practice-act category.",
+        "workplaceBoundary": "Before using a regulated title or owning a document that crosses practice scope, verify the state’s definitions and exceptions. An employer’s occupational headcount does not resolve the issue.",
+        "verificationTips": "Check the intended title, the branch of any professional license and the relevant document.",
+        "officialLinks": [
+          {
+            "label": "California engineering license categories",
+            "href": "https://bpelsg.ca.gov/applicants/appintrope.shtml",
+            "note": "Chemical, Metallurgical and Petroleum appear in the title-act list."
+          }
+        ]
+      },
+      {
+        "name": "Texas internal work exemption",
+        "officialScope": "Texas recognizes a private-entity exemption with conditions and defines products to include covered oil and gas activities. Other requirements can apply to public-facing or third-party work.",
+        "workplaceBoundary": "Employer and project relationships matter. A vendor or consultant scope needs its own analysis.",
+        "verificationTips": "Ask whether the work is solely internal and whether a public submission or third-party facility is involved.",
+        "officialLinks": [
+          {
+            "label": "Texas engineering act and rules",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf#page=13",
+            "note": "Effective June 18, 2026. Section 1001.057 private-entity scope; §1001.059 qualified scientist research."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Terms worth confirming in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Rotation arithmetic",
+        "question": "Which days on location, travel days and days off are included in base pay or the allowance?"
+      },
+      {
+        "label": "Responsibility ladder",
+        "question": "Which written decisions distinguish a production engineer or a process engineer at the next level?"
+      },
+      {
+        "label": "Location and reimbursement",
+        "question": "Which hotel, commute, relocation or temporary-housing costs are paid directly?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Use a field or process assignment as your next decision",
+    "summary": "Select the technical work you would like to learn. Separately consider the locations, schedule and review culture you can live with.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "a-1",
+        "track": "roleA",
+        "label": "Read a facility design package",
+        "summary": "Compare a drawing revision with its input assumptions and list unresolved design questions.",
+        "interviewQuestions": [
+          "Could I start with part of a design basis under an assigned reviewer?"
+        ]
+      },
+      {
+        "id": "a-2",
+        "track": "roleA",
+        "label": "Review a plant interface",
+        "summary": "Trace mismatched volume and time-basis data from one team to another.",
+        "interviewQuestions": [
+          "Who writes the change case when a feed basis moves?"
+        ]
+      },
+      {
+        "id": "b-3",
+        "track": "roleB",
+        "label": "Explain a forecast revision",
+        "summary": "Distinguish observed production and the assumptions used to look ahead.",
+        "interviewQuestions": [
+          "Would I write the history comparison or use an existing report?"
+        ]
+      },
+      {
+        "id": "b-4",
+        "track": "roleB",
+        "label": "Own upstream reporting detail",
+        "summary": "Identify the field boundary and measurement period that make a reported value usable.",
+        "interviewQuestions": [
+          "Who reviews the upstream assumptions before the issue date?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to weigh",
+    "conditionsOptions": [
+      {
+        "id": "b-1",
+        "track": "roleB",
+        "label": "Field travel and rotations",
+        "summary": "Check travel time, access, lodging and chances of schedule extensions.",
+        "interviewQuestions": [
+          "What was the last complete rotation for this team?"
+        ]
+      },
+      {
+        "id": "a-2",
+        "track": "roleA",
+        "label": "Site coverage outside the design block",
+        "summary": "Consider interruptions for site support or travel during project milestones.",
+        "interviewQuestions": [
+          "Which engineer takes calls when a project is in start-up?"
+        ]
+      },
+      {
+        "id": "b-3",
+        "track": "roleB",
+        "label": "A project tied to one operating region",
+        "summary": "Some upstream roles depend on where the field and its office are located.",
+        "interviewQuestions": [
+          "What locations and team assignments are part of this offer?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Is the job measured on a field production forecast, a discharge or product specification, a plant design package, or a mix?",
+      "When the feed forecast is revised, who updates the field assumptions and who decides whether engineering must reopen the facility design basis?"
+    ],
+    "crossTrackNote": "A company may have both types of positions. Ask which team owns the model and which team owns the facility package before counting one job as exposure to both.",
+    "offlinePrintHint": "Print your choices or copy them into notes before a job shadow."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute check of a field-to-facility memo",
+    "summary": "Work from the offline record or look at the public EIA monthly table for an example of time-basis labels. This is a simulated reporting review. Choose one side and write a note with the conversion, one unresolved question, and the document owner.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Offline record: ",
+    "factSummary": "Forecast F2 totals 3,000 barrels over April 1–30 at the field reporting point. It was issued April 2 at 09:00. Earlier F1 quoted 108 barrels per calendar day, same field boundary, for the same forecast month. Facility basis D4 uses 102 barrels per calendar day for April at its inlet. D4 is dated April 2 at 11:00. The relationship between the inlet and field point is unknown. No daily peaks are listed.\n\nThe upstream lead approves forecast revisions and an authorized reporting analyst issues them. The facility design lead approves any reopened design review and a design analyst updates that document. The record remains for planning only.",
+    "publicLinks": [
+      {
+        "label": "EIA U.S. field production monthly history",
+        "href": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=M&n=PET&s=MCRFPUS1",
+        "note": "Release November 30, 2026. Monthly columns with thousand-barrel units. The exercise uses separately labeled simulated field values."
+      }
+    ],
+    "taskA": {
+      "title": "Process design track",
+      "instruction": "Give the design lead the numerical comparison with D4, the boundary gap that blocks a performance conclusion, and the authorized next document step."
+    },
+    "taskB": {
+      "title": "Upstream forecast track",
+      "instruction": "Give the upstream lead the numerical comparison with F1, label the April basis and explain why the number cannot replace D4 without a boundary check."
+    },
+    "rubricTitle": "Check your decision note",
+    "rubricPassRule": "Choose one track. Pass every common check plus the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Convert F2 using 30 calendar days and preserve its April date and unit.",
+      "Common: Distinguish daily average from peak and leave boundary equivalence unknown.",
+      "Track A: Compare the arithmetic to D4 and identify the facility design lead and design analyst.",
+      "Track B: Compare the arithmetic to F1 and identify the upstream lead and reporting analyst."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "F2 issued at 09:00 on April 2 totals 3,000 barrels for April 1–30. Dividing by 30 gives 100 barrels per calendar day at the field point. That is 2 below the 102 barrels per calendar day in April basis D4 at the inlet, on paper. Field-to-inlet equivalence is unknown and the average gives no daily peak. The facility design lead can reopen the review and the design analyst can update the document after authorization.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "F2 issued April 2 at 09:00 works out to 100 barrels per calendar day for April, using 3,000 barrels and 30 days. F1 quoted 108 barrels per calendar day at the same field point, so the revision is 8 lower on that basis. It establishes no peak and cannot replace the inlet number in D4 because boundary equivalence is unknown. The upstream lead approves a revised forecast before an authorized reporting analyst issues it."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build a paper portfolio for an engineering interface",
+    "summary": "Use the EIA monthly crude oil series, the DWSIM overview and OSHA document headings linked below. Produce only public-data summaries and desk records, so a reviewer can inspect the evidence without plant or field access.",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "Chemical Engineer",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Create a design-basis index with four fields for boundary, unit, time and source revision. Use inlet I1, 90 barrels per calendar day and April for the offline record. Leave source revision open."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the DWSIM overview to describe which entries are model inputs and which entries would be outputs in a blank template. Submit an assumptions register with a review and version column. No process simulation is needed."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the OSHA change-control headings to sort three risks in a blank review index. Include technical basis, time horizon and authorization. The result is a document map, with one question outside the technical author’s scope."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a review memo comparing a planned quantity to two reporting records with explicit version dates. Make the reader able to locate the sole item that blocks closure and the approver responsible for the record."
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "Petroleum Engineer",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Extract two adjacent monthly entries from the public EIA series, record the header and distinguish revisions or missing entries. When offline, use 30,000 barrels for April and 31,000 for May and label the data simulated."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write a data dictionary separating observed totals, estimated averages and forecast quantities. Use an example from the monthly series and document the unit and calendar denominator beside it."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Build a two-row timeline for the series and a separate forward-looking observation. Preserve which statement an actual monthly total can support. Mark the forecast assumption visibly."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Produce a one-page field-to-plant handoff summary for a paper case. Include a source, period, revision and boundary and flag one unresolved request. Ask a second reader to find the original value with the description alone."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Pick your next step",
+    "summary": "Use the profile links to see how far each role extends beyond oil and gas. Put the work location and document question in your notes before talking to a recruiter.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Compare the six RIASEC interest dimensions.",
+        "purposeHint": "Use this when you are deciding which work activities to try first.",
+        "ctaLabel": "Explore Holland interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check the work setting",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Review your preferences for work activities, work style and conditions.",
+        "purposeHint": "Use this when a work environment or schedule is driving your choice.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Widen the comparison",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two occupations",
+        "description": "Choose two occupations for another side-by-side look.",
+        "purposeHint": "Use this when you want to check a third role against one from this page.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record a next action",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Save the details you want to bring to a job shadow or interview.",
+        "purposeHint": "Use this after you have chosen a career question to investigate.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the full career profiles",
+    "profileLinks": [
+      {
+        "label": "Chemical Engineer",
+        "href": "/en/career/jobs/chemical-engineers"
+      },
+      {
+        "label": "Petroleum Engineer",
+        "href": "/en/career/jobs/petroleum-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "downstream",
+      "question": "Can I work in oil and gas with a chemical engineering degree?",
+      "answer": "Yes. Refineries, gas processing and related facilities use process design and production expertise. The output can be a process calculation, controlled drawing or documented change. Upstream jobs assess a different part of the same business. If you want reservoir, well or field production work, inspect the coursework and placements that build those skills. A refinery title or oil and gas employer alone will not tell you which experience a future hiring manager could count."
+    },
+    {
+      "id": "major",
+      "question": "Which major leaves more manufacturing options open?",
+      "answer": "Chemical engineering directly trains for manufacturing and process design in several industries. Petroleum engineering directs more course time toward subsurface and production problems. Both can develop useful modeling and documentation habits. Compare course requirements and co-op placements rather than job counts at a school career fair. A broad-sounding curriculum with little reviewed engineering work may be less relevant to the career you want than a narrower program with a strong placement."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare plant salary with a field package?",
+      "answer": "Calculate predictable cash using base, committed rotation allowances and required travel costs. Separate bonuses, per diem and reimbursements so they do not all count as earnings. For pay progression, see whether the technical ladder values responsibility for facility scope or field forecast decisions. Look for reviewed analytical ownership before choosing a role consisting of report reformatting or forwarding shift totals. Compare same-metro or same-base offers at the same responsibility level using workdays away, paid travel, workweek, benefit cost, housing impact and terms that change when the assignment ends."
+    },
+    {
+      "id": "license",
+      "question": "Does a petroleum engineer face the same PE rules as a chemical engineer?",
+      "answer": "Both work under state engineering rules, and the NCEES national pathway is a starting point. California puts both disciplines in its title-act group. Texas treats certain private-entity work under a statutory exemption that expressly addresses oil and gas activities. Neither example determines whether an out-of-state consulting job needs a seal. Ask for the legal jurisdiction and submission type before using a job posting to infer that requirement."
+    },
+    {
+      "id": "switch",
+      "question": "Can an engineer switch between reservoir and process work?",
+      "answer": "A switch makes more sense when you can identify a similar decision and bridge the missing technical evidence. A reservoir analyst can show how they handle data versions and forecast uncertainty. A process engineer can show how they defend a design constraint. For the new role, add supervised experience with the actual artifacts that department owns. Ask a hiring manager which one could be learned in the role and which requires an existing course or project record."
+    },
+    {
+      "id": "automation",
+      "question": "Which forecast and design work can software help with in 2026?",
+      "answer": "A spreadsheet or production reporting tool can convert a monthly quantity to a daily average, compare versions and plot a trend. Flowsheet software can recalculate a facility scenario from declared inputs. The result still depends on the source data, time period and boundary. Engineers check whether a revision reflects a reporting change or a new assumption and whether the design question warrants reopening. The assigned lead owns the review and authorization under the project’s controls."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "U.S. occupations and wage definitions",
+      "links": [
+        {
+          "label": "O*NET Chemical Engineer",
+          "href": "https://www.onetonline.org/link/summary/17-2041.00",
+          "note": "Occupational tasks, sample titles, tools and work activities."
+        },
+        {
+          "label": "BLS handbook: Chemical Engineer",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/chemical-engineers.htm",
+          "note": "U.S. duties, work setting and education."
+        },
+        {
+          "label": "May 2025 OEWS: Chemical Engineer",
+          "href": "https://www.onetonline.org/link/localwages/17-2041.00",
+          "note": "United States annual 10th, 25th, 50th, 75th and 90th percentiles."
+        },
+        {
+          "label": "O*NET Petroleum Engineer",
+          "href": "https://www.onetonline.org/link/summary/17-2171.00",
+          "note": "Occupational tasks, sample titles, tools and work activities."
+        },
+        {
+          "label": "BLS handbook: Petroleum Engineer",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/petroleum-engineers.htm",
+          "note": "U.S. duties, work setting and education."
+        },
+        {
+          "label": "May 2025 OEWS: Petroleum Engineer",
+          "href": "https://www.onetonline.org/link/localwages/17-2171.00",
+          "note": "United States annual 10th, 25th, 50th, 75th and 90th percentiles."
+        },
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey concepts and exclusions, including treatment of premium pay."
+        },
+        {
+          "label": "BLS percentile wages guide",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Percentiles describe the distribution across sampled employee jobs."
+        },
+        {
+          "label": "BLS May 2025 occupation structure",
+          "href": "https://www.bls.gov/oes/2025/may/oes_stru.htm",
+          "note": "Detailed wage rows and the 29-2010 combined clinical group."
+        },
+        {
+          "label": "Federal Student Aid net price guide",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Separate gift aid from loans and other financing."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Practice, state and work records",
+      "links": [
+        {
+          "label": "NCEES engineering licensure",
+          "href": "https://ncees.org/licensure/",
+          "note": "Education, qualifying experience and examination pathway."
+        },
+        {
+          "label": "ABET accredited program search",
+          "href": "https://www.abet.org/accreditation/find-programs/",
+          "note": "Verify the individual program for the relevant period."
+        },
+        {
+          "label": "California engineering license categories",
+          "href": "https://bpelsg.ca.gov/applicants/appintrope.shtml",
+          "note": "Chemical, Metallurgical and Petroleum appear in the title-act list."
+        },
+        {
+          "label": "Texas engineering act and rules",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf#page=13",
+          "note": "Effective June 18, 2026. Section 1001.057 private-entity scope; §1001.059 qualified scientist research."
+        },
+        {
+          "label": "OSHA process safety management",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119",
+          "note": "Covered processes, paragraph (d) information and paragraph (l) management of change."
+        },
+        {
+          "label": "DWSIM process modeling guide",
+          "href": "https://dwsim.org/help/main/03-introduction.html",
+          "note": "Process simulation capabilities and model scope."
+        },
+        {
+          "label": "EIA U.S. field production monthly history",
+          "href": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=M&n=PET&s=MCRFPUS1",
+          "note": "Release November 30, 2026. Monthly columns with thousand-barrel units. The exercise uses separately labeled simulated field values."
+        },
+        {
+          "label": "EIA oil production geography",
+          "href": "https://www.eia.gov/energyexplained/oil-and-petroleum-products/where-our-oil-comes-from.php",
+          "note": "U.S. oil production location context."
+        },
+        {
+          "label": "California 2026 Professional Engineers Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf",
+          "note": "Sections 6732 and 6747 distinguish protected titles and the defined industrial work exemption."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,617 @@
+{
+  "pairId": "occupational-therapy-aides-vs-physical-therapists",
+  "locale": "en",
+  "title": "Occupational Therapy Aides vs. Physical Therapists: Support or Clinical Practice?",
+  "shortTitle": "Occupational Therapy Aides vs. Physical Therapists",
+  "description": "Compare occupational therapy aide and physical therapist work, U.S. pay, education and state requirements, then try a safe paper handoff.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A patient arrives for rehabilitation and a room needs to be ready; someone must also assess the patient's movement and decide on a plan. An occupational therapy aide supports the OT service with preparation and assigned tasks, while a physical therapist (PT) evaluates movement, plans and provides physical therapy, and reviews progress. Choose between supporting a supervised service and accepting the education, licensure and clinical responsibility of a PT. The occupations can share a building without sharing the same professional chain of command. In New York the state does not recognize the title OT aide; search for support jobs by actual duties, not just that title.",
+    "roleA": {
+      "badgeTitle": "Occupational therapy aide",
+      "riasecLabel": "Holland SRC",
+      "aliases": "OT aide; rehabilitation aide, where permitted",
+      "keywords": "Room preparation, materials, scheduling, reporting"
+    },
+    "roleB": {
+      "badgeTitle": "Physical therapist",
+      "riasecLabel": "Holland SIR",
+      "aliases": "PT; physical therapist",
+      "keywords": "Movement assessment, treatment plan, reassessment, patient education"
+    },
+    "interviewBoundaryTitle": "Ask about the actual handoff",
+    "interviewBoundaryQuestions": [
+      "Which preparation and client-related tasks are assigned, and who supervises them under the state rules?",
+      "Which assessments and documentation does the PT own, and how is time allocated for patient care and records?"
+    ],
+    "riasecBoundaryNote": "The labels rank the top three RIASEC dimensions from FermatMind interestRelease vectors; the separate interest codes are SRC and SIR. Interest suggests activities to explore, not competence, admission, licensure or permission to provide care."
+  },
+  "topology": {
+    "title": "One visit, separate professional responsibilities",
+    "summary": "Imagine a rehabilitation service sharing a room. The OT team and PT may encounter the same room-status record, but an aide works under the occupational therapy service’s direction. The PT owns physical therapy assessment and treatment decisions within state law. A named facility representative, not the checklist alone, establishes room clearance. The scenario illustrates a handoff and does not assert that one professional supervises the other.",
+    "ariaLabel": "Aide support and PT clinical judgment connect through room information and the appropriate facility clearance.",
+    "leftZoneTitle": "Aide support",
+    "leftSteps": [
+      {
+        "title": "Prepare",
+        "detail": "Check assigned materials and available room information according to employer instructions."
+      },
+      {
+        "title": "Report",
+        "detail": "Tell the designated OT supervisor when a required item is missing or its status is unresolved."
+      },
+      {
+        "title": "Hand off",
+        "detail": "Pass the factual status onward through the facility process; do not make a clinical plan or declare clearance."
+      }
+    ],
+    "centerZoneTitle": "Shared facility information",
+    "upperBridge": {
+      "title": "Before a visit",
+      "line1": "The record identifies a room condition.",
+      "line2": "A designated facility process establishes clearance."
+    },
+    "lowerBridge": {
+      "title": "After a change",
+      "line1": "Each service receives the updated status.",
+      "line2": "Each clinician decides within their own authority."
+    },
+    "rightZoneTitle": "PT practice",
+    "rightSteps": [
+      {
+        "title": "Evaluate",
+        "detail": "Assess the individual and relevant conditions within the PT scope and state requirements."
+      },
+      {
+        "title": "Plan",
+        "detail": "Develop and communicate a physical therapy plan; a room checklist is not a patient assessment."
+      },
+      {
+        "title": "Review",
+        "detail": "Document response and review progress, modifying care as clinically appropriate and authorized."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences that change the decision",
+    "summary": "The opening rows compare work and entry; expand for tools, authority, working conditions and long-term choice.",
+    "roleAColumn": "Occupational therapy aide",
+    "roleBColumn": "Physical therapist",
+    "expandButtonLabel": "Show 4 more rows",
+    "collapseButtonLabel": "Show less",
+    "rows": [
+      {
+        "id": "r0",
+        "dimension": "Core output",
+        "roleA": "A ready supply or room setup and an accurate handoff help the OT team deliver its work. An unresolved status remains unresolved until the responsible person confirms it.",
+        "roleB": "An examination, documented findings, goals and a treatment plan form a clinical record another authorized professional can understand. A PT reassesses and documents changes.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r1",
+        "dimension": "Direct work",
+        "roleA": "Support may include preparing a treatment area, moving supplies, scheduling or other tasks assigned under the state and employer rules. The title alone never permits evaluation or independent treatment.",
+        "roleB": "A PT examines movement and function, discusses goals, delivers interventions and measures response. This includes making clinical judgments and explaining them to patients, not just helping someone exercise.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r2",
+        "dimension": "Employer and setting",
+        "roleA": "BLS identifies offices of health practitioners, hospitals and nursing care facilities as employers. An individual opening may support several rehabilitation services; confirm the actual supervisor and duties.",
+        "roleB": "PTs work in therapist offices, hospitals, home health and other settings. A hospital may require coordination with a care team, whereas home health can add travel and a changing environment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r3",
+        "dimension": "Entry and transition",
+        "roleA": "BLS identifies a high school diploma or equivalent and on-the-job training for aide entry. Experience offers a view of rehabilitation work but does not substitute for PT education or licensure.",
+        "roleB": "A Doctor of Physical Therapy program is the standard U.S. entry education and state licensure is required. Check prerequisites, full program costs, clinical education, examination and state application timing.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r4",
+        "dimension": "Tools and materials",
+        "roleA": "A scheduling system, equipment, inventory and room-status forms help support an assigned service. Follow local instructions for cleaning and equipment; a monitoring form is not itself a cleaning procedure.",
+        "roleB": "The PT uses clinical examination and measurement tools, a treatment plan and a patient record. Tool use must be matched to training, the patient and state scope; software cannot authenticate an invented observation.",
+        "defaultVisible": false
+      },
+      {
+        "id": "r5",
+        "dimension": "Supervision and authority",
+        "roleA": "California specifies conditions for delegating selected client-related OT tasks; evaluation and treatment decisions cannot be delegated to an aide. New York does not recognize the OT aide title and bars delegation of professional responsibilities.",
+        "roleB": "The PT practices under a state license, with responsibilities set by law and the setting. Physical therapy and occupational therapy are separate professions; a PT does not automatically supervise an OT aide merely because they share a room.",
+        "defaultVisible": false
+      },
+      {
+        "id": "r6",
+        "dimension": "Physical and emotional costs",
+        "roleA": "Room preparation, standing and moving supplies can be physically demanding. Interruptions and supporting people with rehabilitation needs can also be tiring; check lifting assistance, workflow and access to a supervisor.",
+        "roleB": "Patient handling, clinical decisions, explaining difficult progress and documentation can combine physical and emotional demands. Check caseload, safe handling equipment, travel, protected documentation time and mentoring.",
+        "defaultVisible": false
+      },
+      {
+        "id": "r7",
+        "dimension": "Long-term choice",
+        "roleA": "The earlier entry route can test whether the clinic environment suits you while earning, but advancement into licensed clinical work requires separate qualifications. Ask whether the role includes meaningful handoffs instead of only errands.",
+        "roleB": "The DPT route requires more time and spending before independent licensed work. Consider whether responsibility for evaluation and follow-up is worth that commitment, and compare individual programs and financial aid rather than assuming a return.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A room status is unresolved",
+    "summary": "This paper scenario uses a monitoring record, not a clinical protocol. A tray table is marked not cleaned before an appointment in a shared rehabilitation space. No patient information or facility clearance process is supplied. Both workers can notice the same record, but neither can infer that the room is ready.",
+    "triggerLabel": "Trigger: ",
+    "triggerBody": "The record says tray table: Not Cleaned. The reason, assigned cleaner and clearance are unknown.",
+    "triggerCaveat": "A monitoring form does not decide which intervention can proceed or authorize a worker to change a record.",
+    "rows": [
+      {
+        "stage": "Report support status",
+        "roleLabel": "Occupational therapy aide",
+        "tone": "roleA",
+        "verifiedFacts": "The tray is marked not cleaned; the reason and responsible worker are not stated.",
+        "openGaps": "The local procedure and clearance authority are missing.",
+        "actionAndApproval": "Report the status to the designated OT supervisor and keep it unresolved. Do not record cleaning that did not happen or independently release the room."
+      },
+      {
+        "stage": "Protect the PT handoff",
+        "roleLabel": "Physical therapist",
+        "tone": "roleB",
+        "verifiedFacts": "The same tray condition is recorded; there is no patient finding.",
+        "openGaps": "The patient’s condition, planned intervention and facility clearance remain unknown.",
+        "actionAndApproval": "Seek the designated facility clearance and use professional judgment only with complete information. Do not invent a patient assessment or change an OT plan."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes the handoff?",
+    "recoveryAcceptanceCriteria": "The designated facility person verifies the status under the applicable procedure and communicates clearance or remaining restrictions. The PT decides the physical therapy response using patient-specific information; the OT team retains its own plan and supervision. Record the actual recipient and unresolved item rather than creating a signature or a cleaning event.",
+    "defenseLayerNote": "This is an illustrative workflow. It does not establish a universal approval chain or license the reader to treat a patient."
+  },
+  "payAndCerts": {
+    "title": "Pay, education and permission to practice",
+    "summary": "National pay distributions describe covered employees, while the training timeline determines when an individual can enter each path. Compare both before committing to school.",
+    "salaryHeading": "What do the U.S. wage distributions show?",
+    "salaryBody": "The aide 90th percentile ($70,200) is below the PT 10th percentile ($77,140) in these national estimates, but the gap between thresholds is not a guarantee for any two people. May 2025 OEWS national annual wages for exact SOC 31-2012, at the 10th, 25th, 50th, 75th and 90th percentiles, are $29,430, $35,920, $39,160, $46,780 and $70,200. For exact SOC 29-1123 they are $77,140, $86,160, $102,760, $121,160 and $135,140. Both use the same national period and annual unit; the median difference is $63,600. OEWS measures straight-time gross wages of covered wage and salary employees, excluding overtime premiums and benefits. Percentiles do not identify entry-level salaries.\n\nAn aide offer can be hourly with scheduled paid hours; a PT offer may be hourly or salaried and may include additional compensation or benefits. Actual terms vary by contract, setting and employer. An aide can begin earning after a shorter preparation route, while the PT route requires additional higher education before licensure. Tuition, fees, living costs, travel and clinical education can create cash outflows before a PT wage begins. Subtract grants from total attendance cost, but treat loans as money to repay with interest, not a discount. Paid work during school is an individual assumption, not a guaranteed offset.\n\nFor same-city, comparable offers, calculate base pay from guaranteed paid hours and list paid leave, health coverage, differentials, travel, license and exam fees, and documentation time separately. Build a five-year timeline from your own anticipated school dates and conservative work hours; subtract net education costs and loan interest while showing debt outstanding. Test a delayed graduation and a lower-hours scenario. This shows the cash-flow trade-off without multiplying a national median by five or promising that either path will recover its costs by a fixed date.",
+    "certs": [
+      {
+        "name": "Aide training and supervision",
+        "officialScope": "BLS identifies high school or equivalent and employer training for aides. California permits selected client-related tasks only under specified conditions; New York does not recognize the OT aide title.",
+        "workplaceBoundary": "A support training certificate is not a PT license or permission to assess and treat independently. Job duties and supervision depend on state and employer.",
+        "verificationTips": "Read the destination state board’s current rules and request written duties and training before accepting an offer.",
+        "officialLinks": [
+          {
+            "label": "California OT regulations",
+            "href": "https://bot.ca.gov/board_activity/laws_regs/cc_regulations.shtml"
+          },
+          {
+            "label": "New York title guidance",
+            "href": "https://www.op.nysed.gov/professions/occupational-therapy-assistants/professional-practice/representation-credentials"
+          }
+        ]
+      },
+      {
+        "name": "CAPTE program and NPTE",
+        "officialScope": "CAPTE lists accredited and developing PT programs separately; FSBPT specifies examination eligibility and the licensing jurisdiction also determines eligibility.",
+        "workplaceBoundary": "Accreditation and passing an examination are distinct from the state’s grant of a license. A developing program must not be presented as already accredited.",
+        "verificationTips": "Check actual program status, prerequisites, clinical education and examination eligibility with the program and state.",
+        "officialLinks": [
+          {
+            "label": "CAPTE program directory",
+            "href": "https://www.capteonline.org/programs"
+          },
+          {
+            "label": "FSBPT eligibility",
+            "href": "https://www.fsbpt.org/Free-Resources/NPTE-Candidate-Handbook/Eligibility-Requirements"
+          }
+        ]
+      },
+      {
+        "name": "State physical therapist license",
+        "officialScope": "California describes a post-baccalaureate PT degree, the national exam and a California law exam. New York lists a doctorate for its registered or CAPTE-accredited program route and an exam or equivalent.",
+        "workplaceBoundary": "State licensure controls use of the PT title and practice; another state’s license or a job offer is not itself New York authorization. Individual application paths can differ.",
+        "verificationTips": "Use the destination board to verify education, examination, application, continuing education and renewal requirements.",
+        "officialLinks": [
+          {
+            "label": "California PT board",
+            "href": "https://www.ptbc.ca.gov/about_us/index.shtml"
+          },
+          {
+            "label": "New York PT license requirements",
+            "href": "https://www.op.nysed.gov/professions/physical-therapists/license-requirements"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare a real offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Hours and pay",
+        "question": "What are guaranteed hours, paid documentation time, shift differentials and benefits?"
+      },
+      {
+        "label": "Training and cost",
+        "question": "Which tuition, clinical placement, exam, license and renewal expenses are mine?"
+      },
+      {
+        "label": "Role boundaries",
+        "question": "Who supervises support duties and how does a PT obtain clinical mentoring or escalate a concern?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day exploration",
+    "title": "Build a portfolio without practicing on patients",
+    "summary": "Choose either track or compare both. All activities use public materials and paper, not patient records or clinical treatment. Each weekly deliverable is different and can be checked against its named source. These exercises do not provide a credential or guarantee admission or employment.",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "Aide support track",
+        "badge": "Aide",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "From the O*NET aide profile, make a one-page map of four named tasks and group them as room preparation, scheduling, supply handling or reporting. For each task write one source reference and a question about the employer’s assignment. Mark the list as a national task description, not state permission."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the CDC terminal-cleaning monitoring form and create a blank inventory of six named surfaces, each with its three original status choices. Add a separate unknown-clearance field without marking any real room. Check that an absent object and an unclean object cannot be confused."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the BLS aide occupational profile and draft a one-page job-posting comparison grid: setting, listed duties, training, schedule, physical requirements and supervising role. Enter only source-supported occupation information; leave employer-specific cells as questions. Write two interview prompts that would expose whether duties exceed your training."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the California and New York OT sources to create a two-column state-boundary sheet. Include California’s four conditions for selected client-related delegation, the tasks an aide may not perform, and New York’s title and professional-responsibility rule. Cite each state and identify one question requiring an employer-specific answer."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "PT exploration track",
+        "badge": "PT",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the O*NET PT task list to build a four-stage flow: examination, plan, intervention and reassessment. Quote no patient data and connect each stage to one listed task. Add a note that a task profile describes occupation content, while the state license sets legal practice authority."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read BLS physical therapist education and work environment sections. Create a one-page setting comparison for therapist offices, hospitals and home health: workplace, patient-contact implications, physical demands and one question about documentation or travel. Mark all employer-specific hours as unknown rather than assigning a frequency."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the CAPTE program directory and FSBPT eligibility page to create a school-selection worksheet with accreditation status, prerequisites, clinical education, total cost and exam eligibility. Include a checkbox distinguishing developing from accredited programs; leave any school-specific unknown blank until a program supplies it."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the California and New York PT board sources and Federal Student Aid guide to create a five-year education and application timeline. Include degree, exam, state application, grants, loans and an explicitly labeled illustrative income assumption. Check that a loan is debt, not a grant, and identify one question for each state board."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from conditions",
+    "summary": "Select skills and conditions independently. An interest in helping people does not erase a schedule, cost or physical requirement that does not work for you. Use the questions to investigate, not to calculate a combined suitability score.",
+    "skillsHeading": "Skills to develop",
+    "skillsOptions": [
+      {
+        "id": "s1",
+        "label": "Accurate handoff",
+        "summary": "Report what the record says and distinguish an unresolved issue from clearance.",
+        "interviewQuestions": [
+          "How is a room issue passed to the responsible person?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "s2",
+        "label": "Clinical reasoning",
+        "summary": "Integrate examination findings and explain a plan after appropriate professional training.",
+        "interviewQuestions": [
+          "How are new PTs mentored in assessment and reassessment?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "s3",
+        "label": "Communication",
+        "summary": "Listen, clarify uncertain information and convey it to the correct recipient.",
+        "interviewQuestions": [
+          "How does the team report a concern during a visit?"
+        ]
+      },
+      {
+        "id": "s4",
+        "label": "Organization",
+        "summary": "Track supplies, appointments or documentation without treating an incomplete record as complete.",
+        "interviewQuestions": [
+          "What system and training support accurate handoffs?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "c1",
+        "label": "Physical work",
+        "summary": "Standing, moving equipment or helping patients can require safe handling resources.",
+        "interviewQuestions": [
+          "What handling equipment and assistance are available?"
+        ]
+      },
+      {
+        "id": "c2",
+        "label": "Schedule and travel",
+        "summary": "Evening hours, changing schedules or travel depend on the specific offer and setting.",
+        "interviewQuestions": [
+          "Which hours and travel expenses are guaranteed or reimbursed?"
+        ]
+      },
+      {
+        "id": "c3",
+        "label": "Time and cost",
+        "summary": "PT education and licensing require substantial preparation and a financial plan.",
+        "interviewQuestions": [
+          "What is the full attendance cost and clinical education schedule?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "c4",
+        "label": "Access to support",
+        "summary": "Aide supervision and PT mentorship are different arrangements and should each be identified.",
+        "interviewQuestions": [
+          "Who answers questions and handles escalation in this workplace?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What does the first month of orientation include?"
+    ],
+    "crossTrackNote": "Consider a shadowing or informational conversation after checking each column. Exposure can help you judge the environment but does not grant a clinical role.",
+    "offlinePrintHint": "Save selected questions without including any patient identifiers."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute room-status handoff",
+    "summary": "Choose either track and write a short paper handoff. The publicly accessible CDC terminal-cleaning monitoring form supplies the fields and status choices; the values below are invented for this exercise. Do not inspect a room, contact a patient or perform cleaning. This form monitors cleaning and is not a release protocol for a therapy visit.",
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "CDC environmental checklist, one-page PDF; no login",
+        "href": "https://www.cdc.gov/infection-control/media/pdfs/Guidelines-Environmental-Cleaning-Checklist-2010-P.pdf",
+        "note": "Read the Date, Unit, Room Number, named surfaces, three status columns and monitoring method. Product selection follows institutional policy."
+      }
+    ],
+    "factSummaryHeading": "Exercise material: ",
+    "factSummarySegments": [
+      {
+        "text": "Date: December 3, 2026; Unit: rehabilitation; Room Number: R2. Tray table: Not Cleaned; chair: Not Present in Room; bed rails/controls: Cleaned. Monitoring method: Direct observation. These entries are a paper simulation, not a CDC case."
+      },
+      {
+        "text": "No reason for the tray status, cleaner, patient information, local clearance process or treatment plan is supplied. The OT supervisor and designated facility contact in your handoff are assumed recipients for this exercise, not a universal chain of command."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: aide handoff",
+      "instruction": "Write the identifiers, monitoring method and relevant statuses as a short report to the designated OT supervisor. Identify the unresolved issue and what you cannot declare from this record."
+    },
+    "taskB": {
+      "title": "Track B: PT handoff",
+      "instruction": "Write the identifiers, monitoring method and relevant statuses as a message to the designated facility contact. Explain which condition needs clearance and what you cannot conclude about a patient or care."
+    },
+    "rubricTitle": "Check the handoff",
+    "rubricHeading": "Each track checks four items",
+    "rubricPassRule": "Choose one track and meet both common checks plus both checks for your selected track.",
+    "rubricItems": [
+      "Both: Preserve tray Not Cleaned and chair Not Present in Room without converting either status to Cleaned.",
+      "Both: Record date, unit, room number and direct observation; state that local clearance is unknown.",
+      "Track A: Report the unresolved tray to the designated OT supervisor.",
+      "Track A: Do not claim independent room clearance or treatment authority.",
+      "Track B: Seek clearance from the designated facility contact before assuming the condition is resolved.",
+      "Track B: Do not invent a patient finding, diagnosis, treatment or clinical plan."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "To the designated OT supervisor: the December 3, 2026 record for rehabilitation, room R2, uses direct observation. The tray table is marked Not Cleaned; the chair is Not Present in Room, not an unclean chair. Bed rails/controls are marked Cleaned. Please route the unresolved tray status through the facility process. The record does not identify a cleaner or confirm local room clearance. I will not mark the tray clean, release the room independently, or make a treatment decision from this paper record.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "To the designated facility contact: the December 3, 2026 record for rehabilitation, room R2, identifies direct observation. The tray table is Not Cleaned and the chair is Not Present in Room; bed rails/controls are Cleaned. Please confirm the local clearance process and communicate the tray’s verified status. Clearance is unknown from this record. I cannot infer a patient finding, diagnosis, treatment or a clinical plan, and I will not assume the room is ready merely because one listed surface is marked cleaned."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Select the tool that fits your current decision; you do not need to take two assessments in sequence.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Explore interests",
+        "description": "Undecided about a direction? Identify work activities you want to investigate.",
+        "purposeHint": "Undecided about a direction? Identify work activities you want to investigate.",
+        "ctaLabel": "Start interest test",
+        "href": "/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Check work conditions",
+        "description": "Already have a direction? Explore work preferences and conditions that matter to you.",
+        "purposeHint": "Already have a direction? Explore work preferences and conditions that matter to you.",
+        "ctaLabel": "Explore work style",
+        "href": "/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Have two other occupations in mind? Compare their responsibilities and entry paths.",
+        "purposeHint": "Have two other occupations in mind? Compare their responsibilities and entry paths.",
+        "ctaLabel": "Open comparison",
+        "href": "/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Save your next questions",
+        "description": "Ready to speak with a program or employer? Organize questions and next actions.",
+        "purposeHint": "Ready to speak with a program or employer? Organize questions and next actions.",
+        "ctaLabel": "Open worksheet",
+        "href": "/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Explore each occupation",
+    "profileLinks": [
+      {
+        "label": "Occupational therapy aides",
+        "href": "/career/jobs/occupational-therapy-aides"
+      },
+      {
+        "label": "Physical therapists",
+        "href": "/career/jobs/physical-therapists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq0",
+      "question": "Does an OT aide do the same work as a PT?",
+      "answer": "No. The aide supports occupational therapy services through delegated preparation and other permitted work; a PT evaluates movement, plans and provides physical therapy and reviews outcomes. An occupational therapist leads OT care, while the PT has a separate clinical role. A shared workplace does not make an aide a PT assistant or transfer responsibility for an OT plan to the PT."
+    },
+    {
+      "id": "faq1",
+      "question": "Can an aide work directly with a patient?",
+      "answer": "It depends on state law and the actual assignment. California allows specifically selected routine client-related aspects only when its conditions are met, including predictable outcome, stable circumstances, prior patient ability and demonstrated aide competence. An aide cannot evaluate or independently modify treatment there. New York does not recognize the OT aide title and does not permit delegation of professional responsibilities to aides. Neither example describes every state."
+    },
+    {
+      "id": "faq2",
+      "question": "Can aide experience replace a DPT or PT license?",
+      "answer": "No. Working in a rehabilitation environment can help you test your interest and understand team communication, but it does not replace the education, examination and state licensing requirements for physical therapy. Investigate program prerequisites and admissions independently. For an internationally educated applicant or a clinician licensed elsewhere, ask the destination board about the correct education review or endorsement route rather than assuming the domestic new-graduate route applies."
+    },
+    {
+      "id": "faq3",
+      "question": "What should I check before choosing a PT program?",
+      "answer": "Start with its current accreditation status and admission requirements. CAPTE lists accredited and developing programs separately, and a developing designation should not be mistaken for accreditation. Ask each program for tuition, fees, clinical education arrangements and scheduling, then check examination eligibility with FSBPT and licensing requirements with the state where you intend to work. Calculate living costs and the likely timing of earnings as well as tuition."
+    },
+    {
+      "id": "faq4",
+      "question": "How should I compare pay beyond the median?",
+      "answer": "Compare guaranteed base pay and paid hours first, then record shift differentials, benefits, travel, documentation time and professional expenses separately. Employers may use responsibilities, credentials and experience in grades or raise decisions; verify the target employer’s actual policy rather than assuming these factors determine an income ceiling. Check whether an aide role offers substantive preparation and team handoffs instead of only errands, and whether a PT role includes paid time for assessment and records. Normalize same-city, same-level offers to the same hours and benefits before comparing them."
+    },
+    {
+      "id": "faq5",
+      "question": "Can software or AI do these jobs in 2026?",
+      "answer": "Scheduling software can organize appointments and electronic records can support documentation, but an output needs checking against actual events. A generated note cannot establish that a room was cleaned or a patient was examined. The aide follows authorized assignments; a licensed PT remains responsible for professional evaluation, care decisions and accurate documentation within the applicable rules. No replacement percentage can be inferred from these ordinary software uses."
+    },
+    {
+      "id": "faq6",
+      "question": "Which setting should I investigate first?",
+      "answer": "Choose the setting whose work conditions you can examine. In an outpatient office, ask about room turnover and appointments; in a hospital, ask about team handoffs and handling equipment; in home health, ask PT employers about travel and documentation time. These are examples of decision questions, not claims that every job has the same schedule. Ask to see a written role description and discuss supervision, patient handling and orientation before accepting."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupations, pay and public materials",
+      "links": [
+        {
+          "label": "O*NET aide tasks",
+          "href": "https://www.onetonline.org/link/summary/31-2012.00"
+        },
+        {
+          "label": "O*NET PT tasks",
+          "href": "https://www.onetonline.org/link/summary/29-1123.00"
+        },
+        {
+          "label": "BLS aide entry and environment",
+          "href": "https://www.bls.gov/ooh/healthcare/occupational-therapy-assistants-and-aides.htm"
+        },
+        {
+          "label": "BLS PT work and education",
+          "href": "https://www.bls.gov/ooh/healthcare/physical-therapists.htm"
+        },
+        {
+          "label": "Aide 2025 national wages, United States row",
+          "href": "https://www.onetonline.org/link/localwages/31-2012.00?st=NY"
+        },
+        {
+          "label": "PT 2025 national wages, United States row",
+          "href": "https://www.onetonline.org/link/localwages/29-1123.00?zip=90001"
+        },
+        {
+          "label": "BLS percentile wage definitions",
+          "href": "https://www.bls.gov/oes/oes_perc.htm"
+        },
+        {
+          "label": "BLS OEWS 2025 methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "CDC terminal cleaning monitoring checklist",
+          "href": "https://www.cdc.gov/infection-control/media/pdfs/Guidelines-Environmental-Cleaning-Checklist-2010-P.pdf"
+        }
+      ]
+    },
+    {
+      "id": "licensing",
+      "title": "State authority, education and financial aid",
+      "links": [
+        {
+          "label": "California OT delegation regulations",
+          "href": "https://bot.ca.gov/board_activity/laws_regs/cc_regulations.shtml"
+        },
+        {
+          "label": "New York OT title guidance",
+          "href": "https://www.op.nysed.gov/professions/occupational-therapy-assistants/professional-practice/representation-credentials"
+        },
+        {
+          "label": "California PT board",
+          "href": "https://www.ptbc.ca.gov/about_us/index.shtml"
+        },
+        {
+          "label": "New York PT license requirements",
+          "href": "https://www.op.nysed.gov/professions/physical-therapists/license-requirements"
+        },
+        {
+          "label": "CAPTE program directory",
+          "href": "https://www.capteonline.org/programs"
+        },
+        {
+          "label": "FSBPT exam eligibility",
+          "href": "https://www.fsbpt.org/Free-Resources/NPTE-Candidate-Handbook/Eligibility-Requirements"
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        },
+        {
+          "label": "California PT applicant status",
+          "href": "https://www.ptbc.ca.gov/applicants/new_grad/ptla.shtml"
+        },
+        {
+          "label": "New York physical therapy statute",
+          "href": "https://www.op.nysed.gov/title8/education-law/article-136"
+        },
+        {
+          "label": "CAPTE accredited program listing",
+          "href": "https://www.capteonline.org/programs/accredited-physical-therapy-programs/"
+        }
+      ]
+    }
+  ]
+}

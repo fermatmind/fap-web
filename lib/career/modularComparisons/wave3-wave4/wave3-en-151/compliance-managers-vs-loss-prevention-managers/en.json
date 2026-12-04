@@ -1,0 +1,645 @@
+{
+  "pairId": "compliance-managers-vs-loss-prevention-managers",
+  "locale": "en",
+  "title": "Compliance Managers vs. Loss Prevention Managers: Trace the Missing Units or Fix the Approval Control?",
+  "shortTitle": "Compliance Managers vs. Loss Prevention Managers",
+  "description": "Compare U.S. compliance and loss prevention management through retail inventory records, authority, compensation and a five-minute desk exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A store count comes up eight units short. One manager has to reconcile the count; another sees adjustment records that appear to be missing approvals. A loss prevention manager investigates the variance and works with the store or distribution team to document what remains open. A compliance manager tests the approval control, records an issue and follows corrective action through a retest. The work overlaps when a discrepancy exposes a process gap. Store-level reconciliation and enterprise-level control assurance still answer different questions. Choose the role by the evidence you would rather own and the business teams you would rather work with.",
+    "roleA": {
+      "badgeTitle": "Compliance Managers",
+      "riasecLabel": "Holland CES",
+      "aliases": "Compliance Manager",
+      "keywords": "Control testing, corrective action, exceptions, governance"
+    },
+    "roleB": {
+      "badgeTitle": "Loss Prevention Managers",
+      "riasecLabel": "Holland CEI",
+      "aliases": "Loss Prevention Manager",
+      "keywords": "Inventory variance, cycle count, cutoff, incident intake"
+    },
+    "interviewBoundaryTitle": "Two questions about what you would own",
+    "interviewBoundaryQuestions": [
+      "Is the job accountable for writing a formal control test and following corrective action or for gathering evidence for someone else's review?",
+      "What share of the work is store inventory and staff coordination, where are the sites, and who can approve an adjustment?"
+    ],
+    "riasecBoundaryNote": "Holland codes summarize interests in work activities. Skills, licensing and assignment readiness require their own evidence."
+  },
+  "topology": {
+    "title": "Two investigations can start from one inventory exception",
+    "summary": "Trace the count and test the approval rule before drawing a conclusion",
+    "ariaLabel": "Comparison workflow between Compliance Managers and Loss Prevention Managers",
+    "leftZoneTitle": "Compliance Managers",
+    "leftSteps": [
+      {
+        "title": "Define the control",
+        "detail": "Translate the approval policy into a testable requirement. Identify the records in scope, the period and the approval evidence a reviewer would need."
+      },
+      {
+        "title": "Test for the gap",
+        "detail": "Compare sampled records with the requirement. Missing proof of approval is an evidence gap. A reviewer needs verification before stating what actually happened or extending the finding to other stores."
+      },
+      {
+        "title": "Track corrective action",
+        "detail": "Report the test, assign the follow-up to the proper process owner and define a retest. The delegated compliance owner reviews the proposed closure."
+      }
+    ],
+    "centerZoneTitle": "Handoff",
+    "upperBridge": {
+      "title": "From store to control",
+      "line1": "Send the discrepancy record and approval evidence together.",
+      "line2": "Keep unit counts distinct from the number of records tested."
+    },
+    "lowerBridge": {
+      "title": "From test to follow-up",
+      "line1": "Share the scoped issue and the retest requirement with the owner.",
+      "line2": "Each manager keeps their own close-out record."
+    },
+    "rightZoneTitle": "Loss Prevention Managers",
+    "rightSteps": [
+      {
+        "title": "Scope the variance",
+        "detail": "Start from the count sheet, book balance and the date or shift boundary. Document which records were included so later reviewers can distinguish the item discrepancy from new movements."
+      },
+      {
+        "title": "Reconcile the records",
+        "detail": "Match records for receipts, adjustments or authorized transfers with the count window. Keep confirmed explanations separate from unresolved units. The work product records provenance and limits."
+      },
+      {
+        "title": "Hand off store actions",
+        "detail": "Give the inventory owner the reconciliation and amounts still open. The designated approver handles the adjustment and stores can practice any approved process change."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work, workplace and entry path",
+    "summary": "The first four rows cover work products, tools, employers and the cost of the working week. Expand three more rows for education, authority and what to verify before accepting an offer.",
+    "roleAColumn": "Compliance Managers",
+    "roleBColumn": "Loss Prevention Managers",
+    "expandButtonLabel": "Show 3 more rows: education, authority and offer questions",
+    "collapseButtonLabel": "Hide 3 rows",
+    "rows": [
+      {
+        "id": "deliverables",
+        "dimension": "Core deliverable",
+        "roleA": "A control test can produce a finding, a corrective action plan and later a retest. The evidence should show whether the stated approval process operated in the chosen population, with exceptions tied to their source records.",
+        "roleB": "A reconciliation report can show how the count differs from the book balance, which differences have documentary support and which remain unresolved. It gives store or distribution operations a usable list of follow-up questions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "First-line tools and materials",
+        "roleA": "A policy matrix, approval log, testing worksheet and corrective action tracker help tell the story from requirement to evidence. Keep a memo of what the tested population includes and who has authority to close the issue.",
+        "roleB": "Count sheets or inventory exports, receiving and transfer records, and adjustment approvals are first-line documents. A cycle count is a practical setting for these records. Keep the cutoff time and count population in view as you correlate the documents.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Employers and work cycles",
+        "roleA": "An enterprise compliance team can support several operating units. A regulated sector can add its own rules and reporting processes. Work can follow planned review cycles alongside incoming issues and remediation deadlines.",
+        "roleB": "A retailer or distributor can assign a loss prevention role to a site, district or wider operation. A count review or incident intake may involve operations and finance. Ask which part of the job is record review, training and on-site follow-up.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and reasons to pass",
+        "roleA": "The job can require long workpaper sessions and difficult meetings when a process owner disputes an exception. A project may extend across a quarter or longer if the evidence arrives late or a retest depends on another team's change.",
+        "roleB": "Role demands depend on what sites and duties are in the job description. Visit schedules and inventory windows can include evening or weekend work. Ask how much travel, time on the floor and emotionally difficult dispute follow-up the position entails.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and switching",
+        "roleA": "People entering from operations, audit or a regulated specialty can practice writing a repeatable test and documenting where the evidence is incomplete. A manager-level job may require ownership that an analyst or coordinator position does not offer yet.",
+        "roleB": "Experience in store operations, inventory or asset protection can build the relevant context. A candidate from compliance can learn inventory cutoffs, transaction evidence and how adjustments are reviewed, using a supervised role to understand local practices.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Approve and execute",
+        "roleA": "A compliance manager can identify an issue and propose a correction. Delegated owners decide closure and reporting. Keep the team that operates the control distinct from whoever validates its performance.",
+        "roleB": "Loss prevention can recommend an inventory follow-up, and the designated inventory owner approves adjustments under the employer's rules. Some jobs may include covered security duties. Check those separately against the jurisdiction and employer assignment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "interview",
+        "dimension": "What to check before accepting",
+        "roleA": "Ask for an example of one issue from initial evidence through a second test. Be clear whether you own the method, the report and the verification, or only collect data someone else interprets.",
+        "roleB": "Ask for the geographic scope and who can reconcile, approve and post a correcting entry. A narrow queue of tickets builds different experience from owning a reconciliation and coaching a store team.",
+        "defaultVisible": false
+      }
+    ],
+    "hybridRoleNote": {
+      "prefix": "A retail assignment can include both inventory review and control coaching. An ",
+      "linkLabel": "asset protection posting from Walmart",
+      "href": "https://careers.walmart.com/us/en/jobs/R-2638243",
+      "suffix": " includes both. Establish whether the opening owns store reconciliation, control changes or both before taking the title at face value."
+    }
+  },
+  "incident": {
+    "title": "Eight units short and two missing approval records",
+    "summary": "A simulated retailer uses one reconciliation packet to document a discrepancy and a separate control test to review approval evidence.",
+    "triggerLabel": "What starts the handoff: ",
+    "triggerBody": "The week-end book balance and store count differ. Some supporting transaction evidence is available. The compliance team also receives a small sample of adjustments that should show approvals.",
+    "triggerCaveat": "This is an example built from mock count and approval records. The company authorizations belong to the sample.",
+    "rows": [
+      {
+        "stage": "Trace the variance",
+        "roleLabel": "Loss Prevention Managers",
+        "tone": "roleB",
+        "verifiedFacts": "The loss prevention manager compares book and counted units at a defined cutoff and reconciles the documented movement that explains part of the variance.",
+        "openGaps": "Remaining units are unresolved. The sample shows an accounting discrepancy, with the cause and responsibility still open.",
+        "actionAndApproval": "The manager documents the variance and submits proposed follow-up to the inventory owner. Only that owner approves an adjustment."
+      },
+      {
+        "stage": "Test the approval trail",
+        "roleLabel": "Compliance Managers",
+        "tone": "roleA",
+        "verifiedFacts": "The compliance manager can record which adjustment records match the required approval evidence for the tested window.",
+        "openGaps": "An empty approval field does not establish why evidence is missing. The five-record sample does not establish a rate outside that sample.",
+        "actionAndApproval": "The manager logs the gap and asks the process owner to supply evidence or implement an approved correction. The control owner reviews closure after retest."
+      },
+      {
+        "stage": "Check both close-outs",
+        "roleLabel": "Loss Prevention Managers",
+        "tone": "roleB",
+        "verifiedFacts": "The adjustment record can be compared with the approved and posted status. The compliance file has a separately owned retest record.",
+        "openGaps": "An updated count is compatible with an approval issue remaining open. The final cause of any remaining difference may still be unknown.",
+        "actionAndApproval": "The inventory owner authorizes an adjustment and the inventory clerk posts the approved entry. The control owner separately records closure when the retest supports it."
+      }
+    ],
+    "recoveryAcceptanceTitle": "How the team knows the handoff is complete",
+    "recoveryAcceptanceCriteria": "Close the inventory question when the approved reconciliation shows confirmed movements, documents any unresolved units and identifies the person who authorized a posted adjustment. Close the compliance item after the separate retest can show the required approval evidence.",
+    "defenseLayerNote": "An inventory correction and a demonstrated approval control are two different results. Keep the units on the reconciliation page and the tested records on the workpaper."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and authorization",
+    "summary": "Use the published figures to set context. Look at the training path and actual authority before comparing two offers in retail controls and reconciliation.",
+    "salaryHeading": "May 2025 wages and the route to a first paycheck",
+    "salaryBody": "The broad management distribution has a $163,970 spread from its 10th to its 90th percentile. That spread says something about the mix of covered management jobs, without identifying which specialty pays more. May 2025 U.S. OEWS annual wages in USD, at the 10th, 25th, 50th, 75th and 90th percentiles in that order. Residual management group: $74,300, $102,880, $141,900, $186,300, $238,270. California median $174,560 for Residual management group. New York median $167,200 for Residual management group. The two occupations use one residual management wage row (11-9199). There is one national distribution and one distribution per published state, with identical reuse across these two profiles. Subtracting one title's display from the other would produce a meaningless zero for a specialty comparison. OEWS covers wage and salary employees and reports gross straight-time pay, excluding the self-employed, overtime, shift differentials and employer benefit costs.\n\nA compliance manager offer can include base salary and a defined incentive for the level or enterprise plan. In loss prevention offers, compare responsibility for a store, a district or a wider operation and record any coverage or travel terms separately. These are structures to look for in the written terms. A paid store-operations or inventory entry job can build experience while you earn, while a degree route can put tuition and possible borrowing earlier in the timeline. Compare net tuition after aid, paid work, promotion timing and debt through year five. Verify any employer-sponsored training or apprenticeship by name and pay terms.\n\nCompare two local employee offers at the same level with a common annual hours assumption. Separate base from discretionary incentive, expected travel, schedule, covered expense reimbursement and health or retirement benefits. Record when a grade changes and what responsibilities support it. A regional employee's travel reimbursement and a variable plan's maximum payout are separate from guaranteed salary. Ask whether joining at the higher level also increases the number of sites or time spent away from home.",
+    "certs": [
+      {
+        "name": "Compliance authority and program experience",
+        "officialScope": "A role in enterprise compliance may require industry-specific experience, an internal designation or qualifications for a covered function. DOJ's compliance program guidance describes prosecutors' evaluation questions about companies' programs.",
+        "workplaceBoundary": "The organization's written delegation governs who signs a corrective action, approves closure or makes an external referral. A general professional credential and a specific delegated decision are separate.",
+        "verificationTips": "Check the job and sector to identify what is required before training and what responsibilities can be acquired on the job.",
+        "officialLinks": [
+          {
+            "label": "DOJ | Evaluation of Corporate Compliance Programs",
+            "href": "https://www.justice.gov/media/1160391/dl?inline=",
+            "note": "September 2024, Criminal Division prosecutor guidance. Policies and procedures and practical effectiveness."
+          },
+          {
+            "label": "CFPB | Compliance management review",
+            "href": "https://www.consumerfinance.gov/compliance/supervision-examinations/compliance-management-review-examination-procedures/",
+            "note": "Modules 1–5, self-identification and corrective action in supervised consumer finance entities."
+          }
+        ]
+      },
+      {
+        "name": "California covered proprietary security work",
+        "officialScope": "California BSIS describes a proprietary private security officer as unarmed, exclusively employed by one employer for whom security is the primary duty, with services never contracted to another person or organization. The covered officer wears a distinctive uniform and is likely to interact with the public. Statutory exemptions can apply. Covered officers register and meet training requirements.",
+        "workplaceBoundary": "An inventory-focused management title alone does not classify the job. Evaluate the assigned functions against the covered category and confirm with the employer and state.",
+        "verificationTips": "Check whether PSO rules apply, what must be completed before assignment and what training continues after registration.",
+        "officialLinks": [
+          {
+            "label": "California BSIS | Proprietary Private Security Officer",
+            "href": "https://www.bsis.ca.gov/forms_pubs/ppso_fact",
+            "note": "Coverage conditions, registration and timing of training for covered proprietary officers."
+          }
+        ]
+      },
+      {
+        "name": "New York security guard registration",
+        "officialScope": "New York DOS identifies covered security guard work and publishes preassignment and post-employment training for covered registrants, with specified exceptions. A proprietary employer can have its own registration requirement.",
+        "workplaceBoundary": "An inventory reviewer and someone principally assigned covered guard functions may have different requirements even inside one retailer. Verify duties and the appropriate registration category first.",
+        "verificationTips": "Use DOS requirements and training guidance to check timing, employer responsibilities and status before taking a covered assignment.",
+        "officialLinks": [
+          {
+            "label": "New York DOS | Security Guard",
+            "href": "https://dos.ny.gov/security-guard",
+            "note": "State registration and coverage for security guard work."
+          },
+          {
+            "label": "New York DOS | Security Guard Training Requirements",
+            "href": "https://dos.ny.gov/security-guard-training-requirements",
+            "note": "Covered training gates, sequence, and exceptions."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Items to put next to the offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Role coverage",
+        "question": "How many locations and work windows are already included in the listed salary?"
+      },
+      {
+        "label": "Approval scope",
+        "question": "Which financial or control decisions are eligible for the next level, and who approves that move?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and conditions separately",
+    "summary": "Pick activities you want to try and work conditions you need to verify. A condition can make a role unsuitable even when you enjoy the work itself.",
+    "skillsHeading": "Skills to try",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Write a test that can be rerun",
+        "summary": "Make someone else able to find the population, evidence and approval requirement you used.",
+        "interviewQuestions": [
+          "Is the job accountable for writing a formal control test and following corrective action or for gathering evidence for someone else's review?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Trace a stock discrepancy on paper",
+        "summary": "Use the recorded cutoff, units and evidence links. Leave unverified movements open.",
+        "interviewQuestions": [
+          "Is the job accountable for writing a formal control test and following corrective action or for gathering evidence for someone else's review?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "Hand a clean issue to a store owner",
+        "summary": "Describe what happened in the records and what is still unknown, without making unsupported claims about staff.",
+        "interviewQuestions": [
+          "What share of the work is store inventory and staff coordination, where are the sites, and who can approve an adjustment?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Meetings about disputed issues",
+        "summary": "Consider whether you can explain a finding neutrally and change it when stronger evidence appears.",
+        "interviewQuestions": [
+          "Who approves an adjustment and who can post it?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "One site or several",
+        "summary": "Ask for the assigned area, how much time is spent at each location and how travel and evening work are supported.",
+        "interviewQuestions": [
+          "What portion of my time would I spend with store teams versus reviewing evidence?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "track": "roleB",
+        "label": "Work cycles tied to inventory",
+        "summary": "Decide how count windows and unexpected follow-up fit your week. Ask who covers cases when you are away.",
+        "interviewQuestions": [
+          "Who approves an adjustment and who can post it?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who approves an adjustment and who can post it?",
+      "What portion of my time would I spend with store teams versus reviewing evidence?"
+    ],
+    "crossTrackNote": "Keep one next action for a skill and a separate question for a work condition. Either can change which offer you want.",
+    "offlinePrintHint": "Write down the actual schedule, responsible person and next check when you print this comparison."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a count sheet and approvals",
+    "summary": "Choose one track for five minutes. Use the printed packet as a static example. The GAO inventory guide supplies the context for reconciling counts and documenting exceptions. The figures and approval rules below belong to the sample retailer.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference material: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Offline packet: ",
+    "factSummary": "Packet V-18, cutoff 5:00 p.m., shows 120 book units and 112 counted. A verified timing record explains 3 units of the 8-unit shortfall, leaving 5 units unresolved. The packet contains no established cause for those 5 units.\n\nThe same packet has 5 adjustment records for an approval check: 3 show the required evidence, and 2 have no recorded approval. The inventory owner approves any stock adjustment and the inventory clerk posts it only after approval. The compliance manager recommends follow-up; the control owner approves closure after retest.",
+    "publicLinks": [
+      {
+        "label": "GAO | Consistent and accurate inventory counts",
+        "href": "https://www.gao.gov/products/gao-02-447g",
+        "note": "March 2002 executive guide. Inventory count cutoffs, reconciliation, research and reporting sections."
+      },
+      {
+        "label": "GAO | Green Book",
+        "href": "https://www.gao.gov/greenbook",
+        "note": "2025 standards, effective fiscal year 2026. Federal internal control framework used as an example."
+      }
+    ],
+    "taskA": {
+      "title": "Track A | Log the control exception",
+      "instruction": "Write a control finding using the approval denominator. Name what remains unknown on the inventory side and describe the retest and closure decision."
+    },
+    "taskB": {
+      "title": "Track B | Reconcile the count",
+      "instruction": "Write a reconciliation note with total, explained and unresolved units. Flag the approval evidence separately and state who approves and who posts."
+    },
+    "rubricTitle": "Check your note",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Choose one track. Pass when your note covers both common items and both items for your chosen track.",
+    "rubricItems": [
+      "Common: Record V-18, 5:00 p.m., a shortfall of 8 units and 5 units with cause unknown.",
+      "Common: Keep the 2 of 5 missing approval records separate from unit counts.",
+      "Track A: Identify 3 of 5 evidenced approvals and request a follow-up test based on the required approval evidence.",
+      "Track A: Name the compliance manager as recommender and the control owner as closure approver.",
+      "Track B: Show 120 minus 112 with 3 units verified as explained.",
+      "Track B: Separate the inventory owner's approval from the clerk's posting."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "V-18 at 5:00 p.m. records 8 units short, with 5 units still unresolved and their cause unknown. In the separate approval review, 3 of 5 records show the required evidence and 2 of 5 have no approval recorded. The compliance manager recommends a follow-up test of the required approval evidence and keeps the gap open pending that review. After retest, the control owner decides whether to approve closure.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "V-18 at 5:00 p.m. shows 120 book units minus 112 counted, a shortfall of 8 units. The verified timing record explains 3; the remaining 5 have unknown cause. The 2 of 5 records with missing approval evidence are a separate finding. I would send the reconciliation to the inventory owner for review. Only that owner can approve the adjustment, and the inventory clerk posts only after approval."
+  },
+  "tools": {
+    "title": "Keep exploring the work you would actually do",
+    "summary": "Use the tool for your next decision. You can also go straight to either profile and compare which job gives you responsibility for a control workpaper and an inventory reconciliation.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See six work-interest dimensions and use them to choose activities to explore.",
+        "purposeHint": "Use this while you are still deciding whether the activities in retail controls and reconciliation interest you.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on the activities, work style and conditions that matter in your next job.",
+        "purposeHint": "Use this when the choice turns on travel between sites, store schedules or time spent on control testing.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put another pair side by side",
+        "description": "Look up two occupations and compare their work and outlook.",
+        "purposeHint": "Use this when one of the roles in your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for a conversation",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Save questions for an interview or a job shadow",
+        "description": "Collect what you learned from the paper exercise and the open questions about your target role.",
+        "purposeHint": "Use this once you can name the employer and the duties you want to verify.",
+        "ctaLabel": "Open the career worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Compliance Managers",
+        "href": "/en/career/jobs/compliance-managers"
+      },
+      {
+        "label": "Loss Prevention Managers",
+        "href": "/en/career/jobs/loss-prevention-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "scope",
+      "question": "Do both jobs investigate the same discrepancy?",
+      "answer": "Both may review the same packet when an inventory discrepancy also reveals a control problem. The loss prevention manager traces inventory evidence and prepares store follow-up. The compliance manager tests whether a defined approval or policy control worked and follows corrective action. In practice, good work means each can pass a usable record to the other without converting an unresolved unit difference into an accusation."
+    },
+    {
+      "id": "entry",
+      "question": "Does a loss prevention manager need a guard registration?",
+      "answer": "It depends on the assigned duties and the jurisdiction. A covered guard or PSO role has a registration and training route, and the state examples define coverage through specific duties and features of the job. Discuss the split between inventory review, coaching and any separately assigned covered security work before judging which paperwork applies. Use the appropriate regulator's definitions and the employer's written duty list."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare the pay for two management roles?",
+      "answer": "Take apart the guarantee, incentive and any pay attached to additional coverage before comparing titles. Ask whether grade progression depends on region scope, evidence ownership or responsibility for retest, and when reviews occur. Favor a job that owns genuine reconciliation or corrective action over one that only routes tickets. Normalize two local offers by level, paid hours, travel expectations, reimbursed expenses, retirement contributions and written payout rules before estimating total pay."
+    },
+    {
+      "id": "automation",
+      "question": "What can 2026 AI do with inventory or approval workpapers?",
+      "answer": "Microsoft documents that Copilot in Excel can summarize data and suggest formulas. A loss prevention manager still has to verify the records against the same accounting cutoff and explain which movements count. A compliance manager checks the sampled population, links evidence to the rule and routes exceptions to the right owner. The formula can help surface differences. The real decision belongs to the people authorized to act on the evidence."
+    },
+    {
+      "id": "transition",
+      "question": "Can store experience lead to compliance management?",
+      "answer": "It can be a starting point if your experience includes following evidence, documenting exceptions and working with process owners. Build a sample of a control test that states which rule and population you reviewed and how a correction would be checked. If moving toward loss prevention, build familiarity with count and reconciliation records and ask how store teams handle follow-up and approval in the target job."
+    },
+    {
+      "id": "conditions",
+      "question": "Which work is more tied to store hours?",
+      "answer": "A loss prevention opening tied to inventory windows or a route across sites can make store hours central to the schedule. A compliance opening may be built around planned reviews and remediation dates, with visits where the work requires them. Confirm the actual calendars before choosing. Geography, backup and weekend expectations are more revealing than two listings with the same manager grade."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "role-work",
+      "title": "Occupational tasks",
+      "links": [
+        {
+          "label": "O*NET | Compliance Managers",
+          "href": "https://www.onetonline.org/link/summary/11-9199.02",
+          "note": "Tasks and work activities for the fixed occupation; wage coverage is listed separately."
+        },
+        {
+          "label": "O*NET | Loss Prevention Managers",
+          "href": "https://www.onetonline.org/link/summary/11-9199.08",
+          "note": "Tasks and scope for the fixed occupation; job title alone does not establish legal authorization."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 wage tables and coverage",
+      "links": [
+        {
+          "label": "Residual management group | U.S. OEWS wages",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.02",
+          "note": "May 2025, national annual table and five percentiles."
+        },
+        {
+          "label": "Residual management group | California OEWS wages",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.02?st=CA",
+          "note": "May 2025 annual wages; California row."
+        },
+        {
+          "label": "Residual management group | New York OEWS wages",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.02?st=NY",
+          "note": "May 2025 annual wages; New York row."
+        },
+        {
+          "label": "BLS | May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Employee scope, gross straight-time wages, exclusions, annualization and estimation period."
+        },
+        {
+          "label": "BLS | May 2025 OEWS table index",
+          "href": "https://www.bls.gov/oes/tables.htm",
+          "note": "May 2025 national and state statistical tables."
+        },
+        {
+          "label": "BLS | May 2025 OEWS release",
+          "href": "https://www.bls.gov/news.release/archives/ocwage_05152026.pdf",
+          "note": "National detailed occupation rows and median hourly pay, including psychiatrists."
+        }
+      ]
+    },
+    {
+      "id": "originals",
+      "title": "Training, work documents and tool references",
+      "links": [
+        {
+          "label": "GAO | Consistent and accurate inventory counts",
+          "href": "https://www.gao.gov/products/gao-02-447g",
+          "note": "March 2002 executive guide. Inventory count cutoffs, reconciliation, research and reporting sections."
+        },
+        {
+          "label": "GAO | Green Book",
+          "href": "https://www.gao.gov/greenbook",
+          "note": "2025 standards, effective fiscal year 2026. Federal internal control framework used as an example."
+        },
+        {
+          "label": "DOJ | Evaluation of Corporate Compliance Programs",
+          "href": "https://www.justice.gov/media/1160391/dl?inline=",
+          "note": "September 2024, Criminal Division prosecutor guidance. Policies and procedures and practical effectiveness."
+        },
+        {
+          "label": "CFPB | Compliance management review",
+          "href": "https://www.consumerfinance.gov/compliance/supervision-examinations/compliance-management-review-examination-procedures/",
+          "note": "Modules 1–5, self-identification and corrective action in supervised consumer finance entities."
+        },
+        {
+          "label": "California BSIS | Proprietary Private Security Officer",
+          "href": "https://www.bsis.ca.gov/forms_pubs/ppso_fact",
+          "note": "Coverage conditions, registration and timing of training for covered proprietary officers."
+        },
+        {
+          "label": "New York DOS | Security Guard",
+          "href": "https://dos.ny.gov/security-guard",
+          "note": "State registration and coverage for security guard work."
+        },
+        {
+          "label": "New York DOS | Security Guard Training Requirements",
+          "href": "https://dos.ny.gov/security-guard-training-requirements",
+          "note": "Covered training gates, sequence, and exceptions."
+        },
+        {
+          "label": "Microsoft Support | Excel Copilot data insights",
+          "href": "https://support.microsoft.com/en-gb/excel/copilot/data-insights-with-copilot-in-excel?nochrome=true",
+          "note": "Generating formulas and surfacing summaries, with source inspection."
+        },
+        {
+          "label": "Federal Student Aid | Compare aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Out-of-pocket cost, grants and financing for an individualized education ledger."
+        },
+        {
+          "label": "New York DOS | Proprietary security employer application",
+          "href": "https://dos.ny.gov/proprietary-security-guard-employer-application",
+          "note": "Definition, exceptions and employer registration for covered jobs."
+        },
+        {
+          "label": "Walmart | Asset Protection Operations Coach",
+          "href": "https://careers.walmart.com/us/en/jobs/R-2638243",
+          "note": "What you'll do section. Employer example combines inventory variance review, controls and staff coaching. No market-frequency inference."
+        },
+        {
+          "label": "U.S. Department of Labor | Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/employers/registered-apprenticeship-program",
+          "note": "Defines paid employment and structured wage progression for a registered program. No claim that these occupations have a local program."
+        }
+      ]
+    },
+    {
+      "id": "portfolio-sources",
+      "title": "Portfolio materials",
+      "requiresPlugin": "thirtyDay",
+      "links": [
+        {
+          "label": "HHS OIG | General Compliance Program Guidance",
+          "href": "https://www.oig.hhs.gov/compliance/general-compliance-program-guidance/",
+          "note": "November 2023. Healthcare guidance, especially risk, auditing and corrective action; use as a sector-specific example."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Four weeks on paper",
+    "title": "A 30-day portfolio you can review without a workplace login",
+    "summary": "Choose one track. Build a new artifact each week using the linked agency or vendor reference. Use only made-up records and mark the intended authority at every handoff.",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "Compliance Managers",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1 | Policy and evidence map",
+            "deliverable": "Use the DOJ Evaluation of Corporate Compliance Programs discussion of policies and procedures to map three evidence owners in a simulated retail policy. Give each rule a testable claim."
+          },
+          {
+            "weekLabel": "Week 2 | Sample design memo",
+            "deliverable": "Use the GAO Green Book's control and documentation framework. Define an eligible row population, sampling limits and how missing approval proof will be reported."
+          },
+          {
+            "weekLabel": "Week 3 | Issue assessment",
+            "deliverable": "Use the publicly available CFPB corrective-action discussion as a consumer-finance example. Write a simulated retail issue with separate observations, open questions and verification needs. Limit the source to the example of issue follow-up."
+          },
+          {
+            "weekLabel": "Week 4 | Retest and closure record",
+            "deliverable": "Use the HHS OIG guidance on corrective actions as a healthcare reference. Write a neutral simulated workpaper with a proposed check, named owner and example closure criterion. Document the change in industry scope."
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "Loss Prevention Managers",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1 | Count-packet index",
+            "deliverable": "Use the GAO inventory guide's key factors. Prepare a mock index of count sheets, owners and cutoff labels. Verify that a reader can trace each mock count to exactly one period."
+          },
+          {
+            "weekLabel": "Week 2 | Reconciliation worksheet",
+            "deliverable": "Use GAO's inventory guide section on variance research. Reconcile a new made-up ledger and two timing records. Show the book count, physical count, explained units and unresolved remainder."
+          },
+          {
+            "weekLabel": "Week 3 | Role and authorization memo",
+            "deliverable": "Use the Bureau of Security and Investigative Services and New York DOS public scope references. For two generic job descriptions, list which duties would need verification and which authority to contact. Keep the memo at scope and training level."
+          },
+          {
+            "weekLabel": "Week 4 | Store review handoff",
+            "deliverable": "Use the GAO guide's communication of inventory results and O*NET's loss prevention tasks. Write a coaching and follow-up brief for a mock discrepancy and an authorization checklist. Another reader should see the accountable role, unresolved variance and check-back date."
+          }
+        ]
+      }
+    ]
+  }
+}

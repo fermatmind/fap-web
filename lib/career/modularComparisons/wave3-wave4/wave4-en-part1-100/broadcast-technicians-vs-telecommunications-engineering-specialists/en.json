@@ -1,0 +1,592 @@
+{
+  "pairId": "broadcast-technicians-vs-telecommunications-engineering-specialists",
+  "locale": "en",
+  "title": "Broadcast Technicians vs. Telecommunications Engineering Specialists: Run the Feed or Design the Network?",
+  "shortTitle": "Broadcast Technicians vs. Telecommunications Specialists",
+  "description": "Compare broadcast operations and telecommunications engineering by work, pay and entry paths.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A radio program loses its connection to a remote distribution point. A broadcast technician documents the program feed, the assigned monitoring point and the time of the interruption. A telecommunications engineering specialist examines the network design, connection requirements and evidence needed to evaluate a communications path. An employer may combine these functions, but the everyday deliverables can differ: an operational program chain versus a designed or evaluated telecommunications system.\n\nBroadcast technicians acquire, operate and transmit audio and video, and can also maintain station computers and networks. Telecommunications engineering specialists work with communications systems, networks, hardware or plans, with duties varying by organization. Both can handle technical faults and communicate with an operations team. Neither title by itself grants permission to change a live station, access a provider's network or approve an engineering design.\n\nFermatMind's six-axis interest rankings place Holland CRI first for both occupations. The shorter O*NET broadcast interest code is CR, a separate shorthand. A shared interest pattern points to activities worth exploring; it does not make these jobs interchangeable or establish technical qualifications.\n\n\nA broadcast operator may check a program monitor or automation system during an on-air shift. A telecommunications specialist may document a fiber or coaxial path, analyze authorized packet evidence with a tool such as Wireshark, and submit a network diagram for review. O*NET lists these tools and tasks; the actual employer determines the systems, access and work products.",
+    "roleA": {
+      "badgeTitle": "Broadcast technician",
+      "riasecLabel": "Holland CRI",
+      "aliases": "Broadcast operator, broadcast engineer",
+      "keywords": "Program feed, monitoring, station equipment"
+    },
+    "roleB": {
+      "badgeTitle": "Telecommunications engineering specialist",
+      "riasecLabel": "Holland CRI",
+      "aliases": "Telecommunications specialist, network engineer",
+      "keywords": "Network requirements, design, communications"
+    },
+    "interviewBoundaryTitle": "Who owns the path?",
+    "interviewBoundaryQuestions": [
+      "Which program feed and monitor does the broadcast role own?",
+      "Who reviews a proposed telecommunications design?"
+    ],
+    "riasecBoundaryNote": "Interest rankings do not grant station or network authority."
+  },
+  "topology": {
+    "title": "From program feed to network path",
+    "summary": "Two responsibilities can meet at a communications handoff.",
+    "ariaLabel": "Broadcast and telecommunications workflows",
+    "leftZoneTitle": "Broadcast operation",
+    "leftSteps": [
+      {
+        "title": "Observe",
+        "detail": "Identify the program, source and time."
+      },
+      {
+        "title": "Trace",
+        "detail": "Check assigned program monitoring points."
+      },
+      {
+        "title": "Report",
+        "detail": "Send evidence to the station lead."
+      }
+    ],
+    "centerZoneTitle": "Shared evidence",
+    "upperBridge": {
+      "title": "Path",
+      "line1": "Identify both endpoints.",
+      "line2": "Separate topology from observation."
+    },
+    "lowerBridge": {
+      "title": "Approval",
+      "line1": "The engineering lead approves the plan.",
+      "line2": "Assigned qualified staff perform authorized work."
+    },
+    "rightZoneTitle": "Telecommunications",
+    "rightSteps": [
+      {
+        "title": "Frame",
+        "detail": "Identify requirements and ownership."
+      },
+      {
+        "title": "Assess",
+        "detail": "Review the path and available observations."
+      },
+      {
+        "title": "Propose",
+        "detail": "Document gaps and request review."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "Compare outputs, tools, working costs and training.",
+    "roleAColumn": "Broadcast technician",
+    "roleBColumn": "Telecommunications specialist",
+    "expandButtonLabel": "Show entry and training, working cost and credentials",
+    "collapseButtonLabel": "Hide entry and training, working cost and credentials",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main object",
+        "roleA": "Program acquisition, signal monitoring, transmission and station equipment.",
+        "roleB": "Communications network requirements, system design, equipment and performance.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Deliverable",
+        "roleA": "A monitored program feed, technical log or station escalation.",
+        "roleB": "A network plan, documented analysis, system configuration proposal or reviewed technical recommendation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools",
+        "roleA": "Program monitors, automation systems and station logs; OBS Studio is a public learning example, not every station’s software.",
+        "roleB": "Network diagrams and authorized monitoring tools; O*NET lists Wireshark and Cisco Traffic Analyzer as examples, not mandatory products.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Employer and setting",
+        "roleA": "Radio or television broadcasters, studios, event teams or transmission facilities.",
+        "roleB": "Telecommunications providers, technical service firms and other organizations operating communications networks.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Shared boundary",
+        "roleA": "May support station computers or network equipment as assigned; live changes require station approval.",
+        "roleB": "May design or assess a broadcast path; implementation still needs the network and station owners' authorization.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Entry and training",
+        "roleA": "Requirements depend on the station and duties; ask about technical coursework and supervised operation.",
+        "roleB": "Employers can seek networking, electronics or engineering education and experience; identify the actual prerequisites for the position.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Working cost",
+        "roleA": "Live production deadlines, shift work and callouts can interrupt the schedule.",
+        "roleB": "Network changes, vendor coordination, site travel or outage windows may affect the work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Credentials",
+        "roleA": "FCC station and radio-service permissions differ from an individual's workplace access.",
+        "roleB": "A title, vendor certification, FCC authorization and state professional engineering license answer different questions.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A remote feed interruption",
+    "summary": "Imagine an invented studio loses an incoming remote program feed. The broadcast technician records the program, source, time and observation at the assigned monitor. The telecommunications specialist records the relevant endpoint, path documentation and any authorized network observations. The symptom alone does not identify whether the source, transport, equipment or receiver caused the interruption. A general broadband technology overview cannot reveal the station's actual connection.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "For this simulation, an engineering lead approves the test points and observation interval before assigned, qualified staff conduct authorized checks. The broadcast worker records whether the agreed test program appears at the designated program monitor; the telecommunications specialist records whether the agreed test signal reaches the identified network endpoint. Each records the point, time and result. The lead reviews both records and unresolved questions before signing the simulated test as passed; if a result is absent or inconsistent, the issue remains open and is escalated. No successful test is assumed.",
+    "triggerCaveat": "The studio and interruption are invented.",
+    "rows": [
+      {
+        "stage": "Program observation",
+        "roleLabel": "Broadcast technician",
+        "tone": "roleA",
+        "verifiedFacts": "The scenario reports loss of a remote program feed.",
+        "openGaps": "The source and root cause are not established.",
+        "actionAndApproval": "The engineering lead approves test points and interval; assigned broadcast staff record the program monitor result."
+      },
+      {
+        "stage": "Network observation",
+        "roleLabel": "Telecommunications specialist",
+        "tone": "roleB",
+        "verifiedFacts": "The invented connection needs a documented path review.",
+        "openGaps": "The actual topology and cause are not supplied.",
+        "actionAndApproval": "Assigned qualified staff record the authorized endpoint observation; the lead reviews the evidence."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Review the simulated test",
+    "recoveryAcceptanceCriteria": "The lead approves points and interval. Assigned staff record the program monitor and network endpoint results with time and point; the lead signs the simulated test as passed only when both agreed signals are present and no discrepancy remains. Otherwise the issue stays open and is escalated. No result is assumed; actual recovery uses the organization’s own criteria.",
+    "defenseLayerNote": "An actual studio and provider use their own procedures, access controls and acceptance criteria. This paper case does not authorize a configuration change, a live switch or a transmitter adjustment. Ask who owns each monitoring point, which team receives an escalation and how a planned change is reviewed. The answer may involve a station, a contractor and a network operator rather than one person with a single title."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and authority",
+    "summary": "Compare wage scope, state practice and specific job duties.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 annual 10th, 25th, median, 75th and 90th percentiles for broadcast technicians are $31,390, $40,320, $59,570, $83,520 and $123,670. O*NET maps telecommunications engineering specialists to the broader Computer Network Architects wage group, whose corresponding figures are $79,900, $104,620, $134,050, $168,200 and $202,680. The broadcast 75th percentile exceeds the architect group's 10th, so the reported distributions overlap. The broader group is not a telecommunications-specialist-only wage table and cannot establish a precise gap between two actual offers.\n\nOEWS reports straight-time gross employee wages. It excludes self-employed workers, overtime, shift differentials and employer benefit costs. Ask the broadcast employer for the base rate, guaranteed paid hours, overnight shifts, callouts and benefits. Ask the network employer about salary or hourly pay, on-call terms, travel, bonuses and training support. A national figure does not prove a particular schedule or premium; compare documented terms in the same area and at comparable levels where possible.\n\nFor a five-year estimate, sum each period's paid months times the assumed gross monthly pay, then subtract net tuition, required fees and borrowing costs. This is a limited pretax earnings-minus-education-cost estimate. Compare taxes, equipment expenses and benefits separately. A paid station trainee, an associate program and an engineering or networking degree can begin earnings at different times. Use real program costs, grants, documented prior experience and offer dates; do not assume the network architect median is an entry salary for the specialist role.",
+    "certs": [
+      {
+        "name": "SBE Certified Broadcast Technologist",
+        "officialScope": "The Society of Broadcast Engineers describes CBT as a broadcast-technology certification. Its examination pathway has no experience prerequisite; it also lists alternative eligibility routes based on specified licenses and service. It can demonstrate foundational broadcast knowledge, not confer an FCC station license or guarantee employment.",
+        "workplaceBoundary": "An employer decides whether the credential is useful for the role.",
+        "verificationTips": "Check current eligibility and exam details with SBE.",
+        "officialLinks": [
+          {
+            "label": "SBE Certified Broadcast Technologist",
+            "href": "https://sbe.org/certification/certification-levels/certified-broadcast-technologist-cbt/"
+          }
+        ]
+      },
+      {
+        "name": "Cisco CCNA",
+        "officialScope": "Cisco describes CCNA as a networking certification covering fundamentals, network access, IP connectivity and services, security and automation. It can help demonstrate relevant network knowledge; it is not a state professional engineering license or permission to configure an employer’s systems.",
+        "workplaceBoundary": "Vendor certification does not establish a specific job requirement or network access.",
+        "verificationTips": "Check current exam version, fees and employer relevance with Cisco.",
+        "officialLinks": [
+          {
+            "label": "Cisco CCNA certification",
+            "href": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html"
+          }
+        ]
+      },
+      {
+        "name": "State engineering and FCC boundaries",
+        "officialScope": "California's engineering board lists electrical engineering as a practice-act branch, while New York's education department regulates professional engineering practice and the professional engineer title subject to its statutory provisions. These examples do not prove that every telecommunications specialist must hold a PE or that all work under that title is exempt. Give the relevant board the state, employer, actual services and responsibilities. A degree, an engineering job title and authority to offer regulated professional services are distinct questions.\n\nFederal Communications Commission permissions for a station, individual radio-operator requirements for specific services and duties, and an employer's network access rules are also distinct. A telecommunications job can involve regulated electrical or engineering work, but configuring an ordinary network component does not by itself establish a state engineering-license requirement. Check the actual work with the responsible agency and employer, including who approves a network change and who can operate station equipment.",
+        "workplaceBoundary": "Professional licensure, station authorization and individual radio credentials are distinct.",
+        "verificationTips": "Ask the relevant state board or FCC about the actual service and assigned duties.",
+        "officialLinks": [
+          {
+            "label": "California engineering board FAQ",
+            "href": "https://www.bpelsg.ca.gov/applicants/faq"
+          },
+          {
+            "label": "New York engineering practice FAQ",
+            "href": "https://www.op.nysed.gov/professions/engineering/frequently-asked-practice-questions"
+          },
+          {
+            "label": "47 CFR Part 13",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title47-vol1/xhtml/CFR-2025-title47-vol1-part13.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare offers",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Scope",
+        "question": "Which program or network deliverables does the role own?"
+      },
+      {
+        "label": "Training",
+        "question": "What experience and paid supervision are expected?"
+      },
+      {
+        "label": "Schedule",
+        "question": "What on-call, travel and benefits are guaranteed?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build two desk portfolios",
+    "summary": "Use public documents and paper examples. Do not connect to, test or change an employer's station or network without authorization. Label simulated work as simulated.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Broadcast operations",
+        "badge": "Program feed",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's broadcast technician tasks. Draw a map of source acquisition, routing and output; cite two tasks and identify one possible network handoff."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the OBS Quick Start Guide. Sketch a source, preview and output, and list two questions to ask before a live program change. Label it a software example rather than a station procedure."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read 47 CFR Part 13 section 13.5. Write two questions about the actual radio service and assigned duties before researching an individual commercial operator credential. Cite the rule without claiming it applies to every technician."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the O*NET task list and prepare a blank invented feed-interruption handoff with source, time, monitor, recipient and unanswered question. Check that it requests review and contains no instruction to change equipment."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Telecommunications engineering",
+        "badge": "Network design",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's telecommunications engineering specialist tasks. Create a map separating requirements, network planning and technical support; cite two tasks and mark employer-specific authority as a question."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "NTIA Figure 1 illustrates last-mile connections to an area node, linked through middle mile to the internet backbone; its examples include fiber, coaxial and microwave deployments. Draw that relationship and list two details a real studio diagram would still need. Cite the public overview, label this a general diagram rather than a station's topology, and avoid claiming any route is installed."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "California's engineering board FAQ discusses practice and licensure. New York State Education Department's professional engineering FAQ says practice and protected title use require licensure or other legal authorization. Using these source notes, make a two-state question sheet about services, employer and jurisdiction; cite both authorities, check the linked current rules before relying on them, and do not determine an individual's license status."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "NTIA defines path diversity as multiple potential physical paths between interconnection points and the backbone; it describes redundancy as multiple paths or devices that help sustain availability when one fails. Using those page 1 source notes, make a checklist about independent paths, shared equipment, ownership and failure assumptions. Cite NTIA and do not claim an invented network is redundant."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and work conditions",
+    "summary": "For a broadcast opening, ask which parts of the program chain are assigned: source acquisition, master control, transmission monitoring or field production. Find out how often the job requires live shifts, what an outage handoff includes and whether callouts are paid. A station can be a small operation where one person handles many tasks or a larger organization with distinct broadcast and network teams.\n\nFor a telecommunications opening, ask whether the role develops requirements, creates diagrams, evaluates a vendor design, tests service or supports operational incidents. Ask which networks are owned by the employer and which belong to a provider, how design reviews are documented and whether site travel or overnight work is expected. A communications engineer may work in broadcasting, telecommunications services or another industry; the actual deliverables determine the comparison.\n\nA transition plan should compare reachable next steps. A broadcast technician might seek supervised network planning experience; a telecommunications specialist may need to learn the specific requirements of a live production. Ask which training is provided and how the team evaluates work. A shared Holland pattern and overlapping tools cannot substitute for employer-specific experience, required credentials or practical evidence of competence.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Feed monitoring",
+        "summary": "Record program, source and monitor.",
+        "interviewQuestions": [
+          "Who reviews a feed interruption?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Network design",
+        "summary": "Document requirements and ownership.",
+        "interviewQuestions": [
+          "Who reviews a network plan?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Station handoff",
+        "summary": "Escalate a program observation.",
+        "interviewQuestions": [
+          "Who approves a live source change?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Path assessment",
+        "summary": "Separate topology, evidence and assumptions.",
+        "interviewQuestions": [
+          "Which tests need provider approval?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Production schedule",
+        "summary": "Ask about shifts and paid callouts.",
+        "interviewQuestions": [
+          "What live shifts are expected?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Network changes",
+        "summary": "Ask about windows and site travel.",
+        "interviewQuestions": [
+          "When are changes reviewed?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Station training",
+        "summary": "Check supervision and paid learning.",
+        "interviewQuestions": [
+          "Which equipment can a trainee use?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Design authority",
+        "summary": "Check qualifications and approvals.",
+        "interviewQuestions": [
+          "Who signs off on a network design?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews and approves this work?"
+    ],
+    "crossTrackNote": "An interest ranking does not establish credentials or network authority.",
+    "offlinePrintHint": "Bring these questions to an employer conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Read an NTIA network technology table",
+    "summary": "Choose one track and spend five minutes on this invented case.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "NTIA Broadband Network Deployment Engineering, page 4 terrestrial broadband table",
+        "href": "https://broadbandusa.ntia.gov/sites/default/files/2025-10/Broadband_Network_Deployment_Engineering.pdf#page=4",
+        "note": "This overview describes technology categories, not the invented studio’s actual topology or measurements."
+      }
+    ],
+    "factSummary": "An invented studio is reviewing a remote feed interruption. The broadcast technician sends a note to the broadcast supervisor. An engineering lead approves any real investigation plan; assigned qualified staff perform authorized work. No actual repair or design is approved, and no station diagram or measurement is supplied.",
+    "taskA": {
+      "title": "Track A · Prepare a broadcast note",
+      "instruction": "Using the page 4 table, describe how its Fiber entry transmits data and how its Hybrid Fiber Coaxial entry reaches the end user. Name the two technologies and identify the invented broadcast supervisor who receives the note. Give two pieces of actual program or signal-path information you would request before determining whether either category describes the studio's connection. Explain why this public overview cannot establish the cause of the interruption."
+    },
+    "taskB": {
+      "title": "Track B · Prepare a network note",
+      "instruction": "Using the same table, identify what medium DSL uses and the two physical factors the table associates with its speed. Propose two different station-specific facts you would need before evaluating an actual connection design. Distinguish the engineering lead who approves the investigation plan from the qualified staff who would execute an assigned task. Explain why the table does not establish the studio's actual speed or authorize a configuration change."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Meet the common checks plus the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Cite NTIA page 4 and accurately describe the requested technology entries.",
+      "Common: Give two station-specific information gaps before a real assessment.",
+      "Track A: Distinguish Fiber from HFC, name the recipient and do not diagnose the interruption.",
+      "Track B: Identify DSL medium, both speed factors, approval and execution, and the site-measurement boundary."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "NTIA's page 4 terrestrial-broadband table says fiber sends data as light pulses through fiber-optic cable, while hybrid fiber coaxial uses fiber feeding coaxial lines to the end user. I would send the note to the invented broadcast supervisor and ask for the program source and an up-to-date diagram of its transport path. The public table does not identify this station's connection or establish why the invented feed was interrupted.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "NTIA's page 4 table says DSL uses existing copper telephone lines and that its speed depends on the length and quality of that copper. Before evaluating this studio I would request the actual connection topology and time-stamped performance measurements. The engineering lead approves an investigation plan; assigned, qualified personnel perform authorized work. A general technology description does not establish this studio's speed or permit a configuration change."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Broadcast Technicians",
+        "href": "/en/career/jobs/broadcast-technicians"
+      },
+      {
+        "label": "Telecommunications Engineering Specialists",
+        "href": "/en/career/jobs/telecommunications-engineering-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which group has the higher reported median?",
+      "answer": "The 2025 national median is $59,570 for broadcast technicians and $134,050 for Computer Network Architects, the broader group used for telecommunications engineering specialists. The latter is not a specialist-only figure or a guaranteed entry wage."
+    },
+    {
+      "id": "2",
+      "question": "Do the reported wage distributions overlap?",
+      "answer": "Yes. The broadcast 75th percentile is $83,520, above the architect parent group's 10th percentile of $79,900. These are employee distribution points for different occupational scopes, not offers for two specific jobs."
+    },
+    {
+      "id": "3",
+      "question": "Are overtime and callout premiums included?",
+      "answer": "OEWS straight-time gross wages exclude overtime, shift differentials, self-employed workers and employer benefit costs. Ask each employer about paid hours, callouts, travel, bonuses and benefits in writing."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare pay growth and offers?",
+      "answer": "Compare positions in the same area and at similar responsibility and experience levels when possible. Multiply an hourly base by scheduled paid hours or compare written salaries; list overtime, travel, bonuses and benefits separately. Ask whether signal troubleshooting, network design depth, qualifications and review responsibility affect job grades, raises or bonus criteria. If growth matters, ask whether a station trainee can learn supervised fault diagnosis rather than only copy logs, and whether a specialist participates in design review rather than only transferring diagrams. Routine records matter; neither question establishes a wage ceiling."
+    },
+    {
+      "id": "5",
+      "question": "How do education and paid training affect five-year cash flow?",
+      "answer": "Sum paid months times assumed gross monthly pay for each period and subtract net tuition, required fees and borrowing costs. Compare taxes and benefits separately. Confirm paid experience, tuition support and when a position starts before comparing a trainee offer to a broader senior group median."
+    },
+    {
+      "id": "6",
+      "question": "Does every telecommunications specialist need a PE or every broadcast technician an FCC credential?",
+      "answer": "No universal answer follows from a job title. California and New York regulate specified professional engineering practice and titles under their laws; federal radio permissions address particular services and duties. Ask the agency and employer about the specific work and any applicable exceptions."
+    },
+    {
+      "id": "7",
+      "question": "Can AI do this work in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A worker could use it on an approved public document; this example does not establish that any employer uses the product. A summary may invent a site's topology or mistake a generic description for a measurement. Check authorized records and protect operational information; generated text cannot approve a live station or network change."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET broadcast technicians",
+          "href": "https://www.onetonline.org/link/details/27-4012.00"
+        },
+        {
+          "label": "Broadcast wages",
+          "href": "https://www.onetonline.org/link/localwages/27-4012.00"
+        },
+        {
+          "label": "O*NET telecommunications specialists",
+          "href": "https://www.onetonline.org/link/details/15-1241.01"
+        },
+        {
+          "label": "Network architect parent-group wages",
+          "href": "https://www.onetonline.org/link/localwages/15-1241.01"
+        },
+        {
+          "label": "BLS wage technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "technical",
+      "title": "Network and authority sources",
+      "links": [
+        {
+          "label": "NTIA broadband deployment overview",
+          "href": "https://broadbandusa.ntia.gov/sites/default/files/2025-10/Broadband_Network_Deployment_Engineering.pdf"
+        },
+        {
+          "label": "OBS Quick Start Guide",
+          "href": "https://obsproject.com/kb/quick-start-guide"
+        },
+        {
+          "label": "2025 47 CFR Part 13",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title47-vol1/xhtml/CFR-2025-title47-vol1-part13.html"
+        },
+        {
+          "label": "California engineering board FAQ",
+          "href": "https://www.bpelsg.ca.gov/applicants/faq"
+        },
+        {
+          "label": "New York engineering practice FAQ",
+          "href": "https://www.op.nysed.gov/professions/engineering/frequently-asked-practice-questions"
+        },
+        {
+          "label": "SBE Certified Broadcast Technologist",
+          "href": "https://sbe.org/certification/certification-levels/certified-broadcast-technologist-cbt/"
+        },
+        {
+          "label": "Cisco CCNA",
+          "href": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

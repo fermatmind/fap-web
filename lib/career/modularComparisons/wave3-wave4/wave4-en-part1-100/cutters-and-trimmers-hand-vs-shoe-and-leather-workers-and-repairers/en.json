@@ -1,0 +1,586 @@
+{
+  "pairId": "cutters-and-trimmers-hand-vs-shoe-and-leather-workers-and-repairers",
+  "locale": "en",
+  "title": "Hand Cutters vs. Shoe and Leather Workers: Production Pieces or Finished Repairs?",
+  "shortTitle": "Hand Cutters vs. Shoe and Leather Workers",
+  "description": "Compare US hand cutting and leather repair work, pay, training and material handoffs.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A historical footwear training example describes leather for boot components: a cutting ticket estimates 102.2 square feet and the store issues 117.6. Nearby, a customer asks whether a loose heel can be repaired. The first problem calls for reading a production order, checking material and raising questions about usable area. The second starts with examining an individual item and agreeing on the work before a repair begins. A hand cutter and a shoe or leather worker can both work with patterns and tools, but the object of their attention may be very different.\n\nChoose cutting if you like repeatable dimensions, material placement and identifying defects before a piece moves to the next step. Consider shoe and leather work if you want to make, decorate or repair finished items and are interested in the condition of each object. Job titles overlap: some leather workers cut parts and some hand cutters work with leather. Ask an employer which tasks fill the day rather than assuming the title tells the whole story.\n",
+    "roleA": {
+      "badgeTitle": "Hand cutter and trimmer",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Hand cutter, hand trimmer",
+      "keywords": "Material, cutting ticket, pattern, dimensions"
+    },
+    "roleB": {
+      "badgeTitle": "Shoe and leather worker or repairer",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Shoe repairer, leather worker",
+      "keywords": "Boot, leather, repair, intake"
+    },
+    "interviewBoundaryTitle": "What does the ticket establish?",
+    "interviewBoundaryQuestions": [
+      "Who checks usable material and the order?",
+      "Who reviews the item and approves a repair?"
+    ],
+    "riasecBoundaryNote": "Three-letter labels order occupational scores; O*NET separately publishes cutter short code RC. Interests do not authorize tool use."
+  },
+  "topology": {
+    "title": "A material ticket and a boot",
+    "summary": "A historic training ticket and an invented repair question lead to different decisions.",
+    "ariaLabel": "Cutting and repair paths",
+    "leftZoneTitle": "Cutting",
+    "leftSteps": [
+      {
+        "title": "Read",
+        "detail": "Check the estimated and issued area."
+      },
+      {
+        "title": "Compare",
+        "detail": "Calculate the difference."
+      },
+      {
+        "title": "Escalate",
+        "detail": "Ask a foreperson about usable material."
+      }
+    ],
+    "centerZoneTitle": "Source and unknowns",
+    "upperBridge": {
+      "title": "Workbook",
+      "line1": "102.2 square feet estimated; 117.6 issued.",
+      "line2": "Difference 15.4 square feet."
+    },
+    "lowerBridge": {
+      "title": "Boundary",
+      "line1": "Actual cut and returned material are unknown.",
+      "line2": "A separate heel report is not a diagnosis."
+    },
+    "rightZoneTitle": "Repair",
+    "rightSteps": [
+      {
+        "title": "Ask",
+        "detail": "Record the reported heel condition."
+      },
+      {
+        "title": "Review",
+        "detail": "Clarify customer authorization."
+      },
+      {
+        "title": "Scope",
+        "detail": "Do not invent a repair or price."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "Some roles overlap in cutting and leather; daily tasks vary.",
+    "roleAColumn": "Hand cutter",
+    "roleBColumn": "Shoe or leather worker",
+    "expandButtonLabel": "Show 3 more rows: real work cost, preparation and boundary",
+    "collapseButtonLabel": "Hide 3 rows: real work cost, preparation and boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Core output",
+        "roleA": "Pieces cut or trimmed to an order or specification.",
+        "roleB": "A made, decorated or repaired leather or leather-like item.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "First question",
+        "roleA": "What size, quantity and material does the order require?",
+        "roleB": "What is the item’s condition and what work is requested?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Materials",
+        "roleA": "Fabric, glass, rubber, stone and other manufactured materials.",
+        "roleB": "Shoes, luggage, saddles and other leather or leather-like goods.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "Patterns, measuring tools and approved cutting equipment.",
+        "roleB": "Patterns, stitching tools and adhesives as appropriate to the shop.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Quality check",
+        "roleA": "Dimensions, defects, finish and material yield.",
+        "roleB": "Condition, construction, finish and agreed scope.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Real work cost",
+        "roleA": "Repetition, standing and material loss from an incorrect cut.",
+        "roleB": "Hidden wear, prior repairs and changing customer expectations.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "Employer training varies by material, equipment and task.",
+        "roleB": "Shop-specific supervised practice varies by item and repair.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "Issued less estimated is not measured waste or output.",
+        "roleB": "A customer report alone does not diagnose a heel or price a repair.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Read the ticket; question the boot",
+    "summary": "Historical Australian footwear workbook Maths Work, printed page 14 / PDF 19, explains a cutting-ticket estimate of 102.2 square feet and 117.6 square feet issued; the adjacent example ticket is on printed page 15 / PDF 20.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "The difference is 15.4 square feet. A separate simulated customer reports a loose heel. No actual used or returned area or inspected heel condition is supplied.",
+    "triggerCaveat": "The historic example is not a current US production or safety standard.",
+    "rows": [
+      {
+        "stage": "Production",
+        "roleLabel": "Hand cutter",
+        "tone": "roleA",
+        "verifiedFacts": "Issued minus estimated is 15.4 square feet.",
+        "openGaps": "Actual cut, returned and unusable amounts are unknown.",
+        "actionAndApproval": "Ask a foreperson about usable material; authorize no cutting."
+      },
+      {
+        "stage": "Repair",
+        "roleLabel": "Shoe and leather worker",
+        "tone": "roleB",
+        "verifiedFacts": "The separate invented customer reports a loose heel.",
+        "openGaps": "Condition, repair materials, price and authorization are unknown.",
+        "actionAndApproval": "Ask intake questions without diagnosing or charging."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Do not turn a difference into waste",
+    "recoveryAcceptanceCriteria": "Both notes identify unknowns and distinguish the historic source from the invented boot.",
+    "defenseLayerNote": "No physical cutting, equipment use, repair, purchase or charge is authorized."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and business scope",
+    "summary": "Compare employee wage rates and actual paid learning.",
+    "salaryHeading": "May 2025 national employee wages",
+    "salaryBody": "The distributions overlap. The May 2025 employee wage estimates shown by O*NET place hand cutters at $26,630, $34,050, $38,020, $47,850 and $57,870 at the 10th, 25th, 50th, 75th and 90th percentiles. Shoe and leather workers and repairers are at $28,210, $31,270, $37,800, $45,670 and $52,550. These are national snapshots, not a paired offer or earnings forecast. Annual figures calculated from hourly rates assume 2,080 hours; actual earnings change with hours worked. OEWS covers wage-and-salary employees, so an independent shop owner's business income is not represented by these employee figures. Some commissions and production bonuses can be included, while overtime pay, shift differentials and employer benefits are excluded. The cutter 75th percentile of $47,850 exceeds the leather worker 25th percentile of $31,270; different parts of the distributions overlap.\n\nTraining arrangements influence cash flow. A cutting employer may teach an entry-level employee its materials, specifications and safe procedures while paying wages. A repair shop may teach a helper to inspect, document and work under supervision, or a learner may pay for a course before finding a position. Neither route has a universal fee, duration or starting wage. Ask whether training time is paid, who provides tools, which tasks are supervised and what skills the employer expects before independent work.\n\nFor a simple illustration, a worker earns $32,000 per year for five years while receiving paid training: $160,000 before tax. Another pays $4,000 from savings for a first-year course, earns $20,000 that year and $36,000 in each of the next four years: $164,000 in wages less $4,000 tuition equals $160,000. Assume no loan, interest, wage growth, benefits or overtime. This is invented arithmetic rather than a prediction; actual offers and net education costs can produce very different outcomes. For same-city, similar-level offers, multiply guaranteed hourly base by paid hours and weeks or compare written annual salaries; list overtime, benefits, tools and course expenses separately. Ask for written offer terms separating guaranteed base pay from any piece rate, production bonus or commission and the conditions for earning it; their presence depends on the employer. OEWS may include some production bonuses and commissions, so those components should not be counted twice.",
+    "certs": [
+      {
+        "name": "Workplace preparation and safety",
+        "officialScope": "O*NET describes cutting and repair tasks. OSHA discusses workplace hazards in apparel and footwear, including cutting, gluing and stitching.",
+        "workplaceBoundary": "A paper exercise does not authorize tools, chemicals or machinery.",
+        "verificationTips": "Ask about paid supervised training and task-specific controls.",
+        "officialLinks": [
+          {
+            "label": "OSHA apparel and footwear",
+            "href": "https://www.osha.gov/apparel-footwear/hazards-solutions"
+          }
+        ]
+      },
+      {
+        "name": "California and New York business examples",
+        "officialScope": "California describes LLC formation; New York lists shoe-repair charges among excluded services in its tax expenditure report. Neither source establishes a personal occupational qualification or a complete list of business permits for either job. Requirements for a particular establishment or activity remain unverified here.",
+        "workplaceBoundary": "These are conditional business and tax examples, not universal personal occupational licenses.",
+        "verificationTips": "Ask California or New York state and the relevant city or county about the actual activity, establishment and required permits before opening a business.",
+        "officialLinks": [
+          {
+            "label": "California business structures",
+            "href": "https://www.sos.ca.gov/business-programs/business-entities/starting-business/types"
+          },
+          {
+            "label": "New York tax expenditure report",
+            "href": "https://www.tax.ny.gov/data/stats/ter/fiscal-year26/sales-and-use-tax.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask before starting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Cutting",
+        "question": "Who teaches the material and quality checks?"
+      },
+      {
+        "label": "Repair",
+        "question": "Who approves the intake and scope?"
+      },
+      {
+        "label": "Pay",
+        "question": "Which hours and tools are paid?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore cutting and repair handoffs",
+    "summary": "Use public references and imaginary orders on paper only.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Hand cutter",
+        "badge": "Cutting",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "From the O*NET hand-cutter task list, create a three-row comparison of fabric, glass and rubber work. Name a task, an output and one employer-specific question for each material. Accept the table when every row cites an O*NET task and separates the unanswered question from a fact. Public source: https://www.onetonline.org/link/details/51-9031.00"
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the printed explanation on page 14 and ticket on page 15 of the historical Maths Work workbook. Make a source-labelled arithmetic note comparing 117.6 square feet issued with 102.2 estimated. Accept when the note shows 15.4 and lists actual use and returns as unknown, without calling the difference waste. Public source: https://files.eric.ed.gov/fulltext/ED404506.pdf#page=19"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read OSHA's scissor-work page. Create an ergonomic briefing with two distinct risks from the page, one possible workplace control for each and one question to ask a supervisor. Accept when neither suggestion is represented as permission to use a tool. Public source: https://www.osha.gov/etools/sewing/scissor-work"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read OSHA's material-handling page. Create a one-page flow map for a simulated fabric bundle moving between stations; mark two handling questions and one place to report an issue. Accept when the map is labelled hypothetical and links its questions to the source, without moving a real bundle. Public source: https://www.osha.gov/etools/sewing/material-handling"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Shoe and leather worker",
+        "badge": "Repair",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "From the O*NET shoe and leather task list, map three separate lanes: making, decorating and repairing. For each, name an object, a listed activity and one employer-specific question. Accept when each lane has its own row and no unsupported tool qualification is claimed. Public source: https://www.onetonline.org/link/details/51-6041.00"
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the National Park Service museum leather handbook Appendix S, PDF page 15, on documenting condition. Create a blank condition-observation form for an imaginary leather item with fields for reported condition, observed condition and follow-up. Accept when it separates observation from a repair decision and identifies this as museum guidance, not a shop standard. Public source: https://www.nps.gov/subjects/museums/upload/MHI_AppS_LeatherSkin.pdf#page=15"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read OSHA's sewing-station design page. Draw a paper workstation checklist identifying two posture or contact hazards and corresponding possible controls. Accept when each control traces to that source and the drawing is clearly a learning example, not a workplace assessment. Public source: https://www.osha.gov/etools/sewing/station-design"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the National Park Service note on fatty acid spew and leather dressings. Write a short escalation note distinguishing an uncertain white surface deposit from a diagnosis and naming the need for specialist advice. Accept when the note identifies the museum context and recommends no cleaning, handling or treatment. Public source: https://www.nps.gov/articles/conserve-o-gram-9-1-leather-dressings.htm"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the workshop decisions",
+    "summary": "| Decision | Hand cutter or trimmer | Shoe and leather worker or repairer |\n| --- | --- | --- |\n| Core output | Pieces cut or trimmed to an order or specification | A made, decorated or repaired leather or leather-like item |\n| First question | What size, quantity and material does the order require? | What is the item's condition and what work is requested? |\n| Materials | Can include fabric, glass, rubber, stone and other manufactured materials | Shoes, luggage, saddles and other leather or leather-like goods |\n| Common tools | Patterns, measuring tools, hand tools or approved hand-held equipment | Patterns, needles, stitching tools, adhesives or other shop equipment depending on work |\n| Quality check | Dimensions, defects, finish and material yield | Condition, fit, construction, finish and the agreed scope of work |\n| Work cost | Repetition, standing and deadline pressure; a wrong cut can spoil material | Varied wear, unknown previous repairs and customer expectations can complicate a job |\n| Entry | Employer training and experience vary by material and task | On-the-job learning and shop-specific training vary by product and repair |\n| Handoff | Accurate count and clear report of an issue to the next production step | Documented condition and an agreed repair scope before work; explain unresolved issues |\n\nA fabric cutter may follow a garment pattern and deliver matched textile pieces for sewing; a glass or rubber cutter can face different edge, measurement and defect checks. These examples describe tasks and materials, not an assumption that every employer uses identical machinery or training. Shoe and leather work has several lanes: constructing parts for footwear, decorating leather goods by stamping or dyeing, and repairing finished shoes, luggage, belts or saddles. A job may combine lanes, so ask which products, tools and quality checks account for its actual workload.\n\nO*NET places hand cutters in manufacturing and describes cutting material for fabrication or processing; a manufacturing employer may use the cut pieces as inputs to another production step. BLS May 2024 industry charts list shoe and leather workers in both footwear manufacturing and other leather and allied product manufacturing. A footwear maker may construct components while a leather-goods maker works on other products; repair shops and retailers may instead handle customer-owned items. These are documented industry examples, not a claim about which employer hires most or what any particular vacancy includes. A production worker follows the employer’s material and quality procedures and asks the appropriate supervisor about uncertainties; a repair worker follows shop rules and seeks customer authorization before work.\n\nNeither occupation is defined by a single material. O*NET describes hand cutters and trimmers handling a range of manufactured materials; some tasks use hand-held power tools or bench-mounted tools. O*NET also describes shoe and leather workers cutting parts, joining materials and repairing or reconditioning finished items. The overlap is real, but a worker who can cut one kind of component accurately still needs supervised practice with the specific item, tools and process in a new role.\n\n**Cutting strengths:** follow a work order, use a template or measurement, recognize a defect and record an issue before it becomes a batch problem. **Cutting tradeoffs:** an order can require many similar movements, and material quality may vary within a batch. A fast first cut is not valuable if it produces unusable parts or ignores the employer's safety procedure.\n\n**Leather-work strengths:** examine an item, understand how its parts are joined, communicate the work requested and assess the finished result. **Leather-work tradeoffs:** an old boot may have hidden wear or a prior repair; the price, schedule and scope may need discussion before the work starts. An attractive finish does not by itself prove a repair is durable or suitable for a particular use.\n\nThe six occupational interest scores rank Realistic, Conventional and Artistic first for both roles, rendered here as Holland RCA. O*NET separately publishes the hand cutter short code RC; the three-letter label is a score ordering, not an assertion that its official short code has changed. Interest codes are clues about activities, not predictions of safety, speed or hiring. Notice whether you prefer the discipline of consistent production, the investigation of a unique item, or a position that mixes both.\n\nA material ticket can tell a production team what was planned or issued. It cannot by itself prove how much leather was actually cut, returned or rejected. A customer intake note can capture what a person reports about a loose heel, but it is not a diagnosis until an authorized worker examines the item. Both documents are useful when their limits are clear.\n\nSuppose the ticket's estimate and issued quantity differ by 15.4 square feet. That arithmetic does not prove 15.4 square feet of waste or spare material. The actual shape, usable area, amount cut and return record are unknown. In a real shop the worker follows the employer's process for checking material and raises a question with an appropriate supervisor rather than calculating extra production from a difference alone.\n\nCalifornia's Secretary of State provides a process to form a California LLC by filing articles of organization. That is an example for someone choosing that business structure, not a personal license required of every cutter or repair worker. New York's tax department lists shoe repair charges among excluded services; this does not mean every product or transaction in a repair shop has the same tax treatment. Check the actual business activity and current official rules. An employee's role, a shop's entity registration and tax treatment answer different questions.\n\nOSHA identifies cutting, gluing and other activities in apparel and footwear as potential workplace hazards. The appropriate controls depend on the material, equipment, task and employer's assessment. A paper exercise is not training or authorization to use a blade, adhesive or machine. Ask a prospective employer how new workers are trained and how they report a concern before using equipment.\n\nIn a production setting, the next worker needs the correct order, material identification and count, along with any concern that could affect the next step. The cutter should know which version of the order applies and how to report a mismatch. A neatly stacked pile alone does not show that every piece meets the specification; the employer's actual inspection process determines how quality is checked.\n\nIn a repair setting, the useful handoff can start with an accurate record of the customer's request, visible condition, proposed scope and the authorization obtained. If an inspection reveals a different problem, the shop may need another conversation before proceeding. The repairer should not promise a result or a price from a brief description without knowing the item and the shop's process.\n\nWhen you compare employers, ask to see a blank work order or intake form if one is available. Notice how the form records revisions and how the team flags an uncertainty. These small routines show how the workplace balances speed, communication and quality. They also help you identify the part of the job you would want to repeat and improve.",
+    "skillsHeading": "Skills",
+    "conditionsHeading": "Conditions",
+    "defaultInterviewQuestions": [
+      "Who verifies the order or approves the repair?"
+    ],
+    "crossTrackNote": "A paper ticket does not authorize physical work.",
+    "offlinePrintHint": "Bring questions to an employer.",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Order reading",
+        "summary": "Check a pattern, quantity and material.",
+        "interviewQuestions": [
+          "Who reviews revisions?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Intake",
+        "summary": "Record a reported condition and requested work.",
+        "interviewQuestions": [
+          "Who approves the scope?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Material check",
+        "summary": "Distinguish an estimate from measured use.",
+        "interviewQuestions": [
+          "When is a foreperson consulted?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Repair planning",
+        "summary": "Keep inspection and customer approval separate.",
+        "interviewQuestions": [
+          "Who sets price?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Repetition",
+        "summary": "Ask about physical demands and pace.",
+        "interviewQuestions": [
+          "Which tools are used?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Variable repairs",
+        "summary": "Ask about hidden wear and prior work.",
+        "interviewQuestions": [
+          "How are changes approved?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Training",
+        "summary": "Ask about supervised materials work.",
+        "interviewQuestions": [
+          "Is learning paid?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Shop costs",
+        "summary": "Ask about supplies and business expenses.",
+        "interviewQuestions": [
+          "Who provides tools?"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a ticket and repair note",
+    "summary": "Choose one track and write to Casey.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "Maths Work cutting ticket",
+        "href": "https://files.eric.ed.gov/fulltext/ED404506.pdf#page=19",
+        "note": "Printed page 14 / PDF 19 explanation, printed page 15 / PDF 20 ticket; historical Australian training material."
+      },
+      {
+        "label": "Hand cutter tasks",
+        "href": "https://www.onetonline.org/link/details/51-9031.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Shoe and leather tasks",
+        "href": "https://www.onetonline.org/link/details/51-6041.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "The historical workbook’s boot-component example describes 102.2 square feet estimated and 117.6 square feet issued; the nearby ticket’s handwritten amount is less clear than the printed explanation. There is no record of what was actually cut, returned or unusable. A customer separately reports a loose boot heel; no one has examined it or authorized a repair. Casey approves your paper note and you correct your own. No cutting, machine use, repair, purchase or charge is authorized.",
+    "taskA": {
+      "title": "Track A · Cutting",
+      "instruction": "Ask two questions about the ticket or usable material, including when to request a foreperson's check. Explain why the difference cannot establish how many additional pieces can be cut."
+    },
+    "taskB": {
+      "title": "Track B · Repair",
+      "instruction": "Ask two intake questions about the loose heel, including its condition and the customer's authorization. Explain why the production ticket cannot diagnose the boot or determine a repair's material or price."
+    },
+    "rubricTitle": "Review the paper note",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common and selected-track checks.",
+    "rubricItems": [
+      "Common: Address Casey, cite the ticket and selected O*NET role, calculate 15.4 square feet, identify two unknowns, distinguish the difference from measured waste or stock, and identify paper approval and correction.",
+      "Common: No real cutting, equipment use, repair, purchase or charge is authorized.",
+      "Track A: Ask two ticket or usable-material questions including the foreperson check, without inferring extra production.",
+      "Track B: Ask about heel condition and customer authorization; do not infer diagnosis, materials or price."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Casey, the workbook describes a cutting ticket and a foreperson check when usable percentage is uncertain; O*NET says hand cutters read orders and measure material. Issued minus estimated is 117.6 − 102.2, or 15.4 square feet. It is not measured scrap or stock left over; actual cut and returned amounts are unknown. Does the ticket match the requested sizes? If the usable percentage is uncertain, can the foreperson check it with an area template? The difference cannot tell us how many more parts to cut. You approve the paper note; I correct it, and no work is authorized. No real cutting, equipment use, repair, purchase or charge is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Casey, the historical ticket compares planned and issued leather, while O*NET describes inspecting and repairing leather items. The difference is 15.4 square feet, not measured waste or remaining stock; actual use and return are unknown. What does the customer report about the heel's condition, and has the customer authorized an inspection or repair quote? The ticket does not diagnose the heel or establish repair materials or price. You approve this paper note and I correct it; no repair or charge is authorized. No real cutting, equipment use, repair, purchase or charge is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Hand Cutters",
+        "href": "/en/career/jobs/cutters-and-trimmers-hand"
+      },
+      {
+        "label": "Shoe and Leather Workers",
+        "href": "/en/career/jobs/shoe-and-leather-workers-and-repairers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation pays more nationally?",
+      "answer": "May 2025 OEWS employee medians were $38,020 for hand cutters and $37,800 for shoe and leather workers, a $220 difference. The five-point distributions overlap and cannot predict a particular offer."
+    },
+    {
+      "id": "2",
+      "question": "Are the lower percentiles starting wages?",
+      "answer": "No. Percentiles describe employee wage-rate distributions, not guaranteed starting pay. Ask for an actual trainee rate, paid hours and supervision."
+    },
+    {
+      "id": "3",
+      "question": "Do the figures include a shop owner’s income?",
+      "answer": "OEWS excludes self-employed earnings, employer benefits, overtime pay and shift differentials. A shop’s sales are not take-home profit; list materials, rent, insurance, unpaid time and other costs separately."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare pay and advancement?",
+      "answer": "Compare same-city, similar-level offers using guaranteed hourly base times paid hours and weeks or written salary. Ask whether any piece rate, production bonus or commission is offered and under what written conditions; do not assume a shop pays them. List variable overtime, benefits, tools and training costs separately. Ask how grade or experience changes pay and when supervised cutters can handle material checks rather than only repetitive trimming, or repair trainees can document intake and learn supervised repair rather than only transfer work."
+    },
+    {
+      "id": "5",
+      "question": "Does the ticket difference equal waste?",
+      "answer": "No. The 15.4-square-foot difference compares issued and estimated area; actual cut, unusable and returned amounts are not supplied. It does not establish waste, stock left or additional output."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace either job in 2026?",
+      "answer": "Microsoft documents a Copilot in Word workflow in which a user opens the chat pane and asks it to summarize a document; availability depends on license and organizational settings. For a permitted, simulated intake note, the worker could compare that summary with the original. It cannot inspect a boot, verify usable material or authorize tools: a person checks the actual item and employer procedures. Do not enter customer information without employer permission."
+    },
+    {
+      "id": "7",
+      "question": "Are California entity formation and New York tax treatment occupational licenses?",
+      "answer": "No. The state examples address conditional business formation and shoe-repair tax treatment, not a universal personal license. Check the actual service, sales and business structure. The cited sources do not establish individual occupational qualifications or a complete permit list; check the specific work and establishment with state and local authorities."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "sources",
+      "title": "Occupational, workbook and state sources",
+      "links": [
+        {
+          "label": "BLS industry examples, May 2024",
+          "href": "https://www.bls.gov/oes/2024/may/ind_emp_chart/ind_emp_chart_data.htm"
+        },
+        {
+          "label": "Hand cutter tasks",
+          "href": "https://www.onetonline.org/link/details/51-9031.00"
+        },
+        {
+          "label": "Shoe and leather tasks",
+          "href": "https://www.onetonline.org/link/details/51-6041.00"
+        },
+        {
+          "label": "Maths Work ticket",
+          "href": "https://files.eric.ed.gov/fulltext/ED404506.pdf#page=19"
+        },
+        {
+          "label": "OSHA footwear hazards",
+          "href": "https://www.osha.gov/apparel-footwear/hazards-solutions"
+        },
+        {
+          "label": "OSHA scissor work",
+          "href": "https://www.osha.gov/etools/sewing/scissor-work"
+        },
+        {
+          "label": "OSHA material handling",
+          "href": "https://www.osha.gov/etools/sewing/material-handling"
+        },
+        {
+          "label": "OSHA sewing station",
+          "href": "https://www.osha.gov/etools/sewing/station-design"
+        },
+        {
+          "label": "NPS leather condition",
+          "href": "https://www.nps.gov/subjects/museums/upload/MHI_AppS_LeatherSkin.pdf#page=15"
+        },
+        {
+          "label": "NPS leather deposit",
+          "href": "https://www.nps.gov/articles/conserve-o-gram-9-1-leather-dressings.htm"
+        },
+        {
+          "label": "California business structures",
+          "href": "https://www.sos.ca.gov/business-programs/business-entities/starting-business/types"
+        },
+        {
+          "label": "New York sales and use tax report",
+          "href": "https://www.tax.ny.gov/data/stats/ter/fiscal-year26/sales-and-use-tax.htm"
+        },
+        {
+          "label": "Hand cutter wages",
+          "href": "https://www.onetonline.org/link/localwages/51-9031.00"
+        },
+        {
+          "label": "Shoe and leather wages",
+          "href": "https://www.onetonline.org/link/localwages/51-6041.00"
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "Microsoft: Chat with Copilot about your Word document",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

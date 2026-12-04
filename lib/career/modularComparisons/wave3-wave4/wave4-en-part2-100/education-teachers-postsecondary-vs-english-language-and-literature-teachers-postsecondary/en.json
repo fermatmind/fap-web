@@ -1,0 +1,585 @@
+{
+  "pairId": "education-teachers-postsecondary-vs-english-language-and-literature-teachers-postsecondary",
+  "locale": "en",
+  "title": "Education Teachers vs. English Teachers: Which Work Would You Rather Assess?",
+  "description": "Compare college education and English teaching through course objectives, student feedback, preparation, pay and a short practical exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Two college instructors give students the same short poem. One asks future teachers to design a discussion that reveals what students understand; the other asks students to build an interpretation from the language on the page. Education faculty can teach instructional design and evaluate decisions about learning. English faculty can teach literature, language or writing and evaluate an argument supported by textual evidence. A course on teaching literature can include both. Read the actual appointment to see which learning objectives you would own.",
+    "roleA": {
+      "badgeTitle": "Education Teacher",
+      "riasecLabel": "Holland SIC",
+      "aliases": "Postsecondary education instructor, teacher educator",
+      "keywords": "Lesson plan, learning objective, teaching demonstration, rubric"
+    },
+    "roleB": {
+      "badgeTitle": "English Teacher",
+      "riasecLabel": "Holland SIA",
+      "aliases": "Postsecondary English instructor, literature lecturer",
+      "keywords": "Literary text, seminar, composition, textual evidence"
+    },
+    "interviewBoundaryTitle": "Ask what you would assess",
+    "interviewBoundaryQuestions": [
+      "How does the education course assess lesson plans or teaching observations, and who gives fieldwork feedback?",
+      "Does the English appointment emphasize composition, literature, language or a combination, and what student work would I evaluate?"
+    ],
+    "riasecBoundaryNote": "These labels rank the top three scores in FermatMind’s six-axis occupation vectors. O*NET also uses shorter interest codes. Interests suggest activities to explore; they do not establish teaching ability, credentials or hiring outcomes."
+  },
+  "topology": {
+    "title": "One reading, two instructional cycles",
+    "summary": "The shared text is an input. The student work that demonstrates learning can differ. An interdisciplinary course may combine both objectives.",
+    "ariaLabel": "Education and English teaching cycles connected by a shared reading",
+    "leftZoneTitle": "Education course",
+    "leftSteps": [
+      {
+        "title": "Set an objective",
+        "detail": "Decide what a future teacher should be able to design, notice or explain. A broad topic is not yet evidence that a student has learned it."
+      },
+      {
+        "title": "Design the experience",
+        "detail": "Choose a teaching activity, a reading and a rubric that can reveal the intended learning. Check that students can complete the work in the time allowed."
+      },
+      {
+        "title": "Review and revise",
+        "detail": "Examine a lesson plan or simulated teaching activity. Give feedback connecting an instructional choice to the learning the activity was meant to show."
+      }
+    ],
+    "centerZoneTitle": "Shared reading",
+    "upperBridge": {
+      "title": "Common input",
+      "line1": "A text and a course objective",
+      "line2": "A question and an opportunity to respond"
+    },
+    "lowerBridge": {
+      "title": "Different evidence",
+      "line1": "Instructional decisions and observable learning",
+      "line2": "Interpretive claims and textual support"
+    },
+    "rightZoneTitle": "English course",
+    "rightSteps": [
+      {
+        "title": "Choose the question",
+        "detail": "Select a literary text or writing problem and name the analytical or writing skill students will practice."
+      },
+      {
+        "title": "Guide the work",
+        "detail": "Use a seminar, writing workshop or another course activity to help students make claims and select relevant evidence."
+      },
+      {
+        "title": "Review and revise",
+        "detail": "Read the paper or discussion response. Explain where evidence supports or complicates its reasoning and identify a useful next revision."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare what the courses ask students to do",
+    "summary": "Both roles may involve teaching, preparation, scholarship and service. The balance is set by the appointment.",
+    "roleAColumn": "Education teacher",
+    "roleBColumn": "English teacher",
+    "expandButtonLabel": "Show 4 more rows",
+    "collapseButtonLabel": "Hide 4 rows",
+    "rows": [
+      {
+        "id": "outcome",
+        "dimension": "Course outcome",
+        "roleA": "Students may design an activity, explain an instructional choice or evaluate evidence of learning. Ask whether the course concerns teaching methods, a subject specialty or another education topic.",
+        "roleB": "Students may analyze a text, develop an interpretation or revise writing for a particular audience and purpose. Ask whether the appointment focuses on literature, composition or language.",
+        "defaultVisible": true
+      },
+      {
+        "id": "deliverable",
+        "dimension": "Work product",
+        "roleA": "An instructor may prepare a syllabus, lesson plan, teaching demonstration or assessment rubric. Feedback should explain how a proposed activity could make learning visible.",
+        "roleB": "An instructor may prepare a syllabus, seminar question, writing assignment or commentary on a draft. Feedback connects a claim to the wording or structure that supports it.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Learning objectives, observation notes, course readings, rubrics and a learning-management system can help organize instruction. The instrument must still match the learning objective.",
+        "roleB": "Literary texts, annotations, drafts, citation practices, rubrics and a learning-management system can support instruction. A quotation alone does not explain a claim.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Time and working conditions",
+        "roleA": "Course preparation and detailed feedback take time outside class. Field supervision, when assigned, can add travel and coordination with school partners. Ask how this work fits the paid appointment.",
+        "roleB": "Close reading, grading drafts and explaining revisions take time outside scheduled meetings. Ask how many sections and students the appointment includes and how office hours are counted.",
+        "defaultVisible": true
+      },
+      {
+        "id": "assessment",
+        "dimension": "Assessment and authority",
+        "roleA": "The assigned instructor evaluates course work under institutional arrangements. If field placements are involved, ask who observes, who evaluates and who communicates with the school.",
+        "roleB": "The course instructor evaluates work under the institution’s course and grading rules. A writing center or program may have a separate role; check who owns the course grade.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Preparation",
+        "roleA": "Check the required degree and field, evidence of teaching and any relevant experience in the actual education vacancy. A national typical entry level is not a guarantee of a particular job.",
+        "roleB": "Check the degree and specialty in the English vacancy. A composition appointment and a literature position may request different examples of teaching or scholarship.",
+        "defaultVisible": false
+      },
+      {
+        "id": "appointment",
+        "dimension": "Appointment",
+        "roleA": "Compare contract dates, guaranteed pay, course load, field responsibilities and benefits. Research and service expectations depend on the individual appointment.",
+        "roleB": "Use the same period to compare guaranteed courses, preparation, grading, separately paid work and benefits. A job title does not establish a full-year appointment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "fit",
+        "dimension": "Reasons to reconsider",
+        "roleA": "This path may feel less satisfying if repeated discussion of instructional choices and detailed feedback on teaching plans do not interest you. Test the activity before paying for a degree.",
+        "roleB": "This path may feel less satisfying if sustained reading, assessing interpretations and feedback on drafts are not work you want to repeat. A favorite book alone does not describe the job.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A class summarizes but does not support a claim",
+    "summary": "A simulated shared reading exposes two different teaching decisions. The authority arrangement below belongs to this practice case.",
+    "triggerLabel": "In the classroom: ",
+    "triggerBody": "Students summarize a public-domain poem but do not explain which words support their interpretation. A methods instructor and an English instructor want to revise their assignments. In this practice institution, the course lead reviews a proposed assignment change before the assigned instructor uses it.",
+    "triggerCaveat": "This is an editorial classroom scenario; real course approval and grading arrangements depend on the institution.",
+    "rows": [
+      {
+        "stage": "Review instructional design",
+        "roleLabel": "Education instructor",
+        "tone": "roleA",
+        "verifiedFacts": "The submitted work contains a summary without an explanation of textual evidence.",
+        "openGaps": "The existing teaching prompt may not make the intended distinction visible.",
+        "actionAndApproval": "Prepare a revised activity asking future teachers to identify a difference between summary and evidence-based explanation. Send the proposed change to the course lead for the review assigned in this scenario."
+      },
+      {
+        "stage": "Review the interpretation",
+        "roleLabel": "English instructor",
+        "tone": "roleB",
+        "verifiedFacts": "Students have not connected their interpretations to specific wording in the submitted work.",
+        "openGaps": "A summary alone does not show whether a student can support or complicate a claim.",
+        "actionAndApproval": "Propose a seminar question asking for a claim and two supporting details. Identify a follow-up that invites an alternative reading and send the change for the assigned review."
+      },
+      {
+        "stage": "Approve and implement",
+        "roleLabel": "Course lead and assigned instructor",
+        "tone": "roleB",
+        "verifiedFacts": "Two proposed prompts identify different course outcomes.",
+        "openGaps": "A proposal is not an approved assignment and does not establish the students’ understanding.",
+        "actionAndApproval": "The course lead reviews the proposed changes in this scenario. The assigned instructor implements the approved version. Without that approval or an assigned executor, keep the revision open."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Ready for the next class",
+    "recoveryAcceptanceCriteria": "The approved prompt states the learning outcome, identifies what students should submit and gives the evaluator matching criteria. The designated instructor has the approved version; any missing decision or executor remains an open handoff.",
+    "defenseLayerNote": "A good summary is not automatically an evidence-based interpretation. A field observation is not automatically an approved course grade."
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and credential boundaries",
+    "summary": "National employee estimates are useful context. A written appointment and the duties of a particular course determine the comparison you can actually make.",
+    "salaryHeading": "May 2025 national annual wages",
+    "salaryBody": "The national wage distributions overlap: the education-teacher 75th percentile exceeds the English-teacher median. In annual dollars, the 10th, 25th, median, 75th and 90th percentiles were $39,530, $53,770, $75,350, $97,590 and $126,860 for education teachers and $48,270, $60,900, $78,760, $103,130 and $137,250 for English language and literature teachers. The medians differ by $3,410, but that group comparison does not predict an individual’s pay after a field change. May 2025 OEWS measures straight-time gross wages for covered wage and salary employees; self-employed workers, overtime premiums and employer benefit costs are excluded.\n\nCompare written appointments over the same period: guaranteed pay, contract length, course load, separately paid work, benefits and costs. A per-course offer and an annual estimate answer different questions. Ask whether courses can be canceled, how office hours and grading are recognized, and whether a later term is guaranteed. OEWS publishes annual rather than hourly estimates for occupations such as teachers that generally do not work a standard 2,080-hour year; do not invent an hourly conversion.\n\nFor a funded or self-funded graduate route, compare the first 60 months using tuition after aid, fees, wages or stipends, borrowing interest, start dates and work hours. List unpaid gaps and commuting or relocation costs separately, and avoid counting a stipend twice. Ask which degree, field and teaching evidence the actual appointment requires before committing to a program. The calculation is a planning exercise, not a guarantee of admission, a position or a future salary.",
+    "certs": [
+      {
+        "name": "Institutional appointment",
+        "officialScope": "BLS says requirements vary by subject and institution; a doctorate is typical in four-year institutions and some community-college appointments may accept a master’s.",
+        "workplaceBoundary": "The hiring institution determines the position’s required field, qualifications and evidence. Some education appointments may require a teaching license.",
+        "verificationTips": "Read the actual vacancy and ask about required degree, teaching experience, scholarship, field duties and contract terms.",
+        "officialLinks": [
+          {
+            "label": "BLS postsecondary teachers",
+            "href": "https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm"
+          }
+        ]
+      },
+      {
+        "name": "California school credential example",
+        "officialScope": "California’s Commission on Teacher Credentialing says public elementary and secondary teachers need certification.",
+        "workplaceBoundary": "A K–12 credential rule is not a universal license requirement for college faculty. A particular teacher-preparation appointment can specify credentials or school experience.",
+        "verificationTips": "Check both the particular position and any school assignment with the employer and the Commission.",
+        "officialLinks": [
+          {
+            "label": "California credential FAQ",
+            "href": "https://www.ctc.ca.gov/credentials/faq/"
+          },
+          {
+            "label": "CSU curriculum and instruction lecturer pool",
+            "href": "https://csucareers.calstate.edu/en-us/job/556748/2627-ay-temporary-faculty-pool-lecturer-curriculum-instruction"
+          }
+        ]
+      },
+      {
+        "name": "New York school certificate example",
+        "officialScope": "New York State Education Department distinguishes professional and permanent classroom teacher certificates and registration by employment setting.",
+        "workplaceBoundary": "Those school certification rules do not by themselves establish a general postsecondary faculty license.",
+        "verificationTips": "Identify the school assignment, certificate and employment setting before using the state table; check faculty eligibility in the institution’s posting.",
+        "officialLinks": [
+          {
+            "label": "NYSED registration and continuing education table",
+            "href": "https://www.nysed.gov/teaching-initiatives/registration-and-ctle-chart"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about the appointment",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Course",
+        "question": "Which courses and student outcomes would I own, and who reviews field-related work?"
+      },
+      {
+        "label": "Contract",
+        "question": "What is guaranteed, how are preparation and grading recognized, and which duties affect rank or pay review?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Practice a skill and investigate a condition",
+    "summary": "Choose one activity to try and one condition to investigate. A preference for teaching does not require accepting every appointment.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "objective",
+        "track": "roleA",
+        "label": "Map an objective to evidence",
+        "summary": "Turn a broad topic into an observable learning objective and an activity that lets students demonstrate it. Ask another reader whether the product actually reveals the objective.",
+        "interviewQuestions": [
+          "How does the department assess a teaching demonstration?"
+        ]
+      },
+      {
+        "id": "reading",
+        "track": "roleB",
+        "label": "Support a reading",
+        "summary": "Choose two details in a public-domain text, write an interpretation and explain how each detail supports or complicates it.",
+        "interviewQuestions": [
+          "What kinds of reading and writing does this course emphasize?"
+        ]
+      },
+      {
+        "id": "feedback",
+        "track": "roleB",
+        "label": "Give a useful revision",
+        "summary": "Make a sample paragraph yourself. Identify a claim, its evidence and one next revision. Explain the reason for the suggestion without treating a personal preference as a universal rule.",
+        "interviewQuestions": [
+          "How are feedback and grading coordinated across sections?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "workload",
+        "track": "roleA",
+        "label": "Preparation and feedback time",
+        "summary": "Ask how many sections, students, office hours and field visits fit inside the appointment. Time in the classroom is only part of the work.",
+        "interviewQuestions": [
+          "What preparation and grading expectations accompany this course load?"
+        ]
+      },
+      {
+        "id": "contract",
+        "track": "roleB",
+        "label": "Appointment and income",
+        "summary": "Compare contract dates, guaranteed courses, benefits and unpaid gaps. A per-course payment is not the same as a guaranteed annual salary.",
+        "interviewQuestions": [
+          "When are assignments confirmed and what happens if a course is canceled?"
+        ]
+      },
+      {
+        "id": "duties",
+        "track": "roleA",
+        "label": "Research, supervision and service",
+        "summary": "Ask whether the advertised teaching load also includes research, school partnerships, advising or committee work, and how those duties are evaluated.",
+        "interviewQuestions": [
+          "How are teaching, supervision, research and service evaluated for this position?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which student work would I assess and what support is available for course preparation?"
+    ],
+    "crossTrackNote": "A combined course can require instructional design and literary analysis. Compare the actual outcomes and appointment rather than assuming the title determines every duty.",
+    "offlinePrintHint": "Bring one practice artifact and one question about the appointment to a conversation with an instructor."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Choose the question you want to explore first.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore activities",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore interests in teaching, inquiry and creative activities.",
+        "purposeHint": "Use it to identify activities to try.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, style and conditions.",
+        "purposeHint": "Use it when course preparation and appointment conditions matter.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare two careers",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another occupation",
+        "description": "Compare another education, writing or teaching occupation.",
+        "purposeHint": "Use it when another role is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare questions",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Record your employer questions",
+        "description": "Record your course, qualification and contract questions.",
+        "purposeHint": "Use it before discussing a specific opening.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Education Teachers, Postsecondary",
+        "href": "/en/career/jobs/education-teachers-postsecondary"
+      },
+      {
+        "label": "English Language and Literature Teachers, Postsecondary",
+        "href": "/en/career/jobs/english-language-and-literature-teachers-postsecondary"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare education and English faculty pay?",
+      "answer": "Start with each written appointment’s guaranteed pay, contract dates, teaching load and separately stated compensation or benefits. Ask how teaching, scholarship, supervision and service enter rank or pay review. For an entry role, check whether assigned courses develop education methods and instructional assessment or literary and writing feedback, rather than only indefinite support. Compare similar institutions, experience levels and locations over the same period; separate contingent courses, unpaid gaps, benefits and personal costs. Do not turn the national annual estimates into an assumed hourly teaching rate."
+    },
+    {
+      "id": "difference",
+      "question": "Can the same person teach education and English?",
+      "answer": "An institution may appoint someone to duties in both areas if it finds their qualifications suitable. A course on teaching literature can draw on subject knowledge and instructional design. Check which department owns the course, which outcomes the instructor assesses and what the actual appointment requires."
+    },
+    {
+      "id": "degree",
+      "question": "Is a doctorate required for every college teaching job?",
+      "answer": "BLS says a doctorate is typical for teaching at four-year institutions, while some community-college positions may accept a master’s. Requirements vary by institution and subject. Read the required degree, field, teaching evidence and research expectations in the specific vacancy."
+    },
+    {
+      "id": "license",
+      "question": "Does a school teaching certificate qualify me for a college appointment?",
+      "answer": "A school certificate can be relevant to a particular education appointment, but it does not by itself establish eligibility for a faculty position. The college sets the position’s qualifications. Separate the credential for a school assignment from the requirements for teaching a postsecondary course."
+    },
+    {
+      "id": "work",
+      "question": "What if I enjoy teaching but do not enjoy research?",
+      "answer": "Look for an appointment whose written responsibilities fit that preference. Ask how the teaching load is defined, what preparation and grading are expected, and how research and service enter evaluation. A title alone does not promise teaching-only work."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "A digital rubric can organize criteria and software can flag missing sections. The instructor still needs to evaluate disciplinary accuracy and the reasoning shown. In education, that includes whether an activity can reveal the intended learning; in English, it includes whether the text supports the interpretation. Follow institutional rules for permitted tools and student information. A generated comment does not prove a student understands the work."
+    },
+    {
+      "id": "transition",
+      "question": "How can I explore a move between these fields?",
+      "answer": "Match your evidence to the destination course. An education instructor considering English can practice close reading and writing feedback. An English instructor considering education can practice lesson design and assessment. A portfolio can demonstrate an activity but does not replace the degree or experience named in a vacancy."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Build an education or English teaching portfolio",
+    "summary": "Choose one track and use the public National Park Service poem and National Archives guide linked above. These desk-based artifacts do not require identifiable student work or prove employment qualifications.",
+    "tracks": [
+      {
+        "id": "education",
+        "title": "Instructional design track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the National Archives document analysis guide and the National Park Service poem. Write two learning objectives for a methods class and pair each with an observable student product. Another reader should be able to identify which product demonstrates each objective."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a 20-minute lesson plan using the poem and the Archives observation sequence. Include materials, a timed sequence, an observation prompt and an accessible alternative format. Check that the timing adds up and that the activity produces evidence of the objective."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write three observable criteria for the lesson-plan assignment, each with two performance levels. Test the rubric on a short response you create. Revise any criterion that only calls the answer good or poor without describing a feature."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Review your plan and rubric together for any place where an activity does not produce evidence of its objective. Revise each mismatch you find and write a before-and-after note; if none appears, document the checks and explain how the evidence matches the objective."
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "title": "Reading and writing track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the public National Park Service poem. Record two short passages, an observation about each and one interpretive question connecting them. Separate the words on the page from your inference and keep a citation to the source."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a 20-minute seminar plan with an opening question, a follow-up inviting an alternative reading and a closing written response. Check that a participant can use the poem to answer each question without disclosing personal history."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a short sample paragraph about the poem yourself. Give it feedback on claim, textual evidence and explanation, then add one concrete revision task. Each comment should identify a feature of the paragraph and a possible next action."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Draft a writing assignment with a purpose, audience, required evidence and assessment criteria. Revise your own week-three paragraph against those criteria and show the original, revision and a note explaining two changes."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Occupation tasks and preparation",
+      "links": [
+        {
+          "label": "O*NET education teachers",
+          "href": "https://www.onetonline.org/link/summary/25-1081.00"
+        },
+        {
+          "label": "O*NET English teachers",
+          "href": "https://www.onetonline.org/link/summary/25-1123.00"
+        },
+        {
+          "label": "BLS postsecondary teachers",
+          "href": "https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 national employee wages",
+      "links": [
+        {
+          "label": "Education teacher wages",
+          "href": "https://www.onetonline.org/link/localwages/25-1081.00"
+        },
+        {
+          "label": "English teacher wages",
+          "href": "https://www.onetonline.org/link/localwages/25-1123.00"
+        },
+        {
+          "label": "OEWS methods, pages 4–5",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "School certification and appointment examples",
+      "links": [
+        {
+          "label": "California Commission credential FAQ",
+          "href": "https://www.ctc.ca.gov/credentials/faq/"
+        },
+        {
+          "label": "NYSED registration table",
+          "href": "https://www.nysed.gov/teaching-initiatives/registration-and-ctle-chart"
+        },
+        {
+          "label": "CSU curriculum and instruction lecturer pool",
+          "href": "https://csucareers.calstate.edu/en-us/job/556748/2627-ay-temporary-faculty-pool-lecturer-curriculum-instruction"
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "Public poem and analysis guide",
+      "links": [
+        {
+          "label": "National Park Service: The New Colossus, page 1",
+          "href": "https://www.nps.gov/common/uploads/teachers/lessonplans/The%20New%20Colossus-%20Emma%20Lazarus.pdf#page=1",
+          "note": "Read the full poem on the one-page document."
+        },
+        {
+          "label": "National Archives: Document analysis",
+          "href": "https://www.archives.gov/education/lessons/worksheets",
+          "note": "A public teaching guide to observing, making sense of and questioning primary sources."
+        }
+      ]
+    }
+  ],
+  "desktopExercise": {
+    "sectionTitle": "One poem, two teaching decisions",
+    "summary": "Choose one track and use the poem on paper for five minutes.",
+    "publicLinksHeading": "Public materials: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "National Park Service: The New Colossus, page 1",
+        "href": "https://www.nps.gov/common/uploads/teachers/lessonplans/The%20New%20Colossus-%20Emma%20Lazarus.pdf#page=1",
+        "note": "Read the full poem on the one-page document."
+      },
+      {
+        "label": "National Archives: Document analysis",
+        "href": "https://www.archives.gov/education/lessons/worksheets",
+        "note": "A public teaching guide to observing, making sense of and questioning primary sources."
+      }
+    ],
+    "factSummaryHeading": "Offline poem and class card: ",
+    "factSummarySegments": [
+      {
+        "text": "The National Park Service page presents Emma Lazarus’s poem The New Colossus. The speaker contrasts an ancient conquering figure with a woman holding a torch. The poem names her “Mother of Exiles” and ends with a lamp beside a “golden door.” These phrases can support more than one interpretation. The National Archives guide recommends observing a document, making sense of it and asking questions."
+      },
+      {
+        "text": "Practice class: a college instructor has eight minutes. Students have the poem, but no historical source beyond it. Track A prepares a lesson for future teachers; Track B prepares an English seminar. The course instructor evaluates both using the practice rubric. No personal immigration history is requested. The author’s intention remains unverified."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: Design an instructional move",
+      "instruction": "Write an eight-minute activity with one observation prompt and one follow-up question. Say what a future teacher could look for in a student response, and keep the two poem details identifiable."
+    },
+    "taskB": {
+      "title": "Track B: Build a textual interpretation",
+      "instruction": "Write a seminar prompt that asks students to interpret the contrast using both named poem details. Give a possible interpretation and one question that would test or complicate it."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common items and both items for that track.",
+    "rubricItems": [
+      "Common: Refer to both the “Mother of Exiles” and the lamp beside the “golden door.”",
+      "Common: Treat the claim as an interpretation; do not assert an unverified author intention or ask for personal immigration history.",
+      "Track A: Include an observation prompt and a follow-up question within the eight-minute activity.",
+      "Track A: Identify one observable feature of a student response for the future teacher to assess.",
+      "Track B: Ask for an interpretation of the contrast supported by both details.",
+      "Track B: Offer one plausible interpretation and a question that could complicate it."
+    ],
+    "sampleAnswerALabel": "Education sample: ",
+    "sampleAnswerA": "For the first two minutes, ask students to locate the “Mother of Exiles” and the lamp beside the “golden door.” Give three minutes to describe what each image does in the poem, then three minutes to discuss: how does either detail differ from the conquering figure? A future teacher can look for a response that identifies both details and distinguishes observation from interpretation. Do not require personal immigration history, and do not claim the activity proves what Lazarus intended without another source.",
+    "sampleAnswerBLabel": "English sample: ",
+    "sampleAnswerB": "Seminar prompt: how does the contrast between the conquering figure and the “Mother of Exiles” shape the meaning of the lamp beside the “golden door”? Use both details as evidence. One possible reading is that the new figure emphasizes welcome rather than conquest. To complicate it, ask whether the door suggests access without limits or a boundary controlled by someone. Both readings require textual support; neither establishes the author’s private intention from this short card. No personal immigration history is needed."
+  }
+}

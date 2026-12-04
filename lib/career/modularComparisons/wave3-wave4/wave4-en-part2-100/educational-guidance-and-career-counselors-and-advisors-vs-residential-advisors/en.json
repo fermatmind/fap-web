@@ -1,0 +1,597 @@
+{
+  "pairId": "educational-guidance-and-career-counselors-and-advisors-vs-residential-advisors",
+  "locale": "en",
+  "title": "Education and Career Counselors vs. Residential Advisors: Which Support Fits You?",
+  "description": "Compare academic and career advising with residential advising through daily duties, handoffs, work schedules, credentials and pay.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A resident misses a morning lab after a difficult night in a residence hall. One professional can help the student understand academic options; another can route the housing concern and arrange a follow-up. Education and career counselors and advisors help people explore programs and work choices and plan next steps. Residential advisors support people in facilities through assigned community, operational and referral duties. The occupational category includes settings beyond college dormitories. A job title alone does not establish who can approve a course exception, authorize a room move or share a student record.",
+    "roleA": {
+      "badgeTitle": "Education and Career Counselor",
+      "riasecLabel": "Holland SCE",
+      "aliases": "School counselor, academic advisor, career counselor",
+      "keywords": "Course requirements, career plan, academic calendar, referral"
+    },
+    "roleB": {
+      "badgeTitle": "Residential Advisor",
+      "riasecLabel": "Holland SCE",
+      "aliases": "Resident advisor, residence life coordinator",
+      "keywords": "Residence hall, on-call schedule, maintenance request, incident handoff"
+    },
+    "interviewBoundaryTitle": "Ask about the handoff",
+    "interviewBoundaryQuestions": [
+      "Who can approve a course exception, and how much time is available to follow up with students?",
+      "Who decides a room move or maintenance response, and what on-call coverage does this position include?"
+    ],
+    "riasecBoundaryNote": "These labels rank the top three scores in FermatMind’s six-axis occupation vectors. O*NET also uses interest shorthand. Interests suggest activities to explore; they do not establish professional qualifications or a hiring outcome."
+  },
+  "topology": {
+    "title": "A resident concern and an academic question",
+    "summary": "One student can need help from more than one office. A course decision and a residence decision need different owners.",
+    "ariaLabel": "Academic and residential support connected by the resident’s choice",
+    "leftZoneTitle": "Education and career advising",
+    "leftSteps": [
+      {
+        "title": "Clarify the academic goal",
+        "detail": "Ask what the student wants to understand about a course or career decision. Identify the specific class and applicable academic calendar."
+      },
+      {
+        "title": "Check the source",
+        "detail": "Read the program requirements, course information and relevant deadline. Identify what an instructor, registrar or another authorized office must decide."
+      },
+      {
+        "title": "Record a next step",
+        "detail": "Help the student identify an academic contact and follow-up. Do not promise a course exception or a particular approval."
+      }
+    ],
+    "centerZoneTitle": "Resident’s concern",
+    "upperBridge": {
+      "title": "Two questions",
+      "line1": "A course requirement or deadline",
+      "line2": "An unresolved concern in the residence"
+    },
+    "lowerBridge": {
+      "title": "Separate handoffs",
+      "line1": "Academic office reviews the course question",
+      "line2": "Campus Living staff review the housing concern"
+    },
+    "rightZoneTitle": "Residential advising",
+    "rightSteps": [
+      {
+        "title": "Understand the concern",
+        "detail": "Listen to what the resident reports and check the facility’s relevant policy. Avoid diagnosing a person or assuming a cause."
+      },
+      {
+        "title": "Route the response",
+        "detail": "Document the issue within the assigned role and identify the appropriate housing staff or maintenance contact. A policy example at one campus does not govern every facility."
+      },
+      {
+        "title": "Follow up",
+        "detail": "Record the next owner and what remains unresolved. A residential advisor should not promise a room move or course exception outside the position’s authority."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare advising and residential support",
+    "summary": "Both roles can help the same resident, but their work products, schedules and decision limits differ.",
+    "roleAColumn": "Education and career counselor",
+    "roleBColumn": "Residential advisor",
+    "expandButtonLabel": "Show 4 more rows: decisions, entry, workload and transition",
+    "collapseButtonLabel": "Hide 4 rows: decisions, entry, workload and transition",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Work product",
+        "roleA": "An academic, education or career plan can record the person’s options, course requirements and next questions. The appropriate institution decides any exception or credit approval.",
+        "roleB": "A resident follow-up, maintenance request or incident handoff can identify the issue, next owner and unresolved action. The facility’s procedures define what the position may do.",
+        "defaultVisible": true
+      },
+      {
+        "id": "setting",
+        "dimension": "People and workplaces",
+        "roleA": "School counselors can work in elementary or secondary schools; college and career advisors can support students or job seekers in other settings. Appointment and reporting line differ.",
+        "roleB": "Residential advisors can work in college or secondary-school dormitories, group homes and similar facilities. A resident assistant and a residence director may have different authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and records",
+        "roleA": "A course catalog, academic calendar, career plan and approved advising notes support a conversation. Confirm who can review records and decide a course question.",
+        "roleB": "A residence policy, on-call schedule, maintenance request system and referral directory support handoffs. The facility determines what can be recorded and shared.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Schedule and trade-offs",
+        "roleA": "Appointments, documentation and deadlines can compete for time with planning conversations. Ask about registration periods, caseload, follow-up and the position’s actual paid schedule.",
+        "roleB": "Evening or weekend duty, on-call coverage and urgent resident concerns can interrupt plans. Ask about scheduled hours, response expectations, backup, and whether the job is live-in; housing is not automatically included.",
+        "defaultVisible": true
+      },
+      {
+        "id": "decision",
+        "dimension": "Decisions and handoffs",
+        "roleA": "An advisor can explain an academic option and route a question. The instructor, registrar or other designated office decides under the institution’s rules.",
+        "roleB": "A residential advisor can document a concern and refer it. A housing supervisor, maintenance team or other authorized contact handles decisions outside the role.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Preparation",
+        "roleA": "A state credential can be required for a public-school counselor position; academic and career-advising jobs may have different requirements. Check the state, setting and vacancy.",
+        "roleB": "Requirements depend on the facility and whether an opening is a student appointment or staff role. Check eligibility, orientation, supervision and assigned duties instead of inferring a universal license.",
+        "defaultVisible": false
+      },
+      {
+        "id": "conflict",
+        "dimension": "Workload and boundaries",
+        "roleA": "A recurring planning question may require an advisor to explain options repeatedly while another office controls the decision. Ask how the employer handles caseloads and escalations.",
+        "roleB": "The advisor may respond to a resident conflict or urgent issue and then hand it to a supervisor. Ask about training, safety procedures and after-hours backup.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transition",
+        "dimension": "Moving between roles",
+        "roleA": "Resident communication and referrals can be relevant experience, but compare it with the actual advisor posting’s education, course-planning and credential requirements.",
+        "roleB": "Academic support experience can be useful in residence life, but the facility may require separate training in duty coverage, operational handoffs and resident policy.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A noisy night affects a course decision",
+    "summary": "The following fictional case separates a housing response from an academic decision.",
+    "triggerLabel": "At the residence: ",
+    "triggerBody": "A resident reports repeated noise and asks about a course after missing a morning lab. In this practice case the student chooses which details to share, a Campus Living staff member handles the housing follow-up, and the designated academic office responds to the course question. Neither outcome has been approved.",
+    "triggerCaveat": "The case and authority assignments are editorial; the actual institution’s policies and the person’s permissions govern a real handoff.",
+    "rows": [
+      {
+        "stage": "Clarify the course question",
+        "roleLabel": "Education and career advisor",
+        "tone": "roleA",
+        "verifiedFacts": "The resident reports missing a lab and wants to understand a course option.",
+        "openGaps": "A make-up, course exception and any specific consequence are not established.",
+        "actionAndApproval": "Help the student identify the course information and the instructor or office that can decide the question. Do not promise a make-up or change a record."
+      },
+      {
+        "stage": "Route the housing concern",
+        "roleLabel": "Residential advisor",
+        "tone": "roleB",
+        "verifiedFacts": "The resident reports recurring noise.",
+        "openGaps": "The cause, response and any room move remain unknown.",
+        "actionAndApproval": "Use the relevant facility policy and refer the concern to the assigned Campus Living staff member in this practice case. Do not promise a room change or share records without required authority."
+      },
+      {
+        "stage": "Decide and follow up",
+        "roleLabel": "Designated academic and housing contacts",
+        "tone": "roleB",
+        "verifiedFacts": "The academic and housing questions have different responsible contacts.",
+        "openGaps": "Both contacts’ decisions and follow-up remain pending.",
+        "actionAndApproval": "The designated academic office responds to the course question and Campus Living staff handle the housing concern. The student chooses what to share. Record owners and next checks; a missing decision or executor remains open."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A complete handoff",
+    "recoveryAcceptanceCriteria": "The student has a named academic contact, the housing concern has an assigned follow-up owner, and unresolved decisions remain visible. Do not present either response as complete until its authorized person has acted.",
+    "defenseLayerNote": "An academic conversation is not a housing approval. A housing handoff is not permission to disclose a student record."
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and working conditions",
+    "summary": "Read national employee estimates as context, then compare the actual appointment, work hours and any housing terms.",
+    "salaryHeading": "May 2025 national annual wages",
+    "salaryBody": "The national wage distributions overlap: the residential advisor 90th percentile exceeds the education and career counselor 25th percentile. Annual 10th, 25th, median, 75th and 90th percentiles were $45,020, $51,270, $64,330, $82,870 and $104,770 for educational, guidance and career counselors and advisors, and $29,870, $35,510, $42,240, $49,920 and $61,060 for residential advisors. The first category combines several education and career roles. Its median is $22,090 higher, a group difference that does not predict an individual’s offer. May 2025 OEWS measures straight-time gross wages for covered wage and salary employees; self-employed workers, overtime premiums and employer benefit costs are excluded.\n\nPay structures can differ sharply. A San Jose Unified 2026–27 substitute school counselor posting lists $225–$350 per day for part-time assignments without promising annual days. A University of Delaware 2026–27 resident assistant description lists an approximately $5,744.30 annual first-year stipend and a room fee waiver. These are different employers and role types, not comparable offers or evidence that housing is always included. For actual same-area, similar-level offers over the same 12 months, multiply the written daily rate by guaranteed paid days, or use the guaranteed cash amount over the stated appointment period; add only other guaranteed cash. List housing value or charges, benefits, on-call duties and uncertain work separately. If paid days or continuation are not guaranteed, the total is unknown.\n\nFor the first 60 months compare tuition after aid, fees, paid work, borrowing interest and the time until the target role or school credential is available. Include unpaid gaps and housing costs or benefits under the written terms, without counting the room or stipend twice. A student resident appointment may have eligibility and housing conditions different from a full-time staff job. The calculation helps plan cash flow; it cannot promise a position or later salary.",
+    "certs": [
+      {
+        "name": "United States: the specific position",
+        "officialScope": "BLS describes school counseling credentials as state-dependent; O*NET identifies residential advisors in dormitories, group homes and similar facilities.",
+        "workplaceBoundary": "A public-school counseling credential is not automatically a requirement for a college advisor or a residential advisor. Employers set the actual position’s education, training and duties.",
+        "verificationTips": "Check the setting, job description, role authority and issuing agency before choosing a training program.",
+        "officialLinks": [
+          {
+            "label": "BLS school and career counselors",
+            "href": "https://www.bls.gov/ooh/community-and-social-service/school-and-career-counselors.htm"
+          },
+          {
+            "label": "O*NET residential advisors",
+            "href": "https://www.onetonline.org/link/summary/39-9041.00"
+          }
+        ]
+      },
+      {
+        "name": "California school counseling example",
+        "officialScope": "The California-prepared clear school counseling credential pathway includes a bachelor’s degree, at least 48 semester units in an approved postbaccalaureate school counseling program with practicum, and a program recommendation.",
+        "workplaceBoundary": "This is one school counseling pathway, not a universal entry condition for residence life or college advising.",
+        "verificationTips": "Read the full pathway and match the intended school position with the Commission’s authorization.",
+        "officialLinks": [
+          {
+            "label": "California PPS school counseling",
+            "href": "https://www.ctc.ca.gov/credentials/leaflets/cl-606c/"
+          }
+        ]
+      },
+      {
+        "name": "New York school counseling example",
+        "officialScope": "New York State Education Department identifies school counselor as a pupil personnel service certification title and explains that requirements vary by title.",
+        "workplaceBoundary": "A school credential should not be assumed for all residential or postsecondary advising appointments.",
+        "verificationTips": "Verify the exact certificate and position with NYSED and the hiring institution.",
+        "officialLinks": [
+          {
+            "label": "NYSED pupil personnel service",
+            "href": "https://www.nysed.gov/teaching-initiatives/pupil-personnel-service"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about authority and coverage",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Academic",
+        "question": "Who approves a course exception and how are appointments and follow-up assigned?"
+      },
+      {
+        "label": "Residential",
+        "question": "What hours are on call, who responds after escalation, and what housing and pay are written into the offer?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Practice a handoff and check the conditions",
+    "summary": "Select one activity to try and one condition to investigate. Both roles can involve helping people, but the schedules and decisions differ.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "academic",
+        "track": "roleA",
+        "label": "Explain an academic date",
+        "summary": "Use a public calendar to identify a specific session and deadline, then write one question the student should ask the office that controls the decision.",
+        "interviewQuestions": [
+          "Who can approve a course exception or credit change here?"
+        ]
+      },
+      {
+        "id": "housing",
+        "track": "roleB",
+        "label": "Route a maintenance question",
+        "summary": "Read the public Campus Living maintenance page and distinguish a routine work request from an emergency contact. Do not claim a request has been resolved.",
+        "interviewQuestions": [
+          "Who receives a maintenance escalation during and after my shift?"
+        ]
+      },
+      {
+        "id": "privacy",
+        "track": "roleB",
+        "label": "Prepare a limited handoff",
+        "summary": "Write a fictional issue, an unresolved action and a next owner without using a real resident’s personal details or assuming permission to share records.",
+        "interviewQuestions": [
+          "What information may be recorded or shared with another office?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "calendar",
+        "track": "roleA",
+        "label": "Advising workload",
+        "summary": "Ask about appointments, registration deadlines, caseload and how much time is allocated for follow-up and administrative work.",
+        "interviewQuestions": [
+          "What happens when many students need a response before a deadline?"
+        ]
+      },
+      {
+        "id": "duty",
+        "track": "roleB",
+        "label": "Evening and on-call work",
+        "summary": "Ask which shifts are paid, how duty calls are covered, who backs up the advisor and whether the role is live-in.",
+        "interviewQuestions": [
+          "What is the expected response and backup during an overnight call?"
+        ]
+      },
+      {
+        "id": "compensation",
+        "track": "roleB",
+        "label": "Housing and cash terms",
+        "summary": "Read the appointment for stipend or wages, required residence, any housing charge, benefits and the period of the offer. Do not assume a free room.",
+        "interviewQuestions": [
+          "What cash pay, housing terms and on-call responsibilities are guaranteed?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which office owns the decision and who follows up when an issue remains open?"
+    ],
+    "crossTrackNote": "Academic support and residence operations can overlap for one person. Course approval, housing decisions and permission to share records remain separate questions.",
+    "offlinePrintHint": "Bring a fictional handoff and one schedule or compensation question to a conversation with an employer."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Choose the next question you want to answer.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore activities",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore interests in helping, planning and organized support.",
+        "purposeHint": "Use it to identify activities to try.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, style and conditions.",
+        "purposeHint": "Use it to compare appointments and on-call coverage.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare two careers",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another occupation",
+        "description": "Compare another advising or residential support occupation.",
+        "purposeHint": "Use it when another role is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare questions",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Record your employer questions",
+        "description": "Record questions about decisions, shifts and pay.",
+        "purposeHint": "Use it before discussing a specific position.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Educational, Guidance, and Career Counselors and Advisors",
+        "href": "/en/career/jobs/educational-guidance-and-career-counselors-and-advisors"
+      },
+      {
+        "label": "Residential Advisors",
+        "href": "/en/career/jobs/residential-advisors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare advising and residential pay?",
+      "answer": "Ask how the employer sets a pay grade or stipend and what work it covers. A University of Delaware resident assistant description says its stipend rises for staff selected to return, up to three years, and extra winter-session pay depends on being assigned and actively working. It also advises students to check financial-aid effects; a room fee waiver and cash are different parts of that appointment. An advising role may use a different schedule or pay grade. Ask whether an entry role includes substantive student or resident support rather than only indefinite administrative work, then compare same-area, similar-level offers over the same period with guaranteed cash, benefits, housing charges and uncertain shifts separately."
+    },
+    {
+      "id": "setting",
+      "question": "Do residential advisors work only in college dorms?",
+      "answer": "No. O*NET describes residential facilities including school and college dormitories, group homes and similar establishments. The resident population, responsibilities and required training depend on the employer."
+    },
+    {
+      "id": "housing",
+      "question": "Does every residential advisor receive free housing?",
+      "answer": "No. One live-in student appointment may provide a room; another staff or student position may not. Read the written cash pay, housing charge or benefit, required residence, contract period and on-call expectations."
+    },
+    {
+      "id": "license",
+      "question": "Does every advising role require a counseling credential?",
+      "answer": "No single rule follows from the word advisor. A public-school counselor position can require a state credential, while college, career and residence jobs have their own requirements. Verify the specific setting and posting with the relevant authority."
+    },
+    {
+      "id": "transition",
+      "question": "Can a residential advisor move into academic advising?",
+      "answer": "Communication, documentation and referrals can be relevant experience. Compare them with the actual advising position’s degree, course-planning experience and any state credential requirements. A transfer is not guaranteed by the title."
+    },
+    {
+      "id": "handoff",
+      "question": "Who can approve a course exception or room move?",
+      "answer": "The institution’s procedures assign those decisions. An academic advisor can help identify a course question, while a residential advisor can route a housing concern. Do not assume either person can promise a decision controlled by another office."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "A calendar or drafting tool can organize a deadline list from public material. A person still needs to verify the current policy, decide what information may be shared and route decisions to the authorized office. Do not enter private resident or student records into an unapproved tool; a draft is not a housing or course approval."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Build an advising or residential support portfolio",
+    "summary": "Choose a track using the public University at Buffalo calendar and maintenance guidance, and the BLS and O*NET profiles linked below. Use fictional students and residents; the artifacts are not professional qualifications.",
+    "tracks": [
+      {
+        "id": "academic",
+        "title": "Education and career advising track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the BLS school and career counselors profile. Make a source note separating two school counselor duties from two career advisor duties and mark which details a particular employer must confirm."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the public University at Buffalo calendar to make a session comparison for standard and seven-week courses. Record the term, source date and two deadlines; identify which course-specific dates a student must verify."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Choose two public O*NET occupation profiles and create a fictional career comparison handout with one task and one preparation question for each. Ask a reader to distinguish source facts from invented preferences."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a fictional advising follow-up template with a person’s goal, source, unresolved academic question, decision owner and next check. Do not include personal student records or claim an exception has been approved."
+          }
+        ]
+      },
+      {
+        "id": "residential",
+        "title": "Residential advising track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET’s residential advisor task list. Make a setting comparison between a dormitory and another listed residential facility, using source-supported tasks and marking employer-specific duties as questions."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read University at Buffalo’s maintenance page. Create a two-column guide distinguishing its routine request channel from the stated emergency reporting process. Cite the source and do not apply one campus’s policy to every facility."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a fictional shift-handoff template for a maintenance problem distinct from the five-minute noise case. Separate the resident’s report, an unresolved action, the responsible contact and the next check; use no real resident details."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Review the template against the public maintenance page and write a revision note identifying any invented authority or missing handoff. If none is found, record the checks and why the template preserves the source’s boundaries."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Occupation tasks and preparation",
+      "links": [
+        {
+          "label": "O*NET education and career counselors",
+          "href": "https://www.onetonline.org/link/summary/21-1012.00"
+        },
+        {
+          "label": "O*NET residential advisors",
+          "href": "https://www.onetonline.org/link/summary/39-9041.00"
+        },
+        {
+          "label": "BLS school and career counselors",
+          "href": "https://www.bls.gov/ooh/community-and-social-service/school-and-career-counselors.htm"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 national employee wages and employer examples",
+      "links": [
+        {
+          "label": "Education and career counselor wages",
+          "href": "https://www.onetonline.org/link/localwages/21-1012.00"
+        },
+        {
+          "label": "Residential advisor wages",
+          "href": "https://www.onetonline.org/link/localwages/39-9041.00"
+        },
+        {
+          "label": "OEWS methods, page 4",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4"
+        },
+        {
+          "label": "San Jose substitute counselor posting",
+          "href": "https://www.edjoin.org/Home/JobPosting/2284971"
+        },
+        {
+          "label": "University of Delaware resident assistant description",
+          "href": "https://www.udel.edu/students/reslife/join-our-team/student-staff-positions/resident-assistant-job-description/"
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "School counseling credential examples",
+      "links": [
+        {
+          "label": "California school counseling credential",
+          "href": "https://www.ctc.ca.gov/credentials/leaflets/cl-606c/"
+        },
+        {
+          "label": "NYSED pupil personnel service",
+          "href": "https://www.nysed.gov/teaching-initiatives/pupil-personnel-service"
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "University at Buffalo calendar and residence standards",
+      "links": [
+        {
+          "label": "Fall 2026 registration calendar",
+          "href": "https://www.buffalo.edu/registrar/registration/important-dates-and-enrollment-appointments/fall.html"
+        },
+        {
+          "label": "Campus Living Standards section 1.45",
+          "href": "https://www.buffalo.edu/campusliving/for-current-students/living-together/guide-to-campus-living/campus-living-standards.html"
+        }
+      ]
+    },
+    {
+      "id": "maintenance",
+      "title": "Residence maintenance example",
+      "links": [
+        {
+          "label": "University at Buffalo maintenance and repairs",
+          "href": "https://www.buffalo.edu/campusliving/for-current-students/maintenance.html"
+        }
+      ]
+    }
+  ],
+  "desktopExercise": {
+    "sectionTitle": "One residence issue, two handoffs",
+    "summary": "Choose one track using the University at Buffalo’s public 2026 calendar and residence standards. The situation is fictional.",
+    "publicLinksHeading": "Public materials: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "University at Buffalo fall 2026 registration calendar",
+        "href": "https://www.buffalo.edu/registrar/registration/important-dates-and-enrollment-appointments/fall.html",
+        "note": "Read the 15-week standard session dates."
+      },
+      {
+        "label": "University at Buffalo Campus Living Standards, section 1.45",
+        "href": "https://www.buffalo.edu/campusliving/for-current-students/living-together/guide-to-campus-living/campus-living-standards.html",
+        "note": "Read quiet and courtesy hours; communities may modify quiet hours."
+      }
+    ],
+    "factSummaryHeading": "Offline case card: ",
+    "factSummarySegments": [
+      {
+        "text": "Practice date: Wednesday, October 14, 2026, at 10:30 p.m. A resident reports recurring neighboring-room noise and asks about resigning a standard 15-week course. The Buffalo fall 2026 calendar lists November 11 as the last day to resign a standard-session class. The course-specific consequences, resident’s wishes and any exception are not known."
+      },
+      {
+        "text": "Buffalo’s section 1.45 says standard weekday quiet hours start at 11 p.m.; courtesy hours are always in effect, and residents should notify Campus Living staff if a noise problem persists. A community may modify quiet hours. This practice card does not identify the community’s modified hours, grant permission to disclose student records or establish a housing or academic decision."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: Prepare an academic advising note",
+      "instruction": "Use the 15-week calendar to identify the relevant date and one question for an authorized academic office. Record a follow-up owner and refer the residence concern without promising a course or housing outcome."
+    },
+    "taskB": {
+      "title": "Track B: Prepare a residential handoff",
+      "instruction": "Use section 1.45 to explain what is known about courtesy and standard quiet hours at 10:30 p.m. Record a follow-up owner and route the academic question without promising a housing or course outcome."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common items and both items for that track.",
+    "rubricItems": [
+      "Common: Keep the academic and housing decisions separate and do not invent an exception or room change.",
+      "Common: Name a follow-up owner without assuming permission to disclose student records.",
+      "Track A: Identify November 11 as the 15-week resign deadline, not automatic approval or an individual consequence.",
+      "Track A: Pose an academic question to the authorized office and route the noise concern to Campus Living.",
+      "Track B: State that courtesy hours apply at 10:30 p.m. and standard weekday quiet hours begin at 11 p.m., with local modifications possible.",
+      "Track B: Route persistent noise to Campus Living and the course question to academic advising without deciding either outcome."
+    ],
+    "sampleAnswerALabel": "Academic advising sample: ",
+    "sampleAnswerA": "The standard 15-week calendar lists November 11 as the last day to resign a class. Ask the academic advising office what consequences and course-specific conditions apply before choosing; the date is not a promise of an exception. The student can own the academic follow-up. For the recurring noise, ask Campus Living staff about the appropriate next step. Do not promise a room move or send student records without permission and the required authority.",
+    "sampleAnswerBLabel": "Residential advising sample: ",
+    "sampleAnswerB": "At 10:30 p.m., courtesy hours apply; Buffalo’s standard weekday quiet hours begin at 11 p.m., although the community may set different hours. A persistent noise concern can be referred to Campus Living staff, with a named staff owner for follow-up. The student can ask academic advising about the course question and November 11 calendar date. Do not promise a room move or a course exception, and do not assume student records may be shared."
+  }
+}

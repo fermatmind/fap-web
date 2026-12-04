@@ -1,0 +1,678 @@
+{
+  "pairId": "astronomers-vs-physicists",
+  "locale": "en",
+  "title": "Astronomers vs. Physicists: Interpret a Source or Test the Instrument?",
+  "shortTitle": "Astronomers vs. Physicists",
+  "description": "Compare astronomy and physics careers through public telescope products, gravitational-wave detectors, research training and pay.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Two instruments catch the same brief wobble. One researcher asks what could have collided far away. Another checks whether the measured wobble agrees with the detector calibration and a model. An astronomer’s main question is about a source or process in space. A physicist can work on that same signal, on the instrument that sees it, or on physical systems that never involve a telescope. If both parts interest you, compare specific astrophysics, instrumentation and computational research openings by the work each one expects you to deliver.",
+    "roleA": {
+      "badgeTitle": "Astronomers",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Astronomer, observational astronomy researcher, astrophysicist in source research",
+      "keywords": "Observing, archive science, source models, follow-up"
+    },
+    "roleB": {
+      "badgeTitle": "Physicists",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Physicist, experimental physicist, theoretical physicist",
+      "keywords": "Calibration, controlled experiment, physical models, uncertainty"
+    },
+    "interviewBoundaryTitle": "Ask what you would own",
+    "interviewBoundaryQuestions": [
+      "Which source result would I own, and would I collect observations, analyze an archive or validate an instrument product?",
+      "Would I be responsible for the instrument, the model, the experiment or the paper that brings them together?"
+    ],
+    "riasecBoundaryNote": "Holland codes here reflect the strongest three interest dimensions in FermatMind’s occupational profile. Use them to explore activities. Qualifications, job performance and hiring require separate evidence."
+  },
+  "topology": {
+    "title": "Trace a result from instrument to physical claim",
+    "summary": "Two groups might agree a signal is present and still need different checks before their work is done. Detector response and observation selection help determine which physical interpretation the evidence supports.",
+    "ariaLabel": "Astronomers and Physicists workflows",
+    "leftZoneTitle": "Astronomers",
+    "leftSteps": [
+      {
+        "title": "Find a usable observation",
+        "detail": "Inspect timing, selected data and instrument metadata before making a source claim."
+      },
+      {
+        "title": "Compare source hypotheses",
+        "detail": "Relate a measured feature to alternative physical explanations."
+      },
+      {
+        "title": "Request a test",
+        "detail": "Document the inference limits and name an observation that would improve them."
+      }
+    ],
+    "centerZoneTitle": "What crosses the handoff",
+    "upperBridge": {
+      "title": "Measurements travel with metadata",
+      "line1": "Time, orientation and calibration change how signals compare.",
+      "line2": "Passing a visualization check is one step."
+    },
+    "lowerBridge": {
+      "title": "A bounded claim comes back",
+      "line1": "Connect a supported physical claim to its assumptions.",
+      "line2": "Distinguish review from authorization to change equipment."
+    },
+    "rightZoneTitle": "Physicists",
+    "rightSteps": [
+      {
+        "title": "Specify model and apparatus",
+        "detail": "Write the expected measurement, adjustable assumptions and detector conditions."
+      },
+      {
+        "title": "Measure and compare",
+        "detail": "Track calibration and quantify deviations or uncertainty under stated conditions."
+      },
+      {
+        "title": "Release a tested result",
+        "detail": "Have the claim or instrument result reviewed against a documented acceptance criterion."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "The work behind a research title",
+    "summary": "Compare the artifact your group accepts and how much control you have over the hardware, source data and interpretation.",
+    "roleAColumn": "Astronomers",
+    "roleBColumn": "Physicists",
+    "expandButtonLabel": "Show Degree and first role, Switching paths and Early ownership",
+    "collapseButtonLabel": "Show key differences",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Core deliverable",
+        "roleA": "An astronomer can develop a telescope proposal, analyze a multiwavelength dataset or write an inference about a source population. The paper has to connect observing conditions and selection to the result. An instrument scientist may also produce an astronomy-ready calibration product that lets other teams make their own measurements.",
+        "roleB": "A physicist can deliver a tested model, calibrated measurement or report of where a theory and data disagree. In a lab, a handoff needs the apparatus settings, protocol, uncertainty and conditions for repeating the measurement. A theoretical group instead emphasizes a derivation or simulation with assumptions another scientist can check.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Tools and materials",
+        "roleA": "Astronomers can work with FITS images, time series, spectra, sky coordinates and telescope proposal tools. NIRCam and other JWST products illustrate how instrument mode and data level affect what can be measured. Keep the header, observation time, filter and quality information with the result.",
+        "roleB": "Experimental physicists may use instruments such as an interferometer or photodetector and code that reads out or calibrates the signal. Numerical simulations, statistical fits and uncertainty propagation can be central in computational or theoretical roles. The log linking the run to the calibration version can be as valuable as the final plot.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Where it happens",
+        "roleA": "University groups, observatories and federal science facilities can need people to develop instruments, operate a project, analyze archives or teach. Arizona’s Steward Observatory shows how a university can contribute detectors as well as science. Identify the work phase a new hire would join before guessing what dominates the schedule.",
+        "roleB": "University departments and national laboratories can house experimental, computational and theoretical specialties. California’s UC Berkeley and Caltech LIGO Lab offer examples of work organized around different apparatus and questions. Private research jobs may have product milestones and publication review. These examples establish possible settings for the work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Work conditions and tradeoffs",
+        "roleA": "Archive analysis can involve extended time at a desk. Facility roles can add night schedules, distant sites and sharp deadlines when an opportunity to observe opens. The astronomy question may take longer than an academic contract if the data arrive late. Find out what work can proceed during a missed window.",
+        "roleB": "An apparatus can take weeks to troubleshoot while an experiment waits for stable conditions. Some roles require controlled-space, shift or facility access. A theorist may instead spend a long time excluding cases where a model fails. Ask about experiment support, uninterrupted analysis time, release deadlines and the timing of funded appointments.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Sign-off and control",
+        "roleA": "A researcher may propose follow-up but has no automatic authority to allocate time, issue an external alert or release all the data. Determine whose observation, calibration and publication review closes each step. Archive use can reduce work at the telescope without transferring facility authority.",
+        "roleB": "A physicist may analyze someone else’s apparatus without being cleared to change it. A designated operator manages changes under the local procedure, and a scientific or project reviewer owns acceptance of results. Documenting detector agreement is distinct from authorizing a change or publication.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Degree and first role",
+        "roleA": "Independent research and academic work typically require a doctorate according to BLS. The first opening may call for a particular wavelength, reduction pipeline or simulation field. Federal qualifications and observatory support roles can use distinct education and experience rules, so check the actual position.",
+        "roleB": "Research physicists also tend to need graduate training according to BLS, which distinguishes federal entry-level positions that may accept a physics bachelor’s. A role in instrumentation may screen for hands-on evidence a theory applicant would not need. Use the vacancy to decide how to allocate time to optics, electronics, theory or computing.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Switching paths",
+        "roleA": "An astronomer can bring strong signal processing into physics or detector work. Build proof that you can reason about experimental conditions, characterize an instrument or explain how a calibration changes what a colleague can compare. A paper with a strong celestial result may give little detail about those skills.",
+        "roleB": "A physicist can move toward astrophysics by developing knowledge of astronomical sources, observing selection and relevant data products. Keep the experimental rigor, then practice proposing a source observation and mapping it to what a telescope and archive can actually deliver.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "Early ownership",
+        "roleA": "A project limited to updating summary plots may offer access to real datasets while deferring selection and interpretation decisions. Look for a mentor who will review an analysis choice and let you follow the consequences through proposal, observation or publication.",
+        "roleB": "A job may offer hands-on time while limiting responsibility to executing an existing procedure. Ask how a new hire learns to propose a control, validate a model change or defend an uncertainty calculation. Equipment time is more useful when it includes feedback about the decisions made.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The same signal needs two checks",
+    "summary": "A simulated paper meeting uses the real GW150914 figure as a reference. The team copies the traces into a new briefing and sees that the Hanford peak appears late and flips direction relative to Livingston.",
+    "triggerLabel": "Question from the briefing team: ",
+    "triggerBody": "The two detector records refer to the same event identifier. The plot author has omitted the filter, time shift and sign convention from the new caption.",
+    "triggerCaveat": "The detector conditions and shifts are from the public GWOSC material. These staffing and review steps are an illustration. They do not authorize work on the LIGO instruments or a public statement.",
+    "rows": [
+      {
+        "stage": "Explain the source evidence",
+        "roleLabel": "Astronomers",
+        "tone": "roleA",
+        "verifiedFacts": "The public release identifies both sites and describes the adjustments made for the visual comparison.",
+        "openGaps": "Whether the briefing actually reproduces the published presentation and which source inference belongs to the underlying analysis.",
+        "actionAndApproval": "The astronomer requests a caption that identifies the data and states a bounded source claim. The science lead reviews it before communications staff circulate the briefing."
+      },
+      {
+        "stage": "Check the comparison",
+        "roleLabel": "Physicists",
+        "tone": "roleB",
+        "verifiedFacts": "Relative orientation and arrival time matter when traces are plotted together. Display filtering is a processing choice.",
+        "openGaps": "Whether the local caption distinguishes the display edits from calibration and whether the plotted result matches the intended trace template.",
+        "actionAndApproval": "The physicist rebuilds the caption from the released figure and reports any unsupported processing change. A designated technical lead reviews comparisons. Any actual instrument work would belong to authorized facility staff."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When the briefing can move forward",
+    "recoveryAcceptanceCriteria": "The reader can locate the real figure, see which detector was shifted and inverted, and distinguish visual agreement from a fresh statistical detection. A reviewer can recover the display filter and connect the interpretation to the cited analysis.",
+    "defenseLayerNote": "Scientific uncertainty can come from both the instrument and the model. Record the approach to each in the handoff so a corrected display does not silently revise the underlying experiment."
+  },
+  "payAndCerts": {
+    "title": "Pay, qualifications and the first five years",
+    "summary": "The data compare distinct national occupation rows. Your first five-year financial picture depends on where you can enter, what is funded and what an employer is buying from you.",
+    "salaryHeading": "U.S. wages and offer comparison",
+    "salaryBody": "Physicists have the higher U.S. median wage in this release, yet the astronomy 90th percentile exceeds the physics median. May 2025 national BLS OEWS annual P10/P25/P50/P75/P90 in USD were $78,010 / $99,920 / $128,820 / $166,000 / $195,190 for Astronomers (19-2011) and $82,110 / $111,720 / $172,250 / $222,760 / $274,110 for Physicists (19-2012). Same year, market and unit, separate detailed occupations. The $43,430 median difference compares occupations and cannot predict an offer for someone in a shared specialty. OEWS estimates employee straight-time gross wages without overtime premiums, employer-paid benefits or self-employment.\n\nA research university appointment can depend on a fixed award term. A staff appointment can pay a salary for the full year or follow a defined salary table, with different rules for summer effort, relocation and benefits. Federal offers may give a grade, step and locality. For industry experiments, distinguish base pay, any bonus and the terms for special shifts or facility travel. For a graduate appointment, tuition remission and a stipend need separate lines before you compare either to salary.\n\nModel net cash through year five with tuition and fees after aid, paid internships, assistantships, loan costs and the likely date of a full-time job. A student in a funded research doctorate can have lower out-of-pocket tuition and fewer years of full research staff pay at that point. Someone entering an eligible lab role after a bachelor’s can accrue wages earlier. A registered trade apprenticeship may also pay earlier, but that comparison measures cash flow and cannot replace a physics or astronomy qualification. Match city, role level and appointment length when comparing actual offers.",
+    "certs": [
+      {
+        "name": "Federal astronomy and physics standards",
+        "officialScope": "OPM maintains separate federal series. The provisions specify education or combinations of education and experience for covered positions. They do not license research practice for the entire country.",
+        "workplaceBoundary": "Hiring may still require a grade-specific research result, analysis skill or equipment experience. Job duties named in a vacancy determine the evidence you need to provide.",
+        "verificationTips": "Read the 1310 or 1330 qualification section against the job announcement and prepare a transcript or comparable evidence from the named standard.",
+        "officialLinks": [
+          {
+            "label": "OPM Physics Series 1310",
+            "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/1300/physics-series-1310/",
+            "note": "Individual Occupational Requirements including specified physics and mathematical preparation."
+          },
+          {
+            "label": "OPM Astronomy and Space Science Series 1330",
+            "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/1300/astronomy-and-space-science-series-1330/",
+            "note": "Federal appointment qualification for this specific job series."
+          },
+          {
+            "label": "OPM General Schedule classification and pay",
+            "href": "https://www.opm.gov/policy-data-oversight/pay-leave/pay-systems/general-schedule/",
+            "note": "Federal grade, step and geographic pay apply to relevant positions only."
+          }
+        ]
+      },
+      {
+        "name": "Research doctorate and postdoctoral training",
+        "officialScope": "A PhD is the BLS benchmark for research and academia in these occupations. A postdoc is a career stage and employment appointment, distinct from licensure.",
+        "workplaceBoundary": "Different groups value papers, instrumentation milestones, code contributions and independently designed tests. Publication approval, facility access and supervision remain local.",
+        "verificationTips": "Find out what research support and independence the appointment supplies and how you will demonstrate readiness for the next hiring tier.",
+        "officialLinks": [
+          {
+            "label": "BLS Occupational Outlook Handbook: physicists and astronomers",
+            "href": "https://www.bls.gov/ooh/life-physical-and-social-science/physicists-and-astronomers.htm",
+            "note": "How to Become and Pay, November 2026 edition. Research preparation, federal entry and May 2025 wages."
+          },
+          {
+            "label": "University of Arizona Steward Observatory instrumentation",
+            "href": "https://astro.arizona.edu/research-areas/instrumentation-and-detectors",
+            "note": "Arizona employer and training example; NIRCam and detectors, not a market frequency."
+          },
+          {
+            "label": "UC Berkeley Physics research areas",
+            "href": "https://physics.berkeley.edu/node/739",
+            "note": "California public university example of physics research tracks."
+          }
+        ]
+      },
+      {
+        "name": "Site and instrument qualification",
+        "officialScope": "Facilities can restrict who operates equipment or approves a run. An instrument role may require separate employer training, even for someone with the listed graduate education.",
+        "workplaceBoundary": "A researcher who consumes open strain data can work without touching the facility. Onsite commissioning can involve different requirements with a designated lead and controlled operating procedures.",
+        "verificationTips": "Ask who can perform, check and sign a change and which skills must be demonstrated at entry versus during onboarding.",
+        "officialLinks": [
+          {
+            "label": "Caltech LIGO Lab instrument overview",
+            "href": "https://www.ligo.caltech.edu/page/ligo-technology",
+            "note": "Interferometer, optics, vibration isolation and detection example."
+          },
+          {
+            "label": "GWOSC GW150914 public release",
+            "href": "https://gwosc.org/events/GW150914/",
+            "note": "Figure 1 caption and public strain data. DOI 10.7935/K5MW2F23."
+          },
+          {
+            "label": "NIST Technical Note 1297",
+            "href": "https://www.nist.gov/pml/nist-technical-note-1297",
+            "note": "Guidance for evaluating and reporting measurement uncertainty."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Get these answers before you commit",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Research conditions",
+        "question": "Does the funded letter specify who owns the first experiment or observation if access slips?"
+      },
+      {
+        "label": "Level criteria",
+        "question": "What evidence do you use to move people from analysis support to leading an instrument or source result?"
+      },
+      {
+        "label": "Travel and shifts",
+        "question": "Which facility duties occur outside normal hours, and what does the agreement say about paid time and logistics?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare what you can learn and what you can live with",
+    "summary": "Look at the equipment and schedule, then ask about the opportunity to make decisions. You can build a related skill without accepting a job structure that does not suit you.",
+    "skillsHeading": "Skills to try",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Read the source beyond the plot",
+        "summary": "Work out why a selected wavelength, exposure or archive product answers a particular question.",
+        "interviewQuestions": [
+          "Could you show how a recent target changed your choice of product or analysis?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Make an uncertainty budget",
+        "summary": "Separate detector, measurement and model contributions in a short explanation.",
+        "interviewQuestions": [
+          "Which uncertainty choice would a colleague ask me to defend at the first review?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "Explain a controlled comparison",
+        "summary": "Describe what to hold fixed, what to change and which output would support the claim.",
+        "interviewQuestions": [
+          "Will I design parts of a test or follow a procedure already written by the team?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Instrument access",
+        "summary": "Decide whether your week can flex around observing deadlines or a distant site.",
+        "interviewQuestions": [
+          "What distinguishes a night or travel duty from a daytime archive role here?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Bench or facility time",
+        "summary": "Pick how much hands-on troubleshooting and local operations you want in the role.",
+        "interviewQuestions": [
+          "Who is on call when a run stops and what can a new hire do themselves?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "track": "roleA",
+        "label": "Short appointments",
+        "summary": "Check how a degree, postdoc or project term affects your willingness to move or wait.",
+        "interviewQuestions": [
+          "When will I know whether the next period is funded, and what work can I carry forward?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [],
+    "crossTrackNote": "The overlap is most useful to applicants when a role names who will defend the detector, the source inference or both.",
+    "offlinePrintHint": "Write one question each about the artifact, facility access and funding. Collect answers from a lab and an astronomy group."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute desk exercise: compare two detector traces",
+    "summary": "Choose one track and write a short handoff for a slide. Use the published caption or the offline extract. You do not need to download strain data, operate anything or reproduce the discovery.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummary": "Public Figure 1 evidence: GW150914 arrived first at Livingston (L1); Hanford (H1) was later by 6.9 ms, with an uncertainty of +0.5 and −0.4 ms. For visual comparison, H1 is shifted in time and inverted to account for relative detector orientation. Plotted time series use a 35–350 Hz band-pass and additional line-rejection filters for display.\n\nSimulated workflow. A slide shows the two traces and says they overlapped “as measured.” The collaboration’s public release is the sole source for the exercise. The science lead checks claims about the event. The technical lead reviews captions about processing. The authorized communications editor issues the corrected slide after review. You have no other fit result or sky position.",
+    "publicLinks": [
+      {
+        "label": "GWOSC GW150914 public release",
+        "href": "https://gwosc.org/events/GW150914/",
+        "note": "Figure 1 caption and public strain data. DOI 10.7935/K5MW2F23."
+      },
+      {
+        "label": "LIGO and Virgo discovery paper",
+        "href": "https://doi.org/10.1103/PhysRevLett.116.061102",
+        "note": "GW150914, Figure 1 and discussion of waveform, source and calibration."
+      }
+    ],
+    "taskA": {
+      "title": "Track A · Write an event caption",
+      "instruction": "Replace the description with a bounded astronomical claim. Identify both sites and say which registered first, by how much and whether the picture alone would let you localize the source."
+    },
+    "taskB": {
+      "title": "Track B · Write a processing note",
+      "instruction": "Correct the wording for the display. Identify the trace adjusted, why its orientation matters and what the band-pass describes. Separate a display choice from proof of calibration."
+    },
+    "rubricTitle": "Check your work",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Pick one track. Pass by meeting both common checks and the two checks for your selected track.",
+    "rubricItems": [
+      "Common: Identify GW150914 and describe the two sites.",
+      "Common: Identify the relevant review lead and the authorized communications editor.",
+      "Track A: Report the timing in milliseconds, with direction.",
+      "Track A: Bound any source or localization claim to the information given.",
+      "Track B: Identify the H1 transformation and the display filter.",
+      "Track B: Keep processing limits explicit."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "The public GW150914 figure compares the signal measured at LIGO Livingston and Hanford. Livingston recorded the arrival first, with Hanford later by 6.9 ms (+0.5/−0.4 ms). The plotted comparison aligns the traces for display. The difference measures when the same incoming wavefront reached each site. It helps constrain the direction the signal came from. The slide and delay alone leave more than one possible sky position. I would retain the event identifier and ask the science lead to review the claim before the authorized communications editor issues the corrected slide.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "In the GW150914 figure, LIGO Livingston and Hanford strain are shown with a 35–350 Hz band-pass and additional line rejection for display. The Hanford trace is time shifted and inverted in the visual comparison because the detectors have different orientations and arrival times. Those presentation choices cannot by themselves confirm the calibration or support a new detection claim. I would send the wording to the technical lead for review. The authorized communications editor would issue the corrected version after clearance."
+  },
+  "tools": {
+    "title": "Choose your next career tool",
+    "summary": "Pick the tool that answers the question you still have.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "accent",
+        "title": "Holland Career Interest Test",
+        "description": "Explore activity preferences before ruling out either path.",
+        "purposeHint": "Use this when you still need a vocabulary for the work that attracts you.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleA",
+        "title": "Career Planning and Work Style Test",
+        "description": "Check preferences for everyday work, pace and working conditions.",
+        "purposeHint": "Choose this step when the job environments matter more than the titles.",
+        "ctaLabel": "Explore work conditions",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two roles",
+        "tone": "roleB",
+        "title": "Career Compare",
+        "description": "Put a different pair of careers side by side when your shortlist changes.",
+        "purposeHint": "Use it when you have a new comparison in mind.",
+        "ctaLabel": "Open Career Compare",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Worksheet",
+        "tone": "neutral",
+        "title": "Career Interest Worksheet",
+        "description": "Record the question you want to resolve and save your interview notes.",
+        "purposeHint": "Use this once you know what evidence you want to collect.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Astronomers",
+        "href": "/en/career/jobs/astronomers"
+      },
+      {
+        "label": "Physicists",
+        "href": "/en/career/jobs/physicists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "overlap",
+      "question": "Is astronomy part of physics?",
+      "answer": "Astrophysics applies physics to objects and processes in space, so many teams combine the two. When deciding where to apply, check whether the work builds a source result, tests a physical law, analyzes detector performance or combines these. The label alone cannot tell you how much time you will spend aligning equipment, developing data products or interpreting a source."
+    },
+    {
+      "id": "entry",
+      "question": "Can I get hired with a bachelor’s degree?",
+      "answer": "Some federal and technical positions accept a bachelor’s degree that meets their qualifications. Research and academic appointments in either discipline generally ask for a PhD according to BLS. A bachelor’s applicant can build credible evidence through instrument, archive or research software work. For a federal application, compare your transcript with the specified series and the grade qualifications in the announcement."
+    },
+    {
+      "id": "pay",
+      "question": "How can I compare a funded lab offer with an observatory offer?",
+      "answer": "Separate salary or stipend from contingent bonuses, paid leave or summer support. Write down the job category and work expected at the next pay review. Would owning a calibration or a published science result count toward a new grade? Check for research responsibility beyond repetitive figure updates or running fixed tests. Compare offers in the same metro area and career stage by funded months, total scheduled hours, travel or shift commitments and degree costs. Keep variable items at their written assumptions."
+    },
+    {
+      "id": "working",
+      "question": "Does all astronomy require night work?",
+      "answer": "No. Night shifts matter in some observing or facility jobs, while many archive, computing and theory projects operate on other schedules. A physics experiment can also need off-hours access if a facility runs in shifts. Check what happens to your hours if your observing window, experiment slot or a facility repair moves."
+    },
+    {
+      "id": "switch",
+      "question": "How do I move from physics into a source research role?",
+      "answer": "Start with a public product whose instrument and uncertainties you can explain. Add a targeted source question and at least one possible confounding feature. A physics portfolio that shows carefully controlled measurements is a useful start. An astronomy reviewer also wants to see you connect those skills to how light, strain or another signal from a source reached an instrument and entered the analysis."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI tools help with in physics or astronomy in 2026?",
+      "answer": "A code assistant such as GitHub Copilot can draft file parsing, plotting and fitting calls that a researcher checks against the data format. In astronomy, the scientist still validates metadata and the effect of processing on a source claim. In physics, the researcher has to check calibration, residuals and competing models. An attractive overlay cannot substitute for a scientific test. The public pipeline and strain tutorials give reproducible steps against which to test generated code."
+    },
+    {
+      "id": "cred",
+      "question": "Is a PhD enough to run equipment or issue an alert?",
+      "answer": "No. An academic qualification demonstrates training. The facility or collaboration controls access to instruments and operations, and may have a separate review process for releasing data or issuing communications. Clarify who can schedule use, configure equipment, review a result and sign a release. Those responsibilities can sit with different people."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "u.s.-roles-and-wage-evidence",
+      "title": "U.S. roles and wage evidence",
+      "links": [
+        {
+          "label": "O*NET: Astronomers",
+          "href": "https://www.onetonline.org/link/summary/19-2011.00",
+          "note": "Tasks, work activities and occupation identity."
+        },
+        {
+          "label": "O*NET: Physicists",
+          "href": "https://www.onetonline.org/link/summary/19-2012.00",
+          "note": "Tasks, work activities and occupation identity."
+        },
+        {
+          "label": "O*NET national wages for Astronomers",
+          "href": "https://www.onetonline.org/link/localwages/19-2011.00",
+          "note": "BLS May 2025 annual national 10th, 25th, 50th, 75th and 90th percentiles. See wage crosswalk and scope in the pay section."
+        },
+        {
+          "label": "O*NET national wages for Physicists",
+          "href": "https://www.onetonline.org/link/localwages/19-2012.00",
+          "note": "BLS May 2025 annual national 10th, 25th, 50th, 75th and 90th percentiles. See wage crosswalk and scope in the pay section."
+        },
+        {
+          "label": "BLS May 2025 national release, Table 1",
+          "href": "https://www.bls.gov/news.release/ocwage.t01.htm",
+          "note": "Use the detailed six-digit SOC rows. The release gives the hourly median, employment and means; the linked O*NET wage view gives all five annual percentiles."
+        },
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Concepts: covered employees and straight-time wage inclusions and exclusions."
+        }
+      ]
+    },
+    {
+      "id": "open-measurement-and-interpretation",
+      "title": "Open measurement and interpretation",
+      "links": [
+        {
+          "label": "GWOSC GW150914 public release",
+          "href": "https://gwosc.org/events/GW150914/",
+          "note": "Figure 1 caption and public strain data. DOI 10.7935/K5MW2F23."
+        },
+        {
+          "label": "LIGO and Virgo discovery paper",
+          "href": "https://doi.org/10.1103/PhysRevLett.116.061102",
+          "note": "GW150914, Figure 1 and discussion of waveform, source and calibration."
+        },
+        {
+          "label": "GWOSC tutorials",
+          "href": "https://gwosc.org/tutorials/",
+          "note": "Public analysis exercises and documentation for applying methods to released strain."
+        },
+        {
+          "label": "NIST Technical Note 1297",
+          "href": "https://www.nist.gov/pml/nist-technical-note-1297",
+          "note": "Guidance for evaluating and reporting measurement uncertainty."
+        },
+        {
+          "label": "STScI JWST pipeline products",
+          "href": "https://jwst-pipeline.readthedocs.io/en/latest/jwst/data_products/index.html",
+          "note": "Pipeline data release products and data levels."
+        },
+        {
+          "label": "MAST public JWST archive",
+          "href": "https://archive.stsci.edu/missions-and-data/jwst",
+          "note": "JWST data access and data products."
+        },
+        {
+          "label": "MAST public TESS archive",
+          "href": "https://archive.stsci.edu/missions-and-data/tess",
+          "note": "Mission and publicly available data products."
+        },
+        {
+          "label": "NASA TESS data products",
+          "href": "https://heasarc.gsfc.nasa.gov/docs/tess/data-products.html",
+          "note": "Light Curve Files and Target Pixel Files sections."
+        },
+        {
+          "label": "GitHub Copilot inline suggestions",
+          "href": "https://docs.github.com/en/copilot/responsible-use/inline-suggestions",
+          "note": "Code and unit-test suggestion capabilities and responsibility to review output."
+        }
+      ]
+    },
+    {
+      "id": "training-and-actual-research-settings",
+      "title": "Training and actual research settings",
+      "links": [
+        {
+          "label": "BLS Occupational Outlook Handbook: physicists and astronomers",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/physicists-and-astronomers.htm",
+          "note": "How to Become and Pay, November 2026 edition. Research preparation, federal entry and May 2025 wages."
+        },
+        {
+          "label": "OPM Astronomy and Space Science Series 1330",
+          "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/1300/astronomy-and-space-science-series-1330/",
+          "note": "Federal appointment qualification for this specific job series."
+        },
+        {
+          "label": "OPM Physics Series 1310",
+          "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/1300/physics-series-1310/",
+          "note": "Individual Occupational Requirements including specified physics and mathematical preparation."
+        },
+        {
+          "label": "University of Arizona Steward Observatory instrumentation",
+          "href": "https://astro.arizona.edu/research-areas/instrumentation-and-detectors",
+          "note": "Arizona employer and training example; NIRCam and detectors, not a market frequency."
+        },
+        {
+          "label": "UC Berkeley Physics research areas",
+          "href": "https://physics.berkeley.edu/node/739",
+          "note": "California public university example of physics research tracks."
+        },
+        {
+          "label": "Caltech LIGO Lab instrument overview",
+          "href": "https://www.ligo.caltech.edu/page/ligo-technology",
+          "note": "Interferometer, optics, vibration isolation and detection example."
+        },
+        {
+          "label": "OPM General Schedule classification and pay",
+          "href": "https://www.opm.gov/policy-data-oversight/pay-leave/pay-systems/general-schedule/",
+          "note": "Federal grade, step and geographic pay apply to relevant positions only."
+        }
+      ]
+    },
+    {
+      "id": "training-costs",
+      "title": "Training costs",
+      "links": [
+        {
+          "label": "Federal Student Aid: evaluate offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Separate grant aid from loans and compare net price."
+        },
+        {
+          "label": "U.S. Department of Labor: Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/",
+          "note": "Shows the paid apprenticeship model used as a cash-flow comparison, not a qualifying graduate pathway."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Thirty days of public instrument and source work",
+    "summary": "Use different published materials from the briefing exercise. Each week ends with an artifact you can show another person and explain without relying on an unpublished lab dataset.",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "Astronomers",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Open a public JWST observation entry in the MAST JWST archive and make a source-and-instrument card. Record target, instrument, filter, dataset identifier and stated release or processing level."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Choose two compatible public products on one target. Use the JWST products guide to identify the product types, label an image or spectrum from each, and describe one difference that is traceable to the documented processing."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Take a public TESS target and use NASA’s data-product documentation to describe how a cadence and aperture shape what the light curve can show. Attach the observation reference and mark one timestamp or gap in a plot."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Choose one of your products and write a handoff for an astronomer on another team. Name a source interpretation, one instrument or sampling alternative, and a distinct public observation that might separate them."
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "Physicists",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Choose the public GWOSC event GW151226 from the observing run. Prepare a data manifest with event ID, sampling option, observation segment duration and data unit. Link the public instructions and specify which inputs come from each site."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Run or follow a GWOSC public strain tutorial on your chosen event and make a before-and-after plot of one explicitly documented preprocessing step. Report sampling and filter parameters and identify a feature that changed."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use NIST’s uncertainty guide to write a one-page uncertainty budget for a simple safe public-data measurement. Separate statistical evaluation from any input based on a documented specification. State how you would report the combined result."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a reproducibility report for the public strain processing. Include the exact inputs, code version, result and one sensitivity check that changes a processing parameter while keeping the source record fixed."
+          }
+        ]
+      }
+    ]
+  }
+}

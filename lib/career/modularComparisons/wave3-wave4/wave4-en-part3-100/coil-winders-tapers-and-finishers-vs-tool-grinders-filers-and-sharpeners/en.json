@@ -1,0 +1,591 @@
+{
+  "pairId": "coil-winders-tapers-and-finishers-vs-tool-grinders-filers-and-sharpeners",
+  "locale": "en",
+  "title": "Coil Winders vs. Tool Grinders: Make Electrical Coils or Shape Precision Metal?",
+  "shortTitle": "Coil Winding vs. Tool Grinding",
+  "description": "Compare coil winding and precision tool grinding through actual tasks, pay, training, working conditions and a paper-only exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A factory order needs a wound electrical component, while a metal tool needs a precisely finished surface. Would you rather follow wire and insulation through a component order, or interpret dimensions and check the surface of a metal workpiece? Coil winders make or finish coils used in equipment such as transformers and motors. Tool grinders, filers, and sharpeners work on metal objects including dies, parts, and tools. Some workplaces bring both kinds of work close together, but a shared factory does not make the jobs interchangeable.",
+    "roleA": {
+      "badgeTitle": "Coil Winders, Tapers, and Finishers",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Coil winder; armature winder; coil finisher",
+      "keywords": "Wire, insulation, bobbins, winding machines, specifications, production records"
+    },
+    "roleB": {
+      "badgeTitle": "Tool Grinders, Filers, and Sharpeners",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Tool grinder; cutter grinder; saw filer",
+      "keywords": "Metal workpieces, grinding wheels, blueprints, micrometers, gauges, surface dimensions"
+    },
+    "interviewBoundaryTitle": "Two questions that make the choice concrete",
+    "interviewBoundaryQuestions": [
+      "For the coil position, which part of an order will a beginner learn first: reading specifications, preparing materials, winding, finishing, or recording results?",
+      "For the grinding position, what kinds of metal parts or cutting tools does the shop handle, and who checks the finished dimensions?"
+    ],
+    "riasecBoundaryNote": "Both labels use the three highest values in FermatMind's interest vectors. The separate interest shorthand for each occupation is RC. These labels describe interests, not demonstrated skill, safety authorization, or a prediction of hiring success."
+  },
+  "topology": {
+    "title": "Two routes from an order to a finished item",
+    "summary": "Both occupations interpret an assignment and work toward a specified result. Their materials, checks, and finished products differ. The exact handoffs and approval authority belong to each workplace.",
+    "ariaLabel": "Three coil-production steps, a shared order record, and three precision-metal steps",
+    "leftZoneTitle": "Coil production",
+    "leftSteps": [
+      {
+        "title": "Read the component order",
+        "detail": "Identify the component, required materials, and instructions. The work order connects the item to the correct specifications; an incomplete order needs clarification before anyone can assume what wire or insulation is intended."
+      },
+      {
+        "title": "Prepare and wind",
+        "detail": "Depending on the assignment, workers handle wire, insulation, bobbins, or other parts and use winding equipment. O*NET also lists trimming materials and inserting coils among possible tasks; it does not say every worker performs all of them."
+      },
+      {
+        "title": "Finish and record",
+        "detail": "The output is a wound or finished component and the production information the workplace requires. Some roles include examining components or recording results, but responsibility for accepting a particular item must be established locally."
+      }
+    ],
+    "centerZoneTitle": "Shared order information",
+    "upperBridge": {
+      "title": "Identify the item",
+      "line1": "A component order and a tool-service request can be linked to the same production job.",
+      "line2": "The link does not prove that a particular cutting tool was used to make a particular coil."
+    },
+    "lowerBridge": {
+      "title": "Carry the missing facts",
+      "line1": "A missing material specification or workpiece tolerance is recorded as unknown.",
+      "line2": "In the paper example, a reviewer may return or approve the combined record before its coordinator sends it."
+    },
+    "rightZoneTitle": "Precision metal work",
+    "rightSteps": [
+      {
+        "title": "Read the workpiece information",
+        "detail": "A drawing or layout can identify the metal part, intended surface, and dimensions. A tool grinder needs enough information to distinguish the requested work from an assumption about the part."
+      },
+      {
+        "title": "Prepare the metalworking process",
+        "detail": "O*NET describes selecting grinding wheels and setting up grinding or polishing machines among occupational tasks. The actual sequence, equipment, and authorization vary with the assignment and workplace."
+      },
+      {
+        "title": "Inspect the result",
+        "detail": "Workers may inspect and measure workpieces against specifications using instruments such as micrometers and gauges. A measurement and a formal acceptance decision are distinct; find out who has the latter responsibility."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences that affect your decision",
+    "summary": "Start with the output, tools, work environment, and entry route. Expand four more rows for checks, employers, workflow, and the trade-off.",
+    "roleAColumn": "Coil winding and finishing",
+    "roleBColumn": "Tool grinding and sharpening",
+    "expandButtonLabel": "Show four more differences",
+    "collapseButtonLabel": "Hide four differences",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core deliverable",
+        "roleA": "A wound or finished electrical component associated with a production order. The order can specify materials and processing, while a record identifies what work was done. The component is not automatically a complete motor or transformer.",
+        "roleB": "A metal workpiece, die, part, or tool with a specified surface or dimension. The deliverable is tied to the drawing or other instructions and any inspection information required by the employer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Front-line tools and materials",
+        "roleA": "Wire, insulation, bobbins, winding machines, pliers, and wire scrapers appear in the occupational description. Learn what the particular employer actually makes before assuming that all these materials belong to the job.",
+        "roleB": "Grinding or polishing machines, grinding wheels, micrometers, gauge pins, and drawings appear in the occupation's tasks. The important distinction is not owning a tool but learning how its reading or use relates to a specified result.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Environment and physical cost",
+        "roleA": "A production setting may involve handling materials, repetitive hand movements, standing, and attention to machine work. Ask to see the real work area and learn the shift, breaks, handling demands, and training arrangements.",
+        "roleB": "A metalworking setting can involve machinery, handling workpieces, noise, and close visual attention to surfaces and measurements. Ask about standing, material handling, exposure controls, protective equipment, and the actual shift before accepting.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and entry",
+        "roleA": "A relevant entry route can start with an employer willing to teach its component and order system. Compare paid training, supervision, basic measurement expectations, and any prerequisite rather than assuming a degree or a particular certificate is universal.",
+        "roleB": "A candidate can investigate employer training or a machining-related program, with emphasis on drawings and measurement. A course can help build vocabulary, but it does not by itself authorize independent work on a shop's machinery.",
+        "defaultVisible": true
+      },
+      {
+        "id": "quality",
+        "dimension": "Quality checks and responsibility",
+        "roleA": "O*NET includes checking electrical components and recording production or test data among possible tasks. The workplace determines the actual check and who may accept a component; a worker's record is not automatically an approval.",
+        "roleB": "The occupational tasks include measuring workpieces and comparing surfaces and dimensions with specifications. Inspection information can support acceptance, but the job title alone does not confer authority to change a tolerance or approve a deviation.",
+        "defaultVisible": false
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and product cycles",
+        "roleA": "Look for electrical component and equipment production, including employers associated with coils, motors, and transformers. Orders can depend on the products a facility makes; ask how the specific site handles changes in its production schedule.",
+        "roleB": "Look for manufacturing operations and tool or metalworking services that need precision finishing. Ask whether the position works on a narrow family of parts or a changing mix and what happens when incoming orders change.",
+        "defaultVisible": false
+      },
+      {
+        "id": "workflow",
+        "dimension": "What occupies attention",
+        "roleA": "The thread runs from the correct component and materials to a winding or finishing record. Small identification errors can travel with a batch, so the reader should be comfortable comparing an order with the material actually assigned.",
+        "roleB": "The thread runs from the workpiece and drawing to surface and dimensional checks. A useful learning question is how the shop teaches a trainee to interpret a drawing and record a measurement without guessing at a missing requirement.",
+        "defaultVisible": false
+      },
+      {
+        "id": "tradeoff",
+        "dimension": "The reason you might say no",
+        "roleA": "If repeating a defined operation or carefully handling small materials for a shift feels draining, a production assignment may be a poor match even when electrical products interest you. Ask how much task rotation exists at this site.",
+        "roleB": "If sustained attention to small dimensional differences, shop conditions, or responsibility for a costly workpiece feels exhausting, precision metal work may be a poor match. Ask how a beginner gets feedback and what support is available.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A coil order and a gauge-block question",
+    "summary": "A historical winding patent and a NIST gauge-block table supply the source facts. The order, values, roles and approvals below are simulated.",
+    "triggerLabel": "Source and setup: ",
+    "triggerBody": "The patent describes wire between a spool and a flyer. NIST Table 2.1a lists under-one-inch gauge-block length tolerances of ±1 µin for grade 0.5 and ±2 µin for grade 1. Simulated order CW-17 names the spool but omits wire size; a separate simulated gauge-block deviation is +1.5 µin. A must request the missing specification; B must compare the deviation with both grades on paper.",
+    "triggerCaveat": "The historical patent and gauge-block table do not establish a real order, an actual measurement, a tool tolerance or authority to work.",
+    "rows": [
+      {
+        "stage": "A: coil order note",
+        "roleLabel": "Coil winding",
+        "tone": "roleA",
+        "verifiedFacts": "The historical patent describes wire extending between a spool and a flyer. The simulated order leaves wire size blank.",
+        "openGaps": "The actual wire size, complete coil specification, equipment condition and personnel authority are unknown.",
+        "actionAndApproval": "A identifies the missing wire size, requests the specification from its owner and sends the paper note to B."
+      },
+      {
+        "stage": "B: gauge-block comparison",
+        "roleLabel": "Tool grinding",
+        "tone": "roleB",
+        "verifiedFacts": "For a nominal length under one inch, NIST lists ±1 µin for grade 0.5 and ±2 µin for grade 1; +1.5 µin is a simulated deviation.",
+        "openGaps": "The required grade, a real gauge-block measurement and the tool's own tolerance are unknown.",
+        "actionAndApproval": "B retains A's note, compares the simulated deviation with both limits, asks which grade applies and submits both notes to the simulated reviewer."
+      },
+      {
+        "stage": "Review and issue",
+        "roleLabel": "Simulated reviewer and coordinator",
+        "tone": "neutral",
+        "verifiedFacts": "The combined record distinguishes the missing wire size from the paper-only gauge-block comparison.",
+        "openGaps": "Real specifications, equipment condition, required grade and authority remain unknown.",
+        "actionAndApproval": "The reviewer returns the record for correction or approves the paper request; only after that approval may the coordinator approve and send it."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What makes the paper handoff complete?",
+    "recoveryAcceptanceCriteria": "The notes request the missing wire size, correctly compare +1.5 µin against both listed gauge-block limits, leave the required grade open, and record reviewer approval followed by coordinator approval before sending.",
+    "defenseLayerNote": "Paper exercise only: do not energize, wind, assemble, grind, operate, measure or test equipment."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry costs, and the scope of credentials",
+    "summary": "Use national wage distributions to frame a comparison, then put actual offers on the same hourly, schedule, and cost basis. Business registration, an individual credential, and workplace permission are different things.",
+    "salaryHeading": "Compare the distributions and the first five years",
+    "salaryBody": "For 2025, O*NET reports national annual employee wages from BLS at the 10th, 25th, median, 75th, and 90th percentiles. Coil winders, tapers, and finishers: $37,540, $42,050, $48,220, $58,770, and $63,300. Tool grinders, filers, and sharpeners: $35,350, $40,800, $50,060, $62,150, and $77,170. The grinder median and upper percentiles are higher in this national snapshot, while its 10th and 25th percentiles are lower. The overlap is substantial: neither distribution predicts your offer or ranks individuals by experience.\n\nThese are occupational employee estimates of straight-time gross pay, not guaranteed starting salaries, take-home pay, or owner profits. OEWS excludes overtime premium pay, shift differentials and the employer cost of supplementary benefits. They cover the corresponding national occupational categories and do not isolate a single employer, locality, shift, or specialty. Compare base hourly pay and expected paid hours first; then separately list overtime rules, shift differentials, bonuses, benefits, commuting costs, and any unpaid training time. A higher quoted annual figure can be less attractive if it assumes more hours or excludes costs that the other offer covers.\n\nFor a five-year education and cash-flow comparison, make a year-by-year table for each real offer or training route: expected paid hours multiplied by base pay, plus separately documented extras, minus tuition, required equipment, travel, and other route-specific costs. Show any unpaid study period explicitly and state that later raises and employment are assumptions rather than guarantees. For example, if one route requires $4,000 in tuition and three unpaid months while another offers paid training, enter those actual differences before projecting any future wage premium. Do not multiply a national median by five and call the result a personal forecast.",
+    "certs": [
+      {
+        "name": "Employer training and equipment authorization",
+        "officialScope": "O*NET describes occupational tasks and training information; it does not issue a universal individual license for these two job titles or define a particular employer's authorization process.",
+        "workplaceBoundary": "A classroom completion record and permission to work independently are separate. A real employer determines job assignments, instruction, supervision, and the equipment a trainee may use, subject to applicable law.",
+        "verificationTips": "Compare the written training plan, paid hours, assessment method, and who provides feedback. Ask what a beginner is expected to know before the first day and whether any fees are reimbursed.",
+        "officialLinks": [
+          {
+            "label": "O*NET coil occupation",
+            "href": "https://www.onetonline.org/link/summary/51-2021.00"
+          },
+          {
+            "label": "O*NET tool grinding occupation",
+            "href": "https://www.onetonline.org/link/summary/51-4194.00"
+          }
+        ]
+      },
+      {
+        "name": "California electronic and appliance repair businesses",
+        "officialScope": "California's Bureau of Household Goods and Services regulates specified electronic and appliance repair businesses. Its materials address the business and covered repair activity, not every factory employee.",
+        "workplaceBoundary": "Do not turn a business registration into a general individual license requirement for coil winding or precision metal grinding. Industrial manufacturing and the bureau's covered consumer repair activities are different questions.",
+        "verificationTips": "If an actual business will repair covered equipment for customers in California, identify its activities and check the bureau's current requirements. For a factory job, ask the employer about the actual work and training.",
+        "officialLinks": [
+          {
+            "label": "California repair information",
+            "href": "https://bhgs.dca.ca.gov/consumers/ear.shtml"
+          }
+        ]
+      },
+      {
+        "name": "Texas electrical licensing exemptions",
+        "officialScope": "Texas describes exemptions from its electrical licensing law for specified persons and activities, including a limited manufacturer-employee situation involving electrical equipment. The details and conditions matter.",
+        "workplaceBoundary": "An exemption for an authorized manufacturer's employee is not a general exemption for every electrical task or for metal grinders. It also does not establish that a specific employer or assignment falls within it.",
+        "verificationTips": "If the proposed duties include electrical work in Texas, read the current exemption with the actual employer and duties in hand. Do not use a grinder title, a coil title, or this comparison as a licensing determination.",
+        "officialLinks": [
+          {
+            "label": "Texas electrical license exemptions",
+            "href": "https://www.tdlr.texas.gov/electricians/exemptions.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Put two opportunities on the same page",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay and hours",
+        "question": "What is the base hourly rate, normal paid schedule, overtime arrangement, and shift differential?"
+      },
+      {
+        "label": "Training",
+        "question": "Which training hours are paid, what costs fall to the employee, and who checks progress?"
+      },
+      {
+        "label": "Actual work",
+        "question": "Which product or workpiece will a new hire handle, and what proportion of the assignment is production, inspection, or material handling?"
+      },
+      {
+        "label": "Progression",
+        "question": "What documented skills or responsibilities are used in pay reviews, and when is the next review?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate the work you want from the conditions you need",
+    "summary": "Select useful questions in each list independently. This is a conversation aid, not a score or a qualification test.",
+    "skillsHeading": "Skills and activities to explore",
+    "skillsOptions": [
+      {
+        "id": "coil-order",
+        "track": "roleA",
+        "label": "Following a component order",
+        "summary": "You want to connect an electrical component's identity to its specified wire, insulation, and production record.",
+        "interviewQuestions": [
+          "How does a trainee learn to recognize the correct order and material?"
+        ]
+      },
+      {
+        "id": "coil-record",
+        "track": "roleA",
+        "label": "Recording production information",
+        "summary": "You can imagine documenting an assigned operation and asking when information is missing instead of filling in a guess.",
+        "interviewQuestions": [
+          "What does a completed production record contain?"
+        ]
+      },
+      {
+        "id": "drawing",
+        "track": "roleB",
+        "label": "Reading drawings",
+        "summary": "You are interested in connecting a metal workpiece and its surface to dimensions on a drawing.",
+        "interviewQuestions": [
+          "How is drawing reading taught to someone new to this shop?"
+        ]
+      },
+      {
+        "id": "measurement",
+        "track": "roleB",
+        "label": "Understanding measurement",
+        "summary": "You want to understand what a micrometer or gauge reading means in relation to a stated tolerance.",
+        "interviewQuestions": [
+          "Who checks a trainee's measurements and explains an unexpected result?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions to compare",
+    "conditionsOptions": [
+      {
+        "id": "schedule",
+        "label": "Schedule and paid hours",
+        "summary": "A workable shift and reliable paid hours can matter more to your budget than a headline annual figure.",
+        "interviewQuestions": [
+          "What shift and weekly hours are expected, and how is overtime handled?"
+        ]
+      },
+      {
+        "id": "physical",
+        "label": "Physical demands",
+        "summary": "Both jobs can involve standing, handling materials, and close attention, but the actual load and work area differ.",
+        "interviewQuestions": [
+          "Can I see the work area and learn about lifting, posture, breaks, noise, and protective equipment?"
+        ]
+      },
+      {
+        "id": "learning",
+        "label": "Learning support",
+        "summary": "A paid, specific training plan may make an unfamiliar task accessible; vague promises make the first months harder to evaluate.",
+        "interviewQuestions": [
+          "Who trains a beginner and what happens when the trainee encounters an unfamiliar instruction?"
+        ]
+      },
+      {
+        "id": "variety",
+        "label": "Repetition and variety",
+        "summary": "One facility may produce a narrow product range while another handles different orders. Neither pattern follows automatically from a job title.",
+        "interviewQuestions": [
+          "What types of orders does this position handle in a typical week?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would a successful first month look like for a new employee?",
+      "Who reviews the work and how is an incomplete instruction handled?"
+    ],
+    "crossTrackNote": "Both paths reward careful reading and clear records. Interest in one task does not establish readiness to use electrical or grinding equipment.",
+    "offlinePrintHint": "Save or print your selected questions and record the answers beside each offer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: one order, two decisions",
+    "summary": "Choose A or B. Read the source facts and simulated record, then write a note using the four checks for your track. Work on paper only; do not operate, wind, grind, measure or test anything.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Simulated order CW-17: ",
+    "factSummary": "The historical patent describes wire extending between a spool and a flyer in a winding machine. Separately, NIST Table 2.1a lists length-deviation limits for gauge blocks with a nominal length under one inch: grade 0.5, ±1 µin; grade 1, ±2 µin. One µin is one millionth of an inch.\n\nSimulated CW-17 omits wire size; a separate gauge-block record says +1.5 µin, with required grade unknown. No real measurement is claimed. Machine condition, tool tolerance and authority are unknown. A sends a note to B, who adds a comparison. A reviewer may return or approve both; the coordinator approves before sending.",
+    "publicLinks": [
+      {
+        "label": "US4396042A: winding and wire cutting",
+        "href": "https://patents.google.com/patent/US4396042A/en",
+        "note": "Historical design description, not the simulated order."
+      },
+      {
+        "label": "NIST gauge blocks, Table 2.1a, PDF page 14",
+        "href": "https://www.nist.gov/system/files/documents/calibrations/mono180.pdf#page=14",
+        "note": "Use the under-one-inch gauge-block entries; they are not a cutting-tool tolerance."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: resolve the coil-order gap",
+      "instruction": "Choose whether to invent a wire size or request it. Explain your choice, identify the spool-to-flyer relationship, and send your note to B."
+    },
+    "taskB": {
+      "title": "Track B: compare the gauge-block record",
+      "instruction": "Receive A's note. Compare the simulated +1.5 µin with each grade's limit; say what is still needed before choosing a grade. Submit both notes for review."
+    },
+    "rubricTitle": "Check your note",
+    "rubricHeading": "Paper checklist",
+    "rubricPassRule": "Choose one track: include both common checks and both checks for that track.",
+    "rubricItems": [
+      "Common: Separate source facts from simulated order and value; leave actual machine condition and authority unknown.",
+      "Common: Send A to B, then to a reviewer who may return or approve. After reviewer approval, the coordinator separately approves before sending.",
+      "Track A: Identify wire between spool and flyer and request the missing wire size instead of inventing it.",
+      "Track A: Send the coil note to B without claiming production or permission.",
+      "Track B: Compare +1.5 µin correctly: outside grade 0.5's limit and inside grade 1's limit.",
+      "Track B: Ask which grade applies, distinguish a gauge block from a cutting tool and submit both notes without claiming a measurement."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "The historical patent places wire between a spool and flyer. CW-17 is simulated and its wire size is blank, so I request that specification from the information owner instead of selecting a size. I send this coil note to B; no production or permission is implied. The +1.5 µin record is also simulated, while actual equipment condition and authority are unknown. The reviewer may return or approve the combined notes; after reviewer approval, the coordinator separately approves before sending.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "I retain A's coil note. For the simulated under-one-inch gauge block, +1.5 µin exceeds the grade 0.5 limit of ±1 µin but lies within grade 1's ±2 µin limit. I ask which grade the record requires; I cannot choose it or transfer these limits to a cutting tool. No real measurement is claimed. Actual machine condition and authority remain unknown. I submit both notes; the reviewer can return or approve them, followed by coordinator approval before sending."
+  },
+  "tools": {
+    "title": "Choose the next step that fits your question",
+    "summary": "Each tool has a different purpose. You do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "Interest",
+        "tone": "roleA",
+        "title": "Explore work interests",
+        "description": "Use the Holland interest test if you are still deciding which kinds of activities are worth investigating.",
+        "purposeHint": "Start here when your direction is unclear.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Compare",
+        "meta": "Work style",
+        "tone": "roleB",
+        "title": "Consider work activities and conditions",
+        "description": "Use the career test when you want to reflect on work activities, working style, and conditions.",
+        "purposeHint": "Use this when the conditions of work are your main question.",
+        "ctaLabel": "Explore work preferences",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two careers",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Choose two occupations to place their details side by side as your options change.",
+        "purposeHint": "Use this when you have another pair to investigate.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Next action",
+        "tone": "roleB",
+        "title": "Record your questions",
+        "description": "Keep track of the information you want to collect from employers and training providers.",
+        "purposeHint": "Use this before a conversation or application.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Coil Winders, Tapers, and Finishers",
+        "href": "/en/career/jobs/coil-winders-tapers-and-finishers"
+      },
+      {
+        "label": "Tool Grinders, Filers, and Sharpeners",
+        "href": "/en/career/jobs/tool-grinders-filers-and-sharpeners"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the practical difference between these jobs?",
+      "answer": "Choose coil winding to investigate making or finishing wound electrical components; choose tool grinding to investigate shaping, smoothing, or sharpening metal objects. Both involve specifications and potentially machinery, but the workpiece, tools, and checks differ. A coil job can include wire and insulation; a grinding job can involve drawings, grinding wheels, and dimensional checks."
+    },
+    {
+      "id": "pay",
+      "question": "Which job pays more, and how should I compare offers?",
+      "answer": "The 2025 national median was higher for tool grinders, but the wage distributions overlap and the lower percentiles were higher for coil workers. Break each offer into base pay, paid hours, differentials, overtime, benefits, and training costs. For progression, look for written pay grades, skills assessments, review timing, and the actual added responsibilities attached to a raise; no source here proves that one skill alone determines the highest pay. Be cautious of a role advertised as technical training if the paid assignment offers no identifiable learning or feedback. Convert both offers to the same expected hours and subtract tuition and commuting costs before comparing them. Compare opportunities in the same local market at similar experience; ask whether paid instruction includes the core coil production record or the metal workpiece and dimensional check, rather than only peripheral repetition."
+    },
+    {
+      "id": "education",
+      "question": "Do I need a college degree to start?",
+      "answer": "A degree should not be assumed to be a universal requirement for either title. Compare the actual posting and the training route: an employer may teach its own process, while a machining-related program can help a prospective grinder learn drawings and measurement. Check the cost, paid hours, prerequisites, and whether the program connects its teaching to the kind of work you want."
+    },
+    {
+      "id": "license",
+      "question": "Do these titles require the same license in every state?",
+      "answer": "No single nationwide individual license can be inferred from either title. California's repair-business registration and Texas's limited electrical licensing exemptions concern specific activities and people; neither is a general rule for all metal grinders. Identify the state, employer, equipment, and actual duties before deciding which rules apply."
+    },
+    {
+      "id": "physical",
+      "question": "Which job is easier on the body?",
+      "answer": "Neither title alone establishes an easier job. Coil work can involve repeated handling and close attention; precision metal work can involve machinery, workpieces, and sustained attention to measurements. Visit or ask about the actual work area, schedule, lifting, posture, noise controls, breaks, and protective equipment. Your own needs and the specific assignment matter more than a broad label."
+    },
+    {
+      "id": "ai",
+      "question": "How do automation and AI affect these jobs in 2026?",
+      "answer": "Digital tools can assist with structured records, calculations, or displaying instructions where a workplace uses them, but a software output is not proof that an actual coil or metal part meets its specification. A person still needs to connect the correct item and revision to the work, interpret unexpected conditions, and follow the employer's inspection and authorization process. The sources on this page do not establish an adoption rate, replacement percentage, or future job loss for either occupation."
+    },
+    {
+      "id": "transition",
+      "question": "Can experience in one help me move to the other?",
+      "answer": "Careful order reading, documentation, and attention to specifications can give you useful questions for either path. The move still requires learning different materials, equipment, and checks: wire and insulation are not the same as grinding wheels and metalwork dimensions. Ask the prospective employer what training is available rather than treating a job title as equipment authorization."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation-and-wages",
+      "title": "U.S. occupational tasks and employee wages",
+      "links": [
+        {
+          "label": "O*NET: Coil Winders, Tapers, and Finishers",
+          "href": "https://www.onetonline.org/link/summary/51-2021.00",
+          "note": "Occupation 51-2021.00; task descriptions and reported titles, updated 2026."
+        },
+        {
+          "label": "O*NET: Tool Grinders, Filers, and Sharpeners",
+          "href": "https://www.onetonline.org/link/summary/51-4194.00",
+          "note": "Occupation 51-4194.00; task descriptions and reported titles, updated 2026."
+        },
+        {
+          "label": "O*NET: national coil-worker wages",
+          "href": "https://www.onetonline.org/link/localwages/51-2021.00",
+          "note": "2025 BLS wage data; national annual percentiles for the relevant occupational category."
+        },
+        {
+          "label": "O*NET: national tool-grinder wages",
+          "href": "https://www.onetonline.org/link/localwages/51-4194.00",
+          "note": "2025 BLS wage data; national annual percentiles for the relevant occupational category."
+        },
+        {
+          "label": "U.S. patent US4396042A: wire cutting apparatus",
+          "href": "https://patents.google.com/patent/US4396042A/en",
+          "note": "Historical patent description of spool, flyer and cutting arms; no actual order or measurements."
+        },
+        {
+          "label": "BLS May 2025 OEWS survey methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4",
+          "note": "Page 4 defines wage coverage and excluded premium pay, shift differentials and employer supplementary benefits."
+        }
+      ]
+    },
+    {
+      "id": "state-boundaries",
+      "title": "State examples and activity boundaries",
+      "links": [
+        {
+          "label": "California Bureau of Household Goods and Services: electronic and appliance repair",
+          "href": "https://bhgs.dca.ca.gov/consumers/ear.shtml",
+          "note": "Information about the bureau's covered repair businesses; not a universal factory-worker licensing rule."
+        },
+        {
+          "label": "Texas Department of Licensing and Regulation: electrical exemptions",
+          "href": "https://www.tdlr.texas.gov/electricians/exemptions.htm",
+          "note": "Exemptions depend on the stated people and activities; the manufacturer-employee provision is limited."
+        },
+        {
+          "label": "NIST gauge block handbook",
+          "href": "https://www.nist.gov/system/files/documents/calibrations/mono180.pdf#page=14",
+          "note": "PDF page 14 Table 2.1a, under-one-inch length tolerances; not a cutting-tool tolerance."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day paper portfolio",
+    "title": "Build four pieces of evidence for one career conversation",
+    "summary": "Choose one track and produce four paper artifacts from free sources. Do not operate or test equipment; a portfolio does not replace training.",
+    "tracks": [
+      {
+        "id": "coil",
+        "title": "Track A: coil production",
+        "badge": "Component work",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the work-order review task at https://www.onetonline.org/link/summary/51-2021.00. Prepare a paper material-pick sheet for simulated order A1: the order specifies spool W-12 and insulation I-4; stock lists W-12, W-21, I-4 and I-9. Select W-12 and I-4 for the paper record; mark W-21 and I-9 as not specified. Check selected IDs. Identifiers are simulated; do not handle materials."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read Figure 2 and its description at https://patents.google.com/patent/US20190006901A1/en. Create a simulated component-identification sheet for record A2 listing coil 112, stator tooth 114 and housing 102, with one source-supported relationship and one blank field for the actual order's part identification. Verify the numbers and request the identity; do not assemble equipment."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the coil occupation tasks at https://www.onetonline.org/link/summary/51-2021.00. Draft a paper production-quantity handoff for simulated order A3: 18 requested, 7 recorded complete, 3 recorded as needing review and the rest not yet recorded. Calculate 8 unrecorded, keep the 3 separate from accepted output, and ask the record owner for their disposition. Check 7 + 3 + 8 = 18; do not claim real production or a defect diagnosis."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the motor-repair record discussion on PDF page 57 of https://www.energy.gov/sites/default/files/2014/04/f15/amo_motors_handbook_web.pdf#page=57. For simulated A4, an older repair note records 10 turns and pattern P1; a later note records 9 turns and P1. Neither identifies an approved revision. Mark the turn count as conflicting and the pattern as matching; ask the record owner which count and revision are authoritative. Include both notes; do not repair equipment."
+          }
+        ]
+      },
+      {
+        "id": "grinding",
+        "title": "Track B: precision metal work",
+        "badge": "Workpiece and measurement",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read https://www.onetonline.org/link/summary/51-4194.00. Prepare a simulated tool-job intake for B1: a cutting tool is named, the drawing revision is missing and the requested quantity is 6. Record the missing revision and request it before making a paper comparison; check the quantity stays 6 and cite a relevant listed task. Do not handle a tool or assume a tolerance."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the workpiece inspection task at https://www.onetonline.org/link/details/51-4194.00. Make a paper exception sheet for simulated parts B21, B22 and B23. The simulated drawing calls for a surface with no visible scratches; recorded observations are B21: none reported, B22: scratch reported, and B23: observation missing. Mark B21 as matching the recorded criterion, B22 as an exception and B23 as unverified; request clarification or recheck of B22 and B23. Include each ID once. These are simulated records; do not handle, inspect or grind a part."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the wheel-selection task at https://www.onetonline.org/link/details/51-4194.00. Simulated job B3 specifies three WX-2 wheels; stock lists two WX-2 and four WX-1. Prepare a paper requisition for one WX-2. Do not substitute WX-1 without authorization. Check 2 + 1 = 3 and match codes. Do not handle, mount or operate wheels."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the tool-grinder tasks at https://www.onetonline.org/link/details/51-4194.00. Prepare a simulated drawing-change handoff for B4: original tolerance ±0.002 inch, requested tolerance ±0.001 inch, approval field blank. Show that the proposed tolerance is narrower by 0.001 inch in each direction, retain the original as the only recorded value and request the authorized decision. Do not declare approval, measure or grind."
+          }
+        ]
+      }
+    ]
+  }
+}

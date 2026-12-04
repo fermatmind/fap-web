@@ -1,0 +1,618 @@
+{
+  "pairId": "endoscopy-technicians-vs-pharmacy-technicians",
+  "locale": "en",
+  "title": "Endoscopy Technicians vs. Pharmacy Technicians: Work, Pay, and Training",
+  "shortTitle": "Endoscopy Technicians vs. Pharmacy Technicians",
+  "description": "Compare endoscopy and pharmacy technician work, pay evidence, U.S. qualifications and two practical paper exercises.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A procedure team needs an endoscope and room ready; elsewhere, a pharmacy needs an ordered medication prepared for a pharmacist's review. An endoscopy technician works around equipment, procedure support and, in assigned roles, reprocessing. A pharmacy technician supports prescription and inventory work under pharmacist direction. Pick the first if you want to work with instruments and procedural readiness; investigate the second if you prefer medication records, quantities and a supervised pharmacy workflow. Hospitals, outpatient procedure centers and community pharmacies organize tasks differently, so read the actual posting before choosing a program.",
+    "roleA": {
+      "badgeTitle": "Endoscopy technician",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Endoscopy technician, endoscope reprocessing technician",
+      "keywords": "Procedure-room setup, flexible endoscopes, readiness records"
+    },
+    "roleB": {
+      "badgeTitle": "Pharmacy technician",
+      "riasecLabel": "Holland CRS",
+      "aliases": "Pharmacy technician, certified pharmacy technician",
+      "keywords": "Prescription records, inventory, pharmacist supervision"
+    },
+    "interviewBoundaryTitle": "What will I actually hand over?",
+    "interviewBoundaryQuestions": [
+      "Will my endoscopy shift involve room setup, assisting a procedure, equipment reprocessing, or a combination, and who checks my work?",
+      "Will I enter prescriptions, prepare stock, handle insurance questions or work in a hospital pharmacy, and which checks remain with a pharmacist?"
+    ],
+    "riasecBoundaryNote": "The Holland badges use the top three dimensions in FermatMind’s role vectors. The independent interest codes are RCI for endoscopy and CR for pharmacy. Interest is a prompt for exploration, not proof of training, competence or legal eligibility."
+  },
+  "topology": {
+    "title": "Two routes to readiness",
+    "summary": "These occupations can both support a patient’s care but do not necessarily work in the same department or hand work directly to each other. This diagram describes two separate workflows. Confirm the designated reviewer and local policy for each workplace.",
+    "ariaLabel": "Separate endoscopy and pharmacy readiness workflows",
+    "leftZoneTitle": "Endoscopy support",
+    "leftSteps": [
+      {
+        "title": "Prepare",
+        "detail": "Check assigned room, equipment and supplies."
+      },
+      {
+        "title": "Assist",
+        "detail": "Support the authorized procedure team within the job scope."
+      },
+      {
+        "title": "Record",
+        "detail": "Document and route reprocessing or readiness status to the designated lead."
+      }
+    ],
+    "centerZoneTitle": "Patient-care service",
+    "upperBridge": {
+      "title": "Equipment status",
+      "line1": "Readiness record",
+      "line2": "Processing lead review"
+    },
+    "lowerBridge": {
+      "title": "Medication status",
+      "line1": "Preparation record",
+      "line2": "Pharmacist review"
+    },
+    "rightZoneTitle": "Pharmacy support",
+    "rightSteps": [
+      {
+        "title": "Receive",
+        "detail": "Enter or organize an authorized prescription request."
+      },
+      {
+        "title": "Prepare",
+        "detail": "Complete assigned technical tasks under pharmacist direction."
+      },
+      {
+        "title": "Review",
+        "detail": "Route required checks to the pharmacist and record the outcome."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would do",
+    "summary": "A title alone does not tell you how a shift is divided. Look for the artifact you are expected to leave and the person who reviews it.",
+    "roleAColumn": "Endoscopy technician",
+    "roleBColumn": "Pharmacy technician",
+    "expandButtonLabel": "Show 3 more: Entry, skills and training costs",
+    "collapseButtonLabel": "Hide entry, skills and training costs",
+    "rows": [
+      {
+        "id": "deliverables",
+        "dimension": "Deliverables",
+        "roleA": "Prepare the room and equipment for an endoscopy team; an assigned reprocessing role can leave a record of instrument handling and unresolved status. A readiness record is useful only when the next person can identify the device, the stage and the missing evidence.",
+        "roleB": "Enter or process prescription information, prepare or label medication as permitted, and maintain inventory records. The output supports pharmacist review; technical preparation is not the same decision as authorizing dispensing.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Workplaces and tracks",
+        "roleA": "Look at hospitals and outpatient procedure facilities. A role can concentrate on room turnover and direct procedural support, on reprocessing, or on both. The posting should tell you which team owns each stage.",
+        "roleB": "Community pharmacies and hospitals offer different workflows. A retail job may involve customers, insurance and pickup; a hospital job may involve pharmacy inventory or medication distribution. Ask which tasks a new employee actually performs.",
+        "defaultVisible": true
+      },
+      {
+        "id": "workflow",
+        "dimension": "Review and handoff",
+        "roleA": "The assigned technician records the observed equipment status and routes uncertainty to the processing or procedure lead under facility policy. A missing record should not be converted into a completed reprocessing step.",
+        "roleB": "The technician works under pharmacist supervision. In the California hospital self-assessment, authorized nonpharmacist filling and documented pharmacist checking are separate items. The facility uses its own process for unresolved work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Environment and tradeoffs",
+        "roleA": "Expect physical equipment handling, procedural schedules and infection-prevention routines in an assigned endoscopy setting. Ask about standing, moving supplies, personal protective equipment and whether calls or weekend coverage are part of this specific role.",
+        "roleB": "Expect detailed screen and label work, interruptions and sustained attention to quantities and records. A customer-facing pharmacy can bring queues and difficult conversations; a hospital schedule can include evenings or weekends. Check the actual rotation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Flexible endoscopes, leak-testing equipment, cleaning and high-level disinfection workflows, device instructions for use and reprocessing logs are relevant where assigned. Manufacturer instructions and local policy govern the real process; this page is not a procedure manual.",
+        "roleB": "Prescription software, labels, stock records and medication packages support technical workflow. The pharmacist and facility determine how discrepancies are resolved. A screen that flags an item does not itself perform a professional check.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and switching",
+        "roleA": "Training depends on the job and facility. For a reprocessing assignment, ask how supervised training, demonstrated competency and equipment-specific instruction are documented. HSPA CER is a reprocessing credential, not a blanket state license.",
+        "roleB": "BLS lists a high school diploma or equivalent as typical entry education, with training and state rules varying. California licenses pharmacy technicians; Texas has separate trainee and registered technician routes. Verify your status before starting regulated work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "Skills and movement",
+        "roleA": "A starter can build knowledge of equipment identification, infection prevention, accurate documentation and escalation. An endoscopy support position is not identical to a sterile processing position. Compare assignments before counting experience toward a credential.",
+        "roleB": "A starter can develop accurate data entry, inventory control and clear escalation under supervision. A senior or specialty title may add duties or training, but neither a title nor a certification automatically expands the scope set by law and the employer.",
+        "defaultVisible": false
+      },
+      {
+        "id": "cost",
+        "dimension": "Training cost and time",
+        "roleA": "Compare course fees, supplies, commuting and whether the employer provides paid orientation and supervised experience. If a credential requires hands-on experience, a paper portfolio or a paid course alone cannot substitute for the required work.",
+        "roleB": "Compare tuition after grants, exam and registration fees, and the date paid work can actually start. A Texas trainee registration can support work during approved training, but it expires after two years and cannot be renewed. Compare the fifth-year cash position only using your own offer, costs and actual work dates.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A missing status in two separate departments",
+    "summary": "This simulation compares how two records are escalated; it does not imply that endoscopy and pharmacy technicians hand off to each other. Both departments support patient care, but their records and reviewers are distinct.",
+    "triggerLabel": "What arrives: ",
+    "triggerBody": "An endoscope record shows a missing processing entry. Separately, a pharmacy record contains a preparation entry but no available documentation of the pharmacist check.",
+    "triggerCaveat": "The designated processing lead and supervising pharmacist are assigned for this exercise. Real facilities specify their own authorizations and procedures.",
+    "rows": [
+      {
+        "stage": "Equipment record",
+        "roleLabel": "Endoscopy technician",
+        "tone": "roleA",
+        "verifiedFacts": "The device and the completed record entries can be identified.",
+        "openGaps": "The missing entry and the required evidence are unresolved.",
+        "actionAndApproval": "The technician reports the gap to the processing lead, who determines the next authorized step under policy."
+      },
+      {
+        "stage": "Medication record",
+        "roleLabel": "Pharmacy technician",
+        "tone": "roleB",
+        "verifiedFacts": "The packet contains the preparation entry.",
+        "openGaps": "The pharmacist check is not documented in the packet.",
+        "actionAndApproval": "The technician routes the discrepancy to the supervising pharmacist; the technician does not infer verification."
+      },
+      {
+        "stage": "Close the records",
+        "roleLabel": "Designated reviewers",
+        "tone": "roleB",
+        "verifiedFacts": "Each team has its own record and open question.",
+        "openGaps": "The necessary evidence and the facility’s actual disposition remain to be confirmed.",
+        "actionAndApproval": "Each designated reviewer determines the disposition within the facility process; document the evidence and the owner independently."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes the paperwork question",
+    "recoveryAcceptanceCriteria": "Each record identifies the item, the missing evidence, the reviewer and the documented disposition. Any clinical or dispensing decision remains with the person authorized under the actual facility process. A completed paper exercise does not establish that equipment or medication is safe to use.",
+    "defenseLayerNote": "FDA describes reusable-device reprocessing as a multistep process governed by device labeling. California’s hospital pharmacy form separately addresses staff supervision and pharmacist checks. Neither form establishes that the two departments have a direct handoff."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualifications in the United States",
+    "summary": "A national wage table is a distribution of employees, not a starting offer. For endoscopy, the available occupational mapping is broader than the job itself.",
+    "salaryHeading": "What the data can and cannot compare",
+    "salaryBody": "The 2025 national pharmacy technician annual wage percentiles, reported by O*NET from BLS OEWS for SOC 29-2052, are $36,020 / $37,850 / $45,750 / $49,990 / $61,040 at the 10th, 25th, 50th, 75th and 90th percentiles. The 90th percentile exceeds the 25th by more than $23,000 within pharmacy, but neither threshold is an individual starting offer. Endoscopy technicians map to the residual Healthcare Support Workers, All Other group, SOC 31-9099, whose national median is $48,430. That broader group is not an endoscopy-specific wage, so subtracting it from the pharmacy median does not measure a pay gap between these jobs. In the same 2025 data, California and Texas pharmacy technician medians are $55,110 and $45,900; the residual-group medians are $49,130 and $45,250 respectively. The state residual figures also include other occupations. These annual figures cover OEWS wage-and-salary employees and exclude overtime premiums and employer-paid benefits. O*NET presents the BLS figures; the original BLS state HTML tables were not directly accessible during this review.\n\nAn employee offer may combine a base hourly rate with shift premiums, overtime when earned, benefits and a possible credential or specialty differential. The terms depend on the employer and written agreement. An endoscopy posting might value room support, equipment processing or call coverage differently; a pharmacy posting can attach different duties to community, hospital or specialty work. These are questions about an employer’s pay grade, not proof that one task produces a higher lifetime ceiling. A training program can involve tuition, fees and time before paid employment; an employer-led route can instead include paid orientation and other conditions.\n\nCompare offers in the same labor market, at a similar responsibility level and over the same paid hours. Calculate guaranteed hourly cash first, then show expected shift premium, overtime, health coverage and retirement contributions separately. Subtract tuition, exam fees, transport and unpaid training from the relevant period. For a five-year picture, write down each actual paid start date and realistic wage assumptions rather than treating the national median as a promised raise. Check whether the position develops substantive reprocessing or prescription workflow skills instead of leaving you indefinitely on supply handling or repetitive clerical tasks.",
+    "certs": [
+      {
+        "name": "State pharmacy authorization",
+        "officialScope": "California requires a pharmacy technician license and lists several education, training or approved certification routes under its law. Texas distinguishes pharmacy technician trainee registration from registered technician status. The Texas trainee registration is issued once, lasts up to two years and cannot be renewed.",
+        "workplaceBoundary": "A certification exam, a state-issued credential and pharmacist supervision are different things. Texas requires an active registration before working; passing a test alone is not that registration.",
+        "verificationTips": "Read the current state board application, eligibility, fees and processing requirements before paying for a course.",
+        "officialLinks": [
+          {
+            "label": "California pharmacy technician license",
+            "href": "https://www.pharmacy.ca.gov/applicants/tch.shtml"
+          },
+          {
+            "label": "California Pharmacy Lawbook, section 4202",
+            "href": "https://pharmacy.ca.gov/laws_regs/lawbook.pdf#page=261"
+          },
+          {
+            "label": "Texas technician and trainee registration",
+            "href": "https://www.pharmacy.texas.gov/applicants/tech-and-trainee.asp"
+          }
+        ]
+      },
+      {
+        "name": "Certified Endoscope Reprocessor",
+        "officialScope": "HSPA describes CER as a standalone endoscope-reprocessing credential requiring an exam and three months of hands-on experience. CRCST is not a prerequisite for the CER application.",
+        "workplaceBoundary": "It is a professional certification, not proof of a universal state license or employer approval. A facility still trains and verifies competency for its devices and assigned work.",
+        "verificationTips": "Check whether the employer values CER, how supervised hours are documented, and when the experience requirement must be met.",
+        "officialLinks": [
+          {
+            "label": "HSPA Certified Endoscope Reprocessor",
+            "href": "https://myhspa.org/certification/certification-overview/certified-endoscope-reprocessor-cer/"
+          }
+        ]
+      },
+      {
+        "name": "Facility training and individual authority",
+        "officialScope": "CDC and FDA materials address safe reprocessing and device-specific instructions. California and Texas have facility oversight, but the evidence reviewed here does not establish a complete individual endoscopy technician licensing rule for either state.",
+        "workplaceBoundary": "A facility’s license, an employee credential and permission to perform a specific task are separate. Do not assume either that a particular license exists or that no requirement applies.",
+        "verificationTips": "Ask the facility and relevant state regulator about the actual role, facility type and current requirements.",
+        "officialLinks": [
+          {
+            "label": "CDC flexible endoscope sample audit, page 1",
+            "href": "https://stacks.cdc.gov/view/cdc/182184/cdc_182184_DS1.pdf"
+          },
+          {
+            "label": "FDA reprocessing reusable medical devices",
+            "href": "https://www.fda.gov/medical-devices/products-and-medical-procedures/reprocessing-reusable-medical-devices"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Four offer details to verify",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Cash and premiums",
+        "question": "What is guaranteed per hour and which differentials, overtime or call payments depend on actual shifts?"
+      },
+      {
+        "label": "Level and raises",
+        "question": "Which training, credential or verified responsibility enters the employer’s pay grade?"
+      },
+      {
+        "label": "First substantive assignment",
+        "question": "When will a new hire work with a real readiness record or supervised prescription workflow, beyond stock and errands?"
+      },
+      {
+        "label": "Training costs",
+        "question": "Which fees, travel, training hours and renewals are paid, reimbursed or borne by the employee?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a 30-day paper work sample",
+    "summary": "Choose one track. Use the linked public sources or saved copies and invented records. Each week produces an artifact that another reader can check. This is career exploration, not clinical practice, pharmacy work or a substitute for supervised experience.",
+    "tracks": [
+      {
+        "id": "endoscopy",
+        "title": "Endoscopy readiness",
+        "badge": "Equipment track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "process map. Input: CDC HICPAC sample audit, pages 1–3. Produce a one-page map of the audit's named stages, with page references. Check: every stage appears once in the source's order and no audit item is labeled a demonstrated skill."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "documentation design. Input: CDC audit and its Yes / No / Comments-Action columns. Design a blank handoff sheet for a simulated E-4 with a source field, open item, responsible reviewer and review date. Check: distinguish observed, not observed and unknown; a blank field cannot automatically become Yes."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "standards comparison. Input: California CDPH high-level disinfection observation, May 2026. Make a two-column index of three observation items and their locations, plus a column for device-specific manufacturer instructions to obtain from a facility. Check: every entry is traceable; no invented device setting or exposure time appears."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "decision memo. Input: your process map and documentation sheet, the O*NET endoscopy technician task profile, and HSPA CER eligibility. Write one page comparing the profile’s procedure-support and reprocessing-related duties, citing the specific task descriptions. Check: list one paper artifact, one reviewer and one education question; distinguish the credential’s hands-on experience from this paper exercise."
+          }
+        ]
+      },
+      {
+        "id": "pharmacy",
+        "title": "Pharmacy workflow",
+        "badge": "Medication track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "role boundary map. Input: BLS Pharmacy Technicians. Draw a one-page pathway from receipt of a request to technical preparation and pharmacist review. Check: identify at least three technical activities and one pharmacist responsibility without claiming a technician can independently dispense."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "eligibility comparison. Input: California technician licensing, California lawbook §4202 and Texas technician and trainee. Make two columns listing the jurisdiction, the authority, one entry pathway and the next official check. Check: do not confuse a certification with an issued state license or registration; mark Texas trainee's nonrenewable two-year limit."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "self-assessment index. Input: California hospital pharmacy self-assessment, introduction and page 9. Create an index of items 4.4 and 4.5, response columns and the pharmacist-in-charge's responsibility. Check: cite exact page and retain Yes, No, N/A and Corrective Action Plan as separate fields. Do not complete an actual facility assessment."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "offer comparison. Input: O*NET pharmacy wages and two invented written offers. Create a comparison sheet for hourly base, guaranteed paid hours, training cost, benefits and shift premium. Check: the wage table is 2025 and population-level; both offers use the same assumed time period, and the calculation keeps uncertain premiums separate."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate your skills from your working conditions",
+    "summary": "Choose the skills you want to practice and the conditions you can accept independently. Neither list scores your suitability or predicts whether a facility will hire you. Bring your selections to a discussion about a real opening.",
+    "skillsHeading": "Skills to develop",
+    "skillsOptions": [
+      {
+        "id": "equipment",
+        "track": "roleA",
+        "label": "Track an equipment status",
+        "summary": "Identify a flexible endoscope and distinguish a documented observation from an unanswered processing question.",
+        "interviewQuestions": [
+          "What does a useful equipment handoff record look like in this department?"
+        ]
+      },
+      {
+        "id": "infection",
+        "track": "roleA",
+        "label": "Learn infection-prevention routines",
+        "summary": "Connect an assigned task with device instructions, facility training and the person who verifies competence.",
+        "interviewQuestions": [
+          "How do you document initial and ongoing competency for the devices I would encounter?"
+        ]
+      },
+      {
+        "id": "prescription",
+        "track": "roleB",
+        "label": "Work accurately with prescription records",
+        "summary": "Practice separating the information received, the technical work performed and the check that requires pharmacist review.",
+        "interviewQuestions": [
+          "Which supervised tasks will I learn first and who checks them?"
+        ]
+      },
+      {
+        "id": "inventory",
+        "track": "roleB",
+        "label": "Explain an inventory discrepancy",
+        "summary": "Record the item, known quantity and missing evidence clearly enough for the next person to resolve it.",
+        "interviewQuestions": [
+          "How does the team escalate an inventory or prescription mismatch?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to compare",
+    "conditionsOptions": [
+      {
+        "id": "physical",
+        "track": "roleA",
+        "label": "Procedure and processing environment",
+        "summary": "Compare standing, equipment movement, protective equipment and the division between room and reprocessing work.",
+        "interviewQuestions": [
+          "What does a full shift look like, including room setup and reprocessing?"
+        ]
+      },
+      {
+        "id": "schedule-a",
+        "track": "roleA",
+        "label": "Procedure schedule and call",
+        "summary": "See whether the specific position requires early starts, weekend coverage or call and how each is paid.",
+        "interviewQuestions": [
+          "What did the last published schedule and call rotation look like?"
+        ]
+      },
+      {
+        "id": "interruptions",
+        "track": "roleB",
+        "label": "Queues and interruptions",
+        "summary": "A community pharmacy can combine customer questions and technical work. Consider whether frequent changes of focus fit you.",
+        "interviewQuestions": [
+          "How are phones, customer pickup and prescription work divided among staff?"
+        ]
+      },
+      {
+        "id": "schedule-b",
+        "track": "roleB",
+        "label": "Pharmacy hours",
+        "summary": "Check shifts, paid breaks and staffing across evenings or weekends rather than assuming the hours from a job title.",
+        "interviewQuestions": [
+          "Which shifts are guaranteed and how are schedule changes communicated?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring one posting and ask which deliverable, reviewer, paid training and working condition it includes."
+    ],
+    "crossTrackNote": "You can like detailed documentation in both fields while preferring only one environment. Keep skill development separate from schedule and physical conditions.",
+    "offlinePrintHint": "Save the questions to compare two actual openings."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a readiness record in five minutes",
+    "summary": "Choose one track and write a paper handoff. The two records describe separate service lines, not a required handoff between occupations. This is a simulation for career exploration, not a clinical instruction, official self-assessment or authorization to work.",
+    "publicLinksHeading": "Public source documents: ",
+    "publicLinks": [
+      {
+        "label": "CDC flexible endoscope sample audit, page 1",
+        "href": "https://stacks.cdc.gov/view/cdc/182184/cdc_182184_DS1.pdf"
+      },
+      {
+        "label": "California hospital pharmacy self-assessment, page 9",
+        "href": "https://www.pharmacy.ca.gov/forms/self_assess_hospital.pdf"
+      }
+    ],
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Offline exercise materials: ",
+    "factSummary": "CDC’s sample audit, page 1 of 3, uses Yes, No and Comments/Action for observations including precleaning and leak testing if indicated. California’s hospital pharmacy self-assessment, page 9 of 23, uses Yes, No, N/A and Corrective Action Plan for staff supervision and pharmacist checks. Its introduction assigns that self-assessment to the pharmacist-in-charge.\n\nSimulation: Equipment record E-4 confirms point-of-use precleaning. Leak testing is not documented; whether it was indicated is unknown. The designated processing lead decides the next step under local policy. Separately, hospital pharmacy record P-4 says an authorized nonpharmacist filled a prescription; no pharmacist-check documentation is available in the packet. The supervising pharmacist reviews the discrepancy; the pharmacist-in-charge owns the official self-assessment.",
+    "taskA": {
+      "title": "Track A: equipment note",
+      "instruction": "Write to the processing lead. Separate the documented precleaning from the missing leak-test entry, and identify the question to resolve before closing the record."
+    },
+    "taskB": {
+      "title": "Track B: pharmacy note",
+      "instruction": "Write to the supervising pharmacist. Separate filling from the missing pharmacist-check documentation, and identify the owner of the official self-assessment."
+    },
+    "rubricTitle": "Compare your note with the sample",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Use both shared checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Both: Identify the record and separate a documented fact from a missing fact.",
+      "Both: Name the reviewer and do not claim readiness from missing evidence.",
+      "Track A: State that whether a leak test was indicated is unknown.",
+      "Track A: Retain precleaning as the documented observation.",
+      "Track B: Separate filling from pharmacist checking and documentation.",
+      "Track B: Distinguish the supervising pharmacist from the pharmacist-in-charge’s self-assessment responsibility."
+    ],
+    "sampleAnswerALabel": "Sample A answer: ",
+    "sampleAnswerA": "E-4 documents point-of-use precleaning, but the leak-test field has no entry. I cannot tell from this packet whether a leak test was indicated, whether it occurred, or whether the device is ready for use. I would send the record to the designated processing lead to establish what the device instructions and local process require and obtain the missing status. The documented precleaning remains a separate observation; a blank entry cannot be turned into a pass.",
+    "sampleAnswerBLabel": "Sample B answer: ",
+    "sampleAnswerB": "P-4 records filling by an authorized nonpharmacist, but the packet contains no pharmacist-check documentation. I would flag that gap to the supervising pharmacist and would not infer a completed check or clearance from the filling entry. The pharmacist-in-charge owns the official hospital self-assessment; my note supplies a fact for that person's review rather than marking the facility compliant. The reviewer can determine what documentation exists and what further action is needed under the facility's process."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Pick the tool for the question you have now. You do not need to take both tests.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore the activities that interest you across six dimensions.",
+        "purposeHint": "Use this when you are still deciding which work to explore.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Consider work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on the work activities and conditions that matter to you.",
+        "purposeHint": "Use this when work style and conditions are your main question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Place another pair of career profiles side by side.",
+        "purposeHint": "Use this if another occupation is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record your actions",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Prepare for a conversation",
+        "description": "Record your questions and next actions for a real employer or training program.",
+        "purposeHint": "Use this once you know what you want to verify.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual profiles",
+    "profileLinks": [
+      {
+        "label": "Endoscopy Technicians",
+        "href": "/en/career/jobs/endoscopy-technicians"
+      },
+      {
+        "label": "Pharmacy Technicians",
+        "href": "/en/career/jobs/pharmacy-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "Which job pays more and how should I evaluate an offer?",
+      "answer": "The available 2025 figures cannot establish which of these two jobs pays more because the endoscopy figure includes a residual group of other healthcare support occupations. Compare same-market offers by guaranteed base rate and expected paid hours, with night or weekend premiums, overtime, bonuses and benefits separately. Find out whether device processing, a pharmacy specialty, a credential or a lead assignment changes the employer’s grade; that is a concrete pay question, not a proven cause of a higher ceiling. Check that a first job includes supervised access to core work rather than only supply movement or paperwork. Finally subtract tuition, travel and renewal costs from each offer’s comparable period, and make a second calculation without uncertain extra shifts."
+    },
+    {
+      "id": "start",
+      "question": "Which path lets me start earning sooner?",
+      "answer": "A paid training offer may start earnings before a full-time course ends, but the start date depends on the employer and the state authorization. California pharmacy applicants must meet its license requirements; Texas offers a trainee registration for people without the listed national certifications while they complete approved training. For endoscopy, ask whether orientation is paid and whether the actual role includes supervised reprocessing experience. Compare net tuition after grants, borrowing, transport and exam costs with confirmed paid hours. Estimate five years using your own dates and written wage terms; neither occupational median predicts your personal progression."
+    },
+    {
+      "id": "endoscopy",
+      "question": "Does an endoscopy technician independently perform the procedure?",
+      "answer": "No: the occupation supports the procedure team and its assigned equipment workflow. The specific mix of room preparation, assisting and reprocessing depends on the job. Ask who leads the procedure, what the technician may do, and how an unresolved equipment status is escalated. FDA’s device guidance concerns reprocessing instructions and does not authorize a technician to make clinical decisions independently."
+    },
+    {
+      "id": "state",
+      "question": "Does certification replace a state pharmacy credential?",
+      "answer": "No. California licensure and Texas registration are state processes, while PTCB, ExCPT and CER are credentials with their own purposes. California lists multiple eligibility routes for the pharmacy technician license. Texas has a once-only, nonrenewable trainee route and a separate registered technician route, including certification requirements. Verify the board’s current requirements and the status of your application before work. This evidence does not establish a complete individual endoscopy licensing rule for California or Texas; check the facility role and regulator rather than assuming either a mandate or an exemption."
+    },
+    {
+      "id": "switch",
+      "question": "Can I move from endoscopy support into pharmacy?",
+      "answer": "Yes, but changing departments does not transfer legal authorization or training automatically. Your recordkeeping, teamwork and escalation experience can help you describe transferable skills. You still need pharmacy-specific training, any state license or registration and a pharmacist-supervised role. Moving the other way calls for facility training and any qualifications for the actual endoscopy or reprocessing assignment. Ask a prospective employer how it documents competence on its devices."
+    },
+    {
+      "id": "work",
+      "question": "Which role has more patient contact?",
+      "answer": "It depends on the specific job: endoscopy support can involve the procedure team and patients, while a community pharmacy can involve customers at a counter. Reprocessing or hospital pharmacy assignments may have a different mix. Ask for a breakdown of the last shift, including direct contact, documentation, preparation and interruptions. A single posting cannot establish how often every worker in either occupation meets patients."
+    },
+    {
+      "id": "automation",
+      "question": "What can software or AI do in 2026?",
+      "answer": "A digital checklist can collect instrument-status entries, while pharmacy software can organize prescription and inventory information or flag an item for attention. A flag does not confirm that an instrument was correctly reprocessed or that a pharmacist completed a check. The assigned person must verify the source record, identify missing evidence and escalate according to the facility process; professional decisions remain with the authorized clinician or pharmacist. These workflow boundaries do not estimate job replacement rates or prove that a particular AI product is used in every workplace."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-and-pay",
+      "title": "Occupations and May 2025 wages",
+      "links": [
+        {
+          "label": "O*NET endoscopy technicians",
+          "href": "https://www.onetonline.org/link/summary/31-9099.02"
+        },
+        {
+          "label": "O*NET pharmacy technicians",
+          "href": "https://www.onetonline.org/link/summary/29-2052.00"
+        },
+        {
+          "label": "BLS pharmacy technician handbook",
+          "href": "https://www.bls.gov/ooh/healthcare/pharmacy-technicians.htm"
+        },
+        {
+          "label": "O*NET BLS pharmacy wages: California",
+          "href": "https://www.onetonline.org/link/localwages/29-2052.00?st=CA"
+        },
+        {
+          "label": "O*NET BLS pharmacy wages: Texas",
+          "href": "https://www.onetonline.org/link/localwages/29-2052.00?st=TX"
+        },
+        {
+          "label": "O*NET BLS residual healthcare support: California",
+          "href": "https://www.onetonline.org/link/localwages/31-9099.00?st=CA"
+        },
+        {
+          "label": "O*NET BLS residual healthcare support: Texas",
+          "href": "https://www.onetonline.org/link/localwages/31-9099.02?st=TX"
+        },
+        {
+          "label": "BLS OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "forms-and-training",
+      "title": "Public forms, qualifications and device guidance",
+      "links": [
+        {
+          "label": "CDC flexible endoscope sample audit, page 1",
+          "href": "https://stacks.cdc.gov/view/cdc/182184/cdc_182184_DS1.pdf"
+        },
+        {
+          "label": "California hospital pharmacy self-assessment, page 9",
+          "href": "https://www.pharmacy.ca.gov/forms/self_assess_hospital.pdf"
+        },
+        {
+          "label": "California pharmacy technician license",
+          "href": "https://www.pharmacy.ca.gov/applicants/tch.shtml"
+        },
+        {
+          "label": "California Pharmacy Lawbook, section 4202",
+          "href": "https://pharmacy.ca.gov/laws_regs/lawbook.pdf#page=261"
+        },
+        {
+          "label": "Texas technician and trainee registration",
+          "href": "https://www.pharmacy.texas.gov/applicants/tech-and-trainee.asp"
+        },
+        {
+          "label": "HSPA Certified Endoscope Reprocessor",
+          "href": "https://myhspa.org/certification/certification-overview/certified-endoscope-reprocessor-cer/"
+        },
+        {
+          "label": "FDA reprocessing reusable medical devices",
+          "href": "https://www.fda.gov/medical-devices/products-and-medical-procedures/reprocessing-reusable-medical-devices"
+        },
+        {
+          "label": "California high-level disinfection observation",
+          "href": "https://www.cdph.ca.gov/Programs/CHCQ/HAI/CDPH%20Document%20Library/AdherenceMonitoring_High-LevelDisinfection.pdf"
+        }
+      ]
+    }
+  ]
+}

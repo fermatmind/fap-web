@@ -1,0 +1,616 @@
+{
+  "hero": {
+    "directAnswer": "An outpatient clinic receives a request for an appointment time and professional notes, but the receiving address is unverified. The mental health counselor works with behavioral health concerns, while the speech-language pathologist works with communication and swallowing. Both must protect confidential records and follow the clinic's release process. The counselor may own the behavioral health record and a coordination request. The speech-language pathologist may own the communication service record and the next administrative handoff for an assigned evaluation. Compare which discipline you want to train in and what type of documentation, supervision and caseload you can sustain.",
+    "roleA": {
+      "badgeTitle": "Mental Health Counselor",
+      "riasecLabel": "Holland SIC",
+      "aliases": "Mental Health Therapist, Licensed Mental Health Counselor",
+      "keywords": "Behavioral health, counseling record, supervision"
+    },
+    "roleB": {
+      "badgeTitle": "Speech-Language Pathologist",
+      "riasecLabel": "Holland SIC",
+      "aliases": "Speech Therapist, Speech-Language Pathologist",
+      "keywords": "Communication, evaluation record, service coordination"
+    },
+    "interviewBoundaryTitle": "Ask who can supervise and approve your work",
+    "interviewBoundaryQuestions": [
+      "Which credential or registration would cover this assignment, and who documents supervised practice?",
+      "Who owns evaluation documentation, scheduling and information exchange in this setting?"
+    ],
+    "riasecBoundaryNote": "The same Holland code does not describe equivalent qualifications. Compare actual duties and the credential path for the setting."
+  },
+  "topology": {
+    "title": "One intake desk, two records with different purposes",
+    "summary": "A clinic is preparing a speaking-related service handoff. The two roles use different records and the clinic verifies the scope of any information exchange.",
+    "ariaLabel": "Administrative handoffs in a clinic",
+    "leftZoneTitle": "Counseling record",
+    "leftSteps": [
+      {
+        "title": "Confirm responsibility for the record",
+        "detail": "Check the assigned professional, program and applicable supervision before finalizing a counseling record."
+      },
+      {
+        "title": "Check the proposed disclosure",
+        "detail": "Resolve mismatches between the recipient, allowed purpose and records covered by the clinic documentation. Send questions to the person responsible for release."
+      },
+      {
+        "title": "Document the disposition",
+        "detail": "Keep the issue status, next owner and what can move through the approved channel in the coordination register."
+      }
+    ],
+    "centerZoneTitle": "An outpatient appointment handoff",
+    "upperBridge": {
+      "title": "Counseling handoff",
+      "line1": "Coordination purpose and release status",
+      "line2": "Records team or designated privacy reviewer"
+    },
+    "lowerBridge": {
+      "title": "Speech-language handoff",
+      "line1": "Referral status and authorized scheduling need",
+      "line2": "Clinic intake or scheduling coordinator"
+    },
+    "rightZoneTitle": "Communication service record",
+    "rightSteps": [
+      {
+        "title": "Check the queue",
+        "detail": "Confirm that the referral belongs to the assigned service and find the information the scheduling team can use."
+      },
+      {
+        "title": "Separate the administrative step",
+        "detail": "An appointment can have a confirmed status while the records request is pending. Keep the service record and appointment information distinct."
+      },
+      {
+        "title": "Assign the follow-up",
+        "detail": "Give scheduling a clear status and ask the records team to confirm any permissible exchange. The clinician remains responsible for the professional record."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the professional work and the load it adds",
+    "summary": "The overlap in client contact can conceal important differences in professional training and the work that follows each appointment.",
+    "roleAColumn": "Mental Health Counselor",
+    "roleBColumn": "Speech-Language Pathologist",
+    "expandButtonLabel": "Show 3 more rows",
+    "collapseButtonLabel": "Hide 3 rows",
+    "rows": [
+      {
+        "id": "accountable-output",
+        "dimension": "Accountable output",
+        "roleA": "A behavioral health service record and a documented coordination plan within the employer's practice and supervision rules. The counselor is responsible for the professional content and appropriately escalates disclosure questions.",
+        "roleB": "An evaluation or service record tied to communication or swallowing responsibilities, with scheduling and coordination status visible when other staff need to act. The SLP is responsible for its professional content.",
+        "defaultVisible": true
+      },
+      {
+        "id": "frontline-tools",
+        "dimension": "Frontline tools",
+        "roleA": "An electronic health record, referral queue, appointment list and applicable release register. Statuses signal whether a real decision exists and which teammate needs to see it. Access can depend on program and assignment.",
+        "roleB": "An electronic health record in health care or the applicable service record in education, plus a scheduling queue or service log. Documentation may be reviewed by clinical, school or payer teams for different purposes.",
+        "defaultVisible": true
+      },
+      {
+        "id": "day-to-day-tradeoffs",
+        "dimension": "Day-to-day tradeoffs",
+        "roleA": "A schedule of emotionally demanding visits can leave little space for documentation if the employer does not protect administrative time. Supervision, crises handled through the clinic's processes and missed appointments can change a planned day.",
+        "roleB": "Documentation, collaboration and scheduling still take time when visits run back to back. A school assignment can include meetings and multiple sites. Clinic work may involve payer paperwork, different client groups and productivity targets.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Authority",
+        "roleA": "The counselor works within license and assigned responsibilities. A supervisor may need to review the clinician's work. Privacy and records staff may own an organizational decision to release material.",
+        "roleB": "The SLP handles the communication or swallowing service in scope. Supervisors review work where required. Scholarly or professional certification and employer authorization address different things from state practice authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff-evidence",
+        "dimension": "Handoff evidence",
+        "roleA": "A reviewer can locate the purpose of the record, the current case status and the owner of any authorization question. A received request remains visible as pending until the appropriate reviewer resolves it.",
+        "roleB": "A receiving scheduler can tell what has been confirmed and which dependency is still open. The clinical record remains in its authorized system and the team knows where to route a mismatch.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry-path",
+        "dimension": "Entry path",
+        "roleA": "Clinical mental health counseling commonly requires graduate preparation and supervision before independent practice. Find a program that counts in the jurisdiction where you intend to work. Ask how the employer documents eligible work.",
+        "roleB": "Graduate education and supervised practice are central to the SLP pathway. Check state requirements, clinical settings and whether a particular school employer needs a separate education credential.",
+        "defaultVisible": false
+      },
+      {
+        "id": "work-settings",
+        "dimension": "Work settings",
+        "roleA": "Community agencies, clinics and other behavioral health programs can differ in populations, workload and billing expectations. Ask about assigned responsibilities when you are still accruing hours.",
+        "roleB": "Schools, outpatient clinics and hospitals can run on different calendars and have very different documentation queues. Ask who controls caseload and how time is budgeted for coordination.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Progression",
+        "roleA": "Compare the first supervised position with independent practice and possible specialty or leadership duties. Check where supervision is available and who has time to review your work.",
+        "roleB": "Compare the readiness a supervisor verifies with the experience an employer values for a more complex population, team leadership or school district work. Ask how responsibilities change after completing the early practice stage.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "An appointment is ready, but the attachment is on hold",
+    "summary": "A synthetic outpatient agency has an appointment on its calendar and a request for documents from another organization. The clinic's administrative policy separates appointment status from external record transfer.",
+    "triggerLabel": "Queue review: ",
+    "triggerBody": "The clinic approved an administrative scheduling confirmation for a named recipient after verifying the address. The request now asks for more. Staff must check what the written permit actually covers.",
+    "triggerCaveat": "The case uses a synthetic clinic policy to route records. Actual legal requirements vary by type of record, recipient and purpose.",
+    "rows": [
+      {
+        "stage": "Review the release request",
+        "roleLabel": "Mental Health Counselor",
+        "tone": "roleA",
+        "verifiedFacts": "The case form lists scheduling details. The external request also asks for the counselor's service narrative.",
+        "openGaps": "The listed allowance does not cover the narrative, and the authorized address has not been matched.",
+        "actionAndApproval": "Keep the document request pending and send it to the clinic records lead. No attachment goes out until the documented policy requirements are satisfied."
+      },
+      {
+        "stage": "Confirm the appointment status",
+        "roleLabel": "Speech-Language Pathologist",
+        "tone": "roleB",
+        "verifiedFacts": "The internal scheduler confirmed a slot and identifies the assigned SLP. The referral queue can show that status without adding clinical contents.",
+        "openGaps": "A blank address field means the external confirmation is on hold. Staff need a confirmed recipient before the clinic's message can leave the system.",
+        "actionAndApproval": "Give the internal scheduler the appointment status and hold. The scheduler can use the approved message workflow after the records lead completes the verification."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Keep confirmed status visible while the transfer stays pending",
+    "recoveryAcceptanceCriteria": "The system retains the record of the request, the permitted purpose, what is held and who is checking it. The appointment can stay on the internal calendar. The relevant owner documents any later release decision under applicable policy.",
+    "defenseLayerNote": "Keep scheduling, record authorship and organizational disclosure as separate responsibilities."
+  },
+  "payAndCerts": {
+    "title": "Pay, graduate training and early supervision",
+    "summary": "The national wages combine employees across very different health and education settings. Compare the calendar and actual supervision terms behind the headline number.",
+    "salaryHeading": "May 2025 U.S. employee wage percentiles",
+    "salaryBody": "The combined counseling group's national 90th percentile was $97,590 in May 2025, just $280 under the $97,870 median for speech-language pathologists. BLS OEWS annual national P10, P25, P50, P75 and P90 for Substance Abuse, Behavioral Disorder, and Mental Health Counselors (21-1018) were $38,940, $47,100, $59,350, $76,530 and $97,590. The band is for the published group, which includes more than the specific Mental Health Counselors O*NET occupation 21-1014.00. Speech-Language Pathologists (29-1127) were $62,900, $77,730, $97,870, $114,570 and $134,160. The measured median gap was $38,520 for the national employee categories. This comparison holds period, geography and units constant. It does not describe practices' profits, early-career placement, or wages for an isolated counseling specialty. OEWS measures straight-time gross employee wages and excludes benefits and overtime premiums.\n\nA school contract may state a salary for a school-year calendar and spread delivery of that cash across more months. A clinic may advertise hourly pay, salary or an arrangement linked to visits. Check how a visit cancellation changes cash and whether documentation, meetings, travel and supervision are paid. Budget against the guarantee. Treat a productivity bonus, additional assignment or private-practice revenue as separate. An employee wage row is a poor substitute for a separate comparison of business expenses and owner income.\n\nMake a five-year schedule for each route. Include graduate tuition net of aid, loan costs, paid or unpaid placements, licensing and exam fees, and how long it may take to get adequate supervision. Then compare offers at the same career stage and in the same commuting market. Match schools with schools or comparable health settings where possible. Read paid hours, calendar length, guarantees and benefits. Check which documented experience makes someone eligible for the next level before estimating any wage increase.",
+    "certs": [
+      {
+        "name": "State mental health counseling authority",
+        "officialScope": "New York describes licensure as a Mental Health Counselor. California's Board of Behavioral Sciences describes the Licensed Professional Clinical Counselor route and associate registration for California supervised experience as applicable.",
+        "workplaceBoundary": "State terminology and supervised practice rules differ. A graduate program, exam result or national credential alone does not authorize independent practice.",
+        "verificationTips": "Start with the state and role and find who can supervise, what gets documented and which license or registration is required before duties begin.",
+        "officialLinks": [
+          {
+            "label": "California Board of Behavioral Sciences LPCC",
+            "href": "https://www.bbs.ca.gov/applicants/lpcc.html"
+          },
+          {
+            "label": "NYSED Mental Health Counselor license requirements",
+            "href": "https://www.op.nysed.gov/professions/mental-health-counselors/license-requirements"
+          },
+          {
+            "label": "New York Education Law § 8402, mental health counseling",
+            "href": "https://www.nysenate.gov/legislation/laws/EDN/8402"
+          }
+        ]
+      },
+      {
+        "name": "State SLP authority and CCC-SLP",
+        "officialScope": "New York publishes its speech-language pathology license requirements. NYSED's setting table identifies the TSHH or TSSLD teaching credential for a school employee providing school speech services and shows settings that require both credentials. California provides a temporary Required Professional Experience license for qualifying supervised experience. ASHA publishes separate CCC-SLP certification standards.",
+        "workplaceBoundary": "State licensure and ASHA certification are distinct. A school role may also have an education credential requirement. Ask the employer which credentials cover its actual service setting.",
+        "verificationTips": "Use regulator and employer instructions to verify degree, supervision and credential timing, and consult ASHA separately if certification is expected.",
+        "officialLinks": [
+          {
+            "label": "California board speech-language pathologist licensure",
+            "href": "https://speechandhearing.ca.gov/applicants/slp/index.html"
+          },
+          {
+            "label": "ASHA CCC-SLP certification standards",
+            "href": "https://www.asha.org/Certification/2020-SLP-Certification-Standards/"
+          },
+          {
+            "label": "California board RPE application form",
+            "href": "https://speechandhearing.ca.gov/forms_pubs/pdf/combined_slp_app_pack_rpe.pdf"
+          },
+          {
+            "label": "NYSED Speech-Language Pathologist license requirements",
+            "href": "https://www.op.nysed.gov/professions/speech-language-pathology/license-requirements"
+          },
+          {
+            "label": "New York Education Law § 8202, speech-language pathology",
+            "href": "https://www.nysenate.gov/legislation/laws/EDN/8202"
+          },
+          {
+            "label": "NYSED speech-services credentials by work setting",
+            "href": "https://www.op.nysed.gov/professions/speech-language-pathology/practice-settings-credentials/what-credential-required-provide-speech-services-new-york-state"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask how the job handles training and workload",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Paid work",
+        "question": "What appears on the paid schedule for paperwork, supervision and cancellations?"
+      },
+      {
+        "label": "Qualifying hours",
+        "question": "Who signs experience records and what happens if the supervisor is away?"
+      },
+      {
+        "label": "Role scope",
+        "question": "Which policy tells staff how to route a mixed administrative and records request?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Find the terms that change your first year",
+    "summary": "Use current regulator and employer documents. Ask a new graduate and a supervisor where the written arrangement differs from the weekly calendar.",
+    "skillsHeading": "Administrative evidence",
+    "skillsOptions": [
+      {
+        "id": "map-supervised-practice",
+        "track": "roleA",
+        "label": "Map supervised practice",
+        "summary": "Use a published state page and list the name of the registration, signoff source and where to verify the employer's duties.",
+        "interviewQuestions": [
+          "How soon can a new graduate start earning documented hours here?"
+        ]
+      },
+      {
+        "id": "map-the-evaluation-queue",
+        "track": "roleB",
+        "label": "Map the evaluation queue",
+        "summary": "Sketch where scheduling information, the service record and records requests belong in a synthetic system.",
+        "interviewQuestions": [
+          "Which of these records would a new employee actually update?"
+        ]
+      },
+      {
+        "id": "check-handoff-ownership",
+        "track": "roleB",
+        "label": "Check handoff ownership",
+        "summary": "Write a timed example in which the schedule proceeds while the external record stays pending.",
+        "interviewQuestions": [
+          "How do staff know who can authorize a disclosure?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "review-availability",
+        "track": "roleA",
+        "label": "Review availability",
+        "summary": "Compare the promised supervision plan with the names and schedules of eligible staff.",
+        "interviewQuestions": [
+          "Which weeks is formal supervision available and what happens during leave?"
+        ]
+      },
+      {
+        "id": "service-setting",
+        "track": "roleB",
+        "label": "Service setting",
+        "summary": "Identify the caseload, modes of service and the team's documentation time.",
+        "interviewQuestions": [
+          "How many sites and appointment types appear on a typical week?"
+        ]
+      },
+      {
+        "id": "pay-stability",
+        "track": "roleA",
+        "label": "Pay stability",
+        "summary": "Find out what paid time is guaranteed across holidays, cancellations and administrative shifts.",
+        "interviewQuestions": [
+          "Which hours were paid for a typical early-career worker last week?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What decision goes to a supervisor and who tracks the callback?"
+    ],
+    "crossTrackNote": "Portfolio examples can use invented record IDs and public forms. Never put workplace records in an application sample.",
+    "offlinePrintHint": "Bring credential, caseload and compensation questions to the same conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a referral queue and a hold",
+    "summary": "Read for one minute, write for three and check for one. Use only these synthetic administrative records. The professional references describe disclosure boundaries and documentation responsibilities.",
+    "publicLinks": [
+      {
+        "label": "GovInfo 45 CFR 164.502 disclosure rule",
+        "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-sec164-502.pdf"
+      },
+      {
+        "label": "ASHA documentation in health care",
+        "href": "https://www.asha.org/Practice-Portal/Professional-Issues/Documentation-in-Health-Care"
+      }
+    ],
+    "factSummary": "Intake case C32 has an internal appointment confirmed for Tuesday at 10:00. The external office named on form R1 can receive the date and time only after the clinic records lead verifies its receiving address. R1 has no verified address. Request Q1 asks for the appointment time and the counselor's service narrative. Nobody has approved a transfer of the narrative.\n\nFor this synthetic clinic, the records lead alone can clear a records hold and verify the external address. The internal scheduling coordinator can keep the appointment active and prepare the appointment-only message. The coordinator sends it only after address verification. The SLP has already been assigned in the internal queue. The printed case does not require any patient detail or a clinical decision.",
+    "taskA": {
+      "title": "Disposition the records request",
+      "instruction": "Write the counselor's administrative handoff. Name both requested items, distinguish them from the current allowance and identify the person who can resolve the hold."
+    },
+    "taskB": {
+      "title": "Update the appointment handoff",
+      "instruction": "Write a routing note for the internal scheduler. Preserve the confirmed time, assigned service and missing address. Identify what may be sent later and the required signoff."
+    },
+    "rubricTitle": "Check the scope of each handoff",
+    "rubricPassRule": "Use both Common items and both items for your track.",
+    "rubricItems": [
+      "Common: Identify C32 and keep the address status unverified.",
+      "Common: Name the records lead and avoid external transmission now.",
+      "Track A: Compare Q1 with the narrow allowance in R1.",
+      "Track A: Keep the narrative request pending.",
+      "Track B: Preserve the Tuesday 10:00 appointment in the internal queue.",
+      "Track B: Separate message preparation from external sending."
+    ],
+    "sampleAnswerA": "C32: Q1 requests the appointment time and the counselor's service narrative. R1 covers the date and time only, and the allowed external office has no verified receiving address. Keep the narrative request pending and route the whole disclosure question to the records lead. Under the clinic rule, the records lead verifies the address and releases any hold they can clear. Leave the confirmed appointment in the internal schedule. Do not attach a service record or send the appointment confirmation now.",
+    "sampleAnswerB": "C32 remains confirmed for Tuesday at 10:00 with an SLP assigned. Keep that status visible in the internal scheduling queue. The coordinator may prepare a date-and-time message for the external office named on R1, but delivery stays on hold until the records lead verifies the receiving address. The counselor's narrative was requested in Q1 and is outside the current allowance. Keep it out of the appointment update and refer the request to the records lead to disposition.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "thirtyDayPlugin": {
+    "badge": "Portfolio practice",
+    "title": "Build a paper credential and handoff portfolio",
+    "summary": "Use public board materials and synthetic records. An exercise does not count toward supervised practice or professional authorization.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "tone": "roleA",
+        "title": "Counseling administration",
+        "badge": "Counseling",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the New York and California counseling license pages linked below. Fill a two-state grid with the degree, supervision document and entry credential. A peer should be able to verify all six cells in the named original sections."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the HHS Privacy Rule summary under uses and disclosures. Build a desk intake form for three invented requests: appointment confirmation, billing contact and a professional note. Each row needs purpose, document owner and a separate approval field."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the NYSED counseling license experience section and add mock training logs of 12 and 8 hours, one unsigned. Make an evidence ledger distinguishing hours recorded from hours verified. Verify that the unsigned record stays visible without being counted as approved."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Produce a one-page internal training handoff. Use a brief from Week 1 and the distinct ledger from Week 3. The receiving staff member should locate one state requirement, one unresolved record and the owner who must check it."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "tone": "roleB",
+        "title": "Service scheduling records",
+        "badge": "Speech-language pathology",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use ASHA's Documentation in Health Care overview and the California SLP application page to make a two-document inventory. Distinguish six fields that belong to a schedule, a service record or both, and give a source for each document's purpose."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the NYSED speech-services credentials table. Create an administrative responsibility chart for a school employee and an independent clinic employee. A peer must verify each credential column against the stated setting without assuming the two jobs share an approval process."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the California RPE application field labels and ASHA's documentation overview. Make a field-control table that labels professional education, supervisor identity and service record date by document and responsible signer. Count three correctly placed fields and flag fields the source does not specify."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a clean administrative filing index using this imaginary list: active schedule A2, archived appointment record A1 and an unapproved policy draft D1. Keep all three original labels and designate which document an authorized record owner should review before public circulation."
+          }
+        ]
+      }
+    ]
+  },
+  "pairId": "mental-health-counselors-vs-speech-language-pathologists",
+  "locale": "en",
+  "title": "Mental Health Counselor vs. Speech-Language Pathologist: Who Owns Each Part of the Handoff?",
+  "description": "Compare counseling and speech-language pathology by professional responsibilities, state credentials, U.S. wages and a short administrative exercise.",
+  "authorName": "FermatMind",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "tools": {
+    "title": "Choose the tool for your next decision",
+    "summary": "Pick the action that fits where you are in the search.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "description": "Explore interests in service, inquiry and structured work.",
+        "purposeHint": "Use before exploring degree pathways."
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "description": "Compare caseload, paperwork and supervision conditions.",
+        "purposeHint": "Use when comparing training sites."
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Career Comparison",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "description": "Check adjacent communication and behavioral health careers.",
+        "purposeHint": "Use with the work setting in mind."
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet",
+        "description": "Save regulator, supervision and paid-time questions.",
+        "purposeHint": "Use when preparing to talk to a program or employer."
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Mental Health Counselor",
+        "href": "/en/career/jobs/mental-health-counselors"
+      },
+      {
+        "label": "Speech-Language Pathologist",
+        "href": "/en/career/jobs/speech-language-pathologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "can-the-same-referral-involve-both-professionals",
+      "question": "Can the same referral involve both professionals?",
+      "answer": "Yes. A clinic can assign roles with distinct responsibilities while coordinating administrative steps. The counselor and SLP each own the documentation for their professional work. The organization determines how staffing, supervision and information exchange are handled. An appointment appearing in an internal queue does not establish permission to send a record."
+    },
+    {
+      "id": "what-should-i-compare-when-looking-at-compensation",
+      "question": "What should I compare when looking at compensation?",
+      "answer": "Record guaranteed base pay and paid days, then list bonuses, productivity requirements or visit-based earnings separately. Ask what changes after a qualifying license or expanded duties. If a position gives few eligible supervision hours or little time for paperwork, compare the cost of staying at that level. Match location, employer setting, calendar and seniority. Include tuition costs, benefits, cancellations and unpaid hours so a headline rate does not decide for you."
+    },
+    {
+      "id": "does-asha-certification-replace-a-state-license",
+      "question": "Does ASHA certification replace a state license?",
+      "answer": "ASHA's CCC-SLP recognizes individuals meeting the association's certification standards. The state determines practice requirements. Schools and health employers may impose their own hiring or credentialing rules. Check each stated requirement and which documents the employer expects by the first day of work."
+    },
+    {
+      "id": "does-every-transfer-of-information-require-the-same-form",
+      "question": "Does every transfer of information require the same form?",
+      "answer": "The governing rules depend on the purpose, recipient, record and organization. HHS guidance distinguishes information shared for treatment from separately maintained psychotherapy notes, which have additional protections. The exercise uses a stated clinic policy for a narrow administrative confirmation. Ask the responsible privacy or records office about an actual disclosure."
+    },
+    {
+      "id": "what-can-ai-help-with-in-2026",
+      "question": "What can AI help with in 2026?",
+      "answer": "Approved tools may draft administrative language or help format a queue summary. Authorized staff still verify recipient, source, record type, policy and approval before using or sending it. The treating professional checks and owns the professional record. Use the organization's allowed tools and data access rules for workplace information."
+    },
+    {
+      "id": "which-job-involves-less-paperwork",
+      "question": "Which job involves less paperwork?",
+      "answer": "Compare actual schedules and duties. An outpatient clinic and a school may handle volume and documentation differently even when there is a similar professional title. Ask about caseload, how much time is protected for records and who handles records requests, scheduling and required coordination."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation-and-wage-scope",
+      "title": "Occupation and wage scope",
+      "links": [
+        {
+          "label": "O*NET Mental Health Counselors",
+          "href": "https://www.onetonline.org/link/summary/21-1014.00"
+        },
+        {
+          "label": "O*NET Speech-Language Pathologists",
+          "href": "https://www.onetonline.org/link/summary/29-1127.00"
+        },
+        {
+          "label": "May 2025 OEWS Substance Abuse, Behavioral Disorder, and Mental Health Counselors",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=210000&measure=01&occupation=211018&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS Speech-Language Pathologists",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=290000&measure=01&occupation=291127&year=2025"
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        },
+        {
+          "label": "O*NET mental health counselor wage mapping",
+          "href": "https://www.onetonline.org/link/localwages/21-1014.00"
+        }
+      ]
+    },
+    {
+      "id": "state-licenses-and-certification",
+      "title": "State licenses and certification",
+      "links": [
+        {
+          "label": "California Board of Behavioral Sciences LPCC",
+          "href": "https://www.bbs.ca.gov/applicants/lpcc.html"
+        },
+        {
+          "label": "California board speech-language pathologist licensure",
+          "href": "https://speechandhearing.ca.gov/applicants/slp/index.html"
+        },
+        {
+          "label": "California board RPE application form",
+          "href": "https://speechandhearing.ca.gov/forms_pubs/pdf/combined_slp_app_pack_rpe.pdf"
+        },
+        {
+          "label": "ASHA CCC-SLP certification standards",
+          "href": "https://www.asha.org/Certification/2020-SLP-Certification-Standards/"
+        },
+        {
+          "label": "CACREP directory of counseling programs",
+          "href": "https://www.cacrep.org/directory/"
+        },
+        {
+          "label": "NYSED Mental Health Counselor license requirements",
+          "href": "https://www.op.nysed.gov/professions/mental-health-counselors/license-requirements"
+        },
+        {
+          "label": "New York Education Law § 8402, mental health counseling",
+          "href": "https://www.nysenate.gov/legislation/laws/EDN/8402"
+        },
+        {
+          "label": "NYSED Speech-Language Pathologist license requirements",
+          "href": "https://www.op.nysed.gov/professions/speech-language-pathology/license-requirements"
+        },
+        {
+          "label": "New York Education Law § 8202, speech-language pathology",
+          "href": "https://www.nysenate.gov/legislation/laws/EDN/8202"
+        },
+        {
+          "label": "NYSED speech-services credentials by work setting",
+          "href": "https://www.op.nysed.gov/professions/speech-language-pathology/practice-settings-credentials/what-credential-required-provide-speech-services-new-york-state"
+        }
+      ]
+    },
+    {
+      "id": "professional-work-and-information-handling",
+      "title": "Professional work and information handling",
+      "links": [
+        {
+          "label": "ASHA scope of practice in speech-language pathology",
+          "href": "https://www.asha.org/policy/sp2016-00343/"
+        },
+        {
+          "label": "ASHA documentation in health care",
+          "href": "https://www.asha.org/Practice-Portal/Professional-Issues/Documentation-in-Health-Care"
+        },
+        {
+          "label": "ASHA issues in ethics on confidentiality",
+          "href": "https://www.asha.org/practice/ethics/confidentiality"
+        },
+        {
+          "label": "American Counseling Association ethics resources",
+          "href": "https://www.counseling.org/resources/ethics"
+        },
+        {
+          "label": "GovInfo 45 CFR 164.502 disclosure rule",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-sec164-502.pdf"
+        },
+        {
+          "label": "HHS HIPAA Privacy Rule summary",
+          "href": "https://www.hhs.gov/hipaa/for-professionals/privacy/laws-regulations/index.html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,561 @@
+{
+  "pairId": "parts-salespersons-vs-sales-representatives-wholesale-and-manufacturing-except-technical-and-scientific-products",
+  "locale": "en",
+  "title": "Parts Salespersons vs. Wholesale Sales Representatives: Confirm the Part or Own the Account?",
+  "description": "Compare parts counter and nontechnical wholesale sales work through stock checks, business quotes, training, compensation and a paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A repair chain wants 30 identical filters before its next service window. The parts desk finds the application, but the inventory ledger shows only 12 available; the other 18 have no confirmed arrival. A parts salesperson turns model and catalog information into an identifiable item and a reliable stock handoff. A wholesale sales representative turns the customer’s volume, approved terms and confirmed supply into a proposed business order. Choose the counter if matching the product and resolving an immediate stock question appeals to you. Choose the account route if you want to develop customer relationships, negotiate within authority and coordinate delivery over time. Away from vehicle repair, a parts desk may serve equipment-maintenance requests where the machine model and replacement component matter. A nontechnical wholesale representative may instead work with office supplies or clothing, where the order can turn on pack size, product range and repeat delivery rather than vehicle fit. These are different product contexts to investigate, not estimates of how often any employer hires.",
+    "roleA": {
+      "badgeTitle": "Parts Salespersons",
+      "riasecLabel": "Holland RCE",
+      "aliases": "Parts counter salesperson, parts specialist",
+      "keywords": "Application, part number, inventory, back order"
+    },
+    "roleB": {
+      "badgeTitle": "Wholesale and Manufacturing Sales Representatives",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Wholesale sales representative, account representative",
+      "keywords": "Business account, purchase order, quotation, freight"
+    },
+    "interviewBoundaryTitle": "Check the assignment, not just the title",
+    "interviewBoundaryQuestions": [
+      "Which application and allocation decisions can a new parts hire make before a lead reviews the record?",
+      "Who can approve a volume price, freight term or split delivery in the account team?"
+    ],
+    "riasecBoundaryNote": "Holland badges show FermatMind’s top three interest dimensions. They do not predict sales performance, product competence or the authority to accept an order."
+  },
+  "topology": {
+    "title": "One business order, two connected decisions",
+    "summary": "A correct item and a credible delivery commitment require different evidence. A single employer may assign both tasks to one person or split them across teams.",
+    "ariaLabel": "Three parts verification steps and three account sales steps connect through one order.",
+    "leftZoneTitle": "Parts and inventory",
+    "leftSteps": [
+      {
+        "title": "Identify the application",
+        "detail": "Record model, year, engine and the requested item. Check the manufacturer’s application list and keep the source date with the reference."
+      },
+      {
+        "title": "Verify the count",
+        "detail": "Compare the catalog item with available inventory. Separate physical units from units requested from a supplier and from quantities already allocated to another order."
+      },
+      {
+        "title": "Hand off the exceptions",
+        "detail": "Tell the account team what can be verified and what remains open. Do not turn an undated supplier request into a delivery promise."
+      }
+    ],
+    "centerZoneTitle": "Shared order",
+    "upperBridge": {
+      "title": "Thirty requested",
+      "line1": "Twelve shown available",
+      "line2": "Eighteen lack an arrival date"
+    },
+    "lowerBridge": {
+      "title": "Approval boundary",
+      "line1": "Inventory associate verifies",
+      "line2": "Account manager approves the draft"
+    },
+    "rightZoneTitle": "Account and quote",
+    "rightSteps": [
+      {
+        "title": "Clarify the buyer’s need",
+        "detail": "Record the required quantity, desired timing and whether the customer can accept separate shipments. Do not assume a repair schedule permits a split."
+      },
+      {
+        "title": "Build conditional terms",
+        "detail": "Use the verified count and authorized price. State freight, dates, missing certificate and what remains subject to confirmation."
+      },
+      {
+        "title": "Secure decisions",
+        "detail": "Route the draft through the assigned account manager and obtain the buyer’s acceptance through the employer’s process. Track changes that require a revised quote."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the order",
+    "summary": "Both roles need accurate product and customer information. Their primary deliverables and approval questions differ.",
+    "roleAColumn": "Parts salesperson",
+    "roleBColumn": "Wholesale sales representative",
+    "expandButtonLabel": "Show 3 more rows: approval boundaries, entry and development, and employers and demand",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Primary output",
+        "roleA": "A traceable part number, current application check, availability status and an exception note. If the customer’s vehicle information is incomplete, the output can be a request for the missing field rather than a guessed replacement.",
+        "roleB": "A business quote, order or account follow-up with quantity, price, freight and delivery conditions. A proposal and an accepted order have different statuses; the representative must know which commitments require approval.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and source material",
+        "roleA": "Application lists, model and engine information, part numbers, inventory and back-order records. A catalog match does not prove that the item is physically available, and an inventory count does not prove vehicle compatibility.",
+        "roleB": "Customer relationship records, price lists, purchase orders, quote revisions, freight terms and account documentation. Keep the approved unit price separate from an estimate, and keep confirmed stock separate from future supplier requests.",
+        "defaultVisible": true
+      },
+      {
+        "id": "friction",
+        "dimension": "Environment and trade-offs",
+        "roleA": "Counter, phone and service-desk questions can interrupt a catalog lookup. A mismatch or missing item may delay a repair. Ask how the team records an unfinished search and who confirms the last available units.",
+        "roleB": "Account work can involve travel, follow-ups, sales targets and a customer’s changing delivery requirements. An account may need multiple discussions before an order is accepted. Ask how the territory is covered and how disputes over credit or returns are escalated.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "Customer and handoff",
+        "roleA": "A repair business or customer needs an item that fits the stated application. Send the model, part identifier, available count, source date and unresolved questions to the account owner without implying that the customer has accepted the terms. For a machine-maintenance customer, verify the exact equipment and source reference before routing a proposed replacement. An unavailable part can send the maintenance team back to a planning queue; do not guess a substitute.",
+        "roleB": "A business buyer needs a usable proposal. Ask whether a split shipment is acceptable and route the price, freight and undated balance through approval. Communicate the approved version and keep the buyer’s response distinct from a draft. For an office-supplies buyer, present the quoted package and unit of measure, then confirm the buyer’s requested quantities before a manager-approved order proceeds. A case count mistaken for an individual-item count changes the commercial handoff.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Approval boundaries",
+        "roleA": "The parts lead can assign an inventory associate to verify a count in the example. Real stores define who can allocate stock, approve a substitution and resolve a fitment exception. A sales title by itself does not confer those powers.",
+        "roleB": "A representative may discuss options but an employer can reserve pricing, credit or contract approval for a manager. The example explicitly assigns quote approval to an account manager; ask for the real authorization limits before making a commitment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "training",
+        "dimension": "Entry and development",
+        "roleA": "BLS identifies no formal education credential and moderate-term on-the-job training as typical for parts sales. Ask how a new hire practices lookup and inventory reconciliation with a reviewer and how long that training is paid.",
+        "roleB": "BLS identifies high school or equivalent and moderate-term on-the-job training as typical for the nontechnical wholesale category. Ask how the employer trains a new representative on accounts, quotation, product information and escalation.",
+        "defaultVisible": false
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and demand",
+        "roleA": "Automotive parts retailers, dealers, wholesalers and repair organizations are distinct employer settings. Compare whether the role serves a service department, the public or business accounts. The available sources do not establish how a specific repair cycle affects a particular employer’s staffing. In an equipment-parts setting, a customer can bring a machine identifier and ask for a replacement component. The useful work product is a part reference tied to that machine, a stock status and an unresolved-compatibility note for review. Contrast that with a dealership desk serving a vehicle service team: the internal handoff and customer contact can differ.",
+        "roleB": "Manufacturers and wholesalers sell to organizations and other buyers. Compare an account portfolio with a territory role, the products sold and how orders are generated. Ask how the organization handles slower order periods and whether base pay and territory support change. A nontechnical representative selling office supplies to an organization may need to compare package size and recurring order quantities. A clothing account can involve a different assortment and season. Ask who controls product substitutions and how the employer handles unsold or returned merchandise; the answer changes the account task without implying that one market is growing faster.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The customer wants thirty; the ledger has twelve",
+    "summary": "This simulation keeps the customer request, application evidence, simulated inventory and proposed commercial terms in separate records.",
+    "triggerLabel": "What blocks the quote: ",
+    "triggerBody": "The available count has not yet been verified, the remaining quantity has no arrival date and the customer has supplied a permit number without a resale certificate.",
+    "triggerCaveat": "In this simulation an assigned inventory associate verifies the count and an account manager approves the conditional quote. The buyer has not accepted anything.",
+    "rows": [
+      {
+        "stage": "Stock review",
+        "roleLabel": "Parts salesperson",
+        "tone": "roleA",
+        "verifiedFacts": "The captured WIX application list contains the stated model, engine and part. The simulated ledger lists twelve available and eighteen requested from the supplier.",
+        "openGaps": "The vehicle and current application remain to be verified. The inventory count has not yet been checked and the supplier has supplied no date for the balance.",
+        "actionAndApproval": "The assigned inventory associate verifies the twelve-unit count. The parts salesperson gives the account team the result and keeps the other eighteen undated."
+      },
+      {
+        "stage": "Account proposal",
+        "roleLabel": "Sales representative",
+        "tone": "roleB",
+        "verifiedFacts": "The simulated worksheet provides a unit price and freight for the first shipment. A permit number was provided but no resale certificate is in the file.",
+        "openGaps": "The buyer has not accepted split delivery. Freight and timing for the remaining quantity are not specified, and the missing document must go through the employer’s tax process.",
+        "actionAndApproval": "Prepare a conditional draft after the stock check. The account manager approves it before it is offered; the representative records the buyer’s response separately."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What makes the handoff usable",
+    "recoveryAcceptanceCriteria": "The inventory associate records the checked quantity and time. The account manager can see the current product application, first-shipment terms and open balance before approving a quote. Any proposed date or certificate status remains clearly marked until verified and approved through the employer’s process.",
+    "defenseLayerNote": "A stock lookup, a proposed quote and a customer acceptance are separate records. Retaining the distinction lets the next person identify exactly which commitment is still unresolved."
+  },
+  "payAndCerts": {
+    "title": "Compare wages and the offer structure",
+    "summary": "National pay distributions can orient the search. Actual compensation depends on the specific job and the employer’s written plan.",
+    "salaryHeading": "Read the same-year wage points",
+    "salaryBody": "The 10th percentile for nontechnical wholesale representatives exceeds the parts-sales median by $460, showing that the two national distributions overlap. In May 2025, national annual OEWS estimates for SOC 41-2022 are $28,240, $33,110, $38,630, $49,850 and $62,890 at the 10th, 25th, 50th, 75th and 90th percentiles. SOC 41-4012 estimates at those same points are $39,090, $50,470, $72,080, $99,640 and $137,550. The medians differ by $33,450, but neither number predicts an individual offer. The figures cover wage and salary employees, excluding self-employment, overtime premiums and the value of employer benefits.\n\nAn offer may combine base wages with commission, a bonus or other variable compensation. Ask when a sale is credited, how returns or cancellations affect the calculation, and whether the employer pays for territory travel. A parts role may have scheduled counter hours; an account role may require travel or follow-up across a territory. Neither title guarantees a particular incentive plan. Compare the job’s actual responsibilities, paid training rate, guaranteed hours or salary, and the approval required for account discounts. Do not infer a salary ceiling from the job title or a single employer’s grade.\n\nFor a five-year comparison, calculate guaranteed pay on the offered schedule and deduct benefit contributions, commuting or unreimbursed travel. List variable compensation separately with conservative and target scenarios rather than counting it as guaranteed. Both national benchmarks identify on-the-job training, so record the paid start date and any differences in training pay. If you choose a course or incur travel before starting, add its net cost, borrowing expense and missed paid time. Compare offers in the same area and level, then ask how account ownership, reviewed quoting and inventory responsibility affect grade progression.",
+    "certs": [
+      {
+        "name": "Employer product and account training",
+        "officialScope": "National education and training benchmarks describe typical entry routes, not a universal sales license for either detailed occupation.",
+        "workplaceBoundary": "A manufacturer course can establish familiarity with a product line. It does not by itself authorize a discount, credit decision or delivery promise.",
+        "verificationTips": "Ask for a paid training plan and the person who reviews early catalog and quote work."
+      },
+      {
+        "name": "California resale records",
+        "officialScope": "California Regulation 1668 explains the seller’s burden for establishing a sale for resale and the use of a timely certificate under specified conditions.",
+        "workplaceBoundary": "A business transaction record differs from an individual salesperson credential. The employee follows the employer’s tax and account procedures.",
+        "verificationTips": "Review the purchaser and transaction facts with the assigned tax or account team.",
+        "officialLinks": [
+          {
+            "label": "California Regulation 1668",
+            "href": "https://cdtfa.ca.gov/lawguides/vol1/sutr/1668.html",
+            "note": "Sale-for-resale evidence and certificate conditions."
+          }
+        ]
+      },
+      {
+        "name": "Texas resale certificate",
+        "officialScope": "Texas provides a resale certificate form and guidance distinguishing the certificate from a permit number alone.",
+        "workplaceBoundary": "The customer’s permit number alone does not substitute for the certificate. A sales employee should route the missing record instead of deciding tax treatment from a number.",
+        "verificationTips": "Use the employer’s process for the actual transaction; do not submit the exercise template.",
+        "officialLinks": [
+          {
+            "label": "Texas resale certificate",
+            "href": "https://comptroller.texas.gov/forms/01-339.pdf#page=1",
+            "note": "Form 01-339, page 1."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask before accepting an offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Early review",
+        "question": "Who checks a new hire’s application lookup or first customer quote?"
+      },
+      {
+        "label": "Compensation",
+        "question": "What base pay is guaranteed and how are commission credits, returns and travel expenses treated?"
+      },
+      {
+        "label": "Authority",
+        "question": "Who approves pricing, split delivery, credit and stock allocation?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Test the skills and the working conditions",
+    "summary": "The first column helps you identify activities to practice. The second helps you decide whether the working arrangement fits.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "catalog",
+        "label": "Trace a part reference",
+        "summary": "Record the model, engine, year and source date along with the part number. Explain what remains to be checked.",
+        "interviewQuestions": [
+          "Can I see a reviewed example of an application exception?"
+        ]
+      },
+      {
+        "id": "terms",
+        "label": "Compare quote versions",
+        "summary": "Keep quantity, unit price, freight and approval status in separate fields so changes are visible.",
+        "interviewQuestions": [
+          "How does the team record a revised quote and a customer’s acceptance?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "label": "Escalate an unresolved item",
+        "summary": "Write the next decision and the person responsible, alongside the evidence and unknown quantity.",
+        "interviewQuestions": [
+          "Who handles an undated back order or a missing resale record?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to consider",
+    "conditionsOptions": [
+      {
+        "id": "interrupt",
+        "label": "Counter interruptions",
+        "summary": "Calls, customers and stock questions can interrupt a lookup. Consider how a team tracks incomplete work.",
+        "interviewQuestions": [
+          "How is an unfinished search handed to the next shift?"
+        ]
+      },
+      {
+        "id": "travel",
+        "label": "Territory travel",
+        "summary": "Some wholesale roles include travel and account visits. Check the expected area, overnight requirements and expense rules.",
+        "interviewQuestions": [
+          "What travel is required and what does the employer reimburse?"
+        ]
+      },
+      {
+        "id": "variable",
+        "label": "Variable compensation",
+        "summary": "A commission plan can change the timing and predictability of pay. Read its conditions and compare them with guaranteed compensation.",
+        "interviewQuestions": [
+          "How are returns, split shipments and account changes treated under the plan?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which decisions can a new hire make without approval?"
+    ],
+    "crossTrackNote": "Customer communication is useful in both tracks. Catalog verification and account ownership offer different places to develop that skill.",
+    "offlinePrintHint": "Record one work sample and one condition to discuss in your next conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Quote a split delivery without inventing stock",
+    "summary": "Choose one track and work on paper for five minutes. Product, customer, inventory and pricing records below are simulated; the public application list and tax form provide real examples of source fields.",
+    "publicLinksHeading": "Public records: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "WIX part 57502XP application list",
+        "href": "https://www2.wixfilters.com/Lookup/PartApplications.aspx?Part=57502XP",
+        "note": "Find the Transit-150 2015–2019 L5 3.2L row. Confirm current application before a real order."
+      },
+      {
+        "label": "Texas resale certificate, Form 01-339 page 1",
+        "href": "https://comptroller.texas.gov/forms/01-339.pdf#page=1",
+        "note": "See the purchaser identification and permit-number fields. Do not submit a form for this exercise."
+      }
+    ],
+    "factSummaryHeading": "Order desk card: ",
+    "factSummary": "A repair chain requests 30 filters for 2016 Transit-150 vehicles stated to have L5 3.2L engines. The captured WIX list includes that application for 57502XP. The simulated ledger shows 12 units available for allocation and 18 requested from the supplier; it gives no confirmed arrival date for the 18. The simulated account worksheet lists $8 per unit and $24 freight for the first shipment only. These are training numbers, not a real offer. The purchaser has provided only a permit number; the certificate itself is not in the file. The parts lead has assigned an inventory associate to verify the 12-unit count. The account manager decides whether to approve a conditional quote after that verification. No customer acceptance or approval has occurred.",
+    "taskA": {
+      "title": "Track A: Write the stock handoff",
+      "instruction": "Identify the application evidence and the two quantities. State the missing evidence for the balance, who checks the available count, and what must remain conditional."
+    },
+    "taskB": {
+      "title": "Track B: Draft a conditional quote",
+      "instruction": "Calculate the first shipment’s goods plus stated freight, name what is not priced or dated, and state who approves the draft. Address the missing transaction record."
+    },
+    "rubricTitle": "Check common and track-specific work",
+    "rubricPassRule": "Choose either track. Meet the two common checks and the two checks for your track.",
+    "rubricItems": [
+      "Common: Separate source application from simulated stock and terms.",
+      "Common: Keep the unconfirmed balance and missing certificate open.",
+      "Track A: Record 12 available, 18 unconfirmed and the assigned inventory check.",
+      "Track A: Do not promise fitment or delivery before current checks and approval.",
+      "Track B: Calculate first-shipment goods and freight without charging the undated balance.",
+      "Track B: Route the conditional quote to the account manager and flag the missing certificate."
+    ],
+    "sampleAnswerALabel": "Stock handoff: ",
+    "sampleAnswerA": "The captured WIX list associates 57502XP with a 2015–2019 Transit-150 L5 3.2L. The simulated ledger has 12 units available and 18 requested from the supplier with no confirmed arrival. The assigned inventory associate must verify the 12-unit count. Check the actual vehicle and current application before promising fitment. The balance stays undated and the resale certificate remains missing. Send the verified count and unresolved items to the account manager; the sheet is not an approval or customer acceptance.",
+    "sampleAnswerBLabel": "Quote note: ",
+    "sampleAnswerB": "For the first 12, simulated goods total 12 × $8 = $96; the stated $24 freight makes $120 before any tax or other charges. The 18-unit balance has no confirmed arrival, and its freight and final terms are not established, so I would not price or promise that shipment. The WIX row is source evidence; quantities and prices are simulated. A permit number alone is not the missing resale certificate. Send the conditional draft to the account manager after the assigned inventory associate verifies the count; neither approval nor customer acceptance has occurred."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Portfolio exercise",
+    "title": "Build a paper order handoff",
+    "summary": "Choose one track. Use the public manufacturer product listings or GSA’s blank commercial order form with invented examples. Read and annotate offline. Do not submit a form, reserve stock or contact a buyer.",
+    "tracks": [
+      {
+        "id": "parts",
+        "title": "Create an equipment-parts counter reference",
+        "badge": "Parts desk",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Study the two public DEWALT storage product listings and make a source index of model numbers, load ratings and product descriptions. Record the capture date and keep a link for each observation."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a desk-only intake sheet for a customer seeking a replacement accessory for a storage product. Include manufacturer, model, description, photograph field and unknown-part status. Do not assume the two products share accessories."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Prepare an exception handoff from an invented request where the model label is unreadable. Separate known product attributes from an unverified replacement number and identify the supervisor who can authorize further checking."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a separate one-page customer conversation guide for two simulated storage-product questions: a 60 lb load and an unknown accessory. Cite the two manufacturer ratings, write the question you would ask for each need, and label the accessory compatibility as unresolved. A reader should identify the correct source for each rating and the point where an authorized lead must decide the next step."
+          }
+        ]
+      },
+      {
+        "id": "account",
+        "title": "Prepare an office-supply account packet",
+        "badge": "Account team",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read blank GSA SF 1449 page 1. Make a field map separating solicitation number, order number, offer due date, line items, unit, quantity and authorized signatures. This is a public form example, not a procurement instruction."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create an invented office-supply customer brief describing a recurring paper or folder need. List the package unit, requested quantity, delivery window and unanswered buyer questions without inserting real organization data."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use a separate blank order worksheet to draft two versions after a simulated package-size change. Show the revised unit of measure, quantities and approval status; do not sign or submit a government form."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Have a reader check whether the brief, version table and proposed handoff use the same units. Deliver a customer-question list and a comparison of the two versions, clearly marked as a simulation."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Choose the next step that answers your question",
+    "summary": "Use the entry that matches your current decision.",
+    "profileLinksLabel": "Read both occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Parts Salespersons",
+        "href": "/en/career/jobs/parts-salespersons"
+      },
+      {
+        "label": "Wholesale Sales Representatives",
+        "href": "/en/career/jobs/sales-representatives-wholesale-and-manufacturing-except-technical-and-scientific-products"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore which activities interest you.",
+        "purposeHint": "Use when the direction is still open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Consider your preferred conditions and working style.",
+        "purposeHint": "Use when travel or schedule matters.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Explore another pair of jobs.",
+        "purposeHint": "Use when an adjacent role interests you.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save questions",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career worksheet",
+        "description": "Record a work sample and interview questions.",
+        "purposeHint": "Use before talking with an employer.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "How do parts sales and wholesale sales differ?",
+      "answer": "Parts sales centers on the correct application, identifiable item and stock. A wholesale representative develops the business account and order terms. Some employers combine them, so ask who verifies stock and who owns pricing and acceptance."
+    },
+    {
+      "id": "switch",
+      "question": "Can a parts salesperson move into wholesale sales?",
+      "answer": "Yes. Product knowledge, stock records and business-customer communication can transfer. Add a conditional quote with quantity, freight and approval status, and explain how you would follow an account through a delayed shipment."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare the pay in two offers?",
+      "answer": "Separate guaranteed base pay and hours from commissions, bonuses and reimbursements. Ask which responsibilities count toward grade changes and how the plan treats returns or split shipments. Avoid a role described as account development if the actual work is only data entry with no reviewed customer or quote exposure. Compare the same city, level and period, then include benefits, travel and training costs."
+    },
+    {
+      "id": "tax",
+      "question": "Does a salesperson need a resale certificate?",
+      "answer": "The resale certificate is a transaction document, not an individual occupational credential. The purchaser and seller must handle the actual sale under the relevant state rules. In Texas a permit number alone is not the certificate; route the missing document through the employer’s process."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "Catalog search can surface a candidate item and order software can organize quantities and quote drafts. An outdated application or unverified supplier date can still create a wrong promise. Check source date and inventory, and leave price, credit and delivery decisions to the people authorized by the employer."
+    },
+    {
+      "id": "sample",
+      "question": "What should a candidate bring to an interview?",
+      "answer": "Bring a simulated application note or conditional quote with clear source references, calculations and unresolved conditions. Show how a reviewer can distinguish inventory from a supplier request and a proposed term from an approved order. Keep real customer information out of the sample."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "tasks",
+      "title": "Occupations and national wages",
+      "links": [
+        {
+          "label": "O*NET parts salesperson",
+          "href": "https://www.onetonline.org/link/details/41-2022.00",
+          "note": "Tasks and context."
+        },
+        {
+          "label": "O*NET wholesale representative",
+          "href": "https://www.onetonline.org/link/details/41-4012.00",
+          "note": "Nontechnical category."
+        },
+        {
+          "label": "Parts wages",
+          "href": "https://www.onetonline.org/link/localwages/41-2022.00",
+          "note": "BLS national 2025 percentiles."
+        },
+        {
+          "label": "Wholesale wages",
+          "href": "https://www.onetonline.org/link/localwages/41-4012.00",
+          "note": "BLS national 2025 percentiles."
+        },
+        {
+          "label": "BLS education and training",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Typical entry education and training."
+        }
+      ]
+    },
+    {
+      "id": "references",
+      "title": "Public records and state guidance",
+      "links": [
+        {
+          "label": "WIX application list",
+          "href": "https://www2.wixfilters.com/Lookup/PartApplications.aspx?Part=57502XP",
+          "note": "Transit-150 application row."
+        },
+        {
+          "label": "Texas Form 01-339",
+          "href": "https://comptroller.texas.gov/forms/01-339.pdf#page=1",
+          "note": "Resale certificate fields."
+        },
+        {
+          "label": "Texas resale FAQ",
+          "href": "https://comptroller.texas.gov/taxes/sales/faq/resale.php",
+          "note": "Certificate and permit distinction."
+        },
+        {
+          "label": "California Regulation 1668",
+          "href": "https://cdtfa.ca.gov/lawguides/vol1/sutr/1668.html",
+          "note": "Sale-for-resale evidence."
+        }
+      ]
+    },
+    {
+      "id": "other-tracks",
+      "title": "Additional public practice materials",
+      "links": [
+        {
+          "label": "GSA SF 1449",
+          "href": "https://www.gsa.gov/system/files/SF1449-21.pdf#page=1",
+          "note": "Blank commercial solicitation and order form, revision 11/2021."
+        },
+        {
+          "label": "DEWALT two-drawer unit",
+          "href": "https://www.dewalt.com/en-us/product/dwst08520/toughsystem-20-dxl-30-2-drawers",
+          "note": "Manufacturer product specifications."
+        },
+        {
+          "label": "DEWALT wheeled toolbox",
+          "href": "https://www.dewalt.com/en-us/product/dwst28100/28-711mm-tool-box-wheels",
+          "note": "Manufacturer product specifications."
+        },
+        {
+          "label": "BLS wholesale sales overview",
+          "href": "https://www.bls.gov/ooh/sales/wholesale-and-manufacturing-sales-representatives.htm",
+          "note": "Work contexts including food, office supplies and clothing."
+        }
+      ]
+    }
+  ]
+}

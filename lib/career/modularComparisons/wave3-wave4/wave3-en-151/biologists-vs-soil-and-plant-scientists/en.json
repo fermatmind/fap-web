@@ -1,0 +1,643 @@
+{
+  "pairId": "biologists-vs-soil-and-plant-scientists",
+  "locale": "en",
+  "title": "Biologist vs. Soil and Plant Scientist: Explain Uneven Growth or Decide What the Site Needs?",
+  "shortTitle": "Biologist vs. Soil and Plant Scientist",
+  "description": "Compare plant observations and soil or crop decisions through U.S. wage data, state practice boundaries, and a five-minute emergence exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "One strip of a field has 12 emerged seedlings. Another has 20. Before accepting a soil explanation, check whether the strips were counted at the same time and how many seeds each started with. A biologist can design the comparison that explains a difference in plant growth. A soil and plant scientist can connect plant observations with soils, water or management records to guide the next field decision. The titles converge in a field trial and separate again when the work calls for a site recommendation or a broader biological explanation.",
+    "roleA": {
+      "badgeTitle": "Biologist",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Research Biologist · Biological Scientist",
+      "keywords": "Plant measurement, hypothesis testing, field and lab evidence"
+    },
+    "roleB": {
+      "badgeTitle": "Soil and Plant Scientist",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Agronomist · Research Soil Scientist",
+      "keywords": "Agronomic trials, soil survey, management decisions"
+    },
+    "interviewBoundaryTitle": "Ask what a completed assignment looks like",
+    "interviewBoundaryQuestions": [
+      "Which plant response would I measure and how do you decide whether the comparison is interpretable?",
+      "Would I be adjusting a field trial, helping a grower interpret site conditions or preparing a regulated soil evaluation? Who reviews the output?"
+    ],
+    "riasecBoundaryNote": "Holland ICR and IRC are the highest three FermatMind interest dimensions for these two profiles. Sample the work to explore your interest. Check field skills, preparation and qualifications separately."
+  },
+  "topology": {
+    "title": "Follow a plant result from plot to recommendation",
+    "summary": "Crop and soil work takes place at the scale of a property, management zone or trial, while a biological study may ask about a process across plants or conditions. Even within one trial the decision depends on whether the problem lies in observation timing, site evidence or the test itself.",
+    "ariaLabel": "Three-step workflows for Biologist and Soil and Plant Scientist",
+    "leftZoneTitle": "Biologist",
+    "leftSteps": [
+      {
+        "title": "Define the observation",
+        "detail": "Write down the biological question, observations, time since planting and unit. A planted seed and an emergence count belong in different columns."
+      },
+      {
+        "title": "Check the comparison",
+        "detail": "Look at sample sizes, seed lots and the observation window before interpreting a difference. Carry missing denominators and dates into the review instead of calculating from incomplete records."
+      },
+      {
+        "title": "State the evidence",
+        "detail": "Write a plot-level observation with limits and a proposed comparison. Show whether a follow-up would test a biological explanation or simply make the record more comparable."
+      }
+    ],
+    "centerZoneTitle": "Plot records and a mapped soil area",
+    "upperBridge": {
+      "title": "Evidence moves to the site review",
+      "line1": "Observation date and denominator",
+      "line2": "Keep the observation method and exceptions with each count."
+    },
+    "lowerBridge": {
+      "title": "Site documentation returns",
+      "line1": "Map context and management history",
+      "line2": "Identify the fields that could change the biological comparison."
+    },
+    "rightZoneTitle": "Soil and Plant Scientist",
+    "rightSteps": [
+      {
+        "title": "Build the site context",
+        "detail": "Use NRCS Web Soil Survey for a mapped area of interest and record the map unit and scale. Add any local records needed to resolve the actual plot conditions."
+      },
+      {
+        "title": "Check management inputs",
+        "detail": "Distinguish a soil property from a recorded management choice such as planting date or irrigation. A soil map can guide a question while the plot log tells you what happened there."
+      },
+      {
+        "title": "Return a conditional recommendation",
+        "detail": "Explain the decision your evidence supports, what would require a site evaluation, and which person can issue or implement the recommendation."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What each role changes after seeing the same plants",
+    "summary": "The visible rows address work products, tools, friction and the question at the center of the job. The other rows cover hiring settings, training and authority.",
+    "roleAColumn": "Biologist",
+    "roleBColumn": "Soil and Plant Scientist",
+    "expandButtonLabel": "Show 3: hiring settings, preparation, signing authority",
+    "collapseButtonLabel": "Hide 3: hiring settings, preparation, signing authority",
+    "rows": [
+      {
+        "id": "compare-0",
+        "dimension": "Deliverable",
+        "roleA": "A research note or report that connects measured plant changes to the evidence and the limits of the study. The strongest evidence may show when two plots can be compared or which biological explanation remains open.",
+        "roleB": "A plot analysis, crop trial brief, interpreted soil map or management recommendation. The reader needs to know which soil or crop observations apply to a specific area and which decisions still need field verification.",
+        "defaultVisible": true
+      },
+      {
+        "id": "compare-1",
+        "dimension": "Daily tools and materials",
+        "roleA": "Field notebooks, emergence count sheets, seed or plot identifiers, spreadsheets and analysis software. The important material is the documented method, because an apparent trend can change if count dates or numbers planted were different.",
+        "roleB": "Web Soil Survey and SSURGO data, map-unit descriptions, field trial records and GIS. A useful map report records the area of interest, the printed scale and any site information needed before treating mapped conditions as a property of the trial plot.",
+        "defaultVisible": true
+      },
+      {
+        "id": "compare-2",
+        "dimension": "Work friction",
+        "roleA": "Some work follows planting or observation windows outdoors. A missed count can delay comparisons or put more work into interpreting incomplete evidence. Other roles spend substantial time at a desk or lab on records and figures.",
+        "roleB": "Farm visits, field observations and a growing season can shape the schedule. Extension can add meetings with land users. A research soil role can spend more time checking maps and lab or plot records. Ask which travel and deadlines follow weather or farm operations.",
+        "defaultVisible": true
+      },
+      {
+        "id": "compare-3",
+        "dimension": "Scale of the question",
+        "roleA": "Ask what the observed plants reveal about a response. A credible explanation depends on what comparisons were made and what else may have changed. The result may inform a new hypothesis that extends beyond the field site.",
+        "roleB": "Ask what the evidence means for a crop, trial or land decision. A county map, on-farm trial and state-regulated evaluation each answer questions at a different scale. The role has to communicate when it can responsibly give a local recommendation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "compare-4",
+        "dimension": "Hiring settings",
+        "roleA": "Research labs, universities, agencies and project teams can use a biologist to design observations, support a study or interpret outcomes. Work can follow grant and study timelines. Verify whether the position owns sampling design, data review or only part of the workflow.",
+        "roleB": "Land-grant universities, extension teams, agricultural employers, agencies and consultancies use soil and plant work. A field trial can follow planting and harvest, extension can follow client needs, and a regulated evaluation depends on the service and when it is commissioned.",
+        "defaultVisible": false
+      },
+      {
+        "id": "compare-5",
+        "dimension": "Preparation",
+        "roleA": "O*NET's specialty is in a high preparation zone. Make your case with a supervised study, a credible comparison and writing that states what the evidence can support. Bachelor's graduates can look for paid field or research support if the position offers supervised skill progression.",
+        "roleB": "BLS describes a bachelor's degree as typical for the broader agricultural and food scientist family, with some roles needing graduate education. Soil coursework, agronomy and a supervised field trial can help where the posting asks you to interpret soil and crop measurements.",
+        "defaultVisible": false
+      },
+      {
+        "id": "compare-6",
+        "dimension": "Signing authority",
+        "roleA": "An employer can designate a researcher to prepare a study report without granting independent authority to release it or recommend action on a client's land. Access and review depend on the project's rules.",
+        "roleB": "State law can govern professional soil work. Verify the service and any exemptions, the review or signature requirement, and who is licensed. Internal trial analysis and a regulated public-facing soil evaluation need to be assessed against their own duties.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A low emergence count reaches a site meeting",
+    "summary": "A simulated field trial reports two different counts. The team also has a soil map. Before choosing a cause or changing how the field is managed, it has to establish what each record covers.",
+    "triggerLabel": "The available record: ",
+    "triggerBody": "An east strip was counted on Tuesday and a west strip on Thursday. The two records show the same seed lot. Planting dates, seed counts and a week of irrigation records are missing. Both strips fall in the same published map unit.",
+    "triggerCaveat": "For this example the research lead can clear a publishable observations memo. The trial manager can approve a verification visit and later management changes. The assigned field team executes the approved work.",
+    "rows": [
+      {
+        "stage": "Check the comparison",
+        "roleLabel": "Biologist",
+        "tone": "roleA",
+        "verifiedFacts": "The counts share a documented seed lot. Dates of observation differ.",
+        "openGaps": "Elapsed time since planting and numbers of seeds planted are unresolved.",
+        "actionAndApproval": "Ask for the plot log and matched timing before comparing emergence proportions. Submit a bounded note to the research lead."
+      },
+      {
+        "stage": "Check the site record",
+        "roleLabel": "Soil and plant scientist",
+        "tone": "roleB",
+        "verifiedFacts": "The map labels both strips with one mapped unit and does not measure their individual conditions.",
+        "openGaps": "Plot locations, irrigation and ground verification need to support a recommendation.",
+        "actionAndApproval": "Request verification rather than assuming that the mapped unit describes every plant. Route the scoped visit to the trial manager for approval."
+      },
+      {
+        "stage": "Review the corrected packet",
+        "roleLabel": "Trial manager",
+        "tone": "roleB",
+        "verifiedFacts": "A corrected packet can pair plot ID, planted count, days since planting, map source and local records.",
+        "openGaps": "A site match still leaves cause open. A proposed action must have its own approval.",
+        "actionAndApproval": "Log the review. If the trial manager approves a visit or change, the assigned field team can carry out that scope."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Specify what would support the next decision",
+    "recoveryAcceptanceCriteria": "The research memo must show both count dates and tell the reader whether denominators and elapsed time are available. The soil record must link the map release and unit to the site and say which local observations still matter. Resolve the gaps before presenting an emergence comparison or an actionable explanation. The field plan needs its own authorization.",
+    "defenseLayerNote": "A soil survey is a regional or local mapping resource at a stated scale. Mapping provides context for the next site question, while direct plot evidence is what resolves a within-site interpretation."
+  },
+  "payAndCerts": {
+    "title": "How soil work, research and training are priced",
+    "summary": "Read the wage distribution for market context. Then price the level, season, travel and training of the opportunity you could actually take.",
+    "salaryHeading": "What the wage table and written offers cover",
+    "salaryBody": "The soil and plant scientist median is below the broader biology group median. Its 75th percentile is above that benchmark, which shows why a single middle value hides overlap. May 2025 BLS OEWS national annual wages in U.S. dollars, P10 / P25 / P50 / P75 / P90: Biological Scientists, All Other (19-1029) $60,430 / $76,800 / $98,920 / $127,670 / $168,010. Soil and Plant Scientists (19-1013) $48,680 / $61,660 / $78,850 / $103,740 / $138,120. These are contemporaneous employee wage distributions in the same national market and units. The first row is a residual SOC group and the second is a detailed occupation, so subtracting them cannot estimate the job-title pay gap. OEWS uses straight-time gross pay and excludes overtime premiums, employer benefit costs and the self-employed. California and New York state medians for the residual group are $113,530 and $104,120, respectively. Soil and plant scientist medians are $91,930 in California and $77,800 in New York. The scope remains parent group versus detailed occupation in each state.\n\nA biology opening can set pay around a research appointment, field season or salaried staff level. A soil or agronomy opening can offer agency or extension salary, research pay, consulting or a role combining agronomy and commercial activity. Compare fixed pay with written project or sales variable terms if present. Reimbursements for mileage or overnight field travel cover costs. For regulated work, verify how the job treats supervised time and whether licensure changes tasks or classification.\n\nIn the same metro and at comparable responsibility, compare actual annual cash plus separately priced benefit contributions and unreimbursed costs. A paid technician or agricultural research opening at bachelor's level can start cash flow earlier if hired. Compare that path with a graduate offer using net tuition and fees after grants, funded terms and loans. Include season gaps, site travel, paid experience qualifying for a license where relevant and year-five debt. A route that pays sooner may still require further study for your chosen level.",
+    "certs": [
+      {
+        "name": "Soil scientist license and exemptions",
+        "officialScope": "States regulate defined professional activities and services. North Carolina defines regulated soil science practice and lists exemptions. Virginia requires a license for covered soil evaluation and has separate exceptions and qualification routes.",
+        "workplaceBoundary": "Degree coursework, experience and an exam can support an application. A researcher, agronomist or extension employee should check the underlying duties. A map printout does not establish regulated practice authority.",
+        "verificationTips": "Verify which services and documents the job offers to the public, the authority over them and whether a state exception covers the role.",
+        "officialLinks": [
+          {
+            "label": "North Carolina Soil Scientist Licensing Act",
+            "href": "https://www.ncleg.gov/enactedlegislation/statutes/html/bychapter/chapter_89f.html",
+            "note": "Definitions, practice and exemptions."
+          },
+          {
+            "label": "Virginia professional soil scientist licensure",
+            "href": "https://law.lis.virginia.gov/vacode/title54.1/chapter22/section54.1-2205/",
+            "note": "License and qualification routes."
+          },
+          {
+            "label": "Virginia soil evaluation exceptions",
+            "href": "https://law.lis.virginia.gov/vacode/title54.1/chapter22/section54.1-2201/",
+            "note": "Defined exceptions."
+          }
+        ]
+      },
+      {
+        "name": "Site access and research supervision",
+        "officialScope": "A supervised trial or extension project assigns its own data access, visit and review roles. Collection of regulated material can need additional permission, separate from an ordinary site visit or map interpretation.",
+        "workplaceBoundary": "An employer can teach trial record review without authorizing an employee to collect regulated specimens or issue a service on behalf of the organization.",
+        "verificationTips": "Check landowner access, the project's written field responsibilities and who signs off on the final advice or report.",
+        "officialLinks": [
+          {
+            "label": "USDA Web Soil Survey",
+            "href": "https://www.nrcs.usda.gov/resources/data-and-reports/web-soil-survey",
+            "note": "Intended map use and confirmation needs."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the duties behind the pay range",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Travel cost",
+        "question": "How are growing-season travel, personal vehicle use and overnight work reimbursed?"
+      },
+      {
+        "label": "Field season",
+        "question": "What weeks are guaranteed and what happens to pay after the field phase ends?"
+      },
+      {
+        "label": "Level criteria",
+        "question": "Does a promotion require supervised evaluation work, technical interpretation or independent review?"
+      },
+      {
+        "label": "Variable cash",
+        "question": "Is there a commercial target or project bonus, and what part is guaranteed in the written terms?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Desk portfolio",
+    "title": "Build a plant evidence or site interpretation portfolio",
+    "summary": "Use public USDA material alongside published plant observations. Each week ends with an artifact whose input and limitations another person can check.",
+    "tracks": [
+      {
+        "id": "portfolio-0",
+        "title": "Plant growth evidence",
+        "badge": "Biology route",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Choose a public Nature's Notebook plant record export. Document observation dates, individuals and the phenophase. Preserve the untouched source beside your notes."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Choose an outcome that can be described from the records. Make a denominator and timing worksheet, with a rule for distinguishing an unknown from a zero."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Compare published observational entries in the same window and describe one plausible alternative interpretation. Give a reader enough information to reproduce your selected rows."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a field evidence brief with a figure, a source note and a proposal for a comparable observation. Have the reviewer identify one supported claim and one unresolved question."
+          }
+        ]
+      },
+      {
+        "id": "portfolio-1",
+        "title": "Soil map and site context",
+        "badge": "Soil and plant route",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Choose a public area in Web Soil Survey and save the area of interest and soil map as a desk artifact. Record the map-unit symbols and publication or access details."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the soil data dictionary or map report. Create a table of three map-unit fields and define the unit or label, support and expected limitation."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a site verification plan for an imagined trial over the map. Distinguish map information, field record needs and the approvals someone would arrange before doing the work."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Produce a two-page report with a map and conditional site interpretation. Ask a reviewer to point to one place where the map helps and one decision that requires independent evidence."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Find your preferred question and the job conditions that suit you",
+    "summary": "Someone who loves plant growth may enjoy either job. Compare the skill you want to practice and the conditions you need in separate lists.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Make an interpretable comparison",
+        "summary": "Name a growth outcome and the timing and denominator required for a fair comparison.",
+        "interviewQuestions": [
+          "Which field in the plot log did a reviewer ask you to clarify on a recent report?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleA",
+        "label": "Write a limit that survives a handoff",
+        "summary": "Say how observation conditions constrain the biological explanation. Bring an example of where a figure could mislead.",
+        "interviewQuestions": [
+          "What does a successful supervised study report look like here?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "Read a soil map at its scale",
+        "summary": "Explain a map unit and why its boundary cannot identify an individual plot's soil conditions.",
+        "interviewQuestions": [
+          "What actual site evidence does your team need alongside Web Soil Survey?"
+        ]
+      },
+      {
+        "id": "skill-4",
+        "track": "roleB",
+        "label": "Describe the next management decision",
+        "summary": "Connect a specific data gap to an option the grower or trial manager can verify with approval.",
+        "interviewQuestions": [
+          "Which field decision or recommendation would a new employee help write?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "work-1",
+        "track": "roleA",
+        "label": "Timing and repeated observation",
+        "summary": "Evaluate how weather, a time-sensitive observation or a missed count affects your week and whether someone can share coverage.",
+        "interviewQuestions": [
+          "What happens if a trial or site schedule changes after I make travel plans?"
+        ]
+      },
+      {
+        "id": "work-2",
+        "track": "roleA",
+        "label": "Evidence review time",
+        "summary": "Ask whether the role makes space for interpretation and writing between field periods.",
+        "interviewQuestions": [
+          "How many weeks in the work plan cover data review and writing?"
+        ]
+      },
+      {
+        "id": "work-3",
+        "track": "roleB",
+        "label": "Site travel and client work",
+        "summary": "Check routes, vehicle arrangements and whether extension or consulting conversations are part of the job.",
+        "interviewQuestions": [
+          "How does travel change between planting and the off-season?"
+        ]
+      },
+      {
+        "id": "work-4",
+        "track": "roleB",
+        "label": "Supervised progression",
+        "summary": "Where license or program authority matters, confirm who supervises qualifying work and how permission changes as you gain experience.",
+        "interviewQuestions": [
+          "Which duties could I take on after supervised experience or licensure?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring a plot note and a map question. Ask the employer which artifact a new employee finishes and who reviews it."
+    ],
+    "crossTrackNote": "You can like agronomy and prefer research hours, or love field data and dislike travel. Keep those judgments independent as you compare real openings.",
+    "offlinePrintHint": "Save the timing, travel and authority questions next to the two openings you want to compare."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Check two emergence counts before changing the field plan",
+    "summary": "Pick one five-minute track. The USDA source explains soil map use. All plot data and permissions below are simulated and can be used offline.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Original reference: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "USDA Web Soil Survey",
+        "href": "https://websoilsurvey.nrcs.usda.gov/app/",
+        "note": "Read the intended use and on-site investigation statement."
+      },
+      {
+        "label": "NRCS SSURGO Portal",
+        "href": "https://www.nrcs.usda.gov/resources/data-and-reports/ssurgo-portal",
+        "note": "See the mapped soil units and the attributes available with the mapped data."
+      }
+    ],
+    "factSummaryHeading": "Offline exercise card: ",
+    "factSummary": "Public reference. Web Soil Survey provides mapped soil data for an area of interest. USDA says some conservation and engineering uses need on-site investigation.\n\nSimulated trial card. The East strip has 12 emerged seedlings on Tuesday. West has 20 on Thursday. The seed lot matches. The number planted, days since planting and recent irrigation entries are absent. Both fall under map unit M on the example map. The research lead can clear an evidence note for the study recorder to send. The trial manager can authorize a site check for the assigned field team. No management change is approved.",
+    "taskA": {
+      "title": "Track A · evidence memo",
+      "instruction": "Capture both counts with days, identify what still prevents a comparison of emergence proportions, and state the approvals and roles behind your note."
+    },
+    "taskB": {
+      "title": "Track B · site verification",
+      "instruction": "Use the map unit and plot record to ask for verification that would change your decision. Specify the missing biological inputs too, and name the site approval and execution roles."
+    },
+    "rubricTitle": "Check your handoff",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Choose one track. Meet both common checks and both checks for your track.",
+    "rubricItems": [
+      "Common: Report 12 Tuesday at East and 20 Thursday at West without declaring an emergence-rate difference.",
+      "Common: Keep irrigation records missing and management change unapproved.",
+      "Track A: Request the number planted and comparable timing since planting.",
+      "Track A: Distinguish evidence approval and delivery.",
+      "Track B: Use map unit M as background. Request a local record to verify, the number planted in each strip, and the days since planting for each count.",
+      "Track B: Distinguish site approval and execution."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "East had 12 emerged seedlings Tuesday and West had 20 Thursday. I would keep those as counts. I need the number planted in each strip and observations at comparable times after planting to compare proportions. The seed lot matches, but irrigation records are missing and no change is approved. I would give this note to the research lead for clearance and ask the study recorder to send it after approval.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "East has 12 emerged seedlings Tuesday and West 20 Thursday. Map unit M supplies context and may miss plot-level differences. I would ask for the local irrigation log, numbers planted and comparable days since planting before interpreting emergence proportions. The trial manager must authorize a site check before the assigned field team carries it out. I would keep management unchanged under the current approval status and preserve the original counts in the verification request."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Once you know which work you prefer, pick the tool that helps you examine the remaining choice.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore whether direct observation, investigation or working with site information draws you in.",
+        "purposeHint": "Find a work activity you want to try.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Check your preferred balance among desk time, outdoor observations and advising people.",
+        "purposeHint": "Use this when the setting or work style is your open question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "roleA",
+        "title": "Put two job profiles side by side",
+        "description": "Try an agronomy, conservation or research technician comparison alongside these two roles.",
+        "purposeHint": "Use it when you have another title on your shortlist.",
+        "ctaLabel": "Compare two jobs",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record your next step",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Prepare for your next conversation",
+        "description": "Record your example plot note, training budget and questions about site authority.",
+        "purposeHint": "Use this when you already know what you want to verify.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Biologist",
+        "href": "/en/career/jobs/biologists"
+      },
+      {
+        "label": "Soil and Plant Scientist",
+        "href": "/en/career/jobs/soil-and-plant-scientists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "Can a biologist specialize in plants?",
+      "answer": "Yes. Plant biology can include the same kinds of measurements found in a crop study. Its target may be a wider question about how a plant responds. Soil and plant work can turn the trial into a site or management decision. Compare the employer's assignment, especially who owns the biological explanation and who issues the recommendation."
+    },
+    {
+      "id": "license",
+      "question": "Is a soil scientist license required in every U.S. job?",
+      "answer": "The job title alone can't settle that. Verify the state and the service. North Carolina defines regulated soil science practice and exemptions. Virginia licenses covered soil evaluation and also lists exceptions. A research or internal trial position can involve soil science without presenting the same authority question as an external evaluation. Review your duties and who signs the documents before assuming which requirements apply."
+    },
+    {
+      "id": "pay",
+      "question": "Do agronomy offers pay more if they include client or sales work?",
+      "answer": "It depends on how that employer pays for the extra responsibility. Fixed cash, variable project or sales pay and expenses are separate items in the written terms. Check whether the level credits independent field interpretation, licensed functions where needed or account duties. If you want science work, avoid a role whose deliverable is an order form with no evidence analysis. Compare offers at the same level and location by guaranteed cash, thresholds for variable pay, mileage, seasonal load and benefits."
+    },
+    {
+      "id": "automation",
+      "question": "What can mapping and analysis tools automate in 2026?",
+      "answer": "Web Soil Survey can generate a map and report for a defined area. GIS can join compatible spatial and tabular records, and a spreadsheet or script can flag incomplete trial rows. Someone still needs to check scale, timing and local ground evidence. A tool can draw both plots inside a mapped unit, yet it cannot verify that their soils, treatment history or observation dates make them equivalent."
+    },
+    {
+      "id": "study",
+      "question": "Which college courses should I compare?",
+      "answer": "For a biology track, look for supervised research, statistics and practice interpreting plant or ecological observations. For soil and plant work, compare soil science, crop or plant science, field methods and the option to work with extension or trials. If you expect to provide regulated services, compare the actual state board's accepted coursework and experience with the degree plan before you enroll."
+    },
+    {
+      "id": "portfolio",
+      "question": "What can a strong field portfolio show without a farm?",
+      "answer": "Use released evidence to demonstrate what you would verify. A biology sample can show an observation window and an honest denominator. A soil and plant sample can pair a public soil map and its stated limits with one management question. Show how a local record or on-site verification could change the interpretation. A simple document is enough if a reviewer can follow the trail."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "jobs",
+      "title": "Occupations, preparation and wage tables",
+      "links": [
+        {
+          "label": "O*NET: Biologist",
+          "href": "https://www.onetonline.org/link/summary/19-1029.04",
+          "note": "Occupation-level tasks, job titles and Job Zone."
+        },
+        {
+          "label": "O*NET: Soil and Plant Scientist",
+          "href": "https://www.onetonline.org/link/summary/19-1013.00",
+          "note": "Occupation-level tasks, job titles and Job Zone."
+        },
+        {
+          "label": "O*NET preparation: Biologist",
+          "href": "https://www.onetonline.org/link/summary/19-1029.04#JobZone",
+          "note": "Preparation categories apply to the O*NET specialty."
+        },
+        {
+          "label": "O*NET preparation: Soil and Plant Scientist",
+          "href": "https://www.onetonline.org/link/summary/19-1013.00#JobZone",
+          "note": "Experience and training scope."
+        },
+        {
+          "label": "BLS OEWS survey notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "May 2025 wage definition, coverage and exclusions."
+        },
+        {
+          "label": "BLS wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Interpreting the distributions and median."
+        },
+        {
+          "label": "National wage table for Biologist",
+          "href": "https://www.onetonline.org/link/localwages/19-1029.04",
+          "note": "May 2025 BLS residual SOC 19-1029."
+        },
+        {
+          "label": "California wage table for Biologist",
+          "href": "https://www.onetonline.org/link/localwages/19-1029.04?st=CA",
+          "note": "Same occupation or parent scope as the national table."
+        },
+        {
+          "label": "New York wage table for Biologist",
+          "href": "https://www.onetonline.org/link/localwages/19-1029.04?st=NY",
+          "note": "Same occupation or parent scope as the national table."
+        },
+        {
+          "label": "National wage table for Soil and Plant Scientist",
+          "href": "https://www.onetonline.org/link/localwages/19-1013.00",
+          "note": "May 2025 BLS detailed SOC."
+        },
+        {
+          "label": "California wage table for Soil and Plant Scientist",
+          "href": "https://www.onetonline.org/link/localwages/19-1013.00?st=CA",
+          "note": "Same occupation or parent scope as the national table."
+        },
+        {
+          "label": "New York wage table for Soil and Plant Scientist",
+          "href": "https://www.onetonline.org/link/localwages/19-1013.00?st=NY",
+          "note": "Same occupation or parent scope as the national table."
+        },
+        {
+          "label": "Federal Student Aid: compare aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Costs, grant aid, earned income and loans belong on separate lines."
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "title": "Work materials, tools and authority",
+      "links": [
+        {
+          "label": "USDA Web Soil Survey",
+          "href": "https://www.nrcs.usda.gov/resources/data-and-reports/web-soil-survey",
+          "note": "Area of interest, map outputs and site confirmation limits."
+        },
+        {
+          "label": "NRCS SSURGO Portal",
+          "href": "https://www.nrcs.usda.gov/resources/data-and-reports/ssurgo-portal",
+          "note": "Soil map and attribute data."
+        },
+        {
+          "label": "North Carolina soil scientist statute",
+          "href": "https://www.ncleg.gov/enactedlegislation/statutes/html/bychapter/chapter_89f.html",
+          "note": "See definitions and exempted work."
+        },
+        {
+          "label": "Virginia soil evaluation licensure",
+          "href": "https://law.lis.virginia.gov/vacode/title54.1/chapter22/section54.1-2205/",
+          "note": "See licensure and accepted training routes."
+        },
+        {
+          "label": "Virginia exceptions",
+          "href": "https://law.lis.virginia.gov/vacode/title54.1/chapter22/section54.1-2201/",
+          "note": "Review soil evaluation exceptions in the statute."
+        },
+        {
+          "label": "BLS Agricultural and Food Scientists",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/agricultural-and-food-scientists.htm",
+          "note": "Parent handbook group, workplace, education and licensing context."
+        },
+        {
+          "label": "USA-NPN Observational Data",
+          "href": "https://www.usanpn.org/data/observational",
+          "note": "Plant observation data and filters."
+        },
+        {
+          "label": "QGIS joins and relations",
+          "href": "https://docs.qgis.org/latest/en/docs/user_manual/working_with_vector/joins_relations.html",
+          "note": "Linking layer and table records."
+        },
+        {
+          "label": "USDA Web Soil Survey instructions",
+          "href": "https://websoilsurvey.nrcs.usda.gov/app/",
+          "note": "Area of interest, Soil Map tab and site investigation limits."
+        }
+      ]
+    }
+  ]
+}

@@ -28,25 +28,26 @@ type Props = {
   searchParams?: Promise<{ plugins?: string | string[] }>;
 };
 
+const comparisonLocales = ["zh", "en", "zh-TW"] as const;
+const hrefLanguages = { zh: "zh-CN", en: "en", "zh-TW": "zh-TW" } as const;
+
 function getPreview(locale: string, pairSlug: string) {
   if (!isFixedComparisonPreviewEnabled() || !isFixedComparisonLocale(locale)) notFound();
   const pair = resolveFixedComparisonPair(pairSlug);
   if (!pair) notFound();
   const modularSpec = getModularComparisonSpec(locale, pairSlug);
-  if (modularSpec) {
-    const hasAllModularLocales = (["zh", "en", "zh-TW"] as const).every(
-      (language) => getModularComparisonSpec(language, pairSlug),
-    );
-    return { modularSpec, hasAllModularLocales, draft: null, pair, locale };
-  }
+  const modularLocales = modularSpec
+    ? comparisonLocales.filter((language) => getModularComparisonSpec(language, pairSlug))
+    : [];
+  if (modularSpec) return { modularSpec, modularLocales, draft: null, pair, locale };
   const draft = readFixedComparisonDraft(locale, pairSlug);
   if (!draft) notFound();
-  return { modularSpec: null, hasAllModularLocales: false, draft, pair, locale };
+  return { modularSpec: null, modularLocales, draft, pair, locale };
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale: input, pair: pairSlug } = await params;
-  const { locale, pair, draft, modularSpec, hasAllModularLocales } = getPreview(input, pairSlug);
+  const { locale, pair, draft, modularSpec, modularLocales } = getPreview(input, pairSlug);
   const title = modularSpec ? modularSpec.title : draft.title;
   const description = modularSpec ? modularSpec.description : draft.description;
   return {
@@ -54,12 +55,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description,
     alternates: {
       canonical: `${CANONICAL_SITE_URL}${fixedComparisonPath(locale, pair)}`,
-      ...(hasAllModularLocales ? {
+      ...(modularLocales.length > 1 ? {
         languages: {
-          "zh-CN": `${CANONICAL_SITE_URL}${fixedComparisonPath("zh", pair)}`,
-          en: `${CANONICAL_SITE_URL}${fixedComparisonPath("en", pair)}`,
-          "zh-TW": `${CANONICAL_SITE_URL}${fixedComparisonPath("zh-TW", pair)}`,
-          "x-default": `${CANONICAL_SITE_URL}${fixedComparisonPath("en", pair)}`,
+          ...Object.fromEntries(modularLocales.map((language) => [
+            hrefLanguages[language], `${CANONICAL_SITE_URL}${fixedComparisonPath(language, pair)}`,
+          ])),
+          ...(modularLocales.includes("en") ? { "x-default": `${CANONICAL_SITE_URL}${fixedComparisonPath("en", pair)}` } : {}),
         },
       } : {}),
     },
@@ -69,7 +70,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function FixedComparisonPreviewPage({ params, searchParams }: Props) {
   const { locale: input, pair: pairSlug } = await params;
-  const { draft, modularSpec, locale, pair, hasAllModularLocales } = getPreview(input, pairSlug);
+  const { draft, modularSpec, locale, pair, modularLocales } = getPreview(input, pairSlug);
 
   if (modularSpec) {
     const requestedFlags = resolveModularPluginFlags(modularSpec.defaultPlugins, (await searchParams)?.plugins);
@@ -104,7 +105,7 @@ export default async function FixedComparisonPreviewPage({ params, searchParams 
           spec={prunedSpec}
           locale={locale}
           pair={pair}
-          hasAllModularLocales={hasAllModularLocales}
+          alternateLocales={modularLocales.length > 1 ? modularLocales : []}
           pluginFlags={effectiveFlags}
         />
       </>

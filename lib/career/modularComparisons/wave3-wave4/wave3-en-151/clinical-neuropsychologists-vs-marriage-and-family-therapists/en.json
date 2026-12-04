@@ -1,0 +1,601 @@
+{
+  "pairId": "clinical-neuropsychologists-vs-marriage-and-family-therapists",
+  "locale": "en",
+  "title": "Clinical Neuropsychologists vs. Marriage and Family Therapists: Cognitive Assessment or Relationship Therapy?",
+  "shortTitle": "Clinical Neuropsychologists vs. Marriage and Family Therapists",
+  "description": "Compare U.S. clinical neuropsychology and marriage and family therapy by the care each provides, training and licensure in two states, and May 2025 wages.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A family at a U.S. rehab clinic says missed appointments and broken routines are turning into arguments. A clinical neuropsychologist can help the referral team understand a change in cognitive functioning. A marriage and family therapist can work with the people involved on how the conflict plays out and what they want to change together. Choose neuropsychology if you want to build an assessment from multiple sources and explain its limits in a report. Choose marriage and family therapy if you want to help people work on a relationship over time and track how things change from one session to the next. The referral can lead to both forms of care, each with its own intake, documentation and follow-up.",
+    "roleA": {
+      "badgeTitle": "Clinical Neuropsychologists",
+      "riasecLabel": "Holland ISC",
+      "aliases": "Clinical neuropsychologist",
+      "keywords": "Clinical neuropsychological evaluation, multi-source evidence, report and feedback"
+    },
+    "roleB": {
+      "badgeTitle": "Marriage and Family Therapists",
+      "riasecLabel": "Holland SIA",
+      "aliases": "Marriage and family therapist / MFT",
+      "keywords": "Family systems, relationship assessment, treatment planning, progress notes"
+    },
+    "interviewBoundaryTitle": "Ask what you will hand over",
+    "interviewBoundaryQuestions": [
+      "When someone asks about new memory difficulties and an ongoing family conflict in the same referral, where does your job's responsibility end?",
+      "Who reviews my assessment report or therapy notes during supervised training, and what would a strong document show?"
+    ],
+    "riasecBoundaryNote": "The Holland ISC and SIA codes describe the mix of investigative, social, conventional and artistic activities reflected in the occupational profiles. Try comparing an evidence synthesis with a process that depends on sustained dialogue. Both involve people skills. These codes help you talk about work preferences, while graduate preparation, supervision and the state board set professional entry requirements."
+  },
+  "topology": {
+    "title": "Two services can start from the same intake",
+    "summary": "A referral question can require a cognitive evaluation, a therapy referral, or both. Each service communicates its own findings through the recipient and release procedures used by that team. The next clinician should be able to tell the referral question from the conclusions already documented.",
+    "ariaLabel": "Three steps for each role and a shared handoff",
+    "leftZoneTitle": "Clinical Neuropsychologists",
+    "rightZoneTitle": "Marriage and Family Therapists",
+    "centerZoneTitle": "One referral with two questions",
+    "upperBridge": {
+      "title": "From referral to assessment",
+      "line1": "Specific cognitive question",
+      "line2": "Context for report and feedback"
+    },
+    "lowerBridge": {
+      "title": "From referral to therapy",
+      "line1": "Relationship concern",
+      "line2": "Goals and attendance conditions"
+    },
+    "leftSteps": [
+      {
+        "title": "Clarify the referral",
+        "detail": "Define what the clinic needs to answer."
+      },
+      {
+        "title": "Gather evidence",
+        "detail": "Review history, records and permitted collateral."
+      },
+      {
+        "title": "Deliver feedback",
+        "detail": "Explain the scope of the signed report."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Clarify participation",
+        "detail": "Record who is seeking help and who is involved."
+      },
+      {
+        "title": "Develop goals",
+        "detail": "Agree on a relationship-focused treatment plan."
+      },
+      {
+        "title": "Review progress",
+        "detail": "Document changes and coordinate care as needed."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What you do during and between appointments",
+    "summary": "Separate the patient-facing part of the day from the work that happens before and after. A proposal for someone to come in next week says little about who develops the report, follows up on consent or spends time with the family after the meeting.",
+    "roleAColumn": "Clinical Neuropsychologists",
+    "roleBColumn": "Marriage and Family Therapists",
+    "expandButtonLabel": "Show 3 more: entry and credentials, when a referral is incomplete, what a first job teaches",
+    "collapseButtonLabel": "Hide 3 rows",
+    "rows": [
+      {
+        "id": "work-1",
+        "dimension": "Primary deliverables",
+        "roleA": "A neuropsychological report that answers a specific referral question, states the evidence used and explains meaningful limitations. Feedback helps the person or team understand how to use the findings. An evaluation can require extended preparation before the appointment and synthesis afterward.",
+        "roleB": "A relationship-focused assessment and treatment plan, progress notes and a record of changes or referrals. The work can involve individuals as well as couples or families, within state scope. Document goals and participation so the next conversation can build on what actually happened.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-2",
+        "dimension": "Tools and materials",
+        "roleA": "Referral question, medical and developmental records, structured evaluation materials and collateral history. The clinician integrates multiple sources in a signed report and may explain why missing information or context narrows what the assessment can support.",
+        "roleB": "A family systems formulation, intake and participation records, treatment plan and session documentation. A therapist may use a relationship history or family map. Check what the clinic uses to track agreed goals and whether new clinicians get supervision on documentation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-3",
+        "dimension": "Working conditions and costs",
+        "roleA": "An evaluation-heavy job can combine a long client visit with even more time spent reading and writing. Reports may be requested by rehabilitation, neurology, schools or other authorized recipients. In interviews, ask how many reports carry over into time that is already booked for appointments.",
+        "roleB": "Therapy work can mean a repeating caseload, strong emotions and difficult decisions about who participates at the next session. Evening availability can matter in a practice that sees families after work. Ask who covers urgent calls and what the employer classifies as paid work outside a session.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-4",
+        "dimension": "Settings and career cycles",
+        "roleA": "Hospital rehabilitation, specialty outpatient clinics and academic practices can combine referral work with consultation, teaching or research. A job may emphasize an age group or clinical setting. Check whether feedback and report editing have dedicated time in that setting.",
+        "roleB": "Community agencies, outpatient programs and private practices offer different support and caseload models. Funding, referrals and payer requirements can affect which services are sustainable. Ask whether the office owns scheduling, referrals and billing or expects the clinician to carry those responsibilities.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-5",
+        "dimension": "Responsibility and handoff",
+        "roleA": "The examining psychologist takes responsibility for the evaluation and communication of findings within their license and facility scope. Trainees work with assigned supervisors. Records staff can help gather materials and send authorized documents within their assigned roles.",
+        "roleB": "The treating therapist takes responsibility for the therapy record and treatment within state and institutional scope. A supervisor is involved when training or a limited authority requires it. Coordination with the referring clinician follows the office's release process and the actual permissions granted.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-6",
+        "dimension": "Entry and credentials",
+        "roleA": "Plan around a qualifying doctoral route in psychology, verified supervised professional experience and relevant exams. A neuropsychology specialty path adds training beyond the general psychology route. ABPP specialty certification and an offer from a specific site have their own requirements.",
+        "roleB": "Plan around a qualifying graduate MFT route or a state-accepted equivalent, supervised experience and examinations. California's associate registration and New York's limited permit serve different processes. Check education and scope before signing up for a supervision arrangement.",
+        "defaultVisible": false
+      },
+      {
+        "id": "work-7",
+        "dimension": "When a referral is incomplete",
+        "roleA": "An assessment may need the referral purpose, prior records or an identified authorized source of history. A good report names what the evaluator could verify. An intake label alone cannot fill the evidence gap or establish whether the question is answerable.",
+        "roleB": "Family treatment may need additional intake information about participation and communication boundaries. Therapeutic work can define a practical goal even while a separate assessment is pending. A transfer without a clear recipient or authorized release leaves staff with an administrative issue to resolve.",
+        "defaultVisible": false
+      },
+      {
+        "id": "work-8",
+        "dimension": "What a first job teaches",
+        "roleA": "A strong supervised role lets you see how a referral question, evidence review, report and feedback connect. Ask where review happens, how disagreement is handled and how you can confirm the training will count toward your intended path.",
+        "roleB": "A strong training role provides documented supervision and work with goals, progress and coordination. Check whether the clinic provides enough hours of the right kinds and whether writing, supervision and case review are included in the scheduled workday.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A scheduling complaint reaches two intake desks",
+    "summary": "This paper scenario concerns service routing only. An adult patient asks whether a change in remembering routines should be evaluated. Family members also ask for help with arguments about missed plans. The intake record can hold both requests without combining them into a single referral outcome.",
+    "triggerLabel": "Two questions arrive in one message: ",
+    "triggerBody": "The message describes a concern about cognition and a separate request about family communication. It contains no signed assessment report. A cover sheet lists a proposed recipient for feedback, and the authorization line still needs review.",
+    "triggerCaveat": "The example uses assigned staff names by role. A real office checks its release policies and the state requirements for clinical services before assigning or disclosing anything.",
+    "rows": [
+      {
+        "stage": "Send the assessment referral",
+        "roleLabel": "Clinical Neuropsychologists",
+        "tone": "roleA",
+        "verifiedFacts": "The team can identify the cognitive question and the clinician who originated the referral. It can route the request to the neuropsychology service without explaining the cause of the concern.",
+        "openGaps": "A previous report is listed but has not arrived. The purpose and intended recipient of any eventual report must be confirmed.",
+        "actionAndApproval": "Designated clinical intake resolves scope with the referring service. The licensed clinician approves the assessment record and assigned records staff send authorized materials to the verified recipient."
+      },
+      {
+        "stage": "Open the therapy intake",
+        "roleLabel": "Marriage and Family Therapists",
+        "tone": "roleB",
+        "verifiedFacts": "The family requests help with how they respond to missed commitments. The request can be logged independently of a later assessment report.",
+        "openGaps": "The scope of participation and permissions for communication are open. Intake cannot infer agreement from one person's summary of who will join.",
+        "actionAndApproval": "The designated therapy lead reviews the intake. Assigned staff document the resulting routing decision. A treating clinician records the agreed therapy goals during the actual service."
+      },
+      {
+        "stage": "Reconcile the two routes",
+        "roleLabel": "Clinical Neuropsychologists",
+        "tone": "roleA",
+        "verifiedFacts": "A cover sheet can name two different service requests and who is assigned to follow up. A record of unresolved authorization can travel without a copy of the underlying report.",
+        "openGaps": "The receipt of a referral is an administrative status. It gives no evidence of completed assessment, accepted therapy or permission to share results.",
+        "actionAndApproval": "Each team records its separate disposition. Office staff apply the verified release decision before routing a document outside the receiving service."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A usable referral handoff",
+    "recoveryAcceptanceCriteria": "The receiving team can find the dated purpose, current status, next owner and authorized recipient for each request. The old assessment remains marked missing and the request to start therapy has a separate next action. Any remaining question about permission has an owner and is visible to the next team.",
+    "defenseLayerNote": "A clear administrative record keeps an open family request from becoming a clinical conclusion. It also keeps a planned evaluation from being mistaken for a report that can be shared."
+  },
+  "payAndCerts": {
+    "title": "The cash timeline to a license",
+    "summary": "Clinical neuropsychology typically starts with doctoral psychology training and progresses through supervised specialty preparation. MFT starts from a qualifying graduate therapy route. Each updates its own state license, and employer credentialing can add requirements.",
+    "salaryHeading": "May 2025 pay and the cost of entering",
+    "salaryBody": "The national MFT 75th percentile is above the 25th percentile for the broader psychologists group used as a neuropsychology proxy. MFT's 90th percentile is also above that psychology group's median. May 2025 BLS OEWS national annual wage estimates in dollars at the 10th, 25th, 50th, 75th and 90th percentiles were Psychologists, All Other (19-3039) $54,990, $68,850, $110,840, $147,240, $168,520 and Marriage and Family Therapists (21-1013) $44,650, $50,070, $66,940, $93,840, $123,730. In California the medians were $157,540 and $67,300 respectively. In New York they were $128,320 and $64,430. These estimates cover straight-time gross pay of wage and salary employees and exclude self-employment, overtime premiums, shift differentials, nonproduction bonuses and employer benefits. The published psychology row is a residual category, while MFT has a detailed occupation row. These are same-month, same-market, annual dollar estimates within any one geography. Subtracting the numbers yields only a difference between those published series, not a neuropsychologist pay premium. Private practice billings and owner profit have different economics and the wage table excludes self-employed people.\n\nA hospital psychology offer may provide annual salary with paid benefits and scheduled assessment and writing time. MFT agency pay may be salaried, hourly or tied to a service contract. Fees in a private practice represent revenue before expenses, cancellations and unpaid paperwork. Compare net doctoral program cost after scholarships and stipends with a graduate therapy program and its supervised hours. A paid clinical placement, assistantship or supervised associate role has a specific pay and eligibility timeline. Treat a registered apprenticeship as a paid route only if the employer lists one and the licensing board confirms whether the experience counts. Track paid months, tuition, borrowing and unpaid placements year by year. At year five compare earnings after training expenses and list remaining loans separately. Some doctoral stages and fellowship work can pay a stipend before independent practice starts.\n\nPut two same-city, same-level offers over the same paid work year. List salary base, paid leave, benefits and training support. For per-session work, estimate acquired and completed sessions separately. Put no-show terms, supervision fees and time built into the schedule for notes or reports into their own columns. A lower posted salary that covers report time and supervision can leave more paid hours and usable preparation than a higher session rate. Use a second calculation with lower attendance before you commit.",
+    "certs": [
+      {
+        "name": "State psychologist license",
+        "officialScope": "California's Board of Psychology lists a qualifying doctorate, 3,000 hours of qualifying supervised professional experience, including 1,500 postdoctoral hours, and EPPP and California law and ethics examination requirements. New York law calls for a qualifying psychology doctorate, two years of accepted supervised experience and an accepted exam.",
+        "workplaceBoundary": "An independent clinical neuropsychology assignment depends on the psychologist license and demonstrated specialty competence. Institutional privileging or credentialing may impose further limits or requirements.",
+        "verificationTips": "Check the rule for your degree and supervised setting in the state where you intend to work and the role's credentialing policy. Supervision can count differently depending on how and when it was earned.",
+        "officialLinks": [
+          {
+            "href": "https://www.psychology.ca.gov/licensees/faq",
+            "label": "California Board of Psychology licensing and SPE FAQ",
+            "note": "Licensure and supervised professional experience sections."
+          },
+          {
+            "href": "https://www.nysenate.gov/legislation/laws/EDN/7603",
+            "label": "New York psychologist licensure law",
+            "note": "Education Law §7603(2)–(4)."
+          }
+        ]
+      },
+      {
+        "name": "ABPP clinical neuropsychology",
+        "officialScope": "ABPP and its specialty board, ABCN, publish generic credentials and specialty requirements. They distinguish supervised clinical neuropsychology residency or experience criteria according to the applicant's training dates.",
+        "workplaceBoundary": "The specialty credential substantiates professional competence through the board's process. A state psychology license and facility credentials still govern the person's actual assignment.",
+        "verificationTips": "Read the specialty page for the right training-date cohort and ask sites which credential they require for independent work or later advancement.",
+        "officialLinks": [
+          {
+            "href": "https://abpp.org/application-information/learn-about-specialty-boards/clinical-neuropsychology/specialty-specific/",
+            "label": "ABPP/ABCN clinical neuropsychology criteria",
+            "note": "Credentials, education and postdoctoral training by cohort."
+          }
+        ]
+      },
+      {
+        "name": "Marriage and family therapist license",
+        "officialScope": "California's in-state route uses a qualifying degree, California associate registration during qualifying post-degree work subject to a limited exception, 3,000 supervised hours over at least 104 weeks, and its exams. New York specifies a qualifying graduate route, at least 1,500 supervised clinical client contact hours under its law, and an accepted exam.",
+        "workplaceBoundary": "A license or supervised authorization applies under the rules of that state. Marriage and family therapists and psychologists have different education, practice scopes and supervisor requirements.",
+        "verificationTips": "Compare California's supervised weeks and overall hours with New York's clinical client contact requirement. They count different activities. Check whether the program's coursework, practicum and proposed supervised setting satisfy the state where you intend to practice.",
+        "officialLinks": [
+          {
+            "href": "https://www.bbs.ca.gov/applicants/lmft",
+            "label": "California Board of Behavioral Sciences LMFT route",
+            "note": "In-state applicants, experience and exams."
+          },
+          {
+            "href": "https://bbs.ca.gov/pdf/publications/mft_faq.pdf",
+            "label": "California MFT trainee and associate FAQ",
+            "note": "PDF p. 12 and following: experience breakdown and supervised weeks."
+          },
+          {
+            "href": "https://www.nysenate.gov/legislation/laws/EDN/8403",
+            "label": "New York MFT law",
+            "note": "Education Law §8403, licensing and education."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare two actual offers",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Training credit",
+        "question": "Who signs the supervised experience record and can I verify it will count before accepting?"
+      },
+      {
+        "label": "Paid work",
+        "question": "How many hours for notes, meetings and supervision are included in the posted work time?"
+      },
+      {
+        "label": "Promotion",
+        "question": "Is a new level tied to licensure, board certification, a change in case complexity or another written criterion?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Try document reasoning and check the patient-facing schedule",
+    "summary": "Write a skill you can show and a working condition that matters to you. Take both to a program visit. A good role has enough time and supervision to translate the skill into work.",
+    "skillsHeading": "Skills to test",
+    "conditionsHeading": "Working conditions to test",
+    "skillsOptions": [
+      {
+        "id": "evidence",
+        "label": "Keep observations and interpretation apart",
+        "summary": "Take an invented referral with a missing report and state what an administrator can check. State which question still belongs to the evaluator.",
+        "interviewQuestions": [
+          "What does a supervisor expect me to do before I can draft part of the evaluation report?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "goals",
+        "label": "Summarize a relationship request",
+        "summary": "State what the person is asking help with and who might need to be involved. Show how to document an open participation question without assigning a motive.",
+        "interviewQuestions": [
+          "Who reviews new clinicians' goal and progress documentation?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "handoff",
+        "label": "Clarify communication boundaries",
+        "summary": "Label the role that owns each document and who can receive it. Imagine the original requester changes and see which pieces need rechecking.",
+        "interviewQuestions": [
+          "Where do the referral, legal review and records-release steps meet?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "writing",
+        "label": "Protect writing and feedback time",
+        "summary": "Ask how clinics divide booked evaluation work, report time and feedback. Decide how much unfinished writing you can carry from one week to the next.",
+        "interviewQuestions": [
+          "What do you do when report deadlines collide with new appointments?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "sessions",
+        "label": "Adjust to family scheduling and emotion",
+        "summary": "Decide how much evening time and urgent follow-up you can offer. Check what backup is available after a difficult session or unexpectedly complicated referral.",
+        "interviewQuestions": [
+          "Who is on duty when a planned check-in cannot wait?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "finance",
+        "label": "Verify supervision and pay",
+        "summary": "Compare out-of-pocket supervision, protected work time, documentation of credit and who helps reviewers transfer the records if you leave.",
+        "interviewQuestions": [
+          "Is supervision paid work, an outside cost or included in another schedule?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "When someone asks about new memory difficulties and an ongoing family conflict in the same referral, where does your job's responsibility end?",
+      "Who reviews my assessment report or therapy notes during supervised training, and what would a strong document show?"
+    ],
+    "crossTrackNote": "Keep a choice about evidence and writing distinct from your limits on evening work and training debt. Either can decide which actual employer fits.",
+    "offlinePrintHint": "Use the worksheet to take one question about training credit and one about protected clinical or writing time into a program visit."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute desk exercise: route a two-part referral",
+    "summary": "Pick one job's intake desk. Use the short mock packet to write a routing memo in five minutes. Keep the work administrative. The public originals illustrate training and documentation responsibilities.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "href": "https://abpp.org/application-information/learn-about-specialty-boards/clinical-neuropsychology/specialty-specific/",
+        "label": "ABPP clinical neuropsychology credential guidance",
+        "note": "Specialty page on written reports and supervised work."
+      },
+      {
+        "href": "https://bbs.ca.gov/pdf/publications/mft_faq.pdf",
+        "label": "California MFT trainee and associate FAQ",
+        "note": "Supervised roles and training records sections."
+      }
+    ],
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummary": "Folder RH-4 contains two requests. R1 asks about organizing an adult's cognitive evaluation and lists a prior report, status missing. R2 asks for family therapy for recurring conflict over missed plans. It lists two invitees but records no confirmation from either. The intake folder has two of three routing fields for each request: service and requested follow-up date. The recipient/release field is blank on both.\n\nA clinic intake lead can approve service routing. A designated records lead authorizes disclosure and an assigned clerk executes authorized transfers. Assigned staff record approved routing. The file includes no approval.",
+    "taskA": {
+      "title": "Prepare the neuropsychology intake memo",
+      "instruction": "Write the overall routing count for each request and state the missing field and prior report. Route R1 to the intake lead for a scope decision. Make the handoff precise enough to distinguish approval to route from approval to release."
+    },
+    "taskB": {
+      "title": "Prepare the family therapy intake memo",
+      "instruction": "Write the overall routing count for each request and state what must be confirmed about family participation. Keep both invitations pending. Explain which roles approve routing and control disclosure before any transfer."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose either track. Meet both common checks and both checks for your selected track.",
+    "rubricItems": [
+      "Common: State that each request has 2 of 3 routing fields completed.",
+      "Common: Keep the recipient/release field blank for both and name the records lead and assigned clerk.",
+      "Track A: Route the cognitive question as R1 and preserve the prior report as missing.",
+      "Track A: Identify the intake lead and assigned staff without implying clinical interpretation.",
+      "Track B: Route R2 as the relationship concern and record zero confirmed participants out of two invitees.",
+      "Track B: Identify the intake lead and assigned staff without inventing participation or release consent."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "RH-4 has 2 of 3 routing fields for each request, with the recipient/release field blank in both. I would send the cognitive referral R1 to the intake lead for an administrative scope decision. Assigned staff record the approved routing and leave the listed prior report marked missing. Nothing here supports a clinical conclusion. The records lead must authorize any disclosure and the assigned clerk executes a verified transfer only after that decision. The referral can move to the intake queue with its two documented gaps visible.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "RH-4 has 2 of 3 routing fields for each request. Both recipient/release fields are blank. R2 requests family therapy about repeated conflict. There are 0 confirmations for the 2 proposed invitees, so their participation stays pending. I would have the intake lead approve routing and assigned staff record the result. The records lead authorizes disclosure and an assigned clerk executes any authorized transfer. I would log what is still unknown and avoid describing the people as enrolled or having given any release permission.",
+    "rubricHeading": "Common checks and role-specific checks"
+  },
+  "tools": {
+    "title": "Pick the next decision",
+    "summary": "If training time is your question, map the supervised years and paid months. If you are weighing two clinical settings, bring the report workload and follow-up expectations into the comparison.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Use the interest dimensions to name which activities you would like to explore before choosing a role.",
+        "purposeHint": "When your job shortlist is still open",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Working preferences",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Compare how comfortable you are spending paid time on extensive written synthesis, recurring appointments, and coordination with several people.",
+        "purposeHint": "When the work setting may decide for you",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two careers",
+        "meta": "Side by side",
+        "tone": "roleA",
+        "title": "Compare any two careers",
+        "description": "Keep one role from this page and put a different career in the other slot to check what actually changes.",
+        "purposeHint": "When another role enters the shortlist",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Action plan",
+        "meta": "Worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Capture your preferred scope, a concrete example of your work and the question you plan to ask an employer.",
+        "purposeHint": "When you have a specific conversation to prepare",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Clinical Neuropsychologists",
+        "href": "/en/career/jobs/clinical-neuropsychologists"
+      },
+      {
+        "label": "Marriage and Family Therapists",
+        "href": "/en/career/jobs/marriage-and-family-therapists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "route",
+      "question": "Which professional would someone see first for memory concerns and family conflict?",
+      "answer": "A request about cognitive change belongs with the relevant clinical referral pathway. A request for help with relationship conflict can go to an MFT intake in parallel if that service is appropriate and available. Intake staff should record the two purposes and clarify who can receive any records. The order can depend on the referring clinician's assessment and the organization's process."
+    },
+    {
+      "id": "money",
+      "question": "What separates pay growth in the two careers?",
+      "answer": "Put guaranteed base pay, time for reports or sessions, benefits and any fees or discretionary incentives on separate lines. Psychology employers may assess report complexity and specialist credentialing for a new grade; therapy employers may assess independent licensure, caseload responsibility and supervision duties. Check their criteria directly. Avoid a role that offers only repetitive scoring support or notes without supervised decision ownership. For same-city, same-level offers, annualize paid hours or guaranteed salary, estimate cancellations and financing costs, and compare the paid time available for documentation and clinical supervision."
+    },
+    {
+      "id": "ed",
+      "question": "Can a counseling or psychology degree cover both licenses?",
+      "answer": "Check each state board's education requirements before paying for a program. The psychology route usually requires a qualifying doctorate. The MFT role uses a specified graduate therapy route or accepted equivalent and has its own clinical coursework and supervision rules. A training site may serve both profession types with different supervisor qualifications and documentation."
+    },
+    {
+      "id": "abpp",
+      "question": "Is ABPP the same as a psychology license?",
+      "answer": "ABPP specialty board certification evaluates competency within a specialty process. A state psychology license establishes practice authority for the state under its rules, and the employer can set additional assignment or credentialing limits. Check the stage at which a training program expects the board credential and how reviewers verify qualifying postdoctoral experience."
+    },
+    {
+      "id": "ai",
+      "question": "What can documentation software and AI do in 2026?",
+      "answer": "A form system can flag an empty recipient or unsigned note. A generative assistant may help draft administrative language in an approved environment. Professionals still confirm the actual recipient, what the person reported or agreed to, and what the licensed clinician can state. NIST's voluntary risk profile explains why plausible text needs verification, and APA's advisory addresses limits of standalone wellness apps. These sources do not measure clinician replacement or validate therapy and assessment records written by a model."
+    },
+    {
+      "id": "transfer",
+      "question": "What experience transfers if I change direction?",
+      "answer": "Interviewing, documenting evidence and coordinating with other providers can help in either. Moving to neuropsychology adds a demanding doctoral and specialty evidence path. Moving to marriage and family therapy adds family systems training, appropriate supervised experience and MFT licensing where the role requires it. Start with supervised exposure that shows what the day between appointments actually involves."
+    },
+    {
+      "id": "look",
+      "question": "What should I look for before choosing a practicum?",
+      "answer": "Ask a prospective program which hours count, who can attest to them, and what happens when the primary supervisor leaves. Ask for an example of how feedback improves a report or therapy note with identifying details removed. Then compare how the program handles workload, fees and time spent traveling between placements. That tells you about preparation and cash flow in the same conversation."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles-pay",
+      "title": "Occupation definitions and May 2025 wages",
+      "links": [
+        {
+          "label": "Clinical Neuropsychologists tasks and preparation",
+          "href": "https://www.onetonline.org/link/summary/19-3039.03",
+          "note": "O*NET Tasks and Job Zone; occupational reference 19-3039.03."
+        },
+        {
+          "label": "Psychologists, All Other — United States wages",
+          "href": "https://www.onetonline.org/link/localwages/19-3039.03",
+          "note": "May 2025 OEWS, SOC 19-3039, annual wages table, Psychologists, All Other broader group used as a proxy."
+        },
+        {
+          "label": "Psychologists, All Other — California wages",
+          "href": "https://www.onetonline.org/link/localwages/19-3039.03?st=CA",
+          "note": "May 2025 OEWS, SOC 19-3039, annual wages table, Psychologists, All Other broader group used as a proxy."
+        },
+        {
+          "label": "Psychologists, All Other — New York wages",
+          "href": "https://www.onetonline.org/link/localwages/19-3039.03?st=NY",
+          "note": "May 2025 OEWS, SOC 19-3039, annual wages table, Psychologists, All Other broader group used as a proxy."
+        },
+        {
+          "label": "Marriage and Family Therapists tasks and preparation",
+          "href": "https://www.onetonline.org/link/summary/21-1013.00",
+          "note": "O*NET Tasks and Job Zone; occupational reference 21-1013.00."
+        },
+        {
+          "label": "Marriage and Family Therapists — United States wages",
+          "href": "https://www.onetonline.org/link/localwages/21-1013.00",
+          "note": "May 2025 OEWS, SOC 21-1013, annual wages table, Marriage and Family Therapists detailed occupation."
+        },
+        {
+          "label": "Marriage and Family Therapists — California wages",
+          "href": "https://www.onetonline.org/link/localwages/21-1013.00?st=CA",
+          "note": "May 2025 OEWS, SOC 21-1013, annual wages table, Marriage and Family Therapists detailed occupation."
+        },
+        {
+          "label": "Marriage and Family Therapists — New York wages",
+          "href": "https://www.onetonline.org/link/localwages/21-1013.00?st=NY",
+          "note": "May 2025 OEWS, SOC 21-1013, annual wages table, Marriage and Family Therapists detailed occupation."
+        },
+        {
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "label": "BLS May 2025 OEWS Technical Notes",
+          "note": "Concepts section: survey employees, pay inclusions and exclusions and annualization."
+        },
+        {
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "label": "BLS wage percentile definitions",
+          "note": "Description of position within a wage distribution."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Official work materials, training and entry requirements",
+      "links": [
+        {
+          "href": "https://www.psychology.ca.gov/licensees/faq",
+          "label": "California Board of Psychology FAQ",
+          "note": "Licensure steps and Supervised Professional Experience."
+        },
+        {
+          "href": "https://www.nysenate.gov/legislation/laws/EDN/7603",
+          "label": "New York Education Law psychologist license",
+          "note": "§7603, doctorate, experience and exam."
+        },
+        {
+          "href": "https://www.bbs.ca.gov/applicants/lmft",
+          "label": "California BBS licensure",
+          "note": "In-state LMFT applicant pathway."
+        },
+        {
+          "href": "https://bbs.ca.gov/pdf/publications/mft_faq.pdf",
+          "label": "California BBS MFT Associate and Trainee FAQ",
+          "note": "PDF pp. 12–13, Section C: experience and supervision."
+        },
+        {
+          "href": "https://www.nysenate.gov/legislation/laws/EDN/8403",
+          "label": "New York Education Law marriage and family therapy",
+          "note": "§8403, practice and license requirements."
+        },
+        {
+          "href": "https://abpp.org/application-information/learn-about-specialty-boards/clinical-neuropsychology/specialty-specific/",
+          "label": "ABPP clinical neuropsychology specialty criteria",
+          "note": "Postdoctoral requirements by training era."
+        },
+        {
+          "href": "https://www.bls.gov/ooh/community-and-social-service/marriage-and-family-therapists.htm",
+          "label": "BLS MFT career handbook",
+          "note": "Duties, work environment and preparation."
+        },
+        {
+          "href": "https://www.apa.org/news/press/releases/2025/11/ai-wellness-apps-mental-health",
+          "label": "APA advisory on AI wellness apps",
+          "note": "Scope: standalone apps, not clinician workforce substitution."
+        },
+        {
+          "href": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence",
+          "label": "NIST GenAI risk management profile",
+          "note": "Voluntary cross-sector uses and limitations."
+        },
+        {
+          "label": "NIST AI 600-1 generative AI risk profile",
+          "href": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=958388",
+          "note": "July 2024, §2.2 on confabulation and §2.4 on data privacy. Cross-sector voluntary framework."
+        }
+      ]
+    },
+    {
+      "id": "education-cash-flow",
+      "title": "Education and paid training resources",
+      "links": [
+        {
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "label": "Federal Student Aid: evaluate aid offers",
+          "note": "Net tuition and direct and indirect costs."
+        },
+        {
+          "href": "https://www.apprenticeship.gov/educators/apprenticeship-for-young-people",
+          "label": "U.S. Department of Labor apprenticeship",
+          "note": "Paid registered training. Clinical licensure remains state regulated."
+        }
+      ]
+    }
+  ]
+}

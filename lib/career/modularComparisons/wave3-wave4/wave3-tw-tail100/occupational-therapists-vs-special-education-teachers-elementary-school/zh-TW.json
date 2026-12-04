@@ -1,0 +1,587 @@
+{
+  "pairId": "occupational-therapists-vs-special-education-teachers-elementary-school",
+  "locale": "zh-TW",
+  "title": "職能治療師 vs 國小特殊教育教師：課堂作業卡住，先核參與情境還是個別化教學",
+  "description": "臺灣職能治療師與國小特教教師如何分工？看課堂參與、個別化教育計畫、教師甄選與薪資統計。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "學生作業交得慢，老師想知道是否理解課堂目標，職能治療師想知道原材料、時間和環境如何影響參與。國小特教教師負責適性教學與學習紀錄，並和普通班、學生家庭及專業團隊一起訂個別化教育計畫（IEP）；職能治療師可依資格與場域，提供日常活動參與的專業支持和紀錄。選工作要想自己想每天追教學進程，還是想替不同場域的參與障礙留有證據的專業觀察。看到工作都在學校時，仍須分開查教師證與醫事執業。",
+    "roleA": {
+      "badgeTitle": "職能治療師",
+      "aliases": "職能治療師",
+      "keywords": "課堂參與、職能紀錄、支持需求、學校專業團隊職能服務",
+      "riasecLabel": "何倫 SIR"
+    },
+    "roleB": {
+      "badgeTitle": "國小特殊教育教師",
+      "aliases": "國小特教教師、身心障礙類特殊教育教師",
+      "keywords": "IEP、課程調整、學習和團隊紀錄",
+      "riasecLabel": "何倫 SIA"
+    },
+    "interviewBoundaryTitle": "用一份成品問清楚分工",
+    "interviewBoundaryQuestions": [
+      "哪一種課堂或參與紀錄由這個角色負責，誰會收到？",
+      "學校的 IEP 教學、會議與專業服務由誰安排、用哪個版本？"
+    ],
+    "riasecBoundaryNote": "何倫碼用來理解工作興趣。實際能力、法定資格、工作時段和角色分工須另查。"
+  },
+  "topology": {
+    "title": "學習和參與可以並列查",
+    "summary": "同一個學生可有學習目標和參與需求。請把任務版本、責任以及 IEP 討論分開，再用有權據以覆核的資料交接。",
+    "ariaLabel": "兩職業分工與交接順序",
+    "leftZoneTitle": "職能治療師",
+    "leftSteps": [
+      {
+        "title": "接到專業支持需求",
+        "detail": "先看學校想釐清哪個參與問題、資料允許怎麼用，並確認聘任與合法場域。"
+      },
+      {
+        "title": "按專業職責提供觀察",
+        "detail": "說明原資料的作業條件、來源及未知，按權限提供專業紀錄或團隊諮詢。"
+      },
+      {
+        "title": "把能讓老師使用的欄位交回",
+        "detail": "整理與課堂有關的資訊，記是否經覆核、有無家長或學生參與，留給團隊更新。"
+      }
+    ],
+    "centerZoneTitle": "交接與核可",
+    "upperBridge": {
+      "title": "兩邊分享課堂資訊",
+      "line1": "取得同意或其他適用權限",
+      "line2": "只轉交有目的的欄位"
+    },
+    "lowerBridge": {
+      "title": "教育計畫與專業意見分開",
+      "line1": "團隊盡法定邀請",
+      "line2": "各人保留原始紀錄"
+    },
+    "rightZoneTitle": "國小特殊教育教師",
+    "rightSteps": [
+      {
+        "title": "先看學習目標與課堂脈絡",
+        "detail": "從教材、教學任務、課堂觀察及學生日常參與，找出要追的問題。"
+      },
+      {
+        "title": "團隊訂定及追蹤 IEP",
+        "detail": "學校以團隊合作並依法邀請學生及代理人或實際照顧者，按需求邀相關專業人員。"
+      },
+      {
+        "title": "實施適性教學並保留紀錄",
+        "detail": "按個別化目標交教學、學習表現及調整後的紀錄，和普通班、家長及團隊各有交接。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "比較實際交付、責任和工作時間",
+    "summary": "先辨認教學、專業和行政接手，才能問出課表、跨校、文書與照顧工作安排。",
+    "roleAColumn": "職能治療師",
+    "roleBColumn": "國小特殊教育教師",
+    "expandButtonLabel": "展開3項對照",
+    "collapseButtonLabel": "收合補充對照",
+    "rows": [
+      {
+        "dimension": "核心交付",
+        "roleA": "交職能活動參與的專業紀錄。閱讀作業涉及環境、工具及操作要求時，可在權限內提供觀察，保留需要更多資料的部分。",
+        "roleB": "特教教師交課堂教學安排、個別化目標、教材及評量調整與進度追蹤。IEP 是學校團隊合作產物，不是某位人員一張表定完。",
+        "id": "row-1",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "一線工具與材料",
+        "roleA": "專業觀察及執業紀錄、工作環境、團隊會議與指定資料授權。學校服務另看合作方式、哪些資料可進跨專業摘要。",
+        "roleB": "IEP 表、課堂紀錄、課程及學習資料、會議邀請和追蹤時程。版本變時，普通班和家長看到的欄位與教師要留的進展應能對上。",
+        "id": "row-2",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "典型場所及節奏",
+        "roleA": "醫院、職能治療所或依法認可機構；學校專業服務可有巡迴及到校協作。問是在校定點、跨校或結合醫事聘任。",
+        "roleB": "國小的分散式資源班、集中式特教班或巡迴等聘任可有不同工況。備課、班級支持、IEP 會議、家長及團隊溝通分開算。",
+        "id": "row-3",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "責任與核准",
+        "roleA": "職能治療師依現行法及執業範圍；非以疾病治療為目的的法定例外與學校團隊工作條件分別查。專業意見協助教師理解參與情境。",
+        "roleB": "特教教師負教學與進展；學校以團隊合作制定 IEP，邀請學生和法定代理人或實際照顧者，依需求與相關專業人員評估及討論。",
+        "id": "row-4",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "勸退代價",
+        "roleA": "跨校或跨點時移動、等資料與寫報告都吃時間。若在單一學校待得短，要清楚離開後誰能跟進與怎樣回收成效。",
+        "roleB": "整個學期反覆處理班級、家長、會議、紀錄及行政。面談時應問備課與跨班協調是否排入工時，以及老師請假時由誰接手。",
+        "id": "row-5",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "學歷與聘任",
+        "roleA": "依考選部查職能治療相關學歷、實習、考試、領證及登記；學校另核聘請、支援或到校合作的要求。",
+        "roleB": "符合相應的師資職前課程、教師資格考試及教育實習後領教師證；正式教師另看具同階段與類別證書的公開甄選。",
+        "id": "row-6",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "職涯流動",
+        "roleA": "職能背景可往跨校服務、兒童及成人相關場域。若轉教學則依法走教師培育與甄選，不可以醫事證書換教師證。",
+        "roleB": "特教老師移往輔導、團隊協調或其他教育工作，和依法成為治療師的路徑分開。轉職能需重新核學歷、實習與專技考試。",
+        "id": "row-7",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "待遇怎麼計",
+        "roleA": "看固定薪、跨點、鐘點或特約給付，另列備案、交通和紀錄。若週期依校方學期或專案，要核暑期與空檔。",
+        "roleB": "受教師待遇條例等適用之教師，看敘薪、本薪、加給及獎金；代理、代課或不同聘任型態按實際規範與聘約分別看。",
+        "id": "row-8",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "用同一份課堂資料辨認兩種交件",
+    "summary": "學生有一筆舊版課堂觀察及新版教學任務。老師想追學習，專業人員要先核是否在同一份任務條件下。",
+    "triggerLabel": "情境起點：",
+    "triggerBody": "導師提供上一版書面作業紀錄，特教教師知道新作業另有版本。學生與家長受邀討論，職能支持的資料仍待核有權窗口。",
+    "triggerCaveat": "全程只對照欄位、版本及接手狀態。沒有以個別學生為對象的診斷、課程設計處方或臨床指示。",
+    "rows": [
+      {
+        "stage": "釐清教學條件",
+        "roleLabel": "特教教師",
+        "tone": "roleB",
+        "verifiedFacts": "手上有舊版作業與新版任務說明。",
+        "openGaps": "兩次是否同目標、材料和答題時間。",
+        "actionAndApproval": "特教教師彙整課堂來源交學校團隊討論，按權限保留紙面。"
+      },
+      {
+        "stage": "釐清專業資料",
+        "roleLabel": "職能治療師",
+        "tone": "roleA",
+        "verifiedFacts": "知道需查課堂參與，待證明是否有可用觀察。",
+        "openGaps": "新舊條件是否可比、哪些資訊可進會議摘要。",
+        "actionAndApproval": "適格專業承辦核紀錄及授權，提供用途有界的書面回覆。"
+      },
+      {
+        "stage": "讓學校團隊能接續",
+        "roleLabel": "學校 IEP 團隊",
+        "tone": "roleB",
+        "verifiedFacts": "可查會議安排與各方已交資料。",
+        "openGaps": "尚缺哪些人參與或需要補哪個版本。",
+        "actionAndApproval": "依法邀請和記錄，團隊處理 IEP，指定人員照核定內容更新。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "怎樣算交接完成",
+    "recoveryAcceptanceCriteria": "校內團隊確認教育目標與計畫版本，讓學生、法定代理人或照顧者有參與管道；專業人員核自己的資料、服務與限制。暫不明的材料留待查，會議紀錄不代為簽收專業結論。",
+    "defenseLayerNote": "學習成績、課堂參與及個別需求各有來源，不能只用答題慢去推原因。另保留各份材料的日期、課堂、提供人與可見範圍。"
+  },
+  "payAndCerts": {
+    "title": "薪資與資格：先看職務怎麼聘",
+    "summary": "勞動部醫療職類及國小教育聘任分層，同城差額待實際條件；教師證和醫事證書也各走自己的入行程序。",
+    "salaryHeading": "原表數字能回答到哪裡",
+    "salaryBody": "正式報告表 3「職能治療師」114 年 7 月經常性薪資平均新臺幣 47,733 元、113 年全年薪資所得 65.7 萬元；表 18 醫療保健業子欄同列 47,761 元、65.6 萬元。當月是全時在職者的新臺幣元，全年為全年均在職者的新臺幣萬元。小學以上各級公私立學校未在母體；正式表 17 教育業也只提供學前教育及教育輔助等涵蓋範圍。沒有國小特教教師對應數，不能借用補教業教師或把缺值當零。\n\n職能治療師看固定薪、工作量、跨校或到校支援和報告時間。受教師待遇條例適用的教師看本薪或年功薪、加給及獎金，另核學歷、薪級、年資和實際聘任；代理及代課採哪類條件要看聘約，不用永久聘任條件代入整年。\n\n從同區域及相近年資的兩份條件開始比。列全年保證額、聘期、課後會議、備課和導師／行政責任，對治療端則列跨點及書面報告時間。再問哪些給付有條件、偏遠和交通怎麼算，別拿月薪直接對照另一份工時完全不同的工作。",
+    "certs": [
+      {
+        "name": "職能治療師｜學校專業服務",
+        "officialScope": "職能治療師須符合法定證書、執業與場域；特教支持服務辦法列職能治療師為相關專業人員。",
+        "workplaceBoundary": "學校依需求申請支持與邀請。治療師的專業意見、教師的教學責任及學校團隊的計畫是三種交付。",
+        "verificationTips": "核查服務目的、聘任型態、專業督導及相關資料使用規則。"
+      },
+      {
+        "name": "國小身心障礙類特教教師",
+        "officialScope": "可查師資培育法的相應類科職前教育、資格考試、半年全時教育實習、證書及正式甄選。",
+        "workplaceBoundary": "實際縣市與學校職缺核國小階段及適用類別。具名的正式甄選與代理分階段資格各自處理。",
+        "verificationTips": "看當地當年甄選簡章。彰化縣正式招聘樣本具名國小身心障礙類證書。"
+      },
+      {
+        "name": "IEP 和課程措施",
+        "officialScope": "特殊教育法與課程、教材、教法及評量辦法明列學校團隊的 IEP 與適性教育。",
+        "workplaceBoundary": "法定代理人或實際照顧者和學生有相應參與；團隊依需要邀專業人員。",
+        "verificationTips": "用臺南國中小公開表件查欄位，用實際學校的流程核誰記錄、更新與覆核。"
+      }
+    ],
+    "interviewChecklistTitle": "用書面條件核實職缺",
+    "interviewChecklistQuestions": [
+      {
+        "label": "1",
+        "question": "職缺是固定校點、跨校或跨制度？"
+      },
+      {
+        "label": "2",
+        "question": "需要哪一種教師證書、醫事證書或執業證明？"
+      },
+      {
+        "label": "3",
+        "question": "IEP 會議、備課、跨點與文書有多少工時？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 天作品",
+    "title": "四週做專業支持或教學交接",
+    "summary": "以臺灣法規、國中小公開表件及合成文件練查權責。全程只做紙面讀法和行政工作，不擬真實專業服務。",
+    "tracks": [
+      {
+        "id": "portfolio-1",
+        "title": "職能治療師",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "用職能治療師法與專業團隊辦法畫校內外資格圖，列出服務目的、證書及各自窗口。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀臺南公開 IEP 的欄位用途，做一次合成專業材料索引；分可公開、可交教師及不可用三類。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "使用不同課堂任務代號做版本表，附來源及未知。請同學從表內指出哪兩份不能直接對照。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交一張專業諮詢權責圖與紙面摘要，能回實際法條、團隊期限和覆核人，沒有真實學生資料。"
+          }
+        ]
+      },
+      {
+        "id": "portfolio-2",
+        "title": "國小特殊教育教師",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "從臺南公開國中小表件製作欄位清單，選一欄安排負責人，其他欄不用填學生資料。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀特殊教育法與課程評量辦法，畫學校、普通班、家長與專業服務的團隊會議圖。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "以合成課堂代號練版本與會議待辦，要求兩種角色各能找到自己應查的紀錄。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "把資格路線、教學成品的空白框與 IEP 交接串成一頁，請同學以第二輪會議重放變更及邀請狀態。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "技能與工作條件逐項查",
+    "summary": "同一間學校的工作也可能是截然不同的節奏。把決策、資料能力、工作條件、培訓時間分別核。",
+    "skillsHeading": "想練哪種技能",
+    "skillsOptions": [
+      {
+        "track": "roleA",
+        "label": "把參與問題寫成可查資料",
+        "summary": "保留同一任務、材料、時間與來源，維持未知為未知。",
+        "id": "check-1",
+        "interviewQuestions": [
+          "到校觀察的原始證據與摘要怎樣分？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "留下學習證據",
+        "summary": "同一目標留課堂任務、支持及前後版本。",
+        "id": "check-2",
+        "interviewQuestions": [
+          "IEP 檢討會議拿得到哪幾種學習紀錄？"
+        ]
+      },
+      {
+        "track": "roleA",
+        "label": "說清楚資料分享邊界",
+        "summary": "列哪些是專業資料，哪些可給老師理解。",
+        "id": "check-3",
+        "interviewQuestions": [
+          "教學同仁需要知道什麼，應從哪個授權窗口取得？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "整理團隊與家長接續",
+        "summary": "把備課、會議、代理及學習調整留成可追查狀態。",
+        "id": "check-4",
+        "interviewQuestions": [
+          "IEP 變版後，誰提醒普通班和家庭？"
+        ]
+      }
+    ],
+    "conditionsHeading": "願意承擔什麼工作條件",
+    "conditionsOptions": [
+      {
+        "track": "roleA",
+        "label": "接受跨點與等回覆",
+        "summary": "想清楚訪視、交通、紀錄及會議工時。",
+        "id": "check-5",
+        "interviewQuestions": [
+          "跨校出勤及文書怎麼排？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "接受全年課務及家長對話",
+        "summary": "列一週課表之外的行政與會議。",
+        "id": "check-6",
+        "interviewQuestions": [
+          "學期中需要臨時改課時有沒有支援？"
+        ]
+      },
+      {
+        "track": "roleA",
+        "label": "辨認專業服務工作量",
+        "summary": "查聘任單位、接案及非疾病服務實況。",
+        "id": "check-7",
+        "interviewQuestions": [
+          "一個月要跑幾個校點，安排誰能代接？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "核正式、代理、巡迴的節奏",
+        "summary": "把聘期、跨校、班級和備課分開問。",
+        "id": "check-8",
+        "interviewQuestions": [
+          "本聘書含幾段時間，如何敘薪、誰做導師服務？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "哪一種課堂或參與紀錄由這個角色負責，誰會收到？",
+      "學校的 IEP 教學、會議與專業服務由誰安排、用哪個版本？"
+    ],
+    "crossTrackNote": "兩邊都需要跟人協作。試一份課堂版本表和一份職能支持資料表，看看想負責的是哪一張。",
+    "offlinePrintHint": "可把最想核的一件交付和工作條件抄下來，帶到面談取證。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：IEP 討論前分開兩份作業紀錄",
+    "summary": "任選一軌，使用下列空白欄位和合成資料。先分開學校教學檔與專業資料，再寫紙面交接，不修改真實 IEP。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公開文件：",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "全國法規資料庫｜特殊教育法",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0080027",
+        "note": "第 27 條專業團隊及第 31 條個別化教育計畫。"
+      },
+      {
+        "label": "臺南市安平國中｜教育局國中小 IEP 格式",
+        "href": "https://schoolweb2.tn.edu.tw/~apjh_www/modules/school/index.php?content_id=245&department_id=5&page_id=43&type=news",
+        "note": "115 學年度起使用的空白範本，正文與附件 1。"
+      },
+      {
+        "label": "全國法規資料庫｜特殊教育支持服務及專業團隊運作辦法",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0080084",
+        "note": "查隊員專長、團隊職責和學校的服務檢視。"
+      }
+    ],
+    "factSummaryHeading": "桌面題設與離線資料：",
+    "factSummary": "公開資料摘要：特殊教育法要求學校以團隊合作訂 IEP，邀學生和法定代理人或實際照顧者；臺南安平國中公開教育局國中小空白格式。離線可抄三欄：文件名稱與版本、待團隊確認的事項、完成確認或登錄的日期。下面是合成欄位及情境。\n\n十月十二日十時，教師收到普通班作業紀錄第一版，當日任務表是第二版。尚未知第一版是否對應新任務，正式 IEP 未更新。題設學校團隊確認 IEP，特教教師按確認版登錄；職能組長核專業摘要，治療師查原始觀察。可轉交的是教學任務編號和行政狀態。",
+    "taskA": {
+      "title": "A 軌｜交專業材料查核",
+      "instruction": "列時間和兩版差異的未知，指出可分享範圍、批准人、查原資料的人、下次查核點。寫明 IEP 仍未更新。"
+    },
+    "taskB": {
+      "title": "B 軌｜交教學文件待辦",
+      "instruction": "記來源、兩版及對應未知。列 IEP 由誰確認、誰登錄和下次查核；傳給專業端時只給允許欄位。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "任選一軌，共用兩項加上所選軌兩項都完成才算通過。",
+    "rubricItems": [
+      "共用：十月十二日十時，作業紀錄一版、任務表二版。",
+      "共用：是否對應未知，正式 IEP 未更新，只轉任務編號和行政狀態。",
+      "A軌：組長核摘要，治療師查原始觀察。",
+      "A軌：指定下一次查核點，沒有把未知當已對上。",
+      "B軌：學校團隊確認 IEP，特教教師按確認版登錄。",
+      "B軌：下一次查核點，待核前保留兩個版本。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "十月十二日十時看到普通班交來的一版課堂作業紀錄和二版任務表，兩者對應未知，正式 IEP 未更。治療師當日下午十四時查原觀察的時點及版本，職能組長核內部專業摘要。跨端只轉教學任務編號及行政狀態，未核前保留兩份資料。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "十月十二日十時，普通班給舊作業紀錄一版，當日任務表二版，兩者未確認對應。特教教師次日上午九時查普通班交件來源，先保留兩份，正式 IEP 尚未更新。由學校團隊確認版本，特教教師才登錄。交職能窗口只給任務編號和行政狀態。"
+  },
+  "tools": {
+    "title": "依下一步選一項工具",
+    "summary": "已在準備考證或面談時，用工作表寫下培訓條件與聘任制度差異。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "興趣｜60 題",
+        "meta": "興趣｜60 題",
+        "tone": "neutral",
+        "title": "何倫職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "purposeHint": "職務太多，希望先找願意投入的活動",
+        "description": "看興趣六向度與相關活動，再用職業檔案驗證。",
+        "ctaLabel": "查看工作興趣"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式｜94 題",
+        "meta": "工作方式｜94 題",
+        "tone": "accent",
+        "title": "職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "purposeHint": "已有大方向，想看每天願意承擔的條件",
+        "description": "讀工作活動、方式與條件，選一點到實際職缺核。",
+        "ctaLabel": "對照工作方式"
+      },
+      {
+        "id": "compare",
+        "badge": "任選兩職業",
+        "meta": "任選兩職業",
+        "tone": "roleA",
+        "title": "職業對照工具",
+        "href": "/zh-TW/career/compare",
+        "purposeHint": "還想找第三種工作並排",
+        "description": "選兩個職業對照，另記下能向雇主查看的成品。",
+        "ctaLabel": "另選兩職業"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面談與作品筆記",
+        "meta": "面談與作品筆記",
+        "tone": "roleB",
+        "title": "職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet",
+        "purposeHint": "準備面談、見習或做作品時",
+        "description": "記下一項技能、工時條件及打算問的問題。",
+        "ctaLabel": "填職業探索工作表"
+      }
+    ],
+    "profileLinksLabel": "兩份臺灣繁中職業檔案",
+    "profileLinks": [
+      {
+        "label": "職能治療師職業檔案",
+        "href": "/zh-TW/career/jobs/occupational-therapists"
+      },
+      {
+        "label": "國小特殊教育教師職業檔案",
+        "href": "/zh-TW/career/jobs/special-education-teachers-elementary-school"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "職能治療師到學校，會代替國小特教教師嗎？",
+      "answer": "學校專業支持可由合格治療師協作，特教課程與學習紀錄由教育端承擔。兩者可共同參與在校團隊，須查聘任、執業、可存取資料和 IEP 分工。",
+      "id": "faq-1"
+    },
+    {
+      "question": "教師和職能治療師怎麼比較薪酬？",
+      "answer": "先拆聘任與保證薪、敘薪或績效、跨校、鐘點及條件獎金。可問教師年資與導師或班務責任如何認列、治療師是否需獨立承接或做跨點專業報告。只替他人補文件、無法跟到學習或參與成品的職缺要特別核。比同城相近職級保證年額、實際工時、聘約長度與交通，固浮給付回書面。",
+      "id": "faq-2"
+    },
+    {
+      "question": "誰決定和更改 IEP？",
+      "answer": "學校以團隊合作訂定。依規定邀請學生本人及法定代理人或實際照顧者，依校方評估需求邀相關專業人員。獲得的建議和會議中的正式計畫版本要各有記錄。",
+      "id": "faq-3"
+    },
+    {
+      "question": "想從職能治療改教特教，先做哪一步？",
+      "answer": "查師資培育單位和相應類科的教師資格路線，再看正式教師甄選。已有的個別需求、紀錄及跨團隊經驗可以使用，職能證書與教師證是兩套資格。",
+      "id": "faq-4"
+    },
+    {
+      "question": "如果孩子完成得慢，可以直接認定需要哪種服務嗎？",
+      "answer": "題面或單次紀錄只告訴你觀察到的表現。應先保留課堂版本、時段和來源，由實際學校團隊及適格專業人員依工作分工確認。這份對比可用來選職務，無法為真實學生作判斷。",
+      "id": "faq-5"
+    },
+    {
+      "question": "2026 年表單或 AI 能幫忙核對哪些進度？",
+      "answer": "行政表單可提醒到期、版本與缺欄，核准工具可整理去識別討論待辦。人仍要確認學校的資料權限、實際課堂證據和學生參與，專業結論及計畫變更由有權者依規核。",
+      "id": "faq-6"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "statistics",
+      "title": "勞動部統計與適用範圍",
+      "links": [
+        {
+          "label": "勞動部｜調查方法與適用範圍",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/",
+          "note": "附錄查全時受僱對象、當月經常性薪資、全年薪資所得。"
+        },
+        {
+          "label": "勞動部｜114 年職類別薪資調查正式表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "全時受僱工業及服務業；詳細職類及兩種薪資口徑。"
+        },
+        {
+          "label": "勞動部｜114 年職類別薪資調查正式表 18",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435018.ods",
+          "note": "醫療保健及社會工作服務業，醫療保健子欄。"
+        },
+        {
+          "label": "勞動部｜114 年職類別薪資調查正式表 17",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435017.ods",
+          "note": "納入學前教育及教育輔助等，無國小教師列。"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "臺灣法規、實務與練習原件",
+      "links": [
+        {
+          "label": "全國法規資料庫｜職能治療師法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020039",
+          "note": "第 1、2、7、9、11–18 條，證書、執業、業務、疾病目的例外、治療生。"
+        },
+        {
+          "label": "考選部｜醫事類命題大綱",
+          "href": "https://wwwc.moex.gov.tw/main/content/SubMenu.aspx?menu_id=3922",
+          "note": "查當年物理治療師、職能治療師及語言治療師科目。"
+        },
+        {
+          "label": "全國法規資料庫｜特殊教育法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0080027",
+          "note": "第 27 條專業團隊及第 31 條個別化教育計畫。"
+        },
+        {
+          "label": "全國法規資料庫｜特殊教育支持服務及專業團隊運作辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0080084",
+          "note": "查隊員專長、團隊職責和學校的服務檢視。"
+        },
+        {
+          "label": "全國法規資料庫｜師資培育法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0050001",
+          "note": "第 10–13 條，類科職前教育、資格考試、實習、教師證及公開甄選。"
+        },
+        {
+          "label": "全國法規資料庫｜高級中等以下學校特殊教育課程教材教法及評量實施辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0080031",
+          "note": "課程、教材、教法、評量與個別化教育計畫。"
+        },
+        {
+          "label": "全國法規資料庫｜教師待遇條例",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0150046",
+          "note": "查適用對象、敘薪、本薪、加給與獎金。"
+        },
+        {
+          "label": "臺南市安平國中｜教育局國中小 IEP 格式",
+          "href": "https://schoolweb2.tn.edu.tw/~apjh_www/modules/school/index.php?content_id=245&department_id=5&page_id=43&type=news",
+          "note": "115 學年度起使用的空白範本，正文與附件 1。"
+        },
+        {
+          "label": "彰化縣｜115 學年度國小教師聯合甄選簡章",
+          "href": "https://fsps.chc.edu.tw/storage/074616/posts/401/files/115%E6%95%99%E5%B8%AB%E8%81%AF%E5%90%88%E7%94%84%E9%81%B8%E7%B0%A1%E7%AB%A0.pdf#page=5",
+          "note": "第 5 頁國小身心障礙類特教教師證；同年度單一縣市正式教師甄選。"
+        }
+      ]
+    }
+  ]
+}

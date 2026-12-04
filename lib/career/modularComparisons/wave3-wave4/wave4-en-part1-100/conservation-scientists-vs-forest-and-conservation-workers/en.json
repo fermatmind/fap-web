@@ -1,0 +1,612 @@
+{
+  "pairId": "conservation-scientists-vs-forest-and-conservation-workers",
+  "locale": "en",
+  "title": "Conservation Scientists vs. Forest and Conservation Workers: Plan Resource Care or Carry It Out?",
+  "shortTitle": "Conservation Scientists vs. Forest and Conservation Workers",
+  "description": "Compare land conservation planning and hands-on forest work, pay, training, seasonal conditions and career paths.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A reforestation crew hands over a simulated tally: five plots of ten planted seedlings, with 37 live seedlings recorded. A conservation scientist can review the sample design and ask how it relates to the management plan. A forest and conservation worker can organize the field record and flag missing dates or locations. The calculation is 74% for the stated sample; without the sampling method and other facts, it does not establish survival across the whole stand or determine whether to replant.\n\nConservation scientists assess soil, water, vegetation and land use, often working with landowners and agencies on management or conservation plans. Forest and conservation workers perform physical tasks such as planting, maintaining natural areas and recording field information. Both use observation and teamwork, but the level of planning, physical execution and decision authority differs by job. A worker can gain field experience before pursuing further education or a planning role.\n\nFermatMind ranks its interest vectors as Holland IRC for conservation scientists and Holland RCI for forest and conservation workers. O*NET separately reports IRC and the shorter RC, respectively. These patterns describe activities, not aptitude, qualification or a job guarantee. Consider whether you prefer collecting field observations, developing resource recommendations or a mixture.\n",
+    "roleA": {
+      "badgeTitle": "Conservation scientist",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Soil conservationist, conservation planner",
+      "keywords": "Soil, land, assessment, planning"
+    },
+    "roleB": {
+      "badgeTitle": "Forest and conservation worker",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Forest worker, conservation worker",
+      "keywords": "Planting, field records, vegetation, maintenance"
+    },
+    "interviewBoundaryTitle": "Who owns the decision?",
+    "interviewBoundaryQuestions": [
+      "Who designs and reviews a sampling plan?",
+      "Who assigns field tasks and approves management decisions?"
+    ],
+    "riasecBoundaryNote": "Interest patterns describe activities, not qualifications or authority."
+  },
+  "topology": {
+    "title": "One sample, two field handoffs",
+    "summary": "The two roles interpret and document a simulated seedling tally.",
+    "ariaLabel": "Seedling sample and field handoff",
+    "leftZoneTitle": "Conservation scientist",
+    "leftSteps": [
+      {
+        "title": "Calculate",
+        "detail": "Compare 37 live seedlings with 50 sample spaces."
+      },
+      {
+        "title": "Review",
+        "detail": "Ask how plots were selected and dated."
+      },
+      {
+        "title": "Plan",
+        "detail": "Request current local criteria before interpreting the stand."
+      }
+    ],
+    "centerZoneTitle": "Shared tally",
+    "upperBridge": {
+      "title": "Sample",
+      "line1": "Five plots times ten spaces is 50.",
+      "line2": "37 of 50 is 74% in this simulated sample."
+    },
+    "lowerBridge": {
+      "title": "Unknown",
+      "line1": "Species, date, row count and selection are absent.",
+      "line2": "The tally cannot establish whole-stand survival."
+    },
+    "rightZoneTitle": "Forest worker",
+    "rightSteps": [
+      {
+        "title": "Record",
+        "detail": "Separate live count from total spaces."
+      },
+      {
+        "title": "Flag",
+        "detail": "Mark species, date and selection as unknown."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Send a paper record to the designated reviewer."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "A scientist may work outdoors and a worker may collect detailed records. Ask who develops a sampling plan, who performs observations, who verifies data and who approves management decisions at the actual employer.",
+    "roleAColumn": "Conservation scientist",
+    "roleBColumn": "Forest and conservation worker",
+    "expandButtonLabel": "Show 3 more rows: work cost, preparation and boundary",
+    "collapseButtonLabel": "Hide 3 rows: work cost, preparation and boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main purpose",
+        "roleA": "Assess resources and develop or evaluate conservation approaches.",
+        "roleB": "Carry out and document assigned work in forests and other natural areas.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Work product",
+        "roleA": "A resource assessment, conservation plan or monitoring recommendation.",
+        "roleB": "A planting record, maintenance task, count or field handoff.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Soil, water, vegetation, land use, sampling and landowner objectives.",
+        "roleB": "Site instructions, observed conditions, counts, tools and work records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "NRCS describes a ten-consecutive-seedling count when all planted seedlings are present at planned spacing; a scientist checks sampling design before interpreting the result.",
+        "roleB": "O*NET describes hand planting tools and shovels for specified forest work; a worker records assigned planting or inventory activity and escalates unknowns.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Landowners, agencies, technical staff and conservation districts.",
+        "roleB": "Crew leaders, field workers, land managers and technical specialists.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "Field travel, variable weather, data analysis and negotiation.",
+        "roleB": "Physical labor, remote sites, weather and possible seasonal employment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "BLS says a relevant bachelor's degree is typical.",
+        "roleB": "BLS describes high school and on-the-job training as typical.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A sample is not automatically a whole-stand estimate.",
+        "roleB": "A field tally alone does not authorize replanting or pesticide use.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A simulated seedling tally",
+    "summary": "NRCS Forestry Inventory Methods Technical Note 190-FOR-01 describes a ten-consecutive-seedling method when all planted seedlings, living and dead, are present at the original planned spacing. Its sampling section describes a random starting point and representative site variation. The national note dates from 2018. A real project needs its current local guidance, site conditions and a sampling plan; this public document does not authorize fieldwork.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "In a simulated tally, five plots contain ten planted seedlings each: 50 spaces in total. The record lists 37 live seedlings, so 37 divided by 50 is 74% in this simulated sample. Species, survey date, row count, plot selection, actual planting and replanting criteria are unknown. The note's sampling guidance cannot be assumed satisfied, and the sample percentage cannot be presented as a verified whole-stand survival rate.",
+    "triggerCaveat": "The mock sample does not demonstrate an actual survey or authorize field work.",
+    "rows": [
+      {
+        "stage": "Sample review",
+        "roleLabel": "Conservation scientist",
+        "tone": "roleA",
+        "verifiedFacts": "The synthetic tally records 37 live seedlings among 50 spaces.",
+        "openGaps": "Selection, date, species and current local criteria are unknown.",
+        "actionAndApproval": "Ask the plan owner to review the method and local requirements."
+      },
+      {
+        "stage": "Field record",
+        "roleLabel": "Forest and conservation worker",
+        "tone": "roleB",
+        "verifiedFacts": "Five plots of ten spaces total 50 sample spaces.",
+        "openGaps": "Actual planting, plot location and selection are unverified.",
+        "actionAndApproval": "Prepare a paper tally with unknown fields for the designated reviewer."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Review the tally",
+    "recoveryAcceptanceCriteria": "Both notes identify sample limits and missing facts; the responsible owner determines any separately authorized follow-up.",
+    "defenseLayerNote": "A conservation-science note can propose reviewing the sampling design and local criteria before interpreting the tally. A forest-worker note can organize the count with its source, date and an unknown field clearly marked for review. Lead Morgan Lee approves paper drafts and each writer corrects their own. No field visit, contact, sampling, planting, pesticide application or replanting decision is authorized."
+  },
+  "payAndCerts": {
+    "title": "Pay, education and state activity rules",
+    "summary": "Compare annual employee wages, paid months and actual assigned work.",
+    "salaryHeading": "National wages",
+    "salaryBody": "May 2025 OEWS national annual employee wages at the 10th, 25th, median, 75th and 90th percentiles were $47,550, $57,700, $73,010, $91,560 and $110,410 for conservation scientists. For forest and conservation workers the corresponding points were $33,780, $37,440, $43,680, $45,760 and $57,220. The scientist median was $29,330 higher; the forest-worker 90th percentile was just below the scientist 25th percentile. These national employee distributions are not individual starting offers.\n\nOEWS excludes self-employed earnings, overtime pay and employer-provided benefits. A permanent public position may use a grade and step, while a field crew position may be seasonal or have different travel and overtime conditions. Ask about guaranteed hours, season length, travel time, lodging, equipment, benefits and paid training. Compare a real offer's employment period with the national annual wage concept rather than treating a seasonal paycheck as a full-year guarantee. OEWS includes certain production bonuses and commissions but excludes shift differentials and nonproduction bonuses.\n\nFor similar local offers, calculate guaranteed base earnings over the actual paid months. Compare a route into paid field work with a route requiring a bachelor's degree by totaling estimated guaranteed earnings over the first five years, then subtracting net tuition after grants, fees and borrowing costs. Include unpaid study, seasonal gaps, transportation and a delayed-graduation scenario. The result depends on actual costs, hiring and paid start dates; national medians do not guarantee future income. For illustration, a field employee earns $35,000 for each of five paid years and pays $1,000 for training, yielding $174,000 gross wages less fees. A student spends four unpaid years in study, pays $15,000 net tuition, and earns $50,000 in the fifth year, yielding $35,000 on that limited basis. These invented amounts and schedules are not typical outcomes or offers; they omit taxes, benefits, living costs, borrowing and wage changes.",
+    "certs": [
+      {
+        "name": "Education and training",
+        "officialScope": "BLS describes a relevant bachelor’s degree as typical for conservation scientists. Forest and conservation workers typically need a high school diploma and receive on-the-job training. Employers and jobs differ.",
+        "workplaceBoundary": "Training does not itself grant authority to enter land or apply pesticides.",
+        "verificationTips": "Ask about field supervision, program costs, paid training and seasonal schedules.",
+        "officialLinks": [
+          {
+            "label": "BLS conservation scientists",
+            "href": "https://www.bls.gov/ooh/life-physical-and-social-science/conservation-scientists.htm"
+          },
+          {
+            "label": "BLS forest and conservation workers",
+            "href": "https://www.bls.gov/ooh/farming-fishing-and-forestry/forest-and-conservation-workers.htm"
+          }
+        ]
+      },
+      {
+        "name": "Oklahoma pesticide application",
+        "officialScope": "Oklahoma describes pesticide applicator categories including forest uses and distinguishes commercial, noncommercial and private roles.",
+        "workplaceBoundary": "Rules follow the activity and circumstances, not either broad occupation title.",
+        "verificationTips": "Ask the state about the product, purpose and actual employment relationship.",
+        "officialLinks": [
+          {
+            "label": "Oklahoma agriculture pesticide services",
+            "href": "https://ag.ok.gov/pesticides/"
+          }
+        ]
+      },
+      {
+        "name": "Washington commercial applicator",
+        "officialScope": "Washington describes a commercial applicator license for a business applying pesticides to another’s property and a company-person license structure.",
+        "workplaceBoundary": "This is an activity-specific example, not a universal credential for field work.",
+        "verificationTips": "Check current agency requirements for the particular work.",
+        "officialLinks": [
+          {
+            "label": "Washington commercial applicator",
+            "href": "https://agr.wa.gov/services/licenses-permits-and-certificates/summary-descriptions/commercial-applicator-license"
+          }
+        ]
+      },
+      {
+        "name": "State professional forestry credentials",
+        "officialScope": "BLS notes that some states have credentialing or licensing for conservation scientists and foresters. California’s Board of Forestry requires professional forester registration for persons using that title or acting in that capacity. Foresters are a separate occupational category.",
+        "workplaceBoundary": "Neither example establishes a universal conservation scientist or forest worker license; pesticide activity has separate rules.",
+        "verificationTips": "Describe the actual professional services and title to the relevant state board.",
+        "officialLinks": [
+          {
+            "label": "BLS conservation scientist and forester credentialing",
+            "href": "https://www.bls.gov/ooh/life-physical-and-social-science/conservation-scientists.htm"
+          },
+          {
+            "label": "California professional foresters registration",
+            "href": "https://bof.fire.ca.gov/projects-and-programs/professional-foresters-registration/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the role",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Field",
+        "question": "Who designs sampling and checks the field record?"
+      },
+      {
+        "label": "Schedule",
+        "question": "What months, hours and travel are guaranteed and paid?"
+      },
+      {
+        "label": "Training",
+        "question": "Which education and training does the job require?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a land-care portfolio",
+    "summary": "Use public references and simulated records without entering land or doing field work.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Conservation science",
+        "badge": "Planning",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET conservation scientist Tasks. Draft a paper GIS-layer register for a simulated parcel with land use, soil and drainage layers. For each layer list a source, scale, date and one unknown. Check that no invented layer is presented as verified site data."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read NRCS Filter Strip 393 printed page 1. Prepare a source-bound option memo: specify a landowner objective, distinguish sheet flow from concentrated flow, list two unknown site facts and identify the local standard reviewer. Check that it does not design or approve a real practice."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read O*NET conservation scientist Tasks. Build a paper land-use recommendation review sheet with an objective, evidence source, two constraints, supervisor and unresolved question. Check that no landowner decision or field visit is claimed."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California Board of Forestry professional registration and BLS conservation scientist credentialing sections. Draft a scope note distinguishing a registered professional forester activity from an occupation-wide assumption about conservation scientists; cite both sources and pose one state-board question."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Forest and conservation work",
+        "badge": "Field",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read BLS forest and conservation worker Duties. Build an assigned-work card for a simulated planting or clearing shift with task, supervisor, tool, protective-equipment question and unknown site condition. Verify it authorizes no operation or entry."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read O*NET forest and conservation worker Tasks. Create a paper brush-clearing handoff with assigned location, intended output, tool, two unknowns and a supervisor review field. Check every location and assignment is clearly simulated."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read BLS forest and conservation worker Duties and work environment. Prepare a paper fire-prevention or equipment-maintenance record with task, training question, protective-equipment question and who reviews it. Check that it gives no instructions to use equipment or fight fire."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read Oklahoma pesticide services and Washington commercial applicator pages. Build a two-state activity-and-credential comparison with agency, work circumstance and one question per state. Check that neither is called a universal occupational license."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare work in the field",
+    "summary": "BLS says conservation scientists typically need a bachelor's degree in a relevant natural-resources field. Soil, ecology, water, mapping and communication can support conservation planning. Ask whether a job provides supervised field work, how recommendations are reviewed and who approves a plan. NRCS has a conservation planner pathway with state-specific training and program requirements; it is not a universal license for all conservation scientists.\n\nBLS says forest and conservation workers typically need a high school diploma and receive on-the-job training; a valid driver's license may be needed for the specific work. New employees may learn planting, thinning and equipment safety from experienced workers. Ask which tasks are supervised, whether training and travel are paid, and whether a position is permanent or seasonal. A field-work title does not itself authorize pesticide application or independent equipment operation.\n\nOklahoma's agriculture department describes pesticide applicator categories, including a Forest category, and distinguishes commercial, noncommercial and private uses. Washington's agriculture department describes a commercial applicator license for the business of applying pesticides to another's property, with a company-person structure and specific requirements. These are activity-specific state examples, not blanket licenses for every conservation worker or scientist. Verify the product, use, employment relationship and current state rules before any application.\n\nBefore committing to education or a certificate, ask what the actual position requires and which preparation is paid. Compare the cost of a degree with a field role's training, transport and seasonal income. A paper portfolio can show how someone documents a count or evaluates a sampling question; it is not a license, field certification or permission to enter land.\n\nIn reforestation, a forest worker may prepare a site, plant seedlings or maintain a planting under a crew plan. A scientist or other technical professional may assess objectives, site conditions and a monitoring approach. If a tally is incomplete, the best handoff identifies the source and missing information rather than assuming that the crew failed or that all seedlings are alive. Timing, tree species, selection and site access matter to a real survey.\n\nIn soil and water conservation, a scientist may use maps and landowner information to identify erosion or runoff concerns and discuss suitable practices. Workers may help implement or maintain assigned measures after the responsible people approve them. A national or historical technical note is background, not an approved design. A worker should know who supplies site instructions, equipment and safety training, and how an unexpected condition is escalated.\n\nIn habitat and forest maintenance, both roles can contribute observations about vegetation and field conditions. A worker might record a count, while a scientist may compare evidence with a monitoring plan. The national NRCS note describes ten consecutive planted seedlings per linear plot and a random starting point and consideration of site variation, but it does not make any invented five-plot tally representative of a real stand. Distinguish a sample calculation, a statistical estimate and a management decision.\n\nConservation scientists may split time between offices, field visits, landowner meetings and agency coordination. Jobs can involve travel, uneven ground and weather, as well as mapping and written analysis. Ask about the balance of field and desk work, who reviews plans and whether mileage, equipment and professional training are paid. A research-oriented position may look different from a technical-assistance role with the same broad title.\n\nForest and conservation workers often work outdoors, sometimes in remote locations and difficult weather. Physical activity, early starts and seasonal schedules can matter to earnings and daily life. Ask about the length of the season, guaranteed hours, transportation, protective equipment, supervision and the work assigned to a new employee. A job involving a chainsaw or pesticide has its own training and safety requirements; the paper exercise does not authorize either.\n\nA useful field handoff records what was counted, the location or plot identifier, date, method and any uncertainty. A count without a date or selection method should not be treated as a completed survey. The planning team can ask for clarification through authorized channels, and the person responsible for the management plan can decide what additional evidence is needed. Avoid assigning a replanting action from a simulated percentage.\n\nFor a conservation scientist position, ask which land types and programs are involved, what degree or experience is required, and how much time is spent in the field. Who establishes the sampling design and approves a recommendation? Is there mentoring in soil, water and landowner communication? Ask whether field travel and continuing education are paid.\n\nFor a forest-worker role, ask what a typical day includes: planting, vegetation maintenance, counts or equipment operation. Who trains the crew and provides protective equipment? How long is the season, what hours are guaranteed and how is travel handled? If a posting mentions pesticide application, ask which specific activity and state credential are required rather than assuming all field work requires one.\n\nCompare the preparation timeline, not only the median wage. A bachelor's route may involve tuition and delayed full-time earnings; a paid field position may start earlier but have seasonal gaps. Estimate each route's first five years using the actual paid start, expected work months, net education costs and borrowing assumptions. Ask how supervised field experience and further education support a move into planning or a senior crew role.\n\nA soil-and-water planning chain begins with a landowner’s objective and a documented map of slope and drainage. NRCS Filter Strip 393 describes a vegetated area placed to receive sheet flow and specifies that concentrated flow be dispersed before entry. A scientist can assemble a source-labeled site intake and identify questions for the locally applicable standard; a national document alone is not an approved design. A forest worker can receive the authorized assignment, use the specified hand tools to clear brush or plant seedlings, and record conditions and unexpected obstacles for the supervisor. BLS also describes fire-prevention and equipment-maintenance duties. The planning record and crew work record are different products, and actual equipment, site access and safety procedures must be assigned by the employer.\n\nBLS notes that state credentialing or licensure can apply to conservation scientists and foresters in some jurisdictions. California’s Board of Forestry requires registration for persons using the professional forester title or acting in that capacity. Forester is a distinct occupation and this example does not establish that all conservation scientists or forest workers require a forester license. Separately, pesticide rules depend on the specific activity and state.",
+    "skillsHeading": "Skills",
+    "conditionsHeading": "Conditions",
+    "defaultInterviewQuestions": [
+      "Who selects plots and approves a management recommendation?"
+    ],
+    "crossTrackNote": "A paper tally is not an actual survey or management decision.",
+    "offlinePrintHint": "Bring these questions to an employer.",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Sampling review",
+        "summary": "Separate the sample from the stand.",
+        "interviewQuestions": [
+          "Who chooses plots?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Field record",
+        "summary": "Document the count and unknown date.",
+        "interviewQuestions": [
+          "Who reviews the tally?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Landowner planning",
+        "summary": "Connect objectives and evidence.",
+        "interviewQuestions": [
+          "Who approves a plan?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Planting work",
+        "summary": "Follow assigned field instructions.",
+        "interviewQuestions": [
+          "Who supplies training?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Field and desk",
+        "summary": "Ask about time outdoors and meetings.",
+        "interviewQuestions": [
+          "Is travel paid?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Season",
+        "summary": "Ask about paid work months.",
+        "interviewQuestions": [
+          "Are hours guaranteed?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Training",
+        "summary": "Ask about relevant degrees.",
+        "interviewQuestions": [
+          "Is supervised work available?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Equipment",
+        "summary": "Ask about protective gear and training.",
+        "interviewQuestions": [
+          "Who provides gear?"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a seedling tally handoff",
+    "summary": "Choose one track and spend about five minutes. Read the NRCS Forestry Inventory Methods note and O*NET tasks.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "NRCS Forestry Inventory Methods 190-FOR-01",
+        "href": "https://directives.nrcs.usda.gov/sites/default/files2/1719592953/Forestry%20190-1%2C%20Forestry%20Inventory%20Methods.pdf",
+        "note": "Printed page 16, PDF page 20; national 2018 method."
+      },
+      {
+        "label": "Conservation scientist tasks",
+        "href": "https://www.onetonline.org/link/details/19-1031.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Forest worker tasks",
+        "href": "https://www.onetonline.org/link/details/45-4011.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "A simulated tally contains five plots of ten planted seedlings each and lists 37 live and 13 dead, all present at the original planned spacing. Species, survey date, selection method, row count, actual planting, field access, current local standard and replanting criteria are unknown. Lead Morgan Lee approves paper drafts; each writer corrects their own. No field visit, sampling, planting, contact, pesticide use or replanting decision is authorized.",
+    "taskA": {
+      "title": "Track A · Sampling review",
+      "instruction": "Write Lee a conservation-science note citing an O*NET task and the NRCS note. Calculate the observed sample percentage, identify two missing facts and propose a paper review of sampling method and local criteria. Explain why the sample rate does not establish whole-stand survival or dictate replanting."
+    },
+    "taskB": {
+      "title": "Track B · Field record",
+      "instruction": "Write Lee a forest-worker note citing an O*NET task and the same note. Calculate the spaces and recorded live share, identify two missing facts and propose a paper tally with source, date and an unknown field flagged for review. Explain why the tally does not authorize field work or prove a site-wide rate. Distinguish Lee's approval from your correction."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common checks and your chosen track checks.",
+    "rubricItems": [
+      "Common: Address Lee, cite the role task and NRCS, identify two unknowns and stay on paper.",
+      "Common: Lee approves the draft and each writer corrects their own. No field visit, sampling, planting, contact, pesticide use or replanting decision is authorized.",
+      "Track A: Calculate 37/50 = 74% for the sample, request method and local criteria review, and avoid a stand-wide claim.",
+      "Track B: State 50 spaces and 37 live, or 74% of the sample, prepare a record with unknowns and make no stand-wide claim."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Morgan, O*NET lists surveys and conservation planning among scientist tasks. NRCS Forestry Inventory Methods 190-FOR-01 describes linear plots of ten consecutive planted seedlings and a random starting point and consideration of site variation. Five plots contain 50 spaces, and 37/50 is 74% for this simulated sample. The selection method and replanting criteria are unknown. I propose a paper review of the sampling design and current local criteria; this number cannot establish whole-stand survival or dictate replanting. You approve the draft and I correct it. No visit, sampling, contact or planting is authorized. No pesticide use or replanting decision is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Morgan, O*NET lists maintaining tree inventory records among forest-worker tasks. NRCS Forestry Inventory Methods 190-FOR-01 describes ten consecutive planted seedlings per linear plot. The simulated tally has five plots, 50 spaces and 37 live, or 74% of this sample. Species and survey date are unknown. My paper record would cite the mock tally as its source, mark the date unknown and flag selection method for review. It does not prove a stand-wide rate or authorize fieldwork. You approve my draft and I correct it; no visit, planting or replanting is authorized. No sampling, contact or pesticide use is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Conservation Scientists",
+        "href": "/en/career/jobs/conservation-scientists"
+      },
+      {
+        "label": "Forest and Conservation Workers",
+        "href": "/en/career/jobs/forest-and-conservation-workers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation pays more nationally?",
+      "answer": "May 2025 OEWS employee medians were $73,010 for conservation scientists and $43,680 for forest and conservation workers, a $29,330 difference. The distributions have different ranges; a local offer depends on experience, employer and paid work months."
+    },
+    {
+      "id": "2",
+      "question": "Are these starting wages?",
+      "answer": "No. The percentiles cover employees across experience and workplaces. Ask for the position's actual starting grade, guaranteed hours and season length."
+    },
+    {
+      "id": "3",
+      "question": "Do the figures include overtime and benefits?",
+      "answer": "OEWS excludes overtime pay, employer-provided benefits and self-employed earnings. Compare paid travel, insurance, lodging and seasonal gaps separately when evaluating an offer."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare preparation and growth?",
+      "answer": "Compare guaranteed salary or hourly base, paid hours and season length. List any variable overtime, production bonus or travel premium separately and ask how each is calculated and whether it is guaranteed. OEWS includes certain production bonuses but excludes overtime and nonproduction bonuses. Compare five-year pay using the paid start, work months and net education costs; ask how experience or a degree affects grade and raises. If field work is repetitive, ask about supervision and opportunities to learn new tasks rather than assuming a planning promotion. Ask whether a new worker can contribute to supervised site assessments, a source-labeled conservation plan, a crew work record or equipment-maintenance documentation, and how the employer includes completed work and responsibility in grade or advancement reviews. The answers are employer-specific and do not establish a wage ceiling."
+    },
+    {
+      "id": "5",
+      "question": "Can a forest worker become a conservation scientist?",
+      "answer": "Field experience can provide valuable context. BLS describes a relevant bachelor's degree as typical for conservation scientists; ask an employer or college how paid field work, study and later applications can fit together."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace these jobs in 2026?",
+      "answer": "A tool’s availability does not establish that either career will disappear in 2026. QGIS documents a Slope tool that takes an elevation raster and produces a slope raster; this is a geospatial operation, not evidence that the tool uses AI. A practitioner must verify the input, coordinate and elevation units and the result, and retain responsibility for field interpretation and management decisions. A generated map is not a field observation or permission to act."
+    },
+    {
+      "id": "7",
+      "question": "Which path fits me?",
+      "answer": "Compare hands-on outdoor work and field records with resource analysis, landowner discussions and planning. Ask about physical demands, seasonal schedules, education and who makes decisions in the actual role."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "official",
+      "title": "Occupational and state sources",
+      "links": [
+        {
+          "label": "Conservation scientist tasks",
+          "href": "https://www.onetonline.org/link/details/19-1031.00"
+        },
+        {
+          "label": "Forest worker tasks",
+          "href": "https://www.onetonline.org/link/details/45-4011.00"
+        },
+        {
+          "label": "Conservation scientist wages",
+          "href": "https://www.onetonline.org/link/localwages/19-1031.00"
+        },
+        {
+          "label": "Forest worker wages",
+          "href": "https://www.onetonline.org/link/localwages/45-4011.00"
+        },
+        {
+          "label": "NRCS Forestry Inventory Methods",
+          "href": "https://directives.nrcs.usda.gov/sites/default/files2/1719592953/Forestry%20190-1%2C%20Forestry%20Inventory%20Methods.pdf"
+        },
+        {
+          "label": "Oklahoma pesticide services",
+          "href": "https://ag.ok.gov/pesticides/"
+        },
+        {
+          "label": "Washington commercial applicator",
+          "href": "https://agr.wa.gov/services/licenses-permits-and-certificates/summary-descriptions/commercial-applicator-license"
+        },
+        {
+          "label": "BLS conservation scientists",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/conservation-scientists.htm"
+        },
+        {
+          "label": "BLS forest workers",
+          "href": "https://www.bls.gov/ooh/farming-fishing-and-forestry/forest-and-conservation-workers.htm"
+        },
+        {
+          "label": "BLS OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "NIST generative AI profile",
+          "href": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+        },
+        {
+          "label": "NRCS Filter Strip 393, national 2026 standard",
+          "href": "https://www.nrcs.usda.gov/publications/nhcp-notice-179/393-cps-filter-strip-2026.pdf"
+        },
+        {
+          "label": "California professional foresters registration",
+          "href": "https://bof.fire.ca.gov/projects-and-programs/professional-foresters-registration/"
+        }
+      ]
+    },
+    {
+      "id": "geospatial-tool",
+      "title": "Geospatial software example",
+      "links": [
+        {
+          "label": "QGIS raster terrain analysis",
+          "href": "https://docs.qgis.org/3.44/en/docs/user_manual/processing_algs/qgis/rasterterrainanalysis.html"
+        }
+      ]
+    }
+  ]
+}

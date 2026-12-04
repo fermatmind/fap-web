@@ -1,0 +1,512 @@
+{
+  "pairId": "executive-secretaries-and-executive-administrative-assistants-vs-receptionists-and-information-clerks",
+  "locale": "zh-TW",
+  "title": "主管祕書與行政助理 vs 接待與服務臺事務人員：訪客先到了，主管安排和櫃檯指引怎麼交接",
+  "description": "用同一份臺灣企業接待單，比較主管祕書安排會面與服務臺確認現場到訪資訊的工作。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "R44 邀約八位，服務臺確認六位實到，帳面差二。另列兩位同行者，是否到場待證。差額不能辨識任何人。B 廳只見提議，核准及公告範圍待查。主管祕書先核行程及可轉述的安排，服務臺先守報到和現場指引。你更想讓主管與必要的人能見面，還是讓到場的人立即拿到正確資訊？",
+    "roleA": {
+      "badgeTitle": "主管祕書與行政助理",
+      "riasecLabel": "何倫 CES",
+      "aliases": "主管祕書與行政助理",
+      "keywords": "主管行事曆、會議安排、對外通知"
+    },
+    "roleB": {
+      "badgeTitle": "接待與服務臺事務人員",
+      "riasecLabel": "何倫 CES",
+      "aliases": "接待與服務臺事務人員",
+      "keywords": "服務臺、報到簿、總機、訪客轉介"
+    },
+    "interviewBoundaryTitle": "面談時查人流、日程和隱私責任",
+    "interviewBoundaryQuestions": [
+      "服務臺與主管辦公室之間用哪張表確認新地點？",
+      "遇到來賓沒列在邀約上，誰能決定等待、請原窗口或核改安排？",
+      "午間、輪班或主管行程改動時，誰能代理並看到必要資料？"
+    ],
+    "riasecBoundaryNote": "兩職的何倫前三都是事務、企業、社會。祕書要預先讓多人行程對得上；櫃檯要在等候及通話壓力下守住可轉述範圍。興趣相近，選工作可以比較接觸訪客的比重及替代人力。"
+  },
+  "topology": {
+    "title": "接待卡有一個現場小計，也有一個主管安排",
+    "summary": "邀約、已確認實到及另列的未證同行分欄。B 廳僅有提議，等適當人員核准後再按可公告範圍回覆。",
+    "ariaLabel": "主管祕書與行政助理與接待與服務臺事務人員交接",
+    "leftZoneTitle": "主管祕書與行政助理",
+    "leftSteps": [
+      {
+        "title": "確認主管窗口與原安排",
+        "detail": "在行事曆留下起訖、必要出席者和安排的用途。來信只提 B 廳時，先核主管端的決定有無到位。"
+      },
+      {
+        "title": "整理可轉述事項",
+        "detail": "整理服務臺能說明的集合時間、識別代號和已核地點。行政主管核定，祕書承辦依核可範圍通知。"
+      },
+      {
+        "title": "回填實際傳送及接手",
+        "detail": "承辦聯繫服務臺，把先前通知與新訊息分兩筆。到齊、改場和接手都要靠自己的證據。"
+      }
+    ],
+    "rightZoneTitle": "接待與服務臺事務人員",
+    "rightSteps": [
+      {
+        "title": "把預約與到場分兩欄",
+        "detail": "在報到簿記邀約、實到與尚待查人數，不以名單上有人就把未見者記成出席。"
+      },
+      {
+        "title": "查場地和可公告句子",
+        "detail": "找場地窗口問 B 廳公告授權與可用時點，由櫃檯主管核可公告範圍再交承辦轉述。"
+      },
+      {
+        "title": "留下一班能用的指引",
+        "detail": "讓接班人看到原已核地點、未回的問題與最新確認人數。只交本職必要欄，來賓或主管個資依公司授權。"
+      }
+    ],
+    "centerZoneTitle": "R44 兩端共用接待單",
+    "upperBridge": {
+      "title": "主管時間",
+      "line1": "行政主管核可轉述安排",
+      "line2": "祕書承辦交服務臺"
+    },
+    "lowerBridge": {
+      "title": "報到與指引",
+      "line1": "櫃檯主管核公告範圍",
+      "line2": "服務臺承辦把狀態交接班"
+    }
+  },
+  "matrix": {
+    "title": "管理會面與現場服務的七個差異",
+    "summary": "前五列看工作骨幹，後兩列補進入條件與一整班的工作代價。",
+    "roleAColumn": "主管祕書與行政助理",
+    "roleBColumn": "接待與服務臺事務人員",
+    "expandButtonLabel": "展開其餘 2 列",
+    "collapseButtonLabel": "收起 2 列",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "交付物",
+        "roleA": "主管行事曆、預約確認、必要附件及改期通知。記錄要讓原邀約跟後發更正都找得到，方便主管決定新的選項。",
+        "roleB": "報到小計、臨時詢問、電話轉接與指引。能確實把現場人數、等待原因和聯繫窗口留給下一班，才不會讓個別訪客反覆講。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "臨時有人先到",
+        "roleA": "先查主管時間與會面是否仍可進行，安排靠訊息與約定找回決策人。服務臺先回可轉述的時間或原安排。",
+        "roleB": "當場用報到簿查預約，確認實到與待回覆，遇場地未核先保留原指引。轉介主管辦公室時只交必要欄。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "一線工具",
+        "roleA": "行事曆、郵件、會議室預約、對外訪客通知及交接便條。主管辦公室可能有不同讀取權，問代理能接哪一段。",
+        "roleB": "總機、訪客預約名冊、報到簿、樓層指引及班別交接。系統問題時可問有無經授權的紙本備用欄。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "批准責任",
+        "roleA": "祕書承辦依行政主管核可回服務臺。正式更動主管或賓客要去的地點，須能問到適用的核准路徑。",
+        "roleB": "前臺以已核公告和可共享的人數回覆，櫃檯主管核公告與交接範圍。未獲授權時可協助聯繫或安排等候。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "聘用場域",
+        "roleA": "總經理室、多主管共用辦公室或其他部門行政。問接待客戶是否是主要責任，以及是否兼跨部門行程及會議文件。",
+        "roleB": "企業大廳、商辦服務臺與其他提供來客或總機資訊的場所。查直接聘用、委外排班或同時做行政與引導。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "轉職與樣本",
+        "roleA": "想轉主管祕書，可以匿名示範一日行程有衝突時如何請主管取捨，補上可讓代理找到的會面附件。",
+        "roleB": "想做接待，準備簡單的報到交接與訪客問答。外語、總機和應對訓練由業別及訪客類型決定。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "真實工作代價",
+        "roleA": "跨時區邀約和臨時差旅可能侵入晚間。坐班時也有多個訊息並行，問能否有代理、能否集中整理行程。",
+        "roleB": "臨時電話及等候容易同時出現，可有輪班、站立和單人櫃檯。問用餐、短休、代班和處理不滿訪客時支援。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "還沒確認換廳，先分開報到與公告",
+    "summary": "兩組看的是同一張 R44，主管行程與櫃檯指引無需在同一秒一起換。",
+    "triggerLabel": "觸發情況：",
+    "triggerBody": "14:10 邀約八位、實到六位，帳面差二。另列兩位同行者，到場待證，與帳面差額分看。B 廳核准及可公告範圍待證。",
+    "triggerCaveat": "題內訪客數都是合成，沒有身分、公司地址或真實門禁。",
+    "rows": [
+      {
+        "stage": "查主管端回覆",
+        "roleLabel": "主管祕書與行政助理",
+        "tone": "roleA",
+        "verifiedFacts": "原行程仍可查，R44 顯示八位邀約。",
+        "openGaps": "B 廳核准及可公告範圍待查。另列兩位同行者是否到場未證。",
+        "actionAndApproval": "14:25 祕書承辦問主管行程窗口，行政主管核可轉述安排，再由祕書承辦交服務臺。"
+      },
+      {
+        "stage": "留實到與現場提醒",
+        "roleLabel": "接待與服務臺事務人員",
+        "tone": "roleB",
+        "verifiedFacts": "六位已實到。另列兩位同行者，尚無其到場證據。",
+        "openGaps": "B 廳公告批准未見。",
+        "actionAndApproval": "14:25 服務臺承辦問場地窗口，櫃檯主管核指引範圍，服務臺承辦把現況交下一班。"
+      },
+      {
+        "stage": "只回填獲證部分",
+        "roleLabel": "接待與服務臺事務人員",
+        "tone": "roleB",
+        "verifiedFacts": "現場和主管各有一條核可路徑。",
+        "openGaps": "後續到場情況（含另列同行）及 B 廳核准、可公告範圍待查。",
+        "actionAndApproval": "保留六位已實到與各待查欄。後續有到場、地點核准或公告證據，再各填實際時點。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交接驗收",
+    "recoveryAcceptanceCriteria": "找得到 14:10 的八位邀約、六位已到及帳面差二，也能另查兩位同行仍未證到場，B 廳核准和公告範圍均待查。14:25 的查、核及交各能追回。",
+    "defenseLayerNote": "行政與前臺只傳業務必要欄。常接待的雇主要讓代班有看合適資訊的授權，日程細節不能隨整份訪客卷流轉。"
+  },
+  "payAndCerts": {
+    "title": "主管行政與接待班的薪資口徑",
+    "summary": "兩種職務可各有直接雇用、不同工作量或委外安排，先對齊聘書再看數字。",
+    "salaryHeading": "臺灣全時受僱所得",
+    "salaryBody": "勞動部職類別薪資調查的月薪是 114 年 7 月底在職全時受僱者平均經常性月薪（元），年薪是 113 年全年均在職全時受僱者平均全年薪資所得（萬元）。所列人數為 114 年 7 月底全時在職受僱人數。年所得可含符合統計口徑的績效、年終等非固定收入，和聘書保證年額要分開。調查排除政府機關、國小以上公私立學校、兼職及自營。表 3 實體第 32 頁（ODS 169）專業秘書 21,797 人、月 55,679 元、年 85.9 萬元。第 33 頁（ODS 215）接待員及服務台事務人員（含總機）56,035 人、月 35,852 元、年 48.4 萬元。表 14 不動產經營及相關服務業子欄第 135 頁（ODS 85）接待寬組 1,411 人、月 32,185 元、年 44.5 萬元。樣本含其他接待場域，無相同雇主、職級兩職精準值。\n\n主管祕書可按職等與月薪計酬，可另列責任、雙語及出差津貼。排班的接待工作要查底薪、晚班、國定假日、代班條件或團隊考核，櫃檯與總機兼任也可能提高工時。獎金按書面適用條件比較。\n\n先對齊同城、同職級及同聘型，看保底年薪除以合約全年工時。輪班的餐休安排、固定待命與夜間津貼另列，六日或臨時替班的給付看聘書。委外不等於較少工時，按實際雇主與班表逐張比較。",
+    "certs": [
+      {
+        "name": "訪客個資與前臺分工",
+        "officialScope": "非公務機關蒐集或處理一般個資須有特定目的及合法依據。利用以該蒐集目的必要範圍為原則，符合其他法定情形另核。",
+        "workplaceBoundary": "祕書及接待依各自被授權的欄位服務，將場所導引、小計和可識別檔案分開判斷。題內數值為合成。",
+        "verificationTips": "問誰可看完整報到、誰只需知道來客小計，以及班末如何交班與保存。",
+        "officialLinks": [
+          {
+            "label": "《個人資料保護法》蒐集及處理",
+            "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0050021&flno=19",
+            "note": "第 19 條非公務機關蒐集、處理的特定目的及合法依據。"
+          },
+          {
+            "label": "《個人資料保護法》資料利用",
+            "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0050021&flno=20",
+            "note": "第 20 條非公務機關特定目的必要範圍及法定例外。第 19 條另規範蒐集、處理。"
+          }
+        ]
+      },
+      {
+        "name": "主管支援與議事責任",
+        "officialScope": "一般主管會議由公司訂權責。董事會議事須製作議事錄，公開發行公司另有議事規範。",
+        "workplaceBoundary": "接待可協助到場通知，也可交現場資訊。公司議事、印鑑、機密附件授權及核地點分別回責任人。",
+        "verificationTips": "查職缺須做會議紀錄或用印行政，與前臺工作時間要分開估。",
+        "officialLinks": [
+          {
+            "label": "《公司法》董事會議事錄",
+            "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0080001&flno=207",
+            "note": "第 207 條董事會議事須作議事錄，準用第 183 條。一般活動行政或企業內部討論會依公司分工。"
+          },
+          {
+            "label": "《公開發行公司董事會議事辦法》議事錄",
+            "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=G0400127&flno=17",
+            "note": "第 17 條出席、報告、表決、董事異議等必載，主席及記錄人員簽名或蓋章，分送及保存適用公開發行公司。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "資格與薪資面談",
+    "interviewChecklistQuestions": [
+      {
+        "label": "代理",
+        "question": "午休或訪客大量入場，誰能接主管及前臺工作？"
+      },
+      {
+        "label": "資訊使用",
+        "question": "問需接觸哪些個資，能否只用最低需要資料完成。"
+      },
+      {
+        "label": "計薪",
+        "question": "夜班或週末支援待遇如何算，原班代理誰定？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "用一次來客異動看偏好",
+    "summary": "挑要維護行程或守現場的選項，再從班務條件選項找一個可實際問清楚的成本。",
+    "skillsHeading": "你想長期練的工作",
+    "skillsOptions": [
+      {
+        "id": "option-1",
+        "track": "roleA",
+        "label": "安排可執行的主管行程",
+        "summary": "把必要出席、會面時間和對外版本寫成主管看得懂的行事曆。",
+        "interviewQuestions": [
+          "誰有權確認一場對外會面改時間？"
+        ]
+      },
+      {
+        "id": "option-2",
+        "track": "roleA",
+        "label": "按授權發送更正",
+        "summary": "留一封只給服務臺必要欄的訊息，再確認主管端收件和代理。",
+        "interviewQuestions": [
+          "哪位主管核會面訊息可對外說到什麼程度？"
+        ]
+      },
+      {
+        "id": "option-3",
+        "track": "roleB",
+        "label": "做準確的報到小計",
+        "summary": "分列邀約、已到及待核，列會面地點與空間窗口。",
+        "interviewQuestions": [
+          "前臺實際有多少權決定訪客峰值時的順序？"
+        ]
+      },
+      {
+        "id": "option-4",
+        "track": "roleB",
+        "label": "交班讓別人能立即接待",
+        "summary": "將未核地點、等待指引及已知到場人數寫明，留值班窗口。",
+        "interviewQuestions": [
+          "接班時要用紙、系統或主管通話確認？"
+        ]
+      }
+    ],
+    "conditionsHeading": "你能承擔的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "option-1",
+        "track": "roleA",
+        "label": "接受不同主管的優先順序",
+        "summary": "碰到多個會面重疊時，問同事是否能代理出席或連繫對口。",
+        "interviewQuestions": [
+          "有哪些臨時行政時段不能離線？"
+        ]
+      },
+      {
+        "id": "option-2",
+        "track": "roleA",
+        "label": "願意守會議保密與期限",
+        "summary": "查哪一套工具可看附件，訊息限閱時找有權人回覆。",
+        "interviewQuestions": [
+          "工作需要分晚間維護主管行程嗎？"
+        ]
+      },
+      {
+        "id": "option-3",
+        "track": "roleB",
+        "label": "願意在櫃檯反覆解釋",
+        "summary": "收到不確定指引時，也要能對等待者說明下一步及聯繫時間。",
+        "interviewQuestions": [
+          "公司是否有替代等待區或支援人力？"
+        ]
+      },
+      {
+        "id": "option-4",
+        "track": "roleB",
+        "label": "能適應輪班與總機中斷",
+        "summary": "報到與總機同時忙，仍要留實到及交接，問有無可先工作分流。",
+        "interviewQuestions": [
+          "何時只有一位接待，午間怎麼有人頂替？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "見到前臺與主管覆核出現不同版，從哪張表查起？",
+      "這份工作主要和哪些人互動，誰能在忙時代接？"
+    ],
+    "crossTrackNote": "混合聘缺以日曆及班表兩張攤開看。主管出差碰到接待高峰，除了人數也要問即時改場的決策。",
+    "offlinePrintHint": "在紙上畫主管安排、櫃檯實到、場地核可及最後公告四欄，面談逐欄問。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘｜R44 接待單如何回覆",
+    "summary": "先遮樣答，任選一軌。寫一段接班便條，照題內小計判斷可回報的人數和場地。原件只借合規用途，全程不用姓名。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照的公開原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "《個人資料保護法》蒐集及處理",
+        "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0050021&flno=19",
+        "note": "查非公務機關蒐集與處理一般個資的要件。R44 用合成小計。"
+      },
+      {
+        "label": "《個人資料保護法》資料利用",
+        "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0050021&flno=20",
+        "note": "看特定目的必要範圍與例外，練習不轉任何實名名冊。"
+      }
+    ],
+    "factSummaryHeading": "紙面題目：",
+    "factSummary": "14:10 R44 邀約 8 位、實到 6 位。八位減六位是帳面差額。另列 2 位同行者，到場待證，不能從差額認定身分。收到改 B 廳的提議，B 廳核准及可公告範圍未證。\n\n14:25 祕書承辦問主管行程窗口，行政主管核可轉述安排，祕書承辦交服務臺。\n\n14:25 服務臺承辦問場地窗口，櫃檯主管核指引範圍，服務臺承辦把現況交下一班。",
+    "taskA": {
+      "title": "A 軌寫主管端回覆卡",
+      "instruction": "寫 14:10 小計與未知，再列 14:25 誰查、核、交及去處。"
+    },
+    "taskB": {
+      "title": "B 軌寫櫃檯交班卡",
+      "instruction": "留小計和未證，把 14:25 查場地及交班的人別分開寫。"
+    },
+    "rubricTitle": "每軌檢查兩項",
+    "rubricHeading": "共用一項和本軌一項",
+    "rubricPassRule": "兩項完成後，再展開自己寫的那一軌樣答。",
+    "rubricItems": [
+      "共用：14:10 八位邀約、六位實到，帳面差二。另列兩位同行，到場待證且不列入實到。不能從差額識人。B 廳核准及可公告範圍待證。",
+      "A軌：14:25 祕書承辦問主管行程窗口，行政主管核可轉述安排，承辦交服務臺。",
+      "B軌：14:25 服務臺承辦問場地窗口，櫃檯主管核指引，服務臺承辦交下一班。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "R44 十四點十分八位邀約、六位實到，兩數帳面差二。另列兩位同行者，到場未知，先不計入實到。差額不能識人。B 廳核准及可公告範圍未見，先等公告批准。十四點二十五分祕書承辦問主管行程窗口，由行政主管核可轉述安排，再由祕書承辦交服務臺。實際變更和其他來賓是否到達仍各等回件。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "R44 十四點十分邀約八位、實到六位，兩數帳面差二。另列兩位同行者，到場未知，先不計入實到。差額不能識人。B 廳正式核准及可公告範圍未見，先等公告批准。十四點二十五分服務臺承辦問場地窗口，櫃檯主管核指引範圍，服務臺承辦把已證現況交下一班。留下未證欄及查詢時間。"
+  },
+  "tools": {
+    "title": "把試做轉成下一個選職行動",
+    "summary": "試做後看自己更願意整理日程或即時對人回覆，再選一個職缺對照。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "興趣量表",
+        "meta": "工作活動",
+        "tone": "neutral",
+        "title": "何倫職業興趣測驗",
+        "ctaLabel": "前往何倫測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "description": "看你對協調主管行程或櫃檯支援哪一項有興趣。",
+        "purposeHint": "未定方向先看對哪些工作動作有興趣。"
+      },
+      {
+        "id": "career94",
+        "badge": "職涯測驗",
+        "meta": "工作方式",
+        "tone": "accent",
+        "title": "費馬職涯測驗 94 題",
+        "ctaLabel": "查看測驗說明",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "description": "如果在意訊息中斷、出勤及資料授權，先從工作方式題探索。目前作答頁與完整興趣報告範例使用簡體中文。",
+        "purposeHint": "再核工作方式和現實條件。"
+      },
+      {
+        "id": "compare",
+        "badge": "職業對比",
+        "meta": "其他配對",
+        "tone": "roleA",
+        "title": "職業對比工具",
+        "ctaLabel": "開啟職業對比",
+        "href": "/zh-TW/career/compare",
+        "description": "選主管祕書、客服或活動企劃的另一組對比，再查交付。",
+        "purposeHint": "換一組職業檢查是不是職務本身的差異。"
+      },
+      {
+        "id": "worksheet",
+        "badge": "探索紀錄",
+        "meta": "工作條件",
+        "tone": "roleB",
+        "title": "職業興趣工作表",
+        "ctaLabel": "開啟工作表",
+        "href": "/zh-TW/career/interest-worksheet",
+        "description": "把個資範圍、代班和可公告權寫入面談紀錄。",
+        "purposeHint": "改寫成雇主能用匿名例子回答的面談問題。"
+      }
+    ],
+    "profileLinksLabel": "看兩份完整職業檔案",
+    "profileLinks": [
+      {
+        "label": "主管祕書與行政助理",
+        "href": "/zh-TW/career/jobs/executive-secretaries-and-executive-administrative-assistants"
+      },
+      {
+        "label": "接待與服務臺事務人員",
+        "href": "/zh-TW/career/jobs/receptionists-and-information-clerks"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "salary",
+      "question": "主管祕書與服務臺工作待遇怎麼比？",
+      "answer": "同城、同職級、同聘型拆固定薪、晚班或責任津貼與獎金。問認列客服或行政年資、獨立接待或代理主管後何時調薪。看匿名交班簿分辨僅轉接或要追原證和判斷能回覆的範圍。保底年薪除以合約全年工時，輪班與浮動款另列。"
+    },
+    {
+      "id": "job",
+      "question": "主管祕書能指定櫃檯公布新的會面地點嗎？",
+      "answer": "先查主管行程與場地的不同權限。祕書回批准的安排，櫃檯需要自己的指引授權。兩個來源都明確後才照新方式，並記實際通知。"
+    },
+    {
+      "id": "proof",
+      "question": "服務臺可把訪客的完整名冊發給活動同事嗎？",
+      "answer": "先核特定蒐集目的、必要範圍和資料利用依據。目的外利用須核法定例外。若活動端只需到場小計，就傳合適的合計欄。"
+    },
+    {
+      "id": "switch",
+      "question": "前臺接待想轉主管行政，要補什麼？",
+      "answer": "補一頁多人會議日程、對外通知版本及收件範圍。把原前臺的準確交班做法帶過去，再問是否需要會議紀錄或用印經驗。"
+    },
+    {
+      "id": "mixed",
+      "question": "同一份職缺寫行政、櫃檯及總機，怎麼看工作量？",
+      "answer": "請雇主拿一個高峰時段說明前臺、電話及會議任務怎麼切。查午休代理、來客與主管同時有急件時的排序。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年可自動判定訪客是否已到嗎？",
+      "answer": "預約與報到工具可核欄、列小計及產生提醒。實際到場、改廳和可公告範圍用當班紀錄與有權者的回覆，工具不能自行把待查改已到。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "企業訪客個資與行政議事原件",
+      "links": [
+        {
+          "label": "《個人資料保護法》蒐集及處理",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0050021&flno=19",
+          "note": "第 19 條非公務機關蒐集、處理的特定目的及合法依據。"
+        },
+        {
+          "label": "《個人資料保護法》資料利用",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0050021&flno=20",
+          "note": "第 20 條非公務機關特定目的必要範圍及法定例外。第 19 條另規範蒐集、處理。"
+        },
+        {
+          "label": "《公司法》董事會議事錄",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0080001&flno=207",
+          "note": "第 207 條董事會議事須作議事錄，準用第 183 條。一般活動行政或企業內部討論會依公司分工。"
+        },
+        {
+          "label": "《公開發行公司董事會議事辦法》議事錄",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=G0400127&flno=17",
+          "note": "第 17 條出席、報告、表決、董事異議等必載，主席及記錄人員簽名或蓋章，分送及保存適用公開發行公司。"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "臺灣職類與不動產服務樣本",
+      "links": [
+        {
+          "label": "勞動部職類別薪資摘要",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/114summary.pdf#page=6",
+          "note": "實體第 6 頁附錄。全時母群、月均與年均期間、產業排除。"
+        },
+        {
+          "label": "勞動部職類別薪資調查表 3｜實體第 32 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=32",
+          "note": "合本從封面起算。表 3 的人數、經常性月薪及全年薪資所得見正文所列原欄。"
+        },
+        {
+          "label": "勞動部職類別薪資調查表 3｜實體第 33 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=33",
+          "note": "合本從封面起算。表 3 的人數、經常性月薪及全年薪資所得見正文所列原欄。"
+        },
+        {
+          "label": "勞動部職類別薪資調查表 14｜實體第 135 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=135",
+          "note": "合本從封面起算。表 14 的人數、經常性月薪及全年薪資所得見正文所列原欄。"
+        }
+      ]
+    }
+  ]
+}

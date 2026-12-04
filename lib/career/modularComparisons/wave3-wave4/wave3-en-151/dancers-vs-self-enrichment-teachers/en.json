@@ -1,0 +1,584 @@
+{
+  "pairId": "dancers-vs-self-enrichment-teachers",
+  "locale": "en",
+  "title": "Dancers vs. Self-Enrichment Teachers: Perform the Piece or Teach the First Step?",
+  "description": "Compare the dancer’s performance with a self-enrichment teacher’s lesson, including U.S. wages and a paper exercise for a community arts event.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At a U.S. community arts center, the house opens in ten minutes and the cast needs one reliable entrance cue. In the lobby, an instructor has ten minutes to help beginners spot a repeated pattern and explain it back. The dancer’s result is a coordinated performance under the choreographer and production lead. The self-enrichment teacher’s result is a lesson that enables participants to do or understand something they could not do beforehand. Dance is only one setting for the teaching job. Other appointments teach subjects such as art, hobbies or other leisure skills outside a degree or occupational training program. If a venue offers both a show and a workshop, ask for two separate deliverables before accepting a combined assignment.",
+    "roleA": {
+      "badgeTitle": "Dancers",
+      "riasecLabel": "Holland ARS",
+      "aliases": "Company Dancer, Performer",
+      "keywords": "Spacing, entrance cue, rehearsal call"
+    },
+    "roleB": {
+      "badgeTitle": "Self-Enrichment Teachers",
+      "riasecLabel": "Holland SAE",
+      "aliases": "Instructor, Workshop Instructor",
+      "keywords": "Learning objective, formative check, lesson plan"
+    },
+    "interviewBoundaryTitle": "Ask who owns the next handoff",
+    "interviewBoundaryQuestions": [
+      "Who owns spacing corrections after the room changes, and what is the paid rehearsal commitment before doors open?",
+      "What can a beginner do at the end of an approved session, and which participant policies come from the host?"
+    ],
+    "riasecBoundaryNote": "Holland badges show the three highest interests in FermatMind’s current six-dimension vector. Interests describe activities you may prefer. Readiness depends separately on skill, work samples and any employer qualifications."
+  },
+  "topology": {
+    "title": "One arts event can have two different outcomes",
+    "summary": "A performance can be Time A on a venue calendar and a workshop can be Time B. Advance both with the host, using an entrance plan for the cast and a learning plan for the participants.",
+    "ariaLabel": "Dancers and Self-Enrichment Teachers three-step workflows and handoffs",
+    "leftZoneTitle": "Dancers",
+    "leftSteps": [
+      {
+        "title": "Confirm the piece",
+        "detail": "Take the version, approved sequence and call from the production team."
+      },
+      {
+        "title": "Check your assigned place",
+        "detail": "Use the floor plan, cue sheet and supervised spacing check to locate the entry and any uncertainty."
+      },
+      {
+        "title": "Deliver the performance",
+        "detail": "Perform the agreed material, then give the dance lead a specific timing or spacing note if needed."
+      }
+    ],
+    "upperBridge": {
+      "title": "Performance material",
+      "line1": "Send the event name and program order.",
+      "line2": "The instructor can use approved ideas for the lesson."
+    },
+    "centerZoneTitle": "One community event",
+    "lowerBridge": {
+      "title": "Audience handoff",
+      "line1": "Give the host the lesson needs.",
+      "line2": "The host keeps enrollment and event operations distinct."
+    },
+    "rightZoneTitle": "Self-Enrichment Teachers",
+    "rightSteps": [
+      {
+        "title": "Set a learning objective",
+        "detail": "Choose an observable beginner outcome that fits the assigned time, content and group."
+      },
+      {
+        "title": "Design an accessible task",
+        "detail": "Offer a prompt, an explanation and another way to respond. Use a formative check before the time runs out."
+      },
+      {
+        "title": "Review evidence",
+        "detail": "Record whether the participants had the opportunity to meet the objective and adjust the next lesson with the workshop lead."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work before comparing the titles",
+    "summary": "A performer represents the assigned piece. A teacher represents the learner’s progress. A good decision comes from seeing what each role must produce during a normal event.",
+    "roleAColumn": "Dancers",
+    "roleBColumn": "Self-Enrichment Teachers",
+    "expandButtonLabel": "Show 3 more: Approval, Repeatability, Next assignment",
+    "collapseButtonLabel": "Hide additional details",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Deliverable",
+        "roleA": "A dancer delivers reliable entrances, timing and spacing across an assigned sequence. When the same piece transfers between venues, the cast has to absorb changes in room size or visibility while preserving the approved work.",
+        "roleB": "A self-enrichment teacher plans, teaches and checks learning in the assigned subject. A community dance instructor might help a first-time adult explain a rhythm or identify a pattern. An art instructor might ask learners to distinguish a method and use it in practice.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "First-line tools and materials",
+        "roleA": "A call sheet, timeline, cue sheet and stage plot tell you when to arrive, what version to read and where to enter. Personal rehearsal notes help track prompts and corrections across room layouts.",
+        "roleB": "A lesson plan, roster supplied by the host, accessible instructions and an exit prompt define the session. A teaching artist may start with an approved source and convert it into language a beginner can use without specialized experience.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Work setting and its cost",
+        "roleA": "Company and production work can involve physically repetitive rehearsal, late calls and travel between venues. A booking ends when its contracted calls end. Time and cost outside the booking can include classes or conditioning, auditions and commute between engagements.",
+        "roleB": "Programs can set evenings, weekends or short blocks. Planning and cleanup can sit outside teaching time. Re-explaining an instruction and changing the pace for a mixed group can take social energy even when the physical demand is low. Check the actual series calendar and staffing.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Employers and calendars",
+        "roleA": "A company season, featured festival booking and commercial production use different rehearsal and performance calendars. A project may also require several days held open for a single show. California’s arts program illustrates how a presentation can be framed as its own program event.",
+        "roleB": "Recreation programs, adult education and arts organizations can run single workshops or recurring terms. California’s Arts Education Exposure materials distinguish performance attendance from complementary activities. New York’s arts resources show additional teaching and community settings. Those examples establish program possibilities.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Hiring evidence",
+        "roleA": "Auditions and training show technique, performance readiness and ability to apply direction. A degree can support repertory study and practice, while casting can also evaluate technique directly. Confirm which request in the posting is a hiring screen rather than a paid duty.",
+        "roleB": "Subject experience can be demonstrated alongside a short teaching plan and an example of how you check understanding. Someone with performance experience still needs evidence that beginners can use their explanations. The host sets screening and qualifications for its population and program.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Approval",
+        "roleA": "An individual cast member can describe whether a cue is visible from the assigned mark and propose a clarification. Production or choreographic leads approve changes to venue plans or movement within their roles.",
+        "roleB": "The teacher can recommend a different activity or explanation. The host manages registration, room allocation and participant policies. A change that affects supervision, schedule or audience access goes to the program lead.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Repeatability",
+        "roleA": "After a performance, log one observation the next cast or venue can use. It should identify position, revision and effect rather than an overall impression.",
+        "roleB": "After a lesson, capture an observable response to the objective. Participation and enjoyment are useful context. A short independent response tells more about what the beginner understood.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "Next assignment",
+        "roleA": "Moving toward dance captain or rehearsal support adds responsibility for other people’s work. Evaluate the written assignment if a performer also has to run workshops or teach material to the cast.",
+        "roleB": "Recurring courses, lead-instructor assignments and curriculum design give different kinds of responsibility. Check whether a combined role budgets for lesson preparation and changes to the performance plan.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When a show and a workshop share one room",
+    "summary": "The host moves a cast performance and a small optional post-show lesson into a single room. This paper venue has its own schedule and does not represent the California grant. The cast and instructor share a room and have separate duties.",
+    "triggerLabel": "What changes: ",
+    "triggerBody": "The equipment table narrows the performer entrance area, while two participants need to read the instructions from seats at the back. The host requires the show and lesson to start at their listed times.",
+    "triggerCaveat": "In this planning scenario the production lead owns stage changes and the program lead owns audience and lesson arrangements. Use written marks and timing only.",
+    "rows": [
+      {
+        "stage": "Send a room note",
+        "roleLabel": "Dancers",
+        "tone": "roleA",
+        "verifiedFacts": "A setup change affects the entrance mark. The dancer can describe the difference between the approved plot and the new room plan.",
+        "openGaps": "The relocated mark and its sightline require review by the production team.",
+        "actionAndApproval": "Document the proposed change. The production lead approves the plan and the cast follows the approved version."
+      },
+      {
+        "stage": "Check lesson access",
+        "roleLabel": "Self-Enrichment Teachers",
+        "tone": "roleB",
+        "verifiedFacts": "Participants at the back need either readable text or a spoken equivalent. The teacher can give a learner the same task without asking for a performance.",
+        "openGaps": "The host still needs to approve where instructions and supplies are placed without interfering with the cast.",
+        "actionAndApproval": "Draft an alternate explanation and the same learning check. Ask the program lead to confirm the room arrangement."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Ready for both outcomes",
+    "recoveryAcceptanceCriteria": "The cast can identify the approved entrance from its own materials and the instructor can explain the same objective with accessible instructions at either seating position. The host confirms both start times and records who can make further changes.",
+    "defenseLayerNote": "Each team checks its own work. Applause does not assess learning, and a successful worksheet does not verify cast spacing."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry and responsibility",
+    "summary": "The dancer’s employee hourly median is higher in the national row, while the teacher’s annualized wage estimates and term-length offers answer different questions. Compare scheduled, guaranteed, and required time separately.",
+    "salaryHeading": "What the wage data and offer actually measure",
+    "salaryBody": "The May 2025 national hourly figures cross near the bottom. Self-Enrichment Teachers reach $44.63 at the 90th percentile, above Dancers’ 75th percentile of $38.36, even though Dancers have the higher median. Exact BLS OEWS SOC 27-2031 Dancers hourly percentiles, 10th through 90th at 10, 25, 50, 75 and 90, are $14.88, $17.23, $24.80, $38.36 and $52.30. Exact SOC 25-3021 Self-Enrichment Teachers over the same period and market are $14.45, $17.49, $22.50, $30.39 and $44.63. The hourly medians differ by $2.30. These are survey estimates for wage and salary workers. They exclude self-employed income, overtime premiums and employer benefit costs. Dancers have only hourly estimates in this source, so an annual gap cannot be inferred.\n\nPerformance contracts may pay by rehearsal or show call or offer a guaranteed weekly amount for a run. Teaching can pay for contact hours, a block of classes or a staff schedule that includes planning. Compare whether setup, consultations and prep belong inside the paid block. If class enrollment affects the start date or whether the class runs, record the minimum guarantee and treat any enrollment upside separately. Check whether the paperwork covers both outputs when one person performs and teaches.\n\nBuild two calendar columns for same-city offers. Count scheduled paid weeks, expected breaks and the cost of the time you must reserve. Keep benefits and reimbursed travel separate from base cash. Compare any program’s net attendance cost after grants and scholarships, equipment, classes and commuting. Count wages only where a paid booking or supervised assistant position specifies duties and time. By the fifth year, track accumulated cash and loan balances as well as accepted work samples. A low-cost pathway with an early paid assignment and a degree route with funded training will produce different totals under different offer assumptions.",
+    "certs": [
+      {
+        "name": "Dance audition and casting",
+        "officialScope": "BLS documents auditions and professional preparation. A production can use them to choose a cast.",
+        "workplaceBoundary": "Casting sets an individual assignment. The stage or choreographic lead defines and approves the agreed movements and cues.",
+        "verificationTips": "Confirm the form of audition evidence, any practical test and when paid calls start.",
+        "officialLinks": [
+          {
+            "label": "BLS entry and job duties",
+            "href": "https://www.bls.gov/ooh/entertainment-and-sports/dancers-and-choreographers.htm"
+          }
+        ]
+      },
+      {
+        "name": "Enrichment instruction and host screening",
+        "officialScope": "O*NET describes self-enrichment instruction in recreational and personal-development subjects. Requirements belong to the actual venue and job population.",
+        "workplaceBoundary": "A teaching demonstration can be an employment screen. Managing participant safety and authorization for a new activity depend on host policy.",
+        "verificationTips": "Ask for the host’s required qualifications, screening if any, supervision and who signs off on plans.",
+        "officialLinks": [
+          {
+            "label": "O*NET role and tasks",
+            "href": "https://www.onetonline.org/link/summary/25-3021.00"
+          }
+        ]
+      },
+      {
+        "name": "School assignment or arts program",
+        "officialScope": "California Arts Council’s 2024 funding guidelines required participating students to do an education activity tied to the performance. The format could be a discussion, workshop or school seminar, among other choices. Applicants also had to give each participating classroom teacher a study guide. New York State Council on the Arts resources document other artist and teaching settings.",
+        "workplaceBoundary": "A program grant or a visiting teaching assignment gives no evidence of public-school licensure or universal clearance requirements.",
+        "verificationTips": "For a school teaching position, verify the state education and district requirements for the specific appointment before treating enrichment experience as equivalent.",
+        "officialLinks": [
+          {
+            "label": "California Arts Council 2024 Exposure guidelines",
+            "href": "https://arts.ca.gov/wp-content/uploads/2024/04/2024_AEE_Guidelines.pdf#page=6",
+            "note": "Page 6, Project Requirements for related education activity and study guide."
+          },
+          {
+            "label": "New York State Council on the Arts resources",
+            "href": "https://arts.ny.gov/resources/individual-artist-resources"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "What to confirm before committing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Compensated preparation",
+        "question": "Are lesson plans, rehearsal notes and setup time included in the offered rate or scheduled separately?"
+      },
+      {
+        "label": "Course and season changes",
+        "question": "What payment or cancellation guarantee applies if a class is canceled or a production loses a performance date?"
+      },
+      {
+        "label": "Combined assignment",
+        "question": "Who signs off on each work product if both performance and instruction are on the same booking?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Create an event packet and a teaching packet",
+    "summary": "Use public BLS and O*NET role material, California's Exposure program and the National Core Arts Standards as references. Write original paper artifacts with no performance rehearsal or participant data required.",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "Dancers",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the BLS job duties and annotate a simple venue plan. Label two entrances and which role can approve changes. Check that a new reader can find each place from your legend."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the California program’s distinction between a performance and its surrounding activities. Draft a performer call calendar and separate cast and audience milestones. Count the number of assigned calls."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Design a spacing-note template with a version, position and effect column. Write two original observation records and distinguish an observation from a requested change."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create an application packet map with an audition evidence list, costs and minimum paid commitments. Label which documents you can prepare and which must come from a production lead."
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "Self-Enrichment Teachers",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the O*NET tasks to write a one-page beginner lesson plan. Establish one observable objective and a closing check that can be completed on paper."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the standards’ Responding process to design a handout with written and plain-language reading options. Check both versions support the same decision about an original pattern."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a sample series calendar with a repeat, a progression and a short formative check. Write what result would make you revisit the previous objective."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create an instructor-to-host readiness brief. List what you will teach, what access the host must arrange, and what evidence will be used to decide whether to repeat the session."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check your skills and work conditions",
+    "summary": "Give yourself one practical demonstration and one work-condition test. A strong skill row can coexist with a work schedule you would decline.",
+    "skillsHeading": "Skills to demonstrate",
+    "skillsOptions": [
+      {
+        "id": "option-1",
+        "label": "Specific stage feedback",
+        "summary": "Write a cue note with a location, version and consequence.",
+        "interviewQuestions": [
+          "Which role reviews that feedback during rehearsal?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "label": "Learner observation",
+        "summary": "Write a short prompt that gives you evidence of a beginner’s understanding.",
+        "interviewQuestions": [
+          "What result leads you to reteach instead of moving on?"
+        ]
+      },
+      {
+        "id": "option-3",
+        "label": "Readable instructions",
+        "summary": "Prepare two ways to receive the same prompt and maintain the same outcome.",
+        "interviewQuestions": [
+          "What formats does this host provide or expect the instructor to bring?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to test separately",
+    "conditionsOptions": [
+      {
+        "id": "option-1",
+        "label": "Physical commitments",
+        "summary": "Compare back-to-back rehearsals, travel and downtime across a cast calendar.",
+        "interviewQuestions": [
+          "How are split calls and recovery time handled on this production?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "label": "Participant contact",
+        "summary": "Plan for explaining one idea twice and handling different rates of progress.",
+        "interviewQuestions": [
+          "What group size and assistance fit the job?"
+        ]
+      },
+      {
+        "id": "option-3",
+        "label": "Unpaid setup",
+        "summary": "Separate paid hours from expected room or material preparation.",
+        "interviewQuestions": [
+          "Who opens and resets the space before and after your work?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who owns spacing corrections after the room changes, and what is the paid rehearsal commitment before doors open?",
+      "What can a beginner do at the end of an approved session, and which participant policies come from the host?"
+    ],
+    "crossTrackNote": "Timing and presence help in both jobs. Test the destination skill separately by taking a note from a director or by checking beginner understanding.",
+    "offlinePrintHint": "Copy one condition and one work sample to your notes. Record separately which task you enjoyed and what evidence you produced."
+  },
+  "desktopExercise": {
+    "sectionTitle": "One community arts event, two paper briefs",
+    "summary": "Choose either track for five minutes. Mark your answers on paper. The venue schedule is an original exercise and both tracks use the same version.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "National Core Arts Standards dance assessment",
+        "href": "https://www.nationalartsstandards.org/sites/default/files/DA.AT%20-%20Full%20MCA.pdf#page=1",
+        "note": "See formative assessment and differentiation. Apply the assessment format to the paper pattern."
+      },
+      {
+        "label": "California Arts Council 2024 Exposure guidelines",
+        "href": "https://arts.ca.gov/wp-content/uploads/2024/04/2024_AEE_Guidelines.pdf#page=6",
+        "note": "Page 6 separates performance attendance and required education work in this grant. The paper schedule uses venue rules."
+      },
+      {
+        "label": "O*NET self-enrichment teacher tasks",
+        "href": "https://www.onetonline.org/link/summary/25-3021.00#Tasks",
+        "note": "Use the Tasks section for preparation and learner feedback."
+      }
+    ],
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "Event sheet, revision C. The ten-minute show starts at 6:00 p.m. Reset ends at 6:15. The ten-minute workshop starts at 6:15 and ends at 6:25. The cast can see the approved blue entrance sign. The gray sign is printed on the retired sheet. The workshop pattern on paper is circle, square, circle, square. Two readers need the pattern read aloud. The production lead approves the cast mark. The program lead approves access arrangements. Nobody changes the event schedule in this exercise."
+      }
+    ],
+    "taskA": {
+      "title": "A · Cast cue note",
+      "instruction": "Write down the show and workshop start times and their gap. Identify the live sheet. Give the cast the approved entrance reference and say who would have to approve a different mark."
+    },
+    "taskB": {
+      "title": "B · Teaching activity",
+      "instruction": "Write down both start times and their gap. Identify the live sheet. Describe an accessible beginner check using the shape sequence and name who approves the workshop access arrangement."
+    },
+    "rubricTitle": "Four checks for each track",
+    "rubricHeading": "Check your entry against the shared case",
+    "rubricPassRule": "Choose either track. Meet both shared checks plus the two checks for your chosen track.",
+    "rubricItems": [
+      "Common: Record revision C and distinguish it from the retired event sheet.",
+      "Common: Give both start times and the 15-minute difference.",
+      "Track A: Use the blue sign as the approved entrance and leave gray with the old plan.",
+      "Track A: Identify the production lead as decision owner for a mark change.",
+      "Track B: Use a read-aloud equivalent and a response that separates circle from square.",
+      "Track B: Identify the program lead as approving access arrangements."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Revision C has the show at 6:00 p.m. and the workshop at 6:15 p.m., so the starts are 15 minutes apart. Cast call note: follow the blue entrance sign in the current plan. Gray belongs to the retired sheet. Report any concern about the entrance to the production lead. The production lead must approve a different mark before it belongs in a cast note. A completed show and a room reset are separate entries.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Revision C gives a 6:00 p.m. show and a 6:15 p.m. workshop, 15 minutes apart. I keep the old event sheet out of the handout. I will offer the written pattern and read the same shapes aloud. I will ask the learner to name the shape that follows the first circle, which is square. The program lead approves the access arrangement. The answer checks shape order without requiring performance."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Keep the event you enjoyed and the specific performance or teaching evidence you produced in separate notes.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Career interests",
+        "meta": "Explore",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Use the interest test when several types of activity sound appealing and you want language for sorting them.",
+        "purposeHint": "Start here if your shortlist is still open.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "Reflect",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Explore the work activities and conditions you prefer. Bring one concrete question about your results to a conversation with someone in the role.",
+        "purposeHint": "Use this when one job already interests you.",
+        "ctaLabel": "Explore work conditions",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare careers",
+        "meta": "Compare",
+        "tone": "roleA",
+        "title": "Career comparison tool",
+        "description": "Put a different pair side by side if a neighboring role better matches the work you want to try.",
+        "purposeHint": "Use this when the job title on your shortlist changes.",
+        "ctaLabel": "Compare another pair",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record your next step",
+        "meta": "Plan",
+        "tone": "roleB",
+        "title": "Career interest worksheet",
+        "description": "Keep your evidence from the exercise together with one question to check against a posting or in an interview.",
+        "purposeHint": "Use this after you have tried a task or read a posting.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Dancers",
+        "href": "/en/career/jobs/dancers"
+      },
+      {
+        "label": "Self-Enrichment Teachers",
+        "href": "/en/career/jobs/self-enrichment-teachers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay-structure",
+      "question": "What gets paid in a company booking versus a recreation class?",
+      "answer": "Company work pays against the commitment written into the contract. It can have separate rehearsal, performance or travel provisions. A class fee can bundle preparation and contact time, while a staff schedule can allocate both within paid hours. On a combined event, get the performance and lesson scope identified separately so each offer states what happens when one activity changes."
+    },
+    {
+      "id": "pay-level",
+      "question": "What would show that a position has a higher level?",
+      "answer": "A defined lead assignment matters more than an impressive title. For a cast role, an agreement might name responsibility for passing notes or checking a rehearsal as a dance captain. For instruction, it might assign a course sequence, access coordination, or mentoring other instructors. Verify that the employer’s job level and pay decision actually account for those duties."
+    },
+    {
+      "id": "pay-low-value",
+      "question": "Which assignments may offer little portfolio growth?",
+      "answer": "A single appearance can put cash on the calendar. If your goal is more reproducible work, see whether you can point to an assigned performance responsibility or a lesson and learner check you designed. A long sequence of identical assisted classes or rehearsals can leave you with little evidence for the next hiring screen if you never receive feedback or own a work product."
+    },
+    {
+      "id": "pay-compare",
+      "question": "How do I compare booked time when one role is seasonal?",
+      "answer": "Put the offers on the same annual calendar and separate the guaranteed season or term from hoped-for renewals. Add time for required prep, auditions or instruction setup to see how much time is actually reserved. Keep commuter expense and employer benefits in separate lines. A short course with several guaranteed sections may have less income variability than several separately contingent events."
+    },
+    {
+      "id": "automation",
+      "question": "Where can AI help with instruction or rehearsal material in 2026?",
+      "answer": "Adobe Premiere Speech to Text can generate captions from recorded speech. If the host has cleared the material for processing, a caption draft can help with a review video or instructions. Someone still checks whether the text communicates the relevant cue or learning objective. A transcript cannot show that a beginner understands the lesson, and it cannot authorize a production change."
+    },
+    {
+      "id": "route",
+      "question": "Can the same person perform and teach at one event?",
+      "answer": "Yes, when the assignment gives both duties time and a clear supervisor. A performance checks execution in context, while the lesson needs a realistic objective, accessible instructions and a way to see whether learning occurred. Request separate preparation and acceptance terms, even when the work is offered together."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupational work and venues",
+      "links": [
+        {
+          "label": "O*NET Dancers",
+          "href": "https://www.onetonline.org/link/summary/27-2031.00#Tasks",
+          "note": "Audition, rehearsal and performance."
+        },
+        {
+          "label": "O*NET Self-Enrichment Teachers",
+          "href": "https://www.onetonline.org/link/summary/25-3021.00#Tasks",
+          "note": "Plan, teach and evaluate learners."
+        },
+        {
+          "label": "BLS dancers handbook",
+          "href": "https://www.bls.gov/ooh/entertainment-and-sports/dancers-and-choreographers.htm",
+          "note": "Dancer duties and work settings."
+        },
+        {
+          "label": "California Arts Council 2024 Exposure guidelines",
+          "href": "https://arts.ca.gov/wp-content/uploads/2024/04/2024_AEE_Guidelines.pdf#page=6",
+          "note": "Page 6, Project Requirements. This is the 2024 funding cycle."
+        },
+        {
+          "label": "New York State Council on the Arts artist resources",
+          "href": "https://arts.ny.gov/resources/individual-artist-resources",
+          "note": "Ensemble Connect as one example of a performance and teaching context."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "Wage distributions and tuition",
+      "links": [
+        {
+          "label": "Dancers wage data",
+          "href": "https://www.onetonline.org/link/localwages/27-2031.00",
+          "note": "BLS May 2025 national hourly row."
+        },
+        {
+          "label": "Self-Enrichment Teachers wage data",
+          "href": "https://www.onetonline.org/link/localwages/25-3021.00",
+          "note": "BLS May 2025 national hourly row."
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Coverage and straight-time definition."
+        },
+        {
+          "label": "Federal Student Aid",
+          "href": "https://studentaid.gov/articles/financial-aid-dictionary/",
+          "note": "Net price definition."
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "title": "Open preparation materials and automation",
+      "links": [
+        {
+          "label": "National Core Arts Standards",
+          "href": "https://www.nationalartsstandards.org/",
+          "note": "Responding and performance processes."
+        },
+        {
+          "label": "Adobe Speech to Text",
+          "href": "https://www.adobe.com/products/premiere/speech-to-text.html",
+          "note": "Speech transcription and captions."
+        },
+        {
+          "label": "National Core Arts Standards dance assessment",
+          "href": "https://www.nationalartsstandards.org/sites/default/files/DA.AT%20-%20Full%20MCA.pdf#page=1",
+          "note": "See formative assessment and differentiation. Apply the assessment format to the paper pattern."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,621 @@
+{
+  "pairId": "lodging-managers-vs-manicurists-and-pedicurists",
+  "locale": "zh-TW",
+  "title": "旅館營運主管 vs 美甲師：你想把房間準時交出去，還是做完一位客人的美甲？",
+  "shortTitle": "旅館營運主管 vs 美甲師",
+  "description": "從退房與房務交接，到美甲預約、工位整理和抽成，比較臺灣旅館營運主管與美甲師，再做五分鐘退房前預約。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "住客十一點要退房，還想在離開前做個短款美甲。旅館主管要確認後面房客和房務能不能接得上，美甲師要算空檔夠不夠做完，還要留整理工位的時間。想協調櫃檯、房務和客訴，先看旅館營運。想在一對一服務中掌握速度、款式和顧客感受，先看美甲。兩份工作都講服務品質，一份可能同時照顧整批抵離館，一份要把手上的單次服務從諮詢做到交代完畢。",
+    "roleA": {
+      "badgeTitle": "旅館營運主管",
+      "riasecLabel": "何倫 ECS",
+      "aliases": "客務主管、櫃檯主任、旅館營運主管、房務主管",
+      "keywords": "房態、櫃檯交接、退房、房務翻房、PMS"
+    },
+    "roleB": {
+      "badgeTitle": "美甲師",
+      "riasecLabel": "何倫 RCS",
+      "aliases": "美甲師、美甲助理、手足保養、美甲工作室",
+      "keywords": "工位、預約、衛生紀錄、款式及商品"
+    },
+    "interviewBoundaryTitle": "用一筆服務問面試的真正日常",
+    "interviewBoundaryQuestions": [
+      "哪種退房異常要由主管處理？房態最後由誰確認可賣？",
+      "初階美甲師何時可從協助備料走到自己接客？誰看服務時間、價格和作品？"
+    ],
+    "riasecBoundaryNote": "何倫碼取自本站職業興趣向量前三項。用它整理想嘗試的工作活動，應徵條件、任用資格和工作能力另行確認。"
+  },
+  "topology": {
+    "title": "房間與工位要分開排，最後合成客人看得懂的時間",
+    "summary": "櫃檯管理原退房、延後狀態及下一批入住，服務台管理空檔、人員、工位與整理時間。各自核完再統一回覆，旅客才不會把其中一邊的暫留當成全部確認。",
+    "ariaLabel": "旅館營運主管和美甲師的工作交接",
+    "leftZoneTitle": "旅館營運主管",
+    "leftSteps": [
+      {
+        "title": "先看既有訂房",
+        "detail": "核原退房時間與下一筆需求"
+      },
+      {
+        "title": "核翻房及交班",
+        "detail": "連同清潔和房態寫在一處"
+      },
+      {
+        "title": "回覆住宿條件",
+        "detail": "標有效期限與尚未核准事項"
+      }
+    ],
+    "centerZoneTitle": "兩邊交接",
+    "upperBridge": {
+      "title": "櫃檯提時間窗",
+      "line1": "旅客何時離館",
+      "line2": "是否需另請示"
+    },
+    "lowerBridge": {
+      "title": "美甲回覆可選服務",
+      "line1": "已核時段",
+      "line2": "仍待旅客同意"
+    },
+    "rightZoneTitle": "美甲師",
+    "rightSteps": [
+      {
+        "title": "確認所選服務",
+        "detail": "先知道客人要什麼和價格"
+      },
+      {
+        "title": "查人力與工位",
+        "detail": "保留服務與工位整理時間"
+      },
+      {
+        "title": "回覆可排時段",
+        "detail": "記結束和交接時間"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "看八項差異，服務業的工作節奏差在哪？",
+    "summary": "商務旅館與渡假飯店管理的房量不同；美甲沙龍、連鎖複合店和預約工作室接客方式也不同。不要只比職稱，要看自己要跟哪些人合作和能不能調度時間。",
+    "roleAColumn": "旅館營運主管",
+    "roleBColumn": "美甲師",
+    "expandButtonLabel": "展開三列",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "id": "row-0",
+        "dimension": "每天交什麼",
+        "roleA": "確認櫃檯的入住及退房狀態、房務翻房、欠件或住客需求。房間可售和清潔是否結束各有欄位，主管要看資料能不能交給下一班。",
+        "roleB": "和客人確認款式、價格、時間及服務範圍，交出實際服務與約定的保養資訊。趕場時還要保留準備和整理工位的時間，不能只算服務開始。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-1",
+        "dimension": "商旅與連鎖沙龍",
+        "roleA": "商務旅館一天可能有分批抵離，主管需把房況、班表及住客問題在交班前說清楚。連鎖體系按實際制度核折讓或報修，不能一概照搬其他館。",
+        "roleB": "連鎖沙龍可按門市制度分客、訂價和考核。作品、回訪和單次服務時間各有用途；問清助理和獨立接待的責任，以免長期只做備料。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "度假住宿與工作室",
+        "roleA": "渡假旅館可能有餐飲、活動和加購服務，需與其他部門協調互相牽動的時點。個別館的旅遊客群、團體占比及淡旺季須回真實排班而非由名稱推知。",
+        "roleB": "預約工作室要自己規劃服務日、時段、耗材和未到店空檔。自營還需記成本及付款條件，不能把收來的每筆費用全當工資。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "誰確認、誰執行",
+        "roleA": "延後退房和可能的額外服務由有授權的人確認，櫃檯依核定狀態回覆住客。房務完成後仍要依流程回報，排程上的記號不等同可售房。",
+        "roleB": "服務範圍與費用先和客人確認。工作室或店內主管決定排班和價格例外；美甲師依可做的範圍交付，沒有醫療診斷或治療權。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "典型雇主及週期",
+        "roleA": "可看連鎖旅館、商旅、度假設施及住宿管理團隊。旅展、團體訂房或連假可集中入住，交接效率要與服務品質一起看，不能只求加快辦理。",
+        "roleB": "可看美甲門市、複合美容店及工作室。連假前、婚禮季或特定顧客活動可能出現集中預約；實際忙碌時段由店家客群與出勤制度決定。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "一線工具",
+        "roleA": "PMS 旅館管理系統、房態表、住房預約與房務交班單。Oracle OPERA Cloud 的房間管理示例可看房態及排房工作，但資料更新仍要核現場。",
+        "roleB": "預約日曆、款式價目與耗材表、工位整理紀錄。作品照片須依同意使用；紀錄清楚技術服務耗時和準備耗時，排程才不會一再超時。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-6",
+        "dimension": "入行與轉向",
+        "roleA": "櫃檯入門有高中以上且可無經驗的徵才，例如理想大地大廳櫃檯員。往帶班走，可對照 JR 東日本大飯店台北客務主任的專科、五年以上櫃檯經驗及帶訓排班條件。這兩則是雇主樣本，轉職先練可追查的交班。",
+        "roleB": "斯朵利竹北博愛店的美甲師及助理徵才列學歷、經驗不拘並提供培訓。從助理到接客或帶班，面談要核作品、服務時間與店內考核，並問證照是否影響該職缺及分工。所在地有業者配置規定時另查。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "可能同時處理住客、房務、人力與時間壓力，也有輪班或假日值勤安排。從客服轉職的人要先確定能否長期接受即時客訴及臨時交接。",
+        "roleB": "長時間近距離操作、久坐、手部重複動作與直接面對顧客期待。款式複雜會牽動整日排程；接受晚間或週末客人之前先核預約和休息。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "退房前想做美甲，兩邊怎麼查時間？",
+    "summary": "情境模擬：客人想做完美甲再離館。旅館有下一段清潔，服務台有後續預約，兩份時程都要能對上。",
+    "triggerLabel": "原退房時間與美甲要求撞在一起：",
+    "triggerBody": "客房後面排了下一批入住，房務還有清潔準備；店內只有一個工位可排，另有一段整理時間。客人尚未確認任何改動。",
+    "triggerCaveat": "費用、可排時間及房況均為題設，不代入現場規定。實際服務只在有資格、衛生分工、客人同意與可用時間齊備時安排。",
+    "rows": [
+      {
+        "stage": "確認住房安排",
+        "roleLabel": "旅館營運主管",
+        "tone": "roleA",
+        "verifiedFacts": "已知原退房、房務下一時段及住客希望離館的時間。",
+        "openGaps": "延後方案是否可核、費用如何計及下一客實際進房待查。",
+        "actionAndApproval": "旅館主管或授權人核安排，再由櫃檯回覆；原房態在未核前留著。"
+      },
+      {
+        "stage": "核工位與單次服務",
+        "roleLabel": "美甲師",
+        "tone": "roleB",
+        "verifiedFacts": "美甲有基本款和較長方案，工位在下一筆之前需留整理間隔。",
+        "openGaps": "客人選款與同意價格待確認。",
+        "actionAndApproval": "美甲師算開始、結束和工位復原，報可行選項由客人確認。"
+      },
+      {
+        "stage": "合併回覆仍分兩筆",
+        "roleLabel": "櫃檯及美甲授權窗口",
+        "tone": "roleA",
+        "verifiedFacts": "櫃檯拿到旅館授權條件，美甲端有已核工位的選項。",
+        "openGaps": "只要一邊尚缺，不能說全部已確認。",
+        "actionAndApproval": "取得房況和服務窗口的明確回覆，再由各自接單者記錄客人同意及完成狀態。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "讓下一班看一眼就能接手",
+    "recoveryAcceptanceCriteria": "紀錄中要有原退房時間、房務清潔時限、可用美甲方案和耗時。核准人、接手人、費用及客人同意有證據時才更新各自的正式紀錄；客人更改選擇時要重新看時間。",
+    "defenseLayerNote": "服務完成時間是給客人用的，工位可接下一位則是內部可用時間，兩個欄不能只留一個。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資與任用：月給和一位客人的費用不相等",
+    "summary": "勞動部調查看全時受僱；美甲接案和自營的收入另算。旅館現場主管的職務也不能用房務領班或全住宿業的一個數字代替。",
+    "salaryHeading": "用同期統計了解行業，再按用工型態換算",
+    "salaryBody": "勞動部 114 年正式報告表 3 中階主管合併職類為 114 年 7 月平均經常性薪資新臺幣 98,774 元及 113 年全年在職者平均薪資所得 162.5 萬元；表 11 住宿業同職類為 65,849 元及 87.5 萬元。表 3「美髮、美容及造型設計人員」為 33,197 元及 43.2 萬元，表 20 美髮及美容美體業同職類為 33,102 元及 42.8 萬元。各列用同月、同年度、同新臺幣單位及全時受僱口徑。兩端都是相關合併列，不能相減成同城旅館營運主管與美甲師的差額。\n\n旅館受僱職先問本薪、固定主管津貼、輪班／夜班加給和營運獎金。美甲受僱可能有月給、服務或商品獎金，也可能按件或按比例支付；確認實收金額、服務成本、折扣與取消怎麼計。自營的服務價扣耗材、工具設備、房租及廣告，還得算沒客人和整理工位的時間，和薪資計法分開。\n\n拿同城市、同資歷和相似責任的聘用條件。旅館按保障期數及實際夜班算年額，另列績效。美甲先算保證收入，再按有客及空檔兩種實際安排算獎金及工時；若按件，連備料、改款、卸甲、取消和清潔都放入成本或工時，再做比較。",
+    "certs": [
+      {
+        "name": "旅館業登記與營運任用",
+        "officialScope": "一般旅館營業依法向地方主管機關辦理登記並取得登記證及專用標識，觀光旅館業另依其管理規則。",
+        "workplaceBoundary": "旅館業登記是業者資格；櫃檯主管及營運主管的任用、退房和客訴授權由雇主劃定。",
+        "verificationTips": "先看旅館是哪一類，再核班別權限和主管交班。",
+        "officialLinks": [
+          {
+            "label": "觀光署旅館業登記說明",
+            "href": "https://admin.taiwan.net.tw/BusinessInfo/Articles?a=251"
+          },
+          {
+            "label": "旅館業管理規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0110014"
+          }
+        ]
+      },
+      {
+        "name": "技術士技能檢定美容乙／丙級",
+        "officialScope": "勞動部技能檢定中心的國家級技術士檢定，級別及術科測試依現行公告與參考資料。",
+        "workplaceBoundary": "個人求職先核雇主採認及工作內容。《基隆市營業衛生管理自治條例》第 23 條規定，適用的美容美髮業負責人須聘僱持相關職類技術士證的從業人員。這是當地對業者的配置義務，店家個別職缺可再列條件。",
+        "verificationTips": "先問目標店要看哪些作品和證明，再按店址與營業型態核適用規定及雇用安排。",
+        "officialLinks": [
+          {
+            "label": "技能檢定中心美容乙、丙級術科公告",
+            "href": "https://www.wdasec.gov.tw/News_Content.aspx?n=F240F6BB01FE46BA&s=BE2C521646BB3753&sms=DD855C7DF840A224"
+          },
+          {
+            "label": "基隆市營業衛生管理自治條例",
+            "href": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000555",
+            "note": "第 3 條業別定義、第 23 條美容美髮業負責人的聘僱義務。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面試用排班、作品和計價核實職缺",
+    "interviewChecklistQuestions": [
+      {
+        "label": "旅館調度",
+        "question": "主管在什麼時點可自行延後退房？房務、客務及值班經理之間怎麼留紀錄？"
+      },
+      {
+        "label": "美甲訓練",
+        "question": "要能完整接客之前，會先做哪些帶訓和作品覆核？"
+      },
+      {
+        "label": "計價及獎金",
+        "question": "固定、抽成、額外時段、取消或服務補救分別怎麼付？"
+      },
+      {
+        "label": "身體負荷",
+        "question": "每班哪一段能休息？工位、櫃檯及站立時段如何安排？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "先看想磨的手藝，再看時間和體力",
+    "summary": "工作能不能做久，除了技術，也取決於你願意承擔多少輪班、近距離服務與情緒安撫。",
+    "skillsHeading": "技能｜選出你想練的交付",
+    "skillsOptions": [
+      {
+        "id": "skills0",
+        "track": "roleA",
+        "label": "讀房態與交班",
+        "summary": "寫清楚待打掃、已確認、待放行的差別，知道誰改狀態。",
+        "interviewQuestions": [
+          "可否說明一次房況改變後誰確認？"
+        ]
+      },
+      {
+        "id": "skills1",
+        "track": "roleA",
+        "label": "處理住客時限",
+        "summary": "把延後需求、費用和對後客的影響說明。",
+        "interviewQuestions": [
+          "值班主管有哪些客訴可處理？"
+        ]
+      },
+      {
+        "id": "skills2",
+        "track": "roleB",
+        "label": "拆預約時間",
+        "summary": "按服務與工位整理分配空檔，留下一筆緩衝。",
+        "interviewQuestions": [
+          "預約遲到時店內有何規則？"
+        ]
+      },
+      {
+        "id": "skills3",
+        "track": "roleB",
+        "label": "把款式變成可確認的服務",
+        "summary": "能清楚報價格、範圍和預計結束。",
+        "interviewQuestions": [
+          "帶訓會怎麼看作品與服務紀錄？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜標出可以持續接受的安排",
+    "conditionsOptions": [
+      {
+        "id": "conditions0",
+        "track": "roleA",
+        "label": "能配合住房尖峰",
+        "summary": "旅客同時抵達時要守住資訊可信和交接。",
+        "interviewQuestions": [
+          "假日、夜間值班如何排？"
+        ]
+      },
+      {
+        "id": "conditions1",
+        "track": "roleA",
+        "label": "可承受跨部門協調",
+        "summary": "房務、櫃檯和客人對時間的理解可能不同。",
+        "interviewQuestions": [
+          "誰解決互相撞時段，多久能交接？"
+        ]
+      },
+      {
+        "id": "conditions2",
+        "track": "roleB",
+        "label": "能久坐做精細工作",
+        "summary": "近距離手部重複動作可能比走動多。",
+        "interviewQuestions": [
+          "每兩段預約中間有無休息？"
+        ]
+      },
+      {
+        "id": "conditions3",
+        "track": "roleB",
+        "label": "接受收入波動或客訴",
+        "summary": "不同定價方式與接客數影響每月收入。",
+        "interviewQuestions": [
+          "如何分客、取消和重做是否計費？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "哪種退房異常要由主管處理？房態最後由誰確認可賣？",
+      "初階美甲師何時可從協助備料走到自己接客？誰看服務時間、價格和作品？"
+    ],
+    "crossTrackNote": "若你想試服務管理又喜歡手藝，看複合美容門市是否有培訓及班務機會，先用紙面排程了解兩種責任。",
+    "offlinePrintHint": "列印時圈出兩個最影響選擇的核對點。面試後記下答案、提供答案的角色和要再確認的事項。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜十一點退房以前有沒有空檔？",
+    "summary": "任選櫃檯或美甲一軌。用觀光署或美容營業公開資料辨角色，本題的客人、時點和核准條件自訂。只在紙上排日程，不接客或操作工具。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照的公開原件：",
+    "publicLinks": [
+      {
+        "label": "旅館業管理規則",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0110014"
+      },
+      {
+        "label": "基隆市營業衛生管理自治條例",
+        "href": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000555"
+      }
+    ],
+    "factSummaryHeading": "可離線重做的題面：",
+    "factSummarySegments": [
+      {
+        "text": "共同卡：住客十點十分到服務台，原十一點退房，十一點十分要離館。十一點以前要能回房拿行李，雙方都沒有核准任何延後。先以原時程為準。"
+      },
+      {
+        "text": "櫃檯卡：下一位住客十二點預計入住，房務需四十分鐘翻房，原安排十一點十分開始。若要延後退房，由當班主管核，前台不能自行改。"
+      },
+      {
+        "text": "美甲卡：十點十五分可開始。短款二十分鐘，長款四十分鐘，兩者皆需另留十分鐘整理工位。工位十點五十五分要交下一位服務人員，客人尚未選款。"
+      }
+    ],
+    "rubricTitle": "展開核對條件及雙軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌。兩個共用點加所選軌的兩點，四點都能回到便條即完成。",
+    "rubricItems": [
+      "共用：十一點退房、十一點十分離館，須先回房拿行李。",
+      "共用：延後未獲核，保留原時間。",
+      "A軌：房務原十一點十分開始，四十分鐘到十一點五十分，下一客十二點。",
+      "A軌：維持原退房，延後另送當班主管。",
+      "B軌：短款完成十點三十五，工位十點四十五可交接；長款十點五十五完成，整理到十一點零五。",
+      "B軌：只報短款可排，需客人確認，仍未正式預約。"
+    ],
+    "taskA": {
+      "title": "A軌｜寫櫃檯交班",
+      "instruction": "列旅客的原時程、房務起訖和下一客。標能否直接修改退房，描述要由哪位接手。"
+    },
+    "sampleAnswerALabel": "A軌樣答：",
+    "sampleAnswerA": "住客十點十分到服務台，原十一點退房、十一點十分離館，先回房拿行李；未核延後，照原安排。房務十一點十分開始四十分鐘，十一點五十分完，有下一位十二點入住。前台先守原退房，若客人改問延後，交當班主管核准再更新，先不更動任何房況。",
+    "taskB": {
+      "title": "B軌｜寫工位回覆",
+      "instruction": "列原退房及離館時點，算兩種服務完成和整理完工位的時間，說能報哪一款、由誰確認。"
+    },
+    "sampleAnswerBLabel": "B軌樣答：",
+    "sampleAnswerB": "原十一點退房、十一點十分離館，退房前要回房拿行李，延後尚未核准。十點十五開始，短款十點三十五完成，十點四十五交工位；長款十點五十五完成，整理到十一點零五，超過十點五十五。只報短款可排，等客人選定後才確認預約，現先記可選時段。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週作品｜從住客時程或美甲預約做出可核文件",
+    "summary": "採用公開表件或說明及自訂的時間卡。每次留日期、時段、責任人和最後查核方式，全程只做紙面紀錄。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "旅館營運主管",
+        "badge": "旅館營運主管",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交一頁旅館營運指標卡。用觀光署月報比較可供住用數、客房住用數與住用率。若 PDF 暫時無法開啟，可用這三欄起草，再補報表統計期間。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交一張前台交班草稿。讀旅館業管理規則關於住客及價格管理的事項，寫三個去識別例外欄，另一人看完能找交班對象。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交一張翻房容量表。按 Oracle 房況和房務分類，用假日期設已收客、待打掃和維修保留三類，驗收要能分辨排程和實際可用。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交一頁到店前資訊表。依觀光署旅館登記資料及虛擬旅客需求，整理房間資訊、額外費用、未確認與授權人，標資料來源。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "美甲師",
+        "badge": "美甲師",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交一張美容檢定與雇主技能的對照。讀勞動部美容乙／丙級公告，把檢定和店內作品要求分欄，不把任何人當考生。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交一頁紙面衛生欄位表。讀指定縣市的公開營業衛生規範，列適用場所、紀錄與查證窗口，報告只做制度閱讀。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交一張服務價目與時間卡。試設三種非醫療服務，分服務、整理和費用，算哪兩件可以連排，不能完成的註明理由。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交一份服務紀錄表。以本頁引用的營業衛生規範與自己模擬預約寫前後欄位，再和同學互查是否留費用、客人同意及預計收尾。"
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "給自己一個下一步",
+    "summary": "有興趣時先想喜歡看整天營運或做單人服務；若已要面試，就記下最關鍵的薪酬或帶訓問題。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "探索工作興趣",
+        "meta": "何倫職業興趣測試 60 題",
+        "tone": "accent",
+        "title": "初步整理偏好活動",
+        "description": "比較習慣協調、安排，還是願意反覆磨手藝。",
+        "purposeHint": "方向還在找時使用",
+        "ctaLabel": "開始興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "核對工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "想清楚工作條件",
+        "description": "核輪班、工位休息、客訴與時間利用偏好。",
+        "purposeHint": "對職業有興趣、仍想核對工作環境",
+        "ctaLabel": "開始職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "再比一對職業",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "比眼前的兩個候選",
+        "description": "改比旅館櫃檯和房務領班，或美甲和美容。",
+        "purposeHint": "已有另一組候選職業",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試與探索",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "記下一個要驗證的問題",
+        "description": "帶一個實際可核的退房或預約問題去面試。",
+        "purposeHint": "想留下具體面試核對點",
+        "ctaLabel": "打開探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "旅館營運主管職業檔案",
+        "href": "/zh-TW/career/jobs/lodging-managers"
+      },
+      {
+        "label": "美甲師職業檔案",
+        "href": "/zh-TW/career/jobs/manicurists-and-pedicurists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "decision",
+      "question": "旅館營運主管一定是全館總經理嗎？",
+      "answer": "先看責任範圍。櫃檯或客務主管可負責房態、班別和住客應對，整館管理才可能跨預算、人事與營收。職缺若沒說明權限，追問哪些例外能直接決定。"
+    },
+    {
+      "id": "qualification",
+      "question": "沒有美容技術士能應徵美甲嗎？",
+      "answer": "先看目標美甲職缺列的作品、訓練與證明。有些職缺可由助理培訓開始。《基隆市營業衛生管理自治條例》第 23 條規定，適用的美容美髮業負責人須聘僱持相關職類技術士證的從業人員；到基隆找工作，先核店家是否屬適用業態、怎麼配置持證人力，再問自己應徵的職位有何要求。其他縣市另查所在地規定。"
+    },
+    {
+      "id": "authority",
+      "question": "旅館說可以延後，店內就能排長款嗎？",
+      "answer": "兩個可用時段各自核證。旅館看房況、住客與下一班，店內看工位、服務和整理時間。最後只有旅客同意的可行方案才寫進行事曆。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "旅館固定月給和美甲抽成，如何比較？",
+      "answer": "先拆本薪、夜班、固定津貼、營運績效與美甲保證給付、服務或商品獎金，固浮按書面。看房態調度與處理客訴是否列職級，美甲獨立接客、作品覆核或美容技術士是否列定級及加給。若只排班登錄或只做備料，先核何時能做核心工作。以同城同年資計保證年額，將空檔、出勤、客單調整、取消和成本分欄比較。"
+    },
+    {
+      "id": "workday",
+      "question": "喜歡做客戶服務，兩邊應怎麼試？",
+      "answer": "旅館試做一次多部門交班，看看你喜不喜歡在多人限制下找可行解。美甲試做一次預約詢問和款式時間核對，感受自己能否在同一位客人的需求上維持注意力。"
+    },
+    {
+      "id": "transition",
+      "question": "從美甲轉管理，需要放棄專業技術嗎？",
+      "answer": "先看職缺要管服務品質還是只排營運。可帶出手藝經驗中的定時、說明、價格及品質，再補排班、交班、訓練和例外記錄。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年預約軟體或 AI 能做什麼？",
+      "answer": "旅館房態管理可顯示房況與待清潔，表格工具也能重跑預約彙整。工位是否真的整理、客人接受哪一款、是否可延後退房，要由有權責的人確認並回填。由軟體提醒缺欄或草擬回覆時，仍核服務內容、時長和當班狀態。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "臺灣全時受僱薪資原表",
+      "links": [
+        {
+          "label": "勞動部 114 年正式報告詳細表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=34"
+        },
+        {
+          "label": "勞動部 114 年正式報告詳細表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部 114 年正式報告詳細表 11",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=114"
+        },
+        {
+          "label": "勞動部 114 年正式報告詳細表 20",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=174"
+        }
+      ]
+    },
+    {
+      "id": "hotel",
+      "title": "旅館規則與觀光營運材料",
+      "links": [
+        {
+          "label": "旅館業管理規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0110014"
+        },
+        {
+          "label": "觀光署旅館業登記說明",
+          "href": "https://admin.taiwan.net.tw/BusinessInfo/Articles?a=251"
+        },
+        {
+          "label": "觀光署觀光旅館營運月報",
+          "href": "https://admin.taiwan.net.tw/fapi/AttFile?id=43064&type=AttFile"
+        },
+        {
+          "label": "理想大地｜大廳櫃檯員徵才樣本",
+          "href": "https://ws.wda.gov.tw/Download.ashx?n=MTEyMDMyN%2BeQhuaDs%2BWWruS4gOW%2BteaJjS5wZGY%3D&u=LzAwMS9VcGxvYWQvMzA4L3JlbGZpbGUvOTE1Mi8xNTQ4OTUvNGE3NjY5NGEtODNiOS00MGQxLWJkNzAtMGVmYjQ1MGE1MGRiLnBkZg%3D%3D#page=1",
+          "note": "勞動部活動表，核學歷及經驗。"
+        },
+        {
+          "label": "JR 東日本大飯店台北｜客務主任徵才樣本",
+          "href": "https://www.104.com.tw/company/1a2x6blaq9?page=1",
+          "note": "專科與五年以上櫃檯經驗。"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "title": "美容檢定及地方衛生制度",
+      "links": [
+        {
+          "label": "技能檢定中心美容乙、丙級術科公告",
+          "href": "https://www.wdasec.gov.tw/News_Content.aspx?n=F240F6BB01FE46BA&s=BE2C521646BB3753&sms=DD855C7DF840A224"
+        },
+        {
+          "label": "基隆市營業衛生管理自治條例",
+          "href": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000555",
+          "note": "第 3 條定義、第 23 條業者配置。"
+        },
+        {
+          "label": "斯朵利竹北博愛｜美甲師與助理徵才樣本",
+          "href": "https://www.1111.com.tw/job/98748538"
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "工作軟體的原廠文件",
+      "links": [
+        {
+          "label": "Oracle OPERA Cloud 房態管理文件",
+          "href": "https://docs.oracle.com/en/industries/hospitality/opera-cloud/25.2/ocsuh/c_housekeeping_room_management.htm"
+        },
+        {
+          "label": "Microsoft Power Query 文件",
+          "href": "https://learn.microsoft.com/zh-tw/power-query/power-query-what-is-power-query"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,641 @@
+{
+  "pairId": "cost-estimators-vs-surveyors",
+  "locale": "en",
+  "title": "Cost Estimator vs. Surveyor: Price a Design Change or Establish the Ground?",
+  "shortTitle": "Cost Estimator vs. Surveyor",
+  "description": "Compare construction pricing with land survey work through a grade revision, national and state wages, licensing and a five-minute paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At a school addition, a new drawing shows a higher existing grade near the east entrance. The builder asks what it does to the budget. The surveyor can document where and how the ground was measured and where the record stops. The cost estimator can price an authorized scope using measured quantities and stated rates. Choose surveying if you want to establish reliable location evidence and develop responsibility for it. Choose estimating if you want to explain what the current design would cost, including what the number leaves open.",
+    "roleA": {
+      "badgeTitle": "Cost Estimator",
+      "riasecLabel": "Holland CEI",
+      "aliases": "Construction estimator and preconstruction estimator are search terms for the building track. Manufacturing estimating uses a different cost basis.",
+      "keywords": "Quantity takeoff, unit pricing, bid assumptions and revisions."
+    },
+    "roleB": {
+      "badgeTitle": "Surveyor",
+      "riasecLabel": "Holland CRI",
+      "aliases": "Land surveyor, project surveyor and survey technician can indicate different responsibility levels.",
+      "keywords": "Control, vertical datum, records, location and boundary evidence."
+    },
+    "interviewBoundaryTitle": "Ask where your work goes",
+    "interviewBoundaryQuestions": [
+      "Which estimate line would I own from takeoff through review, and where would I see the approved addendum?",
+      "Who checks and releases the survey, and which field and office tasks could qualify toward the target state’s experience requirements?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests suggested by the role profile. Demonstrated skills, working conditions and credentials need separate evidence."
+  },
+  "topology": {
+    "title": "How a site measurement becomes a price",
+    "summary": "The estimator’s working unit might be a cubic yard, a door or a machine hour. The surveyor’s working unit might be a point, line, coordinate or tract. A business estimate has to name the price basis for a unit. A survey has to show why the location of a unit can be trusted for the stated purpose.",
+    "ariaLabel": "Three work steps each for Cost Estimator and Surveyor with their shared handoff",
+    "leftZoneTitle": "Cost Estimator",
+    "leftSteps": [
+      {
+        "title": "Lock the scope",
+        "detail": "Name the released drawing and addendum. Write down what is in scope."
+      },
+      {
+        "title": "Build the quantity and rate",
+        "detail": "Trace quantity takeoff and rates. Match units before comparing bids."
+      },
+      {
+        "title": "Hand off a reviewable number",
+        "detail": "Send the priced revision, exclusions and changes for approval."
+      }
+    ],
+    "centerZoneTitle": "Ground and design",
+    "upperBridge": {
+      "title": "Survey to pricing",
+      "line1": "Checked extents and elevation basis",
+      "line2": "Existing ground record with revision"
+    },
+    "lowerBridge": {
+      "title": "Pricing back to survey",
+      "line1": "Scope gap expressed as a location",
+      "line2": "Uncovered area or unmatched datum"
+    },
+    "rightZoneTitle": "Surveyor",
+    "rightSteps": [
+      {
+        "title": "Define the survey purpose",
+        "detail": "Name the survey purpose, evidence limits and intended recipient."
+      },
+      {
+        "title": "Reconcile observations",
+        "detail": "Check the vertical datum, control, observations and survey records."
+      },
+      {
+        "title": "Document release limits",
+        "detail": "Send the checked exhibit or signed survey with its exact coverage."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What the jobs demand",
+    "summary": "Compare the kind of error that would bother you enough to track it to the source. On a bid it can be a missing scope item. On a survey it can be an unexplained difference between measured points and control or a boundary record.",
+    "roleAColumn": "Cost Estimator",
+    "roleBColumn": "Surveyor",
+    "expandButtonLabel": "Show 2 more: Approval and execution and Learning curve and progression",
+    "collapseButtonLabel": "Show fewer dimensions",
+    "rows": [
+      {
+        "id": "comparison-1",
+        "dimension": "Core deliverable",
+        "roleA": "A versioned estimate, bid package or budget update with checkable quantities, unit prices and exceptions. Beyond a total, the recipient needs to see what changes if a supplier quote expires or a disputed scope gets included.",
+        "roleB": "A record of measured locations or a professional survey deliverable within stated scope. The intended use governs what documentation it needs. Field files, research and calculations should support the reviewer’s interpretation of the final exhibit.",
+        "defaultVisible": true
+      },
+      {
+        "id": "comparison-2",
+        "dimension": "Employers and project cycles",
+        "roleA": "Contractors and construction managers need bids, budgets and change pricing. Owner-side teams need independent budgets. Manufacturing estimators work from parts, labor, tooling and process assumptions, so a construction takeoff is just one example of the broader occupation.",
+        "roleB": "Survey firms, engineering companies and public agencies use surveys for different purposes. A boundary assignment can involve substantial records review. A transportation or construction assignment may organize work around site access, design releases or when crews need layout.",
+        "defaultVisible": true
+      },
+      {
+        "id": "comparison-3",
+        "dimension": "Tools and working materials",
+        "roleA": "Use a specification, scale-checked plan, takeoff software such as Navisworks Quantification and a bid tab that shows which work each quote includes. A spreadsheet helps compare rates and expose duplicated costs. A model quantity is useful only at the agreed scope and revision.",
+        "roleB": "Use records, point files, GNSS or total station observations and survey CAD. Civil 3D can compare named surfaces over an agreed area to report cut and fill. The hardware and CAD files do not independently establish rights or determine professional adequacy. Preserve the vertical datum and coordinate basis when another team imports the surface.",
+        "defaultVisible": true
+      },
+      {
+        "id": "comparison-4",
+        "dimension": "Working conditions and trade-offs",
+        "roleA": "Bid and purchase deadlines can compress interruptions, quotes and clarifications into the same afternoon. There are desk-focused positions and jobs that also visit sites. Ask how many estimates you would own at once and what happens when a late drawing invalidates a package.",
+        "roleB": "Mixing field and office work can mean early starts, site travel, weather, physical access problems and a separate technical review after the crew returns. Ask which work the firm performs in-house, which sites a junior joins, and what the practice logs as supervised experience.",
+        "defaultVisible": true
+      },
+      {
+        "id": "comparison-5",
+        "dimension": "Preparation and switch point",
+        "roleA": "BLS lists a bachelor’s degree as typical and notes paths from substantial construction experience. A junior work sample should explain a priced scope and show what was left out. Trade experience helps you price productivity if you learn to distinguish observations from quantities and conditions.",
+        "roleB": "BLS lists a bachelor’s degree as typical nationally. State licensure pathways can give credit for approved education and qualifying experience. Before choosing a school, compare the curriculum and supervision available with the state’s review, including whether the duties cover both field and office work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "comparison-6",
+        "dimension": "Approval and execution",
+        "roleA": "An estimator can recommend an allowance or bid price. Approval follows the company or owner’s delegation. The estimator does not set the contract grade, and an internally checked estimate still needs the authorized bid submitter or budget releaser.",
+        "roleB": "A trainee can collect or prepare evidence under supervision. A licensed professional takes responsibility for the regulated work as state rules require. The client or project authority still determines whether the requested work may proceed and who can act on the released materials.",
+        "defaultVisible": false
+      },
+      {
+        "id": "comparison-7",
+        "dimension": "Learning curve and progression",
+        "roleA": "Moving from counting items to explaining costs requires seeing why a drawing changed and whether the quote includes the same scope. Look for coaching in review, bid leveling and change pricing. An all-day counting seat may teach precision with little access to those decisions.",
+        "roleB": "Moving from point collection to professional responsibility requires documented practice and judgment beyond operating an instrument. Seek an employer who can explain how field observations, records and office review are assigned and how a supervising licensee can verify the work.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A revised grade at the east entrance",
+    "summary": "A simulated school district addition needs a separate east-entry estimate. A preliminary surface makes the existing grade look lower than it is. Survey and design reviews are both relevant before pricing a change.",
+    "triggerLabel": "What changed: ",
+    "triggerBody": "The survey team sends a checked east-area point exhibit with a vertical datum. There is no new west survey coverage and no authorized west design change.",
+    "triggerCaveat": "This is a desk handoff about project document control. The reduced paper example below does not produce a site quantity or a survey opinion.",
+    "rows": [
+      {
+        "stage": "Release the checked evidence",
+        "roleLabel": "Surveyor",
+        "tone": "roleB",
+        "verifiedFacts": "The east point file and exhibit agree on the version and vertical datum.",
+        "openGaps": "The old west surface remains outside the new observation set.",
+        "actionAndApproval": "The responsible survey professional reviews the survey evidence for the intended use. The designated survey lead issues the limited east exhibit under that review."
+      },
+      {
+        "stage": "Prepare a priced revision",
+        "roleLabel": "Cost Estimator",
+        "tone": "roleA",
+        "verifiedFacts": "The design lead sends current east design grades and the approved scope for estimating.",
+        "openGaps": "Hauling assumptions and west quantities remain outside the change instruction. Separate scope questions from measured evidence.",
+        "actionAndApproval": "The estimator submits a worksheet by item and drawing revision. The designated budget manager clears the numeric revision, and the authorized bid coordinator distributes it."
+      },
+      {
+        "stage": "Check for a second change",
+        "roleLabel": "Surveyor",
+        "tone": "roleB",
+        "verifiedFacts": "The accepted east figures and estimate can be matched to the incoming records.",
+        "openGaps": "West still lacks compatible coverage and a new design instruction.",
+        "actionAndApproval": "The project lead leaves west held. The survey review can reopen when coverage is supplied and the designer identifies the design basis for the same footprint."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What clears the hold",
+    "recoveryAcceptanceCriteria": "Release east only when the survey limits, datum and design revision match the priced footprint, and the estimate shows the current quote basis and exclusions. If an addendum expands the footprint, revise the source documents before recomputing and resubmitting. No change to a bid or jobsite proceeds on the basis of an unreviewed copy.",
+    "defenseLayerNote": "A survey observation can explain why the budget changed. The estimating revision documents what the new scope costs, and cannot settle a boundary or validate a survey control point."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry routes and who can approve",
+    "summary": "Read the employee wage tables separately from the cost of getting into either role. Use the U.S. and state sources below to verify the work you would actually be hired to do.",
+    "salaryHeading": "May 2025 wages and how to compare offers",
+    "salaryBody": "The pay distributions overlap more than the national medians suggest. A surveyor at the national 75th percentile is above the estimator median, even though Cost Estimators lead at the median. The May 2025 OEWS exact national occupation rows at the 10th, 25th, 50th, 75th and 90th percentiles were $48,530 / $61,150 / $78,740 / $101,850 / $130,820 for Cost Estimators and $46,880 / $58,170 / $75,440 / $98,130 / $125,590 for Surveyors. Same period, U.S. market and USD/year, so $3,300 is a difference between employee-group medians. California medians were $85,460 and $105,330 respectively. New York medians were $80,430 and $78,870. Rankings differ across those two states. The straight-time gross estimates cover employees, excluding overtime premiums and benefits, and leave out self-employed earnings.\n\nProject or company performance may enter the variable part of an estimator offer. Surveying offers can be salaried or hourly, with office and field assignments, travel arrangements and time compensation set in the terms. A business owner sets a fee for the work and carries overhead, insurance, collections and time between assignments. Leading a bid or taking responsibility in a licensed practice changes the scope of an offer. Verify how the employer defines each level before assuming what the added responsibility pays.\n\nCompare five years of cash and training as two calendars. A bachelor’s route can cost tuition, labs and unpaid study time, partly offset by grants and paid internships. Paid survey work can start earlier if you find a supervised role, but confirm the state’s separate education and experience credits before treating a role or shorter program as a shortcut. Estimate the net tuition, debt and paid months for both routes. In a same-market offer comparison, separate dependable annual pay from bonuses, travel reimbursement, leave and employer support for examinations. Look at cumulative cash and credentials actually earned by year five.",
+    "certs": [
+      {
+        "name": "Land surveyor licensure and the national exams",
+        "officialScope": "NCEES offers Fundamentals of Surveying and Principles and Practice of Surveying. State boards determine eligibility, additional exams and regulated practice. California’s standard route lists both national exams with a possible FS waiver, state surveying and laws/rules exams, plus qualifying experience. New York requires at least eight credits from education and/or approved experience, the NCEES FS and PS exams, and the New York State Specific Land Surveying exam.",
+        "workplaceBoundary": "Passing FS or PS is one step toward state licensure. Working on a survey under supervision and signing a regulated survey are different levels of responsibility. In New York, certain officials accept surveying plans stamped and signed by a land surveyor.",
+        "verificationTips": "Verify the proposed education and experience against the state route and ask how field and office assignments will be recorded.",
+        "officialLinks": [
+          {
+            "label": "NCEES Fundamentals of Surveying",
+            "href": "https://ncees.org/exams/fs-exam/",
+            "note": "public outline, no exam access needed for paper work."
+          },
+          {
+            "label": "California BPELSG application",
+            "href": "https://bpelsg.ca.gov/applicants/lsappintro.shtml",
+            "note": "eligibility, equivalent full-time experience, separate state PLS and laws/rules exams, FS waiver possibility."
+          },
+          {
+            "label": "NYSED land surveyor requirements",
+            "href": "https://www.op.nysed.gov/professions/land-surveying/license-requirements",
+            "note": "Education and experience credits, national exams and the New York exam."
+          },
+          {
+            "label": "NYSED consumer guidance",
+            "href": "https://www.op.nysed.gov/professions/land-surveying/consumer-information",
+            "note": "acceptance of signed and stamped plans by designated officials."
+          }
+        ]
+      },
+      {
+        "name": "Estimator competence and bid authority",
+        "officialScope": "Employers evaluate estimating preparation and decide who may release bids. Caltrans illustrates agency-specific assignment of responsibilities: project engineer keeps the estimate current and project manager reviews and approves it.",
+        "workplaceBoundary": "An employed estimator may draft a price with substantial responsibility. Neither the job title nor a software certificate grants land-survey practice rights or replaces the company’s authorized bid approver.",
+        "verificationTips": "Ask which deliverable will carry your name and which person can commit the company or owner.",
+        "officialLinks": [
+          {
+            "label": "BLS cost estimators",
+            "href": "https://www.bls.gov/ooh/business-and-financial/cost-estimators.htm",
+            "note": "construction/manufacturing and preparation."
+          },
+          {
+            "label": "Caltrans project development cost estimates",
+            "href": "https://dot.ca.gov/-/media/dot-media/programs/design/documents/chapt20-a11y.pdf#page=4",
+            "note": "Chapter 20 explains responsibilities for updating, reviewing and approving estimates."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Two questions before accepting an offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Entry assignment",
+        "question": "What estimate or survey artifact will I prepare in my first three months?"
+      },
+      {
+        "label": "Review and progression",
+        "question": "Who reviews that artifact, and what additional work would move me to the next level?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks",
+    "title": "Four weeks of estimating and survey evidence",
+    "summary": "Use the public Caltrans, NCEES and Autodesk references to produce one paper portfolio. Use invented data or an openly licensed tutorial. Keep the drawings and decisions outside any real project.",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "Cost Estimator",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the linked Caltrans estimating guidance, then classify this paper scope: revision A lists 14 curb sections and 6 sign bases, explicitly excludes traffic control and leaves hauling responsibility open. Annotate one item with its revision, unit and source."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a short bid tab from two invented quotes over four common items. Flag inconsistent units on one item and show why it must be resolved before the two totals are compared."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the linked Autodesk volumes overview, then use this independent paper case: revision A shows a 12-foot by 9-foot rectangle with 0.5 feet of fill. Revision B changes only depth to 0.75 feet. Compute quantities in cubic feet for both, verify them with an area-times-depth check, and mark the changed estimate line."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a one-page estimate turnover. Include the quantity source, price date, scope exclusions, one unresolved risk and one named approval function. Ask a reader to reproduce one total."
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "Surveyor",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the public NCEES outline to make an evidence glossary with examples of a monument record, observed point, control and elevation basis. Identify which is an observation and which is a reference."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the Civil 3D public tutorial to sketch a bounded base and comparison surface. Label the source and version for each and show a gap at the edge of coverage."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "On an invented coordinate list, produce a paper coverage and datum audit. Flag one unsupported point and record what evidence would let a reviewer clear it."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a mock exhibit transmittal listing scope, drawing reference, limitations and the responsible reviewer. Label it a portfolio exercise, with no certification or real-world determination."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate the skill from the setting",
+    "summary": "Choose which ability you want to practice and which working condition you can accept. Revisit each if a specific opening changes the scope.",
+    "skillsHeading": "Skills to demonstrate",
+    "skillsOptions": [
+      {
+        "id": "revision",
+        "label": "Build an estimate trail",
+        "summary": "Use an accepted drawing, scale and price basis to explain a line-item change.",
+        "interviewQuestions": [
+          "Can I see a redacted estimate with a traced, reviewed change?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "coverage",
+        "label": "Read a survey exhibit",
+        "summary": "Explain the difference between a datum, a point elevation and uncovered area.",
+        "interviewQuestions": [
+          "Which work will I review from point record through checked output?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "scope",
+        "label": "Catch a scope mismatch",
+        "summary": "Mark where a quantity or observation would be reused for a purpose the authors did not intend.",
+        "interviewQuestions": [
+          "Who decides when a new version is needed?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you can accept",
+    "conditionsOptions": [
+      {
+        "id": "bids",
+        "label": "Multiple bid clocks",
+        "summary": "Decide how much late-day coordination you can sustain when more than one quote or addendum arrives.",
+        "interviewQuestions": [
+          "How does review work when quotes come in just before bid time?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "field",
+        "label": "Field and office rotations",
+        "summary": "Make travel, weather windows and records review concrete before committing to a training route.",
+        "interviewQuestions": [
+          "How are long site days and office checking distributed?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "mentoring",
+        "label": "Documented review",
+        "summary": "Decide how much structured feedback you need to turn routine work into advancement.",
+        "interviewQuestions": [
+          "Who signs experience records or reviews my bid package at the next level?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What estimate or survey artifact will I prepare in my first three months?",
+      "Who reviews that artifact, and what additional work would move me to the next level?"
+    ],
+    "crossTrackNote": "Drawing literacy travels between the roles. Price judgment and responsibility for measured or legal location evidence develop on different paths.",
+    "offlinePrintHint": "Write one sample you can show without using client records, one condition to verify, and one person whose review you would need."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes: check a grade revision on paper",
+    "summary": "Choose either track. Read the entire paper packet once and leave all work on the page. The public references explain estimate traceability and surface comparisons. The dimensions, rate, internal scope and authority in the exercise are simulated.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Paper brief: ",
+    "publicLinks": [
+      {
+        "label": "Caltrans cost estimating resources",
+        "href": "https://dot.ca.gov/programs/design/cost-estimating-improvements",
+        "note": "cost guidance, tools and policy links."
+      },
+      {
+        "label": "Autodesk Civil 3D 2025 surface volume tutorial",
+        "href": "https://help.autodesk.com/cloudhelp/2025/ENU/Civil3D-UserGuide/files/GUID-F06475D1-BCB8-456A-AB29-E6B731DB32A8.htm",
+        "note": "named base and comparison, bounded area and volume recompute."
+      }
+    ],
+    "taskA": {
+      "title": "Track A • Prepare one priced line",
+      "instruction": "Report E2’s additional east-only quantity and cost. Name S2 and D2, the unit conversion and the $25 scope. Write what to withhold and say who approves release and who distributes it."
+    },
+    "taskB": {
+      "title": "Track B • Qualify one exhibit",
+      "instruction": "Write a short S2 handoff naming the accepted area, datum and design reference. State the simplified east calculation as a bound estimate input. Explain why W1 cannot extend the coverage and who reviews and issues the survey exhibit."
+    },
+    "rubricTitle": "Check your selected track",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Choose either track. Meet both common checks and both checks for your track.",
+    "rubricItems": [
+      "Common: Name S2, D2 and datum V in feet, and separate east from the unsupported west.",
+      "Common: Use 18 × 15 × 1 cubic feet over 27 cubic feet per cubic yard for 10 cubic yards.",
+      "Track A: Price the east change at $250 on the stated rate and exclude waste and hauling.",
+      "Track A: Name the budget manager’s approval and bid coordinator’s distribution.",
+      "Track B: Identify why W1 scale does not supply matching west observations or design.",
+      "Track B: Name the responsible survey professional’s review and designated survey lead’s issue."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "E2 prices only the east pad under checked existing-grade S2 and released design D2, both in feet at datum V. The additional cut is 18 × 15 × 1, or 270 cubic feet. Dividing by 27 cubic feet per cubic yard gives 10 cubic yards. At $25 per cubic yard the change is $250. Waste, hauling and west are excluded. The budget manager approves E2, then the bid coordinator distributes it.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "S2 covers only the east pad in feet at datum V and pairs with released design D2 for this paper estimate. The packet yields 18 × 15 × 1, or 270 cubic feet over 27 cubic feet per cubic yard, giving 10 cubic yards. W1’s scale cannot provide missing west observations or a matching design. The responsible survey professional reviews the scope. The designated survey lead issues the checked exhibit under that review.",
+    "factSummary": "Worksheet E2 includes east pad only. Its released design card D2 and checked existing-grade card S2 both use feet and vertical datum V. The simplified affected rectangle is 18 feet by 15 feet. E2 uses a uniform one-foot additional cut across that rectangle, 27 cubic feet per cubic yard and a scope-matched incremental rate of $25 per cubic yard. The exercise excludes waste, hauling and all west work.\n\nThe prior west sketch W1 is scale 1 inch to 20 feet. S2 and D2 supply dimensions on the page for east only. W1 has no current observations or matching design, so its scale cannot fill the missing west basis. The budget manager must approve E2 and the bid coordinator then distributes it. The responsible survey professional reviews the evidence scope before a designated survey lead issues the checked exhibit."
+  },
+  "tools": {
+    "title": "Pick the next step that fits your decision",
+    "summary": "Choose one tool for the question you still have. Read the job profiles for a closer look at each role’s tasks and entry routes.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Use the interest profile when several kinds of work appeal to you and you need a starting vocabulary.",
+        "purposeHint": "Pick an activity to investigate from your interest pattern.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Use this when the role sounds appealing but the working conditions may decide whether you can sustain it.",
+        "purposeHint": "Identify a work condition worth testing in a real job description.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two roles",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two careers",
+        "description": "Choose another pair if you found a related title that owns a different part of the handoff.",
+        "purposeHint": "Put two job profiles side by side.",
+        "ctaLabel": "Choose a pair",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Interview worksheet",
+        "tone": "accent",
+        "title": "Career interest worksheet",
+        "description": "Capture your target role, the evidence that changed your mind, and one concrete follow-up for a recruiter or mentor.",
+        "purposeHint": "Record a question you can use.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read each career profile",
+    "profileLinks": [
+      {
+        "label": "Cost Estimator",
+        "href": "/en/career/jobs/cost-estimators"
+      },
+      {
+        "label": "Surveyor",
+        "href": "/en/career/jobs/surveyors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare a preconstruction offer with a survey practice offer?",
+      "answer": "Put base pay and the written bonus terms in separate rows. A bid incentive may depend on a team result. A survey offer may specify hours, travel or premium terms. Check whether running estimates through review or obtaining state licensure changes the pay grade under a stated policy. If the junior assignment is mainly tracing objects or exporting points, ask for the next work product and reviewer. Convert same-city offers at the same career level using expected paid hours, benefits and commuting cost. Treat far-future promotion and exam reimbursement as separate scenarios."
+    },
+    {
+      "id": "ai",
+      "question": "Can the available tools do the job in 2026?",
+      "answer": "Navisworks Quantification can capture quantities from supported drawings. Civil 3D can compute cut and fill from two defined surfaces over a bounded area. Autodesk’s 2026 support note explains why an elevation analysis of one surface gives a different result. These are rules-based tools. If you use a generated estimate memo, verify drawing scale, commodity units, selected surfaces and exclusions against source files. A reviewer still decides whether quantities fit scope and whether the survey evidence is sufficient for a professional conclusion."
+    },
+    {
+      "id": "license",
+      "question": "Do I need a survey license to be an estimator?",
+      "answer": "Ordinary cost estimating is a separate function. Use your company’s rules for pricing and release. If a role calls for a regulated land survey, the state’s practice and supervision rules govern that work. Check the national examination path with NCEES and the actual state’s eligibility rules. A report can use a duly released survey without conferring the right to practice independently on the person who priced a line item."
+    },
+    {
+      "id": "quantity",
+      "question": "Is a quantity surveyor the same as a land surveyor?",
+      "answer": "Read the deliverable and jurisdiction. Quantity surveying in a cost role concerns measured construction scope and commercial decisions, which can overlap with estimating. A U.S. land surveying role concerns locations, mapping, boundaries or layout. An estimator measuring quantities on a drawing does not establish a legally meaningful property line. Compare the price and scope file against the location evidence before using the job title as a shortcut."
+    },
+    {
+      "id": "switch",
+      "question": "Can a survey technician become a cost estimator?",
+      "answer": "The switch is plausible when the technician can add pricing, scope reading and quote reconciliation to drawing literacy. Show how a changed site input affects one line item, then explain who supplies the design decision and who approves the number. Moving in the other direction requires adding field evidence and records review. If the goal is eventual independent land surveying, include state qualification and supervision in the timeline."
+    },
+    {
+      "id": "workplace",
+      "question": "Which role offers more outdoor work?",
+      "answer": "A field survey assignment is the clearer target if the work is collecting observations, finding access and verifying conditions. A licensed surveyor can also spend substantial attention on office research, review or management. Many estimating responsibilities can be performed at a desk, though some openings include site visits. Read the expected mix of field days, deadline review and overnight travel for the specific team."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "U.S. occupation tasks and entry routes",
+      "links": [
+        {
+          "label": "Cost Estimator O*NET task profile",
+          "href": "https://www.onetonline.org/link/summary/13-1051.00"
+        },
+        {
+          "label": "Surveyor O*NET task profile",
+          "href": "https://www.onetonline.org/link/summary/17-1022.00"
+        },
+        {
+          "label": "BLS cost estimators",
+          "href": "https://www.bls.gov/ooh/business-and-financial/cost-estimators.htm",
+          "note": "construction/manufacturing and preparation."
+        },
+        {
+          "label": "BLS surveyors",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/surveyors.htm",
+          "note": "work environment, credential and preparation."
+        },
+        {
+          "label": "BLS occupational projections and characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Detailed SOCs and typical education and training for entry."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 U.S. and state employee wages",
+      "links": [
+        {
+          "label": "Cost Estimator national annual percentiles",
+          "href": "https://www.onetonline.org/link/localwages/13-1051.00",
+          "note": "United States annual wages table, p10 through p90, BLS May 2025."
+        },
+        {
+          "label": "Surveyor national annual percentiles",
+          "href": "https://www.onetonline.org/link/localwages/17-1022.00",
+          "note": "United States annual wages table, p10 through p90, BLS May 2025."
+        },
+        {
+          "label": "Cost Estimator California wages",
+          "href": "https://www.onetonline.org/link/localwages/13-1051.00?st=CA",
+          "note": "Annual wages table, state row, May 2025 OEWS."
+        },
+        {
+          "label": "Cost Estimator New York wages",
+          "href": "https://www.onetonline.org/link/localwages/13-1051.00?st=NY",
+          "note": "Annual wages table, state row, May 2025 OEWS."
+        },
+        {
+          "label": "Surveyor California wages",
+          "href": "https://www.onetonline.org/link/localwages/17-1022.00?st=CA",
+          "note": "Annual wages table, state row, May 2025 OEWS."
+        },
+        {
+          "label": "Surveyor New York wages",
+          "href": "https://www.onetonline.org/link/localwages/17-1022.00?st=NY",
+          "note": "Annual wages table, state row, May 2025 OEWS."
+        },
+        {
+          "label": "BLS May 2025 technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "OEWS wage definition, survey coverage and reporting method."
+        },
+        {
+          "label": "BLS statewide May 2025 tables",
+          "href": "https://www.bls.gov/oes/2025/may/oessrcst.htm",
+          "note": "geographic tables and downloads."
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "How to compare net price, grants and loans."
+        }
+      ]
+    },
+    {
+      "id": "practice-authority",
+      "title": "U.S. guidance and named state examples",
+      "links": [
+        {
+          "label": "Caltrans project development cost estimates",
+          "href": "https://dot.ca.gov/-/media/dot-media/programs/design/documents/chapt20-a11y.pdf#page=4",
+          "note": "Chapter 20 explains responsibilities for updating, reviewing and approving estimates."
+        },
+        {
+          "label": "California BPELSG application",
+          "href": "https://bpelsg.ca.gov/applicants/lsappintro.shtml",
+          "note": "eligibility, equivalent full-time experience, separate state PLS and laws/rules exams, FS waiver possibility."
+        },
+        {
+          "label": "NYSED land surveyor requirements",
+          "href": "https://www.op.nysed.gov/professions/land-surveying/license-requirements",
+          "note": "Education and experience credits, national exams and the New York exam."
+        },
+        {
+          "label": "NYSED consumer guidance",
+          "href": "https://www.op.nysed.gov/professions/land-surveying/consumer-information",
+          "note": "acceptance of signed and stamped plans by designated officials."
+        },
+        {
+          "label": "NCEES Fundamentals of Surveying",
+          "href": "https://ncees.org/exams/fs-exam/",
+          "note": "public outline, no exam access needed for paper work."
+        }
+      ]
+    },
+    {
+      "id": "practice-material",
+      "title": "Practice materials and documented tools",
+      "links": [
+        {
+          "label": "Caltrans cost estimating resources",
+          "href": "https://dot.ca.gov/programs/design/cost-estimating-improvements",
+          "note": "cost guidance, tools and policy links."
+        },
+        {
+          "label": "Autodesk Navisworks 2026 2D takeoff",
+          "href": "https://help.autodesk.com/cloudhelp/2026/ENU/Navisworks-Quantification/files/GUID-C7AC1A80-B664-4002-89FB-92DE069EABE7.htm",
+          "note": "digital quantity tracing from PDF/DWF."
+        },
+        {
+          "label": "Autodesk Civil 3D 2025 surface volume tutorial",
+          "href": "https://help.autodesk.com/cloudhelp/2025/ENU/Civil3D-UserGuide/files/GUID-F06475D1-BCB8-456A-AB29-E6B731DB32A8.htm",
+          "note": "named base and comparison, bounded area and volume recompute."
+        },
+        {
+          "label": "Autodesk Civil 3D surface volume methods",
+          "href": "https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/Calculation-of-surface-volumes-in-Civil-3D.html",
+          "note": "July 14 2026, single-surface elevation analysis differs from two-surface volume analysis."
+        }
+      ]
+    }
+  ]
+}

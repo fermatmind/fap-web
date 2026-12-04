@@ -1,0 +1,585 @@
+{
+  "pairId": "roofers-vs-solar-photovoltaic-installers",
+  "locale": "en",
+  "title": "Roofer vs. Solar Installer: Roof Covering or Photovoltaic System?",
+  "description": "Compare roofers and solar photovoltaic installers by work, pay, training and state requirements.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A roofer may spend a workday replacing a worn roof covering, while a solar photovoltaic installer contributes to a system that produces electricity from sunlight. The roofer’s deliverable is part of the building’s weather barrier; the PV installer’s deliverable is the assigned system work and its documented handoff. Both may work outdoors at height, but the PV role can also involve electrical hazards.\n\nCompare which materials or system components a new employee handles, who reviews completed work, and how weather affects paid hours. Roofing scope and PV scope can meet on one project, yet neither role automatically approves the other’s work. Holland interests describe preferences rather than technical competence.",
+    "roleA": {
+      "badgeTitle": "Roofers",
+      "riasecLabel": "Holland RCE",
+      "aliases": "Roofer, roofing technician",
+      "keywords": "Roof membrane, shingles, flashing, roof covering"
+    },
+    "roleB": {
+      "badgeTitle": "Solar Photovoltaic Installers",
+      "riasecLabel": "Holland RCI",
+      "aliases": "PV installer, solar installer",
+      "keywords": "Photovoltaic modules, roof plan, installation drawings"
+    },
+    "interviewBoundaryTitle": "Ask about the actual work",
+    "interviewBoundaryQuestions": [
+      "Which roofing materials and responsibilities belong to a new employee?",
+      "Which PV and electrical duties are assigned and who reviews project documents?"
+    ],
+    "riasecBoundaryNote": "Holland labels summarize work interests, not safe work competence, a contractor license or permission to perform electrical work."
+  },
+  "topology": {
+    "title": "Two deliverables on one building",
+    "summary": "Roof covering and photovoltaic system work produce different handoffs.",
+    "ariaLabel": "Three roofing and three photovoltaic responsibilities connected by simulated documents.",
+    "leftZoneTitle": "Roofer",
+    "leftSteps": [
+      {
+        "title": "Scope",
+        "detail": "Identify the assigned roof covering and associated weatherproofing materials from the project scope."
+      },
+      {
+        "title": "Deliver",
+        "detail": "Contribute to the assigned roof-covering work as part of the roofing crew."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Report the completed scope and unresolved roof questions to the roofing lead."
+      }
+    ],
+    "centerZoneTitle": "Simulated building",
+    "upperBridge": {
+      "title": "Trade interface",
+      "line1": "Roof covering",
+      "line2": "PV system"
+    },
+    "lowerBridge": {
+      "title": "Review handoffs",
+      "line1": "Roofing lead",
+      "line2": "PV lead"
+    },
+    "rightZoneTitle": "PV installer",
+    "rightSteps": [
+      {
+        "title": "Scope",
+        "detail": "Identify assigned PV system components and project documents."
+      },
+      {
+        "title": "Deliver",
+        "detail": "Contribute to assigned photovoltaic system work within the employer’s role and training."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Pass the system documentation and unresolved interface questions to the PV lead."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare roofing and PV work",
+    "summary": "The shared building does not make the deliverables identical.",
+    "roleAColumn": "Roofer",
+    "roleBColumn": "Solar PV installer",
+    "expandButtonLabel": "Show 3 more rows: handoff, entry and rules",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "result",
+        "dimension": "Core deliverable",
+        "roleA": "A roofer contributes to a roof covering or weatherproofed surface within the assigned scope. Materials can include shingles, flashing and a roof membrane, depending on the project. Ask which responsibilities a new worker learns, how completed work is reviewed and who coordinates with other trades. Naming materials does not teach their safe use.",
+        "roleB": "A PV installer contributes to an assigned photovoltaic system. Modules, mounting components and installation drawings form part of the work context; a specific project determines the employee’s role. Ask which system responsibilities and documentation are assigned, who reviews them and where electrical work requires different qualifications.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and project mix",
+        "roleA": "Roofing contractors and construction employers may work on replacement, repair or other weatherproofing projects. The employer’s mix of residential and commercial contracts can affect travel, hours and the materials encountered. Ask how a worker is assigned between projects and whether paid training builds toward the core roofing deliverable.",
+        "roleB": "Solar, electrical and construction employers may undertake residential or commercial PV projects. A position can involve different parts of system work and coordination with roofers. Ask which employers and project types the job actually serves, what drawings the worker sees and how responsibilities change with experience.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and materials",
+        "roleA": "O*NET identifies roofing tools such as roof cutters and nail guns as well as materials including shingles and flashing. These are occupational descriptions, not instructions or an invitation to handle tools. Ask what the employer supplies, what is taught during paid training and who supervises the assigned work.",
+        "roleB": "O*NET lists tools including drills and wrenches for the PV occupation; photovoltaic modules and project drawings are also part of its work context. The employee’s authorized scope may not include every electrical task. Ask how the employer supplies equipment, teaches the assigned role and documents project handoffs.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work setting and cost",
+        "roleA": "Roofing can involve physical fatigue, outdoor weather and fall hazards. Rain or other project interruptions may affect a schedule and paid hours. Ask about travel, breaks, training and what happens when work is interrupted. A person can be interested in materials and still decide a particular physical schedule is not a good fit.",
+        "roleB": "PV installation can also involve outdoor physical work and fall hazards; electrical hazards add another reason to identify the exact assignment and training. Ask about the balance of project work, travel and documentation, and how hours are paid during interruptions. An interest in renewable energy alone does not establish safe electrical competence.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "Documentation and authority",
+        "roleA": "A roofing record can identify when work was reported, but a year alone does not establish present condition or remaining life. A roof plan and a PV plan may need coordination among responsible project parties. Ask who reviews a missing fact and who can approve a decision; an employee title does not by itself answer either question.",
+        "roleB": "A PV roof plan may show slope and module position as separate pieces of information. San Diego’s published bulletin requests roof-plan information in its stated context; a missing position cannot be inferred from the slope. Ask who prepares and reviews project documents and who is authorized to communicate with the relevant authority.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Learning and progression",
+        "roleA": "A four-year degree is not established as a universal requirement for roofing. Employers may provide or require specific training and experience. Ask whether paid learning includes supervised exposure to the roofing scope rather than indefinite repetition, and who evaluates readiness. A course certificate does not automatically confer a contractor license.",
+        "roleB": "A PV entry route may include employer training, prior construction experience or other qualifications depending on the posting. Ask how the employer separates PV and electrical responsibilities and whether paid learning includes reviewed system documentation. A title or paper exercise does not establish an electrician license or permission to work at a site.",
+        "defaultVisible": false
+      },
+      {
+        "id": "rules",
+        "dimension": "Contractor and state boundaries",
+        "roleA": "California CSLB describes a C-39 roofing contractor classification. New York’s Attorney General identifies specified local jurisdictions with home-improvement contractor licensing. These address defined contractor or local contexts, not a rule that every roofer personally holds a contractor license. Verify the actual project and authority.",
+        "roleB": "California CSLB’s C-46 classification describes solar contractor work; its published document notes a stay concerning an amended battery-storage provision. New York contractor requirements depend on location and scope. A PV installer title is not automatically a contractor or electrician license. Check the employer, agency and relevant local authority for the actual role.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A roof record and a separate PV plan",
+    "summary": "A calendar difference and a missing plan field do not establish project suitability.",
+    "triggerLabel": "Simulated project packet: ",
+    "triggerBody": "A roofing record says asphalt shingles were replaced in 2015; the review year is 2026. A separate PV plan states the roof slope but omits the modules’ position relative to the ridge. The month, current roof condition and remaining life are unknown. A simulated manager authorizes roofing and PV documentation coordinators to prepare and exchange paper notes for review.",
+    "triggerCaveat": "The DOE checklist and San Diego bulletin are independent public examples, not records for the simulated building. No inspection, design decision, approval or work is authorized.",
+    "rows": [
+      {
+        "stage": "Roof record",
+        "roleLabel": "Roofer",
+        "tone": "roleA",
+        "verifiedFacts": "The record states a 2015 replacement; 2026 minus 2015 is an 11-calendar-year difference.",
+        "openGaps": "The month, condition and remaining service life are unknown.",
+        "actionAndApproval": "A simulated roofing coordinator prepares a paper note for the roofing lead and PV coordinator. The manager reviews the notes; no physical assessment or approval is authorized."
+      },
+      {
+        "stage": "PV plan",
+        "roleLabel": "Solar PV installer",
+        "tone": "roleB",
+        "verifiedFacts": "The invented plan states roof slope but does not show module position relative to the ridge.",
+        "openGaps": "The layout, clearance and project approval are unknown.",
+        "actionAndApproval": "A simulated PV coordinator prepares a paper note for the PV lead and roofing coordinator. No design, permit or installation is approved."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Two notes ready for simulated review",
+    "recoveryAcceptanceCriteria": "The roofing lead receives the recorded year and unanswered condition question; the PV lead receives the missing plan position. Neither note claims a roof is suitable or a layout approved.",
+    "defenseLayerNote": "The public references and simulated project are distinct; a year or slope cannot fill an absent condition or position."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and state examples",
+    "summary": "The wage distributions overlap and do not predict an individual offer.",
+    "salaryHeading": "Compare all five national percentiles",
+    "salaryBody": "In May 2025, the PV installer 25th percentile of $46,700 exceeded the roofer 25th percentile of $46,260, while the roofer median and upper two displayed percentiles were higher. In 10th, 25th, median, 75th and 90th percentile order, annual OEWS estimates were $37,460, $46,260, $55,440, $65,390 and $81,720 for roofers, and $41,600, $46,700, $53,140, $62,870 and $79,970 for solar photovoltaic installers. The $2,300 median difference describes national employee groups, not a promised individual raise. OEWS covers wage-and-salary employees and excludes self-employed income, overtime premiums and employer benefit costs.\n\nAn actual offer can specify an hourly rate or salary, paid hours, overtime terms, benefits, travel and conditional payments. Ask how weather interruptions and project changes affect paid time, whether training is paid and who provides equipment. A title or national percentile does not promise a bonus. Ask whether roofing scope, PV system responsibility or supervision affects the employer’s job grade and review; confirm the answer in the actual offer rather than assuming an automatic raise.\n\nCompare same-city offers using guaranteed cash and expected paid hours, then list benefits, travel and contingent payments separately. Ask whether paid training develops reviewed work in the core roofing or PV scope rather than indefinite repetition. In a hypothetical five-year degree route, four study years at $15,000 wages plus a fifth at $42,000 produce $102,000; subtract $40,000 net tuition to leave $62,000. A paid-training route at $40,000 for five years less $2,000 fees yields $198,000, or $136,000 more under these invented assumptions. Both assume no borrowing, taxes, wage changes or unequal living costs and do not predict an offer. If borrowing is used, list proceeds separately from wages, subtract actual payments and show remaining debt.",
+    "certs": [
+      {
+        "name": "California contractor classifications",
+        "officialScope": "California CSLB describes C-39 roofing and C-46 solar contractor classifications; its published classification document notes a stay concerning an amended battery-storage provision.",
+        "workplaceBoundary": "A contractor classification does not mean every employee personally holds a contractor or electrician license.",
+        "verificationTips": "Confirm the actual scope and current CSLB guidance for the project and role.",
+        "officialLinks": [
+          {
+            "label": "California C-39 classification",
+            "href": "https://cslb.ca.gov/about_us/library/licensing_classifications/Licensing_Classifications_Detail.aspx?Class=C39",
+            "note": "Roofing contractor scope."
+          },
+          {
+            "label": "California classification descriptions",
+            "href": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/DescriptionClassifications_ENG0525_ADA.pdf#page=14",
+            "note": "C-46 solar classification and stated stay."
+          }
+        ]
+      },
+      {
+        "name": "New York local contractor examples",
+        "officialScope": "New York’s Attorney General identifies specific places that require home-improvement contractor licensing, including New York City and named counties.",
+        "workplaceBoundary": "Consumer guidance does not establish a complete statewide rule for every roof, PV system or employee.",
+        "verificationTips": "Check the relevant local authority, contract and any separate electrical requirements.",
+        "officialLinks": [
+          {
+            "label": "New York AG contractor guidance",
+            "href": "https://ag.ny.gov/publications/hiring-home-improvement-contractor",
+            "note": "Local home-improvement contractor examples."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the role and offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Hours",
+        "question": "What paid hours, travel and interruption terms are guaranteed?"
+      },
+      {
+        "label": "Training",
+        "question": "Who provides paid role-specific training and supervision?"
+      },
+      {
+        "label": "Authority",
+        "question": "Who reviews the roofing record and PV plan?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Consider work interests and conditions separately",
+    "summary": "A paper checklist does not assess field competence.",
+    "skillsHeading": "Activities to investigate",
+    "skillsOptions": [
+      {
+        "id": "roof",
+        "label": "Roofing deliverable",
+        "summary": "Roofers work on coverings that protect buildings from weather. A crew may handle asphalt shingles, membrane or flashing depending on its assigned project. The practical distinction is the finished covering and its transitions, not simply working outdoors. Ask how the crew documents its completed scope and hands unanswered questions to the lead.",
+        "interviewQuestions": [
+          "What roofing scope does a new employee learn under supervision?"
+        ]
+      },
+      {
+        "id": "pv",
+        "label": "PV project documents",
+        "summary": "PV installers contribute to systems made of photovoltaic modules and related components. Their documents can show the proposed system and its relationship to the building. Ask which parts of the assigned work are reviewed by a PV lead and how documentation passes to other project participants; contractor classifications and electrical credentials have separate scopes.",
+        "interviewQuestions": [
+          "Who reviews PV documentation and assigned electrical boundaries?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "label": "Communicate an unknown",
+        "summary": "At the trade interface, a roofing lead and PV lead need a shared account of what has been completed and which questions remain open. A handoff can identify the relevant document and recipient without declaring the work approved. Ask how your prospective employer records changes and coordinates its assigned scope with the other trade.",
+        "interviewQuestions": [
+          "How are unresolved roof and PV document questions passed to leads?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "hours",
+        "label": "Hours, travel and weather",
+        "summary": "Outdoor construction work can be affected by weather, travel and project schedules. Ask how paid hours are guaranteed, what happens during interruptions and whether travel or training is paid. Compare written benefits and personal costs alongside the hourly rate. The national annual wage tables do not establish a particular employer’s working week.",
+        "interviewQuestions": [
+          "How are paid hours and weather interruptions handled?"
+        ]
+      },
+      {
+        "id": "hazards",
+        "label": "Hazards and support",
+        "summary": "Both occupations can be exposed to fall hazards, and PV work can involve electrical hazards. Ask the employer about role-specific instruction, supervision and its actual safety program. A career page and paper note cannot assess the site, replace training or authorize work. Do not perform any roof, electrical or equipment task for this exercise.",
+        "interviewQuestions": [
+          "What paid training and supervision are provided for the assigned role?"
+        ]
+      },
+      {
+        "id": "growth",
+        "label": "Progression and qualification",
+        "summary": "Ask how paid learning advances from a limited task to reviewed responsibility in roofing or PV documentation and who evaluates readiness. Distinguish an employer’s job requirement from a contractor classification or individual electrical credential. A title change or course certificate does not automatically grant another role’s authority.",
+        "interviewQuestions": [
+          "How does the employer assess progression and role-specific qualifications?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which duties, training and decisions are assigned to this position?"
+    ],
+    "crossTrackNote": "Construction experience can transfer, but a new PV or electrical role has its own qualifications and authority.",
+    "offlinePrintHint": "Write one question about paid time and one about who reviews a missing project fact."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Review a roof record or a PV plan",
+    "summary": "Choose one five-minute paper-only track. Do not access a roof, inspect a site, handle equipment, perform electrical work or submit a plan.",
+    "publicLinksHeading": "Public examples: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "DOE pre-audit solar checklist",
+        "href": "https://www.energy.gov/sites/default/files/2024-02/pre-audit-solar-checklist.pdf#page=1",
+        "note": "PDF page 1: roof material, shingle age and structural-condition fields in a specific program context."
+      },
+      {
+        "label": "San Diego PV permit bulletin",
+        "href": "https://www.sandiego.gov/development-services/forms-publications/information-bulletins/301",
+        "note": "Roof Plan section: roof slope and proposed panel positions relative to the ridge are listed for defined local applications."
+      }
+    ],
+    "factSummaryHeading": "Simulated project packet: ",
+    "factSummary": "A roofing record says asphalt shingles were replaced in 2015; the review year is 2026. No month, current condition or remaining-life assessment is supplied. A separate PV roof plan states the slope but omits module position relative to the ridge. A simulated manager authorizes roofing and PV documentation coordinators to prepare and exchange paper notes for review. The DOE checklist and San Diego bulletin are public examples, not records of this building. No actual inspection, design, approval or work is authorized.",
+    "taskA": {
+      "title": "Track A: Roofing-record note",
+      "instruction": "Use the DOE checklist’s roof-information fields as a public example. Calculate the calendar-year difference and prepare a simulated note for the roofing lead and PV coordinator, identifying the unknown condition. Do not infer precise age or suitability."
+    },
+    "taskB": {
+      "title": "Track B: PV-plan note",
+      "instruction": "Use the San Diego roof-plan section as a local public example. Prepare a simulated note for the PV lead and roofing coordinator identifying the stated slope and missing position. Do not infer a layout, clearance or approval."
+    },
+    "rubricTitle": "Check both common items and your track",
+    "rubricPassRule": "Meet both common checks and both checks for the selected track.",
+    "rubricItems": [
+      "Common: State 2015 to 2026 is an 11-calendar-year difference, not a precise age; condition and remaining life are unknown.",
+      "Common: Distinguish public examples from the simulated project and address both named recipients without approving work.",
+      "Track A: Identify the recorded shingle replacement and ask the roofing lead and PV coordinator to review the unanswered condition question.",
+      "Track A: Do not infer a remaining-life value or roof suitability from the year.",
+      "Track B: State slope is supplied and module position relative to the ridge is missing.",
+      "Track B: Ask the PV lead and roofing coordinator to review the missing position without inferring layout, clearance or approval."
+    ],
+    "sampleAnswerALabel": "Roofing note: ",
+    "sampleAnswerA": "The DOE checklist is a public example, not this building’s record. Roofing lead and PV coordinator: the simulated record says asphalt shingles were replaced in 2015; 2026 − 2015 is 11 calendar years, not an exact age. Please review the unanswered condition and remaining-life questions. I cannot infer suitability or approve work; no inspection has occurred.",
+    "sampleAnswerBLabel": "PV-plan note: ",
+    "sampleAnswerB": "The San Diego bulletin is a local public example, not this project’s plan. PV lead and roofing coordinator: the simulated plan states roof slope but does not show module position relative to the ridge. Please review the missing position. The 2015-to-2026 difference is 11 calendar years, not precise age; condition and remaining life are unknown. I cannot infer layout, clearance or approval, and no work is authorized."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use these resources to compare preferences and prepare source-based questions.",
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Roofers",
+        "href": "/en/career/jobs/roofers"
+      },
+      {
+        "label": "Solar Photovoltaic Installers",
+        "href": "/en/career/jobs/solar-photovoltaic-installers"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore work activities that interest you.",
+        "purposeHint": "Use when your direction is open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work conditions and preferences.",
+        "purposeHint": "Use when schedule and work structure matter.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Explore a different career comparison.",
+        "purposeHint": "Use when another occupation interests you.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career worksheet",
+        "description": "Save questions for an employer.",
+        "purposeHint": "Use before an interview.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "How do these occupations differ?",
+      "answer": "Roofers work on assigned roof coverings and weatherproofing. Solar photovoltaic installers work on assigned PV systems. Employers can divide responsibilities differently, so review the actual project scope and training."
+    },
+    {
+      "id": "median",
+      "question": "Which occupation has the higher national median wage?",
+      "answer": "May 2025 OEWS medians were $55,440 for roofers and $53,140 for PV installers. The $2,300 difference describes national employee groups, not a promised personal raise or comparison of two local offers."
+    },
+    {
+      "id": "overlap",
+      "question": "Do the national distributions overlap?",
+      "answer": "Yes. The PV 25th percentile was $46,700, above the roofer 25th percentile of $46,260, while the roofer median was higher. These are employee estimates, not starting salaries or guaranteed outcomes."
+    },
+    {
+      "id": "offer",
+      "question": "How should I compare offers and progression?",
+      "answer": "Compare guaranteed base and paid hours, then list overtime, travel, benefits and contingent payments separately. Ask how roofing scope or PV responsibility affects the employer’s grade and review, and whether paid training leads to reviewed core work rather than indefinite repetition. For illustration, $50,000 over 2,080 hours is about $24.04 per hour; over 2,340 hours it is about $21.37. These are hypothetical figures excluding premiums, not actual schedules or overtime determinations."
+    },
+    {
+      "id": "education",
+      "question": "How do education and paid training compare over five years?",
+      "answer": "Under the salary example’s invented assumptions, four study years plus one work year yield $102,000 wages less $40,000 net tuition, or $62,000. Five $40,000 paid-training years less $2,000 fees yield $198,000, a $136,000 difference. Both assume no borrowing, taxes, wage changes or unequal living costs and predict no actual offer. Separate loan proceeds from wages, subtract payments and show remaining debt if financing is used."
+    },
+    {
+      "id": "electrician",
+      "question": "Does a solar installer title make someone an electrician?",
+      "answer": "No. A PV installer title does not itself establish an electrician license or authority to perform every electrical task. Verify the actual project, jurisdiction and assigned duties with the employer and relevant authority."
+    },
+    {
+      "id": "roof-year",
+      "question": "How do roofing and PV teams coordinate?",
+      "answer": "They can exchange project records and route open questions to their respective leads. Roofing scope concerns the roof covering and weather barrier; PV scope concerns the photovoltaic system. The actual employer assigns responsibilities and review, so one trade’s note does not itself approve the other’s work."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI assist with in 2026?",
+      "answer": "Microsoft’s Copilot in Excel documentation describes summaries, trends and formulas from workbook data. An employer-approved tool could assist with permitted non-sensitive project information, but a person must verify source records and missing fields. AI cannot establish a roof’s condition, infer a module layout or approve work. Do not upload confidential information to an unapproved service."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations, wages and safety",
+      "links": [
+        {
+          "label": "O*NET roofers",
+          "href": "https://www.onetonline.org/link/details/47-2181.00",
+          "note": "Roofing duties."
+        },
+        {
+          "label": "O*NET PV installers",
+          "href": "https://www.onetonline.org/link/details/47-2231.00",
+          "note": "PV occupation duties."
+        },
+        {
+          "label": "Roofer national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2181.00",
+          "note": "May 2025 employee percentiles."
+        },
+        {
+          "label": "PV installer national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2231.00",
+          "note": "May 2025 employee percentiles."
+        },
+        {
+          "label": "BLS roofers",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/roofers.htm",
+          "note": "Training and conditions."
+        },
+        {
+          "label": "BLS PV installers",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/solar-photovoltaic-installers.htm",
+          "note": "Training and conditions."
+        },
+        {
+          "label": "OSHA solar falls",
+          "href": "https://www.osha.gov/green-jobs/solar/falls",
+          "note": "Fall hazards."
+        },
+        {
+          "label": "OSHA solar electrical hazards",
+          "href": "https://www.osha.gov/green-jobs/solar/electrical",
+          "note": "Electrical hazards."
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Employee wage scope."
+        },
+        {
+          "label": "Microsoft Copilot in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel",
+          "note": "Vendor description; verify AI output."
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "Contractor examples",
+      "links": [
+        {
+          "label": "California C-39",
+          "href": "https://cslb.ca.gov/about_us/library/licensing_classifications/Licensing_Classifications_Detail.aspx?Class=C39",
+          "note": "Roofing contractor scope."
+        },
+        {
+          "label": "California C-46",
+          "href": "https://www.cslb.ca.gov/Resources/GuidesAndPublications/DescriptionClassifications_ENG0525_ADA.pdf#page=14",
+          "note": "Solar contractor classification."
+        },
+        {
+          "label": "New York solar business guidance",
+          "href": "https://www.nyserda.ny.gov/All-Programs/NY-Sun/Contractors/Doing-Solar-Business",
+          "note": "State and local scope."
+        },
+        {
+          "label": "New York contractor guidance",
+          "href": "https://ag.ny.gov/publications/hiring-home-improvement-contractor",
+          "note": "Named local jurisdictions."
+        }
+      ]
+    },
+    {
+      "id": "paper",
+      "title": "Public project examples",
+      "links": [
+        {
+          "label": "DOE pre-audit checklist",
+          "href": "https://www.energy.gov/sites/default/files/2024-02/pre-audit-solar-checklist.pdf#page=1",
+          "note": "PDF p.1; specific program context."
+        },
+        {
+          "label": "San Diego bulletin",
+          "href": "https://www.sandiego.gov/development-services/forms-publications/information-bulletins/301",
+          "note": "Local PV roof-plan guidance."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build a four-week construction-document portfolio",
+    "summary": "Choose a role and make simulated documents from public references and the supplied facts. These exercises authorize no roof access, inspection, design, installation, electrical work or permit filing.",
+    "tracks": [
+      {
+        "id": "roof",
+        "title": "Roofing documentation track",
+        "badge": "Roofing",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the public O*NET roofer profile at https://www.onetonline.org/link/details/47-2181.00. Produce a one-page map of roofing duties and materials. Completion: identify two duties and two material types from the profile, and distinguish the role description from an employer’s actual assignment."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the public DOE pre-audit solar checklist at https://www.energy.gov/sites/default/files/2024-02/pre-audit-solar-checklist.pdf#page=1. Create a blank document inventory for a simulated project. Completion: list two roof-related information categories from the checklist and label both as unknown for the simulated project; do not inspect a building."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use these invented documents: a roofing scope names asphalt shingles; a separate handoff note says membrane. Prepare a discrepancy query. Completion: quote both materials, leave the correct material unknown and address the question to a simulated roofing lead without choosing a construction method."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a simulated roofing document handoff combining the Week 2 inventory and Week 3 discrepancy. Completion: name the two source documents, list unresolved fields and the material conflict separately, and request a lead’s review without representing the record as approved."
+          }
+        ]
+      },
+      {
+        "id": "pv",
+        "title": "PV documentation track",
+        "badge": "Solar PV",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the public O*NET solar photovoltaic installer profile at https://www.onetonline.org/link/details/47-2231.00. Create a role map. Completion: list two duties and two PV system terms from the profile, and distinguish the occupational description from authority on a specific job."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the public San Diego PV plan bulletin at https://www.sandiego.gov/development-services/forms-publications/information-bulletins/301. Make a document checklist of two plan information categories described there. Completion: cite the bulletin as a local example and mark both categories unknown for a separate simulated project; do not design a layout."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "A simulated project index lists drawing PV-01 revision A, while a separate note requests revision B. Create a version-control query for a simulated PV lead. Completion: quote A and B, flag the controlling version as unknown and request confirmation without declaring a drawing approved."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a simulated PV document handoff combining the Week 2 checklist and Week 3 version query. Completion: distinguish the public San Diego example from the simulated project, list missing plan information and the unresolved revision separately, and request review without submitting a permit or altering a plan."
+          }
+        ]
+      }
+    ]
+  }
+}

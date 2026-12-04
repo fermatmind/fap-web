@@ -1,0 +1,623 @@
+{
+  "pairId": "bioinformatics-scientists-vs-statisticians",
+  "locale": "en",
+  "title": "Bioinformatics Scientist vs. Statistician: Build the Data or Defend the Estimate?",
+  "shortTitle": "Bioinformatics Scientist vs. Statistician",
+  "description": "Compare biological data workflows and statistical inference, with U.S. wage scope, graduate training, and a five-minute plant-record exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A greenhouse spreadsheet has three rows and only two plants. Before anyone compares growing conditions, somebody has to catch that difference and somebody has to decide how it affects the comparison. A bioinformatics scientist makes biological records usable and traceable by building or validating the workflow that put them together. A statistician defines what the comparison estimates and defends how the design supports it. Both may use R or Python, review the same code and contribute to a paper. Choose based on the work product you want to be accountable for when a collaborator asks you to explain a result six months later.",
+    "roleA": {
+      "badgeTitle": "Bioinformatics Scientist",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Bioinformaticist · Computational Biology Scientist",
+      "keywords": "Biological databases, provenance, reproducible workflows"
+    },
+    "roleB": {
+      "badgeTitle": "Statistician",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Statistical Analyst · Mathematical Statistician",
+      "keywords": "Study design, uncertainty, survey and experimental data"
+    },
+    "interviewBoundaryTitle": "Ask about ownership of the next deliverable",
+    "interviewBoundaryQuestions": [
+      "Which input table or accession list would I be responsible for tracing all the way to the published figure?",
+      "Can I change the analysis unit when a design assumption fails, and who reviews that decision?"
+    ],
+    "riasecBoundaryNote": "The Holland ICR badges show the highest three FermatMind interest dimensions for these profiles. They can prompt an activity to try. Skills, graduate preparation and hiring requirements need their own evidence."
+  },
+  "topology": {
+    "title": "From a biological record to a defensible claim",
+    "summary": "You can run the same script twice and reproduce exactly the same mistake. A reproducibility packet establishes what the inputs mean and how the output was created. An inference packet establishes which question the output can help answer. Researchers use both when an apparent effect may reflect the way observations were collected.",
+    "ariaLabel": "Three-step workflows for Bioinformatics Scientist and Statistician",
+    "leftZoneTitle": "Bioinformatics Scientist",
+    "leftSteps": [
+      {
+        "title": "Define the records",
+        "detail": "Read the source documentation and record the unit, source identifier and version. New observations may append rows while a revised export can change the meaning of an existing column."
+      },
+      {
+        "title": "Reconcile the inputs",
+        "detail": "Use a composite key when a local label has more than one meaning. Preserve unmatched records in a review table so a later analyst can see which records were excluded and why."
+      },
+      {
+        "title": "Release a checked table",
+        "detail": "Record source dates, transformations and row counts. Pair the output with a data dictionary and an exception log that can be reviewed independently."
+      }
+    ],
+    "centerZoneTitle": "Versioned observations and design notes",
+    "upperBridge": {
+      "title": "Dataset handoff",
+      "line1": "Table, dictionary and exceptions",
+      "line2": "Give the analyst join keys and the rules used to flag repeats."
+    },
+    "lowerBridge": {
+      "title": "Design feedback",
+      "line1": "Unit definition and missingness",
+      "line2": "Give the workflow owner exact fields that must survive the next export."
+    },
+    "rightZoneTitle": "Statistician",
+    "rightSteps": [
+      {
+        "title": "Define the estimate",
+        "detail": "Write down the target quantity, unit of analysis and population or study group. Name how assignment or selection took place before choosing a calculation."
+      },
+      {
+        "title": "Check the design",
+        "detail": "Separate repeated observations from distinct units. Investigate missing observations, coverage and any difference that could confound the comparison."
+      },
+      {
+        "title": "Explain uncertainty",
+        "detail": "Return an analysis memo with assumptions, method, uncertainty and the scope of the conclusion. Document which decision would require additional evidence."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What the work makes you responsible for",
+    "summary": "Compare four day-to-day differences first. The remaining rows cover hiring settings, preparation and authority. The same title can sit in a service core or in a team that owns the scientific question.",
+    "roleAColumn": "Bioinformatics Scientist",
+    "roleBColumn": "Statistician",
+    "expandButtonLabel": "Show 3: hiring settings, preparation, sign-off",
+    "collapseButtonLabel": "Hide 3: hiring settings, preparation, sign-off",
+    "rows": [
+      {
+        "id": "compare-0",
+        "dimension": "Deliverable",
+        "roleA": "An accession inventory, an analysis-ready export with provenance, or a checked report from a biological data pipeline. The key test is whether a collaborator can trace a surprising output back to the correct biological record and reproduce the transformation with the documented input release.",
+        "roleB": "An analysis plan, an estimate with uncertainty, or a methods review that identifies what the data can support. An independent reader should see which group or population the claim covers, what could bias it and why an alternative method might change it.",
+        "defaultVisible": true
+      },
+      {
+        "id": "compare-1",
+        "dimension": "Daily tools and materials",
+        "roleA": "Bioconductor offers tools for work with biological data in R. A repository can hold the workflow and tests, while a data dictionary and accession manifest preserve source identity. A pandas merge can expose records that appear on only one side of a join.",
+        "roleB": "R supports statistical models and diagnostics. A survey codebook, assignment record or sampling plan can matter more than the choice of software. In published ACS tables, the margin of error is part of interpreting an estimate, alongside the survey's population and period.",
+        "defaultVisible": true
+      },
+      {
+        "id": "compare-2",
+        "dimension": "Work friction",
+        "roleA": "A data freeze can mean hours at a desk following an identifier across repositories, comparing reruns or explaining to a collaborating group why a figure changed. Verify whether the team shares software support and whether paper revisions become your maintenance queue.",
+        "roleB": "A deadline can lead to repeated review of which subgroup is in scope and whether a caveat survives the executive summary. Make sure you can tolerate long desk work and explaining a weaker result when an audience expected a clear answer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "compare-3",
+        "dimension": "Collaboration",
+        "roleA": "In a research core, ask where data intake, workflow maintenance and interpretation sit. An error report with an example row saves a meeting, but a handoff may still depend on a biologist who can confirm what an ambiguous label referred to.",
+        "roleB": "Working with a subject expert means translating a requested metric into a question the design can address. Where a client asks for a treatment effect or a population ranking, the statistician may need to explain why the available design supports a narrower descriptive result.",
+        "defaultVisible": true
+      },
+      {
+        "id": "compare-4",
+        "dimension": "Hiring settings",
+        "roleA": "University core facilities, biological research groups and biotechnology teams offer different routes into the work. Grant or project timing can affect contract length and handover expectations. Verify whether you own a workflow across projects or support one study.",
+        "roleB": "Government surveys, commercial research, university methods groups and business analytics use statistical work for different audiences. A survey release can follow a publication calendar, while a project analysis may rely on a negotiated data freeze and report date.",
+        "defaultVisible": false
+      },
+      {
+        "id": "compare-5",
+        "dimension": "Preparation",
+        "roleA": "O*NET treats this specialty as extensive preparation. Fit a training plan to the opening: biological interpretation, computation and evidence review all matter. A compact application portfolio can show how you detected a bad join and what changed when it was repaired.",
+        "roleB": "BLS treats a master's degree as typical for entry into statistician work, with requirements varying by opening. A strong methods sample states an estimand and uses the design to select a method, then explains what would happen if an assumption fails.",
+        "defaultVisible": false
+      },
+      {
+        "id": "compare-6",
+        "dimension": "Sign-off",
+        "roleA": "The ability to publish a repository or change a data table is a delegated responsibility. Ask who can mark a release ready and who reviews scientific interpretation. Approval for one dataset doesn't give you approval to use every record available to the institution.",
+        "roleB": "Review of the statistical method and approval to publish the underlying data can belong to different people. An analysis plan can specify when a frozen dataset is opened to changes and who records the reason for a deviation. Check the project rules before taking action.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A duplicate that changes the denominator",
+    "summary": "In this simulated plant-record review, two contributors both use the label 07. A project lead wants to know whether a difference in phenophase, or stage of seasonal activity, is ready to show at a review.",
+    "triggerLabel": "The mismatch: ",
+    "triggerBody": "The first export has two observations of site East's plant 07 and one observation of site West's plant 07. Local labels are reused and the export doesn't include how conditions were assigned.",
+    "triggerCaveat": "The workflow owner approves the corrected export and the maintainer releases it. The methods lead approves the analysis note and the analyst issues it. These are the approval roles assigned in this example.",
+    "rows": [
+      {
+        "stage": "Review keys",
+        "roleLabel": "Bioinformatics scientist",
+        "tone": "roleA",
+        "verifiedFacts": "The two East entries share a verified plant identity in the design register. West 07 is a different plant.",
+        "openGaps": "One date format was changed in the newest export. The version history has to be checked before comparing it with the previous file.",
+        "actionAndApproval": "Prepare a review table with both site and plant ID and retain each observation. Send it to the workflow owner with an exception report."
+      },
+      {
+        "stage": "Review comparison",
+        "roleLabel": "Statistician",
+        "tone": "roleB",
+        "verifiedFacts": "The three observations cover two plants, with one plant measured twice.",
+        "openGaps": "Assignment, baseline and a sufficient number of independent plants for an effect estimate remain open.",
+        "actionAndApproval": "Describe what the three records show and withhold a condition effect. Ask the methods lead to review an amended plan once the design log arrives."
+      },
+      {
+        "stage": "Close the review",
+        "roleLabel": "Workflow owner and methods lead",
+        "tone": "roleA",
+        "verifiedFacts": "The completeness record shows where all three observations went.",
+        "openGaps": "Release status and a comparison design are recorded separately.",
+        "actionAndApproval": "The workflow owner clears the versioned table for release by the maintainer. The methods lead approves the scoped analysis note before the analyst issues it."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A review package someone else can open",
+    "recoveryAcceptanceCriteria": "Retain both the raw and corrected export and record their versions. Link the composite key to the design register and keep the descriptive statement visibly separate from the pending effect estimate. Another reader should be able to identify the repeated plant without guessing and tell which evidence is missing for an effect claim.",
+    "defenseLayerNote": "A checksum can confirm the export survived a transfer. A join diagnostic can check its structure. Neither answers whether the way the plants were selected or assigned supports an inference."
+  },
+  "payAndCerts": {
+    "title": "The pay comparison has a classification problem",
+    "summary": "Use the wage figures to size the market benchmarks. Use the actual offer and its training timeline to calculate what comes into your account.",
+    "salaryHeading": "What the wage table and written offers cover",
+    "salaryBody": "The 75th percentile of the broader biological science group exceeds the statistician median, even though the group's median sits lower. May 2025 BLS OEWS national annual wages in U.S. dollars, P10 / P25 / P50 / P75 / P90: Biological Scientists, All Other (19-1029) $60,430 / $76,800 / $98,920 / $127,670 / $168,010. Statisticians (15-2041) $64,000 / $82,220 / $105,650 / $141,490 / $174,050. These are contemporaneous employee wage distributions in the same national market and units. The first row is a residual SOC group and the second is a detailed occupation, so subtracting them cannot estimate the job-title pay gap. OEWS uses straight-time gross pay and excludes overtime premiums, employer benefit costs and the self-employed. The O*NET Bioinformatics Scientists wage view carries this residual group, so its title is narrower than its estimate. California and New York state medians for the residual group are $113,530 and $104,120, respectively. The statistician medians in those states are $135,960 and $136,020. Neither set controls for industry, employer or seniority.\n\nA salaried workflow role can price responsibility for maintained data products, while a statistics opening may sit on a government grade scale or a consulting level that distinguishes study design from delivery. Compare the base, bonus eligibility, project renewal, any equity and retirement benefits separately. A university offer may cover a specified appointment period. A consulting role may spell out billable expectations. Read the offer for those terms before using a quoted annual figure in a budget.\n\nCompare the same metro and level, and map paid months separately from work required outside the appointment. Put tuition and fees after grants beside stipend or assistantship pay, insurance costs and relocation. Loans are borrowing. Include interest and a balance at year five. A paid bachelor's-level data support role can start income sooner if you land it, but budget for methods or biology coursework if you want to cross into scientist-level work. A funded program can change the result substantially. Compare guaranteed written funding with a paid work offer, on the same five-year calendar.",
+    "certs": [
+      {
+        "name": "Graduate degree and hiring level",
+        "officialScope": "O*NET describes extensive preparation in the bioinformatics specialty. BLS lists a master's as typical entry education for statisticians, while actual requirements vary by job.",
+        "workplaceBoundary": "A degree can meet a screening condition or establish methods training. It gives you no independent right to release an institutional dataset.",
+        "verificationTips": "Read whether the opening accepts equivalent experience and whether the job involves data curation, scientific collaboration or final statistical review.",
+        "officialLinks": [
+          {
+            "label": "BLS Mathematicians and Statisticians",
+            "href": "https://www.bls.gov/ooh/math/mathematicians-and-statisticians.htm",
+            "note": "Education requirements for the handbook group."
+          }
+        ]
+      },
+      {
+        "name": "Study and data access",
+        "officialScope": "For research covered by an institutional protocol or data-use agreement, the organization's permissions determine who can view, share and release records. Public plant observations and public ACS tables make separate, low-barrier practice inputs.",
+        "workplaceBoundary": "Project access, review of methods and permission to publish are independent. Teams can divide them even when one employee does work in both specialties.",
+        "verificationTips": "Ask for a public or sanitized artifact that illustrates permissions without opening access to real protected data.",
+        "officialLinks": [
+          {
+            "label": "Census ACS research and methodology",
+            "href": "https://www.census.gov/programs-surveys/acs/methodology.html",
+            "note": "Public data methodology and quality references."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Get the actual decision rules",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Contract length",
+        "question": "How many months are guaranteed and which funding decision controls continuation?"
+      },
+      {
+        "label": "Level",
+        "question": "How does workflow ownership or statistical design review enter the written level rubric?"
+      },
+      {
+        "label": "Time",
+        "question": "Where do release support and revision deadlines show up in the workload plan?"
+      },
+      {
+        "label": "Training money",
+        "question": "Which fees or conference costs are paid and what does the reimbursement policy cover?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Desk portfolio",
+    "title": "Build a public-data portfolio",
+    "summary": "Use the USA-NPN download and documentation, Census ACS methodology and published tables. Either route should produce a packet someone else can inspect at a desk.",
+    "tracks": [
+      {
+        "id": "portfolio-0",
+        "title": "Biological data workflow",
+        "badge": "Provenance route",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Download a narrow Nature's Notebook plant selection. Save the species, phenophase, time range and file format on a one-page acquisition receipt."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a data dictionary for six columns. For each one, name its unit or allowed values and point to the official description or mark what needs checking."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Build a join audit with a minimal lookup derived from your export. Report input counts, matches and unmatched records, and preserve the original input untouched."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Publish a reproducibility packet with a release note. Have a reader locate the download settings, trace one joined row and explain an exception using only the files."
+          }
+        ]
+      },
+      {
+        "id": "portfolio-1",
+        "title": "Estimate and uncertainty",
+        "badge": "Methods route",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Pick a published ACS table. Copy the release and geography metadata, identify a measure and explain its population in one sentence."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write an estimand card comparing two entries from the same release. Mark their estimate and margin of error and say how the data source limits the comparison."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a methods note evaluating one alternative specification using the ACS documentation. Describe what new information would be required to distinguish the conclusions."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble a two-page brief with source links and a review log. Have a reader distinguish your observed table values from your inference and name one unsupported claim."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate the work you enjoy from the schedule you can sustain",
+    "summary": "A fast join and a careful estimate use different judgment. Choose an artifact you want to improve, then investigate the conditions that would let you do the work well.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Trace data lineage",
+        "summary": "Start at a surprising row in a public export and work backward to where its identifier and time value originally came from.",
+        "interviewQuestions": [
+          "What source change recently required a rerun, and who had to trace it?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleA",
+        "label": "Explain a join failure",
+        "summary": "Use a small test to demonstrate a duplicated, missing or shifted mapping. Describe the biological reason an apparent key can fail.",
+        "interviewQuestions": [
+          "Can I see what an entry-level workflow review asks candidates to explain?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "Define an estimand",
+        "summary": "State the population, unit and quantity before reading a table of results. If a stakeholder requests a different claim, explain what the design would need.",
+        "interviewQuestions": [
+          "What is an example of a study question your methods group narrowed?"
+        ]
+      },
+      {
+        "id": "skill-4",
+        "track": "roleB",
+        "label": "Communicate uncertainty",
+        "summary": "Write a caption that lets a non-statistician understand the result and its limit without reading the whole technical appendix.",
+        "interviewQuestions": [
+          "Who has responsibility for correcting the scope of a claim before publication?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "work-1",
+        "track": "roleA",
+        "label": "Desk concentration",
+        "summary": "Debugging a revision difference can consume an uninterrupted afternoon. Examine whether the team has blocks reserved for this work or whether intake messages interrupt it.",
+        "interviewQuestions": [
+          "How was release support shared during the last data delivery?"
+        ]
+      },
+      {
+        "id": "work-2",
+        "track": "roleA",
+        "label": "Scientific access",
+        "summary": "Maintaining a workflow benefits from access to the scientists who know the source. A systems ticket alone may leave you guessing what the dataset records.",
+        "interviewQuestions": [
+          "Who answers domain questions when a contributor uses a field inconsistently?"
+        ]
+      },
+      {
+        "id": "work-3",
+        "track": "roleB",
+        "label": "Review cycles",
+        "summary": "A statistician may deliver an analysis under a reporting calendar while stakeholders request more cuts of the data. Workload depends on who controls changes.",
+        "interviewQuestions": [
+          "How were late subgroup requests handled on the last reporting cycle?"
+        ]
+      },
+      {
+        "id": "work-4",
+        "track": "roleB",
+        "label": "Work style",
+        "summary": "Some roles give a methods specialist deep ownership of one study. Others put independent reviews across several clients in the same week.",
+        "interviewQuestions": [
+          "What was the job's mix of design, independent review and stakeholder calls on the last project?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Compare two real job postings by the first named artifact, its reviewer and its deadline."
+    ],
+    "crossTrackNote": "You can like both kinds of reasoning and still prefer one setting. Mark your skill interests and your working conditions separately so neither list decides for the other.",
+    "offlinePrintHint": "Take a copy of the artifact you want to discuss and these questions to the interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try the plant-record handoff in five minutes",
+    "summary": "Choose the workflow or methods track. Read the offline card, then write a short note on paper. The values are a simulated excerpt using the observation concept in the public reference. Everything you need is here.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Original reference: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "USA-NPN observational data",
+        "href": "https://www.usanpn.org/data/observational",
+        "note": "The source describes the Nature's Notebook data and the option to filter by region, date, species and phenophase."
+      }
+    ],
+    "factSummaryHeading": "Offline exercise card: ",
+    "factSummary": "Public source concept. A phenophase records seasonal activity such as open flowers. Observation dates and observations of an individual can be retained separately.\n\nSimulated export. Greenhouse East, plant 07, April 3, open flowers yes. East, plant 07, April 10, open flowers yes. West, plant 07, April 10, open flowers no. The roster confirms East and West have different plants. No assignment information is included. The workflow owner may approve a corrected table for the maintainer to release. The methods lead approves the analysis note for the analyst to issue.",
+    "taskA": {
+      "title": "Track A · repair the row definition",
+      "instruction": "Write a release note with the correct key, the number of observation rows per plant and the total number of plants, and the information still needed before a condition comparison. Name the approval and release roles."
+    },
+    "taskB": {
+      "title": "Track B · bound the estimate",
+      "instruction": "Write an analysis note with the denominator, an example of what can be described now, why the assignment gap matters, and who can clear and issue the note."
+    },
+    "rubricTitle": "Check your handoff",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Choose one track. Meet both common checks and both checks for your track.",
+    "rubricItems": [
+      "Common: Identify three observations and two plants, with a repeat at East 07.",
+      "Common: Name the missing assignment information and withhold the effect claim.",
+      "Track A: Name site plus plant as the plant key and retain the dates on the observations.",
+      "Track A: Distinguish workflow approval from release by the maintainer.",
+      "Track B: Describe the April 10 contrast and explain why repeated rows are not independent plants.",
+      "Track B: Distinguish methods approval from issuance by the analyst."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "I will keep all three observations. The key for a plant is site plus plant number and each observation carries its date. East 07 provides two rows and West 07 provides one, for two plants. Without records of how conditions were assigned, the export supports description only and I will withhold a condition effect. I will send the revised key and row counts to the workflow owner for approval. The maintainer can release the corrected table after approval.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "On April 10 East 07 was marked yes for open flowers and West 07 was marked no. The count is three observations across two plants. East 07's April 3 and April 10 observations belong to the same plant, so they cannot count as independent plants. I don't have a record of condition assignment and cannot estimate an effect from this card. I will send that descriptive statement to the methods lead. The analyst can issue the note if the methods lead approves it."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "If the tasks felt equally engaging, compare the settings or bring the artifact into a conversation with a working team.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Start with the activities you like, such as working out why a table changed or qualifying a comparison.",
+        "purposeHint": "Find a work activity you want to try.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Explore whether you prefer long coding blocks, methods discussion or cross-team collaboration.",
+        "purposeHint": "Use this when the setting or work style is your open question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "roleA",
+        "title": "Put two job profiles side by side",
+        "description": "Compare a statistician with a data scientist or a bioinformatics scientist with a research support role.",
+        "purposeHint": "Use it when you have another title on your shortlist.",
+        "ctaLabel": "Compare two jobs",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record your next step",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Prepare for your next conversation",
+        "description": "Take the join exercise or methods memo and put two ownership questions beside it.",
+        "purposeHint": "Use this when you already know what you want to verify.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Bioinformatics Scientist",
+        "href": "/en/career/jobs/bioinformatics-scientists"
+      },
+      {
+        "label": "Statistician",
+        "href": "/en/career/jobs/statisticians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "overlap",
+      "question": "Is bioinformatics a branch of statistics?",
+      "answer": "They overlap in quantitative biology. Bioinformatics also takes on biological data organization, software and domain interpretation, while the statistician's domain can be surveys, experiments or business research. A Bioconductor workflow can produce a reproducible output while the statistical assumptions still need review. If a job combines both activities, use the work products in the posting to find where ownership begins and ends."
+    },
+    {
+      "id": "degree",
+      "question": "Which direction is easier to enter from a bachelor's degree?",
+      "answer": "A supervised analyst, research assistant or data support opening can build a bridge if the posting accepts your degree and gives you substantive review. A scientist or methods role may require graduate preparation. Compare one program with one real paid opening and trace what each would let you demonstrate after a year. A maintained dataset and a reviewed analysis plan tell different stories on an application."
+    },
+    {
+      "id": "pay",
+      "question": "How can I tell whether the higher-paying role offers better progression?",
+      "answer": "Look at which kind of responsibility the employer pays for. A workflow role may compensate through base and a release or support component where offered, whereas a statistician offer might have a grade and a written increment schedule or a bonus tied to project delivery. Verify the criteria for level changes, such as independent workflow review or authority to draft a design. Avoid jobs that only route tickets or repeat prewritten queries without feedback on the core craft. For a same-city, same-level comparison, put paid appointment length, guaranteed cash, variable targets, retirement contribution and fees on separate lines."
+    },
+    {
+      "id": "automation",
+      "question": "What can the tools automate in 2026?",
+      "answer": "They can check structural conditions and rerun defined calculations. A pandas merge can report the origin of matched and unmatched keys and validate the anticipated join relationship. R can fit a model specified by the analyst. A person still has to establish what the row identifies, judge whether a discrepancy reflects real biology and decide whether the study design supports the estimate. A fluent summary can't turn a two-plant comparison into a relevant population result."
+    },
+    {
+      "id": "portfolio",
+      "question": "What should I show in a first interview?",
+      "answer": "Open one artifact and trace a choice that had a consequence. A workflow candidate might demonstrate that linking by a local label double-counted records, and show what the release note changed. A methods candidate might take a public estimate and explain how the denominator, uncertainty or sample design limits a comparison. Give the reviewer enough context to check your work without asking for your entire repository."
+    },
+    {
+      "id": "handoff",
+      "question": "When should a team call both specialists?",
+      "answer": "Bring both views in early when data structure and inference depend on one another. For example, if a plant changes label after a move, the pipeline must preserve its history and the study team must decide whether the measurement still belongs in the intended comparison. If data lineage is reliable and the question is mostly about generalization, a methods specialist can lead with subject expert review. If units are unclear, fix the lineage before investing in a model."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "jobs",
+      "title": "Occupations, preparation and wage tables",
+      "links": [
+        {
+          "label": "O*NET: Bioinformatics Scientist",
+          "href": "https://www.onetonline.org/link/summary/19-1029.01",
+          "note": "Occupation-level tasks, job titles and Job Zone."
+        },
+        {
+          "label": "O*NET: Statistician",
+          "href": "https://www.onetonline.org/link/summary/15-2041.00",
+          "note": "Occupation-level tasks, job titles and Job Zone."
+        },
+        {
+          "label": "O*NET preparation: Bioinformatics Scientist",
+          "href": "https://www.onetonline.org/link/summary/19-1029.01#JobZone",
+          "note": "Preparation categories apply to the O*NET specialty."
+        },
+        {
+          "label": "O*NET preparation: Statistician",
+          "href": "https://www.onetonline.org/link/summary/15-2041.00#JobZone",
+          "note": "Experience and training scope."
+        },
+        {
+          "label": "BLS OEWS survey notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "May 2025 wage definition, coverage and exclusions."
+        },
+        {
+          "label": "BLS wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Interpreting the distributions and median."
+        },
+        {
+          "label": "National wage table for Bioinformatics Scientist",
+          "href": "https://www.onetonline.org/link/localwages/19-1029.01",
+          "note": "May 2025 BLS residual SOC 19-1029."
+        },
+        {
+          "label": "California wage table for Bioinformatics Scientist",
+          "href": "https://www.onetonline.org/link/localwages/19-1029.01?st=CA",
+          "note": "Same occupation or parent scope as the national table."
+        },
+        {
+          "label": "New York wage table for Bioinformatics Scientist",
+          "href": "https://www.onetonline.org/link/localwages/19-1029.01?st=NY",
+          "note": "Same occupation or parent scope as the national table."
+        },
+        {
+          "label": "National wage table for Statistician",
+          "href": "https://www.onetonline.org/link/localwages/15-2041.00",
+          "note": "May 2025 BLS detailed SOC."
+        },
+        {
+          "label": "California wage table for Statistician",
+          "href": "https://www.onetonline.org/link/localwages/15-2041.00?st=CA",
+          "note": "Same occupation or parent scope as the national table."
+        },
+        {
+          "label": "New York wage table for Statistician",
+          "href": "https://www.onetonline.org/link/localwages/15-2041.00?st=NY",
+          "note": "Same occupation or parent scope as the national table."
+        },
+        {
+          "label": "Federal Student Aid: compare aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Costs, grant aid, earned income and loans belong on separate lines."
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "title": "Work materials, tools and authority",
+      "links": [
+        {
+          "label": "Nature's Notebook observational data",
+          "href": "https://www.usanpn.org/data/observational",
+          "note": "Filterable public U.S. records and source documentation."
+        },
+        {
+          "label": "Census ACS methodology",
+          "href": "https://www.census.gov/programs-surveys/acs/methodology.html",
+          "note": "Survey design, quality and documentation."
+        },
+        {
+          "label": "NIST statistical handbook",
+          "href": "https://www.itl.nist.gov/div898/handbook/",
+          "note": "Statistical design, diagnostics and process analysis."
+        },
+        {
+          "label": "Bioconductor",
+          "href": "https://www.bioconductor.org/",
+          "note": "R software for biological data analysis."
+        },
+        {
+          "label": "pandas merge",
+          "href": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.merge.html",
+          "note": "See indicator and validate."
+        },
+        {
+          "label": "R linear model help",
+          "href": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/lm.html",
+          "note": "See model formula and arguments."
+        },
+        {
+          "label": "BLS Mathematicians and Statisticians",
+          "href": "https://www.bls.gov/ooh/math/mathematicians-and-statisticians.htm",
+          "note": "Work environment, sectors and typical preparation."
+        },
+        {
+          "label": "USGS documentation of USA-NPN observational data",
+          "href": "https://www.usgs.gov/publications/usa-national-phenology-network-observational-data-documentation",
+          "note": "Open-File Report 2018-1060. See the data products and individual plant, site and regional distinctions."
+        }
+      ]
+    }
+  ]
+}

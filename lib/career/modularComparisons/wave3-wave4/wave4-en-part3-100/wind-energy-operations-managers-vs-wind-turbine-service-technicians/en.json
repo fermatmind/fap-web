@@ -1,0 +1,692 @@
+{
+  "pairId": "wind-energy-operations-managers-vs-wind-turbine-service-technicians",
+  "locale": "en",
+  "title": "Wind Operations Manager vs. Wind Turbine Technician: Coordinate the Site or Service the Turbine?",
+  "shortTitle": "Wind Operations Manager vs. Wind Turbine Technician",
+  "description": "Compare wind-site management and turbine service work, including pay, working conditions, preparation and a paper-only performance exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Two turbine records need attention and the site has one service window. Would you rather coordinate the people and priorities across the site, or focus on the assigned turbine and its service record? A wind operations manager coordinates site performance, maintenance resources, contractors and reporting. A wind turbine service technician inspects and maintains equipment within the assigned job and employer procedures. Some manager positions also include technical field duties, so ask what the actual job requires.",
+    "roleA": {
+      "badgeTitle": "Wind energy operations manager",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Wind site manager; wind operations manager",
+      "keywords": "Site performance, maintenance schedules, contractors, budget, SCADA reports"
+    },
+    "roleB": {
+      "badgeTitle": "Wind turbine service technician",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Wind technician; wind turbine technician",
+      "keywords": "Turbine maintenance, assigned work orders, equipment condition, service records"
+    },
+    "interviewBoundaryTitle": "Find the responsibility behind the title",
+    "interviewBoundaryQuestions": [
+      "Which site plans, people or turbine assignments would I be responsible for, and who reviews the work?",
+      "What are the actual travel, height, physical and out-of-hours requirements of this position?"
+    ],
+    "riasecBoundaryNote": "These labels describe occupational interests, not an individual's competence, physical fitness, qualifications or likelihood of success."
+  },
+  "topology": {
+    "title": "One performance question, two connected contributions",
+    "summary": "A manager and a technician can contribute different records to the same site review. The actual assignment and employer procedures determine who may make each decision.",
+    "ariaLabel": "Three operations management steps and three technician documentation steps connected by shared site records",
+    "leftZoneTitle": "Operations coordination",
+    "leftSteps": [
+      {
+        "title": "Frame the site question",
+        "detail": "Identify the reporting period, affected assets, people responsible for the records and any relevant deadlines. A portfolio summary may start a question, but it does not establish the condition of an individual turbine."
+      },
+      {
+        "title": "Coordinate the evidence",
+        "detail": "Bring together the asset list, maintenance schedules, performance reports and team availability. Ask the appropriate people to interpret their own records instead of treating an incomplete summary as a completed service result."
+      },
+      {
+        "title": "Track the handoff",
+        "detail": "Record open questions, the responsible reviewer and the follow-up date using the employer's process. A scheduled review or available crew is not itself evidence that a technical issue has been resolved."
+      }
+    ],
+    "centerZoneTitle": "Shared site record",
+    "upperBridge": {
+      "title": "Information passed",
+      "line1": "Asset identity, work assignment, reporting period and record status",
+      "line2": "A scheduled check is not a completed result"
+    },
+    "lowerBridge": {
+      "title": "Questions returned",
+      "line1": "Missing observations, documentation and responsible reviewers",
+      "line2": "Actual operating approval remains with the designated authority"
+    },
+    "rightZoneTitle": "Technician record",
+    "rightSteps": [
+      {
+        "title": "Understand the assignment",
+        "detail": "Identify the turbine, the work assignment and the information supplied by the employer. The details of practical work depend on the equipment, training, site procedures and authorization."
+      },
+      {
+        "title": "Document the work",
+        "detail": "The role can include recording observations and completed work against the assigned record. A missing value or ambiguous entry should remain a question for the responsible team, not be replaced with an assumption."
+      },
+      {
+        "title": "Return the record",
+        "detail": "Communicate the documented result and any unresolved information through the employer's handoff process. A service record, a proposed follow-up and a final operating decision are separate things."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the titles",
+    "summary": "One role centers on coordination across people and assets; the other centers on assigned turbine service. A particular employer can combine responsibilities, so examine the position rather than relying on the title alone.",
+    "roleAColumn": "Operations manager",
+    "roleBColumn": "Wind turbine technician",
+    "expandButtonLabel": "Show 4 more rows: entry, conditions, pay and handoff",
+    "collapseButtonLabel": "Hide 4 rows: entry, conditions, pay and handoff",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "An operating plan, maintenance schedule, team coordination record or performance report. The manager may also monitor budgets and contractor commitments.",
+        "roleB": "A service record associated with assigned turbine work, including the equipment condition and completed work recorded under the employer's procedures.",
+        "defaultVisible": true
+      },
+      {
+        "id": "question",
+        "dimension": "First question",
+        "roleA": "Which people, records, contractor commitments and reporting deadlines must be coordinated before the issue can be reviewed?",
+        "roleB": "Which turbine and assignment does the record concern, what information is available, and what should be documented or referred?",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and working materials",
+        "roleA": "SCADA reports, asset lists, work schedules, maintenance records and budgets can support a site or portfolio review. Access and systems depend on the employer.",
+        "roleB": "One Clearway technician posting names hand tools, electrical test equipment and technical drawings in mechanical, hydraulic and electrical maintenance. Work orders and service records document assigned work; the employer determines the training and scope.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Decision and review",
+        "roleA": "Coordinates people and decisions within delegated authority. A manager's title does not automatically grant engineering signoff or settle every technical question.",
+        "roleB": "Documents and communicates assigned work within training and employer procedures. A planned recheck is not a result or permission to return equipment to operation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and transition",
+        "roleA": "A published wind-site manager position requests seven years in wind or power generation and three years managing employees, contractors and projects, with a four-year degree preferred. Other employers set their own requirements.",
+        "roleB": "BLS identifies a postsecondary nondegree award and long-term on-the-job training as typical preparation. One employer advertises a paid trainee level as well as several technician levels.",
+        "defaultVisible": false
+      },
+      {
+        "id": "conditions",
+        "dimension": "Environment and tradeoffs",
+        "roleA": "Staffing gaps, budgets, contractors and reporting deadlines can compete for attention. One manager posting also lists climbing and 24/7 outage response, so the role should not be assumed to be office-only.",
+        "roleB": "The occupation can involve outdoor work, heights and confined spaces. Weather, travel and physical demands can affect the workday; ask for the actual schedule, training and support before accepting a position.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay",
+        "dimension": "Pay context",
+        "roleA": "The 2025 national median of $141,900 is for Managers, All Other, a broad employee group that includes many jobs outside wind operations.",
+        "roleB": "The 2025 national median of $64,120 is for Wind Turbine Service Technicians. It describes an occupation-wide wage distribution, not a guaranteed starting offer.",
+        "defaultVisible": false
+      },
+      {
+        "id": "handoff",
+        "dimension": "When a record is incomplete",
+        "roleA": "Identify the record owner, coordinate the review and keep the unresolved question visible to the relevant team.",
+        "roleB": "Record the missing information and communicate it through the assigned process. Do not turn an absent result into a finding or approval.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and the limits of authority",
+    "summary": "National wage estimates, employer offers, project permissions and individual qualifications answer different questions. Compare them separately before choosing a route.",
+    "salaryHeading": "Read the wage ranges in context",
+    "salaryBody": "In May 2025, the annual 10th, 25th, 50th, 75th and 90th percentile wages for Managers, All Other were $74,300, $102,880, $141,900, $186,300 and $238,270. The corresponding figures for Wind Turbine Service Technicians were $49,230, $58,840, $64,120, $78,010 and $92,460. The distributions overlap: the technician occupation's 75th percentile exceeds the broad manager group's 10th percentile. O*NET uses Managers, All Other for wind energy operations managers, but that group includes many occupations outside wind. Percentiles describe the distribution of employee wages; they are not starting salaries, experience levels or promotion guarantees. OEWS excludes self-employment income, overtime premium and employer benefit costs.\n\nA written offer can have a different structure. Clearway advertises a Texas wind technician trainee range of $41,600–$49,920 annually, with ranges of $45,000–$66,000 for level I, $52,000–$74,000 for level II and $63,000–$90,000 for level III. Its separate Langford wind-site manager posting lists a $120,000–$145,000 annual U.S. salary range and eligibility for a performance-based annual cash bonus. The manager example requests at least seven years in wind or power generation and three years managing people, contractors and projects. These are individual employer examples, not wind-wide averages or evidence that the positions will remain open.\n\nCompare guaranteed base pay and expected hours first. Then list written overtime or on-call terms, travel or per diem, bonus conditions, health coverage and retirement benefits separately. For the technician route, include net training costs after grants, borrowing and interest, and the date paid training begins. For a management route, include the earnings and experience gained before the management offer, as well as any further study costs. A five-year comparison needs your own timeline and credible offers; neither the national percentiles nor these different-level advertisements can establish which route will leave a particular person ahead.",
+    "certs": [
+      {
+        "name": "Technician training and industry credentials",
+        "officialScope": "BLS identifies a postsecondary nondegree award and long-term on-the-job training as typical preparation for wind turbine service technicians. The cited Clearway posting advertises a trainee level with direct supervision and several further technician levels. Global Wind Organisation publishes Basic Safety Training, with modules including first aid and working at height, for wind-industry training providers.",
+        "workplaceBoundary": "Typical preparation is not a universal license requirement. Training, assigned duties, physical demands and qualification rules depend on the employer, the work and the jurisdiction. The GWO standard is an industry training framework, not a universal U.S. personal license or proof of authorization for a specific task.",
+        "verificationTips": "Ask which training is paid, how progression is assessed, and whether the specific work requires a trade license or another qualification in the relevant state. Ask whether the employer accepts or requires particular GWO modules, who provides them and who pays.",
+        "officialLinks": [
+          {
+            "label": "BLS: Wind turbine technicians",
+            "href": "https://www.bls.gov/ooh/installation-maintenance-and-repair/wind-turbine-technicians.htm"
+          },
+          {
+            "label": "Clearway: Wind Technician",
+            "href": "https://job-boards.greenhouse.io/clearwayjobs/jobs/5216459007"
+          },
+          {
+            "label": "Global Wind Organisation: Basic Safety Training",
+            "href": "https://www.globalwindsafety.org/standards/basic-safety-training-standard"
+          }
+        ]
+      },
+      {
+        "name": "California wind projects and professional engineering",
+        "officialScope": "California identifies cities, counties and sometimes federal agencies as wind-project lead agencies depending on jurisdiction. Wildlife permissions may also matter, and eligible renewable projects may use the CEC opt-in certification path. California reserves professional-engineer seals to licensed engineers.",
+        "workplaceBoundary": "A project approval is not an individual work credential, and a professional engineering seal is not the same as a technician's employer training. The job title alone does not establish every qualification required for every task.",
+        "verificationTips": "Check the project location, lead agency, relevant trade and employment requirements, and the discipline and document if engineering signoff is involved.",
+        "officialLinks": [
+          {
+            "label": "California wind development permitting FAQ",
+            "href": "https://www.energy.ca.gov/data-reports/reports/reducing-impacts-birds-bats-wind-energy/frequently-asked-questions-about"
+          },
+          {
+            "label": "California power plant licensing",
+            "href": "https://www.energy.ca.gov/programs-and-topics/topics/power-plants/power-plant-licensing"
+          },
+          {
+            "label": "California Professional Engineers Act",
+            "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf#page=9"
+          }
+        ]
+      },
+      {
+        "name": "Texas interconnection and engineering responsibility",
+        "officialScope": "ERCOT describes interconnection and resource-registration processes for applicable generation resources. Texas engineering law addresses sealing covered documents and provides exemptions that depend on the activity and circumstances.",
+        "workplaceBoundary": "ERCOT registration is not proof that every project permit has been obtained. Neither a manager nor technician title alone grants engineering signing authority or settles a separate trade-license question.",
+        "verificationTips": "Identify the project, connection, actual work and responsible engineer. Check the applicable trade authority and employer before concluding whether a specific technician assignment requires an individual license.",
+        "officialLinks": [
+          {
+            "label": "ERCOT resource integration",
+            "href": "https://www.ercot.com/services/rq/integration/"
+          },
+          {
+            "label": "ERCOT resource entities",
+            "href": "https://www.ercot.com/services/rq/re"
+          },
+          {
+            "label": "Texas engineering acts and rules",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf#page=26"
+          },
+          {
+            "label": "Texas engineering board exemptions",
+            "href": "https://pels.texas.gov/exemptions.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions to take to an employer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay",
+        "question": "What are the guaranteed base pay, expected hours, overtime or on-call terms, travel pay, bonus conditions and benefits?"
+      },
+      {
+        "label": "Assignment",
+        "question": "Would I coordinate one site or several, or work on an assigned turbine? What records would I be expected to produce?"
+      },
+      {
+        "label": "Conditions",
+        "question": "What are the actual requirements for travel, height, confined spaces, physical work and out-of-hours availability?"
+      },
+      {
+        "label": "Training and authority",
+        "question": "Which training is paid, who reviews my work, and which decisions require another person's authorization?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: one report, two perspectives",
+    "summary": "Choose one track and use a historical public report on paper. Do not access a turbine, handle equipment, contact a site, make an operating decision or infer a fault.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public report: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "What the report says: ",
+    "factSummarySegments": [
+      {
+        "text": "TransAlta's 2024 Integrated Report, printed page M7 and PDF page 146, reports performance for a combined wind-and-solar segment. The figures cover a portfolio, not an individual turbine service record."
+      },
+      {
+        "text": "In 2024 actual production was 5,949 GWh, long-term average generation was 6,876 GWh, and reported availability was 93.4%. In 2023 the corresponding figures were 4,243 GWh, 5,127 GWh and 86.9%."
+      },
+      {
+        "text": "The company describes additions to the asset mix. The table does not identify a particular turbine fault, a named approver or a decision to change equipment."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "TransAlta 2024 Integrated Report, operating performance",
+        "href": "https://www.energy.gov/documents/motion-intervene-motion-clarification-and-request-rehearing-and-stay-public-interest-7#page=146",
+        "note": "Historical combined wind-and-solar segment; printed page M7."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: operations management",
+      "instruction": "Calculate the change in availability in percentage points and the change in actual generation in GWh from 2023 to 2024. Name two records or contacts to coordinate for review and one decision the table cannot authorize."
+    },
+    "taskB": {
+      "title": "Track B: technician record",
+      "instruction": "Calculate the 2024 difference between actual production and long-term average generation in GWh, and actual production as a percentage of that average. Name two pieces of a turbine-specific record needed to describe an individual unit and state what the table cannot establish."
+    },
+    "rubricTitle": "Check your selected track",
+    "rubricHeading": "Two common checks and two track checks",
+    "rubricPassRule": "Choose one track and meet both common checks plus both checks for that track.",
+    "rubricItems": [
+      "Common: use the correct years, units and denominators.",
+      "Common: identify the combined portfolio scope and avoid inventing a cause or approval.",
+      "Track A: show the availability change in percentage points and the production change in GWh.",
+      "Track A: identify two records or contacts and state a decision the table cannot authorize.",
+      "Track B: show the 2024 GWh gap and actual production as a percentage of the long-term average.",
+      "Track B: identify two turbine-specific record items and state what the portfolio table cannot establish."
+    ],
+    "sampleAnswerALabel": "Manager example: ",
+    "sampleAnswerA": "Availability rose by 93.4 − 86.9 = 6.5 percentage points, and actual production rose by 5,949 − 4,243 = 1,706 GWh. I would coordinate the reporting team's asset list and the relevant maintenance records, then ask an authorized technical reviewer how the changing portfolio affects the comparison. The figures combine wind and solar; they do not identify a particular turbine or establish the cause of the change. The table cannot authorize a restart or equipment change, and a review date would not substitute for the facility's decision process.",
+    "sampleAnswerBLabel": "Technician example: ",
+    "sampleAnswerB": "The 2024 gap is 6,876 − 5,949 = 927 GWh. Actual production was 5,949 ÷ 6,876 × 100 = 86.5%, or 87% rounded. To describe one turbine I would need its asset identifier and its dated service or inspection observations. The report combines wind and solar across a changing portfolio, so it cannot show a particular machine's defect, completed work or readiness. I would document the missing evidence for the responsible team instead of inventing a fault, a completed check or an approval."
+  },
+  "incident": {
+    "title": "A portfolio figure reaches a site review",
+    "summary": "A published annual report supplies the figures. The two contributions below illustrate a paper review; the report does not identify the people responsible for an actual site decision.",
+    "triggerLabel": "Public report: ",
+    "triggerBody": "TransAlta reports 2024 wind-and-solar production of 5,949 GWh against 6,876 GWh of long-term average generation, with segment availability of 93.4%.",
+    "triggerCaveat": "These are combined portfolio figures. They do not establish that a particular turbine was unavailable, that a service task occurred or that anyone approved an operating change.",
+    "rows": [
+      {
+        "stage": "Define the management question",
+        "roleLabel": "Operations manager",
+        "tone": "roleA",
+        "verifiedFacts": "The report gives segment-level production, a long-term average and availability for 2024 and 2023.",
+        "openGaps": "The table does not attribute the difference to a particular site, unit or cause.",
+        "actionAndApproval": "For a paper handoff, identify the reporting owner and the asset and maintenance records needed for a review. Do not treat a meeting date as a technical conclusion."
+      },
+      {
+        "stage": "Identify the missing unit record",
+        "roleLabel": "Wind turbine technician",
+        "tone": "roleB",
+        "verifiedFacts": "The public table contains no individual turbine service entry.",
+        "openGaps": "An asset identifier, dated observations and any completed service record are not supplied by this table.",
+        "actionAndApproval": "For the paper exercise, identify the missing record and refer the question to the responsible team. Do not assert a defect or completed work."
+      },
+      {
+        "stage": "Return the shared record",
+        "roleLabel": "Shared handoff",
+        "tone": "roleA",
+        "verifiedFacts": "The segment combines wind and solar and the company describes a changing asset mix.",
+        "openGaps": "The public table does not name an authorized decision-maker or supply site-specific acceptance criteria.",
+        "actionAndApproval": "Keep the calculations and unanswered questions together. Any actual technical or operational decision belongs to the organization and its authorized personnel."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Paper handoff complete",
+    "recoveryAcceptanceCriteria": "The handoff preserves the reporting period, units and combined segment scope, distinguishes production from availability, and leaves the cause and any approval unknown.",
+    "defenseLayerNote": "The published report supports the stated portfolio figures, not the outcome of an individual turbine investigation or a return-to-service decision."
+  },
+  "checklist": {
+    "title": "Compare the work and conditions separately",
+    "summary": "Use these prompts to prepare questions. They are not a score, a physical assessment or a hiring recommendation.",
+    "skillsHeading": "Work to explore",
+    "skillsOptions": [
+      {
+        "id": "manager-records",
+        "track": "roleA",
+        "label": "Coordinate site records",
+        "summary": "You want to bring performance reports, maintenance schedules and responsible people together without treating an aggregate figure as a completed work order.",
+        "interviewQuestions": [
+          "Which reports and teams would I coordinate, and who can interpret each record?"
+        ]
+      },
+      {
+        "id": "manager-priorities",
+        "track": "roleA",
+        "label": "Track competing priorities",
+        "summary": "You are interested in staffing, contractor commitments, budget questions and review deadlines, while keeping technical decisions with the appropriate authority.",
+        "interviewQuestions": [
+          "How are priorities assigned when staffing, service windows and reporting deadlines compete?"
+        ]
+      },
+      {
+        "id": "technician-record",
+        "track": "roleB",
+        "label": "Maintain a traceable record",
+        "summary": "You want to connect an assigned turbine, dated observations and completed work to the correct service record.",
+        "interviewQuestions": [
+          "What documentation does a technician produce, and who reviews it?"
+        ]
+      },
+      {
+        "id": "technician-learning",
+        "track": "roleB",
+        "label": "Learn equipment-specific work",
+        "summary": "You are willing to build the technical knowledge and practical qualifications required by the employer before taking on assigned responsibilities.",
+        "interviewQuestions": [
+          "What training is paid, how is progress evaluated, and how are assignments supervised?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to consider separately",
+    "conditionsOptions": [
+      {
+        "id": "manager-interruptions",
+        "label": "Coordination and interruptions",
+        "summary": "A site manager may need to balance contractor questions, staffing, budget commitments and performance reporting.",
+        "interviewQuestions": [
+          "What support is available when several site priorities need attention at once?"
+        ]
+      },
+      {
+        "id": "technician-environment",
+        "label": "Physical work environment",
+        "summary": "Wind turbine service can involve outdoor conditions, heights and confined spaces. The physical demands of the actual job should be stated by the employer.",
+        "interviewQuestions": [
+          "What are the physical requirements, travel expectations and training arrangements for this position?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "label": "Schedule and travel",
+        "summary": "Travel, site assignments and out-of-hours expectations vary. One published manager example includes 24/7 outage response and climbing.",
+        "interviewQuestions": [
+          "How are on-call coverage, travel time and any associated pay handled in writing?"
+        ]
+      },
+      {
+        "id": "preparation-cost",
+        "label": "Preparation and earnings",
+        "summary": "Compare net tuition, borrowing, paid training and the experience required for a management position over the same period.",
+        "interviewQuestions": [
+          "Which qualifications are required before starting, and what training or advancement costs does the employer cover?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would a successful first assignment produce, and who reviews it?",
+      "Which decisions belong to this role and which must be referred to another person?"
+    ],
+    "crossTrackNote": "Technician experience can be relevant to a management application, while some managers retain technical duties. The target employer's requirements, work conditions and decision authority still need to be checked.",
+    "offlinePrintHint": "Save or print these questions and record the employer's answers beside the job description."
+  },
+  "tools": {
+    "title": "Choose the next tool for your question",
+    "summary": "Choose the entry that fits your decision. You do not need to complete two assessments in sequence.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Holland 60",
+        "tone": "neutral",
+        "title": "Start with work interests",
+        "description": "Explore the activities you may want to learn more about.",
+        "purposeHint": "Useful when you have not chosen a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "Career 94",
+        "tone": "accent",
+        "title": "Consider work-style conditions",
+        "description": "Explore work preferences alongside the actual conditions and requirements of a position.",
+        "purposeHint": "Useful when the working environment is your main question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career comparison",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Put another pair of occupations side by side to clarify their outputs and responsibilities.",
+        "purposeHint": "Useful when you already have two alternatives.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Interest worksheet",
+        "tone": "roleB",
+        "title": "Record your next questions",
+        "description": "Turn what you learned into a short list of questions and actions.",
+        "purposeHint": "Useful before an interview or further research.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual profiles",
+    "profileLinks": [
+      {
+        "label": "Wind Energy Operations Managers",
+        "href": "/en/career/jobs/wind-energy-operations-managers"
+      },
+      {
+        "label": "Wind Turbine Service Technicians",
+        "href": "/en/career/jobs/wind-turbine-service-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between these roles?",
+      "answer": "A wind operations manager coordinates site performance, people, schedules and resources; a wind turbine technician focuses on assigned equipment service and its records. Employers can combine duties. Ask what each job produces and who reviews and approves the work."
+    },
+    {
+      "id": "pay-structure",
+      "question": "Which role pays more, and how should I compare offers?",
+      "answer": "The broad management group has a higher national median, but its distribution includes many jobs outside wind and overlaps the technician distribution. Compare written base pay and expected hours, overtime or on-call terms, travel or per diem, bonus conditions and benefits. Clearway's technician sample lists a $41,600–$49,920 trainee range and higher ranges for levels I–III; its separate site-manager example lists $120,000–$145,000 plus possible bonus. The roles require different experience, so these postings do not establish a controlled comparison or predict your pay. Ask how the employer assigns grade based on experience, the scope of responsibility and review duties. Compare offers in the same labor market at similar levels and annual paid hours. If a position offers only repetitive data copying without context, feedback or a way to develop skills, ask what learning and advancement it provides."
+    },
+    {
+      "id": "entry",
+      "question": "Do I need a degree to become a wind technician?",
+      "answer": "BLS identifies a postsecondary nondegree award and long-term on-the-job training as typical preparation. One employer also advertises a paid trainee level. Check the qualifications, training terms and physical requirements of the specific position rather than assuming every employer uses the same entry route."
+    },
+    {
+      "id": "transition",
+      "question": "Can a technician become an operations manager?",
+      "answer": "Technician experience can be relevant, but a management position may also require leadership, contractor coordination and financial responsibilities. The cited Clearway manager example requests seven years in wind or power generation and three years managing employees, contractors and projects. Ask how the target employer recognizes your experience and what additional preparation is expected."
+    },
+    {
+      "id": "conditions",
+      "question": "Does a wind operations manager always work in an office?",
+      "answer": "No. The cited Langford wind-site manager posting combines budgets, personnel and performance reporting with technical field duties, climbing and 24/7 outage response. This is one employer's example; ask for the particular job's travel, physical and schedule requirements."
+    },
+    {
+      "id": "licensing",
+      "question": "Does a wind-project permit qualify someone to work as a technician?",
+      "answer": "No. A project permission, a grid interconnection, an individual trade credential and employer training answer different questions. California project review depends on the lead agency and project; ERCOT interconnection processes apply to relevant Texas resources. Check the specific work, jurisdiction and employer for individual qualification requirements."
+    },
+    {
+      "id": "ai",
+      "question": "How can AI assist this work in 2026, and where is the boundary?",
+      "answer": "IBM describes Maximo Renewables as using asset data and models to help identify underperformance and suggest work; its June 2026 documentation describes comparing up to four wind turbines with wind-speed filtering and trend views. Microsoft describes Copilot in Excel as a way to analyze table data and advises users to verify AI output. These vendor descriptions do not prove that a particular employer uses either product or that an alert identifies the correct cause. Personnel still need to check records and route technical or operating decisions through the organization's actual authority."
+    },
+    {
+      "id": "approval",
+      "question": "Does scheduling a recheck mean a turbine can restart?",
+      "answer": "No. Scheduling documents a planned activity, not its result or an operating approval. The facility's actual completion criteria and designated decision-maker govern the next step; the portfolio report used here does not identify either."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation-and-wages",
+      "title": "Occupation profiles and national wage data",
+      "links": [
+        {
+          "label": "O*NET: Wind Energy Operations Managers",
+          "href": "https://www.onetonline.org/link/summary/11-9199.09",
+          "note": "Occupational tasks and context; an employer can combine management and field responsibilities."
+        },
+        {
+          "label": "O*NET: Wind Turbine Service Technicians",
+          "href": "https://www.onetonline.org/link/summary/49-9081.00",
+          "note": "Occupational tasks and context; actual assignments depend on the employer."
+        },
+        {
+          "label": "O*NET: Wind operations manager national wages",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.09",
+          "note": "May 2025 BLS percentiles for Managers, All Other, a broader employee group."
+        },
+        {
+          "label": "O*NET: Wind turbine technician national wages",
+          "href": "https://www.onetonline.org/link/localwages/49-9081.00",
+          "note": "May 2025 BLS percentiles for Wind Turbine Service Technicians."
+        },
+        {
+          "label": "BLS: Wind turbine technicians",
+          "href": "https://www.bls.gov/ooh/installation-maintenance-and-repair/wind-turbine-technicians.htm",
+          "note": "Typical preparation and occupational working environment."
+        },
+        {
+          "label": "BLS: OEWS frequently asked questions",
+          "href": "https://www.bls.gov/oes/oes_ques.htm",
+          "note": "Occupational wage concepts and survey limitations."
+        }
+      ]
+    },
+    {
+      "id": "report-and-rules",
+      "title": "Performance report and state boundaries",
+      "links": [
+        {
+          "label": "TransAlta 2024 Integrated Report",
+          "href": "https://www.energy.gov/documents/motion-intervene-motion-clarification-and-request-rehearing-and-stay-public-interest-7#page=146",
+          "note": "Printed page M7: historical combined wind-and-solar production, long-term average and availability."
+        },
+        {
+          "label": "California wind development permitting FAQ",
+          "href": "https://www.energy.ca.gov/data-reports/reports/reducing-impacts-birds-bats-wind-energy/frequently-asked-questions-about",
+          "note": "Project lead agencies and potential wildlife-permit considerations."
+        },
+        {
+          "label": "California power plant licensing",
+          "href": "https://www.energy.ca.gov/programs-and-topics/topics/power-plants/power-plant-licensing",
+          "note": "CEC licensing and eligible renewable-project opt-in certification."
+        },
+        {
+          "label": "California Professional Engineers Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf#page=9",
+          "note": "Professional engineering titles, practice and seal boundaries; not a general technician credential."
+        },
+        {
+          "label": "Texas engineering acts and rules",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf#page=26",
+          "note": "Engineering seal requirements and specified exemptions."
+        },
+        {
+          "label": "Texas engineering board exemptions",
+          "href": "https://pels.texas.gov/exemptions.html",
+          "note": "Fact-specific exemptions, not a blanket exemption for every wind facility."
+        },
+        {
+          "label": "ERCOT resource integration",
+          "href": "https://www.ercot.com/services/rq/integration/",
+          "note": "Interconnection process and applicability for ERCOT resources."
+        },
+        {
+          "label": "ERCOT resource entities",
+          "href": "https://www.ercot.com/services/rq/re",
+          "note": "Resource entity and asset registration information."
+        }
+      ]
+    },
+    {
+      "id": "employers",
+      "title": "Public employer examples",
+      "links": [
+        {
+          "label": "Clearway: Plant Manager",
+          "href": "https://job-boards.greenhouse.io/clearwayjobs/jobs/5259115007",
+          "note": "Langford wind-site manager duties, salary range and experience; posting status can change."
+        },
+        {
+          "label": "Clearway: Wind Technician",
+          "href": "https://job-boards.greenhouse.io/clearwayjobs/jobs/5216459007",
+          "note": "Texas trainee and technician-level pay ranges and employer-specific responsibilities."
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "title": "Software workflow references",
+      "links": [
+        {
+          "label": "IBM: Maximo Renewables updates",
+          "href": "https://www.ibm.com/docs/en/maximo-renewables?topic=whats-new",
+          "note": "June 2026 vendor documentation describes wind-turbine comparison and filtering."
+        },
+        {
+          "label": "IBM: Maximo Renewables",
+          "href": "https://www.ibm.com/products/maximo/renewables",
+          "note": "Vendor description of asset analytics and work suggestions; not evidence of adoption by a particular employer."
+        },
+        {
+          "label": "Microsoft: Get direct answers to data analysis questions",
+          "href": "https://support.microsoft.com/en-us/excel/get-direct-answers-to-your-data-analysis-questions",
+          "note": "Vendor description of Copilot in Excel analysis and displayed code."
+        },
+        {
+          "label": "Microsoft: Get data insights with Copilot in Excel",
+          "href": "https://support.microsoft.com/en-gb/excel/copilot/data-insights-with-copilot-in-excel",
+          "note": "Vendor guidance to review and verify AI-generated content."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Make two records-focused wind career samples",
+    "summary": "Pick a track and create four separate paper artifacts from public records. Practice only: do not visit a site, operate equipment, perform maintenance, infer a defect or authorize a restart. Names and assignments are simulated where the public source does not identify them.",
+    "tracks": [
+      {
+        "id": "manager",
+        "title": "Track A: operations coordination",
+        "badge": "Site management",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the DOE site/plant manager career map at https://www.energy.gov/cmei/systems/career-map-siteplant-manager. Organize a one-page map showing three distinct responsibilities: people, performance reporting and contractors or budget. Check that each is tied to the public role description and that no actual approval authority is invented."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the Border Wind Farm monthly record at https://puc.sd.gov/commission/dockets/electric/2024/EL24-029/Attach14A.pdf#page=2 to prepare a short January–February 2023 briefing. Include net energy, capacity factor and availability EAF with the stated kWh or percent units. Check: identify the two different months and avoid saying the table shows a fault."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a simulated agenda for reviewing the historical data at https://puc.sd.gov/commission/dockets/electric/2024/EL24-029/Attach14A.pdf#page=2. For three different information owners, write a record request and an open question. Check: leave real names unknown, distinguish a proposed meeting from a completed investigation, and avoid equipment procedures."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a cross-source decision brief using the Border wind record at https://puc.sd.gov/commission/dockets/electric/2024/EL24-029/Attach14A.pdf#page=2 and TransAlta combined wind-and-solar segment table at https://www.energy.gov/documents/motion-intervene-motion-clarification-and-request-rehearing-and-stay-public-interest-7#page=146. Check: label the different organizations, periods and scopes; separate what is known from a question for an authorized reviewer, and do not claim either report authorizes a restart."
+          }
+        ]
+      },
+      {
+        "id": "technician",
+        "title": "Track B: service documentation",
+        "badge": "Technician records",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "From the public Clearway technician description at https://job-boards.greenhouse.io/clearwayjobs/jobs/5216459007, create a role-and-training fact sheet. Record three kinds of work or equipment named by the employer and mark training and supervision as employer-specific. Check: cite the posting and do not convert a job description into a how-to procedure."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the public OpenOA example archive at https://raw.githubusercontent.com/NatLabRockies/OpenOA/main/examples/data/la_haute_borne.zip: in la-haute-borne-data-2014-2015.csv, locate the first entries for R80736 and R80721 at 2014-01-01 01:00 +01:00. Build a dated observation table with the asset IDs, P_avg and Ws_avg. Check: the first row reports 642.78003 and about 7.12, the second 441.06 and about 6.39; SCADA_data_description.csv defines P as active power in kW and Ws as wind speed in m/s. These are historical French-farm readings, not maintenance results."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use those same two OpenOA rows from https://raw.githubusercontent.com/NatLabRockies/OpenOA/main/examples/data/la_haute_borne.zip to make a paper service-information handoff: preserve the source, timestamp, asset ID, active power and wind speed, then add fields for a dated inspection and responsible reviewer as unknown. Check: do not copy one asset’s value onto the other, label missing service information unknown and do not infer a defect or completed repair."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a short record-quality note for an imagined employer using the OpenOA archive at https://raw.githubusercontent.com/NatLabRockies/OpenOA/main/examples/data/la_haute_borne.zip and OSHA’s wind-energy electrical page at https://www.osha.gov/green-jobs/wind-energy/electrical. Explain why measured power and wind speed do not establish equipment condition, request two missing records and ask how the employer handles required training. Check: cite the data dictionary and page; give no equipment steps, diagnosis or operating approval."
+          }
+        ]
+      }
+    ]
+  }
+}

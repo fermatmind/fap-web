@@ -1,0 +1,580 @@
+{
+  "pairId": "electrical-engineers-vs-validation-engineers",
+  "locale": "zh-TW",
+  "title": "電機工程師 vs 驗證與確效工程師：設計附件升版，舊型式報告能證明什麼",
+  "description": "用合成型號變更卷，比較電機工程師的設計依據與驗證確效工程師對判據、範圍和外部登錄的查核。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "V30 的現有設計附件是 D2，手上的型式試驗報告標示 D1，尚未有證據能證明 D2 已在其涵蓋範圍。電機工程師說明 D1 到 D2 到底改了哪些條件，驗證與確效工程師用判據和原報告框出還缺的證明。想做設計題，可從電機看改版責任；想以證據決定產品結論該寫多遠，可看驗證確效。兩端核過的文件供申請人準備，適用商品的登錄結果由檢驗機關或受託驗證機構審查。",
+    "roleA": {
+      "badgeTitle": "電機工程師",
+      "riasecLabel": "何倫 RIC",
+      "aliases": "電氣設計工程師、產品電機工程師",
+      "keywords": "設計附件、工程變更、型號配置"
+    },
+    "roleB": {
+      "badgeTitle": "驗證與確效工程師",
+      "riasecLabel": "何倫 ICR",
+      "aliases": "驗證工程師、確效工程師、測試驗證工程師",
+      "keywords": "需求矩陣、型式試驗報告、證據覆蓋"
+    },
+    "interviewBoundaryTitle": "以設計變更卷問試驗與登錄",
+    "interviewBoundaryQuestions": [
+      "設計提出 D2 時，誰核變更與不同型號的適用？",
+      "驗證可核哪些報告和型式？申請人、試驗室及驗證機關各有什麼工作？"
+    ],
+    "riasecBoundaryNote": "電機為何倫 RIC，驗證與確效為 ICR。可從形成一種設計決策或追驗條件、保存可重做的證據來比較興趣。是否有設計權、出報告的責任和送審頻率請查職缺。"
+  },
+  "topology": {
+    "title": "變更卷只有一份，兩種結論各用其證據",
+    "summary": "設計提 D2 的條件和影響，驗證再核 D1 的證明是否符合適用要求。外部登錄依適用公告和正式程序。",
+    "ariaLabel": "電機工程師與驗證與確效工程師交接",
+    "leftZoneTitle": "電機工程師",
+    "leftSteps": [
+      {
+        "title": "對圖說與產品配置",
+        "detail": "讀變更說明、BOM 或電氣附件的版次。將會影響補件與仍須查證的欄留原來源。"
+      },
+      {
+        "title": "提可覆核的技術差異",
+        "detail": "說明圖說、產品設定或需求怎樣改，避免聲稱已在舊報告證明。由設計主管核可後交證據。"
+      },
+      {
+        "title": "交設計附件及限制",
+        "detail": "承辦給驗證可用的原始資料和未有結論的條件，留核件者及日期。"
+      }
+    ],
+    "rightZoneTitle": "驗證與確效工程師",
+    "rightSteps": [
+      {
+        "title": "把型式試驗報告對到配置",
+        "detail": "由報告的範圍、版次、型號與適用判據建立需求矩陣。D1 報告與 D2 附件須各自辨識。"
+      },
+      {
+        "title": "形成缺口與辦理建議",
+        "detail": "列不確定的覆蓋、要追的原出具方與批准權限，驗證主管核清冊，驗證承辦送申請窗口。"
+      },
+      {
+        "title": "把內部核閱與核發分開",
+        "detail": "檢驗機關或受託驗證機構按適用資料審查。見正式核發才更新外部證書狀態。"
+      }
+    ],
+    "centerZoneTitle": "V30 型號變更卷",
+    "upperBridge": {
+      "title": "設計交驗證",
+      "line1": "交 D2 變更說明和原版參照。",
+      "line2": "保留待覆核的影響。"
+    },
+    "lowerBridge": {
+      "title": "驗證交申請",
+      "line1": "交 D1 報告覆蓋範圍及缺件。",
+      "line2": "申請人負責備文件，核發由有權單位。"
+    }
+  },
+  "matrix": {
+    "title": "設計改了什麼，驗證證據已涵蓋什麼",
+    "summary": "本頁以電氣商品的資料比對為例。驗證與確效職業也有其他產業和用途，依法驗證登錄只用在適用公告及評鑑程序的商品。",
+    "roleAColumn": "電機工程師",
+    "roleBColumn": "驗證與確效工程師",
+    "expandButtonLabel": "展開其餘 2 列",
+    "collapseButtonLabel": "收起 2 列",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "主要交付",
+        "roleA": "電氣設計附件、變更理由和受影響配置的清冊。把工程依據及變更核准附給下一個覆核端。",
+        "roleB": "需求矩陣、判據、適用型式、證據覆蓋、缺口和可用結論。若作外部登錄附件，對照相應模式和機關正式要求。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "主要證據",
+        "roleA": "先看變更單、設計版次和型號配置是否同一組。原圖、更新和臨時稿分開，查設計主管實際核了哪些內容。",
+        "roleB": "看型式試驗報告、技術文件及量產情況。適用時需符合型式聲明書等文件。缺某一版或型號證據時不延伸。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "一線工具",
+        "roleA": "圖說版控、變更單、BOM、配置台帳和會簽圖。面談請雇主說明拿得到原附件，還是只複寫品名資料。",
+        "roleB": "需求矩陣、測試報告索引、證據台帳、符合型式聲明書與缺件表。要求雇主說明權責和怎麼核同一配置。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "批准界線",
+        "roleA": "設計主管核公司變更資料。依法需電機技師簽證的案件另看證書、執業及本人簽署。設計完成後仍查驗證適用。",
+        "roleB": "驗證與確效工程師可核公司判據或準備資料，證書由驗證機關或機構依程序核發。若適用的試驗報告需合資格來源，確認實際要求。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "真實工作代價",
+        "roleA": "近交付仍有工程變更時要回看哪張設計附件未同步，面對截止和他組追問。若希望只管單一附件，先看實際責任群。",
+        "roleB": "新版本資料不齊時，需要維持待證、重新列差或改期。若排斥反覆追報告與被催簽，要問人員資源和返工分工。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "怎樣算完成",
+        "roleA": "圖說和需求已核、理由可追、受影響版次正確。有變更加上待驗證事項和適用條件，再由責任人接。",
+        "roleB": "報告有來源且能對應特定版次、判據及實際文件範圍。內審、申請及核發是不同時間點，要能逐一證明。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "走到另一個職缺前",
+        "roleA": "電機轉驗證可帶工程配置理解，補判據、原報告覆蓋及誰決定使用。作品從一項版本差切入。",
+        "roleB": "驗證轉電機可帶證據追蹤，也要補設計怎樣取假設、寫變更視角與負責相依附件，依法條件另查。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "內部有新版，外部證據還停在舊版",
+    "summary": "V30 讓設計及驗證各看自己能確認的資料。受理或核發都需獨立來源。",
+    "triggerLabel": "觸發情況：",
+    "triggerBody": "14:05 查 V30，同型號有設計附件 D2，原型式試驗報告為 D1。D2 是否受涵蓋、登錄核發都待證。",
+    "triggerCaveat": "只練內部文件與責任。這份練習的商品假設依公告適用驗證登錄，實際產品由相關機關和適用程序認定。",
+    "rows": [
+      {
+        "stage": "查設計改版",
+        "roleLabel": "電機工程師",
+        "tone": "roleA",
+        "verifiedFacts": "D2 已收，D1 報告可見。",
+        "openGaps": "D2 變更影響與能否沿用證據待查。",
+        "actionAndApproval": "14:30 電機承辦問設計原出具者，設計主管核差異說明後，承辦交驗證組。"
+      },
+      {
+        "stage": "追報告可用範圍",
+        "roleLabel": "驗證與確效工程師",
+        "tone": "roleB",
+        "verifiedFacts": "D1 報告只明示原版。",
+        "openGaps": "同型號 D2 是否涵蓋與正式核發仍未證。",
+        "actionAndApproval": "14:30 驗證承辦查報告出具窗口，驗證主管核缺件清冊，承辦交申請窗口。"
+      },
+      {
+        "stage": "分開公司和驗證機構",
+        "roleLabel": "驗證與確效工程師",
+        "tone": "roleB",
+        "verifiedFacts": "兩版與內部回件各能查。",
+        "openGaps": "驗證機關是否核發尚未知。",
+        "actionAndApproval": "保留適用範圍和原證。外部核發需回到有權機關或機構，內部交件先留實際日期。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交接驗收",
+    "recoveryAcceptanceCriteria": "可查 D2、D1、適用與核發的缺口以及 14:30 各自的人。未取到證據先留原狀，回件與外部證書各寫時間。",
+    "defenseLayerNote": "同型號仍可有不同配置或標示，保留變更清冊及公司批准；需要補申請或確認型式結果時，交原有權的查證窗口。"
+  },
+  "payAndCerts": {
+    "title": "電機與驗證工作怎麼比較薪資",
+    "summary": "品質及驗證職務會落不同部門，職類別薪資調查未另列本頁兩者的同條件細列。",
+    "salaryHeading": "臺灣全時受僱所得",
+    "salaryBody": "勞動部兩項平均分別是 114 年 7 月底在職全時受僱者平均經常性月薪（元）及 113 年全年均在職全時受僱者平均全年薪資所得（萬元）。年所得包括符合口徑的績效、年終等非固定收入，與聘書保證年額分看。調查排除政府機關、國小以上公私立學校、兼職與自營。表 3 實體第 30 頁（ODS 28），電機、電子工程師 143,816 人、月 75,649 元、年 140.6 萬元。表 5 電子零組件製造業子欄實體第 65 頁（ODS 27），相同寬組 54,509 人、月 82,498 元、年 184.1 萬元。兩表均無電機單列且沒有足以對讀驗證與確效工程師的單一職類。\n\n電機工程拆底薪、責任津貼、設計與交付考核。驗證工程問底薪、試作支援或外部驗證津貼、證據補齊或交付品質獎金，確認延期、重驗時如何算。\n\n同城同職級同聘型下以聘書保底年薪除以合約全年工時。另計晚班重驗、等外部收件、跨點和現場支援，並把年度獎金等非固定給付分列。",
+    "certs": [
+      {
+        "name": "電機技師證書與簽證",
+        "officialScope": "技師考試及格後請領技師證書。申請執業執照原則須具二年以上服務年資。以檢覈及格或全部、部分科目免試及格取得資格者，不受該年資限制。執業前另須加入該科技師公會。",
+        "workplaceBoundary": "法定技師業務的圖樣及書表由本人或本人監督下完成，並由本人簽署及加蓋執業圖記。公司內部文件另按授權覆核。",
+        "verificationTips": "問是否涉及法定資格、哪種科別與委託範圍，以及有沒有有效執業證明。",
+        "officialLinks": [
+          {
+            "label": "《技師法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030022",
+            "note": "第 5、7–8、13、16、24 條。技師證書、執業執照與年資例外、本人或本人監督完成並簽署蓋章、該科技師公會。"
+          }
+        ]
+      },
+      {
+        "name": "商品驗證登錄的角色",
+        "officialScope": "適用應施檢驗公告及驗證登錄的商品，由申請人依評鑑模式備型式試驗報告、聲明書及適用附件，向檢驗機關或受託商品驗證機構提出。",
+        "workplaceBoundary": "內部驗證與確效工程師查版本、判據與證據。D2 是否納入既有驗證及是否須申請變更，由有權的驗證機關或機構判定。正式核可後，由驗證機關或機構核發 CE-01、CE-03，或由申請人列印電子證書。",
+        "verificationTips": "先查職缺需負責試驗、內部覆核、代備文件或申請正式送件的哪種事。",
+        "officialLinks": [
+          {
+            "label": "《商品驗證登錄辦法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0100039",
+            "note": "第 3 條程序模式，第 4 條由申請人依適用模式備聲明書、型式試驗報告等，以適用公告為限。"
+          },
+          {
+            "label": "《商品檢驗法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0100001",
+            "note": "第 5、6 條看應施檢驗公告及檢驗方式。"
+          },
+          {
+            "label": "標準檢驗局《商品驗證登錄申請作業程序》",
+            "href": "https://www.bsmi.gov.tw/SafetyGIP/wSite/laws/review.jsp?ctNode=1923&lawId=2c9081fe1c884385011c885402660063",
+            "note": "113-02-27 修正後現行全文。第 2 點模式二加三列型式試驗報告、AP-04 及指定技術文件，第 3 點受理，第 4 點核發 CE-01、CE-03 或可列印電子證書。第 11 點第 1 款適用已登錄型式的列舉異動。"
+          },
+          {
+            "label": "標準檢驗局 AP-04 符合型式聲明書",
+            "href": "https://www.bsmi.gov.tw/wSite/public/Attachment/f1709715155107.pdf#page=5",
+            "note": "公開 PDF 實體第 5 頁。可查商品名稱、型式、系列型式和申請人及負責人簽章欄。紙面練習只使用合成資料。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "資格與薪資面談",
+    "interviewChecklistQuestions": [
+      {
+        "label": "拆收入",
+        "question": "底薪、驗證或責任津貼、交付獎金怎麼發？"
+      },
+      {
+        "label": "確認定級",
+        "question": "認列設計、驗收、跨廠或確效經歷到哪？核判據後調薪嗎？"
+      },
+      {
+        "label": "查實務",
+        "question": "能用匿名案分是否只彙表，還能定判據、查原件和管結果？"
+      },
+      {
+        "label": "換算工時",
+        "question": "同條件比保底年薪除合約全年工時、重驗及待件時數。"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "把變更版、原報告和正式證書分三列",
+    "summary": "選想負責的一欄，寫做過的事和找得到的批准。考慮兩種都能學，先用實際職缺決定哪一側更能投入。",
+    "skillsHeading": "你想做的工作",
+    "skillsOptions": [
+      {
+        "id": "option-1",
+        "track": "roleA",
+        "label": "找設計證據的前提",
+        "summary": "對同型號兩版資料，說出改在哪、誰核、如何向驗證講。",
+        "interviewQuestions": [
+          "能接觸原設計及其他專業嗎？"
+        ]
+      },
+      {
+        "id": "option-2",
+        "track": "roleA",
+        "label": "列差異與受影響報告",
+        "summary": "示範設計不合舊報告時怎樣回原軌查出具者。",
+        "interviewQuestions": [
+          "文件誰核並交下一端？"
+        ]
+      },
+      {
+        "id": "option-3",
+        "track": "roleB",
+        "label": "列出驗證範圍",
+        "summary": "用判據查適用版本和證明，未證段分配下一個查證。",
+        "interviewQuestions": [
+          "驗證結論需哪一位審核？"
+        ]
+      },
+      {
+        "id": "option-4",
+        "track": "roleB",
+        "label": "找誰辦核發",
+        "summary": "寫明哪些是內部報告、哪件要由受理單位決定和何時回件。",
+        "interviewQuestions": [
+          "申請人與驗證工程師的界面在哪？"
+        ]
+      }
+    ],
+    "conditionsHeading": "你願意承擔的條件",
+    "conditionsOptions": [
+      {
+        "id": "option-1",
+        "track": "roleA",
+        "label": "願意反覆對版",
+        "summary": "近尾聲有設計變更時願意回原文件找異動，問主管如何護審查時段。",
+        "interviewQuestions": [
+          "一次工程變更要花多少時間？"
+        ]
+      },
+      {
+        "id": "option-2",
+        "track": "roleA",
+        "label": "能承擔公司可變範圍",
+        "summary": "問有多少資料可對外、誰核准設計說法及補件例外。",
+        "interviewQuestions": [
+          "跨公司共用文件怎麼核？"
+        ]
+      },
+      {
+        "id": "option-3",
+        "track": "roleB",
+        "label": "耐心保留證據缺口",
+        "summary": "首次找不到覆蓋時先留確定部分，再建待查與不同版本資料。",
+        "interviewQuestions": [
+          "重驗或改期由誰向各組說明？"
+        ]
+      },
+      {
+        "id": "option-4",
+        "track": "roleB",
+        "label": "接受與外部往返",
+        "summary": "問送件、補件、檢查與核結果分配時間，是否需下班待件。",
+        "interviewQuestions": [
+          "如何排兩項同時審查的文件？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "新版附件與原型式報告不同，誰先抓？",
+      "內部驗證核決與對外機構何時交接？"
+    ],
+    "crossTrackNote": "若職缺兩者都做，請從一件同型號改版拆判斷時間、重驗責任與使用者。",
+    "offlinePrintHint": "留型號、版本、判據、覆蓋、申請責任和核發欄。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘桌面試做｜V30 型號變更卷",
+    "summary": "五分鐘任選一軌，先遮樣答。用同一張合成卷宗做版次和範圍對照。公開資料只看評鑑及申請欄，題內可離線完成。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照的公開原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "《商品驗證登錄辦法》",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0100039",
+        "note": "第 3–4 條可查適用模式、型式試驗報告與聲明書等附件。"
+      },
+      {
+        "label": "標準檢驗局《商品驗證登錄申請作業程序》",
+        "href": "https://www.bsmi.gov.tw/SafetyGIP/wSite/laws/review.jsp?ctNode=1923&lawId=2c9081fe1c884385011c885402660063",
+        "note": "113-02-27 現行版。第 2 點看文件，第 3、4 點分開受理與核發，第 11 點第 1 款查既有型式異動。V30 的附件與狀態為合成。"
+      }
+    ],
+    "factSummaryHeading": "紙面題目：",
+    "factSummary": "14:05 的 V30 為假設適用驗證登錄的同一型號，收到設計 D2，型式試驗報告指 D1。D2 涵蓋及正式核發均待證。\n\n14:30 電機承辦問設計原出具者，設計主管核差異說明，承辦交驗證組。\n\n14:30 驗證承辦問報告出具窗口，驗證主管核缺件清冊，承辦交申請窗口。硬填證書或變更狀態不得分。",
+    "taskA": {
+      "title": "A 軌寫設計版次交接",
+      "instruction": "留兩份原版與兩個未知，指出 14:30 誰查、誰核、誰交驗證。"
+    },
+    "taskB": {
+      "title": "B 軌寫驗證證據清冊",
+      "instruction": "列共用版別和未知，再寫 14:30 問誰、誰核缺件和誰交申請。"
+    },
+    "rubricTitle": "每軌檢查兩項",
+    "rubricHeading": "共用一項和本軌一項",
+    "rubricPassRule": "兩項都做到再看本軌樣答。",
+    "rubricItems": [
+      "共用：標 V30 同一型號且題設適用驗證登錄，設計 D2、型式試驗報告 D1。D2 涵蓋及正式核發均待證。",
+      "A軌：14:30 電機承辦問原設計出具者，主管核差異，承辦交驗證組。",
+      "B軌：14:30 驗證承辦問報告出具窗口，主管核清冊，承辦交申請窗口，外部核發核原證。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "V30 是同一型號，題設適用驗證登錄。設計附件 D2 已收，型式試驗報告為 D1，D2 是否涵蓋及正式核發都待證。十四點三十分電機承辦向設計原出具者查變更，由設計主管核差異說明，再由電機承辦交驗證組。原版及未證項分開留存，後續查證一併留紀錄。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "V30 是同一型號，題設適用驗證登錄。設計附件 D2 已收，型式試驗報告為 D1，D2 涵蓋及正式核發都待證。十四點三十分驗證承辦向報告出具窗口查，驗證主管核缺件清冊，再由承辦交申請窗口。外部涵蓋與正式核發依有權機關或機構原證。"
+  },
+  "tools": {
+    "title": "把這次試做拿去選職",
+    "summary": "比較更願意主責的設計或驗證階段。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "興趣量表",
+        "meta": "工作活動",
+        "tone": "neutral",
+        "title": "何倫職業興趣測驗",
+        "ctaLabel": "前往何倫測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "description": "拿技術變更、追證和整理不同型號的興趣比。",
+        "purposeHint": "從工作活動判偏好。"
+      },
+      {
+        "id": "career94",
+        "badge": "職涯測驗",
+        "meta": "職涯偏好",
+        "tone": "accent",
+        "title": "費馬職涯測驗 94 題",
+        "ctaLabel": "查看測驗說明",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "description": "把你能接受的證據追查與工作時程列出。目前作答頁與完整興趣報告範例使用簡體中文。",
+        "purposeHint": "用職缺和雇主資料核結果。"
+      },
+      {
+        "id": "compare",
+        "badge": "職業對比",
+        "meta": "其他配對",
+        "tone": "roleA",
+        "title": "職業對比工具",
+        "ctaLabel": "開啟職業對比",
+        "href": "/zh-TW/career/compare",
+        "description": "對照型式變更到工藝、品質或其他工程職。",
+        "purposeHint": "保存同一個改版問題。"
+      },
+      {
+        "id": "worksheet",
+        "badge": "探索紀錄",
+        "meta": "實際條件",
+        "tone": "roleB",
+        "title": "職業興趣工作表",
+        "ctaLabel": "開啟工作表",
+        "href": "/zh-TW/career/interest-worksheet",
+        "description": "問哪類工程責任、出勤和固定收入具體有據。",
+        "purposeHint": "補面談中可查看的證據。"
+      }
+    ],
+    "profileLinksLabel": "看兩份完整職業檔案",
+    "profileLinks": [
+      {
+        "label": "電機工程師",
+        "href": "/zh-TW/career/jobs/electrical-engineers"
+      },
+      {
+        "label": "驗證與確效工程師",
+        "href": "/zh-TW/career/jobs/validation-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "salary",
+      "question": "電機與驗證確效能按工程師薪資直接比嗎？",
+      "answer": "先按同城同職級同聘型尋類似職缺。拆底薪、責任或駐點津貼與品質、交付獎金。問認列哪段年資、能核判據或新設計後的調薪。看匿名完整卷辨認是轉表或真的獨立查證。以聘書保底年薪除以合約全年工時，重驗待命和浮動另列。"
+    },
+    {
+      "id": "job",
+      "question": "驗證與確效工程師可以核發商品證書嗎？",
+      "answer": "受管制且適用驗證登錄的商品，由申請人按評鑑程序備對應文件，向檢驗機關或受託商品驗證機構辦理。公司設計與驗證人員可做判據與證據包，核發要回有權機關或機構。"
+    },
+    {
+      "id": "state",
+      "question": "型號相同，舊報告能涵蓋設計新版嗎？",
+      "answer": "先核原報告的型式、實際配置、版次和適用條件。若 D2 沒在證據中出現，就保留待查與下一個出具窗口。正式變更或核發依適用程序，由有權人決定。"
+    },
+    {
+      "id": "move",
+      "question": "電機轉驗證，作品應證明什麼？",
+      "answer": "用一份合成需求矩陣說清證據用了哪個版與什麼判據。標出 D2 尚欠的證明、需要誰核和何時再查。面談說明可以主責哪些工作，什麼要回主管。"
+    },
+    {
+      "id": "conditions",
+      "question": "兩種工作都要負責外部客戶嗎？",
+      "answer": "看任用和產業。電機可能由設計窗口回答技術差異，內部驗證也可能協助案卷。真正申請、對外發布和審查各有權責，請雇主以真實匿名改版說明。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 可替你判定產品驗證已通過嗎？",
+      "answer": "可用獲准工具對照合成版本、索引及待查欄。判據、適用型式及證據覆蓋由有權小組查，外部核發仍查原件。未授權設計檔或客戶料表不可傳給工具。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "臺灣技師、產品驗證與書表",
+      "links": [
+        {
+          "label": "《技師法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030022",
+          "note": "第 5、7–8、13、16、24 條。技師證書、執業執照與年資例外、本人或本人監督完成並簽署蓋章、該科技師公會。"
+        },
+        {
+          "label": "《商品驗證登錄辦法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0100039",
+          "note": "第 3 條程序模式，第 4 條由申請人依適用模式備聲明書、型式試驗報告等，以適用公告為限。"
+        },
+        {
+          "label": "《商品檢驗法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0100001",
+          "note": "第 5、6 條看應施檢驗公告及檢驗方式。"
+        },
+        {
+          "label": "標準檢驗局《商品驗證登錄申請作業程序》",
+          "href": "https://www.bsmi.gov.tw/SafetyGIP/wSite/laws/review.jsp?ctNode=1923&lawId=2c9081fe1c884385011c885402660063",
+          "note": "113-02-27 修正後現行全文。第 2 點模式二加三列型式試驗報告、AP-04 及指定技術文件，第 3 點受理，第 4 點核發 CE-01、CE-03 或可列印電子證書。第 11 點第 1 款適用已登錄型式的列舉異動。"
+        },
+        {
+          "label": "標準檢驗局商品檢驗申辦書表",
+          "href": "https://kaohsiung.bsmi.gov.tw/wSite/ct?ctNode=7816&mp=7&xItem=69352",
+          "note": "公開頁列驗證登錄申請書及符合型式聲明書，欄位只作合成紙面比對。"
+        },
+        {
+          "label": "標準檢驗局 AP-04 符合型式聲明書",
+          "href": "https://www.bsmi.gov.tw/wSite/public/Attachment/f1709715155107.pdf#page=5",
+          "note": "公開 PDF 實體第 5 頁。可查商品名稱、型式、系列型式和申請人及負責人簽章欄。紙面練習只使用合成資料。"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "勞動部工程寬組及製造樣本",
+      "links": [
+        {
+          "label": "勞動部職類別薪資摘要",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/114summary.pdf#page=6",
+          "note": "實體第 6 頁附錄，母群、定義與排除。"
+        },
+        {
+          "label": "勞動部 114 年職類別薪資調查表 3（合本第 30 頁）",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30",
+          "note": "實體頁自封面起算。列、欄、人數與兩種薪資口徑見內文。"
+        },
+        {
+          "label": "勞動部 114 年職類別薪資調查表 5（合本第 65 頁）",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=65",
+          "note": "實體頁自封面起算。列、欄、人數與兩種薪資口徑見內文。"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 天作品",
+    "title": "30 天紙面作品｜版本與證據覆蓋卷",
+    "summary": "用法規及標檢局公開欄位看角色；每週以合成材料離線重做。實際產品、證書、平台與試驗由各公司程序辦理。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "A 軌做設計變更證據",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀商品驗證登錄辦法第 4 條技術文件欄。離線取 D1 報告、D2 設計、是否涵蓋未知，列原件與需追者。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀標檢局現行程序第 11 點第 1 款已登錄型式的異動。離線加 E2 只核內閱、D2 與 D1 同型號，記外部涵蓋未知，是否須變更交有權驗證機關或機構判定。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀《技師法》第 16 條。離線設主管甲核差異、承辦乙交驗證、法定簽署是否適用未證，拆責任。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "讀驗證登錄第 4 條文件與受理對象。離線加新版只核說明、外部未回，寫給驗證的送件記錄。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "B 軌做證據覆蓋清冊",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀第 3–4 條評鑑模式與附件。離線以 V30 同型號 D1 報告、D2 未證，做兩列覆蓋與待查。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀標檢局現行程序第 11 點第 1 款，包括生產廠場、品名及型號欄。離線加一則只肯定 D1 的回覆，記 D2 涵蓋待查，外部認定交有權驗證機關或機構。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀現行程序第 2 點模式二加三及公開 AP-04 實體第 5 頁商品名稱、型式、系列型式。離線用合成商品 V30、同型號標記、報告只列 D1、系列型式未提供。主管甲核缺件，承辦乙交申請人，分內核與外部待證。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "讀現行程序第 3 點受理編號及第 4 點 CE-01、CE-03 或電子證書。離線以 14:45 回執只證實受理，登記受理時點，把證書核發留待查。"
+          }
+        ]
+      }
+    ]
+  }
+}

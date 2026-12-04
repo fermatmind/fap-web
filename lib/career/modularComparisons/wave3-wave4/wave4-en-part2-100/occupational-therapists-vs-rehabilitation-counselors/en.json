@@ -1,0 +1,658 @@
+{
+  "pairId": "occupational-therapists-vs-rehabilitation-counselors",
+  "locale": "en",
+  "title": "Occupational Therapists vs. Rehabilitation Counselors: Daily Activities or Employment Planning?",
+  "shortTitle": "Occupational Therapists vs. Rehabilitation Counselors",
+  "description": "Compare U.S. occupational therapy and rehabilitation counseling careers by duties, pay, education, state rules and a paper work sample.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A person wants to prepare breakfast independently and return to a paid job. An occupational therapist examines how the person performs a daily activity and how the environment affects it. A rehabilitation counselor works with the person on an employment or independent-living goal, services and follow-up. Both may discuss work, but their records and the decisions they are authorized to make are different. Choose the work you want to perform and document, not a title alone.",
+    "roleA": {
+      "badgeTitle": "Occupational therapist",
+      "riasecLabel": "Holland SIR",
+      "aliases": "Occupational therapist, OT",
+      "keywords": "Activity analysis, ADL, assistive technology, environmental access"
+    },
+    "roleB": {
+      "badgeTitle": "Rehabilitation counselor",
+      "riasecLabel": "Holland SEI",
+      "aliases": "Rehabilitation counselor, vocational rehabilitation counselor",
+      "keywords": "Informed choice, individualized plan for employment, referrals, job placement"
+    },
+    "interviewBoundaryTitle": "Ask about the actual work",
+    "interviewBoundaryQuestions": [
+      "Which activity evaluation and progress record would a new occupational therapist own?",
+      "Which employment plan, referral and follow-up would a new rehabilitation counselor own?"
+    ],
+    "riasecBoundaryNote": "FermatMind interest vectors give SIR and SEI respectively; the separate interest short codes are SI and S. These describe interests, not clinical competence, credentials or eligibility."
+  },
+  "topology": {
+    "title": "Two routes toward a person’s goals",
+    "summary": "One person may have daily activity and work goals. This teaching example assigns separate records; the actual employer and applicable rules determine consent and responsibility.",
+    "ariaLabel": "Two distinct processes with a consent-based handoff.",
+    "leftZoneTitle": "Activity and environment",
+    "leftSteps": [
+      {
+        "title": "Agree on an activity",
+        "detail": "Identify a meaningful daily or work task."
+      },
+      {
+        "title": "Observe the task",
+        "detail": "Record what is seen and what remains unknown."
+      },
+      {
+        "title": "Review progress",
+        "detail": "Document performance within authorized care."
+      }
+    ],
+    "centerZoneTitle": "Person and priorities",
+    "upperBridge": {
+      "title": "Share relevant observation",
+      "line1": "Only as consent permits",
+      "line2": "Explain the purpose"
+    },
+    "lowerBridge": {
+      "title": "Return employment questions",
+      "line1": "Services and choice",
+      "line2": "No assumed medical approval"
+    },
+    "rightZoneTitle": "Employment and services",
+    "rightSteps": [
+      {
+        "title": "Discuss the goal",
+        "detail": "Record the person’s informed choice."
+      },
+      {
+        "title": "Identify services",
+        "detail": "Discuss options and available resources."
+      },
+      {
+        "title": "Follow up",
+        "detail": "Document next steps and open questions."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind rehabilitation",
+    "summary": "The first five rows cover deliverables, settings, handoff, responsibility and work conditions. Open the remaining three for tools, entry and changing routes.",
+    "roleAColumn": "Occupational therapist",
+    "roleBColumn": "Rehabilitation counselor",
+    "expandButtonLabel": "Show 3 more dimensions",
+    "collapseButtonLabel": "Hide 3 dimensions",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "Core deliverable",
+        "roleA": "An OT records activity performance, relevant environmental factors and goals, and may plan treatment or adaptation within an authorized clinical scope. A useful observation distinguishes what happened from the clinician's interpretation.",
+        "roleB": "A rehabilitation counselor records the person's goals, barriers, service options, referrals and follow-up. In a state VR program an individualized plan for employment (IPE) can connect a chosen job goal to services; program rules determine approval.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Employers and services",
+        "roleA": "Hospitals, rehabilitation facilities, schools and home-health services can employ OTs. The same credential can lead to different assignments: a school participation goal differs from discharge planning or an outpatient work-task evaluation.",
+        "roleB": "State VR agencies, community organizations, vocational services and healthcare employers can hire counselors. A job may focus on employment, independent living, case management or counseling, so read the actual duties rather than inferring them from the title.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "Shared return to work",
+        "roleA": "An OT may describe the steps in a work task and request further observation of the setup. A paper observation cannot establish medical clearance or impose an accommodation on an employer.",
+        "roleB": "A counselor can discuss work goals, transportation, service options and job placement with the person. Sharing clinical information or contacting an employer depends on consent, policy and relevant law; the role does not automatically confer clinical authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "Records and responsibility",
+        "roleA": "The licensed professional works within state law, employer policy and applicable referral requirements. A signature, a recommendation and an order are different actions. Ask who reviews student notes and who can approve the plan.",
+        "roleB": "The counselor’s employer and state rules define permitted services and who approves them. The 2025 federal VR regulations describe an IPE agreed by the eligible person or representative and approved by a qualified state-unit counselor; other services have their own rules.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and friction",
+        "roleA": "Patient-facing work can involve standing, assisting movement, equipment setup and documentation. Ask about lifting support, workload, paid charting time and travel between sites. Clinical responsibility and exposure to illness can be significant considerations.",
+        "roleB": "The work can involve sustained conversations, documentation, client distress, service coordination and limited resources. Ask how cases are assigned, which administrative work is paid, and what support is available when a client disagrees or a service is unavailable.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "An activity analysis breaks an activity into steps and its environmental demands. An ADL observation, assistive technology inventory and electronic health record can support the work; selecting equipment for a real person requires qualified review.",
+        "roleB": "A vocational interview, IPE, service directory and case-management record organize the work. An employment verification form records job title, hours and rate after appropriate verification; a blank form does not establish an actual placement.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and cost",
+        "roleA": "BLS lists a master's degree as the typical entry education and reports that all states require OT licensure. Compare program accreditation, prerequisites, supervised fieldwork, examination, net tuition and living expenses before applying.",
+        "roleB": "BLS lists a master's in rehabilitation counseling or a related field as typical, while some jobs accept a bachelor's degree. Some positions require licensing or certification. Compare the advertised duties and state rules before paying for a program or credential.",
+        "defaultVisible": false
+      },
+      {
+        "id": "movement",
+        "dimension": "Changing routes",
+        "roleA": "Counseling experience may transfer to interviewing and goal setting, but does not replace OT education, fieldwork, examination or state licensure. Ask the program which prerequisite credits it accepts and what placements require.",
+        "roleB": "An OT background may help with functional observations, but it does not by itself establish eligibility for a counselor license, certification or a particular public agency position. Verify the exact educational and supervised experience pathway for the intended work.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One person, different decisions",
+    "summary": "Teaching simulation: a person wants to work as a stock clerk and has questions about navigating the home kitchen. No real client, assessment or treatment decision is involved.",
+    "triggerLabel": "What is known: ",
+    "triggerBody": "The person chooses a stock clerk goal. Furniture is in a home walking route and a frequently used kitchen item is on a high shelf. The person has agreed to share information only within the rehabilitation team.",
+    "triggerCaveat": "The assignment of reviewers is illustrative. Home observations do not establish what the person can do at a workplace, and employer contact is not authorized in this scenario.",
+    "rows": [
+      {
+        "stage": "Activity observation",
+        "roleLabel": "Occupational therapist",
+        "tone": "roleA",
+        "verifiedFacts": "Furniture affects a home route and an item is on a high shelf.",
+        "openGaps": "Actual task performance and worksite conditions are not observed.",
+        "actionAndApproval": "The OT records an activity question for the designated clinician and person to review; the example does not authorize a change to a treatment plan."
+      },
+      {
+        "stage": "Employment plan",
+        "roleLabel": "Rehabilitation counselor",
+        "tone": "roleB",
+        "verifiedFacts": "The person selected a stock clerk goal and limited sharing to the rehabilitation team.",
+        "openGaps": "Services, any contribution, actual placement and permission for employer contact remain open.",
+        "actionAndApproval": "The counselor discusses possible services with the person and documents unanswered questions. An IPE is not treated as agreed or signed until the program’s actual process is followed."
+      },
+      {
+        "stage": "Review and hand back",
+        "roleLabel": "Designated team reviewer",
+        "tone": "neutral",
+        "verifiedFacts": "Both notes distinguish the home observation from the employment goal.",
+        "openGaps": "The person’s preferences, service choices and permissible disclosures require confirmation.",
+        "actionAndApproval": "The designated reviewer and person decide the next authorized step. Each professional retains responsibility for their own record; the designated employee carries out only an approved action."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Before a real-world handoff",
+    "recoveryAcceptanceCriteria": "For this simulation the written handoff is complete when the person’s goal, home observation, unknowns, permitted recipient and responsible reviewer are recorded. Before any employer contact or clinical action, obtain the necessary consent and authorization under the actual program rules.",
+    "defenseLayerNote": "The CDC home checklist is a general discussion aid; it does not diagnose a condition, assess work capacity or prescribe treatment."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay and professional entry",
+    "summary": "Use national wages as context, then compare training costs and the written terms of a real opening.",
+    "salaryHeading": "Five wage points and entry costs",
+    "salaryBody": "The rehabilitation counselor 90th percentile ($77,170) is $5,480 above the OT 10th percentile ($71,690), although the OT median is $53,480 above the counselor median. In May 2025, national BLS OEWS annual 10th / 25th / median / 75th / 90th percentiles were $71,690 / $82,510 / $100,330 / $116,670 / $131,950 for occupational therapists (SOC 29-1122), and $35,060 / $38,770 / $46,850 / $59,260 / $77,170 for rehabilitation counselors (SOC 21-1015). O*NET reproduces the BLS estimates. These are separate exact occupation groups for the same year, U.S. market and annual unit, so the descriptive differences can be calculated; they do not forecast an individual offer. OEWS covers wage and salary employees and excludes overtime premiums and benefits.\n\nAn offer may specify an hourly base or annual salary, with different provisions for paid hours, benefits, bonuses and schedule premiums. The written offer determines the actual components. Both typical entry routes involve graduate education, although some counselor jobs accept a bachelor's degree. Compare each program's prerequisites, net tuition after grants, borrowing and interest, living costs, supervised placements and likely date of paid professional work. Do not assume a fieldwork or internship placement is paid. A higher national median is not a five-year return-on-investment calculation.\n\nFor two offers in the same metro and at comparable responsibility, calculate guaranteed cash from base salary or hourly rate times expected paid hours. Show conditional overtime and bonuses separately, then compare insurance, retirement, paid leave, travel, supervision and credential costs. Ask whether the employer considers clinical or program responsibility and specialist skills in its pay grade. A job limited to scheduling or transporting clients may provide less exposure to core assessment, planning and follow-up; check the actual assignments before accepting it.",
+    "certs": [
+      {
+        "name": "OT education, examination and state license",
+        "officialScope": "BLS identifies a master’s degree as typical entry education and reports that states require OT licensure. New York sets education, experience and examination requirements; California operates a separate licensing application.",
+        "workplaceBoundary": "A national examination or professional credential is distinct from an issued state license. New York limited permits have supervision and setting limits. Referral and signing rules depend on the setting and state.",
+        "verificationTips": "Check the program’s ACOTE accreditation, fieldwork, NBCOT examination eligibility and destination board before enrollment.",
+        "officialLinks": [
+          {
+            "label": "BLS occupational therapist handbook",
+            "href": "https://www.bls.gov/ooh/healthcare/occupational-therapists.htm",
+            "note": "Duties, entry, pay"
+          },
+          {
+            "label": "New York occupational therapist requirements",
+            "href": "https://www.op.nysed.gov/professions/occupational-therapists/license-requirements",
+            "note": "Education, experience, examination and permits"
+          },
+          {
+            "label": "California OT board application",
+            "href": "https://bot.ca.gov/applicants/application.shtml",
+            "note": "License application and verification"
+          }
+        ]
+      },
+      {
+        "name": "Rehabilitation counseling and regulated counseling services",
+        "officialScope": "BLS identifies a master’s degree as typical for rehabilitation counselors, while some jobs accept a bachelor’s. Some positions require certification or licensure depending on the service and jurisdiction.",
+        "workplaceBoundary": "A vocational rehabilitation job title does not automatically equal a mental health counseling license. New York sets separate requirements for mental health counseling, including supervised experience.",
+        "verificationTips": "Identify the proposed duties, state board requirements and employer criteria before choosing a degree, certification or clinical license.",
+        "officialLinks": [
+          {
+            "label": "BLS rehabilitation counselor handbook",
+            "href": "https://www.bls.gov/ooh/community-and-social-service/rehabilitation-counselors.htm",
+            "note": "Duties, entry, pay"
+          },
+          {
+            "label": "New York mental health counseling requirements",
+            "href": "https://www.op.nysed.gov/professions/mental-health-counselors/license-requirements",
+            "note": "A regulated counseling scope, not every VR job"
+          }
+        ]
+      },
+      {
+        "name": "Employer and program requirements",
+        "officialScope": "An employer can set a position’s degree, experience, supervision and credential requirements; the applicable VR program sets its planning procedures.",
+        "workplaceBoundary": "An employer preference, voluntary professional certification and legal authorization are distinct. The 2025 federal VR regulations describe how an eligible person and a qualified state-unit counselor agree to and approve an IPE.",
+        "verificationTips": "Request the job description and confirm who can review the plan, approve services and contact an employer.",
+        "officialLinks": [
+          {
+            "label": "U.S. vocational rehabilitation regulations, 2025 edition",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title34-vol2/xhtml/CFR-2025-title34-vol2-part361.html",
+            "note": "Sections 361.45–361.46: informed choice, plan and approval"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Four offer questions",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Cash",
+        "question": "Which paid hours and base rate are guaranteed, and which premiums are conditional?"
+      },
+      {
+        "label": "Level",
+        "question": "Which clinical, counseling or program responsibilities count toward the next grade?"
+      },
+      {
+        "label": "Core experience",
+        "question": "Which assessment, plan and follow-up record will I learn with appropriate supervision?"
+      },
+      {
+        "label": "Costs",
+        "question": "Who pays for continuing education, license renewal, required training and travel?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a 30-day work sample",
+    "summary": "Choose either track. Public O*NET tasks, the CDC checklist and the archived 2025 federal VR regulation are linked in Sources. The last counselor exercise includes its own offline Florida form field card; the original form was unavailable in our direct access test. Each week produces a separate paper item using fictional information. Do not interview a real client, submit a form, diagnose or prescribe. The work does not qualify you to practice.",
+    "tracks": [
+      {
+        "id": "ot",
+        "title": "Occupational therapy track",
+        "badge": "Activity and environment",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Input: O*NET occupational therapist tasks in the sources. Create a one-page map of three distinct tasks and one possible written output for each. Cite the task and mark clinical decisions requiring qualified review."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Input: O*NET occupational therapist task list in the sources. Make a fictional breakfast activity map with five steps, two environmental questions and two unknowns. Keep observed facts separate from interpretations; do not evaluate a real person."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Input: CDC Check for Safety, page 2, Floors and Kitchen. Build a four-question home access inventory, cite each question location and identify the designated reviewer. State that the checklist is not an individualized clinical order."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Input: O*NET OT tasks and the CDC checklist linked in the sources. Draft a one-page fictional handoff with goal, two observations, two unknowns and reviewer. Identify what needs consent and leave all treatment decisions open."
+          }
+        ]
+      },
+      {
+        "id": "rc",
+        "title": "Rehabilitation counseling track",
+        "badge": "Employment and services",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Input: O*NET rehabilitation counselor tasks in the sources. Map three tasks to separate work records and write one question about client choice for each. Distinguish an employment goal from the services chosen to support it."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Input: 2025 federal VR regulation linked in the sources, section 361.45(b)(2) on informed choice. Write six fictional interview prompts about goals, priorities, service options and consent, including the option to decline. Do not collect information from a real person."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Input: 2025 federal VR regulation linked in the sources, sections 361.45 and 361.46. Draft a fictional IPE outline with a goal, potential service and client contribution marked unconfirmed. Explain that the eligible individual or representative and the qualified state-unit counselor follow the actual agreement and approval process."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Input: Florida employment verification form field card: job title, vocational goal, hourly rate, average weekly hours, placement start date, retention date and provider signature. The original form was unavailable in the direct access test. Create a fictional worksheet, calculate gross weekly base pay and mark start and retention unknown. Leave the signature blank; do not submit."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Skills and work conditions are separate",
+    "summary": "Select skills you want to develop and independently consider the conditions you can accept. Neither list scores ability or eligibility.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "analysis",
+        "track": "roleA",
+        "label": "Analyze a daily task",
+        "summary": "Break a task into steps and identify environmental questions.",
+        "interviewQuestions": [
+          "What activity analysis will a new OT learn to document?"
+        ]
+      },
+      {
+        "id": "observation",
+        "track": "roleA",
+        "label": "Write an observation",
+        "summary": "Separate the observed task from interpretation and the next question.",
+        "interviewQuestions": [
+          "How does a supervisor review a new therapist’s note?"
+        ]
+      },
+      {
+        "id": "choice",
+        "track": "roleB",
+        "label": "Discuss informed choice",
+        "summary": "Invite the person to name goals and consider alternatives without assuming consent.",
+        "interviewQuestions": [
+          "How does the agency document a person’s choices?"
+        ]
+      },
+      {
+        "id": "referral",
+        "track": "roleB",
+        "label": "Coordinate a service",
+        "summary": "Connect a chosen employment goal to available services and an explicit follow-up.",
+        "interviewQuestions": [
+          "Who approves a referral and records its outcome?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to consider",
+    "conditionsOptions": [
+      {
+        "id": "mobility",
+        "track": "roleA",
+        "label": "Physical assistance",
+        "summary": "Clarify lifting support, mobility assistance and time on your feet.",
+        "interviewQuestions": [
+          "What equipment and staff support are available for transfers?"
+        ]
+      },
+      {
+        "id": "charting",
+        "track": "roleA",
+        "label": "Documentation and travel",
+        "summary": "Look at caseload, paid charting time and travel between sites.",
+        "interviewQuestions": [
+          "How much paid time is reserved for records and travel?"
+        ]
+      },
+      {
+        "id": "caseload",
+        "track": "roleB",
+        "label": "Caseload and coordination",
+        "summary": "Consider service delays, administrative work and time available for follow-up.",
+        "interviewQuestions": [
+          "How are case loads assigned and reviewed?"
+        ]
+      },
+      {
+        "id": "support",
+        "track": "roleB",
+        "label": "Emotional demands",
+        "summary": "Ask how the team supports staff when client needs and available services conflict.",
+        "interviewQuestions": [
+          "What supervision or consultation is available for difficult cases?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring the position description and ask about a deliverable, reviewer and work condition."
+    ],
+    "crossTrackNote": "Consider skills and work conditions independently: enjoying a task does not erase a schedule or physical constraint.",
+    "offlinePrintHint": "Save the questions for an interview or observation visit."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a five-minute paper handoff",
+    "summary": "Choose A or B. Use the public CDC source and the complete offline field card below. This is paper-only; do not contact an employer, submit a form, assess a person, diagnose or prescribe.",
+    "publicLinksHeading": "Public sources: ",
+    "publicLinks": [
+      {
+        "label": "CDC Check for Safety",
+        "href": "https://www.cdc.gov/steadi/pdf/STEADI-Brochure-CheckForSafety-508.pdf",
+        "note": "2017, page 2: floors and kitchen"
+      },
+      {
+        "label": "U.S. vocational rehabilitation regulations, 2025 edition",
+        "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title34-vol2/xhtml/CFR-2025-title34-vol2-part361.html",
+        "note": "Sections 361.45–361.46: informed choice, plan and approval"
+      }
+    ],
+    "factSummaryHeading": "Case facts: ",
+    "factSummary": "Offline field card, transcribed from Florida Division of Vocational Rehabilitation Employment Verification Form VCMTP021B, revised October 10, 2025: participant job title; vocational goal; hourly rate; average weekly hours; job placement start date; job retention date; provider signature and date. A service provider completes it for payment documentation. The original failed our access test; use this card without submitting a form. CDC’s home checklist, page 2, asks about walking around furniture and frequently used items on high shelves. Fictional case: the person chooses a stock clerk goal; an offer is hypothetical at $18 per hour for 30 paid hours a week, without overtime. Start and retention are unknown. At home, a walking route passes around furniture and a frequently used kitchen item is on a high shelf. Share only within the rehabilitation team, not with an employer.",
+    "taskA": {
+      "title": "Track A: activity and environment",
+      "instruction": "Calculate weekly gross base pay. Identify both home observations and one daily task observation needed. Name a CDC general option for review, not a treatment order. State the unknown start and retention and the limit on employer contact."
+    },
+    "taskB": {
+      "title": "Track B: employment and services",
+      "instruction": "Calculate weekly gross base pay. Record the chosen goal while distinguishing the hypothetical offer from a verified placement. Identify two unresolved IPE details for discussion and state the limits on start, retention and employer contact."
+    },
+    "rubricTitle": "Check the note",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Count both shared checks plus both checks for your selected track.",
+    "rubricItems": [
+      "Shared: Calculate $540 gross weekly from $18 times 30 paid hours.",
+      "Shared: Leave start and retention unconfirmed; no employer contact is authorized.",
+      "Track A: Identify both home observations and request observation of a daily activity.",
+      "Track A: Name a CDC general option for authorized review without prescribing treatment.",
+      "Track B: Preserve the stock clerk goal and identify the offer as hypothetical, not a verified placement.",
+      "Track B: Flag the IPE services and client contribution as unresolved for discussion."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "The proposed base is $18 times 30 hours, or $540 gross a week, before taxes and benefits. Start and retention are unconfirmed; no employer contact is authorized. At home, the route goes around furniture and a frequently used kitchen item is on a high shelf. Ask the authorized reviewer to observe how the person reaches and uses that item during a daily task. CDC offers moving furniture to clear a route as a general option for discussion; this note is not a treatment order.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "The person chose a stock clerk goal. At $18 times 30 paid hours, the hypothetical base is $540 gross weekly, before taxes and benefits; it is not a verified placement. Start and retention remain unconfirmed, and no employer contact is authorized. Discuss which services the person wants and whether any client contribution applies before recording those IPE details. The person and counselor must follow the actual program’s review and agreement process; this note does not claim that a plan was signed or that a service was approved."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use the tool that matches your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore the six interest dimensions.",
+        "purposeHint": "Use when you have not chosen a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Working style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities and conditions.",
+        "purposeHint": "Use when work style or conditions are the decision.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare careers",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put another two occupations side by side.",
+        "purposeHint": "Use when another role is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Prepare for an interview",
+        "description": "Record observations and questions for an employer.",
+        "purposeHint": "Use when you are preparing a next action.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual profiles",
+    "profileLinks": [
+      {
+        "label": "Occupational therapist",
+        "href": "/en/career/jobs/occupational-therapists"
+      },
+      {
+        "label": "Rehabilitation counselor",
+        "href": "/en/career/jobs/rehabilitation-counselors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "Who earns more and how should I compare offers?",
+      "answer": "The May 2025 national median was $100,330 for occupational therapists and $46,850 for rehabilitation counselors. A written offer can include an hourly or salary base, benefits and conditional premiums; calculate guaranteed earnings at realistic paid hours and list uncertain bonuses separately. Check whether the employer’s grade recognizes clinical, program or supervisory responsibility. Avoid accepting a role limited to scheduling or transportation if you need experience in supervised assessment, planning and follow-up. Compare same-metro offers with insurance, paid leave, travel and credential expenses on separate lines."
+    },
+    {
+      "id": "same",
+      "question": "Do both careers help people return to work?",
+      "answer": "Yes, but the contribution can differ. An OT can assess activity performance and environmental demands within authorized scope. A rehabilitation counselor can discuss the person’s employment goal, service options and placement follow-up. The overlap does not make their credentials or responsibilities interchangeable."
+    },
+    {
+      "id": "degree",
+      "question": "Which degree should I budget for?",
+      "answer": "BLS lists a master’s as the typical entry education for both occupations, although some rehabilitation counselor jobs accept a bachelor’s. Compare prerequisites, net tuition after grants, supervised placement requirements, borrowing costs and the date you can begin paid professional work. A fieldwork or internship placement is not automatically paid. Check program and state requirements for the role you actually want."
+    },
+    {
+      "id": "license",
+      "question": "Do I need a license or certification?",
+      "answer": "OTs need state licensure; counseling requirements depend on duties and jurisdiction. New York and California have separate OT licensing processes. New York also regulates mental health counseling with its own education and supervised experience requirements. A rehabilitation counselor job in vocational services should be checked against the actual job duties and relevant state rules rather than treated as automatically identical to a mental health counselor."
+    },
+    {
+      "id": "switch",
+      "question": "Can I move from counseling into occupational therapy?",
+      "answer": "Yes, but counseling experience does not replace the required OT education, supervised fieldwork, examination and state license. Ask accredited programs about prerequisite credits and admissions, then verify requirements with the destination board. The reverse move also requires checking the relevant counseling job, credential and scope."
+    },
+    {
+      "id": "plan",
+      "question": "Who decides an employment goal?",
+      "answer": "In the federal state vocational rehabilitation framework, the eligible person or representative agrees to the individualized plan for employment, which a qualified state-unit counselor approves. The 2025 regulation also describes informed choice of employment outcome and services. Programs have their own implementation rules; an OT observation alone does not approve an IPE or permit employer contact."
+    },
+    {
+      "id": "automation",
+      "question": "What can digital tools do in 2026?",
+      "answer": "Electronic records and templates can organize fields, calculations and referral notes. The responsible person must verify the source, observations, client choice, consent and authorization before using a generated summary. A digital form cannot establish work capacity, make a treatment decision or turn an unverified job into a placement."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupation duties and national wages",
+      "links": [
+        {
+          "label": "O*NET occupational therapist tasks",
+          "href": "https://www.onetonline.org/link/summary/29-1122.00",
+          "note": "SOC 29-1122.00 tasks"
+        },
+        {
+          "label": "O*NET rehabilitation counselor tasks",
+          "href": "https://www.onetonline.org/link/summary/21-1015.00",
+          "note": "SOC 21-1015.00 tasks"
+        },
+        {
+          "label": "OT national wage percentiles",
+          "href": "https://www.onetonline.org/link/localwages/29-1122.00",
+          "note": "2025 national annual row"
+        },
+        {
+          "label": "Rehabilitation counselor wage percentiles",
+          "href": "https://www.onetonline.org/link/localwages/21-1015.00",
+          "note": "2025 national annual row"
+        },
+        {
+          "label": "BLS occupational therapist handbook",
+          "href": "https://www.bls.gov/ooh/healthcare/occupational-therapists.htm",
+          "note": "Duties, entry, pay"
+        },
+        {
+          "label": "BLS rehabilitation counselor handbook",
+          "href": "https://www.bls.gov/ooh/community-and-social-service/rehabilitation-counselors.htm",
+          "note": "Duties, entry, pay"
+        },
+        {
+          "label": "BLS percentile explanation",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Percentile definition"
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "title": "Training, pay methods and financial aid",
+      "links": [
+        {
+          "label": "NBCOT examination eligibility",
+          "href": "https://www.nbcot.org/get-certified/eligibility",
+          "note": "U.S. and international pathways"
+        },
+        {
+          "label": "ACOTE fieldwork guidance",
+          "href": "https://acoteonline.org/frequently-asked-questions/",
+          "note": "Fieldwork standards"
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Total cost and aid comparison"
+        },
+        {
+          "label": "BLS OEWS survey methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "May 2025 wage and salary worker coverage"
+        }
+      ]
+    },
+    {
+      "id": "state",
+      "title": "State requirements and vocational rehabilitation framework",
+      "links": [
+        {
+          "label": "New York occupational therapist requirements",
+          "href": "https://www.op.nysed.gov/professions/occupational-therapists/license-requirements",
+          "note": "Education, experience, examination and permits"
+        },
+        {
+          "label": "California OT board application",
+          "href": "https://bot.ca.gov/applicants/application.shtml",
+          "note": "License application and verification"
+        },
+        {
+          "label": "New York mental health counseling requirements",
+          "href": "https://www.op.nysed.gov/professions/mental-health-counselors/license-requirements",
+          "note": "Mental health counseling scope"
+        },
+        {
+          "label": "U.S. vocational rehabilitation regulations, 2025 edition",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title34-vol2/xhtml/CFR-2025-title34-vol2-part361.html",
+          "note": "Sections 361.45–361.46: informed choice, plan and approval"
+        }
+      ]
+    },
+    {
+      "id": "material",
+      "title": "Exercise sources and offline field card",
+      "links": [
+        {
+          "label": "CDC Check for Safety",
+          "href": "https://www.cdc.gov/steadi/pdf/STEADI-Brochure-CheckForSafety-508.pdf",
+          "note": "2017, page 2: floors and kitchen"
+        },
+        {
+          "label": "U.S. vocational rehabilitation regulations, 2025 edition",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title34-vol2/xhtml/CFR-2025-title34-vol2-part361.html",
+          "note": "Sections 361.45–361.46: informed choice, plan and approval"
+        }
+      ]
+    }
+  ]
+}

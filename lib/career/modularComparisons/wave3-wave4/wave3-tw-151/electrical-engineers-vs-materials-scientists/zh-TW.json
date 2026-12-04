@@ -1,0 +1,600 @@
+{
+  "pairId": "electrical-engineers-vs-materials-scientists",
+  "locale": "zh-TW",
+  "title": "電機工程師 vs 材料科學研究員：試片有報告，成品換料還缺哪一頁",
+  "description": "從替代片送審包看電機工程師與材料科學研究員的成品驗證、取樣證據、臺灣薪資和入職條件。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "替代片送審包 M21 裡，成品附件仍用舊圖，新批材料也沒有自己的取樣證據。電機工程師會先查哪個料號、哪版成品納入驗收；材料科學研究員會查試片、批號與報告結論的適用範圍。你若想把零件更動收束成可簽核的成品證據，可以先看電機；若想判斷一片試樣到底能代表什麼，可先看材料研究。",
+    "roleA": {
+      "badgeTitle": "電機工程師",
+      "riasecLabel": "何倫 RIC",
+      "aliases": "電機工程師、產品電機設計、電氣設計驗證",
+      "keywords": "圖號、成品、料號、變更單及待驗"
+    },
+    "roleB": {
+      "badgeTitle": "材料科學研究員",
+      "riasecLabel": "何倫 IRC",
+      "aliases": "材料科學研究員、材料研發、材料研究工程",
+      "keywords": "試片、批號、厚度、取樣及材料表徵"
+    },
+    "interviewBoundaryTitle": "面試請對方畫出兩張表",
+    "interviewBoundaryQuestions": [
+      "誰負責把圖面、料號與整機驗證報告對齊？",
+      "研究員可否查取樣背景，誰能決定報告是否涵蓋新批？"
+    ],
+    "riasecBoundaryNote": "何倫的實作、研究與事務興趣可幫你抓偏好。再問哪一種證據得由你負責追到底。"
+  },
+  "topology": {
+    "title": "同一件變更先過哪一道核對",
+    "summary": "設計主管查成品附件是否對應已核圖，材料主持人查樣品與報告適用。兩人交不同證據給變更會議。",
+    "ariaLabel": "電機版次與材料批次連到同一封面",
+    "leftZoneTitle": "電機交成品對照與待驗",
+    "leftSteps": [
+      {
+        "title": "先找已核圖",
+        "detail": "抓有效圖號、料號、附件識別及受理日，讓接手的人查原件。開會簡報的截圖只能當指向。"
+      },
+      {
+        "title": "核附件涵蓋範圍",
+        "detail": "比對驗收表頭、樣機型號及報告修訂。資料缺時保留待驗，不把舊成品的結果搬到新版。"
+      },
+      {
+        "title": "交工程主管",
+        "detail": "提交同版可佐證的清單及待追件，讓主管決定是否退補、何時再驗或送變更會議。"
+      }
+    ],
+    "centerZoneTitle": "替代片送審包 M21",
+    "upperBridge": {
+      "title": "電機提報成品差異",
+      "line1": "指出圖面有新版但表頭仍舊。",
+      "line2": "釐清誰補成品驗收頁。"
+    },
+    "lowerBridge": {
+      "title": "材料回覆取樣範圍",
+      "line1": "逐筆標示報告涵蓋與未涵蓋之批。",
+      "line2": "成品採用仍須依變更程序核。"
+    },
+    "rightZoneTitle": "材料交試片與批號範圍",
+    "rightSteps": [
+      {
+        "title": "對試片及材料批號",
+        "detail": "保留試片代碼、批次、取樣來源及量測值，核報告編號和受理紀錄。"
+      },
+      {
+        "title": "讀樣品與條件",
+        "detail": "從紙面描述瞭解試片厚度與證據適用性，如看不到取樣是否跨批，就清楚列待查。"
+      },
+      {
+        "title": "留可覆核限制",
+        "detail": "把可從試片追得的資訊與新批所欠的資訊留在專業摘要。由材料主持人覆核結論。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "從工位與交件判斷是否合適",
+    "summary": "製造端或研究單位都可能談驗證。你可以從簽核人、材料責任和交件習慣辨認實際工作。",
+    "roleAColumn": "電機工程師",
+    "roleBColumn": "材料科學研究員",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "常交的東西",
+        "roleA": "料號與圖面對照、成品驗收證明、簽核記錄，交專案和品保一起讀。",
+        "roleB": "試樣表徵、檢測報告、取樣摘要與批次邊界，交研究團隊或供應品質單位覆核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "先處理的錯",
+        "roleA": "設計版本正確但沿用舊附件，導致連不到新成品或無法追哪張圖生效。",
+        "roleB": "報告只列那一片試片，摘要卻引成每批材料都適用，追不回原始樣品。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "工具與資料",
+        "roleA": "ECAD 圖面、料號表、變更單及版控索引；面試問哪個工具是公司生效記錄。",
+        "roleB": "試片索引、批次表、報告版控及材料微結構影像摘要；看原件可現場演示的範圍。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "交付前會找誰",
+        "roleA": "設計、驗證、品保和生產端分工，圖號放行與成品驗收可有不同授權。",
+        "roleB": "材料主持人、送件窗口與檢測單位確認報告範圍，由變更流程決定採用。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "壓力與代價",
+        "roleA": "工程變更卡在等待原簽認及型號對照，供貨期限接近仍得留下逆耳的待驗。",
+        "roleB": "可能幾週累積也只證實一組範圍。若期待每批資料立刻有定論，要先確認能不能接受。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "入行可展示",
+        "roleA": "去識別的設計審查、舊版與新版的驗收證據表，附從缺件到補件的時序。",
+        "roleB": "材料課程、研究或分析經驗，作品可展示如何保留來源與報告的限制，無須提交他人未公開資料。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "職缺標題的落差",
+        "roleA": "勤眾興業電子硬體職缺明列零件選型、量產導入與製造文件審查。其他電機職缺可能偏外部安規或現場。先看職缺是否有實際設計驗證的權責。",
+        "roleB": "研究員也可能做客戶技術服務或資料整理。問可否自己擬問題、查來源與署名。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "工時組成",
+        "roleA": "問預扣多少驗收時間、供應異常要否到場、誰支援跨班文件和年底交付。",
+        "roleB": "問量測資源排隊、產業專案期限、發表或移轉規則，以及等報告期間是否兼顧多案。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "舊成品證明和新批試片卡在同一份送審",
+    "summary": "會議先收 M21 的變更申請。電機看已核圖與成品附件，材料看試片來源及報告摘要。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "十四時十分收件；成品文件顯示 E3，新圖已核為 E4，申請另列批 L7。",
+    "triggerCaveat": "這是合成事件。同一封面可共用，各職只閱獲准附件；收件與變更放行依兩種審閱留證。",
+    "rows": [
+      {
+        "stage": "第一讀",
+        "roleLabel": "電機工程師",
+        "tone": "roleA",
+        "verifiedFacts": "已核圖 E4，有料號，成品附件表頭 E3。",
+        "openGaps": "沒有 E4 對應報告。",
+        "actionAndApproval": "填待驗索引，交工程主管核補件。"
+      },
+      {
+        "stage": "第二讀",
+        "roleLabel": "材料科學研究員",
+        "tone": "roleB",
+        "verifiedFacts": "T7 覆蓋 S2、L6、0.8 mm，申請的是 L7。",
+        "openGaps": "L7 取樣與跨批代表性未知。",
+        "actionAndApproval": "填材料範圍，交材料主持人核。"
+      },
+      {
+        "stage": "會議前",
+        "roleLabel": "承辦與負責人",
+        "tone": "roleB",
+        "verifiedFacts": "兩張摘要皆有原件引用及未核欄。",
+        "openGaps": "E4、L7 尚欠可採用的證據，何時補齊未給。",
+        "actionAndApproval": "沿原程序覆核，兩位承辦都先留待核。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "要怎麼把補件交對人",
+    "recoveryAcceptanceCriteria": "成品附件保留無法對 E4 的原始表頭。材料摘要保留 T7 的試片及批次限制。放行前核負責人、來源與所需補件。",
+    "defenseLayerNote": "主管可以把補件請求分開寄給成品與材料窗口，避免重做不相關的資料。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資要分成品工程、研究與統計寬組",
+    "summary": "業界電機兼材料應用、企業研究和大學研究的待遇結構不同。先讀兩張原表與實際雇用條件。",
+    "salaryHeading": "全體、電子零組件製造與專業服務",
+    "salaryBody": "勞動部 114 年職類別薪資調查。表 3 工業及服務業全體的電機、電子工程師有 143,816 人，114 年 7 月平均經常性薪資 75,649 元，113 年全年平均薪資所得 140.6 萬元，均為新臺幣。數理工程及地球科學研究人員 903 人，兩項平均為 76,607 元及 111.6 萬元。表 5 電子零組件製造業電機、電子工程師 54,509 人，兩項平均為 82,498 元及 184.1 萬元；研究寬組三欄均為三短橫。表 15 專業、科學及技術服務業總計研究寬組 888 人，兩項平均為 76,900 元及 111.9 萬元，各表的兩項平均期間及單位一致。人數與月均是 114 年 7 月底在職的全時受僱員工，年均是 113 年全年均在職的全時受僱員工。全年薪資所得含本薪、符合口徑的績效、年終獎金及津貼，排除加班費與免稅額度內的伙食津貼。政府機關、小學以上各級公私校、兼職及自營不在調查內。學校及公部門研究另查任用。材料與單一電機無獨立薪資列，無法推算同城精確差額。\n\n電機先問換料或試產前後要否支援驗收、常態外勤交通由誰補貼。材料研究查計畫期、展延和在職獎金條件。談薪時先拿到保證本薪與固定津貼，再把按里程碑發放或尚未承諾的獎金獨立看。從材料服務轉研究時，也要確認可能需要的實習或學歷成本。\n\n可以用同城、同產業與職等、同雇用型態和同工時的書面待遇比較。以固定月薪 × 保證發放月數＋全年固定津貼計算保底年額，再加問認列待命、值班、延期交件或跨廠支援的方式。若工作多為抄登批號，先問實際做材料判讀或設計覆核的比例，才有可比較的成長條件。",
+    "certs": [
+      {
+        "name": "電機工程職缺與特定法定角色",
+        "officialScope": "一般電機工程師依職缺任用。《電業法》及《用電場所及專任電氣技術人員管理規則》規定，裝有電力設備的受電場所，特高壓應置高級電氣技術人員，高壓應置中級。裝有電力設備、低壓受電且契約容量達 50 瓩的工廠、礦場或供公眾使用建築物置初級。依法也可委託合格用電設備檢驗維護業，並向地方主管機關辦理登記。",
+        "workplaceBoundary": "高級可憑電機技師資格或規則所列甲級技術士，中級可憑甲種電匠、所列乙級技術士或高級資格，初級可憑乙種電匠、所列丙級技術士或上級資格。依《電業法》及《電業設備及用戶用電設備工程設計及監造範圍認定標準》，主管機關所定範圍的設計及監造由依法登記執業的電機技師或相關專業技師辦理。所定範圍外由電機技師或電器承裝業辦理。工程若僅供該政府機關或公營事業機構自用，可由該機關或機構內依法領有電機技師或相關專業技師證書的人員辦理設計及監造。考試資格、執業及內部驗收各有要求。",
+        "verificationTips": "先問職缺須承擔哪份圖面、對外文件及核定。準備已同意公開的去識別設計對照，避免引用前公司文件。",
+        "officialLinks": [
+          {
+            "label": "電業法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030011"
+          },
+          {
+            "label": "用電場所及專任電氣技術人員管理規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130071"
+          },
+          {
+            "label": "電業設備及用戶用電設備工程設計及監造範圍認定標準",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130020"
+          },
+          {
+            "label": "考選部技師考試規則修正附件",
+            "href": "https://wwwc.moex.gov.tw/main/controls/wHandEditorExtend_File.ashx?Fun=Menu&file_id=1664&item_id=235&menu_id=235#page=11"
+          }
+        ]
+      },
+      {
+        "name": "材料研究、測試報告與認證",
+        "officialScope": "工研院公開材料微結構、界面觀測及影像檢測服務，TAF 說明測試實驗室認證。",
+        "workplaceBoundary": "工研院頁展示的是校正實驗室認證標誌及編號；材料測試報告仍須另對測試範圍。職務可重研究或應用服務，公司是否有指定人員覆核要從職缺或流程確認。",
+        "verificationTips": "可展示試片到報告的追溯表。先問取樣是否由自己規劃，研究成果能否公開，對外文件由誰簽。",
+        "officialLinks": [
+          {
+            "label": "工研院奈米共同實驗室",
+            "href": "https://emda.itri.org.tw/lab/about.aspx"
+          },
+          {
+            "label": "工研院 TAF 認證檢測報告說明",
+            "href": "https://emda.itri.org.tw/service/service07.aspx"
+          },
+          {
+            "label": "TAF 測試實驗室認證",
+            "href": "https://www.taftw.org.tw/applyCert/field/isoiec17025TestLab/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "拿著 M21 的兩張草稿問面試官",
+    "interviewChecklistQuestions": [
+      {
+        "label": "授權",
+        "question": "試片批號未對上，誰對取樣與成品附件退補？"
+      },
+      {
+        "label": "技術訓練",
+        "question": "新人只能彙整報告，或能查適用條件與向主管說明？"
+      },
+      {
+        "label": "待遇",
+        "question": "換料時要支援下班後的查核嗎，工時和津貼怎麼記？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "桌面作品",
+    "title": "四週做一份從變更到補件的作品",
+    "summary": "用公開材料報告認證說明、標檢局資料與新合成卡。各軌可以自己完成，無須拿到對方附件。",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "完成品變更附件表",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "由 M21 的 E4、E3 及料號建立圖號、驗收頁、狀態三欄，再畫交案給誰。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀標檢局「一、國家度量衡標準實驗室」的最新版次、量測不確定度與追溯，另作索引。離線用合成「文件 S、修訂 D2，已給校正來源，不確定度未附」，做一條不引用真值的讀回。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "加 M21b 電機卡「補入 E4 附件封面，仍未附結果頁，圖號不變」。保留 E3 以及 E4 兩筆，標明新知道什麼。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交圖號與驗收差異表、校正索引和待驗的退補建議，請同伴照文件代碼查回。"
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "做試片認可範圍卡",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀 TAF 測試實驗室認證公開導引，整理實驗室、可查的認可範圍與個別報告三欄；不把認證視為整批結論。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀工研院頁右圖圖說的校正實驗室認證標誌與認證編號，另讀 TAF 測試認證的領域與適用範圍。離線用「合成認證編號 C01」辨識文件，再另列合成測試報告 W／J1／L3／厚度檢測，測試認可是否涵蓋厚度未附。寫明兩份原證各能支持什麼。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "加 M21b 材料卡「批 L7 多一張寄件清單，無試片或取樣證明」。對照 T7，說明哪一層仍未得到資料。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交原證索引、批號摘要與覆核備忘，讓同伴判讀寄件清單與取樣證據。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "哪一種查證可以連續做好幾個案子",
+    "summary": "用過去的設計或研究小例，先選技能，再核工作條件。",
+    "skillsHeading": "可展示的能力",
+    "skillsOptions": [
+      {
+        "id": "revision",
+        "track": "roleA",
+        "label": "會追成品圖的生效版本",
+        "summary": "用一列舊版驗收辨出新圖尚待核的證據，能說明為何先留原狀。",
+        "interviewQuestions": [
+          "誰負責核主圖，誰補附件，期限要如何協調？"
+        ]
+      },
+      {
+        "id": "parts",
+        "track": "roleA",
+        "label": "能把料號連到驗收",
+        "summary": "日常工時可能多在追文件和資源。能畫出成品識別與紀錄關係有助交接。",
+        "interviewQuestions": [
+          "來料、設計、成品三個證據層如何分？"
+        ]
+      },
+      {
+        "id": "sample",
+        "track": "roleB",
+        "label": "能追試樣代表性",
+        "summary": "看見單一厚度結果也願意追原件、樣品及所處批次。",
+        "interviewQuestions": [
+          "可查取樣清冊和保存規則嗎？"
+        ]
+      },
+      {
+        "id": "requirement",
+        "track": "roleB",
+        "label": "能清楚說不能外推的理由",
+        "summary": "要解釋為何報告可用於某條材料問句，卻不支持全批或採用決策。",
+        "interviewQuestions": [
+          "報告用語誰覆核、發表與對外披露怎麼處理？"
+        ]
+      }
+    ],
+    "conditionsHeading": "可承受的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "release",
+        "track": "roleA",
+        "label": "接受時程壓力下留待驗",
+        "summary": "出貨前主管想結案時，仍能解釋少的原件與下一個查核時間。",
+        "interviewQuestions": [
+          "月底交件若圖未核，怎樣避免為了進度先簽？"
+        ]
+      },
+      {
+        "id": "sites",
+        "track": "roleA",
+        "label": "接受跨廠協作成本",
+        "summary": "地點、差旅與支援時間要清楚；若設計兼試產，不要只看白天表定工時。",
+        "interviewQuestions": [
+          "討論都能遠端完成，或要到場看成品驗收？"
+        ]
+      },
+      {
+        "id": "wait",
+        "track": "roleB",
+        "label": "接受取樣與報告的等待",
+        "summary": "研究工作未必一週有新結果，先想自己是否喜歡逐步排除邊界。",
+        "interviewQuestions": [
+          "報告排隊時還要兼哪一類交付？"
+        ]
+      },
+      {
+        "id": "explain",
+        "track": "roleB",
+        "label": "願意對非專業同事寫一頁摘要",
+        "summary": "用可讀文字把批次條件放在結論旁，較容易避免專案拿去做未核推論。",
+        "interviewQuestions": [
+          "同一份研究回覆會給哪些部門看，資訊如何分層？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "這個職缺的設計文件與材料原證可否由新人參與審閱？",
+      "每件申請變更的簽核順序與備援同仁是誰？"
+    ],
+    "crossTrackNote": "混合職缺若要同時交報告與追現場，先問哪一張表影響考績及升等，兩種工作如何排優先。",
+    "offlinePrintHint": "只帶合成 M21 與自己的草稿，把來源、適用條件及待核事項留在同一頁。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜成品驗收頁及試片資料能支持什麼",
+    "summary": "任選一軌。用 M21 替代片送審包寫一份補件摘要，僅讀共同封面與獲准附件，只留原狀。十四時十分收件，核覆時間未給。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "工研院奈米共同實驗室",
+        "href": "https://emda.itri.org.tw/lab/about.aspx"
+      },
+      {
+        "label": "TAF 測試實驗室認證",
+        "href": "https://www.taftw.org.tw/applyCert/field/isoiec17025TestLab/"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "公開材料借用工研院「認識實驗室」及 TAF 認證的證據範圍。離線則在紙上畫來源、料號與圖號、試片與批次、缺資料、承辦與覆核。下列資料為題目合成。\n\nA 附件載已核圖 E4、成品附件表頭 E3，料號有記載，E4 對應報告未附。B 附件載報告 T7、試片 S2、批 L6、厚度 0.8 mm；申請寫 L7。\n\n新批取樣資訊及跨批代表性未給。工程主管核成品查驗，材料主持人核材料摘要。不得借用另一軌附件，兩位承辦都不放行。",
+    "taskA": {
+      "title": "寫成品附件摘要",
+      "instruction": "把 E4、E3 與料號是否有留下，再寫應補的新版附件，交工程主管。"
+    },
+    "taskB": {
+      "title": "寫材料範圍摘要",
+      "instruction": "把 T7 的試片、批次與厚度和 L7 的申請分行，寫出未知與請誰覆核。"
+    },
+    "rubricTitle": "展開評分與兩軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，兩個共用點加本軌兩點，寫完再展開樣答。",
+    "rubricItems": [
+      "共用：列 M21、時間、來源及自己能查的附件。",
+      "共用：保留待核，不改原狀或先放行。",
+      "A軌：列 E4 已核、E3 附件表頭、料號有及 E4 報告未附。",
+      "A軌：向工程主管補件並核新版成品。",
+      "B軌：保留 T7 的 S2、L6、厚度與申請 L7。",
+      "B軌：新批代表性未知，交材料主持人查。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "M21 十四時十分收件，只讀電機附件。核准圖為 E4，料號有填；附來的成品表頭仍寫 E3。沒有 E4 對應報告，這筆驗收待核，不能把舊附件挪用到新版。我把兩個圖號、料號欄與缺頁記入索引，交工程主管核要補哪張驗收頁。先保留原圖與收件狀態，沒有放行。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "M21 十四時十分只看材料附件。報告 T7 明列試片 S2、批 L6、厚度 0.8 mm；變更申請的材料批號是 L7，沒有看到新批取樣清冊，也不知道舊試片是否可代表新批。將兩個批號、試片與厚度原文列明，請材料主持人核可用範圍。只交待核摘要，不代替成品驗收或放行。"
+  },
+  "tools": {
+    "title": "拿兩張草稿找下一個職缺",
+    "summary": "挑自己還想做第二次的工作，再決定要看興趣、條件或相鄰職業。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "探索你偏好的工作活動",
+        "description": "用何倫想想你更喜歡資料追溯、實作驗證或研究。",
+        "purposeHint": "可先做偏好排序，再核手上職缺。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核對想要的工作方式",
+        "description": "想想能否接受回件時間、跨組找人與反覆核條件。",
+        "purposeHint": "目前作答頁與完整興趣報告範例使用簡體中文。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換一對製造或研究職務",
+        "description": "若更在意設計圖或實驗室工作，可看下一對。",
+        "purposeHint": "把同一個覆核責任問題帶去比較。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "保存自己做的版本摘要",
+        "description": "只寫匿名樣例、可公開的技能和面試要查的證據。",
+        "purposeHint": "保留一張拒絕強推採用的紀錄。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "電機工程師職業檔案",
+        "href": "/zh-TW/career/jobs/electrical-engineers"
+      },
+      {
+        "label": "材料科學研究員職業檔案",
+        "href": "/zh-TW/career/jobs/materials-scientists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "材料報告能替成品直接換料嗎？",
+      "answer": "先核哪些試片、條件與批次有明列。成品還要有適用圖號與驗收附件。送審時分兩張摘要交負責人，讓採用者查權責和目前的證據。"
+    },
+    {
+      "id": "faq-2",
+      "question": "兩個職業都要技師證嗎？",
+      "answer": "電機一般工程職依雇主任用，專任電氣技術人員配置或依法要求簽證是特定任用。材料研究按研究方向、產業、方法與機構要求，TAF 實驗室認證與個人職稱分開。"
+    },
+    {
+      "id": "faq-3",
+      "question": "2026 年 AI 可以整理多少資料？",
+      "answer": "可用獲准文件產生圖號差異表、協助抄錄厚度與批號，或起草退補通知。由人員核原件、樣品涵蓋、試片是否有代表性、成品驗收與授權。未公開資料須依機構規定。"
+    },
+    {
+      "id": "faq-4",
+      "question": "談薪怎麼避免拿寬組當報價？",
+      "answer": "先問保底月薪、保證發放月數、固定津貼和條件獎金。再問定級基準、試用後調薪及升等責任。問工作是否主要只登打批號、轉寄報告或催收附件，還是能參與成品及取樣評估。把同城、同雇用、同職等、同工時的書面條件做對照。"
+    },
+    {
+      "id": "faq-5",
+      "question": "大學或研究法人開缺，要看哪個證據？",
+      "answer": "先讀該機構原公告和聘期，問續約條件、成果歸屬、發表及接案責任。政府與小學以上學校的同職月薪不能從這份職類調查代入。公開研究報告則可用於展示你如何判讀單篇範圍。"
+    },
+    {
+      "id": "faq-6",
+      "question": "如何判斷一份報告有沒有涵蓋新批？",
+      "answer": "找原報告的試片、材料批次、取樣範圍及報告修訂，以原來源可追為原則。沒有新批紀錄就列待補；先問材料主持人可否另附範圍摘要，工程側仍需核新版成品證據。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "薪資原表",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部完整調查表 3 全體",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30"
+        },
+        {
+          "label": "勞動部表 5 電子零組件製造業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=65"
+        },
+        {
+          "label": "勞動部表 15 專業、科學及技術服務業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=136"
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "電機任用與法定角色",
+      "links": [
+        {
+          "label": "電業法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030011"
+        },
+        {
+          "label": "用電場所及專任電氣技術人員管理規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130071"
+        },
+        {
+          "label": "考選部技師考試規則修正附件",
+          "href": "https://wwwc.moex.gov.tw/main/controls/wHandEditorExtend_File.ashx?Fun=Menu&file_id=1664&item_id=235&menu_id=235#page=11"
+        },
+        {
+          "label": "電業設備及用戶用電設備工程設計及監造範圍認定標準",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130020"
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "title": "臺灣材料分析與認可",
+      "links": [
+        {
+          "label": "工研院奈米共同實驗室",
+          "href": "https://emda.itri.org.tw/lab/about.aspx"
+        },
+        {
+          "label": "工研院 TAF 認證檢測報告說明",
+          "href": "https://emda.itri.org.tw/service/service07.aspx"
+        },
+        {
+          "label": "TAF 測試實驗室認證",
+          "href": "https://www.taftw.org.tw/applyCert/field/isoiec17025TestLab/"
+        },
+        {
+          "label": "標檢局國家度量衡標準實驗室",
+          "href": "https://www.bsmi.gov.tw/bsmiGIP/wSite/ct?ctNode=8972&mp=111&xItem=90402"
+        },
+        {
+          "label": "勤眾興業電子硬體工程師 14774881",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=364946&HIRE_ID=14774881&R2=11"
+        }
+      ]
+    }
+  ]
+}

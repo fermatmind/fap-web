@@ -1,0 +1,657 @@
+{
+  "pairId": "hosts-and-hostesses-restaurant-lounge-and-coffee-shop-vs-receptionists-and-information-clerks",
+  "locale": "en",
+  "title": "Restaurant Host vs. Receptionist: Seating a Party or Routing a Visitor?",
+  "shortTitle": "Restaurant Host vs. Receptionist",
+  "description": "Compare seating and visitor intake, pay, training, working conditions and two real front-desk forms.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A party arrives just as its table is being cleared. At another desk, a visitor arrives before the employee they came to see is available. The restaurant host coordinates seating with the service team; the receptionist checks the appointment, contacts the employee and directs the visitor under the site’s rules. Both make waiting understandable, but the information that changes the next step is different. Explore hosting if you enjoy moving arrivals through a dining room; explore reception if you prefer routing visitors, calls and information across an organization. Actual positions can combine tasks, so compare the assignment and decision authority.",
+    "roleA": {
+      "badgeTitle": "Restaurant Host",
+      "riasecLabel": "Holland SEC",
+      "aliases": "Host, hostess, greeter, dining coordinator",
+      "keywords": "Waitlist, party size, table map, server rotation"
+    },
+    "roleB": {
+      "badgeTitle": "Receptionist and Information Clerk",
+      "riasecLabel": "Holland CES",
+      "aliases": "Receptionist, front desk receptionist, information assistant, scheduler",
+      "keywords": "Visitor log, appointment calendar, directory, telephone switchboard"
+    },
+    "interviewBoundaryTitle": "What would I own?",
+    "interviewBoundaryQuestions": [
+      "Would I manage table readiness and server rotation, or visitor intake and appointment messages?",
+      "Who approves an exception to seating or a visitor’s access past reception?"
+    ],
+    "riasecBoundaryNote": "Holland badges rank the top three dimensions of FermatMind’s six-axis interest vectors. Interests are prompts for exploration, not proof of ability or a hiring recommendation."
+  },
+  "topology": {
+    "title": "One arrival, two work cycles",
+    "summary": "A visitor to a business complex may first reach an office reception and later arrive at a restaurant. The following handoff is simulated; each establishment sets its own permissions.",
+    "ariaLabel": "Two arrival cycles connect a visitor with the appropriate employee or table.",
+    "leftZoneTitle": "Host: the meal",
+    "leftSteps": [
+      {
+        "title": "Record the party",
+        "detail": "Check party size, arrival time and reservation or place on the waitlist."
+      },
+      {
+        "title": "Confirm readiness",
+        "detail": "Check the table map and ask the service team which suitable table is ready."
+      },
+      {
+        "title": "Seat and hand off",
+        "detail": "Apply the seating policy, direct the party and tell the server what they need to know."
+      }
+    ],
+    "centerZoneTitle": "Guest arrival",
+    "upperBridge": {
+      "title": "Office to guest",
+      "line1": "Appointment status",
+      "line2": "Directions"
+    },
+    "lowerBridge": {
+      "title": "Guest to restaurant",
+      "line1": "Party size",
+      "line2": "Reservation or wait"
+    },
+    "rightZoneTitle": "Reception: the visit",
+    "rightSteps": [
+      {
+        "title": "Identify the purpose",
+        "detail": "Greet the visitor and use the appointment calendar or directory as site policy permits."
+      },
+      {
+        "title": "Reach the employee",
+        "detail": "Contact the person expecting the visitor and record the message accurately."
+      },
+      {
+        "title": "Direct after confirmation",
+        "detail": "Give the next instruction within site policy; escalate an access exception to the authorized lead."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the welcome",
+    "summary": "Both roles make arrivals understandable. The matrix distinguishes their immediate deliverables, settings, handoffs and costs of the work. The last three dimensions cover tools, entry and authority.",
+    "roleAColumn": "Restaurant Host",
+    "roleBColumn": "Receptionist and Information Clerk",
+    "expandButtonLabel": "Show 3 more dimensions: Tools, Entry and Authority",
+    "collapseButtonLabel": "Hide 3 extra dimensions",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Deliverable",
+        "roleA": "A usable waitlist, suitable seating and a handoff to the server.",
+        "roleB": "A visitor intake, accurate message or appointment record and directions to the right person.",
+        "defaultVisible": true
+      },
+      {
+        "id": "venue",
+        "dimension": "Employer and setting",
+        "roleA": "Restaurants, lounges and coffee shops. A particular role may combine host duties with other service work.",
+        "roleB": "Offices, medical practices and other establishments; information and privacy procedures depend on the setting.",
+        "defaultVisible": true
+      },
+      {
+        "id": "service",
+        "dimension": "Work cycle",
+        "roleA": "Arrival, party size, table readiness, server rotation and seating are connected during service. A table that appears empty is not necessarily ready.",
+        "roleB": "Arrival, purpose, appointment, employee availability and site access conditions must be reconciled. A visitor's appointment is not itself permission to pass a restricted point.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "Coordination and authority",
+        "roleA": "Confirm readiness with the team and apply the shift's seating rules. Escalate exceptions to the assigned lead; a waitlist is not an authorization to promise a table at a specific time.",
+        "roleB": "Check the directory or calendar, contact the intended employee and follow the organization's access procedure. A receptionist's authority to issue badges, admit visitors or change appointments depends on the site.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work conditions",
+        "roleA": "Standing and walking, guest-facing service and changing demands can be tiring. Ask how shifts, breaks, weekend work and guest complaints are handled.",
+        "roleB": "Desk and telephone work can be interrupted by walk-ins, calls and messages. Sustained attention, repetitive data entry and difficult interactions are practical trade-offs; ask about coverage and workstation setup.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Front-line tools",
+        "roleA": "Reservation system, waitlist, table map, menus and server rotation. A paper or digital record is useful only when the current table status is confirmed with the service team.",
+        "roleB": "Visitor log, appointment calendar, directory, telephone switchboard and message slips. Follow the site's privacy rules and share only information needed for the handoff.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and development",
+        "roleA": "BLS identifies no formal educational credential and short-term on-the-job training as typical. A paid job can provide experience in queue updates and table assignment; actual requirements vary.",
+        "roleB": "BLS identifies high school diploma or equivalent and short-term on-the-job training as typical. Practice accurate messages, scheduling and directions; a specific practice may require additional software or domain training.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Credential and boundaries",
+        "roleA": "Food-handler rules depend on duties, facility and state; Los Angeles County includes hosts who handle food. A greeting-only title is not enough to establish coverage.",
+        "roleB": "The title alone does not establish a food-handler requirement. A receptionist undertaking food work must check the actual state and facility rules; employer-requested software training is distinct from a state credential.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When a visitor has an appointment and a meal",
+    "summary": "In this simulated business complex, a visitor has an office appointment and later joins a restaurant party. The same person reaches two desks, but each worker has a different handoff.",
+    "triggerLabel": "The situation: ",
+    "triggerBody": "The employee has not confirmed availability for the office visit. At the restaurant, the four-person party’s suitable table is still being reset. The receptionist may contact the employee; the restaurant host may request a table-ready update. Site and shift leads approve exceptions under this simulation.",
+    "triggerCaveat": "This is an illustrative allocation of authority, not a rule for every office or restaurant. Do not infer a confirmed time from a record or an empty table.",
+    "rows": [
+      {
+        "stage": "Office arrival",
+        "roleLabel": "Receptionist and Information Clerk",
+        "tone": "roleB",
+        "verifiedFacts": "The visitor reports an appointment; the employee’s availability is unconfirmed.",
+        "openGaps": "The employee has not responded and access beyond reception is unresolved.",
+        "actionAndApproval": "Record the arrival according to site policy, contact the employee, and keep the visitor informed. The designated site lead decides an access exception."
+      },
+      {
+        "stage": "Restaurant arrival",
+        "roleLabel": "Restaurant Host",
+        "tone": "roleA",
+        "verifiedFacts": "A party of four is waiting; the suitable table is being reset.",
+        "openGaps": "The service team has not confirmed that the table is ready or provided a reliable wait estimate.",
+        "actionAndApproval": "Record the party and ask the service team for a readiness update. A shift lead decides an exception to the seating rules."
+      },
+      {
+        "stage": "Close the handoffs",
+        "roleLabel": "Authorized staff",
+        "tone": "roleB",
+        "verifiedFacts": "Each team controls its own part of the visit.",
+        "openGaps": "Office access approval and table readiness are separate confirmations.",
+        "actionAndApproval": "The receptionist gives directions after the site’s conditions are met; the host seats only after the table is ready and the seating policy or approved exception permits it."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When the handoff is complete",
+    "recoveryAcceptanceCriteria": "For the office, record the employee response and the site’s access decision without exposing private details. For the restaurant, record the confirmed table status and the handoff to the assigned server. Until each condition is met, keep its status open and identify who follows up.",
+    "defenseLayerNote": "A visitor log and a restaurant waitlist provide useful fields, but neither form grants authority to admit a visitor, promise a table or change the organization’s rules."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry costs and food-handling boundaries",
+    "summary": "National distributions provide a starting point; a job offer depends on hours, responsibilities and the employer’s terms.",
+    "salaryHeading": "How to read the wage estimates",
+    "salaryBody": "The May 2025 national distributions overlap: the host 90th percentile of $43,990 exceeds the receptionist 10th percentile of $28,760. At the 10th, 25th, median, 75th and 90th percentiles respectively, host annual wages are $22,340 / $27,570 / $31,200 / $36,250 / $43,990; receptionist annual wages are $28,760 / $33,960 / $38,010 / $45,130 / $49,950. The categories, country, year and annual units are aligned, so the $6,810 difference between medians is descriptively comparable; it is not a matched-person premium or expected starting difference. California medians are $36,640 and $44,100; Texas medians are $27,080 and $35,210, respectively. These describe separate labor markets, not a relocation guarantee. OEWS covers wage and salary employees; it excludes self-employed workers, overtime premiums and benefits. Annualized figures do not guarantee a full-time schedule.\n\nBoth offers can be hourly, but the practical amount paid depends on the rate and scheduled hours. A host offer may include tips or tip-sharing where lawful; a receptionist offer may include paid leave, benefits or a shift differential. None is automatic. A short training course can have fees and time costs, while paid on-the-job training can provide earnings during learning. BLS typical entry routes do not require a college degree for either occupation. If considering optional postsecondary training, compare the net tuition after grants, borrowing, lost paid hours and possible employer reimbursement. For illustration, assume a host earns $25,000 each year and a receptionist earns $30,000 yearly after a $3,000 course paid without borrowing. By year five gross earnings less course cost are $125,000 and $147,000. These are assumptions, not predictions, and omit taxes and living expenses. For your own budget, subtract annual living expenses and loan payments, and state future wage and hour assumptions; paid training and borrowing interest can change the result.\n\nCompare offers in the same city and at similar responsibility using guaranteed rate and paid hours first. Show tips, overtime, benefits, paid leave, commute and training costs separately. Check whether the pay grade and review recognize independent seating coordination, shift responsibility, calendar management or handling a specialized front desk. Ask whether a beginner can learn and perform substantive handoffs rather than spend every shift copying names without a chance to understand or correct the workflow. These questions make the offer comparable without asserting that a specific skill causes a particular income ceiling.",
+    "certs": [
+      {
+        "name": "California food handler card",
+        "officialScope": "Los Angeles County lists hosts and hostesses who handle food among covered food employees and describes exceptions for certain facilities.",
+        "workplaceBoundary": "A title alone does not establish coverage. Actual duties, facility type and local rules matter; receptionists who do not perform food work should not assume a food card is required.",
+        "verificationTips": "Use current official guidance and match it to the actual duties and establishment before selecting training.",
+        "officialLinks": [
+          {
+            "label": "Los Angeles County food handler card",
+            "href": "https://publichealth.lacounty.gov/eh/docs/permit/food-facility-information-packet.pdf#page=5",
+            "note": "Lists hosts who handle food and facility exceptions; verify current local rules."
+          }
+        ]
+      },
+      {
+        "name": "Texas food handler training",
+        "officialScope": "Texas DSHS defines food employees by work with unpackaged food, equipment, utensils or food-contact surfaces; it describes accredited training within 30 days.",
+        "workplaceBoundary": "The state lists exceptions, including certified food managers and establishments serving only prepackaged items, plus specified supervised categories. The office or host title does not settle coverage.",
+        "verificationTips": "Check the actual work and facility against the FAQ and local health authority.",
+        "officialLinks": [
+          {
+            "label": "Texas DSHS food handler FAQ",
+            "href": "https://www.dshs.texas.gov/licensing-food-handler-training-programs/frequently-asked-questions-food-handler-education-or-training-programs",
+            "note": "Food employee definition, timing and exemptions."
+          }
+        ]
+      },
+      {
+        "name": "Education and employer training",
+        "officialScope": "BLS describes no formal educational credential as typical for hosts and a high school diploma or equivalent as typical for receptionists; both list short-term on-the-job training.",
+        "workplaceBoundary": "These are occupational descriptions, not universal legal licenses. An employer can specify training or experience for a particular opening.",
+        "verificationTips": "Compare the written job requirements, whether instruction is paid, and who supplies any required training.",
+        "officialLinks": [
+          {
+            "label": "BLS occupational characteristics",
+            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+            "note": "Typical education and training for both occupational rows."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Four offer questions",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Base and hours",
+        "question": "What rate and paid hours are guaranteed, and how is overtime handled?"
+      },
+      {
+        "label": "Review and level",
+        "question": "Which seating, scheduling or front-desk responsibilities count in the pay grade and review?"
+      },
+      {
+        "label": "Substantive work",
+        "question": "Can a beginner learn a seating handoff or manage visitor messages with supervision?"
+      },
+      {
+        "label": "Total package",
+        "question": "How are tips, benefits, paid leave and training costs treated?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a 30-day sample without a login",
+    "summary": "Choose a track. Use the public forms and invented codes on paper or in a local file; do not contact guests or enter private information. A portfolio shows practice, not a credential or a guarantee of work. Each week produces a different artifact and a visible check.",
+    "tracks": [
+      {
+        "id": "host",
+        "title": "Guest-flow portfolio",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Input: the O*NET host tasks and an invented dining room. Draw six numbered tables with two capacities and a legend. Acceptance: compare three simulated party sizes with the capacities, show all six tables and mark any assignment requiring the shift lead’s approval."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Input: the SpotOn blank waitlist. Create five coded parties with invented arrival times and party sizes. Acceptance: all five appear once in arrival order, and quoted wait or section remains blank where unconfirmed. Use no actual guest names or contact details."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Input: your table map and waitlist. Write a service-team handoff for two simulated table-status changes and two guest updates. Acceptance: each identifies a count, readiness status and next confirmation; neither promises seating at an unconfirmed table."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Input: your previous three artifacts. Assemble a shift packet with a revised table map, waitlist and a short reflection about one change. Acceptance: party counts and status match throughout, and the person who can approve a policy exception is identified."
+          }
+        ]
+      },
+      {
+        "id": "reception",
+        "title": "Reception portfolio",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Input: O*NET reception tasks and an invented office. Make a one-page directory of six rooms and functions, then route three coded visitors. Acceptance: show all three routes and one unknown destination requiring confirmation; no real locations or visitor data are needed."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Input: the NCPA blank visitor log. Make five coded entries with invented dates, arrival times and purposes. Acceptance: all five rows can be checked; departure and employee initials stay open until the corresponding simulated events occur."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Input: your directory and two invented calls. Write two message slips using a callback code, reason and intended recipient, plus an escalation for an unknown answer. Acceptance: both have a clear recipient and neither contains an invented response or actual personal data."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Input: your directory, log and message slips. Assemble a desk packet and a handoff identifying one unresolved appointment. Acceptance: arrival and departure statuses agree across artifacts, and a stated simulated site policy identifies who decides access."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Choose skills to practice, then independently consider the conditions you can accept. These are prompts, not a combined score or a prediction of success.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "queue",
+        "track": "roleA",
+        "label": "Track a waitlist",
+        "summary": "Keep party size, status and handoff clear.",
+        "interviewQuestions": [
+          "How does the host get a table-ready update?"
+        ]
+      },
+      {
+        "id": "service",
+        "track": "roleA",
+        "label": "Coordinate the room",
+        "summary": "Explain a seating constraint without inventing a wait.",
+        "interviewQuestions": [
+          "Who decides an exception to the table rotation?"
+        ]
+      },
+      {
+        "id": "messages",
+        "track": "roleB",
+        "label": "Take accurate messages",
+        "summary": "Capture the caller’s request and intended recipient.",
+        "interviewQuestions": [
+          "How are messages prioritized when calls and visitors arrive together?"
+        ]
+      },
+      {
+        "id": "directory",
+        "track": "roleB",
+        "label": "Route a visitor",
+        "summary": "Use a directory and check a destination before giving directions.",
+        "interviewQuestions": [
+          "What access decisions can the receptionist make?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "standing",
+        "track": "roleA",
+        "label": "Standing and guest contact",
+        "summary": "Consider time on your feet and handling a queue.",
+        "interviewQuestions": [
+          "How are breaks and difficult guest situations handled?"
+        ]
+      },
+      {
+        "id": "shift",
+        "track": "roleA",
+        "label": "Shift timing",
+        "summary": "Compare evening or weekend shifts with your availability.",
+        "interviewQuestions": [
+          "What paid hours and advance notice does the schedule provide?"
+        ]
+      },
+      {
+        "id": "interruptions",
+        "track": "roleB",
+        "label": "Interruptions",
+        "summary": "Consider calls while checking in visitors or recording information.",
+        "interviewQuestions": [
+          "Who covers the desk when several tasks arrive at once?"
+        ]
+      },
+      {
+        "id": "desk",
+        "track": "roleB",
+        "label": "Desk and screen work",
+        "summary": "Consider sitting, repetitive data entry and privacy responsibilities.",
+        "interviewQuestions": [
+          "How are breaks, workstation adjustments and secure records handled?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring an actual opening and mark its deliverable, decision owner and working conditions."
+    ],
+    "crossTrackNote": "Guest communication and accurate records can transfer in either direction; table policies, visitor access and authority must be learned at the new workplace.",
+    "offlinePrintHint": "Save the questions and record each employer’s answers separately."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a five-minute arrival handoff",
+    "summary": "Choose one track and work on paper. Use the blank public form and the simulated facts below. Do not contact anyone or enter real personal information. These forms illustrate fields, not universal site policy.",
+    "publicLinksHeading": "Public forms: ",
+    "publicLinks": [
+      {
+        "label": "SpotOn restaurant waitlist",
+        "href": "https://www.spoton.com/printable-restaurant-waitlist-template.pdf",
+        "note": "One-page blank form: party size, arrival, quoted wait and section."
+      },
+      {
+        "label": "NCPA visitor log",
+        "href": "https://www.ncpa.co/pdf/frontendoverhaul/Visitor-Log-Template.pdf",
+        "note": "One-page blank form: date, name, company, time in and out, purpose and initials."
+      }
+    ],
+    "factSummaryHeading": "Exercise facts: ",
+    "factSummary": "At 12:10 a four-person restaurant party A arrives. A two-person table is ready; a four-person table is being reset, with no confirmed ready time. Only the shift lead can approve an exception to the table assignment policy.\n\nSeparately, visitor B arrives for a 12:00 office appointment with employee C. C has not confirmed availability; B’s actual arrival time and date are not supplied. The receptionist may record an arrival and contact C. The site lead approves entry past reception. No one has authorized disclosure of contact details. These people, conditions and permissions are simulated.",
+    "taskA": {
+      "title": "Track A: restaurant",
+      "instruction": "Use the waitlist headings to record A, the party size and arrival time. Identify unconfirmed fields, draft a guest update and tell the service team what must be confirmed before seating."
+    },
+    "taskB": {
+      "title": "Track B: reception",
+      "instruction": "Use the visitor log headings to record B’s appointment purpose with codes. Identify unknown fields, draft an update and contact C. Explain the access decision and when departure can be recorded."
+    },
+    "rubricTitle": "Check your response",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Meet both shared checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Both: Distinguish known arrival information from unknown readiness or availability; do not invent times.",
+      "Both: Name the relevant authority and confirmation needed to proceed; do not disclose contact details.",
+      "Track A: Record A, four people and 12:10; leave quoted wait and section open until confirmed.",
+      "Track A: Seek confirmation of a suitable ready table and send a policy exception to the shift lead.",
+      "Track B: Record B and the 12:00 appointment purpose; leave unknown date, time in, time out and initials open.",
+      "Track B: Contact C; the site lead approves entry, and time out is entered only after departure."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Record A, four people, arrival 12:10; leave quoted wait and section blank. Tell A the four-person table is being reset and no ready time has been confirmed. Tell the service team the count and arrival time and ask them to confirm readiness. Do not seat four at the ready two-person table or promise an estimate. The shift lead decides an exception; proceed when a suitable table is confirmed ready and the seating policy or approved exception permits it. Do not disclose contact details.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Record B and the purpose as an appointment with C at 12:00. The date and actual arrival time are unknown, so leave date and time in open, along with time out and employee initials. Tell B that C’s availability is unconfirmed, then notify C that B is waiting without sharing contact details. The site lead approves entry past reception under this simulated policy. Enter time out only after B departs, and do not infer it from the appointment time."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Choose the tool that answers your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore six interest dimensions and activities to try.",
+        "purposeHint": "Start here if your direction is still open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on activities, work style and conditions.",
+        "purposeHint": "Use this when working conditions are your question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put another pair of career profiles side by side.",
+        "purposeHint": "Use this for an adjacent role on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record actions",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Keep interview questions",
+        "description": "Record duties, conditions and evidence to check.",
+        "purposeHint": "Use this when you are ready to follow up.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Restaurant Host",
+        "href": "/en/career/jobs/hosts-and-hostesses-restaurant-lounge-and-coffee-shop"
+      },
+      {
+        "label": "Receptionist and Information Clerk",
+        "href": "/en/career/jobs/receptionists-and-information-clerks"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare pay and growth in these jobs?",
+      "answer": "Compare the guaranteed pay and what the work lets you learn. A host offer may include an hourly rate, scheduled hours and lawful tip-sharing; reception may offer an hourly rate or salary, benefits and paid leave. No extra is automatic. Ask whether the employer’s grade and review recognize independent seating coordination, appointment management or specialized front-desk duties. A role limited to copying names without learning the handoff can provide less practice in substantive decisions than supervised work. For same-city, similar-level offers, calculate base pay with realistic paid hours and list tips, overtime and bonuses separately. Add benefits, paid leave, commute and training costs, then compare again without uncertain extras."
+    },
+    {
+      "id": "transfer",
+      "question": "Can I move between hosting and reception?",
+      "answer": "Yes. Both use clear updates, accurate records and a handoff to another worker. A host moving to an office can practice taking messages, checking a calendar, using a directory and following visitor access rules. A receptionist moving to a restaurant can practice matching party sizes with a table map and communicating with servers. Bring a paper sample of each task and describe what was confirmed, what was unknown and who could decide an exception. Transferable communication does not automatically transfer access or seating authority."
+    },
+    {
+      "id": "education",
+      "question": "Do I need a degree for either role?",
+      "answer": "A college degree is not the typical BLS entry requirement for either occupation. BLS lists no formal educational credential for hosts and a high school diploma or equivalent for receptionists, with short-term on-the-job training for both. These describe the occupation, not every advertisement or a guarantee of being hired. Compare whether training is paid, what software or service tasks are taught, and whether an optional course has a net cost after grants or employer support. A paid entry position can provide experience while you explore further education."
+    },
+    {
+      "id": "food",
+      "question": "Does either job require a food handler card?",
+      "answer": "The answer depends on duties and jurisdiction. Los Angeles County lists hosts who handle food, and describes exceptions for certain facilities. Texas defines food employees by work involving unpackaged food, food equipment, utensils or food-contact surfaces, and lists exemptions. An office receptionist or restaurant host title alone does not determine coverage. Check the current state and local guidance against the actual establishment and tasks. Food safety manager certification and a food handler card have different purposes; do not assume one substitutes for another without the relevant rule."
+    },
+    {
+      "id": "conditions",
+      "question": "Which schedule and environment should I expect?",
+      "answer": "The actual opening determines the schedule. Restaurant hosting can involve standing, walking and shifts around meal periods, including evenings or weekends. Reception may combine desk work, phone calls and walk-in visitors, and the tasks can interrupt each other. Ask for a recent schedule, paid hours, coverage for breaks and support during difficult interactions. A role’s environment can matter as much as the tasks: compare your tolerance for time on your feet, repetitive records and frequent contact separately from your interest in helping people."
+    },
+    {
+      "id": "automation",
+      "question": "What can software or AI assist with in 2026?",
+      "answer": "A reservation tool can organize a waitlist, and an appointment calendar or telephone system can help route messages. A text tool may draft a neutral update using information the organization permits it to receive. A person still checks table readiness, the correct recipient, privacy rules and any access or seating decision assigned by the employer. A generated estimate is not confirmation that a table is ready or that an employee is available. Do not enter real visitor or patient information into an unapproved tool."
+    },
+    {
+      "id": "exercise",
+      "question": "What will the five-minute exercise tell me?",
+      "answer": "It lets you experience one small handoff in either role. The forms are real public examples, while the people, times and permissions in the exercise are simulated. Notice whether you enjoy matching a party to a ready table or sorting an appointment and message. The exercise does not measure overall competence, prove hiring suitability or replace workplace training. Use a longer paper portfolio and questions about a real job to check the work and conditions before deciding."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupational tasks, entry and wages",
+      "links": [
+        {
+          "label": "O*NET restaurant hosts",
+          "href": "https://www.onetonline.org/link/summary/35-9031.00",
+          "note": "2026 occupational tasks and scope."
+        },
+        {
+          "label": "O*NET receptionists",
+          "href": "https://www.onetonline.org/link/summary/43-4171.00",
+          "note": "2026 occupational tasks and scope."
+        },
+        {
+          "label": "National Host wages",
+          "href": "https://www.onetonline.org/link/localwages/35-9031.00",
+          "note": "BLS May 2025 OEWS occupational employee estimates."
+        },
+        {
+          "label": "California Host wages",
+          "href": "https://www.onetonline.org/link/localwages/35-9031.00?st=CA",
+          "note": "BLS May 2025 OEWS occupational employee estimates."
+        },
+        {
+          "label": "Texas Host wages",
+          "href": "https://www.onetonline.org/link/localwages/35-9031.00?st=TX",
+          "note": "BLS May 2025 OEWS occupational employee estimates."
+        },
+        {
+          "label": "National Receptionist wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4171.00",
+          "note": "BLS May 2025 OEWS occupational employee estimates."
+        },
+        {
+          "label": "California Receptionist wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4171.00?st=CA",
+          "note": "BLS May 2025 OEWS occupational employee estimates."
+        },
+        {
+          "label": "Texas Receptionist wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4171.00?st=TX",
+          "note": "BLS May 2025 OEWS occupational employee estimates."
+        },
+        {
+          "label": "BLS occupational characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Typical education and training for both occupational rows."
+        },
+        {
+          "label": "BLS receptionists",
+          "href": "https://www.bls.gov/ooh/office-and-administrative-support/receptionists.htm",
+          "note": "Work, entry and setting."
+        },
+        {
+          "label": "BLS food and beverage workers",
+          "href": "https://www.bls.gov/ooh/food-preparation-and-serving/food-and-beverage-serving-and-related-workers.htm",
+          "note": "Work setting and training."
+        },
+        {
+          "label": "BLS May 2025 OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Survey scope and wage measurement."
+        },
+        {
+          "label": "BLS percentile wages",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Interpretation of percentiles."
+        },
+        {
+          "label": "DOL wage and hour FAQ",
+          "href": "https://www.dol.gov/agencies/whd/flsa/faq",
+          "note": "Federal wage and hour context."
+        },
+        {
+          "label": "Federal Student Aid: evaluate offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Education costs and financial aid comparison."
+        },
+        {
+          "label": "Microsoft Outlook scheduling",
+          "href": "https://support.microsoft.com/en-us/outlook/training/manage-your-calendar-and-contacts-in-outlook",
+          "note": "Appointments and scheduling assistant."
+        },
+        {
+          "label": "OSHA computer workstations",
+          "href": "https://www.osha.gov/etools/computer-workstations/components/desks",
+          "note": "Workstation placement and posture guidance."
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "Food handling guidance",
+      "links": [
+        {
+          "label": "Los Angeles County food handler card",
+          "href": "https://publichealth.lacounty.gov/eh/docs/permit/food-facility-information-packet.pdf#page=5",
+          "note": "Lists hosts who handle food and facility exceptions; verify current local rules."
+        },
+        {
+          "label": "Texas DSHS food handler FAQ",
+          "href": "https://www.dshs.texas.gov/licensing-food-handler-training-programs/frequently-asked-questions-food-handler-education-or-training-programs",
+          "note": "Food employee definition, timing and exemptions."
+        }
+      ]
+    },
+    {
+      "id": "forms",
+      "title": "Public blank forms",
+      "links": [
+        {
+          "label": "SpotOn restaurant waitlist",
+          "href": "https://www.spoton.com/printable-restaurant-waitlist-template.pdf",
+          "note": "One-page blank form: party size, arrival, quoted wait and section."
+        },
+        {
+          "label": "NCPA visitor log",
+          "href": "https://www.ncpa.co/pdf/frontendoverhaul/Visitor-Log-Template.pdf",
+          "note": "One-page blank form: date, name, company, time in and out, purpose and initials."
+        }
+      ]
+    }
+  ]
+}

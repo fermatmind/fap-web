@@ -1,0 +1,588 @@
+{
+  "pairId": "clergy-vs-social-and-community-service-managers",
+  "locale": "en",
+  "title": "Clergy vs. Community Service Managers: Guide a Faith Community or Run a Service Program?",
+  "shortTitle": "Clergy vs. Community Service Managers",
+  "description": "Compare clergy and social and community service managers, their work, wages, preparation and program handoffs.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At a neighborhood center, a resident asks for a spiritual conversation and for a reliable meal schedule. A clergy member may begin by asking what spiritual support the resident wants. A social and community service manager may need to check staffing, capacity and program information before describing the next meal. A good handoff respects both requests without turning a private conversation into a program record.\n\nClergy provide religious leadership and spiritual guidance in the context of a particular tradition and community. Social and community service managers coordinate programs and the people delivering services. Their work can overlap in a faith-based organization, but the two titles answer different questions: who provides spiritual leadership, and who is accountable for the service's operation? A single person can hold both responsibilities if the organization assigns them; neither title alone proves authority to make every promise.\n\nFermatMind ranks occupational interest vectors as Holland SEA for clergy and Holland ESC for social and community service managers. O*NET separately publishes SE and ESC, respectively. These patterns describe interests, not religious belief or professional qualifications.\n",
+    "roleA": {
+      "badgeTitle": "Clergy member",
+      "riasecLabel": "Holland SEA",
+      "aliases": "Religious leader, minister, faith-community leader",
+      "keywords": "Spiritual care, worship, community, support"
+    },
+    "roleB": {
+      "badgeTitle": "Social and community service manager",
+      "riasecLabel": "Holland ESC",
+      "aliases": "Community program manager, social service manager, program director",
+      "keywords": "Program, staffing, capacity, reporting"
+    },
+    "interviewBoundaryTitle": "Who owns each decision?",
+    "interviewBoundaryQuestions": [
+      "Who approves spiritual support, service capacity and spending?",
+      "How are private information and referrals handled?"
+    ],
+    "riasecBoundaryNote": "FermatMind vector rankings and O*NET interest codes describe interests, not qualifications."
+  },
+  "topology": {
+    "title": "One resident, two service questions",
+    "summary": "A simulated resident asks about spiritual support and a community meal program.",
+    "ariaLabel": "Spiritual support and service-program handoff",
+    "leftZoneTitle": "Clergy",
+    "leftSteps": [
+      {
+        "title": "Listen",
+        "detail": "Ask what spiritual support the resident wants."
+      },
+      {
+        "title": "Clarify",
+        "detail": "Check the faith community’s scope and consent."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Share only an authorized service question with the manager."
+      }
+    ],
+    "centerZoneTitle": "Shared request",
+    "upperBridge": {
+      "title": "Resident choice",
+      "line1": "The resident chooses what to share.",
+      "line2": "A private conversation is not automatically a program record."
+    },
+    "lowerBridge": {
+      "title": "Capacity",
+      "line1": "Four events have 60 planned attendance places.",
+      "line2": "Fifty entries do not establish unique people or unmet need."
+    },
+    "rightZoneTitle": "Program manager",
+    "rightSteps": [
+      {
+        "title": "Receive",
+        "detail": "Identify the authorized meal-program question."
+      },
+      {
+        "title": "Reconcile",
+        "detail": "Check the schedule, tally and missing information."
+      },
+      {
+        "title": "Respond",
+        "detail": "Ask staff about capacity before making a promise."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "The distinction is practical, not a ranking of whose contribution matters. A program manager may meet with community members to identify needs and evaluate an intervention, while a clergy member may coordinate volunteers and respond to urgent requests. The employer's job description, the community's expectations and the actual authority delegated to a person determine what they can do. Ask how decisions are made when a resident needs both a conversation and a service.",
+    "roleAColumn": "Clergy",
+    "roleBColumn": "Social and community service manager",
+    "expandButtonLabel": "Show 3 more rows: work cost, preparation and boundary",
+    "collapseButtonLabel": "Hide 3 rows: work cost, preparation and boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Purpose",
+        "roleA": "Religious leadership, worship and spiritual guidance.",
+        "roleB": "Coordinate community programs, staffing and service delivery.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "First question",
+        "roleA": "What kind of support does this person want within the faith community's scope?",
+        "roleB": "What service is available, and who can deliver it?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Deliverables",
+        "roleA": "A service, teaching plan, pastoral conversation or community activity.",
+        "roleB": "A program schedule, staffing plan, budget or outcome report.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "Religious texts, teaching materials, calendars and community contact lists.",
+        "roleB": "Spreadsheets, program records, budgets and project schedules.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Employers and setting",
+        "roleA": "Religious communities and faith organizations appoint clergy for worship, spiritual support and community activities.",
+        "roleB": "Managers work for individual and family services, government or community organizations; programs vary by employer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "Evening ceremonies, difficult conversations and community expectations.",
+        "roleB": "Staffing gaps, reporting deadlines, budget tradeoffs and competing needs.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "Formation, education and appointment depend on the religious body.",
+        "roleB": "A bachelor's degree and related experience are typical, according to BLS.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "Appointment does not automatically authorize a service commitment.",
+        "roleB": "Program authority does not establish a faith leadership credential.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A meal program with an incomplete count",
+    "summary": "A simulated resident requests spiritual support and information about a community meal program. The clergy member asks what support the person wants and may pass an agreed service question to the manager only under the organization’s applicable privacy procedures.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "Four planned events have 15 places each: 60 attendance places. A paper tally has 50 entries. The difference is 10, but repeat attendance, cancellations, unmet need and available openings are unknown.",
+    "triggerCaveat": "No actual contact, disclosure, service or filing is authorized.",
+    "rows": [
+      {
+        "stage": "Spiritual support",
+        "roleLabel": "Clergy",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated resident asks about spiritual support.",
+        "openGaps": "Preferred contact, consent and community procedures are not supplied.",
+        "actionAndApproval": "Ask a noncoercive question and avoid promising a meal."
+      },
+      {
+        "stage": "Program review",
+        "roleLabel": "Community service manager",
+        "tone": "roleB",
+        "verifiedFacts": "Four times 15 is 60 planned places; the tally records 50 entries.",
+        "openGaps": "Unique people, capacity changes and unmet demand are unknown.",
+        "actionAndApproval": "Ask staff to reconcile records before communicating availability."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Check the handoff",
+    "recoveryAcceptanceCriteria": "The resident controls any authorized sharing, and the manager checks records with responsible staff before reporting availability. The paper exercise does not authorize service or establish a filing obligation.",
+    "defenseLayerNote": "IRS Form 990 Part III offers mission and program-accomplishment fields; it does not establish that this simulated center must file."
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and organizational rules",
+    "summary": "Compare employee wages, appointment terms and organizational registration.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS national annual wages at the 10th, 25th, median, 75th and 90th percentiles were $37,860, $48,260, $60,810, $76,640 and $98,890 for clergy. The corresponding figures for social and community service managers were $53,150, $64,290, $80,390, $103,200 and $132,260. The manager median is $19,580 higher, while a clergy worker at the 75th percentile earns more than the manager at the 25th percentile. These distributions describe different employees across many settings, not two offers to the same person.\n\nOEWS wage estimates cover employee jobs and exclude self-employed earnings. Some clergy positions include housing or other support that should be compared separately from cash wages; a manager position can vary in benefits, schedule and funding. Overtime and nonproduction bonuses are excluded from the OEWS wage definition. Ask for the base rate, paid leave, health coverage, retirement contribution, expected hours, and whether housing or travel support is provided. OEWS also excludes employer benefit costs; noncash housing must be valued separately from cash wages.\n\nEstimate the cash flow of preparation over several years. For clergy, ask the relevant religious community about formation costs, financial support, paid placements and appointment prospects. For program management, include tuition after grants, borrowing costs and earnings in entry-level service roles before a management appointment. Compare actual offers and local living costs; a national median is neither an entry wage nor a promise of promotion. For illustration, five paid years at $50,000 less $4,000 net tuition gives $246,000 gross wages less tuition. One unpaid year followed by four paid years at $65,000 less $15,000 tuition gives $245,000 on that limited basis. These invented examples omit taxes, housing, benefits, living costs, borrowing and wage changes; they are not predicted offers or after-tax income.",
+    "certs": [
+      {
+        "name": "Clergy formation and appointment",
+        "officialScope": "The United Methodist Church describes inquiry, mentoring, district certification and further annual-conference education and interviews during candidacy. This is one denomination’s process; other faith communities have their own pathways.",
+        "workplaceBoundary": "A denomination’s candidacy process does not establish a universal state clergy license or appointment.",
+        "verificationTips": "Ask the particular faith body about formation, appointment, supervision and paid support.",
+        "officialLinks": [
+          {
+            "label": "United Methodist Church candidacy",
+            "href": "https://www.umc.org/en/content/glossary-candidacy"
+          }
+        ]
+      },
+      {
+        "name": "Community service management preparation",
+        "officialScope": "BLS says social and community service managers typically need at least a bachelor’s degree and related work experience; hiring requirements vary by program and employer.",
+        "workplaceBoundary": "A degree or related experience alone does not establish authority over an organization’s budget or services.",
+        "verificationTips": "Ask the hiring organization about qualifying experience, supervision and delegated decisions.",
+        "officialLinks": [
+          {
+            "label": "BLS manager preparation",
+            "href": "https://www.bls.gov/ooh/management/social-and-community-service-managers.htm"
+          }
+        ]
+      },
+      {
+        "name": "California and New York charity rules",
+        "officialScope": "California and New York describe registration of charitable organizations and exemptions, including certain religious organizations. These organizational rules are separate from the individual’s preparation or appointment.",
+        "workplaceBoundary": "Neither state example is a general individual professional license.",
+        "verificationTips": "Check the organization’s facts and current obligations with the responsible state agency.",
+        "officialLinks": [
+          {
+            "label": "California charity initial registration",
+            "href": "https://oag.ca.gov/charities/initial-reg"
+          },
+          {
+            "label": "New York charity registration",
+            "href": "https://ag.ny.gov/resources/government-organizations/charities-nonprofits-fundraisers/charities-registration"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the role",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Authority",
+        "question": "Who appoints the role and approves spending or service capacity?"
+      },
+      {
+        "label": "Privacy",
+        "question": "How are consent, records and referrals handled?"
+      },
+      {
+        "label": "Workload",
+        "question": "How are evenings, staffing gaps and reporting time covered?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a paper portfolio",
+    "summary": "Use simulated records and public sources; no actual service, filing or disclosure is authorized.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Clergy",
+        "badge": "Spiritual care",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET clergy Tasks. Create a simulated weekly schedule with worship preparation, community support and administration. Cite one task and ask the particular faith community two questions about appointment and supervision; do not imply a universal formation path."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the United Methodist Church candidacy glossary. Make a paper pathway card distinguishing inquiry, mentoring, district certification and further conference requirements. Cite the source and state that it describes this denomination rather than all clergy."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read IRS Form 990 Part III lines 1 and 4 as a public example. Write a simulated faith-community mission and program description without personal information; cite the fields and state that the exercise does not establish a filing duty."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use O*NET clergy wage context to compare two simulated annual appointments: A pays $45,000 cash with no housing; B pays $42,000 cash plus housing assumed at $5,000 per year. Over five unchanged years calculate $225,000 versus $210,000 cash and $25,000 separately valued housing. Label inputs invented, exclude tax and ask two questions about benefits and formation."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Community service management",
+        "badge": "Program",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET manager Tasks. Create a paper staffing handoff for a simulated meal event with a schedule, two open staffing questions and a lead responsible for review. Cite one task and do not contact participants."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read IRS Form 990 Part III lines 1 and 4. Draft a simulated program mission and accomplishment description; distinguish attendance entries from unique people and cite the form without asserting that this organization must file."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read California and New York attorney-general charity registration guidance. Make a paper decision card distinguishing organizational registration from an individual license and list one question for each authority. Do not determine whether any real organization is exempt."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use O*NET manager wages as context and compare two simulated annual offers: A pays $60,000 for each of five years; B pays $70,000 after one unpaid training year and has $12,000 net tuition. Calculate $300,000 gross base versus $268,000 gross wages less tuition; exclude taxes, benefits and living costs and label the offers invented."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare daily work",
+    "summary": "A clergy member may prepare and lead worship, teach, provide spiritual guidance, visit community members and coordinate events. Some work happens when a congregation gathers, including evenings or weekends. A small community may ask one leader to perform administrative duties as well. Ask about coverage during leave, boundaries for urgent contact, administrative support and who supervises the appointment.\n\nA manager may meet residents and partners, supervise staff, review schedules, oversee budgets and communicate results to funders or leaders. A program can be busy even when the public sees only a few service hours. Documentation, recruitment and resolving staffing gaps take time. Ask whether a position controls the budget, whether reporting time is funded and what happens if demand exceeds capacity.\n\nBoth roles can involve emotionally difficult conversations and resource constraints. Consider whether you want your central accountability to be a religious community's spiritual work or a program's staffing and delivery. A worker can value both without assuming either job supplies all the support a resident may need. Ask how referrals are made, what training is available and where you can consult a supervisor.\n\nLook at the reporting line as carefully as the title. A faith leader may report to a denominational body, a board or a congregation; a manager may report to an executive director or government supervisor. Ask who sets priorities when a community request conflicts with a schedule, who approves spending, and whether a partner organization actually has capacity before making a referral. These details reveal the decision rights behind the job advertisement.\n\nReview how the organization defines success. Attendance entries, an individual's experience of support, and financial stability are different measures. A program may count visits without knowing the number of distinct participants; a faith community may value pastoral availability without reducing private conversations to a numerical target. Ask what the worker must document, who can see it and whether there is time in the schedule to do that work responsibly. A measure that is useful for staffing need not tell the full story of community well-being.\n\nBefore taking a combined position, ask for an example of a busy week and how conflicting duties are prioritized. If a ceremony and a service disruption happen together, who covers each? Find out whether the stated salary assumes one set of hours or additional on-call work. Check whether the organization provides training, a second person for difficult decisions, and time to recover after an urgent event. Specific answers help you compare roles more accurately than a broad commitment to helping people. BLS identifies individual and family services, government and community organizations among manager employers. In one named faith setting, the United Methodist Church describes inquiry, mentoring, district certification and further conference requirements; other religious communities set their own processes.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Spiritual support",
+        "summary": "Ask a noncoercive question about the request.",
+        "interviewQuestions": [
+          "Who supervises the faith role?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Program capacity",
+        "summary": "Compare planned places and recorded entries.",
+        "interviewQuestions": [
+          "Who verifies the schedule?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Community leadership",
+        "summary": "Prepare a service or community activity.",
+        "interviewQuestions": [
+          "How is the role appointed?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Reporting",
+        "summary": "Describe mission and accomplishments without inventing outcomes.",
+        "interviewQuestions": [
+          "Who approves program reports?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Availability",
+        "summary": "Ask about ceremonies and urgent requests.",
+        "interviewQuestions": [
+          "How is time off arranged?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Staffing",
+        "summary": "Ask how service gaps are handled.",
+        "interviewQuestions": [
+          "Who approves extra coverage?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Formation",
+        "summary": "Ask the faith community about preparation.",
+        "interviewQuestions": [
+          "What support is available?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Budgets",
+        "summary": "Ask about funding and reporting time.",
+        "interviewQuestions": [
+          "What authority does the manager hold?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who approves service commitments and decides what information may be shared?"
+    ],
+    "crossTrackNote": "A paper report does not authorize contact, service, filing or disclosure.",
+    "offlinePrintHint": "Bring these questions to an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a program reporting handoff",
+    "summary": "Spend about five minutes on one track. Read IRS Form 990 page 2 Part III lines 1 and 4 and your O*NET tasks.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "IRS 2025 Form 990",
+        "href": "https://www.irs.gov/pub/irs-access/f990_accessible.pdf#page=2",
+        "note": "Part III lines 1 and 4."
+      },
+      {
+        "label": "Clergy tasks",
+        "href": "https://www.onetonline.org/link/details/21-2011.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Manager tasks",
+        "href": "https://www.onetonline.org/link/details/11-9151.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "A simulated community center plans four meal events with 15 places at each. Its paper tally records 50 attendance entries across the four events, without names or identifiers. Some people may attend more than once; cancellations, unmet need and unique people served are unknown. Residents have asked for a spiritual conversation and clearer information about next month's meals. Morgan Lee approves paper drafts; each writer corrects their own work. No one has authorized a real service, filing, referral, disclosure, or collection of private information.",
+    "taskA": {
+      "title": "Track A · Spiritual-support note",
+      "instruction": "Write Lee a clergy-oriented paper response with one noncoercive question about the requested spiritual support, one relevant O*NET task and two missing facts needed before arranging any conversation. State why paper approval is not consent for contact, and separate spiritual support from making a service promise or counting unique residents."
+    },
+    "taskB": {
+      "title": "Track B · Program note",
+      "instruction": "Write Lee a program manager's paper note with one relevant O*NET task, planned attendance capacity, the difference between that capacity and the recorded entries, and two unknowns needed before interpreting service reach. Identify the mission and accomplishment fields on Form 990 page 2, explain why the form is an illustrative reporting structure rather than proof of an obligation to file, and propose a staff or capacity follow-up without promising a meal. Separate Lee's paper approval from the writer's correction."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common checks and your chosen track checks.",
+    "rubricItems": [
+      "Common: Address Lee, cite your O*NET task, give two missing facts and preserve consent and uncertainty.",
+      "Common: Lee approves the paper note and its writer corrects it. No actual contact, service, filing, referral, disclosure or collection of private information is authorized.",
+      "Track A: Ask a noncoercive question, distinguish spiritual support from a service promise and avoid inferring unique people.",
+      "Track B: Calculate 60 places and a difference of 10, avoid unique-person or unmet-need claims, cite Form 990 mission and accomplishment fields and retain filing uncertainty."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "To Morgan Lee: What spiritual support would the resident like, if any? O*NET includes spiritual and moral guidance. We need preferred contact and the faith community’s process. Paper approval is not consent for contact; I cannot promise a meal or infer unique people from entries. Escalate gaps. Lee approves this paper note; its writer corrects it. No actual contact, service, filing, referral, disclosure or collection of private information is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "To Morgan Lee: O*NET includes coordinating programs. Four events × 15 places = 60 planned places; 60 − 50 entries = 10. Entries do not establish unique people or unmet need. We need the recording method and any capacity changes; ask staff to reconcile the schedule. IRS Form 990 Part III has mission and program-accomplishment fields, but this example does not establish a filing duty. Escalate gaps. Lee approves this paper note; its writer corrects it. No actual contact, service, filing, referral, disclosure or collection of private information is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Clergy",
+        "href": "/en/career/jobs/clergy"
+      },
+      {
+        "label": "Community Service Managers",
+        "href": "/en/career/jobs/social-and-community-service-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which role pays more nationally?",
+      "answer": "The May 2025 employee median for managers was $80,390 compared with $60,810 for clergy. Compare benefits and local offers as well as the five percentile points."
+    },
+    {
+      "id": "2",
+      "question": "Is the higher median a starting salary?",
+      "answer": "No. It is the midpoint of an occupational employee wage distribution, not an offer for a new entrant. Experience, employer and geography matter."
+    },
+    {
+      "id": "3",
+      "question": "Does the table include self-employed income?",
+      "answer": "No. OEWS covers employee wages; revenue and costs of independent work need a separate calculation. Noncash support, including any housing provided with a role, also needs separate review."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare education costs and pay?",
+      "answer": "Compare same-city, same-level offers by guaranteed base pay, paid hours, housing, benefits, training and variable compensation separately. Convert hourly base using guaranteed weekly hours and paid weeks; value noncash housing separately. Ask how a faith community makes appointments and how a manager employer grades budget authority, staffing and program accountability. If a role mainly repeats administration, ask whether supervised spiritual support or program planning is available, and request a written progression path. A national percentile does not guarantee a raise."
+    },
+    {
+      "id": "5",
+      "question": "Can a clergy member manage a community program?",
+      "answer": "A faith organization may assign both responsibilities to one person. Ask about appointment, budget authority, staffing, reporting and the skills required for each."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace either role in 2026?",
+      "answer": "AI assistance does not establish that either role will be replaced in 2026. In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A worker could use it on an approved public resource; this example does not establish that an organization uses the product. Check the source, context and any proposed resource with a qualified person. Follow the organization’s confidentiality rules; a generated summary does not provide counseling, consent, a referral or a decision on someone’s behalf."
+    },
+    {
+      "id": "7",
+      "question": "Which role fits me?",
+      "answer": "Compare a real week of tasks and the authority you want, then talk with practitioners in settings of interest. The Holland interest model can help frame interests; it does not determine a person's capability or eligibility.\n\nSources: O*NET clergy and manager task and wage pages; BLS Occupational Outlook Handbook, social and community service managers; IRS 2025 Form 990 and church filing guidance; California and New York attorneys general charitable registration guidance."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "official",
+      "title": "Occupational, tax and organization sources",
+      "links": [
+        {
+          "label": "Clergy tasks",
+          "href": "https://www.onetonline.org/link/details/21-2011.00"
+        },
+        {
+          "label": "Manager tasks",
+          "href": "https://www.onetonline.org/link/details/11-9151.00"
+        },
+        {
+          "label": "Clergy wages",
+          "href": "https://www.onetonline.org/link/localwages/21-2011.00"
+        },
+        {
+          "label": "Manager wages",
+          "href": "https://www.onetonline.org/link/localwages/11-9151.00"
+        },
+        {
+          "label": "BLS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS community service managers",
+          "href": "https://www.bls.gov/ooh/management/social-and-community-service-managers.htm"
+        },
+        {
+          "label": "IRS 2025 Form 990",
+          "href": "https://www.irs.gov/pub/irs-access/f990_accessible.pdf#page=2"
+        },
+        {
+          "label": "IRS church filing exceptions",
+          "href": "https://www.irs.gov/charities-non-profits/churches-religious-organizations/filing-requirements-for-churches-and-religious-organizations"
+        },
+        {
+          "label": "California charity registration",
+          "href": "https://oag.ca.gov/charities/initial-reg"
+        },
+        {
+          "label": "New York charity registration",
+          "href": "https://ag.ny.gov/resources/government-organizations/charities-nonprofits-fundraisers/charities-registration"
+        },
+        {
+          "label": "United Methodist candidacy",
+          "href": "https://www.umc.org/en/content/glossary-candidacy"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,612 @@
+{
+  "pairId": "database-administrators-vs-librarians-and-media-collections-specialists",
+  "locale": "zh-TW",
+  "title": "資料庫管理師 vs 圖書館館員與館藏管理人員：移交多一列、把編者寫成作者，誰各自核",
+  "description": "用書目移交清冊比較資料庫管理師與圖書館館員與館藏管理人員的結構檢查、編目、資格和臺灣薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "書目移交清冊 B9 預計兩筆，交件卻列了三筆，其中一筆重複。另一本的題名頁寫「編」，書目草稿卻寫「著」。資料庫管理師交列數、唯一識別與待驗差異；館員交題名與責任者、版本及檢索用書目內容。想證明資料移交結構可追，先看資料庫管理；想讓讀者查到正確的版本及人物，先看館員工作。",
+    "roleA": {
+      "badgeTitle": "資料庫管理師",
+      "riasecLabel": "何倫 CIE",
+      "aliases": "資料庫管理師、資料庫維運工程師、DBA。圖書館的資訊系統也可能委外維護。",
+      "keywords": "移交、唯一識別、列數、驗收"
+    },
+    "roleB": {
+      "badgeTitle": "圖書館館員與館藏管理人員",
+      "riasecLabel": "何倫 CSI",
+      "aliases": "圖書館館員、館藏組專員、編目人員。一般稱呼依館別及工作內容；法定專業人員資格另核。",
+      "keywords": "書目、責任者、權威紀錄、MARC21、RDA"
+    },
+    "interviewBoundaryTitle": "問館方和維運的核對點",
+    "interviewBoundaryQuestions": [
+      "移交出現重複鍵，誰對原清冊和明細留待驗？",
+      "題名頁和書目草稿不一致，編目主管如何確認、何時由館方改？"
+    ],
+    "riasecBoundaryNote": "何倫讓你觀察是喜歡結構、研究或讀者服務。職缺仍要按任用、班表與實際要交的資料判。"
+  },
+  "topology": {
+    "title": "同樣看書目資料，結構與語意各算一關",
+    "summary": "國家圖書館館藏組的公告同列書目資料庫和編目。若由不同人接，就要講清楚誰負責哪一項。",
+    "ariaLabel": "左邊對筆數與識別，右邊對題名頁與角色",
+    "leftZoneTitle": "資料庫端比原清冊與交件",
+    "leftSteps": [
+      {
+        "title": "記預計明細",
+        "detail": "檢看同一移交包的預計筆數與識別碼。相同識別碼可能是差異，原因未知。"
+      },
+      {
+        "title": "另做列數和不重複識別",
+        "detail": "把總列數與識別數分開，哪個編號出現兩次要能找。"
+      },
+      {
+        "title": "送維運主管覆核",
+        "detail": "只交結構差異和原件，原因及修訂另核，不動資料。"
+      }
+    ],
+    "centerZoneTitle": "書目移交清冊 B9",
+    "upperBridge": {
+      "title": "給館方的技術範圍",
+      "line1": "回報重複編號和已知的總數。",
+      "line2": "不從資料庫相同編號判定作品相同、可刪除或可併。"
+    },
+    "lowerBridge": {
+      "title": "給維運的編目需要",
+      "line1": "回報書目欄位或檢索規則，指出有何語意差。",
+      "line2": "編目與資料結構驗收分開留紀錄。"
+    },
+    "rightZoneTitle": "館員端對書目語意",
+    "rightSteps": [
+      {
+        "title": "讀題名頁與草稿",
+        "detail": "同一物件的題名和責任者角色可按原件回查，不能用猜測改。"
+      },
+      {
+        "title": "留作品版本待查",
+        "detail": "編目使用 RDA 等規則，MARC21承載機讀資料；書目草稿要留適用的欄位與來源。"
+      },
+      {
+        "title": "交編目主管覆核",
+        "detail": "交指出差異的草稿，確認誰可更正、是否需要查權威紀錄。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "一個核資料可回查，一個核讀者能查對",
+    "summary": "前五列是交付和工作環境，展開續看學習、協作及發展。",
+    "roleAColumn": "資料庫管理師",
+    "roleBColumn": "圖書館館員與館藏管理人員",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "主要成品",
+        "roleA": "移交核對表、原始筆數與識別碼差異、參照與待驗，供資訊單位接手。",
+        "roleB": "依題名頁及來源作成書目、權威紀錄及館藏清單，提供檢索或流通。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "雇主與工作時點",
+        "roleA": "企業資訊、廠商託管、系統整合及內部資料平台。更換版本、移交和例行維護可能需要查結構。",
+        "roleB": "公私立圖書館、大學、公共館與專門館。新書處理、特定館藏、目錄移轉或讀者需求涉及不同工作。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "一線工具",
+        "roleA": "資料庫維運、備份及讀回摘要、原清冊、資料字典與欄位檢查。",
+        "roleB": "圖書館自動化系統、題名頁、書目與名稱權威紀錄、MARC21、RDA。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "長時間螢幕、追差異與維護時段，問值班及假日升級窗口。",
+        "roleB": "有的館員久坐編目，也可能上架、輪讀者服務或早晚假日班。問工作比重和搬拿負擔。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "誰有權改",
+        "roleA": "資料庫承辦交結構與版本差異，維運主管核，實際改資料另查授權與影響。",
+        "roleB": "館員交書目修訂意見，編目主管決定。流通與政策依館方規定，不由維運更改書目判斷。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "入門可練什麼",
+        "roleA": "從資料欄位、唯一識別與小批移交驗收切入，說明差異如何追原件。",
+        "roleB": "從公開題名、編者、版本和來源練起。法定專業人員資格及各館任用條件另對。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "兩端怎麼協作",
+        "roleA": "會問哪個鍵表示什麼、能不能用於跨系統對應；語意問題請館方核。",
+        "roleB": "會向維運說清原件是書目、資源單件或不同版本；結構和資料讀回由維運核。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "可發展方向",
+        "roleA": "資料可靠性、平台治理、系統整合或資料品質。先問是否常駐館方及需不需輪值。",
+        "roleB": "編目及館藏維護可深化，也能轉讀者服務、數位資源或館藏發展。問設備、公務任用與服務分工。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "B9 一張清冊有結構差與編目差",
+    "summary": "同一書目移交包分結構附件與編目附件，共用封面。要寫原件和待核，並說明誰負責改。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "結構附件預計二筆 K11、K12，交件三筆 K11、K11、K12。編目附件的 K12 題名「河岸拾記」，題名頁「林乙編」，書目草稿「林乙著」。",
+    "triggerCaveat": "版本未提供。只可讀紙卡、寫草稿，無合併、刪除與正式書目更正授權。",
+    "rows": [
+      {
+        "stage": "清冊列數",
+        "roleLabel": "資料庫管理師",
+        "tone": "roleA",
+        "verifiedFacts": "預計兩筆，實交三列及兩個不重複識別。K11 出現兩次。",
+        "openGaps": "重複原因和該如何處理未知。",
+        "actionAndApproval": "保持原列，交維運主管核差異及後續。"
+      },
+      {
+        "stage": "責任者核對",
+        "roleLabel": "圖書館館員與館藏管理人員",
+        "tone": "roleB",
+        "verifiedFacts": "K12 題名可查；題名頁編、草稿著不一致。",
+        "openGaps": "版本未附，未核權威紀錄。",
+        "actionAndApproval": "交編目主管按原件覆核，標編者角色不等於已更正。"
+      },
+      {
+        "stage": "交接結果",
+        "roleLabel": "維運及編目權責",
+        "tone": "roleB",
+        "verifiedFacts": "兩人可指出同一個 B9 的不同原件。",
+        "openGaps": "無正式紀錄證明已修正。",
+        "actionAndApproval": "維運主管核結構、館方編目主管核更正；紙面先留待覆核。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "讀者服務的驗收不能只有筆數",
+    "recoveryAcceptanceCriteria": "確認原清冊與列數對得上之後，還要看題名、角色與版本能完整追來源。這兩者各核，不能拿一次簽核代表全完成。",
+    "defenseLayerNote": "書目編目依館方規則與核定材料。沒有版本欄，不可推成初版，也不能自行把兩個著錄合一。"
+  },
+  "payAndCerts": {
+    "title": "圖書館與資訊服務要用不同任用脈絡",
+    "summary": "資料庫的產業寬組可看趨勢，館員尤其要分公務任用、館方聘用或委託。",
+    "salaryHeading": "臺灣全時資通職類的參考欄",
+    "salaryBody": "勞動部 114 年職類別薪資調查表 3 工業及服務業全體，資訊及通訊專業人員 114 年 7 月平均經常性薪資新臺幣 75,442 元，113 年全年平均薪資所得 121.3 萬元。表 12 資訊服務業同職組 104,790 元、150.2 萬元，期間、單位一致。月取 114 年 7 月底在職、年取 113 年全年均在職，皆全時受僱；各級政府機關、小學以上各級公私立學校、兼職與自營排除。公立館、校館或委託維護待遇需查實際任用。資通寬組含資料庫專業，並未單列 DBA；館員無可用同名單列，不能相減算同城薪差。\n\n資訊端查固定本薪、保證月數、維護津貼、值班與條件績效。館方職缺先看是公務職等、館方聘用、承攬或其他形式。獨立編目、櫃台輪班、館內行政及書目治理的待遇要核書面條件與用人分工。\n\n同城、同職等、同雇用型態、同工時比較保證全年待遇，再加通勤、假日輪值、支援其他分館及設備搬拿的時間。把固定津貼與條件給付分開，落實試用、聘期與合約要的做法。",
+    "certs": [
+      {
+        "name": "資料庫維護與書目內容的邊界",
+        "officialScope": "資料庫管理職樣本列備份、效能、維護與還原。主鍵及關聯的原廠資料可練出結構概念。",
+        "workplaceBoundary": "在圖書館維運也要依法按雇主給權限；欄位處理能力不代表可改館藏或自行定著錄。",
+        "verificationTips": "準備合成清冊，問核列數、維護時段、服務驗收及館方分工。",
+        "officialLinks": [
+          {
+            "label": "臺大職涯資料庫管理師樣本",
+            "href": "https://career.ntu.edu.tw/board/download/sn/1042#page=9"
+          },
+          {
+            "label": "PostgreSQL 19 備份與還原章",
+            "href": "https://www.postgresql.org/docs/19/backup.html"
+          },
+          {
+            "label": "PostgreSQL 19 資料約束",
+            "href": "https://www.postgresql.org/docs/19/ddl-constraints.html"
+          }
+        ]
+      },
+      {
+        "name": "館員及法定圖書館專業人員",
+        "officialScope": "《圖書館設立及營運標準》第 4 條要求至少一名專業人員，另按館別設人員比例。第 5 條含相關科系、已出版的專門論著、公務職系任用、適用教育任用等途徑，也可依合格機構開辦的圖書資訊學課程達 20 學分或 320 小時，或至少 3 年圖書館專業工作。國中小館找不到具前項資格者時，可由修過圖書資訊或閱讀推動相關專業課程者擔任。上述專業人員每年至少受訓 20 小時。",
+        "workplaceBoundary": "公立圖書館的館長、主任或管理員依法由專業人員擔任，另看實際任用方式。國家圖書館館藏組歷史公告列分編、權威紀錄、書目維護，資訊組織分析師證書屬該職缺尤佳。",
+        "verificationTips": "查館別及職缺是否需公務職系、編目年資，或只需服務及維護。準備一筆可由讀者檢索、可回題名頁的展示。",
+        "officialLinks": [
+          {
+            "label": "圖書館法",
+            "href": "https://edu.law.moe.gov.tw/LawContent.aspx?id=FL008352"
+          },
+          {
+            "label": "圖書館設立及營運標準",
+            "href": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL001556"
+          },
+          {
+            "label": "國家圖書館館藏組專員公告",
+            "href": "https://isp.ncl.edu.tw/child-tw/xcdoc/cont?sid=0Q082397097953232065&sq=&xsmsid=0K313786762045174688"
+          },
+          {
+            "label": "國圖編目園地 RDA 與 MARC",
+            "href": "https://catweb.ncl.edu.tw/QandA/page/31243"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面試問目錄如何真正交接",
+    "interviewChecklistQuestions": [
+      {
+        "label": "範圍",
+        "question": "本職缺看的是結構、編目內容、借閱服務或三者中的哪幾項？"
+      },
+      {
+        "label": "值班",
+        "question": "館方是否分門市般輪班、日班編目與系統維護，代理找誰？"
+      },
+      {
+        "label": "任用",
+        "question": "這個職缺是否要求圖書館專業人員資格，證書與館方偏好怎麼分？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "桌面作品",
+    "title": "四週把同一清冊做成兩份可覆核作品",
+    "summary": "先做 B9 紙卡，再各取一個公開素材做獨立參考，最後用合成新增件驗來源；不接真實館藏。",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "做資料移交驗收簿",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "用 B9 先畫原清冊及交件三列，標預計數、總列數和唯一識別數。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀政府 AI-Ready 指引表8另作欄位對照。離線用資料字典、日期格式與缺漏值三欄，以紙面 D9 行「書目識別空白、日期未附、原表仍在」紀錄出處和空欄，不把缺值改成確定。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "加 B9b 合成原件「館方另附一本 K13，清冊預期新增一筆；交件仍未更新」，保留原 K11 重複並列新增缺件。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交兩版驗收與公開欄位參考，同伴依輸入算識別及列數，結論維持待維運主管核。"
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "做書目與角色校訂",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "用 B9 題名頁與草稿寫差異，先保留編、著和版次未提供。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀國圖 RDA 書目問答另做欄位卡。離線用題名與著者敘述、版本、標準號碼這三類，自備合成「港邊手記／張甲編；版本與標準號碼未附」練一筆，不填真書。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀 B9b「館方另附 K13，但未給題名或版本，未更新交件」，不把 K12 的題名或責任者借給新件。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交 B9 的編目草稿和公開欄位卡，明列誰核新件及兩本缺證。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "是想核書目，還是維持清冊結構",
+    "summary": "選會讓自己有興趣的工作物及願意接受的環境，兩個欄組各自判。",
+    "skillsHeading": "技能先試",
+    "skillsOptions": [
+      {
+        "id": "count",
+        "track": "roleA",
+        "label": "數兩種筆數",
+        "summary": "分總列與不重複識別，追哪張先有證據。",
+        "interviewQuestions": [
+          "工作有清楚的前後驗收清冊嗎？"
+        ]
+      },
+      {
+        "id": "handover",
+        "track": "roleA",
+        "label": "把資料差異講清楚",
+        "summary": "來源、日期及待改權責用同一張單。",
+        "interviewQuestions": [
+          "資料移轉由館方或外部誰核？"
+        ]
+      },
+      {
+        "id": "title",
+        "track": "roleB",
+        "label": "查題名和角色",
+        "summary": "適合喜歡看文件出處、讀原件與分版本的人。",
+        "interviewQuestions": [
+          "每週偏編目、館藏或一般服務？"
+        ]
+      },
+      {
+        "id": "access",
+        "track": "roleB",
+        "label": "用欄位讓書目可找",
+        "summary": "想館內及讀者用何種說法查，學館方規範。",
+        "interviewQuestions": [
+          "能否接受機構練編目與調閱流程？"
+        ]
+      }
+    ],
+    "conditionsHeading": "實際工作條件",
+    "conditionsOptions": [
+      {
+        "id": "shifts",
+        "track": "roleA",
+        "label": "是否接受維運窗",
+        "summary": "館方閉館或假日維護會影響工時。",
+        "interviewQuestions": [
+          "有無值班補償和代班？"
+        ]
+      },
+      {
+        "id": "detail",
+        "track": "roleA",
+        "label": "能長時間查結構",
+        "summary": "需核識別不重複與版本完整，重複度高。",
+        "interviewQuestions": [
+          "可以向資料所有人直接問規則嗎？"
+        ]
+      },
+      {
+        "id": "front",
+        "track": "roleB",
+        "label": "願意和讀者溝通",
+        "summary": "若同職也做櫃台，要問實際班表。",
+        "interviewQuestions": [
+          "有無固定輪櫃台及協助借還？"
+        ]
+      },
+      {
+        "id": "stock",
+        "track": "roleB",
+        "label": "願意處理館藏和來源",
+        "summary": "出處、版次及上架都需查。",
+        "interviewQuestions": [
+          "需館藏盤點、移架或外出支援？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "是否有編目、流通與資訊不同主管，遇書目移交請誰決定？",
+      "新人能用公開資料練習並得到覆核回饋嗎？"
+    ],
+    "crossTrackNote": "職缺寫書目資料庫往往含館務內容。詢問是做資料結構、編目或讀者服務較有判斷價值。",
+    "offlinePrintHint": "拿一筆匿名書目及核對清單問何時需轉交、何時不可自己改。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜一張書目清冊，找出重複和角色差",
+    "summary": "任選一軌。共用紙面 B9，選結構或書目軌，只讀共同封面及各自附件。寫差異、已知與待核。不要開系統或更動資料。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "PostgreSQL 19 資料約束",
+        "href": "https://www.postgresql.org/docs/19/ddl-constraints.html"
+      },
+      {
+        "label": "國圖編目園地 RDA 與 MARC",
+        "href": "https://catweb.ncl.edu.tw/QandA/page/31243"
+      },
+      {
+        "label": "國圖 RDA 書目紀錄問答",
+        "href": "https://catweb.ncl.edu.tw/QandA/page/31706"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "原廠章說明唯一識別，國圖問答分編目規則、機讀格式、題名與著者敘述。離線可畫原列、實列、題名頁、草稿及覆核。\n\n結構附件預期 K11、K12 二筆，交件三列 K11、K11、K12。編目附件 K12 題名「河岸拾記」，題名頁「林乙編」，草稿「林乙著」。\n\n版本未提供。維運主管核結構、館方編目主管核更正。兩軌不合併、不更動狀態。",
+    "taskA": {
+      "title": "寫結構差異單",
+      "instruction": "列預計、交件及不重複識別數，點出 K11。交維運主管，不自行刪。"
+    },
+    "taskB": {
+      "title": "寫書目核對單",
+      "instruction": "查 K12 題名、原頁與草稿上的人名角色。標版本未知，交編目主管。"
+    },
+    "rubricTitle": "展開評分與兩軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，兩個共用點加本軌兩點，寫完再展開樣答。",
+    "rubricItems": [
+      "共用：寫 B9、只用本軌附件。",
+      "共用：保留原件與狀態，不代核。",
+      "A軌：二筆預期、三列交件、兩個唯一識別，K11 重複。",
+      "A軌：原因未知，交維運主管，不先刪或合併。",
+      "B軌：K12 河岸拾記，題名頁林乙編、草稿林乙著、版本未知。",
+      "B軌：保留編目差異，交館方編目主管。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "B9 只看結構附件。原清冊預期二筆 K11 和 K12，交件三列，只有兩個不重複識別；K11 出現兩次。重複原因與應保留哪筆未知。我呈原清冊、交件列數與待驗給維運主管查，留原狀態，不刪除或合併，也不讀編目附件或判斷書目內容，再查可循原件編號。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "B9 只看編目附件。K12 題名是河岸拾記，題名頁林乙編，書目草稿卻寫林乙著。先保留兩個來源的追溯，建議主管核編者角色；版本資料未提供，不代填或寫成初版。交館方編目主管覆核，不執行更正，不讀結構附件或更動原狀態，另標兩份引據的原件位置。"
+  },
+  "tools": {
+    "title": "挑你會想繼續寫的那份成品",
+    "summary": "先從清冊或書目挑一種，下一步以工作環境或興趣分。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "看活動偏好",
+        "description": "何倫可幫辨喜歡研究、歸整或讀者互動。",
+        "purposeHint": "適合不確定要往資訊還是館務。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核工作方式",
+        "description": "比較維護時段、久坐、輪流服務及處理實體物件。",
+        "purposeHint": "目前作答頁與完整興趣報告範例使用簡體中文。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "另比相近工作",
+        "description": "也可比較文控、館務或系統支援。",
+        "purposeHint": "拿你在意的班表做對照。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "寫下入行待問",
+        "description": "把書目更正與維運驗收寫成面試題。",
+        "purposeHint": "記住任用條件及新手訓練。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "資料庫管理師職業檔案",
+        "href": "/zh-TW/career/jobs/database-administrators"
+      },
+      {
+        "label": "圖書館館員與館藏管理人員職業檔案",
+        "href": "/zh-TW/career/jobs/librarians-and-media-collections-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "圖書館管理資料庫，就一定是資料庫管理師嗎？",
+      "answer": "先看要交哪種結果。國圖曾有館藏組職同列書目資料庫與編目，維運過程也可能委外。問哪位維持平台、哪位核館藏內容。"
+    },
+    {
+      "id": "faq-2",
+      "question": "每位館員都要取得同一張證書嗎？",
+      "answer": "一般館員是工作稱呼。法定圖書館專業人員依標準列多種資格，各館有比例；公立圖書館的館長、主任或管理員由專業人員擔任。國圖某職缺的尤佳證書是雇主條件的一部分。"
+    },
+    {
+      "id": "faq-3",
+      "question": "2026 年工具能替館員編目嗎？",
+      "answer": "工具可依授權整理欄位、查重和草擬責任者記錄。題名頁與草稿不合、角色與版本未知時，仍由人判讀原件，館方編目主管核，維運端核結構。"
+    },
+    {
+      "id": "faq-4",
+      "question": "待遇可以怎麼比較？",
+      "answer": "列固定本薪、保底月數、固定津貼及有條件獎金。核獨立編目、館藏治理或維護驗收怎樣計職等與調薪。問是否只掃入資料或一直盯通知，能否出核心成品。最後同城、同職等、同雇用型態、同工時比，再算通勤輪班。"
+    },
+    {
+      "id": "faq-5",
+      "question": "看到相同識別碼能直接合併書目嗎？",
+      "answer": "不能由資料結構一項推同件。在正式流程應查館方對版本、書目與單件的規範。紙面只保留原列和重複差異。"
+    },
+    {
+      "id": "faq-6",
+      "question": "如果喜歡圖書館但不想只做上架，可以挑什麼？",
+      "answer": "先核職掌中的編目、數位資源、讀者服務與書目資料維護比例。用一頁公開來源的書目試做確認自己真的想長期做哪部分。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "勞動部臺灣全體與資訊服務業原表",
+      "links": [
+        {
+          "label": "勞動部職類別薪資調查",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部完整報告表 3 資訊及通訊專業人員",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=31"
+        },
+        {
+          "label": "勞動部完整報告表 12 出版影音及資通訊業子業別",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=122"
+        }
+      ]
+    },
+    {
+      "id": "database",
+      "title": "資料維護與移交原件",
+      "links": [
+        {
+          "label": "PostgreSQL 19 備份與還原章",
+          "href": "https://www.postgresql.org/docs/19/backup.html"
+        },
+        {
+          "label": "PostgreSQL 19 資料約束",
+          "href": "https://www.postgresql.org/docs/19/ddl-constraints.html"
+        },
+        {
+          "label": "臺大職涯資料庫管理師樣本",
+          "href": "https://career.ntu.edu.tw/board/download/sn/1042#page=9"
+        },
+        {
+          "label": "政府 AI-Ready 指引表8",
+          "href": "https://data.gov.tw/about/doc?chapter=65&doc=12"
+        },
+        {
+          "label": "政府領域資料標準訂定流程",
+          "href": "https://schema.gov.tw/instruction.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "library",
+      "title": "館方任用、館藏職缺及公開編目",
+      "links": [
+        {
+          "label": "圖書館法",
+          "href": "https://edu.law.moe.gov.tw/LawContent.aspx?id=FL008352"
+        },
+        {
+          "label": "圖書館設立及營運標準",
+          "href": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL001556"
+        },
+        {
+          "label": "國家圖書館館藏組專員公告",
+          "href": "https://isp.ncl.edu.tw/child-tw/xcdoc/cont?sid=0Q082397097953232065&sq=&xsmsid=0K313786762045174688"
+        },
+        {
+          "label": "國圖編目園地 RDA 與 MARC",
+          "href": "https://catweb.ncl.edu.tw/QandA/page/31243"
+        },
+        {
+          "label": "國圖 RDA 書目紀錄問答",
+          "href": "https://catweb.ncl.edu.tw/QandA/page/31706"
+        },
+        {
+          "label": "國圖編目園地中文權威紀錄",
+          "href": "https://catweb.ncl.edu.tw/standard/east/authority"
+        },
+        {
+          "label": "國圖 MARC 21 書目紀錄手冊頁",
+          "href": "https://catweb.ncl.edu.tw/literature/page/29287"
+        }
+      ]
+    }
+  ]
+}

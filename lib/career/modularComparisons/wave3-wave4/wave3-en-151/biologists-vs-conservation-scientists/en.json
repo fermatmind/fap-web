@@ -1,0 +1,638 @@
+{
+  "pairId": "biologists-vs-conservation-scientists",
+  "locale": "en",
+  "title": "Biologist vs. Conservation Scientist: Read the Field Evidence or Plan the Work?",
+  "shortTitle": "Biologist vs. Conservation Scientist",
+  "description": "Compare survey interpretation with land stewardship, including U.S. wage scope, collection permits, and a five-minute trail-side records exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Two stretches of trail have the same plant. A report combines one visit on one stretch and two on the other. It also notes bare soil beside the path on the stretch visited once. A biologist checks whether the counts came from comparable visits before explaining the pattern. A conservation scientist figures out which land concern needs attention, what the land manager can do about it and how to tell if the work helped. If you'd rather fix tomorrow's survey than choose among next year's site options, that is a meaningful difference between the jobs.",
+    "roleA": {
+      "badgeTitle": "Biologist",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Research Biologist · Biological Scientist",
+      "keywords": "Species identification, field observations, survey effort"
+    },
+    "roleB": {
+      "badgeTitle": "Conservation Scientist",
+      "riasecLabel": "Holland IRC",
+      "aliases": "Conservationist · Resource Conservationist",
+      "keywords": "Land use, erosion, conservation planning"
+    },
+    "interviewBoundaryTitle": "Find out what the team actually hands over",
+    "interviewBoundaryQuestions": [
+      "Can I see a survey report that changed when you accounted for observation effort?",
+      "Which parts of a site plan would I draft, and who accepts it into the program or approves the work?"
+    ],
+    "riasecBoundaryNote": "The top three FermatMind interest axes are Holland ICR for Biologist and Holland IRC for Conservation Scientist. Interest in investigation or hands-on work can help you choose a task to try. It cannot verify field competence, safety or planning authority."
+  },
+  "topology": {
+    "title": "Turn survey evidence into a decision about land",
+    "summary": "A plant record and an erosion concern can occur on the same ground. One team needs to know what the observations establish. The other needs to decide which resource problems can reasonably be addressed, with the land user and the relevant program requirements in view.",
+    "ariaLabel": "Three-step workflows for Biologist and Conservation Scientist",
+    "leftZoneTitle": "Biologist",
+    "leftSteps": [
+      {
+        "title": "Define survey effort",
+        "detail": "Record which stretches were visited, the season, the method and the limits of identification. If a transect was incomplete, carry the gap into the dataset."
+      },
+      {
+        "title": "Interpret the pattern",
+        "detail": "Separate species presence, count and repeat observations. Compare only records with matching methods or explain the difference to the reader."
+      },
+      {
+        "title": "Deliver field evidence",
+        "detail": "Provide the map and observation summary with a repeatable method and a short list of outstanding surveys. Include any limits on location detail."
+      }
+    ],
+    "centerZoneTitle": "Trail corridor with a possible resource concern",
+    "upperBridge": {
+      "title": "Survey to plan",
+      "line1": "Mapped observations and effort",
+      "line2": "Keep the survey limits attached when the plan is drafted."
+    },
+    "lowerBridge": {
+      "title": "Plan back to survey",
+      "line1": "Question that changes the site choice",
+      "line2": "Define the observations worth repeating before work is funded."
+    },
+    "rightZoneTitle": "Conservation Scientist",
+    "rightSteps": [
+      {
+        "title": "Specify the concern",
+        "detail": "Distinguish a trail surface problem, a soil or water issue and a vegetation concern. Ask what the land user needs to keep working while the project is underway."
+      },
+      {
+        "title": "Compare plans",
+        "detail": "Use site conditions and the NRCS Field Office Technical Guide when relevant to the work. Show an option that can proceed through review, and an option ruled out by access, maintenance or other constraints."
+      },
+      {
+        "title": "Make follow-up possible",
+        "detail": "Name the monitoring measures, responsible party and review date. Show what information changes the proposed scope before anyone commits to work."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "A field record and a workable plan take different effort",
+    "summary": "Compare the evidence, tools, schedules and deliverables first. The three additional rows explain hiring settings, preparation and project authority.",
+    "roleAColumn": "Biologist",
+    "roleBColumn": "Conservation Scientist",
+    "expandButtonLabel": "Show 3: hiring settings, preparation, project authority",
+    "collapseButtonLabel": "Hide 3: hiring settings, preparation, project authority",
+    "rows": [
+      {
+        "id": "compare-0",
+        "dimension": "Deliverable",
+        "roleA": "A report that explains when and where an organism was observed, how much ground was checked and what the pattern might mean. The reader should be able to plan a defensible follow-up even if a plant group couldn't be identified to species.",
+        "roleB": "A land plan that matches a proposed action to a resource concern and documents how success would be checked. The reader needs an option that fits access, funding and maintenance, plus a clear record of decisions made with the land user.",
+        "defaultVisible": true
+      },
+      {
+        "id": "compare-1",
+        "dimension": "Daily tools and materials",
+        "roleA": "Field notes, species keys, site maps, transect sheets and GIS. In Nature's Notebook, date and phenophase matter because a survey can miss a seasonal stage. A well-kept effort log tells a reader how to interpret the blank spots.",
+        "roleB": "Use GIS, site maps, field observations and program practice standards. NRCS's Field Office Technical Guide is state-specific. A draft should show which map and site records informed it, and where a candidate option still needs site verification or technical review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "compare-2",
+        "dimension": "Work friction",
+        "roleA": "A species or season can set the observation window. Weather, rugged ground or long drives can change the plan for a day. Back at the desk, reconciling field notes may take as much concentration as identification. Ask how cancelled and partial surveys are handled.",
+        "roleB": "Outdoor checks can bring travel, rough terrain and weather. The other cost can be meeting a landowner or partner several times to settle access and maintenance. Ask who carries the negotiation if the option the site needs conflicts with how the land is used.",
+        "defaultVisible": true
+      },
+      {
+        "id": "compare-3",
+        "dimension": "Feedback loop",
+        "roleA": "Design the next pass so an apparent change can be checked alongside survey coverage, timing and method. Record what needs a different observer, what needs the same method and which evidence can be shared with planning staff.",
+        "roleB": "Include a condition for reopening the plan. A land manager might need to adjust a practice if the monitoring measure changes or a maintenance arrangement falls through. Say who documents the new information and how review affects the next permitted action.",
+        "defaultVisible": true
+      },
+      {
+        "id": "compare-4",
+        "dimension": "Hiring settings",
+        "roleA": "Research groups, agency teams and consultancies can use biology for monitoring, environmental assessments or basic studies. The calendar for a field season differs from a lab or grant schedule. Read the position description for the split between field collection and analysis.",
+        "roleB": "Federal and state resource offices, districts and private-land programs need site and program knowledge. A district project can follow a land user's schedule and a funding window. A public-land plan can also have a separate review process.",
+        "defaultVisible": false
+      },
+      {
+        "id": "compare-5",
+        "dimension": "Preparation",
+        "roleA": "O*NET places the Biologists specialty in extensive preparation. Show that you can connect a biological question to a credible sampling frame. A paid field technician role can build useful evidence, while scientist openings may expect deeper study design experience or graduate preparation.",
+        "roleB": "BLS describes a bachelor's degree as typical entry preparation for conservation scientists. Coursework in soil, ecology and natural resources can support a field or planning role. Show how you would translate a significant site observation into a realistic option and follow-up measure.",
+        "defaultVisible": false
+      },
+      {
+        "id": "compare-6",
+        "dimension": "Project authority",
+        "roleA": "Verify permissions before collecting regulated material or entering a site. A data reviewer may be able to approve the evidence report for release while field activity follows a separate permit or land-access process.",
+        "roleB": "An NRCS-certified Technical Service Provider can deliver covered services within the certification and program scope. Approval to advance a plan, permission to enter the land and permission to implement a practice depend on the project and its responsible parties.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The survey ended before the site decision was ready",
+    "summary": "A simulated trail project has two visitation records and an erosion concern. The team needs to decide whether it can compare the stretches and whether any of the proposed site work is ready to advance.",
+    "triggerLabel": "What's in the packet: ",
+    "triggerBody": "The same plant was recorded on both stretches. One had one visit, the other had two. The first stretch has a bare patch near the path. The record does not establish why the patch is bare or who can approve work there.",
+    "triggerCaveat": "For this example, the science lead approves the evidence note. The land manager approves site access and work on the parcel. An assigned crew performs approved work under the site plan. These are scenario roles.",
+    "rows": [
+      {
+        "stage": "Reconcile coverage",
+        "roleLabel": "Biologist",
+        "tone": "roleA",
+        "verifiedFacts": "One visit versus two and presence on both stretches. The bare patch appears in a field note.",
+        "openGaps": "The records don't show equal effort or whether weather influenced visibility.",
+        "actionAndApproval": "Report differences in effort and identify what a repeat survey should record. Send to the science lead for approval."
+      },
+      {
+        "stage": "Compare site choices",
+        "roleLabel": "Conservation scientist",
+        "tone": "roleB",
+        "verifiedFacts": "The patch and trail alignment can be shown on a map with the relevant survey limits.",
+        "openGaps": "Land access, the cause of the bare patch and the design of any corrective measure are open.",
+        "actionAndApproval": "Propose a site check and compare a monitored baseline with a more involved option. The land manager reviews access and any work proposal."
+      },
+      {
+        "stage": "Set the next review",
+        "roleLabel": "Conservation scientist and land manager",
+        "tone": "roleB",
+        "verifiedFacts": "The plan can preserve the bare patch as a resource concern to investigate.",
+        "openGaps": "The evidence note is not a permission record. Review status must be documented before the crew works.",
+        "actionAndApproval": "Record site-check access and stop at planning until permissions are in place. The assigned crew implements only the approved scope."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Close the handoff with two records",
+    "recoveryAcceptanceCriteria": "Keep a dated evidence note with visit counts and the allowed interpretation. Add a separate map or site plan with the identified concern, the outstanding permissions and a follow-up owner. Before work is assigned, show the land manager's decision and the approved scope to the crew. If survey conditions prevent a comparable visit, document the change for the next review.",
+    "defenseLayerNote": "This split matters on public and private land. A study can establish what was seen while a program or property decision is still pending."
+  },
+  "payAndCerts": {
+    "title": "Read the offers by season and responsibility",
+    "summary": "Job title and location affect how the numbers can be used. A field appointment, district salary and project consulting contract put time and benefits on different lines.",
+    "salaryHeading": "What the wage table and written offers cover",
+    "salaryBody": "The conservation scientist 90th percentile exceeds the median of the broader biological science group, even though its own median is lower. May 2025 BLS OEWS national annual wages in U.S. dollars, P10 / P25 / P50 / P75 / P90: Biological Scientists, All Other (19-1029) $60,430 / $76,800 / $98,920 / $127,670 / $168,010. Conservation Scientists (19-1031) $47,550 / $57,700 / $73,010 / $91,560 / $110,410. These are contemporaneous employee wage distributions in the same national market and units. The first row is a residual SOC group and the second is a detailed occupation, so subtracting them cannot estimate the job-title pay gap. OEWS uses straight-time gross pay and excludes overtime premiums, employer benefit costs and the self-employed. California and New York state medians for the residual group are $113,530 and $104,120, respectively. Conservation scientist medians are $79,810 in California and $76,990 in New York. Neither state pair measures a difference between two employers with the same scope and seniority.\n\nA biology offer may be an hourly field appointment or a salary with a planned research workload. Pay for travel time, weather cancellations and seasonal gaps can affect take-home cash even when rates look similar. A district or agency planning position may quote a grade with defined steps and benefits. Consulting roles may have billable-hour goals or project bonuses. Verify whether time in transit, field per diem and reimbursable mileage are paid cash or expense repayment.\n\nStart with same-market guaranteed paid weeks and work out a five-year cash picture. A paid field or conservation technician route after a bachelor's degree can start income earlier if you find a slot. Compare it with a graduate route using tuition and fees after grants, guaranteed stipend months, summer funding, health premiums and debt interest. Track the value of a stable off-season income separately from a higher short-season hourly rate. Put unpaid gaps and required travel alongside net school costs so the year-five balance reflects both income and time out of work.",
+    "certs": [
+      {
+        "name": "Scientific collecting permission",
+        "officialScope": "Scientific collecting permits cover specified activities and materials. California Fish and Wildlife distinguishes permits for covered take or possession. Washington Fish and Wildlife describes scientific collecting authority for covered fish, shellfish and wildlife and excludes access permission from the permit. The trail practice exercise is about observing plants.",
+        "workplaceBoundary": "A permit is tied to authorized activities, organisms or project conditions. Survey design, visual observation, permission to access a parcel and authority to collect material are different questions.",
+        "verificationTips": "Ask what will be handled or collected, confirm who holds the permit, and check the habitat, material and place against the issuing agency's published rules.",
+        "officialLinks": [
+          {
+            "label": "California scientific collecting permits",
+            "href": "https://wildlife.ca.gov/Explore/Organization/WLB/Permitting",
+            "note": "Covered activity and permit categories."
+          },
+          {
+            "label": "Washington scientific collection",
+            "href": "https://wdfw.wa.gov/licenses/environmental/scientific-collection",
+            "note": "State collection requirements."
+          }
+        ]
+      },
+      {
+        "name": "NRCS Technical Service Provider certification",
+        "officialScope": "NRCS provides a certification pathway for approved services under its programs. A provider qualifies for selected technical services and works under the program's terms, which can include location and practice limits.",
+        "workplaceBoundary": "Certification can be relevant in an opening writing plans or implementation documents for a covered client. It does not replace landowner consent or program acceptance.",
+        "verificationTips": "Open the TSP service area and certification materials and verify which part of the plan needs which person or organization's review.",
+        "officialLinks": [
+          {
+            "label": "NRCS Technical Service Providers",
+            "href": "https://www.nrcs.usda.gov/getting-assistance/technical-assistance/technical-service-providers",
+            "note": "Certification and services."
+          },
+          {
+            "label": "NRCS Field Office Technical Guides",
+            "href": "https://www.nrcs.usda.gov/resources/guides-and-instructions/field-office-technical-guides",
+            "note": "State-specific guidelines."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Write down the terms of the field season",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Season length",
+        "question": "Which weeks and minimum hours are guaranteed if access or weather changes?"
+      },
+      {
+        "label": "Travel",
+        "question": "Who pays for a vehicle, fuel and any overnight expenses on the required routes?"
+      },
+      {
+        "label": "Project ownership",
+        "question": "Does the level distinguish independent site assessment from recording counts or drafting standard sections?"
+      },
+      {
+        "label": "Year round costs",
+        "question": "Which months include health benefits and employer retirement contributions?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Desk portfolio",
+    "title": "Make a survey packet or a planning packet",
+    "summary": "Use a public plant dataset or published NRCS technical material. Produce evidence and a documented proposal at a desk. The second track concerns planning on paper.",
+    "tracks": [
+      {
+        "id": "portfolio-0",
+        "title": "Survey evidence",
+        "badge": "Field biology track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Export a short date range for one plant from USA-NPN. Record the filter, species and phenophase, data date and coverage."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create an effort note distinguishing visits, observations and individual records in the documentation. Show one example where the count by itself has two interpretations."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Map public summaries at the precision the data can support. Annotate a missing season or place separately from a reported absence."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a survey handoff with your source, coverage chart and two priorities for a repeat visit. Have a reader say which changes could be checked by following your evidence."
+          }
+        ]
+      },
+      {
+        "id": "portfolio-1",
+        "title": "Land planning",
+        "badge": "Conservation track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Open your selected state's NRCS FOTG. Create an index with two resources relevant to a trail or erosion concern and capture their issuing agency and version."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a site evidence sheet using a publicly mapped area and a clearly marked study boundary. Mark which maps may need site verification before planning."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a two-option planning memo for the paper case and a criterion for rejecting each option. Add a box for the land manager or program approval still needed."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Choose a public practice standard to inform a monitoring sheet. Include the resource concern, baseline information, measure, responsible party and review point. Have a reader explain what would trigger follow-up."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare your patience for survey work with your patience for planning",
+    "summary": "Make one skills choice and one conditions choice. An early career role should help you build a work product you care about and offer a routine you can live with.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Write defensible field notes",
+        "summary": "Document survey coverage so a later reader can explain why a stretch did not produce an observation.",
+        "interviewQuestions": [
+          "What information must every survey entry include before it can be added to a report?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleA",
+        "label": "Handle uneven effort",
+        "summary": "Explain how the number of visits changes interpretation without treating undocumented visits as zero counts.",
+        "interviewQuestions": [
+          "Can you show an anonymized report that flagged timing or effort as a limit?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "Connect a concern to an option",
+        "summary": "Start with the documented soil, water or access problem before choosing a practice. Show which site information would change the option.",
+        "interviewQuestions": [
+          "Which site constraint has caused this team to change a recommendation?"
+        ]
+      },
+      {
+        "id": "skill-4",
+        "track": "roleB",
+        "label": "Propose a maintenance handoff",
+        "summary": "Write one measure, one owner and a review date that fit the land user's capability and approvals.",
+        "interviewQuestions": [
+          "Who monitors completed work after the project funding ends?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "work-1",
+        "track": "roleA",
+        "label": "Weather and access",
+        "summary": "Think about notice periods, transportation, cancellation policies and what a partial day means for pay.",
+        "interviewQuestions": [
+          "What happened to the most recent tour or survey cancelled by weather?"
+        ]
+      },
+      {
+        "id": "work-2",
+        "track": "roleA",
+        "label": "Field and desk balance",
+        "summary": "Repeated identification, walking or careful data entry might all be part of one work week.",
+        "interviewQuestions": [
+          "Which tasks and locations matter during the busiest month?"
+        ]
+      },
+      {
+        "id": "work-3",
+        "track": "roleB",
+        "label": "Land-user conversations",
+        "summary": "Work may involve helping people select priorities when the evidence and their operating plans diverge.",
+        "interviewQuestions": [
+          "Who joins the conversation when available funding and the landowner's needs do not match?"
+        ]
+      },
+      {
+        "id": "work-4",
+        "track": "roleB",
+        "label": "Multi-season follow-through",
+        "summary": "A project may advance or sit pending while a funding award, access approval or site visit is arranged.",
+        "interviewQuestions": [
+          "Which decisions would I track beyond the first year?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Ask for a role's example field report or example plan before deciding which skills it builds."
+    ],
+    "crossTrackNote": "Check the method you would like to practice and the working conditions you need as separate decisions. A good project type can still come with the wrong calendar.",
+    "offlinePrintHint": "Bring one survey limit and one site approval question to the conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "A trail survey with uneven coverage",
+    "summary": "Choose one track and spend five minutes writing a note someone could act on at a desk. The public source describes observational records. The trail counts and responsibilities are a complete simulated snapshot.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Original reference: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "USA-NPN observational data",
+        "href": "https://www.usanpn.org/data/observational",
+        "note": "Use the description of Nature's Notebook records and date and phenophase filters."
+      },
+      {
+        "label": "NRCS technical guide",
+        "href": "https://www.nrcs.usda.gov/resources/guides-and-instructions/field-office-technical-guides",
+        "note": "The guide introduces locally specific conservation reference material."
+      }
+    ],
+    "factSummaryHeading": "Offline exercise card: ",
+    "factSummary": "Public reference. Nature's Notebook compiles phenology observations. The published data can be filtered by date and phenophase. The Field Office Technical Guide provides locally referenced planning material.\n\nSimulated field card. Trail section Alder was visited once in May and a native plant was seen. Trail section Birch was visited twice in May and the same plant was seen. The field note records bare soil next to the path on Alder. No cause, site-access approval or work approval appears. The science lead approves evidence for release by the survey recorder. The land manager alone approves site access and work, and the assigned crew can implement approved work.",
+    "taskA": {
+      "title": "Track A · evidence note",
+      "instruction": "State which observations can be reported, what the visit counts mean for inference and the next comparable survey evidence you would request. Name the route for release."
+    },
+    "taskB": {
+      "title": "Track B · next site decision",
+      "instruction": "Preserve the observations and visit counts. Propose a follow-up measure for the bare patch, explain what can happen before and after approval, and identify the approver and executor."
+    },
+    "rubricTitle": "Check your handoff",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Choose one track. Meet both common checks and both checks for your track.",
+    "rubricItems": [
+      "Common: Report plant presence on both stretches and the correct visit counts.",
+      "Common: Keep the cause of Alder's bare soil unknown and identify the missing approvals.",
+      "Track A: Say why the uneven survey effort limits comparison and give one condition to match next time.",
+      "Track A: Name the evidence approval and release roles.",
+      "Track B: Specify a useful baseline measure for the bare patch and avoid authorizing work.",
+      "Track B: Distinguish land management approval from work by the assigned crew."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "I can report the same native plant on Alder and Birch, with one visit to Alder and two to Birch in May. That uneven effort does not support a relative abundance claim, so I would request repeat visits of matched duration. Alder had bare soil by the trail and its cause is unknown. Access and work approval are absent. I would send this evidence note to the science lead and wait for approval before the survey recorder releases it.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Alder had one May visit and Birch two, and the plant was seen on both. I would document the bare patch in the plan and propose measuring its area as a baseline once access is approved. The cause and both approvals are unknown. The land manager must grant site access before a site check and separately authorize any proposed work. Until then the decision stays on paper. Only the assigned crew implements the work if it is approved."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "One role question or one working condition is enough to pick your next step.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore whether observation, organization or planning is the work activity you want to try next.",
+        "purposeHint": "Find a work activity you want to try.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Consider which mix of field time, recurring reviews and land-user conversations suits you.",
+        "purposeHint": "Use this when the setting or work style is your open question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "roleA",
+        "title": "Put two job profiles side by side",
+        "description": "Add a watershed or forestry role to clarify if you want species evidence or site management.",
+        "purposeHint": "Use it when you have another title on your shortlist.",
+        "ctaLabel": "Compare two jobs",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record your next step",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Prepare for your next conversation",
+        "description": "Record which survey product, season and approval process you want to verify.",
+        "purposeHint": "Use this when you already know what you want to verify.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Biologist",
+        "href": "/en/career/jobs/biologists"
+      },
+      {
+        "label": "Conservation Scientist",
+        "href": "/en/career/jobs/conservation-scientists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "Can both jobs work on restoration?",
+      "answer": "Yes. A biologist can design a survey and explain whether the evidence shows a change in a species or community. A conservation scientist can turn resource concerns into an option for a site and a monitoring arrangement. They can be part of the same project, even a single job posting. Read what the employee is expected to deliver and which decisions need review before work starts."
+    },
+    {
+      "id": "entry",
+      "question": "What is the strongest entry sample for each job?",
+      "answer": "For biology, show a field observation with a credible method and a short limit statement that survives the move from notebook to report. For conservation, show a mapped concern with at least two options, maintenance responsibilities and a way to compare conditions over time. A mixed opening should let you demonstrate a specific contribution to both the evidence and the plan."
+    },
+    {
+      "id": "pay",
+      "question": "How do I value a higher field rate against a planning salary?",
+      "answer": "Compare the schedule and duties that the cash actually covers. The biological field rate may be guaranteed only for a stated season and may list a travel allowance. The planning role may list a base grade and a step increase dependent on time or review. Find out which responsibilities earn a higher classification, such as leading a defensible survey or owning a reviewed conservation plan. Avoid repeated counts or boilerplate plan writing if the job never adds interpretation. In the same metro and at comparable level, value guaranteed paid weeks, insurance, retirement, vehicle costs and variable amounts separately."
+    },
+    {
+      "id": "automation",
+      "question": "What can GIS and AI tools help with in 2026?",
+      "answer": "GIS can automate a documented join between a survey record and a mapped segment and show which key failed to match. It can also repeat a buffer or a map view when definitions are fixed. A person still has to judge whether dates and survey effort are comparable and whether the mapped boundaries support a plan. Text automation can assist a draft review, but a land manager or program official retains the actual approvals."
+    },
+    {
+      "id": "permit",
+      "question": "Does my job title let me collect a specimen or prescribe work?",
+      "answer": "Check the actual activity, site and program. California and Washington provide scientific collection pathways with defined coverage. An NRCS planning qualification applies to the service and program for which it was granted. Neither the title in an offer nor possession of the survey file tells you whether collection, access or implementation is authorized for that project."
+    },
+    {
+      "id": "move",
+      "question": "Can I move from monitoring into land planning?",
+      "answer": "Yes, if you can connect what you observe to an action with costs and maintenance. A monitoring portfolio already helps you show field discipline. Add an example where you read a local planning reference, identified two feasible options and explained the trade-off to a land user. Moving the other way, keep the site knowledge and build a stronger record of survey design, comparable effort and interpretation."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "jobs",
+      "title": "Occupations, preparation and wage tables",
+      "links": [
+        {
+          "label": "O*NET: Biologist",
+          "href": "https://www.onetonline.org/link/summary/19-1029.04",
+          "note": "Occupation-level tasks, job titles and Job Zone."
+        },
+        {
+          "label": "O*NET: Conservation Scientist",
+          "href": "https://www.onetonline.org/link/summary/19-1031.00",
+          "note": "Occupation-level tasks, job titles and Job Zone."
+        },
+        {
+          "label": "O*NET preparation: Biologist",
+          "href": "https://www.onetonline.org/link/summary/19-1029.04#JobZone",
+          "note": "Preparation categories apply to the O*NET specialty."
+        },
+        {
+          "label": "O*NET preparation: Conservation Scientist",
+          "href": "https://www.onetonline.org/link/summary/19-1031.00#JobZone",
+          "note": "Experience and training scope."
+        },
+        {
+          "label": "BLS OEWS survey notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "May 2025 wage definition, coverage and exclusions."
+        },
+        {
+          "label": "BLS wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Interpreting the distributions and median."
+        },
+        {
+          "label": "National wage table for Biologist",
+          "href": "https://www.onetonline.org/link/localwages/19-1029.04",
+          "note": "May 2025 BLS residual SOC 19-1029."
+        },
+        {
+          "label": "California wage table for Biologist",
+          "href": "https://www.onetonline.org/link/localwages/19-1029.04?st=CA",
+          "note": "Same occupation or parent scope as the national table."
+        },
+        {
+          "label": "New York wage table for Biologist",
+          "href": "https://www.onetonline.org/link/localwages/19-1029.04?st=NY",
+          "note": "Same occupation or parent scope as the national table."
+        },
+        {
+          "label": "National wage table for Conservation Scientist",
+          "href": "https://www.onetonline.org/link/localwages/19-1031.00",
+          "note": "May 2025 BLS detailed SOC."
+        },
+        {
+          "label": "California wage table for Conservation Scientist",
+          "href": "https://www.onetonline.org/link/localwages/19-1031.00?st=CA",
+          "note": "Same occupation or parent scope as the national table."
+        },
+        {
+          "label": "New York wage table for Conservation Scientist",
+          "href": "https://www.onetonline.org/link/localwages/19-1031.00?st=NY",
+          "note": "Same occupation or parent scope as the national table."
+        },
+        {
+          "label": "Federal Student Aid: compare aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Costs, grant aid, earned income and loans belong on separate lines."
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "title": "Work materials, tools and authority",
+      "links": [
+        {
+          "label": "USA-NPN observational data",
+          "href": "https://www.usanpn.org/data/observational",
+          "note": "Nature's Notebook data scope and filters."
+        },
+        {
+          "label": "NRCS Field Office Technical Guides",
+          "href": "https://www.nrcs.usda.gov/resources/guides-and-instructions/field-office-technical-guides",
+          "note": "Local practice references."
+        },
+        {
+          "label": "NRCS Technical Service Providers",
+          "href": "https://www.nrcs.usda.gov/getting-assistance/technical-assistance/technical-service-providers",
+          "note": "Provider scope and certification."
+        },
+        {
+          "label": "California scientific collecting permits",
+          "href": "https://wildlife.ca.gov/Explore/Organization/WLB/Permitting",
+          "note": "Scientific collection permits for covered activities."
+        },
+        {
+          "label": "Washington scientific collection",
+          "href": "https://wdfw.wa.gov/licenses/environmental/scientific-collection",
+          "note": "Scientific collection in Washington."
+        },
+        {
+          "label": "QGIS joins and relations",
+          "href": "https://docs.qgis.org/latest/en/docs/user_manual/working_with_vector/joins_relations.html",
+          "note": "Tabular and geographic record joins."
+        },
+        {
+          "label": "BLS Conservation Scientists and Foresters",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/conservation-scientists.htm",
+          "note": "Preparation and workplace context."
+        },
+        {
+          "label": "USGS documentation of USA-NPN observational data",
+          "href": "https://www.usgs.gov/publications/usa-national-phenology-network-observational-data-documentation",
+          "note": "Open-File Report 2018-1060. See the data products and individual plant, site and regional distinctions."
+        }
+      ]
+    }
+  ]
+}

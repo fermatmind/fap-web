@@ -1,0 +1,659 @@
+{
+  "pairId": "clinical-data-managers-vs-database-administrators",
+  "locale": "en",
+  "title": "Clinical Data Managers vs. Database Administrators: Who Owns the Missing Record?",
+  "shortTitle": "Clinical Data Managers vs. Database Administrators",
+  "description": "Compare U.S. clinical data managers and database administrators on study queries, database recovery, May 2025 wages, and two paper-based work samples.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A U.S. research hospital expects six follow-up records. Five arrive, one with a blank field. The clinical data manager flags the gap and recommends whether to hold export. The designated study lead decides. The database administrator checks which records the system received and whether it can prove recovery. Choose data management if you want to make evidence traceable. Choose database administration if you want to keep systems available and changes recoverable. At a hospital one ticket can cross clinical operations and IT. Check which role owns the outcome you want to work on.",
+    "roleA": {
+      "badgeTitle": "Clinical Data Managers",
+      "riasecLabel": "Holland CIE",
+      "aliases": "Clinical data manager",
+      "keywords": "Electronic data capture, case report forms, discrepancy management, study exports"
+    },
+    "roleB": {
+      "badgeTitle": "Database Administrators",
+      "riasecLabel": "Holland CIE",
+      "aliases": "Database administrator / DBA",
+      "keywords": "Database engines, backups, access control, service recovery"
+    },
+    "interviewBoundaryTitle": "Ask what you will hand over",
+    "interviewBoundaryQuestions": [
+      "If a report is missing one expected visit, which piece would I deliver myself: an evidence-linked query, an import diagnosis or a release recommendation?",
+      "After a database incident, who can accept restoration evidence, who executes the change and how is the study team notified of records still missing?"
+    ],
+    "riasecBoundaryNote": "The Holland codes describe patterns of occupational interest. Both roles here show CIE, with conventional and investigative activities near the top. Try the objects of the work before choosing. One job traces a value to its source and rule. The other traces a service result to its storage and operating history. The code gives you language for that preference. Employers still assess technical skills and experience."
+  },
+  "topology": {
+    "title": "Follow the record from capture to use",
+    "summary": "The data manager traces an observation through the study's rules. The DBA traces its route through a database and the job that feeds it. On a shared project, the row key, data cut and export version let both sides talk about the same artifact without widening access.",
+    "ariaLabel": "Three steps for each role and a shared handoff",
+    "leftZoneTitle": "Clinical Data Managers",
+    "rightZoneTitle": "Database Administrators",
+    "centerZoneTitle": "A dated export",
+    "upperBridge": {
+      "title": "Evidence to operations",
+      "line1": "Record key and data cut",
+      "line2": "What should have arrived"
+    },
+    "lowerBridge": {
+      "title": "Operations to evidence",
+      "line1": "Receipt and restore status",
+      "line2": "What can be verified"
+    },
+    "leftSteps": [
+      {
+        "title": "Read the form",
+        "detail": "Match eCRF field to the data dictionary."
+      },
+      {
+        "title": "Classify the exception",
+        "detail": "Identify the open query and owner."
+      },
+      {
+        "title": "Hand off the extract",
+        "detail": "State the version and unresolved items."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Read the load report",
+        "detail": "Match the source batch to the writer log."
+      },
+      {
+        "title": "Check restore evidence",
+        "detail": "Tie backup and recovery test to a point in time."
+      },
+      {
+        "title": "Record service status",
+        "detail": "Return actual counts and ownership."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences you can verify in a job description",
+    "summary": "Read across each row and imagine being held responsible for the artifact a month after delivery. A blended title can include both classes of work. Look for where review authority, hours of coverage and a first independent assignment sit.",
+    "roleAColumn": "Clinical Data Managers",
+    "roleBColumn": "Database Administrators",
+    "expandButtonLabel": "Show 3 more: preparation, exceptions, early career evidence",
+    "collapseButtonLabel": "Hide 3 rows",
+    "rows": [
+      {
+        "id": "work-1",
+        "dimension": "Final deliverable",
+        "roleA": "A data management plan, query history or versioned export with open issues explained. A reviewer should be able to tell why a blank stayed blank and which approved rule was used. An email saying a spreadsheet was checked gives the next team little to work with.",
+        "roleB": "An operating record that says what database state was reached and how it was proved. A restore test, maintenance note or intake reconciliation ties together the superseded state, the evidence and the action that the operator was authorized to take.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-2",
+        "dimension": "Tools and work materials",
+        "roleA": "An electronic data capture (EDC) system, electronic case report form (eCRF), edit check and audit trail are distinct objects. A form records the observation, a check catches the exception and the audit trail shows the history. The team attaches an answer or disposition to the query.",
+        "roleB": "SQL, a database engine such as PostgreSQL, backup metadata and monitoring records. A backup manifest can describe the expected files and checksums. A restore test answers whether a chosen copy can support the service's recovery needs. Those two checks answer different questions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-3",
+        "dimension": "Working conditions and costs",
+        "roleA": "Long screen work and repeated queries build into closeout. Recent changes can reopen items you thought were finished, and site replies run on someone else's schedule. Ask which days are protected for focused review and who covers exceptions close to a data cut.",
+        "roleB": "A weekend migration or an on-call rotation is possible on systems with limited downtime. Check the actual rotation, response windows and second-person review. A quiet dashboard after a change can still leave the operator with pressure to demonstrate recovery before handing service back.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-4",
+        "dimension": "Employers and project cycles",
+        "roleA": "A research sponsor can coordinate multiple studies, a contract research organization (CRO) can work across sponsors, and a university research unit can hire around a grant or study. Compare which projects are funded and whether you would learn study design or inherit one completed setup.",
+        "roleB": "Hospitals, public agencies and commercial operators maintain data stores across application life cycles. A migration role may emphasize rehearsals and cutovers. A platform role may emphasize routine availability and ownership after release. Ask who takes the database over when the project ends.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-5",
+        "dimension": "Authority and review",
+        "roleA": "The study's assigned staff answer questions about the underlying record. Data management can explain why a query was opened and whether the supporting reply meets a closure rule. The delegated study and release processes establish who can correct source information or clear the export.",
+        "roleB": "A DBA can gather evidence and propose a change. Confirm the approval path and the account permitted to run it. Application owners may have a separate say in whether a service meets their acceptance criteria. The operator can report availability while the research data team still owns unresolved values.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-6",
+        "dimension": "Preparation",
+        "roleA": "Study coordination, data quality or reporting roles can introduce forms, terminology and issue logs. Look for supervised access to the study's written data definitions and a reviewer who explains when a discrepancy is truly resolved. A science degree alone leaves that workflow to learn.",
+        "roleB": "BLS describes a computing-related bachelor's as typical preparation. Systems or reporting support can develop useful SQL and troubleshooting skills, with a move toward backup, availability and change work under supervision. California's statewide IT series is wider than the occupation, so check its assignment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "work-7",
+        "dimension": "Exceptions",
+        "roleA": "A study amendment, a changed vendor feed and a late query all look different. Distinguish a new expected field from a record that never came in. Separate the approved change in study expectations from the record of when the system began applying it.",
+        "roleB": "A failed load, an incomplete extract and a permission change can each make a report show fewer rows. Preserve the observed failure and establish which team owns the suspected layer. A renamed file can leave an interface green while the downstream job still has nothing to process.",
+        "defaultVisible": false
+      },
+      {
+        "id": "work-8",
+        "dimension": "Early career evidence",
+        "roleA": "Show a versioned field dictionary, why an apparent error was held for review and how an unresolved issue is represented in the export notes. A polished table that makes all exceptions disappear defeats the purpose of this sample.",
+        "roleB": "Show a recovery decision with an identified data cut, a verification result and the remaining service limitation. The useful sample explains how you would recognize partial recovery and who would review the evidence before a return to service.",
+        "defaultVisible": false
+      }
+    ],
+    "hybridRoleNote": {
+      "prefix": "Clinical data work can include designing and validating a database. ",
+      "linkLabel": "O*NET Clinical Data Managers tasks",
+      "href": "https://www.onetonline.org/link/summary/15-2051.02#Tasks",
+      "suffix": " includes that responsibility. Ask whether the job also covers restore verification or production uptime."
+    }
+  },
+  "incident": {
+    "title": "When receipt and completeness tell different stories",
+    "summary": "In this teaching scenario a site delivery and a review export are due on the same day. The review team's status board says incomplete. The database team's availability monitor says healthy. Both reports can be accurate, because they measure different objects. The team asks for a delivery decision before opening a new edit.",
+    "triggerLabel": "A missing row and a blank field: ",
+    "triggerBody": "The receipt ledger says six expected, the import summary says five accepted and one rejected, and the study reviewer sees a blank visit date in the five accepted records. The rejected row lives in an exception count. It cannot be confidently identified from the review view alone.",
+    "triggerCaveat": "The situation and assigned titles below are a paper example. Applicants can ask who actually authorizes a release, answers a site query and approves a load correction on a given team.",
+    "rows": [
+      {
+        "stage": "Open a study query",
+        "roleLabel": "Clinical Data Managers",
+        "tone": "roleA",
+        "verifiedFacts": "The blank sits on a visible row. The form version marks the visit date as required for the class of visit in the current extract.",
+        "openGaps": "The reason for the blank is still unknown. The study reviewer cannot settle whether the visit happened using a load report.",
+        "actionAndApproval": "The data manager documents the rule and sends the question to delegated site staff. The designated study release lead considers the open query at the data cut."
+      },
+      {
+        "stage": "Trace the delivery",
+        "roleLabel": "Database Administrators",
+        "tone": "roleB",
+        "verifiedFacts": "Batch totals reconcile to five accepts and one reject for a delivery of six records. The healthy monitor shows only that the database responded to a service check.",
+        "openGaps": "The rejection cause and whether a revised file was approved remain open. A complete historical backup would still leave a delivery error unresolved.",
+        "actionAndApproval": "The DBA posts the count and leaves the failed item visible. The designated change owner authorizes corrections, and a named operator runs any approved load change."
+      },
+      {
+        "stage": "Confirm the handoff",
+        "roleLabel": "Clinical Data Managers",
+        "tone": "roleA",
+        "verifiedFacts": "The study release lead receives evidence IDs for the load and the open query. The checked view and source delivery still refer to the same dated cut.",
+        "openGaps": "The effect of open issues on downstream analysis remains with the release process. A new reply can change the next cut.",
+        "actionAndApproval": "The study lead records a hold or approved disposition. Site staff confirm source information and assigned study data staff record the disposition with its reason."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What counts as closure",
+    "recoveryAcceptanceCriteria": "Match the expected delivery count to accepted rows plus documented rejects. Separately track which accepted rows still need answers. Hand off an identified export with an explicit hold or documented disposition for each blocker, plus the accountable role. Where a load changes, recheck the count from the date and batch the study representative actually uses.",
+    "defenseLayerNote": "The shared discipline is provenance. Preserve who reported each finding, the record or batch it describes and how someone can reproduce the decision before a correction is approved."
+  },
+  "payAndCerts": {
+    "title": "Compare pay, qualification and change authority",
+    "summary": "Education and credentials can get a résumé read. The project's delegation and change approval establish who can act. Use employment samples to see how programs structure entry, and use the wage table to put an offer in context.",
+    "salaryHeading": "May 2025 pay and the cost of entering",
+    "salaryBody": "A high-end DBA wage and a midrange Data Scientists wage can describe different people with overlapping pay. The national DBA 75th percentile is above the Data Scientists median. May 2025 BLS OEWS national annual wage estimates in dollars at the 10th, 25th, 50th, 75th and 90th percentiles were Data Scientists (15-2051) $67,240, $85,660, $120,230, $158,880, $199,130 and Database Administrators (15-1242) $60,230, $79,610, $104,620, $135,460, $163,320. In California the medians were $141,590 and $113,060 respectively. In New York they were $130,460 and $105,900. These estimates cover straight-time gross pay of wage and salary employees and exclude self-employment, overtime premiums, shift differentials, nonproduction bonuses and employer benefits. These are the same month, country and annual-dollar units, but clinical data management is represented by the Data Scientists parent row and database administration has a detailed row. The arithmetic difference is a gap between published groups. A title-specific premium remains unknown. Neither row prices a particular hospital, contract or local vacancy.\n\nClinical data offers can be salaried with a target bonus, hourly through a staffing agreement or limited to a funded study. Check the employment term and how education support is paid. A salaried DBA offer may have a separate on-call arrangement or scheduled overtime. A BS in computing, health sciences or statistics brings net tuition, fees and time away from paid work. A support job or an advertised paid registered apprenticeship, if one actually leads to the desired assignment, changes the cash timeline. Compare grants and employer aid against bills, count loan principal and interest separately, and model each year's paid months. At year five, compare cumulative pay less training costs and the loan balance still outstanding. A DBA support path may produce earlier earnings. A study coordinator route may let you earn while learning site and sponsor workflows.\n\nFor two offers in the same city and level, put written base over the same 12-month term. Distinguish paid hours from minutes spent available to answer a page. At hourly rates, multiply only by guaranteed paid hours and then add documented eligible extras. Put target and guaranteed amounts in different columns, record when health and retirement benefits start and account for unpaid gaps between contracts. If one option pays for classes, check reimbursement dates and whether leaving early triggers repayment. Model which job lets you own a reviewable output during the first promotion cycle.",
+    "certs": [
+      {
+        "name": "Clinical data management certification",
+        "officialScope": "The Society for Clinical Data Management issues the CCDM credential under its own eligibility and exam rules. It is evidence of a professional qualification through that program.",
+        "workplaceBoundary": "A credential may support hiring. Study training, authorized access and named study delegations establish the assignment. A coordinator posting can describe a real entry step without promising independent release ownership.",
+        "verificationTips": "Use SCDM's current eligibility instructions, then check the job's exact degree, experience and system requirements. UC San Diego's California Data Coordinator sample describes bachelor's-level knowledge or equivalent education and experience plus clinical research experience. New York's Columbia University coordinator sample lists a bachelor's or equivalent and combines EDC queries with other research support.",
+        "officialLinks": [
+          {
+            "href": "https://scdm.org/ccdm-certification/",
+            "label": "SCDM CCDM credential",
+            "note": "Certification issuer; eligibility and exam."
+          },
+          {
+            "href": "https://jobs.ucsd.edu/myjobs/ReqOverview.aspx?sid=105765",
+            "label": "UC San Diego research data hiring sample",
+            "note": "Responsibilities and minimum qualifications."
+          },
+          {
+            "href": "https://opportunities.columbia.edu/jobs/clinical-research-coordinator-cardiology-columbia-university-medical-center-new-york-united-states-ce3fe37f-11b4-4166-82fc-2c767472d5a7",
+            "label": "Columbia University research coordination sample",
+            "note": "Responsibilities and minimum qualifications."
+          }
+        ]
+      },
+      {
+        "name": "Database appointment and vendor proof",
+        "officialScope": "Database administrators work under employer hiring and production access rules. California's Information Technology Specialist I classification covers multiple technology domains, so the actual assignment matters. New York lists database-specific IT Specialist 3 and 4 positions. Its September 2007 classification describes progression from one year of permanent competitive service in relevant state IT grades. Verify current appointment terms in the individual announcement.",
+        "workplaceBoundary": "A software credential or a lab sample can strengthen a candidate's case. Neither grants system access. A state classification is evidence of one employer's job design and appointment path.",
+        "verificationTips": "Read the minimum qualifications for the exact grade, then check whether your job will include recovery verification and operational coverage. Confirm who assigns the production role after hire.",
+        "officialLinks": [
+          {
+            "href": "https://www.calhr.ca.gov/wp-content/uploads/sites/361/2025/06/information-technology-allocation-guide.pdf",
+            "label": "California CalHR IT allocation guide",
+            "note": "Information Technology Specialist roles and data-related work."
+          },
+          {
+            "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=0815420F",
+            "label": "New York IT Specialist database series",
+            "note": "Class descriptions and minimum qualifications."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare two actual offers",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Scope",
+        "question": "Who is expected to write the first query specification or stand behind a recovery check?"
+      },
+      {
+        "label": "Coverage",
+        "question": "How are release evenings, maintenance windows, standby duty and actual call time paid?"
+      },
+      {
+        "label": "Growth",
+        "question": "Which work product would count as evidence for moving to the next band?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate the work you can do from the schedule you can live with",
+    "summary": "Collect a piece of evidence for a skill choice and a constraint for a conditions choice. The fact that you can do after-hours work simply means you have another item to price into the role.",
+    "skillsHeading": "Skills to test",
+    "conditionsHeading": "Working conditions to test",
+    "skillsOptions": [
+      {
+        "id": "field",
+        "label": "Explain a rule with evidence",
+        "summary": "Point to a form version and translate an edit check into plain English. Include the person who can answer the query and how a second reviewer can find it.",
+        "interviewQuestions": [
+          "May I see how the team documents an edit check from request through test?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "restore",
+        "label": "Demonstrate recovery evidence",
+        "summary": "Explain what a backup check establishes and what a restore rehearsal would still need to demonstrate. Name the downstream service outcome a reviewer would accept.",
+        "interviewQuestions": [
+          "What evidence made your last restore test sufficient?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "trail",
+        "label": "Write a useful record",
+        "summary": "Ask a peer to follow your work using only the record ID, delivery version and the decision note. Fix the first detail they cannot locate without a call.",
+        "interviewQuestions": [
+          "What material accompanies a handoff between the study and IT teams?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "deadline",
+        "label": "Protect focused review time",
+        "summary": "Find out whether exceptions are batched for review or assigned throughout the day. Decide whether frequent interruption would make it hard to finish precise work.",
+        "interviewQuestions": [
+          "How many simultaneous deliveries would I cover in an overlapping closeout week?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "standby",
+        "label": "Know the support window",
+        "summary": "Separate planned maintenance from the unplanned response rota. Decide which nights or weekends you can commit before evaluating the offer.",
+        "interviewQuestions": [
+          "How is incident coverage shared when the primary operator is away?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "training",
+        "label": "Establish the learning loop",
+        "summary": "Check whether a new hire gets time to compare their first two assignments with reviewer feedback. A role that owns a queue can still leave advanced decisions out of reach.",
+        "interviewQuestions": [
+          "Who reviews a new hire's first independently prepared work product?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "If a report is missing one expected visit, which piece would I deliver myself: an evidence-linked query, an import diagnosis or a release recommendation?",
+      "After a database incident, who can accept restoration evidence, who executes the change and how is the study team notified of records still missing?"
+    ],
+    "crossTrackNote": "Score evidence and schedule independently. Strong SQL can support either role, while a fixed care schedule or preference for predictable hours may change which team is workable.",
+    "offlinePrintHint": "Save one skill example and one work condition to your interview notes so you can compare two teams at the same stage."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper handoff for a study import",
+    "summary": "Choose one track and spend five minutes writing a short ticket comment. The counts and row labels below are simulated. Use the printed inputs or the equivalent text here. The references explain the two work artifacts.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "href": "https://www.fda.gov/media/166215/download",
+        "label": "FDA electronic records guidance",
+        "note": "October 2024 final guidance. Q11 covers access and Q12–13 cover audit trails and data edits."
+      },
+      {
+        "href": "https://www.postgresql.org/docs/current/app-pgverifybackup.html",
+        "label": "PostgreSQL backup verification documentation",
+        "note": "Description and limitations of manifest verification."
+      }
+    ],
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummary": "Paper batch H7 expects 6 visit records. Its load summary reports 5 accepted and 1 rejected, with no reject key attached. Among the 5 accepted records, V04 has a blank visit date. Dictionary edition 2 requires a date for V04's visit type. No site reply or rejection reason is included. Checkpoint P0 says the backup manifest matches the saved files. The team's restore rehearsal line is empty.\n\nOnly delegated site staff confirm source values. The study release lead accepts or holds an export. The change owner approves a revised load or restore, and an assigned operator carries it out.",
+    "taskA": {
+      "title": "Prepare the study query",
+      "instruction": "Write the batch counts and say what remains unverified. Name the field, record and dictionary edition, then draft the question. Give the release lead a specific status that preserves the open issue."
+    },
+    "taskB": {
+      "title": "Write the database handoff",
+      "instruction": "Write the same batch counts and say what remains unverified. Describe what the manifest check establishes, what rehearsal evidence is missing and who authorizes and executes any action."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose either track. Meet both common checks and both checks for your selected track.",
+    "rubricItems": [
+      "Common: Record 5 accepted out of 6 expected and 1 rejected, with no reject key.",
+      "Common: Keep V04's blank date distinct from the rejected row and leave the date unconfirmed.",
+      "Track A: Use dictionary edition 2 and route a precise query to delegated site staff.",
+      "Track A: Recommend a hold to the study release lead. Both issues and the release decision remain open.",
+      "Track B: Separate manifest verification from recovery evidence and say what result is missing.",
+      "Track B: Name the change owner as approver and the assigned operator as executor."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "H7 accepted five of six expected visit records and rejected one. The reject key is missing. V04 was accepted with an unconfirmed blank visit date. Under dictionary edition 2, ask delegated site staff to confirm whether the source supports a date or a recorded missing value. I would recommend holding export to the study release lead. Keep both the date query and rejected-row gap open. The release lead has made no decision in this packet.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "H7 has 5 accepted visit records out of 6 expected and 1 reject without a key. V04 is an accepted record with an unconfirmed blank date. P0 shows the saved files match the backup manifest. No verified restore rehearsal result or post-recovery database check is in the packet. I would preserve the batch result and flag the missing test evidence. The change owner must approve a revised load or restore and an assigned operator would execute it. I would record the outcome against the same batch and checkpoint.",
+    "rubricHeading": "Common checks and role-specific checks"
+  },
+  "tools": {
+    "title": "Pick the next decision",
+    "summary": "If your decision hinges on systems coverage, write down the actual response window. If it hinges on evidence work, compare the artifacts each team gives to a new hire.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Use the interest dimensions to name which activities you would like to explore before choosing a role.",
+        "purposeHint": "When your job shortlist is still open",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Working preferences",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Check whether you prefer long stretches of careful review, work that involves negotiating handoffs, or a support rhythm with interruptions.",
+        "purposeHint": "When the work setting may decide for you",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two careers",
+        "meta": "Side by side",
+        "tone": "roleA",
+        "title": "Compare any two careers",
+        "description": "Keep one role from this page and put a different career in the other slot to check what actually changes.",
+        "purposeHint": "When another role enters the shortlist",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Action plan",
+        "meta": "Worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Capture your preferred scope, a concrete example of your work and the question you plan to ask an employer.",
+        "purposeHint": "When you have a specific conversation to prepare",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Clinical Data Managers",
+        "href": "/en/career/jobs/clinical-data-managers"
+      },
+      {
+        "label": "Database Administrators",
+        "href": "/en/career/jobs/database-administrators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "entry",
+      "question": "Which is easier to enter from a degree in health science or computing?",
+      "answer": "Health science gives useful vocabulary for study coordination, while computing supports database operations and recovery. A computing graduate moving into clinical work should show that they can read a case report form, preserve a source question and translate the result for someone who owns the extract. A health-science graduate moving into database work should show why a successful backup status and a service recovery check answer different questions."
+    },
+    {
+      "id": "money",
+      "question": "What changes earnings after the first hire?",
+      "answer": "Put standby and callout pay on the DBA side and funded term, base pay and target bonus on the clinical data side if the offers include them. Separate non-guaranteed amounts. Ask whether a lead band requires responsibility for recovery acceptance or for study-wide query and data cut decisions. Look past coordinator jobs that only transcribe and database jobs that only route tickets. Compare written pay over the same full-time equivalent, city, grade and expected weeks of paid work, with leave, benefit contributions and recurring night coverage next to base."
+    },
+    {
+      "id": "different",
+      "question": "Will SQL let me switch between both jobs?",
+      "answer": "SQL makes a data extract or load diagnosis easier to inspect. For a clinical switch, practice distinguishing a genuine missing value from a choice in the form or study rules. For a DBA switch, practice explaining a restore test and the actual service evidence needed for an incident to close. A query that returns five rows can be correct even when the project still requires six."
+    },
+    {
+      "id": "signoff",
+      "question": "Who can close a missing-data ticket?",
+      "answer": "The owner depends on what is missing. Delegated site staff can confirm underlying observations through the study process. A change owner can approve an operational correction that an assigned operator carries out. Either role can supply evidence. The designated data release lead closes the study delivery decision with the status of source and operations issues visible."
+    },
+    {
+      "id": "automation",
+      "question": "What can automation and AI do in 2026?",
+      "answer": "Engine checks and rule-based validation can flag a missing expected value or a backup inconsistency. A text tool can suggest ticket wording using approved inputs, and the reviewer still needs to trace the suggestion to the actual rule or log. The PostgreSQL documentation explains why file verification leaves restore testing to the operator. FDA's electronic records guidance addresses the evidence chain and access controls. Those controls remain with people who confirm a source value or approve a change."
+    },
+    {
+      "id": "first",
+      "question": "Which first assignment reveals more than a job title?",
+      "answer": "Take a role that lets you observe an entire loop. In study data that means opening an issue, reading an authorized reply and seeing how an extract disposition is recorded. In database operations that means seeing how a proposed maintenance change is reviewed, exercised and accepted. A supportive supervisor can point to those steps before you start."
+    },
+    {
+      "id": "same",
+      "question": "Can the same team contain both kinds of work?",
+      "answer": "Yes. A research hospital can run study reporting and database services under parallel teams, and a clinical coordinator can touch data entry and maintenance of the study record. Ask which person owns the source question and which person owns recoverability. Two examples of closed work will reveal whether a combined assignment comes with adequate mentoring and time."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles-pay",
+      "title": "Occupation definitions and May 2025 wages",
+      "links": [
+        {
+          "label": "Clinical Data Managers tasks and preparation",
+          "href": "https://www.onetonline.org/link/summary/15-2051.02",
+          "note": "O*NET Tasks and Job Zone; occupational reference 15-2051.02."
+        },
+        {
+          "label": "Data Scientists — United States wages",
+          "href": "https://www.onetonline.org/link/localwages/15-2051.02",
+          "note": "May 2025 OEWS, SOC 15-2051, annual wages table, Data Scientists broader group used as a proxy."
+        },
+        {
+          "label": "Data Scientists — California wages",
+          "href": "https://www.onetonline.org/link/localwages/15-2051.02?st=CA",
+          "note": "May 2025 OEWS, SOC 15-2051, annual wages table, Data Scientists broader group used as a proxy."
+        },
+        {
+          "label": "Data Scientists — New York wages",
+          "href": "https://www.onetonline.org/link/localwages/15-2051.02?st=NY",
+          "note": "May 2025 OEWS, SOC 15-2051, annual wages table, Data Scientists broader group used as a proxy."
+        },
+        {
+          "label": "Database Administrators tasks and preparation",
+          "href": "https://www.onetonline.org/link/summary/15-1242.00",
+          "note": "O*NET Tasks and Job Zone; occupational reference 15-1242.00."
+        },
+        {
+          "label": "Database Administrators — United States wages",
+          "href": "https://www.onetonline.org/link/localwages/15-1242.00",
+          "note": "May 2025 OEWS, SOC 15-1242, annual wages table, Database Administrators detailed occupation."
+        },
+        {
+          "label": "Database Administrators — California wages",
+          "href": "https://www.onetonline.org/link/localwages/15-1242.00?st=CA",
+          "note": "May 2025 OEWS, SOC 15-1242, annual wages table, Database Administrators detailed occupation."
+        },
+        {
+          "label": "Database Administrators — New York wages",
+          "href": "https://www.onetonline.org/link/localwages/15-1242.00?st=NY",
+          "note": "May 2025 OEWS, SOC 15-1242, annual wages table, Database Administrators detailed occupation."
+        },
+        {
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "label": "BLS May 2025 OEWS Technical Notes",
+          "note": "Concepts section: survey employees, pay inclusions and exclusions and annualization."
+        },
+        {
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "label": "BLS wage percentile definitions",
+          "note": "Description of position within a wage distribution."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Official work materials, training and entry requirements",
+      "links": [
+        {
+          "href": "https://www.fda.gov/media/166215/download",
+          "label": "FDA electronic systems and records in clinical investigations",
+          "note": "October 2024 final guidance. Q11 covers access and Q12–13 cover audit trails and data edits."
+        },
+        {
+          "href": "https://www.fda.gov/media/153632/download",
+          "label": "FDA Study Data Technical Conformance Guide",
+          "note": "October 2026, section 2.2 and section 4.1; selected CDER and CBER submissions."
+        },
+        {
+          "href": "https://www.fda.gov/industry/fda-data-standards-advisory-board/study-data-standards-resources",
+          "label": "FDA study data standards resources",
+          "note": "FDA gateway to the catalog and technical specifications by center."
+        },
+        {
+          "href": "https://www.postgresql.org/docs/current/app-pgverifybackup.html",
+          "label": "PostgreSQL backup verification",
+          "note": "Description and Notes. A verified backup still needs a restore test."
+        },
+        {
+          "href": "https://www.calhr.ca.gov/wp-content/uploads/sites/361/2025/06/information-technology-allocation-guide.pdf",
+          "label": "California Information Technology allocation guide",
+          "note": "State-specific IT specialist titles and allocations."
+        },
+        {
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=0815420F",
+          "label": "New York IT Specialist Database classifications",
+          "note": "Brief Description, Classification Criteria and Minimum Qualifications."
+        },
+        {
+          "href": "https://jobs.ucsd.edu/myjobs/ReqOverview.aspx?sid=105765",
+          "label": "UC San Diego Data Coordinator",
+          "note": "Archived employer sample. Responsibilities and Minimum Qualifications."
+        },
+        {
+          "href": "https://opportunities.columbia.edu/jobs/clinical-research-coordinator-cardiology-columbia-university-medical-center-new-york-united-states-ce3fe37f-11b4-4166-82fc-2c767472d5a7",
+          "label": "Columbia clinical research coordinator",
+          "note": "Employer sample; duties cover EDC, simple queries and regulatory files."
+        },
+        {
+          "href": "https://scdm.org/ccdm-certification/",
+          "label": "CCDM eligibility",
+          "note": "SCDM certification and issuer requirements."
+        },
+        {
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/database-administrators.htm",
+          "label": "BLS database administrators and architects",
+          "note": "How to Become One and Work Environment. Use separate OEWS row for the DBA wage."
+        },
+        {
+          "href": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence",
+          "label": "NIST generative AI risk profile",
+          "note": "Voluntary, cross-sector guidance on accuracy and oversight."
+        },
+        {
+          "label": "NIST AI 600-1 generative AI risk profile",
+          "href": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=958388",
+          "note": "July 2024, §2.2 on confabulation and §2.4 on data privacy. Cross-sector voluntary framework."
+        }
+      ]
+    },
+    {
+      "id": "education-cash-flow",
+      "title": "Education and paid training resources",
+      "links": [
+        {
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "label": "Federal Student Aid offer comparison",
+          "note": "Compare attendance costs less grants and scholarships; track borrowing separately."
+        },
+        {
+          "href": "https://www.apprenticeship.gov/educators/apprenticeship-for-young-people",
+          "label": "U.S. Labor Department registered apprenticeship",
+          "note": "Paid employment and supervised training; verify actual sponsor and program."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "A month of paper-based evidence work",
+    "summary": "Use public documentation and your own invented rows. Each week produces a different artifact that someone else can check.",
+    "tracks": [
+      {
+        "id": "week-track-0",
+        "title": "Clinical Data Managers",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use FDA electronic records guidance to make an annotated map of a query's creation, reply and disposition. Include the boundary between source and review records and have a reader recreate the order from your diagram."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use FDA study data resources to distinguish a field definition from a reviewer-facing explanation. Write a six-field study dictionary for invented inputs and have a reader apply two rules without asking for definitions."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the Study Data Reviewer's Guide discussion in FDA's conformance guide. Draft a one-page reviewer note for an extract version with an open discrepancy and a linkable evidence reference."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Compile a data-cut handoff packet: readable extract cover page, separate issues ledger and decision record. A peer should locate any unresolved item from the cover page in under two minutes."
+          }
+        ]
+      },
+      {
+        "id": "week-track-1",
+        "title": "Database Administrators",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use public PostgreSQL backup verification documentation to write a matrix of manifest checks and questions only restore testing answers. Each row must name one observable piece of evidence."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draw a paper recovery timeline for a nonproduction service. Add two available backup timestamps, one requested cut and one unanswered question. A reader can identify the intended checkpoint and its owner."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Make an access and change responsibility chart for a small mock service. Record who requests, reviews, approves and executes the change and which dated artifact verifies each stage."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Combine a service recovery note and acceptance criteria. Ask a peer to explain whether the backup was checked, whether the restore was tested and why the service owner can or cannot accept handoff."
+          }
+        ]
+      }
+    ]
+  }
+}

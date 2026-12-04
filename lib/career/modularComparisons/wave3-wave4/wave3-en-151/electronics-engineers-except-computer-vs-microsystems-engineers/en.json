@@ -1,0 +1,649 @@
+{
+  "pairId": "electronics-engineers-except-computer-vs-microsystems-engineers",
+  "locale": "en",
+  "title": "Electronics Engineers vs. Microsystems Engineers: Own the Readout Board or the Sensor Package?",
+  "shortTitle": "Electronics Engineers vs. Microsystems Engineers",
+  "description": "Compare electronics and microsystems engineering by design ownership, MEMS evidence, U.S. wages, education and a five-minute package revision review.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A supplier proposes a new package for a motion sensor. The latest board reading and the attached characterization both cover the current package. The electronics engineer protects the scope of the readout result, while the microsystems engineer identifies the evidence the proposed package still needs.\n\nChoose electronics engineering if you want to own the circuit that receives and conditions a signal, plus the PCB and verification record that go with it. Choose microsystems engineering if you want to explain how a sensor's mechanical structure, package and measurement conditions affect its response. Some sensor integration jobs touch both. The hiring question is whether the job owns the board, the device, or the interface between them. Electronics Engineers here refers to the U.S. category excluding computer hardware engineers.",
+    "roleA": {
+      "badgeTitle": "Electronics Engineers",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Electronics Design Engineer and test or hardware engineering in instrumentation can be useful searches. Some hardware titles include computer engineering, which is outside this comparison.",
+      "keywords": "PCB, readout, schematic, KiCad, interface verification"
+    },
+    "roleB": {
+      "badgeTitle": "Microsystems Engineers",
+      "riasecLabel": "Holland IRC",
+      "aliases": "O*NET includes Microsystems Engineer and MEMS Integration Engineer. A sensor packaging or device design title may cover a narrower slice of the work.",
+      "keywords": "MEMS, package drawing, calibration, COMSOL, measurement uncertainty"
+    },
+    "interviewBoundaryTitle": "Ask which evidence you would have to defend",
+    "interviewBoundaryQuestions": [
+      "Would I own PCB changes and readout verification, or receive an already-released design for integration?",
+      "Would I own sensor behavior, package design evidence or a report that carries an existing result into product qualification?"
+    ],
+    "riasecBoundaryNote": "Holland letters summarize the highest three work-interest dimensions in each FermatMind profile. Consider them a clue to which activities you may enjoy. Education, practice, measured performance and workplace authorization are separate."
+  },
+  "topology": {
+    "title": "The package changes, but the two baselines are different",
+    "summary": "A board test and a device characterization report may each be valid for their own revision. An integration team needs to know whether both reports actually represent the sensor configuration under review.",
+    "ariaLabel": "Electronics Engineers and Microsystems Engineers work and handoff responsibilities",
+    "leftZoneTitle": "Electronics Engineers",
+    "leftSteps": [
+      {
+        "title": "Set the board baseline",
+        "detail": "List the board revision, readout requirement and sensor interface assumptions used by the approved electronics test."
+      },
+      {
+        "title": "Compare interface evidence",
+        "detail": "Evaluate whether the new package is represented in the electronics evidence. Identify what result belongs to the older configuration."
+      },
+      {
+        "title": "Send the board conclusion",
+        "detail": "Give the electronics reviewer a record of which board requirements are supported and which remain open for the proposed sensor."
+      }
+    ],
+    "centerZoneTitle": "An updated MEMS sensor package",
+    "upperBridge": {
+      "title": "Board to device",
+      "line1": "Readout criterion and observed difference",
+      "line2": "Request for package-specific evidence"
+    },
+    "lowerBridge": {
+      "title": "Device to board",
+      "line1": "Versioned package and characterization record",
+      "line2": "Boundary of calibration or model evidence"
+    },
+    "rightZoneTitle": "Microsystems Engineers",
+    "rightSteps": [
+      {
+        "title": "Identify the device and package",
+        "detail": "Link the MEMS device, package drawing and characterization report by revision. Distinguish package geometry from the calibration evidence."
+      },
+      {
+        "title": "Evaluate scope of the device result",
+        "detail": "Check whether the evidence covers the proposed package and stated conditions. Record uncertainties and the question the old report cannot answer."
+      },
+      {
+        "title": "Send the sensor conclusion",
+        "detail": "Provide a proposed disposition with traceable inputs and the remaining confirmation to the device design lead."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the circuit, the device and the work between them",
+    "summary": "A product maker can staff a board design group and source the sensor externally. A MEMS supplier can own the small device or its package and send device-level evidence to an OEM. A measurement research team might work on how to relate a result to a reference. Choosing between those settings can matter more than choosing a broad degree name.",
+    "roleAColumn": "Electronics Engineers",
+    "roleBColumn": "Microsystems Engineers",
+    "expandButtonLabel": "Show 2 more rows: Education and proof, Moving between device and board",
+    "collapseButtonLabel": "Hide 2 rows",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "The electronics engineer produces the schematic or PCB revision and evidence that the readout works under the assigned criteria. A useful board report names the sensor assumption, which parts of the circuit were in scope and the result for the version the reviewer can inspect.",
+        "roleB": "A microsystems engineer produces evidence about what a small integrated device does. Work can include a device concept, a revised package drawing, or characterization results. The report should let a reviewer distinguish geometry, material or package changes from a shift in the measurement baseline.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "First-line tools and records",
+        "roleA": "KiCad and other circuit design systems keep schematics and PCB design information together. Interface statements, controlled part data and the verification report connect the circuit to the installed version of a sensor. The release record must distinguish those inputs from the board results.",
+        "roleB": "A team may use device or package CAD, a simulation tool such as COMSOL and calibration or metrology records. A model report captures what was represented. A package drawing records what was specified. Characterization evidence is needed to say what the physical device demonstrated.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work conditions and friction",
+        "roleA": "Expect to check how design review and lab validation are divided. A small change in the selected sensor can reopen an electronics review even if the circuit drawing stayed the same. Product teams may have integration windows and supplier dates that crowd together.",
+        "roleB": "Sensor development and characterization can depend on access to a lab, a supplier sample or a metrology appointment. Design decisions can wait for data with known uncertainty and version. A research role may give you more time to interpret a result and a different pressure to explain it in detail.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and project cycles",
+        "roleA": "Electronics design and verification jobs can sit in consumer hardware, instrumentation or industrial device teams. The board's project can be tied to one product release or a platform reused over several products. A systems team may prioritize integration milestones over design depth.",
+        "roleB": "Microsystem jobs can sit with a sensor manufacturer, a device company, a supplier or a research laboratory. A packaging project can follow a supplier qualification cycle. NIST's MEMS program illustrates work on measurement methods and traceable sensors that answers a different question from a product release.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Approval and responsibility",
+        "roleA": "An engineer may review readout behavior and recommend a board disposition. A designated board or product authority approves it. Evidence that a readout board meets its requirements does not qualify an unreviewed supplier package.",
+        "roleB": "A device engineer can explain a package change and what the MEMS evidence supports. The device lead reviews a bounded conclusion. A product owner or quality reviewer decides what can enter the integrated product according to the employer's process.",
+        "defaultVisible": true
+      },
+      {
+        "id": "education",
+        "dimension": "Education and proof",
+        "roleA": "BLS points to a related engineering bachelor's for entry in electronics. Use a lab or co-op to show how a circuit requirement reaches a design and a documented validation. For product-level work, look for a project that tests the board with a named component revision.",
+        "roleB": "O*NET describes research, design, development or test of MEMS devices. Electrical or mechanical engineering can support some entry routes. Examine postings for mechanics, device modeling or measurement requirements. A research-oriented role can ask for a deeper academic project or graduate study.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transfer",
+        "dimension": "Moving between device and board",
+        "roleA": "Electronics engineers can move toward sensor integration if they can explain sensor behavior and how it changes the board's assumptions. Design of the microdevice may require further work in mechanics, materials or metrology.",
+        "roleB": "A device or packaging engineer can move toward board interface or applications work by showing circuit reasoning and board verification ownership. A software report about a sensor's calculated response is a different work sample from explaining a board-level electrical result.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A package revision reaches the integration review before its evidence",
+    "summary": "In this simulated consumer sensor project, the vendor proposes a different package revision. The team has a current board report and a separate device report, both based on the earlier package.",
+    "triggerLabel": "What the records show: ",
+    "triggerBody": "Assembly S-20 lists board E and package P2 as issued. P3 is proposed. Board reading B-8 and the M-2 note refer to P2. The file has no P3 readout or P3-linked calibration memo.",
+    "triggerCaveat": "The roles and thresholds are invented for document interpretation. This case calls for no hardware work, processing or manufacturing instructions.",
+    "rows": [
+      {
+        "stage": "Check what the board evidence covers",
+        "roleLabel": "Electronics Engineers",
+        "tone": "roleA",
+        "verifiedFacts": "The current verification identifies the old package revision.",
+        "openGaps": "The record does not show candidate package performance at the readout.",
+        "actionAndApproval": "The electronics engineer submits the version mismatch to the board lead and references it in the integration issue."
+      },
+      {
+        "stage": "Check what the device evidence covers",
+        "roleLabel": "Microsystems Engineers",
+        "tone": "roleB",
+        "verifiedFacts": "The proposed drawing and old characterization report have different revision IDs.",
+        "openGaps": "The coverage of the previous calibration under the new revision remains open.",
+        "actionAndApproval": "The microsystems engineer requests revision-matched evidence. The device lead decides the scope of the accepted package conclusion."
+      },
+      {
+        "stage": "Review integrated disposition",
+        "roleLabel": "Electronics Engineers",
+        "tone": "roleA",
+        "verifiedFacts": "The two review notes cite the same candidate from different technical perspectives.",
+        "openGaps": "One review may remain open even after the other has been accepted.",
+        "actionAndApproval": "The product quality reviewer approves only the supported scope, then the coordinator issues the document change."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When the integrated record is ready",
+    "recoveryAcceptanceCriteria": "The board lead records what is supported for the current and candidate configurations. The device lead provides a disposition that links the proposed package to separate characterization evidence or states a bounded exception. The product quality reviewer authorizes the document change, and the document coordinator publishes the version to the team.",
+    "defenseLayerNote": "A package drawing, model and measured result answer different questions. Preserve the exact relation between those artifacts when they are used to support a change."
+  },
+  "payAndCerts": {
+    "title": "Pay, education and credential decisions",
+    "summary": "Read the residual wage row as context. Price the actual opening by product responsibility, employer type and the way you would qualify.",
+    "salaryHeading": "May 2025 U.S. wage distributions and your cash timeline",
+    "salaryBody": "The exact national Electronics Engineers, Except Computer median is higher than the residual engineering group used for microsystems, and the 75th percentile of that residual group is above the electronics median. The published group overlap says nothing conclusive about a MEMS specialist's salary. May 2025 OEWS U.S. annual wage estimates in USD at the 10th, 25th, 50th, 75th and 90th percentiles, respectively: Electronics Engineers, Except Computer (SOC 17-2072, exact occupation category) $81,840 / $101,680 / $130,220 / $167,670 / $206,960. Engineers, All Other (SOC 17-2199, residual group used for Microsystems Engineers) $66,810 / $90,970 / $122,930 / $158,090 / $189,950. State medians in the same period and units were $160,520 and $130,850 in California, and $119,180 and $117,600 in New York, in the same role or category order. OEWS measures gross straight-time wages for covered employees. It excludes overtime pay, shift differentials and employer-paid supplementary benefits. The two series use the same year and unit, but the specialty inherits a residual group that covers other engineering work as well. Subtracting the medians would compare categories, and cannot establish a specialty pay gap.\n\nA board designer can receive a salary band with company bonus or equity. In a device firm the band may distinguish owning a library component, qualifying a package with suppliers or leading an integrated sensor program. A lab position or graduate research appointment can have a fixed-term stipend or funding package. When an offer mentions special skills, find the employer criterion that changes level, pay band or bonus eligibility. Responsibility for interpreting characterization findings is different from carrying results between teams.\n\nCompare two same-metro offers at comparable levels over twelve months. List guaranteed base or stipend, conditional bonus, equity vesting, expected work hours, benefits and travel. On a five-year ledger, subtract tuition and fees after grants or waivers and include incremental living costs and loan interest. Add a confirmed paid hardware co-op, device internship or research appointment when payment begins. A longer research path may reduce your education bill while delaying a full-time salary. Compare how much cash and debt remain in year five and whether the training lets you own the deliverable you want.",
+    "certs": [
+      {
+        "name": "IPC Certified Interconnect Designer (CID / CID+)",
+        "officialScope": "The Global Electronics Association's designer program assesses PCB design knowledge at basic and advanced levels. Its coverage includes design decisions relevant to manufacturing, assembly and test.",
+        "workplaceBoundary": "A PCB employer can value the credential when the job includes layout and manufacturing handoff. Its value is narrower in a materials, MEMS or optical role focused on observation or circuit-independent evidence. The employer assigns product approval separately.",
+        "verificationTips": "Use the official program page to check scope and provider. If you have a limited training budget, ask whether the job owns PCB design, requires a layout handoff, or only receives the released board package.",
+        "officialLinks": [
+          {
+            "label": "IPC Designer Certification Program",
+            "href": "https://www.electronics.org/ipc-designer-certification-program"
+          }
+        ]
+      },
+      {
+        "name": "Professional Engineer (PE)",
+        "officialScope": "The state board issues a practice license. NCEES describes the general education, qualifying experience and exam route. State scope, exemptions and rules for plans or seals determine how a license is used.",
+        "workplaceBoundary": "For covered electrical documents under a licensed electrical engineer's responsible charge, California requires the licensee's name and number. Permit or construction plans and specifications and final calculations and reports also carry the licensee's signature, seal or stamp, and date.",
+        "verificationTips": "Texas can exempt work limited to an employer's own manufactured products, such as in-house design or integration by personnel under its direct supervision and control, subject to the statute's limits. Follow the board's rules for a separate professional engineering service.",
+        "officialLinks": [
+          {
+            "label": "NCEES licensure",
+            "href": "https://ncees.org/licensure/"
+          },
+          {
+            "label": "California Professional Engineers Act",
+            "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf"
+          },
+          {
+            "label": "Texas Engineering Practice Act and rules",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Verify the terms before you accept",
+    "interviewChecklistQuestions": [
+      {
+        "label": "What the grade owns",
+        "question": "Which grade is responsible for the package qualification decision or the board verification file?"
+      },
+      {
+        "label": "Access to evidence",
+        "question": "Would I have direct access to characterization and model results or receive a summary through a supplier?"
+      },
+      {
+        "label": "Pay and funding",
+        "question": "How much base or stipend is guaranteed, and how are bonuses, equity or sponsored research terms written?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper-only portfolio",
+    "title": "Build a four-week portfolio for each side of a sensor interface",
+    "summary": "Read the public KiCad, COMSOL and NIST references. Use a spreadsheet or text editor to create review records from invented information. The work can be completed from public documents alone.",
+    "tracks": [
+      {
+        "id": "role-a",
+        "title": "Electronics Engineers",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1 · Readout criteria",
+            "deliverable": "Use the KiCad introduction as a source for document types. Set out four simulated sensor interface requirements and identify which need schematic evidence and which need measurement evidence."
+          },
+          {
+            "weekLabel": "Week 2 · Board revision history",
+            "deliverable": "Draft two invented sensor board revisions and an impact list. Label the previous and updated requirement and identify where the file that proves the impact would belong."
+          },
+          {
+            "weekLabel": "Week 3 · Verification coverage",
+            "deliverable": "Draft a board coverage table that distinguishes requirements, report versions and actual observation scope. Include one row with explicit missing evidence and name its review owner."
+          },
+          {
+            "weekLabel": "Week 4 · Integration handoff",
+            "deliverable": "Summarize an interface review with a decision, a source and an open gap. Have a reader match each statement to its board version and owner."
+          }
+        ]
+      },
+      {
+        "id": "role-b",
+        "title": "Microsystems Engineers",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1 · Device evidence map",
+            "deliverable": "Use the NIST MEMS program description. Create one page that distinguishes device behavior, calibration and measurement traceability for a fictitious sensor."
+          },
+          {
+            "weekLabel": "Week 2 · Package variation review",
+            "deliverable": "Describe two invented package document IDs and mark the forms of evidence that could be affected. Include three records and the conclusions each can support."
+          },
+          {
+            "weekLabel": "Week 3 · Model report critique",
+            "deliverable": "Use the COMSOL 6.4 report overview to create a generic report outline. Mark fields that contain assumptions, calculated results and separately supplied measured evidence."
+          },
+          {
+            "weekLabel": "Week 4 · Scope memo for a customer",
+            "deliverable": "Write a one-page evaluation linking an invented package version, measurement result and acknowledgment of uncertainty. Specify one claim that the client would still need to verify."
+          }
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute review of a MEMS package change",
+    "summary": "Choose one track and spend five minutes writing one short note. Read the public references for the document conventions, then use the offline facts. All records and numbers below are simulated. This is a desk review with paper or a text editor only.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Offline case record: ",
+    "factSummary": "Mock assembly S-20 uses issued board revision E and issued sensor package P2. Package P3 is proposed and lacks product approval. Only quality lead Erin can authorize the revision. Document coordinator Dom issues it after approval.\n\nBoard report B-8 lists an analog readout offset magnitude of 3 mV for P2 under review condition C. The permitted maximum is 4 mV. It includes no P3 entry. Calibration memo M-2 cites package drawing P2. The P3 drawing has no linked calibration memo. Board lead Lena reviews the readout evidence. Device lead Luis reviews the package-specific evidence.",
+    "publicLinks": [
+      {
+        "label": "NIST MEMS measurement program",
+        "href": "https://www.nist.gov/programs-projects/micro-and-nanoelectromechanical-systems",
+        "note": "Read the program focus on device measurement and traceable sensor results."
+      },
+      {
+        "label": "KiCad 10 electrical rules checking",
+        "href": "https://docs.kicad.org/10.0/en/eeschema/eeschema.html#electrical-rules-checking",
+        "note": "Distinguish the rule check from the board verification evidence in the mock records."
+      },
+      {
+        "label": "Analog Devices MEMS output specifications",
+        "href": "https://www.analog.com/en/products/adxl1003.html",
+        "note": "Use the listed analog output voltage as the real-world measurement type. The board values below are invented."
+      }
+    ],
+    "taskA": {
+      "title": "Write the readout review",
+      "instruction": "Record the document status and compare the B-8 value with its limit. State which package the result covers, what is unresolved and who will review it."
+    },
+    "taskB": {
+      "title": "Write the package review",
+      "instruction": "Record the document status. Identify the package covered by M-2 and the gap affecting P3. State who reviews the gap."
+    },
+    "rubricTitle": "Four checks for either track",
+    "rubricPassRule": "Pass by satisfying both common checks and both checks for the one track you chose.",
+    "rubricItems": [
+      "Common: Keep P2 issued and P3 proposed for board E.",
+      "Common: Mark product approval missing. Name Erin as approver and Dom as issuer.",
+      "Track A: Report P2 is 1 mV below the maximum in B-8 under condition C and that P3 has no result.",
+      "Track A: Send the readout scope question to Lena.",
+      "Track B: Identify P2 as the only package covered by M-2 and request P3-linked calibration evidence.",
+      "Track B: Send the package gap to Luis."
+    ],
+    "sampleAnswerALabel": "Electronics Engineers sample: ",
+    "sampleAnswerA": "For board E, P2 remains issued and P3 remains proposed. B-8 reports a readout offset magnitude of 3 mV versus a maximum of 4 mV, placing P2 one millivolt below the maximum under condition C. The report has no P3 entry. I would route the missing coverage to board lead Lena. P3 has no product approval. Erin can authorize the change and Dom issues the revision after approval.",
+    "sampleAnswerBLabel": "Microsystems Engineers sample: ",
+    "sampleAnswerB": "Board E still uses issued package P2. Package P3 is proposed and has no product approval. M-2 names drawing P2 and provides no calibration evidence tied to P3. I would record the missing P3 memo in the package review and send the question to device lead Luis. That is an evidence request. Erin can authorize the product change, and Dom alone issues the revised document after approval."
+  },
+  "faqs": [
+    {
+      "id": "contrast",
+      "question": "Are microsystems engineers electronics engineers?",
+      "answer": "Some are trained in electrical or electronics engineering. Microsystem jobs described by O*NET focus on MEMS development or test. A board job owns the larger circuit that accepts a device's output. The small mechanical structure, its package and its readout can all contribute to what a customer sees. A sensor integration job can combine responsibilities across that interface. Look for terms such as device characterization, packaging, board verification or system integration and ask what deliverable comes first."
+    },
+    {
+      "id": "degree",
+      "question": "Do you need a graduate degree to work with MEMS?",
+      "answer": "You can start investigating electronics integration and test roles with a relevant engineering bachelor's and documented project experience. Device research and precision measurement may call for graduate depth in mechanics, devices or experimental science. The right distinction is the actual work, including how much independent explanation a junior engineer is expected to provide. Read a supplier or laboratory position and look for its educational requirements and hands-on expectations before choosing a graduate program."
+    },
+    {
+      "id": "pay",
+      "question": "How do electronics and sensor offers price different responsibilities?",
+      "answer": "Compare base salary, performance bonus and equity or fixed-term research compensation, using a single metro and one relevant level. Document what is guaranteed and when the money is available. Check whether advancement depends on review ownership, such as qualifying a sensor package or defending the board verification file. A position maintaining drawings or forwarding vendor reports can have less access to those decisions. Put the time spent preparing evidence alongside written compensation, benefits and required travel in the same annual comparison."
+    },
+    {
+      "id": "credential",
+      "question": "Would CID or a PE license help a MEMS career?",
+      "answer": "CID can support a role that owns PCB design and manufacturing handoff. The PE question depends on the assigned deliverable. In California, covered electrical permit or construction plans and final calculations and reports carry licensed signing and sealing requirements. Texas has an exemption for some in-house work limited to the entity's own manufactured products under its supervision and control. A supplier MEMS characterization file still needs its internal device and product review."
+    },
+    {
+      "id": "automation",
+      "question": "What can the software automate in 2026?",
+      "answer": "COMSOL 6.4 can generate a report containing selected model settings and results. KiCad 10 can flag specified schematic rule violations. These features reduce manual reporting and help make a review traceable. The engineer still has to decide whether the model assumptions correspond to the device and package under review. A generated report can preserve the wrong revision accurately. Likewise, a clean schematic report does not show that a component's calibration evidence applies to the integrated board."
+    },
+    {
+      "id": "workflow",
+      "question": "Does a package drawing answer the board engineer's question?",
+      "answer": "A package drawing can resolve what geometry and revision are specified. A readout question requires evidence about the proposed device-board combination and the conditions behind the result. A measurement can be traceable and still lack the coverage needed for that decision. Ask whether your target job reviews measured behavior, maintains package specifications or ties both into product-level verification. That distinction helps you select a useful capstone or co-op."
+    }
+  ],
+  "checklist": {
+    "title": "Decide whether you want to explain the gauge or the thing it measures",
+    "summary": "Use the skills checks for evidence you can show. Use the conditions checks for how you want the workday to run.",
+    "skillsHeading": "Skills you can show",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Explain an interface change",
+        "summary": "Show which readout evidence belongs to which device revision.",
+        "interviewQuestions": [
+          "Who owns an open readout requirement when the component package changes?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Read a device record",
+        "summary": "Tie uncertain behavior to the correct package and measurement evidence.",
+        "interviewQuestions": [
+          "Would I interpret device evidence and present it to reviewers?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Summarize a measurement limit",
+        "summary": "Explain what one supported result lets you conclude and what still needs confirmation.",
+        "interviewQuestions": [
+          "How are uncertainty and sample identity recorded before the team accepts a result?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions you can test",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Design deadlines",
+        "summary": "Find out how late component and board changes affect the review calendar.",
+        "interviewQuestions": [
+          "How often does a supplier revision interrupt the planned board work?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Lab and supplier access",
+        "summary": "Decide how much dependence on other teams and scheduled instrument access you can accept.",
+        "interviewQuestions": [
+          "Would I wait for samples or coordinate lab work directly?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Research time",
+        "summary": "Check the balance between understanding a result and meeting a qualification deadline.",
+        "interviewQuestions": [
+          "How much time does this role spend on investigation versus release support?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Would I own PCB changes and readout verification, or receive an already-released design for integration?",
+      "Would I own sensor behavior, package design evidence or a report that carries an existing result into product qualification?"
+    ],
+    "crossTrackNote": "If you like both, look for an integration assignment and identify what each review gate expects of you. The depth of a circuit role and the scope of a device role can differ even in the same team.",
+    "offlinePrintHint": "Print one board revision question, one sensor evidence question and the condition that would end your search for the role."
+  },
+  "tools": {
+    "title": "Decide how far into device work you want to go",
+    "summary": "Choose whether your next step is checking a preferred work activity, narrowing the work setting or asking a team about evidence ownership.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "description": "Map the activities you want to spend more time doing.",
+        "purposeHint": "Start here when you are still exploring which work to sample.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work style and what you need from your working environment.",
+        "purposeHint": "Use this if the nature of the week, team or work setting is the main decision.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the shortlist",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two occupations",
+        "description": "Choose two occupations and review their public profiles side by side.",
+        "purposeHint": "Open this when you have a new alternative you want to put beside one of these roles.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record next actions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career interest worksheet",
+        "description": "Record an interview question and export the evidence you want to see from a target role.",
+        "purposeHint": "Use this just before a conversation with an employer, alumnus or program adviser.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Electronics Engineers, Except Computer",
+        "href": "/en/career/jobs/electronics-engineers-except-computer"
+      },
+      {
+        "label": "Microsystems Engineers",
+        "href": "/en/career/jobs/microsystems-engineers"
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "U.S. definitions and career paths",
+      "links": [
+        {
+          "label": "BLS Electrical and Electronics Engineers",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/electrical-and-electronics-engineers.htm",
+          "note": "What They Do, Work Environment, How to Become One and Pay. May 2025 medians are occupation-specific."
+        },
+        {
+          "label": "Electronics Engineers occupational tasks",
+          "href": "https://www.onetonline.org/link/summary/17-2072.00",
+          "note": "O*NET-SOC 17-2072.00, Tasks and Sample of reported job titles."
+        },
+        {
+          "label": "Microsystems Engineers occupational tasks",
+          "href": "https://www.onetonline.org/link/summary/17-2199.06",
+          "note": "O*NET-SOC 17-2199.06, Tasks and Sample of reported job titles."
+        }
+      ]
+    },
+    {
+      "id": "employee-wages",
+      "title": "U.S. and state employee wage estimates",
+      "links": [
+        {
+          "label": "Electronics Engineers national wages",
+          "href": "https://www.onetonline.org/link/localwages/17-2072.00",
+          "note": "May 2025 OEWS, United States, annual wages, P10/P25/P50/P75/P90. Exact SOC 17-2072."
+        },
+        {
+          "label": "Electronics Engineers wage table, California",
+          "href": "https://www.onetonline.org/link/localwages/17-2072.00?st=CA",
+          "note": "May 2025 annual P50, California, $160,520. Exact SOC 17-2072."
+        },
+        {
+          "label": "Electronics Engineers wage table, New York",
+          "href": "https://www.onetonline.org/link/localwages/17-2072.00?st=NY",
+          "note": "May 2025 annual P50, New York, $119,180. Exact SOC 17-2072."
+        },
+        {
+          "label": "Engineers, All Other, U.S. (proxy for Microsystems Engineers)",
+          "href": "https://www.onetonline.org/link/localwages/17-2199.06",
+          "note": "May 2025 OEWS, United States, annual wages, P10/P25/P50/P75/P90. Uses SOC 17-2199 Engineers, All Other."
+        },
+        {
+          "label": "Engineers, All Other, California (proxy for Microsystems Engineers)",
+          "href": "https://www.onetonline.org/link/localwages/17-2199.06?st=CA",
+          "note": "May 2025 annual P50, California, $130,850. Residual SOC 17-2199."
+        },
+        {
+          "label": "Engineers, All Other, New York (proxy for Microsystems Engineers)",
+          "href": "https://www.onetonline.org/link/localwages/17-2199.06?st=NY",
+          "note": "May 2025 annual P50, New York, $117,600. Residual SOC 17-2199."
+        }
+      ]
+    },
+    {
+      "id": "original-documents",
+      "title": "Industry documents, training and methods",
+      "links": [
+        {
+          "label": "NIST Micro- and Nanoelectromechanical Systems",
+          "href": "https://www.nist.gov/programs-projects/micro-and-nanoelectromechanical-systems",
+          "note": "Summary and project foci: device physics, measurement tools and traceable sensors."
+        },
+        {
+          "label": "NIST Microsystems and Nanotechnology Division",
+          "href": "https://www.nist.gov/pml/microsystems-and-nanotechnology-division",
+          "note": "Division scope for microsystems, measurement science and testing research."
+        },
+        {
+          "label": "NIST metrological traceability policy",
+          "href": "https://www.nist.gov/calibrations/traceability",
+          "note": "Definition, uncertainty and fit-for-purpose caveat."
+        },
+        {
+          "label": "KiCad 10 Schematic Editor",
+          "href": "https://docs.kicad.org/10.0/en/eeschema/eeschema.html#electrical-rules-checking",
+          "note": "Electrical rules checking limitations and role of pin definitions."
+        },
+        {
+          "label": "COMSOL 6.4 Reports and Presentations",
+          "href": "https://doc.comsol.com/6.4/doc/com.comsol.help.comsol/comsol_ref_results.37.231.html",
+          "note": "Report Generator scope and outputs."
+        },
+        {
+          "label": "COMSOL 6.4 Update 3",
+          "href": "https://www.comsol.com/product-update/6.4",
+          "note": "May 29, 2026, release of 6.4 update 3. Version context only."
+        },
+        {
+          "label": "Apple sensor MEMS design management sample",
+          "href": "https://jobs.apple.com/en-us/details/200693932/sensor-mems-design-manager-custom-silicon-management",
+          "note": "Cupertino, California; 200693932. Requirements and supplier interface detail at senior level."
+        },
+        {
+          "label": "Apple PCB Designer",
+          "href": "https://jobs.apple.com/en-us/details/200671562",
+          "note": "July 2026; PCB Services support for electrical engineering teams, one adjacent labor sample."
+        },
+        {
+          "label": "My Next Move: Microsystems Engineers",
+          "href": "https://www.mynextmove.org/profile/summary/17-2199.06",
+          "note": "What They Do, Knowledge and Skills. DOL public career brief."
+        },
+        {
+          "label": "Michigan Tech electrical engineering routes",
+          "href": "https://www.mtu.edu/ece/undergraduate/electrical/what-is/index.html",
+          "note": "Career subfields include instrumentation, electronics and microelectronics."
+        },
+        {
+          "label": "IPC Designer Certification Program",
+          "href": "https://www.electronics.org/ipc-designer-certification-program"
+        },
+        {
+          "label": "NCEES licensure",
+          "href": "https://ncees.org/licensure/"
+        },
+        {
+          "label": "California Professional Engineers Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf",
+          "note": "Professional Engineers Act (2026), printed p. 13 / PDF page 13, § 6735.3(a): responsible-charge identification and signing, sealing and dating rules for covered electrical documents."
+        },
+        {
+          "label": "Texas Engineering Practice Act and rules",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf",
+          "note": "TBPELS Acts and Rules, effective June 18, 2026, printed/PDF page 13, §§ 1001.057–.059: scope of private-entity, utility-employee and scientist exemptions."
+        },
+        {
+          "label": "Federal Student Aid: evaluate aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Cost of attendance, grants, work-study and loan comparisons."
+        },
+        {
+          "label": "May 2025 OEWS tables",
+          "href": "https://www.bls.gov/oes/tables.htm",
+          "note": "May 2025 National and State tables; SOC 17-2072 and 17-2199."
+        },
+        {
+          "label": "May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey coverage and definition of wages, including exclusions."
+        },
+        {
+          "label": "Analog Devices MEMS output specifications",
+          "href": "https://www.analog.com/en/products/adxl1003.html",
+          "note": "ADXL1003 product overview and linked Rev. A data sheet, analog output-voltage description. Units and device class only."
+        }
+      ]
+    }
+  ]
+}

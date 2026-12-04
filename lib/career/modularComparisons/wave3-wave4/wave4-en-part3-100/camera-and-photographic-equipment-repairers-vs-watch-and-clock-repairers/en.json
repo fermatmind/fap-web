@@ -1,0 +1,606 @@
+{
+  "pairId": "camera-and-photographic-equipment-repairers-vs-watch-and-clock-repairers",
+  "locale": "en",
+  "title": "Camera Repairers vs. Watch and Clock Repairers: Which Bench Work Fits You?",
+  "shortTitle": "Camera Repair vs. Watch and Clock Repair",
+  "description": "Compare camera and timepiece repair through bench work, tools, training, pay, business requirements and a paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A camera owner presses the shutter and gets an unexpected result; a clock owner notices that the time displayed no longer matches a reference. Both need careful bench work, but the evidence for a successful return is different. Camera repairers investigate photographic equipment and its optical, mechanical or electronic functions. Watch and clock repairers investigate timekeeping mechanisms and document their condition and performance. Choose between the work you want to diagnose, the equipment you want to learn and the uncertainty you can tolerate while finding parts or checking a result.",
+    "roleA": {
+      "badgeTitle": "Camera and Photographic Equipment Repairers",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Camera repairer; photographic equipment repairer",
+      "keywords": "Cameras, lenses, shutters, exposure and service records"
+    },
+    "roleB": {
+      "badgeTitle": "Watch and Clock Repairers",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Watch repairer; clock repairer",
+      "keywords": "Watches, clocks, movements, timing and inspection records"
+    },
+    "interviewBoundaryTitle": "Ask about the work you would actually learn",
+    "interviewBoundaryQuestions": [
+      "Camera repair: which camera models and faults will a trainee investigate, and who reviews the test record before equipment is returned?",
+      "Watch and clock repair: which movements will a trainee see, and how is the observation period chosen for a reported timing problem?"
+    ],
+    "riasecBoundaryNote": "Holland RCI describes the three highest values in FermatMind's interest vector for each occupation; each also has the separate interest code RC. Interest patterns do not establish skill, eligibility or the likelihood of success."
+  },
+  "topology": {
+    "title": "Two bench workflows and one shared record",
+    "summary": "Each track turns a customer's report into an observation and a documented decision. The organization defines who may approve work and release an item; a repairer's observation is not itself customer approval.",
+    "ariaLabel": "Three camera-repair steps, three timepiece-repair steps and their shared record",
+    "leftZoneTitle": "Camera and photographic equipment",
+    "leftSteps": [
+      {
+        "title": "Define the photographic complaint",
+        "detail": "Record the model, reported symptom and relevant settings or conditions. A report about exposure is different from a report about focus or a shutter that does not release."
+      },
+      {
+        "title": "Investigate the relevant function",
+        "detail": "Use the shop's procedures and equipment to inspect the optical, mechanical or electronic system within the worker's training and authority. Record observations instead of assuming the reported symptom identifies a failed part."
+      },
+      {
+        "title": "Document the result",
+        "detail": "Compare the result with the agreed test conditions and record what remains unknown. A reviewer and authorized release process determine whether the equipment can be returned."
+      }
+    ],
+    "centerZoneTitle": "Shared service record",
+    "upperBridge": {
+      "title": "Object and symptom",
+      "line1": "Identify the specific item, reported behavior and the evidence available before a repair decision.",
+      "line2": "Separate a customer's description from a technician's observation and from an approved scope of work."
+    },
+    "lowerBridge": {
+      "title": "Review and release",
+      "line1": "Document what was checked, the conditions and any unresolved question.",
+      "line2": "The person authorized by the organization decides whether the stated acceptance conditions are met."
+    },
+    "rightZoneTitle": "Watches and clocks",
+    "rightSteps": [
+      {
+        "title": "Define the timekeeping complaint",
+        "detail": "Identify the timepiece and record whether the report concerns stopping, gaining or losing time, or another function. The time interval in the report matters."
+      },
+      {
+        "title": "Examine the movement",
+        "detail": "Inspect the movement and its condition under the shop's procedures. The relevant evidence may include observations of parts, running behavior and a comparison against a time reference."
+      },
+      {
+        "title": "Report the timekeeping evidence",
+        "detail": "Record the observation interval, result and remaining uncertainty. A short observation does not by itself answer a complaint about a longer period."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences that shape the work",
+    "summary": "The first four rows compare output, tools, conditions and entry. Open the other four for responsibility, employers, workflow and a reason to reconsider.",
+    "roleAColumn": "Camera and photographic equipment repair",
+    "roleBColumn": "Watch and clock repair",
+    "expandButtonLabel": "Show 4 more rows: responsibility, employers, workflow and trade-offs",
+    "collapseButtonLabel": "Hide 4 rows: responsibility, employers, workflow and trade-offs",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "An assessed and serviced camera or photographic device, with a record connecting the reported fault to the functions checked and any unresolved limitations.",
+        "roleB": "An assessed and serviced watch or clock, with a record of movement condition and the timekeeping or other function checked over a stated interval.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "The object can include a lens, shutter and electronic or mechanical components. Precision hand tools, diagnostic equipment and model-specific service information support the work; the exact bench setup depends on the shop.",
+        "roleB": "The object can include a movement, spring, gear train and escapement. Precision hand tools, magnification and timing equipment help a worker inspect and document small parts; the setup depends on the movement and shop.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Environment and real trade-offs",
+        "roleA": "Bench concentration, careful handling and documenting repeatable test conditions can be rewarding, but small parts, equipment variation and waiting for information or replacements can make a ticket slow and frustrating.",
+        "roleB": "Close visual work and sustained attention to small mechanisms can suit a patient worker. Long periods at a bench, delicate parts and uncertain replacement availability can be tiring even when a finished timepiece is satisfying.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and training",
+        "roleA": "BLS lists a high school diploma or equivalent and long-term on-the-job training for this occupation. A specific employer can require different experience or training; ask which models a beginner can learn under supervision.",
+        "roleB": "BLS lists a high school diploma or equivalent and long-term on-the-job training for this occupation. A school's fees and an employer's paid training are separate questions; neither the classification nor a certificate guarantees a job.",
+        "defaultVisible": true
+      },
+      {
+        "id": "responsibility",
+        "dimension": "Who makes the decision?",
+        "roleA": "A technician can document a symptom and a test result within the assigned role. The estimate, customer authorization, changes to scope and final release depend on the shop's actual process.",
+        "roleB": "A technician can document movement condition and a timing observation. Permission to perform additional work or release the watch belongs to whoever has that authority in the real organization.",
+        "defaultVisible": false
+      },
+      {
+        "id": "employers",
+        "dimension": "Where the work is offered",
+        "roleA": "Investigate camera service businesses, manufacturers' service operations and other employers that explicitly repair photographic equipment. Check the models and functions the specific site accepts.",
+        "roleB": "Investigate watch or clock service businesses and employers with a timepiece service operation. Check whether the role includes watches, larger clocks, particular movements or customer-facing intake.",
+        "defaultVisible": false
+      },
+      {
+        "id": "workflow",
+        "dimension": "Evidence and interruptions",
+        "roleA": "A camera ticket may require details about the lens, settings and conditions under which a symptom appeared. A test without those details may fail to reproduce the customer's report.",
+        "roleB": "A timing ticket needs the reported interval and a meaningful observation period. A movement that runs for a short check has not necessarily answered a report about performance overnight.",
+        "defaultVisible": false
+      },
+      {
+        "id": "friction",
+        "dimension": "A reason to reconsider",
+        "roleA": "If model-specific information, careful documentation or the possibility of an unresolved intermittent symptom feels draining, do not choose camera repair solely because you enjoy photography.",
+        "roleB": "If sustained magnified work, delicate parts or waiting for a meaningful timing observation is frustrating, enjoying watches as objects may not be enough reason to choose the occupation.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One camera timer, two ways to read a service handoff",
+    "summary": "This is a paper simulation using the same published camera-timer patent for both tracks. The patent describes a device; it does not establish a real malfunction, service assignment or repair authorization.",
+    "triggerLabel": "Public design: ",
+    "triggerBody": "U.S. patent US5926660A describes a camera shutter release operated by a mechanical timer using a spring, gear train and escapement.",
+    "triggerCaveat": "The simulated service team, reported concern, approval and handoff below are invented for the exercise. The source does not identify these workers or establish the condition of any physical device.",
+    "rows": [
+      {
+        "stage": "Describe the camera-side question",
+        "roleLabel": "Camera repair",
+        "tone": "roleA",
+        "verifiedFacts": "The patent describes a timer linked to a camera shutter release.",
+        "openGaps": "The patent does not provide an actual customer's complaint, a measured fault or a service history for the simulated item.",
+        "actionAndApproval": "In the simulation, the camera-track worker prepares a paper note identifying the shutter-release interface and sends it to the timepiece-track worker. No physical work is authorized."
+      },
+      {
+        "stage": "Describe the timing-side question",
+        "roleLabel": "Watch and clock repair",
+        "tone": "roleB",
+        "verifiedFacts": "The described timer includes a spring, gear train and escapement.",
+        "openGaps": "The patent alone does not establish the timer's condition, a timing result or which component caused a reported problem.",
+        "actionAndApproval": "The simulated timepiece-track worker adds a question about the timer's sequence and the missing timing evidence, then sends the combined paper note to the simulated reviewer."
+      },
+      {
+        "stage": "Review the paper handoff",
+        "roleLabel": "Simulated reviewer",
+        "tone": "roleA",
+        "verifiedFacts": "The camera-release interface and the mechanical timing elements refer to the same published design.",
+        "openGaps": "The publication does not identify the simulated reviewer or give that person authority over a real item.",
+        "actionAndApproval": "The simulated reviewer approves or returns the paper note. Only the simulated records coordinator may send the approved note; no repair, test or return of equipment is authorized."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When the paper handoff is complete",
+    "recoveryAcceptanceCriteria": "The note identifies the same patent, names the shutter-release interface and timing elements, separates published design from unobserved condition, and records simulated approval before the simulated coordinator sends it.",
+    "defenseLayerNote": "The patent is evidence of a described design, not a record of an actual repair, a worker's identity or permission to service equipment."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and business requirements",
+    "summary": "Compare national employee wages as distributions, then evaluate the actual training and offer. Business registration is a separate question from an employee's occupational title.",
+    "salaryHeading": "What the national figures do and do not show",
+    "salaryBody": "The 2025 U.S. OEWS annual employee wage estimates reported by O*NET cover two distinct occupational categories in the same market, period and unit. At the 10th, 25th, 50th, 75th and 90th percentiles, camera and photographic equipment repairers have $34,320, $41,630, $52,720, $66,070 and $83,940; watch and clock repairers have $34,240, $47,650, $67,230, $91,490 and $109,990. The watch median is $14,510 higher, but the distributions overlap: the camera 75th percentile is above the watch 25th percentile. Percentiles describe employees in each category, not beginners or matched individuals. OEWS wages exclude overtime premium and benefits.\n\nAn employee offer may specify an hourly rate or salary, scheduled hours and benefits; a service business's customer charge is revenue before business costs, not the technician's take-home pay. Training may be paid work, a separate course with tuition, or a combination. BLS identifies long-term on-the-job training for both occupations, but that does not establish a particular employer's training wage, fees or schedule. Compare the cost and duration of a school route with an actual offer of supervised paid work; neither route promises a position or the national median.\n\nFor each of the first five years, estimate written pay times realistic paid hours, then subtract tuition, fees, required tools and commuting; show financing separately without counting borrowed principal twice, and list benefits separately and add the five annual cash estimates. A paid trainee may accumulate earnings earlier while a student may have tuition or borrowing before full-time work, but the result depends on the actual terms and hours. Compare same-area, similar-experience offers, including benefits, interruptions and advancement criteria. Ask when beginners learn diagnostic work and whether verified responsibility or qualifications enter the employer's grading and raise decisions.",
+    "certs": [
+      {
+        "name": "California electronic service dealer registration",
+        "officialScope": "California’s Bureau of Household Goods and Services regulates service dealers repairing covered electronic equipment used for personal, family or home-office purposes; its registration application lists specified equipment including video cameras.",
+        "workplaceBoundary": "This is a business registration question for covered service activity. The bureau's description does not establish that every camera repair employee or every watch repair requires a personal registration.",
+        "verificationTips": "Ask the bureau whether the proposed business and equipment fall within its current electronic service dealer scope before offering covered services.",
+        "officialLinks": [
+          {
+            "label": "California Bureau of Household Goods and Services",
+            "href": "https://www.bhgs.dca.ca.gov/"
+          }
+        ]
+      },
+      {
+        "name": "New York City electronics license",
+        "officialScope": "New York City requires an electronics license for covered businesses that operate an electronics store or engage in business as a service dealer; the prior dealer category changed in September 2026.",
+        "workplaceBoundary": "This city business requirement is not a rule for all of New York State, every employee or every mechanical watch. The equipment and business activity determine which city rules apply.",
+        "verificationTips": "Check the current city licensing page and the proposed business activity with the city before assuming a license is required or unnecessary.",
+        "officialLinks": [
+          {
+            "label": "NYC electronics license",
+            "href": "https://portal.311.nyc.gov/article/?kanumber=KA-03744"
+          }
+        ]
+      },
+      {
+        "name": "New York State repair-business tax registration and digital repair access",
+        "officialScope": "New York State Tax Department says businesses repairing tangible personal property must register for sales tax. A 2024 advisory opinion addressed taxable watch-repair receipts for one jeweler. The state attorney general describes repair-information access rules for covered digital equipment, including some cameras.",
+        "workplaceBoundary": "Sales-tax registration is a business tax requirement, not a personal repair qualification. The advisory opinion is limited to its stated facts. The digital repair rules have product, date and other exclusions and do not cover every camera or mechanical watch.",
+        "verificationTips": "Check the proposed business activity with the state tax department, and check the device and date against the attorney general’s current guidance; separately verify any city licensing.",
+        "officialLinks": [
+          {
+            "label": "New York sales tax registration",
+            "href": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/do_i_need_to_register_for_sales_tax.htm"
+          },
+          {
+            "label": "New York digital repair law",
+            "href": "https://ag.ny.gov/press-release/2024/attorney-general-james-reminds-consumers-its-easier-ever-get-electronics"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions before accepting a route",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Training",
+        "question": "Which models or movements will I learn, who reviews my work and what training time is paid?"
+      },
+      {
+        "label": "Cash",
+        "question": "What are the written rate, expected paid hours, benefits and required tool or course costs?"
+      },
+      {
+        "label": "Core work",
+        "question": "When can a beginner investigate a complaint and document a result rather than only handle intake?"
+      },
+      {
+        "label": "Business scope",
+        "question": "If the job involves independent contracting, who is responsible for checking local registration and business requirements?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Select the statements you want to investigate. The two lists do not produce a score or determine whether you qualify for a job.",
+    "skillsHeading": "Skills to investigate",
+    "skillsOptions": [
+      {
+        "id": "camera-evidence",
+        "track": "roleA",
+        "label": "Photographic troubleshooting",
+        "summary": "You want to connect a camera symptom with a model, settings and conditions that make a test meaningful.",
+        "interviewQuestions": [
+          "Which camera functions does a beginner learn to check?",
+          "How does the shop record an intermittent complaint?"
+        ]
+      },
+      {
+        "id": "timing-evidence",
+        "track": "roleB",
+        "label": "Movement and timing",
+        "summary": "You want to learn how a movement's condition and an observation interval relate to a timekeeping complaint.",
+        "interviewQuestions": [
+          "What types of movement does the shop accept?",
+          "Who decides whether a timing observation answers the customer's complaint?"
+        ]
+      },
+      {
+        "id": "record",
+        "label": "Traceable records",
+        "summary": "You can separate an observed result from an assumption about the cause and communicate what remains unknown.",
+        "interviewQuestions": [
+          "What must be recorded before a ticket can be reviewed?",
+          "Who explains a returned ticket to a trainee?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "bench",
+        "label": "Bench concentration",
+        "summary": "Consider extended close work, magnification and the practical accommodations you may need.",
+        "interviewQuestions": [
+          "How is the bench equipped?",
+          "How are breaks and changes of task handled?"
+        ]
+      },
+      {
+        "id": "uncertainty",
+        "label": "Unresolved tickets",
+        "summary": "Ask how the business handles a missing part, uncertain information or a symptom that does not recur during a check.",
+        "interviewQuestions": [
+          "Who communicates delays to customers?",
+          "What happens when a part or service document is unavailable?"
+        ]
+      },
+      {
+        "id": "training-pay",
+        "label": "Training and income",
+        "summary": "Compare the hours and costs of training with your own finances, not only the eventual wage distribution.",
+        "interviewQuestions": [
+          "Which training hours are paid?",
+          "What tools, fees or travel costs does a new hire cover?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What does a new employee document during the first month?",
+      "Who reviews a beginner's work and explains corrections?"
+    ],
+    "crossTrackNote": "Careful parts handling and documentation can help in both tracks, but camera-specific systems and timepiece movements require distinct learning.",
+    "offlinePrintHint": "Save your selected questions for a conversation with a shop or training provider."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: one camera timer, two perspectives",
+    "summary": "Choose one paper-only track using the published design and simulated service note.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public source: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Paper work order: ",
+    "factSummary": "US5926660A describes a camera shutter release and a mechanical timer with a spring, gear train and escapement. In this simulation, an intake note says the owner reports that the release did not occur when expected. No technician has observed the behavior, measured a delay or inspected an actual item. The camera-track worker prepares a note for the timepiece-track worker; the latter adds a timing question and sends it to a simulated reviewer. The reviewer may approve or return the paper note. A simulated records coordinator may send it only after approval. These roles and permissions apply only to this paper scenario.",
+    "publicLinks": [
+      {
+        "label": "U.S. patent US5926660A",
+        "href": "https://patents.google.com/patent/US5926660A/en",
+        "note": "Read the abstract for the camera release and mechanical timer. A patent description is not a service record."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: camera-side handoff",
+      "instruction": "Write a short note to the timepiece-track worker. Identify the camera interface, distinguish the owner's report from observed evidence, name one missing condition and state who approves the paper note and who may send it."
+    },
+    "taskB": {
+      "title": "Track B: timer-side handoff",
+      "instruction": "Write the addition to the same note. Name the timer elements in the design, distinguish the report from observed evidence, identify one missing timing fact and state who approves the paper note and who may send it."
+    },
+    "rubricTitle": "Check the paper handoff",
+    "rubricHeading": "Two common checks and two track checks",
+    "rubricPassRule": "Choose one track and meet both common checks plus both checks for that track.",
+    "rubricItems": [
+      "Common: Identify the patent design and distinguish the owner's simulated report from an observed or measured fault.",
+      "Common: State that the simulated reviewer approves or returns the note and the simulated coordinator sends it only after approval.",
+      "Track A: Identify the camera shutter-release interface and address it to the timepiece-track worker.",
+      "Track A: Name a missing condition that would be needed to interpret the reported behavior without asserting a cause.",
+      "Track B: Identify the spring, gear train and escapement as elements of the published timer.",
+      "Track B: Name a missing timing fact and avoid claiming a measured delay or defective part."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "To the simulated timepiece-track worker: US5926660A describes a timer connected to a camera shutter release. The intake note reports a release that did not occur when expected; nobody has observed or measured that behavior in this scenario. The expected delay and the setting used are missing, so the report does not identify a cause. Please add the timing-side question. Our simulated reviewer approves or returns the combined paper note; the simulated records coordinator sends it only after that approval. This is a paper handoff, not permission to service a camera.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "Add to the simulated camera-track note: US5926660A describes a mechanical timer with a spring, gear train and escapement connected to a shutter release. The owner's report is a simulated intake claim, not an observed fault or measured delay. We still need the expected interval and any actual timing observation before interpreting the report; the patent does not establish a defective component. Send the combined note to the simulated reviewer for approval or return. The simulated records coordinator may send it only after approval. No physical work is authorized."
+  },
+  "tools": {
+    "title": "Choose one useful next step",
+    "summary": "Choose the tool that answers your present question. You do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "Interest",
+        "tone": "roleA",
+        "title": "Explore work interests",
+        "description": "Use the Holland interest test if you are still choosing which kinds of activities to investigate.",
+        "purposeHint": "Start here when your direction is unclear.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Reflect",
+        "meta": "Work style",
+        "tone": "roleB",
+        "title": "Consider work style",
+        "description": "Use the career planning and work style test to reflect on working conditions and preferences.",
+        "purposeHint": "Choose this when your working conditions are the main question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Another pair",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put two other occupations side by side when you have another realistic option to consider.",
+        "purposeHint": "Use this to examine a different decision.",
+        "ctaLabel": "Choose careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record",
+        "meta": "Next actions",
+        "tone": "accent",
+        "title": "Record your questions",
+        "description": "Collect questions to take to an employer or training provider.",
+        "purposeHint": "Use this when you are ready to follow up.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Camera and Photographic Equipment Repairers",
+        "href": "/en/career/jobs/camera-and-photographic-equipment-repairers"
+      },
+      {
+        "label": "Watch and Clock Repairers",
+        "href": "/en/career/jobs/watch-and-clock-repairers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the practical difference between the two jobs?",
+      "answer": "Camera repair centers on photographic equipment and functions such as shutter, exposure or focus; watch and clock repair centers on timepieces, movements and timekeeping. Both require careful observation and records, but a camera setting and a timekeeping interval answer different questions. Ask a specific employer which devices and tasks a new employee actually handles."
+    },
+    {
+      "id": "entry",
+      "question": "Can I enter either field without a college degree?",
+      "answer": "BLS lists a high school diploma or equivalent and long-term on-the-job training for both occupational categories. That is a national entry classification, not a promise that a particular shop will train you or waive its own requirements. Compare an available paid training offer with the cost, duration and placement evidence of any course you are considering."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare compensation and progression?",
+      "answer": "Compare paid hours, benefits and training costs as well as the quoted rate. Employee pay is different from customer charges received by a repair business, which must also cover its costs. Ask whether the employer considers documented diagnostic responsibility, model or movement expertise, and qualifications when setting grades or raises; those factors are questions to verify, not proven causes of a particular wage ceiling. Be cautious if an entry role promises progression but never teaches diagnosis or result documentation. For same-area offers at a similar experience level, calculate annual paid hours, travel, tools, fees and benefits from the written terms."
+    },
+    {
+      "id": "license",
+      "question": "Do I need a personal repair license everywhere in the United States?",
+      "answer": "California BHGS regulates service dealers repairing covered electronic equipment used for personal, family or home-office purposes; its application lists specified equipment including video cameras. New York City requires an electronics license for covered businesses operating an electronics store or acting as a service dealer. These rules concern defined business activities, not all of New York State or a universal personal license for employees. Do not assume that every camera or mechanical watch falls within either scope; check the equipment and business with the relevant authority. New York State separately requires sales-tax registration for businesses repairing tangible personal property; this is a business tax registration, not an individual repair credential. Its digital repair law also has specific coverage limits."
+    },
+    {
+      "id": "transfer",
+      "question": "Does experience with watches transfer directly to camera repair?",
+      "answer": "Careful handling and clear records can be useful starting habits, but camera systems and timepiece movements are different bodies of work. A watch repairer exploring cameras should ask about model-specific shutter, optical and electronic functions; a camera repairer exploring timepieces should ask about movement types and timing observations. Neither background by itself establishes permission or competence to service the other device."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI or software help with in 2026?",
+      "answer": "A spreadsheet tool can help organize or analyze structured service-record data, such as a table of recorded dates and statuses. A person must still check the original entries, decide whether the comparison fits the complaint and follow the shop's authorization process. A generated summary does not inspect a movement, prove an intermittent shutter fault or approve a customer's repair. The software source does not measure adoption in either occupation or predict a replacement percentage."
+    },
+    {
+      "id": "conditions",
+      "question": "Which role is easier on my eyes or hands?",
+      "answer": "The available occupational descriptions do not establish a universal ranking. Both can involve close work and small parts, while actual equipment, magnification, task rotation and accommodations depend on the workplace. Visit or ask about the specific bench, tools and duties, and consider them against your own needs."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "U.S. occupational tasks and wages",
+      "links": [
+        {
+          "label": "O*NET: Camera and Photographic Equipment Repairers",
+          "href": "https://www.onetonline.org/link/summary/49-9061.00",
+          "note": "Occupational scope and tasks."
+        },
+        {
+          "label": "O*NET: Watch and Clock Repairers",
+          "href": "https://www.onetonline.org/link/summary/49-9064.00",
+          "note": "Occupational scope and tasks."
+        },
+        {
+          "label": "O*NET: Camera repair wages",
+          "href": "https://www.onetonline.org/link/localwages/49-9061.00",
+          "note": "2025 U.S. OEWS annual wage percentiles."
+        },
+        {
+          "label": "O*NET: Watch and clock repair wages",
+          "href": "https://www.onetonline.org/link/localwages/49-9064.00",
+          "note": "2025 U.S. OEWS annual wage percentiles."
+        },
+        {
+          "label": "BLS: Occupational projections and characteristics",
+          "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm",
+          "note": "BLS detailed occupation education and training assignments."
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Business requirements",
+      "links": [
+        {
+          "label": "California Bureau of Household Goods and Services",
+          "href": "https://www.bhgs.dca.ca.gov/",
+          "note": "Electronic service dealer registration and the bureau's defined scope."
+        },
+        {
+          "label": "NYC electronics license",
+          "href": "https://portal.311.nyc.gov/article/?kanumber=KA-03744",
+          "note": "City business licensing; check the current covered activities and the 2026 category changes."
+        },
+        {
+          "label": "New York State sales tax registration",
+          "href": "https://www.tax.ny.gov/pubs_and_bulls/tg_bulletins/st/do_i_need_to_register_for_sales_tax.htm",
+          "note": "Businesses repairing tangible personal property register for sales tax; business tax registration is not an occupational license."
+        },
+        {
+          "label": "New York State watch repair advisory opinion",
+          "href": "https://www.tax.ny.gov/pubs_and_bulls/advisory_opinions/sales/24-32s.htm",
+          "note": "2024 opinion on one petitioner’s watch and jewelry repair receipts; limited to stated facts."
+        },
+        {
+          "label": "New York Attorney General: digital repair access",
+          "href": "https://ag.ny.gov/press-release/2024/attorney-general-james-reminds-consumers-its-easier-ever-get-electronics",
+          "note": "Covered digital electronics, including some cameras; subject to date, product and other limits."
+        }
+      ]
+    },
+    {
+      "id": "design-and-software",
+      "title": "Design and software references",
+      "links": [
+        {
+          "label": "U.S. patent US5926660A",
+          "href": "https://patents.google.com/patent/US5926660A/en",
+          "note": "Abstract describes the camera shutter release and mechanical timer; not a repair record."
+        },
+        {
+          "label": "Microsoft: Analyze data in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/get-direct-answers-to-your-data-analysis-questions",
+          "note": "Structured workbook analysis; not evidence of occupational adoption or replacement."
+        }
+      ]
+    },
+    {
+      "id": "time-reference",
+      "title": "Public timekeeping reference",
+      "links": [
+        {
+          "label": "NIST: timekeeping and clocks FAQs",
+          "href": "https://www.nist.gov/pml/time-and-frequency-division/timekeeping-and-clocks-faqs",
+          "note": "Clock frequencies and observation concepts; not a device diagnosis."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a paper repair-research portfolio",
+    "summary": "Choose one track and make four distinct paper artifacts using free public sources. These exercises require no physical device or powered work and do not qualify you to service equipment.",
+    "tracks": [
+      {
+        "id": "camera",
+        "title": "Track A: camera repair",
+        "badge": "Photographic equipment",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET camera repair profile at https://www.onetonline.org/link/summary/49-9061.00. Create a one-page role map with three named tasks and the equipment or evidence each task concerns. Check that the map describes occupational tasks rather than giving instructions to repair a device."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the figure descriptions in https://patents.google.com/patent/US5926660A/en. Make a paper design-reference card distinguishing the camera’s front view, rear view and electrical coupling figures. Check: identify Figures 1, 2 and 4; do not claim that any specific device is faulty or perform repair."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read https://www.onetonline.org/link/details/49-9061.00 and prepare a paper comparison of a hypothetical focus complaint and shutter complaint. For each, record the reported symptom, missing model or settings and one source-backed category of function to review. Check: neither note claims a diagnosis or requires handling a device."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use https://www.onetonline.org/link/summary/49-9061.00 and https://bhgs.dca.ca.gov/consumers/ear.html to draft a paper service-intake record with model, reported behavior, missing conditions, reviewer and business-scope question. Check: do not infer fault, customer approval or an individual registration requirement."
+          }
+        ]
+      },
+      {
+        "id": "timepiece",
+        "title": "Track B: watch and clock repair",
+        "badge": "Timepieces",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET watch and clock repair profile at https://www.onetonline.org/link/summary/49-9064.00. Create a one-page map of three named tasks and the type of timepiece evidence each concerns. Check that the map is a description of work rather than a repair procedure."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read https://www.nist.gov/pml/time-and-frequency-division/timekeeping-and-clocks-faqs and create a paper comparison of a pendulum clock and a quartz clock. Check: record NIST’s stated 32,768 Hz quartz example and distinguish frequency from an individual watch’s observed accuracy; no device testing."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use https://www.nist.gov/pml/time-and-frequency-division/timekeeping-and-clocks-faqs to create a paper rate card for a hypothetical clock that gains 18 seconds in three days. Check: 18 ÷ 3 = 6 seconds per day for that assumed interval only; this is not a diagnosis or standard."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use https://www.onetonline.org/link/summary/49-9064.00 and https://portal.311.nyc.gov/article/?kanumber=KA-03744 to draft a timepiece intake record with movement type, reported interval, unknown reference, reviewer and a city business-scope question. Check: do not claim a timing result, authorization or a personal license requirement."
+          }
+        ]
+      }
+    ]
+  }
+}

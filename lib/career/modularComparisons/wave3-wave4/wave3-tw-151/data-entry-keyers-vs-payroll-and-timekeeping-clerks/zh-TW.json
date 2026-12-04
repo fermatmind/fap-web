@@ -1,0 +1,571 @@
+{
+  "pairId": "data-entry-keyers-vs-payroll-and-timekeeping-clerks",
+  "locale": "zh-TW",
+  "title": "資料登錄人員 vs 薪資與出勤事務人員：打卡分鐘已齊，未核的出勤異動能入帳嗎",
+  "shortTitle": "資料登錄人員 vs 薪資與出勤事務人員",
+  "description": "比較資料登錄、出勤對照及工資明細的台灣權責。用匿名月結卡試寫轉錄或薪勤差異，並核受雇薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "匿名月結卡 E4 已載 08:56 和 17:12，班表卻是 09:00 到 17:00，H2 異動仍未見核准。資料登錄人員負責忠實轉錄、對原件與覆核。薪資與出勤事務人員核差異、薪資期間和明細，依雇主授權另送核薪。",
+    "roleA": {
+      "badgeTitle": "資料登錄人員",
+      "riasecLabel": "何倫 CRI",
+      "aliases": "資料輸入、文書登錄",
+      "keywords": "欄位、批次、轉錄覆核"
+    },
+    "roleB": {
+      "badgeTitle": "薪資與出勤事務人員",
+      "riasecLabel": "何倫 CES",
+      "aliases": "薪勤助理、出勤事務",
+      "keywords": "出勤原件、核薪、計薪明細"
+    },
+    "interviewBoundaryTitle": "先問是準確轉錄，還是追到核薪",
+    "interviewBoundaryQuestions": [
+      "你能否退回原始資料缺漏，還是只能按指示輸入？",
+      "能看到班表、逐日出勤明細與異動核准，還是只轉資料給核薪人？"
+    ],
+    "riasecBoundaryNote": "何倫前三，資料登錄是事務、實作、研究，獨立簡碼 CR；薪勤為事務、企業、社會，獨立簡碼 CE。兩者都需要準確，但面對的證明與錯誤影響不同。"
+  },
+  "topology": {
+    "title": "從原本的分鐘到結算前的資料流",
+    "summary": "進月結以前，先保留逐日出勤和原件。差異可列待審，核薪須有合格證據及公司授權。收件角色、資料輸入、核薪和發工資四個行動各留紀錄。",
+    "ariaLabel": "左側為資料登錄，右側為薪資與出勤，中間為轉錄及差異交接。",
+    "leftZoneTitle": "登錄要可回到原列",
+    "leftSteps": [
+      {
+        "title": "讀原始欄與版本",
+        "detail": "看班別日期、原始時刻和輸入來源，依欄位定義把可辨識值轉錄。模糊或缺欄先問責任人。"
+      },
+      {
+        "title": "保留原值和例外",
+        "detail": "覆核時對照原檔、修改紀錄和原列代號。不用排定班表替換打卡時刻，兩件資料各有用途。"
+      },
+      {
+        "title": "把可登與待件交對口",
+        "detail": "按公司覆核交件，不擅改出勤或推應發薪資。原件存取需經授權，紙面示例用匿名代號。"
+      }
+    ],
+    "centerZoneTitle": "月結時先留哪格已證、哪格待審",
+    "upperBridge": {
+      "title": "來源欄",
+      "line1": "時間、原列和轉錄",
+      "line2": "查得回原始紀錄"
+    },
+    "lowerBridge": {
+      "title": "核薪欄",
+      "line1": "差異、核准與期間",
+      "line2": "明細和發放有不同責任"
+    },
+    "rightZoneTitle": "薪勤要能核異動及期間",
+    "rightSteps": [
+      {
+        "title": "把三種文件各放一欄",
+        "detail": "取雇主出勤、核准過的異動及當期適用的薪資欄。明細欄先有日期、理由和證文來源，未知留待查。"
+      },
+      {
+        "title": "核對差異和責任人",
+        "detail": "可以找出班表時點和打卡時點有差，是否是實際工作、休息、授權或工資影響須依其他證據及權責審閱。"
+      },
+      {
+        "title": "交雇主核薪及明細流程",
+        "detail": "由薪勤主管或雇主指定者核。雇主給付工資時應提供各項計算方式明細，並依規範置備清冊和出勤。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七列區分轉錄精確與薪勤覆核",
+    "summary": "前五列列交付、原件、工具與權責。展開 2 列看入行及月結工作代價。",
+    "roleAColumn": "資料登錄人員",
+    "roleBColumn": "薪資與出勤事務人員",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合入行與工作代價",
+    "rows": [
+      {
+        "id": "work",
+        "dimension": "日常交付物",
+        "roleA": "交可逐列比對的資料表、批次、拒收原因和錯誤更正清單。用資料持有人回覆解決歧義。",
+        "roleB": "交班表與出勤比對、異動待核、薪資期間及核薪明細。追補件、回覆員工並依權限確認正式狀態。",
+        "defaultVisible": true
+      },
+      {
+        "id": "proof",
+        "dimension": "什麼算有證據",
+        "roleA": "原始表、日期時刻、欄位定義及轉錄覆核結果。辨識不清就留待原提供人確認；不能為了填滿表而代填。",
+        "roleB": "班表是一份排定的紀錄，打卡是另一份資料。另核工作或休息佐證、經核異動、適用薪資欄及批准。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "工作工具",
+        "roleA": "文件辨識或 OCR、資料輸入表單、試算表的欄位檢查和批次編號。要能看原列與修改歷程。",
+        "roleB": "出勤或人資系統、薪資表、月結差異表和經批准異動簿。會同人事或會計確認明細與發放進度。",
+        "defaultVisible": true
+      },
+      {
+        "id": "limits",
+        "dimension": "誰准用及簽署",
+        "roleA": "可照授權轉錄、打回或標記異常，修改既有出勤需由原件及承辦確認。資料人員不以有原始時刻認定工資。",
+        "roleB": "可彙整及預審，核薪依雇主與授權流程；雇主負保存紀錄與發工資時提供計算明細責任，並保留依法請求出勤副本的管道。",
+        "defaultVisible": true
+      },
+      {
+        "id": "people",
+        "dimension": "通常交給誰",
+        "roleA": "與原表提供者、文管、批次負責與覆核人協作，遇多來源數字要核原件編號。",
+        "roleB": "與各部門主管、員工、人事、會計及給付執行人協作。薪資與出勤各需適當查閱權限。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "入行與作品",
+        "roleA": "可用轉錄、校對和例外處理作品面談；企業常依批量及工具選人。確認是否只計件輸入、也需覆核與追異常。",
+        "roleB": "可用匿名差異單與明細來源示範，雇主依薪勤系統、相關經驗、法規知識與責任招聘。人資或會計的證照要求依個案。",
+        "defaultVisible": false
+      },
+      {
+        "id": "pressure",
+        "dimension": "工時與工作代價",
+        "roleA": "量大、重複及有交件時限時容易累積待件。錯一欄可能需整批重查，問量能、抽查及更正工時。",
+        "roleB": "發薪前常追前段補件與多部門回覆。月結、假勤或調薪改版出錯會影響員工，工時壓力往往集中在截止日。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "E4 的時間可照錄，H2 的核准還要追",
+    "summary": "同一張月結卡只交內審，保留兩個不同來源的原值。打卡時刻跟排班的差別此刻僅是待理解的紀錄。",
+    "triggerLabel": "E4 第二版月結紙卡：",
+    "triggerBody": "打卡 08:56、17:12，排班 09:00–17:00。H2 異動只見草稿，沒有核准或工作及休息原件。",
+    "triggerCaveat": "A 登錄覆核員核，資料承辦依核可登錄；B 薪勤主管核，薪勤承辦依核可登錄。未准改出勤、核薪或發放。",
+    "rows": [
+      {
+        "stage": "按 E4 原值轉錄",
+        "roleLabel": "資料登錄人員",
+        "tone": "roleA",
+        "verifiedFacts": "原卡兩時刻可照錄至分鐘，保留原列。",
+        "openGaps": "H2 僅草稿，請異動原持有人補核准證明。",
+        "actionAndApproval": "登錄覆核員核內件，資料承辦依核可登錄。"
+      },
+      {
+        "stage": "分開班表、打卡與計薪",
+        "roleLabel": "薪資與出勤事務人員",
+        "tone": "roleB",
+        "verifiedFacts": "打卡早於排班起點 4 分鐘，晚於排班終點 12 分鐘。",
+        "openGaps": "實作、休息及核薪尚無證據，請班務對口補，明細金額留空。",
+        "actionAndApproval": "薪勤主管核內件，薪勤承辦依核可登錄。"
+      },
+      {
+        "stage": "雇主的下一步",
+        "roleLabel": "雇主",
+        "tone": "roleB",
+        "verifiedFacts": "本輪只作內部核對，保留原值與待補。",
+        "openGaps": "出勤狀態、核薪與發放均無決定。",
+        "actionAndApproval": "等待來源與權責人以正式文件確認。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "接手者能找回原紀錄和有效判斷人",
+    "recoveryAcceptanceCriteria": "原列、時刻、分鐘差、核准和計薪明細分開。留下覆核角色、文件狀態與可參考範圍，避免下游把差異提前當工資。",
+    "defenseLayerNote": "本案例沒有任何實際薪資、費率或員工資料。"
+  },
+  "payAndCerts": {
+    "title": "資料登錄與薪勤先比正式聘用和結算責任",
+    "summary": "資料登錄可出現在各業，薪勤通常與人事或會計部門協作。職稱、月結的實際責任及雇主產業要先核。",
+    "salaryHeading": "資料登錄含於綜合事務，薪勤僅有人事近組",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本分兩種期間。各數依序為 114 年 7 月底在職全時受僱者的平均經常性月薪（新臺幣元），及 113 年全年均在職全時受僱者的平均全年薪資所得（新臺幣萬元）。表 3 辦公室綜合事務人員（含資料登錄、一般事務秘書）平均新臺幣 39,102 元／54.4 萬元，人事事務人員平均 39,699 元／54.7 萬元。表 16 支援服務業總計的同兩列分別平均 35,628 元／45.4 萬元、36,324 元／46.4 萬元。人事事務包括的工作較廣，薪勤未單列。寬組平均不能相減當作同縣市兩個職名的薪差。調查排除金門、連江、公共行政業、國防部所屬軍事機關工廠、免辦工商登記的團體福利社或消費合作社、學校實習場所、救濟機關習藝所與監獄人犯作業場所等，也不含部分工時、無酬家屬、自營作業者及未支薪雇主。\n\nA 可問本薪、固定班別津貼，以及批量、績效或短期檔期條件。B 先問本薪、薪勤津貼、是否兼行政或帳務、結算加班、責任代理及績效報酬。派駐或時薪方案另查實際出勤計法與保證工時。\n\n合訂本另外公布 113 年全年均在職的全時受僱員工平均全年薪資所得，是薪資扣繳憑單上的給付總額與法定不計入薪資課稅的退撫提撥金額之和；兩項統計的期間與在職條件不同。比較同縣市、同層級及同受雇型態的書面保底，固定本薪與津貼列一欄，額外獎金和實報費用另外列。批次退回、加班、月結等候及交接放同一種工時定義。",
+    "certs": [
+      {
+        "name": "勞雇出勤紀錄及登錄範圍",
+        "officialScope": "《勞動基準法》要求雇主置備出勤紀錄，保存五年，逐日記載至分鐘。勞工申請副本或影本，雇主不得拒絕。",
+        "workplaceBoundary": "資料登錄依授權轉錄與覆核。班表有原值、打卡也有原值，異動請原持有人補證，不以欄位類似代填。",
+        "verificationTips": "確認原件能否查、異動誰核、輸入人是否有書面更正依據。",
+        "officialLinks": [
+          {
+            "label": "全國法規資料庫勞基法出勤條文",
+            "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=30",
+            "note": "第 30 條第 5、6 項，保留出勤紀錄五年，逐日記到分鐘。"
+          }
+        ]
+      },
+      {
+        "name": "工資明細、工資清冊與雇主授權",
+        "officialScope": "雇主發給勞工工資時應提供工資各項計算方式明細，另置備工資清冊，記載並保存五年。",
+        "workplaceBoundary": "雇主可用紙本、電子傳輸或可隨時取得並列印的資料提供書面明細。附約定工資總額、各項給付、可扣除及實發的金額。誰核薪、誰追異動及誰執行發放由雇主分工。",
+        "verificationTips": "實際適用或有疑義時可請勞動主管機關確認；作品只列欄、出處和待覆核角色。",
+        "officialLinks": [
+          {
+            "label": "勞動部勞基法工資明細條文",
+            "href": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=23&id=FL014930",
+            "note": "第 23 條，發工資時提供計算明細，工資清冊保存五年。"
+          },
+          {
+            "label": "勞動部工資明細相關說明",
+            "href": "https://www.mol.gov.tw/1607/28162/28166/28180/28206/28208/47034/?cprint=pt",
+            "note": "可用紙本或電子資料，亦提供參考格式。"
+          },
+          {
+            "label": "勞動部工資明細參考例",
+            "href": "https://www.mol.gov.tw/media/blhhwzvu/%E5%8B%9E%E5%8B%95%E5%9F%BA%E6%BA%96%E6%B3%95%E6%96%B0%E5%88%B6%E4%B8%8A%E8%B7%AF%E7%A4%BE%E6%9C%83%E7%A6%8F%E5%88%A9%E6%A9%9F%E6%A7%8B%E5%8F%8A%E5%9C%98%E9%AB%94%E8%AA%BF%E9%81%A9%E6%8C%87%E5%BC%95.pdf?mediaDL=true#page=56",
+            "note": "PDF 第 56 頁；只讀表頭與欄位，不取實際金額或給付算法。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談帶走三個工作條件",
+    "interviewChecklistQuestions": [
+      {
+        "label": "核對",
+        "question": "我可查哪個原件與覆核歷程？"
+      },
+      {
+        "label": "權責",
+        "question": "打卡差異提出後由誰核，哪一步不能自己改？"
+      },
+      {
+        "label": "工時",
+        "question": "月結前加班和退件重作怎麼認列？"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜E4 月結異動待證",
+    "summary": "選資料登錄或薪勤一軌。把時刻原值、缺證及內審角色寫入紙卡，沒有其他人事資料。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開法定紀錄：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "全國法規資料庫勞基法出勤條文",
+        "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=30",
+        "note": "第 30 條第 5、6 項，保留出勤紀錄五年，逐日記到分鐘。"
+      },
+      {
+        "label": "勞動部勞基法工資明細條文",
+        "href": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=23&id=FL014930",
+        "note": "第 23 條，發工資時提供計算明細，工資清冊保存五年。"
+      }
+    ],
+    "factSummaryHeading": "離線桌面卡：",
+    "factSummary": "E4 月結卡第二版。打卡 08:56、17:12，班表 09:00–17:00。H2 異動僅草稿，異動原持有人可補核准；缺工作或休息資料，由班務對口補。無薪資及金額可核。A 登錄覆核員核內件，資料承辦依核可登錄；B 薪勤主管核內件，薪勤承辦依核可登錄。改出勤、核薪、發放均未准。",
+    "taskA": {
+      "title": "A 軌｜照錄但保留異動",
+      "instruction": "寫兩個打卡原值與 H2 缺件人，不用班表代抄。"
+    },
+    "taskB": {
+      "title": "B 軌｜記時點差與核薪狀態",
+      "instruction": "寫早晚各幾分鐘、缺什麼和由誰補，保留明細欄空白。"
+    },
+    "rubricTitle": "任選一軌核四條",
+    "rubricHeading": "先核准用範圍",
+    "rubricPassRule": "兩條共用和所選軌兩條都要寫到。",
+    "rubricItems": [
+      "共用：第二版只內審，改出勤、核薪與發放未准。",
+      "共用：本軌核可人先核，指定承辦按核可登錄。",
+      "A軌：照轉 08:56、17:12，保留原列不用班表代抄。",
+      "A軌：H2 僅草稿，請異動原持有人補核准。",
+      "B軌：打卡早 4 分鐘、晚 12 分鐘，僅時點差。",
+      "B軌：工作或休息缺證，找班務對口；明細金額留空。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "第二版 E4 從打卡原列轉錄八點五十六、十七點十二，另存班表作對照，不以班表代抄。H2 只見草稿，請異動原持有人補核准，先留待件並標出可供回查的原列。登錄覆核員先核內件，資料承辦依核可登錄。改出勤、核薪及發放都還沒准，這版只交內審。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "第二版 E4 的打卡比班表起點早四分鐘、終點晚十二分鐘。這只是時點差，工作或休息缺證，向班務對口補。金額欄留空，把班表和打卡分開留存，薪勤主管核內件，薪勤承辦按核可登錄。我會讓接手者看到改出勤、核薪及發放都未獲准，本輪僅供內審。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "臺灣公開材料",
+    "title": "四週做可重核的轉錄與月結作品",
+    "summary": "官方法規與參考表免登入。四週可用自選代號與時刻，各張表只畫紙上工作，不帶真實員工或報酬。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "資料登錄人員",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "從勞動部出勤條文採逐日到分鐘欄。離線建日期、原時刻、原件代碼三欄，另做兩個日期，挑一筆離場時刻缺錄的匿名例。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀勞動部出勤紀錄副本規定，把輸入、查原件與副本權責分欄。離線加一筆語意不清的來源，保留回件人和日期。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "對讀勞動部工作規則參考手冊 PDF 第 35 頁的工資清冊與出勤條文，分開時間原件、清冊和另送核的明細；手冊是參考範本。用合成的三次轉錄和一次無法轉錄做批次驗收。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交三日轉錄差異表，請同學拿自寫原件回放，查一筆原值是否被班表覆蓋及有無覆核人。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "薪資與出勤事務人員",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "取勞動部公開明細參考例第 56 頁的給付項別。離線只做期間、約定總額、給付、扣除及實發四種金額欄，全部留空。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "對讀工資清冊與出勤兩個法律欄，給自訂兩天的班表與打卡各一列，填逐日原件和分鐘差，再留給同學找一項出勤原因缺證。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀勞動部工資明細說明的紙本與電子形式，紙上畫成明細提供、清冊留存及員工查詢三格。用自建代碼安排核可人與通知責任。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "以勞動部明細欄為對照，交一張結算前例外表。加入一次班務未回及一次薪勤主管已收件，請同學判斷兩項何時能交下一位。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "帶一張你能重查的表去面談",
+    "summary": "看工作是否只要照表輸入、要能追異常，或要負責人工薪勤判斷。樂意維護哪一段也會影響每天工作步調。",
+    "skillsHeading": "你能提出的證據",
+    "skillsOptions": [
+      {
+        "id": "input",
+        "track": "roleA",
+        "label": "能依原件轉錄時間",
+        "summary": "以原列日期、原值與備註對查。",
+        "interviewQuestions": [
+          "我能查原件還是只會收到截圖？"
+        ]
+      },
+      {
+        "id": "batch",
+        "track": "roleA",
+        "label": "懂得退件及保留錯誤",
+        "summary": "留批次、差異類型與覆核人。",
+        "interviewQuestions": [
+          "誰能安排更正和拒收？"
+        ]
+      },
+      {
+        "id": "time",
+        "track": "roleB",
+        "label": "會分班表、打卡和異動",
+        "summary": "填分鐘差、證明和誰核。",
+        "interviewQuestions": [
+          "月結截止的異動由誰覆核？"
+        ]
+      },
+      {
+        "id": "detail",
+        "track": "roleB",
+        "label": "能接勞工明細詢問",
+        "summary": "寫交件範圍及主管授權。",
+        "interviewQuestions": [
+          "我有權查明細生成的依據嗎？"
+        ]
+      }
+    ],
+    "conditionsHeading": "你希望的僱用條件",
+    "conditionsOptions": [
+      {
+        "id": "batchwork",
+        "track": "roleA",
+        "label": "可接受固定批量和抽查",
+        "summary": "問工作時間和更正是否影響考核。",
+        "interviewQuestions": [
+          "當日量大待件會回收還是給下一班？"
+        ]
+      },
+      {
+        "id": "close",
+        "track": "roleB",
+        "label": "考慮月結壓力",
+        "summary": "問時間限制、多部門回件和核薪前工時。",
+        "interviewQuestions": [
+          "結算檔期同時請假有誰代理？"
+        ]
+      },
+      {
+        "id": "payclock",
+        "track": "roleB",
+        "label": "能分薪資責任和行政",
+        "summary": "核所需權限及資料交接制度。",
+        "interviewQuestions": [
+          "我負責準備、覆核或實際發放中的哪一段？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請對方用最近一筆退件回放，確認能不能查原件、提建議及看到核決。"
+    ],
+    "crossTrackNote": "兩類職都重視準確。資料登錄為來源與轉錄負責，薪勤還要接到出勤原件、明細書面紀錄與雇主權責。",
+    "offlinePrintHint": "圈你能負責的一格、需要補證的一格和想核的工時。"
+  },
+  "tools": {
+    "title": "依現在的問題選一項工具",
+    "summary": "先選你需要確認的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "找你偏好資料還是協調",
+        "description": "看事務與查證的工作興趣。",
+        "purposeHint": "還在找方向",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "進一步核工作方式",
+        "description": "想想月結、例外追查與重複批次。",
+        "purposeHint": "已有方向，想核條件",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "雙職業對比",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "比較其他文書與人資職務",
+        "description": "從證據、決策人和頻率挑鄰近選項。",
+        "purposeHint": "想看另一組工作",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試前準備",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "把原件和權責帶去面談",
+        "description": "記下要查哪一筆、找誰和何時計時。",
+        "purposeHint": "想留一項具體行動",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "資料登錄人員職業檔案",
+        "href": "/zh-TW/career/jobs/data-entry-keyers"
+      },
+      {
+        "label": "薪資與出勤事務人員職業檔案",
+        "href": "/zh-TW/career/jobs/payroll-and-timekeeping-clerks"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "都在輸入工時，兩份工作相同嗎？",
+      "answer": "資料登錄把值和來源準確交給覆核。薪勤還要核差異、是否經批准與期間，依雇主流程形成明細、核薪和發放的書面分工。"
+    },
+    {
+      "id": "pay",
+      "question": "如何比較資料輸入與薪勤的薪酬？",
+      "answer": "問本薪範圍、固定津貼、批量獎金、月結加班及責任給付。定級調薪問相關年資、能否獨立處理批次及月結差異。用最近退件問能否查原件、提處置和追核決，辨認只代轉或抄表的助理職。用同縣市、同職級、同聘別比保底與有效工時。"
+    },
+    {
+      "id": "records",
+      "question": "出勤明細與計薪明細是同一份嗎？",
+      "answer": "出勤記載逐日到分鐘。雇主給付工資時應提供工資各項計算方式明細並另置清冊。出勤、工資清冊分屬不同紀錄，各保存五年。"
+    },
+    {
+      "id": "time",
+      "question": "打卡比排班多十幾分鐘，可以直接填進工資欄嗎？",
+      "answer": "這個試做只判斷時刻差。實際工作情形、休息與薪資適用另需原件及權責人審閱。把未知留待核，雇主依法負給付責任。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 能直接改員工工時與核發薪資嗎？",
+      "answer": "適當使用可協助讀已授權資料、標空欄與提示差異，不能從缺證決定出勤、計薪或核准發放。真實人事及薪資資料應依權限使用。"
+    },
+    {
+      "id": "career",
+      "question": "轉職薪勤要先做證照還是作品？",
+      "answer": "先看雇主是否要求特定職能或經驗。以匿名出勤與異動卡展示如何追未經核准的欄，再列誰可核給付明細。"
+    },
+    {
+      "id": "proof",
+      "question": "只有身分和班表，能先當日出勤紀錄嗎？",
+      "answer": "班表可證明排定時刻，逐日出勤仍須查實際紀錄。沒有拿到來源，可先登記待件或詢證，保留異動和批准日期未知。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "a",
+      "title": "A 軌職務與試做原證",
+      "links": [
+        {
+          "label": "全國法規資料庫勞基法出勤條文",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=30",
+          "note": "第 30 條第 5、6 項，保留出勤紀錄五年，逐日記到分鐘。"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "title": "B 軌職務與試做原證",
+      "links": [
+        {
+          "label": "勞動部勞基法工資明細條文",
+          "href": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=23&id=FL014930",
+          "note": "第 23 條，發工資時提供計算明細，工資清冊保存五年。"
+        },
+        {
+          "label": "勞動部工資明細相關說明",
+          "href": "https://www.mol.gov.tw/1607/28162/28166/28180/28206/28208/47034/?cprint=pt",
+          "note": "可用紙本或電子資料，亦提供參考格式。"
+        },
+        {
+          "label": "勞動部工資明細參考例",
+          "href": "https://www.mol.gov.tw/media/blhhwzvu/%E5%8B%9E%E5%8B%95%E5%9F%BA%E6%BA%96%E6%B3%95%E6%96%B0%E5%88%B6%E4%B8%8A%E8%B7%AF%E7%A4%BE%E6%9C%83%E7%A6%8F%E5%88%A9%E6%A9%9F%E6%A7%8B%E5%8F%8A%E5%9C%98%E9%AB%94%E8%AA%BF%E9%81%A9%E6%8C%87%E5%BC%95.pdf?mediaDL=true#page=56",
+          "note": "PDF 第 56 頁；只讀表頭與欄位，不取實際金額或給付算法。"
+        },
+        {
+          "label": "勞動部工作規則參考手冊",
+          "href": "https://www.mol.gov.tw/media/fhil30yc/%E5%B7%A5%E4%BD%9C%E8%A6%8F%E5%89%87%E5%8F%83%E8%80%83%E6%89%8B%E5%86%8A-115%E5%B9%B411%E6%9C%88%E7%89%88.pdf?mediaDL=true#page=35",
+          "note": "115 年 11 月版 PDF 第 35 頁，工資發放與清冊。"
+        },
+        {
+          "label": "勞基法施行細則工資明細條文",
+          "href": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=14-1&id=FL014931",
+          "note": "第 14 條之 1，四類金額及明細如何提供。"
+        },
+        {
+          "label": "勞動部常見給付工資錯誤說明",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/93004/post",
+          "note": "工資明細由雇主主動提供。"
+        }
+      ]
+    },
+    {
+      "id": "wage",
+      "title": "職類與行業薪資",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查合訂本",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "表 3 PDF 33；表 16 PDF 150。"
+        }
+      ]
+    }
+  ]
+}

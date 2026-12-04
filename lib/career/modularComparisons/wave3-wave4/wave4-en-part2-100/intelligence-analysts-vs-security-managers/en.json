@@ -1,0 +1,592 @@
+{
+  "pairId": "intelligence-analysts-vs-security-managers",
+  "locale": "en",
+  "title": "Intelligence Analysts vs. Security Managers: Analyze the Threat or Lead the Response?",
+  "shortTitle": "Intelligence Analyst vs. Security Manager",
+  "description": "Compare intelligence analysis and security management through real work, pay proxies, credentials and a safe desktop exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A report says a public event may face disruption. One person tests what the reports actually support; another prepares people and resources to respond. An intelligence analyst turns incomplete information into a sourced judgment for a decision maker. A security manager coordinates protective operations, policies and resources within an organization’s authority. Neither title alone grants power to investigate, detain anyone, order an evacuation or approve spending. Government intelligence, criminal intelligence and corporate protection use different rules and customers. If you like tracing a claim to its evidence and explaining why you could be wrong, explore analysis. If you prefer turning an assessment into a workable plan with staffing, budgets and review, explore management. Many jobs mix tasks, so ask for a recent sanitized deliverable and the decision it supported.",
+    "roleA": {
+      "badgeTitle": "Intelligence analyst",
+      "riasecLabel": "Holland ICE",
+      "aliases": "Crime analyst, intelligence research specialist",
+      "keywords": "Source evaluation, alternative hypotheses, analytic brief"
+    },
+    "roleB": {
+      "badgeTitle": "Security manager",
+      "riasecLabel": "Holland ECI",
+      "aliases": "Security director, corporate security manager",
+      "keywords": "Risk assessment, protective operations, contingency plan"
+    },
+    "interviewBoundaryTitle": "Ask about the actual assignment",
+    "interviewBoundaryQuestions": [
+      "What evidence may an analyst use, who reviews the assessment, and what decision does the briefing inform?",
+      "Which personnel, budget and emergency decisions can the security manager recommend, approve or execute?"
+    ],
+    "riasecBoundaryNote": "Interest is not competence or a hiring prediction. Vector top three are ICE and ECI; stored short codes are ICE and EC, respectively."
+  },
+  "topology": {
+    "title": "From uncertain signal to reviewed response",
+    "summary": "The analyst and manager can share an incident without owning the same decision. This diagram describes a possible handoff, not a universal command structure. A local plan defines who is authorized to review, approve and act.",
+    "ariaLabel": "Analytic and security management workflows",
+    "leftZoneTitle": "Analyst",
+    "leftSteps": [
+      {
+        "title": "Collect",
+        "detail": "Record the origin, time and access of each permitted source."
+      },
+      {
+        "title": "Evaluate",
+        "detail": "Compare claims, gaps and plausible alternatives without turning a rumor into a fact."
+      },
+      {
+        "title": "Brief",
+        "detail": "Present the judgment, confidence and indicators to the designated reviewer."
+      }
+    ],
+    "centerZoneTitle": "Shared decision",
+    "upperBridge": {
+      "title": "Evidence to decision",
+      "line1": "The reviewer receives the sourced analytic assessment.",
+      "line2": "The manager uses it as one input, not an automatic order."
+    },
+    "lowerBridge": {
+      "title": "Feedback",
+      "line1": "The authorized decision maker approves or rejects the proposal.",
+      "line2": "The manager relays new observations for reassessment."
+    },
+    "rightZoneTitle": "Security manager",
+    "rightSteps": [
+      {
+        "title": "Assess",
+        "detail": "Review people, operations and the potential consequences within the security plan."
+      },
+      {
+        "title": "Plan",
+        "detail": "Prepare options, staffing, communications and an approval request."
+      },
+      {
+        "title": "Verify",
+        "detail": "Coordinate authorized implementation and check the agreed conditions for resuming work."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "Eight dimensions connect job descriptions with the work itself.",
+    "roleAColumn": "Intelligence analyst",
+    "roleBColumn": "Security manager",
+    "expandButtonLabel": "Show 3 more rows: education, career routes and tradeoffs",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "row-0",
+        "dimension": "Deliverable",
+        "roleA": "A sourced brief distinguishes an observed claim from an assessment, records confidence and identifies a missing source. A crime analyst may map incident patterns; an intelligence-community analyst may assess a different national-security question. The customer needs a judgment in time to use it, with enough context to challenge it.",
+        "roleB": "A security manager may deliver a risk assessment, operating procedure, budget or exercise plan. The document connects a threat or vulnerability to personnel, responsible owners and a decision. Its usefulness depends on whether the organization can implement it and check the result.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-1",
+        "dimension": "Employers and customers",
+        "roleA": "Analysts can work for law-enforcement agencies and other government intelligence organizations. A crime analysis product can support a supervisor without making its author a sworn officer. Access, screening and handling requirements are set by the employer and the source.",
+        "roleB": "Managers can work within organizations or for security service providers. Corporate, public and contract settings differ in who employs staff, who owns the site and who may approve changes. A client contract does not automatically authorize services regulated by a state.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "Tools and materials",
+        "roleA": "Source logs, databases, spreadsheets, geographic information systems and briefing software can help organize evidence. The important skill is retaining provenance: a polished chart cannot show whether its underlying reports are independent or current. Use only sources you are authorized to access.",
+        "roleB": "Risk registers, incident reports, operating procedures, budgets, staffing schedules and exercise records connect an assessment to action. A manager checks whether an alarm procedure, staffing arrangement or communication tree has an assigned owner rather than assuming the document itself protects anyone.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "Decision and review",
+        "roleA": "An analyst can frame alternatives and recommend further collection. A designated reviewer checks the assessment and an authorized decision maker selects an operational response. ICD 203 provides intelligence-community analytic standards; purely law-enforcement information is outside that directive.",
+        "roleB": "A manager can draft procedures and coordinate work inside delegated authority. Approval of budget, personnel or an emergency action depends on the organization and incident plan. In an incident-command setting, the designated incident commander or unified command sets objectives; a title is not a substitute for delegation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "Environment and friction",
+        "roleA": "Analysis can involve sustained desk work, checking conflicting records, writing revisions and briefing a customer who wants a quick answer. Sensitive subject matter, restrictions on sharing and deadlines may be uncomfortable; ask how review works when the evidence remains incomplete.",
+        "roleB": "Management can involve meetings, site visits, staff coordination and time-sensitive incidents. Conditions can include being on call, working around operations or resolving disagreements over cost and safety. Ask about locations, physical demands, after-hours coverage and who takes over when the manager is unavailable.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "Education and entry",
+        "roleA": "O*NET places the analyst occupation in Job Zone Four, indicating considerable preparation; a particular employer determines its education, experience, background and clearance requirements. Practice concise writing and careful source comparison with public material before paying for a program.",
+        "roleB": "O*NET also places security managers in Job Zone Four. Related security, operations or supervisory experience can matter, but a title does not establish a single nationwide degree or license. Entry through a security or operations role can build experience; promotion timing and authority are employer decisions.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-6",
+        "dimension": "Career routes",
+        "roleA": "Look at criminal intelligence, public-safety analysis and intelligence-community analysis separately. A law-enforcement database role and a policy-facing national-security assessment may require different access and methods. Compare the actual audience and source rules before choosing a degree or accepting a title.",
+        "roleB": "Compare in-house protection, contracted guarding and enterprise security planning. A role may emphasize staff supervision, vendor oversight, emergency management or policy. If a listing combines investigation and operations, request the proportion of deliverables, who reviews them and which regulated services the employer provides.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "Pressure and tradeoffs",
+        "roleA": "A low-value assignment that only copies unverified alerts leaves little chance to practice analysis. Ask whether a junior analyst can test source independence, state uncertainty and receive feedback on a finished brief. Accuracy and timeliness can conflict; a short update can explicitly preserve an unresolved gap.",
+        "roleB": "A manager who only relays instructions without access to the risk assessment, budget or a decision maker may have limited management scope. Ask whether the role can propose a corrective action and track it to closure, and whether staffing and training time are included in the plan.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One synthetic event, two different handoffs",
+    "summary": "Imagine an invented community event, with no real location, person, facility or sensitive information. A volunteer reports a possible disruption, while a second message repeats that same report. The analyst checks whether the messages are independent. The security manager prepares options for the event director. A repeated claim is not two independent confirmations; the manager must plan around uncertainty without claiming the event is under attack.",
+    "triggerLabel": "Trigger: ",
+    "triggerBody": "At 9:00 a.m. one volunteer reports a possible disruption; a second message copies that account. No independent confirmation or observed harm is provided.",
+    "triggerCaveat": "All names, times and roles here are invented; the scenario does not describe a real site.",
+    "rows": [
+      {
+        "stage": "Assess",
+        "roleLabel": "Analyst",
+        "tone": "roleA",
+        "verifiedFacts": "Two messages trace to one report; neither independently verifies the claim.",
+        "openGaps": "Source access, an independent observation and intent remain unknown.",
+        "actionAndApproval": "Draft an assessment with an alternative explanation for a designated analytic reviewer. The reviewer clears the brief; the analyst does not approve operations."
+      },
+      {
+        "stage": "Prepare",
+        "roleLabel": "Security manager",
+        "tone": "roleB",
+        "verifiedFacts": "The report is unconfirmed; staffing and communications must be considered.",
+        "openGaps": "The director has not approved a change and the available response staff are unknown.",
+        "actionAndApproval": "Propose a proportionate, non-invasive check and staffing plan to the event director; only an authorized team executes the approved action."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When can the event continue?",
+    "recoveryAcceptanceCriteria": "The designated director reviews the updated report and approves continuation under the scenario plan. The authorized team confirms the agreed check is complete, communications work and unresolved issues have an owner; otherwise the director requests another review.",
+    "defenseLayerNote": "Do not investigate real people or collect personal information for this exercise."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry costs and credentials",
+    "summary": "Start with two broad wage distributions, then compare a realistic offer and the cost of your own preparation. Neither distribution isolates these exact occupations.",
+    "salaryHeading": "A broad benchmark, not an exact job-to-job pay gap",
+    "salaryBody": "The May 2025 U.S. OEWS straight-time annual wage distributions overlap substantially: the 75th percentile for Detectives and Criminal Investigators is above the 25th percentile for Facilities Managers. These are broad proxies for the two O*NET specialties, not exact intelligence-analyst and security-manager wages. In P10/P25/median/P75/P90 order, detectives and investigators (33-3021) earned $55,390/$69,330/$93,790/$120,520/$160,540; facilities managers (11-3013) earned $64,480/$82,020/$106,660/$138,870/$176,120. Same year, country and annual unit allow comparison of the group distributions, but subtracting medians does not establish an exact occupational pay difference. OEWS covers employees and excludes overtime premium and benefits. In California the group medians are $124,840 and $118,620; in Texas they are $90,510 and $99,430. These are state group benchmarks, not guaranteed offers.\n\nPay may include base salary, shift or on-call pay and employer benefits; eligibility for overtime and any premium depend on the job, law and offer. An analyst should examine the scope and review of research and briefings, including clearance or language requirements if a vacancy specifies them. A manager should examine staff, sites, budget and operational responsibility, and whether a bonus is discretionary. A broader responsibility is a useful grading question, not proof it causes higher pay. Both paths can involve prior work experience; do not assume a manager title is the first job after school.\n\nCompare the same city, hours and level: annual base, paid days, overtime eligibility, on-call compensation, retirement and insurance contributions, training repayment and commuting costs. For a simple five-year illustration, imagine route A spends four years in study with $8,000 annual net education cost after grants, pays $4,000 cash and borrows $4,000 each year, earns no wages during study, then earns $55,000 in year five. At a simplified 5% annual interest accumulating to the end of year five, compounded annually, with borrowing at each year end and no repayments, debt is $4,000 × (1.05⁴ + 1.05³ + 1.05² + 1.05) = $18,102.53; gross wages less cash tuition and debt are $20,897.47. Route B works five years at $40,000 each year, pays $2,000 cash for training in year one, borrows nothing, and has $198,000 gross less training. This hypothetical annual-compounding loan is not a federal loan illustration; federal Direct Loans use daily simple interest and have different in-school rules. These invented paths are not forecasts or typical requirements, ignore taxes, living costs, raises and loan fees, and do not promise a management job in year five. Change each input for your own offers; compare aid offers and repayment terms before borrowing.",
+    "certs": [
+      {
+        "name": "California private patrol operator",
+        "officialScope": "BSIS regulates private patrol operator businesses providing specified protective services; a qualified manager must meet the bureau’s requirements.",
+        "workplaceBoundary": "This is a business and qualified-manager boundary for covered activities, not a license required for every security manager or analyst.",
+        "verificationTips": "Check the actual business and qualified manager through BSIS before accepting an assignment.",
+        "officialLinks": [
+          {
+            "label": "California BSIS private patrol FAQ",
+            "href": "https://www.bsis.ca.gov/consumers/faqs/ppo.shtml"
+          }
+        ]
+      },
+      {
+        "name": "Texas private security company and internal department",
+        "officialScope": "Texas DPS regulates licensed company activities and specifies registration for an internal security department employing certain officers.",
+        "workplaceBoundary": "Internal registration does not authorize regulated services to third parties; company representatives and individuals may have separate requirements.",
+        "verificationTips": "Check the proposed service, individual role and company status in TOPS.",
+        "officialLinks": [
+          {
+            "label": "Texas company FAQ",
+            "href": "https://www.dps.texas.gov/section/private-security/faq/company-questions"
+          },
+          {
+            "label": "Texas internal security registration",
+            "href": "https://www.dps.texas.gov/section/private-security/private-business-internal-security-registration-requirement"
+          }
+        ]
+      },
+      {
+        "name": "Intelligence-community suitability and access",
+        "officialScope": "Federal positions can require a background investigation and eligibility for access, depending on the position.",
+        "workplaceBoundary": "A clearance is a position-related access determination, not a universal civilian analyst license or a guarantee of employment.",
+        "verificationTips": "Read the vacancy and agency security process before purchasing training.",
+        "officialLinks": [
+          {
+            "label": "Security clearance process",
+            "href": "https://www.dcsa.mil/Trust-Decision-Adjudications/FAQS-Trust-Decision-Adjudications/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Offer details to check",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Hours",
+        "question": "What are base hours, overtime eligibility, on-call expectations and compensation?"
+      },
+      {
+        "label": "Scope",
+        "question": "Which briefs, decisions, staff and budget fall within the position’s authority?"
+      },
+      {
+        "label": "Benefits and costs",
+        "question": "What are employee insurance contributions, retirement, training costs and repayment terms?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Free portfolio",
+    "title": "Thirty days, two different portfolios",
+    "summary": "Use the free official O*NET, ICD 203 and FEMA forms linked below. Work offline with invented facts; no real people, sites or sensitive data. These exercises build samples, not certification or job eligibility.",
+    "tracks": [
+      {
+        "id": "track-0",
+        "title": "Analyst",
+        "badge": "Analyst",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Create a source log from ICD 203 pages 4–5. Record three source-quality factors, why each matters, and one question for a reviewer. Use invented source descriptions; completion means each factor can be traced to the directive."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a two-hypothesis comparison using an invented service disruption. From ICD 203 page 6, list evidence consistent with each explanation and one indicator that would change your assessment. Completion means neither hypothesis is treated as established fact."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a one-page briefing using O*NET analyst tasks and ICD 203 uncertainty guidance: separate two synthetic observations, one judgment and two information gaps. Completion means each judgment names its evidence and a reviewer can distinguish observation from inference."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Revise that brief after inventing one contrary observation. Add a dated change log, a confidence explanation and a request for authorized follow-up. Completion means the original and revised judgments and the reason for change are visible without real people or restricted data."
+          }
+        ]
+      },
+      {
+        "id": "track-1",
+        "title": "Security manager",
+        "badge": "Security manager",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Map four O*NET security-manager tasks to outputs: budget, assessment, procedure and contingency plan. For each, identify a hypothetical customer and decision owner. Completion means every output has an owner and none grants authority by job title."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use FEMA ICS 209 v3 page 3 to prepare a synthetic 12-hour threat summary and resource-needs list. Completion means each need has a quantity or is explicitly unknown and is connected to a stated scenario objective."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a one-page staffing and communications plan for a made-up event. Use FEMA ICS 209 blocks 40 and 41 to connect a strategic constraint to next-period action. Completion means a named simulated approver, authorized executor and one measurable acceptance condition."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a short after-action table with an invented observation, owner, due date and verification method for each of three improvements. Compare it with your prior plan, identify an item needing management approval, and retain both versions. Completion means a reader can trace each improvement to an observation."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and working conditions separately",
+    "summary": "Use the columns as prompts for investigation; neither list is a score.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "s1",
+        "track": "roleA",
+        "label": "Source evaluation",
+        "summary": "Trace a claim to its source and explain its limitations.",
+        "interviewQuestions": [
+          "How are conflicting reports reviewed?"
+        ]
+      },
+      {
+        "id": "s2",
+        "track": "roleA",
+        "label": "Analytic writing",
+        "summary": "Separate observations, assumptions, judgments and confidence.",
+        "interviewQuestions": [
+          "Can a new analyst receive feedback on a brief?"
+        ]
+      },
+      {
+        "id": "s3",
+        "track": "roleB",
+        "label": "Planning",
+        "summary": "Connect an identified risk to resources and a decision owner.",
+        "interviewQuestions": [
+          "Who approves plans and staffing?"
+        ]
+      },
+      {
+        "id": "s4",
+        "track": "roleB",
+        "label": "Coordination",
+        "summary": "Track an assigned action through verification and closeout.",
+        "interviewQuestions": [
+          "How does the team test whether a procedure works?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions",
+    "conditionsOptions": [
+      {
+        "id": "c1",
+        "label": "Schedule",
+        "summary": "Consider deadlines, shifts and on-call obligations.",
+        "interviewQuestions": [
+          "How is after-hours coverage shared?"
+        ]
+      },
+      {
+        "id": "c2",
+        "label": "Work setting",
+        "summary": "Compare desk research with visits and operational coordination.",
+        "interviewQuestions": [
+          "What travel or site presence is required?"
+        ]
+      },
+      {
+        "id": "c3",
+        "label": "Information access",
+        "summary": "Consider restrictions and the emotional content of incident information.",
+        "interviewQuestions": [
+          "What training and support are available?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What is a successful first deliverable and who reviews it?"
+    ],
+    "crossTrackNote": "Assess skill development and working conditions independently; neither checklist is a score.",
+    "offlinePrintHint": "Save notes using only public or invented information."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute evidence and response exercise",
+    "summary": "Choose one track. This is a synthetic paper exercise, not an operational plan. Use no real facility, person, personal data or actual investigation.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummarySegments": [
+      {
+        "text": "ICD 203 pages 4–6 call for evaluating source quality, explaining uncertainty and considering plausible alternatives; it applies to intelligence-community analysis, not purely law-enforcement information. FEMA ICS 209 v3 page 3 asks for block 38 threats by timeframe, block 39 resource needs and block 41 planned actions. Scenario: at 9:00 a.m. one volunteer reports a possible disruption at an invented event. A second message copies that report; there is no independent confirmation or observed harm. The event director may approve a proposed check; an authorized event team can execute it. No specific staffing quantity is supplied."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "ODNI ICD 203, pages 4–6",
+        "href": "https://archive.dni.gov/files/documents/ICD/ICD-203.pdf"
+      },
+      {
+        "label": "FEMA ICS 209 v3, page 3",
+        "href": "https://training.fema.gov/emiweb/is/icsresource/assets/ics%20forms/ics%20form%20209%2C%20incident%20status%20summary%20%28v3%29.pdf"
+      }
+    ],
+    "taskA": {
+      "title": "Track A: analyst",
+      "instruction": "Write a short judgment that distinguishes the report from evidence, assesses source independence, offers an alternative and names what would change your assessment. Identify the reviewer and the response approval boundary."
+    },
+    "taskB": {
+      "title": "Track B: security manager",
+      "instruction": "Draft entries for FEMA blocks 38, 39 and 41 for the next 12 hours. State what is unknown, who approves a proportionate check and who executes it. Do not invent a staff count."
+    },
+    "rubricTitle": "Check your selected track",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Meet both shared checks and both checks for your selected track.",
+    "rubricItems": [
+      "Both: Preserve the single source and lack of confirmation; state at least one uncertainty.",
+      "Both: Name the event director as approver and an authorized event team as executor, without acting yourself.",
+      "Track A: Evaluate source independence and distinguish judgment from observation.",
+      "Track A: Give a plausible alternative and an indicator that could change the judgment.",
+      "Track B: Complete blocks 38 and 39 for the 12-hour window without inventing staff numbers.",
+      "Track B: Propose a proportionate block 41 action and a condition for reporting back."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Observation: a volunteer reported a possible disruption at 9:00 a.m.; a second message repeats that report. The messages are not independent, so the claim is unconfirmed. My tentative judgment is that the report warrants verification, not that a disruption is certain. An alternative is a misunderstanding; a separate first-hand observation could change the assessment. Source access and intent remain unknown. I would send this brief to the designated analytic reviewer. The event director decides whether to approve a proportionate check, and an authorized event team executes an approved check; the analyst does not direct it.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Block 38, 12 hours: a possible disruption is reported but unconfirmed; the second message copies the first, so the threat and intent remain uncertain. Block 39: identify an authorized team for a check and a communications contact; the available staff count is unknown. Block 41: ask the event director to approve a proportionate, non-invasive check and have the authorized event team carry it out. The team reports its observation and any remaining gap to the director before a decision on continuation. This is a draft response, not evidence that a disruption occurred."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Pick the tool that matches your present decision; there is no need to take both tests.",
+    "cards": [
+      {
+        "id": "tool-0",
+        "badge": "Next step",
+        "meta": "One action",
+        "tone": "neutral",
+        "title": "Explore interests",
+        "description": "Start with the Holland 60 when you are unsure which work interests you.",
+        "purposeHint": "Start with the Holland 60 when you are unsure which work interests you.",
+        "ctaLabel": "Explore",
+        "href": "/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "tool-1",
+        "badge": "Next step",
+        "meta": "One action",
+        "tone": "neutral",
+        "title": "Consider work style",
+        "description": "Use the career 94 assessment to reflect on working conditions and approach.",
+        "purposeHint": "Use the career 94 assessment to reflect on working conditions and approach.",
+        "ctaLabel": "Explore",
+        "href": "/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "tool-2",
+        "badge": "Next step",
+        "meta": "One action",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair if your alternatives have changed.",
+        "purposeHint": "Choose another pair if your alternatives have changed.",
+        "ctaLabel": "Explore",
+        "href": "/career/compare"
+      },
+      {
+        "id": "tool-3",
+        "badge": "Next step",
+        "meta": "One action",
+        "tone": "neutral",
+        "title": "Record next actions",
+        "description": "Use the interest worksheet to record interview questions and observations.",
+        "purposeHint": "Use the interest worksheet to record interview questions and observations.",
+        "ctaLabel": "Explore",
+        "href": "/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Explore both careers",
+    "profileLinks": [
+      {
+        "label": "Intelligence analyst",
+        "href": "/career/jobs/intelligence-analysts"
+      },
+      {
+        "label": "Security manager",
+        "href": "/career/jobs/security-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-0",
+      "question": "Can I become an intelligence analyst without becoming a police officer?",
+      "answer": "Yes, some analyst positions are civilian. O*NET includes criminal-intelligence work, but the actual employer determines whether a position is civilian or sworn, the required education, screening and access. Read the vacancy carefully; a civilian analyst does not acquire police powers through the title. A portfolio based on public documents can demonstrate writing and source evaluation without impersonating an investigator."
+    },
+    {
+      "id": "faq-1",
+      "question": "Is security manager an entry-level title?",
+      "answer": "It can describe different scopes, but O*NET identifies considerable preparation and related experience for the occupation. A position managing people, budgets or contracted services may require demonstrated experience. Ask what decisions the role owns and whether previous supervisory experience is required. Starting in an operations or security support position can build relevant experience, but does not guarantee promotion."
+    },
+    {
+      "id": "faq-2",
+      "question": "Do I need a license in every state?",
+      "answer": "No single title answers that question. State rules turn on the activity, the organization and the individual role. California regulates private patrol operators and their qualified managers; Texas distinguishes licensed company services from registration of certain in-house security departments. Neither example establishes a blanket personal license for all analysts or security managers. Check the state regulator and exact services before working."
+    },
+    {
+      "id": "faq-3",
+      "question": "How should I compare pay and advancement?",
+      "answer": "Start with base pay and the written conditions for overtime, on-call pay, bonuses and benefits. For analyst roles, compare research ownership, review access and the complexity of briefs; for managers, compare staff, site, budget and emergency responsibilities used in the employer’s grading system. Avoid a role limited to copying unverified alerts or merely forwarding instructions if you want the core work. Normalize offers to the same city, hours, seniority and benefits. The published wage groups are proxies, so their medians do not establish a difference between these exact titles."
+    },
+    {
+      "id": "faq-4",
+      "question": "Can AI or software do these jobs in 2026?",
+      "answer": "Software can help sort records, search authorized material, format a draft or track an assigned action. It cannot establish source independence merely by repeating a claim, grant access, approve a protective action or take responsibility for a site. A person must verify sources and outputs, protect sensitive information, and follow the organization’s review and decision authority. These are workflow boundaries, not a measured estimate of job replacement."
+    },
+    {
+      "id": "faq-5",
+      "question": "What if I like both analysis and management?",
+      "answer": "Look for a role that explicitly includes both an analytic deliverable and operational planning. Ask for a sanitized example, the reviewer, the percentage of time assigned to each and the decision rights attached to the position. A hybrid title does not eliminate state rules for regulated services. Try both paper tracks below and compare the work you want to repeat, rather than treating an interest code as a qualification."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "primary",
+      "title": "Sources and scope",
+      "links": [
+        {
+          "label": "O*NET intelligence analyst tasks",
+          "href": "https://www.onetonline.org/link/summary/33-3021.06"
+        },
+        {
+          "label": "O*NET security manager tasks",
+          "href": "https://www.onetonline.org/link/summary/11-3013.01"
+        },
+        {
+          "label": "California detective proxy wages",
+          "href": "https://www.onetonline.org/link/localwages/33-3021.06?st=CA"
+        },
+        {
+          "label": "California facilities manager proxy wages",
+          "href": "https://www.onetonline.org/link/localwages/11-3013.01?st=CA"
+        },
+        {
+          "label": "Texas detective proxy wages",
+          "href": "https://www.onetonline.org/link/localwages/33-3021.00?st=TX"
+        },
+        {
+          "label": "Texas facilities manager proxy wages",
+          "href": "https://www.onetonline.org/link/localwages/11-3013.01?st=TX"
+        },
+        {
+          "label": "BLS OEWS methods 2025",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "BLS percentile definition",
+          "href": "https://www.bls.gov/oes/oes_perc.htm"
+        },
+        {
+          "label": "ODNI ICD 203 pages 3–6",
+          "href": "https://archive.dni.gov/files/documents/ICD/ICD-203.pdf"
+        },
+        {
+          "label": "FEMA ICS 209 v3 pages 1–3",
+          "href": "https://training.fema.gov/emiweb/is/icsresource/assets/ics%20forms/ics%20form%20209%2C%20incident%20status%20summary%20%28v3%29.pdf"
+        },
+        {
+          "label": "California BSIS private patrol operator",
+          "href": "https://www.bsis.ca.gov/consumers/faqs/ppo.shtml"
+        },
+        {
+          "label": "Texas DPS company questions",
+          "href": "https://www.dps.texas.gov/section/private-security/faq/company-questions"
+        },
+        {
+          "label": "Texas DPS internal security registration",
+          "href": "https://www.dps.texas.gov/section/private-security/private-business-internal-security-registration-requirement"
+        },
+        {
+          "label": "Texas DPS licensing",
+          "href": "https://www.dps.texas.gov/section/private-security/licensing-and-registration"
+        },
+        {
+          "label": "Texas DPS company license types",
+          "href": "https://www.dps.texas.gov/section/private-security/types-company-and-school-licenses"
+        },
+        {
+          "label": "Federal Student Aid comparing aid",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        },
+        {
+          "label": "Federal Student Aid repayment",
+          "href": "https://studentaid.gov/understand-aid/types/loans/interest-rates?b=3121"
+        },
+        {
+          "label": "FEMA ICS resource center",
+          "href": "https://training.fema.gov/emiweb/is/icsresource/icsforms/"
+        },
+        {
+          "label": "State Department clearance information",
+          "href": "https://www.dcsa.mil/Trust-Decision-Adjudications/FAQS-Trust-Decision-Adjudications/"
+        }
+      ]
+    }
+  ]
+}

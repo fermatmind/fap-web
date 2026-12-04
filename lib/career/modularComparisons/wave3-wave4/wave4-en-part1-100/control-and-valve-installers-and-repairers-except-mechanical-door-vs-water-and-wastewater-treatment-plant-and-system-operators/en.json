@@ -1,0 +1,599 @@
+{
+  "pairId": "control-and-valve-installers-and-repairers-except-mechanical-door-vs-water-and-wastewater-treatment-plant-and-system-operators",
+  "locale": "en",
+  "title": "Valve Repairers vs. Water Treatment Operators: Restore the Device or Monitor the Process?",
+  "shortTitle": "Valve Repairers vs. Water Treatment Operators",
+  "description": "Compare control-valve repair and water treatment operation, pay, training, credentials and workplace decisions.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A simulated drinking-water plant record shows a control valve awaiting review and 20 reported monthly combined-filter-effluent turbidity measurements. Nineteen are at or below 0.3 NTU and one is 0.5 NTU. A valve repairer can prepare a paper handoff about the device, positioner and unknown repair status. A water treatment operator can calculate 19 out of 20, or 95%, and ask an authorized reviewer to verify the full monitoring record. The figures do not establish that a real plant is compliant, a valve is repaired or water is safe.\n\nControl and valve installers and repairers work on regulating devices and related components used in industrial or utility settings; this comparison excludes mechanical door repair. Water and wastewater treatment plant and system operators monitor processes, document operating conditions and may perform routine maintenance. Both can encounter valves, but one role focuses on the assigned device and its service record while the other tracks the broader process and operating handoff. Actual assignments, licenses and authority depend on the employer and facility.\n\nFermatMind ranks both occupational interest vectors as Holland RCI. O*NET separately reports the shorter RC for each occupation. These patterns describe interests, not competence, an operator certificate or permission to work on a live process.\n",
+    "roleA": {
+      "badgeTitle": "Control and valve installer and repairer",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Control Valve Technician, Valve Technician",
+      "keywords": "Valve, actuator, positioner, work order"
+    },
+    "roleB": {
+      "badgeTitle": "Water and wastewater treatment operator",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Water Treatment Operator, Wastewater Operator",
+      "keywords": "Treatment, turbidity, monitoring, operating log"
+    },
+    "interviewBoundaryTitle": "Who authorizes the next step?",
+    "interviewBoundaryQuestions": [
+      "Who isolates and reviews the device work order?",
+      "Who reviews monitoring records and authorizes process changes?"
+    ],
+    "riasecBoundaryNote": "Interest patterns do not establish a certificate, competence or permission to operate."
+  },
+  "topology": {
+    "title": "One device, one monitoring record",
+    "summary": "A repairer and a treatment operator review different aspects of a simulated handoff.",
+    "ariaLabel": "Valve service and treatment-monitoring handoff",
+    "leftZoneTitle": "Valve repair",
+    "leftSteps": [
+      {
+        "title": "Identify",
+        "detail": "Request the valve model and work order."
+      },
+      {
+        "title": "Review",
+        "detail": "Ask who verifies isolation and device status."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Report unknowns to the designated team."
+      }
+    ],
+    "centerZoneTitle": "Shared record",
+    "upperBridge": {
+      "title": "Turbidity",
+      "line1": "19 of 20 simulated readings are at or below 0.3 NTU.",
+      "line2": "19 ÷ 20 = 95%; reported maximum is 0.5 NTU."
+    },
+    "lowerBridge": {
+      "title": "Unknowns",
+      "line1": "Completeness, instrument status and valve model are unknown.",
+      "line2": "The record proves neither cause nor compliance."
+    },
+    "rightZoneTitle": "Treatment operation",
+    "rightSteps": [
+      {
+        "title": "Read",
+        "detail": "Identify the reported filtration and measurements."
+      },
+      {
+        "title": "Calculate",
+        "detail": "Compute the reported monthly fraction."
+      },
+      {
+        "title": "Review",
+        "detail": "Ask authorized staff to verify relevant requirements."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "Device service and treatment monitoring meet at a handoff; duties vary by facility and employer.",
+    "roleAColumn": "Valve repairer",
+    "roleBColumn": "Treatment operator",
+    "expandButtonLabel": "Show 3 more rows: real work cost, preparation and boundary",
+    "collapseButtonLabel": "Hide 3 rows: real work cost, preparation and boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main output",
+        "roleA": "An assigned device service record and unresolved repair questions.",
+        "roleB": "An operating log, process observation and shift handoff.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Work focus",
+        "roleA": "Valve, actuator, positioner and the device's documented condition.",
+        "roleB": "Treatment process, monitoring results and plant operating status.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Equipment model, work order, isolation status and service history.",
+        "roleB": "Sampling record, operating readings, relevant permit and certification.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "Manufacturer documentation, hand tools and device-specific test equipment.",
+        "roleB": "Turbidity measurements, control displays, operating logs and process records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Employers and work cycle",
+        "roleA": "Industrial and utility service can involve scheduled maintenance or urgent equipment work.",
+        "roleB": "Public or private utilities operate drinking-water and wastewater facilities across shifts; duties vary by plant.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Real work cost",
+        "roleA": "Physical access, specialized equipment, pressure hazards and service deadlines.",
+        "roleB": "Shift coverage, process interruptions, recordkeeping and public-service responsibility.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Preparation",
+        "roleA": "BLS assigns high school or equivalent and moderate-term on-the-job training to 49-9012.",
+        "roleB": "BLS assigns high school or equivalent and long-term on-the-job training to 51-8031.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A paper note does not isolate, test or return a valve to service.",
+        "roleB": "Two reported figures or a partial table cannot prove a facility's compliance.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A valve and turbidity record",
+    "summary": "EPA's Surface Water Treatment Rules turbidity guidance says that for applicable conventional and direct filtration systems, representative combined filter effluent measurements must be at or below 0.3 NTU in at least 95% of measurements taken each month and must not exceed 1 NTU at any time. Applicability, representative sampling, monitoring frequency and state requirements matter. A numerical example alone cannot establish whether a real public water system met every rule.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "The simulated sheet reports 20 monthly measurements: 19 at or below 0.3 NTU and one at 0.5 NTU. Nineteen divided by 20 is 95%; the stated maximum is 0.5 NTU. The plant's actual filtration method, data completeness, instrument status, state requirements, valve position and work authorization are unknown. The paper record cannot establish an actual reading, a failure, safe water or a compliance determination.",
+    "triggerCaveat": "The invented numbers and unspecified device do not establish actual compliance, a fault or safe water.",
+    "rows": [
+      {
+        "stage": "Device review",
+        "roleLabel": "Valve repairer",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated record says a valve awaits review.",
+        "openGaps": "Model, work order and isolation are unknown.",
+        "actionAndApproval": "Ask the authorized team for device and work-order review."
+      },
+      {
+        "stage": "Monitoring review",
+        "roleLabel": "Treatment operator",
+        "tone": "roleB",
+        "verifiedFacts": "Nineteen of 20 reported measurements are at or below 0.3 NTU.",
+        "openGaps": "Instrument status, complete record and relevant permit are unknown.",
+        "actionAndApproval": "Ask for authorized review without declaring compliance."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Review the paper handoff",
+    "recoveryAcceptanceCriteria": "The responsible team checks actual work orders, monitoring and applicable requirements; a paper note does not return equipment to service.",
+    "defenseLayerNote": "Emerson describes a common pneumatic valve positioner receiving a control signal and modulating pressure to an actuator to position a valve stem or shaft. That manufacturer explanation is a device example, not proof that the simulated valve uses a particular model or that its position caused a reading. A repairer can request the model, isolation and work-order details; an operator can ask a designated reviewer to verify the monitoring record and permit context. Lead Morgan Lee approves paper drafts and each writer corrects their own. No site entry, sampling, testing, valve movement, process change or contact is authorized."
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and state operator programs",
+    "summary": "Compare employee wages, supervised training and the facility-specific operator grade.",
+    "salaryHeading": "National employee wages",
+    "salaryBody": "May 2025 OEWS national annual employee wages at the 10th, 25th, median, 75th and 90th percentiles were $45,910, $54,950, $74,340, $97,120 and $112,500 for control and valve installers and repairers, except mechanical door. For water and wastewater treatment plant and system operators they were $39,110, $48,040, $60,020, $74,780 and $91,060. The medians differ by $14,320, while the distributions overlap: the treatment-operator 90th percentile exceeds the repairer 25th percentile. Neither occupation-wide figure predicts an individual offer.\n\nOEWS covers wage-and-salary employees, not self-employed earnings. It excludes overtime premiums, shift differentials, employer benefits and nonproduction bonuses, while including certain production bonuses and commissions. A utility may schedule nights or weekends; an equipment service role may involve travel or callouts. Ask which hours are guaranteed, how overtime and on-call coverage are paid, and whether tools, training and benefits are provided.\n\nBLS assigns high school or equivalent and moderate-term training to the valve occupation, and high school or equivalent and long-term training to water and wastewater operators; actual employers and state programs differ. In an invented five-year example, a paid repair trainee earns $42,000 each year and pays $2,000 in fees, yielding $208,000 gross wages less fees. A plant trainee earns $37,000 in year one and $45,000 in each of four years, paying $3,000 in fees, yielding $214,000 on that limited basis. These are not offers or after-tax income and omit taxes, benefits, living costs, borrowing and wage changes. For same-city, similar-level offers, multiply guaranteed hourly base by guaranteed paid hours and weeks or compare written annual salaries; list variable premiums, benefits and training costs separately.",
+    "certs": [
+      {
+        "name": "Typical education and training",
+        "officialScope": "BLS assigns high school or equivalent and moderate-term on-the-job training to control and valve installers and repairers, except mechanical door; it assigns high school or equivalent and long-term training to water and wastewater treatment operators. Actual vacancies vary.",
+        "workplaceBoundary": "These assignments do not confer plant access or state certification.",
+        "verificationTips": "Ask about paid trainee time, supervision and eligibility.",
+        "officialLinks": [
+          {
+            "label": "BLS education assignments",
+            "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm"
+          }
+        ]
+      },
+      {
+        "name": "California drinking-water operator grades",
+        "officialScope": "California Water Boards publishes grade-specific drinking-water treatment exam and certification requirements. Its November 2024 T1 table lists examination and qualification criteria, including stated education alternatives.",
+        "workplaceBoundary": "Drinking-water treatment and wastewater certifications are distinct; this is not a blanket license for valve repairers.",
+        "verificationTips": "Check the current state table and actual plant grade.",
+        "officialLinks": [
+          {
+            "label": "California treatment exam and certification table",
+            "href": "https://www.waterboards.ca.gov/drinking_water/certlic/occupations/documents/opcert/mqsforexamcert.pdf"
+          }
+        ]
+      },
+      {
+        "name": "New York wastewater operator certification",
+        "officialScope": "New York DEC describes grade-specific wastewater operator certification, including education, training, experience and examination; facility classification affects required grades.",
+        "workplaceBoundary": "This example does not define drinking-water certification or every valve-service assignment.",
+        "verificationTips": "Ask the state about facility type, grade, education and experience.",
+        "officialLinks": [
+          {
+            "label": "New York operator certification program",
+            "href": "https://dec.ny.gov/environmental-protection/water/water-quality/wastewater-treatment-resources/plant-operation/operator-certification"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about the job",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Equipment",
+        "question": "Who verifies isolation and returns a device to service?"
+      },
+      {
+        "label": "Plant",
+        "question": "Which facility type and operator grade apply?"
+      },
+      {
+        "label": "Training",
+        "question": "How are supervised hours and certification paid?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a device and process portfolio",
+    "summary": "Use public material and simulated records; do not access, test or operate a plant.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Valve service",
+        "badge": "Device",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET control and valve installer Tasks. Build a three-row task-to-work-order chart with the device, source and reviewer question for each; use invented devices and authorize no repair."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read Emerson’s valve positioner explanation. Draw a paper block diagram labeling control signal, positioner, actuator pressure and valve position; cite the source and check that no specific plant model or actual fault is assumed. If the linked page does not load, use this source note: Emerson describes a common pneumatic positioner receiving a pneumatic control signal, adjusting air supplied to the actuator, and relating stem or shaft position to that signal; position feedback is used. Treat the drawing as a conceptual paper diagram, not plant instructions."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read OSHA control of hazardous energy 1910.147 overview. Prepare a paper authorization-and-unknowns card for a simulated equipment service, identifying the employer procedure and isolation owner as questions. Do not isolate, test or operate equipment."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California Water Boards drinking-water treatment grade table and New York DEC wastewater operator certification page. Write a scope comparison distinguishing a plant operator program from an employer’s device-service authorization; cite both and ask one question per state."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Water treatment",
+        "badge": "Process",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET water and wastewater operator Tasks. Map three process tasks to a record, reviewer and unknown in a paper table; label the facility invented and do not claim to operate it."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read EPA turbidity guidance printed page 9 / PDF page 20. Make a source card distinguishing monthly percentage, maximum and filtration applicability. Include a question about state requirements; do not decide a real system’s compliance."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read EPA’s municipal wastewater primer, Secondary Treatment and Suspended Growth Processes. Draw an invented aeration basin, secondary clarifier and return-sludge flow; prepare a paper shift note with the process object, observation, time, unknown and reviewer. Do not assign a real operating limit or change equipment."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California Water Boards drinking-water treatment grade table and New York DEC wastewater operator certification page. Create a two-state grade-and-eligibility question chart with one cited fact and one unknown per state; check that wastewater and drinking-water rules are not interchanged."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare device and process work",
+    "summary": "A valve-service employee may learn device models, drawings, pressure and energy controls, tools and employer work-order procedures. A certificate or a technical course does not itself permit access to a plant or release stored energy. Ask which devices a new hire can inspect under supervision, who verifies isolation and who authorizes return to service. Manufacturer guidance applies to the specified equipment and must be used with the employer's procedures.\n\nWater and wastewater operation can involve supervised learning, monitoring and state certification tied to the kind and grade of system. BLS describes high school or equivalent as typical entry education and long-term on-the-job training for the detailed occupation. A drinking-water operator program and a wastewater program can have different grades, examinations and experience requirements. Ask whether a trainee earns wages while building qualifying experience and who reviews operational records.\n\nCalifornia's State Water Resources Control Board publishes drinking-water treatment operator requirements by grade. Its November 2024 table lists the T1 examination and certification criteria, with alternatives noted for some education requirements. New York's Department of Environmental Conservation describes wastewater operator certification by grade, with education, experience, training and examination requirements; facility classification affects required operator grades. These are distinct drinking-water and wastewater examples, not a single national certification or an automatic personal license for valve repairers.\n\nBefore purchasing a course, identify the facility type, state, grade and actual job. Ask the state authority and employer how training, examination and supervised experience fit the position. A paper review of a public standard is not a certificate, an operating record or permission to alter a water process.\n\nAt a drinking-water plant, an operator can track filter performance and refer a monitoring question to an authorized supervisor. A valve repairer may be asked to examine a specific control device under a work order. EPA's combined-filter-effluent standard concerns a defined filtration context; a device record does not automatically explain a turbidity change. The handoff should identify the model, reported condition, relevant operating record and who owns each decision.\n\nAt a municipal wastewater facility using activated sludge, an operator follows the aeration basin and secondary clarifier, where solids separate and some sludge returns to the biological process. EPA's municipal wastewater primer describes this process; it is one configuration, not every plant. A shift record can identify the basin, observed condition, time and missing measurement, then pass that record to the designated operator for review against the plant's procedures and permit. The incoming operator needs the unresolved observation and equipment status, not a guessed setting. Valve service may belong to authorized maintenance staff or an outside specialist. The drinking-water turbidity figures here are not a wastewater permit limit.\n\nIn industrial process maintenance, a repairer may receive a work order for a control valve, actuator or regulator outside the water sector. The service chain starts with identifying the device and reported symptom in the equipment record, checking the model-specific documentation, and coordinating an authorized service window with the operating team. The repairer documents the assigned inspection or repair and unresolved findings for the designated reviewer; the operating team retains its own return-to-service decision. OSHA's hazardous-energy standard covers qualifying servicing where unexpected energization or stored energy could injure a worker, with defined exceptions. Follow the employer's procedure and authorized personnel, rather than treating a paper checklist as proof of isolation. Emerson's positioner explanation separates a control signal from actuator pressure; it cannot diagnose an unseen device or authorize movement.\n\nValve repair can involve physical work, site travel, machinery and emergency service. Plant operation may involve shift coverage, outdoor work, water-quality records, equipment and responsibilities for a continuous process. Both require attention to hazards and written handoffs. Ask about protective equipment, confined spaces, paid callouts, physical demands and the actual training and supervision rather than assuming a position is mostly desk work.\n\nFor a repair role, ask which valve types, actuator technologies and manufacturers are used and how a new technician is supervised. Who isolates equipment and signs off on the work order? For a plant role, ask whether the facility is drinking water or wastewater, what operator grade is required, how shifts are covered and how the employer supports certification. Who reviews monitoring records and authorizes a process change?\n\nCompare same-area offers at similar levels using written base rates and guaranteed paid hours. List overtime, on-call premiums, benefits, travel and exam fees separately. Ask whether trainees can contribute to supervised device records or reviewed operating logs and how completed work and certification affect grade or advancement. If a role is limited to repetitive checks, ask what supervised core work and training are available rather than assuming a fixed salary ceiling.",
+    "skillsHeading": "Skills",
+    "conditionsHeading": "Conditions",
+    "defaultInterviewQuestions": [
+      "Who authorizes device service and reviews plant monitoring?"
+    ],
+    "crossTrackNote": "A paper record does not authorize service or establish water safety.",
+    "offlinePrintHint": "Bring these questions to an employer.",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Device",
+        "summary": "Identify model, actuator and work-order unknowns.",
+        "interviewQuestions": [
+          "Who verifies isolation?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Monitoring",
+        "summary": "Read the process record and scope.",
+        "interviewQuestions": [
+          "Who reviews the data?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Positioner",
+        "summary": "Distinguish a control signal from actuator pressure.",
+        "interviewQuestions": [
+          "Which model is used?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Handoff",
+        "summary": "Separate a reported figure from a compliance decision.",
+        "interviewQuestions": [
+          "Who authorizes changes?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Travel",
+        "summary": "Ask about site and emergency service.",
+        "interviewQuestions": [
+          "Are callouts paid?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Shifts",
+        "summary": "Ask about plant coverage.",
+        "interviewQuestions": [
+          "How are nights paid?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Safety",
+        "summary": "Ask about isolation and supervision.",
+        "interviewQuestions": [
+          "Who supplies equipment?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Credentials",
+        "summary": "Ask about facility and grade.",
+        "interviewQuestions": [
+          "Is training paid?"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a valve and turbidity handoff",
+    "summary": "Read EPA's Surface Water Treatment Rules turbidity guidance for conventional/direct filtration, printed page 9, and Emerson's valve-positioner explanation, plus the O*NET tasks for your selected role. Choose one track and spend about five minutes on paper. These sources have different scopes and do not authorize field work.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "EPA turbidity guidance",
+        "href": "https://www.epa.gov/sites/default/files/2020-06/documents/swtr_turbidity_gm_final_508.pdf#page=20",
+        "note": "Printed page 9 / PDF page 20; conventional/direct filtration."
+      },
+      {
+        "label": "Emerson valve positioners",
+        "href": "https://www.emerson.com/en/final-control/catalog/products-and-software/valve-actuator-regulator-instrumentation/valve-positioners",
+        "note": "Common pneumatic positioner: a control signal changes the air supply to the actuator, with valve stem or shaft position feedback. Use this source note if the page does not load."
+      },
+      {
+        "label": "Valve repairer tasks",
+        "href": "https://www.onetonline.org/link/details/49-9012.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Water and wastewater operator tasks",
+        "href": "https://www.onetonline.org/link/details/51-8031.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "A simulated conventional-filtration record reports 20 combined-filter-effluent measurements: 19 at or below 0.3 NTU and one at 0.5 NTU. A valve is awaiting review, but its model, position, work order, measurement completeness, instrument status and approval are unknown. Lee approves paper drafts and each writer corrects their own. No site entry, sampling, testing, valve movement, process change or contact is authorized.",
+    "taskA": {
+      "title": "Track A · Device note",
+      "instruction": "Write Lee a valve-repair note citing Emerson and a role task. Calculate the reported fraction and percentage, identify two unknowns and ask for device and work-order review. Explain why a positioner description does not prove this valve caused the reading or authorize movement."
+    },
+    "taskB": {
+      "title": "Track B · Process note",
+      "instruction": "Write Lee a treatment-operator note citing EPA and a role task. Calculate the reported fraction and percentage, identify two unknowns and request authorized review of monitoring completeness and applicability. Explain why a partial simulated record cannot establish actual compliance or safe water."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common and your chosen track checks.",
+    "rubricItems": [
+      "Common: Address Lee, calculate 19/20 = 95%, identify two unknowns and remain paper-only.",
+      "Common: Lee approves paper drafts and each writer corrects their own. No site entry, sampling, testing, valve movement, process change or contact is authorized.",
+      "Track A: Cite Emerson and the role task, request device/work-order review and avoid inferring a cause or authorizing movement.",
+      "Track B: Cite EPA and the role task, request monitoring/applicability review and avoid claiming actual compliance or safe water."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Lee, Emerson explains how a common pneumatic positioner changes actuator pressure in response to a control signal; O*NET describes repairing control valves. Nineteen of 20 reported readings is 95%, with a reported maximum of 0.5 NTU. The valve model and work order are unknown. Please have the authorized team review the device record and work order; this generic description cannot identify the cause or authorize valve movement. You approve this draft and I correct it. No site entry, sampling, testing, valve movement, process change or contact is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Lee, EPA describes the applicable conventional/direct-filtration combined-effluent threshold; O*NET describes monitoring treatment processes. Nineteen of 20 reported readings is 95%, and the stated maximum is 0.5 NTU. Monitoring completeness and instrument status are unknown. Please request authorized review of the record and applicable requirements; this simulation does not establish actual compliance or safe water. You approve this draft and I correct it. No site entry, sampling, testing, valve movement, process change or contact is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Valve Repairers",
+        "href": "/en/career/jobs/control-and-valve-installers-and-repairers-except-mechanical-door"
+      },
+      {
+        "label": "Water Treatment Operators",
+        "href": "/en/career/jobs/water-and-wastewater-treatment-plant-and-system-operators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation pays more nationally?",
+      "answer": "May 2025 OEWS employee medians were $74,340 for control and valve installers and repairers, except mechanical door, and $60,020 for water and wastewater treatment operators. The $14,320 difference compares overlapping national distributions, not individual offers."
+    },
+    {
+      "id": "2",
+      "question": "Are these starting wages?",
+      "answer": "No. OEWS percentiles include workers at different experience levels and employers. Ask about the actual trainee rate, guaranteed hours and paid certification."
+    },
+    {
+      "id": "3",
+      "question": "Do the figures include overtime and benefits?",
+      "answer": "OEWS excludes overtime premiums, shift differentials, employer benefits, nonproduction bonuses and self-employed earnings; certain production bonuses and commissions are included. Compare callouts, benefits, tools and travel separately."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare pay structure and advancement?",
+      "answer": "Compare same-city similar-level offers by guaranteed hourly base and paid hours or written salary; list variable shift and on-call premiums, overtime, benefits and exam costs separately. Ask whether supervised work orders or operating logs count toward grade and how experience or a state certificate affects progression. If a role starts with repetitive checks, ask how supervised core work is assigned rather than assuming a wage ceiling."
+    },
+    {
+      "id": "5",
+      "question": "Can a treatment operator repair a valve?",
+      "answer": "An operator may perform routine maintenance, but assignments, training and authorization vary. Ask the employer who isolates the device, verifies the work and returns it to service."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace these jobs in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize a document in its chat pane, according to Microsoft; access depends on the license and organization settings. A worker could use a summary as a draft index to a written work order, then compare it with the original device and process records. NIST warns generated content and citations can be false. Qualified people must verify the records and authority: a summary is not an inspection, a plant action or a forecast that either occupation will disappear."
+    },
+    {
+      "id": "7",
+      "question": "Which role fits me?",
+      "answer": "Compare device diagnosis and service with monitoring a treatment process and maintaining operating records. Ask about shifts, site travel, paid training and the actual authority in each role."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "official",
+      "title": "Occupational, technical and state sources",
+      "links": [
+        {
+          "label": "Valve repairer tasks",
+          "href": "https://www.onetonline.org/link/details/49-9012.00"
+        },
+        {
+          "label": "Water and wastewater operator tasks",
+          "href": "https://www.onetonline.org/link/details/51-8031.00"
+        },
+        {
+          "label": "Valve wages",
+          "href": "https://www.onetonline.org/link/localwages/49-9012.00"
+        },
+        {
+          "label": "Treatment operator wages",
+          "href": "https://www.onetonline.org/link/localwages/51-8031.00"
+        },
+        {
+          "label": "EPA turbidity guidance",
+          "href": "https://www.epa.gov/sites/default/files/2020-06/documents/swtr_turbidity_gm_final_508.pdf#page=20"
+        },
+        {
+          "label": "EPA municipal wastewater primer",
+          "href": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=20017KBE.txt"
+        },
+        {
+          "label": "OSHA hazardous energy standard",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147"
+        },
+        {
+          "label": "Emerson valve positioners",
+          "href": "https://www.emerson.com/en/final-control/catalog/products-and-software/valve-actuator-regulator-instrumentation/valve-positioners"
+        },
+        {
+          "label": "California operator grades",
+          "href": "https://www.waterboards.ca.gov/drinking_water/certlic/occupations/documents/opcert/mqsforexamcert.pdf"
+        },
+        {
+          "label": "New York wastewater operator certification",
+          "href": "https://dec.ny.gov/environmental-protection/water/water-quality/wastewater-treatment-resources/plant-operation/operator-certification"
+        },
+        {
+          "label": "BLS education assignments",
+          "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm"
+        },
+        {
+          "label": "BLS water operators",
+          "href": "https://www.bls.gov/ooh/production/water-and-wastewater-treatment-plant-and-system-operators.htm"
+        },
+        {
+          "label": "OSHA hazardous energy",
+          "href": "https://www.osha.gov/control-hazardous-energy"
+        },
+        {
+          "label": "BLS OEWS notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "NIST generative AI profile",
+          "href": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+        },
+        {
+          "label": "Microsoft: summarize a document with Copilot in Word",
+          "href": "https://support.microsoft.com/en-us/word/copilot/create-a-summary-of-your-document-with-copilot-in-word"
+        }
+      ]
+    }
+  ]
+}

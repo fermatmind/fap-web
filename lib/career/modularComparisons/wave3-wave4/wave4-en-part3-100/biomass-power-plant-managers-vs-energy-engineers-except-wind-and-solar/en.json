@@ -1,0 +1,663 @@
+{
+  "pairId": "biomass-power-plant-managers-vs-energy-engineers-except-wind-and-solar",
+  "locale": "en",
+  "title": "Biomass Power Plant Manager vs. Energy Engineer: Coordinate a Plant or Analyze Its Energy?",
+  "shortTitle": "Biomass Plant Manager vs. Energy Engineer",
+  "description": "Compare biomass plant management with energy engineering, including duties, U.S. wage context, professional licensing and a paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A plant has six boiler test records, but the figures alone do not explain the differences between them. Would you rather coordinate the people and records needed for a review, or analyze the measurements and their limits? A biomass power plant manager coordinates operations, maintenance, staff and plant priorities. An energy engineer analyzes energy systems and prepares calculations or proposals for review. The job title alone does not determine approval or operating authority. Energy engineers also work on building HVAC, lighting, energy audits and energy procurement; their assignments need not involve a biomass plant.",
+    "roleA": {
+      "badgeTitle": "Biomass power plant manager",
+      "riasecLabel": "Holland CRE",
+      "aliases": "Biomass power plant manager; plant manager; operations manager",
+      "keywords": "Staffing, maintenance coordination, fuel supply, plant records, budget and compliance"
+    },
+    "roleB": {
+      "badgeTitle": "Energy engineer",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Energy engineer; energy efficiency engineer",
+      "keywords": "Energy analysis, system modeling, calculations, metering boundaries and technical review"
+    },
+    "interviewBoundaryTitle": "Find out who owns each decision",
+    "interviewBoundaryQuestions": [
+      "Which staff, operating records and maintenance priorities would the plant manager coordinate, and who makes the final operating decision?",
+      "Which energy calculations or design proposals would the engineer prepare, and who reviews or seals the work when required?"
+    ],
+    "riasecBoundaryNote": "These occupational interest labels are prompts for exploration. They do not establish a person's competence, licensing eligibility or likelihood of success."
+  },
+  "topology": {
+    "title": "One energy question, two connected contributions",
+    "summary": "A plant manager and an energy engineer may use the same operating record while producing different deliverables. An analysis and a coordination plan are inputs to review, not automatic approval to change equipment.",
+    "ariaLabel": "Three plant management steps and three energy engineering steps connected by a shared plant record",
+    "leftZoneTitle": "Plant management",
+    "leftSteps": [
+      {
+        "title": "Frame the plant question",
+        "detail": "Identify the affected unit, reporting period and people responsible for the relevant records. A question about test results is different from an instruction to change production or equipment."
+      },
+      {
+        "title": "Coordinate information and resources",
+        "detail": "Bring shift logs, fuel information, maintenance records and technical reviewers together. Identify who can supply missing context and how a review fits with staffing and other plant priorities."
+      },
+      {
+        "title": "Track the handoff",
+        "detail": "Record open questions, the intended reviewer and a follow-up date. The actual organization determines the people authorized to approve and carry out any subsequent work."
+      }
+    ],
+    "centerZoneTitle": "Shared plant record",
+    "upperBridge": {
+      "title": "Information passed",
+      "line1": "Test period, fuel condition, heat input and steam flow",
+      "line2": "Source, units and limits travel with the figures"
+    },
+    "lowerBridge": {
+      "title": "Questions returned",
+      "line1": "Missing measurements, comparability and review ownership",
+      "line2": "A paper calculation is not an operating approval"
+    },
+    "rightZoneTitle": "Energy engineering",
+    "rightSteps": [
+      {
+        "title": "Define the analysis",
+        "detail": "Identify the system boundary, period, measurement units and question. A boiler's steam flow is a mass-flow measure; by itself it is not a complete measure of useful energy output or efficiency. In a commercial building, for example, the question might concern HVAC or lighting energy use; at another employer it may concern energy purchasing or a retrofit."
+      },
+      {
+        "title": "Check the evidence",
+        "detail": "Reproduce calculations, compare the conditions behind the readings and list missing inputs. An energy model or spreadsheet can organize evidence, but its conclusions depend on the data and assumptions supplied. A building audit may use utility bills, sub-metering and site observations to prepare an energy-use baseline and document savings opportunities."
+      },
+      {
+        "title": "Present for technical review",
+        "detail": "Document the calculation, assumptions and limitations in a reviewable note. A proposed design or analysis goes to the person with the appropriate professional responsibility for that assignment."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the titles",
+    "summary": "The manager owns coordination across plant functions; the engineer focuses on technical analysis and proposals. A particular employer may combine responsibilities or divide them among several people.",
+    "roleAColumn": "Biomass power plant manager",
+    "roleBColumn": "Energy engineer",
+    "expandButtonLabel": "Show 4 more rows: entry, conditions, pay and handoff",
+    "collapseButtonLabel": "Hide 4 rows: entry, conditions, pay and handoff",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "A plant operating plan, staffing or maintenance schedule, performance review or coordination record that connects people, resources and responsibilities.",
+        "roleB": "An energy analysis, calculation, model or technical proposal that explains its boundary, data, assumptions and review needs. Depending on the assignment, this might be a building energy audit, a lighting or HVAC retrofit analysis, or an energy procurement review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "question",
+        "dimension": "First question",
+        "roleA": "Which people, records, deadlines and resources must be brought together before the plant can review this issue?",
+        "roleB": "What is being measured, over what period and system boundary, and do the data support the proposed comparison?",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and working materials",
+        "roleA": "Shift logs, maintenance work orders, fuel-supply records, staffing schedules, budgets and emissions reports support a plant review. Actual systems and access depend on the employer.",
+        "roleB": "Metering records, spreadsheets, system models, engineering calculations and equipment specifications can support an energy analysis. The choice of model and inputs depends on the assignment. O*NET also describes energy bills, sub-metering and architectural, mechanical or electrical plans as inputs for audit and design review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Review and signoff",
+        "roleA": "Coordinates operating and maintenance priorities within delegated authority. A manager's title does not itself confer a professional engineering license or permission to perform every plant task.",
+        "roleB": "Prepares or reviews technical work within assigned responsibility. State law, supervision, the work and any exception determine whether professional engineering licensure or a seal is required.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and transition",
+        "roleA": "Compare the employer's expectations for plant operations, staff leadership, safety coordination and budgets. Plant experience can support a transition but does not automatically satisfy every opening.",
+        "roleB": "Compare the employer's engineering education, analysis and experience requirements with the actual assignment and any professional licensing path. An engineering degree is not itself a professional license.",
+        "defaultVisible": false
+      },
+      {
+        "id": "conditions",
+        "dimension": "Environment and tradeoffs",
+        "roleA": "Staffing gaps, maintenance priorities, fuel delivery and reporting deadlines can compete for attention. Ask about on-call coverage, site presence and the support available to the manager.",
+        "roleB": "An analysis may require repeated revisions, incomplete data and communication with site staff. Ask about site travel, time at a computer, supervision and deadlines before accepting a role. Buildings, construction and industrial facilities can pose different data-access and travel demands; ask which settings the employer actually serves.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay",
+        "dimension": "Pay context",
+        "roleA": "The May 2025 national median of $126,060 belongs to the broader Industrial Production Managers employee group, not biomass power plant managers alone.",
+        "roleB": "The $122,930 median belongs to Engineers, All Other, a broad employee group containing engineering work beyond this energy specialty.",
+        "defaultVisible": false
+      },
+      {
+        "id": "handoff",
+        "dimension": "When evidence is incomplete",
+        "roleA": "Identify the record owners and coordinate a review without treating a schedule or meeting as a completed technical decision.",
+        "roleB": "State the calculation, assumptions and missing inputs without turning a difference in reported values into a diagnosis or operating instruction.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "Pay, preparation and professional authority",
+    "summary": "National wage distributions, individual offers and professional licensing rules answer different questions. Compare all three before choosing a path.",
+    "salaryHeading": "Read the wage distributions and preparation costs",
+    "salaryBody": "The two broad national wage distributions overlap: the 75th percentile for Engineers, All Other exceeds the median for Industrial Production Managers, and the management group's 25th percentile exceeds the engineering group's 25th. O*NET maps the two specialties to these wider groups; neither series isolates biomass plant managers or energy engineers. In May 2025, the annual 10th, 25th, 50th, 75th and 90th percentiles were $78,000, $98,160, $126,060, $161,880 and $205,520 for Industrial Production Managers. For Engineers, All Other they were $66,810, $90,970, $122,930, $158,090 and $189,950. These estimates cover wage-and-salary employees; percentiles are not experience levels. OEWS excludes overtime premium pay and employer benefit costs. Subtracting the medians does not establish a pay difference between comparable biomass and energy jobs.\n\nA plant management offer may quote annual base salary, a conditional bonus or on-call terms; an engineering offer may quote base salary with project travel or other compensation. These are possible components, not promises that either offer includes them. Employers can assess responsibility for staff, equipment, technical review or licensed work when setting a grade. Ask which factors actually affect the position's pay band and review, and distinguish guaranteed pay from discretionary or performance-based amounts. A NAES posting for a senior biomass plant manager in Altavista, Virginia, lists $150,000–$209,000 annual base and eligibility for a performance bonus. It requests extensive leadership experience; this is one job sample, not an energy engineer offer or a specialty-wide average.\n\nCompare written offers in the same market and at similar responsibility levels: record guaranteed base, expected annual hours, overtime or on-call terms, travel costs, bonus conditions and benefits. For preparation, add net tuition after grants, borrowing and interest, time out of paid work, paid plant experience and any employer-supported training. An engineering degree route can incur costs before full-time earnings; a route toward management may involve years of paid operating experience before a management opening. Neither is guaranteed. A five-year cash-flow comparison needs your own costs, timeline and credible pay assumptions; the national wage tables cannot calculate it for you.",
+    "certs": [
+      {
+        "name": "U.S. professional engineering pathway",
+        "officialScope": "NCEES describes engineering education, qualifying professional experience, and FE and PE examinations as elements of a common licensure pathway. Individual jurisdictions determine their own requirements and alternative routes.",
+        "workplaceBoundary": "An engineering degree or FE result is not itself a professional engineer license or authority to seal a document. The work, jurisdiction and statutory exceptions determine when licensure is required.",
+        "verificationTips": "Check the relevant state board for accepted education, experience, examinations and exceptions before selecting a preparation route.",
+        "officialLinks": [
+          {
+            "label": "NCEES engineering licensure",
+            "href": "https://ncees.org/licensure/"
+          }
+        ]
+      },
+      {
+        "name": "Massachusetts professional engineering",
+        "officialScope": "Massachusetts professional practice rules state that engineering work is performed by a professional engineer or under a professional engineer's direct charge and supervision, unless a statutory exemption applies. The rules distinguish this professional practice from operating, maintaining or installing machinery and equipment.",
+        "workplaceBoundary": "An energy engineer's title or degree does not automatically confer a PE license or authority to seal a document. Plant operating duties and professional engineering work must be assessed under their own rules.",
+        "verificationTips": "Identify the actual engineering work, responsible professional, document and any claimed exemption; check the current rules with the state board.",
+        "officialLinks": [
+          {
+            "label": "Massachusetts professional practice rules",
+            "href": "https://www.mass.gov/doc/250-cmr-5-professional-practice/download"
+          }
+        ]
+      },
+      {
+        "name": "Maine professional engineering and exceptions",
+        "officialScope": "Maine requires a person practicing or offering professional engineering to be licensed or exempt. Its statute lists specific exceptions, including certain employees or subordinates of a licensee where their practice does not include responsible charge or design or supervision by that employee.",
+        "workplaceBoundary": "An exception depends on the actual facts and its statutory conditions. A plant title, employer or spreadsheet does not by itself establish that the work is exempt or that the worker may take responsible charge.",
+        "verificationTips": "Describe the work and responsibility to the Maine board, and check the relevant exemption and project requirements before relying on an exception.",
+        "officialLinks": [
+          {
+            "label": "Maine engineering licensure required",
+            "href": "https://legislature.maine.gov/statutes/32/title32sec1351.html"
+          },
+          {
+            "label": "Maine engineering exemptions",
+            "href": "https://legislature.maine.gov/statutes/32/title32sec1255.html"
+          }
+        ]
+      },
+      {
+        "name": "Boiler credentials and facility air permits",
+        "officialScope": "Massachusetts and Maine have separate individual boiler or steam-plant licensing rules. EPA describes Title V air operating permits for major sources and certain other sources.",
+        "workplaceBoundary": "A professional engineering license, an individual boiler credential and a facility air permit have different purposes. None automatically substitutes for the others, and the plant's facts determine which requirements apply.",
+        "verificationTips": "Check the individual's duties and equipment with the relevant state program, and identify the facility's permitting authority and permit conditions separately.",
+        "officialLinks": [
+          {
+            "label": "Massachusetts fireman and engineer licenses",
+            "href": "https://www.mass.gov/how-to/apply-for-fireman-and-engineer-licenses"
+          },
+          {
+            "label": "Maine boiler operators and stationary steam engineers",
+            "href": "https://legislature.maine.gov/statutes/32/title32sec15109.html"
+          },
+          {
+            "label": "EPA Title V applicability",
+            "href": "https://www.epa.gov/title-v-operating-permits/who-has-obtain-title-v-permit"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions to take to an employer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Plant scope",
+        "question": "Which operating records, maintenance teams and staff schedules would the manager coordinate?"
+      },
+      {
+        "label": "Engineering scope",
+        "question": "Which calculations, models or proposals would the engineer prepare, and who reviews or seals them when required?"
+      },
+      {
+        "label": "Pay and hours",
+        "question": "What are the guaranteed base pay, expected hours, travel or on-call terms, bonus conditions and benefits?"
+      },
+      {
+        "label": "Preparation",
+        "question": "Which education, experience and licenses are required on entry, and what training or supervision does the employer provide?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: one boiler record, two reviews",
+    "summary": "Choose one track and use the historical report or the offline facts below. This is paper analysis only: do not operate equipment, contact a facility, diagnose a condition or authorize a decision.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public report: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Offline facts: ",
+    "factSummarySegments": [
+      {
+        "text": "EPA's April 2008 Rapids Energy Center report, Table 2-2 on printed page 2-5 and PDF page 22, lists six Boiler 5 test periods. Baseline 1–3 were coal-only tests on March 28, 2007; Cofire 1–3 were blended-fuel tests on March 29."
+      },
+      {
+        "text": "Baseline 1, 2 and 3 heat input was 296.6, 304.1 and 295.7 MMBtu/h; steam flow was 153.6, 157.3 and 154.2 Klb/h. Cofire 1, 2 and 3 heat input was 293.5, 285.2 and 285.6 MMBtu/h; steam flow was 159.2, 153.7 and 153.9 Klb/h."
+      },
+      {
+        "text": "The report's summary table gives different cofire heat-input figures. Use Table 2-2 consistently. Steam flow alone is not boiler efficiency, and the test rows do not identify an actual decision-maker."
+      }
+    ],
+    "publicLinks": [
+      {
+        "label": "EPA Rapids Energy report, Table 2-2",
+        "href": "https://nepis.epa.gov/Exe/ZyPDF.cgi/P100CGGF.PDF?Dockey=P100CGGF.PDF#page=22",
+        "note": "April 2008 report, printed page 2-5. The offline card reproduces the six rows used here."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: management handoff",
+      "instruction": "Index Baseline 2 and Cofire 2 with their dates, heat input and steam flow. Name two kinds of records or people to identify for a review and one decision the table cannot authorize."
+    },
+    "taskB": {
+      "title": "Track B: engineering comparison",
+      "instruction": "Calculate Cofire 1 minus Baseline 1 for heat input and steam flow. Keep the test labels and units, and identify one missing input or question needed to assess efficiency."
+    },
+    "rubricTitle": "Check your selected track",
+    "rubricHeading": "Two common checks and two track checks",
+    "rubricPassRule": "Choose one track and meet both common checks plus both checks for that track.",
+    "rubricItems": [
+      "Common: preserve the relevant test labels, dates and original units.",
+      "Common: state a limitation without inventing a cause or authorization.",
+      "Track A: index both requested rows with their dates and values.",
+      "Track A: identify two review inputs and one decision the table cannot authorize.",
+      "Track B: calculate both Cofire 1 minus Baseline 1 changes accurately.",
+      "Track B: identify a missing input or question needed for an efficiency assessment."
+    ],
+    "sampleAnswerALabel": "Management example: ",
+    "sampleAnswerA": "Baseline 2, March 28, 2007: heat input 304.1 MMBtu/h and steam flow 157.3 Klb/h. Cofire 2, March 29: heat input 285.2 MMBtu/h and steam flow 153.7 Klb/h. For a paper review I would identify the test-record owner and the person responsible for the related operating logs, then ask what context each can supply. The two historical tests used different fuels; the rows alone do not establish a cause. They cannot authorize an equipment change, restart or permit decision.",
+    "sampleAnswerBLabel": "Engineering example: ",
+    "sampleAnswerB": "Baseline 1 was on March 28 and Cofire 1 on March 29, 2007. Heat input changed by 293.5 − 296.6 = −3.1 MMBtu/h; steam flow changed by 159.2 − 153.6 = +5.6 Klb/h. The tests used different fuels, and steam mass flow alone does not provide the steam energy output needed to calculate efficiency. I would ask for the relevant steam conditions and additional inputs used in the report's efficiency method before making that assessment. These two rows do not establish a cause or authorize a change."
+  },
+  "incident": {
+    "title": "A historical test record reaches two desks",
+    "summary": "The EPA report supplies historical facts. The assignments below illustrate a paper handoff and do not describe an actual decision at Rapids Energy Center.",
+    "triggerLabel": "Historical record: ",
+    "triggerBody": "Table 2-2 records three coal-only tests and three blended-fuel tests, with heat input and steam flow for each period.",
+    "triggerCaveat": "A difference between test rows does not by itself establish a cause, boiler efficiency or an operating limit.",
+    "rows": [
+      {
+        "stage": "Coordinate the review",
+        "roleLabel": "Biomass power plant manager",
+        "tone": "roleA",
+        "verifiedFacts": "The table separates the tests by date and fuel condition.",
+        "openGaps": "It does not identify a present-day plant reviewer, available staff or decision criteria.",
+        "actionAndApproval": "For the paper handoff, identify the test record and operating-log owner to be determined. A planned review is not an operating approval."
+      },
+      {
+        "stage": "Analyze the comparison",
+        "roleLabel": "Energy engineer",
+        "tone": "roleB",
+        "verifiedFacts": "Baseline 1 and Cofire 1 have different reported heat input and steam flow.",
+        "openGaps": "Steam flow alone is not enough to calculate boiler efficiency, and the rows do not explain the difference.",
+        "actionAndApproval": "Document the calculation, units and missing inputs for a responsible technical reviewer. Do not recommend an equipment change from the two rows."
+      },
+      {
+        "stage": "Return the shared record",
+        "roleLabel": "Shared handoff",
+        "tone": "roleA",
+        "verifiedFacts": "Heat input is shown in MMBtu/h and steam flow in Klb/h.",
+        "openGaps": "The public table does not name an authorized approver or provide a current facility procedure.",
+        "actionAndApproval": "Keep the source, calculations and open questions together. Any actual work and decisions remain with the people authorized by the facility."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Paper handoff complete",
+    "recoveryAcceptanceCriteria": "The handoff preserves the correct test IDs, dates and units, identifies missing context and makes no claim that equipment is cleared or a real decision has been approved.",
+    "defenseLayerNote": "The historical report supports the test figures. It does not supply a present-day operating instruction, approval or diagnosis."
+  },
+  "checklist": {
+    "title": "Consider the work and conditions separately",
+    "summary": "Use these prompts to prepare questions. They are not a score, qualification test or hiring recommendation.",
+    "skillsHeading": "Work to explore",
+    "skillsOptions": [
+      {
+        "id": "manager-records",
+        "track": "roleA",
+        "label": "Coordinate plant records",
+        "summary": "You want to connect shift logs, maintenance information and the people who can interpret them without treating a record as a completed decision.",
+        "interviewQuestions": [
+          "Which teams and records does this manager coordinate, and who owns technical review?"
+        ]
+      },
+      {
+        "id": "manager-planning",
+        "track": "roleA",
+        "label": "Organize competing priorities",
+        "summary": "You are interested in connecting staffing, fuel supply, budgets and maintenance needs in a plan that other people can review.",
+        "interviewQuestions": [
+          "How are competing staffing and maintenance priorities reviewed, and what support is available?"
+        ]
+      },
+      {
+        "id": "engineer-boundary",
+        "track": "roleB",
+        "label": "Define a measurement boundary",
+        "summary": "You want to identify the system, reporting period, units and assumptions before comparing energy figures.",
+        "interviewQuestions": [
+          "Which energy systems and measurements would I analyze, and who maintains the underlying data?"
+        ]
+      },
+      {
+        "id": "engineer-review",
+        "track": "roleB",
+        "label": "Document an analysis",
+        "summary": "You are willing to check a calculation, explain its limits and revise it when a reviewer identifies missing evidence.",
+        "interviewQuestions": [
+          "Who reviews my calculations, and when does the work require a licensed professional engineer?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions to consider separately",
+    "conditionsOptions": [
+      {
+        "id": "site",
+        "label": "Site presence and travel",
+        "summary": "Plant management can require on-site coordination, while engineering assignments may combine site visits with analysis. The actual location and travel schedule depend on the opening.",
+        "interviewQuestions": [
+          "How much site presence or travel does this position require?"
+        ]
+      },
+      {
+        "id": "interruptions",
+        "label": "Interruptions and deadlines",
+        "summary": "A manager may need to coordinate staffing and maintenance alongside reporting deadlines; an engineer may face revisions when data or assumptions change.",
+        "interviewQuestions": [
+          "How does the team set priorities when urgent requests compete with planned work?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "label": "Shift and on-call coverage",
+        "summary": "Plant operations can require coverage outside a standard daytime schedule. Ask how the position handles escalations and on-call time.",
+        "interviewQuestions": [
+          "What are the actual shift, on-call and out-of-hours expectations?"
+        ]
+      },
+      {
+        "id": "preparation",
+        "label": "Cost and time to qualify",
+        "summary": "Compare net tuition, borrowing, paid experience, supervision and employer-supported training over the same period.",
+        "interviewQuestions": [
+          "Which qualifications must I bring on entry, and which preparation costs will the employer cover?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would a successful first assignment produce, and who reviews it?",
+      "Which decisions belong to this role and which must be referred to another authorized person?"
+    ],
+    "crossTrackNote": "Plant experience can inform an energy analysis, and engineering knowledge can help a manager understand a technical review. Moving between roles still depends on the target job's requirements, supervision and authority.",
+    "offlinePrintHint": "Save or print these questions and record the employer's answers beside the position description."
+  },
+  "tools": {
+    "title": "Choose a next step for your question",
+    "summary": "Choose the entry that fits your stage. You do not need to complete two assessments in sequence.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Holland 60",
+        "tone": "neutral",
+        "title": "Start with work interests",
+        "description": "Explore activities you may want to investigate further.",
+        "purposeHint": "Useful if you have not chosen a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "Career 94",
+        "tone": "accent",
+        "title": "Consider work conditions",
+        "description": "Explore preferences about work activities and conditions alongside the facts of a position.",
+        "purposeHint": "Useful when work-style conditions are your main question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career comparison",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Put two other occupations side by side to clarify their work and responsibilities.",
+        "purposeHint": "Useful when you already have two alternatives.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Interest worksheet",
+        "tone": "roleB",
+        "title": "Record your questions",
+        "description": "Turn your research into interview questions and next actions.",
+        "purposeHint": "Useful before an interview or further research.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual profiles",
+    "profileLinks": [
+      {
+        "label": "Biomass Power Plant Managers",
+        "href": "/en/career/jobs/biomass-power-plant-managers"
+      },
+      {
+        "label": "Energy Engineers, Except Wind and Solar",
+        "href": "/en/career/jobs/energy-engineers-except-wind-and-solar"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between these roles?",
+      "answer": "A biomass power plant manager coordinates plant operations, maintenance, staff and resources; an energy engineer analyzes energy systems and prepares technical calculations or proposals. Both may use the same records. Ask which deliverable the position owns and who reviews or approves the work. Energy engineers can work on building HVAC, lighting, audits or energy procurement, so this biomass case is one possible context rather than the whole occupation."
+    },
+    {
+      "id": "pay-structure",
+      "question": "Which role pays more, and how should I compare offers?",
+      "answer": "The broader management group has a higher national median, but the distributions overlap and neither isolates these two specialties. A manager's offer may include salary and a conditional bonus; an engineer's may include salary and travel terms. Ask whether the employer uses staff responsibility, technical depth, review duties or a required license in its grade and raise decisions. If a role only copies readings or follows up on records without access to context, feedback or core decisions, ask how it develops real management or analytical responsibility. Compare same-market offers at similar levels using guaranteed base, expected annual hours, overtime or on-call terms, travel, bonus conditions and benefits."
+    },
+    {
+      "id": "education",
+      "question": "How do education and paid experience affect the choice?",
+      "answer": "Compare the cost and timing of each actual route rather than assuming one job title pays back an education automatically. An engineering degree can involve tuition and borrowing before full-time earnings; a prospective manager may accumulate paid plant experience while developing leadership skills. Record grants, net tuition, loan interest, paid training, time out of work and credible offers over the same five years. National wage distributions do not determine an individual's result."
+    },
+    {
+      "id": "license",
+      "question": "Does every energy engineer need a PE license?",
+      "answer": "No single answer follows from the title. Massachusetts regulates engineering work and direct supervision while recognizing statutory exemptions; Maine requires licensure or an exemption and specifies conditions for certain supervised employees. Identify the work, responsibility, document and state before deciding whether a PE is required. A degree, manager title or facility permit does not itself grant authority to seal engineering work. NCEES describes a common pathway through engineering education, qualifying experience and FE and PE examinations, while state boards set their own rules and accepted routes."
+    },
+    {
+      "id": "efficiency",
+      "question": "Does more steam flow prove better boiler efficiency?",
+      "answer": "No. Steam flow is a mass-flow measure, while an efficiency calculation needs an appropriate energy output, energy input and a defined method and boundary. The EPA test table provides heat input and steam flow for historical test periods, but the two figures alone do not establish a cause or a complete efficiency result."
+    },
+    {
+      "id": "ai",
+      "question": "How can AI assist this work in 2026, and where is the boundary?",
+      "answer": "A data assistant can help retrieve or summarize energy information, but people must check source records, units, context and the result before relying on it. In March 2026 ABB described its Energy Management System Copilot as supporting natural-language questions about energy and equipment performance data. That vendor description does not prove adoption at a biomass plant or establish accuracy. It does not replace professional review, plant authority or an actual approval."
+    },
+    {
+      "id": "transition",
+      "question": "Can a plant manager move into energy engineering?",
+      "answer": "Plant experience can provide useful knowledge of equipment and operating records, but a particular engineering position may also require education, analytical experience, supervision or licensure. Compare the target job's requirements with your existing experience and ask which calculations or technical responsibilities you would be expected to develop."
+    },
+    {
+      "id": "permit",
+      "question": "Does a plant air permit give an engineer or manager authority to operate equipment?",
+      "answer": "No. A facility air permit concerns the source and its environmental obligations; professional engineering and individual boiler credentials address different personal responsibilities. EPA's Title V requirements depend on the source, while state licensing rules depend on the work and circumstances. Check each question separately."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation-and-wages",
+      "title": "Occupations and national wage data",
+      "links": [
+        {
+          "label": "O*NET: Biomass Power Plant Managers",
+          "href": "https://www.onetonline.org/link/summary/11-3051.04",
+          "note": "Occupational tasks and management responsibilities."
+        },
+        {
+          "label": "O*NET: Energy Engineers, Except Wind and Solar",
+          "href": "https://www.onetonline.org/link/summary/17-2199.03",
+          "note": "Occupational tasks and energy engineering work."
+        },
+        {
+          "label": "O*NET: Biomass manager national wages",
+          "href": "https://www.onetonline.org/link/localwages/11-3051.04",
+          "note": "May 2025 percentiles for the broader Industrial Production Managers employee group."
+        },
+        {
+          "label": "O*NET: Energy engineer national wages",
+          "href": "https://www.onetonline.org/link/localwages/17-2199.03",
+          "note": "May 2025 percentiles for the broader Engineers, All Other employee group."
+        },
+        {
+          "label": "BLS: OEWS frequently asked questions",
+          "href": "https://www.bls.gov/oes/oes_ques.htm",
+          "note": "Survey concepts and wage coverage."
+        }
+      ]
+    },
+    {
+      "id": "report-and-rules",
+      "title": "Historical report and professional boundaries",
+      "links": [
+        {
+          "label": "EPA: Rapids Energy Center biomass co-firing evaluation",
+          "href": "https://nepis.epa.gov/Exe/ZyPDF.cgi/P100CGGF.PDF?Dockey=P100CGGF.PDF#page=22",
+          "note": "April 2008 report, Table 2-2, printed page 2-5. Table S-1 reports different cofire heat-input figures; do not combine the tables."
+        },
+        {
+          "label": "Massachusetts professional practice rules",
+          "href": "https://www.mass.gov/doc/250-cmr-5-professional-practice/download",
+          "note": "Engineering practice, supervision, seals and the scope of the regulation."
+        },
+        {
+          "label": "Maine engineering licensure required",
+          "href": "https://legislature.maine.gov/statutes/32/title32sec1351.html",
+          "note": "Professional engineering licensure or exemption."
+        },
+        {
+          "label": "Maine engineering exemptions",
+          "href": "https://legislature.maine.gov/statutes/32/title32sec1255.html",
+          "note": "Specified exemptions and their conditions."
+        },
+        {
+          "label": "Massachusetts fireman and engineer licenses",
+          "href": "https://www.mass.gov/how-to/apply-for-fireman-and-engineer-licenses",
+          "note": "Individual boiler and steam-plant license classes."
+        },
+        {
+          "label": "Maine boiler operators and stationary steam engineers",
+          "href": "https://legislature.maine.gov/statutes/32/title32sec15109.html",
+          "note": "Individual boiler licensing, grades and statutory exceptions."
+        },
+        {
+          "label": "EPA: Who has to obtain a Title V permit?",
+          "href": "https://www.epa.gov/title-v-operating-permits/who-has-obtain-title-v-permit",
+          "note": "Facility air-permit scope and major-source context."
+        },
+        {
+          "label": "NCEES engineering licensure",
+          "href": "https://ncees.org/licensure/",
+          "note": "General U.S. education, experience and examination pathway; jurisdictional requirements vary."
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "title": "Software workflow reference",
+      "links": [
+        {
+          "label": "ABB: Generative AI in its Energy Management System",
+          "href": "https://new.abb.com/news/detail/134577/abb-adds-generative-ai-capabilities-to-abb-ability-energy-management-system-to-accelerate-operational-insights",
+          "note": "March 30, 2026 vendor description of EMS Copilot; not evidence of adoption at a particular biomass facility."
+        }
+      ]
+    },
+    {
+      "id": "employer",
+      "title": "Public employer example",
+      "links": [
+        {
+          "label": "NAES: Altavista Biomass Plant Manager",
+          "href": "https://recruiting2.ultipro.com/NAE1000NAES/JobBoard/f858dd65-f751-41a6-add7-7b877e9b6076/OpportunityDetail?opportunityId=ba153d51-88d2-4a9d-a3ce-3c122c68b0c4",
+          "note": "Virginia senior management salary range, experience and bonus eligibility; vacancy status can change."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a paper portfolio from public energy records",
+    "summary": "Choose one track and make four different paper deliverables using public material. No login, equipment operation, facility contact, diagnosis or approval is required. These documents demonstrate how you organize evidence; they do not confer a license or authorize professional or plant work.",
+    "tracks": [
+      {
+        "id": "manager",
+        "title": "Track A: plant management",
+        "badge": "Plant coordination",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the O*NET biomass power plant manager profile at https://www.onetonline.org/link/summary/11-3051.04 to make a role map with separate areas for operations, maintenance, staff and compliance. Check: include at least one sourced responsibility in each area and distinguish coordination from an actual site's approval authority."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a one-page briefing from EPA's six historical test periods at https://nepis.epa.gov/Exe/ZyPDF.cgi/P100CGGF.PDF?Dockey=P100CGGF.PDF#page=22. List dates, fuel conditions and ranges of heat input and steam flow from Table 2-2. Check: heat input ranges from 285.2 to 304.1 MMBtu/h and steam flow from 153.6 to 159.2 Klb/h; state that the rows alone do not explain the differences."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Make a two-column authority comparison using Maine's engineering exemptions at https://legislature.maine.gov/statutes/32/title32sec1255.html and EPA's Title V page at https://www.epa.gov/title-v-operating-permits/who-has-obtain-title-v-permit. Check: identify the person or source each system concerns, describe one fact needed to assess each and explain why a facility permit does not confer an individual engineering license."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a simulated review agenda using the EPA test table and the O*NET manager profile. List the known historical facts, three categories of information or record owner to identify, and an outstanding question for each. Check: mark all proposed assignments as examples, leave actual names and decision authority unknown, and state that an agenda is not an equipment or permit approval."
+          }
+        ]
+      },
+      {
+        "id": "engineer",
+        "title": "Track B: energy engineering",
+        "badge": "Technical evidence",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make a six-row source table from EPA's historical Table 2-2 at https://nepis.epa.gov/Exe/ZyPDF.cgi/P100CGGF.PDF?Dockey=P100CGGF.PDF#page=22. Include test ID, date, fuel condition, heat input and steam flow. Check: three rows are Baseline and three are Cofire; distinguish MMBtu/h from Klb/h and cite printed page 2-5."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Prepare a measurement-boundary diagram using the EPA report's descriptions of Boiler 5, heat input, steam flow and recorded operating parameters. Check: label at least three different quantities and their units, identify the source and period, and explain why steam mass flow alone is not a complete efficiency calculation. The diagram is a paper description, not a plant design. Offline source card: EPA Table 2-3, printed page 2-6 / PDF page 23, lists steam pressure in psig as a recorded operational parameter. This card does not provide a pressure measurement for any test."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a one-page evidence-quality note using EPA Table 2-2 and section 2.3.1. Offline source card: the April 2008 report says coal feed-rate data were later found invalid, so fuel blend rate was derived from calculated total heat input, measured woody biomass feed rate and measured fuel heating values. Check: identify this as the report’s historical method, do not merge Table 2-2 with Table S-1, and state one question for a technical reviewer without diagnosing equipment. Source: https://nepis.epa.gov/Exe/ZyPDF.cgi/P100CGGF.PDF?Dockey=P100CGGF.PDF#page=23"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a professional-review checklist from NCEES’s U.S. licensure overview at https://ncees.org/licensure/ and Maine’s exemptions at https://legislature.maine.gov/statutes/32/title32sec1255.html. Check: list questions about education, examinations, qualifying experience and responsible charge; distinguish a practice portfolio from a licensed professional’s sealed work. State boards set their own requirements."
+          }
+        ]
+      }
+    ]
+  }
+}

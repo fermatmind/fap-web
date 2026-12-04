@@ -1,0 +1,611 @@
+{
+  "pairId": "occupational-therapy-assistants-vs-recreational-therapists",
+  "locale": "en",
+  "title": "Occupational Therapy Assistants vs. Recreational Therapists: Work, Pay, and Training",
+  "shortTitle": "Occupational Therapy Assistants vs. Recreational Therapists",
+  "description": "Compare occupational therapy assistant and recreational therapist duties, U.S. pay, supervision and training before choosing a healthcare career.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A person recovering from an injury wants to button a shirt and return to a favorite group activity. One professional helps carry out an occupational therapy task and reports how it went; another plans and evaluates recreation-based treatment around participation goals. An occupational therapy assistant (OTA) provides assigned occupational therapy under occupational therapist (OT) supervision. A recreational therapist assesses needs and plans, delivers and evaluates recreation-based treatment within the relevant rules and organization. Both work with people, but they have different plans, training and professional responsibilities.",
+    "roleA": {
+      "badgeTitle": "Occupational therapy assistant",
+      "riasecLabel": "Holland SCR",
+      "aliases": "OTA; certified occupational therapy assistant when credentialed",
+      "keywords": "Daily activities, OT plan, adaptive equipment, observations"
+    },
+    "roleB": {
+      "badgeTitle": "Recreational therapist",
+      "riasecLabel": "Holland SIR",
+      "aliases": "Therapeutic recreation specialist",
+      "keywords": "Recreation assessment, activity planning, participation, evaluation"
+    },
+    "interviewBoundaryTitle": "Find each role’s actual responsibility",
+    "interviewBoundaryQuestions": [
+      "Which activities does the OTA deliver, and how does the OT supervise and review observations?",
+      "Who conducts the recreation assessment and reviews the recreational therapy plan, and what clinical approvals does the facility require?"
+    ],
+    "riasecBoundaryNote": "The labels rank the top three dimensions in FermatMind interestRelease vectors; the separate interest codes are SCR for OTA and SI for recreational therapist. Interests are prompts for exploration, not proof of competence or permission to practice."
+  },
+  "topology": {
+    "title": "One person, two treatment perspectives",
+    "summary": "Consider a rehabilitation program with both occupational therapy and therapeutic recreation. A shared activity can support different goals, but the people do not automatically share a plan or authority. The OTA works from the OT’s assigned intervention; the recreational therapist assesses and plans recreation-based treatment within the facility and state framework. Information is shared only with authorization. The pathway below is a teaching example, not a universal facility protocol.",
+    "ariaLabel": "Supervised occupational therapy activity and recreational therapy planning meet at a coordinated handoff.",
+    "leftZoneTitle": "OTA contribution",
+    "leftSteps": [
+      {
+        "title": "Review",
+        "detail": "The OT evaluates the client and directs an occupational therapy plan; the assistant reviews the assigned task."
+      },
+      {
+        "title": "Deliver",
+        "detail": "The OTA carries out the assigned activity within supervision and observes performance and assistance."
+      },
+      {
+        "title": "Report",
+        "detail": "The assistant documents what happened and communicates the response or concern to the OT."
+      }
+    ],
+    "centerZoneTitle": "Coordinated care",
+    "upperBridge": {
+      "title": "Before a group",
+      "line1": "Each discipline checks its own goals.",
+      "line2": "Facility rules determine coordination and approvals."
+    },
+    "lowerBridge": {
+      "title": "After a group",
+      "line1": "Share permitted observations with the team.",
+      "line2": "The responsible practitioner reviews their own plan."
+    },
+    "rightZoneTitle": "Recreational therapy contribution",
+    "rightSteps": [
+      {
+        "title": "Assess",
+        "detail": "The recreational therapist assesses needs and interests for recreation-based treatment."
+      },
+      {
+        "title": "Plan and deliver",
+        "detail": "The therapist selects and carries out activities consistent with the treatment plan and facility requirements."
+      },
+      {
+        "title": "Evaluate",
+        "detail": "The therapist records participation and evaluates progress, communicating with the care team as authorized."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the titles",
+    "summary": "The first four rows cover output, setting, contact and entry. Expand for tools, authority, working conditions and changing direction.",
+    "roleAColumn": "Occupational therapy assistant",
+    "roleBColumn": "Recreational therapist",
+    "expandButtonLabel": "Show 4 more rows",
+    "collapseButtonLabel": "Show less",
+    "rows": [
+      {
+        "id": "r0",
+        "dimension": "Main result",
+        "roleA": "An assigned daily-living activity is delivered and an observation about performance is recorded for OT review. The assistant contributes to assessment but does not independently own the OT plan.",
+        "roleB": "An assessed recreation need is translated into an activity plan, participation is observed, and progress is evaluated. The therapist’s responsibility is subject to state law and the facility’s clinical process.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r1",
+        "dimension": "Typical settings",
+        "roleA": "Nursing facilities, hospitals, therapy offices, home health and educational services offer different mixes of appointments, movement and documentation.",
+        "roleB": "Hospitals, nursing and residential facilities, ambulatory services and government recreation are settings in the BLS profile. A particular posting determines its population and schedule.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r2",
+        "dimension": "Client contact",
+        "roleA": "The assistant may help a client practice dressing, transfer or use adaptive equipment as directed by the OT. What may be delegated depends on the plan, competence and local rules.",
+        "roleB": "The therapist may use arts, games or community activities as treatment tools. The choice is linked to assessed goals and safety requirements, not simply the recreation calendar.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r3",
+        "dimension": "Education and entry",
+        "roleA": "BLS identifies an accredited associate program as typical entry. Fieldwork, exam and state application add time and cost; an offer is not a license.",
+        "roleB": "BLS identifies a bachelor’s degree as typical entry. Coursework and internship or another qualifying experience path may matter for CTRS eligibility; state license rules vary.",
+        "defaultVisible": true
+      },
+      {
+        "id": "r4",
+        "dimension": "Tools and materials",
+        "roleA": "OT treatment plan, adaptive equipment, activity materials and documentation system support observation and delivery. The exact equipment and permitted use are set locally.",
+        "roleB": "Recreation assessment, activity supplies, treatment goals and progress notes support selecting and evaluating a program. Materials are chosen for the client and setting, not for novelty alone.",
+        "defaultVisible": false
+      },
+      {
+        "id": "r5",
+        "dimension": "Authority and review",
+        "roleA": "An OT supervises the assistant. In North Carolina the OT is responsible for delegated services; California has its own plan review and availability requirements.",
+        "roleB": "The RT role includes assessment and planning, but licensing, referral, orders and review depend on law and setting. An OTA’s OT supervisor does not become the RT’s supervisor merely because they share a group.",
+        "defaultVisible": false
+      },
+      {
+        "id": "r6",
+        "dimension": "Work environment and friction",
+        "roleA": "Direct activity, standing and helping clients can be physically demanding. Documentation, client response and supervision access also shape a shift; ask about safe handling and paid charting time.",
+        "roleB": "Preparing activities, working with groups or individuals and responding to different needs can bring physical setup and emotional demands. Check group size, support, documentation time and activity space.",
+        "defaultVisible": false
+      },
+      {
+        "id": "r7",
+        "dimension": "Changing direction",
+        "roleA": "Experience with rehabilitation teams can inform a move to RT, but it does not automatically satisfy degree, certification or state requirements. Review the whole destination pathway.",
+        "roleB": "Experience with therapeutic activities transfers as context, not an OTA qualification. Check an ACOTE program, fieldwork, NBCOT eligibility and the state application before planning the change.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A shared group with an unresolved room status",
+    "summary": "In a paper scenario, a rehabilitation group is scheduled and a room-monitoring record marks a tray table not cleaned. Neither the treatment plan nor the room-clearance policy is provided. This example separates an OTA’s supervised handoff from an RT’s activity-planning concern; it does not prescribe patient care.",
+    "triggerLabel": "Trigger: ",
+    "triggerBody": "The tray table is marked Not Cleaned; the bed rails are marked Not Present. No reason or clearance decision is supplied.",
+    "triggerCaveat": "A monitoring result alone does not identify the responsible cleaner, determine a participant’s safety, or authorize either professional to release the room.",
+    "rows": [
+      {
+        "stage": "Report to supervising OT",
+        "roleLabel": "Occupational therapy assistant",
+        "tone": "roleA",
+        "verifiedFacts": "The room record identifies an unresolved tray-table status. The absent bed rails are a separate category.",
+        "openGaps": "The assigned treatment, facility procedure and authorized room clearance are unknown.",
+        "actionAndApproval": "Tell the supervising OT and designated room staff the exact status. The OT and facility’s designated personnel determine the next action within their authority."
+      },
+      {
+        "stage": "Protect the activity plan",
+        "roleLabel": "Recreational therapist",
+        "tone": "roleB",
+        "verifiedFacts": "The same record shows a tray table is not cleaned, not that a participant responded to an activity.",
+        "openGaps": "The activity requirements, local cleaning procedure and permission to use the room are not in the record.",
+        "actionAndApproval": "Tell designated room staff and flag the planned activity for the facility’s authorized review; do not infer that the space is ready."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes the handoff?",
+    "recoveryAcceptanceCriteria": "The designated person confirms the room status under local procedure, and the responsible practitioners make their own authorized decisions about the planned activities. An updated record and identified recipient let the next person see what remains unresolved.",
+    "defenseLayerNote": "The roles and approval chain in this scenario are illustrative; follow the employer’s actual procedure and state practice rules."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and permission to practice",
+    "summary": "Start with comparable national distributions, then budget for training and assess the destination state.",
+    "salaryHeading": "How do U.S. wages compare?",
+    "salaryBody": "May 2025 OEWS national annual wage distributions overlap: the RT 75th percentile ($79,930) exceeds the OTA 75th percentile ($79,160), even though the OTA median is higher. For 10th, 25th, 50th, 75th and 90th percentiles respectively, OTA (SOC 31-2011) is $51,490, $61,710, $72,300, $79,160 and $89,780; recreational therapist (29-1125) is $40,990, $50,240, $61,960, $79,930 and $100,420. These are distinct exact occupational categories, same market, period and annual units, so the medians differ by $10,340; they are not a prediction for two individuals. OEWS covers wage-and-salary employees and straight-time gross pay, excluding overtime premium and benefits.\n\nA position may quote hourly or salaried base pay and separate shift differentials, benefits or travel compensation. The actual mix comes from the offer. The OTA route typically begins with an associate program; the RT route typically starts with a bachelor’s degree. Compare net tuition after grants, fees, loan interest and the time spent in fieldwork or internship. A shorter program does not guarantee earlier earnings, and financial aid or paid placement cannot be assumed.\n\nFor a five-year comparison, write a timeline for each route: study and placement months, expected paid months, realistic hours and take-home costs, with assumptions clearly labeled. Subtract program and exam costs and estimate borrowing separately. Then compare same-city, same-level offers using guaranteed hours, paid charting, shift premiums, health coverage and travel. Recalculate if graduation or hiring is delayed; neither national percentile is an entry-level offer.",
+    "certs": [
+      {
+        "name": "OTA education, COTA and state license",
+        "officialScope": "ACOTE accredits programs. NBCOT determines certification examination eligibility; U.S.-educated candidates must graduate from an ACOTE-accredited program. States control licensure.",
+        "workplaceBoundary": "COTA certification, a degree and a state license are different decisions. Verify current program status and destination board requirements before enrolling.",
+        "verificationTips": "Check ACOTE listings and the state board; confirm fieldwork and exam timing directly with the program.",
+        "officialLinks": [
+          {
+            "label": "ACOTE schools",
+            "href": "https://acoteonline.org/all-schools/"
+          },
+          {
+            "label": "NBCOT eligibility",
+            "href": "https://www.nbcot.org/get-certified/eligibility"
+          }
+        ]
+      },
+      {
+        "name": "CTRS and state recreational therapy licensure",
+        "officialScope": "NCTRC evaluates education, experience and examination for CTRS. North Carolina and Utah require recreational therapy licenses subject to their respective exceptions and classifications.",
+        "workplaceBoundary": "CTRS certification is distinct from a state license and an employer’s hiring conditions. A state may have additional requirements; do not assume a credential transfers automatically.",
+        "verificationTips": "Compare current NCTRC pathways and the destination board’s rules, including accepted degree and internship.",
+        "officialLinks": [
+          {
+            "label": "NCTRC eligibility",
+            "href": "https://nctrc.org/how-to-become-a-ctrs/path-to-professional-certification/"
+          },
+          {
+            "label": "North Carolina board",
+            "href": "https://ncbrtl.org/rtpages/faqs.html"
+          },
+          {
+            "label": "Utah law, one-page PDF (access may vary)",
+            "href": "https://le.utah.gov/xcode/Title58/Chapter40/C58-40-S301_1800010118000101.pdf"
+          }
+        ]
+      },
+      {
+        "name": "Supervision and state rules",
+        "officialScope": "North Carolina requires OTA general supervision by an OT; California specifies separate supervision and treatment rules.",
+        "workplaceBoundary": "The supervising OT has responsibility for delegated OT services. RT clinical authority is governed separately; shared activity does not merge the professions.",
+        "verificationTips": "Identify the supervising OT and the facility’s recreation therapy review and escalation procedures.",
+        "officialLinks": [
+          {
+            "label": "North Carolina OT rules",
+            "href": "https://www.ncbot.org/NCBOTrules.html"
+          },
+          {
+            "label": "California OT regulations",
+            "href": "https://www.bot.ca.gov/board_activity/laws_regs/cc_regulations.shtml"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Check a real offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Hours",
+        "question": "Are charting and preparation paid, and how many hours are guaranteed?"
+      },
+      {
+        "label": "Preparation",
+        "question": "Which fieldwork, credential and renewal costs does the employer cover?"
+      },
+      {
+        "label": "Authority",
+        "question": "Who reviews each plan and is available when the activity cannot proceed?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day exploration",
+    "title": "Build a four-week paper portfolio",
+    "summary": "Choose one track or compare both. Each week has a distinct deliverable using public role, education or licensing sources. These exercises use no patient data and do not confer clinical competence, certification or employment.",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "OTA exploration",
+        "badge": "OTA",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make a one-page OTA task map from the O*NET profile. Sort four named tasks into activity delivery, observation and reporting; add a separate box explaining that the OT directs the plan. Check all four against the source and mark any workplace-specific handoff as a question."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the North Carolina OT board supervision page to draw a supervision map showing OT, OTA and delegated services. Include who provides and who obtains supervision, one documentation requirement and a link to the rule. Do not present the map as a rule for every state."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the ACOTE directory and NBCOT eligibility page to build a program-screening worksheet. Include accreditation status, degree level, fieldwork timing, admission requirements and exam eligibility. Record directory information with its date, and mark costs and unverified school-specific details as questions rather than facts."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Build a five-year education and cash-flow template using the O*NET OTA profile and NBCOT eligibility page. Enter the accredited-program requirement, then list estimated study and paid months, tuition, grants and loans separately. Leave tuition, license fees and fieldwork length unknown until verified with a school or board. Label any illustrative amounts and verify the arithmetic; the finished artifact is a planning template, not a claim about actual costs."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "Recreational therapy exploration",
+        "badge": "RT",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "From the O*NET recreational therapist profile, create a four-stage task map: assessment, plan, activity and evaluation. Give one sourced task for each stage and explain how a recreation goal differs from an OT intervention. This is a role map, not a treatment plan."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the NCTRC eligibility page to make a coursework and experience checklist. Distinguish the academic internship option from paid-experience alternatives; record the 560-hour, 14-week internship requirement for that option and check the current standards before applying."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a two-state licensing comparison using the North Carolina RT board FAQ and this offline Utah summary from Utah Code §58-40-301, page 1: a license is required to practice recreational therapy except as specifically provided in §§58-40-305 or 58-1-307. The three classifications are master therapeutic recreation specialist, therapeutic recreation specialist, and therapeutic recreation technician. The linked official PDF may not open in every network; use this summary if necessary. Identify the Utah classifications, the North Carolina board, one exception reference to investigate, and a credential-transfer question. Do not infer the contents of the exceptions; label unanswered questions unknown and cite the sources."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Build a sample program budget and five-year timeline using the NCTRC certification path and its academic internship option. Separate grants, borrowing and anticipated wages; account for the minimum 560-hour, 14-week internship and compare two hypothetical start dates. Leave actual tuition unknown until verified with a school and label all assumed amounts; no salary is promised."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Skills and working conditions are separate",
+    "summary": "Select useful questions in each column. Developing a skill and accepting a schedule are different decisions; the two columns do not combine into a suitability score.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "s1",
+        "label": "Observe task performance",
+        "summary": "Describe what happened and what assistance was used without inventing a diagnosis.",
+        "interviewQuestions": [
+          "How does an OT review assistant observations?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "s2",
+        "label": "Plan activity choices",
+        "summary": "Connect recreation materials to a stated goal and review participation.",
+        "interviewQuestions": [
+          "How are recreation treatment goals documented?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "s3",
+        "label": "Communicate uncertainty",
+        "summary": "Give a precise handoff when information is incomplete.",
+        "interviewQuestions": [
+          "Who receives an urgent concern?"
+        ]
+      },
+      {
+        "id": "s4",
+        "label": "Organize materials",
+        "summary": "Prepare and account for materials used in a session.",
+        "interviewQuestions": [
+          "Who handles setup and documentation?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "c1",
+        "label": "Physical demands",
+        "summary": "Direct work can involve standing, setup and assisting movement.",
+        "interviewQuestions": [
+          "What safe-handling equipment and staffing are available?"
+        ]
+      },
+      {
+        "id": "c2",
+        "label": "Schedule",
+        "summary": "Hours can depend on the setting and client needs.",
+        "interviewQuestions": [
+          "Are evenings, weekends or travel part of the position?"
+        ]
+      },
+      {
+        "id": "c3",
+        "label": "Education commitment",
+        "summary": "Both paths require a meaningful investment before independent job entry.",
+        "interviewQuestions": [
+          "What are full program costs and placement schedules?"
+        ]
+      },
+      {
+        "id": "c4",
+        "label": "Supervision and review",
+        "summary": "Each workplace has its own handoffs and access to responsible staff.",
+        "interviewQuestions": [
+          "Who reviews the plan and how quickly can they be reached?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What does training and review look like in the first month?"
+    ],
+    "crossTrackNote": "A preferred activity does not cancel an unacceptable condition. Revisit both lists after speaking with a program or employer.",
+    "offlinePrintHint": "Save questions for an informational conversation; do not include real patient information."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute room-status handoff",
+    "summary": "Choose one paper track. The public CDC monitoring form supplies real surface names and status columns; the four entries below are invented for this exercise. Do not inspect, clean or release an actual room. No patient, activity plan or clinical instruction is included.",
+    "publicLinksHeading": "Public source: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "CDC environmental cleaning monitoring form, page 1",
+        "href": "https://www.cdc.gov/infection-control/media/pdfs/Guidelines-Environmental-Cleaning-Checklist-2010-P.pdf",
+        "note": "No login is required to read this one-page PDF. Its original columns are Cleaned, Not Cleaned and Not Present in Room; it does not assign professional authority."
+      }
+    ],
+    "factSummaryHeading": "Paper-only field card: ",
+    "factSummarySegments": [
+      {
+        "text": "Chair: Cleaned. Tray table: Not Cleaned. Bed rails / controls: Not Present in Room. Call box / button: Cleaned. These four rows are the entire exercise dataset; do not count other rows on the form."
+      },
+      {
+        "text": "The original form is for monitoring, not an order to treat or release a room. No cleaner, treatment plan, participant response or clearance authority is supplied. For this simulation, report the tray status to designated room staff; each track has a different additional recipient or planning concern."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: OTA handoff",
+      "instruction": "Count cleaned items among the items present, state the fraction and distinguish absent from unclean. Write a short note to the supervising OT and designated room staff. State what you cannot decide from this record."
+    },
+    "taskB": {
+      "title": "Track B: RT handoff",
+      "instruction": "Count cleaned items among the items present, state the fraction and distinguish absent from unclean. Flag the recreation activity for the facility’s authorized review and tell designated room staff. State what the record cannot prove about participation."
+    },
+    "rubricTitle": "Review your note",
+    "rubricHeading": "Each track checks four items",
+    "rubricPassRule": "Meet both common checks and both checks for the selected track. This checks paper reasoning only, not clinical practice.",
+    "rubricItems": [
+      "Both: Three items are present and two are cleaned: 2/3, approximately 66.7%.",
+      "Both: The bed rails are absent, the tray is not cleaned, and the record does not authorize room release.",
+      "Track A: Send the tray status to the supervising OT and designated room staff.",
+      "Track A: Do not infer or alter the OT treatment plan.",
+      "Track B: Tell designated room staff and flag the planned activity for authorized review.",
+      "Track B: State that the form does not establish a participant response or progress."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Three of the four listed items are present and two are cleaned: 2/3, approximately 66.7%. The tray table is not cleaned; the bed rails are absent, not unclean. I would send the exact tray status to the supervising OT and designated room staff, without assuming who cleans it or declaring the room released. The record does not give the occupational therapy plan or the participant’s condition, so I cannot infer or change an intervention. The people with authority under the facility’s process must decide what happens next. This is a paper-only handoff.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "The four rows include three present items; two are cleaned, so the fraction is 2/3, approximately 66.7%. Bed rails are absent rather than unclean, while the tray table is not cleaned. I would tell designated room staff and flag the planned recreation activity for authorized review under the facility’s process. The checklist does not show a participant response, participation or progress, and it does not grant permission to release the room. I would not invent a treatment result or claim an activity can proceed from these statuses alone."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Use the tool that fits your current decision; you need not take both assessments.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Explore interests",
+        "description": "Undecided? Identify activities you want to investigate.",
+        "purposeHint": "Undecided? Identify activities you want to investigate.",
+        "ctaLabel": "Start interest test",
+        "href": "/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Check work conditions",
+        "description": "Consider the work preferences and conditions you value.",
+        "purposeHint": "Consider the work preferences and conditions you value.",
+        "ctaLabel": "Explore work style",
+        "href": "/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put two other occupations side by side.",
+        "purposeHint": "Put two other occupations side by side.",
+        "ctaLabel": "Open comparison",
+        "href": "/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Save your next questions",
+        "description": "Organize questions for a program or employer.",
+        "purposeHint": "Organize questions for a program or employer.",
+        "ctaLabel": "Open worksheet",
+        "href": "/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Explore each occupation",
+    "profileLinks": [
+      {
+        "label": "Occupational therapy assistants",
+        "href": "/career/jobs/occupational-therapy-assistants"
+      },
+      {
+        "label": "Recreational therapists",
+        "href": "/career/jobs/recreational-therapists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq0",
+      "question": "Can these professionals work in the same group?",
+      "answer": "Yes, if the organization assigns both roles and their respective plans support it. An OTA carries out OT-directed activities and reports performance to the OT; the recreational therapist evaluates participation against recreation-based goals. A shared activity does not merge plans, authorize unrestricted information sharing or eliminate the OTA’s supervision."
+    },
+    {
+      "id": "faq1",
+      "question": "Does an OTA develop the OT treatment plan independently?",
+      "answer": "No. The assistant contributes observations and may support evaluation and documentation, while the supervising OT retains the plan responsibilities defined by state law. California expressly reserves interpretation of evaluation and plan development and modification to the supervising OT. North Carolina requires OT supervision of OTA practice; check the destination board for details."
+    },
+    {
+      "id": "faq2",
+      "question": "Is the recreational therapist just an activities coordinator?",
+      "answer": "No. O*NET and BLS describe assessment, treatment planning, delivery and evaluation of recreation-based interventions. An activities position may have a different job description and qualification. Compare the stated treatment responsibilities and local licensing rules instead of assuming similar titles mean the same profession."
+    },
+    {
+      "id": "faq3",
+      "question": "Can a credential replace a state license?",
+      "answer": "No. NBCOT COTA and NCTRC CTRS are professional certifications, while a state board issues a license where required. North Carolina and Utah regulate recreational therapy and have different processes and exceptions. Ask the relevant board about the exact credential, education and application before taking a position."
+    },
+    {
+      "id": "faq4",
+      "question": "How should I compare pay beyond the median?",
+      "answer": "Start with the guaranteed base rate and paid hours; list shift premiums, benefits, travel and preparation time separately. An employer may use experience, credentials, grade and responsibilities in pay decisions, but check the actual pay scale rather than assuming a credential causes a particular raise. For OTA, verify that the role includes supervised clinical activity and useful OT feedback, not only repetitive support tasks. For RT, check whether assessment and evaluation are part of the work rather than an activity calendar alone. Convert same-city, same-level offers to the same annual paid hours and account for training and borrowing costs."
+    },
+    {
+      "id": "faq5",
+      "question": "Can software or AI do these jobs in 2026?",
+      "answer": "A scheduling system can organize appointments, and software can help structure a draft note. A practitioner must check the draft against actual observations, privacy rules and professional authority. The OTA works within the OT plan and supervision; the RT evaluates activity choices and progress within the relevant rules. A software feature does not establish a replacement percentage or transfer responsibility."
+    },
+    {
+      "id": "faq6",
+      "question": "Which education route should I investigate first?",
+      "answer": "Start with the work you want to do and then compare the accredited program and state requirements. OTA entry is typically associate-level, while RT entry is typically bachelor-level. Ask both programs about total net costs, fieldwork or internship timing, credential eligibility and how placement delays affect the budget. An existing degree may change your individual timeline but does not itself prove eligibility."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupation and wages",
+      "links": [
+        {
+          "label": "O*NET occupational therapy assistants",
+          "href": "https://www.onetonline.org/link/summary/31-2011.00"
+        },
+        {
+          "label": "O*NET recreational therapists",
+          "href": "https://www.onetonline.org/link/summary/29-1125.00"
+        },
+        {
+          "label": "BLS occupational therapy assistants",
+          "href": "https://www.bls.gov/ooh/healthcare/occupational-therapy-assistants-and-aides.htm"
+        },
+        {
+          "label": "BLS recreational therapists",
+          "href": "https://www.bls.gov/ooh/healthcare/recreational-therapists.htm"
+        },
+        {
+          "label": "OTA national wage distribution",
+          "href": "https://www.onetonline.org/link/localwages/31-2011.00?st=CA",
+          "note": "2025 United States row."
+        },
+        {
+          "label": "RT national wage distribution",
+          "href": "https://www.onetonline.org/link/localwages/29-1125.00?st=TX",
+          "note": "2025 United States row."
+        },
+        {
+          "label": "OEWS methodology",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "qualifications",
+      "title": "Education, licensing and exercise source",
+      "links": [
+        {
+          "label": "ACOTE schools",
+          "href": "https://acoteonline.org/all-schools/"
+        },
+        {
+          "label": "NBCOT eligibility",
+          "href": "https://www.nbcot.org/get-certified/eligibility"
+        },
+        {
+          "label": "NCTRC certification path",
+          "href": "https://nctrc.org/how-to-become-a-ctrs/path-to-professional-certification/"
+        },
+        {
+          "label": "North Carolina OT rules",
+          "href": "https://www.ncbot.org/NCBOTrules.html"
+        },
+        {
+          "label": "North Carolina RT board FAQ",
+          "href": "https://ncbrtl.org/rtpages/faqs.html"
+        },
+        {
+          "label": "Utah recreation therapy law",
+          "href": "https://le.utah.gov/xcode/Title58/Chapter40/C58-40-S301_1800010118000101.pdf",
+          "note": "Utah Code §58-40-301, page 1: license required subject to specifically referenced exceptions; three classifications are master therapeutic recreation specialist, therapeutic recreation specialist, and therapeutic recreation technician. PDF access may vary by network; the 30-day exercise includes a concise offline summary."
+        },
+        {
+          "label": "California OT regulations",
+          "href": "https://www.bot.ca.gov/board_activity/laws_regs/cc_regulations.shtml"
+        },
+        {
+          "label": "CDC environmental monitoring form",
+          "href": "https://www.cdc.gov/infection-control/media/pdfs/Guidelines-Environmental-Cleaning-Checklist-2010-P.pdf"
+        },
+        {
+          "label": "North Carolina OT supervision",
+          "href": "https://www.ncbot.org/otpages/supervision.html"
+        }
+      ]
+    }
+  ]
+}

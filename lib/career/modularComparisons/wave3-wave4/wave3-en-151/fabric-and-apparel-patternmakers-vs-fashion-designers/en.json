@@ -1,0 +1,600 @@
+{
+  "pairId": "fabric-and-apparel-patternmakers-vs-fashion-designers",
+  "locale": "en",
+  "title": "Apparel Patternmaker vs. Fashion Designer: Fix the Fit or Change the Look?",
+  "description": "Compare the pattern revision with the design brief, U.S. employee wages, California and New York training, and a five-minute paper fit check.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At a fitting, the sleeve looks right in the sketch and too long on the sample. The patternmaker traces the difference to the size, measurement point and pattern revision. The fashion designer decides whether the long sleeve belongs in the design. One role makes garment geometry usable across sizes. The other defines the garment customers will see and wear, including its silhouette, materials and features. If you enjoy both, find out whether the job lets you own a fit revision, a design decision or both.",
+    "roleA": {
+      "badgeTitle": "Apparel Patternmaker",
+      "riasecLabel": "Holland RAC",
+      "aliases": "Fabric and apparel patternmaker",
+      "keywords": "Pattern revision, grading, garment fit and fit comments"
+    },
+    "roleB": {
+      "badgeTitle": "Fashion Designer",
+      "riasecLabel": "Holland ARE",
+      "aliases": "Fashion designer",
+      "keywords": "Design brief, silhouette, fabric, trim and tech pack"
+    },
+    "interviewBoundaryTitle": "Ask who can change the sample",
+    "interviewBoundaryQuestions": [
+      "Who defines the intended fit, who changes the pattern, and who signs off before another sample?",
+      "Can you show a redacted fit comment and point to where this role records the result?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests in work activities. Use the examples below to test what you enjoy. Skills, hiring and any formal eligibility have separate evidence."
+  },
+  "topology": {
+    "title": "From the design brief through the fitting",
+    "summary": "A fitting can change a garment’s geometry, the design intent, or both. The approval and the version record keep those decisions aligned.",
+    "ariaLabel": "From the design brief through the fitting",
+    "leftZoneTitle": "Apparel Patternmaker",
+    "leftSteps": [
+      {
+        "title": "Read the spec",
+        "detail": "Check the base size, points of measure, fabric assumptions and controlled pattern revision."
+      },
+      {
+        "title": "Develop a fit change",
+        "detail": "Propose a pattern revision and describe how it affects seam relationships, grading or ease."
+      },
+      {
+        "title": "Check and record",
+        "detail": "Return the updated version and fit evidence to the authorized reviewer and retain a traceable revision record."
+      }
+    ],
+    "centerZoneTitle": "Fit review",
+    "upperBridge": {
+      "title": "Pattern to design",
+      "line1": "Report what changed from the target in one size.",
+      "line2": "Name the possible effect on the silhouette."
+    },
+    "lowerBridge": {
+      "title": "Design to pattern",
+      "line1": "Return the approved design direction and what must stay consistent.",
+      "line2": "State who clears the next sample."
+    },
+    "rightZoneTitle": "Fashion Designer",
+    "rightSteps": [
+      {
+        "title": "Define the brief",
+        "detail": "Set the intended wearer, silhouette, fabric direction, visual priorities and key features."
+      },
+      {
+        "title": "Review the garment",
+        "detail": "Use flats, fabric references and fit evidence to choose whether a change supports the design."
+      },
+      {
+        "title": "Release design intent",
+        "detail": "Record the approved direction in the tech pack and send it through the product team’s fit and sample approval steps."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Pattern-room responsibilities and design-studio responsibilities",
+    "summary": "The line is clearest when someone has to explain a fit discrepancy without losing the original design. Small apparel teams can combine the work.",
+    "roleAColumn": "Apparel Patternmaker",
+    "roleBColumn": "Fashion Designer",
+    "expandButtonLabel": "Show Training and entry, Rework costs",
+    "collapseButtonLabel": "Show the five essentials",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Core deliverable",
+        "roleA": "A versioned master pattern, graded sizing or a fit revision with a record of why it changed. The sample team needs enough information to tie the garment back to the correct size, fabric assumptions and pattern file.",
+        "roleB": "A collection or style direction with flats, color and trim choices, fabric intent and tech-pack decisions. The product team needs to know which silhouette and features define the garment and who can approve a trade-off.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Tools and working materials",
+        "roleA": "Paper or apparel CAD patterns, a base block, grading rules and a points-of-measure table. A fit comment links a physical sample and size to a recorded revision. Sewing and production expertise inform the work even when the primary deliverable is a file.",
+        "roleB": "Sketches, flats, fabric swatches, CAD or illustration tools and a tech pack with version history. The designer uses the sample to evaluate proportion, intended use and material feel. A reference image alone cannot record exact size or tolerance.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Work environment and trade-offs",
+        "roleA": "Pattern room work can alternate desk or CAD time with time standing at a fitting or sample table. Repeated rounds of checking and revision can dominate a day. Ask how much physical fitting and sample-room coverage is expected.",
+        "roleB": "Studio work can range from desk-based design to extended review days and visits to suppliers or shows. A collection calendar can bunch decisions together. Ask how revisions are staffed when merchandising, fit or cost feedback arrives at the same time.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Approval boundary",
+        "roleA": "The patternmaker can document a deviation and propose a revision. Technical or production review clears the pattern and fit record under the employer’s process. Making a new revision does not establish intent approval or release for bulk production.",
+        "roleB": "The designer can define or approve design direction within the brand’s delegation. The authorized product or technical lead may separately control sample and production acceptance. A sketch approval does not validate measurements, shrinkage or manufacturing readiness.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Employers and cycles",
+        "roleA": "Pattern rooms, apparel makers, contractor studios and sample teams use patternmaking and grading to bridge development and repeated fit or production work. Ask what share involves new blocks versus revisions of existing size runs.",
+        "roleB": "Apparel brands, manufacturers, retailers, costume organizations and studios can hire fashion designers. Collection work may follow drops or seasons, while a costume project may follow a production schedule. The occupation also includes categories beyond apparel.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Training and entry",
+        "roleA": "Compare programs that give you actual grading and fit documentation practice. A strong entry portfolio shows a version history and explains the measurement basis. A styling portfolio alone may leave employers guessing about your technical preparation.",
+        "roleB": "BLS describes a bachelor’s degree as typical and points to portfolio and industry experience. An associate or certificate program can teach useful techniques. Compare the role’s required portfolio and experience to the training you would actually complete.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Rework costs",
+        "roleA": "A changed pattern that still carries the wrong base size can repeat a problem across the size range. A useful correction gives the reviewer one point of measure, an exact version and a verification step rather than a vague instruction to improve fit.",
+        "roleB": "A creative change can affect silhouette, fabric cost, sample timing and the approved line. The designer needs the technical and sourcing people to see the intended change and identify which parts are still open before they use the next brief.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A fitting note can describe two different problems",
+    "summary": "In a simulated apparel team, one size is ready for review and another is still in development. The designer’s brief has an approved silhouette. The technical reviewer has a controlled list of the revisions due for sample review.",
+    "triggerLabel": "Trigger: ",
+    "triggerBody": "One Medium sample tagged pattern revision R2 is the only garment measured. Its sleeve looks long at the fitting. No other size has been measured, and fabric behavior remains unverified.",
+    "triggerCaveat": "The decisions and approval assignments below are for practice. The garment specification, sample history and approval roles in a real team control release.",
+    "rows": [
+      {
+        "stage": "Identify the sample and measurement",
+        "tone": "roleA",
+        "roleLabel": "Apparel Patternmaker",
+        "verifiedFacts": "The single Medium R2 sample is ¼ inch above the finished half-chest target and ¾ inch above the sleeve target. The archival example lists ±½ inch for both.",
+        "openGaps": "Confirm that the measured points and size reference match. The case supplies one sample and gives no basis to generalize to other sizes or infer fabric behavior.",
+        "actionAndApproval": "Pair the note with the sample tag, record the actual size and reference value, and show the technical lead where the difference appears. Hold the revision until the source is established."
+      },
+      {
+        "stage": "Separate look from measurement",
+        "tone": "roleB",
+        "roleLabel": "Fashion Designer",
+        "verifiedFacts": "The design brief defines sleeve proportion and intended ease for the style.",
+        "openGaps": "A single fit note does not establish whether the design intent has changed or the sample simply differs from the specification.",
+        "actionAndApproval": "Review the fit record and choose whether the design direction stays or needs revision. Send the approved direction back with a clear field and version in the tech pack."
+      },
+      {
+        "stage": "Close the fit record",
+        "tone": "roleA",
+        "roleLabel": "Apparel Patternmaker",
+        "verifiedFacts": "The sample's size and revision are known, along with the specific dimensional differences. Any revised look or fit direction is still awaiting its assigned reviewer.",
+        "openGaps": "One Medium sample gives no conclusion about a neighboring size. Approval of a look change and technical fit acceptance remain separate.",
+        "actionAndApproval": "Update the pattern record within the assigned scope, link the approval and identify what the sample team needs to remeasure. The technical lead clears use of the revised package."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Before briefing the next sample",
+    "recoveryAcceptanceCriteria": "The fit note, sample tag, pattern revision and tech pack agree on size, points of measure and intended design. Open tolerances or material questions remain named with an owner. A review-ready sample still needs the organization’s release step.",
+    "defenseLayerNote": "A fit comment needs a reliable measurement reference. A design approval needs a clear decision about the intended appearance. Both should lead to the same approved technical packet."
+  },
+  "payAndCerts": {
+    "title": "Compare training costs and how people get paid",
+    "summary": "A patternmaker may work for a supplier or as an employee of a brand. A fashion designer may sell a collection as a business. Those arrangements produce different pay records.",
+    "salaryHeading": "May 2025 employee wage distributions",
+    "salaryBody": "The national fashion-designer median exceeds the patternmaker median by $18,210, yet the patternmaker 75th percentile exceeds the fashion-designer median. New York’s state medians go in the other direction, another reason to compare the actual grade and employer. The May 2025 Bureau of Labor Statistics Occupational Employment and Wage Statistics estimates cover two distinct detailed national occupations, each measured in annual U.S. dollars. In 10th, 25th, 50th, 75th, and 90th percentile order, fabric and apparel patternmaker wages were $33,790 / $42,620 / $62,750 / $93,930 / $123,540. Fashion Designer wages were $39,490 / $51,940 / $80,960 / $106,470 / $146,870. New York medians were $101,230 and $98,640, in that order. California patternmakers had a median of $89,010. The California fashion-designer wage view has no published state estimate, so there is no paired California difference. These are straight-time gross wages for covered employees. OEWS excludes self-employed workers, owners and partners in unincorporated firms. Its wages exclude overtime pay and employer-paid benefits. You can subtract matching national percentiles to describe the published gap. That calculation cannot isolate like-for-like seniority, employer, or city.\n\nPatternmaker roles can pay hourly or by salary. Ask how extra sample rounds, grading across sizes and schedule changes are covered. Fashion design jobs can pay a salary or hourly rate and may include a documented bonus. Independent design and pattern assignments can be project fees, where samples, materials, revisions and administration reduce the amount kept. Collection sales are business revenue before production, marketing and returns. Keep those business figures out of your employee wage comparison.\n\nCompare two written offers in the same city and grade using annual guaranteed wages, expected paid hours, benefits, any paid overtime and how travel or sample expenses are handled. Price materials, equipment access, software and the time you cannot work into a school route. Compare the net cost and paid time of a certificate or associate route with a four-year design route. Sketch five-year cash totals from specific tuition, aid and local pay terms, keeping speculative raises separate.",
+    "certs": [
+      {
+        "name": "California college pathway",
+        "officialScope": "Los Angeles Trade–Technical College describes Fashion Technology and Fashion Design training that includes patternmaking and grading. Its Fall 2026 class schedule lists Pattern Grading and Design I.",
+        "workplaceBoundary": "A community college program can provide technical portfolio work. The employer still evaluates the applicant’s skills and defines who can approve a fit change.",
+        "verificationTips": "Review the current catalog and schedule, and compare the portfolio outputs, lab access and program time with the vacancy.",
+        "officialLinks": [
+          {
+            "label": "LATTC Fashion Technology",
+            "href": "https://www.lattc.edu/academics/aos/fashion-technology"
+          },
+          {
+            "label": "LATTC Fall 2026 grading course",
+            "href": "https://mycollege-guest.laccd.edu/psc/classsearchguest/EMPLOYEE/HRMS/c/COMMUNITY_ACCESS.CLASS_SEARCH.GBL?Campus=LATTC&catalogid=228&strm=2268&subj=FASHDSN"
+          }
+        ]
+      },
+      {
+        "name": "New York college pathways",
+        "officialScope": "FIT’s credit certificate in Patternmaking lists PM 255 Fit Analysis and Technical Documentation. Its one-year Fashion Design AAS Apparel specialization lists FD 243 Apparel Design Studio – Patternmaking.",
+        "workplaceBoundary": "These are separate offerings and illustrate the overlap between design and technical training. A catalog listing does not itself establish admission, hiring or approval authority.",
+        "verificationTips": "Check the program and entry requirements for the cohort you want. Compare the type of fit and design work students can present.",
+        "officialLinks": [
+          {
+            "label": "FIT Patternmaking credit certificate",
+            "href": "https://catalog.fitnyc.edu/undergraduate/credit-certificates/patternmaking/"
+          },
+          {
+            "label": "FIT Fashion Design one-year AAS",
+            "href": "https://catalog.fitnyc.edu/undergraduate/majors/oneyearassociatedegreeprograms/fashiondesignmajor/"
+          }
+        ]
+      },
+      {
+        "name": "Product labeling responsibility",
+        "officialScope": "For covered textile and wool items, FTC guidance explains fiber content, country-of-origin and responsible business identification requirements.",
+        "workplaceBoundary": "Product labeling is a responsibility of covered businesses. A pattern record or approved fashion sketch does not substantiate fiber content or authorize a marketing claim.",
+        "verificationTips": "Check who owns product compliance and which fabric record supports the approved label.",
+        "officialLinks": [
+          {
+            "label": "FTC textile and wool guide",
+            "href": "https://www.ftc.gov/business-guidance/resources/threading-your-way-through-labeling-requirements-under-textile-wool-acts"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Get these terms in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Fit ownership",
+        "question": "Who writes and clears fit comments, and who signs the next sample release?"
+      },
+      {
+        "label": "Project scope",
+        "question": "Which sizes, sample rounds and product categories are inside the published grade or contract?"
+      },
+      {
+        "label": "Training value",
+        "question": "Will I build original flats and revision evidence, or only update an existing file?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build a design or pattern portfolio on paper",
+    "summary": "Use the public apparel references and plain paper or a local document. Build a record another reviewer could read without buying software, using equipment or joining a vendor portal.",
+    "tracks": [
+      {
+        "id": "role-a",
+        "title": "Apparel Patternmaker",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make a points-of-measure comparison sheet from the DLA archival table. Record three sizes, three points and the unit and revision. Label garment dimensions separately from body measurements."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a paper grade review matrix from a public size table. Show two neighboring size steps, mark any non-uniform step and keep the assumptions explicit."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a fit comment log for a simulated garment sample. Tie each of three observations to a size, a point of measure and the correct pattern revision. Mark one open sign-off condition."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make a version manifest for two paper revisions with a controlled name, change summary and reviewer. Test whether another person can select the latest approved version and identify the outstanding check."
+          }
+        ]
+      },
+      {
+        "id": "role-b",
+        "title": "Fashion Designer",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Draft a one-page design brief based on the public DLA garment description as a reference for a layered garment, with your own intended wearer and visual direction. Name three decisions you will keep visible at fit review."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a pair of flat sketches showing two different silhouette choices. Add callouts for fabric intent and two review questions. Use a public collection reference to name the feature that triggered each choice."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Build a paper materials and labeling record using the FTC guide. Mark the fiber, origin and business details that have evidence, and leave simulated unresolved fields for the compliance owner."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a presentation sheet with a selected design, a rejected alternative and the technical or cost question the next sample should test. Refer to your own brief and preserve its revision date."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check technique and everyday fit separately",
+    "summary": "A strong sketch and a preference for repeated fit corrections tell you different things. Use a sample artifact to test skill and a precise question to test conditions.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "1",
+        "label": "Point of measure",
+        "summary": "Identify the garment size, measurement reference and unit before comparing two numbers.",
+        "interviewQuestions": [
+          "How do fit comments reference the size and revision?"
+        ]
+      },
+      {
+        "id": "2",
+        "label": "Silhouette judgment",
+        "summary": "Show which feature in a flat creates the intended proportion and what would make you change it.",
+        "interviewQuestions": [
+          "Who can accept a visual change after a fitting?"
+        ]
+      },
+      {
+        "id": "3",
+        "label": "Version control",
+        "summary": "Trace a selected design or pattern revision to the reviewer’s approval and next test.",
+        "interviewQuestions": [
+          "Where is the accepted revision recorded?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "1",
+        "label": "Sample rounds",
+        "summary": "Find out where a normal revision ends and who is pulled in for another round.",
+        "interviewQuestions": [
+          "Who is expected to attend each fitting and on what notice?"
+        ]
+      },
+      {
+        "id": "2",
+        "label": "Studio versus remote",
+        "summary": "Ask whether work involves physical samples, inventory and supplier or factory visits.",
+        "interviewQuestions": [
+          "Which responsibilities need people on-site?"
+        ]
+      },
+      {
+        "id": "3",
+        "label": "Collection peaks",
+        "summary": "Check whether there are launch periods with extended days and travel.",
+        "interviewQuestions": [
+          "What did the most recent pre-launch week require?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who defines the intended fit, who changes the pattern, and who signs off before another sample?"
+    ],
+    "crossTrackNote": "Bring either a fit or design artifact and a separate condition you need to confirm.",
+    "offlinePrintHint": "Save your two lists separately and bring one example from each to the interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with an apparel measurement table",
+    "summary": "Choose one track and spend five minutes working on paper. Both tracks use the same frozen facts and require a short handoff another person could act on.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public records: ",
+    "factSummaryHeading": "Desk copy: ",
+    "factSummary": "Published input. DLA’s archived synthetic fleece shirt description A-A-59548 is dated April 19, 2000 and was canceled April 9, 2021. On page 9 the Medium half-chest and sleeve targets are 25 and 31 inches; Large lists 27 and 31¾ inches. Both archival Medium tolerances are ±½ inch. Use the table as a comparison example for finished garments. No production decision comes from this archival standard. Half chest is the single flat width at the specified point, not body circumference.\n\nSimulated fitting. One Medium sample tagged pattern revision R2 measures 25¼ inches half chest and 31¾ inches sleeve at the listed points. The original design direction is under review. No other size has been measured and fabric behavior has not been checked. The design lead owns a change in look; the technical lead clears fit and the patternmaker updates the approved record.",
+    "publicLinks": [
+      {
+        "label": "Defense Logistics Agency document history",
+        "href": "https://quicksearch.dla.mil/qsDocDetails.aspx?ident_number=208496",
+        "note": "From Revision History, open Base Document and go to printed p.9."
+      },
+      {
+        "label": "A-A-59548 finished measurements, page 9",
+        "href": "https://quicksearch.dla.mil/Transient/C7E8308481B64E3C89091C45F399A824.pdf#page=9"
+      }
+    ],
+    "taskA": {
+      "title": "A. Write a pattern fit comment",
+      "instruction": "Calculate signed differences from the Medium targets and compare each to the archived tolerance. Name the size and revision. Identify missing evidence, technical review and who updates an approved record."
+    },
+    "taskB": {
+      "title": "B. Write a designer’s handoff",
+      "instruction": "Compare both Medium differences to the archived tolerance. Explain the sleeve proportion question and which target stays in place until design approves it. Name the design and technical decision owners."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Common: Cite the archival page and Medium R2. Report both signed finished-garment differences and each position relative to the archival tolerance.",
+      "Common: Keep fabric behavior and other-size fit unknown.",
+      "Track A: Propose a recheck of the two points against Medium R2; avoid a production release.",
+      "Track A: State technical lead clearance and patternmaker implementation.",
+      "Track B: Discuss sleeve proportion without switching to the Large spec or changing sizing by implication.",
+      "Track B: Separate design lead approval from technical clearance and any subsequent record update."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "On archival A-A-59548 page 9, the Medium R2 sample differs from the Medium targets by plus ¼ inch half chest and plus ¾ inch sleeve. Half chest is within the archival tolerance and sleeve length is ¼ inch beyond it. Recheck the two points against the Medium R2 tag and table before recommending a revision. Fabric behavior and other sizes are unknown. Route the note to the technical lead to clear the fit decision, then update the authorized pattern record. The sample is still under review.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "Medium R2 differs by plus ¼ inch half chest and plus ¾ inch sleeve versus the archived page 9 targets. Half chest is within the archival tolerance. The sleeve is ¼ inch outside it, which raises a proportion question for the Medium design. Keep the Medium target until the design lead approves a change in intended length. This observation cannot settle fabric behavior or other sizes. The technical lead clears the fit update after review, and the patternmaker logs the authorized revision. Keep the sleeve direction pending design review.",
+    "showPublicLinkNotes": true
+  },
+  "tools": {
+    "title": "Choose your next career step",
+    "summary": "Use the detailed profiles to decide whether you want your next portfolio piece to show a fit correction or an original design choice.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Identify the kinds of activities you want to explore next.",
+        "purposeHint": "Use when you are still choosing a direction.",
+        "ctaLabel": "Explore work interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work fit",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career planning and work style test",
+        "description": "Review your preferred work activities, work styles, and conditions.",
+        "purposeHint": "Use when the daily work is the deciding factor.",
+        "ctaLabel": "Review your work preferences",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two occupations",
+        "tone": "roleA",
+        "title": "Compare another pair",
+        "description": "Set aside this pair and compare two roles you are considering.",
+        "purposeHint": "Use when your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Exploration worksheet",
+        "tone": "roleB",
+        "title": "Make an interview plan",
+        "description": "Record a question, evidence to collect, and the person to ask.",
+        "purposeHint": "Use when an interview or informational call is next.",
+        "ctaLabel": "Open career worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Apparel Patternmaker",
+        "href": "/en/career/jobs/fabric-and-apparel-patternmakers"
+      },
+      {
+        "label": "Fashion Designer",
+        "href": "/en/career/jobs/fashion-designers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "How do patternmaker and fashion-designer offers compare?",
+      "answer": "Compare the same city and grade with guaranteed hours and base first. Record incentive and reimbursed expenses on separate lines. Check whether grading responsibility or ownership of fabric and line decisions counts for advancement at the employer. A role spent renaming patterns or coloring existing flats may offer little access to the fit or design work you want. Put paid hours, sample rounds, bonus triggers, travel and equipment costs in one comparison before pricing a project or accepting an employee offer."
+    },
+    {
+      "id": "2",
+      "question": "Can you switch from patternmaking to fashion design?",
+      "answer": "Yes, by showing original design decisions as well as dependable technical work. Make a portfolio piece that explains audience, silhouette, fabric choices and a trade-off accepted at fit review. A designer moving in the other direction should show traceability across sizes and versions instead of relying solely on strong presentation."
+    },
+    {
+      "id": "3",
+      "question": "Does a fashion degree authorize you to approve garments?",
+      "answer": "A degree or certificate shows training relevant to a portfolio and a vacancy. The workplace assigns authority over fit review, design direction and production release. FIT and LATTC offer ways to build related skills, but the approval chain of the employer still decides who signs a given record."
+    },
+    {
+      "id": "4",
+      "question": "How is a technical designer different from a patternmaker?",
+      "answer": "Look at the deliverable. A technical designer may own the spec and fit communication with the factory, while a patternmaker may own the geometry that changes in response. Employers can combine them. Ask whether you personally edit the pattern, maintain measurements and handle deviations, or coordinate between the people who do."
+    },
+    {
+      "id": "5",
+      "question": "Can AI help design or fit work in 2026?",
+      "answer": "Approved tools can generate sketch options or organize notes, and apparel CAD can apply defined grading rules. Someone still has to attribute the correct pattern version, compare the actual garment dimensions, and resolve what a fabric or silhouette change means for the intended design. A rendered image cannot replace fit evidence or the reviewer’s approval."
+    },
+    {
+      "id": "6",
+      "question": "Do both jobs work with factories?",
+      "answer": "They can, where a business has a sample or production partner. The patternmaker may transfer and revise patterns against sample feedback. The designer may communicate which features and material choices the line needs. Ask which contact owns the sample, how work travels between locations and when you would have to visit in person."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "wages",
+      "title": "Occupation scope, wage estimates and methods",
+      "links": [
+        {
+          "label": "Apparel Patternmaker — United States wage table",
+          "href": "https://www.onetonline.org/link/localwages/51-6092.00",
+          "note": "Annual wages, United States row, BLS May 2025. Read December 2, 2026."
+        },
+        {
+          "label": "Apparel Patternmaker — CA wage table",
+          "href": "https://www.onetonline.org/link/localwages/51-6092.00?st=CA",
+          "note": "Annual wages, CA row, BLS May 2025. Read December 2, 2026."
+        },
+        {
+          "label": "Apparel Patternmaker — NY wage table",
+          "href": "https://www.onetonline.org/link/localwages/51-6092.00?st=NY",
+          "note": "Annual wages, NY row, BLS May 2025. Read December 2, 2026."
+        },
+        {
+          "label": "Fashion Designer — United States wage table",
+          "href": "https://www.onetonline.org/link/localwages/27-1022.00",
+          "note": "Annual wages, United States row, BLS May 2025. Read December 2, 2026."
+        },
+        {
+          "label": "Fashion Designer — CA wage table",
+          "href": "https://www.onetonline.org/link/localwages/27-1022.00?st=CA",
+          "note": "Annual wages, CA row, BLS May 2025. Read December 2, 2026."
+        },
+        {
+          "label": "Fashion Designer — NY wage table",
+          "href": "https://www.onetonline.org/link/localwages/27-1022.00?st=NY",
+          "note": "Annual wages, NY row, BLS May 2025. Read December 2, 2026."
+        },
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/oes_doc.htm",
+          "note": "May 2025 Technical Notes, population and wage definition."
+        },
+        {
+          "label": "Apparel Patternmaker occupational tasks",
+          "href": "https://www.onetonline.org/link/summary/51-6092.00",
+          "note": "Reported titles, tasks and work activities. U.S. occupational scope."
+        },
+        {
+          "label": "Fashion Designer occupational tasks",
+          "href": "https://www.onetonline.org/link/summary/27-1022.00",
+          "note": "Reported titles, tasks and work activities. U.S. occupational scope."
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "Training, garment specifications and apparel work",
+      "links": [
+        {
+          "label": "DLA document details",
+          "href": "https://quicksearch.dla.mil/qsDocDetails.aspx?ident_number=208496",
+          "note": "A-A-59548, April 19, 2000 base document, cancellation April 9, 2021."
+        },
+        {
+          "label": "DLA finished measurements",
+          "href": "https://quicksearch.dla.mil/Transient/C7E8308481B64E3C89091C45F399A824.pdf#page=9",
+          "note": "Printed p.9, section 5.5, Half chest and Sleeve length at Medium/Large."
+        },
+        {
+          "label": "LATTC Fashion Technology",
+          "href": "https://www.lattc.edu/academics/aos/fashion-technology",
+          "note": "Official curriculum description, patternmaking and grading."
+        },
+        {
+          "label": "LACCD Fall 2026 class search",
+          "href": "https://mycollege-guest.laccd.edu/psc/classsearchguest/EMPLOYEE/HRMS/c/COMMUNITY_ACCESS.CLASS_SEARCH.GBL?Campus=LATTC&catalogid=228&strm=2268&subj=FASHDSN",
+          "note": "LATTC FASHDSN 228, Pattern Grading and Design I."
+        },
+        {
+          "label": "FIT Patternmaking certificate",
+          "href": "https://catalog.fitnyc.edu/undergraduate/credit-certificates/patternmaking/",
+          "note": "PM 255 Fit Analysis and Technical Documentation."
+        },
+        {
+          "label": "FIT Fashion Design AAS",
+          "href": "https://catalog.fitnyc.edu/undergraduate/majors/oneyearassociatedegreeprograms/fashiondesignmajor/",
+          "note": "Apparel specialization, FD 243."
+        },
+        {
+          "label": "FTC textile labeling",
+          "href": "https://www.ftc.gov/business-guidance/resources/threading-your-way-through-labeling-requirements-under-textile-wool-acts",
+          "note": "Covered product identification, fiber and origin rules."
+        },
+        {
+          "label": "BLS Fashion Designers",
+          "href": "https://www.bls.gov/ooh/arts-and-design/fashion-designers.htm",
+          "note": "Work duties, employers and entry."
+        },
+        {
+          "label": "University of Texas apparel careers booklet",
+          "href": "https://txa.utexas.edu/media/43/download?inline=#page=6",
+          "note": "Patternmaker role and its relationship to the approved design."
+        }
+      ]
+    }
+  ]
+}

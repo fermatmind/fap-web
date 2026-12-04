@@ -1,0 +1,575 @@
+{
+  "pairId": "property-real-estate-and-community-association-managers-vs-real-estate-sales-agents",
+  "locale": "zh-TW",
+  "title": "社群與物業管理主管 vs 不動產仲介與經紀營業員：大樓有修繕，誰管公告、誰處理物件揭露",
+  "description": "比較臺灣的社區經理（社群與物業管理主管）及不動產仲介與經紀營業員。看共用部分、物件說明、認可證與報酬。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "大樓公告大廳外廊要修繕，買方同一天問現在能不能通行。物業管理主管要查施工期、現場狀態、契約和管委會權限，交住戶看得懂的公告。仲介或經紀營業員要查委託、帶看與物件說明何時須補，指定文件交經紀人簽章。這頁的「社群」指社區與公寓大廈，不是社群媒體工作。若碰到出租、代收租金和住宅代管，先看是否進到另一套租賃住宅服務，再談哪類證明可以用。",
+    "roleA": {
+      "badgeTitle": "社群與物業管理主管",
+      "aliases": "物業管理主管、社區經理或事務管理",
+      "keywords": "管委會、共用部分、報修及公告",
+      "riasecLabel": "何倫 ECS"
+    },
+    "roleB": {
+      "badgeTitle": "不動產仲介與經紀營業員",
+      "aliases": "房仲、不動產經紀營業員",
+      "keywords": "委託、帶看、不動產說明書及簽章",
+      "riasecLabel": "何倫 ECS"
+    },
+    "interviewBoundaryTitle": "把實際交件問清楚",
+    "interviewBoundaryQuestions": [
+      "住戶公告和帶看資訊要從哪張表、哪個人核？",
+      "你想長期管同個案場，還是走交易與客戶溝通？"
+    ],
+    "riasecBoundaryNote": "何倫碼用於探索工作興趣。聘任、授權、資格與待遇需另逐項查。"
+  },
+  "topology": {
+    "title": "同一棟樓，住戶公告與物件說明各走哪裡",
+    "summary": "物業保存已報修與待驗收，仲介另核能說的物件事實。住戶公告和交易文件各經有權者。",
+    "ariaLabel": "兩種工作如何交接",
+    "leftZoneTitle": "社群與物業管理主管",
+    "leftSteps": [
+      {
+        "title": "核維護案與契約",
+        "detail": "查共用部分、報修單、規約、管理服務契約及管委會處理範圍。哪些工作需標案、追加或專業人員另分。"
+      },
+      {
+        "title": "把現況寫成住戶資訊",
+        "detail": "日程、替代動線及責任窗口可以分欄，驗收尚未完成就先留原狀態。"
+      },
+      {
+        "title": "取回核定後才更新",
+        "detail": "由管委會或有授權人確認公告，並留事項、版次與後續追蹤。"
+      }
+    ],
+    "centerZoneTitle": "交接與核可",
+    "upperBridge": {
+      "title": "管委會與物業",
+      "line1": "共用部分、報修與公告",
+      "line2": "按委託及決議辦理"
+    },
+    "lowerBridge": {
+      "title": "交易與揭露",
+      "line1": "物件、委託及說明書",
+      "line2": "經紀業核文件"
+    },
+    "rightZoneTitle": "不動產仲介與經紀營業員",
+    "rightSteps": [
+      {
+        "title": "查委託與交易資料",
+        "detail": "依經紀業流程核契約，物件說明及房仲廣告對照事實和具名的責任人。"
+      },
+      {
+        "title": "留在說明書的待查",
+        "detail": "材料有變就更新佐證，不用物業口頭回覆當成可代簽的交易證明。"
+      },
+      {
+        "title": "交有權者解說與簽章",
+        "detail": "指定文件由經紀人依法簽章，營業員依法協助；有未核欄要清楚告知組內。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "比交件、工具與工時",
+    "summary": "同看一棟樓可以做不同工作。分現況管理、交易揭露、訓練與排班來問。",
+    "roleAColumn": "社群與物業管理主管",
+    "roleBColumn": "不動產仲介與經紀營業員",
+    "expandButtonLabel": "展開2項對照",
+    "collapseButtonLabel": "收合補充對照",
+    "rows": [
+      {
+        "dimension": "主要交件",
+        "roleA": "公寓大廈巡查、公共設施報修、公費或廠商追蹤、住戶公告及管理紀錄。說明是已回報、已核、已施作還是已驗收。",
+        "roleB": "委託、物件資料、不動產說明書、看屋或交易流程的追蹤。需辨何種文件要交具經紀人資格人簽章。",
+        "id": "row-1",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "第一線工具",
+        "roleA": "報修單、管理服務契約、住戶通告、承商報價、管委會紀錄及公共基金或清冊。",
+        "roleB": "物件管理、產權或使用文件、帶看表、委託契約、交易說明、可查公開資料和聯絡紀錄。",
+        "id": "row-2",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "雇主與工作週期",
+        "roleA": "社區管理組織、公寓大廈管理維護公司、住宅或商辦委託。每月收支、住戶反映、驗收及臨時故障並不等量。",
+        "roleB": "經紀業的店面、居間、租賃或代銷業務；看屋、談判、委託及簽約時間按當事人，收入與成交可能有落差。",
+        "id": "row-3",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "責任與簽章",
+        "roleA": "管委會執行會議決議及管理維護，主管按契約協調；特定技術工作、對外契約或追加成本須回有權者。",
+        "roleB": "營業員協助經紀人執行業務，需經紀人簽章的指定文件交經紀業指派人，委託人簽章等條件另查。",
+        "id": "row-4",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "工作環境與勸退代價",
+        "roleA": "長期回同一社區的問題，遇報修、晚間例會和住戶爭議。要能將現況講清楚，即使暫無工程日期。",
+        "roleB": "看屋、開發、客戶改約或交易延遲常使時段不固定。需在市場變化、廣告正確和成交壓力間留紀錄。",
+        "id": "row-5",
+        "defaultVisible": true
+      },
+      {
+        "dimension": "學歷與轉職",
+        "roleA": "法定事務管理人員應有國中以上或相當學歷，講習測驗後申請認可證。一般監督與受任管理須看是否實際執行法定業務。",
+        "roleB": "營業員應有認可訓練合格或經紀人考試及格、登錄與證明；經紀人證另須考試及規定年資。考選部考試規定與雇主偏好分開核。",
+        "id": "row-6",
+        "defaultVisible": false
+      },
+      {
+        "dimension": "給付與風險",
+        "roleA": "分固定月薪、駐點、輪班、外勤及是否兼多案。管理費是受託公費，不等於主管收入。",
+        "roleB": "問底薪、前期保障、獎金及分配條件，交屋前何時入帳。服務報酬屬經紀業收取，內部獎酬再依契約。",
+        "id": "row-7",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "外廊維修公告仍是草稿，交易說明書尚未更新",
+    "summary": "模擬公寓大廈共用部分修繕。物業收到新公告草稿，帶看端持有舊版物件說明。正式狀態須各自查。",
+    "triggerLabel": "情境起點：",
+    "triggerBody": "外廊維修公告第二版仍草稿，說明書第一版；修繕完工和新說明書均未核。",
+    "triggerCaveat": "用合成條件及紙上角色，不聯絡住戶、買方或簽任何文件。",
+    "rows": [
+      {
+        "stage": "盤點維修與公告",
+        "roleLabel": "物業端",
+        "tone": "roleA",
+        "verifiedFacts": "二版為草稿，尚無完工確認。",
+        "openGaps": "何時可公告及當下能如何描述。",
+        "actionAndApproval": "社區經理查報修紀錄，管委會授權人核公告。"
+      },
+      {
+        "stage": "更新說明文件",
+        "roleLabel": "仲介端",
+        "tone": "roleB",
+        "verifiedFacts": "說明書一版，修繕未核。",
+        "openGaps": "需補何種公開事實及文件。",
+        "actionAndApproval": "營業員查公告及物件資料，指定經紀人核簽。"
+      },
+      {
+        "stage": "後續交接",
+        "roleLabel": "下一輪",
+        "tone": "neutral",
+        "verifiedFacts": "外廊現況和交易內容分開。",
+        "openGaps": "對外版本仍未核。",
+        "actionAndApproval": "只依各自權限與調查結果更新，不報改期或完工。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "如何確認交接完成",
+    "recoveryAcceptanceCriteria": "物業核公告是否為可發布版並記修繕狀態。房仲確認來源和仍未知的影響，指定經紀人核適用文件，不用草稿填已修畢。",
+    "defenseLayerNote": "共用部分報修狀態和法定交易揭露用途分開。只交換公開或獲授權的事實狀態，不交換住戶身分或門牌。"
+  },
+  "payAndCerts": {
+    "title": "薪資與資格：看實際工作和聘任",
+    "summary": "表列族群有邊界。問清同地區同職務的底薪、獎金及出勤，比只看職稱有效。",
+    "salaryHeading": "臺灣受僱原表能回答到哪裡",
+    "salaryBody": "勞動部正式表 3「不動產經紀人（含房屋仲介）」為 43,068 元、68.1 萬元；表 14 不動產經營及相關服務業子欄同列 42,584 元、67.1 萬元，沒有拆經紀人與營業員。「監督人員（含現場及辦公室主任、科／股長）」表 3 為 62,981 元與 98.1 萬元，表 14 該子欄 50,495 元與 84.0 萬元，只是廣泛監督工作背景，無社區物業主管獨立列。前值為 114 年 7 月全時受僱平均經常性薪資新臺幣元；後值為 113 年全年均在職平均所得新臺幣萬元。職範圍不同，不拿兩列比同城差額。\n\n物業可按常駐、跨案、值班及備援拆固定給付，查是否要兼行政或空屋巡檢。仲介按底薪、保障、業績及成交後分配，受僱與其他契約工作有差異。要分清店方收的服務費與個人獎金，也要問退款、成交延遲、廣告與交通支出。\n\n比較同城同資歷時先算保證年額，再把晚間開會、招租帶看、假日、交通與退案列進去。若一邊常駐、一邊按成交，先排同一月份的固定支出與最少可得報酬。薪資書面與工作資格文件一起核。",
+    "certs": [
+      {
+        "name": "公寓大廈事務及管理服務",
+        "officialScope": "事務管理人員原則為國中以上、講習並測驗合格、申請認可證。公司需依規許可及登記，管委會是依法律設立的管理組織。",
+        "workplaceBoundary": "管理主管若只督導承包公司而不執行法定管理維護事務，依實際職責判定。技術服務人員另有資格。",
+        "verificationTips": "查聘用或委任身分、認可證類別及權限，再看住戶公告與工程發包由誰核。"
+      },
+      {
+        "name": "經紀營業員與經紀人",
+        "officialScope": "營業員參訓現行須已成年。2027 年 7 月 1 日起，已成年者另須具高中以上學歷、考試院規定考試及格、適用學力鑑定證書或修正施行前曾領有營業員證明其中一項。訓練合格或經紀人考試及格後，向中央指定機構或團體登錄領營業員證明。經紀人考試及格且具至少一年經紀營業員經驗，才向地方政府請領經紀人證書。",
+        "workplaceBoundary": "營業員可協助，法定簽章由指定經紀人。委託、廣告及說明書要核程序，而非一份證可兼所有事。",
+        "verificationTips": "確認是哪一種證明。營業員證明有效四年並須依規重新登錄；經紀人現行應考資格另查考試院第 5 條。"
+      },
+      {
+        "name": "租賃住宅代管與包租",
+        "officialScope": "租賃住宅服務業適用獨立法制，依法有營業登記及管理人員條件。",
+        "workplaceBoundary": "管理住宅的委託，與公寓共用部分管理、仲介媒合責任不同。",
+        "verificationTips": "給雇主三個例子，分共用設施、媒合租約、管理租賃後續，另核可接哪件。"
+      }
+    ],
+    "interviewChecklistTitle": "拿聘書問清責任和給付",
+    "interviewChecklistQuestions": [
+      {
+        "label": "1",
+        "question": "物業服務、仲介及代管各需哪項資格？"
+      },
+      {
+        "label": "2",
+        "question": "晚間會議、駐點和帶看交通怎麼計？"
+      },
+      {
+        "label": "3",
+        "question": "簽章、續聘或獎酬需哪些書面證明？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "分開評估工作技能和條件",
+    "summary": "先用兩張合成紙試職涯，再查要不要值班、跑案場或開發。",
+    "skillsHeading": "可以練的技能",
+    "skillsOptions": [
+      {
+        "track": "roleA",
+        "label": "核公共區域報修",
+        "summary": "用時間、位置、權限與驗收欄寫待辦。",
+        "id": "check-1",
+        "interviewQuestions": [
+          "公共設施誰核修繕？"
+        ]
+      },
+      {
+        "track": "roleA",
+        "label": "將公告與內簽分開",
+        "summary": "查誰可公告什麼，資料版本如何留底。",
+        "id": "check-2",
+        "interviewQuestions": [
+          "施工前後的狀態何時更新？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "讀物件佐證",
+        "summary": "核委託、公開公告、房屋說明書與業務權限。",
+        "id": "check-3",
+        "interviewQuestions": [
+          "我是帶看、資料查核還是也要簽章？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "留下交易待查",
+        "summary": "物件未查清時標找誰、何時回和能否解說。",
+        "id": "check-4",
+        "interviewQuestions": [
+          "待補佐證怎樣入檔？"
+        ]
+      }
+    ],
+    "conditionsHeading": "願意承擔的條件",
+    "conditionsOptions": [
+      {
+        "track": "roleA",
+        "label": "住戶與臨時狀況",
+        "summary": "接受反覆聯繫和隨時更新維修狀態。",
+        "id": "check-5",
+        "interviewQuestions": [
+          "夜間值班或管委會多久一次？"
+        ]
+      },
+      {
+        "track": "roleB",
+        "label": "客戶和成交期限",
+        "summary": "接受假日看屋與獎金晚入帳的機會。",
+        "id": "check-6",
+        "interviewQuestions": [
+          "計薪及退案的書面安排？"
+        ]
+      },
+      {
+        "track": "common",
+        "label": "面對文件保密要求",
+        "summary": "查核資料與住戶資訊有使用邊界。",
+        "id": "check-7",
+        "interviewQuestions": [
+          "哪一種摘要可跨公司交？"
+        ]
+      },
+      {
+        "track": "common",
+        "label": "核外勤與兼案",
+        "summary": "不同大樓、分店或委託的交通和交班先算。",
+        "id": "check-8",
+        "interviewQuestions": [
+          "一次須跑多少據點？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "住戶公告和帶看資訊要從哪張表、哪個人核？",
+      "你想長期管同個案場，還是走交易與客戶溝通？"
+    ],
+    "crossTrackNote": "物業與仲介可共用部分資料用途，但實際職務需要各自證書及權責證明。",
+    "offlinePrintHint": "寫一份最想練的成品和一個要請雇主證明的條件。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：修繕草稿能拿去解說嗎",
+    "summary": "任選一軌，用下面的合成文件做紙上摘要，住戶、物件與人員都是代號。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公開文件：",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "全國法規資料庫｜公寓大廈管理條例",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070118",
+        "note": "第 3、10–11、36、41–45 條管理組織、共用部分、公司及人員。"
+      },
+      {
+        "label": "全國法規資料庫｜不動產經紀業管理條例",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060066",
+        "note": "第 4、5、13–15、21–24 條業務、證書、廣告及經紀人簽章。"
+      },
+      {
+        "label": "全國法規資料庫｜公寓大廈管理服務人管理辦法",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070132",
+        "note": "管理維護公司與事務、技術管理人員，學歷與認可證。"
+      }
+    ],
+    "factSummaryHeading": "題面與離線資料：",
+    "factSummary": "公開資料摘要：公寓大廈管理條例分管理組織和管理服務；不動產經紀業管理條例指定部分交易文件由經紀人簽章。離線欄是版、個別用途、待核與時點。\n\n四月十日十四時，外廊公告二版草稿，房仲說明書一版。修繕未確認完成，說明書未核更新。社區經理查報修、管委會授權人核公告；營業員查物件及公告，指定經紀人核簽。僅可共享已授權的狀態。",
+    "taskA": {
+      "title": "A 軌｜留一份公告待核單",
+      "instruction": "寫時間、兩版、未核狀態、可共享範圍；列誰查、誰核、下次查核及對外公告條件。"
+    },
+    "taskB": {
+      "title": "B 軌｜留一份帶看前查證單",
+      "instruction": "寫時點、兩版、待查及共享範圍，列查證和核簽人、下次查核及是否能更新說明書。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "任選一軌，共用兩項加上所選軌兩項都完成才算通過。",
+    "rubricItems": [
+      "共用：四月十日十四時，公告二版草稿、說明書一版。",
+      "共用：完工、說明書更新未核，限共享已授權狀態。",
+      "A軌：社區經理查報修，管委會授權人核公告。",
+      "A軌：有下次查核，公告經核才發布。",
+      "B軌：營業員查物件及公告，指定經紀人核簽。",
+      "B軌：有下次查核，未核不得代填已完工。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "四月十日十四時，公告二版是草稿，說明書一版。完工及說明書更新還沒核，限共享已授權狀態。社區經理十五時查報修及驗收紀錄，管委會授權人核公告。此刻留待查，經核可才作公告。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "四月十日十四時，說明書一版，公告二版仍草稿，外廊是否完工及說明書更新未知。營業員十六時查公告與物件資料，指定經紀人核簽。只共享已授權的狀態，未核時留一版及待查欄，不寫完工。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 天作品",
+    "title": "四週做社區物業或交易文件作品",
+    "summary": "用法規與公開表單加自造資料，沒有實際契約或當事人。",
+    "tracks": [
+      {
+        "id": "portfolio-1",
+        "title": "社群與物業管理主管",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀《公寓大廈管理服務人管理辦法》第 3、5 條，參照臺北建管處歷史認可證表的申請事項和結業證書欄。交一頁資格與組織圖。離線用申請類型、畢業與講習證明、核發及換證五欄，分管委會和受僱公司；資格以現行條文為準，各欄用自編資料。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "依合成社區做維修、費用核准和驗收表，找一筆未完工的情況，別人可追負責人。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "做一頁非敏感住戶公告，列日期、案場狀態與替代動線，由另一人找需核的兩處。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交住戶說明、修繕台帳及交班資料，請同學從公告上的一句回實際版本。"
+          }
+        ]
+      },
+      {
+        "id": "portfolio-2",
+        "title": "不動產仲介與經紀營業員",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "以公開經紀制度拆經紀人、營業員和經紀業的簽約及簽章權，逐格附來源。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用合成物件做一份來源索引，分公共資訊、委託內資料及不應外傳資料。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "做帶看前待查單與說明書差異表，讓同學找到一個可能誤報的欄。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交一份合成交易核對資料，另一人看得出收件、解說與簽章由誰做。"
+          }
+        ]
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "物業管理職務能直接去當房仲嗎？",
+      "answer": "物業經驗可幫查公寓、共用部分與維護狀況。要做經紀業的仲介或代銷，再看營業員或經紀人的各自資格及授權。",
+      "id": "faq-1"
+    },
+    {
+      "question": "物業和房仲收入怎麼比？",
+      "answer": "拆固定、夜間駐點、成交獎酬、外勤。問跨社區、能管驗收或取得經紀資格有無納入職級。只催進度或抄物件不能接權責時先核成長。同城近職級看保證額、工時、差旅和退款空檔，固浮依書面。",
+      "id": "faq-2"
+    },
+    {
+      "question": "事務管理人員具備認可證就能做管委會決議嗎？",
+      "answer": "證明有從事該類事務服務資格，管委會的組織、決議、契約和代理仍使用各自權限。請雇主說明管理職的採購及對外權責。",
+      "id": "faq-3"
+    },
+    {
+      "question": "經紀營業員能簽不動產說明書嗎？",
+      "answer": "法令指定的經紀人簽章由經紀業指派經紀人完成，營業員協助資料及執行，另有委託人簽章及解說交付條件。",
+      "id": "faq-4"
+    },
+    {
+      "question": "社區管理、招租和代管可以放同一張聘書嗎？",
+      "answer": "先分共用部分維護、媒合交易和租賃住宅服務，再核契約、資格和能受理的工作。有兼任也應把法定要求分開。",
+      "id": "faq-5"
+    },
+    {
+      "question": "2026 年物業系統、物件管理與 AI 可以做什麼？",
+      "answer": "可彙整報修、提示版本或整理已核資料。人仍核現場、事實、交易資訊、隱私和法定簽章；公開廣告或公告須走授權。",
+      "id": "faq-6"
+    }
+  ],
+  "tools": {
+    "title": "用一個工具接下一步",
+    "summary": "想追職缺時，把住戶公告與交易說明的核准人記到工作表。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "興趣｜60 題",
+        "meta": "興趣｜60 題",
+        "tone": "neutral",
+        "title": "何倫職業興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "purposeHint": "想找到有興趣的活動",
+        "description": "先找想投時間的工作活動，縮窄方向。",
+        "ctaLabel": "查看工作興趣"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式｜94 題",
+        "meta": "工作方式｜94 題",
+        "tone": "accent",
+        "title": "職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "purposeHint": "在意環境與工時",
+        "description": "將工作方式和實際職缺條件並排。",
+        "ctaLabel": "對照工作方式"
+      },
+      {
+        "id": "compare",
+        "badge": "任選兩職業",
+        "meta": "任選兩職業",
+        "tone": "roleA",
+        "title": "職業對照工具",
+        "href": "/zh-TW/career/compare",
+        "purposeHint": "搜尋時看見另一種職務",
+        "description": "另選兩個職業查各自的工作產出。",
+        "ctaLabel": "另選兩職業"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面談及作品",
+        "meta": "面談及作品",
+        "tone": "roleB",
+        "title": "職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet",
+        "purposeHint": "要帶問題去找雇主",
+        "description": "留下面談要問的技能、職缺和查證動作。",
+        "ctaLabel": "填職業探索工作表"
+      }
+    ],
+    "profileLinksLabel": "臺灣繁中職業檔案",
+    "profileLinks": [
+      {
+        "label": "社群與物業管理主管職業檔案",
+        "href": "/zh-TW/career/jobs/property-real-estate-and-community-association-managers"
+      },
+      {
+        "label": "不動產仲介與經紀營業員職業檔案",
+        "href": "/zh-TW/career/jobs/real-estate-sales-agents"
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "statistics",
+      "title": "勞動部職類薪資原件",
+      "links": [
+        {
+          "label": "勞動部｜114 年職類別薪資調查報告",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "調查方法、詳細表及正式附註。"
+        },
+        {
+          "label": "勞動部｜114 年職類別薪資調查正式表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "全時受僱職業細類月薪與全年所得。"
+        },
+        {
+          "label": "勞動部｜114 年職類別薪資調查正式表 14",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435014.ods",
+          "note": "不動產經營及相關服務業子欄。"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "制度、實務及練習原件",
+      "links": [
+        {
+          "label": "全國法規資料庫｜公寓大廈管理條例",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070118",
+          "note": "第 3、10–11、36、41–45 條管理組織、共用部分、公司及人員。"
+        },
+        {
+          "label": "全國法規資料庫｜公寓大廈管理服務人管理辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070132",
+          "note": "管理維護公司與事務、技術管理人員，學歷與認可證。"
+        },
+        {
+          "label": "全國法規資料庫｜不動產經紀業管理條例",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060066",
+          "note": "第 4、5、13–15、21–24 條業務、證書、廣告及經紀人簽章。"
+        },
+        {
+          "label": "考試院｜不動產經紀人考試規則",
+          "href": "https://law.exam.gov.tw/LawContent.aspx?id=FL020296",
+          "note": "第 5 條國內高中職以上畢業途徑及其他資格。"
+        },
+        {
+          "label": "全國法規資料庫｜營業員培訓現行適用第 2 條",
+          "href": "https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=D0060074&lnndate=20210611&lser=001",
+          "note": "2021 年公布版本第 2 條自 2023 年施行，已成年者可參訓；外國人準用。"
+        },
+        {
+          "label": "全國法規資料庫｜租賃住宅市場發展及管理條例",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060125",
+          "note": "租賃住宅服務業、包租代管與登記之不同條件。"
+        },
+        {
+          "label": "臺北建管處｜歷史認可證申請書表",
+          "href": "https://www.dbaweb.tcg.gov.tw/taipeilaw/law_content.aspx?ID=6097",
+          "note": "搜尋「公寓大廈事務管理人員認可證申請書」。讀申請事項、畢業學校、結業證書字號。歷史版僅用欄位，應辦資格以現行辦法為準。"
+        },
+        {
+          "label": "全國法規資料庫｜2027 年 7 月 1 日施行第 2 條",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060074&flno=2",
+          "note": "已成年且具四款資格之一；發布日及施行日期分列。"
+        },
+        {
+          "label": "全國法規資料庫｜管理人員認可證第 3 條",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0070132&flno=3",
+          "note": "匿名可讀：事務管理人員資格、講習及認可證附件；換證讀同辦法第 5 條。"
+        }
+      ]
+    }
+  ]
+}

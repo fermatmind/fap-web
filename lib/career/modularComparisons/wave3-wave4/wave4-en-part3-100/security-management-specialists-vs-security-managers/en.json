@@ -1,0 +1,510 @@
+{
+  "pairId": "security-management-specialists-vs-security-managers",
+  "locale": "en",
+  "title": "Security Management Specialist vs. Security Manager: Assessment or Resource Decisions?",
+  "description": "Compare security management specialists and security managers by work, pay evidence, training and state requirements.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A public GAO review found that VA medical-facility records did not document a decision for over 80% of security recommendations in a defined review period. In the same report, agency-wide police staffing data showed a 19.5% vacancy rate at a specified date. A security management specialist may ask what the evidence establishes; a security manager may ask what people, training and resources are needed to address an assigned program. Neither finding is a current assessment of a particular facility.\n\nSecurity management specialists assess needs, review policies and develop recommendations within an assigned scope. Security managers plan or coordinate security operations, people and resources. Employers can combine these tasks. Ask who owns an assessment, who can allocate staff and which decisions require a separate approval authority; a title alone does not confer guard registration, police powers or incident command.",
+    "roleA": {
+      "badgeTitle": "Security Management Specialists",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Security specialist, security advisor, security analyst",
+      "keywords": "Security policies, risk assessment, training records"
+    },
+    "roleB": {
+      "badgeTitle": "Security Managers",
+      "riasecLabel": "Holland ECI",
+      "aliases": "Security manager, corporate security manager",
+      "keywords": "Staff schedules, security budget, program priorities"
+    },
+    "interviewBoundaryTitle": "Find the decision behind the title",
+    "interviewBoundaryQuestions": [
+      "Who reviews and accepts a specialist’s assessment?",
+      "Which staffing or budget decisions may the manager approve?"
+    ],
+    "riasecBoundaryNote": "Holland labels are interest prompts, not evidence of competence, legal authority or an employer’s hiring decision."
+  },
+  "topology": {
+    "title": "An evidence finding meets a resource decision",
+    "summary": "The same program can need different handoffs.",
+    "ariaLabel": "Three specialist responsibilities and three manager responsibilities around simulated program records.",
+    "leftZoneTitle": "Security specialist",
+    "leftSteps": [
+      {
+        "title": "Define",
+        "detail": "Identify the assigned policy or training question."
+      },
+      {
+        "title": "Assess",
+        "detail": "Separate documented information from missing evidence."
+      },
+      {
+        "title": "Recommend",
+        "detail": "Send the finding to the program lead for review."
+      }
+    ],
+    "centerZoneTitle": "Simulated program",
+    "upperBridge": {
+      "title": "Public GAO review",
+      "line1": "Recommendation status",
+      "line2": "Staffing and resources"
+    },
+    "lowerBridge": {
+      "title": "Paper-only decisions",
+      "line1": "Evidence and status",
+      "line2": "Resource question"
+    },
+    "rightZoneTitle": "Security manager",
+    "rightSteps": [
+      {
+        "title": "Scope",
+        "detail": "Identify the assigned priorities and available time."
+      },
+      {
+        "title": "Compare",
+        "detail": "Show how the request relates to the allocation."
+      },
+      {
+        "title": "Refer",
+        "detail": "Present options to the designated approval authority."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare assessment and management responsibilities",
+    "summary": "A finding and a resource decision require different work products.",
+    "roleAColumn": "Security management specialist",
+    "roleBColumn": "Security manager",
+    "expandButtonLabel": "Show 3 more rows: conditions, entry and rules",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "purpose",
+        "dimension": "Primary contribution",
+        "roleA": "O*NET describes specialists assessing security needs, reviewing policies, preparing recommendations and working with others. A useful work product states the evidence, scope and an unanswered question. The employer decides who accepts a recommendation and what information a specialist may use. Ask for a nonconfidential example of an assessment and the role of the person who reviews it.",
+        "roleB": "Security managers plan or manage assigned security operations. A position can include staff, schedules and resource coordination, depending on the employer. Ask which decisions belong to the role, whether it has direct reports or contractors and who can approve additional staff time. A title does not establish authority over every incident or facility decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "deliverables",
+        "dimension": "Work products and tools",
+        "roleA": "A specialist can review security policies, risk assessment materials, training records and incident reports within an authorized assignment. A spreadsheet or document tracker can organize findings, but a missing entry is not proof of the event behind it. Ask who owns the source, how findings are validated and whether the job includes substantive analysis rather than only copying records. In a federal healthcare setting, GAO described risk-assessment recommendations and the need to document decisions; a corporate or consulting specialist may face a different evidence and reporting scope. A public aggregate is not a specific facility’s current security condition. A District of Columbia Department of General Services physical security specialist description includes reviewing facility assessments, past incidents and policy compliance under a supervisor, using security-program documentation. It describes one public employer and does not authorize a reader to inspect a site.",
+        "roleB": "A manager may use staff schedules, a security budget and reports to coordinate work and explain resource needs. A request exceeding an allocation is a decision question, not proof that a particular change is approved. Ask what data the manager receives, who controls the budget and how competing work is prioritized without revealing sensitive site details. GAO also describes resource constraints, staffing and training in a federal healthcare security program. In a private facility or an educational institution, a manager’s staffing, contracts and approval chain can differ. Compare the actual employer and scope rather than generalizing the report. Reno’s municipal security-program classification describes budget forecasting, expenditure monitoring and contract administration. A University of Utah campus and health-sciences security manager description emphasizes supervising daily operations and personnel. These are distinct employer examples, not universal duties or evidence of vacancies.",
+        "defaultVisible": true
+      },
+      {
+        "id": "decisions",
+        "dimension": "Authority and review",
+        "roleA": "A specialist’s assessment can recommend a change or identify missing information. The organization defines who can accept the recommendation and who can use the underlying material. Ask whether the role advises, designs, trains or leads an approved project. A risk assessment is not itself a credential, a deployment instruction or proof that every site faces the same risk.",
+        "roleB": "A manager can have delegated authority over some staff or spending while a director retains other decisions. Ask for an example of a staffing or budget proposal and the approval path. The person responsible for a security program may need to explain an uncomfortable tradeoff, revisit it when resources change and communicate the final decision to authorized staff.",
+        "defaultVisible": true
+      },
+      {
+        "id": "people",
+        "dimension": "People and communication",
+        "roleA": "A program lead, record owner and operational colleague can each answer a different part of a security question. A specialist may have to explain uncertainty to people who disagree with a finding. Ask whether the role involves presentations, policy review or coordination with contractors, and how confidential information is protected. The DC example connects a specialist to a supervising security professional and facility personnel; the deliverable is a documented assessment or recommendation rather than an assumed power to approve every change.",
+        "roleB": "A manager may coordinate employees, contractors and organizational leadership. The job can involve direct supervision or influence without direct reports. Ask how many staff are assigned, what support the manager receives and who covers decisions when the manager is unavailable. An organizational chart alone may not show which resource decisions are delegated. Reno’s classification places the security program under a facility manager, while the University of Utah description emphasizes campus and health-sciences staff supervision; reporting lines and services differ by employer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Working conditions and cost",
+        "roleA": "A specialist position may mix desk analysis, meetings and travel or site visits depending on the employer. Competing deadlines and evidence gaps can delay a recommendation. Ask about expected hours, after-hours availability, travel and the support provided for obtaining records. Avoid sharing actual site vulnerabilities or protected information in a public practice exercise.",
+        "roleB": "A manager can face schedule gaps, after-hours calls and responsibility for coordinating a response under an organization’s plan. The actual schedule and legal duties vary. Ask which availability is paid or recognized, how responsibilities are shared and what backup exists. A position with a broader title may have greater accountability without control over every resource.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and progression",
+        "roleA": "An employer may seek relevant experience, education or a combination of both. Ask whether paid training leads to supervised assessments, evidence analysis or policy recommendations rather than indefinite mechanical forwarding. Identify who checks the work and how a new specialist develops judgment within the employer’s permission and confidentiality rules.",
+        "roleB": "A manager role may require evidence of coordinating people, resources or operations. Ask how the employer evaluates prior supervisory experience, what decisions are delegated and whether paid training provides feedback on resource proposals. Moving from specialist to manager is possible, but neither title establishes a standard timetable or a guaranteed promotion.",
+        "defaultVisible": false
+      },
+      {
+        "id": "rules",
+        "dimension": "Credentials and state examples",
+        "roleA": "California BSIS regulates defined private patrol businesses and designated qualified managers; New York DOS describes requirements for specified security-guard activities. These rules do not automatically apply to every employee titled security specialist. Identify the actual activities and employer, then check the responsible state agency before relying on a credential.",
+        "roleB": "A corporate security manager is not automatically a California private patrol operator’s qualified manager or a New York registered guard. Business licensing, an individual registration, an optional certificate and an employer’s delegated authority answer different questions. Ask the employer and state agency how the actual work is classified.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One simulated program review packet",
+    "summary": "A specialist hands a source-labeled packet to a manager for a bounded resource review.",
+    "triggerLabel": "GAO public report: ",
+    "triggerBody": "A simulated director asks a specialist and manager to review one training packet summarizing a public GAO report. The packet keeps the FY2023–March 2025 recommendation-status aggregate separate from the May 31, 2025 agency-wide vacancy rate and FY2025 incentive figures reported by June 2025. It is not a current facility assessment.",
+    "triggerCaveat": "The packet, director, approver and records clerk are simulated; the GAO aggregates do not establish any real facility’s current condition or actual approval authority.",
+    "rows": [
+      {
+        "stage": "Status evidence",
+        "roleLabel": "Security specialist",
+        "tone": "roleA",
+        "verifiedFacts": "GAO reported decisions undocumented for over 80% of VA medical-facility recommendations in the stated period; approved indicates planned implementation; it does not establish whether implementation occurred.",
+        "openGaps": "The aggregate does not establish the status of a specific facility or the reason for each decision.",
+        "actionAndApproval": "The simulated specialist labels source periods and status definitions in the shared packet and hands it to the simulated manager. The simulated director alone may approve a written follow-up request."
+      },
+      {
+        "stage": "Resource question",
+        "roleLabel": "Security manager",
+        "tone": "roleB",
+        "verifiedFacts": "GAO reports the dated 19.5% agency-wide vacancy rate and nearly $17 million in incentives reported by June 2025 for the specified population and fiscal year.",
+        "openGaps": "The aggregate does not establish a specific facility’s staffing, the individual incentive amount or the effect on vacancies.",
+        "actionAndApproval": "The simulated manager adds a resource-information question, preserves the separate populations and dates, and returns the packet to the director. If the director approves the wording, an authorized records clerk may record the request; no spending or field action is authorized."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Documented paper follow-up",
+    "recoveryAcceptanceCriteria": "The simulated clerk records the director’s approval and attaches the approved request to the same packet. The check confirms that the status period, vacancy date and incentive population remain distinct and that no causal or facility-specific conclusion is added. This closes only the simulated document review.",
+    "defenseLayerNote": "A historical aggregate status, a point-in-time vacancy rate and fiscal-year incentives are different measures."
+  },
+  "payAndCerts": {
+    "title": "Pay evidence and state requirements",
+    "summary": "Both published wage displays use broader occupation groups.",
+    "salaryHeading": "Read the proxy boundaries before comparing pay",
+    "salaryBody": "The May 2025 75th percentile for the broader group shown for security management specialists was $114,010, above the $106,660 median for the broader group shown for security managers. These groups overlap but do not establish a specialist-to-manager wage gap. In 10th, 25th, median, 75th and 90th percentile order, the Business Operations Specialists, All Other group shows $47,880, $62,640, $83,050, $114,010 and $150,010. The Facilities Managers group shows $64,480, $82,020, $106,660, $138,870 and $176,120. Neither is a separate wage distribution for the exact security role. OEWS national estimates cover wage-and-salary employees and exclude self-employed income, overtime premiums and employer benefit costs.\n\nAn actual specialist or manager offer may include a base salary or hourly pay, with overtime eligibility, on-call terms, benefits and contingent payments set by the employer. A specialist may be paid for assessment or technical scope, while a manager’s grade may reflect staff or budget responsibility. These are questions for the written offer and employer’s compensation process, not proof that one title always earns more. Ask which training time, travel and after-hours availability are paid or otherwise recognized.\n\nCompare same-city offers using guaranteed base, expected paid hours, benefits, personal costs and reliable premiums. Ask whether paid training leads beyond copying records or forwarding requests to reviewed assessments or resource decisions. In a hypothetical five-year degree route, four study years at $15,000 wages plus a fifth at $42,000 produce $102,000; subtract $40,000 net tuition to leave $62,000. A paid-training route earning $40,000 each year less $2,000 total fees yields $198,000, or $136,000 more in this invented example. Both assume no borrowing, taxes, wage changes or unequal living costs and do not predict an offer. If borrowing is used, list proceeds separately from wages, subtract actual payments and show remaining debt.",
+    "certs": [
+      {
+        "name": "California private patrol business",
+        "officialScope": "California BSIS describes a Private Patrol Operator license and a designated Private Patrol Operator Qualified Manager certificate for a regulated business.",
+        "workplaceBoundary": "A corporate employee called a security manager is not automatically the qualified manager of a licensed private patrol operator.",
+        "verificationTips": "Describe the actual business and individual duties to BSIS and the employer before assuming the rule applies.",
+        "officialLinks": [
+          {
+            "label": "California BSIS application packet",
+            "href": "https://www.bsis.ca.gov/forms_pubs/ppo_app.pdf",
+            "note": "Rev. 10/2025, PDF page 1."
+          }
+        ]
+      },
+      {
+        "name": "New York security-guard activities",
+        "officialScope": "New York DOS describes registration and training requirements for specified security-guard activities, with stated exemptions.",
+        "workplaceBoundary": "A specialist or manager title alone does not establish that the individual is a registered guard.",
+        "verificationTips": "Ask DOS and the employer about the actual duties, exemptions and current requirements.",
+        "officialLinks": [
+          {
+            "label": "New York guard training requirements",
+            "href": "https://dos.ny.gov/security-guard-training-requirements",
+            "note": "Defined guard training and exceptions."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Work",
+        "question": "Which assessment or management deliverables does the role own?"
+      },
+      {
+        "label": "Pay",
+        "question": "What paid hours, on-call terms and benefits are guaranteed?"
+      },
+      {
+        "label": "Authority",
+        "question": "Who can accept a recommendation or approve more staff time?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Explore skills and conditions separately",
+    "summary": "The work you want to practice and the conditions you accept are different decisions.",
+    "skillsHeading": "Activities to investigate",
+    "skillsOptions": [
+      {
+        "id": "evidence",
+        "label": "Evidence and uncertainty",
+        "summary": "A specialist can trace a public finding to its population and period, then distinguish a documented decision from an implemented action. GAO’s aggregate VA review does not reveal the current status of a particular facility. Ask how the employer defines an assessment and checks evidence before presenting a recommendation. Avoid using real site-sensitive information in a public exercise.",
+        "interviewQuestions": [
+          "How is an assessment reviewed and what sources may a new specialist use?"
+        ]
+      },
+      {
+        "id": "resources",
+        "label": "Resources and tradeoffs",
+        "summary": "A manager may need to compare staffing, training and other resource needs. GAO’s VA report distinguishes a point-in-time agency-wide vacancy rate from an incentive expenditure for a defined group and year. Neither alone establishes the effect of spending. Ask who can approve resources and what information would support a responsible proposal.",
+        "interviewQuestions": [
+          "Which staffing or spending decisions are delegated to this role?"
+        ]
+      },
+      {
+        "id": "communication",
+        "label": "Writing the handoff",
+        "summary": "Both roles communicate with a program lead, a records owner or a director, but those recipients do not necessarily have the same authority. A good note identifies the known facts, the open question and the decision needed. Ask how the employer protects confidential records and routes a recommendation.",
+        "interviewQuestions": [
+          "Who receives a finding and who decides what happens next?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to compare",
+    "conditionsOptions": [
+      {
+        "id": "hours",
+        "label": "Hours and availability",
+        "summary": "Security positions can include travel or after-hours coverage, depending on the organization. Ask what schedule is expected, whether on-call time is paid or otherwise recognized and who provides backup. Compare the written conditions with your own constraints rather than assuming every specialist or manager works the same hours.",
+        "interviewQuestions": [
+          "What after-hours and travel commitments are part of the offer?"
+        ]
+      },
+      {
+        "id": "authority",
+        "label": "Responsibility and authority",
+        "summary": "A role can be accountable for a security program while requiring separate approval for a budget or staffing change. Ask for a real but nonconfidential example of how the organization assigns responsibility and resolves a resource gap. Do not assume police powers, guard status or incident command from the title.",
+        "interviewQuestions": [
+          "Which decisions can the position make without additional approval?"
+        ]
+      },
+      {
+        "id": "growth",
+        "label": "Paid training and progression",
+        "summary": "Ask whether a new employee receives feedback on an assessment or a staffing proposal, and how that work supports progression. Compare the written qualifications with your experience and costs. A specialist may move toward management, but the employer defines the required experience; a title or national wage proxy does not promise a raise.",
+        "interviewQuestions": [
+          "What reviewed work and paid learning lead to greater responsibility?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which responsibilities and decisions does the employer actually assign?"
+    ],
+    "crossTrackNote": "Evidence and coordination skills can transfer, while licensing and approval remain specific to actual duties and jurisdiction.",
+    "offlinePrintHint": "Write one question about paid hours and one about the authority to approve a resource change."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Read a public security review for two different decisions",
+    "summary": "Choose one five-minute paper-only track. Use the public aggregate report; do not assess a real facility, contact anyone or change a plan.",
+    "publicLinksHeading": "Public originals: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "GAO facility security review",
+        "href": "https://files.gao.gov/reports/GAO-26-107952/index.html",
+        "note": "2026 report: recommendation-status definitions and VA staffing/resource discussion."
+      },
+      {
+        "label": "CISA planning guide",
+        "href": "https://www.cisa.gov/sites/default/files/2025-02/Instructional_Guide_to_the_CISA_EAP_Template_20250204_508.pdf#page=6",
+        "note": "PDF page 6: illustrative roles; not an authorization for this exercise."
+      }
+    ],
+    "factSummaryHeading": "Public data and simulated handoff: ",
+    "factSummary": "GAO reported that VA medical facilities did not document decisions for over 80% of risk-assessment recommendations during fiscal years 2023 through March 2025. Its status note says approved indicates planned implementation; it does not establish whether implementation occurred. GAO also reports a 19.5% agency-wide VA police vacancy rate as of May 31, 2025 and nearly $17 million in fiscal 2025 recruitment, relocation and retention incentives reported by June 2025 for 2,940 officers across 92 medical centers. A simulated director asks a specialist and manager to prepare paper notes; the actual reviewer and approval authority are unknown.",
+    "taskA": {
+      "title": "Track A: Evidence finding",
+      "instruction": "Use GAO’s status discussion. Prepare a simulated note for the program lead and records analyst stating the aggregate, period and difference between approved and implemented. Do not infer a specific facility’s status."
+    },
+    "taskB": {
+      "title": "Track B: Resource note",
+      "instruction": "Use GAO’s staffing and incentive discussion. Prepare a simulated note for the director and specialist that states both measures and a resource question. Do not infer that incentives caused a vacancy change or approve spending."
+    },
+    "rubricTitle": "Check both common items and your track",
+    "rubricPassRule": "Meet both common checks and both checks for the selected track.",
+    "rubricItems": [
+      "Common: Identify GAO as the public source and keep the aggregate scope and dates distinct.",
+      "Common: Address both named recipients without claiming approval or a current facility assessment.",
+      "Track A: State over 80% of VA medical-facility recommendations lacked documented decisions in fiscal 2023 through March 2025.",
+      "Track A: Explain that approved indicates planned implementation; it does not establish whether implementation occurred; do not infer a specific site’s status.",
+      "Track B: State the 19.5% agency-wide vacancy rate as of May 31, 2025 and nearly $17 million in fiscal 2025 incentives reported by June 2025 for the stated group.",
+      "Track B: Ask a resource question without claiming the incentives caused a vacancy change or approving spending."
+    ],
+    "sampleAnswerALabel": "Evidence finding: ",
+    "sampleAnswerA": "Program lead and records analyst: GAO reports that VA medical facilities did not document decisions for over 80% of risk-assessment recommendations during fiscal 2023 through March 2025. Its status definition says approved indicates planned implementation; it does not establish whether implementation occurred. This aggregate does not establish a specific facility’s current status. The separate vacancy measure has a different date. This is a simulated note; approval and the actual reviewer are unknown.",
+    "sampleAnswerBLabel": "Resource note: ",
+    "sampleAnswerB": "Director and specialist: GAO reports a 19.5% agency-wide VA police vacancy rate as of May 31, 2025 and nearly $17 million in fiscal 2025 incentives reported by June 2025 for 2,940 officers across 92 medical centers. What training and staffing information would support a resource review? These measures do not establish that incentives caused a vacancy change or describe a specific facility today. The recommendation-status aggregate has a different period; I approve no spending."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use these resources to compare preferences and prepare source-based questions.",
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Security Management Specialists",
+        "href": "/en/career/jobs/security-management-specialists"
+      },
+      {
+        "label": "Security Managers",
+        "href": "/en/career/jobs/security-managers"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore work activities that interest you.",
+        "purposeHint": "Use when your direction is open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work conditions and preferences.",
+        "purposeHint": "Use when schedule and work structure matter.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Explore a different career comparison.",
+        "purposeHint": "Use when another occupation interests you.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career worksheet",
+        "description": "Save questions for an employer.",
+        "purposeHint": "Use before an interview.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "How do the roles differ?",
+      "answer": "A security management specialist can assess evidence and recommend changes. A security manager can organize assigned security work, people and resources. An employer may combine the responsibilities; ask who owns each decision."
+    },
+    {
+      "id": "median",
+      "question": "Which occupation has the higher national median wage?",
+      "answer": "O*NET displays a $83,050 median for a broader business-operations group and $106,660 for a broader facilities-management group. Neither is a separate median for the exact security occupation, so these figures do not establish a specialist-to-manager pay premium."
+    },
+    {
+      "id": "overlap",
+      "question": "Do the published wage groups overlap?",
+      "answer": "The broader business-operations group’s 75th percentile, $114,010, exceeds the broader facilities-management median, $106,660. The groups include other occupations; the comparison is not a prediction for either security role."
+    },
+    {
+      "id": "offer",
+      "question": "How should I compare offers and advancement?",
+      "answer": "Compare guaranteed base, paid hours, on-call terms and any conditional awards. Ask how assessment scope, staff responsibility or budget accountability affects the employer’s grade and review, and whether paid training leads to reviewed core work instead of only forwarding records. For illustration, $60,000 divided by 2,080 hours is about $28.85 per hour; divided by 2,340 hours it is about $25.64. These hypothetical figures exclude premiums and do not determine overtime eligibility. Compare same-city benefits and costs separately."
+    },
+    {
+      "id": "education",
+      "question": "How can I compare education and paid training?",
+      "answer": "Under the salary example’s invented assumptions, four study years and one work year produce $102,000 wages less $40,000 tuition, or $62,000. Five $40,000 training-route years less $2,000 fees yield $198,000, a $136,000 difference. No borrowing, taxes, wage changes or unequal living costs are assumed; the result is not a forecast. Separate loan proceeds from wages, subtract actual payments and show remaining debt if financing is used."
+    },
+    {
+      "id": "license",
+      "question": "Does either title always require a guard license?",
+      "answer": "No requirement follows from the title alone. California’s private patrol business framework and New York’s rules for defined guard activities answer different questions. Check the actual activity, employer and state with the responsible agency."
+    },
+    {
+      "id": "authority",
+      "question": "Does a security manager automatically have police powers?",
+      "answer": "No. A job title does not establish police powers, guard registration or authority to direct an incident. Ask the employer to identify the actual duties and legal and organizational authority."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI assist with in 2026?",
+      "answer": "Microsoft’s Copilot in Excel documentation describes summaries, trends and formulas in workbook data. If an employer approves the tool and data use, it could assist with a permitted spreadsheet; a person must verify sources, calculations and context. AI cannot approve a staffing change or establish that a real facility is safe. Do not upload protected information to an unapproved tool; vendor documentation does not prove availability or employer approval."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and national wage proxies",
+      "links": [
+        {
+          "label": "O*NET security management specialists",
+          "href": "https://www.onetonline.org/link/details/13-1199.07",
+          "note": "Occupation tasks."
+        },
+        {
+          "label": "O*NET security managers",
+          "href": "https://www.onetonline.org/link/details/11-3013.01",
+          "note": "Occupation tasks."
+        },
+        {
+          "label": "Specialist wage display",
+          "href": "https://www.onetonline.org/link/localwages/13-1199.07",
+          "note": "Broader business-operations group."
+        },
+        {
+          "label": "Manager wage display",
+          "href": "https://www.onetonline.org/link/localwages/11-3013.01",
+          "note": "Broader facilities-managers group."
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Employee wage scope."
+        },
+        {
+          "label": "Microsoft Copilot in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel",
+          "note": "Vendor description of workbook summaries and formulas."
+        },
+        {
+          "label": "DC DGS physical security specialist",
+          "href": "https://dgs.dc.gov/sites/default/files/dc/sites/dgs/publication/attachments/PSD%20-%20Physcial%20Security%20Specialist.pdf",
+          "note": "Public employer description, PDF p.1."
+        },
+        {
+          "label": "Reno municipal security classification",
+          "href": "https://www.governmentjobs.com/careers/reno/classspecs/newprint/1481880",
+          "note": "Public classification: program, budget and contracts."
+        },
+        {
+          "label": "University of Utah security manager",
+          "href": "https://www.hr.utah.edu/comp/jobcodetable.php?action=view&itemsperpage=5000&jobcode=1469&lastpage=lastpage&pagenumber=0&search=&searchfield=Title&sortorder=PSTitle+ASC",
+          "note": "University campus and health sciences role."
+        }
+      ]
+    },
+    {
+      "id": "state",
+      "title": "State examples",
+      "links": [
+        {
+          "label": "California BSIS private patrol packet",
+          "href": "https://www.bsis.ca.gov/forms_pubs/ppo_app.pdf",
+          "note": "PDF page 1; private patrol business and qualified manager."
+        },
+        {
+          "label": "New York DOS guard training",
+          "href": "https://dos.ny.gov/security-guard-training-requirements",
+          "note": "Defined guard activities and exceptions."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Public planning example",
+      "links": [
+        {
+          "label": "CISA planning guide",
+          "href": "https://www.cisa.gov/sites/default/files/2025-02/Instructional_Guide_to_the_CISA_EAP_Template_20250204_508.pdf#page=6",
+          "note": "PDF page 6; illustrative roles and responsibilities."
+        },
+        {
+          "label": "GAO facility security review",
+          "href": "https://files.gao.gov/reports/GAO-26-107952/index.html",
+          "note": "2026 report; aggregate recommendation-status and staffing discussion."
+        }
+      ]
+    }
+  ]
+}

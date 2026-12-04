@@ -1,0 +1,649 @@
+{
+  "pairId": "administrative-services-managers-vs-purchasing-managers",
+  "locale": "en",
+  "title": "Administrative Services Managers vs. Purchasing Managers: Who Defines the Need and Who Awards the Order?",
+  "shortTitle": "Administrative Services Managers vs. Purchasing Managers",
+  "description": "Compare U.S. administrative services and purchasing management by service ownership, supplier decisions, wage percentiles, entry routes, and a paper purchase order.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Twelve new hires report Monday. The office manager needs twelve usable desks, and the purchasing manager needs a supplier who can deliver and install them by Friday. Administrative services management is about getting the office ready to operate. Purchasing management is about acquiring what the office needs on terms the organization can defend. Choose the first if you want to solve the problems employees encounter when they actually use a service. Choose the second if your instinct is to put competing offers on the same footing and explain why one should win. On a small team, find out whether the role owns one of those decisions, prepares both records for review, or also has delegated signature authority.",
+    "roleA": {
+      "badgeTitle": "Administrative Services Managers",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Administrative manager, administrative director",
+      "keywords": "Office support, readiness plans, service procedures, records"
+    },
+    "roleB": {
+      "badgeTitle": "Purchasing Managers",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Procurement manager, purchasing director",
+      "keywords": "Bid tabulation, supplier reviews, purchase orders, contract terms"
+    },
+    "interviewBoundaryTitle": "Two questions about ownership",
+    "interviewBoundaryQuestions": [
+      "Could you show me an anonymized service requirement and tell me who verifies that users are ready on day one?",
+      "May I see what goes in an award recommendation and who checks the file before the order goes out?"
+    ],
+    "riasecBoundaryNote": "Both Holland badges foreground Enterprising and Conventional interests. The third letter for each comes from FermatMind’s underlying six-dimensional interest vector. Use the badges to compare the appeal of organizing people and records, then judge job readiness with actual work samples."
+  },
+  "topology": {
+    "title": "From an internal need to a supplier commitment",
+    "summary": "A requisition starts with what the worksite needs, including the day the goods must be ready for use. A purchase order states what the supplier is being asked to provide under an authorized purchase. The receiving report records what arrived and flags differences. This separation gives finance a clear trail when the invoice arrives and gives the office a way to distinguish a late installation from a correct delivery that the worksite was unprepared to receive.",
+    "ariaLabel": "Service requirements travel to the buyer and delivery terms travel back",
+    "leftZoneTitle": "Office services",
+    "rightZoneTitle": "Purchasing",
+    "centerZoneTitle": "Dated service requirement",
+    "upperBridge": {
+      "title": "Request to buyer",
+      "line1": "Quantity and service date",
+      "line2": "Acceptance conditions"
+    },
+    "lowerBridge": {
+      "title": "Buyer to requester",
+      "line1": "Promised terms",
+      "line2": "Lead time or exception"
+    },
+    "leftSteps": [
+      {
+        "title": "Define service",
+        "detail": "Translate a user need into a quantity and date."
+      },
+      {
+        "title": "Prepare site",
+        "detail": "Record access, room readiness, and receiving staff."
+      },
+      {
+        "title": "Verify outcome",
+        "detail": "Report exceptions against the agreed terms."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Choose route",
+        "detail": "Check the purchasing method and authority."
+      },
+      {
+        "title": "Compare offers",
+        "detail": "Match scope, price, and delivery."
+      },
+      {
+        "title": "Document order",
+        "detail": "Route the selected terms for authorized release."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What each manager leaves behind",
+    "summary": "Start with the document a successor would need. An administrative manager leaves an operating service other people can run. A purchasing manager leaves an acquisition history another buyer can reconstruct. The same furniture, records vendor or shared equipment can appear in both files for different reasons.",
+    "roleAColumn": "Administrative Services Managers",
+    "roleBColumn": "Purchasing Managers",
+    "expandButtonLabel": "Show 3 more rows: Entry route, Authorization lane, Industry cycle",
+    "collapseButtonLabel": "Hide Entry route, Authorization lane, Industry cycle",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "Office launches",
+        "roleA": "Translate a move plan into available seats, access windows and a receiving checklist. If teams start in stages, show which areas can open with borrowed inventory and which depend on a delivery. An internal services team at a campus or corporate office can use this work to decide when to change an employee-facing date.",
+        "roleB": "Set up a bid tabulation in which delivery, assembly and acceptance are visible beside unit price. For the same project, ask suppliers to quote against a consistent statement of work, with assumptions labelled so a proposal that leaves installation out does not appear artificially cheap.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "Recurring services",
+        "roleA": "Own the service objective for mail, records, meeting support or a shared service desk. Track which requests bounced back because ownership was unclear and revise the procedure where you have the authority. In records work, a records retention schedule identifies disposition rules and the responsible owner.",
+        "roleB": "Maintain the sourcing record for a vendor service. Compare what the supplier can commit to, how performance will be reviewed and who handles a contract change. For a rebid, a usable contract history distinguishes failure to deliver the agreed service from an internal demand change.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "Supply interruption",
+        "roleA": "Build a backup service plan when a supplier date slips. Specify which locations or shifts have a workaround and which need a manager’s decision. Keep employee notice, temporary stock and the acceptance record aligned so the team has one version of what will happen.",
+        "roleB": "Check substitutions against specifications and the authority to modify the deal. Preserve the original promise, the proposed change and the decision. For an alternate supplier, compare contractual availability and lead time before treating a catalog listing as inventory reserved for the company.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "Front-line tools and records",
+        "roleA": "Use a work order or ticket queue, inventory list, coverage roster and facilities calendar. A useful spreadsheet maps location, asset and readiness status. In an ERP or other record system, keep the requisition and the receiving report linked but leave disputed acceptance for the designated decision owner.",
+        "roleB": "Use quote templates, an ERP purchasing module, a contract repository and supplier scorecards where the employer has them. The bid comparison should show units of measure, delivery terms and exclusions explicitly. A tool can calculate totals after the buyer establishes a valid basis for the comparison.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "Conditions and trade-offs",
+        "roleA": "Site walkthroughs, delayed movers and employee escalations can interrupt desk work. A role combining on-site service calls with office administration can be a poor fit if you need long quiet blocks or cannot accommodate installation windows. Ask for the last move schedule and who answered the calls when something arrived late.",
+        "roleB": "Competitive bids and supplier breakdowns can cluster around an award or shortage. The difficult part is holding scope stable through revisions while colleagues want an early answer. Verify actual supplier visits, travel and after-hours escalation instead of assuming the role sits at a desk every day.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "Entry route",
+        "roleA": "Build a move, records inventory or vendor-service example as an office coordinator. A degree and related experience are a standard BLS preparation pattern for managers. A reviewable work sample shows what you fixed, how users experienced it and what happened after the change.",
+        "roleB": "Start as a buyer, purchasing agent or sourcing support worker where the employer offers a path to supervised evaluations and negotiations. A purchasing manager supervises purchases and related staff or activity. A neatly maintained vendor list alone gives little evidence of award reasoning.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "Authorization lane",
+        "roleA": "An internal service owner can document readiness or report a discrepancy. Contract acceptance or delegated spending can belong to someone else. In a mixed posting ask for a sample purchase threshold and the named person who accepts the work when the delivery is disputed.",
+        "roleB": "A bid evaluator can recommend an award. The governing procurement rules and entity’s delegations tell you who may commit funds, issue the order or amend it. Ask who would sign the contract if the hiring manager or buyer had prepared the entire selection file.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "Industry cycle",
+        "roleA": "Compare a university’s opening calendar with an office consolidation or a shared-services change. Identify the deadline the team cannot move and what it controls upstream. Service readiness may depend on room assignments, staff schedules and physical receiving space as well as supplier capacity.",
+        "roleB": "Compare repetitive replenishment with a capital purchase or a public competitive cycle. Contract renewals and category strategies reward different work from expediting a single shipment. In supplier-facing interviews ask whether you will maintain catalog items, run competitions or own supplier performance follow-up.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The chairs are in the building. Can the floor open?",
+    "summary": "In a simulated office fit-out, a truck unloads the full number of cartons. The installation crew is booked for the next day, and some workstations in the receiving log are assembled while others are still boxed. The office opens on Monday only if escorted setup finishes and the workstations pass the agreed acceptance check.",
+    "triggerLabel": "Delivery status update: ",
+    "triggerBody": "The delivery ticket says complete, the invoice includes installation, and the office coordinator can verify only shipment receipt. The requisition’s intended service date is one day earlier than the vendor's proposed completion.",
+    "triggerCaveat": "This case assigns service readiness to the office manager and spending release to the delegated buyer. A public entity and a private company can allocate acceptance differently. Match those roles to the actual file before using any job title as a signature instruction.",
+    "rows": [
+      {
+        "stage": "Confirm arrival",
+        "roleLabel": "Office services lead",
+        "tone": "roleA",
+        "verifiedFacts": "The cartons are on site and the room can take an installation crew.",
+        "openGaps": "The count of assembled, usable units and the inspection result are still open.",
+        "actionAndApproval": "Update the receiving report with received versus ready quantities. Route the incomplete service issue to the contract owner and ask the office sponsor to decide whether to use borrowed stations."
+      },
+      {
+        "stage": "Check the deal",
+        "roleLabel": "Purchasing manager",
+        "tone": "roleB",
+        "verifiedFacts": "The signed order controls the quantity, install commitment and delivery language.",
+        "openGaps": "The revised date is a supplier proposal and the invoice has not been cleared against the acceptance record.",
+        "actionAndApproval": "Check whether the proposed schedule fits the order. Send a written disposition for signature if terms change and route any payment hold through the organization’s designated process."
+      },
+      {
+        "stage": "Close with evidence",
+        "roleLabel": "Service and purchasing leads",
+        "tone": "roleA",
+        "verifiedFacts": "Installation and destination inspection can be checked against the signed terms.",
+        "openGaps": "Any remaining shortfall stays assigned to a named person with a date.",
+        "actionAndApproval": "The designated receiving official records acceptance and purchasing reconciles the record with the invoice before the authorized payment workflow proceeds."
+      }
+    ],
+    "recoveryAcceptanceTitle": "The handoff is ready when the records agree",
+    "recoveryAcceptanceCriteria": "The site file names the workstations that are ready, the accepted quantity, the required and actual install dates and whoever verified the condition. The purchase file carries the same item and service identifiers, an approved disposition for any exception and the traceable acceptance record. If only part of the delivery is accepted, keep the outstanding balance visible rather than closing the whole order.",
+    "defenseLayerNote": "Federal acquisition rules illustrate required purchase order fields and distinguish acceptance against contract quality and quantity from merely receiving a shipment. California's state master-agreement instructions use supplier and purchasing authority checks. New York’s centralized contracts have their own authorized purchase documents. None of these samples supplies the approval limits for a private employer."
+  },
+  "payAndCerts": {
+    "title": "Compare the pay grade and the authority behind it",
+    "summary": "When a posting combines office services and buying, look at the responsibility being priced. A site service budget, a team’s performance target and a category spend portfolio are different kinds of accountability.",
+    "salaryHeading": "U.S. wages and offer terms",
+    "salaryBody": "The purchasing median is higher in the national table, yet the administrative 75th percentile exceeds the purchasing median. The May 2025 national BLS OEWS annual values, in order from the 10th, 25th and 50th to the 75th and 90th percentiles, were Administrative Services Managers (SOC 11-3012) at $67,100, $86,460, $114,130, $157,420, $207,720 and Purchasing Managers (SOC 11-3061) at $92,490, $115,550, $148,080, $182,270, $223,280. These are exact detailed occupation rows from the same survey, time, national market and USD-per-year unit. You can subtract two like percentiles as descriptive national thresholds. OEWS reports straight-time gross wages for covered employees, omitting overtime premiums, employer-paid benefits and self-employment. A difference between medians cannot price a local move or explain why pay differs.\n\nOffice services salary can be tied to an employer’s operating grade or pay band, and a written plan may add bonus eligibility for budget or service performance. A private procurement offer can combine a base grade with a bonus plan referencing category performance or supplier outcomes. What gets counted as savings depends on the plan's baseline and measures. A public position can have salary steps and rules for movement between grades. The target bonus and all conditions need to be listed separately from guaranteed cash.\n\nAlign the metro and scope first: one building versus a portfolio, and buyer support versus delegated purchasing and team leadership. Verify paid weeks, benefits, travel, irregular coverage and incentive rules. For the degree route, subtract grants from attendance costs and list loans, interest and time outside paid work separately. A real paid training or registered apprenticeship vacancy pays from the start date and can run alongside related instruction, but neither management title is a general apprentice credential. Compare the net cash retained by year five from an actual coordinator or buyer offer versus school plus the first realistic staff role.",
+    "certs": [
+      {
+        "name": "Degree and related experience",
+        "officialScope": "BLS education and experience categories describe typical hiring preparation, with variation by job and employer.",
+        "workplaceBoundary": "A degree can help clear a screen. It conveys neither purchasing authority nor automatic management grade.",
+        "verificationTips": "Match the job’s minimum qualifications and experience substitutions alongside the responsibilities of its first year.",
+        "officialLinks": [
+          {
+            "label": "BLS Employment Projections Table 1.2",
+            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+            "note": "Use the cited SOC rows for education and related experience categories."
+          },
+          {
+            "label": "Federal Student Aid offer comparison",
+            "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+            "note": "Total costs, grants and scholarships, and the separate treatment of loans."
+          }
+        ]
+      },
+      {
+        "name": "Delegated purchasing authority",
+        "officialScope": "A public purchasing delegation or private signature delegation is organization-specific. California state master-agreement guidance requires its departments to review user and authority instructions.",
+        "workplaceBoundary": "A role may build the bid file while an authorized official signs. New York centralized contract instructions describe purchase orders and agreements for covered New York State transactions.",
+        "verificationTips": "Find the entity’s authority policy and the current job’s work assignment before paying for training claimed to confer signature rights.",
+        "officialLinks": [
+          {
+            "label": "California DGS guidance on master agreements",
+            "href": "https://www.dgs.ca.gov/PD/Resources/SCM/TOC/16/16-10-1",
+            "note": "User instructions, authorized suppliers and delegated purchasing authority."
+          },
+          {
+            "label": "New York State Comptroller centralized contracts",
+            "href": "https://www.osc.ny.gov/state-agencies/gfo/chapter-xi/xi8a-centralized-contracts",
+            "note": "Centralized contract purchasing by purchase order or authorized agreement."
+          }
+        ]
+      },
+      {
+        "name": "Records or acceptance responsibility",
+        "officialScope": "A records schedule supplies disposition instructions in its records system. Federal receiving and acceptance rules have a contract-specific scope.",
+        "workplaceBoundary": "Managing records or logging receipt is different from having authority to destroy records or accept an invoice. Observe the actual review step when evaluating a posting.",
+        "verificationTips": "Request the type of record or purchase this position handles and the job title of the final reviewer.",
+        "officialLinks": [
+          {
+            "label": "National Archives General Records Schedules",
+            "href": "https://www.archives.gov/records-mgmt/grs.html",
+            "note": "Current index, Transmittal 37, especially GRS 4.1 and 5.1. Federal scope."
+          },
+          {
+            "label": "Federal Acquisition Regulation acceptance",
+            "href": "https://www.acquisition.gov/far/46.501",
+            "note": "Acceptance and contract quality and quantity, within federal contracting."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Write the comparable terms in the offer file",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Site span",
+        "question": "Which sites and support teams count toward my job grade?"
+      },
+      {
+        "label": "Buying scope",
+        "question": "What spend, category or signature limit belongs to this grade and who sets it?"
+      },
+      {
+        "label": "Conditional pay",
+        "question": "Which review period, metric and trigger determine a payment under the written policy?"
+      },
+      {
+        "label": "First decision",
+        "question": "Can I lead a service correction or draft a reviewed award recommendation in my first cycle?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Choose the work and the working conditions separately",
+    "summary": "Someone who enjoys supplier analysis may still rule out a role with heavy travel. Someone who enjoys helping an office run may rule out a service desk with continuous interruptions. Use each section on its own.",
+    "skillsHeading": "Skills to practice",
+    "conditionsHeading": "Conditions to verify",
+    "skillsOptions": [
+      {
+        "id": "skill-0",
+        "track": "roleA",
+        "label": "Define readiness",
+        "summary": "Write a plain-language criterion for when staff can start work in a newly prepared area.",
+        "interviewQuestions": [
+          "Which readiness metric survives into a site handover?"
+        ]
+      },
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Assign service owners",
+        "summary": "Build an escalation route that tells staff when a request changes hands.",
+        "interviewQuestions": [
+          "Can I update procedures after testing a better service route?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Reconcile bids",
+        "summary": "Show which offers include delivery and setup before comparing totals.",
+        "interviewQuestions": [
+          "Could I present an annotated bid tab to the selection lead?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "Keep a decision trail",
+        "summary": "Describe how you would retain a corrected supplier quote without losing its predecessor.",
+        "interviewQuestions": [
+          "What gets retained when a supplier changes lead time?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "condition-0",
+        "track": "roleA",
+        "label": "Protect focus time",
+        "summary": "Consider the impact of urgent tickets and scheduled site checks on planning work.",
+        "interviewQuestions": [
+          "Which shifts cover escalations when I am working on a project?"
+        ]
+      },
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Check physical presence",
+        "summary": "Fit the walking and presence at workplace changes to your schedule and access needs.",
+        "interviewQuestions": [
+          "Can I see a move weekend or facilities calendar before deciding?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Account for travel",
+        "summary": "Separate occasional supplier review trips from a territory with recurring overnight travel.",
+        "interviewQuestions": [
+          "How much of this quarter’s calendar was on supplier sites?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "track": "roleB",
+        "label": "Work through conflict",
+        "summary": "Decide whether defending unchanged criteria through an urgent purchase is acceptable.",
+        "interviewQuestions": [
+          "Who takes over when the business owner disputes the recommendation?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Could you show me an anonymized service requirement and tell me who verifies that users are ready on day one?",
+      "May I see what goes in an award recommendation and who checks the file before the order goes out?"
+    ],
+    "crossTrackNote": "A buyer can learn receiving and service design through an installation handoff. A service coordinator can learn sourcing by drafting specifications and joining a supervised offer comparison. Neither training step changes the work hours the jobs actually require.",
+    "offlinePrintHint": "Print the questions or keep them beside the posting and your work sample."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a five-minute receiving or buying decision",
+    "summary": "Pick one track. Use the federal purchase order fields as the model and the complete simulated packet below. Write a short note on paper or in a local file. The federal rule is background for the document structure, and the simulated office supplies its own roles.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Purchase order field guide: ",
+    "factSummaryHeading": "Offline purchase and receiving packet: ",
+    "publicLinks": [
+      {
+        "label": "GPO federal purchase order provision",
+        "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title48-vol1/pdf/CFR-2025-title48-vol1-sec13-302-1.pdf",
+        "note": "PDF pages 1–2, paragraph (b), quantity or scope, required date and inspection."
+      }
+    ],
+    "showPublicLinkNotes": true,
+    "factSummary": "The federal public reference lists quantities or scope, a determinable delivery date and inspection provisions. The simulated order R24 requires 12 assembled desks by Friday at 3 p.m., including destination inspection. The loading slip records 12 cartons on Thursday. At Friday noon, 8 desks are assembled and pass inspection, 4 remain boxed and the supplier estimates Monday for those four.\n\nThe office needs all 12 desks Monday at 9 a.m. It has two loaners it can put out without buying anything. The office lead may prepare loaners and report readiness to the service sponsor, who decides changes to the opening plan. The receiving official records acceptance. The purchasing lead may draft an exception and only the delegated signer may amend the order. No amendment, second inspection or confirmed Monday completion time is on file.",
+    "taskA": {
+      "title": "Service track",
+      "instruction": "Write the Friday readiness message. Count the desks you can rely on at opening after deploying both loaners, give the shortfall and route the outstanding service gap to the named roles."
+    },
+    "taskB": {
+      "title": "Buying track",
+      "instruction": "Draft the order exception in four lines. Distinguish delivery from inspection, write the nominal due time, state what remains open and identify who can approve a change and log acceptance."
+    },
+    "rubricTitle": "Compare your decision against the record",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Choose one track and meet both common checks plus the two checks for your track.",
+    "rubricItems": [
+      "Common: Retain order R24 and distinguish the 12 cartons from the 8 inspected desks.",
+      "Common: Treat Monday as an estimate with the completion time unconfirmed.",
+      "Track A: State 10 dependable desks and a two-desk shortfall after the loaners.",
+      "Track A: Assign the readiness log and unresolved acceptance to the proper owners.",
+      "Track B: Preserve Friday at 3 p.m. and isolate the four pending desks.",
+      "Track B: Route any amendment to the delegated signer and acceptance to the receiving official."
+    ],
+    "sampleAnswerALabel": "Track A sample receiving note: ",
+    "sampleAnswerBLabel": "Track B sample buying note: ",
+    "sampleAnswerA": "For R24 the Thursday slip records 12 cartons. As of Friday noon we have eight inspected desks and can set out two loaners, so Monday’s team can count on 10 and is short by two. I will prepare the loaners and report the gap to the service sponsor. The receiving official owns acceptance of the four boxed desks after inspection. Purchasing should follow up on Monday's unconfirmed estimate. My readiness count stays at 10 until the missing desks are available.",
+    "sampleAnswerB": "R24: Thursday's slip records 12 cartons. By Friday noon eight assembled desks passed inspection.\nFour remain boxed. Keep Friday’s 3 p.m. deadline in the file. Monday is an estimate with no confirmed time.\nPurchasing can draft a proposed change. The delegated signer can approve a revised purchase order.\nOnce assembly and inspection of the other four are documented, the receiving official records acceptance. Leave both the amendment and any further acceptance open until recorded."
+  },
+  "tools": {
+    "title": "Choose the next office or buying decision",
+    "summary": "Use the link that addresses your uncertainty, then take the resulting question or evidence to a job posting.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Start with preferred activities if both jobs sound plausible from their names.",
+        "purposeHint": "Use the interest pattern to pick an artifact to investigate first.",
+        "ctaLabel": "Explore my interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Compare reactions to simultaneous office demands and structured supplier decisions.",
+        "purposeHint": "Use the work-style result to identify a condition to check at an interview.",
+        "ctaLabel": "Check my work preferences",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare two roles",
+        "meta": "Career comparison",
+        "tone": "roleA",
+        "title": "Choose another career pair",
+        "description": "Put a buyer, office coordinator or another management opening against one of these routes.",
+        "purposeHint": "Use this when your shortlist already has two roles.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record interview actions",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Write down the document, reviewer and condition you plan to verify.",
+        "purposeHint": "Use the notes to ask one concrete question in the first interview.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Open each career profile",
+    "profileLinks": [
+      {
+        "label": "Administrative Services Managers",
+        "href": "/en/career/jobs/administrative-services-managers"
+      },
+      {
+        "label": "Purchasing Managers",
+        "href": "/en/career/jobs/purchasing-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "What would make two offers with the same salary diverge?",
+      "answer": "Scope and pay rules can make identical base figures lead to different first-year value. Procurement can attach an incentive to a defined savings baseline, while office operations can assign a service-grade step or pay for eligible coverage. Record the fixed amount and contingent amount separately. Ask where category leadership, supervisor authority or ownership of a service improvement appears in the next grade’s rubric. An order-entry job with no offer evaluation, or a ticket assignment job that never reviews a failed service, gives limited evidence of higher-level work. In the same city, add cash actually guaranteed over the same paid months, then compare retirement contributions, travel reimbursements and after-hours commitments on separate lines. A future promotion belongs in a separate written scenario."
+    },
+    {
+      "id": "hybrid",
+      "question": "Can one person both specify an order and select the supplier?",
+      "answer": "Yes, a posting can combine internal requests with supplier work. The approval method determines whether those duties can be exercised together in a particular transaction. Using the same person for both preparation tasks leaves a second question: who performs the independent check, signs and accepts the work? In an interview, ask the manager to trace those three actions from the actual policy."
+    },
+    {
+      "id": "procure",
+      "question": "What happens when the cheaper quote excludes setup?",
+      "answer": "Compare each offer against the service requirement. A quote with setup omitted can require separate spend or make the deadline impossible. List the omitted component, confirm whether the buying rules allow a clarification or revised offer and preserve both versions. Administrative services supplies the operational consequence, such as delaying one team’s start, and procurement explains what can be considered in the evaluation."
+    },
+    {
+      "id": "career",
+      "question": "Which entry job gets me closer to managing?",
+      "answer": "Choose office coordination if you want to take service delivery, records and readiness responsibilities. Choose an assistant buyer or purchasing agent opening for exposure to quote review and supplier performance. Read the outputs in the job description. The strongest bridge is a piece of work that the future hiring manager can review, such as a service change measured after implementation or a comparison that explains why a rejected offer failed a requirement."
+    },
+    {
+      "id": "public",
+      "question": "How is buying for a government entity different?",
+      "answer": "Treat the entity’s purchasing method, signature limits and records requirements as part of the work. Federal purchase order rules offer an example of required fields. A California master agreement or a New York centralized contract has its own buying instructions. A commercial procurement portfolio can still be relevant if it explains how the candidate preserves price comparisons, corrects errors and documents who had authority to commit the purchase."
+    },
+    {
+      "id": "automation",
+      "question": "What can office and procurement software handle in 2026?",
+      "answer": "Excel Power Query can merge a requisition table and a supplier data table on defined keys. An ERP can route a prepared record through configured workflow. A person has to check unit conversions, terms and whether a join omitted or duplicated lines. The service owner checks whether a delivery solves the need and the delegated buyer makes or routes the purchasing decision. Treat a suggested match as a record to review before it affects an award or payment."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "U.S. occupations and wage methodology",
+      "links": [
+        {
+          "label": "O*NET occupation tasks, 11-3012.00",
+          "href": "https://www.onetonline.org/link/summary/11-3012.00",
+          "note": "Tasks, reported titles, preparation and work setting."
+        },
+        {
+          "label": "BLS wage data in O*NET, 11-3012.00",
+          "href": "https://www.onetonline.org/link/localwages/11-3012.00",
+          "note": "Annual wage table, United States row, May 2025 national estimates, 10th through 90th percentiles."
+        },
+        {
+          "label": "O*NET occupation tasks, 11-3061.00",
+          "href": "https://www.onetonline.org/link/summary/11-3061.00",
+          "note": "Tasks, reported titles, preparation and work setting."
+        },
+        {
+          "label": "BLS wage data in O*NET, 11-3061.00",
+          "href": "https://www.onetonline.org/link/localwages/11-3061.00",
+          "note": "Annual wage table, United States row, May 2025 national estimates, 10th through 90th percentiles."
+        },
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Concepts and wage inclusions and exclusions."
+        },
+        {
+          "label": "BLS percentile wage guidance",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Percentile interpretation and annualization."
+        },
+        {
+          "label": "BLS Employment Projections Table 1.2",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Use the cited SOC rows for education and related experience categories."
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Total costs, grants and scholarships, and the separate treatment of loans."
+        },
+        {
+          "label": "DOL Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/employers/registered-apprenticeship-program",
+          "note": "Paid job, training and progressive wages for actual registered programs."
+        },
+        {
+          "label": "DOL federal overtime guidance",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay",
+          "note": "Covered, nonexempt employee rules and regular rate."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Work settings, rules and original materials",
+      "links": [
+        {
+          "label": "BLS Administrative Services Managers handbook",
+          "href": "https://www.bls.gov/ooh/management/administrative-services-managers.htm",
+          "note": "Duties, environments and entry preparation."
+        },
+        {
+          "label": "BLS Purchasing Managers, Buyers and Purchasing Agents handbook",
+          "href": "https://www.bls.gov/ooh/business-and-financial/purchasing-managers-buyers-and-purchasing-agents.htm",
+          "note": "Manager responsibilities and buyer-to-manager progression."
+        },
+        {
+          "label": "Federal Acquisition Regulation purchase-order fields",
+          "href": "https://www.acquisition.gov/far/13.302-1",
+          "note": "Paragraphs (b) and (c), quantity or scope, dates, inspection and signature."
+        },
+        {
+          "label": "GPO federal purchase order provision",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title48-vol1/pdf/CFR-2025-title48-vol1-sec13-302-1.pdf",
+          "note": "PDF pages 1–2, paragraph (b), quantity or scope, required date and inspection."
+        },
+        {
+          "label": "Federal Acquisition Regulation acceptance",
+          "href": "https://www.acquisition.gov/far/46.501",
+          "note": "Acceptance and contract quality and quantity, within federal contracting."
+        },
+        {
+          "label": "California DGS guidance on master agreements",
+          "href": "https://www.dgs.ca.gov/PD/Resources/SCM/TOC/16/16-10-1",
+          "note": "User instructions, authorized suppliers and delegated purchasing authority."
+        },
+        {
+          "label": "New York State Comptroller centralized contracts",
+          "href": "https://www.osc.ny.gov/state-agencies/gfo/chapter-xi/xi8a-centralized-contracts",
+          "note": "Centralized contract purchasing by purchase order or authorized agreement."
+        },
+        {
+          "label": "National Archives General Records Schedules",
+          "href": "https://www.archives.gov/records-mgmt/grs.html",
+          "note": "Current index, Transmittal 37, especially GRS 4.1 and 5.1. Federal scope."
+        },
+        {
+          "label": "Microsoft Power Query merge documentation",
+          "href": "https://learn.microsoft.com/en-us/power-query/merge-queries-overview",
+          "note": "Select column pairs, matching keys and join kinds."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Four-week portfolios",
+    "title": "Build two small work samples in a month",
+    "summary": "Pick one portfolio. Use the open federal or state source materials in Work settings, rules and original materials. Work with invented organizational records and keep the public rule's scope beside each exercise.",
+    "tracks": [
+      {
+        "id": "a",
+        "badge": "Track A",
+        "title": "Workplace services",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the NARA schedule index to make a three-row records map for a simulated campus office. Label the actual federal scope, the reference schedule and any local decision you would still need."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a mailroom service map from the administrative-services O*NET task list. Mark three handoffs and include a receipt at each transition so a reader can trace one sample delivery."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a capacity sheet for a simulated new employee orientation with one daytime and one evening cohort. Give each room a capacity, a host and an overflow plan, then check the totals against the invented arrival list."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the FAR public acceptance language as a reference to draft a one-page checklist for contracted office cleaning. Make inspection evidence observable and assign the owner of each exception."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "badge": "Track B",
+        "title": "Purchasing operations",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Draw four approval checkpoints for a sample purchase using this digest of California DGS Master Agreement Basics, §16-10-1. Check delegated purchasing authority, prior approval, whether more authorized suppliers must be asked to quote, and whether the estimated order value requires DGS review before award. Mark the evidence for each check and any decision you cannot make from the file. The source describes California state departments."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use New York’s centralized-contract guidance to compare a purchase order with an authorized agreement in two paper scenarios. Put the correct document type and why in each row."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Make a normalized bid tab using the FAR purchase-order fields for three mock moving services. Specify price unit, delivery period, excluded services and what information could reverse the award recommendation."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write an amendment review memo for a proposed renewal with a price change and revised service scope. Give the delegated signer an annotated before-and-after terms list and document the proposed supplier acknowledgment."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,611 @@
+{
+  "pairId": "computer-network-support-specialists-vs-web-developers",
+  "locale": "en",
+  "title": "Computer Network Support Specialists vs. Web Developers: Get the Page Online or Make the Form Work?",
+  "description": "Compare network support and web development through reachability, accessible form behavior, U.S. wages and a paper-only exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "The registration page finally opens, but the form just draws a red box around your mistake. Who gets the next ticket? A computer network support specialist documents which users could reach the page and the remaining network scope. A web developer owns the behavior the user sees, such as an accessible error and a clear next step when an application is rejected. Either role can investigate a user report. The handoff turns on whether you are restoring the path to a service or changing what the service does when people use it.",
+    "roleA": {
+      "badgeTitle": "Computer Network Support Specialists",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Network Support Specialist, Network Technician",
+      "keywords": "Network operations, service desk, incident handoff"
+    },
+    "roleB": {
+      "badgeTitle": "Web Developers",
+      "riasecLabel": "Holland CIA",
+      "aliases": "Web Developer, Webmaster",
+      "keywords": "HTML, feature development, accessibility checks"
+    },
+    "interviewBoundaryTitle": "Ask who owns the deliverable",
+    "interviewBoundaryQuestions": [
+      "Support: What observations let the network owner sign off on page reachability for a known user group?",
+      "Development: Who writes acceptance criteria for validation and accessibility, and how much of the weekly work is feature code versus content upkeep?"
+    ],
+    "riasecBoundaryNote": "These Holland codes describe the top three interest dimensions in the career profiles. Use them to choose activities to explore. Qualifications, authorization and hiring depend on other evidence."
+  },
+  "topology": {
+    "title": "From a page load to a usable interaction",
+    "summary": "Support and feature delivery use different evidence. Keeping the reports linked lets the service desk tell users what has recovered and the developer see exactly which interaction still fails.",
+    "ariaLabel": "Three steps for Computer Network Support Specialists, two handoff arrows, and three steps for Web Developers",
+    "leftZoneTitle": "Computer Network Support Specialists",
+    "leftSteps": [
+      {
+        "title": "Clarify expected access",
+        "detail": "Record the page, locations or users and the time covered by the report."
+      },
+      {
+        "title": "Identify the remaining scope",
+        "detail": "Use authorized records to separate site reachability from a feature defect."
+      },
+      {
+        "title": "Return a precise handoff",
+        "detail": "Transfer the remaining observation and keep access follow-up with the service owner."
+      }
+    ],
+    "centerZoneTitle": "Access and feature records",
+    "upperBridge": {
+      "title": "To the feature team",
+      "line1": "Page reached and window",
+      "line2": "Defect transcript and scope"
+    },
+    "lowerBridge": {
+      "title": "To the service desk",
+      "line1": "Accepted feature behavior",
+      "line2": "Release status and owner"
+    },
+    "rightZoneTitle": "Web Developers",
+    "rightSteps": [
+      {
+        "title": "Describe the interaction",
+        "detail": "Document what the page should do when an input is missing, invalid or accepted."
+      },
+      {
+        "title": "Build and check the change",
+        "detail": "Prepare HTML or application behavior and evidence for review, including an accessible error."
+      },
+      {
+        "title": "Handoff the release",
+        "detail": "Record the verified feature behavior for the product owner and support team."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind the two tickets",
+    "summary": "A reachable page is a useful milestone. A complete feature needs separate evidence about behavior, accessibility and review. Work settings on both sides can change how often you encounter each kind of problem.",
+    "roleAColumn": "Computer Network Support Specialists",
+    "roleBColumn": "Web Developers",
+    "expandButtonLabel": "Show 2 more: Education and entry, Growth and mobility",
+    "collapseButtonLabel": "Hide 2: Education and entry, Growth and mobility",
+    "rows": [
+      {
+        "id": "work-1",
+        "dimension": "Core deliverable",
+        "roleA": "A service desk record says which LAN users reached a service, when they reached it and which observations support escalation or closure. You may also deliver a sanitized history for the application team. The service desk can mark its own observation while letting the application owner decide what to do about the form.",
+        "roleB": "A web change and acceptance record describe both what shipped and what the user should experience. A developer may implement HTML, content management features or application logic. A good change note identifies the tested interaction, expected outcome, what remains out of scope and the approved place in the release sequence.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-2",
+        "dimension": "Employers and work cycles",
+        "roleA": "School IT, external service providers, public agencies and internal infrastructure teams have distinct schedules and supported populations. A college enrollment period can prioritize service continuity, while a managed provider can have several clients waiting for updates. Ask whether a release desk or incident lead keeps support informed before traffic spikes.",
+        "roleB": "Web developers work in settings such as digital agencies, product teams, online retail and public services. An agency can hand off a finished deliverable, while a product team may maintain forms, checkout or content throughout the year. Work can alternate between features, accessibility fixes, bug review and coordinating releases with operations.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-3",
+        "dimension": "Tools and materials",
+        "roleA": "A service ticket, approved monitoring summary, LAN scope map and escalation ownership list make the incident traceable. Azure Boards can be used for shared issue status when support and delivery groups use the same work tracker. Meaningful ticket fields include the affected cohort, timeline, observed behavior and explicit uncertainty.",
+        "roleB": "HTML, a version-controlled code review, written acceptance tests and accessibility tools such as axe-core are useful materials. WCAG 2.2 Error Identification describes what a user should receive when an input error is automatically detected. Scan output, a reviewed error string and a test transcript answer different parts of that development decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-4",
+        "dimension": "Work environment and costs",
+        "roleA": "Queue volume can interrupt planned work. Onsite service, travel and night or weekend coverage exist in parts of network support. The role can require explaining partial recovery several times before other groups have checked the same page. Verify who handles after-hours reports and which locations you would need to cover in person.",
+        "roleB": "A feature cycle involves concentrated implementation and interruptions for code review, user feedback or a late change to a sign-up flow. Across clients, one deadline may displace another. Ask whether the developer joins on-call coverage or owns post-release issues, and whether accessibility review is separately staffed or part of ordinary feature work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-5",
+        "dimension": "Authority and handoff",
+        "roleA": "The network service owner approves closing the access issue against the stated criteria. The duty operator records the decision. Keep the remaining form report legible for its receiver without deciding that every unsuccessful registration came from connectivity or assigning a code change to someone who has not accepted it.",
+        "roleB": "The developer prepares the change and evidence within the approved work scope. A product or release owner accepts the required behavior, and the designated release role moves the approved change. Make accessibility criteria reviewable on their own; neither an open page nor a passing automated scan is full acceptance.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-6",
+        "dimension": "Education and entry",
+        "roleA": "An associate degree is BLS’s typical reference for network support, with some employer alternatives. Look for supervised work that lets you show a reliable service handoff. A vendor credential can help establish technical vocabulary, while a sample status note shows you can communicate a complex issue clearly to another team.",
+        "roleB": "BLS describes varied education for web developers and digital designers, and some employers consider demonstrated projects. A portfolio should show how you verified a behavior and explained an exception. Make examples relevant to the role, whether that means accessible forms, site maintenance, content publishing or a larger user-facing application.",
+        "defaultVisible": false
+      },
+      {
+        "id": "work-7",
+        "dimension": "Growth and mobility",
+        "roleA": "Support documentation can transfer into development when you can turn a report into a repeated, observable behavior test. Take ownership of the evidence behind a support conclusion, then practice showing a page behavior that differs from its requirement. A well-bounded problem description is part of learning feature delivery.",
+        "roleB": "Development can deepen into complex feature delivery, accessibility implementation or technical leadership. In some organizations the work remains close to customer support. Find out whether people at the next grade can set development direction, review others’ work and carry changes into acceptance, or are mostly given larger queues of similar edits.",
+        "defaultVisible": false
+      }
+    ],
+    "hybridRoleNote": {
+      "prefix": "A broad public IT title can include several specialties. ",
+      "linkLabel": "New York IT Specialist 1 and 2 classification",
+      "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?speccode=0815200FMinimum",
+      "suffix": " shows an example. Inspect the assigned function and grade before matching the title to either occupation."
+    }
+  },
+  "incident": {
+    "title": "Registration reopens and a form still gives an unclear error",
+    "summary": "A simulated community program is accepting event registrations. Support sees that access returned to the site. The product team receives an independent report about a missing input that was marked only in color.",
+    "triggerLabel": "Trigger: ",
+    "triggerBody": "The site opens during a follow-up access check, and a paper transcript shows a red outline around an empty ZIP code field with no error text.",
+    "triggerCaveat": "This scenario tests a single observable error condition. It does not establish that the full site conforms to WCAG, or that a corrected error guarantees a successful registration.",
+    "rows": [
+      {
+        "stage": "Verify network access",
+        "roleLabel": "Computer Network Support Specialists",
+        "tone": "roleA",
+        "verifiedFacts": "The observed users can open the registration page in the tested window.",
+        "openGaps": "Whether unobserved users have access and whether their submissions succeeded.",
+        "actionAndApproval": "Support proposes a scoped status to the network owner. The assigned operator records the acceptance and forwards the form transcript."
+      },
+      {
+        "stage": "Verify feature behavior",
+        "roleLabel": "Web Developers",
+        "tone": "roleB",
+        "verifiedFacts": "The transcript shows automatic detection of a missing ZIP code with no text description.",
+        "openGaps": "Whether other form states are affected or any registration has completed.",
+        "actionAndApproval": "The developer drafts the acceptance evidence. The product owner approves the requirement and the designated release operator executes after approval."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Accept reachability and form behavior independently",
+    "recoveryAcceptanceCriteria": "The access record names the observed group and time. The feature record shows that the error state identifies the ZIP code item and describes the missing value in text. Neither record alone determines whether the full service, every form state or the site’s accessibility has been verified.",
+    "defenseLayerNote": "An approved access report can describe availability, and an automated accessibility tool can flag some concerns. The final feature evidence should show what a person encounters and which text they receive."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay, job grades and credentials",
+    "summary": "Compare U.S. employee wage distributions and then build a cash and work-schedule comparison for the specific job level you can enter.",
+    "salaryHeading": "How the wages compare",
+    "salaryBody": "Network support’s 90th percentile exceeds the web developer median and slightly exceeds the web developer 75th percentile. The median alone hides that overlap. May 2025 U.S. Bureau of Labor Statistics OEWS annual percentiles (10th, 25th, 50th, 75th, 90th) are $47,120, $58,240, $76,220, $98,750, $127,780 for Computer Network Support Specialists (15-1231) and $48,100, $64,230, $92,650, $126,230, $162,290 for Web Developers (15-1254). All figures are USD per year. OEWS covers employee straight-time gross wages, including certain incentives, and excludes overtime pay, shift premiums, nonproduction bonuses, employer benefits and self-employment. These distinct SOC estimates share market, period and units. Subtracting like percentiles describes the two employee distributions, with no adjustment for level, city or individual offer. Statewide medians for the same rows are $79,190 and $119,570 in California, and $77,540 and $98,580 in New York. Each is a state example; city, grade and schedule can change a real comparison.\n\nNetwork support can be hourly or salaried, with separate shift, standby or callback terms where specified. A web role may be salaried at a product or agency grade, contract hourly, or quoted by project. Equity or annual bonuses may be part of some employee offers. Independently billed work requires assumptions for unpaid proposal time, revisions and gaps. The federal overtime baseline for covered nonexempt employees is at least 1.5 times the regular rate after 40 hours in a workweek. Use each employer’s written entitlement and state rules to price unusual hours.\n\nPut the education and paid-work timelines next to each other. An associate program with paid support work can have lower net tuition or earlier wages than a longer study path. A web portfolio built alongside paid work can follow a different cash path from a degree. Calculate actual net tuition after grants, borrowing costs, months worked and earnings by year five, with remaining debt shown separately. For same-city, same-level offers align guaranteed cash, hours and coverage terms, paid leave, contingent awards and benefits. Distinguish project revenue from employee compensation.",
+    "certs": [
+      {
+        "name": "Cisco CCNA",
+        "officialScope": "Cisco’s certification covers networking fundamentals and related concepts.",
+        "workplaceBoundary": "A hiring signal for networking knowledge. An employer assigns access, supervision and change authority separately.",
+        "verificationTips": "Match the exam topics to the named assignment and ask which next role or pay grade recognizes the credential.",
+        "officialLinks": [
+          {
+            "label": "Cisco CCNA certification",
+            "href": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html",
+            "note": "Credential exam scope and official certification information."
+          }
+        ]
+      },
+      {
+        "name": "Civil-service classification",
+        "officialScope": "California and New York designate grades and publish minimum qualifications for specific IT classifications.",
+        "workplaceBoundary": "A class or qualifying exam can determine eligibility for those public positions. The assignment and delegated authority come from the hiring organization.",
+        "verificationTips": "Read both minimum qualifications and the posting’s duty statement. The same broad IT title may be attached to different specialties.",
+        "officialLinks": [
+          {
+            "label": "CalCareers Information Technology Specialist I exam bulletin",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=5621",
+            "note": "California classification 1402. Scope and alternative minimum qualifications."
+          },
+          {
+            "label": "New York IT Specialist 1 and 2 classification",
+            "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?speccode=0815200FMinimum",
+            "note": "Class scope and open-competitive education or experience alternatives."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Details to verify in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Coverage",
+        "question": "Which periods are regular, and which are rotation, callback or scheduled change time?"
+      },
+      {
+        "label": "Level",
+        "question": "Which deliverable, responsibility or worked example demonstrates the level used in the offer?"
+      },
+      {
+        "label": "Nonbase terms",
+        "question": "How do overtime classification, bonus timing, benefits and training support appear in writing?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the skills and interruptions you want to work with",
+    "summary": "Mark what you can show and what you can accept. A strong skill in either column need not settle which schedule works for you.",
+    "skillsHeading": "Skills you can demonstrate",
+    "skillsOptions": [
+      {
+        "id": "skill-0",
+        "label": "Write a reachability record",
+        "summary": "Document when and for which people a page opened.",
+        "interviewQuestions": [
+          "What evidence does the network owner accept for closure?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "skill-1",
+        "label": "Design a visible error",
+        "summary": "Describe what the person should read and which field it identifies.",
+        "interviewQuestions": [
+          "How is accessible feature behavior reviewed?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "skill-2",
+        "label": "Pass a reproducible observation",
+        "summary": "Write a short transcript of the difference between expected and actual behavior.",
+        "interviewQuestions": [
+          "How does a change owner acknowledge the report?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you can accept",
+    "conditionsOptions": [
+      {
+        "id": "condition-0",
+        "label": "Queue interruptions",
+        "summary": "Priority reports can break up a plan even when the job has a fixed shift.",
+        "interviewQuestions": [
+          "What response time and handoff are expected when the queue spikes?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "condition-1",
+        "label": "Review loops",
+        "summary": "A feature can go through product, design, accessibility and release review.",
+        "interviewQuestions": [
+          "Who can resolve a late disagreement about acceptance criteria?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "condition-2",
+        "label": "Release coverage",
+        "summary": "A published change may generate support needs outside its implementation window.",
+        "interviewQuestions": [
+          "What post-release coverage is expected and how is it staffed?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Support: What observations let the network owner sign off on page reachability for a known user group?",
+      "Development: Who writes acceptance criteria for validation and accessibility, and how much of the weekly work is feature code versus content upkeep?"
+    ],
+    "crossTrackNote": "If you enjoyed delimiting the group that could open a page, prioritize service evidence. If you wanted to revise how the form communicates, prioritize development roles that include feature tests and accessibility review.",
+    "offlinePrintHint": "Print the work conditions and take one concrete question into an informational interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Write a service status or a form acceptance check",
+    "summary": "Choose one track and spend five minutes writing a short handoff. The complete simulated record is below. You can use paper or a local text document. The original is for reference.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "WCAG 2.2 Error Identification",
+        "href": "https://www.w3.org/TR/WCAG22/#error-identification",
+        "note": "W3C Recommendation, Level A success criterion 3.3.1."
+      },
+      {
+        "label": "W3C Understanding Error Identification",
+        "href": "https://www.w3.org/WAI/WCAG22/Understanding/error-identification.html",
+        "note": "Explanations and examples for the criterion."
+      }
+    ],
+    "factSummaryHeading": "Case facts: ",
+    "factSummary": "Simulated signup sheet as of Wednesday, 11:10 a.m. Mountain. Six of eight assigned registration staff opened the page during the 11:00–11:10 check. Two have no result. Separately, one desk transcript shows an automatically detected empty ZIP code field with only a red outline and no text. No successful registration is recorded.\n\nThe network service owner approves a status change and the duty operator records it. The product owner approves the feature correction and the assigned developer implements it. WCAG 2.2 Error Identification calls for text identifying the item in error and describing the error when an input error is automatically detected.",
+    "taskA": {
+      "title": "Track A · Access status",
+      "instruction": "Write a dated service desk note on the page check and remaining scope. Name who approves and records the status. Route the field observation to its owner while keeping registration outcome separate."
+    },
+    "taskB": {
+      "title": "Track B · Input error acceptance",
+      "instruction": "Write a check for the paper form state and propose one user-facing error message. Carry the time and access denominator, state what remains unverified and name who approves and who implements the change."
+    },
+    "rubricTitle": "Check your handoff",
+    "rubricPassRule": "Pass all common items and all items for your chosen track. Leave the other track unchecked.",
+    "rubricItems": [
+      "Common: State Wednesday 11:10 a.m. Mountain, six of eight, and two results missing.",
+      "Common: Keep successful registration unverified.",
+      "Track A: Limit the claim to page reachability and route the form defect.",
+      "Track A: Name the network owner and duty operator.",
+      "Track B: Identify the ZIP code field and describe the empty value in text.",
+      "Track B: Name the product owner and assigned developer."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "At 11:10 a.m. Mountain Wednesday, six of eight assigned staff confirmed the page opens in the 11:00–11:10 window. Two observations are still missing. Successful registration remains unverified. Keep those checks open and send the paper transcript about the ZIP code error to the feature owner. This is a scoped network status, with the network service owner approving it and the duty operator recording the authorized decision. The form needs its own acceptance evidence.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "At 11:10 a.m. Mountain Wednesday, six of eight staff reached the page and two gave no result. Successful registration remains unverified. For the scripted empty field, check that automatic detection produces text such as “ZIP code is required.” The line identifies the field and explains the missing value. A red outline can accompany the message. The product owner authorizes the correction and the assigned developer implements it and records the feature test for review."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "If both jobs sound plausible, write down which artifact you would want to present in the next interview and how you would describe its limits.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Name the kinds of work you want to investigate across more than one job family.",
+        "purposeHint": "Start here when the work activities themselves are still unclear.",
+        "ctaLabel": "Explore work interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "work-style",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Explore which work activities, work style and work conditions deserve a closer look.",
+        "purposeHint": "Use this when the two jobs are clear and the day-to-day conditions are your open question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two roles",
+        "tone": "roleA",
+        "title": "Career comparison tool",
+        "description": "Place another pair side by side after narrowing the kind of work you want.",
+        "purposeHint": "Use it when one role stays on your list and you have a different second choice.",
+        "ctaLabel": "Compare another pair",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next action",
+        "meta": "Worksheet",
+        "tone": "roleB",
+        "title": "Career interest worksheet",
+        "description": "Capture one example of work you enjoyed and one question to ask in an interview.",
+        "purposeHint": "Use it when you want a written action for the next conversation.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Computer Network Support Specialists",
+        "href": "/en/career/jobs/computer-network-support-specialists"
+      },
+      {
+        "label": "Web Developers",
+        "href": "/en/career/jobs/web-developers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "q1",
+      "question": "How do I compare support wages with a web development offer?",
+      "answer": "Support pricing may include base hourly or annual pay, rotation and callback. A web offer can have salary plus incentive, or contract cash over defined work. For progression, compare whether the grade owns a service or feature through verification. Avoid a ticket-forwarding or patch-only assignment if the next job requires an owned artifact. Compare the same city and level on base pay, paid time, eligibility, benefits and bonus timing. For contract work also price revisions, gaps, expenses and paid review time."
+    },
+    {
+      "id": "q2",
+      "question": "Can software decide whether a web change is accessible in 2026?",
+      "answer": "axe-core can identify certain accessibility issues and return incomplete results for manual review. Azure Boards can summarize known work items. Neither tells you whether the message reliably identifies the affected input in the observed user path or determines the full scope of impact. The developer and reviewers need direct evidence for the relevant behavior, and the release owner makes the decision under the team’s criteria after reviewing the evidence."
+    },
+    {
+      "id": "q3",
+      "question": "Can I enter web development without a four-year degree?",
+      "answer": "Some web jobs accept demonstrated projects, while other employers expect degrees or previous professional work. BLS describes a wide education range. A strong example shows a specific user task, the code or page behavior and how you verified success and failure. A support worker pivoting to web development can use the habit of writing clear observations, then add an implementation and review artifact suited to the target role."
+    },
+    {
+      "id": "q4",
+      "question": "Does an accessible error message prove a form is accessible?",
+      "answer": "Treat the missing-input message as one check. Error Identification concerns an automatically detected input error. It requires identifying the item and describing the error in text. Other parts of WCAG and other interactions require separate evidence. A useful portfolio labels which criterion and scenario it considered, what was observed and which behaviors still need tests. A site-wide claim cannot be inferred from a single screenshot or test outcome."
+    },
+    {
+      "id": "q5",
+      "question": "What does a broad state IT title tell me about the actual job?",
+      "answer": "Look at the assigned specialty. California’s IT Specialist I classification spans several possible domains, while New York’s IT Specialist series lists support, analysis and website development among possible duties. A state classification tells you which minimum qualifications apply to that class. An individual duty statement tells you which share of the job involves network coverage, browser or application work and acceptance responsibilities."
+    },
+    {
+      "id": "q6",
+      "question": "Can the network team close its issue before a feature is released?",
+      "answer": "Yes, when the access checks meet the service owner’s agreed acceptance conditions. The form defect can remain open with the feature owner. A scoped message should say which access recovery was observed and where the unresolved interaction is documented. This makes it possible to give users an accurate update without suggesting that all registration outcomes or accessibility checks have passed."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupations, standards and workplace examples",
+      "links": [
+        {
+          "label": "O*NET Computer Network Support Specialists tasks",
+          "href": "https://www.onetonline.org/link/summary/15-1231.00#Tasks",
+          "note": "Work tasks, related titles and preparation. The fixed career is identified by the FermatMind slug."
+        },
+        {
+          "label": "O*NET Web Developers tasks",
+          "href": "https://www.onetonline.org/link/summary/15-1254.00#Tasks",
+          "note": "Work tasks, related titles and preparation. The fixed career is identified by the FermatMind slug."
+        },
+        {
+          "label": "BLS Computer Support Specialists",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/computer-support-specialists.htm",
+          "note": "Network support rows, schedule, preparation and certification."
+        },
+        {
+          "label": "Cisco CCNA certification",
+          "href": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html",
+          "note": "Credential exam scope and official certification information."
+        },
+        {
+          "label": "CalCareers Information Technology Specialist I exam bulletin",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=5621",
+          "note": "California classification 1402. Scope and alternative minimum qualifications."
+        },
+        {
+          "label": "California Department of Technology hiring guide",
+          "href": "https://www.cdt.ca.gov/wp-content/uploads/2023/02/CDT-Career-Opportunities-Guide.pdf#page=4",
+          "note": "Pages 4–5 show nine classes and six domains."
+        },
+        {
+          "label": "New York IT Specialist 1 and 2 classification",
+          "href": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?speccode=0815200FMinimum",
+          "note": "Class scope and open-competitive education or experience alternatives."
+        },
+        {
+          "label": "BLS Web Developers and Digital Designers",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm",
+          "note": "Web developer duties and educational alternatives."
+        },
+        {
+          "label": "WCAG 2.2 Error Identification",
+          "href": "https://www.w3.org/TR/WCAG22/#error-identification",
+          "note": "W3C Recommendation, Level A success criterion 3.3.1."
+        },
+        {
+          "label": "W3C Understanding Error Identification",
+          "href": "https://www.w3.org/WAI/WCAG22/Understanding/error-identification.html",
+          "note": "Explanations and examples for the criterion."
+        },
+        {
+          "label": "Deque axe-core documentation",
+          "href": "https://github.com/dequelabs/axe-core",
+          "note": "The README distinguishes detected issues and incomplete results requiring manual review."
+        },
+        {
+          "label": "Microsoft Azure DevOps work-tracking dashboards",
+          "href": "https://learn.microsoft.com/en-us/azure/devops/report/dashboards/overview?view=azure-devops",
+          "note": "Shared work items and query-based reports."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "Wages, hours and education cost",
+      "links": [
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "See Concepts for surveyed employment, straight-time wages and excluded premiums."
+        },
+        {
+          "label": "Computer Network Support Specialists U.S. wage evidence",
+          "href": "https://www.onetonline.org/link/localwages/15-1231.00",
+          "note": "May 2025 annual wage columns, linked O*NET occupation and underlying OEWS population."
+        },
+        {
+          "label": "Web Developers U.S. wage evidence",
+          "href": "https://www.onetonline.org/link/localwages/15-1254.00",
+          "note": "May 2025 annual wage columns, linked O*NET occupation and underlying OEWS population."
+        },
+        {
+          "label": "Computer Network Support Specialists California wage evidence",
+          "href": "https://www.onetonline.org/link/localwages/15-1231.00?st=CA",
+          "note": "May 2025 OEWS annual wage estimate through O*NET. State example, not a metro offer."
+        },
+        {
+          "label": "Web Developers California wage evidence",
+          "href": "https://www.onetonline.org/link/localwages/15-1254.00?st=CA",
+          "note": "May 2025 OEWS annual wage estimate through O*NET. State example, not a metro offer."
+        },
+        {
+          "label": "Computer Network Support Specialists New York wage evidence",
+          "href": "https://www.onetonline.org/link/localwages/15-1231.00?st=NY",
+          "note": "May 2025 OEWS annual wage estimate through O*NET. State example, not a metro offer."
+        },
+        {
+          "label": "Web Developers New York wage evidence",
+          "href": "https://www.onetonline.org/link/localwages/15-1254.00?st=NY",
+          "note": "May 2025 OEWS annual wage estimate through O*NET. State example, not a metro offer."
+        },
+        {
+          "label": "BLS occupational projections and worker characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Table 1.2 distinguishes occupational education from job-specific screens."
+        },
+        {
+          "label": "U.S. Department of Labor overtime fact sheet",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay",
+          "note": "Federal overtime baseline for covered nonexempt employees."
+        },
+        {
+          "label": "Federal Student Aid offer worksheet",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Use grants and scholarships to calculate net price and track borrowing separately."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Optional portfolio work",
+    "title": "Build a support file or an accessible feature portfolio",
+    "summary": "Use free public class specifications, W3C examples and Microsoft work-tracking documentation. This plan uses static screens, written evidence and local documents.",
+    "tracks": [
+      {
+        "id": "track-0",
+        "title": "Computer Network Support Specialists",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use O*NET support tasks to draft a scoped status for a practice registration page. Include observed and missing access evidence alongside a separate report on form behavior."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the public New York IT series to sketch a responsibility chart for two network reports and two feature reports. Specify where the relevant team accepts each handoff."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the Azure Boards dashboard overview to draw a paper status chart. Enter three open work items and show who owns each one and what qualifies as closure."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a mock event-day briefing with three known page status changes and two unresolved interactions. Include the status approved by the service owner and one next update time."
+          }
+        ]
+      },
+      {
+        "id": "track-1",
+        "title": "Web Developers",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use W3C’s Error Identification examples to annotate a practice checkout sketch. Identify three input states and provide text for each automatically detected error."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a paper test table with successful, missing and invalid input cases. For every row record the expected behavior, sample transcript, acceptance owner and untested conditions."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Using the Microsoft work-item overview, create a simple backlog with one feature, one accessibility defect and three linked acceptance items. Define what evidence changes each status."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a release review packet with a before and after form sketch, a one-criterion W3C check and separate unresolved accessibility questions. A reviewer should be able to locate a recorded result for each included state."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,557 @@
+{
+  "pairId": "endoscopy-technicians-vs-surgical-technologists",
+  "locale": "en",
+  "title": "Endoscopy Technicians vs. Surgical Technologists: Which Procedure Team Fits You?",
+  "shortTitle": "Endoscopy vs. Surgical Technology",
+  "description": "Compare scope readiness and surgical instrument support, training, pay evidence and safe paper exercises in the United States.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A scope’s cleaning record is incomplete before the next procedure; in another room, a surgical team needs instruments and a clear count. The endoscopy technician’s work centers on endoscopic equipment and procedure support, while the surgical technologist prepares and supports a sterile operating field. Both rely on a team and facility policy; neither title grants independent authority to clear a patient or an instrument. Choose by the work you want to practice, not by which job sounds more clinical.",
+    "roleA": {
+      "badgeTitle": "Endoscopy technician",
+      "riasecLabel": "Holland R · C · I",
+      "aliases": "Endoscopy tech, GI tech, scope tech",
+      "keywords": "Flexible endoscopes, procedure rooms, reprocessing and records"
+    },
+    "roleB": {
+      "badgeTitle": "Surgical technologist",
+      "riasecLabel": "Holland R · C · S",
+      "aliases": "Surgical tech, operating room technician",
+      "keywords": "Sterile field, instruments, surgeon and nursing team"
+    },
+    "interviewBoundaryTitle": "Two questions that reveal the actual job",
+    "interviewBoundaryQuestions": [
+      "Which endoscopy tasks are assigned to a new hire: room support, scope reprocessing, or both, and who verifies competence?",
+      "Which surgical cases and count responsibilities will I support, who directs the sterile field, and how are new staff trained?"
+    ],
+    "riasecBoundaryNote": "Interest patterns describe activities to explore; they do not establish competence, predict performance, or replace training."
+  },
+  "topology": {
+    "title": "Follow the work through a procedure",
+    "summary": "The two routes share a commitment to readiness and a clear handoff, but the object and the team context differ. The steps describe possible assignments, not a substitute for local procedures or manufacturer instructions.",
+    "ariaLabel": "Endoscopy and surgical technology workflow and team handoffs",
+    "leftZoneTitle": "Endoscopy: scope and procedure readiness",
+    "leftSteps": [
+      {
+        "title": "Prepare",
+        "detail": "Review the assigned case and required equipment with the team. A technician may check that supplies and the device are available and report a gap before a procedure, rather than assume an unverified device is ready."
+      },
+      {
+        "title": "Support",
+        "detail": "During endoscopy, the technician may assist the physician and nurse with equipment and specimens according to the facility’s role, training and supervision. A job title alone does not authorize independent clinical decisions."
+      },
+      {
+        "title": "Reprocess and document",
+        "detail": "Where assigned, follow device-specific manufacturer instructions and facility policy for cleaning, inspection, disinfection or sterilization, storage and records. A missing record or defect is escalated; it is not repaired by checking a box."
+      }
+    ],
+    "centerZoneTitle": "Shared safety handoff",
+    "upperBridge": {
+      "title": "Before use",
+      "line1": "Identify the device or supply and communicate a known problem.",
+      "line2": "The designated clinical or processing lead determines next steps under local policy."
+    },
+    "lowerBridge": {
+      "title": "After use",
+      "line1": "Record what is known and what still needs verification.",
+      "line2": "The receiving team uses its own procedure; a paper exercise cannot authorize use."
+    },
+    "rightZoneTitle": "Surgical technology: the sterile field",
+    "rightSteps": [
+      {
+        "title": "Prepare",
+        "detail": "Set up instruments, sterile supplies and equipment for the planned operation under the direction of the surgical team. Confirm problems with the circulating nurse or another designated team member."
+      },
+      {
+        "title": "Support the operation",
+        "detail": "Maintain the sterile field and pass instruments as directed. Timing and anticipation matter, but a surgical technologist is not automatically a surgical first assistant or a licensed nurse."
+      },
+      {
+        "title": "Count and hand off",
+        "detail": "Participate in counts with the responsible team and communicate a discrepancy rather than declaring it resolved. Afterward, support turnover and the transfer of used instruments as assigned."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the actual work",
+    "summary": "Start with deliverables and working conditions, then open the remaining three dimensions for training, workflow and mobility.",
+    "roleAColumn": "Endoscopy technician",
+    "roleBColumn": "Surgical technologist",
+    "expandButtonLabel": "Show 3 more rows: Entry, workflow and adjacent paths",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core output",
+        "roleA": "A prepared procedure room and identifiable equipment readiness information; in an assigned processing role, a traceable record linked to the correct scope.",
+        "roleB": "A prepared sterile setup and accurate communication of instruments and counts during a case; the team remains responsible for its checks.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Work setting and employers",
+        "roleA": "A hospital endoscopy unit, outpatient procedure setting or reprocessing service can combine different duties. Check whether the role spends time in a procedure room, processing area, or both.",
+        "roleB": "Hospitals, outpatient centers and physician offices employ surgical technologists. The BLS reports hospitals as the largest employer group; a particular center may have different shifts and case types.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Flexible endoscopes, accessories, manufacturer instructions for use, inspection and reprocessing records, and protective equipment. The model and workflow decide the actual instructions.",
+        "roleB": "Sterile instrument trays, sponges, needles, drapes, equipment and the facility’s count process. The procedure and surgeon’s preference determine the exact setup.",
+        "defaultVisible": true
+      },
+      {
+        "id": "responsibility",
+        "dimension": "Authority and handoff",
+        "roleA": "A technician can identify and report a discrepancy within assigned duties; an authorized lead decides its disposition. Device readiness depends on completed local checks, not a job title.",
+        "roleB": "The technologist supports the surgeon and works with the circulating nurse. An unresolved count or equipment concern is communicated to the team; no individual closes it by assumption.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Environment and tradeoffs",
+        "roleA": "Work may involve protective equipment, close contact, cleaning chemicals, bodily materials and time pressure between procedures. Confirm lifting, exposure controls, shifts and access to training for the actual post.",
+        "roleB": "Standing through cases, lifting trays and exposure to bodily materials can be demanding. Hospital schedules can include nights, weekends, call and cases longer than a scheduled shift.",
+        "defaultVisible": true
+      },
+      {
+        "id": "training",
+        "dimension": "Entry and transition",
+        "roleA": "An employer may train for device-specific duties, request experience or prefer a credential. Check the actual posting and relevant state and facility rules; endoscopy and central sterile duties are not interchangeable by title.",
+        "roleB": "A certificate or associate degree is a typical route, with supervised clinical experience. Some states impose qualifications in defined facilities, so verify both the school’s accreditation and local eligibility.",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycle",
+        "dimension": "Workflow and pace",
+        "roleA": "Room preparation, case assistance and reprocessing can be separate assignments. Ask about turnaround expectations and what happens when a device fails inspection instead of assuming a fixed daily split.",
+        "roleB": "The case schedule drives preparation, intraoperative support and turnover. Ask about case specialties, orientation, breaks, call and how the team handles an incomplete count.",
+        "defaultVisible": false
+      },
+      {
+        "id": "mobility",
+        "dimension": "Adjacent paths",
+        "roleA": "Moving toward sterile processing can require different competencies and employer or state requirements. A reprocessing credential supports a defined skill set; it is not surgical technology qualification.",
+        "roleB": "Moving toward first assisting or nursing requires additional training and any relevant credentials or licensure. Operating-room experience alone does not create those professional privileges.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A discrepancy needs a named handoff",
+    "summary": "This is a paper simulation, not a clinical protocol. A team is preparing for two different procedures, and each record contains a gap. The purpose is to practice what to communicate, not to decide whether a real procedure can proceed.",
+    "triggerLabel": "Scenario: ",
+    "triggerBody": "Scope E12 has a missing inspection entry; a separate surgical tray record says one item has not been reconciled. Neither entry establishes the physical condition of a device or the result of a count.",
+    "triggerCaveat": "Do not handle real instruments, contact patients, perform reprocessing or replace a facility’s escalation process.",
+    "rows": [
+      {
+        "stage": "Scope record",
+        "roleLabel": "Endoscopy technician",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated record identifies E12 but does not document the inspection result.",
+        "openGaps": "Cleanliness, missing parts and completion of the relevant device-specific process are not established by this paper record.",
+        "actionAndApproval": "Report the gap to the designated endoscopy or reprocessing lead. The authorized team follows local policy and the manufacturer IFU; this exercise gives no release authority."
+      },
+      {
+        "stage": "Surgical tray",
+        "roleLabel": "Surgical technologist",
+        "tone": "roleB",
+        "verifiedFacts": "The mock tray record has an unmatched entry; it is not proof that an item is missing from a patient.",
+        "openGaps": "The actual count and the reason for the mismatch have not been verified.",
+        "actionAndApproval": "Communicate the mismatch to the circulating nurse and surgical team. The responsible team follows its count and escalation policy; the technologist does not independently declare closure."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What would make a handoff complete?",
+    "recoveryAcceptanceCriteria": "For the paper scenario, identify the correct record, separate observed facts from missing information, name the receiving lead and leave the item unresolved until the authorized team documents its disposition. In real care, the facility’s policy, manufacturer instructions and clinical team determine the actual checks and approval.",
+    "defenseLayerNote": "A completed record is evidence of a process only when it accurately reflects the checks performed. A checklist cannot replace training, communication or an authorized decision."
+  },
+  "payAndCerts": {
+    "title": "Compare pay, training cost and entry rules",
+    "summary": "The two wage estimates below describe different occupational populations. Compare an actual offer on a common schedule and benefits basis, and establish qualification for the specific job before enrolling.",
+    "salaryHeading": "What the wage data can and cannot say",
+    "salaryBody": "May 2025 OEWS estimates have overlapping distributions, but the endoscopy figure is not a separate endoscopy wage. O*NET reports BLS annual 10th, 25th, median, 75th and 90th percentiles of $34,770, $39,470, $48,430, $59,710 and $71,470 for the broad residual group 31-9099. Surgical technologists, 29-2055, have $45,940, $54,690, $64,650, $79,750 and $96,940. The broader group’s 75th percentile exceeds the surgical group’s 25th; this is not evidence about individual endoscopy pay or an occupational pay gap. OEWS is an estimate of covered employees’ straight-time gross wages; overtime premiums and benefits are excluded. The figures above are BLS data reproduced by O*NET.\n\nFor the same year, O*NET reports a surgical technologist median of $79,550 in New York and $65,220 in Texas. Texas’s residual healthcare support group median is $45,250, not an endoscopy-only median. Statewide distributions cannot predict a city, facility, shift or entry-level offer. A school-based surgical route can involve tuition, supplies, clinical placement and time without full-time earnings; an endoscopy employer may offer job-specific training, but do not assume that training is paid or transferable. Compare net tuition after grants, borrowing cost, hours available for paid work, time to qualification and the first five years’ expected cash flow using your own offers rather than a promised return.\n\nBase hourly pay or salary is only one part of a package. Shift differentials, call pay, overtime, benefits, certification expenses and guaranteed hours depend on the written offer. Put each offer on the same annual hours and tax-before-benefits basis, then separately value insurance and leave. Check whether orientation and required education are paid, and how a change in responsibilities affects job classification. No arithmetic difference between the broad residual-group median and the exact surgical median is a defensible difference between the two jobs.",
+    "certs": [
+      {
+        "name": "Endoscope reprocessing credential",
+        "officialScope": "A credential such as HSPA CER evaluates a defined reprocessing qualification; check current eligibility and exam rules directly with the credentialing body.",
+        "workplaceBoundary": "A credential is not a blanket state license and does not replace a facility’s device-specific competency or authorize surgical technology.",
+        "verificationTips": "Check eligibility, required practical experience, maintenance and the employer’s written requirement.",
+        "officialLinks": [
+          {
+            "label": "HSPA CER",
+            "href": "https://myhspa.org/certification/certification-overview/certified-endoscope-reprocessor-cer/"
+          }
+        ]
+      },
+      {
+        "name": "Surgical technology education and certification",
+        "officialScope": "Nationally accredited education and a credential can be part of the employment route; BLS notes that some states regulate this work.",
+        "workplaceBoundary": "New York and Texas set requirements for defined surgical technology and facilities, with alternative routes and exceptions. An endoscopy job title alone does not determine application.",
+        "verificationTips": "Confirm the exact facility, duties, program accreditation, qualifying credential and any applicable exception before paying tuition.",
+        "officialLinks": [
+          {
+            "label": "New York surgical technology law",
+            "href": "https://www.nysenate.gov/legislation/laws/PBH/2824%2A2"
+          },
+          {
+            "label": "Texas surgical technologists law",
+            "href": "https://tcss.legis.texas.gov/resources/hs/htm/hs.259.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Before accepting an offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Training",
+        "question": "Who provides and pays for orientation, competency checks, exam fees and continuing education?"
+      },
+      {
+        "label": "Schedule",
+        "question": "What are guaranteed hours, call expectations, shift differentials and overtime rules?"
+      },
+      {
+        "label": "Scope",
+        "question": "Which procedures, records and equipment will I handle, and who verifies or approves unresolved issues?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "A 30-day, two-track exploration",
+    "summary": "Use public materials and made-up identifiers. No login, patient data, clinical work, powered equipment or instrument handling is needed. Produce a paper portfolio, not a credential or a claim of readiness for employment. Each week ends with a tangible artifact that another reader can inspect.",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "Endoscopy track",
+        "badge": "Scope readiness",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET task profile. Draw one page separating procedure-room support, equipment preparation and reprocessing; annotate three duties and one question about the local assignment. Deliver a dated map with the source URL."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the CDC audit sample to build a one-page paper-only comparison of inspection, manual cleaning and records. Mark three fields requiring direct observation and identify where a device-specific IFU would be needed; do not write a clinical procedure."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a mock traceability sheet with two invented scope IDs, dates and blank status fields. Add an example of missing information and a handoff note that distinguishes recorded facts from unknowns. Do not include any patient information."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Compare a real public job description with your map. Highlight three requirements, write two questions on training and schedule, and produce a one-page skills-gap plan. Preserve the posting date and avoid claiming that one employer represents the market."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "Surgical technology track",
+        "badge": "Operating-room support",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the BLS role description. Produce a three-column map for preparation, intraoperative support and after-operation work, with two activities and one supervision question in each column."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Study the WHO checklist reproduced in the CDC toolkit. On paper, mark its three phases and identify which final-phase items the nurse verbally confirms. Note that the sample must be adapted to local policy."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft an invented tray handoff with a listed item and a missing confirmation. Write an escalation to the circulating nurse that does not invent a completed count; a reader should identify the open issue and receiver."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Compare the New York and Texas statutes at the level of defined facilities, duties, training and alternatives. Make a one-page route checklist and identify the school and employer questions that remain for your own location."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skill-building from working conditions",
+    "summary": "Select observations in each column independently. The first column is about what you can learn or demonstrate; the second is about conditions you can accept. Neither column produces a hiring score or a diagnosis. A preference can change after you see an actual workplace.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "record",
+        "label": "Trace a record",
+        "summary": "Can you connect a device or tray identifier to the right status without filling a gap by guesswork?",
+        "interviewQuestions": [
+          "How is a missing record corrected and by whom?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "label": "Report a discrepancy",
+        "summary": "Can you state what you know, what is unknown and who needs the information?",
+        "interviewQuestions": [
+          "How do new team members escalate a concern during a busy case?"
+        ]
+      },
+      {
+        "id": "instructions",
+        "label": "Read precise instructions",
+        "summary": "Can you distinguish a general checklist from the current device-specific manufacturer instructions?",
+        "interviewQuestions": [
+          "Where are current instructions kept, and how is competence verified?"
+        ]
+      },
+      {
+        "id": "team",
+        "label": "Respond to the team",
+        "summary": "Can you listen, repeat a critical detail and ask for clarification without inventing an answer?",
+        "interviewQuestions": [
+          "Who directs a new hire and how is feedback given?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to evaluate",
+    "conditionsOptions": [
+      {
+        "id": "physical",
+        "label": "Standing and lifting",
+        "summary": "Check the demands of cases and trays, available assistance and accommodations rather than guessing from the title.",
+        "interviewQuestions": [
+          "What are the actual physical requirements and available support?"
+        ]
+      },
+      {
+        "id": "exposure",
+        "label": "Procedure setting",
+        "summary": "Consider protective equipment, bodily materials, odors and chemicals, as well as the facility’s exposure controls.",
+        "interviewQuestions": [
+          "What safety training and equipment are supplied?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "label": "Hours and call",
+        "summary": "A hospital schedule may include nights, weekends or call. An individual outpatient job may have different hours.",
+        "interviewQuestions": [
+          "What are the guaranteed hours, call rotation and advance notice?"
+        ]
+      },
+      {
+        "id": "learning",
+        "label": "Time and cost",
+        "summary": "Compare the time and money required to qualify with your ability to work and study, including clinical-placement travel.",
+        "interviewQuestions": [
+          "Is orientation paid and are exams or continuing education reimbursed?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which written policy applies to this assignment?",
+      "Who supervises a new hire?"
+    ],
+    "crossTrackNote": "Do not combine these columns into a single score. Strong interest does not cancel an unacceptable schedule; a current skill gap can be addressed through appropriate education and supervised practice.",
+    "offlinePrintHint": "Print your selected questions and add notes after reading a posting or speaking with an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: two readiness records",
+    "summary": "Choose one track. Read the real source or the offline facts below, then write a short handoff from the simulated inputs. This is a desk exercise only: no patients, instruments, chemicals, clinical decisions or online account.",
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "CDC flexible endoscope audit, page 2",
+        "href": "https://stacks.cdc.gov/view/cdc/182184/cdc_182184_DS1.pdf#page=2",
+        "note": "Inspection includes cleanliness and missing parts; manual cleaning precedes disinfection or sterilization."
+      },
+      {
+        "label": "WHO checklist reproduced in CDC toolkit, page 33",
+        "href": "https://www.cdc.gov/infection-control/media/pdfs/guidelines-ssi-toolkit-508.pdf#page=33",
+        "note": "Before a patient leaves, a nurse verbally confirms counts and whether equipment problems need attention."
+      }
+    ],
+    "factSummaryHeading": "Simulated input: ",
+    "factSummary": "Scope E12: the paper record has no entry for cleanliness or missing parts; manual cleaning is not documented. Tray S9: the record lists ten items, but the count confirmation is blank; equipment problem field says “light not working.” Neither record tells you what physically occurred.",
+    "taskA": {
+      "title": "Track A: endoscopy record",
+      "instruction": "In five minutes, write a short note to the designated reprocessing lead. Identify E12, distinguish the missing entries from actual findings, and explain why the record cannot establish the prerequisite cleaning step. State the next owner without marking the scope ready."
+    },
+    "taskB": {
+      "title": "Track B: surgical handoff",
+      "instruction": "In five minutes, write a short note to the circulating nurse about S9. Separate the listed quantity from an unconfirmed count, flag the equipment issue, and identify the person who receives the note. Do not invent a completed count or declare the case safe."
+    },
+    "rubricTitle": "Check your selected handoff",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Each track needs both shared checks and its own two checks. An unknown must remain unknown.",
+    "rubricItems": [
+      "Common: Identify the simulated record and its receiver.",
+      "Common: Separate recorded facts from unknowns without claiming clearance.",
+      "A: Name both missing inspection items: cleanliness and missing parts.",
+      "A: Flag undocumented manual cleaning and refer to the lead.",
+      "B: Distinguish ten listed items from a completed count.",
+      "B: Report the light problem to the circulating nurse."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "To the designated reprocessing lead: E12’s paper record does not contain entries for cleanliness or missing parts, and manual cleaning is not documented. Those gaps do not establish that the scope is dirty or damaged, or that cleaning did not occur; they establish only that this record cannot verify those steps. Please follow the facility process and the device’s instructions to investigate and document the result. I have not marked the scope ready for use. The lead and authorized staff decide the actual next action.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "To the circulating nurse: the S9 record lists ten items, but its count confirmation is blank. The number on the list is not evidence that the count was completed or reconciled. The equipment problem field also says the light is not working. Please bring both open items to the surgical team under the facility’s procedure. I cannot determine the physical count or whether the light has been fixed from this paper record, and I have not marked either issue resolved or declared the case safe."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "You do not need to complete every tool. Pick the one that answers your current question, and return to the others only if useful.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Optional",
+        "tone": "neutral",
+        "title": "Holland 60",
+        "description": "Start here if you are unsure which activities attract you. Use the result to choose a question or task to explore; it does not grant a qualification.",
+        "purposeHint": "Interest",
+        "ctaLabel": "Open",
+        "href": "/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Examine work style",
+        "meta": "Optional",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Use this when you want to consider work conditions and planning preferences. It is a separate option, not a required second test.",
+        "purposeHint": "Work style",
+        "ctaLabel": "Open",
+        "href": "/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Optional",
+        "tone": "neutral",
+        "title": "Career comparison",
+        "description": "If these two roles are not the right contrast, select a different pair and compare their responsibilities and entry routes.",
+        "purposeHint": "Compare",
+        "ctaLabel": "Open",
+        "href": "/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record next steps",
+        "meta": "Optional",
+        "tone": "neutral",
+        "title": "Interest worksheet",
+        "description": "Bring your own evidence together: a question, a practical constraint and one action to take after reviewing a job or program.",
+        "purposeHint": "Action",
+        "ctaLabel": "Open",
+        "href": "/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Explore each occupation",
+    "profileLinks": [
+      {
+        "label": "Endoscopy technician profile",
+        "href": "/career/jobs/endoscopy-technicians"
+      },
+      {
+        "label": "Surgical technologist profile",
+        "href": "/career/jobs/surgical-technologists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "same",
+      "question": "Are these the same job?",
+      "answer": "No. Both support procedures and equipment readiness, but endoscopy work is organized around endoscopic procedures and scopes, while surgical technologists support a surgical team and sterile field. Job duties overlap and employers use different titles. Read the description and identify supervision, tools and actual assigned responsibilities."
+    },
+    {
+      "id": "entry",
+      "question": "Which route requires more formal education?",
+      "answer": "Surgical technology commonly involves an accredited certificate or associate program and supervised clinical training. Endoscopy job requirements vary by assignment and employer. Do not assume either route is universally open without training: check state law, the covered facility, the exact tasks and the employer’s competency requirements."
+    },
+    {
+      "id": "states",
+      "question": "Do New York and Texas require the same credential for every endoscopy job?",
+      "answer": "No. Both states define surgical technology and regulate employment in specified facilities, with different qualification routes and exceptions. They do not turn every endoscopy title into a surgical technologist position. Determine whether the facility and actual duties fit the relevant law and check any separate rules for sterile processing."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare two offers and judge advancement?",
+      "answer": "Compare guaranteed base hours and hourly pay first, then itemize overtime, shift and call premiums, benefits, education costs and paid training. Check whether scope reprocessing competence, case specialties, supervision or credentials enter the employer’s job levels and pay reviews; these are questions about a particular compensation system, not proven causes of a higher ceiling. Avoid a position restricted to copying records without learning the checks or handoffs that make them meaningful. Put both offers in the same city, level, year and hours before comparing them."
+    },
+    {
+      "id": "transfer",
+      "question": "Can an endoscopy technician become a surgical technologist?",
+      "answer": "Yes, a transition is possible, but experience with scopes does not automatically satisfy an accredited surgical technology program, certification or state requirements. Review the actual program and local rules, map transferable skills, and budget for tuition and supervised clinical time. The reverse move also requires training on the devices and reprocessing processes used by the employer."
+    },
+    {
+      "id": "ai",
+      "question": "Will AI or software take over these jobs in 2026?",
+      "answer": "Software can help organize records and highlight missing fields, but a completed field is not proof that a physical inspection or count happened. Staff still observe, communicate discrepancies and follow authorized facility procedures and manufacturer instructions. There is no task-specific replacement percentage established by the sources used here; do not infer a forecast from the existence of a digital checklist."
+    },
+    {
+      "id": "fit",
+      "question": "How can I tell which work I prefer?",
+      "answer": "Try a paper handoff, then compare an endoscopy posting with a surgical technology program and actual shift requirements. If you enjoy device readiness and traceability, explore the scope and reprocessing route. If sterile setup and coordinated support during an operation interest you, explore surgical technology. A five-minute exercise suggests questions; it cannot test clinical competence."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET endoscopy tasks",
+          "href": "https://www.onetonline.org/link/summary/31-9099.02"
+        },
+        {
+          "label": "BLS surgical technologists",
+          "href": "https://www.bls.gov/ooh/healthcare/surgical-technologists.htm"
+        },
+        {
+          "label": "O*NET BLS wage table: residual healthcare support, Texas",
+          "href": "https://www.onetonline.org/link/localwages/31-9099.02?st=TX"
+        },
+        {
+          "label": "O*NET BLS wage table: surgical technology, New York",
+          "href": "https://www.onetonline.org/link/localwages/29-2055.00?st=NY"
+        },
+        {
+          "label": "O*NET BLS wage table: surgical technology, Texas",
+          "href": "https://www.onetonline.org/link/localwages/29-2055.00?st=TX"
+        },
+        {
+          "label": "BLS OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Practice materials and state rules",
+      "links": [
+        {
+          "label": "CDC reprocessing audit tool",
+          "href": "https://stacks.cdc.gov/view/cdc/182184/cdc_182184_DS1.pdf"
+        },
+        {
+          "label": "CDC toolkit with WHO checklist",
+          "href": "https://www.cdc.gov/infection-control/media/pdfs/guidelines-ssi-toolkit-508.pdf#page=33"
+        },
+        {
+          "label": "New York law",
+          "href": "https://www.nysenate.gov/legislation/laws/PBH/2824%2A2"
+        },
+        {
+          "label": "Texas law",
+          "href": "https://tcss.legis.texas.gov/resources/hs/htm/hs.259.htm"
+        }
+      ]
+    }
+  ]
+}

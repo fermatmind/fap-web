@@ -1,0 +1,592 @@
+{
+  "pairId": "broadcast-technicians-vs-computer-network-support-specialists",
+  "locale": "en",
+  "title": "Broadcast Technicians vs. Computer Network Support Specialists: Protect the Program Feed or Restore Connectivity?",
+  "shortTitle": "Broadcast Technicians vs. Network Support",
+  "description": "Compare broadcast signal operations and network support work, training, wages and responsibilities.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A live program freezes on a studio monitor. A broadcast technician checks where the program feed is being acquired, routed and monitored; a network support specialist checks the network path and the evidence available for the affected connection. The same organization may assign both kinds of work to one person. The useful question is which systems, users and handoffs you want to understand and own.\n\nBroadcast technicians set up, operate and maintain equipment used to acquire and transmit radio or television audio and video. Their O*NET tasks also include station computers and networks, so network work is not exclusive to the other role. Computer network support specialists analyze, test and troubleshoot networks and assist users or colleagues with connectivity problems. A network specialist can work for a broadcaster, but that title alone does not make the person responsible for program editorial decisions or every transmitter adjustment.\n\nFermatMind's six-dimension interest profiles rank the broadcast technician's leading interests as Holland CRI and the network support specialist's as Holland CIR. The source's shorter O*NET broadcast interest code is CR; it describes a different published shorthand. Interest rankings help identify tasks to explore, not professional competence, network access or authority to change a live signal path.\n",
+    "roleA": {
+      "badgeTitle": "Broadcast technician",
+      "riasecLabel": "Holland CRI",
+      "aliases": "Broadcast operator, broadcast engineer",
+      "keywords": "Program feed, routing, monitoring"
+    },
+    "roleB": {
+      "badgeTitle": "Computer network support specialist",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Network support technician, network specialist",
+      "keywords": "Connectivity, network diagnostics, support"
+    },
+    "interviewBoundaryTitle": "Who owns the signal path?",
+    "interviewBoundaryQuestions": [
+      "Which program feed and monitoring points does the broadcast role own?",
+      "Who approves a network change during a live program?"
+    ],
+    "riasecBoundaryNote": "Interest rankings do not grant system access or technical authority."
+  },
+  "topology": {
+    "title": "From program source to network endpoint",
+    "summary": "Two teams can investigate an interruption from different points.",
+    "ariaLabel": "Broadcast and network support workflows",
+    "leftZoneTitle": "Program feed",
+    "leftSteps": [
+      {
+        "title": "Observe",
+        "detail": "Identify the affected program and monitor."
+      },
+      {
+        "title": "Trace",
+        "detail": "Check the assigned signal path under procedure."
+      },
+      {
+        "title": "Report",
+        "detail": "Record source, time and unresolved issue."
+      }
+    ],
+    "centerZoneTitle": "Shared incident",
+    "upperBridge": {
+      "title": "Evidence",
+      "line1": "Match endpoint and time.",
+      "line2": "Distinguish an example from a measurement."
+    },
+    "lowerBridge": {
+      "title": "Authorization",
+      "line1": "The studio lead reviews the plan.",
+      "line2": "Assigned staff perform authorized checks."
+    },
+    "rightZoneTitle": "Network path",
+    "rightSteps": [
+      {
+        "title": "Scope",
+        "detail": "Identify endpoints and affected users."
+      },
+      {
+        "title": "Inspect",
+        "detail": "Review authorized network observations."
+      },
+      {
+        "title": "Escalate",
+        "detail": "Document evidence and next owner."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "Compare output, tools, entry paths and costs.",
+    "roleAColumn": "Broadcast technician",
+    "roleBColumn": "Network support specialist",
+    "expandButtonLabel": "Show entry and training, working cost and credentials",
+    "collapseButtonLabel": "Hide entry and training, working cost and credentials",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main object",
+        "roleA": "Program acquisition, signal routing, transmission and monitoring.",
+        "roleB": "Network connectivity, equipment, service issues and users.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Deliverable",
+        "roleA": "A verified program feed, technical log or escalation to the responsible broadcast lead.",
+        "roleB": "A documented connectivity investigation, support record or approved remediation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools",
+        "roleA": "Routing and monitoring systems, meters, automation, audio/video equipment and station logs.",
+        "roleB": "Network diagrams, diagnostic tools, switches, tickets and authorized monitoring records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Employer and setting",
+        "roleA": "Broadcasting and content providers, studios or events, with live schedules and deadlines.",
+        "roleB": "IT support teams across organizations, including broadcasters; work may be remote or on site.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Shared boundary",
+        "roleA": "May work on station computers and networks as assigned; a live change needs the station's authorization.",
+        "roleB": "May support a broadcast network but must coordinate with the program and change owners.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Entry and training",
+        "roleA": "Employer requirements vary; BLS describes postsecondary training and relevant technical experience for many broadcast roles.",
+        "roleB": "BLS describes varied entry requirements; some positions seek an associate's or bachelor's degree, while others accept relevant training and experience.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Working cost",
+        "roleA": "Live deadlines, shift work and time-sensitive program interruptions can make handoffs stressful.",
+        "roleB": "On-call support, changing systems, competing tickets and user communication can shape the schedule.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Credentials",
+        "roleA": "FCC permissions and state electrical rules attach to specific regulated work, not every job title.",
+        "roleB": "Vendor certificates may help demonstrate skills; they do not automatically grant system access or replace state requirements for regulated electrical work.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One interruption, two handoffs",
+    "summary": "Imagine an invented program stream freezes while a studio is on air. The broadcast technician records the affected program, time, source and what appears on the assigned monitor. The network support specialist records the affected endpoint, time and relevant authorized network observations. Neither can determine the cause from the word “freeze” alone: a source, encoder, transport path, receiver or display could require separate investigation. A consumer disclosure sample is not a trace of the studio's actual connection.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "For this simulation, a studio lead approves the investigation plan, and assigned broadcast and network staff perform only checks for which they are trained and authorized. The broadcast worker reports whether the observed program feed is present at the assigned monitoring point. The network worker reports the endpoints, measurement time and limitations of any permitted test. The lead reviews both records and decides whether the invented incident can be closed. A paper handoff does not authorize changes to a transmitter, switch, firewall or live feed. For the simulation, the lead must approve the test points and interval before the assigned teams check them; a paper exercise does not establish that the checks passed.",
+    "triggerCaveat": "The studio incident is invented; the FCC disclosure is only an example.",
+    "rows": [
+      {
+        "stage": "Program feed",
+        "roleLabel": "Broadcast technician",
+        "tone": "roleA",
+        "verifiedFacts": "The scenario reports a frozen program stream.",
+        "openGaps": "The source and cause have not been established.",
+        "actionAndApproval": "The studio lead approves a plan; assigned broadcast staff perform authorized checks and report the monitoring point."
+      },
+      {
+        "stage": "Network path",
+        "roleLabel": "Network support specialist",
+        "tone": "roleB",
+        "verifiedFacts": "The report identifies an interruption but no actual network measurement.",
+        "openGaps": "Endpoints, test results and cause remain unknown.",
+        "actionAndApproval": "The studio lead approves a plan; assigned network staff perform authorized checks and report endpoints and times."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Review the incident record",
+    "recoveryAcceptanceCriteria": "In this invented test, the lead first approves the observation points and test interval. During that interval, assigned broadcast staff document the agreed test program visible at the designated program monitor, and assigned network staff document that the designated endpoint receives the test stream. Both record time, point and result; the lead reviews the records and unresolved issues before closing the simulated case. No result is assumed. Actual recovery uses the organization’s own tests and approval.",
+    "defenseLayerNote": "A useful acceptance record identifies the program or endpoint, observation time, information source, what each team checked, unresolved uncertainty and the person who reviewed the note. A successful live recovery would require the organization's own test and approval criteria; neither a generic internet-speed figure nor a career exercise can supply those criteria. Ask an employer whether the team has a documented escalation path and a safe time to test or roll back an approved change."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and permissions",
+    "summary": "Compare wages and distinguish credentials from system access.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 national annual wages for broadcast technicians at the 10th, 25th, median, 75th and 90th percentiles are $31,390, $40,320, $59,570, $83,520 and $123,670. For computer network support specialists the corresponding values are $47,120, $58,240, $76,220, $98,750 and $127,780. The broadcast 75th percentile exceeds the network median, illustrating overlap despite the different medians. These are occupational employee distributions, not salary promises for the same employer, shift or experience level.\n\nOEWS reports straight-time gross employee wages and excludes self-employed workers, overtime, shift differentials and employer benefit costs. Ask a broadcast employer for the base rate, live-event or overnight schedule, callout terms and benefits. Ask a network employer about base rate, on-call pay, overtime rules, remote work and training support. List any bonus or reimbursement separately and confirm which hours are actually paid; a national table cannot supply the contract terms.\n\nFor a five-year estimate, sum paid months times the assumed gross monthly wage for each period, then subtract net tuition, required fees and borrowing costs. The result is a limited pretax earnings-minus-training-cost estimate, not take-home pay. Compare taxes, equipment expenses and benefits separately. A paid trainee position, an associate program or self-funded certificate can start earnings at different times; use actual course and offer information rather than assuming that a degree or credential guarantees a wage.",
+    "certs": [
+      {
+        "name": "FCC radio services and permissions",
+        "officialScope": "The FCC regulates radio services and licenses for particular activities, but an employer's station license, an individual's commercial radio operator credential and permission to use a studio's equipment answer different questions. Do not assume that every broadcast technician needs the same personal FCC credential, or that a network certification confers authority to modify a transmitter. Verify the specific service, equipment and duties with the FCC and the employer.",
+        "workplaceBoundary": "A station license, individual credential and site authorization answer different questions.",
+        "verificationTips": "Check the service and assigned duties with the FCC and employer.",
+        "officialLinks": [
+          {
+            "label": "FCC commercial radio operator information",
+            "href": "https://www.fcc.gov/wireless/bureau-divisions/mobility-division/commercial-radio-operator-license-program"
+          },
+          {
+            "label": "47 CFR §13.5, 2025 edition",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title47-vol1/xhtml/CFR-2025-title47-vol1-part13.html"
+          }
+        ]
+      },
+      {
+        "name": "California electrician certification",
+        "officialScope": "California's electrician certification FAQ addresses covered electricians working for C-10 electrical contractors. Texas lists conditional exemptions for some maintenance work, including restrictions concerning public work and new construction. These examples concern particular electrical work and employer relationships; they do not mean that every person configuring a network switch or routing a studio feed needs an electrician credential or qualifies for an exemption. Describe the actual cable, electrical or installation work to the relevant state authority and check the employer's internal permissions separately.",
+        "workplaceBoundary": "A network job title alone does not determine whether a particular electrical rule applies.",
+        "verificationTips": "Describe the actual work and employer relationship to the state.",
+        "officialLinks": [
+          {
+            "label": "California electrician FAQ",
+            "href": "https://www.dir.ca.gov/dlse/ECU/ecu_faq.htm"
+          }
+        ]
+      },
+      {
+        "name": "Texas electrician exemptions",
+        "officialScope": "Texas lists conditional electrician-license exemptions, including a maintenance-person exception with restrictions on public work and new construction.",
+        "workplaceBoundary": "Do not assume an exemption covers every network installation or repair.",
+        "verificationTips": "Confirm the actual work with the Texas licensing agency.",
+        "officialLinks": [
+          {
+            "label": "Texas electrician exemptions",
+            "href": "https://www.tdlr.texas.gov/electricians/exemptions.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the offers",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Scope",
+        "question": "Which signal or network systems will the role own?"
+      },
+      {
+        "label": "Training",
+        "question": "What practical work is supervised and paid?"
+      },
+      {
+        "label": "Schedule",
+        "question": "What shifts, callouts and benefits are guaranteed?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build two desk portfolios",
+    "summary": "Use public resources and a desk exercise. Do not test, connect to or change an employer's network without explicit authorization, and do not present simulated logs as a real outage.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Broadcast operations",
+        "badge": "Program feed",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's broadcast technician tasks. Make a one-page map of acquisition, routing and monitoring; cite two tasks and note one duty that may overlap with network support."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read OBS Studio's public Quick Start Guide. Draw a source-to-preview-to-output diagram and label two verification questions. This is a software learning example, not a station's approved production procedure."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the FCC consumer disclosure sample and its Performance labels. Make a glossary of downstream, upstream and latency with units and source reference; explain why a consumer example is not a studio measurement."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "From the O*NET task list, build a blank invented program interruption handoff with source, time, monitor, recipient and unanswered question. Verify that the form requests review rather than directing a live switch."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Network support",
+        "badge": "Network path",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's computer network support task list. Make a task map separating monitoring, troubleshooting and user communication; cite two tasks and identify what access would require employer authorization."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the FCC sample’s Performance section and its note on individual experience. Create a glossary of average downstream speed, average upstream speed, latency and packet loss, recording the units shown. Identify the document as a sample and do not infer an actual service-level agreement."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the California electrician certification FAQ and Texas electrician exemptions page. Make a question sheet identifying employer type and actual installation duties before researching a credential; do not claim the rules apply to every network specialist."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read O*NET's network support tasks. Design a blank incident handoff with endpoint, time, symptom, information source, next owner and unresolved question. Check that it contains no password, live system data or unauthorized configuration step."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and work conditions",
+    "summary": "For a broadcast position, ask what a normal program shift looks like, which monitoring points a trainee learns, and who approves a switch to an alternate source. Find out whether the work supports a live studio, prerecorded content, a transmission site or events, and whether shifts change around production schedules. Ask for the distinction between a technician's signal-quality responsibility and editorial decisions made by producers.\n\nFor network support, ask which equipment and services the team supports, how work is divided between help desk and network operations, and which diagnostic records a new hire is allowed to inspect. Ask how the organization prioritizes a broadcast outage against other tickets, whether on-call time is paid and who owns security-sensitive changes. A role that includes a media application may still be centered on the network, while a broadcast job can include IP equipment.\n\nBoth paths require a useful handoff: a clear time, affected system, observed symptom, scope and next owner. The practical difference is the frame of the investigation. One worker may start with the source and program feed; another may start with the endpoint and network path. Their evidence needs to meet before a lead can evaluate a proposed action. Do not infer a root cause from a single statistic or a job title.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Signal monitoring",
+        "summary": "Document the program source and observed monitor.",
+        "interviewQuestions": [
+          "Who reviews an on-air interruption?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Network diagnosis",
+        "summary": "Record endpoints, time and authorized observations.",
+        "interviewQuestions": [
+          "Which diagnostic tools can trainees use?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Routing",
+        "summary": "Learn the approved program feed and alternate sources.",
+        "interviewQuestions": [
+          "Who approves a live switch?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Support handoff",
+        "summary": "Communicate impact and unresolved evidence.",
+        "interviewQuestions": [
+          "Who owns security-sensitive changes?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Live schedule",
+        "summary": "Ask about broadcast shifts and event deadlines.",
+        "interviewQuestions": [
+          "What shifts are expected?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "On-call work",
+        "summary": "Ask about escalation and paid callouts.",
+        "interviewQuestions": [
+          "How is on-call time compensated?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Station training",
+        "summary": "Check supervised equipment and training time.",
+        "interviewQuestions": [
+          "Which skills are taught on paid time?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "System access",
+        "summary": "Check scope, permissions and review.",
+        "interviewQuestions": [
+          "When can a trainee access production systems?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews and approves this work?"
+    ],
+    "crossTrackNote": "Interests do not replace qualifications or system permissions.",
+    "offlinePrintHint": "Bring these questions to an employer conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Read an FCC broadband sample",
+    "summary": "Choose one track and spend five minutes on this invented case.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "FCC Fixed Broadband Consumer Disclosure SAMPLE, page 1",
+        "href": "https://docs.fcc.gov/public/attachments/DOC-336141A1.pdf#page=1",
+        "note": "Read Performance and the sample label; individual experience may vary. It is not a real studio measurement."
+      }
+    ],
+    "factSummary": "An invented studio reports an interrupted program stream. The broadcast technician sends a note to the broadcast supervisor. A studio lead would approve an investigation plan; assigned staff perform authorized checks. This public sample is practice, not the studio’s actual connection or permission to change it.",
+    "taskA": {
+      "title": "Track A · Prepare a program note",
+      "instruction": "Copy the sample's average downstream and upstream speeds with units and calculate the numerical downstream-minus-upstream difference. Identify the direction of each value, your invented note recipient and two pieces of program or signal-path information needed before assessing the studio report. Explain why these sample speeds cannot establish the cause of the interruption or guarantee a stream's performance."
+    },
+    "taskB": {
+      "title": "Track B · Prepare a network note",
+      "instruction": "Copy the sample's average packet-loss percentage and latency with units. For practice only, suppose exactly 10,000 packets are subject to a hypothetical loss rate equal to the sample percentage; calculate how many packets that proportion represents. State that this is arithmetic under an assumption, not a measured packet count. Identify two network facts needed for an actual investigation, and distinguish who approves the plan from who performs authorized checks."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Meet the common checks plus the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Cite the FCC sample and identify the example-only scope.",
+      "Common: Record the specified values and units and name two missing facts for a real diagnosis.",
+      "Track A: Calculate the downstream-minus-upstream difference and name the supervisor.",
+      "Track B: Calculate the hypothetical packet count, state the assumption and distinguish approval from execution."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "The FCC sample lists average downstream speed of 53 Mbps and upstream speed of 6 Mbps, a difference of 47 Mbps. I would send the note to the invented broadcast supervisor. Before assessing the studio, I would request the affected program's source and the time and location of the observed interruption. The public disclosure is an example, not a test of that studio; it neither proves the cause nor guarantees stream quality.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "The FCC sample lists average packet loss of 0.08% and average latency of 35 ms. If exactly 10,000 packets experienced a hypothetical 0.08% loss rate, the proportion would be eight packets; this is not an observed count. I would request the affected endpoints and time-stamped network measurements. The studio lead approves an investigation plan and assigned, trained staff perform authorized checks. The sample alone cannot diagnose the interruption."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Broadcast Technicians",
+        "href": "/en/career/jobs/broadcast-technicians"
+      },
+      {
+        "label": "Computer Network Support Specialists",
+        "href": "/en/career/jobs/computer-network-support-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which career has the higher national median?",
+      "answer": "The May 2025 median is $59,570 for broadcast technicians and $76,220 for computer network support specialists. These broad occupational figures do not predict a particular person's offer."
+    },
+    {
+      "id": "2",
+      "question": "Do the wage ranges overlap?",
+      "answer": "Yes. The broadcast 75th percentile is $83,520, above the network support median of $76,220. Percentiles describe distributions of employees, not guaranteed rates at specific career stages."
+    },
+    {
+      "id": "3",
+      "question": "Does the wage figure include overtime or on-call premiums?",
+      "answer": "OEWS excludes overtime, shift differentials, self-employed workers and employer benefit costs. Check the written offer for base rate, scheduled paid hours, callout rules, benefits and reimbursements."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare offers and growth?",
+      "answer": "Compare jobs in the same area and at similar experience levels. Multiply an hourly base by guaranteed paid hours, or compare annual salaries; list paid callouts, overtime, bonuses and benefits separately. Ask which signal-routing or network troubleshooting skills, certifications and responsibilities affect job grades and raises. If growth matters, ask whether a broadcast role includes supervised signal investigation rather than only copying a log, and whether a network role includes troubleshooting review rather than only forwarding tickets. Routine logging and triage still matter; neither observation proves a pay ceiling."
+    },
+    {
+      "id": "5",
+      "question": "How do courses and paid training affect a five-year comparison?",
+      "answer": "Sum paid months times gross monthly pay by period, then subtract net tuition, fees and borrowing costs. Compare taxes and benefits separately. Verify course cost, grants, the start date of paid work and any employer-supported learning before making a personal estimate."
+    },
+    {
+      "id": "6",
+      "question": "Does either job always need an FCC or electrician credential?",
+      "answer": "The answer depends on the regulated service, work and employer relationship. FCC radio permissions, a California or Texas electrician requirement, a vendor certificate and an employer's system-access permission are different matters. Ask the relevant authority and employer about the specific assignment."
+    },
+    {
+      "id": "7",
+      "question": "Can AI handle these jobs in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A worker could use it to summarize an approved public guide; this example does not establish that any station uses the product. A summary may mistake a sample disclosure for a real measurement or invent a root cause. Verify observations against their sources, protect station and network data, and follow the organization's approval process. Generated text does not authorize a live configuration change or replace a qualified technician."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET broadcast technician",
+          "href": "https://www.onetonline.org/link/details/27-4012.00"
+        },
+        {
+          "label": "Broadcast wages",
+          "href": "https://www.onetonline.org/link/localwages/27-4012.00"
+        },
+        {
+          "label": "O*NET network support",
+          "href": "https://www.onetonline.org/link/details/15-1231.00"
+        },
+        {
+          "label": "Network support wages",
+          "href": "https://www.onetonline.org/link/localwages/15-1231.00"
+        },
+        {
+          "label": "BLS wage technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS broadcast outlook",
+          "href": "https://www.bls.gov/ooh/media-and-communication/broadcast-and-sound-engineering-technicians.htm"
+        },
+        {
+          "label": "BLS computer support outlook",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/computer-support-specialists.htm"
+        }
+      ]
+    },
+    {
+      "id": "technical",
+      "title": "Technical examples and state rules",
+      "links": [
+        {
+          "label": "FCC broadband disclosure sample",
+          "href": "https://docs.fcc.gov/public/attachments/DOC-336141A1.pdf#page=1"
+        },
+        {
+          "label": "OBS Quick Start Guide",
+          "href": "https://obsproject.com/kb/quick-start-guide"
+        },
+        {
+          "label": "FCC commercial radio operator information",
+          "href": "https://www.fcc.gov/wireless/bureau-divisions/mobility-division/commercial-radio-operator-license-program"
+        },
+        {
+          "label": "California electrician FAQ",
+          "href": "https://www.dir.ca.gov/dlse/ECU/ecu_faq.htm"
+        },
+        {
+          "label": "Texas electrician exemptions",
+          "href": "https://www.tdlr.texas.gov/electricians/exemptions.htm"
+        },
+        {
+          "label": "47 CFR §13.5, commercial radio operator requirements",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title47-vol1/xhtml/CFR-2025-title47-vol1-part13.html"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

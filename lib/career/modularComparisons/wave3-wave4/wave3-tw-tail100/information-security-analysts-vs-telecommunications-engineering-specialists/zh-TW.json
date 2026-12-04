@@ -1,0 +1,664 @@
+{
+  "pairId": "information-security-analysts-vs-telecommunications-engineering-specialists",
+  "locale": "zh-TW",
+  "title": "資安分析師 vs 電信網路規劃工程師：據點連不上時，你想判讀告警還是查線路驗收？",
+  "shortTitle": "資安分析師 vs 電信網路規劃工程師",
+  "description": "比較臺灣 SOC 資安分析、電信網路規劃工程與固定通信網路審驗的工作。看薪資寬組、甲乙級電信資格和五分鐘紙面試做。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "店七有一筆收銀服務告警。電信自評寫著新線路，附件卻屬舊線路，而且乙版的時間沒有留下。資安先查服務影響，電信先補線路佐證。",
+    "roleA": {
+      "badgeTitle": "資安分析師",
+      "riasecLabel": "何倫 CIR",
+      "aliases": "資安事件分析工程師、SOC 監控。",
+      "keywords": "事件時間軸、警示分流、班別交接、證據留存"
+    },
+    "roleB": {
+      "badgeTitle": "電信網路規劃工程師",
+      "riasecLabel": "何倫 CRI",
+      "aliases": "電信網路規劃、通信網路營運、資料中心核心網路設計。",
+      "keywords": "光纖迴路、傳輸、NOC、網路性能自評報告"
+    },
+    "interviewBoundaryTitle": "從面試問出你實際要交哪份成果",
+    "interviewBoundaryQuestions": [
+      "拿到告警工單和一份沒有日期的電信自評時，分析師會先核哪些事實，誰接手查證？",
+      "新線驗收要看哪份自評及佐證，哪些資料由規劃人員整理、哪些文件要由遴用人員簽署？"
+    ],
+    "riasecBoundaryNote": "何倫碼取本站六個興趣維度的前三項，拿來對照喜歡做的活動。技能、聘用資格及實際表現要另外驗證。"
+  },
+  "topology": {
+    "title": "從告警與線路文件各自追證據",
+    "summary": "以店七和文件版次做索引。甲版有告警時段，乙版未給時間，兩份紀錄是否相關仍待查。",
+    "ariaLabel": "資安分析師與電信網路規劃工程師的雙軌工作及交接",
+    "leftZoneTitle": "資安分析師",
+    "leftSteps": [
+      {
+        "title": "讀告警",
+        "detail": "從 SIEM 或 SOC 工單核對事件代號、來源和服務時間窗，整理各筆記錄關係。"
+      },
+      {
+        "title": "核服務回報",
+        "detail": "分開記告警與使用者回報。服務持有人補實際影響，另向電信窗口查乙版日期。"
+      },
+      {
+        "title": "交代未知",
+        "detail": "標記仍無法判定的原因或影響，留下一班有權查證的窗口。"
+      }
+    ],
+    "centerZoneTitle": "共用服務紀錄",
+    "upperBridge": {
+      "title": "把事件時間交出去",
+      "line1": "服務影響與告警分列",
+      "line2": "請電信側另查乙版日期"
+    },
+    "lowerBridge": {
+      "title": "把驗收缺件交回來",
+      "line1": "列線路代號及自評版次",
+      "line2": "說明哪一份佐證待補"
+    },
+    "rightZoneTitle": "電信網路規劃工程師",
+    "rightSteps": [
+      {
+        "title": "看設計範圍",
+        "detail": "核電路與服務的對應，確認本次是新設、擴容或維運驗收。"
+      },
+      {
+        "title": "看網路自評和文件",
+        "detail": "對照自評與佐證的版次、端點和測試範圍，另查自評日期。"
+      },
+      {
+        "title": "交接核准及追蹤",
+        "detail": "由負責人依適用案型決定怎麼驗收，指定有權人員留後續紀錄。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "求職對照：值班握的是告警，規劃握的是線路與驗收條件",
+    "summary": "先看每天能交哪種證明，再看職務能讓你從紀錄走到獨立複核，或從整理資料走到設計規劃。",
+    "roleAColumn": "資安分析師",
+    "roleBColumn": "電信網路規劃工程師",
+    "expandButtonLabel": "展開其餘 3 列",
+    "collapseButtonLabel": "收合延伸比較",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "主要交付",
+        "roleA": "用警示卡、時間軸和通知紀錄，讓同事重查誰先看到什麼、已知影響是什麼。未能判定關聯時，把下一筆應補的資料寫成待辦。",
+        "roleB": "用容量估表、線路路由或新舊端點對照、網路自評及缺件表，讓主管能說明哪些服務達到交付條件。是否辦理主管機關審驗須看網路類型。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "一線工具與材料",
+        "roleA": "SOC 從 SIEM 或事件工作臺取用來源與時間軸，另外看資產清冊、維護單與班交記錄。資料不同步時，把顯示時間與各來源覆蓋區間區分。",
+        "roleB": "NOC 維運看可用性、告警和通報；規劃工程用線路圖、自評報告和測試佐證查看容量、路由和服務等級。圖上的端點要和驗收記錄可回查。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "雇主與週期",
+        "roleA": "企業內部監控或受託 SOC 可以做接班、來源品質及客戶報告。不同客戶或事業部的告警覆蓋範圍不同，一家公司可能另有技術與治理職。",
+        "roleB": "電信營運商、系統整合商或電信工程業存在規劃、測試或施工協調分工。建置、改接、擴容與平日維運有不同的交付時點，問明自己占哪一段。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "環境與退場成本",
+        "roleA": "夜間班或待命職要在資訊不足時做好移交。大量看畫面但又可能被訊息打斷，專注力和作息要自己估；是否遇夜班、多久輪一次以職缺為準。",
+        "roleB": "設備窗口或機房驗收可能在離峰，仍要協調工程、用戶與文件進度。要算跨點或外勤、離峰窗口與延誤後重排的成本，確認是否需要現場支援。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "權責與簽審",
+        "roleA": "分析師提交已見現象、佐證缺口與處理建議，由預案指定權責安排通知與變更。擔任別人的第一聯絡人，不等於可自行宣告事件結束。",
+        "roleB": "一般規劃、製作文件、工程人員簽署及主管機關審驗是不同環節；需要甲級電信工程人員簽的紀錄依業務及法規選用。",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "入行分水嶺",
+        "roleA": "能讀網路基礎比背工具縮寫有用。拿一份離線事件簡報，說清時區、影響與缺資料時的追蹤方式，再查目標職缺要求的學歷和技術。",
+        "roleB": "先練理解線路圖、端點、容量、文件修訂及驗收欄位。招募寫通信、電機或資工背景時，再按職務是否涉及法定電信工程人員看應備資格。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "累積可帶走的作品",
+        "roleA": "從分流警示擴展到案件品質檢查、改善交班流程或制定新人的證據清單。希望往工程走的人可展示監控範圍怎麼和業務資產對齊。",
+        "roleB": "從讀圖、整理佐證擴展到取捨光纖路由、容量及維護成本，或者往網路營運、工程管理與驗收方向。作品要能說明一項設計取捨。",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "績效怎麼看",
+        "roleA": "光看結案速度容易忽略跨班缺件。請前輩示範如何記錄重點、維持一致的狀態，和在不確定時向誰提問。",
+        "roleB": "光看線路啟用數不一定反映驗收品質。比較新線路的服務覆蓋和交付準時率時，也要看資料是否同行、未通過項由誰補齊。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "店七新電路併接前，應保留什麼紙面證明",
+    "summary": "情境模擬。店七的資安工單只有一筆收銀服務告警，電信交件則缺新線路資料。主管要兩組各自帶來能支持下一步的文件。",
+    "triggerLabel": "新線交付前：",
+    "triggerBody": "甲版只記週三 20:00–20:15 的服務告警。乙版自評寫新線路，附件卻屬舊線路，乙版時間未提供。兩份紀錄的關聯和服務影響仍待查。",
+    "triggerCaveat": "這裡的表單作為紙面交接示範。法定審驗資料按實際網路類型走；主管機關審驗與企業內部驗收分開。",
+    "rows": [
+      {
+        "stage": "留服務警示",
+        "roleLabel": "資安分析師",
+        "tone": "roleA",
+        "verifiedFacts": "有工單號及時間窗內的一筆警示。",
+        "openGaps": "服務影響與乙版時間都待查，兩份紀錄的關聯未確認。",
+        "actionAndApproval": "分析師請服務持有人補影響，由值班主管複核，乙版日期另請電信窗口補查。"
+      },
+      {
+        "stage": "補電路驗收",
+        "roleLabel": "電信網路規劃工程師",
+        "tone": "roleB",
+        "verifiedFacts": "新電路寫在自評封面，附件證明屬舊電路。",
+        "openGaps": "新線端點、佐證、提交日期及簽署版本待補。",
+        "actionAndApproval": "規劃工程師請工程執行組補新線路證明，由授權負責人決定內部驗收。"
+      },
+      {
+        "stage": "回填確定事項",
+        "roleLabel": "資安分析師",
+        "tone": "roleA",
+        "verifiedFacts": "現有甲版只證明收到告警，仍缺業務影響回報。",
+        "openGaps": "事件成因仍需其他來源，值班不能照表直接關單。",
+        "actionAndApproval": "分析師整理可以公開給接班者的摘要，專責主管決定升級狀態。"
+      },
+      {
+        "stage": "確認交付權責",
+        "roleLabel": "電信網路規劃工程師",
+        "tone": "roleB",
+        "verifiedFacts": "乙版寫七新，現附資料為七舊。",
+        "openGaps": "依適用案型，是否須審驗，或須由甲級電信工程人員簽署維運測試紀錄。",
+        "actionAndApproval": "內部驗收主管複核交件。若屬一般性審驗，適用維運測試紀錄由甲級電信工程人員簽署，再由 NCC 審驗。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "兩種完成條件各自留證",
+    "recoveryAcceptanceCriteria": "資安單有時段、來源、已知影響與接手人。電信自評和佐證須能對到同一線路與版次，由內部主管驗收；日期、兩份紀錄的關聯及法定案型未確認時仍留待查。",
+    "defenseLayerNote": "門市能送出交易代表一個觀察，尚不能說所有服務或線路均已驗收。跨組寫明是哪一個服務、哪一段時間及哪個案號，讓其他人能沿同一線索查看。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資與入行門檻",
+    "summary": "資通工作共用寬組資料，電信產業欄可補充，班費與現場給付要回聘書。",
+    "salaryHeading": "整體只有一組資通數字，電信欄是另一個範圍",
+    "salaryBody": "勞動部 114 年職類別薪資調查詳細表 3 的資訊及通訊專業人員平均經常性月薪為新臺幣 75,442 元。表 12 同一發表職類，出版影音及資通訊業總計為 80,088 元，其中電信業為 73,516 元。三值是同一月份和同一計薪單位的全時受僱人員資料，涵蓋系統分析、程式設計、資料庫及網路人員，沒有資安分析與電信規劃各自一套全體數字。可以比較寬組市場與產業切面，不能相減推兩個職名在臺灣的價差。\n\n資安監控若有輪班，把月本薪、固定夜班津貼、值勤出勤與考核獎金分清。電信規劃的書面聘用可含月本薪、績效或年度獎金；有外勤、離峰窗口或跨點時，確認差旅補助、值勤或加班有沒有單列。若受聘於系統整合或工程承攬商，也要把專案獎金和契約營收分開看，先核個人有沒有列入給付對象。\n\n比較同一城市、相近職等，先計每項固定金額的保證支給次數。保十四個月若只以本薪為基數，就另外加兩個月本薪。其餘浮動獎金、外勤里程、夜班與待命另列。把週末、離峰出勤和通勤放進同一時間成本，再問升等考核用案件品質、容量設計、驗收責任或遴用資格中的哪幾項。",
+    "certs": [
+      {
+        "name": "甲級、乙級電信工程人員",
+        "officialScope": "適用電信管理法及規則。甲級涵蓋電信事業設備的施工、維護及運用之負責監督，也可辦連接公眾電信網路的施工維護；乙級限後者。",
+        "workplaceBoundary": "甲級路徑之一是符合規則列舉的考試或專技資格，例如電信工程高考或電子工程技師，加上所列至少一年電信交換、傳輸等工作經驗及證明；規則另列其他取得路徑。",
+        "verificationTips": "分三步核對：業者內部審文件；屬一般性審驗時，甲級電信工程人員簽署規範指定的維運測試紀錄，主管機關 NCC 辦審驗。",
+        "officialLinks": [
+          {
+            "label": "電信管理法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0060111",
+            "note": "第 39 條審驗、第 41 條電信工程人員。115 年修法的未生效備註另涉及第 36 條部分規定。"
+          },
+          {
+            "label": "電信工程人員資格取得與遴用及電信工程業管理規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0060134",
+            "note": "第 3–7 條分級、具名資格、審核與遴用。甲級可負責監督，乙級工作範圍有別。"
+          },
+          {
+            "label": "NCC《公眾電信網路審驗技術規範》一般性審驗",
+            "href": "https://ncclaw.ncc.gov.tw/FLAW/PrintFLAWDOC01.aspx?flno=2&id=FL096221",
+            "note": "第 2.1.3 節為自評報告，第 2.1.4 節為甲級電信工程人員簽署通信網路維運測試紀錄，第 2.2 節為審驗方式。"
+          }
+        ]
+      },
+      {
+        "name": "iPAS 資訊安全工程師初級／中級",
+        "officialScope": "115 年簡章分初級與中級；第 2.1 節是建議準備，可直接報中級，報名另查第 2.2 節。",
+        "workplaceBoundary": "對資安基本知識、規劃和工作準備有辨識作用；並未授與電信工程法定簽署資格。",
+        "verificationTips": "先確認工作要的是研判紀錄或電信工程實務，再評估鑑定是否補到履歷缺口。",
+        "officialLinks": [
+          {
+            "label": "iPAS 資訊安全工程師 115 年鑑定簡章",
+            "href": "https://www.ipas.org.tw/api/proxy/uploads/certification/ISE/115%E5%B9%B4%E5%BA%A6%E8%B3%87%E8%A8%8A%E5%AE%89%E5%85%A8%E5%B7%A5%E7%A8%8B%E5%B8%AB%E8%83%BD%E5%8A%9B%E9%91%91%E5%AE%9A%E7%B0%A1%E7%AB%A0%28%E5%88%9D%E3%80%81%E4%B8%AD%E7%B4%9A%29_1150129_20260129102918.pdf#page=7",
+            "note": "115 年 1 月 29 日版，PDF 第 7 頁第 2.1 節是初級／中級的建議對象，可直接報考中級；第 2.2 節另列名額與報名程序。"
+          }
+        ]
+      },
+      {
+        "name": "資通安全專業證照或職能訓練證書",
+        "officialScope": "納管機關人力配置依責任等級和專職證書規定。",
+        "workplaceBoundary": "在電信業資訊部工作，是否屬納管機關的該專職配置、要核哪種證書，仍依組織角色判定。",
+        "verificationTips": "拿職務說明對照資安署證照清單及適用責任等級。",
+        "officialLinks": [
+          {
+            "label": "資通安全責任等級分級辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030304",
+            "note": "115 年 1 月 7 日修正，等級附表與系統防護基準，依對象查義務。"
+          },
+          {
+            "label": "資安署資安專職人力及證照問答",
+            "href": "https://moda.gov.tw/ACS/laws/faq/03/636",
+            "note": "依現行分級辦法解釋專職核心工作、適當證照或職能訓練證書與維持效期。"
+          },
+          {
+            "label": "資安署證照清單",
+            "href": "https://ipfs.moda.gov.tw/ACS/laws/certificates/676.html",
+            "note": "認可清單適用對象限納管機關；核個別類目、版本與效期。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "核對聘書上會生效的條件",
+    "interviewChecklistQuestions": [
+      {
+        "label": "固定和浮動",
+        "question": "班費隨固定班表還是按實際夜間出勤？專案獎金何時入帳？"
+      },
+      {
+        "label": "簽署工作",
+        "question": "若要遴用為電信工程人員，何時確認年資、資格與工作範圍？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "四週用公開資料做兩種可複核的作品",
+    "summary": "選一條軌道開始。保留來源和版本。公開文件暫時下載不了時可先用對應週的欄位起草；內容只用合成或公開資料。",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "資安監控文件練習",
+        "badge": "資安分析師",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交服務清冊。用資安署維護計畫的功能、資產和服務中斷欄位，把兩個虛擬門市服務各寫一列，再列所要補查的來源和角色。欄位可從公開範本回查。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交一條事件時間軸。參考 Sentinel 事件調查的時間軸概念，為一個無真實辨識資訊的服務例子寫至少三筆合成紀錄，註明時區、來源與事件關聯待查點。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交出班交索引。用資安署維護計畫附件研究分工，再把待查、等回覆、已複核各做一張紙本卡。附接班者覆核欄，請同伴指出未接單的卡。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交一次資料最小化檢查。照資通安全維護計畫實施情形稽核辦法的文件查閱用途，列兩筆可交的合成附件和一筆不該外傳的內容類別，驗收時說得出保留作用。"
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "電信網路文件練習",
+        "badge": "電信網路規劃工程師",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交一頁規劃職涯索引。讀中華電信研究院公開職缺和校園簡章，按系統規劃、營運、通信技術各列一項可見交件；另寫一個要問招募端的範圍問題。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交網路自評文件清單。依 NCC 固定通信網路性能審驗說明，分申請書、自評、佐證三類，標出適用範圍和仍待核之處。用規範文字用途作備援，不填真實申請資料。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交法定角色對照。用工程人員遴用規則核甲乙級業務範圍，各列一項可做事項及一項應回規則查證的資格。請同伴用條文名稱找到來源。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交分段驗收索引。參照 NCC 審驗表件，用自造線路代號各草擬一份齊備和缺件的文件夾索引，記自評版次、附件和責任欄。由讀者確認哪份可提交內部複核。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "確認自己願意追哪種未完成的證明",
+    "summary": "先把「做得到」與「願意長期做」分兩張紙，再帶面試問題找能比較的答案。",
+    "skillsHeading": "我想練的工作技能",
+    "skillsOptions": [
+      {
+        "id": "skill-0",
+        "label": "對齊告警來源與時區",
+        "summary": "把兩筆服務訊號寫成同一頁，明示哪筆只是系統警示、哪筆有業務回報。",
+        "interviewQuestions": [
+          "缺原始紀錄時，團隊怎麼讓下一班接手？"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "skill-1",
+        "label": "核線路圖和驗收附件",
+        "summary": "對照代號、端點、服務類型及版本，想清楚為什麼不能用舊線路資料證明新線路。",
+        "interviewQuestions": [
+          "規劃人員會進到設計和驗收哪一段？"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "skill-2",
+        "label": "說明容量或影響範圍",
+        "summary": "把對象寫到能區分兩個據點和兩項服務。推論和直接觀察分欄。",
+        "interviewQuestions": [
+          "新人有沒有一起複核服務資料的機會？"
+        ]
+      }
+    ],
+    "conditionsHeading": "我願意接受的工作條件",
+    "conditionsOptions": [
+      {
+        "id": "condition-0",
+        "label": "可接受的資訊班表",
+        "summary": "先看能否接受接續告警、定時交班和某些時段的專注要求。",
+        "interviewQuestions": [
+          "值班、在家待命及臨時到場如何切分？"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "condition-1",
+        "label": "可接受的工程窗口",
+        "summary": "把離峰改接、跨點驗收、機房進出及外勤移動列進週時間。",
+        "interviewQuestions": [
+          "哪部分可遠距協調，哪部分需去現場？"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "condition-2",
+        "label": "責任升級的支援",
+        "summary": "確認案子延後或對客戶敘明風險時，是否有上層複核和界定權責。",
+        "interviewQuestions": [
+          "能否看內部服務驗收及例外處理的責任圖？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "拿到告警工單和一份沒有日期的電信自評時，分析師會先核哪些事實，誰接手查證？",
+      "新線驗收要看哪份自評及佐證，哪些資料由規劃人員整理、哪些文件要由遴用人員簽署？"
+    ],
+    "crossTrackNote": "對線路好奇可以練文件。值勤與外勤的接受度，拿實際職務條件另外判斷。",
+    "offlinePrintHint": "沒有測驗結果也能使用。抄下最想驗證的一項技能和一項條件，面試後各記一筆具體證據。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：新舊線路的證明怎麼分",
+    "summary": "任選一軌做五分鐘。交一個有待辦與接手人的短箋；用離線資料就能完成。文件連結只用於查原表，練習不碰實際線路或系統。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開參考文件：",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "NCC 固定通信網路性能審驗準備說明",
+        "href": "https://api.ncc.gov.tw/chncc/app/data/doc?detailNo=2&id=59&module=commonMessage11&serno=43386_538_news&type=s#page=18",
+        "note": "訂定總說明 PDF 頁 18–19，適用範圍及申請、自評與佐證欄位。正式條文查 NCC 法規系統。"
+      },
+      {
+        "label": "資安署資通安全維護計畫範本",
+        "href": "https://www-api.moda.gov.tw/File/Get/acs/zh-tw/UgMyEVhZ1zgCZ9a",
+        "note": "115 年 10 月 7 日版，參、柒、捌、玖：核心資通系統清冊、復原時限、防護及控制措施。參考機關使用，並非所有企業的統一授權。"
+      }
+    ],
+    "factSummaryHeading": "桌面題面：",
+    "factSummary": "官方文件用途摘要：NCC 固定通信網路性能審驗說明列申請書、自評報告書及佐證。資安署維護計畫範本把系統主要功能、重要性及資產分欄。\n\n情境模擬：門市代號店七。資安工單甲版在週三 20:00–20:15 記一筆服務告警，尚無服務持有人回報。電信自評乙版寫新線路七新，附件封面標舊線路七舊。乙版未給日期或時段，兩份紀錄是否相關也待查。服務持有人補影響，值班主管複核甲版；工程組補七新佐證，電信內部驗收主管複核乙版。法定案型及簽署文件未提供。",
+    "taskA": {
+      "title": "A 軌｜交警示待核卡",
+      "instruction": "寫店七、甲版告警時段及乙版缺件，標記乙版日期和兩份紀錄的關聯未知。寫誰補實際影響、誰複核；乙版待查交電信內部驗收主管。"
+    },
+    "taskB": {
+      "title": "B 軌｜交線路佐證缺件卡",
+      "instruction": "寫店七、甲版告警時段及乙版所指線路。列乙版時間和兩份紀錄的關聯待查，寫誰補缺件及複核。甲版交資安值班主管，法定案型待查。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "任選一軌，只核共用兩項及本軌兩項。四項都到位就算完成。",
+    "rubricItems": [
+      "共用：保留店七、甲版週三 20:00–20:15 與甲、乙兩份資料來源。",
+      "共用：說明乙版時間、兩份紀錄的關聯均未確認；留下另一軌待查事項與接手主管。",
+      "A軌：有一筆告警，影響仍待查；揭露少了服務持有人回報。",
+      "A軌：請服務持有人提供、值班主管複核。",
+      "B軌：新線路缺相符佐證，七舊附件留在原版；法定案型待查。",
+      "B軌：工程組補七新佐證，電信內部驗收主管複核。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "店七，甲版週三 20:00–20:15 一筆告警。缺服務持有人回報，影響待查，請該人補證，值班主管複核。乙版七新自評附七舊資料，乙版日期及兩份紀錄的關聯待查；電信內部驗收主管接手查日期及七新佐證。兩份資料各留原版。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "店七，自評乙版寫七新，保留七舊附件。工程組補七新佐證，電信內部驗收主管複核。乙版未給日期，兩份紀錄的關聯待查，法定案型未明。甲版週三 20:00–20:15 有一筆告警，影響待查，交資安值班主管追蹤。"
+  },
+  "tools": {
+    "title": "用一個工具接著驗證",
+    "summary": "依照目前手上的選項與問題，挑能完成下一步的工具。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "探索活動",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "先找自己想多做的活動",
+        "description": "方向還沒定時，先看自己喜歡的工作活動，再和資安分析師與電信網路規劃工程師的交付物對照。",
+        "purposeHint": "還在找方向。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "核工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "想清楚自己在意的工作條件",
+        "description": "用題目整理工作活動、工作方式和工作條件，挑一項偏好回對照表確認。",
+        "purposeHint": "已看到有興趣的工作。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "再比兩個職業",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "把新看到的兩個職業放在一起看",
+        "description": "手上已有兩個不同方向時，到對比工具重新選兩個職業。",
+        "purposeHint": "已有兩個候選。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "帶去面試",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "記下面試時要驗證的事",
+        "description": "把一份想看的交付物和一個工作條件寫成具體問題，面試後補上對方提供的證據。",
+        "purposeHint": "已有下一個查證動作。",
+        "ctaLabel": "開啟職業興趣工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩份職業檔案",
+    "profileLinks": [
+      {
+        "label": "資安分析師職業檔案",
+        "href": "/zh-TW/career/jobs/information-security-analysts"
+      },
+      {
+        "label": "電信網路規劃工程師職業檔案",
+        "href": "/zh-TW/career/jobs/telecommunications-engineering-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "main",
+      "question": "做網路維運轉職，應該先投 SOC 還是電信規劃？",
+      "answer": "偏好服務路徑、容量和驗收的人先看電信規劃；願意從不完整警示整理可追查紀錄的人看 SOC。做過 NOC 的人，兩邊都能用服務監控的經驗，但一邊要補事件證據，另一邊要補文件與設計比較。"
+    },
+    {
+      "id": "salary",
+      "question": "SOC 值班和電信工程的錄取條件怎麼比？",
+      "answer": "固定月薪之外，先把輪班、離峰出勤、專案給付和獎金拆開，書面才知道支付基數。問清初職是看班交品質、線路設計或案場驗收定級，遴用資格會否另有加給。只有接單或比對清冊的職務，要核將來能否檢視原證或參與設計驗收。同城同級比保證年額，再把浮動額、交通和待命工時放同一份試算。"
+    },
+    {
+      "id": "license",
+      "question": "職稱掛電信工程師一定要先是甲級嗎？",
+      "answer": "一般網路規劃或協調要看職缺的實際工作；依法遴用或適用審驗簽署的工作才回相應規則。先問是協助備齊光纖迴路或自評資料，還是代表業者擔任法定電信工程人員，不把參與準備等同於擁有簽署權。"
+    },
+    {
+      "id": "automation",
+      "question": "2026 年監控與驗收資料可以交給工具判讀嗎？",
+      "answer": "可以讓平台整理線索和提醒缺件。Microsoft Sentinel 的時間軸能排列警示，試算表可標出端點或附件版本的差異。系統顯示兩筆資料同時出現，仍要人核來源、服務範圍與窗口，簽署和結案按各自授權。"
+    },
+    {
+      "id": "shift",
+      "question": "兩個方向都需要熬夜嗎？",
+      "answer": "看職務是否輪班、待命或在離峰變更。SOC 的班表跟覆蓋時段有關；電信規劃職若協調改接和機房工作，時間可能跟施工或驗收窗口走。面試請對方說明平日白天工作與例外夜間工作的分工。"
+    },
+    {
+      "id": "study",
+      "question": "資工轉電信，從哪個交件練起？",
+      "answer": "先做同一條紙面線路的端點、用途、圖說版次和缺件表。遇到光纖接取、核心網路或機房管理等職缺，讀實際工作說明，挑相關專案讓面試方看得出你理解的範圍。"
+    },
+    {
+      "id": "mixed",
+      "question": "NOC 工作就是資安分析嗎？",
+      "answer": "若日常是盯服務可用性、處理線路單和交接驗收，應視作網路營運方向。若職缺也要求對資安告警作研判、保留證據及上報，兩類工作各量工作比重、培訓與接班流程，履歷也分成兩段說明。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "臺灣全體及電信產業薪資",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查統計結果",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/",
+          "note": "115 年 5 月 29 日發布。方法段與附表註：114 年 7 月平均經常性薪資，113 年全年薪資所得另列；樣本為工業及服務業事業單位全時受僱員工。"
+        },
+        {
+          "label": "勞動部詳細報告表 3：全體按職類分",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=31",
+          "note": "PDF 第 31 頁，資訊及通訊專業人員 75,442 元。114 年 7 月平均經常性月薪。"
+        },
+        {
+          "label": "勞動部詳細表 12｜PDF 第 118 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=118",
+          "note": "資訊及通訊專業人員在出版影音及資通訊業總計 80,088 元。114 年 7 月全時受僱員工平均經常性月薪。"
+        },
+        {
+          "label": "勞動部詳細表 12｜PDF 第 119 頁",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=119",
+          "note": "資訊及通訊專業人員在電信業為 73,516 元。114 年 7 月全時受僱員工平均經常性月薪。"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "title": "資安營運與證據文件",
+      "links": [
+        {
+          "label": "資通安全管理法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030297",
+          "note": "受規範主體、機關維護計畫、責任等級、事件通報應變，不由個別職稱推定通報權限。"
+        },
+        {
+          "label": "資通安全責任等級分級辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030304",
+          "note": "115 年 1 月 7 日修正，等級附表與系統防護基準，依對象查義務。"
+        },
+        {
+          "label": "資安署資安專職人力及證照問答",
+          "href": "https://moda.gov.tw/ACS/laws/faq/03/636",
+          "note": "依現行分級辦法解釋專職核心工作、適當證照或職能訓練證書與維持效期。"
+        },
+        {
+          "label": "資安署資通安全維護計畫範本",
+          "href": "https://www-api.moda.gov.tw/File/Get/acs/zh-tw/UgMyEVhZ1zgCZ9a",
+          "note": "115 年 10 月 7 日版，參、柒、捌、玖：核心資通系統清冊、復原時限、防護及控制措施。參考機關使用，並非所有企業的統一授權。"
+        },
+        {
+          "label": "iPAS 資訊安全工程師 115 年鑑定簡章",
+          "href": "https://www.ipas.org.tw/api/proxy/uploads/certification/ISE/115%E5%B9%B4%E5%BA%A6%E8%B3%87%E8%A8%8A%E5%AE%89%E5%85%A8%E5%B7%A5%E7%A8%8B%E5%B8%AB%E8%83%BD%E5%8A%9B%E9%91%91%E5%AE%9A%E7%B0%A1%E7%AB%A0%28%E5%88%9D%E3%80%81%E4%B8%AD%E7%B4%9A%29_1150129_20260129102918.pdf#page=7",
+          "note": "115 年 1 月 29 日版，PDF 第 7 頁第 2.1 節是初級／中級的建議對象，可直接報考中級；第 2.2 節另列名額與報名程序。"
+        },
+        {
+          "label": "資安院臺北資安事件分析工程師徵才啟事",
+          "href": "https://download.nics.nat.gov.tw/api/v4/file-service/UploadFile/attachfilenew/1121227_%E8%B3%87%E5%AE%89%E9%99%A2%E5%BE%B5%E6%89%8D%E5%85%AC%E5%91%8A_%E9%80%9A%E5%A0%B1%E6%87%89%E8%AE%8A%E4%B8%AD%E5%BF%83-%E4%BA%8B%E4%BB%B6%E5%8D%94%E8%AA%BF%E7%B5%84-%E8%B3%87%E5%AE%89%E4%BA%8B%E4%BB%B6%E5%88%86%E6%9E%90%E5%B7%A5%E7%A8%8B%E5%B8%AB%28%E5%8F%B0%E5%8C%97%29.pdf#page=1",
+          "note": "113 年初徵才資料第一頁，資安事件分析工作存在性材料，非即時開缺或薪資資料。"
+        },
+        {
+          "label": "資安署維護計畫參考附件",
+          "href": "https://www-api.moda.gov.tw/File/Get/acs/zh-tw/R9Idrgg70aoMoMs",
+          "note": "115 年 6 月 1 日版，附表 1、4、6、7：分工、稽核紀錄、改善及追蹤。紙面作品取表單用途，機關應以其適用版本為準。"
+        },
+        {
+          "label": "資通安全維護計畫實施情形稽核辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030306",
+          "note": "稽核協力、文件證明、提出及追蹤改善報告。支持佐證與責任分流。"
+        },
+        {
+          "label": "資安署證照清單",
+          "href": "https://ipfs.moda.gov.tw/ACS/laws/certificates/676.html",
+          "note": "認可清單適用對象限納管機關；核個別類目、版本與效期。"
+        },
+        {
+          "label": "Microsoft Learn：Microsoft Sentinel 事件調查",
+          "href": "https://learn.microsoft.com/zh-tw/azure/sentinel/investigate-incidents",
+          "note": "讀取事件時間軸、關聯提示與來源摘要。功能與授權依環境。"
+        }
+      ]
+    },
+    {
+      "id": "telecom",
+      "title": "電信工程資格、審驗與工作樣本",
+      "links": [
+        {
+          "label": "電信管理法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0060111",
+          "note": "第 39 條審驗、第 41 條電信工程人員。115 年修法的未生效備註另涉及第 36 條部分規定。"
+        },
+        {
+          "label": "電信工程人員資格取得與遴用及電信工程業管理規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0060134",
+          "note": "第 3–7 條分級、具名資格、審核與遴用。甲級可負責監督，乙級工作範圍有別。"
+        },
+        {
+          "label": "電信管理法：公眾電信網路審驗條件",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0060111&flno=39",
+          "note": "設置計畫與審驗、合格證明之法定安排。申請與公開書表另見 NCC 審驗規範。"
+        },
+        {
+          "label": "NCC 固定通信網路性能審驗準備說明",
+          "href": "https://api.ncc.gov.tw/chncc/app/data/doc?detailNo=2&id=59&module=commonMessage11&serno=43386_538_news&type=s#page=18",
+          "note": "訂定總說明 PDF 頁 18–19，適用範圍及申請、自評與佐證欄位。正式條文查 NCC 法規系統。"
+        },
+        {
+          "label": "NCC《公眾電信網路審驗技術規範》一般性審驗",
+          "href": "https://ncclaw.ncc.gov.tw/FLAW/PrintFLAWDOC01.aspx?flno=2&id=FL096221",
+          "note": "第 2.1.3 節為自評報告，第 2.1.4 節為甲級電信工程人員簽署通信網路維運測試紀錄，第 2.2 節為審驗方式。"
+        },
+        {
+          "label": "中華電信研究院常設職缺",
+          "href": "https://www.chttl.com.tw/rec-standing.html",
+          "note": "網路營運管理、電信網路智慧管理等不同團隊，為職務存在性樣本。"
+        },
+        {
+          "label": "中華電信 115 年校園徵才簡章 V2",
+          "href": "https://www.cht.com.tw/home/cht/-/media/web/pdf/recruit-and-training/recruit/2026/115v2.pdf?sc_lang=zh-tw#page=1",
+          "note": "網路設計與營運、資安工程等職稱及分工樣本。"
+        },
+        {
+          "label": "Microsoft Support：Excel 條件式格式設定",
+          "href": "https://support.microsoft.com/zh-tw/excel/use-conditional-formatting-to-highlight-information-in-excel",
+          "note": "依要設定的規則標色以提示審查，標記不能代表決策結果。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,578 @@
+{
+  "pairId": "dispatchers-except-police-fire-and-ambulance-vs-power-distributors-and-dispatchers",
+  "locale": "en",
+  "title": "Dispatchers vs. Power Distributors and Dispatchers: Coordinate Crews or Monitor the Grid?",
+  "shortTitle": "Dispatchers vs. Power Distributors and Dispatchers",
+  "description": "Compare service dispatch and power-system dispatch, pay, training, authorization and handoffs.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At 2 p.m., a service dispatcher finds a crew available at 3. The utility's control room has not confirmed the system condition or authorized work. Both people may be called dispatchers, but their decisions are different: one coordinates people and assignments; the other monitors and coordinates an electric system within defined operating authority. If you enjoy making a moving queue intelligible, explore service dispatch. If you want extended technical training and responsibility for system status, investigate power dispatch. A free crew is not evidence that an electrical operation is safe or authorized.\n",
+    "roleA": {
+      "badgeTitle": "Dispatcher excluding police, fire and ambulance",
+      "riasecLabel": "Holland CRE",
+      "aliases": "Service dispatcher, fleet dispatcher",
+      "keywords": "Requests, scheduling, crews, handoffs"
+    },
+    "roleB": {
+      "badgeTitle": "Power distributor and dispatcher",
+      "riasecLabel": "Holland RCE",
+      "aliases": "Power system dispatcher, control operator",
+      "keywords": "System status, electricity, reliability, handoff"
+    },
+    "interviewBoundaryTitle": "What is confirmed?",
+    "interviewBoundaryQuestions": [
+      "Who verifies the location and work window?",
+      "Who is authorized to assess system conditions?"
+    ],
+    "riasecBoundaryNote": "Three-letter labels order six occupational scores; O*NET separately publishes short codes CR and RC. Interests do not authorize electrical operations."
+  },
+  "topology": {
+    "title": "Crew availability and grid readiness",
+    "summary": "This is an invented paper scenario, not an operating instruction.",
+    "ariaLabel": "Service and power dispatch handoffs",
+    "leftZoneTitle": "Service desk",
+    "leftSteps": [
+      {
+        "title": "Record",
+        "detail": "A request arrives at 2 p.m."
+      },
+      {
+        "title": "Separate",
+        "detail": "A crew reports availability at 3 p.m."
+      },
+      {
+        "title": "Ask",
+        "detail": "Request location, timing and approval from an authorized lead."
+      }
+    ],
+    "centerZoneTitle": "Unresolved",
+    "upperBridge": {
+      "title": "Timing",
+      "line1": "The reported interval is one hour.",
+      "line2": "Crew availability is not a work clearance."
+    },
+    "lowerBridge": {
+      "title": "System",
+      "line1": "Site and system condition are unknown.",
+      "line2": "Public EIA data do not grant operating authority."
+    },
+    "rightZoneTitle": "Power desk",
+    "rightSteps": [
+      {
+        "title": "Identify",
+        "detail": "Record the source and age of system information."
+      },
+      {
+        "title": "Escalate",
+        "detail": "Ask a qualified operator to verify unresolved facts."
+      },
+      {
+        "title": "Hold",
+        "detail": "No operating instruction or real work is authorized."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work and authority",
+    "summary": "Both use handoffs; the information and authority differ.",
+    "roleAColumn": "Service dispatcher",
+    "roleBColumn": "Power dispatcher",
+    "expandButtonLabel": "Show 3 more rows: real work cost, entry and boundary",
+    "collapseButtonLabel": "Hide 3 rows: real work cost, entry and boundary",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Primary output",
+        "roleA": "Resource assignment, status and service handoff.",
+        "roleB": "System monitoring, operating coordination and status records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "First question",
+        "roleA": "What work, people and time are confirmed?",
+        "roleB": "What system information, authority and procedures apply?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools and work",
+        "roleA": "O*NET lists TMW PowerSuite under enterprise resource planning and COMMANDconcrete under customer relationship software; employers use different tools.",
+        "roleB": "O*NET lists SCADA, outage management systems and wide area monitoring system software; employers use different tools.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Quality check",
+        "roleA": "Keep reported availability separate from approved assignments.",
+        "roleB": "Keep observed conditions, sources and authorized decisions distinct.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Employers and cycle",
+        "roleA": "Service, fleet and repair operations; queue and handoff.",
+        "roleB": "Utilities and system operators; monitoring and shift handoff.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Real work cost",
+        "roleA": "Competing requests and limited visibility of site conditions.",
+        "roleB": "Sustained attention, shift schedules and consequences of status errors.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Entry and transfer",
+        "roleA": "Employer training in dispatch tools; communication experience can transfer.",
+        "roleB": "BLS describes extensive job training; covered roles may require NERC credentials.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "A free crew does not establish electrical clearance.",
+        "roleB": "A public reporting record does not authorize operating actions.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A crew is free but status is unknown",
+    "summary": "The maintenance scenario is invented; EIA-930 is an example of reporting fields.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "A request arrives at 2 p.m. A crew reports it is free at 3 p.m.",
+    "triggerCaveat": "Site, system condition, maintenance window and operating approval are unknown.",
+    "rows": [
+      {
+        "stage": "Service",
+        "roleLabel": "Service dispatcher",
+        "tone": "roleA",
+        "verifiedFacts": "The reported availability is one hour after the request.",
+        "openGaps": "Site, window and approval are unconfirmed.",
+        "actionAndApproval": "Draft a provisional note and ask an authorized lead to verify."
+      },
+      {
+        "stage": "Power",
+        "roleLabel": "Power dispatcher",
+        "tone": "roleB",
+        "verifiedFacts": "A crew is reported free; system conditions are not established.",
+        "openGaps": "The location, current condition and authorization are unknown.",
+        "actionAndApproval": "Prepare an unresolved-item note for a qualified operator."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Preserve the uncertainty",
+    "recoveryAcceptanceCriteria": "Both paper notes record one hour and unknowns; availability and EIA reporting fields do not establish system readiness or clearance.",
+    "defenseLayerNote": "Morgan approves the paper exercise; each writer corrects the note."
+  },
+  "payAndCerts": {
+    "title": "Pay, credentials and state scope",
+    "summary": "Compare compensation, paid training and the actual position.",
+    "salaryHeading": "May 2025 national employee wages",
+    "salaryBody": "May 2025 national OEWS annual employee wage estimates in US dollars show different distributions: the broad dispatcher category excluding police, fire and ambulance had $36,030 at the 10th percentile, $42,750 at the 25th, $50,340 at the median, $62,450 at the 75th and $78,140 at the 90th; power distributors and dispatchers earned $72,440, $90,200, $106,730, $130,940 and $154,270 at the same points. The broad dispatcher category’s 90th percentile exceeds the power 10th, although the medians are $56,390 apart. These are national employee wage estimates across experience levels, not entry offers or a promise for an individual.\n\nOEWS excludes self-employed income, overtime pay, shift differentials and employer benefits, while including certain commissions and production bonuses. Compare wages with guaranteed hours and weeks, paid leave, training time and the cost of preparation. The published figures do not describe a contractor's business expenses or establish how a particular employer pays a shift. The most informative comparison uses similar local roles and level, with fixed compensation separate from conditional pay.\n\nConsider a purely hypothetical five-year cash-flow comparison. A first route pays $35,000 annually for five years, totaling $175,000 before tax. A second pays $20,000 in year one, $42,500 in each of the next four years, and requires $10,000 in training costs, leaving $180,000 before tax: $5,000 more. There is no further wage increase after year two. These invented numbers are not a prediction or tuition quote; travel, benefits, financing, overtime and the risk of leaving training early could change the comparison. Ask for written, role-specific terms.",
+    "certs": [
+      {
+        "name": "NERC operating personnel credentials",
+        "officialScope": "PER-003-2 addresses specified real-time reliability-related positions at reliability coordinators, transmission operators and balancing authorities, with certificates appropriate to function.",
+        "workplaceBoundary": "The standard includes a direct-supervision provision for non-certified personnel; it is not a universal license for all dispatchers.",
+        "verificationTips": "Verify whether the target role is covered, the required certificate, employer training and current standard.",
+        "officialLinks": [
+          {
+            "label": "NERC PER-003-2",
+            "href": "https://www.nerc.com/pa/stand/reliability%20standards/per-003-2.pdf"
+          },
+          {
+            "label": "NERC current PER standards",
+            "href": "https://www.nerc.com/standards/reliability-standards/per"
+          }
+        ]
+      },
+      {
+        "name": "State infrastructure review",
+        "officialScope": "California and New York agencies describe permitting or review of specified electrical infrastructure projects.",
+        "workplaceBoundary": "Facility review is not a personal license or proof of a worker’s operating authority.",
+        "verificationTips": "Confirm the actual site, position and jurisdiction with the employer and agency.",
+        "officialLinks": [
+          {
+            "label": "California CPUC infrastructure",
+            "href": "https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/infrastructure/permitting-and-environmental-review"
+          },
+          {
+            "label": "New York Article VII",
+            "href": "https://dps.ny.gov/article-vii-major-electric-and-gas-transmission-facilities"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Service",
+        "question": "Who approves an assignment and verifies a changed window?"
+      },
+      {
+        "label": "Power",
+        "question": "Does this position perform covered real-time reliability tasks and how is training paid?"
+      },
+      {
+        "label": "Compensation",
+        "question": "Which shifts, training hours and benefits are guaranteed?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Explore two dispatch handoffs",
+    "summary": "Use public sources and invented paper cases only.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Dispatcher excluding police, fire and ambulance",
+        "badge": "Service",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "From O*NET's dispatcher task list, build an invented four-request queue with source, destination, requested time and status. Mark two entries unconfirmed and include a legend showing why no request is an approved assignment. Acceptance: another reader can identify every unknown without guessing. Public source: https://www.onetonline.org/link/details/43-5032.00"
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the EIA-930 page-4 field layout as a public example to design an invented service record with a date, time zone and named source. List three differences between an EIA reporting record and a service assignment. Acceptance: the record includes one unconfirmed field and does not purport to be an EIA submission. Public source: https://www.eia.gov/survey/form/eia_930/instructions.pdf#page=4"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use O*NET's work activities to draft a shift handoff for three invented service requests, including one request with no confirmed destination. Acceptance: separate observed facts from reported claims, name the recipient role and flag one question for an authorized lead. Public source: https://www.onetonline.org/link/details/43-5032.00"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the BLS occupational characteristics table and prepare five employer interview questions about job duties, paid training, schedule and decision boundaries. Acceptance: include a column explaining what each answer would change about your decision, rather than recording invented employer answers. Public source: https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Power distributor and dispatcher",
+        "badge": "Power",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's power-dispatch task list and create a glossary of six work terms with a source citation and a plain-language distinction between an observation and an instruction. Acceptance: each definition is attributed or marked as your own example; no operating steps are included. Public source: https://www.onetonline.org/link/details/51-8012.00"
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use EIA-930 instructions pages 3–4 to map the meaning of data date, UTC offset and hourly fields in an invented single-row reporting sketch. Acceptance: label it invented, identify the source and two information limits, and make no live-system inference. Public source: https://www.eia.gov/survey/form/eia_930/instructions.pdf#page=4"
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Using NERC PER-003-2 R1–R3 and its footnote, make a comparison table of covered entities, the relevant type of task, credential principle and direct-supervision condition. Acceptance: cite the rule and show that its scope is not every person with a dispatcher title; do not present the table as an eligibility decision. Public source: https://www.nerc.com/pa/stand/reliability%20standards/per-003-2.pdf"
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the California CPUC and New York DPS project pages to write a short comparison of infrastructure oversight and personal qualifications. Acceptance: cite both state agencies, identify the type of project covered in each example and state why a project permit does not establish an individual's authorization. Public source: https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/infrastructure/permitting-and-environmental-review and https://dps.ny.gov/article-vii-major-electric-and-gas-transmission-facilities"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare the work and training",
+    "summary": "A dispatcher excluding police, fire and ambulance receives requests, identifies resources, records assignments and communicates changes. The work can support transportation, repair or other services. A practical output might be a schedule showing who is assigned, where the work is requested and what remains unconfirmed. A clear dispatcher does not turn a tentative time into an approved job simply because a worker says they are available.\n\nA power distributor or dispatcher monitors electrical system conditions, coordinates electricity movement and communicates with other operators. O*NET describes reviewing system status and keeping records. The details vary with the employer and system, so ask what equipment, operating procedures and training the advertised position actually covers. Some real-time reliability-related positions fall within NERC's PER-003-2, including a defined direct-supervision provision. That standard does not turn every position with the word dispatcher into the same regulated role.\n\nA service desk may build a daily run schedule, receive a customer request by telephone, use a radio to communicate an assignment and update a work-progress report. O*NET describes each of these activities in this broad occupation; which combination appears in a specific job depends on the employer. The useful output is an accountable record of the worker or vehicle, requested destination, schedule and acknowledged changes. A scheduling screen can organize the queue, but it cannot by itself verify a field condition.\n\nIn electrical distribution, O*NET describes monitoring instruments or computer data, coordinating with engineers and field personnel, and documenting system conditions. Depending on the position, the control room may communicate with generating facilities or transmission and distribution personnel. An operating log and the source time of a reading matter because the next operator needs to distinguish a reported observation from an authorized decision. Ask what the employer uses and teaches; these are occupational examples, not instructions for changing equipment.\n\nBoth paths call for accurate communication. The difference is what a handoff must protect. A service record separates a request, assigned resource, arrival estimate and acknowledgement. A power-control handoff separates observed conditions, the source and time of an observation, unresolved information and a decision made by an authorized operator. A written note can support that distinction; it cannot establish the state of a live system or replace operational procedures.\n\nHolland CRE describes the order of the six interest scores for the service role in the FermatMind profile; Holland RCE is the corresponding order for power dispatch. O*NET separately publishes the shorter CR and RC codes. These are interest descriptions rather than proof that you can perform either job. Consider the tasks you want to practice and your tolerance for responsibility, shift schedules and training, then check actual requirements with employers.\n\nImagine an invented maintenance request with a crew free at 3 p.m. A service desk receives the request at 2 p.m. No system condition, maintenance window, work location or operating approval is confirmed. The one-hour difference between the request and the crew's reported availability is a scheduling observation, not a clearance. Neither the job nor any change to electrical equipment is authorized by this paper scenario.\n\nThe service dispatcher can draft a provisional resource note, identify the requestor and ask the responsible operations team to confirm timing and location. The power track can draft an unresolved-item handoff for a qualified operator, including the age and source of any system information. Neither person in the exercise gives a switching instruction or treats a public data table as a control-room display.\n\nEIA Form 930 illustrates a different kind of record. Its public instructions identify a balancing-authority code, data date, UTC offset and hourly fields. EIA collects and publishes grid data for reporting, and its timetable can involve a delay. That record is useful for learning to label an observation; it is not proof of a particular facility's present state. In real work, the authorized employer process determines what information and approvals are necessary.\n\nThe strongest note is explicit about uncertainty. “Crew available at 3” reports one claim. It does not identify a site or say that the crew is qualified. “System status unknown” preserves the distinction between missing information and a safe condition. A manager interviewing you should be able to explain how the employer trains staff to resolve those questions without improvising outside the role.\n\nBLS describes high school education or equivalent and substantial on-the-job training for the broader power plant operator, distributor and dispatcher group. A specific employer can require additional experience, examinations or other qualifications. Ask whether training is paid, what assessments are required and which tasks a trainee may perform under supervision. A background in dispatch can develop useful logging and communication habits but does not itself authorize electrical system operation.\n\nFor covered reliability-related real-time positions at a reliability coordinator, transmission operator or balancing authority, PER-003-2 specifies appropriate valid NERC credentials by function. The standard also describes direct supervision of non-certified personnel performing such tasks by a certified operator stationed at that position. Determine whether the specific position and employer fall within the standard, which certificate applies, and what other employer training is required. NERC certification is not a universal state license for every service dispatcher or power-system employee.\n\nState project oversight is another separate question. California's Public Utilities Commission describes permits and exemptions for specified electrical infrastructure. New York's Department of Public Service describes Article VII review for major electric and gas transmission facilities. These examples concern facilities and projects, not a personal occupational license automatically held by every dispatcher. Ask the employer and relevant authority about the actual site, role and jurisdiction; do not infer a personal qualification from a facility permit.\n\nFor a service role, ask how assignments are prioritized, how handoffs are documented, who can change a schedule and what happens when availability conflicts with a promised time. Look for an employer willing to explain the tools and the boundaries of the desk. Work can require tracking several requests and communicating with people whose location or status is not directly visible. An unsupported promise creates work for the next shift.\n\nFor power dispatch, ask about simulator and on-the-job instruction, qualification milestones, shift schedules, oversight and whether the role performs covered reliability-related tasks. A high national median should not substitute for an understanding of the training pathway and the work environment. Ask how the organization verifies observations and passes unresolved issues between shifts, without seeking confidential operating details or trying to perform live tasks.\n\nFor either position, compare paid hours and total compensation at a similar level in the same labor market. Ask about overtime rules, training pay, shift arrangements, benefits and any contingent payments. Speak with actual employers before buying a certificate or assuming that an advertised title describes the same duties everywhere. A useful first step is a paper handoff based on public information and invented facts, followed by a conversation about real training and authorization.",
+    "skillsHeading": "Skills",
+    "conditionsHeading": "Conditions",
+    "defaultInterviewQuestions": [
+      "Who verifies an unresolved condition and approves the next step?"
+    ],
+    "crossTrackNote": "A paper exercise does not authorize any real work.",
+    "offlinePrintHint": "Bring questions to an employer.",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Resource queue",
+        "summary": "Track requests and tentative availability.",
+        "interviewQuestions": [
+          "Who approves changes?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "System record",
+        "summary": "Distinguish observations and authorized decisions.",
+        "interviewQuestions": [
+          "How are unresolved issues handed off?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Escalation",
+        "summary": "Identify missing site and window.",
+        "interviewQuestions": [
+          "Who verifies details?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Status verification",
+        "summary": "Ask a qualified operator to confirm condition.",
+        "interviewQuestions": [
+          "What supervised training is provided?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Competing requests",
+        "summary": "Ask how requests are prioritized.",
+        "interviewQuestions": [
+          "How is the queue handed over?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Shift work",
+        "summary": "Ask about schedules and training.",
+        "interviewQuestions": [
+          "How are shifts assigned?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Software",
+        "summary": "Ask how scheduling tools are taught.",
+        "interviewQuestions": [
+          "Who supports trainees?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Credentials",
+        "summary": "Ask about covered responsibilities.",
+        "interviewQuestions": [
+          "Which certificate is required?"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a paper handoff",
+    "summary": "Write Morgan a five-minute handoff.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "EIA-930 instructions",
+        "href": "https://www.eia.gov/survey/form/eia_930/instructions.pdf#page=4",
+        "note": "PDF pages 3–5 and 7: fields and formats, not operating authority."
+      },
+      {
+        "label": "Service dispatcher tasks",
+        "href": "https://www.onetonline.org/link/details/43-5032.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Power dispatcher tasks",
+        "href": "https://www.onetonline.org/link/details/51-8012.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "A request arrives at 2 p.m. Crew A reports availability at 3; crew B at 4. Site, system condition, window and approval are unknown. An invented EIA-930 field excerpt—not a complete report—has code TST, Data Type D, Data Code SYS, date 0912025, offset 4, HR13 100 MW and HR14 120 MW. Training rule: flag any increase for human review. EIA-930 PDF pages 3–5 and 7 define the fields. No real action is authorized.",
+    "taskA": {
+      "title": "Track A · Service dispatch",
+      "instruction": "Prepare a provisional staffing handoff. Compare the two availability times and identify the earlier reported crew; calculate the wait. Use the simulated demand excerpt and training rule to decide whether to flag the change for review. Explain why neither demand nor availability establishes site, priority or approval; ask a lead to verify them. Cite EIA-930 and an O*NET dispatch duty. Morgan approves paper; you correct it."
+    },
+    "taskB": {
+      "title": "Track B · Power dispatch",
+      "instruction": "Prepare an unresolved-item handoff for a qualified operator. Calculate HR14 minus HR13, identify local date and hour endings, and apply the training rule: should this change be flagged for review? Include what the operator must verify and why the excerpt is not live status or clearance. Cite EIA-930 and an O*NET power duty. Morgan approves paper; you correct it."
+    },
+    "rubricTitle": "Review the paper handoff",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common and selected-track checks.",
+    "rubricItems": [
+      "Common: Address Morgan, cite EIA-930 and selected O*NET duty, calculate the simulated change as +20 MW, and flag it under the training rule.",
+      "Common: Identify two unknowns; explain that the excerpt and available crew do not authorize work. Morgan approves paper, the writer corrects, and no real action is authorized.",
+      "Track A: Record the 2 p.m. request, earlier 3 p.m. crew and one-hour wait; ask a lead to verify site, priority and approval before assignment.",
+      "Track B: Address a qualified operator, identify April 1 and the 1 p.m. and 2 p.m. hour endings, and request verification without treating the excerpt as live status or clearance."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Morgan, EIA-930 defines hourly demand and O*NET lists dispatching workers. The invented row rises 20 MW; the training rule flags it for review. For the 2 p.m. request, crew A reports 3 p.m. and B 4 p.m.; A is earlier by one hour and available one hour after the request. Site and approval are unknown. Demand and availability do not authorize work. Please ask a lead to verify site, priority and approval. You approve paper; I correct my note. No real action is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Morgan, for the qualified operator: EIA-930 defines demand fields; O*NET lists monitoring system data. The invented row is April 1, 2025, with HR13 ending at 1 p.m. and HR14 at 2 p.m.; demand rises 20 MW. The training rule flags the increase for review. Please ask the qualified operator to verify the change, site and system condition through the authorized process; the latter two are unknown. Neither crew availability nor this excerpt is live status or clearance. You approve paper; I correct my note. No real action is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Dispatchers",
+        "href": "/en/career/jobs/dispatchers-except-police-fire-and-ambulance"
+      },
+      {
+        "label": "Power Distributors and Dispatchers",
+        "href": "/en/career/jobs/power-distributors-and-dispatchers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation pays more nationally?",
+      "answer": "May 2025 national OEWS employee median annual wages were $50,340 for the broad dispatcher category excluding police, fire and ambulance and $106,730 for power distributors and dispatchers, a $56,390 per year difference. Distributions overlap and do not predict an individual offer."
+    },
+    {
+      "id": "2",
+      "question": "Are these starting wages?",
+      "answer": "No. Percentiles cover national employee rates across experience levels. Ask about the actual entry rate, paid training and guaranteed hours."
+    },
+    {
+      "id": "3",
+      "question": "Do OEWS wages include overtime and self-employment?",
+      "answer": "OEWS excludes self-employed earnings, overtime pay, shift differentials and employer benefits, though some commissions and production bonuses are included. Compare self-employed revenue after business costs."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare pay and progression?",
+      "answer": "Compare similar local offers by fixed hourly base times guaranteed paid hours and weeks or stated salary. Separate conditional premiums, bonuses, benefits and preparation costs. Ask how grade and experience affect pay. For service dispatch, ask whether the job includes supported scheduling and exception resolution rather than only copying messages. For power, ask about paid training, supervision and verified qualifications rather than assuming the title grants authority. More responsibility does not guarantee higher pay."
+    },
+    {
+      "id": "5",
+      "question": "Does every power dispatcher need NERC certification?",
+      "answer": "PER-003-2 applies to specified real-time reliability-related positions at covered entities and includes a direct-supervision provision. Verify the actual position and applicable credential; the title alone does not settle it."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace either role in 2026?",
+      "answer": "O*NET lists scheduling and information tools for dispatchers. An approved assistant could help organize a paper summary, but a human must verify the source, timing and authority. AI output is not system status, operating approval or a substitute for qualified supervision. This hypothetical workflow is not evidence of universal adoption."
+    },
+    {
+      "id": "7",
+      "question": "Does an available crew establish system readiness?",
+      "answer": "No. Availability says nothing by itself about the site, present system condition or operating authorization. The authorized organization must verify these through its own procedures."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "sources",
+      "title": "Occupational, system and state sources",
+      "links": [
+        {
+          "label": "Service dispatcher tasks",
+          "href": "https://www.onetonline.org/link/details/43-5032.00"
+        },
+        {
+          "label": "Power dispatcher tasks",
+          "href": "https://www.onetonline.org/link/details/51-8012.00"
+        },
+        {
+          "label": "EIA-930 instructions p4",
+          "href": "https://www.eia.gov/survey/form/eia_930/instructions.pdf#page=4"
+        },
+        {
+          "label": "EIA grid data",
+          "href": "https://www.eia.gov/electricity/930-content/about.html"
+        },
+        {
+          "label": "BLS power occupations",
+          "href": "https://www.bls.gov/ooh/production/power-plant-operators-distributors-and-dispatchers.htm"
+        },
+        {
+          "label": "NERC PER-003-2",
+          "href": "https://www.nerc.com/pa/stand/reliability%20standards/per-003-2.pdf"
+        },
+        {
+          "label": "NERC current standard",
+          "href": "https://www.nerc.com/standards/reliability-standards/per"
+        },
+        {
+          "label": "California infrastructure",
+          "href": "https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/infrastructure/permitting-and-environmental-review"
+        },
+        {
+          "label": "New York Article VII",
+          "href": "https://dps.ny.gov/article-vii-major-electric-and-gas-transmission-facilities"
+        },
+        {
+          "label": "BLS occupational characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "O*NET: BLS 2025 service-dispatch wage percentiles",
+          "href": "https://www.onetonline.org/link/localwages/43-5032.00"
+        },
+        {
+          "label": "O*NET: BLS 2025 power-dispatch wage percentiles",
+          "href": "https://www.onetonline.org/link/localwages/51-8012.00"
+        }
+      ]
+    }
+  ]
+}

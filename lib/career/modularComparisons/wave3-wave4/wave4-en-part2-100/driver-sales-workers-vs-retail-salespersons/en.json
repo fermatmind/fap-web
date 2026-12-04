@@ -1,0 +1,580 @@
+{
+  "pairId": "driver-sales-workers-vs-retail-salespersons",
+  "locale": "en",
+  "title": "Driver/Sales Worker vs. Retail Salesperson: Route Delivery or Store Sales?",
+  "description": "Compare route sales and retail sales by customer handoffs, working conditions, U.S. pay, training and a five-minute store exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A supplier delivers fourteen bottles against a sixteen-bottle order. Inside the store, a shopper points out that the shelf and register show different prices. The route worker records the delivery and reports the missing goods. The retail salesperson helps the shopper while the store checks the price. Both speak with customers and handle goods, but the route and the store have different handoffs. Decide whether you prefer driving between accounts or helping shoppers select and purchase products in a retail setting.",
+    "roleA": {
+      "badgeTitle": "Driver/Sales Worker",
+      "riasecLabel": "Holland RCE",
+      "aliases": "Route sales driver, delivery sales representative",
+      "keywords": "Delivery truck, customer order, route, receiving lead, receipt"
+    },
+    "roleB": {
+      "badgeTitle": "Retail Salesperson",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Retail associate, sales associate",
+      "keywords": "Shelf label, stock record, merchandise, register, return"
+    },
+    "interviewBoundaryTitle": "Find out who owns the decision",
+    "interviewBoundaryQuestions": [
+      "Can the route worker take a new order, and who confirms inventory and price before a customer promise?",
+      "Can the salesperson correct a register price, and who resolves an inventory discrepancy with the supplier?"
+    ],
+    "riasecBoundaryNote": "The three-letter labels rank the highest three scores in FermatMind's six-axis occupation vectors. O*NET separately publishes shorter interest codes. Interest is a prompt for exploration, not a credential, aptitude assessment or hiring decision."
+  },
+  "topology": {
+    "title": "From a delivery record to the retail floor",
+    "summary": "A route worker, a receiving lead and a salesperson can all touch the same product. Each needs a different record and may have a different authority.",
+    "ariaLabel": "Route and retail work connected by a receiving handoff",
+    "leftZoneTitle": "Route and account",
+    "leftSteps": [
+      {
+        "title": "Prepare the stop",
+        "detail": "Read the assigned order, route and customer information. The goods loaded on the vehicle and the order should be checked under the employer's procedure."
+      },
+      {
+        "title": "Hand over goods",
+        "detail": "Identify the quantity that actually arrives and obtain the receiving contact's confirmation. Record a shortage separately from any new request."
+      },
+      {
+        "title": "Follow the exception",
+        "detail": "Send delivery discrepancies or account requests to the team responsible for resolving them. Do not assume that a customer request is already accepted."
+      }
+    ],
+    "centerZoneTitle": "Receiving handoff",
+    "upperBridge": {
+      "title": "Delivery status",
+      "line1": "Ordered and received quantities",
+      "line2": "Recipient confirmation and open shortage"
+    },
+    "lowerBridge": {
+      "title": "Store status",
+      "line1": "Inventory and shelf information to check",
+      "line2": "Store authority for a price or return decision"
+    },
+    "rightZoneTitle": "Retail floor",
+    "rightSteps": [
+      {
+        "title": "Understand the need",
+        "detail": "Ask what the shopper wants and use the store's information to find a suitable product."
+      },
+      {
+        "title": "Check the transaction",
+        "detail": "Use the stock record, shelf label or register under the store's procedures. A discrepancy requires the designated review rather than an invented price."
+      },
+      {
+        "title": "Complete or refer",
+        "detail": "Complete an authorized purchase or refer an exchange, return or price question to the appropriate store contact."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the route and the store",
+    "summary": "Both jobs can involve products and customers. The important differences are where the work occurs, which records move with the goods and who can settle an exception.",
+    "roleAColumn": "Driver/sales worker",
+    "roleBColumn": "Retail salesperson",
+    "expandButtonLabel": "Show 4 more rows",
+    "collapseButtonLabel": "Hide 4 rows",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Work product",
+        "roleA": "A delivery receipt and, when assigned, a customer order or sales record. The next team needs to know what the customer received and what remains open.",
+        "roleB": "Product guidance and an authorized purchase, exchange or return record. The customer needs a clear answer about what the store can sell and on what terms.",
+        "defaultVisible": true
+      },
+      {
+        "id": "customer",
+        "dimension": "Customer interaction",
+        "roleA": "A route worker may inform regular customers about products or price changes, take orders, collect payments or stock merchandise. The specific duties belong to the assigned route.",
+        "roleB": "A salesperson can help shoppers find and compare merchandise, answer questions and use store procedures for purchases or exchanges. The department and store policy set the actual scope.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and records",
+        "roleA": "A delivery truck or van, route list, order, delivery receipt and hand truck support a route. Verify which records the employer uses and how a shortage is sent to the desk.",
+        "roleB": "Stock records, shelf labels, merchandise information and the register help the salesperson check a request. A displayed shelf label and a register amount may require a supervisor's review when they disagree.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Work setting and cost",
+        "roleA": "Driving, loading and unloading connect customer stops. Ask how paid loading, traffic delays, lifting and account follow-up fit into the route's hours.",
+        "roleB": "The work is centered on shoppers and merchandise in a store. BLS describes standing, customer contact and schedules that can include evenings, weekends or holidays. Ask about the location's actual coverage.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Decision boundary",
+        "roleA": "The route worker can report the received quantity; the employer determines who can accept a new order, promise delivery or approve a price.",
+        "roleB": "The salesperson can explain that a price is being checked; the store determines who can correct the register or authorize an exception under its policy.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Preparation and entry",
+        "roleA": "BLS says delivery drivers and driver/sales workers need a state driver's license. Education and training depend on the opening. Ask which vehicle, product range and route records a new worker learns.",
+        "roleB": "BLS Occupational Requirements Survey reports that in 2025 some retail sales positions had no minimum education requirement, while others required a high school diploma. Ask about the store's product and transaction training.",
+        "defaultVisible": false
+      },
+      {
+        "id": "employer",
+        "dimension": "Employer and schedule",
+        "roleA": "Food service, wholesale and delivery businesses can employ route drivers. Ask about territory, paid warehouse time and whether customer-account duties are part of the route.",
+        "roleB": "Stores selling a variety of merchandise employ retail salespersons. Ask which department, shift rotation and sales or service measures apply to the specific opening.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transition",
+        "dimension": "Moving between the roles",
+        "roleA": "Customer communication and product familiarity can transfer into a store. Learn the retailer's register, stock and return procedures rather than assuming the route's terms carry over.",
+        "roleB": "Product advice and transaction experience can transfer to route work. A driving assignment still requires the correct state license for the actual vehicle and training on the employer's delivery records.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A receiving discrepancy meets a price question",
+    "summary": "This simulated store case follows a delivery shortage and a separate shelf-price issue. It keeps the two decisions with their assigned owners.",
+    "triggerLabel": "At the store: ",
+    "triggerBody": "The supplier's vehicle arrives with fewer units than the store order lists. A receiving lead confirms the quantity that arrived. On the retail floor, a shopper sees a shelf label that differs from the register amount. In this practice store, the route desk investigates missing goods and the supervisor approves a price correction.",
+    "triggerCaveat": "The order, figures and authority assignments are editorial practice. A real employer's procedures and applicable law govern actual receiving and customer transactions.",
+    "rows": [
+      {
+        "stage": "Confirm the delivery",
+        "roleLabel": "Driver/sales worker",
+        "tone": "roleA",
+        "verifiedFacts": "The vehicle brought a count that the receiving lead can compare with the order.",
+        "openGaps": "The reason for the shortage and any replacement date are unknown.",
+        "actionAndApproval": "Record the received count with the receiving lead and send the shortage to the route desk. Do not state that missing goods were rejected or promise a replacement."
+      },
+      {
+        "stage": "Handle the shopper's question",
+        "roleLabel": "Retail salesperson",
+        "tone": "roleB",
+        "verifiedFacts": "The shelf and register display different amounts for the item.",
+        "openGaps": "The correct price and whether a correction is authorized have not been established.",
+        "actionAndApproval": "Tell the shopper the store is checking the price. Ask the designated supervisor to review the discrepancy before changing the register."
+      },
+      {
+        "stage": "Review and close",
+        "roleLabel": "Route desk and store supervisor",
+        "tone": "roleB",
+        "verifiedFacts": "The shortage and price discrepancy are separately recorded and have named owners.",
+        "openGaps": "The route desk's investigation and the supervisor's price decision are pending.",
+        "actionAndApproval": "In this practice case, the route desk records its finding on the shortage. The supervisor decides the price correction and a designated authorized employee executes it. If a decision or executor is missing, keep that item open."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A complete handoff",
+    "recoveryAcceptanceCriteria": "The delivery count is confirmed by the receiving lead, the route desk's shortage outcome is recorded, and the supervisor has reviewed the price. An authorized employee executes any approved register correction. An item lacking its required review, decision or executor remains open for the next shift.",
+    "defenseLayerNote": "A receiving signature is not a price approval. A shelf-price check does not establish why goods were absent from the vehicle."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and driving requirements",
+    "summary": "The route job has a driving component; retail work has its own store procedures. Wage estimates and eligibility for a particular vehicle should be read separately.",
+    "salaryHeading": "May 2025 national annual wages",
+    "salaryBody": "The two national employee wage distributions overlap, and the median gap does not predict a job switch. In U.S. dollars per year, the 10th, 25th, median, 75th and 90th percentiles were $22,590, $30,200, $38,770, $49,000 and $59,980 for driver/sales workers and $27,210, $29,900, $35,410, $38,670 and $47,890 for retail salespersons. The driver/sales median was $3,360 per year higher. May 2025 OEWS covers wage and salary employees, excludes the self-employed and measures straight-time gross wages. Overtime premiums, shift differentials, nonproduction bonuses and employer benefit costs are excluded; production bonuses and commissions may be included.\n\nA route offer may include time driving, loading and making customer stops. A retail offer may schedule paid hours around store coverage and customer demand. Ask how actual hours, variable compensation, travel and unpaid gaps are treated in each written offer. Do not assume either role pays commission. A posted hourly rate cannot tell you whether a route delay is paid or how many hours a store guarantees. Retail training and product knowledge may be delivered on the job; the specific schedule and paid time are employer terms.\n\nCompare paid training with any self-funded course over the same first 60 months. Add expected take-home wages, including paid training, and subtract the tuition, equipment, transportation and financing costs you would pay. List assumptions about paid hours, taxes, start dates and gaps; keep benefits separately. Do not count training wages twice or assume a raise in year five. Ask the route employer which vehicle and customer process it teaches, and the retailer which product and transaction training the job includes. An offer or course does not guarantee a later position.",
+    "certs": [
+      {
+        "name": "Vehicle license by assignment",
+        "officialScope": "Federal commercial driver license groups depend on the vehicle or combination, weights or ratings, trailer and specified passenger or hazardous-material uses.",
+        "workplaceBoundary": "Driver/sales work requires the appropriate state driver license for the vehicle. The job title alone does not prove that a CDL or endorsement is necessary.",
+        "verificationTips": "Get the vehicle and trailer ratings and intended use from the employer, then check with the issuing state.",
+        "officialLinks": [
+          {
+            "label": "FMCSA commercial driver license groups",
+            "href": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/drivers"
+          }
+        ]
+      },
+      {
+        "name": "California vehicle example",
+        "officialScope": "California DMV publishes its commercial driver classes and endorsement information.",
+        "workplaceBoundary": "The appropriate class depends on the actual vehicle and use. A retail salesperson's job title does not establish a commercial driving requirement.",
+        "verificationTips": "Check the assigned vehicle and any required endorsements with California DMV.",
+        "officialLinks": [
+          {
+            "label": "California DMV commercial classes",
+            "href": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/commercial-driver-licenses-cdl/commercial-driver-license-classes-certifications/"
+          }
+        ]
+      },
+      {
+        "name": "New York vehicle example",
+        "officialScope": "New York DMV describes its CDL application process, including an existing state driver license before applying for a commercial learner permit.",
+        "workplaceBoundary": "A CDL application prerequisite is not proof that a route or retail role requires a CDL.",
+        "verificationTips": "Verify the actual vehicle, use and license class before paying for a course.",
+        "officialLinks": [
+          {
+            "label": "New York DMV CDL application",
+            "href": "https://dmv.ny.gov/driver-license/commercial-drivers/get-a-commercial-driver-license-cdl"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask for the route and store decision rules",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Route",
+        "question": "Who confirms what was delivered, who resolves missing goods, and is loading or delay time paid?"
+      },
+      {
+        "label": "Retail",
+        "question": "Who approves a price or return exception, and how are store shifts and product training scheduled?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Try a task and check the conditions",
+    "summary": "Mark one skill to practice and one working condition to investigate. Customer interaction may appeal to you in either role; driving, lifting and store shifts still need separate consideration.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "receipt",
+        "track": "roleA",
+        "label": "Reconcile a delivery",
+        "summary": "On paper, compare the ordered and received counts. Identify the contact who confirms receipt and the team that follows a shortage.",
+        "interviewQuestions": [
+          "How does a driver report a missing item and who follows it?"
+        ]
+      },
+      {
+        "id": "shopper",
+        "track": "roleB",
+        "label": "Explain an unresolved price",
+        "summary": "Practice telling a shopper that the store is checking a discrepancy without promising a price or inventing a policy.",
+        "interviewQuestions": [
+          "Who can approve a register correction in this store?"
+        ]
+      },
+      {
+        "id": "records",
+        "track": "roleB",
+        "label": "Separate records and authority",
+        "summary": "Write one delivery note and one store question. Mark which person may decide and which person only communicates the observation.",
+        "interviewQuestions": [
+          "What record does the next shift use for an unresolved exception?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "driving",
+        "track": "roleA",
+        "label": "Route, loading and travel",
+        "summary": "Ask about vehicle size, case weights, loading equipment and paid time at the warehouse. A route stop is only part of the working day.",
+        "interviewQuestions": [
+          "What part of the shift is spent loading or waiting at a receiving location?"
+        ]
+      },
+      {
+        "id": "store",
+        "track": "roleB",
+        "label": "Standing and shift coverage",
+        "summary": "Ask which department you would cover, how breaks are scheduled and whether evenings, weekends or holidays are expected.",
+        "interviewQuestions": [
+          "How are busy periods and breaks covered by the store team?"
+        ]
+      },
+      {
+        "id": "targets",
+        "track": "roleA",
+        "label": "Customer expectations and variable pay",
+        "summary": "Compare customer follow-up, sales measures and pay terms with the hours allocated to the route or store shift.",
+        "interviewQuestions": [
+          "Which sales or service measures affect this offer and what is guaranteed?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who can approve a price correction?"
+    ],
+    "crossTrackNote": "Both roles can involve product knowledge and customer contact. A driving credential, store return policy and employer-specific approval authority remain separate questions.",
+    "offlinePrintHint": "Bring one task question and one working-condition question to an employer."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Start with the question you want to resolve.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore activities",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore interest in practical, customer and record work.",
+        "purposeHint": "Use it to identify activities to try.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, style and conditions.",
+        "purposeHint": "Use it when driving, standing and schedules matter.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare two careers",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another occupation",
+        "description": "Put a related retail, sales or transportation job beside one of these roles.",
+        "purposeHint": "Use it when another job is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare questions",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Record your employer questions",
+        "description": "Keep notes on the route, store, authority and pay.",
+        "purposeHint": "Use it before discussing a specific opening.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Driver/Sales Workers",
+        "href": "/en/career/jobs/driver-sales-workers"
+      },
+      {
+        "label": "Retail Salespersons",
+        "href": "/en/career/jobs/retail-salespersons"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How should I compare route-sales and retail pay?",
+      "answer": "Start with the written rate and guaranteed paid hours. List overtime, bonuses and commission separately; do not assume either job includes commission. Ask which account, product or store responsibilities the employer uses for grade and progression decisions. Check whether training reaches customer orders and delivery records or product advice and transactions, rather than indefinite repetitive support. Compare same-area, similar-level offers over the same period using guaranteed hours and paid weeks; keep unpaid gaps, variable amounts, travel and benefits separate."
+    },
+    {
+      "id": "difference",
+      "question": "Do both jobs sell to the same customer?",
+      "answer": "Not necessarily. A route can serve a store or another account, while a retail salesperson often helps the person choosing goods in the store. Actual assignments overlap. Ask who receives the delivery, who serves the shopper and who handles a new order."
+    },
+    {
+      "id": "license",
+      "question": "Does a retail salesperson need the same driving license as a route worker?",
+      "answer": "A retail title does not establish a driving requirement. A route assignment requires the appropriate state driver license for its vehicle. Whether a CDL or endorsement applies depends on the vehicle, combination and use. Check the actual assignment with the issuing state."
+    },
+    {
+      "id": "transition",
+      "question": "Can a route worker move into retail sales?",
+      "answer": "Product knowledge and customer communication may transfer, but a store has its own register, stock, return and escalation procedures. Ask how new employees learn them and who can approve a price or exchange."
+    },
+    {
+      "id": "conditions",
+      "question": "What conditions should I compare?",
+      "answer": "For a route, ask about driving, loading, case weights, customer stops and paid delays. For retail, ask about the department, standing, customer contact and shift coverage. Confirm actual hours and break arrangements rather than inferring them from either title."
+    },
+    {
+      "id": "ai",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "A digital receipt can organize delivery information, and a spreadsheet can flag a difference between quantities entered on an order and a receiving record. A worker still checks the goods, source and store procedure. A generated suggestion does not confirm stock or authorize a price correction. The cited sources do not establish a replacement rate or adoption trend."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Make a paper route or retail portfolio",
+    "summary": "Choose one track. These are paper exercises using public sources, not live customer transactions or vehicle operation.",
+    "tracks": [
+      {
+        "id": "route",
+        "title": "Route-sales track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the O*NET driver/sales task list to make a table for delivery, customer information and transaction records. Cite each source task and label optional activities as optional."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use USDA's page 3 documentation examples to make a blank receiving handoff with destination, driver, received-by and date. Add a separate open-issue field and label it as your own addition."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use FMCSA's CDL group definitions and California DMV's classes to make a vehicle-and-use question sheet. Do not decide a license class from the occupation title; cite the requirement that needs a vehicle detail."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the BLS delivery-driver overview to draft three interview questions about route training, paid loading time and customer authority. For each, distinguish what the source says from what only the employer can confirm."
+          }
+        ]
+      },
+      {
+        "id": "retail",
+        "title": "Retail-sales track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use O*NET's retail salesperson task list to make a table of customer need, merchandise guidance and transaction tasks. Cite the source task and mark store-specific approval as unknown."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the USDA invoice and receipt examples on page 3 to draw a paper field checklist for item description, price, recipient comments and date. Have another reader check which fields appear on which example."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the California Department of Justice refund-policy page and make a two-column card separating what the page says from a store policy that must be checked. Do not infer a universal return period from an unlabeled product."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the BLS retail salesperson occupational requirements factsheet to prepare three questions about training, experience and the physical work environment. Keep the survey year and occupational scope on the page."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Occupation tasks and preparation",
+      "links": [
+        {
+          "label": "O*NET Driver/Sales Workers",
+          "href": "https://www.onetonline.org/link/summary/53-3031.00"
+        },
+        {
+          "label": "O*NET Retail Salespersons",
+          "href": "https://www.onetonline.org/link/summary/41-2031.00"
+        },
+        {
+          "label": "BLS Delivery Truck Drivers and Driver/Sales Workers",
+          "href": "https://www.bls.gov/ooh/transportation-and-material-moving/delivery-truck-drivers-and-driver-sales-workers.htm"
+        },
+        {
+          "label": "BLS Retail Salespersons Occupational Requirements",
+          "href": "https://www.bls.gov/ors/factsheet/retail-salespersons.htm"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 national employee wages",
+      "links": [
+        {
+          "label": "Driver/sales wages",
+          "href": "https://www.onetonline.org/link/localwages/53-3031.00"
+        },
+        {
+          "label": "Retail salesperson wages",
+          "href": "https://www.onetonline.org/link/localwages/41-2031.00"
+        },
+        {
+          "label": "OEWS methods, page 4",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "license",
+      "title": "Vehicle license examples",
+      "links": [
+        {
+          "label": "FMCSA CDL groups",
+          "href": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/drivers"
+        },
+        {
+          "label": "California DMV commercial classes",
+          "href": "https://www.dmv.ca.gov/portal/driver-licenses-identification-cards/commercial-driver-licenses-cdl/commercial-driver-license-classes-certifications/"
+        },
+        {
+          "label": "New York DMV CDL application",
+          "href": "https://dmv.ny.gov/driver-license/commercial-drivers/get-a-commercial-driver-license-cdl"
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "title": "Public documentation examples",
+      "links": [
+        {
+          "label": "USDA documentation examples, page 3",
+          "href": "https://www.ams.usda.gov/sites/default/files/media/DDPFormOverviewReimbursementClaimForm.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "id": "portfolio",
+      "title": "Retail policy example",
+      "requiresPlugin": "thirtyDay",
+      "links": [
+        {
+          "label": "California DOJ refund policy",
+          "href": "https://oag.ca.gov/node/22386"
+        }
+      ]
+    }
+  ],
+  "desktopExercise": {
+    "sectionTitle": "One delivery, one shelf question",
+    "summary": "Choose either track. Read the public documentation examples and solve the practice case on paper in five minutes.",
+    "publicLinksHeading": "Public document: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "USDA documentation examples, PDF page 3",
+        "href": "https://www.ams.usda.gov/sites/default/files/media/DDPFormOverviewReimbursementClaimForm.pdf#page=3",
+        "note": "Delivery ticket, invoice and receipt examples. The order, price and rules below are editorial practice inputs."
+      }
+    ],
+    "factSummaryHeading": "Offline practice card: ",
+    "factSummarySegments": [
+      {
+        "text": "The USDA page illustrates a delivery ticket with destination and received-by fields, an invoice with item description and price, and a delivery receipt with goods description, recipient comments, date and signature. It does not provide the completed records in this case."
+      },
+      {
+        "text": "Practice case: a route order for Maple Store lists 16 reusable bottles. The driver brings 14, and the receiving lead accepts all 14. The shelf label for the same item reads $9; the register shows $10. These are separate issues. A shopper asks to purchase one bottle. Practice store rules: the receiving lead confirms the delivered count, the route desk checks the missing goods, and the store supervisor approves a price correction. The salesperson may ask the supervisor but cannot change the register price alone. The cause of the shortage, correct price and approval are unknown."
+      }
+    ],
+    "taskA": {
+      "title": "Track A: Write the route handoff",
+      "instruction": "Calculate the delivery shortfall and identify the confirmation and follow-up contacts. Keep the pricing issue separate from the delivery quantity, and do not invent a shortage cause."
+    },
+    "taskB": {
+      "title": "Track B: Respond to the shopper",
+      "instruction": "Calculate the price discrepancy and identify who can approve a correction. Explain what you can tell the shopper while the store checks the correct price."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common items and both items for that track.",
+    "rubricItems": [
+      "Common: State 16 ordered, 14 received and a two-bottle shortfall.",
+      "Common: Identify the $9 shelf label and $10 register price as a $1 discrepancy with the correct price unknown.",
+      "Track A: Obtain receiving-lead confirmation and route the shortage to the route desk without assigning a cause.",
+      "Track A: Keep the price correction decision with the store supervisor.",
+      "Track B: Ask the store supervisor to review the price before changing the register.",
+      "Track B: Explain the unresolved check to the shopper without promising a price or inventing a policy."
+    ],
+    "sampleAnswerALabel": "Route sample: ",
+    "sampleAnswerA": "The order lists 16 bottles and the receiving lead accepted 14, leaving two short. Ask the receiving lead to confirm the 14 received, then send the shortage to the route desk for investigation. The cause is unknown. Separately, the shelf label is $9 and the register shows $10, a $1 difference. The correct price is not established. Tell the store supervisor about the discrepancy; the supervisor decides whether to approve a correction. Do not combine the price check with the missing delivery.",
+    "sampleAnswerBLabel": "Store sample: ",
+    "sampleAnswerB": "The delivery record shows 16 ordered and 14 received, leaving two short for the route desk to investigate. The shelf label says $9 and the register says $10, a $1 difference. I would tell the shopper that the store is checking the price, then ask the supervisor to review it before changing the register. I would not promise either price or invent a return or price policy. The receiving lead confirms the delivery count, while the correct selling price remains unknown until reviewed."
+  }
+}

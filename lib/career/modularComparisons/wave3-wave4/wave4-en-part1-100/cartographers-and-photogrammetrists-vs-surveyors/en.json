@@ -1,0 +1,596 @@
+{
+  "pairId": "cartographers-and-photogrammetrists-vs-surveyors",
+  "locale": "en",
+  "title": "Cartographers vs. Surveyors: Show the Line or Establish the Evidence?",
+  "shortTitle": "Cartographers vs. Surveyors",
+  "description": "Compare mapmaking and surveying work, wages, qualification and historical control records.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A park team finds a line on an old map that does not match a newer survey record. A cartographer may document the map's source, date and intended use and flag the conflict in the display. A surveyor may examine the relevant records, control and measurements within an assigned professional scope. The line on a screen is information to investigate; it is not automatically a certified property boundary.\n\nCartographers and photogrammetrists research and prepare maps and spatial data. Surveyors measure and document positions and may perform boundary or other surveying work. Both occupations use coordinates, imagery and digital tools, and some tasks overlap. For a specific project, ask who validates the source, who is responsible for the survey and who may sign the final document under the relevant state rules.\n\nO*NET lists the mapping occupation as Holland CIR and surveyors as Holland CRI. These codes describe interests associated with work activities, not a person's competence, legal authority or professional license. Use them as prompts for exploration and compare the actual work, training and conditions described by an employer.\n",
+    "roleA": {
+      "badgeTitle": "Cartographer or photogrammetrist",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Cartographer, photogrammetrist, mapping specialist",
+      "keywords": "Map, source, layout, spatial data"
+    },
+    "roleB": {
+      "badgeTitle": "Surveyor",
+      "riasecLabel": "Holland CRI",
+      "aliases": "Land surveyor, surveyor, professional surveyor",
+      "keywords": "Measurement, control, records, fieldwork"
+    },
+    "interviewBoundaryTitle": "Who is responsible for the line?",
+    "interviewBoundaryQuestions": [
+      "Who checks the spatial source and current control?",
+      "Who reviews and signs the survey deliverable?"
+    ],
+    "riasecBoundaryNote": "Interest codes describe activities, not competence, credentials or survey authority."
+  },
+  "topology": {
+    "title": "One record, two responsibilities",
+    "summary": "A map-source note and a survey-review note use the same historical record with distinct checks.",
+    "ariaLabel": "Map and survey handoff",
+    "leftZoneTitle": "Cartography",
+    "leftSteps": [
+      {
+        "title": "Identify",
+        "detail": "Name the source, reference and date."
+      },
+      {
+        "title": "Check",
+        "detail": "Check current data and coordinate reference."
+      },
+      {
+        "title": "Explain",
+        "detail": "Label historical information and limitations."
+      }
+    ],
+    "centerZoneTitle": "Shared record",
+    "upperBridge": {
+      "title": "Identity",
+      "line1": "Use the same historical NOAA record.",
+      "line2": "Distinguish coordinate epoch from retrieval date."
+    },
+    "lowerBridge": {
+      "title": "Authority",
+      "line1": "Keep current control and mark status open.",
+      "line2": "A paper note cannot certify a survey."
+    },
+    "rightZoneTitle": "Surveying",
+    "rightSteps": [
+      {
+        "title": "Review",
+        "detail": "Read the height and reference fields."
+      },
+      {
+        "title": "Compare",
+        "detail": "Distinguish the warning and superseded values."
+      },
+      {
+        "title": "Escalate",
+        "detail": "Request current control and mark condition."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "The difference lies in the responsibility for the deliverable. A mapmaker can show a source line and explain its date and limitations. A qualified surveyor may gather and evaluate evidence for a survey, subject to the project's scope and state law. A cartographer can also hold a survey license, and a surveyor can create maps. Ask for a representative output and who is responsible for its measurements, review and signature.",
+    "roleAColumn": "Cartographer or photogrammetrist",
+    "roleBColumn": "Surveyor",
+    "expandButtonLabel": "Show 3 more rows: employers and settings, work cost, entry and authority",
+    "collapseButtonLabel": "Hide 3 rows: employers and settings, work cost, entry and authority",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Primary output",
+        "roleA": "A map or spatial product for a stated audience and use.",
+        "roleB": "Measurements, survey records, a boundary or another defined survey deliverable.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "First question",
+        "roleA": "Which sources, scale and symbols will accurately convey the information?",
+        "roleB": "What area, control, records and professional scope are needed for the survey?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Overlapping aerial imagery, control, coordinate reference and photogrammetric model quality.",
+        "roleB": "Control, field observations, coordinate reference, records and measurement quality.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "GIS, imagery processing, spatial databases and map-layout software.",
+        "roleB": "GNSS receivers, total stations, field records and survey computation software.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Review",
+        "roleA": "Check whether the map labels and source limitations match its intended use.",
+        "roleB": "Check measurements and records and resolve discrepancies within assigned authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Employers and settings",
+        "roleA": "Government mapping offices, private firms and organizations producing spatial products.",
+        "roleB": "Surveying firms, construction-related organizations and government agencies.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Environment and cost",
+        "roleA": "Much production uses a computer; some fieldwork extends the day and source revisions require rework.",
+        "roleB": "Field assignments may involve travel, weather, uneven ground and later office calculations.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Entry and authority",
+        "roleA": "A relevant bachelor's is typical; some mapping work is regulated by state law.",
+        "roleB": "Education, supervised experience and licensure requirements depend on jurisdiction and work.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A historical control record",
+    "summary": "NOAA's National Geodetic Survey reproduced a datasheet for mark M 123, PID TT2413, in a GEOCON user guide. The copy was retrieved on November 25, 2011. Its historical horizontal coordinates use NAD 83(2007) at epoch 2007.00. The record also reports a NAVD 88 orthometric height and an ellipsoidal height; these are different quantities and should not be substituted for each other.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "An imagined park team asks a mapper and a surveyor for separate paper notes about the historical record. Coordinator Morgan Lee approves the notes' wording, and each assigned writer corrects their own note. The team has not supplied current control, the mark's present condition, a project location or boundary records. The source warns about a difference between GPS-derived and leveled orthometric heights and says superseded values are not recommended for survey control.",
+    "triggerCaveat": "A historical record does not establish present survey control.",
+    "rows": [
+      {
+        "stage": "Map-source note",
+        "roleLabel": "Cartographer",
+        "tone": "roleA",
+        "verifiedFacts": "The 2011 historical copy names the mark, datum and epoch.",
+        "openGaps": "Current map reference and control are not supplied.",
+        "actionAndApproval": "The mapper labels the source and requests current inputs."
+      },
+      {
+        "stage": "Survey review",
+        "roleLabel": "Surveyor",
+        "tone": "roleB",
+        "verifiedFacts": "The record contains different height types and a discrepancy warning.",
+        "openGaps": "Current mark condition and boundary records are absent.",
+        "actionAndApproval": "The surveyor records the warning and requests current evidence."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Review or escalate the notes",
+    "recoveryAcceptanceCriteria": "Both notes identify M 123 and the historical source. The map note records the datum and epoch; the survey note distinguishes height types, the discrepancy warning and superseded values. Leave current control and mark status unknown; assigned writers correct their notes and Lee approves only the paper handoff.",
+    "defenseLayerNote": "A mapper can label the record historical and request the current spatial reference before using it in a product. A surveyor's note can distinguish the height types and request current control and field evidence. Neither note authorizes a field visit, a measurement, a property-boundary decision or certification. If a record conflicts or is missing, leave the matter open and send it to Lee for the appropriate review."
+  },
+  "payAndCerts": {
+    "title": "Pay, education and professional scope",
+    "summary": "Compare employee wages and the actual state assignment.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS annual wage percentiles for cartographers and photogrammetrists are $53,740 at the 10th percentile, $65,670 at the 25th, $81,390 at the median, $101,960 at the 75th and $126,950 at the 90th. Surveyors have corresponding national points of $46,880, $58,170, $75,440, $98,130 and $125,590. The cartographer median is $5,950 higher, but the surveyor 75th percentile exceeds that median. These distributions overlap and do not predict a starting offer.\n\nOEWS reports gross straight-time wages of employees. It excludes self-employment earnings, overtime, shift differentials and nonproduction bonuses, while including certain production bonuses and commissions. It also excludes employer costs for supplementary benefits. Field travel, overtime, equipment and benefits can change the practical value of an offer. Ask for the actual base rate, scheduled paid hours and written terms rather than assuming a national percentile describes a specific company or state.\n\nTo compare five-year cash flow, add assumed gross pay for each expected paid month and subtract net tuition, required fees and borrowing costs. List travel, equipment, taxes and benefits separately. A paid surveying trainee period and a degree program with unpaid months may have different timing. Use real program prices and job offers, and model a longer qualification or hiring period; do not call the calculation take-home pay.",
+    "certs": [
+      {
+        "name": "Education and licensing",
+        "officialScope": "BLS says cartographers and photogrammetrists typically need a bachelor's degree in cartography, geography, geomatics, surveying or a related field. Surveyors also typically need a bachelor's degree, and those who certify legal documents or provide surveying services to the public need licensure. Ask the employer and state board about acceptable education, supervised experience, examinations and the exact service. An interest test or an educational portfolio cannot confer a license.",
+        "workplaceBoundary": "The actual service and jurisdiction determine requirements.",
+        "verificationTips": "Ask the state board about education, experience and examinations.",
+        "officialLinks": [
+          {
+            "label": "BLS cartographers",
+            "href": "https://www.bls.gov/ooh/architecture-and-engineering/cartographers-and-photogrammetrists.htm"
+          },
+          {
+            "label": "BLS surveyors",
+            "href": "https://www.bls.gov/ooh/architecture-and-engineering/surveyors.htm"
+          }
+        ]
+      },
+      {
+        "name": "California and Washington survey scope",
+        "officialScope": "California's Professional Land Surveyors' Act restricts the titles photogrammetrist and photogrammetric surveyor to a registered civil engineer, licensed land surveyor or licensed photogrammetric surveyor. For services under its photogrammetry article, field surveys must be performed by registered civil engineers or licensed land surveyors, and certain topographic maps delineating property corners or boundaries must be certified or attested by those professionals. This is a defined California rule, not a license requirement for every map nationwide. Washington RCW 58.09.030 reserves signing, stamping or sealing a document for filing under that chapter to a land surveyor. Its board rules also address supervised surveying activity. The actual state, project and deliverable determine the requirements. A historical NGS datasheet does not prove that a person is qualified to certify a boundary, and a cartographic representation does not replace the responsible professional's survey.",
+        "workplaceBoundary": "State rules apply to their defined activities and documents.",
+        "verificationTips": "Describe the actual project and supervision to the responsible board.",
+        "officialLinks": [
+          {
+            "label": "California surveyors’ act, page 26",
+            "href": "https://www.bpelsg.ca.gov/laws/pls_act.pdf#page=26"
+          },
+          {
+            "label": "Washington survey records",
+            "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=58.09.030"
+          },
+          {
+            "label": "Washington survey supervision",
+            "href": "https://app.leg.wa.gov/wac/default.aspx?cite=196-16&dispo=true&full=true"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the assignment",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Control",
+        "question": "Who verifies the current control and coordinate reference?"
+      },
+      {
+        "label": "Training",
+        "question": "What supervised experience and field travel are paid?"
+      },
+      {
+        "label": "Authority",
+        "question": "Who signs the actual survey deliverable?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build source-cited paper portfolios",
+    "summary": "Use public sources and paper outputs. Do not visit a survey mark, make measurements, determine a property boundary or represent your work as a certified survey. Keep source dates, assumptions and unresolved questions with each artifact.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Cartography",
+        "badge": "Map",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET cartographer Tasks and USGS's “Topographic Map Symbols,” PDF page 1, Reading Topographic Maps section. Draft an audience brief for an educational terrain map, defining an index contour and contour interval. Acceptance: cite USGS and mark the actual map interval unknown unless supplied."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read USGS's Processing Coastal Imagery With Agisoft Metashape guide, PDF page 22. Draw an educational photogrammetry workflow card from overlapping aerial images to alignment, camera estimates and tie points, then to a point cloud and orthomosaic. Acceptance: cite the source, identify a quality or control question and do not claim to have processed imagery or surveyed a site."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read California's Professional Land Surveyors' Act Article 5.5 and Washington RCW 58.09.030. Create a source-cited map-production responsibility matrix distinguishing California's defined photogrammetric titles and boundary-map responsibility from Washington's filing-related survey signature rule. Acceptance: identify the state, map deliverable and responsible reviewer for each, without deciding anyone's eligibility."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read NOAA NGS's datasheet documentation, Data Item: Latitude and Longitude, PDF page 28, and the USGS topographic symbols guide. Create a source-integration card separating a position and its horizontal datum from a map contour and its elevation reference. Acceptance: cite both sources, give one question about each source's date or intended use, and do not represent either as a certified boundary."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Surveying",
+        "badge": "Survey",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET surveyor Tasks and the USGS Topographic Map Symbols guide's contour section. Prepare a field-preparation question card distinguishing terrain representation from measured control. Acceptance: identify two unknowns that a responsible surveyor would need before an actual assignment; no site visit is made."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read NOAA NGS's “Data Item: Latitude and Longitude” section in its datasheet documentation. Make a data dictionary for PID, horizontal datum and coordinates using the public example and its labels. Acceptance: identify the source page and distinguish the historic example from current control without copying a mark into a real project."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read NOAA NGS's datasheet documentation, Data Item: Latitude and Longitude, PDF page 28, and Washington RCW 58.09.030. Create a survey-control handoff checklist separating the PID, datum and coordinate fields from the signature responsibility for a document filed under that chapter. Acceptance: cite both sources, leave current mark status and the actual project's authorized signer unknown, and do not conduct a survey."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the USGS contour guide and O*NET surveyor Tasks to prepare a source-and-evidence checklist for an imagined terrain-mapping assignment. Include purpose, current control, coordinate reference, field observations and review responsibility. Acceptance: mark missing inputs unknown and explain why an old map alone cannot certify a current boundary."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare skills and conditions",
+    "summary": "A cartographer may spend much of a day aligning data layers, checking source dates, editing labels and testing whether a map's legend communicates its limits. Photogrammetric work can start with overlapping aerial images: a structure-from-motion process aligns images and estimates camera positions and tie points, then can produce a point cloud, surface model and orthomosaic for review. USGS documents this workflow; source image quality, control and validation still affect whether an output suits the project. An employer may also send staff into the field to examine the area being mapped. Ask how map revisions are reviewed, what sources the team uses and whether a new hire can progress beyond repeated exports to supervised design and source analysis.\n\nA surveyor may combine field observations, calculations and records. Weather, access, uneven ground, travel and project deadlines can affect the day; other time is spent checking measurements and preparing documents. Ask who supervises fieldwork, how missing records are resolved, what travel is paid and how the firm supports the experience and examinations needed for the actual role. Responsibility and signing authority should be explicit in the job description.\n\nSomeone moving from cartography to surveying can build on spatial data skills while gaining supervised measurement and boundary-evidence experience. A surveyor moving toward map production can bring a strong understanding of accuracy and control while learning design, audience and visual communication. GIS is useful in both, but a shared tool does not transfer a state license or automatically qualify someone to sign a survey.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Map source",
+        "summary": "Document the source and intended use.",
+        "interviewQuestions": [
+          "Who reviews the map?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Control evidence",
+        "summary": "Check coordinate reference and current control.",
+        "interviewQuestions": [
+          "Who resolves a discrepancy?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Visual communication",
+        "summary": "Choose clear labels and limitations.",
+        "interviewQuestions": [
+          "How are map revisions checked?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Field records",
+        "summary": "Document observations and missing evidence.",
+        "interviewQuestions": [
+          "Who verifies measurements?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Production",
+        "summary": "Ask about layout, source review and fieldwork.",
+        "interviewQuestions": [
+          "How are revisions scheduled?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Field conditions",
+        "summary": "Ask about travel, weather and safety training.",
+        "interviewQuestions": [
+          "What travel is paid?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Regulated scope",
+        "summary": "Ask whether the assignment involves boundary work.",
+        "interviewQuestions": [
+          "Who signs the work?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Qualification",
+        "summary": "Ask about supervision and licensing.",
+        "interviewQuestions": [
+          "Who supports examination and experience?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who checks current control and signs the work?"
+    ],
+    "crossTrackNote": "Historical records and paper notes do not certify a boundary.",
+    "offlinePrintHint": "Bring these questions to an employer or state board."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a historical control-record handoff",
+    "summary": "Choose one track: five minutes.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "NOAA GEOCON guide, pages 32–33",
+        "href": "https://www.ngs.noaa.gov/GEOCON/userguide.pdf#page=32",
+        "note": "Appendix A.1."
+      },
+      {
+        "label": "Cartographer tasks",
+        "href": "https://www.onetonline.org/link/details/17-1021.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Surveyor tasks",
+        "href": "https://www.onetonline.org/link/details/17-1022.00",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "An imagined education team is preparing a reference card about survey information. The team has not supplied the current datasheet, current mark condition, project location, boundary records or a survey assignment. Lead Morgan Lee approves paper notes; each assigned writer corrects their own note. No field visit, measurement, property-boundary determination or survey certification is authorized.",
+    "taskA": {
+      "title": "Track A · Map source",
+      "instruction": "Write a map-source note to Lee identifying NOAA NGS, the guide and page, designation M 123, PID, state and retrieval date. Give the historical horizontal datum and epoch, and propose a label distinguishing this record from current map control. Cite one O*NET cartographer task. Name two current spatial or project inputs needed before preparing a real map and explain why the historical example does not establish current control."
+    },
+    "taskB": {
+      "title": "Track B · Survey review",
+      "instruction": "Write a survey-review note to Lee identifying the same source, page, designation, PID, state and retrieval date. Give the recorded NAVD 88 height in meters and feet and the ellipsoidal height in meters; summarize the warning about differing height results and the note on superseded values. Cite one O*NET surveyor task. Name two current field or control inputs needed before an actual survey, distinguish Lee's paper approval from the writer's correction and explain why this example cannot authorize a boundary decision or certification."
+    },
+    "rubricTitle": "Check",
+    "rubricHeading": "Review",
+    "rubricPassRule": "Meet common and chosen-track checks.",
+    "rubricItems": [
+      "Common: Cite NOAA NGS and the guide page; identify M 123, TT2413, Alaska and the retrieval date.",
+      "Common: Cite the relevant O*NET task and give two missing current inputs.",
+      "Track A: Give the datum and epoch, propose a historical label, name Lee and state the current-control limit.",
+      "Track B: Give both height types and units, the warning, superseded-value caution, approval/correction distinction and certification limit."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "To Morgan Lee: NOAA National Geodetic Survey's GEOCON user guide, Appendix A.1, PDF page 32, reproduces M 123, PID TT2413, in Alaska. The record was retrieved November 25, 2011 and lists NAD 83(2007) with epoch 2007.00. I would label it “Historical example, not current map control.” O*NET lists gathering and analyzing survey and imagery data to prepare maps as a cartographer task. Before a real map, verify the project location and the current base map and coordinate reference. The old appendix cannot establish present control. Escalate missing or conflicting evidence to Lee.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "To Morgan Lee: NOAA NGS's GEOCON guide, Appendix A.1, PDF pages 32–33, reproduces M 123, PID TT2413, Alaska, retrieved November 25, 2011. It lists NAVD 88 orthometric height 628.189 m or 2060.98 ft and ellipsoidal height 641.786 m. The warning says GPS-derived and leveled orthometric heights differ by more than 0.1 m; superseded values are not recommended for survey control. O*NET lists checking survey data for accuracy. Verify current control and the mark's present condition before a real survey. Lee approves this paper note; the assigned writer corrects it. The historical record cannot authorize a boundary decision or certification; escalate conflicts to Lee."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Cartographers",
+        "href": "/en/career/jobs/cartographers-and-photogrammetrists"
+      },
+      {
+        "label": "Surveyors",
+        "href": "/en/career/jobs/surveyors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation has the higher national median?",
+      "answer": "May 2025 OEWS reports $81,390 for cartographers and photogrammetrists and $75,440 for surveyors, a difference of $5,950. These are national employee groups, not offers for a particular location or experience level."
+    },
+    {
+      "id": "2",
+      "question": "Do the reported wage distributions overlap?",
+      "answer": "Yes. The surveyor 75th percentile is $98,130, above the cartographer median of $81,390. The distributions cover different people and employers, and neither upper percentile is an individual career forecast."
+    },
+    {
+      "id": "3",
+      "question": "Are overtime and bonuses in the figures?",
+      "answer": "OEWS measures gross straight-time employee wages and excludes overtime, shift differentials, self-employment and nonproduction bonuses. Certain production bonuses and commissions are included, while employer costs for supplementary benefits are excluded. Ask the employer how field travel, overtime, benefits and equipment are paid."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare offers and advancement?",
+      "answer": "Compare same-area roles at similar experience and responsibility. Convert an hourly base using scheduled paid hours or compare written salaries, then list actual overtime, bonuses, benefits, travel and equipment separately. Ask how job grades reflect independent source review, supervised field measurements and signing responsibility, and whether a new hire can move beyond repetitive exports or setup into supervised core work. Confirm compensation and any bonus criteria in writing; a national upper percentile is not a promised promotion."
+    },
+    {
+      "id": "5",
+      "question": "What education should I budget for?",
+      "answer": "BLS says a bachelor's degree is typical for both occupations, though relevant programs and employer requirements vary. For surveying, check the specific state's education, supervised experience and examination route. Compare actual tuition, paid training months and borrowing costs rather than assuming the same timeline for both paths."
+    },
+    {
+      "id": "6",
+      "question": "Does every map require a survey license?",
+      "answer": "Requirements depend on the work and jurisdiction. California restricts specified photogrammetric titles and assigns conditions to certain survey and boundary-map work; Washington reserves signing, stamping or sealing documents filed under RCW 58.09 to a land surveyor. An educational map is not automatically a property survey. Check a real assignment with the state board and responsible employer."
+    },
+    {
+      "id": "7",
+      "question": "Can AI do this work in 2026?",
+      "answer": "Esri documents an ArcGIS Pro workflow that applies pretrained AI models to imagery to extract features when the required Image Analyst license is available. A generated feature can still be misplaced or derived from outdated imagery. Check sources and measurements through the project's review process; AI output does not establish a legal boundary or authorize a survey certification."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET cartographers",
+          "href": "https://www.onetonline.org/link/details/17-1021.00"
+        },
+        {
+          "label": "Cartographer wages",
+          "href": "https://www.onetonline.org/link/localwages/17-1021.00"
+        },
+        {
+          "label": "O*NET surveyors",
+          "href": "https://www.onetonline.org/link/details/17-1022.00"
+        },
+        {
+          "label": "Surveyor wages",
+          "href": "https://www.onetonline.org/link/localwages/17-1022.00"
+        },
+        {
+          "label": "BLS wage technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS cartographers",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/cartographers-and-photogrammetrists.htm"
+        },
+        {
+          "label": "BLS surveyors",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/surveyors.htm"
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "Control and state sources",
+      "links": [
+        {
+          "label": "NOAA GEOCON guide, Appendix A.1",
+          "href": "https://www.ngs.noaa.gov/GEOCON/userguide.pdf#page=32"
+        },
+        {
+          "label": "NOAA datasheet field documentation",
+          "href": "https://www.ngs.noaa.gov/DATASHEET/dsdata.pdf#page=28"
+        },
+        {
+          "label": "USGS topographic map symbols",
+          "href": "https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf#page=1"
+        },
+        {
+          "label": "USGS coastal photogrammetry workflow, page 22",
+          "href": "https://pubs.usgs.gov/of/2021/1039/ofr20211039.pdf#page=22"
+        },
+        {
+          "label": "Esri AI feature extraction",
+          "href": "https://pro.arcgis.com/en/pro-app/3.4/help/analysis/image-analyst/feature-extraction.htm"
+        },
+        {
+          "label": "California surveyors’ act, page 26",
+          "href": "https://www.bpelsg.ca.gov/laws/pls_act.pdf#page=26"
+        },
+        {
+          "label": "Washington survey records",
+          "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=58.09.030"
+        },
+        {
+          "label": "Washington survey rules",
+          "href": "https://app.leg.wa.gov/wac/default.aspx?cite=196-16&dispo=true&full=true"
+        }
+      ]
+    }
+  ]
+}

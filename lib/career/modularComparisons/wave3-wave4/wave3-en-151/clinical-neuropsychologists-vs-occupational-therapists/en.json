@@ -1,0 +1,626 @@
+{
+  "pairId": "clinical-neuropsychologists-vs-occupational-therapists",
+  "locale": "en",
+  "title": "Clinical Neuropsychologists vs. Occupational Therapists: Explain the Cognitive Change or Help Rebuild the Routine?",
+  "shortTitle": "Clinical Neuropsychologists vs. Occupational Therapists",
+  "description": "Compare U.S. clinical neuropsychology and occupational therapy by referral, functional assessment, state licensing, entry costs and May 2025 wages.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "An employee returning from rehabilitation misses a step when using a scheduling screen at work. A clinical neuropsychologist can evaluate cognitive functioning and explain what the findings support. An occupational therapist can examine the task and environment with the client and help show what supports participation. Choose neuropsychology if you want your main deliverable to be a rigorous assessment and feedback. Choose occupational therapy if you want to understand where daily activities break down and see whether goals for participation are being met. Both clinicians can participate in rehabilitation, and each can do more than the single task in this example.",
+    "roleA": {
+      "badgeTitle": "Clinical Neuropsychologists",
+      "riasecLabel": "Holland ISC",
+      "aliases": "Clinical neuropsychologist",
+      "keywords": "Neuropsychological report, cognitive evaluation, evidence integration and feedback"
+    },
+    "roleB": {
+      "badgeTitle": "Occupational Therapists",
+      "riasecLabel": "Holland SIR",
+      "aliases": "Occupational therapist / OT",
+      "keywords": "Occupational profile, activity analysis, environmental demands and functional goals"
+    },
+    "interviewBoundaryTitle": "Ask what you will hand over",
+    "interviewBoundaryQuestions": [
+      "When a return-to-work referral is unclear, would I evaluate cognitive functioning or watch how a particular job task is performed and document its demands?",
+      "How much of the week is protected for evidence review and reports, and how much involves direct observation or follow-up in another setting?"
+    ],
+    "riasecBoundaryNote": "Holland ISC and SIR both include investigative and social interests. The occupational therapy profile adds a realistic component, while the clinical neuropsychology profile adds a conventional one in these top-three vectors. Use the contrast to ask what kind of hands-on, social and documentation work appeals to you. Licensure, evidence of competence and workplace scope come from separate processes."
+  },
+  "topology": {
+    "title": "Different questions about the same routine",
+    "summary": "The neuropsychology referral asks a question about cognitive functioning. The OT referral asks what a person wants or needs to do, how the task and setting work and what participation would look like. The next clinician can use both handoffs while preserving why each service was requested.",
+    "ariaLabel": "Three steps for each role and a shared handoff",
+    "leftZoneTitle": "Clinical Neuropsychologists",
+    "rightZoneTitle": "Occupational Therapists",
+    "centerZoneTitle": "One return-to-work concern",
+    "upperBridge": {
+      "title": "From referral to findings",
+      "line1": "Specific evaluation purpose",
+      "line2": "Report and its limits"
+    },
+    "lowerBridge": {
+      "title": "From routine to participation",
+      "line1": "Observable task demand",
+      "line2": "Client goal and setting"
+    },
+    "leftSteps": [
+      {
+        "title": "Define the question",
+        "detail": "Confirm what the referral asks and who will receive the report."
+      },
+      {
+        "title": "Integrate evidence",
+        "detail": "Review records, history and the evaluation evidence."
+      },
+      {
+        "title": "Send feedback",
+        "detail": "Explain findings and limits to authorized recipients."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Build the profile",
+        "detail": "Ask what routine and setting matter to the client."
+      },
+      {
+        "title": "Analyze the activity",
+        "detail": "Identify steps, environment and task demands."
+      },
+      {
+        "title": "Review participation",
+        "detail": "Record progress against the functional goal."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What the patient and employer actually get from each role",
+    "summary": "Start with the output you would spend tomorrow morning preparing. The same job setting can need both clinicians, but their work products, supervision and scheduling can reward very different preferences.",
+    "roleAColumn": "Clinical Neuropsychologists",
+    "roleBColumn": "Occupational Therapists",
+    "expandButtonLabel": "Show 3 more: education and supervised entry, first assignment after hire, what you still need at handoff",
+    "collapseButtonLabel": "Hide 3 rows",
+    "rows": [
+      {
+        "id": "work-1",
+        "dimension": "Primary deliverables",
+        "roleA": "An assessment report and feedback that answer a referral question about cognitive or behavioral functioning. The report is useful when it links statements to evidence, acknowledges uncertainty and explains its relevance to the question the clinician was asked.",
+        "roleB": "An occupational profile and analysis of participation in specific activities, a functional goal and a record of progress. The client may care about preparing a meal, returning to class or completing a work task. The output is organized around what the person needs or wants to do.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-2",
+        "dimension": "Tools and work materials",
+        "roleA": "Referral note, records, collateral history from an authorized source and standardized assessment material. An integrated neuropsychological report holds the information together. The evaluation and interpretation require trained judgment about which evidence fits the referral and where its limits are.",
+        "roleB": "Occupational profile, activity analysis and an observation record of the person, environment and task. Work materials depend on the setting. A school task, home routine and job workstation require different information. The OT links documented performance to a functional goal.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-3",
+        "dimension": "Working conditions and costs",
+        "roleA": "An evaluation involves a substantial contact period, preparation and written synthesis. Replicating the schedule too tightly can push reporting into evenings. Ask whether a job protects report and feedback time and where coordination with family, school or employer falls on the calendar.",
+        "roleB": "Depending on setting, a role can involve standing, moving between rooms, traveling to client sites or supporting people during activities. Check physical duties, how visits are scheduled and who covers documentation backlogs. A job with productivity targets can leave little paid time to coordinate the handoff.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-4",
+        "dimension": "Settings and cycles",
+        "roleA": "A rehabilitation hospital, neurology service or specialty practice can organize evaluation work around referrals, wait lists and feedback appointments. An academic unit may combine work with training or research. Check whether referral complexity, test access and review differ across assignments.",
+        "roleB": "Hospital rehabilitation, outpatient services, schools, home health and workplace services can define different caseloads. School schedules, episodes of rehabilitation or a route between homes shape the day. Check whether the job follows the person across settings or hands off after each episode.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-5",
+        "dimension": "Professional responsibility",
+        "roleA": "The licensed clinician takes responsibility for the clinical scope and findings they report. Training or facility rules can add required supervisory review. A request to copy a report to an employer can involve a different approval and recipient check from the assessment itself.",
+        "roleB": "The OT takes responsibility for occupational therapy evaluation, goals and service decisions within their scope. Staff can help with documentation and appointments under individual roles and supervision. Worksite or school communications go to the verified recipients under the organization's process.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-6",
+        "dimension": "Education and supervised entry",
+        "roleA": "The general psychology route includes doctoral training, supervised experience and a state board process. Specialty training adds supervised neuropsychology work and may lead to ABPP specialty certification. Evaluate funding for both graduate study and the supervised years.",
+        "roleB": "Professional entry is through a qualifying occupational therapy program, supervised fieldwork and a state licensure process. NBCOT's certification examination is assessed separately from state permission to practice. Check which degree pathway and fieldwork your state and the certification issuer recognize.",
+        "defaultVisible": false
+      },
+      {
+        "id": "work-7",
+        "dimension": "First assignment after hire",
+        "roleA": "A trainee can learn how a specific question organizes report writing and how a supervisor verifies the reasoning. Check whether the first evaluation includes protected feedback on scope and how disagreements are handled before the report is issued.",
+        "roleB": "A new OT can learn how task observations feed into an occupational profile and functional goals. Check whether the placement includes time to observe, receive feedback, write the record and see what progress looks like in the same setting.",
+        "defaultVisible": false
+      },
+      {
+        "id": "work-8",
+        "dimension": "What you still need at handoff",
+        "roleA": "The report's purpose, signature, recipients and evidence boundaries need to be clear. A properly routed referral leaves outstanding questions explicit when a prior record or collateral source cannot be obtained.",
+        "roleB": "The activity, participation concern and expected setting have to be specified. A report on cognition can be part of the information when appropriately shared, but a documented description of the task and environment tells the OT which functional questions remain.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A return-to-work folder is missing the task description",
+    "summary": "In this paper example an adult wants to resume a desk routine after rehabilitation. The referral mentions missed steps on a scheduling screen and lists a prior evaluation. The rehab team has to route the concerns, record what is missing and keep clinical decisions with the assigned licensed professionals.",
+    "triggerLabel": "The same referral asks two questions: ",
+    "triggerBody": "One line asks about attention and organization. Another requests help with a specific work activity. The folder has no verified workstation description, and the listed prior cognitive assessment is absent.",
+    "triggerCaveat": "The example concerns routing and documentation only. It makes no assessment, recommends no treatment and gives no employer access to clinical material.",
+    "rows": [
+      {
+        "stage": "Clarify the assessment request",
+        "roleLabel": "Clinical Neuropsychologists",
+        "tone": "roleA",
+        "verifiedFacts": "The first request presents a question a clinic can consider routing for clinical evaluation. The missing prior report is listed in the intake notes with its availability marked unknown.",
+        "openGaps": "The office has no basis to answer whether cognition explains the missed steps. The proposed recipient needs verification before any report is disclosed.",
+        "actionAndApproval": "Designated clinical intake approves routing. Assigned staff record the purpose and the prior report gap. A licensed clinician reviews the clinical scope before accepting the referral."
+      },
+      {
+        "stage": "Clarify the activity",
+        "roleLabel": "Occupational Therapists",
+        "tone": "roleB",
+        "verifiedFacts": "The return-to-work concern identifies a setting and task, but there is no observed sequence or verified description of its demands. The activity can be named in a preliminary routing note.",
+        "openGaps": "Unknowns include how the workplace defines success and who can give authorized information about the task. The absence of detail cannot be treated as evidence of ability or inability.",
+        "actionAndApproval": "The OT service lead reviews whether the task request belongs in its scope. An assigned staff member documents approved routing; the treating OT later owns the clinical record and functional plan."
+      },
+      {
+        "stage": "Reconcile next steps",
+        "roleLabel": "Clinical Neuropsychologists",
+        "tone": "roleA",
+        "verifiedFacts": "An intake summary can distinguish a pending report, a missing task description and a request to release information. Each is a different object with its own owner.",
+        "openGaps": "There is no release decision in the packet and no return-to-work conclusion from either service.",
+        "actionAndApproval": "The designated release lead verifies the recipient and permission under policy. Assigned records staff send documents only within that approval. The two clinical teams retain separate decision records."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What a complete handoff looks like",
+    "recoveryAcceptanceCriteria": "The dated request identifies the cognitive question and the activity question separately. It names who owns the next decision and leaves unknown information visible. A reader can find an approved recipient or see that the transfer remains pending. Both clinics can track who is responsible for requesting missing materials.",
+    "defenseLayerNote": "The distinction matters in interviews. One position is asked to explain evidence about functioning. The other is asked to relate observable task demands to participation. A candidate can ask for a blank documentation template to see how the unit makes that distinction."
+  },
+  "payAndCerts": {
+    "title": "Distinguish education, license and assignment",
+    "summary": "Plan each path in order: qualifying program, accepted supervised work, exams and license, then employer credentialing and any specialty evidence. California and New York illustrate how requirements attach to the route. An exam credential and a state license serve different functions.",
+    "salaryHeading": "May 2025 pay and the cost of entering",
+    "salaryBody": "The OT 75th percentile exceeds the median for the broader psychology category, even though that category has the higher median. The OT 25th percentile also sits above the psychology proxy's 25th percentile. May 2025 BLS OEWS national annual wage estimates in dollars at the 10th, 25th, 50th, 75th and 90th percentiles were Psychologists, All Other (19-3039) $54,990, $68,850, $110,840, $147,240, $168,520 and Occupational Therapists (29-1122) $71,690, $82,510, $100,330, $116,670, $131,950. In California the medians were $157,540 and $124,510 respectively. In New York they were $128,320 and $96,390. These estimates cover straight-time gross pay of wage and salary employees and exclude self-employment, overtime premiums, shift differentials, nonproduction bonuses and employer benefits. The OT row is the detailed occupation. The clinical neuropsychology proxy is a residual group of psychologists. Compare matched national or state rows in annual dollars, and subtract only if you want a difference between the published groups. A precise title-specific pay gap or an independent practice income estimate remains unknown.\n\nEmployee offers in OT can price scheduled hours, a school term, shifts or paid visits under the contract. Psychology offers can reflect salaried evaluation work with or without separate administrative time and specialty duties. Independent practice revenue must cover expenses and unpaid time. Compare a qualifying OT program's net tuition and fieldwork constraints with net doctoral study cost, stipend and the length of supervised training in neuropsychology. Pay from an assistantship, paid clinical placement or registered apprenticeship belongs on the timeline only once funding and eligibility are confirmed. By year five, compare actual paid months minus training costs and show unpaid time and remaining debt separately. A shorter program can produce a longer paid work period even with a lower first salary.\n\nWith matched location and level, compare annual guaranteed salary or hours, insurance and retirement contributions, training reimbursement, travel and unpaid notes. Annualize a school-year offer using paid months rather than an assumption that every month is paid. For a route-based job count guaranteed visits separately from expected cancellations. For hospital psychology ask whether the available evaluation blocks include records review and feedback. Count any time you must cover to stay within a stable week.",
+    "certs": [
+      {
+        "name": "State psychologist license",
+        "officialScope": "The California Board of Psychology lists a qualifying doctorate, 3,000 supervised professional experience hours including 1,500 postdoctoral hours, the EPPP and the state's law and ethics exam. New York law requires a qualifying doctoral psychology education, two years of accepted supervised experience and an accepted exam.",
+        "workplaceBoundary": "State authorization and institutional scope control the clinical assignment. Supervised trainees, records staff and independent psychologists have different responsibilities.",
+        "verificationTips": "Compare state rules for supervisors and experience timing. Check the site's own neuropsychology caseload and credentialing requirements.",
+        "officialLinks": [
+          {
+            "href": "https://www.psychology.ca.gov/licensees/faq",
+            "label": "California Board of Psychology licensing FAQ",
+            "note": "Licensure Steps and Supervised Professional Experience."
+          },
+          {
+            "href": "https://www.nysenate.gov/legislation/laws/EDN/7603",
+            "label": "New York psychology license statute",
+            "note": "Education Law §7603(2)–(4)."
+          }
+        ]
+      },
+      {
+        "name": "ABPP clinical neuropsychology certification",
+        "officialScope": "ABPP's clinical neuropsychology specialty board sets conditions for evidence of doctoral and supervised specialty preparation, including cohort-specific postdoctoral training.",
+        "workplaceBoundary": "The credential signals competence through a separate board process. The state and hiring organization retain authority over licensure and assignment.",
+        "verificationTips": "Check the right training cohort, supervisor requirements and whether a prospective site expects certification before or after hiring.",
+        "officialLinks": [
+          {
+            "href": "https://abpp.org/application-information/learn-about-specialty-boards/clinical-neuropsychology/specialty-specific/",
+            "label": "American Board of Clinical Neuropsychology specialty requirements",
+            "note": "Postdoctoral and supervised specialty criteria."
+          }
+        ]
+      },
+      {
+        "name": "Occupational therapy licensure and NBCOT",
+        "officialScope": "California's OT board application instructions call for official education records and NBCOT exam score reporting. New York law requires completion of an approved curriculum or equivalent, at least six months of acceptable supervised experience and a satisfactory exam. NBCOT lists a qualifying ACOTE-accredited entry-level program for U.S.-educated OTR applicants.",
+        "workplaceBoundary": "NBCOT assesses certification through its own eligibility and exam. The state board authorizes practice under its requirements. Particular assignments can depend on employer credentials or state rules for a specialty.",
+        "verificationTips": "Compare the education and supervised fieldwork requirements before committing to school. Check the New York OT professional route separately from its assistant route. Ask your placement how accepted records reach the licensing board.",
+        "officialLinks": [
+          {
+            "href": "https://bot.ca.gov/applicants/application.shtml",
+            "label": "California Board of Occupational Therapy application",
+            "note": "Documentation and score report."
+          },
+          {
+            "href": "https://bot.ca.gov/forms_pubs/gen_faqs.shtml",
+            "label": "California Board of Occupational Therapy FAQ",
+            "note": "Licensing and supervised fieldwork background."
+          },
+          {
+            "href": "https://www.nysenate.gov/legislation/laws/EDN/7904",
+            "label": "New York OT license statute",
+            "note": "Education Law §7904(1)–(4)."
+          },
+          {
+            "href": "https://www.nbcot.org/get-certified/eligibility",
+            "label": "NBCOT exam eligibility",
+            "note": "Education and exam eligibility."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare two actual offers",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Training",
+        "question": "Can I verify which supervised hours or placements count for the state and the specialty or exam pathway?"
+      },
+      {
+        "label": "Paid time",
+        "question": "How much charting, travel, report writing and coordination falls within paid hours?"
+      },
+      {
+        "label": "Progression",
+        "question": "Are independent evaluation, specialty credentials or added field responsibilities used in grading the job?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Score evidence skills and work rhythm separately",
+    "summary": "A day with fewer appointments can still be full of demanding writing. A day with short visits can involve physical activity, travel and precise documentation. Compare the work you want to do with the support you need to do it well.",
+    "skillsHeading": "Skills to test",
+    "conditionsHeading": "Working conditions to test",
+    "skillsOptions": [
+      {
+        "id": "referral",
+        "label": "Translate a referral into a precise question",
+        "summary": "Read an invented intake and highlight what is known, missing or intended for someone else. Say which information belongs with an authorized evaluator.",
+        "interviewQuestions": [
+          "Can I see how your supervisors annotate a referral and explain a report's limitations?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "activity",
+        "label": "Describe a task and its setting",
+        "summary": "Pick an ordinary nonclinical work activity. List observable steps and the real setting assumptions that affect performance without interpreting anyone's ability.",
+        "interviewQuestions": [
+          "How do new clinicians get feedback on documenting activities and goals?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "evidence",
+        "label": "Leave an auditable handoff",
+        "summary": "Give a peer a case label, current status, missing artifact and next owner. See if they can pick up the administrative work from your notes.",
+        "interviewQuestions": [
+          "What minimum information does the receiving team need to check the handoff?"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "report",
+        "label": "Compare contact time and writing time",
+        "summary": "Ask for a typical booked evaluation block and the time reserved for report and feedback. Decide whether you can carry a report past the normal workday.",
+        "interviewQuestions": [
+          "What protects report time when the next referral has already arrived?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "setting",
+        "label": "Check travel, movement and schedule",
+        "summary": "A school or home health role can have a different daily schedule from a single-clinic role. Ask about travel time and what physical tasks are part of the job.",
+        "interviewQuestions": [
+          "Are travel, task setup and notes included in paid time?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "super",
+        "label": "Verify the support setting",
+        "summary": "Find out who reviews work when the usual supervisor is away, whether supervision counts for licensing and how any feedback or attestation is documented.",
+        "interviewQuestions": [
+          "What happens to my hours if the placement schedule or supervisor changes?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "When a return-to-work referral is unclear, would I evaluate cognitive functioning or watch how a particular job task is performed and document its demands?",
+      "How much of the week is protected for evidence review and reports, and how much involves direct observation or follow-up in another setting?"
+    ],
+    "crossTrackNote": "Keep your understanding of task analysis or evidence synthesis separate from whether you want work that requires movement, travel or concentrated writing.",
+    "offlinePrintHint": "Bring your preferred setting and one evidence question to a school visit or interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute task and referral routing exercise",
+    "summary": "Take either side of a short paper handoff. The references are public descriptions of workplace artifacts. All requests below are invented. Your work is to record missing evidence and route the document. No clinical interpretation is needed.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "href": "https://abpp.org/application-information/learn-about-specialty-boards/clinical-neuropsychology/specialty-specific/",
+        "label": "Clinical Neuropsychology specialty requirements",
+        "note": "Read the specialty page's description of integrative reports."
+      },
+      {
+        "href": "https://blog.aota.org/optimizing-client-care-with-the-aota-occupational-profile-template",
+        "label": "AOTA occupational profile field guide",
+        "note": "Key Components lists occupational history, contexts and client priorities."
+      }
+    ],
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummary": "Folder RT-8 has three expected routing attachments. The intake cover and a self-written task description are present; the listed prior report is missing. The scheduling task note has 2 of 3 requested administrative items, the setting and step list. It lacks the workplace contact confirmation. No functional observation, signed clinical report, employer release or verified recipient is included.\n\nThe clinical intake lead approves internal routing. Assigned intake staff record and carry out approved routing. The records lead authorizes external disclosure and an assigned clerk executes authorized transfer.",
+    "taskA": {
+      "title": "Write the neuropsychology routing note",
+      "instruction": "State attachments present and missing and describe the task note's incomplete status. Route the cognitive question for intake. Preserve the absence of a prior report and name the routing and disclosure roles without drawing clinical conclusions."
+    },
+    "taskB": {
+      "title": "Write the occupational therapy routing note",
+      "instruction": "State the attachment and task-note counts and missing items. Route the scheduling activity as a participation question. Describe what paperwork lacks a confirmation, then identify the people who can authorize routing and any disclosure."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose either track. Meet both common checks and both checks for your selected track.",
+    "rubricItems": [
+      "Common: Record 2 of 3 attachments and keep the prior report marked missing.",
+      "Common: Record 2 of 3 task-note items, the missing contact confirmation and no external permission. Name the records lead and assigned clerk.",
+      "Track A: Route the cognitive question to assessment intake without assigning a clinical finding.",
+      "Track A: Name the intake lead as approver and assigned intake staff as recorder and router.",
+      "Track B: Route the scheduling activity and document the absence of functional observation.",
+      "Track B: Name the intake lead as approver and assigned intake staff as recorder and router."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "RT-8 contains 2 of 3 expected attachments, with the prior report missing. The task note has 2 of 3 requested items and lacks workplace contact confirmation. I would route the cognitive question to assessment intake after the intake lead approves; assigned intake staff record and route the request. The folder provides no clinical conclusion. It also provides no external release. The records lead authorizes any disclosure to a verified recipient and the assigned clerk carries out only an authorized transfer.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "RT-8 contains 2 of 3 expected attachments, with the prior report missing. The task note has 2 of 3 requested items and lacks workplace contact confirmation. I would identify the scheduling activity as a participation question and keep functional observation marked unavailable. The intake lead approves routing and assigned intake staff record and send the request. There is no external release or verified recipient. The records lead authorizes any disclosure and an assigned clerk carries out an approved transfer.",
+    "rubricHeading": "Common checks and role-specific checks"
+  },
+  "tools": {
+    "title": "Pick the next decision",
+    "summary": "Compare the two work products and the actual schedules separately. Then take the most important question to a specific program or employer.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Use the interest dimensions to name which activities you would like to explore before choosing a role.",
+        "purposeHint": "When your job shortlist is still open",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Working preferences",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Explore whether you prefer concentrated analysis and report writing or work that involves people, task environments and follow-up on practical participation goals.",
+        "purposeHint": "When the work setting may decide for you",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two careers",
+        "meta": "Side by side",
+        "tone": "roleA",
+        "title": "Compare any two careers",
+        "description": "Keep one role from this page and put a different career in the other slot to check what actually changes.",
+        "purposeHint": "When another role enters the shortlist",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Action plan",
+        "meta": "Worksheet",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Capture your preferred scope, a concrete example of your work and the question you plan to ask an employer.",
+        "purposeHint": "When you have a specific conversation to prepare",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Clinical Neuropsychologists",
+        "href": "/en/career/jobs/clinical-neuropsychologists"
+      },
+      {
+        "label": "Occupational Therapists",
+        "href": "/en/career/jobs/occupational-therapists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "scope",
+      "question": "Which role is more hands-on in rehabilitation?",
+      "answer": "Occupational therapy is centered on activities and participation, with the amount of physical assistance or time outside the clinic varying by job. Neuropsychology is centered on evaluation, synthesis and feedback and can include substantial face-to-face work. Read the paid schedule of the actual setting. A school, home health job and specialty clinic can give very different answers."
+    },
+    {
+      "id": "money",
+      "question": "What changes pay progression on each path?",
+      "answer": "Start with base, paid documentation and travel, benefits and any specialty or shift pay named in the offer. Ask how the psychology employer recognizes independent specialty reports or ABPP and how the OT employer evaluates site coverage, advanced duties or leadership. Avoid a support job that keeps you entering forms without supervised ownership of a report or functional goal. Compare same-city, same-level offers by guaranteed paid time over the year, deduct supervision and travel costs, and run a second estimate with fewer paid visits or more unfinished report time."
+    },
+    {
+      "id": "degree",
+      "question": "Can I become an OT or a clinical neuropsychologist straight from college?",
+      "answer": "A bachelor's degree can be a step toward both. Professional entry into occupational therapy requires an accepted professional education pathway and the fieldwork and exams for the state. Clinical neuropsychology calls for doctoral psychology preparation, supervised specialty experience and authorization. Paid research or care-support work during training is a separate role and generally comes with narrower responsibilities."
+    },
+    {
+      "id": "assist",
+      "question": "Is occupational therapy assistant the same career?",
+      "answer": "An occupational therapy assistant has a separate training and licensure or certification route under state rules. Responsibilities are defined within an OT service and its supervision arrangements. If you want to compare time to paid work, examine the assistant route as its own option and record differences in pay and scope. The statistics used on this page are for occupational therapists."
+    },
+    {
+      "id": "ai",
+      "question": "How can documentation tools and AI help in 2026?",
+      "answer": "A structured form can flag a missing referral purpose or record of observation. An approved tool may assist transcription or draft administrative text. The clinician verifies what was observed, how the task or evidence supports a statement and who may receive it. AOTA's policy and ethical materials discuss accountable AI use and accuracy. NIST describes cross-sector generative risks. This is evidence for verification and governance concerns, not for autonomous scoring, treatment selection or return-to-work clearance."
+    },
+    {
+      "id": "coord",
+      "question": "Can two clinicians work from the same referral?",
+      "answer": "Yes, when the referral carries two legitimate questions and the team routes them within scope. The neuropsychologist can explain the clinical question the evaluation addresses and what evidence is missing. The OT can ask how the actual task is done and what participation goal matters. Sharing one clinical document with the other clinician or an employer depends on the verified permission and recipient."
+    },
+    {
+      "id": "observe",
+      "question": "What should I ask to see during career exploration?",
+      "answer": "Ask for a public occupational profile template or a blank intake-routing form. Ask the clinician to explain where the template stops and professional judgment begins. Explore an approved observation opportunity if one is available and appropriate. A role with repeated functional follow-up may appeal for different reasons than a specialty evaluation that requires extensive signed synthesis after the appointment."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles-pay",
+      "title": "Occupation definitions and May 2025 wages",
+      "links": [
+        {
+          "label": "Clinical Neuropsychologists tasks and preparation",
+          "href": "https://www.onetonline.org/link/summary/19-3039.03",
+          "note": "O*NET Tasks and Job Zone; occupational reference 19-3039.03."
+        },
+        {
+          "label": "Psychologists, All Other — United States wages",
+          "href": "https://www.onetonline.org/link/localwages/19-3039.03",
+          "note": "May 2025 OEWS, SOC 19-3039, annual wages table, Psychologists, All Other broader group used as a proxy."
+        },
+        {
+          "label": "Psychologists, All Other — California wages",
+          "href": "https://www.onetonline.org/link/localwages/19-3039.03?st=CA",
+          "note": "May 2025 OEWS, SOC 19-3039, annual wages table, Psychologists, All Other broader group used as a proxy."
+        },
+        {
+          "label": "Psychologists, All Other — New York wages",
+          "href": "https://www.onetonline.org/link/localwages/19-3039.03?st=NY",
+          "note": "May 2025 OEWS, SOC 19-3039, annual wages table, Psychologists, All Other broader group used as a proxy."
+        },
+        {
+          "label": "Occupational Therapists tasks and preparation",
+          "href": "https://www.onetonline.org/link/summary/29-1122.00",
+          "note": "O*NET Tasks and Job Zone; occupational reference 29-1122.00."
+        },
+        {
+          "label": "Occupational Therapists — United States wages",
+          "href": "https://www.onetonline.org/link/localwages/29-1122.00",
+          "note": "May 2025 OEWS, SOC 29-1122, annual wages table, Occupational Therapists detailed occupation."
+        },
+        {
+          "label": "Occupational Therapists — California wages",
+          "href": "https://www.onetonline.org/link/localwages/29-1122.00?st=CA",
+          "note": "May 2025 OEWS, SOC 29-1122, annual wages table, Occupational Therapists detailed occupation."
+        },
+        {
+          "label": "Occupational Therapists — New York wages",
+          "href": "https://www.onetonline.org/link/localwages/29-1122.00?st=NY",
+          "note": "May 2025 OEWS, SOC 29-1122, annual wages table, Occupational Therapists detailed occupation."
+        },
+        {
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "label": "BLS May 2025 OEWS Technical Notes",
+          "note": "Concepts section: survey employees, pay inclusions and exclusions and annualization."
+        },
+        {
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "label": "BLS wage percentile definitions",
+          "note": "Description of position within a wage distribution."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Official work materials, training and entry requirements",
+      "links": [
+        {
+          "href": "https://www.psychology.ca.gov/licensees/faq",
+          "label": "California Board of Psychology FAQ",
+          "note": "Licensing and supervised professional experience."
+        },
+        {
+          "href": "https://www.nysenate.gov/legislation/laws/EDN/7603",
+          "label": "New York Psychology Law",
+          "note": "Education Law §7603(2)–(4)."
+        },
+        {
+          "href": "https://abpp.org/application-information/learn-about-specialty-boards/clinical-neuropsychology/specialty-specific/",
+          "label": "ABPP clinical neuropsychology specialty criteria",
+          "note": "Assessment documentation and supervision by training era."
+        },
+        {
+          "href": "https://bot.ca.gov/applicants/application.shtml",
+          "label": "California OT Board application",
+          "note": "Application, transcripts and NBCOT records."
+        },
+        {
+          "href": "https://bot.ca.gov/forms_pubs/gen_faqs.shtml",
+          "label": "California OT Board General FAQ",
+          "note": "Supervised fieldwork and licensing."
+        },
+        {
+          "href": "https://www.nysenate.gov/legislation/laws/EDN/7904",
+          "label": "New York OT license law",
+          "note": "Education Law §7904, separate from the assistant route."
+        },
+        {
+          "href": "https://www.nbcot.org/get-certified/eligibility",
+          "label": "NBCOT Exam Eligibility",
+          "note": "Separate credential requirements."
+        },
+        {
+          "href": "https://www.aota.org/practice/domain-and-process",
+          "label": "AOTA domain and process",
+          "note": "Occupational therapy practice concepts and scope."
+        },
+        {
+          "href": "https://www.aota.org/practice/practice-essentials/documentation/improve-your-documentation-with-aotas-updated-occupational-profile-template/",
+          "label": "AOTA occupational profile",
+          "note": "Public description and profile template."
+        },
+        {
+          "href": "https://www.bls.gov/ooh/healthcare/occupational-therapists.htm",
+          "label": "BLS occupational therapist handbook",
+          "note": "Work context and How to Become One."
+        },
+        {
+          "href": "https://www.aota.org/practice/practice-essentials/aota-official-documents/",
+          "label": "AOTA official documents and policy E.19",
+          "note": "Professional Policies lists E.19, Ethical Use of Artificial Intelligence, effective April 2025."
+        },
+        {
+          "href": "https://www.aota.org/practice/practice-essentials/documentation",
+          "label": "AOTA occupational therapy documentation",
+          "note": "Professional documentation resources."
+        },
+        {
+          "href": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence",
+          "label": "NIST generative AI risk profile",
+          "note": "Voluntary cross-sector governance guidance."
+        },
+        {
+          "label": "NIST AI 600-1 generative AI risk profile",
+          "href": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=958388",
+          "note": "July 2024, §2.2 on confabulation and §2.4 on data privacy. Cross-sector voluntary framework."
+        }
+      ]
+    },
+    {
+      "id": "education-cash-flow",
+      "title": "Education and paid training resources",
+      "links": [
+        {
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "label": "Federal Student Aid: comparing net costs",
+          "note": "Aid offers and out-of-pocket costs."
+        },
+        {
+          "href": "https://www.apprenticeship.gov/educators/apprenticeship-for-young-people",
+          "label": "U.S. Labor Department registered apprenticeship",
+          "note": "Paid training, where an actual sponsor and relevant role exist."
+        }
+      ]
+    }
+  ]
+}

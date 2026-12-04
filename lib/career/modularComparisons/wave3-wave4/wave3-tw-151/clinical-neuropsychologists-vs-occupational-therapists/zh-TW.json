@@ -1,0 +1,555 @@
+{
+  "pairId": "clinical-neuropsychologists-vs-occupational-therapists",
+  "locale": "zh-TW",
+  "title": "神經心理專長臨床心理師 vs 職能治療師：返家交接時，你要釐清認知變化，還是找日常活動遇到的障礙？",
+  "description": "以臺灣出院團隊紙面案例，對照神經心理專長臨床心理師與職能治療師的功能評估、照會與薪資。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "出院交件包裡，護理轉述當事人請重述行程，家屬另記在練習環境找不到置物櫃，指路後找到。神經心理專長臨床心理師關心認知線索要怎麼轉為衡鑑問題；職能治療師關心活動表現、提示和環境要怎麼留在出院支持。想分析認知、行為和衡鑑限制，先看神經心理；想理解人、日常活動與環境的互動，先看職能治療。這兩筆合成回報沒有診斷，也不能代替醫師或團隊照會。",
+    "roleA": {
+      "badgeTitle": "神經心理專長臨床心理師",
+      "riasecLabel": "何倫 ISC",
+      "aliases": "神經心理方向臨床心理師、臨床神經心理工作者、臨床心理師。神經心理是專長方向。",
+      "keywords": "神經心理衡鑑、執行功能、病史、認知報告"
+    },
+    "roleB": {
+      "badgeTitle": "職能治療師",
+      "riasecLabel": "何倫 SIR",
+      "aliases": "職能治療師、出院準備職能治療師或 OT。職能治療生另有其身分。",
+      "keywords": "活動分析、日常生活功能、環境、照會"
+    },
+    "interviewBoundaryTitle": "請雇主指出一項需要獨立完成的工作",
+    "interviewBoundaryQuestions": [
+      "職缺要做認知衡鑑、報告解釋或跨科照會？臨床督導與轉介責任如何安排？",
+      "職能治療師需要做出院準備、日常生活活動評估或其他專長？誰核適用照會與團隊回覆？"
+    ],
+    "riasecBoundaryNote": "何倫 ISC 和 SIR 都含研究和對人活動。任用須看執業、培訓與醫療分工，再辨自己喜歡的工作日。"
+  },
+  "topology": {
+    "title": "一份返家資料分成認知與活動",
+    "summary": "先了解誰說、何時、在哪種情境，再把資料分別交給可受理的專業。認知與活動能在正式團隊討論相遇，個人僅按授權讀附件。",
+    "ariaLabel": "同一 D4 出院交件包中，認知和活動附件分別交專業窗口。",
+    "leftZoneTitle": "認知軌｜讓問題能被查證",
+    "leftSteps": [
+      {
+        "title": "辨識轉介時點",
+        "detail": "將護理所轉述的內容、時間及待核來源依原話記錄。"
+      },
+      {
+        "title": "分清觀察與衡鑑",
+        "detail": "觀察可能反映多種情境。正式評估及解釋由臨床心理師按職責進行。"
+      },
+      {
+        "title": "交出報告或待確認事項",
+        "detail": "列可支持、缺資料及需問的轉介問題，交團隊依制度整合。"
+      }
+    ],
+    "centerZoneTitle": "同一返家交接 D4",
+    "upperBridge": {
+      "title": "只看獲准資料",
+      "line1": "認知附件區分直接與間接來源。",
+      "line2": "活動附件區分練習環境及實際住家。"
+    },
+    "lowerBridge": {
+      "title": "回到各自審查",
+      "line1": "認知端依醫療轉介。",
+      "line2": "職能端核醫師診斷、照會或醫囑。"
+    },
+    "rightZoneTitle": "活動軌｜確認活動與環境",
+    "rightSteps": [
+      {
+        "title": "描寫看得見的活動",
+        "detail": "留當事人在哪、要做什麼、有無經提示及變化。"
+      },
+      {
+        "title": "問環境條件和習慣",
+        "detail": "將練習場所與真正住家分開。待核資料只能先列在交接。"
+      },
+      {
+        "title": "交職能窗口與團隊",
+        "detail": "就受理、照會及出院條件按授權留資料，實際評估及建議由合格職能治療師。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "要做衡鑑解釋，還是活動與環境評估？",
+    "summary": "在同一份出院資料裡，兩條路都需要觀察與紀錄。實務上的成果、現場和專業權責不相同。",
+    "roleAColumn": "神經心理專長臨床心理師",
+    "roleBColumn": "職能治療師",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "核心成果",
+        "roleA": "可追的神經心理衡鑑、認知與行為背景、適用限度及報告。臨床團隊查這些原證協助之後的討論。",
+        "roleB": "可追到活動步驟、提示和環境的功能記錄，以及依法分工做的活動支持或出院建議。核心是生活中的任務。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "主要場域",
+        "roleA": "醫院神經、記憶、復健或其他臨床團隊。依該院臨床心理需求和神經心理專長聘用。",
+        "roleB": "醫療機構復健科、職能治療所或相關認可場域。據職缺可能有兒童、成人、作業及居家相關服務。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "一線工具",
+        "roleA": "轉介、照會、病史、專業衡鑑工具、行為觀察及統整報告。在合適場域由受訓者處理，原題未在此頁展示。",
+        "roleB": "日常生活功能評估紀錄、活動分析表、環境背景、輔具或團隊交接紀錄。實際使用須按專業及機構要求。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "真實工作代價",
+        "roleA": "需要和受服務者、家屬及團隊核背景，尚要保留準備與寫報告時間。若不願做長段讀寫及複核，先問報告量。",
+        "roleB": "需要長時間觀察活動、體力配合或準備場域，並寫紀錄及溝通。若職缺包括交通、跨點與個案量，要核工時。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "誰能判定",
+        "roleA": "依法執業的臨床心理師負責自己的衡鑑及報告，醫師與團隊按專業職責理解；神經心理不是另一張國家執照。",
+        "roleB": "職能治療師依法執行，醫療場域按醫師開具之診斷、照會或醫囑，法定非疾病治療例外另核。不能從紙卡推輔具結果。",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "入行條件",
+        "roleA": "查臨床心理主修、學位、實習、國考及心理師證書，再核所在地執登領照、臨床心理師公會會籍和院內專長。",
+        "roleB": "查職能治療相關學歷、實習及專技考試，及格領證、執登執照及公會。場域職能另核。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "交付節奏",
+        "roleA": "衡鑑前核轉介與資料，衡鑑後解釋結果、寫報告和與醫療端回饋。可有不同門診或研究時段。",
+        "roleB": "日常活動、環境及出院狀態有不同時點。可能要和家屬、其他復健專業、照護資源協調。",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "可延伸責任",
+        "roleA": "從接受督導、完成衡鑑報告，逐步發展臨床神經心理專長或某類族群的服務。",
+        "roleB": "從基礎活動及功能工作到不同病房、社區或居家服務。若以出院為主，要能處理跨場域及資源。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "同一份出院交接，兩則觀察不能互代",
+    "summary": "D4 有認知與活動兩份獲准附件。兩則從不同來源而來，情境、提示及時間不同。",
+    "triggerLabel": "收件情境：",
+    "triggerBody": "九時護理轉述請重述出院行程；十四時家屬說於練習環境找不到置物櫃，指路後找到。正式衡鑑、實際居家格局和醫師照會未附。",
+    "triggerCaveat": "兩職各依授權讀本軌。紙面交接不推認知診斷、職能評估結果或居家安全決定。",
+    "rows": [
+      {
+        "stage": "認知附件",
+        "roleLabel": "神經心理專長臨床心理師",
+        "tone": "roleA",
+        "verifiedFacts": "九時由護理轉述，當事人請重述出院行程。",
+        "openGaps": "缺正式衡鑑與其他場景。",
+        "actionAndApproval": "留原話與來源，請醫療轉介窗口確定評估目的及可分享範圍。"
+      },
+      {
+        "stage": "活動附件",
+        "roleLabel": "職能治療師",
+        "tone": "roleB",
+        "verifiedFacts": "十四時家屬紀錄練習環境原活動及指路後找到櫃子。",
+        "openGaps": "真實住家格局、正式照會未提供。",
+        "actionAndApproval": "按院方流程交職能窗口，問醫師文件及環境，未核不發布行動或器材建議。"
+      },
+      {
+        "stage": "團隊交接",
+        "roleLabel": "授權出院團隊",
+        "tone": "roleB",
+        "verifiedFacts": "兩份附件來源與用途可查。",
+        "openGaps": "正式評估、照會和原環境仍待核。",
+        "actionAndApproval": "各記知悉時間和下一步責任，按授權提供必要摘要；不把一軌推論交給另一軌使用。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交接完成的基本條件",
+    "recoveryAcceptanceCriteria": "知悉時刻、來源與取得了哪種資料可逆查。後續核可、何時補件、兩位窗口各有明確欄位。",
+    "defenseLayerNote": "只做匿名紙面活動，不使用任何量表題目、臨床紀錄或評估操作。"
+  },
+  "payAndCerts": {
+    "title": "同一產業可看兩個職類背景，實際聘用仍各核",
+    "summary": "社工師、心理專業是寬職類；職能治療師有單列，但不分專長、醫院職級或班別。",
+    "salaryHeading": "全體及醫療社會服務業薪資背景",
+    "salaryBody": "勞動部 114 年調查表 3 工業及服務業全體「社工師、心理專業人員」114 年 7 月經常性薪資新臺幣 45,737 元，113 年全年薪資所得 64.9 萬元；同表職能治療師是 47,733 元及 65.7 萬元。表 18 醫療保健及社會工作服務業總計分別是 45,716 元、64.8 萬元及 47,733 元、65.7 萬元。月指 114 年 7 月底在職，年指 113 年全年均在職，均限全時受僱。排除政府機關、小學以上各級公私立學校、兼職與自營等；校聘、政府職及自營或接案另核。神經心理專長無單列，不可由合組相減推個別職名薪差。\n\n院方可依職級、經驗、聘期和院內給付制度給薪。神經心理工作要問衡鑑、書寫、會議及督導的負擔，職能要問排案、出院準備與交通。是否有跨科支援、夜間、約聘績效等，拿書面查是否保證。\n\n比較同城同雇用形式時，先列保底給付和續聘條件。再把跨點、報告、跨專業會議、臨時個案、準備或交通列入有效工時。薪資另問職等及調薪週期，工作部分有研究或院外服務也要分列。",
+    "certs": [
+      {
+        "name": "臨床心理師及神經心理專長",
+        "officialScope": "心理師法有臨床與諮商類別。神經心理專長依臨床任用與訓練累積。",
+        "workplaceBoundary": "依核准場域、法定業務及團隊權限做衡鑑和報告。心理師法第 13 條所列特定心理諮商及治療另依法核醫師文件。",
+        "verificationTips": "核對專技考試、臨床心理師證書、所在地執登領照與臨床心理師公會會籍。再問臨床神經心理的督導、衡鑑與報告分工。",
+        "officialLinks": [
+          {
+            "label": "心理師法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020098"
+          },
+          {
+            "label": "心理師專技考試規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=R0040037"
+          },
+          {
+            "label": "臺大神經心理專長臨床心理師院例",
+            "href": "https://www.ntuh.gov.tw/ccnb/Vcard.action?q_itemCode=1338&q_type=A08"
+          },
+          {
+            "label": "醫事人員執業登記及繼續教育辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020181"
+          }
+        ]
+      },
+      {
+        "name": "職能治療師證照及醫師文件",
+        "officialScope": "依法國考、領證、向所在地主管機關辦執業登記領照，依法加入公會。",
+        "workplaceBoundary": "職能治療師法第 12 條規範業務，依醫師開具之診斷、照會或醫囑。非以疾病治療為目的者有法定例外，實際按個案情境與規範。",
+        "verificationTips": "看任用職缺對應年齡、病房、出院或社區工作，確認醫師照會、督導、紀錄和權限。",
+        "officialLinks": [
+          {
+            "label": "職能治療師法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020039"
+          },
+          {
+            "label": "醫事人員執業登記及繼續教育辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020181"
+          },
+          {
+            "label": "臺大職能治療出院與居家環境",
+            "href": "https://www.ntuh.gov.tw/PMR-OT/Fpage.action?fid=3879"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談用兩個工作日還原聘用",
+    "interviewChecklistQuestions": [
+      {
+        "label": "固定保障",
+        "question": "本薪、保證月數和臨時支援給付如何寫？"
+      },
+      {
+        "label": "專業責任",
+        "question": "哪種報告或活動評估可獨立交，如何決定職級及調薪？"
+      },
+      {
+        "label": "別漏算的工時",
+        "question": "報告、跨科、出院準備及團隊討論各給多少時間？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "想做的不是職稱，是哪類問題",
+    "summary": "想像每天有一半時間在報告、活動或跨組協調，帶實際職缺確認。",
+    "skillsHeading": "技能｜兩圈選你想交的工作物",
+    "skillsOptions": [
+      {
+        "id": "history",
+        "track": "roleA",
+        "label": "整理認知來源與未知",
+        "summary": "分當事人和家屬、護理、醫師，說明背景改變。",
+        "interviewQuestions": [
+          "衡鑑前誰整理和查轉介？"
+        ]
+      },
+      {
+        "id": "report",
+        "track": "roleA",
+        "label": "把衡鑑與解釋分開",
+        "summary": "整理哪些可支持、哪些欠資料，並寫給適當受眾。",
+        "interviewQuestions": [
+          "有什麼報告的督導或確認？"
+        ]
+      },
+      {
+        "id": "activity",
+        "track": "roleB",
+        "label": "記活動與環境",
+        "summary": "寫做哪一步、是否有提示，分練習場所與住家。",
+        "interviewQuestions": [
+          "有沒有機會完整跟一次出院評估？"
+        ]
+      },
+      {
+        "id": "handover",
+        "track": "roleB",
+        "label": "交下一位能接的功能背景",
+        "summary": "與出院團隊分工確認環境與家庭資源。",
+        "interviewQuestions": [
+          "誰接醫師文件及整理實際環境資料？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜自己願意承擔的工作日",
+    "conditionsOptions": [
+      {
+        "id": "writing",
+        "track": "roleA",
+        "label": "有耐心長時間讀寫報告",
+        "summary": "會核多份紀錄並來回改，起點和結論可能相隔。",
+        "interviewQuestions": [
+          "報告和直接服務怎麼排？"
+        ]
+      },
+      {
+        "id": "team",
+        "track": "roleA",
+        "label": "願意參與多科討論",
+        "summary": "院內不同專業對同一資料有不同工作問題。",
+        "interviewQuestions": [
+          "遇難例可跟誰複核？"
+        ]
+      },
+      {
+        "id": "space",
+        "track": "roleB",
+        "label": "願意在活動與場域間切換",
+        "summary": "要看情境、身體使用和溝通，而不僅是原文件。",
+        "interviewQuestions": [
+          "職缺是否跨居家與院內？"
+        ]
+      },
+      {
+        "id": "care",
+        "track": "roleB",
+        "label": "能面對照顧期程緊張",
+        "summary": "出院和回診日期變，應守醫療文件及授權。",
+        "interviewQuestions": [
+          "場地資源、督導與急件如何安排？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "用可公開工作範例核下一輪複核人。",
+      "初任需要完成什麼訓練，工時如何計？"
+    ],
+    "crossTrackNote": "興趣可重疊，研究所或國考、實習及職涯選擇仍按不同類別與專長。",
+    "offlinePrintHint": "用兩色標記本軌的來源及待核資訊。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜寫認知轉介便條或活動交接便條",
+    "summary": "任選一軌。使用同一 D4 合成出院交件包，只讀自己授權的附件。臺大兩份公開頁僅供辨識服務分工。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "臺大神經心理專長臨床心理師院例",
+        "href": "https://www.ntuh.gov.tw/ccnb/Vcard.action?q_itemCode=1338&q_type=A08"
+      },
+      {
+        "label": "臺大職能治療出院與居家環境",
+        "href": "https://www.ntuh.gov.tw/PMR-OT/Fpage.action?fid=3879"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "臺大院例分神經心理與居家活動。以下合成紙面只練交接。\n\nD4 認知附件：九時護理轉述當事人請重述出院行程。活動附件：十四時家屬說在練習環境找不到置物櫃，指路後找到。\n\n兩軌只讀獲准附件，正式衡鑑、實際住家格局和醫師照會未附。認知交醫療轉介窗口；活動交院方職能窗口查醫師文件。",
+    "taskA": {
+      "title": "認知軌｜交轉介資料",
+      "instruction": "保留九時、來源和回報，指出尚不能判什麼、下一位誰核。"
+    },
+    "taskB": {
+      "title": "活動軌｜交出院資料",
+      "instruction": "保留十四時、來源、活動及提示。寫環境未知、照會及權責。"
+    },
+    "rubricTitle": "展開評分與兩軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，兩個共用點加本軌兩點，寫完再展開樣答。",
+    "rubricItems": [
+      "共用：標 D4 與本軌時間來源，保留原件。",
+      "共用：只讀獲准的附件，不更新未確認的專業結論。",
+      "A軌：九時護理轉述請重述行程，正式衡鑑未附。",
+      "A軌：交醫療轉介窗口核原因、目的或可讀範圍，不作診斷。",
+      "B軌：十四時家屬說練習場所找不到櫃子，提示後找到，住家未知。",
+      "B軌：職能窗口查醫師文件，不提出臨床或輔具決定。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "D4 只讀獲准的認知附件。九時護理轉述當事人請重述出院行程，保留原話及來源。正式衡鑑未附，這次回報不能推診斷或其他情境表現。交醫療轉介窗口核所需目的、可查或可分享資料。核可前不更新未確認的結果，並留回覆與查證時點。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "D4 只接獲准的活動附件。十四時家屬說練習環境找不到置物櫃，指路後找到，原紀錄照留。真實住家格局未給，醫師照會也未附。交院方職能窗口核醫師文件與可用資料，先不提出輔具或臨床決定，只記本次活動、條件和後續待查。"
+  },
+  "tools": {
+    "title": "用興趣、工作日與任用條件決定下一步",
+    "summary": "差異最容易從自己願意交的一份報告或活動紀錄開始。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "了解認知及活動興趣",
+        "description": "看六個興趣向度與研究、協作、實作。",
+        "purposeHint": "先找方向。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "對照工作方式",
+        "description": "想日常是大量長報告或陪同活動。",
+        "purposeHint": "已知兩種工作。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "再比一個復健職",
+        "description": "把相鄰專業的交付與制度並列。",
+        "purposeHint": "有其他候選。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "記下行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "整理要查的督導",
+        "description": "記研究所、資格、院內訓練或職缺問題。",
+        "purposeHint": "下一步求職或選科。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "神經心理專長臨床心理師職業檔案",
+        "href": "/zh-TW/career/jobs/clinical-neuropsychologists"
+      },
+      {
+        "label": "職能治療師職業檔案",
+        "href": "/zh-TW/career/jobs/occupational-therapists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "認知衡鑑和日常生活活動評估有何不同？",
+      "answer": "前者了解認知、行為等功能及解讀範圍；後者關心在特定任務和環境下如何表現。兩者可共同支持團隊，但各有來源和工作成果。"
+    },
+    {
+      "id": "faq-2",
+      "question": "神經心理專長是不是職能治療師的另一種證照？",
+      "answer": "兩個法定體系不同。神經心理是臨床心理師的臨床專長，職能治療師另依其法領證及執業。興趣相近不能取代訓練與實習。"
+    },
+    {
+      "id": "faq-3",
+      "question": "職能治療都需要醫師文件嗎？",
+      "answer": "第 12 條規範依醫師開具之診斷、照會或醫囑；非以疾病治療為目的有例外。本頁為院內出院場景，仍按醫師文件和各院流程。"
+    },
+    {
+      "id": "faq-4",
+      "question": "怎麼比同城兩份聘書的薪水、定級與任務？",
+      "answer": "先拆保底本薪、保障月數、固定津貼及浮動獎金。問正式報告、活動評估、出院協作如何認列職級和調薪。讀去識別交付辨只安排或登錄，還是能完成評估及覆核。用同城同雇用的有效工時比較，包含報告、輪班、通勤與等候。"
+    },
+    {
+      "id": "faq-5",
+      "question": "出院團隊何時知道真正住家安全？",
+      "answer": "要按當事人、家屬、實際環境及正式權限取得適合資料。題面只有練習環境的回報，不能延伸到判定住家或器材需求。"
+    },
+    {
+      "id": "faq-6",
+      "question": "2026 年可以請 AI 草擬臨床交接嗎？",
+      "answer": "機構允許時，可用合成材料試格式和欄位。臨床心理師仍核觀察及衡鑑來源，職能治療師核活動與環境資料和醫師文件；不要把醫療及個人資料傳給未授權工具。"
+    },
+    {
+      "id": "faq-7",
+      "question": "見習可以帶家屬資料當作品嗎？",
+      "answer": "只有依法、依機構與當事人同意並在核准用途內才可處理。面試作品可使用合成題卡說明分工，避免揭露實際病情、家中資訊與個案紀錄。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "salary",
+      "title": "臺灣正式全體、醫療社會工作表",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查定義",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "勞動部完整報告表 3 資通及心理職類",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=31"
+        },
+        {
+          "label": "勞動部完整報告表 18 醫療及社會工作",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=164"
+        }
+      ]
+    },
+    {
+      "id": "law",
+      "title": "兩職專技、執業與工作界線",
+      "links": [
+        {
+          "label": "心理師法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020098",
+          "note": "第 1、4 條證書，第 7 條所在地執登領照，第 12 條公會，第 13 條臨床心理師業務。"
+        },
+        {
+          "label": "心理師專技考試規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=R0040037"
+        },
+        {
+          "label": "職能治療師法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020039"
+        },
+        {
+          "label": "醫事人員執業登記及繼續教育辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020181"
+        },
+        {
+          "label": "考試院醫事人員考試規則",
+          "href": "https://law.exam.gov.tw/LawContent.aspx?id=FL016888"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "神經心理與出院服務原頁",
+      "links": [
+        {
+          "label": "臺大神經心理專長臨床心理師院例",
+          "href": "https://www.ntuh.gov.tw/ccnb/Vcard.action?q_itemCode=1338&q_type=A08"
+        },
+        {
+          "label": "臺大醫院臨床心理中心成人精神",
+          "href": "https://www.ntuh.gov.tw/CPC/Fpage.action?fid=1586"
+        },
+        {
+          "label": "臺大神經部記憶門診團隊",
+          "href": "https://www.ntuh.gov.tw/neur/Fpage.action?fid=4200"
+        },
+        {
+          "label": "臺大職能治療出院與居家環境",
+          "href": "https://www.ntuh.gov.tw/PMR-OT/Fpage.action?fid=3879"
+        },
+        {
+          "label": "衛福部二年期臨床心理師訓練指引",
+          "href": "https://www.mohw.gov.tw/dl-90091-77bbd861-3912-40c4-b6af-b32d34bcf80e.html#page=10"
+        },
+        {
+          "label": "衛福部二年期職能治療師訓練指引",
+          "href": "https://www.mohw.gov.tw/dl-90094-c2da3cf5-1c47-428d-b8a3-d689a7dd9d4e.html#page=1"
+        }
+      ]
+    }
+  ]
+}

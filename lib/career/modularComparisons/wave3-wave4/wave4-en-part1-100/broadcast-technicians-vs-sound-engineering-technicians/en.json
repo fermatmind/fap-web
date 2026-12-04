@@ -1,0 +1,588 @@
+{
+  "pairId": "broadcast-technicians-vs-sound-engineering-technicians",
+  "locale": "en",
+  "title": "Broadcast Technicians vs. Sound Engineering Technicians: Deliver a Program or Shape the Sound?",
+  "shortTitle": "Broadcast Technicians vs. Sound Engineering Technicians",
+  "description": "Compare broadcast program delivery with audio recording and mixing work, pay and conditions.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Minutes before a live program, the broadcast technician checks the program feed and its assigned output path. A sound engineering technician listens to the mix and checks the audio equipment assigned to the production. Both may handle microphones, consoles and signals; a single crew member can do both jobs. The useful decision is which output you want to own and how your employer divides the work.\n\nBroadcast technicians operate and maintain equipment for acquiring and transmitting radio or television audio and video. Sound engineering technicians work with sound recording, mixing and reproduction equipment for recordings, performances or other productions. The overlap is real: a broadcast technician can manage audio, and a sound technician can work on a broadcast. Ask what the position delivers, where the signal goes and who reviews the final output rather than treating the occupations as two isolated rooms.\n\nFermatMind's leading six-axis interests are Holland CRI for broadcast technicians and Holland RAC for sound engineering technicians. O*NET's shorter broadcast interest shorthand is CR; it is a separate representation. Interest patterns help you explore tasks, not prove mixing ability, hearing protection adequacy or permission to change a live feed.\n",
+    "roleA": {
+      "badgeTitle": "Broadcast technician",
+      "riasecLabel": "Holland CRI",
+      "aliases": "Broadcast operator, broadcast engineer",
+      "keywords": "Program feed, routing, transmission"
+    },
+    "roleB": {
+      "badgeTitle": "Sound engineering technician",
+      "riasecLabel": "Holland RAC",
+      "aliases": "Sound technician, audio engineer",
+      "keywords": "Recording, mixing, playback"
+    },
+    "interviewBoundaryTitle": "Who owns the audio handoff?",
+    "interviewBoundaryQuestions": [
+      "Who checks the broadcast program output?",
+      "Who reviews the sound mix and approves a change?"
+    ],
+    "riasecBoundaryNote": "Interest rankings do not establish expertise, hearing protection or authority."
+  },
+  "topology": {
+    "title": "From microphone to program output",
+    "summary": "Sound and broadcast responsibilities can meet in one production.",
+    "ariaLabel": "Broadcast and sound engineering workflows",
+    "leftZoneTitle": "Broadcast feed",
+    "leftSteps": [
+      {
+        "title": "Acquire",
+        "detail": "Identify the program source and assigned input."
+      },
+      {
+        "title": "Route",
+        "detail": "Monitor the assigned signal path."
+      },
+      {
+        "title": "Report",
+        "detail": "Document program output and any issue."
+      }
+    ],
+    "centerZoneTitle": "Shared handoff",
+    "upperBridge": {
+      "title": "Evidence",
+      "line1": "Identify source and time.",
+      "line2": "Compare assigned monitoring points."
+    },
+    "lowerBridge": {
+      "title": "Authorization",
+      "line1": "The production lead approves the plan.",
+      "line2": "Assigned staff conduct authorized checks."
+    },
+    "rightZoneTitle": "Sound mix",
+    "rightSteps": [
+      {
+        "title": "Capture",
+        "detail": "Identify microphones and audio sources."
+      },
+      {
+        "title": "Mix",
+        "detail": "Work with the assigned mix or recording."
+      },
+      {
+        "title": "Deliver",
+        "detail": "Monitor the output and report an issue."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "Compare output, tools, working conditions and training.",
+    "roleAColumn": "Broadcast technician",
+    "roleBColumn": "Sound engineering technician",
+    "expandButtonLabel": "Show entry and training, working cost and credentials",
+    "collapseButtonLabel": "Hide entry and training, working cost and credentials",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main object",
+        "roleA": "The program feed, station or event signal path and assigned transmission equipment.",
+        "roleB": "Sound recording, mixing, reproduction and the audio equipment for a production.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Deliverable",
+        "roleA": "A verified program output, technical log or escalation to the broadcast lead.",
+        "roleB": "A monitored mix, recording or audio handoff for review by the production team.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools",
+        "roleA": "Routing, automation, video/audio monitors, meters and station logs.",
+        "roleB": "Mixing consoles, microphones, recorders, audio software and level meters.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Employer and setting",
+        "roleA": "Radio or television broadcasters, studios and live program or event teams.",
+        "roleB": "Recording studios, live events, performing arts and media productions; a broadcast team is also possible.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Shared boundary",
+        "roleA": "May manage audio as part of the assigned broadcast chain; changes follow the station plan.",
+        "roleB": "May support broadcast audio; a sound mix change still needs coordination with the production and broadcast leads.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Entry and training",
+        "roleA": "Employers specify technical preparation, station systems and supervised experience.",
+        "roleB": "Employers specify audio training, practical portfolio work and supervised equipment experience; formal pathways vary.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Working cost",
+        "roleA": "Live deadlines, shifts, on-air interruptions and callouts can shape work.",
+        "roleB": "Irregular events, setup and teardown, freelance income and sound exposure may affect the work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Credentials",
+        "roleA": "FCC rules and electrical credentials depend on specific service and duties, not the occupation title alone.",
+        "roleB": "Audio training, hearing safety procedures and any regulated electrical duties answer different questions.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One audio complaint, two handoffs",
+    "summary": "Imagine an invented broadcast reports that a presenter is difficult to hear. The sound technician records which microphone and mix output were affected, the time and what the assigned monitor indicated. The broadcast technician records the program, outgoing feed and assigned monitoring point. A single complaint does not establish whether the issue arose at the microphone, in the mix, on the transport path or at a receiver.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "For this simulation, the production lead approves a short test plan and the designated broadcast and sound staff conduct only authorized checks. During the preapproved test interval, the sound worker documents whether the agreed test signal is present at the assigned mix output; the broadcast worker documents whether it appears at the designated program monitor. Each records the point, time and result. The lead reviews both observations and any unresolved issue before closing the invented record; no successful test is assumed. In this invented test, the agreed signal must be recorded as present at both specified points with no unresolved discrepancy for the lead to sign the simulated test as passed. If either point lacks a confirmed result or the observations conflict, mark it failed or unresolved and escalate to the lead. This is not a finding that an actual program has recovered.",
+    "triggerCaveat": "This complaint and test plan are invented.",
+    "rows": [
+      {
+        "stage": "Program output",
+        "roleLabel": "Broadcast technician",
+        "tone": "roleA",
+        "verifiedFacts": "The invented report says a presenter is difficult to hear.",
+        "openGaps": "The source and cause are not established.",
+        "actionAndApproval": "The lead approves a test plan; assigned staff record the designated program monitor observation."
+      },
+      {
+        "stage": "Sound mix",
+        "roleLabel": "Sound engineering technician",
+        "tone": "roleB",
+        "verifiedFacts": "The invented report concerns an audio complaint.",
+        "openGaps": "Microphone, mix and downstream causes are not established.",
+        "actionAndApproval": "Assigned sound staff record the agreed test signal at the mix output; the lead reviews both records."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Review the agreed test",
+    "recoveryAcceptanceCriteria": "The lead preapproves the points and interval. Assigned staff record observations, time and point. The lead may sign the invented test as passed only if the agreed signal is present at both points and no discrepancy remains; otherwise the record stays failed or unresolved and is escalated. No result is assumed. Actual recovery uses the production’s own tests and approval.",
+    "defenseLayerNote": "A real production uses its own technical and safety procedures, access rules and approval chain. This paper case does not authorize a live switch, change a level or identify a fault. Ask how the team communicates between the audio console and broadcast control room, who decides whether to switch sources and how an on-air change is recorded. A production may assign those duties differently depending on staffing and the event."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and work conditions",
+    "summary": "Compare employee wages, actual offers and occupational responsibilities.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 national annual 10th, 25th, median, 75th and 90th percentiles for broadcast technicians are $31,390, $40,320, $59,570, $83,520 and $123,670. For sound engineering technicians the corresponding figures are $37,570, $49,910, $73,130, $100,280 and $137,370. The broadcast 75th percentile is above the sound technician median, showing overlap despite the different medians. These are distributions for different employee groups, not predictions for a particular program, studio or event.\n\nOEWS measures straight-time gross employee wages. It excludes self-employed workers, overtime, shift differentials and employer benefit costs; it therefore does not represent all freelance audio work. Ask a broadcast employer for base rate, paid shifts, callout rules and benefits. Ask an audio employer or client about paid setup and rehearsal, event minimums, overtime, travel and equipment expenses. A high day rate and a salaried job must be compared using actual paid days and costs, not a full year of assumed bookings.\n\nFor a five-year estimate, sum paid months times the assumed gross monthly income for each period, then subtract net tuition, required fees and borrowing costs. This limited pretax earnings-minus-training-cost estimate is not take-home income. Compare taxes, equipment costs, insurance and benefits separately. A paid station trainee and a self-funded audio course can begin earnings at different times; use written offers and realistic booked time rather than assuming either route always pays sooner.",
+    "certs": [
+      {
+        "name": "FCC radio operator requirements",
+        "officialScope": "FCC station authorization, individual commercial radio operator requirements and a sound worker's access to a production console are separate questions. Federal rules address specific radio services and duties; do not assume every person in either job needs the same personal FCC credential. California's electrician certification rules cover certain electrical work for C-10 contractors, while Texas lists conditional exemptions for some maintenance work. Neither state example makes an electrician credential a universal requirement for operating an audio console. Describe the actual electrical work and employer relationship to the relevant agency. California DIR notes that Labor Code section 108(c) does not apply to electrical work connected with installing, operating or maintaining temporary or portable electrical equipment when performed by technicians in the theatrical, motion picture production, television, hotel, exhibition or trade show industries. This is a specific statutory boundary, not a blanket exemption for all audio installations; ask DIR about the actual work and employer.",
+        "workplaceBoundary": "A station license and individual access to an audio console are different questions.",
+        "verificationTips": "Check the exact service and duties with the FCC and employer.",
+        "officialLinks": [
+          {
+            "label": "47 CFR Part 13",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title47-vol1/xhtml/CFR-2025-title47-vol1-part13.html"
+          }
+        ]
+      },
+      {
+        "name": "California electrician certification",
+        "officialScope": "California describes electrician certification for covered work by electricians employed by C-10 electrical contractors; applicability depends on the work and employer relationship. California DIR notes that Labor Code section 108(c) does not apply to electrical work connected with installing, operating or maintaining temporary or portable electrical equipment when performed by technicians in the theatrical, motion picture production, television, hotel, exhibition or trade show industries. This is a specific statutory boundary, not a blanket exemption for all audio installations; ask DIR about the actual work and employer.",
+        "workplaceBoundary": "Operating an audio console does not by itself establish that this credential applies.",
+        "verificationTips": "Describe the actual electrical task to California DIR.",
+        "officialLinks": [
+          {
+            "label": "California electrician FAQ",
+            "href": "https://www.dir.ca.gov/dlse/ECU/ecu_faq.htm"
+          }
+        ]
+      },
+      {
+        "name": "Texas electrician exemptions",
+        "officialScope": "Texas lists conditional electrician-license exemptions, including a maintenance-person exception with restrictions on public work and new construction.",
+        "workplaceBoundary": "Do not infer that the exception covers every audio installation.",
+        "verificationTips": "Check the actual electrical work with Texas TDLR.",
+        "officialLinks": [
+          {
+            "label": "Texas electrician exemptions",
+            "href": "https://www.tdlr.texas.gov/electricians/exemptions.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the actual offers",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Work",
+        "question": "Which program or audio output will the role own?"
+      },
+      {
+        "label": "Schedule",
+        "question": "Are rehearsal, setup, callouts and travel paid?"
+      },
+      {
+        "label": "Conditions",
+        "question": "How does the employer assess and manage occupational noise exposure?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build two desk portfolios",
+    "summary": "Use public sources and paper artifacts. Do not enter a venue, connect to equipment or measure a workplace without permission. Clearly mark invented production records as examples.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Broadcast operations",
+        "badge": "Program feed",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's broadcast technician tasks. Draw a one-page map of program acquisition, routing and transmission; cite two tasks and note one that involves audio."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the OBS Quick Start Guide. Sketch sources, audio mixer, preview and output, then list two questions about how a program feed is checked. Label the drawing a software example, not an approved station procedure."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read 47 CFR Part 13 section 13.5. Make a question sheet about radio service and actual assigned duties before researching a commercial operator credential. Cite the rule and do not assume every broadcast role needs one."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the O*NET task list. Create a blank program audio complaint handoff with program, source, monitor, time, recipient and open question. Check that it requests review instead of instructing a live switch."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Sound engineering",
+        "badge": "Sound mix",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's sound engineering technician tasks. Map recording, mixing and playback, cite two tasks and identify a potential handoff to a broadcast team."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the OBS Audio Mixer guide. Draw a paper signal map that labels an audio source, its mixer control and the output, then write two questions a sound lead would ask before a live change. Do not claim a real mix was performed."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read California's electrician certification FAQ and Texas's electrician exemptions page. Make a two-state question sheet identifying the work, employer relationship and exemption conditions before researching any credential; do not infer that all sound technicians need one."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read OSHA's occupational noise overview and prepare a question list for an employer about assessment, training and responsible personnel. Cite the source and do not use an assumed level to declare a workplace safe."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and conditions",
+    "summary": "For a broadcast role, ask whether the team handles live programs, prerecorded segments, transmitter maintenance or remote events. Learn which program and audio feeds a trainee monitors and how problems are escalated during a show. Ask about nights, weekends, callouts, supervision and responsibility for the final transmission chain. A person can develop deep audio skills in broadcasting, but the exact mix of audio and video depends on the role.\n\nFor a sound engineering role, ask about the production type, how the mix is reviewed, the division between recording and live sound and what a typical paid day includes. A live event can include setup, rehearsal, performance and teardown; a studio role may involve sessions and editing. Ask whether the position is employee or independent work, who supplies equipment and how cancellations and travel are handled. Avoid using an employee wage table as a freelance rate card.\n\nBoth teams benefit from a handoff that identifies the source, output, time, observation and responsible next person. A sound worker may start with the microphone and mix; the broadcast worker may trace the program output through the assigned chain. Neither can diagnose an audience complaint without actual evidence. Compare the tasks you would practice repeatedly, the review you would receive and the working conditions you can confirm in an offer.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Program routing",
+        "summary": "Identify source, monitor and output.",
+        "interviewQuestions": [
+          "Who reviews an on-air feed?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Audio mix",
+        "summary": "Identify source, mixer and output.",
+        "interviewQuestions": [
+          "Who approves a mix change?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Broadcast handoff",
+        "summary": "Record the program and monitoring point.",
+        "interviewQuestions": [
+          "How are on-air incidents escalated?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Sound handoff",
+        "summary": "Record the microphone and mix output.",
+        "interviewQuestions": [
+          "Who reviews a sound complaint?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Live schedule",
+        "summary": "Ask about shifts and callouts.",
+        "interviewQuestions": [
+          "How are callouts paid?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Event schedule",
+        "summary": "Ask about setup, rehearsal and cancellation.",
+        "interviewQuestions": [
+          "Which event hours are paid?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Supervised training",
+        "summary": "Check station equipment and training time.",
+        "interviewQuestions": [
+          "Who supervises live work?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Noise assessment",
+        "summary": "Ask how the employer evaluates exposure.",
+        "interviewQuestions": [
+          "Who conducts the workplace assessment?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews and approves this work?"
+    ],
+    "crossTrackNote": "Interest does not confer system access or replace workplace safety assessment.",
+    "offlinePrintHint": "Bring these questions to an employer conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Read a workplace-noise reference table",
+    "summary": "Choose one track and spend five minutes on this invented exercise.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "OSHA 1910.95 Appendix A, formula I(1) and Table G-16A",
+        "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.95AppA",
+        "note": "Reference durations and the formula are not measurements or proof of workplace safety."
+      }
+    ],
+    "factSummary": "In this invented paper exercise the broadcast technician sends a note to the audio supervisor. No workplace measurement is supplied. The supervisor would approve a real assessment plan; assigned qualified personnel perform authorized measurements. For track B assume only the two stated periods; this does not establish actual exposure or compliance.",
+    "taskA": {
+      "title": "Track A · Prepare a reference note",
+      "instruction": "In Table G-16A, find the reference durations for 90 and 95 A-weighted decibels. Copy both sound levels and durations with units, calculate the 95-dB reference duration minus the 90-dB reference duration, and state the direction. Name the invented note recipient and two pieces of actual workplace information needed before assessing a particular shift. Explain why reference durations do not establish a person's measured exposure."
+    },
+    "taskB": {
+      "title": "Track B · Calculate a hypothetical percentage",
+      "instruction": "Read Appendix A's formula for two periods at different sound levels. For this hypothetical calculation only, assume two hours at 90 dBA and one hour at 95 dBA, and use their Table G-16A reference durations. Compute 100 times the sum of the two time-to-reference ratios. State the result as a hypothetical percentage under these assumptions, not a measurement or compliance verdict. Identify two missing facts for an actual shift and distinguish plan approval from authorized measurement."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Meet the common checks plus the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Cite Appendix A and Table G-16A, identify both sound levels, reference durations and units.",
+      "Common: Give two missing facts required for a real shift assessment.",
+      "Track A: Calculate the reference-duration difference, name the recipient and distinguish it from measured exposure.",
+      "Track B: Show both ratios and assumed percentage, distinguish approval from measurement and avoid a compliance verdict."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "OSHA 1910.95 Appendix A Table G-16A lists a reference duration of eight hours at 90 dBA and four hours at 95 dBA. Four minus eight is minus four hours: the 95-dBA reference is four hours shorter. I would send the note to the invented audio supervisor and request actual time-weighted sound measurements and the duration of each part of the shift. The reference table does not measure an individual's exposure or establish that a workplace is safe.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "OSHA Appendix A Table G-16A gives eight hours at 90 dBA and four hours at 95 dBA. Under the stated two-period hypothetical, 100 × (2/8 + 1/4) = 50%. This is a calculated percentage under the assumed levels and durations, not a measured dose or compliance finding. I would request actual A-weighted levels and durations for all shift periods. The supervisor approves a real assessment plan; assigned, qualified personnel conduct authorized measurements."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Broadcast Technicians",
+        "href": "/en/career/jobs/broadcast-technicians"
+      },
+      {
+        "label": "Sound Engineering Technicians",
+        "href": "/en/career/jobs/sound-engineering-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which job has the higher reported median?",
+      "answer": "The May 2025 national median is $59,570 for broadcast technicians and $73,130 for sound engineering technicians. The figures do not predict a particular studio or event offer, and the employee survey does not cover self-employed workers."
+    },
+    {
+      "id": "2",
+      "question": "Do the wage distributions overlap?",
+      "answer": "Yes. The broadcast 75th percentile is $83,520, above the sound technician median of $73,130. Percentiles are distribution points, not guaranteed pay at a specific experience level."
+    },
+    {
+      "id": "3",
+      "question": "Does the survey include freelance bookings or overtime?",
+      "answer": "OEWS excludes self-employed workers, overtime, shift differentials and employer benefit costs. Ask about employment status, paid setup, cancellation terms, booked days, benefits and equipment costs rather than treating the national median as a freelance day rate."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare offers and advancement?",
+      "answer": "In the same area and at a similar level, multiply hourly base by scheduled paid hours or multiply a day rate by confirmed paid days; list rehearsal, overtime, travel, cancellation conditions, equipment expenses and benefits separately. Ask how a broadcast role progresses to supervised routing and signal diagnosis and how an audio role develops recording, mixing and production review skills. If growth matters, ask whether a position only copies logs or carries cases without access to supervised core work. Routine documentation matters too; these questions do not establish a wage ceiling. Ask whether the employer counts depth of responsibility, equipment qualifications and demonstrated skills in job grades, raises and any bonus formula; request the actual criteria and review timing rather than assuming a credential causes a raise."
+    },
+    {
+      "id": "5",
+      "question": "How do courses and paid training affect five-year cash flow?",
+      "answer": "Sum paid months times assumed gross monthly earnings for each period, then subtract net tuition, required fees and borrowing costs. Compare tax, insurance, equipment and benefits separately. Use a real course price, grants, written training terms and realistic paid days rather than assuming a full calendar of freelance work."
+    },
+    {
+      "id": "6",
+      "question": "Does either title always require an FCC or electrician credential?",
+      "answer": "No universal conclusion follows from the title. FCC rules apply to specified radio services and duties, while California and Texas rules address particular electrical work and employer arrangements. A vendor certificate, a state credential and access to a venue's system serve different purposes; ask the agency and employer about the assignment. California DIR notes that Labor Code section 108(c) does not apply to electrical work connected with installing, operating or maintaining temporary or portable electrical equipment when performed by technicians in the theatrical, motion picture production, television, hotel, exhibition or trade show industries. This is a specific statutory boundary, not a blanket exemption for all audio installations; ask DIR about the actual work and employer."
+    },
+    {
+      "id": "7",
+      "question": "Can AI do this work in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A worker could use it on an approved public guide; this example does not establish that any employer uses the product. A summary can misidentify a source or confuse an example with a real sound measurement. Verify information and protect production data. Generated text does not replace qualified staff, a workplace assessment or the lead's approval for a live change."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET broadcast technicians",
+          "href": "https://www.onetonline.org/link/details/27-4012.00"
+        },
+        {
+          "label": "Broadcast wages",
+          "href": "https://www.onetonline.org/link/localwages/27-4012.00"
+        },
+        {
+          "label": "O*NET sound engineering technicians",
+          "href": "https://www.onetonline.org/link/details/27-4014.00"
+        },
+        {
+          "label": "Sound engineering wages",
+          "href": "https://www.onetonline.org/link/localwages/27-4014.00"
+        },
+        {
+          "label": "BLS wage technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS broadcast and sound outlook",
+          "href": "https://www.bls.gov/ooh/media-and-communication/broadcast-and-sound-engineering-technicians.htm"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Audio, occupational noise and credentials",
+      "links": [
+        {
+          "label": "OSHA Appendix A and Table G-16A",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.95AppA"
+        },
+        {
+          "label": "OSHA occupational noise exposure",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.95"
+        },
+        {
+          "label": "OBS Quick Start Guide",
+          "href": "https://obsproject.com/kb/quick-start-guide"
+        },
+        {
+          "label": "OBS Audio Mixer Guide",
+          "href": "https://obsproject.com/kb/audio-mixer-guide"
+        },
+        {
+          "label": "2025 47 CFR Part 13",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title47-vol1/xhtml/CFR-2025-title47-vol1-part13.html"
+        },
+        {
+          "label": "California electrician FAQ",
+          "href": "https://www.dir.ca.gov/dlse/ECU/ecu_faq.htm"
+        },
+        {
+          "label": "Texas electrician exemptions",
+          "href": "https://www.tdlr.texas.gov/electricians/exemptions.htm"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,658 @@
+{
+  "pairId": "information-security-analysts-vs-security-managers",
+  "locale": "en",
+  "title": "Information Security Analyst vs. Security Manager: Protecting Systems or a Site?",
+  "shortTitle": "Information Security Analyst vs. Security Manager",
+  "description": "Compare cybersecurity analysis and physical security management, pay, entry routes and a safe five-minute handoff exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "The visitor lookup screen has stopped working as guests arrive. An information security analyst examines what is known about the system and communicates the evidence; a physical security manager coordinates the site's response to the disrupted entry process. Both help protect an organization, but the everyday objects and decisions differ. This comparison uses O*NET's Information Security Analysts (15-1212.00) and Security Managers (11-3013.01). The second occupation concerns protection of people and property and coordination of security operations. It is not a synonym for a cybersecurity manager. A job posting may use the same title differently: read the duties, who supervises the role and whether the work concerns networks, physical premises, or both. FermatMind's interest-vector badges are Holland CIR for the analyst and Holland ECI for the security manager. They describe interests for exploration, not competence or eligibility.",
+    "roleA": {
+      "badgeTitle": "Information Security Analyst",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Information security analyst, information security engineer",
+      "keywords": "Systems, incident analysis, security controls, evidence"
+    },
+    "roleB": {
+      "badgeTitle": "Physical Security Manager",
+      "riasecLabel": "Holland ECI",
+      "aliases": "Physical security manager, corporate security manager",
+      "keywords": "People, premises, site security, emergency planning"
+    },
+    "interviewBoundaryTitle": "What would I own?",
+    "interviewBoundaryQuestions": [
+      "Would I investigate system alerts or coordinate physical security and personnel?",
+      "Who approves a technical change, a reception fallback and a return to normal operations?"
+    ],
+    "riasecBoundaryNote": "The Holland badges rank the top three dimensions of the six-axis FermatMind interest vectors. Interests are prompts for exploration, not a measure of ability, hiring suitability or authority."
+  },
+  "topology": {
+    "title": "One outage, two work cycles",
+    "summary": "In this simulated service outage, a technical owner and a site lead each have a distinct check before normal reception returns.",
+    "ariaLabel": "A system status update and site response converge on a separately verified return to reception.",
+    "leftZoneTitle": "Analyst: system status",
+    "leftSteps": [
+      {
+        "title": "Identify the service",
+        "detail": "Name the unavailable service, its owner and the known operational effect."
+      },
+      {
+        "title": "Separate evidence from uncertainty",
+        "detail": "Report what is known and unknown; an outage alone does not establish data exposure."
+      },
+      {
+        "title": "Confirm the handoff",
+        "detail": "The technical owner verifies recovery and informs the site lead."
+      }
+    ],
+    "centerZoneTitle": "Visitor service outage",
+    "upperBridge": {
+      "title": "Analyst to site",
+      "line1": "Known status",
+      "line2": "Unknown cause"
+    },
+    "lowerBridge": {
+      "title": "Site to analyst",
+      "line1": "Reception impact",
+      "line2": "Readiness check"
+    },
+    "rightZoneTitle": "Security manager: site response",
+    "rightSteps": [
+      {
+        "title": "Assess reception impact",
+        "detail": "Consider people, staffing and safe access while lookup is unavailable."
+      },
+      {
+        "title": "Propose a site response",
+        "detail": "Escalate the shortfall and follow the site lead’s approved process."
+      },
+      {
+        "title": "Confirm readiness",
+        "detail": "Check reception readiness separately and obtain the site lead’s approval before returning."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare systems work with site protection",
+    "summary": "The work products, settings and authority differ even when both roles participate in an incident.",
+    "roleAColumn": "Information Security Analyst",
+    "roleBColumn": "Physical Security Manager",
+    "expandButtonLabel": "Show 3 more dimensions: Tools, Entry and Authority",
+    "collapseButtonLabel": "Hide 3 extra dimensions",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core deliverable",
+        "roleA": "An information security analyst may investigate an alert, identify a vulnerability, document the affected asset and recommend a response. The output is not just a green or red dashboard: it needs an evidence trail, the affected system, uncertainty and an action owner. Depending on the role, the analyst may focus on monitoring, incident investigation, risk assessment or improving controls. O*NET and BLS describe work protecting systems and networks; an employer determines actual tools and authority.",
+        "roleB": "A security manager's product can be a staffing plan, a site-security procedure, an incident report, a budget or an assessment of risks to employees, guests and property. O*NET lists planning security activities, emergency planning, investigating security breaches and developing budgets. The manager must coordinate with people who operate entrances and facilities, and communicate a plan that works for the site. Creating a proposal is different from having authority to approve spending, a contract or a change in emergency procedures.",
+        "defaultVisible": true
+      },
+      {
+        "id": "setting",
+        "dimension": "Employers and settings",
+        "roleA": "Analysts can work for technology firms, professional services and financial organizations as well as organizations with their own security teams. Physical-security management can be needed wherever organizations protect people and sites. These employer categories show possible destinations, not a promise that any one employer is hiring or that every role includes all listed duties. Some postings combine technical and site responsibilities; inspect the actual work, required credentials, reporting line and support rather than inferring a hybrid position from its title.",
+        "roleB": "Site security managers coordinate protection of people and property for an organization. Work can include oversight of staff, access and procedures at a facility. Establish the employer’s actual responsibilities, support and authority before assuming the title describes a particular level.",
+        "defaultVisible": true
+      },
+      {
+        "id": "workflow",
+        "dimension": "Work and priorities",
+        "roleA": "Investigate an alert or risk, record what is known and identify an owner for follow-up. A clear technical note helps colleagues understand both evidence and uncertainty. The task mix depends on the opening and team.",
+        "roleB": "Coordinate a security plan, personnel, resources and emergency preparations. An incident may change the immediate priorities, but a plan also needs a way to communicate and review improvements over time.",
+        "defaultVisible": true
+      },
+      {
+        "id": "decisions",
+        "dimension": "Handoffs and decisions",
+        "roleA": "Document system status, evidence and open questions for the technical owner. An outage is not proof of data exposure.",
+        "roleB": "Report reception impact and propose a response to the site lead. Do not assume a job title grants approval or emergency authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and trade-offs",
+        "roleA": "Analysis can involve sustained screen work, interruptions and on-call responsibilities. Ask about schedules, coverage and paid response time.",
+        "roleB": "A site manager may spend time in the facility as well as on reports and coordination. Staff issues, alarm response and decisions affecting visitors can be physically and emotionally demanding. Ask about shift coverage and who takes over when the manager is off duty.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Front-line tools and materials",
+        "roleA": "Firewalls, encryption, security logs and an asset inventory support different tasks. Record the affected service, owner, evidence and uncertainty.",
+        "roleB": "Visitor procedures, access-control plans, staffing records and after-action reports support site operations. Document an issue, an assigned owner and the next action; a plan or tool does not itself authorize changes to doors or security procedures.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and development",
+        "roleA": "BLS describes a bachelor’s degree and related experience as typical for analysts. A paper inventory and incident note can demonstrate learning; actual employers set hiring criteria.",
+        "roleB": "Security managers coordinate security operations and people. Prior operational and supervisory experience can provide examples of shift handoff, planning and communicating decisions. Check each employer’s education, experience and credential requirements; this comparison does not prescribe one universal route.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Credentials and approval",
+        "roleA": "A technical credential can signal knowledge, but does not itself authorize access to another organization’s system.",
+        "roleB": "Company licensing and department registration depend on the regulated activity and state. See the California and Texas examples below; a manager title alone is not a universal personal license.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When visitor lookup fails",
+    "summary": "In this invented house-of-worship scenario, visitor lookup stops before guests arrive.",
+    "triggerLabel": "The issue: ",
+    "triggerBody": "Visitor lookup is unavailable. The cause and whether any data was accessed are unknown. The system owner checks technical recovery and the site lead decides whether normal reception may return.",
+    "triggerCaveat": "This is an invented tabletop; an outage alone does not establish a breach.",
+    "rows": [
+      {
+        "stage": "System status",
+        "roleLabel": "Information Security Analyst",
+        "tone": "roleA",
+        "verifiedFacts": "The service is unavailable in the exercise.",
+        "openGaps": "Cause, data access and recovery are unknown.",
+        "actionAndApproval": "The analyst reports the unavailable service, known evidence and open questions to the technical owner and site lead."
+      },
+      {
+        "stage": "Site impact",
+        "roleLabel": "Physical Security Manager",
+        "tone": "roleB",
+        "verifiedFacts": "Reception cannot use the service.",
+        "openGaps": "The site lead has not approved a return to normal reception.",
+        "actionAndApproval": "The manager reports reception impact, considers safe exits and requests a decision under the site plan."
+      },
+      {
+        "stage": "Return to service",
+        "roleLabel": "System owner and site lead",
+        "tone": "roleA",
+        "verifiedFacts": "The exercise assigns technical verification to the system owner and the return decision to the site lead.",
+        "openGaps": "The technical and reception checks have not yet been confirmed.",
+        "actionAndApproval": "After the checks, the site lead approves return and authorized staff carry it out. Record unresolved issues and an owner."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes the handoff",
+    "recoveryAcceptanceCriteria": "The technical owner verifies service recovery, reception readiness is separately checked and the site lead approves return before authorized staff resume normal operations.",
+    "defenseLayerNote": "CISA’s faith-community guidance is voluntary and does not substitute for the site’s approved emergency plan."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry costs and credentials",
+    "summary": "Compare the occupational wage data with its stated category and then work through the actual offer.",
+    "salaryHeading": "Two wage series, different levels of specificity",
+    "salaryBody": "The available national distributions overlap, but they are not two equally specific occupational wage series. In May 2025 OEWS annual employee estimates, the analyst's 10th, 25th, median, 75th and 90th percentiles were $75,090, $97,810, $129,180, $163,500 and $199,850. O*NET shows the broader Facilities Managers category as its wage source for Security Managers: $64,480, $82,020, $106,660, $138,870 and $176,120. The facilities-manager 90th percentile exceeds the analyst 10th percentile; that overlap is between an exact analyst occupation and a parent-category proxy, not an estimate of the specific security-manager distribution. Both series use the same survey period, geography and annual unit. Their medians cannot be subtracted to assert a pay gap between these two specific roles. State figures also describe the same broad proxy. California's analyst and facilities-manager medians were $138,570 and $118,620; Texas figures were $129,890 and $99,430. They are state employee estimates rather than matched offers, and the parent group includes facilities managers who are not physical-security managers. OEWS estimates describe covered wage and salary employees, using straight-time gross wages; overtime premiums and benefits are excluded. They do not predict an individual starting salary or guarantee annual hours.\n\nAn analyst offer may state base salary or hourly pay, on-call terms, benefits and a contingent bonus. A physical-security manager offer may specify base pay, shift or site responsibilities, benefits and bonus conditions. None is automatic. For an illustrative five-year comparison, assume the analyst path begins with two years completing a degree after prior credits: earned income is $20,000 in each study year, then $55,000, $65,000 and $75,000. Gross earnings total $235,000. Assume $24,000 net tuition after grants, paid from earnings with no borrowing: the remainder is $211,000. In a site-security path, assume five years of paid operations work at $35,000, $40,000, $45,000, $50,000 and $55,000, totaling $225,000, and no tuition or borrowing. The difference is $14,000 in favor of the site path under these invented assumptions. Living costs, taxes, benefits and interest are excluded. Neither path guarantees a degree, job or management role; these amounts are not starting-pay estimates derived from the facilities-manager proxy or OEWS.\n\nFor two offers in the same city and at a comparable level, list guaranteed base and realistic paid hours first. Add separately the value and conditions of overtime, on-call pay, bonus, insurance, retirement, paid leave, travel and training. Check whether the employer's grading and review process recognizes incident ownership, technical depth, staff supervision or budget responsibility. Avoid a role restricted to endlessly copying alerts or logs without learning investigation, or a management title limited to relaying instructions without exposure to staffing, risk assessment or improvement work. Ask what a new employee can actually practice and who reviews their decisions.",
+    "certs": [
+      {
+        "name": "California Private Patrol Operator business license",
+        "officialScope": "California BSIS describes the Private Patrol Operator business license and qualified-manager pathway.",
+        "workplaceBoundary": "This license covers a defined private patrol business and qualified manager pathway. It is not a universal personal license for every security manager.",
+        "verificationTips": "Match the business activity and the assigned role to current BSIS information before applying.",
+        "officialLinks": [
+          {
+            "label": "California BSIS PPO application",
+            "href": "https://www.bsis.ca.gov/forms_pubs/ppo_app.pdf",
+            "note": "Business and qualified-manager application."
+          }
+        ]
+      },
+      {
+        "name": "Texas security company and internal department",
+        "officialScope": "Texas DPS lists a Class B company license for security contractors and a registration pathway for specified internal security departments.",
+        "workplaceBoundary": "Company licensure and internal security department registration concern defined activities and staffing conditions. Neither makes every security manager personally licensed.",
+        "verificationTips": "Check the business model and actual duties with Texas DPS.",
+        "officialLinks": [
+          {
+            "label": "Texas DPS company licenses",
+            "href": "https://www.dps.texas.gov/section/private-security/types-company-and-school-licenses",
+            "note": "Class B includes guard services."
+          },
+          {
+            "label": "Texas internal security",
+            "href": "https://www.dps.texas.gov/section/private-security/private-business-internal-security-registration-requirement",
+            "note": "Specified conditions and third-party boundary."
+          }
+        ]
+      },
+      {
+        "name": "Education and employer-selected credentials",
+        "officialScope": "BLS identifies a bachelor’s degree and related experience as typical for information security analysts.",
+        "workplaceBoundary": "Typical education is not a universal legal requirement; a technical certificate or employer preference does not grant system access or approval authority.",
+        "verificationTips": "Check the actual job description, issuer eligibility and costs.",
+        "officialLinks": [
+          {
+            "label": "BLS analyst outlook",
+            "href": "https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm",
+            "note": "Duties and entry education."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Four offer questions",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Base and hours",
+        "question": "What base pay, paid hours, on-call and overtime terms are guaranteed?"
+      },
+      {
+        "label": "Level",
+        "question": "Which investigation, site or supervisory responsibilities determine the grade?"
+      },
+      {
+        "label": "Learning",
+        "question": "What substantive work can a new hire practice with supervision?"
+      },
+      {
+        "label": "Costs",
+        "question": "Which benefits, travel, study and credential costs apply?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a 30-day paper portfolio",
+    "summary": "Choose one track and use invented assets and events. Work on paper or in a local file. Do not scan a network, access systems, collect visitor information or use passwords. This portfolio is a way to practice explaining decisions, not a professional qualification or a promise of a job. Keep the links, versions, assumptions and dates with each piece so another reader can trace the inputs.",
+    "tracks": [
+      {
+        "id": "analyst",
+        "title": "Information security portfolio",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the NIST CSF 2.0 Small Business Quick-Start Guide. Create a fictional inventory of four assets representing hardware, software, a system and a service. Give each an owner role, purpose, MFA status and business impact if access is lost. Acceptance: all four entries contain each field and use invented data without personal information or credentials."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Using the same NIST guide and your invented inventory, identify two possible interruptions and record an affected asset, a potential impact, an existing assumption and an unanswered question for each. Acceptance: distinguish an observed fact from a hypothetical threat, identify an owner role for follow-up and avoid assigning a probability you cannot support. A peer should be able to trace each entry back to an asset without seeing a real company's systems."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the CISA tabletop after-action template. Create a one-page note for a made-up service interruption, with what is known, what is unknown, the next update owner and the verification required for a proposed recovery. Acceptance: it explicitly distinguishes availability from data exposure and does not claim to have investigated a real incident."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Turn two observations from your tabletop into a small improvement plan with a corrective action, responsible role, target date and a way to confirm completion. Use the CISA AAR/IP columns as an organizing model. Acceptance: each action is tied to an observation; one action may be documentation or training, but neither requires a live system."
+          }
+        ]
+      },
+      {
+        "id": "manager",
+        "title": "Physical security portfolio",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET Security Managers task list. Group six tasks into people, site protection and planning, and explain one output for each group. Acceptance: cite the public task behind each item and distinguish a manager's proposal from a decision that belongs to a designated approver."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read CISA's Physical Security Performance Goals for Faith-Based Communities. Draft a one-page reception procedure for an invented house of worship, identifying who reports a problem and which issues require a site lead's decision. Acceptance: include access to a critical area and emergency egress, state that CISA's guidance is voluntary and tailored to faith communities, and do not include real site vulnerabilities or propose physical modifications."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the O*NET task list and an invented two-shift schedule to produce a handoff table with four duties, a role responsible for each, one open issue and an escalation contact role. Acceptance: the shifts have named role labels rather than personal names, no coverage gap is hidden, and the schedule makes clear that pay and actual staffing requirements are assumptions. Do not contact a real site or collect personal information."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read CISA's AAR/IP template and create two corrective actions following a made-up tabletop. Include an issue, action, responsible role, target date and evidence of completion. Acceptance: actions are distinct and measurable, each has a decision owner and neither asserts that the site has approved it."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Select skills to practice and consider conditions separately. These prompts do not predict competence or hiring.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "evidence",
+        "track": "roleA",
+        "label": "Investigate evidence",
+        "summary": "Separate an observation from an assumption.",
+        "interviewQuestions": [
+          "Who reviews an incident note?"
+        ]
+      },
+      {
+        "id": "inventory",
+        "track": "roleA",
+        "label": "Map an asset",
+        "summary": "Identify the service, owner and impact.",
+        "interviewQuestions": [
+          "What asset information can a new analyst access?"
+        ]
+      },
+      {
+        "id": "staff",
+        "track": "roleB",
+        "label": "Coordinate staff",
+        "summary": "Record duties and an escalation owner.",
+        "interviewQuestions": [
+          "Who approves staffing changes?"
+        ]
+      },
+      {
+        "id": "site",
+        "track": "roleB",
+        "label": "Explain a site plan",
+        "summary": "Link an issue to a proposed action.",
+        "interviewQuestions": [
+          "Who reviews physical-security procedures?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "screen",
+        "track": "roleA",
+        "label": "Sustained screen work",
+        "summary": "Consider focused investigation and documentation.",
+        "interviewQuestions": [
+          "What is the balance of monitoring and investigation?"
+        ]
+      },
+      {
+        "id": "oncall",
+        "track": "roleA",
+        "label": "Incident availability",
+        "summary": "Consider interruptions and on-call obligations.",
+        "interviewQuestions": [
+          "How is on-call work scheduled and paid?"
+        ]
+      },
+      {
+        "id": "premises",
+        "track": "roleB",
+        "label": "On-site responsibility",
+        "summary": "Consider facility walks and incident coordination.",
+        "interviewQuestions": [
+          "How much time is spent at the site?"
+        ]
+      },
+      {
+        "id": "shifts",
+        "track": "roleB",
+        "label": "Staff and shift coverage",
+        "summary": "Consider personnel issues and handoffs.",
+        "interviewQuestions": [
+          "Who covers urgent issues outside my shift?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring a posting and identify its deliverables, approvals and working conditions."
+    ],
+    "crossTrackNote": "Incident communication transfers between settings; technical access and site authority do not transfer automatically.",
+    "offlinePrintHint": "Record each employer’s answers separately."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a five-minute security handoff",
+    "summary": "Choose one track in this invented house-of-worship scenario. Paper only: no system access, personal data or door changes.",
+    "publicLinksHeading": "Public sources: ",
+    "publicLinks": [
+      {
+        "label": "NIST SP 1300 asset inventory",
+        "href": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1300.pdf",
+        "note": "PDF page 4: sample inventory fields."
+      },
+      {
+        "label": "CISA physical-security goals",
+        "href": "https://www.cisa.gov/sites/default/files/2023-12/physical-security-performance-goals-faith-based-communities-508c.pdf",
+        "note": "PDF page 8, printed page 3: critical-room access and emergency escape."
+      }
+    ],
+    "factSummaryHeading": "Exercise facts: ",
+    "factSummary": "An invented visitor lookup service is unavailable. Its use is to look up expected visits; the IT system owner is responsible for it. Whether MFA is required is unknown. The cause and whether any data was accessed are also unknown. \n\nIn this simulation, the site lead approves the paper recommendation; only designated personnel could carry out any approved action. Option 1 props the IT room door open and blocks the emergency exit. Option 2 controls access to the IT room and keeps the exit unlockable for escape. The system owner verifies technical recovery; reception readiness is checked separately; the site lead authorizes return to normal reception. CISA guidance is voluntary and written for faith communities.",
+    "taskA": {
+      "title": "Track A: asset note",
+      "instruction": "Using NIST’s fields, record the service, use, owner and MFA status; identify a follow-up. State the outage and return checks."
+    },
+    "taskB": {
+      "title": "Track B: site recommendation",
+      "instruction": "Choose an option using both CISA measures. Explain why the other fails and who authorizes action. State the outage and return checks."
+    },
+    "rubricTitle": "Check your response",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Meet both shared checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Both: State that lookup is unavailable and that cause and data access are unknown.",
+      "Both: Require the system owner’s recovery verification, a separate reception-readiness check and site-lead authorization before normal reception.",
+      "Track A: Record the service, its official use and IT system owner using the NIST inventory fields.",
+      "Track A: Mark MFA requirement unknown and identify it for follow-up without claiming a breach.",
+      "Track B: Choose option 2, controlling critical-room access and keeping the exit unlockable for escape.",
+      "Track B: Reject option 1 for its two conflicts and identify the site lead as the person authorizing the action."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "The asset is the visitor lookup service; its official use is to look up expected visits, and its owner is the IT system owner. Record the MFA requirement as unknown and ask the owner to confirm it; do not invent an answer. The service is unavailable, while its cause and whether data was accessed remain unknown. I would not call the outage a confirmed breach. Before normal reception returns, the system owner verifies technical recovery, reception readiness is checked separately and the site lead authorizes the return. This is a paper inventory and handoff, not a real investigation.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "I would recommend option 2 to the site lead: control access to the critical IT room while keeping the emergency exit unlockable for escape. Option 1 conflicts with both measures because it props the IT room open and blocks the exit. The site lead must authorize the action; I would not change a door myself. Visitor lookup is unavailable, and its cause and any data access are unknown. Before normal reception resumes, the system owner verifies technical recovery, reception readiness is checked separately and the site lead authorizes the return. This is a paper recommendation.",
+    "showPublicLinkNotes": true
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Choose the tool that answers your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore six interest dimensions and activities to try.",
+        "purposeHint": "Start here if your direction is still open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on activities, work style and conditions.",
+        "purposeHint": "Use this when working conditions are your question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put another pair of career profiles side by side.",
+        "purposeHint": "Use this for an adjacent role on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record actions",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Keep interview questions",
+        "description": "Record duties, conditions and evidence to check.",
+        "purposeHint": "Use this when you are ready to follow up.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Information Security Analyst",
+        "href": "/en/career/jobs/information-security-analysts"
+      },
+      {
+        "label": "Security Manager",
+        "href": "/en/career/jobs/security-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "move",
+      "question": "Can I move from one career to the other?",
+      "answer": "Yes, but treat it as a change of work, not an automatic promotion. Both use incident documentation, risk discussion and coordinated handoffs. An analyst moving toward site management needs evidence of staffing, site procedures and physical-security planning. A site manager moving into analysis needs technical foundations, asset and system knowledge, and evidence of analyzing security information. Build a sample and compare real entry requirements; a title alone does not transfer system access or management authority."
+    },
+    {
+      "id": "identity",
+      "question": "Is the manager job a cybersecurity management job?",
+      "answer": "In this comparison, no. O*NET 11-3013.01 describes security managers whose work includes safeguarding people and property, security operations and emergency planning. A posting titled “security manager” could instead concern information security or combine functions. Read its actual duties and reporting line; if the goal is a cyber leadership career, compare a role explicitly responsible for information systems rather than assuming this occupation means the same thing."
+    },
+    {
+      "id": "education",
+      "question": "Do I need a degree or certificate?",
+      "answer": "A degree is typical for analysts in BLS's occupational description, while individual employers determine their own hiring criteria. For site management, relevant operational and supervisory experience can be important; an actual posting may require a degree, training or credentials. A certificate is a signal only within its issuer's and employer's scope. A state-regulated business or specified security role may have separate legal requirements. Verify the activity and jurisdiction before enrolling or applying."
+    },
+    {
+      "id": "automation",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "Software can sort authorized alerts, maintain an asset inventory or format a draft report; a text tool can assist with wording when its use is authorized. A person must verify source evidence, distinguish uncertainty from fact, protect sensitive information and follow the organization's escalation and approval process. A suggested response does not independently authorize access to a system, a door change or a return to service. No percentage of tasks replaced is established by the sources used here."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare pay and advancement?",
+      "answer": "Start with guaranteed compensation and the work that earns a grade. Salary or hourly base, on-call arrangements, shift terms and conditional bonuses may be specified in an offer, but no extra is automatic. Ask whether the employer evaluates technical investigation, staff supervision, site responsibility or a credential when setting level and reviews. Seek supervised opportunities to own a meaningful deliverable rather than only transcribing an alert or forwarding a schedule. For similar-level local offers, calculate base using realistic paid hours, list contingent payments separately, then compare benefits, leave, commute, travel and study costs. The national facilities-manager proxy cannot tell you the specific pay distribution for security managers."
+    },
+    {
+      "id": "exercise",
+      "question": "What does the five-minute exercise prove?",
+      "answer": "It gives you a small comparison of documenting a system-status handoff and coordinating a physical reception response. The source documents are real, but the incident, arrivals and timing are invented. It is not a test of competence, evidence of an actual breach or an approved emergency plan. Use what interested or frustrated you to select a longer paper project and prepare questions for a real employer."
+    },
+    {
+      "id": "conditions",
+      "question": "What working conditions should I verify?",
+      "answer": "Ask for actual on-call and shift expectations, the location of work, who covers absences and how urgent incidents are escalated. Analysis can involve sustained screen work and interruptions for an investigation. Site management can involve walking a facility, coordinating staff and responding to difficult situations. The amount of each varies with the opening; compare these conditions separately from your interest in the work itself."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupational tasks and wages",
+      "links": [
+        {
+          "label": "O*NET information security analyst",
+          "href": "https://www.onetonline.org/link/summary/15-1212.00",
+          "note": "Tasks and occupation."
+        },
+        {
+          "label": "O*NET security manager",
+          "href": "https://www.onetonline.org/link/summary/11-3013.01",
+          "note": "Physical security management tasks."
+        },
+        {
+          "label": "California analyst wages",
+          "href": "https://www.onetonline.org/link/localwages/15-1212.00?st=CA",
+          "note": "2025 national and state annual percentiles."
+        },
+        {
+          "label": "Texas analyst wages",
+          "href": "https://www.onetonline.org/link/localwages/15-1212.00?st=TX",
+          "note": "2025 annual percentiles."
+        },
+        {
+          "label": "California facilities manager proxy",
+          "href": "https://www.onetonline.org/link/localwages/11-3013.01?st=CA",
+          "note": "2025 parent-category annual percentiles."
+        },
+        {
+          "label": "Texas facilities manager proxy",
+          "href": "https://www.onetonline.org/link/localwages/11-3013.01?st=TX",
+          "note": "2025 parent-category annual percentiles."
+        },
+        {
+          "label": "BLS analyst outlook",
+          "href": "https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm",
+          "note": "Duties, employers and entry."
+        },
+        {
+          "label": "BLS OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Survey scope and wages."
+        },
+        {
+          "label": "BLS percentile wages",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "How to read a percentile and broad occupational distribution."
+        },
+        {
+          "label": "BLS facilities managers",
+          "href": "https://www.bls.gov/ooh/management/administrative-services-managers.htm",
+          "note": "Parent occupation scope."
+        },
+        {
+          "label": "BLS projections and characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Typical entry education and experience."
+        },
+        {
+          "label": "Federal Student Aid",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Net cost, borrowing and working while studying."
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "State business and department requirements",
+      "links": [
+        {
+          "label": "California PPO application",
+          "href": "https://www.bsis.ca.gov/forms_pubs/ppo_app.pdf",
+          "note": "Business and qualified manager."
+        },
+        {
+          "label": "Texas DPS company licenses",
+          "href": "https://www.dps.texas.gov/section/private-security/types-company-and-school-licenses",
+          "note": "Security contractor company types."
+        },
+        {
+          "label": "Texas internal security registration",
+          "href": "https://www.dps.texas.gov/section/private-security/private-business-internal-security-registration-requirement",
+          "note": "Specified internal department conditions."
+        },
+        {
+          "label": "California PPO FAQ",
+          "href": "https://www.bsis.ca.gov/consumers/faqs/ppo.shtml",
+          "note": "PPO eligibility and application."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Public practice materials",
+      "links": [
+        {
+          "label": "NIST small-business guide",
+          "href": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1300.pdf",
+          "note": "Asset inventory and cybersecurity risk."
+        },
+        {
+          "label": "CISA physical-security goals",
+          "href": "https://www.cisa.gov/sites/default/files/2023-12/physical-security-performance-goals-faith-based-communities-508c.pdf",
+          "note": "Voluntary faith-community guidance."
+        },
+        {
+          "label": "CISA AAR/IP template",
+          "href": "https://www.cisa.gov/sites/default/files/publications/8%20-%20CTEP%20AAR-IP%20Template%20%282020%29%20FINAL_508.pdf",
+          "note": "Improvement plan, appendix A."
+        },
+        {
+          "label": "NIST incident response guide",
+          "href": "https://csrc.nist.gov/pubs/sp/800/61/r3/final",
+          "note": "April 2025 revision 3, incident response and recovery."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,605 @@
+{
+  "pairId": "brownfield-redevelopment-specialists-and-site-managers-vs-transportation-engineers",
+  "locale": "en",
+  "title": "Brownfield Redevelopment Specialists vs. Transportation Engineers: Resolve Site Constraints or Design Access?",
+  "shortTitle": "Brownfield Redevelopment Specialists vs. Transportation Engineers",
+  "description": "Compare brownfield site coordination and transportation engineering, wages, training and professional authority.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A redevelopment team needs a road into a former industrial property. One proposed route crosses an area whose investigation is unfinished; another avoids that area but lacks verified turning information. A brownfield specialist records the investigation and access constraints. A transportation engineer evaluates geometry, demand and alternative access arrangements. Neither route is approved simply because it looks shorter on a map.\n\nBrownfield redevelopment specialists and site managers coordinate assessment, cleanup and reuse of properties with actual or suspected contamination. Transportation engineers plan, analyze and design transportation facilities and systems. Both may review maps, schedules and public input, but the brownfield specialist tracks a property's cleanup and reuse pathway while the engineer develops transportation analyses and designs within professional authority. The employer's assigned duties determine how the teams share information.\n\nFermatMind's six-axis interest rankings are Holland CER for the brownfield occupation and Holland RIC for transportation engineers. These patterns can help you choose a work sample to explore. They do not permit entry to a contaminated site, authorize an engineering design or replace professional licensure.\n",
+    "roleA": {
+      "badgeTitle": "Brownfield redevelopment specialist",
+      "riasecLabel": "Holland CER",
+      "aliases": "Brownfield site manager, redevelopment coordinator",
+      "keywords": "Site history, cleanup, reuse"
+    },
+    "roleB": {
+      "badgeTitle": "Transportation engineer",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Roadway engineer, traffic engineer",
+      "keywords": "Transportation design, traffic analysis, access"
+    },
+    "interviewBoundaryTitle": "Who reviews site and access?",
+    "interviewBoundaryQuestions": [
+      "Who verifies the site investigation and access restrictions?",
+      "Who reviews the transportation design and signs documents?"
+    ],
+    "riasecBoundaryNote": "Interest does not authorize site access or professional engineering."
+  },
+  "topology": {
+    "title": "From site constraint to access review",
+    "summary": "Two teams use different evidence to review an access alternative.",
+    "ariaLabel": "Brownfield site and transportation engineering workflows",
+    "leftZoneTitle": "Site coordination",
+    "leftSteps": [
+      {
+        "title": "Collect",
+        "detail": "Assemble site history and investigation status."
+      },
+      {
+        "title": "Identify",
+        "detail": "Record access restrictions and missing review."
+      },
+      {
+        "title": "Hand off",
+        "detail": "Send constraints to the qualified reviewers."
+      }
+    ],
+    "centerZoneTitle": "Shared controls",
+    "upperBridge": {
+      "title": "Evidence",
+      "line1": "Separate verified constraints from open questions.",
+      "line2": "Use project-specific traffic and site information."
+    },
+    "lowerBridge": {
+      "title": "Authority",
+      "line1": "A director approves the paper note.",
+      "line2": "Professional and agency approvals remain separate."
+    },
+    "rightZoneTitle": "Transportation review",
+    "rightSteps": [
+      {
+        "title": "Measure",
+        "detail": "Review local traffic and geometry."
+      },
+      {
+        "title": "Compare",
+        "detail": "Analyze access alternatives under criteria."
+      },
+      {
+        "title": "Review",
+        "detail": "Submit design evidence to qualified reviewers."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "A route alternative needs both site and transportation evidence. The site team may identify access restrictions or an investigation area that cannot yet be treated as cleared. The engineer may compare turning geometry, traffic data and road connections, then mark the unresolved environmental constraint. Ask which team owns the constraint register, who verifies a drawing and who has authority to advance an alternative.",
+    "roleAColumn": "Brownfield specialist",
+    "roleBColumn": "Transportation engineer",
+    "expandButtonLabel": "Show entry and training, working cost and credentials",
+    "collapseButtonLabel": "Hide entry and training, working cost and credentials",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main output",
+        "roleA": "Site history, investigation status, cleanup coordination and redevelopment handoffs.",
+        "roleB": "Transportation plans, traffic analysis, access alternatives and engineering review documents.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Evidence",
+        "roleA": "Prior uses, environmental reports, agency conditions, property access and cleanup plans.",
+        "roleB": "Traffic counts, roadway geometry, design criteria, survey information and site constraints.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools",
+        "roleA": "Site maps, environmental reports, schedules and agency document systems.",
+        "roleB": "CAD or modeling software, traffic datasets, survey drawings and design calculations.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "People",
+        "roleA": "Owners, environmental consultants, regulators, contractors and communities.",
+        "roleB": "Engineers, transportation agencies, surveyors, site teams and affected road users.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Authority",
+        "roleA": "Coordinates site information; qualified professionals and agencies retain technical and regulatory decisions.",
+        "roleB": "Prepares or reviews design work under the appropriate professional supervision and agency approval process.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Entry and training",
+        "roleA": "Ask about supervised environmental records, project coordination and paid field safety training.",
+        "roleB": "Ask about civil engineering education, supervised design experience and the state's engineering licensure path.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Working cost",
+        "roleA": "Office coordination may alternate with site visits, walking and weather exposure; site findings can change the schedule.",
+        "roleB": "Desk-based design and analysis can involve long screen work and review deadlines; some assignments include site visits.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Credentials",
+        "roleA": "Specific cleanup documents can require qualified professional certification and agency review.",
+        "roleB": "State rules govern professional engineering services and specified signed or sealed documents.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A road near an area under investigation",
+    "summary": "In an invented reuse project, route A is shorter but crosses an area whose environmental investigation is incomplete. Route B avoids that area, but the available material does not establish whether there is enough turning space. The site coordinator records the investigation status and asks the qualified environmental team for the next review. The transportation engineer identifies the missing geometry and traffic inputs; neither a short route nor the avoidance of one concern proves a design is feasible.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "Project director Morgan Lee approves a paper comparison and assigns a site coordinator and engineer to prepare their respective notes. Lee may close the invented note only when it records route A's unfinished investigation, route B's unverified turning space, the missing source for each and the next reviewer. A conflicting drawing or missing site record remains open for correction and escalation. No route, field access, traffic-control change, construction or spending is authorized by this exercise.",
+    "triggerCaveat": "This is an invented paper exercise, not a project authorization.",
+    "rows": [
+      {
+        "stage": "Site constraints",
+        "roleLabel": "Brownfield specialist",
+        "tone": "roleA",
+        "verifiedFacts": "The invented route A crosses an area with an incomplete investigation.",
+        "openGaps": "The investigation and clearance status remain unresolved.",
+        "actionAndApproval": "Director Morgan Lee approves the paper comparison and assigns the coordinator."
+      },
+      {
+        "stage": "Access review",
+        "roleLabel": "Transportation engineer",
+        "tone": "roleB",
+        "verifiedFacts": "The invented route B avoids the area under investigation.",
+        "openGaps": "Turning space and local traffic inputs have not been verified.",
+        "actionAndApproval": "Lee approves the note; the assigned engineer identifies review inputs."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Complete or escalate the simulation",
+    "recoveryAcceptanceCriteria": "Project director Morgan Lee approves a paper comparison and assigns a site coordinator and engineer to prepare their respective notes. Lee may close the invented note only when it records route A's unfinished investigation, route B's unverified turning space, the missing source for each and the next reviewer. A conflicting drawing or missing site record remains open for correction and escalation. No route, field access, traffic-control change, construction or spending is authorized by this exercise.",
+    "defenseLayerNote": "A real project needs current property, environmental, survey and traffic evidence as well as review by the responsible professionals and agencies. The FHWA example table below describes an illustrative traffic-monitoring site; it is not a traffic study for either invented route. Do not use a national example to set a lane design, establish that contamination is absent or bypass a site's access restrictions. Community access and safe travel also require project-specific evaluation."
+  },
+  "payAndCerts": {
+    "title": "Pay, licensure and project authority",
+    "summary": "Both wage series cover broader OEWS occupation categories.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "O*NET links brownfield redevelopment specialists to the broader OEWS category Managers, All Other. Its May 2025 annual 10th, 25th, median, 75th and 90th percentiles are $74,300, $102,880, $141,900, $186,300 and $238,270. Transportation engineers are linked to the broader Civil Engineers category, with corresponding figures of $68,240, $79,930, $100,840, $129,680 and $163,220. Neither series isolates the named specialty. The distributions overlap, and the broad manager category includes jobs with different duties and seniority; the medians do not establish an equal-grade local pay gap.\n\nOEWS reports straight-time gross employee wages and excludes self-employed workers, overtime, shift differentials and employer benefit costs. BLS includes certain incentive pay, including production bonuses, while excluding nonproduction bonuses. Ask a site employer about paid field training, travel reimbursement and project ownership. Ask an engineering employer about paid design training, exam support, site travel, review deadlines and how responsibilities change after licensure. Compare any overtime, benefit and bonus terms separately in the actual written offer.\n\nFor a five-year comparison, sum paid months times assumed gross monthly earnings for each period and subtract net tuition, required fees and borrowing costs. This pretax earnings-minus-training-cost estimate is not take-home pay. Compare taxes, benefits, paid experience, transportation and examination costs separately. An environmental project assistant and an engineering student can begin paid work at different times. Use actual program costs, paid training dates and offers rather than assuming a national broad-category median as a starting salary.",
+    "certs": [
+      {
+        "name": "New York professional engineering",
+        "officialScope": "Across the United States, NCEES describes professional engineering licensure in terms of education, engineering experience and examinations; candidates typically take the Fundamentals of Engineering (FE) and Principles and Practice of Engineering (PE) exams. States set their own detailed requirements, timing, supervision and exceptions. A common path combines qualifying education, progressive supervised work and the examinations, but experience supervision and exam order should be checked with the licensing board. New York's Office of the Professions states that use of the professional engineer title or provision of professional engineering services in New York requires licensure except in certain exempt settings. Its practice guidance explains when plans, specifications and reports are signed and sealed, including work prepared under a professional engineer's supervision for filing with public officials. A trainee can contribute under appropriate supervision; a job title by itself is not a seal or a grant of independent engineering authority.",
+        "workplaceBoundary": "A job title alone does not confer a professional seal.",
+        "verificationTips": "Ask the state board and employer about duties and supervision.",
+        "officialLinks": [
+          {
+            "label": "NCEES licensure overview",
+            "href": "https://ncees.org/licensure"
+          },
+          {
+            "label": "Florida Board PE licensure",
+            "href": "https://fbpe.org/licensure/licensure-process/professional-engineers/"
+          },
+          {
+            "label": "New York engineering license requirements",
+            "href": "https://www.op.nysed.gov/professions/engineering/license-requirements"
+          },
+          {
+            "label": "New York professional seals",
+            "href": "https://www.op.nysed.gov/professions/engineering/professional-practice/professional-seals-and-signatures"
+          }
+        ]
+      },
+      {
+        "name": "Florida engineering control certification",
+        "officialScope": "The Florida Board of Professional Engineers describes a state path that includes qualifying engineering education, FE and PE exams, required engineering experience and references, along with its laws and rules study guide. Florida assesses its own requirements, including for applicants licensed elsewhere. Separately, Florida DEP describes a narrower site-cleanup document example: when an engineering control is needed for closure, a professional engineer certification statement is submitted after construction for DEP review. The separate engineering control maintenance plan does not itself require that statement. This does not mean every brownfield coordinator or transportation analyst needs a Florida PE credential. It demonstrates why a team must identify the exact document, professional responsibility and jurisdiction before assigning a signatory.",
+        "workplaceBoundary": "The constructed-control statement differs from the maintenance plan.",
+        "verificationTips": "Ask the employer and state agency about the particular project document.",
+        "officialLinks": [
+          {
+            "label": "Florida Board PE licensure",
+            "href": "https://fbpe.org/licensure/licensure-process/professional-engineers/"
+          },
+          {
+            "label": "Florida DEP contaminated site documents",
+            "href": "https://floridadep.gov/waste/district-business-support/content/documents-and-reports-contaminated-sites"
+          }
+        ]
+      },
+      {
+        "name": "New York Brownfield Cleanup Program",
+        "officialScope": "New York DEC also describes Brownfield Cleanup Program reporting and certification requirements for specified documents. A route drawing, a cleanup report and a policy decision have different review processes. Check the state board, agency and employer for the actual work, supervision, examination and experience requirements. A paper portfolio can explain these boundaries without presenting an unlicensed design as approved.",
+        "workplaceBoundary": "Cleanup documents and route drawings have separate review paths.",
+        "verificationTips": "Ask who prepares and certifies each document.",
+        "officialLinks": [
+          {
+            "label": "New York DEC Brownfield Cleanup Program",
+            "href": "https://dec.ny.gov/environmental-protection/site-cleanup/brownfield-and-state-superfund-programs/brownfield"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare actual responsibilities",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Scope",
+        "question": "Who owns site constraints and transportation assumptions?"
+      },
+      {
+        "label": "Review",
+        "question": "Who signs technical work and approves an alternative?"
+      },
+      {
+        "label": "Training",
+        "question": "What paid field, design or licensure training is available?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build two paper portfolios",
+    "summary": "Use public materials and invented decisions. Do not enter a site, collect traffic data in a roadway, prepare an unreviewed real design or present an exercise as an approval.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Brownfield site coordination",
+        "badge": "Site",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's brownfield redevelopment task list. Map site history, investigation, cleanup review and reuse handoffs; cite two tasks and identify an invented reviewer."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read EPA's Brownfields FAQ on assessment, cleanup and state oversight. Write a one-page handoff distinguishing funding support from the agency process for a real site's cleanup."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read New York DEC's Brownfield Cleanup Program reporting section and Florida DEP's engineering-control certification and maintenance-plan steps. Record one state-specific question about the document and responsible professional for each."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read EPA's Brownfields FAQ on who regulates and enforces assessment and cleanup standards. Create a one-page invented handoff diagram showing site coordinator, state or Tribal oversight, and a qualified technical reviewer; identify the decision each must confirm before an access option advances. Do not mark any route approved."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Transportation engineering",
+        "badge": "Access",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's transportation engineer tasks. Map data, design and review steps; cite two tasks and identify an invented professional reviewer."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read FHWA's 2022 Traffic Monitoring Guide explanation and Table 3-6. Make a glossary for MADTc, AADTc and the monthly factor, noting that a single-site example is not a design for a different location."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read New York's professional engineering license requirements and Florida DEP's engineering-control certification and maintenance-plan steps. Write two questions about supervision and sign-off for the actual document; do not sign a design."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read O*NET's transportation engineer tasks and New York's engineering license requirements. Create a responsibility matrix distinguishing a trainee's contribution, supervising engineer's technical review and agency decision for an invented access alternative. Cite both sources; leave the design unsigned and unapproved."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and conditions",
+    "summary": "Brownfield specialists work across public inventories, private redevelopment and consulting projects. A municipal team may coordinate grant-funded assessments and community meetings. A consulting or owner-side team may track site histories, investigation reports, cleanup milestones and agency submissions. Ask whether a trainee visits sites, how field access and safety are managed, and who signs technical reports. Work can pause when property access, samples or agency review are incomplete; accurate handoffs remain valuable even when the project is waiting.\n\nTransportation engineering includes several distinct assignments. A roadway design team may develop geometry and construction documents for an agency or consultant. A traffic operations team may analyze counts, intersections and signal performance using local data and review procedures. Transit, bicycle and pedestrian projects can involve different facilities and users. Ask which mode and project phase the role covers, whether the employer supports supervised experience and licensure, and how field observations are authorized. An example count is not a universal design standard.\n\nIf you like tracing one property's path toward safe reuse, examine a public site history and ask what evidence is missing. If you prefer analyzing how people and vehicles move, review a public traffic data table and ask how observations were collected and adjusted. Both jobs involve maps and coordination, but one follows environmental and property constraints while the other must connect transportation evidence to a defensible design. Compare office and site time, project ownership, review deadlines, public meetings and travel before choosing a position.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Site records",
+        "summary": "Track site history and investigation gaps.",
+        "interviewQuestions": [
+          "Who validates the report?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Traffic analysis",
+        "summary": "Check local counts and their units.",
+        "interviewQuestions": [
+          "Who reviews the traffic assumptions?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Constraint handoff",
+        "summary": "Record reviewers and access conditions.",
+        "interviewQuestions": [
+          "Who owns the site constraint register?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Design review",
+        "summary": "Document geometry, alternatives and uncertainty.",
+        "interviewQuestions": [
+          "Who signs the plans?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Site coordination",
+        "summary": "Ask about travel and paid safety training.",
+        "interviewQuestions": [
+          "How much field time is expected?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Design deadlines",
+        "summary": "Ask about technical review and project phases.",
+        "interviewQuestions": [
+          "How are design changes reviewed?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Professional scope",
+        "summary": "Check which work requires certification.",
+        "interviewQuestions": [
+          "Who signs cleanup documents?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Engineering licensure",
+        "summary": "Check supervision and state requirements.",
+        "interviewQuestions": [
+          "How is supervised experience supported?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews and approves this work?"
+    ],
+    "crossTrackNote": "A traffic example does not approve a site route or cleanup.",
+    "offlinePrintHint": "Bring these questions to an employer conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Read a traffic monitoring table",
+    "summary": "Choose one track and spend five minutes on this invented exercise.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "FHWA 2022 Traffic Monitoring Guide, Table 3-6",
+        "href": "https://www.fhwa.dot.gov/policyinformation/tmguide/tmg_2022/traffic-data-methodologies.cfm",
+        "note": "Read the MADTc and AADTc rows, truck and Total Volume columns."
+      }
+    ],
+    "factSummary": "In invented training, director Morgan Lee approves the notes and assigned staff correct them. This single-site example does not authorize a real route, site work or construction.",
+    "taskA": {
+      "title": "Track A · Prepare a site note",
+      "instruction": "Report the MADTc values for single-unit trucks and combination trucks and add them in vehicles per day. Name Morgan Lee as recipient. Give two site-specific inputs needed to evaluate a real redevelopment access constraint and explain why the table does not prove a particular route is clear or approved."
+    },
+    "taskB": {
+      "title": "Track B · Prepare a traffic note",
+      "instruction": "Report Total Volume MADTc and AADTc and subtract MADTc from AADTc in vehicles per day. Identify two additional inputs needed before an engineer could assess a real route. Distinguish the director who approves the paper note from assigned staff who correct it. Explain why this example cannot establish a current route's design demand or authorize construction."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Meet the common checks plus the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Cite FHWA 2022, Table 3-6, named rows and columns and vehicles per day.",
+      "Common: Identify two relevant missing inputs and avoid claims about a real project.",
+      "Track A: Add the two MADTc truck counts and name Morgan Lee as recipient.",
+      "Track A: Explain why the table cannot clear or approve a specific route.",
+      "Track B: Calculate the total-volume difference, distinguish approval from correction and state design-demand and construction limits."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "FHWA's 2022 Traffic Monitoring Guide Table 3-6 lists MADTc of 227 single-unit trucks and 1,639 combination trucks, totaling 1,866 vehicles per day. I would send the note to director Morgan Lee. A real site access review needs current property access restrictions and investigation results for the proposed alignment. This single-site example cannot establish that a particular brownfield route is clear or approved.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "FHWA's 2022 Traffic Monitoring Guide Table 3-6 lists Total Volume MADTc of 6,826 and AADTc of 7,530 vehicles per day, a difference of 704 vehicles per day. A real route review needs current local traffic data and the proposed alignment's geometry. Morgan Lee approves the note and assigned staff correct it. This illustrative table cannot establish the route's design demand or authorize construction."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Brownfield Redevelopment Specialists",
+        "href": "/en/career/jobs/brownfield-redevelopment-specialists-and-site-managers"
+      },
+      {
+        "label": "Transportation Engineers",
+        "href": "/en/career/jobs/transportation-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation has the higher national median?",
+      "answer": "The May 2025 median is $141,900 for Managers, All Other and $100,840 for Civil Engineers. O*NET links the specialties to these broader categories; neither figure isolates the named role or matches local responsibilities."
+    },
+    {
+      "id": "2",
+      "question": "Do the wage distributions overlap?",
+      "answer": "Yes. The broad civil engineer 90th percentile is $163,220, above the broad manager 10th percentile of $74,300. The categories cover other workers and levels, so the overlap does not predict an individual offer."
+    },
+    {
+      "id": "3",
+      "question": "Are overtime and bonuses included?",
+      "answer": "OEWS measures straight-time gross employee wages, excluding overtime, shift differentials, self-employed workers and employer benefit costs. Certain production bonuses are included; nonproduction bonuses are excluded. Ask about actual paid hours, travel and any conditional bonus in a written offer."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare offers and advancement?",
+      "answer": "Compare same-area positions at similar experience and responsibility, using hourly base times scheduled paid hours or written annual salary. List overtime, travel reimbursement, benefits and any bonus separately. Ask whether project size, engineering review authority, licensure, site coordination or technical depth affects grade, raises or bonus review. Ask whether trainees can investigate supervised constraints or design assumptions instead of only copying fields. Routine documentation matters; titles do not guarantee learning or pay growth."
+    },
+    {
+      "id": "5",
+      "question": "How do education and training affect five-year cash flow?",
+      "answer": "Sum paid months times assumed gross monthly pay, then subtract net tuition, required fees and borrowing costs. Compare taxes, benefits and exam costs separately. Verify paid training and offer start dates rather than assigning a broad-category median to a graduate's first year."
+    },
+    {
+      "id": "6",
+      "question": "Does every brownfield specialist need a PE license?",
+      "answer": "No universal requirement follows from the title. NCEES describes a common education, experience, FE and PE examination path, with state-specific details. New York describes engineering licensure and specified sealed documents; the Florida engineering board sets its own education, examination and experience requirements. Florida DEP also describes a PE statement for a particular engineering control process. Ask the employer and agency which duties the job actually performs."
+    },
+    {
+      "id": "7",
+      "question": "Can AI do this work in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A worker could use it on an approved public document; this example does not establish that any employer uses the product. A summary may mistake an illustrative traffic count for local design demand or overlook an unfinished investigation. Verify source, location, units and professional review; generated text cannot approve a route, certify cleanup or authorize construction."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET brownfield specialists",
+          "href": "https://www.onetonline.org/link/details/11-9199.11"
+        },
+        {
+          "label": "Broad manager wages",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.11"
+        },
+        {
+          "label": "O*NET transportation engineers",
+          "href": "https://www.onetonline.org/link/details/17-2051.01"
+        },
+        {
+          "label": "Broad civil engineer wages",
+          "href": "https://www.onetonline.org/link/localwages/17-2051.01"
+        },
+        {
+          "label": "BLS wage technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "transport",
+      "title": "Traffic data and professional scope",
+      "links": [
+        {
+          "label": "FHWA 2022 Traffic Monitoring Guide, Table 3-6",
+          "href": "https://www.fhwa.dot.gov/policyinformation/tmguide/tmg_2022/traffic-data-methodologies.cfm"
+        },
+        {
+          "label": "EPA Brownfields FAQ",
+          "href": "https://www.epa.gov/brownfields/frequently-asked-questions"
+        },
+        {
+          "label": "New York DEC Brownfield Cleanup Program",
+          "href": "https://dec.ny.gov/environmental-protection/site-cleanup/brownfield-and-state-superfund-programs/brownfield"
+        },
+        {
+          "label": "NCEES licensure overview",
+          "href": "https://ncees.org/licensure"
+        },
+        {
+          "label": "Florida Board PE licensure",
+          "href": "https://fbpe.org/licensure/licensure-process/professional-engineers/"
+        },
+        {
+          "label": "New York engineering license requirements",
+          "href": "https://www.op.nysed.gov/professions/engineering/license-requirements"
+        },
+        {
+          "label": "New York professional seals",
+          "href": "https://www.op.nysed.gov/professions/engineering/professional-practice/professional-seals-and-signatures"
+        },
+        {
+          "label": "Florida DEP contaminated site documents",
+          "href": "https://floridadep.gov/waste/district-business-support/content/documents-and-reports-contaminated-sites"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

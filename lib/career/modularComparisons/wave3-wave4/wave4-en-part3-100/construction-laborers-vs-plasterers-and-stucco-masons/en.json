@@ -1,0 +1,547 @@
+{
+  "pairId": "construction-laborers-vs-plasterers-and-stucco-masons",
+  "locale": "en",
+  "title": "Construction Laborers vs. Plasterers and Stucco Masons: Work, Pay, and Entry",
+  "shortTitle": "Construction Laborers vs. Plasterers and Stucco Masons",
+  "description": "Compare construction laborers and plasterers by jobsite duties, physical demands, U.S. wages, training, and contractor licensing.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A renovation crew needs a room ready for several trades; a wall also needs a finish that matches the project specification. A construction laborer may help organize materials and support the shared work area, while a plasterer prepares surfaces and applies plaster or stucco. Choose the first path to explore a broader range of construction tasks. Choose the second if you want to develop a surface-finishing craft and take responsibility for the appearance and condition of that work. Both are physical jobs, and the exact division depends on the employer and project.",
+    "roleA": {
+      "badgeTitle": "Construction Laborers",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Construction laborer, construction worker",
+      "keywords": "Site preparation, material movement, equipment signals, plans and instructions"
+    },
+    "roleB": {
+      "badgeTitle": "Plasterers and Stucco Masons",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Plasterer, plaster mechanic, stucco worker",
+      "keywords": "Surface preparation, plaster, stucco, trowels, finish texture"
+    },
+    "interviewBoundaryTitle": "Which result would I be responsible for?",
+    "interviewBoundaryQuestions": [
+      "As a new laborer, would I support material movement and shared work areas, or spend most of my time on one repetitive assignment? Who checks my work and teaches the next task?",
+      "As a new plasterer, which parts of surface preparation, protection and finishing would I learn under supervision, and who decides whether the completed finish meets the project specification?"
+    ],
+    "riasecBoundaryNote": "The badges show the three highest dimensions in FermatMind's interest vectors: RCI for construction laborers and RCA for plasterers and stucco masons. The separate O*NET interest code is RC for both. These are prompts for exploring activities, not measures of physical ability, training, qualification or hiring suitability."
+  },
+  "topology": {
+    "title": "From a shared work area to a finished surface",
+    "summary": "A building project can bring both occupations to the same room without giving them the same deliverable. The laborer supports the work area and assigned construction activities; the plasterer prepares and finishes a surface. A supervisor or other person designated by the project decides assignments and handles any required review.",
+    "ariaLabel": "Construction labor and plaster work meet at a shared room and exchange records through the project lead.",
+    "leftZoneTitle": "Construction labor",
+    "leftSteps": [
+      {
+        "title": "Read the assignment",
+        "detail": "Identify the area, material movement and instructions assigned to the crew."
+      },
+      {
+        "title": "Support the work area",
+        "detail": "Perform the authorized labor task and note any access or coordination issue."
+      },
+      {
+        "title": "Report the handoff",
+        "detail": "Tell the designated lead what is complete and what remains unresolved."
+      }
+    ],
+    "centerZoneTitle": "Same room",
+    "upperBridge": {
+      "title": "Area information",
+      "line1": "Assigned scope",
+      "line2": "Access and material status"
+    },
+    "lowerBridge": {
+      "title": "Surface information",
+      "line1": "Finish requirement",
+      "line2": "Questions for review"
+    },
+    "rightZoneTitle": "Plaster and stucco",
+    "rightSteps": [
+      {
+        "title": "Read the finish scope",
+        "detail": "Identify the surface, adjacent protection and specified finish."
+      },
+      {
+        "title": "Prepare and finish",
+        "detail": "Work within the assigned scope and the project's instructions."
+      },
+      {
+        "title": "Record questions",
+        "detail": "Send unresolved substrate or finish questions to the designated reviewer."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the jobs beyond the title",
+    "summary": "The same site can include both roles, and one posting can combine duties. Compare the actual work product, instruction, physical setting and training before deciding which job to pursue.",
+    "roleAColumn": "Construction laborer",
+    "roleBColumn": "Plasterer and stucco mason",
+    "expandButtonLabel": "Show 3 more differences",
+    "collapseButtonLabel": "Hide 3 differences",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "What you deliver",
+        "roleA": "A laborer contributes to the assigned construction activity: preparing an area, moving materials, assisting a craft worker or communicating with equipment operators. The useful handoff tells the lead which assigned work is complete and what still needs attention.",
+        "roleB": "A plasterer prepares the surface and applies plaster or stucco to walls, ceilings or partitions. The result includes the specified surface and finish, plus a clear report when a condition or instruction needs a decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Employers, projects, and changes in work",
+        "roleA": "A construction contractor may assign laborers to building, road or other construction work. A completed project can mean a move to a different site or employer. Ask how the employer schedules the next assignment and whether travel between sites is paid.",
+        "roleB": "A plastering or construction contractor may work on interior plaster, exterior stucco or restoration. New construction and repair place different demands on the crew. Ask which work the opening covers and how the crew handles gaps between projects.",
+        "defaultVisible": true
+      },
+      {
+        "id": "physical",
+        "dimension": "Physical setting and deal-breakers",
+        "roleA": "The job can involve lifting and moving materials, digging, walking over uneven ground and working outside. Weather, noise and a changing site can be real costs. Ask what a full shift looks like and what help or equipment is provided for heavy handling.",
+        "roleB": "Surface work can involve extended standing, reaching, repetitive arm movement and work at height, depending on the assignment. A demanding finish must still be consistent at the end of the shift. Ask about overhead work, access equipment and how rework is handled.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-object",
+        "dimension": "The object you pay attention to",
+        "roleA": "The work area may include routes, materials and other crews as well as one surface. You may need to communicate a location or a change in the assigned sequence rather than decide how a finish should look.",
+        "roleB": "The surface and its edges are central: the base, adjacent windows or doors, the specified coating and the visible texture. The question is not just whether the room is accessible but whether the finish work matches the authorized scope.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and materials",
+        "roleA": "O*NET describes picks, shovels, pneumatic tampers and rakes among tools associated with digging, backfilling or leveling. It also lists signals to equipment operators and plans or instructions. The tools actually assigned depend on the work and the person's training.",
+        "roleB": "O*NET lists trowels, brushes and spray guns for applying plaster or stucco. The National Park Service's historic-plaster brief illustrates a hawk, trowels and floats. Those historical examples explain the craft; they are not a current tool requirement for every employer.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and changing direction",
+        "roleA": "BLS identifies no formal educational credential as the typical entry requirement and short-term on-the-job training for this occupation. A hiring decision can still require other qualifications. Ask who trains new workers and when they can learn more than material handling.",
+        "roleB": "BLS also identifies no formal educational credential as typical, but classifies the occupation's on-the-job training as long-term. A worker moving from laboring needs supervised craft experience; recognizing a finish in a document does not prove the ability to produce one.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Responsibility and review",
+        "roleA": "A laborer follows the assigned scope, communicates observed issues and works under the employer's supervision. A person who reports that materials are moved does not thereby approve the substrate, a contract change or another crew's start.",
+        "roleB": "A plasterer works to the project's scope and reports conditions that need clarification. The project identifies who can accept a finish, approve a change and authorize work. Trade skill, a business license and authority to approve a project decision are different things.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A route discrepancy and a plaster reference",
+    "summary": "In this simulated document handoff, a laborer compares a plan with an access record and a plasterer identifies tools in a historical reference. Neither note authorizes physical work.",
+    "triggerLabel": "The simulated packet: ",
+    "triggerBody": "The plan marks the east route for material movement, but the access log says another crew is using that route. A finish-reference request asks which illustrated tools are associated with base and finish coats; the actual project specification and substrate are not supplied.",
+    "triggerCaveat": "The route, records and assigned reviewers are simulated. O*NET describes occupational tasks, while the National Park Service illustration describes traditional plastering tools. Neither source establishes a condition at a real site.",
+    "rows": [
+      {
+        "stage": "Compare the route records",
+        "roleLabel": "Construction laborer A",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated plan identifies the east route, while the access log records another crew using it.",
+        "openGaps": "The packet contains no revised route or access decision.",
+        "actionAndApproval": "A records the conflict and sends it to B for inclusion in the packet. A does not choose another route or signal an equipment operator from the conflicting records."
+      },
+      {
+        "stage": "Check the historical reference",
+        "roleLabel": "Plasterer B",
+        "tone": "roleB",
+        "verifiedFacts": "NPS Figure 3 identifies the illustrated tools and their historical uses.",
+        "openGaps": "The packet lacks the actual finish specification and substrate information.",
+        "actionAndApproval": "B identifies the trowels in the reference, distinguishes the hawk and records the missing inputs. B sends the combined packet to the reviewer without selecting a repair."
+      },
+      {
+        "stage": "Review the revised packet",
+        "roleLabel": "Reviewer and coordinator",
+        "tone": "neutral",
+        "verifiedFacts": "The simulated reviewer returns the first packet for revision and later approves the revised record.",
+        "openGaps": "The coordinator's separate approval and delivery remain to be recorded.",
+        "actionAndApproval": "After reviewer approval, the coordinator separately approves the packet and sends it to the designated document clerk. These are document decisions within the simulation."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What completes the paper handoff?",
+    "recoveryAcceptanceCriteria": "The revised packet retains the route conflict and missing project inputs, records the reviewer's return and subsequent approval, and shows the coordinator's separate approval and delivery to the document clerk.",
+    "defenseLayerNote": "Completing this record does not establish a safe route, diagnose a surface or authorize site work."
+  },
+  "payAndCerts": {
+    "title": "Pay, training, and the contractor boundary",
+    "summary": "The higher national median belongs to plasterers in this dataset, but the distributions overlap. Compare an actual employee offer in the same market before treating the difference as your expected earnings.",
+    "salaryHeading": "What the national numbers can and cannot tell you",
+    "salaryBody": "May 2025 BLS Occupational Employment and Wage Statistics estimates are for two distinct national occupations and the same period and annual unit. At the 10th, 25th, 50th, 75th and 90th percentiles, construction laborers earned $35,090, $38,620, $47,120, $59,740 and $78,090; plasterers and stucco masons earned $39,560, $47,970, $57,660, $71,310 and $96,710. The laborer 75th percentile exceeds the plasterer median: an occupation's median is not an individual offer or a career stage. These estimates cover wage and salary employees, not self-employed contractor revenue; OEWS excludes overtime premium pay and benefits. Annual estimates reflect the survey's annualization method and are not a guarantee of paid weeks.\n\nAn employee offer can combine an hourly base with overtime where earned, a negotiated premium and employer benefit contributions. A contractor's customer price must also cover business costs and is not comparable to an employee wage. Both paths can begin without a typical formal educational credential, but the BLS training categories differ: short-term on-the-job training for laborers and long-term for plasterers. A paid training position produces income while a worker learns; actual hiring dates, wages, tools, travel, tuition and unpaid periods depend on the offer. Do not assume either path guarantees uninterrupted work.\n\nFor two offers in the same city and level, multiply the guaranteed hourly rate by realistic paid hours and weeks, then calculate a second scenario without overtime. List health and retirement contributions separately from cash, and subtract worker-paid travel, tools, training and borrowing costs. For a five-year comparison, add each year's realistic paid earnings, training and living costs and any debt repayment; show gaps between jobs instead of assuming 52 paid weeks. At year five, compare documented responsibilities and skills as well as the cumulative cash estimate. Neither the national percentiles nor the training category establishes a five-year outcome for an individual.",
+    "certs": [
+      {
+        "name": "Training and apprenticeship",
+        "officialScope": "BLS describes the occupations using different typical on-the-job training durations. Registered apprenticeship is a paid training model combining job learning with instruction; admission, duration and wage progression belong to the individual program.",
+        "workplaceBoundary": "An employer or sponsor evaluates its own trainees. A training record is evidence of experience, not automatically a contractor business license or approval to perform every site task.",
+        "verificationTips": "Ask for the hire date, paid hours, wage steps, instruction schedule and who records progress. Compare worker-paid tools and travel before accepting.",
+        "officialLinks": [
+          {
+            "label": "BLS occupational projections and characteristics",
+            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+            "note": "Rows 47-2061 and 47-2161, education and training columns."
+          },
+          {
+            "label": "U.S. Department of Labor: Registered Apprenticeship",
+            "href": "https://www.apprenticeship.gov/apprenticeship-job-seekers"
+          }
+        ]
+      },
+      {
+        "name": "California C-35 lathing and plastering contractor classification",
+        "officialScope": "California's Contractors State License Board describes C-35 work as lathing and plastering contracting, including permanent surface coatings and the lath or other base supporting them.",
+        "workplaceBoundary": "This classification describes contractor scope. It should not be read as a requirement that every employee individually hold a C-35 contractor license. Whether a business needs a license and what an employee may do are separate questions.",
+        "verificationTips": "Check the contractor's current classification and the actual scope with CSLB; ask who employs and supervises the worker.",
+        "officialLinks": [
+          {
+            "label": "California CSLB: C-35 classification",
+            "href": "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C35"
+          }
+        ]
+      },
+      {
+        "name": "Oregon construction contractor license",
+        "officialScope": "Oregon's Construction Contractors Board says that, generally, anyone working for compensation in construction activities involving improvements to real property needs a license, subject to the board's stated exceptions and the nature of the work.",
+        "workplaceBoundary": "A business offering construction services and an employee working for that business are not interchangeable licensing questions. Do not assume this general description settles every employee or local requirement.",
+        "verificationTips": "Use the CCB's license guidance and lookup for the actual business and scope; verify any claimed exception with the board.",
+        "officialLinks": [
+          {
+            "label": "Oregon CCB: How to get a license",
+            "href": "https://www.oregon.gov/ccb/pages/ccb%20license.aspx"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Four questions for a written offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay",
+        "question": "What are the hourly base, paid hours and weeks, overtime terms and employer benefit contributions?"
+      },
+      {
+        "label": "Progression",
+        "question": "Which demonstrated labor or finishing responsibilities are used in the employer's grades and raise decisions?"
+      },
+      {
+        "label": "Substantive training",
+        "question": "What task beyond repetitive carrying or cleanup will a new worker learn, and who checks the result?"
+      },
+      {
+        "label": "Cash flow",
+        "question": "Who pays for travel, required equipment and instruction, and what happens to hours between projects?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from working conditions",
+    "summary": "Use the skill prompts to explore what you want to learn. Use the conditions prompts to decide what a particular job would ask of you. The lists do not produce a score or determine your suitability.",
+    "skillsHeading": "Skills I want to develop",
+    "skillsOptions": [
+      {
+        "id": "instructions",
+        "track": "roleA",
+        "label": "Read an assignment and report a change",
+        "summary": "Turn an instruction into a short status note that distinguishes completed work from an unanswered question.",
+        "interviewQuestions": [
+          "What written or verbal handoff does a new laborer give the lead?"
+        ]
+      },
+      {
+        "id": "coordination",
+        "track": "roleA",
+        "label": "Coordinate around shared work",
+        "summary": "Learn how the employer communicates material and access information among crews.",
+        "interviewQuestions": [
+          "Who trains a new worker in the communication required for the assigned area?"
+        ]
+      },
+      {
+        "id": "surface",
+        "track": "roleB",
+        "label": "Understand a surface specification",
+        "summary": "Learn to identify the surface, finish requirement and information that needs review.",
+        "interviewQuestions": [
+          "Who teaches new workers how to read the scope and evaluate their supervised work?"
+        ]
+      },
+      {
+        "id": "finish",
+        "track": "roleB",
+        "label": "Develop a finishing craft",
+        "summary": "Explore whether you want sustained supervised practice toward a consistent finished surface.",
+        "interviewQuestions": [
+          "What supervised progression leads from preparation to finish work on this crew?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions I can work with",
+    "conditionsOptions": [
+      {
+        "id": "weather",
+        "track": "roleA",
+        "label": "Changing sites and weather",
+        "summary": "Compare outdoor exposure, transportation and the expected distance between assignments.",
+        "interviewQuestions": [
+          "How are travel and weather-related lost hours handled?"
+        ]
+      },
+      {
+        "id": "handling",
+        "track": "roleA",
+        "label": "Material handling",
+        "summary": "Understand the lifting, carrying and standing involved in the actual opening.",
+        "interviewQuestions": [
+          "What assistance and equipment are available for the loads assigned to a new worker?"
+        ]
+      },
+      {
+        "id": "repetition",
+        "track": "roleB",
+        "label": "Reaching and repetitive work",
+        "summary": "Ask how much of the work involves overhead surfaces, repetitive arm movement or extended standing.",
+        "interviewQuestions": [
+          "What did a full shift look like on the last comparable job?"
+        ]
+      },
+      {
+        "id": "continuity",
+        "track": "roleB",
+        "label": "Project gaps and rework",
+        "summary": "Check how hours, travel and correction work are scheduled when projects change.",
+        "interviewQuestions": [
+          "How does the employer communicate expected hours between finishing projects?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring the job posting and ask who assigns your first substantive task, who checks it and how training time is paid."
+    ],
+    "crossTrackNote": "A worker can explore both sets of skills. Interest in a craft and acceptance of the working conditions are separate decisions.",
+    "offlinePrintHint": "Save or print the questions and write each employer's answers alongside its offer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a five-minute paper handoff",
+    "summary": "Choose a track. Use the public references and simulated packet to write a note. Work on paper only: no site visit, signaling, handling or repair.",
+    "publicLinksHeading": "Public references: ",
+    "publicLinks": [
+      {
+        "label": "O*NET: Construction Laborers, Tasks",
+        "href": "https://www.onetonline.org/link/details/47-2061.00#Tasks",
+        "note": "See the tasks on reading plans and signaling equipment operators."
+      },
+      {
+        "label": "NPS Preservation Brief 21, page 2, Figure 3",
+        "href": "https://www.nps.gov/orgs/1739/upload/preservation-brief-21-flat-plaster.pdf#page=2",
+        "note": "Compare the lettered tools with the figure caption."
+      }
+    ],
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Simulated packet: ",
+    "factSummary": "A materials-movement plan marks the east route. A separate access log says another crew is using that route. The packet has no revised route or access decision. A historical reference request asks B to identify the Figure 3 tools associated with base and finish coats and distinguish the hawk. The actual project finish specification and substrate information are missing.\n\nA sends an area note to B. B adds a reference note and sends both to the reviewer. The reviewer returns the packet because the route conflict and missing project inputs lack dispositions. After revision, the reviewer approves it. The coordinator must then approve separately and send the final record to the designated document clerk. All project details and roles here are simulated.",
+    "taskA": {
+      "title": "Labor track: compare the route information",
+      "instruction": "Use the O*NET task list to decide what conflict belongs in A's note before any operator communication. Name the conflicting records and recipient; do not invent a route or signal."
+    },
+    "taskB": {
+      "title": "Plaster track: classify the illustrated tools",
+      "instruction": "Use Figure 3 to choose the letters for tools associated with base and finish coats, distinguish the hawk, and flag both missing project inputs. Send the combined note to the reviewer."
+    },
+    "rubricTitle": "Check your note",
+    "rubricHeading": "Paper checklist",
+    "rubricPassRule": "Count the two shared checks and the two checks for your chosen track. A complete answer meets all four.",
+    "rubricItems": [
+      "Common: Record the reviewer's return, revision and subsequent approval.",
+      "Common: Require separate coordinator approval before the final record goes to the document clerk; do not authorize site work.",
+      "Track A: Identify the east-route conflict between the plan and access log, without inventing another route or a signal.",
+      "Track A: Send the area note to B for the combined packet.",
+      "Track B: Identify Figure 3 trowels g, h and i for the historical base-and-finish reference and distinguish hawk e.",
+      "Track B: Flag the missing project finish specification and unverified substrate."
+    ],
+    "sampleAnswerALabel": "Sample labor note: ",
+    "sampleAnswerA": "The plan marks the east route, but the access log says another crew is using it. O*NET connects this role with reading plans and communicating with equipment operators; this packet does not settle the route. Record the conflict and send it to B without inventing a route or signal. The reviewer returns the packet, then approves the revision. The coordinator separately approves and sends the final record to the document clerk. This does not authorize site work.",
+    "sampleAnswerBLabel": "Sample plaster note: ",
+    "sampleAnswerB": "In NPS Figure 3, g, h and i are trowels associated with base and finish coats; e is the hawk, which holds plaster. This historical match does not supply the actual project finish specification or verify its substrate. Add both gaps to A's note for the reviewer. Record the return, revision and reviewer approval. The coordinator then approves separately and sends the final record to the document clerk. This does not authorize site work.",
+    "collapseAnswersInitially": true
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Use the tool that matches your current question; you do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore six interest dimensions and identify activities you may want to investigate.",
+        "purposeHint": "Use this when you are still choosing a direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Review work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and conditions that matter to you.",
+        "purposeHint": "Use this when the way you work is the main question.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare careers",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put two career profiles side by side.",
+        "purposeHint": "Use this when another trade or construction role is on your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record your questions",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Prepare for an interview",
+        "description": "Record the tasks, training and working conditions you want to check.",
+        "purposeHint": "Use this when you have an employer or job posting to investigate.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Construction Laborers",
+        "href": "/en/career/jobs/construction-laborers"
+      },
+      {
+        "label": "Plasterers and Stucco Masons",
+        "href": "/en/career/jobs/plasterers-and-stucco-masons"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "Which occupation pays more, and what should I compare in an offer?",
+      "answer": "The 2025 national median is higher for plasterers and stucco masons, but individual wages overlap. Compare the hourly base, realistic paid weeks, overtime terms and employer health or retirement contributions; keep benefits and any contractor business revenue separate from employee cash. Ask whether the employer's grades or raises recognize broader site responsibility, supervised finishing skills or another documented qualification. Avoid an opening that promises development but provides only repetitive carrying or cleanup with no path into the advertised core work. For two offers in the same city and level, calculate guaranteed cash at realistic hours, repeat without overtime, and list travel, equipment and training costs separately."
+    },
+    {
+      "id": "entry",
+      "question": "Do I need a college degree?",
+      "answer": "BLS identifies no formal educational credential as typical for entry into either occupation. That does not remove a particular employer's requirements or the need to learn safely under supervision. BLS classifies laborer training as short-term on the job and plasterer training as long-term. Ask when you would begin paid work, how progress is evaluated and which costs you would pay yourself."
+    },
+    {
+      "id": "switch",
+      "question": "Can a construction laborer become a plasterer?",
+      "answer": "Yes. Experience with jobsite communication, material movement and assisting craft workers can make the setting familiar, but it does not establish finishing proficiency. Look for a supervised path that names the preparation and finishing skills taught, who checks the work and how the worker advances. Confirm paid hours and the training period in the offer."
+    },
+    {
+      "id": "license",
+      "question": "Does an employee need a plastering contractor license?",
+      "answer": "A contractor business license and an employee's work assignment are different questions. California describes a C-35 lathing and plastering contractor classification; that classification alone does not mean every plastering employee must hold it. Oregon states a general licensing rule for compensated construction improvements, with exceptions that must be checked against the actual arrangement. Verify the business, location and scope with the relevant authority."
+    },
+    {
+      "id": "work",
+      "question": "Which job is more physical?",
+      "answer": "Both can be physically demanding in different ways. Laborer duties can include moving materials, digging and changing work areas; plastering can involve sustained standing, reaching and repetitive finishing movements. Neither description predicts the demands of a particular opening. Ask for the actual tasks, equipment, schedule and assistance available."
+    },
+    {
+      "id": "historic",
+      "question": "Does a historic wall always contain lime plaster?",
+      "answer": "No. The National Park Service describes historical use of both lime and gypsum plaster, as well as different supporting materials. A historical description cannot identify the material or condition of a particular wall. A real project needs its own qualified assessment and authorized decisions."
+    },
+    {
+      "id": "automation-2026",
+      "question": "What can digital tools or AI help with in 2026?",
+      "answer": "A digital document system can store a task list, mark a question as open and route a draft record. A person still has to verify the source, determine what was actually observed and follow the project's approval process. AI-generated text cannot establish a surface's condition, approve a finish or replace supervision and site authorization. No replacement percentage follows from these examples."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupational tasks and training",
+      "links": [
+        {
+          "label": "O*NET: Construction Laborers",
+          "href": "https://www.onetonline.org/link/details/47-2061.00",
+          "note": "U.S. occupational tasks and work context."
+        },
+        {
+          "label": "O*NET: Plasterers and Stucco Masons",
+          "href": "https://www.onetonline.org/link/details/47-2161.00",
+          "note": "U.S. occupational tasks and work context."
+        },
+        {
+          "label": "BLS occupational projections and characteristics",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Rows 47-2061 and 47-2161, typical education and training."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "Wage distributions and methods",
+      "links": [
+        {
+          "label": "O*NET wage table: Construction Laborers",
+          "href": "https://www.onetonline.org/link/localwages/47-2061.00",
+          "note": "United States, 2025 annual wage percentiles; source BLS."
+        },
+        {
+          "label": "O*NET wage table: Plasterers and Stucco Masons",
+          "href": "https://www.onetonline.org/link/localwages/47-2161.00",
+          "note": "United States, 2025 annual wage percentiles; source BLS."
+        },
+        {
+          "label": "BLS OEWS survey methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "Employee coverage, wage definition and annualization."
+        }
+      ]
+    },
+    {
+      "id": "licensing",
+      "title": "Training and state contractor guidance",
+      "links": [
+        {
+          "label": "California CSLB: C-35 classification",
+          "href": "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C35"
+        },
+        {
+          "label": "Oregon CCB: How to get a license",
+          "href": "https://www.oregon.gov/ccb/pages/ccb%20license.aspx"
+        },
+        {
+          "label": "U.S. Department of Labor: Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/apprenticeship-job-seekers"
+        }
+      ]
+    },
+    {
+      "id": "historic-plaster",
+      "title": "Public historical reference",
+      "links": [
+        {
+          "label": "National Park Service: Preservation Brief 21",
+          "href": "https://www.nps.gov/orgs/1739/upload/preservation-brief-21-flat-plaster.pdf",
+          "note": "Pages 2–3: traditional tools and historical background. The document does not describe the simulated room."
+        }
+      ]
+    }
+  ]
+}

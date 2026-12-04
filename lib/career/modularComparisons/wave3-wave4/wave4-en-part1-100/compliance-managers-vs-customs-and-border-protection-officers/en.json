@@ -1,0 +1,608 @@
+{
+  "pairId": "compliance-managers-vs-customs-and-border-protection-officers",
+  "locale": "en",
+  "title": "Compliance Managers vs. CBP Officers: Fix an Internal Control or Examine an Entry?",
+  "shortTitle": "Compliance Managers vs. CBP Officers",
+  "description": "Compare corporate compliance management and U.S. Customs and Border Protection officer work, grouped wages and authority.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A shipment worksheet lists two estimated gross weights that do not add up to the shipping record's total. A company compliance manager may ask the responsible team to trace the figures and preserve the evidence. A U.S. Customs and Border Protection officer may review information under federal authority and agency procedures. A discrepancy is a reason to ask questions; it does not identify which number is wrong or prove a violation.\n\nCompliance managers organize an employer's compliance activities, investigate issues and coordinate follow-up. CBP officers perform federal inspection and law enforcement work at ports of entry and other assigned locations. Both may read trade documents, but a company's internal correction and a government's official examination have different decision makers, procedures and authority.\n\nFermatMind ranks occupational interest vectors as Holland CES for compliance managers and Holland CER for CBP officers. O*NET separately publishes CE and CER, respectively. These patterns describe interests, not qualifications or federal authority.\n",
+    "roleA": {
+      "badgeTitle": "Compliance manager",
+      "riasecLabel": "Holland CES",
+      "aliases": "Compliance manager, compliance director, regulatory manager",
+      "keywords": "Controls, records, corrective action, compliance"
+    },
+    "roleB": {
+      "badgeTitle": "Customs and Border Protection officer",
+      "riasecLabel": "Holland CER",
+      "aliases": "CBP officer, customs officer, border protection officer",
+      "keywords": "Entry, examination, federal, authority"
+    },
+    "interviewBoundaryTitle": "Who decides and under what authority?",
+    "interviewBoundaryQuestions": [
+      "Who owns internal control corrections?",
+      "What agency duties and screening apply to the federal post?"
+    ],
+    "riasecBoundaryNote": "FermatMind vector rankings and O*NET codes describe interests, not professional or enforcement authority."
+  },
+  "topology": {
+    "title": "One shipment, two review roles",
+    "summary": "A simulated discrepancy moves from company records to a neutral agency-oriented paper review.",
+    "ariaLabel": "Internal compliance and entry review handoff",
+    "leftZoneTitle": "Compliance manager",
+    "leftSteps": [
+      {
+        "title": "Compare",
+        "detail": "Add estimated line weights and compare the record."
+      },
+      {
+        "title": "Investigate",
+        "detail": "Request source and allocation information."
+      },
+      {
+        "title": "Handoff",
+        "detail": "Prepare an internal question for the responsible team."
+      }
+    ],
+    "centerZoneTitle": "Shared record",
+    "upperBridge": {
+      "title": "Discrepancy",
+      "line1": "500 kg plus 600 kg is 1,100 kg.",
+      "line2": "The simulated shipping total is 1,200 kg."
+    },
+    "lowerBridge": {
+      "title": "Limits",
+      "line1": "Actual line weights and packaging basis are unknown.",
+      "line2": "Neither paper note establishes a violation."
+    },
+    "rightZoneTitle": "CBP officer",
+    "rightSteps": [
+      {
+        "title": "Receive",
+        "detail": "Review the same simulated figures."
+      },
+      {
+        "title": "Question",
+        "detail": "Frame neutral questions for an authorized reviewer."
+      },
+      {
+        "title": "Record",
+        "detail": "Preserve uncertainty without ordering a hold or release."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the roles",
+    "summary": "A compliance manager can work in healthcare, finance, manufacturing or environmental programs, not just trade. A CBP officer's actual assignment and authority depend on agency rules and the position. When comparing job postings, ask which activities you would perform, who reviews your conclusions and what decisions you may make without escalation.",
+    "roleAColumn": "Compliance manager",
+    "roleBColumn": "CBP officer",
+    "expandButtonLabel": "Show 3 more rows: work cost, entry and authority",
+    "collapseButtonLabel": "Hide 3 rows: work cost, entry and authority",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main purpose",
+        "roleA": "Maintain and improve an organization's compliance processes.",
+        "roleB": "Carry out assigned federal inspection and enforcement duties.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Work product",
+        "roleA": "An internal review, control record or corrective action plan.",
+        "roleB": "An official examination record or agency follow-up.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Evidence",
+        "roleA": "Company policies, transaction records, audit results and control history.",
+        "roleB": "Relevant declarations, shipment information and examination records under agency procedures.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Tools",
+        "roleA": "Control registers, entry summaries, invoices, spreadsheets and source records support internal review.",
+        "roleB": "CBP ACE entry summaries, official examination records and agency systems support the assigned federal review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Operations, legal, leadership, warehouse and authorized representatives.",
+        "roleB": "Travelers, importers, carriers, agency colleagues and partner authorities.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Work cost",
+        "roleA": "Investigations, competing deadlines and tracking corrective actions can extend desk-based work.",
+        "roleB": "Ports of entry involve shift schedules, public interaction and a federal physical-fitness screening; requirements depend on the announcement.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Entry",
+        "roleA": "Experience and qualifications depend on the employer and industry.",
+        "roleB": "Federal hiring, screening, agency training and position requirements apply.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Boundary",
+        "roleA": "An internal manager cannot grant government release or enforcement authority.",
+        "roleB": "A paper simulation does not authorize inspection, detention or release.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A shipment total does not match",
+    "summary": "A simulated company worksheet lists 500 kg and 600 kg estimated gross weights for two entry lines; a separate shipping record lists 1,200 kg for the same shipment. The estimates sum to 1,100 kg, 100 kg below that total.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "The compliance manager prepares an internal paper note and hands the discrepancy to a designated agency-oriented reviewer in this simulation. The actual line weights, source scale record, packaging basis and reason for the difference are unknown.",
+    "triggerCaveat": "No real filing, inspection, hold, release, enforcement or external communication is authorized.",
+    "rows": [
+      {
+        "stage": "Internal review",
+        "roleLabel": "Compliance manager",
+        "tone": "roleA",
+        "verifiedFacts": "The worksheet estimates total 1,100 kg against the simulated 1,200 kg record.",
+        "openGaps": "Scale evidence and allocation or packaging basis are missing.",
+        "actionAndApproval": "Ask the company team to verify records without inventing a correction."
+      },
+      {
+        "stage": "Agency-oriented review",
+        "roleLabel": "CBP officer",
+        "tone": "roleB",
+        "verifiedFacts": "The two estimated lines differ from the simulated total by 100 kg.",
+        "openGaps": "The real line weights and cause of the discrepancy are unknown.",
+        "actionAndApproval": "Frame neutral questions for the authorized reviewer; do not assert a violation."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Check the paper handoff",
+    "recoveryAcceptanceCriteria": "Each writer identifies the same units and unresolved evidence; Lee approves paper notes only and the writer corrects their own. Actual filing or release requires the relevant authorized process.",
+    "defenseLayerNote": "CBP’s version 2.4 instructions describe estimated line gross weights in kilograms and their relation to actual gross shipping weight; current rules and facts must be checked for real entries."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry and organizational scope",
+    "summary": "Compare broader OEWS categories with actual role and federal hiring terms.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS annual employee wages at the 10th, 25th, median, 75th and 90th percentiles were $74,300, $102,880, $141,900, $186,300 and $238,270 for Managers, All Other, the broad group O*NET uses for compliance managers. For Police and Sheriff's Patrol Officers, the broader group O*NET uses for CBP officers, the corresponding points were $47,510, $59,290, $76,210, $97,600 and $115,120. The broader patrol-officer 90th percentile, $115,120, exceeds the broader manager 25th percentile, $102,880, even though the manager median is higher. These are not specialty-only wage surveys and cannot predict a particular company or federal offer.\n\nOEWS covers wage and salary employees and excludes self-employed earnings and overtime pay. Federal officer pay depends on the grade, duty location and applicable pay rules; a company role may include different benefits, schedules or bonuses. Compare base pay, guaranteed hours, health and retirement contributions, leave, locality or shift provisions and actual training support. Do not treat a broad occupational median as a guaranteed starting rate. OEWS also excludes employer benefit costs, shift differentials and nonproduction bonuses; some production bonuses and commissions are included.\n\nFor two comparable local offers, calculate guaranteed base pay using the stated annual salary or hourly rate and scheduled hours; list documented benefits and commuting or relocation costs separately. Treat overtime and bonuses as scenarios unless guaranteed. Include tuition, examination or application costs, unpaid time and the possibility of a longer hiring process in a cash-flow plan. Ask how the employer determines grade, how experience is credited and what is required for a promotion. For illustration, five paid years at $65,000 less $4,000 net training cost equals $321,000 gross wages less training. One unpaid year followed by four paid years at $75,000 less $10,000 net costs equals $290,000 on that limited basis. These invented examples omit taxes, benefits, living costs, borrowing and wage changes; they are not predictions or after-tax income.",
+    "certs": [
+      {
+        "name": "Federal CBP officer employment",
+        "officialScope": "CBP’s qualification aid describes three GS-5 paths: qualifying general experience, a qualifying four-year course leading to a bachelor’s degree, or a combination of qualifying education and experience. CBP also describes screening, a physical fitness test and agency training. The current announcement and agency determine individual eligibility.",
+        "workplaceBoundary": "A compliance title, business registration or customs broker license does not appoint a person as a CBP officer.",
+        "verificationTips": "Read the current vacancy and confirm qualification, fitness, duty station and training directly with CBP.",
+        "officialLinks": [
+          {
+            "label": "CBP officer qualification aid",
+            "href": "https://careers.cbp.gov/s/applicant-resources/cbpo-qualification-aid"
+          },
+          {
+            "label": "CBP officer fitness test",
+            "href": "https://careers.cbp.gov/s/applicant-resources/cbpo-physical-fitness-test"
+          }
+        ]
+      },
+      {
+        "name": "Federal customs broker qualification",
+        "officialScope": "CBP lists separate eligibility, examination, application and approval requirements for an individual customs broker. This is relevant only when the person intends to perform broker work requiring that license.",
+        "workplaceBoundary": "A broker license is not a universal compliance-manager credential or a federal officer appointment.",
+        "verificationTips": "Check the intended services and current eligibility with CBP.",
+        "officialLinks": [
+          {
+            "label": "CBP customs broker qualifications",
+            "href": "https://www.help.cbp.gov/s/article/Article-1012?language=en_US"
+          }
+        ]
+      },
+      {
+        "name": "California and Texas business entities",
+        "officialScope": "California describes business entity types; Texas Form 205 is an LLC formation document. These are organizational examples, not personal professional qualifications.",
+        "workplaceBoundary": "The actual sector and services may have additional rules distinct from entity formation.",
+        "verificationTips": "Ask each state and the relevant industry regulator about the actual activity.",
+        "officialLinks": [
+          {
+            "label": "California entity types",
+            "href": "https://www.sos.ca.gov/business-programs/business-entities/starting-business/types"
+          },
+          {
+            "label": "Texas LLC Form 205",
+            "href": "https://www.sos.texas.gov/sites/default/files/form-library/documents/205_boc_1.pdf"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the role",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Authority",
+        "question": "Who reviews internal corrections or makes federal decisions?"
+      },
+      {
+        "label": "Training",
+        "question": "What paid training, screening and experience are required?"
+      },
+      {
+        "label": "Schedule",
+        "question": "What shifts, location or relocation are involved?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a paper portfolio",
+    "summary": "Use public sources and simulated records; no real filing, inspection or contact is authorized.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Compliance management",
+        "badge": "Internal control",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET compliance manager Tasks. Create a paper control register with one simulated exception, an owner, evidence field and review question. Cite one task and mark the exception unresolved."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read CBP’s Customs Broker Guidance version 2.0, printed page 14 (PDF page 15), on customs business and broker responsibilities. Draft a paper card distinguishing an employer’s internal compliance work from a broker’s regulated role; cite the page and list two questions about the actual service. Do not file or decide eligibility."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read O*NET compliance manager Tasks. Create a paper training outline for a simulated team: identify one compliance topic, one source-review exercise, two check questions and who approves the training. Cite the relevant O*NET training task; do not implement training or change a record."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California’s business entity types and Texas Form 205. Make a paper comparison naming one entity type in each source, the distinction between business formation and professional authority, and one question for each state. Do not form an entity or infer a broker license."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "CBP officer",
+        "badge": "Federal review",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET CBP officer Tasks. Create a paper role card with three duties, the employer and two questions about agency training or supervision. Do not claim enforcement authority."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the historical CBP Officer Candidate PFT-2 fact sheet dated 2014. Make a paper source card listing its test components and date, and two questions about current screening. The old document is historical, not a current standard or an instruction to test yourself."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read CBP Customs Broker Guidance version 2.0 printed page 14 (PDF page 15). Draft a paper comparison of a broker’s regulated work and a CBP officer’s public role, cite the source and O*NET officer Tasks, and list two questions for the responsible authority. No actual filing or inspection is authorized."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read O*NET CBP officer Tasks. Create a paper examination handoff for a simulated traveler record: identify the document category, a reported inconsistency, two missing facts and an agency reviewer. Cite one task; do not make an immigration decision, inspect anyone or record real personal data."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare working contexts",
+    "summary": "A company compliance manager may map a process, review exceptions, interview staff, coordinate a corrective action and report a trend to leadership. The most valuable work often happens after the first issue is found: assigning an owner, preserving the source record, testing the correction and checking whether the same problem recurs. The manager may need to explain a regulatory requirement to operations without promising a result the organization cannot control.\n\nA CBP officer may examine travelers or merchandise, review information and perform other assigned duties under federal law and agency procedures. Work can involve shifts, public interaction and decisions that must be documented. Not every discrepancy produces the same outcome. Ask the agency about duty locations, training, schedules and the scope of a particular position rather than inferring all duties from a title.\n\nBoth roles require careful records, communication and judgment under pressure. In an interview, ask what information the worker can access, how sensitive records are handled, who reviews a finding and what happens when the facts conflict. A private company can request clarification through its authorized process, but it cannot decide what an agency will do. A federal officer also follows delegated authority and established procedures, not a private paper exercise.\n\nIn an import documentation stream, an organization can compare a commercial invoice, packing list, shipping weight and entry-summary fields. The documents may use different units or reflect different points in a shipment's history. A discrepancy should be traced to a source and an owner rather than silently overwritten. CBP's entry-summary instructions explain field requirements; the real filing process and current rules govern any actual submission.\n\nIn an internal control stream, a compliance manager can track who identified an issue, when it was referred, what supporting evidence was reviewed and how an approved correction will be tested. A control register is useful only if it identifies the owner and leaves an audit trail. Ask a prospective employer whether the role can request corrections, who approves them and whether time is reserved for follow-up. An attractive job title does not prove the worker has access or decision rights.\n\nIn a port examination stream, CBP officers work for a federal agency with prescribed responsibilities and training. They may assess information, refer a question or document observations according to their assignments and current procedures. A simulated worksheet cannot show that a real officer examined merchandise or that an official decision has been made. This boundary helps a career explorer see the difference between an employer's process and government authority.\n\nFor a private-sector position, ask which industry the compliance program covers, whether the job is a new program or an established one and how exceptions reach leadership. Request an example of a control that was revised after a problem. Ask whether the role has direct reports, access to records, a budget and a designated legal or technical resource. These details determine whether the manager can actually implement improvements.\n\nFor a CBP vacancy, read the grade and duty station and ask which stages of the hiring process apply to the announcement. Consider shift requirements, relocation, academy attendance and the time between application and appointment. Federal salary information for a particular vacancy and its locality should be compared with an actual company offer rather than with unrelated national medians.\n\nIf you plan to work for yourself as a compliance consultant, research the services you will offer, the state business structure and any profession-specific rules. A business registration and a professional license are different things. Contract revenue also needs a separate expense calculation; it is not directly comparable to OEWS employee wages.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Internal controls",
+        "summary": "Trace an exception and assign an owner.",
+        "interviewQuestions": [
+          "Who approves corrections?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Federal review",
+        "summary": "Record and question evidence within agency procedures.",
+        "interviewQuestions": [
+          "Who reviews an official finding?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Audit trail",
+        "summary": "Preserve records and follow-up.",
+        "interviewQuestions": [
+          "How is remediation tested?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Entry records",
+        "summary": "Compare declared information and source records.",
+        "interviewQuestions": [
+          "What training is provided?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Deadlines",
+        "summary": "Ask about investigations and reporting.",
+        "interviewQuestions": [
+          "How are competing deadlines prioritized?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Shifts",
+        "summary": "Ask about public-facing shift work.",
+        "interviewQuestions": [
+          "Which duty locations are possible?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Experience",
+        "summary": "Ask about industry-specific preparation.",
+        "interviewQuestions": [
+          "What qualifications are required?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Hiring",
+        "summary": "Ask about federal screening.",
+        "interviewQuestions": [
+          "What does the current announcement require?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews the evidence and authorizes a decision?"
+    ],
+    "crossTrackNote": "A paper discrepancy is neither an actual filing nor a government finding.",
+    "offlinePrintHint": "Bring these questions to an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a gross-weight review",
+    "summary": "Spend about five minutes on one track. Read CBP ACE instructions v2.4 printed page 18 and your O*NET tasks.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "CBP ACE Entry Summary Instructions",
+        "href": "https://www.cbp.gov/sites/default/files/documents/ace_es_instructions_3.pdf#page=19",
+        "note": "Version 2.4, printed p.18, Gross Weight."
+      },
+      {
+        "label": "Compliance manager tasks",
+        "href": "https://www.onetonline.org/link/details/11-9199.02",
+        "note": "Track A."
+      },
+      {
+        "label": "CBP officer tasks",
+        "href": "https://www.onetonline.org/link/details/33-3051.04",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "A simulated company's paper worksheet lists estimated gross weights of 500 kg and 600 kg for two lines. A separate simulated shipping record lists 1,200 kg actual gross shipping weight for the same hypothetical shipment. No supporting scale record, packaging breakdown or explanation of the difference is supplied. No actual goods, entry, consignee or port exist. Lead Morgan Lee approves paper notes; each writer corrects their own. The scenario authorizes no filing, cargo hold, inspection, enforcement, disclosure or external communication.",
+    "taskA": {
+      "title": "Track A · Internal note",
+      "instruction": "Write Lee an internal compliance manager note citing a relevant O*NET task and the CBP gross-weight instruction. Compute the sum and difference, identify two missing facts or records and propose a paper follow-up for the responsible company team. Do not invent a corrected number or state a violation occurred."
+    },
+    "taskB": {
+      "title": "Track B · Agency-oriented note",
+      "instruction": "Write Lee a CBP officer-oriented paper examination note citing a relevant O*NET task and the same instruction. State the arithmetic discrepancy and units, identify two facts or records that need verification, and frame a neutral question for a designated reviewer. Do not claim a physical inspection occurred, determine a violation or order a release or hold. Distinguish Lee's draft approval from your correction."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track checks",
+    "rubricPassRule": "Meet common checks and your chosen track checks.",
+    "rubricItems": [
+      "Common: Address Lee, cite CBP’s gross-weight passage and your O*NET task, calculate 1,100 kg and a 100 kg difference, give two unknowns and preserve uncertainty.",
+      "Common: Lee approves the paper note and its writer corrects it. No actual filing, cargo hold, inspection, enforcement, disclosure or external communication is authorized.",
+      "Track A: Propose internal follow-up without inventing a corrected line weight or violation.",
+      "Track B: Ask a neutral review question and do not claim physical inspection, a violation, hold or release."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "To Morgan Lee: Estimated lines total 1,100 kg versus a simulated 1,200 kg record, a 100 kg difference. CBP v2.4 printed page 18 says estimated line weights should total actual gross shipping weight. O*NET includes identifying compliance issues. Ask the company team for the scale record and allocation/packaging basis before any correction. No violation is established. Lee approves the paper note; its writer corrects it. No actual filing, hold, inspection, enforcement, disclosure or external communication is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "To Morgan Lee: The estimates total 1,100 kg versus the simulated 1,200 kg record, a 100 kg difference. CBP v2.4 printed page 18 describes kilogram gross weights and estimates. O*NET includes examining and recording information. Can the reviewer verify the original weight record and allocation basis? No actual inspection or violation is established, and I order no hold or release. Lee approves the paper note; its writer corrects it. No actual filing, hold, inspection, enforcement, disclosure or external communication is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Compliance Managers",
+        "href": "/en/career/jobs/compliance-managers"
+      },
+      {
+        "label": "CBP Officers",
+        "href": "/en/career/jobs/customs-and-border-protection-officers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which role pays more nationally?",
+      "answer": "The 2025 median for the broader Managers, All Other group was $141,900; for the broader Police and Sheriff's Patrol Officers group it was $76,210. Neither is a specialty-only wage estimate."
+    },
+    {
+      "id": "2",
+      "question": "Are these entry salaries?",
+      "answer": "No. The figures combine employee jobs at different levels and locations. A federal vacancy specifies its grade and locality; a private employer sets its own pay terms."
+    },
+    {
+      "id": "3",
+      "question": "Does the table include consultant earnings or overtime?",
+      "answer": "OEWS excludes self-employed earnings and overtime pay. Compare independent revenue after expenses and any overtime separately from guaranteed base pay."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare the cost of entry?",
+      "answer": "Compare same-city, same-level offers by guaranteed company base salary and federal grade/locality base, paid hours, benefits, training and variable premiums separately. Convert hourly base using guaranteed weekly hours and paid weeks; do not assume overtime. Ask how the employer grades control ownership, investigations or federal experience and what qualifies for promotion. If a role mainly repeats data entry, ask whether it provides supervised control testing, remediation or agency review tasks; obtain a written training path. Neither broad OEWS percentile is a promised raise."
+    },
+    {
+      "id": "5",
+      "question": "Can a compliance manager become a CBP officer?",
+      "answer": "Relevant experience may help an application, but the federal agency determines eligibility under the vacancy announcement and its hiring process. A company job title does not confer federal authority."
+    },
+    {
+      "id": "6",
+      "question": "Will AI replace these jobs in 2026?",
+      "answer": "AI assistance does not establish that either role will be replaced in 2026. Copilot in Word can summarize an electronic document and answer questions about it when subscription and organization settings allow. A worker could use it on an approved public rule; this does not establish employer adoption. Verify the source and context, protect sensitive records and leave decisions to authorized people. A generated summary does not clear cargo or establish compliance."
+    },
+    {
+      "id": "7",
+      "question": "Which role fits me?",
+      "answer": "Compare whether you prefer improving an organization's internal processes or working in a federal inspection environment. Ask about shifts, decision rights and the evidence each employer expects you to handle.\n\nSources: O*NET task and wage pages, CBP ACE Entry Summary Instructions, CBP Careers, California and Texas secretaries of state."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "official",
+      "title": "Occupational, federal and state sources",
+      "links": [
+        {
+          "label": "Compliance manager tasks",
+          "href": "https://www.onetonline.org/link/details/11-9199.02"
+        },
+        {
+          "label": "CBP officer tasks",
+          "href": "https://www.onetonline.org/link/details/33-3051.04"
+        },
+        {
+          "label": "Broad manager wages",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.02"
+        },
+        {
+          "label": "Broad officer wages",
+          "href": "https://www.onetonline.org/link/localwages/33-3051.04"
+        },
+        {
+          "label": "BLS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "CBP ACE instructions",
+          "href": "https://www.cbp.gov/sites/default/files/documents/ace_es_instructions_3.pdf#page=19"
+        },
+        {
+          "label": "CBP officer career",
+          "href": "https://careers.cbp.gov/s/career-paths/ofo/cbpo"
+        },
+        {
+          "label": "CBP hiring process",
+          "href": "https://careers.cbp.gov/s/applicant-resources/hiring-process"
+        },
+        {
+          "label": "California entity types",
+          "href": "https://www.sos.ca.gov/business-programs/business-entities/starting-business/types"
+        },
+        {
+          "label": "Texas LLC Form 205",
+          "href": "https://www.sos.texas.gov/sites/default/files/form-library/documents/205_boc_1.pdf"
+        },
+        {
+          "label": "CBP officer qualification aid",
+          "href": "https://careers.cbp.gov/s/applicant-resources/cbpo-qualification-aid"
+        },
+        {
+          "label": "CBP officer fitness test",
+          "href": "https://careers.cbp.gov/s/applicant-resources/cbpo-physical-fitness-test"
+        },
+        {
+          "label": "CBP broker qualifications",
+          "href": "https://www.help.cbp.gov/s/article/Article-1012?language=en_US"
+        },
+        {
+          "label": "CBP Customs Broker Guidance v2.0",
+          "href": "https://www.cbp.gov/sites/default/files/2025-08/Version%202.0%20-%20Customs%20Broker%20Guidance.pdf#page=15"
+        },
+        {
+          "label": "CBP historical officer PFT-2 fact sheet",
+          "href": "https://www.cbp.gov/sites/default/files/documents/CBP%20Officer%20Candidate%20PFT2.pdf"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

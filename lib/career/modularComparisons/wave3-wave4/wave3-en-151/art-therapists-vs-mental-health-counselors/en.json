@@ -1,0 +1,613 @@
+{
+  "pairId": "art-therapists-vs-mental-health-counselors",
+  "locale": "en",
+  "title": "Art Therapists vs. Mental Health Counselors: Plan an Art-Based Session or a Counseling Intake?",
+  "shortTitle": "Art Therapists vs. Mental Health Counselors",
+  "description": "See what changes when the same client needs an accessible first visit. Compare tools, licensed pathways, pay, schedules and a short desk exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A client says they know something is wrong but cannot find a place to start. One clinician sets out a few picture cards. Another asks what changed the week they stopped going to work. Art therapy is a better track to explore if you want to design the creative process as part of care. Mental health counseling is a better track to explore if you want to build an assessment through conversation and turn it into a plan the client can use between visits. Both jobs involve listening, a documented goal and continuing care. Look at how the job gets from the first concern to a follow-up decision.",
+    "roleA": {
+      "badgeTitle": "Art Therapists",
+      "riasecLabel": "Holland SAI",
+      "aliases": "Art therapist, LCAT where state law recognizes that title",
+      "keywords": "Art-based session, materials, client interpretation"
+    },
+    "roleB": {
+      "badgeTitle": "Mental Health Counselors",
+      "riasecLabel": "Holland SIC",
+      "aliases": "Mental health counselor, LMHC or LPCC depending on jurisdiction",
+      "keywords": "Intake, counseling, coordination"
+    },
+    "interviewBoundaryTitle": "Ask what you would own",
+    "interviewBoundaryQuestions": [
+      "If a client declines the planned activity, how much responsibility would I have to adapt the session?",
+      "Who reviews a new counseling assessment, and when would a referral stay with me for follow-up?"
+    ],
+    "riasecBoundaryNote": "Holland codes here reflect the strongest three interest dimensions in FermatMind’s occupational profile. Use them to explore activities. Qualifications, job performance and hiring require separate evidence."
+  },
+  "topology": {
+    "title": "Two ways to establish a useful next visit",
+    "summary": "The art therapy track uses the medium and the client’s own reading of it. The counseling track gathers context and agrees on a way to monitor progress. Each has to leave a record another clinician can interpret.",
+    "ariaLabel": "Art Therapists and Mental Health Counselors workflows",
+    "leftZoneTitle": "Art Therapists",
+    "leftSteps": [
+      {
+        "title": "Offer a usable activity",
+        "detail": "Match what the client wants to explore with a medium they can use."
+      },
+      {
+        "title": "Notice and ask",
+        "detail": "Separate what happened during the process from the client’s interpretation."
+      },
+      {
+        "title": "Set a follow-up",
+        "detail": "Tie the record back to the goal and identify what to revisit."
+      }
+    ],
+    "centerZoneTitle": "What crosses the handoff",
+    "upperBridge": {
+      "title": "Start with choice",
+      "line1": "Offer an accessible way to participate.",
+      "line2": "Document any limit on photography or sharing."
+    },
+    "lowerBridge": {
+      "title": "Carry forward a concrete goal",
+      "line1": "Use the agreed purpose in a handoff.",
+      "line2": "Keep unresolved questions visible to the next clinician."
+    },
+    "rightZoneTitle": "Mental Health Counselors",
+    "rightSteps": [
+      {
+        "title": "Clarify the concern",
+        "detail": "Use open intake questions to learn how a problem affects everyday functioning."
+      },
+      {
+        "title": "Organize the evidence",
+        "detail": "Distinguish client report, professional observation and gaps for assessment."
+      },
+      {
+        "title": "Close the loop",
+        "detail": "Agree on a follow-up and confirm who owns the referral or next assessment."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What the first month of work teaches you",
+    "summary": "Compare the material on the table, the information you carry into a progress note and the steps a supervisor can review.",
+    "roleAColumn": "Art Therapists",
+    "roleBColumn": "Mental Health Counselors",
+    "expandButtonLabel": "Show Education and placement, Switching between tracks and Work that builds judgment",
+    "collapseButtonLabel": "Show key differences",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Core output",
+        "roleA": "An art therapist can write a treatment note after offering a choice of media. It should say which choice the client made, what could be observed and how the client described the experience. If there is a next session, the note should help another clinician understand the reason for it.",
+        "roleB": "A counselor can write an intake or progress record that ties client concerns to a treatment plan and a review point. For a client who stopped going to work, the intake can clarify timing, effects on functioning and the support they want, while keeping unresolved assessment questions explicit.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "Materials at hand",
+        "roleA": "Art media, adapted grips, visual prompts and physical storage can shape the work as much as the scheduled appointment. A locked cabinet or restricted EHR attachment path matters when an object can identify a client. Look at the facility’s procedure before relying on an image in a report.",
+        "roleB": "An intake template can help the team remember key areas. A symptom questionnaire may guide follow-up when the setting uses it and the clinician is trained to interpret it. The EHR also records scheduling and referrals. A number on a scale by itself does not settle a treatment decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Care settings",
+        "roleA": "A rehab service, inpatient unit and community program can put different demands on the art therapist. The role may sit in a multidisciplinary team with several ways to refer a client. Before accepting, establish whether the opening includes direct clinical sessions or primarily coordinates an arts program.",
+        "roleB": "A community clinic, residential program or group practice can hire counselors. One service may emphasize short-term intake and another ongoing treatment. The setting affects case mix and how much of the role is running groups, helping with access, arranging referrals or following the same clients over time.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Daily friction and load",
+        "roleA": "The practical burden includes choosing and transporting materials, preparing space, adapting for physical or sensory needs and keeping artwork secure after a difficult session. In a high-turnover service, look at prep time between groups and whether there is help with room and supply logistics.",
+        "roleB": "A full block of appointments can turn into a long stretch of emotionally demanding conversation and unfinished records. Check how the team handles requests outside visits, safety escalation, client cancellations and assignments when the counselor’s current scope does not fit the case.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Review and responsibility",
+        "roleA": "Where state rules authorize the role, art therapy can include mental health assessment or treatment within its scope. Document the basis for an observation and how artwork is stored. A different clinical team member may own diagnosis, discharge or a referral decision under the service’s defined roles.",
+        "roleB": "A supervised clinician can gather and record information under conditions the state and employer set. In New York, diagnostic privilege has its own pathway for a qualified licensed counselor. Check who makes assessment decisions, who signs in the record and which referrals can be initiated directly.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Education and placement",
+        "roleA": "Choose a graduate program by how it teaches both clinical practice and media. A portfolio can demonstrate comfort with art to an admissions committee, while the state board reviews education and clinical experience. Ask where the program places students who want medical rehabilitation or outpatient behavioral health.",
+        "roleB": "A clinical mental health counseling degree should be evaluated against the state’s curriculum and supervised practice rules. CACREP accreditation concerns the education program. Candidates in California should review the APCC and LPCC steps and required exam against the state route before selecting placements.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "Switching between tracks",
+        "roleA": "An art therapist exploring counseling can carry over listening, observation and documentation. For the new license, check coursework and how hours are counted before relying on work already done. Clinical interviews and systematic follow-up across appointments are good skills to compare in the target training setting.",
+        "roleB": "A counselor exploring art therapy can build on collaboration around goals and referral skills. The gap is purposeful media selection, safe storage and interpreting what the client says about the activity. Review what board-recognized training would look like before advertising a new service.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "Work that builds judgment",
+        "roleA": "Look for a placement where the supervisor reviews why you changed the medium, how that affected access and how the client responded. Purchasing materials and coordinating a calendar can support the team, but repeated coordination alone offers few chances to develop session judgment.",
+        "roleB": "A role that lets you revisit a case after an intake helps you see whether the initial formulation was useful. If the job passes all cases onward, ask whether the receiving team provides feedback and whether you will be able to participate in planning, supervision or follow-up.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One referral, two intake records",
+    "summary": "A simulated outpatient clinic is deciding how to give an adult a manageable first visit after several missed appointments. One team member works with art media. Another will review the intake and follow-up.",
+    "triggerLabel": "Referral request: ",
+    "triggerBody": "The client reports they avoid opening letters about appointments. They want help attending the next one, prefer a low-pressure activity, and are willing to discuss what gets in the way.",
+    "triggerCaveat": "The clinic here is simulated. Appointment decisions and treatment notes in real practice belong to authorized people with access to the clinical record.",
+    "rows": [
+      {
+        "stage": "Record activity choice",
+        "roleLabel": "Art Therapists",
+        "tone": "roleA",
+        "verifiedFacts": "A no-photography preference is already recorded. The client agrees to try simple removable picture cards.",
+        "openGaps": "Which part of the appointment sequence feels difficult, according to the client?",
+        "actionAndApproval": "The art therapist records the material choice and asks the client to explain it. The clinical supervisor reviews what should carry into a shared plan."
+      },
+      {
+        "stage": "Make follow-up possible",
+        "roleLabel": "Mental Health Counselors",
+        "tone": "roleB",
+        "verifiedFacts": "The client wants one practical next appointment goal. The referral contains no assessment result.",
+        "openGaps": "Whether barriers are about access, distress, scheduling or a combination, and whether any symptom assessment falls within this worker’s scope.",
+        "actionAndApproval": "The counselor gathers relevant information, separates reports from conclusions and uses the clinic’s authorized review and referral route before closing the intake."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Ready for follow-up",
+    "recoveryAcceptanceCriteria": "The note includes a goal the client can recognize, a specific issue for the next appointment and the team owner for any follow-up. It respects the stated preference about images. Any clinical assessment still needing an authorized reviewer stays open.",
+    "defenseLayerNote": "Team coordination works best when both records say what the client agreed to do next. The chart can carry that purpose without turning a picture, a missed appointment or a score into a diagnosis."
+  },
+  "payAndCerts": {
+    "title": "Pay, qualifications and the first five years",
+    "summary": "Both professions combine a direct service with recordkeeping and supervision. Clarify which local license fits the work and which portions of the schedule are compensated.",
+    "salaryHeading": "U.S. wages and offer comparison",
+    "salaryBody": "National wage tables give two distinct groups, each broader than one of the career titles on this page. In BLS OEWS May 2025 the U.S. annual P10/P25/P50/P75/P90 in USD were $46,540 / $58,850 / $77,930 / $105,760 / $152,530 for Therapists, All Other (29-1129), and $38,940 / $47,100 / $59,350 / $76,530 / $97,590 for Substance Abuse, Behavioral Disorder, and Mental Health Counselors (21-1018). A mental health counselor is one part of the second group and an art therapist one part of the first. Although the rows use the same time, market and unit, none of these differences establishes a pay gap between the two specialties. OEWS covers employee straight-time gross wages and excludes overtime premiums, employer-paid benefits and self-employment.\n\nProgram funding can pay an art therapist for a block of work that includes setup and cleanup, or scope a role to hours of direct services. A counseling job can offer a salary with documentation time, an hourly rate, or pay based on completed visits. Look at what counts as a paid activity. A higher session rate loses its meaning if no-shows, mandatory training, charting and supervision consume hours the agreement treats differently.\n\nBuild a five-year budget from enrollment. Start with net tuition and required fees after grants, then add travel and any debt interest. Subtract paid work and stipends from the cash you need, while separating borrowed money from income. Show when a graduate internship starts, when supervised employment might begin and when the employer reevaluates pay. A registered apprenticeship comparison can show the value of earlier wages and smaller borrowing in other careers, but it is no shortcut through clinical approval. Use identical metro area, expected working year, benefits valuation and license stage when you compare offers.",
+    "certs": [
+      {
+        "name": "ATR-BC and art therapy licenses",
+        "officialScope": "ATCB board certification indicates a national credential. New York’s LCAT and Maryland’s LCPAT are state authorizations with separate requirements.",
+        "workplaceBoundary": "A clinic or insurer can ask for additional evidence or restrict which services it assigns. An art therapist can use the authorized title and still need orientation for a particular unit or equipment.",
+        "verificationTips": "Compare the specific ATCB category and target state instructions and obtain a written comparison of your program’s placement against state requirements.",
+        "officialLinks": [
+          {
+            "label": "AATA on credentials and state licensure",
+            "href": "https://arttherapy.org/credentials-and-licensure/",
+            "note": "Separate board credentials from state authorization."
+          },
+          {
+            "label": "New York creative arts therapist license requirements",
+            "href": "https://www.op.nysed.gov/professions/creative-arts-therapists/license-requirements",
+            "note": "General, education, experience and examination sections. Qualifying training and practice authority are separate."
+          },
+          {
+            "label": "Maryland clinical professional art therapist requirements",
+            "href": "https://health.maryland.gov/bopc/Pages/lcpat.aspx",
+            "note": "Education, supervision and ATCB and jurisprudence examinations."
+          }
+        ]
+      },
+      {
+        "name": "LPCC or LMHC",
+        "officialScope": "California licenses Professional Clinical Counselors and has an APCC registration step. New York licenses Mental Health Counselors and publishes its limited permit and diagnostic privilege rules.",
+        "workplaceBoundary": "A graduate placement, associate job and independent practice position have different review structures. Titles can sound similar across state lines while the rules and legal prefixes differ.",
+        "verificationTips": "Check accepted supervised settings, who may supervise and how the clinic tracks hours. Verify the exam with the board where you intend to work.",
+        "officialLinks": [
+          {
+            "label": "California Board of Behavioral Sciences LPCC pathway",
+            "href": "https://www.bbs.ca.gov/applicants/lpcc",
+            "note": "APCC, supervision, NCMHCE eligibility and license."
+          },
+          {
+            "label": "New York mental health counselor license requirements",
+            "href": "https://www.op.nysed.gov/professions/mental-health-counselors/license-requirements",
+            "note": "Degree review, supervised experience, examination and limited permit."
+          },
+          {
+            "label": "New York diagnostic privilege",
+            "href": "https://www.op.nysed.gov/mental-health-practitioners/Diagnostic-Privilege-for-Certain-Mental-Health-Practitioners",
+            "note": "Additional privilege available to qualified licensed and registered MFTs, MHCs and psychoanalysts."
+          }
+        ]
+      },
+      {
+        "name": "CACREP and the NCMHCE",
+        "officialScope": "CACREP accredits programs. The NCMHCE is a national counseling examination administered by NBCC and required by the California route shown here.",
+        "workplaceBoundary": "Finishing an accredited course or passing an exam does not by itself convey practice privileges. Hiring and panel participation can involve checks beyond state licensure.",
+        "verificationTips": "Verify the accreditation scope and graduation date, examination sequence and state eligibility before committing to a course or test.",
+        "officialLinks": [
+          {
+            "label": "CACREP 2024 counseling standards",
+            "href": "https://www.cacrep.org/for-programs/2024-cacrep-standards/",
+            "note": "Clinical Mental Health Counseling and Professional Practice sections. Accreditation is a program status."
+          },
+          {
+            "label": "NBCC NCMHCE exam",
+            "href": "https://www.nbcc.org/exams/ncmhce",
+            "note": "Clinical mental health counseling examination information and candidate resources."
+          },
+          {
+            "label": "California Board of Behavioral Sciences LPCC pathway",
+            "href": "https://www.bbs.ca.gov/applicants/lpcc",
+            "note": "APCC, supervision, NCMHCE eligibility and license."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Get these answers before you commit",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Caseload and scope",
+        "question": "How many types of case would I follow from intake to review, and which do I hand off at the first visit?"
+      },
+      {
+        "label": "Counting graduate work",
+        "question": "Which site and supervisor documents coursework and direct hours, and who checks that the state will accept them?"
+      },
+      {
+        "label": "Time allocation",
+        "question": "Which tasks are protected as paid time, and can I see a representative schedule with supervision and documentation built in?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare what you can learn and what you can live with",
+    "summary": "Check whether you enjoy the work itself and separately whether the placement supports it. Draft one example for each box you select so a program or hiring manager can respond concretely.",
+    "skillsHeading": "Skills to try",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Translate a goal into a medium",
+        "summary": "Sketch two ways to invite someone to communicate without requiring artistic skill.",
+        "interviewQuestions": [
+          "How much can I vary activities when the client needs a different medium?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Follow a timeline",
+        "summary": "Practice turning a broad statement about stress into a dated event, effect and question for follow-up.",
+        "interviewQuestions": [
+          "What is your standard for showing where an intake claim came from?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "Close a referral",
+        "summary": "Write down who receives a referral, what information they need and who checks it connected.",
+        "interviewQuestions": [
+          "Which staff member owns follow-up when the client has not reached the referred service?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Space and turnaround",
+        "summary": "Compare the time available for adapting, distributing and securing supplies.",
+        "interviewQuestions": [
+          "When the room is used by two teams, who controls the materials and artwork storage?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Associate supervision",
+        "summary": "Decide how much onsite consultation you need before working with unfamiliar case types.",
+        "interviewQuestions": [
+          "Who can take an urgent supervision request and how should I contact them during a shift?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "track": "roleB",
+        "label": "Caseload continuity",
+        "summary": "Look at the length of an appointment block and how much time remains for coordination.",
+        "interviewQuestions": [
+          "Can I follow a client after referral or will I see a new intake every hour?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [],
+    "crossTrackNote": "If you select skills from both columns, compare clinical placements and supervision before trying to choose by degree title alone.",
+    "offlinePrintHint": "Save the questions with the date and state of the posting. Compare one written answer about supervision with one about paid time."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute desk exercise: document a client’s first choice",
+    "summary": "Choose one track. Use the public sources as a format reference and the card as your entire case. Draft a concise note and a next action on paper.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummary": "Public anchors. The AATA artwork provisions cover permission before photographing client work. ONC’s SAFER guides describe the need for effective clinical communication in EHRs. This exercise uses a paper handoff and a simulated review chain.\n\nSimulated intake. Taylor says reminder messages make them anxious and reports setting aside two appointment letters unopened over the past seven days. Their goal is to attend the next appointment. They agree to arrange picture cards that represent opening a letter and showing up. They decline photographing the arrangement. No clinical assessment or diagnosis appears on the card. The supervisor reviews a trainee’s note and the assigned appointment coordinator checks scheduling.",
+    "publicLinks": [
+      {
+        "label": "AATA ethical principles for art therapists",
+        "href": "https://arttherapy.org/wp-content/uploads/2017/06/Ethical-Principles-for-Art-Therapists.pdf#page=6",
+        "note": "PDF page 6, provisions 4.1–4.7 on artwork, photos, storage and disclosure."
+      },
+      {
+        "label": "ONC SAFER EHR guides",
+        "href": "https://healthit.gov/resources/2025-safer-guide-clinical-communication/",
+        "note": "Clinical communication, continuity and oversight in electronic records."
+      }
+    ],
+    "taskA": {
+      "title": "Track A · Record a media choice",
+      "instruction": "Draft a short note containing the treatment goal, the proposed card activity and one specific observation you would make if Taylor agrees to proceed. Preserve the photo restriction."
+    },
+    "taskB": {
+      "title": "Track B · Draft an intake follow-up",
+      "instruction": "Record the client’s account, write one question about a barrier to the next visit, and identify the scheduling owner. Keep the cause of the unopened letters open."
+    },
+    "rubricTitle": "Check your work",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Pick one track. Pass by meeting both common checks and the two checks for your selected track.",
+    "rubricItems": [
+      "Common: Keep Taylor’s goal in the handoff.",
+      "Common: Name the supervisor as reviewer and the appointment coordinator as scheduling owner.",
+      "Track A: Describe a workable card activity and one observation.",
+      "Track A: Keep the photo refusal in the record.",
+      "Track B: Report both unopened letters and the period without diagnosing.",
+      "Track B: Write a focused follow-up question about an obstacle the client can name."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Taylor wants to attend the next appointment. Offer movable cards for opening the letter and showing up. If Taylor proceeds, record which step they place first and ask what the arrangement means to them. I would keep their account separate from the visible sequence. The note would preserve Taylor’s refusal of photography and include text only. The trainee’s supervisor reviews the record, then the assigned appointment coordinator can verify scheduling. The activity is a way to talk through the steps Taylor chooses to describe.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Taylor reports leaving two appointment letters unopened over the past seven days and wants to attend the next appointment. I would ask what made the first letter hard to open and what reminder would be easier to use. The reason remains open. I would record the answer as Taylor’s report and avoid drawing a diagnostic conclusion from the unopened letters. The supervisor reviews the trainee’s note. The assigned appointment coordinator checks the next slot and uses the appointment process the clinic has authorized."
+  },
+  "tools": {
+    "title": "Choose your next career tool",
+    "summary": "Pick the tool that answers the question you still have.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "accent",
+        "title": "Holland Career Interest Test",
+        "description": "Explore activity preferences before ruling out either path.",
+        "purposeHint": "Use this when you still need a vocabulary for the work that attracts you.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleA",
+        "title": "Career Planning and Work Style Test",
+        "description": "Check preferences for everyday work, pace and working conditions.",
+        "purposeHint": "Choose this step when the job environments matter more than the titles.",
+        "ctaLabel": "Explore work conditions",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two roles",
+        "tone": "roleB",
+        "title": "Career Compare",
+        "description": "Put a different pair of careers side by side when your shortlist changes.",
+        "purposeHint": "Use it when you have a new comparison in mind.",
+        "ctaLabel": "Open Career Compare",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Worksheet",
+        "tone": "neutral",
+        "title": "Career Interest Worksheet",
+        "description": "Record the question you want to resolve and save your interview notes.",
+        "purposeHint": "Use this once you know what evidence you want to collect.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Art Therapists",
+        "href": "/en/career/jobs/art-therapists"
+      },
+      {
+        "label": "Mental Health Counselors",
+        "href": "/en/career/jobs/mental-health-counselors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "entry",
+      "question": "Does an art therapy degree lead to a counseling license?",
+      "answer": "It can establish graduate clinical education, but the target board decides which courses and supervised work it accepts. California separates APCC registration, experience and the LPCC examination route. New York publishes a distinct LMHC education and limited permit sequence. Verify against the state checklist before deciding whether to take additional courses or collect a new set of supervised hours."
+    },
+    {
+      "id": "scope",
+      "question": "How do I tell counseling from a supportive arts role?",
+      "answer": "Find the treatment goal, charting responsibility and named supervisor in the posting and then verify practice authority. A group that offers a chance to socialize through art can be valuable in its own right. A clinical art therapy service uses the process and client response in a treatment relationship. In counseling, look for assessment, a plan, follow-up or referral duties rather than relying on words like “wellness” or “facilitator.”"
+    },
+    {
+      "id": "pay",
+      "question": "What parts of a counseling or art therapy offer are worth comparing?",
+      "answer": "Separate guaranteed cash from payments that depend on visits completed, group enrollment or another condition. Clarify whether lead work, independent licensure or more complex cases enters salary reviews. Identify positions that let you develop a treatment plan and get feedback, since a shift entirely spent on scheduling or material inventory may do little for your clinical portfolio. Put offers from the same city and license stage on a common workweek that includes prep, supervision, travel and notes. Keep the fixed and variable portions from the written terms separate in your comparison."
+    },
+    {
+      "id": "load",
+      "question": "Which job has less emotionally difficult work?",
+      "answer": "Choose by setting and support rather than medium. An art therapy session can bring up material a client finds hard to describe. A counseling shift can involve a concentrated run of interviews, decisions and charting. Review the types of clients the program serves and how staff consult before and after a high-intensity appointment. A short break in the calendar only helps if you can actually use it."
+    },
+    {
+      "id": "skills",
+      "question": "Is a symptom questionnaire enough to make a counseling assessment?",
+      "answer": "A structured tool can give the conversation a starting point. The counselor has to interpret the response in the client’s context, collect additional information and determine which decision is within their scope. In an intake role, check how scores are reviewed, which questions trigger follow-up and who is authorized to perform diagnosis or develop an assessment-based plan."
+    },
+    {
+      "id": "ai",
+      "question": "What could documentation AI help with in 2026?",
+      "answer": "Epic AI Charting can draft sections of a visit note, for example. If the clinic approves a tool for the setting, the clinician verifies the source of each statement and signs what the record supports. An art therapist checks that descriptive language stays faithful to the client and that no prohibited image is captured. A counselor checks for invented symptoms, missing timeline and unearned diagnostic labels. In a covered environment, the organization must evaluate how protected information is processed under HHS cloud guidance. Clinical assessment and permissions remain human responsibilities."
+    },
+    {
+      "id": "move",
+      "question": "Can I start with a community role while preparing for graduate school?",
+      "answer": "Yes, if the duties fit the role you are authorized to perform. An accessible arts program can teach material adaptation, and a service coordination job can teach how referrals reach a client. Neither automatically earns clinical hours. Ask the graduate program and the state board what counts and use early work to test a concrete responsibility without advertising clinical services."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "u.s.-roles-and-wage-evidence",
+      "title": "U.S. roles and wage evidence",
+      "links": [
+        {
+          "label": "O*NET: Art Therapists",
+          "href": "https://www.onetonline.org/link/summary/29-1129.01",
+          "note": "Tasks, work activities and occupation identity."
+        },
+        {
+          "label": "O*NET: Mental Health Counselors",
+          "href": "https://www.onetonline.org/link/summary/21-1014.00",
+          "note": "Tasks, work activities and occupation identity."
+        },
+        {
+          "label": "O*NET national wages for Art Therapists",
+          "href": "https://www.onetonline.org/link/localwages/29-1129.01",
+          "note": "BLS May 2025 annual national 10th, 25th, 50th, 75th and 90th percentiles. See wage crosswalk and scope in the pay section."
+        },
+        {
+          "label": "O*NET national wages for Mental Health Counselors",
+          "href": "https://www.onetonline.org/link/localwages/21-1014.00",
+          "note": "BLS May 2025 annual national 10th, 25th, 50th, 75th and 90th percentiles. See wage crosswalk and scope in the pay section."
+        },
+        {
+          "label": "BLS May 2025 national release, Table 1",
+          "href": "https://www.bls.gov/news.release/ocwage.t01.htm",
+          "note": "Use the detailed six-digit SOC rows. The release gives the hourly median, employment and means; the linked O*NET wage view gives all five annual percentiles."
+        },
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Concepts: covered employees and straight-time wage inclusions and exclusions."
+        }
+      ]
+    },
+    {
+      "id": "graduate-education-and-licensing",
+      "title": "Graduate education and licensing",
+      "links": [
+        {
+          "label": "New York creative arts therapist license requirements",
+          "href": "https://www.op.nysed.gov/professions/creative-arts-therapists/license-requirements",
+          "note": "General, education, experience and examination sections. Qualifying training and practice authority are separate."
+        },
+        {
+          "label": "Maryland clinical professional art therapist requirements",
+          "href": "https://health.maryland.gov/bopc/Pages/lcpat.aspx",
+          "note": "Education, supervision and ATCB and jurisprudence examinations."
+        },
+        {
+          "label": "AATA on credentials and state licensure",
+          "href": "https://arttherapy.org/credentials-and-licensure/",
+          "note": "Separate board credentials from state authorization."
+        },
+        {
+          "label": "New York mental health counselor license requirements",
+          "href": "https://www.op.nysed.gov/professions/mental-health-counselors/license-requirements",
+          "note": "Degree review, supervised experience, examination and limited permit."
+        },
+        {
+          "label": "New York diagnostic privilege",
+          "href": "https://www.op.nysed.gov/mental-health-practitioners/Diagnostic-Privilege-for-Certain-Mental-Health-Practitioners",
+          "note": "Additional privilege available to qualified licensed and registered MFTs, MHCs and psychoanalysts."
+        },
+        {
+          "label": "California Board of Behavioral Sciences LPCC pathway",
+          "href": "https://www.bbs.ca.gov/applicants/lpcc",
+          "note": "APCC, supervision, NCMHCE eligibility and license."
+        },
+        {
+          "label": "CACREP 2024 counseling standards",
+          "href": "https://www.cacrep.org/for-programs/2024-cacrep-standards/",
+          "note": "Clinical Mental Health Counseling and Professional Practice sections. Accreditation is a program status."
+        },
+        {
+          "label": "NBCC NCMHCE exam",
+          "href": "https://www.nbcc.org/exams/ncmhce",
+          "note": "Clinical mental health counseling examination information and candidate resources."
+        },
+        {
+          "label": "BLS Occupational Outlook Handbook: counselors",
+          "href": "https://www.bls.gov/ooh/community-and-social-service/substance-abuse-behavioral-disorder-and-mental-health-counselors.htm",
+          "note": "Duties, work environment and How to Become. Statistics aggregate three counselor groups."
+        }
+      ]
+    },
+    {
+      "id": "clinical-records-and-client-choice",
+      "title": "Clinical records and client choice",
+      "links": [
+        {
+          "label": "AATA ethical principles for art therapists",
+          "href": "https://arttherapy.org/wp-content/uploads/2017/06/Ethical-Principles-for-Art-Therapists.pdf#page=6",
+          "note": "PDF page 6, provisions 4.1–4.7 on artwork, photos, storage and disclosure."
+        },
+        {
+          "label": "ONC SAFER EHR guides",
+          "href": "https://healthit.gov/resources/2025-safer-guide-clinical-communication/",
+          "note": "Clinical communication, continuity and oversight in electronic records."
+        },
+        {
+          "label": "HHS HIPAA guidance on cloud computing",
+          "href": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+          "note": "Business associate and safeguards guidance for covered data, not a certification for note software."
+        },
+        {
+          "label": "SAMHSA shared decision-making in mental health",
+          "href": "https://library.samhsa.gov/product/shared-decision-making-mental-health-care/sma09-4371",
+          "note": "The research agenda and client participation context are distinct from employer protocols."
+        },
+        {
+          "label": "Epic 2026 AI Charting release",
+          "href": "https://www.epic.com/epic/post/epic-ai-charting-rolls-out-alongside-an-expanding-set-of-built-in-ai-capabilities/",
+          "note": "February 4, 2026 release documents draft-note capabilities. It does not establish use or outcomes in either role."
+        }
+      ]
+    },
+    {
+      "id": "training-costs",
+      "title": "Training costs",
+      "links": [
+        {
+          "label": "Federal Student Aid: evaluate offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Separate grant aid from loans and compare net price."
+        },
+        {
+          "label": "U.S. Department of Labor: Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/",
+          "note": "Shows the paid apprenticeship model used as a cash-flow comparison, not a qualifying graduate pathway."
+        }
+      ]
+    }
+  ]
+}

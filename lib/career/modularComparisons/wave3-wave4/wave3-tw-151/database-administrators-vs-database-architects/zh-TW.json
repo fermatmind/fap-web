@@ -1,0 +1,556 @@
+{
+  "pairId": "database-administrators-vs-database-architects",
+  "locale": "zh-TW",
+  "title": "資料庫管理師 vs 資料庫架構師：樣本已讀回，課程代碼還能對上嗎",
+  "shortTitle": "資料庫管理師 vs 資料庫架構師",
+  "description": "比較資料庫管理與資料庫架構。用一張課程模型審閱卡分辨讀回證據、主外鍵及設計批准，附臺灣薪資口徑。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "R7 課程模型審閱卡的 B2 有 C01 和 C02 的兩列讀回證明，課程索引卻找不到報名 E02 所指的 C03。資料庫管理師核讀回及其範圍。資料庫架構師釐清課程、報名主鍵和引用關係，再向業務確認缺碼處理。",
+    "roleA": {
+      "badgeTitle": "資料庫管理師",
+      "riasecLabel": "何倫 CIE",
+      "aliases": "DBA、資料庫管理",
+      "keywords": "讀回證據、維護、驗收"
+    },
+    "roleB": {
+      "badgeTitle": "資料庫架構師",
+      "riasecLabel": "何倫 CIE",
+      "aliases": "資料模型架構、資料庫設計",
+      "keywords": "主鍵、外鍵、資料模型"
+    },
+    "interviewBoundaryTitle": "先看證明樣本，還是決定資料的關係",
+    "interviewBoundaryQuestions": [
+      "聘缺負責驗收可證範圍，還包括夜間維護嗎？",
+      "設計會由誰批准，能否和業務討論新欄位及引用規則？"
+    ],
+    "riasecBoundaryNote": "何倫前三兩職均為事務、研究、企業，獨立簡碼均是 CI。喜歡驗證可用性或推敲長期資料規則，需要看交件親自分辨。"
+  },
+  "topology": {
+    "title": "樣本確實讀到，模型還要查規則",
+    "summary": "同一版審閱卡記了兩種驗收。資料庫管理看原紀錄與適用範圍，架構看資料應如何保持辨識和引用。設計批准、資料驗收及實際變更各有書面。",
+    "ariaLabel": "左方資料庫管理看讀回樣本，右方資料模型看識別與引用。",
+    "leftZoneTitle": "管理端核證據和範圍",
+    "leftSteps": [
+      {
+        "title": "找這次的讀回原件",
+        "detail": "查版本、證明、日期、資料範圍、預期與已讀結果，讓接手人知道兩列樣本已證到哪。"
+      },
+      {
+        "title": "把樣本例外寫可核",
+        "detail": "讀回不代表資料模型或業務規則有驗收。若份數、欄位或批次的另列證明尚欠，找文管或原件提供人。"
+      },
+      {
+        "title": "交管理核定和回查",
+        "detail": "留一次內件審核和責任範圍，後續正式變更要走組織批准。"
+      }
+    ],
+    "centerZoneTitle": "R7 把資料語意與驗收佐證分欄",
+    "upperBridge": {
+      "title": "讀回貼哪版",
+      "line1": "檔案版、兩列內容、審閱角色",
+      "line2": "圈證明適用樣本"
+    },
+    "lowerBridge": {
+      "title": "規格貼哪版",
+      "line1": "欄位、主鍵及外鍵、缺碼",
+      "line2": "圈誰負責釐清"
+    },
+    "rightZoneTitle": "架構端先定識別和引用",
+    "rightSteps": [
+      {
+        "title": "定實體、名稱與主鍵",
+        "detail": "把課程和報名分為兩個物件。每筆需可識別，主鍵欄的值要唯一並不可空。"
+      },
+      {
+        "title": "用外鍵說明有效引用",
+        "detail": "若報名列必須對課程，外鍵欄應引用課程可以辨識的鍵。遇課程目錄缺碼時先追業務來源、有效期間及這版定義。"
+      },
+      {
+        "title": "讓規格提案能被覆核",
+        "detail": "在圖上標已知、尚未決的資料規則及負責人；等課程業務和設計權責審閱。正式採用與資料上線另行核可。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七列比較管理維護與模型架構",
+    "summary": "先看前五列的交付及責任。展開 2 列看作品門檻、值班與跨部門工作。",
+    "roleAColumn": "資料庫管理師",
+    "roleBColumn": "資料庫架構師",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合入行與工作代價",
+    "rows": [
+      {
+        "id": "work",
+        "dimension": "日常交付物",
+        "roleA": "交資料庫的維護與驗收紀錄，明列證據版本、何時驗到及資料或服務的範圍。",
+        "roleB": "交資料模型圖、欄位字典、主外鍵及待確認的業務規則，讓開發、維護和使用者有可共讀的定義。",
+        "defaultVisible": true
+      },
+      {
+        "id": "proof",
+        "dimension": "什麼算有證據",
+        "roleA": "有來源的備份記錄、讀回摘要及覆核結果，逐版列驗證範圍。只見匯出或畫面時保留缺證。",
+        "roleB": "現行業務流程、資料字典、示例、對業務訪談及批准。字典說可以引用時要能回答課程何以存在。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "工作工具",
+        "roleA": "用原廠管理文件、變更工單、資料備份台帳、驗收紀錄和狀態看板。專案工具管理查閱資格。",
+        "roleB": "用資料模型圖工具、欄位字典、版本管理及設計審查清單。工程設計、驗證與發布可由不同角色負責。",
+        "defaultVisible": true
+      },
+      {
+        "id": "limits",
+        "dimension": "誰准用及簽署",
+        "roleA": "可提資料驗收或維護建議。正式環境由使用人、主管或事件責任人授權，管理人旁注證據邊界。",
+        "roleB": "可提實體、欄位與引用規則。資料所有者確認業務含義，從規格過渡到正式變更還需公司授權。",
+        "defaultVisible": true
+      },
+      {
+        "id": "people",
+        "dimension": "通常交給誰",
+        "roleA": "與維護、服務使用者、存檔責任人、資料保護及驗收角色合作。問誰安排值班和測試欄。",
+        "roleB": "與產品、業務、開發、資料保護與維護角色協作。圖畫得好以外，還要讓負責者願意核定語意。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "入行與作品",
+        "roleA": "可帶匿名驗收表或版本證據表，重點為你曾經負責的資料及值班範圍。雇主軟體及證照依職缺。",
+        "roleB": "可做欄位字典與帶兩個例外的簡單圖。面談用決策紀錄說明設計的有效範圍和曾與誰協作。",
+        "defaultVisible": false
+      },
+      {
+        "id": "pressure",
+        "dimension": "工時與工作代價",
+        "roleA": "值班、恢復驗收、紀錄整理及跨日等待可能比日間調整花更多時間。核津貼、夜間被叫回和補休。",
+        "roleB": "資料模型牽涉既有系統、業務與跨團隊工作，常需多次核定，問改規格、上線協作與值班分工和時間。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "R7 審閱卡留著一組讀回及一筆缺碼",
+    "summary": "這張圖可放到內部審查，但先留樣本與引用缺證。交圖無須真資料或變更服務。",
+    "triggerLabel": "R7 課程模型：",
+    "triggerBody": "B2 有 C01 和 C02 的兩列讀回證明，B3 僅有存檔登記。課程索引只有 C01、C02；報名 E01 指 C01，E02 指 C03。",
+    "triggerCaveat": "A 資料庫主管核、驗收承辦依核可登錄。B 架構審查人核、設計文管登錄。未准正式變更、資料上線或刪除。",
+    "rows": [
+      {
+        "stage": "讀回可證範圍",
+        "roleLabel": "資料庫管理師",
+        "tone": "roleA",
+        "verifiedFacts": "B2 查到 C01、C02 兩列讀回證明。",
+        "openGaps": "B3 只有存檔登記，請原驗收紀錄人補。",
+        "actionAndApproval": "資料庫主管核內件，驗收承辦依核可登錄。"
+      },
+      {
+        "stage": "引用來源待查",
+        "roleLabel": "資料庫架構師",
+        "tone": "roleB",
+        "verifiedFacts": "E01 指 C01，索引中找得到。",
+        "openGaps": "E02 指 C03，當前兩列課程索引查無，問課務資料所有者。",
+        "actionAndApproval": "架構審查人核內件，設計文管依核可登錄。"
+      },
+      {
+        "stage": "分開審查與實際改動",
+        "roleLabel": "資料審查",
+        "tone": "roleB",
+        "verifiedFacts": "R7 只用於紙面審閱。",
+        "openGaps": "正式變更、資料上線或刪除未核。",
+        "actionAndApproval": "先取得缺證，再回權責審同版。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交圖與交證據都能看出不確定的那一列",
+    "recoveryAcceptanceCriteria": "把資料和紙面圖、證明日期、責任人和批准動作用同一代號交接。文件中的樣本能說明哪一列存在，但正式方案仍要核可。",
+    "defenseLayerNote": "所有資料都是合成題卡，未接任何真實服務。"
+  },
+  "payAndCerts": {
+    "title": "資料庫管理與架構的薪資都在寬組",
+    "summary": "同一個職稱可能由資訊部、電信、軟體公司或顧問團隊聘用。實際底薪、責任與值班先對到職缺。",
+    "salaryHeading": "同一資通合組的平均與行業分列",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本分兩種期間。各數依序為 114 年 7 月底在職全時受僱者的平均經常性月薪（新臺幣元），及 113 年全年均在職全時受僱者的平均全年薪資所得（新臺幣萬元）。表 3 資訊及通訊專業人員（含系統分析、程式設計、資料庫及網路專業人員）平均新臺幣 75,442 元／121.3 萬元。表 12 出版影音及資通訊業的同列總計平均 80,088 元／119.3 萬元，出版業分列平均 64,228 元／88.9 萬元。兩種資料庫職務均未單列，寬組平均不能相減當作同縣市兩個職名的薪差。調查排除金門、連江、公共行政業、國防部所屬軍事機關工廠、免辦工商登記的團體福利社或消費合作社、學校實習場所、救濟機關習藝所與監獄人犯作業場所等，也不含部分工時、無酬家屬、自營作業者及未支薪雇主。\n\n資料庫管理看固定本薪、輪值津貼、額外出勤及服務驗收的職務加給。架構看固定職等、設計責任津貼、跨團隊時間，以及里程碑或績效另計。若同時有值班，問職缺責任比例與安排。\n\n合訂本另外公布 113 年全年均在職的全時受僱員工平均全年薪資所得，是薪資扣繳憑單上的給付總額與法定不計入薪資課稅的退撫提撥金額之和；兩項統計的期間與在職條件不同。在同縣市、同職級與同聘別算書面年度本薪及固定津貼，跟條件獎金和專案費用分欄。時間包含輪值、跨團隊會議、驗收後補證和夜間出勤，才有可比的有效工時。",
+    "certs": [
+      {
+        "name": "管理證據和原廠用途",
+        "officialScope": "PostgreSQL 官方文件說明備份和還原各自的用途。這些不是單一職務的通用執業證照。",
+        "workplaceBoundary": "內部讀回文件、服務可用與正式變更依組織角色。只看一筆存檔或樣本，不宣告整套環境驗收。",
+        "verificationTips": "問雇主需要哪種資料庫經驗、可以讀何種證明及是否須輪值。",
+        "officialLinks": [
+          {
+            "label": "PostgreSQL 19 備份與還原概念",
+            "href": "https://www.postgresql.org/docs/19/backup.html",
+            "note": "第 25 章首頁，借備份及還原兩種用語；練習只讀紙本。"
+          }
+        ]
+      },
+      {
+        "name": "資料模型責任與欄位概念",
+        "officialScope": "PostgreSQL 主鍵與外鍵文件可核唯一識別與有效引用；數位發展部開放資料規範可借欄位說明的查核方式。",
+        "workplaceBoundary": "資料模型的欄位可由架構提案，需和業務核課程代碼、識別及無法引用的處理方式。紙面只做資料關係和未決。",
+        "verificationTips": "面談核你能否主持模型、和業務覆核以及誰核發布。職缺可要求工作經驗或特定產品訓練。",
+        "officialLinks": [
+          {
+            "label": "PostgreSQL 19 資料約束",
+            "href": "https://www.postgresql.org/docs/19/ddl-constraints.html",
+            "note": "第 5.5.4、5.5.5 節，只看主鍵唯一且不可空與外鍵引用概念。"
+          },
+          {
+            "label": "數位發展部資料集詮釋資料標準規範",
+            "href": "https://file.data.gov.tw/content/%E8%B3%87%E6%96%99%E9%9B%86%E8%A9%AE%E9%87%8B%E8%B3%87%E6%96%99%E6%A8%99%E6%BA%96%E8%A6%8F%E7%AF%84_%E6%A0%B8%E5%AE%9A%E7%89%88_.pdf#page=15",
+            "note": "第 15 頁欄位、型態、選填和範例；公開平臺指引可替代。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談說清楚自己負責什麼",
+    "interviewChecklistQuestions": [
+      {
+        "label": "值班",
+        "question": "誰核資料庫證明，夜間支援有哪些條件？"
+      },
+      {
+        "label": "資料字典",
+        "question": "架構有權和業務核對缺碼嗎？"
+      },
+      {
+        "label": "文件",
+        "question": "設計同意、驗收回覆和生產變更誰批准？"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜R7 課程模型審閱卡",
+    "summary": "選一軌，用純紙本寫可證和待查。所有課程、報名編號只供辨識，文字保留原版、未知和接手對口。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開材料讀概念：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "PostgreSQL 19 備份與還原概念",
+        "href": "https://www.postgresql.org/docs/19/backup.html",
+        "note": "第 25 章首頁，借備份及還原兩種用語；練習只讀紙本。"
+      },
+      {
+        "label": "PostgreSQL 19 資料約束",
+        "href": "https://www.postgresql.org/docs/19/ddl-constraints.html",
+        "note": "第 5.5.4、5.5.5 節，只看主鍵唯一且不可空與外鍵引用概念。"
+      }
+    ],
+    "factSummaryHeading": "離線桌面卡：",
+    "factSummary": "同一 R7 課程模型卡。A 的 B2 有 C01 和 C02 的讀回紀錄，B3 只有存檔登記，原驗收紀錄人可補。B 的課程索引只列 C01、C02。課程代碼與報名單號分別是各自的主鍵；報名表的課程代碼為外鍵。E01 指 C01，E02 指 C03，課務資料所有者可查。A 資料庫主管核、驗收承辦依核可登錄；B 架構審查人核、設計文管依核可登錄。只核內審，正式變更、資料上線與刪除未准。讀回紀錄只涵蓋已列樣本，課程索引是紙面當期版本。",
+    "taskA": {
+      "title": "A 軌｜附可查的紙面證明",
+      "instruction": "寫 B2 能證的兩個課程代碼、B3 待誰補。"
+    },
+    "taskB": {
+      "title": "B 軌｜寫引用例外",
+      "instruction": "寫報名表用哪欄連課程、哪些代碼能對及找誰補。"
+    },
+    "rubricTitle": "兩軌各有四條",
+    "rubricHeading": "先共用再對本軌",
+    "rubricPassRule": "選一軌，達兩條共用與本軌兩條再對答案。",
+    "rubricItems": [
+      "共用：R7 只核內審，正式變更、資料上線與刪除未准。讀回紀錄只涵蓋已列樣本，課程索引是紙面當期版本。",
+      "共用：本軌具名核可人先核，指定承辦按核可登錄。",
+      "A軌：B2 的讀回紀錄僅證明課程 C01、C02 兩列。",
+      "A軌：B3 只見存檔登記，請原驗收紀錄人補。",
+      "B軌：報名表的課程代碼是外鍵；E01 指 C01，索引可見。",
+      "B軌：E02 指 C03，當前索引無此碼；請課務資料所有者查。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "R7 管理欄先附 B2 的讀回紀錄，只證所列 C01、C02 兩列；課程索引只代表紙面當期版本。B3 只有存檔登記，請原驗收紀錄人補紙本。我把附件與待補各自列明。若接手的人想把結論用到別版，應先查與那一版相符的新證明。資料庫主管核內件，驗收承辦依核可登錄。這版只供內審，正式變更、資料上線及刪除均未准。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "R7 的讀回只證已列樣本。設計欄留報名表課程代碼為外鍵，E01 引用 C01，現有課程索引可對。E02 指 C03，但當前只列 C01 和 C02，請課務資料所有者查該碼和適用版次，先保留兩筆報名的原列。架構審查人核內件，設計文管依核可登錄。仍只做內審，不能因這一頁缺碼推定原課程無效；正式變更、資料上線或刪除都未批准。"
+  },
+  "thirtyDayPlugin": {
+    "badge": "臺灣公開材料",
+    "title": "四週做一份可比較的模型及佐證",
+    "summary": "PostgreSQL 與官方資料指引可公開讀。另造場館會議室或圖書借閱的紙上欄位，四週可從離線自出題完成。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "資料庫管理師",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "看 PostgreSQL 備份章的備份及還原的目的。離線做會議室資料版 A4、A5，設保存、讀回日期與驗收人三欄。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "取公開平臺指引的欄位說明與型態，加一個「證明適用範圍」及「內容是否聚合」欄，自訂兩筆證明。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "依原廠備份章做一張資料版本和可證範圍對照，題外新增兩個日期及一欄核可：A4 見一筆房間，A5 僅存檔。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交一張會議室假例的證明表，附原件、待覆核和不確定範圍。請同學只用紙面判有無權改版。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "資料庫架構師",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀 PostgreSQL 主鍵、外鍵概念。離線另畫場館清冊 H01、H02 和會議室申請 F01、F02，取各自不空且唯一的代碼。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "借國立公共資訊圖書館公開館舍資料的館名、郵遞區號及網址欄，紙上加自訂場館代碼、來源和可空說明。假設 F02 參照 H03，保留待問。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "依主外鍵概念增加一個「代碼可能在新版才出現」欄。把已對應、未在這份表找到、欄位由誰確認分開。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交兩張欄位字典及原件表，請同學找一筆可引用、一筆待查，說明模型內部核可與正式採用的分工。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "你願意追哪一種未知",
+    "summary": "拿一張紙面作品詢問，能否查原件、提出改善和看到核可，再決定你想走維護或設計。",
+    "skillsHeading": "可證明的作品能力",
+    "skillsOptions": [
+      {
+        "id": "limit",
+        "track": "roleA",
+        "label": "懂得限制證明範圍",
+        "summary": "寫清楚已讀幾筆、版次和有何原件。",
+        "interviewQuestions": [
+          "驗收時我能看回讀紀錄或只收通知？"
+        ]
+      },
+      {
+        "id": "own",
+        "track": "roleA",
+        "label": "能接輪值和交件",
+        "summary": "提證據、待查與下一人。",
+        "interviewQuestions": [
+          "誰核臨時值班、如何完成紙面驗收？"
+        ]
+      },
+      {
+        "id": "diagram",
+        "track": "roleB",
+        "label": "能清楚命名資料實體",
+        "summary": "說明每列如何辨識和引用父列。",
+        "interviewQuestions": [
+          "能否和業務確認字典和調整版本？"
+        ]
+      },
+      {
+        "id": "review",
+        "track": "roleB",
+        "label": "能追模型的核可",
+        "summary": "保留錯碼、來源和授權範圍。",
+        "interviewQuestions": [
+          "誰決定關聯規則何時可採用？"
+        ]
+      }
+    ],
+    "conditionsHeading": "面談問工作負荷",
+    "conditionsOptions": [
+      {
+        "id": "shift",
+        "track": "roleA",
+        "label": "願意負擔必要值班",
+        "summary": "比較日班支援、半夜出勤及補休。",
+        "interviewQuestions": [
+          "過去一個月大概有幾班，怎麼算？"
+        ]
+      },
+      {
+        "id": "dialogue",
+        "track": "roleB",
+        "label": "能與業務長期溝通",
+        "summary": "模型常需要反覆補定義及覆核。",
+        "interviewQuestions": [
+          "如果兩個部門同欄不同意誰拍板？"
+        ]
+      },
+      {
+        "id": "owner",
+        "track": "roleB",
+        "label": "能接受模型與專案責任",
+        "summary": "先說明自己可獨立規劃哪種資料。",
+        "interviewQuestions": [
+          "誰核資料模型、又由誰提交變更？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "用最近一次模型或驗收退件回放，請對方給你看要你負責的紙面交付與批准點。"
+    ],
+    "crossTrackNote": "維護和設計兩段都要能清楚寫範圍，主管問你修正時用原件而不是記憶。",
+    "offlinePrintHint": "寫一筆版次、負責人、可證與待查，面談時帶著問題。"
+  },
+  "tools": {
+    "title": "依現在的問題選一項工具",
+    "summary": "先選你需要確認的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "找你偏好的資料判斷",
+        "description": "選更喜歡讀證據或設計資料關係的探索方向。",
+        "purposeHint": "還在找方向",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核工作方式與時間",
+        "description": "比較輪值、會議和審查來回。",
+        "purposeHint": "已有方向，想核條件",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "雙職業對比",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "比較其他資料模型工作",
+        "description": "看相近工作分工和必要證據。",
+        "purposeHint": "想看另一組工作",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試前準備",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "留下一個角色和原件問題",
+        "description": "記驗收範圍、關聯資料與批准責任。",
+        "purposeHint": "想留一項具體行動",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "資料庫管理師職業檔案",
+        "href": "/zh-TW/career/jobs/database-administrators"
+      },
+      {
+        "label": "資料庫架構師職業檔案",
+        "href": "/zh-TW/career/jobs/database-architects"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "資料庫管理師和資料庫架構師會一起工作嗎？",
+      "answer": "經常需要對接。管理提供當前資料可驗收範圍和維護限制，架構負責提出新模型及資料規則，誰核正式改動取決於組織授權。"
+    },
+    {
+      "id": "pay",
+      "question": "兩個職位的薪酬怎麼問？",
+      "answer": "問本薪範圍、固定值班或職務津貼、加班及獎金。定級與調薪問相關年資、是否負責驗收或設計核決。以最近一份審閱紀錄問能否查原件、提方案並追核可，辨認只轉表或更新欄位的缺。同縣市、職級與聘別比保底和有效工時。"
+    },
+    {
+      "id": "bounds",
+      "question": "開放資料範例能直接當我公司的規則嗎？",
+      "answer": "可借公開的欄位、撰寫方式和示例作紙上練習。公司資料在真業務中依目的、權責及既有規範判，問來源持有人及批准者。"
+    },
+    {
+      "id": "work",
+      "question": "為什麼已讀回仍有課程代碼缺件？",
+      "answer": "讀回的範圍只及樣本。是否有有效引用則要追課程索引、版次及業務定義。兩條證據用相同案例也能獨立缺件。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 能自己決定欄位或服務變更嗎？",
+      "answer": "可協助草擬字典、比較准用的文字資料與列待查，同事仍需核來源、業務語意、讀回可證範圍及批准。未獲同意的真資料留在正式環境。"
+    },
+    {
+      "id": "salary",
+      "question": "資通專業平均是兩種資料庫工作的實際薪資嗎？",
+      "answer": "官方為 114 年 7 月底在職全時受僱群的當月平均經常性薪資，涵蓋系統分析、程式設計、資料庫和網路專業人員。產業分列仍是不同母群的寬組。"
+    },
+    {
+      "id": "proof",
+      "question": "面試沒有可公開的產線資料怎麼準備？",
+      "answer": "畫自設的欄位、主外鍵、待證及批准人。另一側寫一張匿名讀回表，只描述可證與未知，不交真系統名稱或資料。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "a",
+      "title": "A 軌職務與試做原證",
+      "links": [
+        {
+          "label": "PostgreSQL 19 備份與還原概念",
+          "href": "https://www.postgresql.org/docs/19/backup.html",
+          "note": "第 25 章首頁，借備份及還原兩種用語；練習只讀紙本。"
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "title": "B 軌職務與試做原證",
+      "links": [
+        {
+          "label": "PostgreSQL 19 資料約束",
+          "href": "https://www.postgresql.org/docs/19/ddl-constraints.html",
+          "note": "第 5.5.4、5.5.5 節，只看主鍵唯一且不可空與外鍵引用概念。"
+        },
+        {
+          "label": "數位發展部資料集詮釋資料標準規範",
+          "href": "https://file.data.gov.tw/content/%E8%B3%87%E6%96%99%E9%9B%86%E8%A9%AE%E9%87%8B%E8%B3%87%E6%96%99%E6%A8%99%E6%BA%96%E8%A6%8F%E7%AF%84_%E6%A0%B8%E5%AE%9A%E7%89%88_.pdf#page=15",
+          "note": "第 15 頁欄位、型態、選填和範例；公開平臺指引可替代。"
+        },
+        {
+          "label": "政府資料開放平臺指引",
+          "href": "https://data.gov.tw/about/doc?chapter=11&doc=4",
+          "note": "看定義、欄位及資料資源說明。"
+        },
+        {
+          "label": "國立公共資訊圖書館公開館舍資料",
+          "href": "https://data.gov.tw/dataset/99567",
+          "note": "公開欄位可見館名、郵遞區號及網址；練習代號為自訂。"
+        }
+      ]
+    },
+    {
+      "id": "wage",
+      "title": "職類與行業薪資",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查合訂本",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "表 3 PDF 31、表 12 PDF 118；同資通專業合組。"
+        }
+      ]
+    }
+  ]
+}

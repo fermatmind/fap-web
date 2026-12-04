@@ -1,0 +1,626 @@
+{
+  "pairId": "electrical-and-electronics-drafters-vs-electrical-engineers",
+  "locale": "en",
+  "title": "Electrical and Electronics Drafters vs. Electrical Engineers: Redline the Drawing or Decide What Changes?",
+  "shortTitle": "Electrical and Electronics Drafters vs. Electrical Engineers",
+  "description": "Compare electrical drafting and engineering through drawing release, design decisions, education, professional licensing, and U.S. pay.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A contractor opens two drawings for the same pump controller and finds two different tags. One person tracks every place that tag appears. Another decides whether the new equipment changes what the system must do. Electrical and electronics drafters turn agreed engineering inputs into a drawing set other people can use. Electrical engineers define what the design must accomplish, evaluate changes and specify the evidence for review. Both may edit the same drawing. If you enjoy following a discrepancy through a complete set and getting the handoff right, look closely at drafting. If your first question is which requirements or calculations have to change, explore engineering. Compare job ads by the work you would be trusted to deliver and the decisions you would have to send upstairs.",
+    "roleA": {
+      "badgeTitle": "Electrical and Electronics Drafters",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Electrical Drafter, Printed Circuit Board Designer",
+      "keywords": "Wiring diagram, revision cloud, sheet index, drawing release"
+    },
+    "roleB": {
+      "badgeTitle": "Electrical Engineers",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Electrical Design Engineer, Electrical Project Engineer",
+      "keywords": "Single-line diagram, load schedule, requirements and design verification"
+    },
+    "interviewBoundaryTitle": "Find out what the title buys you on the team",
+    "interviewBoundaryQuestions": [
+      "For drafting roles, show me a change that crossed the wiring diagram and equipment schedule. What did the drafter correct, and what went back to engineering?",
+      "For engineering roles, show me a change the engineer evaluated. Who checked the load assumptions, and who released the revised package?"
+    ],
+    "riasecBoundaryNote": "A drafter may like the concrete work of following a wiring diagram and the orderly work of keeping the sheet history clean. An engineer may also enjoy the investigative side of reconciling a requirement with incomplete evidence. Both roles reward learning how the other team reads the file. The Holland letters identify the three highest dimensions in FermatMind’s occupational interest vector. Use them to compare what sounds engaging. Judge skill, training, eligibility and employer selection separately."
+  },
+  "topology": {
+    "title": "How a new drawing revision reaches release",
+    "summary": "The two sides start with different evidence and meet at the configuration baseline: the agreed record of what the team is using. Follow each side from its input through the handoff, then check whose review is still open.",
+    "ariaLabel": "How a new drawing revision reaches release",
+    "leftZoneTitle": "Drawing production",
+    "leftSteps": [
+      {
+        "title": "Read the markup",
+        "detail": "Start from the released document index. Match the requested edit to the affected layout, wiring diagram and equipment schedule. Preserve the source mark so another reader can trace it."
+      },
+      {
+        "title": "Prepare a coordinated revision",
+        "detail": "Put the approved change into the sheets and record the revision. If a tag or cross-reference disagrees with the approved inputs, log a discrepancy for the discipline reviewer."
+      },
+      {
+        "title": "Submit the check set",
+        "detail": "Give document control the changed-sheet list together with the approval reference. Keep the working revision distinct from the released copy."
+      }
+    ],
+    "centerZoneTitle": "Controlled revision package",
+    "upperBridge": {
+      "title": "From drafting",
+      "line1": "Discrepancy and affected sheet IDs",
+      "line2": "Include original reference and open item"
+    },
+    "lowerBridge": {
+      "title": "From engineering",
+      "line1": "Disposition and affected requirements",
+      "line2": "Identify follow-up and review owner"
+    },
+    "rightZoneTitle": "Engineering decision",
+    "rightSteps": [
+      {
+        "title": "Identify the requirement",
+        "detail": "Clarify the purpose of the equipment change and which part of the design needs reconsideration. Verify the assumptions used in the load schedule before drafting changes are treated as final."
+      },
+      {
+        "title": "Compare the evidence",
+        "detail": "Determine whether the reported mismatch is clerical or changes the engineering basis. Record which requirements and verification records the change affects."
+      },
+      {
+        "title": "Submit the disposition",
+        "detail": "Send the decision and conditions to the named engineering reviewer. Return an approved instruction and clear list of affected documents to the person maintaining the drawing set."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare a week of work",
+    "summary": "A job on a consulting project can feel different from a job inside a product factory. The useful unit of comparison is the deliverable your manager accepts at the end of the week.",
+    "roleAColumn": "Electrical and Electronics Drafters",
+    "roleBColumn": "Electrical Engineers",
+    "expandButtonLabel": "Show 3 more rows: Employers and cycles, What gets reworked, Transferable experience",
+    "collapseButtonLabel": "Hide the 3 extra rows",
+    "rows": [
+      {
+        "id": "dimension-1",
+        "dimension": "Core deliverable",
+        "roleA": "A usable wiring or layout drawing package: title blocks, revision notes, drawing IDs and matches between sheets. A junior can own the completeness of a check set even when key design inputs still come from another discipline. Compare how much of the role involves checking against redlines and how much involves preparing a coordinated set.",
+        "roleB": "A requirement, design decision and verification plan that explain what the system will do and how the project will judge it. A single-line diagram or load schedule can carry those decisions. A junior may prepare the evidence under review so someone accountable can see where the inputs came from.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-2",
+        "dimension": "First-line tools",
+        "roleA": "AutoCAD Electrical and the document-control system can sit beside a bill of materials or symbol library. DWG Compare can surface changed geometry and revision clouds, leaving the drafter to determine whether a difference came from an approved redline or an uncontrolled edit. Ask which master file owns identifiers.",
+        "roleB": "The drawing may share space with calculations, a spreadsheet load schedule and a requirements table. The value is documenting why a number belongs in the decision and what evidence would invalidate it. Ask which files are read together in a review and who owns the model inputs.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-3",
+        "dimension": "Approval and signatures",
+        "roleA": "A drafter can flag ambiguity, prepare sheets and record check comments. A drawing checker or document-control coordinator can have internal release duties. For covered regulated documents, the responsible licensee handles the legal signature and seal when required under the governing state rules.",
+        "roleB": "The engineer may recommend changes, resolve technical comments or review calculations within assigned scope. A professional seal sits with the licensee in responsible charge where required. A project reviewer’s approval and document control’s controlled issue answer different questions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-4",
+        "dimension": "Work setting and trade-offs",
+        "roleA": "Long stretches doing focused screen work can alternate with review meetings and interruptions from new markups. Existing-condition documentation can involve a site visit. The frustration is getting a sheet ready for issue and then discovering the assigned input is stale, requiring several other sheets to be checked again.",
+        "roleB": "Office analysis can spill into a coordination meeting, field observation or a test review. There can be pressure to answer before supplier facts arrive. The trade-off is carrying an open technical question through review and explaining why the release should wait, even if several groups are already ready.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-5",
+        "dimension": "Entry and career changes",
+        "roleA": "BLS identifies the associate degree as the typical detailed-occupation entry education. A career changer can show an index, markups and a checked revision package that demonstrates document discipline. Ask whether the first assignment is isolated redline cleanup or checking several sheets and tracking their shared references.",
+        "roleB": "BLS identifies a bachelor’s degree as typical. An engineering internship can document how you turned a requirement into a checked decision under a reviewer. Drafting experience already gives you drawing literacy. Add the technical analysis and engineering education the actual entry role expects.",
+        "defaultVisible": true
+      },
+      {
+        "id": "dimension-6",
+        "dimension": "Employers and cycles",
+        "roleA": "Examples include a manufacturer’s design service group, an engineering services firm or a contractor’s drawing team. Product revisions can move after supplier changes, while construction sets move around review and issue dates. Ask the team which cycle drives backlog when project budgets tighten.",
+        "roleB": "Examples include utilities, manufacturers and engineering services firms. Compare utility or building-project milestones with a product engineering backlog. A role may follow an upgrade from requirements through verification or cover one portion of a larger project.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-7",
+        "dimension": "What gets reworked",
+        "roleA": "A late markup can create several versions of the same tag or leave a reference pointing to a retired sheet. Rework may mean tracing each dependent sheet and identifying which version somebody received. Get a real example of how the team discovers a stale reference before release.",
+        "roleB": "A revised supplier specification can invalidate a design assumption and force reconsideration of evidence, budgets or dates. Good review notes narrow precisely what must be rechecked and what can still be used. Expect more questions when the original reasoning was undocumented.",
+        "defaultVisible": false
+      },
+      {
+        "id": "dimension-8",
+        "dimension": "Transferable experience",
+        "roleA": "Naming, document reviews and configuration control transfer to controls documentation, equipment catalogs and manufacturing support. Keep an example that shows how a missed reference affected a downstream reader, and what you did to surface it before the packet went out.",
+        "roleB": "Requirements, assumptions and evidence transfer to project engineering, validation and integration. Keep an example where someone challenged an input and you revised or defended your recommendation with a traceable record. Writing down the decision counts as part of the engineering work.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One discrepancy, two review paths",
+    "summary": "An office renovation uses the same controller name in the equipment record and contractor drawing set. In this simulated handoff the team needs clarity on whether the package contains a drafting error or an unapproved engineering change.",
+    "triggerLabel": "What came back: ",
+    "triggerBody": "A new wiring diagram calls the controller CP-14. The released equipment schedule still says CP-41. The change request cites a new enclosure, but the source supplier record has no approved revision.",
+    "triggerCaveat": "These are desk records for a simulated project. The designated leads below act only within the example workflow. Jobsite and regulated-project authority follows the actual employer and jurisdiction.",
+    "rows": [
+      {
+        "stage": "Trace the tag",
+        "roleLabel": "Drafter",
+        "tone": "roleA",
+        "verifiedFacts": "The wiring sheet, equipment schedule and change request can be identified by revision.",
+        "openGaps": "Which tag engineering intends to keep and whether this is still a document-only change.",
+        "actionAndApproval": "Log the references as a pending discrepancy. Route technical intent to electrical discipline review and leave the released set intact."
+      },
+      {
+        "stage": "Resolve the basis",
+        "roleLabel": "Electrical engineer",
+        "tone": "roleB",
+        "verifiedFacts": "An enclosure model was requested. The latest approved equipment record still controls the release baseline.",
+        "openGaps": "Whether the new enclosure affects an interface or verification requirement.",
+        "actionAndApproval": "Submit a disposition with affected records to the named engineering lead. If technical evidence is missing, record the hold reason instead of authorizing the new package."
+      },
+      {
+        "stage": "Issue the controlled set",
+        "roleLabel": "Drafter and document control",
+        "tone": "roleA",
+        "verifiedFacts": "A signed internal disposition and checked sheet index can link the original issue to its replacement.",
+        "openGaps": "Any missing required legal seal or custodian approval still blocks the release path.",
+        "actionAndApproval": "Prepare the check copy. Document control issues the approved revision under the example’s authority after receiving the complete approvals."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When the revised packet can be issued",
+    "recoveryAcceptanceCriteria": "The released index, approved tag and changed sheets agree. Engineering disposition specifies whether evidence needs updating, and the document-control release record contains the approval reference and outgoing revision.",
+    "defenseLayerNote": "If two master files still disagree, keep that discrepancy visible. A completed PDF tells the next person where to look. A release record tells them which version they are authorized to use."
+  },
+  "payAndCerts": {
+    "title": "Pay, school costs and signatures",
+    "summary": "The same title can pay differently in a utility office and a factory drawing group. Compare national pay as a range of job outcomes, then check how hours, site assignment and a qualified reviewer change a specific offer.",
+    "salaryHeading": "May 2025 annual wage percentiles and offer math",
+    "salaryBody": "The upper end of drafting overlaps the lower half of engineering: the drafter 90th percentile, $120,290, is close to the engineer median of $120,630. May 2025 BLS OEWS shows the annual 10th, 25th, 50th, 75th and 90th percentiles, in that order. Electrical and Electronics Drafters (17-3012): $50,040 / $61,430 / $76,870 / $96,730 / $120,290. Electrical Engineers (17-2071): $76,550 / $92,830 / $120,630 / $152,950 / $184,300. These are separate detailed occupation rows from the same U.S. release, in annual dollars. California medians were $78,310 and $144,040 respectively, versus $77,830 and $119,010 in New York. The same-period, same-market rows can be subtracted as descriptive wage comparisons. A city, starter job or individual requires its own evidence. The survey covers wage and salary employees. Straight-time wages exclude overtime premiums and employer benefits, and the survey excludes self-employment.\n\nAn hourly drafting offer prices paid drawing time. Look separately at overtime eligibility and how a rush issue is staffed. A salaried engineering offer pays a base across analysis, reviews and coordination. Discretionary bonuses, a site stipend and a retention award can have separate rules. Where one employer uses salary bands for both, the grade may distinguish owning a checked issue set from taking responsibility for a technical decision, but the written plan controls any premium. State PE eligibility is a separate question from whether the employer pays for it or assigns work that counts toward it.\n\nFor two offers in the same city, compare guaranteed base cash, paid hours, dependable overtime or cash bonus and uncovered travel. Keep benefits and contingent awards separate. Then build the same year-one to year-five calendar for each entry route. A technical college or associate pathway may allow an earlier paycheck, while an engineering bachelor’s can add tuition, interest and delayed full-time earnings. Record grants as a reduction in price, paid co-op months as earnings and debt repayment separately. For an actual paid trainee or Registered Apprenticeship offer, use the dated wage steps and paid classroom terms. Calculate the fifth-year cumulative balance and full-time role earnings separately.",
+    "certs": [
+      {
+        "name": "Professional Engineer and responsible charge",
+        "officialScope": "In the United States the state board determines who can offer regulated engineering services, with education, exam and experience rules. California identifies Electrical as a practice-act branch and identifies covered final documents that require the responsible licensee’s signature and seal.",
+        "workplaceBoundary": "A team may divide drafting, design, checking and document-control release. The licensee's legal signature has its own scope. Texas recognizes bounded private-entity activities, including certain product work by personnel under the entity’s direct supervision and control.",
+        "verificationTips": "Verify the state, exact project and client, who has responsible charge, which documents actually carry a seal and any required firm status. A job title or passage of an exam alone does not convey signing authority.",
+        "officialLinks": [
+          {
+            "label": "NCEES engineering licensure",
+            "href": "https://ncees.org/licensure",
+            "note": "Education, experience and examinations; state boards determine the exact route."
+          },
+          {
+            "label": "California 2026 Professional Engineers Act",
+            "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf",
+            "note": "Sections 6730, 6735.3 and 6737.3: electrical practice, document signing and sealing, and limited contractor provisions."
+          },
+          {
+            "label": "Texas Engineering Practice Act and Rules, June 18, 2026",
+            "href": "https://pels.texas.gov/downloads/lawrules.pdf",
+            "note": "Occupations Code §1001.057, rule §137.33: limits of private-entity exemption and sealing responsibilities."
+          }
+        ]
+      },
+      {
+        "name": "Education and early career screening",
+        "officialScope": "The BLS describes typical education for each detailed occupation. Employer screening varies separately from licensure. Grants and scholarships reduce net price and loans create future repayment obligations.",
+        "workplaceBoundary": "Review an actual offer or job description for degree and experience screens, and ask which supervised deliverable you could cite as relevant experience. Verify credit transfer and degree requirements separately with the program.",
+        "verificationTips": "Get the written net-price estimate and aid terms, then compare paid internship or co-op calendars with course sequencing and the earliest employer start date.",
+        "officialLinks": [
+          {
+            "label": "BLS Employment Projections, Table 1.2",
+            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+            "note": "Detailed SOC typical entry education and on-the-job training; no site-specific hiring inference."
+          },
+          {
+            "label": "Federal Student Aid financial aid dictionary",
+            "href": "https://studentaid.gov/articles/financial-aid-dictionary/",
+            "note": "Net price, grants, scholarships and loans."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions for an offer with drawing or engineering duties",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Drawings",
+        "question": "Does the base rate cover a straight 40-hour week? How are late project releases and return trips counted?"
+      },
+      {
+        "label": "Engineering scope",
+        "question": "Which documents require responsible charge, and who reviews work prepared by an entry-level engineer?"
+      },
+      {
+        "label": "Paid development",
+        "question": "How is classroom time treated, and whose signature verifies the experience account I would later use?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 days",
+    "title": "Build a drawing-control or engineering evidence portfolio",
+    "summary": "Use the free source pages linked below and paper or a spreadsheet. Make new documents for an imaginary equipment upgrade, with no design drawings or employer files. Keep the output short enough for a reviewer to follow your sources.",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "Drawing-control track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Build a baseline inventory with NASA’s configuration identification section. Use an invented three-sheet package and record a title, stable ID, revision and owner for each. A reviewer should be able to find exactly one current copy of each named sheet."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the AutoCAD LT COMPARE documentation to design a paper review legend. Prepare two simple tables with a deliberately introduced label mismatch and a deliberate duplicate. Annotate which differences the software concept could surface and which need a human interpretation."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "From O*NET’s drafting duties, choose a wiring drawing, a layout drawing and one equipment list. Make a dependency map using filenames and references only. Pick one proposed metadata change and demonstrate that you have identified every dependent sheet in your example."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use NASA’s configuration change-control section to assemble a document issue packet. Include a chronology of three revisions and one intentionally open discrepancy. A peer should be able to point to the current version, the original request and the decision that would authorize the next release."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "Electrical engineering evidence track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the O*NET Electrical Engineers tasks to choose a paper deliverable involving a requirement and its acceptance evidence. Write four project statements for a desk-only example, identify whose inputs you would need and mark two unknowns that prevent a defensible recommendation."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a requirements traceability register based on NASA’s configuration-management inputs. Give three requirements a unique ID and source. Map one quality record to the relevant requirement and leave a missing record visibly unfilled so a reader can identify it."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the California board’s signing and sealing provisions and the Texas private-entity provision. Make a one-page decision map for an internal manufacturer review and a regulated project inquiry. Include a separate firm, reviewer and personal-seal question for each paper scenario."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare an engineering disposition memo using NASA’s description of proposing and evaluating changes. Compare two document dispositions, explain why one needs more evidence and list who should review the recommendation. A reviewer should be able to separate your proposed action from the final release decision."
+          }
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a drawing release packet",
+    "summary": "Choose one track. Use the public configuration-control reference for roles and keep your work to paper. Read the simulated rows below, then write a short handoff. The file IDs and approval ladder belong to the exercise.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public sources: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Desk materials: ",
+    "publicLinks": [
+      {
+        "label": "NASA Systems Engineering Handbook, Configuration Management",
+        "href": "https://www.nasa.gov/reference/6-5-configuration-management/",
+        "note": "Sections 6.5.1.1 and 6.5.1.2.2–3: inputs, baseline IDs, approvals and change-control roles. Cross-industry concept reference; exercise data and permissions are simulated."
+      }
+    ],
+    "taskA": {
+      "title": "Track A — drawing check set",
+      "instruction": "Write a check-set note that names the two affected sheets, gives the discrepancy, and states the status of the release packet. Identify the specific instruction that would let you update the index."
+    },
+    "taskB": {
+      "title": "Track B — engineering disposition",
+      "instruction": "Write an engineering review note that separates the verified baseline from the proposed change and the open requirement. State which evidence must be supplied, who approves the disposition and who ultimately issues the package."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass both common checks and both checks for your selected track.",
+    "rubricItems": [
+      "Common: Name E-20 C and E-31 B as released references and preserve baseline Q7.",
+      "Common: Mark R-17 open because the supplier identifier sheet is missing and Q8 lacks approval.",
+      "Track A: Identify the Q8 layout markup and the Q7 wiring callout as a mismatch across two sheets.",
+      "Track A: Route the question to the electrical lead. Update the check set and index only after the authorized instruction.",
+      "Track B: Tie the missing evidence to R-4, keeping the proposed tag separate from the confirmed one.",
+      "Track B: Name who approves the disposition and who issues the reviewed set."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "R-17 is open. Released layout E-20 C and wiring E-31 B both support Q7. The new E-20 markup proposes Q8, which disagrees with the Q7 wiring callout. There is no supplier identifier sheet establishing Q8 and no approval for the proposal. I would send both references to the electrical engineering lead and keep the released index as issued. After an approved instruction identifies the intended tag and affected sheets, I can prepare the revised check set and index for review.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "The verified baseline for R-17 is Q7 on E-20 C and E-31 B. Q8 is still a proposal and the supplier identifier sheet is missing. Requirement R-4 needs that evidence before issue, so I would leave the change open and request the supplier record from the project owner. The assigned electrical engineering lead approves the technical disposition. Once the drafter’s checked index and revisions agree with that decision, the document-control coordinator issues the package.",
+    "factSummary": "Simulated change R-17 proposes changing an equipment tag on a released configuration. Released index C lists layout E-20 at C and wiring E-31 at B. The layout C title block lists Q7. The checked wiring B callout also lists Q7.\n\nThe new markup for E-20 calls it Q8. The supplier identifier sheet confirming Q8 is missing. The requirements register also contains “R-4 — confirmed identifier required before issue.” No review entry approves using Q8 yet.\n\nPaper permissions: the assigned electrical engineering lead approves the technical disposition. The drafter prepares a check set after an approved instruction. The document-control coordinator issues it after the reviewed index and drawing revisions match."
+  },
+  "checklist": {
+    "title": "Separate work evidence from work conditions",
+    "summary": "Use one statement about something you can show and one about a condition you need. Neither list determines which job you qualify for. The concrete examples help you tell an entry job from a title with a vague assignment.",
+    "skillsHeading": "Skills to demonstrate",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Trace a cross-reference",
+        "summary": "Find where a change appears in a drawing index, markup and equipment list. Bring the evidence references so a reviewer can replay your reasoning.",
+        "interviewQuestions": [
+          "Can a junior trace an entire drawing change or do they correct isolated sheets?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleB",
+        "label": "Defend an assumption",
+        "summary": "Name a requirement and the document that supports an input. Mark the consequence if that input changes.",
+        "interviewQuestions": [
+          "How are assumption changes discussed during an engineering review?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "label": "Write a clear hold point",
+        "summary": "Record which decision is pending, what evidence is missing and whose review moves it.",
+        "interviewQuestions": [
+          "Could you show a recent review comment and how the owner followed up?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleA",
+        "label": "Schedule pressure",
+        "summary": "Choose whether you can handle several releases and concurrent markups before a deadline.",
+        "interviewQuestions": [
+          "Which weeks or project gates tend to compress the drawing workload?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleB",
+        "label": "Field availability",
+        "summary": "Choose how much travel, field observation or supplier coordination you can accommodate.",
+        "interviewQuestions": [
+          "What did an actual travel week look like for someone on this team?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "label": "Access to mentoring",
+        "summary": "Decide whether supervised review time and written feedback are necessary during your first year.",
+        "interviewQuestions": [
+          "Which day-to-day reviewer would explain why my packet did or didn’t pass?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "For drafting roles, show me a change that crossed the wiring diagram and equipment schedule. What did the drafter correct, and what went back to engineering?"
+    ],
+    "crossTrackNote": "Strong drawing skills can coexist with a dislike of late issue deadlines. An interest in investigations can coexist with a need for predictable travel. Carry the two judgments into the interview as separate questions.",
+    "offlinePrintHint": "Print or copy the selected questions before your conversation."
+  },
+  "tools": {
+    "title": "Choose the next question to pursue",
+    "summary": "Bring a clean example of a changed drawing or engineering decision to your next conversation. If the main obstacle is your shortlist or a condition, choose the tool that answers that question.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "description": "Map which kinds of work activities hold your attention.",
+        "purposeHint": "Use it while your career direction is still open.",
+        "ctaLabel": "Explore your interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities, work style and job conditions.",
+        "purposeHint": "Use it when the work environment or weekly schedule is the sticking point.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the shortlist",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two occupations",
+        "description": "Put another occupation next to one of these roles and compare their public profiles.",
+        "purposeHint": "Use it once you have two plausible alternatives.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record next actions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Organize your interview questions",
+        "description": "Capture one example of a role’s work and the questions you still need answered.",
+        "purposeHint": "Use it before your next interview or informational conversation.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read both full job profiles",
+    "profileLinks": [
+      {
+        "label": "Electrical and Electronics Drafters",
+        "href": "/en/career/jobs/electrical-and-electronics-drafters"
+      },
+      {
+        "label": "Electrical Engineers",
+        "href": "/en/career/jobs/electrical-engineers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "overlap",
+      "question": "Do electrical engineers work in CAD too?",
+      "answer": "Yes, especially when a drawing expresses a requirement or engineering decision. Ask what stage is in your own assignment. An engineer may author the design diagram and work through its implications. A drafter may maintain sheet-level details, change marks and consistency across the set. In a role titled Electrical Designer, request the actual responsibilities for checking, decision-making and release. Ask which part you would own three months after joining."
+    },
+    {
+      "id": "pay",
+      "question": "How does compensation grow in either job?",
+      "answer": "First compare which responsibility the pay grade recognizes. 1. Break a drafting offer into guaranteed hours, weekend premium and issue-deadline overtime. For engineering, check base, project award eligibility and paid travel time where offered. 2. Check whether checker progression, independent drawing-package responsibility, technical review leadership or licensure affects grading or annual reviews. 3. Reject a title upgrade that still limits you to tracing old sheets or logging changes you never see resolved. 4. Normalize both offers over the same work calendar and city. Price unpaid travel and waiting time separately. In a year with no bonus, see whether you can still absorb loan payments and mandatory expenses."
+    },
+    {
+      "id": "automation",
+      "question": "What can drafting and engineering software automate in 2026?",
+      "answer": "AutoCAD LT 2026 COMPARE can highlight differences between two drawing files in revision clouds. Use the highlight to direct a reader back to the changed geometry or record. A person checks whether a change belongs to the approved instruction and whether the comparison included the relevant sheet and reference. Engineering verifies whether a technical requirement changed. A named reviewer still signs off on the disposition or the drawing release under the project’s rules."
+    },
+    {
+      "id": "license",
+      "question": "When does a PE license matter?",
+      "answer": "It matters when an assignment calls for regulated practice, sealing or responsible charge under the state’s rules. A manufacturer’s internal work may fall within a statutory exemption with conditions. In California the board classifies Electrical as a practice-act branch. Texas describes narrower private-entity conditions to examine before assuming an exemption. Ask what you would submit to a client or regulator, who makes the technical decision and who holds the applicable signature authority."
+    },
+    {
+      "id": "degree",
+      "question": "Can a drafter move into electrical engineering?",
+      "answer": "Yes, if the education and project experience match the engineering roles they target. Document-control work builds the ability to keep assumptions traceable. Start with a checked school or internship deliverable that compares constraints and explains how evidence supports a decision. Check which courses transfer before paying for a program. If your goal is PE licensure, verify board rules separately from a supervisor’s willingness to give you design work."
+    },
+    {
+      "id": "portfolio",
+      "question": "What should I show in a first interview?",
+      "answer": "Bring one traceable deliverable per job you are seriously considering. A drafting candidate can show an invented document index and a coordinated change history. An engineering candidate can show how a requirement, assumption and review condition came together in a school or public-project example. Describe what you personally resolved and what stayed with a supervisor. Make it possible for the interviewer to follow from the requested change to the evidence of review."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupation and entry evidence",
+      "links": [
+        {
+          "label": "BLS Occupational Outlook Handbook, Drafters",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/drafters.htm",
+          "note": "What They Do, Work Environment and How to Become One."
+        },
+        {
+          "label": "BLS Occupational Outlook Handbook, Electrical and Electronics Engineers",
+          "href": "https://www.bls.gov/ooh/architecture-and-engineering/electrical-and-electronics-engineers.htm",
+          "note": "Duties, employers, degree and licensing sections; OEWS comparison uses separate detailed wage rows."
+        },
+        {
+          "label": "BLS Employment Projections, Table 1.2",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Detailed SOC typical entry education and on-the-job training; no site-specific hiring inference."
+        },
+        {
+          "label": "2018 Standard Occupational Classification Manual",
+          "href": "https://www.bls.gov/soc/2018/soc_2018_manual.pdf",
+          "note": "Detailed occupation definitions and excluded occupations; use the individual SOC code printed above."
+        },
+        {
+          "label": "Electrical and Electronics Drafters — O*NET 17-3012.00",
+          "href": "https://www.onetonline.org/link/summary/17-3012.00#Tasks",
+          "note": "Tasks, alternate job titles, software and work context for this occupation."
+        },
+        {
+          "label": "Electrical Engineers — O*NET 17-2071.00",
+          "href": "https://www.onetonline.org/link/summary/17-2071.00#Tasks",
+          "note": "Tasks, alternate job titles, software and work context for this occupation."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 OEWS pay sources",
+      "links": [
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Scope of survey; wage and salary employees, straight-time wage definition and exclusions."
+        },
+        {
+          "label": "Electrical and Electronics Drafters — National wage row",
+          "href": "https://www.onetonline.org/link/localwages/17-3012.00",
+          "note": "May 2025 BLS OEWS through O*NET: annual percentiles, row 17-3012.00 for National."
+        },
+        {
+          "label": "Electrical and Electronics Drafters — California wage row",
+          "href": "https://www.onetonline.org/link/localwages/17-3012.00?st=CA",
+          "note": "May 2025 BLS OEWS through O*NET: annual percentiles, row 17-3012.00 for California."
+        },
+        {
+          "label": "Electrical and Electronics Drafters — New York wage row",
+          "href": "https://www.onetonline.org/link/localwages/17-3012.00?st=NY",
+          "note": "May 2025 BLS OEWS through O*NET: annual percentiles, row 17-3012.00 for New York."
+        },
+        {
+          "label": "Electrical Engineers — National wage row",
+          "href": "https://www.onetonline.org/link/localwages/17-2071.00",
+          "note": "May 2025 BLS OEWS through O*NET: annual percentiles, row 17-2071.00 for National."
+        },
+        {
+          "label": "Electrical Engineers — California wage row",
+          "href": "https://www.onetonline.org/link/localwages/17-2071.00?st=CA",
+          "note": "May 2025 BLS OEWS through O*NET: annual percentiles, row 17-2071.00 for California."
+        },
+        {
+          "label": "Electrical Engineers — New York wage row",
+          "href": "https://www.onetonline.org/link/localwages/17-2071.00?st=NY",
+          "note": "May 2025 BLS OEWS through O*NET: annual percentiles, row 17-2071.00 for New York."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Practice, hiring and education references",
+      "links": [
+        {
+          "label": "NASA Systems Engineering Handbook, Configuration Management",
+          "href": "https://www.nasa.gov/reference/6-5-configuration-management/",
+          "note": "Sections 6.5.1.1 and 6.5.1.2.2–3: inputs, baseline IDs, approvals and change-control roles. Cross-industry concept reference; exercise data and permissions are simulated."
+        },
+        {
+          "label": "AutoCAD LT 2026 COMPARE command",
+          "href": "https://help.autodesk.com/cloudhelp/2026/ENU/AutoCAD-LT/files/GUID-4B96F5FD-C9CF-4E2E-996E-E00914F8D99E.htm",
+          "note": "Compare command, highlighting and revision clouds."
+        },
+        {
+          "label": "California 2026 Professional Engineers Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf",
+          "note": "Sections 6730, 6735.3 and 6737.3: electrical practice, document signing and sealing, and limited contractor provisions."
+        },
+        {
+          "label": "California professional engineer application",
+          "href": "https://www.bpelsg.ca.gov/applicants/appintrope.shtml",
+          "note": "Professional Engineer Licensure Available in California: practice acts and title acts."
+        },
+        {
+          "label": "Texas Engineering Practice Act and Rules, June 18, 2026",
+          "href": "https://pels.texas.gov/downloads/lawrules.pdf",
+          "note": "Occupations Code §1001.057, rule §137.33: limits of private-entity exemption and sealing responsibilities."
+        },
+        {
+          "label": "NCEES engineering licensure",
+          "href": "https://ncees.org/licensure",
+          "note": "Education, experience and examinations; state boards determine the exact route."
+        },
+        {
+          "label": "Federal Student Aid financial aid dictionary",
+          "href": "https://studentaid.gov/articles/financial-aid-dictionary/",
+          "note": "Net price, grants, scholarships and loans."
+        },
+        {
+          "label": "U.S. Department of Labor Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/about-us",
+          "note": "Registered Apprenticeship and paid pathways with work-based learning."
+        }
+      ]
+    }
+  ]
+}

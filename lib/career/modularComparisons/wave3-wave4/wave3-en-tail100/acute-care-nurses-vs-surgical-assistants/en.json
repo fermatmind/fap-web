@@ -1,0 +1,555 @@
+{
+  "hero": {
+    "directAnswer": "On a hospital service, an acute care RN assesses patients, monitors changes and coordinates nursing care across a shift. A surgical first assistant works alongside the surgeon and directly supports the operative team within assigned duties and supervision. Those jobs may meet in the same perioperative service. The nurse tracks care over time and across handoffs. The assistant’s main work is direct support during the operation, with facility credentialing and assignment records establishing its scope. Choose the nursing route for assessment and continuity across a patient’s stay. Choose surgical assisting if you want a role attached to an operative team and its schedule.",
+    "roleA": {
+      "badgeTitle": "Acute Care Nurse",
+      "riasecLabel": "Holland SIR",
+      "aliases": "Acute Care Nurse, Staff Nurse",
+      "keywords": "Registered nurse, shift handoff, receiving acknowledgment"
+    },
+    "roleB": {
+      "badgeTitle": "Surgical Assistant",
+      "riasecLabel": "Holland RCS",
+      "aliases": "Surgical First Assistant, Certified Surgical First Assistant (CSFA)",
+      "keywords": "Operative team, assignment record, credential verification"
+    },
+    "interviewBoundaryTitle": "Ask which role and unit the posting actually describes",
+    "interviewBoundaryQuestions": [
+      "Which nursing license, unit orientation and handoff responsibility apply to this role?",
+      "Which credential review, supervision and specific assignments does the surgical team require?"
+    ],
+    "riasecBoundaryNote": "Holland interests describe preferences. Nursing and surgical assisting have separate education, credential and employer requirements."
+  },
+  "topology": {
+    "title": "A shared case has separate nursing and operative records",
+    "summary": "Verify which responsibilities transfer across units and which credentials or approvals apply to the assigned role.",
+    "ariaLabel": "Perioperative team documentation",
+    "leftZoneTitle": "Acute care nursing",
+    "leftSteps": [
+      {
+        "title": "Identify the nursing assignment",
+        "detail": "The nurse’s shift duties follow the practice setting, approved scope and staffing plan. Review which unit owns the work and which role receives the handoff."
+      },
+      {
+        "title": "Make continuity visible",
+        "detail": "Document relevant information using the approved record and distinguish an open item from one that a receiving colleague has acknowledged. Use the source and time so the next person can find it."
+      },
+      {
+        "title": "Record who received the handoff",
+        "detail": "Identify the current owner and use the facility’s handoff process. Inform the appropriate team when an acknowledgment or a responsibility is still missing."
+      }
+    ],
+    "centerZoneTitle": "Where the records meet",
+    "upperBridge": {
+      "title": "One team, two forms of evidence",
+      "line1": "A nursing handoff documents continuity and the next responsible nurse.",
+      "line2": "An operative roster documents assistant assignment and supervision."
+    },
+    "lowerBridge": {
+      "title": "Credentials, acceptance and assignment",
+      "line1": "They can be maintained in different tools and by different teams.",
+      "line2": "An acknowledgment on one record cannot fill an approval gap on another."
+    },
+    "rightZoneTitle": "Surgical assisting",
+    "rightSteps": [
+      {
+        "title": "Read the assigned scope",
+        "detail": "Identify the credentialed role and the specific roster entry. The employer establishes what the role may cover and who supervises it."
+      },
+      {
+        "title": "Match evidence to the assignment",
+        "detail": "A qualification record can support a credentialing decision. A current facility assignment and supervisor confirmation have their own evidence."
+      },
+      {
+        "title": "Document unresolved status",
+        "detail": "Send the team coordinator a clear note if the verification or approval is missing. Preserve the qualification version and who owns the unresolved assignment."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight differences in nursing and surgical assisting",
+    "summary": "Five rows open by default. Expand 3 more: Typical employers and industries, Shift schedule, Progression.",
+    "roleAColumn": "Acute Care Nurse",
+    "roleBColumn": "Surgical Assistant",
+    "expandButtonLabel": "Show 3 rows: Typical employers and industries, Shift schedule, Progression",
+    "collapseButtonLabel": "Hide 3 rows: Typical employers and industries, Shift schedule, Progression",
+    "rows": [
+      {
+        "id": "core-work-product",
+        "dimension": "Core work product",
+        "roleA": "Acute care assessment, monitoring and coordinated nursing care across a unit or shift. The nursing record captures observations and the handoff carries unresolved care responsibilities to the next assigned nurse.",
+        "roleB": "Direct assistance to a surgeon during an operation within the first assistant’s assigned scope and supervision. The team’s documentation records who worked in that role. Credential checks and room assignments establish eligibility for the work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "frontline-tools",
+        "dimension": "Frontline tools",
+        "roleA": "An electronic health record, bedside monitoring systems and shift report tools support assessment, observation and coordination. The employer sets the orientation and documentation expectations for each acute care unit.",
+        "roleB": "Operative team equipment and shared case documentation support the first assistant’s work under surgeon supervision. The roster and credentialing file establish assignment. Ask what part of the assistant’s contribution goes into the facility record.",
+        "defaultVisible": true
+      },
+      {
+        "id": "who-owns-the-decision",
+        "dimension": "Who owns the decision",
+        "roleA": "The RN is accountable for nursing judgment within the applicable scope and facility policy. A receiving nurse acknowledges a handoff when assigned.",
+        "roleB": "The surgical assistant works under the applicable supervisory and assignment rules. Employers may check credentials, approve roles and limit assignments separately from state authorization.",
+        "defaultVisible": true
+      },
+      {
+        "id": "working-conditions-and-friction",
+        "dimension": "Working conditions and friction",
+        "roleA": "A busy unit can combine patient and family communication, rapid staff handoffs and rotating hours. Ask how the unit handles interruptions and who covers an open item.",
+        "roleB": "Operating-room schedules can run long or change. Ask about prolonged standing, call coverage and the amount of time assigned across multiple rooms or facilities.",
+        "defaultVisible": true
+      },
+      {
+        "id": "education-and-transition-sample",
+        "dimension": "Education and transition sample",
+        "roleA": "RN education and licensure are required for the nursing scope. BLS describes degree and diploma pathways. For a career switch, use a synthetic unit handoff and an orientation checklist, without including patient records.",
+        "roleB": "Training and credentials vary with route and jurisdiction. Bring a synthetic qualification-gap and assignment evidence register to explain how you would learn a role without using private facility or patient material.",
+        "defaultVisible": true
+      },
+      {
+        "id": "typical-employers-and-industries",
+        "dimension": "Typical employers and industries",
+        "roleA": "Acute care work can be organized across hospital units such as progressive care and specialty services. Ask which patients the unit receives and how orientation is structured.",
+        "roleB": "Hospital operating rooms, outpatient surgery centers and surgical practices may assign different coverage and cases. Ask whether the facility or a separate group employs the assistant.",
+        "defaultVisible": false
+      },
+      {
+        "id": "shift-schedule",
+        "dimension": "Shift schedule",
+        "roleA": "Compare posted shifts with actual schedule changes, weekend coverage and unit orientation time. Ask whether assignment and pay change during a rotation.",
+        "roleB": "Ask when the roster is available, what counts as on-call work and how often the hired person covers different teams or locations.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Progression",
+        "roleA": "Ask about supervised orientation, unit competencies and advancement tied to charge or specialty responsibilities. Advanced practice has additional requirements.",
+        "roleB": "Ask how the organization verifies readiness, credentials, team assignments and the authority to take on broader roles. A nursing license or national credential does not settle every institution’s assignment.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The nursing handoff is awaiting acknowledgment and the surgical roster is pending",
+    "summary": "The teams have two open administrative items at the same cutoff. Neither item provides information about clinical readiness.",
+    "triggerLabel": "Two incomplete records: ",
+    "triggerBody": "The nursing note has an identified sender and intended recipient, with acknowledgment still blank. The roster has a credential attachment that has not been verified or matched to an approved assignment.",
+    "triggerCaveat": "This paper case contains no patient data, clinical decision or operative steps. It only tests record ownership and evidence.",
+    "rows": [
+      {
+        "stage": "Identify the operator of the nursing record",
+        "roleLabel": "Acute Care Nurse",
+        "tone": "roleA",
+        "verifiedFacts": "The handoff note names the nurse sending it and the receiving nurse.",
+        "openGaps": "Acknowledgment has not been recorded.",
+        "actionAndApproval": "Leave delivery and acceptance distinct, and identify who can acknowledge it."
+      },
+      {
+        "stage": "Review assignment evidence",
+        "roleLabel": "Surgical Assistant",
+        "tone": "roleB",
+        "verifiedFacts": "A credential attachment is listed in the roster.",
+        "openGaps": "Current credential validation and assignment or supervision confirmation are missing.",
+        "actionAndApproval": "Write down the gaps for the facility credential reviewer and team coordinator."
+      },
+      {
+        "stage": "Keep cross-team communication precise",
+        "roleLabel": "Acute Care Nurse",
+        "tone": "roleA",
+        "verifiedFacts": "The record shows what the outgoing nurse drafted and when its status was reviewed.",
+        "openGaps": "An unresolved operative assignment cannot be resolved from the nursing note.",
+        "actionAndApproval": "Send the administrative handoff with a clear owner. Keep separate status fields and instructions from each facility team."
+      },
+      {
+        "stage": "Route the operative entry",
+        "roleLabel": "Surgical Assistant",
+        "tone": "roleB",
+        "verifiedFacts": "The roster identifies the expected team and a review owner.",
+        "openGaps": "The file contains no authorization for the assistant’s proposed assignment.",
+        "actionAndApproval": "Give the coordinator a pending status with the credential record and confirmation source still needed."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What a team member can verify from the file",
+    "recoveryAcceptanceCriteria": [
+      "The nursing sender and acknowledgment owner remain visible.",
+      "The assistant’s credential review and roster approval have separate owners.",
+      "The record stays pending wherever a required acknowledgment or approval is absent."
+    ],
+    "defenseLayerNote": "One role can complete its own document while the other role’s approval remains open."
+  },
+  "payAndCerts": {
+    "title": "Compare two wage rows and each employer’s actual schedule",
+    "summary": "Acute care uses the broader Registered Nurses wage row. Surgical Assistants has its own published employee row.",
+    "salaryHeading": "May 2025 U.S. national annual wages",
+    "salaryBody": "The $107,610 90th percentile for Surgical Assistants is $10,060 above the $97,550 median for the broader Registered Nurses group. BLS May 2025 national OEWS reports $68,940, $80,330, $97,550, $112,350 and $137,470 for Registered Nurses (29-1141) at annual P10, P25, median, P75 and P90. It covers more settings and specialties than acute care nursing. Surgical Assistants (29-9093) reports $39,690, $50,170, $66,800, $88,010 and $107,610. The group medians differ by $30,750. Surgical technologists and physician assistants have different wage identities. OEWS measures gross straight-time wages of covered employees and excludes overtime premiums, shift differentials, on-call pay, employer-paid benefits and self-employment earnings.\n\nAn acute care RN opening may use a facility grade based on relevant experience, unit and schedule. A surgical assistant offer may depend on assignment scope, whether the organization uses a staffing group and which call or per-case terms it pays. Ask whether the hiring team recognizes related experience, professional credentials and actual responsibility in its rate. Ask for written terms on shift differential, orientation hours, guaranteed hours and benefits.\n\nBuild a three-month comparison using scheduled regular hours and the dates base pay is due. List nights, weekend differential, standby and callback as separate terms and count only guaranteed commitments as guaranteed cash. Record benefit deductions and retirement contributions, travel, licensing and continuing education costs. For a contract assignment, include unpaid time between assignments and the costs you cover. Compare staffing, location, level, benefits and ordinary hours before comparing total compensation.",
+    "certs": [
+      {
+        "name": "Registered nurse licensure and unit scope",
+        "officialScope": "Acute care RN work follows state nursing licensure and the legal scope of professional nursing. The Texas Board of Nursing identifies the Nursing Practice Act and Rule 217.11 as foundations for the RN’s scope and standards, with employing institution policies also relevant. The California Board of Registered Nursing’s examination route requires a qualifying education program and the NCLEX-RN for the applicants it specifies.",
+        "workplaceBoundary": "An RN license and eligibility for an acute unit assignment are separate questions. A particular role may require orientation, specialty competencies or a different authorization for an advanced practice title.",
+        "verificationTips": "Verify license or privilege with the relevant nursing board. Ask what the actual unit expects and which tasks depend on supervised orientation.",
+        "officialLinks": [
+          {
+            "label": "Texas Board of Nursing Registered Nurse Scope of Practice",
+            "href": "https://www.bon.texas.gov/practice_scope_of_practice_rn.asp.html"
+          },
+          {
+            "label": "California Board of Registered Nursing Nursing Practice Act",
+            "href": "https://www.rn.ca.gov/practice/npa.shtml"
+          },
+          {
+            "label": "California Board of Registered Nursing Licensure by Examination",
+            "href": "https://www.rn.ca.gov/applicants/lic-exam.shtml"
+          },
+          {
+            "label": "California Board of Registered Nursing license verification",
+            "href": "https://www.rn.ca.gov/online/verify"
+          }
+        ]
+      },
+      {
+        "name": "Surgical assistant license and facility credentialing",
+        "officialScope": "Texas Medical Board offers a surgical assistant license and explains that a Texas license is not required under the physician-supervision circumstances it describes. Its guidance refers to Chapter 206 applicability and explains that facilities or billing arrangements may require a Texas license. Virginia Code §54.1-2956.13 generally requires a Board license for practice or use of the surgical assistant title, preserves other regulated professionals’ own scopes and includes a limited license-applicant provision.",
+        "workplaceBoundary": "A national credential is evidence of the qualification it covers. The jurisdiction governs legal scope. The institution separately verifies the person, assigns the role and documents supervision. Do not use the surgical technologist or physician assistant title to infer first-assistant authorization.",
+        "verificationTips": "Check the applicable state and institutional requirements, credential status, roster entry, and who documents supervision for the specific assignment.",
+        "officialLinks": [
+          {
+            "label": "Texas Medical Board Surgical Assistant License Application",
+            "href": "https://www.tmb.texas.gov/apply-renew/other-permits-and-licenses/surgical-assistant-license-application"
+          },
+          {
+            "label": "Texas Legislature Occupations Code Chapter 206, Surgical Assistants",
+            "href": "https://tcss.legis.texas.gov/resources/OC/htm/OC.206.htm"
+          },
+          {
+            "label": "Virginia Code §54.1-2956.13, Surgical Assistant Licensure",
+            "href": "https://law.lis.virginia.gov/vacode/title54.1/chapter29/section54.1-2956.13/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions to verify in a written offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Acute care",
+        "question": "What unit do I enter after orientation and what assignment or handoff scope would I own?"
+      },
+      {
+        "label": "Surgical assisting",
+        "question": "Which proof is used for the institution’s assignment and who verifies it?"
+      },
+      {
+        "label": "Compensation",
+        "question": "How do shift differentials, paid call and benefits change the cash calendar?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Use paper to compare two records before investigating training",
+    "summary": "Try the administrative task, then ask practitioners about the clinical workplace and supervision that paper cannot reproduce.",
+    "skillsHeading": "Skills to try",
+    "skillsOptions": [
+      {
+        "id": "write-a-handoff-exception",
+        "track": "roleA",
+        "label": "Write a handoff exception",
+        "summary": "Use a synthetic record with a sender, recipient, no acceptance and a cutoff. Show how the open item is documented.",
+        "interviewQuestions": [
+          "What handoff evidence belongs with the shift assignment?"
+        ]
+      },
+      {
+        "id": "trace-a-unit-responsibility",
+        "track": "roleA",
+        "label": "Trace a unit responsibility",
+        "summary": "List which questions go to the nurse receiving the handoff and which concern employer credentials.",
+        "interviewQuestions": [
+          "What does a new nurse own after orientation?"
+        ]
+      },
+      {
+        "id": "build-a-credential-status-record",
+        "track": "roleB",
+        "label": "Build a credential status record",
+        "summary": "Separate a national certificate copy from confirmed state authorization and current institution assignment.",
+        "interviewQuestions": [
+          "Which source does the facility use to verify an assistant’s credentials?"
+        ]
+      },
+      {
+        "id": "document-a-pending-role",
+        "track": "roleB",
+        "label": "Document a pending role",
+        "summary": "Write a roster exception that identifies the approvals and the person responsible for resolving them.",
+        "interviewQuestions": [
+          "Who accepts my record before my role is confirmed?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "check-unit-schedule-and-support",
+        "track": "roleA",
+        "label": "Check unit schedule and support",
+        "summary": "Ask about rotation, orientation, preceptors, nights and the support available when work is reassigned.",
+        "interviewQuestions": [
+          "What is an ordinary shift and who covers a difficult handoff?"
+        ]
+      },
+      {
+        "id": "check-coverage-and-call-obligations",
+        "track": "roleB",
+        "label": "Check coverage and call obligations",
+        "summary": "Ask whether you cover one team or several and how overnight or weekend availability is scheduled.",
+        "interviewQuestions": [
+          "Which shifts would I be expected to cover during the first three months?"
+        ]
+      },
+      {
+        "id": "check-licensing-and-training-costs",
+        "track": "roleB",
+        "label": "Check licensing and training costs",
+        "summary": "Ask who pays for verification, classes, onboarding and any credential renewals the employer requires.",
+        "interviewQuestions": [
+          "What proof has to be ready before an offer can become an assignment?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      {
+        "label": "Compare two ordinary examples",
+        "question": "Could I review a simulated onboarding or assignment record used by this employer?"
+      },
+      {
+        "label": "Clarify assignment",
+        "question": "Who owns my work before I am independently assigned?"
+      }
+    ],
+    "crossTrackNote": "If you prefer continuity across the shift, examine the nursing unit and supervision. If the operative team’s defined role interests you, verify the hiring route and assignment requirements in that jurisdiction.",
+    "offlinePrintHint": "Write down the actual facility, job title, credential and shift before comparing offers."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with two incomplete assignment records",
+    "summary": "Choose one track. Use one minute to read, three to draft and one to check. The public links provide occupational or credential context. Use only this synthetic administrative packet.",
+    "publicLinks": [
+      {
+        "label": "O*NET Acute Care Nurses",
+        "href": "https://www.onetonline.org/link/summary/29-1141.01"
+      },
+      {
+        "label": "Texas Medical Board Surgical Assistant License Application",
+        "href": "https://www.tmb.texas.gov/apply-renew/other-permits-and-licenses/surgical-assistant-license-application"
+      },
+      {
+        "label": "Virginia Code §54.1-2956.13, Surgical Assistant Licensure",
+        "href": "https://law.lis.virginia.gov/vacode/title54.1/chapter29/section54.1-2956.13/"
+      }
+    ],
+    "factSummary": "Packet A95 is due 14:30. Record H2 names RN Mina as outgoing handoff author and RN Jo as the receiving acknowledgment owner. Acknowledgment is blank. Roster R5 lists an assistant assignment as proposed. Credential copy C1 is attached and unverified. Sam owns facility verification, scheduling lead Dev records approved assignments and physician Lee confirms assigned supervision. There is no current facility approval or supervision confirmation in R5. No clinical information, clearance decision or patient identifiers appear anywhere in the packet.",
+    "taskA": {
+      "title": "Write the acute care handoff exception",
+      "instruction": "Record H2, its open acknowledgment and the cutoff. Include R5 and C1 as separate administrative records and preserve the unknowns. List all five owners and which acknowledgment you are routing."
+    },
+    "taskB": {
+      "title": "Write the surgical assistant roster exception",
+      "instruction": "Use R5 and C1 to document what needs verification and assignment confirmation. Include H2, deadline, all five owners and all statuses. State the exact administrative evidence to request."
+    },
+    "rubricTitle": "Score one administrative handoff",
+    "rubricPassRule": "Use four Common items plus the one for your chosen track, five possible points. Require all five.",
+    "rubricItems": [
+      "Common: Cite A95 and 14:30.",
+      "Common: Cite H2 and its missing acknowledgment and R5 with unverified C1.",
+      "Common: Keep facility approval and supervision confirmation open.",
+      "Common: Name Mina, Jo, Sam, Dev and Lee with their actual roles.",
+      "Track A: Give Jo a traceable acknowledgment request.",
+      "Track B: Log a pending roster status and verification request."
+    ],
+    "sampleAnswerA": "A95 nursing handoff due 14:30. Mina authored H2. Jo is the receiving nurse and acknowledgment owner. Ask Jo to record acknowledgment, still blank. R5 is a separate proposed assignment with C1 unverified. Sam owns facility verification, Dev records approved assignments and Lee confirms assigned supervision. Facility approval and supervision confirmation are missing. Report the open nursing acknowledgment without treating it as any decision on the surgical assistant assignment.",
+    "sampleAnswerB": "A95 roster handoff due 14:30. R5 remains proposed. C1 is attached and unverified. Request facility verification from Sam, record approval through Dev and request supervision confirmation from Lee. Neither facility approval nor supervision confirmation is on file. Mina authored nursing record H2 and Jo owns the receiving acknowledgment, still blank. Keep both records open. The credential attachment alone cannot fill the missing roster approvals or the nursing acknowledgment.",
+    "publicLinksHeading": "Public sources: ",
+    "factSummaryHeading": "Desk inputs: ",
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false
+  },
+  "pairId": "acute-care-nurses-vs-surgical-assistants",
+  "locale": "en",
+  "title": "Acute Care Nurse vs. Surgical Assistant: Who Owns the Handoff and Who Confirms the Assignment?",
+  "description": "Compare acute care nursing continuity and surgical assistant assignment, with U.S. wages, named state licensure examples and a paper exercise.",
+  "authorName": "FermatMind",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Start with the question that would affect your career choice.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "ctaLabel": "Explore your career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "description": "Explore your interests in shift continuity or the operative team’s defined work.",
+        "purposeHint": "Choose the responsibility you want to learn about from a practitioner."
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "description": "Check how orientation, call coverage and schedule demands fit.",
+        "purposeHint": "Bring one evidence question to a career conversation."
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Career Comparison",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "description": "Compare a related hospital or surgical support occupation.",
+        "purposeHint": "Keep the credential and setting separate as you compare."
+      },
+      {
+        "id": "worksheet",
+        "badge": "Save your questions",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Career Interest Worksheet",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet",
+        "description": "Save the license, assignment and pay questions in writing.",
+        "purposeHint": "Use the notes when comparing specific employers."
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Acute Care Nurse",
+        "href": "/en/career/jobs/acute-care-nurses"
+      },
+      {
+        "label": "Surgical Assistant",
+        "href": "/en/career/jobs/surgical-assistants"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "how-should-i-compare-acute-care-rn-and-surgical-assistant-offers",
+      "question": "How should I compare acute care RN and surgical assistant offers?",
+      "answer": "Compare guaranteed hours and pay, shift differential, on-call or callback terms, and benefits in the same market and grade. Ask whether the role regularly owns nursing handoffs or named first-assistant assignments and which responsibility changes the rate. If the posting emphasizes clerical roster or record updates, ask for a synthetic onboarding example or supervised observation. The employee wage tables exclude self-employment, and the RN parent category includes other specialties. Price travel and training costs on the same calendar."
+    },
+    {
+      "id": "does-an-rn-license-qualify-me-for-surgical-assisting",
+      "question": "Does an RN license qualify me for surgical assisting?",
+      "answer": "Confirm the role, state and employer. The RN credential authorizes the nursing scope that applies. Surgical-assistant, RN first-assistant and facility assignment requirements depend on the specific job and jurisdiction."
+    },
+    {
+      "id": "how-does-a-surgical-assistant-differ-from-a-surgical-technologist",
+      "question": "How does a surgical assistant differ from a surgical technologist?",
+      "answer": "Use the responsibilities in the actual posting. Surgical Assistants here is a separate occupational group and includes first-assisting responsibilities under supervision. Check what the employer verifies and authorizes before assuming duties from a job title."
+    },
+    {
+      "id": "does-every-state-use-texas-s-surgical-assistant-rule",
+      "question": "Does every state use Texas’s surgical assistant rule?",
+      "answer": "No. Texas Medical Board describes a supervised circumstance in its law, with separate facility requirements possible. Virginia has its own licensure and protected title rule with statutory exceptions. Check the appropriate board."
+    },
+    {
+      "id": "what-can-ai-help-with-in-2026",
+      "question": "What can AI help with in 2026?",
+      "answer": "A drafting tool can organize synthetic notes and flag incomplete fields. People verify authorship, current credential status and permitted access before relying on a record. Licensed or authorized staff retain responsibility for actual care, assignment, confirmation and approval."
+    },
+    {
+      "id": "how-can-i-sample-each-job-without-working-with-patients",
+      "question": "How can I sample each job without working with patients?",
+      "answer": "Write an anonymous nursing-handoff exception and an anonymous credential or roster exception. Then learn about actual work through an institution’s approved observation or education route. Use no private patient or personnel information."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations-and-may-2025-employee-wages",
+      "title": "Occupations and May 2025 employee wages",
+      "links": [
+        {
+          "label": "O*NET Acute Care Nurses",
+          "href": "https://www.onetonline.org/link/summary/29-1141.01"
+        },
+        {
+          "label": "O*NET Surgical Assistants",
+          "href": "https://www.onetonline.org/link/summary/29-9093.00"
+        },
+        {
+          "label": "O*NET wage classification for Acute Care Nurses",
+          "href": "https://www.onetonline.org/link/localwages/29-1141.01"
+        },
+        {
+          "label": "May 2025 OEWS Registered Nurses",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=290000&measure=01&occupation=291141&year=2025"
+        },
+        {
+          "label": "May 2025 OEWS Surgical Assistants",
+          "href": "https://data.bls.gov/oesprofile/?areas=INDUSTRY,STATE,MSA&major_group=290000&measure=01&occupation=299093&year=2025"
+        },
+        {
+          "label": "BLS OEWS FAQ, benefits, employee scope and wage exclusions",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        },
+        {
+          "label": "BLS Surgical Assistants and Technologists, first assistant duties",
+          "href": "https://www.bls.gov/ooh/healthcare/surgical-technologists.htm#tab-2"
+        }
+      ]
+    },
+    {
+      "id": "nursing-and-surgical-assistant-credential-evidence",
+      "title": "Nursing and surgical assistant credential evidence",
+      "links": [
+        {
+          "label": "California Board of Registered Nursing Nursing Practice Act",
+          "href": "https://www.rn.ca.gov/practice/npa.shtml"
+        },
+        {
+          "label": "California Board of Registered Nursing Licensure by Examination",
+          "href": "https://www.rn.ca.gov/applicants/lic-exam.shtml"
+        },
+        {
+          "label": "California Board of Registered Nursing license verification",
+          "href": "https://www.rn.ca.gov/online/verify"
+        },
+        {
+          "label": "Texas Board of Nursing Registered Nurse Scope of Practice",
+          "href": "https://www.bon.texas.gov/practice_scope_of_practice_rn.asp.html"
+        },
+        {
+          "label": "Texas Medical Board Surgical Assistant License Application",
+          "href": "https://www.tmb.texas.gov/apply-renew/other-permits-and-licenses/surgical-assistant-license-application"
+        },
+        {
+          "label": "Texas Legislature Occupations Code Chapter 206, Surgical Assistants",
+          "href": "https://tcss.legis.texas.gov/resources/OC/htm/OC.206.htm"
+        },
+        {
+          "label": "Virginia Code §54.1-2956.13, Surgical Assistant Licensure",
+          "href": "https://law.lis.virginia.gov/vacode/title54.1/chapter29/section54.1-2956.13/"
+        }
+      ]
+    }
+  ]
+}

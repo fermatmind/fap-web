@@ -1,0 +1,594 @@
+{
+  "pairId": "compliance-managers-vs-regulatory-affairs-specialists",
+  "locale": "zh-TW",
+  "title": "法令遵循經理 vs 產品法規事務專員：改版要等內部法遵簽意見，還是等醫材變更獲准",
+  "shortTitle": "法令遵循經理 vs 產品法規事務專員",
+  "description": "對照臺灣銀行法遵與醫材法規事務，從改版的文件責任、上市前核可、任用資格及薪資判斷。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "法令遵循經理以金融機構為例，交內規適用和書面意見，問營運能否開辦以及缺失由誰改。產品法規事務以醫材為例，交許可證變更比對與補件，確認核定版能不能取用。兩邊都會遇到改版先被排進時程，收到文件先看它支持哪一步。",
+    "roleA": {
+      "badgeTitle": "法令遵循經理",
+      "riasecLabel": "何倫 CES",
+      "aliases": "法遵經理、銀行法令遵循主管",
+      "keywords": "書面意見、生效日、改善追蹤"
+    },
+    "roleB": {
+      "badgeTitle": "產品法規事務專員",
+      "riasecLabel": "何倫 CEI",
+      "aliases": "醫材法規事務、產品查驗登記",
+      "keywords": "許可證變更、核定版、補件"
+    },
+    "interviewBoundaryTitle": "問職缺要你守住的那一道核可",
+    "interviewBoundaryQuestions": [
+      "這份缺是制度覆核與改善，還是正式指派為法遵主管？",
+      "我能判斷變更與文件邊界嗎，正式送件和改版分別誰負責？"
+    ],
+    "riasecBoundaryNote": "法令遵循經理前三為事務、企業、社會；產品法規事務為事務、企業、研究。相近的是證據紀律，實際職稱的法定身分要另查。"
+  },
+  "topology": {
+    "title": "變更來了，先拆制度、文件和批准",
+    "summary": "兩人拿到同一份跨部門改版會議紀錄。一邊核作法何時生效及意見能否簽，另一邊確認核定版與待補附件。交回原對口時記版本、擁有人及下一個審查點。",
+    "ariaLabel": "左為金融法遵，右為醫材法規事務，中間為改版文件和批准門檻。",
+    "leftZoneTitle": "銀行法遵把待確認寫成意見",
+    "leftSteps": [
+      {
+        "title": "找當期適用規範",
+        "detail": "對同一產品的內規與外部法令核生效日、適用範圍與例外。等對口傳來副本先記日期，或附請原持有人證明的問題。"
+      },
+      {
+        "title": "看整個流程的責任",
+        "detail": "法遵本身看業務規則及控制，經辦單位要說明如何做。必要時記下第三方、覆核角色、缺口與整改限期。"
+      },
+      {
+        "title": "交簽署及追蹤",
+        "detail": "依法由該銀行法遵主管就新商品、新服務及申請開辦新種業務前出具意見並簽署。資料未齊可先發缺件清單，不將討論當核決。"
+      }
+    ],
+    "centerZoneTitle": "把改版想法和實施許可分欄",
+    "upperBridge": {
+      "title": "會議交接",
+      "line1": "法規生效日、比較檔及擁有人",
+      "line2": "讓兩邊追到真正缺件"
+    },
+    "lowerBridge": {
+      "title": "回管理人",
+      "line1": "本回合核准的事或先不採用",
+      "line2": "更新紀錄，分清許可狀態"
+    },
+    "rightZoneTitle": "法規事務交變更比對",
+    "rightSteps": [
+      {
+        "title": "識別許可證與變更內容",
+        "detail": "盤點產品版本、原核准材料、變更欄及適用的最新審查要求。送件前先查核定版在哪，誰可取得。"
+      },
+      {
+        "title": "整理補件與版本",
+        "detail": "向原持有人要應附證明，別用錯代表同一產品的紙本。舊版留紀錄，待補的欄標明缺少什麼。"
+      },
+      {
+        "title": "交正式資料與批准後轉版",
+        "detail": "內部授權人核文件後按組織分工送主管機關。指定必須核准的變更，主管機關核准後才得實施。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "七列比較制度審查與許可證變更",
+    "summary": "先看五列的交付、證據、工作工具、職權、責任對口。展開 2 列查看入行及截止壓力。",
+    "roleAColumn": "法令遵循經理",
+    "roleBColumn": "產品法規事務專員",
+    "expandButtonLabel": "展開 2 列",
+    "collapseButtonLabel": "收合入行與工時",
+    "rows": [
+      {
+        "id": "work",
+        "dimension": "交付與驗收",
+        "roleA": "交控制缺口、書面意見與改善追蹤。別人需要知道哪條內規何時有效、要哪個部門補資料，是否已由負責人核過。",
+        "roleB": "交申請或變更的對照底稿，原核准內容、申請版、附件索引與補件應可核對。核可後將可用版本通知品質與產品。",
+        "defaultVisible": true
+      },
+      {
+        "id": "proof",
+        "dimension": "可採的原件",
+        "roleA": "會議簡報只證明討論內容。追正式制度、適用生效日、授權、原經辦證據。沒有原件就記缺件及期限，避免提前認定一切已符規。",
+        "roleB": "比較現行核定材料和擬變更資料。附件要能連回產品與該次版本，不能僅靠檔名或物流通知認為可換包裝。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "手邊工具",
+        "roleA": "用法令異動表、三欄內規比對、委員會記錄及追蹤清單。在欄位標註經辦與覆核，追改到可以提交責任人。",
+        "roleB": "用文件台帳、變更比對及許可證資料、附件核對表和收件紀錄。公開查法規文字，產品證明及變更走內控文管。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "法定與內部權限",
+        "roleA": "金融控股公司與銀行有法遵長和專責單位。銀行業對新商品、服務或申請新種業務之前，由法遵主管出具符合法令及內規的意見並簽署。",
+        "roleB": "一般法規事務做資料校對、進度及補正。經指定須核准的醫療器材變更，要由中央主管機關核准後才能實施。內部同意送件和正式准許是兩次門檻。",
+        "defaultVisible": true
+      },
+      {
+        "id": "partners",
+        "dimension": "責任及協作",
+        "roleA": "找營運、法務、風控和內稽問原件。內稽檢查是另一角色，法遵意見也不代替應由業務主管作成的決定。",
+        "roleB": "串品質、產品、原廠或輸入業者和文管。一般整理案卷與依法聘僱的技術人員職責分清；主管機關的核可不可由公司代行。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "資格與作品",
+        "roleA": "銀行法遵職能基準可作入門技能參考，例如法令研析、全行評估和評估報告。要被指定為法遵人員或主管時，另依金融規範核背景。",
+        "roleB": "勞動部的醫材職能建議曾列相關大學或產業經驗，並重視讀寫法規；不是每間雇主門檻。作品可放一頁許可證資料與申請版差異及缺件。",
+        "defaultVisible": false
+      },
+      {
+        "id": "pressure",
+        "dimension": "工作代價",
+        "roleA": "有跨部門協調與落實責任時，遇生效日或查核常要追進度。會議之外還要整理補證、牽涉多單位時要有人拍板。問有無主責覆核及待命。",
+        "roleB": "上市檔期、供貨及主管機關補件都可能牽動週期。寫過的資料也可能隨版次調整，問差旅、跨時區會議、上市後交接有無計入。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "同一份改版會議紀錄，兩邊都還少一道核可",
+    "summary": "練習只讓你準備第五版內部交件。改版則保留原狀，通知依題內角色。",
+    "triggerLabel": "第五版聯席清單：",
+    "triggerBody": "銀行旁附內規草稿 N5，其生效日未見書面；財管對口可補。醫材目前核定 W2，擬用 W3，只有 W3 比對表，原廠確認附件未收。",
+    "triggerCaveat": "A 值班法遵主管、B 醫材文件主管分別核各自內部交件；法遵承辦與產品文管各依其核可登錄。題內未核業務開辦、對外送件或採用 W3。",
+    "rows": [
+      {
+        "stage": "銀行補內規生效證據",
+        "roleLabel": "法令遵循經理",
+        "tone": "roleA",
+        "verifiedFacts": "N5 目前只列內規草稿。",
+        "openGaps": "找不到書面生效日，不能用草稿證明適用。",
+        "actionAndApproval": "值班法遵主管核內部交件，法遵承辦依核可登錄缺件。"
+      },
+      {
+        "stage": "許可證索引留核定版",
+        "roleLabel": "產品法規事務專員",
+        "tone": "roleB",
+        "verifiedFacts": "W2 仍核定，W3 對照已有，原廠附件未收。",
+        "openGaps": "W3 的檔案齊備與否仍未知，尚未核發任何新決定。",
+        "actionAndApproval": "醫材文件主管核內部交件，產品文管依核可登錄。"
+      },
+      {
+        "stage": "分開後續程序",
+        "roleLabel": "產品法規事務專員",
+        "tone": "roleB",
+        "verifiedFacts": "第五版只是內部審閱資料。",
+        "openGaps": "未核業務開辦、對外送件或採用 W3。",
+        "actionAndApproval": "後續依各端正式審查與准許分別通知。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "下一位能循來源找到缺件",
+    "recoveryAcceptanceCriteria": "標記仍有效的版本、待證、授權界線和對口。版本紀錄供下一輪審查，避免同一個待核狀態在兩個部門得到不同解讀。",
+    "defenseLayerNote": "紙面核可與真正執行分開留跡。"
+  },
+  "payAndCerts": {
+    "title": "銀行法遵與醫材法規職薪資看行業及權責",
+    "summary": "先區分法遵經理、受指定主管、醫材一般法規事務與依法聘僱的技術人員。相似職稱也可能是不同職等。",
+    "salaryHeading": "法務人員是相鄰職類，醫材法規沒有獨立行",
+    "salaryBody": "勞動部 114 年職類別薪資調查合訂本表 3，114 年 7 月底在職全時受僱員工的 7 月平均經常性薪資，法務人員為新臺幣 58,312 元。表 13 銀行業同列為 70,277 元，表 5 製造業總計同列為 62,854 元。兩項都不是專門的法遵經理或醫材法規事務薪資，後項也沒有獨立列醫材法規事務。調查不含金門、連江、公共行政業、軍事機關工廠、部分免工商登記福利社與學校實習場所等，也不含部分工時、無酬家屬、自營作業者及未支薪雇主。\n\n法遵固定本薪之外要問主管津貼、職務代理、額外覆核與績效分開。產品法規職可問專職或兼任品質、法定技術人員責任、跨時區文件及差旅給付。兩市場可能採固定月薪或依案派駐，計薪及承擔層級要分開。\n\n按同縣市、同樣受僱方式與管理層級，列本薪及有書面保證的津貼，再用含覆核、補件與排班的有效工時比較。官方 113 年全年薪資所得限 113 年全年均在職全時受僱員工，和 114 年 7 月底在職的口徑不同。",
+    "certs": [
+      {
+        "name": "銀行法遵主管與指定人員",
+        "officialScope": "依《金融控股公司及銀行業內部控制及稽核制度實施辦法》區分總機構法遵長及各類法令遵循專責單位、主管或人員。",
+        "workplaceBoundary": "法遵長另須符合金控或銀行負責人資格。專責單位主管及所屬人員、各指定單位的法遵主管，可憑曾任金融機構法令遵循人員或主管合計滿五年，或參加主管機關認定機構辦理的至少三十小時課程、考試及格並取得結業證書。海外營業單位在地聘任的法遵主管另有評估或認可途徑。",
+        "verificationTips": "先確認聘缺是否屬指定人員，實際新商品意見由誰簽；一般文管與後續訓練不能互代。",
+        "officialLinks": [
+          {
+            "label": "金融控股公司及銀行業內部控制及稽核制度實施辦法",
+            "href": "https://law.fsc.gov.tw/LawContent.aspx?id=FL049894",
+            "note": "第 16–19 條。"
+          },
+          {
+            "label": "銀行局法遵制度條文",
+            "href": "https://law.banking.gov.tw/chi/FLAW/FLAWDOC01.aspx?lno=17&lsid=FL053396",
+            "note": "銀行新商品、新服務及新種業務前意見。"
+          }
+        ]
+      },
+      {
+        "name": "醫材技術人員屬具名法定聘用",
+        "officialScope": "《醫療器材管理法》與《醫療器材技術人員管理辦法》對製造、輸入或維修等相關業者及類別定資格和責任。",
+        "workplaceBoundary": "輸入醫療器材技術人員須具專科以上學歷，並在醫療器材製造業或販賣業從事醫材製造，或從事查驗登記資料準備、程序管理及送件實務相關業務，滿一年以上；最近五年內須受至少二十小時指定教育訓練。一般產品法規職另看工作範圍。",
+        "verificationTips": "查聘用是不是法規指定類別、業者是否適用、是否已計入必要實務與訓練。",
+        "officialLinks": [
+          {
+            "label": "醫療器材管理法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030106",
+            "note": "第 15、25、27、29 條。"
+          },
+          {
+            "label": "醫療器材技術人員管理辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030113",
+            "note": "第 2、5、9 條。"
+          }
+        ]
+      },
+      {
+        "name": "電子審查試行與許可分開",
+        "officialScope": "食藥署自 115 年 10 月 1 日試行第一至第三等級醫材電子送件的線上審查與正本備查，另停止第二、第三等級核准查驗登記或變更登記案的標籤、說明書或包裝紙本核定本。",
+        "workplaceBoundary": "線上審查的範圍為查驗登記、許可證變更及展延，備查文件與核准後許可證登載分開。第二、第三等級上述核定本改電子發布，紙本送件也適用這項措施。",
+        "verificationTips": "查公告適用範圍、案件類別與最新有效核可。紙面練習不實際送件。",
+        "officialLinks": [
+          {
+            "label": "食藥署試行公告",
+            "href": "https://www.fda.gov.tw/Tc/newsContent.aspx?cid=3&id=31708",
+            "note": "115 年 10 月起措施。"
+          },
+          {
+            "label": "許可證變更公開表",
+            "href": "https://www.fda.gov.tw/Tc/siteContent.aspx?sid=11643",
+            "note": "各類變更及文件。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談確認能看哪份原件",
+    "interviewChecklistQuestions": [
+      {
+        "label": "範圍",
+        "question": "這個職稱須受正式指定嗎？"
+      },
+      {
+        "label": "實權",
+        "question": "誰審、誰決定、誰得看原件或回覆？"
+      },
+      {
+        "label": "工時",
+        "question": "跨部門追件、加班及支援類別如何計？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "臺灣公開材料",
+    "title": "四週做一張能說明何時可交、何時仍待補的底稿",
+    "summary": "取銀行局條文、食藥署文書表與公告。第一週已有可讀 HTML，iCAP 用於參考。所有作品均用下方自訂的版號。",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "法令遵循經理",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀銀行局法遵制度的現行條文「新商品、服務及開辦新種業務前」，把 N5 做成內規草稿、生效證據、簽署人三欄。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "對照勞動部法遵職能或銀行局同條的自行評估。離線可用評估人、缺證和改善期限三欄，填財管對口與待補書面生效日。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀銀行新商品的法遵意見條款，為自訂情境留送審與正式開辦兩欄，題內由值班法遵主管核內部件，不作正式簽辦。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "用銀行法遵自行評估的分工整理一頁交接，給同學從草稿查到案件版次、責任人及下一次覆核。"
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "產品法規事務專員",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀食藥署許可證變更公開表的標籤、說明書或包裝列和備註，用下方 W2／W3 寫一張現行版及擬變更索引。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀食藥署 115 年試行公告的正本備查和停止發紙本核定本兩項措施，用第一至第三等級的電子送件與第二、第三等級的核定本各做一欄，替 W2、W3 留核可狀態，無須登入。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀醫療器材技術人員管理辦法的輸入技術人員資格，列作品的文管角色、指定人員職責和核定權，保留案例缺原廠附件。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "依許可證變更公開表及備註回看版本與附件，交一頁可重核的內部件與待補表，讓同學演示檔案索引；不提交外部。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "先選你願意追到原件的職務",
+    "summary": "帶一張表去面談，問它會由誰使用。把是否主責判斷和查文件時數一併問清楚。",
+    "skillsHeading": "你能交出的證據",
+    "skillsOptions": [
+      {
+        "id": "rule",
+        "track": "roleA",
+        "label": "能指出內規生效不足",
+        "summary": "以生效日查是否可引用，給一位責任人。",
+        "interviewQuestions": [
+          "我有權向制度持有人取回這份資料？"
+        ]
+      },
+      {
+        "id": "act",
+        "track": "roleA",
+        "label": "能寫附條件覆核",
+        "summary": "說明主管能核的範圍和待辦。",
+        "interviewQuestions": [
+          "我會主責整改跟催和重新覆核嗎？"
+        ]
+      },
+      {
+        "id": "edition",
+        "track": "roleB",
+        "label": "看出核定版與申請版不同",
+        "summary": "追附件、擁有人、送和未送的狀態。",
+        "interviewQuestions": [
+          "誰確認許可何時能用？"
+        ]
+      },
+      {
+        "id": "archive",
+        "track": "roleB",
+        "label": "能做可追版本的補件表",
+        "summary": "紙面不含產品細節也可以重對。",
+        "interviewQuestions": [
+          "資料會交哪個主管與文控流程？"
+        ]
+      }
+    ],
+    "conditionsHeading": "希望先問的條件",
+    "conditionsOptions": [
+      {
+        "id": "cross",
+        "track": "roleA",
+        "label": "接受多部門協調",
+        "summary": "反覆核內規的截止期與證據。",
+        "interviewQuestions": [
+          "碰到不同單位都認為對方要改時，誰指定？"
+        ]
+      },
+      {
+        "id": "calendar",
+        "track": "roleB",
+        "label": "能跟主管機關補件期",
+        "summary": "回頭重對版號、原廠答覆和包裝。",
+        "interviewQuestions": [
+          "補件、翻譯及跨時區回覆工時怎麼算？"
+        ]
+      },
+      {
+        "id": "reg",
+        "track": "roleB",
+        "label": "分清法定指派及一般工作",
+        "summary": "依法指派的責任另問交接與訓練。",
+        "interviewQuestions": [
+          "有哪些持續教育及代理制度？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "主管能否舉一個改版未獲批准的例子，說明經辦如何看原件與提案？"
+    ],
+    "crossTrackNote": "文書能力能跨金融與醫材，但正式授權及所需證明要回各自法規或聘缺。",
+    "offlinePrintHint": "寫下你想核的一份原件和一個開辦時間相關的面試問題。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：第五版有兩個資料缺口",
+    "summary": "選法遵或法規事務一軌；題卡可離線。先寫要保留、要補與什麼還不能做，再對樣答。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開職務材料：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "銀行局法遵制度",
+        "href": "https://law.banking.gov.tw/chi/FLAW/FLAWDOC01.aspx?lno=17&lsid=FL053396",
+        "note": "看審閱與意見角色。"
+      },
+      {
+        "label": "食藥署許可證變更",
+        "href": "https://www.fda.gov.tw/Tc/siteContent.aspx?sid=11643",
+        "note": "看變更和證明分欄。"
+      }
+    ],
+    "factSummaryHeading": "離線桌面卡：",
+    "factSummary": "第五版聯席清單。A 銀行草稿 N5 尚無書面生效日，由財管對口補。B 目前核定 W2，擬用 W3，有比對表，原廠確認附件還沒收到。A 由值班法遵主管核內部件、法遵承辦依核可登錄。B 由醫材文件主管核內部件、產品文管依核可登錄。業務開辦、對外送件與採用 W3 均未獲准。這些代號只供紙面練習。",
+    "taskA": {
+      "title": "A 軌｜缺證及書面意見待審",
+      "instruction": "寫 N5 的狀態和向誰補，分清誰核與誰登。"
+    },
+    "taskB": {
+      "title": "B 軌｜變更版本及補件清單",
+      "instruction": "寫目前有效版、W3 欠證和誰交接。"
+    },
+    "rubricTitle": "一軌核四條",
+    "rubricHeading": "先共用再查所選軌",
+    "rubricPassRule": "共用兩條加本軌兩條，任選一軌。",
+    "rubricItems": [
+      "共用：第五版只核內部交件，業務開辦、對外送件與採用 W3 都未核。",
+      "共用：各軌先由指定主管核，指定承辦依核可登錄。",
+      "A軌：N5 是草稿，不能從它推適用。",
+      "A軌：缺書面生效日，請財管對口補。",
+      "B軌：W2 繼續作為目前核定版，W3 尚為擬用。",
+      "B軌：W3 對照已有，原廠確認附件未收，列待補。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "第五版先把內規草稿 N5 列為待查。它沒有書面生效日，先向財管對口索證。資料回來再核適用，這次只給值班法遵主管核內部交件，法遵承辦依核可登錄。清單留原來狀態，業務開辦、對外送件和採用 W3 都沒有核准，下一回合再追。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "第五版保留 W2 為目前核定版。W3 只有變更對照表，缺原廠確認附件，我把它和現有對照分列待補表，請文管備註尚未收。醫材文件主管先核內部交件，產品文管依核可登錄。維持現行版及待查狀態，業務開辦、對外送件和採用 W3 都未獲核准。"
+  },
+  "tools": {
+    "title": "依現在的問題選一項工具",
+    "summary": "先選你需要確認的一件事。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "工作興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "找你想做的證據工作",
+        "description": "想想更喜歡審制度或追產品文件。",
+        "purposeHint": "還在找方向",
+        "ctaLabel": "前往職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "核責任與工作方式",
+        "description": "看覆核層級、等回覆、將來的授權和工作步調。",
+        "purposeHint": "已有方向，想核條件",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "雙職業對比",
+        "meta": "職業對比",
+        "tone": "roleA",
+        "title": "看其他風控或產品規範角色",
+        "description": "依日常交件比較相鄰需求。",
+        "purposeHint": "想看另一組工作",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試前準備",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "留一項面談要核的材料",
+        "description": "記待補原件、主管或有效時段。",
+        "purposeHint": "想留一項具體行動",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "法令遵循經理職業檔案",
+        "href": "/zh-TW/career/jobs/compliance-managers"
+      },
+      {
+        "label": "產品法規事務專員職業檔案",
+        "href": "/zh-TW/career/jobs/regulatory-affairs-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "role",
+      "question": "法遵經理跟醫材法規事務都可以決定上市嗎？",
+      "answer": "銀行法遵主管依法出具意見並簽署負責，還要依個案的決策與監理程序。醫材法規事務可準備案卷，主管機關指定須核准的變更要等正式核可。"
+    },
+    {
+      "id": "pay",
+      "question": "職缺的薪酬、定級與工作價值怎麼比？",
+      "answer": "問本薪範圍、主管津貼、保證年薪、績效及待命。定級看相關年資、誰能覆核原件、獨立簽或負責主管機關補件。請對方說近期案例，問能否查原件、主提意見並追核決，辨認只轉通知或排表的職缺。按同地、職級和聘別比保底與有效工時。"
+    },
+    {
+      "id": "qual",
+      "question": "銀行與醫材都需要同一種法規證照嗎？",
+      "answer": "金融職先核是否為法遵長、指定主管或人員，適用的資格與訓練均依機構及角色。醫材另查是否依法聘僱為輸入等技術人員；一般文件、品質協作和指定職務各有工作界線。"
+    },
+    {
+      "id": "paper",
+      "question": "醫材停止發紙本核定本後能自行換標籤嗎？",
+      "answer": "試行改的是申辦及核定本形式，經指定須核准的變更仍須主管機關許可。只收到內部新版或補件通知時，先查核定版本。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 能協助法遵意見或醫材補件嗎？",
+      "answer": "可協助整理公開條文日期、比對已授權文字版次、提示欄位缺漏。能否引用、何時生效、准許何種資料送件及誰簽署，仍靠權責人和官方原件。"
+    },
+    {
+      "id": "career",
+      "question": "從行政協助轉職先帶哪一頁？",
+      "answer": "法遵可做一份生效日和整改責任對照。醫材可做一張核定版、變更版與待補文件表。用自訂案例，標出未知和有權審查的人。"
+    },
+    {
+      "id": "scope",
+      "question": "多家公司都寫法規事務，工作內容會一樣嗎？",
+      "answer": "醫材、藥品與其他受規範產品各有法規；金融機構有專責及指定職責。面談時請說明產品分類、申報地區、文件責任與有權批准人。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "bank",
+      "title": "銀行工作及資格",
+      "links": [
+        {
+          "label": "勞動部銀行法令遵循職能基準",
+          "href": "https://icap.wda.gov.tw/File/datum/109001001v3.pdf#page=1",
+          "note": "LLS2619-009v3，職責及產出。"
+        },
+        {
+          "label": "金管會內控及稽核制度辦法",
+          "href": "https://law.fsc.gov.tw/LawContent.aspx?id=FL049894",
+          "note": "第 16–19 條。"
+        },
+        {
+          "label": "銀行局法遵條文",
+          "href": "https://law.banking.gov.tw/chi/FLAW/FLAWDOC01.aspx?lno=17&lsid=FL053396",
+          "note": "法遵制度及銀行新業務意見。"
+        }
+      ]
+    },
+    {
+      "id": "med",
+      "title": "醫材法規事務和公開文書",
+      "links": [
+        {
+          "label": "勞動部醫療器材產業法規人員職能基準",
+          "href": "https://icap.wda.gov.tw/File/datum/101030001v3.pdf#page=6",
+          "note": "學經歷為職能建議。"
+        },
+        {
+          "label": "醫療器材管理法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030106",
+          "note": "業者、許可與變更。"
+        },
+        {
+          "label": "醫療器材技術人員管理辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030113",
+          "note": "適用類別、資格及職務。"
+        },
+        {
+          "label": "食藥署許可證變更",
+          "href": "https://www.fda.gov.tw/Tc/siteContent.aspx?sid=11643",
+          "note": "公開變更表及備註。"
+        },
+        {
+          "label": "食藥署 115 年 10 月試行公告",
+          "href": "https://www.fda.gov.tw/Tc/newsContent.aspx?cid=3&id=31708",
+          "note": "線上審查、正本備查及紙本核定本措施。"
+        }
+      ]
+    },
+    {
+      "id": "wage",
+      "title": "臺灣職類薪資範圍",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查合訂本",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "表 3、5、13。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,667 @@
+{
+  "pairId": "occupational-therapists-vs-speech-language-pathology-assistants",
+  "locale": "en",
+  "title": "Occupational Therapists vs. Speech-Language Pathology Assistants: Work, Pay, and Entry",
+  "shortTitle": "Occupational Therapists vs. Speech-Language Pathology Assistants",
+  "description": "Compare occupational therapy and supervised speech-language pathology assistant work, U.S. pay evidence, education, and state rules. Try two safe paper exercises.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A person wants to borrow a library book but struggles to hold the book, find a card, and ask for help. An occupational therapist looks at the activity and its surroundings; a speech-language pathology assistant practices an assigned communication task and reports what happened to the supervising speech-language pathologist. Choose OT if you want the education and licensed responsibility for assessment and intervention. Consider SLPA if you prefer delivering an SLP-directed activity and producing accurate observations. Authority depends on state law, the employer, setting, individual license and delegated task.",
+    "roleA": {
+      "badgeTitle": "Occupational therapist",
+      "riasecLabel": "Holland SIR",
+      "aliases": "Occupational therapist, pediatric OT, home health OT",
+      "keywords": "Activity analysis, occupational profile, daily living, adaptive equipment"
+    },
+    "roleB": {
+      "badgeTitle": "Speech-language pathology assistant",
+      "riasecLabel": "Holland SCI",
+      "aliases": "Speech assistant, speech-language assistant, speech paraeducator",
+      "keywords": "SLP-directed practice, data collection, IEP, AAC"
+    },
+    "interviewBoundaryTitle": "Which record would I own?",
+    "interviewBoundaryQuestions": [
+      "When a daily task breaks down, would I evaluate the person and environment or deliver a practice activity already selected by an SLP?",
+      "Who reviews my note, changes the plan when needed, and is available when a task no longer fits the written instructions?"
+    ],
+    "riasecBoundaryNote": "These Holland labels rank FermatMind interest vectors. The separate stored interest codes are SI for OT and SCI for SLPA. Interest describes activities to explore; it does not establish clinical ability, eligibility, or permission to practice."
+  },
+  "topology": {
+    "title": "From a participation goal to a team handoff",
+    "summary": "A school, hospital or community team may work on the same person’s participation from different professional perspectives. This simulated library example makes the handoffs visible; it does not assign one profession authority over another.",
+    "ariaLabel": "OT activity work and SLP-directed assistant practice meet at a shared participation goal.",
+    "leftZoneTitle": "Occupational therapy",
+    "leftSteps": [
+      {
+        "title": "Identify the activity",
+        "detail": "Ask what the person wants to do and observe task and environment."
+      },
+      {
+        "title": "Evaluate barriers",
+        "detail": "Record task steps, supports and relevant limits within licensed scope."
+      },
+      {
+        "title": "Plan and review",
+        "detail": "Document intervention decisions and follow-up within role and setting."
+      }
+    ],
+    "centerZoneTitle": "Shared goal",
+    "upperBridge": {
+      "title": "Activity observations",
+      "line1": "Task and context",
+      "line2": "Information for team"
+    },
+    "lowerBridge": {
+      "title": "Communication observations",
+      "line1": "Practice data",
+      "line2": "Report to SLP"
+    },
+    "rightZoneTitle": "SLP-directed support",
+    "rightSteps": [
+      {
+        "title": "Receive instructions",
+        "detail": "Supervising SLP selects and delegates suitable tasks."
+      },
+      {
+        "title": "Carry out practice",
+        "detail": "Use the assigned materials and record observable performance."
+      },
+      {
+        "title": "Report to SLP",
+        "detail": "Flag uncertainty and await the supervisor’s decision."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work across settings",
+    "summary": "Both roles support participation, but the person who evaluates, selects goals and carries responsibility differs. The schedule and task mix must be checked for the individual opening.",
+    "roleAColumn": "Occupational therapist",
+    "roleBColumn": "Speech-language pathology assistant",
+    "expandButtonLabel": "Show 3 more dimensions: Tools, Entry and Review",
+    "collapseButtonLabel": "Hide extra 3 dimensions",
+    "rows": [
+      {
+        "id": "row0",
+        "dimension": "Deliverable and decision",
+        "roleA": "An OT assembles an occupational profile, evaluates participation and develops intervention within their license and setting. The work connects a meaningful activity with what the person and environment make possible.",
+        "roleB": "An SLPA prepares materials, follows an SLP-directed activity and records observable performance. The supervising SLP handles clinical interpretation and decides whether the plan changes.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row1",
+        "dimension": "School and early intervention",
+        "roleA": "Consider a student’s participation in classroom activities and the physical or task demands involved. Coordinate with the education team, within the school’s service and documentation rules.",
+        "roleB": "Carry out assigned speech or language activities linked to an SLP plan or individualized education program (IEP). Record prompts and responses for the supervising SLP; the assistant does not independently rewrite goals.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row2",
+        "dimension": "Hospital and rehabilitation",
+        "roleA": "Observe a daily living task, consider adaptive equipment and plan occupational therapy interventions with the client. Documentation connects what was observed, the goal and the follow-up.",
+        "roleB": "Prepare assigned communication materials or carry out permitted practice under the SLP’s direction. Report objective results or uncertainty rather than interpret a clinical finding or promise a treatment outcome.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row3",
+        "dimension": "Home and community",
+        "roleA": "Assess how an activity fits the person’s actual environment and priorities. A home setting may bring travel and coordination with caregivers; check the work assignment and agency policies.",
+        "roleB": "A supervised assistant may support SLP-directed services in settings permitted by local rules. Ask whether the assignment involves travel, remote contact, school calendars or several sites and how supervision is arranged.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row4",
+        "dimension": "Environment and tradeoffs",
+        "roleA": "Direct work can require prolonged standing and assisting people to move. A professional graduate degree, fieldwork and licensure require time and expense before the OT role. Emotional work includes listening to goals that change.",
+        "roleB": "Client-facing work can involve repeated practice, schedules across classrooms and detailed records. The supervisor remains responsible for the communication plan, which may frustrate someone seeking independent clinical decision authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row5",
+        "dimension": "Tools and materials",
+        "roleA": "An occupational profile, activity observation, task materials, adaptive equipment and electronic records can support assessment and intervention. A tool does not make its own clinical recommendation.",
+        "roleB": "The assistant may prepare picture materials or support an assigned augmentative and alternative communication (AAC) activity, then record data for the SLP. Device selection and interpretation remain the appropriate professional’s work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row6",
+        "dimension": "Education and transfer",
+        "roleA": "BLS identifies a master’s degree as the typical OT entry education and says all states require licensing. Compare accredited program prerequisites, clinical placements, exam and the destination state’s application rules.",
+        "roleB": "Pathways differ by state. California recognizes specified education pathways and fieldwork alternatives; Texas has its own education and clinical experience requirements. Neither a title nor a paper portfolio grants practice authority.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row7",
+        "dimension": "Review and responsibility",
+        "roleA": "The licensed OT works within the state-defined scope and workplace policies. Referral, insurance, documentation and team review requirements depend on the setting; ask who reviews the specific service.",
+        "roleB": "The supervising SLP directs delegated tasks and reviews information. Texas requires an approved supervisory relationship before services; the OT does not substitute for the supervising SLP in speech-language decisions.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When the library activity needs two kinds of support",
+    "summary": "This paper scenario illustrates a handoff, not an assessment of a real person or a substitute for local protocols. The client wants to check out a book while keeping track of a card and asking for help.",
+    "triggerLabel": "What the team sees: ",
+    "triggerBody": "The card is hard to retrieve while holding the book. In a separately assigned communication practice, the person asks for help on three opportunities; two prompts are recorded. The evidence does not explain why either task was difficult.",
+    "triggerCaveat": "The OT and the supervising SLP hold their own professional responsibilities. An assistant follows only the assigned plan and does not change it based on this scenario.",
+    "rows": [
+      {
+        "stage": "Activity observation",
+        "roleLabel": "Occupational therapist",
+        "tone": "roleA",
+        "verifiedFacts": "The card location, handling sequence and environmental setup were observed.",
+        "openGaps": "The person’s priorities, additional observations and whether a change is suitable.",
+        "actionAndApproval": "The OT assesses and records possible activity supports within their state license, employer rules and actual assignment."
+      },
+      {
+        "stage": "Communication practice",
+        "roleLabel": "Assistant and supervising SLP",
+        "tone": "roleB",
+        "verifiedFacts": "Three opportunities and two prompts were recorded in the assigned exercise.",
+        "openGaps": "Whether the record supports any plan change or needs clarification.",
+        "actionAndApproval": "The assistant reports the observation to the supervising SLP. The SLP interprets it and decides whether to alter instructions."
+      },
+      {
+        "stage": "Coordinate the next step",
+        "roleLabel": "OT and supervising SLP",
+        "tone": "roleA",
+        "verifiedFacts": "The team has a task observation and an objective communication practice record.",
+        "openGaps": "The person’s agreement and the respective professionals’ decisions for future work.",
+        "actionAndApproval": "Each professional addresses decisions within their authority; the assistant waits for the SLP’s instructions rather than implementing an unapproved change."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What makes the handoff usable",
+    "recoveryAcceptanceCriteria": "Record the task, observed sequence, number of opportunities and prompts, recipient and unresolved question. A next activity can proceed only after the responsible professional gives the instructions and any other workplace requirements are met. Do not treat a tidy note as clinical approval.",
+    "defenseLayerNote": "The same word “therapy” does not make the roles interchangeable. Licensure, supervision, client consent and employer policies operate alongside the professional judgment described here."
+  },
+  "payAndCerts": {
+    "title": "U.S. wages, entry costs and credentials",
+    "summary": "The OT national wage is occupation-specific; the available SLPA-linked wage belongs to a broader residual group. Compare actual offers without treating those distributions as two occupational salaries.",
+    "salaryHeading": "Read the data before comparing offers",
+    "salaryBody": "The May 2025 national OEWS annual percentiles for occupational therapists, SOC 29-1122, are $71,690 / $82,510 / $100,330 / $116,670 / $131,950 at the 10th / 25th / 50th / 75th / 90th. The O*NET SLPA page instead uses Healthcare Support Workers, All Other, a residual parent group: $34,770 / $39,470 / $48,430 / $59,710 / $71,470. These numbers describe different populations in the same U.S. period and annual units; the parent figures are not SLPA wages, so do not subtract them or infer occupational overlap. OEWS covers employee straight-time gross pay; overtime premiums and employer benefits are excluded.\n\nAn offer may specify salary or hourly base, paid weeks, benefits, travel reimbursement and any extra pay under its own terms. A school-year schedule and a full-year clinic offer need the same paid-week basis before comparison. OT graduate education can delay full-time OT earnings and add tuition, fees and clinical placement expenses. An SLPA route may enter paid work sooner, but admission, state education and supervision requirements vary; paid work during training is not guaranteed.\n\nCompare net education cost after grants, separately listing loans, living costs, unpaid placements and when income starts. By year five, cumulative earnings and debt depend on actual program length, financing, wages and hours; neither route guarantees a lead. For two same-city offers, calculate guaranteed annual cash from paid hours or weeks, then list benefits, travel, overtime and bonuses separately. Check whether the role includes substantive assessment work or supervised communication practice rather than only administrative support.",
+    "certs": [
+      {
+        "name": "Occupational therapy education and state license",
+        "officialScope": "BLS says OT entry typically requires a master’s degree and all states require licensure. State boards establish licensing conditions and recognize qualifying education and examination routes.",
+        "workplaceBoundary": "A degree or title alone does not establish permission for a particular clinical task. Licensing, setting, supervision where required, and employer policies govern the role.",
+        "verificationTips": "Check program accreditation, fieldwork, examination eligibility, state application requirements and total cost before enrolling.",
+        "officialLinks": [
+          {
+            "label": "BLS Occupational Outlook Handbook: occupational therapists",
+            "href": "https://www.bls.gov/ooh/healthcare/occupational-therapists.htm",
+            "note": "Education, licensing, work conditions and pay."
+          },
+          {
+            "label": "AOTA evaluation and assessment",
+            "href": "https://www.aota.org/practice/domain-and-process/evaluation-and-assessment",
+            "note": "Occupational profile and performance analysis."
+          }
+        ]
+      },
+      {
+        "name": "SLPA state registration or license",
+        "officialScope": "California lists a board-approved program, qualifying bachelor’s, or qualifying out-of-state associate pathway plus a fieldwork alternative. Texas requires its own qualifying education and clinical experience, an application and a supervision plan.",
+        "workplaceBoundary": "Texas requires a license and approved supervisor relationship before practice. California and Texas rules are state-specific and should not be generalized to every jurisdiction.",
+        "verificationTips": "Read the destination state’s current applicant rules, fieldwork route, supervisor arrangements and employer requirements.",
+        "officialLinks": [
+          {
+            "label": "California SLPA registration",
+            "href": "https://speechandhearing.ca.gov/applicants/slp_assistant/index.html",
+            "note": "Registration eligibility and fieldwork alternatives."
+          },
+          {
+            "label": "Texas assistant application",
+            "href": "https://www.tdlr.texas.gov/slpa/slp-assistant-apply.htm",
+            "note": "Education, clinical experience and supervisor plan."
+          },
+          {
+            "label": "Texas supervisor requirements",
+            "href": "https://www.tdlr.texas.gov/slpa/slpasuper.htm",
+            "note": "Licensed and approved supervisor; monthly supervision and proration."
+          }
+        ]
+      },
+      {
+        "name": "ASHA C-SLPA certification",
+        "officialScope": "ASHA sets separate education, 100 supervised clinical fieldwork hours and examination requirements for its assistant certification. Observation or simulation hours do not count toward those certification hours.",
+        "workplaceBoundary": "Professional certification is not a substitute for a state credential or supervisor approval; whether an employer values or requires it depends on the position.",
+        "verificationTips": "Compare ASHA’s current requirements with the state board and employer requirements before paying for a program or exam.",
+        "officialLinks": [
+          {
+            "label": "ASHA assistant certification",
+            "href": "https://www.asha.org/certification/apply-for-slp-assistants-certification",
+            "note": "Certification pathways, supervised clinical hours and exam; distinct from state credentialing."
+          },
+          {
+            "label": "ASHA SLPA scope of practice",
+            "href": "https://www.asha.org/policy/slpa-scope-of-practice/",
+            "note": "Professional guidance; state regulation governs."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the actual offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Paid time",
+        "question": "How many weeks, direct-service hours, documentation hours and travel hours are paid?"
+      },
+      {
+        "label": "Level",
+        "question": "Which clinical responsibilities, qualifications or supervision duties are included in the grade and review process?"
+      },
+      {
+        "label": "Learning",
+        "question": "Will a new hire do supervised substantive activity analysis or SLP-directed practice, and who reviews the resulting work?"
+      },
+      {
+        "label": "Support",
+        "question": "Who pays for state fees, required training, clinical placements, mileage and benefits?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two paper portfolios",
+    "title": "Build a 30-day work sample",
+    "summary": "Choose either track. Use the linked public resources in Sources, paper, and simulated information only. These artifacts show how you think; they are not clinical hours, credentials, or treatment plans.",
+    "tracks": [
+      {
+        "id": "ot",
+        "title": "Occupational therapy exploration",
+        "badge": "Activity analysis",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read AOTA Evaluation & assessment. Create a one-page occupational profile outline with five headings: client priorities, activities, contexts, supports and barriers. Mark every entry as a question rather than inventing a person’s history; a reviewer can count the five headings."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the CDC homecare handbook page 19. Make a task-analysis sheet for a simulated book checkout: list four steps, two environmental features and one question for the person. Label it an everyday analysis, not an OT assessment or clinical recommendation."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the AOTA practice settings page and BLS OT handbook. Create a two-setting comparison of school and hospital work: one participation goal, one collaboration question and one physical demand question for each. Cite the two source pages next to the appropriate claims."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use Federal Student Aid’s aid-offer comparison and the BLS OT entry information. Build a program decision sheet showing cost of attendance, grants, net cost, separately listed loans, fieldwork and licensure questions. Check that no loan appears as a grant and all amounts are labeled estimates."
+          }
+        ]
+      },
+      {
+        "id": "slpa",
+        "title": "Speech-language pathology assistant exploration",
+        "badge": "Supervised support",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET’s SLPA tasks and ASHA’s scope. Make a two-column role map with four support tasks and four decisions reserved for the SLP. Add a source link and mark state-specific limitations; do not infer permission from a job title."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read ASHA’s AAC practice page. Draw a paper communication board containing six everyday words for a made-up library exchange. Add a note that an SLP selects the clinical approach and that this learning sketch is not a prescribed device or client treatment."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the Texas supervision log and Texas supervision page. Make an empty tracking template with date, duration, activity, supervision type and supervisor review fields; add a separate line for monthly direct and indirect totals. Clearly label it practice only and do not sign for a supervisor."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read California registration and Texas assistant application. Build a two-state pathway comparison with education, supervised experience, credential, supervisor and source links. Mark a missing program detail as unknown; show two state rows and five fields without assuming portability."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Skills and working conditions are separate",
+    "summary": "Select a skill to explore and separately decide which working conditions fit. This is a planning checklist, not an eligibility or aptitude score.",
+    "skillsHeading": "Skills I want to practice",
+    "skillsOptions": [
+      {
+        "id": "0",
+        "track": "roleA",
+        "label": "Describe activity steps",
+        "summary": "Separate what is observed from the reason you think it happened.",
+        "interviewQuestions": [
+          "How is a new OT’s activity analysis reviewed?"
+        ]
+      },
+      {
+        "id": "1",
+        "track": "roleA",
+        "label": "Explain an environment",
+        "summary": "Notice how the task, materials and surroundings interact.",
+        "interviewQuestions": [
+          "What evidence supports a suggested change?"
+        ]
+      },
+      {
+        "id": "2",
+        "track": "roleB",
+        "label": "Record objective data",
+        "summary": "Keep the denominator and prompts alongside the observation.",
+        "interviewQuestions": [
+          "What does the supervising SLP expect in a useful note?"
+        ]
+      },
+      {
+        "id": "3",
+        "track": "roleB",
+        "label": "Prepare assigned materials",
+        "summary": "Follow written directions and identify missing instructions before practice.",
+        "interviewQuestions": [
+          "How do assistants ask for clarification?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions I can accept",
+    "conditionsOptions": [
+      {
+        "id": "0",
+        "track": "roleA",
+        "label": "Graduate study and fieldwork",
+        "summary": "Compare program commitments, placement travel and financing.",
+        "interviewQuestions": [
+          "What placement support and expenses does the program list?"
+        ]
+      },
+      {
+        "id": "1",
+        "track": "roleA",
+        "label": "Client contact and physical demands",
+        "summary": "Ask about moving assistance, standing and documentation in the setting.",
+        "interviewQuestions": [
+          "What physical support and training does the employer provide?"
+        ]
+      },
+      {
+        "id": "2",
+        "track": "roleB",
+        "label": "Supervised decision-making",
+        "summary": "Clinical interpretation and plan changes stay with the SLP.",
+        "interviewQuestions": [
+          "How quickly can an assistant reach the supervisor?"
+        ]
+      },
+      {
+        "id": "3",
+        "track": "roleB",
+        "label": "Schedules and travel",
+        "summary": "Compare school calendars, site changes and paid documentation time.",
+        "interviewQuestions": [
+          "What did a recent schedule include?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Bring a job posting and identify one deliverable, its reviewer and one working condition to verify."
+    ],
+    "crossTrackNote": "Both roles involve collaboration; training, authority and day-to-day conditions should be assessed independently.",
+    "offlinePrintHint": "Save the questions and take them to an informational interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try two paper handoffs in five minutes",
+    "summary": "Choose either track using the public fields and simulated facts. Paper only: no clinical care, signature or submission.",
+    "publicLinksHeading": "Public source forms: ",
+    "publicLinks": [
+      {
+        "label": "CDC homecare worker handbook",
+        "href": "https://www.cdc.gov/niosh/docs/2015-103/pdf/2015-103.pdf",
+        "note": "2014 public-domain safety workbook, PDF page 19 to-do list; not an OT clinical evaluation."
+      },
+      {
+        "label": "Texas supervision log",
+        "href": "https://www.tdlr.texas.gov/slpa/forms/spa-lic-029-slpa-supervision-log.pdf",
+        "note": "One-page tracking template, rev January 2026; free, no login; not an experience-hours log or mandatory submission."
+      }
+    ],
+    "factSummaryHeading": "Offline fields and scenario: ",
+    "factSummary": "The CDC homecare worker safety workbook’s to-do list has fields for supplies, new ways to do tasks, and people or places to contact. It is not an occupational therapy assessment. Texas’s supervision log has session length, activity code, direct or indirect supervision, on-site or telepractice, supervisor comments, signature and totals. Code 4 means collect data; code 8 means prepare clinical materials. The form is a tracking tool, not a mandatory submission or a clinical experience log.\n\nIn this simulated library activity a person wants to carry a book and find their card. The person’s preferences and clinical history are unknown. In a separate simulated four-week Texas month, an SLP supervisor records 90 minutes direct/on-site for code 4 and 150 minutes indirect/telepractice for code 8. No other supervision is recorded. Supervisor comments and signature are blank. The full-month requirement is 480 total minutes including at least 240 direct minutes; the supervisor decides the actual arrangements.",
+    "taskA": {
+      "title": "Track A: activity analysis",
+      "instruction": "Use the CDC headings to list a supply, a different task sequence and someone to consult. State what is unknown and why the note is not an OT clinical evaluation."
+    },
+    "taskB": {
+      "title": "Track B: supervision record",
+      "instruction": "Calculate direct and indirect minutes and identify the two overlapping shortfalls. Route missing fields and the question about arranging further supervision to the SLP supervisor."
+    },
+    "rubricTitle": "Check a paper response",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Choose one track and count the two shared checks plus the two checks for your track.",
+    "rubricItems": [
+      "Both: Identify the library card-and-book goal without claiming a clinical outcome.",
+      "Both: Name an unknown and send the next question to the responsible person rather than inventing authorization.",
+      "Track A: Use the public list’s supplies and new task sequence fields.",
+      "Track A: Identify whom to consult and say this is not an OT clinical assessment.",
+      "Track B: Calculate 90 direct and 150 indirect minutes; total 240, shortfalls 240 total and 150 direct, which overlap.",
+      "Track B: Flag missing supervisor comments and signature, and route them to the supervising SLP without claiming compliance."
+    ],
+    "sampleAnswerALabel": "Sample activity note: ",
+    "sampleAnswerA": "The goal is to carry the book and find the library card. A card holder could be listed under supplies; one possible sequence is to set out the card before picking up the book. Ask the person which arrangement they prefer and ask the responsible OT how an activity observation would be reviewed. Preferences and needs are unknown. This outline is not an OT evaluation, intervention or clinical approval.",
+    "sampleAnswerBLabel": "Sample supervision note: ",
+    "sampleAnswerB": "The shared activity goal is to carry the book and find the card, but the person’s needs are unknown. The simulated log has 90 direct and 150 indirect minutes, totaling 240 minutes. It is 240 minutes below the monthly total and 150 below the direct minimum; these shortfalls overlap and are not added together. The supervisor comments and signature are blank. Send those gaps and the supervision scheduling question to the supervising SLP. Do not claim supervision or compliance."
+  },
+  "tools": {
+    "title": "Choose your next step",
+    "summary": "Pick the tool that matches the question you have now; you do not need to take both assessments.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleB",
+        "title": "Holland Career Interest Test",
+        "description": "Explore the six career-interest dimensions and activities you want to investigate.",
+        "purposeHint": "Use this when your direction is still open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on work activities and conditions that matter in your decision.",
+        "purposeHint": "Use this to consider how you prefer to work.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two other careers",
+        "description": "Put another pair of occupations side by side.",
+        "purposeHint": "Use this when another role joins your shortlist.",
+        "ctaLabel": "Open comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record next steps",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Save questions for an interview",
+        "description": "Organize the questions you want to bring to a program or employer.",
+        "purposeHint": "Use this when you are ready to investigate a specific opportunity.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Occupational therapists",
+        "href": "/en/career/jobs/occupational-therapists"
+      },
+      {
+        "label": "Speech-language pathology assistants",
+        "href": "/en/career/jobs/speech-language-pathology-assistants"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "Which role pays more, and how should I compare offers?",
+      "answer": "The national OT median is available, but a national SLPA-only wage is not established by the OEWS residual parent group. Look at guaranteed salary or hourly pay, paid weeks, benefits, mileage, documentation time and any bonus separately. For school work, use actual paid weeks instead of assuming a full year. Compare similar locations and experience levels, then calculate a second scenario without optional hours. Ask whether assessment responsibility, qualifications or supervision duties affect the employer’s grade, while avoiding an unsupported promise that any one credential guarantees higher pay. A role limited to filing or copying may provide less exposure to the substantive work you want: verify what an OT will assess or what SLP-directed practice the assistant will actually deliver."
+    },
+    {
+      "id": "education",
+      "question": "Which route can I enter sooner?",
+      "answer": "An SLPA route may require less education than an entry-level OT program, but the answer depends on your existing credits and your state. BLS identifies a master’s degree as typical OT entry; clinical placements and licensing take additional planning. California lists multiple SLPA pathways while Texas describes its own bachelor’s-level requirements and supervised experience. Compare program admission dates and transfer credits, not just the program title. Calculate net educational cost after grants, show borrowing separately and check whether placements are paid. At year five, compare actual earnings, loans, interest and completed credentials; a national percentile cannot predict your personal cash position."
+    },
+    {
+      "id": "supervision",
+      "question": "Can an SLPA change a speech-language goal?",
+      "answer": "The supervising SLP makes clinical decisions and directs the assistant’s work. The assistant can record observations, report concerns and ask for clarification under the supervisor’s instructions. Changing goals or interpreting results independently goes beyond that support role. In Texas, the assistant must hold the license and be connected to an approved supervisor before practice. If instructions do not match a situation, stop and contact the supervisor according to the employer’s procedure."
+    },
+    {
+      "id": "ot",
+      "question": "Does an OT need a state license?",
+      "answer": "Yes. BLS says all states require occupational therapists to be licensed. Education, examination and application criteria are determined by the destination state. Licensing does not by itself tell you what a particular employer authorizes or what the setting requires. Before selecting a program, verify that its accreditation, fieldwork and exam pathway support your intended state application, and distinguish the OT from the occupational therapy assistant role."
+    },
+    {
+      "id": "transfer",
+      "question": "Can an SLPA become an occupational therapist?",
+      "answer": "Yes, by meeting the OT education and state licensing requirements. Experience documenting observations or working with clients may help you understand a care team, but it does not replace the OT degree, fieldwork, examination or state application. Ask each prospective program which prior courses transfer and whether placements can be arranged near you. In the other direction, an OT who wants an SLPA job must meet that state’s assistant credential and supervision requirements rather than assuming an OT license supplies them."
+    },
+    {
+      "id": "aac",
+      "question": "Who chooses an AAC system or changes an IEP goal?",
+      "answer": "The responsible licensed professionals and education team make decisions under the rules for the setting. ASHA describes SLP assessment and support for AAC; an assistant carries out tasks delegated by the supervising SLP within state and employer rules. An OT can contribute information about the activity and physical access within their own scope. The assistant should report a mismatch or question instead of selecting a new device or independently changing a communication goal."
+    },
+    {
+      "id": "automation",
+      "question": "What can software or AI help with in 2026?",
+      "answer": "A digital form can organize observations, count entered responses or draft a note from supplied information. Someone must verify the underlying data, whether the entry contains private information, and whether the output accurately reflects what occurred. The OT remains responsible for professional decisions within their authority; an SLPA reports objective results to the supervising SLP rather than using software to diagnose or change treatment. This describes a possible workflow, not evidence that a particular product is approved or that a job will disappear."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and national wages",
+      "links": [
+        {
+          "label": "O*NET occupational therapists",
+          "href": "https://www.onetonline.org/link/summary/29-1122.00",
+          "note": "2026 occupation profile, tasks and work setting."
+        },
+        {
+          "label": "O*NET speech-language pathology assistants",
+          "href": "https://www.onetonline.org/link/summary/31-9099.01",
+          "note": "2026 occupation profile, tasks and reported titles."
+        },
+        {
+          "label": "O*NET OT wage table",
+          "href": "https://www.onetonline.org/link/localwages/29-1122.00",
+          "note": "BLS May 2025 national annual percentiles for SOC 29-1122."
+        },
+        {
+          "label": "O*NET SLPA wage table",
+          "href": "https://www.onetonline.org/link/localwages/31-9099.01",
+          "note": "BLS 2025 national annual data for Healthcare Support Workers, All Other; not an SLPA-specific wage."
+        },
+        {
+          "label": "BLS OEWS methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf",
+          "note": "May 2025 scope and exclusions, PDF page 4."
+        },
+        {
+          "label": "BLS Occupational Outlook Handbook: occupational therapists",
+          "href": "https://www.bls.gov/ooh/healthcare/occupational-therapists.htm",
+          "note": "Education, licensing, work conditions and pay."
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "Practice, state rules and credentials",
+      "links": [
+        {
+          "label": "ASHA SLPA scope of practice",
+          "href": "https://www.asha.org/policy/slpa-scope-of-practice/",
+          "note": "Professional guidance; state regulation governs."
+        },
+        {
+          "label": "California SLPA registration",
+          "href": "https://speechandhearing.ca.gov/applicants/slp_assistant/index.html",
+          "note": "Registration eligibility and fieldwork alternatives."
+        },
+        {
+          "label": "California SLPA supervision",
+          "href": "https://speechandhearing.ca.gov/laws_regs/approved_regs/slpa_supervision_requirements.html",
+          "note": "State supervision requirements effective July 2024."
+        },
+        {
+          "label": "Texas assistant application",
+          "href": "https://www.tdlr.texas.gov/slpa/slp-assistant-apply.htm",
+          "note": "Education, clinical experience and supervisor plan."
+        },
+        {
+          "label": "Texas supervisor requirements",
+          "href": "https://www.tdlr.texas.gov/slpa/slpasuper.htm",
+          "note": "Licensed and approved supervisor; monthly supervision and proration."
+        },
+        {
+          "label": "ASHA assistant certification",
+          "href": "https://www.asha.org/certification/apply-for-slp-assistants-certification",
+          "note": "Certification pathways, supervised clinical hours and exam; distinct from state credentialing."
+        },
+        {
+          "label": "AOTA evaluation and assessment",
+          "href": "https://www.aota.org/practice/domain-and-process/evaluation-and-assessment",
+          "note": "Occupational profile and performance analysis."
+        },
+        {
+          "label": "AOTA practice settings",
+          "href": "https://www.aota.org/practice/practice-settings/",
+          "note": "Schools, home and community, hospitals and other settings."
+        },
+        {
+          "label": "ASHA AAC practice portal",
+          "href": "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/",
+          "note": "SLP assessment and communication partner support."
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "title": "Public exercise and planning materials",
+      "links": [
+        {
+          "label": "CDC homecare worker handbook",
+          "href": "https://www.cdc.gov/niosh/docs/2015-103/pdf/2015-103.pdf",
+          "note": "2014 public-domain safety workbook, PDF page 19 to-do list; not an OT clinical evaluation."
+        },
+        {
+          "label": "Texas supervision log",
+          "href": "https://www.tdlr.texas.gov/slpa/forms/spa-lic-029-slpa-supervision-log.pdf",
+          "note": "One-page tracking template, rev January 2026; free, no login; not an experience-hours log or mandatory submission."
+        },
+        {
+          "label": "Federal Student Aid: compare aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Cost of attendance less grants and scholarships; distinguish loans."
+        },
+        {
+          "label": "ASHA SLPA tools",
+          "href": "https://www.asha.org/assistants-certification-program/slpa-tools-and-resources/",
+          "note": "Supervision and skills resources."
+        }
+      ]
+    }
+  ]
+}

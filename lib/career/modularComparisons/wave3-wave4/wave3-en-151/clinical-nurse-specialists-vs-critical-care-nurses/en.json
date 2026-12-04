@@ -1,0 +1,593 @@
+{
+  "pairId": "clinical-nurse-specialists-vs-critical-care-nurses",
+  "locale": "en",
+  "title": "Clinical Nurse Specialists vs. Critical Care Nurses: Own the ICU Shift or Improve Care Across Shifts?",
+  "shortTitle": "Clinical Nurse Specialists vs. Critical Care Nurses",
+  "description": "Compare U.S. clinical nurse specialist and critical care nurse roles, nursing credentials, shift pay and a five-minute handoff exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "At shift change, one ICU nurse needs to know who acknowledged an open item before the outgoing nurse leaves. If the same field keeps going blank, someone also needs to find out why the handoff form makes that so easy. A critical care nurse owns the bedside nursing assignment and its handoff. A clinical nurse specialist (CNS) can deliver direct specialty care, consult on difficult cases, coach nurses and propose improvements across a service. Both may be working on the same unit. For a career decision, ask which deliverable the job gives you time and authority to own: a patient's nursing across this shift, or a specialty change that can hold up across many shifts.",
+    "roleA": {
+      "badgeTitle": "Clinical Nurse Specialists",
+      "riasecLabel": "Holland SIC",
+      "aliases": "Clinical Nurse Specialist (CNS)",
+      "keywords": "CNS, specialty consultation, staff education, quality improvement"
+    },
+    "roleB": {
+      "badgeTitle": "Critical Care Nurses",
+      "riasecLabel": "Holland SIC",
+      "aliases": "Critical Care RN",
+      "keywords": "Critical care RN, ICU, bedside assignment, handoff acknowledgment"
+    },
+    "interviewBoundaryTitle": "Two questions about what you would own",
+    "interviewBoundaryQuestions": [
+      "When a CNS identifies a recurring problem, who owns its approval and what time is reserved for the review and retest?",
+      "Who is my preceptor, who signs off on readiness for a separate ICU assignment, and how are nights or weekends scheduled?"
+    ],
+    "riasecBoundaryNote": "Holland codes summarize interests in work activities. Skills, licensing and assignment readiness require their own evidence."
+  },
+  "topology": {
+    "title": "The same ICU handoff at two scales",
+    "summary": "Patient-assignment continuity and specialty practice improvement can reinforce each other",
+    "ariaLabel": "Comparison workflow between Clinical Nurse Specialists and Critical Care Nurses",
+    "leftZoneTitle": "Clinical Nurse Specialists",
+    "leftSteps": [
+      {
+        "title": "Define a repeated problem",
+        "detail": "Review examples with nurses and unit leaders. Document what is actually missing and which sample was inspected. A CNS can also respond to an individual specialty consult."
+      },
+      {
+        "title": "Propose a practice change",
+        "detail": "Pair a draft change with staff coaching and a measure that has a defined denominator. The CNS brings the recommendation to the relevant approver and obtains feedback from the people who will use it."
+      },
+      {
+        "title": "Measure and report back",
+        "detail": "Review whether the approved format produces better documented handoffs in the agreed sample. Return any unresolved failures and ownership questions to unit leadership."
+      }
+    ],
+    "centerZoneTitle": "Handoff",
+    "upperBridge": {
+      "title": "From shift to review",
+      "line1": "Send authorized, de-identified examples of recurring omissions.",
+      "line2": "Give the CNS the denominator and distinguish missing from pending."
+    },
+    "lowerBridge": {
+      "title": "From proposal to shift",
+      "line1": "The unit approves changes before bedside use.",
+      "line2": "The shift team documents how the approved format works."
+    },
+    "rightZoneTitle": "Critical Care Nurses",
+    "rightSteps": [
+      {
+        "title": "Receive the assignment",
+        "detail": "Review the handoff and establish who owns outstanding communication on the shift. The unit's orientation and competency validation govern independent assignments."
+      },
+      {
+        "title": "Maintain the contemporaneous record",
+        "detail": "Document the work and capture acknowledgment of outstanding items as the shift runs. Keep the handoff record usable by the incoming nurse."
+      },
+      {
+        "title": "Hand over outstanding work",
+        "detail": "Close the communication loop with the next nurse and raise recurring form or workflow issues through the unit's reporting channels. The next nurse needs clear responsibility for anything still pending."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work, workplace and entry path",
+    "summary": "The first four rows cover work products, tools, employers and the cost of the working week. Expand three more rows for education, authority and what to verify before accepting an offer.",
+    "roleAColumn": "Clinical Nurse Specialists",
+    "roleBColumn": "Critical Care Nurses",
+    "expandButtonLabel": "Show 3 more rows: education, authority and offer questions",
+    "collapseButtonLabel": "Hide 3 rows",
+    "rows": [
+      {
+        "id": "deliverables",
+        "dimension": "Core deliverable",
+        "roleA": "Specialty recommendations, staff education and a practice improvement report can sit alongside direct patient care. The CNS may have responsibility for a question across services while each unit retains its assignment and implementation rules.",
+        "roleB": "A bedside assessment record and dependable shift handoff are core outputs. The important time horizon is the assigned shift and transition to the next caregiver. Bedside staff can also contribute to committees and improvement reviews.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "First-line tools and materials",
+        "roleA": "An evidence summary, policy draft, education plan and quality dashboard help a CNS show what needs changing and whether a pilot meets the intended goal. An EHR query or audit extract can support a documented sample with named exclusions.",
+        "roleB": "The EHR, nursing flowsheet and handoff form support bedside documentation. Bedside equipment and clinical work are addressed under supervised competency validation. For the handoff, the incoming nurse needs a record that identifies outstanding information and its owner.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Settings and service cycles",
+        "roleA": "Specialty consult services, education units and hospital practice programs can assign CNSs different mixes of direct and indirect work. A form pilot moves through proposal, approval, rollout and later review. A consult can run on a separate timetable.",
+        "roleB": "An intensive care unit is the clearest bedside example, and critical-care assignments can also exist in specialty units or transport services. At the bedside, admissions, transfers and changes in assignment can interrupt a plan for the day. The next shift still needs a clear record.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work environment and reasons to pass",
+        "roleA": "A CNS can spend a week balancing direct care, teaching and meetings on a proposal they cannot approve alone. Decide how you handle difficult feedback and work that returns for several rounds of review before it becomes routine.",
+        "roleB": "Bedside ICU work can involve long periods on your feet, helping move patients and working nights, weekends or holidays. Repeated responsibility in high-acuity settings carries an emotional load. Get the real rotation and information about backup during orientation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and switching",
+        "roleA": "Start from RN practice and check the graduate CNS pathway that matches your intended population and state. A unit improvement example can show interest in systems work. Graduate clinical preparation and role authorization remain separate requirements.",
+        "roleB": "The RN licensure route can begin in an approved associate or bachelor's nursing program, with institutional hiring requirements to verify. A preceptor and competency validation matter for ICU entry, including for a nurse transferring from another service.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Authority and sign-off",
+        "roleA": "A CNS can recommend or lead a pilot as assigned, and the designated unit authority approves implementation. State scope, privileges and written policy determine which specialty work the employee can authorize in a given position.",
+        "roleB": "The assigned nurse owns their nursing record within RN scope and uses unit escalation routes. Independent assignment depends on state authority and institutional standards. A specialty certification and approval to accept a particular assignment are separate decisions.",
+        "defaultVisible": false
+      },
+      {
+        "id": "interview",
+        "dimension": "What to check before accepting",
+        "roleA": "Ask how the job allocates direct care, consultation, education and improvement, and whose decision is needed to move a change into production use. Without time to measure the result, the role may be mostly reactive service support.",
+        "roleB": "Ask for a written orientation plan and what happens if either the preceptor or new nurse identifies a readiness gap. Clarify whether the job gives you a stable home unit, or adds floats and coverage you would need to learn.",
+        "defaultVisible": false
+      }
+    ],
+    "hybridRoleNote": {
+      "prefix": "Some CNS appointments combine intensive-care subject matter with consultation and education. ",
+      "linkLabel": "UCSF Health's clinical practice page",
+      "href": "https://nursingexcellence.ucsf.edu/clinical-practice",
+      "suffix": " lists its medical-surgical critical care CNS and describes the consulting, teaching and mentoring work the role can include."
+    }
+  },
+  "incident": {
+    "title": "A missing acknowledgment keeps turning up",
+    "summary": "An example unit follows two tracks: complete one shift's administrative record and review whether the same gap appears across several handoffs.",
+    "triggerLabel": "What starts the handoff: ",
+    "triggerBody": "An ICU handoff records that an administrative callback is pending but leaves its acknowledgment field blank. The incoming nurse flags it. Other notes have omissions of their own, giving the CNS a reason to review the form.",
+    "triggerCaveat": "The unit, records and decision rights here are examples. The issue is handoff documentation and escalation ownership.",
+    "rows": [
+      {
+        "stage": "Clarify this shift",
+        "roleLabel": "Critical Care Nurses",
+        "tone": "roleB",
+        "verifiedFacts": "The bedside team can see the callback is pending and which handoff field lacks acknowledgment.",
+        "openGaps": "The document does not establish whether someone already acknowledged the item elsewhere.",
+        "actionAndApproval": "The incoming nurse asks the outgoing owner to confirm and documents the result in the approved form. Unanswered ownership stays visible for the shift lead."
+      },
+      {
+        "stage": "Define the recurring gap",
+        "roleLabel": "Clinical Nurse Specialists",
+        "tone": "roleA",
+        "verifiedFacts": "A CNS can separate entries missing a named recipient from entries missing acknowledgment and count the records checked.",
+        "openGaps": "A small set of notes does not establish the rate across the entire unit. The cause of the omissions remains open.",
+        "actionAndApproval": "The CNS drafts separate fields and a measure for an approved trial. The unit lead reviews the change and decides whether to approve it."
+      },
+      {
+        "stage": "Verify the new handoff",
+        "roleLabel": "Critical Care Nurses",
+        "tone": "roleB",
+        "verifiedFacts": "After approval, bedside nurses use the revised form for the defined pilot period and document both fields where required.",
+        "openGaps": "The agenda for broader rollout still depends on the review. A completed field alone does not establish that a pending task was completed.",
+        "actionAndApproval": "The bedside team uses the approved form. The CNS calculates completeness in the pilot sample and sends the result to the approving unit lead."
+      }
+    ],
+    "recoveryAcceptanceTitle": "How the team knows the handoff is complete",
+    "recoveryAcceptanceCriteria": "For the shift, record the named recipient and actual acknowledgment status, with any open callback routed to the right owner. For the trial, document how many eligible handoffs were reviewed, how many had both fields and when the unit lead will reassess.",
+    "defenseLayerNote": "Shift-level work protects continuity in one assignment. Specialty improvement makes the process easier to repeat and gives leadership a check that can be audited."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and authorization",
+    "summary": "Use the published figures to set context. Look at the training path and actual authority before comparing two offers in nursing.",
+    "salaryHeading": "May 2025 wages and the route to a first paycheck",
+    "salaryBody": "The RN 90th percentile sits $39,920 above the RN median, but the published distribution cannot tell you whether a CNS or a bedside ICU nurse is more likely to be in that part of it. May 2025 U.S. OEWS annual wages in USD, at the 10th, 25th, 50th, 75th and 90th percentiles in that order. Registered Nurses: $68,940, $80,330, $97,550, $112,350, $137,470. California median $140,270 for Registered Nurses. New York median $109,440 for Registered Nurses. Both specialist profiles use the same detailed Registered Nurses parent series (29-1141). There is one set of figures for U.S. RNs and one per state. Even with matching month, year, geography and units, subtracting the reused rows would create a meaningless zero for specialty pay. OEWS covers wage and salary employees and reports gross straight-time pay, excluding the self-employed, overtime, shift differentials and employer benefit costs.\n\nA bedside employee offer can combine hourly wages, shift or weekend differentials and overtime where earned. A salaried CNS offer may include protected consultation or education time and any extra coverage on its own terms. Both have room for employer-specific grades and progression. An approved associate nursing program can lead toward RN licensure and paid work earlier than a longer entry path, while a CNS route adds graduate tuition, supervised clinical hours and potential lost work time after RN training. Compare grants and employer reimbursement, debt, orientation pay and hours you can continue working through year five. A nurse residency is an employer transition program; verify paid status and assignment rules in writing.\n\nCompare two offers at the same location and appointment fraction. Start with guaranteed base for contracted hours. Model nights, weekends, overtime and call as separate inputs with realistic units and known eligibility. Add tuition assistance and any repayment obligation on a separate line, alongside health and retirement benefits. Compare the take-home effect of graduate study separately. A defined schedule and an employer grade table give you more information than the blended RN row.",
+    "certs": [
+      {
+        "name": "State RN licensure and ICU orientation",
+        "officialScope": "An approved nursing education and the NCLEX-RN route can lead to RN licensure. California BRN publishes its licensure-by-examination route. Texas BON covers initial RN licensure and practice privileges.",
+        "workplaceBoundary": "An RN license is foundational. The employer determines which ICU orientation, supervised experience and individual competency sign-offs are needed for assignments.",
+        "verificationTips": "Confirm program approval, the required RN authority and the actual preceptor and orientation process for the unit.",
+        "officialLinks": [
+          {
+            "label": "California BRN | RN licensure by examination",
+            "href": "https://www.rn.ca.gov/applicants/lic-exam.shtml",
+            "note": "Requirements for the initial RN examination pathway."
+          },
+          {
+            "label": "Texas BON | Licensing overview",
+            "href": "https://www.bon.texas.gov/board_services_licensing.asp.html",
+            "note": "RN licensure examination and advanced practice licensing responsibilities."
+          },
+          {
+            "label": "BLS | Registered Nurses handbook",
+            "href": "https://www.bls.gov/ooh/healthcare/registered-nurses.htm",
+            "note": "RN education, CNS preparation and nursing work conditions for the wider occupation."
+          }
+        ]
+      },
+      {
+        "name": "State CNS and APRN recognition",
+        "officialScope": "California's BRN requires a current, clear active California RN license for CNS certification and identifies route-specific documentation. Texas BON lists RN license or compact privilege, advanced preparation and role/population requirements in its APRN route. Texas also asks for national certification aligned with the role and population.",
+        "workplaceBoundary": "State CNS or APRN authority and a site appointment have different scopes. Texas publishes optional prescriptive authority separately within the APRN application process. Verify your intended population and privileges.",
+        "verificationTips": "Use the board's exact CNS route and check which graduate program, certification and work setting qualify.",
+        "officialLinks": [
+          {
+            "label": "California BRN | CNS application instructions",
+            "href": "https://www.rn.ca.gov/pdfs/applicants/cns-instruct.pdf",
+            "note": "PDF pages 1 and 5 cover active California RN authority and route-specific documentation."
+          },
+          {
+            "label": "Texas BON | APRN license requirements",
+            "href": "https://www.bon.texas.gov/applications_advanced_practice_registered_nurse.asp.html",
+            "note": "Texas RN or compact privilege, population focus and optional separate prescriptive authority process."
+          }
+        ]
+      },
+      {
+        "name": "CCRN specialty certification",
+        "officialScope": "AACN's direct-care CCRN pathway is a separate certification with license and relevant practice-hour criteria. AACN also identifies different knowledge-professional and tele-critical care pathways.",
+        "workplaceBoundary": "Unit orientation and assignment are employer decisions. A new critical care RN can have an orientation plan before meeting the certification's required experience.",
+        "verificationTips": "Check the AACN pathway that fits your work and ask which credentials are expected before hire or after orientation.",
+        "officialLinks": [
+          {
+            "label": "AACN | Adult CCRN direct-care pathway",
+            "href": "https://www.aacn.org/certification/get-certified/ccrn-adult",
+            "note": "License status requirements and direct-care hours for this specialty certification."
+          },
+          {
+            "label": "AACN | CCRN pathways",
+            "href": "https://www.aacn.org/certification/get-certified/ccrn-frequently-asked-questions",
+            "note": "Distinguishes direct care, knowledge professional and tele-critical care."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Items to put next to the offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Appointment structure",
+        "question": "Which schedule and orientation hours are guaranteed, and which coverage is extra?"
+      },
+      {
+        "label": "Education costs",
+        "question": "What part of an approved degree does the employer reimburse and how long must I stay to keep reimbursement?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and conditions separately",
+    "summary": "Pick activities you want to try and work conditions you need to verify. A condition can make a role unsuitable even when you enjoy the work itself.",
+    "skillsHeading": "Skills to try",
+    "skillsOptions": [
+      {
+        "id": "skill-1",
+        "track": "roleA",
+        "label": "Define an audit denominator",
+        "summary": "Decide which handoffs belong in the sample and what counts as complete before calculating a rate.",
+        "interviewQuestions": [
+          "When a CNS identifies a recurring problem, who owns its approval and what time is reserved for the review and retest?"
+        ]
+      },
+      {
+        "id": "skill-2",
+        "track": "roleA",
+        "label": "Write a teachable process change",
+        "summary": "Explain what a single field means and how staff should flag a missing value. Use feedback to revise the wording.",
+        "interviewQuestions": [
+          "When a CNS identifies a recurring problem, who owns its approval and what time is reserved for the review and retest?"
+        ]
+      },
+      {
+        "id": "skill-3",
+        "track": "roleB",
+        "label": "Make an open item easy to inherit",
+        "summary": "Write a handoff line that distinguishes who owns an item, whether receipt was acknowledged and what remains open.",
+        "interviewQuestions": [
+          "Who is my preceptor, who signs off on readiness for a separate ICU assignment, and how are nights or weekends scheduled?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "condition-1",
+        "track": "roleB",
+        "label": "Bedside shift rhythm",
+        "summary": "Ask about overnight staffing, protected breaks, the distinction between home and float assignments and how the team supports new hires.",
+        "interviewQuestions": [
+          "Who approves a change that every shift would have to use?"
+        ]
+      },
+      {
+        "id": "condition-2",
+        "track": "roleA",
+        "label": "Time to compare and teach",
+        "summary": "Ask what protected hours exist for the policy work and whether you're expected to maintain a patient assignment during rollout.",
+        "interviewQuestions": [
+          "Who assesses readiness before a nurse takes their own assignment?"
+        ]
+      },
+      {
+        "id": "condition-3",
+        "track": "roleB",
+        "label": "Preceptor and feedback access",
+        "summary": "Find out who can extend orientation, who assesses readiness and what support you can expect when tasks overlap.",
+        "interviewQuestions": [
+          "Who approves a change that every shift would have to use?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who approves a change that every shift would have to use?",
+      "Who assesses readiness before a nurse takes their own assignment?"
+    ],
+    "crossTrackNote": "Keep one next action for a skill and a separate question for a work condition. Either can change which offer you want.",
+    "offlinePrintHint": "Write down the actual schedule, responsible person and next check when you print this comparison."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes auditing an acknowledgment field",
+    "summary": "Choose one track for five minutes. Write a short administrative note from the sample. AHRQ's handoff reference supplies the communication context. All rows and permissions below are made for this exercise.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference material: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Offline packet: ",
+    "factSummary": "At 7:00 a.m., form H-2 revision 4 has a complete three-record sample. H-08 names Rowan as recipient and has a blank acknowledgment. H-09 has no recipient recorded and has an acknowledgment marked yes. H-10 names Casey and has acknowledgment marked yes. A complete row has both fields filled.\n\nThe acknowledgment for H-08 is unknown. The outgoing recorder can confirm it. The incoming nurse records confirmation or flags the gap as open. The CNS can propose a form change, the unit lead approves a trial, and bedside nurses use the trial fields after approval.",
+    "publicLinks": [
+      {
+        "label": "AHRQ TeamSTEPPS | Handoff",
+        "href": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html",
+        "note": "Handoff communication framework. The sample role and rubric are editorial."
+      },
+      {
+        "label": "O*NET | Clinical Nurse Specialists",
+        "href": "https://www.onetonline.org/link/summary/29-1141.04",
+        "note": "Tasks and work activities for the fixed occupation; wage coverage is listed separately."
+      }
+    ],
+    "taskA": {
+      "title": "Track A | Propose a clean measure",
+      "instruction": "Tell the unit lead the numerator and denominator, name the field that is missing on each incomplete row, and propose a two-field pilot with roles for approval and use."
+    },
+    "taskB": {
+      "title": "Track B | Carry the open line forward",
+      "instruction": "Tell the incoming team what belongs in the H-08 record and whom to ask for confirmation. Keep the missing value open until confirmed and name who may record it."
+    },
+    "rubricTitle": "Check your note",
+    "rubricHeading": "Each track has four checks",
+    "rubricPassRule": "Choose one track. Pass when your note covers both common items and both items for your chosen track.",
+    "rubricItems": [
+      "Common: Reference H-2 revision 4 and state that 1 of 3 records has both fields.",
+      "Common: Keep acknowledgment for H-08 unknown and preserve its named recipient.",
+      "Track A: Distinguish missing recipient in H-09 from missing acknowledgment in H-08.",
+      "Track A: Name the CNS proposer, unit lead approver and bedside staff users.",
+      "Track B: Identify the outgoing recorder as the confirmation source.",
+      "Track B: Leave H-08 open until confirmation and name who records it."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "H-2 revision 4 has 1 of 3 records with both fields. H-08 names Rowan and acknowledgment remains unknown. H-09 has a yes acknowledgment but no recipient recorded. H-10 contains both fields. I would propose separate required recipient and acknowledgment fields for the pilot and retain the count of records with both over all records reviewed. The CNS proposes the change, the unit lead approves it, and bedside nurses use it after approval.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "H-2 revision 4 shows 1 of 3 records with both fields. H-08 names Rowan and leaves acknowledgment unknown. I would ask the outgoing recorder to confirm the acknowledgment. As the incoming nurse, I would record the confirmed status in H-08 or flag the acknowledgment as open if it cannot be confirmed. I would keep the sample completeness result separate from the status of this single record."
+  },
+  "tools": {
+    "title": "Keep exploring the work you would actually do",
+    "summary": "Use the tool for your next decision. You can also go straight to either profile and compare which job gives you responsibility for an individual handoff and a unit-level audit.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See six work-interest dimensions and use them to choose activities to explore.",
+        "purposeHint": "Use this while you are still deciding whether the activities in nursing interest you.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on the activities, work style and conditions that matter in your next job.",
+        "purposeHint": "Use this when the choice turns on bedside assignments, shift coverage or protected improvement time.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put another pair side by side",
+        "description": "Look up two occupations and compare their work and outlook.",
+        "purposeHint": "Use this when one of the roles in your shortlist changes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for a conversation",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Save questions for an interview or a job shadow",
+        "description": "Collect what you learned from the paper exercise and the open questions about your target role.",
+        "purposeHint": "Use this once you can name the employer and the duties you want to verify.",
+        "ctaLabel": "Open the career worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Clinical Nurse Specialists",
+        "href": "/en/career/jobs/clinical-nurse-specialists"
+      },
+      {
+        "label": "Critical Care Nurses",
+        "href": "/en/career/jobs/critical-care-nurses"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "scope",
+      "question": "Do clinical nurse specialists still work directly with patients?",
+      "answer": "Some CNS appointments combine direct specialty care with staff consultation, education and work on nursing practice. Review the actual assignment before assuming that a CNS title is a full-time education position. A critical care nurse's shift assignment gives them a different center of gravity. Look at the employer's division of patient-facing time and system responsibilities alongside the population specialty."
+    },
+    {
+      "id": "entry",
+      "question": "Can a new registered nurse start in intensive care?",
+      "answer": "A new RN can pursue an opening if the employer offers an appropriate supervised new-graduate or ICU transition program and the nurse meets the hiring conditions. The scope of independent assignments follows orientation and competency checks. An experienced nurse changing units should also ask what training is required. National certification eligibility and an employer's supervised starting role are separate questions."
+    },
+    {
+      "id": "pay",
+      "question": "What changes the take-home value of two nursing offers?",
+      "answer": "An assigned shift schedule and a specialty role's base salary need different assumptions for time outside regular hours. Read pay scales for clinical ladders, graduate education or certification credit and ask when those grades are reviewed. Check whether the job offers real responsibility, such as an accountable ICU assignment or protected CNS improvement work. Compare same-level local offers with expected paid hours, paid education, differentials, eligible overtime, benefits and any commitment tied to tuition assistance."
+    },
+    {
+      "id": "automation",
+      "question": "What part of ICU documentation can 2026 AI help draft?",
+      "answer": "Where enabled, Microsoft's Dragon Copilot for nurses can draft structured flowsheet entries and narrative documentation. The bedside nurse reviews what is generated against the record and remains responsible for what is filed. A CNS reviewing practice also needs to check how source observations were collected, who was included and whether missing values were treated consistently. The vendor capability does not establish readiness for bedside work or effectiveness of a practice change."
+    },
+    {
+      "id": "transition",
+      "question": "Is the CNS job the same as a nurse practitioner job?",
+      "answer": "Start with the role and population listed by your state board and employer. A CNS appointment can include direct specialty care and work with nursing teams and systems. The Texas advanced-practice application treats CNS as a distinct role. Confirm the real job responsibilities, training and site authority when evaluating graduate programs; similar-sounding specialties can lead to different assignments."
+    },
+    {
+      "id": "conditions",
+      "question": "What experience would help me choose before graduate school?",
+      "answer": "Look for a supervised opportunity to see both sides of a hospital handoff: the immediate responsibility on a shift and what it takes to improve the process across units. Approved mentorship, quality work or observation can help you see the feedback cycle. Compare your interest in direct bedside time with your interest in getting multiple stakeholders to improve a workflow over several weeks."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "role-work",
+      "title": "Occupational tasks",
+      "links": [
+        {
+          "label": "O*NET | Clinical Nurse Specialists",
+          "href": "https://www.onetonline.org/link/summary/29-1141.04",
+          "note": "Tasks and work activities for the fixed occupation; wage coverage is listed separately."
+        },
+        {
+          "label": "O*NET | Critical Care Nurses",
+          "href": "https://www.onetonline.org/link/summary/29-1141.03",
+          "note": "Tasks and scope for the fixed occupation; job title alone does not establish legal authorization."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 wage tables and coverage",
+      "links": [
+        {
+          "label": "Registered Nurses | U.S. OEWS wages",
+          "href": "https://www.onetonline.org/link/localwages/29-1141.04",
+          "note": "May 2025, national annual table and five percentiles."
+        },
+        {
+          "label": "Registered Nurses | California OEWS wages",
+          "href": "https://www.onetonline.org/link/localwages/29-1141.04?st=CA",
+          "note": "May 2025 annual wages; California row."
+        },
+        {
+          "label": "Registered Nurses | New York OEWS wages",
+          "href": "https://www.onetonline.org/link/localwages/29-1141.04?st=NY",
+          "note": "May 2025 annual wages; New York row."
+        },
+        {
+          "label": "BLS | May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Employee scope, gross straight-time wages, exclusions, annualization and estimation period."
+        },
+        {
+          "label": "BLS | May 2025 OEWS table index",
+          "href": "https://www.bls.gov/oes/tables.htm",
+          "note": "May 2025 national and state statistical tables."
+        },
+        {
+          "label": "BLS | May 2025 OEWS release",
+          "href": "https://www.bls.gov/news.release/archives/ocwage_05152026.pdf",
+          "note": "National detailed occupation rows and median hourly pay, including psychiatrists."
+        }
+      ]
+    },
+    {
+      "id": "originals",
+      "title": "Training, work documents and tool references",
+      "links": [
+        {
+          "label": "California BRN | RN licensure by examination",
+          "href": "https://www.rn.ca.gov/applicants/lic-exam.shtml",
+          "note": "Requirements for the initial RN examination pathway."
+        },
+        {
+          "label": "California BRN | CNS application instructions",
+          "href": "https://www.rn.ca.gov/pdfs/applicants/cns-instruct.pdf",
+          "note": "PDF pages 1 and 5 cover active California RN authority and route-specific documentation."
+        },
+        {
+          "label": "Texas BON | APRN license requirements",
+          "href": "https://www.bon.texas.gov/applications_advanced_practice_registered_nurse.asp.html",
+          "note": "Texas RN or compact privilege, population focus and optional separate prescriptive authority process."
+        },
+        {
+          "label": "Texas BON | Licensing overview",
+          "href": "https://www.bon.texas.gov/board_services_licensing.asp.html",
+          "note": "RN licensure examination and advanced practice licensing responsibilities."
+        },
+        {
+          "label": "AACN | Adult CCRN direct-care pathway",
+          "href": "https://www.aacn.org/certification/get-certified/ccrn-adult",
+          "note": "License status requirements and direct-care hours for this specialty certification."
+        },
+        {
+          "label": "AACN | CCRN pathways",
+          "href": "https://www.aacn.org/certification/get-certified/ccrn-frequently-asked-questions",
+          "note": "Distinguishes direct care, knowledge professional and tele-critical care."
+        },
+        {
+          "label": "BLS | Registered Nurses handbook",
+          "href": "https://www.bls.gov/ooh/healthcare/registered-nurses.htm",
+          "note": "RN education, CNS preparation and nursing work conditions for the wider occupation."
+        },
+        {
+          "label": "NCSBN | APRN Consensus Model",
+          "href": "https://www.ncsbn.org/nursing-regulation/practice/aprn.page",
+          "note": "Role and population framework. State rules determine current implementation."
+        },
+        {
+          "label": "AHRQ TeamSTEPPS | Handoff",
+          "href": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html",
+          "note": "Handoff communication framework. The sample role and rubric are editorial."
+        },
+        {
+          "label": "Microsoft Dragon Copilot | Nursing documentation",
+          "href": "https://support.microsoft.com/en-us/dragon-copilot/nurses/dragon-copilot-experience-for-nurses-faqs",
+          "note": "Draft flowsheet/documentation generation and clinician review and filing responsibility."
+        },
+        {
+          "label": "Federal Student Aid | Compare aid offers",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Out-of-pocket cost, grants and financing for an individualized education ledger."
+        },
+        {
+          "label": "BLS | A guide to wage percentiles",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Meaning of a wage percentile and median."
+        },
+        {
+          "label": "UCSF Health | Clinical Practice",
+          "href": "https://nursingexcellence.ucsf.edu/clinical-practice",
+          "note": "Clinical practice page lists medical-surgical critical care CNS and describes teaching, mentoring and consultation."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,528 @@
+{
+  "pairId": "shoe-and-leather-workers-and-repairers-vs-tailors-dressmakers-and-custom-sewers",
+  "locale": "en",
+  "title": "Shoe and Leather Worker vs. Tailor: Repair the Item or Fit the Garment?",
+  "description": "Compare shoe and leather workers with tailors and custom sewers by craft, working conditions, pay, training and business rules.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A theater performer brings in a boot with a worn sole and trousers that need a shorter hem. The shoe and leather worker examines the boot's worn area and surrounding material; the tailor turns a requested length into a fitting and alteration plan.\n\nChoose shoe and leather work to explore footwear repair, leather-goods repair or making leather products. Choose tailoring and custom sewing to explore garment measurements, construction and fit. Both paths involve cutting and joining materials, but a sound repair and an agreed garment fit are different deliverables. Holland interests describe preferences, not craftsmanship or hiring outcomes.",
+    "roleA": {
+      "badgeTitle": "Shoe and Leather Workers and Repairers",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Cobbler, shoe repairer, leather worker",
+      "keywords": "Shoe last, outsole, leather awl, leather sewing machine"
+    },
+    "roleB": {
+      "badgeTitle": "Tailors, Dressmakers, and Custom Sewers",
+      "riasecLabel": "Holland RAC",
+      "aliases": "Tailor, dressmaker, custom sewer",
+      "keywords": "Tape measure, seam allowance, basting, hem"
+    },
+    "interviewBoundaryTitle": "Ask about the craft you will actually learn",
+    "interviewBoundaryQuestions": [
+      "Will a new shoe and leather worker learn inspection and repair decisions, or repeat one operation on prepared parts?",
+      "Will a new tailor observe fittings and garment construction, or only sew alterations marked by another person?"
+    ],
+    "riasecBoundaryNote": "Holland labels describe work interests; they do not certify technical skill, safe tool use or readiness to serve customers."
+  },
+  "topology": {
+    "title": "Two craft decisions for one performance outfit",
+    "summary": "A boot repair and a trouser alteration can meet in one order without becoming the same craft.",
+    "ariaLabel": "Three shoe and leather work steps and three tailoring steps connected by a simulated order.",
+    "leftZoneTitle": "Shoe and leather worker",
+    "leftSteps": [
+      {
+        "title": "Inspect",
+        "detail": "Identify the worn area and record questions about the sole, heel and surrounding materials."
+      },
+      {
+        "title": "Propose",
+        "detail": "Describe a possible repair and refer any change in scope to the person authorized under the order."
+      },
+      {
+        "title": "Hand off",
+        "detail": "Pass the item and repair status to the coordinator and tailor, keeping unknowns visible."
+      }
+    ],
+    "centerZoneTitle": "One outfit",
+    "upperBridge": {
+      "title": "Shared fitting context",
+      "line1": "Performance boot",
+      "line2": "Trouser hem"
+    },
+    "lowerBridge": {
+      "title": "Order decisions",
+      "line1": "Coordinator",
+      "line2": "Customer"
+    },
+    "rightZoneTitle": "Tailor or custom sewer",
+    "rightSteps": [
+      {
+        "title": "Measure",
+        "detail": "Record the requested garment length and the footwear used for the fitting."
+      },
+      {
+        "title": "Plan",
+        "detail": "Mark the proposed hem and check the actual fabric and available allowance."
+      },
+      {
+        "title": "Review",
+        "detail": "Return fitting notes for approval and check the finished garment against the agreed result."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work beyond the job titles",
+    "summary": "The finished item, materials, customers and working conditions all affect the choice.",
+    "roleAColumn": "Shoe and leather worker",
+    "roleBColumn": "Tailor or custom sewer",
+    "expandButtonLabel": "Show 3 more rows: entry, pay and business rules",
+    "collapseButtonLabel": "Show fewer rows",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "The deliverable may be a repaired boot, a finished leather bag or a component cut and joined to a pattern. Repair begins with an existing item's condition; making a new product starts with different specifications and materials. A worker must identify the requested outcome and what remains uncertain before promising a repair.",
+        "roleB": "The deliverable may be a garment made to measurements or an alteration that matches the agreed fit. Shortening a hem, adjusting a seam and making a custom dress require different decisions. A measurement is a useful starting point, but the actual garment and wearer's fitting feedback determine what still needs checking.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and work routes",
+        "roleA": "Possible settings include shoe repair businesses, footwear manufacturers and leather-goods makers. A repair shop can receive a customer's worn item, while a manufacturer can work from a pattern and prepared components. Ask whether the role includes inspection, customer intake and varied repairs or a defined operation in production.",
+        "roleB": "Possible settings include alteration shops, clothing retailers and apparel manufacturers. A retail alteration can begin with a purchased garment; custom sewing can begin with a customer's measurements and chosen fabric. Ask whether the position includes fittings, construction, production sewing or alterations marked by someone else.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and materials",
+        "roleA": "O*NET describes cutting, stitching, gluing and attaching hardware. Depending on the job, the bench may include a shoe last, leather awl, clamps or leather sewing machine. An outsole and heel are separate parts to inspect. Naming these tools does not replace supervised instruction on the actual equipment and materials.",
+        "roleB": "A tape measure, pins, scissors, needles and sewing machine support measuring, marking, cutting and joining. A tailor can use basting to hold fabric for a fitting before final stitching. The actual seam allowance and fabric condition affect what can be changed; a paper diagram does not establish that an alteration will fit.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work setting and trade-offs",
+        "roleA": "Close visual inspection, repeated hand movements and time at a bench or machine can be part of the work. A customer may hope a worn personal item will look unchanged after repair. Ask about sitting and standing, ventilation, protective equipment, deadlines and how the shop explains limits or handles a requested repair it cannot promise.",
+        "roleB": "Close work, sewing-machine use and customer fittings can be part of the role. A garment may need another conversation when appearance and freedom of movement point in different directions. Ask how appointments and rework are scheduled, who handles difficult customer conversations and whether there is time to check an alteration before fabric is cut.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "Customer decisions and review",
+        "roleA": "A worker can record the item's reported problem, inspection findings and proposed repair. If the scope or price changes, the shop should follow the approval arrangements for that order. A shoe note can tell the tailor which boot is available for a fitting, but it cannot establish the garment's finished length.",
+        "roleB": "A tailor can record the requested hem, fitting shoes and questions about the available fabric. The customer or designated coordinator approves changes under the order. A fitting record does not certify a separate boot repair; each craft retains its own work and final checks.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and development",
+        "roleA": "A four-year degree is not established as a universal condition for this occupation. Ask whether paid learning includes observing inspection, identifying materials and receiving feedback on actual repairs. A paper portfolio can show how you organize an order; it does not prove machine competence or the quality of a finished repair.",
+        "roleB": "A candidate can seek supervised shop work, sewing education or another route accepted by an employer. Ask whether training includes measurement, fittings and garment construction as well as routine alterations. A class or paper exercise does not establish that a beginner can fit every customer independently.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay",
+        "dimension": "Pay and business model",
+        "roleA": "An employee offer can specify hourly or salary pay, paid hours, overtime and benefits. An owner who quotes a repair also faces materials, equipment, rent and administrative time. A customer's repair bill is business revenue, not automatically the worker's wage or take-home profit.",
+        "roleB": "An employee offer can be compared using guaranteed pay, paid hours and benefits. An independent custom order may include charges for fittings, construction or alterations, but the invoice does not itself reveal the maker's earnings. Ask how additional fittings, rework and training time are treated.",
+        "defaultVisible": false
+      },
+      {
+        "id": "rules",
+        "dimension": "Business registration",
+        "roleA": "A shoe repair business can face business and tax obligations that depend on its activities and location. The California and New York garment examples below concern defined apparel manufacturing businesses. They do not establish a universal individual license for a shoe repair employee or resolve every leather-goods business.",
+        "roleB": "California distinguishes specified garment manufacturing from a tailor or individual sewing or altering a garment for the person who will wear it. New York describes registration for apparel manufacturers and contractors. These are defined business requirements, not proof that every tailor personally needs a garment license.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A worn boot and a shorter trouser hem",
+    "summary": "A simulated theater order makes the handoff, approval and paper closeout visible.",
+    "triggerLabel": "Simulated order: ",
+    "triggerBody": "A theater coordinator receives a performer's boots and trousers. The intake note reports a worn area on one boot's outsole. The trouser record gives a current length of 32 inches and a requested length of 30 inches. The coordinator authorizes each craft worker to prepare a paper recommendation, but the customer has not yet approved physical work.",
+    "triggerCaveat": "The historical shoe and tailoring teaching materials linked below illustrate occupational tasks; they are not this order. The boot condition, measurements, staff and approval process are invented.",
+    "rows": [
+      {
+        "stage": "Shoe note and handoff",
+        "roleLabel": "Shoe and leather worker",
+        "tone": "roleA",
+        "verifiedFacts": "The simulated intake identifies wear on the outsole; it does not identify the material or establish the condition of the heel and upper.",
+        "openGaps": "Actual material, extent of wear, feasible repair, price and customer approval are unknown.",
+        "actionAndApproval": "The shoe worker prepares an inspection note and passes it with the boot record to the tailor and coordinator. The coordinator obtains customer approval before an authorized worker performs any separately agreed repair."
+      },
+      {
+        "stage": "Garment note and review",
+        "roleLabel": "Tailor or custom sewer",
+        "tone": "roleB",
+        "verifiedFacts": "The simulated request is 32 inches to 30 inches, a two-inch reduction. The fitting is intended to use the same boots.",
+        "openGaps": "The actual hem construction, available allowance, wearer's fit and approval remain unknown.",
+        "actionAndApproval": "After receiving the shoe note, the tailor records the proposed length change and fitting questions for the coordinator. The coordinator obtains customer approval before the authorized tailor performs an agreed alteration."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Close the simulated paper handoff",
+    "recoveryAcceptanceCriteria": "The coordinator has two separate notes: one names outsole wear and unresolved material questions; the other shows the two-inch requested reduction and unresolved hem and fit questions. Both notes identify the same outfit and remain pending customer approval. After any separately authorized work, each craft worker records the result against that worker's own agreed scope.",
+    "defenseLayerNote": "A shoe note does not approve a garment alteration, and a calculated reduction does not establish that the boot is repaired or the trousers fit."
+  },
+  "payAndCerts": {
+    "title": "Compare employee pay and business requirements",
+    "summary": "National wage percentiles describe covered employee distributions, not guaranteed offers or self-employed profit.",
+    "salaryHeading": "Five national employee wage percentiles",
+    "salaryBody": "In May 2025, the shoe and leather worker 75th percentile of $45,670 was above the tailor median of $41,640, although the tailor median was higher than the shoe and leather worker median. In 10th, 25th, median, 75th and 90th percentile order, annual OEWS estimates were $28,210, $31,270, $37,800, $45,670 and $52,550 for shoe and leather workers and repairers, and $29,920, $35,230, $41,640, $50,200 and $63,670 for tailors, dressmakers and custom sewers. These are two detailed occupational rows for the same national period. Their $3,840 median difference describes groups, not a promised individual increase. OEWS covers wage-and-salary employees rather than self-employed earnings and excludes overtime premiums and employer benefit costs.\n\nAn employee's compensation may include guaranteed hourly or salary pay, paid hours, overtime and benefits; the written offer sets the actual terms. An owner may quote for repair or custom work, but materials, equipment, rent and unpaid business time affect what remains. California has specific pay rules for covered garment manufacturing employees, so do not assume a piece-rate proposal is permitted simply because another shop uses one. Ask whether inspection, fitting, complex work or supervision enters the employer's grade and pay review. National percentiles do not establish that any one skill causes a particular wage. Two employer examples show how responsibilities can accompany posted hourly pay. A Margaret’s The Couture Cleaner experienced cobbler listing on the Shoe Service Institute of America board states $25–$30 per hour, commensurate with demonstrated experience and craftsmanship. A Nordstrom Philadelphia tailor listing states $20.75–$34.25 per hour for a role including customer fittings and alterations. These are specific postings, not nationwide wage promises or comparable personal offers.\n\nCompare same-city, same-level offers using guaranteed cash and expected paid hours, then list benefits, travel, overtime premiums and conditional payments separately. Ask whether paid learning includes reviewed inspection, fitting or core craft work rather than indefinite repetition of one simple operation. In an invented five-year example, a student earns $10,000 in each of two study years and $36,000 in each of the next three: $128,000 in wages, or $108,000 after $20,000 net tuition. Five years at $30,000 less $2,000 in fees yields $148,000, a $40,000 difference under these assumptions. Neither path predicts an offer; borrowing, taxes, wage changes and unequal living costs are excluded.",
+    "certs": [
+      {
+        "name": "California garment manufacturing registration",
+        "officialScope": "California's Labor Commissioner describes registration for covered garment manufacturers and contractors. Its January 2026 guide distinguishes a tailor or individual sewing or altering a garment for the person who will wear it.",
+        "workplaceBoundary": "This is a business registration for defined activity, not a universal personal license for every tailor or leather worker.",
+        "verificationTips": "Identify the business's actual customers, products and activities and check current Labor Commissioner guidance.",
+        "officialLinks": [
+          {
+            "label": "California garment registration study guide",
+            "href": "https://www.dir.ca.gov/DLSE/Garment/DLSE-Garment-Study-Guide-English.pdf#page=4",
+            "note": "January 2026, registration requirements and wearer-service distinction."
+          }
+        ]
+      },
+      {
+        "name": "New York apparel business registration",
+        "officialScope": "New York's Department of Labor describes registration for apparel manufacturers and contractors producing garments or garment accessories in the state.",
+        "workplaceBoundary": "The guidance concerns covered firms. It does not establish that every employee or shoe repair business must hold this registration.",
+        "verificationTips": "Check the firm's actual products and activities with the state agency before applying the rule.",
+        "officialLinks": [
+          {
+            "label": "New York apparel industry",
+            "href": "https://dol.ny.gov/apparel-industry",
+            "note": "Manufacturer and contractor registration."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the offer and the learning",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Paid time",
+        "question": "Are training, fittings, intake and rework included in paid hours?"
+      },
+      {
+        "label": "Craft progression",
+        "question": "Who reviews my work as I learn inspection, repairs or fittings?"
+      },
+      {
+        "label": "Business scope",
+        "question": "Does this employer serve wearers directly or produce goods for resale?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate craft interests from working conditions",
+    "summary": "Use these prompts to prepare questions rather than calculate a career score.",
+    "skillsHeading": "Activities to explore",
+    "skillsOptions": [
+      {
+        "id": "inspection",
+        "label": "Inspect a worn item",
+        "summary": "Shoe or leather repair begins with an existing object and its condition. Consider whether you enjoy identifying a worn area, looking at surrounding material and recording what remains unknown. A paper note can organize the inquiry but cannot determine the condition of a real boot.",
+        "interviewQuestions": [
+          "Can a trainee observe intake and learn how a repair is assessed?"
+        ]
+      },
+      {
+        "id": "fitting",
+        "label": "Translate a fitting into a garment change",
+        "summary": "Tailoring connects measurements, marks and a wearer's feedback to a garment. Consider whether you enjoy checking how a change affects length, movement and appearance. A drawing of an alteration is useful practice but cannot replace a fitting on the actual garment.",
+        "interviewQuestions": [
+          "Who conducts fittings and checks a new worker's alteration marks?"
+        ]
+      },
+      {
+        "id": "materials",
+        "label": "Work with materials and tools",
+        "summary": "Leather, fabric, thread, closures and hardware require attention to different properties. Both paths involve joining and inspection, but equipment and methods vary with the item. Ask which materials the employer uses, how tools are introduced and how defects are documented.",
+        "interviewQuestions": [
+          "Which tools and materials will I learn with supervision?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to investigate",
+    "conditionsOptions": [
+      {
+        "id": "physical",
+        "label": "Close and repetitive work",
+        "summary": "Both occupations can involve visual attention and repeated hand movements. Bench height, seating, standing, breaks and machine arrangements depend on the workplace. Ask about the actual schedule and equipment before deciding whether the conditions suit you.",
+        "interviewQuestions": [
+          "How are bench time, breaks and equipment adjustments arranged?"
+        ]
+      },
+      {
+        "id": "customer",
+        "label": "Customer expectations",
+        "summary": "A worn personal item or a garment for an important event can carry strong expectations. Explore whether you want direct customer contact, how disputed results are handled and who approves changes in price or scope. Recording uncertainty before work begins can make the conversation clearer.",
+        "interviewQuestions": [
+          "Who discusses limitations, additional work and rework with the customer?"
+        ]
+      },
+      {
+        "id": "hours",
+        "label": "Income and schedule",
+        "summary": "An advertised hourly rate does not establish guaranteed hours, benefits or the treatment of training. A self-employed quote differs from a wage because business expenses remain. Compare written terms and personal travel costs before choosing between offers.",
+        "interviewQuestions": [
+          "What hours and benefits are guaranteed, and how is rework paid?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which craft decisions can a new worker learn, and who reviews the work?"
+    ],
+    "crossTrackNote": "Careful cutting and joining can transfer between paths, but footwear construction and garment fitting require separate practice.",
+    "offlinePrintHint": "Write one question about a craft task and one about a working condition."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Read a boot note or a trouser alteration",
+    "summary": "Choose one paper-only track. The public materials are historical; the theater order is simulated.",
+    "publicLinksHeading": "Public training materials: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Historical occupational handbook",
+        "href": "https://files.eric.ed.gov/fulltext/ED126289.pdf#page=435",
+        "note": "PDF page 435, printed page 424: shoe repair work involving soles and heels."
+      },
+      {
+        "label": "Historical clothing alteration material",
+        "href": "https://files.eric.ed.gov/fulltext/ED105127.pdf#page=76",
+        "note": "PDF page 76, printed page 87: alteration ticket and old and new hem creases."
+      }
+    ],
+    "factSummaryHeading": "Simulated theater order: ",
+    "factSummary": "One performance outfit includes boots and trousers. The intake note reports a worn area on one boot's outsole. The actual outsole material, heel condition and repair method are unknown. The trouser record states a current length of 32 inches and a requested length of 30 inches; the existing hem fold, available allowance and fit on the performer are unknown. The same boots are intended for the fitting. A coordinator authorizes paper notes only and must obtain customer approval before either physical job. The historical teaching pages are examples, not records of this order.",
+    "taskA": {
+      "title": "Track A: Shoe and leather note",
+      "instruction": "Use the handbook as a reference. Identify the worn part and two material or condition questions; hand the note to the tailor and coordinator. Do not claim a repair."
+    },
+    "taskB": {
+      "title": "Track B: Tailoring note",
+      "instruction": "Use the historical crease diagram as a reference. Calculate the reduction, distinguish the proposed hem from the unknown fold, and hand the note to the shoe worker and coordinator."
+    },
+    "rubricTitle": "Check both common items and your track",
+    "rubricPassRule": "Meet both common checks and both checks for the selected track.",
+    "rubricItems": [
+      "Common: Identify the same boot-and-trouser outfit and state that the public teaching material is not the simulated order.",
+      "Common: Address both the other craft worker and coordinator; keep physical work pending customer approval.",
+      "Track A: Identify the reported outsole wear and record at least two unknowns about material or surrounding condition.",
+      "Track A: Do not choose an unsupported repair method or claim completion.",
+      "Track B: Calculate 32 − 30 = 2 inches and distinguish the proposed new hem from the unknown existing fold or allowance.",
+      "Track B: Keep actual fit unknown and do not claim the alteration was completed."
+    ],
+    "sampleAnswerALabel": "Shoe handoff: ",
+    "sampleAnswerA": "Tailor and coordinator: the simulated performance boot has a reported worn outsole. I need to establish the outsole material and check the heel and surrounding upper before proposing a method. The historical handbook discusses sole and heel repair but is not this order or an inspection. Please retain this note with the same boots and trousers for the fitting. Customer approval is still required before physical work; I have not selected a repair method, repaired the boot or confirmed its condition.",
+    "sampleAnswerBLabel": "Tailoring handoff: ",
+    "sampleAnswerB": "Shoe worker and coordinator: the simulated trousers are recorded at 32 inches with a requested 30-inch length, so the proposed reduction is 2 inches. The new hem mark is a proposal; the existing fold and available allowance are unknown. The historical ticket and crease diagram are teaching examples, not this customer's order. Use the same boots for the fitting and obtain customer approval before physical work. I cannot claim the trousers fit or that the alteration is complete."
+  },
+  "tools": {
+    "title": "Choose a useful next step",
+    "summary": "Use one resource that matches your present question.",
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Shoe and Leather Workers and Repairers",
+        "href": "/en/career/jobs/shoe-and-leather-workers-and-repairers"
+      },
+      {
+        "label": "Tailors, Dressmakers, and Custom Sewers",
+        "href": "/en/career/jobs/tailors-dressmakers-and-custom-sewers"
+      }
+    ],
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore work activities that interest you.",
+        "purposeHint": "Use when your direction is open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Explore work style",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on preferred work conditions and activities.",
+        "purposeHint": "Use when work structure matters.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare roles",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Examine another pair of occupations.",
+        "purposeHint": "Use when another role interests you.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record questions",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career worksheet",
+        "description": "Record questions for an employer or training provider.",
+        "purposeHint": "Use before an interview.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the practical difference between these careers?",
+      "answer": "A shoe and leather worker makes or repairs footwear and other leather products; a tailor or custom sewer makes or alters garments for an agreed fit. Both may sew, but the item, materials, tools and final checks differ."
+    },
+    {
+      "id": "repair",
+      "question": "Can a tailor repair a boot?",
+      "answer": "A tailor may have transferable sewing skills, but the actual boot, material and equipment determine whether a particular shop accepts the job. Ask about that item rather than assuming garment equipment can handle every sole, heel or boot seam."
+    },
+    {
+      "id": "wages",
+      "question": "Which career pays more nationally?",
+      "answer": "The May 2025 national employee median was $41,640 for tailors and custom sewers and $37,800 for shoe and leather workers and repairers. The distributions overlap, exclude self-employed earnings and do not predict either local offer."
+    },
+    {
+      "id": "offer",
+      "question": "How should I compare pay and progression?",
+      "answer": "Compare guaranteed pay and expected paid hours first, then list benefits, overtime, travel and contingent payments separately. Ask whether fitting, complex repairs or supervision count in the employer's grade and pay review, and whether training leads to reviewed core work rather than permanent repetition of a simple task. For illustration, $40,000 over 2,000 paid hours is $20 per hour; over 2,200 hours it is about $18.18 before any overtime premium. These invented figures do not determine a legal overtime calculation."
+    },
+    {
+      "id": "training",
+      "question": "Do I need a four-year degree?",
+      "answer": "A four-year degree is not established as a universal entry requirement for either occupation. Compare a program's net cost and schedule with paid training, ask who reviews your work, and find out when you can observe repairs or fittings. The five-year arithmetic above uses invented assumptions and is not a forecast."
+    },
+    {
+      "id": "registration",
+      "question": "Does every tailor need a state garment license?",
+      "answer": "No universal personal license follows from the job title. California and New York describe registration for specified garment or apparel manufacturing businesses; California's study guide separately addresses sewing or alterations for the eventual wearer. Check the actual activity and current local rules."
+    },
+    {
+      "id": "ai",
+      "question": "What can AI assist with in 2026?",
+      "answer": "Microsoft describes Copilot in Excel as a way to obtain insights from workbook data. An employer-approved assistant could help summarize a permitted order table, but a person must verify the entries, inspect the actual item and confirm the customer's requested fit. A generated summary cannot establish leather condition, approve an alteration or replace a fitting."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupation tasks and national wages",
+      "links": [
+        {
+          "label": "O*NET shoe and leather workers",
+          "href": "https://www.onetonline.org/link/details/51-6041.00",
+          "note": "Occupational tasks, tools and work context."
+        },
+        {
+          "label": "O*NET tailors and custom sewers",
+          "href": "https://www.onetonline.org/link/details/51-6052.00",
+          "note": "Measurement, fitting and garment tasks."
+        },
+        {
+          "label": "Shoe and leather worker wages",
+          "href": "https://www.onetonline.org/link/localwages/51-6041.00",
+          "note": "May 2025 national employee wage percentiles."
+        },
+        {
+          "label": "Tailor and custom sewer wages",
+          "href": "https://www.onetonline.org/link/localwages/51-6052.00",
+          "note": "May 2025 national employee wage percentiles."
+        },
+        {
+          "label": "BLS national occupation table",
+          "href": "https://www.bls.gov/news.release/ocwage.t01.htm",
+          "note": "May 2025 employment, mean wages and median hourly wages."
+        },
+        {
+          "label": "BLS occupational projections table",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+          "note": "Entry education and training by occupation."
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "Business and employee rules",
+      "links": [
+        {
+          "label": "California garment registration study guide",
+          "href": "https://www.dir.ca.gov/DLSE/Garment/DLSE-Garment-Study-Guide-English.pdf#page=4",
+          "note": "January 2026 registration and wearer-service distinction."
+        },
+        {
+          "label": "California garment worker FAQ",
+          "href": "https://www.dir.ca.gov/dlse/GarmentFAQs/",
+          "note": "Covered garment manufacturing pay and registration."
+        },
+        {
+          "label": "New York apparel industry",
+          "href": "https://dol.ny.gov/apparel-industry",
+          "note": "Apparel manufacturer and contractor registration."
+        },
+        {
+          "label": "U.S. Department of Labor apparel workers",
+          "href": "https://www.dol.gov/agencies/whd/workers/apparel",
+          "note": "Federal wage and working-time information for covered workers."
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Historical craft materials and software",
+      "links": [
+        {
+          "label": "Occupational handbook",
+          "href": "https://files.eric.ed.gov/fulltext/ED126289.pdf#page=435",
+          "note": "Historical shoe repair discussion, PDF page 435 and printed page 424."
+        },
+        {
+          "label": "Clothing alteration material",
+          "href": "https://files.eric.ed.gov/fulltext/ED105127.pdf#page=76",
+          "note": "Historical alteration ticket and hem creases, PDF page 76 and printed page 87."
+        },
+        {
+          "label": "Microsoft Copilot in Excel",
+          "href": "https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel",
+          "note": "Vendor description of workbook assistance; outputs require human verification."
+        }
+      ]
+    },
+    {
+      "id": "employer-examples",
+      "title": "Employer examples",
+      "links": [
+        {
+          "label": "Shoe Service Institute classified listing",
+          "href": "https://www.ssia.info/ssia-classifieds/",
+          "note": "Margaret’s experienced cobbler listing; terms and availability may change."
+        },
+        {
+          "label": "Nordstrom tailor posting",
+          "href": "https://careers.nordstrom.com/alterations-tailor-shop-tailor-chestnut-street-rack/job/68DF647FC083192A92FC540C15502611",
+          "note": "Philadelphia tailor listing; terms and availability may change."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,640 @@
+{
+  "pairId": "administrative-services-managers-vs-meeting-convention-and-event-planners",
+  "locale": "zh-TW",
+  "title": "行政服務經理 vs 會展與活動企劃人員：你想管長期服務，還是把活動準時開場？",
+  "description": "用臺灣總務主管、會展企劃及研討會執行的工作樣本，比較資產預算、委外履約、場館送審、進撤場、薪資及認證。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "活動明天早上開門，搭設廠商卻說最好提早進場。總務主管要對合約、場地費與人力安排，會展企劃要從進場、彩排到觀眾入場，重排台前台後的分鐘表。希望長期讓辦公空間、設備和委外服務穩定運作，先看行政服務經理。喜歡把講者、參展商和觀眾接進一段不能一直延後的時間，先看會展與活動企劃。",
+    "roleA": {
+      "badgeTitle": "行政服務經理",
+      "riasecLabel": "何倫 ECS",
+      "aliases": "總務主管、行政服務部主管、總務經理。讀清服務範圍、是否帶人及費用權限。",
+      "keywords": "固定資產、年度預算、委外服務、履約驗收"
+    },
+    "roleB": {
+      "badgeTitle": "會展與活動企劃人員",
+      "riasecLabel": "何倫 ECS",
+      "aliases": "活動企劃、會展企劃、會議執行、研討會專案專員。可加展覽、醫療會展、論壇等搜尋。",
+      "keywords": "活動企劃、場館平面圖、進撤場、分鐘流程表、結案"
+    },
+    "interviewBoundaryTitle": "用第一件成果辨認工作",
+    "interviewBoundaryQuestions": [
+      "總務主管：同一週兩個據點同時要維修，你交哪一張服務或費用表，誰決定先後及驗收？",
+      "會展企劃：以最近的研討會為例，新人會主責講者、報到、音控窗口，還是要維護整份分鐘流程表？"
+    ],
+    "riasecBoundaryNote": "本頁兩職的何倫前三碼相同。工作場景、時段、收入結構和權責仍各自確認，興趣代碼無法判斷能否受聘或承擔現場任務。"
+  },
+  "topology": {
+    "title": "活動要準時開始，先確認誰負責什麼",
+    "summary": "企業論壇需要租場地、約廠商、收講者資料並做進撤場。總務端把公司資源和契約排到位，會展端把人和流程排到開場。若是商展，展商進場、買主動線與撤場需要一起排；學術研討會則把場次、講者與報到安排接在一起。",
+    "ariaLabel": "行政端交支出、資產及廠商承諾，會展端整合場館、議程與現場流程。",
+    "leftZoneTitle": "行政服務｜維持資源與服務承諾",
+    "leftSteps": [
+      {
+        "title": "核資源",
+        "detail": "確認場地、公司設備、人員和外包服務各由誰出。"
+      },
+      {
+        "title": "核成本與權限",
+        "detail": "把追加時段與費用納入方案，必要時送指定核准人。"
+      },
+      {
+        "title": "結履約",
+        "detail": "活動後核設備歸還、服務是否交件、待補費用及驗收證明。"
+      }
+    ],
+    "centerZoneTitle": "場地及廠商共同占用的窗口",
+    "upperBridge": {
+      "title": "總務端給依據",
+      "line1": "說清場地使用條件、供應商窗口、費用上限。",
+      "line2": "有異動時留可查的書面回覆。"
+    },
+    "lowerBridge": {
+      "title": "會展端回需求",
+      "line1": "列受影響時段、講者與動線。",
+      "line2": "由實際權責人核定變更。"
+    },
+    "rightZoneTitle": "會展與活動｜從場館到觀眾",
+    "rightSteps": [
+      {
+        "title": "定活動目的和場地",
+        "detail": "對主辦需求、人流、站位與場館送審條件。"
+      },
+      {
+        "title": "排出分鐘流程",
+        "detail": "從進場、彩排到報到、開場和撤場，逐一接上負責人。"
+      },
+      {
+        "title": "現場執行與結案",
+        "detail": "按有效版本通知與協調，留下變更和展後結果。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "長期服務與一次活動，交出的東西差很多",
+    "summary": "兩邊可能都做預算和找廠商。先辨認誰要在每週持續維持服務，誰要把人、場地和流程在活動日接在一起。",
+    "roleAColumn": "行政服務經理",
+    "roleBColumn": "會展與活動企劃人員",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合三列",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "核心交付",
+        "roleA": "年度服務計畫、預算差異、固定資產台帳、履約驗收和下期改善。活動結束後還要對清設備歸還、租用費用及承攬交件。",
+        "roleB": "活動企劃書、參展手冊或送審資料、分鐘流程表、分工表及結案報告。一場論壇還要追報到、講者、舞台與緊急通知用的是同一版本。",
+        "defaultVisible": true
+      },
+      {
+        "id": "markets",
+        "dimension": "典型雇主與場景",
+        "roleA": "企業總部、工廠和有行政業務處的機構會用到總務服務。公司日常包含場地、設備、廠商與跨點支援，員工活動占哪一段看分工。",
+        "roleB": "展覽主辦單位、專業會議籌辦公司及活動服務公司可見活動企劃。商展重展商和場館接口，學術或醫療會議重場次、與會名單、講者及團隊接待。",
+        "defaultVisible": true
+      },
+      {
+        "id": "materials",
+        "dimension": "一線工具與材料",
+        "roleA": "ERP、費用試算表、採購／請款紀錄、設備台帳與維修工單。活動前查設備由誰提供，活動後用驗收紀錄把實際交付對回契約。",
+        "roleB": "場館平面圖、參展手冊、進撤場時段表、報名與報到名單、分鐘流程表、舞台或音控分工。改版後要核各工作站拿到哪一版。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "實際環境與勸退代價",
+        "roleA": "辦公室、資產實地清點與跨點維護並存。供應商到場窗口或故障會打斷原有排程，若有報修待命，核清到場頻率、輪值和支援。",
+        "roleB": "進撤場與活動日集中站走、對講聯繫及現場跨點。遇講者或廠商延誤，要同時照顧觀眾和新時程。想固定週末休假的人，先核旺季及補休的實際安排。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "核准與執行",
+        "roleA": "總務能整理費用及替代安排、跟廠商協調。追加費用、增加租用時段及最終驗收，要按公司與場館各自的權限確認。",
+        "roleB": "會展企劃能提出動線與節目調整、依核定方案做通知與控場。場館同意及技術專業分工另有條件，送審並不代表已批准。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "學歷與轉職能力",
+        "roleA": "總務承辦能累積資產、比價、維護及費用證明。想進主管要說得清自己如何分派人力、挑替案並核交付，不只是上傳單據。",
+        "roleB": "能用公司活動、會議支援或展務執行經驗切入。職缺可能要求商務英文、提案或現場經驗，先核能否從一站負責走到完整小型場次。",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycle",
+        "dimension": "工作週期",
+        "roleA": "年度預算、合約續約和設備汰換長期重疊。進到跨點服務後，也要說明各據點如何交接並回報少做的服務。",
+        "roleB": "活動前籌備、正式活動和撤場各有高峰。場與場之間可能要追結案和下一次提案；旺季、跨城與假日因雇主或案件而異。",
+        "defaultVisible": false
+      },
+      {
+        "id": "next",
+        "dimension": "相鄰去向",
+        "roleA": "可查辦公室服務、廠區總務、委外設施及行政治理。若更想接專案，找明列據點啟用或場地搬遷的工作。",
+        "roleB": "可查專業會議、展覽行銷、現場營運或活動製作。想做企劃時確認能否碰到流程、需求和結案，想做技術就讀清設備團隊的專責分工。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "模擬論壇｜廠商想提前，活動還能按原表開始嗎？",
+    "summary": "公司合辦一場有外部講者的論壇，主辦端收到搭設廠商提出提前到場的請求。原時段已確認，新時段涉及場館同意和費用。先確認資訊如何交給決策者，再決定哪些人要收到新版。",
+    "triggerLabel": "進場變更：",
+    "triggerBody": "廠商回覆如果要按原彩排開始，希望場館提早開放。場館目前只確認原時段。活動流程表仍用原版，報到和講者通知沒有更新。",
+    "triggerCaveat": "以下為紙面情境。場館負責核准使用條件，公司指定人員核費用，主辦確認流程。工作人員依已核准的版本執行。",
+    "rows": [
+      {
+        "stage": "事前核費用與使用",
+        "roleLabel": "行政服務經理",
+        "tone": "roleA",
+        "verifiedFacts": "廠商提出新時段，原時段已寫入場地安排。",
+        "openGaps": "提早進場是否可行、加價多少、費用誰核。",
+        "actionAndApproval": "整理兩種服務方案和費用，請場館提供可查的回覆，交公司授權人核追加支出。未取得同意前維持原承諾。"
+      },
+      {
+        "stage": "重排受影響工序",
+        "roleLabel": "會展與活動企劃人員",
+        "tone": "roleB",
+        "verifiedFacts": "進場改了可能牽動彩排、前台集合及報到。",
+        "openGaps": "場館及公司是否同意，哪些講者和工作站需改到場時間。",
+        "actionAndApproval": "保留原流程，先排一張備用版本，列主持、音控與接待的通知範圍。主辦核定後，受指派窗口才發新版。"
+      },
+      {
+        "stage": "依核定版接手",
+        "roleLabel": "主辦與兩邊窗口",
+        "tone": "roleB",
+        "verifiedFacts": "如果同意，場館與公司各有可追的確認紀錄。",
+        "openGaps": "仍須核廠商、講者和工作站是否收到同版。",
+        "actionAndApproval": "各窗口確認場地、費用和收到的流程版本。若條件未齊，由主辦選擇保留原排程或啟動已核定備案。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "要拿哪幾份資料，才能按新版執行？",
+    "recoveryAcceptanceCriteria": "能查到場館同意的新時段、公司核准的費用與主辦確認的流程版次。三類關鍵窗口都知道自己何時就位。任何一項待查就維持原流程、或依主辦已核定的備案安排並留通知。",
+    "defenseLayerNote": "確認過租用、確認過費用和通知了新版，是三件獨立的事。現場施工、機電等專業操作由指定人員處理，更新分鐘表本身不會授權操作。"
+  },
+  "payAndCerts": {
+    "title": "薪酬與認證｜年薪、案件報酬和證照效用分開算",
+    "summary": "同叫企劃或主管，可能是常設受僱、限期專案，也可能由工作室承攬。比較受僱資料時先對齊職級和資料欄，再看出差、晚間及活動日的折算。",
+    "salaryHeading": "勞動部全體表與支援服務業的口徑",
+    "salaryBody": "勞動部 114 年正式調查的全體工業及服務業表，「中階主管（經理）」114 年 7 月經常性薪資是新臺幣 98,774 元、113 年全年薪資所得 162.5 萬元，「會議及活動規劃人員」是 41,624 元及 57.2 萬元。支援服務業表的總計欄同兩組依序是 65,973 元及 90.1 萬元、41,782 元及 54.3 萬元。對應欄各自同市場、同期同單位；7 月和前一年度全年各有不同在職定義。兩組分別為主管廣組及調查職類，沒有同城同等級的兩個精確職名，不能直接用這些差額預估你的薪資。\n\n行政服務經理的月薪可拆本薪、管理加給與考核，警衛、設備或修繕支援要分開查是否輪值。會展受僱可拆月薪、專案或績效獎勵、活動日和出差等工時或津貼。按場承攬的案價還要扣場地、交通、外包人力、器材與保留空檔，收入欄不宜和全時受僱統計混用。\n\n同城同級同聘用形式先算保證本薪、津貼與保證年額，再另放有條件的獎金。把搭設、進撤場、跨城移動、晚間協調以及總務的緊急到場放進對應班表，分開確認工時及報支。短約以實際聘期對齊，不假設旺季收入全年都有。",
+    "certs": [
+      {
+        "name": "行政總務職能基準與任用",
+        "officialScope": "勞動部 iCAP 的職能基準描述行政庶務和相關工作成果，用於對照聘用。",
+        "workplaceBoundary": "雇主可偏好採購、資產或職安等證明。跨點、費用、用印及驗收依職務授權，不能從職能基準取得核准資格。",
+        "verificationTips": "讀職缺的團隊、預算、設備和驗收分工，核需要證明哪些能力。",
+        "officialLinks": [
+          {
+            "label": "勞動部行政總務職能基準 v4",
+            "href": "https://icap.wda.gov.tw/File/datum/104066001v4.pdf#page=2"
+          },
+          {
+            "label": "台灣航業總務人員徵才",
+            "href": "https://www.taiwanline.com.tw/Recruitment"
+          }
+        ]
+      },
+      {
+        "name": "會議展覽專業人員認證",
+        "officialScope": "由經濟部國際貿易署辦理能力認證，教育部目錄列從業人員執行職務無須具備；報考條件以當期公告為準。",
+        "workplaceBoundary": "可用於履歷、訓練或雇主選才。場館同意、特定活動申請與技術工作權限仍依實際規則。",
+        "verificationTips": "查認證目錄與當期簡章，再用一份自造企劃、流程表或結案補足作品證據。",
+        "officialLinks": [
+          {
+            "label": "教育部會議展覽專業人員證照目錄",
+            "href": "https://me.moe.edu.tw/license/view.php?frm=3&lid=391"
+          },
+          {
+            "label": "國際貿易署 MEET TAIWAN 115 年認證消息",
+            "href": "https://mice.meettaiwan.com/meettaiwan/home/zh-tw/news/news/index.html"
+          }
+        ]
+      },
+      {
+        "name": "場館使用和活動權限",
+        "officialScope": "南港展覽館公開規範列場地使用、文件審查和進撤場，延長或變更以場館當期同意為準。",
+        "workplaceBoundary": "雇主可以分派送審與通知，場館保有審查，活動安全另看地方、規模、場地與主辦安排。",
+        "verificationTips": "確認誰可提案、誰對外承諾，場館有哪些要用書面回覆的條件。",
+        "officialLinks": [
+          {
+            "label": "外貿協會南港展覽館場地實施規範",
+            "href": "https://www.tainex.com.tw/tainex_asset_store/2026/05/doc_20260527_161137_71ee0ee9.pdf#page=5"
+          },
+          {
+            "label": "消防署大型群聚活動安全作業指引公告",
+            "href": "https://www.nfa.gov.tw/cht/index.php?article_id=13441&code=list&flag=detail&ids=23"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面試用一場活動核三件事",
+    "interviewChecklistQuestions": [
+      {
+        "label": "責任",
+        "question": "前一次改場地或延長使用時，誰送件、誰答應加價、誰留驗收紀錄？"
+      },
+      {
+        "label": "工時",
+        "question": "進撤場和外地活動的移動、延時及補休如何算？"
+      },
+      {
+        "label": "累積",
+        "question": "新人可否從報到或單一廠商窗口走到排完整流程和結案？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30 天作品",
+    "title": "做一組行政服務作品，或一組會展控場作品",
+    "summary": "從兩軌選一軌，每週交不同成果。只用公開參考和自造資料，圖面只做標註，不租場地或操作設備。",
+    "tracks": [
+      {
+        "id": "admin",
+        "title": "行政服務與履約軌",
+        "badge": "總務營運",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交一張年度服務及費用表。讀勞動部行政總務職能基準的活動、庶務與契約職責，給兩個假設據點列三筆服務、負責人和週期。能指出哪筆固定、哪筆按次。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交設備借用與退回清點表。對讀台灣航業的資產保管、盤點及報廢工作，自造八件設備，至少有一筆晚歸與一筆調撥。用編號、使用者、日期、狀態和原位置回查。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交委外費用變更的比較單。以公開的場館延長使用須申請為案例原型，合成平日與延長場兩種費用。表內分服務時間、固定租用、追加、待核與核准人，讓同學能重算差額。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交模擬履約結案包。參照工程會公開驗收作業及離線欄位：承諾、提交證明、缺件、驗收角色。拿三筆自造交付做證據索引，未附齊的一筆要追到負責人和可核截止日。"
+          }
+        ]
+      },
+      {
+        "id": "events",
+        "title": "會展企劃與現場流程軌",
+        "badge": "活動執行",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "交活動企劃一頁紙。讀勞動部展覽企劃職能基準的定位、調查與媒體活動，為一場自造小展列對象、目的與兩個現場可觀察結果，讓協作者能判斷哪些支援必須預留。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交一張場地資訊與動線草圖。閱讀南港展覽館公開空場平面圖，標出你在公開圖上能確認的要素，自造報到與休息區。圖檔不可用時手繪兩入口、報到桌和舞台，標明替代；所有未知現場條件留待查。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交講者及舞台的分鐘流程表。取公開參展手冊的時間、負責單位、窗口及資料欄，用一場自造論壇列六個節點，另留兩處延誤緩衝。每一節點都能連到要通知的人。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "交活動復盤與結案紀錄。參考勞動部展覽企劃職能基準的展後結案，使用自造報到及場次情況，整理計畫、實況和差異。提出一個下一場可驗證的調整，指明要讀哪份紀錄。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "想做的成果與可接受的生活條件，分欄確認",
+    "summary": "每欄分開勾一項，拿到面試用一件真實工作安排核對。",
+    "skillsHeading": "技能｜願意累積的成果",
+    "skillsOptions": [
+      {
+        "id": "assets",
+        "track": "roleA",
+        "label": "把固定資產和服務連起來",
+        "summary": "能從設備編號查到位置、維修工單、廠商及費用。",
+        "interviewQuestions": [
+          "資產調撥與確認歸還怎麼在系統留下紀錄？"
+        ]
+      },
+      {
+        "id": "vendor",
+        "track": "roleA",
+        "label": "把加價變成能決定的方案",
+        "summary": "比較原服務、變更成本、誰能同意和何時需要回覆。",
+        "interviewQuestions": [
+          "超過本部門額度時，哪份證據是核准的基礎？"
+        ]
+      },
+      {
+        "id": "run",
+        "track": "roleB",
+        "label": "做一張現場真能用的流程表",
+        "summary": "從進場、音控到觀眾報到寫出負責人和版本。",
+        "interviewQuestions": [
+          "第一次參與論壇，會先負責哪個現場窗口？"
+        ]
+      },
+      {
+        "id": "flow",
+        "track": "roleB",
+        "label": "能從圖面講清楚動線",
+        "summary": "把參與者、講者和設備的不同使用範圍畫開。",
+        "interviewQuestions": [
+          "哪種場地圖改版會送館方確認，原版由哪個窗口保管？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜願意承受的工作節奏",
+    "conditionsOptions": [
+      {
+        "id": "maintenance",
+        "track": "roleA",
+        "label": "可配合臨時查修和跨點",
+        "summary": "總務現場看設備、交付和安全分工，可能遇到下班或跨據點支援。",
+        "interviewQuestions": [
+          "報修值班和跨點交通怎麼排，有無當地代理人？"
+        ]
+      },
+      {
+        "id": "budget-time",
+        "track": "roleA",
+        "label": "能長期追同一筆服務",
+        "summary": "服務每月交付時仍要查費用、缺失及續約。",
+        "interviewQuestions": [
+          "對不齊的廠商單據由誰補，在哪一步需要再查？"
+        ]
+      },
+      {
+        "id": "weekend",
+        "track": "roleB",
+        "label": "可面對活動日前後時段集中",
+        "summary": "進撤場與現場執行在報名和行政時間之外，需考慮站走、交通及補休。",
+        "interviewQuestions": [
+          "能否用最近一次活動的班表和補休方式說明？"
+        ]
+      },
+      {
+        "id": "pressure",
+        "track": "roleB",
+        "label": "能在現場切換備案",
+        "summary": "講者、觀眾及廠商各有時間和期待，要能讓所有窗口收到同版。",
+        "interviewQuestions": [
+          "若報到與彩排重疊，誰決定改流程，誰對外通知？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "一年中哪個月最難排休，原因是哪類工作？",
+      "新人最早可以獨立交付的文件是哪一份？"
+    ],
+    "crossTrackNote": "如果你喜歡活動，也喜歡長期管費用和服務，可比較企業內部活動與專業會展公司。先看活動結束後還要負責哪一段。",
+    "offlinePrintHint": "每欄留一個要追的證據，帶著相同問題看兩個職缺。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做｜進場時間牽動兩份安排",
+    "summary": "任選一軌，讀紙面卡寫三行。材料借用臺灣場館公開規範及展前核對表，時間、費用和權責是情境資料。全程只寫便條，不需開正式系統、不需申請場地或操作設備。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開材料：",
+    "publicLinks": [
+      {
+        "label": "外貿協會｜展前核對表",
+        "href": "https://storage.googleapis.com/www.taiwantradeshow.com.tw/show-menu/202610/T-24396496.pdf#page=5"
+      },
+      {
+        "label": "南港展覽館｜使用與進出場規範",
+        "href": "https://www.tainex.com.tw/tainex_asset_store/2026/05/doc_20260527_161137_71ee0ee9.pdf#page=5"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "官方材料摘要。展前核對表列日期、工作、窗口及繳交方式；場館延長使用須申請。\n\n情境：原核准八點進場，九點彩排，十分鐘後由前台接人。廠商說七點半可進，但追加新臺幣四千元。場館尚未同意七點半，流程表第一版仍有效。\n\n權責：行政端向場館取書面回覆，額外費用由公司指定人核准。會展端備改版，主辦核定後，由受指派會展窗口通知前台與音控。沒有收到新的核准。",
+    "taskA": {
+      "title": "總務軌｜寫場地和費用便條",
+      "instruction": "先列原核准與待查時段、現行版。再寫少了哪份資料、向誰取得，追加款由誰決定。"
+    },
+    "taskB": {
+      "title": "會展軌｜寫現場流程布達便條",
+      "instruction": "先列原核准與待查時段、現行版。再寫受影響哪些節點，以及誰核定、誰發、通知哪兩站。"
+    },
+    "rubricTitle": "展開核對點與雙軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，共用加所選軌，每軌四個核對點都寫到即完成。",
+    "rubricItems": [
+      "共用：八點已核准，七點半仍未經場館同意。",
+      "共用：第一版仍有效，不把提早進場當已生效。",
+      "A軌：行政向場館要書面回覆。",
+      "A軌：四千元由公司指定人核准，當下待核。",
+      "B軌：指出彩排及前台接人受影響，先列備案。",
+      "B軌：主辦核定後由受指派窗口通知前台與音控。"
+    ],
+    "sampleAnswerALabel": "總務軌樣答：",
+    "sampleAnswerA": "八點進場已核准，廠商提七點半，場館尚未同意，第一版仍有效。行政端向場館取得提早入場的書面回覆，先把原時段保留。追加新臺幣四千元由公司指定人核准，現在標待核；記下廠商條件，沒有回覆前不對外承諾新費用，留待行政追蹤。",
+    "sampleAnswerBLabel": "會展軌樣答：",
+    "sampleAnswerB": "八點進場已核准，七點半尚無場館同意，第一版仍有效。彩排及前台接人時點可能受影響，先另列備案並保留原版。取得場地和費用確認後由主辦核定，再由受指派會展窗口通知前台與音控，向兩站確認收到的流程版次及到位時間。"
+  },
+  "tools": {
+    "title": "從一個求職動作開始",
+    "summary": "按目前的選擇進度，用其中一個入口。",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "探索方向",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "梳理自己願意投入的工作活動",
+        "description": "把組織、接待、談判或現場任務放回六個興趣向度看。",
+        "purposeHint": "方向還沒定。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "辨認自己可接受的條件",
+        "description": "把喜歡的活動、工作方式與環境拿去對照值班和活動週期。",
+        "purposeHint": "工作有興趣，想核日常。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "下一組",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換成即將投遞的兩個職業",
+        "description": "可比較會展與行銷，或總務與採購，確認交付有哪些不同。",
+        "purposeHint": "手上已有兩個候選。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "留下行動",
+        "meta": "職業探索工作表",
+        "tone": "neutral",
+        "title": "把一件想驗證的事記下來",
+        "description": "寫上你要練的成果、一次希望看見的班表與一個職缺。",
+        "purposeHint": "已經想好下一步。",
+        "ctaLabel": "打開職業探索工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "分開讀兩個職業檔案",
+    "profileLinks": [
+      {
+        "label": "行政服務經理職業檔案",
+        "href": "/zh-TW/career/jobs/administrative-services-managers"
+      },
+      {
+        "label": "會展與活動企劃人員職業檔案",
+        "href": "/zh-TW/career/jobs/meeting-convention-and-event-planners"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "overlap",
+      "question": "總務也辦春酒，這就算會展企劃嗎？",
+      "answer": "看你對哪個成果負責。若同時管年度費用、場地、資產和廠商履約，員工活動是行政服務中的一部分。若要從活動目的開始，處理流程、參與者動線、場館及結案，偏會展與活動企劃。兩邊都可參與籌備，面試時請對方說明誰交出完整活動成果。"
+    },
+    {
+      "id": "hiring",
+      "question": "會展工作只靠外向和會主持就夠嗎？",
+      "answer": "能和人協調很有用，也要證明你能整理資訊、盯期限並處理改版。專業會議可能要處理海外講者書信和會場進度，商業展覽會用場館或參展手冊核窗口和截止日。用一份含責任人、來源及備案的分鐘表，會比只列上台經驗更能對上工作。"
+    },
+    {
+      "id": "certificate",
+      "question": "沒有會議展覽專業人員認證，可以做會展嗎？",
+      "answer": "可以，官方目錄列執行職務無須具備該認證。證書可支持能力證明，聘用仍看雇主要求和你能完成的任務。活動有場館或安全程序時，仍按主辦、場館及專業人員的實際分工。"
+    },
+    {
+      "id": "pay-structure",
+      "question": "會展旺季或總務帶團隊，怎麼跟對方算年收入？",
+      "answer": "先比受僱的保證款，再比班表或案量。總務核本薪、主管加給和雇主是否認列跨點預算與驗收責任；會展查固定月薪、專案獎勵，以及雇主是否用全案時程、國際講者或結案責任定級。只做報到、複製流程表或代催單的職缺，請按實際交付和能否取得主責經驗評估。同城同級用實際聘期、固定年額、加班、交通、假日和補休來算。若是按件承攬，先扣外包人力、交通和器材，再估改期及淡季空檔。"
+    },
+    {
+      "id": "permit",
+      "question": "場地租到了，企劃能自行提早進場或改舞台位置嗎？",
+      "answer": "要先查場館和主辦核定。租用的時段和內容有對應條件，場館可要求事先申請延長使用，場地配置也可能須審查。企劃先提出變更和影響，行政查費用。等責任人確認，重新對齊廠商、音控或接待的版本。"
+    },
+    {
+      "id": "season",
+      "question": "我可以不跑假日，卻還做會展或總務嗎？",
+      "answer": "可以先篩單位和活動模式。會展問展期、進撤場是否集中週末、有哪些代理人與補休；總務問夜間修繕、租用窗口和臨時派點是否輪值。公開職稱無法保證班表，請以近期同類活動或維護時段跟書面條件對讀。"
+    },
+    {
+      "id": "automation-2026",
+      "question": "2026 年，AI 可以代排流程或算預算嗎？",
+      "answer": "可用來起草表格、比對數字與整理初稿。Microsoft 公開文件說明 Excel Copilot 可用公式、表格與圖表協助分析或更新預算，結果仍需回到原報價與書面核准。會展序列可以用工具整理，但講者、場館、廠商實際回覆和現場動線仍由人核。已開放的共享表也要檢查是否含參加者名單或限制資料。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "pay",
+      "title": "臺灣職薪統計",
+      "links": [
+        {
+          "label": "勞動部正式調查表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=30",
+          "note": "全體表，PDF 第 30、32 頁"
+        },
+        {
+          "label": "同本表 16 支援服務業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf#page=148",
+          "note": "支援服務業，PDF 第 148、150 頁"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "雇主公開分工與職能",
+      "links": [
+        {
+          "label": "勞動部行政總務職能基準 v4",
+          "href": "https://icap.wda.gov.tw/File/datum/104066001v4.pdf#page=2"
+        },
+        {
+          "label": "聖東營造行政服務部主管徵才",
+          "href": "https://www.104.com.tw/company/aorxyts?jobsource=changejob"
+        },
+        {
+          "label": "台灣航業總務人員徵才",
+          "href": "https://www.taiwanline.com.tw/Recruitment"
+        },
+        {
+          "label": "漢肯國際會展活動企劃／醫療會展 PM 徵才",
+          "href": "https://www.104.com.tw/company/13kie70w?jobsource=cust_same_B"
+        },
+        {
+          "label": "勞動部展覽行銷企劃專員職能基準",
+          "href": "https://icap.wda.gov.tw/File/datum/105083001v4.pdf#page=1"
+        },
+        {
+          "label": "外貿協會部門職掌",
+          "href": "https://www.taitra.org.tw/cp.aspx?n=371"
+        }
+      ]
+    },
+    {
+      "id": "event",
+      "title": "場館、活動與認證",
+      "links": [
+        {
+          "label": "2026 年專業展參展手冊",
+          "href": "https://storage.googleapis.com/www.taiwantradeshow.com.tw/show-menu/202610/T-24396496.pdf#page=5"
+        },
+        {
+          "label": "外貿協會南港展覽館場地實施規範",
+          "href": "https://www.tainex.com.tw/tainex_asset_store/2026/05/doc_20260527_161137_71ee0ee9.pdf#page=5"
+        },
+        {
+          "label": "教育部會議展覽專業人員證照目錄",
+          "href": "https://me.moe.edu.tw/license/view.php?frm=3&lid=391"
+        },
+        {
+          "label": "經濟部推動產業人才能力鑑定及管理辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0030093"
+        },
+        {
+          "label": "國際貿易署 MEET TAIWAN 115 年認證消息",
+          "href": "https://mice.meettaiwan.com/meettaiwan/home/zh-tw/news/news/index.html"
+        },
+        {
+          "label": "消防署大型群聚活動安全作業指引公告",
+          "href": "https://www.nfa.gov.tw/cht/index.php?article_id=13441&code=list&flag=detail&ids=23"
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "title": "會展與總務試算輔助",
+      "links": [
+        {
+          "label": "Microsoft Excel 中使用 Copilot",
+          "href": "https://support.microsoft.com/zh-tw/excel/copilot/get-started-with-copilot-in-excel"
+        }
+      ]
+    },
+    {
+      "id": "portfolio",
+      "title": "四週作品場地與驗收原件",
+      "links": [
+        {
+          "label": "南港展覽館活動申請和平面圖",
+          "href": "https://www.tainex.com.tw/venue/app-event/1"
+        },
+        {
+          "label": "工程會驗收作業公開流程",
+          "href": "https://www.pcc.gov.tw/Download.ashx?icon=.pdf&n=SlAxMempl%2BaUti3kv67mraPlvowucGRm&u=LzAwMS9VcGxvYWQvb2xkL2hvbWUvcGNjYXAvdXBsb2FkL2ZpbGVzL291dGVyL0QyMDA4MDAwMDAyL0pQMTHpqZfmlLYt5L%2Bu5q2j5b6MLnBkZg%3D%3D#page=6"
+        }
+      ],
+      "requiresPlugin": "thirtyDay"
+    }
+  ]
+}

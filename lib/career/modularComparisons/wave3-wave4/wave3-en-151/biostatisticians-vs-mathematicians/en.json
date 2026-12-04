@@ -1,0 +1,638 @@
+{
+  "pairId": "biostatisticians-vs-mathematicians",
+  "locale": "en",
+  "title": "Biostatisticians vs. Mathematicians: Is the Study Wrong or the Assumption?",
+  "shortTitle": "Biostatisticians vs. Mathematicians",
+  "description": "Compare biostatistics and mathematics by daily work, U.S. wages and training. Try a five-minute paper exercise on missing observations and proof.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Two schools ask students how many days they used a library. One school's form comes back half empty. A biostatistician asks whether the students who answered still support the planned comparison. A mathematician asks whether a claim about averages survives deletion of an observation. In health research or survey evaluation, the central artifact is an analysis that the research team can interpret and reproduce. In mathematical research or applied modeling, it can be a proof, a counterexample, or a model with a stated domain. Positions overlap in methods research. Follow the Tuesday-afternoon assignment instead of the department title.",
+    "roleA": {
+      "badgeTitle": "Biostatisticians",
+      "riasecLabel": "Holland ICS",
+      "aliases": "Biostatistician, biostatistical consultant, biometrician",
+      "keywords": "Study design, estimands, missing observations, statistical analysis plans"
+    },
+    "roleB": {
+      "badgeTitle": "Mathematicians",
+      "riasecLabel": "Holland ICA",
+      "aliases": "Applied mathematician, mathematical researcher",
+      "keywords": "Proofs, assumptions, counterexamples, models"
+    },
+    "interviewBoundaryTitle": "Find the work hidden in the title",
+    "interviewBoundaryQuestions": [
+      "What would I own when a study measure changes: the analysis plan, the proof of the estimator's property, or both?",
+      "Can you show me a redacted review that changed its conclusion after a denominator check or a counterexample?"
+    ],
+    "riasecBoundaryNote": "FermatMind ranks its six Holland interest dimensions to display each three-letter badge. These dimensions can help you name what interests you in study design and mathematical argument. Check methods, training and work eligibility separately."
+  },
+  "topology": {
+    "title": "The condition travels with the result",
+    "summary": "A theorem may specify what happens to an estimator in a complete dataset. A study team must also decide which population the estimate is meant to represent and how unobserved values affect that aim. A caveat should survive the handoff into the write-up.",
+    "ariaLabel": "A study estimand and a mathematical claim exchange data conditions and assumptions.",
+    "leftZoneTitle": "Study analysis",
+    "leftSteps": [
+      {
+        "title": "Specify the estimand",
+        "detail": "Name the population and outcome."
+      },
+      {
+        "title": "Audit the observations",
+        "detail": "Check follow-up and exclusions."
+      },
+      {
+        "title": "Report the estimate",
+        "detail": "Send uncertainty and limitations."
+      }
+    ],
+    "centerZoneTitle": "Incomplete observations",
+    "upperBridge": {
+      "title": "Study to methods",
+      "line1": "Data pattern",
+      "line2": "Target quantity"
+    },
+    "lowerBridge": {
+      "title": "Methods to study",
+      "line1": "Conditions of proof",
+      "line2": "Failure cases"
+    },
+    "rightZoneTitle": "Mathematical argument",
+    "rightSteps": [
+      {
+        "title": "State the proposition",
+        "detail": "Name what must hold."
+      },
+      {
+        "title": "Prove or refute",
+        "detail": "Use definitions and boundary cases."
+      },
+      {
+        "title": "Return the domain",
+        "detail": "State where the result applies."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Which work will fill your week?",
+    "summary": "The same technical course can lead to a research team, a survey office, or a mathematical modeling group. Read across the row for the thing a colleague receives and what can send it back for revision.",
+    "roleAColumn": "Biostatisticians",
+    "roleBColumn": "Mathematicians",
+    "expandButtonLabel": "Show 3 more dimensions: Entry, Review and Public-Sector Samples",
+    "collapseButtonLabel": "Hide 3 additional dimensions",
+    "rows": [
+      {
+        "id": "row-1",
+        "dimension": "Main deliverable",
+        "roleA": "Write a statistical analysis plan before examining outcomes. Define the estimand, the target quantity the study aims to estimate, with a population, outcome, comparison, and follow-up window. Deliver a reproducible table with analysis population and exclusions, plus an interpretation the study team can carry into a report.",
+        "roleB": "Write a proposition with its hypotheses and conclusion, a derivation that validates its steps, or a counterexample that exposes a false generalization. An applied model may also come with a numerical test and a note on approximation conditions. The next user needs to know what can be reused without changing the argument.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-2",
+        "dimension": "Applied work settings",
+        "roleA": "A university or health-services research group may need comparisons of service use across cohorts. A survey group may want estimates with uncertainty for each age band. Before interpreting either, identify whose data were collected, what the sampling scheme represents and which observations are unavailable.",
+        "roleB": "An applied team may formulate an optimization problem or analyze how a mathematical model behaves near an edge case. A university group might study a proposition for its own sake. Ask whether a deliverable goes to a publication, an engineering team that will implement a model, or both.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-3",
+        "dimension": "Tools and working documents",
+        "roleA": "R or SAS for statistical work, SQL for structured extracts, and a data dictionary and versioned report to reconstruct the denominator. R can exclude incomplete rows for a complete-case analysis. Reconcile the input counts and record the exclusion rule before the output is shared.",
+        "roleB": "Use a scratch derivation, a computer algebra system for symbolic checks or Lean for a formal proof when the project uses one. Make explicit which hypotheses are encoded. A diagram or a suite of examples can guide the search for a proof or quickly reveal a counterexample.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-4",
+        "dimension": "Working conditions and tradeoffs",
+        "roleA": "A final table can send you through the extraction again when the cohort definition changes or follow-up windows diverge. Budget for long desk sessions and repeated communication with people who own study design and data collection. Assess whether you enjoy explaining why a reportable answer may be narrower than stakeholders requested.",
+        "roleB": "A seemingly promising approach can take several pages before you find the unproved step. The next review may ask for a sharper assumption or a simpler demonstration. Consider how you handle extended independent concentration, feedback late in a derivation, and the possibility that a useful result will be a negative one.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-5",
+        "dimension": "Places the roles meet",
+        "roleA": "Methods work can include an estimator derivation, simulation and sensitivity analysis. A study team will still need a clear rationale for the estimand and the missing-data assumptions. A publication reviewer needs to understand why the chosen assumptions are plausible for that study.",
+        "roleB": "Someone developing mathematical statistics may work with raw observations and care about realistic scenarios. For that role, look for a responsibility to prove properties or design numerical studies. A model that runs still needs a statement about which inputs and assumptions support the result.",
+        "defaultVisible": true
+      },
+      {
+        "id": "row-6",
+        "dimension": "Entry and degree choices",
+        "roleA": "A statistics or biostatistics master’s can build study design, probability, inference and computing. Compare programs on whether a practicum lets you write and defend an analysis plan. A public-sector role may accept related coursework or experience under its own posting.",
+        "roleB": "Coursework in analysis, linear algebra and proof writing helps you find what a claim really requires. BLS lists a master’s as typical preparation for both groups. For a theory-heavy research job, read actual degree expectations and find out who supervises the first technical deliverable.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-7",
+        "dimension": "Review and sign-off",
+        "roleA": "A biostatistician documents and recommends treatment of missing outcomes. The project’s designated scientific or publication reviewers decide which analysis and interpretation can be released. Data access and permission to share tables are separate decisions under the organization’s rules.",
+        "roleB": "A mathematical author derives the result and responds to critique. A technical review can validate the reasoning and narrow its scope. Approval to adopt a model in a product or study belongs to the organization responsible for that use, even when the mathematical proof is correct.",
+        "defaultVisible": false
+      },
+      {
+        "id": "row-8",
+        "dimension": "Public-sector job samples",
+        "roleA": "California’s Research Data Specialist I exam lists SAS, SPSS and SQL for work with program data. New York’s Health Systems Analysis research series includes evaluating health care programs and presenting findings. These are examples of public research duties and qualification paths.",
+        "roleB": "A federal GS-1520 announcement will use its own series and grade rules. California’s data research classification shows a separate application for quantitative work. Compare the work examples as well as transcript requirements to see whether you would investigate an empirical data question or defend an abstract claim.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The report has a value the proof did not cover",
+    "summary": "In this simulated education study, two schools use the same week of library visits as an outcome. The method note claims that taking out one student leaves the mean unchanged if the removed observation equals the original mean.",
+    "triggerLabel": "The team receives: ",
+    "triggerBody": "The full-data means appear in a draft report, but the final extract lacks one planned observation at the second school. The original value is unavailable. A substitute row has no documented provenance.",
+    "triggerCaveat": "The review assignments below belong to this example. Teams set release roles for their own studies. The report is still in draft.",
+    "rows": [
+      {
+        "stage": "Review the claim",
+        "roleLabel": "Mathematician",
+        "tone": "roleB",
+        "verifiedFacts": "The result has a specific equality condition and requires a dataset with at least two observations.",
+        "openGaps": "Whether the missing value meets that condition and whether there are any other exclusions.",
+        "actionAndApproval": "Supply the algebra and an example in which the mean changes. The methods reviewer clears the interpretation of the mathematical statement."
+      },
+      {
+        "stage": "Reconcile the sample",
+        "roleLabel": "Biostatistician",
+        "tone": "roleA",
+        "verifiedFacts": "There is one missing planned result and the substitute row lacks a confirmed source.",
+        "openGaps": "Missingness reason, final analysis population and whether sensitivity analysis will change the summary.",
+        "actionAndApproval": "Produce the observed-case table and label it accordingly. Ask the assigned data custodian to reconcile the extract before anyone replaces a value."
+      },
+      {
+        "stage": "Resolve the report",
+        "roleLabel": "Research lead",
+        "tone": "roleA",
+        "verifiedFacts": "The team has a method note and a table with unreconciled follow-up.",
+        "openGaps": "Whether the research question requires the full cohort and what reporting scope the final review will authorize.",
+        "actionAndApproval": "The research lead or appointed reviewer decides what may be published. The authorized reporting analyst applies the decision to the versioned output."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What clears the table for publication",
+    "recoveryAcceptanceCriteria": "The report identifies the extract version, observed count, target population, impact of the missing observation and exact language cleared by the reviewer. If follow-up cannot be recovered, the result keeps its observed-case label and the unknown remains visible.",
+    "defenseLayerNote": "The mathematical proof can still stand. The wording attached to a study estimate depends on the observed data and any additional assumptions."
+  },
+  "payAndCerts": {
+    "title": "Pay and preparation in the United States",
+    "summary": "Compare categories before comparing offers. The examples below separate academic and hiring requirements from the authority to release a study or adopt a mathematical result.",
+    "salaryHeading": "U.S. wage benchmarks and entry costs",
+    "salaryBody": "The national Mathematicians median exceeds the Statisticians median, while the 75th percentile for Statisticians exceeds the Mathematicians median. In BLS May 2025 national OEWS, annual USD at the 10th, 25th, 50th, 75th and 90th percentiles in order: Statisticians (SOC 15-2041): $64,000, $82,220, $105,650, $141,490, $174,050. Mathematicians (SOC 15-2021): $69,240, $88,570, $126,710, $157,020, $195,190. Both series use the same national period and units. Mathematicians is its own wage category. Statewide Mathematicians medians for that release were $126,710 in California and $126,950 in New York, which also pool different settings within each state. Statisticians includes biostatisticians and related roles. A calculation using the two medians would compare categories, and the series cannot give a specialty-level pay gap. OEWS covers wage and salary employees and measures straight-time gross pay. Overtime premiums, shift differentials, employer-paid benefits and self-employment are outside that measure.\n\nA sponsored research role can quote annual base pay with a fixed funding term. A federal role can specify grade and duty location. Private employers can quote a base and an annual incentive with separate terms. Compare a funded mathematics graduate offer with a statistics degree that charges tuition, or an employer-funded degree taken while working. Grants or a tuition waiver reduce net cost. A loan defers some out-of-pocket cost and adds financing costs under its terms. An assistantship provides cash in exchange for assigned work.\n\nFor each path, add the cash earned in paid months through year five and subtract tuition, fees, commuting or relocation costs, and financing costs. Put savings and debt remaining at the end in separate columns. For salaried roles, compare the same metro, funded months, expected hours and access to benefits. Include an internship only once it is supported by a real offer. This framework can show why a smaller funded stipend or a shorter route changes financial runway even when the published wage median points the other way.",
+    "certs": [
+      {
+        "name": "GS-1520 federal mathematics qualification",
+        "officialScope": "OPM sets basic mathematics coursework requirements, including calculus and advanced courses. The series has degree and equivalent-coursework routes.",
+        "workplaceBoundary": "This is a hiring standard for named federal jobs. Review by an employer determines assignment and technical approval.",
+        "verificationTips": "Map the credit hours from an official transcript to the announcement and check the grade requirements with the agency.",
+        "officialLinks": [
+          {
+            "label": "OPM Mathematics Series 1520",
+            "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/1500/mathematics-series-1520/",
+            "note": "Basic Requirements and federal transcript scope."
+          }
+        ]
+      },
+      {
+        "name": "GS-1530 federal statistics qualification",
+        "officialScope": "OPM separates Statistics Survey and General Statistical specialties and identifies coursework and experience routes.",
+        "workplaceBoundary": "A biostatistics title may use this series if the agency classifies the vacancy that way. The named vacancy determines specialized experience.",
+        "verificationTips": "Check the specialization, acceptable statistics credits and additional subject credits before relying on a degree title.",
+        "officialLinks": [
+          {
+            "label": "OPM Statistics Series 1530",
+            "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/1500/statistics-series-1530/",
+            "note": "Basic Requirements, including different requirements by specialization."
+          }
+        ]
+      },
+      {
+        "name": "California Research Data Specialist I",
+        "officialScope": "The state exam bulletin describes coursework and qualifying experience for one research classification.",
+        "workplaceBoundary": "A civil-service classification establishes hiring criteria. It leaves research review and data release to the actual workplace.",
+        "verificationTips": "Read the route and verify which prior service, courses or related research are credited.",
+        "officialLinks": [
+          {
+            "label": "California research data classification exam",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=2360",
+            "note": "Coursework and service or experience routes for one California classification."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Before you price a degree",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Paid work",
+        "question": "Which obligations come with the assistantship, and how many months are guaranteed?"
+      },
+      {
+        "label": "First role",
+        "question": "Will I own a plan, a reproducible table, or a reviewed derivation in my first project?"
+      },
+      {
+        "label": "Transcript",
+        "question": "Will a statistic-heavy mathematics transcript meet this exact announcement’s coursework wording?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Use two separate shortlists",
+    "summary": "Mark skills you can demonstrate and conditions you would accept. Look for a real work artifact before deciding which gap requires more schooling.",
+    "skillsHeading": "Skills you can show",
+    "skillsOptions": [
+      {
+        "id": "option-1",
+        "track": "roleA",
+        "label": "Define an estimand",
+        "summary": "Write the population, measure and follow-up window for a study. Show what changes if one group has fewer observations.",
+        "interviewQuestions": [
+          "Who agrees on the estimand before analysis and who challenges it when data arrive?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "track": "roleB",
+        "label": "Defend an assumption",
+        "summary": "Choose a theorem or model and show where a hypothesis is used. Include a counterexample to the stronger claim.",
+        "interviewQuestions": [
+          "How does a mathematical result get reviewed before another team uses it?"
+        ]
+      },
+      {
+        "id": "option-3",
+        "track": "roleA",
+        "label": "Explain an extract",
+        "summary": "Connect a source field and inclusion rule to a table total. A short audit trail makes a portfolio estimate easier to review.",
+        "interviewQuestions": [
+          "What data lineage would an analyst document on the first assignment?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you can work with",
+    "conditionsOptions": [
+      {
+        "id": "option-1",
+        "track": "roleA",
+        "label": "Patience for changes to an analysis",
+        "summary": "Relabeling a cohort or display can take more time than fitting a model.",
+        "interviewQuestions": [
+          "What happens when a data freeze moves or an outcome definition changes?"
+        ]
+      },
+      {
+        "id": "option-2",
+        "track": "roleB",
+        "label": "Time for deep work",
+        "summary": "Ask how the team protects a block of concentration and when partial findings have value.",
+        "interviewQuestions": [
+          "How are milestones set when a proof or model assumption is still open?"
+        ]
+      },
+      {
+        "id": "option-3",
+        "track": "roleB",
+        "label": "Feedback on written reasoning",
+        "summary": "Plan to show intermediate ideas early enough to be corrected.",
+        "interviewQuestions": [
+          "Can a junior author get feedback on a proof or simulation before a full team review?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which artifact is the primary job deliverable?",
+      "Who decides whether it meets the intended use?"
+    ],
+    "crossTrackNote": "A person may enjoy both kinds of reasoning. Ownership, review and the work sample can distinguish two opportunities with overlapping coursework.",
+    "offlinePrintHint": "Print two columns and attach one short artifact to each skill. Carry just the open conditions into an interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try five minutes with a missing observation",
+    "summary": "Pick one track and write a short note before opening either sample answer. Use the paper example below. The Census definition helps identify why the group of eligible cases matters.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "Paper inputs: ",
+    "factSummary": "Public method: ACS separates interviewed units from the universe eligible for interview and uses weighting in its published survey response rates. This classroom example uses unweighted library visits for one week. Plan V1 covers three students per school. School A records 1, 3 and 5 visits. School B records 2, 4 and an unobserved value. No reason for the missing value is known. The study lead decides what goes in the report and the reporting analyst updates the draft after clearance.\n\nA proposed claim says removing one observation from a list of at least two values always leaves its mean unchanged.",
+    "publicLinks": [
+      {
+        "label": "Census ACS response-rate definitions",
+        "href": "https://www.census.gov/programs-surveys/acs/methodology/sample-size-and-data-quality/response-rates-definitions.html",
+        "note": "Unit nonresponse, eligible units and weighting, under questions 1–6."
+      },
+      {
+        "label": "Lean 4 induction and recursion examples",
+        "href": "https://lean-lang.org/theorem_proving_in_lean4/Induction-and-Recursion/",
+        "note": "Official proof examples on induction and recursion."
+      }
+    ],
+    "taskA": {
+      "title": "Track A | Check the study table",
+      "instruction": "Report the observed means and counts. Specify what is missing for the planned comparison and propose the narrowest label for the current result."
+    },
+    "taskB": {
+      "title": "Track B | Test the claim",
+      "instruction": "Use School A to refute the general claim. State the condition for an unchanged mean, then say what can be concluded about School B under the supplied facts."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricHeading": "Score your own handoff",
+    "rubricPassRule": "Choose one track. Pass all common checks and both checks for your track before opening its sample answer.",
+    "rubricItems": [
+      "Common: Identify both school counts, the one-week window and V1.",
+      "Common: Keep School B’s missing value and its cause open.",
+      "Track A: Calculate the observed means and name the population they describe.",
+      "Track A: Route revised wording to the study lead and authorized reporting analyst.",
+      "Track B: Give a numerical counterexample and state the equality condition.",
+      "Track B: Preserve authority and avoid claiming the condition holds for School B."
+    ],
+    "sampleAnswerALabel": "Study-table sample: ",
+    "sampleAnswerA": "In V1 for one week, A has 3/3 observed students and an observed mean of 3 visits. B has 2/3 and an observed mean of 3. The third B value and the reason it is missing are unknown, so we cannot complete the planned comparison of the three students at each school. I propose an observed-student summary. The study lead clears that scope, and the authorized reporting analyst updates the draft with counts and limitations.",
+    "sampleAnswerBLabel": "Proof-note sample: ",
+    "sampleAnswerB": "In V1 for one week, A has 3/3 observations and B has 2/3. Removing A’s value 5 changes the mean from 3 to 2 visits, so the claim fails. For a list of at least two values, deleting one leaves the mean fixed only if that value equals the original mean. B’s unavailable value and its cause are unknown, so I cannot tell whether that condition holds there. The study lead clears report wording, then the reporting analyst updates the draft."
+  },
+  "tools": {
+    "title": "Choose your next career step",
+    "summary": "Try one tool based on whether you need a direction, a comparison, or a question to take to a real team.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Compare your interests across six types of work activity.",
+        "purposeHint": "Use this if you are deciding whether inquiry, organizing evidence or another activity draws you in.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on the activities, work styles and conditions you want from your next role.",
+        "purposeHint": "Choose this if review rhythm, collaboration or independent work time could make the decision.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Put two careers side by side",
+        "description": "Compare duties and work settings when another role belongs on your shortlist.",
+        "purposeHint": "Try it if survey research or operations research needs a spot on the shortlist.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record next steps",
+        "meta": "Career worksheet",
+        "tone": "roleB",
+        "title": "Take a question into an interview",
+        "description": "Collect your work sample and the questions you want a team to answer.",
+        "purposeHint": "Bring your analysis-plan question or counterexample to an adviser or hiring conversation.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Biostatisticians",
+        "href": "/en/career/jobs/biostatisticians"
+      },
+      {
+        "label": "Mathematicians",
+        "href": "/en/career/jobs/mathematicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "How do I compare pay across research, public-sector and applied math teams?",
+      "answer": "Start with the funding and classification named in each offer. For a grant-supported research appointment, identify funded effort, salary basis, term and renewal date. For a federal mathematics job, record grade, step and locality separately. An industry role can combine base pay and a cash or equity award with its own vesting and review terms. Check whether ownership of a prespecified analysis, a methods review or a validated model is in the level rubric. Avoid jobs with a quantitative title that only rerun a table if you want design work. Convert both offers to the same city and level, annual guaranteed cash and separately stated conditional awards."
+    },
+    {
+      "id": "training",
+      "question": "Do I need a PhD to start?",
+      "answer": "Look at the intended deliverable. A master’s can suit applied statistical work or mathematical modeling when the job requirements allow it. Some federal roles use coursework and grade-specific criteria. If a role asks you to set a theoretical research program or compete for a research faculty appointment, check the department’s education and publication requirements before assuming a master’s is sufficient. Graduate degrees vary in the work they require. Check whether the curriculum ends with a capstone dataset, a thesis, coursework alone or a supervised proof project."
+    },
+    {
+      "id": "switch",
+      "question": "Can someone in math move into biostatistics?",
+      "answer": "Yes, especially if the candidate can show a well-defined outcome, a defensible design and reproducible reporting. Add missing-data reasoning and work with domain collaborators. If your experience starts in applied statistics and you want mathematical research, show sample proofs that a reader can verify without a data analysis. In either move, demonstrate the missing artifact on a small problem, then ask for feedback from someone whose job includes reviewing that artifact."
+    },
+    {
+      "id": "tools-2026",
+      "question": "What can software and AI assist with in 2026?",
+      "answer": "R can apply a specified missing-value rule and regenerate tables, while Lean checks a proof as encoded against its definitions and hypotheses. A drafting assistant can help write comments or reorganize a methods note. The biostatistician still checks whether the chosen analysis population answers the study question. The mathematician still checks whether the formal statement matches the promised result. A mechanically accepted proof with the wrong statement, or a clean table from the wrong extract, leaves the substantive work open."
+    },
+    {
+      "id": "industry",
+      "question": "How do I tell whether a hybrid job is closer to one side?",
+      "answer": "Read the project milestones and ask for a recently accepted artifact. A team whose requirement is to classify data, analyze a prespecified comparison and explain uncertainty needs applied statistics work. A team that needs a general property, a guarantee or an explanation of when an algorithm fails needs mathematical development. Some roles require both. Find out which artifact sets the hiring level and who will review the first one."
+    },
+    {
+      "id": "collab",
+      "question": "Does either person decide what the research team may claim?",
+      "answer": "The analyst or proof author can state which claim the evidence supports. Scientific reporting and public release should follow the named review owner and release process for that project. A hiring title does not establish that authority. Ask who signs the analysis plan and who clears the report when a published summary will influence a consequential decision. A team can also document separate owners for method choice, source data and publication."
+    },
+    {
+      "id": "fit",
+      "question": "Which first portfolio item will make the choice clearer?",
+      "answer": "For biostatistics, start with a small table and a short explanation of which people or units it describes. For mathematics, prove a tidy result under stated hypotheses and test a boundary case in which one hypothesis fails. If both feel interesting, compare which revision you welcome: going back to the data definition or rebuilding a line of reasoning that came apart in review. Save the first version and the reviewer’s question to see how you responded."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "U.S. occupation definitions and wage tables",
+      "links": [
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Survey scope, straight-time wages and exclusions."
+        },
+        {
+          "label": "BLS wage percentile definitions",
+          "href": "https://www.bls.gov/oes/oes_perc.htm",
+          "note": "Percentiles describe the surveyed wage distribution."
+        },
+        {
+          "label": "Federal Standard Occupational Classification",
+          "href": "https://www.bls.gov/soc/2018/major_groups.htm",
+          "note": "SOC detailed occupations and residual groups."
+        },
+        {
+          "label": "Biostatisticians duties and preparation",
+          "href": "https://www.onetonline.org/link/summary/15-2041.01",
+          "note": "O*NET-SOC 15-2041.01, Tasks and Job Zone."
+        },
+        {
+          "label": "Statisticians national wages",
+          "href": "https://www.onetonline.org/link/localwages/15-2041.01",
+          "note": "US BLS May 2025 annual percentiles as displayed for O*NET-SOC 15-2041.01. Published wage occupation: Statisticians."
+        },
+        {
+          "label": "Statisticians wages in California",
+          "href": "https://www.onetonline.org/link/localwages/15-2041.01?st=CA",
+          "note": "California table, BLS May 2025. State benchmark for Statisticians."
+        },
+        {
+          "label": "Statisticians wages in New York",
+          "href": "https://www.onetonline.org/link/localwages/15-2041.01?st=NY",
+          "note": "New York table, BLS May 2025. State benchmark for Statisticians."
+        },
+        {
+          "label": "Mathematicians duties and preparation",
+          "href": "https://www.onetonline.org/link/summary/15-2021.00",
+          "note": "O*NET-SOC 15-2021.00, Tasks and Job Zone."
+        },
+        {
+          "label": "Mathematicians national wages",
+          "href": "https://www.onetonline.org/link/localwages/15-2021.00",
+          "note": "US BLS May 2025 annual percentiles as displayed for O*NET-SOC 15-2021.00. Published wage occupation: Mathematicians."
+        },
+        {
+          "label": "Mathematicians wages in California",
+          "href": "https://www.onetonline.org/link/localwages/15-2021.00?st=CA",
+          "note": "California table, BLS May 2025. State benchmark for Mathematicians."
+        },
+        {
+          "label": "Mathematicians wages in New York",
+          "href": "https://www.onetonline.org/link/localwages/15-2021.00?st=NY",
+          "note": "New York table, BLS May 2025. State benchmark for Mathematicians."
+        }
+      ]
+    },
+    {
+      "id": "training",
+      "title": "Federal and state work and entry",
+      "links": [
+        {
+          "label": "BLS mathematician and statistician work and entry",
+          "href": "https://www.bls.gov/ooh/math/mathematicians-and-statisticians.htm",
+          "note": "Duties, employers and education for the two occupations."
+        },
+        {
+          "label": "OPM Mathematics Series 1520",
+          "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/1500/mathematics-series-1520/",
+          "note": "Basic Requirements and federal transcript scope."
+        },
+        {
+          "label": "OPM Statistics Series 1530",
+          "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/1500/statistics-series-1530/",
+          "note": "Basic Requirements, including different requirements by specialization."
+        },
+        {
+          "label": "California research data classification exam",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=2360",
+          "note": "Coursework and service or experience routes for one California classification."
+        },
+        {
+          "label": "New York Program Research Specialist, Health Systems Analysis",
+          "href": "https://www.cs.ny.gov/pco/pco-title-details/title-info.cfm?jobcode=2456027&type=Select",
+          "note": "Official civil-service title. Duties and Minimum Qualifications distinguish applied health-system research, evaluation and level-specific experience."
+        },
+        {
+          "label": "Federal Student Aid offer comparison",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/",
+          "note": "Net cost and aid by type."
+        }
+      ]
+    },
+    {
+      "id": "methods",
+      "title": "Survey and mathematical work materials",
+      "links": [
+        {
+          "label": "Census ACS response-rate definitions",
+          "href": "https://www.census.gov/programs-surveys/acs/methodology/sample-size-and-data-quality/response-rates-definitions.html",
+          "note": "Unit nonresponse, eligible units and weighting, under questions 1–6."
+        },
+        {
+          "label": "Census ACS table-based summary files",
+          "href": "https://www.census.gov/programs-surveys/acs/data/summary-file.html",
+          "note": "Using the Summary File example, 2021 California table B01001, and margin-of-error columns."
+        },
+        {
+          "label": "R manual for missing-value handling",
+          "href": "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/na.fail.html",
+          "note": "Versioned R stats function reference for omit, exclude and fail."
+        },
+        {
+          "label": "Lean 4 induction and recursion examples",
+          "href": "https://lean-lang.org/theorem_proving_in_lean4/Induction-and-Recursion/",
+          "note": "Official proof examples on induction and recursion."
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "A month of study analysis or mathematical argument",
+    "summary": "Work with public aggregate inputs or a self-contained proof. Use the official Census and Lean references in the sources. Keep the artifact and reviewer instructions together so someone can check the work without your notebook.",
+    "tracks": [
+      {
+        "id": "track-1",
+        "title": "Study-analysis track",
+        "badge": "Track A",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Write a one-page ACS data note with a real input: the Census summary-file guide gives 1,129,355 males under five in California in the 2021 one-year B01001 example. Identify the ACS geography code, unit and variable. Accept the note when another reader can point to the right estimate cell and separate it from a margin of error."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Produce an eligibility and response diagram from ACS Response Rates Definitions. To practice offline, use 100 eligible units, 80 interviewed and 20 noninterviews for an explicitly unweighted 80% example. Mark where the official calculation uses weights. Check both labels before publishing the exercise note."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a two-rule privacy-safe analysis plan for the same published table: extract the specified age-sex category and keep estimate and margin of error in separate columns. Create a labeled import test that rejects an estimate when its ID is replaced by the margin-of-error ID."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Hand over a release memo. Explain why one statewide population estimate does not show an individual survey response and why one-year and five-year estimates are separate products. Ask a peer to reconstruct the source and flag any statement that exceeds the unit of analysis."
+          }
+        ]
+      },
+      {
+        "id": "track-2",
+        "title": "Mathematical-writing track",
+        "badge": "Track B",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the Lean 4 induction chapter’s natural-number examples. Offline seed: write the base case at zero and the successor step for the statement that adding zero to a natural number leaves it unchanged, with recursion on the first argument. Accept the result when both moves identify their definitions or hypotheses."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a proof worksheet for the identity that the sum of the first n positive integers is n(n+1)/2. Check n=0 and n=1. Annotate where the induction hypothesis is substituted and show a counterexample to the same formula with n(n−1)/2."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a model assumption note for a weighted mean with positive weights. Use inputs 2 and 8 with weights 1 and 3, then test what happens when a single weight is zero. Have a reviewer point to the condition that keeps the denominator nonzero."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Send two proofs and a one-page revision record to a peer. Include a narrower statement and one rejected stronger statement. Mark whether feedback concerned proof correctness, notation, or the domain of a claim. Your portfolio is finished when the reviewer can locate the repair in the revised proof."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,585 @@
+{
+  "pairId": "brokerage-clerks-vs-securities-commodities-and-financial-services-sales-agents",
+  "locale": "en",
+  "title": "Brokerage Clerks vs. Securities Sales Agents: Check the Record or Explain the Order?",
+  "shortTitle": "Brokerage Clerks vs. Securities Sales Agents",
+  "description": "Compare brokerage operations and securities sales work, earnings, training and authority.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A customer asks about an order for 100 shares. The execution record and confirmation both show that 80 shares filled; neither record supplied to the trainee establishes what happened to the other 20. A brokerage clerk checks the records and documents the outstanding status question. A securities representative communicates verified information within the firm's procedures and follows up through an authorized channel. Matching records do not by themselves prove that the remaining order is still open, canceled or settled.\n\nBrokerage clerks maintain and process securities transaction records. Securities, commodities, and financial services sales agents connect buyers and sellers, solicit clients or advise and transact within the scope of their jobs. That broad federal occupation includes work beyond securities brokerage. This comparison uses a securities brokerage example; a commodities or investment-banking role can have a different client, schedule, qualification and pay structure.\n\nFermatMind's six-axis interest ranking is Holland CES for brokerage clerks and Holland ECS for sales agents. Both emphasize conventional and enterprising activities in a different order. Those rankings help frame a work experiment; they do not grant account access, customer authority or registration.\n",
+    "roleA": {
+      "badgeTitle": "Brokerage clerk",
+      "riasecLabel": "Holland CES",
+      "aliases": "Brokerage operations clerk, securities clerk",
+      "keywords": "Transactions, reconciliation, exceptions"
+    },
+    "roleB": {
+      "badgeTitle": "Securities sales agent",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Securities representative, financial services sales agent",
+      "keywords": "Client instructions, products, transactions"
+    },
+    "interviewBoundaryTitle": "Who checks and communicates?",
+    "interviewBoundaryQuestions": [
+      "Who verifies the order and approves a correction?",
+      "Who is authorized to communicate with the customer?"
+    ],
+    "riasecBoundaryNote": "Interest rankings do not grant account access or securities registration."
+  },
+  "topology": {
+    "title": "From a customer order to an accurate record",
+    "summary": "Two brokerage roles work with different parts of a transaction.",
+    "ariaLabel": "Brokerage record and securities sales workflows",
+    "leftZoneTitle": "Operations record",
+    "leftSteps": [
+      {
+        "title": "Find",
+        "detail": "Locate the authorized order and execution record."
+      },
+      {
+        "title": "Compare",
+        "detail": "Check identifiers and confirmed quantities."
+      },
+      {
+        "title": "Escalate",
+        "detail": "Document and route an unresolved status."
+      }
+    ],
+    "centerZoneTitle": "Shared controls",
+    "upperBridge": {
+      "title": "Evidence",
+      "line1": "Keep verified facts separate from gaps.",
+      "line2": "Use authorized transaction records."
+    },
+    "lowerBridge": {
+      "title": "Authority",
+      "line1": "The supervisor approves the paper check.",
+      "line2": "Assigned staff carry out authorized work."
+    },
+    "rightZoneTitle": "Customer communication",
+    "rightSteps": [
+      {
+        "title": "Verify",
+        "detail": "Review the confirmed information."
+      },
+      {
+        "title": "Explain",
+        "detail": "Describe facts within assigned authority."
+      },
+      {
+        "title": "Follow up",
+        "detail": "Route open questions under firm procedures."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "The distinction is a difference in output, not a promise that each firm divides work identically. A clerk can speak with customers within an assigned role. A representative may inspect order information and document transactions. Ask the employer which records a trainee can access, who can correct a discrepancy, who approves customer communications and which activities require registration.",
+    "roleAColumn": "Brokerage clerk",
+    "roleBColumn": "Securities sales agent",
+    "expandButtonLabel": "Show entry and training, working cost and responsibility",
+    "collapseButtonLabel": "Hide entry and training, working cost and responsibility",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main output",
+        "roleA": "Accurate transaction records, reconciled fields and documented exceptions.",
+        "roleB": "Client-facing information, verified instructions and transactions within assigned authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "Evidence",
+        "roleA": "Order identifiers, execution records, confirmations and authorized processing systems.",
+        "roleB": "Customer instructions, product information, execution status and firm-approved communication records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools",
+        "roleA": "Brokerage operations applications, spreadsheets, exception queues and settlement records.",
+        "roleB": "Customer relationship systems, market and order information, communication records and approved product resources.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Customer contact",
+        "roleA": "May support a customer request, but clerical title alone does not authorize recommendations.",
+        "roleB": "May seek business and communicate with clients; specific regulated activities require proper qualification and supervision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "Review",
+        "roleA": "Escalate a mismatch to an operations reviewer; avoid changing an instruction on assumption.",
+        "roleB": "Confirm the facts and follow approved procedures before communicating or acting on an instruction.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Entry and training",
+        "roleA": "Ask about supervised processing, record controls and paid training.",
+        "roleB": "Ask about product scope, firm sponsorship, training and whether registration is required.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Working cost",
+        "roleA": "Repetitive detail, processing deadlines and unresolved exceptions can demand concentration.",
+        "roleB": "Market-sensitive hours, customer contact, sales goals and variable pay can create pressure.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Responsibility",
+        "roleA": "Documentation and authorization are separate from the decision to change a transaction.",
+        "roleB": "A license or exam alone does not replace employer controls, customer instructions or continuing obligations.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A partially filled order",
+    "summary": "In an invented training case, both the execution record and customer confirmation show an 80-share fill against an order for 100. The arithmetic leaves 20 shares unaccounted for in the supplied material; it does not show whether that remainder is open, canceled, expired or otherwise handled. The clerk writes a status question with the order identifier and directs it to an operations supervisor. A representative can explain the verified 80-share fill and say that the remaining status needs checking, following firm procedures.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "For the paper exercise, the supervisor approves the check and assigns a trained clerk to compare the same order identifier, executed quantity and confirmation. A designated representative prepares a factual customer update for review. The supervisor may close the simulated review only when both matching 80-share entries and the 20-share information gap appear in the note and the remaining status is either verified from an authorized record or left explicitly open for escalation. A missing record or contradiction stays open. No real customer data, order change or transaction is involved.",
+    "triggerCaveat": "This is an invented training case with no real customer data.",
+    "rows": [
+      {
+        "stage": "Record check",
+        "roleLabel": "Brokerage clerk",
+        "tone": "roleA",
+        "verifiedFacts": "Execution and confirmation each show 80 of 100 shares filled.",
+        "openGaps": "The supplied records do not establish the remaining order status or settlement.",
+        "actionAndApproval": "The supervisor approves the paper review; an assigned clerk compares the records."
+      },
+      {
+        "stage": "Customer update",
+        "roleLabel": "Securities sales agent",
+        "tone": "roleB",
+        "verifiedFacts": "The 80-share fill is consistent in the simulated records.",
+        "openGaps": "The remainder is not established by the supplied records.",
+        "actionAndApproval": "A designated representative prepares a factual update for review."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Complete or escalate the simulation",
+    "recoveryAcceptanceCriteria": "For the paper exercise, the supervisor approves the check and assigns a trained clerk to compare the same order identifier, executed quantity and confirmation. A designated representative prepares a factual customer update for review. The supervisor may close the simulated review only when both matching 80-share entries and the 20-share information gap appear in the note and the remaining status is either verified from an authorized record or left explicitly open for escalation. A missing record or contradiction stays open. No real customer data, order change or transaction is involved.",
+    "defenseLayerNote": "FINRA's public trade lifecycle describes how an order can fill partially and how a confirmation and clearing process fit into a trade. It does not establish the status of this invented remainder. If the employer's records conflict, use its established exception procedure; a trainee should not assume an error merely because a partial fill occurred. Equally, a matching confirmation and execution amount alone cannot prove final settlement."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and securities authority",
+    "summary": "Compare national employee wages and assigned regulated activities.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS annual 10th, 25th, median, 75th and 90th percentiles for brokerage clerks are $50,260, $58,620, $65,750, $79,800 and $102,010. The corresponding figures for securities, commodities, and financial services sales agents are $48,040, $56,540, $78,660, $129,950 and $212,880. The sales median is higher, while its 10th percentile is lower than the clerk 10th; the broad distributions overlap. The sales category covers different products, clients and business models, so it cannot predict the pay of a specific securities representative.\n\nOEWS reports straight-time gross wages of employees, excluding self-employed workers, overtime, shift differentials and employer benefit costs. BLS includes commissions and certain production bonuses in wages while excluding nonproduction bonuses. A commission opportunity is not guaranteed income. Ask for a written base salary, draw terms, commission calculation, chargebacks, pay timing, benefits, scheduled hours and the circumstances under which compensation can change. Ask an operations employer about overtime around processing cycles and the actual path to more complex work.\n\nFor a five-year comparison, sum paid months multiplied by assumed monthly gross earnings for each period and subtract net tuition, required fees and borrowing costs. This simple pretax earnings-minus-training-cost estimate is not take-home pay. Compare taxes, benefits, unpaid training and financing separately. A paid operations trainee and a degree or sponsored licensing pathway can start earning at different times. Use a real offer and disclosed training cost, not a national percentile treated as a first-year salary.",
+    "certs": [
+      {
+        "name": "FINRA clerical exception",
+        "officialScope": "FINRA Rule 1230 identifies registration exemptions for specified associated persons whose functions are solely and exclusively clerical or ministerial. The condition concerns actual functions, not every employee with a clerk title. A firm must evaluate assigned duties and supervision; an employee should ask compliance before taking on customer instructions or activities outside the assigned role.",
+        "workplaceBoundary": "The exception is activity-specific; a clerk title does not establish it.",
+        "verificationTips": "Ask the firm’s compliance team about the actual duties.",
+        "officialLinks": [
+          {
+            "label": "FINRA Rule 1230",
+            "href": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/1230"
+          }
+        ]
+      },
+      {
+        "name": "General Securities Representative exams",
+        "officialScope": "For the FINRA General Securities Representative registration, FINRA identifies both the Securities Industry Essentials and Series 7 exams. FINRA states that candidates for representative-level qualification exams must be associated with and sponsored by a member firm or other applicable SRO member firm. Passing a test is not a universal authorization for every financial product or every role in the broad sales occupation. Ask the employer which registration category, firm sponsorship and supervised activities fit the actual job.",
+        "workplaceBoundary": "The category is not universal for every financial sales role.",
+        "verificationTips": "Confirm the firm’s registration, sponsorship and supervision requirements.",
+        "officialLinks": [
+          {
+            "label": "FINRA Series 7",
+            "href": "https://www.finra.org/registration-exams-ce/qualification-exams/series7"
+          }
+        ]
+      },
+      {
+        "name": "Texas and New York securities registration",
+        "officialScope": "The Texas State Securities Board describes registration of dealers and agents. New York's Attorney General publishes distinct broker-dealer and salesperson registration information. The appropriate requirements depend on the person, duties and state; a firm's registration is not interchangeable with an individual's. Check the current regulator and compliance guidance for the specific activity rather than treating this comparison as a registration decision.",
+        "workplaceBoundary": "A firm’s registration is distinct from an individual’s.",
+        "verificationTips": "Check actual activities with the employer and state regulator.",
+        "officialLinks": [
+          {
+            "label": "Texas State Securities Board registration",
+            "href": "https://www.ssb.texas.gov/securities-professionals/dealer-adviser-registration"
+          },
+          {
+            "label": "New York Attorney General registration",
+            "href": "https://ag.ny.gov/resources/government-organizations/investments-registration-regulation/broker-dealer-and-securities"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the real roles",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Scope",
+        "question": "Which records and customer activities belong to this role?"
+      },
+      {
+        "label": "Authority",
+        "question": "Who approves corrections or customer communications?"
+      },
+      {
+        "label": "Training",
+        "question": "What paid training, sponsorship and supervision are provided?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build two paper portfolios",
+    "summary": "Use public sources and invented examples. No portfolio entry should contain a real customer name, account number, order or advice.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Brokerage operations",
+        "badge": "Records",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's brokerage clerk task list. Draw a process map from a transaction record through reconciliation and exception review; cite two tasks and identify an invented reviewer."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read FINRA Rule 1230's registration exemptions. Draft two questions for compliance about solely clerical work and a change of duties; do not determine an individual's status from a title."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read FINRA's trade lifecycle article. Diagram the order, execution, confirmation and clearing steps; label a partially filled order's remaining status as something that requires separate verification."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the Series 7 Content Outline table. Prepare a blank training-note template with the table's source, row, item count, reviewer and unresolved question. Check that it does not claim exam weights measure workplace time."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Securities sales",
+        "badge": "Client work",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read O*NET's securities sales agent tasks. Map customer contact, product information and transaction documentation; note which activities depend on a firm's authorization."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read FINRA's Series 7 eligibility and exam sections. Make a one-page explanation of SIE, Series 7 and sponsorship for the General Securities Representative category, with the source and role-specific limitation."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Texas State Securities Board's registration overview says that those offering or selling securities or providing investment advice for compensation in Texas must register or notice-file unless an exemption applies. Compare that source note with the New York Attorney General's salesperson registration section. Make two state-specific questions for compliance about assigned activities, cite both agencies and do not infer registration from a title."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read FINRA's trade lifecycle article. Write an invented customer update describing only a verified partial fill and an unresolved remainder. Label the reviewer, the source of the facts and the information that is still missing; do not recommend a trade."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and conditions",
+    "summary": "Ask an operations team to describe a normal day and an exception day. Which transaction fields must match? How are missing confirmations or late changes routed? What training is paid, who signs a correction and what happens when a deadline arrives before a discrepancy is resolved? A strong role can teach reconciliation and exception handling even when routine processing is a significant part of the day. Those questions reveal the scope of the work more clearly than a title.\n\nFor a sales role, ask who provides leads, how client relationships are assigned and what activities a trainee can perform before and after registration. Request the written pay plan, including base, draw, commissions, cancellation or chargeback rules and the timing of payments. Find out whether client meetings, prospecting or existing-account service dominates. A position that advertises high earnings may still have an uncertain ramp-up; compare the actual paid training period and expenses.\n\nThe broader sales occupation also includes securities and commodities traders. BLS describes traders who carry out client orders and trade for their firms; investment banks are a major employer, with some traders at commercial banks, hedge funds or private equity groups. The deliverable is a trade or position record under the firm's controls, while the clerk's comparison in this article centers on processing and exception documentation. Ask which products, market hours and approval limits the particular trading desk uses; the securities example here does not establish commodities qualification.\n\nInvestment banking is another distinct path within the broad category. BLS describes helping businesses find investors and advising on public offerings or mergers and acquisitions. That can involve valuation and transaction advice to corporate clients rather than a retail order update. BLS says the broad sales occupation typically requires a bachelor's degree for entry, while some employers prefer or require an MBA; confirm the individual job's training, registration and transaction deadlines. Compare this with a clerk's record-control pathway and ask whether the employer offers exposure to deal documentation, instead of assuming that the Series 7 example covers every investment-banking function.\n\nBoth paths need accurate records and a clear review trail. The client-facing role adds communication and sales responsibilities, while a clerk may spend more time tracing processing records. Some firms combine functions, and responsibilities change with seniority. Ask about performance standards, compliance support, supervision, privacy and what a successful first six months looks like. If switching from operations to sales, factor sponsorship and qualification into the timetable; if moving toward operations, ask how reconciliation and processing controls are taught.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Reconciliation",
+        "summary": "Compare identifiers and supporting records.",
+        "interviewQuestions": [
+          "Who reviews an exception?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Client communication",
+        "summary": "Explain verified information within assigned authority.",
+        "interviewQuestions": [
+          "Who approves customer communications?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Operations handoff",
+        "summary": "Preserve dates and open questions.",
+        "interviewQuestions": [
+          "Who can correct a record?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Instruction review",
+        "summary": "Document customer instructions and known gaps.",
+        "interviewQuestions": [
+          "How are instructions verified?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Processing deadlines",
+        "summary": "Ask about settlement cycles and overtime.",
+        "interviewQuestions": [
+          "What deadlines shape the shift?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "Sales expectations",
+        "summary": "Ask about leads and client ownership.",
+        "interviewQuestions": [
+          "How is the first year supported?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Registration scope",
+        "summary": "Check assigned clerical activities.",
+        "interviewQuestions": [
+          "Which functions require registration?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Compensation structure",
+        "summary": "Review draw, commissions and chargebacks.",
+        "interviewQuestions": [
+          "What is guaranteed during training?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews and authorizes this work?"
+    ],
+    "crossTrackNote": "Interest does not grant access to customer data or securities authority.",
+    "offlinePrintHint": "Bring these questions to an employer conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Review a securities exam table",
+    "summary": "Choose one track and spend five minutes on this invented exercise.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "FINRA Series 7 Content Outline table",
+        "href": "https://www.finra.org/registration-exams-ce/qualification-exams/series7",
+        "note": "Read the four Major Job Functions rows and TOTAL."
+      }
+    ],
+    "factSummary": "In invented training, supervisor Morgan Lee approves the note and assigned staff correct it. Exam item allocation does not describe a real trade or a representative’s schedule.",
+    "taskA": {
+      "title": "Track A · Prepare an operations note",
+      "instruction": "Report F1 and F2 and their combined number of exam items, then calculate that total as a percentage of all 125 items. Name Morgan Lee as recipient. Identify two additional records needed to reconcile a real transaction and explain why the exam table cannot establish that any trade settled."
+    },
+    "taskB": {
+      "title": "Track B · Prepare a representative note",
+      "instruction": "Report F3 and F4 item counts and the difference between them in items. Identify two facts needed before a real representative could address a specific customer order. Separate the supervisor who approves the note from the assigned person who corrects it. Explain why the item allocation cannot prove daily time allocation or authorize a recommendation."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Meet the common checks plus the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Cite FINRA Series 7, the Content Outline table, function rows and item units.",
+      "Common: Identify two missing real-world inputs and avoid claims about an actual trade.",
+      "Track A: Calculate the combined count and percentage of 125 and name Morgan Lee as recipient.",
+      "Track A: Explain why the table cannot establish settlement.",
+      "Track B: Calculate the count difference, separate approval from correction and state time-allocation and recommendation limits."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "FINRA's Series 7 Content Outline lists F1 as 9 exam items and F2 as 11, for 20 of 125 items, or 16%. I would send the training note to operations supervisor Morgan Lee. For a real reconciliation, I would need the execution confirmation and a clearing or settlement record. An exam blueprint does not document a trade, so it cannot establish whether any transaction settled.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "FINRA's Series 7 Content Outline lists F3 as 91 exam items and F4 as 14, a difference of 77 items. Before addressing a real order I would need the security and direction as well as the quantity in the customer's instruction. Morgan Lee approves the training note; assigned staff make corrections. Exam allocation does not prove a representative's daily time allocation or authorize a recommendation."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Brokerage Clerks",
+        "href": "/en/career/jobs/brokerage-clerks"
+      },
+      {
+        "label": "Securities Sales Agents",
+        "href": "/en/career/jobs/securities-commodities-and-financial-services-sales-agents"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which occupation has the higher national median?",
+      "answer": "The May 2025 median is $65,750 for brokerage clerks and $78,660 for the broad securities, commodities and financial services sales occupation. Individual offers and responsibilities vary."
+    },
+    {
+      "id": "2",
+      "question": "Do the distributions overlap?",
+      "answer": "Yes. The sales 10th percentile is $48,040, below the clerk 10th percentile of $50,260. Neither percentile describes a guaranteed starting wage, and the sales category includes several kinds of work."
+    },
+    {
+      "id": "3",
+      "question": "Are commissions, bonuses and overtime included?",
+      "answer": "OEWS includes commissions and certain production bonuses in straight-time employee wage measures, but excludes overtime, shift differentials and nonproduction bonuses. A particular compensation plan may differ; ask for its written terms."
+    },
+    {
+      "id": "4",
+      "question": "How should I compare offers and advancement?",
+      "answer": "Compare jobs in the same area with similar experience, hours and responsibility. Separate guaranteed base, conditional commission, draw repayment, bonuses and benefits. Ask whether advancement brings supervised exception ownership or deeper client responsibility instead of only copying fields or transferring calls. Routine work matters, but a title alone does not establish learning or compensation growth."
+    },
+    {
+      "id": "5",
+      "question": "What about training costs and early cash flow?",
+      "answer": "Add paid months times expected gross monthly pay by period, then subtract net tuition, required fees and borrowing costs. Compare benefits and taxes separately. Confirm sponsorship, paid training and the timing of any draw before making assumptions about the first years."
+    },
+    {
+      "id": "6",
+      "question": "Does every clerk need Series 7?",
+      "answer": "No title alone settles this. FINRA's clerical exception depends on actual functions, while Series 7 and SIE are tied to the General Securities Representative category. Ask the employer's compliance team and relevant regulator about assigned duties."
+    },
+    {
+      "id": "7",
+      "question": "Can AI replace either role in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A worker could use it on an approved public document; this example does not establish that any employer uses the product. A summary may invent order status or mix a customer instruction with an execution record. Verify records, protect private data and follow the firm's approval process; generated text does not authorize a trade, recommendation or correction."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET brokerage clerks",
+          "href": "https://www.onetonline.org/link/details/43-4011.00"
+        },
+        {
+          "label": "Brokerage clerk wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4011.00"
+        },
+        {
+          "label": "O*NET securities sales agents",
+          "href": "https://www.onetonline.org/link/details/41-3031.00"
+        },
+        {
+          "label": "Securities sales wages",
+          "href": "https://www.onetonline.org/link/localwages/41-3031.00"
+        },
+        {
+          "label": "BLS wage technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS Occupational Outlook Handbook: securities, commodities and financial services sales agents",
+          "href": "https://www.bls.gov/ooh/sales/securities-commodities-and-financial-services-sales-agents.htm"
+        }
+      ]
+    },
+    {
+      "id": "securities",
+      "title": "Trade lifecycle and registration",
+      "links": [
+        {
+          "label": "FINRA trade lifecycle",
+          "href": "https://syndication.finra.org/content/how-online-stock-trading-works-understanding-trade-lifecycle"
+        },
+        {
+          "label": "FINRA Rule 1230",
+          "href": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/1230"
+        },
+        {
+          "label": "FINRA Series 7",
+          "href": "https://www.finra.org/registration-exams-ce/qualification-exams/series7"
+        },
+        {
+          "label": "Texas registration",
+          "href": "https://www.ssb.texas.gov/securities-professionals/dealer-adviser-registration"
+        },
+        {
+          "label": "New York registration",
+          "href": "https://ag.ny.gov/resources/government-organizations/investments-registration-regulation/broker-dealer-and-securities"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}

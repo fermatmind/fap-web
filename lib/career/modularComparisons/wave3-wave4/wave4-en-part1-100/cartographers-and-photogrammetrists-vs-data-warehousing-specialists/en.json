@@ -1,0 +1,606 @@
+{
+  "pairId": "cartographers-and-photogrammetrists-vs-data-warehousing-specialists",
+  "locale": "en",
+  "title": "Cartographers vs. Data Warehousing Specialists: Map a Place or Build Reliable Data Flows?",
+  "shortTitle": "Cartographers vs. Data Warehousing Specialists",
+  "description": "Compare cartography and data warehousing through job tasks, wages, training and practical source-quality decisions.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A planning team receives two historical aerial-image records for different places. Each lists both an image acquisition date and a production date. A cartographer needs to understand what each image can support on a map. A data warehousing specialist needs to preserve the source and production dates as distinct fields so analysts do not mistake one for the other. The shared problem is data quality; the deliverables are different.\n\nCartographers and photogrammetrists prepare maps and spatial data, sometimes using imagery, survey information and geographic information systems. Data warehousing specialists design or support systems that bring data from sources into structures used for analysis. A cartographer may work with spatial databases and a warehouse may hold location data. The decision is where you want to spend more of your time: geographic meaning and communication, or the flow, structure and quality of reusable data.\n\nFermatMind ranks the occupational interest vectors as Holland CIR for cartographers and Holland CIE for data warehousing specialists. O*NET separately publishes CIR and CI as their interest codes. These patterns describe work interests, not competence or a license.\n",
+    "roleA": {
+      "badgeTitle": "Cartographer or photogrammetrist",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Cartographer, photogrammetrist, mapping specialist",
+      "keywords": "Map, imagery, location, audience"
+    },
+    "roleB": {
+      "badgeTitle": "Data warehousing specialist",
+      "riasecLabel": "Holland CIE",
+      "aliases": "Data warehouse specialist, warehouse analyst",
+      "keywords": "Data flow, transformation, quality, SQL"
+    },
+    "interviewBoundaryTitle": "Which output will you own?",
+    "interviewBoundaryQuestions": [
+      "Who checks a map source or warehouse transformation?",
+      "Does the assignment involve regulated surveying?"
+    ],
+    "riasecBoundaryNote": "FermatMind vector rankings and O*NET interest codes describe interests, not qualifications or authority."
+  },
+  "topology": {
+    "title": "Two dates, two decisions",
+    "summary": "A historical scene record can support a source-aware map note and a warehouse field definition.",
+    "ariaLabel": "Mapping and data warehouse handoff",
+    "leftZoneTitle": "Cartography",
+    "leftSteps": [
+      {
+        "title": "Locate",
+        "detail": "Identify the place and image acquisition date."
+      },
+      {
+        "title": "Assess",
+        "detail": "Ask about source quality and intended map use."
+      },
+      {
+        "title": "Communicate",
+        "detail": "Describe the source and its limits."
+      }
+    ],
+    "centerZoneTitle": "Shared records",
+    "upperBridge": {
+      "title": "Provenance",
+      "line1": "Keep acquisition and production dates distinct.",
+      "line2": "The records concern different places."
+    },
+    "lowerBridge": {
+      "title": "Unknowns",
+      "line1": "Current conditions and image quality are not supplied.",
+      "line2": "A paper note does not authorize publication or loading."
+    },
+    "rightZoneTitle": "Data warehousing",
+    "rightSteps": [
+      {
+        "title": "Identify",
+        "detail": "Preserve each scene entity ID."
+      },
+      {
+        "title": "Model",
+        "detail": "Define separate acquisition and production fields."
+      },
+      {
+        "title": "Validate",
+        "detail": "Ask the source owner about refresh and mapping."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work",
+    "summary": "A well-designed map has a reader and a purpose. Its colors, labels and projection influence what that reader can understand, while its source, date and uncertainty limit what can be concluded. A well-designed warehouse has users and an agreed meaning for its fields. Its loading and transformation choices influence whether reports remain comparable as source systems change. Both jobs involve technical judgment, communication and checking someone else's assumptions.",
+    "roleAColumn": "Cartographer or photogrammetrist",
+    "roleBColumn": "Data warehousing specialist",
+    "expandButtonLabel": "Show 3 more rows: work cost, entry and authority",
+    "collapseButtonLabel": "Hide 3 rows: work cost, entry and authority",
+    "rows": [
+      {
+        "id": "1",
+        "dimension": "Main output",
+        "roleA": "A map or spatial dataset with an intended use and documented source.",
+        "roleB": "A data structure, transformation or quality process supporting analytical users.",
+        "defaultVisible": true
+      },
+      {
+        "id": "2",
+        "dimension": "First question",
+        "roleA": "What place, scale, date, coordinate reference and accuracy does the map require?",
+        "roleB": "What does each field mean, where does it come from and how will it be refreshed?",
+        "defaultVisible": true
+      },
+      {
+        "id": "3",
+        "dimension": "Tools",
+        "roleA": "GIS and mapping software, aerial imagery, source metadata and sometimes photogrammetric tools.",
+        "roleB": "SQL, warehouse databases, transformation tools, data models and quality checks.",
+        "defaultVisible": true
+      },
+      {
+        "id": "4",
+        "dimension": "Quality check",
+        "roleA": "Compare source suitability, spatial reference, presentation and known uncertainty with the requested use.",
+        "roleB": "Check source-to-target mapping, data types, missing values, refresh and reconciliation against agreed rules.",
+        "defaultVisible": true
+      },
+      {
+        "id": "5",
+        "dimension": "People",
+        "roleA": "Map users, surveyors, imagery providers, planners and other geographic-data specialists.",
+        "roleB": "Analysts, data engineers, source-system owners, security staff and business users.",
+        "defaultVisible": true
+      },
+      {
+        "id": "6",
+        "dimension": "Environment and work cost",
+        "roleA": "Map production is often office-based, with some travel or fieldwork; source conflicts and revisions can extend a project.",
+        "roleB": "Database work is often computer-based; failed feeds or changed definitions can require repeated checking and coordination, with on-call duties depending on the job.",
+        "defaultVisible": false
+      },
+      {
+        "id": "7",
+        "dimension": "Entry",
+        "roleA": "Compare geography, GIS, mapping or related study and examples of maps with source notes.",
+        "roleB": "Compare computing, database or related study and examples of documented data transformation.",
+        "defaultVisible": false
+      },
+      {
+        "id": "8",
+        "dimension": "Authority",
+        "roleA": "Some surveying and photogrammetric activities are regulated by state and task.",
+        "roleB": "A database job title does not grant authority to certify a survey or publish private data.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two places, four dates",
+    "summary": "USGS EarthExplorer publishes scene metadata for a Grove City, Illinois, southwest-quadrant image and a Saint Paul West, Minnesota, northwest-quadrant image. The Grove City record lists acquisition and primary source dates of March 26, 1999 and production on April 4, 2001. The Saint Paul West record lists April 17, 1991 for acquisition and primary source and June 29, 1994 for production. These are different places, not competing versions of the same scene.",
+    "triggerLabel": "Case: ",
+    "triggerBody": "The record names an acquisition date and a separate production date. A later product-production date should not be silently substituted for the date the source image was acquired. Neither date alone establishes present ground conditions or map accuracy. The public metadata gives useful identifiers and source context, but a real project needs its actual purpose, source files and quality information before selecting imagery.",
+    "triggerCaveat": "Neither historical record establishes present conditions or map accuracy.",
+    "rows": [
+      {
+        "stage": "Map note",
+        "roleLabel": "Cartographer",
+        "tone": "roleA",
+        "verifiedFacts": "The scenes have distinct places and acquisition and production dates.",
+        "openGaps": "Intended use, actual imagery and quality information are missing.",
+        "actionAndApproval": "Identify each map and request source suitability evidence."
+      },
+      {
+        "stage": "Data sketch",
+        "roleLabel": "Data warehousing specialist",
+        "tone": "roleB",
+        "verifiedFacts": "Each scene has an entity ID and distinct date fields.",
+        "openGaps": "Source-to-target rules and a refresh schedule are missing.",
+        "actionAndApproval": "Propose separate fields and ask the source owner about updates."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Review the paper handoff",
+    "recoveryAcceptanceCriteria": "A cartographer can identify the place and acquisition date, then ask for the coordinate reference, quality documentation and intended map use. A warehouse specialist can retain entity ID, acquisition date and production date in separate fields, document their definitions and ask how incoming records will be matched and updated. Both can flag missing information. Neither a paper note nor a schema sketch authorizes publication or loading into a real system.",
+    "defenseLayerNote": "The record names an acquisition date and a separate production date. A later product-production date should not be silently substituted for the date the source image was acquired. Neither date alone establishes present ground conditions or map accuracy. The public metadata gives useful identifiers and source context, but a real project needs its actual purpose, source files and quality information before selecting imagery."
+  },
+  "payAndCerts": {
+    "title": "Pay, education and regulated work",
+    "summary": "Compare wage scopes, learning costs and actual state surveying activities.",
+    "salaryHeading": "US national wages",
+    "salaryBody": "May 2025 OEWS national annual wages at the 10th, 25th, median, 75th and 90th percentiles are $53,740, $65,670, $81,390, $101,960 and $126,950 for cartographers and photogrammetrists. O*NET presents data warehousing specialist wages using the broader database architects occupational group: $86,240, $109,370, $139,500, $169,290 and $204,000 at those points. The cartographer 90th percentile exceeds the database-architect 25th percentile, even though the latter median is higher. The warehouse figures are not a warehouse-specialist-only wage survey.\n\nOEWS measures employee wages and does not include self-employed earnings, overtime, shift differentials or nonproduction bonuses; it includes certain production bonuses and commissions. Geographic area, industry, experience and the actual duties of a role can change an offer. Ask whether the role includes on-call coverage, field travel, overtime, equipment, benefits or a bonus. National distributions do not predict the compensation of a specific entry-level worker. An actual mapping or warehouse offer may quote salary or hourly base, plus employer-specific benefits and any bonus or premium. Ask which parts are guaranteed and whether travel or on-call hours are paid; the OEWS distribution does not supply those terms.\n\nCompare the first five years by adding expected gross paid earnings and subtracting tuition after grants, required fees and borrowing costs. List living costs and taxes separately. A paid GIS internship, a degree with substantial tuition, and a database training program completed while working each have a different cash-flow profile. Run a scenario with a delayed first job and another with fewer paid hours; do not assume either national median applies immediately after training. For illustration, five paid years at $50,000 with $4,000 net tuition gives $246,000 gross wages less tuition; one unpaid study year followed by four paid years at $65,000 with $15,000 net tuition gives $245,000 on that limited basis. These invented scenarios exclude taxes, living expenses, borrowing, wage changes and benefits; they are not after-tax income or predicted outcomes. For two offers in the same city at the same experience level, convert an hourly base using the guaranteed weekly hours and paid weeks: for example, $30 × 40 × 52 is $62,400 in base pay before taxes. Compare it with the other offer’s guaranteed annual base; list any variable bonus, on-call premium and benefits separately, and use the actual written terms.",
+    "certs": [
+      {
+        "name": "Training and portfolio",
+        "officialScope": "BLS describes bachelor's-level preparation as typical for cartographers and photogrammetrists, often in cartography, geography, geomatics or surveying. A portfolio can show how you chose a source, documented its date and reference system, and communicated uncertainty to the map's audience. It cannot establish that a particular map meets a client's accuracy standard. Ask employers which software, field work, image processing and review practices the position actually uses. A warehouse role may draw on computing, database design, SQL and experience integrating data. Look at real postings for the level of experience and tools expected: warehouse design, extraction and transformation, testing, user support or production operations may be divided among different people. A useful paper portfolio can describe a small source-to-target mapping and checks for missing fields. It is not proof that an actual production system is secure, accurate or available.",
+        "workplaceBoundary": "A portfolio does not certify an operational map or database.",
+        "verificationTips": "Ask about degree, experience, paid training and actual responsibilities.",
+        "officialLinks": [
+          {
+            "label": "BLS cartographers",
+            "href": "https://www.bls.gov/ooh/architecture-and-engineering/cartographers-and-photogrammetrists.htm"
+          },
+          {
+            "label": "O*NET warehouse tasks",
+            "href": "https://www.onetonline.org/link/details/15-1243.01"
+          }
+        ]
+      },
+      {
+        "name": "California and Washington surveying",
+        "officialScope": "California Professional Land Surveyors’ Act section 8775 restricts use of the titles photogrammetrist and photogrammetric surveyor, including abbreviations, to a registered civil engineer, licensed land surveyor or licensed photogrammetric surveyor. Section 8775.1 sets conditions for field surveys and certification of topographic maps delineating property corners or boundaries. Washington RCW 18.43.020 defines regulated land surveying; check the actual activity and credential with the state board.",
+        "workplaceBoundary": "General mapmaking and database work are not automatically regulated surveying.",
+        "verificationTips": "Describe the planned service, title and certification to the state board.",
+        "officialLinks": [
+          {
+            "label": "California Professional Land Surveyors’ Act",
+            "href": "https://www.bpelsg.ca.gov/laws/pls_act.pdf#page=26"
+          },
+          {
+            "label": "California consumer guide",
+            "href": "https://www.bpelsg.ca.gov/pubs/consumer_guide.pdf#page=12"
+          },
+          {
+            "label": "Washington surveying definition",
+            "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=18.43.020"
+          },
+          {
+            "label": "Washington licensing board",
+            "href": "https://brpels.wa.gov/licensing/land-surveying/professional-land-surveyor-license"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify the job",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Output",
+        "question": "Who reviews the map or transformation?"
+      },
+      {
+        "label": "Authority",
+        "question": "Does the work include regulated surveying or boundary certification?"
+      },
+      {
+        "label": "Data",
+        "question": "Who defines source fields, quality and permissions?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio",
+    "title": "Build a source-cited portfolio",
+    "summary": "Choose a track and retain links, dates and assumptions with each deliverable. The work uses public information and simulations. It does not authorize a field survey, production database access or publication of a map.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Cartography",
+        "badge": "Map",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET cartographer task list. Choose a simulated audience and map purpose. Create a source checklist with acquisition date, coordinate reference, intended use and a question about accuracy; identify which facts remain unknown."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the USGS Geodata PDF, Digital Data Formats section. Write a one-page note about why a transfer includes spatial data, attributes, georeferencing and metadata. List questions about source dates and intended use before displaying any historical image."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read California’s Professional Land Surveyors’ Act sections 8775 and 8775.1. Create a one-page map-project routing sheet with the proposed public title, any field-survey work and whether property boundaries appear. Mark the credentials and certification questions to escalate; the completed sheet cites both sections and does not claim that every map requires a license."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Using the USGS Geodata PDF Digital Data Formats section and the two public EarthExplorer metadata records, make a paper map-source card for each place. Each card identifies place, acquisition and production date, two missing quality or reference inputs, intended audience and a clear historical-data limitation. Check that no unsupported current condition is presented."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Data warehousing",
+        "badge": "Warehouse",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET warehousing tasks. Sketch a paper source-to-target mapping for a simulated catalog with source date and production date. Define each field and state where its value would come from; do not connect to a real system."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the USGS Geodata PDF, Digital Data Formats section. Sketch a transfer inventory containing attributes, georeferencing and metadata. Write a check for a missing field definition and a question for the source owner before a real load."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the USGS Water API migration guide peak-data field mapping to create a source-to-target mapping for two fields. For each, write the source name, proposed target name, data type, owner question and a check for a missing value. Add a revision note explaining that your paper mapping is not the USGS production schema."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Using the two USGS EarthExplorer records, create a two-row paper warehouse quality report with entity ID, acquisition date and production date. Add one test for a missing ID, one for swapped date meanings, a pass/fail column and an escalation recipient. Verify both rows against the public records and state that the report is not a production load."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare working conditions",
+    "summary": "A mapping assignment may begin with a request from a planner, utility or other user. The cartographer identifies the intended audience, gathers source data, checks dates and coordinate information, and decides how to communicate the geographic result. Reviewing a map may reveal missing labels, a misleading classification or source material unsuitable for the requested purpose. Some positions include field collection or imagery work; others are primarily office based. Ask the employer which tasks and travel the role includes.\n\nA warehouse assignment may start when an analyst needs information from several systems. The specialist identifies source fields, agrees on definitions, designs or updates a data model and checks whether the loaded data match expectations. A changed source field, late feed or duplicate record can affect downstream reports. A team may separate data architecture, engineering, security and warehouse operations, so ask who owns each stage and what support is available when a load fails.\n\nThe overlap can make a transition possible. A cartographer moving toward warehousing can use experience with spatial attributes and metadata, then practice SQL, source-to-target mappings and quality checks. A warehouse specialist moving toward cartography can bring data modeling and documentation habits, then learn projection, spatial reference, geographic accuracy and visual communication. Neither move is automatic: ask a prospective employer which gaps matter for the actual role and what supervised training is provided.",
+    "skillsHeading": "Skills",
+    "skillsOptions": [
+      {
+        "id": "a",
+        "track": "roleA",
+        "label": "Map audience",
+        "summary": "Describe a place and source limits.",
+        "interviewQuestions": [
+          "Who tests the map with readers?"
+        ]
+      },
+      {
+        "id": "b",
+        "track": "roleB",
+        "label": "Field definitions",
+        "summary": "Separate acquisition and production dates.",
+        "interviewQuestions": [
+          "Who owns the source definitions?"
+        ]
+      },
+      {
+        "id": "c",
+        "track": "roleA",
+        "label": "Spatial context",
+        "summary": "Check location, reference and quality.",
+        "interviewQuestions": [
+          "How are mismatched layers handled?"
+        ]
+      },
+      {
+        "id": "d",
+        "track": "roleB",
+        "label": "Data quality",
+        "summary": "Trace a field from source to target.",
+        "interviewQuestions": [
+          "Who reviews transformations?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions",
+    "conditionsOptions": [
+      {
+        "id": "e",
+        "track": "roleA",
+        "label": "Revision",
+        "summary": "Ask how map design is reviewed.",
+        "interviewQuestions": [
+          "How many review cycles are typical?"
+        ]
+      },
+      {
+        "id": "f",
+        "track": "roleB",
+        "label": "On-call work",
+        "summary": "Ask how broken feeds are handled.",
+        "interviewQuestions": [
+          "Is on-call time paid?"
+        ]
+      },
+      {
+        "id": "g",
+        "track": "roleA",
+        "label": "Regulated work",
+        "summary": "Ask about surveys and boundaries.",
+        "interviewQuestions": [
+          "Who signs regulated work?"
+        ]
+      },
+      {
+        "id": "h",
+        "track": "roleB",
+        "label": "Access",
+        "summary": "Ask about permissions and sensitive data.",
+        "interviewQuestions": [
+          "Who approves production access?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who checks source quality and approves the final work?"
+    ],
+    "crossTrackNote": "A historical record or paper model does not authorize an operational map or load.",
+    "offlinePrintHint": "Bring these questions to a hiring team."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a historical catalog handoff",
+    "summary": "Read the two USGS scene records and your occupation’s O*NET tasks; choose one paper track.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Context: ",
+    "publicLinks": [
+      {
+        "label": "Grove City USGS record",
+        "href": "https://earthexplorer.usgs.gov/metadata/1131/DI00000001136600/",
+        "note": "Historical scene metadata."
+      },
+      {
+        "label": "Saint Paul West USGS record",
+        "href": "https://earthexplorer.usgs.gov/scene/metadata/full/5e83a021c2655d64/DI00000000030627/",
+        "note": "A different historical place."
+      },
+      {
+        "label": "Cartographer tasks",
+        "href": "https://www.onetonline.org/link/details/17-1021.00",
+        "note": "Track A."
+      },
+      {
+        "label": "Warehousing tasks",
+        "href": "https://www.onetonline.org/link/details/15-1243.01",
+        "note": "Track B."
+      }
+    ],
+    "factSummary": "A simulated team wants a paper note about documenting these historical records. Actual imagery, intended map purpose, quality reports and warehouse refresh schedule are not supplied. Lead Morgan Lee approves paper notes; each assigned writer corrects their own note. No operational load, map publication or access to a real system is authorized.",
+    "taskA": {
+      "title": "Track A · Map note",
+      "instruction": "Address Lee as a cartographer. Identify each map name, acquisition date and production date from the records. Explain why acquisition and production dates should remain distinct, cite one O*NET cartography task, and name two missing pieces of evidence needed before using either image in a present-day map. Explain why the dates alone do not establish current ground conditions or accuracy."
+    },
+    "taskB": {
+      "title": "Track B · Warehouse note",
+      "instruction": "Address Lee as a data warehousing specialist. Identify each entity ID, acquisition date and production date from the records. Propose separately named fields for entity ID, acquisition date and production date, explain why dates must not be silently merged, and cite one O*NET warehousing task. Name two missing operational inputs before building a real load. Distinguish Lee's paper approval from the writer's correction and explain why a paper schema does not prove an operational warehouse is correct."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Common and track-specific checks",
+    "rubricPassRule": "Meet common checks and the checks for your chosen track.",
+    "rubricItems": [
+      "Common: Cite both USGS records and your O*NET task; distinguish both acquisition and production dates, name two missing inputs, address Lee and escalate gaps.",
+      "Common: Lee approves the paper note and each writer corrects their own; no operational publication or load is authorized.",
+      "Track A: Identify both map names and state current-ground and accuracy limits.",
+      "Track B: Identify both entity IDs, propose three separate named fields and explain the operational-system limit."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "To Morgan Lee: USGS lists Grove City acquisition March 26, 1999 and production April 4, 2001; Saint Paul West acquisition April 17, 1991 and production June 29, 1994. Acquisition and production are separate dates, not interchangeable fields. O*NET lists compiling aerial photos and other map sources. Before a present-day map I need a quality report and evidence of current ground conditions. Dates alone establish neither present conditions nor accuracy; escalate missing or conflicting facts to Lee. No map publication is approved. Lee approves the paper note; the writer corrects it. No real map publication or operational data load is authorized.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "To Morgan Lee: USGS record DI00000001136600 lists acquisition 1999/03/26 and production 2001/04/04; DI00000000030627 lists acquisition 1991/04/17 and production 1994/06/29. Keep entity_id, acquisition_date and production_date as separate fields, since the two dates describe different events. O*NET lists developing warehouse sourcing and loading process models. A real load needs a refresh schedule and approved source-to-target mapping. Lee approves this paper note; the writer corrects it. A sketch does not establish warehouse correctness. Escalate missing or conflicting evidence to Lee. No real map publication or operational data load is authorized."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the resource that fits your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Holland career interest test",
+        "description": "Explore activities that interest you.",
+        "purposeHint": "Explore activities that interest you.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career planning test",
+        "description": "Explore your work style preferences.",
+        "purposeHint": "Explore your work style preferences.",
+        "ctaLabel": "Open",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Choose another pair of careers.",
+        "purposeHint": "Choose another pair of careers.",
+        "ctaLabel": "Open",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Next step",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Career interest worksheet",
+        "description": "Record your research and interview questions.",
+        "purposeHint": "Record your research and interview questions.",
+        "ctaLabel": "Open",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Individual profiles",
+    "profileLinks": [
+      {
+        "label": "Cartographers",
+        "href": "/en/career/jobs/cartographers-and-photogrammetrists"
+      },
+      {
+        "label": "Data Warehousing Specialists",
+        "href": "/en/career/jobs/data-warehousing-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "1",
+      "question": "Which group has the higher national median?",
+      "answer": "May 2025 OEWS reports $81,390 for cartographers and photogrammetrists and $139,500 for database architects, the broader group O*NET uses for warehouse-specialist wages. The $58,110 difference is not a prediction of an individual warehouse specialist's offer."
+    },
+    {
+      "id": "2",
+      "question": "Can their pay distributions overlap?",
+      "answer": "Yes. The cartographer 90th percentile of $126,950 exceeds the database-architect 25th percentile of $109,370. These are separate national employee distributions; the comparison does not establish the pay of a particular job or a guaranteed progression."
+    },
+    {
+      "id": "3",
+      "question": "Do these figures include overtime and self-employment?",
+      "answer": "OEWS excludes self-employed earnings, overtime, shift differentials and nonproduction bonuses. It includes certain production bonuses and commissions. Ask how the actual offer handles on-call work, travel, benefits and any additional compensation."
+    },
+    {
+      "id": "4",
+      "question": "How do I compare two offers?",
+      "answer": "For two offers in the same city and at the same experience level, compare guaranteed hourly or annual base pay, paid hours, overtime or on-call rules, benefits, training and any bonus separately. Convert hourly base to an annual figure using the actual guaranteed weekly hours and paid weeks; do not treat a variable bonus as guaranteed. Ask how the employer grades map review, spatial data quality, warehouse modeling or production ownership and how it evaluates raises. Request a sample assignment: if the role only repeats mechanical data entry or label changes, ask whether a documented path gives you supervised work on source selection, quality checks, transformations or user-facing delivery. Compare the written duties, mentorship and promotion criteria; salary percentiles do not promise a raise."
+    },
+    {
+      "id": "5",
+      "question": "Which field needs more education?",
+      "answer": "Requirements vary by vacancy. Cartography often calls for a bachelor's in a relevant geographic field; warehousing postings may ask for computing or database preparation and experience. Compare actual job descriptions and program costs rather than assuming the same entry route for all employers."
+    },
+    {
+      "id": "6",
+      "question": "Does a cartographer always need a surveying license?",
+      "answer": "No universal answer follows from the title. California and Washington regulate specific surveying work and credentials; verify the actual activity and current state requirements before accepting work involving boundaries or professional certification."
+    },
+    {
+      "id": "7",
+      "question": "Can I work with location data in a warehouse?",
+      "answer": "Yes, a warehouse can hold location-related information, subject to its design and permissions. Working with geographic fields does not by itself establish the accuracy, coordinate reference or permitted use of the source data. Ask the data owner for those details."
+    },
+    {
+      "id": "8",
+      "question": "What can AI change in 2026?",
+      "answer": "In 2026, Copilot in Word can summarize an electronic document and answer questions about it when the subscription and organization settings allow. A worker could use it on an approved public document; this example does not establish that an employer uses the product. AI tools can suggest SQL, documentation or map labels, but may invent a field, use the wrong coordinate reference or expose restricted data. A responsible worker checks source definitions, tests proposed transformations, follows access rules and has a qualified person review any regulated survey work. Generated output is not evidence that a map or warehouse is correct."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "official",
+      "title": "Official occupational, geographic and state sources",
+      "links": [
+        {
+          "label": "Cartographer tasks",
+          "href": "https://www.onetonline.org/link/details/17-1021.00"
+        },
+        {
+          "label": "Warehouse tasks",
+          "href": "https://www.onetonline.org/link/details/15-1243.01"
+        },
+        {
+          "label": "Cartographer wages",
+          "href": "https://www.onetonline.org/link/localwages/17-1021.00"
+        },
+        {
+          "label": "Broader database architect wages",
+          "href": "https://www.onetonline.org/link/localwages/15-1243.01"
+        },
+        {
+          "label": "BLS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "USGS Grove City scene",
+          "href": "https://earthexplorer.usgs.gov/metadata/1131/DI00000001136600/"
+        },
+        {
+          "label": "USGS Saint Paul West scene",
+          "href": "https://earthexplorer.usgs.gov/scene/metadata/full/5e83a021c2655d64/DI00000000030627/"
+        },
+        {
+          "label": "USGS Geodata",
+          "href": "https://pubs.usgs.gov/gip/geodata/geodata.pdf"
+        },
+        {
+          "label": "USGS water API migration",
+          "href": "https://api.waterdata.usgs.gov/docs/ogcapi/migration/"
+        },
+        {
+          "label": "California surveying law",
+          "href": "https://www.bpelsg.ca.gov/laws/pls_act.pdf#page=26"
+        },
+        {
+          "label": "California board consumer guide",
+          "href": "https://www.bpelsg.ca.gov/pubs/consumer_guide.pdf#page=12"
+        },
+        {
+          "label": "Washington surveying definition",
+          "href": "https://app.leg.wa.gov/rcw/default.aspx?cite=18.43.020"
+        },
+        {
+          "label": "Washington board license",
+          "href": "https://brpels.wa.gov/licensing/land-surveying/professional-land-surveyor-license"
+        }
+      ]
+    },
+    {
+      "id": "documentation-software",
+      "title": "Documentation software example",
+      "links": [
+        {
+          "label": "Microsoft Copilot in Word document questions",
+          "href": "https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document"
+        }
+      ]
+    }
+  ]
+}
