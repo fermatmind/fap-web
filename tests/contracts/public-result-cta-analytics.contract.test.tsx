@@ -122,6 +122,21 @@ describe("Seven Sins Big Five CTA visibility", () => {
       page_referrer: "",
     });
   });
+  it("records switched display language while retaining the actual quiz entry", async () => {
+    window.history.replaceState({}, "", "/en/tests/explore/seven-sins-virtues-test/take");
+    grantAnalyticsConsent();
+    const gtag = vi.fn();
+    vi.stubGlobal("gtag", gtag);
+    const { trackSevenSinsBigFiveView } = await import("@/lib/tracking/publicResultCta");
+    expect(trackSevenSinsBigFiveView("zh-TW")).toBe(true);
+    expect(gtag).toHaveBeenCalledWith("event", "seven_sins_big_five_cta_view", {
+      locale: "zh-TW",
+      target_action: "questionnaire_result_bigfive",
+      page_location: "https://fermatmind.com/en/tests/explore/seven-sins-virtues-test",
+      page_referrer: "",
+    });
+  });
+
   it("counts one visible view per result and keeps the existing click event", async () => {
     window.history.replaceState({}, "", "/en/tests/explore/seven-sins-virtues-test/take");
     const gtag = vi.fn();

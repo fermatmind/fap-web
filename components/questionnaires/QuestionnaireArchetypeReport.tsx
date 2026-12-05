@@ -1,5 +1,8 @@
 import { archetypeCardVariant, wave3bArchetypeVariant } from "@/lib/questionnaires/archetypeResultCard";
 import { archetypeResultCopy } from "@/lib/questionnaires/archetypeResultShare";
+import { UnifiedQuizResult, unifiedResultEnabled } from "./UnifiedQuizResult";
+import { chiikawaCard } from "@/lib/questionnaires/unifiedCard/adapters";
+import { recordEntertainmentActivity } from "@/lib/entertainment/activity";
 import { ArchetypeHonorCard } from "./ArchetypeHonorCard";
 import { Wave3bArchetypeHonorCard } from "./Wave3bArchetypeHonorCard";
 import { getArchiveExperience } from "@/lib/entertainment/archiveExperience";
@@ -79,7 +82,10 @@ export function QuestionnaireArchetypeReport({ quiz, result, locale, answers, on
       </section>}
     </details>;
   return <div className={styles.profileReadings} data-profile-category={quiz.category} data-choice-chart-placement={placement}>
-    {honor && <HonorCard quiz={quiz} result={result} profiles={matched} locale={displayLocale} copy={portraitCopy} onRetake={onRetake} />}
+    {honor && (chiikawa && unifiedResultEnabled
+      ? <UnifiedQuizResult card={chiikawaCard(quiz,result,matched,displayLocale,locale,portraitCopy)} onRetake={onRetake}
+          onShare={method => recordEntertainmentActivity(quiz.slug, quiz.version, displayLocale, "share", "single", method)} />
+      : <HonorCard quiz={quiz} result={result} profiles={matched} locale={displayLocale} copy={portraitCopy} onRetake={onRetake} />)}
     {quiz.slug === "moon-phase" && <MoonPhaseReveal quiz={quiz} result={result} locale={locale} answers={answers} traditionalCopy={localized ? displayText : undefined} />}
     {quiz.slug === "bleach" && <BleachReveal quiz={quiz} result={result} locale={locale} displayLocale={displayLocale} copy={portraitCopy} answers={answers} />}
     {quiz.slug === "space-marine-chapter" && <SpaceMarineChapterReveal quiz={quiz} result={result} locale={locale} answers={answers} />}

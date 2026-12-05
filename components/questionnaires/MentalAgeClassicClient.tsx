@@ -11,6 +11,8 @@ import { LANGUAGE_MENU_LABELS, LANGUAGE_MENU_ORDER, type DisplayLocale, type Loc
 import { loadTraditionalAssessmentText } from "@/lib/tests/traditionalAssessmentDisplay";
 import { isMentalAgeConfigurationValid, mentalAgeComparison, mentalAgeExtraScreens, mentalAgeStyle, parseActualAge, scoreMentalAgeQuestionnaire, type MentalAgeResult } from "@/lib/questionnaires/mentalAge";
 import { QuestionnaireTakeOptions } from "./QuestionnaireTakeOptions";
+import { UnifiedQuizResult, unifiedResultEnabled } from "./UnifiedQuizResult";
+import { mentalAgeCard } from "@/lib/questionnaires/unifiedCard/adapters";
 import { Wave2aHonorCard } from "./Wave2aHonorCard";
 import { ResultCoreBridge } from "./ResultCoreBridge";
 import { ageHonorCopy } from "@/lib/questionnaires/wave2aResult";
@@ -50,10 +52,11 @@ export function MentalAgeClassicResult({quiz,result,answers,locale,actualAge=nul
  const resolvedLocale = presentation?.locale ?? questionnaireDisplayLocale(locale, context.traditional);
  const card = ageHonorCopy(resolvedLocale, playfulAge, comparison.gap);
  return <div className="space-y-6" data-mental-age-report>
-  <Wave2aHonorCard slug="mental-age" locale={resolvedLocale} onRetake={onRetake} readingId={String(style.min)}
+  {unifiedResultEnabled ? <UnifiedQuizResult card={mentalAgeCard(resolvedLocale,playfulAge,displayText(style.title[locale]))} onRetake={onRetake}
+    onShare={method => recordEntertainmentActivity(quiz.slug, quiz.version, questionnaireSourceLocale(presentation?.activityLocale ?? resolvedLocale), "share", "single", method)} /> : <Wave2aHonorCard slug="mental-age" locale={resolvedLocale} onRetake={onRetake} readingId={String(style.min)}
     matches={[{ id: String(style.min), name: card.name }]}
     onShare={method => recordEntertainmentActivity(quiz.slug, quiz.version, questionnaireSourceLocale(presentation?.activityLocale ?? resolvedLocale), "share", "single", method)}
-    age={{ value: playfulAge, unit: card.unit, label: card.reading, contrast: card.contrast, share: card.share }} />
+    age={{ value: playfulAge, unit: card.unit, label: card.reading, contrast: card.contrast, share: card.share }} />}
   <section className="rounded-xl border p-5">
    <h3 className="text-xl font-semibold" data-mental-age-style>{displayText(style.title[locale])}</h3><p className="mt-3 leading-7">{displayText(style.reading[locale])}</p>
    <p className="mt-5 text-sm leading-7">{zh?displayText("年龄和风格仅是本游戏的偏好标签，不衡量智力、成熟度或发展水平。"):"The age and style are labels for this game’s preferences, not measures of IQ, maturity or development."}</p>

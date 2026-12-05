@@ -49,9 +49,9 @@ export function trackSevenSinsBigFiveView(locale: DisplayLocale): boolean {
   if (typeof window === "undefined" || !hasAnalyticsConsent() ||
       !shouldAllowBrowserAnalyticsRuntime({ analyticsEnabled: ANALYTICS_ENABLED }).allowed) return false;
 
-  const path = `/${locale}/tests/explore/seven-sins-virtues-test`;
-  const takePath = new RegExp(`^/${locale}/tests/(?:explore|play)/seven-sins-virtues-test/take/?$`);
-  if (!takePath.test(window.location.pathname) || shouldHardStopPublicAnalyticsForUrl(path)) return false;
+  const source = /^\/(en|zh|zh-TW)\/tests\/(?:explore|play)\/seven-sins-virtues-test\/take\/?$/.exec(window.location.pathname);
+  if (!source || shouldHardStopPublicAnalyticsForUrl(window.location.href)) return false;
+  const path = `/${source[1]}/tests/explore/seven-sins-virtues-test`;
 
   const gtag = (window as Window & { gtag?: (...args: unknown[]) => void }).gtag;
   if (typeof gtag !== "function") return false;

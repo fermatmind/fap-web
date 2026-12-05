@@ -7,6 +7,8 @@ import { DISPLAY_LOCALES, LANGUAGE_MENU_LABELS, type DisplayLocale } from "@/lib
 import {
   gta6LandingPath, gta6Name, gta6Portrait, gta6Profiles, gta6ResultPath, gta6TakePath, type Gta6Profile,
 } from "@/lib/questionnaires/gta6CharacterQuiz";
+import { UnifiedQuizResult, unifiedResultEnabled } from "./UnifiedQuizResult";
+import { gta6Card } from "@/lib/questionnaires/unifiedCard/adapters";
 import { Wave2aHonorCard } from "./Wave2aHonorCard";
 import { ResultCoreBridge } from "./ResultCoreBridge";
 import { Gta6ResultReading } from "./Gta6ResultReading";
@@ -57,9 +59,9 @@ export function Gta6Result({ locale, profile, secondary, invite, reasons, onRest
       <article className={styles.resultLayout}>
         {onRestart ? <div className={styles.personalHonor}>
           <h1 ref={heading} tabIndex={-1} className="sr-only">{profile.name}</h1>
-          <Wave2aHonorCard slug="gta-6-character-quiz" locale={locale} matches={[{ id: profile.id, name: profile.name }]}
+          {unifiedResultEnabled ? <UnifiedQuizResult card={gta6Card(locale,profile,secondary)} onRetake={onRestart} /> : <Wave2aHonorCard slug="gta-6-character-quiz" locale={locale} matches={[{ id: profile.id, name: profile.name }]}
             portraitPath={gta6Portrait(profile.id)} qrUrl={`https://fermatmind.com${gta6TakePath(locale, profile.id)}`} runnerUp={secondary?.name} onRetake={onRestart}
-            credit={locale === "zh-TW" ? "人物圖｜Rockstar Games" : zh ? "人物图｜Rockstar Games" : "Artwork · Rockstar Games"} />
+            credit={locale === "zh-TW" ? "人物圖｜Rockstar Games" : zh ? "人物图｜Rockstar Games" : "Artwork · Rockstar Games"} />}
         </div> : <header className={styles.resultHero}>
           <Image unoptimized priority className={styles.resultPortrait} src={gta6Portrait(profile.id)} alt={profile.name} width={740} height={500} />
           <div className={styles.resultHeroCopy}>

@@ -10,21 +10,23 @@ import styles from "./SevenSinsOverview.module.css";
 export function SevenSinsBigFiveCta({ locale }: { locale: DisplayLocale }) {
   const href = `/${locale}/tests/big-five-personality-test-ocean-model`;
   const link = useRef<HTMLAnchorElement>(null);
-  const reported = useRef(false);
+  const reported = useRef(new Set<DisplayLocale>());
 
   useEffect(() => {
     const element = link.current;
-    if (!element || reported.current) return;
+    if (!element || reported.current.has(locale)) return;
     let frame = 0;
     const checkVisibility = () => {
       cancelAnimationFrame(frame);
       frame = requestAnimationFrame(() => {
-        if (reported.current || document.visibilityState !== "visible") return;
+        if (reported.current.has(locale) || document.visibilityState !== "visible") return;
         const { top, bottom, left, right } = element.getBoundingClientRect();
         if (top < 0 || bottom > window.innerHeight || left < 0 || right > window.innerWidth) return;
         const hit = document.elementFromPoint((left + right) / 2, (top + bottom) / 2);
-        if (element.contains(hit)) reported.current = trackSevenSinsBigFiveView(locale);
-        if (reported.current) stop();
+        if (element.contains(hit) && trackSevenSinsBigFiveView(locale)) {
+          reported.current.add(locale);
+          stop();
+        }
       });
     };
     function stop() {
