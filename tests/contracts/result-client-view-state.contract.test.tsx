@@ -62,7 +62,7 @@ function cloneFixture<T>(fixture: T): T {
 const hoisted = vi.hoisted(() => ({
   fetchAttemptReportAccess: vi.fn(),
   fetchAttemptReportPdfWithMeta: vi.fn(),
-  downloadResultPdf: vi.fn(),
+  downloadReportImageA4: vi.fn(),
   fetchAttemptInviteUnlockProgress: vi.fn(),
   fetchAttemptReport: vi.fn(),
   fetchAttemptResult: vi.fn(),
@@ -242,8 +242,8 @@ vi.mock("@/lib/api/v0_3", () => ({
   shouldLinkAnonAttemptsOnLoginSuccess: hoisted.shouldLinkAnonAttemptsOnLoginSuccess,
 }));
 
-vi.mock("@/lib/result-export/download", () => ({
-  downloadResultPdf: hoisted.downloadResultPdf,
+vi.mock("@/lib/result-export/reportImageA4", () => ({
+  downloadReportImageA4: hoisted.downloadReportImageA4,
 }));
 
 function createAccessProjection(overrides: Partial<Record<string, unknown>> = {}) {
@@ -1665,7 +1665,7 @@ describe("ResultClient view-state contract", () => {
     { route: "zh-TW", supported: false, traditional: false },
     { route: "zh", supported: true, traditional: false },
     { route: "en", supported: true, traditional: false },
-  ])("requests the localized IQ artifact only on $route when supported=$supported", async ({ route, supported, traditional }) => {
+  ])("downloads the IQ page image in $route with a fresh access check (legacy Traditional artifact supported=$supported)", async ({ route, supported }) => {
     hoisted.pathname = `/${route}/result/attempt-123`;
     hoisted.fetchAttemptReportAccess.mockResolvedValue(createAccessProjection(supported ? { pdf_display_locales: ["zh-TW"] } : {}));
     hoisted.fetchAttemptReport.mockResolvedValue({
@@ -1673,18 +1673,21 @@ describe("ResultClient view-state contract", () => {
       report: { schema_version: "iq.report.v1", scale_code: "IQ_INTELLIGENCE_QUOTIENT", summary: { raw_score: 6 } },
       meta: { scale_code: "IQ_INTELLIGENCE_QUOTIENT" },
     } as unknown as ReportResponse);
-    const blob = new Blob(["%PDF-synthetic"], { type: "application/pdf" });
-    hoisted.fetchAttemptReportPdfWithMeta.mockResolvedValue({ blob });
+    const authorized = vi.fn();
+    hoisted.downloadReportImageA4.mockImplementation(async (_root: HTMLElement, _name: string, authorize: () => Promise<boolean>) => {
+      authorized(await authorize());
+    });
 
     render(<ResultClient attemptId="attempt-123" rolloutEnv={{} as never} />);
     fireEvent.click(await screen.findByRole("button", { name: "IQ PDF" }));
-    expect(hoisted.fetchAttemptReportPdfWithMeta).toHaveBeenCalledWith({
-      attemptId: "attempt-123", anonId: "anon_result_test", accessToken: "",
-      ...(traditional ? { displayLocale: "zh-TW" } : {}),
-    });
-    await waitFor(() => expect(hoisted.downloadResultPdf).toHaveBeenCalledWith(
-      blob, traditional ? "fermatmind-iq-zh-TW.pdf" : "FermatMind-IQ_INTELLIGENCE_QUOTIENT-report.pdf",
-    ));
+    await waitFor(() => expect(authorized).toHaveBeenCalledWith(true));
+    expect(hoisted.fetchAttemptReportAccess).toHaveBeenCalledTimes(2);
+    expect(hoisted.fetchAttemptReportPdfWithMeta).not.toHaveBeenCalled();
+    expect(hoisted.downloadReportImageA4).toHaveBeenCalledWith(
+      screen.getByTestId("iq-result-shell").parentElement,
+      `FermatMind-IQ_INTELLIGENCE_QUOTIENT-${route}-A4.pdf`,
+      expect.any(Function),
+    );
   });
 
   it("keeps a ready IQ report when the supplementary result read fails", async () => {
