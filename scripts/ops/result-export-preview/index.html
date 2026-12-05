@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>费马测试 · 结果导出预览</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #edf2eb; color: #192e25; font: 16px/1.6 -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; }
+    main { width: min(1040px, 100% - 32px); margin: 44px auto; }
+    h1 { font-size: clamp(1.8rem, 5vw, 3rem); line-height: 1.15; margin: 0; }
+    h2 { font-size: 1.13rem; margin: 0; }
+    p { margin: .55rem 0 0; }
+    .intro { margin-bottom: 22px; }
+    .actions { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(205px, 100%), 1fr)); gap: 12px; }
+    article { display: flex; flex-direction: column; padding: 16px; gap: 10px; background: white; border: 1px solid #d6e0d7; border-radius: 14px; }
+    article p { flex: 1; font-size: .9rem; color: #42574c; }
+    a[download] { display: block; border-radius: 8px; text-align: center; padding: 8px 12px; text-decoration: none; color: white; background: #235540; }
+    a:focus-visible, summary:focus-visible { outline: 3px solid #407d57; outline-offset: 4px; }
+    details { margin-top: 16px; background: white; border: 1px solid #d6e0d7; border-radius: 14px; overflow: hidden; }
+    summary { cursor: pointer; padding: 14px 16px; font-weight: 600; }
+    img { display: block; width: 100%; height: auto; }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="intro">
+      <h1>同一份 MBTI 结果，三种导出</h1>
+      <p>93 题随机作答样本。原始线上 PDF 放在最后，方便核对画面与内容。</p>
+    </header>
+    <section class="actions" aria-label="下载对比">
+      <article>
+        <h2>完整长图</h2>
+        <p>保留桌面结果页，从页首到页尾。</p>
+        <a href="result.png" download="费马-MBTI-结果长图.png">下载 PNG</a>
+      </article>
+      <article>
+        <h2>同版式长页 PDF</h2>
+        <p>把同一张图放进一页，可放大阅读，适合屏幕查看。</p>
+        <a href="result-long.pdf" download="费马-MBTI-长页.pdf">下载长页 PDF</a>
+      </article>
+      <article>
+        <h2>A4 分页 PDF</h2>
+        <p>同一张图按 A4 分段，优先在相邻留白处换页。</p>
+        <a href="result-a4.pdf" download="费马-MBTI-A4.pdf">下载 A4 PDF</a>
+      </article>
+      <article>
+        <h2>原始线上 PDF</h2>
+        <p>专用打印排版，保留可搜索文字，用于对照。</p>
+        <a href="original.pdf" download="费马-MBTI-线上原版.pdf">下载原版 PDF</a>
+      </article>
+    </section>
+    <details>
+      <summary>查看完整长图</summary>
+      <img src="result.png" alt="MBTI 93 题随机作答的完整结果页">
+    </details>
+  </main>
+</body>
+</html>
