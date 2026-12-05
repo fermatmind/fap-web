@@ -2023,25 +2023,26 @@ export default function ResultClient({
       ? resolvedScaleCode === "BIG5_OCEAN" ? buildBig5ResultExport(reportData, locale, accessView)
         : resolvedScaleCode === "ENNEAGRAM" ? buildEnneagramResultExport(reportData, locale, accessView) : null
       : null;
+    const richReport = (
+      <RichResultReport
+        locale={locale}
+        displayLocale={displayLocale}
+        reportData={reportData}
+        accessProjection={accessView}
+        printSnapshotMode={printSnapshotContractValid}
+        riasecEmailRecovery={resolvedScaleCode === "RIASEC" && hasRiasecProjection(reportData) && !printSnapshotContractValid ? renderOptionalEmailRecoveryCard() : null}
+        snapshotDesktopCloneContent={snapshotDesktopCloneContent}
+        snapshotContentStatus={snapshotContentStatus}
+        onDownloadMbtiPdf={onDownloadPdf}
+        onDownloadReportPdf={onDownloadPdf ?? null}
+        taiwanBigFivePdf={!printMode && displayLocale === "zh-TW" && accessView?.traditionalPdfAvailable
+          ? { accessToken: resultAccessToken } : undefined}
+      />
+    );
     return withPurchase(
       <div data-result-visible-root className="space-y-[var(--fm-gap-md)]">
         {resolvedScaleCode !== "MBTI" && (resolvedScaleCode !== "RIASEC" || !hasRiasecProjection(reportData)) ? renderOptionalEmailRecoveryCard() : null}
-        <div ref={a4ReportRoot}>
-          <RichResultReport
-            locale={locale}
-            displayLocale={displayLocale}
-            reportData={reportData}
-            accessProjection={accessView}
-            printSnapshotMode={printSnapshotContractValid}
-            riasecEmailRecovery={resolvedScaleCode === "RIASEC" && hasRiasecProjection(reportData) && !printSnapshotContractValid ? renderOptionalEmailRecoveryCard() : null}
-            snapshotDesktopCloneContent={snapshotDesktopCloneContent}
-            snapshotContentStatus={snapshotContentStatus}
-            onDownloadMbtiPdf={onDownloadPdf}
-            onDownloadReportPdf={onDownloadPdf ?? null}
-            taiwanBigFivePdf={!printMode && displayLocale === "zh-TW" && accessView?.traditionalPdfAvailable
-              ? { accessToken: resultAccessToken } : undefined}
-          />
-        </div>
+        {printMode ? richReport : <div ref={a4ReportRoot}>{richReport}</div>}
         {riasecExport ? <ResultExportPanel projection={riasecExport} locale={displayLocale} onDownloadPdf={onDownloadPdf} /> : null}
         {domainExport ? <ResultExportPanel projection={domainExport} locale={displayLocale} /> : null}
         {resolvedScaleCode === "MBTI" && !printMode ? renderOptionalEmailRecoveryCard() : null}
