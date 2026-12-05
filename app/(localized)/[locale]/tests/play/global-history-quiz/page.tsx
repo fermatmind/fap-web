@@ -1,6 +1,6 @@
 import { GlobalHistoryLanding } from "@/components/entertainment/GlobalHistoryLanding";
-import { globalHistoryDescription, globalHistoryImagePath, globalHistoryPath, globalHistoryTitle } from "@/lib/entertainment/global-history/config";
-import { loadTraditionalAssessmentText } from "@/lib/tests/traditionalAssessmentDisplay";
+import { globalHistoryEntryDescription, globalHistoryEntryTitle, globalHistoryImagePath, globalHistoryPath } from "@/lib/entertainment/global-history/config";
+import { historyPeople } from "@/lib/entertainment/global-history/people";
 import { isConfiguredStagingSiteUrl, SITE_URL } from "@/lib/site";
 import { resolveLocale } from "@/lib/i18n/getDict";
 import { buildPageMetadata } from "@/lib/seo/metadata";
@@ -13,9 +13,8 @@ const coverId = "mansa-musa";
 export async function generateMetadata({ params }: Props) {
   const input = (await params).locale;
   if (input === "zh-TW") {
-    const copy = await loadTraditionalAssessmentText();
     const pathname = globalHistoryPath("zh-TW");
-    const title = copy(globalHistoryTitle.zh), description = copy(globalHistoryDescription.zh);
+    const title = globalHistoryEntryTitle["zh-TW"], description = globalHistoryEntryDescription["zh-TW"](historyPeople.length);
     return { title, description, alternates: { canonical: `${SITE_URL}${pathname}`, languages: {
       "zh-CN": SITE_URL + globalHistoryPath("zh"), "zh-TW": SITE_URL + globalHistoryPath("zh-TW"),
       en: SITE_URL + globalHistoryPath("en"), "x-default": SITE_URL + globalHistoryPath("en"),
@@ -24,7 +23,7 @@ export async function generateMetadata({ params }: Props) {
   }
   const locale = resolveLocale(input);
   const metadata = buildPageMetadata({
-    locale, pathname: globalHistoryPath(locale), title: globalHistoryTitle[locale], description: globalHistoryDescription[locale],
+    locale, pathname: globalHistoryPath(locale), title: globalHistoryEntryTitle[locale], description: globalHistoryEntryDescription[locale](historyPeople.length),
     imagePath: globalHistoryImagePath(locale, coverId),
     alternatesByLocale: { zh: globalHistoryPath("zh"), en: globalHistoryPath("en"), xDefault: globalHistoryPath("en") },
   });

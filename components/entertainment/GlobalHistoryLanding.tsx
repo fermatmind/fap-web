@@ -31,6 +31,21 @@ const scenesByPerson = {
   "mansa-musa": { zh: "几个小组各有物资却接不上进度，你先约定谁交给谁、何时交。", "zh-TW": "幾組人都有物資，進度卻接不上，你先約好交接的對象和時間。", en: "When teams have supplies but keep missing each other, you settle who hands over what and when." },
 } as const;
 
+const entryFaq = {
+  en: [
+    ["What does the match percentage mean?", "It shows how close your choices were to the figure’s profile across six ways of working."],
+    ["How is this different from an MBTI test?", "This quiz matches your choices in a story to a historical figure. The MBTI test on FermatMind describes four pairs of personality preferences."],
+  ],
+  zh: [
+    ["结果里的相似度百分比是什么意思？", "它表示你这次选择在六个做事方向上，与人物画像有多接近。"],
+    ["这和 MBTI 测试有什么区别？", "这里按故事里的选择匹配历史人物。费马的 MBTI 测试描述四组日常人格偏好。"],
+  ],
+  "zh-TW": [
+    ["結果裡的相似度百分比代表什麼？", "它表示你這次的選擇，在六個做事面向上和人物側寫有多接近。"],
+    ["這和 MBTI 測驗有什麼不同？", "這裡依你在故事裡的選擇配對歷史人物。費馬的 MBTI 測驗描述四組日常人格偏好。"],
+  ],
+} as const;
+
 const localized = {
   zh: {
     readingTitle: "从三个原型读懂你的匹配", assessment: "继续探索人格偏好", boundaryLabel: "来源、版本与解释边界",
@@ -46,7 +61,7 @@ const localized = {
     compareTitle: "哪项测评适合现在的你？", columns: ["测评","主题","作答方式","结果"],
     compare: [["全球历史人物·全球卷","展馆里的做事方式","12 次情境选择","一位历史人物与六个做事偏好"],["历史人物·长安卷","盛唐背景下的抉择","故事情境","长安人物匹配"],["MBTI 测试","日常人格偏好","人格自评","四组偏好"]],
     faqTitle: "全球历史人物测试常见问题",
-    faq: [["需要懂历史吗？","题目已经交代情境，按自己平时的反应选即可。"],["全球卷有哪些人物？",`共 ${count} 位，来自不同时代、地区和领域。页面上的示例可直接阅读。`],["可以分享结果吗？","交卷后可以保存插画人物卡，也可以分享独立人物指南。"]],
+    faq: [["需要懂历史吗？","题目已经交代情境，按自己平时的反应选即可。"],["有哪些历史人物？",`共 ${count} 位，来自不同时代、地区和领域。页面上的示例可直接阅读。`],["可以分享结果吗？","交卷后可以保存插画人物卡，也可以分享独立人物指南。"]],
     method: "选择怎样匹配到人物？", formula: "12 次选择 → 六个做事方向 → 匹配整体最接近的人物画像", guide: "打开一份人物指南",
   },
   "zh-TW": {
@@ -63,7 +78,7 @@ const localized = {
     compareTitle: "哪項測驗適合現在的你？", columns: ["測驗","主題","作答方式","結果"],
     compare: [["全球歷史人物·全球篇","展館裡的做事方式","12 道情境題","一位歷史人物與六個做事偏好"],["歷史人物·長安篇","盛唐背景下的抉擇","故事情境","長安人物配對"],["MBTI 測驗","日常人格偏好","人格自評","四組偏好"]],
     faqTitle: "全球歷史人物測驗常見問題",
-    faq: [["需要懂歷史嗎？","題目已交代情境，照自己平常的反應選就可以。"],["全球篇有哪些人物？",`共有 ${count} 位人物，涵蓋不同時代、地區與領域。頁面上的人物範例可以直接閱讀。`],["結果可以分享嗎？","做完後可儲存插畫人物圖卡，也能分享公開人物指南。"]],
+    faq: [["需要懂歷史嗎？","題目已交代情境，照自己平常的反應選就可以。"],["有哪些歷史人物？",`共有 ${count} 位人物，涵蓋不同時代、地區與領域。頁面上的人物範例可以直接閱讀。`],["結果可以分享嗎？","做完後可儲存插畫人物圖卡，也能分享公開人物指南。"]],
     method: "答案怎麼配對到人物？", formula: "12 道情境題 → 六個做事面向 → 配對到整體最接近的人物側寫", guide: "開啟一份人物指南",
   },
   en: {
@@ -80,7 +95,7 @@ const localized = {
     compareTitle: "Which quiz fits your interest?", columns: ["Quiz","Setting or focus","Format","Result"],
     compare: [["Historical Figures: World Edition","Choices at a history exhibition","12 scenarios","A historical figure and six preferences"],["Historical Figures: Chang’an Edition","Choices in Tang-era Chang’an","Interactive story","A Chang’an figure match"],["MBTI test","Everyday personality preferences","Personality self-report","Four preference pairs"]],
     faqTitle: "Historical Figures Quiz: frequently asked questions",
-    faq: [["Do I need to know history?","Each question sets the scene. Pick what you would naturally do."],["Who can I match with?",`The World Edition includes ${count} figures across periods, regions, and fields. You can read the sample guides before taking the quiz.`],["Can I share the result?","You can save the illustrated card after finishing the quiz or share the public figure guide."]],
+    faq: [["Do I need to know history?","Each question sets the scene. Pick what you would naturally do."],["Who can I match with?",`The quiz includes ${count} figures across periods, regions, and fields. You can read the sample guides before taking the quiz.`],["Can I share the result?","You can save the illustrated card after finishing the quiz or share the public figure guide."]],
     method: "How does the quiz pick a match?", formula: "12 choices → six preferences → closest overall figure profile", guide: "Open a public figure guide",
   },
 } as const;
@@ -95,7 +110,7 @@ export async function GlobalHistoryLanding({ locale }: { locale: DisplayLocale }
   const path = globalHistoryPath(locale);
   const mbtiPath = displayNavigationPath("/tests/mbti-personality-test-16-personality-types", locale);
   const bigFivePath = displayNavigationPath("/tests/big-five-personality-test-ocean-model", locale);
-  const faq = [...copy.faq, ...copy.extraFaq];
+  const faq = [...copy.faq, ...copy.extraFaq, ...entryFaq[locale]];
   const profiles = figureIds.flatMap(id => {
     const original = findHistoryPerson(id);
     if (!original) return [];
@@ -120,13 +135,11 @@ export async function GlobalHistoryLanding({ locale }: { locale: DisplayLocale }
     mbtiPath,
     `/${locale}/tests#interactive-stories`,
   ];
-  const title = edit.title(count);
-  const [mainTitle, headlineQuestion] = title.split(locale === "zh" ? "（全球卷）：" : "（全球篇）：");
+  const title = edit.title;
   return <>
     <ExploreLandingSchema id="global-history-landing-schema" title={title} description={edit.facts(count, estimateCount)} path={path} locale={locale} faq={faq} />
     <TestExploreTemplate characterSlot rootAttributes={{ "data-profile-theme": "history" }} copy={{ ...copy, faq, compare: [...copy.compare, copy.extraCompare], title, description: edit.description(count),
       facts: edit.facts(count, estimateCount), stylesTitle: edit.stylesTitle }}
-      heading={headlineQuestion && <><span>{mainTitle}{locale === "zh" ? "（全球卷）" : "（全球篇）"}</span>{" "}<span>{headlineQuestion}</span></>}
       start={`${path}/take`} guideHref={profiles[0].link.href}
       profilesId="history-figures" profiles={profiles} exploreLinks={links} compareLinks={[null, ...links.slice(0, 2), bigFivePath]}
       sample={<CharacterLandingSamples label={edit.sample} profiles={profiles} />}

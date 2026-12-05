@@ -10,6 +10,7 @@ import { POST, toSeoAttributionIngestEnvelope } from "@/app/api/track/route";
 import { entertainmentActivityCatalog as activityCatalog } from "@/lib/entertainment/activityCatalog";
 import questionnaires from "@/lib/questionnaires/catalog.json";
 import legacy from "@/lib/entertainment/catalog.json";
+import { globalHistoryTitle } from "@/lib/entertainment/global-history/config";
 import { globalHistoryStory } from "@/lib/entertainment/directory";
 
 vi.mock("@/lib/tracking/internalTraffic", () => ({ getAnalyticsDeploymentEnvironment: () => "production", shouldAllowFirstPartyAnalyticsRuntime: () => ({ allowed: true }) }));
@@ -32,7 +33,7 @@ describe("anonymous entertainment activity", () => {
       expect(Object.keys(definition).sort()).toEqual(["path", "privacy", "roles", "slug", "title"]);
       if (definition.slug === "friendship-quiz") continue;
       if (definition.slug === globalHistoryStory.slug) {
-        expect(definition).toMatchObject({ title: globalHistoryStory.title, path: `/tests/explore/${globalHistoryStory.slug}`, roles: ["single"] });
+        expect(definition).toMatchObject({ title: globalHistoryTitle, path: `/tests/explore/${globalHistoryStory.slug}`, roles: ["single"] });
         continue;
       }
       const native = questionnaires.find(item => item.slug === definition.slug);

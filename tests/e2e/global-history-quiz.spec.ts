@@ -7,7 +7,8 @@ for (const locale of ["zh", "zh-TW", "en"] as const) {
     if (zh) await page.setViewportSize({ width: 390, height: 844 });
     const root = `/${locale}/tests/explore/global-history-quiz`;
     await page.goto(root);
-    await expect(page.getByRole("heading", { level: 1 })).toContainText(zh ? /全球[卷篇]/ : "World Edition");
+    const heading = { zh: "你最像哪个历史人物？免费性格测试", "zh-TW": "你最像哪個歷史人物？免費性格測驗", en: "Which Historical Figure Are You Most Like?" };
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText(heading[locale]);
     await expect(page.getByTestId("cookie-banner-decline")).toHaveCount(0);
     await page.locator("#take-test").getByRole("button", { name: zh ? /开始测试|開始測驗|開始測試/ : /Start quiz/ }).click();
     await page.getByRole("button", { name: zh ? /走进展馆|走進展館/ : /Enter the museum/ }).click();

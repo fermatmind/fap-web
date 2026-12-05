@@ -5,7 +5,7 @@ import { Container } from "@/components/layout/Container";
 import { TraditionalPilotTests } from "@/components/i18n/zh-TW/TraditionalPilotTests";
 import { TestsHubExperience } from "@/components/marketing/tests/TestsHubExperience";
 import { ApiError } from "@/lib/api-client";
-import { globalHistoryPath } from "@/lib/entertainment/global-history/config";
+import { globalHistoryEntryAnchor, globalHistoryPath } from "@/lib/entertainment/global-history/config";
 import { traditionalPracticeSlugs } from "@/lib/i18n/traditionalPracticePaths";
 import { loadTraditionalPractice } from "@/lib/i18n/zh-TW/practiceQuestionnaires";
 import { traditionalUi } from "@/lib/i18n/zh-TW/chiikawa";
@@ -70,7 +70,7 @@ export default async function TraditionalTestsDirectory() {
           瀏覽繁體故事測驗
         </Link>
         <Link prefetch={false} href={globalHistoryPath("zh-TW")} className="block rounded-xl border border-slate-200 bg-white p-5 underline">
-          你的性格最像哪位歷史人物？全球卷
+          {globalHistoryEntryAnchor["zh-TW"]}
         </Link>
       </section>
       {practiceSection}
