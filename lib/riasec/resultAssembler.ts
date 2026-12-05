@@ -625,6 +625,7 @@ const KNOWN_RIASEC_DEEP_CONTENT_KEYS = new Set([
   "medium_score_reading",
   "low_score_safe_reading",
   "atlas_reading",
+  "atlas_job_check",
   "atlas_examples",
   "atlas_next_step",
   "atlas_next_steps",

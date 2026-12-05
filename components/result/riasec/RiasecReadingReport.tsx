@@ -2,6 +2,8 @@
 
 import {
   createContext,
+  lazy,
+  Suspense,
   useContext,
   useEffect,
   useRef,
@@ -45,6 +47,8 @@ type Props = {
   reportTitle?: string;
   emailRecovery?: ReactNode;
 };
+const HollandCareerChapters = lazy(() => import("./HollandCareerChapters").then(module => ({ default: module.HollandCareerChapters })));
+
 const RIASEC_INTEREST_COLORS: Record<string, string> = {
   R: "#547886",
   I: "#7563a8",
@@ -252,7 +256,13 @@ function RiasecReadingReportBody({
       && codes.every(code => comparisonCodes.has(code))
       && Boolean(clean(slot.content.work_division_scene) || clean(slot.content.positive_value) || clean(slot.content.real_world_cost));
   });
-  const showWorkCombination = usePortraitLayout && mapState !== "hidden" && workPairs.length > 0;
+  const useCareerChapters = usePortraitLayout && mapState !== "hidden" && vm.formCode === "riasec_60" &&
+    qualityState === "normal" && vm.interpretationState?.readingStrength !== "retake_recommended" &&
+    Object.keys(RIASEC_INTEREST_COLORS).every(code =>
+      vm.dimensions.some(dimension => dimension.code === code && dimension.scoreAvailable) &&
+      dimensionSlots.some(slot => slot.selection?.dimensionCode === code && clean(slot.content.atlas_job_check))
+    );
+  const showWorkCombination = !useCareerChapters && usePortraitLayout && mapState !== "hidden" && workPairs.length > 0;
   const trialDimensions = comparableTie && tieDisplay.dimensions.includes(vm.primaryType)
     ? tieDisplay.dimensions
     : [vm.primaryType];
@@ -271,10 +281,16 @@ function RiasecReadingReportBody({
     ...(mapState !== "hidden"
       ? [{ id: ANCHORS.overview, label: t("兴趣总览", "Overview") }]
       : []),
-    ...(usePortraitLayout && dimensionSlots.length ? [{ id: ANCHORS.dimensions, label: t("六维解读", "In-depth dimension readings") }] : []),
+    ...(usePortraitLayout && dimensionSlots.length ? [{ id: ANCHORS.dimensions, label: useCareerChapters ? t("职业兴趣剖面", "Career interests in detail") : t("六维解读", "In-depth dimension readings") }] : []),
     { id: ANCHORS.career, label: displayLocale === "zh-TW" ? "職涯探索" : t("职业探索", "Career exploration") },
     ...(showWorkCombination ? [{ id: ANCHORS.combinations, label: t("工作分工", "How work is divided") }] : []),
-    ...(usePortraitLayout && mapState !== "hidden" ? [{ id: ANCHORS.action, label: t("验证职业方向", "Test a career direction") }] : []),
+    ...(useCareerChapters ? [
+      { id: "chapter-4", label: t("工作方式与环境偏好", "Work style and conditions") },
+      { id: "chapter-5", label: t("择业标准与取舍", "Job criteria and trade-offs") },
+      { id: "chapter-6", label: t("历史人物职业实践", "Historical career examples") },
+      { id: "chapter-7", label: t("职业信号", "Career signals") },
+    ] : []),
+    ...(usePortraitLayout && mapState !== "hidden" ? [{ id: ANCHORS.action, label: useCareerChapters ? t("行动计划与 AI 对话", "Actions and AI conversations") : t("验证职业方向", "Test a career direction") }] : []),
     ...(hasContext
       ? [{ id: ANCHORS.context, label: t("工作偏好", "Work preferences") }]
       : []),
@@ -494,8 +510,14 @@ function RiasecReadingReportBody({
             className={styles.body}
             data-testid={slots.length ? "riasec-deep-content-slots" : undefined}
           >
-            {usePortraitLayout ? dimensionChapter : null}
-            {careerChapter}
+            {useCareerChapters ? (
+              <Suspense fallback={<p role="status" data-holland-chapters-loading>{t("正在加载职业探索章节…", "Loading the career exploration chapters…")}</p>}>
+                <HollandCareerChapters vm={vm} dimensionSlots={dimensionSlots} locale={displayLocale} />
+              </Suspense>
+            ) : <>
+              {usePortraitLayout ? dimensionChapter : null}
+              {careerChapter}
+            </>}
             {hasContext ? (
               <div className="grid gap-3 sm:grid-cols-2">
                 {([
@@ -727,7 +749,7 @@ function RiasecReadingReportBody({
                 ))}
               </div>
             ) : null}
-            {usePortraitLayout && mapState !== "hidden" ? (
+            {!useCareerChapters && usePortraitLayout && mapState !== "hidden" ? (
               <>
                 <ReportTailChapter id={ANCHORS.action} title={t("怎么验证一个职业方向", "How to test a career direction")}
                   icon={<Compass size={17} />} tone="action" open>
@@ -887,6 +909,7 @@ function DimensionAtlasCard({
   if (state === "hidden" || !slot.selection) return null;
   const { content, selection } = slot;
   const atlasReading = clean(content.atlas_reading);
+  const jobCheck = clean(content.atlas_job_check);
   const bandAction = clean(content.atlas_next_step);
   const conditions = bandAction ? "" : clean(content.real_world_cost);
   const action = bandAction || clean(content.action_advice);
@@ -922,6 +945,7 @@ function DimensionAtlasCard({
       {score !== null ? <div className={styles.atlasMeter} aria-hidden="true" /> : null}
       <div className={styles.atlasCopy}>
         {atlasReading ? <p>{atlasReading}</p> : <DimensionReading slot={slot} />}
+        {jobCheck ? <p>{jobCheck}</p> : null}
       </div>
       {examples.length || conditions || nextSteps.length ? (
         <div className={styles.atlasPanels}>

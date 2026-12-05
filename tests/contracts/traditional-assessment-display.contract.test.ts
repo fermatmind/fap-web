@@ -148,6 +148,29 @@ describe("Traditional assessment display", () => {
     });
   });
 
+  it("uses native Taiwan interest excerpts without converting or altering the measured result", async () => {
+    const authored = {
+      atlas_reading: "這次作答中，實地試用可能會吸引你。",
+      atlas_job_check: "拿一份職缺來看。",
+      atlas_examples: ["確認實物成品"],
+      atlas_next_step: "核對職缺。",
+      atlas_next_steps: ["核對職缺。"],
+    };
+    const slot = { slot_id: "R", content: {
+      atlas_reading: "拿设备实际操作。",
+      desktop_insight_reading: "操作设备。",
+      atlas_zh_tw: authored,
+    } };
+    const scores = { dimensions: [{ code: "R", label: "现实型", score: 67.5 }] };
+    const payload = { riasec_public_projection_v2: { scores, deep_content_slots_v1: { slots: [slot] } } };
+    const projected = (await projectTraditionalResultDisplay(payload, "zh-TW")).riasec_public_projection_v2;
+    expect(projected.scores.dimensions[0].score).toBe(67.5);
+    expect(projected.deep_content_slots_v1.slots[0]).toEqual({
+      slot_id: "R", content: { desktop_insight_reading: "操作裝置。", ...authored },
+    });
+    expect(await projectTraditionalResultDisplay(payload, "zh")).toBe(payload);
+  });
+
   it("projects only visible MBTI snapshot copy and preserves report identity", async () => {
     const snapshot = {
       hero: { profileIdentity: { code: "ENFP-T", nickname: "灵感发电机", keywords: ["创意"] } },

@@ -2,6 +2,7 @@ import type { Track } from "@/components/career/result-v2/model";
 import { getConversationCandidates, type ConversationFocus, type ConversationRole } from "./conversationRoles";
 import type { Career94ReportLocale } from "./report-copy";
 import { careerConversationPrompts } from "./strategy-action.zh-CN";
+import { hollandChapterCopy } from "./hollandChapterCopy";
 
 type PromptRound = {
   id: "experience" | "compare" | "next-step";
@@ -49,7 +50,7 @@ const englishContext = {
   T: "I am comparing new career directions. Use one of my previous jobs or projects to identify experience I could apply in another role.",
 } satisfies Record<Track, string>;
 
-function traditionalPrompts(track: Track, roles: readonly ConversationRole[], focus: ConversationFocus): PromptRound[] {
+function traditionalPrompts(track: Track | null, roles: readonly ConversationRole[], focus: ConversationFocus): PromptRound[] {
   const candidates = getConversationCandidates(roles).map(({ label, role }) => ({
     label, role, name: role ? `「${role.name}」` : `［填寫方向 ${label}］`,
   }));
@@ -70,8 +71,8 @@ function traditionalPrompts(track: Track, roles: readonly ConversationRole[], fo
       title: "整理能用到下一份工作的經驗",
       keywords: ["實際任務", "可展示成果", "待補的證據"],
       paragraphs: [
-        traditionalContext[track],
-        "請先閱讀我上傳的費馬 Career94 完整報告 PDF。如果讀不到，請告訴我需要貼上哪一章。引用時請指出章節和具體結果。判斷我能做什麼時，請對照我實際做過的步驟或可以展示的成果。",
+        track === null ? hollandChapterCopy["zh-TW"].aiContext : traditionalContext[track],
+        track === null ? hollandChapterCopy["zh-TW"].aiReport : "請先閱讀我上傳的費馬 Career94 完整報告 PDF。如果讀不到，請告訴我需要貼上哪一章。引用時請指出章節和具體結果。判斷我能做什麼時，請對照我實際做過的步驟或可以展示的成果。",
         `這週我想做這件事。${focus.action}我實際做過的是［填一件事、我負責的步驟、成果或回饋］。`,
         `報告暫列 ${pair}。請根據我已確認的方向，找出值得帶到下一輪核對的經驗。如果還沒填方向，請先整理經驗，等我確認職缺再對照。`,
         "請先問最多三個可能改變判斷的問題。分別列出我做過的步驟、能提供的證據、還缺的證據，再給我一段可以帶到下一輪的摘要。缺少數字、成果或回饋時，標成待補。",
@@ -102,7 +103,7 @@ function traditionalPrompts(track: Track, roles: readonly ConversationRole[], fo
   ];
 }
 
-function englishPrompts(track: Track, roles: readonly ConversationRole[], focus: ConversationFocus): PromptRound[] {
+function englishPrompts(track: Track | null, roles: readonly ConversationRole[], focus: ConversationFocus): PromptRound[] {
   const candidates = getConversationCandidates(roles).map(({ label, role }) => ({
     label, role, name: role ? `“${role.name}”` : `[enter role ${label}]`,
   }));
@@ -123,8 +124,8 @@ function englishPrompts(track: Track, roles: readonly ConversationRole[], focus:
       title: "Identify Experience You Can Use",
       keywords: ["Work you did", "Evidence you can show", "What's missing"],
       paragraphs: [
-        englishContext[track],
-        "Read the full FermatMind Career94 report PDF I uploaded. If you can't open it, tell me which section to paste. When you rely on a result, name the chapter and the specific finding. Base judgments about what I can do on steps I took or results I can show.",
+        track === null ? hollandChapterCopy["en"].aiContext : englishContext[track],
+        track === null ? hollandChapterCopy["en"].aiReport : "Read the full FermatMind Career94 report PDF I uploaded. If you can't open it, tell me which section to paste. When you rely on a result, name the chapter and the specific finding. Base judgments about what I can do on steps I took or results I can show.",
         `This week, I want to do the following. ${focus.action} My past example is [describe one task, the steps I owned, and the outcome or feedback].`,
         `The report lists ${pair} as starting points. Use any direction I have confirmed to help me choose experience to check in the next round. If I have not confirmed a role, organize my experience first and wait for me to name the role.`,
         "Start by asking up to three questions that could change your assessment. Then list the steps I took, the evidence I can provide and what's still missing. End with a short summary I can use in the next round. Mark missing figures, outcomes or feedback as information I still need to supply.",
@@ -157,7 +158,7 @@ function englishPrompts(track: Track, roles: readonly ConversationRole[], focus:
 
 export function getLocalizedConversation(
   locale: Career94ReportLocale,
-  track: Track,
+  track: Track | null,
   roles: readonly ConversationRole[],
   focus: ConversationFocus,
 ): readonly PromptRound[] {

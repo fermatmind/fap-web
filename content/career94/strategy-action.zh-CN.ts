@@ -1,3 +1,4 @@
+import { hollandChapterCopy } from "./hollandChapterCopy";
 import type { Track } from "@/components/career/result-v2/model";
 import { getConversationCandidates, type ConversationFocus, type ConversationRole } from "./conversationRoles";
 
@@ -23,7 +24,7 @@ const conversationContext = {
   T: "我在比较新的职业方向。请从一项以前做过的工作或项目里找可以迁移的经验。",
 } satisfies Record<Track, string>;
 
-export function careerConversationPrompts(track: Track, roles: readonly ConversationRole[], focus: ConversationFocus) {
+export function careerConversationPrompts(track: Track | null, roles: readonly ConversationRole[], focus: ConversationFocus) {
   const candidates = getConversationCandidates(roles).map(({ label, role }) => ({
     label, role, name: role ? `「${role.name}」` : `［填写方向 ${label}］`,
   }));
@@ -44,8 +45,8 @@ export function careerConversationPrompts(track: Track, roles: readonly Conversa
       title: "梳理能带走的经验",
       keywords: ["实际任务", "可展示成果", "证据缺口"],
       paragraphs: [
-        conversationContext[track],
-        "请先阅读我上传的费马 Career94 完整报告 PDF。如果读不了，请告诉我需要粘贴哪一章的内容。引用报告时，请指出章节和具体结果。判断我能做什么时，请对应我做过的步骤或能展示的成果。",
+        track === null ? hollandChapterCopy.zh.aiContext : conversationContext[track],
+        track === null ? hollandChapterCopy.zh.aiReport : "请先阅读我上传的费马 Career94 完整报告 PDF。如果读不了，请告诉我需要粘贴哪一章的内容。引用报告时，请指出章节和具体结果。判断我能做什么时，请对应我做过的步骤或能展示的成果。",
         `本周我想做这件事。${focus.action}我亲手做过的事是［填一件事、我负责的步骤、成果或反馈］。`,
         `报告暂列 ${pair}。请用已确认的方向帮我挑出值得带到下一轮核对的经历。方向还没填时，先整理经历，等我确认岗位再对照。`,
         "最多先问三个会改变判断的问题。然后分别列出我做过的步骤、能提供的证据和仍缺的证据，最后给我一段可带到下一轮的摘要。没有数字、成果或反馈时，标为待补。",

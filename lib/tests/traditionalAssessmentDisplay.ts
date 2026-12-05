@@ -176,6 +176,18 @@ function reportDisplayValue(
     return value.map((item) => reportDisplayValue(item, key, translate, typeof item === "string" && visibleContainer, mbtiSnapshot, eqDisplay, isRiasec));
   }
   if (!record(value)) return value;
+  if (isRiasec && key === "content" && record(value.atlas_zh_tw)) {
+    const { atlas_zh_tw: authored, ...existing } = value;
+    const translated = reportDisplayValue(existing, key, translate, textContainer, mbtiSnapshot, eqDisplay, isRiasec);
+    return {
+      ...(record(translated) ? translated : existing),
+      atlas_reading: authored.atlas_reading,
+      atlas_job_check: authored.atlas_job_check,
+      atlas_examples: authored.atlas_examples,
+      atlas_next_step: authored.atlas_next_step,
+      atlas_next_steps: authored.atlas_next_steps,
+    };
+  }
   return Object.fromEntries(Object.entries(value).map(([childKey, child]) => [
     childKey,
     reportDisplayValue(child, childKey, translate, key === "dimension_labels" || (eqDisplay && eqTextMaps.has(key)) || (mbtiSnapshot && key === "actions" && (childKey === "do" || childKey === "avoid")), mbtiSnapshot, eqDisplay, isRiasec),

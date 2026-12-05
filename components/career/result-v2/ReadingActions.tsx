@@ -10,7 +10,7 @@ import { CopyButton } from "./ReportControls";
 import ui from "./result.module.css";
 import edition from "./reading.module.css";
 
-function buildConversation(report: DeepReportData, locale: Career94ReportLocale) {
+function buildConversation(report: DeepReportData, locale: Career94ReportLocale, interestOnly = false) {
   const focus = getConversationFocus(locale, report.archetype.id);
   if (!focus) return undefined;
   const roles: ConversationRole[] = [];
@@ -21,20 +21,21 @@ function buildConversation(report: DeepReportData, locale: Career94ReportLocale)
     if (!evidence) return undefined;
     roles.push({ slug: job.slug, name: getReportRoleTitle(locale, job), ...evidence });
   }
-  return getLocalizedConversation(locale, report.track, roles, focus);
+  return getLocalizedConversation(locale, interestOnly ? null : report.track, roles, focus);
 }
 
 export function canRenderCareerConversation(report: DeepReportData, locale: Career94ReportLocale) {
   return buildConversation(report, locale) !== undefined;
 }
 
-export function ReadingActions({ report, pdfHref, pdfAction, locale = "zh" }: {
+export function ReadingActions({ report, pdfHref, pdfAction, locale = "zh", interestOnly = false }: {
   report: DeepReportData;
   pdfHref?: string;
   pdfAction?: ReactNode;
+  interestOnly?: boolean;
   locale?: Career94ReportLocale;
 }) {
-  const prompts = buildConversation(report, locale);
+  const prompts = buildConversation(report, locale, interestOnly);
   if (!prompts) return null;
   const chrome = conversationChrome[locale];
   return <section id="reading-action-kit" className={edition.actionKit} aria-labelledby="career-ai-title">

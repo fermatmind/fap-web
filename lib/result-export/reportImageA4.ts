@@ -78,7 +78,9 @@ function pageCuts(image: HTMLCanvasElement, rows: [number, number][], scale: num
 
 async function captureReport(source: HTMLElement) {
   const width = Math.ceil(source.getBoundingClientRect().width);
-  if (!source.isConnected || width < 200) throw new Error("REPORT_NOT_READY");
+  if (!source.isConnected || width < 200 || source.querySelector("[data-holland-chapters-loading]")) {
+    throw new Error("REPORT_NOT_READY");
+  }
 
   const root = source.cloneNode(true) as HTMLElement;
   const host = document.createElement("div");

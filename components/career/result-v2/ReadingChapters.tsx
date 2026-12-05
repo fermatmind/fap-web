@@ -22,12 +22,14 @@ import { actionPlanPeriods } from "@/content/career94/strategy-action.zh-CN";
 import { actionChapterCopy, getLocalizedActionPlan } from "@/content/career94/actionChapterCopy";
 import { band, displayScore, interestCodeSummary, isSpecialized, RIASEC_DIMENSIONS, rankInterests, readingRoles, type DeepReportData, type Direction } from "./model";
 import { interestIcons } from "./interestIcons";
+import { hollandChapterCopy } from "@/content/career94/hollandChapterCopy";
 import { CareerLink } from "./JobEvidence";
 import { ReadingActions } from "./ReadingActions";
 import { getLocalizedRoleReadingEvidence } from "./roleReadingEvidence";
 import { SectionHeading } from "./ReportControls";
 import { getCareerChoiceCriteria, getPersonalJobCriteria } from "./readingStrategy";
 import { selectInsights } from "./selectInsights";
+import { career94Insights } from "@/content/career94/insights.zh-CN";
 import ui from "./result.module.css";
 import edition from "./reading.module.css";
 
@@ -80,31 +82,35 @@ export function InterestOverview({ report, locale = "zh" }: { report: DeepReport
   </div>;
 }
 
-export function InterestsChapter({ report, locale = "zh" }: { report: DeepReportData; locale?: Career94ReportLocale }) {
-  const { contexts, readings } = getLocalizedInterestReadings(locale, report.archetype.id);
+type InterestReadingRow = {
+  code: typeof RIASEC_DIMENSIONS[number];
+  score: number | null;
+  level: ReturnType<typeof band> | null;
+  context?: string;
+  reading: { meaning: string; check: string; contributions: readonly string[]; watchouts: readonly string[] } | null;
+};
+
+export function InterestReadingPanel({ rows, locale, preservePrecision = false }: {
+  rows: readonly InterestReadingRow[]; locale: Career94ReportLocale; preservePrecision?: boolean;
+}) {
   const copy = interestReadingChrome[locale];
   const overview = interestOverviewCopy[locale];
-  return <section id="chapter-2" className={ui.section}><SectionHeading number="02" title={overview.chapterTitle} />
-    <InterestOverview report={report} locale={locale} />
-    <section className={edition.dimensionReadings} aria-labelledby="dimension-readings-title">
+  return <section className={edition.dimensionReadings} aria-labelledby="dimension-readings-title">
       <h3 id="dimension-readings-title" className={edition.dimensionReadingsTitle}>
         <span aria-hidden="true"><Layers3 size={19} strokeWidth={1.7} /></span>
         {copy.title}
       </h3>
-      {RIASEC_DIMENSIONS.map(code => {
-        const score = report.interest[code];
-        const level = score == null ? null : band(score);
-        const reading = level == null ? null : readings[code][level];
+      {rows.map(({ code, score, level, reading, context }) => {
         const Icon = interestIcons[code];
         return <article key={code} className={edition.dimensionReading} data-interest-reading={code} data-dimension={code}>
           <div className={edition.dimensionHeading}>
             <span className={edition.dimensionReadingIcon}><Icon size={21} strokeWidth={1.75} aria-hidden="true" /></span>
             <h4 className={edition.dimensionReadingName}>{overview.labels[code][0]} · {overview.labels[code][1]}</h4>
-            <span className={edition.dimensionBand}>{level == null ? copy.unscored : `${copy.band[level]} · ${displayScore(score)}${copy.points}`}</span>
+            <span className={edition.dimensionBand}>{level == null ? copy.unscored : `${copy.band[level]} · ${(preservePrecision ? score : displayScore(score))}${copy.points}`}</span>
           </div>
           <div className={edition.dimensionReadingBody}>{reading ? <>
             <DimensionBar code={code} score={score} />
-            <p className={edition.dimensionMeaning} data-interest-profile-context>{contexts[code]}</p>
+            {context && <p className={edition.dimensionMeaning} data-interest-profile-context>{context}</p>}
             <ul className={edition.dimensionContexts} aria-label={copy.checks}>
               <li>{reading.meaning}</li>
               <li>{reading.check}</li>
@@ -122,14 +128,56 @@ export function InterestsChapter({ report, locale = "zh" }: { report: DeepReport
           </> : <p className={edition.dimensionScene}>{copy.observation}</p>}</div>
         </article>;
       })}
-    </section>
   </section>;
 }
 
-export function EnvironmentChapter({ report, locale = "zh" }: { report: DeepReportData; locale?: Career94ReportLocale }) {
+export function InterestsChapter({ report, locale = "zh" }: { report: DeepReportData; locale?: Career94ReportLocale }) {
+  const { contexts, readings } = getLocalizedInterestReadings(locale, report.archetype.id);
+  const rows = RIASEC_DIMENSIONS.map<InterestReadingRow>(code => {
+    const score = report.interest[code];
+    const level = score == null ? null : band(score);
+    return { code, score, level, reading: level == null ? null : readings[code][level], context: contexts[code] };
+  });
+  return <section id="chapter-2" className={ui.section}><SectionHeading number="02" title={interestOverviewCopy[locale].chapterTitle} />
+    <InterestOverview report={report} locale={locale} />
+    <InterestReadingPanel rows={rows} locale={locale} />
+  </section>;
+}
+
+export function EnvironmentChapter({ report, locale = "zh", interestOnly = false }: {
+  report: DeepReportData; locale?: Career94ReportLocale; interestOnly?: boolean;
+}) {
   const copy = environmentChrome[locale];
   const { workRhythms, missingWorkStyle, workConditions, missingWorkCondition, conditionBalance, workSchedule, workflow: workflowCopy } = environmentReadings[locale];
   const profile = getLocalizedEnvironmentProfile(locale, report.archetype.id);
+  if (interestOnly) return <section id="chapter-4" className={ui.section}><SectionHeading number="04" title={copy.title} />
+    <div className={edition.environmentOverview}>
+      <p className={edition.panel} data-unmeasured-work-preferences>{hollandChapterCopy[locale].unmeasured}</p>
+    </div>
+    <div className={edition.environmentProfile}>
+      <article className={edition.panel}>
+        <h3>{copy.style}</h3>
+        {environmentAxes(locale).map(axis => <div className={edition.axis} key={axis.id} data-reading-axis={axis.id} data-reading-band="missing">
+          <h4>{axis.name}</h4><small>{hollandChapterCopy[locale].toVerify}</small>
+          <p className={edition.environmentCheck}>{profile.styles[axis.id]}</p>
+        </div>)}
+      </article>
+      <article className={edition.panel}>
+        <h3>{copy.conditions}</h3>
+        <div className={edition.environmentSchedule}>
+          <h4>{copy.schedules}</h4>
+          <ul>{hollandChapterCopy[locale].schedule.map(question => <li key={question}>{question}</li>)}</ul>
+        </div>
+        <dl className={edition.priorities}>{environmentConditions(locale).map(axis => <div key={axis.id} data-reading-condition={axis.id} data-condition-band="missing">
+          <dt>{axis.name}</dt><dd className={edition.conditionCopy}>{profile.conditions[axis.id]}</dd>
+        </div>)}</dl>
+      </article>
+    </div>
+    <section className={edition.environmentScenarios} aria-labelledby="environment-scenarios-title">
+      <h3 id="environment-scenarios-title">{copy.scenarios}</h3>
+      <article className={edition.teamWorkflow} data-environment-profile-scene><h4>{profile.title}</h4><p>{profile.scene}</p></article>
+    </section>
+  </section>;
   const context = report.answers.context;
   const values = [...environmentConditions(locale)].sort((a, b) => (report.answers.value[b.id] ?? -1) - (report.answers.value[a.id] ?? -1));
   const highConditions = values.filter(axis => (report.answers.value[axis.id] ?? -1) >= 75);
@@ -245,7 +293,9 @@ function roleWarning(locale: Career94ReportLocale, warning: string, deskCheck?: 
   return warning.startsWith("你偏向案头处理") && deskCheck ? deskCheck : warning.replace(/（\d+）/gu, "");
 }
 
-function RoleComparison({ report, jobs, locale }: { report: DeepReportData; jobs: readonly Direction[]; locale: Career94ReportLocale }) {
+function RoleComparison({ report, jobs, locale, interestOnly }: {
+  report: DeepReportData; jobs: readonly Direction[]; locale: Career94ReportLocale; interestOnly: boolean;
+}) {
   const chrome = roleChapterChrome[locale];
   const angles = getRoleProfileAngles(report.archetype.id);
   const ranked = rankInterests(report.interest);
@@ -258,7 +308,7 @@ function RoleComparison({ report, jobs, locale }: { report: DeepReportData; jobs
       if (!evidence) throw new Error(`Missing Career94 role evidence: ${locale}/${job.slug}`);
       const { task, trial, check: trialCheck } = evidence;
       const localized = locale === "zh" ? undefined : evidence;
-      const angle = job.recommendation ? (
+      const angle = !interestOnly && job.recommendation ? (
         locale === "en" ? getEnglishRoleAngle(report.archetype.id, job.slug)
           : locale === "zh-TW" ? getTraditionalRoleAngle(report.archetype.id, job.slug) : angles[job.slug]
       ) : undefined;
@@ -341,12 +391,14 @@ function RoleReferences({ jobs, locale }: { jobs: readonly Direction[]; locale: 
   </div>;
 }
 
-export function RolesChapter({ report, locale = "zh" }: { report: DeepReportData; locale?: Career94ReportLocale }) {
+export function RolesChapter({ report, locale = "zh", interestOnly = false }: {
+  report: DeepReportData; locale?: Career94ReportLocale; interestOnly?: boolean;
+}) {
   const chrome = roleChapterChrome[locale];
   const { primary, secondary } = readingRoles(report.directions);
   return <section id="chapter-3" className={ui.section}><SectionHeading number="03" title={chrome.title} />
     {(primary.length > 0 || secondary.length > 0) && <div className={edition.roleMap}>
-      {primary.length > 0 && <><h3 className={edition.roleGroupHeading}>{report.shape.flat ? chrome.flatGroup : chrome.primaryGroup}</h3><RoleComparison report={report} jobs={primary} locale={locale} /></>}
+      {primary.length > 0 && <><h3 className={edition.roleGroupHeading}>{report.shape.flat ? chrome.flatGroup : chrome.primaryGroup}</h3><RoleComparison report={report} jobs={primary} locale={locale} interestOnly={interestOnly} /></>}
       {secondary.length > 0 && <><h3 className={edition.roleGroupHeading}>{chrome.referenceGroup}</h3><RoleReferences jobs={secondary} locale={locale} /></>}
     </div>}
     {primary.length === 0 && secondary.length === 0 && <p className={edition.panel}>{chrome.empty}</p>}
@@ -354,7 +406,9 @@ export function RolesChapter({ report, locale = "zh" }: { report: DeepReportData
 }
 
 const outside = { target: "_blank", rel: "noopener noreferrer" } as const;
-export function StrategyChapter({ report, locale = "zh" }: { report: DeepReportData; locale?: ChoiceLocale }) {
+export function StrategyChapter({ report, locale = "zh", interestOnly = false }: {
+  report: DeepReportData; locale?: ChoiceLocale; interestOnly?: boolean;
+}) {
   const copy = choiceCopy[locale];
   const { budget, incomeMatters } = getCareerChoiceCriteria(report, locale);
   const criteria = getPersonalJobCriteria(report, locale);
@@ -363,7 +417,7 @@ export function StrategyChapter({ report, locale = "zh" }: { report: DeepReportD
     <div className={edition.choiceSheet}>
       <section className={edition.choiceStandards} aria-labelledby="job-criteria-title">
         <h3 id="job-criteria-title">{copy.criteria}</h3>
-        <p className={edition.readingFocus}>{copy.intro}</p>
+        <p className={edition.readingFocus}>{interestOnly ? hollandChapterCopy[locale].criteria : copy.intro}</p>
         <dl>{criteria.map(({ kind, label, question }) => <div key={kind}
           data-choice-criterion={kind}
           data-choice-limits={kind === "limits" ? true : undefined}
@@ -410,10 +464,15 @@ export function HistoryChapter({ report, locale = "zh" }: { report: DeepReportDa
   </section>;
 }
 
-export function InsightsChapter({ report, locale = "zh" }: { report: DeepReportData; locale?: Career94ReportLocale }) {
+export function InsightsChapter({ report, locale = "zh", interestOnly = false }: {
+  report: DeepReportData; locale?: Career94ReportLocale; interestOnly?: boolean;
+}) {
   const profiles = getLocalizedProfileInsights(locale, report.archetype.id);
-  const applicable = selectInsights(report);
-  const contextCard = applicable.find(card => card.id === "many-priorities") ?? applicable[0];
+  const applicable = interestOnly ? [] : selectInsights(report);
+  const interestInsight = report.shape.flat ? "flat-use-rhythm" :
+    Object.values(report.interest).some(score => score !== null && score < 34) ? "low-score-filter" : "whose-priority";
+  const contextCard = interestOnly ? career94Insights.find(card => card.id === interestInsight)
+    : applicable.find(card => card.id === "many-priorities") ?? applicable[0];
   const contextCopy = contextCard && getLocalizedContextInsight(locale, contextCard);
   const reference = contextCard && getReportReference(contextCard.evidence_label);
   return <section id="chapter-7" className={ui.section}><SectionHeading number="07" title={insightChapterTitle[locale]} />
@@ -431,23 +490,25 @@ export function InsightsChapter({ report, locale = "zh" }: { report: DeepReportD
   </section>;
 }
 
-export function ActionChapter({ report, pdfHref, pdfAction, locale = "zh" }: { report: DeepReportData; pdfHref?: string; pdfAction?: ReactNode; locale?: keyof typeof actionChapterCopy }) {
+export function ActionChapter({ report, pdfHref, pdfAction, locale = "zh", interestOnly = false }: {
+  report: DeepReportData; pdfHref?: string; pdfAction?: ReactNode; locale?: keyof typeof actionChapterCopy; interestOnly?: boolean;
+}) {
   const { action: weeklyAction, milestones } = getLocalizedActionPlan(locale, report.archetype.id);
   const copy = actionChapterCopy[locale];
   return <section id="chapter-8" className={ui.section}><SectionHeading number="08" title={copy.title} />
     <ol className={edition.timeline} role="list" aria-label={copy.timeline}>{actionPlanPeriods.map(([period], index) => (
       <li key={period}><span className={edition.timelineMarker} aria-hidden="true">{index + 1}</span><div className={edition.timelineCard}>
         <h3>{copy.periods[period]}</h3>
-        {period === "week" && <p className={edition.timelineFocus}>{copy.start[report.track]}</p>}
+        {period === "week" && <p className={edition.timelineFocus}>{interestOnly ? hollandChapterCopy[locale].start : copy.start[report.track]}</p>}
         {period === "week"
           ? <p className={edition.timelineAction} data-chapter-copy="action">{weeklyAction}</p>
           : <p className={edition.timelineAction} data-action-milestone={period}>{milestones[period]}</p>}
       </div></li>
     ))}</ol>
-    <ReadingActions report={report} pdfHref={pdfHref} pdfAction={pdfAction} locale={locale} />
+    <ReadingActions report={report} pdfHref={pdfHref} pdfAction={pdfAction} locale={locale} interestOnly={interestOnly} />
     <div className={edition.science}><h3>{copy.evidence}</h3>
-      <p>{copy.method}</p>
-      <p>{copy.use}</p>
+      <p>{interestOnly ? hollandChapterCopy[locale].method : copy.method}</p>
+      <p>{interestOnly ? hollandChapterCopy[locale].use : copy.use}</p>
       <ul>{reportReferences.map(reference => <li key={reference.href}><a href={reference.href} {...outside}>{reference[locale]}</a></li>)}</ul>
     </div>
   </section>;
