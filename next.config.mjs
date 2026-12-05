@@ -552,7 +552,7 @@ const nextConfig = {
       beforeFiles: [
         ...["", "/take"].map(suffix => ({
           source: `/:locale(en|zh|zh-TW)/tests/explore/${entertainmentPlaySlug}${suffix}`,
-          destination: `/:locale/${suffix ? "ad-answer" : "ad-placement"}/play/:slug${suffix}`,
+          destination: `/:locale/ad-placement${suffix ? "/answer" : ""}/play/:slug${suffix}`,
           has: [{ type: "header", key: "x-fermat-entertainment-ad", value: "enabled|preview" }],
         })),
         {
@@ -567,7 +567,7 @@ const nextConfig = {
         // Use a relative rewrite after proxy.ts assigns the trusted placement header.
         ...["", "/take"].map(suffix => ({
           source: `/:locale(en|zh|zh-TW)/tests/:collection(play|explore)/:slug${suffix}`,
-          destination: `/:locale/${suffix ? "ad-answer" : "ad-placement"}/:collection/:slug${suffix}`,
+          destination: `/:locale/ad-placement${suffix ? "/answer" : ""}/:collection/:slug${suffix}`,
           has: [{ type: "header", key: "x-fermat-entertainment-ad", value: "enabled|preview" }],
         })),
         ...(enableSameOriginV03ApiProxy

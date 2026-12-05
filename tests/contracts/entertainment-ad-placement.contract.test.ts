@@ -27,13 +27,13 @@ function request(path: string, host = "fermatmind.com", headers: Record<string, 
 describe("public entertainment AdSense routes", () => {
   it.each([
     [history, "/zh/ad-placement/play/global-history-quiz"],
-    [`${history}/take`, "/zh/ad-answer/play/global-history-quiz/take"],
-    ["/en/tests/play/changan-history-quiz/take?start=1", "/en/ad-answer/play/changan-history-quiz/take"],
+    [`${history}/take`, "/zh/ad-placement/answer/play/global-history-quiz/take"],
+    ["/en/tests/play/changan-history-quiz/take?start=1", "/en/ad-placement/answer/play/changan-history-quiz/take"],
     ["/en/tests/play/friendship-quiz", "/en/ad-placement/play/friendship-quiz"],
     ["/zh-TW/tests/play/changan-history-quiz", "/zh-TW/ad-placement/play/changan-history-quiz"],
     ["/zh-TW/tests/explore/soldier-poet-king-quiz", "/zh-TW/ad-placement/explore/soldier-poet-king-quiz"],
     ["/en/tests/explore/soldier-poet-king-quiz", "/en/ad-placement/explore/soldier-poet-king-quiz"],
-    ["/zh-TW/tests/explore/seven-sins-virtues-test/take", "/zh-TW/ad-answer/explore/seven-sins-virtues-test/take"],
+    ["/zh-TW/tests/explore/seven-sins-virtues-test/take", "/zh-TW/ad-placement/answer/explore/seven-sins-virtues-test/take"],
   ])("keeps %s public while selecting the isolated document", async (path, placement) => {
     const response = await request(path);
     expect(response.headers.get("location")).toBeNull();
@@ -71,7 +71,7 @@ describe("public entertainment AdSense routes", () => {
     for (const suffix of ["/take", "/take?start=1"]) {
       const path = landing + suffix;
       const destination = new URL((await rewritten(path, await request(path)))!);
-      expect(destination.pathname).toBe(placement.replace("/ad-placement/", "/ad-answer/") + suffix.split("?")[0]);
+      expect(destination.pathname).toBe(placement.replace("/ad-placement/", "/ad-placement/answer/") + suffix.split("?")[0]);
     }
     for (const suffix of ["?ref=friend", "/take?with=lucia-caminos", "/results/lucia-caminos", "/results/lucia-caminos?session=private"]) {
       expect(await rewritten(landing + suffix, await request(landing + suffix))).toBeNull();
@@ -89,7 +89,7 @@ describe("public entertainment AdSense routes", () => {
   it("keeps the internal route inaccessible and staging ad-free", async () => {
     const direct = await request("/zh-TW/ad-placement/explore/chiikawa");
     expect(direct.status).toBe(404);
-    expect((await request("/zh-TW/ad-answer/explore/chiikawa/take")).status).toBe(404);
+    expect((await request("/zh-TW/ad-placement/answer/explore/chiikawa/take")).status).toBe(404);
     expect(await rewritten(history, await request(history, "localhost:3189"))).toBeNull();
     vi.stubEnv("NEXT_PUBLIC_SITE_URL", "https://staging.fermatmind.com");
     try {

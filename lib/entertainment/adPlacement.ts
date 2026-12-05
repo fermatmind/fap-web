@@ -5,7 +5,6 @@ import { isArchivedEntertainmentPath } from "@/lib/seo/discoverabilityExposurePo
 import { ANALYTICS_DISABLED_QUESTIONNAIRE_PATHS } from "@/lib/tracking/privacy";
 
 export const AD_PLACEMENT_SEGMENT = "/ad-placement/";
-export const AD_ANSWER_SEGMENT = "/ad-answer/";
 export const AD_PLACEMENT_HEADER = "x-fermat-entertainment-ad";
 
 const privatePaths = new Set<string>(ANALYTICS_DISABLED_QUESTIONNAIRE_PATHS);
