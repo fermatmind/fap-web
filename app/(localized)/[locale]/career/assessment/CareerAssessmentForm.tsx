@@ -13,7 +13,7 @@ import { CareerAssessmentResult } from "./CareerAssessmentResult";
 import { assembleRiasecResultViewModel } from "@/lib/riasec/resultAssembler";
 import { Button } from "@/components/ui/button";
 import { Career94SaveResult } from "./Career94Purchase";
-import { careerAssessmentEndpoint as endpoint, requestCareer94Result, type Career94Market, Career94Offer } from "./career94-api";
+import { careerAssessmentEndpoint as endpoint, hasComplimentaryCareer94Report, requestCareer94Result, type Career94Market, Career94Offer } from "./career94-api";
 
 const sectionNames = {
   interest: ["职业兴趣", "Career interests"],
@@ -103,6 +103,7 @@ export function CareerAssessmentForm({ locale }: { locale: Locale }) {
   const [report, setReport] = useState<Parameters<typeof assembleRiasecResultViewModel>[0]>();
   const viewModel = useMemo(() => report ? assembleRiasecResultViewModel(report, locale) : undefined, [report, locale]);
   const [offers, setOffers] = useState<Career94Offer[]>([]);
+  const [complimentaryReport, setComplimentaryReport] = useState(false);
   const submissionIds = useRef<Partial<Record<Career94Market, string>>>({});
   const reportRegion = useRef<HTMLDivElement>(null);
   const heading = useRef<HTMLHeadingElement>(null);
@@ -197,6 +198,8 @@ export function CareerAssessmentForm({ locale }: { locale: Locale }) {
       const result = await response.json() as Parameters<typeof assembleRiasecResultViewModel>[0] & { purchase_offers?: Career94Offer[] };
       setOffers(result.purchase_offers ?? []);
       if (!result.riasec_public_projection_v2) throw new Error("Report unavailable");
+      setComplimentaryReport(false);
+      void hasComplimentaryCareer94Report().then(setComplimentaryReport, () => {});
       setReport(result);
     } catch {
       setSubmitError("retry");
@@ -208,7 +211,7 @@ export function CareerAssessmentForm({ locale }: { locale: Locale }) {
 
   if (viewModel) {
     return <div ref={reportRegion} tabIndex={-1}>
-      <CareerAssessmentResult purchase={offers.length > 0 && <Career94SaveResult locale={locale} offers={offers} onSave={async market => {
+      <CareerAssessmentResult purchase={(offers.length > 0 || complimentaryReport) && <Career94SaveResult locale={locale} offers={offers} complimentary={complimentaryReport} onSave={async market => {
         submissionIds.current[market] ??= randomUuid();
         const saved = await requestCareer94Result("", {
           submission_id: submissionIds.current[market], market, form_version: form.form_version, answers, locale,

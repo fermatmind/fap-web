@@ -1,7 +1,7 @@
 "use client";
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { type ReactNode, useEffect, useState } from "react";
 import {
   ArrowDown,
   ArrowRight,
@@ -179,11 +179,13 @@ export function JungReport({
   mode,
   referenceId,
   pdfHref,
+  pdfAction,
 }: {
   scores: Record<string, number>;
   mode: "result" | "sample";
   referenceId?: string;
   pdfHref?: string;
+  pdfAction?: ReactNode;
 }) {
   // Never replace an unavailable real result with demonstration scores.
   try {
@@ -198,6 +200,7 @@ export function JungReport({
         scores={scores}
         initialArchetype={reference}
         pdfHref={pdfHref}
+        pdfAction={pdfAction}
       />
     );
   } catch {
@@ -216,6 +219,7 @@ type ReportContentProps =
       scores: Record<string, number>;
       initialArchetype: string;
       pdfHref?: string;
+      pdfAction?: ReactNode;
     };
 
 function JungReportContent(props: ReportContentProps) {
@@ -366,7 +370,7 @@ function JungReportContent(props: ReportContentProps) {
       >
         <div className={styles.heroHeader}>
           <h1 id="jung-report-title">{title}</h1>
-          {props.mode !== "preview" && props.pdfHref ? (
+          {props.mode !== "preview" && props.pdfAction !== undefined ? props.pdfAction : props.mode !== "preview" && props.pdfHref ? (
             <a href={props.pdfHref} download><Download size={16} /> 下载 PDF</a>
           ) : (
             <button onClick={() => window.print()}><Download size={16} /> 保存为 PDF</button>

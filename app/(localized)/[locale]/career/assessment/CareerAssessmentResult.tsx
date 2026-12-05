@@ -30,7 +30,7 @@ const reportModules = [
   [FileText, "职业行动计划与 PDF", "Career action plan and PDF"],
 ] as const;
 
-export function CareerAssessmentResult({ model, locale, displayLocale = locale, assessment = "career94", sampleHref, onReview, purchase, premium }: {
+export function CareerAssessmentResult({ model, locale, displayLocale = locale, assessment = "career94", sampleHref, onReview, purchase, premium, pdfAction }: {
   model: RiasecResultViewModel;
   locale: "zh" | "en";
   displayLocale?: DisplayLocale;
@@ -39,6 +39,7 @@ export function CareerAssessmentResult({ model, locale, displayLocale = locale, 
   onReview?: () => void;
   purchase?: ReactNode;
   premium?: Career94Premium;
+  pdfAction?: ReactNode;
 }) {
   const [traditional, setTraditional] = useState<((source: string) => string) | "failed" | null>(null);
   useEffect(() => {
@@ -131,7 +132,7 @@ export function CareerAssessmentResult({ model, locale, displayLocale = locale, 
           </ol>
         </section> : null}
 
-        {premium ? <section className={styles.premium} aria-label={t("已解锁的职业深度报告", "Unlocked career report")}>
+        {premium ? <section className={styles.premium} data-career94-premium-report aria-label={t("已解锁的职业深度报告", "Unlocked career report")}>
           <h2>{reportTitle}</h2>
           {useCuratedCareers && <CuratedCareerRecommendations scores={dimensions} mode={holland ? "holland" : "career94"} dark />}
           {rankedJobs.length > 0 && <>
@@ -151,7 +152,7 @@ export function CareerAssessmentResult({ model, locale, displayLocale = locale, 
           <ol className={styles.actions}>{premium.actions.map(action => <li key={action}>{action}</li>)}</ol>
           <h3>{t("AI 职业探索提示词", "AI career exploration prompt")}</h3>
           <p>{premium.ai_prompt}</p>
-          <button type="button" className={styles.cta} onClick={() => window.print()}>{t("打印或保存为 PDF", "Print or save as PDF")}</button>
+          {pdfAction ?? <button type="button" className={styles.cta} onClick={() => window.print()}>{t("打印或保存为 PDF", "Print or save as PDF")}</button>}
         </section> : <>
         <section id={holland ? "riasec60-paywall" : "career94-paywall"} className={styles.offer} aria-label={reportTitle}>
           <h2>{reportTitle}</h2>

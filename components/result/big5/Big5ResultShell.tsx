@@ -69,6 +69,7 @@ export function Big5ResultShell({
   normsStatus,
   qualityLevel,
   readingContext,
+  onDownloadPdf,
   live90 = false,
   showPrecisePercentiles = true,
   visibleSections,
@@ -90,6 +91,7 @@ export function Big5ResultShell({
   displayCopy?: Big5ReadingCopy;
   readingContext?: Big5ReadingContext;
   live90?: boolean;
+  onDownloadPdf?: () => Promise<void>;
   normsStatus: string;
   qualityLevel: string;
   showPrecisePercentiles?: boolean;
@@ -230,7 +232,7 @@ export function Big5ResultShell({
       ) : null}
 
       <section data-testid="big5-actions-card" className="flex flex-wrap gap-3 rounded-2xl border border-slate-200 bg-white p-5">
-        {pdfAttemptId ? <PdfDownloadButton attemptId={pdfAttemptId} locked={reportLocked} accessProjection={accessProjection} locale={locale} taiwanPdf={taiwanPdf} /> : null}
+        {pdfAttemptId ? <PdfDownloadButton attemptId={pdfAttemptId} locked={reportLocked} accessProjection={accessProjection} locale={locale} taiwanPdf={taiwanPdf} onDownloadPdf={onDownloadPdf} /> : null}
         <Link href={historyDisplayHref(historyHref, displayLocale)} className={buttonVariants({ variant: "outline" })}>{displayLocale === "zh-TW" ? "歷史紀錄" : isZh ? "历史" : "History"}</Link>
         <Link href={historyDisplayHref(compareHref, displayLocale)} className={buttonVariants({ variant: "outline" })}>{displayLocale === "zh-TW" ? "比較" : isZh ? "对比" : "Compare"}</Link>
         <Link href={retakeHref} className={buttonVariants({ variant: "outline" })}>{taiwan ? "重新測驗" : isZh ? "复测" : "Retake"}</Link>

@@ -394,7 +394,7 @@ export function HistoryChapter({ report, locale = "zh" }: { report: DeepReportDa
   const copy = historyChrome[locale];
   return <section id="chapter-6" className={ui.section}><SectionHeading number="06" title={copy.title} />
     <article data-reading-person={person.id} className={`${edition.panel} ${edition.person}`}>
-      <Image src={`/images/global-history/${person.id}.jpg`} alt="" width={65} height={78} unoptimized />
+      <Image src={`/images/global-history/${person.id}.jpg`} alt="" width={65} height={78} loading="eager" unoptimized />
       <div>
         <p className={edition.cardMeta}>{person.field}</p>
         <h3>{person.name}</h3>

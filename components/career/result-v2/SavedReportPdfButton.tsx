@@ -12,25 +12,25 @@ export const downloadStatus = {
   en: { loading: "Preparing the PDF…", denied: "This report cannot be downloaded. Check your account and report access.", error: "The PDF could not be generated. Try again." },
 } as const;
 
-export function SavedReportPdfButton({ locale, authorize }: { locale: Career94ReportLocale; authorize: () => Promise<boolean> }) {
+export function SavedReportPdfButton({ locale, authorize, scope = "[data-reading-report]" }: { locale: Career94ReportLocale; authorize: () => Promise<boolean>; scope?: string }) {
   const [state, setState] = useState<"idle" | "loading" | "denied" | "error">("idle");
   const copy = downloadStatus[locale];
 
   async function download(event: MouseEvent<HTMLButtonElement>) {
-    const report = event.currentTarget.closest<HTMLElement>("[data-reading-report]");
+    const report = event.currentTarget.closest<HTMLElement>(scope);
     if (!report || state === "loading") return;
     setState("loading");
+    let denied = false;
     try {
-      if (!await authorize()) {
-        setState("denied");
-        return;
-      }
-      if (!report.isConnected) return;
-      const { downloadSavedReportPdf } = await import("./downloadSavedReportPdf");
-      await downloadSavedReportPdf(report, locale);
+      const { downloadReportImageA4 } = await import("@/lib/result-export/reportImageA4");
+      await downloadReportImageA4(report, `FermatMind-Career94-${locale}-A4.pdf`, async () => {
+        const allowed = await authorize();
+        denied = !allowed;
+        return allowed;
+      });
       setState("idle");
     } catch {
-      setState("error");
+      setState(denied ? "denied" : "error");
     }
   }
 

@@ -30,7 +30,21 @@ export type Career94Result = {
   premium?: Career94Premium;
 };
 
-export const careerAssessmentEndpoint = `${process.env.NODE_ENV === "development" ? "/api" : resolveApiBaseUrl()}/v0.5/career-assessment`;
+const useCareerProxy = process.env.NODE_ENV === "development" || process.env.NEXT_PUBLIC_USE_SAME_ORIGIN_API_PROXY === "true";
+export const careerAssessmentEndpoint = `${useCareerProxy ? "/api" : resolveApiBaseUrl()}/v0.5/career-assessment`;
+
+export async function hasComplimentaryCareer94Report(): Promise<boolean> {
+  const token = getFmToken();
+  if (!token) return false;
+
+  const response = await fetch(`${careerAssessmentEndpoint}/complimentary-report`, {
+    cache: "no-store",
+    credentials: "omit",
+    headers: { Authorization: `Bearer ${token}`, Accept: "application/json" },
+    signal: abortAfter(5000),
+  });
+  return response.ok && (await response.json()).available === true;
+}
 
 export async function requestCareer94Result(path: string, body?: object, signal?: AbortSignal): Promise<Career94Result> {
   const resultToken = !body ? readResultAccessTokenForAttempt(path.slice(1)) : null;

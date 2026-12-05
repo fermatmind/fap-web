@@ -120,6 +120,11 @@ export function Career94SavedResult({ locale, attemptId, reading = false }: { lo
     {result.unlocked && <SavePaidReport attemptId={attemptId} locale={locale} />}
     <CareerAssessmentResult model={model} locale={baseLocale} displayLocale={locale}
       premium={result.unlocked ? result.premium : undefined}
+      pdfAction={result.unlocked && result.premium ? <SavedReportPdfButton locale={locale} scope="[data-career94-premium-report]" authorize={async () => {
+        const fresh = await requestCareer94Result(`/${attemptId}`);
+        return fresh.unlocked === true && fresh.attempt_id.toLowerCase() === attemptId.toLowerCase()
+          && fresh.market === result.market && JSON.stringify(fresh.premium) === JSON.stringify(result.premium);
+      }} /> : undefined}
       purchase={result.order_no && !result.unlocked && result.payment_state !== "canceled" ? (
         <p role="status">{result.payment_state === "refunded" ? t.refunded : t.hasOrder}{" "}
           <Link className="underline" href={`/${locale}/pay/${pending ? "resume" : "wait"}?order_no=${encodeURIComponent(result.order_no)}`}>

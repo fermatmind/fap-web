@@ -35,7 +35,7 @@ export function RiasecPaidResult({ data, purchase, locale, pdfAction }: { data: 
   ) : undefined;
   return <div data-result-visible-root ref={root}>
     {unlocked ? <div className="mx-auto max-w-7xl px-4 pb-12"><SavePaidReport attemptId={purchase.attempt_id} locale={locale} /><RiasecReadingReport viewModel={model} locale={sourceLocale} displayLocale={locale}
-      actions={pdfAction ?? <button type="button" onClick={() => window.print()}>{t("打印或保存 PDF", "列印或儲存 PDF", "Print or save PDF")}</button>} /></div>
+      actions={pdfAction !== undefined ? pdfAction : <button type="button" onClick={() => window.print()}>{t("打印或保存 PDF", "列印或儲存 PDF", "Print or save PDF")}</button>} /></div>
       : <UnlockReportExperience model={model} locale={locale}
         mobilePurchase={mobilePurchase}
         sampleHref={sampleHref}
