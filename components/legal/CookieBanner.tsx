@@ -12,6 +12,7 @@ type BannerConsent = AnalyticsConsent;
 type BannerSnapshot = BannerConsent | "pending";
 
 const CONSENT_UPDATED_EVENT = "fm:analytics-consent-updated";
+const entertainmentPath = /^\/(?:en|zh|zh-TW)\/(?:tests\/(?:explore|play)(?!\/disc(?:\/|$))|share\/friendship)(?:\/|$)/;
 
 function subscribeConsentStore(onStoreChange: () => void) {
   window.addEventListener(CONSENT_UPDATED_EVENT, onStoreChange);
@@ -34,6 +35,7 @@ function getServerConsentSnapshot(): BannerSnapshot {
 export function CookieBanner({ traditional = false }: { traditional?: boolean } = {}) {
   const locale = useLocale();
   const pathname = usePathname() ?? "";
+  const hideBanner = entertainmentPath.test(pathname);
   const assessmentPath = /^\/(?:en|zh|zh-TW)\/(?:tests|results?|career\/(?:assessment|tests)|share\/friendship)(?:\/|$)/.test(pathname);
   const banner = useRef<HTMLDivElement>(null);
   const dict = getDictSync(locale);
@@ -56,7 +58,7 @@ export function CookieBanner({ traditional = false }: { traditional?: boolean } 
 
   useEffect(() => {
     const card = banner.current;
-    if (!card || !assessmentPath || consent !== "unknown") return;
+    if (!card || hideBanner || !assessmentPath || consent !== "unknown") return;
     const root = document.documentElement;
     const update = () => {
       const clearance = Math.ceil(window.innerHeight - card.getBoundingClientRect().top) + 8;
@@ -71,7 +73,7 @@ export function CookieBanner({ traditional = false }: { traditional?: boolean } 
       window.removeEventListener("resize", update);
       root.style.removeProperty("--fm-assessment-cookie-clearance");
     };
-  }, [assessmentPath, consent]);
+  }, [assessmentPath, consent, hideBanner]);
 
   const updateConsent = (next: Extract<BannerConsent, "granted" | "denied">) => {
     setAnalyticsConsent(next);
@@ -82,7 +84,7 @@ export function CookieBanner({ traditional = false }: { traditional?: boolean } 
     );
   };
 
-  if (!COOKIE_BANNER_ENABLED || consent !== "unknown") return null;
+  if (!COOKIE_BANNER_ENABLED || hideBanner || consent !== "unknown") return null;
 
   return (
     <div

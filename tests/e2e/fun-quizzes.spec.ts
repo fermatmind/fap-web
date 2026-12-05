@@ -169,7 +169,6 @@ test("@release enlarged bilingual quiz text stays usable at narrow width", async
     const zh = locale === "zh";
     await page.goto(`/${locale}/tests/explore/woodland-animal`);
     const decline = page.getByTestId("cookie-banner-decline");
-    if (locale === "en") await decline.click();
     await expect(decline).toHaveCount(0);
     await page.getByRole("button", { name: zh ? "开始测试" : "Start quiz", exact: true }).click();
     await expect(page.locator('#play[data-stage="answer"]')).toBeVisible();

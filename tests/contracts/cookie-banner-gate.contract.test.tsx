@@ -1,13 +1,17 @@
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import { LocaleProvider } from "@/components/i18n/LocaleContext";
 import { CookieBanner } from "@/components/legal/CookieBanner";
 import { COOKIE_BANNER_ENABLED } from "@/components/layout/siteChromeRules";
 
 const CONSENT_KEY = "fm_consent_v1";
+const route = vi.hoisted(() => ({ pathname: "/zh" }));
+
+vi.mock("next/navigation", () => ({ usePathname: () => route.pathname }));
 
 afterEach(() => {
   window.localStorage.clear();
+  route.pathname = "/zh";
 });
 
 describe("cookie banner gate contract", () => {
@@ -23,6 +27,34 @@ describe("cookie banner gate contract", () => {
     expect(await screen.findByText(/我们使用 Cookie 和分析工具来提升服务质量。/)).toBeInTheDocument();
     expect(screen.getByRole("button", { name: "接受" })).toBeInTheDocument();
     expect(screen.getByRole("button", { name: "拒绝" })).toBeInTheDocument();
+  });
+
+  it.each([
+    "/zh/tests/explore/chiikawa",
+    "/en/tests/explore/death-note/take",
+    "/zh-TW/tests/explore/gta-6-character-quiz/results/lucia-caminos",
+    "/zh/tests/play/global-history-quiz/take",
+    "/en/share/friendship/example/manage",
+  ])("hides the banner on %s without storing an analytics decision", (pathname) => {
+    route.pathname = pathname;
+
+    render(<LocaleProvider locale="zh"><CookieBanner /></LocaleProvider>);
+
+    expect(screen.queryByTestId("cookie-banner-decline")).not.toBeInTheDocument();
+    expect(window.localStorage.getItem(CONSENT_KEY)).toBeNull();
+  });
+
+  it.each([
+    "/zh/tests",
+    "/zh/tests/explore/disc/take",
+    "/zh/tests/disc-behavioral-style-test",
+    "/en/tests/big-five-personality-test-ocean-model/take",
+  ])("keeps the analytics choice available on %s", async (pathname) => {
+    route.pathname = pathname;
+
+    render(<LocaleProvider locale="zh"><CookieBanner /></LocaleProvider>);
+
+    expect(await screen.findByTestId("cookie-banner-decline")).toBeVisible();
   });
 
   it("stores granted analytics consent and hides after accept", async () => {

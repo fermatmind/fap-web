@@ -8,7 +8,7 @@ for (const locale of ["zh", "zh-TW", "en"] as const) {
     const root = `/${locale}/tests/explore/global-history-quiz`;
     await page.goto(root);
     await expect(page.getByRole("heading", { level: 1 })).toContainText(zh ? /全球[卷篇]/ : "World Edition");
-    if (locale !== "zh-TW") await page.getByTestId("cookie-banner-decline").click();
+    await expect(page.getByTestId("cookie-banner-decline")).toHaveCount(0);
     await page.locator("#take-test").getByRole("button", { name: zh ? /开始测试|開始測驗|開始測試/ : /Start quiz/ }).click();
     await page.getByRole("button", { name: zh ? /走进展馆|走進展館/ : /Enter the museum/ }).click();
     const options = page.locator('[data-stage="answer"]').getByRole("button").filter({ has: page.locator('span[aria-hidden="true"]') });
