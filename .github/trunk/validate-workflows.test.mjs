@@ -118,7 +118,7 @@ test('failed or cancelled main CI never admits a staging deployment', () => {
 
 test('push security scans do not launch scheduled regressions or cancel other event/SHA runs', () => {
   const source = readFileSync(new URL('../workflows/nightly.yml', import.meta.url), 'utf8');
-  assert.match(source, /on:\n  push:\n    branches: \[main\]\n  schedule:\n    - cron: "31 18 \* \* \*"/);
+  assert.match(source, /on:\n  push:\n    branches: \[main\]\n  schedule:\n    - cron: "31 2 \* \* \*"\n      timezone: "Asia\/Shanghai"/);
   assert.doesNotMatch(source, /workflow_dispatch:|paths-ignore:|continue-on-error:/);
   assert.match(source, /group: nightly-\$\{\{ github.repository \}\}-\$\{\{ github.event_name \}\}-\$\{\{ github.sha \}\}\n  cancel-in-progress: false/);
   const job = name => source.split(`\n  ${name}:\n`)[1].split(/\n  [a-z][\w-]*:\n/)[0];
