@@ -13,6 +13,14 @@ import { prepareArticleHtml } from "@/lib/cms/sanitizeCmsRichText";
 import { buildArticleFrontendUrl, getCmsArticle, getCmsArticleSeo, normalizeArticleSlug } from "@/lib/cms/articles";
 import { excludeFaqCopiesInMarkdown, getArticleEditorialFeatures, getSimpleMarkdownHeadings, renderSimpleMarkdown } from "@/lib/content/renderSimpleMarkdown";
 import { loadArticleRelated } from "@/lib/content/articleRelated";
+import { resolveCanonicalSlug } from "@/lib/assessmentSlugMap";
+import { CAREER_ASSESSMENT_LANDING_PATH } from "@/lib/career/assessmentEntry";
+import { hasTraditionalAssessmentSearchPath } from "@/lib/i18n/traditionalRoutes";
+import { DISC_LANDING_PATH } from "@/lib/questionnaires/discRoutes";
+import { JUNG_TEST_PATH, jungAssessmentForSlug } from "@/lib/tests/freeAssessmentLanding";
+import { isPublicTestEntryVisible } from "@/lib/tests/publicTestEntryVisibility";
+import { ATTRIBUTION_QUERY_KEYS } from "@/lib/tracking/attribution";
+import { SEO_CTA_CONTEXT_QUERY_KEYS } from "@/lib/tracking/seoCtaAttribution";
 import { buildFAQPageJsonLd } from "@/lib/seo/generateSchema";
 import { canonicalUrl, isConfiguredStagingSiteUrl } from "@/lib/site";
 import { resolveArticleHreflangGate, resolveArticleSchemaGate } from "@/lib/seo/articlePersonalityAuthority";
@@ -80,6 +88,27 @@ const markdownOptions = {
   wrapPlainTextFences: true,
 } as const;
 
+const assessmentAttributionKeys = new Set<string>([...ATTRIBUTION_QUERY_KEYS, ...SEO_CTA_CONTEXT_QUERY_KEYS]);
+
+function relatedAssessmentHref(href: string): string | null {
+  const match = /^\/(en|zh|zh-TW)\/tests\/([a-z0-9]+(?:-[a-z0-9]+)*)(\?[^#]+)?$/u.exec(href);
+  if (!match) return null;
+
+  const [, sourceLocale, slug, query = ""] = match;
+  for (const key of new URLSearchParams(query).keys()) {
+    if (!assessmentAttributionKeys.has(key)) return null;
+  }
+
+  const canonicalSlug = resolveCanonicalSlug(slug);
+  if (!isPublicTestEntryVisible({ slug: canonicalSlug })) return null;
+
+  const path = jungAssessmentForSlug(canonicalSlug) ? JUNG_TEST_PATH : `/tests/${canonicalSlug}`;
+  if (hasTraditionalAssessmentSearchPath(path) || path === CAREER_ASSESSMENT_LANDING_PATH || path === DISC_LANDING_PATH) {
+    return `/${locale}${path}${query}`;
+  }
+  return sourceLocale === locale ? null : href;
+}
+
 export default async function TraditionalArticlePage({ params }: RouteProps) {
   const { slug } = await params;
   const { article, seo, canonical, index, languages } = await loadSeo(slug);
@@ -100,10 +129,10 @@ export default async function TraditionalArticlePage({ params }: RouteProps) {
   const standaloneFaq = preparedHtml ? faqItems : excludeFaqCopiesInMarkdown(faqItems, article.contentMd, {
     locale: "zh", matchLeadingAnswerParagraphs: true,
   });
-  // Reviewed article links retain the public assessment's source-language route.
-  const assessmentLinks = (article.landingSurface?.ctaBundle ?? []).filter(
-    (item) => item.kind === "start_test" && /^\/(?:en|zh)\/tests\/[a-z0-9]+(?:-[a-z0-9]+)*$/u.test(item.href),
-  );
+  const assessmentLinks = (article.landingSurface?.ctaBundle ?? []).flatMap((item) => {
+    const href = item.kind === "start_test" ? relatedAssessmentHref(item.href) : null;
+    return href ? [{ ...item, href }] : [];
+  });
 
   return (
     <ArticleEditorialLayout locale={locale} article={article} related={related} headings={headings}

@@ -127,34 +127,66 @@ describe("editorial article CMS contract", () => {
     expect(html).toMatch(/<\/main>$/);
   });
 
-  it("renders reviewed assessment links and rejects private or unsupported destinations", async () => {
-    const slug = "traditional-assessment-links";
+  async function renderTraditionalAssessmentLinks(slug: string, links: { key: string; href: string; label: string }[]) {
     const canonical = `https://fermatmind.com/zh-TW/articles/${slug}`;
-    const publicHref = "/zh/tests/big-five-personality-test-ocean-model";
     vi.stubGlobal("fetch", vi.fn(async (input: RequestInfo | URL) => {
       if (new URL(String(input)).pathname.endsWith("/seo")) {
         return jsonResponse({ meta: { canonical, robots: "noindex,follow" } });
       }
       return jsonResponse({
         article: {
-          id: 1, org_id: 0, slug, locale: "zh-TW", title: "繁體文章", content_md: "繁體正文",
+          id: 1, org_id: 0, slug, locale: "zh-TW", title: "繁體文章",
+          content_md: "繁體正文 [原文連結](/zh/tests/holland-career-interest-test-riasec)",
           status: "published", is_public: true, is_indexable: false, published_revision_id: 27,
         },
-        landing_surface_v1: { cta_bundle: [
-          { key: "reviewed", kind: "start_test", href: publicHref, label: "查看大五人格測驗" },
-          { key: "result", kind: "start_test", href: publicHref + "/result", label: "私人結果" },
-          { key: "query", kind: "start_test", href: publicHref + "?attempt=fixture", label: "私人作答" },
-          { key: "unavailable", kind: "start_test", href: "/zh-TW/tests/big-five-personality-test-ocean-model", label: "未開放版本" },
-          { key: "external", kind: "start_test", href: "https://outside.example/zh/tests/anything", label: "站外測驗" },
-        ] },
+        landing_surface_v1: { cta_bundle: links.map((link) => ({ ...link, kind: "start_test" })) },
       });
     }));
 
-    const html = renderToStaticMarkup(await TraditionalArticlePage({ params: Promise.resolve({ slug }) }));
-    expect(html).toContain('aria-label="相關測驗"');
-    expect(html).toContain(`href="${publicHref}"`);
-    expect(html).toContain("查看大五人格測驗");
-    expect(html).not.toMatch(/私人結果|私人作答|未開放版本|站外測驗/);
+    return renderToStaticMarkup(await TraditionalArticlePage({ params: Promise.resolve({ slug }) }));
+  }
+
+  it.each([
+    ["after-holland-test-compare-job-postings", "holland-career-interest-test-riasec"],
+    ["enneagram-5w4-vs-5w6", "enneagram-personality-test-nine-types"],
+    ["iq-test-growth-guide", "iq-test-intelligence-quotient-assessment"],
+    ["eq-test-tool-guide", "eq-test-emotional-intelligence-assessment"],
+  ])("renders the Traditional canonical assessment on %s", async (articleSlug, testSlug) => {
+    const html = await renderTraditionalAssessmentLinks(articleSlug, [
+      { key: "reviewed", href: `/zh/tests/${testSlug}`, label: "開始測驗" },
+    ]);
+    const nav = html.match(/<nav aria-label="相關測驗".*?<\/nav>/u)?.[0];
+    expect(nav).toContain(`href="/zh-TW/tests/${testSlug}"`);
+    expect(nav).not.toContain('href="/zh/');
+    expect(html).toMatch(/href="\/zh\/tests\/holland-career-interest-test-riasec"[^>]*><span>原文連結<\/span>/u);
+  });
+
+  it("uses the canonical locale target for a legacy slug and preserves attribution and source fallback", async () => {
+    const fallback = "/en/tests/eq-sjt-scenario-emotional-judgment-test?utm_source=article";
+    const html = await renderTraditionalAssessmentLinks("traditional-assessment-fallback", [
+      { key: "alias", href: "/en/tests/riasec-test?utm_source=article&entry_surface=article_detail", label: "霍蘭德測驗" },
+      { key: "fallback", href: fallback, label: "英語測驗" },
+      { key: "existing", href: "/zh-TW/tests/big-five-personality-test-ocean-model", label: "大五人格測驗" },
+    ]);
+    const nav = html.match(/<nav aria-label="相關測驗".*?<\/nav>/u)?.[0];
+    expect(nav).toContain('href="/zh-TW/tests/holland-career-interest-test-riasec?utm_source=article&amp;entry_surface=article_detail"');
+    expect(nav).not.toContain("/tests/riasec-test");
+    expect(nav).toContain(`href="${fallback}"`);
+    expect(nav).toContain('href="/zh-TW/tests/big-five-personality-test-ocean-model"');
+  });
+
+  it("rejects private, hidden and unsupported assessment destinations", async () => {
+    const publicHref = "/zh/tests/big-five-personality-test-ocean-model";
+    const html = await renderTraditionalAssessmentLinks("traditional-assessment-ineligible", [
+      { key: "result", href: publicHref + "/result", label: "私人結果" },
+      { key: "query", href: publicHref + "?utm_source=article&attempt=fixture", label: "私人作答" },
+      { key: "unavailable", href: "/zh-TW/tests/eq-sjt-scenario-emotional-judgment-test", label: "未開放版本" },
+      { key: "retired", href: "/zh/tests/jung-cognitive-functions", label: "已退役測驗" },
+      { key: "noindex", href: "/en/tests/clinical-combo-68", label: "未公開推廣" },
+      { key: "external", href: "https://outside.example/zh/tests/anything", label: "站外測驗" },
+    ]);
+    expect(html).not.toContain('aria-label="相關測驗"');
+    expect(html).not.toMatch(/私人結果|私人作答|未開放版本|已退役測驗|未公開推廣|站外測驗/u);
   });
 
   it("renders published article language navigation independently of noindex metadata", async () => {
