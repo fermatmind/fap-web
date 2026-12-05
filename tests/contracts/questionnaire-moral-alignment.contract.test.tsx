@@ -118,7 +118,9 @@ describe("T009 original two-axis Moral Alignment Test", () => {
       for (const locale of ["en", "zh"] as const) {
         const props = { params: Promise.resolve({ locale, slug: quiz.slug }) }, path = `/${locale}/tests/explore/moral-alignment`;
         const html = renderToStaticMarkup(await entry.default(props)), metadata = await entry.generateMetadata(props);
-        expect(metadata.alternates?.canonical).toBe(`https://fermatmind.com${path}`); expect(metadata.title).toBe(quiz.seoTitle[locale]);
+        expect(metadata.alternates?.canonical).toBe(`https://fermatmind.com${path}`); expect(metadata.title).toBe(locale === "en"
+          ? "Moral Alignment Test: 3×3 D&D Alignment Grid (24 Questions)"
+          : "道德阵营测试：测出你的九宫格位置（24题）");
         const entryDom = document.createElement("div"); entryDom.innerHTML = html;
         expect(entryDom.textContent).toContain(quiz.guide.find(s => s.id === "display-bands")!.paragraphs[0][locale]);
         expect(entryDom.textContent).toContain(quiz.guide.find(s => s.id === "attribution")!.paragraphs[0][locale]);

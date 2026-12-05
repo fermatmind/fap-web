@@ -1,5 +1,7 @@
 "use client";
 
+import { personalShareCopy } from "@/lib/questionnaires/personalShareCopy";
+
 import { recordEntertainmentActivity } from "@/lib/entertainment/activity";
 import Image from "next/image";
 import Link from "next/link";
@@ -134,11 +136,12 @@ export function ResultHonorCard({ slug, locale, theme, shortTitle, matches, runn
   const monogram = tied ? tieMonogram : (names[0].match(/[\p{L}\p{N}]/u)?.[0] ?? "◇").toUpperCase();
   const url = archetypeCardUrl(locale, slug);
   const metricResult = scale && metrics?.kind === "scalar" ? [scale.display, ...names].join(" · ") : names.join(" · ");
-  const payload = storyMode ? storySharePayload(locale, shortTitle, names, storyMode, url) : metrics ? metricSharePayload(locale, shareTitle ?? shortTitle, url, shareEntryOnly ? undefined : metricResult,
+  const personal = onRetake && !shareEntryOnly ? personalShareCopy(slug, locale, names, age?.value) : undefined;
+  const payload = personal ? { title: shareTitle ?? shortTitle, ...personal } : storyMode ? storySharePayload(locale, shortTitle, names, storyMode, url) : metrics ? metricSharePayload(locale, shareTitle ?? shortTitle, url, shareEntryOnly ? undefined : metricResult,
     !shareEntryOnly && metrics.kind === "practice" ? names[0] : undefined, reading?.soulVerdict) : shareEntryOnly ? { title: shareTitle ?? shortTitle, text: shareTitle ?? shortTitle, url }
       : archetypeSharePayload(locale, shortTitle, names, runnerUp, reading?.soulVerdict, url, age?.share);
   const publicTitle = shareTitle ?? shortTitle;
-  const caption = `${payload.text}\n${url}`;
+  const caption = `${payload.text}\n${payload.url}`;
   const filename = `fermatmind-${slug}-${locale}.png`;
 
   async function prepare(open: boolean) {

@@ -18,11 +18,12 @@ export function resourceMetadata(locale: FriendshipDisplayLocale, kind: PageKind
   const path = `/${locale}${PUBLIC_PATH}${suffix}`;
   if (locale === "zh-TW") {
     const copy = friendshipCopy(locale);
+    const localizedTitle = kind === "home" ? "朋友默契測驗：你有多了解我？" : copy(title);
     return traditionalSearchMetadata(path, {
-      title: copy(title), description: copy(description), alternates: { canonical: path },
+      title: localizedTitle, description: copy(description), alternates: { canonical: path },
       robots: { index: false, follow: true },
-      openGraph: { title: copy(title), description: copy(description), locale: "zh_TW", url: path, images: [friendshipCover] },
-      twitter: { card: "summary_large_image", title: copy(title), description: copy(description), images: [friendshipCover] },
+      openGraph: { title: localizedTitle, description: copy(description), locale: "zh_TW", url: path, images: [friendshipCover] },
+      twitter: { card: "summary_large_image", title: localizedTitle, description: copy(description), images: [friendshipCover] },
     });
   }
   return buildPageMetadata({ locale, pathname: path, title, description, imagePath: friendshipCover,

@@ -24,7 +24,9 @@ export function invitationMessage(locale: FriendshipDisplayLocale, result?: Resu
   if (result) return locale !== "en"
     ? copy`我猜中 ${result.correct}/${result.total} 题。你能在这份挑战里超过我吗？`
     : `I got ${result.correct}/${result.total}. Can you beat my score on this quiz?`;
-  return locale !== "en"
-    ? copy("你有多了解我？来猜我的选择，看看你能猜中多少题。")
-    : "Think you know me? Guess my choices and see how many you get right.";
+  return {
+    en: "How well do you know me? Guess my answers and compare scores.",
+    zh: "我选好答案了，你能猜中几题？",
+    "zh-TW": "我選好答案了，你猜得中幾題？",
+  }[locale];
 }

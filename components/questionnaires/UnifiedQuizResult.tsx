@@ -1,5 +1,7 @@
 "use client";
 
+import { personalShareCopy } from "@/lib/questionnaires/personalShareCopy";
+
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { cardArtworkPath, cardEntryUrl, cardSceneHtml, isCardSummary, type CardSummary } from "@/lib/questionnaires/unifiedCard/scene.mjs";
 import type { ShareMethod } from "@/lib/entertainment/activity";
@@ -125,7 +127,8 @@ function CardView({ card, onRetake, onShare, caption }: {
   }
 
   async function share() {
-    const text = caption ?? `${card.names.join(" · ")}\n${url}`;
+    const personal = personalShareCopy(card.quiz, card.locale, card.names, card.body.kind === "spectrum" ? card.body.value : undefined);
+    const text = caption ?? (personal ? `${personal.text}\n${personal.url}` : `${card.names.join(" · ")}\n${url}`);
     if (card.quiz === "seven-sins-virtues-test" && typeof navigator.share === "function") {
       try {
         await navigator.share({ text });
