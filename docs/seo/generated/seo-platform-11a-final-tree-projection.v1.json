@@ -18,7 +18,7 @@
   },
   "source_repository_snapshot": {
     "repository": "fap-web",
-    "sha": "bbbf57f88d1ab267c3888b1f978b37e5a5512a18",
+    "sha": "c2a4a7592cafa3ed3fa2e85500bda60aed288214",
     "evidence_state": "verified_worktree"
   },
   "fixed_boundaries": {
@@ -1124,8 +1124,8 @@
     },
     {
       "path": ".github/workflows/ci.yml",
-      "sha256": "de9e7cadee09d4418a2a91b2ddd59b7b4045f74259f4036ab9a7777b430f9d44",
-      "byte_size": 21733,
+      "sha256": "3aaaeb0946aba60176ee9d283c0340ae9a25f131666908bdc704b3a3fc65d8ef",
+      "byte_size": 22197,
       "classification": "deterministic_tool"
     },
     {
@@ -1136,8 +1136,8 @@
     },
     {
       "path": ".github/workflows/nightly.yml",
-      "sha256": "4148168932ba8835d2a53874ed49835bdec538ded1abf2cf57ca996a7a96ef6b",
-      "byte_size": 6320,
+      "sha256": "bdfc446a5bd9364fd2053f7b99849cdc3464f8612826f3bc249bdcaa35691fc6",
+      "byte_size": 6949,
       "classification": "deterministic_tool"
     },
     {
@@ -2953,5 +2953,5 @@
       "classification": "contract_only"
     }
   ],
-  "projection_self_hash": "42c5ee3c73f7293537b5379601eba16756c12c76e629ffd9b3686d56814fe981"
+  "projection_self_hash": "c7d35dc494f81ab0dd80b1142c1991ca40a9acd5eb5964ab0846cec35e345f9a"
 }
