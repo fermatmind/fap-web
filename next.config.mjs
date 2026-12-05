@@ -204,6 +204,8 @@ const nextConfig = {
       "./lib/**/*",
       "./next-sitemap.config.js",
       "./next.config.mjs",
+      // The Hong Kong card renderer is deployed independently of the web application.
+      "./ops/cards-preview/**/*",
       "./playwright.config.ts",
       "./playwright.visual.config.ts",
       "./pnpm-lock.yaml",
