@@ -4,6 +4,9 @@ import path from 'node:path';
 
 const cookieBannerScenario = 'tests/e2e/cookie-banner-mobile.spec.ts';
 const cookieBannerInputs = new Set([
+ '.github/workflows/ci.yml',
+ 'next.config.mjs',
+ 'playwright.config.ts',
  'app/(localized)/[locale]/layout.tsx',
  'app/globals.css',
  'components/layout/siteChromeRules.ts',
@@ -13,6 +16,8 @@ const cookieBannerInputs = new Set([
  'components/questionnaires/QuestionnaireTakeDocument.tsx',
  'components/questionnaires/QuestionnaireTakeEntry.tsx',
  'components/questionnaires/QuestionnaireTake.module.css',
+ 'components/questionnaires/QuestionnaireReports.tsx',
+ 'components/questionnaires/QuestionnaireMiniVirtuesReport.tsx',
  'components/questionnaires/SevenSinsBigFiveCta.tsx',
  'components/questionnaires/SevenSinsOverview.module.css',
  'components/questionnaires/SevenSinsPersonalCard.tsx',
@@ -41,6 +46,16 @@ export function selectE2eTests(inputs,root=process.cwd()) {
  if(inputs.some(input=>!consumed.has(input)))throw new Error('CHANGED_E2E_CONSUMER_SELECTION_EMPTY');
  return selected.sort();
 }
+export function releaseTestChanges(classification, sha, base = classification?.scope?.validation_base_sha) {
+ const paths=classification?.validation_paths;
+ if(classification?.candidate_sha!==sha || classification?.scope?.validation_base_sha!==base
+   || !Array.isArray(classification.paths) || !Array.isArray(paths) || !paths.length
+   || paths.some(path=>!classification.paths.includes(path))){
+  throw new Error('CHANGED_TEST_CLASSIFICATION_BINDING_HOLD');
+ }
+ return paths.map(path=>({path,status:existsSync(path)?'M':'D'}));
+}
+
 export function changedTestPlan(changes, {vitest=false,root=process.cwd()}={}) {
  const plan={php:[],node:[],python:[],shell:[],removed:[],vitest:[],e2e:[],unsupported:[]};
  const e2eInputs=[];
@@ -122,7 +137,10 @@ if(import.meta.url===`file://${process.argv[1]}`){
  if(!/^[a-f0-9]{40}$/.test(base??'')||!/^[a-f0-9]{40}$/.test(head??''))throw new Error('Changed test SHA binding is required');
  const fields=execFileSync('git',['diff','--no-renames','--name-status','-z',base,head]).toString().split('\0').filter(Boolean);
  const changes=[];for(let i=0;i<fields.length;i+=2)changes.push({status:fields[i],path:fields[i+1]});
- const plan=changedTestPlan(changes,{vitest:typed});
+ const scopedChanges=process.env.CHANGED_TEST_CLASSIFICATION
+   ? releaseTestChanges(JSON.parse(readFileSync(process.env.CHANGED_TEST_CLASSIFICATION,'utf8')),head,base)
+   : changes;
+ const plan=changedTestPlan(scopedChanges,{vitest:typed});
  // The classifier already ran all tracked trunk Node contracts on this SHA.
  if(process.env.TRUNK_TESTS_VERIFIED_SHA){
    if(process.env.TRUNK_TESTS_VERIFIED_SHA!==head || process.env.GITHUB_SHA!==head)throw new Error('CHANGED_TEST_REUSE_SHA_HOLD');

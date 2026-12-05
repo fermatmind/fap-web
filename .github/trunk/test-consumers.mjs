@@ -29,8 +29,7 @@ export function selectTests(changed, root=process.cwd()) {
   const consumed=new Set([...closures.values()].flatMap(s=>[...s]));
   const runtime=changed.filter(p=>!/(?:^|\/)(?:test_[^/]+|[^/]+_test)\.(?:py|sh)$/.test(p)&&!/^(?:docs|tests|\.agents)\//.test(p)&&!p.endsWith('AGENTS.md')&&!/\.test\.[cm]?[jt]sx?$/.test(p));
   const full=runtime.some(p=>/^(?:package\.json|pnpm-lock\.yaml|tsconfig|next\.config|vitest\.config|\.github\/|scripts\/testing\/)/.test(p)||!consumed.has(p));
-  const core=tests.filter(p=>[...closures.get(p)].some(input=>/^lib\/(?:api|auth|payments?)(?:\/|\.)/.test(input)));
-  const selected=full?tests:tests.filter(p=>changed.some(input=>closures.get(p).has(input))||(runtime.length&&core.includes(p)));
+  const selected=full?tests:tests.filter(p=>changed.some(input=>closures.get(p).has(input)));
   // Changed test files are never silently excluded by a quarantine/group list.
   for(const file of changed.filter(p=>/^tests\/.*\.test\.[jt]sx?$/.test(p))) if(known.has(file)&&!selected.includes(file)) selected.push(file);
   selected.sort();
@@ -39,12 +38,14 @@ export function selectTests(changed, root=process.cwd()) {
 }
 export function validateTestSelection(classification,sha,knownFiles,root=null) {
   const plan=classification?.test_selection;
+  const paths=classification?.validation_paths ?? classification?.paths;
   if(classification?.candidate_sha!==sha||! /^[a-f0-9]{40}$/.test(sha??'')||plan?.schema_version!=='fap.test_selection.v1'
-    ||JSON.stringify(plan.paths)!==JSON.stringify([...new Set(classification.paths)].sort())||!Array.isArray(plan.files)
+    ||!Array.isArray(paths)||!Array.isArray(classification.paths)||paths.some(path=>!classification.paths.includes(path))
+    ||JSON.stringify(plan.paths)!==JSON.stringify([...new Set(paths)].sort())||!Array.isArray(plan.files)
     ||plan.files.some(p=>!knownFiles.includes(p))||new Set(plan.files).size!==plan.files.length
     ||(plan.contracts_required&&plan.files.length===0)||plan.contracts_required!==(plan.files.length>0)) throw new Error('TEST_SELECTION_BINDING_HOLD');
   const shards=[1,2,3,4].filter(n=>plan.files.some((_,i)=>i%4===n-1));
   if(JSON.stringify(plan.shards)!==JSON.stringify(shards)) throw new Error('TEST_SELECTION_BINDING_HOLD');
-  if(root && JSON.stringify(selectTests(classification.paths,root))!==JSON.stringify(plan)) throw new Error('TEST_SELECTION_CONSUMER_SCOPE_HOLD');
+  if(root && JSON.stringify(selectTests(paths,root))!==JSON.stringify(plan)) throw new Error('TEST_SELECTION_CONSUMER_SCOPE_HOLD');
   return plan;
 }

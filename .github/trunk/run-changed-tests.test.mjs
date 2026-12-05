@@ -1,5 +1,5 @@
 import test from 'node:test';import assert from 'node:assert/strict';
-import {changedTestPlan,runChangedTests,browserShardNumbers} from './run-changed-tests.mjs';
+import {changedTestPlan,runChangedTests,browserShardNumbers,releaseTestChanges} from './run-changed-tests.mjs';
 test('localized assessment modules are product routes while named and nested tests remain selected',()=>{
  const route='app/(localized)/[locale]/tests/[slug]/take/';
  const contract='tests/contracts/big5-take-attempt-priming.contract.test.tsx';
@@ -175,4 +175,17 @@ test('CookieBanner product changes select the mobile browser gate without select
  assert.deepEqual(plan.e2e,[scenario]);
  assert.deepEqual(changedTestPlan([{status:'M',path:productPath}],{vitest:true}).e2e,[scenario]);
  assert.deepEqual(changedTestPlan([{status:'M',path:'README.md'}],{vitest:true}).e2e,[]);
+});
+
+
+test('browser jobs consume the same SHA-bound paths as classification', () => {
+ const head='a'.repeat(40), base='b'.repeat(40);
+ const path='components/legal/DeferredCookieBanner.tsx';
+ const classification={candidate_sha:head,scope:{validation_base_sha:base},
+   paths:[path,'tests/e2e/older.spec.ts'],validation_paths:[path]};
+ const plan=changedTestPlan(releaseTestChanges(classification,head,base),{vitest:true});
+ assert.deepEqual(plan.e2e,['tests/e2e/cookie-banner-mobile.spec.ts']);
+ assert.throws(()=>releaseTestChanges(classification,base),/BINDING/);
+ assert.throws(()=>releaseTestChanges(classification,head,head),/BINDING/);
+ assert.throws(()=>releaseTestChanges({...classification,validation_paths:['foo']},head),/BINDING/);
 });

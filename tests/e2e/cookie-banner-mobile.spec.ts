@@ -29,3 +29,15 @@ test("390px English Seven Sins can be completed without a CookieBanner or consen
   await expect(banner).toHaveCount(0);
   expect(await page.evaluate(() => localStorage.getItem("fm_consent_v1"))).toBeNull();
 });
+
+test("1280px English Death Note can advance a fresh answer with no consent choice", async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 720 });
+  await page.goto("/en/tests/explore/death-note");
+  await page.getByRole("button", { name: "Start test", exact: true }).click();
+  const firstQuestion = await page.locator("legend").first().textContent();
+  await page.locator('input[value="B"]').check();
+  await page.getByRole("button", { name: "Next", exact: true }).click({ timeout: 10000 });
+  await expect(page.locator("legend").first()).not.toHaveText(firstQuestion!);
+  await expect(page.locator('[data-cookie-banner="true"]')).toHaveCount(0);
+  expect(await page.evaluate(() => localStorage.getItem("fm_consent_v1"))).toBeNull();
+});

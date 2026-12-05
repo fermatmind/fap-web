@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
-import { productionBaseline, classifyRelease } from './classify-release.mjs';
+import { productionBaseline, classifyRelease, verifiedFirstAttemptCi } from './classify-release.mjs';
 
 const prod = 'a'.repeat(40), before = 'b'.repeat(40), head = 'c'.repeat(40);
 const run = (id, sha = prod) => ({ id, head_sha: sha, status: 'completed', conclusion: 'success', head_branch: 'main', event: 'workflow_run', run_attempt: 1 });
@@ -21,6 +21,37 @@ test('tests-only correction carries the unreleased runtime and its validation sc
   assert.equal(result.scope.validation_base_sha, prod);
   assert.equal(result.scope.push_base_sha, before);
   assert.equal(result.scope.production_deploy_run_id, 7);
+});
+
+test('only a verified test-only predecessor can omit untouched browser files', () => {
+  const oldSpec = 'tests/e2e/previous.spec.ts';
+  const newSpec = 'tests/e2e/current.spec.ts';
+  const runtime = 'components/questionnaires/QuestionnaireRunner.tsx';
+  const input = {
+    pushBase: before, head, baseline: {sha: prod}, isAncestor: () => true,
+    diffPaths: (base, target) => target === before ? [oldSpec]
+      : base === before ? [newSpec, runtime] : [oldSpec, newSpec, runtime],
+  };
+  assert.deepEqual(classifyRelease(input).validation_paths, [runtime, newSpec, oldSpec]);
+  const verified = classifyRelease({...input, verifiedPreviousTests: true});
+  assert.deepEqual(verified.validation_paths, [runtime, newSpec]);
+  assert.deepEqual(verified.paths, [runtime, newSpec, oldSpec]);
+  const stillChanged = classifyRelease({...input, verifiedPreviousTests: true,
+    diffPaths: (base, target) => target === before ? [oldSpec] : [oldSpec, runtime]});
+  assert.deepEqual(stillChanged.validation_paths, [runtime, oldSpec]);
+  const mixed = classifyRelease({...input, verifiedPreviousTests: true,
+    diffPaths: (base, target) => target === before ? [oldSpec, runtime]
+      : base === before ? [newSpec, runtime] : [oldSpec, newSpec, runtime]});
+  assert.deepEqual(mixed.validation_paths, mixed.paths);
+});
+
+test('prior browser results require a completed exact main push CI on its first attempt', () => {
+  const ci = {...run(7, before), event: 'push'};
+  assert.equal(verifiedFirstAttemptCi([ci],before),true);
+  for (const change of [{conclusion:'failure'},{status:'in_progress'},{head_sha:head},{head_branch:'other'},{event:'pull_request'},{run_attempt:2}]) {
+    assert.equal(verifiedFirstAttemptCi([{...ci,...change}],before),false);
+  }
+  assert.equal(verifiedFirstAttemptCi([ci,ci],before),false);
 });
 
 test('docs-only changes after an accepted runtime release still skip deployment', () => {

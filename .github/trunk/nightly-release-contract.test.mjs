@@ -58,11 +58,14 @@ test("Nightly runs full non-browser checks with the history the contracts requir
   for (const command of ["pnpm audit --prod --audit-level high", "node --test .github/trunk/*.test.mjs"]) {
     assert.match(stepWithCommand(source, command).source, /^if: \$\{\{ !cancelled\(\) && steps\.dependencies\.outcome == 'success' \}\}/);
   }
-  for (const command of ["pnpm test:a11y", "pnpm verify:pr", "pnpm perf:audit:public"]) {
+  for (const command of ["pnpm test:a11y", "pnpm perf:audit:public"]) {
     assert.match(stepWithCommand(source, command).source, /^if: \$\{\{ !cancelled\(\) \}\}/);
   }
   assert.match(pkg.scripts["test:a11y"], /vitest run tests\/a11y/);
-  assert.match(pkg.scripts["verify:pr"], /^pnpm lint \. && /);
+  assert.match(source, /name: Lint all tracked sources[\s\S]+git ls-files -z/);
+  for (const command of ["pnpm typecheck", "NEXT_PUBLIC_SITE_URL=https://fermatmind.com pnpm build", "pnpm test:contract"]) {
+    assert.match(stepWithCommand(source, command).source, /^if: \$\{\{ !cancelled\(\) && steps\.dependencies\.outcome == 'success' \}\}/);
+  }
   assert.match(source, /- if: \$\{\{ !cancelled\(\) \}\}\n        uses: actions\/upload-artifact@/);
   assert.match(source, /^            generated\/performance\/$/m);
 });

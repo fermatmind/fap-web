@@ -65,8 +65,18 @@ jobs:
         run: node --test .github/trunk/*.test.mjs
       - if: ${{ !cancelled() }}
         run: pnpm test:a11y
-      - if: ${{ !cancelled() }}
-        run: pnpm verify:pr
+      - name: Lint all tracked sources
+        if: ${{ !cancelled() && steps.dependencies.outcome == 'success' }}
+        run: |
+          set -euo pipefail
+          git ls-files -z -- '*.js' '*.jsx' '*.mjs' '*.cjs' '*.ts' '*.tsx' '*.mts' '*.cts' ':!:next-env.d.ts' |
+            xargs -0 -r -n 40 pnpm exec eslint --max-warnings=0 --
+      - if: ${{ !cancelled() && steps.dependencies.outcome == 'success' }}
+        run: pnpm typecheck
+      - if: ${{ !cancelled() && steps.dependencies.outcome == 'success' }}
+        run: NEXT_PUBLIC_SITE_URL=https://fermatmind.com pnpm build
+      - if: ${{ !cancelled() && steps.dependencies.outcome == 'success' }}
+        run: pnpm test:contract
       - if: ${{ !cancelled() }}
         run: pnpm perf:audit:public
       - if: ${{ !cancelled() }}

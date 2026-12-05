@@ -41,15 +41,16 @@ test("every selected contract shard installs pinned Node before dependencies", (
 });
 
 
-test("browser modes retain selected scenarios in isolated jobs after fast failures", () => {
+test("browser modes start after classification and independently of release build and contracts", () => {
   const ci = readFileSync(new URL("../workflows/ci.yml", import.meta.url), "utf8");
   const build = ci.split("  build:\n")[1].split("\n  browser-tests:\n")[0];
   const browser = ci.split("  browser-tests:\n")[1].split("\n  contract-shards:\n")[0];
   assert.doesNotMatch(build, /playwright|run-changed-tests/);
-  assert.match(browser, /needs: \[classify, build, contracts\]/);
+  assert.match(browser, /^    needs: classify$/m);
   const condition = browser.match(/if: \$\{\{ (.+) \}\}/)[1];
   assert.match(condition, /!cancelled\(\)/, "skipped contract shards must not implicitly skip selected browser tests");
   const evaluate = new Function("needs", "cancelled", `return ${condition};`);
+  assert.doesNotMatch(condition, /needs\.(build|contracts)/);
   const needs = {
     classify: { result: "success", outputs: { browser_tests_required: 'true' } },
     build: { result: "success" }, contracts: { result: "success" },
@@ -58,11 +59,12 @@ test("browser modes retain selected scenarios in isolated jobs after fast failur
   assert.equal(selected(), true);
   assert.equal(selected(needs, true), false);
   assert.equal(selected({ ...needs, classify: { ...needs.classify, outputs: { browser_tests_required: 'false' } } }), false);
-  for (const job of ["classify", "build", "contracts"]) {
-    for (const result of ["failure", "cancelled", "skipped"]) {
-      assert.equal(selected({ ...needs, [job]: { ...needs[job], result } }), false);
-    }
+  for (const result of ["failure", "cancelled", "skipped"]) {
+    assert.equal(selected({ ...needs, classify: { ...needs.classify, result } }), false);
+    assert.equal(selected({ ...needs, build: {result}, contracts: {result} }), true);
   }
+  assert.match(browser, /CHANGED_TEST_CLASSIFICATION: trunk-path-classification.json/);
+  assert.match(browser, /actions\/download-artifact@/);
   assert.match(browser, /^      fail-fast: false$/m);
   assert.match(browser, /server_mode: \[default, production\]/);
   assert.match(browser, /PLAYWRIGHT_SERVER_MODE: \$\{\{ matrix\.server_mode \}\}/);
@@ -97,6 +99,21 @@ test("exact-SHA receipt rejects failed, cancelled or missing selected browser mo
       assert.equal(evaluate(true, "success", {[job]: {result}}), false);
     }
   }
+});
+
+test('failed or cancelled main CI never admits a staging deployment', () => {
+  const deploy = readFileSync(new URL('../workflows/deploy.yml', import.meta.url), 'utf8');
+  const policy = deploy.split('  policy:\n')[1].split('\n  staging:')[0];
+  const staging = deploy.split('  staging:\n')[1].split('\n  production:')[0];
+  const condition = policy.match(/^    if: >-\n((?:      .+\n)+)/m)[1].trim();
+  const allowed = new Function('github', `return ${condition}`);
+  const run = {head_branch: 'main', event: 'push', conclusion: 'success', run_attempt: 1};
+  assert.equal(allowed({event: {workflow_run: run}, run_attempt: 1}), true);
+  for (const conclusion of ['failure', 'cancelled', 'skipped']) {
+    assert.equal(allowed({event: {workflow_run: {...run, conclusion}}, run_attempt: 1}), false);
+  }
+  assert.match(staging, /^    needs: policy$/m);
+  assert.match(staging, /^    if: needs\.policy\.outputs\.deploy == 'true'$/m);
 });
 
 test('push security scans do not launch scheduled regressions or cancel other event/SHA runs', () => {

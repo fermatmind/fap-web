@@ -46,7 +46,7 @@ export async function productionBaseline({ listRuns, listJobs, candidateSha, ski
   }
 }
 
-export function classifyRelease({ pushBase, head, baseline, diffPaths, isAncestor }) {
+export function classifyRelease({ pushBase, head, baseline, diffPaths, isAncestor, verifiedPreviousTests = false }) {
   if (![pushBase, head, baseline.sha].every(validSha)
     || !isAncestor(pushBase, head) || !isAncestor(baseline.sha, head)) {
     throw new Error('Indeterminate or non-forward release baseline');
@@ -56,8 +56,16 @@ export function classifyRelease({ pushBase, head, baseline, diffPaths, isAncesto
   const pendingPaths = diffPaths(baseline.sha, head);
   const pendingRuntime = pendingPaths.length > 0 && classifyPaths(pendingPaths).deploy;
   const classification = pendingRuntime ? classifyPaths([...pushPaths, ...pendingPaths]) : push;
+  // Only reuse tests from a verified, isolated, test-only predecessor. Pending
+  // runtime changes and unverified or mixed predecessors retain the full union.
+  const previousPaths = verifiedPreviousTests && pendingRuntime ? diffPaths(baseline.sha, pushBase) : [];
+  const reusableTests = new Set(previousPaths.length && !classifyPaths(previousPaths).deploy
+    ? previousPaths.filter(path => /^tests\/e2e\/.*\.spec\.[jt]s$/.test(path)) : []);
+  const pushed = new Set(pushPaths);
+  const validationPaths = classification.paths.filter(path => pushed.has(path) || !reusableTests.has(path));
   return {
     ...classification,
+    validation_paths: validationPaths,
     scope: {
       push_base_sha: pushBase,
       production_base_sha: baseline.sha,
@@ -93,6 +101,34 @@ export async function resolveProductionBaseline(repository) {
   });
 }
 
+export function verifiedFirstAttemptCi(runs, sha) {
+  return Array.isArray(runs) && runs.length === 1 && runs.every(run =>
+    run.head_sha === sha && run.head_branch === 'main' && run.event === 'push'
+    && run.status === 'completed' && run.conclusion === 'success' && run.run_attempt === 1);
+}
+
+function diffPaths(base, head) {
+  return execFileSync('git', ['diff', '--no-renames', '--name-only', '-z', base, head], {
+    encoding: 'utf8', maxBuffer: 16 * 1024 * 1024,
+  }).split('\0').filter(Boolean);
+}
+
+function previousTestsVerified(repository, pushBase, baseline) {
+  if (!validSha(pushBase) || pushBase === baseline.sha) return false;
+  try {
+    const parents = execFileSync('git', ['rev-list', '--parents', '-n', '1', pushBase], {encoding: 'utf8'}).trim().split(' ');
+    if (parents.length !== 2 || parents[1] !== baseline.sha) return false;
+    const paths = diffPaths(baseline.sha, pushBase);
+    if (!paths.length || classifyPaths(paths).deploy || !paths.every(path => /^tests\/e2e\/.*\.spec\.[jt]s$/.test(path))) return false;
+    const response = execFileSync('gh', ['api',
+      `repos/${repository}/actions/workflows/ci.yml/runs?head_sha=${pushBase}&branch=main&event=push&per_page=2`,
+      '--jq', '.workflow_runs'], {encoding: 'utf8', timeout: 15000, stdio: ['ignore', 'pipe', 'pipe']});
+    return verifiedFirstAttemptCi(JSON.parse(response), pushBase);
+  } catch {
+    return false;
+  }
+}
+
 async function cli() {
   const repository = process.env.GITHUB_REPOSITORY;
   if (!/^[\w.-]+\/[\w.-]+$/.test(repository ?? '')) throw new Error('Invalid repository');
@@ -100,12 +136,11 @@ async function cli() {
   const classification = classifyRelease({
     pushBase: process.env.PUSH_BEFORE, head: process.env.GITHUB_SHA, baseline,
     isAncestor: (base, head) => spawnSync('git', ['merge-base', '--is-ancestor', base, head]).status === 0,
-    diffPaths: (base, head) => execFileSync('git', ['diff', '--no-renames', '--name-only', '-z', base, head], {
-      encoding: 'utf8',
-    }).split('\0').filter(Boolean),
+    diffPaths,
+    verifiedPreviousTests: previousTestsVerified(repository, process.env.PUSH_BEFORE, baseline),
   });
   classification.candidate_sha = process.env.GITHUB_SHA;
-  classification.test_selection = selectTests(classification.paths);
+  classification.test_selection = selectTests(classification.validation_paths);
   process.stdout.write(`${JSON.stringify(classification, null, 2)}\n`);
 }
 

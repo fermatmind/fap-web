@@ -58,10 +58,10 @@ jobs:
           # Keep the full path evidence in the artifact, below the job-output limit.
           compact="$(jq -c '{paths: [.paths[] | select(. == "package.json" or . == "pnpm-lock.yaml" or startswith("tests/e2e/"))], flags, categories}' trunk-path-classification.json)"
           browser_plan="$(node --input-type=module -e '
-            import {readFileSync,existsSync} from "node:fs";
-            import {changedTestPlan,browserShardNumbers} from "./.github/trunk/run-changed-tests.mjs";
+            import {readFileSync} from "node:fs";
+            import {changedTestPlan,browserShardNumbers,releaseTestChanges} from "./.github/trunk/run-changed-tests.mjs";
             const classification=JSON.parse(readFileSync("trunk-path-classification.json","utf8"));
-            const plan=changedTestPlan(classification.paths.map(path=>({status:existsSync(path)?"M":"D",path})),{vitest:true});
+            const plan=changedTestPlan(releaseTestChanges(classification,process.env.GITHUB_SHA),{vitest:true});
             process.stdout.write(JSON.stringify({required: plan.e2e.length > 0, shards: browserShardNumbers(plan.e2e)}));
           ')"
           {
@@ -84,6 +84,7 @@ jobs:
         if: steps.classify.outputs.tests_changed == 'true'
         env:
           TRUNK_TESTS_VERIFIED_SHA: ${{ github.sha }}
+          CHANGED_TEST_CLASSIFICATION: trunk-path-classification.json
         run: node .github/trunk/run-changed-tests.mjs '${{ steps.classify.outputs.base_sha }}' '${{ github.sha }}' legacy
       - name: Verify SEO Platform 11A frozen web projection
         run: node .github/trunk/verify-seo-platform-11a-final-tree-projection.mjs
@@ -136,13 +137,15 @@ jobs:
         if: needs.classify.outputs.application == 'true' || needs.classify.outputs.content == 'true' || needs.classify.outputs.infrastructure == 'true'
         run: pnpm check:browser-apis
       - name: Lint changed application boundary
-        if: needs.classify.outputs.application == 'true' || needs.classify.outputs.content == 'true'
+        if: needs.classify.outputs.deploy == 'true'
         run: |
           set -euo pipefail
-          # Keep full tracked-source coverage and original rules while releasing
-          # parser/control-flow memory between bounded ESLint processes.
-          git ls-files -z -- '*.js' '*.jsx' '*.mjs' '*.cjs' '*.ts' '*.tsx' '*.mts' '*.cts' ':!:next-env.d.ts' |
-            xargs -0 -r -n 40 pnpm exec eslint --max-warnings=0
+          if git diff --name-only -z '${{ needs.classify.outputs.base_sha }}' '${{ github.sha }}' |
+            jq -Rs -e 'split("\u0000") | any(test("(^|/)(eslint\\.config\\.|\\.eslintrc|\\.eslintignore)|^(package\\.json|pnpm-lock\\.yaml)$"))' >/dev/null; then
+            git ls-files -z -- '*.js' '*.jsx' '*.mjs' '*.cjs' '*.ts' '*.tsx' '*.mts' '*.cts' ':!:next-env.d.ts'
+          else
+            git diff --name-only --diff-filter=ACMRT -z '${{ needs.classify.outputs.base_sha }}' '${{ github.sha }}' -- '*.js' '*.jsx' '*.mjs' '*.cjs' '*.ts' '*.tsx' '*.mts' '*.cts' ':!:next-env.d.ts'
+          fi | xargs -0 -r -n 40 pnpm exec eslint --max-warnings=0 --
       - name: Typecheck changed application boundary
         if: needs.classify.outputs.application == 'true' || needs.classify.outputs.content == 'true'
         run: pnpm typecheck
@@ -285,12 +288,12 @@ jobs:
       - if: needs.classify.outputs.deploy != 'true'
         run: echo "Docs/rules/tests-only scope; build and deployment artifact intentionally skipped."
 
-  # Fixture browsers run in separate workspaces after fast contract/package checks.
-  # Their local API does not hold the serialized production API build lane.
+  # Fixture browsers use the local test API and build their own server.
+  # The validation receipt waits for browsers, contracts, and the release build.
   browser-tests:
     name: browser-${{ matrix.server_mode }}-${{ matrix.shard }}
-    needs: [classify, build, contracts]
-    if: ${{ !cancelled() && needs.classify.result == 'success' && needs.build.result == 'success' && needs.contracts.result == 'success' && needs.classify.outputs.browser_tests_required == 'true' }}
+    needs: classify
+    if: ${{ !cancelled() && needs.classify.result == 'success' && needs.classify.outputs.browser_tests_required == 'true' }}
     runs-on: ubuntu-24.04
     # Full-scope browser shards can exceed 25 minutes with one Playwright worker.
     timeout-minutes: 35
@@ -303,6 +306,7 @@ jobs:
       NEXT_PUBLIC_API_URL: http://127.0.0.1:8000
       PLAYWRIGHT_SERVER_MODE: ${{ matrix.server_mode }}
       PLAYWRIGHT_SHARD: ${{ matrix.shard }}/${{ needs.classify.outputs.browser_shard_count }}
+      CHANGED_TEST_CLASSIFICATION: trunk-path-classification.json
     steps:
       - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6
         with:
@@ -311,6 +315,9 @@ jobs:
         with:
           node-version: 24
       - run: .github/trunk/install-dependencies.sh
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
+        with:
+          name: trunk-classification-${{ github.sha }}
       - name: Execute all selected browser scenarios in this server mode
         run: |
           set -euo pipefail
