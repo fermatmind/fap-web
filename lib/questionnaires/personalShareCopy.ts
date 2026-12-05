@@ -30,7 +30,7 @@ const templates = {
 };
 
 export function personalShareCopy(slug: string, locale: DisplayLocale, names: readonly string[], age?: number) {
-  if (!Object.hasOwn(templates, slug)) return;
+  if (!Object.prototype.hasOwnProperty.call(templates, slug)) return;
   const result = slug === "mental-age" ? (age === undefined ? "" : String(age)) : names.join(locale === "en" ? " / " : "、");
   if (!result) return;
   return {
