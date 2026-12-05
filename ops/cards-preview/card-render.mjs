@@ -38,6 +38,9 @@ export async function renderUnifiedCard(browser, card) {
     if (card.quiz !== "gta-6-character-quiz") {
       const png=await image.clone().png({compressionLevel:9}).toBuffer();
       if (png.length <= target) return [png,"png"];
+    } else {
+      const jpeg=await image.clone().jpeg({quality:92,chromaSubsampling:"4:4:4"}).toBuffer();
+      if (jpeg.length <= target) return [jpeg,"jpeg"];
     }
     for (const quality of [92,88,84,80]) {
       const jpeg=await image.clone().jpeg({quality,chromaSubsampling:"4:4:4",mozjpeg:true}).toBuffer();
