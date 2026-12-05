@@ -1,8 +1,8 @@
 export const historyLandingCopy = {
   zh: {
-    title: (count: number) => `免费历史人物灵魂测试（全球卷）：${count} 位人物中，谁最像你？`,
-    description: (count: number) => `展馆开门前，屋顶突然漏雨。做 12 次临场选择，从牛顿、李白、达·芬奇等 ${count} 位人物中找到最贴近你的历史原型，免费带走一张复古插画海报。`,
-    facts: (count: number, estimates: number) => `费马测试全球卷用 12 道展馆情境题，按六项做事偏好匹配 ${count} 位历史人物。${estimates} 位附 Cox（1926）传记智力估值。结果和 PNG 人物卡免费，免注册。`,
+    title: "你最像哪个历史人物？免费性格测试",
+    description: (count: number) => `展馆快开门了，屋顶却漏雨。做 12 道情境题，从 ${count} 位历史人物中找到做事最像你的一位，看看你俩哪里像。`,
+    facts: (count: number, estimates: number) => `费马测试用 12 道展馆情境题，按六项做事偏好匹配 ${count} 位历史人物。${estimates} 位附 Cox（1926）传记智力估值。结果和 PNG 人物卡免费，免注册。`,
     sample: "公开人物档案 · 切换示例", mbti: "传记 MBTI", cox: "Cox 历史估值", gift: "认知天赋",
     stylesTitle: "三份公开人物档案", browse: "查看完整人物档案",
     try: "试做第一题", axes: "六个维度，每一端都能派上用场",
@@ -19,9 +19,9 @@ export const historyLandingCopy = {
     boundary: "六维偏好来自你的情境选择。Cox 估值根据早年传记回推，传记 MBTI 是对人物经历的编辑解读。两类资料都只用于理解人物。",
   },
   "zh-TW": {
-    title: (count: number) => `免費歷史人物靈魂測驗（全球篇）：${count} 位人物中，誰最像你？`,
-    description: (count: number) => `展館開門前，屋頂突然漏水。做 12 次臨場選擇，從牛頓、李白、達文西等 ${count} 位人物中找到做事最像你的歷史原型，免費帶走一張復古插畫圖卡。`,
-    facts: (count: number, estimates: number) => `費馬測試全球篇用 12 道展館情境題，依六種做事偏好配對 ${count} 位人物。${estimates} 位附 Cox（1926）傳記智力估值。完整結果與 PNG 圖卡免費，免註冊。`,
+    title: "你最像哪個歷史人物？免費性格測驗",
+    description: (count: number) => `展館快開門了，屋頂卻漏水。做 12 道情境題，從 ${count} 位歷史人物裡找出做事最像你的那位，看看你們哪裡像。`,
+    facts: (count: number, estimates: number) => `費馬測試用 12 道展館情境題，依六種做事偏好配對 ${count} 位人物。${estimates} 位附 Cox（1926）傳記智力估值。完整結果與 PNG 圖卡免費，免註冊。`,
     sample: "公開人物檔案 · 切換範例", mbti: "傳記 MBTI", cox: "Cox 歷史估值", gift: "認知天賦",
     stylesTitle: "三份公開人物檔案", browse: "查看完整人物檔案",
     try: "試做第一題", axes: "六個面向，每一端都有適合的場合",
@@ -38,8 +38,8 @@ export const historyLandingCopy = {
     boundary: "六個做事面向來自你的情境選擇。Cox 估值是依早年傳記回推，傳記 MBTI 則是編輯對人物經歷的詮釋。兩者皆為理解人物的背景資料。",
   },
   en: {
-    title: () => "Which Historical Figure Are You Most Like? World Edition",
-    description: (count: number) => `The museum roof is leaking and the doors open in two hours. Make 12 calls under pressure, find your closest match among ${count} historical figures, and save a free illustrated portrait card.`,
+    title: "Which Historical Figure Are You Most Like?",
+    description: (count: number) => `The exhibition opens in two hours, and the roof is leaking. Make 12 choices to find your historical twin among ${count} figures and see what you have in common.`,
     facts: (count: number, estimates: number) => `FermatMind’s Historical Figures Quiz uses 12 museum scenarios to match six everyday preferences with one of ${count} historical figures. It takes about three to four minutes. For ${estimates} figures, the profiles include Cox’s 1926 estimates based on early biographical records. After finishing, players can read their match, review how they approached the scenarios, and save an illustrated PNG portrait for free without creating an account.`,
     sample: "Public figure previews · Switch profiles", mbti: "Biographical MBTI", cox: "Cox historical estimate", gift: "Cognitive gift",
     stylesTitle: "Three public profile previews", browse: "Read the full profile",

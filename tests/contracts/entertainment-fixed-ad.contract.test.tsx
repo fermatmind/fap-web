@@ -38,9 +38,20 @@ describe("entertainment manual AdSense slot", () => {
     expect(take).not.toMatch(/data-ad-script|data-entertainment-ad-slot/);
   });
 
+  it.each(["en", "zh", "zh-TW"])("gives %s history entries a fixed slot and leaves takes ad-free", async locale => {
+    const slug = "global-history-quiz";
+    const entry = await request(locale, slug);
+    expect(entry).toMatch(/Quiz entry<\/h1><div data-entertainment-ad-slot/);
+    expect(entry).toContain("width:300px;max-width:100%;height:250px");
+    expect(entry).not.toContain("adsbygoogle");
+    expect(await request(locale, slug, ["take"])).not.toMatch(/data-ad-script|data-entertainment-ad-slot/);
+    expect(await request(locale, slug, ["results", "isaac-newton"])).toContain("adsbygoogle");
+    mocks.mode = "preview";
+    expect(await request(locale, slug, ["take"])).not.toMatch(/data-ad-script|data-entertainment-ad-slot/);
+  });
+
   it("retains observation pages and consent preview", async () => {
     expect(await request("en", "tsundere-dere-type")).toContain("adsbygoogle");
-    expect(await request("zh-TW", "global-history-quiz")).toContain("adsbygoogle");
     mocks.mode = "preview";
     expect(await request("en", "gta-6-character-quiz")).toContain("adsbygoogle");
   });

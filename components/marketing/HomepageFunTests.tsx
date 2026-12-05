@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Container } from "@/components/layout/Container";
-import { GLOBAL_HISTORY_MINUTES, GLOBAL_HISTORY_PATH, GLOBAL_HISTORY_QUESTION_COUNT, GLOBAL_HISTORY_SLUG, globalHistoryTitle } from "@/lib/entertainment/global-history/config";
+import { GLOBAL_HISTORY_MINUTES, GLOBAL_HISTORY_PATH, GLOBAL_HISTORY_QUESTION_COUNT, GLOBAL_HISTORY_SLUG, globalHistoryEntryAnchor } from "@/lib/entertainment/global-history/config";
 import { PUBLIC_PATH } from "@/lib/friendship/core";
 import { displayNavigationPath } from "@/lib/i18n/traditionalRoutes";
 import { gta6Name, gta6Slug, gta6LandingPath } from "@/lib/questionnaires/gta6CharacterQuiz";
@@ -75,7 +75,7 @@ const taiwanTitles: Record<(typeof featuredSlugs)[number], string> = {
   "cyberpunk-edgerunners": "《電馭叛客：邊緣行者》角色測驗",
   "moral-alignment": "道德陣營測驗",
   "mental-age": "心理年齡測驗",
-  [GLOBAL_HISTORY_SLUG]: "歷史人物靈魂測驗（全球篇）",
+  [GLOBAL_HISTORY_SLUG]: globalHistoryEntryAnchor["zh-TW"],
   "tsundere-dere-type": "傲嬌類型測驗",
 };
 
@@ -101,7 +101,7 @@ const selections = featuredSlugs.flatMap<Selection>(slug => {
     meta: { zh: "30–150题 · 双人及多人", "zh-TW": "30–150 題 · 雙人及多人", en: "30–150 questions · Play with friends" },
   }];
   if (slug === GLOBAL_HISTORY_SLUG) return [{
-    slug, path: GLOBAL_HISTORY_PATH, title: globalHistoryTitle,
+    slug, path: GLOBAL_HISTORY_PATH, title: globalHistoryEntryAnchor,
     meta: quizMeta(GLOBAL_HISTORY_QUESTION_COUNT, GLOBAL_HISTORY_MINUTES),
   }];
   const quiz = questionnaires.find(item => item.slug === slug);

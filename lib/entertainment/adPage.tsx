@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
 import { EntertainmentDisplayAd } from "@/components/entertainment/EntertainmentDisplayAd";
 import { AD_PLACEMENT_HEADER } from "./adPlacement";
+import { GLOBAL_HISTORY_SLUG } from "./global-history/config";
 
 // Keep this list aligned with the site’s AdSense section exclusions.
 const manualAdSlugs = new Set(["seven-sins-virtues-test", "mental-age", "gta-6-character-quiz", "moral-alignment"]);
@@ -45,9 +46,10 @@ export function createEntertainmentAdPage(options: {
     const page = take ? options.take : outcome ? options.result : stage.length === 0 ? options.intro : undefined;
     if (!page) notFound();
 
-    const usesManualAd = manualAdSlugs.has(slug);
+    const isGlobalHistory = slug === GLOBAL_HISTORY_SLUG;
+    const usesManualAd = manualAdSlugs.has(slug) || (isGlobalHistory && stage.length === 0);
     return {
-      keepExistingScript: !usesManualAd || mode === "preview",
+      keepExistingScript: !(isGlobalHistory && take) && (!usesManualAd || mode === "preview"),
       slot: usesManualAd && !take && mode === "enabled" ? manualDisplaySlot : undefined,
       label: adLabel[locale],
       nonce: request.get("x-nonce"),

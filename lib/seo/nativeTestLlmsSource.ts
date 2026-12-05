@@ -91,7 +91,7 @@ export function listNativeTestLlmsEntries() {
     {
       locale,
       path: globalHistoryPath(locale),
-      title: historyLandingCopy[locale].title(historyPeople.length),
+      title: historyLandingCopy[locale].title,
       type: "native_test",
       summary: historyLandingCopy[locale].description(historyPeople.length),
       updatedAt: GLOBAL_HISTORY_UPDATED,

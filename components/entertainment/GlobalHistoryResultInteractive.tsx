@@ -11,6 +11,11 @@ import type { DisplayLocale } from "@/lib/i18n/locales";
 import styles from "./GlobalHistoryResultV2.module.css";
 
 const subscribe = () => () => {};
+const historyShareCopy = {
+  en: (person: string) => `I got ${person} in the historical figure personality quiz. Who did you get?`,
+  zh: (person: string) => `测完发现，我做事最像${person}。你会测到谁？\n#历史人物性格测试`,
+  "zh-TW": (person: string) => `我測到${person}，原來我做事跟這位有點像。你測到誰？\n#歷史人物測驗`,
+} satisfies Record<DisplayLocale, (person: string) => string>;
 
 type HeroLabels = {
   start: string; questionCount: string; sync: string; similar: string; contrast: string; tie: string;
@@ -31,19 +36,22 @@ export function GlobalHistoryReveal({ id, locale, axisNames, profile, canonical,
   const furthest = last(differences);
   const distance = differences ? Math.sqrt(differences.reduce((sum, row) => sum + row.gap ** 2, 0)) : 0;
   const similarity = Math.round(100 * (1 - distance / (6 * Math.sqrt(profile.length))));
-  const shareTitle = `${poster.name} · ${poster.title}`;
-  const story = [shareTitle, poster.fact, poster.sampleShare, `DOI: ${HISTORY_DATASET_DOI}`].filter(Boolean).join("\n");
-  const shareText = vector ? `${story}\n${canonical}` : canonical;
-  const take = `${globalHistoryPath(locale)}/take`;
+  const quizPath = globalHistoryPath(locale);
+  const personalShare = vector ? {
+    title: poster.name,
+    text: historyShareCopy[locale](poster.name),
+    url: new URL(quizPath, canonical).href,
+  } : null;
+  const shareText = personalShare ? `${personalShare.text}\n${personalShare.url}` : canonical;
+  const take = `${quizPath}/take`;
 
   async function share() {
     setSharing("idle");
     const analyticsLocale = locale === "en" ? "en" : "zh";
-    if (vector && typeof navigator.share === "function" && window.matchMedia("(pointer: coarse)").matches) {
-      const data = { title: shareTitle, text: story, url: canonical };
+    if (personalShare && typeof navigator.share === "function" && window.matchMedia("(pointer: coarse)").matches) {
       try {
-        if (!navigator.canShare || navigator.canShare(data)) {
-          await navigator.share(data);
+        if (!navigator.canShare || navigator.canShare(personalShare)) {
+          await navigator.share(personalShare);
           recordEntertainmentActivity(GLOBAL_HISTORY_SLUG, GLOBAL_HISTORY_VERSION, analyticsLocale, "share", "single", "system");
           return;
         }

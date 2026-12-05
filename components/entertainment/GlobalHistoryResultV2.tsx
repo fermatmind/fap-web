@@ -10,7 +10,7 @@ import { ArchiveQuestionnaireNextStep } from "@/components/questionnaires/Archiv
 import { Container } from "@/components/layout/Container";
 import { SITE_URL } from "@/lib/site";
 import type { DisplayLocale } from "@/lib/i18n/locales";
-import { GLOBAL_HISTORY_QUESTION_COUNT, GLOBAL_HISTORY_SLUG, globalHistoryPath, globalHistoryPortraitPath, globalHistoryResultPath } from "@/lib/entertainment/global-history/config";
+import { GLOBAL_HISTORY_QUESTION_COUNT, GLOBAL_HISTORY_SLUG, globalHistoryEntryAction, globalHistoryPath, globalHistoryPortraitPath, globalHistoryResultPath } from "@/lib/entertainment/global-history/config";
 import { coxStudy, getCoxEstimate, getHistoryResult, historyResultPeers, resultCopy } from "@/lib/entertainment/global-history/result-v2";
 import { findHistoryPerson, historyPeople, type HistoryPerson } from "@/lib/entertainment/global-history/people";
 import wikidataSitelinks from "@/lib/entertainment/global-history/wikidata-sitelinks.json";
@@ -191,7 +191,7 @@ export function GlobalHistoryResultV2({ person, locale, result, traditionalCopy 
           questionCount: t(`（${GLOBAL_HISTORY_QUESTION_COUNT}题）`, `（${GLOBAL_HISTORY_QUESTION_COUNT}題）`, ` · ${GLOBAL_HISTORY_QUESTION_COUNT} questions`),
           match: t("最像你的历史人物是…", "最像你的歷史人物是…", "Your historical match is…"),
           traits: t("性格关键词", "性格關鍵字", "Core traits"),
-          sync: t("灵魂同步率", "靈魂同步率", "story match"),
+          sync: t("做事方式相似度", "做事方式相似度", "story match"),
           similar: t("你们最像的两处", "你們最像的兩處", "Your two closest traits"),
           contrast: t("最反差的一处", "反差最大的一處", "Biggest difference"),
           tie: t("六维完全吻合", "六維完全吻合", "All six dimensions match"),
@@ -206,7 +206,7 @@ export function GlobalHistoryResultV2({ person, locale, result, traditionalCopy 
           own: t("你", "你", "You"), figure: name,
         }}
         languages={<nav aria-label={t("语言", "語言", "Language")} className={styles.languages}>
-          <Link href={globalHistoryPath(locale)} prefetch={false}>{t("全球卷首页", "全球卷首頁", "World Edition home")}</Link>
+          <Link href={globalHistoryPath(locale)} prefetch={false}>{globalHistoryEntryAction[locale]}</Link>
           {(["zh", "zh-TW", "en"] as const).map((language, index) => <Link key={language} href={globalHistoryResultPath(language, person.id)}
             hrefLang={language === "zh" ? "zh-CN" : language} aria-current={language === locale ? "page" : undefined} prefetch={false}>{["简体", "繁體", "English"][index]}</Link>)}
         </nav>}

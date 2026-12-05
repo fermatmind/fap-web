@@ -8,7 +8,7 @@ import { GlobalHistoryResultV2 } from "@/components/entertainment/GlobalHistoryR
 import { getHistoryResult } from "@/lib/entertainment/global-history/result-v2";
 import { GlobalHistoryLocaleLinks } from "@/components/entertainment/GlobalHistoryLocaleLinks";
 import {
-  GLOBAL_HISTORY_SLUG, globalHistoryImagePath, globalHistoryMethod, globalHistoryPath, globalHistoryPortraitPath, globalHistoryResultPath,
+  GLOBAL_HISTORY_SLUG, globalHistoryEntryAction, globalHistoryImagePath, globalHistoryMethod, globalHistoryPath, globalHistoryPortraitPath, globalHistoryResultPath,
 } from "@/lib/entertainment/global-history/config";
 import { historyProfileHighlights } from "@/lib/entertainment/global-history/matching";
 import { findHistoryPerson, getHistoryGalleryPage, historyPeople } from "@/lib/entertainment/global-history/people";
@@ -95,7 +95,7 @@ export default async function Page({ params, searchParams }: Props) {
     <Container className={`max-w-4xl ${styles.inner}`}>
       {traditional && <GlobalHistoryLocaleLinks portraitId={person.id} />}
       <Link prefetch={false} className={styles.back} href={globalHistoryPath(displayLocale)}>
-        {zh ? copy("返回全球卷") : "Back to the World Edition"}
+        {globalHistoryEntryAction[displayLocale]}
       </Link>
       <section className={styles.hero} data-global-history-result={person.id}>
         <Image className={styles.portrait} src={globalHistoryPortraitPath(person.id)} width={720} height={720} unoptimized loading="eager"

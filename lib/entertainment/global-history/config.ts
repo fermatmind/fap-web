@@ -12,6 +12,30 @@ export const GLOBAL_HISTORY_PORTRAITS_UPDATED = "2026-11-22";
 export const GLOBAL_HISTORY_MINUTES = 4;
 export const GLOBAL_HISTORY_QUESTION_COUNT = 12;
 
+export const globalHistoryEntryTitle = {
+  en: "Which Historical Figure Are You? Free Personality Quiz",
+  zh: "历史人物性格测试：你最像哪位历史人物？",
+  "zh-TW": "歷史人物性格測驗：你最像哪個歷史人物？",
+} satisfies Record<DisplayLocale, string>;
+
+export const globalHistoryEntryDescription = {
+  en: (count: number) => `Take a free 12-question historical figure personality quiz. Find your closest match among ${count} figures and save an illustrated portrait card. No sign-up.`,
+  zh: (count: number) => `免费历史人物性格测试。做 12 道情境题，从 ${count} 位人物中找到最像你的历史原型，查看六种做事偏好并保存插画人物卡。无需注册。`,
+  "zh-TW": (count: number) => `免費歷史人物性格測驗。做 12 道情境題，從 ${count} 位人物中找到做事最像你的那位，看看六種做事偏好，並儲存插畫圖卡。免註冊。`,
+} satisfies Record<DisplayLocale, (count: number) => string>;
+
+export const globalHistoryEntryAnchor = {
+  en: "Historical Figure Personality Quiz",
+  zh: "历史人物性格测试",
+  "zh-TW": "歷史人物性格測驗",
+} satisfies Record<DisplayLocale, string>;
+
+export const globalHistoryEntryAction = {
+  en: "Take the Historical Figure Personality Quiz",
+  zh: "做一次历史人物性格测试",
+  "zh-TW": "做一次歷史人物性格測驗",
+} satisfies Record<DisplayLocale, string>;
+
 export const globalHistoryTitle: Copy = {
   zh: "你的性格最像哪位历史人物？全球卷",
   en: "Which Historical Figure Are You Most Like? World Edition",

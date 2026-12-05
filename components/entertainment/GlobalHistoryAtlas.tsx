@@ -4,7 +4,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import type { DisplayLocale } from "@/lib/i18n/locales";
 import { SITE_URL } from "@/lib/site";
 import { historyAtlasCopy, type AtlasQuery, type HistoryAtlas } from "@/lib/entertainment/global-history/atlas";
-import { globalHistoryAtlasPath, globalHistoryPath, globalHistoryResultPath, historyAtlasDownloads, HISTORY_DATASET_DOI, HISTORY_DATASET_IDENTIFIER, HISTORY_DATASET_LICENSE, HISTORY_DATASET_VERSION } from "@/lib/entertainment/global-history/config";
+import { globalHistoryAtlasPath, globalHistoryEntryAction, globalHistoryPath, globalHistoryResultPath, historyAtlasDownloads, HISTORY_DATASET_DOI, HISTORY_DATASET_IDENTIFIER, HISTORY_DATASET_LICENSE, HISTORY_DATASET_VERSION } from "@/lib/entertainment/global-history/config";
 import { historyPeople } from "@/lib/entertainment/global-history/people";
 import { coxStudy, coxTranscriptionCredit, getHistoryResult, resultCopy } from "@/lib/entertainment/global-history/result-v2";
 import { displayHistoryPerson } from "@/lib/entertainment/global-history/traditional-roster";
@@ -109,7 +109,7 @@ export function GlobalHistoryAtlas({ locale, atlas, query }: { locale: DisplayLo
       }],
     }} />}
     <nav className={styles.links} aria-label={t("全球卷导航", "全球篇導覽", "World Edition navigation")}>
-      <Link href={globalHistoryPath(locale)}>{t("12 题历史人物测试", "12 題歷史人物測驗", "12-question historical figure quiz")}</Link>
+      <Link href={globalHistoryPath(locale)}>{globalHistoryEntryAction[locale]}</Link>
       <Link href={globalHistoryAtlasPath(locale, showCox ? "personality-atlas" : "cox-1926")}>
         {historyAtlasCopy[showCox ? "personality-atlas" : "cox-1926"].title[locale]}
       </Link>
