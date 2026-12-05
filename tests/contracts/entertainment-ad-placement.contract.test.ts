@@ -27,14 +27,13 @@ function request(path: string, host = "fermatmind.com", headers: Record<string, 
 describe("public entertainment AdSense routes", () => {
   it.each([
     [history, "/zh/ad-placement/play/global-history-quiz"],
-    [`${history}/take`, "/zh/ad-placement/play/global-history-quiz/take"],
-    ["/en/tests/play/changan-history-quiz/take?start=1", "/en/ad-placement/play/changan-history-quiz/take"],
+    [`${history}/take`, "/zh/ad-answer/play/global-history-quiz/take"],
+    ["/en/tests/play/changan-history-quiz/take?start=1", "/en/ad-answer/play/changan-history-quiz/take"],
     ["/en/tests/play/friendship-quiz", "/en/ad-placement/play/friendship-quiz"],
     ["/zh-TW/tests/play/changan-history-quiz", "/zh-TW/ad-placement/play/changan-history-quiz"],
-    [`${history}/results/mansa-musa`, "/zh/ad-placement/play/global-history-quiz/results/mansa-musa"],
     ["/zh-TW/tests/explore/soldier-poet-king-quiz", "/zh-TW/ad-placement/explore/soldier-poet-king-quiz"],
     ["/en/tests/explore/soldier-poet-king-quiz", "/en/ad-placement/explore/soldier-poet-king-quiz"],
-    ["/zh-TW/tests/explore/seven-sins-virtues-test/take", "/zh-TW/ad-placement/explore/seven-sins-virtues-test/take"],
+    ["/zh-TW/tests/explore/seven-sins-virtues-test/take", "/zh-TW/ad-answer/explore/seven-sins-virtues-test/take"],
   ])("keeps %s public while selecting the isolated document", async (path, placement) => {
     const response = await request(path);
     expect(response.headers.get("location")).toBeNull();
@@ -48,10 +47,10 @@ describe("public entertainment AdSense routes", () => {
   });
 
   it.each([
-    `${history}/take?session=private`, "/en/tests/play/friendship-quiz/take",
+    `${history}/results/mansa-musa`, `${history}/take?session=private`, "/en/tests/play/friendship-quiz/take",
     "/zh/tests/explore/8-values-political/take", "/en/tests/explore/political-coordinates/take", "/zh-TW/tests/disc-behavioral-style-test",
     "/zh/tests/explore/unknown-quiz", "/zh/tests/explore/gta-6-character-quiz/result/123",
-    "/zh/tests/explore/rice-purity-test", "/en/tests/explore/sbti-test/take",
+    "/en/tests/explore/soldier-poet-king-quiz/take", "/zh/tests/explore/rice-purity-test", "/en/tests/explore/sbti-test/take",
     "/en/tests/explore/natal-chart", "/zh/tests/explore/disc/take", "/zh/tests/explore/mental-age/take",
     "/en/share/friendship/6c7adb91-7236-47b5-a04d-e8bf9cd769cc/manage",
   ])("keeps ads out of %s", async (path) => {
@@ -60,7 +59,7 @@ describe("public entertainment AdSense routes", () => {
     expect(response.headers.get("x-middleware-request-x-fermat-entertainment-ad")).toBeNull();
   });
 
-  it.each(["en", "zh", "zh-TW"])("monetizes the %s GTA 6 landing, standalone take and public guide", async (locale) => {
+  it.each(["en", "zh", "zh-TW"])("monetizes the %s GTA 6 landing and standalone take while isolating its public guide", async (locale) => {
     const landing = `/${locale}${gta6}`;
     const placement = `/${locale}/ad-placement/explore/gta-6-character-quiz`;
     const response = await request(landing);
@@ -69,12 +68,12 @@ describe("public entertainment AdSense routes", () => {
 
     const preview = `${landing}?fc=alwaysshow&fctype=gdpr`;
     expect((await request(preview)).headers.get(`x-middleware-request-${adHeader}`)).toBe("preview");
-    for (const suffix of ["/take", "/take?start=1", "/results/lucia-caminos"]) {
+    for (const suffix of ["/take", "/take?start=1"]) {
       const path = landing + suffix;
       const destination = new URL((await rewritten(path, await request(path)))!);
-      expect(destination.pathname).toBe(placement + suffix.split("?")[0]);
+      expect(destination.pathname).toBe(placement.replace("/ad-placement/", "/ad-answer/") + suffix.split("?")[0]);
     }
-    for (const suffix of ["?ref=friend", "/take?with=lucia-caminos", "/results/lucia-caminos?session=private"]) {
+    for (const suffix of ["?ref=friend", "/take?with=lucia-caminos", "/results/lucia-caminos", "/results/lucia-caminos?session=private"]) {
       expect(await rewritten(landing + suffix, await request(landing + suffix))).toBeNull();
     }
     expect((await request(placement)).status).toBe(404);
@@ -90,6 +89,7 @@ describe("public entertainment AdSense routes", () => {
   it("keeps the internal route inaccessible and staging ad-free", async () => {
     const direct = await request("/zh-TW/ad-placement/explore/chiikawa");
     expect(direct.status).toBe(404);
+    expect((await request("/zh-TW/ad-answer/explore/chiikawa/take")).status).toBe(404);
     expect(await rewritten(history, await request(history, "localhost:3189"))).toBeNull();
     vi.stubEnv("NEXT_PUBLIC_SITE_URL", "https://staging.fermatmind.com");
     try {

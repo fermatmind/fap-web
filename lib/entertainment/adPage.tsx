@@ -2,13 +2,11 @@ import type { Metadata } from "next";
 import { headers } from "next/headers";
 import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
-import { EntertainmentDisplayAd } from "@/components/entertainment/EntertainmentDisplayAd";
+import { EntertainmentAnswerAd, EntertainmentDisplayAd } from "@/components/entertainment/EntertainmentDisplayAd";
 import { AD_PLACEMENT_HEADER } from "./adPlacement";
 import { GLOBAL_HISTORY_SLUG } from "./global-history/config";
 
-// Keep this list aligned with the site’s AdSense section exclusions.
-const manualAdSlugs = new Set(["seven-sins-virtues-test", "mental-age", "gta-6-character-quiz", "moral-alignment"]);
-const manualDisplaySlot = "6369574909";
+const answerDisplaySlot = "6369574909";
 const adLabel: Record<string, string> = { en: "Advertisement", zh: "广告", "zh-TW": "廣告" };
 
 type SearchParams = Promise<Record<string, string | string[] | undefined>>;
@@ -46,11 +44,10 @@ export function createEntertainmentAdPage(options: {
     const page = take ? options.take : outcome ? options.result : stage.length === 0 ? options.intro : undefined;
     if (!page) notFound();
 
-    const isGlobalHistory = slug === GLOBAL_HISTORY_SLUG;
-    const usesManualAd = manualAdSlugs.has(slug) || (isGlobalHistory && stage.length === 0);
+    const inlineResultTake = take && slug !== GLOBAL_HISTORY_SLUG;
     return {
-      keepExistingScript: !(isGlobalHistory && take) && (!usesManualAd || mode === "preview"),
-      slot: usesManualAd && !take && mode === "enabled" ? manualDisplaySlot : undefined,
+      autoAds: !outcome && (!inlineResultTake || mode === "preview"),
+      answerSlot: inlineResultTake && mode === "enabled" ? answerDisplaySlot : undefined,
       label: adLabel[locale],
       nonce: request.get("x-nonce"),
       page,
@@ -66,11 +63,18 @@ export function createEntertainmentAdPage(options: {
     async Page(props: AdPageProps) {
       const selected = await select(props);
       const content = await selected.page.render(selected.props);
+      if (selected.nonce && selected.answerSlot) {
+        return (
+          <EntertainmentAnswerAd nonce={selected.nonce} slot={selected.answerSlot} label={selected.label}>
+            {content}
+          </EntertainmentAnswerAd>
+        );
+      }
       return (
         <>
           {content}
-          {selected.nonce && (selected.keepExistingScript || selected.slot) &&
-            <EntertainmentDisplayAd nonce={selected.nonce} slot={selected.slot} label={selected.label} />}
+          {selected.nonce && selected.autoAds &&
+            <EntertainmentDisplayAd nonce={selected.nonce} label={selected.label} />}
         </>
       );
     },

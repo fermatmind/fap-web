@@ -1,7 +1,7 @@
 "use client";
 
 import Script from "next/script";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 
 const publisher = "ca-pub-4177231401395141";
 const scriptSrc = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${publisher}`;
@@ -16,20 +16,11 @@ export function EntertainmentDisplayAd({ nonce, slot, label }: { nonce: string; 
     if (!slot || requested) return;
     const node = container.current;
     if (!node || !("IntersectionObserver" in window)) return;
-    let visible = false;
-    const requestWhenVisible = () => {
-      if (visible && window.scrollY >= window.innerHeight && node.clientWidth >= 300) setRequested(true);
-    };
     const observer = new IntersectionObserver(([entry]) => {
-      visible = entry.isIntersecting;
-      requestWhenVisible();
+      if (entry.isIntersecting && node.clientWidth >= 300) setRequested(true);
     });
     observer.observe(node);
-    window.addEventListener("scroll", requestWhenVisible, { passive: true });
-    return () => {
-      observer.disconnect();
-      window.removeEventListener("scroll", requestWhenVisible);
-    };
+    return () => observer.disconnect();
   }, [slot, requested]);
 
   useEffect(() => {
@@ -54,5 +45,35 @@ export function EntertainmentDisplayAd({ nonce, slot, label }: { nonce: string; 
         <Script src={scriptSrc} strategy="lazyOnload" crossOrigin="anonymous" nonce={nonce} onReady={() => setReady(true)} />
       </>}
     </div>
+  );
+}
+
+// Answer and result can share one document. Auto ads must be excluded from
+// these URLs in AdSense; only this explicit unit is mounted during the quiz.
+export function EntertainmentAnswerAd({ nonce, slot, label, children }: { nonce: string; slot: string; label: string; children: ReactNode }) {
+  const content = useRef<HTMLDivElement>(null);
+  const [stage, setStage] = useState<"waiting" | "answer" | "finished">("waiting");
+
+  useEffect(() => {
+    const root = content.current;
+    if (!root) return;
+    const readStage = () => {
+      if (root.querySelector('[data-stage="result"]')) {
+        setStage("finished");
+      } else if (root.querySelector('[data-stage="answer"]')) {
+        setStage(current => current === "finished" ? current : "answer");
+      }
+    };
+    const observer = new MutationObserver(readStage);
+    observer.observe(root, { subtree: true, childList: true, attributes: true, attributeFilter: ["data-stage"] });
+    readStage();
+    return () => observer.disconnect();
+  }, []);
+
+  return (
+    <>
+      <div ref={content} data-entertainment-answer-ad>{children}</div>
+      {stage === "answer" && <EntertainmentDisplayAd nonce={nonce} slot={slot} label={label} />}
+    </>
   );
 }

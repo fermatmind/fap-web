@@ -1,5 +1,7 @@
+import { render, waitFor } from "@testing-library/react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { afterEach, describe, expect, it, vi } from "vitest";
+import { EntertainmentAnswerAd } from "@/components/entertainment/EntertainmentDisplayAd";
 import { createEntertainmentAdPage } from "@/lib/entertainment/adPage";
 
 const mocks = vi.hoisted(() => ({ mode: "enabled" }));
@@ -23,36 +25,41 @@ afterEach(() => {
   mocks.mode = "enabled";
 });
 
-describe("entertainment manual AdSense slot", () => {
-  it.each(["en", "zh", "zh-TW"])("reserves a stable below-content slot with no initial script in %s", async locale => {
-    const html = await request(locale, "gta-6-character-quiz");
-    expect(html).toMatch(/Quiz entry<\/h1><div data-entertainment-ad-slot/);
-    expect(html).toContain("width:300px;max-width:100%;height:250px");
-    expect(html).not.toContain("adsbygoogle");
+describe("entertainment AdSense rendering", () => {
+  it.each(["en", "zh", "zh-TW"])("uses the original Auto ads loader for %s quiz introductions", async locale => {
+    for (const slug of ["seven-sins-virtues-test", "mental-age", "gta-6-character-quiz", "moral-alignment", "global-history-quiz", "chiikawa"]) {
+      const html = await request(locale, slug);
+      expect(html).toContain("adsbygoogle");
+      expect(html).not.toContain("data-entertainment-ad-slot");
+      expect(await request(locale, slug, ["results", "example"])).not.toMatch(/data-ad-script|data-entertainment-ad-slot/);
+    }
   });
 
-  it("omits ads on ordinary take pages and keeps other inventories on their existing loader", async () => {
-    expect(await request("zh", "mental-age")).toContain("data-entertainment-ad-slot");
-    expect(await request("en", "chiikawa")).toContain("adsbygoogle");
-    const take = await request("zh", "gta-6-character-quiz", ["take"]);
-    expect(take).not.toMatch(/data-ad-script|data-entertainment-ad-slot/);
+  it("unmounts the answer unit on the inline result and does not refresh it when reviewing answers", async () => {
+    const renderStage = (stage: string) => (
+      <EntertainmentAnswerAd nonce="test-nonce" slot="6369574909" label="Advertisement">
+        <section data-stage={stage} />
+      </EntertainmentAnswerAd>
+    );
+    const view = render(renderStage("welcome"));
+    const slot = () => view.container.querySelector("[data-entertainment-ad-slot]");
+    expect(slot()).toBeNull();
+    view.rerender(renderStage("answer"));
+    await waitFor(() => expect(slot()).not.toBeNull());
+    view.rerender(renderStage("result"));
+    await waitFor(() => expect(slot()).toBeNull());
+    view.rerender(renderStage("answer"));
+    expect(slot()).toBeNull();
+    view.unmount();
   });
 
-  it.each(["en", "zh", "zh-TW"])("gives %s history entries a fixed slot and leaves takes ad-free", async locale => {
-    const slug = "global-history-quiz";
-    const entry = await request(locale, slug);
-    expect(entry).toMatch(/Quiz entry<\/h1><div data-entertainment-ad-slot/);
-    expect(entry).toContain("width:300px;max-width:100%;height:250px");
-    expect(entry).not.toContain("adsbygoogle");
-    expect(await request(locale, slug, ["take"])).not.toMatch(/data-ad-script|data-entertainment-ad-slot/);
-    expect(await request(locale, slug, ["results", "isaac-newton"])).toContain("adsbygoogle");
-    mocks.mode = "preview";
-    expect(await request(locale, slug, ["take"])).not.toMatch(/data-ad-script|data-entertainment-ad-slot/);
-  });
-
-  it("retains observation pages and consent preview", async () => {
-    expect(await request("en", "tsundere-dere-type")).toContain("adsbygoogle");
+  it("isolates same-document answer ads and retains separate-document ads and consent preview", async () => {
+    const inlineTake = await request("en", "chiikawa", ["take"]);
+    expect(inlineTake).toContain("data-entertainment-answer-ad");
+    expect(inlineTake).not.toContain("adsbygoogle");
+    expect(await request("en", "global-history-quiz", ["take"])).toContain("adsbygoogle");
     mocks.mode = "preview";
     expect(await request("en", "gta-6-character-quiz")).toContain("adsbygoogle");
+    expect(await request("en", "gta-6-character-quiz", ["results", "example"])).not.toContain("adsbygoogle");
   });
 });

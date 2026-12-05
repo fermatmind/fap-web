@@ -11,7 +11,7 @@ import {
 } from "@/lib/career/fixedComparisonPreview";
 import { getModularComparisonSpec } from "@/lib/career/modularComparisons";
 import { CANONICAL_SITE_URL, isConfiguredStagingSiteUrl } from "@/lib/site";
-import { AD_PLACEMENT_HEADER, AD_PLACEMENT_SEGMENT, entertainmentAdPlacement } from "@/lib/entertainment/adPlacement";
+import { AD_ANSWER_SEGMENT, AD_PLACEMENT_HEADER, AD_PLACEMENT_SEGMENT, entertainmentAdPlacement } from "@/lib/entertainment/adPlacement";
 import { traditionalPath } from "@/lib/i18n/traditionalRoutes";
 import { isCoreSharePath } from "@/lib/i18n/coreShareDisplay";
 import { getTraditionalPublicAssetRoute, isTraditionalMbtiDetailPath } from "@/lib/personality/traditionalPublicAssetRoutes";
@@ -480,7 +480,8 @@ function runProxy(request: NextRequest, checkPrestreamAuthority: boolean): NextR
   if (/^\/(?:(?:en|zh|zh-TW)\/)?career\/recommendations\/mbti\/[^/]+\/?$/i.test(pathname)) {
     return createGoneResponse();
   }
-  if (pathname.replace(/^\/(?:en|zh|zh-TW)(?=\/)/, "").startsWith(AD_PLACEMENT_SEGMENT)) return createPublicAbsenceResponse(404);
+  const adDocumentPath = pathname.replace(/^\/(?:en|zh|zh-TW)(?=\/)/, "");
+  if (adDocumentPath.startsWith(AD_PLACEMENT_SEGMENT) || adDocumentPath.startsWith(AD_ANSWER_SEGMENT)) return createPublicAbsenceResponse(404);
   // These Traditional readers share the original anonymous/private policy.
   const isTraditionalCoreRoute = /^\/zh-TW\/(?:tests\/[^/]+(?:\/take)?|result\/[^/]+)\/?$/u.test(pathname) && traditionalPath(pathname);
   const isTraditionalOrderRoute = /^\/zh-TW\/(?:orders\/[^/]+|pay\/(?:wait|resume|return\/alipay))\/?$/u.test(pathname) && traditionalPath(pathname);
