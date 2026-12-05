@@ -2,7 +2,7 @@
 // Content comes from the backend canonical assets; this is not a user's persisted report.
 import { notFound } from "next/navigation";
 import { RiasecResultShell } from "@/components/result/riasec/RiasecResultShell";
-import { ResultExportPanel } from "@/components/result-export/ResultExportPanel";
+import { LocalRiasecExport } from "./LocalRiasecExport";
 import { buildRiasecResultExport } from "@/lib/riasec/exportAdapter";
 import { assembleRiasecResultViewModel } from "@/lib/riasec/resultAssembler";
 import type { ReportResponse } from "@/lib/api/v0_3";
@@ -47,6 +47,11 @@ export default async function Preview({
   } as unknown as ReportResponse;
   const vm = assembleRiasecResultViewModel(report, locale);
   const exportProjection = isStatic ? null : buildRiasecResultExport(report, locale);
+  const query = new URLSearchParams();
+  for (const [key, value] of Object.entries({ form, mode, profile })) {
+    if (value) query.set(key, value);
+  }
+  const pdfHref = `/${locale}/dev/riasec-reading/report.pdf${query.size ? `?${query}` : ""}`;
   return (
     <main
       className="mx-auto w-full max-w-[1320px] px-6 pb-12 pt-4 md:px-10 xl:px-12"
@@ -69,7 +74,7 @@ export default async function Preview({
           viewModel={vm}
           displayMode={isStatic ? "static" : "interactive"}
         />
-        {exportProjection ? <ResultExportPanel projection={exportProjection} locale={locale} printResultPdf /> : null}
+        {exportProjection ? <LocalRiasecExport projection={exportProjection} locale={locale} pdfHref={pdfHref} /> : null}
       </div>
     </main>
   );
