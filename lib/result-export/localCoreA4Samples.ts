@@ -17,17 +17,17 @@ export function isLocalCoreA4Sample(value: string): value is LocalCoreA4Sample {
   return Object.hasOwn(coreSamples, value);
 }
 
-export function localCoreA4Preview(test: LocalCoreA4Sample) {
+export function localCoreA4Preview(test: LocalCoreA4Sample, display: DisplayLocale) {
   return {
     path: `/reports/samples/${test}`,
     scope: "[data-local-a4-report]",
-    ready: coreSamples[test].ready,
+    ready: test === "big5" && display === "zh" ? "[data-local-big5-report] h1" : coreSamples[test].ready,
     filename: `FermatMind-${coreSamples[test].filename}`,
-    params: ["lang", "sample", "result"],
+    params: test === "big5" ? ["lang", "focus"] : ["lang", "sample", "result"],
   };
 }
 
-export function localCoreA4Href(locale: string, test: string, query: { lang?: string; sample?: string; result?: string } | undefined) {
+export function localCoreA4Href(locale: string, test: string, query: { lang?: string; sample?: string; result?: string; focus?: string } | undefined) {
   if (process.env.NODE_ENV !== "development" || !isLocalCoreA4Sample(test)) return;
   const params = new URLSearchParams();
   for (const [key, value] of Object.entries(query ?? {})) {

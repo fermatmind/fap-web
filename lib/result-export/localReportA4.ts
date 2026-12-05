@@ -32,7 +32,8 @@ export async function downloadLocalReportA4(request: NextRequest, locale: Locale
     return new Response(null, { status: 404 });
   }
 
-  const preview = report === "career" || report === "riasec" ? previews[report] : localCoreA4Preview(report);
+  const display = searchParams.get("lang") === "zh-TW" ? "zh-TW" : locale;
+  const preview = report === "career" || report === "riasec" ? previews[report] : localCoreA4Preview(report, display);
   const source = new URL(`/${locale}${preview.path}`, `http://127.0.0.1:${port}`);
   for (const key of preview.params) {
     const value = searchParams.get(key);
