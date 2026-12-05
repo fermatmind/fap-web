@@ -50,10 +50,6 @@ async function captureShare(page: Page, buttonName: string) {
  await expect.poll(capture).toBeTruthy();
  return (await capture())!;
 }
-function expectPrivateAnswersExcluded(text: string, quiz: Quiz, locale: Locale) {
- expect(text.match(/https:\/\/[^\s]+$/u)?.[0]).toBe(`https://fermatmind.com${entry(quiz, locale)}`);
- expect(text).not.toMatch(/VIRTUES_(?:LK|DUAL)_|EUPHORIA_ORIGINAL_|answers=|rawSum|form_code/);
-}
 async function copyPublicOnly(page: Page, quiz: Quiz, locale: Locale) {
  const text = await captureShare(page, locale === "zh" ? "一键分享给朋友" : "Share Result");
  expect(text).toBe(`${quiz.title[locale]}\nhttps://fermatmind.com${entry(quiz, locale)}`);
@@ -61,7 +57,7 @@ async function copyPublicOnly(page: Page, quiz: Quiz, locale: Locale) {
 function watchPrivatePosts(page:Page){const posts:string[]=[];page.on("request",r=>{if(r.method()==="POST"&&/VIRTUES_(?:LK|DUAL)_|EUPHORIA_ORIGINAL_|rawSum|equalFactorGroups|winnerIds/.test(r.postData()??""))posts.push(r.url());});return posts;}
 for(const locale of ["en","zh"] as const){
  const zh=locale==="zh";
- for (const width of [390, 1440]) test(`@release virtues ${locale} ${width}: entry, sample, answers, guides and retake`,async({page})=>{
+ for (const width of [390, 1440]) test(`@release virtues ${locale} ${width}: entry, sample, answers and guides`,async({page})=>{
   await page.setViewportSize({width,height:844});const posts=watchPrivatePosts(page);
   await page.goto(`/${locale}/tests`);await page.locator("#more-tests").getByRole("link",{name:virtues.title[locale],exact:true}).click();
   await expect(page.locator("h1")).toHaveText(sevenSinsLandingCopy[locale].title);await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href",`https://fermatmind.com${entry(virtues,locale)}`);
@@ -92,8 +88,8 @@ for(const locale of ["en","zh"] as const){
   await expect(page.locator("td[data-seven-sins-axis] .sr-only")).toHaveCount(14);
   for(const part of virtues.directions)await expect(page.locator(`[data-mini-virtues-score="${part.id}"]`).locator("strong")).toHaveText(["50","50"]);
   await expect(page.locator(`#take-test a[href="/${locale}/tests/mbti-personality-test-16-personality-types"]`)).toBeVisible();
-  expectPrivateAnswersExcluded(await captureShare(page, zh ? "一键分享给朋友" : "Share with friends"), virtues, locale);
-  await page.getByRole("button",{name:zh?"再测一次":"Retake test",exact:true}).click();await expect(page.locator('input[type="radio"]:checked')).toHaveCount(0);await expect(page.locator("[data-mini-virtues-result]")).toHaveCount(0);expect(posts).toEqual([]);
+  await expect(page.locator("[data-seven-sins-download-actions] button")).toHaveCount(2);
+  expect(posts).toEqual([]);
  });
  test(`@release virtues ${locale}: published alternate and stale draft isolation`, async ({ page }) => {
   const key = `fm_questionnaire_draft:${virtues.slug}`;
@@ -109,19 +105,13 @@ for(const locale of ["en","zh"] as const){
   await expect(page.getByRole("checkbox")).toHaveCount(0);
   expect(await page.evaluate(key => sessionStorage.getItem(key), key)).toBeNull();
  });
- test(`@release virtues ${locale}: unequal valid groups and private-safe manual fallback`, async ({ page }) => {
+ test(`@release virtues ${locale}: unequal valid groups keep answers local`, async ({ page }) => {
   const posts = watchPrivatePosts(page);
   await page.goto(entry(virtues, locale));
   await start(page);
   const answers=Object.fromEntries(virtues.questions.map((q,i)=>[q.id,String(Math.floor(i/4)%5+1)]));await answer(page,virtues,locale,answers);
   await expect(page.locator("[data-mini-virtues-part]")).toHaveCount(7);await expect(page.locator('[data-mini-virtues-score="RECOGNITION_SELF_VIEW"]').locator("strong")).toHaveText(["0","0"]);
-  await page.evaluate(() => {
-   Object.defineProperty(navigator, "share", { configurable: true, value: undefined });
-   Object.defineProperty(navigator, "clipboard", { configurable: true, value: { writeText: async () => { throw Error("synthetic clipboard denial"); } } });
-  });
-  await page.getByRole("button", { name: zh ? "一键分享给朋友" : "Share with friends", exact: true }).click();
-  const caption = await page.getByRole("textbox", { name: zh ? "手动复制分享文案" : "Copy the share caption manually" }).inputValue();
-  expectPrivateAnswersExcluded(caption, virtues, locale);
+  await expect(page.locator("[data-seven-sins-download-actions] button")).toHaveCount(2);
   expect(posts).toEqual([]);
  });
  for(const role of ["RUE","NATE"]){

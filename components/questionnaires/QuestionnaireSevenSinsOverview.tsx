@@ -1,7 +1,7 @@
 import type { Ref } from "react";
 import Link from "next/link";
 import { sevenSinsAxisOrder, sevenSinsCardPeaks, sevenSinsCardRows, sevenSinsResultRadar, sevenSinsResultRadarAxes, sevenSinsResultRadarPoint, type SevenSinsCardRow, type SevenSinsTrack } from "@/lib/questionnaires/sevenSinsCard";
-import { sevenSinsShareCopy, sevenSinsTrackLabel } from "@/lib/questionnaires/sevenSinsShareCopy";
+import { sevenSinsResultTitles, sevenSinsShareCopy, sevenSinsTrackLabel } from "@/lib/questionnaires/sevenSinsShareCopy";
 import { sevenSinsDisplay } from "@/lib/i18n/zh-TW/sevenSinsUi";
 import type { DisplayLocale as Locale } from "@/lib/i18n/locales";
 import { miniVirtuesDefinitions, scoreMiniVirtuesQuestionnaire, type MiniVirtuesDualResult } from "@/lib/questionnaires/miniVirtues";
@@ -162,8 +162,13 @@ export function QuestionnaireSevenSinsOverview({ result, locale, headingRef }: {
   if (!rows) return null;
   const peaks = sevenSinsCardPeaks(rows);
   const copy = sevenSinsShareCopy[locale];
-  return <section className={styles.honor} lang={locale} data-seven-sins-board aria-label={copy.name}>
-    <header className={styles.honorHeader}><h2 ref={headingRef} tabIndex={-1}>{copy.name}</h2><span>{copy.time}</span></header>
+  const title = sevenSinsResultTitles[locale];
+  return <section className={styles.honor} lang={locale} data-seven-sins-board aria-label={`${title.before} ${title.test} ${title.after}`}>
+    <header className={styles.honorHeader}>
+      <h2 ref={headingRef} tabIndex={-1}>
+        {title.before} <mark className={styles.resultTitleHighlight}>{title.test}</mark> {title.after}
+      </h2>
+    </header>
     <div className={styles.peakGrid}>
       {tracks.map(track => {
         const leaders = peaks[track];
@@ -177,7 +182,6 @@ export function QuestionnaireSevenSinsOverview({ result, locale, headingRef }: {
       })}
     </div>
     <SevenSinsResultRadar rows={rows} locale={locale} />
-    <p className={styles.honorLine} data-seven-sins-pattern={peaks.pattern}>{copy.patterns[peaks.pattern]}</p>
     <p className={styles.honorWatermark}>FermatMind.com</p>
   </section>;
 }
@@ -187,8 +191,7 @@ export function SevenSinsScoreDetails({ result, locale }: { result: MiniVirtuesD
   if (!rows) return null;
   const copy = sevenSinsShareCopy[locale];
   return <section className={styles.scoreDetails}>
-    <h3>{copy.details}</h3>
-    <table><thead><tr><th scope="col">{copy.sin}</th><th scope="col">{copy.virtue}</th></tr></thead>
+    <table aria-label={copy.details}><thead><tr><th scope="col">{copy.sin}</th><th scope="col">{copy.virtue}</th></tr></thead>
       <tbody>{rows.map(row => <tr key={row.id}>
         {tracks.map((track: SevenSinsTrack) => <td key={track} data-seven-sins-axis={row[track].en}>
           <span>{sevenSinsTrackLabel(row, track, locale)}</span><strong>{Math.round(row.scores[track])}</strong>

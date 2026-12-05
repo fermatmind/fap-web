@@ -1,6 +1,6 @@
 import type { DisplayLocale } from "@/lib/i18n/locales";
 import { sevenSinsCardPeaks, sevenSinsPosterSize, sevenSinsResultRadar, sevenSinsResultRadarAxes, sevenSinsResultRadarPoint, type SevenSinsCardRow } from "./sevenSinsCard";
-import { sevenSinsShareCopy, sevenSinsTrackLabel } from "./sevenSinsShareCopy";
+import { sevenSinsResultTitles, sevenSinsShareCopy, sevenSinsTrackLabel } from "./sevenSinsShareCopy";
 
 const tracks = ["sin", "virtue"] as const;
 const colors = { sin: "#ffa0aa", virtue: "#f5d18c" };
@@ -34,8 +34,24 @@ export async function renderSevenSinsPoster(rows: SevenSinsCardRow[], locale: Di
   ctx.strokeStyle = "#9a754a";
   ctx.lineWidth = 2;
   ctx.strokeRect(24, 24, 1032, 1216);
-  text(copy.name, 56, 78, 32);
-  text(copy.time, 1024, 78, 23, colors.virtue, "right");
+  const title = sevenSinsResultTitles[locale];
+  const titleSize = 32;
+  const titlePadding = 9;
+  const titleGap = 7;
+  ctx.font = `650 ${titleSize}px system-ui, sans-serif`;
+  const beforeWidth = ctx.measureText(title.before).width;
+  const highlightWidth = ctx.measureText(title.test).width + titlePadding * 2;
+  const afterWidth = ctx.measureText(title.after).width;
+  const titleStart = (canvas.width - beforeWidth - highlightWidth - afterWidth - titleGap * 2) / 2;
+  const highlightStart = titleStart + beforeWidth + titleGap;
+
+  ctx.fillStyle = "#a33d3b";
+  ctx.beginPath();
+  ctx.roundRect(highlightStart, 44, highlightWidth, 44, 7);
+  ctx.fill();
+  text(title.before, titleStart, 78, titleSize);
+  text(title.test, highlightStart + titlePadding, 78, titleSize, "#fff");
+  text(title.after, highlightStart + highlightWidth + titleGap, 78, titleSize);
 
   tracks.forEach((track, index) => {
     const x = 58 + index * 488;
@@ -148,7 +164,6 @@ export async function renderSevenSinsPoster(rows: SevenSinsCardRow[], locale: Di
       text(String(Math.round(row.scores[track])), x + 438, y, 29, colors[track], "right");
     });
   });
-  text(copy.patterns[peaks.pattern], 540, 1199, 26, ink, "center", 951);
 
   ctx.fillStyle = "#ebbd73";
   ctx.fillRect(0, 1252, 1080, 188);

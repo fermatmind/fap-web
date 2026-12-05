@@ -259,7 +259,7 @@ export function QuestionnaireRunner({ onComplete, scoreQuestionnaire, quiz, loca
       : zh ? displayText("分母为该方向参加比较的次数。原始次数只比较本题组内的选择，不是人群排名或能力分数。") : "The denominator is the number of comparisons for that direction. Raw counts compare choices within this question set, not population ranks or ability scores."}</p>
   </ResultSection>;
   if (stage === "result" && miniVirtues?.model === "dual") {
-    return <QuestionnaireSevenSinsResult quiz={quiz} result={miniVirtues} locale={locale} headingRef={heading} onRetake={() => start()} />;
+    return <QuestionnaireSevenSinsResult quiz={quiz} result={miniVirtues} locale={locale} headingRef={heading} />;
   }
   return <section id="take-test" data-questionnaire-slug={quiz.slug} data-stage={stage} data-result-variant={stage === "result" && !miniVirtues ? questionnaireResultVariant(quiz.kind) : undefined} data-result-kind={stage === "result" && miniVirtues ? "mini-virtues" : undefined} className={`my-8 rounded-xl border border-violet-200 bg-white p-5 sm:p-8 ${stage === "result" && !miniVirtues ? resultStyles.page : ""}`} aria-label={zh ? displayText("作答与完整结果") : "Questionnaire and full results"}>
     {quiz.slug === "relationship-values" && <span id="play" className="block scroll-mt-24" aria-hidden="true" />}

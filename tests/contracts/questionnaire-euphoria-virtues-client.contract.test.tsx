@@ -51,15 +51,13 @@ for(const locale of ["en","zh"] as const)for(const quiz of [virtues,euphoria]){
    expect(document.querySelectorAll("[data-mini-virtues-everyday]")).toHaveLength(7);
    expect(document.querySelectorAll("[data-mini-virtues-action]")).toHaveLength(7);
   }else expect(document.querySelectorAll("#take-test h4")).toHaveLength(36);
-  expect(screen.getByRole("heading",{level:2,name:quiz===virtues?(locale==="zh"?"费马测试 · 光暗双轨档案":"FermatMind · Light & Shadow"):undefined})).toHaveFocus();
-  const share = quiz === virtues;
-  await act(async()=>{fireEvent.click(screen.getByRole("button",{name:locale==="zh"?"一键分享给朋友":share?"Share with friends":"Share Result"}));});
-  const publicUrl = `https://fermatmind.com/${locale}/tests/explore/${quiz.slug}`;
-  if (share) {
-   expect(clipboard).toHaveBeenCalledWith(expect.stringMatching(new RegExp(publicUrl+"$")));
-   expect(clipboard.mock.calls[0][0]).not.toMatch(/VIRTUES_DUAL_|answers|rawSum/);
-   expect(screen.getByRole("status").textContent).toContain(locale==="zh"?"分享文案已复制":"Share caption copied");
+  expect(screen.getByRole("heading",{level:2,name:quiz===virtues?(locale==="zh"?"你的 七宗罪VS七美德测试 结果":"Your Seven Sins vs. Seven Virtues Test Results"):undefined})).toHaveFocus();
+  if (quiz === virtues) {
+   expect(document.querySelectorAll("[data-seven-sins-download-actions] button")).toHaveLength(2);
+   expect(clipboard).not.toHaveBeenCalled();
   } else {
+   await act(async()=>{fireEvent.click(screen.getByRole("button",{name:locale==="zh"?"一键分享给朋友":"Share Result"}));});
+   const publicUrl = `https://fermatmind.com/${locale}/tests/explore/${quiz.slug}`;
    expect(clipboard).toHaveBeenCalledWith(`${quiz.title[locale]}\n${publicUrl}`);
    expect(screen.getByRole("status").textContent).toContain(locale==="zh"?"分享文案已复制":"Caption copied");
   }
@@ -76,9 +74,13 @@ for(const locale of ["en","zh"] as const)for(const quiz of [virtues,euphoria]){
    expect(next).toHaveAttribute("href",`/${locale}/tests/mbti-personality-test-16-personality-types`);
    expect(next).toHaveAttribute("referrerPolicy","no-referrer");
   }
-  fireEvent.click(screen.getByRole("button",{name:locale==="zh"?"再测一次":share?"Retake test":"Retake"}));
-  expect(screen.getAllByRole("radio").some(r=>(r as HTMLInputElement).checked)).toBe(false);expect(sessionStorage.getItem(key)).toBeNull();
-  expect(document.querySelectorAll("[data-mini-virtues-result],[data-archetype-match]")).toHaveLength(0);stored.mockRestore();
+  if (quiz === euphoria) {
+   fireEvent.click(screen.getByRole("button",{name:locale==="zh"?"再测一次":"Retake"}));
+   expect(screen.getAllByRole("radio").some(r=>(r as HTMLInputElement).checked)).toBe(false);
+   expect(document.querySelectorAll("[data-archetype-match]")).toHaveLength(0);
+  }
+  expect(sessionStorage.getItem(key)).toBeNull();
+  stored.mockRestore();
  });
 }
 it("restores only a saved compatible draft, supports Back and deletes it on explicit exit",async()=>{

@@ -1,4 +1,4 @@
-import { test, expect } from "@playwright/test";
+import { test, expect, type Locator } from "@playwright/test";
 import { readFile } from "node:fs/promises";
 import source from "../../lib/questionnaires/data/seven-sins-virtues-test.json";
 
@@ -8,6 +8,28 @@ const situations = {
   zh: ["会前准备的资料", "朋友想借相机", "新的合作很吸引你", "同伴得到你也想争取的机会", "做完费力的任务", "计划被打断时", "忙碌一周后"],
   en: ["notes you prepared", "borrow your camera", "A new collaboration", "A peer receives", "After a demanding task", "When someone interrupts", "After a busy week"],
 };
+
+async function expectResultControls(result: Locator, locale: "zh" | "zh-TW" | "en") {
+  const radar = result.locator(":scope > [data-seven-sins-board] [data-seven-sins-radar]");
+  await expect(result).toHaveAttribute("lang", locale);
+  const title = result.locator(":scope > [data-seven-sins-board] h2");
+  const testName = { zh: "七宗罪VS七美德测试", "zh-TW": "七宗罪VS七美德測驗", en: "Seven Sins vs. Seven Virtues Test" }[locale];
+  const fullTitle = { zh: `你的 ${testName} 结果`, "zh-TW": `你的 ${testName} 結果`, en: `Your ${testName} Results` }[locale];
+  await expect(title.locator("..")).toHaveText(fullTitle);
+  await expect(title).toHaveCSS("text-align", "center");
+  await expect(title.locator("mark")).toHaveText(testName);
+  await expect(result.locator(":scope > [data-seven-sins-board] > p")).toHaveText(["FermatMind.com"]);
+  await expect(title.locator("mark")).toHaveCSS("background-color", "rgb(163, 61, 59)");
+  await expect(radar).toBeVisible();
+  await expect(radar.locator("[data-result-radar-axis]")).toHaveCount(14);
+  await expect(radar.locator("svg text")).toHaveCount(locale === "zh" ? 28 : 19);
+  await expect(result.locator("[data-mini-virtues-actions] button")).toHaveCount(2);
+  await expect(result.getByRole("combobox", { name: /^(结果语言|結果語言|Result language)$/ })).toHaveCount(0);
+  const scoreLabel = { zh: "14 项分数明细", "zh-TW": "14 項分數明細", en: "All 14 scores" }[locale];
+  await expect(result.getByRole("heading", { name: scoreLabel, exact: true })).toHaveCount(0);
+  await expect(result.getByRole("table", { name: scoreLabel, exact: true })).toBeVisible();
+}
+
 for (const locale of ["zh", "en"] as const) for (const width of [390, 1440]) {
   test(`@release virtues completed reading ${locale} ${width}: dual-track cards and radar before seven full readings`, async ({ page }) => {
     const zh = locale === "zh", desktop = width === 1440, errors: string[] = [];
@@ -15,20 +37,11 @@ for (const locale of ["zh", "en"] as const) for (const width of [390, 1440]) {
     await page.setViewportSize({ width, height: width === 390 ? 844 : 1000 });
     await page.addInitScript(() => {
       localStorage.setItem("fm_consent_v1", JSON.stringify({ analytics: "denied", updatedAt: new Date().toISOString() }));
-      Object.defineProperty(navigator, "canShare", { configurable: true, value: () => true });
-      Object.defineProperty(navigator, "share", {
-        configurable: true,
-        value: async () => {
-          (window as Window & { cancelledShare?: boolean }).cancelledShare = true;
-          throw new DOMException("Cancelled", "AbortError");
-        },
-      });
       const getContext = HTMLCanvasElement.prototype.getContext;
       HTMLCanvasElement.prototype.getContext = (() => null) as typeof HTMLCanvasElement.prototype.getContext;
       (window as Window & { restoreCanvas?: () => void }).restoreCanvas = () => {
         HTMLCanvasElement.prototype.getContext = getContext;
       };
-      Object.defineProperty(navigator, "clipboard", { configurable: true, value: { writeText: async (text: string) => { (window as Window & { copied?: string }).copied = text; } } });
     });
     const landing = `/${locale}/tests/explore/${source.slug}`;
     await page.goto(`${landing}/take`);
@@ -43,9 +56,10 @@ for (const locale of ["zh", "en"] as const) for (const width of [390, 1440]) {
     }
     const result = page.locator('[data-result-kind="mini-virtues"]');
     const first = page.locator("[data-mini-virtues-part]").first();
-    const chooser = result.getByRole("combobox");
+    const chooser = result.locator("[data-mini-virtues-result]").getByRole("combobox");
     const readingIndex = result.getByRole("navigation", { name: zh ? "七组解读目录" : "Seven readings index" });
     await expect(result).toBeVisible();
+    await expectResultControls(result, locale);
     const board = result.locator("[data-seven-sins-board]");
     await expect(board.getByRole("heading", { level: 2 })).toBeFocused();
     await expect.poll(() => page.evaluate(() => scrollY)).toBe(0);
@@ -57,7 +71,6 @@ for (const locale of ["zh", "en"] as const) for (const width of [390, 1440]) {
     await expect(virtue).toContainText(zh ? "谦卑" : "Humility");
     await expect(sin.locator("strong")).toHaveText("75");
     await expect(virtue.locator("strong")).toHaveText("88");
-    await expect(board.locator("[data-seven-sins-pattern]")).toHaveAttribute("data-seven-sins-pattern", "cross");
     const radar = board.locator("[data-seven-sins-radar]").getByRole("img");
     await expect(radar).toBeVisible();
     await expect(radar).toHaveAccessibleName(zh ? "红：七宗罪. 金：七美德" : "Red: seven sins. Gold: seven virtues");
@@ -153,16 +166,10 @@ for (const locale of ["zh", "en"] as const) for (const width of [390, 1440]) {
     await expect(preview.getByRole("img")).toHaveAttribute("src", /^blob:/u);
     await page.keyboard.press("Escape");
     await expect(preview).toBeHidden();
-    await personal.getByRole("button", { name: zh ? "一键分享给朋友" : "Share with friends", exact: true }).click();
-    expect(await page.evaluate(() => (window as Window & { cancelledShare?: boolean }).cancelledShare)).toBe(true);
-    expect(await page.evaluate(() => (window as Window & { copied?: string }).copied)).toBeUndefined();
     expect(downloads).toBe(1);
+    expect(download.suggestedFilename()).toBe(`fermatmind-seven-sins-result-${locale}.png`);
     expect(new URL(page.url()).search).toBe("");
     expect(await page.evaluate(() => Object.keys(sessionStorage).filter(key => key.startsWith("fm_questionnaire_draft:")))).toEqual([]);
-    await page.getByRole("button", { name: zh ? "再测一次" : "Retake test", exact: true }).click();
-    await expect(page.locator("[data-mini-virtues-result]")).toHaveCount(0);
-    await expect(page.locator("#take-test h2")).toHaveText(source.questions[0].prompt[locale]);
-    await expect(page.locator("#take-test input:checked")).toHaveCount(0);
     expect(errors).toEqual([]);
   });
 }
@@ -173,13 +180,11 @@ for (const width of [320, 1440]) {
     const analytics: string[] = [], errors: string[] = [];
     page.on("request", request => { if (/\/api\/track(?:\?|$)/.test(request.url())) analytics.push(request.url()); });
     page.on("pageerror", error => errors.push(error.message));
-    await page.addInitScript(() => {
-      Object.defineProperty(navigator, "clipboard", { configurable: true, value: { writeText: async () => { throw new Error("Denied for QA"); } } });
-    });
     const entry = "/zh-TW/tests/explore/seven-sins-virtues-test";
     await page.goto(entry);
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("七宗罪測試與七美德測驗");
     await page.getByRole("button", { name: "開始免費測驗", exact: true }).first().click();
+    await expect(page.locator('main[data-stage="answer"] h1')).toBeFocused();
     await page.getByRole("button", { name: "下一題", exact: true }).click();
     await expect(page.getByRole("status")).toContainText("請選擇一個選項");
     await page.getByRole("radio").nth(2).check();
@@ -197,6 +202,7 @@ for (const width of [320, 1440]) {
     await expect(page.locator("[data-seven-sins-axis] strong")).toHaveText(Array(14).fill("50"));
     await expect(page.locator("[data-seven-sins-leader]")).toContainText(["並列", "並列"]);
     const result = page.locator('#take-test[data-result-kind="mini-virtues"]');
+    await expectResultControls(result, "zh-TW");
     await expect(result).toHaveCSS("background-color", "rgb(33, 23, 21)");
     await expect(result.locator("[data-seven-sins-board] h2")).toBeFocused();
     await expect(result.locator("[data-mini-virtues-part]")).toHaveCount(7);
@@ -213,15 +219,8 @@ for (const width of [320, 1440]) {
     const bytes = await readFile((await download.path())!);
     expect(bytes.subarray(0, 8).toString("hex")).toBe("89504e470d0a1a0a");
     expect([bytes.readUInt32BE(16), bytes.readUInt32BE(20)]).toEqual([1080, 1440]);
-    await page.getByRole("button", { name: "一鍵分享給朋友", exact: true }).click();
-    const manual = page.getByRole("textbox", { name: "手動複製分享文案", exact: true });
-    const caption = await manual.inputValue();
-    expect(caption).toContain("同分並列");
-    expect(caption.endsWith(`https://fermatmind.com${entry}`)).toBe(true);
-    expect(caption).not.toMatch(/VIRTUES_DUAL|answers|[?&]score/u);
+    expect(download.suggestedFilename()).toBe("fermatmind-seven-sins-result-zh-TW.png");
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
-    await page.getByRole("button", { name: "再測一次", exact: true }).click();
-    await expect(page.locator("input:checked")).toHaveCount(0);
     expect(errors).toEqual([]); expect(analytics).toEqual([]);
   });
 }

@@ -70,7 +70,6 @@ describe("seven sins and virtues dual-track result", () => {
     expect(dom.querySelector('[data-seven-sins-leader="sin"] div')?.getAttribute("aria-label")?.split(" · ")).toHaveLength(7);
     expect(dom.querySelector('[data-seven-sins-leader="virtue"] div')?.getAttribute("aria-label")?.split(" · ")).toHaveLength(7);
     expect(dom.querySelector('[data-seven-sins-leader="sin"] div')?.textContent).toBe("傲慢 · 贪婪 +5");
-    expect(dom.querySelector('[data-seven-sins-pattern]')?.getAttribute("data-seven-sins-pattern")).toBe("tied");
   });
   it.each(["zh", "en"] as const)("shows the %s leaders, fourteen real axis values and seven full readings", locale => {
     const result = scoreMiniVirtuesQuestionnaire(quiz, answers);
