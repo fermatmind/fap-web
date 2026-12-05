@@ -17,6 +17,7 @@ export function CopyButton({ text, children, locale = "zh" }: { text: string; ch
   }}>{state === "copied" ? <Check size={16} /> : <Clipboard size={16} />}{children}</button><span role="status">{state === "copied" ? reportChrome[locale].copied : state === "failed" ? reportChrome[locale].copyFailed : ""}</span></div>;
 }
 
-export function PrintButton({ locale = "zh" }: { locale?: Career94ReportLocale } = {}) {
+export function PrintButton({ locale = "zh", pdfHref }: { locale?: Career94ReportLocale; pdfHref?: string } = {}) {
+  if (pdfHref) return <a className={ui.secondary} href={pdfHref} download><Printer size={16} />{locale === "en" ? "Download PDF" : locale === "zh-TW" ? "下載 PDF" : "下载 PDF"}</a>;
   return <button className={ui.secondary} type="button" onClick={() => window.print()}><Printer size={16} />{reportChrome[locale].print}</button>;
 }

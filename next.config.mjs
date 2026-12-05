@@ -167,6 +167,7 @@ const historicalTestExact301Redirects = [
 }));
 
 const nextConfig = {
+  ...(process.env.NODE_ENV === "development" ? { serverExternalPackages: ["@playwright/test", "playwright", "playwright-core"] } : {}),
   env: { FERMATMIND_LLMS_FULL_GENERATOR_VERSION: llmsGeneratorFingerprint() },
   // Keep canonical and hreflang in Google's initial head without replacing Next's bot defaults.
   htmlLimitedBots: new RegExp(`${HTML_LIMITED_BOT_UA_RE.source}|Googlebot`, HTML_LIMITED_BOT_UA_RE.flags),
