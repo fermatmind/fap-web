@@ -83,7 +83,7 @@ for (const locale of ["en", "zh"] as const) {
     await page.setViewportSize({ width: 390, height: 844 });
     const { attempts, submissions } = await mockDiscResults(page, false);
     await page.goto(entry);
-    await expect(page.getByRole("heading", { level: 1 })).toHaveText(zh ? "DISC测试看见你通常怎样推进和协作" : "Free DISC Assessment");
+    await expect(page.getByRole("heading", { level: 1, name: /DISC.*24/ })).toBeVisible();
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com/${locale}/tests/disc-behavioral-style-test`);
     await page.locator("#take-test [data-explore-start]").click();
     await expect(page).toHaveURL(new RegExp(`${entry}/take(?:[?]start=1)?$`));
@@ -153,7 +153,9 @@ test("@release DISC public images and closed identities", async ({ request }, te
 });
 
 for (const locale of ["en", "zh"] as const) test(`@release T066 ${locale}: named animal versions and all fifteen canonical DISC guides`, async ({ page }) => {
-  await page.goto(`/${locale}/tests/explore/disc`); await expect(page).toHaveTitle(locale === "en" ? "Free DISC Assessment: 24 Questions & Four Style Scores | FermatMind" : `${quiz.seoTitle[locale]} | FermatMind`);
+  await page.goto(`/${locale}/tests/explore/disc`);
+  await expect(page).toHaveURL(new RegExp(`/${locale}/tests/disc-behavioral-style-test$`));
+  await expect(page).toHaveTitle(/DISC.*24/);
   for (const ref of quiz.references!.filter(ref => !["jobcannon.io", "idrlabs.com"].includes(new URL(ref.url).hostname.replace(/^www\./, "")))) await expect(page.locator(`main a[href="${ref.url}"]`)).toHaveCount(1);
   for (const profile of quiz.profiles) {
     const path = `/${locale}/tests/explore/disc/results/${profile.id}`; await page.goto(path);

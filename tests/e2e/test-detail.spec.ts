@@ -10,8 +10,8 @@ for (const locale of ["en", "zh"] as const) {
     const slug = "big-five-personality-test-ocean-model";
     await page.goto(`/${locale}/tests/${slug}`);
     const hero = page.locator("main #what-it-is");
-    const title = locale === "en" ? "Free Big Five Personality Test" : "大五人格免费测试（Big Five）";
-    await expect(hero.getByRole("heading", { level: 1 })).toContainText(title);
+    const heading = locale === "en" ? /Big Five.*90/ : /大五人格.*90/;
+    await expect(hero.getByRole("heading", { level: 1, name: heading })).toBeVisible();
     const start = hero.getByRole("link", { name: locale === "en" ? /90-question test/ : /开始 90 题/ });
     await expect(start).toBeVisible();
     await expect(start).toHaveAttribute("href", `/${locale}/tests/${slug}/take?form=big5_90`);

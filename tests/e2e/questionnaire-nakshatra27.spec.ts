@@ -4,6 +4,7 @@ import type { Questionnaire } from "../../lib/questionnaires/types";
 const quiz = JSON.parse(readFileSync("lib/questionnaires/data/nakshatra-spica-reference.json", "utf8")) as Questionnaire;
 const fixtures = JSON.parse(readFileSync("tests/fixtures/questionnaires/nakshatra-ui-reference.json", "utf8")) as { single: { date: string; time: string; zone: string; profileIds: string[] }; boundary: { date: string; time: string; zone: string; profileIds: string[] } };
 const path = (locale: string) => `/${locale}/tests/explore/${quiz.slug}`;
+const calculatorStatus = (page: Page) => page.locator("[data-nakshatra-client]").getByRole("status");
 const label = (locale: string) => locale === "zh" ? "计算Spica参考出生宿" : "Calculate Spica-reference birth star";
 async function cookies(page: Page, locale: string) { const b = page.getByRole("button", { name: locale === "zh" ? "接受" : "Accept", exact: true }); if (await b.count()) await b.click(); }
 async function fill(page: Page, value = fixtures.single) {
@@ -26,7 +27,7 @@ for (const locale of ["en", "zh"] as const) {
     await page.setViewportSize({ width: 390, height: 844 }); const seen = privatePosts(page);
     await page.goto(`/${locale}/tests`); await cookies(page, locale); await page.locator("#more-tests").getByRole("link", { name: quiz.title[locale], exact: true }).click();
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(quiz.title[locale]); await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${path(locale)}`);
-    await page.getByRole("button", { name: label(locale), exact: true }).click(); await expect(page.getByRole("status")).toContainText(locale === "zh" ? "公历日期" : "Gregorian date");
+    await page.getByRole("button", { name: label(locale), exact: true }).click(); await expect(calculatorStatus(page)).toContainText(locale === "zh" ? "公历日期" : "Gregorian date");
     await fill(page); await complete(page, locale, fixtures.single.profileIds);
     await page.locator("#nakshatra-time").fill(fixtures.boundary.time); await expect(page.locator("[data-nakshatra-report]")).toHaveCount(0); await complete(page, locale, fixtures.boundary.profileIds);
     await expect(page.locator("[data-nakshatra-boundary]")).toContainText(locale === "zh" ? "相邻两篇" : "Both adjacent");
@@ -38,11 +39,11 @@ for (const locale of ["en", "zh"] as const) {
   });
   test(`@release Nakshatra ${locale}: DSTgap rejects,fold requires occurrence,zone confirmation and input edits invalidate`, async ({ page }) => {
     await page.goto(path(locale)); await cookies(page, locale); await fill(page, { ...fixtures.single, date: "2024-03-10", time: "02:30", zone: "America/New_York" });
-    await page.getByRole("button", { name: label(locale), exact: true }).click(); await expect(page.getByRole("status")).toContainText(locale === "zh" ? "不存在" : "does not exist"); await expect(page.locator("[data-nakshatra-report]")).toHaveCount(0);
+    await page.getByRole("button", { name: label(locale), exact: true }).click(); await expect(calculatorStatus(page)).toContainText(locale === "zh" ? "不存在" : "does not exist"); await expect(page.locator("[data-nakshatra-report]")).toHaveCount(0);
     await page.locator("#nakshatra-date").fill("2024-11-03"); await page.locator("#nakshatra-time").fill("01:30"); await page.getByRole("button", { name: label(locale), exact: true }).click();
     await expect(page.locator('input[name="nakshatra-occurrence"]')).toHaveCount(2); await expect(page.locator("[data-nakshatra-report]")).toHaveCount(0);
     await page.locator('input[name="nakshatra-occurrence"][value="later"]').check(); await page.getByRole("button", { name: label(locale), exact: true }).click(); await expect(page.locator("[data-nakshatra-report]")).toContainText("2024-11-03T06:30:00Z");
-    await page.locator("#nakshatra-zone").fill("UTC"); await expect(page.locator("#nakshatra-confirm")).not.toBeChecked(); await expect(page.locator("[data-nakshatra-report]")).toHaveCount(0); await page.getByRole("button", { name: label(locale), exact: true }).click(); await expect(page.getByRole("status")).toContainText(locale === "zh" ? "请确认所填时区适用于出生地与该日期" : "Confirm");
+    await page.locator("#nakshatra-zone").fill("UTC"); await expect(page.locator("#nakshatra-confirm")).not.toBeChecked(); await expect(page.locator("[data-nakshatra-report]")).toHaveCount(0); await page.getByRole("button", { name: label(locale), exact: true }).click(); await expect(calculatorStatus(page)).toContainText(locale === "zh" ? "请确认所填时区适用于出生地与该日期" : "Confirm");
     await page.locator("#nakshatra-confirm").check(); await page.getByRole("button", { name: label(locale), exact: true }).click(); await expect(page.locator("[data-nakshatra-report]")).toContainText("2024-11-03T01:30:00Z");
   });
   test(`@release Nakshatra ${locale}: denied stale storage,ignored queries,public-only copy and actual NextLink leave-return clear`, async ({ page }) => {
@@ -82,5 +83,5 @@ test("@release Nakshatra calculation-module failure stays unavailable without gu
   let blocked = 0;
   await page.route(/\/_next\/static\/.*\.js(?:\?|$)/, route => { blocked++; return route.abort(); });
   await page.getByRole("button", { name: label("en"), exact: true }).click();
-  await expect(page.getByRole("status")).toContainText("unavailable"); await expect(page.locator("[data-nakshatra-report]")).toHaveCount(0); await expect(page.locator("#nakshatra-all-guides + p + ul a")).toHaveCount(27); expect(blocked).toBeGreaterThan(0);
+  await expect(calculatorStatus(page)).toContainText("unavailable"); await expect(page.locator("[data-nakshatra-report]")).toHaveCount(0); await expect(page.locator("#nakshatra-all-guides + p + ul a")).toHaveCount(27); expect(blocked).toBeGreaterThan(0);
 });

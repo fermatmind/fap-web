@@ -72,8 +72,12 @@ for (const locale of ["en", "zh"] as const) {
         const placement = await report.getAttribute("data-choice-chart-placement");
         const firstMatch = report.locator("[data-archetype-match]").first();
         const lead = firstMatch.locator("header").first();
-        const comparison = report.locator("#choice-counts");
-        if (placement === "after") await disclosure.locator("summary").click();
+        const isChiikawa = slug === "chiikawa";
+        const hasDisclosure = placement === "after" && !isChiikawa;
+        const comparison = report.locator(isChiikawa ? "#chiikawa-choice-counts #choice-counts" : "#choice-counts");
+        if (isChiikawa) await expect(report.locator('a[href="#chiikawa-choice-counts"]')).toBeVisible();
+        if (hasDisclosure) await disclosure.locator("summary").click();
+        await expect(comparison).toBeVisible();
         const chart = comparison.locator("[data-archetype-count]");
         await expect(chart).toHaveCount(quiz.profiles.length);
         await expect(chart.first().locator("dd[aria-hidden] > div")).toHaveAttribute("style", /width: [\d.]+%/);
@@ -85,8 +89,8 @@ for (const locale of ["en", "zh"] as const) {
           const readingTop = (await firstMatch.getByRole("heading", { level: 4 }).first().boundingBox())!.y;
           expect(comparisonTop).toBeLessThan(readingTop);
         }
-        if (slug === "anime-character-archetype-test") await expect(comparison.locator("[data-choice-radar-shape]")).toBeVisible();
-        if (placement === "after") await disclosure.locator("summary").click();
+        if (isChiikawa || slug === "anime-character-archetype-test") await expect(comparison.locator("[data-choice-radar-shape]")).toBeVisible();
+        if (hasDisclosure) await disclosure.locator("summary").click();
       }
 
       for (const width of [320, 390, 1440]) {

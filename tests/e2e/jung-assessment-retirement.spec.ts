@@ -1,23 +1,31 @@
 import { expect, test } from "@playwright/test";
 
-for (const locale of ["zh", "en"]) {
-  for (const [legacy, current, profile] of [
-    ["jungian-archetype", "jung-archetypes", "hero"],
-  ]) {
-    test(`@release ${locale} retires ${legacy} and forwards entry to ${current}`, async ({ request }) => {
-      for (const suffix of ["", "/take"]) {
-        const oldPath = `/${locale}/tests/explore/${legacy}${suffix}`;
-        const response = await request.get(oldPath, { maxRedirects: 0 });
-        expect(response.status()).toBe(308);
-        expect(response.headers().location).toBe(suffix ? `/${locale}/tests/${current}${suffix}` : `/${locale}/tests/jung-test`);
-      }
-      expect((await request.get(`/${locale}/tests/explore/${legacy}/results/${profile}`)).status()).toBe(404);
-      expect((await request.get(`/zh-TW/tests/explore/${legacy}/results/${profile}`)).status()).toBe(404);
-    });
-  }
+for (const locale of ["zh", "en"] as const) {
+  test(`@release ${locale} forwards the retired Jung assessment and take paths`, async ({ request }) => {
+    const entry = `/${locale}/tests/explore/jungian-archetype`;
+    const redirects = [
+      [entry, `/${locale}/tests/jung-test`],
+      [`${entry}/take`, `/${locale}/tests/jung-archetypes/take`],
+    ];
+    for (const [source, target] of redirects) {
+      const response = await request.get(source, { maxRedirects: 0 });
+      expect(response.status()).toBe(308);
+      expect(response.headers().location).toBe(target);
+    }
+  });
 }
 
-for (const locale of ["zh", "en", "zh-TW"]) {
+for (const locale of ["zh", "en", "zh-TW"] as const) {
+  test(`@release ${locale} forwards a published legacy Jung result and rejects unknown results`, async ({ request }) => {
+    const legacyResults = `/${locale}/tests/explore/jungian-archetype/results`;
+    const target = `/${locale}/learn/jung-archetypes/hero`;
+    const response = await request.get(`${legacyResults}/hero?legacy=1`, { maxRedirects: 0 });
+    expect(response.status()).toBe(301);
+    expect(new URL(response.headers().location, response.url()).href).toBe(new URL(target, response.url()).href);
+    expect((await request.get(target)).status()).toBe(200);
+    expect((await request.get(`${legacyResults}/unknown`, { maxRedirects: 0 })).status()).toBe(404);
+  });
+
   test(`${locale} retires cognitive function entry and questionnaire`, async ({ request }) => {
     expect((await request.get(`/${locale}/reports/samples/cognitive`)).status()).toBe(404);
     for (const path of ["jung-cognitive-functions", "explore/cognitive-functions-test"]) {
