@@ -35,8 +35,10 @@ export async function renderUnifiedCard(browser, card) {
     if (!box || box.height > 1440) throw new Error("Card content exceeds fixed output bounds");
     const raster=await page.screenshot({type:"png",animations:"disabled",clip:{x:0,y:0,width:1080,height:1440}});
     const image=sharp(raster);
-    const png=await image.clone().png({compressionLevel:9}).toBuffer();
-    if (png.length <= target) return [png,"png"];
+    if (card.quiz !== "gta-6-character-quiz") {
+      const png=await image.clone().png({compressionLevel:9}).toBuffer();
+      if (png.length <= target) return [png,"png"];
+    }
     for (const quality of [92,88,84,80]) {
       const jpeg=await image.clone().jpeg({quality,chromaSubsampling:"4:4:4",mozjpeg:true}).toBuffer();
       if (jpeg.length <= target || quality===80) return [jpeg,"jpeg"];

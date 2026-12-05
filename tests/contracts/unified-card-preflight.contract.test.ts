@@ -8,11 +8,17 @@ import { scoreMiniVirtuesQuestionnaire } from "@/lib/questionnaires/miniVirtues"
 import { scoreAlignmentQuestionnaire } from "@/lib/questionnaires/alignment";
 import { wave2bCardData } from "@/lib/questionnaires/wave2bResult";
 import { chiikawaCard, gta6Card, mentalAgeCard, moralAlignmentCard, sinsCard } from "@/lib/questionnaires/unifiedCard/adapters";
+import { cardDeliveryUrl } from "@/lib/questionnaires/unifiedCard/delivery";
 import { cardEntryUrl, cardSceneHtml, isCardSummary } from "@/lib/questionnaires/unifiedCard/scene.mjs";
 
 const answers = (questions: {id:string;options:{id:string}[]}[]) => Object.fromEntries(questions.map(q=>[q.id,q.options[0].id]));
 
 describe("five unified result projections", () => {
+  it("uses browser-to-renderer delivery in production and the same-origin adapter in staging", () => {
+    expect(cardDeliveryUrl("https://fermatmind.com")).toBe("https://cards.fermatmind.com/v1/card-preview");
+    expect(cardDeliveryUrl("https://staging.fermatmind.com")).toBe("/api/entertainment-card-preview");
+  });
+
   it.each(DISPLAY_LOCALES)("accepts real scored results with %s as the display language", async locale => {
     const language=locale === "en" ? "en" : "zh";
     const [chiikawa,sins,mental,moral]=await Promise.all([
@@ -43,6 +49,8 @@ describe("five unified result projections", () => {
       expect(cardSceneHtml(card,{})).toContain("fm-result-card");
       expect(isCardSummary({...card, actualAge:43})).toBe(false);
       expect(isCardSummary({...card, answers:{example:"choice"}})).toBe(false);
+      expect(isCardSummary({...card, quiz:"tsundere-dere-type"})).toBe(false);
+      expect(isCardSummary({...card, quiz:"global-history-quiz"})).toBe(false);
       const markup=cardSceneHtml({...card,subtitle:"<script>alert(1)</script>"},{});
       expect(markup).not.toContain("<script>");
     }

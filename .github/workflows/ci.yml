@@ -160,6 +160,7 @@ jobs:
           NEXT_PUBLIC_GOOGLE_ADS_CONVERSION_ID: ""
           NEXT_PUBLIC_GOOGLE_ADS_PURCHASE_CONVERSION_LABEL: ""
           NEXT_PUBLIC_SITE_URL: https://staging.fermatmind.com
+          NEXT_PUBLIC_UNIFIED_FIVE_RESULT_CARDS: "1"
         run: pnpm build
       - name: Package and verify immutable staging release
         if: github.event_name == 'push' && github.ref == 'refs/heads/main' && needs.classify.outputs.deploy == 'true'
@@ -193,6 +194,8 @@ jobs:
           retention-days: 14
       - name: Build production standalone application
         if: github.event_name == 'push' && github.ref == 'refs/heads/main' && needs.classify.outputs.deploy == 'true'
+        env:
+          NEXT_PUBLIC_UNIFIED_FIVE_RESULT_CARDS: "1"
         run: pnpm build
       - if: needs.classify.outputs.infrastructure == 'true'
         run: go run github.com/rhysd/actionlint/cmd/actionlint@v1.7.12

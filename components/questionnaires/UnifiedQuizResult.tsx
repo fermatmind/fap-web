@@ -4,7 +4,8 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { cardArtworkPath, cardEntryUrl, cardSceneHtml, isCardSummary, type CardSummary } from "@/lib/questionnaires/unifiedCard/scene.mjs";
 import type { ShareMethod } from "@/lib/entertainment/activity";
 
-export const unifiedResultEnabled = process.env.NEXT_PUBLIC_UNIFIED_CARD_PREFLIGHT === "1";
+import { cardDeliveryUrl } from "@/lib/questionnaires/unifiedCard/delivery";
+export { unifiedResultEnabled } from "@/lib/questionnaires/unifiedCard/delivery";
 
 const labels = {
   zh: {
@@ -69,7 +70,7 @@ function CardView({ card, onRetake, onShare, caption }: {
     const cutoff = window.setTimeout(() => cache.controller.abort(), 15000);
     setBusy(true);
     setNotification("");
-    cache.pending = fetch("/api/entertainment-card-preview", {
+    cache.pending = fetch(cardDeliveryUrl(window.location.origin), {
       method: "POST",
       credentials: "omit",
       cache: "no-store",

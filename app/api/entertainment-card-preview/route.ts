@@ -1,13 +1,17 @@
 import { isCardSummary } from "@/lib/questionnaires/unifiedCard/scene.mjs";
 
+import { cardRenderOrigin, cardRenderPath, productionCardDelivery, unifiedResultEnabled } from "@/lib/questionnaires/unifiedCard/delivery";
+
 const bodyLimit = 16 * 1024;
 const noStore = { "Cache-Control": "no-store" };
 const failure = (status: number) => new Response(null, { status, headers: noStore });
 
 export async function POST(request: Request) {
-  if (process.env.NEXT_PUBLIC_UNIFIED_CARD_PREFLIGHT !== "1") return failure(404);
+  if (!unifiedResultEnabled || productionCardDelivery) return failure(404);
+  const origin = process.env.NEXT_PUBLIC_SITE_URL || new URL(request.url).origin;
+  if (request.headers.get("Origin") !== origin) return failure(403);
   if (request.headers.get("Content-Type") !== "application/json") return failure(415);
-  const configured = process.env.ENTERTAINMENT_CARD_RENDERER_ORIGIN;
+  const configured = process.env.ENTERTAINMENT_CARD_RENDERER_ORIGIN || cardRenderOrigin;
   if (!configured || !/^(https:\/\/cards\.fermatmind\.com|http:\/\/127\.0\.0\.1:\d+)$/.test(configured)) return failure(503);
 
   const reader = request.body?.getReader();
@@ -33,7 +37,7 @@ export async function POST(request: Request) {
   }
 
   try {
-    const upstream = await fetch(`${configured}${configured.startsWith("https:") ? "/v1/card-preview" : "/v1/render"}`, {
+    const upstream = await fetch(`${configured}${configured === cardRenderOrigin ? cardRenderPath : "/v1/render"}`, {
       method: "POST",
       headers: { "Content-Type": "application/json", Origin: "https://fermatmind.com" },
       body: input,
