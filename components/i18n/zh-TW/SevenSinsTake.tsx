@@ -47,19 +47,10 @@ export function SevenSinsTake() {
     } else setPosition(position + 1);
     setMessage("");
   }
-  function retake() {
-    finished.current = false;
-    viewed.current = false;
-    setAnswers({});
-    setPosition(0);
-    setSubmitted(false);
-    setMessage("");
-    record("start");
-  }
   if (score.status === "unavailable" || score.status === "invalid") return <p role="alert">本次結果暫不可用，請重新開始。</p>;
   if (submitted && score.status === "complete" && score.model === "dual") {
     return <QuestionnaireTakeSession title={quiz.title["zh-TW"]} minutes={quiz.minutes} locale="zh" landing={entry} autoStart={false}>
-      <QuestionnaireSevenSinsResult quiz={quiz} result={score} locale="zh-TW" headingRef={resultHeading} onRetake={retake}>
+      <QuestionnaireSevenSinsResult quiz={quiz} result={score} locale="zh-TW" headingRef={resultHeading}>
         <p className="mx-auto max-w-[34rem] px-2 text-sm leading-6">作答與計分只留在此頁面記憶體；重新整理、離開或切換語言會開始新一輪。只有在你同意分析 Cookie 後，才會記錄匿名測驗活動次數，且不包含答案或分數。</p>
       </QuestionnaireSevenSinsResult>
     </QuestionnaireTakeSession>;

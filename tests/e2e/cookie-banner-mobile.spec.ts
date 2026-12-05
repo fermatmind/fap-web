@@ -16,9 +16,9 @@ test("390px English Seven Sins can be completed without a CookieBanner or consen
   }
 
   const buttons = page.locator("[data-mini-virtues-actions]").getByRole("button");
-  await expect(buttons).toHaveCount(4);
+  await expect(buttons).toHaveCount(2);
   await buttons.nth(0).click({ trial: true });
-  await buttons.nth(2).click({ trial: true });
+  await buttons.nth(1).click({ trial: true });
 
   const cta = page.locator("[data-seven-sins-big-five]").getByRole("link");
   await expect(cta).toHaveAttribute("href", "/en/tests/big-five-personality-test-ocean-model");

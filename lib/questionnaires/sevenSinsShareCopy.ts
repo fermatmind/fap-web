@@ -2,6 +2,12 @@ import { sevenSinsDisplay } from "@/lib/i18n/zh-TW/sevenSinsUi";
 import type { DisplayLocale } from "@/lib/i18n/locales";
 import { sevenSinsCardPeaks, type SevenSinsCardRow, type SevenSinsTrack } from "./sevenSinsCard";
 
+export const sevenSinsResultTitles = {
+  zh: { before: "你的", test: "七宗罪VS七美德测试", after: "结果" },
+  "zh-TW": { before: "你的", test: "七宗罪VS七美德測驗", after: "結果" },
+  en: { before: "Your", test: "Seven Sins vs. Seven Virtues Test", after: "Results" },
+} as const;
+
 export const sevenSinsShareCopy = {
   zh: {
     name: "费马测试 · 光暗双轨档案", time: "近四周自述", shadow: "暗面峰值", light: "光面峰值", tied: "并列",

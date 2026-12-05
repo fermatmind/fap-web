@@ -55,7 +55,7 @@
 .engine :global([data-result-kind="mini-virtues"]) > h2 { margin: 24px 0 32px; text-align: center; font-size: clamp(26px, 4vw, 38px); line-height: 1.4; text-wrap: balance; }
 .engine :global([data-mini-virtues-actions]) { justify-content: center; margin-top: 28px; }
 .engine :global([data-mini-virtues-actions]) button { border-radius: 28px; padding: 12px 28px; border-color: #c72c70; background: transparent; color: #b62663; }
-.engine :global([data-mini-virtues-actions]) button:last-child { background: #c72c70; color: #fff; }
+.engine :global([data-mini-virtues-actions]:not([data-seven-sins-download-actions])) button:last-child { background: #c72c70; color: #fff; }
 @media (max-width: 480px) { .main:has(:global([data-result-kind="mini-virtues"])) { padding-top: 24px; } .engine :global([data-result-kind="mini-virtues"]) > h2 { margin-block: 20px 24px; } }
 
 .main:has(:global([data-seven-sins-board])) {
