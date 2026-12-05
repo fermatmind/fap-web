@@ -20,7 +20,7 @@ type LandingCopy = {
 
 export const friendshipLandingCopy = {
   en: {
-    hero: ["FermatMind Friendship Quiz", "How Well Do You Know Me? Friendship Quiz", "Pick your own answers, then send one link and see how many choices your friends can guess.", "Free, no signup · 30–150 questions · One point per match", "Create my friendship quiz"],
+    hero: ["FermatMind Friendship Quiz", "How Well Do You Know Me? Friendship Quiz", "Make a quiz about yourself, share one link, and see who guesses the most answers.", "Free, no signup · 30–150 questions · One point per match", "Create my friendship quiz"],
     heroLinks: ["Joining a friend's quiz?", "Try a six-question offline round", "See a sample score", "Compare with Rikaido"],
     sample: ["Sample results", "Three fictional friends took the same 30-question quiz. Choose an entry to see which categories they guessed best.", "matches", "Friend A", "Friend B", "Friend C"],
     summary: ["What you and your friends get", "FermatMind’s Friendship Quiz lets one person answer 30 to 150 questions about their preferences and share the same invitation with friends. Invited friends use nicknames to guess the creator’s recorded choices and see each answer as they play. The free game reveals the total score, accuracy across six categories and a leaderboard for that quiz. Equal scores share a rank."],
@@ -58,7 +58,7 @@ export const friendshipLandingCopy = {
     ],
   },
   zh: {
-    hero: ["费马测试 · 友谊挑战", "朋友默契测试：你有多了解我？", "先选出自己的答案，再把同一条链接发给朋友，看看他们能猜中多少。", "免费免注册 · 30–150 题 · 每猜中一题得 1 分", "免费创建我的挑战"],
+    hero: ["费马测试 · 友谊挑战", "朋友默契测试：你有多了解我？", "创建好友默契挑战。先选自己的答案，再发链接让朋友猜。", "免费免注册 · 30–150 题 · 每猜中一题得 1 分", "免费创建我的挑战"],
     heroLinks: ["收到朋友的邀请？", "先玩六题线下短局", "看分数示例", "对比 Rikaido 玩法"],
     sample: ["分数示例", "三位虚构好友答了同一份 30 题挑战。切换记录，看看他们各自猜得准的是哪几类。", "猜中", "好友 A", "好友 B", "好友 C"],
     summary: ["一份挑战能看到什么", "费马朋友默契测试由一人作答并生成邀请，好友用昵称猜出题者的选择。线上每轮提供三十至一百五十题，答完可免费查看猜中数、六类正确率、逐题答案和并列榜单。"],
@@ -96,7 +96,7 @@ export const friendshipLandingCopy = {
     ],
   },
   "zh-TW": {
-    hero: ["費馬測試 · 友誼挑戰", "朋友默契測驗：你有多瞭解我？", "先選好自己的答案，再把同一個連結傳給朋友，看看大家能猜中幾題。", "免費免註冊 · 30–150 題 · 每猜中一題得 1 分", "免費建立我的挑戰"],
+    hero: ["費馬測試 · 友誼挑戰", "朋友默契測驗：你有多了解我？", "做一份友情測驗，傳連結讓朋友猜你選了什麼，答完一起看排行。", "免費免註冊 · 30–150 題 · 每猜中一題得 1 分", "免費建立我的挑戰"],
     heroLinks: ["收到朋友的邀請？", "先玩六題紙本短局", "看分數範例", "比較 Rikaido 的玩法"],
     sample: ["分數範例", "三位虛構好友完成了同一份 30 題挑戰。切換紀錄，看看誰在哪些類別猜得準。", "猜中", "好友 A", "好友 B", "好友 C"],
     summary: ["一份挑戰能看到什麼", "費馬朋友默契測驗由一人答題並分享邀請，好友用暱稱猜出題者的選擇。每輪可選三十到一百五十題，答完可免費查看猜中題數、六種類別的答對率、逐題對照和同分並列的排行榜。"],

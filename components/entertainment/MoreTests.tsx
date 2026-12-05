@@ -34,7 +34,7 @@ const catalog = [
   {
     slug: "friendship-quiz",
     category: "social",
-    title: { en: "How Well Do You Know Me?", zh: "朋友默契：你有多了解我？" },
+    title: { en: "How Well Do You Know Me? Friendship Quiz", zh: "朋友默契测试" },
     description: {
       en: "Make a two-choice quiz about yourself. Invite friends to guess, compare categories and share a score card. No sign-up.",
       zh: "自己出题，朋友来猜。六类二选一，查看类别对照、并列榜单与分数卡，无需注册。",

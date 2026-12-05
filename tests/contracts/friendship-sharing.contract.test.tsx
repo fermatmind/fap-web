@@ -40,6 +40,18 @@ describe("friendship sharing and creator handoff", () => {
     expect(invitationMessage(locale, result)).not.toMatch(/my choices|我的选择|Private/);
     expect(invitationMessage(locale, { ...result, preview: true })).toMatch(/preview|预演/);
   });
+  it("keeps the localized creator caption and the invitation as separate fields", async () => {
+    const share = vi.fn().mockResolvedValue(undefined);
+    Object.defineProperty(navigator, "share", { configurable: true, value: share });
+    render(<ShareTools locale="en" url={url} />);
+    fireEvent.click(screen.getByRole("button", { name: "Share my challenge" }));
+    await waitFor(() => expect(share).toHaveBeenCalledWith({
+      title: "Friendship quiz · FermatMind",
+      text: "How well do you know me? Guess my answers and compare scores.",
+      url,
+    }));
+    expect(invitationMessage("zh-TW")).toBe("我選好答案了，你猜得中幾題？");
+  });
   it("shares a friend's score with the creator's public invitation, never the answer key or other nicknames", async () => {
     const share = vi.fn().mockResolvedValue(undefined); Object.defineProperty(navigator, "share", { configurable: true, value: share });
     render(<ShareTools locale="en" url={url} result={result} />);

@@ -120,7 +120,7 @@ export async function traditionalLikertMetadata({ slug, take, profile }: Stage):
   if (take) return questionnaireTakeMetadata(quiz.title.zh, slug === "disc" ? `/zh-TW${DISC_LANDING_PATH}` : entry);
   const result = profile ? quiz.profiles.find(item => item.id === profile) : undefined;
   if (profile && !result) notFound();
-  const title = result?.seo?.title.zh ?? result?.title.zh ?? quiz.seoTitle.zh;
+  const title = result?.seo?.title.zh ?? result?.title.zh ?? (slug === "moral-alignment" ? "道德陣營測驗：你在九宮格的哪一格？（24 題）" : quiz.seoTitle.zh);
   const description = result?.seo?.description.zh ?? result?.summary.zh ?? quiz.description.zh;
   const url = result ? questionnaireGuidePath("zh-TW", slug, result.id) : entry;
   const image = `/og/fun/${slug}?locale=zh-TW${result ? `&portrait=${result.id}` : ""}`;

@@ -691,7 +691,7 @@ export function PortfolioFlagshipLanding({ quiz, locale }: { quiz: Questionnaire
           })),
         };
       })} />;
-  const title = quiz.title[localeKey];
+  const title = locale === "zh-TW" && quiz.slug === "moral-alignment" ? "道德陣營測驗" : quiz.title[localeKey];
   const faq = edit.faq.map(([question, answer]) => [question, answer] as const);
   const questions = config.slot === "B" && "paired" in config && config.paired === "eight-values"
     ? quiz.questions.filter(question => question.id === "E8_006")

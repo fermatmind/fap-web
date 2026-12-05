@@ -1,6 +1,7 @@
 import { readFile } from "node:fs/promises";
 import { expect, test } from "@playwright/test";
-import { enterMentalAge, finishMentalAge, words } from "./helpers/mental-age";
+import { words } from "./helpers/mental-age";
+import quiz from "../../lib/questionnaires/data/mental-age.json";
 
 for (const locale of ["en", "zh"] as const) {
   test(`@release mental-age classic ${locale}: poster failure, private real age, PNG and clipboard fallback`, async ({ page }) => {
@@ -13,10 +14,22 @@ for (const locale of ["en", "zh"] as const) {
         value: { writeText: async () => { throw new Error("Synthetic clipboard denial"); } },
       });
     });
-    await enterMentalAge(page, locale);
+    await page.goto(`/${locale}/tests/explore/mental-age`);
+    await page.locator("[data-questionnaire-take-entry] button[data-explore-start]").click();
     await page.getByLabel(copy("Actual age (optional)", "实际年龄（选填）"), { exact: true }).fill("35");
     await page.getByRole("button", { name: copy("Begin questions", "开始答题"), exact: true }).click();
-    await finishMentalAge(page, locale, 1, false, "choose");
+    const runner = page.locator("[data-mental-age-classic]");
+    for (const question of quiz.questions) {
+      const choice = question.options.find(option => option.score === 1)!;
+      await runner.locator(`input[name="${question.id}"][value="${choice.id}"]`).check();
+      await runner.locator("[data-questionnaire-next]").click();
+    }
+    if (locale === "zh") {
+      for (let extra = 0; extra < 3; extra++) {
+        await runner.getByRole("radio").first().check();
+        await runner.locator("[data-questionnaire-next]").click();
+      }
+    }
 
     await expect(page.locator("[data-mental-age-comparison]")).toContainText("35");
     const card = page.locator("[data-archetype-honor-group]");
@@ -46,7 +59,7 @@ for (const locale of ["en", "zh"] as const) {
 
     await card.getByRole("button", { name: copy("Share Result", "一键分享给朋友"), exact: true }).click();
     const text = await card.locator("textarea").inputValue();
-    expect(text).toMatch(/40 (?:years|岁)/u);
+    expect(text).toContain(copy("My quiz age came out as 40.", "我的趣味心理年龄是40岁"));
     expect(text).not.toMatch(/\b35\b|\b5\s*(?:years older|岁)\b|MAC_\d|actualAge|[?&](?:score|answers)/u);
     expect(text.split("\n").at(-1)).toBe(`https://fermatmind.com/${locale}/tests/explore/mental-age`);
 

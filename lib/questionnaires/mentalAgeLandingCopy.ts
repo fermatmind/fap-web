@@ -55,7 +55,7 @@ export const mentalAgeLandingCopy = {
     faqTitle: "常见问题",
     faq: [
       ["心理年龄测试免费吗？", "免费，免注册。答完可直接查看娱乐年龄、对应风格、逐题计分，并在浏览器预览和保存分享卡。"],
-      ["10–70 岁的结果怎么算？", "每题计 0、1 或 2 分，中立固定计 1 分。把 30 题的点数加起来，再加 10，即得到本次娱乐年龄。"],
+      ["10–70 岁的结果怎么算？", "只有 30 道生活偏好题计分，每题 0、1 或 2 分，中立选项计 1 分。把点数加起来再加 10，就是本次 10–70 岁的娱乐年龄。介绍、实际年龄和结果画面都不计分，实际年龄可留空。"],
       ["中文为什么有 33 屏？实际年龄必须填吗？", "前 30 屏是计分题。后 3 屏关于性别、作答体验和星座看法，均可跳过且不计分。实际年龄可保密，只用于结果页中的算术对照。"],
       ["娱乐年龄比实际年龄大，说明什么？", "差值只反映两个数字相减。较高区间在这组题里偏向熟悉与可预期的安排，较低区间偏向新鲜体验；各段没有优劣之分。"],
       ["这个测试能测智商或成熟度吗？", "这是一项原创娱乐测试，使用公开的生活偏好计分规则。智商、成熟度和临床评估需要各自对应的工具与证据。"],
@@ -122,6 +122,7 @@ export const mentalAgeLandingCopy = {
     faqTitle: "常見問題",
     faq: [
       ["心理年齡測驗要付費嗎？", "免費、免註冊。做完就能看趣味年齡、對應的生活風格、逐題點數，並在瀏覽器預覽和儲存圖卡。"],
+      ["心理年齡和心智年齡有什麼差別？", "這裡的心理年齡是依生活偏好得出的趣味結果。心智年齡在其他情境可能有不同用法，這份測驗不評估認知發展或智力。實際年齡可以留空。"],
       ["10 到 70 歲的結果怎麼算？", "每題計 0、1 或 2 點，中立選項固定計 1 點。把 30 題的點數加總，再加 10，就是本次的趣味年齡。"],
       ["中文版怎麼有 33 個畫面？一定要填實際年齡嗎？", "前 30 個畫面計分。後 3 個是性別、作答感受和星座看法，可跳過，點數不受影響。實際年齡可保密，選填只用來做數字對照。"],
       ["趣味年齡比實際年齡大，代表什麼？", "差距只是兩個數字相減。在這組題目裡，較高區間偏好熟悉與可預期的安排，較低區間比較喜歡嘗鮮；各區間沒有好壞。"],
@@ -136,8 +137,8 @@ export const mentalAgeLandingCopy = {
   en: {
     title: "Free Mental Age Test (30 Questions)",
     headline: "What pace feels right to you?",
-    metaTitle: "Free Mental Age Test (30 Questions): Compare With Your Actual Age | FermatMind",
-    description: "Find your playful mental age from 10 to 70, see your everyday style, and compare it with your actual age if you like. Get the full result and two share-card formats for free, with no sign-up or paywall.",
+    metaTitle: "Free Mental Age Test: How Old Do You Feel? (30 Questions) | FermatMind",
+    description: "Get your full mental age result and two share-card formats for free. Take 30 everyday questions to see your playful age and style. Enter your actual age only if you want to compare. No sign-up.",
     start: "Start the free test",
     stylesLink: "Explore the seven styles",
     trust: "30 questions · About 3–4 minutes · Free · No sign-up",

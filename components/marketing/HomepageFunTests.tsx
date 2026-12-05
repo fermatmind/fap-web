@@ -70,7 +70,7 @@ const descriptions: Record<(typeof featuredSlugs)[number] | typeof gta6Slug, Car
 
 const taiwanTitles: Record<(typeof featuredSlugs)[number], string> = {
   "seven-sins-virtues-test": "七宗罪與七美德測驗",
-  "friendship-quiz": "朋友默契：你有多了解我？",
+  "friendship-quiz": "朋友默契測驗",
   chiikawa: "吉伊卡哇角色測驗",
   "cyberpunk-edgerunners": "《電馭叛客：邊緣行者》角色測驗",
   "moral-alignment": "道德陣營測驗",
@@ -97,7 +97,7 @@ function quizMeta(questions: number, minutes: number): CardCopy {
 const selections = featuredSlugs.flatMap<Selection>(slug => {
   if (slug === "friendship-quiz") return [{
     slug, path: PUBLIC_PATH,
-    title: { zh: "朋友默契：你有多了解我？", en: "How Well Do You Know Me?" },
+    title: { zh: "朋友默契测试", en: "How Well Do You Know Me? Friendship Quiz" },
     meta: { zh: "30–150题 · 双人及多人", "zh-TW": "30–150 題 · 雙人及多人", en: "30–150 questions · Play with friends" },
   }];
   if (slug === GLOBAL_HISTORY_SLUG) return [{

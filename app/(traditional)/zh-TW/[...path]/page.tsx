@@ -77,7 +77,7 @@ async function readMetadata(props: Props): Promise<Metadata> {
   const profile = quiz.profiles.find(profile => path === `${entry}/results/${profile.id}`);
   const equivalent = traditionalEquivalent(path);
   const guideCopy = profile && ui.chiikawaGuideSeo[profile.id as keyof typeof ui.chiikawaGuideSeo];
-  const title = guideCopy?.title["zh-TW"] ?? profile?.seo?.title["zh-TW"] ?? (profile ? profile.title["zh-TW"] : path.startsWith(entry) ? quiz.seoTitle["zh-TW"] : ui.hub["zh-TW"]);
+  const title = guideCopy?.title["zh-TW"] ?? profile?.seo?.title["zh-TW"] ?? (profile ? profile.title["zh-TW"] : path === entry ? "吉伊卡哇測試：你是哪位角色？（免費 18 題）" : path.startsWith(entry) ? quiz.seoTitle["zh-TW"] : ui.hub["zh-TW"]);
   const description = guideCopy?.description["zh-TW"] ?? profile?.seo?.description["zh-TW"] ?? (profile ? profile.summary["zh-TW"] : path.startsWith(entry) ? quiz.description["zh-TW"] : ui.available["zh-TW"]);
   const languages = equivalent ? { "zh-TW": `${SITE_URL}${path}`, "zh-CN": `${SITE_URL}${path.replace("/zh-TW", "/zh")}`, en: `${SITE_URL}${path.replace("/zh-TW", "/en")}`, "x-default": `${SITE_URL}${path.replace("/zh-TW", "/en")}` } : undefined;
   return { title, description, alternates: { canonical: `${SITE_URL}${path.endsWith("/take") ? entry : path}`, languages }, robots: path.endsWith("/take") ? { index: false, follow: false, noarchive: true } : undefined,

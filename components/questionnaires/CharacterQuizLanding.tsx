@@ -127,7 +127,16 @@ export function CharacterQuizLanding({ quiz, slug, locale, copyTraditional = tex
   const path = questionnairePath(locale, slug);
   const edge = slug === "cyberpunk-edgerunners";
   const bleach = slug === "bleach";
-  const title = read(quiz.title);
+  const title = slug === "chiikawa" && locale === "zh-TW" ? "吉伊卡哇角色測驗" : read(quiz.title);
+  const description = slug === "chiikawa" ? {
+    en: "Which Chiikawa character are you? Take a free 18-question Chiikawa personality test, compare six character matches and read every tied result.",
+    zh: "你最像吉伊卡哇（小可爱）、小八还是兔兔？做 18 道日常情境题，测一测你的角色性格，免费比较六位角色与并列结果。",
+    "zh-TW": "你最像吉伊卡哇（小可愛）、小八還是兔兔？做 18 題吉伊卡哇心測，免費比較六位角色，並列結果也能一起讀。",
+  }[locale] : edge ? {
+    en: "Which of seven characters from the original Cyberpunk: Edgerunners anime are you most like? Take the free 21-question character quiz to find out.",
+    zh: "做 21 道夜城情境题，看看你最像原版《赛博朋克：边缘行者》里的大卫、露西、丽贝卡，还是另外四位角色。免费免注册。",
+    "zh-TW": "做 21 道夜城情境題，看看你最像初代動畫《電馭叛客：邊緣行者》裡的大衛、露西、蕾貝卡，還是其他四位角色。免費免註冊。",
+  }[locale] : read(quiz.description);
   const links = related.map(link => displayNavigationPath(link, locale));
   const chapter = slug === "space-marine-chapter";
   const readMethod = (value: Text) => {
@@ -162,7 +171,14 @@ export function CharacterQuizLanding({ quiz, slug, locale, copyTraditional = tex
     read(question), bleach && question.en === "Are answers uploaded, saved or shared?" ? copyTraditional(bleachVisiblePrivacyAnswer(base)) : read(answer),
   ] as const);
   const faqIndices = edge ? [0, 2, 3, 1, 5, 4] : bleach ? [0, 1, 3, 4, 12, 13] : supplement?.highlights ?? [0, 1, 2, 4, 5, 12];
-  const faq = faqIndices.map(index => allFaq[index]);
+  const faq = faqIndices.map(index => index === 0 && edge ? [
+    allFaq[index][0],
+    `${allFaq[index][1]} ${{
+      en: "This edition does not include characters exclusive to Cyberpunk 2077 or the second season of Edgerunners.",
+      zh: "本版不包含《赛博朋克 2077》游戏或动画第二季的专属角色。",
+      "zh-TW": "本版未收錄《電馭叛客 2077》遊戲或動畫第二季的專屬角色。",
+    }[locale]}`,
+  ] as const : allFaq[index]);
   const moreFaq = allFaq.filter((_, index) => !faqIndices.includes(index));
   const question = quiz.questions[0];
   const exampleQuiz = locale === "zh-TW" && slug === "chiikawa" ? {
@@ -184,7 +200,7 @@ export function CharacterQuizLanding({ quiz, slug, locale, copyTraditional = tex
     <ExploreLandingSchema id={`${slug}-landing-schema`} title={title} description={edit.facts} path={path} locale={locale} faq={faq} />
     <TestExploreTemplate characterSlot
       rootAttributes={{ "data-profile-theme": edge || chapter ? "edgerunners" : bleach ? "bleach" : "chiikawa" }}
-      copy={{ ...text, headline, title, description: read(quiz.description), trust: text.trust(quiz.questions.length, quiz.minutes), facts: edit.facts,
+      copy={{ ...text, headline, title, description, trust: text.trust(quiz.questions.length, quiz.minutes), facts: edit.facts,
         stylesLink: resultsLink, stylesTitle: text.guides, compare: [[title, ...text.current], ...text.compare], faq }}
       start={`${path}/take${locale === "zh-TW" ? "" : "?start=1"}`} guideHref={samples[0].link.href}
       profilesId="questionnaire-results" profiles={profiles} exploreLinks={links} compareLinks={[null, ...links]}
