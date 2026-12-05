@@ -19,12 +19,7 @@ function stepWithCommand(source, command) {
 }
 
 test("full Nightly checks keep their schedule and install from the frozen lockfile", () => {
-  assert.match(workflow, /^on:\n  push:\n    branches: \[main\]\n  schedule:\n    - cron: "31 2 \* \* \*"\n      timezone: "Asia\/Shanghai"$/m);
-  const title = workflow.match(/^run-name: "\$\{\{ (.+) \}\}"$/m)?.[1];
-  assert.ok(title);
-  const runName = new Function("github", `return ${title}`);
-  assert.equal(runName({event_name: "schedule"}), "Scheduled Nightly / full regression");
-  assert.equal(runName({event_name: "push"}), "Main push / security scan selection");
+  assert.match(workflow, /^on:\n  push:\n    branches: \[main\]\n  schedule:\n    - cron: "31 18 \* \* \*"$/m);
   for (const source of [job("full-regression"), job("browser-regression")]) {
     assert.match(source, /^    if: github.event_name == 'schedule'\n    runs-on: ubuntu-24\.04$/m);
     assert.match(source, /^          node-version: 24$/m);

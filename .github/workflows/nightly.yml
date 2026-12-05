@@ -1,12 +1,10 @@
 name: Nightly
-run-name: "${{ github.event_name == 'schedule' && 'Scheduled Nightly / full regression' || 'Main push / security scan selection' }}"
 
 on:
   push:
     branches: [main]
   schedule:
-    - cron: "31 2 * * *"
-      timezone: "Asia/Shanghai"
+    - cron: "31 18 * * *"
 
 permissions:
   contents: read
