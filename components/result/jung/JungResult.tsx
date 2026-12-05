@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { loadTraditionalAssessmentText } from "@/lib/tests/traditionalAssessmentDisplay";
 import type { DisplayLocale } from "@/lib/i18n/locales";
 import Link from "next/link";
@@ -25,7 +25,7 @@ type Projection = {
 
 const own = (object: object, key: string) => Object.prototype.hasOwnProperty.call(object, key);
 
-export function JungResult({ scale, locale, displayLocale = locale, payload }: { scale: string; locale: "zh" | "en"; displayLocale?: DisplayLocale; payload: unknown }) {
+export function JungResult({ scale, locale, displayLocale = locale, payload, pdfAction }: { pdfAction?: ReactNode; scale: string; locale: "zh" | "en"; displayLocale?: DisplayLocale; payload: unknown }) {
   const [converter, setConverter] = useState<((text: string) => string) | null>(null);
   useEffect(() => {
     let active = true;
@@ -37,7 +37,7 @@ export function JungResult({ scale, locale, displayLocale = locale, payload }: {
   const archetype = scale === "JUNG_ARCHETYPES";
   if (archetype && displayLocale === "zh") {
     const scores = readJungArchetypeScores(payload);
-    return scores ? <JungReport mode="result" scores={scores} /> : <p role="status">当前无法读取报告，请刷新重试。</p>;
+    return scores ? <JungReport mode="result" scores={scores} pdfAction={pdfAction} /> : <p role="status">当前无法读取报告，请刷新重试。</p>;
   }
 
   const expected = archetype ? archetypeIds : functionIds;
@@ -57,6 +57,7 @@ export function JungResult({ scale, locale, displayLocale = locale, payload }: {
 
   return (
     <article className="mx-auto max-w-3xl space-y-8 py-8" data-result-visible-root>
+      {pdfAction}
       <h1 className="text-3xl font-semibold">{archetype
         ? (zh ? copy("荣格十二原型测评报告") : "Jungian Archetypes Report")
         : (zh ? copy("荣格八维认知功能测评报告") : "Jungian Cognitive Functions Report")}</h1>

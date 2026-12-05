@@ -18,6 +18,7 @@ export function PdfDownloadButton({
   accessProjection,
   taiwanPdf,
   onDownloaded,
+  onDownloadPdf,
   locale = "en",
   filenamePrefix = "big5-report",
   filenameHint,
@@ -31,6 +32,7 @@ export function PdfDownloadButton({
   accessProjection?: AttemptReportAccessView | null;
   taiwanPdf?: { accessToken: string | null };
   onDownloaded?: () => void;
+  onDownloadPdf?: () => Promise<void>;
   locale?: "en" | "zh";
   filenamePrefix?: string;
   filenameHint?: string | null;
@@ -69,6 +71,11 @@ export function PdfDownloadButton({
     setError(null);
 
     try {
+      if (onDownloadPdf) {
+        await onDownloadPdf();
+        onDownloaded?.();
+        return;
+      }
       let blob: Blob | null = null;
       let resolvedFilenameHint = filenameHint?.trim() || null;
 
@@ -109,7 +116,7 @@ export function PdfDownloadButton({
   };
 
   return (
-    <div className="space-y-2">
+    <div className="space-y-2" data-pdf-exclude>
       <Button type="button" disabled={Boolean(safetyDisabled) || pdfLocked || loading} onClick={handleDownload}>
         {safetyDisabled
           ? (safetyDisabledLabel?.trim() || copy.safetyDisabled)

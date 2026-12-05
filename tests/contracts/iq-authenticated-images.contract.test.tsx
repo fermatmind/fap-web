@@ -73,6 +73,24 @@ describe("attempt-bound IQ image delivery", () => {
     expect(fetch).toHaveBeenCalledWith(expect.stringContaining(window.location.origin), expect.objectContaining({ headers: expect.objectContaining({ Authorization: `Bearer ${token}` }) }));
   });
 
+  it("routes an absolute first-party asset through the configured same-origin proxy", async () => {
+    vi.stubEnv("NEXT_PUBLIC_USE_SAME_ORIGIN_API_PROXY", "true");
+    vi.resetModules();
+    try {
+      const { fetchIqImageBlob: fetchThroughProxy } = await import("@/lib/iq/imageAsset");
+      const { setFmToken: setProxyToken } = await import("@/lib/auth/fmToken");
+      setProxyToken(token);
+      await fetchThroughProxy(imageUrl(1), new AbortController().signal);
+      expect(fetch).toHaveBeenCalledWith(imageUrl(1).replace(origin, ""), expect.objectContaining({
+        headers: expect.objectContaining({ Authorization: `Bearer ${token}` }),
+        redirect: "error",
+      }));
+    } finally {
+      vi.unstubAllEnvs();
+      vi.resetModules();
+    }
+  });
+
   it("loads PNG stems and JPEG assets while rejecting active SVG responses", async () => {
     for (const type of ["image/png", "image/jpeg"]) {
       vi.mocked(fetch).mockResolvedValueOnce(new Response(new Blob([type]), { headers: { "Content-Type": type } }));

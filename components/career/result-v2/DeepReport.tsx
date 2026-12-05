@@ -14,8 +14,9 @@ import edition from "./reading.module.css";
 export function DeepReport({ preset, pdfHref, pdfAction, locale = "zh" }: { preset: DeepReportData; pdfHref?: string; pdfAction?: ReactNode; locale?: Career94ReportLocale }) {
   const [share, setShare] = useState(false);
   const shareButton = <button className={ui.secondary} type="button" onClick={() => setShare(true)}>{shareButtonLabel[locale]}</button>;
+  const downloadAction = pdfAction ?? <PrintButton locale={locale} pdfHref={pdfHref} />;
   return <div className={edition.report} lang={reportChrome[locale].language} data-reading-report>
-    <Portrait report={preset} locale={locale} actions={<PrintButton locale={locale} pdfHref={pdfHref} />} />
+    <Portrait report={preset} locale={locale} actions={downloadAction} />
     <InterestsChapter report={preset} locale={locale} />
     <RolesChapter report={preset} locale={locale} />
     <EnvironmentChapter report={preset} locale={locale} />
@@ -23,7 +24,7 @@ export function DeepReport({ preset, pdfHref, pdfAction, locale = "zh" }: { pres
     <HistoryChapter report={preset} locale={locale} />
     <InsightsChapter report={preset} locale={locale} />
     <ActionChapter report={preset} locale={locale} pdfHref={pdfHref} pdfAction={pdfAction} />
-    <div className={`${ui.linkRow} ${edition.footerActions}`} data-a4-omit><PrintButton locale={locale} pdfHref={pdfHref} />{shareButton}</div>
+    <div className={`${ui.linkRow} ${edition.footerActions}`} data-a4-omit>{downloadAction}{shareButton}</div>
     {share && <ShareDialog report={preset} locale={locale} onClose={() => setShare(false)} />}
   </div>;
 }

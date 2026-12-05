@@ -463,6 +463,7 @@ function ObservationPanel({
 }
 
 type EnneagramResultProps = {
+  onDownloadPdf?: () => Promise<void>;
   locale: Locale;
   attemptId: string;
   reportLocked: boolean;
@@ -500,6 +501,7 @@ function EnneagramResultContent({
   reportLocked,
   accessProjection,
   viewModel,
+  onDownloadPdf,
 }: EnneagramResultProps) {
   const { copy, text: displayText } = useEnneagramDisplay();
   const isZh = locale === "zh";
@@ -839,6 +841,7 @@ function EnneagramResultContent({
               {pdfAttemptId ? (
                 <PdfDownloadButton
                   attemptId={pdfAttemptId}
+                  onDownloadPdf={onDownloadPdf}
                   locked={reportLocked}
                   accessProjection={accessProjection}
                   locale={locale}

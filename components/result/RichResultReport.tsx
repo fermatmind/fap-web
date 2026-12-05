@@ -1394,6 +1394,7 @@ export function RichResultReport({
   snapshotDesktopCloneContent = null,
   snapshotContentStatus = null,
   onDownloadMbtiPdf,
+  onDownloadReportPdf,
   taiwanBigFivePdf,
 }: {
   locale: Locale;
@@ -1407,6 +1408,7 @@ export function RichResultReport({
   snapshotDesktopCloneContent?: PersonalityDesktopCloneContentPayload | null;
   snapshotContentStatus?: MbtiSnapshotContentStatus | null;
   onDownloadMbtiPdf?: () => Promise<void>;
+  onDownloadReportPdf?: (() => Promise<void>) | null;
   taiwanBigFivePdf?: { accessToken: string | null };
 }) {
   const scaleCode = resolveReportScaleCode(reportData);
@@ -1513,13 +1515,14 @@ export function RichResultReport({
       if (semanticDecision.mode === "full") {
         const pdf = accessProjection?.attemptId
           ? <PdfDownloadButton attemptId={accessProjection.attemptId} locked={gate.isFreeVariant}
-              accessProjection={accessProjection} locale={locale} taiwanPdf={taiwanBigFivePdf} />
+              accessProjection={accessProjection} locale={locale} taiwanPdf={taiwanBigFivePdf} onDownloadPdf={onDownloadReportPdf ?? undefined} />
           : null;
         return (
           <>
             <Big5ResultPageV2Shell
               locale={locale}
               displayLocale={displayLocale}
+              hidePrint={onDownloadReportPdf !== undefined}
               payload={filterBig5ResultPageV2PayloadForGate(semanticDecision.payload, {
                 isFreeVariant: gate.isFreeVariant,
                 modulesAllowed: gate.modulesAllowed,
@@ -1565,6 +1568,7 @@ export function RichResultReport({
         reportLocked={accessProjection ? accessProjection.accessState !== "ready" : reportData.locked === true}
         accessProjection={accessProjection}
         taiwanPdf={taiwanBigFivePdf}
+        onDownloadPdf={onDownloadReportPdf ?? undefined}
         headline={headline}
         tags={tags}
         dimensions={assembled.dimensions}
@@ -1603,6 +1607,7 @@ export function RichResultReport({
         reportLocked={accessProjection ? accessProjection.accessState !== "ready" : reportData.locked === true}
         accessProjection={accessProjection}
         viewModel={assembled}
+        onDownloadPdf={onDownloadReportPdf ?? undefined}
       />
     );
   }

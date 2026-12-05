@@ -576,8 +576,13 @@ const nextConfig = {
               },
             ]
           : []),
-        ...(process.env.NODE_ENV === "development"
-          ? ["/api/v0.5/career-assessment/questions", "/api/v0.5/career-assessment/score", "/api/v0.5/career-assessment/results/:path*"].map(source => ({
+        ...(process.env.NODE_ENV === "development" || enableSameOriginV03ApiProxy
+          ? [
+              "/api/v0.5/career-assessment/questions",
+              "/api/v0.5/career-assessment/score",
+              "/api/v0.5/career-assessment/complimentary-report",
+              "/api/v0.5/career-assessment/results/:path*",
+            ].map(source => ({
               source,
               destination: `${careerAssessmentPreviewOrigin}${source}`,
             }))

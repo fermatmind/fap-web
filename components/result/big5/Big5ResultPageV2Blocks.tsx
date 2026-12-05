@@ -380,7 +380,7 @@ function safePublicShareUrl(value: unknown): string {
   }
 }
 
-function ShareSave({ block, projection, locale, displayLocale = locale }: RendererProps) {
+function ShareSave({ block, projection, locale, displayLocale = locale, hidePrint }: RendererProps) {
   const content = contentOf(block);
   const [status, setStatus] = useState<"idle" | "loading" | "copied" | "failed">("idle");
   const copy = (simplified: string, traditional: string, english: string) =>
@@ -428,9 +428,9 @@ function ShareSave({ block, projection, locale, displayLocale = locale }: Render
             ? copy("正在生成安全链接", "正在產生安全連結", "Creating safe link")
             : copy("分享安全链接", "分享安全連結", "Share safe link")}
         </button>
-        <button type="button" onClick={() => window.print()} className="rounded-lg border border-slate-300 px-3 py-2 text-sm font-semibold text-slate-800">
+        {!hidePrint ? <button type="button" onClick={() => window.print()} className="rounded-lg border border-slate-300 px-3 py-2 text-sm font-semibold text-slate-800">
           {copy("保存或打印", "儲存或列印", "Save or print")}
-        </button>
+        </button> : null}
       </div>
       {status === "copied" || status === "failed" ? <p role="status" className="m-0 mt-2 text-xs text-slate-600">
         {status === "copied"
@@ -502,6 +502,7 @@ function MethodBoundary({ block, projection, locale, displayLocale = locale }: R
 }
 
 type RendererProps = {
+  hidePrint?: boolean;
   block: Big5ResultPageV2Block;
   payload: Big5ResultPageV2Payload;
   projection: RecordValue;

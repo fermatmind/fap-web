@@ -1,4 +1,4 @@
-import { resolveApiOrigin } from "@/lib/api-base";
+import { buildApiUrl, resolveApiOrigin } from "@/lib/api-base";
 import { ApiError } from "@/lib/api-client";
 import { getOrCreateAnonId } from "@/lib/anon";
 import { runWithGuestTokenRetry } from "@/lib/auth/authRetry";
@@ -27,12 +27,13 @@ export async function fetchIqImageBlob(src: string, signal: AbortSignal): Promis
     throw new Error("Invalid IQ image endpoint.");
   }
 
+  const href = sameOrigin ? url.href : buildApiUrl(`${url.pathname}${url.search}`);
   return runWithGuestTokenRetry({
     anonId: getOrCreateAnonId(),
     runner: async () => {
       signal.throwIfAborted();
       const token = getFmToken();
-      const response = await fetch(url.href, {
+      const response = await fetch(href, {
         headers: { Accept: "image/webp,image/png,image/jpeg", ...(token ? { Authorization: `Bearer ${token}` } : {}) },
         signal,
         cache: "no-store",

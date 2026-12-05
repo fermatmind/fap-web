@@ -24,7 +24,7 @@ import { ResultExportPanel } from "@/components/result-export/ResultExportPanel"
 import { buildBig5ResultExport } from "@/lib/big5/aiExport";
 import { buildEnneagramResultExport } from "@/lib/enneagram/aiExport";
 import { buildRiasecResultExport } from "@/lib/riasec/exportAdapter";
-import { downloadResultPdf } from "@/lib/result-export/download";
+import { canExportCurrentReportImage } from "@/lib/result-export/reportImageA4Access";
 import { DimensionBars } from "@/components/result/DimensionBars";
 import { ResultSummary } from "@/components/result/ResultSummary";
 import { Alert } from "@/components/ui/alert";
@@ -42,8 +42,6 @@ import { useResultVisibilityObservation } from "@/hooks/useResultVisibilityObser
 import {
   bindAttemptEmail,
   fetchAttemptReport,
-  fetchAttemptReportPdfWithMeta,
-  fetchAttemptResultPagePdfWithMeta,
   fetchAttemptReportAccess,
   fetchAttemptResult,
   fetchAttemptSubmission,
@@ -769,6 +767,7 @@ export default function ResultClient({
     initialReportReady ? initialReportData ?? null : null
   );
   const [resultData, setResultData] = useState<ResultResponse | null>(null);
+  const a4ReportRoot = useRef<HTMLDivElement>(null);
   const [accessView, setAccessView] = useState<AttemptReportAccessView | null>(() => initialAccessView);
   const [mbtiAccessPath, setMbtiAccessPath] = useState(() =>
     Boolean(initialReportAccess && (isMbtiReportAccessResponse(initialReportAccess) || hasMbtiReportAccessRouteHint(initialReportAccess)))
@@ -1906,31 +1905,29 @@ export default function ResultClient({
     );
   }
 
+  const onDownloadPdf = !printMode && canDownloadReportPdf(accessView) ? async () => {
+    const root = a4ReportRoot.current;
+    if (!root?.isConnected || !accessView || !resolvedScaleCode) throw new Error("REPORT_NOT_READY");
+    const authorize = async () => canExportCurrentReportImage(
+      accessView,
+      normalizeAttemptReportAccess(await fetchReportAccessWithAuthMismatchRetry(), locale),
+    );
+    const { downloadReportImageA4 } = await import("@/lib/result-export/reportImageA4");
+    await downloadReportImageA4(root, `FermatMind-${resolvedScaleCode}-${displayLocale}-A4.pdf`, authorize);
+  } : undefined;
+
   const exportPdfProps = {
-    exportPdfState: (canDownloadReportPdf(accessView) ? "ready" : accessView?.pdfState === "pending" ? "pending" : "unavailable") as "ready" | "pending" | "unavailable",
-    onDownloadPdf: canDownloadReportPdf(accessView) ? async () => {
-      const pdfDisplay = displayLocale === "zh-TW" && accessView?.traditionalPdfAvailable
-        ? displayLocale
-        : undefined;
-      const response = await fetchAttemptReportPdfWithMeta({
-        attemptId,
-        anonId,
-        accessToken: resultAccessToken,
-        ...(pdfDisplay ? { displayLocale: pdfDisplay } : {}),
-      });
-      const fallbackFilename = pdfDisplay && isIqScaleCode(resolvedScaleCode)
-        ? "fermatmind-iq-zh-TW.pdf" : `FermatMind-${resolvedScaleCode}-report.pdf`;
-      await downloadResultPdf(response.blob, response.filenameHint ?? fallbackFilename);
-    } : undefined,
+    exportPdfState: (onDownloadPdf ? "ready" : accessView?.pdfState === "pending" ? "pending" : "unavailable") as "ready" | "pending" | "unavailable",
+    onDownloadPdf,
   };
 
-  const completePdfAction = !printMode && accessView?.completePdfAvailable && canDownloadReportPdf(accessView)
+  const completePdfAction = accessView?.completePdfAvailable && onDownloadPdf
     ? <PdfDownloadButton
         attemptId={attemptId}
         locked={false}
         accessProjection={accessView}
         locale={locale}
-        filenamePrefix={`FermatMind-${resolvedScaleCode}-report`}
+        onDownloadPdf={onDownloadPdf}
         taiwanPdf={displayLocale === "zh-TW" && accessView.traditionalPdfAvailable ? { accessToken: null } : undefined}
       />
     : null;
@@ -1942,24 +1939,50 @@ export default function ResultClient({
     : children;
   if (webReport?.report_purchase && !webReport.report_purchase.unlocked) return withPurchase(null);
   if (webReport?.report_purchase && resolvedScaleCode === "DISC_BEHAVIOR") {
-    return withPurchase(<>{reportData?.report?.disc ? completePdfAction : null}<DiscPaidReport payload={reportData?.report?.disc} locale={locale} displayLocale={displayLocale} /></>);
+    return withPurchase(
+      <div ref={a4ReportRoot}>
+        <DiscPaidReport payload={reportData?.report?.disc} locale={locale} displayLocale={displayLocale} pdfAction={completePdfAction} />
+      </div>
+    );
   }
 
-  if (reportData && (resolvedScaleCode === "JUNG_ARCHETYPES" || resolvedScaleCode === "JUNG_COGNITIVE_FUNCTIONS")) {
-    return withPurchase(<>{reportData.report?.jung ? completePdfAction : null}<JungResult scale={resolvedScaleCode} locale={locale} displayLocale={displayLocale} payload={reportData.report?.jung} /></>);
+  if (reportData && resolvedScaleCode === "JUNG_COGNITIVE_FUNCTIONS") {
+    return withPurchase(<>
+      {reportData.report?.jung && !printMode && accessView?.completePdfAvailable && canDownloadReportPdf(accessView)
+        ? <PdfDownloadButton
+            attemptId={attemptId}
+            locked={false}
+            accessProjection={accessView}
+            locale={locale}
+            filenamePrefix={`FermatMind-${resolvedScaleCode}-report`}
+            taiwanPdf={displayLocale === "zh-TW" && accessView.traditionalPdfAvailable ? { accessToken: null } : undefined}
+          />
+        : null}
+      <JungResult scale={resolvedScaleCode} locale={locale} displayLocale={displayLocale} payload={reportData.report?.jung} />
+    </>);
+  }
+
+  if (reportData && resolvedScaleCode === "JUNG_ARCHETYPES") {
+    return withPurchase(
+      <div ref={a4ReportRoot}>
+        <JungResult scale={resolvedScaleCode} locale={locale} displayLocale={displayLocale} payload={reportData.report?.jung} pdfAction={completePdfAction} />
+      </div>
+    );
   }
 
   if (isIqScaleCode(resolvedScaleCode)) {
     return withPurchase(
       <div data-result-visible-root className="space-y-[var(--fm-gap-md)]">
-        <IqResultShell
-          {...exportPdfProps}
-          locale={locale}
-          displayLocale={displayLocale}
-          reportData={reportData}
-          resultData={hasReadyResultPayload(resultData) ? resultData : null}
-          accessView={accessView}
-        />
+        <div ref={a4ReportRoot}>
+          <IqResultShell
+            {...exportPdfProps}
+            locale={locale}
+            displayLocale={displayLocale}
+            reportData={reportData}
+            resultData={hasReadyResultPayload(resultData) ? resultData : null}
+            accessView={accessView}
+          />
+        </div>
         {renderOptionalEmailRecoveryCard()}
       </div>
     );
@@ -1969,37 +1992,30 @@ export default function ResultClient({
     return withPurchase(
       <div data-result-visible-root className="space-y-[var(--fm-gap-md)]">
         {renderOptionalEmailRecoveryCard()}
-        <EQResultV5
-          {...exportPdfProps}
-          pdfAction={completePdfAction}
-          locale={locale}
-          displayLocale={displayLocale}
-          reportData={reportData}
-          attemptId={attemptId}
-          agentContextAccess={{ anonId, accessToken: resultAccessToken }}
-        />
+        <div ref={a4ReportRoot}>
+          <EQResultV5
+            {...exportPdfProps}
+            pdfAction={completePdfAction}
+            locale={locale}
+            displayLocale={displayLocale}
+            reportData={reportData}
+            attemptId={attemptId}
+            agentContextAccess={{ anonId, accessToken: resultAccessToken }}
+          />
+        </div>
       </div>
     );
   }
 
   const paidRiasec = reportData?.riasec_purchase ? reportData : resultData?.riasec_purchase ? resultData : null;
   if (paidRiasec?.riasec_purchase) {
-    return <RiasecPaidResult data={paidRiasec} purchase={paidRiasec.riasec_purchase} locale={displayLocale} pdfAction={completePdfAction} />;
+    return <div ref={a4ReportRoot}>
+      <RiasecPaidResult data={paidRiasec} purchase={paidRiasec.riasec_purchase} locale={displayLocale} pdfAction={completePdfAction} />
+    </div>;
   }
 
-  const canPrintRiasecPdf = !printMode && canDownloadReportPdf(accessView);
-  const downloadRiasecPdf = canPrintRiasecPdf && accessView?.completePdfAvailable ? exportPdfProps.onDownloadPdf : undefined;
 
   if (hasRichReport && reportData) {
-    // The export consumes only the projection already authorized and rendered here.
-    // It never reads a public share, raw answers, hidden sections or another endpoint.
-    const onDownloadMbtiPdf = !printMode && canDownloadReportPdf(accessView) ? async () => {
-      const pdfDisplay = displayLocale === "zh-TW" && accessView?.traditionalPdfAvailable ? displayLocale : undefined;
-      const response = await fetchAttemptResultPagePdfWithMeta({
-        attemptId, anonId, accessToken: resultAccessToken, displayLocale: pdfDisplay,
-      });
-      await downloadResultPdf(response.blob, pdfDisplay ? "FermatMind-MBTI-zh-TW.pdf" : undefined);
-    } : undefined;
     const exportAllowed = !printMode && (!accessView || (accessView.reportState === "ready" && ["ready", "locked"].includes(accessView.accessState)));
 
     const riasecExport = exportAllowed && resolvedScaleCode === "RIASEC" ? buildRiasecResultExport(reportData, locale) : null;
@@ -2010,20 +2026,23 @@ export default function ResultClient({
     return withPurchase(
       <div data-result-visible-root className="space-y-[var(--fm-gap-md)]">
         {resolvedScaleCode !== "MBTI" && (resolvedScaleCode !== "RIASEC" || !hasRiasecProjection(reportData)) ? renderOptionalEmailRecoveryCard() : null}
-        <RichResultReport
-          locale={locale}
-          displayLocale={displayLocale}
-          reportData={reportData}
-          accessProjection={accessView}
-          printSnapshotMode={printSnapshotContractValid}
-          riasecEmailRecovery={resolvedScaleCode === "RIASEC" && hasRiasecProjection(reportData) && !printSnapshotContractValid ? renderOptionalEmailRecoveryCard() : null}
-          snapshotDesktopCloneContent={snapshotDesktopCloneContent}
-          snapshotContentStatus={snapshotContentStatus}
-          onDownloadMbtiPdf={onDownloadMbtiPdf}
-          taiwanBigFivePdf={!printMode && displayLocale === "zh-TW" && accessView?.traditionalPdfAvailable
-            ? { accessToken: resultAccessToken } : undefined}
-        />
-        {riasecExport ? <ResultExportPanel projection={riasecExport} locale={displayLocale} printResultPdf={canPrintRiasecPdf} onDownloadPdf={downloadRiasecPdf} /> : null}
+        <div ref={a4ReportRoot}>
+          <RichResultReport
+            locale={locale}
+            displayLocale={displayLocale}
+            reportData={reportData}
+            accessProjection={accessView}
+            printSnapshotMode={printSnapshotContractValid}
+            riasecEmailRecovery={resolvedScaleCode === "RIASEC" && hasRiasecProjection(reportData) && !printSnapshotContractValid ? renderOptionalEmailRecoveryCard() : null}
+            snapshotDesktopCloneContent={snapshotDesktopCloneContent}
+            snapshotContentStatus={snapshotContentStatus}
+            onDownloadMbtiPdf={onDownloadPdf}
+            onDownloadReportPdf={onDownloadPdf ?? null}
+            taiwanBigFivePdf={!printMode && displayLocale === "zh-TW" && accessView?.traditionalPdfAvailable
+              ? { accessToken: resultAccessToken } : undefined}
+          />
+        </div>
+        {riasecExport ? <ResultExportPanel projection={riasecExport} locale={displayLocale} onDownloadPdf={onDownloadPdf} /> : null}
         {domainExport ? <ResultExportPanel projection={domainExport} locale={displayLocale} /> : null}
         {resolvedScaleCode === "MBTI" && !printMode ? renderOptionalEmailRecoveryCard() : null}
         {renderPdfReadyMarker()}
@@ -2040,15 +2059,17 @@ export default function ResultClient({
       ? buildRiasecResultExport(resultData, locale) : null;
     return (
       <div data-result-visible-root className="space-y-[var(--fm-gap-md)]">
-        <RiasecResultShell
-          locale={locale}
-          displayLocale={displayLocale}
-          viewModel={assembleRiasecResultViewModel(resultData, locale)}
-          displayMode={printSnapshotContractValid ? "static" : "interactive"}
-          emailRecovery={!printSnapshotContractValid ? renderOptionalEmailRecoveryCard() : null}
-          attemptId={attemptId}
-        />
-        {riasecExport ? <ResultExportPanel projection={riasecExport} locale={displayLocale} printResultPdf={canPrintRiasecPdf} onDownloadPdf={downloadRiasecPdf} /> : null}
+        <div ref={a4ReportRoot}>
+          <RiasecResultShell
+            locale={locale}
+            displayLocale={displayLocale}
+            viewModel={assembleRiasecResultViewModel(resultData, locale)}
+            displayMode={printSnapshotContractValid ? "static" : "interactive"}
+            emailRecovery={!printSnapshotContractValid ? renderOptionalEmailRecoveryCard() : null}
+            attemptId={attemptId}
+          />
+        </div>
+        {riasecExport ? <ResultExportPanel projection={riasecExport} locale={displayLocale} onDownloadPdf={onDownloadPdf} /> : null}
       </div>
     );
   }

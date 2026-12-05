@@ -36,12 +36,14 @@ export function Big5ResultPageV2Shell({
   payload,
   mode = "full",
   coreDomains = [],
+  hidePrint,
 }: {
   locale: Locale;
   displayLocale?: DisplayLocale;
   payload: Big5ResultPageV2Payload;
   mode?: "full" | "core_only";
   coreDomains?: Big5ResultPageV2CoreDomain[];
+  hidePrint?: boolean;
 }) {
   const taiwanFull = displayLocale === "zh-TW" && mode === "full";
   const [translate, setTranslate] = useState<((source: string) => string) | null>(null);
@@ -103,6 +105,7 @@ export function Big5ResultPageV2Shell({
                   block={block}
                   payload={displayPayload}
                   projection={projection}
+                  hidePrint={hidePrint}
                   locale={locale}
                   displayLocale={displayLocale}
                 />
