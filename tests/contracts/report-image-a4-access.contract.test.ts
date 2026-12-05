@@ -4,6 +4,7 @@ import { canExportCurrentReportImage } from "@/lib/result-export/reportImageA4Ac
 
 describe("A4 report image access", () => {
   const view = normalizeAttemptReportAccess({
+    ok: true,
     attempt_id: "synthetic-result",
     access_state: "ready",
     report_state: "ready",
