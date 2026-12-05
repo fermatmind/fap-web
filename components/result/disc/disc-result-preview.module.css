@@ -95,8 +95,8 @@
 .otherGrid h3 { margin-top: 15px; margin-bottom: 4px; }
 .otherGrid p { color: var(--muted); font-size: 12px; line-height: 1.9; margin: 15px 0 0; }
 .reportFooter { display: flex; align-items: center; justify-content: flex-end; gap: 24px; padding: 26px 0 40px; border-top: 1px solid #ffffff18; }
-.reportFooter button { display: flex; align-items: center; gap: 10px; padding: 12px 17px; border: 1px solid #ffffff24; background: transparent; border-radius: 7px; color: #e4d4ee; font-size: 12px; cursor: pointer; }
-.reportFooter button:hover { border-color: var(--accent); }
+.reportFooter :is(button, a[download]) { display: flex; align-items: center; gap: 10px; padding: 12px 17px; border: 1px solid #ffffff24; background: transparent; border-radius: 7px; color: #e4d4ee; font-size: 12px; cursor: pointer; }
+.reportFooter :is(button, a[download]):hover { border-color: var(--accent); }
 .page :is(a, button, summary):focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
 .unavailable { padding: 60px 24px; text-align: center; }
 @keyframes arrive { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
@@ -153,7 +153,7 @@
 @media print {
   .page { background: white; color: #241730; --ink: #241730; --muted: #51455a; --accent: #89532e; print-color-adjust: exact; }
   .container { padding: 0 12px; max-width: none; }
-  .sampleNote, .reportFooter button, .heroCopy > a { display: none; }
+  .sampleNote, .reportFooter :is(button, a[download]), .heroCopy > a { display: none; }
   .hero, .section, .lifeGrid { margin-bottom: 24px; }
   .hero { gap: 15px; grid-template-columns: .7fr 1.3fr; }
   .art { max-height: 320px; }

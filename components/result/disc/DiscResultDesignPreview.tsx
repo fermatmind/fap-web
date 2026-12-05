@@ -12,7 +12,7 @@ import { discDirections as directions, discPreviewProfiles, findDiscPreviewProfi
 import styles from "./disc-result-preview.module.css";
 
 /** Shared presentation; live callers supply server-scored counts and identity. */
-export function DiscResultDesignPreview({ counts, profileId = "single-d", locale = "zh", mode = "preview" }: { counts: Record<string, number>; profileId?: string; locale?: DisplayLocale; mode?: "preview" | "sample" | "result" }) {
+export function DiscResultDesignPreview({ counts, profileId = "single-d", locale = "zh", mode = "preview", pdfHref }: { pdfHref?: string; counts: Record<string, number>; profileId?: string; locale?: DisplayLocale; mode?: "preview" | "sample" | "result" }) {
   const router = useRouter();
   const profile = findDiscPreviewProfile(profileId);
   const bundle = discPreviewLocales[locale];
@@ -110,7 +110,7 @@ export function DiscResultDesignPreview({ counts, profileId = "single-d", locale
         <Link className={styles.methodLink} href={`/${locale}/science`}>{ui.method} <ArrowUpRight size={15} aria-hidden="true" /></Link>
       </section>
 
-      <footer className={styles.reportFooter}><button type="button" onClick={() => window.print()}><Printer size={17} /> {ui.print}</button></footer>
+      <footer className={styles.reportFooter}>{pdfHref ? <a href={pdfHref} download><Printer size={17} /> {locale === "en" ? "Download PDF" : locale === "zh-TW" ? "下載 PDF" : "下载 PDF"}</a> : <button type="button" onClick={() => window.print()}><Printer size={17} /> {ui.print}</button>}</footer>
     </div>
   </main>;
 }

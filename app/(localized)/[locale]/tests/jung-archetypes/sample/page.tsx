@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { JungReport } from "@/components/result/jung/JungReportPreview";
+import { localCoreA4Href } from "@/lib/result-export/localCoreA4Samples";
 import { jungSampleScores } from "@/components/result/jung/jungReportAssets";
 
 export const metadata = {
@@ -14,7 +15,7 @@ export default async function JungSamplePage({
 }) {
   const { locale } = await params;
   if (locale !== "zh") notFound();
-  return (
-    <JungReport mode="sample" scores={jungSampleScores} referenceId="sage" />
-  );
+  const pdfHref = localCoreA4Href(locale, "archetypes", undefined);
+  const report = <JungReport mode="sample" scores={jungSampleScores} referenceId="sage" pdfHref={pdfHref} />;
+  return pdfHref ? <div data-local-a4-report>{report}</div> : report;
 }

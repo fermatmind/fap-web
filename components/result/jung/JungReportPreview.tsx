@@ -178,10 +178,12 @@ export function JungReport({
   scores,
   mode,
   referenceId,
+  pdfHref,
 }: {
   scores: Record<string, number>;
   mode: "result" | "sample";
   referenceId?: string;
+  pdfHref?: string;
 }) {
   // Never replace an unavailable real result with demonstration scores.
   try {
@@ -195,6 +197,7 @@ export function JungReport({
         mode={mode}
         scores={scores}
         initialArchetype={reference}
+        pdfHref={pdfHref}
       />
     );
   } catch {
@@ -212,6 +215,7 @@ type ReportContentProps =
       mode: "result" | "sample";
       scores: Record<string, number>;
       initialArchetype: string;
+      pdfHref?: string;
     };
 
 function JungReportContent(props: ReportContentProps) {
@@ -362,10 +366,11 @@ function JungReportContent(props: ReportContentProps) {
       >
         <div className={styles.heroHeader}>
           <h1 id="jung-report-title">{title}</h1>
-          <button onClick={() => window.print()}>
-            <Download size={16} />
-            保存为 PDF
-          </button>
+          {props.mode !== "preview" && props.pdfHref ? (
+            <a href={props.pdfHref} download><Download size={16} /> 下载 PDF</a>
+          ) : (
+            <button onClick={() => window.print()}><Download size={16} /> 保存为 PDF</button>
+          )}
         </div>
         <div className={styles.heroGrid}>
           <div className={styles.portrait}>

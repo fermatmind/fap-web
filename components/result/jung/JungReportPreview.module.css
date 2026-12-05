@@ -108,7 +108,7 @@
   font-weight: 620;
   letter-spacing: -0.02em;
 }
-.heroHeader button {
+.heroHeader :is(button, a[download]) {
   display: inline-flex;
   gap: 8px;
   align-items: center;
@@ -119,7 +119,7 @@
   font-size: 12px;
   color: #edf2ec;
 }
-.heroHeader button:hover {
+.heroHeader :is(button, a[download]):hover {
   background: #ffffff15;
 }
 .heroGrid {
@@ -884,7 +884,7 @@
     font-size: 18px;
     line-height: 1.7;
   }
-  .heroHeader button {
+  .heroHeader :is(button, a[download]) {
     font-size: 0;
     padding: 8px;
     border-radius: 50%;
@@ -1023,7 +1023,7 @@
     font-size: 11px;
   }
   .previewBar nav,
-  .heroHeader button,
+  .heroHeader :is(button, a[download]),
   .sidebar,
   .end,
   .aiSection button {

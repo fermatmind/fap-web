@@ -1,6 +1,7 @@
 import type { NextRequest } from "next/server";
+import { localCoreA4Preview, type LocalCoreA4Sample } from "./localCoreA4Samples";
 
-type PreviewReport = "career" | "riasec";
+type PreviewReport = "career" | "riasec" | LocalCoreA4Sample;
 type Locale = "zh" | "en" | "zh-TW";
 
 const previews = {
@@ -31,7 +32,7 @@ export async function downloadLocalReportA4(request: NextRequest, locale: Locale
     return new Response(null, { status: 404 });
   }
 
-  const preview = previews[report];
+  const preview = report === "career" || report === "riasec" ? previews[report] : localCoreA4Preview(report);
   const source = new URL(`/${locale}${preview.path}`, `http://127.0.0.1:${port}`);
   for (const key of preview.params) {
     const value = searchParams.get(key);
