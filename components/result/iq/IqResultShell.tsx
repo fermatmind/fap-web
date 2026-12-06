@@ -21,6 +21,13 @@ const TAIWAN_DIMENSION_LABELS = {
   VSPR: "視覺空間模式推理",
   NPR: "數字規律推理",
 } as const;
+const mixedLabels = {
+  VSPR: ["模式识别", "模式辨識", "Pattern recognition"], VSI: ["视觉空间", "視覺空間", "Visual-spatial reasoning"],
+  NPR: ["数值推理", "數值推理", "Numerical reasoning"], LGR: ["逻辑推理", "邏輯推理", "Logical reasoning"],
+  VRB: ["语言推理", "語文推理", "Verbal reasoning"], WMR: ["工作记忆", "工作記憶", "Working memory"],
+  PLN: ["规划", "規劃", "Planning"], ATN: ["注意辨别", "注意辨別", "Attention to detail"],
+} as const;
+
 
 function percent(value: number | null): string {
   if (value === null) return "—";
@@ -138,14 +145,16 @@ export function IqResultShell({ locale, displayLocale = locale, reportData, resu
   const resultCopy = iqResultCopy(presentation.standardScore, locale, displayLocale);
   const total = presentation.total;
   const accuracy = presentation.percentCorrect;
-  const showEditorial = !printMode && !viewModel.locked && !presentation.blocked && (total === 30 || total === 40) && accuracy !== null;
+  const mixed = presentation.isMixed52;
+  const mixedLocale = displayLocale === "en" ? 2 : displayLocale === "zh-TW" ? 1 : 0;
+  const showEditorial = !printMode && !viewModel.locked && !presentation.blocked && (total === 30 || total === 40 || total === 52) && accuracy !== null;
 
   return (
     <div className="space-y-[var(--fm-gap-lg)]" data-testid="iq-result-shell">
       {viewModel.lockedMessage ? <Alert><span data-testid="iq-report-locked-notice">{copy(viewModel.lockedMessage, "目前為免費預覽。完整 IQ 報告須在取得後端授權後才會顯示。")}</span></Alert> : null}
       {viewModel.bankStatus ? <Alert><span data-testid="iq-bank-placeholder-notice" data-bank-id={viewModel.bankStatus.bankId}>{copy(viewModel.bankStatus.notice, "此結果屬於未來的 50 題 beta 版本。題庫、計分與常模完成驗證前，作答入口維持關閉。")}</span></Alert> : null}
       <div className={`grid gap-[var(--fm-gap-lg)] ${printMode ? "lg:grid-cols-[minmax(280px,1.1fr)_minmax(0,1fr)]" : ""}`}>
-        <Card data-testid="iq-standard-score-module">
+        {!mixed && <Card data-testid="iq-standard-score-module">
           <CardHeader className={printMode ? undefined : "text-center"}><CardTitle>{zh ? copy("IQ预估得分", "IQ預估得分") : "Estimated IQ score"}</CardTitle></CardHeader>
           <CardContent className={printMode ? undefined : "text-center"}>
             <ScoreDistribution score={presentation.standardScore} locale={locale} displayLocale={displayLocale} />
@@ -157,12 +166,13 @@ export function IqResultShell({ locale, displayLocale = locale, reportData, resu
               {zh ? copy("暂无法估计", "暫無法估計") : "Not available yet"}
             </p> : null}
           </CardContent>
-        </Card>
+        </Card>}
         <Card data-testid="iq-result-overview">
-          <CardHeader><CardTitle data-testid="iq-result-band" data-band={resultCopy.band}>{resultCopy.title}</CardTitle></CardHeader>
+          <CardHeader><CardTitle data-testid="iq-result-band" data-band={resultCopy.band}>{mixed ? zh ? copy("本次答题表现", "本次答題表現") : "Your test performance" : resultCopy.title}</CardTitle></CardHeader>
           <CardContent className="space-y-[var(--fm-gap-lg)]">
             <p className="max-w-xl text-base leading-7 text-[var(--fm-text-secondary)]">{presentation.blocked
               ? zh ? copy("本次结果未完成有效评分，请重新完成测试。", "本次結果未完成有效評分，請重新完成測試。") : "This attempt could not be scored. Please complete the test again."
+              : mixed ? zh ? copy("每题答对计 1 分。分项结果反映你这次在对应题型上的表现。", "每題答對計 1 分。分項結果反映你這次在對應題型上的表現。") : "Each correct answer earns one point. The breakdown shows how you did on each question type."
               : resultCopy.description}</p>
             <dl className={`grid grid-cols-2 gap-x-[var(--fm-gap-lg)] gap-y-[var(--fm-gap-xl)] ${printMode ? "" : "sm:grid-cols-4"}`}>
               {[
@@ -170,7 +180,7 @@ export function IqResultShell({ locale, displayLocale = locale, reportData, resu
                 { label: zh ? copy("答题正确率", "答對率") : "Answer accuracy", value: percent(presentation.percentCorrect), testId: "iq-accuracy" },
                 { label: zh ? copy("答对题数", "答對題數") : "Correct answers", value: correctText, testId: "iq-correct-count" },
                 { label: zh ? copy("用时", "作答時間") : "Time taken", value: duration(presentation.durationMs), testId: "iq-duration" },
-              ].map((metric) => <div key={metric.testId} className="border-t border-[var(--fm-border)] pt-3" data-testid={metric.testId}>
+              ].filter((metric) => !mixed || metric.testId !== "iq-percentile-unavailable").map((metric) => <div key={metric.testId} className="border-t border-[var(--fm-border)] pt-3" data-testid={metric.testId}>
                 <dt className="text-sm text-[var(--fm-text-muted)]">{metric.label}</dt>
                 <dd className="mt-2 text-2xl font-semibold tabular-nums text-[var(--fm-text)] sm:text-3xl">{metric.value}</dd>
               </div>)}
@@ -185,10 +195,14 @@ export function IqResultShell({ locale, displayLocale = locale, reportData, resu
         </CardHeader>
         <CardContent>
           <div className="grid items-center gap-[var(--fm-gap-lg)] md:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]">
-            <PerformanceRadar dimensions={presentation.dimensions} locale={locale} displayLocale={displayLocale} />
+            {mixed
+              ? <p className="self-start text-sm leading-6 text-[var(--fm-text-muted)]">{zh
+                ? copy("核心推理含 42 道题。工作记忆、规划和注意辨别含 10 道补充任务。", "核心推理含 42 道題。工作記憶、規劃與注意辨別含 10 道補充任務。")
+                : "The core reasoning groups cover 42 questions. Working memory, planning and attention to detail account for 10 additional tasks."}</p>
+              : <PerformanceRadar dimensions={presentation.dimensions} locale={locale} displayLocale={displayLocale} />}
             <dl className="space-y-[var(--fm-gap-md)]">
               {presentation.dimensions.map((dimension) => <div key={dimension.code} className="border-b border-[var(--fm-border)] pb-4" data-testid={`iq-performance-${dimension.code.toLowerCase()}`}>
-                <dt className="text-sm text-[var(--fm-text-secondary)]">{displayLocale === "zh-TW" ? TAIWAN_DIMENSION_LABELS[dimension.code] : viewModel.dimensions.find((item) => item.code === dimension.code)?.label}</dt>
+                <dt className="text-sm text-[var(--fm-text-secondary)]">{mixed ? mixedLabels[dimension.code][mixedLocale] : displayLocale === "zh-TW" ? TAIWAN_DIMENSION_LABELS[dimension.code as keyof typeof TAIWAN_DIMENSION_LABELS] : viewModel.dimensions.find((item) => item.code === dimension.code)?.label}</dt>
                 <dd className="mt-2 flex items-baseline justify-between gap-4">
                   <span className="text-xl font-semibold tabular-nums text-[var(--fm-text)]">{percent(dimension.percentCorrect)}</span>
                   <span className="text-sm tabular-nums text-[var(--fm-text-muted)]">{dimension.correct !== null && dimension.total !== null ? `${dimension.correct}/${dimension.total}` : zh ? copy("数据暂缺", "資料暫缺") : "Not available"}</span>

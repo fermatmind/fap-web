@@ -111,6 +111,7 @@ export const iqQuestionSchema = z
   .object({
     question_id: z.string().optional(),
     item_id: z.string().optional(),
+    memory_stimulus: z.string().optional(),
     text: z.string().nullable().optional(),
     prompt: z.string().optional(),
     order: z.number().optional(),

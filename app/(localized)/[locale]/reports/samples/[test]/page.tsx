@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { localA4Label, localCoreA4Href } from "@/lib/result-export/localCoreA4Samples";
 import { IqResultShell } from "@/components/result/iq/IqResultShell";
-import { buildIqResultExample } from "@/lib/iq/resultPreviewSamples";
+import { buildIqMixed52Example, buildIqResultExample } from "@/lib/iq/resultPreviewSamples";
 import { EQResultPage } from "@/components/result/eq/EQResultPage";
 import { notFound } from "next/navigation";
 import { MainstreamSampleReport } from "@/components/commerce/MainstreamSampleReport";
@@ -23,6 +23,15 @@ export default async function Sample({params,searchParams}:{params:Promise<{loca
  if (test === "big5" && pdfHref && display === "zh") {
   const { LocalBigFiveSample } = await import("./LocalBigFiveSample");
   return wrap(<LocalBigFiveSample focus={query?.focus} />);
+ }
+ if (test === "iq52") {
+  const label = display === "en" ? "52-question IQ test · Sample results"
+    : display === "zh-TW" ? "52 題智商測驗 · 結果範例" : "52 题智商测试 · 结果样张";
+  return <main className="mx-auto max-w-6xl space-y-6 px-4 py-8">
+    <h1 className="text-lg font-semibold">{label}</h1>
+    <IqResultShell locale={display === "en" ? "en" : "zh"} displayLocale={display}
+      reportData={buildIqMixed52Example()} resultData={null} accessView={null} />
+  </main>;
  }
  if (test === "iq30" && query?.sample === "middle") {
   const label = display === "en" ? "IQ 30-question report example · Sample data"

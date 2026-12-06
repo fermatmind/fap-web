@@ -5,6 +5,9 @@ import type { ReadonlyURLSearchParams } from "next/navigation";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import takeStyles from "@/components/quiz/AssessmentTake.module.css";
 import { QuizTakeHeaderV2 } from "@/components/quiz/QuizTakeHeaderV2";
+import { IqMemoryOptions } from "@/components/quiz/iq/IqMemoryOptions";
+import { IqProfileDialog } from "@/components/quiz/iq/IqProfileDialog";
+import type { IqProfile } from "@/lib/iq/profile";
 import { IqOptionBoard } from "@/components/quiz/iq/IqOptionBoard";
 import { IqStemSvg } from "@/components/quiz/iq/IqStemSvg";
 import { IqImageCacheProvider, useIqImageCache } from "@/components/quiz/iq/IqImageCache";
@@ -48,7 +51,7 @@ import {
   startIqAttempt,
   submitIqAttempt,
 } from "@/lib/iq/api";
-import { IQ_CANONICAL_SCALE_CODE, IQ_MERGED_40_BANK_ID, isIqCurrentQuestionForm } from "@/lib/iq/constants";
+import { IQ_CANONICAL_SCALE_CODE, IQ_MERGED_40_BANK_ID, IQ_MIXED_52_BANK_ID, isIqCurrentQuestionForm } from "@/lib/iq/constants";
 import { buildIqSubmitAnswers, type IqTakeQuestion, normalizeIqQuestionsForTake } from "@/lib/iq/take";
 import { normalizeQuizQuestions } from "@/lib/quiz/normalizeQuestions";
 import { QuizStoreProvider, useQuizStore } from "@/lib/quiz/store";
@@ -371,6 +374,7 @@ export default function QuizTakeClient({
   formCode,
   estimatedMinutes,
   questionCount,
+  retiredIqForm = false,
 }: {
   slug: string;
   testTitle: string;
@@ -378,6 +382,7 @@ export default function QuizTakeClient({
   formCode?: string;
   estimatedMinutes?: number;
   questionCount?: number;
+  retiredIqForm?: boolean;
 }) {
   const [questions, setQuestions] = useState<TakeQuestion[]>([]);
   const anonId = useMemo(() => getOrCreateAnonId(), []);
@@ -405,6 +410,7 @@ export default function QuizTakeClient({
           formCode={resolvedFormCode}
           estimatedMinutes={estimatedMinutes}
           questionCount={questionCount}
+          retiredIqForm={retiredIqForm}
           anonId={anonId}
           questions={questions}
           setQuestions={setQuestions}
@@ -421,6 +427,7 @@ function QuizTakeInner({
   formCode,
   estimatedMinutes,
   questionCount,
+  retiredIqForm,
   anonId,
   questions,
   setQuestions,
@@ -431,6 +438,7 @@ function QuizTakeInner({
   formCode?: string;
   estimatedMinutes?: number;
   questionCount?: number;
+  retiredIqForm: boolean;
   anonId: string;
   questions: TakeQuestion[];
   setQuestions: Dispatch<SetStateAction<TakeQuestion[]>>;
@@ -448,6 +456,7 @@ function QuizTakeInner({
     [scaleCode, searchParams]
   );
   const forceNewAttemptRequested = searchParams.get("force_new_attempt") === "1";
+  const browserQuery = searchParams.toString();
 
   const currentIndex = useQuizStore((store) => store.state.currentIndex);
   const answers = useQuizStore((store) => store.state.answers);
@@ -515,7 +524,13 @@ function QuizTakeInner({
   );
   const normalizedScaleCode = testKpiMetadata.scale_code;
   const isIqScale = useMemo(() => isCanonicalIqScaleCode(normalizedScaleCode), [normalizedScaleCode]);
-  const isMergedIq = isIqScale && testKpiMetadata.formCode === IQ_MERGED_40_BANK_ID;
+  const isMixed52Iq = isIqScale && testKpiMetadata.formCode === IQ_MIXED_52_BANK_ID;
+  const isMergedIq = isIqScale && (testKpiMetadata.formCode === IQ_MERGED_40_BANK_ID || isMixed52Iq);
+  const [profileOpen, setProfileOpen] = useState(false);
+  const profileRef = useRef<IqProfile>({});
+  const profilePendingSelection = useRef<LastSelectionContext | undefined>(undefined);
+  const iqFinishedAt = useRef<number | null>(null);
+  const memoryExposures = useRef(new Set<string>());
   const isOwnerOriginalIq = isIqScale && isIqCurrentQuestionForm(testKpiMetadata.formCode);
   const isRiasecScale = useMemo(() => isRiasecScaleCode(normalizedScaleCode), [normalizedScaleCode]);
   const [ownerDeliveryQuestionCount, setOwnerDeliveryQuestionCount] = useState<number | null>(
@@ -658,19 +673,26 @@ function QuizTakeInner({
     recoveringAttemptRef.current = false;
   }, []);
 
+  const openMixed52 = useCallback(() => {
+    const target = new URLSearchParams(browserQuery);
+    for (const key of ["form_code", "bank", "bank_id"]) target.delete(key);
+    target.set("form", IQ_MIXED_52_BANK_ID);
+    router.replace(`${pathname}?${target}`);
+  }, [browserQuery, pathname, router]);
+
   const requestOwnerQuestion = useCallback((activeAttemptId: string, index: number) => {
     const key = `${activeAttemptId}:${index}`;
     const existing = ownerQuestionRequestsRef.current.get(key);
     if (existing) return existing;
-    const request = getIqAttemptQuestion({ attemptId: activeAttemptId, index, anonId, locale })
-      .then((payload) => projectTraditionalQuestionDisplay(payload, displayLocale))
+    const request = getIqAttemptQuestion({ attemptId: activeAttemptId, index, anonId, locale: isMixed52Iq ? displayLocale : locale })
+      .then((payload) => isMixed52Iq ? payload : projectTraditionalQuestionDisplay(payload, displayLocale))
       .catch((error: unknown) => {
         ownerQuestionRequestsRef.current.delete(key);
         throw error;
       });
     ownerQuestionRequestsRef.current.set(key, request);
     return request;
-  }, [anonId, displayLocale, locale]);
+  }, [anonId, displayLocale, isMixed52Iq, locale]);
 
   const prepareOwnerQuestion = useCallback(async (activeAttemptId: string, index: number) => {
     const response = await requestOwnerQuestion(activeAttemptId, index);
@@ -703,6 +725,10 @@ function QuizTakeInner({
       // Hydration first exposes the server snapshot. Wait for the client draft
       // before deciding whether this IQ session needs a new server attempt.
       if (!draftReady) return;
+      if (retiredIqForm && (!matchesSavedAttempt || forceNewAttemptRequested)) {
+        openMixed52();
+        return;
+      }
       if (authBlockError) {
         setQuestionsLoading(false);
         return;
@@ -867,6 +893,10 @@ function QuizTakeInner({
         setRetryAfterSeconds(null);
       } catch (error) {
         if (!active) return;
+        if (isOwnerOriginalIq && !isMixed52Iq && error instanceof ApiError && error.errorCode === "FORM_RETIRED") {
+          openMixed52();
+          return;
+        }
         const uiError = toUiError(error, "Failed to load questions.", locale);
         setQuestionsError(uiError.message);
         setRetryAfterSeconds(uiError.retryAfterSeconds);
@@ -911,11 +941,14 @@ function QuizTakeInner({
     entryContext.testSlug,
     forceNewAttemptRequested,
     isIqScale,
+    isMixed52Iq,
     isOwnerOriginalIq,
     isRiasecScale,
     locale,
     matchesSavedAttempt,
+    openMixed52,
     ownerCurrentQuestionLoaded,
+    retiredIqForm,
     questions.length,
     prepareOwnerQuestion,
     requestOwnerQuestion,
@@ -1268,7 +1301,7 @@ function QuizTakeInner({
     runId?: number,
     questionSnapshot: TakeQuestion[] = questions,
   ): Promise<string> => {
-    const durationMs = Math.max(1000, Date.now() - startedAt);
+    const durationMs = Math.max(1000, (isMixed52Iq ? (iqFinishedAt.current ?? Date.now()) : Date.now()) - startedAt);
 
     const response = isIqScale
       ? await submitIqAttempt({
@@ -1279,6 +1312,7 @@ function QuizTakeInner({
             answersByQuestionId: answersSnapshot,
           }),
           duration_ms: durationMs,
+          profile: isMixed52Iq ? profileRef.current : undefined,
           referrer: attribution.referrer,
           share_id: attribution.share_id,
           compare_invite_id: attribution.compare_invite_id,
@@ -1346,7 +1380,7 @@ function QuizTakeInner({
       trackEvent("submit_attempt", eventPayload);
     }
     return resultAttemptId;
-  }, [anonId, attribution, entryContext.entrySurface, entryContext.landingPath, entryContext.sourcePageType, entryContext.targetAction, entryContext.testSlug, isFlowActive, isIqScale, isRiasecScale, locale, normalizedScaleCode, questions, runWithAuthRetry, slug, startedAt, testKpiMetadata, trackingAttribution]);
+  }, [anonId, attribution, entryContext.entrySurface, entryContext.landingPath, entryContext.sourcePageType, entryContext.targetAction, entryContext.testSlug, isFlowActive, isIqScale, isMixed52Iq, isRiasecScale, locale, normalizedScaleCode, questions, runWithAuthRetry, slug, startedAt, testKpiMetadata, trackingAttribution]);
 
   const handleSubmit = async (pendingSelection?: LastSelectionContext, runId?: number): Promise<string | null> => {
     if (submitInFlightRef.current || staleDraftError) {
@@ -1509,8 +1543,18 @@ function QuizTakeInner({
     );
   };
 
-  const handleSubmitWithOverlay = async (pendingSelection?: LastSelectionContext) => {
+  const handleSubmitWithOverlay = async (pendingSelection?: LastSelectionContext, profile?: IqProfile) => {
     if (submitOverlayVisible || submitting) return;
+    if (isMixed52Iq && !profile) {
+      profilePendingSelection.current = pendingSelection;
+      iqFinishedAt.current ??= Date.now();
+      setProfileOpen(true);
+      return;
+    }
+    if (profile) {
+      profileRef.current = profile;
+      setProfileOpen(false);
+    }
     const runId = takeFlowRef.current.beginRun();
     setSubmitOverlayVisible(true);
 
@@ -1674,9 +1718,30 @@ function QuizTakeInner({
       : "Answer based on what you typically did in similar situations over the last three months."
     : dict.quiz.answerTip;
 
+  const profileDialog = profileOpen && <IqProfileDialog locale={displayLocale} initial={profileRef.current}
+    onBack={() => { iqFinishedAt.current = null; setProfileOpen(false); }}
+    onSubmit={(profile) => void handleSubmitWithOverlay(profilePendingSelection.current, profile)} />;
+  const renderIqOptions = () => {
+    const options = <IqOptionBoard questionId={question.id} options={questionOptions}
+      showTextOptions={isMergedIq} value={selectedOptionId}
+      locale={displayLocale === "zh-TW" ? "zh-TW" : locale}
+      noOptionsLabel={dict.quiz.immersive.noOptions}
+      disabled={iqTransitioning || submitting || submitOverlayVisible}
+      onKeyboardSelect={(code) => handleAnswerSelection(question.id, code)}
+      onChange={(code) => selectAndAdvance(() => {
+        handleAnswerSelection(question.id, code);
+      }, { questionId: question.id, code })} />;
+    if (!question.memoryStimulus) return options;
+    const key = `${attemptId}:${question.id}`;
+    return <IqMemoryOptions key={key} stimulus={question.memoryStimulus} locale={displayLocale}
+      exposed={Boolean(selectedOptionId) || memoryExposures.current.has(key)}
+      onExpose={() => memoryExposures.current.add(key)}>{options}</IqMemoryOptions>;
+  };
+
   if (immersiveEnabled) {
     return (
       <>
+        {profileDialog}
         <ImmersiveTakeLayout
           appearance={focusedAssessment ? "focused" : "default"}
           backHref={withLocale(`/tests/${slug}`)}
@@ -1772,21 +1837,7 @@ function QuizTakeInner({
               <p className="m-0 text-sm font-medium text-[var(--fm-text-muted)]">{dict.quiz.iq.pickPrompt}</p>
             ) : null}
 
-            {isIqScale ? (
-              <IqOptionBoard
-                questionId={question.id}
-                options={questionOptions}
-                showTextOptions={isMergedIq}
-                value={selectedOptionId}
-                locale={displayLocale === "zh-TW" ? "zh-TW" : locale}
-                noOptionsLabel={dict.quiz.immersive.noOptions}
-                disabled={iqTransitioning || submitting || submitOverlayVisible}
-                onKeyboardSelect={(code) => handleAnswerSelection(question.id, code)}
-                onChange={(code) => selectAndAdvance(() => {
-                  handleAnswerSelection(question.id, code);
-                }, { questionId: question.id, code })}
-              />
-            ) : useV2LikertScale ? (
+            {isIqScale ? renderIqOptions() : useV2LikertScale ? (
               <V2LikertScale
                 appearance={focusedAssessment ? "cards" : "default"}
                 positiveEnd={isMbtiScaleCode(normalizedScaleCode) ? "first" : "last"}
@@ -1876,6 +1927,7 @@ function QuizTakeInner({
 
   return (
     <QuizShell>
+      {profileDialog}
       <QuizTakeHeaderV2
         brand={takeUi?.title ?? quizHeaderBrand}
         completedPrefix={dict.header.completedPrefix}
@@ -1907,21 +1959,7 @@ function QuizTakeInner({
           <p className="m-0 text-sm font-medium text-[var(--fm-text-muted)]">{dict.quiz.iq.pickPrompt}</p>
         ) : null}
 
-        {isIqScale ? (
-          <IqOptionBoard
-            questionId={question.id}
-            options={questionOptions}
-            showTextOptions={isMergedIq}
-            value={selectedOptionId}
-            locale={displayLocale === "zh-TW" ? "zh-TW" : locale}
-            noOptionsLabel={dict.quiz.immersive.noOptions}
-            disabled={iqTransitioning || submitting || submitOverlayVisible}
-            onKeyboardSelect={(code) => handleAnswerSelection(question.id, code)}
-            onChange={(code) => selectAndAdvance(() => {
-              handleAnswerSelection(question.id, code);
-            }, { questionId: question.id, code })}
-          />
-        ) : useV2LikertScale ? (
+        {isIqScale ? renderIqOptions() : useV2LikertScale ? (
           <V2LikertScale
             questionId={question.id}
             options={questionOptions.map((option) => ({

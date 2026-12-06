@@ -47,7 +47,7 @@ export function traditionalPath(pathname: string): string | null {
   if (!normalizeDisplayLocale(prefix)) return null;
   const path = supportDetailPath(pathname.replace(/^\/(?:en|zh|zh-TW)(?=\/|$)/, "").replace(/\/$/, ""));
   if (process.env.NODE_ENV === "development" && ["/dev/eq-result", "/dev/mainstream-unlock"].includes(path)) return `/zh-TW${path}`;
-  if (/^\/reports\/samples\/(?:mbti|big5|enneagram|iq30|iq40|eq|archetypes|cognitive|disc)$/u.test(path)) return `/zh-TW${path}`;
+  if (/^\/reports\/samples\/(?:mbti|big5|enneagram|iq30|iq40|iq52|eq|archetypes|cognitive|disc)$/u.test(path)) return `/zh-TW${path}`;
   if (process.env.NODE_ENV === "development" && prefix === "zh-TW"
     && (path === "/tests/holland-career-interest-test-riasec/preview" || path === "/career/assessment/preview-v2" || path === "/career/assessment/preview-v2/report.pdf" || path === "/dev/mainstream-unlock")) return `/zh-TW${path}`;
   if (isSavedCareerAssessmentPath(path)) return `/zh-TW${path}`;

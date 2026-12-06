@@ -610,8 +610,8 @@ test(`IQ renders stem prompt/svg and submits with visual options (${graphicKind}
         attempt_id: attemptId,
         scale_code: "IQ_INTELLIGENCE_QUOTIENT",
         scale_code_legacy: "IQ_RAVEN",
-        bank_id: "IQ_OWNER_ORIGINAL_30",
-        form_code: "IQ_OWNER_ORIGINAL_30",
+        bank_id: "IQ_MIXED_52",
+        form_code: "IQ_MIXED_52",
         question_count: 1,
         delivery: {
           mode: "current_question",
@@ -705,11 +705,15 @@ test(`IQ renders stem prompt/svg and submits with visual options (${graphicKind}
   await expect(page.getByRole("button", { name: "Submit answers" })).toBeDisabled();
 
   expect(submitCalls).toBe(0);
-  const submitResponse = await clickLastOptionAndWaitForSubmitAndUrl({
-    page,
-    option: page.getByRole("radio", { name: "Option A" }).first(),
-    targetUrl: new RegExp(`/en/result/${attemptId}`),
-  });
+  await page.getByRole("radio", { name: "Option A" }).first().click();
+  const skipProfile = page.getByRole("button", { name: "Skip and see results" });
+  await expect(skipProfile).toBeVisible();
+  expect(submitCalls).toBe(0);
+  const [submitResponse] = await Promise.all([
+    page.waitForResponse(response => response.url().includes("/api/v0.3/attempts/submit")),
+    page.waitForURL(new RegExp(`/en/result/${attemptId}`)),
+    skipProfile.click(),
+  ]);
   expect(submitResponse.request().postDataJSON()).toMatchObject({
     attempt_id: attemptId,
     answers: [{ question_id: "MATRIX_Q01", code: "A" }],

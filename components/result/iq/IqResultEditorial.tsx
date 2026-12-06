@@ -7,7 +7,7 @@ import { Link2 } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import type { DisplayLocale } from "@/lib/i18n/locales";
 import { displayNavigationPath } from "@/lib/i18n/traditionalRoutes";
-import { IQ_CANONICAL_PUBLIC_PATH, IQ_MERGED_40_BANK_ID, IQ_OWNER_ORIGINAL_30_BANK_ID } from "@/lib/iq/constants";
+import { IQ_CANONICAL_PUBLIC_PATH, IQ_MIXED_52_BANK_ID } from "@/lib/iq/constants";
 
 const figures = [
   ["isaac-newton", ["艾萨克·牛顿", "艾薩克・牛頓", "Isaac Newton"], ["数学家、物理学家", "數學家、物理學家", "Mathematician and physicist"], "150～190"],
@@ -40,7 +40,7 @@ function Bar({ share }: { share: number }) {
   </div>;
 }
 
-export function IqResultShare({ locale, total }: { locale: DisplayLocale; total: 30 | 40 }) {
+export function IqResultShare({ locale, total }: { locale: DisplayLocale; total: 30 | 40 | 52 }) {
   const [status, setStatus] = useState<"idle" | "copied" | "manual">("idle");
   const id = useId();
   const index = localeIndex(locale);
@@ -78,7 +78,7 @@ export function IqResultShare({ locale, total }: { locale: DisplayLocale; total:
       {status === "copied" ? t("已复制公开样张链接。", "已複製公開範例連結。", "Public sample link copied.") : null}
     </p>
     {status === "manual" && <input className="w-full max-w-xl rounded border p-2 text-sm" readOnly value={sampleUrl} onFocus={(event) => event.currentTarget.select()} aria-label={t("公开样张链接", "公開範例連結", "Public sample link")} />}
-    <a className="text-sm font-semibold underline underline-offset-4" href={`${displayNavigationPath(`${IQ_CANONICAL_PUBLIC_PATH}/take`, locale)}?form=${total === 40 ? IQ_MERGED_40_BANK_ID : IQ_OWNER_ORIGINAL_30_BANK_ID}`}>
+    <a className="text-sm font-semibold underline underline-offset-4" href={`${displayNavigationPath(`${IQ_CANONICAL_PUBLIC_PATH}/take`, locale)}?form=${IQ_MIXED_52_BANK_ID}`}>
       {t("重做本题本", "重做這份題本", "Retake this form")}
     </a>
   </section>;

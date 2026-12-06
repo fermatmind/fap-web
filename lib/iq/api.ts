@@ -253,6 +253,7 @@ export async function submitIqAttempt({
   attempt_id,
   answers,
   duration_ms,
+  profile,
   anon_id,
   referrer,
   share_id,
@@ -266,6 +267,7 @@ export async function submitIqAttempt({
   attempt_id: string;
   answers: IqAttemptAnswer[];
   duration_ms: number;
+  profile?: import("./profile").IqProfile;
   anon_id?: string;
 } & IqAttemptAttributionPayload): Promise<IqSubmitResponse> {
   const resolvedAnonId = resolveAnonId(anon_id);
@@ -277,6 +279,7 @@ export async function submitIqAttempt({
         anonId: resolvedAnonId,
         answers: normalizeIqSubmitAnswers(answers),
         durationMs: duration_ms,
+        iqProfile: profile,
         referrer,
         share_id,
         compare_invite_id,

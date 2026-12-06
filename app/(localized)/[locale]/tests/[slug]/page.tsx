@@ -99,7 +99,7 @@ import {
   listMbtiFormMetas,
 } from "@/lib/mbti/forms";
 import { getIqBankLandingChoices, type IqBankLandingChoice } from "@/lib/iq/bankDisplay";
-import { IQ_OWNER_ORIGINAL_30_FORM_CODE, isIqScaleCode } from "@/lib/iq/constants";
+import { IQ_MIXED_52_BANK_ID, isIqScaleCode } from "@/lib/iq/constants";
 import { MBTI_ENTRY_TEST_SLUG, buildMbtiEntryHref, buildMbtiEntryTrackingPayload } from "@/lib/mbti/entryTracking";
 import {
   appendAttributionParamsToHref,
@@ -953,7 +953,7 @@ export default async function TestLandingPage({
     : showsRiasecActions
     ? getRiasecQuestionSummary(locale)
     : showsIqActions
-    ? locale === "zh" ? "30题" : "30Q"
+    ? locale === "zh" ? "52题" : "52Q"
     : `${test.questions_count} ${locale === "zh" ? "题" : "questions"}`;
   const durationSummary = showsMbtiActions
     ? getMbtiDurationSummary(locale)
@@ -1504,9 +1504,9 @@ export default async function TestLandingPage({
     : displayEditorial;
   const supplementalCopy = displayLocale === "zh" && focusedKind ? spaceTrioChineseCopy(landingCopy) : displayText(landingCopy);
   const supplementalHref = (href: string) => focusedKind === "iq" && !traditional && href === `/${locale}/tests/${test.slug}/take`
-    ? appendQuery(href, {form: IQ_OWNER_ORIGINAL_30_FORM_CODE})
+    ? appendQuery(href, {form: IQ_MIXED_52_BANK_ID})
     : displayHref(href);
-  const publishedDetails = useRegistrySupplement && (landingCopy || supplementalEditorial) ? (
+  const publishedDetails = useRegistrySupplement && !showsIqActions && (landingCopy || supplementalEditorial) ? (
     <details className="mx-auto my-6 w-full max-w-4xl rounded-xl border border-slate-200 px-4" data-testid="assessment-published-details">
       <summary className="min-h-11 cursor-pointer content-center font-semibold">
         {displayLocale === "en" ? "Additional assessment details" : traditional ? "補充測驗說明" : "补充测评说明"}
@@ -1746,7 +1746,7 @@ export default async function TestLandingPage({
 
           <AssessmentReadingPaths slug={test.slug} locale={displayLocale} text={displayText} destination={displayHref} />
 
-          {({MBTI:"mbti",BIG5_OCEAN:"big5",ENNEAGRAM:"enneagram",IQ_RAVEN:"iq30",IQ_INTELLIGENCE_QUOTIENT:"iq40",EQ_60:"eq",JUNG_ARCHETYPES:"archetypes",JUNG_COGNITIVE_FUNCTIONS:"cognitive",DISC_BEHAVIOR:"disc"} as Record<string,string>)[test.scale_code ?? ""] ? <section id="scored-report-example" className="my-8 rounded-2xl border border-purple-200 bg-purple-50 p-6"><Link className="font-semibold text-purple-900 underline underline-offset-4" href={`/${displayLocale}/reports/samples/${({MBTI:"mbti",BIG5_OCEAN:"big5",ENNEAGRAM:"enneagram",IQ_RAVEN:"iq30",IQ_INTELLIGENCE_QUOTIENT:"iq40",EQ_60:"eq",JUNG_ARCHETYPES:"archetypes",JUNG_COGNITIVE_FUNCTIONS:"cognitive",DISC_BEHAVIOR:"disc"} as Record<string,string>)[test.scale_code ?? ""]}`}>{displayLocale === "en" ? "View the complete sample report" : traditional ? "查看完整示例報告" : "查看完整示例报告"} ↗</Link><p className="mt-2 text-sm text-slate-600">{displayLocale === "en" ? "One fixed example, using the full report layout. Your report is based on your answers." : traditional ? "完整報告版式的固定示例。你的報告將依自己的作答生成。" : "完整报告版式的固定示例。你的报告将依自己的作答生成。"}</p></section> : null}
+          {({MBTI:"mbti",BIG5_OCEAN:"big5",ENNEAGRAM:"enneagram",IQ_RAVEN:"iq52",IQ_INTELLIGENCE_QUOTIENT:"iq52",EQ_60:"eq",JUNG_ARCHETYPES:"archetypes",JUNG_COGNITIVE_FUNCTIONS:"cognitive",DISC_BEHAVIOR:"disc"} as Record<string,string>)[test.scale_code ?? ""] ? <section id="scored-report-example" className="my-8 rounded-2xl border border-purple-200 bg-purple-50 p-6"><Link className="font-semibold text-purple-900 underline underline-offset-4" href={`/${displayLocale}/reports/samples/${({MBTI:"mbti",BIG5_OCEAN:"big5",ENNEAGRAM:"enneagram",IQ_RAVEN:"iq52",IQ_INTELLIGENCE_QUOTIENT:"iq52",EQ_60:"eq",JUNG_ARCHETYPES:"archetypes",JUNG_COGNITIVE_FUNCTIONS:"cognitive",DISC_BEHAVIOR:"disc"} as Record<string,string>)[test.scale_code ?? ""]}`}>{displayLocale === "en" ? "View the complete sample report" : traditional ? "查看完整示例報告" : "查看完整示例报告"} ↗</Link><p className="mt-2 text-sm text-slate-600">{displayLocale === "en" ? "One fixed example, using the full report layout. Your report is based on your answers." : traditional ? "完整報告版式的固定示例。你的報告將依自己的作答生成。" : "完整报告版式的固定示例。你的报告将依自己的作答生成。"}</p></section> : null}
           {showsMbtiActions ? <MbtiResultExamples locale={displayLocale} guideHref={traditional ? displayHref("/zh/articles/mbti-full-report-career-relationship-communication") : undefined} /> : null}
 
           {showsIqActions ? <IqLandingPreview

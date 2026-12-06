@@ -6,6 +6,12 @@ import { proxy } from "@/proxy";
 import { traditionalEquivalent, traditionalPath } from "@/lib/i18n/traditionalRoutes";
 
 describe("Traditional assessment display", () => {
+
+  it("serves the 52-question IQ report example in Traditional Chinese", async () => {
+    const path = "/zh-TW/reports/samples/iq52";
+    expect(traditionalPath(path)).toBe(path);
+    expect((await proxy(new NextRequest(`https://fermatmind.com${path}`))).status).toBe(200);
+  });
   it("converts the field consumed by the Chinese reader while retaining the scoring payload", async () => {
     const source = {
       ok: true,

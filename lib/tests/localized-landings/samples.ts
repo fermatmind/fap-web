@@ -4,7 +4,7 @@ import type { LocalizedLandingKind, LocalizedLandingLocale, LocalizedLandingProf
 
 const samplePaths: Record<LocalizedLandingKind, string> = {
   mbti: "/reports/samples/mbti", holland: "/reports/samples/holland",
-  career: "/reports/samples/career94", big5: "/reports/samples/big5", iq: "/reports/samples/iq30",
+  career: "/reports/samples/career94", big5: "/reports/samples/big5", iq: "/reports/samples/iq52",
   enneagram: "/reports/samples/enneagram", jung: "/reports/samples/archetypes",
   disc: "/reports/samples/disc", eq: "/reports/samples/eq",
 };

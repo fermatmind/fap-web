@@ -72,6 +72,7 @@ export function ReasoningUnlockSummary({ result, locale, durationMs, live }: {
       <div className={styles.reasoningHeadline}>
         <p className={styles.eyebrow}>{hasReferenceScore
           ? t("IQ 模型参考分", "IQ 模型參考分", "IQ model reference score")
+          : result.total === 52 ? t("综合推理测试 · 本次结果", "綜合推理測驗 · 本次結果", "Mixed reasoning · Your result")
           : t("矩阵推理测试 · 本次结果", "矩陣推理測驗 · 本次結果", "Matrix reasoning · Your result")}</p>
         <h1>{hasReferenceScore ? format.format(referenceScore) : accuracyText}</h1>
         <p>{correctText} · {accuracyLabel} {accuracyText}</p>

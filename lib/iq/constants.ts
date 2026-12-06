@@ -38,8 +38,9 @@ export function normalizeIqScaleCode(value: string | null | undefined): IqScaleC
   return isIqScaleCode(normalized) ? normalized : null;
 }
 
+export const IQ_MIXED_52_BANK_ID = "IQ_MIXED_52" as const;
 export const IQ_MERGED_40_BANK_ID = "IQ_MERGED_40" as const;
 
 export function isIqCurrentQuestionForm(formCode: string | null | undefined): boolean {
-  return formCode === IQ_OWNER_ORIGINAL_30_BANK_ID || formCode === IQ_MERGED_40_BANK_ID;
+  return formCode === IQ_OWNER_ORIGINAL_30_BANK_ID || formCode === IQ_MERGED_40_BANK_ID || formCode === IQ_MIXED_52_BANK_ID;
 }

@@ -24,3 +24,19 @@ export function buildIqResultExample(requested: string | undefined): ReportRespo
     },
   } as unknown as ReportResponse;
 }
+
+export function buildIqMixed52Example(): ReportResponse {
+  const exampleRows = [
+    ["visual_spatial_pattern_reasoning", "VSPR", 10, 14], ["visual_spatial_insight", "VSI", 6, 8],
+    ["numerical_pattern_reasoning", "NPR", 5, 8], ["logical_reasoning", "LGR", 4, 7],
+    ["verbal_reasoning", "VRB", 3, 5], ["working_memory", "WMR", 3, 4],
+    ["planning", "PLN", 2, 3], ["attention", "ATN", 1, 3],
+  ] as const;
+  return {
+    ok: true, schema_version: "iq.report.v1", scale_code: "IQ_INTELLIGENCE_QUOTIENT",
+    summary: { raw_score: 34, question_count: 52 },
+    scoring: { status: "scored", bank_id: "IQ_MIXED_52" },
+    dimensions: Object.fromEntries(exampleRows.map(([key, code, correct, count]) =>
+      [key, { dimension_code: code, correct_count: correct, item_count: count }])),
+  } as unknown as ReportResponse;
+}

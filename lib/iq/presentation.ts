@@ -1,9 +1,14 @@
 import type { ReportResponse, ResultResponse } from "@/lib/api/v0_3";
-import { IQ_BETA_50_BANK_ID, IQ_REPORT_DIMENSION_FIELD_MAP, isIqScaleCode, type IqDimensionCode } from "@/lib/iq/constants";
+import { IQ_BETA_50_BANK_ID, IQ_MIXED_52_BANK_ID, IQ_REPORT_DIMENSION_FIELD_MAP, isIqScaleCode, type IqDimensionCode } from "@/lib/iq/constants";
 import type { Locale } from "@/lib/i18n/locales";
 
 type RecordValue = Record<string, unknown>;
 const DIMENSIONS: IqDimensionCode[] = ["VSPR", "VSI", "NPR"];
+const ALL_DIMENSION_FIELDS = {
+  ...IQ_REPORT_DIMENSION_FIELD_MAP,
+  LGR: "logical_reasoning", VRB: "verbal_reasoning", WMR: "working_memory", PLN: "planning", ATN: "attention",
+} as const;
+type PerformanceCode = keyof typeof ALL_DIMENSION_FIELDS;
 
 function record(value: unknown): RecordValue | null {
   return value !== null && typeof value === "object" && !Array.isArray(value)
@@ -36,7 +41,7 @@ export function isIqReportResponse(response: ReportResponse | null): boolean {
 }
 
 export type IqPerformanceDimension = {
-  code: IqDimensionCode;
+  code: PerformanceCode;
   correct: number | null;
   total: number | null;
   percentCorrect: number | null;
@@ -54,6 +59,7 @@ export type IqResultPresentation = {
   durationMs: number | null;
   dimensions: IqPerformanceDimension[];
   blocked: boolean;
+  isMixed52: boolean;
 };
 
 /** Rendering only: the backend owns calibration, norming and the unrounded score. */
@@ -85,16 +91,19 @@ export function buildIqResultPresentation({
   const dimensionSources = [report?.dimensions, nestedReport?.dimensions,
     normed?.dimension_scores, scoreResult?.dimension_scores,
     nestedResult?.dimensions, result?.dimensions];
-  const dimensions = DIMENSIONS.map((code): IqPerformanceDimension => {
+  const isMixed52 = sources.some((source) => source.bank_id === IQ_MIXED_52_BANK_ID || source.form_code === IQ_MIXED_52_BANK_ID);
+  const dimensionCodes: PerformanceCode[] = isMixed52
+    ? [...DIMENSIONS, "LGR", "VRB", "WMR", "PLN", "ATN"] : DIMENSIONS;
+  const dimensions = dimensionCodes.map((code): IqPerformanceDimension => {
     let source: RecordValue | null = null;
     for (const candidate of dimensionSources) {
       const group = record(candidate);
-      source = record(group?.[IQ_REPORT_DIMENSION_FIELD_MAP[code]]) ?? record(group?.[code]);
+      source = record(group?.[ALL_DIMENSION_FIELDS[code]]) ?? record(group?.[code]);
       if (!source && Array.isArray(candidate)) {
         source = record(candidate.find((row) => {
           const item = record(row);
           const identity = item?.dimension_code ?? item?.dimension ?? item?.code ?? item?.key;
-          return identity === code || identity === IQ_REPORT_DIMENSION_FIELD_MAP[code];
+          return identity === code || identity === ALL_DIMENSION_FIELDS[code];
         }));
       }
       if (source) break;
@@ -151,6 +160,6 @@ export function buildIqResultPresentation({
     correct, total,
     percentCorrect: correct !== null && total !== null ? correct / total * 100 : null,
     durationMs: duration !== null && duration > 0 ? duration : null,
-    dimensions, blocked,
+    dimensions, blocked, isMixed52,
   };
 }

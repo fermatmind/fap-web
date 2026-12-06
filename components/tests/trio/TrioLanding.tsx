@@ -35,7 +35,7 @@ const comparisonAudience: Record<TrioKind, readonly [string, string]> = {
   eq: ["People practicing emotional awareness and communication", "想練習情緒覺察與人際溝通的人"],
 };
 
-const sampleLinks = {...newSampleLinks,big5:"/zh/reports/samples/big5", iq:"/zh/reports/samples/iq30", enneagram:"/zh/reports/samples/enneagram"};
+const sampleLinks = {...newSampleLinks,big5:"/zh/reports/samples/big5", iq:"/zh/reports/samples/iq52", enneagram:"/zh/reports/samples/enneagram"};
 
 type LegacyProps = {kind: TrioKind; title: string; locale?: undefined};
 type LocalizedProps = {kind: LocalizedLandingKind; title?: undefined; locale: LocalizedLandingLocale; localizedProfile?: LocalizedLandingProfile};
@@ -66,11 +66,8 @@ export async function TrioLanding(props: (LegacyProps | LocalizedProps) & {
     : locale === "zh-TW" && kind === "disc" ? "免費做 24 題"
     : locale === "zh-TW" && kind === "jung" ? "免費做 48 題"
     : undefined;
-  const iqAlternative = locale === "en" ? "Try the mixed 40-question test"
-    : locale === "zh-TW" ? "改做綜合 40 題" : "改做综合 40 题";
   const iqSamples = kind === "iq" ? [
-    {href: `/${locale ?? "zh"}/reports/samples/iq30`, label: local?.sampleLabels[1] ?? "查看原创 30 题公开报告"},
-    {href: `/${locale ?? "zh"}/reports/samples/iq40`, label: local?.sampleLabels[2] ?? "查看综合 40 题公开报告"},
+    {href: `/${locale ?? "zh"}/reports/samples/iq52`, label: local?.sampleLabels[1] ?? "查看 52 题报告样张"},
   ] : undefined;
   const comparison = extendedRows.some(row=>row[0]===kind) ? extendedRows : selectorRows;
   const hrefFor = (path: string) => {
@@ -85,8 +82,7 @@ export async function TrioLanding(props: (LegacyProps | LocalizedProps) & {
     const option = getLocalizedLanding(locale, id);
     const time = option.facts.slice(0, 2).map(([, value]) => value).join(" · ");
     const audience = id in comparisonAudience ? comparisonAudience[id as TrioKind][locale === "en" ? 0 : 1] : option.scenarios[0][1];
-    const otherForm = id === "iq" ? (locale === "en" ? "; 40-question option" : "；另有 40 題") : "";
-    return [id, option.name, option.subheading, time + otherForm, audience] as const;
+    return [id, option.name, option.subheading, time, audience] as const;
   }) : null;
   const headings = sectionHeadings[kind];
   const resultHeading = locale ? headings[locale === "en" ? 0 : 2] : "做完之后，可以看到什么？";
@@ -108,7 +104,7 @@ export async function TrioLanding(props: (LegacyProps | LocalizedProps) & {
             <div className={styles.heroActions} id={kind === "disc" ? "take-test" : undefined}>
               {active.map(entry => <TrioStart key={entry.testId} identify
                 className={entry === primaryEntry ? styles.cta : styles.secondary}
-                entry={entry === primaryEntry && primary ? primary : kind === "iq" ? {...entry, label: iqAlternative} : entry}/>) }
+                entry={entry === primaryEntry && primary ? primary : entry}/>) }
               {active.length === 0 ? <p>{ui?.unavailable ?? "作答入口暂不可用。"}</p> : null}
               {kind !== "iq" ? <a className={styles.secondary} href="#trio-exploration">{optimized ? profile.matrix[0] : (ui?.explore ?? `先了解${profile.name}`)} <ArrowDown size={16} aria-hidden /></a> : null}
             </div>

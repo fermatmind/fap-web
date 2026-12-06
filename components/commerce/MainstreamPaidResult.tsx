@@ -197,7 +197,7 @@ export function MainstreamPaidResult({ data, purchase, locale, children, preview
   const liveDiscProfile = !preview && scale === "DISC_BEHAVIOR" ? findDiscProfileByCounts(scores) : undefined;
   if (liveDiscProfile) discPreview = buildDiscDesignPreview({ counts: scores, profile: { headline: { [locale]: discPreviewLocales[locale].profiles[liveDiscProfile.id].headline } } }, locale, liveDiscProfile.artwork);
   const modelReference = readNonNegativeInteger(summary.model_reference_score);
-  const liveReasoningPage = liveReasoning && (iqTotal === 30 || iqTotal === 40)
+  const liveReasoningPage = liveReasoning && (iqTotal === 30 || iqTotal === 40 || iqTotal === 52)
     ? { ...liveReasoning, total: iqTotal, referenceScore: modelReference !== null && modelReference >= 73 && modelReference <= 145 ? modelReference : null } as const
     : undefined;
   const previewProfile = Boolean(liveReasoningPage) || Boolean(liveDiscProfile && discPreview) || Boolean(liveEq && traitProfile) || preview && Boolean(previewArtwork || discPreview || traitProfile || scale === "BIG5_OCEAN");
@@ -223,7 +223,7 @@ export function MainstreamPaidResult({ data, purchase, locale, children, preview
   const displayedScores = comparisonPreview && scale !== "DISC_BEHAVIOR" ? [...scoreEntries].sort((a, b) => Number(b[1]) - Number(a[1])) : scoreEntries;
   const detailKey = scale === "IQ_INTELLIGENCE_QUOTIENT" ? "IQ_RAVEN" : scale;
   const lockedLayout = liveReasoning ? `${styles.page} ${styles.reasoningLive}` : styles.page;
-  const sampleKey = ({MBTI:"mbti",BIG5_OCEAN:"big5",ENNEAGRAM:"enneagram",IQ_RAVEN: iqTotal === 40 ? "iq40" : "iq30",IQ_INTELLIGENCE_QUOTIENT: iqTotal === 30 ? "iq30" : "iq40",EQ_60:"eq",JUNG_ARCHETYPES:"archetypes",JUNG_COGNITIVE_FUNCTIONS:"cognitive",DISC_BEHAVIOR:"disc"} as Record<string,string>)[scale];
+  const sampleKey = ({MBTI:"mbti",BIG5_OCEAN:"big5",ENNEAGRAM:"enneagram",IQ_RAVEN: iqTotal === 52 ? "iq52" : iqTotal === 40 ? "iq40" : "iq30",IQ_INTELLIGENCE_QUOTIENT: iqTotal === 52 ? "iq52" : iqTotal === 30 ? "iq30" : "iq40",EQ_60:"eq",JUNG_ARCHETYPES:"archetypes",JUNG_COGNITIVE_FUNCTIONS:"cognitive",DISC_BEHAVIOR:"disc"} as Record<string,string>)[scale];
   const samplePath = preview && previewSampleHref ? previewSampleHref
     : `/${locale}/reports/samples/${sampleKey}${scale === "DISC_BEHAVIOR" && sampleResultId ? `?result=${encodeURIComponent(sampleResultId)}` : ""}`;
   const durationMs = readNonNegativeInteger(summary.duration_ms) ?? undefined;

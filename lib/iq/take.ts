@@ -5,6 +5,7 @@ import type { QuizQuestion } from "@/lib/quiz/types";
 export type IqTakeQuestion = QuizQuestion & {
   sourceQuestionId?: string;
   sourceItemId?: string;
+  memoryStimulus?: string;
 };
 
 function normalizeString(value: unknown): string | undefined {
@@ -96,6 +97,7 @@ export function normalizeIqQuestionsForTake({
         ...(option.image ? { image: option.image } : {}),
       })),
       ...(normalized.stem ? { stem: normalized.stem } : {}),
+      ...(question.memory_stimulus ? { memoryStimulus: question.memory_stimulus } : {}),
       ...(questionId ? { sourceQuestionId: questionId } : {}),
       ...(itemId ? { sourceItemId: itemId } : {}),
     });

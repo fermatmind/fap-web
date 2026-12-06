@@ -2,7 +2,7 @@ import type { AttemptReportAccessView } from "@/lib/access/unifiedAccess";
 import type { ReportResponse, ResultResponse } from "@/lib/api/v0_3";
 import type { Locale } from "@/lib/i18n/locales";
 import type { ResultExportProjection } from "@/lib/result-export/contract";
-import { IQ_OWNER_ORIGINAL_30_FORM_CODE } from "@/lib/iq/constants";
+import { IQ_MIXED_52_BANK_ID, IQ_OWNER_ORIGINAL_30_FORM_CODE } from "@/lib/iq/constants";
 import { buildIqResultPresentation } from "@/lib/iq/presentation";
 import { buildIqResultViewModel } from "@/lib/iq/result";
 
@@ -25,7 +25,9 @@ export function buildIqResultExport(input: {
   const scoring = record(report?.scoring);
   const form = text(scoring?.bank_id) ?? text(report?.bank_id) ?? text(report?.form_code) ?? text(normed?.bank_id) ?? text(resultOuter?.meta && record(resultOuter.meta)?.bank_id);
   const notReady = [outer, report, scoring, record(outer?.meta), resultOuter, result, normed, record(resultOuter?.meta)].some(source => source?.generating === true || source?.snapshot_error === true || ["pending", "failed", "blocked_unscored"].includes(String(source?.status)));
-  if (notReady || view.locked || !view.scaleCode || presentation.blocked || form !== IQ_OWNER_ORIGINAL_30_FORM_CODE || presentation.total !== 30 || presentation.correct === null) return null;
+  const formMatches = (form === IQ_OWNER_ORIGINAL_30_FORM_CODE && presentation.total === 30)
+    || (form === IQ_MIXED_52_BANK_ID && presentation.total === 52);
+  if (notReady || view.locked || !view.scaleCode || presentation.blocked || !formMatches || presentation.correct === null) return null;
   const zh = locale === "zh";
   const beta = presentation.scoreKind === "beta_reference";
   return {
@@ -49,11 +51,11 @@ export function buildIqResultExport(input: {
         { label: zh ? "正确率" : "Accuracy", value: dimension.percentCorrect, unit: "%" },
       ] })),
     ],
-    reference: [{ label: zh ? "参照来源/版本" : "Reference source / versions", value: presentation.referenceSource }, { label: zh ? "参照人群" : "Reference population", value: presentation.referencePopulation }],
+    reference: presentation.isMixed52 ? [] : [{ label: zh ? "参照来源/版本" : "Reference source / versions", value: presentation.referenceSource }, { label: zh ? "参照人群" : "Reference population", value: presentation.referencePopulation }],
     quality: [{ label: zh ? "作答质量" : "Response quality", value: view.qualityLevel }],
     limitations: [
       zh ? "正确率只描述本次题目表现。Beta设计参考分/模型百分位不是人口排名、正式IQ或门萨资格；合格常模解释也限本报告来源。未提供信息为未知，不由旧字段换算。" : "Accuracy describes this form only. Designed Beta scores/model percentiles are not population ranks, formal IQ or Mensa eligibility. Eligible normative interpretation is limited to this report’s source. Missing information is unknown and is not derived from legacy fields.",
-      zh ? "中断、疲劳、图形显示及类似题型经验需由本人补充。逻辑、言语等未测能力不可推断；图表可访问性不证明等价非视觉智测。原题、答卷和答案键均不导出。" : "The user may add interruptions, fatigue, display issues and similar-task experience. Do not infer unmeasured logic or verbal ability. Accessible charts do not establish an equivalent nonvisual test. No questions, responses or answer keys are exported.",
+      ...(!presentation.isMixed52 ? [zh ? "中断、疲劳、图形显示及类似题型经验需由本人补充。逻辑、言语等未测能力不可推断；图表可访问性不证明等价非视觉智测。原题、答卷和答案键均不导出。" : "The user may add interruptions, fatigue, display issues and similar-task experience. Do not infer unmeasured logic or verbal ability. Accessible charts do not establish an equivalent nonvisual test. No questions, responses or answer keys are exported."] : []),
     ],
   };
 }

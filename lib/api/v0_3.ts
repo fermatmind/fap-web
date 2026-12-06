@@ -3266,6 +3266,7 @@ export async function submitAttempt({
   anonId,
   answers,
   durationMs,
+  iqProfile,
   consent,
   share_id,
   compare_invite_id,
@@ -3280,6 +3281,7 @@ export async function submitAttempt({
   anonId?: string;
   answers: SubmitAnswer[];
   durationMs: number;
+  iqProfile?: import("@/lib/iq/profile").IqProfile;
   consent?: {
     accepted: boolean;
     version: string;
@@ -3311,6 +3313,7 @@ export async function submitAttempt({
       attempt_id: attemptId,
       answers: normalizeSubmitAnswers(answers),
       duration_ms: durationMs,
+      ...(iqProfile && Object.keys(iqProfile).length ? { iq_profile: iqProfile } : {}),
       ...(consent
         ? {
             consent: {

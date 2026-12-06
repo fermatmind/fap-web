@@ -22,7 +22,7 @@ const EN_SEARCH_COPY: Partial<Record<string, { title: string; description: strin
   },
   [SCALE_CANONICAL_SLUG_MAP.BIG5_OCEAN]: { title: "Free Big Five Personality Test: OCEAN Traits & Results", description: "Free 90-item Big Five test, about 11 minutes. Explore five OCEAN traits and how 30 facets contribute to your results." },
   [SCALE_CANONICAL_SLUG_MAP.ENNEAGRAM]: { title: "Free Enneagram Test: Explore Your 9-Type Profile", description: "Take the free 105-item Enneagram self-report in about 12 minutes. Compare the nine-type profile and leading candidates with your own experiences." },
-  [SCALE_CANONICAL_SLUG_MAP.IQ_RAVEN]: { title: "Free IQ Test: 30 Matrix Reasoning Questions & Free Results", description: "30 original visual matrix questions (~20 min). Free basic results; optional paid full report. Practice only; no substitute for professional IQ assessment." },
+  [SCALE_CANONICAL_SLUG_MAP.IQ_RAVEN]: { title: "Free IQ Test: 52 Mixed Reasoning Questions & Free Results", description: "52 mixed reasoning questions and tasks. See your correct-answer count and accuracy for free." },
   [SCALE_CANONICAL_SLUG_MAP.EQ_60]: { title: "Free Emotional Intelligence Test (EQ) & Results", description: "Take a free 60-question EQ self-report in about 10 minutes. Explore emotional awareness, regulation, empathy and relationships, with results and practical next steps." },
   [SCALE_CANONICAL_SLUG_MAP.RIASEC]: { title: "Free Career Interest Test: Holland Code (RIASEC)", description: "Take a free Holland Code test: 60 questions (~8 min). Get your six RIASEC interests and three-letter code to explore work activities and careers." },
 };
@@ -31,8 +31,8 @@ const ZH_SEARCH_COPY: Partial<Record<string, { title: string; description: strin
   [SCALE_CANONICAL_SLUG_MAP.BIG5_OCEAN]: { title: "免费大五人格测试：OCEAN 五维与30个侧面", description: "免费大五人格测试，90 题约 11 分钟。了解 OCEAN 五个连续维度，以及如何解读自己的结果。" },
   [SCALE_CANONICAL_SLUG_MAP.EQ_60]: { title: "免费情商测试（EQ）：60题自评与四维结果", description: "约10分钟完成60题情商自评，作答与基础结果免费，完整报告获取方式以结果页为准。了解自我觉察、情绪调节、共情和关系管理，结合实际经历选择一个沟通练习；结果不等于能力评定。" },
   [SCALE_CANONICAL_SLUG_MAP.IQ_RAVEN]: {
-    title: "免费智商测试（IQ）：原创30题图形推理与成绩解读",
-    description: "免费完成费马原创30题图形推理练习，预计约20分钟，另有综合40题。查看答对题数和正确率，了解成绩与适用范围。完整报告查看方式以结果页提示为准。",
+    title: "免费智商测试（IQ）：52 题综合推理与成绩解读",
+    description: "免费完成费马 52 题综合推理练习，查看答对题数、正确率和各题型表现。",
   },
   [SCALE_CANONICAL_SLUG_MAP.MBTI]: {
     title: "MBTI测试免费版（93/144题完整版）：16型人格与荣格八维解析",
@@ -55,8 +55,8 @@ const TRADITIONAL_MBTI_SEARCH_COPY = {
 
 const HERO_DESCRIPTIONS: Partial<Record<string, Partial<Record<"zh" | "en" | "zh-TW", string>>>> = {
   [SCALE_CANONICAL_SLUG_MAP.IQ_RAVEN]: {
-    zh: "30道原创图形与矩阵推理题，预计约20分钟，作答与基础结果免费，完整报告可选付费解锁。查看答对题数、正确率和题组表现，并保存TXT或Markdown摘要。这是推理练习，不替代专业智力评估。",
-    en: "30 original visual matrix reasoning questions, estimated at about 20 minutes. The test and basic results are free; the full report is an optional one-time purchase. Review correct-answer count, accuracy and performance by item group, then save a TXT or Markdown summary. This reasoning exercise does not replace a professional intelligence assessment.",
+    zh: "完成 52 道推理题与任务，免费查看答对题数和正确率。完整报告可选解锁。",
+    en: "Take 52 mixed reasoning questions and tasks. The test and basic results are free. You can purchase the full report separately.",
   },
   [SCALE_CANONICAL_SLUG_MAP.EQ_60]: { zh: "约10分钟完成60题情商自评，作答与基础结果免费，完整报告获取方式以结果页为准。了解自我觉察、情绪调节、共情理解和关系管理，再选择一个沟通习惯练习。结果反映本次自我描述，应结合具体事件和他人反馈阅读。", en: "Take a free 60-question emotional intelligence self-report in about 10 minutes. Explore self-awareness, emotion regulation, empathy and relationship management, then choose one communication habit to practice. Your results describe this session’s answers; read them alongside real events and feedback." },
   [SCALE_CANONICAL_SLUG_MAP.BIG5_OCEAN]: {
@@ -104,6 +104,7 @@ const ZH_ENTRY_LABELS: Record<string, string> = {
   big5_90: "开始 90 题 · 免费测试",
   enneagram_likert_105: "开始 105 题 · 程度选择 · 免费测试",
   riasec_60: "开始 60 题标准版 · 免费测试",
+  mixed_52: "免费开始 52 题",
   owner_original_30: "开始原创 30 题",
   merged_40: "开始综合 40 题",
   eq_60: "开始60题自评 · 约10分钟 · 免费",
@@ -115,6 +116,7 @@ const EN_ENTRY_LABELS: Record<string, string> = {
   big5_90: "Start 90-question test · Free test",
   enneagram_likert_105: "Start 105 items · Degree ratings · Free test",
   riasec_60: "Start 60-question Standard Edition · Free test",
+  mixed_52: "Start the free 52-question test",
   owner_original_30: "Start free 30-question test",
   eq_60: "Start 60-item self-report · About 10 minutes · Free",
 };
@@ -176,9 +178,9 @@ const ZH_TRIO_DETAIL_COPY: Partial<Record<string, {h1: string; seoTitle: string;
     seoDescription: "约 10 分钟完成 60 题情商自评，免费查看自我觉察、情绪调节、共情理解和关系管理分数。",
   },
   [SCALE_CANONICAL_SLUG_MAP.IQ_RAVEN]: {
-    h1: "免费智商测试（IQ）原创 30 题",
-    seoTitle: "免费智商测试（IQ）｜原创 30 题图形矩阵推理",
-    seoDescription: "约 20 分钟完成 30 道原创图形矩阵题，免费查看答对题数和正确率。",
+    h1: "免费智商测试（IQ）52 题",
+    seoTitle: "免费智商测试（IQ）｜52 题综合推理",
+    seoDescription: "完成 52 道综合推理题和任务，免费查看答对题数和正确率。",
   },
   [SCALE_CANONICAL_SLUG_MAP.ENNEAGRAM]: {
     h1: "九型人格免费测试（105 题）",

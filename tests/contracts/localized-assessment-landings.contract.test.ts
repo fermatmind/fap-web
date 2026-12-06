@@ -43,7 +43,7 @@ describe("localized assessment landing data", () => {
       expect(new Set(profile.faq.map(([question]) => question)).size).toBe(profile.faq.length);
       expect(profile.faq.every(([question, answer]) => question.trim() && answer.trim())).toBe(true);
       expect(profile.science.length).toBeGreaterThanOrEqual(3);
-      expect(profile.sampleLabels).toHaveLength(3);
+      expect(profile.sampleLabels).toHaveLength(kind === "iq" ? 2 : 3);
       expect(profile.sampleNotes).toHaveLength(kind === "iq" ? 1 : 3);
       expect(profile.sampleLabels.every(label => label.trim())).toBe(true);
       expect(profile.sampleNotes.every(note => note.trim())).toBe(true);
@@ -115,30 +115,22 @@ it.each(locales)("keeps MBTI sample controls and percentage direction correct in
 });
 
 
-it.each(locales)("keeps the original IQ form primary and the fixed samples as links in %s", async (locale) => {
-  const take = `/${locale}${assessmentLandingPaths.iq}/take`;
+it.each(locales)("offers the 52-question IQ form and matching sample in %s", async (locale) => {
+  const take = `/${locale}${assessmentLandingPaths.iq}/take?form=IQ_MIXED_52`;
   const profile = getLocalizedLanding(locale, "iq");
-  const original = `${take}?form=IQ_OWNER_ORIGINAL_30`;
-  const mixed = `${take}?form=IQ_MERGED_40`;
   const tree = await TrioLanding({
     kind: "iq", locale, localizedProfile: profile, faq: [],
-    entries: [
-      {href: original, label: "Original", testId: "iq-original"},
-      {href: mixed, label: "Mixed", testId: "iq-mixed"},
-    ],
+    entries: [{href: take, label: "Mixed", testId: "iq-mixed52"}],
   });
   const {container} = render(tree);
   const hero = container.querySelector("header")!;
-  expect(hero.querySelector('[data-testid="iq-original"]')).toHaveAttribute("href", original);
-  expect(hero.querySelector('[data-testid="iq-original"]')).toHaveTextContent(profile.startLabel!);
-  expect(hero.querySelector('[data-testid="iq-mixed"]')).toHaveAttribute("href", mixed);
+  expect(hero.querySelector('[data-testid="iq-mixed52"]')).toHaveAttribute("href", take);
+  expect(hero.querySelector('[data-testid="iq-mixed52"]')).toHaveTextContent(profile.startLabel!);
   const sample = container.querySelector("#scored-report-example")!;
-  expect(sample).toHaveTextContent("18 / 30");
-  expect(sample).toHaveTextContent("18 ÷ 30 × 100% = 60%");
-  expect(sample.querySelector('[style="width: 60%;"]')).toBeTruthy();
+  expect(sample).toHaveTextContent("34 / 52");
+  expect(sample).toHaveTextContent("34 ÷ 52 ≈ 65.4%");
   expect(sample.querySelectorAll("button")).toHaveLength(0);
   expect([...sample.querySelectorAll("a")].map(a => a.getAttribute("href"))).toEqual([
-    `/${locale}/reports/samples/iq30`,
-    `/${locale}/reports/samples/iq40`,
+    `/${locale}/reports/samples/iq52`,
   ]);
 });

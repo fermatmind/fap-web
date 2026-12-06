@@ -15,7 +15,7 @@ import { normalizeDisplayLocale } from "@/lib/i18n/locales";
 import { assessmentDisplayPath, loadTraditionalAssessmentText } from "@/lib/tests/traditionalAssessmentDisplay";
 import { isCoreAssessmentSlug } from "@/lib/tests/coreAssessmentSlugs";
 import { getIqBankDisplayModel, getIqDefaultBankDisplayModel } from "@/lib/iq/bankDisplay";
-import { isIqScaleCode } from "@/lib/iq/constants";
+import { IQ_MIXED_52_BANK_ID, isIqScaleCode } from "@/lib/iq/constants";
 import { isMbtiScaleCode, normalizeMbtiFormCode, resolveMbtiFormMeta } from "@/lib/mbti/forms";
 import { isRiasecScaleCode, isRiasecSlug, normalizeRiasecFormCode, resolveRiasecFormMeta } from "@/lib/riasec/forms";
 import {
@@ -277,6 +277,7 @@ export default async function TakePage({
           formCode={jungForm?.form_code ?? iqBankModel?.formCode ?? mbtiFormCode ?? undefined}
           estimatedMinutes={mbtiFormMeta?.estimatedMinutes ?? test.time_minutes}
           questionCount={iqBankModel?.itemCount ?? mbtiFormMeta?.questionCount ?? test.questions_count}
+          retiredIqForm={Boolean(iqBankModel && iqBankModel.formCode !== IQ_MIXED_52_BANK_ID)}
         />
       )}
     </main>

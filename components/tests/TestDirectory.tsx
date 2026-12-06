@@ -84,8 +84,9 @@ const CORE_IDENTITIES = [
       en: "Nonverbal visual and matrix reasoning",
     },
     description: {
-      zh: "采用30道原创图形与矩阵推理题，考察本题组中的视觉关系辨识、规则发现与推理表现。结果提供答对题数、正确率及题组表现，帮助回顾解题过程；当前不换算标准智商或人口百分位。", "zh-TW": "採用30道原創圖形與矩陣推理題，考察本題組中的視覺關係辨識、規則發現與推理表現。結果提供答對題數、正確率及題組表現，幫助回顧解題過程；目前不換算標準智商或人口百分位。",
-      en: "Work through 30 original visual and matrix-reasoning items involving relationships and rules. Review correct-answer count, accuracy and item-group performance; the current exercise does not convert these results into standardized IQ scores or population percentiles.",
+      zh: "52 道综合推理题和任务，查看答对题数、正确率与各题型表现。",
+      "zh-TW": "52 道綜合推理題與任務，查看答對題數、答對率與各題型表現。",
+      en: "Try 52 mixed reasoning questions and tasks. Review correct-answer count, accuracy and performance by question type.",
     },
     purpose: { zh: "练习推理", "zh-TW": "練習推理", en: "Reasoning practice" },
     className: "iq",

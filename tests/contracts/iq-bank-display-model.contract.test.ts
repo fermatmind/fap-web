@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   IQ_BETA_50_BANK_ID,
   IQ_CANONICAL_SCALE_CODE,
-  IQ_MERGED_40_BANK_ID,
+  IQ_MIXED_52_BANK_ID,
   IQ_OWNER_ORIGINAL_30_BANK_ID,
   IQ_PUBLIC_SLUG,
 } from "@/lib/iq/constants";
@@ -15,7 +15,7 @@ import {
 } from "@/lib/iq/bankDisplay";
 
 describe("IQ bank display model", () => {
-  it("keeps owner_original_30 as the current available IQ form", () => {
+  it("keeps original 30 metadata for legacy sessions without making it the default", () => {
     const ownerOriginal30 = getIqBankDisplayModel(IQ_OWNER_ORIGINAL_30_BANK_ID);
 
     expect(ownerOriginal30).toMatchObject({
@@ -26,18 +26,18 @@ describe("IQ bank display model", () => {
       slug: IQ_PUBLIC_SLUG,
       availability: "available",
       itemCount: 30,
-      isDefault: true,
+      isDefault: false,
       isTakeEnabled: true,
       ctaState: "start",
     });
-    expect(getIqDefaultBankDisplayModel().key).toBe("owner_original_30");
+    expect(getIqDefaultBankDisplayModel().key).toBe("mixed_52");
     expect(isIqBankTakeEnabled(IQ_OWNER_ORIGINAL_30_BANK_ID)).toBe(true);
   });
 
   it("does not introduce a second IQ scale identity", () => {
-    expect(IQ_BANK_DISPLAY_MODELS).toHaveLength(3);
+    expect(IQ_BANK_DISPLAY_MODELS).toHaveLength(4);
     expect(new Set(IQ_BANK_DISPLAY_MODELS.map((model) => model.scaleCode))).toEqual(new Set([IQ_CANONICAL_SCALE_CODE]));
-    expect(IQ_BANK_DISPLAY_MODELS.map((model) => model.key)).toEqual(["owner_original_30", "merged_40", "beta_50"]);
+    expect(IQ_BANK_DISPLAY_MODELS.map((model) => model.key)).toEqual(["owner_original_30", "merged_40", "mixed_52", "beta_50"]);
   });
 
   it("keeps beta50 unavailable for result compatibility without exposing it on the landing chooser", () => {
@@ -58,23 +58,18 @@ describe("IQ bank display model", () => {
     expect(isIqBankTakeEnabled(IQ_BETA_50_BANK_ID)).toBe(false);
   });
 
-  it("builds both available landing choices with form-coded take links", () => {
+  it("offers the 52-question form as the only new-start link", () => {
     const choices = getIqBankLandingChoices({
       locale: "en",
       takeHref: "/en/tests/iq-test-intelligence-quotient-assessment/take",
     });
-    const ownerOriginal30 = choices[0];
 
-    expect(choices).toHaveLength(2);
-    expect(choices[1]).toMatchObject({
-      href: `/en/tests/iq-test-intelligence-quotient-assessment/take?form=${IQ_MERGED_40_BANK_ID}`,
-      ctaLabel: "Start 40-question form",
-      targetAction: "start_merged_40",
-    });
-    expect(ownerOriginal30).toMatchObject({
-      href: `/en/tests/iq-test-intelligence-quotient-assessment/take?form=${IQ_OWNER_ORIGINAL_30_BANK_ID}`,
-      ctaLabel: "Start current 30-item form",
-      targetAction: "start_owner_original_30",
+    expect(choices).toHaveLength(1);
+    expect(choices[0]).toMatchObject({
+      href: `/en/tests/iq-test-intelligence-quotient-assessment/take?form=${IQ_MIXED_52_BANK_ID}`,
+      itemCount: 52,
+      ctaLabel: "Start the free 52-question test",
+      targetAction: "start_mixed_52",
     });
   });
 
