@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { displayNavigationPath } from "@/lib/i18n/traditionalRoutes";
+import { getPublicIqEntry } from "@/lib/iq/publicEntry";
 import { getMbtiResultPortrait } from "@/lib/mbti/resultPortrait";
 import { assessmentLandingPaths, getLocalizedLanding } from "@/lib/tests/localized-landings";
 import type { LocalizedLandingKind, LocalizedLandingLocale, LocalizedLandingProfile } from "@/lib/tests/localized-landings/types";
@@ -13,13 +14,16 @@ import { newSampleLinks } from "@/lib/tests/extendedAssessmentLanding";
 import type { LandingFaq } from "@/lib/tests/mbtiLandingEditorial";
 import { loadTrioSamples, trioProfiles, trioRoutes, type TrioKind } from "@/lib/tests/trioLanding";
 import { MatrixExercise, TrioExplorer, TrioSample, TrioStart, TrioSticky, type Entry } from "./TrioLandingInteractions";
+import { getIqLandingGuide } from "@/lib/tests/iqLandingGuide";
+import { IqBasics, IqGuideDetails, IqGuideNav, IqResultExample } from "./IqLandingGuide";
+import { IqLandingReading, iqResultHeading } from "./IqLandingReading";
 import styles from "./trio-landing.module.css";
 
 const valueIcons = [ChartNoAxesColumn, GitCompareArrows, Map];
 const selectorRows = [
   ["big5","大五人格","探索五种连续倾向","90 题 · 约 11 分钟","想读懂习惯与性格差异"],
   ["enneagram","九型人格","对照行为背后的动机","105 题 · 约 12 分钟","想辨认关系和压力下的反应"],
-  ["iq","智商测试","观察本次图形或综合推理表现","30 题 · 约 20 分钟；另有 40 题","想体验矩阵、数字或文字推理"],
+  ["iq","智商测试","观察本次综合推理表现",`52 题 · ${getPublicIqEntry("zh").durationLabel}`,"想体验多种推理任务"],
 ] as const;
 const extendedRows = [
   ["jung","荣格十二原型","探索近期角色与动机","48 题 · 约 10 分钟","想比较在不同场合采用的角色"],
@@ -29,7 +33,7 @@ const extendedRows = [
 const comparisonAudience: Record<TrioKind, readonly [string, string]> = {
   big5: ["People exploring everyday personality traits", "想了解日常性格傾向的人"],
   enneagram: ["People reflecting on their recurring motives", "想了解自己常見動機的人"],
-  iq: ["People practicing visual or mixed reasoning", "想練習圖形或綜合推理的人"],
+  iq: ["People practicing mixed reasoning", "想練習綜合推理的人"],
   jung: ["People exploring the roles they take on", "想了解自己在不同情境中常扮演哪些角色的人"],
   disc: ["People reflecting on how they communicate and collaborate", "想了解自己溝通與合作習慣的人"],
   eq: ["People practicing emotional awareness and communication", "想練習情緒覺察與人際溝通的人"],
@@ -84,8 +88,16 @@ export async function TrioLanding(props: (LegacyProps | LocalizedProps) & {
     const audience = id in comparisonAudience ? comparisonAudience[id as TrioKind][locale === "en" ? 0 : 1] : option.scenarios[0][1];
     return [id, option.name, option.subheading, time, audience] as const;
   }) : null;
+  const iqLocale = locale ?? "zh";
+  const guide = kind === "iq" ? getIqLandingGuide(iqLocale) : null;
   const headings = sectionHeadings[kind];
-  const resultHeading = locale ? headings[locale === "en" ? 0 : 2] : "做完之后，可以看到什么？";
+  const resultHeading = kind === "iq" ? iqResultHeading[locale ?? "zh"]
+    : locale ? headings[locale === "en" ? 0 : 2] : "做完之后，可以看到什么？";
+  const resultIntro = <><h2 id="trio-results">{resultHeading}</h2><p className={styles.lead}>{profile.intro}</p></>;
+  const renderFaq = (items: LandingFaq[], expandedCount: number) =>
+    items.map(({q,a}, index) => <details key={q} open={index < expandedCount}>
+      <summary>{q}<span aria-hidden /></summary><p>{a}</p>
+    </details>);
   const scenarioHeading = locale ? headings[locale === "en" ? 1 : 3] : kind === "iq" ? "把结果变成下一次练习" : "把结果用在真实生活里";
 
   return <div className={styles.page} data-trio-landing={kind} data-landing-locale={locale} data-core-trio={optimized || undefined}>
@@ -116,9 +128,13 @@ export async function TrioLanding(props: (LegacyProps | LocalizedProps) & {
       </div>
     </header>
 
+    {guide && <IqGuideNav locale={iqLocale} />}
+
     <section className={`${styles.wrap} ${styles.section}`} id="how-it-works" aria-labelledby="trio-results">
-      <h2 id="trio-results">{resultHeading}</h2>
-      <p className={styles.lead}>{profile.intro}</p>
+      {guide ? <div className={styles.iqUseGrid}>
+        <div>{resultIntro}</div>
+        <IqResultExample locale={iqLocale} />
+      </div> : resultIntro}
       <div className={styles.valueGrid}>{profile.benefits.map(([heading, body, href, anchor],index) => {
         const Icon = valueIcons[index];
         return <article key={heading}><Icon size={24} aria-hidden/><h3>{heading}</h3><p>{body}</p>{href && <Link className={styles.detailLink} href={hrefFor(href)} prefetch={false}>{anchor ?? ui?.related ?? "打开相关内容"} <ArrowRight size={15} aria-hidden /></Link>}</article>;
@@ -127,6 +143,8 @@ export async function TrioLanding(props: (LegacyProps | LocalizedProps) & {
         {locale === "en" ? "Read the full sample interest report" : "閱讀完整興趣報告範例（簡體中文）"} <ArrowUpRight size={15} aria-hidden />
       </Link>}
     </section>
+
+    {guide && <IqBasics locale={iqLocale} />}
 
     <section className={styles.insight} id="trio-insight" aria-labelledby="trio-insight-heading">
       <div className={`${styles.wrap} ${styles.section} ${styles.insightGrid}`}>
@@ -153,6 +171,11 @@ export async function TrioLanding(props: (LegacyProps | LocalizedProps) & {
       })}</div>
     </section>
 
+    {guide && <>
+      <IqLandingReading locale={iqLocale} />
+      <IqGuideDetails locale={iqLocale} canStart={Boolean(primary?.href)} />
+    </>}
+
     <section className={styles.scenario} aria-labelledby="trio-scenario-heading">
       <div className={`${styles.wrap} ${styles.section}`}>
         <h2 id="trio-scenario-heading">{scenarioHeading}</h2>
@@ -174,8 +197,11 @@ export async function TrioLanding(props: (LegacyProps | LocalizedProps) & {
 
     {faq.length > 0 ? <section className={`${styles.wrap} ${styles.section} ${styles.faq}`} id="faq" aria-labelledby="trio-faq-heading">
       {kind === "jung" && <div id="assessment-faq" />}
-      <h2 id="trio-faq-heading">{ui?.faq ?? "常见问题"}</h2>
-      {faq.map(({q,a},index)=><details key={q} open={kind === "career" || index < 3}><summary>{q}<span aria-hidden /></summary><p>{a}</p></details>)}
+      <h2 id="trio-faq-heading">{guide?.faq[0] ?? ui?.faq ?? "常见问题"}</h2>
+      {guide ? <>
+        <div className={styles.iqFaqGroup}><h3>{guide.faq[1]}</h3>{renderFaq(faq.slice(0, 7), 3)}</div>
+        <div className={styles.iqFaqGroup}><h3>{guide.faq[2]}</h3>{renderFaq(faq.slice(7), 0)}</div>
+      </> : renderFaq(faq, kind === "career" ? faq.length : 3)}
     </section> : null}
 
     <section className={styles.science} id="trio-method" aria-labelledby="trio-method-heading">

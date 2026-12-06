@@ -83,6 +83,27 @@ describe("tests hub PR-UX-01 render contract", () => {
     expect(grid.querySelector(".catalog-core-riasec")).toBeNull();
   });
 
+  it.each([
+    ["zh", "90 题", "约 11 分钟", "约 30 分钟"],
+    ["en", "90 questions", "About 11 min", "About 30 minutes"],
+  ] as const)("shows current Big Five and IQ card facts in %s", async (locale, questions, big5Time, iqTime) => {
+    const content = await getTestsHubContent(locale);
+    const { container } = render(<TestsHubExperience locale={locale} content={content} />);
+    const big5 = container.querySelector("#core-tests .catalog-core-ocean");
+    const iq = container.querySelector("#core-tests .catalog-core-iq");
+
+    expect(big5).toHaveTextContent(questions);
+    expect(big5).toHaveTextContent(big5Time);
+    expect(big5).not.toHaveTextContent("120");
+    const big5Slug = "big-five-personality-test-ocean-model";
+    const big5Card = content.families.items.flatMap((group) => group.tests).find((card) => card.key === big5Slug);
+    const takeHref = `/${locale}/tests/${big5Slug}/take?form=big5_90`;
+    expect(big5Card?.href).toBe(takeHref);
+    expect(big5Card?.primaryActions).toEqual([{ href: takeHref, label: big5Card?.primaryLabel }]);
+    expect(big5?.querySelector("a")).toHaveAttribute("href", `/${locale}/tests/${big5Slug}`);
+    expect(iq).toHaveTextContent(iqTime);
+  });
+
   it("prioritizes MBTI, Big Five, and RIASEC while keeping clinical entries hidden", async () => {
     const content = await getTestsHubContent("zh");
 

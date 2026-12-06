@@ -1,5 +1,5 @@
 import { resolveCanonicalSlug, SCALE_CANONICAL_SLUG_MAP } from "@/lib/assessmentSlugMap";
-import { localizedPath, type Locale } from "@/lib/i18n/locales";
+import { localizedPath, type DisplayLocale, type Locale } from "@/lib/i18n/locales";
 
 export const BIG5_FORM_CODES = ["big5_120", "big5_90"] as const;
 export type Big5FormCode = (typeof BIG5_FORM_CODES)[number];
@@ -154,6 +154,15 @@ export function getBig5DurationSummary(locale: Locale, forms?: unknown): string 
   return listBig5FormMetas(forms)
     .map((form) => (locale === "zh" ? `${form.estimatedMinutes}分钟` : `${form.estimatedMinutes} min`))
     .join(" / ");
+}
+
+export function getBig5PublicCardLabels(locale: DisplayLocale) {
+  const { questionCount, estimatedMinutes } = resolveBig5FormMeta(undefined);
+  return {
+    en: { questionsLabel: `${questionCount} questions`, durationLabel: `About ${estimatedMinutes} min` },
+    zh: { questionsLabel: `${questionCount} 题`, durationLabel: `约 ${estimatedMinutes} 分钟` },
+    "zh-TW": { questionsLabel: `${questionCount} 題`, durationLabel: `約 ${estimatedMinutes} 分鐘` },
+  }[locale];
 }
 
 export function buildBig5TakeHref(slug: string, locale: Locale): string {

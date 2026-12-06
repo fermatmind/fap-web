@@ -40,7 +40,7 @@ function presentation(report: ReportResponse | null, result: ResultResponse | nu
 }
 
 function show(report: ReportResponse | null, locale: "zh" | "en" = "zh", result: ResultResponse | null = null, access: AttemptReportAccessView | null = null) {
-  return render(<IqResultShell locale={locale} reportData={report} resultData={result} accessView={access} />);
+  return render(<IqResultShell printMode locale={locale} reportData={report} resultData={result} accessView={access} />);
 }
 
 describe("IQ three-module result presentation", () => {
@@ -51,17 +51,16 @@ describe("IQ three-module result presentation", () => {
     expect(isIqReportResponse(fixture({ schema_version: "iq.report.v1", summary: null }))).toBe(false);
     expect(isIqReportResponse(fixture())).toBe(false);
   });
-  it("renders Taiwan result, chart accessibility and practice copy with unchanged counts", () => {
+  it("renders Taiwan result, chart accessibility and measured counts in the standard template", () => {
     render(<IqResultShell locale="zh" displayLocale="zh-TW" reportData={fixture()} resultData={null} accessView={null} />);
-    expect(screen.getByTestId("iq-correct-count")).toHaveTextContent("17/30");
     expect(screen.getByTestId("iq-accuracy")).toHaveTextContent("答對率56.7%");
-    expect(screen.getByTestId("iq-performance-vspr")).toHaveTextContent("視覺空間模式推理");
-    expect(screen.getByRole("img", { name: /邏輯與語文未測量/ })).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: "閱讀題本與方法說明" }))
+    expect(screen.getByTestId("iq-performance-vspr")).toHaveTextContent("圖形規律 · 8/14");
+    expect(screen.getByRole("img", { name: /參考分布示意/ })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "重新測驗" }))
       .toHaveAttribute("href", "/zh-TW/tests/iq-test-intelligence-quotient-assessment");
   });
 
-  it.each(["zh", "en"] as const)("renders the three approved modules in %s", (locale) => {
+  it.each(["zh", "en"] as const)("preserves the print modules in %s", (locale) => {
     show(fixture({ normative_reasoning: syntheticNorm() }), locale);
     expect(screen.getByTestId("iq-standard-score-module")).toBeInTheDocument();
     expect(screen.getByTestId("iq-result-overview")).toBeInTheDocument();
@@ -73,7 +72,7 @@ describe("IQ three-module result presentation", () => {
     expect(screen.getByTestId("iq-correct-count")).toHaveTextContent("17/30");
     expect(screen.getByTestId("iq-duration")).toHaveTextContent("03:12");
     expect(screen.getByTestId("iq-reference-population")).toHaveTextContent(locale === "zh" ? "合成测试参考样本" : "Synthetic reference sample");
-    expect(screen.getAllByRole("img")).toHaveLength(3);
+    expect(screen.getAllByRole("img")).toHaveLength(2);
     expect(screen.queryByTestId("iq-report-module")).not.toBeInTheDocument();
     expect(screen.queryByText(/¥1\.99|¥5|certified|IQ 估计值/i)).not.toBeInTheDocument();
   });

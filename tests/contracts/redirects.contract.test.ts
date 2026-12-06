@@ -75,6 +75,16 @@ describe("legacy redirect hygiene contract", () => {
     }
   });
 
+  it("redirects public 30- and 40-question IQ examples to the 52-question sample", async () => {
+    const redirects = await loadRedirects();
+    expect(redirects.filter(rule => rule.destination === "/:locale/reports/samples/iq52"))
+      .toEqual(["iq30", "iq40"].flatMap(sample => ["", "/report.pdf"].map(suffix => ({
+        source: `/:locale(en|zh|zh-TW)/reports/samples/${sample}${suffix}`,
+        destination: "/:locale/reports/samples/iq52",
+        permanent: true,
+      }))));
+  });
+
   it("keeps the available Career94 sample accessible from Traditional Chinese paths", async () => {
     const redirects = await loadRedirects();
     expect(redirects.filter((rule) => rule.source.startsWith("/zh-TW/") && rule.destination === "/zh/reports/samples/career94"))

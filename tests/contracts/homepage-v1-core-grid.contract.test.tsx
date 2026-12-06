@@ -164,7 +164,7 @@ const EXPECTED_ZH_CARDS = [
   {
     title: "智商测试",
     accessibleTitle: "IQ 智商测试",
-    copy: "想体验图形推理吗？完成30道原创视觉矩阵题，查看本次答对题数与正确率。 开始智商免费测试。",
+    copy: "完成 52 题综合推理和认知任务，查看本次答对题数与正确率。 开始智商免费测试。",
     detail: "当前IQ测试是费马原创30题视觉矩阵推理练习，帮助你了解本次作答表现；不替代专业智力评估。",
     href: "/zh/tests/iq-test-intelligence-quotient-assessment",
   },
@@ -214,6 +214,7 @@ describe("homepage v1 core grid contract", () => {
       expect(stars.querySelectorAll("span")).toHaveLength(count);
     });
     expect(cards[2]).toHaveTextContent(/94/);
+    expect(cards[3]).toHaveTextContent(locale === "zh" ? "约 30 分钟" : "About 30 minutes");
     expect(cards[6]).toHaveTextContent(/48 (?:questions|题)/);
     expect(cards[6]).not.toHaveTextContent(/64/);
     expect(within(fun).getAllByRole("heading", { level: 3 })).toHaveLength(9);
@@ -232,9 +233,11 @@ describe("homepage v1 core grid contract", () => {
     render(<HomePageExperience locale="en" copy={await getHomePageContent("en")} />);
     expect(screen.getAllByLabelText("Recommended: 5 out of 5 stars")).toHaveLength(4);
     expect(screen.queryByLabelText("推荐指数 5 星")).not.toBeInTheDocument();
-    const iqLink = screen.getByRole("link", { name: /Explore visual reasoning with 30 original matrix questions/ });
+    const iqLink = screen.getByRole("link", { name: /Try 52 mixed reasoning questions and related tasks/ });
     expect(iqLink).toHaveAttribute("href", "/en/tests/iq-test-intelligence-quotient-assessment");
-    expect(iqLink.closest("article")).not.toHaveTextContent("visual and numerical");
+    expect(iqLink).toHaveTextContent("52 questions");
+    expect(iqLink).toHaveTextContent("About 30 minutes");
+    expect(iqLink).not.toHaveTextContent("30 questions");
   });
 
   it("renders six core test cards without separate descriptions", async () => {

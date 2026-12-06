@@ -1,5 +1,5 @@
 import { DISC_LANDING_PATH } from "@/lib/questionnaires/discRoutes";
-import { isBig5Slug, resolveBig5FormMeta } from "@/lib/big5/forms";
+import { getBig5PublicCardLabels, isBig5Slug } from "@/lib/big5/forms";
 import { careerAssessmentEntry } from "@/lib/career/assessmentEntry";
 import { brandVisionCopy } from "@/lib/brand/visionCopy";
 import { GraduationCap, HeartHandshake, Microscope } from "lucide-react";
@@ -17,6 +17,7 @@ import type { HomePageContent } from "@/lib/marketing/homepageContent";
 import type { HubTestCardItem } from "@/lib/marketing/testsHubContent";
 import { extractTestSlugFromEntryHref, filterVisiblePublicTestEntries } from "@/lib/tests/publicTestEntryVisibility";
 import { IQ_PUBLIC_SLUG } from "@/lib/iq/constants";
+import { getPublicIqEntry } from "@/lib/iq/publicEntry";
 import { displayNavigationPath } from "@/lib/i18n/traditionalRoutes";
 import { cn } from "@/lib/utils";
 
@@ -526,6 +527,10 @@ function getCoreTestsSectionTitle(locale: DisplayLocale): string {
 
 function getCoreTestIntroCopy(locale: DisplayLocale, item: HomeCoreTestItem, title: string): { card: string; action: string } {
   const key = getCoreTestKey(item);
+  if (key === IQ_PUBLIC_SLUG) {
+    const { description, action } = getPublicIqEntry(locale);
+    return { card: description, action };
+  }
 
   if (locale === "zh-TW") {
     if (key.includes("mbti")) {
@@ -556,12 +561,6 @@ function getCoreTestIntroCopy(locale: DisplayLocale, item: HomeCoreTestItem, tit
       };
     }
 
-    if (key.includes("iq")) {
-      return {
-        card: "想體驗圖形推理嗎？完成30道原創視覺矩陣題，查看本次答對題數與正確率。",
-        action: "開始智商免費測驗。",
-      };
-    }
 
     if (key.includes("eq")) {
       return {
@@ -604,12 +603,6 @@ function getCoreTestIntroCopy(locale: DisplayLocale, item: HomeCoreTestItem, tit
       };
     }
 
-    if (key.includes("iq")) {
-      return {
-        card: "想体验图形推理吗？完成30道原创视觉矩阵题，查看本次答对题数与正确率。",
-        action: "开始智商免费测试。",
-      };
-    }
 
     if (key.includes("eq")) {
       return {
@@ -652,12 +645,6 @@ function getCoreTestIntroCopy(locale: DisplayLocale, item: HomeCoreTestItem, tit
     };
   }
 
-  if (key.includes("iq")) {
-    return {
-      card: "Explore visual reasoning with 30 original matrix questions. See your correct-answer count and accuracy.",
-      action: "Start the free IQ test.",
-    };
-  }
 
   if (key.includes("eq")) {
     return {
@@ -681,14 +668,9 @@ function TestFeatureCard({ locale, item, priority, index }: { locale: DisplayLoc
   const accessibleTitle = getCoreTestAccessibleTitle(locale, item);
   const intro = getCoreTestIntroCopy(locale, item, title);
   const key = getCoreTestKey(item);
-  const bigFiveForm = isBig5Slug(key) ? resolveBig5FormMeta(undefined) : null;
-  const metaItems = bigFiveForm
-    ? {
-      en: [`${bigFiveForm.questionCount} questions`, `About ${bigFiveForm.estimatedMinutes} min`],
-      zh: [`${bigFiveForm.questionCount} 题`, `约 ${bigFiveForm.estimatedMinutes} 分钟`],
-      "zh-TW": [`${bigFiveForm.questionCount} 題`, `約 ${bigFiveForm.estimatedMinutes} 分鐘`],
-    }[locale]
-    : getCoreMetaItems(item);
+  const entry = isBig5Slug(key) ? getBig5PublicCardLabels(locale)
+    : key === IQ_PUBLIC_SLUG ? getPublicIqEntry(locale) : null;
+  const metaItems = entry ? [entry.questionsLabel, entry.durationLabel] : getCoreMetaItems(item);
   const stars = key === "eq-test-emotional-intelligence-assessment" ? 3
     : key === "big-five-personality-test-ocean-model" || key === "enneagram-personality-test-nine-types" ? 4 : 5;
   void priority;

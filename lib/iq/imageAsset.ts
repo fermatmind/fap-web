@@ -27,7 +27,8 @@ export async function fetchIqImageBlob(src: string, signal: AbortSignal): Promis
     throw new Error("Invalid IQ image endpoint.");
   }
 
-  const href = sameOrigin ? url.href : buildApiUrl(`${url.pathname}${url.search}`);
+  const relativeEndpoint = src.startsWith("/") && !src.startsWith("//");
+  const href = sameOrigin && !relativeEndpoint ? url.href : buildApiUrl(`${url.pathname}${url.search}`);
   return runWithGuestTokenRetry({
     anonId: getOrCreateAnonId(),
     runner: async () => {

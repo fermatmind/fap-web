@@ -1,0 +1,228 @@
+.shell {
+  --iq-paper: #f6f5fc;
+  --iq-ink: #242040;
+  --iq-muted: #625d78;
+  --iq-line: #ded9f0;
+  --iq-accent: #5141be;
+  min-height: 68vh;
+  padding: clamp(1.25rem, 4vw, 3.5rem) 1rem clamp(2rem, 5vw, 4rem);
+  background: var(--iq-paper);
+  color: var(--iq-ink);
+}
+
+.frame {
+  width: min(100%, 48rem);
+  margin-inline: auto;
+}
+
+.header {
+  margin-bottom: clamp(1.25rem, 3vw, 2.25rem);
+}
+
+.header h1 {
+  margin: 0;
+  text-align: center;
+  font-size: clamp(1.8rem, 4vw, 2.65rem);
+  font-weight: 750;
+  line-height: 1.1;
+}
+
+.progressLine {
+  margin-top: 1.125rem;
+  font-size: .875rem;
+  color: var(--iq-muted);
+}
+
+.progressLine strong {
+  color: var(--iq-ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.progress {
+  display: block;
+  width: 100%;
+  height: .375rem;
+  margin-top: .625rem;
+  border: 0;
+  border-radius: 1rem;
+  overflow: hidden;
+  background: var(--iq-line);
+  color: var(--iq-accent);
+  accent-color: var(--iq-accent);
+}
+
+.progress::-webkit-progress-bar { background: var(--iq-line); }
+.progress::-webkit-progress-value { background: var(--iq-accent); }
+.progress::-moz-progress-bar { background: var(--iq-accent); }
+
+.question {
+  display: grid;
+  gap: .875rem;
+}
+
+.question h2 {
+  margin: 0;
+  text-align: center;
+  font-size: clamp(1.075rem, 2.4vw, 1.375rem);
+  font-weight: 650;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.textBoard {
+  display: grid;
+  gap: .5rem;
+}
+
+.textChoice {
+  display: flex;
+  min-height: 3.125rem;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  padding: .625rem 1rem;
+  border: 1px solid var(--iq-line);
+  border-radius: .5rem;
+  background: white;
+  color: var(--iq-ink);
+  font-weight: 550;
+  line-height: 1.45;
+  text-align: start;
+}
+
+.textChoice:hover:enabled,
+.textChoice[aria-checked='true'] {
+  border-color: var(--iq-accent);
+  background: #edebff;
+}
+
+.textChoice:focus-visible {
+  outline: 2px solid var(--iq-accent);
+  outline-offset: 2px;
+}
+
+.choiceLabel {
+  min-width: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.shortcut {
+  display: inline-grid;
+  min-width: 1.65rem;
+  height: 1.65rem;
+  flex: none;
+  place-items: center;
+  border: 1px solid var(--iq-line);
+  border-radius: .375rem;
+  background: var(--iq-paper);
+  color: var(--iq-muted);
+  font: inherit;
+  font-size: .8rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .5rem 1rem;
+  margin-top: 1.125rem;
+  padding-top: .75rem;
+  border-top: 1px solid var(--iq-line);
+}
+
+.destination {
+  flex-basis: 100%;
+  color: var(--iq-muted);
+  font-size: .8125rem;
+}
+
+@media (min-width: 640px) {
+  .destination {
+    order: 1;
+    flex-basis: auto;
+    margin-inline-start: auto;
+  }
+}
+
+.stem {
+  display: grid;
+  justify-items: center;
+  width: min(100%, 32rem);
+  margin: .125rem auto .375rem;
+}
+
+.stem :is(img, svg) {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: clamp(13rem, 44vw, 22rem);
+  object-fit: contain;
+}
+
+.stem svg {
+  width: 100%;
+}
+
+.visualBoard {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(.5rem, 1.4vw, .875rem);
+}
+
+.visualChoice {
+  position: relative;
+  display: grid;
+  min-width: 0;
+  align-items: center;
+  border: 1px solid var(--iq-line);
+  border-radius: .625rem;
+  background: white;
+}
+
+.visualChoice:hover,
+.visualChoice[data-selected='true'] {
+  border-color: var(--iq-accent);
+  background: #edebff;
+}
+
+.visualHitArea {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  border-radius: inherit;
+}
+
+.visualHitArea:focus-visible {
+  outline: 2px solid var(--iq-accent);
+  outline-offset: 2px;
+}
+
+.visualContent {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: clamp(5.25rem, 13vw, 8.5rem);
+  padding: clamp(.5rem, 1.8vw, 1rem);
+  padding-inline-end: clamp(1.5rem, 3vw, 2.25rem);
+  pointer-events: none;
+}
+
+.visualContent :is(img, svg) {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: clamp(4rem, 11vw, 7rem);
+  object-fit: contain;
+}
+
+.visualShortcut {
+  position: absolute;
+  inset-block-start: .375rem;
+  inset-inline-end: .375rem;
+  pointer-events: none;
+}

@@ -12,8 +12,8 @@ import type { ReportResponse, ResultResponse, RiasecPurchase } from "@/lib/api/v
 import type { DisplayLocale } from "@/lib/i18n/locales";
 import { Career94Checkout } from "@/app/(localized)/[locale]/career/assessment/Career94Purchase";
 import { isIqScaleCode } from "@/lib/iq/constants";
-import { IqResultEditorial, IqResultShare } from "@/components/result/iq/IqResultEditorial";
-import { ReasoningUnlockPreview, ReasoningUnlockSummary, type ReasoningPreview } from "./ReasoningUnlockPreview";
+import { IqStandardResult } from "@/components/result/iq/IqStandardResult";
+import { ReasoningUnlockPreview, type ReasoningPreview } from "./ReasoningUnlockPreview";
 import { DiscUnlockPreview, buildDiscDesignPreview, type DiscDesignPreview } from "./DiscUnlockPreview";
 import { TraitProfileUnlockPreview, buildEqProfile, type TraitProfilePreview } from "./TraitProfileUnlockPreview";
 import { ResultPreviewShare } from "./ResultPreviewShare";
@@ -177,7 +177,8 @@ export function MainstreamPaidResult({ data, purchase, locale, children, preview
   const summary = raw && typeof raw.summary === "object" && raw.summary ? raw.summary as Record<string, unknown> : {};
   const iqTotal = isIqScaleCode(scale) ? readNonNegativeInteger(summary.total) : null;
   const iqCorrect = iqTotal === null ? null : readNonNegativeInteger(summary.correct ?? summary.raw_score);
-  const liveReasoning = !preview && iqCorrect !== null && iqTotal !== null && iqTotal > 0 && iqCorrect <= iqTotal
+  const iqBlocked = summary.status === "blocked_unscored" || summary.technical_failure === true;
+  const liveReasoning = !preview && !iqBlocked && iqCorrect !== null && iqTotal !== null && iqTotal > 0 && iqCorrect <= iqTotal
     ? { correct: iqCorrect, total: iqTotal, referenceScore: null }
     : null;
   const metrics: Record<string, [string,string,string]> = {
@@ -200,7 +201,7 @@ export function MainstreamPaidResult({ data, purchase, locale, children, preview
   const liveReasoningPage = liveReasoning && (iqTotal === 30 || iqTotal === 40 || iqTotal === 52)
     ? { ...liveReasoning, total: iqTotal, referenceScore: modelReference !== null && modelReference >= 73 && modelReference <= 145 ? modelReference : null } as const
     : undefined;
-  const previewProfile = Boolean(liveReasoningPage) || Boolean(liveDiscProfile && discPreview) || Boolean(liveEq && traitProfile) || preview && Boolean(previewArtwork || discPreview || traitProfile || scale === "BIG5_OCEAN");
+  const previewProfile = (!preview && isIqScaleCode(scale)) || Boolean(liveDiscProfile && discPreview) || Boolean(liveEq && traitProfile) || preview && Boolean(previewArtwork || discPreview || traitProfile || scale === "BIG5_OCEAN");
   const scoreEntries = Object.entries(scores).filter(([, value]) => typeof value === "number" && Number.isFinite(value));
   const profileHeading = previewProfile ? profileHeadings[scale] : undefined;
   const axes = scoreEntries.filter(([key]) => key !== "TOTAL").map(([key, value]) => ({
@@ -222,26 +223,26 @@ export function MainstreamPaidResult({ data, purchase, locale, children, preview
       : t("本次得分最高的维度", "本次得分最高的維度", "Highest-scoring dimension in this attempt");
   const displayedScores = comparisonPreview && scale !== "DISC_BEHAVIOR" ? [...scoreEntries].sort((a, b) => Number(b[1]) - Number(a[1])) : scoreEntries;
   const detailKey = scale === "IQ_INTELLIGENCE_QUOTIENT" ? "IQ_RAVEN" : scale;
-  const lockedLayout = liveReasoning ? `${styles.page} ${styles.reasoningLive}` : styles.page;
-  const sampleKey = ({MBTI:"mbti",BIG5_OCEAN:"big5",ENNEAGRAM:"enneagram",IQ_RAVEN: iqTotal === 52 ? "iq52" : iqTotal === 40 ? "iq40" : "iq30",IQ_INTELLIGENCE_QUOTIENT: iqTotal === 52 ? "iq52" : iqTotal === 30 ? "iq30" : "iq40",EQ_60:"eq",JUNG_ARCHETYPES:"archetypes",JUNG_COGNITIVE_FUNCTIONS:"cognitive",DISC_BEHAVIOR:"disc"} as Record<string,string>)[scale];
+  const standardIq = !preview && isIqScaleCode(scale);
+  const sampleKey = ({MBTI:"mbti",BIG5_OCEAN:"big5",ENNEAGRAM:"enneagram",IQ_RAVEN:"iq52",IQ_INTELLIGENCE_QUOTIENT:"iq52",EQ_60:"eq",JUNG_ARCHETYPES:"archetypes",JUNG_COGNITIVE_FUNCTIONS:"cognitive",DISC_BEHAVIOR:"disc"} as Record<string,string>)[scale];
   const samplePath = preview && previewSampleHref ? previewSampleHref
     : `/${locale}/reports/samples/${sampleKey}${scale === "DISC_BEHAVIOR" && sampleResultId ? `?result=${encodeURIComponent(sampleResultId)}` : ""}`;
   const durationMs = readNonNegativeInteger(summary.duration_ms) ?? undefined;
-  return <><div className={paid ? (scale === "JUNG_ARCHETYPES" && locale === "zh" ? "w-full space-y-6" : "mx-auto max-w-6xl px-4 py-8") : lockedLayout} data-result-visible-root data-testid="mainstream-paid-result" ref={root}>
+  return <><div className={standardIq ? "w-full" : paid ? (scale === "JUNG_ARCHETYPES" && locale === "zh" ? "w-full space-y-6" : "mx-auto max-w-6xl px-4 py-8") : styles.page} data-result-visible-root data-testid="mainstream-paid-result" ref={root}>
     {paid ? <>{!preview && <SavePaidReport attemptId={purchase.attempt_id} locale={locale} />}{children}</> : <>
+      {standardIq && <IqStandardResult locale={locale} presentation={{
+        total: iqTotal, correct: liveReasoning?.correct ?? null, percentCorrect: liveReasoning ? liveReasoning.correct / liveReasoning.total * 100 : null,
+        standardScore: liveReasoningPage?.referenceScore ?? null,
+        scoreKind: liveReasoningPage?.referenceScore != null ? "beta_reference" : null,
+        referenceSource: null, dimensions: [], blocked: iqBlocked, durationMs,
+      }} />}
+      <div className={standardIq ? styles.page : "contents"}>
       <div className={styles.shell}>
       {offer && <div className={styles.mobilePurchaseBar}>
         <MobileReportPurchaseEntry offer={offer} locale={locale} onClick={() => observe("entry_clicked")} />
       </div>}
 
-      {liveEq?.low_confidence ? <aside role="status" className={styles.section}><h1>{t("本次暂不分类", "本次暫不分類", "No classification this time")}</h1><p>{t("这次作答的信息不足以支持稳定解读。建议在注意力充足时重新作答。", "這次作答的資訊不足以支援穩定解讀。建議在注意力充足時重新作答。", "These responses do not support a stable interpretation. Consider retaking when you have enough time and attention.")}</p></aside> : liveReasoningPage ? <>
-        <ReasoningUnlockSummary result={liveReasoningPage} locale={locale} durationMs={durationMs} live />
-        <div className="order-1 mt-6 grid w-full min-w-0 gap-6 rounded-2xl bg-[var(--fm-surface)] p-4 text-[var(--fm-text)] sm:p-6">
-          <IqResultShare locale={locale} total={liveReasoningPage.total} />
-          <IqResultEditorial locale={locale} accuracy={100 * liveReasoningPage.correct / liveReasoningPage.total}
-            referenceScore={liveReasoningPage.referenceScore} benchmark={liveReasoningPage.total === 40} />
-        </div>
-      </> : reasoning ? <ReasoningUnlockPreview result={reasoning} locale={locale} /> : liveReasoning ? <ReasoningUnlockSummary result={liveReasoning} locale={locale} durationMs={durationMs} live /> : disc ? <DiscUnlockPreview result={disc} locale={locale} /> : (preview || liveEq) && traitProfile ? <TraitProfileUnlockPreview profile={traitProfile} locale={locale} /> : <>
+      {liveEq?.low_confidence ? <aside role="status" className={styles.section}><h1>{t("本次暂不分类", "本次暫不分類", "No classification this time")}</h1><p>{t("这次作答的信息不足以支持稳定解读。建议在注意力充足时重新作答。", "這次作答的資訊不足以支援穩定解讀。建議在注意力充足時重新作答。", "These responses do not support a stable interpretation. Consider retaking when you have enough time and attention.")}</p></aside> : standardIq ? null : reasoning ? <ReasoningUnlockPreview result={reasoning} locale={locale} /> : disc ? <DiscUnlockPreview result={disc} locale={locale} /> : (preview || liveEq) && traitProfile ? <TraitProfileUnlockPreview profile={traitProfile} locale={locale} /> : <>
       <header className={comparisonPreview ? `${styles.hero} ${styles.traitResultHero}` : styles.hero}>
         {!bigFivePreview && <p className={styles.eyebrow}>{t(...name)}{comparisonPreview && t(" · 测评结果", " · 測驗結果", " · Assessment result")}</p>}
         {!previewProfile && <p className={styles.sectionLabel}>{t("你的测评结果", "你的測評結果", "YOUR ASSESSMENT RESULT")}</p>}
@@ -307,7 +308,7 @@ export function MainstreamPaidResult({ data, purchase, locale, children, preview
       {previewProfile && previewArtwork && !reasoning && !traitProfile && !bigFivePreview && <div className={styles.profileIllustration} aria-hidden="true">
         <Image src={previewArtwork} width={640} height={440} sizes="(max-width: 760px) 85vw, 640px" alt="" />
       </div>}
-      {previewProfile && !liveReasoningPage && <ResultPreviewChapters locale={locale} offerId="mainstream-purchase" showJobExamples={bigFivePreview || Boolean(reasoning || disc || traitProfile)} careerProfile={disc ? "disc" : traitProfile?.kind}
+      {previewProfile && !standardIq && <ResultPreviewChapters locale={locale} offerId="mainstream-purchase" showJobExamples={bigFivePreview || Boolean(reasoning || disc || traitProfile)} careerProfile={disc ? "disc" : traitProfile?.kind}
         showProgress={!reasoning} insightTitle={reasoning ? t("这对你意味着什么", "這對你意味著什麼", "What this means for you") : undefined} insights={
         bigFivePreview && uniqueTop && bigFiveGuides[uniqueTop.key]
           ? [t(...bigFiveGuides[uniqueTop.key]), t("回想一个类似倾向不明显的场景，看看改变它的是任务、环境还是身边的人。", "回想一個類似傾向不明顯的場景，看看改變它的是任務、環境還是身邊的人。", "Recall a situation where the tendency was less visible. What differed about the task, setting or people?")]
@@ -327,6 +328,7 @@ export function MainstreamPaidResult({ data, purchase, locale, children, preview
         {previewProfile && <p className={styles.scoreNote}><Link href={displayNavigationPath("/support/payment-refund", locale)}>{t("查看付款与退款说明", "查看付款與退款說明", "Payment and refund information")}</Link></p>}
         <Link className={styles.sampleLink} href={samplePath}>{t("查看完整示例报告", "查看完整示例報告", "View the complete sample report")} ↗</Link>
       </section>
+      </div>
       </div>
     </>}
   </div>{!paid && reasoning && <ReasoningUnlockExplore locale={locale} result={reasoning} samplePath={samplePath} />}</>;

@@ -340,6 +340,11 @@ const nextConfig = {
         permanent: true,
       },
       ...historicalTestExact301Redirects,
+      ...["iq30", "iq40"].flatMap(sample => ["", "/report.pdf"].map(suffix => ({
+        source: `/:locale(en|zh|zh-TW)/reports/samples/${sample}${suffix}`,
+        destination: "/:locale/reports/samples/iq52",
+        permanent: true,
+      }))),
       {
         source: `/:locale(en|zh|zh-TW)/tests/play/${entertainmentPlaySlug}/:path*`,
         destination: "/:locale/tests/explore/:slug/:path*",

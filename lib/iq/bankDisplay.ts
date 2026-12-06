@@ -72,8 +72,8 @@ export const IQ_BANK_DISPLAY_MODELS: readonly IqBankDisplayModel[] = [
       zh: "原创 30 题",
     },
     descriptions: {
-      en: "FermatMind owner-original 30-item IQ assessment form currently available for the public test flow.",
-      zh: "FermatMind 原创 30 题 IQ 测评表单，当前可用于公开测评流程。",
+      en: "FermatMind’s previous 30-item matrix-reasoning form.",
+      zh: "费马旧版 30 题矩阵推理题本。",
     },
   },
   {
