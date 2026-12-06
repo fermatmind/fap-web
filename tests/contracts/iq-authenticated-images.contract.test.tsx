@@ -68,9 +68,19 @@ describe("attempt-bound IQ image delivery", () => {
     expect(fetch).not.toHaveBeenCalled();
   });
 
-  it("supports the same-origin API proxy", async () => {
+  it("resolves a relative asset against the configured API origin", async () => {
     await fetchIqImageBlob(imageUrl(1).replace(origin, ""), new AbortController().signal);
-    expect(fetch).toHaveBeenCalledWith(expect.stringContaining(window.location.origin), expect.objectContaining({ headers: expect.objectContaining({ Authorization: `Bearer ${token}` }) }));
+    expect(fetch).toHaveBeenCalledWith(imageUrl(1), expect.objectContaining({
+      headers: expect.objectContaining({ Authorization: `Bearer ${token}` }),
+    }));
+  });
+
+  it("preserves an explicitly same-origin asset URL", async () => {
+    const sameOriginAsset = imageUrl(1).replace(origin, window.location.origin);
+    await fetchIqImageBlob(sameOriginAsset, new AbortController().signal);
+    expect(fetch).toHaveBeenCalledWith(sameOriginAsset, expect.objectContaining({
+      headers: expect.objectContaining({ Authorization: `Bearer ${token}` }),
+    }));
   });
 
   it("routes an absolute first-party asset through the configured same-origin proxy", async () => {
