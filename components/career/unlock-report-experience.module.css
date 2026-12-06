@@ -41,6 +41,39 @@
 .track i { display:block; height:100%; background:linear-gradient(90deg,#9154c9,#c8a3ee); border-radius:inherit; transition:width .3s; }
 .scoreNote { font-size:.75rem; color:#9e91b5; text-align:center; line-height:1.7; margin:.7rem 0; }
 .offer { max-width:38rem; margin:4rem auto 0; padding:2.2rem clamp(1.2rem,4vw,2.5rem) 1.8rem; border-radius:1.35rem; border:1px solid #a56fdd9c; background:radial-gradient(ellipse at top left,#722b8b32,transparent 70%),linear-gradient(140deg,#25183e,#1d1636 70%); box-shadow:0 0 65px #9b3cdb16; text-align:center; scroll-margin-top:5.5rem; }
+.iqUnlockScore {
+  max-width: 38rem;
+  margin: 0 auto;
+  padding: clamp(1.25rem, 4vw, 2rem);
+  border: 1px solid #bb93eb55;
+  border-radius: 1.35rem;
+  background: radial-gradient(ellipse at top, #7345ac35, transparent 65%), #201735;
+  text-align: center;
+  --fm-text: #ebdcff;
+}
+.iqUnlockScore h1 {
+  color: #d8b4ff;
+  font-size: clamp(1.05rem, 3vw, 1.3rem);
+  font-weight: 720;
+}
+.iqUnlockScore p:not(.iqUnlockScoreValue) {
+  max-width: 29rem;
+  margin: .75rem auto 0;
+  color: var(--muted);
+  font-size: .9rem;
+  line-height: 1.65;
+}
+.iqUnlockScoreValue {
+  margin: .55rem 0;
+  font-size: clamp(3rem, 12vw, 6rem);
+  line-height: 1;
+  font-weight: 780;
+  font-variant-numeric: tabular-nums;
+}
+.iqUnlockScore figure { margin-top: .65rem; }
+.iqUnlockScore figure svg { max-width: 22rem; }
+.iqUnlockScore + .offer { margin-top: clamp(1.35rem, 4vw, 2.5rem); }
+.iqUnlockScore .mobilePurchaseBar { margin: .85rem 0 0; }
 .offerIcon { display:grid; place-items:center; width:3rem; height:3rem; margin:0 auto 1.1rem; color:#dfbcff; border:1px solid #bb88ec4d; background:#8b40c61c; border-radius:1rem; }
 .offer .eyebrow { font-size:.68rem; }
 .offer h2 { margin:.7rem 0; font-size:clamp(1.5rem,4vw,2.1rem); line-height:1.4; font-weight:750; text-wrap:balance; }

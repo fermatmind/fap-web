@@ -1,4 +1,5 @@
 import { canonicalUrl } from "@/lib/site";
+import { IQ_PUBLIC_SLUG } from "@/lib/iq/constants";
 import { assessmentLandingKind, getLocalizedLanding } from "@/lib/tests/localized-landings";
 import { DeferredCookieBanner } from "@/components/legal/DeferredCookieBanner";
 import { MBTI_ENTRY_TEST_SLUG } from "@/lib/mbti/entryTracking";
@@ -18,11 +19,14 @@ type Props = {
   searchParams: Promise<Record<string, string | string[] | undefined>>;
 };
 
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
+export async function generateMetadata({ params, searchParams }: Props): Promise<Metadata> {
   const { slug } = await params;
   if (slug !== JUNG_TEST_SLUG && !isCoreAssessmentSlug(slug)) return { robots: NOINDEX_ROBOTS };
   if (slug === JUNG_TEST_SLUG || jungAssessmentForSlug(resolveCanonicalSlug(slug))) {
     return sourceMetadata({ params: Promise.resolve({ locale: "zh-TW", slug }) });
+  }
+  if (resolveCanonicalSlug(slug) === IQ_PUBLIC_SLUG) {
+    return sourceMetadata({ params: Promise.resolve({ locale: "zh-TW", slug }), searchParams });
   }
   const source = await sourceMetadata({ params: Promise.resolve({ locale: "zh", slug }) });
   const translate = await loadTraditionalAssessmentText();

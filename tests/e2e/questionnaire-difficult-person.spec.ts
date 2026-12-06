@@ -34,7 +34,7 @@ for (const locale of ["en", "zh"] as const) {
   test(`@release Interpersonal behaviours ${locale}: hub, keyboard,28actualratings with7reverse, seven means,84 full sections and retake`, async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 }); const leaks: string[] = [];
     page.on("request", r => { if (r.method() === "POST" && /FRICTION_/.test(r.postData() ?? "")) leaks.push(r.url()); });
-    await page.goto(`/${locale}/tests`); await page.getByTestId("cookie-banner-decline").click(); await page.locator("#more-tests").getByRole("link", { name: quiz.title[locale], exact: true }).click();
+    await page.goto(`/${locale}/tests`); await page.locator("#more-tests").getByRole("link", { name: quiz.title[locale], exact: true }).click();
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(quiz.title[locale]);
     await expect(page.locator("[data-explore-start]:visible").first()).toBeEnabled();
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${entry}`);

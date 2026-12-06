@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import type { DisplayLocale } from "@/lib/i18n/locales";
 import styles from "./IqFocusedTake.module.css";
 
-export function IqFocusedTake({ locale, total, current, answered, prompt, artwork, children, actions }: {
+export function IqFocusedTake({ locale, total, current, answered, prompt, artwork, children, actions, inline = false, editorial = false }: {
   locale: DisplayLocale;
   total: number;
   current: number;
@@ -11,28 +11,51 @@ export function IqFocusedTake({ locale, total, current, answered, prompt, artwor
   artwork: ReactNode;
   children: ReactNode;
   actions: ReactNode;
+  inline?: boolean;
+  editorial?: boolean;
 }) {
   const text = (zh: string, tw: string, en: string) => locale === "en" ? en : locale === "zh-TW" ? tw : zh;
   const saveNote = text("进度保存在此设备", "進度儲存在此裝置", "Progress is saved on this device");
-  return <section className={styles.shell} aria-labelledby="iq-take-title">
+  const simple = inline && editorial;
+  const Title = inline ? "h3" : "h1";
+  return <section className={styles.shell} data-inline={inline || undefined} data-editorial={editorial || undefined} aria-labelledby={simple ? "iq-take-prompt" : "iq-take-title"}>
     <div className={styles.frame}>
-      <header className={styles.header}>
-        <h1 id="iq-take-title">{text("智商测试", "智商測驗", "IQ Test")}</h1>
+      {!simple && <header className={styles.header}>
+        <Title id="iq-take-title">{text("智商测试", "智商測驗", "IQ Test")}</Title>
         <div className={styles.progressLine}>
           <strong aria-live="polite">{text(`第 ${current} 题 / 共 ${total} 题`, `第 ${current} 題 / 共 ${total} 題`, `Question ${current} / ${total}`)}</strong>
         </div>
         <progress className={styles.progress} value={answered} max={total}
           aria-label={text("已答题进度", "已答題進度", "Answered questions")} />
-      </header>
-      <article className={styles.question} data-testid="iq-take-question-panel" aria-labelledby="iq-take-prompt">
+      </header>}
+      <article key={editorial ? current : undefined} className={styles.question} data-testid="iq-take-question-panel" aria-labelledby="iq-take-prompt">
         <h2 id="iq-take-prompt">{prompt}</h2>
         {artwork}
         {children}
+        {simple && <p className={styles.inlineHint}>{text("选一个答案继续", "選一個答案繼續", "Choose an answer to continue")}</p>}
       </article>
-      <div className={styles.actions}>
+      {actions && <div className={styles.actions}>
         {actions}
         <span className={styles.destination}>{saveNote}</span>
-      </div>
+      </div>}
     </div>
   </section>;
+}
+
+export function IqInlineQuestionLoading({ locale = "zh" }: { locale?: DisplayLocale } = {}) {
+  return <div className={styles.shell} data-inline data-editorial role="status"
+    data-testid="iq-inline-question-loading">
+    <div className={styles.frame}>
+      <div className={styles.question}>
+        <p className={styles.loadingLabel}>{locale === "en" ? "Loading the question…" : locale === "zh-TW" ? "正在載入題目…" : "正在加载题目…"}</p>
+        <div className={`${styles.stem} ${styles.loadingMatrix}`} aria-hidden="true" />
+        <div className={styles.visualBoard} aria-hidden="true">
+          {Array.from({ length: 6 }, (_, index) => (
+            <div key={index} className={`${styles.visualChoice} ${styles.loadingChoice}`} />
+          ))}
+        </div>
+        <span className={styles.loadingHintSpace} aria-hidden="true" />
+      </div>
+    </div>
+  </div>;
 }

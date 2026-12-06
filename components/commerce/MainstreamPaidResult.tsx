@@ -12,6 +12,7 @@ import type { ReportResponse, ResultResponse, RiasecPurchase } from "@/lib/api/v
 import type { DisplayLocale } from "@/lib/i18n/locales";
 import { Career94Checkout } from "@/app/(localized)/[locale]/career/assessment/Career94Purchase";
 import { isIqScaleCode } from "@/lib/iq/constants";
+import { ScoreDistribution } from "@/components/result/iq/IqScoreDistribution";
 import { IqStandardResult } from "@/components/result/iq/IqStandardResult";
 import { ReasoningUnlockPreview, type ReasoningPreview } from "./ReasoningUnlockPreview";
 import { DiscUnlockPreview, buildDiscDesignPreview, type DiscDesignPreview } from "./DiscUnlockPreview";
@@ -228,8 +229,55 @@ export function MainstreamPaidResult({ data, purchase, locale, children, preview
   const samplePath = preview && previewSampleHref ? previewSampleHref
     : `/${locale}/reports/samples/${sampleKey}${scale === "DISC_BEHAVIOR" && sampleResultId ? `?result=${encodeURIComponent(sampleResultId)}` : ""}`;
   const durationMs = readNonNegativeInteger(summary.duration_ms) ?? undefined;
+  const showIqPurchaseFirst = process.env.NODE_ENV === "development" && standardIq && iqTotal === 52;
+  const iqReferenceScore = liveReasoningPage?.referenceScore ?? null;
+  const purchaseSection = (
+    <section id="mainstream-purchase" className={styles.offer} aria-labelledby="paid-report-heading">
+        <span className={styles.offerIcon}><LockKeyhole size={26}/></span>
+        <p className={styles.eyebrow}>{t("从结果线索，到日常应用", "從結果線索，到日常應用", "FROM RESULTS TO EVERYDAY LIFE")}</p>
+        <h2 id="paid-report-heading">{t(...name)} · {t("深度报告", "深度報告", "Full report")}</h2>
+        <p className={styles.offerIntro}>{t("不止看见分数，更理解它与你的生活有什么联系。", "不只看見分數，更理解它與你的生活有什麼聯繫。", "Go beyond the scores and explore what they mean in everyday life.")}</p>
+        <ul className={styles.benefits}>{(sections[scale === "IQ_INTELLIGENCE_QUOTIENT" ? "IQ_RAVEN" : scale] ?? []).map((copy,i)=><li key={i}>{i ? <BookOpen size={24}/> : <BarChart3 size={24}/>}<div><strong>{t(...copy)}</strong><p>{t(...benefitDetails[scale === "IQ_INTELLIGENCE_QUOTIENT" ? "IQ_RAVEN" : scale][i])}</p></div></li>)}</ul>
+        <div id={offer ? "unlock-payment-options" : undefined} tabIndex={offer ? -1 : undefined} className={styles.purchaseSlot}>
+        {preview ? <><p className={styles.scoreNote}>{t("本地样式预览 · 模拟分数 · 不创建订单", "本機樣式預覽 · 模擬分數 · 不建立訂單", "Local design preview · synthetic scores · no orders")}</p>{[t("微信支付 · ¥2.99", "微信支付 · ¥2.99", "WeChat Pay · ¥2.99"),t("支付宝 · ¥2.99", "支付寶 · ¥2.99", "Alipay · ¥2.99"),t("海外银行卡 · US$2.99", "海外銀行卡 · US$2.99", "International card · US$2.99")].map(label=><button key={label} disabled className="my-2">{label}</button>)}</> : existing ? <p role="status">{purchase.payment_state === "refunded" ? t("此订单已退款，付费报告访问已停止。", "此訂單已退款，付費報告存取已停止。", "This order was refunded. Access to the paid report has ended.") : t("此报告已有订单，可查看支付和退款进度。", "此報告已有訂單，可查看付款與退款進度。", "This report has an existing order. Check its payment or refund status.")}{" "}<Link className="underline" href={`/${locale}/pay/${["created", "pending"].includes(purchase.payment_state ?? "") ? "resume" : "wait"}?order_no=${encodeURIComponent(purchase.order_no!)}`}>{["created", "pending"].includes(purchase.payment_state ?? "") ? t("继续当前订单支付", "繼續支付原訂單", "Continue payment") : t("查看订单", "查看訂單", "View order")}</Link></p>
+          : purchase.offers.length ? <Career94Checkout locale={locale === "en" ? "en" : "zh"} displayLocale={locale} attemptId={purchase.attempt_id} offers={purchase.offers} onPaymentClick={offer ? () => observe("payment_clicked") : undefined} />
+            : <p role="status">{t("本次结果暂不提供购买，请稍后重试。", "本次結果暫不提供購買，請稍後重試。", "Purchasing is unavailable for this result. Please try again later.")}</p>}
+        </div>
+        {previewProfile && <p className={styles.scoreNote}><Link href={displayNavigationPath("/support/payment-refund", locale)}>{t("查看付款与退款说明", "查看付款與退款說明", "Payment and refund information")}</Link></p>}
+        <Link className={styles.sampleLink} href={samplePath}>{t("查看完整示例报告", "查看完整示例報告", "View the complete sample report")} ↗</Link>
+      </section>
+  );
+  const mobilePurchaseEntry = offer && <div className={styles.mobilePurchaseBar}>
+    <MobileReportPurchaseEntry offer={offer} locale={locale} onClick={() => observe("entry_clicked")} />
+  </div>;
   return <><div className={standardIq ? "w-full" : paid ? (scale === "JUNG_ARCHETYPES" && locale === "zh" ? "w-full space-y-6" : "mx-auto max-w-6xl px-4 py-8") : styles.page} data-result-visible-root data-testid="mainstream-paid-result" ref={root}>
-    {paid ? <>{!preview && <SavePaidReport attemptId={purchase.attempt_id} locale={locale} />}{children}</> : <>
+    {paid ? <>{!preview && <SavePaidReport attemptId={purchase.attempt_id} locale={locale} />}{children}</> : showIqPurchaseFirst ? (
+      <div className={styles.page} data-testid="iq52-unlock-first">
+        <div className={styles.shell}>
+          <section className={styles.iqUnlockScore} aria-labelledby="iq-unlock-score-heading" data-testid="iq52-score-card">
+            <h1 id="iq-unlock-score-heading">{iqReferenceScore !== null
+              ? t("你的 IQ 参考分", "你的 IQ 參考分", "Your IQ reference score")
+              : t("本次作答结果", "本次作答結果", "Your test result")}</h1>
+            {iqReferenceScore !== null ? <>
+              <p className={styles.iqUnlockScoreValue} data-testid="iq52-reference-score">{iqReferenceScore}</p>
+              <p>{t(
+                "这个分数由费马题本模型根据本次作答估算。曲线显示它在参考量尺上的位置，供自测参考。",
+                "這個分數由費馬題本模型依本次作答估算。曲線顯示它在參考量尺上的位置，供自我評估參考。",
+                "FermatMind’s model estimates this score from your answers. The curve shows its position on the reference scale for self-assessment.",
+              )}</p>
+              <ScoreDistribution score={iqReferenceScore} locale={locale === "en" ? "en" : "zh"} displayLocale={locale} showValue={false} showCaption={false} />
+            </> : <>
+              {liveReasoning && <p className={styles.iqUnlockScoreValue} data-testid="iq52-correct-count">{liveReasoning.correct} / {liveReasoning.total}</p>}
+              <p>{liveReasoning
+                ? t("以上是答对题数。本次结果未提供 IQ 参考分。", "以上是答對題數。本次結果未提供 IQ 參考分。", "This is the number of correct answers. An IQ reference score is unavailable for this attempt.")
+                : t("本次作答暂无可展示的参考分。", "本次作答暫無可顯示的參考分。", "A reference score is unavailable for this attempt.")}</p>
+            </>}
+            {mobilePurchaseEntry}
+          </section>
+          {purchaseSection}
+        </div>
+      </div>
+    ) : <>
       {standardIq && <IqStandardResult locale={locale} presentation={{
         total: iqTotal, correct: liveReasoning?.correct ?? null, percentCorrect: liveReasoning ? liveReasoning.correct / liveReasoning.total * 100 : null,
         standardScore: liveReasoningPage?.referenceScore ?? null,
@@ -238,9 +286,7 @@ export function MainstreamPaidResult({ data, purchase, locale, children, preview
       }} />}
       <div className={standardIq ? styles.page : "contents"}>
       <div className={styles.shell}>
-      {offer && <div className={styles.mobilePurchaseBar}>
-        <MobileReportPurchaseEntry offer={offer} locale={locale} onClick={() => observe("entry_clicked")} />
-      </div>}
+      {mobilePurchaseEntry}
 
       {liveEq?.low_confidence ? <aside role="status" className={styles.section}><h1>{t("本次暂不分类", "本次暫不分類", "No classification this time")}</h1><p>{t("这次作答的信息不足以支持稳定解读。建议在注意力充足时重新作答。", "這次作答的資訊不足以支援穩定解讀。建議在注意力充足時重新作答。", "These responses do not support a stable interpretation. Consider retaking when you have enough time and attention.")}</p></aside> : standardIq ? null : reasoning ? <ReasoningUnlockPreview result={reasoning} locale={locale} /> : disc ? <DiscUnlockPreview result={disc} locale={locale} /> : (preview || liveEq) && traitProfile ? <TraitProfileUnlockPreview profile={traitProfile} locale={locale} /> : <>
       <header className={comparisonPreview ? `${styles.hero} ${styles.traitResultHero}` : styles.hero}>
@@ -314,20 +360,7 @@ export function MainstreamPaidResult({ data, purchase, locale, children, preview
           ? [t(...bigFiveGuides[uniqueTop.key]), t("回想一个类似倾向不明显的场景，看看改变它的是任务、环境还是身边的人。", "回想一個類似傾向不明顯的場景，看看改變它的是任務、環境還是身邊的人。", "Recall a situation where the tendency was less visible. What differed about the task, setting or people?")]
           : (benefitDetails[detailKey] ?? []).map(copy => t(...copy))
       } />}
-      <section id="mainstream-purchase" className={styles.offer} aria-labelledby="paid-report-heading">
-        <span className={styles.offerIcon}><LockKeyhole size={26}/></span>
-        <p className={styles.eyebrow}>{t("从结果线索，到日常应用", "從結果線索，到日常應用", "FROM RESULTS TO EVERYDAY LIFE")}</p>
-        <h2 id="paid-report-heading">{t(...name)} · {t("深度报告", "深度報告", "Full report")}</h2>
-        <p className={styles.offerIntro}>{t("不止看见分数，更理解它与你的生活有什么联系。", "不只看見分數，更理解它與你的生活有什麼聯繫。", "Go beyond the scores and explore what they mean in everyday life.")}</p>
-        <ul className={styles.benefits}>{(sections[scale === "IQ_INTELLIGENCE_QUOTIENT" ? "IQ_RAVEN" : scale] ?? []).map((copy,i)=><li key={i}>{i ? <BookOpen size={24}/> : <BarChart3 size={24}/>}<div><strong>{t(...copy)}</strong><p>{t(...benefitDetails[scale === "IQ_INTELLIGENCE_QUOTIENT" ? "IQ_RAVEN" : scale][i])}</p></div></li>)}</ul>
-        <div id={offer ? "unlock-payment-options" : undefined} tabIndex={offer ? -1 : undefined} className={styles.purchaseSlot}>
-        {preview ? <><p className={styles.scoreNote}>{t("本地样式预览 · 模拟分数 · 不创建订单", "本機樣式預覽 · 模擬分數 · 不建立訂單", "Local design preview · synthetic scores · no orders")}</p>{[t("微信支付 · ¥2.99", "微信支付 · ¥2.99", "WeChat Pay · ¥2.99"),t("支付宝 · ¥2.99", "支付寶 · ¥2.99", "Alipay · ¥2.99"),t("海外银行卡 · US$2.99", "海外銀行卡 · US$2.99", "International card · US$2.99")].map(label=><button key={label} disabled className="my-2">{label}</button>)}</> : existing ? <p role="status">{purchase.payment_state === "refunded" ? t("此订单已退款，付费报告访问已停止。", "此訂單已退款，付費報告存取已停止。", "This order was refunded. Access to the paid report has ended.") : t("此报告已有订单，可查看支付和退款进度。", "此報告已有訂單，可查看付款與退款進度。", "This report has an existing order. Check its payment or refund status.")}{" "}<Link className="underline" href={`/${locale}/pay/${["created", "pending"].includes(purchase.payment_state ?? "") ? "resume" : "wait"}?order_no=${encodeURIComponent(purchase.order_no!)}`}>{["created", "pending"].includes(purchase.payment_state ?? "") ? t("继续当前订单支付", "繼續支付原訂單", "Continue payment") : t("查看订单", "查看訂單", "View order")}</Link></p>
-          : purchase.offers.length ? <Career94Checkout locale={locale === "en" ? "en" : "zh"} displayLocale={locale} attemptId={purchase.attempt_id} offers={purchase.offers} onPaymentClick={offer ? () => observe("payment_clicked") : undefined} />
-            : <p role="status">{t("本次结果暂不提供购买，请稍后重试。", "本次結果暫不提供購買，請稍後重試。", "Purchasing is unavailable for this result. Please try again later.")}</p>}
-        </div>
-        {previewProfile && <p className={styles.scoreNote}><Link href={displayNavigationPath("/support/payment-refund", locale)}>{t("查看付款与退款说明", "查看付款與退款說明", "Payment and refund information")}</Link></p>}
-        <Link className={styles.sampleLink} href={samplePath}>{t("查看完整示例报告", "查看完整示例報告", "View the complete sample report")} ↗</Link>
-      </section>
+      {purchaseSection}
       </div>
       </div>
     </>}

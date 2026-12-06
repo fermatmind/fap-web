@@ -1,4 +1,5 @@
 import Link from "next/link";
+import type { ReactNode } from "react";
 import type { DisplayLocale } from "@/lib/i18n/locales";
 import { getIqLandingGuide, iqGuideSources, iqSocieties } from "@/lib/tests/iqLandingGuide";
 import styles from "./trio-landing.module.css";
@@ -49,14 +50,16 @@ const curveBars = Array.from({ length: 61 }, (_, index) => {
   return Math.max(1, 100 * Math.exp(-z * z / 2));
 });
 
-export function IqGuideDetails({ locale, canStart }: { locale: DisplayLocale; canStart: boolean }) {
+export function IqGuideDetails({ locale, canStart, referenceScale, assessmentComparison }: {
+  locale: DisplayLocale; canStart: boolean; referenceScale?: ReactNode; assessmentComparison?: ReactNode;
+}) {
   const { scoring, age, mensa, process, accuracy } = getIqLandingGuide(locale);
   return <>
     <section className={styles.insight} id="iq-scoring" aria-labelledby="iq-scoring-heading">
       <div className={`${styles.wrap} ${styles.section}`}>
         <h2 id="iq-scoring-heading">{scoring.title}</h2>
         <p className={styles.lead}>{scoring.intro}</p>
-        <figure className={styles.iqCurve}>
+        {referenceScale ?? <figure className={styles.iqCurve}>
           <figcaption>{scoring.figure}</figcaption>
           <div className={styles.iqCurveBars} aria-hidden="true">
             {curveBars.map((height, index) => <span key={index} style={{ height: `${height}%` }} data-inner-band={index >= 20 && index <= 40 || undefined} />)}
@@ -64,7 +67,7 @@ export function IqGuideDetails({ locale, canStart }: { locale: DisplayLocale; ca
           <div className={styles.iqCurveTicks} aria-hidden="true">
             {[55, 70, 85, 100, 115, 130, 145].map(tick => <span key={tick}>{tick}</span>)}
           </div>
-        </figure>
+        </figure>}
         <p className={styles.lead}>{scoring.example}</p>
         <a className={styles.detailLink} href={iqGuideSources.scale}>{scoring.source}</a>
       </div>
@@ -88,14 +91,14 @@ export function IqGuideDetails({ locale, canStart }: { locale: DisplayLocale; ca
         </li>)}</ul>
         <p className={styles.lead}>{mensa.note}</p>
         <h3 className={styles.iqComparisonHeading} id="iq-assessment-comparison">{mensa.comparison}</h3>
-        <div className={styles.tableWrap} role="region" tabIndex={0} aria-labelledby="iq-assessment-comparison">
+        {assessmentComparison ?? <div className={styles.tableWrap} role="region" tabIndex={0} aria-labelledby="iq-assessment-comparison">
           <table>
             <thead><tr>{mensa.columns.map(column => <th key={column} scope="col">{column}</th>)}</tr></thead>
             <tbody>{mensa.rows.map(([name, purpose, result]) => <tr key={name}>
               <th scope="row">{name}</th><td>{purpose}</td><td>{result}</td>
             </tr>)}</tbody>
           </table>
-        </div>
+        </div>}
       </div>
     </section>
 

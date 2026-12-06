@@ -6,7 +6,7 @@ import { AnalyticsPageViewTracker } from "@/hooks/useAnalytics";
 import { Providers } from "@/app/providers";
 
 const hoisted = vi.hoisted(() => ({
-  pathname: "/zh/tests/mbti-personality-test-16-personality-types",
+  pathname: "/zh",
   initAnalytics: vi.fn(),
   trackLandingPageView: vi.fn(),
   trackEvent: vi.fn(),
@@ -35,7 +35,7 @@ vi.mock("@/lib/tracking/vibeCafe", () => ({
 
 afterEach(() => {
   window.localStorage.clear();
-  hoisted.pathname = "/zh/tests/mbti-personality-test-16-personality-types";
+  hoisted.pathname = "/zh";
   hoisted.initAnalytics.mockReset();
   hoisted.trackLandingPageView.mockReset();
   hoisted.trackEvent.mockReset();
@@ -76,21 +76,6 @@ describe("analytics consent page view replay contract", () => {
     expect(hoisted.initAnalytics).toHaveBeenCalledTimes(3);
   });
 
-  it("reserves the measured assessment banner space and releases it after a choice", async () => {
-    const box = vi.spyOn(HTMLElement.prototype, "getBoundingClientRect")
-      .mockReturnValue(new DOMRect(25, window.innerHeight - 154, 340, 142));
-    const property = "--fm-assessment-cookie-clearance";
-    try {
-      render(<LocaleProvider locale="zh"><CookieBanner /></LocaleProvider>);
-      const root = document.documentElement;
-      expect(root.style.getPropertyValue(property)).toBe("162px");
-      fireEvent.click(screen.getByTestId("cookie-banner-decline"));
-      await waitFor(() => expect(root.style.getPropertyValue(property)).toBe(""));
-    } finally {
-      box.mockRestore();
-    }
-  });
-
   it("does not replay page view after denied consent", async () => {
     const cookie = vi.spyOn(document, "cookie", "set");
     vi.spyOn(document, "cookie", "get").mockReturnValue("fm_uv_consent=1");
@@ -116,7 +101,7 @@ describe("analytics consent page view replay contract", () => {
   });
 });
 
-it("emits the direct Taiwan MBTI page view only after the localized consent choice", async () => {
+it("does not collect on a direct Taiwan test visit without a homepage choice", () => {
   hoisted.pathname = "/zh-TW/tests/mbti-personality-test-16-personality-types";
   render(
     <LocaleProvider locale="zh">
@@ -125,8 +110,7 @@ it("emits the direct Taiwan MBTI page view only after the localized consent choi
     </LocaleProvider>,
   );
 
+  expect(screen.queryByRole("button", { name: "同意分析 Cookie" })).not.toBeInTheDocument();
   expect(hoisted.trackLandingPageView).not.toHaveBeenCalled();
-  fireEvent.click(await screen.findByRole("button", { name: "同意分析 Cookie" }));
-  await waitFor(() => expect(hoisted.trackLandingPageView).toHaveBeenCalledTimes(1));
-  expect(hoisted.trackLandingPageView).toHaveBeenCalledWith({ landing_path: hoisted.pathname });
+  expect(window.localStorage.getItem("fm_consent_v1")).toBeNull();
 });

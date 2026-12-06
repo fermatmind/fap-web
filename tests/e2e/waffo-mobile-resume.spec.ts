@@ -153,13 +153,6 @@ async function routePayment(context: BrowserContext, state: State, originalBrows
   });
 }
 
-async function deny(page: Page) {
-  const banner = page.getByTestId("cookie-banner-decline");
-  await expect(banner).toBeVisible();
-  await banner.click();
-  await expect(banner).toBeHidden();
-}
-
 function buy(page: Page, provider: Provider) {
   return page.getByRole("button", { name: provider === "waffo" ? "微信支付 · ¥2.99" : "支付宝 · ¥2.99" });
 }
@@ -214,14 +207,7 @@ for (const provider of ["waffo", "alipay"] as const) {
     await expect(page).toHaveURL(origin + resultPath, { timeout: 15000 });
     await expect(guide).toBeHidden();
     await page.addStyleTag({ content: "nextjs-portal { display: none !important; }" });
-    for (const id of ["cookie-banner-accept", "cookie-banner-decline"]) {
-      const hit = await page.getByTestId(id).evaluate(el => {
-        const box = el.getBoundingClientRect();
-        return el.contains(document.elementFromPoint(box.x + box.width / 2, box.y + box.height / 2));
-      });
-      expect(hit).toBe(true);
-    }
-    await deny(page);
+    await expect(page.getByTestId("cookie-banner-decline")).toHaveCount(0);
 
     const outside = await browser.newContext({ ...device, userAgent: userAgents.safari });
     expect((await outside.storageState()).origins).toEqual([]);
@@ -269,7 +255,7 @@ for (const [environment, agent] of [["android", userAgents.android], ["safari", 
       await buy(page, "waffo").scrollIntoViewIfNeeded();
       await page.screenshot({ path: process.env.WAFFO_EVIDENCE_DIR + "/移动支付选项-390x844.png" });
     }
-    await deny(page);
+    await expect(page.getByTestId("cookie-banner-decline")).toHaveCount(0);
     await buy(page, "waffo").click();
     await expectUnlocked(page, state);
     await expect(page.getByRole("dialog")).toHaveCount(0);
@@ -422,7 +408,7 @@ for (const [scale, provider] of [
     await expect(result.getByText(/接收收据的邮箱/)).toBeVisible();
     await expect(page.getByRole("dialog")).toHaveCount(0);
     expect(state.created).toBe(0);
-    await deny(page);
+    await expect(page.getByTestId("cookie-banner-decline")).toHaveCount(0);
     if (scale === "BIG5_OCEAN" && provider === "alipay" && process.env.WAFFO_EVIDENCE_DIR) {
       await page.addStyleTag({ content: "nextjs-portal { display: none !important; }" });
       await result.getByText(/接收收据的邮箱/).scrollIntoViewIfNeeded();

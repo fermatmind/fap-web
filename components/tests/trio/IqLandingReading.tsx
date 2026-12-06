@@ -1,4 +1,5 @@
 import Image from "next/image";
+import type { ReactNode } from "react";
 import Link from "next/link";
 import {
   globalHistoryAtlasPath,
@@ -99,13 +100,20 @@ const figures = [
   { id: "rene-descartes", traditionalName: "勒內·笛卡兒" },
 ] as const;
 
-export function IqLandingReading({ locale }: { locale: DisplayLocale }) {
+export function IqLandingReading({ locale, scoreIntro, scoreExplanations, historyIntro, historyNarrative }: {
+  locale: DisplayLocale;
+  scoreIntro?: ReactNode;
+  scoreExplanations?: Readonly<Record<string, string>>;
+  historyIntro?: ReactNode;
+  historyNarrative?: ReactNode;
+}) {
   const score = scoreNotes[locale];
   const history = historyNotes[locale];
 
   return <>
     <section className={styles.insight} id="iq-score-ranges" aria-labelledby="iq-score-ranges-heading">
       <div className={`${styles.wrap} ${styles.section}`}>
+        {scoreIntro}
         <h2 id="iq-score-ranges-heading">{score.title}</h2>
         <p className={styles.lead}>{score.intro}</p>
         <p className={styles.lead}>{score.limit}</p>
@@ -113,15 +121,16 @@ export function IqLandingReading({ locale }: { locale: DisplayLocale }) {
           {score.ranges.map(([range, meaning], index) => <div key={range} data-central-band={index === 3 || undefined}>
             <dt>{range}</dt>
             <dd className={styles.iqBandShare}>{scoreShares[index]}</dd>
-            <dd className={styles.iqBandMeaning}>{meaning}</dd>
+            <dd className={styles.iqBandMeaning}>{scoreExplanations?.[range] ?? meaning}</dd>
           </div>)}
         </dl>
         <a className={styles.detailLink} href={iqGuideSources.scale}>{score.source}</a>
       </div>
     </section>
-    <section className={`${styles.wrap} ${styles.section}`} id="iq-historical-estimates" aria-labelledby="iq-historical-estimates-heading">
+    <section className={`${styles.wrap} ${styles.section}`} id="iq-historical-estimates" aria-labelledby="iq-historical-estimates-heading" data-paired-estimates={Boolean(historyNarrative) || undefined}>
+      {historyIntro}
       <h2 id="iq-historical-estimates-heading">{history.title}</h2>
-      <p className={styles.lead}>{history.intro}</p>
+      {historyNarrative ?? <p className={styles.lead}>{history.intro}</p>}
       <div className={styles.iqFigureGrid}>
         {figures.map(({ id, traditionalName }) => {
           const person = findHistoryPerson(id);
@@ -130,15 +139,18 @@ export function IqLandingReading({ locale }: { locale: DisplayLocale }) {
           const name = locale === "zh-TW" ? traditionalName : person.name[locale];
           const headingId = `iq-history-${id}`;
           return <article key={id} className={styles.iqFigureCard}>
-            <Link href={globalHistoryResultPath(locale, id)} prefetch={false} aria-labelledby={headingId}>
+            <Link href={globalHistoryResultPath(locale, id)} prefetch={false} aria-labelledby={headingId} aria-describedby={historyNarrative ? `${headingId}-estimate` : undefined}>
               <div className={styles.iqFigurePortrait}>
                 <Image src={globalHistoryPortraitPath(id)} alt="" width={96} height={96} sizes="(max-width: 740px) 72px, 96px" />
               </div>
               <h3 id={headingId}>{name}</h3>
-              <dl className={styles.iqEstimateRows}>
+              {historyNarrative ? <p id={`${headingId}-estimate`} data-estimate-pair>
+                <strong>{estimate.childhood_corrected}～{estimate.youth_corrected}</strong>
+                <span>{locale === "en" ? "Cox’s two corrected estimates" : locale === "zh-TW" ? "考克斯兩階段修正估值" : "考克斯两阶段修正估值"}</span>
+              </p> : <dl className={styles.iqEstimateRows}>
                 <div><dt>{history.early}</dt><dd>{estimate.childhood_corrected}</dd></div>
                 <div><dt>{history.later}</dt><dd>{estimate.youth_corrected}</dd></div>
-              </dl>
+              </dl>}
             </Link>
           </article>;
         })}

@@ -5,7 +5,7 @@ import type { ReadonlyURLSearchParams } from "next/navigation";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import takeStyles from "@/components/quiz/AssessmentTake.module.css";
 import { QuizTakeHeaderV2 } from "@/components/quiz/QuizTakeHeaderV2";
-import { IqFocusedTake } from "@/components/quiz/iq/IqFocusedTake";
+import { IqFocusedTake, IqInlineQuestionLoading } from "@/components/quiz/iq/IqFocusedTake";
 import { IqMemoryOptions } from "@/components/quiz/iq/IqMemoryOptions";
 import { IqProfileDialog } from "@/components/quiz/iq/IqProfileDialog";
 import type { IqProfile } from "@/lib/iq/profile";
@@ -52,7 +52,7 @@ import {
   startIqAttempt,
   submitIqAttempt,
 } from "@/lib/iq/api";
-import { IQ_CANONICAL_SCALE_CODE, IQ_MERGED_40_BANK_ID, IQ_MIXED_52_BANK_ID, isIqCurrentQuestionForm } from "@/lib/iq/constants";
+import { IQ_CANONICAL_SCALE_CODE, IQ_MERGED_40_BANK_ID, IQ_MIXED_52_BANK_ID, isIqCurrentQuestionForm, isIqScaleCode } from "@/lib/iq/constants";
 import { buildIqSubmitAnswers, type IqTakeQuestion, normalizeIqQuestionsForTake } from "@/lib/iq/take";
 import { normalizeQuizQuestions } from "@/lib/quiz/normalizeQuestions";
 import { QuizStoreProvider, useQuizStore } from "@/lib/quiz/store";
@@ -376,6 +376,8 @@ export default function QuizTakeClient({
   estimatedMinutes,
   questionCount,
   retiredIqForm = false,
+  inlineContinueHref,
+  inlineEditorial = false,
 }: {
   slug: string;
   testTitle: string;
@@ -384,6 +386,8 @@ export default function QuizTakeClient({
   estimatedMinutes?: number;
   questionCount?: number;
   retiredIqForm?: boolean;
+  inlineContinueHref?: string;
+  inlineEditorial?: boolean;
 }) {
   const [questions, setQuestions] = useState<TakeQuestion[]>([]);
   const anonId = useMemo(() => getOrCreateAnonId(), []);
@@ -412,6 +416,8 @@ export default function QuizTakeClient({
           estimatedMinutes={estimatedMinutes}
           questionCount={questionCount}
           retiredIqForm={retiredIqForm}
+          inlineContinueHref={inlineContinueHref}
+          inlineEditorial={inlineEditorial}
           anonId={anonId}
           questions={questions}
           setQuestions={setQuestions}
@@ -429,6 +435,8 @@ function QuizTakeInner({
   estimatedMinutes,
   questionCount,
   retiredIqForm,
+  inlineContinueHref,
+  inlineEditorial,
   anonId,
   questions,
   setQuestions,
@@ -440,6 +448,8 @@ function QuizTakeInner({
   estimatedMinutes?: number;
   questionCount?: number;
   retiredIqForm: boolean;
+  inlineContinueHref?: string;
+  inlineEditorial: boolean;
   anonId: string;
   questions: TakeQuestion[];
   setQuestions: Dispatch<SetStateAction<TakeQuestion[]>>;
@@ -457,6 +467,9 @@ function QuizTakeInner({
     [scaleCode, searchParams]
   );
   const forceNewAttemptRequested = searchParams.get("force_new_attempt") === "1";
+  const editorialTake = inlineEditorial || (
+    process.env.NODE_ENV === "development" && isIqScaleCode(scaleCode) && searchParams.get("skin") === "iq-an"
+  );
   const browserQuery = searchParams.toString();
 
   const currentIndex = useQuizStore((store) => store.state.currentIndex);
@@ -540,14 +553,16 @@ function QuizTakeInner({
     isOwnerOriginalIq && typeof questionCount === "number" && questionCount > 0 ? questionCount : null
   );
   const matchesSavedAttempt = useMemo(() => {
-    if (!attemptId || savedScaleCode !== testKpiMetadata.scaleCode) {
+    const sameScale = savedScaleCode === testKpiMetadata.scaleCode
+      || (isIqScale && isCanonicalIqScaleCode(savedScaleCode));
+    if (!attemptId || !sameScale) {
       return false;
     }
     if (!testKpiMetadata.formCode) {
       return true;
     }
     return savedFormCode === testKpiMetadata.formCode;
-  }, [attemptId, savedFormCode, savedScaleCode, testKpiMetadata.formCode, testKpiMetadata.scaleCode]);
+  }, [attemptId, isIqScale, savedFormCode, savedScaleCode, testKpiMetadata.formCode, testKpiMetadata.scaleCode]);
   const ownerCurrentQuestionLoaded = isOwnerOriginalIq && Boolean(questions[currentIndex]);
 
   useEffect(() => {
@@ -720,10 +735,11 @@ function QuizTakeInner({
   useEffect(() => {
     const activeAttemptId = ownerDeliveryAttemptIdRef.current;
     const count = ownerDeliveryQuestionCount ?? questionCount ?? 0;
-    if (!isOwnerOriginalIq || !ownerCurrentQuestionLoaded || !activeAttemptId || currentIndex + 1 >= count) return;
+    if (!isOwnerOriginalIq || !ownerCurrentQuestionLoaded || !activeAttemptId || currentIndex + 1 >= count
+      || (inlineContinueHref && currentIndex >= 3)) return;
     // Only the next question is requested ahead; failed preloads are retried when navigating.
     void prepareOwnerQuestion(activeAttemptId, currentIndex + 1).catch(() => undefined);
-  }, [currentIndex, isOwnerOriginalIq, ownerCurrentQuestionLoaded, ownerDeliveryQuestionCount, prepareOwnerQuestion, questionCount]);
+  }, [currentIndex, inlineContinueHref, isOwnerOriginalIq, ownerCurrentQuestionLoaded, ownerDeliveryQuestionCount, prepareOwnerQuestion, questionCount]);
 
   useEffect(() => {
     let active = true;
@@ -1568,14 +1584,14 @@ function QuizTakeInner({
 
   const handleSubmitWithOverlay = async (pendingSelection?: LastSelectionContext, profile?: IqProfile) => {
     if (submitOverlayVisible || submitting) return;
-    if (isMixed52Iq && !profile) {
+    if (isMixed52Iq && !profile && process.env.NODE_ENV !== "development") {
       profilePendingSelection.current = pendingSelection;
       iqFinishedAt.current ??= Date.now();
       setProfileOpen(true);
       return;
     }
-    if (profile) {
-      profileRef.current = profile;
+    if (isMixed52Iq) {
+      profileRef.current = profile ?? {};
       setProfileOpen(false);
     }
     const runId = takeFlowRef.current.beginRun();
@@ -1627,8 +1643,8 @@ function QuizTakeInner({
         });
     },
     onLast: handleSubmitWithOverlay,
-    confirmDelayMs: 200,
-    enterDurationMs: 280,
+    confirmDelayMs: inlineEditorial ? 360 : 200,
+    enterDurationMs: editorialTake ? 270 : 280,
     lockDuringTransition: isMbtiScaleCode(normalizedScaleCode) || isIqScale,
   });
   const iqTransitioning = isTransitioning || ownerNavigationPending;
@@ -1637,7 +1653,15 @@ function QuizTakeInner({
     cancelAutoAdvanceRef.current = cancelPending;
   }, [cancelPending]);
 
+  const inlineHandoff = isMixed52Iq && inlineContinueHref && draftReady && matchesSavedAttempt && currentIndex >= 3;
+  useEffect(() => {
+    if (inlineHandoff && inlineContinueHref) router.push(inlineContinueHref);
+  }, [inlineHandoff, inlineContinueHref, router]);
+
+  if (inlineHandoff) return <p className="p-5" role="status">{displayLocale === "en" ? "Opening the dedicated test view…" : assessmentChineseCopy(displayLocale, "正在进入专注答题页…", "正在開啟專心作答畫面…")}</p>;
+
   if (questionsLoading || (isOwnerOriginalIq && !question && !loadError)) {
+    if (inlineEditorial && inlineContinueHref) return <IqInlineQuestionLoading locale={displayLocale} />;
     return (
       <QuizShell>
         <div
@@ -1746,7 +1770,7 @@ function QuizTakeInner({
     onSubmit={(profile) => void handleSubmitWithOverlay(profilePendingSelection.current, profile)} />;
   const renderIqOptions = () => {
     const options = <IqOptionBoard questionId={question.id} options={questionOptions}
-      showTextOptions={isMergedIq} focused={isMixed52Iq} value={selectedOptionId}
+      showTextOptions={isMergedIq} focused={isMixed52Iq} lettered={editorialTake} value={selectedOptionId}
       locale={displayLocale === "zh-TW" ? "zh-TW" : locale}
       noOptionsLabel={dict.quiz.immersive.noOptions}
       disabled={iqTransitioning || submitting || submitOverlayVisible}
@@ -1765,12 +1789,12 @@ function QuizTakeInner({
     const navigationDisabled = submitting || submitOverlayVisible || iqTransitioning;
     return <>
       {profileDialog}
-      <IqFocusedTake locale={displayLocale} current={currentIndex + 1} total={total} answered={answeredCount}
+      <IqFocusedTake inline={Boolean(inlineContinueHref)} editorial={editorialTake} locale={displayLocale} current={currentIndex + 1} total={total} answered={answeredCount}
         prompt={question.title}
         artwork={question.stem?.svg || question.stem?.image
           ? <IqStemSvg stem={question.stem} focused />
           : null}
-        actions={<>
+        actions={inlineEditorial ? null : <>
           <Button type="button" variant="outline" onClick={goPrevious} disabled={currentIndex === 0 || navigationDisabled}>
             {dict.quiz.immersive.previous}
           </Button>

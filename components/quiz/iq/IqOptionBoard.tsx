@@ -54,6 +54,7 @@ export function IqOptionBoard({
   disabled = false,
   showTextOptions = false,
   focused = false,
+  lettered = false,
   onChange,
   onKeyboardSelect,
 }: {
@@ -66,6 +67,7 @@ export function IqOptionBoard({
   disabled?: boolean;
   showTextOptions?: boolean;
   focused?: boolean;
+  lettered?: boolean;
   onChange: (code: string) => void;
   onKeyboardSelect?: (code: string) => void;
 }) {
@@ -74,12 +76,16 @@ export function IqOptionBoard({
   const optionCount = normalized.length;
   const columns = getDesktopColumns(optionCount);
 
-  const chooseByNumber = useEffectEvent((event: globalThis.KeyboardEvent) => {
+  const chooseByShortcut = useEffectEvent((event: globalThis.KeyboardEvent) => {
     const target = event.target;
     if (disabled || event.defaultPrevented || event.repeat || event.isComposing || event.metaKey || event.ctrlKey || event.altKey ||
       (target instanceof HTMLElement && target.closest('input, textarea, select, dialog, [contenteditable="true"]')) ||
-      document.querySelector("dialog[open]") || !/^[1-9]$/.test(event.key)) return;
-    const option = normalized[Number(event.key) - 1];
+      document.querySelector("dialog[open]")) return;
+    const key = event.key;
+    const index = lettered
+      ? /^[a-z]$/i.test(key) ? key.toUpperCase().charCodeAt(0) - 65 : -1
+      : /^[1-9]$/.test(key) ? Number(key) - 1 : -1;
+    const option = normalized[index];
     if (option) {
       event.preventDefault();
       onChange(option.code);
@@ -87,7 +93,7 @@ export function IqOptionBoard({
   });
   useEffect(() => {
     if (!focused) return;
-    const onKeyDown = (event: globalThis.KeyboardEvent) => chooseByNumber(event);
+    const onKeyDown = (event: globalThis.KeyboardEvent) => chooseByShortcut(event);
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [focused]);
@@ -123,7 +129,7 @@ export function IqOptionBoard({
       >
         {normalized.map((option, index) => {
           const selected = value === option.code;
-          const letter = focused ? String(index + 1) : toOptionLetter(index);
+          const letter = focused && !lettered ? String(index + 1) : toOptionLetter(index);
           return (
             <button
               key={option.code}
@@ -131,7 +137,7 @@ export function IqOptionBoard({
               role="radio"
               aria-checked={selected}
               aria-label={`${optionPrefix} ${letter}: ${option.text}`}
-              aria-keyshortcuts={focused ? String(index + 1) : undefined}
+              aria-keyshortcuts={focused ? letter : undefined}
               disabled={disabled}
               data-state={selected ? "selected" : "idle"}
               onClick={() => onChange(option.code)}
@@ -143,7 +149,7 @@ export function IqOptionBoard({
             >
               {focused ? <>
                 <span className={focusedStyles.choiceLabel}>{option.text}</span>
-                <kbd aria-hidden="true" className={focusedStyles.shortcut}>{index + 1}</kbd>
+                <kbd aria-hidden="true" className={focusedStyles.shortcut}>{letter}</kbd>
               </> : <>
               <span aria-hidden="true" className={cn(
                 "inline-flex size-8 shrink-0 items-center justify-center rounded-full border text-sm font-semibold",
@@ -162,13 +168,13 @@ export function IqOptionBoard({
     return (
       <div className={focusedStyles.visualBoard} role="radiogroup" aria-label={`iq-options-${questionId}`} data-testid="iq-option-board-visual">
         {normalized.map((option, index) => {
-          const number = String(index + 1);
+          const shortcut = lettered ? toOptionLetter(index) : String(index + 1);
           const selected = value === option.code;
-          const optionLabel = `${optionPrefix} ${number}`;
+          const optionLabel = `${optionPrefix} ${shortcut}`;
           return (
             <div key={option.code} className={focusedStyles.visualChoice} data-selected={selected}>
               <button type="button" role="radio" aria-checked={selected} aria-label={optionLabel}
-                aria-keyshortcuts={number} disabled={disabled}
+                aria-keyshortcuts={shortcut} disabled={disabled}
                 onClick={() => onChange(option.code)} onKeyDown={(event) => moveByArrow(index, event)}
                 className={focusedStyles.visualHitArea} />
               <div className={focusedStyles.visualContent}>
@@ -176,7 +182,7 @@ export function IqOptionBoard({
                   ? <IqGraphic svg={option.svg} image={option.image} ariaLabel={option.image?.alt ?? optionLabel} />
                   : <span>{option.text}</span>}
               </div>
-              <kbd aria-hidden="true" className={cn(focusedStyles.shortcut, focusedStyles.visualShortcut)}>{number}</kbd>
+              <kbd aria-hidden="true" className={cn(focusedStyles.shortcut, focusedStyles.visualShortcut)}>{shortcut}</kbd>
             </div>
           );
         })}

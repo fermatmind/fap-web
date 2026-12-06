@@ -1,3 +1,5 @@
+import { IqFiveComparison, IqFiveInlineQuestion, IqFiveMethod, IqFiveReferenceScale, IqHeroReportReference } from "./IqFiveLandingSections";
+import { iqFiveHeroDescription, iqFiveHeroResult } from "@/lib/iq/landingFivePreview";
 import Image from "next/image";
 import { displayNavigationPath } from "@/lib/i18n/traditionalRoutes";
 import { getPublicIqEntry } from "@/lib/iq/publicEntry";
@@ -46,13 +48,13 @@ type LocalizedProps = {kind: LocalizedLandingKind; title?: undefined; locale: Lo
 
 export async function TrioLanding(props: (LegacyProps | LocalizedProps) & {
   entries: Entry[]; faq: LandingFaq[]; additional?: ReactNode; report?: ReactNode; explorer?: ReactNode;
-  entryNote?: string;
+  entryNote?: string; iqFivePreview?: boolean;
 }) {
   const {kind, locale, entries, faq, additional, report, explorer, entryNote} = props;
   const profile = locale ? (props.localizedProfile ?? getLocalizedLanding(locale, kind)) : trioProfiles[kind];
   const local = locale ? (props.localizedProfile ?? getLocalizedLanding(locale, kind)) : null;
   const ui = locale ? landingUi[locale] : null;
-  const sampleSet = report ? [] : locale && local ? await loadLocalizedSamples(kind, locale, local) : await loadTrioSamples(kind as TrioKind);
+  const sampleSet = report || props.iqFivePreview ? [] : locale && local ? await loadLocalizedSamples(kind, locale, local) : await loadTrioSamples(kind as TrioKind);
   const active = entries.filter(entry => entry.href);
   const optimized = Boolean(profile.startLabel);
   const title = profile.h1 ?? props.title;
@@ -111,7 +113,8 @@ export async function TrioLanding(props: (LegacyProps | LocalizedProps) & {
               <span className={styles.titlePart}>{titleParts[1]}</span><wbr />
               <span className={styles.titlePart}>{titleParts[2]}</span>
             </> : title}{!optimized && (local ? local.headline && <span>{local.headline}</span> : <span>{profile.subheading}</span>)}</h1>
-            <p className={styles.heroLead}>{profile.hero}</p>
+            <p className={styles.heroLead}>{props.iqFivePreview ? iqFiveHeroDescription : profile.hero}</p>
+            {props.iqFivePreview && <p className={styles.heroLead}>{iqFiveHeroResult}</p>}
             <dl className={styles.facts}>{profile.facts.map(([label,value])=><div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
             <div className={styles.heroActions} id={kind === "disc" ? "take-test" : undefined}>
               {active.map(entry => <TrioStart key={entry.testId} identify
@@ -120,14 +123,15 @@ export async function TrioLanding(props: (LegacyProps | LocalizedProps) & {
               {active.length === 0 ? <p>{ui?.unavailable ?? "作答入口暂不可用。"}</p> : null}
               {kind !== "iq" ? <a className={styles.secondary} href="#trio-exploration">{optimized ? profile.matrix[0] : (ui?.explore ?? `先了解${profile.name}`)} <ArrowDown size={16} aria-hidden /></a> : null}
             </div>
-            {profile.entryNote && <p className={styles.entryNote}>{profile.entryNote}</p>}
+            {!props.iqFivePreview && profile.entryNote && <p className={styles.entryNote}>{profile.entryNote}</p>}
             {entryNote && <p className={styles.entryNote}>{entryNote}</p>}
           </div>
-          {report ?? <TrioSample kind={kind} locale={locale} sampleSet={sampleSet} reportLinks={iqSamples} sampleLink={locale ? localizedSamplePath(kind, locale) : sampleLinks[kind as TrioKind]}/>}
+          {report ?? (props.iqFivePreview ? <IqHeroReportReference /> : <TrioSample kind={kind} locale={locale} sampleSet={sampleSet} reportLinks={iqSamples} sampleLink={locale ? localizedSamplePath(kind, locale) : sampleLinks[kind as TrioKind]}/>)}
         </div>
       </div>
     </header>
 
+    {props.iqFivePreview && <IqFiveInlineQuestion takeHref={primary?.href ?? null} />}
     {guide && <IqGuideNav locale={iqLocale} />}
 
     <section className={`${styles.wrap} ${styles.section}`} id="how-it-works" aria-labelledby="trio-results">
@@ -173,7 +177,9 @@ export async function TrioLanding(props: (LegacyProps | LocalizedProps) & {
 
     {guide && <>
       <IqLandingReading locale={iqLocale} />
-      <IqGuideDetails locale={iqLocale} canStart={Boolean(primary?.href)} />
+      <IqGuideDetails locale={iqLocale} canStart={Boolean(primary?.href)}
+        referenceScale={props.iqFivePreview ? <IqFiveReferenceScale /> : undefined}
+        assessmentComparison={props.iqFivePreview ? <IqFiveComparison /> : undefined} />
     </>}
 
     <section className={styles.scenario} aria-labelledby="trio-scenario-heading">
@@ -204,6 +210,7 @@ export async function TrioLanding(props: (LegacyProps | LocalizedProps) & {
       </> : renderFaq(faq, kind === "career" ? faq.length : 3)}
     </section> : null}
 
+    {props.iqFivePreview ? <IqFiveMethod additional={additional} start={primary?.href && <TrioStart entry={primary} className={styles.cta} />} /> :
     <section className={styles.science} id="trio-method" aria-labelledby="trio-method-heading">
       <div className={`${styles.wrap} ${styles.section}`}>
         <h2 id="trio-method-heading">{ui?.method ?? "计分方法与结果边界"}</h2>
@@ -212,7 +219,7 @@ export async function TrioLanding(props: (LegacyProps | LocalizedProps) & {
         {additional}
         {primary?.href && <div className={styles.closing}><TrioStart entry={primary} className={styles.cta}/></div>}
       </div>
-    </section>
+    </section>}
     {primary && <TrioSticky entry={stickyLabel ? {...primary, label: stickyLabel} : primary}
       name={kind === "eq" && locale === "en" ? "EQ Test" : profile.name} alignToHeader={optimized}/>}
   </div>;

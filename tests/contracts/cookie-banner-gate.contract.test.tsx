@@ -35,6 +35,13 @@ describe("cookie banner gate contract", () => {
     "/zh-TW/tests/explore/gta-6-character-quiz/results/lucia-caminos",
     "/zh/tests/play/global-history-quiz/take",
     "/en/share/friendship/example/manage",
+    "/zh/tests",
+    "/zh/tests/explore/disc/take",
+    "/zh/tests/disc-behavioral-style-test",
+    "/en/tests/big-five-personality-test-ocean-model/take",
+    "/zh/tests/iq-test-intelligence-quotient-assessment/take",
+    "/zh-TW/result/preview",
+    "/zh/pay/resume",
   ])("hides the banner on %s without storing an analytics decision", (pathname) => {
     route.pathname = pathname;
 
@@ -44,12 +51,7 @@ describe("cookie banner gate contract", () => {
     expect(window.localStorage.getItem(CONSENT_KEY)).toBeNull();
   });
 
-  it.each([
-    "/zh/tests",
-    "/zh/tests/explore/disc/take",
-    "/zh/tests/disc-behavioral-style-test",
-    "/en/tests/big-five-personality-test-ocean-model/take",
-  ])("keeps the analytics choice available on %s", async (pathname) => {
+  it.each(["/", "/zh", "/en", "/zh-TW", "/en/"])("keeps the analytics choice on the homepage at %s", async (pathname) => {
     route.pathname = pathname;
 
     render(<LocaleProvider locale="zh"><CookieBanner /></LocaleProvider>);

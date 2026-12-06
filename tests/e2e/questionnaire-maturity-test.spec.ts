@@ -32,7 +32,7 @@ for (const locale of ["en", "zh"] as const) {
   test(`@release Maturity four-topic reflection ${locale}: hub, keyboard,24actualfrequencyratings with0reverse, four means,four result previews and retake`, async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 }); const leaks: string[] = [];
     page.on("request", r => { if (r.method() === "POST" && /MATURITY_/.test(r.postData() ?? "")) leaks.push(r.url()); });
-    await page.goto(`/${locale}/tests`); await page.getByTestId("cookie-banner-decline").click(); await page.locator("#more-tests").getByRole("link", { name: quiz.title[locale], exact: true }).click();
+    await page.goto(`/${locale}/tests`); await page.locator("#more-tests").getByRole("link", { name: quiz.title[locale], exact: true }).click();
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(quiz.title[locale]);
     await expect(page.getByText(zh ? "原创成熟度自我观察 · 完整结果免费" : "Original maturity self-reflection · Full results free", { exact: true })).toBeVisible();
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://fermatmind.com${entry}`);

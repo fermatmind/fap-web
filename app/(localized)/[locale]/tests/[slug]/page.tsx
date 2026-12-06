@@ -1,3 +1,7 @@
+import { IqAnLanding } from "@/components/tests/trio/IqAnLanding";
+import { iqAnMetadataCopy, localizedIqAnFaq } from "@/lib/iq/landingAnPreview";
+import { SITE_URL } from "@/lib/site";
+import { iqFiveHeroDescription, iqFiveHeroResult, iqFivePreviewFaq } from "@/lib/iq/landingFivePreview";
 import { LocalizedAssessmentLanding } from "@/components/tests/LocalizedAssessmentLanding";
 import { assessmentLandingKind, getLocalizedLanding } from "@/lib/tests/localized-landings";
 import { loadMbtiLandingPublicSample } from "@/lib/mbti/landingReportSample";
@@ -646,14 +650,22 @@ function resolveHeldLandingFailure(error: unknown, slug: string) {
 }
 
 export async function generateMetadata({
-  params,
+  params, searchParams,
 }: {
   params: Promise<{ locale: string; slug: string }>;
+  searchParams?: Promise<Record<string, string | string[] | undefined>>;
 }): Promise<Metadata> {
   const { locale: localeParam, slug: requestedSlug } = await params;
   const slug = resolveCanonicalSlug(requestedSlug);
   if (isRetiredJungAssessment(slug)) notFound();
   const locale = resolveLocale(localeParam);
+  const query = await searchParams;
+  const isIqLanding = findTrioKind(slug) === "iq";
+  const displayLocale = localeParam === "zh-TW" ? "zh-TW" : locale;
+  const preview = process.env.NODE_ENV === "development" && isIqLanding ? query?.preview : undefined;
+  const iqFiveMetadataPreview = displayLocale === "zh" && preview === "iq-five";
+  const iqCopy = isIqLanding ? iqAnMetadataCopy(displayLocale) : null;
+
   if (slug === JUNG_TEST_SLUG) {
     return freeAssessmentMetadata("jung", localeParam === "zh-TW" ? "zh-TW" : locale);
   }
@@ -711,7 +723,7 @@ export async function generateMetadata({
     hasCtaBundle: false,
   });
 
-  const title =
+  const title = iqFiveMetadataPreview ? "免费在线智商测试（IQ）52 题｜费马测试" : iqCopy ? `${iqCopy.title}｜${iqCopy.brand}` :
     localProfile?.seoTitle
     || trioDetailCopy?.seoTitle
     || assessmentLandingUi?.seoTitle
@@ -720,7 +732,7 @@ export async function generateMetadata({
     || seoTitle
     || flagshipFreeTestCopy?.seoTitle
     || (metadataAuthority.metadata.allowed ? localizedTestTitle : test.slug);
-  const description =
+  const description = iqFiveMetadataPreview ? iqFiveHeroDescription + iqFiveHeroResult : iqCopy ? iqCopy.summary :
     localProfile?.seoDescription
     || trioDetailCopy?.seoDescription
     || assessmentLandingUi?.seoDescription
@@ -739,31 +751,34 @@ export async function generateMetadata({
     seoRampAuthority: iqSeoRampAuthority,
   });
   const forcedNoindex =
-    isClinicalDepressionPending
+    (isIqLanding && query?.preview !== undefined) || isClinicalDepressionPending
     || lookup?.is_indexable === false
     || metadataAuthority.shouldNoindexMissingMetadataAuthority
     || iqLaunchSeoGuard.shouldNoindex;
 
-  return applyTestDetailMetadataTitleTemplateGuard(
-    buildPageMetadata({
-      locale,
-      pathname: canonical,
-      canonicalPathname: canonical,
-      canonicalRouteFamily: "test_detail",
-      title,
-      description,
-      imagePath: ogImage,
-      noindex: forcedNoindex,
-      noindexFollow: isClinicalDepressionPending,
-      omitLanguageAlternates: isClinicalDepressionPending,
-      alternatesByLocale: {
-        en: alternates.en,
-        zh: alternates.zh,
-        xDefault: alternates["x-default"],
-      },
-    }),
-    title
-  );
+  const metadata = buildPageMetadata({
+    locale,
+    pathname: canonical,
+    canonicalPathname: canonical,
+    canonicalRouteFamily: "test_detail",
+    title,
+    description,
+    imagePath: ogImage,
+    noindex: forcedNoindex,
+    noindexFollow: isClinicalDepressionPending,
+    omitLanguageAlternates: isClinicalDepressionPending,
+    alternatesByLocale: {
+      en: alternates.en,
+      zh: alternates.zh,
+      xDefault: alternates["x-default"],
+    },
+  });
+  if (isIqLanding && displayLocale === "zh-TW") {
+    const url = new URL(assessmentDisplayPath(`/tests/${test.slug}`, displayLocale, locale), SITE_URL).href;
+    metadata.alternates = { ...metadata.alternates, canonical: url };
+    metadata.openGraph = { ...metadata.openGraph, url, locale: "zh_TW" };
+  }
+  return applyTestDetailMetadataTitleTemplateGuard(metadata, title);
 }
 
 export default async function TestLandingPage({
@@ -1405,7 +1420,20 @@ export default async function TestLandingPage({
     { name: localizedTestTitle, path: canonicalPath },
   ]);
   const trioKind = displayLocale === "zh" ? findTrioKind(test.slug) : null;
-  const trioFaq: LandingFaq[] | null = trioKind && (testDetailAuthority.faq.allowed || faqItems.length > 0)
+  const iqFivePreview = process.env.NODE_ENV === "development" && trioKind === "iq" && query.preview === "iq-five";
+  const isIqLanding = findTrioKind(test.slug) === "iq";
+  const iqAnPreview = process.env.NODE_ENV === "development" && isIqLanding && query.preview === "iq-an";
+  const iqCopy = isIqLanding ? iqAnMetadataCopy(displayLocale) : null;
+  const iqQuizJsonLd = iqCopy && test.is_public !== false && test.is_active !== false && !testDisabled ? {
+    "@context": "https://schema.org",
+    "@type": "Quiz",
+    url: new URL(withLocale(`/tests/${test.slug}`), SITE_URL).href,
+    name: iqCopy.title,
+    description: iqCopy.summary,
+    inLanguage: iqCopy.lang,
+    numberOfQuestions: 52,
+  } : null;
+  const trioFaq: LandingFaq[] | null = iqAnPreview ? localizedIqAnFaq(displayLocale) : iqFivePreview ? iqFivePreviewFaq : trioKind && (testDetailAuthority.faq.allowed || faqItems.length > 0)
     ? trioProfiles[trioKind].faq.map(([q, a]) => ({ q, a }))
     : null;
   const trioFaqJsonLd = trioFaq?.length ? buildFAQPageJsonLd(trioFaq.map(({ q, a }) => ({ question: q, answer: a }))) : null;
@@ -1516,6 +1544,14 @@ export default async function TestLandingPage({
     </details>
   ) : null;
   const localizedKind = assessmentLandingKind(test.slug);
+  if (iqAnPreview) {
+    const start = !testDisabled && canRenderStartCta ? displayChoices(iqBankChoices)[0] : undefined;
+    return <main data-test-landing-read-source={landingData.source}>
+      <JsonLd id={`test-faq-${test.slug}`} data={trioFaqJsonLd} />
+      {iqQuizJsonLd && <JsonLd id="iq-an-quiz" data={iqQuizJsonLd} />}
+      <IqAnLanding takeHref={start?.href ?? null} locale={displayLocale} />
+    </main>;
+  }
   if (displayLocale !== "zh" && localizedKind) {
     const profile = getLocalizedLanding(displayLocale, localizedKind);
     const choices = localizedKind === "iq" ? iqBankChoices
@@ -1579,6 +1615,8 @@ export default async function TestLandingPage({
   }
 
 
+
+
   return (
     <main
       className={trioKind ? undefined : usesIllustratedLanding ? previewStyles.page : "mx-auto w-full max-w-6xl px-[var(--fm-container-gutter)] pb-[var(--fm-space-30)] pt-12 lg:pb-12"}
@@ -1597,13 +1635,20 @@ export default async function TestLandingPage({
       ) : null}
       <AnalyticsPageViewTracker eventName="landing_view" properties={landingTrackingProps} />
 
+      {iqQuizJsonLd && !iqFivePreview && <JsonLd id="iq-test-quiz" data={iqQuizJsonLd} />}
       {trioKind ? <>
         {trioFaqJsonLd && <JsonLd id={`test-faq-${test.slug}`} data={trioFaqJsonLd} />}
+        {iqFivePreview && <JsonLd id="iq-five-quiz" data={{
+          "@context": "https://schema.org", "@type": "Quiz", name: "免费在线智商测试（IQ）52 题",
+          inLanguage: "zh-CN", numberOfQuestions: 52, description: iqFiveHeroDescription + iqFiveHeroResult,
+          url: "https://fermatmind.com/zh/tests/iq-test-intelligence-quotient-assessment",
+        }} />}
         <TrioLanding
           kind={trioKind}
-          title={trioDetailCopy?.h1 ?? heroHeadingTitle}
+          title={iqFivePreview ? "免费在线智商测试（IQ）52 题" : trioDetailCopy?.h1 ?? heroHeadingTitle}
           entries={testDisabled || !canRenderStartCta ? [] : displayChoices([...(trioKind === "iq" ? iqBankChoices : trioKind === "eq" ? eqVariantChoices : flagshipVariantChoices)])}
           faq={trioFaq ?? []}
+          iqFivePreview={iqFivePreview}
           additional={publishedDetails}
         />
       </> : <>
