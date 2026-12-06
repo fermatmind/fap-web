@@ -5,6 +5,7 @@ import { ResultExportPanel } from "@/components/result-export/ResultExportPanel"
 import { buildIqResultExport } from "@/lib/iq/export";
 import { IqProcessPractice } from "./IqProcessPractice";
 import { IqAbilityRadar } from "./IqAbilityRadar";
+import { IqResultEditorial, IqResultShare } from "./IqResultEditorial";
 import { iqResultCopy } from "@/lib/iq/resultCopy";
 import { Alert } from "@/components/ui/alert";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -114,7 +115,7 @@ function PerformanceRadar({ dimensions, locale, displayLocale }: { dimensions: I
   ]} />;
 }
 
-export function IqResultShell({ locale, displayLocale = locale, reportData, resultData, accessView, exportPdfState = "unavailable", onDownloadPdf }: {
+export function IqResultShell({ locale, displayLocale = locale, reportData, resultData, accessView, exportPdfState = "unavailable", onDownloadPdf, printMode = false }: {
   locale: Locale;
   displayLocale?: DisplayLocale;
   reportData: ReportResponse | null;
@@ -122,6 +123,7 @@ export function IqResultShell({ locale, displayLocale = locale, reportData, resu
   accessView: AttemptReportAccessView | null;
   exportPdfState?: "ready" | "pending" | "unavailable";
   onDownloadPdf?: () => Promise<void>;
+  printMode?: boolean;
 }) {
   const viewModel = buildIqResultViewModel({ locale, reportData, resultData, accessView });
   const presentation = buildIqResultPresentation({ locale, reportData, resultData, locked: viewModel.locked });
@@ -134,18 +136,22 @@ export function IqResultShell({ locale, displayLocale = locale, reportData, resu
   const correctText = presentation.correct !== null && presentation.total !== null
     ? `${presentation.correct}/${presentation.total}` : "—";
   const resultCopy = iqResultCopy(presentation.standardScore, locale, displayLocale);
+  const total = presentation.total;
+  const accuracy = presentation.percentCorrect;
+  const showEditorial = !printMode && !viewModel.locked && !presentation.blocked && (total === 30 || total === 40) && accuracy !== null;
 
   return (
     <div className="space-y-[var(--fm-gap-lg)]" data-testid="iq-result-shell">
       {viewModel.lockedMessage ? <Alert><span data-testid="iq-report-locked-notice">{copy(viewModel.lockedMessage, "目前為免費預覽。完整 IQ 報告須在取得後端授權後才會顯示。")}</span></Alert> : null}
       {viewModel.bankStatus ? <Alert><span data-testid="iq-bank-placeholder-notice" data-bank-id={viewModel.bankStatus.bankId}>{copy(viewModel.bankStatus.notice, "此結果屬於未來的 50 題 beta 版本。題庫、計分與常模完成驗證前，作答入口維持關閉。")}</span></Alert> : null}
-      <div className="grid items-stretch gap-[var(--fm-gap-lg)] lg:grid-cols-[minmax(280px,1.1fr)_minmax(0,1fr)]">
+      <div className={`grid gap-[var(--fm-gap-lg)] ${printMode ? "lg:grid-cols-[minmax(280px,1.1fr)_minmax(0,1fr)]" : ""}`}>
         <Card data-testid="iq-standard-score-module">
-          <CardHeader><CardTitle>{zh ? copy("IQ预估得分", "IQ預估得分") : "Estimated IQ score"}</CardTitle></CardHeader>
-          <CardContent>
+          <CardHeader className={printMode ? undefined : "text-center"}><CardTitle>{zh ? copy("IQ预估得分", "IQ預估得分") : "Estimated IQ score"}</CardTitle></CardHeader>
+          <CardContent className={printMode ? undefined : "text-center"}>
             <ScoreDistribution score={presentation.standardScore} locale={locale} displayLocale={displayLocale} />
-            {beta ? <p className="text-center text-sm text-[var(--fm-text-muted)]">
-              {zh ? copy("按本题本模型估算", "依本題本模型估算") : "Estimated using this form’s scoring model"}
+            {beta ? <p className="mt-2 text-center text-sm text-[var(--fm-text-muted)]">
+              <span>{zh ? copy("按本题本模型估算", "依本題本模型估算") : "Estimated using this form’s scoring model"}</span>
+              {!printMode && <> · {zh ? copy("均值 100，标准差 15", "平均值 100，標準差 15") : "Mean 100, SD 15"}</>}
             </p> : null}
             {presentation.standardScore === null ? <p className="text-center text-sm text-[var(--fm-text-muted)]" data-testid="iq-standard-score-status">
               {zh ? copy("暂无法估计", "暫無法估計") : "Not available yet"}
@@ -158,7 +164,7 @@ export function IqResultShell({ locale, displayLocale = locale, reportData, resu
             <p className="max-w-xl text-base leading-7 text-[var(--fm-text-secondary)]">{presentation.blocked
               ? zh ? copy("本次结果未完成有效评分，请重新完成测试。", "本次結果未完成有效評分，請重新完成測試。") : "This attempt could not be scored. Please complete the test again."
               : resultCopy.description}</p>
-            <dl className="grid grid-cols-2 gap-x-[var(--fm-gap-lg)] gap-y-[var(--fm-gap-xl)]">
+            <dl className={`grid grid-cols-2 gap-x-[var(--fm-gap-lg)] gap-y-[var(--fm-gap-xl)] ${printMode ? "" : "sm:grid-cols-4"}`}>
               {[
                 { label: beta ? zh ? copy("模型参考百分位", "模型參照百分位") : "Model-reference percentile" : zh ? copy("参考样本百分位", "參照樣本百分位") : "Reference-sample percentile", value: percentileText, testId: presentation.percentile !== null ? "iq-percentile" : "iq-percentile-unavailable" },
                 { label: zh ? copy("答题正确率", "答對率") : "Answer accuracy", value: percent(presentation.percentCorrect), testId: "iq-accuracy" },
@@ -173,7 +179,6 @@ export function IqResultShell({ locale, displayLocale = locale, reportData, resu
           </CardContent>
         </Card>
       </div>
-      {exportProjection ? <ResultExportPanel projection={exportProjection} locale={displayLocale} pdfState={exportPdfState} onDownloadPdf={onDownloadPdf} /> : null}
       <Card data-testid="iq-performance-radar-module">
         <CardHeader>
           <CardTitle>{zh ? copy("本题本表现", "本題本表現") : "Performance on this form"}</CardTitle>
@@ -188,11 +193,25 @@ export function IqResultShell({ locale, displayLocale = locale, reportData, resu
                   <span className="text-xl font-semibold tabular-nums text-[var(--fm-text)]">{percent(dimension.percentCorrect)}</span>
                   <span className="text-sm tabular-nums text-[var(--fm-text-muted)]">{dimension.correct !== null && dimension.total !== null ? `${dimension.correct}/${dimension.total}` : zh ? copy("数据暂缺", "資料暫缺") : "Not available"}</span>
                 </dd>
+                {!printMode && dimension.percentCorrect !== null && <dd aria-hidden="true" className="mt-2 h-1.5 rounded-full bg-violet-100">
+                  <div className="h-full rounded-full bg-violet-600" style={{ width: `${dimension.percentCorrect}%` }} />
+                </dd>}
               </div>)}
             </dl>
           </div>
         </CardContent>
       </Card>
+      {showEditorial && <>
+        <details className="rounded-lg border border-[var(--fm-border)] p-4">
+          <summary className="cursor-pointer font-semibold">{zh ? copy("这个结果是怎么算的？", "這個結果是怎麼算的？") : "How this result was calculated"}</summary>
+          <p className="mt-3 text-sm text-[var(--fm-text-muted)]">{zh
+            ? copy(`本次答对 ${correctText} 题，正确率为 ${percent(accuracy)}。正确率等于答对题数除以题量。`, `本次答對 ${correctText} 題，答對率為 ${percent(accuracy)}。答對率等於答對題數除以題量。`)
+            : `You answered ${correctText} correctly, for ${percent(accuracy)} accuracy. Accuracy is the number correct divided by the number of questions.`}</p>
+        </details>
+        <IqResultShare locale={displayLocale} total={total} />
+        <IqResultEditorial locale={displayLocale} accuracy={accuracy} referenceScore={presentation.standardScore} benchmark={total === 40 && beta} />
+      </>}
+      {exportProjection ? <ResultExportPanel projection={exportProjection} locale={displayLocale} pdfState={exportPdfState} onDownloadPdf={onDownloadPdf} /> : null}
       {!presentation.blocked && !viewModel.locked && presentation.correct !== null ? <IqProcessPractice locale={locale} displayLocale={displayLocale} /> : null}
     </div>
   );

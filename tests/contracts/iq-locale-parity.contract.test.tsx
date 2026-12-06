@@ -55,6 +55,10 @@ describe("IQ locale completeness", () => {
     expect(view.getByText(description)).toBeInTheDocument();
     expect(view.getByTestId("iq-standard-score-module")).toHaveTextContent("101");
     expect(view.queryByTestId("iq-reference-boundary")).not.toBeInTheDocument();
+    const editorial = view.getByTestId("iq-result-editorial");
+    expect(editorial).toHaveTextContent(displayLocale === "en" ? "Explore your result" : displayLocale === "zh-TW" ? "進一步解讀結果" : "进一步解读结果");
+    expect(view.getByTestId("iq-country-ranking").children).toHaveLength(10);
+    expect(editorial).toHaveTextContent("25%");
   });
 
   it.each([73, 79, 80, 99, 100, 115, 116, 145, null])("renders complete English result copy at score %s", (score) => {

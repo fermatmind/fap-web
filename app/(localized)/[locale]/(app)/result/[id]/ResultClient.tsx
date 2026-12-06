@@ -1976,6 +1976,7 @@ export default function ResultClient({
         <div ref={a4ReportRoot}>
           <IqResultShell
             {...exportPdfProps}
+            printMode={printMode}
             locale={locale}
             displayLocale={displayLocale}
             reportData={reportData}

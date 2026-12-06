@@ -1,4 +1,4 @@
-import { render, screen } from "@testing-library/react";
+import { render, screen, within } from "@testing-library/react";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { MainstreamPaidResult } from "@/components/commerce/MainstreamPaidResult";
 import type { RiasecPurchase } from "@/lib/api/v0_3";
@@ -85,16 +85,21 @@ describe("mainstream per-attempt full report purchase", () => {
     expect(screen.queryByText(/Private full report|131 IQ|#10\/56/)).not.toBeInTheDocument();
     expect(screen.getByTestId("iq-score-marker")).toBeInTheDocument();
     expect(screen.queryByRole("heading", { name: /JobCannon/ })).not.toBeInTheDocument();
-    const sections = ["reasoning-reference", "reasoning-regions", "reasoning-profile", "reasoning-categories", "reasoning-reading", "career-preview", "insight-preview", "mainstream-purchase", "result-share", "continue-exploring"];
-    const inOrder = sections.map(id => document.getElementById(id));
-    for (const [index, element] of inOrder.entries()) {
-      expect(element).toBeVisible();
-      if (index > 0) expect(inOrder[index - 1]?.compareDocumentPosition(element!)).toBe(Node.DOCUMENT_POSITION_FOLLOWING);
-    }
-    expect(document.querySelector('[aria-labelledby="reasoning-reference"] [data-current]')).toHaveTextContent("104");
-    expect(document.querySelector('[aria-labelledby="reasoning-regions"]')).toHaveTextContent(accuracy);
-    expect(document.querySelectorAll('[aria-labelledby="reasoning-categories"] li').length).toBe(4);
-    expect(document.querySelector('#result-share a[href*="owned-attempt"]')).toBeNull();
+    const editorial = screen.getByTestId("iq-result-editorial");
+    const ranking = within(editorial).getByTestId("iq-country-ranking");
+    expect(ranking.children).toHaveLength(10);
+    expect(ranking).toHaveTextContent("106.97");
+    expect(ranking).toHaveTextContent("102.26");
+    expect(ranking).not.toHaveTextContent(accuracy);
+    expect(editorial).toHaveTextContent(accuracy);
+    expect(editorial).toHaveTextContent("104");
+    expect(editorial).toHaveTextContent("150～190");
+    if (total === 40) expect(editorial).toHaveTextContent("25%");
+    else expect(editorial).not.toHaveTextContent("25%");
+    expect(document.getElementById("insight-preview")).toBeNull();
+    expect(document.querySelector('a[href*="jobcannon.io"], a[href*="owned-attempt"]')).toBeNull();
+    expect(document.querySelector('a[href*="intent/tweet"]')?.getAttribute("href"))
+      .toContain(encodeURIComponent(`https://fermatmind.com/${locale}/reports/samples/iq${total}`));
     expect(document.querySelector('a[href$="/support/payment-refund"]')).toBeVisible();
 
   });

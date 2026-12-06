@@ -12,6 +12,7 @@ import type { ReportResponse, ResultResponse, RiasecPurchase } from "@/lib/api/v
 import type { DisplayLocale } from "@/lib/i18n/locales";
 import { Career94Checkout } from "@/app/(localized)/[locale]/career/assessment/Career94Purchase";
 import { isIqScaleCode } from "@/lib/iq/constants";
+import { IqResultEditorial, IqResultShare } from "@/components/result/iq/IqResultEditorial";
 import { ReasoningUnlockPreview, ReasoningUnlockSummary, type ReasoningPreview } from "./ReasoningUnlockPreview";
 import { DiscUnlockPreview, buildDiscDesignPreview, type DiscDesignPreview } from "./DiscUnlockPreview";
 import { TraitProfileUnlockPreview, buildEqProfile, type TraitProfilePreview } from "./TraitProfileUnlockPreview";
@@ -124,11 +125,10 @@ function readNonNegativeInteger(value: unknown): number | null {
   return typeof count === "number" && Number.isSafeInteger(count) && count >= 0 ? count : null;
 }
 
-function ReasoningUnlockExplore({ locale, result, samplePath, live }: {
+function ReasoningUnlockExplore({ locale, result, samplePath }: {
   locale: DisplayLocale;
   result: ReasoningPreview;
   samplePath: string;
-  live: boolean;
 }) {
   const t = (zh: string, tw: string, en: string) => locale === "en" ? en : locale === "zh-TW" ? tw : zh;
   const testsPath = displayNavigationPath("/tests", locale);
@@ -143,7 +143,7 @@ function ReasoningUnlockExplore({ locale, result, samplePath, live }: {
         <span>{t("了解真实任务与入行准备 →", "了解真實任務與入行準備 →", "Explore real tasks and routes into work →")}</span>
       </Link>
     </nav>
-    <ResultPreviewShare locale={locale} samplePath={samplePath} name={t("智商测试", "智商測驗", "Reasoning test")} highlight="" reasoning={result} live={live} />
+    <ResultPreviewShare locale={locale} samplePath={samplePath} name={t("智商测试", "智商測驗", "Reasoning test")} highlight="" reasoning={result} />
     <section id="continue-exploring">
       <h2>{t("继续探索", "繼續探索", "Keep exploring")}</h2>
       <div className={styles.previewNavCards}>
@@ -198,10 +198,7 @@ export function MainstreamPaidResult({ data, purchase, locale, children, preview
   if (liveDiscProfile) discPreview = buildDiscDesignPreview({ counts: scores, profile: { headline: { [locale]: discPreviewLocales[locale].profiles[liveDiscProfile.id].headline } } }, locale, liveDiscProfile.artwork);
   const modelReference = readNonNegativeInteger(summary.model_reference_score);
   const liveReasoningPage = liveReasoning && (iqTotal === 30 || iqTotal === 40)
-    ? { ...liveReasoning, referenceScore: modelReference !== null && modelReference >= 73 && modelReference <= 145 ? modelReference : null, categories: [
-        { code: "correct", label: t("答对", "答對", "Correct"), correct: liveReasoning.correct, items: iqTotal },
-        { code: "not-correct", label: t("未答对", "未答對", "Not correct"), correct: iqTotal - liveReasoning.correct, items: iqTotal },
-      ] }
+    ? { ...liveReasoning, total: iqTotal, referenceScore: modelReference !== null && modelReference >= 73 && modelReference <= 145 ? modelReference : null } as const
     : undefined;
   const previewProfile = Boolean(liveReasoningPage) || Boolean(liveDiscProfile && discPreview) || Boolean(liveEq && traitProfile) || preview && Boolean(previewArtwork || discPreview || traitProfile || scale === "BIG5_OCEAN");
   const scoreEntries = Object.entries(scores).filter(([, value]) => typeof value === "number" && Number.isFinite(value));
@@ -210,7 +207,7 @@ export function MainstreamPaidResult({ data, purchase, locale, children, preview
     key, label: label(key), value: Math.round(Math.min(100, Math.max(0, Number(value)))),
   }));
   const disc = previewProfile ? discPreview : undefined;
-  const reasoning = liveReasoningPage ?? (preview ? reasoningPreview : undefined);
+  const reasoning = preview ? reasoningPreview : undefined;
   const bigFivePreview = previewProfile && scale === "BIG5_OCEAN";
   const topAxis = axes.reduce<(typeof axes)[number] | undefined>((top, axis) => !top || axis.value > top.value ? axis : top, undefined);
   const uniqueTop = topAxis && axes.filter(axis => axis.value === topAxis.value).length === 1 ? topAxis : undefined;
@@ -237,7 +234,14 @@ export function MainstreamPaidResult({ data, purchase, locale, children, preview
         <MobileReportPurchaseEntry offer={offer} locale={locale} onClick={() => observe("entry_clicked")} />
       </div>}
 
-      {liveEq?.low_confidence ? <aside role="status" className={styles.section}><h1>{t("本次暂不分类", "本次暫不分類", "No classification this time")}</h1><p>{t("这次作答的信息不足以支持稳定解读。建议在注意力充足时重新作答。", "這次作答的資訊不足以支援穩定解讀。建議在注意力充足時重新作答。", "These responses do not support a stable interpretation. Consider retaking when you have enough time and attention.")}</p></aside> : reasoning ? <ReasoningUnlockPreview result={reasoning} locale={locale} durationMs={liveReasoningPage ? durationMs : undefined} live={Boolean(liveReasoningPage)} /> : liveReasoning ? <ReasoningUnlockSummary result={liveReasoning} locale={locale} durationMs={durationMs} live /> : disc ? <DiscUnlockPreview result={disc} locale={locale} /> : (preview || liveEq) && traitProfile ? <TraitProfileUnlockPreview profile={traitProfile} locale={locale} /> : <>
+      {liveEq?.low_confidence ? <aside role="status" className={styles.section}><h1>{t("本次暂不分类", "本次暫不分類", "No classification this time")}</h1><p>{t("这次作答的信息不足以支持稳定解读。建议在注意力充足时重新作答。", "這次作答的資訊不足以支援穩定解讀。建議在注意力充足時重新作答。", "These responses do not support a stable interpretation. Consider retaking when you have enough time and attention.")}</p></aside> : liveReasoningPage ? <>
+        <ReasoningUnlockSummary result={liveReasoningPage} locale={locale} durationMs={durationMs} live />
+        <div className="order-1 mt-6 grid w-full min-w-0 gap-6 rounded-2xl bg-[var(--fm-surface)] p-4 text-[var(--fm-text)] sm:p-6">
+          <IqResultShare locale={locale} total={liveReasoningPage.total} />
+          <IqResultEditorial locale={locale} accuracy={100 * liveReasoningPage.correct / liveReasoningPage.total}
+            referenceScore={liveReasoningPage.referenceScore} benchmark={liveReasoningPage.total === 40} />
+        </div>
+      </> : reasoning ? <ReasoningUnlockPreview result={reasoning} locale={locale} /> : liveReasoning ? <ReasoningUnlockSummary result={liveReasoning} locale={locale} durationMs={durationMs} live /> : disc ? <DiscUnlockPreview result={disc} locale={locale} /> : (preview || liveEq) && traitProfile ? <TraitProfileUnlockPreview profile={traitProfile} locale={locale} /> : <>
       <header className={comparisonPreview ? `${styles.hero} ${styles.traitResultHero}` : styles.hero}>
         {!bigFivePreview && <p className={styles.eyebrow}>{t(...name)}{comparisonPreview && t(" · 测评结果", " · 測驗結果", " · Assessment result")}</p>}
         {!previewProfile && <p className={styles.sectionLabel}>{t("你的测评结果", "你的測評結果", "YOUR ASSESSMENT RESULT")}</p>}
@@ -303,7 +307,7 @@ export function MainstreamPaidResult({ data, purchase, locale, children, preview
       {previewProfile && previewArtwork && !reasoning && !traitProfile && !bigFivePreview && <div className={styles.profileIllustration} aria-hidden="true">
         <Image src={previewArtwork} width={640} height={440} sizes="(max-width: 760px) 85vw, 640px" alt="" />
       </div>}
-      {previewProfile && <ResultPreviewChapters locale={locale} offerId="mainstream-purchase" showJobExamples={bigFivePreview || Boolean(reasoning || disc || traitProfile)} careerProfile={disc ? "disc" : traitProfile?.kind}
+      {previewProfile && !liveReasoningPage && <ResultPreviewChapters locale={locale} offerId="mainstream-purchase" showJobExamples={bigFivePreview || Boolean(reasoning || disc || traitProfile)} careerProfile={disc ? "disc" : traitProfile?.kind}
         showProgress={!reasoning} insightTitle={reasoning ? t("这对你意味着什么", "這對你意味著什麼", "What this means for you") : undefined} insights={
         bigFivePreview && uniqueTop && bigFiveGuides[uniqueTop.key]
           ? [t(...bigFiveGuides[uniqueTop.key]), t("回想一个类似倾向不明显的场景，看看改变它的是任务、环境还是身边的人。", "回想一個類似傾向不明顯的場景，看看改變它的是任務、環境還是身邊的人。", "Recall a situation where the tendency was less visible. What differed about the task, setting or people?")]
@@ -325,5 +329,5 @@ export function MainstreamPaidResult({ data, purchase, locale, children, preview
       </section>
       </div>
     </>}
-  </div>{!paid && reasoning && <ReasoningUnlockExplore locale={locale} result={reasoning} samplePath={samplePath} live={Boolean(liveReasoningPage)} />}</>;
+  </div>{!paid && reasoning && <ReasoningUnlockExplore locale={locale} result={reasoning} samplePath={samplePath} />}</>;
 }
