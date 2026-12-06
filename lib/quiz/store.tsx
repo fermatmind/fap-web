@@ -13,6 +13,7 @@ export type QuizState = {
   formCode: string | null;
   currentIndex: number;
   answers: Record<string, string>;
+  iqElapsedMs?: Record<string, number>;
   startedAt: number;
   attemptId: string | null;
   scaleCode: string | null;
@@ -24,7 +25,7 @@ export type QuizStore = {
   version: number;
   state: QuizState;
   init: (slug: string, initialQuestionIds: string[], anonId: string | null, formCode: string | null) => void;
-  setAnswer: (questionId: string, optionId: string) => void;
+  setAnswer: (questionId: string, optionId: string, elapsedMs?: number) => void;
   next: (total: number) => void;
   prev: () => void;
   jump: (index: number, total: number) => void;
@@ -271,11 +272,14 @@ export const createQuizStore = ({
             });
           }
         },
-        setAnswer: (questionId, optionId) =>
+        setAnswer: (questionId, optionId, elapsedMs) =>
           set((store) => ({
             state: touch({
               ...store.state,
               answers: { ...store.state.answers, [questionId]: optionId },
+              ...(elapsedMs !== undefined && !store.state.answers[questionId]
+                ? { iqElapsedMs: { ...store.state.iqElapsedMs, [questionId]: elapsedMs } }
+                : {}),
               submittedAt: null,
             }),
           })),
@@ -335,6 +339,7 @@ export const createQuizStore = ({
               ...store.state,
               currentIndex: 0,
               answers: {},
+              iqElapsedMs: undefined,
               startedAt: Date.now(),
               attemptId: null,
               scaleCode: null,
@@ -371,6 +376,7 @@ export const createQuizStore = ({
             ...store.state,
             currentIndex: store.state.currentIndex,
             answers: store.state.submittedAt ? {} : store.state.answers,
+            iqElapsedMs: store.state.submittedAt ? undefined : store.state.iqElapsedMs,
             startedAt: store.state.startedAt,
             attemptId: store.state.submittedAt ? null : store.state.attemptId,
             scaleCode: store.state.submittedAt ? null : store.state.scaleCode,

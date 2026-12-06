@@ -220,6 +220,7 @@ export const iqAttemptAnswerSchema = z
     option_code: z.union([z.string(), z.number()]).optional(),
     value: z.union([z.string(), z.number()]).optional(),
     answered_at: z.string().optional(),
+    elapsed_ms: z.number().int().min(0).max(86400000).optional(),
     duration_ms: z.number().optional(),
     question_index: z.number().optional(),
   })

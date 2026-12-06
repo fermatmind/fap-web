@@ -206,6 +206,7 @@ export type SubmitAnswer = {
   option_code?: string | number;
   value?: string | number;
   question_index?: number;
+  elapsed_ms?: number;
   question_type?: string;
   answer?: Record<string, unknown>;
 };
@@ -3027,6 +3028,8 @@ function normalizeSubmitAnswers(answers: SubmitAnswer[]): SubmitAnswer[] {
       code: normalizedCode,
       ...(typeof answer.question_index === "number" ? { question_index: answer.question_index } : {}),
       ...(answer.question_type ? { question_type: answer.question_type } : {}),
+      ...(typeof answer.elapsed_ms === "number" && Number.isInteger(answer.elapsed_ms)
+        && answer.elapsed_ms >= 0 && answer.elapsed_ms <= 86400000 ? { elapsed_ms: answer.elapsed_ms } : {}),
       ...(answer.answer && typeof answer.answer === "object" ? { answer: answer.answer } : {}),
     };
   });

@@ -11,6 +11,19 @@ afterEach(() => {
 });
 
 describe("take attempt stores", () => {
+  it("retains IQ first-response timing for a resumed draft and drops it on reset", () => {
+    const scope = { slug: "iq-test-intelligence-quotient-assessment", anonId: "iq-timing", formCode: "IQ_MIXED_52" };
+    const store = createQuizStore(scope);
+    store.getState().setAnswer("q1", "A", 4300);
+    store.getState().setAnswer("q1", "B", 900);
+    store.getState().setAnswer("q2", "D");
+    const resumed = createQuizStore(scope);
+    expect(resumed.getState().state.answers).toEqual({ q1: "B", q2: "D" });
+    expect(resumed.getState().state.iqElapsedMs).toEqual({ q1: 4300 });
+    resumed.getState().resetAttempt();
+    expect(resumed.getState().state.iqElapsedMs).toBeUndefined();
+  });
+
   it("quiz clearAttemptMeta preserves answers while dropping stale attempt metadata", () => {
     const store = createQuizStore({
       slug: "mbti-personality-test-16-personality-types",

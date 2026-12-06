@@ -575,6 +575,7 @@ describe("IQ frontend API contract", () => {
           item_id: "FM-IQ-VSPR-MX-L3-0001",
           option_code: "B",
           question_index: 0,
+          elapsed_ms: 4200,
         },
         {
           question_id: "legacy_02",
@@ -619,7 +620,9 @@ describe("IQ frontend API contract", () => {
       attemptId: "attempt_iq_1",
       anonId: "anon_iq_123",
       durationMs: 180000,
+      answers: [{ question_id: "FM-IQ-VSPR-MX-L3-0001", elapsed_ms: 4200 }, { question_id: "legacy_02" }],
     });
+    expect((submitPayload.answers as Array<unknown>)[1]).not.toHaveProperty("elapsed_ms");
     expect(JSON.stringify(submitPayload.answers)).not.toMatch(/score|raw_score|iq_estimate|checkout|sku/i);
   });
 

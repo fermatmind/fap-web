@@ -109,12 +109,15 @@ export function normalizeIqQuestionsForTake({
 export function buildIqSubmitAnswers({
   questions,
   answersByQuestionId,
+  elapsedMsByQuestionId,
 }: {
   questions: IqTakeQuestion[];
   answersByQuestionId: Record<string, string>;
+  elapsedMsByQuestionId?: Record<string, number>;
 }): IqAttemptAnswer[] {
   return questions.map((question, questionIndex) => {
     const optionCode = answersByQuestionId[question.id] ?? "";
+    const elapsedMs = elapsedMsByQuestionId?.[question.id];
 
     return {
       ...(question.sourceQuestionId
@@ -122,6 +125,7 @@ export function buildIqSubmitAnswers({
         : { item_id: question.sourceItemId ?? question.id }),
       option_code: optionCode,
       question_index: questionIndex,
+      ...(elapsedMs !== undefined ? { elapsed_ms: elapsedMs } : {}),
     };
   });
 }

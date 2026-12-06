@@ -94,6 +94,7 @@ export function normalizeIqSubmitAnswers(answers: IqAttemptAnswer[]): SubmitAnsw
     option_code: answer.option_code,
     value: answer.value,
     ...(typeof answer.question_index === "number" ? { question_index: answer.question_index } : {}),
+    ...(answer.elapsed_ms !== undefined ? { elapsed_ms: answer.elapsed_ms } : {}),
   }));
 }
 

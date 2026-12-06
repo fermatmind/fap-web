@@ -461,6 +461,7 @@ function QuizTakeInner({
 
   const currentIndex = useQuizStore((store) => store.state.currentIndex);
   const answers = useQuizStore((store) => store.state.answers);
+  const iqElapsedMs = useQuizStore((store) => store.state.iqElapsedMs);
   const startedAt = useQuizStore((store) => store.state.startedAt);
   const attemptId = useQuizStore((store) => store.state.attemptId);
   const savedScaleCode = useQuizStore((store) => store.state.scaleCode);
@@ -485,6 +486,7 @@ function QuizTakeInner({
   const mountedRef = useRef(true);
   const takeFlowRef = useRef(createTakeFlowController());
   const latestAnswersRef = useRef<Record<string, string>>(answers);
+  const iqQuestionClock = useRef<{ id: string; start: number } | null>(null);
   const ensureAttemptPromiseRef = useRef<Promise<string | null> | null>(null);
   const submitInFlightRef = useRef(false);
   const ownerDeliveryAttemptIdRef = useRef<string | null>(null);
@@ -1130,6 +1132,17 @@ function QuizTakeInner({
   const question = questions[currentIndex];
   const selectedOptionId = question ? answers[question.id] : undefined;
   const loadError = authBlockError ?? questionsError;
+  const timedQuestionId = isMixed52Iq && !questionsLoading && !loadError && !selectedOptionId ? question?.id : undefined;
+  useEffect(() => {
+    if (!timedQuestionId || document.hidden) return;
+    iqQuestionClock.current = { id: timedQuestionId, start: performance.now() };
+    const invalidate = () => { if (document.hidden) iqQuestionClock.current = null; };
+    document.addEventListener("visibilitychange", invalidate);
+    return () => {
+      iqQuestionClock.current = null;
+      document.removeEventListener("visibilitychange", invalidate);
+    };
+  }, [startedAt, timedQuestionId]);
   const answeredCount = useMemo(
     // Owner delivery loads one item at a time; the draft retains earlier answers.
     // Submission restores and validates the full question inventory before sending.
@@ -1293,7 +1306,11 @@ function QuizTakeInner({
 
   const handleAnswerSelection = useCallback((questionId: string, code: string) => {
     const shouldPrimeAttempt = !attemptId && !matchesSavedAttempt && Object.keys(latestAnswersRef.current).length === 0;
-    setAnswer(questionId, code);
+    const clock = iqQuestionClock.current;
+    const elapsedMs = clock?.id === questionId && !document.hidden
+      ? Math.min(86400000, Math.round(performance.now() - clock.start))
+      : undefined;
+    setAnswer(questionId, code, elapsedMs);
 
     if (shouldPrimeAttempt) {
       void ensureAttempt();
@@ -1315,6 +1332,7 @@ function QuizTakeInner({
           answers: buildIqSubmitAnswers({
             questions: questionSnapshot,
             answersByQuestionId: answersSnapshot,
+            elapsedMsByQuestionId: isMixed52Iq ? iqElapsedMs : undefined,
           }),
           duration_ms: durationMs,
           profile: isMixed52Iq ? profileRef.current : undefined,
@@ -1385,7 +1403,7 @@ function QuizTakeInner({
       trackEvent("submit_attempt", eventPayload);
     }
     return resultAttemptId;
-  }, [anonId, attribution, entryContext.entrySurface, entryContext.landingPath, entryContext.sourcePageType, entryContext.targetAction, entryContext.testSlug, isFlowActive, isIqScale, isMixed52Iq, isRiasecScale, locale, normalizedScaleCode, questions, runWithAuthRetry, slug, startedAt, testKpiMetadata, trackingAttribution]);
+  }, [anonId, attribution, entryContext.entrySurface, entryContext.landingPath, entryContext.sourcePageType, entryContext.targetAction, entryContext.testSlug, isFlowActive, iqElapsedMs, isIqScale, isMixed52Iq, isRiasecScale, locale, normalizedScaleCode, questions, runWithAuthRetry, slug, startedAt, testKpiMetadata, trackingAttribution]);
 
   const handleSubmit = async (pendingSelection?: LastSelectionContext, runId?: number): Promise<string | null> => {
     if (submitInFlightRef.current || staleDraftError) {
