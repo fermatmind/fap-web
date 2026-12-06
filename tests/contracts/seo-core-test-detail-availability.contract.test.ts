@@ -425,17 +425,18 @@ describe("SEO core test detail availability", () => {
       expect(root.querySelector(`a[href^="/${locale}/tests/${slug}/take"]`)).toBeTruthy();
       const details = root.querySelector('[data-testid="assessment-published-details"]');
       if (slug === SCALE_CANONICAL_SLUG_MAP.IQ_RAVEN) {
-        expect(metadata.title).toMatch(locale === "zh" ? /免费在线智商测试/u : /Free Online IQ Test with Results/u);
-        expect(metadata.description).toMatch(locale === "zh" ? /免注册、免填邮箱/u : /No sign-up or email required/u);
-        expect(root.querySelector("#trio-insight-heading")).toHaveTextContent(
-          locale === "zh" ? "图形矩阵推理示例" : "Matrix reasoning example",
-        );
+        expect(metadata.title).toMatch(locale === "zh" ? /免费在线智商测试/u : /Free Online IQ Test.*52 Questions/u);
+        expect(metadata.description).toMatch(locale === "zh" ? /无需注册/u : /No account is required/iu);
+        expect(root.querySelector('a[href="#take-the-test"]')).toBeTruthy();
+        expect(root.querySelector("#take-the-test")).toBeTruthy();
+        expect(root.querySelector("#iq52-scoring-formulas")).toHaveTextContent("100 + 15");
         expect(root.querySelector("#iq-score-ranges")).toHaveTextContent("49.5%");
         expect(root.querySelector("#iq-historical-estimates")?.querySelectorAll("article")).toHaveLength(8);
         expect(root.querySelector("#faq summary")).toHaveTextContent(
-          locale === "zh" ? "交卷后能马上看结果吗" : "do I get results right away",
+          locale === "zh" ? "费马智商测试免费吗" : "Is the FermatMind IQ test free?",
         );
-        expect(root.querySelector(`a[href="/${locale}/tests/${slug}/take?form=IQ_MIXED_52"]`)).toBeTruthy();
+        expect(root.querySelectorAll("#faq details")).toHaveLength(7);
+        expect(root.querySelector(`a[href="/${locale}/tests/${slug}/take?form=IQ_MIXED_52&skin=iq-an"]`)).toBeTruthy();
         expect(root.querySelector(`a[href="/${locale}/reports/samples/iq52"]`)).toBeTruthy();
         expect(root.textContent).not.toMatch(/另有 40 题|30 题 · 约 20 分钟/u);
         expect(details).toBeNull();

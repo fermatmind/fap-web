@@ -128,7 +128,10 @@ export function IqAnLanding({ takeHref, locale }: { takeHref: string | null; loc
     </header>
 
     <section className={styles.starter} id="take-the-test" aria-label={t("首页作答区", "Questions on this page", "網頁作答區")}>
-      {destination ? <IqInlineStart takeHref={destination} locale={locale} editorial /> : <p role="status">{t("作答入口暂不可用。", "The test is temporarily unavailable.", "目前無法開始作答。")}</p>}
+      {destination ? <>
+        <IqInlineStart takeHref={destination} locale={locale} editorial />
+        <a className={styles.starterFallback} href={destination}>{t("打开专注答题页", "Open the dedicated test page", "開啟專心作答頁")}</a>
+      </> : <p role="status">{t("作答入口暂不可用。", "The test is temporarily unavailable.", "目前無法開始作答。")}</p>}
     </section>
 
     <nav className={styles.toc} aria-label={t("本页导览", "On this page", "本頁導覽")}>

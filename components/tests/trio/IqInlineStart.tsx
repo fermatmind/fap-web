@@ -51,6 +51,6 @@ export function IqInlineStart({ takeHref, editorial = false, locale = "zh" }: {
       {visible ? <TakeClient slug={IQ_PUBLIC_SLUG} testTitle={testTitle} scaleCode={IQ_CANONICAL_SCALE_CODE}
         formCode={IQ_MIXED_52_BANK_ID} questionCount={52} inlineContinueHref={takeHref} inlineEditorial={editorial} /> : loading}
     </Suspense>
-    <noscript><p><a href={takeHref}>{takeLabel}</a></p></noscript>
+    {!editorial && <noscript><p><a href={takeHref}>{takeLabel}</a></p></noscript>}
   </div>;
 }
