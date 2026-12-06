@@ -3,6 +3,7 @@ import { PDFDocument } from "pdf-lib";
 import { downloadResultPdf } from "./download";
 
 const A4 = [595.28, 841.89] as const;
+const desktopViewport = { width: 1280, height: 900 };
 const margin = 28.35;
 const printableWidth = A4[0] - 2 * margin;
 const excluded = [
@@ -13,8 +14,8 @@ const excluded = [
 
 function textRows(root: HTMLElement) {
   const rootTop = root.getBoundingClientRect().top;
-  const range = document.createRange();
-  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+  const range = root.ownerDocument.createRange();
+  const walker = root.ownerDocument.createTreeWalker(root, NodeFilter.SHOW_TEXT);
   const rows: [number, number][] = [];
   for (let node = walker.nextNode(); node; node = walker.nextNode()) {
     if (!node.textContent?.trim()) continue;
@@ -77,20 +78,51 @@ function pageCuts(image: HTMLCanvasElement, rows: [number, number][], scale: num
 }
 
 async function captureReport(source: HTMLElement) {
-  const width = Math.ceil(source.getBoundingClientRect().width);
-  if (!source.isConnected || width < 200 || source.querySelector("[data-holland-chapters-loading]")) {
+  if (!source.isConnected || source.querySelector("[data-holland-chapters-loading]")) {
     throw new Error("REPORT_NOT_READY");
   }
 
-  const root = source.cloneNode(true) as HTMLElement;
-  const host = document.createElement("div");
-  Object.assign(host.style, { position: "fixed", top: "0", left: "-20000px", width: `${width}px`, pointerEvents: "none" });
-  host.inert = true;
-  root.style.width = `${width}px`;
-  root.style.margin = "0";
-  host.append(root);
-  source.after(host);
+  // The iframe viewport controls media queries. A wide element alone still uses mobile CSS.
+  const template = document.implementation.createHTMLDocument();
+  const policy = template.createElement("meta");
+  policy.httpEquiv = "Content-Security-Policy";
+  policy.content = "script-src 'none'; object-src 'none'; frame-src 'none'";
+  template.head.append(policy);
+  const base = template.createElement("base");
+  base.href = document.baseURI;
+  template.head.append(base);
+  for (const [original, copy] of [[document.documentElement, template.documentElement], [document.body, template.body]]) {
+    for (const { name, value } of original.attributes) copy.setAttribute(name, value);
+  }
+  template.documentElement.style.overflow = "hidden";
+  template.documentElement.style.setProperty("-webkit-text-size-adjust", "100%");
+  template.documentElement.style.setProperty("text-size-adjust", "100%");
+  for (const style of document.querySelectorAll<HTMLLinkElement | HTMLStyleElement>('link[rel="stylesheet"], style')) {
+    if (style instanceof HTMLLinkElement && style.disabled) continue;
+    template.head.append(template.importNode(style, true));
+  }
+
+  const frame = document.createElement("iframe");
+  // WebKit needs DOM image load callbacks in the frame. Its CSP blocks scripts in the cloned markup.
+  frame.setAttribute("sandbox", "allow-same-origin allow-scripts");
+  frame.setAttribute("aria-hidden", "true");
+  frame.tabIndex = -1;
+  Object.assign(frame.style, {
+    position: "fixed", top: "0", left: "-20000px", border: "0", pointerEvents: "none",
+    width: `${desktopViewport.width}px`, height: `${desktopViewport.height}px`, maxWidth: "none",
+  });
   try {
+    const loaded = new Promise<void>(resolve => frame.addEventListener("load", () => resolve(), { once: true }));
+    frame.srcdoc = `<!doctype html>${template.documentElement.outerHTML}`;
+    document.body.append(frame);
+    await loaded;
+    const printDocument = frame.contentDocument;
+    if (!printDocument?.body) throw new Error("REPORT_CAPTURE_UNAVAILABLE");
+    if (Array.from(printDocument.querySelectorAll<HTMLLinkElement>('link[rel="stylesheet"]')).some(link => !link.sheet)) {
+      throw new Error("REPORT_STYLES_UNAVAILABLE");
+    }
+
+    const root = printDocument.importNode(source, true);
     const originalCanvases = source.querySelectorAll("canvas");
     root.querySelectorAll("canvas").forEach((canvas, index) => {
       const original = originalCanvases[index];
@@ -106,7 +138,16 @@ async function captureReport(source: HTMLElement) {
     }
     root.querySelectorAll(excluded).forEach(element => element.remove());
     root.querySelectorAll("details").forEach(details => { details.open = true; });
-    await document.fonts.ready;
+    let branch: HTMLElement = root;
+    for (let ancestor = source.parentElement; ancestor && ancestor !== document.body; ancestor = ancestor.parentElement) {
+      const wrapper = printDocument.importNode(ancestor, false);
+      wrapper.append(branch);
+      branch = wrapper;
+    }
+    printDocument.body.append(branch);
+    const width = Math.ceil(root.getBoundingClientRect().width);
+    if (width < 200) throw new Error("REPORT_CAPTURE_SIZE");
+    await printDocument.fonts.ready;
     await Promise.all(Array.from(root.querySelectorAll("img"), async image => {
       if (image.getClientRects().length > 0) {
         image.loading = "eager";
@@ -125,7 +166,7 @@ async function captureReport(source: HTMLElement) {
     });
     return { image, rows, scale: image.height / height };
   } finally {
-    host.remove();
+    frame.remove();
   }
 }
 
