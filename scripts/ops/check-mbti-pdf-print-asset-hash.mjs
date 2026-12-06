@@ -5,7 +5,7 @@ import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import path from "node:path";
 
 const ROOT = process.cwd();
-const EXPECTED_PRINT_ASSET_HASH = "sha256:1879916946091239d450321119c1136692af81d6f78f025d30c4c07fc9762d12";
+const EXPECTED_PRINT_ASSET_HASH = "sha256:2d66f183254700e2f60736ac62b632601413bfc5b1c20854aa0210229044f82b";
 
 const PRINT_ASSET_INPUTS = [
   "app/(localized)/[locale]/(app)/result/[id]",

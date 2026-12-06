@@ -7,7 +7,7 @@ describe("English assessment search copy", () => {
     ["MBTI", "Free MBTI Personality Test", "free 16-type result"],
     ["BIG5_OCEAN", "OCEAN", "30 facets"],
     ["ENNEAGRAM", "9-Type", "105-item Enneagram self-report"],
-    ["IQ_RAVEN", "Matrix Reasoning", "Free basic results"],
+    ["IQ_RAVEN", "52 Mixed Reasoning", "correct-answer count and accuracy"],
     ["EQ_60", "Emotional Intelligence", "self-report"],
     ["RIASEC", "Holland Code", "three-letter code"],
   ] as const)("gives %s a distinct English search title and an accurate description", (code, term, explanation) => {
@@ -20,7 +20,6 @@ describe("English assessment search copy", () => {
       expect(en.seoDescription).toContain("93 questions");
       expect(en.seoDescription).toContain("144");
     }
-    if (code === "IQ_RAVEN") expect(en.seoDescription).toContain("no substitute for professional IQ assessment");
     if (code !== "EQ_60") expect(en.seoTitle).not.toEqual(en.title);
     expect(en.seoTitle!.length).toBeLessThan(65);
     expect(en.seoDescription!.length).toBeLessThan(180);
@@ -32,8 +31,8 @@ describe("English assessment search copy", () => {
   });
 
   it.each([
-    ["IQ_RAVEN", "zh", "免费智商测试（IQ）", "免费智商测试（IQ）：原创30题图形推理与成绩解读", "30道原创图形与矩阵推理题"],
-    ["IQ_RAVEN", "en", "Free IQ Test", "Free IQ Test: 30 Matrix Reasoning Questions & Free Results", "30 original visual matrix reasoning questions"],
+    ["IQ_RAVEN", "zh", "免费智商测试（IQ）", "免费智商测试（IQ）：52 题综合推理与成绩解读", "完成 52 道推理题与任务"],
+    ["IQ_RAVEN", "en", "Free IQ Test", "Free IQ Test: 52 Mixed Reasoning Questions & Free Results", "52 mixed reasoning questions and tasks"],
     ["MBTI", "zh", "MBTI 16 型人格免费测试", "MBTI测试免费版（93/144题完整版）：16型人格与荣格八维解析", "了解你的 16 型人格结果与四组偏好。"],
     ["MBTI", "en", "Free 16-Type MBTI-Style Personality Test", "Free MBTI Personality Test with Results", "Both versions include free basic results."],
     ["RIASEC", "zh", "霍兰德职业兴趣测试（免费版）", "霍兰德职业兴趣测试免费版（60题）：RIASEC 三字代码与职业探索", "60 题约 8 分钟"],

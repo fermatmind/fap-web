@@ -423,13 +423,18 @@ describe("SEO core test detail availability", () => {
         expect(headings[0]).toHaveTextContent("霍兰德职业兴趣测试（60题免费版）");
       }
       expect(root.querySelector(`a[href^="/${locale}/tests/${slug}/take"]`)).toBeTruthy();
-      expect(root.querySelector('[data-testid="assessment-published-details"]')).toHaveTextContent(
-        locale === "zh" ? "后端权威可见正文。" : "Backend-authoritative visible body.",
-      );
+      const details = root.querySelector('[data-testid="assessment-published-details"]');
+      if (slug === SCALE_CANONICAL_SLUG_MAP.IQ_RAVEN) {
+        expect(root.querySelector(`a[href="/${locale}/tests/${slug}/take?form=IQ_MIXED_52"]`)).toBeTruthy();
+        expect(root.querySelector(`a[href="/${locale}/reports/samples/iq52"]`)).toBeTruthy();
+        expect(details).toBeNull();
+      } else {
+        expect(details).toHaveTextContent(locale === "zh" ? "后端权威可见正文。" : "Backend-authoritative visible body.");
+      }
     }
   );
 
-  it.each(CORE_SCALES.filter(({ code }) => ["BIG5_OCEAN", "ENNEAGRAM", "IQ_RAVEN", "EQ_60"].includes(code)))(
+  it.each(CORE_SCALES.filter(({ code }) => ["BIG5_OCEAN", "ENNEAGRAM", "EQ_60"].includes(code)))(
     "renders authoritative intro for $code without redundant illustrated-page cards",
     async ({ slug }) => {
       const lookup = lookupFor(slug, "zh");
