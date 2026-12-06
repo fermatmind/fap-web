@@ -1,3 +1,4 @@
+import { getPublicIqEntry } from "@/lib/iq/publicEntry";
 import { CAREER_ASSESSMENT_LANDING_PATH } from "@/lib/career/assessmentEntry";
 import { Container } from "@/components/layout/Container";
 import { BrandLogo } from "@/components/layout/BrandLogo";
@@ -34,7 +35,7 @@ export function SiteFooter({ locale = "en", allowWebViewImageStyles }: { locale?
     { href: "/tests/big-five-personality-test-ocean-model", label: label("大五人格", "Big Five", "大五人格") },
     { href: "/tests/enneagram-personality-test-nine-types", label: label("九型人格", "Enneagram", "九型人格") },
     { href: "/tests/holland-career-interest-test-riasec", label: label("霍兰德职业兴趣测试", "RIASEC", "霍蘭德職業興趣測驗") },
-    { href: "/tests/iq-test-intelligence-quotient-assessment", label: label("智商测试", "IQ", "IQ 推理練習") },
+    { href: "/tests/iq-test-intelligence-quotient-assessment", label: getPublicIqEntry(locale).title },
   ]);
 
   const articleLinks =

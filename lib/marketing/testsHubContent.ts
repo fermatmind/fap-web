@@ -195,11 +195,12 @@ function projectPublicCards(items: HubTestCardItem[], locale: DisplayLocale): Hu
   return filterVisiblePublicTestEntries(items).map((item) => {
     const slug = extractTestSlugFromEntryHref(item.detailsHref ?? item.href) ?? item.key;
     if (slug === IQ_PUBLIC_SLUG) {
-      const { description, questionsLabel, durationLabel, action } = getPublicIqEntry(locale);
+      const { title, description, questionsLabel, durationLabel, action } = getPublicIqEntry(locale);
       const detailsHref = `/${locale}${IQ_CANONICAL_PUBLIC_PATH}`;
       const href = `${detailsHref}/take?form=${IQ_MIXED_52_BANK_ID}`;
       return {
         ...item,
+        title,
         description,
         questionsLabel,
         durationLabel,

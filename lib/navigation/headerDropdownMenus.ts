@@ -1,3 +1,4 @@
+import { getPublicIqEntry } from "@/lib/iq/publicEntry";
 import { DISC_LANDING_PATH } from "@/lib/questionnaires/discRoutes";
 import { CAREER_ASSESSMENT_LANDING_PATH } from "@/lib/career/assessmentEntry";
 import { getSelfUnderstandingMenu } from "@/lib/navigation/selfUnderstandingResources";
@@ -26,7 +27,7 @@ const HEADER_DROPDOWN_MENUS: Record<DisplayLocale, HeaderDropdownRegistry> = {
       { href: "/tests/mbti-personality-test-16-personality-types", label: "MBTI 性格測驗" },
       { href: "/tests/holland-career-interest-test-riasec", label: "霍蘭德職業興趣測驗" },
       { href: CAREER_ASSESSMENT_LANDING_PATH, label: "職涯測驗" },
-      { href: "/tests/iq-test-intelligence-quotient-assessment", label: "IQ 推理練習" },
+      { href: "/tests/iq-test-intelligence-quotient-assessment", label: getPublicIqEntry("zh-TW").title },
       { href: "/tests/big-five-personality-test-ocean-model", label: "大五人格測驗" },
       { href: "/tests/enneagram-personality-test-nine-types", label: "九型人格測驗" },
       { href: "/tests/jung-test", label: "榮格十二原型測驗" },
@@ -68,7 +69,7 @@ const HEADER_DROPDOWN_MENUS: Record<DisplayLocale, HeaderDropdownRegistry> = {
       { href: "/tests/mbti-personality-test-16-personality-types", label: "MBTI personality test" },
       { href: "/tests/holland-career-interest-test-riasec", label: "RIASEC career interest test" },
       { href: CAREER_ASSESSMENT_LANDING_PATH, label: "Career Assessment" },
-      { href: "/tests/iq-test-intelligence-quotient-assessment", label: "IQ assessment" },
+      { href: "/tests/iq-test-intelligence-quotient-assessment", label: getPublicIqEntry("en").title },
       { href: "/tests/big-five-personality-test-ocean-model", label: "Big Five personality test" },
       { href: "/tests/enneagram-personality-test-nine-types", label: "Enneagram test" },
       { href: "/tests/jung-test", label: "Jung Archetype Test" },
@@ -103,7 +104,7 @@ const HEADER_DROPDOWN_MENUS: Record<DisplayLocale, HeaderDropdownRegistry> = {
       { href: "/tests/mbti-personality-test-16-personality-types", label: "MBTI 性格测试" },
       { href: "/tests/holland-career-interest-test-riasec", label: "霍兰德职业兴趣测试" },
       { href: CAREER_ASSESSMENT_LANDING_PATH, label: "职业测试" },
-      { href: "/tests/iq-test-intelligence-quotient-assessment", label: "智商测试" },
+      { href: "/tests/iq-test-intelligence-quotient-assessment", label: getPublicIqEntry("zh").title },
       { href: "/tests/big-five-personality-test-ocean-model", label: "大五人格测试" },
       { href: "/tests/enneagram-personality-test-nine-types", label: "九型人格测试" },
       { href: "/tests/jung-test", label: "荣格十二原型测试" },

@@ -235,9 +235,19 @@ describe("homepage v1 core grid contract", () => {
     expect(screen.queryByLabelText("推荐指数 5 星")).not.toBeInTheDocument();
     const iqLink = screen.getByRole("link", { name: /Try 52 mixed reasoning questions and related tasks/ });
     expect(iqLink).toHaveAttribute("href", "/en/tests/iq-test-intelligence-quotient-assessment");
+    expect(within(iqLink).getByRole("heading", { name: "IQ Test" })).toBeVisible();
     expect(iqLink).toHaveTextContent("52 questions");
     expect(iqLink).toHaveTextContent("About 30 minutes");
     expect(iqLink).not.toHaveTextContent("30 questions");
+  });
+
+  it("uses the localized name and action for the Traditional Chinese IQ card", async () => {
+    render(<HomePageExperience locale="zh-TW" copy={await getHomePageContent("zh-TW")} />);
+    const iqHeading = screen.getByRole("heading", { name: "智力測驗", exact: true });
+    const iqLink = iqHeading.closest("a");
+    expect(iqLink).toHaveAttribute("href", "/zh-TW/tests/iq-test-intelligence-quotient-assessment");
+    expect(iqLink).toHaveTextContent("開始免費智力測驗。");
+    expect(iqLink).toHaveTextContent("52 題");
   });
 
   it("renders six core test cards without separate descriptions", async () => {

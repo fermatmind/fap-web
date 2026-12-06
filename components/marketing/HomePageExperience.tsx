@@ -494,12 +494,9 @@ function HomepageTrustStripV1({ locale, copy }: { locale: DisplayLocale; copy: H
 }
 
 function getCoreTestDisplayTitle(locale: DisplayLocale, item: HomeCoreTestItem): string {
-  if (locale !== "zh") return item.title;
-
   const key = getCoreTestKey(item);
-
-  if (key === "big-five-personality-test-ocean-model") return "大五人格测试";
-  if (key === IQ_PUBLIC_SLUG) return "智商测试";
+  if (key === IQ_PUBLIC_SLUG) return getPublicIqEntry(locale).title;
+  if (locale === "zh" && key === "big-five-personality-test-ocean-model") return "大五人格测试";
 
   return item.title;
 }
