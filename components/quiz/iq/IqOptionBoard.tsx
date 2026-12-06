@@ -119,7 +119,7 @@ export function IqOptionBoard({
         data-testid={`iq-option-board-${layoutMode === "responsive" ? "text" : layoutMode}`}
         role="radiogroup"
         aria-label={`iq-options-${questionId}`}
-        className={focused ? focusedStyles.textBoard : cn("grid gap-2.5", layoutMode === "desktop" ? "grid-cols-2" : layoutMode === "responsive" && "sm:grid-cols-2")}
+        className={focused ? focusedStyles.textBoard : cn("grid gap-[var(--fm-space-3)]", layoutMode === "desktop" ? "grid-cols-2" : layoutMode === "responsive" && "sm:grid-cols-2")}
       >
         {normalized.map((option, index) => {
           const selected = value === option.code;

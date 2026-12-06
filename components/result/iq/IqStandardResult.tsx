@@ -107,7 +107,9 @@ export function IqStandardResult({ locale, presentation, sample = false, notice,
           </div>}
         </div>}
         <dl className="stats">
-          <div><dt>{formLabel}</dt><dd>{form}</dd></div>
+          {standardScore === null && !rawOnly && correct !== null
+            ? <div data-testid="iq-correct-count"><dt>{correctLabel}</dt><dd>{correctCount}</dd></div>
+            : <div><dt>{formLabel}</dt><dd>{form}</dd></div>}
           <div data-testid="iq-accuracy"><dt>{creditLabel}</dt><dd>{accuracy}</dd></div>
           <div lang={mixed52Beta ? "en" : undefined}><dt>{rawOnly ? t("计分规则", "計分規則", "Scoring") : modelLabel}</dt><dd title={referenceSource ?? undefined}>
             {rawOnly ? t("答对一题得 1 分", "答對一題得 1 分", "1 point per correct answer") : modelName}
