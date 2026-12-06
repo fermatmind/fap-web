@@ -243,7 +243,7 @@ describe("homepage v1 core grid contract", () => {
 
   it("uses the localized name and action for the Traditional Chinese IQ card", async () => {
     render(<HomePageExperience locale="zh-TW" copy={await getHomePageContent("zh-TW")} />);
-    const iqHeading = screen.getByRole("heading", { name: "智力測驗", exact: true });
+    const iqHeading = screen.getByRole("heading", { name: /^智力測驗$/ });
     const iqLink = iqHeading.closest("a");
     expect(iqLink).toHaveAttribute("href", "/zh-TW/tests/iq-test-intelligence-quotient-assessment");
     expect(iqLink).toHaveTextContent("開始免費智力測驗。");
