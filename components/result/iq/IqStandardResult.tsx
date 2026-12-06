@@ -22,7 +22,7 @@ const questionTypes = [
 
 export type StandardPresentation = Pick<IqResultPresentation,
   "total" | "correct" | "percentCorrect" | "standardScore" | "scoreKind" | "referenceSource" | "dimensions" | "blocked"
-> & Partial<Pick<IqResultPresentation, "durationMs" | "percentile" | "referencePopulation">>;
+> & Partial<Pick<IqResultPresentation, "durationMs" | "percentile" | "referencePopulation" | "irt">>;
 
 function percent(value: number | null) {
   return value === null ? "—" : `${Number(value.toFixed(1))}%`;
@@ -35,6 +35,14 @@ export function IqStandardResult({ locale, presentation, sample = false, notice,
   const t = iqText(locale);
   const { total, correct, percentCorrect, standardScore, scoreKind, referenceSource, dimensions, blocked } = presentation;
   const title = t("智商测试", "智商測驗", "IQ Test");
+  const { irt } = presentation;
+  const irtNotice = irt?.status === "invalid"
+    ? t("本次作答未达到参考分的估算条件，仍可查看答对题数和正确率。建议在安静环境下重测。", "本次作答未達到參考分的估算條件，仍可查看答對題數和答對率。建議在安靜環境下重測。", "This attempt did not meet the criteria for estimating a reference score. Your correct answers and accuracy are available. Consider retaking the test in a quiet setting.")
+    : irt?.status === "caution"
+      ? t("本次得分接近低分段边界，单次估算波动较大，建议复测确认。", "本次得分接近低分段邊界，單次估算波動較大，建議複測確認。", "This result is near the lower end of the scale and may vary. Consider retaking the test.")
+      : irt?.status === "unavailable"
+        ? t("暂无法估算参考分。", "暫時無法估算參考分。", "The reference score is currently unavailable.")
+        : null;
   const rawOnly = total === 52 && standardScore === null;
   const complete = total === 40 || total === 52;
   const form = total === null ? "—" : t(`${complete ? "完整测试 · " : ""}${total} 题`, `${complete ? "完整測驗 · " : ""}${total} 題`, `${complete ? "Complete · " : ""}${total} questions`);
@@ -55,11 +63,11 @@ export function IqStandardResult({ locale, presentation, sample = false, notice,
   const formLabel = t("题本", "題本", "Test");
   const creditLabel = t("答题正确率", "答對率", "Answer accuracy");
   const correctLabel = t("答对题数", "答對題數", "Correct answers");
-  const modelLabel = mixed52Beta ? "Reference curve" : t("参考曲线", "參考曲線", "Reference curve");
-  const scoreLabel = t("费马参考量尺上的 IQ 分数", "費馬參考量尺上的 IQ 分數", "IQ score on the FermatMind reference scale");
+  const modelLabel = irt ? t("计分模型", "計分模型", "Scoring model") : mixed52Beta ? "Reference curve" : t("参考曲线", "參考曲線", "Reference curve");
+  const scoreLabel = irt ? t("模型估算参考分", "模型估算參考分", "Model-estimated reference score") : t("费马参考量尺上的 IQ 分数", "費馬參考量尺上的 IQ 分數", "IQ score on the FermatMind reference scale");
   const correctCount = correct !== null && total !== null ? `${correct}/${total}` : "—";
   const accuracy = percent(percentCorrect);
-  const summary = sample ? [title, `${formLabel} · ${form}`, `${rawOnly ? correctLabel : scoreLabel} · ${rawOnly ? correctCount : standardScore ?? "—"}`,
+  const summary = sample ? [title, `${formLabel} · ${form}`, `${rawOnly ? correctLabel : scoreLabel} · ${rawOnly ? correctCount : irt?.label ?? standardScore ?? "—"}`,
     ...(!rawOnly && total === 52 ? [`${correctLabel} · ${correctCount}`] : []),
     `${creditLabel} · ${accuracy}`, ...rows.filter(row => row.accuracy !== null).map(row => `${row.label} · ${row.correct}/${row.total} · ${percent(row.accuracy)}`)].join("\n") : undefined;
   const durationMs = presentation.durationMs;
@@ -90,13 +98,16 @@ export function IqStandardResult({ locale, presentation, sample = false, notice,
           {!rawOnly && <h2>{scoreLabel}</h2>}
         </div>
         {notice && <p role="status">{notice}</p>}
+        {irtNotice && <p role="status" data-testid="iq-irt-validity">{irtNotice}</p>}
         {rawOnly ? <div className="distribution raw-result">
           <IqAccuracyChart correct={correct} total={52} correctCount={correctCount}
             accuracy={accuracy} correctLabel={correctLabel} accuracyLabel={creditLabel} />
         </div> : <div className="distribution" data-testid="iq-standard-score-module" lang={total === 52 ? "en" : undefined}>
-          <ScoreDistribution score={standardScore} locale={total === 52 || locale === "en" ? "en" : "zh"} displayLocale={locale} showCaption={false} />
+          <ScoreDistribution score={standardScore} scoreLabel={irt?.label} locale={total === 52 || locale === "en" ? "en" : "zh"} displayLocale={locale} showCaption={false} />
           {total === 52 ? <div className="chart-caption">
             <p>IQ score · mean 100, SD 15</p>
+            {irt && <p lang={locale}>{t("参考分基于 3PL-IRT 预设参数，尚无人群常模。", "參考分基於 3PL-IRT 預設參數，尚無人群常模。", "The reference score uses preset 3PL-IRT parameters without population norms.")}</p>}
+            {irt?.interval && <p lang={locale} data-testid="iq-irt-interval">{t("95% 模型估算区间", "95% 模型估算區間", "95% model interval")} · {irt.interval.join("–")}</p>}
             {mixed52Beta && <p>The curve shows the designed reference model for this form. The score of {standardScore} comes from the answers in this {sample ? "sample report" : "report"}.</p>}
           </div> : <div className="chart-caption">
             <p>{t("IQ 分数 · 均值 100，标准差 15", "IQ 分數 · 平均值 100，標準差 15", "IQ score · mean 100, SD 15")}</p>
@@ -128,12 +139,12 @@ export function IqStandardResult({ locale, presentation, sample = false, notice,
         <div><ul>
           {scoringNotes.filter(Boolean).map(note => <li key={note}>{note}</li>)}
           {elapsed && <li>{t(`用时 ${elapsed} 分钟。`, `用時 ${elapsed} 分鐘。`, `Time taken: ${elapsed} min.`)}</li>}
-          {presentation.percentile != null && <li>{beta ? t("模型参考百分位", "模型參考百分位", "Model-reference percentile") : t("参考样本百分位", "參考樣本百分位", "Reference-sample percentile")} · {presentation.percentile.toFixed(2)}%</li>}
+          {presentation.percentile != null && <li>{beta || irt ? t("模型参考百分位", "模型參考百分位", "Model-reference percentile") : t("参考样本百分位", "參考樣本百分位", "Reference-sample percentile")} · {presentation.percentile.toFixed(2)}%</li>}
           {presentation.referencePopulation && <li>{t("参考样本", "參考樣本", "Reference population")} · {presentation.referencePopulation}</li>}
         </ul></div>
       </details>
       <IqResultShare locale={locale} total={total} summary={summary} samplePdfHref={samplePdfHref} onDownload={onDownload} pending={pending} />
-      <IqResultEditorial locale={locale} accuracy={percentCorrect} referenceScore={standardScore}
+      <IqResultEditorial locale={locale} accuracy={percentCorrect} referenceScore={irt ? null : standardScore}
         benchmark={total === 40 && beta} form={form} rows={rows} sample={sample} />
     </div>
   </div>;

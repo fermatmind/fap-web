@@ -66,8 +66,8 @@ export function IqReferenceCurveGraphic({ fraction, ticks, axisLabel, verticalLa
   );
 }
 
-export function ScoreDistribution({ score, locale, displayLocale, showValue = true, showCaption = true }: {
-  score: number | null; locale: Locale; displayLocale: DisplayLocale; showValue?: boolean; showCaption?: boolean;
+export function ScoreDistribution({ score, locale, displayLocale, scoreLabel, showValue = true, showCaption = true }: {
+  score: number | null; scoreLabel?: string | null; locale: Locale; displayLocale: DisplayLocale; showValue?: boolean; showCaption?: boolean;
 }) {
   const zh = locale === "zh";
   const copy = (source: string, traditional: string) => assessmentChineseCopy(displayLocale, source, traditional);
@@ -75,7 +75,7 @@ export function ScoreDistribution({ score, locale, displayLocale, showValue = tr
     ? copy("参考分布示意，显示范围55至145", "參考分布示意，顯示範圍55至145")
     : "Illustrative reference distribution, display range 55 to 145";
   return <figure className="m-0">
-    {showValue && <div className="mb-3 text-[clamp(3rem,5vw,3.625rem)] leading-none font-bold tracking-tight tabular-nums" data-testid="iq-standard-score-value">{score ?? "—"}</div>}
+    {showValue && <div className="mb-3 text-[clamp(3rem,5vw,3.625rem)] leading-none font-bold tracking-tight tabular-nums" data-testid="iq-standard-score-value">{scoreLabel ?? score ?? "—"}</div>}
     <IqReferenceCurveGraphic fraction={score === null ? null : (score - 55) / 90}
       ticks={SCORE_TICKS} axisLabel="IQ" label={chartLabel}
       verticalLabel={zh ? copy("参考频率", "參考頻率") : "Reference frequency"} />

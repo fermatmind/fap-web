@@ -80,6 +80,7 @@ export function IqResultShell({ locale, displayLocale = locale, reportData, resu
   const zh = locale === "zh";
   const copy = (source: string, traditional: string) => assessmentChineseCopy(displayLocale, source, traditional);
   const beta = presentation.scoreKind === "beta_reference";
+  const modelPercentile = beta || presentation.irt !== undefined;
   const percentileText = beta && presentation.percentile !== null
     ? `${presentation.percentile.toFixed(2)}%` : percent(presentation.percentile);
   const correctText = presentation.correct !== null && presentation.total !== null
@@ -100,10 +101,10 @@ export function IqResultShell({ locale, displayLocale = locale, reportData, resu
       {viewModel.lockedMessage ? <Alert><span data-testid="iq-report-locked-notice">{copy(viewModel.lockedMessage, "目前為免費預覽。完整 IQ 報告須在取得後端授權後才會顯示。")}</span></Alert> : null}
       {viewModel.bankStatus ? <Alert><span data-testid="iq-bank-placeholder-notice" data-bank-id={viewModel.bankStatus.bankId}>{copy(viewModel.bankStatus.notice, "此結果屬於未來的 50 題 beta 版本。題庫、計分與常模完成驗證前，作答入口維持關閉。")}</span></Alert> : null}
       <div className="grid gap-[var(--fm-gap-lg)] lg:grid-cols-[minmax(280px,1.1fr)_minmax(0,1fr)]">
-        {!mixed && <Card data-testid="iq-standard-score-module">
+        {(!mixed || presentation.irt?.label) && <Card data-testid="iq-standard-score-module">
           <CardHeader><CardTitle>{zh ? copy("IQ预估得分", "IQ預估得分") : "Estimated IQ score"}</CardTitle></CardHeader>
           <CardContent>
-            <ScoreDistribution score={presentation.standardScore} locale={locale} displayLocale={displayLocale} />
+            <ScoreDistribution score={presentation.standardScore} scoreLabel={presentation.irt?.label} locale={locale} displayLocale={displayLocale} />
             {beta ? <p className="mt-2 text-center text-sm text-[var(--fm-text-muted)]">
               <span>{zh ? copy("按本题本模型估算", "依本題本模型估算") : "Estimated using this form’s scoring model"}</span>
             </p> : null}
@@ -121,7 +122,7 @@ export function IqResultShell({ locale, displayLocale = locale, reportData, resu
               : resultCopy.description}</p>
             <dl className="grid grid-cols-2 gap-x-[var(--fm-gap-lg)] gap-y-[var(--fm-gap-xl)]">
               {[
-                { label: beta ? zh ? copy("模型参考百分位", "模型參照百分位") : "Model-reference percentile" : zh ? copy("参考样本百分位", "參照樣本百分位") : "Reference-sample percentile", value: percentileText, testId: presentation.percentile !== null ? "iq-percentile" : "iq-percentile-unavailable" },
+                { label: modelPercentile ? zh ? copy("模型参考百分位", "模型參照百分位") : "Model-reference percentile" : zh ? copy("参考样本百分位", "參照樣本百分位") : "Reference-sample percentile", value: percentileText, testId: presentation.percentile !== null ? "iq-percentile" : "iq-percentile-unavailable" },
                 { label: zh ? copy("答题正确率", "答對率") : "Answer accuracy", value: percent(presentation.percentCorrect), testId: "iq-accuracy" },
                 { label: zh ? copy("答对题数", "答對題數") : "Correct answers", value: correctText, testId: "iq-correct-count" },
                 { label: zh ? copy("用时", "作答時間") : "Time taken", value: duration(presentation.durationMs), testId: "iq-duration" },

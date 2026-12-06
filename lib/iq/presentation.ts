@@ -48,7 +48,8 @@ export type IqPerformanceDimension = {
 };
 
 export type IqResultPresentation = {
-  scoreKind: "beta_reference" | "normative_reasoning" | null;
+  irt?: { status: "valid" | "caution" | "invalid" | "unavailable"; label: string | null; interval: [number, number] | null };
+  scoreKind: "irt_reference" | "beta_reference" | "normative_reasoning" | null;
   standardScore: number | null;
   percentile: number | null;
   referencePopulation: string | null;
@@ -61,6 +62,28 @@ export type IqResultPresentation = {
   blocked: boolean;
   isMixed52: boolean;
 };
+
+export function parseIq52Reference(input: unknown): NonNullable<IqResultPresentation["irt"]> & {
+  chartScore: number | null; percentile: number | null;
+} {
+  const model = record(input);
+  const status = model?.status;
+  const label = text(model?.display_score);
+  const interval = model?.interval95;
+  const chartScore = label === "<70" ? 70 : label === "145+" ? 145 : count(label);
+  const irtAvailable = model?.model_version === "iq52-irt-v1.1"
+    && (status === "valid" || status === "caution")
+    && chartScore !== null && chartScore >= 70 && chartScore <= 145;
+  return {
+    status: irtAvailable ? status : status === "invalid" ? "invalid" : "unavailable",
+    label: irtAvailable ? label : null,
+    interval: irtAvailable && Array.isArray(interval) && interval.length === 2
+      && interval.every(Number.isInteger) && interval[0] <= interval[1] ? [interval[0], interval[1]] : null,
+    chartScore: irtAvailable ? chartScore : null,
+    percentile: irtAvailable ? number(model?.model_percentile) : null,
+  };
+
+}
 
 /** Rendering only: the backend owns calibration, norming and the unrounded score. */
 export function buildIqResultPresentation({
@@ -152,12 +175,18 @@ export function buildIqResultPresentation({
     && betaDisplay !== null && betaDisplay === Math.floor(betaScore + 0.5)
     && betaPercentile !== null && betaPercentile > 0 && betaPercentile < 100;
 
+  const irtSource = !blocked && !locked && isMixed52 && total === 52
+    ? sources.find((source) => Object.prototype.hasOwnProperty.call(source, "irt_reference"))
+    : null;
+  const irt = irtSource ? parseIq52Reference(irtSource.irt_reference) : null;
+
   return {
-    scoreKind: betaEligible ? "beta_reference" : eligible ? "normative_reasoning" : null,
-    standardScore: betaEligible ? betaDisplay : eligible ? Math.min(145, Math.max(55, Math.floor(standardScore! + 0.5))) : null,
-    percentile: betaEligible ? betaPercentile : eligible ? percentile : null,
-    referencePopulation: !betaEligible && eligible ? referencePopulation : null,
-    referenceSource: betaEligible ? `designed_reference / ${text(beta?.model_version)}` : eligible ? `${text(normative?.norm_table_version)} / ${text(normative?.model_version)}` : null,
+    ...(irt ? { irt } : {}),
+    scoreKind: irt ? (irt.label !== null ? "irt_reference" : null) : betaEligible ? "beta_reference" : eligible ? "normative_reasoning" : null,
+    standardScore: irt ? irt.chartScore : betaEligible ? betaDisplay : eligible ? Math.min(145, Math.max(55, Math.floor(standardScore! + 0.5))) : null,
+    percentile: irt ? irt.percentile : betaEligible ? betaPercentile : eligible ? percentile : null,
+    referencePopulation: !irt && !betaEligible && eligible ? referencePopulation : null,
+    referenceSource: irt ? "iq52-irt-v1.1" : betaEligible ? `designed_reference / ${text(beta?.model_version)}` : eligible ? `${text(normative?.norm_table_version)} / ${text(normative?.model_version)}` : null,
     correct, total,
     percentCorrect: correct !== null && total !== null ? correct / total * 100 : null,
     durationMs: duration !== null && duration > 0 ? duration : null,

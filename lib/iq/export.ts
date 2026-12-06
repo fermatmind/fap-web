@@ -33,7 +33,7 @@ export function buildIqResultExport(input: {
   return {
     product: "IQ_RAVEN",
     assessment: { formCode: form, questionCount: presentation.total, locale: text(report?.locale) ?? text(result?.locale) },
-    versions: [{ label: zh ? "计分版本" : "Scoring version", value: text(scoring?.scoring_engine_version) }],
+    versions: [{ label: zh ? "计分版本" : "Scoring version", value: presentation.irt ? presentation.referenceSource : text(scoring?.scoring_engine_version) }],
     sections: [
       { id: "summary", title: zh ? "本题本表现" : "Performance on this form", fields: [
         { label: zh ? "正确题数" : "Correct answers", value: presentation.correct, unit: zh ? "题" : "items" },
@@ -41,7 +41,11 @@ export function buildIqResultExport(input: {
         { label: zh ? "正确率" : "Accuracy", value: presentation.percentCorrect, unit: "%" },
         { label: zh ? "实际用时" : "Elapsed time", value: presentation.durationMs, unit: "ms" },
       ] },
-      ...(presentation.scoreKind ? [{ id: "reference-score", title: beta ? zh ? "Beta设计参考" : "Designed Beta reference" : zh ? "报告参照分" : "Reported reference score", fields: [
+      ...(presentation.irt ? [{ id: "reference-score", title: zh ? "模型估算参考分" : "Model-estimated reference score", fields: [
+        { label: zh ? "参考分" : "Reference score", value: presentation.irt.label },
+        { label: zh ? "95% 模型估算区间" : "95% model interval", value: presentation.irt.interval?.join("–") ?? null },
+        { label: zh ? "模型参考百分位" : "Model-reference percentile", value: presentation.percentile, unit: "%" },
+      ] }] : presentation.scoreKind ? [{ id: "reference-score", title: beta ? zh ? "Beta设计参考" : "Designed Beta reference" : zh ? "报告参照分" : "Reported reference score", fields: [
         { label: beta ? zh ? "Beta参考分" : "Beta reference score" : zh ? "推理标准分" : "Reasoning standard score", value: presentation.standardScore, unit: beta ? "designed_reference" : "standard_score" },
         { label: beta ? zh ? "模型参考百分位" : "Model-reference percentile" : zh ? "参考样本百分位" : "Reference-sample percentile", value: presentation.percentile, unit: "percentile (0–100)" },
       ] }] : []),
@@ -54,6 +58,7 @@ export function buildIqResultExport(input: {
     reference: presentation.isMixed52 ? [] : [{ label: zh ? "参照来源/版本" : "Reference source / versions", value: presentation.referenceSource }, { label: zh ? "参照人群" : "Reference population", value: presentation.referencePopulation }],
     quality: [{ label: zh ? "作答质量" : "Response quality", value: view.qualityLevel }],
     limitations: [
+      ...(presentation.irt ? [zh ? "参考分基于 3PL-IRT 预设参数，尚无人群常模。" : "The reference score uses preset 3PL-IRT parameters without population norms."] : []),
       zh ? "正确率只描述本次题目表现。Beta设计参考分/模型百分位不是人口排名、正式IQ或门萨资格；合格常模解释也限本报告来源。未提供信息为未知，不由旧字段换算。" : "Accuracy describes this form only. Designed Beta scores/model percentiles are not population ranks, formal IQ or Mensa eligibility. Eligible normative interpretation is limited to this report’s source. Missing information is unknown and is not derived from legacy fields.",
       ...(!presentation.isMixed52 ? [zh ? "中断、疲劳、图形显示及类似题型经验需由本人补充。逻辑、言语等未测能力不可推断；图表可访问性不证明等价非视觉智测。原题、答卷和答案键均不导出。" : "The user may add interruptions, fatigue, display issues and similar-task experience. Do not infer unmeasured logic or verbal ability. Accessible charts do not establish an equivalent nonvisual test. No questions, responses or answer keys are exported."] : []),
     ],
