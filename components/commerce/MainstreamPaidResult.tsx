@@ -231,7 +231,7 @@ export function MainstreamPaidResult({ data, purchase, locale, children, preview
     : `/${locale}/reports/samples/${sampleKey}${scale === "DISC_BEHAVIOR" && sampleResultId ? `?result=${encodeURIComponent(sampleResultId)}` : ""}`;
   const durationMs = readNonNegativeInteger(summary.duration_ms) ?? undefined;
   const showIqPurchaseFirst = standardIq && iqTotal === 52;
-  const irt = showIqPurchaseFirst && Object.hasOwn(summary, "irt_reference")
+  const irt = showIqPurchaseFirst && Object.prototype.hasOwnProperty.call(summary, "irt_reference")
     ? parseIq52Reference(summary.irt_reference) : null;
   const iqReferenceScore = irt ? irt.chartScore : liveReasoningPage?.referenceScore ?? null;
   const iqReferenceLabel = irt ? irt.label : iqReferenceScore;
