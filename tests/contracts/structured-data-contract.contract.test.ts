@@ -50,7 +50,7 @@ describe("structured data contract", () => {
     }
 
     expect(fixture.rules).toMatchObject({
-      quizRuntimeState: "not_emitted",
+      quizRuntimeState: "visible_52_question_iq_landing_on_shared_test_detail",
       faqPageSource: "visible_faq_or_answer_surface_only",
       datasetSource: "dedicated_dataset_or_backend_dataset_bundle_only",
       softwareApplicationSource: "eligible_public_test_detail_visible_fields_only",
@@ -58,7 +58,7 @@ describe("structured data contract", () => {
       careerJobOccupationAuthority: "backend_seo_surface_v1_structured_data_keys",
       privateFlows: "no_jsonld",
     });
-    expect(spec).toContain("`Quiz` is not emitted by the current runtime");
+    expect(spec).toContain("The public IQ test detail emits a `Quiz` node from the visible 52-question test");
     expect(spec).toContain("`FAQPage` must be derived from visible FAQ");
     expect(spec).toContain("`SoftwareApplication` is allowed only on eligible public test detail pages");
     expect(spec).toContain("`Product`, `Offer`, `Review`, and `AggregateRating` are not emitted");

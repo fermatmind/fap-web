@@ -1,6 +1,6 @@
 import { IqAnLanding } from "@/components/tests/trio/IqAnLanding";
 import { iqAnMetadataCopy, localizedIqAnFaq } from "@/lib/iq/landingAnPreview";
-import { SITE_URL } from "@/lib/site";
+import { getSiteUrlOrThrow } from "@/lib/site";
 import { iqFiveHeroDescription, iqFiveHeroResult, iqFivePreviewFaq } from "@/lib/iq/landingFivePreview";
 import { LocalizedAssessmentLanding } from "@/components/tests/LocalizedAssessmentLanding";
 import { assessmentLandingKind, getLocalizedLanding } from "@/lib/tests/localized-landings";
@@ -774,7 +774,7 @@ export async function generateMetadata({
     },
   });
   if (isIqLanding && displayLocale === "zh-TW") {
-    const url = new URL(assessmentDisplayPath(`/tests/${test.slug}`, displayLocale, locale), SITE_URL).href;
+    const url = new URL(assessmentDisplayPath(`/tests/${test.slug}`, displayLocale, locale), getSiteUrlOrThrow()).href;
     metadata.alternates = { ...metadata.alternates, canonical: url };
     metadata.openGraph = { ...metadata.openGraph, url, locale: "zh_TW" };
   }
@@ -1427,7 +1427,7 @@ export default async function TestLandingPage({
   const iqQuizJsonLd = iqCopy && test.is_public !== false && test.is_active !== false && !testDisabled ? {
     "@context": "https://schema.org",
     "@type": "Quiz",
-    url: new URL(assessmentDisplayPath(`/tests/${test.slug}`, displayLocale, locale), SITE_URL).href,
+    url: new URL(assessmentDisplayPath(`/tests/${test.slug}`, displayLocale, locale), getSiteUrlOrThrow()).href,
     name: iqCopy.title,
     description: iqCopy.summary,
     inLanguage: iqCopy.lang,

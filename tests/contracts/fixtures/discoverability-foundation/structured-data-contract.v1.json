@@ -9,7 +9,7 @@
     "SoftwareApplication"
   ],
   "rules": {
-    "quizRuntimeState": "not_emitted",
+    "quizRuntimeState": "visible_52_question_iq_landing_on_shared_test_detail",
     "faqPageSource": "visible_faq_or_answer_surface_only",
     "datasetSource": "dedicated_dataset_or_backend_dataset_bundle_only",
     "softwareApplicationSource": "eligible_public_test_detail_visible_fields_only",
@@ -22,9 +22,9 @@
       "name": "test_detail",
       "source": "app/(localized)/[locale]/tests/[slug]/page.tsx",
       "authority": "deterministic_visible_landing_content",
-      "allowedTypes": ["WebPage", "BreadcrumbList", "FAQPage", "SoftwareApplication"],
-      "requiredTokens": ["buildWebPageJsonLd", "buildBreadcrumbJsonLd", "buildFAQPageJsonLd", "buildTestSoftwareAppJsonLd", "id=\"faq\"", "test-software-application"],
-      "forbiddenTokens": ["buildQuizJsonLd", "Quiz", "Dataset", "\"@type\": \"Product\"", "\"@type\": \"Offer\"", "\"@type\": \"Review\"", "\"@type\": \"AggregateRating\"", "ratingValue", "reviewCount", "priceCurrency"]
+      "allowedTypes": ["WebPage", "BreadcrumbList", "FAQPage", "SoftwareApplication", "Quiz"],
+      "requiredTokens": ["buildWebPageJsonLd", "buildBreadcrumbJsonLd", "buildFAQPageJsonLd", "buildTestSoftwareAppJsonLd", "id=\"faq\"", "test-software-application", "iqQuizJsonLd", "numberOfQuestions: 52"],
+      "forbiddenTokens": ["buildQuizJsonLd", "Dataset", "\"@type\": \"Product\"", "\"@type\": \"Offer\"", "\"@type\": \"Review\"", "\"@type\": \"AggregateRating\"", "ratingValue", "reviewCount", "priceCurrency"]
     },
     {
       "name": "article_detail",

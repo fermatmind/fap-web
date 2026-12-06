@@ -12,7 +12,7 @@ This document is the Discoverability Foundation contract for JSON-LD rendering. 
 - `SoftwareApplication` is allowed only on eligible public test detail pages, using visible test-detail facts or already-consumed backend/CMS/scale lookup fields.
 - `Product`, `Offer`, `Review`, and `AggregateRating` are not emitted by the current runtime.
 - `Dataset` belongs only on dedicated dataset surfaces or backend-provided career data surfaces that explicitly return it.
-- `Quiz` is not emitted by the current runtime. Do not reintroduce `Quiz` schema unless a future PR adds visible quiz evidence and updates this contract.
+- The public IQ test detail emits a `Quiz` node from the visible 52-question test, using its locale, canonical URL and displayed description. The shared route limits this node to the IQ landing.
 - Private flows must not render JSON-LD.
 
 ## Page Family Matrix
@@ -21,7 +21,7 @@ This document is the Discoverability Foundation contract for JSON-LD rendering. 
 | --- | --- | --- | --- |
 | Home | deterministic renderer from visible page sections | `WebPage`, `ItemList`, `Organization` | `Quiz`, `Dataset` |
 | Tests hub/category | deterministic renderer from visible catalog sections | `CollectionPage`, `ItemList`, `BreadcrumbList` | `Quiz`, `Dataset` |
-| Test detail | deterministic renderer from visible landing/FAQ content | `WebPage`, `BreadcrumbList`, `FAQPage`, eligible `SoftwareApplication` | `Quiz`, `Dataset`, hidden FAQ, `Product`, `Offer`, `Review`, `AggregateRating` |
+| Test detail | deterministic renderer from visible landing/FAQ content | `WebPage`, `BreadcrumbList`, `FAQPage`, eligible `SoftwareApplication`, IQ landing `Quiz` | `Dataset`, hidden FAQ, `Product`, `Offer`, `Review`, `AggregateRating` |
 | Article index/detail | CMS article authority plus visible FAQ blocks | `CollectionPage`, `Article`, `BreadcrumbList`, optional `FAQPage` | hidden FAQ, `Dataset`, `Quiz` |
 | Topic index/detail | CMS topic SEO plus visible topic sections | `WebPage`, `BreadcrumbList`, optional `FAQPage`, optional CMS `jsonld` | hidden FAQ, `Quiz` |
 | Help/content/support detail | CMS content page authority plus visible FAQ blocks | `WebPage`, `BreadcrumbList`, optional `FAQPage` | hidden FAQ, `Quiz`, `Dataset` |

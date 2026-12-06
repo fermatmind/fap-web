@@ -436,6 +436,13 @@ describe("SEO core test detail availability", () => {
           locale === "zh" ? "费马智商测试免费吗" : "Is the FermatMind IQ test free?",
         );
         expect(root.querySelectorAll("#faq details")).toHaveLength(7);
+        const quiz = root.querySelector("script#iq-an-quiz");
+        expect(JSON.parse(quiz?.textContent ?? "null")).toMatchObject({
+          "@type": "Quiz",
+          numberOfQuestions: 52,
+          inLanguage: locale === "zh" ? "zh-CN" : "en",
+          url: expectedCanonical,
+        });
         expect(root.querySelector(`a[href="/${locale}/tests/${slug}/take?form=IQ_MIXED_52&skin=iq-an"]`)).toBeTruthy();
         expect(root.querySelector(`a[href="/${locale}/reports/samples/iq52"]`)).toBeTruthy();
         expect(root.textContent).not.toMatch(/另有 40 题|30 题 · 约 20 分钟/u);
