@@ -69,7 +69,7 @@ it.each([
   const fixture = { ...report, summary: {
     raw_score: status === "invalid" ? 11 : 13, question_count: 52,
     irt_reference: { model_version: "iq52-irt-v1.1", status, display_score: label, interval95: label ? [64, 91] : null },
-  } } as typeof report;
+  } } as unknown as typeof report;
   render(<IqResultShell locale="en" reportData={fixture} resultData={null} accessView={null} />);
   expect(screen.getByTestId("iq-irt-validity")).toHaveTextContent(hint);
   if (label) {
