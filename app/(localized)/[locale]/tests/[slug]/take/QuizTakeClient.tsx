@@ -7,8 +7,6 @@ import takeStyles from "@/components/quiz/AssessmentTake.module.css";
 import { QuizTakeHeaderV2 } from "@/components/quiz/QuizTakeHeaderV2";
 import { IqFocusedTake, IqInlineQuestionLoading } from "@/components/quiz/iq/IqFocusedTake";
 import { IqMemoryOptions } from "@/components/quiz/iq/IqMemoryOptions";
-import { IqProfileDialog } from "@/components/quiz/iq/IqProfileDialog";
-import type { IqProfile } from "@/lib/iq/profile";
 import { IqOptionBoard } from "@/components/quiz/iq/IqOptionBoard";
 import { IqStemSvg } from "@/components/quiz/iq/IqStemSvg";
 import { IqImageCacheProvider, useIqImageCache } from "@/components/quiz/iq/IqImageCache";
@@ -468,7 +466,7 @@ function QuizTakeInner({
   );
   const forceNewAttemptRequested = searchParams.get("force_new_attempt") === "1";
   const editorialTake = inlineEditorial || (
-    process.env.NODE_ENV === "development" && isIqScaleCode(scaleCode) && searchParams.get("skin") === "iq-an"
+    isIqScaleCode(scaleCode) && searchParams.get("skin") === "iq-an"
   );
   const browserQuery = searchParams.toString();
 
@@ -542,10 +540,6 @@ function QuizTakeInner({
   const isIqScale = useMemo(() => isCanonicalIqScaleCode(normalizedScaleCode), [normalizedScaleCode]);
   const isMixed52Iq = isIqScale && testKpiMetadata.formCode === IQ_MIXED_52_BANK_ID;
   const isMergedIq = isIqScale && (testKpiMetadata.formCode === IQ_MERGED_40_BANK_ID || isMixed52Iq);
-  const [profileOpen, setProfileOpen] = useState(false);
-  const profileRef = useRef<IqProfile>({});
-  const profilePendingSelection = useRef<LastSelectionContext | undefined>(undefined);
-  const iqFinishedAt = useRef<number | null>(null);
   const memoryExposures = useRef(new Set<string>());
   const isOwnerOriginalIq = isIqScale && isIqCurrentQuestionForm(testKpiMetadata.formCode);
   const isRiasecScale = useMemo(() => isRiasecScaleCode(normalizedScaleCode), [normalizedScaleCode]);
@@ -1339,7 +1333,7 @@ function QuizTakeInner({
     runId?: number,
     questionSnapshot: TakeQuestion[] = questions,
   ): Promise<string> => {
-    const durationMs = Math.max(1000, (isMixed52Iq ? (iqFinishedAt.current ?? Date.now()) : Date.now()) - startedAt);
+    const durationMs = Math.max(1000, Date.now() - startedAt);
 
     const response = isIqScale
       ? await submitIqAttempt({
@@ -1351,7 +1345,6 @@ function QuizTakeInner({
             elapsedMsByQuestionId: isMixed52Iq ? iqElapsedMs : undefined,
           }),
           duration_ms: durationMs,
-          profile: isMixed52Iq ? profileRef.current : undefined,
           referrer: attribution.referrer,
           share_id: attribution.share_id,
           compare_invite_id: attribution.compare_invite_id,
@@ -1582,18 +1575,8 @@ function QuizTakeInner({
     );
   };
 
-  const handleSubmitWithOverlay = async (pendingSelection?: LastSelectionContext, profile?: IqProfile) => {
+  const handleSubmitWithOverlay = async (pendingSelection?: LastSelectionContext) => {
     if (submitOverlayVisible || submitting) return;
-    if (isMixed52Iq && !profile && process.env.NODE_ENV !== "development") {
-      profilePendingSelection.current = pendingSelection;
-      iqFinishedAt.current ??= Date.now();
-      setProfileOpen(true);
-      return;
-    }
-    if (isMixed52Iq) {
-      profileRef.current = profile ?? {};
-      setProfileOpen(false);
-    }
     const runId = takeFlowRef.current.beginRun();
     setSubmitOverlayVisible(true);
 
@@ -1765,9 +1748,6 @@ function QuizTakeInner({
       : "Answer based on what you typically did in similar situations over the last three months."
     : dict.quiz.answerTip;
 
-  const profileDialog = profileOpen && <IqProfileDialog locale={displayLocale} initial={profileRef.current}
-    onBack={() => { iqFinishedAt.current = null; setProfileOpen(false); }}
-    onSubmit={(profile) => void handleSubmitWithOverlay(profilePendingSelection.current, profile)} />;
   const renderIqOptions = () => {
     const options = <IqOptionBoard questionId={question.id} options={questionOptions}
       showTextOptions={isMergedIq} focused={isMixed52Iq} lettered={editorialTake} value={selectedOptionId}
@@ -1788,7 +1768,6 @@ function QuizTakeInner({
   if (isMixed52Iq) {
     const navigationDisabled = submitting || submitOverlayVisible || iqTransitioning;
     return <>
-      {profileDialog}
       <IqFocusedTake inline={Boolean(inlineContinueHref)} editorial={editorialTake} locale={displayLocale} current={currentIndex + 1} total={total} answered={answeredCount}
         prompt={question.title}
         artwork={question.stem?.svg || question.stem?.image
@@ -1819,7 +1798,6 @@ function QuizTakeInner({
   if (immersiveEnabled) {
     return (
       <>
-        {profileDialog}
         <ImmersiveTakeLayout
           appearance={focusedAssessment ? "focused" : "default"}
           backHref={withLocale(`/tests/${slug}`)}
@@ -2005,7 +1983,6 @@ function QuizTakeInner({
 
   return (
     <QuizShell>
-      {profileDialog}
       <QuizTakeHeaderV2
         brand={takeUi?.title ?? quizHeaderBrand}
         completedPrefix={dict.header.completedPrefix}

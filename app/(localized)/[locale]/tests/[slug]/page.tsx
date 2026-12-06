@@ -1422,18 +1422,18 @@ export default async function TestLandingPage({
   const trioKind = displayLocale === "zh" ? findTrioKind(test.slug) : null;
   const iqFivePreview = process.env.NODE_ENV === "development" && trioKind === "iq" && query.preview === "iq-five";
   const isIqLanding = findTrioKind(test.slug) === "iq";
-  const iqAnPreview = process.env.NODE_ENV === "development" && isIqLanding && query.preview === "iq-an";
+  const useIqAnLanding = isIqLanding && !iqFivePreview;
   const iqCopy = isIqLanding ? iqAnMetadataCopy(displayLocale) : null;
   const iqQuizJsonLd = iqCopy && test.is_public !== false && test.is_active !== false && !testDisabled ? {
     "@context": "https://schema.org",
     "@type": "Quiz",
-    url: new URL(withLocale(`/tests/${test.slug}`), SITE_URL).href,
+    url: new URL(assessmentDisplayPath(`/tests/${test.slug}`, displayLocale, locale), SITE_URL).href,
     name: iqCopy.title,
     description: iqCopy.summary,
     inLanguage: iqCopy.lang,
     numberOfQuestions: 52,
   } : null;
-  const trioFaq: LandingFaq[] | null = iqAnPreview ? localizedIqAnFaq(displayLocale) : iqFivePreview ? iqFivePreviewFaq : trioKind && (testDetailAuthority.faq.allowed || faqItems.length > 0)
+  const trioFaq: LandingFaq[] | null = useIqAnLanding ? localizedIqAnFaq(displayLocale) : iqFivePreview ? iqFivePreviewFaq : trioKind && (testDetailAuthority.faq.allowed || faqItems.length > 0)
     ? trioProfiles[trioKind].faq.map(([q, a]) => ({ q, a }))
     : null;
   const trioFaqJsonLd = trioFaq?.length ? buildFAQPageJsonLd(trioFaq.map(({ q, a }) => ({ question: q, answer: a }))) : null;
@@ -1544,9 +1544,10 @@ export default async function TestLandingPage({
     </details>
   ) : null;
   const localizedKind = assessmentLandingKind(test.slug);
-  if (iqAnPreview) {
+  if (useIqAnLanding) {
     const start = !testDisabled && canRenderStartCta ? displayChoices(iqBankChoices)[0] : undefined;
     return <main data-test-landing-read-source={landingData.source}>
+      <AnalyticsPageViewTracker eventName="landing_view" properties={landingTrackingProps} />
       <JsonLd id={`test-faq-${test.slug}`} data={trioFaqJsonLd} />
       {iqQuizJsonLd && <JsonLd id="iq-an-quiz" data={iqQuizJsonLd} />}
       <IqAnLanding takeHref={start?.href ?? null} locale={displayLocale} />
@@ -1635,7 +1636,6 @@ export default async function TestLandingPage({
       ) : null}
       <AnalyticsPageViewTracker eventName="landing_view" properties={landingTrackingProps} />
 
-      {iqQuizJsonLd && !iqFivePreview && <JsonLd id="iq-test-quiz" data={iqQuizJsonLd} />}
       {trioKind ? <>
         {trioFaqJsonLd && <JsonLd id={`test-faq-${test.slug}`} data={trioFaqJsonLd} />}
         {iqFivePreview && <JsonLd id="iq-five-quiz" data={{

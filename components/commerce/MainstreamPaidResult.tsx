@@ -12,6 +12,7 @@ import type { ReportResponse, ResultResponse, RiasecPurchase } from "@/lib/api/v
 import type { DisplayLocale } from "@/lib/i18n/locales";
 import { Career94Checkout } from "@/app/(localized)/[locale]/career/assessment/Career94Purchase";
 import { isIqScaleCode } from "@/lib/iq/constants";
+import { parseIq52Reference } from "@/lib/iq/presentation";
 import { ScoreDistribution } from "@/components/result/iq/IqScoreDistribution";
 import { IqStandardResult } from "@/components/result/iq/IqStandardResult";
 import { ReasoningUnlockPreview, type ReasoningPreview } from "./ReasoningUnlockPreview";
@@ -229,8 +230,14 @@ export function MainstreamPaidResult({ data, purchase, locale, children, preview
   const samplePath = preview && previewSampleHref ? previewSampleHref
     : `/${locale}/reports/samples/${sampleKey}${scale === "DISC_BEHAVIOR" && sampleResultId ? `?result=${encodeURIComponent(sampleResultId)}` : ""}`;
   const durationMs = readNonNegativeInteger(summary.duration_ms) ?? undefined;
-  const showIqPurchaseFirst = process.env.NODE_ENV === "development" && standardIq && iqTotal === 52;
-  const iqReferenceScore = liveReasoningPage?.referenceScore ?? null;
+  const showIqPurchaseFirst = standardIq && iqTotal === 52;
+  const irt = showIqPurchaseFirst && Object.hasOwn(summary, "irt_reference")
+    ? parseIq52Reference(summary.irt_reference) : null;
+  const iqReferenceScore = irt ? irt.chartScore : liveReasoningPage?.referenceScore ?? null;
+  const iqReferenceLabel = irt ? irt.label : iqReferenceScore;
+  const iqAccuracy = liveReasoning
+    ? new Intl.NumberFormat(locale, { style: "percent", maximumFractionDigits: 1 }).format(liveReasoning.correct / liveReasoning.total)
+    : null;
   const purchaseSection = (
     <section id="mainstream-purchase" className={styles.offer} aria-labelledby="paid-report-heading">
         <span className={styles.offerIcon}><LockKeyhole size={26}/></span>
@@ -259,12 +266,13 @@ export function MainstreamPaidResult({ data, purchase, locale, children, preview
               ? t("你的 IQ 参考分", "你的 IQ 參考分", "Your IQ reference score")
               : t("本次作答结果", "本次作答結果", "Your test result")}</h1>
             {iqReferenceScore !== null ? <>
-              <p className={styles.iqUnlockScoreValue} data-testid="iq52-reference-score">{iqReferenceScore}</p>
+              <p className={styles.iqUnlockScoreValue} data-testid="iq52-reference-score">{iqReferenceLabel}</p>
               <p>{t(
                 "这个分数由费马题本模型根据本次作答估算。曲线显示它在参考量尺上的位置，供自测参考。",
                 "這個分數由費馬題本模型依本次作答估算。曲線顯示它在參考量尺上的位置，供自我評估參考。",
                 "FermatMind’s model estimates this score from your answers. The curve shows its position on the reference scale for self-assessment.",
               )}</p>
+              {irt?.status === "caution" && <p role="status">{t("本次参考分建议谨慎解读。", "本次參考分數建議審慎解讀。", "Interpret this reference score with caution.")}</p>}
               <ScoreDistribution score={iqReferenceScore} locale={locale === "en" ? "en" : "zh"} displayLocale={locale} showValue={false} showCaption={false} />
             </> : <>
               {liveReasoning && <p className={styles.iqUnlockScoreValue} data-testid="iq52-correct-count">{liveReasoning.correct} / {liveReasoning.total}</p>}
@@ -272,6 +280,11 @@ export function MainstreamPaidResult({ data, purchase, locale, children, preview
                 ? t("以上是答对题数。本次结果未提供 IQ 参考分。", "以上是答對題數。本次結果未提供 IQ 參考分。", "This is the number of correct answers. An IQ reference score is unavailable for this attempt.")
                 : t("本次作答暂无可展示的参考分。", "本次作答暫無可顯示的參考分。", "A reference score is unavailable for this attempt.")}</p>
             </>}
+            {iqAccuracy !== null && liveReasoning && <p>{t(
+              `答对 ${liveReasoning.correct} / ${liveReasoning.total} 题 · 正确率 ${iqAccuracy}`,
+              `答對 ${liveReasoning.correct} / ${liveReasoning.total} 題 · 答對率 ${iqAccuracy}`,
+              `${liveReasoning.correct} / ${liveReasoning.total} correct · ${iqAccuracy} accuracy`,
+            )}</p>}
             {mobilePurchaseEntry}
           </section>
           {purchaseSection}

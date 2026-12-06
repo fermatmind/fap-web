@@ -1,11 +1,10 @@
 import { render, screen, within } from "@testing-library/react";
-import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { beforeEach, describe, expect, it, vi } from "vitest";
 import { MainstreamPaidResult } from "@/components/commerce/MainstreamPaidResult";
 import type { RiasecPurchase } from "@/lib/api/v0_3";
 vi.mock("@/app/(localized)/[locale]/career/assessment/Career94Purchase", () => ({ Career94Checkout: ({ displayLocale }: {displayLocale: string}) => <p>Checkout {displayLocale}</p> }));
 vi.mock("@/components/commerce/CareerRefundPanel", () => ({ CareerRefundPanel: () => <h2>Refund request</h2> }));
 beforeEach(() => { vi.spyOn(HTMLCanvasElement.prototype, "getContext").mockReturnValue(null); });
-afterEach(() => { vi.unstubAllEnvs(); });
 const purchase: RiasecPurchase = { attempt_id: "owned-attempt", unlocked: false, order_no: null, payment_state: null, offers: [{ provider: "alipay", sku: "MBTI_WEB_REPORT_CNY_299", currency: "CNY", amount_cents: 299 }] };
 describe("mainstream per-attempt full report purchase", () => {
   it.each(["zh", "zh-TW", "en"] as const)("keeps full content out of the unpaid render in %s", locale => {
@@ -106,8 +105,7 @@ describe("mainstream per-attempt full report purchase", () => {
 
   });
 
-  it.each(["zh", "zh-TW", "en"] as const)("shows the score card ahead of checkout until the local 52-question report is unlocked in %s", locale => {
-    vi.stubEnv("NODE_ENV", "development");
+  it.each(["zh", "zh-TW", "en"] as const)("shows the score card ahead of checkout until the 52-question report is unlocked in %s", locale => {
     const data = { ok: true, meta: { scale_code: "IQ_INTELLIGENCE_QUOTIENT" }, result: { summary: { correct: 21, total: 52, model_reference_score: 81 } } };
     const { rerender } = render(<MainstreamPaidResult data={data} purchase={purchase} locale={locale}><p>Private full report</p></MainstreamPaidResult>);
     const unlock = screen.getByTestId("iq52-unlock-first");
@@ -126,8 +124,7 @@ describe("mainstream per-attempt full report purchase", () => {
     expect(screen.queryByTestId("iq52-unlock-first")).not.toBeInTheDocument();
   });
 
-  it.each([null, "blocked_unscored"])("keeps checkout and omits the curve when the local result has no usable reference score (%s)", status => {
-    vi.stubEnv("NODE_ENV", "development");
+  it.each([null, "blocked_unscored"])("keeps checkout and omits the curve when the result has no usable reference score (%s)", status => {
     const summary = { correct: 21, total: 52, status, model_reference_score: status ? 81 : null };
     const data = { ok: true, meta: { scale_code: "IQ_INTELLIGENCE_QUOTIENT" }, result: { summary } };
     render(<MainstreamPaidResult data={data} purchase={purchase} locale="zh" />);
@@ -135,6 +132,18 @@ describe("mainstream per-attempt full report purchase", () => {
     expect(screen.queryByTestId("iq-score-marker")).not.toBeInTheDocument();
     expect(Boolean(screen.queryByTestId("iq52-correct-count"))).toBe(status === null);
     expect(screen.getByText("Checkout zh")).toBeVisible();
+  });
+
+  it.each([["valid", "105"], ["caution", "<70"], ["invalid", null]])("uses the authoritative IRT score instead of the legacy estimate (%s)", (status, label) => {
+    const summary = { correct: 34, total: 52, model_reference_score: 115,
+      irt_reference: { model_version: "iq52-irt-v1.1", status, display_score: label } };
+    const data = { ok: true, meta: { scale_code: "IQ_INTELLIGENCE_QUOTIENT" }, result: { summary } };
+    render(<MainstreamPaidResult data={data} purchase={purchase} locale="en" />);
+    const card = screen.getByTestId("iq52-score-card");
+    expect(within(card).queryByTestId("iq52-reference-score")?.textContent).not.toBe("115");
+    expect(card).toHaveTextContent("65.4% accuracy");
+    if (label === null) expect(within(card).queryByTestId("iq52-reference-score")).not.toBeInTheDocument();
+    else expect(within(card).getByTestId("iq52-reference-score")).toHaveTextContent(label);
   });
 
   it("renders a zero result from a legacy numeric summary without guessing the form from the scale", () => {
