@@ -40,9 +40,9 @@ describe("IQ locale completeness", () => {
   });
 
   it.each([
-    ["zh", "zh", "IQ预估得分", "按本题本模型估算"],
-    ["zh", "zh-TW", "IQ預估得分", "依本題本模型估算"],
-    ["en", "en", "Estimated IQ score", "Estimated using this form’s scoring model"],
+    ["zh", "zh", "费马参考量尺上的 IQ 分数", "曲线展示本题本的设计参考模型。分数依据本次作答生成。"],
+    ["zh", "zh-TW", "費馬參考量尺上的 IQ 分數", "曲線呈現本題本的設計參考模型。分數依本次作答產生。"],
+    ["en", "en", "IQ score on the FermatMind reference scale", "The curve shows the designed reference model for this form. The score comes from the answers in this report."],
   ] as const)("renders the same score and layout for %s / %s", (locale, displayLocale, label, description) => {
     const report = { ok: true, schema_version: "iq.report.v1", scale_code: "IQ_INTELLIGENCE_QUOTIENT",
       summary: { raw_score: 7, question_count: 40, beta_reference: {

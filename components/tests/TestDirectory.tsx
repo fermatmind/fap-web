@@ -80,8 +80,8 @@ const CORE_IDENTITIES = [
   {
     code: "IQ",
     label: {
-      zh: "非言语图形与矩阵推理", "zh-TW": "非言語圖形與矩陣推理",
-      en: "Nonverbal visual and matrix reasoning",
+      zh: "综合推理与认知任务", "zh-TW": "綜合推理與認知任務",
+      en: "Mixed reasoning and cognitive tasks",
     },
     description: {
       zh: "52 道综合推理题和任务，查看答对题数、正确率与各题型表现。",

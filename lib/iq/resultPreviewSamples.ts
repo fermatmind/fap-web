@@ -1,4 +1,5 @@
 import type { ReportResponse } from "@/lib/api/v0_3";
+import { IQ_MIXED_52_REFERENCE_VERSION } from "@/lib/iq/constants";
 
 // Fixed, synthetic report examples. Never used as a fallback for a real attempt.
 export function buildIqResultExample(requested: string | undefined): ReportResponse {
@@ -34,7 +35,12 @@ export function buildIqMixed52Example(): ReportResponse {
   ] as const;
   return {
     ok: true, schema_version: "iq.report.v1", scale_code: "IQ_INTELLIGENCE_QUOTIENT",
-    summary: { raw_score: 34, question_count: 52 },
+    // Frozen synthetic example for this model version: 34 correct maps to 115.
+    summary: { raw_score: 34, question_count: 52, beta_reference: {
+      status: "available", source_kind: "designed_reference", model_version: IQ_MIXED_52_REFERENCE_VERSION,
+      raw_score: 34, standard_score: 115, display_score: 115, percentile: 84.1344746,
+      production_normed: false, claim_eligible: false, population_percentile_eligible: false,
+    } },
     scoring: { status: "scored", bank_id: "IQ_MIXED_52" },
     dimensions: Object.fromEntries(exampleRows.map(([key, code, correct, count]) =>
       [key, { dimension_code: code, correct_count: correct, item_count: count }])),

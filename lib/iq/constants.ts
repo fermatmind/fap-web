@@ -39,6 +39,7 @@ export function normalizeIqScaleCode(value: string | null | undefined): IqScaleC
 }
 
 export const IQ_MIXED_52_BANK_ID = "IQ_MIXED_52" as const;
+export const IQ_MIXED_52_REFERENCE_VERSION = "mixed52_design_anchors_v1";
 export const IQ_MERGED_40_BANK_ID = "IQ_MERGED_40" as const;
 
 export function isIqCurrentQuestionForm(formCode: string | null | undefined): boolean {

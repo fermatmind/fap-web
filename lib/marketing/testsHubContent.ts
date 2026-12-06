@@ -1,3 +1,8 @@
+import { SCALE_CANONICAL_SLUG_MAP } from "@/lib/assessmentSlugMap";
+import { DEFAULT_BIG5_FORM_CODE, getBig5PublicCardLabels, isBig5Slug } from "@/lib/big5/forms";
+import { displayNavigationPath } from "@/lib/i18n/traditionalRoutes";
+import { IQ_CANONICAL_PUBLIC_PATH, IQ_MIXED_52_BANK_ID, IQ_PUBLIC_SLUG } from "@/lib/iq/constants";
+import { getPublicIqEntry } from "@/lib/iq/publicEntry";
 import { getEnneagramDurationSummary, getEnneagramQuestionSummary, isEnneagramSlug, isRetiredEnneagramTakeHref } from "@/lib/enneagram/forms";
 import { getCmsLandingSurfaceWithLastKnownGood } from "@/lib/cms/landing-surfaces";
 import type { CmsMediaAuthorityMetadata } from "@/lib/cms/media";
@@ -189,6 +194,32 @@ function assertHubContent(value: unknown): TestsHubContent {
 function projectPublicCards(items: HubTestCardItem[], locale: DisplayLocale): HubTestCardItem[] {
   return filterVisiblePublicTestEntries(items).map((item) => {
     const slug = extractTestSlugFromEntryHref(item.detailsHref ?? item.href) ?? item.key;
+    if (slug === IQ_PUBLIC_SLUG) {
+      const { description, questionsLabel, durationLabel, action } = getPublicIqEntry(locale);
+      const detailsHref = `/${locale}${IQ_CANONICAL_PUBLIC_PATH}`;
+      const href = `${detailsHref}/take?form=${IQ_MIXED_52_BANK_ID}`;
+      return {
+        ...item,
+        description,
+        questionsLabel,
+        durationLabel,
+        href,
+        detailsHref,
+        primaryLabel: action,
+        primaryActions: [{ href, label: action }],
+      };
+    }
+    if (isBig5Slug(slug)) {
+      const detailsHref = displayNavigationPath(`/tests/${SCALE_CANONICAL_SLUG_MAP.BIG5_OCEAN}`, locale);
+      const href = `${detailsHref}/take?form=${DEFAULT_BIG5_FORM_CODE}`;
+      return {
+        ...item,
+        ...getBig5PublicCardLabels(locale),
+        href,
+        detailsHref,
+        primaryActions: [{ href, label: item.primaryLabel }],
+      };
+    }
     if (isEnneagramSlug(slug)) {
       return {
         ...item,

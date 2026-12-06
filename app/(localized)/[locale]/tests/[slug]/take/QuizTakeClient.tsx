@@ -5,6 +5,7 @@ import type { ReadonlyURLSearchParams } from "next/navigation";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import takeStyles from "@/components/quiz/AssessmentTake.module.css";
 import { QuizTakeHeaderV2 } from "@/components/quiz/QuizTakeHeaderV2";
+import { IqFocusedTake } from "@/components/quiz/iq/IqFocusedTake";
 import { IqMemoryOptions } from "@/components/quiz/iq/IqMemoryOptions";
 import { IqProfileDialog } from "@/components/quiz/iq/IqProfileDialog";
 import type { IqProfile } from "@/lib/iq/profile";
@@ -697,7 +698,11 @@ function QuizTakeInner({
   const prepareOwnerQuestion = useCallback(async (activeAttemptId: string, index: number) => {
     const response = await requestOwnerQuestion(activeAttemptId, index);
     const deliveredQuestion = normalizeIqQuestionsForTake({ items: response.questions.items, locale })[0];
-    if (!deliveredQuestion) throw new Error(resolveUnsupportedQuestionCopy(locale));
+    const item = response.questions.items[0];
+    if (!deliveredQuestion || (isMixed52Iq && (
+      (item?.stem?.type === "image" && !deliveredQuestion.stem?.image) ||
+      item?.options?.some((option, i) => option.type === "image" && !deliveredQuestion.options[i]?.image)
+    ))) throw new Error(resolveUnsupportedQuestionCopy(locale));
     const sources = [deliveredQuestion.stem?.image?.src, ...deliveredQuestion.options.map((option) => option.image?.src)]
       .filter((source): source is string => Boolean(source && isAttemptBoundIqAsset(source)));
     await Promise.all(sources.map((source) => iqImageCache?.load(source)));
@@ -708,7 +713,7 @@ function QuizTakeInner({
       nextQuestions[index] = deliveredQuestion;
       return nextQuestions;
     });
-  }, [iqImageCache, locale, requestOwnerQuestion, setQuestions]);
+  }, [iqImageCache, isMixed52Iq, locale, requestOwnerQuestion, setQuestions]);
 
   useEffect(() => {
     const activeAttemptId = ownerDeliveryAttemptIdRef.current;
@@ -1198,7 +1203,7 @@ function QuizTakeInner({
       ? attribution.compare_invite_id
       : undefined;
   const isLastQuestion = total > 0 && currentIndex === total - 1;
-  const iqNeedsSelection = isIqScale && !selectedOptionId;
+  const iqNeedsSelection = isIqScale && !selectedOptionId && !question?.memoryStimulus;
   const iqCanContinue = isIqScale && Boolean(selectedOptionId) && !submitting && !submitOverlayVisible;
   const iqCanSubmit = isIqScale
     && isLastQuestion
@@ -1723,7 +1728,7 @@ function QuizTakeInner({
     onSubmit={(profile) => void handleSubmitWithOverlay(profilePendingSelection.current, profile)} />;
   const renderIqOptions = () => {
     const options = <IqOptionBoard questionId={question.id} options={questionOptions}
-      showTextOptions={isMergedIq} value={selectedOptionId}
+      showTextOptions={isMergedIq} focused={isMixed52Iq} value={selectedOptionId}
       locale={displayLocale === "zh-TW" ? "zh-TW" : locale}
       noOptionsLabel={dict.quiz.immersive.noOptions}
       disabled={iqTransitioning || submitting || submitOverlayVisible}
@@ -1737,6 +1742,37 @@ function QuizTakeInner({
       exposed={Boolean(selectedOptionId) || memoryExposures.current.has(key)}
       onExpose={() => memoryExposures.current.add(key)}>{options}</IqMemoryOptions>;
   };
+
+  if (isMixed52Iq) {
+    const navigationDisabled = submitting || submitOverlayVisible || iqTransitioning;
+    return <>
+      {profileDialog}
+      <IqFocusedTake locale={displayLocale} current={currentIndex + 1} total={total} answered={answeredCount}
+        prompt={question.title}
+        artwork={question.stem?.svg || question.stem?.image
+          ? <IqStemSvg stem={question.stem} focused />
+          : null}
+        actions={<>
+          <Button type="button" variant="outline" onClick={goPrevious} disabled={currentIndex === 0 || navigationDisabled}>
+            {dict.quiz.immersive.previous}
+          </Button>
+          {isLastQuestion ? (
+            <Button type="button" onClick={() => void handleSubmitWithOverlay()} disabled={!iqCanSubmit || navigationDisabled}>
+              {resolveSubmitLabel(locale, submitting, dict.quiz.iq.submit)}
+            </Button>
+          ) : (
+            <Button type="button" variant="outline" onClick={goNext} disabled={!iqCanContinue || navigationDisabled}>
+              {dict.quiz.iq.next}
+            </Button>
+          )}
+        </>}>
+        {renderIqOptions()}
+        {attemptError && <p className="m-0 text-sm text-rose-700" role="alert" data-testid="iq-attempt-error">{attemptError}</p>}
+        {submitError && <p className="m-0 text-sm text-rose-700" role="alert" data-testid="iq-submit-error">{submitError}</p>}
+      </IqFocusedTake>
+      <SubmitPhaseOverlay visible={submitOverlayVisible} phases={dict.quiz.immersive.submitPhases} phaseIndex={0} />
+    </>;
+  }
 
   if (immersiveEnabled) {
     return (
@@ -1898,7 +1934,7 @@ function QuizTakeInner({
             ) : null}
 
             {iqNeedsSelection ? (
-              <p className="m-0 rounded-xl border border-amber-200 bg-amber-50 px-3 py-2 text-sm font-medium leading-6 text-amber-700">
+              <p className="m-0 text-sm leading-6 text-[var(--fm-text-muted)]">
                 {dict.quiz.iq.selectHint}
               </p>
             ) : null}
@@ -2006,7 +2042,7 @@ function QuizTakeInner({
         ) : null}
 
         {iqNeedsSelection ? (
-          <p className="m-0 rounded-xl border border-amber-200 bg-amber-50 px-3 py-2 text-sm font-medium leading-6 text-amber-700">
+          <p className="m-0 text-sm leading-6 text-[var(--fm-text-muted)]">
             {dict.quiz.iq.selectHint}
           </p>
         ) : null}

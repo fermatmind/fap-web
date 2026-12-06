@@ -39,7 +39,7 @@ describe("localized assessment landing data", () => {
       expect(new Set(profile.cards.map(([code]) => code)).size).toBe(cardCounts[kind]);
       expect(profile.scenarios).toHaveLength(3);
       expect(profile.faq.length).toBeGreaterThanOrEqual(6);
-      expect(profile.faq.length).toBeLessThanOrEqual(7);
+      expect(profile.faq.length).toBeLessThanOrEqual(kind === "iq" ? 11 : 7);
       expect(new Set(profile.faq.map(([question]) => question)).size).toBe(profile.faq.length);
       expect(profile.faq.every(([question, answer]) => question.trim() && answer.trim())).toBe(true);
       expect(profile.science.length).toBeGreaterThanOrEqual(3);
@@ -119,16 +119,36 @@ it.each(locales)("offers the 52-question IQ form and matching sample in %s", asy
   const take = `/${locale}${assessmentLandingPaths.iq}/take?form=IQ_MIXED_52`;
   const profile = getLocalizedLanding(locale, "iq");
   const tree = await TrioLanding({
-    kind: "iq", locale, localizedProfile: profile, faq: [],
+    kind: "iq", locale, localizedProfile: profile, faq: profile.faq.map(([q, a]) => ({ q, a })),
     entries: [{href: take, label: "Mixed", testId: "iq-mixed52"}],
   });
   const {container} = render(tree);
   const hero = container.querySelector("header")!;
+  expect(hero).toHaveTextContent(locale === "en" ? "About 30 minutes" : "約 30 分鐘");
+  expect(hero.querySelector("h1")).toHaveTextContent(locale === "en" ? "Free Online IQ Test" : "免費線上智商測驗");
+  expect(container.querySelector("#trio-insight-heading")).toHaveTextContent(
+    locale === "en" ? "Matrix reasoning example" : "圖形矩陣推理範例",
+  );
   expect(hero.querySelector('[data-testid="iq-mixed52"]')).toHaveAttribute("href", take);
   expect(hero.querySelector('[data-testid="iq-mixed52"]')).toHaveTextContent(profile.startLabel!);
   const sample = container.querySelector("#scored-report-example")!;
   expect(sample).toHaveTextContent("34 / 52");
   expect(sample).toHaveTextContent("34 ÷ 52 ≈ 65.4%");
+  const ranges = container.querySelector("#iq-score-ranges")!;
+  expect(ranges.querySelectorAll("dt")).toHaveLength(6);
+  expect(ranges).toHaveTextContent("49.5%");
+  for (const id of ["iq-basics", "iq-scoring", "iq-by-age", "iq-mensa", "iq-test-process", "iq-online-accuracy", "faq"]) {
+    expect(container.querySelector(`section#${id}`)).toBeTruthy();
+    expect(container.querySelector(`nav a[href="#${id}"]`)).toBeTruthy();
+  }
+  expect(container.querySelectorAll("#iq-mensa tbody tr")).toHaveLength(3);
+  expect(container.querySelectorAll("#faq h3")).toHaveLength(2);
+  expect(container.querySelectorAll("#faq details")).toHaveLength(profile.faq.length);
+  const history = container.querySelector("#iq-historical-estimates")!;
+  expect(history.querySelectorAll("article")).toHaveLength(8);
+  expect(history.querySelector('a[href$="/cox-1926"]')).toHaveAttribute(
+    "href", `/${locale}/tests/explore/global-history-quiz/cox-1926`,
+  );
   expect(sample.querySelectorAll("button")).toHaveLength(0);
   expect([...sample.querySelectorAll("a")].map(a => a.getAttribute("href"))).toEqual([
     `/${locale}/reports/samples/iq52`,

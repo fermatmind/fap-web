@@ -164,6 +164,24 @@ export function getAssessmentEditorialLayout(slug: string): AssessmentEditorialL
   return EDITORIAL_LAYOUTS[slug] ?? null;
 }
 
+export const iqLandingDetailCopy = {
+  zh: {
+    h1: "免费在线智商测试（IQ）",
+    seoTitle: "免费在线智商测试（IQ）｜52 题，交卷即看结果",
+    seoDescription: "约 30 分钟完成 52 道图形、数字、逻辑等综合推理题。免注册、免填邮箱，交卷立即免费看答对题数和正确率。可先试做一道图形矩阵题。",
+  },
+  "zh-TW": {
+    h1: "免費線上智商測驗（IQ）",
+    seoTitle: "免費線上智商測驗（IQ）｜52 題，交卷即看結果",
+    seoDescription: "約 30 分鐘完成 52 道圖形、數字、邏輯等綜合推理題。免註冊、免填電子郵件，交卷立即免費看答對題數與答對率。可先試做一道圖形矩陣題。",
+  },
+  en: {
+    h1: "Free Online IQ Test",
+    seoTitle: "Free Online IQ Test with Results: 52 Questions",
+    seoDescription: "Take a 52-question IQ test in about 30 minutes. See how many you got right and your accuracy as soon as you submit. No sign-up or email required.",
+  },
+} as const;
+
 // Applies only to the public Trio detail page. The take flow and social
 // image route continue to use their existing compact product labels.
 const ZH_TRIO_DETAIL_COPY: Partial<Record<string, {h1: string; seoTitle: string; seoDescription: string}>> = {
@@ -177,11 +195,7 @@ const ZH_TRIO_DETAIL_COPY: Partial<Record<string, {h1: string; seoTitle: string;
     seoTitle: "免费情商测试（EQ）｜60 题四维自评",
     seoDescription: "约 10 分钟完成 60 题情商自评，免费查看自我觉察、情绪调节、共情理解和关系管理分数。",
   },
-  [SCALE_CANONICAL_SLUG_MAP.IQ_RAVEN]: {
-    h1: "免费智商测试（IQ）52 题",
-    seoTitle: "免费智商测试（IQ）｜52 题综合推理",
-    seoDescription: "完成 52 道综合推理题和任务，免费查看答对题数和正确率。",
-  },
+  [SCALE_CANONICAL_SLUG_MAP.IQ_RAVEN]: iqLandingDetailCopy.zh,
   [SCALE_CANONICAL_SLUG_MAP.ENNEAGRAM]: {
     h1: "九型人格免费测试（105 题）",
     seoTitle: "九型人格免费测试（105 题）｜九型动机与候选分数",

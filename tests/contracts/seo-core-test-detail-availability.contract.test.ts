@@ -425,8 +425,19 @@ describe("SEO core test detail availability", () => {
       expect(root.querySelector(`a[href^="/${locale}/tests/${slug}/take"]`)).toBeTruthy();
       const details = root.querySelector('[data-testid="assessment-published-details"]');
       if (slug === SCALE_CANONICAL_SLUG_MAP.IQ_RAVEN) {
+        expect(metadata.title).toMatch(locale === "zh" ? /免费在线智商测试/u : /Free Online IQ Test with Results/u);
+        expect(metadata.description).toMatch(locale === "zh" ? /免注册、免填邮箱/u : /No sign-up or email required/u);
+        expect(root.querySelector("#trio-insight-heading")).toHaveTextContent(
+          locale === "zh" ? "图形矩阵推理示例" : "Matrix reasoning example",
+        );
+        expect(root.querySelector("#iq-score-ranges")).toHaveTextContent("49.5%");
+        expect(root.querySelector("#iq-historical-estimates")?.querySelectorAll("article")).toHaveLength(8);
+        expect(root.querySelector("#faq summary")).toHaveTextContent(
+          locale === "zh" ? "交卷后能马上看结果吗" : "do I get results right away",
+        );
         expect(root.querySelector(`a[href="/${locale}/tests/${slug}/take?form=IQ_MIXED_52"]`)).toBeTruthy();
         expect(root.querySelector(`a[href="/${locale}/reports/samples/iq52"]`)).toBeTruthy();
+        expect(root.textContent).not.toMatch(/另有 40 题|30 题 · 约 20 分钟/u);
         expect(details).toBeNull();
       } else {
         expect(details).toHaveTextContent(locale === "zh" ? "后端权威可见正文。" : "Backend-authoritative visible body.");

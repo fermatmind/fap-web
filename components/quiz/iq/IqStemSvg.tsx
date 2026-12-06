@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { cn } from "@/lib/utils";
+import focusedStyles from "./IqFocusedTake.module.css";
 import { fetchIqImageBlob, isAttemptBoundIqAsset } from "@/lib/iq/imageAsset";
 import { getLocaleFromPathname } from "@/lib/i18n/locales";
 import { useIqImageCache } from "@/components/quiz/iq/IqImageCache";
@@ -177,11 +178,16 @@ export function IqGraphic({
 export function IqStemSvg({
   stem,
   className,
+  focused = false,
 }: {
   stem: QuizQuestionStem | IqStemPayload;
   className?: string;
+  focused?: boolean;
 }) {
   if (!stem.svg && !stem.image) return null;
+  if (focused) return <div data-testid="iq-stem-svg" className={focusedStyles.stem}>
+    <IqGraphic svg={stem.svg} image={stem.image} ariaLabel={stem.image?.alt ?? stem.prompt ?? "IQ matrix graphic"} />
+  </div>;
 
   return (
     <div

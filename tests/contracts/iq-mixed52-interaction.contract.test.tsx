@@ -36,18 +36,26 @@ it("only reveals memory options after the stimulus disappears", () => {
   </IqMemoryOptions>);
   expect(screen.queryByRole("button", {name: "Choose sequence"})).toBeNull();
   fireEvent.click(screen.getByRole("button", {name: "Show sequence"}));
-  expect(onExpose).toHaveBeenCalledOnce();
+  expect(onExpose).not.toHaveBeenCalled();
   expect(screen.queryByRole("button", {name: "Choose sequence"})).toBeNull();
   act(() => vi.advanceTimersByTime(5500));
+  expect(onExpose).toHaveBeenCalledOnce();
+  expect(screen.getByText("Step 2 · Answer from memory")).toBeVisible();
   expect(screen.queryByText(/3\s+6\s+9/u)).toBeNull();
   expect(screen.getByRole("button", {name: "Choose sequence"})).toBeInTheDocument();
 });
 
-it("shows totals and eight measured groups without an estimated IQ", () => {
+it("shows the 52-question Beta score and keeps raw accuracy and measured groups", () => {
   render(<IqResultShell locale="en" reportData={buildIqMixed52Example()} resultData={null} accessView={null} />);
-  expect(screen.getByTestId("iq-correct-count")).toHaveTextContent("34/52");
+  expect(screen.getByText("Test", { selector: "dt" }).nextElementSibling).toHaveTextContent("Complete · 52 questions");
+  expect(screen.getByText("Reference curve", { selector: "dt" }).nextElementSibling).toHaveTextContent("Mixed 52 Beta v1");
+  expect(screen.getByText("34/52 correct, for 65.4% accuracy.")).toBeInTheDocument();
+  expect(screen.getByTestId("iq-standard-score-value")).toHaveTextContent("115");
+  expect(screen.getByTestId("iq-score-marker")).toHaveAttribute("transform", "translate(267 0)");
+  expect(screen.getByTestId("iq-accuracy")).toHaveTextContent("65.4%");
+  expect(screen.queryByText(/Dashes indicate categories/)).not.toBeInTheDocument();
   expect(screen.getByTestId("iq-performance-atn")).toHaveTextContent("1/3");
   expect(screen.getByTestId("iq-performance-wmr")).toHaveTextContent("3/4");
-  expect(screen.queryByTestId("iq-standard-score-module")).toBeNull();
+
   expect(screen.queryByTestId("iq-percentile-unavailable")).toBeNull();
 });

@@ -1,7 +1,8 @@
-import { useMemo, type KeyboardEvent } from "react";
+import { useEffect, useEffectEvent, useMemo, type KeyboardEvent } from "react";
 import { IqGraphic } from "@/components/quiz/iq/IqStemSvg";
 import { normalizeIqOptionForRenderer, type IqRenderableImage, type IqRenderableSvg } from "@/lib/iq/renderer";
 import { cn } from "@/lib/utils";
+import focusedStyles from "./IqFocusedTake.module.css";
 
 type IqOptionItem = {
   code?: string;
@@ -52,6 +53,7 @@ export function IqOptionBoard({
   layoutMode = "responsive",
   disabled = false,
   showTextOptions = false,
+  focused = false,
   onChange,
   onKeyboardSelect,
 }: {
@@ -63,6 +65,7 @@ export function IqOptionBoard({
   layoutMode?: LayoutMode;
   disabled?: boolean;
   showTextOptions?: boolean;
+  focused?: boolean;
   onChange: (code: string) => void;
   onKeyboardSelect?: (code: string) => void;
 }) {
@@ -70,6 +73,24 @@ export function IqOptionBoard({
   const optionPrefix = { en: "Option", zh: "选项", "zh-TW": "選項" }[locale];
   const optionCount = normalized.length;
   const columns = getDesktopColumns(optionCount);
+
+  const chooseByNumber = useEffectEvent((event: globalThis.KeyboardEvent) => {
+    const target = event.target;
+    if (disabled || event.defaultPrevented || event.repeat || event.isComposing || event.metaKey || event.ctrlKey || event.altKey ||
+      (target instanceof HTMLElement && target.closest('input, textarea, select, dialog, [contenteditable="true"]')) ||
+      document.querySelector("dialog[open]") || !/^[1-9]$/.test(event.key)) return;
+    const option = normalized[Number(event.key) - 1];
+    if (option) {
+      event.preventDefault();
+      onChange(option.code);
+    }
+  });
+  useEffect(() => {
+    if (!focused) return;
+    const onKeyDown = (event: globalThis.KeyboardEvent) => chooseByNumber(event);
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [focused]);
 
   const moveByArrow = (index: number, event: KeyboardEvent<HTMLElement>) => {
     const targetIndex = event.key === "ArrowRight" || event.key === "ArrowDown" ? Math.min(index + 1, optionCount - 1)
@@ -92,6 +113,77 @@ export function IqOptionBoard({
     );
   }
 
+  if (showTextOptions && normalized.every((option) => !option.svg && !option.image && option.text)) {
+    return (
+      <div
+        data-testid={`iq-option-board-${layoutMode === "responsive" ? "text" : layoutMode}`}
+        role="radiogroup"
+        aria-label={`iq-options-${questionId}`}
+        className={focused ? focusedStyles.textBoard : cn("grid gap-2.5", layoutMode === "desktop" ? "grid-cols-2" : layoutMode === "responsive" && "sm:grid-cols-2")}
+      >
+        {normalized.map((option, index) => {
+          const selected = value === option.code;
+          const letter = focused ? String(index + 1) : toOptionLetter(index);
+          return (
+            <button
+              key={option.code}
+              type="button"
+              role="radio"
+              aria-checked={selected}
+              aria-label={`${optionPrefix} ${letter}: ${option.text}`}
+              aria-keyshortcuts={focused ? String(index + 1) : undefined}
+              disabled={disabled}
+              data-state={selected ? "selected" : "idle"}
+              onClick={() => onChange(option.code)}
+              onKeyDown={(event) => moveByArrow(index, event)}
+              className={focused ? focusedStyles.textChoice : cn(
+                "flex min-h-14 items-center gap-3 rounded-xl border px-3 py-3 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--fm-focus)] disabled:opacity-60",
+                selected ? "border-[var(--fm-trust-blue)] bg-[var(--fm-surface-muted)]" : "border-[var(--fm-border)] bg-white hover:border-[var(--fm-border-strong)]"
+              )}
+            >
+              {focused ? <>
+                <span className={focusedStyles.choiceLabel}>{option.text}</span>
+                <kbd aria-hidden="true" className={focusedStyles.shortcut}>{index + 1}</kbd>
+              </> : <>
+              <span aria-hidden="true" className={cn(
+                "inline-flex size-8 shrink-0 items-center justify-center rounded-full border text-sm font-semibold",
+                selected ? "border-[var(--fm-trust-blue)] bg-[var(--fm-trust-blue)] text-white" : "border-[var(--fm-border)] bg-[var(--fm-surface-muted)] text-[var(--fm-text)]"
+              )}>{letter}</span>
+              <span className="min-w-0 whitespace-pre-wrap break-words text-base font-medium leading-6 text-[var(--fm-text)] sm:text-lg">{option.text}</span>
+              </>}
+            </button>
+          );
+        })}
+      </div>
+    );
+  }
+
+  if (focused && normalized.some((option) => option.svg || option.image)) {
+    return (
+      <div className={focusedStyles.visualBoard} role="radiogroup" aria-label={`iq-options-${questionId}`} data-testid="iq-option-board-visual">
+        {normalized.map((option, index) => {
+          const number = String(index + 1);
+          const selected = value === option.code;
+          const optionLabel = `${optionPrefix} ${number}`;
+          return (
+            <div key={option.code} className={focusedStyles.visualChoice} data-selected={selected}>
+              <button type="button" role="radio" aria-checked={selected} aria-label={optionLabel}
+                aria-keyshortcuts={number} disabled={disabled}
+                onClick={() => onChange(option.code)} onKeyDown={(event) => moveByArrow(index, event)}
+                className={focusedStyles.visualHitArea} />
+              <div className={focusedStyles.visualContent}>
+                {option.svg || option.image
+                  ? <IqGraphic svg={option.svg} image={option.image} ariaLabel={option.image?.alt ?? optionLabel} />
+                  : <span>{option.text}</span>}
+              </div>
+              <kbd aria-hidden="true" className={cn(focusedStyles.shortcut, focusedStyles.visualShortcut)}>{number}</kbd>
+            </div>
+          );
+        })}
+      </div>
+    );
+  }
+
   const showDesktop = layoutMode === "responsive" || layoutMode === "desktop";
   const showMobile = layoutMode === "responsive" || layoutMode === "mobile";
 
@@ -107,7 +199,7 @@ export function IqOptionBoard({
           <div className="grid gap-3" style={{ gridTemplateColumns: `repeat(${columns}, minmax(0, 1fr))` }}>
             {normalized.map((option, idx) => {
               const selected = value === option.code;
-              const letter = toOptionLetter(idx);
+              const letter = focused ? String(idx + 1) : toOptionLetter(idx);
               const optionLabel = `${optionPrefix} ${letter}`;
               const optionText = showTextOptions && !option.svg && !option.image ? option.text : null;
 
@@ -118,6 +210,7 @@ export function IqOptionBoard({
                     role="radio"
                     aria-checked={selected}
                     aria-disabled={disabled}
+                    aria-keyshortcuts={focused ? letter : undefined}
                     aria-label={optionText ? `${optionLabel}: ${optionText}` : optionLabel}
                     disabled={disabled}
                     data-state={selected ? "selected" : "idle"}
@@ -179,7 +272,7 @@ export function IqOptionBoard({
         >
           {normalized.map((option, idx) => {
             const selected = value === option.code;
-            const letter = toOptionLetter(idx);
+            const letter = focused ? String(idx + 1) : toOptionLetter(idx);
             const optionLabel = `${optionPrefix} ${letter}`;
             const optionText = showTextOptions && !option.svg && !option.image ? option.text : null;
 
@@ -190,6 +283,7 @@ export function IqOptionBoard({
                   role="radio"
                   aria-checked={selected}
                   aria-disabled={disabled}
+                  aria-keyshortcuts={focused ? letter : undefined}
                   aria-label={optionText ? `${optionLabel}: ${optionText}` : optionLabel}
                   disabled={disabled}
                   data-state={selected ? "selected" : "idle"}
