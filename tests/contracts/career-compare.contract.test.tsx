@@ -121,6 +121,21 @@ describe('career comparison public reader', () => {
     expect(screen.getByRole('heading', { name: '职业小试做' })).toBeInTheDocument();
   });
 
+  it('preselects the design pair from English public pages without changing the canonical', async () => {
+    respond();
+    const params = Promise.resolve({ locale: 'en' });
+    render(await CompareRoute({
+      params,
+      searchParams: Promise.resolve({ c1: 'industrial-designers', c2: 'graphic-designers' }),
+    }));
+    expect(screen.getByTestId('career-compare-table')).toBeInTheDocument();
+    expect(screen.getByText('Published task for industrial-designers')).toBeVisible();
+    expect(screen.getByText('Published task for graphic-designers')).toBeVisible();
+    expect(apiClient.getPublic).toHaveBeenCalledTimes(2);
+    expect(apiClient.getPublic).toHaveBeenCalledWith(expect.stringContaining('locale=en'), expect.objectContaining({ locale: 'en' }));
+    expect((await generateMetadata({ params })).robots).toMatchObject({ index: false, follow: true });
+  });
+
   it('searches the public index in Chinese and English and reads only the selected careers', async () => {
     vi.mocked(fetchCareerJobIndex).mockResolvedValueOnce({ items: [
       { identity: { canonical_slug: 'electricians' }, titles: { canonical_zh: '电工', canonical_en: 'Electricians' } },

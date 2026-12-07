@@ -29,13 +29,13 @@ export default async function CareerComparePage({ params, searchParams }: {
   const Surface = displayLocale === 'zh-TW' ? 'div' : 'main';
   const query = await searchParams;
   const { c1, c2 } = query;
-  const pilot = locale === 'zh' && Object.keys(query).length === 2 &&
+  const preset = Object.keys(query).length === 2 &&
     typeof c1 === 'string' && typeof c2 === 'string' && isDesignComparePair(c1, c2);
-  if (!pilot && Object.keys(query).length) redirect(`/${displayLocale}/career/compare`);
+  if (!preset && Object.keys(query).length) redirect(`/${displayLocale}/career/compare`);
   const [payload, traditionalLanguage, initialReads] = await Promise.all([
     fetchCareerJobIndex({ locale }).catch(() => null),
     displayLocale === 'zh-TW' ? loadTraditionalDirectoryLanguage() : null,
-    pilot ? Promise.all([
+    preset ? Promise.all([
       readCareerComparePage(displayLocale, c1), readCareerComparePage(displayLocale, c2),
     ]) : undefined,
   ]);
@@ -47,7 +47,7 @@ export default async function CareerComparePage({ params, searchParams }: {
   }));
   options.sort((a, b) => a[displayLocale].localeCompare(b[displayLocale], displayLocale));
   return <Surface className="min-h-screen bg-[var(--fm-bg-career-warm)] pb-10 print:min-h-0 print:bg-white">
-    <CareerCompare key={pilot ? `${c1}:${c2}` : locale} locale={locale} displayLocale={displayLocale} options={options.length ? options : undefined} initialSlots={pilot && initialReads ? [
+    <CareerCompare key={preset ? `${c1}:${c2}` : locale} locale={locale} displayLocale={displayLocale} options={options.length ? options : undefined} initialSlots={preset && initialReads ? [
       { slug: c1, read: initialReads[0] }, { slug: c2, read: initialReads[1] },
     ] : undefined} />
   </Surface>;
