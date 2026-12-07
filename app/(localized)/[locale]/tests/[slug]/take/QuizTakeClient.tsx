@@ -1244,9 +1244,10 @@ function QuizTakeInner({
     }
     return null;
   }, [estimatedMinutes, fallbackQuestionCount]);
+  const questionUnit = displayLocale === "zh-TW" && isJungScale ? "題" : "题";
   const progressText =
     locale === "zh"
-      ? `第 ${currentIndex + 1} 题 / 共 ${Math.max(total, 1)} 题`
+      ? `第 ${currentIndex + 1} ${questionUnit} / 共 ${Math.max(total, 1)} ${questionUnit}`
       : `Question ${currentIndex + 1} / ${Math.max(total, 1)}`;
   const questionOptions = useMemo(
     () =>

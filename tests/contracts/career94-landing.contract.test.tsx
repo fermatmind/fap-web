@@ -178,7 +178,6 @@ describe("Career94 landing page", () => {
   });
 
   it.each(["en", "zh-TW"] as const)("keeps the correct Career94 and sole Jung form in %s", locale => {
-    const takeLocale = locale === "zh-TW" ? "zh" : locale;
     for (const [assessment, expected] of [
       ["career", "/career/assessment/take"],
       ["jung", "/tests/jung-archetypes/take"],
@@ -187,8 +186,10 @@ describe("Career94 landing page", () => {
       const child: unknown = landing.props.children;
       expect(isValidElement(child)).toBe(true);
       const {entries, entryNote} = (child as ReactElement<{entries: Entry[]; entryNote?: string}>).props;
-      expect(entries.map(entry => entry.href)).toEqual([`/${takeLocale}${expected}`]);
-      if (locale === "zh-TW") expect(entryNote).toContain("簡體中文");
+      const usesSimplifiedTake = locale === "zh-TW" && assessment === "career";
+      expect(entries.map(entry => entry.href)).toEqual([`/${usesSimplifiedTake ? "zh" : locale}${expected}`]);
+      if (usesSimplifiedTake) expect(entryNote).toContain("簡體中文");
+      else expect(entryNote).toBeUndefined();
     }
   });
 });

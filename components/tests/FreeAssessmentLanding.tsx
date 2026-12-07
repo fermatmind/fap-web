@@ -46,7 +46,6 @@ export function FreeAssessmentLanding({ assessment, locale }: {
   locale: DisplayLocale;
 }) {
   if (assessment === "career" && locale === "zh") return <Career94Landing />;
-  const takeLocale = locale === "zh-TW" ? "zh" : locale;
   if (locale !== "zh") {
     const english = locale === "en";
     const career = assessment === "career";
@@ -54,9 +53,9 @@ export function FreeAssessmentLanding({ assessment, locale }: {
     const label = career
       ? (english ? "Start the free career test" : "免費開始職涯測驗")
       : (english ? "Start the 48-question test" : "開始 48 題原型測驗");
-    const entryNote = locale === "zh-TW" ? (career
-      ? "目前作答頁與完整興趣報告範例使用簡體中文。"
-      : "目前作答頁使用簡體中文，本站提供繁體中文報告範例。") : undefined;
+    const usesSimplifiedTake = locale === "zh-TW" && career;
+    const takeLocale = usesSimplifiedTake ? "zh" : locale;
+    const entryNote = usesSimplifiedTake ? "目前作答頁與完整興趣報告範例使用簡體中文。" : undefined;
     return <main><LocalizedAssessmentLanding kind={assessment} locale={locale} entryNote={entryNote}
       entries={[{href: `/${takeLocale}${formPath}/take`, label, testId: career ? "free-assessment-start" : "free-assessment-start-archetypes"}]}/>
     </main>;

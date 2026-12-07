@@ -1,3 +1,4 @@
+import { resolveEnneagramFormMeta } from "@/lib/enneagram/forms";
 import { DISC_LANDING_PATH } from "@/lib/questionnaires/discRoutes";
 import { getBig5PublicCardLabels, isBig5Slug } from "@/lib/big5/forms";
 import { careerAssessmentEntry } from "@/lib/career/assessmentEntry";
@@ -497,6 +498,7 @@ function getCoreTestDisplayTitle(locale: DisplayLocale, item: HomeCoreTestItem):
   const key = getCoreTestKey(item);
   if (key === IQ_PUBLIC_SLUG) return getPublicIqEntry(locale).title;
   if (locale === "zh" && key === "big-five-personality-test-ocean-model") return "大五人格测试";
+  if (locale === "zh-TW") return item.title.replace(/測試$/u, "測驗");
 
   return item.title;
 }
@@ -667,7 +669,12 @@ function TestFeatureCard({ locale, item, priority, index }: { locale: DisplayLoc
   const key = getCoreTestKey(item);
   const entry = isBig5Slug(key) ? getBig5PublicCardLabels(locale)
     : key === IQ_PUBLIC_SLUG ? getPublicIqEntry(locale) : null;
-  const metaItems = entry ? [entry.questionsLabel, entry.durationLabel] : getCoreMetaItems(item);
+  const enneagramForm = locale === "en" && key === "enneagram-personality-test-nine-types"
+    ? resolveEnneagramFormMeta(undefined)
+    : null;
+  const metaItems = enneagramForm
+    ? [`${enneagramForm.questionCount} questions`, `About ${enneagramForm.estimatedMinutes} min`]
+    : entry ? [entry.questionsLabel, entry.durationLabel] : getCoreMetaItems(item);
   const stars = key === "eq-test-emotional-intelligence-assessment" ? 3
     : key === "big-five-personality-test-ocean-model" || key === "enneagram-personality-test-nine-types" ? 4 : 5;
   void priority;

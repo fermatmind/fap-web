@@ -250,6 +250,26 @@ describe("homepage v1 core grid contract", () => {
     expect(iqLink).toHaveTextContent("52 題");
   });
 
+  it("keeps Traditional Chinese titles and English question labels consistent on the core cards", async () => {
+    const traditional = await getHomePageContent("zh-TW");
+    const copy = {
+      ...traditional,
+      quickStart: {
+        ...traditional.quickStart,
+        items: traditional.quickStart.items.map(item => item.href.includes("mbti")
+          ? { ...item, title: "MBTI 性格測試" }
+          : item),
+      },
+    };
+    const { rerender } = render(<HomePageExperience locale="zh-TW" copy={copy} />);
+    expect(screen.getByRole("heading", { name: "MBTI 性格測驗" }).closest("a"))
+      .toHaveAttribute("href", "/zh-TW/tests/mbti-personality-test-16-personality-types");
+    rerender(<HomePageExperience locale="en" copy={await getHomePageContent("en")} />);
+    expect(screen.getByText("105 questions").closest("a"))
+      .toHaveAttribute("href", "/en/tests/enneagram-personality-test-nine-types");
+    expect(screen.queryByText("105Q")).not.toBeInTheDocument();
+  });
+
   it("renders six core test cards without separate descriptions", async () => {
     render(<HomePageExperience locale="zh" copy={await getHomePageContent("zh")} />);
     const gridHeading = screen.getByRole("heading", { level: 2, name: "热门测评" });

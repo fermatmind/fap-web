@@ -2,7 +2,9 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { render, screen } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
 import { JungReport } from "@/components/result/jung/JungReportPreview";
+import { loadTraditionalAssessmentText } from "@/lib/tests/traditionalAssessmentDisplay";
 import { JungResult } from "@/components/result/jung/JungResult";
+import { JungReportView } from "@/components/result/jung/JungReportView";
 import { MainstreamPaidResult } from "@/components/commerce/MainstreamPaidResult";
 import {
   interpretJungScores,
@@ -144,6 +146,17 @@ describe("shared Chinese Jung report and fixed public sample", () => {
       );
     },
   );
+  it("renders Traditional Chinese report headings and archetype names in the first HTML", async () => {
+    const scores = makePreviewScores("rebel", "clear");
+    const payload = { scores, reading: { archetypes: { magician: ["魔术师", "Magician"] } } };
+    const translate = await loadTraditionalAssessmentText();
+    const root = rootFor(renderToStaticMarkup(
+      <JungReportView scale="JUNG_ARCHETYPES" locale="zh" displayLocale="zh-TW" payload={payload} translate={translate} />,
+    ));
+    expect(root.querySelector("h1")?.textContent).toBe("榮格十二原型測評報告");
+    expect(root.querySelector("#jung-scores")?.textContent).toBe("本次維度分佈");
+    expect(root.querySelector('meter[aria-label="魔術師"]')).not.toBeNull();
+  });
   it.each(["zh", "en", "zh-TW"])(
     "does not expose the retired cognitive sample in %s",
     async (locale) => {
