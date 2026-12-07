@@ -1,4 +1,3 @@
-import { usesMbtiRichReader } from "@/lib/personality/mbtiReaderRelease";
 import { normalizeTraditionalPersonalityLanguageAlternates, type TraditionalPersonalityLanguageAlternates } from "@/lib/personality/traditionalLanguageAlternates";
 import { ApiError, apiClient } from "@/lib/api-client";
 import type { AnswerSurfaceRaw, LandingSurfaceRaw, SeoSurfaceRaw } from "@/lib/api/v0_3";
@@ -1335,8 +1334,7 @@ function normalizeProjectionDimension(
 }
 
 function normalizeProjectionSection(
-  section: CmsPersonalityApiProjectionSection,
-  richProfileFaq: boolean
+  section: CmsPersonalityApiProjectionSection
 ): PersonalityProjectionSection | null {
   const key = fallbackText(section.key).toLowerCase();
   if (!key) {
@@ -1348,7 +1346,7 @@ function normalizeProjectionSection(
     title: fallbackText(section.title, section.key),
     render: fallbackText(section.render, "rich_text"),
     bodyMd: String(section.body_md ?? ""),
-    payload: richProfileFaq && key === "faq" && section.render === "faq" && Array.isArray(section.payload)
+    payload: key === "faq" && section.render === "faq" && Array.isArray(section.payload)
       ? { items: section.payload }
       : asRecord(section.payload),
     isEnabled: section.is_enabled !== false,
@@ -1385,8 +1383,7 @@ function normalizeProjectionMeta(
 }
 
 function normalizeProjection(
-  projection: CmsPersonalityApiProjectionV1 | null | undefined,
-  richProfileFaq: boolean
+  projection: CmsPersonalityApiProjectionV1 | null | undefined
 ): PersonalityProjection | null {
   if (!projection || typeof projection !== "object") {
     return null;
@@ -1414,7 +1411,7 @@ function normalizeProjection(
       : [],
     sections: Array.isArray(projection.sections)
       ? projection.sections
-          .map((section) => normalizeProjectionSection(section, richProfileFaq))
+          .map(normalizeProjectionSection)
           .filter((section): section is PersonalityProjectionSection => section !== null)
           .filter((section) => section.isEnabled)
       : [],
@@ -2207,11 +2204,8 @@ export async function getPersonalityProfileBySlugOrType(
 
 export async function getPersonalityProjectionDetailBySlugOrType(
   slugOrType: string,
-  locale: Locale | string,
-  readerPath?: string
+  locale: Locale | string
 ): Promise<PersonalityProjectionViewModel | null> {
-  const richProfileFaq = readerPath === `/${locale}/personality/${slugOrType}` &&
-    usesMbtiRichReader(readerPath, "profile");
   const response = await getPersonalityDetailResponseBySlugOrType(slugOrType, locale);
   if (!response?.profile) {
     return null;
@@ -2222,7 +2216,7 @@ export async function getPersonalityProjectionDetailBySlugOrType(
     return null;
   }
 
-  const projection = normalizeProjection(response.mbti_public_projection_v1, richProfileFaq);
+  const projection = normalizeProjection(response.mbti_public_projection_v1);
   if (!projection) {
     return null;
   }

@@ -7,7 +7,7 @@ const pageSource = readFileSync("app/(localized)/[locale]/personality/[type]/pag
 describe("personality public content authority", () => {
   it("keeps MBTI profile copy and projection authority in backend/CMS", () => {
     expect(adapterSource).toContain("response.mbti_public_projection_v1");
-    expect(adapterSource).toContain("normalizeProjection(response.mbti_public_projection_v1, richProfileFaq)");
+    expect(adapterSource).toContain("normalizeProjection(response.mbti_public_projection_v1)");
     expect(adapterSource).toContain("normalizeProfileDetail(response.profile, response.sections, response.seo_meta ?? null)");
   });
 

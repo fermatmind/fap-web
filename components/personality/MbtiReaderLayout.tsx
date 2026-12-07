@@ -113,13 +113,11 @@ export function MbtiComparisonFaq({
   id,
   title,
   items,
-  richAnswers = false,
   ...props
 }: ComponentPropsWithoutRef<"section"> & {
   id: string;
   title: string;
   items: ReadonlyArray<{ question: string; answer: string }>;
-  richAnswers?: boolean;
 }) {
   if (items.length === 0) return null;
 
@@ -135,9 +133,7 @@ export function MbtiComparisonFaq({
         {items.map((item) => (
           <article key={item.question} className="border-t border-[var(--fm-border)] pt-4 first:border-t-0 first:pt-0">
             <h3 className="m-0 text-base font-semibold text-[var(--fm-text)]">{item.question}</h3>
-            {richAnswers ? <MbtiFaqAnswer markdown={item.answer} /> : (
-              <p className="m-0 mt-2 text-sm leading-7 text-[var(--fm-text-muted)]">{item.answer}</p>
-            )}
+            <MbtiFaqAnswer markdown={item.answer} />
           </article>
         ))}
       </div>
