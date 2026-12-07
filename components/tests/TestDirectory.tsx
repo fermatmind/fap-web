@@ -6,10 +6,10 @@ import { ArrowRight, Clock3, ListChecks, Search, X } from "lucide-react";
 import type { DisplayLocale } from "@/lib/i18n/locales";
 import type { HubTestCardItem } from "@/lib/marketing/testsHubContent";
 import { CmsMediaAuthorityShell } from "@/components/marketing/CmsMediaAuthorityShell";
+import { resolveCanonicalSlug, SCALE_CANONICAL_SLUG_MAP } from "@/lib/assessmentSlugMap";
 import { CAREER_ASSESSMENT_LANDING_PATH } from "@/lib/career/assessmentEntry";
 import { IQ_PUBLIC_SLUG } from "@/lib/iq/constants";
 import { DISC_LANDING_PATH } from "@/lib/questionnaires/discRoutes";
-import { isCoreAssessmentSlug } from "@/lib/tests/coreAssessmentSlugs";
 import { DiscoveryCardArt, discoveryCardEditorial } from "./DiscoveryCardArt";
 import { DirectoryCover } from "./DirectoryCover";
 import { AssessmentStructureArt } from "./AssessmentStructureArt";
@@ -164,31 +164,59 @@ function coreIdentity(item: HubTestCardItem) {
   return CORE_IDENTITIES[index];
 }
 
+const VERIFIED_TAIWAN_TAKE_SLUGS = new Set<string>([
+  SCALE_CANONICAL_SLUG_MAP.MBTI,
+  SCALE_CANONICAL_SLUG_MAP.BIG5_OCEAN,
+  SCALE_CANONICAL_SLUG_MAP.RIASEC,
+  SCALE_CANONICAL_SLUG_MAP.ENNEAGRAM,
+  SCALE_CANONICAL_SLUG_MAP.IQ_RAVEN,
+  SCALE_CANONICAL_SLUG_MAP.EQ_60,
+]);
+
+const TAIWAN_LANDING_SIMPLIFIED_TAKE_SLUGS = new Set<string>([
+  SCALE_CANONICAL_SLUG_MAP.JUNG_ARCHETYPES,
+  "jung-test",
+]);
+
 export type TaiwanCardLanguageState =
   | "zh-TW"
   | "zh-TW-landing-zh-CN-take"
-  | "zh-CN-fallback";
+  | "zh-CN-fallback"
+  | "unknown";
 
 export function resolveTaiwanCoreCardLanguage(href: string): {
-  hrefLang: "zh-TW" | "zh-CN";
+  hrefLang: "zh-TW" | "zh-CN" | "en" | undefined;
   state: TaiwanCardLanguageState;
 } {
   const pathname = href.split(/[?#]/u, 1)[0].replace(/\/$/, "");
-  if (!pathname.startsWith("/zh-TW/")) {
+  if (pathname === "/zh" || pathname.startsWith("/zh/")) {
     return { hrefLang: "zh-CN", state: "zh-CN-fallback" };
   }
-  const relativePath = pathname.slice("/zh-TW".length);
-  if (relativePath === CAREER_ASSESSMENT_LANDING_PATH) {
-    return { hrefLang: "zh-TW", state: "zh-TW-landing-zh-CN-take" };
+  if (pathname === "/en" || pathname.startsWith("/en/")) {
+    return { hrefLang: "en", state: "unknown" };
   }
+  if (pathname !== "/zh-TW" && !pathname.startsWith("/zh-TW/")) {
+    return { hrefLang: undefined, state: "unknown" };
+  }
+
+  const relativePath = pathname.slice("/zh-TW".length);
   if (relativePath === DISC_LANDING_PATH) {
     return { hrefLang: "zh-TW", state: "zh-TW" };
   }
-  const coreMatch = /^\/tests\/([a-z0-9_-]+)(?:\/take)?$/iu.exec(relativePath);
-  if (coreMatch && isCoreAssessmentSlug(coreMatch[1])) {
-    return { hrefLang: "zh-TW", state: "zh-TW" };
+  if (relativePath === CAREER_ASSESSMENT_LANDING_PATH) {
+    return { hrefLang: "zh-TW", state: "zh-TW-landing-zh-CN-take" };
   }
-  return { hrefLang: "zh-TW", state: "zh-TW-landing-zh-CN-take" };
+  const testMatch = /^\/tests\/([a-z0-9_-]+)(?:\/take)?$/iu.exec(relativePath);
+  if (testMatch) {
+    const canonicalSlug = resolveCanonicalSlug(testMatch[1]);
+    if (VERIFIED_TAIWAN_TAKE_SLUGS.has(canonicalSlug)) {
+      return { hrefLang: "zh-TW", state: "zh-TW" };
+    }
+    if (TAIWAN_LANDING_SIMPLIFIED_TAKE_SLUGS.has(canonicalSlug)) {
+      return { hrefLang: "zh-TW", state: "zh-TW-landing-zh-CN-take" };
+    }
+  }
+  return { hrefLang: "zh-TW", state: "unknown" };
 }
 
 export function TestDirectory({
@@ -362,14 +390,18 @@ export function TestDirectory({
                           ? "（簡體中文）"
                           : "";
                     const coreVisibleLabel = taiwan
-                      ? `${isStandaloneLanding ? item.primaryLabel : "開始測驗"}${taiwanSuffix}`
+                      ? taiwanLanguage?.state === "unknown"
+                        ? "查看測驗"
+                        : `${isStandaloneLanding ? item.primaryLabel : "開始測驗"}${taiwanSuffix}`
                       : isStandaloneLanding
                         ? item.primaryLabel
                         : zh
                           ? "开始测试"
                           : "Start test";
                     const coreAriaLabel = taiwan
-                      ? `${item.primaryLabel}${taiwanSuffix}`
+                      ? taiwanLanguage?.state === "unknown"
+                        ? `查看測驗 · ${item.title}`
+                        : `${item.primaryLabel}${taiwanSuffix}`
                       : isStandaloneLanding
                         ? item.primaryLabel
                         : zh

@@ -73,7 +73,7 @@ const zhTwCoreCards: HubTestCardItem[] = [
 ];
 
 describe("TestDirectory /zh-TW/tests card language presentation contract", () => {
-  it("classifies verified zh-TW, zh-TW-landing/zh-CN-take, and zh-CN-fallback routes without CSS-class heuristics", () => {
+  it("classifies verified zh-TW, Jung/career split-language, zh-CN fallback, and unknown routes without isCoreAssessmentSlug or CSS-class inference", () => {
     expect(resolveTaiwanCoreCardLanguage("/zh-TW/tests/mbti-personality-test-16-personality-types")).toEqual({
       hrefLang: "zh-TW",
       state: "zh-TW",
@@ -86,15 +86,62 @@ describe("TestDirectory /zh-TW/tests card language presentation contract", () =>
       hrefLang: "zh-TW",
       state: "zh-TW-landing-zh-CN-take",
     });
+    // Jung production route: zh-TW landing -> /zh/tests/jung-archetypes/take
+    expect(resolveTaiwanCoreCardLanguage("/zh-TW/tests/jung-archetypes")).toEqual({
+      hrefLang: "zh-TW",
+      state: "zh-TW-landing-zh-CN-take",
+    });
+    expect(resolveTaiwanCoreCardLanguage("/zh-TW/tests/jung-test")).toEqual({
+      hrefLang: "zh-TW",
+      state: "zh-TW-landing-zh-CN-take",
+    });
+    // Verified /zh/ Simplified Chinese fallback
     expect(resolveTaiwanCoreCardLanguage("/zh/tests/legacy-simplified-only")).toEqual({
       hrefLang: "zh-CN",
       state: "zh-CN-fallback",
     });
+    // Unknown taking language: preserve accurate direct target hrefLang and stay neutral
+    expect(resolveTaiwanCoreCardLanguage("/zh-TW/tests/unverified-pilot")).toEqual({
+      hrefLang: "zh-TW",
+      state: "unknown",
+    });
+    expect(resolveTaiwanCoreCardLanguage("/en/tests/english-pilot")).toEqual({
+      hrefLang: "en",
+      state: "unknown",
+    });
+    expect(resolveTaiwanCoreCardLanguage("/tests/unprefixed-pilot")).toEqual({
+      hrefLang: undefined,
+      state: "unknown",
+    });
   });
 
-  it("renders accurate hreflang, visible text, and aria-label for zh-TW core cards including landing/take mismatch and zh-CN fallback", () => {
-    const coreWithFallback: HubTestCardItem[] = [
+  it("renders accurate hreflang, visible text, and aria-label for the 7 updated zh-TW cards, Jung counterexample, unknown routes, and zh-CN fallback", () => {
+    const coreWithCounterexamples: HubTestCardItem[] = [
       ...zhTwCoreCards,
+      makeCoreCard({
+        key: "jung-archetypes",
+        title: "榮格十二原型測驗",
+        href: "/zh-TW/tests/jung-archetypes",
+        primaryLabel: "開始免費 榮格原型 測驗",
+      }),
+      makeCoreCard({
+        key: "unverified-pilot",
+        title: "未核實作答語言測驗",
+        href: "/zh-TW/tests/unverified-pilot",
+        primaryLabel: "開始免費未核實測驗",
+      }),
+      makeCoreCard({
+        key: "english-pilot",
+        title: "英文測驗入口",
+        href: "/en/tests/english-pilot",
+        primaryLabel: "Start English pilot",
+      }),
+      makeCoreCard({
+        key: "unprefixed-pilot",
+        title: "未帶語系前綴測驗",
+        href: "/tests/unprefixed-pilot",
+        primaryLabel: "Start unprefixed pilot",
+      }),
       makeCoreCard({
         key: "legacy-cn-only",
         title: "舊版簡中測驗",
@@ -106,7 +153,7 @@ describe("TestDirectory /zh-TW/tests card language presentation contract", () =>
       <TestDirectory
         locale="zh-TW"
         categories={categories}
-        coreTests={coreWithFallback}
+        coreTests={coreWithCounterexamples}
         items={[
           {
             slug: "response-color",
@@ -132,7 +179,7 @@ describe("TestDirectory /zh-TW/tests card language presentation contract", () =>
 
     const doc = new DOMParser().parseFromString(markup, "text/html");
     const coreLinks = [...doc.querySelectorAll("a.catalog-core-start")];
-    expect(coreLinks).toHaveLength(9);
+    expect(coreLinks).toHaveLength(13);
 
     // 6 core assessments with verified zh-TW landing + zh-TW taking
     for (const card of zhTwCoreCards.slice(0, 6)) {
@@ -154,6 +201,29 @@ describe("TestDirectory /zh-TW/tests card language presentation contract", () =>
     expect(careerLink?.getAttribute("hreflang")).toBe("zh-TW");
     expect(careerLink?.textContent?.trim()).toBe("查看費馬職業測驗（作答為簡體中文）");
     expect(careerLink?.getAttribute("aria-label")).toBe("查看費馬職業測驗（作答為簡體中文）");
+
+    // Counterexample 1: Jung production route (zh-TW landing -> /zh/tests/jung-archetypes/take)
+    const jungLink = coreLinks.find((el) => el.getAttribute("href") === "/zh-TW/tests/jung-archetypes");
+    expect(jungLink?.getAttribute("hreflang")).toBe("zh-TW");
+    expect(jungLink?.textContent?.trim()).toBe("開始測驗（作答為簡體中文）");
+    expect(jungLink?.getAttribute("aria-label")).toBe("開始免費 榮格原型 測驗（作答為簡體中文）");
+
+    // Counterexample 2: Unknown /zh-TW/ taking language -> neutral copy, never falsely claims Simplified Chinese
+    const unknownTwLink = coreLinks.find((el) => el.getAttribute("href") === "/zh-TW/tests/unverified-pilot");
+    expect(unknownTwLink?.getAttribute("hreflang")).toBe("zh-TW");
+    expect(unknownTwLink?.textContent?.trim()).toBe("查看測驗");
+    expect(unknownTwLink?.getAttribute("aria-label")).toBe("查看測驗 · 未核實作答語言測驗");
+
+    // Non-/zh-TW/ non-/zh/ targets: never forced to zh-CN
+    const englishLink = coreLinks.find((el) => el.getAttribute("href") === "/en/tests/english-pilot");
+    expect(englishLink?.getAttribute("hreflang")).toBe("en");
+    expect(englishLink?.textContent?.trim()).toBe("查看測驗");
+    expect(englishLink?.getAttribute("aria-label")).toBe("查看測驗 · 英文測驗入口");
+
+    const unprefixedLink = coreLinks.find((el) => el.getAttribute("href") === "/tests/unprefixed-pilot");
+    expect(unprefixedLink?.getAttribute("hreflang")).toBeNull();
+    expect(unprefixedLink?.textContent?.trim()).toBe("查看測驗");
+    expect(unprefixedLink?.getAttribute("aria-label")).toBe("查看測驗 · 未帶語系前綴測驗");
 
     // True zh-CN fallback core card
     const fallbackCore = coreLinks.find((el) => el.getAttribute("href") === "/zh/tests/legacy-cn-only");
