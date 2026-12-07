@@ -1,3 +1,4 @@
+import { MbtiFaqAnswer } from "@/components/personality/MbtiReaderLayout";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { Leaf, Quote, Search, ShieldCheck } from "lucide-react";
@@ -1662,16 +1663,33 @@ function renderProjectionBulletsSection(section: RenderableProjectionSection) {
   return renderBulletItems(fallbackItems);
 }
 
-function renderProjectionFaqSection(section: RenderableProjectionSection, locale?: Locale) {
+function faqAnswer(value: unknown, preserveMarkdown: boolean): string {
+  return preserveMarkdown && typeof value === "string" ? value.trim() : normalizeText(value);
+}
+
+function renderProjectionFaqSection(section: RenderableProjectionSection, locale?: Locale, richAnswers = false) {
   const items = asObjectArray<FaqItem>(section.payload?.items)
     .map((item) => ({
       question: normalizeText(item.question),
-      answer: normalizeText(item.answer),
+      answer: faqAnswer(item.answer, richAnswers),
     }))
     .filter((item) => item.question && item.answer);
 
   if (items.length === 0) {
     return renderProjectionRichTextSection(section, locale);
+  }
+
+  if (richAnswers) {
+    return (
+      <div className="space-y-4">
+        {items.map((item, index) => (
+          <article key={`${item.question}-${index}`}>
+            <h3 className="m-0 font-semibold">{item.question}</h3>
+            <MbtiFaqAnswer markdown={item.answer} />
+          </article>
+        ))}
+      </div>
+    );
   }
 
   return (
@@ -2168,10 +2186,13 @@ export function normalizeProjectionSections(
     .filter((section): section is RenderableProjectionSection => section !== null);
 }
 
-export function renderTraditionalPersonalityProjectionSections(sections: PersonalityProjectionSection[]): ReactNode[] {
+export function renderTraditionalPersonalityProjectionSections(
+  sections: PersonalityProjectionSection[],
+  richProfileFaq = false
+): ReactNode[] {
   return normalizeProjectionSections(sections).map((section) => {
     const content = section.render === "faq"
-      ? renderProjectionFaqSection(section)
+      ? renderProjectionFaqSection(section, undefined, richProfileFaq)
       : renderProjectionRichTextSection(section);
     return content ? renderSectionCard(section.key, section.title, content) : null;
   });
@@ -2180,7 +2201,8 @@ export function renderTraditionalPersonalityProjectionSections(sections: Persona
 export function renderProjectionSections(
   sections: PersonalityProjectionSection[],
   locale: Locale,
-  workStyleSupplement?: ReactNode
+  workStyleSupplement?: ReactNode,
+  richProfileFaq = false
 ): ReactNode[] {
   return normalizeProjectionSections(sections)
     .map((section) => {
@@ -2203,7 +2225,7 @@ export function renderProjectionSections(
           content = renderProjectionBulletsSection(section);
           break;
         case "faq":
-          content = renderProjectionFaqSection(section, locale);
+          content = renderProjectionFaqSection(section, locale, richProfileFaq);
           break;
         case "rich_text":
         default:
@@ -2238,7 +2260,10 @@ export function buildPersonalitySectionLinks(
   );
 }
 
-export function extractPersonalityFaqItems(sections: CmsPersonalitySection[]): FAQItem[] {
+export function extractPersonalityFaqItems(
+  sections: CmsPersonalitySection[],
+  preserveMarkdown = false
+): FAQItem[] {
   return getRenderablePersonalitySections(sections)
     .flatMap((section) => {
       const payload = asRecord(section.payloadJson);
@@ -2254,7 +2279,7 @@ export function extractPersonalityFaqItems(sections: CmsPersonalitySection[]): F
       return items
         .map((item) => ({
           question: normalizeText(item.question),
-          answer: normalizeText(item.answer),
+          answer: faqAnswer(item.answer, preserveMarkdown),
         }))
         .filter((item) => item.question && item.answer);
     });

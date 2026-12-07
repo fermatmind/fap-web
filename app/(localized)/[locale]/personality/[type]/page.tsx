@@ -1,3 +1,5 @@
+import { usesMbtiRichReader } from "@/lib/personality/mbtiReaderRelease";
+import { renderSimpleMarkdown } from "@/lib/content/renderSimpleMarkdown";
 import { GlobalHistoryTypeFigures } from "@/components/entertainment/GlobalHistoryAtlasLinks";
 import { getMbtiResultPortrait } from "@/lib/mbti/resultPortrait";
 import { migratePersonalityCareerHref, personalityCareerHref } from "@/lib/mbti/personalityCareerHref";
@@ -591,10 +593,11 @@ function formatMbtiTestCtaLabel(locale: Locale): string {
 
 const loadPersonalityPublicDetail = cache(async function loadPersonalityPublicDetail(
   type: string,
-  locale: Locale
+  locale: Locale,
+  readerPath: string
 ): Promise<{ detail: PersonalityProjectionViewModel | null; seo: Awaited<ReturnType<typeof getPersonalitySeoBySlugOrType>> | null }> {
   const [detailResult, seoResult] = await Promise.allSettled([
-    getPersonalityProjectionDetailBySlugOrType(type, locale),
+    getPersonalityProjectionDetailBySlugOrType(type, locale, readerPath),
     getPersonalitySeoBySlugOrType(type, locale),
   ]);
 
@@ -823,22 +826,25 @@ function buildComparisonScenarioCards(comparison: PersonalityComparisonViewModel
   ];
 }
 
-function buildVisibleComparisonFaqItems(comparison: PersonalityComparisonViewModel): ComparisonFaqItem[] {
+function buildVisibleComparisonFaqItems(
+  comparison: PersonalityComparisonViewModel,
+  preserveMarkdown: boolean
+): ComparisonFaqItem[] {
   const cmsFaqItems = isCrossTypeComparison(comparison)
     ? comparison.crossTypeFaq.map((item) => ({ question: item.question, answer: item.answer }))
-    : extractPersonalityFaqItems(comparison.sections);
+    : extractPersonalityFaqItems(comparison.sections, preserveMarkdown);
   const answerSurfaceFaqItems =
     comparison.answerSurface?.faqBlocks
       .map((item) => ({
         question: normalizeDisplayText(item.question),
-        answer: normalizeDisplayText(item.answer),
+        answer: preserveMarkdown ? item.answer.trim() : normalizeDisplayText(item.answer),
       }))
       .filter((item) => item.question && item.answer) ?? [];
   const deduped = new Map<string, ComparisonFaqItem>();
 
   for (const item of [...cmsFaqItems, ...answerSurfaceFaqItems]) {
     const question = normalizeDisplayText(item.question);
-    const answer = normalizeDisplayText(item.answer);
+    const answer = preserveMarkdown ? item.answer.trim() : normalizeDisplayText(item.answer);
     if (question && answer && !deduped.has(question)) {
       deduped.set(question, { question, answer });
     }
@@ -950,11 +956,13 @@ function ComparisonTemplateCardsSection({
 function ComparisonVisibleFaqSection({
   items,
   locale,
+  richAnswers,
 }: {
   items: ComparisonFaqItem[];
   locale: Locale;
+  richAnswers: boolean;
 }) {
-  return <MbtiComparisonFaq data-testid="personality-comparison-visible-faq" id="comparison-faq" title={locale === "zh" ? "常见问题" : "FAQ"} items={items} />;
+  return <MbtiComparisonFaq data-testid="personality-comparison-visible-faq" id="comparison-faq" title={locale === "zh" ? "常见问题" : "FAQ"} items={items} richAnswers={richAnswers} />;
 }
 
 function asPlainRecord(value: unknown): Record<string, unknown> | null {
@@ -1218,9 +1226,11 @@ function ComparisonReaderToc({
 function PersonalityComparisonPage({
   comparison,
   locale,
+  richAnswers,
 }: {
   comparison: PersonalityComparisonViewModel;
   locale: Locale;
+  richAnswers: boolean;
 }) {
   const canonicalPath = buildComparisonCanonicalPath(comparison.comparisonSlug, locale);
   const heading = comparisonPageHeading(comparison);
@@ -1253,7 +1263,7 @@ function PersonalityComparisonPage({
   const currentReaderClosingSections = hasCurrentReaderSections
     ? renderPersonalitySections(comparison.sections.filter((section) => ["sources_and_method", "related_content"].includes(section.sectionKey)), locale)
     : [];
-  const comparisonFaqItems = buildVisibleComparisonFaqItems(comparison);
+  const comparisonFaqItems = buildVisibleComparisonFaqItems(comparison, richAnswers);
   const secondaryAnswerSurface = buildComparisonSecondaryAnswerSurface(comparison);
   const nextStepBlocks = comparison.answerSurface?.nextStepBlocks ?? [];
   const nextReadingSections = isCrossTypeComparison(comparison) && !hasDetailedCrossTypeSections
@@ -1408,7 +1418,7 @@ function PersonalityComparisonPage({
           /> : null}
           {/* Contract marker: comparison pages must not use frontend editorial fallback content. */}
 
-          <ComparisonVisibleFaqSection items={comparisonFaqItems} locale={locale} />
+          <ComparisonVisibleFaqSection items={comparisonFaqItems} locale={locale} richAnswers={richAnswers} />
 
           {currentReaderClosingSections}
 
@@ -1527,7 +1537,8 @@ export async function generateMetadata({
 
   const { detail, seo } = await loadPersonalityPublicDetail(
     decodePersonalityRouteSegment(type),
-    locale
+    locale,
+    `/${localeParam}/personality/${type}`
   );
 
   if (!detail) {
@@ -1593,19 +1604,23 @@ export default async function PersonalityDetailPage({
   await connection();
   const { locale: localeParam, type } = await params;
   const locale = resolveLocale(localeParam);
+  const readerPath = `/${localeParam}/personality/${type}`;
+  const richProfile = usesMbtiRichReader(readerPath, "profile");
 
   if (isPersonalityComparisonSlug(type)) {
+    const richAnswers = usesMbtiRichReader(readerPath, "comparison");
     const comparison = await loadPersonalityComparison(type, locale);
     if (!comparison) {
       return notFound();
     }
 
-    return <PersonalityComparisonPage comparison={comparison} locale={locale} />;
+    return <PersonalityComparisonPage comparison={comparison} locale={locale} richAnswers={richAnswers} />;
   }
 
   const { detail: loadedDetail, seo } = await loadPersonalityPublicDetail(
     decodePersonalityRouteSegment(type),
-    locale
+    locale,
+    readerPath
   );
 
   if (!loadedDetail) {
@@ -1661,6 +1676,14 @@ export default async function PersonalityDetailPage({
       : supplementalFaqItems.length
         ? supplementalFaqItems
       : legacyFaqItems;
+  const richQuickAnswer = richProfile
+    ? detail.projection.sections.find((section) => section.key === "quick_answer" && section.isEnabled)?.bodyMd.trim()
+    : undefined;
+  const richQuickAnswerText = normalizeQuickAnswerText(richQuickAnswer);
+  const showSummary = detail.summary &&
+    (!richQuickAnswerText || normalizeQuickAnswerText(detail.summary) !== richQuickAnswerText);
+  const showHeroSummary = detail.heroSummary && detail.heroSummary !== detail.summary &&
+    (!richQuickAnswerText || normalizeQuickAnswerText(detail.heroSummary) !== richQuickAnswerText);
   const quickAnswerBody = projectionQuickAnswerBody(detail.projection.sections) || cmsQuickAnswerBody(profileSupplementalSections);
   const webPageJsonLd = buildWebPageJsonLd({
     path: canonicalPath,
@@ -1699,7 +1722,7 @@ export default async function PersonalityDetailPage({
       cards={careerCards} scene={careerScene} />
     : undefined;
   const renderedLeadingProjectionSections = renderProjectionSections(leadingProjectionSections, locale, workStyleSupplement);
-  const renderedProjectionSections = renderProjectionSections(trailingProjectionSections, locale, workStyleSupplement);
+  const renderedProjectionSections = renderProjectionSections(trailingProjectionSections, locale, workStyleSupplement, richProfile);
   const renderedV85Sections = renderPersonalitySections(v85Sections, locale);
   const renderedSupplementalSections = renderPersonalitySections(
     [...legacySections.filter((section) => section.sectionKey !== "quick_answer"), ...profileFaqSections],
@@ -1886,11 +1909,15 @@ export default async function PersonalityDetailPage({
           </blockquote>
         ) : null}
       >
-        {locale !== "zh" && detail.summary ? <p className="m-0 text-lg leading-8 text-white/88">{detail.summary}</p> : null}
-        {detail.heroSummary && detail.heroSummary !== detail.summary ? (
+        {locale !== "zh" && showSummary ? <p className="m-0 text-lg leading-8 text-white/88">{detail.summary}</p> : null}
+        {showHeroSummary ? (
           <p className="m-0 max-w-3xl text-base leading-8 text-white/88">{detail.heroSummary}</p>
         ) : null}
-        {quickAnswerBody ? (
+        {richQuickAnswer ? (
+          <div className="space-y-4 rounded-2xl bg-[var(--fm-surface)] p-4" data-testid="personality-detail-quick-answer">
+            {renderSimpleMarkdown(richQuickAnswer, { locale, allowImages: false, minimumHeadingLevel: 2 })}
+          </div>
+        ) : quickAnswerBody ? (
           <p
             className="m-0 max-w-3xl rounded-2xl border border-white/15 bg-white/10 px-4 py-3 text-base leading-8 text-white/90"
             data-testid="personality-detail-quick-answer"

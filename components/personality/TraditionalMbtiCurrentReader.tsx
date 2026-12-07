@@ -1,3 +1,4 @@
+import { usesMbtiRichReader } from "@/lib/personality/mbtiReaderRelease";
 import { GlobalHistoryTypeFigures } from "@/components/entertainment/GlobalHistoryAtlasLinks";
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -36,6 +37,7 @@ import { isPersonalityComparisonSlug } from "@/lib/mbti/personalityComparison";
 export async function loadTraditionalMbtiCurrentReader(slug: string) {
   const canonical = "/zh-TW/personality/" + slug;
   if (isPersonalityComparisonSlug(slug)) {
+    const richAnswers = usesMbtiRichReader(canonical, "comparison");
     const comparison = await getPersonalityComparisonBySlug(slug, "zh-TW");
     if (!comparison) return null;
     const { sections, seoSurface, seoMeta } = comparison;
@@ -65,14 +67,15 @@ export async function loadTraditionalMbtiCurrentReader(slug: string) {
         key: section.sectionKey,
         title: section.sectionKey === "faq" ? "常見問題" : section.title,
         content: section.sectionKey === "faq"
-          ? <MbtiComparisonFaq id="personality-faq" title="常見問題" items={faq ? extractPersonalityFaqItems([faq]) : []} />
+          ? <MbtiComparisonFaq id="personality-faq" title="常見問題" items={faq ? extractPersonalityFaqItems([faq], richAnswers) : []} richAnswers={richAnswers} />
           : renderTraditionalPersonalityRichSections([section]),
       })),
     };
   }
 
+  const richProfile = usesMbtiRichReader(canonical, "profile");
   const [detail, seo] = await Promise.all([
-    getPersonalityProjectionDetailBySlugOrType(slug, "zh-TW"),
+    getPersonalityProjectionDetailBySlugOrType(slug, "zh-TW", canonical),
     getPersonalitySeoBySlugOrType(slug, "zh-TW"),
   ]);
   if (!detail || !seo) return null;
@@ -108,7 +111,7 @@ export async function loadTraditionalMbtiCurrentReader(slug: string) {
       return {
         key: section.key,
         title,
-        content: renderTraditionalPersonalityProjectionSections([{ ...section, title }]),
+        content: renderTraditionalPersonalityProjectionSections([{ ...section, title }], richProfile),
       };
     }),
   };
