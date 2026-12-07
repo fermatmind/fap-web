@@ -1667,11 +1667,11 @@ function faqAnswer(value: unknown, preserveMarkdown: boolean): string {
   return preserveMarkdown && typeof value === "string" ? value.trim() : normalizeText(value);
 }
 
-function renderProjectionFaqSection(section: RenderableProjectionSection, locale?: Locale, richAnswers = false) {
+function renderProjectionFaqSection(section: RenderableProjectionSection, locale?: Locale) {
   const items = asObjectArray<FaqItem>(section.payload?.items)
     .map((item) => ({
       question: normalizeText(item.question),
-      answer: faqAnswer(item.answer, richAnswers),
+      answer: faqAnswer(item.answer, true),
     }))
     .filter((item) => item.question && item.answer);
 
@@ -1679,28 +1679,15 @@ function renderProjectionFaqSection(section: RenderableProjectionSection, locale
     return renderProjectionRichTextSection(section, locale);
   }
 
-  if (richAnswers) {
-    return (
-      <div className="space-y-4">
-        {items.map((item, index) => (
-          <article key={`${item.question}-${index}`}>
-            <h3 className="m-0 font-semibold">{item.question}</h3>
-            <MbtiFaqAnswer markdown={item.answer} />
-          </article>
-        ))}
-      </div>
-    );
-  }
-
   return (
-    <dl className="m-0 space-y-4">
+    <div className="space-y-4">
       {items.map((item, index) => (
-        <div key={`${item.question}-${index}`} className="space-y-1">
-          <dt className="font-medium text-[var(--fm-text)]">{item.question}</dt>
-          <dd className="m-0 text-[var(--fm-text-muted)]">{item.answer}</dd>
-        </div>
+        <article key={`${item.question}-${index}`}>
+          <h3 className="m-0 font-semibold">{item.question}</h3>
+          <MbtiFaqAnswer markdown={item.answer} />
+        </article>
       ))}
-    </dl>
+    </div>
   );
 }
 
@@ -2187,12 +2174,11 @@ export function normalizeProjectionSections(
 }
 
 export function renderTraditionalPersonalityProjectionSections(
-  sections: PersonalityProjectionSection[],
-  richProfileFaq = false
+  sections: PersonalityProjectionSection[]
 ): ReactNode[] {
   return normalizeProjectionSections(sections).map((section) => {
     const content = section.render === "faq"
-      ? renderProjectionFaqSection(section, undefined, richProfileFaq)
+      ? renderProjectionFaqSection(section)
       : renderProjectionRichTextSection(section);
     return content ? renderSectionCard(section.key, section.title, content) : null;
   });
@@ -2201,8 +2187,7 @@ export function renderTraditionalPersonalityProjectionSections(
 export function renderProjectionSections(
   sections: PersonalityProjectionSection[],
   locale: Locale,
-  workStyleSupplement?: ReactNode,
-  richProfileFaq = false
+  workStyleSupplement?: ReactNode
 ): ReactNode[] {
   return normalizeProjectionSections(sections)
     .map((section) => {
@@ -2225,7 +2210,7 @@ export function renderProjectionSections(
           content = renderProjectionBulletsSection(section);
           break;
         case "faq":
-          content = renderProjectionFaqSection(section, locale, richProfileFaq);
+          content = renderProjectionFaqSection(section, locale);
           break;
         case "rich_text":
         default:

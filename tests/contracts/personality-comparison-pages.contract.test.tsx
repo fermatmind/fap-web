@@ -489,7 +489,7 @@ describe("PERSONALITY-COMPARISON-PAGES-01", () => {
     expect(pageSource).toContain("section.rows");
     expect(pageSource).toContain("row[leftKey]");
     expect(pageSource).toContain("row[rightKey]");
-    expect(pageSource).toContain("buildVisibleComparisonFaqItems(comparison, richAnswers)");
+    expect(pageSource).toContain("buildVisibleComparisonFaqItems(comparison)");
     expect(pageSource).toContain('section.id === "next_reading"');
     expect(pageSource).toContain('data-testid="personality-cross-type-next-reading"');
     expect(pageSource).toContain("section.body.map((paragraph, index)");
