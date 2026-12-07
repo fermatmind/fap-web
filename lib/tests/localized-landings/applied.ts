@@ -52,7 +52,7 @@ export const appliedProfiles: Record<"en" | "zh-TW", Record<"jung" | "disc" | "e
       ],
       scenarios: [
         ["01", "Starting over in a new setting", "Recall the first thing you chose to do in a new class, team, or neighborhood. What made that step appealing?", "#trio-insight", "Revisit a choice with the archetype exercise"],
-        ["02", "Stuck on a creative project", "If you’ve been researching all week, give yourself one hour to make something you can show another person.", "#trio-exploration", "Compare all 12 archetypes in everyday situations"],
+        ["02", "Stuck on a creative project", "If you’ve been researching all week, give yourself one hour to make something you can show another person.", "/learn/jung-archetypes", "Read the guide to the 12 archetypes and their scores"],
         ["03", "Reading two close scores", "Pick two similar situations and see which motivation better accounts for each one. The public example shows how to begin.", archetypeSample, "See close archetype scores in a sample report"],
       ],
       faq: [
