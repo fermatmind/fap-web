@@ -1,3 +1,4 @@
+import { renderSimpleMarkdown } from "@/lib/content/renderSimpleMarkdown";
 import type { ComponentPropsWithoutRef, ReactNode } from "react";
 
 type ReaderKind = "detail" | "comparison";
@@ -100,15 +101,25 @@ export function MbtiReaderSections(props: ComponentPropsWithoutRef<"section">) {
   return <section {...props} className="w-full min-w-0 space-y-8" />;
 }
 
+export function MbtiFaqAnswer({ markdown }: { markdown: string }) {
+  return (
+    <div className="mt-2 space-y-3 text-sm leading-7 text-[var(--fm-text-muted)]">
+      {renderSimpleMarkdown(markdown, { allowImages: false, minimumHeadingLevel: 4 })}
+    </div>
+  );
+}
+
 export function MbtiComparisonFaq({
   id,
   title,
   items,
+  richAnswers = false,
   ...props
 }: ComponentPropsWithoutRef<"section"> & {
   id: string;
   title: string;
   items: ReadonlyArray<{ question: string; answer: string }>;
+  richAnswers?: boolean;
 }) {
   if (items.length === 0) return null;
 
@@ -124,7 +135,9 @@ export function MbtiComparisonFaq({
         {items.map((item) => (
           <article key={item.question} className="border-t border-[var(--fm-border)] pt-4 first:border-t-0 first:pt-0">
             <h3 className="m-0 text-base font-semibold text-[var(--fm-text)]">{item.question}</h3>
-            <p className="m-0 mt-2 text-sm leading-7 text-[var(--fm-text-muted)]">{item.answer}</p>
+            {richAnswers ? <MbtiFaqAnswer markdown={item.answer} /> : (
+              <p className="m-0 mt-2 text-sm leading-7 text-[var(--fm-text-muted)]">{item.answer}</p>
+            )}
           </article>
         ))}
       </div>
