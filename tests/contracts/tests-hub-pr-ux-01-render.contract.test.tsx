@@ -64,7 +64,7 @@ describe("tests hub PR-UX-01 render contract", () => {
 
   it.each([
     ["zh", "费马职业测试", "查看费马职业测试", "94 题"],
-    ["zh-TW", "費馬職業測驗", "查看費馬職業測驗", "94 題"],
+    ["zh-TW", "費馬職業測驗", "查看費馬職業測驗（作答為簡體中文）", "94 題"],
     ["en", "FermatMind Career Assessment", "View Career Assessment", "94 questions"],
   ] as const)("shows the distinct Career94 entry in the %s core grid", async (locale, title, label, questions) => {
     const content = await getTestsHubContent(locale === "en" ? "en" : "zh");
