@@ -6,7 +6,10 @@ import { ArrowRight, Clock3, ListChecks, Search, X } from "lucide-react";
 import type { DisplayLocale } from "@/lib/i18n/locales";
 import type { HubTestCardItem } from "@/lib/marketing/testsHubContent";
 import { CmsMediaAuthorityShell } from "@/components/marketing/CmsMediaAuthorityShell";
+import { resolveCanonicalSlug, SCALE_CANONICAL_SLUG_MAP } from "@/lib/assessmentSlugMap";
+import { CAREER_ASSESSMENT_LANDING_PATH } from "@/lib/career/assessmentEntry";
 import { IQ_PUBLIC_SLUG } from "@/lib/iq/constants";
+import { DISC_LANDING_PATH } from "@/lib/questionnaires/discRoutes";
 import { DiscoveryCardArt, discoveryCardEditorial } from "./DiscoveryCardArt";
 import { DirectoryCover } from "./DirectoryCover";
 import { AssessmentStructureArt } from "./AssessmentStructureArt";
@@ -159,6 +162,61 @@ function coreIdentity(item: HubTestCardItem) {
             ? 4
             : 5;
   return CORE_IDENTITIES[index];
+}
+
+const VERIFIED_TAIWAN_TAKE_SLUGS = new Set<string>([
+  SCALE_CANONICAL_SLUG_MAP.MBTI,
+  SCALE_CANONICAL_SLUG_MAP.BIG5_OCEAN,
+  SCALE_CANONICAL_SLUG_MAP.RIASEC,
+  SCALE_CANONICAL_SLUG_MAP.ENNEAGRAM,
+  SCALE_CANONICAL_SLUG_MAP.IQ_RAVEN,
+  SCALE_CANONICAL_SLUG_MAP.EQ_60,
+]);
+
+const TAIWAN_LANDING_SIMPLIFIED_TAKE_SLUGS = new Set<string>([
+  SCALE_CANONICAL_SLUG_MAP.JUNG_ARCHETYPES,
+  "jung-test",
+]);
+
+export type TaiwanCardLanguageState =
+  | "zh-TW"
+  | "zh-TW-landing-zh-CN-take"
+  | "zh-CN-fallback"
+  | "unknown";
+
+export function resolveTaiwanCoreCardLanguage(href: string): {
+  hrefLang: "zh-TW" | "zh-CN" | "en" | undefined;
+  state: TaiwanCardLanguageState;
+} {
+  const pathname = href.split(/[?#]/u, 1)[0].replace(/\/$/, "");
+  if (pathname === "/zh" || pathname.startsWith("/zh/")) {
+    return { hrefLang: "zh-CN", state: "zh-CN-fallback" };
+  }
+  if (pathname === "/en" || pathname.startsWith("/en/")) {
+    return { hrefLang: "en", state: "unknown" };
+  }
+  if (pathname !== "/zh-TW" && !pathname.startsWith("/zh-TW/")) {
+    return { hrefLang: undefined, state: "unknown" };
+  }
+
+  const relativePath = pathname.slice("/zh-TW".length);
+  if (relativePath === DISC_LANDING_PATH) {
+    return { hrefLang: "zh-TW", state: "zh-TW" };
+  }
+  if (relativePath === CAREER_ASSESSMENT_LANDING_PATH) {
+    return { hrefLang: "zh-TW", state: "zh-TW-landing-zh-CN-take" };
+  }
+  const testMatch = /^\/tests\/([a-z0-9_-]+)(?:\/take)?$/iu.exec(relativePath);
+  if (testMatch) {
+    const canonicalSlug = resolveCanonicalSlug(testMatch[1]);
+    if (VERIFIED_TAIWAN_TAKE_SLUGS.has(canonicalSlug)) {
+      return { hrefLang: "zh-TW", state: "zh-TW" };
+    }
+    if (TAIWAN_LANDING_SIMPLIFIED_TAKE_SLUGS.has(canonicalSlug)) {
+      return { hrefLang: "zh-TW", state: "zh-TW-landing-zh-CN-take" };
+    }
+  }
+  return { hrefLang: "zh-TW", state: "unknown" };
 }
 
 export function TestDirectory({
@@ -322,7 +380,33 @@ export function TestDirectory({
                 <div className="catalog-core-grid">
                   {filteredCore.map((item) => {
                     const identity = coreIdentity(item);
-                    const hasLocalizedEntry = identity.className === "disc" || identity.className === "career";
+                    const isStandaloneLanding = identity.className === "disc" || identity.className === "career";
+                    const targetHref = item.detailsHref ?? item.href;
+                    const taiwanLanguage = taiwan ? resolveTaiwanCoreCardLanguage(targetHref) : null;
+                    const taiwanSuffix =
+                      taiwanLanguage?.state === "zh-TW-landing-zh-CN-take"
+                        ? "（作答為簡體中文）"
+                        : taiwanLanguage?.state === "zh-CN-fallback"
+                          ? "（簡體中文）"
+                          : "";
+                    const coreVisibleLabel = taiwan
+                      ? taiwanLanguage?.state === "unknown"
+                        ? "查看測驗"
+                        : `${isStandaloneLanding ? item.primaryLabel : "開始測驗"}${taiwanSuffix}`
+                      : isStandaloneLanding
+                        ? item.primaryLabel
+                        : zh
+                          ? "开始测试"
+                          : "Start test";
+                    const coreAriaLabel = taiwan
+                      ? taiwanLanguage?.state === "unknown"
+                        ? `查看測驗 · ${item.title}`
+                        : `${item.primaryLabel}${taiwanSuffix}`
+                      : isStandaloneLanding
+                        ? item.primaryLabel
+                        : zh
+                          ? item.primaryLabel
+                          : "Start the free test";
                     return (
                       <article
                         key={item.key}
@@ -336,7 +420,7 @@ export function TestDirectory({
                             {identity.label[locale]}
                           </span>
                         </div>
-                        {identity.className !== "jung" && !hasLocalizedEntry && <AssessmentStructureArt
+                        {identity.className !== "jung" && !isStandaloneLanding && <AssessmentStructureArt
                           kind={identity.className}
                           locale={locale}
                         />}
@@ -356,14 +440,11 @@ export function TestDirectory({
                         <Link
                           className="catalog-core-start"
                           prefetch={false}
-                          href={item.detailsHref ?? item.href}
-                          hrefLang={taiwan ? (hasLocalizedEntry ? "zh-TW" : "zh-CN") : undefined}
-                          aria-label={
-                            hasLocalizedEntry ? item.primaryLabel
-                              : taiwan ? item.primaryLabel + "（簡體中文）" : zh ? item.primaryLabel : "Start the free test"
-                          }
+                          href={targetHref}
+                          hrefLang={taiwanLanguage?.hrefLang}
+                          aria-label={coreAriaLabel}
                         >
-                          <span>{hasLocalizedEntry ? item.primaryLabel : taiwan ? "開始測驗（簡體中文）" : zh ? "开始测试" : "Start test"}</span>
+                          <span>{coreVisibleLabel}</span>
                           <ArrowRight size={16} aria-hidden="true" />
                         </Link>
                         <CmsMediaAuthorityShell
@@ -454,7 +535,7 @@ export function TestDirectory({
                               className="catalog-item-start"
                               href={item.href}
                               hrefLang={item.hrefLang}
-                              aria-label={`${taiwan ? (item.kind === "tool" ? "開啟工具" : "開始測驗") : zh ? (item.kind === "tool" ? "打开工具" : "开始测试") : item.kind === "tool" ? "Open tool" : "Start test"} · ${item.title}`}
+                              aria-label={`${taiwan ? (item.kind === "tool" ? "開啟工具" : "開始測驗") : zh ? (item.kind === "tool" ? "打开工具" : "开始测试") : item.kind === "tool" ? "Open tool" : "Start test"} · ${item.title}${taiwan && item.hrefLang === "zh-CN" ? "（簡體中文）" : ""}`}
                             >
                               <span>
                                 {taiwan ? item.kind === "tool"
