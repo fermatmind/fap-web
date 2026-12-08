@@ -47,10 +47,11 @@ const loadSeo = cache(async (slug: string) => {
   const authority = seo?.authority ?? null;
   const alternates = authority?.alternateEligibility.alternates;
   const gate = resolveArticleHreflangGate({ noindex: !index, article, projectedAuthority: authority });
+  const englishAlternate = alternates?.en?.trim() || "";
   const languages = gate.canRenderHreflang && authority?.alternateEligibility.currentLocale === locale
     && alternates?.[locale] === canonical ? {
       [locale]: canonical,
-      ...(alternates.en ? { en: alternates.en } : {}),
+      ...(englishAlternate ? { en: englishAlternate, "x-default": englishAlternate } : {}),
       ...(alternates["zh-CN"] ? { "zh-CN": alternates["zh-CN"] } : {}),
     } : null;
 
