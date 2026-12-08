@@ -196,7 +196,7 @@ export async function generateMetadata({
     alternatesByLocale: {
       en: "/en/career",
       zh: "/zh/career",
-      xDefault: "/",
+      xDefault: "/en/career",
     },
   });
 }

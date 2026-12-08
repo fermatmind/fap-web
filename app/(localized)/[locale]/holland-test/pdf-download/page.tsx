@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
   const locale = resolveLocale(raw);
   return buildPageMetadata({ locale, pathname: localizedPath("/career/interest-worksheet", locale), ...META[locale], alternatesByLocale: {
-    zh: "/zh/career/interest-worksheet", en: "/en/career/interest-worksheet", xDefault: "/zh/career/interest-worksheet",
+    zh: "/zh/career/interest-worksheet", en: "/en/career/interest-worksheet", xDefault: "/en/career/interest-worksheet",
   } });
 }
 

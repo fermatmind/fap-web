@@ -269,9 +269,15 @@ export default async function CareerTestsPage({ params }: PageProps) {
         </div>
         <p className="m-0 text-sm leading-7 text-slate-600">{copy.comparisonNote}</p>
         <p className="m-0 text-sm leading-7 text-slate-600">
-          <Link href={withLocale("/datasets/occupations/method")} className="underline underline-offset-4">
-            {translate(locale === "zh" ? "了解如何用测评结果核对实际职业任务" : "See how to use assessment results to check real job tasks")}
-          </Link>
+          {traditional ? (
+            <Link href={withLocale("/articles/riasec-holland-career-interest-test-explained#article-body-markdown-block-14")} className="underline underline-offset-4">
+              看何倫碼實例：用兩個職務核對日常任務
+            </Link>
+          ) : (
+            <Link href={withLocale("/datasets/occupations/method")} className="underline underline-offset-4">
+              {locale === "zh" ? "了解如何用测评结果核对实际职业任务" : "See how to use assessment results to check real job tasks"}
+            </Link>
+          )}
         </p>
         <ul className="m-0 list-disc space-y-3 pl-5" data-testid="career-tests-comparison-reading">
           {copy.comparisonReading.map(item => <li key={item.href}><Link href={withLocale(item.href)} className="text-sm underline underline-offset-4">{item.title}</Link></li>)}
@@ -330,7 +336,37 @@ export default async function CareerTestsPage({ params }: PageProps) {
       </section>
 
       {locale === "en" ? (
-        <section aria-labelledby="career-tools-next-step" className="mx-auto max-w-4xl space-y-6" data-testid="career-tools-next-step">
+        <>
+          <section
+            aria-labelledby="career-tests-onsite-next-steps-heading"
+            className="mx-auto max-w-4xl space-y-3 rounded-2xl border border-slate-200 bg-slate-50/70 p-4 sm:p-5"
+            data-testid="career-tests-onsite-next-steps"
+          >
+            <h2 id="career-tests-onsite-next-steps-heading" className="m-0 text-lg font-semibold text-slate-950">
+              Try your next step on FermatMind before external directories
+            </h2>
+            <p className="m-0 text-sm leading-6 text-slate-600">
+              Read how six RIASEC interests work, compare two occupations side by side, or try a short task in the free exploration worksheet.
+            </p>
+            <ul className="m-0 flex list-none flex-wrap gap-x-6 gap-y-2 p-0 text-sm font-medium">
+              <li>
+                <Link href={withLocale("/articles/what-is-riasec-holland-code-career-interest-test")} className="inline-flex min-h-11 items-center underline underline-offset-4 hover:text-[var(--fm-accent)]">
+                  Read the RIASEC &amp; Holland Code guide
+                </Link>
+              </li>
+              <li>
+                <Link href={withLocale("/career/compare")} className="inline-flex min-h-11 items-center underline underline-offset-4 hover:text-[var(--fm-accent)]">
+                  Compare two occupations side by side
+                </Link>
+              </li>
+              <li>
+                <Link href={withLocale("/career/interest-worksheet#my-worksheet")} className="inline-flex min-h-11 items-center underline underline-offset-4 hover:text-[var(--fm-accent)]">
+                  Try the interest exploration worksheet
+                </Link>
+              </li>
+            </ul>
+          </section>
+          <section aria-labelledby="career-tools-next-step" className="mx-auto max-w-4xl space-y-6" data-testid="career-tools-next-step">
           <h2 id="career-tools-next-step" className="m-0 text-2xl font-semibold">Which tool should I use for my next step?</h2>
           <p className="m-0 text-sm leading-7 text-slate-600">Start with the question you need to answer. You can explore interests here, then use official resources to check work and training in the place where you plan to work.</p>
           <ol className="m-0 list-decimal space-y-6 pl-6">
@@ -360,6 +396,7 @@ export default async function CareerTestsPage({ params }: PageProps) {
           </ol>
           <p className="m-0 text-sm leading-7 text-slate-600">For example, if helping people learn interests you, compare the daily tasks and entry routes for two education roles, then try one tutoring activity or speak with someone doing the work. An interest result starts that enquiry; it does not establish eligibility or choose a job for you.</p>
         </section>
+        </>
       ) : null}
 
       <section aria-labelledby="career-tests-next" className="mx-auto max-w-4xl space-y-6">

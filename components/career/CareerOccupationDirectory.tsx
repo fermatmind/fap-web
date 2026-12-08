@@ -1,9 +1,11 @@
 import Link from "next/link";
 import type { CareerDatasetMemberAdapter } from "@/lib/career/adapters/types";
 import {
+  CAREER_DATASET_FAMILY_SLUGS,
   formatCareerFamilyTitle,
   isCareerDatasetMemberDetailReady,
   isCareerDatasetMemberPublic,
+  normalizeFamilySlug,
 } from "@/lib/career/datasetDirectory";
 import { localizedPath, type Locale } from "@/lib/i18n/locales";
 
@@ -56,11 +58,19 @@ export function CareerOccupationDirectory({
         {members.map((member) => {
           const detailReady = isCareerDatasetMemberDetailReady(member);
           const publicReady = isCareerDatasetMemberPublic(member);
-          const traditionalFamilyTitle = member.familySlug ? traditional?.familyTitles[member.familySlug] : undefined;
-          const familyTitle = traditionalFamilyTitle ?? formatCareerFamilyTitle(member.familySlug, locale);
-          const familyHref = traditional && member.familySlug
-            ? `${traditional.familyFilterPath}${encodeURIComponent(member.familySlug)}`
-            : localizedPath(`/career/industries/${member.familySlug || "__unknown__"}`, locale);
+          const normalizedFamilySlug = normalizeFamilySlug(member.familySlug);
+          const hasValidFamily = CAREER_DATASET_FAMILY_SLUGS.includes(normalizedFamilySlug);
+          const traditionalFamilyTitle = hasValidFamily
+            ? (traditional?.familyTitles[normalizedFamilySlug] ?? (member.familySlug ? traditional?.familyTitles[member.familySlug] : undefined))
+            : undefined;
+          const familyTitle = hasValidFamily
+            ? (traditionalFamilyTitle ?? formatCareerFamilyTitle(normalizedFamilySlug, locale))
+            : (traditional ? "其他職業" : formatCareerFamilyTitle("__unknown__", locale));
+          const familyHref = hasValidFamily
+            ? (traditional
+                ? `${traditional.familyFilterPath}${encodeURIComponent(normalizedFamilySlug)}`
+                : localizedPath(`/career/industries/${normalizedFamilySlug}`, locale))
+            : null;
           const jobPath = `/career/jobs/${member.canonicalSlug}`;
           const jobHref = traditional ? `/zh-TW${jobPath}` : localizedPath(jobPath, locale);
           const displayTitle = locale === "zh" && member.canonicalTitleZh ? member.canonicalTitleZh : member.canonicalTitleEn;
@@ -94,13 +104,19 @@ export function CareerOccupationDirectory({
                 <span className="mb-1 block text-[11px] font-semibold uppercase tracking-[0.12em] text-slate-400 md:hidden">
                   {industry}
                 </span>
-                <Link
-                  href={familyHref}
-                  prefetch={false}
-                  className="break-words text-sm font-medium text-slate-600 underline-offset-4 hover:text-orange-600 hover:underline"
-                >
-                  {familyTitle}
-                </Link>
+                {familyHref ? (
+                  <Link
+                    href={familyHref}
+                    prefetch={false}
+                    className="break-words text-sm font-medium text-slate-600 underline-offset-4 hover:text-orange-600 hover:underline"
+                  >
+                    {familyTitle}
+                  </Link>
+                ) : (
+                  <span className="break-words text-sm font-medium text-slate-600">
+                    {familyTitle}
+                  </span>
+                )}
               </div>
               <div data-testid="career-occupation-status">
                 <span className="mb-1 block text-[11px] font-semibold uppercase tracking-[0.12em] text-slate-400 md:hidden">

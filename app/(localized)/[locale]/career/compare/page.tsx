@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title: locale === 'zh' ? '比较两个职业' : 'Compare two careers',
     description: locale === 'zh' ? '并排核对两个职业的真实任务、环境、技能与资格边界。' : 'Compare published career tasks, work settings, skills and credential boundaries.',
     noindex: true, noindexFollow: true,
-    alternatesByLocale: { en: '/en/career/compare', zh: '/zh/career/compare', xDefault: '/' },
+    alternatesByLocale: { en: '/en/career/compare', zh: '/zh/career/compare', xDefault: '/en/career/compare' },
   });
 }
 export default async function CareerComparePage({ params, searchParams }: {

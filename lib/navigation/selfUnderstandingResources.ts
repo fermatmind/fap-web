@@ -39,7 +39,7 @@ export function getSelfUnderstandingResources(locale: Locale): SelfUnderstanding
     {
       id: "riasec", title: zh ? "职业兴趣" : "Career interests",
       paths: [
-        { label: zh ? "RIASEC 六种兴趣是什么" : "Understand the six RIASEC interests", href: zh ? "/articles/riasec-holland-career-interest-test-explained" : "/tests/holland-career-interest-test-riasec#what-it-is" },
+        { label: zh ? "RIASEC 六种兴趣是什么" : "Understand the six RIASEC interests", href: zh ? "/articles/riasec-holland-career-interest-test-explained" : "/articles/what-is-riasec-holland-code-career-interest-test" },
         { label: zh ? "前三码、差距与分化程度" : "Read your top interests and score gaps", href: "/tests/holland-career-interest-test-riasec#why-choose" },
         { label: zh ? "从兴趣出发，探索职业路径" : "Explore career paths", href: "/career/guides" },
       ], testHref: "/tests/holland-career-interest-test-riasec",
