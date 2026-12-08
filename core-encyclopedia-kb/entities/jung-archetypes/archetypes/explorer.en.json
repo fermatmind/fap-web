@@ -1,22 +1,23 @@
 {
-  "title": "The Explorer archetype: what happens after discovery?",
-  "intro": "When a bike route looks good on a map, the Explorer wants to ride it and see where it works. The same appetite for discovery can become an escape when the trail notes need updating.",
+  "title": "The Explorer Archetype: Core Motive, Autonomy vs. Escapism, and How to Spot It",
+  "intro": "The Explorer archetype is a role pattern centered on autonomous choice and firsthand experience to discover what genuinely fits you. For example, before quitting a steady job, an Explorer runs a bounded two-week side trial to test a new workflow and records concrete findings—carrying back verified evidence is what separates real exploration from mere novelty-seeking.",
   "cues": [
-    "Firsthand evidence",
-    "Freedom to choose",
-    "Follow-through"
+    "Choose autonomously",
+    "Learn through experience",
+    "Spot restless track-hopping",
+    "Compare Rebel & Hero"
   ],
   "blocks": [
     {
       "id": "CB-J1",
-      "question": "What tradition informs this reading?",
-      "text": "C. G. Jung’s CW 9i supplies the wider theory of archetypes and the collective unconscious. Carol S. Pearson’s 1991 developmental framework describes a related pattern under Seeker. Mark and Pearson’s 2001 branding framework uses Explorer. FermatMind uses the latter label for a reflection page. It does not assess how much independence you need or prescribe a life path.",
-      "steps": [
-        "Use CW 9i to locate the underlying theory",
-        "Keep Seeker in its 1991 developmental context",
-        "Read Explorer here as a lens for ordinary choices"
-      ],
       "source": "jung",
+      "question": "How is the Explorer archetype used across psychology, stories, and branding?",
+      "text": "The Explorer label varies by field. Jung's Collected Works 9i examined universal motifs in the collective unconscious without establishing twelve fixed types. Carol S. Pearson's 1991 developmental framework calls this drive for authenticity Seeker, while Mark and Pearson's 2001 branding book uses Explorer for rugged independence. Fiction romanticizes the lone wanderer, whereas FermatMind uses Explorer for everyday reflection on autonomy, independently of official PMAI.",
+      "steps": [
+        "Separate Jung's motif theory from twelve-archetype models, fiction, and brand positioning",
+        "Compare Pearson's 1991 Seeker framing with Mark and Pearson's 2001 Explorer usage",
+        "Apply FermatMind's Explorer lens to ordinary work, study, and lifestyle choices"
+      ],
       "editorialExample": true,
       "supportingSources": [
         "pearson",
@@ -26,76 +27,96 @@
     },
     {
       "id": "CB-J2",
-      "question": "Why ride the same route a second time?",
-      "text": "Imagine you have promised to check a short bike route for a beginner group. The first ride reveals a steep crossing the map missed. Curiosity can lead you back at the planned hour to check whether the crossing works for new riders. Restless avoidance makes a different trail look irresistible just as you need to return and finish the route notes.",
+      "question": "Where does constructive exploration end and restless track-hopping begin?",
+      "text": "The Explorer archetype prizes room to choose independently and relies on firsthand experience to test direction. When weighing a career pivot or new study path, constructive exploration defines a concrete question, runs a small trial, and keeps clear notes on what actually fits. Out of balance, Explorer energy hops tracks as soon as routine sets in, leaving no verified takeaway and turning freedom into aimless avoidance.",
       "steps": [
-        "Keep the question about beginner riders in view",
-        "Return during the planned riding window",
-        "Leave a record that the next ride leader can use"
+        "Write down one concrete question you want firsthand experience to answer before switching",
+        "Set a review date to turn raw impressions into reusable criteria",
+        "When routine feels dull, check whether the fit is wrong or the novelty simply faded"
       ],
       "editorialExample": true
     },
     {
       "id": "CB-J3",
-      "question": "How can I read my Explorer score carefully?",
-      "text": "Use your result from the 48-item FermatMind exercise to choose an episode to think about. Compare a switch you made after discovering a practical obstacle with a switch you made when the novelty wore off. Note any work others inherited. Your notes may clarify what you were trying to protect. A score cannot decide whether you should leave a commitment.",
+      "question": "Small experiment and counterexample: leaving a familiar role for different motives",
+      "text": "To tell genuine exploration from novelty-seeking, run a two-week micro-experiment: keep your current commitment while testing one small deliverable in the new direction, then log what energized or drained you. Also watch for counterexamples—leaving a familiar role can stem from wanting a new way of working (Explorer), protesting an unfair policy (Rebel), or chasing a harder challenge to prove mastery (Hero).",
       "steps": [
-        "Pinpoint the moment the old activity stopped attracting you",
-        "Separate a genuine constraint from familiar routine",
-        "Account for maintenance someone else may have inherited"
+        "Run a bounded two-week trial before making an irreversible leap",
+        "Avoid labeling any job change or travel urge as Explorer without checking the motive",
+        "Use the fixed-event table above to compare Explorer, Rebel, and Hero evidence"
       ],
-      "source": "jung48",
       "editorialExample": true
+    },
+    {
+      "id": "CB-J4",
+      "source": "jung48",
+      "question": "What does an Explorer score mean in FermatMind's 48-item questionnaire?",
+      "text": "FermatMind's 48-item test measures Explorer with four 1-to-5 items scaled 0 to 100, where a one-step change on one item equals 6.25 points. If all twelve scores span 6.25 points or less, the profile is flat and lists no primary archetype; otherwise every tied leader is kept, and near-leaders within 6.25 points like Rebel or Hero belong in the same reading. Scores never diagnose personality or predict career success.",
+      "steps": [
+        "Read Explorer alongside any tied leaders or near-leaders within 6.25 points",
+        "Compare one pivot that produced clear learning against one that ended in unfinished loose ends",
+        "Use the result to design low-cost trials rather than justify abrupt exits"
+      ],
+      "editorialExample": true
+    }
+  ],
+  "tables": [
+    {
+      "caption": "One fixed event: leaving a familiar role after two years",
+      "note": "Fixed event: after mastering a steady role or study track for two years, someone chooses to move on. Select Rebel or Hero to open its English role page.",
+      "columns": [
+        "Archetype",
+        "Core motive behind leaving",
+        "Observable behavioral evidence",
+        "Self-check question"
+      ],
+      "rows": [
+        [
+          "Explorer",
+          "Experience an unfamiliar way of working firsthand to find a truer personal fit",
+          "Asks how daily work feels and how much autonomy the new space offers, willing to start fresh",
+          "If the new path offered no higher title but taught a genuinely new way of working, would I still go?"
+        ],
+        [
+          "Rebel",
+          "Refuse to keep tolerating a rigid policy or broken rulebook that distorts the work",
+          "Repeatedly challenged flawed procedures before leaving and pushed for systemic change",
+          "If the current team fixed the broken rule tomorrow, would I still want to leave?"
+        ],
+        [
+          "Hero",
+          "Outgrow the current difficulty level and seek a tougher test to prove competence",
+          "Targets high-stakes, harder assignments where measurable performance decides the outcome",
+          "If the new role gave total freedom but had no tough hurdle to master, would I quickly lose interest?"
+        ]
+      ],
+      "destinations": {
+        "Rebel": "/learn/jung-archetypes/rebel",
+        "Hero": "/learn/jung-archetypes/hero"
+      }
     }
   ],
   "faq": [
     {
-      "question": "Do I have to travel far to act on Explorer curiosity?",
-      "answer": "Try observing a familiar place at a different hour. A firsthand check can change what you know without taking you far."
+      "question": "How do you distinguish the Explorer archetype from simple novelty-seeking?",
+      "answer": "Look at what remains afterward. Constructive exploration tests a real question and leaves clearer judgment even if you walk away, whereas novelty-seeking drops out the moment routine begins."
     },
     {
-      "question": "What makes dropping an option reasonable?",
-      "answer": "A constraint may make the option unworkable. Explain what changed and tell the people who relied on the original plan."
+      "question": "Does changing jobs often or disliking routine automatically mean you are an Explorer?",
+      "answer": "No. Burnout, poor management, or craving tougher goals can trigger the same move. Check whether you seek firsthand discovery, rule reform, or a harder challenge."
     },
     {
-      "question": "Can I make an ongoing project feel fresh again?",
-      "answer": "Give yourself one new question inside the existing task. Keep the result small enough that you can still finish your commitment."
+      "question": "Do you need to quit your job or travel far to express Explorer energy?",
+      "answer": "Not at all. Volunteering for a cross-team pilot, testing a new research method, or running a bounded two-week side experiment can satisfy firsthand curiosity without burning bridges."
     },
     {
-      "question": "Is disliking routine proof of Explorer?",
-      "answer": "No. Time pressure, boredom, or a poorly designed routine can feel similar. Observe what you do once the routine serves a purpose."
+      "question": "How can you tell Explorer and Rebel apart when both dislike rigid rules?",
+      "answer": "Rebel stays in the room to challenge and rewrite an outdated rule; Explorer prioritizes personal freedom and prefers stepping around constraints into a wider space."
     }
   ],
   "reflection": [
-    "Day 1: Choose one ordinary route or process you want to investigate.",
-    "Days 2–10: Observe it in two conditions and leave a short note someone else can act on.",
-    "Days 11–14: Return after the first discovery and close one unfinished detail or agree on a handover."
-  ],
-  "tables": [
-    {
-      "caption": "One beginner route and the same promised handover",
-      "columns": [
-        "Moment",
-        "Exploration with follow-through",
-        "Novelty as escape"
-      ],
-      "rows": [
-        [
-          "Map and pavement disagree",
-          "Check the crossing in the intended riding window",
-          "Start testing a different route without closing this one"
-        ],
-        [
-          "The first ride was fun",
-          "Record the awkward part while it is fresh",
-          "Post a scenic photo and skip the notes"
-        ],
-        [
-          "The route needs an update",
-          "Fix the misleading instruction or arrange a handover",
-          "Leave the stale directions for whoever rides next"
-        ]
-      ]
-    }
+    "Days 1–4: Write down one area where you feel tempted to switch tracks, and separate fleeing tedious follow-through from testing a real question.",
+    "Days 5–10: Run one low-cost experiment inside two weeks and log concrete observations before making any major change.",
+    "Days 11–14: Name one reusable criterion your trial revealed, and verify that any existing commitment has a clean handover."
   ]
 }
