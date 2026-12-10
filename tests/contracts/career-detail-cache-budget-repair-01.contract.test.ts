@@ -14,7 +14,9 @@ describe("CAREER-DETAIL-CACHE-BUDGET-REPAIR-01", () => {
 
     expect(source).toContain('import { cache } from "react";');
     expect(source).toContain("const loadCareerJobBundle = cache(async");
-    expect(source).toContain("fetchCareerJobBundle({ locale, slug, includeSeoAuthority: true })");
+    expect(source).toContain("getCareerRequestRead(pageRequestId, locale, slug)");
+    expect(source).toContain("prepared?.payload ?? await fetchCareerJobBundle");
+    expect(source).toContain("includeSeoAuthority: true");
     expect(source).not.toContain("fallback career content");
   });
 
