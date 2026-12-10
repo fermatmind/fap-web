@@ -57,6 +57,7 @@ export type CareerContentV3Block = {
 export type CareerContentV3 = {
   contractVersion: typeof CAREER_CONTENT_V3_VERSION;
   locale: Locale;
+  displayLocale?: DisplayLocale;
   subject: { canonicalSlug: string; name: string; summary: string | null };
   contentState: "enhanced" | "legacy";
   sourceContentSha256: string;

@@ -11,6 +11,7 @@ type RiasecFit = {
 };
 
 type Props = {
+  traditional?: boolean;
   interfaceLabels?: Record<string, string>;
   primaryCtaHref?: string;
   careerLinkPaths?: readonly string[] | null;
@@ -121,7 +122,7 @@ export function supportsCareerDossierFitCenter(value: unknown): value is CareerP
     Array.isArray(candidate.source_links) && candidate.source_links.length >= 4;
 }
 
-export function CareerDossierFitCenter({ value, riasec, locale, sectionLabel, sectionLabelId, interfaceLabels, primaryCtaHref, careerLinkPaths }: Props) {
+export function CareerDossierFitCenter({ value, riasec, locale, sectionLabel, sectionLabelId, interfaceLabels, primaryCtaHref, careerLinkPaths, traditional = false }: Props) {
   const isZh = locale === "zh";
 
   return (
@@ -235,7 +236,7 @@ export function CareerDossierFitCenter({ value, riasec, locale, sectionLabel, se
             ) : (
               <article key={direction.direction} className={visual.fitDirectionCard}>
                 {cardContent}
-                {direction.target ? <p>{isZh ? "职业详情暂不可用" : "Career profile unavailable"}</p> : null}
+                {direction.target ? <p>{traditional ? "目前無法查看職業詳情" : isZh ? "职业详情暂不可用" : "Career profile unavailable"}</p> : null}
               </article>
             );
           })}

@@ -18,7 +18,7 @@ function compact(parts: Array<string | null | undefined>): string {
 
 export function CareerEvidenceLine({ content, factRefs = [], sourceRefs = [], className, inverse = false, displayLocale }: EvidenceLineProps) {
   if (!content) return null;
-  const traditional = displayLocale === "zh-TW";
+  const traditional = (displayLocale ?? content.displayLocale) === "zh-TW";
 
   const facts = new Map(content.facts.map((fact) => [fact.factId, fact]));
   const sources = new Map(content.sources.map((source) => [source.id, source]));

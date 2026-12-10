@@ -4,6 +4,10 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import QuizTakeClient from "@/app/(localized)/[locale]/tests/[slug]/take/QuizTakeClient";
 import { ApiError } from "@/lib/api-client";
 import { createQuizStore } from "@/lib/quiz/store";
+import { setAnalyticsConsent } from "@/lib/consent/store";
+import { buildCareerDisplayCtaHref } from "@/lib/career/displaySurface";
+import { appendAttributionParamsToHref, extractAttributionParamsFromSearchParams } from "@/lib/tracking/attribution";
+import { appendSeoCtaContextParamsToHref, extractSeoCtaContextParamsFromSearchParams } from "@/lib/tracking/seoCtaAttribution";
 
 const hoisted = vi.hoisted(() => ({
   pathname: "/zh/tests/holland-career-interest-test-riasec/take",
@@ -488,6 +492,46 @@ describe("RIASEC shared QuizStore take flow contract", () => {
     const storageKeys = Object.keys(window.localStorage);
     expect(storageKeys.some((key) => key.includes("holland-career-interest-test-riasec") && key.includes("riasec_60"))).toBe(true);
   });
+
+  it.each(["conservation-scientists", "data-scientists", null])(
+    "starts Taiwan RIASEC 60 with denied analytics consent and URL context for %s",
+    async (jobSlug) => {
+      setAnalyticsConsent("denied");
+      const landingPath = jobSlug ? `/zh-TW/career/jobs/${jobSlug}` : undefined;
+      const careerHref = landingPath ? buildCareerDisplayCtaHref({
+        locale: "zh", subjectSlug: jobSlug!, landingPath, attributionParams: { utm_source: "synthetic" },
+      }) : "";
+      const landingQuery = new URL(careerHref, "https://fermatmind.com").searchParams;
+      landingQuery.set("email", "synthetic@example.invalid");
+      hoisted.pathname = "/zh-TW/tests/holland-career-interest-test-riasec/take";
+      const takeHref = appendSeoCtaContextParamsToHref(
+        appendAttributionParamsToHref(`${hoisted.pathname}?form=riasec_60`, extractAttributionParamsFromSearchParams(landingQuery)),
+        extractSeoCtaContextParamsFromSearchParams(landingQuery),
+      );
+      hoisted.search = new URL(takeHref, "https://fermatmind.com").searchParams.toString();
+      hoisted.startAttempt.mockResolvedValue({ ok: true, attempt_id: "synthetic-taiwan-start" });
+
+      renderClient("riasec_60");
+      await answerCurrent("riasec-q1");
+      await waitFor(() => expect(hoisted.startAttempt).toHaveBeenCalledTimes(1));
+
+      const [attempt] = hoisted.startAttempt.mock.calls[0];
+      expect(attempt.formCode).toBe("riasec_60");
+      expect(attempt.meta).toEqual(landingPath ? {
+        entry_surface: "career_job_detail",
+        source_page_type: "career_job_detail",
+        target_action: "start_riasec_test",
+        test_slug: "holland-career-interest-test-riasec",
+        landing_path: landingPath,
+      } : {});
+      if (landingPath) expect(attempt.utm.source).toBe("synthetic");
+      expect(hoisted.trackObservableFunnelEvent).toHaveBeenCalledWith(
+        "start_attempt", expect.objectContaining({ form_code: "riasec_60", ...(landingPath ? { landing_path: landingPath } : {}) }),
+      );
+      expect(hoisted.search).not.toMatch(/email|subject_key|subject_kind/);
+      expect(hoisted.submitAttempt).not.toHaveBeenCalled();
+    },
+  );
 
   it("emits safe observable RIASEC start and submit tracking with SEO attribution only", async () => {
     const safeLandingPath = "/zh/research/riasec-careers?utm_source=seo&utm_campaign=riasec";
