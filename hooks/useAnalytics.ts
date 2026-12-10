@@ -12,7 +12,8 @@ export function useAnalyticsPageView(
   eventName: string,
   properties: AnalyticsProperties = {},
   enabled = true,
-  trackingKey?: string
+  trackingKey?: string,
+  includeVibeCafe = true
 ): void {
   const pathname = usePathname();
   const propertiesRef = useRef<AnalyticsProperties>(properties);
@@ -29,7 +30,7 @@ export function useAnalyticsPageView(
     const pageViewKey = `${canonicalLandingPageView ? "landing_pv" : eventName}:${trackingKey ?? pathname}`;
     const trackPageViewOnce = () => {
       if (!hasAnalyticsConsent()) return;
-      if (canonicalLandingPageView) trackVibeCafePageView();
+      if (canonicalLandingPageView && includeVibeCafe) trackVibeCafePageView();
       if (trackedKeysRef.current.has(pageViewKey)) return;
       trackedKeysRef.current.add(pageViewKey);
       if (canonicalLandingPageView) {
@@ -52,7 +53,7 @@ export function useAnalyticsPageView(
     return () => {
       window.removeEventListener("fm:analytics-consent-updated", handleConsentUpdated);
     };
-  }, [enabled, eventName, pathname, trackingKey]);
+  }, [enabled, eventName, includeVibeCafe, pathname, trackingKey]);
 }
 
 export function AnalyticsPageViewTracker({

@@ -3,6 +3,7 @@
 import { useEffect, useSyncExternalStore } from "react";
 import { usePathname } from "next/navigation";
 import { useLocale } from "@/components/i18n/LocaleContext";
+import { isCookieBannerPath } from "@/lib/consent/bannerPaths";
 import { COOKIE_BANNER_ENABLED } from "@/components/layout/siteChromeRules";
 import { getConsent, setAnalyticsConsent, type AnalyticsConsent } from "@/lib/consent/store";
 import { readBrowserCookies, writeBrowserCookie } from "@/lib/browser/storage";
@@ -12,7 +13,6 @@ type BannerConsent = AnalyticsConsent;
 type BannerSnapshot = BannerConsent | "pending";
 
 const CONSENT_UPDATED_EVENT = "fm:analytics-consent-updated";
-const homepagePath = /^\/(?:en\/?|zh\/?|zh-TW\/?)?$/;
 
 function subscribeConsentStore(onStoreChange: () => void) {
   window.addEventListener(CONSENT_UPDATED_EVENT, onStoreChange);
@@ -62,7 +62,7 @@ export function CookieBanner({ traditional = false }: { traditional?: boolean } 
     );
   };
 
-  if (!COOKIE_BANNER_ENABLED || !homepagePath.test(pathname) || consent !== "unknown") return null;
+  if (!COOKIE_BANNER_ENABLED || !isCookieBannerPath(pathname) || consent !== "unknown") return null;
 
   return (
     <div

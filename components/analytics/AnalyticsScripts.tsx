@@ -74,7 +74,7 @@ export function getAnalyticsScriptConfig(
   };
 }
 
-export function buildAnalyticsBootstrapScript(config: AnalyticsScriptConfig): string {
+export function buildAnalyticsBootstrapScript(config: AnalyticsScriptConfig, allowedPaths?: readonly string[]): string {
   const analyticsEnabled = config.enabled ? "true" : "false";
   const gaMeasurementId = safeInlineJson(config.gaMeasurementId);
   const googleAdsConversionId = safeInlineAnalyticsIdParts(config.googleAdsConversionId);
@@ -93,6 +93,7 @@ export function buildAnalyticsBootstrapScript(config: AnalyticsScriptConfig): st
     "attemptid",
     "reportid",
     "token",
+    ...(allowedPaths ? ["resume_token"] : []),
   ]);
 
   return `
@@ -173,6 +174,7 @@ export function buildAnalyticsBootstrapScript(config: AnalyticsScriptConfig): st
     var blockedRoute = routeSegment(window.location.pathname);
     var referrerHostname = referrerHost(document.referrer);
 
+    ${allowedPaths ? `if (!${safeInlineJsonArray(allowedPaths)}.includes(window.location.pathname.replace(/\\/$/, ""))) return false;` : ""}
     if (!analyticsEnabled) return false;
     var parts = String(window.location.pathname || "").split("?")[0].split("/").filter(Boolean).map(function (part) {
       try { return decodeURIComponent(part).trim().toLowerCase(); } catch (error) { return part.trim().toLowerCase(); }
@@ -229,6 +231,7 @@ export function buildAnalyticsBootstrapScript(config: AnalyticsScriptConfig): st
     }
 
     if (baiduTongjiId) {
+      ${allowedPaths ? 'window[baiduQueueName].push(["_setAutoPageview", false]);' : ""}
       loadScript("fm-baidu-tongji-script", "https://" + ["hm", "baidu", "com"].join(".") + "/hm.js?" + encodeURIComponent(baiduTongjiId));
     }
   }

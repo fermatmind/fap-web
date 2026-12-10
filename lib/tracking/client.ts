@@ -4,6 +4,7 @@ import { captureHistoryReferral, historyQuizTakeSource, historySeoConversionPayl
 import { randomUuid } from "@/lib/browser/compat";
 import { isMbtiCanonicalLandingPath } from "@/lib/mbti/entryTracking";
 
+import { isCookieBannerPath } from "@/lib/consent/bannerPaths";
 import { hasAnalyticsConsent } from "@/lib/consent/store";
 import { buildApiUrl } from "@/lib/api-base";
 import { buildSearchIntelligenceTrackingPayload, deriveSearchIntelligenceSourceEngine } from "@/lib/tracking/attribution";
@@ -262,6 +263,9 @@ function dispatchBrowserAnalyticsEvent(
   rawPayload: Record<string, unknown>
 ): void {
   if (typeof window === "undefined") return;
+  const pathname = window.location.pathname;
+  const isTraditional = pathname === "/zh-TW" || pathname.startsWith("/zh-TW/");
+  if (isTraditional && !isCookieBannerPath(pathname)) return;
   const analyticsWindow = window as AnalyticsWindow;
   const ga4EventName = mapTrackingEventToGa4Name(eventName);
   const ga4Payload = { ...payload };
@@ -282,6 +286,10 @@ function dispatchBrowserAnalyticsEvent(
   dispatchGoogleAdsPurchaseConversion(analyticsWindow, eventName, rawPayload);
 
   try {
+    if (isTraditional && ga4EventName === "page_view") {
+      analyticsWindow._hmt?.push(["_trackPageview", pathname]);
+      return;
+    }
     const baiduConversion = buildBaiduTongjiConversionEvent(eventName, payload);
     if (baiduConversion) {
       analyticsWindow._hmt?.push([

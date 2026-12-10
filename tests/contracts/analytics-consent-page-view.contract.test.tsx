@@ -2,6 +2,7 @@ import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { LocaleProvider } from "@/components/i18n/LocaleContext";
 import { CookieBanner } from "@/components/legal/CookieBanner";
+import { TraditionalConsent } from "@/components/legal/TraditionalConsent";
 import { AnalyticsPageViewTracker } from "@/hooks/useAnalytics";
 import { Providers } from "@/app/providers";
 
@@ -101,16 +102,32 @@ describe("analytics consent page view replay contract", () => {
   });
 });
 
-it("does not collect on a direct Taiwan test visit without a homepage choice", () => {
-  hoisted.pathname = "/zh-TW/tests/mbti-personality-test-16-personality-types";
-  render(
+it("offers consent on a Taiwan test landing after an entertainment visit and records once on acceptance", async () => {
+  const wrap = () => (
     <LocaleProvider locale="zh">
-      <AnalyticsPageViewTracker eventName="landing_view" properties={{ landing_path: hoisted.pathname }} />
-      <CookieBanner traditional />
-    </LocaleProvider>,
+      <TraditionalConsent />
+    </LocaleProvider>
   );
+  hoisted.pathname = "/zh-TW/tests/explore/seven-sins-virtues-test";
+  const view = render(wrap());
 
   expect(screen.queryByRole("button", { name: "同意分析 Cookie" })).not.toBeInTheDocument();
   expect(hoisted.trackLandingPageView).not.toHaveBeenCalled();
   expect(window.localStorage.getItem("fm_consent_v1")).toBeNull();
+
+  hoisted.pathname = "/zh-TW/tests/mbti-personality-test-16-personality-types";
+  view.rerender(wrap());
+  const accept = await screen.findByRole("button", { name: "同意分析 Cookie" });
+  expect(hoisted.trackLandingPageView).not.toHaveBeenCalled();
+  fireEvent.click(accept);
+  expect(hoisted.trackLandingPageView).toHaveBeenCalledTimes(1);
+  expect(hoisted.trackVibeCafePageView).not.toHaveBeenCalled();
+
+  window.dispatchEvent(new CustomEvent("fm:analytics-consent-updated", { detail: { analytics: "granted" } }));
+  expect(hoisted.trackLandingPageView).toHaveBeenCalledTimes(1);
+
+  hoisted.pathname = "/zh-TW/tests";
+  view.rerender(wrap());
+  expect(screen.queryByRole("button", { name: "同意分析 Cookie" })).not.toBeInTheDocument();
+  expect(hoisted.trackLandingPageView).toHaveBeenCalledTimes(2);
 });

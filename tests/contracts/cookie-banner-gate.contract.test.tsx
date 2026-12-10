@@ -1,6 +1,7 @@
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { LocaleProvider } from "@/components/i18n/LocaleContext";
+import { SCALE_CANONICAL_SLUG_MAP } from "@/lib/assessmentSlugMap";
 import { CookieBanner } from "@/components/legal/CookieBanner";
 import { COOKIE_BANNER_ENABLED } from "@/components/layout/siteChromeRules";
 
@@ -35,9 +36,12 @@ describe("cookie banner gate contract", () => {
     "/zh-TW/tests/explore/gta-6-character-quiz/results/lucia-caminos",
     "/zh/tests/play/global-history-quiz/take",
     "/en/share/friendship/example/manage",
-    "/zh/tests",
     "/zh/tests/explore/disc/take",
     "/zh/tests/disc-behavioral-style-test",
+    "/en/tests/jung-archetypes",
+    "/zh-TW/tests/mbti-test",
+    "/en/tests-extra",
+    "/zh-TW/tests/explore/seven-sins-virtues-test",
     "/en/tests/big-five-personality-test-ocean-model/take",
     "/zh/tests/iq-test-intelligence-quotient-assessment/take",
     "/zh-TW/result/preview",
@@ -57,6 +61,28 @@ describe("cookie banner gate contract", () => {
     render(<LocaleProvider locale="zh"><CookieBanner /></LocaleProvider>);
 
     expect(await screen.findByTestId("cookie-banner-decline")).toBeVisible();
+  });
+
+  const firstVisitPaths = ["zh", "en", "zh-TW"].flatMap(locale => [
+    `/${locale}/tests`,
+    ...(["MBTI", "BIG5_OCEAN", "ENNEAGRAM", "RIASEC", "IQ_RAVEN", "EQ_60"] as const).map(
+      scale => `/${locale}/tests/${SCALE_CANONICAL_SLUG_MAP[scale]}`,
+    ),
+  ]);
+
+  it.each(firstVisitPaths)("offers analytics consent on the first visit to %s", async pathname => {
+    route.pathname = pathname;
+    render(<LocaleProvider locale="zh"><CookieBanner /></LocaleProvider>);
+    expect(await screen.findByTestId("cookie-banner-decline")).toBeVisible();
+  });
+
+  it.each(["granted", "denied"])("keeps a stored %s choice across eligible locales", async analytics => {
+    window.localStorage.setItem(CONSENT_KEY, JSON.stringify({ analytics }));
+    const view = render(<LocaleProvider locale="zh"><CookieBanner /></LocaleProvider>);
+    route.pathname = "/zh-TW/tests";
+    view.rerender(<LocaleProvider locale="zh"><CookieBanner traditional /></LocaleProvider>);
+    expect(screen.queryByTestId("cookie-banner-decline")).not.toBeInTheDocument();
+    expect(JSON.parse(window.localStorage.getItem(CONSENT_KEY) || "{}")).toMatchObject({ analytics });
   });
 
   it("stores granted analytics consent and hides after accept", async () => {

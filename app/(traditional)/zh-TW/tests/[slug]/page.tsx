@@ -1,8 +1,6 @@
 import { canonicalUrl } from "@/lib/site";
 import { IQ_PUBLIC_SLUG } from "@/lib/iq/constants";
 import { assessmentLandingKind, getLocalizedLanding } from "@/lib/tests/localized-landings";
-import { DeferredCookieBanner } from "@/components/legal/DeferredCookieBanner";
-import { MBTI_ENTRY_TEST_SLUG } from "@/lib/mbti/entryTracking";
 import { traditionalSearchMetadata } from "@/lib/seo/traditionalSearchMetadata";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -53,6 +51,5 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
 export default async function TraditionalAssessmentLandingPage({ params, searchParams }: Props) {
   const { slug } = await params;
   if (slug !== JUNG_TEST_SLUG && !isCoreAssessmentSlug(slug)) return notFound();
-  const landing = await TestLandingPage({ params: Promise.resolve({ locale: "zh-TW", slug }), searchParams });
-  return slug === MBTI_ENTRY_TEST_SLUG ? <>{landing}<DeferredCookieBanner locale="zh" traditional /></> : landing;
+  return TestLandingPage({ params: Promise.resolve({ locale: "zh-TW", slug }), searchParams });
 }
