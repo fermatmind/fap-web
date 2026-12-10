@@ -22,7 +22,7 @@ const archetypeKeys = ["hero", "sage", "explorer", "creator", "ruler", "caregive
 export async function loadLocalizedSamples(kind: LocalizedLandingKind, locale: LocalizedLandingLocale, profile: LocalizedLandingProfile): Promise<Sample[]> {
   const en = locale === "en";
   if (kind === "holland") return hollandReportSamples.map(({code, dimensions, gap}, i) => ({
-    label: profile.sampleLabels[i], caption: `${code} · ${en ? "First-to-second gap" : "前兩名分差"} ${gap}`,
+    label: profile.sampleLabels[i], caption: `${en ? "Fictional example" : "虛構示例"} · ${code} · ${en ? "First-to-second gap" : "前兩名分差"} ${gap}`,
     note: profile.sampleNotes[i], rows: dimensions.map(({code, score}) => ({
       key: code, name: profile.cards.find(card => card[0] === code)?.[1] ?? code, value: score,
     })),

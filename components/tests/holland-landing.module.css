@@ -8,11 +8,13 @@ body:has(.page) :global([data-site-footer]),
 body:has(.page) :global([data-site-header] .font-serif) {
   font-family: var(--holland-font);
 }
-.page {
+.page, .heroReport {
   --ink: #102e29;
   --muted: #506662;
   --line: #dce7e3;
   --accent: #176b57;
+}
+.page {
   color: var(--ink);
   background: #fff;
   font-size: 16px;
@@ -184,12 +186,12 @@ body:has(.page) :global([data-site-header] .font-serif) {
 }
 
 /* Keep stronger foreground tones for text and use the palette accents for marks. */
-.page [data-dimension="R"] { --dim: #92400e; --dim-bg: #fef3c7; --dim-mark: #d97706; }
-.page [data-dimension="I"] { --dim: #1d4ed8; --dim-bg: #dbeafe; --dim-mark: #2563eb; }
-.page [data-dimension="A"] { --dim: #6d28d9; --dim-bg: #ede9fe; --dim-mark: #7c3aed; }
-.page [data-dimension="S"] { --dim: #065f46; --dim-bg: #d1fae5; --dim-mark: #059669; }
-.page [data-dimension="E"] { --dim: #b91c1c; --dim-bg: #fee2e2; --dim-mark: #dc2626; }
-.page [data-dimension="C"] { --dim: #475569; --dim-bg: #f1f5f9; --dim-mark: #475569; }
+:is(.page, .heroReport) [data-dimension="R"] { --dim: #92400e; --dim-bg: #fef3c7; --dim-mark: #d97706; }
+:is(.page, .heroReport) [data-dimension="I"] { --dim: #1d4ed8; --dim-bg: #dbeafe; --dim-mark: #2563eb; }
+:is(.page, .heroReport) [data-dimension="A"] { --dim: #6d28d9; --dim-bg: #ede9fe; --dim-mark: #7c3aed; }
+:is(.page, .heroReport) [data-dimension="S"] { --dim: #065f46; --dim-bg: #d1fae5; --dim-mark: #059669; }
+:is(.page, .heroReport) [data-dimension="E"] { --dim: #b91c1c; --dim-bg: #fee2e2; --dim-mark: #dc2626; }
+:is(.page, .heroReport) [data-dimension="C"] { --dim: #475569; --dim-bg: #f1f5f9; --dim-mark: #475569; }
 .plotDot { fill: var(--dim-mark); }
 .plotBadge { fill: var(--dim-bg); }
 .track > span { background: var(--dim-mark); }
@@ -314,4 +316,16 @@ body:has(.page) :global([data-site-header] .font-serif) {
   body:has(.page) :global([data-site-desktop-nav] > div),
   body:has(.page) :global([data-cookie-banner]),
   body:has(.page) :global([data-cookie-settings]) { display: none !important; }
+}
+
+@media (max-width: 740px) {
+  .page :is(section[id], h2[id], h3[id]) {
+    scroll-margin-top: 170px;
+  }
+}
+
+
+.heroReport:lang(en) .bars dt {
+  white-space: normal;
+  overflow-wrap: anywhere;
 }

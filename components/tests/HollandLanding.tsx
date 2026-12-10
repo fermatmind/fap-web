@@ -8,6 +8,8 @@ import { SCALE_CANONICAL_SLUG_MAP } from "@/lib/assessmentSlugMap";
 import { hollandCodeExamples, hollandJobs } from "./CoreAssessmentExplore";
 import { HollandHeroReport, HollandReportPreview } from "./HollandReportPreview";
 import { HollandCodeLetters, HollandHexagon, HollandStickyAction } from "./HollandLandingInteractions";
+import { HollandAssessmentSelector, HollandCodeGuide, HollandContents, HollandPractice, HollandResultAccess, hollandGuideHref } from "./HollandLandingSections";
+import { HollandSampleAndCase, HollandAdvisingActivity, HollandScoringCard } from "./HollandFlagshipSections";
 import styles from "./holland-landing.module.css";
 
 type StartChoice = { href: string | null; testId?: string; eventProperties?: Record<string, string> };
@@ -43,7 +45,7 @@ const fields = [
 ] as const;
 
 const scenarios = [
-  ["选专业", "挑两三门核心课，看看实验、创作、分析和协作各占多少，再找一项课程任务试做。", "#holland-careers", "按活动找方向"],
+  ["选专业", "挑两三门核心课，看看实验、创作、分析和协作各占多少，再找一项课程任务试做。", "#holland-careers", "看六维对应岗位"],
   ["找第一份工作", "同样叫运营或分析，日常任务也可能差很多。挑两个岗位，比较它们每天主要做什么。", "/zh/career/compare", "比较两个岗位"],
   ["考虑转行", "把消耗你的具体任务，与工时、管理或团队条件分开记录，再判断是换岗位还是换环境。", "/zh/career/interest-worksheet", "填写行动工作表"],
 ] as const;
@@ -63,7 +65,7 @@ const comparisons = [
 
 export function HollandLanding({ start }: { start: StartChoice | undefined }) {
   const [title, version] = hollandLandingTitle.split("（");
-  const samplePath = `/zh/tests/${SCALE_CANONICAL_SLUG_MAP.RIASEC}/sample`;
+  const samplePath = "/zh/reports/samples/holland";
   return <div className={styles.page}>
     <div className={styles.hero}>
       <div className={styles.shell}>
@@ -87,19 +89,25 @@ export function HollandLanding({ start }: { start: StartChoice | undefined }) {
               <HollandReportPreview samplePath={samplePath} />
             </div>
             <p className={styles.heroNote}>无需注册，六维各 10 题</p>
+            <HollandPractice locale="zh" />
           </div>
           <HollandHeroReport />
         </div>
       </div>
     </div>
 
+    <div className={styles.shell}><HollandContents locale="zh" /></div>
+
     <section className={`${styles.shell} ${styles.section}`} aria-labelledby="holland-deliverables">
       <h2 id="holland-deliverables">交卷后，你会看到什么？</h2>
       <p className={styles.definition}>费马测试（FermatMind）的免费霍兰德职业兴趣测试基于 RIASEC 六维模型：现实型（R）、研究型（I）、艺术型（A）、社会型（S）、企业型（E）、常规型（C）。每维 10 题，共 60 题，约 8 分钟。无需注册即可免费查看六维兴趣雷达图与分数（0–100）、前三字母兴趣代码和基础解读，并可在 1,046 个职业档案中对照真实工作任务。</p>
+      <HollandResultAccess locale="zh" />
       <div className={styles.benefits}>{benefits.map(([Icon, heading, body]) => <article key={heading}>
         <span className={styles.benefitIcon}><Icon size={22} aria-hidden="true" /></span>
         <h3>{heading}</h3><p>{body}</p>
+        {Icon === ScanLine && <Link className="underline underline-offset-4" href={hollandGuideHref("zh")} prefetch={false}>看懂三字代码与近分</Link>}
       </article>)}</div>
+      <HollandSampleAndCase locale="zh" />
     </section>
 
     <section className={`${styles.shell} ${styles.section} ${styles.fit}`} aria-labelledby="holland-fit">
@@ -133,7 +141,8 @@ export function HollandLanding({ start }: { start: StartChoice | undefined }) {
             <p className={styles.friction}><strong>易内耗场景</strong> {friction}</p>
           </article>;
         })}</div>
-        <h3 className={styles.codeHeading}>把三字代码变成可以试做的任务</h3>
+        <HollandCodeGuide locale="zh" />
+        <h3 className={styles.codeHeading}>代码与任务示例</h3>
         <p className={styles.exampleNote}>这些职业展示不同兴趣如何在同一工作中结合。点开档案，看看任务占比和入行条件。</p>
         <dl className={styles.examples}>{hollandCodeExamples.map(([code, example]) => <div key={code}>
           <dt aria-label={code}><HollandCodeLetters code={code} /></dt>
@@ -148,6 +157,7 @@ export function HollandLanding({ start }: { start: StartChoice | undefined }) {
     </section>
 
     <section className={`${styles.shell} ${styles.section}`} aria-labelledby="holland-scenarios">
+      <HollandAdvisingActivity locale="zh" />
       <h2 id="holland-scenarios">把兴趣用在你正在做的决定上</h2>
       <div className={styles.scenarios}>{scenarios.map(([heading, body, href, label]) => <article key={heading}>
         <h3>{heading}</h3><p>{body}</p><Link href={href}>{label} <ArrowUpRight size={15} aria-hidden="true" /></Link>
@@ -164,6 +174,7 @@ export function HollandLanding({ start }: { start: StartChoice | undefined }) {
           </tr>)}</tbody>
         </table>
       </div>
+      <HollandAssessmentSelector locale="zh" />
     </section>
 
     <section className={`${styles.shell} ${styles.faqSection}`} aria-labelledby="holland-faq">
@@ -177,15 +188,9 @@ export function HollandLanding({ start }: { start: StartChoice | undefined }) {
       <div className={styles.method}>
         <h2 id="holland-method">测评科学与计分方法</h2>
         <p>费马题本采用约翰·霍兰德的 RIASEC 六维职业兴趣模型。结果用于职业探索，帮助你选择值得进一步了解的活动与工作。</p>
-        <h3>60 题如何计分</h3>
-        <p>六类活动兴趣各 10 题。每题按对所述活动的兴趣程度选 1–5 分。单维原始总分 <var>S</var> 为 10–50 分，展示分 <var>P</var> 线性换算至 0–100。</p>
-        <p className={styles.equation} aria-label="P 等于 100 乘以 S 减 10 的差，再除以 40"><var>P</var> = 100 × (<var>S</var> − 10) ÷ 40</p>
-        <p>验算：<var>S</var> = 38 时，<span className={styles.inlineMath}><var>P</var> = 100 × (38 − 10) ÷ 40 = 70</span>。</p>
-        <p>同分按 R → I → A → S → E → C 排列。清晰度是前两名的分差，分化程度用六维分数的总体标准差描述。</p>
-        <h3>量尺与常模</h3>
-        <p>0–100 是本题本内的兴趣量尺分。70 分表示该维度原始总分换算为 70，不能解读为超过 70% 的人或有 70% 的职业匹配度。此处公开题项结构和计分规则，未披露这份 60 题题本的常模或内部一致性系数。O*NET 技术手册说明的是其自身题本的研究证据。</p>
-        <div className={styles.sources}><a href="https://www.onetcenter.org/reports/IP_Manual.html">O*NET Interest Profiler 技术手册 <ArrowUpRight size={15} aria-hidden="true" /></a>
-          <a href="https://doi.org/10.1016/j.jvb.2020.103503">兴趣匹配与工作满意度研究 <ArrowUpRight size={15} aria-hidden="true" /></a>
+        <HollandScoringCard locale="zh" />
+        <p>清晰度是前两名的分差，分化程度用六维分数的总体标准差描述。此处公开题项结构和计分规则，尚无本题本公开的人群常模或内部一致性系数。</p>
+        <div className={styles.sources}><a href="https://doi.org/10.1016/j.jvb.2020.103503">兴趣匹配与工作满意度研究 <ArrowUpRight size={15} aria-hidden="true" /></a>
           <Link href={`/zh/tests/${SCALE_CANONICAL_SLUG_MAP.RIASEC}/technical-note`}>费马测评技术说明 <ArrowUpRight size={15} aria-hidden="true" /></Link></div>
       </div>
     </section>

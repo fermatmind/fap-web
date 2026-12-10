@@ -368,3 +368,9 @@
   .page .iqTimeline,.page .iqScoreBands,.page .iqSocieties { grid-template-columns:repeat(2,minmax(0,1fr)); }
   .page .iqProcess ol,.iqGuidePair { grid-template-columns:minmax(0,1fr); }
 }
+
+@media (max-width: 740px) {
+  .page[data-trio-landing="holland"] :is(section[id], h2[id], h3[id]) {
+    scroll-margin-top: 170px;
+  }
+}

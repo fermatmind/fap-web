@@ -1,0 +1,241 @@
+.contents {
+  padding-block: 16px;
+  border-bottom: 1px solid #d9e7e2;
+  color: #20463d;
+}
+.contents ul, .links {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 20px;
+  padding: 0;
+  margin: 4px 0 0;
+  list-style: none;
+}
+.contents a, .links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.contents a, .links a, .resultAccess a, .selector a {
+  color: #12604f;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.practice {
+  color: inherit;
+  margin-block: 3px;
+}
+.practice summary {
+  display: list-item;
+  width: fit-content;
+  align-content: center;
+  min-height: 44px;
+  cursor: pointer;
+  font-weight: 600;
+  text-underline-offset: 4px;
+  text-decoration: underline;
+}
+.practice fieldset {
+  min-inline-size: 0;
+  margin: 0;
+  border: 1px solid currentColor;
+  border-radius: 12px;
+  padding: 8px 12px;
+}
+.practice legend {
+  padding-inline: 4px;
+  font-weight: 600;
+}
+.practice p {
+  font-size: .875rem;
+}
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 14px;
+  margin-top: 4px;
+}
+.options label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  cursor: pointer;
+  font-size: .875rem;
+}
+.options input {
+  accent-color: #138568;
+}
+.codeGuide {
+  margin-block: 24px 12px;
+}
+.codeGuide h3, :global(#faq-riasec-calculation) {
+  scroll-margin-top: 144px;
+}
+.codeGuide p, .resultAccess, .selector {
+  margin-block: 10px;
+}
+@media (max-width: 620px) {
+  .contents ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 12px;
+  }
+}
+
+.flagship {
+  --flagship-ink: #173a34;
+  --flagship-copy: #37534e;
+  --flagship-soft: #edf7f3;
+  --flagship-rule: #c6dfd6;
+  color: var(--flagship-ink);
+  background: var(--flagship-soft);
+  border: 1px solid var(--flagship-rule);
+  border-radius: 16px;
+  margin-block: 24px;
+  padding: clamp(18px, 4vw, 34px);
+  scroll-margin-top: 144px;
+}
+.flagship p, .flagship dd {
+  color: var(--flagship-copy);
+  margin-block: 6px 0;
+}
+.flagship h3, .flagship h4 {
+  color: var(--flagship-ink);
+  margin: 0;
+  font-weight: 720;
+}
+.flagship h3 {
+  font-size: clamp(1.12rem, 2vw, 1.5rem);
+}
+.flagship h4 {
+  font-size: 1rem;
+}
+.flagship .kicker {
+  color: #17614f;
+  font-size: .875rem;
+  font-weight: 650;
+  margin-block: 0 4px;
+}
+.sampleIntro, .roleGrid, .scoringGrid {
+  display: grid;
+  gap: 16px;
+}
+.sampleIntro, .scoringGrid {
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+}
+.sampleScores {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(3rem, 1fr));
+  gap: 6px;
+  font-variant-numeric: tabular-nums;
+}
+.sampleScores > div {
+  background: #fff;
+  border: 1px solid var(--flagship-rule);
+  border-radius: 8px;
+  padding: 7px 10px;
+  text-align: center;
+}
+.sampleScores dt {
+  color: #17614f;
+  font-weight: 700;
+}
+.sampleScores dd {
+  font-size: 1.25rem;
+  font-weight: 730;
+  margin: 0;
+}
+.caseBody {
+  border-top: 1px solid var(--flagship-rule);
+  padding-top: 18px;
+  margin-top: 10px;
+}
+.roleGrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-block: 14px 4px;
+}
+.roleGrid article {
+  background: #fff;
+  border: 1px solid var(--flagship-rule);
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+.flagshipLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.flagship a {
+  color: #12604f;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  white-space: normal;
+}
+.activitySteps {
+  display: grid;
+  gap: 8px;
+  margin-block: 14px;
+  padding: 0;
+  list-style: none;
+}
+.activitySteps li {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 10px;
+  align-items: start;
+}
+.minute {
+  min-width: 4rem;
+  text-align: center;
+  border-radius: 6px;
+  padding: 4px 7px;
+  color: #174c3e;
+  border: 1px solid var(--flagship-rule);
+  background: #fff;
+  font-size: .875rem;
+  font-weight: 700;
+}
+.flagship .readingNote {
+  margin-top: 12px;
+  padding: 8px 12px;
+  border-inline-start: 3px solid #82bba9;
+}
+.scoringGrid {
+  margin-block: 12px;
+  gap: 16px 28px;
+}
+.flagship .formula {
+  font-weight: 730;
+  font-variant-numeric: tabular-nums;
+  font-size: clamp(1.05rem, 2.4vw, 1.5rem);
+}
+.flagship .scoreTable {
+  width: auto;
+  min-width: 0;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+  background: #fff;
+}
+.flagship .scoreTable :is(th, td) {
+  padding: 5px 12px;
+  border: 1px solid var(--flagship-rule);
+  text-align: start;
+  white-space: normal;
+  background: #fff;
+}
+.scoringNotes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 20px;
+}
+.scoringNotes dt {
+  font-weight: 700;
+}
+@media (max-width: 620px) {
+  .sampleIntro, .roleGrid, .scoringGrid, .scoringNotes {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .sampleScores { max-width: 230px; }
+}

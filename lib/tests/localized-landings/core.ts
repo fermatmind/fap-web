@@ -1,8 +1,6 @@
-import { CAREER_ASSESSMENT_LANDING_PATH } from "@/lib/career/assessmentEntry";
 import type { LocalizedLandingProfile } from "./types";
 
 const holland = "/tests/holland-career-interest-test-riasec";
-const career = CAREER_ASSESSMENT_LANDING_PATH;
 const compare = "/career/compare";
 const worksheet = "/career/interest-worksheet";
 const majorGuide = "/career/guides/how-to-choose-college-major";
@@ -121,7 +119,7 @@ export const coreProfiles: Record<"en" | "zh-TW", Record<"mbti" | "holland" | "c
       intro: "Take FermatMind’s free 60-question Holland Code test in about eight minutes. No signup is needed to see your six RIASEC interest scores, three-letter code and basic interpretation after you finish. Use the profile to look up real tasks and decide what to try.",
       benefits: [
         ["Six scores and a three-letter code", "See which tasks you rated highest. Your top three letters give you a practical starting point for looking up work."],
-        ["A way to read close scores", "If two scores are close, carry both into your search. Look for roles that combine the activities you enjoy. Career94 can help you compare how those jobs work in practice.", career],
+        ["A way to read close scores", "Keep both interests in play when two scores are close. Read the score chart with your three letters before looking for roles.", "/articles/what-is-riasec-holland-code-career-interest-test", "Read your Holland Code and close scores"],
         ["Activities you can try before committing", "Read the daily tasks in a career profile, then test a small version of one task. A useful next step can take less than an hour.", worksheet],
       ],
       insight: ["What if the job sounds great but the work doesn’t?", "A title, salary or mission can be appealing while the daily activities leave you cold. The Holland hexagon puts similar activities next to one another and gives you a way to look for unusual combinations."],
@@ -135,12 +133,12 @@ export const coreProfiles: Record<"en" | "zh-TW", Record<"mbti" | "holland" | "c
       ],
       matrix: ["Six RIASEC interests, with real career examples", "Check a role’s day-to-day tasks and decide what to try. Most occupations combine several kinds of work."],
       cards: [
-        ["R", "Realistic", "Work with tools, equipment or materials. Try tracing a simple mechanical problem. Hours of paperwork can feel different from the hands-on work you wanted.", "/career/jobs/" + hollandJobIds[0]],
-        ["I", "Investigative", "Collect evidence and test a claim. Try charting a public dataset. Pay attention to how often you’ll have time to investigate before a decision is due.", "/career/jobs/" + hollandJobIds[1]],
-        ["A", "Artistic", "Turn an idea into something someone can see or use. Try two designs for the same brief. Ask where the job leaves room for your own judgment.", "/career/jobs/" + hollandJobIds[2]],
-        ["S", "Social", "Teach, guide or support someone. Try explaining a skill to a beginner and asking what clicked. Check how often you’ll hear from the people you help.", "/career/jobs/" + hollandJobIds[3]],
-        ["E", "Enterprising", "Win people over and drive a project ahead. Try pitching a small idea. Check whether you will own a decision or only pass it along.", "/career/jobs/" + hollandJobIds[4]],
-        ["C", "Conventional", "Organize information and make routines reliable. Try making a checklist for a messy handoff. See how often the job changes its rules on short notice.", "/career/jobs/" + hollandJobIds[5]],
+        ["R", "Realistic", "Trace a fault in a power circuit and check the repair before putting equipment back in service.", "/career/jobs/" + hollandJobIds[0]],
+        ["I", "Investigative", "Compare two datasets to find why a weekly operations report changed.", "/career/jobs/" + hollandJobIds[1]],
+        ["A", "Artistic", "Draft two layouts for a client’s brochure and revise one after feedback.", "/career/jobs/" + hollandJobIds[2]],
+        ["S", "Social", "Help a student compare graduation requirements and plan next semester’s courses.", "/career/jobs/" + hollandJobIds[3]],
+        ["E", "Enterprising", "Present two insurance options to a client and explain their trade-offs before asking for a decision.", "/career/jobs/" + hollandJobIds[4]],
+        ["C", "Conventional", "Check a loan file against its required documents and flag missing information.", "/career/jobs/" + hollandJobIds[5]],
       ],
       scenarios: [
         ["01", "Choose a college major", "Pull up the required courses for two majors. Mark the labs, reading, fieldwork or group projects you would want to repeat most weeks.", majorGuide],
@@ -157,9 +155,9 @@ export const coreProfiles: Record<"en" | "zh-TW", Record<"mbti" | "holland" | "c
         ["Is this the O*NET Interest Profiler?", "Both use Holland’s six-interest framework. FermatMind has its own questionnaire and report, and the 60-question scoring rule below applies to this specific form. O*NET publishes documentation for its own instruments."],
       ],
       science: [
-        ["Ten items per interest", "Each of the six interests has ten items, scored from 1 to 5. The raw sum S ranges from 10 to 50. The report puts all six interests on the same 0–100 scale."],
-        ["Score conversion", "P = 100 × (S − 10) ÷ 40. A raw score of 38 is 70 on the 0–100 scale. This is a within-form score."],
-        ["Read the letters with the full chart", "The code orders the leading three interests. The full distribution can show tied or close scores that the code alone leaves out. The score is separate from population rank or suitability for hiring.", "/method-boundaries"],
+        ["Ten items per interest", "Each of the six interests has ten activity items. Rate how much you would enjoy each activity from 1 to 5. The raw sum S ranges from 10 to 50. The report puts all six interests on the same 0–100 scale."],
+        ["Score conversion", "P = 100 × (S − 10) ÷ 40. With a raw total of 38, 100 × (38 − 10) ÷ 40 = 70."],
+        ["Read the letters with the full chart", "The code orders the leading three interests. Exact ties use R → I → A → S → E → C. Read the six scores together when the gaps are small. The 0–100 scale expresses interest within this questionnaire. It gives no population percentile, skill score, hiring prediction or percentage match.", "/method-boundaries"],
       ],
       link: ["Browse careers by daily work and entry requirements", "/career"],
       sampleLabels: ["IAS · Research and design", "SEC · People and coordination", "RIA · Engineering and making"],
@@ -284,7 +282,7 @@ export const coreProfiles: Record<"en" | "zh-TW", Record<"mbti" | "holland" | "c
       intro: "費馬霍蘭德職業興趣測驗共 60 題、約 8 分鐘。免註冊即可免費查看 RIASEC 六類興趣、三字何倫碼和基本解讀，再用結果對照學群、科系的課程及實際工作任務。",
       benefits: [
         ["對照六類活動在哪裡得分", "不必只看第一名。一次攤開六個分數，找出你願意反覆練習的任務。"],
-        ["遇到近分，先保留兩個方向", "第三名和第四名貼得很近時，先把兩類都放進清單。看看同一份課程或工作能不能讓你接觸兩類活動，需要比較工時與做事方式時再做 94 題職涯測驗。", career],
+        ["遇到近分，先保留兩個方向", "第三名和第四名接近時，先把兩類都放進清單。回頭看六型分布，再找同時用到兩類活動的課程或工作。", "/articles/riasec-holland-career-interest-test-explained", "看懂三字何倫碼與近分"],
         ["用小任務驗證興趣", "挑一個想試做的活動，用一節課、一份小作品或一次訪談，記下自己想不想再做下一次。", worksheet],
       ],
       insight: ["同一個學群，為什麼有人讀得投入、有人想轉系？", "有的課要實驗和整理數據，有的課要訪談、簡報和做作品。先分清楚你喜歡哪些學習活動，再用六邊形看相近或差異較大的興趣能否出現在同一個方向裡。"],
@@ -298,12 +296,12 @@ export const coreProfiles: Record<"en" | "zh-TW", Record<"mbti" | "holland" | "c
       ],
       matrix: ["RIASEC 六型興趣與職務對照", "以下職業檔案可拿來理解任務。台灣的職缺名稱、證照規定及雇用條件，請以當地職缺和主管機關為準。"],
       cards: [
-        ["R", "實作型", "喜歡動手排除問題。看看機電或設備維護的職缺，核對現場工時及有多少時間在操作。", "/career/jobs/" + hollandJobIds[0]],
-        ["I", "研究型", "喜歡收集線索並驗證猜想。試著用公開資料回答一個問題，再看看資料相關職務怎麼做。", "/career/jobs/" + hollandJobIds[1]],
-        ["A", "藝術型", "喜歡讓想法有自己的表達。用同一主題做兩張社團海報，感受自己是否喜歡從草稿到修改的過程。", "/career/jobs/" + hollandJobIds[2]],
-        ["S", "社會型", "喜歡教人或陪人找方法。試帶一次新生社團活動，觀察自己在意協助、教學還是陪伴。", "/career/jobs/" + hollandJobIds[3]],
-        ["E", "企業型", "喜歡把點子說清楚、找人一起往前做。可拿一份活動提案試著邀人分工。", "/career/jobs/" + hollandJobIds[4]],
-        ["C", "事務型", "喜歡整理資料、核對細節。試著設計一份好交接、也能查錯的收支表。", "/career/jobs/" + hollandJobIds[5]],
+        ["R", "實作型", "在機電維修現場找出產線設備的線路故障，修好後再測試。", "/career/jobs/" + hollandJobIds[0]],
+        ["I", "研究型", "比對門市交易與庫存資料，驗證缺貨是不是銷量下滑的原因。", "/career/jobs/" + hollandJobIds[1]],
+        ["A", "藝術型", "為地方展覽做主視覺草稿，依主辦方回饋修改版面。", "/career/jobs/" + hollandJobIds[2]],
+        ["S", "社會型", "和大專學生討論選課困難，協助比對必修、實習和轉系條件。", "/career/jobs/" + hollandJobIds[3]],
+        ["E", "企業型", "向客戶說明兩種保險方案的保障與費用，協助客戶在了解條件後做決定。", "/career/jobs/" + hollandJobIds[4]],
+        ["C", "事務型", "核對貸款申請書與應備文件，列出需要補件的項目。", "/career/jobs/" + hollandJobIds[5]],
       ],
       scenarios: [
         ["01", "選填志願或考慮轉系", "挑兩個想讀的學群，打開校系的必修和專題說明。個人申請前，查清楚課程是在讀理論、做實驗，還是常去現場實作。", majorGuide],
@@ -320,9 +318,9 @@ export const coreProfiles: Record<"en" | "zh-TW", Record<"mbti" | "holland" | "c
         ["這份和 UCAN 的興趣探索一樣嗎？", "UCAN 有自己的職業興趣探索及職能工具；費馬使用自己的 60 題及計分。可分別查各工具測的是興趣、職能還是工作條件，再用課程和實際任務驗證結果。"],
       ],
       science: [
-        ["題本結構", "六類興趣各有 10 題，每題 1 至 5 分。單一興趣的原始總分 S 介於 10 到 50，六類使用同一換算方式。"],
-        ["從作答換算到 0–100", "P = 100 × (S − 10) ÷ 40。若原始分數 S = 38，換算分數為 70。可用 0–100 量尺比較自己在這份題本中的六類興趣。"],
-        ["何倫碼與比較範圍", "三字代碼按興趣分數取前三類。讀近分時請回看六型分布。0–100 是題本量尺，與人群百分位、求職錄取和技術能力分開解讀。", "/method-boundaries"],
+        ["題本結構", "六類興趣各有 10 題，依你對每項活動的喜歡程度選 1 至 5 分。單一興趣的原始總分 S 介於 10 到 50，六類使用同一換算方式。"],
+        ["從作答換算到 0–100", "P = 100 × (S − 10) ÷ 40。若 S = 38，100 × (38 − 10) ÷ 40 = 70。可用 0–100 量尺比較自己在這份題本中的六類興趣。"],
+        ["何倫碼與比較範圍", "三字何倫碼按分數取前三類。同分依 R → I → A → S → E → C 排序，近分請回看六型分布。0–100 表示這份題本內的活動興趣，無法用於人群排名，也無法換算成能力、錄取機率或職務適配百分比。", "/method-boundaries"],
       ],
       link: ["進職業檔案庫比較工作內容", "/career"],
       sampleLabels: ["IAS · 研究與設計", "SEC · 組織與協作", "RIA · 工程與實作"],
