@@ -523,6 +523,46 @@ describe("ResultClient view-state contract", () => {
     expect(hoisted.fetchAttemptReportAccess).toHaveBeenCalledTimes(4);
   });
 
+  it("discards a foreground purchase response after switching attempts", async () => {
+    const lockedReport = (attemptId: string): ReportResponse => ({
+      ok: true, attempt_id: attemptId, scale_code: "BIG5_OCEAN", locked: true,
+      report_purchase: { attempt_id: attemptId, unlocked: false, order_no: null, payment_state: null, offers: [] },
+    });
+    let finishOldReport!: (report: ReportResponse) => void;
+    const oldReport = new Promise<ReportResponse>(resolve => { finishOldReport = resolve; });
+    const secondAttempt = "attempt-456";
+    hoisted.fetchAttemptReportAccess.mockResolvedValueOnce(createAccessProjection({
+      access_state: "locked", report_purchase: lockedReport("attempt-123").report_purchase,
+    })).mockResolvedValueOnce(createAccessProjection()).mockResolvedValue(createAccessProjection({
+      attempt_id: secondAttempt, access_state: "locked",
+      actions: { page_href: "/result/" + secondAttempt },
+      report_purchase: lockedReport(secondAttempt).report_purchase,
+    }));
+    hoisted.fetchAttemptReport.mockResolvedValueOnce(lockedReport("attempt-123"))
+      .mockReturnValueOnce(oldReport).mockResolvedValue(lockedReport(secondAttempt));
+
+    const { rerender } = render(<ResultClient attemptId="attempt-123" rolloutEnv={{} as never} />);
+    expect(await screen.findByTestId("mainstream-payment-boundary")).toBeVisible();
+    await act(async () => {
+      fireEvent.blur(window);
+      fireEvent.focus(window);
+    });
+    await waitFor(() => expect(hoisted.fetchAttemptReport).toHaveBeenCalledTimes(2));
+
+    rerender(<ResultClient attemptId={secondAttempt} rolloutEnv={{} as never} />);
+    await waitFor(() => expect(hoisted.fetchAttemptReport).toHaveBeenCalledTimes(3));
+    expect(await screen.findByTestId("mainstream-payment-boundary")).toBeVisible();
+
+    await act(async () => {
+      finishOldReport({
+        ...lockedReport("attempt-123"), locked: false, summary: "Previous full report",
+        report_purchase: { ...lockedReport("attempt-123").report_purchase!, unlocked: true },
+      });
+    });
+    expect(screen.getByTestId("mainstream-payment-boundary")).toBeVisible();
+    expect(screen.queryByText("Previous full report")).not.toBeInTheDocument();
+  });
+
   it("keeps a valid finished Enneagram V2 report on the rich report path", async () => {
     hoisted.fetchAttemptReport.mockResolvedValue(createEnneagramReport());
 
