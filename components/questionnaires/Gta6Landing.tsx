@@ -136,7 +136,7 @@ export function Gta6Landing({ locale, invite }: { locale: DisplayLocale; invite?
   const path = gta6LandingPath(locale);
   const invitedRole = gta6Profile(invite);
 
-  return <div className="google-anno-skip">
+  return <>
     <ExploreLandingSchema id="gta6-landing-schema" title={text.h1} description={edit.facts} path={path} locale={locale} faq={mainFaq} />
     <TestExploreTemplate characterSlot rootAttributes={{ "data-profile-theme": "vice-city" }}
       copy={{ ...edit, title: text.h1, description: text.description, start: text.start, trust: text.tags, stylesLink: text.guideLink,
@@ -180,5 +180,5 @@ export function Gta6Landing({ locale, invite }: { locale: DisplayLocale; invite?
           {[...moreFaq, gta6CareerFaq[locale]].map(([question, answer]) => <div key={question}><h3>{question}</h3><p>{answer}</p></div>)}
         </details>
       </>} />
-  </div>;
+  </>;
 }

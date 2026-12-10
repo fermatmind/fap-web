@@ -33,6 +33,10 @@ describe("public entertainment AdSense routes", () => {
     ["/en/tests/play/changan-history-quiz/take?start=1", "/en/ad-placement/answer/play/changan-history-quiz/take"],
     ["/en/tests/play/friendship-quiz", "/en/ad-placement/play/friendship-quiz"],
     ["/zh-TW/tests/play/changan-history-quiz", "/zh-TW/ad-placement/play/changan-history-quiz"],
+    ["/zh-TW/tests/explore", "/zh-TW/ad-placement/directory"],
+    ["/en/tests/explore/soldier-poet-king-quiz/take", "/en/ad-placement/answer/explore/soldier-poet-king-quiz/take"],
+    ["/zh-TW/tests/explore/friendship-quiz/questions", "/zh-TW/ad-placement/play/friendship-quiz/questions"],
+    ["/en/tests/explore/global-history-quiz/personality-atlas", "/en/ad-placement/play/global-history-quiz/personality-atlas"],
     ["/zh-TW/tests/explore/soldier-poet-king-quiz", "/zh-TW/ad-placement/explore/soldier-poet-king-quiz"],
     ["/en/tests/explore/soldier-poet-king-quiz", "/en/ad-placement/explore/soldier-poet-king-quiz"],
     ["/zh-TW/tests/explore/seven-sins-virtues-test/take", "/zh-TW/ad-placement/answer/explore/seven-sins-virtues-test/take"],
@@ -58,7 +62,7 @@ describe("public entertainment AdSense routes", () => {
     `${history}/take?session=private`, "/en/tests/play/friendship-quiz/take",
     "/zh/tests/explore/8-values-political/take", "/en/tests/explore/political-coordinates/take", "/zh-TW/tests/disc-behavioral-style-test",
     "/zh/tests/explore/unknown-quiz", "/zh/tests/explore/gta-6-character-quiz/result/123",
-    "/en/tests/explore/soldier-poet-king-quiz/take", "/zh/tests/explore/rice-purity-test", "/en/tests/explore/sbti-test/take",
+    "/zh/tests/explore/rice-purity-test", "/en/tests/explore/sbti-test/take",
     "/en/tests/explore/natal-chart", "/zh/tests/explore/disc/take", "/zh/tests/explore/mental-age/take",
     "/en/share/friendship/6c7adb91-7236-47b5-a04d-e8bf9cd769cc/manage",
   ])("keeps ads out of %s", async (path) => {
@@ -67,7 +71,7 @@ describe("public entertainment AdSense routes", () => {
     expect(response.headers.get("x-middleware-request-x-fermat-entertainment-ad")).toBeNull();
   });
 
-  it.each(["en", "zh", "zh-TW"])("monetizes the %s GTA 6 landing and standalone take while isolating its public guide", async (locale) => {
+  it.each(["en", "zh", "zh-TW"])("monetizes the %s GTA 6 landing and standalone take and its public guide", async (locale) => {
     const landing = `/${locale}${gta6}`;
     const placement = `/${locale}/ad-placement/explore/gta-6-character-quiz`;
     const response = await request(landing);
@@ -81,14 +85,16 @@ describe("public entertainment AdSense routes", () => {
       const destination = new URL((await rewritten(path, await request(path)))!);
       expect(destination.pathname).toBe(placement.replace("/ad-placement/", "/ad-placement/answer/") + suffix.split("?")[0]);
     }
-    for (const suffix of ["?ref=friend", "/take?with=lucia-caminos", "/results/lucia-caminos", "/results/lucia-caminos?session=private"]) {
+    const guide = landing + "/results/lucia-caminos";
+    expect(new URL((await rewritten(guide, await request(guide)))!).pathname).toBe(placement + "/results/lucia-caminos");
+    for (const suffix of ["?ref=friend", "/take?with=lucia-caminos", "/results/lucia-caminos?session=private"]) {
       expect(await rewritten(landing + suffix, await request(landing + suffix))).toBeNull();
     }
     expect((await request(placement)).status).toBe(404);
   });
 
-  it.each(["?fc=alwaysshow&fctype=gdpr", "?utm_source=campaign&session=private"])("keeps the regular history reader for %s", async query => {
-    const path = "/zh/tests/explore/global-history-quiz/results/mansa-musa" + query;
+  it("keeps history results with a private query out of the advertising reader", async () => {
+    const path = "/zh/tests/explore/global-history-quiz/results/mansa-musa?utm_source=campaign&session=private";
     const response = await request(path);
     expect(response.headers.get(`x-middleware-request-${adHeader}`)).toBeNull();
     expect(new URL((await rewritten(path, response))!).pathname).toBe(`${history}/results/mansa-musa`);

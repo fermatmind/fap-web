@@ -561,13 +561,18 @@ const nextConfig = {
           has: [{ type: "header", key: "x-fermat-entertainment-ad", value: "enabled|preview" }],
         })),
         {
-          source: "/:locale(en|zh|zh-TW)/tests/explore/global-history-quiz/results/:portrait",
-          destination: "/:locale/ad-placement/play/global-history-quiz/results/:portrait",
-          has: [{ type: "header", key: "x-fermat-entertainment-ad", value: "enabled" }],
+          source: `/:locale(en|zh|zh-TW)/tests/explore/${entertainmentPlaySlug}/:stage*`,
+          destination: "/:locale/ad-placement/play/:slug/:stage*",
+          has: [{ type: "header", key: "x-fermat-entertainment-ad", value: "enabled|preview" }],
         },
         {
           source: `/:locale(en|zh|zh-TW)/tests/explore/${entertainmentPlaySlug}/:path*`,
           destination: "/:locale/tests/play/:slug/:path*",
+        },
+        {
+          source: "/zh-TW/tests/explore",
+          destination: "/zh-TW/ad-placement/directory",
+          has: [{ type: "header", key: "x-fermat-entertainment-ad", value: "enabled|preview" }],
         },
         { source: "/zh-TW/tests/explore", destination: "/zh-TW/tests/play" },
         ...relocatedPublicPaths.map(([locales, legacy, current]) => ({
@@ -580,6 +585,11 @@ const nextConfig = {
           destination: `/:locale/ad-placement${suffix ? "/answer" : ""}/:collection/:slug${suffix}`,
           has: [{ type: "header", key: "x-fermat-entertainment-ad", value: "enabled|preview" }],
         })),
+        {
+          source: "/:locale(en|zh|zh-TW)/tests/:collection(play|explore)/:slug/results/:profile",
+          destination: "/:locale/ad-placement/:collection/:slug/results/:profile",
+          has: [{ type: "header", key: "x-fermat-entertainment-ad", value: "enabled|preview" }],
+        },
         ...(enableSameOriginV03ApiProxy
           ? [
               {

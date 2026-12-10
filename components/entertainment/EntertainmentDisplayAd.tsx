@@ -6,9 +6,12 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 const publisher = "ca-pub-4177231401395141";
 const scriptSrc = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${publisher}`;
 
-export function EntertainmentDisplayAd({ nonce, slot, label, placement = "answer" }: {
-  nonce: string;
-  slot?: string;
+export function EntertainmentAutoAds({ nonce }: { nonce: string }) {
+  return <Script src={scriptSrc} strategy="afterInteractive" crossOrigin="anonymous" nonce={nonce} />;
+}
+
+export function EntertainmentDisplayAd({ slot, label, placement = "answer" }: {
+  slot: string;
   label?: string;
   placement?: "answer" | "result";
 }) {
@@ -16,21 +19,20 @@ export function EntertainmentDisplayAd({ nonce, slot, label, placement = "answer
   const container = useRef<HTMLElement>(null);
   const pushed = useRef(false);
   const [requested, setRequested] = useState(false);
-  const [ready, setReady] = useState(false);
 
   useEffect(() => {
-    if (!slot || requested) return;
+    if (requested) return;
     const node = container.current;
     if (!node || !("IntersectionObserver" in window)) return;
     const observer = new IntersectionObserver(([entry]) => {
       if (entry.isIntersecting && node.clientWidth >= (responsive ? 250 : 300)) setRequested(true);
-    });
+    }, { rootMargin: "240px 0px" });
     observer.observe(node);
     return () => observer.disconnect();
-  }, [slot, requested, responsive]);
+  }, [requested, responsive]);
 
   useEffect(() => {
-    if (!slot || !requested || !ready || pushed.current) return;
+    if (!requested || pushed.current) return;
     const ads = window as Window & { adsbygoogle?: Record<string, never>[] };
     pushed.current = true;
     try {
@@ -38,56 +40,26 @@ export function EntertainmentDisplayAd({ nonce, slot, label, placement = "answer
     } catch {
       // Retain the reserved dimensions even when the provider rejects a request.
     }
-  }, [slot, requested, ready]);
-
-  if (!slot) return <Script src={scriptSrc} strategy="lazyOnload" crossOrigin="anonymous" nonce={nonce} />;
+  }, [requested]);
 
   return (
     <aside ref={container} data-entertainment-ad-slot={placement} aria-label={label}
-      className="mx-auto mt-12 mb-8 max-w-full"
-      style={responsive ? { width: "min(92%, 720px)", minHeight: 160 } : { width: 300, height: 250 }}>
+      className="mx-auto mt-4 mb-8 max-w-full"
+      style={responsive ? { width: "min(92%, 720px)", minHeight: 100 } : { width: 300, height: 250 }}>
       {requested && <>
         <ins className="adsbygoogle"
           style={responsive ? { display: "block" } : { display: "inline-block", width: 300, height: 250 }}
           data-ad-client={publisher} data-ad-slot={slot}
-          data-ad-format={responsive ? "auto" : undefined}
+          data-ad-format={responsive ? "horizontal" : undefined}
           data-full-width-responsive={responsive ? "true" : undefined} />
-        <Script src={scriptSrc} strategy="lazyOnload" crossOrigin="anonymous" nonce={nonce} onReady={() => setReady(true)} />
       </>}
     </aside>
   );
 }
 
-export function EntertainmentIntroAds({ nonce, label, children }: { nonce: string; label: string; children: ReactNode }) {
-  const content = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    const root = content.current;
-    if (!root) return;
-    const markStartLinks = () => {
-      for (const link of root.querySelectorAll<HTMLAnchorElement>("a[href]")) {
-        if (link.origin === window.location.origin && /^\/(?:en|zh|zh-TW)\/tests\/(?:play|explore)\/[^/]+\/take\/?$/.test(link.pathname)) {
-          link.setAttribute("data-google-vignette", "false");
-          link.classList.add("google-anno-skip");
-        }
-      }
-    };
-    markStartLinks();
-    const observer = new MutationObserver(markStartLinks);
-    observer.observe(root, { subtree: true, childList: true, attributes: true, attributeFilter: ["href"] });
-    return () => observer.disconnect();
-  }, []);
-
-  return <>
-    <div ref={content} data-entertainment-ad-intro>{children}</div>
-    <EntertainmentDisplayAd nonce={nonce} label={label} />
-  </>;
-}
-
-// Answer and result can share one document. Auto ads must be excluded from
-// these URLs in AdSense so the explicit units can follow the quiz stage.
-export function EntertainmentAnswerAd({ nonce, slot, resultSlot, label, children }: {
-  nonce: string;
+// The result can replace the quiz in the same document. Switch manual units
+// once, while leaving Google's Auto ads loader active for both stages.
+export function EntertainmentAnswerAd({ slot, resultSlot, label, children }: {
   slot: string;
   resultSlot?: string;
   label: string;
@@ -117,10 +89,10 @@ export function EntertainmentAnswerAd({ nonce, slot, resultSlot, label, children
 
   return (
     <>
-      <div ref={content} data-entertainment-answer-ad>{children}</div>
-      {stage === "answer" && <EntertainmentDisplayAd nonce={nonce} slot={slot} label={label} />}
+      {stage === "answer" && <EntertainmentDisplayAd slot={slot} label={label} />}
       {stage === "result" && resultSlot &&
-        <EntertainmentDisplayAd key={resultSlot} nonce={nonce} slot={resultSlot} label={label} placement="result" />}
+        <EntertainmentDisplayAd key={resultSlot} slot={resultSlot} label={label} placement="result" />}
+      <div ref={content} data-entertainment-answer-ad>{children}</div>
     </>
   );
 }
