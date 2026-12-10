@@ -1,3 +1,4 @@
+import { HollandHeroReport } from "./HollandReportPreview";
 import { Career94Layers, Career94Sample } from "./Career94LandingInteractions";
 import { MbtiLandingReportPreview } from "./AssessmentLandingVisuals";
 import { LocalizedAssessmentSchema } from "./LocalizedAssessmentSchema";
@@ -21,7 +22,8 @@ export async function LocalizedAssessmentLanding({kind, locale, entries, indexab
   const faq = profile.faq.map(([q, a]) => ({q, a}));
   const report = kind === "career" ? <Career94Sample locale={locale} labels={profile.sampleLabels} notes={profile.sampleNotes}/>
     : kind === "mbti" ? <MbtiLandingReportPreview locale={locale} sample={await loadMbtiLandingPublicSample(locale)}
-      labels={profile.sampleLabels} notes={profile.sampleNotes}/> : undefined;
+      labels={profile.sampleLabels} notes={profile.sampleNotes}/>
+    : kind === "holland" ? <HollandHeroReport locale={locale}/> : undefined;
   return <>
     {indexable && <LocalizedAssessmentSchema kind={kind} locale={locale} profile={profile} hasEntry={entries.some(entry => Boolean(entry.href))}/>}
     <TrioLanding kind={kind} locale={locale} localizedProfile={profile} faq={faq} entries={entries} entryNote={entryNote}

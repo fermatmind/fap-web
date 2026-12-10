@@ -19,6 +19,8 @@ import { MatrixExercise, TrioExplorer, TrioSample, TrioStart, TrioSticky, type E
 import { getIqLandingGuide } from "@/lib/tests/iqLandingGuide";
 import { IqBasics, IqGuideDetails, IqGuideNav, IqResultExample } from "./IqLandingGuide";
 import { IqLandingReading, iqResultHeading } from "./IqLandingReading";
+import { HollandAssessmentSelector, HollandCodeGuide, HollandContents, HollandPractice, HollandResultAccess } from "../HollandLandingSections";
+import { HollandSampleAndCase, HollandAdvisingActivity, HollandScoringCard } from "../HollandFlagshipSections";
 import styles from "./trio-landing.module.css";
 
 const valueIcons = [ChartNoAxesColumn, GitCompareArrows, Map];
@@ -51,6 +53,7 @@ export async function TrioLanding(props: (LegacyProps | LocalizedProps) & {
   entryNote?: string; iqFivePreview?: boolean;
 }) {
   const {kind, locale, entries, faq, additional, report, explorer, entryNote} = props;
+  const hollandLocale = kind === "holland" ? locale : undefined;
   const profile = locale ? (props.localizedProfile ?? getLocalizedLanding(locale, kind)) : trioProfiles[kind];
   const local = locale ? (props.localizedProfile ?? getLocalizedLanding(locale, kind)) : null;
   const ui = locale ? landingUi[locale] : null;
@@ -125,6 +128,7 @@ export async function TrioLanding(props: (LegacyProps | LocalizedProps) & {
             </div>
             {!props.iqFivePreview && profile.entryNote && <p className={styles.entryNote}>{profile.entryNote}</p>}
             {entryNote && <p className={styles.entryNote}>{entryNote}</p>}
+            {hollandLocale && <HollandPractice locale={hollandLocale} />}
           </div>
           {report ?? (props.iqFivePreview ? <IqHeroReportReference /> : <TrioSample kind={kind} locale={locale} sampleSet={sampleSet} reportLinks={iqSamples} sampleLink={locale ? localizedSamplePath(kind, locale) : sampleLinks[kind as TrioKind]}/>)}
         </div>
@@ -133,16 +137,19 @@ export async function TrioLanding(props: (LegacyProps | LocalizedProps) & {
 
     {props.iqFivePreview && <IqFiveInlineQuestion takeHref={primary?.href ?? null} />}
     {guide && <IqGuideNav locale={iqLocale} />}
+    {hollandLocale && <div className={styles.wrap}><HollandContents locale={hollandLocale} /></div>}
 
     <section className={`${styles.wrap} ${styles.section}`} id="how-it-works" aria-labelledby="trio-results">
       {guide ? <div className={styles.iqUseGrid}>
         <div>{resultIntro}</div>
         <IqResultExample locale={iqLocale} />
       </div> : resultIntro}
+      {hollandLocale && <HollandResultAccess locale={hollandLocale} />}
       <div className={styles.valueGrid}>{profile.benefits.map(([heading, body, href, anchor],index) => {
         const Icon = valueIcons[index];
         return <article key={heading}><Icon size={24} aria-hidden/><h3>{heading}</h3><p>{body}</p>{href && <Link className={styles.detailLink} href={hrefFor(href)} prefetch={false}>{anchor ?? ui?.related ?? "打开相关内容"} <ArrowRight size={15} aria-hidden /></Link>}</article>;
       })}</div>
+      {hollandLocale && <HollandSampleAndCase locale={hollandLocale} />}
       {kind === "career" && locale && <Link className={`${styles.detailLink} ${styles.sampleFollowup}`} href={localizedSamplePath(kind, locale)} prefetch={false}>
         {locale === "en" ? "Read the full sample interest report" : "閱讀完整興趣報告範例（簡體中文）"} <ArrowUpRight size={15} aria-hidden />
       </Link>}
@@ -173,6 +180,7 @@ export async function TrioLanding(props: (LegacyProps | LocalizedProps) & {
         const stack = local && kind === "mbti" ? mbtiFunctionStacks[code as keyof typeof mbtiFunctionStacks] : null;
         return <article key={code} data-card-code={code}>{portrait && <Image className={styles.typePortrait} src={portrait} alt="" loading="lazy" width={72} height={104}/>}<span className={styles.badge} aria-hidden>{code}</span><h3>{heading}</h3><p>{body}</p>{stack && <p className={styles.functionStack}>{stack.join(" · ")}</p>}{target && <Link className={styles.detailLink} href={locale ? hrefFor(target) : (href ?? `/zh${target}`)} prefetch={false} aria-label={ui && !optimized ? `${ui.read} · ${heading}` : undefined}>{cardAnchor} <ArrowUpRight size={15} aria-hidden/></Link>}</article>;
       })}</div>
+      {hollandLocale && <HollandCodeGuide locale={hollandLocale} />}
     </section>
 
     {guide && <>
@@ -184,6 +192,7 @@ export async function TrioLanding(props: (LegacyProps | LocalizedProps) & {
 
     <section className={styles.scenario} aria-labelledby="trio-scenario-heading">
       <div className={`${styles.wrap} ${styles.section}`}>
+        {hollandLocale && <HollandAdvisingActivity locale={hollandLocale} />}
         <h2 id="trio-scenario-heading">{scenarioHeading}</h2>
         <div className={styles.valueGrid}>{profile.scenarios.map(([number,heading,body,href,anchor]) => <article key={heading}>
           <span className={styles.scenarioNumber} aria-hidden>{number}</span><h3>{heading}</h3><p>{body}</p>{href && <Link className={styles.detailLink} href={hrefFor(href)} prefetch={false}>{anchor ?? ui?.next ?? "继续探索"} <ArrowRight size={15} aria-hidden/></Link>}
@@ -199,6 +208,7 @@ export async function TrioLanding(props: (LegacyProps | LocalizedProps) & {
           <tbody>{(localizedComparison ?? comparison).map(([id,name,goal,time,audience]) => <tr key={id} data-current={id===kind}><th scope="row">{id===kind ? name : <Link href={locale ? hrefFor(assessmentLandingPaths[id]) : trioRoutes[id as TrioKind]} prefetch={false}>{name}</Link>}</th><td>{goal}</td><td>{time}</td><td>{audience}</td></tr>)}</tbody>
         </table>
       </div>
+      {hollandLocale && <HollandAssessmentSelector locale={hollandLocale} />}
     </section>
 
     {faq.length > 0 ? <section className={`${styles.wrap} ${styles.section} ${styles.faq}`} id="faq" aria-labelledby="trio-faq-heading">
@@ -214,7 +224,12 @@ export async function TrioLanding(props: (LegacyProps | LocalizedProps) & {
     <section className={styles.science} id="trio-method" aria-labelledby="trio-method-heading">
       <div className={`${styles.wrap} ${styles.section}`}>
         <h2 id="trio-method-heading">{ui?.method ?? "计分方法与结果边界"}</h2>
-        <div className={styles.valueGrid}>{profile.science.map(([heading,body,href,anchor])=><article key={heading}><h3>{heading}</h3><p>{body}</p>{href && <Link className={styles.detailLink} href={hrefFor(href)} prefetch={false}>{anchor ?? ui?.related ?? "查看相关说明"} <ArrowRight size={15} aria-hidden/></Link>}</article>)}</div>
+        {hollandLocale ? <>
+          <HollandScoringCard locale={hollandLocale} />
+          <Link className={styles.detailLink} href={hrefFor("/method-boundaries")} prefetch={false}>
+            {hollandLocale === "en" ? "Assessment methods and limits" : "測驗方法與使用界線"} <ArrowUpRight size={15} aria-hidden />
+          </Link>
+        </> : <div className={styles.valueGrid}>{profile.science.map(([heading,body,href,anchor])=><article key={heading}><h3>{heading}</h3><p>{body}</p>{href && <Link className={styles.detailLink} href={hrefFor(href)} prefetch={false}>{anchor ?? ui?.related ?? "查看相关说明"} <ArrowRight size={15} aria-hidden/></Link>}</article>)}</div>}
         {!locale && kind === "enneagram" ? <Link className={styles.detailLink} href={trioRoutes.enneagram+"/technical-note"} prefetch={false}>查看九型人格技术说明 <ArrowRight size={15} aria-hidden/></Link> : null}
         {additional}
         {primary?.href && <div className={styles.closing}><TrioStart entry={primary} className={styles.cta}/></div>}
