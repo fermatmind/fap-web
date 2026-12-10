@@ -1,4 +1,5 @@
 import { apiClient } from "@/lib/api-client";
+import { randomUuid } from "@/lib/browser/compat";
 import { toApiLocale, type Locale } from "@/lib/i18n/locales";
 import type { CareerJobBundleResponseRaw, CareerJobSeoAuthorityResponseRaw } from "@/lib/career/api/types";
 import { isAuthoritativePublicAbsence, PublicReadError } from "@/lib/public-content/readError";
@@ -131,7 +132,7 @@ export async function fetchCareerJobBundle(
 
   const trace = process.env.FERMAT_CAREER_READ_TIMING === "1";
   const existing = inFlightDetails.get(key);
-  const requestId = existing?.requestId ?? crypto.randomUUID();
+  const requestId = existing?.requestId ?? randomUuid();
   const promise = existing?.promise ?? readCareerJobBundle(input, normalizedSlug, requestId, trace);
   if (existing && trace) {
     console.info(JSON.stringify({ event: "career_detail_web_join", requestId, at: Date.now() }));
