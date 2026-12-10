@@ -958,6 +958,50 @@ describe("ResultClient view-state contract", () => {
     expect((window as typeof window & { __FERMAT_PDF_READY__?: boolean }).__FERMAT_PDF_READY__).not.toBe(true);
   });
 
+  it("reopens the same RIASEC report after account verification in another tab", async () => {
+    const guestToken = "fm_result_test_token";
+    const ownerToken = "fm_verified_report_owner";
+    const denied = new ApiError({ status: 404, errorCode: "RESOURCE_NOT_FOUND", message: "attempt not found." });
+
+    hoisted.fetchAttemptReportAccess.mockImplementation(async () => {
+      if (hoisted.getFmToken() !== ownerToken) throw denied;
+      return createAccessProjection();
+    });
+    hoisted.fetchAttemptResult.mockRejectedValue(denied);
+    hoisted.fetchAttemptSubmission.mockRejectedValue(denied);
+    hoisted.fetchAttemptReport.mockResolvedValue(createRiasecSnapshotReport());
+
+    render(<ResultClient attemptId="attempt-123" rolloutEnv={{} as never} />);
+    await screen.findByTestId("result-generation-recheck");
+
+    await act(async () => {
+      window.dispatchEvent(new StorageEvent("storage"));
+    });
+    expect(hoisted.getFmToken()).toBe(guestToken);
+    expect(hoisted.fetchAttemptReportAccess).toHaveBeenCalledTimes(2);
+    expect(hoisted.fetchAttemptReport).not.toHaveBeenCalled();
+
+    try {
+      await act(async () => {
+        hoisted.getFmToken.mockReturnValue(ownerToken);
+        window.localStorage.setItem("fm_account_session_v1", ownerToken);
+        window.dispatchEvent(new StorageEvent("storage"));
+        window.dispatchEvent(new Event("fm-account-changed"));
+      });
+
+      expect(await screen.findByTestId("rich-result-report")).toHaveTextContent("riasec-snapshot-rich-report");
+      expect(hoisted.fetchAttemptReportAccess).toHaveBeenCalledTimes(3);
+      expect(hoisted.fetchAttemptReport).toHaveBeenCalledTimes(1);
+      expect(hoisted.fetchAttemptReport).toHaveBeenCalledWith({
+        attemptId: "attempt-123",
+        anonId: "anon_result_test",
+        locale: "en",
+      });
+    } finally {
+      window.localStorage.removeItem("fm_account_session_v1");
+    }
+  });
+
   it("renders RIASEC from the snapshot-bound report projection without falling back to result projection", async () => {
     hoisted.fetchAttemptReport.mockResolvedValue(createRiasecSnapshotReport());
 

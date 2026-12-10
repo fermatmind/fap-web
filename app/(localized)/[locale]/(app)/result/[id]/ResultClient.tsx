@@ -54,6 +54,7 @@ import {
 } from "@/lib/api/v0_3";
 import { ApiError } from "@/lib/api-client";
 import { ensureFmTokenReady, runWithGuestTokenRetry } from "@/lib/auth/authRetry";
+import { isAccountSession } from "@/lib/account/storage";
 import { getFmToken, isGuestTokenRequestError } from "@/lib/auth/fmToken";
 import { getDictSync } from "@/lib/i18n/getDict";
 import { getLocaleFromPathname, localizedPath, type Locale } from "@/lib/i18n/locales";
@@ -1085,6 +1086,7 @@ export default function ResultClient({
     let generationTimeoutTimer: number | null = null;
     let generationTimedOut = false;
     let finalFailureTracked = false;
+    let stopWaitingForSignIn: (() => void) | undefined;
 
     const enterGenerationTimeout = () => {
       if (!active || generationTimedOut) return;
@@ -1277,6 +1279,7 @@ export default function ResultClient({
         }
       }
       setError(null);
+      const accountTokenAtRead = isAccountSession() ? getFmToken() : null;
 
       try {
         const accessResponse = await fetchReportAccessWithAuthMismatchRetry();
@@ -1449,6 +1452,24 @@ export default function ResultClient({
           }
 
           markFailed(safeResultFailureMessage(locale));
+          if (!printMode && isAttemptNotFoundProblem(reportCause) && isAttemptNotFoundProblem(resultCause)) {
+            // Email verification may establish the owner's session in another tab.
+            const recheckAfterSignIn = () => {
+              const accountToken = isAccountSession() ? getFmToken() : null;
+              if (!active || !accountToken || accountToken === accountTokenAtRead) return;
+
+              stopWaitingForSignIn?.();
+              setStatus("loading");
+              setReloadNonce((value) => value + 1);
+            };
+            stopWaitingForSignIn = () => {
+              window.removeEventListener("storage", recheckAfterSignIn);
+              window.removeEventListener("fm-account-changed", recheckAfterSignIn);
+            };
+            window.addEventListener("storage", recheckAfterSignIn);
+            window.addEventListener("fm-account-changed", recheckAfterSignIn);
+            recheckAfterSignIn();
+          }
 
           const classified = classifyApiError(resultCause);
           trackEvent("result_load_failure", {
@@ -1479,6 +1500,7 @@ export default function ResultClient({
 
     return () => {
       active = false;
+      stopWaitingForSignIn?.();
       if (retryTimer) {
         window.clearTimeout(retryTimer);
       }
