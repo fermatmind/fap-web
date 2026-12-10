@@ -473,7 +473,7 @@ function CareerProductionHero({
     // exception to Current file-backed pages.
     (!surface.contentV3 && surface.locale === "zh" && surface.subject.canonicalSlug === CAREER_DISPLAY_ACCOUNTANTS_SLUG)
   );
-  const unavailableAi = surface.locale === "zh" ? "暂无数据" : "No data available";
+  const unavailableAi = surface.contentV3?.displayLocale === "zh-TW" ? "暫無資料" : surface.locale === "zh" ? "暂无数据" : "No data available";
   const publishedHero = Boolean(published);
   const presentationCodes = (presentationV1 ? [
     presentationV1.hero.socCode ? `SOC ${presentationV1.hero.socCode}` : null,
@@ -846,6 +846,7 @@ export function CareerProductionDisplaySurface({
         subjectTitle={surface.subject.title}
         subjectSlug={surface.subject.canonicalSlug}
         locale={surface.locale}
+        traditional={surface.contentV3?.displayLocale === "zh-TW"}
       />;
     }
 
@@ -955,7 +956,7 @@ export function CareerProductionDisplaySurface({
     if (block.copyKey === "career.block.direction-comparison" && declares("adjacent_career_comparison_table") &&
       directionComparison !== undefined && supportsCareerDossierDirectionComparison(directionComparison)) {
       return <ComponentFrame id="adjacent_career_comparison_table" instanceKey={block.instanceKey}>
-        <CareerDossierDirectionComparison interfaceLabels={surface.interfaceLabels} value={directionComparison} locale={surface.locale} />
+        <CareerDossierDirectionComparison traditional={surface.contentV3?.displayLocale === "zh-TW"} interfaceLabels={surface.interfaceLabels} value={directionComparison} locale={surface.locale} />
       </ComponentFrame>;
     }
 
@@ -986,7 +987,7 @@ export function CareerProductionDisplaySurface({
       return <>
         <ComponentFrame id="riasec_fit_block" instanceKey={block.instanceKey} hidden><span data-career-api-component="riasec_fit_block" /></ComponentFrame>
         <ComponentFrame id="personality_fit_block" instanceKey={block.instanceKey}>
-          <CareerDossierFitCenter careerLinkPaths={surface.careerLinkPaths} primaryCtaHref={primaryCtaHref} interfaceLabels={surface.interfaceLabels} value={fitCenter as CareerPublishedFitDecisionCenter} riasec={riasec} locale={surface.locale} sectionLabel={block.title} sectionLabelId={`${block.anchorId}-title`} />
+          <CareerDossierFitCenter traditional={surface.contentV3?.displayLocale === "zh-TW"} careerLinkPaths={surface.careerLinkPaths} primaryCtaHref={primaryCtaHref} interfaceLabels={surface.interfaceLabels} value={fitCenter as CareerPublishedFitDecisionCenter} riasec={riasec} locale={surface.locale} sectionLabel={block.title} sectionLabelId={`${block.anchorId}-title`} />
         </ComponentFrame>
       </>;
     }
@@ -1317,7 +1318,7 @@ export function CareerProductionDisplaySurface({
       componentNodes = [
         <ComponentFrame key="adjacent_career_comparison_table" id="adjacent_career_comparison_table">
           {hasDirectionComparison
-            ? <CareerDossierDirectionComparison interfaceLabels={surface.interfaceLabels} value={directionComparison} locale={surface.locale} />
+            ? <CareerDossierDirectionComparison traditional={surface.contentV3?.displayLocale === "zh-TW"} interfaceLabels={surface.interfaceLabels} value={directionComparison} locale={surface.locale} />
             : renderComponent("adjacent_career_comparison_table")}
         </ComponentFrame>,
       ];
@@ -1355,7 +1356,7 @@ export function CareerProductionDisplaySurface({
           <span data-career-api-component="riasec_fit_block" />
         </ComponentFrame>,
         <ComponentFrame key="personality_fit_block" id="personality_fit_block">
-          <CareerDossierFitCenter careerLinkPaths={surface.careerLinkPaths} primaryCtaHref={primaryCtaHref} interfaceLabels={surface.interfaceLabels}
+          <CareerDossierFitCenter traditional={surface.contentV3?.displayLocale === "zh-TW"} careerLinkPaths={surface.careerLinkPaths} primaryCtaHref={primaryCtaHref} interfaceLabels={surface.interfaceLabels}
             value={fitCenter as CareerPublishedFitDecisionCenter}
             riasec={riasec}
             locale={surface.locale}

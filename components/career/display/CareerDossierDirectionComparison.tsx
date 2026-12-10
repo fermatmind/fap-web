@@ -87,7 +87,7 @@ export function supportsCareerDossierDirectionComparison(value: CareerPublishedV
   return parseDirectionComparison(value) !== null;
 }
 
-export function CareerDossierDirectionComparison({ value, locale, interfaceLabels }: { value: CareerPublishedValue; locale: "zh" | "en"; interfaceLabels?: Record<string, string> }) {
+export function CareerDossierDirectionComparison({ value, locale, interfaceLabels, traditional = false }: { value: CareerPublishedValue; locale: "zh" | "en"; interfaceLabels?: Record<string, string>; traditional?: boolean }) {
   const comparison = parseDirectionComparison(value);
   if (!comparison) return null;
   const label = (key: string, fallback: string) => interfaceLabels?.[`interface.direction_comparison.${key}`] ?? fallback;
@@ -100,7 +100,7 @@ export function CareerDossierDirectionComparison({ value, locale, interfaceLabel
     >
       <header className={visual.directionHeader}>
         <div className={visual.directionTitleRow}>
-          <p className={visual.directionEyebrow}>{locale === "zh" ? "职业方向比较" : "Career direction comparison"}</p>
+          <p className={visual.directionEyebrow}>{traditional ? "職業方向比較" : locale === "zh" ? "职业方向比较" : "Career direction comparison"}</p>
           <span className={visual.directionTitleRule} aria-hidden="true" />
         </div>
         <h2 className={visual.directionTitle} data-career-api-field="adjacent_career_comparison_table.heading">
@@ -137,7 +137,7 @@ export function CareerDossierDirectionComparison({ value, locale, interfaceLabel
         </table>
       </div>
 
-      <aside className={visual.directionEvidence} aria-label={label("evidence_label", locale === "zh" ? "职业方向比较依据" : "Evidence for the career comparison")}>
+      <aside className={visual.directionEvidence} aria-label={label("evidence_label", traditional ? "職業方向比較依據" : locale === "zh" ? "职业方向比较依据" : "Evidence for the career comparison")}>
         <p data-career-api-field="adjacent_career_comparison_table.evidence_note">{comparison.evidenceNote}</p>
         <p data-career-api-list="adjacent_career_comparison_table.evidence_links">
           {comparison.evidenceLinks.map((link, index) => (

@@ -264,6 +264,7 @@ export function CareerPublishedSemanticSection({
   subjectTitle,
   subjectSlug,
   locale = "zh",
+  traditional = false,
 }: {
   componentId: CareerDisplayComponentId;
   value: CareerPublishedValue;
@@ -279,11 +280,12 @@ export function CareerPublishedSemanticSection({
   subjectTitle?: string;
   subjectSlug?: string;
   locale?: "en" | "zh";
+  traditional?: boolean;
 }) {
   const data = asRecord(value);
   const isZh = locale === "zh";
   const isAccountantsFitCheck = isZh && subjectSlug === "accountants-and-auditors";
-  const componentTitle = isZh ? CAREER_COMPONENT_TITLES_ZH[componentId] : CAREER_COMPONENT_TITLES_EN[componentId];
+  const componentTitle = traditional && componentId === "definition_block" ? "職業定義" : isZh ? CAREER_COMPONENT_TITLES_ZH[componentId] : CAREER_COMPONENT_TITLES_EN[componentId];
   const aiImpactTitle = subjectTitle
     ? isZh
       ? `${subjectTitle}会被 AI 取代吗？AI 影响与职业应对`

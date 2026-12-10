@@ -72,7 +72,7 @@ export function buildCareerPageDisplaySurface(page: CareerPage, identity: { slug
     if (!fact || !score || !source) fail('hero.ai');
     aiExposure = {value:Number(score[1]),scale:percent ? 100 : 10,displayValue:fact.displayValue,label:page.hero.ai.label,note:fact.derivation,sourceLabel:source.publisher ?? source.name};
   }
-  const missing = locale === 'zh' ? '暂无数据' : 'No data available';
+  const missing = page.displayLocale === 'zh-TW' ? '暫無資料' : locale === 'zh' ? '暂无数据' : 'No data available';
   if (!record(display.section_titles) || content.blocks.some(block => typeof display.section_titles !== 'object' || !display.section_titles || typeof (display.section_titles as Record<string, unknown>)[block.id] !== 'string')) fail('section_titles');
   const sectionTitles = display.section_titles as Record<string,string>;
   const dossierRenderPlan = buildCareerDossierRenderPlan(content, null)!;
@@ -113,7 +113,7 @@ export function buildCareerPageDisplaySurface(page: CareerPage, identity: { slug
         stats:page.hero.metrics.map(m=>({key:m.key,label:m.label,value:m.fact?.displayValue ?? missing,sourceLabel:m.fact ? content.sources.find(s=>m.fact!.sourceRefs.includes(s.id))?.publisher ?? null : null,...(m.fact ? {factRef:m.fact.factId}:{})})),
         aiExposure,cta:{label,href:ctaHref}},
     },
-    contentV3:content,dossierRenderPlan,
+    contentV3:page.displayLocale === 'zh-TW' ? {...content, displayLocale: 'zh-TW'} : content,dossierRenderPlan,
     cta:{label,href:ctaHref,testSlug:CAREER_DISPLAY_RIASEC_TEST_SLUG,targetAction:'start_riasec_test',eventPayload:buildCareerDisplayCtaAttribution({locale,landingPath:path,subjectSlug:identity.slug})},
   };
 }
