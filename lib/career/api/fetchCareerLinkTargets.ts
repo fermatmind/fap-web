@@ -1,18 +1,38 @@
 import { unstable_cache } from "next/cache";
-import { listBackendCareerCanonicalInventory } from "@/lib/seo/backendSitemapSource";
+import { buildApiUrl } from "@/lib/api-base";
+import { parseCareerCurrentInventory } from "@/scripts/ops/career-current-inventory.mjs";
 
-// Derived navigation eligibility from the existing backend identity authority.
-// Never cache a failed/fallback response as an empty authoritative inventory.
+const CONTRACT = "career.navigation.links.v1";
+
 const readInventory = unstable_cache(
-  () => listBackendCareerCanonicalInventory({ requestTimeoutMs: 3000 }),
-  ["career-canonical-link-targets-v1"],
+  async (): Promise<string[]> => {
+    const query = new URLSearchParams({ projection_contract: CONTRACT });
+    const response = await fetch(buildApiUrl(`/v0.5/seo/sitemap-source?${query}`), {
+      headers: { Accept: "application/json" },
+      signal: AbortSignal.timeout(3000),
+    });
+    if (!response.ok) throw new Error("CAREER_LINK_INVENTORY_UNAVAILABLE");
+
+    const payload = await response.json();
+    if (payload?.contract_version === undefined) {
+      // An older API returns the original sitemap envelope to this request.
+      return parseCareerCurrentInventory(payload).paths;
+    }
+    if (payload.contract_version !== CONTRACT || !Array.isArray(payload.paths) ||
+        payload.paths.length === 0 || new Set(payload.paths).size !== payload.paths.length ||
+        !payload.paths.every((path: unknown) => typeof path === "string" && /^\/(en|zh)\/career\/jobs\/[a-z0-9]+(?:-[a-z0-9]+)*$/.test(path))) {
+      throw new Error("CAREER_LINK_INVENTORY_INVALID");
+    }
+
+    return payload.paths;
+  },
+  ["career-canonical-link-targets-v2"],
   { revalidate: 300, tags: ["career-canonical-link-targets"] },
 );
 
-export async function fetchCareerLinkTargets(): Promise<string[] | null> {
-  try {
-    return (await readInventory()).paths;
-  } catch {
-    return null;
-  }
+let inFlight: Promise<string[] | null> | undefined;
+
+export function fetchCareerLinkTargets(): Promise<string[] | null> {
+  inFlight ??= readInventory().catch(() => null).finally(() => { inFlight = undefined; });
+  return inFlight;
 }
