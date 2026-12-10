@@ -55,7 +55,9 @@ const loadCareerJobBundle = cache(async (locale: Locale, slug: string) => {
       ![buildCareerJobFrontendUrl(locale, job.slug), `https://fermatmind.com${buildCareerJobFrontendUrl(locale, job.slug)}`].includes(job.seoSurface.canonicalUrl ?? ''))) {
     throw new Error('CAREER_PAGE_SEO_PAIR_INVALID');
   }
-  return {job, page, restoredIdentity:page.display !== undefined ? careerDisplayIdentity(job.slug, raw.ontology) : null};
+  const alternateIndex = currentAuthority && typeof raw.alternate_index_v1 === 'boolean'
+    ? raw.alternate_index_v1 : null;
+  return {job, page, alternateIndex, restoredIdentity:page.display !== undefined ? careerDisplayIdentity(job.slug, raw.ontology) : null};
 });
 function isIndexableState(indexState: string | null | undefined): boolean {
   const normalized = String(indexState ?? "").trim().toLowerCase();
@@ -144,10 +146,12 @@ export async function generateMetadata({params}: {params: Promise<Params>}): Pro
     ? (job.seoContract.robotsPolicy ?? '').split(',').includes('follow')
     : !hasBody && (publishedIndexAuthority ||
       (job.seoSurface?.robotsPolicy ?? '').split(',').map(value => value.trim().toLowerCase()).includes('follow'));
-  // Validate the actual paired public body during the compatible backend rollout.
-  // A failed or empty alternate never turns the current contentful page into an empty page.
-  const alternate = allowsIndex ? await loadCareerJobBundle(locale === 'zh' ? 'en' : 'zh', job.slug).catch(() => null) : null;
-  const hasEquivalentAlternate = alternate !== null && careerPageHasPublicBody(alternate.page) && hasTrustedPublishedIndexAuthority(alternate.job);
+  // Older APIs require a full paired read to check the translated page.
+  const alternate = allowsIndex && result.alternateIndex === null
+    ? await loadCareerJobBundle(locale === 'zh' ? 'en' : 'zh', job.slug).catch(() => null)
+    : null;
+  const hasEquivalentAlternate = allowsIndex && (result.alternateIndex ??
+    (alternate !== null && careerPageHasPublicBody(alternate.page) && hasTrustedPublishedIndexAuthority(alternate.job)));
   const metadata = buildPageMetadata({
     locale,
     pathname: seoSurface?.canonicalPath ?? normalizeCareerBundleCanonicalPath(locale, job.seoContract.canonicalPath, buildCareerJobFrontendUrl(locale, job.slug)),

@@ -294,6 +294,29 @@ describe("career job seo.surface.v1 authority contract", () => {
     }
   });
 
+  it.each([true, false])("uses the verified alternate index flag %s without fetching a second report", async (alternateIndex) => {
+    vi.stubEnv("NEXT_PUBLIC_SITE_URL", "https://fermatmind.com");
+    mockCareerJobPageShell();
+    const fetchCareerJobBundle = vi.fn(async () => ({
+      ...buildCareerJobBundlePayload(),
+      alternate_index_v1: alternateIndex,
+    }));
+    vi.doMock("@/lib/career/api/fetchCareerJobBundle", () => ({ fetchCareerJobBundle }));
+
+    const { generateMetadata } = await import("@/app/(localized)/[locale]/career/jobs/[slug]/page");
+    const metadata = await generateMetadata({ params: Promise.resolve({ locale: "zh", slug: "accountants-and-auditors" }) });
+    expect(fetchCareerJobBundle).toHaveBeenCalledTimes(1);
+    expect(metadata.robots).toMatchObject({ index: true, follow: true });
+    if (alternateIndex) {
+      expect(metadata.alternates?.languages).toMatchObject({
+        en: "https://fermatmind.com/en/career/jobs/accountants-and-auditors",
+        "zh-CN": CANONICAL,
+      });
+    } else {
+      expect(metadata.alternates?.languages).toBeUndefined();
+    }
+  });
+
   it("retains the independent SEO endpoint for legacy bundles without Current pages", async () => {
     const requestedUrls: string[] = [];
     vi.stubGlobal(

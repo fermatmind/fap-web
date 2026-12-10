@@ -56,6 +56,7 @@ function buildQuery(locale: Locale | string): string {
   const query = new URLSearchParams();
   query.set("locale", careerDetailApiLocale(locale));
   query.set("projection_contract", CAREER_DETAIL_PROJECTION_CACHE_VERSION);
+  if (locale === "en" || locale === "zh") query.set("include_alternate_index", "1");
   return `?${query.toString()}`;
 }
 
