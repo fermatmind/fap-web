@@ -958,7 +958,7 @@ describe("ResultClient view-state contract", () => {
     expect((window as typeof window & { __FERMAT_PDF_READY__?: boolean }).__FERMAT_PDF_READY__).not.toBe(true);
   });
 
-  it("reopens the same RIASEC report after account verification in another tab", async () => {
+  it.each(["storage", "fm-account-changed", "focus"])("reopens the same RIASEC report after account verification (%s)", async (eventName) => {
     const guestToken = "fm_result_test_token";
     const ownerToken = "fm_verified_report_owner";
     const denied = new ApiError({ status: 404, errorCode: "RESOURCE_NOT_FOUND", message: "attempt not found." });
@@ -985,8 +985,8 @@ describe("ResultClient view-state contract", () => {
       await act(async () => {
         hoisted.getFmToken.mockReturnValue(ownerToken);
         window.localStorage.setItem("fm_account_session_v1", ownerToken);
-        window.dispatchEvent(new StorageEvent("storage"));
-        window.dispatchEvent(new Event("fm-account-changed"));
+        window.dispatchEvent(new Event(eventName));
+        window.dispatchEvent(new Event(eventName));
       });
 
       expect(await screen.findByTestId("rich-result-report")).toHaveTextContent("riasec-snapshot-rich-report");

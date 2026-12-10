@@ -1465,9 +1465,11 @@ export default function ResultClient({
             stopWaitingForSignIn = () => {
               window.removeEventListener("storage", recheckAfterSignIn);
               window.removeEventListener("fm-account-changed", recheckAfterSignIn);
+              window.removeEventListener("focus", recheckAfterSignIn);
             };
             window.addEventListener("storage", recheckAfterSignIn);
             window.addEventListener("fm-account-changed", recheckAfterSignIn);
+            window.addEventListener("focus", recheckAfterSignIn);
             recheckAfterSignIn();
           }
 
