@@ -1,3 +1,5 @@
+import { RIASEC_DIMENSIONS } from "@/content/career94/schema";
+import { getRiasecModuleVisibility, type RiasecDeepContentSlot, type RiasecResultViewModel } from "@/lib/riasec/resultAssembler";
 import type { Locale } from "@/lib/i18n/locales";
 
 const RIASEC_DEBUG_RENDER_PATTERNS = [
@@ -131,4 +133,24 @@ export function sanitizeRiasecRenderableText(value: unknown): string {
     .replace(/\s{2,}/g, " ")
     .replace(/^[\s:;|,，、-]+|[\s:;|,，、-]+$/g, "")
     .trim();
+}
+
+
+export function riasecReadingSlotVisibility(vm: RiasecResultViewModel, slot: RiasecDeepContentSlot) {
+  // Explicit module policy overrides the visibility of a validated content slot.
+  return vm.moduleVisibilityPolicy?.modules.find(module => module.key === slot.moduleKey)?.visibility ?? slot.slotVisibility;
+}
+
+export function getRiasecReadingLayout(vm: RiasecResultViewModel, locale: Locale, dimensionSlots: readonly RiasecDeepContentSlot[]) {
+  const mapState = getRiasecModuleVisibility(vm, "six_dimension_map");
+  const usePortraitLayout = vm.formCode === "career_v1" || (vm.formCode === "riasec_60" && (
+    locale === "zh" || dimensionSlots.some(slot => Boolean(slot.content.desktop_insight_reading))
+  ));
+  const useCareerChapters = usePortraitLayout && mapState !== "hidden" && vm.formCode === "riasec_60" &&
+    vm.trustedResultCard?.qualityState === "normal" && vm.interpretationState?.readingStrength !== "retake_recommended" &&
+    RIASEC_DIMENSIONS.every(code =>
+      vm.dimensions.some(dimension => dimension.code === code && dimension.scoreAvailable) &&
+      dimensionSlots.some(slot => slot.selection?.dimensionCode === code && sanitizeRiasecRenderableText(slot.content.atlas_job_check))
+    );
+  return { mapState, usePortraitLayout, useCareerChapters };
 }

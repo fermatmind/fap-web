@@ -30,6 +30,8 @@ import {
 import {
   formatDeepContentKey,
   formatRiasecDetailValue,
+  getRiasecReadingLayout,
+  riasecReadingSlotVisibility,
   sanitizeRiasecRenderableText as clean,
 } from "./readingContent";
 import styles from "./RiasecReadingReport.module.css";
@@ -45,6 +47,7 @@ type Props = {
   displayLocale?: DisplayLocale;
   actions: ReactNode;
   reportTitle?: string;
+  publicSampleChapters?: ReactNode;
   emailRecovery?: ReactNode;
 };
 const HollandCareerChapters = lazy(() => import("./HollandCareerChapters").then(module => ({ default: module.HollandCareerChapters })));
@@ -121,6 +124,7 @@ function RiasecReadingReportBody({
   actions,
   emailRecovery,
   reportTitle,
+  publicSampleChapters,
 }: Props) {
   const zh = locale === "zh";
   const t = useReportCopy();
@@ -133,13 +137,7 @@ function RiasecReadingReportBody({
   );
   const [selectedActivities, setSelectedActivities] = useState<string[]>([]);
   const visibility = (key: string) => getRiasecModuleVisibility(vm, key);
-  const mapState = visibility("six_dimension_map");
-  // Validated slots have their own backend visibility contract. Older envelopes
-  // may omit a module entry; an explicit module policy still takes precedence.
-  const slotState = (slot: RiasecDeepContentSlot) =>
-    vm.moduleVisibilityPolicy?.modules.find(
-      (module) => module.key === slot.moduleKey,
-    )?.visibility ?? slot.slotVisibility;
+  const slotState = (slot: RiasecDeepContentSlot) => riasecReadingSlotVisibility(vm, slot);
   const slots = getRenderableRiasecDeepContentSlots(vm).filter(
     (slot) => slotState(slot) !== "hidden",
   );
@@ -221,9 +219,7 @@ function RiasecReadingReportBody({
   );
   const summary = vm.resultSummary;
   const careerAssessment = vm.formCode === "career_v1";
-  const usePortraitLayout = careerAssessment || (vm.formCode === "riasec_60" && (
-    zh || dimensionSlots.some(slot => Boolean(slot.content.desktop_insight_reading))
-  ));
+  const { mapState, usePortraitLayout, useCareerChapters } = getRiasecReadingLayout(vm, locale, dimensionSlots);
   const tieNote = summary?.tieNote || vm.interpretationState?.tieDisplay?.note;
   const activityState = visibility("activity_explorer");
   const hasActivities = activityState !== "hidden";
@@ -256,12 +252,6 @@ function RiasecReadingReportBody({
       && codes.every(code => comparisonCodes.has(code))
       && Boolean(clean(slot.content.work_division_scene) || clean(slot.content.positive_value) || clean(slot.content.real_world_cost));
   });
-  const useCareerChapters = usePortraitLayout && mapState !== "hidden" && vm.formCode === "riasec_60" &&
-    qualityState === "normal" && vm.interpretationState?.readingStrength !== "retake_recommended" &&
-    Object.keys(RIASEC_INTEREST_COLORS).every(code =>
-      vm.dimensions.some(dimension => dimension.code === code && dimension.scoreAvailable) &&
-      dimensionSlots.some(slot => slot.selection?.dimensionCode === code && clean(slot.content.atlas_job_check))
-    );
   const showWorkCombination = !useCareerChapters && usePortraitLayout && mapState !== "hidden" && workPairs.length > 0;
   const trialDimensions = comparableTie && tieDisplay.dimensions.includes(vm.primaryType)
     ? tieDisplay.dimensions
@@ -475,6 +465,7 @@ function RiasecReadingReportBody({
       <ReportHeader
         vm={vm}
         reportTitle={reportTitle}
+        publicSample={publicSampleChapters !== undefined}
         displayLocale={displayLocale}
         actions={actions}
         emailRecovery={emailRecovery}
@@ -510,11 +501,11 @@ function RiasecReadingReportBody({
             className={styles.body}
             data-testid={slots.length ? "riasec-deep-content-slots" : undefined}
           >
-            {useCareerChapters ? (
+            {useCareerChapters ? (publicSampleChapters ?? (
               <Suspense fallback={<p role="status" data-holland-chapters-loading>{t("正在加载职业探索章节…", "Loading the career exploration chapters…")}</p>}>
                 <HollandCareerChapters vm={vm} dimensionSlots={dimensionSlots} locale={displayLocale} />
               </Suspense>
-            ) : <>
+            )) : <>
               {usePortraitLayout ? dimensionChapter : null}
               {careerChapter}
             </>}
@@ -1059,7 +1050,9 @@ function ReportHeader({
   usePortraitLayout,
   workScene,
   reportTitle,
+  publicSample,
 }: Pick<Props, "actions" | "emailRecovery" | "displayLocale" | "reportTitle"> & {
+  publicSample: boolean;
   vm: RiasecResultViewModel;
   usePortraitLayout: boolean;
   workScene?: ReactNode;
@@ -1102,19 +1095,21 @@ function ReportHeader({
       data-riasec-display-copy-revision={vm.displayCopy?.revision}
       data-riasec-display-copy-source={vm.displayCopy?.approvedSourceHash}
     >
-      <div className={styles.titleRow}>
-        <div>
-          <h1>
-            {reportTitle ?? t("霍兰德职业兴趣报告", "Your Holland Career Interest Report")}
-          </h1>
+      {!publicSample ? (
+        <div className={styles.titleRow}>
+          <div>
+            <h1>
+              {reportTitle ?? t("霍兰德职业兴趣报告", "Your Holland Career Interest Report")}
+            </h1>
+          </div>
+          <div className={styles.tools}>
+            {actions}
+            {emailRecovery ? (
+              <a href="#riasec-email-recovery">{t("保存结果", "Save result")}</a>
+            ) : null}
+          </div>
         </div>
-        <div className={styles.tools}>
-          {actions}
-          {emailRecovery ? (
-            <a href="#riasec-email-recovery">{t("保存结果", "Save result")}</a>
-          ) : null}
-        </div>
-      </div>
+      ) : null}
       {heroState !== "hidden" ? (
         <SummaryContent state={heroState}>
           <div data-testid="riasec-result-summary" className={showPortrait ? styles.portraitLayout : undefined}>
