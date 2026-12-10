@@ -4,6 +4,8 @@ import path from "node:path";
 import { NextRequest } from "next/server";
 import * as testing from "next/experimental/testing/server";
 import { config, proxy as proxyHandler } from "@/proxy";
+import { CAREER_DETAIL_REQUEST_HEADER } from "@/lib/career/detailRuntime";
+import { getCareerRequestRead } from "@/lib/career/requestHandoff";
 
 const ROOT = process.cwd();
 
@@ -80,7 +82,7 @@ describe("proxy boundary contract", () => {
   it.each(["en", "zh"])("returns the authoritative held status for the %s software developers route", async (locale) => {
     const fetchMock = vi.fn(async (input: RequestInfo | URL, init?: RequestInit) => {
       expect(String(input)).toContain("/api/v0.5/career/jobs/software-developers");
-      expect(new URL(String(input)).searchParams.get("projection_contract")).toBe("career.detail.presence.v1");
+      expect(new URL(String(input)).searchParams.get("projection_contract")).toBe("career.detail.page.v1");
       expect(init?.method).toBe("GET");
       return new Response(null, { status: 404 });
     });
@@ -111,7 +113,7 @@ describe("proxy boundary contract", () => {
     expect(response.headers.get("location")).toBe(`https://example.com/${locale}/career/jobs/actors?utm=a`);
   });
 
-  it.each(["en", "zh"])("uses the small presence contract without redirecting mismatched Current identities in %s", async locale => {
+  it.each(["en", "zh"])("handles a legacy presence-shaped response without redirecting mismatched Current identities in %s", async locale => {
     vi.stubGlobal("fetch", vi.fn(async () => Response.json({bundle_version: "career.detail.presence.v1", identity: {canonical_slug: "librarians"}})));
     const mismatch = await proxyHandler(new NextRequest(`https://example.com/${locale}/career/jobs/librarians-and-media-collections-specialists`));
     expect(mismatch.headers.get("location")).toBeNull();
@@ -119,6 +121,23 @@ describe("proxy boundary contract", () => {
     const normalized = await proxyHandler(new NextRequest(`https://example.com/${locale}/career/jobs/Actors?utm=a`));
     expect(normalized.status).toBe(308);
     expect(normalized.headers.get("location")).toBe(`https://example.com/${locale}/career/jobs/actors?utm=a`);
+  });
+
+  it("hands the page read to the renderer under a new server nonce", async () => {
+    const payload = { bundle_version: "career.detail.page.v1", identity: { canonical_slug: "actors" } };
+    const fetchMock = vi.fn(async () => Response.json(payload));
+    vi.stubGlobal("fetch", fetchMock);
+
+    const response = await proxyHandler(new NextRequest("https://example.com/en/career/jobs/actors", {
+      headers: { [CAREER_DETAIL_REQUEST_HEADER]: "untrusted-value" },
+    }));
+    const id = response.headers.get(`x-middleware-request-${CAREER_DETAIL_REQUEST_HEADER}`);
+    expect(id).toBeTruthy();
+    expect(id).not.toBe("untrusted-value");
+    expect(getCareerRequestRead(id!, "en", "actors")).toEqual({ payload });
+    expect(getCareerRequestRead(id!, "zh", "actors")).toBeUndefined();
+    expect(getCareerRequestRead("untrusted-value", "en", "actors")).toBeUndefined();
+    expect(fetchMock).toHaveBeenCalledOnce();
   });
 
   it.each([410, 503])("preserves authoritative absence versus temporary probe failures (%s)", async status => {

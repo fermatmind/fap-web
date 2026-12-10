@@ -14,6 +14,7 @@ import { AnalyticsPageViewTracker } from '@/hooks/useAnalytics';
 import { adaptCareerJobBundle } from '@/lib/career/adapters/adaptCareerJobBundle';
 import type { CareerJobBundleAdapter } from '@/lib/career/adapters/types';
 import { fetchCareerJobBundle } from '@/lib/career/api/fetchCareerJobBundle';
+import { getCareerRequestRead } from '@/lib/career/requestHandoff';
 import { headers } from "next/headers";
 import { normalizeCareerPage, careerPageFaq, careerPageHasPublicBody, validateCareerPageAuthority } from '@/lib/career/careerPage';
 import { CAREER_TRACKING_EVENTS, buildCareerAttributionPayload } from '@/lib/career/attribution';
@@ -30,7 +31,12 @@ export const dynamic = "force-dynamic";
 type Params = { locale: string; slug: string };
 const loadCareerJobBundle = cache(async (locale: Locale, slug: string) => {
   const pageRequestId = (await Promise.resolve().then(headers).catch(() => null))?.get(CAREER_DETAIL_REQUEST_HEADER);
-  const payload = await fetchCareerJobBundle({
+  const prepared = pageRequestId ? getCareerRequestRead(pageRequestId, locale, slug) : undefined;
+  if (prepared && "error" in prepared) throw prepared.error;
+  if (prepared && process.env.FERMAT_CAREER_READ_TIMING === "1") {
+    console.info(JSON.stringify({ event: "career_detail_web_handoff", at: Date.now() }));
+  }
+  const payload = prepared?.payload ?? await fetchCareerJobBundle({
     locale, slug, includeSeoAuthority: true, ...(pageRequestId ? { pageRequestId } : {}),
   });
   const job = adaptCareerJobBundle({locale, requestedSlug: slug, payload});

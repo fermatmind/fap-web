@@ -2,6 +2,9 @@ import { encyclopediaEntry, jungLegacyRedirect } from "@/lib/encyclopedia/regist
 import { hasReleasedCareerInterestCode } from "@/lib/career/interestReleaseCodes";
 import { CAREER_ASSESSMENT_LANDING_PATH } from "@/lib/career/assessmentEntry";
 import { CAREER_DETAIL_REQUEST_HEADER } from "@/lib/career/detailRuntime";
+import { fetchCareerJobBundle } from "@/lib/career/api/fetchCareerJobBundle";
+import { keepCareerRequestRead } from "@/lib/career/requestHandoff";
+import { PublicReadError } from "@/lib/public-content/readError";
 import { DISC_LANDING_PATH } from "@/lib/questionnaires/discRoutes";
 import {
   fixedComparisonPath,
@@ -285,52 +288,39 @@ async function probeArticleCategoryPublicAbsence(
   }
 }
 
-async function probeCareerPublicAbsence(
+async function prepareCareerDetail(
   probe: { locale: "en" | "zh"; slug: string },
   request: NextRequest,
-): Promise<NextResponse | null> {
-  const query = new URLSearchParams({
-    locale: toApiLocale(probe.locale),
-    org_id: "0",
-    projection_contract: "career.detail.presence.v1",
-  });
-
+): Promise<NextResponse> {
+  const pageRequestId = crypto.randomUUID();
   try {
-    const response = await fetch(
-      buildApiUrl(`/v0.5/career/jobs/${encodeURIComponent(probe.slug)}?${query.toString()}`),
-      {
-        method: "GET",
-        headers: {
-          Accept: "application/json",
-          "X-FAP-Locale": toApiLocale(probe.locale),
-        },
-        cache: "no-store",
-        redirect: "manual",
-        signal: AbortSignal.timeout(PUBLIC_ABSENCE_PROBE_TIMEOUT_MS),
-      },
-    );
+    const payload = await fetchCareerJobBundle({ ...probe, pageRequestId });
+    if (!payload) return createPublicAbsenceResponse(404);
 
-    if (response.status === 404 || response.status === 410) {
-      return createPublicAbsenceResponse(response.status);
-    }
-    if (!response.ok) return null;
-
-    const payload = await response.json();
-    const canonicalSlug = payload?.identity?.canonical_slug;
-    const isCurrentIdentity = payload?.bundle_version === 'career.detail.page.v1' ||
-      payload?.bundle_version === 'career.detail.presence.v1';
-    // Current fixed identities must reach the page's request/response validator.
-    // A different Current identity is a contract failure, never an inferred alias.
+    const data = payload.data;
+    const raw = (data && typeof data === "object" && !Array.isArray(data) ? data : payload) as typeof payload;
+    const identity = raw.identity;
+    const canonicalSlug = identity && typeof identity === "object" && "canonical_slug" in identity
+      ? identity.canonical_slug
+      : null;
+    const isCurrentIdentity = raw.bundle_version === "career.detail.page.v1" ||
+      raw.bundle_version === "career.detail.presence.v1";
     if (isSafeCareerJobSlug(canonicalSlug) && canonicalSlug !== probe.slug &&
         (!isCurrentIdentity || canonicalSlug === normalizeCareerJobSlug(probe.slug))) {
       const target = request.nextUrl.clone();
       target.pathname = `/${probe.locale}/career/jobs/${canonicalSlug}`;
       return NextResponse.redirect(target, 308);
     }
-    return null;
-  } catch {
-    return null;
+    if (raw.bundle_version === "career.detail.page.v1" || Object.hasOwn(raw, "career_page")) {
+      keepCareerRequestRead(pageRequestId, { ...probe, result: { payload } });
+    }
+  } catch (error) {
+    if (error instanceof PublicReadError && error.status === 410) {
+      return createPublicAbsenceResponse(410);
+    }
+    keepCareerRequestRead(pageRequestId, { ...probe, result: { error } });
   }
+  return runProxy(request, false, pageRequestId);
 }
 
 function createMethodNotAllowedResponse(allowedMethods: readonly string[]) {
@@ -424,7 +414,7 @@ function isResultPageSnapshotPrintRequest(pathname: string, surface: string | nu
   return /^\/result\/[^/]+\/print\/?$/i.test(strippedPath);
 }
 
-function runProxy(request: NextRequest, checkPrestreamAuthority: boolean): NextResponse | Promise<NextResponse> {
+function runProxy(request: NextRequest, checkPrestreamAuthority: boolean, careerRequestId?: string): NextResponse | Promise<NextResponse> {
   const pathname = request.nextUrl.pathname;
   if (isPublicReadMethod(request.method)) {
     const legacy = jungLegacyRedirect(pathname);
@@ -615,16 +605,14 @@ function runProxy(request: NextRequest, checkPrestreamAuthority: boolean): NextR
 
     const careerProbe = resolveCareerAuthorityProbe(pathname);
     if (careerProbe) {
-      return probeCareerPublicAbsence(careerProbe, request).then(
-        (absenceResponse) => absenceResponse ?? runProxy(request, false),
-      );
+      return prepareCareerDetail(careerProbe, request);
     }
   }
 
   const requestHeaders = new Headers(request.headers);
   requestHeaders.delete(CAREER_DETAIL_REQUEST_HEADER);
   if (/^\/(?:en|zh|zh-TW)\/career\/jobs\/[^/]+\/?$/.test(pathname)) {
-    requestHeaders.set(CAREER_DETAIL_REQUEST_HEADER, crypto.randomUUID());
+    requestHeaders.set(CAREER_DETAIL_REQUEST_HEADER, careerRequestId ?? crypto.randomUUID());
   }
   const cspNonce = createCspNonce();
   requestHeaders.set("x-nonce", cspNonce);
