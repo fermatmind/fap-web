@@ -15,6 +15,11 @@ const CAREER_JOB_DETAIL_FETCH_TIMEOUT_MS = 12_000;
 export const CAREER_DETAIL_REVALIDATE_SECONDS = 300;
 export const CAREER_DETAIL_PROJECTION_CACHE_VERSION = "career.detail.page.v1";
 
+const inFlightDetails = new Map<string, {
+  requestId: string;
+  promise: Promise<CareerJobBundleResponseRaw | null>;
+}>();
+
 export function careerDetailCacheTag(locale: Locale | string, slug: string): string {
   return `career-detail:${careerDetailApiLocale(locale)}:${String(slug ?? "").trim().toLowerCase()}`;
 }
@@ -115,7 +120,35 @@ export async function fetchCareerJobBundle(
     return null;
   }
 
+  const locale = careerDetailApiLocale(input.locale);
+  const key = JSON.stringify([locale, normalizedSlug, input.includeSeoAuthority === true]);
+  const trace = process.env.FERMAT_CAREER_READ_TIMING === "1";
+  const existing = inFlightDetails.get(key);
+  if (existing) {
+    if (trace) console.info(JSON.stringify({
+      event: "career_detail_web_join", requestId: existing.requestId, at: Date.now(),
+    }));
+    return existing.promise;
+  }
+
+  const requestId = crypto.randomUUID();
+  const promise = readCareerJobBundle(input, normalizedSlug, requestId, trace);
+  inFlightDetails.set(key, { requestId, promise });
   try {
+    return await promise;
+  } finally {
+    inFlightDetails.delete(key);
+  }
+}
+
+async function readCareerJobBundle(
+  input: FetchCareerJobBundleInput,
+  normalizedSlug: string,
+  requestId: string,
+  trace: boolean,
+): Promise<CareerJobBundleResponseRaw | null> {
+  try {
+    const freshRead = { ...bundleCacheOptions() };
     const bundle = await apiClient.getPublic<CareerJobBundleResponseRaw>(
       `/v0.5/career/jobs/${encodeURIComponent(normalizedSlug)}${buildQuery(input.locale)}`,
       {
@@ -123,8 +156,21 @@ export async function fetchCareerJobBundle(
         timeoutMs: CAREER_JOB_DETAIL_FETCH_TIMEOUT_MS,
         skipAuth: true,
         includeResponseBodyInTimeout: true,
-        retryTransportOnce: true,
-        ...bundleCacheOptions(),
+        retryTransportOnce: "early-connection-reset",
+        ...freshRead,
+        headers: {
+          ...freshRead.headers,
+          "X-Request-Id": requestId,
+          ...(trace ? { "X-Fermat-Career-Timing": "1" } : {}),
+        },
+        onReadTiming: (timing) => {
+          if (!trace) return;
+          const { serverTiming, ...measurement } = timing;
+          const apiTiming = serverTiming?.match(/\bcareer_(?:php|read|encode);dur=\d+(?:\.\d+)?/g) ?? [];
+          console.info(JSON.stringify({
+            event: "career_detail_web_read", requestId, at: Date.now(), ...measurement, apiTiming,
+          }));
+        },
       }
     );
     if (!isRecord(bundle)) throw new Error("CAREER_PAGE_CONTRACT_INVALID");

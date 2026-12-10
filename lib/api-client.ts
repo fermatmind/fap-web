@@ -33,7 +33,21 @@ class ClientRequestTimeout extends ApiError {
   }
 }
 
-type PublicReadOptions = RequestOptions & { retryTransportOnce?: boolean };
+type PublicReadOptions = RequestOptions & {
+  retryTransportOnce?: boolean | "early-connection-reset";
+};
+
+type ReadTiming = {
+  attempt: number;
+  phase: "headers" | "body" | "json" | "complete";
+  elapsedMs: number;
+  headersMs: number | null;
+  bodyMs: number | null;
+  jsonMs: number | null;
+  status: number | null;
+  timedOut: boolean;
+  serverTiming: string | null;
+};
 
 function isConnectionReset(error: unknown): boolean {
   return error instanceof Error && (
@@ -51,6 +65,7 @@ type RequestOptions = RequestInit & {
   locale?: string;
   authToken?: string | null;
   skipAuth?: boolean;
+  onReadTiming?: (timing: ReadTiming) => void;
   next?: {
     revalidate?: number | false;
     tags?: string[];
@@ -98,17 +113,24 @@ function resolveRequestLocale(headers: Headers, localeHint?: string): "en" | "zh
   return "en";
 }
 
-async function request<T>(method: string, path: string, body?: Json, init: RequestOptions = {}): Promise<T> {
+async function request<T>(method: string, path: string, body?: Json, init: RequestOptions = {}, attempt = 1): Promise<T> {
   const {
     timeoutMs = DEFAULT_TIMEOUT_MS,
     includeResponseBodyInTimeout = false,
     locale,
     authToken,
     skipAuth = false,
+    onReadTiming,
     ...fetchInit
   } = init;
   const controller = new AbortController();
   let timedOut = false;
+  const started = performance.now();
+  let headersAt: number | undefined;
+  let bodyAt: number | undefined;
+  let jsonAt: number | undefined;
+  let responseStatus: number | null = null;
+  let serverTiming: string | null = null;
   const timeout = setTimeout(() => {
     timedOut = true;
     controller.abort();
@@ -122,6 +144,9 @@ async function request<T>(method: string, path: string, body?: Json, init: Reque
   let payload: unknown;
   try {
     const mergedHeaders = new Headers(fetchInit.headers ?? {});
+    if (onReadTiming && mergedHeaders.has("X-Request-Id")) {
+      mergedHeaders.set("X-Fermat-Read-Attempt", String(attempt));
+    }
     if (/^\/?(?:api\/)?v0\.3\/orders(?:[/?]|$)/.test(path)) {
       for (const [name, value] of Object.entries(careerGuestHeaders())) mergedHeaders.set(name, value);
     }
@@ -144,9 +169,19 @@ async function request<T>(method: string, path: string, body?: Json, init: Reque
       headers: mergedHeaders,
       body: body ? JSON.stringify(body) : undefined,
     });
+    headersAt = performance.now();
+    responseStatus = res.status;
+    serverTiming = onReadTiming ? res.headers.get("Server-Timing") : null;
     if (!includeResponseBodyInTimeout) clearTimeout(timeout);
     try {
-      payload = await res.json();
+      if (onReadTiming) {
+        const bytes = await res.text();
+        bodyAt = performance.now();
+        payload = JSON.parse(bytes);
+        jsonAt = performance.now();
+      } else {
+        payload = await res.json();
+      }
     } catch (error) {
       if (includeResponseBodyInTimeout && (signal?.aborted || (res.ok && (timedOut || isConnectionReset(error))))) {
         throw error;
@@ -160,6 +195,17 @@ async function request<T>(method: string, path: string, body?: Json, init: Reque
   } finally {
     clearTimeout(timeout);
     signal?.removeEventListener("abort", abort);
+    onReadTiming?.({
+      attempt,
+      phase: jsonAt !== undefined ? "complete" : bodyAt !== undefined ? "json" : headersAt !== undefined ? "body" : "headers",
+      elapsedMs: Math.round(performance.now() - started),
+      headersMs: headersAt === undefined ? null : Math.round(headersAt - started),
+      bodyMs: bodyAt === undefined || headersAt === undefined ? null : Math.round(bodyAt - headersAt),
+      jsonMs: jsonAt === undefined || bodyAt === undefined ? null : Math.round(jsonAt - bodyAt),
+      status: responseStatus,
+      timedOut,
+      serverTiming,
+    });
   }
 
   if (!res.ok) {
@@ -232,17 +278,33 @@ export const apiClient = {
   get: <T>(path: string, init?: RequestOptions) => request<T>("GET", path, undefined, init),
   getPublic: async <T>(path: string, init: PublicReadOptions = {}) => {
     const { retryTransportOnce = false, ...options } = init;
-    const read = () => request<T>("GET", path, undefined, options);
+    const started = performance.now();
+    let receivedHeaders = false;
+    const read = (attempt: number, timeoutMs = options.timeoutMs) => request<T>("GET", path, undefined, {
+      ...options,
+      timeoutMs,
+      onReadTiming: options.onReadTiming ? (timing) => {
+        receivedHeaders = timing.headersMs !== null;
+        options.onReadTiming?.(timing);
+      } : undefined,
+    }, attempt);
 
     try {
       try {
-        return await read();
+        return await read(1);
       } catch (error) {
-        if (!retryTransportOnce || options.signal?.aborted ||
-            !(error instanceof ClientRequestTimeout || isConnectionReset(error))) {
-          throw error;
+        if (retryTransportOnce && !options.signal?.aborted) {
+          const elapsedMs = performance.now() - started;
+          if (retryTransportOnce === "early-connection-reset") {
+            const remainingMs = (options.timeoutMs ?? DEFAULT_TIMEOUT_MS) - Math.ceil(elapsedMs);
+            if (!receivedHeaders && elapsedMs < 1000 && remainingMs > 0 && isConnectionReset(error)) {
+              return await read(2, remainingMs);
+            }
+          } else if (error instanceof ClientRequestTimeout || isConnectionReset(error)) {
+            return await read(2);
+          }
         }
-        return await read();
+        throw error;
       }
     } catch (error) {
       throw toPublicReadError(error);

@@ -24,6 +24,7 @@ const publicReaders = [
 afterEach(() => {
   vi.useRealTimers();
   vi.unstubAllGlobals();
+  vi.unstubAllEnvs();
   vi.restoreAllMocks();
 });
 
@@ -99,23 +100,34 @@ describe("career detail transport recovery", () => {
     });
   }
 
-  it.each(["headers", "body"] as const)("retries once when the first attempt stalls at %s", async (phase) => {
+  it.each(["headers", "body"] as const)("reports a timeout at %s without repeating the read", async (phase) => {
     vi.useFakeTimers();
+    vi.stubEnv("FERMAT_CAREER_READ_TIMING", "1");
+    const log = vi.spyOn(console, "info").mockImplementation(() => {});
     const fetcher = vi.fn<typeof fetch>()
       .mockImplementationOnce(async (_input, init) => {
         const pending = () => pendingUntilAbort(init!.signal!);
         if (phase === "headers") return pending();
         const response = jsonResponse(bundle);
-        vi.spyOn(response, "json").mockImplementation(pending);
+        vi.spyOn(response, "text").mockImplementation(pending);
         return response;
       })
       .mockResolvedValueOnce(jsonResponse(bundle));
     vi.stubGlobal("fetch", fetcher);
 
-    const verified = expect(load()).resolves.toEqual(bundle);
+    const verified = expect(load()).rejects.toMatchObject({ errorCode: "REQUEST_TIMEOUT" });
     await vi.advanceTimersByTimeAsync(12_000);
     await verified;
-    expect(fetcher).toHaveBeenCalledTimes(2);
+    expect(fetcher).toHaveBeenCalledTimes(1);
+    const request = new Headers(fetcher.mock.calls[0][1]?.headers);
+    expect(JSON.parse(String(log.mock.calls[0][0]))).toMatchObject({
+      event: "career_detail_web_read",
+      requestId: request.get("X-Request-Id"),
+      attempt: 1,
+      phase,
+      timedOut: true,
+    });
+    expect(request.get("X-Fermat-Read-Attempt")).toBe("1");
     expect(vi.getTimerCount()).toBe(0);
   });
 
@@ -130,16 +142,21 @@ describe("career detail transport recovery", () => {
     expect(fetcher).toHaveBeenCalledTimes(2);
   });
 
-  it("stops after two timed-out attempts", async () => {
-    vi.useFakeTimers();
-    const fetcher = vi.fn<typeof fetch>((_input, init) => pendingUntilAbort(init!.signal!));
+  it("shares concurrent same-locale reads without retaining a completed result", async () => {
+    let finish: (value: Response) => void = () => {};
+    const fetcher = vi.fn<typeof fetch>()
+      .mockImplementationOnce(() => new Promise(resolve => { finish = resolve; }))
+      .mockImplementation(async () => jsonResponse(bundle));
     vi.stubGlobal("fetch", fetcher);
 
-    const verified = expect(load()).rejects.toMatchObject({ errorCode: "REQUEST_TIMEOUT" });
-    await vi.advanceTimersByTimeAsync(24_000);
-    await verified;
+    const first = load();
+    const second = load();
+    await expect(fetchCareerJobBundle({ locale: "zh-TW", slug: "software-developer" })).resolves.toEqual(bundle);
     expect(fetcher).toHaveBeenCalledTimes(2);
-    expect(vi.getTimerCount()).toBe(0);
+    finish(jsonResponse(bundle));
+    await expect(Promise.all([first, second])).resolves.toEqual([bundle, bundle]);
+    await expect(load()).resolves.toEqual(bundle);
+    expect(fetcher).toHaveBeenCalledTimes(3);
   });
 
   it.each([404, 408, 429])("preserves HTTP %s with only one request", async (status) => {
