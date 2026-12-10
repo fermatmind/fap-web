@@ -561,6 +561,11 @@ const nextConfig = {
           has: [{ type: "header", key: "x-fermat-entertainment-ad", value: "enabled|preview" }],
         })),
         {
+          source: "/:locale(en|zh|zh-TW)/tests/explore/global-history-quiz/results/:portrait",
+          destination: "/:locale/ad-placement/play/global-history-quiz/results/:portrait",
+          has: [{ type: "header", key: "x-fermat-entertainment-ad", value: "enabled" }],
+        },
+        {
           source: `/:locale(en|zh|zh-TW)/tests/explore/${entertainmentPlaySlug}/:path*`,
           destination: "/:locale/tests/play/:slug/:path*",
         },

@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import { headers } from "next/headers";
 import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
-import { EntertainmentAnswerAd, EntertainmentDisplayAd } from "@/components/entertainment/EntertainmentDisplayAd";
+import { EntertainmentAnswerAd, EntertainmentDisplayAd, EntertainmentIntroAds } from "@/components/entertainment/EntertainmentDisplayAd";
 import { AD_PLACEMENT_HEADER } from "./adPlacement";
 import { GLOBAL_HISTORY_SLUG } from "./global-history/config";
 
 const answerDisplaySlot = "6369574909";
+const resultDisplaySlot = "9278857003";
 const adLabel: Record<string, string> = { en: "Advertisement", zh: "广告", "zh-TW": "廣告" };
 
 type SearchParams = Promise<Record<string, string | string[] | undefined>>;
@@ -44,10 +45,12 @@ export function createEntertainmentAdPage(options: {
     const page = take ? options.take : outcome ? options.result : stage.length === 0 ? options.intro : undefined;
     if (!page) notFound();
 
-    const inlineResultTake = take && slug !== GLOBAL_HISTORY_SLUG;
     return {
-      autoAds: !outcome && (!inlineResultTake || mode === "preview"),
-      answerSlot: inlineResultTake && mode === "enabled" ? answerDisplaySlot : undefined,
+      introAds: !outcome && !take,
+      preview: mode === "preview" && !outcome,
+      answerSlot: take && slug !== GLOBAL_HISTORY_SLUG && mode === "enabled" ? answerDisplaySlot : undefined,
+      separateTake: take && slug === GLOBAL_HISTORY_SLUG,
+      resultSlot: mode === "enabled" && (outcome ? slug === GLOBAL_HISTORY_SLUG : take && slug !== GLOBAL_HISTORY_SLUG) ? resultDisplaySlot : undefined,
       label: adLabel[locale],
       nonce: request.get("x-nonce"),
       page,
@@ -65,15 +68,20 @@ export function createEntertainmentAdPage(options: {
       const content = await selected.page.render(selected.props);
       if (selected.nonce && selected.answerSlot) {
         return (
-          <EntertainmentAnswerAd nonce={selected.nonce} slot={selected.answerSlot} label={selected.label}>
+          <EntertainmentAnswerAd nonce={selected.nonce} slot={selected.answerSlot} resultSlot={selected.resultSlot} label={selected.label}>
             {content}
           </EntertainmentAnswerAd>
         );
       }
+      if (selected.nonce && selected.introAds) {
+        return <EntertainmentIntroAds nonce={selected.nonce} label={selected.label}>{content}</EntertainmentIntroAds>;
+      }
       return (
         <>
           {content}
-          {selected.nonce && selected.autoAds &&
+          {selected.nonce && selected.resultSlot &&
+            <EntertainmentDisplayAd nonce={selected.nonce} slot={selected.resultSlot} label={selected.label} placement="result" />}
+          {selected.nonce && (selected.preview || selected.separateTake) && !selected.resultSlot &&
             <EntertainmentDisplayAd nonce={selected.nonce} label={selected.label} />}
         </>
       );

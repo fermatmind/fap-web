@@ -27,6 +27,8 @@ function request(path: string, host = "fermatmind.com", headers: Record<string, 
 describe("public entertainment AdSense routes", () => {
   it.each([
     [history, "/zh/ad-placement/play/global-history-quiz"],
+    ["/en/tests/explore/tsundere-dere-type?utm_source=campaign&utm_medium=social", "/en/ad-placement/explore/tsundere-dere-type"],
+    ["/en/tests/explore/seven-sins-virtues-test/take?start=1&utm_source=campaign", "/en/ad-placement/answer/explore/seven-sins-virtues-test/take"],
     [`${history}/take`, "/zh/ad-placement/answer/play/global-history-quiz/take"],
     ["/en/tests/play/changan-history-quiz/take?start=1", "/en/ad-placement/answer/play/changan-history-quiz/take"],
     ["/en/tests/play/friendship-quiz", "/en/ad-placement/play/friendship-quiz"],
@@ -46,8 +48,14 @@ describe("public entertainment AdSense routes", () => {
     }
   });
 
+  it.each(["en", "zh", "zh-TW"])("uses the result placement on the %s global history portrait", async locale => {
+    const result = `/${locale}/tests/explore/global-history-quiz/results/mansa-musa`;
+    const destination = new URL((await rewritten(result, await request(result)))!);
+    expect(destination.pathname).toBe(`/${locale}/ad-placement/play/global-history-quiz/results/mansa-musa`);
+  });
+
   it.each([
-    `${history}/results/mansa-musa`, `${history}/take?session=private`, "/en/tests/play/friendship-quiz/take",
+    `${history}/take?session=private`, "/en/tests/play/friendship-quiz/take",
     "/zh/tests/explore/8-values-political/take", "/en/tests/explore/political-coordinates/take", "/zh-TW/tests/disc-behavioral-style-test",
     "/zh/tests/explore/unknown-quiz", "/zh/tests/explore/gta-6-character-quiz/result/123",
     "/en/tests/explore/soldier-poet-king-quiz/take", "/zh/tests/explore/rice-purity-test", "/en/tests/explore/sbti-test/take",
@@ -77,6 +85,13 @@ describe("public entertainment AdSense routes", () => {
       expect(await rewritten(landing + suffix, await request(landing + suffix))).toBeNull();
     }
     expect((await request(placement)).status).toBe(404);
+  });
+
+  it.each(["?fc=alwaysshow&fctype=gdpr", "?utm_source=campaign&session=private"])("keeps the regular history reader for %s", async query => {
+    const path = "/zh/tests/explore/global-history-quiz/results/mansa-musa" + query;
+    const response = await request(path);
+    expect(response.headers.get(`x-middleware-request-${adHeader}`)).toBeNull();
+    expect(new URL((await rewritten(path, response))!).pathname).toBe(`${history}/results/mansa-musa`);
   });
 
   it("allows consent preview and Next navigation without treating them as ordinary query parameters", async () => {

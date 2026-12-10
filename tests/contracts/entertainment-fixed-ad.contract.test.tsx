@@ -1,7 +1,8 @@
+import Link from "next/link";
 import { render, waitFor } from "@testing-library/react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { EntertainmentAnswerAd } from "@/components/entertainment/EntertainmentDisplayAd";
+import { EntertainmentAnswerAd, EntertainmentIntroAds } from "@/components/entertainment/EntertainmentDisplayAd";
 import { createEntertainmentAdPage } from "@/lib/entertainment/adPage";
 
 const mocks = vi.hoisted(() => ({ mode: "enabled" }));
@@ -31,26 +32,48 @@ describe("entertainment AdSense rendering", () => {
       const html = await request(locale, slug);
       expect(html).toContain("adsbygoogle");
       expect(html).not.toContain("data-entertainment-ad-slot");
-      expect(await request(locale, slug, ["results", "example"])).not.toMatch(/data-ad-script|data-entertainment-ad-slot/);
+      const result = await request(locale, slug, ["results", "example"]);
+      if (slug === "global-history-quiz") {
+        expect(result).toContain('data-entertainment-ad-slot="result"');
+      } else {
+        expect(result).not.toContain("data-entertainment-ad-slot");
+      }
+      expect(result).not.toContain("adsbygoogle");
     }
   });
 
   it("unmounts the answer unit on the inline result and does not refresh it when reviewing answers", async () => {
     const renderStage = (stage: string) => (
-      <EntertainmentAnswerAd nonce="test-nonce" slot="6369574909" label="Advertisement">
+      <EntertainmentAnswerAd nonce="test-nonce" slot="6369574909" resultSlot="9278857003" label="Advertisement">
         <section data-stage={stage} />
       </EntertainmentAnswerAd>
     );
     const view = render(renderStage("welcome"));
-    const slot = () => view.container.querySelector("[data-entertainment-ad-slot]");
+    const slot = () => view.container.querySelector("[data-entertainment-ad-slot]")?.getAttribute("data-entertainment-ad-slot") ?? null;
     expect(slot()).toBeNull();
     view.rerender(renderStage("answer"));
-    await waitFor(() => expect(slot()).not.toBeNull());
-    view.rerender(renderStage("result"));
-    await waitFor(() => expect(slot()).toBeNull());
+    await waitFor(() => expect(slot()).toBe("answer"));
+    const answerContainer = view.container.querySelector("[data-entertainment-ad-slot]");
+    view.rerender(renderStage("loading"));
     view.rerender(renderStage("answer"));
+    expect(view.container.querySelector("[data-entertainment-ad-slot]")).toBe(answerContainer);
+    view.rerender(renderStage("result"));
+    await waitFor(() => expect(slot()).toBe("result"));
+    expect(view.container.querySelector("[data-stage=result]")?.parentElement?.nextElementSibling).toHaveAttribute("data-entertainment-ad-slot", "result");
+    view.rerender(renderStage("answer"));
+    await waitFor(() => expect(slot()).toBeNull());
+    view.rerender(renderStage("result"));
     expect(slot()).toBeNull();
     view.unmount();
+  });
+
+  it("excludes start links from link-triggered vignettes", () => {
+    const view = render(<EntertainmentIntroAds nonce="test-nonce" label="Advertisement">
+      <Link href="/en/tests/explore/chiikawa/take?start=1">Start</Link>
+      <Link href="/en/tests/explore/chiikawa">Related</Link>
+    </EntertainmentIntroAds>);
+    expect(view.getByRole("link", { name: "Start" })).toHaveAttribute("data-google-vignette", "false");
+    expect(view.getByRole("link", { name: "Related" })).not.toHaveAttribute("data-google-vignette");
   });
 
   it("isolates same-document answer ads and retains separate-document ads and consent preview", async () => {
@@ -60,6 +83,8 @@ describe("entertainment AdSense rendering", () => {
     expect(await request("en", "global-history-quiz", ["take"])).toContain("adsbygoogle");
     mocks.mode = "preview";
     expect(await request("en", "gta-6-character-quiz")).toContain("adsbygoogle");
-    expect(await request("en", "gta-6-character-quiz", ["results", "example"])).not.toContain("adsbygoogle");
+    const resultPreview = await request("en", "global-history-quiz", ["results", "example"]);
+    expect(resultPreview).not.toContain('data-entertainment-ad-slot="result"');
+    expect(resultPreview).not.toContain("adsbygoogle");
   });
 });

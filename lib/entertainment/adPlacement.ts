@@ -7,6 +7,11 @@ import { ANALYTICS_DISABLED_QUESTIONNAIRE_PATHS } from "@/lib/tracking/privacy";
 export const AD_PLACEMENT_SEGMENT = "/ad-placement/";
 export const AD_PLACEMENT_HEADER = "x-fermat-entertainment-ad";
 
+const campaignQueryKeys = new Set([
+  "utm_source", "utm_medium", "utm_campaign", "utm_id", "utm_content", "utm_term",
+  "utm_source_platform", "utm_creative_format", "utm_marketing_tactic",
+]);
+
 const privatePaths = new Set<string>(ANALYTICS_DISABLED_QUESTIONNAIRE_PATHS);
 const storySlugs = new Set([...legacy.map(({ slug }) => slug), "global-history-quiz", "friendship-quiz"]);
 const questionnairePaths = new Set(native
@@ -19,9 +24,10 @@ export function entertainmentAdPlacement(pathname: string, query: URLSearchParam
   const match = /^\/(?:en|zh|zh-TW)(\/tests\/(play|explore)\/([a-z0-9-]+))(\/take|\/results\/[a-z0-9-]+)?\/?$/.exec(entertainmentReaderPath(pathname));
   if (!match) return null;
   const [, testPath, collection, slug, suffix] = match;
-  // A result guide must use the regular document, even when reached from an ad-enabled page.
-  if (suffix && suffix !== "/take") return null;
   const take = suffix === "/take";
+  // The history portrait is reached on completion. Other public guides remain
+  // separate editorial documents; inline results are handled by the take UI.
+  if (suffix && !take && (slug !== "global-history-quiz" || !pathname.includes("/tests/explore/"))) return null;
   const isEntertainment = questionnairePaths.has(testPath)
     || (collection === "play" && storySlugs.has(slug))
     || testPath === "/tests/explore/gta-6-character-quiz";
@@ -30,7 +36,8 @@ export function entertainmentAdPlacement(pathname: string, query: URLSearchParam
 
   const consentPreview = query.size === 2 && query.get("fc") === "alwaysshow"
     && ["gdpr", "ccpa"].includes(query.get("fctype") ?? "");
-  const startsQuiz = take && query.size === 1 && query.get("start") === "1";
-  if (query.size > 0 && !startsQuiz && !consentPreview) return null;
+  const nonCampaign = [...query.keys()].filter(key => !campaignQueryKeys.has(key));
+  const startsQuiz = take && nonCampaign.length === 1 && query.get("start") === "1";
+  if (nonCampaign.length > 0 && !startsQuiz && (!consentPreview || (suffix && !take))) return null;
   return { take, consentPreview };
 }
