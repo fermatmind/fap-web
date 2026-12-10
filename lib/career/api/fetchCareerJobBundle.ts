@@ -1,13 +1,14 @@
 import { apiClient } from "@/lib/api-client";
 import { toApiLocale, type Locale } from "@/lib/i18n/locales";
 import type { CareerJobBundleResponseRaw, CareerJobSeoAuthorityResponseRaw } from "@/lib/career/api/types";
-import { isAuthoritativePublicAbsence } from "@/lib/public-content/readError";
+import { isAuthoritativePublicAbsence, PublicReadError } from "@/lib/public-content/readError";
 import { PUBLIC_API_CACHE_OPTIONS } from "@/lib/publicApiCache";
 
 type FetchCareerJobBundleInput = {
   locale: Locale | string;
   slug: string;
   includeSeoAuthority?: boolean;
+  pageRequestId?: string;
 };
 
 const DEFAULT_ORG_ID = "0";
@@ -19,6 +20,7 @@ const inFlightDetails = new Map<string, {
   requestId: string;
   promise: Promise<CareerJobBundleResponseRaw | null>;
 }>();
+const renderTimeouts = new Map<string, PublicReadError>();
 
 export function careerDetailCacheTag(locale: Locale | string, slug: string): string {
   return `career-detail:${careerDetailApiLocale(locale)}:${String(slug ?? "").trim().toLowerCase()}`;
@@ -122,22 +124,35 @@ export async function fetchCareerJobBundle(
 
   const locale = careerDetailApiLocale(input.locale);
   const key = JSON.stringify([locale, normalizedSlug, input.includeSeoAuthority === true]);
+  const renderKey = input.pageRequestId ? JSON.stringify([input.pageRequestId, key]) : null;
+  const rememberedTimeout = renderKey ? renderTimeouts.get(renderKey) : undefined;
+  if (rememberedTimeout) throw rememberedTimeout;
+
   const trace = process.env.FERMAT_CAREER_READ_TIMING === "1";
   const existing = inFlightDetails.get(key);
-  if (existing) {
-    if (trace) console.info(JSON.stringify({
-      event: "career_detail_web_join", requestId: existing.requestId, at: Date.now(),
-    }));
-    return existing.promise;
+  const requestId = existing?.requestId ?? crypto.randomUUID();
+  const promise = existing?.promise ?? readCareerJobBundle(input, normalizedSlug, requestId, trace);
+  if (existing && trace) {
+    console.info(JSON.stringify({ event: "career_detail_web_join", requestId, at: Date.now() }));
   }
-
-  const requestId = crypto.randomUUID();
-  const promise = readCareerJobBundle(input, normalizedSlug, requestId, trace);
-  inFlightDetails.set(key, { requestId, promise });
+  if (!existing) inFlightDetails.set(key, { requestId, promise });
   try {
     return await promise;
+  } catch (error) {
+    // Next can re-render after a rejected metadata read. Reuse only this request's timeout.
+    if (renderKey && error instanceof PublicReadError && error.kind === "timeout" && !renderTimeouts.has(renderKey)) {
+      if (renderTimeouts.size >= 1024) {
+        const oldest = renderTimeouts.keys().next().value;
+        if (oldest) renderTimeouts.delete(oldest);
+      }
+      renderTimeouts.set(renderKey, error);
+      setTimeout(() => {
+        if (renderTimeouts.get(renderKey) === error) renderTimeouts.delete(renderKey);
+      }, 15_000).unref?.();
+    }
+    throw error;
   } finally {
-    inFlightDetails.delete(key);
+    if (!existing) inFlightDetails.delete(key);
   }
 }
 

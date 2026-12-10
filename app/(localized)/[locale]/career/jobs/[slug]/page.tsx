@@ -3,7 +3,7 @@ import { fetchCareerLinkTargets } from "@/lib/career/api/fetchCareerLinkTargets"
 import type { Metadata } from 'next';
 import { cache } from "react";
 import { resolveCareerGuideMetadataTitle } from '@/lib/seo/careerGuideMetadataTitle';
-import { CAREER_RENDERER_RELEASE } from "@/lib/career/detailRuntime";
+import { CAREER_DETAIL_REQUEST_HEADER, CAREER_RENDERER_RELEASE } from "@/lib/career/detailRuntime";
 import { notFound, permanentRedirect } from 'next/navigation';
 import { CareerDisplaySurface } from '@/components/career/display/CareerDisplaySurface';
 import { careerDisplayIdentity, buildCareerPageDisplaySurface } from '@/lib/career/pageDisplay';
@@ -14,6 +14,7 @@ import { AnalyticsPageViewTracker } from '@/hooks/useAnalytics';
 import { adaptCareerJobBundle } from '@/lib/career/adapters/adaptCareerJobBundle';
 import type { CareerJobBundleAdapter } from '@/lib/career/adapters/types';
 import { fetchCareerJobBundle } from '@/lib/career/api/fetchCareerJobBundle';
+import { headers } from "next/headers";
 import { normalizeCareerPage, careerPageFaq, careerPageHasPublicBody, validateCareerPageAuthority } from '@/lib/career/careerPage';
 import { CAREER_TRACKING_EVENTS, buildCareerAttributionPayload } from '@/lib/career/attribution';
 import { buildCareerDisplayCtaHref } from '@/lib/career/displaySurface';
@@ -28,7 +29,10 @@ import { extractAttributionParamsFromRecord } from '@/lib/tracking/attribution';
 export const dynamic = "force-dynamic";
 type Params = { locale: string; slug: string };
 const loadCareerJobBundle = cache(async (locale: Locale, slug: string) => {
-  const payload = await fetchCareerJobBundle({ locale, slug, includeSeoAuthority: true });
+  const pageRequestId = (await Promise.resolve().then(headers).catch(() => null))?.get(CAREER_DETAIL_REQUEST_HEADER);
+  const payload = await fetchCareerJobBundle({
+    locale, slug, includeSeoAuthority: true, ...(pageRequestId ? { pageRequestId } : {}),
+  });
   const job = adaptCareerJobBundle({locale, requestedSlug: slug, payload});
   if (!payload) return null;
   if (!job) throw new Error('CAREER_PAGE_CONTRACT_INVALID');

@@ -1,6 +1,7 @@
 import { encyclopediaEntry, jungLegacyRedirect } from "@/lib/encyclopedia/registry";
 import { hasReleasedCareerInterestCode } from "@/lib/career/interestReleaseCodes";
 import { CAREER_ASSESSMENT_LANDING_PATH } from "@/lib/career/assessmentEntry";
+import { CAREER_DETAIL_REQUEST_HEADER } from "@/lib/career/detailRuntime";
 import { DISC_LANDING_PATH } from "@/lib/questionnaires/discRoutes";
 import {
   fixedComparisonPath,
@@ -621,6 +622,10 @@ function runProxy(request: NextRequest, checkPrestreamAuthority: boolean): NextR
   }
 
   const requestHeaders = new Headers(request.headers);
+  requestHeaders.delete(CAREER_DETAIL_REQUEST_HEADER);
+  if (/^\/(?:en|zh|zh-TW)\/career\/jobs\/[^/]+\/?$/.test(pathname)) {
+    requestHeaders.set(CAREER_DETAIL_REQUEST_HEADER, crypto.randomUUID());
+  }
   const cspNonce = createCspNonce();
   requestHeaders.set("x-nonce", cspNonce);
   applyNonceCspHeaders(requestHeaders, cspNonce);

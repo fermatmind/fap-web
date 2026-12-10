@@ -142,6 +142,25 @@ describe("career detail transport recovery", () => {
     expect(fetcher).toHaveBeenCalledTimes(2);
   });
 
+  it("reuses the timeout for a re-render of the same page request only", async () => {
+    vi.useFakeTimers();
+    const fetcher = vi.fn<typeof fetch>()
+      .mockImplementationOnce((_input, init) => pendingUntilAbort(init!.signal!))
+      .mockImplementation(async () => jsonResponse(bundle));
+    vi.stubGlobal("fetch", fetcher);
+    const loadPage = (pageRequestId: string) => fetchCareerJobBundle({
+      locale: "en", slug: "software-developer", pageRequestId,
+    });
+
+    const timeout = expect(loadPage("page-request-1")).rejects.toMatchObject({ kind: "timeout" });
+    await vi.advanceTimersByTimeAsync(12_000);
+    await timeout;
+    await expect(loadPage("page-request-1")).rejects.toMatchObject({ kind: "timeout" });
+    expect(fetcher).toHaveBeenCalledTimes(1);
+    await expect(loadPage("page-request-2")).resolves.toEqual(bundle);
+    expect(fetcher).toHaveBeenCalledTimes(2);
+  });
+
   it("shares concurrent same-locale reads without retaining a completed result", async () => {
     let finish: (value: Response) => void = () => {};
     const fetcher = vi.fn<typeof fetch>()

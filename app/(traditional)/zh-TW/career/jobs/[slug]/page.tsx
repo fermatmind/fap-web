@@ -1,5 +1,6 @@
 import { FixedComparisonPreviewEntry } from "@/components/career/FixedComparisonPreviewEntry";
 import type { Metadata } from "next";
+import { headers } from "next/headers";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { cache } from "react";
@@ -10,7 +11,7 @@ import { CareerDisplaySurface } from "@/components/career/display/CareerDisplayS
 import { fetchCareerJobBundle } from "@/lib/career/api/fetchCareerJobBundle";
 import { fetchCareerLinkTargets } from "@/lib/career/api/fetchCareerLinkTargets";
 import { careerPageHasPublicBody, normalizeCareerPage, validateCareerPageAuthority } from "@/lib/career/careerPage";
-import { CAREER_RENDERER_RELEASE } from "@/lib/career/detailRuntime";
+import { CAREER_DETAIL_REQUEST_HEADER, CAREER_RENDERER_RELEASE } from "@/lib/career/detailRuntime";
 import { buildCareerDisplayCtaHref } from "@/lib/career/displaySurface";
 import { buildCareerPageDisplaySurface, careerDisplayIdentity } from "@/lib/career/pageDisplay";
 import { isSafeCareerJobSlug } from "@/lib/career/slugSafety";
@@ -28,7 +29,8 @@ type Props = {
 
 const loadPage = cache(async (slug: string) => {
   if (!isSafeCareerJobSlug(slug)) notFound();
-  const response = await fetchCareerJobBundle({ locale: "zh-TW", slug });
+  const pageRequestId = (await Promise.resolve().then(headers).catch(() => null))?.get(CAREER_DETAIL_REQUEST_HEADER);
+  const response = await fetchCareerJobBundle({ locale: "zh-TW", slug, ...(pageRequestId ? { pageRequestId } : {}) });
   if (!response) notFound();
   const raw = typeof response.data === "object" && response.data !== null
     ? response.data as typeof response
