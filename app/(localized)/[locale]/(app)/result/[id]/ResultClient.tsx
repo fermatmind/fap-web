@@ -30,6 +30,7 @@ import { ResultSummary } from "@/components/result/ResultSummary";
 import { Alert } from "@/components/ui/alert";
 import {
   canDownloadReportPdf,
+  canEnterReportPage,
   isProjectionLocked,
   isProjectionProcessing,
   isProjectionUnavailable,
@@ -1046,6 +1047,23 @@ export default function ResultClient({
     }
   }, [anonId, attemptId, displayLocale, locale, resultAccessToken, runWithAuthRetry, usePrintAccessTokenOnly]);
 
+  const fetchResultForCurrentAttempt = useCallback(async () => {
+    const request = {
+      attemptId,
+      locale,
+      ...(usePrintAccessTokenOnly
+        ? { accessToken: resultAccessToken, skipAuth: true, includeAnonId: false }
+        : {
+            anonId,
+            ...(resultAccessToken ? { accessToken: resultAccessToken } : {}),
+          }),
+    };
+    const response = usePrintAccessTokenOnly
+      ? await fetchAttemptResult(request)
+      : await runWithAuthRetry(() => fetchAttemptResult(request));
+    return projectTraditionalResultDisplay(response, displayLocale);
+  }, [anonId, attemptId, displayLocale, locale, resultAccessToken, runWithAuthRetry, usePrintAccessTokenOnly]);
+
   const canLoadRichReport = useCallback((
     view: AttemptReportAccessView | null,
     options: { allowLockedPreview: boolean }
@@ -1166,23 +1184,6 @@ export default function ResultClient({
       retryTimer = window.setTimeout(() => {
         void load(attempt + 1);
       }, delayMs);
-    };
-
-    const fetchResultForCurrentAttempt = async () => {
-      const request = {
-        attemptId,
-        locale,
-        ...(usePrintAccessTokenOnly
-          ? { accessToken: resultAccessToken, skipAuth: true, includeAnonId: false }
-          : {
-              anonId,
-              ...(resultAccessToken ? { accessToken: resultAccessToken } : {}),
-            }),
-      };
-      const response = usePrintAccessTokenOnly
-        ? await fetchAttemptResult(request)
-        : await runWithAuthRetry(() => fetchAttemptResult(request));
-      return projectTraditionalResultDisplay(response, displayLocale);
     };
 
     const loadFallbackResult = async () => {
@@ -1518,6 +1519,7 @@ export default function ResultClient({
     dict.result.reportUnavailable,
     fetchReportAccessWithAuthMismatchRetry,
     fetchReportWithAuthMismatchRetry,
+    fetchResultForCurrentAttempt,
     initialAccessView,
     initialPrintBootstrapFailed,
     initialPrintBootstrapReady,
@@ -1547,6 +1549,74 @@ export default function ResultClient({
   const projectionUnavailable = isProjectionUnavailable(accessView);
   const projectionLocked = isProjectionLocked(accessView);
   const resolvedScaleCode = resolveScaleCodeForTelemetry(reportData, resultData);
+  const purchaseReport = reportData?.report_purchase ? reportData : resultData?.report_purchase ? resultData : null;
+  const webReport = resolvedScaleCode !== "MBTI" || isMbtiPaidCheckout(purchaseReport) ? purchaseReport : null;
+  const pendingPurchase = webReport?.report_purchase;
+  const shouldRecheckPurchase = !printMode && status === "ready"
+    && pendingPurchase?.unlocked === false && pendingPurchase.attempt_id === attemptId;
+
+  useEffect(() => {
+    if (!shouldRecheckPurchase) return;
+
+    let active = true;
+    let checking = false;
+    let checkedThisVisit = document.visibilityState === "visible" && document.hasFocus();
+    const recheckOnReturn = async () => {
+      if (!active || document.visibilityState !== "visible" || checkedThisVisit) return;
+
+      checkedThisVisit = true;
+      if (checking) return;
+
+      checking = true;
+      const accountToken = isAccountSession() ? getFmToken() : null;
+      const stillCurrent = () => active && accountToken === (isAccountSession() ? getFmToken() : null);
+      try {
+        const access = normalizeAttemptReportAccess(await fetchReportAccessWithAuthMismatchRetry(), locale);
+        if (!stillCurrent() || access?.attemptId !== attemptId || !canEnterReportPage(access)) return;
+
+        const report = await fetchReportWithAuthMismatchRetry();
+        if (!stillCurrent() || report.report_purchase?.attempt_id !== attemptId
+          || report.report_purchase.unlocked !== true || report.locked === true
+          || resolveScaleCodeForTelemetry(report, null) !== resolvedScaleCode
+          || isEnneagramPrivateResultContractInvalid(report, locale)) return;
+
+        const iqReady = isIqReportResponse(report) && !isGeneratingReportResponse(report);
+        if (!iqReady && !isEqV5ReportResponse(report) && !canRenderRichResultReport(report)
+          && !report.report?.jung && !report.report?.disc) return;
+
+        // IQ scores can render without the supplementary attempt duration.
+        const result = iqReady ? await fetchResultForCurrentAttempt().catch(() => null) : null;
+        if (!stillCurrent()) return;
+
+        setAccessView(access);
+        setReportData(report);
+        setResultData(hasReadyResultPayload(result) && isIqScaleCode(normalizeText(result.meta?.scale_code))
+          ? result : null);
+      } catch {
+        // Keep the current result available after an unsuccessful background read.
+      } finally {
+        checking = false;
+      }
+    };
+
+    const onBackground = () => { checkedThisVisit = false; };
+    const onFocus = () => { void recheckOnReturn(); };
+    const onVisibilityChange = () => {
+      if (document.visibilityState === "visible") onFocus();
+      else onBackground();
+    };
+    window.addEventListener("blur", onBackground);
+    window.addEventListener("focus", onFocus);
+    document.addEventListener("visibilitychange", onVisibilityChange);
+    return () => {
+      active = false;
+      window.removeEventListener("blur", onBackground);
+      window.removeEventListener("focus", onFocus);
+      document.removeEventListener("visibilitychange", onVisibilityChange);
+    };
+  }, [attemptId, fetchReportAccessWithAuthMismatchRetry, fetchReportWithAuthMismatchRetry,
+    fetchResultForCurrentAttempt, locale, reloadNonce, resolvedScaleCode, shouldRecheckPurchase]);
+
   const enneagramContractErrorCopy = resolveEnneagramContractErrorCopy(locale);
   const isMbtiReadyPath = mbtiAccessPath
     || Boolean(reportData?.mbti_public_projection_v1)
@@ -1956,8 +2026,6 @@ export default function ResultClient({
       />
     : null;
 
-  const purchaseReport = reportData?.report_purchase ? reportData : resultData?.report_purchase ? resultData : null;
-  const webReport = resolvedScaleCode !== "MBTI" || isMbtiPaidCheckout(purchaseReport) ? purchaseReport : null;
   const withPurchase = (children: React.ReactNode) => !printMode && webReport?.report_purchase
     ? <MainstreamPaidResult data={webReport} purchase={webReport.report_purchase} locale={displayLocale}>{children}</MainstreamPaidResult>
     : children;

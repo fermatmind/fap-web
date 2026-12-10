@@ -87,7 +87,8 @@ const hoisted = vi.hoisted(() => ({
 }));
 
 vi.mock("@/components/commerce/MainstreamPaidResult", () => ({
-  MainstreamPaidResult: () => <div data-testid="mainstream-payment-boundary">Guest checkout</div>,
+  MainstreamPaidResult: ({ children, purchase }: ChildrenProps & { purchase: { unlocked: boolean } }) =>
+    purchase.unlocked ? children : <div data-testid="mainstream-payment-boundary">Guest checkout</div>,
 }));
 
 vi.mock("next/navigation", () => ({
@@ -473,6 +474,53 @@ describe("ResultClient view-state contract", () => {
       expect(await screen.findByTestId("mainstream-payment-boundary")).toBeVisible();
       expect(hoisted.fetchAttemptResult).not.toHaveBeenCalled();
     }
+  });
+
+  it.each(["BIG5_OCEAN", "ENNEAGRAM"])("opens the paid %s report on return to the original tab", async scale => {
+    const purchase = { attempt_id: "attempt-123", unlocked: false, order_no: null, payment_state: null, offers: [] };
+    const locked = createAccessProjection({ access_state: "locked", report_purchase: purchase });
+    const unlocked = { ...purchase, unlocked: true, payment_state: "paid" };
+    hoisted.fetchAttemptReportAccess.mockResolvedValueOnce(locked)
+      .mockResolvedValueOnce(locked)
+      .mockRejectedValueOnce(new Error("Network unavailable"))
+      .mockResolvedValue(createAccessProjection({ report_purchase: unlocked }));
+    hoisted.fetchAttemptReport.mockResolvedValueOnce({
+      ok: true, attempt_id: "attempt-123", scale_code: scale, locked: true, report_purchase: purchase,
+    }).mockResolvedValueOnce({
+      ...(scale === "ENNEAGRAM" ? createEnneagramReport() : {
+        ok: true, scale_code: scale, summary: "Big Five full report",
+      }),
+      attempt_id: "attempt-123", locked: false, report_purchase: unlocked,
+    });
+    render(<ResultClient attemptId="attempt-123" rolloutEnv={{} as never} />);
+    expect(await screen.findByTestId("mainstream-payment-boundary")).toBeVisible();
+
+    const returnToTab = async () => {
+      await act(async () => {
+        fireEvent.blur(window);
+        fireEvent.focus(window);
+        fireEvent(document, new Event("visibilitychange"));
+      });
+    };
+
+    await returnToTab();
+    expect(hoisted.fetchAttemptReportAccess).toHaveBeenCalledTimes(2);
+    expect(hoisted.fetchAttemptReport).toHaveBeenCalledTimes(1);
+    expect(screen.getByTestId("mainstream-payment-boundary")).toBeVisible();
+
+    await returnToTab();
+    expect(hoisted.fetchAttemptReportAccess).toHaveBeenCalledTimes(3);
+    expect(hoisted.fetchAttemptReport).toHaveBeenCalledTimes(1);
+    expect(screen.getByTestId("mainstream-payment-boundary")).toBeVisible();
+
+    await returnToTab();
+    expect(await screen.findByTestId("rich-result-report")).toBeVisible();
+    expect(screen.queryByTestId("mainstream-payment-boundary")).not.toBeInTheDocument();
+    expect(hoisted.fetchAttemptReportAccess).toHaveBeenCalledTimes(4);
+    expect(hoisted.fetchAttemptReport).toHaveBeenCalledTimes(2);
+
+    await returnToTab();
+    expect(hoisted.fetchAttemptReportAccess).toHaveBeenCalledTimes(4);
   });
 
   it("keeps a valid finished Enneagram V2 report on the rich report path", async () => {
