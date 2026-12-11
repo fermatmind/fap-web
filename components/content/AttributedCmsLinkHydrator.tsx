@@ -3,7 +3,8 @@
 import type { ReactNode } from "react";
 import { useEffect, useRef } from "react";
 import { trackEvent } from "@/lib/analytics";
-import type { Locale } from "@/lib/i18n/locales";
+import type { DisplayLocale, Locale } from "@/lib/i18n/locales";
+import { CAREER94_TEST_SLUG, career94PublicEntryHref, trackCareer94Entry } from "@/lib/career/entryAttribution";
 import {
   appendAttributionParamsToHref,
   buildTrackingAttributionPayload,
@@ -20,15 +21,19 @@ import {
   type SeoCtaSourceRouteFamily,
 } from "@/lib/tracking/seoCtaAttribution";
 
-type AttributedCmsLinkHydratorProps = {
+type SharedProps = {
   children: ReactNode;
   className?: string;
-  locale: Locale;
   sourceRouteFamily: SeoCtaSourceRouteFamily;
   sourceSlug: string;
   sourcePath: string;
   contentId?: string | number | null;
 };
+
+type AttributedCmsLinkHydratorProps = SharedProps & (
+  | { locale: Locale; career94Only?: false }
+  | { locale: DisplayLocale; career94Only: true }
+);
 
 const FERMATMIND_ORIGIN = "https://fermatmind.com";
 const FERMATMIND_ALLOWED_HOSTS = new Set(["fermatmind.com", "www.fermatmind.com"]);
@@ -86,6 +91,7 @@ export function AttributedCmsLinkHydrator({
   sourceSlug,
   sourcePath,
   contentId,
+  career94Only,
 }: AttributedCmsLinkHydratorProps) {
   const rootRef = useRef<HTMLDivElement | null>(null);
 
@@ -96,19 +102,24 @@ export function AttributedCmsLinkHydrator({
     }
 
     const currentPath = `${window.location.pathname}${window.location.search}`;
-    const searchAttributionParams = extractAttributionParamsFromSearchParams(
-      new URLSearchParams(window.location.search)
-    );
-    const storedAttributionParams = extractAttributionParamsFromRecord(
-      readStoredTrackingAttributionPayload(currentPath)
-    );
-    const attributionParams = {
-      ...storedAttributionParams,
-      ...searchAttributionParams,
+    let genericAttribution: ReturnType<typeof extractAttributionParamsFromSearchParams> | undefined;
+    const readGenericAttribution = () => {
+      genericAttribution ??= {
+        ...extractAttributionParamsFromRecord(readStoredTrackingAttributionPayload(currentPath)),
+        ...extractAttributionParamsFromSearchParams(new URLSearchParams(window.location.search)),
+      };
+      return genericAttribution;
     };
 
     const hydrate = () => {
       for (const anchor of Array.from(root.querySelectorAll<HTMLAnchorElement>("a[href]"))) {
+        const href = anchor.getAttribute("href") ?? "";
+        const career94Href = career94PublicEntryHref(href, locale);
+        if (career94Href) {
+          if (href !== career94Href) anchor.setAttribute("href", career94Href);
+          continue;
+        }
+        if (career94Only) continue;
         const originalHref = resolveTrackableCmsHref(anchor, locale);
         if (!originalHref) {
           continue;
@@ -129,7 +140,7 @@ export function AttributedCmsLinkHydrator({
             ctaId: `cms_content_${targetTestSlug ?? "reading_link"}`,
             ...(!targetTestSlug ? { targetAction: "read_related_content" } : {}),
             targetTestSlug,
-            attributionParams,
+            attributionParams: readGenericAttribution(),
           })
         );
       }
@@ -142,9 +153,20 @@ export function AttributedCmsLinkHydrator({
       if (sourceRouteFamily !== "article_detail" || !(event.target instanceof Element)) return;
       const anchor = event.target.closest<HTMLAnchorElement>("a[href]");
       if (!anchor || !root.contains(anchor)) return;
+      const href = anchor.getAttribute("href") ?? "";
+      if (career94PublicEntryHref(href, locale)) {
+        if (!anchor.hasAttribute("data-career94-entry-link")) {
+          trackCareer94Entry(event, anchor, {
+            locale, sourceRouteFamily, sourceSlug, sourcePath, contentId, href, ctaId: `cms_content_${CAREER94_TEST_SLUG}`,
+          });
+        }
+        return;
+      }
+      if (career94Only) return;
       const safeHref = resolveTrackableCmsHref(anchor, locale);
       const targetTestSlug = safeHref ? extractTargetTestSlugFromHref(safeHref.pathname) : null;
       if (!safeHref || !targetTestSlug) return;
+      const attributionParams = readGenericAttribution();
       trackEvent("article_to_test_click", buildSeoCtaTrackingPayload({
         locale, sourceRouteFamily, sourceSlug, sourcePath: appendAttributionParamsToHref(sourcePath, attributionParams), contentId,
         href: safeHref.pathname, targetTestSlug, ctaId: `cms_content_${targetTestSlug}`,
@@ -156,7 +178,7 @@ export function AttributedCmsLinkHydrator({
       observer.disconnect();
       root.removeEventListener("click", onClick);
     };
-  }, [contentId, locale, sourcePath, sourceRouteFamily, sourceSlug]);
+  }, [career94Only, contentId, locale, sourcePath, sourceRouteFamily, sourceSlug]);
 
   return (
     <div ref={rootRef} className={className}>

@@ -1,3 +1,6 @@
+import { AttributedCmsLinkHydrator } from "@/components/content/AttributedCmsLinkHydrator";
+import { Career94EntryLink } from "@/components/cta/SeoTrackedCtaLink";
+import { career94PublicEntryHref, cleanCareer94AnchorsInSanitizedHtml } from "@/lib/career/entryAttribution";
 import { TraditionalHollandEntryLink } from "@/components/analytics/TraditionalHollandEntryLink";
 import { ArticleEditorialLayout } from "@/components/articles/ArticleEditorialLayout";
 import type { Metadata } from "next";
@@ -89,12 +92,13 @@ const markdownOptions = {
   scrollableTables: true,
   scrollableTableLabel: "可橫向捲動的表格",
   wrapPlainTextFences: true,
-  linkDestination: (href: string) => publicRiasecLandingPath(href, locale) ?? href,
+  linkDestination: (href: string) => publicRiasecLandingPath(href, locale) ?? career94PublicEntryHref(href, locale) ?? href,
 } as const;
 
 const assessmentAttributionKeys = new Set<string>([...ATTRIBUTION_QUERY_KEYS, ...SEO_CTA_CONTEXT_QUERY_KEYS]);
 
 function relatedAssessmentHref(href: string): string | null {
+  if (career94PublicEntryHref(href, locale)) return href;
   const match = /^\/(en|zh|zh-TW)\/tests\/([a-z0-9]+(?:-[a-z0-9]+)*)(\?[^#]+)?$/u.exec(href);
   if (!match) return null;
 
@@ -133,6 +137,14 @@ export default async function TraditionalArticlePage({ params }: RouteProps) {
   const standaloneFaq = preparedHtml ? faqItems : excludeFaqCopiesInMarkdown(faqItems, article.contentMd, {
     locale: "zh", matchLeadingAnswerParagraphs: true,
   });
+  const sourcePath = `/${locale}/articles/${slug}`;
+  const bodySource = preparedHtml?.html ?? article.contentMd;
+  const career94InBody = bodySource.includes(CAREER_ASSESSMENT_LANDING_PATH)
+    || /\/career\/assessment(?=[?#"'\s)]|$)/u.test(bodySource);
+  const body = preparedHtml
+    ? <div dangerouslySetInnerHTML={{ __html: career94InBody ? cleanCareer94AnchorsInSanitizedHtml(preparedHtml.html, locale) : preparedHtml.html }}
+        className="fm-article-body-flow" />
+    : renderSimpleMarkdown(article.contentMd, options);
   const assessmentLinks = (article.landingSurface?.ctaBundle ?? []).flatMap((item) => {
     const href = item.kind === "start_test" ? relatedAssessmentHref(item.href) : null;
     return href ? [{ ...item, href }] : [];
@@ -157,9 +169,12 @@ export default async function TraditionalArticlePage({ params }: RouteProps) {
       </>}>
       <ArticleFragmentNavigation className="w-full min-w-0 [&_h2]:scroll-mt-24 [&_h3]:scroll-mt-24 [&_h4]:scroll-mt-24">
         <article data-testid="article-detail-content" className="fm-article-prose">
-          {preparedHtml
-            ? <div dangerouslySetInnerHTML={{ __html: preparedHtml.html }} className="fm-article-body-flow" />
-            : renderSimpleMarkdown(article.contentMd, options)}
+          {career94InBody ? (
+            <AttributedCmsLinkHydrator career94Only className="contents" locale={locale} sourceRouteFamily="article_detail"
+              sourcePath={sourcePath} sourceSlug={slug} contentId={article.id}>
+              {body}
+            </AttributedCmsLinkHydrator>
+          ) : body}
           {article.bodyVisual?.imageUrl ? (
             <ArticleResponsiveImage
               src={article.bodyVisual.imageUrl}
@@ -175,12 +190,16 @@ export default async function TraditionalArticlePage({ params }: RouteProps) {
       {assessmentLinks.length > 0 ? (
         <nav aria-label="相關測驗" className="flex flex-wrap gap-4">
           {assessmentLinks.map((item) => {
-            const [pathname, query] = item.href.split("?", 2);
             const className = "min-h-11 py-2 font-medium underline";
+            if (career94PublicEntryHref(item.href, locale)) {
+              return <Career94EntryLink key={item.key} href={item.href} className={className} locale={locale}
+                sourceRouteFamily="article_detail" sourceSlug={slug} sourcePath={sourcePath}
+                contentId={article.id} ctaId={item.key} translationGroupId={article.translationGroupId}>{item.label}</Career94EntryLink>;
+            }
+            const [pathname, query] = item.href.split("?", 2);
             if (pathname !== TRADITIONAL_HOLLAND_LANDING) {
               return <Link key={item.key} href={item.href} className={className}>{item.label}</Link>;
             }
-            const sourcePath = `/${locale}/articles/${slug}`;
             const entryParams = new URLSearchParams(query);
             const tracking = buildSeoCtaTrackingPayload({
               locale: "zh",
