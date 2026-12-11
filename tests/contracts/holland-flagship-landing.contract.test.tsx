@@ -43,6 +43,23 @@ describe("Holland 60 flagship", () => {
     expect(container.querySelectorAll("#holland-role-stories [data-holland-role-person]")).toHaveLength(8);
     expect(container.querySelectorAll("#faq-riasec-code [data-holland-code-example]")).toHaveLength(3);
     expect(container.querySelectorAll("#holland-comparison table")).toHaveLength(3);
+    const scrollRegions = within(container).getAllByRole("region").filter(region => region.hasAttribute("aria-describedby"));
+    expect(scrollRegions.map(region => region.getAttribute("aria-labelledby"))).toEqual([
+      "holland-timeline-caption", "holland-science-table-caption", "holland-scoring-table-caption",
+      "holland-decision-caption", "holland-analyst-table-caption", "holland-design-table-caption",
+      "holland-tool-table-caption", "holland-advising-heading",
+    ]);
+    for (const region of scrollRegions) {
+      expect(region).toHaveAttribute("tabindex", "0");
+      expect(region).toHaveAccessibleName();
+      expect(region).toHaveAccessibleDescription();
+    }
+    const scrollTables = scrollRegions.flatMap(region => Array.from(region.querySelectorAll("table")));
+    expect(scrollTables).toHaveLength(5);
+    for (const table of scrollTables) {
+      expect(table.caption?.id).toBe(table.parentElement?.getAttribute("aria-labelledby"));
+      expect(table.querySelector("th[scope='col']")).not.toBeNull();
+    }
     expect(container.querySelector("#holland-evidence #holland-advising")).not.toBeNull();
     expect(container.querySelector("#holland-careers #holland-advising")).toBeNull();
     expect(container.querySelector("#holland-faq #holland-start")).not.toBeNull();
@@ -51,6 +68,10 @@ describe("Holland 60 flagship", () => {
     expect(items.map(item => item.open)).toEqual([true, true, true, false, false]);
     expect(items.map(item => ({ question: item.querySelector("summary")!.textContent, answer: item.querySelector("p")!.textContent })))
       .toEqual(hollandEditorialFaq(locale));
+    if (locale === "zh-TW") {
+      expect(items[0].querySelector("summary")?.textContent)
+        .toBe("Holland 六型人格測驗（霍蘭德職業興趣測驗）在測什麼？");
+    }
     expect(container.querySelectorAll("[data-holland-scoring] tbody tr")).toHaveLength(4);
     expect(container.querySelectorAll("#holland-history [data-holland-history-scope] article")).toHaveLength(2);
     expect(container.querySelector('#holland-history [data-holland-history-scope] a[href="#holland-method"]')).not.toBeNull();
