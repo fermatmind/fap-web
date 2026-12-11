@@ -1,7 +1,6 @@
 import { cleanup, render, within } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
 import { HollandLanding } from "@/components/tests/HollandLanding";
-import { canShowAssessmentSlotGaps } from "@/lib/tests/assessmentSlotReview";
 import { hollandEditorialFaq, hollandEditorialSlots } from "@/lib/tests/hollandFlagshipEditorial";
 
 afterEach(cleanup);
@@ -9,7 +8,7 @@ afterEach(cleanup);
 describe("Holland 60 flagship", () => {
   it.each(["zh", "zh-TW", "en"] as const)("serves the same thirteen-section landing for %s", (locale) => {
     const href = `/${locale}/tests/holland-career-interest-test-riasec/take?form=riasec_60&utm_source=contract`;
-    const { container } = render(<HollandLanding locale={locale} showSlotGaps start={{ href, testId: "entry", eventProperties: { form_code: "riasec_60" } }} />);
+    const { container } = render(<HollandLanding locale={locale} start={{ href, testId: "entry", eventProperties: { form_code: "riasec_60" } }} />);
     const hero = container.querySelector("header")!;
     expect(within(hero).getAllByRole("heading", { level: 1 })).toHaveLength(1);
     expect(within(hero).getByTestId("entry")).toHaveAttribute("href", href);
@@ -35,6 +34,12 @@ describe("Holland 60 flagship", () => {
     expect([...container.querySelectorAll("[data-assessment-slot]")].map(el => el.getAttribute("data-assessment-slot")))
       .toEqual(hollandEditorialSlots(locale).map(slot => slot.number));
     expect(container.querySelectorAll("[data-assessment-placeholder]")).toHaveLength(0);
+    for (const [year, doi] of [["1959", "10.1037/h0040767"], ["1996", "10.1037/0022-0167.43.3.310"]]) {
+      const reference = container.querySelector(`#holland-reference-${year}`);
+      expect(reference).toHaveTextContent(doi);
+      expect(reference?.querySelector("a")).toBeNull();
+      expect(container.querySelector(`a[href="#holland-reference-${year}"]`)).not.toBeNull();
+    }
     expect(container.querySelectorAll("#holland-role-stories [data-holland-role-person]")).toHaveLength(8);
     expect(container.querySelectorAll("#faq-riasec-code [data-holland-code-example]")).toHaveLength(3);
     expect(container.querySelectorAll("#holland-comparison table")).toHaveLength(3);
@@ -61,13 +66,4 @@ describe("Holland 60 flagship", () => {
     expect(container.querySelectorAll("[data-assessment-slot-nav] a")).toHaveLength(13);
     expect(container.querySelector('a[href="#holland-role-stories"]')).not.toBeNull();
   });
-});
-it("requires the explicit review switch and loopback runtime and request", () => {
-  const env: NodeJS.ProcessEnv = { NODE_ENV: "test", FM_ASSESSMENT_SLOT_REVIEW: "1", HOSTNAME: "127.0.0.1", NEXT_PUBLIC_API_URL: "http://127.0.0.1:4322" };
-  expect(canShowAssessmentSlotGaps(env, "127.0.0.1:4321")).toBe(true);
-  expect(canShowAssessmentSlotGaps(env, "fermatmind.com")).toBe(false);
-  expect(canShowAssessmentSlotGaps({ ...env, FM_ASSESSMENT_SLOT_REVIEW: undefined }, "127.0.0.1:4321")).toBe(false);
-  expect(canShowAssessmentSlotGaps({ ...env, HOSTNAME: "0.0.0.0" }, "127.0.0.1:4321")).toBe(false);
-  expect(canShowAssessmentSlotGaps({ ...env, NEXT_PUBLIC_API_URL: "https://api.fermatmind.com" }, "127.0.0.1:4321")).toBe(false);
-  expect(canShowAssessmentSlotGaps({ ...env, VERCEL_ENV: "production" }, "127.0.0.1:4321")).toBe(false);
 });
