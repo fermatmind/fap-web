@@ -1,3 +1,6 @@
+import { registeredReleasePath, isProtectedReleasePath } from "@/lib/contentRelease/registeredReleasePaths";
+import { careerDetailCacheTag } from "@/lib/career/api/fetchCareerJobBundle";
+import { normalizeDisplayLocale, type DisplayLocale } from "@/lib/i18n/locales";
 import { supportDetailPath } from "@/lib/support/publicPaths";
 import { revalidatePath, revalidateTag } from "next/cache";
 import { NextRequest, NextResponse } from "next/server";
@@ -47,7 +50,7 @@ const PERSONALITY_CONTENT_TYPES = new Set([
   "mbti64_personality_profile_variant",
   "mbti64_personality_profile_comparison",
 ]);
-const CAREER_JOB_CONTENT_TYPES = new Set(["career_job", "career_job_detail"]);
+const CAREER_JOB_CONTENT_TYPES = new Set(["job", "career_job", "career_job_detail"]);
 const ENNEAGRAM_PUBLIC_REVALIDATION_PATHS = new Set(
   ENNEAGRAM_PUBLIC_ROUTE_ENTRIES.flatMap((entry) => [
     buildEnneagramPublicContentPath("en", entry),
@@ -55,8 +58,17 @@ const ENNEAGRAM_PUBLIC_REVALIDATION_PATHS = new Set(
   ])
 );
 
-function normalizeLocaleToSegment(locale: string | null | undefined): "en" | "zh" {
-  return String(locale ?? "").toLowerCase().startsWith("zh") ? "zh" : "en";
+const RELEASE_LOCALES = {
+  en: { segment: "en", tag: "en" },
+  zh: { segment: "zh", tag: "zh-CN" },
+  "zh-TW": { segment: "zh-TW", tag: "zh-TW" },
+} as const;
+const EXPLICIT_LOCALE_PREFIX = /^\/(en|zh|zh-TW)(?=\/|$)/;
+
+function releaseLocale(locale: string | null | undefined) {
+  const segment = normalizeDisplayLocale(locale)
+    ?? (String(locale ?? "").toLowerCase().startsWith("zh") ? "zh" : "en");
+  return RELEASE_LOCALES[segment];
 }
 
 function configuredPublicOrigins(requestOrigin: string): Set<string> {
@@ -86,6 +98,8 @@ function normalizePath(path: string, requestOrigin: string): string | null {
 
   if (/^https?:\/\//i.test(normalized)) {
     try {
+      const rawPath = normalized.replace(/^https?:\/\/[^/?#]*/i, "").split(/[?#]/, 1)[0];
+      if (rejectionReasonForEncoding(rawPath)) return null;
       const url = new URL(normalized);
       if (!configuredPublicOrigins(requestOrigin).has(url.origin)) {
         return null;
@@ -102,18 +116,14 @@ function normalizePath(path: string, requestOrigin: string): string | null {
 
 const TRADITIONAL_CMS_CACHE_PATHS = new Set(["/zh-TW/about", "/zh-TW/brand", "/zh-TW/charter", "/zh-TW/careers", "/zh-TW/privacy", "/zh-TW/terms", "/zh-TW/method-boundaries", "/zh-TW/science", "/zh-TW/support/contact", "/zh-TW/foundation", "/zh-TW/policies", "/zh-TW/support/faq", "/zh-TW/support/about", "/zh-TW/support/team", "/zh-TW/support/used-and-mentioned", "/zh-TW/support/for-business-and-research", "/zh-TW/common-misconceptions", "/zh-TW/data-privacy", "/zh-TW/support/data-deletion", "/zh-TW/support/payment-refund", "/zh-TW/support/privacy-data", "/zh-TW/support/result-recovery", "/zh-TW/support/unlock-failure", "/zh-TW/item-design-notes", "/zh-TW/reliability-validity", "/zh-TW/personality/big-five/methodology", "/zh-TW/personality/big-five/source-review-policy"]);
 
-function localizedPath(sourcePath: string, locale: "en" | "zh"): string {
+function localizedPath(sourcePath: string, locale: DisplayLocale): string {
   const path = supportDetailPath(sourcePath);
-  if (TRADITIONAL_CMS_CACHE_PATHS.has(path)) return path;
   if (path === "/") {
-    return locale === "zh" ? "/" : "/en";
+    return locale === "zh" ? "/" : `/${locale}`;
   }
 
   if (
-    path === "/en" ||
-    path === "/zh" ||
-    path.startsWith("/en/") ||
-    path.startsWith("/zh/") ||
+    EXPLICIT_LOCALE_PREFIX.test(path) ||
     path === "/sitemap.xml" ||
     path === "/llms.txt" ||
     path === "/llms-full.txt" ||
@@ -140,7 +150,7 @@ function normalizeSlug(slug: string | null | undefined): string | null {
 
 function isAllowedPublicPath(path: string): boolean {
   if (TRADITIONAL_CMS_CACHE_PATHS.has(path)) return true;
-  if (path === "/" || path === "/zh" || path === "/en") {
+  if (path === "/" || EXPLICIT_LOCALE_PREFIX.exec(path)?.[0] === path) {
     return true;
   }
 
@@ -154,10 +164,10 @@ function isAllowedPublicPath(path: string): boolean {
 
   const publicPatterns = [
     /^\/articles(?:\/[a-z0-9][a-z0-9-]*)?$/,
-    /^\/(?:zh|en)\/articles(?:\/[a-z0-9][a-z0-9-]*)?$/,
+    /^\/(?:zh|en|zh-TW)\/articles(?:\/[a-z0-9][a-z0-9-]*)?$/,
     /^\/(?:zh|en)\/topics\/[a-z0-9][a-z0-9-]*$/,
-    /^\/(?:zh|en)\/career\/guides\/[a-z0-9][a-z0-9-]*$/,
-    /^\/(?:zh|en)\/career\/jobs\/[a-z0-9][a-z0-9-]*$/,
+    /^\/(?:zh|en|zh-TW)\/career\/guides(?:\/[a-z0-9][a-z0-9-]*)?$/,
+    /^\/(?:zh|en|zh-TW)\/career\/jobs\/[a-z0-9][a-z0-9-]*$/,
     /^\/(?:zh|en)\/tests\/[a-z0-9][a-z0-9-]*$/,
     /^\/(?:zh|en)\/personality(?:\/[a-z0-9][a-z0-9-]*)?$/,
     /^\/(?:zh|en)\/personality\/big-five\/[a-z0-9][a-z0-9-]*$/,
@@ -166,9 +176,19 @@ function isAllowedPublicPath(path: string): boolean {
     /^\/(?:zh|en)\/help\/[a-z0-9][a-z0-9-]*$/,
     /^\/(?:zh|en)\/support(?:\/[a-z0-9][a-z0-9-]*)?$/,
     /^\/support(?:\/[a-z0-9][a-z0-9-]*)?$/,
+    /^\/zh-TW\/support$/,
   ];
 
-  return publicPatterns.some((pattern) => pattern.test(path));
+  return publicPatterns.some((pattern) => pattern.test(path)) || registeredReleasePath(path) !== null;
+}
+
+function rejectionReasonForEncoding(path: string): string | null {
+  try {
+    const decoded = decodeURIComponent(path);
+    return decoded.includes("..") || decoded.includes("\\") ? "path_traversal" : null;
+  } catch {
+    return "malformed_path";
+  }
 }
 
 function rejectionReason(path: string | null): string | null {
@@ -176,20 +196,9 @@ function rejectionReason(path: string | null): string | null {
     return "malformed_path";
   }
 
-  let decoded: string;
-  try {
-    decoded = decodeURIComponent(path);
-  } catch {
-    return "malformed_path";
-  }
-
-  if (!path.startsWith("/") || path.startsWith("//")) {
-    return "malformed_path";
-  }
-
-  if (decoded.includes("..") || decoded.includes("\\")) {
-    return "path_traversal";
-  }
+  if (!path.startsWith("/") || path.startsWith("//")) return "malformed_path";
+  const encodingIssue = rejectionReasonForEncoding(path);
+  if (encodingIssue) return encodingIssue;
 
   if (
     path.startsWith("/api/") ||
@@ -200,13 +209,13 @@ function rejectionReason(path: string | null): string | null {
     path.startsWith("/payment/") ||
     path.startsWith("/pay/") ||
     path.startsWith("/share/") ||
-    /^\/(?:zh|en)\/tests\/[^/]+\/take(?:\/|$)/.test(path) ||
-    /^\/tests\/[^/]+\/take(?:\/|$)/.test(path)
+    /^\/(?:(?:zh|en|zh-TW)\/)?(?:api|ops|result|results|orders|payment|pay|share)(?:\/|$)/.test(path) ||
+    /^\/(?:(?:zh|en|zh-TW)\/)?tests\/(?:[^/]+\/){1,2}(?:take|results?)(?:\/|$)/.test(path)
   ) {
     return "private_or_api_path";
   }
 
-  if (!isAllowedPublicPath(path)) {
+  if (isProtectedReleasePath(path) || !isAllowedPublicPath(path)) {
     return "not_allowlisted";
   }
 
@@ -214,7 +223,7 @@ function rejectionReason(path: string | null): string | null {
 }
 
 export function collectPathDecisions(payload: ContentReleasePayload, requestOrigin = "https://fermatmind.com") {
-  const locale = normalizeLocaleToSegment(payload.content?.locale);
+  const { segment: locale } = releaseLocale(payload.content?.locale);
   const directPaths = [...(payload.cache_signal?.paths ?? []), ...(payload.cache_signal?.urls ?? [])]
     .map((path) => normalizePath(path, requestOrigin));
 
@@ -226,12 +235,18 @@ export function collectPathDecisions(payload: ContentReleasePayload, requestOrig
   const articleDetailOnly = type === "article" && payload.content?.path_scope === ARTICLE_DETAIL_ONLY_SCOPE;
 
   if (type === "article" && !articleDetailOnly) {
-    localized.push("/zh/articles", "/en/articles");
+    // During the Web-first rollout the previous API still expects its
+    // explicit Simplified path plan verbatim, but already expects TW tags.
+    const legacyTaiwanPlan = locale === "zh-TW" && slug
+      && localized.includes("/zh") && localized.includes("/zh/articles")
+      && localized.includes(`/zh/articles/${slug}`)
+      && !localized.includes(`/zh-TW/articles/${slug}`);
+    const indexes = locale === "zh-TW" && !legacyTaiwanPlan
+      ? ["/zh-TW/articles"]
+      : ["/zh/articles", "/en/articles"];
 
-    if (slug) {
-      localized.push(`/zh/articles/${slug}`, `/en/articles/${slug}`);
-    }
-
+    localized.push(...indexes);
+    if (slug) localized.push(...indexes.map((index) => `${index}/${slug}`));
     localized.push("/llms.txt", "/llms-full.txt");
   } else if (type === "support_article" || type === "interpretation_guide") {
     localized.push(localizedPath("/support", locale));
@@ -280,9 +295,10 @@ export function collectPathDecisions(payload: ContentReleasePayload, requestOrig
       continue;
     }
 
-    if (!seen.has(rawPath)) {
-      accepted.push(rawPath);
-      seen.add(rawPath);
+    const target = registeredReleasePath(rawPath) ?? rawPath;
+    if (!seen.has(target)) {
+      accepted.push(target);
+      seen.add(target);
     }
   }
 
@@ -311,7 +327,7 @@ function validateArticleDetailOnlyScope(
 
   const slug = normalizeSlug(payload.content.slug);
   const rawLocale = String(payload.content.locale ?? "").trim();
-  if (!slug || !["en", "zh-CN"].includes(rawLocale)) {
+  if (!slug || !Object.values(RELEASE_LOCALES).some(({ tag }) => tag === rawLocale)) {
     return "article_detail_only_identity_invalid";
   }
 
@@ -325,7 +341,7 @@ function validateArticleDetailOnlyScope(
     ...(payload.cache_signal?.paths ?? []),
     ...(payload.cache_signal?.urls ?? []),
   ];
-  const expectedPath = `/${normalizeLocaleToSegment(rawLocale)}/articles/${slug}`;
+  const expectedPath = `/${releaseLocale(rawLocale).segment}/articles/${slug}`;
   const normalizedRequestedPath = requestedPaths.length === 1
     ? normalizePath(requestedPaths[0], requestOrigin)
     : null;
@@ -431,10 +447,10 @@ export async function POST(request: NextRequest) {
 
   const contentType = String(payload?.content?.type ?? "").trim();
   const contentSlug = normalizeSlug(payload?.content?.slug);
-  const contentLocale = normalizeLocaleToSegment(payload?.content?.locale) === "zh" ? "zh-CN" : "en";
+  const { tag: contentLocale } = releaseLocale(payload?.content?.locale);
   const invalidatedTags: string[] = [];
   if (CAREER_JOB_CONTENT_TYPES.has(contentType) && contentSlug) {
-    const tag = `career-detail:${contentLocale}:${contentSlug}`;
+    const tag = careerDetailCacheTag(contentLocale, contentSlug);
     revalidateTag(tag, { expire: 0 });
     invalidatedTags.push(tag);
   }
