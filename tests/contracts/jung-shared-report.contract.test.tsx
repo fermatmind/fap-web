@@ -54,6 +54,25 @@ const purchase: RiasecPurchase = {
 };
 
 describe("shared Chinese Jung report and fixed public sample", () => {
+  it("localizes the Traditional Chinese public sample in the server response", async () => {
+    const sample = rootFor(
+      renderToStaticMarkup(
+        await CanonicalSamplePage({
+          params: Promise.resolve({ locale: "zh-TW", test: "archetypes" }),
+        }),
+      ),
+    );
+
+    expect(sample.querySelector("h1")?.textContent).toBe("榮格十二原型測評報告");
+    expect(sample.querySelector("#jung-scores")?.textContent).toBe("本次維度分佈");
+    expect(Array.from(sample.querySelectorAll("h2"), (node) => node.textContent))
+      .toContain("主導與輔助原型");
+    expect(sample.querySelectorAll("meter")).toHaveLength(12);
+    expect(sample.querySelector('meter[aria-label="探索者"]')).not.toBeNull();
+    expect(sample.querySelector('meter[aria-label="統治者"]')).not.toBeNull();
+    expect(sample.textContent).not.toContain("荣格十二原型测评报告");
+  });
+
   it("renders identical report chapters from the same assets in real and sample modes", async () => {
     const sample = rootFor(
       renderToStaticMarkup(
