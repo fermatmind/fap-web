@@ -9,6 +9,7 @@ import {
   type ModularComparisonSpec,
   type ModularPluginFlags,
 } from "@/lib/career/modularComparison";
+import { publicRiasecLandingPath } from "@/lib/tracking/seoCtaAttribution";
 import styles from "./ModularCareerComparison.module.css";
 
 type ModularCareerComparisonProps = {
@@ -1543,7 +1544,7 @@ export function ModularCareerComparison({
                 return (
                   <Link
                     key={card.id}
-                    href={card.href}
+                    href={publicRiasecLandingPath(card.href, locale) ?? card.href}
                     className={`${styles.printKeep} group flex flex-col justify-between gap-3 rounded-2xl border border-[var(--mc-border)] bg-[var(--mc-card)] p-4 transition hover:border-[var(--mc-role-a)]`}
                   >
                     <div className="space-y-2">

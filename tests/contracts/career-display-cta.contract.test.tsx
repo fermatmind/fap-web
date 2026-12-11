@@ -1,5 +1,6 @@
 import { fireEvent, render, screen } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
+import { CareerJobAssessmentLink } from "@/components/career/CareerJobAssessmentLink";
 import { CareerDisplaySurface } from "@/components/career/display/CareerDisplaySurface";
 import {
   CAREER_DISPLAY_RIASEC_TEST_SLUG,
@@ -12,6 +13,8 @@ import {
   buildSelectedCareerDisplaySurfaceFixture,
 } from "@/tests/contracts/careerDisplaySurface.fixture";
 
+import { setAnalyticsConsent } from "@/lib/consent/store";
+import { rememberTraditionalHollandEntry, traditionalHollandEntryParams, TRADITIONAL_HOLLAND_LANDING } from "@/lib/riasec/entryAttribution";
 import { trackEvent } from "@/lib/analytics";
 
 vi.mock("@/lib/analytics", async (importOriginal) => ({
@@ -54,6 +57,56 @@ describe("career display CTA contract", () => {
     expect(cta?.getAttribute("href")).toContain(`/tests/${CAREER_DISPLAY_RIASEC_TEST_SLUG}`);
     expect(cta.getAttribute("href")).toBe(`/en/tests/${CAREER_DISPLAY_RIASEC_TEST_SLUG}`);
     expect(cta?.getAttribute("data-test-slug")).toBe(CAREER_DISPLAY_RIASEC_TEST_SLUG);
+  });
+
+  it("keeps the Traditional Chinese href canonical and forwards the same career click fields", () => {
+    const landingPath = "/zh-TW/career/jobs/accountants-and-auditors";
+    const href = buildCareerDisplayCtaHref({
+      locale: "zh",
+      landingPath,
+      subjectSlug: "accountants-and-auditors",
+      attributionParams: { utm_source: "newsletter", gclid: "test-click-id" },
+    }).replace(/^\/zh\//u, "/zh-TW/");
+    render(<CareerJobAssessmentLink href={href}>開始霍蘭德測驗</CareerJobAssessmentLink>);
+    const link = screen.getByRole<HTMLAnchorElement>("link", { name: "開始霍蘭德測驗" });
+    expect(link.getAttribute("href")).toBe(`/zh-TW/tests/${CAREER_DISPLAY_RIASEC_TEST_SLUG}`);
+    expect(readClickPayload(link)).toEqual({
+      ...buildCareerDisplayCtaAttribution({ locale: "zh", landingPath, subjectSlug: "accountants-and-auditors" }),
+      test_slug: CAREER_DISPLAY_RIASEC_TEST_SLUG,
+      utm_source: "newsletter",
+      gclid: "test-click-id",
+    });
+  });
+
+  it("carries bounded Traditional attribution into the same-tab take flow only with consent", () => {
+    const path = `${TRADITIONAL_HOLLAND_LANDING}/take`;
+    const query = new URLSearchParams({
+      entry_surface: "career_job_detail", source_page_type: "career_job_detail",
+      target_action: "start_riasec_test", landing_path: "/zh-TW/career/jobs/accountants-and-auditors",
+      utm_source: "newsletter", email: "private@example.com",
+    });
+    const take = new URLSearchParams({ form: "riasec_60" });
+    try {
+      setAnalyticsConsent("denied");
+      rememberTraditionalHollandEntry(query.toString());
+      setAnalyticsConsent("granted");
+      expect(traditionalHollandEntryParams(path, take)).toBe(take);
+      rememberTraditionalHollandEntry(query.toString());
+      const result = traditionalHollandEntryParams(path, take);
+      expect(result.get("entry_surface")).toBe("career_job_detail");
+      expect(result.get("landing_path")).toBe("/zh-TW/career/jobs/accountants-and-auditors");
+      expect(result.get("utm_source")).toBe("newsletter");
+      expect(result.get("form")).toBe("riasec_60");
+      expect(result.has("email")).toBe(false);
+      const explicit = new URLSearchParams({ entry_surface: "article_detail_seo_cta" });
+      expect(traditionalHollandEntryParams(path, explicit)).toBe(explicit);
+      expect(traditionalHollandEntryParams(path.replace("/zh-TW/", "/zh/"), take)).toBe(take);
+      setAnalyticsConsent("denied");
+      expect(traditionalHollandEntryParams(path, take)).toBe(take);
+    } finally {
+      window.sessionStorage.clear();
+      window.localStorage.clear();
+    }
   });
 
   it("uses existing career job detail attribution values", () => {

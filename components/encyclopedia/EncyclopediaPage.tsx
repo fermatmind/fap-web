@@ -76,6 +76,30 @@ function Table({ table, locale, mobileColumns }: { table: SeedPage["tables"][num
   );
 }
 
+function RiasecQuickCards({ table, locale }: { table: SeedPage["tables"][number]; locale: EncyclopediaLocale }) {
+  const [, , exampleLabel, neighborsLabel, oppositeLabel] = table.columns;
+  return <>
+    <h2 className="text-2xl font-bold text-slate-950">{table.caption}</h2>
+    {table.note && <p className="text-sm leading-6 text-slate-700">{table.note}</p>}
+    <ul className="grid gap-3 sm:grid-cols-2">
+      {table.rows.map(([name, interest, example, neighbors, opposite]) => {
+        const destination = table.destinations?.[name];
+        return <li key={name} className="space-y-2 rounded-2xl border border-slate-200 bg-white p-4">
+          <h3 className="font-bold text-sky-900">{destination
+            ? <a className="inline-flex min-h-11 items-center underline underline-offset-4" href={`/${locale}${destination}`}>{name}</a>
+            : name}</h3>
+          <p className="text-sm leading-6">{interest}</p>
+          <p className="text-sm leading-6"><strong>{exampleLabel}</strong> · {example}</p>
+          <dl className="flex flex-wrap gap-x-4 text-xs text-slate-600">
+            <div className="flex gap-1"><dt>{neighborsLabel}</dt><dd>{neighbors}</dd></div>
+            <div className="flex gap-1"><dt>{oppositeLabel}</dt><dd>{opposite}</dd></div>
+          </dl>
+        </li>;
+      })}
+    </ul>
+  </>;
+}
+
 function referenceLinks(seed: Seed, locale: EncyclopediaLocale) {
   const labels = text[locale];
   const prefix = "/" + locale;
@@ -83,7 +107,13 @@ function referenceLinks(seed: Seed, locale: EncyclopediaLocale) {
   const holland = link("/tests/holland-career-interest-test-riasec", labels.holland);
   const career = link("/tests/career-planning-and-work-style-test", labels.careerTest);
   const worksheet = link("/career/interest-worksheet", labels.worksheet);
-  if (seed.id === "riasec-overview") return [holland, link("/career/interests/sia", "SIA"), worksheet];
+  if (seed.id === "riasec-overview") {
+    const guide = locale === "en"
+      ? link("/articles/what-is-riasec-holland-code-career-interest-test", "How to read your Holland Code and close scores")
+      : link("/articles/riasec-holland-career-interest-test-explained", locale === "zh-TW"
+        ? "讀懂三字何倫碼與近分結果" : "读懂三字霍兰德代码与近分结果");
+    return [holland, guide, link("/career/interests/sia", "SIA"), worksheet];
+  }
   if (seed.family === "riasec" && /^[riaec]$/.test(seed.id)) {
     const next = { r: "I", i: "A", a: "S", e: "C", c: "R" } as const;
     const axis = next[seed.id as keyof typeof next];
@@ -212,7 +242,9 @@ export function EncyclopediaPage({ locale: language, suffix, beforeFaq, asset }:
         </header>
         <div className="space-y-7">
           <section id="evidence" className="scroll-mt-20 space-y-4">
-            {page.tables.map(table => <Table key={table.caption} table={table} locale={locale} mobileColumns={mobileColumns} />)}
+            {page.tables.map((table, index) => seed.id === "riasec-overview" && index === 0
+              ? <RiasecQuickCards key={table.caption} table={table} locale={locale} />
+              : <Table key={table.caption} table={table} locale={locale} mobileColumns={mobileColumns} />)}
           </section>
           {page.blocks.map(block => (
             <section key={block.id} id={block.id} data-citeable-block={block.id} className="rounded-2xl border border-slate-200 bg-white p-5">

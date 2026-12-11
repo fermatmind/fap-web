@@ -15,6 +15,7 @@ import { isAttemptBoundIqAsset } from "@/lib/iq/imageAsset";
 import { AdaptiveOptionGroup } from "@/components/quiz/immersive/AdaptiveOptionGroup";
 import { ImmersiveTakeLayout } from "@/components/quiz/immersive/ImmersiveTakeLayout";
 import { SubmitPhaseOverlay } from "@/components/quiz/immersive/SubmitPhaseOverlay";
+import { traditionalHollandEntryParams } from "@/lib/riasec/entryAttribution";
 import { V2LikertScale } from "@/components/quiz/immersive/V2LikertScale";
 import {
   useAutoAdvanceFlow,
@@ -40,7 +41,7 @@ import { ApiError } from "@/lib/api-client";
 import { trackEvent, trackObservableFunnelEvent } from "@/lib/analytics";
 import { getDictSync } from "@/lib/i18n/getDict";
 import { getLocaleFromPathname, localizedPath } from "@/lib/i18n/locales";
-import { assessmentChineseCopy, assessmentDisplayLocale, assessmentDisplayPath, projectTraditionalQuestionDisplay } from "@/lib/tests/traditionalAssessmentDisplay";
+import { assessmentChineseCopy, assessmentDisplayLocale, assessmentDisplayPath, loadTraditionalAssessmentText, projectTraditionalQuestionDisplay } from "@/lib/tests/traditionalAssessmentDisplay";
 import { getAssessmentTakeUi } from "@/lib/quiz/assessmentTakeUi";
 import { isMbtiScaleCode } from "@/lib/mbti/forms";
 import { classifyApiError } from "@/lib/observability/httpError";
@@ -466,9 +467,25 @@ function QuizTakeInner({
   const dict = getDictSync(displayLocale);
   const hollandInline = Boolean(inlineContinueHref && isRiasecScaleCode(scaleCode) && formCode === DEFAULT_RIASEC_FORM_CODE);
   const { attribution, compareIntent, entryContext, trackingAttribution } = useMemo(
-    () => readTakeFlowAttribution(hollandInline ? new URLSearchParams(inlineContinueHref?.split("?")[1]) : searchParams, scaleCode),
-    [hollandInline, inlineContinueHref, scaleCode, searchParams]
+    () => {
+      const params = hollandInline ? new URLSearchParams(inlineContinueHref?.split("?")[1]) : searchParams;
+      return readTakeFlowAttribution(traditionalHollandEntryParams(pathname, params), scaleCode);
+    },
+    [hollandInline, inlineContinueHref, pathname, scaleCode, searchParams]
   );
+  const traditionalHollandTake = !hollandInline && displayLocale === "zh-TW" && isRiasecScaleCode(scaleCode);
+  const [takeErrorTranslator, setTakeErrorTranslator] = useState<((text: string) => string) | null>(null);
+  useEffect(() => {
+    if (!traditionalHollandTake) return;
+    let active = true;
+    void loadTraditionalAssessmentText().then(translate => {
+      if (active) setTakeErrorTranslator(() => translate);
+    }).catch(() => {});
+    return () => { active = false; };
+  }, [traditionalHollandTake]);
+  const localizeTakeError = (message: string) => traditionalHollandTake
+    ? takeErrorTranslator?.(message) ?? "目前無法繼續作答，請稍後再試。"
+    : message;
   const forceNewAttemptRequested = !hollandInline && searchParams.get("force_new_attempt") === "1";
   const editorialTake = inlineEditorial || (
     isIqScaleCode(scaleCode) && searchParams.get("skin") === "iq-an"
@@ -1696,7 +1713,7 @@ function QuizTakeInner({
             <div className="h-3 w-24 animate-pulse rounded-full bg-[var(--fm-surface-muted)]" />
             <div className="h-7 w-2/3 animate-pulse rounded-full bg-[var(--fm-surface-muted)]" />
             <p className="m-0 text-sm leading-6 text-[var(--fm-text-muted)]">
-              {resolveTakeLoadingCopy(locale, isIqScale)}
+              {traditionalHollandTake ? "正在載入題目…" : resolveTakeLoadingCopy(locale, isIqScale)}
             </p>
           </div>
           <div className="aspect-square w-full animate-pulse rounded-xl border border-[var(--fm-border)] bg-[var(--fm-surface-muted)]" />
@@ -1723,9 +1740,9 @@ function QuizTakeInner({
         >
           <div className="space-y-2">
             <h2 className="m-0 text-lg font-semibold text-[var(--fm-text)]">
-              {resolveStatusTitle(locale, "error")}
+              {traditionalHollandTake ? "暫時無法繼續" : resolveStatusTitle(locale, "error")}
             </h2>
-            <p className="m-0 text-sm leading-6 text-rose-700">{loadError}</p>
+            <p className="m-0 text-sm leading-6 text-rose-700">{localizeTakeError(loadError)}</p>
           </div>
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
             <Button
@@ -1734,7 +1751,9 @@ function QuizTakeInner({
               disabled={Boolean(retryAfterSeconds && retryAfterSeconds > 0)}
               onClick={() => window.location.reload()}
             >
-              {resolveRetryButtonLabel(locale, retryAfterSeconds)}
+              {traditionalHollandTake
+                ? (retryAfterSeconds && retryAfterSeconds > 0 ? `請等待 ${retryAfterSeconds} 秒` : "重試")
+                : resolveRetryButtonLabel(locale, retryAfterSeconds)}
             </Button>
           </div>
         </div>
@@ -1747,7 +1766,8 @@ function QuizTakeInner({
       <QuizShell>
         <StaleDraftResetPrompt
           locale={locale}
-          message={staleDraftError}
+          traditional={traditionalHollandTake}
+          message={localizeTakeError(staleDraftError)}
           onReset={() => {
             cancelPendingSubmitSideEffects();
             autoRecoveryAttemptedRef.current = false;
@@ -1769,10 +1789,10 @@ function QuizTakeInner({
           data-testid="iq-take-empty-state"
         >
           <h2 className="m-0 text-lg font-semibold text-[var(--fm-text)]">
-            {resolveStatusTitle(locale, "empty")}
+            {traditionalHollandTake ? "暫無內容" : resolveStatusTitle(locale, "empty")}
           </h2>
           <p className="m-0 text-sm leading-6 text-[var(--fm-text-muted)]">
-            {resolveTakeEmptyCopy(locale, isIqScale)}
+            {traditionalHollandTake ? "目前沒有可用的題目。" : resolveTakeEmptyCopy(locale, isIqScale)}
           </p>
         </div>
       </QuizShell>
