@@ -1510,6 +1510,7 @@ body:has(.page[data-holland-flagship]) :global([data-site-footer] > .fm-footer-c
     max-width: 100%;
     overflow-x: auto;
     overscroll-behavior-inline: contain;
+    scroll-padding-inline: .72rem;
   }
   .mobileScroll:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
   .page .mobileScrollHint {
