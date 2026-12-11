@@ -1,4 +1,4 @@
-import type { Locale } from "@/lib/i18n/locales";
+import type { DisplayLocale, Locale } from "@/lib/i18n/locales";
 import { SCALE_CANONICAL_SLUG_MAP } from "@/lib/assessmentSlugMap";
 import {
   appendAttributionParamsToHref,
@@ -283,11 +283,17 @@ export function extractPublicTestDetailPathFromHref(
   return /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug ?? "") ? `/${segments.join("/")}` : null;
 }
 
-export function publicRiasecLandingPath(href: string, locale: Locale): string | null {
-  const pathname = extractPublicTestDetailPathFromHref(href.split(/[?#]/, 1)[0], locale);
-  if (pathname !== `/${locale}/tests/${SCALE_CANONICAL_SLUG_MAP.RIASEC}`) return null;
-  const fragment = href.indexOf("#");
-  return fragment < 0 ? pathname : `${pathname}${href.slice(fragment)}`;
+export function publicRiasecLandingPath(href: string, locale: DisplayLocale): string | null {
+  if (/[\s\u0000-\u001f]/u.test(href)) return null;
+  try {
+    const url = new URL(href, "https://fermatmind.com");
+    const path = `/tests/${SCALE_CANONICAL_SLUG_MAP.RIASEC}`;
+    if (url.protocol !== "https:" || !["fermatmind.com", "www.fermatmind.com"].includes(url.hostname)
+      || url.port || url.username || url.password || url.pathname.replace(/^\/(?:en|zh(?:-TW)?)(?=\/)/u, "") !== path) return null;
+    return `/${locale}${path}${url.hash}`;
+  } catch {
+    return null;
+  }
 }
 
 export function extractSeoCtaContextParamsFromRecord(

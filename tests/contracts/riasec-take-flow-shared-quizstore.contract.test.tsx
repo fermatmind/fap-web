@@ -4,6 +4,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import QuizTakeClient from "@/app/(localized)/[locale]/tests/[slug]/take/QuizTakeClient";
 import { ApiError } from "@/lib/api-client";
 import { createQuizStore } from "@/lib/quiz/store";
+import { rememberTraditionalHollandEntry } from "@/lib/riasec/entryAttribution";
 import { setAnalyticsConsent } from "@/lib/consent/store";
 import { buildCareerDisplayCtaHref } from "@/lib/career/displaySurface";
 import { appendAttributionParamsToHref, extractAttributionParamsFromSearchParams } from "@/lib/tracking/attribution";
@@ -43,8 +44,8 @@ vi.mock("@/components/quiz/QuizShell", () => ({
 }));
 
 vi.mock("@/components/quiz/QuizTakeHeaderV2", () => ({
-  QuizTakeHeaderV2: ({ brand, answered, total }: { brand: string; answered: number; total: number }) => (
-    <div data-testid="quiz-header" data-answered={answered} data-total={total}>
+  QuizTakeHeaderV2: ({ brand, answered, total, progressText }: { brand: string; answered: number; total: number; progressText: string }) => (
+    <div data-testid="quiz-header" data-answered={answered} data-total={total} data-progress-text={progressText}>
       {brand}
     </div>
   ),
@@ -160,37 +161,6 @@ vi.mock("@/lib/api/v0_3", async () => {
 vi.mock("@/lib/analytics", () => ({
   trackEvent: hoisted.trackEvent,
   trackObservableFunnelEvent: hoisted.trackObservableFunnelEvent,
-}));
-
-vi.mock("@/lib/i18n/getDict", () => ({
-  getDictSync: () => ({
-    header: {
-      brand: "FAP",
-      completedPrefix: "累计测试人数：",
-      completedSuffix: "",
-    },
-    common: {
-      minutes_unit: "分钟",
-    },
-    quiz: {
-      estimatedTimeLabel: "预计用时",
-      answerTip: "选择最符合你的选项。",
-      milestoneHints: [],
-      immersive: {
-        backToDetails: "返回详情",
-        previous: "上一题",
-        submitRetry: "重试提交",
-        noOptions: "暂无选项",
-        submitPhases: ["保存中", "分析中", "生成中"],
-      },
-      iq: {
-        pickPrompt: "请选择",
-        submit: "提交",
-        next: "下一题",
-        selectHint: "请选择一项",
-      },
-    },
-  }),
 }));
 
 vi.mock("@/lib/observability/httpError", () => ({
@@ -331,6 +301,41 @@ describe("RIASEC shared QuizStore take flow contract", () => {
     expect(hoisted.startAttempt).toHaveBeenCalledWith(expect.objectContaining({ scaleCode, formCode, locale: locale === "zh" ? "zh-CN" : "en" }));
     expect(hoisted.submitAttempt).toHaveBeenCalledTimes(1);
     expect(hoisted.fetchAttemptSubmission).toHaveBeenCalledWith(expect.objectContaining({ attemptId: "matrix-original" }));
+  });
+
+  it("renders Traditional Holland take controls and passes the clean-link attribution to start and submit", async () => {
+    const landingPath = "/zh-TW/career/jobs/accountants-and-auditors";
+    hoisted.pathname = "/zh-TW/tests/holland-career-interest-test-riasec/take";
+    hoisted.search = "form=riasec_60";
+    setAnalyticsConsent("granted");
+    rememberTraditionalHollandEntry(new URLSearchParams({
+      landing_path: landingPath, utm_source: "newsletter", entry_surface: "career_job_detail",
+      target_action: "start_riasec_test", source_page_type: "career_job_detail",
+    }).toString());
+    hoisted.startAttempt.mockResolvedValue({ ok: true, attempt_id: "traditional-attempt", scale_code: "RIASEC", form_code: "riasec_60" });
+    try {
+      renderClient("riasec_60");
+      expect(screen.getByRole("status")).toHaveTextContent("正在載入題目");
+      expect(await screen.findByText("RIASEC 第 1 題")).toBeInTheDocument();
+      expect(screen.getByTestId("quiz-header")).toHaveTextContent("霍蘭德職業興趣測驗（免費 60 題）");
+      expect(screen.getByTestId("quiz-header")).toHaveAttribute("data-progress-text", "第 1 題 / 共 2 題");
+      expect(screen.getByRole("button", { name: "上一題" })).toBeDisabled();
+      expect(screen.getByText("沒有對錯答案，請選擇最符合你的選項。")).toBeInTheDocument();
+      await answerCurrent("riasec-q1");
+      await answerCurrent("riasec-q2");
+      await waitFor(() => expect(hoisted.routerPush).toHaveBeenCalled());
+      const context = { entry_surface: "career_job_detail", source_page_type: "career_job_detail", target_action: "start_riasec_test", landing_path: landingPath };
+      expect(hoisted.startAttempt).toHaveBeenCalledWith(expect.objectContaining({
+        formCode: "riasec_60", locale: "zh-CN", meta: expect.objectContaining(context),
+      }));
+      for (const eventName of ["start_attempt", "submit_attempt"]) {
+        expect(hoisted.trackObservableFunnelEvent).toHaveBeenCalledWith(eventName, expect.objectContaining({
+          ...context, utm_source: "newsletter", form_code: "riasec_60",
+        }));
+      }
+    } finally {
+      window.sessionStorage.clear();
+    }
   });
 
   it("loads and submits RIASEC through shared QuizStore without losing riasec_140", async () => {

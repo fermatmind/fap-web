@@ -158,10 +158,10 @@ describe("editorial article CMS contract", () => {
     const nav = html.match(/<nav aria-label="相關測驗".*?<\/nav>/u)?.[0];
     expect(nav).toContain(`href="/zh-TW/tests/${testSlug}"`);
     expect(nav).not.toContain('href="/zh/');
-    expect(html).toMatch(/href="\/zh\/tests\/holland-career-interest-test-riasec"[^>]*><span>原文連結<\/span>/u);
+    expect(html).toMatch(/href="\/zh-TW\/tests\/holland-career-interest-test-riasec"[^>]*><span>原文連結<\/span>/u);
   });
 
-  it("uses the canonical locale target for a legacy slug and preserves attribution and source fallback", async () => {
+  it("renders a clean Traditional Holland CTA for the legacy slug and preserves other assessment fallbacks", async () => {
     const fallback = "/en/tests/eq-sjt-scenario-emotional-judgment-test?utm_source=article";
     const html = await renderTraditionalAssessmentLinks("traditional-assessment-fallback", [
       { key: "alias", href: "/en/tests/riasec-test?utm_source=article&entry_surface=article_detail", label: "霍蘭德測驗" },
@@ -169,7 +169,8 @@ describe("editorial article CMS contract", () => {
       { key: "existing", href: "/zh-TW/tests/big-five-personality-test-ocean-model", label: "大五人格測驗" },
     ]);
     const nav = html.match(/<nav aria-label="相關測驗".*?<\/nav>/u)?.[0];
-    expect(nav).toContain('href="/zh-TW/tests/holland-career-interest-test-riasec?utm_source=article&amp;entry_surface=article_detail"');
+    expect(nav).toContain('href="/zh-TW/tests/holland-career-interest-test-riasec"');
+    expect(nav).not.toContain("entry_surface=");
     expect(nav).not.toContain("/tests/riasec-test");
     expect(nav).toContain(`href="${fallback}"`);
     expect(nav).toContain('href="/zh-TW/tests/big-five-personality-test-ocean-model"');

@@ -1,3 +1,4 @@
+import { TraditionalHollandEntryLink } from "@/components/analytics/TraditionalHollandEntryLink";
 import { ArticleEditorialLayout } from "@/components/articles/ArticleEditorialLayout";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -19,8 +20,9 @@ import { hasTraditionalAssessmentSearchPath } from "@/lib/i18n/traditionalRoutes
 import { DISC_LANDING_PATH } from "@/lib/questionnaires/discRoutes";
 import { JUNG_TEST_PATH, jungAssessmentForSlug } from "@/lib/tests/freeAssessmentLanding";
 import { isPublicTestEntryVisible } from "@/lib/tests/publicTestEntryVisibility";
-import { ATTRIBUTION_QUERY_KEYS } from "@/lib/tracking/attribution";
-import { SEO_CTA_CONTEXT_QUERY_KEYS } from "@/lib/tracking/seoCtaAttribution";
+import { TRADITIONAL_HOLLAND_LANDING } from "@/lib/riasec/entryAttribution";
+import { ATTRIBUTION_QUERY_KEYS, extractAttributionParamsFromSearchParams } from "@/lib/tracking/attribution";
+import { buildSeoCtaTrackingPayload, publicRiasecLandingPath, SEO_CTA_CONTEXT_QUERY_KEYS } from "@/lib/tracking/seoCtaAttribution";
 import { buildFAQPageJsonLd } from "@/lib/seo/generateSchema";
 import { canonicalUrl, isConfiguredStagingSiteUrl } from "@/lib/site";
 import { resolveArticleHreflangGate, resolveArticleSchemaGate } from "@/lib/seo/articlePersonalityAuthority";
@@ -87,6 +89,7 @@ const markdownOptions = {
   scrollableTables: true,
   scrollableTableLabel: "可橫向捲動的表格",
   wrapPlainTextFences: true,
+  linkDestination: (href: string) => publicRiasecLandingPath(href, locale) ?? href,
 } as const;
 
 const assessmentAttributionKeys = new Set<string>([...ATTRIBUTION_QUERY_KEYS, ...SEO_CTA_CONTEXT_QUERY_KEYS]);
@@ -124,7 +127,7 @@ export default async function TraditionalArticlePage({ params }: RouteProps) {
   const fragments = authority?.structuredDataFragments;
   const editorial = !article.contentHtml.trim() ? getArticleEditorialFeatures(article.contentMd) : { enabled: false, sources: false };
   const options = { ...markdownOptions, editorial: editorial.enabled ? { locale, slug, part: "body" } as const : undefined, highlightEditorialConclusions: true, articleTableLocale: locale } as const;
-  const preparedHtml = article.contentHtml.trim() ? prepareArticleHtml(article.contentHtml) : null;
+  const preparedHtml = article.contentHtml.trim() ? prepareArticleHtml(article.contentHtml, locale) : null;
   const headings = preparedHtml?.headings ?? getSimpleMarkdownHeadings(article.contentMd, options);
   const faqItems = article.answerSurface?.faqBlocks ?? [];
   const standaloneFaq = preparedHtml ? faqItems : excludeFaqCopiesInMarkdown(faqItems, article.contentMd, {
@@ -171,9 +174,32 @@ export default async function TraditionalArticlePage({ params }: RouteProps) {
       </ArticleFragmentNavigation>
       {assessmentLinks.length > 0 ? (
         <nav aria-label="相關測驗" className="flex flex-wrap gap-4">
-          {assessmentLinks.map((item) => (
-            <Link key={item.key} href={item.href} className="min-h-11 py-2 font-medium underline">{item.label}</Link>
-          ))}
+          {assessmentLinks.map((item) => {
+            const [pathname, query] = item.href.split("?", 2);
+            const className = "min-h-11 py-2 font-medium underline";
+            if (pathname !== TRADITIONAL_HOLLAND_LANDING) {
+              return <Link key={item.key} href={item.href} className={className}>{item.label}</Link>;
+            }
+            const sourcePath = `/${locale}/articles/${slug}`;
+            const entryParams = new URLSearchParams(query);
+            const tracking = buildSeoCtaTrackingPayload({
+              locale: "zh",
+              sourceRouteFamily: "article_detail",
+              sourceSlug: slug,
+              sourcePath,
+              contentId: article.id,
+              href: pathname,
+              ctaId: item.key,
+              targetTestSlug: "holland-career-interest-test-riasec",
+              attributionPayload: extractAttributionParamsFromSearchParams(entryParams),
+            });
+            if (query) {
+              entryParams.set("landing_path", entryParams.get("landing_path") || sourcePath);
+            }
+            return <TraditionalHollandEntryLink key={item.key} href={pathname} className={className}
+              eventName="article_to_test_click" eventProperties={{ ...tracking, destination_path: pathname }}
+              entryQuery={query ? entryParams.toString() : ""}>{item.label}</TraditionalHollandEntryLink>;
+          })}
         </nav>
       ) : null}
       {standaloneFaq.length > 0 ? (

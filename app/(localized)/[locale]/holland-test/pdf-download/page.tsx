@@ -16,9 +16,9 @@ import { traditionalSearchMetadata } from "@/lib/seo/traditionalSearchMetadata";
 
 type Props = { params: Promise<{ locale: string }> };
 const META = {
-  "zh-TW": { title: "霍蘭德職業興趣測驗 PDF：結果解讀與職涯探索工作表", description: "免費下載費馬 RIASEC 結果解讀與職涯探索工作表 PDF。預覽六維興趣記錄、三字代碼與探索步驟。" },
-  zh: { title: "霍兰德职业兴趣测试 PDF：结果解读与探索工作表", description: "免费下载费马 RIASEC 结果解读与职业探索工作表 PDF，在线预览六维兴趣记录、三字代码阅读与职业探索步骤。本资源不是量表题本或个人测试报告。" },
-  en: { title: "Holland Code Test PDF: Results & Career Exploration Worksheet", description: "Preview and download a free RIASEC results and career exploration worksheet. Record your interests and plan next steps. Not a test questionnaire or personal report." },
+  "zh-TW": { title: "霍蘭德 RIASEC 職涯探索工作表（可列印 PDF）", description: "下載兩頁可列印的 RIASEC 職涯探索工作表，記下興趣、工作試做與下一步。紙本不計分，測驗請使用線上 60 題版。" },
+  zh: { title: "霍兰德 RIASEC 职业探索工作表（可打印 PDF）", description: "免费下载费马 RIASEC 结果解读与职业探索工作表 PDF，在线预览六维兴趣记录、三字代码阅读与职业探索步骤。本资源不是量表题本或个人测试报告。" },
+  en: { title: "Printable RIASEC Worksheet PDF | Holland Code Career Exploration", description: "Preview and download a free RIASEC results and career exploration worksheet. Record your interests and plan next steps. Not a test questionnaire or personal report." },
 };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -57,17 +57,21 @@ export default async function HollandPdfPage({ params }: Props) {
       <Breadcrumb items={breadcrumbs.map((item, index) => ({ label: item.name, href: index < breadcrumbs.length - 1 ? item.path : undefined }))} />
       <header className="mx-auto max-w-4xl space-y-4">
         <h1 className="m-0 text-3xl font-semibold tracking-tight md:text-4xl">{META[locale].title}</h1>
-        <p className="m-0 leading-7 text-slate-600">{copy.intro}</p>
+        <p className="m-0 leading-7 text-slate-600">{text(
+          "用这份可打印的工作表记录兴趣、试做过的工作任务和下一步计划。工作表没有测试题，也不计分。想测出六维兴趣和三字代码，请做下方的在线 60 题测试。",
+          "Use this printable RIASEC worksheet to record your interests, the work tasks you try, and what to explore next. It contains no test questions or scoring. To get your six interest scores and three-letter Holland Code, take the 60-question online assessment below.",
+          "用這份可列印的工作表記下興趣、試做過的工作任務和下一步計畫。工作表沒有測驗題，也不計分。想測出六項興趣分數和三字何倫碼，請做下方的線上 60 題測驗。",
+        )}</p>
         <div className="flex flex-wrap gap-3">
-          <a href="#my-worksheet" className={buttonVariants({ variant: "default" })}>
+          <Link href={path("/tests/holland-career-interest-test-riasec")} className={buttonVariants({ variant: "default" })}>
+            {text("在线做霍兰德职业兴趣测试（60 题）", "Take the 60-question online Holland Code test", "線上做霍蘭德職業興趣測驗（60 題）")}
+          </Link>
+          <a href="#my-worksheet" className={buttonVariants({ variant: "outline" })}>
             {text("在线填写我的探索记录", "Fill in my exploration record", "線上填寫我的探索記錄")}
           </a>
           <a href={`/resources/riasec/fermatmind-career-exploration-${locale}.pdf`} download className={buttonVariants({ variant: "outline" })} data-testid="riasec-pdf-download">
             {text("下载空白 PDF 工作表（2 页）", "Download the blank PDF worksheet (2 pages)", "下載空白 PDF 工作表（2 頁）")}
           </a>
-          <Link href={path("/tests/holland-career-interest-test-riasec")} className={buttonVariants({ variant: "outline" })}>
-            {text("霍兰德职业兴趣测试免费版（60 题）", "Take the online Holland Code interest test", "霍蘭德職業興趣測驗免費版（60 題）")}
-          </Link>
         </div>
       </header>
       {locale !== "en" ? <p className="mx-auto max-w-4xl text-sm leading-7 text-slate-600">{traditional ? "還沒有自己的六維結果？上方可免費完成 60 題測驗。已有結果可直接使用下方記錄和合成範例，無須重新測驗。" : "还没有自己的六维结果？上方可免费完成 60 题测试。已有结果可直接使用下方记录和合成示例，不必为了查看工作表重新测试。"}</p> : null}

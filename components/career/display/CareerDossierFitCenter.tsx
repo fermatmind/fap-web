@@ -101,6 +101,9 @@ function AssessmentGlyph({ id }: { id: AssessmentId }) {
 function attributedRiasecHref(href: string, primaryCtaHref: string): string {
   const published = new URL(href, "https://fermatmind.com");
   const primary = new URL(primaryCtaHref, "https://fermatmind.com");
+  if (published.origin !== primary.origin ||
+      published.pathname.replace(/^\/(?:en|zh(?:-TW)?)\//u, "/") !== primary.pathname.replace(/^\/(?:en|zh(?:-TW)?)\//u, "/")) return href;
+  published.pathname = primary.pathname;
   primary.searchParams.forEach((value, key) => published.searchParams.set(key, value));
   return `${published.pathname}${published.search}${published.hash}`;
 }

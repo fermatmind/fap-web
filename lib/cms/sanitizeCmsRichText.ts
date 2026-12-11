@@ -1,7 +1,7 @@
 import { migratePersonalityCareerHref } from "@/lib/mbti/personalityCareerHref";
 import { publicRiasecLandingPath } from "@/lib/tracking/seoCtaAttribution";
 import { labelInternalHref, splitInternalLinkText, type InternalLinkLabelMap } from "@/lib/content/internalLinkText";
-import { localizedPath, type Locale } from "@/lib/i18n/locales";
+import { localizedPath, type DisplayLocale } from "@/lib/i18n/locales";
 
 const ALLOWED_TAGS = new Set([
   "a",
@@ -97,7 +97,7 @@ export type CmsHtmlSanitizeOptions = {
   allowImages?: boolean;
   minimumHeadingLevel?: 1 | 2 | 3 | 4 | 5 | 6;
   internalLinkLabels?: InternalLinkLabelMap;
-  locale?: Locale;
+  locale?: DisplayLocale;
 };
 
 const INTERNAL_CMS_SLOT_MARKER_RE = /(?:<!--|&lt;!--)\s*(?:FM_SLOT|body_visual):[\s\S]*?(?:-->|--&gt;)/gi;
@@ -169,7 +169,7 @@ function escapeAttribute(value: string): string {
 }
 
 function linkifyPlainInternalPaths(text: string, options: CmsHtmlSanitizeOptions): string {
-  return splitInternalLinkText(text, options.internalLinkLabels, options.locale ?? "zh")
+  return splitInternalLinkText(text, options.internalLinkLabels, options.locale === "en" ? "en" : "zh")
     .map((part) => {
       if (part.type === "text") {
         return part.text;
@@ -197,7 +197,7 @@ function replaceBarePathAnchorText(text: string, href: string | null, options: C
     return text;
   }
 
-  const label = labelInternalHref(href, options.internalLinkLabels, options.locale ?? "zh");
+  const label = labelInternalHref(href, options.internalLinkLabels, options.locale === "en" ? "en" : "zh");
   return label ? `${leading}${escapeText(label)}${trailing}` : text;
 }
 
@@ -271,12 +271,14 @@ function isSafeMailtoAddressList(value: string): boolean {
 
 function localizeInternalCmsHref(href: string, options: CmsHtmlSanitizeOptions): string {
   if (!options.locale) return href;
-  const localized = LOCALIZABLE_INTERNAL_HREF_RE.test(href) ? localizedPath(href, options.locale) : href;
+  const localized = options.locale !== "zh-TW" && LOCALIZABLE_INTERNAL_HREF_RE.test(href) ? localizedPath(href, options.locale) : href;
   return normalizeCmsPublicAnchor(localized, options.locale);
 }
 
-export function normalizeCmsPublicAnchor(href: string, locale: Locale): string {
-  if (/[?&]entry_surface=/.test(href)) return publicRiasecLandingPath(href, locale) ?? href;
+export function normalizeCmsPublicAnchor(href: string, locale: DisplayLocale): string {
+  const riasec = publicRiasecLandingPath(href, locale);
+  if (riasec) return riasec;
+  if (locale === "zh-TW" || /[?&]entry_surface=/.test(href)) return href;
   return migratePersonalityCareerHref(href, locale);
 }
 
@@ -565,7 +567,7 @@ export function sanitizeCmsHtml(html: string, options: CmsHtmlSanitizeOptions = 
 export const sanitizeCmsRichText = sanitizeCmsHtml;
 
 /** Preserve authored fragments and create stable targets for older HTML articles. */
-export function prepareArticleHtml(html: string, locale?: Locale) {
+export function prepareArticleHtml(html: string, locale?: DisplayLocale) {
   const sanitized = sanitizeCmsHtml(html, { minimumHeadingLevel: 2, locale });
   const usedIds = new Set(Array.from(sanitized.matchAll(/\sid="([^"]+)"/g), (match) => match[1]));
   const headings: { id: string; level: number; text: string }[] = [];

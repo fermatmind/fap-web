@@ -7,6 +7,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { localizedPath, type Locale } from "@/lib/i18n/locales";
 import worksheet from "@/lib/marketing/riasecWorksheet.json";
 import { buildCareerDisplayCtaHref } from "@/lib/career/displaySurface";
+import { EncyclopediaPage, encyclopediaMetadata } from "@/components/encyclopedia/EncyclopediaPage";
 import { CareerRiasecExploreLink } from "@/components/career/CareerRiasecExploreLink";
 import CareerTestsPage, { generateMetadata as hubMetadata } from "@/app/(localized)/[locale]/career/tests/page";
 import HollandPdfPage, { generateMetadata as pdfMetadata } from "@/app/(localized)/[locale]/holland-test/pdf-download/page";
@@ -28,6 +29,32 @@ afterEach(() => { vi.unstubAllEnvs(); });
 function documentFrom(html: string): Document {
   return new DOMParser().parseFromString(html, "text/html");
 }
+
+describe.each(["zh", "en", "zh-TW"] as const)("Holland support pages: %s", locale => {
+  it("renders six linked task cards, the local guide and the canonical assessment", () => {
+    const hub = documentFrom(renderToStaticMarkup(<EncyclopediaPage locale={locale} suffix="/learn/riasec" />));
+    const cards = [...hub.querySelectorAll("#evidence li > h3 > a")];
+    expect(cards.map(card => card.getAttribute("href"))).toEqual(
+      [..."riasec"].map(code => `/${locale}/career/interests/${code}`),
+    );
+    const guide = locale === "en" ? "what-is-riasec-holland-code-career-interest-test" : "riasec-holland-career-interest-test-explained";
+    expect(hub.querySelector(`a[href="/${locale}/articles/${guide}"]`)).toBeTruthy();
+    expect(hub.querySelector(`a[href="/${locale}/tests/holland-career-interest-test-riasec"]`)).toBeTruthy();
+    expect(encyclopediaMetadata(locale, "/learn/riasec").alternates?.canonical)
+      .toBe(`https://fermatmind.com/${locale}/learn/riasec`);
+  });
+
+  it("presents a printable worksheet and a separate online assessment link", async () => {
+    const html = await HollandPdfPage({ params: Promise.resolve({ locale }) });
+    const doc = documentFrom(renderToStaticMarkup(html));
+    const hero = doc.querySelector("main header")!;
+    expect(hero.querySelector("h1")?.textContent).toMatch(/PDF/);
+    expect(hero.textContent).toMatch(locale === "en" ? /no test questions or scoring/ : locale === "zh-TW" ? /沒有測驗題，也不計分/ : /没有测试题，也不计分/);
+    expect(hero.querySelector(`a[href="/${locale}/tests/holland-career-interest-test-riasec"]`)).toBeTruthy();
+    expect(hero.querySelector("a[download]")?.getAttribute("href"))
+      .toBe(`/resources/riasec/fermatmind-career-exploration-${locale}.pdf`);
+  });
+});
 
 describe.each<Locale>(["zh", "en"])("RIASEC growth sprint: %s", locale => {
   const params = () => Promise.resolve({ locale });
