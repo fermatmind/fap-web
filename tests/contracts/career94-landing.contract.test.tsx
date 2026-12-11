@@ -33,7 +33,8 @@ describe("Career94 landing page", () => {
     expect(report).toHaveTextContent("免费基础可见");
     expect(report).toHaveTextContent("深度报告展开（可选）");
     expect(hero.querySelector("h1")?.previousElementSibling).toBeNull();
-    expect(within(hero).getByText("约 12–15 分钟").nextElementSibling).toHaveTextContent("无需注册");
+    const trust = within(hero).getByText("约 12–15 分钟").parentElement!;
+    expect(Array.from(trust.children, item => item.textContent)).toEqual(["约 12–15 分钟", "无需注册", "完整兴趣报告免费"]);
     expect(hero.querySelector("svg[data-holland-radar]")).not.toBeInTheDocument();
     expect(hero).not.toContainElement(first);
     expect(hero.nextElementSibling).toBe(first);
@@ -58,6 +59,17 @@ describe("Career94 landing page", () => {
     expect(new Set(internal).size).toBeLessThanOrEqual(30);
     const scores = Array.from(main.querySelectorAll("[data-career-result-overview] li[data-letter]"), li => li.querySelector("b")?.textContent);
     expect(scores).toEqual(["75", "100", "50", "25", "25", "50"]);
+    const deep = main.querySelector("[data-career-deep-preview]");
+    for (const text of ["方法自主75", "任务切换25", "工时可预期 100", "收入稳定 100", "避开固定夜班", "行动计划预览"]) {
+      expect(deep).toHaveTextContent(text);
+    }
+    expect(Array.from(main.querySelectorAll("[data-career-interest-code]"), badge => badge.textContent)).toEqual(
+      ["C·I·R", "I·C", "C·E·I", "I·C", "C·A·I", "E·C·S", "S·I", "S·I·R"],
+    );
+    const stages = main.querySelector('#career-scenario-title [data-variant="darkAccent"]');
+    expect(stages).toHaveTextContent("校招 / 初入职场");
+    expect(stages).toHaveTextContent("工作 3–5 年转行");
+    expect(main.querySelector("#career-start a[href='#career-faq-8']")).not.toBeInTheDocument();
 
     const closing = screen.getByTestId("free-assessment-start-closing").parentElement!;
     expect(Array.from(closing.children, element => element.tagName)).toEqual(["H3", "P", "A", "UL"]);

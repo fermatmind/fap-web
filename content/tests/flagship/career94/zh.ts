@@ -1,4 +1,4 @@
-import type { Career94FlagshipContent } from "../schema";
+import type { Career94FlagshipContent, FlagshipCard } from "../schema";
 
 export const career94ZhTitle = "免费职业测试 94 题｜职业规划与工作方式｜费马测试";
 export const career94ZhDescription = "约 12–15 分钟，免注册开答。交卷免费查看完整兴趣报告与初步职业候选，可用真实岗位的工作任务、工时和收入条件核对方向。";
@@ -22,19 +22,19 @@ const holland = link("霍兰德 60 题", "/zh/tests/holland-career-interest-test
 const mbti = link("MBTI 16 型人格测试", "/zh/tests/mbti-personality-test-16-personality-types");
 const bigFive = link("大五人格测试", "/zh/tests/big-five-personality-test-ocean-model");
 
-function job(title: string, slug: string, task: string, artifact: string, question: string) {
-  return { title, fields: [field("日常任务", task), field("试做产物", artifact), field("问从业者", question)], link: link("查看职业档案", `/zh/career/jobs/${slug}`) };
+function job(title: string, slug: string, interestCode: NonNullable<FlagshipCard["interestCode"]>, task: string, artifact: string, question: string) {
+  return { title, interestCode, fields: [field("日常任务", task), field("试做产物", artifact), field("问从业者", question)], link: link("查看职业档案", `/zh/career/jobs/${slug}`) };
 }
 
 const jobs = [
-  job("工业工程师", "industrial-engineers", "画流程、找堵点，并看变更对产能和现场的影响。", "一张泳道图，圈一处瓶颈并写两条待验证假设。", "这岗位改善流程需要哪些班次跟线？"),
-  job("运筹分析师", "operations-research-analysts", "明确人手、工时与排班限制后比较方案。", "一页 A/B 约束表，写清哪个方案在什么约束下失效。", "模型需要解释给哪些团队？谁作最后决定？"),
-  job("物流专员", "logisticians", "从到货与出库记录解释积压。", "用虚构三日数据写一张积压原因记录表。", "旺季日常工作和临时调度各占多少？"),
-  job("数据科学家", "data-scientists", "定义验证指标、解释一个模型偏差。", "用公开小数据写一条指标定义、一种可能坏掉的情形。", "新人更多做验证、数据整理，还是报告汇报？"),
-  job("技术写作者", "technical-writers", "按公开接口行为核对一段操作流程。", "一段可复现的说明，包含前提、错误情形和回退写法。", "谁审核技术事实？怎样收集实际用户的失败反馈？"),
-  job("人力资源专员", "human-resources-specialists", "整理招聘交接，区分可访问记录和合规事项。", "一张虚构招聘流程清单，标出权限与交接人。", "实际岗位多少时间做协调、面试记录与日程安排？"),
-  job("职业治疗师", "occupational-therapists", "读职业档案，观察日常活动与环境障碍。", "仅以虚构案例列三条活动观察项及环境待核项。", "常见记录和沟通分别花多少时间？当地入门要求在哪查？"),
-  job("物理治疗师", "physical-therapists", "读职业档案，整理动作、活动能力与目标观察维度。", "仅以虚构案例做一页观察字段表，不做治疗方案。", "该工作如何安排接诊、记录和团队交接？"),
+  job("工业工程师", "industrial-engineers", ["C", "I", "R"], "画流程、找堵点，并看变更对产能和现场的影响。", "一张泳道图，圈一处瓶颈并写两条待验证假设。", "这岗位改善流程需要哪些班次跟线？"),
+  job("运筹分析师", "operations-research-analysts", ["I", "C"], "明确人手、工时与排班限制后比较方案。", "一页 A/B 约束表，写清哪个方案在什么约束下失效。", "模型需要解释给哪些团队？谁作最后决定？"),
+  job("物流专员", "logisticians", ["C", "E", "I"], "从到货与出库记录解释积压。", "用虚构三日数据写一张积压原因记录表。", "旺季日常工作和临时调度各占多少？"),
+  job("数据科学家", "data-scientists", ["I", "C"], "定义验证指标、解释一个模型偏差。", "用公开小数据写一条指标定义、一种可能坏掉的情形。", "新人更多做验证、数据整理，还是报告汇报？"),
+  job("技术写作者", "technical-writers", ["C", "A", "I"], "按公开接口行为核对一段操作流程。", "一段可复现的说明，包含前提、错误情形和回退写法。", "谁审核技术事实？怎样收集实际用户的失败反馈？"),
+  job("人力资源专员", "human-resources-specialists", ["E", "C", "S"], "整理招聘交接，区分可访问记录和合规事项。", "一张虚构招聘流程清单，标出权限与交接人。", "实际岗位多少时间做协调、面试记录与日程安排？"),
+  job("职业治疗师", "occupational-therapists", ["S", "I"], "读职业档案，观察日常活动与环境障碍。", "仅以虚构案例列三条活动观察项及环境待核项。", "常见记录和沟通分别花多少时间？当地入门要求在哪查？"),
+  job("物理治疗师", "physical-therapists", ["S", "I", "R"], "读职业档案，整理动作、活动能力与目标观察维度。", "仅以虚构案例做一页观察字段表，不做治疗方案。", "该工作如何安排接诊、记录和团队交接？"),
 ];
 
 const faq = [
@@ -64,7 +64,7 @@ export const career94ZhFlagship = {
     subtitlePlacement: "inside",
     intro: "喜欢分析，却总被临时打断。该换职业，还是换一种工作安排？先找愿意反复做的任务，再核对工时、收入和工作方式。交卷免费看兴趣报告。",
     secondaryCta: sample,
-    trustBadges: ["约 12–15 分钟", "无需注册"],
+    trustBadges: ["约 12–15 分钟", "无需注册", "完整兴趣报告免费"],
   },
   start,
   resume: "继续上次作答",
@@ -87,8 +87,18 @@ export const career94ZhFlagship = {
       lead: "交卷即可看六维兴趣分、三字代码、并列或低分化提示、兴趣解读及初步候选。下面两栏用同一份虚构作答说明免费报告和可选深度各能帮你核对什么。",
       blocks: [
         { type: "sample", free: { title: "免费完整兴趣报告", text: "A 与 C 同为 50。可以分别做一张说明图和一份可复查的表，再看哪项更想接着做。" },
-          deep: { title: "可选深度报告示例", text: "先问招聘方固定夜班和临时改班的频率，再决定是否值得试做。",
-            fields: [field("工作方式", "方法自主 75 · 任务切换 25"), field("工作条件", "工时可预期 100 · 收入稳定 100"), field("当前底线", "不能接受固定夜班")] } },
+          deep: {
+            title: "可选深度报告示例",
+            style: { title: "工作方式 · 0–100", axes: [
+              { axis: "method_discretion", label: "方法自主", ends: ["按既定方法", "自行决定方法"] },
+              { axis: "task_switching", label: "任务切换", ends: ["长时间专注", "频繁切换"] },
+            ] },
+            conditions: { title: "工作条件与个人底线", axes: [
+              { axis: "predictable_hours", label: "工时可预期" },
+              { axis: "stable_income", label: "收入稳定" },
+            ], constraint: "避开固定夜班" },
+            plan: field("行动计划预览 · 第 5 天", "向招聘方核对班次及固定收入，记下答案再决定是否试做。"),
+          } },
         { type: "links", items: [sample, link("七天验证计划", "#career-seven-days")] },
         { type: "note", title: "深度报告如何解锁", text: unlock },
       ],
@@ -144,18 +154,18 @@ export const career94ZhFlagship = {
       lead: "同一个 IRA 样张会遇到三类不同的决定。遇到并列可以各试一次，遇到硬限制先向雇主确认，遇到取舍先写自己的底线。",
       blocks: [
         { type: "cards", variant: "tradeoffs", columns: 3, items: [
-          { chips: ["A 50", "C 50"], title: "兴趣并列，先保留两项", fields: [field("冲突", "同一份报表既可以画成说明图，也可以整理成复核表。"), field("核实", "两项各做一次，记下最想接着做的一步。"), field("手上产物", "一张说明图、一张可复核的表。")] },
-          { chips: ["硬限制", "固定夜班待查"], title: "喜欢任务，先查班次", fields: [field("冲突", "愿做流程分析，但无法接受固定夜班。"), field("核实", "对比两则公告或两次招聘方答复，查班次、交接、旺季改班。"), field("手上产物", "三个排班问题，未查到的标为待问。")] },
-          { chips: ["最低税后收入 ___", "可支撑 ___ 月"], title: "想学新技能，先算代价", fields: [field("冲突", "想要学习支持，也要守收入底线。"), field("核实", "填最低可接受税后收入和复核日，问带教以及固定与浮动收入。"), field("手上产物", "一张自己的底线卡和可支撑月数。")] },
+          { chips: [{ label: "A 50", tone: "preference" }, { label: "C 50", tone: "preference" }], title: "兴趣并列，先保留两项", fields: [field("冲突", "同一份报表既可以画成说明图，也可以整理成复核表。"), field("核实", "两项各做一次，记下最想接着做的一步。"), field("手上产物", "一张说明图、一张可复核的表。")] },
+          { chips: [{ label: "硬限制", tone: "constraint" }, { label: "固定夜班待查", tone: "constraint" }], title: "喜欢任务，先查班次", fields: [field("冲突", "愿做流程分析，但无法接受固定夜班。"), field("核实", "对比两则公告或两次招聘方答复，查班次、交接、旺季改班。"), field("手上产物", "三个排班问题，未查到的标为待问。")] },
+          { chips: [{ label: "学习支持", tone: "preference" }, { label: "最低税后收入待算", tone: "constraint" }], title: "想学新技能，先算代价", fields: [field("冲突", "想要学习支持，也要守收入底线。"), field("核实", "填最低可接受税后收入和复核日，问带教以及固定与浮动收入。"), field("手上产物", "一张自己的底线卡和可支撑月数。")] },
         ] },
         { type: "links", items: [sample, worksheet, link("把问题带入岗位比较", "#sample-comparison")] },
       ],
     },
     { variant: "showcaseGrid", id: "career-jobs", title: "职业测试推荐方向怎么验证？先试做这 8 类岗位任务", label: "真实职业任务",
-      lead: "把职业名称换成每天要交付的东西。本周挑两张卡，用公开或虚构材料做小样，记下做顺了什么，再问从业者工作中真实发生的情形。",
+      lead: "把职业名称换成每天要交付的东西。本周挑两张卡，用公开或虚构材料做小样，记下做顺了什么，再问从业者工作中真实发生的情形。徽章是对应职业档案的 RIASEC 活动线索。",
       blocks: [
         { type: "cards", variant: "jobs", columns: 4, items: jobs },
-        { type: "links", items: [worksheet, link("比较岗位的工作日常", "#sample-comparison")] },
+        { type: "links", items: [worksheet, link("比较岗位的工作日常", "#sample-comparison"), link("工业工程师兴趣代码来源 · O*NET", "https://www.onetonline.org/link/summary/17-2112.00#Interests")] },
       ],
     },
     { variant: "scoring", id: "career-scoring", title: "94 题职业测试怎么计分，岗位候选怎么排序？", label: "计分方法", tone: "warm",
@@ -175,20 +185,17 @@ export const career94ZhFlagship = {
       ],
     },
     { variant: "stageComparison", id: "career-scenario-title", title: "选专业、校招选岗、工作几年想转行，怎么用职业规划测试？", label: "使用场景",
-      lead: "同一个 IRA（A/C 并列）样张喜欢查异常、改流程。同样做流程分析，团队如何安排专注时间和班次，会改变下一步怎么选。",
+      lead: "同一套 IRA 兴趣（A/C 并列）都指向查异常、改流程。校招和在职转行时，兴趣分保持相同，选择机会时的现实权重会变。",
       blocks: [
-        { type: "cards", variant: "compare", columns: 2, title: "同一兴趣，两种团队安排", caption: "以下是两个虚构岗位情境，共同任务是调查异常和改善流程。",
+        { type: "cards", variant: "darkAccent", columns: 2, title: "同一套 IRA 兴趣，不同职业阶段的优先项",
           items: [
-            { title: "团队甲：每天跟线、临时响应", badge: "固定夜班踩线", fields: [field("方法节奏", "多次临时切换，和生产人员现场同步。"), field("班次及收入", "轮班表明确含固定夜班。"), field("下一步", "先问有无同职能白班岗位。")] },
-            { title: "团队乙：集中分析、自选方法", badge: "两项条件待核", fields: [field("方法节奏", "安排整段分析时间，自己选排查方法。"), field("班次及收入", "常态日班；旺季改班和浮动收入仍待核。"), field("下一步", "核对旺季班次、固定收入与奖金构成。")] },
+            { title: "校招 / 初入职场", badge: "优先积累技能",
+              fields: [field("看重什么", "学习支持、带教频率、能反复练习的任务。"), field("实际怎么选", "对照两份岗位任务，问清前 90 天独立交付什么、谁会给反馈。"), field("拿一份证据", "找一段有明确反馈的实习或课程项目，核对自己确实愿意接着练。")] },
+            { title: "工作 3–5 年转行", badge: "先守收入和工时底线",
+              fields: [field("看重什么", "固定收入能覆盖基本支出，工时和排班可预期。"), field("实际怎么选", "先写最低税后收入和能接受的排班，再比较哪些机会用得上已有经验。"), field("拿一份证据", "列出两项可迁移技能，用一次短期试做核对新岗位的真实要求。")] },
           ],
         },
-        { type: "cards", columns: 3, title: "当前阶段带走一份证据", items: [
-          { title: "选专业", text: "找到两份课程实作，比较最想重复的任务，再向学校核对先修课和入学条件。" },
-          { title: "校招选岗", text: "用实习作品核对职责，面试时问新人交付、交接和带教安排。" },
-          { title: "工作 3–5 年想转行", text: "写出两个可迁移任务。先分辨是任务变了还是做事安排不合，再做一次小试。" },
-        ] },
-        { type: "note", title: "什么时候值得重看结果？", text: "实习经历、生活安排或可承担的底线有实质变化时，先核对旧结果，再决定要不要复测。量尺不按年龄校准。" },
+        { type: "note", title: "选专业时先试课程任务", text: "比较两份课程实作，找出最想重复的任务，再向学校核对先修课和入学条件。已有实习或工作经历后，可以带着新证据重看原先的选择。" },
         { type: "links", items: [guide, worksheet, link("继续比较岗位", "#sample-comparison")] },
       ],
     },
@@ -228,15 +235,14 @@ export const career94ZhFlagship = {
           { title: "查看", text: "打开免费兴趣报告，按需查看深度入口。" },
         ] },
         { type: "start" },
-        { type: "links", items: [link("结果如何保存", "#career-faq-8")] },
       ],
     },
     { variant: "evidenceBoundary", id: "career-evidence", title: "在线职业性格测试准吗？工作方式分数能说明什么？", label: "证据与边界",
-      lead: "信度看结果的一致性，效度看证据能否支持特定用途。题本和计分可复核，外部研究用于说明相关概念。公开分数应按本次作答的偏好解释。",
+      lead: "信度看结果的一致性，效度看证据能否支持特定用途。题本和计分可复核。外部 RIASEC 文献用于理解兴趣框架，Career94 目前没有公开的人群常模。这里的分数用于整理本次作答的偏好。",
       blocks: [
         { type: "cards", variant: "evidence", columns: 2, items: [
-          { title: "能帮助判断什么", badge: "I 100 · R 75，相差 25",
-            fields: [field("读分数", "同一次作答里，两种兴趣的自述强度不同。"), field("列问题", "更愿意分析原因，还是多做一次实际验证？做事方式和工作条件哪一项最值得核对？"), field("拿证据", "查一则岗位公告，做一份小样，向从业者问实际班次和交付。")] },
+          { title: "能帮助判断什么", badge: "IRA 虚构样张 · I 100 / R 75",
+            fields: [field("读分数", "同一次虚构作答中，两种兴趣的分差为 25，说明这次自述的偏好强度不同。"), field("列问题", "更愿意分析原因，还是多做一次实际验证？做事方式和工作条件哪一项最值得核对？"), field("拿证据", "查一则岗位公告，做一份小样，向从业者问实际班次和交付。")] },
           { title: "不能代替什么", badge: "岗位门槛另查",
             fields: [field("能力与准入", "课程、作品、技能考核、招聘要求、学校或执业规则各有自己的判断依据。"), field("精度", "分差无法单独估计测量误差，也不代表常模百分位、录用概率或医学诊断。"), field("找人核对", "涉及选专业或高成本转行时，可带真实材料请老师或职业顾问讨论。")] },
         ] },

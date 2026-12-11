@@ -1,4 +1,4 @@
-import { ArrowRight, ClipboardList, FileChartColumn, GitCompareArrows, ListChecks, Workflow } from "lucide-react";
+import { ArrowDown, ArrowRight, CalendarDays, Check, ClipboardList, FileChartColumn, GitCompareArrows, ListChecks, TriangleAlert, Workflow } from "lucide-react";
 import { career94SyntheticInterest, career94SyntheticMethodExample, career94SyntheticProfile } from "@/lib/career/career94SyntheticSample";
 import { careerAssets } from "@/components/career/result-v2/reportData";
 import { certifiedTasks, freeSelection } from "@/components/career/result-v2/engine";
@@ -18,7 +18,7 @@ function Fields({ fields }: { fields: NonNullable<Card["fields"]> }) {
 function CardContent({ item }: { item: Card }) {
   return <>
     {item.badge && <span className={local.badge}>{item.badge}</span>}
-    {item.chips && <div className={local.chips}>{item.chips.map(chip => <span key={chip}>{chip}</span>)}</div>}
+    {item.chips && <div className={local.chips}>{item.chips.map(chip => <span key={chip.label} data-tone={chip.tone}>{chip.label}</span>)}</div>}
     <h3>{item.title}</h3>
     {item.text && <p>{item.text}</p>}
     {item.fields && <Fields fields={item.fields} />}
@@ -39,7 +39,10 @@ function Cards({ block }: { block: CardsBlock }) {
       {items.map((item, index) => {
         const Icon = taskIcons[index % taskIcons.length];
         return <li key={item.title} className={local.card}>
-          {variant === "jobs" && <Icon className={local.taskIcon} size={24} aria-hidden="true" />}
+          {variant === "jobs" && <div className={local.taskHeader}>
+            <Icon className={local.taskIcon} size={24} aria-hidden="true" />
+            {item.interestCode && <span className={local.interestBadge} data-career-interest-code title="RIASEC">{item.interestCode.join("·")}</span>}
+          </div>}
           {variant === "steps" && <span className={local.stepNumber} aria-hidden="true">{index + 1}</span>}
           <CardContent item={item} />
         </li>;
@@ -64,6 +67,43 @@ function CandidateCards({ candidates }: { candidates: readonly Candidate[] }) {
   return <ul className={local.candidates}>{candidates.map(candidate => <li key={candidate.slug}>
     <strong>{candidate.name}</strong>{candidate.task && <span>{candidate.task}</span>}
   </li>)}</ul>;
+}
+
+function DeepPreview({ preview }: { preview: Extract<FlagshipBlock, { type: "sample" }>["deep"] }) {
+  const { axes, context } = career94SyntheticProfile();
+  return <article className={`${local.card} ${local.optionalCard}`} data-career-deep-preview>
+    <h3>{preview.title}</h3>
+    <div className={local.deepModules}>
+      <div className={local.deepPanel}>
+        <h4>{preview.style.title}</h4>
+        <ul className={local.miniSpectra}>
+          {preview.style.axes.map(({ axis, label, ends }) => {
+            const { score } = axes.style[axis];
+            return <li key={axis}>
+              <p><span>{label}</span><strong>{score}</strong></p>
+              <div className={local.spectrumTrack} aria-hidden="true"><span style={{ left: `${score}%` }} /></div>
+              <div className={local.spectrumEnds}><span>{ends[0]}</span><span>{ends[1]}</span></div>
+            </li>;
+          })}
+        </ul>
+      </div>
+      <div className={local.deepPanel}>
+        <h4>{preview.conditions.title}</h4>
+        <ul className={local.conditionChips}>
+          {preview.conditions.axes.map(({ axis, label }) => <li key={axis} data-tone="preference">
+            <Check size={15} strokeWidth={2.5} aria-hidden="true" />{label} <strong>{axes.value[axis].score}</strong>
+          </li>)}
+          {context.night_shifts === "cannot" && <li data-tone="constraint">
+            <TriangleAlert size={15} aria-hidden="true" />{preview.conditions.constraint}
+          </li>}
+        </ul>
+      </div>
+      <div className={local.planPreview}>
+        <CalendarDays size={19} aria-hidden="true" />
+        <div><h4>{preview.plan.label}</h4><p>{preview.plan.text}</p></div>
+      </div>
+    </div>
+  </article>;
 }
 
 function ChapterBlock({ block, copy, id, candidates, primaryCta }: {
@@ -95,7 +135,10 @@ function ChapterBlock({ block, copy, id, candidates, primaryCta }: {
       </div>;
     }
     case "funnel": return <div className={local.funnelLayout} data-career-funnel>
-      <ol className={local.funnel}>{block.items.map(item => <li key={item.title}><CardContent item={item} /></li>)}</ol>
+      <ol className={local.funnel}>{block.items.map((item, index) => <li key={item.title}>
+        <CardContent item={item} />
+        {index < block.items.length - 1 && <span className={local.funnelArrow}><ArrowDown size={17} aria-hidden="true" /></span>}
+      </li>)}</ol>
       <ul className={local.sources}>{block.sources.map(item => <li className={local.card} key={item.title}><CardContent item={item} /></li>)}</ul>
     </div>;
     case "formula": {
@@ -137,7 +180,7 @@ function ChapterBlock({ block, copy, id, candidates, primaryCta }: {
             <strong className={local.candidateLabel}>{copy.samplePreview.candidates}</strong>
             <CandidateCards candidates={candidates} />
           </article>
-          <article className={`${local.card} ${local.optionalCard}`}><CardContent item={block.deep} /></article>
+          <DeepPreview preview={block.deep} />
         </div>
       </div>;
     }

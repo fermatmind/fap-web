@@ -2,24 +2,38 @@ import type { DisplayLocale } from "@/lib/i18n/locales";
 
 export type FlagshipLink = { label: string; href: string };
 type Field = { label: string; text: string };
-type Card = { title: string; text?: string; badge?: string; chips?: readonly string[]; fields?: readonly Field[]; link?: FlagshipLink };
+type InterestAxis = "R" | "I" | "A" | "S" | "E" | "C";
+type InterestCode = readonly [InterestAxis, InterestAxis] | Three<InterestAxis>;
+type StyleAxis = "coordination" | "method_discretion" | "task_switching" | "external_contact" | "physical_activity";
+export type FlagshipCard = {
+  title: string; text?: string; badge?: string; fields?: readonly Field[]; link?: FlagshipLink;
+  chips?: readonly { label: string; tone: "preference" | "constraint" }[];
+  interestCode?: InterestCode;
+};
+type MiniSpectrum = { axis: StyleAxis; label: string; ends: readonly [string, string] };
+type ScoredCondition = { axis: "predictable_hours" | "stable_income"; label: string };
 type Cell = string | FlagshipLink;
-type Group = "standard" | "jobs" | "tradeoffs" | "compare" | "evidence" | "days" | "workshop";
+type Group = "standard" | "jobs" | "tradeoffs" | "compare" | "evidence" | "days" | "workshop" | "darkAccent";
 type StepCards =
-  | { type: "cards"; variant: "steps"; title?: string; caption?: string; columns: 3; items: readonly [Card, Card, Card] }
-  | { type: "cards"; variant: "steps"; title?: string; caption?: string; columns: 4; items: readonly [Card, Card, Card, Card] };
+  | { type: "cards"; variant: "steps"; title?: string; caption?: string; columns: 3; items: readonly [FlagshipCard, FlagshipCard, FlagshipCard] }
+  | { type: "cards"; variant: "steps"; title?: string; caption?: string; columns: 4; items: readonly [FlagshipCard, FlagshipCard, FlagshipCard, FlagshipCard] };
 
 export type FlagshipBlock =
   | StepCards
-  | { type: "cards"; items: readonly Card[]; columns: 1 | 2 | 3 | 4; variant?: Group; title?: string; caption?: string }
-  | { type: "modules"; items: readonly (Card & { count: number; countLabel: string })[]; label: string }
-  | { type: "spectra"; items: readonly (Card & { axis: "coordination" | "method_discretion" | "task_switching" | "external_contact" | "physical_activity"; ends: readonly [string, string] })[]; scale: string }
-  | { type: "funnel"; items: readonly Card[]; sources: readonly Card[] }
+  | { type: "cards"; items: readonly FlagshipCard[]; columns: 1 | 2 | 3 | 4; variant?: Group; title?: string; caption?: string }
+  | { type: "modules"; items: readonly (FlagshipCard & { count: number; countLabel: string })[]; label: string }
+  | { type: "spectra"; items: readonly (FlagshipCard & { axis: StyleAxis; ends: readonly [string, string] })[]; scale: string }
+  | { type: "funnel"; items: Three<FlagshipCard>; sources: readonly FlagshipCard[] }
   | { type: "formula"; title: string; formula: string; reverse: string; direct: string; mean: string; unit: string }
   | { type: "table"; title: string; columns: readonly string[]; rows: readonly (readonly Cell[])[] }
   | { type: "note"; title: string; text: string }
   | { type: "links"; items: readonly FlagshipLink[] }
-  | { type: "sample"; free: Card; deep: Card }
+  | { type: "sample"; free: FlagshipCard; deep: {
+    title: string;
+    style: { title: string; axes: readonly [MiniSpectrum, MiniSpectrum] };
+    conditions: { title: string; axes: readonly [ScoredCondition, ScoredCondition]; constraint: string };
+    plan: Field;
+  } }
   | { type: "start" };
 
 export type Thirteen<T> = readonly [T, T, T, T, T, T, T, T, T, T, T, T, T];
@@ -74,7 +88,7 @@ export type Career94FlagshipContent = {
   breadcrumb: { home: FlagshipLink; tests: FlagshipLink };
   title: string;
   description: string;
-  hero: FlagshipHeroCopy<readonly [string, string]>;
+  hero: FlagshipHeroCopy;
   start: FlagshipLink;
   resume: string;
   sample: FlagshipLink;
