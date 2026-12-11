@@ -20,16 +20,22 @@ describe("Career94 landing page", () => {
       fireEvent.click(cta);
       expect(trackEvent).toHaveBeenLastCalledWith("start_click", {});
     }
-    const hero = within(main.querySelector<HTMLElement>("[data-career-hero]")!);
-    expect(hero.getByText("用手动工具修好一扇关不严的门")).toBeVisible();
-    expect(hero.getAllByRole("button")).toHaveLength(6);
+    const hero = main.querySelector<HTMLElement>("[data-career-hero]")!;
+    const first = main.querySelector<HTMLElement>("[data-career-first]")!;
+    const directory = main.querySelector<HTMLElement>("[data-assessment-slot-nav]")!;
+    expect(hero.querySelector("[data-holland-hero-report] [data-holland-radar]")).toBeInTheDocument();
+    expect(hero).not.toContainElement(first);
+    expect(hero.nextElementSibling).toBe(first);
+    expect(first.compareDocumentPosition(directory) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    expect(within(first).getByText("用手动工具修好一扇关不严的门")).toBeVisible();
+    expect(within(first).getAllByRole("radio")).toHaveLength(5);
 
     const headings = Array.from(main.querySelectorAll("h2"));
     expect(headings).toHaveLength(13);
-    const toc = within(screen.getByRole("navigation", { name: "阅读目录" })).getAllByRole("link");
-    expect(toc.map(link => link.getAttribute("href"))).toEqual(headings.map(heading => `#${heading.id}`));
+    const toc = within(screen.getByRole("navigation", { name: "本页导览" })).getAllByRole("link");
+    expect(toc.map(link => link.getAttribute("href"))).toEqual(headings.map(heading => `#${heading.closest("section")?.id}`));
     expect(main.querySelectorAll("[data-career-scroll]")).toHaveLength(8);
-    expect(main.querySelectorAll("#career-jobs ~ div article")).toHaveLength(8);
+    expect(main.querySelectorAll("#career-jobs li")).toHaveLength(8);
     const internal = Array.from(main.querySelectorAll<HTMLAnchorElement>('a[href^="/"]'), a => a.getAttribute("href")!);
     expect(internal.every(href => href === "/" || href.startsWith("/zh/") && !href.includes("?"))).toBe(true);
     expect(new Set(internal).size).toBeLessThanOrEqual(30);
