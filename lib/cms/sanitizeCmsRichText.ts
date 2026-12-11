@@ -276,9 +276,9 @@ function localizeInternalCmsHref(href: string, options: CmsHtmlSanitizeOptions):
 }
 
 export function normalizeCmsPublicAnchor(href: string, locale: DisplayLocale): string {
-  const riasec = publicRiasecLandingPath(href, locale);
-  if (riasec) return riasec;
-  if (locale === "zh-TW" || /[?&]entry_surface=/.test(href)) return href;
+  if (locale === "zh-TW" || /[?&]entry_surface=/.test(href)) {
+    return publicRiasecLandingPath(href, locale) ?? href;
+  }
   return migratePersonalityCareerHref(href, locale);
 }
 
