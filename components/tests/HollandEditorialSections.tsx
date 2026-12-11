@@ -1,3 +1,4 @@
+import { HollandScrollRegion } from "./HollandScrollRegion";
 import type { ReactNode } from "react";
 import Link from "next/link";
 import { ArrowUpRight, Info, Check, ClipboardCheck, FlaskConical, MessageCircleQuestion } from "lucide-react";
@@ -165,39 +166,41 @@ export function HollandCareerChoices({ children, locale }: { children: ReactNode
 
     <h3>{t("什么时候值得试做，什么时候要先查资料？", "When should you try a task, and when should you investigate first?", "什麼時候適合試做，什麼時候要先查資料？")}</h3>
     <figure className={styles.zhCareerDecision}>
-      <figcaption>{t("看我们手上还缺哪项证据，再选下一步。", "Choose the next step based on what you still need to find out.", "先找出手上還缺哪項資訊，再決定下一步。")}</figcaption>
-      <ul className={styles.zhCareerDecisionList}>
-        <li>
-          <span className={styles.zhCareerDecisionIcon}><FlaskConical size={21} aria-hidden="true" /></span>
-          <span className={styles.zhCareerDecisionCondition}>{t("已经确认日常任务", "You know the daily tasks", "已確認日常任務")}</span>
-          <h4>{t("值得试做", "Try the work", "動手試做")}</h4>
-          <p>{t(
-            "挑一项喜欢且经常要做的任务，做个小样。收到反馈后，看看我们还愿不愿意继续改。",
-            "Choose a frequent task that sounds appealing, make a small sample and see whether feedback makes you want to keep refining it.",
-            "挑一件有興趣、在職務中又常做的任務，做個小樣。收到回饋後，看看自己願不願意繼續修改。",
-          )}</p>
-        </li>
-        <li>
-          <span className={styles.zhCareerDecisionIcon}><MessageCircleQuestion size={21} aria-hidden="true" /></span>
-          <span className={styles.zhCareerDecisionCondition}>{t("只知道职位名称", "You only know the job title", "只知道職稱")}</span>
-          <h4>{t("先问清职责", "Ask about the duties", "先問清楚職務內容")}</h4>
-          <p>{t(
-            "问一问团队上周的时间怎么分，查原因、做报表和沟通结果各占多少。",
-            "Ask how the team spent its time last week. How much went to investigating issues, updating reports and communicating results?",
-            "問問團隊上週怎麼分配時間：查原因、製作報表和溝通結果各占多少？",
-          )}</p>
-        </li>
-        <li>
-          <span className={styles.zhCareerDecisionIcon}><ClipboardCheck size={21} aria-hidden="true" /></span>
-          <span className={styles.zhCareerDecisionCondition}>{t("喜欢任务，条件待查", "You like the tasks but need to check requirements", "喜歡任務，還沒查入行條件")}</span>
-          <h4>{t("先核对入行条件", "Check how to enter the field", "先查入行條件")}</h4>
-          <p>{t(
-            "查招聘说明里的技能、作品或证照，分清申请前必备条件和入职后可补的训练。",
-            "Check the job posting for required skills, portfolios or credentials. Find out what you need before applying and what you can learn on the job.",
-            "查職缺列出的技能、作品集或證照，分清哪些是投遞前必備，哪些可以入職後再學。",
-          )}</p>
-        </li>
-      </ul>
+      <figcaption id="holland-decision-caption">{t("看我们手上还缺哪项证据，再选下一步。", "Choose the next step based on what you still need to find out.", "先找出手上還缺哪項資訊，再決定下一步。")}</figcaption>
+      <HollandScrollRegion labelId="holland-decision-caption" locale={locale}>
+        <ul className={styles.zhCareerDecisionList}>
+          <li>
+            <span className={styles.zhCareerDecisionIcon}><FlaskConical size={21} aria-hidden="true" /></span>
+            <span className={styles.zhCareerDecisionCondition}>{t("已经确认日常任务", "You know the daily tasks", "已確認日常任務")}</span>
+            <h4>{t("值得试做", "Try the work", "動手試做")}</h4>
+            <p>{t(
+              "挑一项喜欢且经常要做的任务，做个小样。收到反馈后，看看我们还愿不愿意继续改。",
+              "Choose a frequent task that sounds appealing, make a small sample and see whether feedback makes you want to keep refining it.",
+              "挑一件有興趣、在職務中又常做的任務，做個小樣。收到回饋後，看看自己願不願意繼續修改。",
+            )}</p>
+          </li>
+          <li>
+            <span className={styles.zhCareerDecisionIcon}><MessageCircleQuestion size={21} aria-hidden="true" /></span>
+            <span className={styles.zhCareerDecisionCondition}>{t("只知道职位名称", "You only know the job title", "只知道職稱")}</span>
+            <h4>{t("先问清职责", "Ask about the duties", "先問清楚職務內容")}</h4>
+            <p>{t(
+              "问一问团队上周的时间怎么分，查原因、做报表和沟通结果各占多少。",
+              "Ask how the team spent its time last week. How much went to investigating issues, updating reports and communicating results?",
+              "問問團隊上週怎麼分配時間：查原因、製作報表和溝通結果各占多少？",
+            )}</p>
+          </li>
+          <li>
+            <span className={styles.zhCareerDecisionIcon}><ClipboardCheck size={21} aria-hidden="true" /></span>
+            <span className={styles.zhCareerDecisionCondition}>{t("喜欢任务，条件待查", "You like the tasks but need to check requirements", "喜歡任務，還沒查入行條件")}</span>
+            <h4>{t("先核对入行条件", "Check how to enter the field", "先查入行條件")}</h4>
+            <p>{t(
+              "查招聘说明里的技能、作品或证照，分清申请前必备条件和入职后可补的训练。",
+              "Check the job posting for required skills, portfolios or credentials. Find out what you need before applying and what you can learn on the job.",
+              "查職缺列出的技能、作品集或證照，分清哪些是投遞前必備，哪些可以入職後再學。",
+            )}</p>
+          </li>
+        </ul>
+      </HollandScrollRegion>
     </figure>
 
     <h3>{t("同样叫「数据分析专员」，每天做的事可能不同", "Two data analyst jobs can involve very different work", "同樣叫「資料分析專員」，每天做的事可能不同")}</h3>
@@ -207,17 +210,19 @@ export function HollandCareerChoices({ children, locale }: { children: ReactNode
       "假設你的研究型（I）分數靠前，喜歡看到異常後一路追查原因。面對兩則同名職缺，你可能會想問不同的問題。",
     )}</p>
     <figure className={styles.zhCareerRoleExample}>
-      <table className={styles.zhCareerRoleTable}>
-        <caption>{t("同一职位名称下的两组日常任务", "One job title, two sets of everyday duties", "同一個職稱，兩組日常任務")}</caption>
-        <thead>
-          <tr><th scope="col">{t("看什么", "What to compare", "比較項目")}</th><th scope="col"><span>{t("岗位甲", "Role A", "職缺甲")}</span>{analystRoles[0]}</th><th scope="col"><span>{t("岗位乙", "Role B", "職缺乙")}</span>{analystRoles[1]}</th></tr>
-        </thead>
-        <tbody>
-          <tr><th scope="row">{t("常做什么", "Day-to-day work", "平常做什麼")}</th><td data-role-label={analystRoles[0]}>{t("拆分渠道、核查口径，追查退款率变化的原因。", "Break down results by channel and verify definitions to explain a change in refund rates.", "依通路拆分資料、確認計算方式，再追查退款率變動的原因。")}</td><td data-role-label={analystRoles[1]}>{t("按固定口径更新仪表盘、核对缺项，再发给各部门。", "Update dashboards using standard definitions, check for missing entries and send the reports to each department.", "依固定規則更新儀表板、核對缺漏，再把報表發給各部門。")}</td></tr>
-          <tr><th scope="row">{t("交付什么", "Deliverable", "交付成果")}</th><td data-role-label={analystRoles[0]}>{t("异常分析，列出可能原因和支持证据。", "A brief describing what changed, plausible causes and supporting evidence.", "一份異常分析，列出可能原因和支持證據。")}</td><td data-role-label={analystRoles[1]}>{t("可按时交付、口径一致的周报。", "A consistent weekly report delivered on time.", "按時交付、計算方式一致的週報。")}</td></tr>
-          <tr><th scope="row">{t("怎么验证", "How to check", "怎麼核對")}</th><td data-role-label={analystRoles[0]}><strong>{t("先试做", "Try it.", "先試做。")}</strong>{t(" 用一份样例数据写出异常和可能原因。", " Use sample data to describe an anomaly and a plausible cause.", " 用一份範例資料寫出異常情況和可能原因。")}</td><td data-role-label={analystRoles[1]}><strong>{t("先追问", "Ask the team.", "先追問。")}</strong>{t(" 团队有没有独立调查异常的时间和权限？", " Do analysts have the time and authority to investigate anomalies independently?", " 分析人員有時間和權限獨立調查異常嗎？")}</td></tr>
-        </tbody>
-      </table>
+      <HollandScrollRegion labelId="holland-analyst-table-caption" locale={locale} kind="table">
+        <table className={styles.zhCareerRoleTable}>
+          <caption id="holland-analyst-table-caption">{t("同一职位名称下的两组日常任务", "One job title, two sets of everyday duties", "同一個職稱，兩組日常任務")}</caption>
+          <thead>
+            <tr><th scope="col">{t("看什么", "What to compare", "比較項目")}</th><th scope="col"><span>{t("岗位甲", "Role A", "職缺甲")}</span>{analystRoles[0]}</th><th scope="col"><span>{t("岗位乙", "Role B", "職缺乙")}</span>{analystRoles[1]}</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">{t("常做什么", "Day-to-day work", "平常做什麼")}</th><td>{t("拆分渠道、核查口径，追查退款率变化的原因。", "Break down results by channel and verify definitions to explain a change in refund rates.", "依通路拆分資料、確認計算方式，再追查退款率變動的原因。")}</td><td>{t("按固定口径更新仪表盘、核对缺项，再发给各部门。", "Update dashboards using standard definitions, check for missing entries and send the reports to each department.", "依固定規則更新儀表板、核對缺漏，再把報表發給各部門。")}</td></tr>
+            <tr><th scope="row">{t("交付什么", "Deliverable", "交付成果")}</th><td>{t("异常分析，列出可能原因和支持证据。", "A brief describing what changed, plausible causes and supporting evidence.", "一份異常分析，列出可能原因和支持證據。")}</td><td>{t("可按时交付、口径一致的周报。", "A consistent weekly report delivered on time.", "按時交付、計算方式一致的週報。")}</td></tr>
+            <tr><th scope="row">{t("怎么验证", "How to check", "怎麼核對")}</th><td><strong>{t("先试做", "Try it.", "先試做。")}</strong>{t(" 用一份样例数据写出异常和可能原因。", " Use sample data to describe an anomaly and a plausible cause.", " 用一份範例資料寫出異常情況和可能原因。")}</td><td><strong>{t("先追问", "Ask the team.", "先追問。")}</strong>{t(" 团队有没有独立调查异常的时间和权限？", " Do analysts have the time and authority to investigate anomalies independently?", " 分析人員有時間和權限獨立調查異常嗎？")}</td></tr>
+          </tbody>
+        </table>
+      </HollandScrollRegion>
       <figcaption>{t("两则均为模拟职缺。", "Both postings are fictional. ", "兩則都是模擬職缺。")}<ReadMore href={`/${locale}/career/jobs/data-scientists`}>{t("查看数据科学家的实际任务", "See the tasks listed for data scientists", "查看資料科學家的實際任務")}</ReadMore></figcaption>
     </figure>
     <h3 id="holland-workbench">{t("同一份借还台简报，两个设计岗位", "One campus equipment checkout desk, two design roles", "一座校園器材借還櫃檯，兩種設計職務")}</h3>
@@ -227,15 +232,17 @@ export function HollandCareerChoices({ children, locale }: { children: ReactNode
       "社團想設一座校園器材借還櫃檯。這份模擬需求交給兩種設計職務：工業設計師處理器材收納與拿取，平面設計師處理借還動線和指示。",
     )}</p>
     <figure className={styles.zhCareerRoleExample} data-holland-design-case>
-      <table className={styles.zhCareerRoleTable}>
-        <caption>{t("工业设计师与平面设计师的任务和交付对照", "Compare tasks and deliverables in industrial and graphic design", "工業設計師與平面設計師的任務和交付對照")}</caption>
-        <thead><tr><th scope="col">{t("看什么", "What to compare", "比較項目")}</th><th scope="col">{designRoles[0]}</th><th scope="col">{designRoles[1]}</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">{t("解决什么", "Problem to solve", "要解決什麼")}</th><td data-role-label={designRoles[0]}>{t("物品怎样放置，借用者怎样顺手拿取和归还。", "Where should items sit so borrowers can pick them up and return them easily?", "物品放哪裡，才能讓借用者順手拿取並歸還？")}</td><td data-role-label={designRoles[1]}>{t("借用者怎样快速看懂步骤、找到对应位置。", "How can borrowers spot the instructions and find the right place to put an item?", "怎麼讓借用者快速看懂步驟，找到物品該放的位置？")}</td></tr>
-          <tr><th scope="row">{t("交付什么", "Deliverable", "交付成果")}</th><td data-role-label={designRoles[0]}>{t("托盘与分区的结构草图，标注摆位和尺寸。", "A sketch of the tray and compartments with dimensions and placement marked.", "托盤與分區的結構草圖，標示擺放位置和尺寸。")}</td><td data-role-label={designRoles[1]}>{t("带图示、短句和阅读顺序的借还说明牌。", "A sign with icons and short instructions arranged in reading order.", "一張有圖示、短句和閱讀順序的借還說明牌。")}</td></tr>
-          <tr><th scope="row">{t("怎样试做", "How to try it", "怎麼試做")}</th><td data-role-label={designRoles[0]}>{t("用纸模模拟借还，记下一处拿取不顺的地方。", "Use a paper mock-up to simulate a return. Note one point where the item was awkward to handle.", "用紙模型模擬借還，記下一個拿取不順的地方。")}</td><td data-role-label={designRoles[1]}>{t("请同学看完说明牌说出第一步，根据误读调整版式。", "Ask a classmate to read the sign and tell you the first step. Revise the layout if they misread it.", "請同學看完說明牌後說出第一步，再依誤讀的地方調整版面。")}</td></tr>
-        </tbody>
-      </table>
+      <HollandScrollRegion labelId="holland-design-table-caption" locale={locale} kind="table">
+        <table className={styles.zhCareerRoleTable}>
+          <caption id="holland-design-table-caption">{t("工业设计师与平面设计师的任务和交付对照", "Compare tasks and deliverables in industrial and graphic design", "工業設計師與平面設計師的任務和交付對照")}</caption>
+          <thead><tr><th scope="col">{t("看什么", "What to compare", "比較項目")}</th><th scope="col">{designRoles[0]}</th><th scope="col">{designRoles[1]}</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">{t("解决什么", "Problem to solve", "要解決什麼")}</th><td>{t("物品怎样放置，借用者怎样顺手拿取和归还。", "Where should items sit so borrowers can pick them up and return them easily?", "物品放哪裡，才能讓借用者順手拿取並歸還？")}</td><td>{t("借用者怎样快速看懂步骤、找到对应位置。", "How can borrowers spot the instructions and find the right place to put an item?", "怎麼讓借用者快速看懂步驟，找到物品該放的位置？")}</td></tr>
+            <tr><th scope="row">{t("交付什么", "Deliverable", "交付成果")}</th><td>{t("托盘与分区的结构草图，标注摆位和尺寸。", "A sketch of the tray and compartments with dimensions and placement marked.", "托盤與分區的結構草圖，標示擺放位置和尺寸。")}</td><td>{t("带图示、短句和阅读顺序的借还说明牌。", "A sign with icons and short instructions arranged in reading order.", "一張有圖示、短句和閱讀順序的借還說明牌。")}</td></tr>
+            <tr><th scope="row">{t("怎样试做", "How to try it", "怎麼試做")}</th><td>{t("用纸模模拟借还，记下一处拿取不顺的地方。", "Use a paper mock-up to simulate a return. Note one point where the item was awkward to handle.", "用紙模型模擬借還，記下一個拿取不順的地方。")}</td><td>{t("请同学看完说明牌说出第一步，根据误读调整版式。", "Ask a classmate to read the sign and tell you the first step. Revise the layout if they misread it.", "請同學看完說明牌後說出第一步，再依誤讀的地方調整版面。")}</td></tr>
+          </tbody>
+        </table>
+      </HollandScrollRegion>
       <figcaption>{t("这份简报是教学示例。", "This is a classroom brief. ", "這份需求為教學範例。")}<ReadMore href={designCompare}>{t("打开已预选工业设计师和平面设计师的职业对比", "Open the comparison with both design roles selected", "開啟已預選工業設計師與平面設計師的職業比較")}</ReadMore></figcaption>
     </figure>
     <p>{t(
@@ -471,15 +478,17 @@ export function HollandScience({ hexagon, locale }: { hexagon: ReactNode; locale
     </div>
 
     <div className={styles.zhScienceTableWrap}>
-      <table className={styles.zhScienceTable}>
-        <caption>{t("霍兰德理论、职业资料和费马题本分别能说明什么", "What the theory, career profiles and FermatMind test can tell you", "霍蘭德理論、職業資料和費馬題本各能說明什麼？")}</caption>
-        <thead><tr><th scope="col">{t("依据", "Source", "依據")}</th><th scope="col">{t("回答的问题", "Question it answers", "能回答的問題")}</th><th scope="col">{t("怎样使用", "How to use it", "怎麼使用")}</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">{t("霍兰德 RIASEC", "Holland’s RIASEC model", "霍蘭德 RIASEC")}</th><td>{t("六类活动是什么，类型之间怎样关联？", "What are the six activity types, and how are they related?", "六類活動是什麼？類型之間有什麼關係？")}</td><td>{t("把相近兴趣放在一起探索。", "Explore related interests together.", "把相近的興趣一起探索。")}</td></tr>
-          <tr><th scope="row">{t("O*NET 职业资料", "O*NET career information", "O*NET 職業資料")}</th><td>{t("美国职业环境中的兴趣特征和任务是什么？", "What interests and tasks characterize work environments in the U.S.?", "美國的職業環境有哪些典型興趣特徵與工作任務？")}</td><td>{t("找候选职业，再核对本地职缺。", "Find occupations to explore, then check local openings.", "先找候選職業，再核對本地職缺。")}</td></tr>
-          <tr><th scope="row">{t("费马 60 题", "FermatMind’s 60-question test", "費馬 60 題")}</th><td>{t("这次作答中，哪些活动更吸引我们？", "Which activities appealed most to you on this attempt?", "這次作答中，你比較喜歡哪些活動？")}</td><td>{t("用六维轮廓列试做清单。", "Use the six scores to make a list of tasks to try. ", "用六型輪廓列出試做清單。")}<Jump href="#holland-method">{t("查本题本计分", "See how this test is scored", "查看本題本的計分方式")}</Jump></td></tr>
-        </tbody>
-      </table>
+      <HollandScrollRegion labelId="holland-science-table-caption" locale={locale} kind="table">
+        <table className={styles.zhScienceTable}>
+          <caption id="holland-science-table-caption">{t("霍兰德理论、职业资料和费马题本分别能说明什么", "What the theory, career profiles and FermatMind test can tell you", "霍蘭德理論、職業資料和費馬題本各能說明什麼？")}</caption>
+          <thead><tr><th scope="col">{t("依据", "Source", "依據")}</th><th scope="col">{t("回答的问题", "Question it answers", "能回答的問題")}</th><th scope="col">{t("怎样使用", "How to use it", "怎麼使用")}</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">{t("霍兰德 RIASEC", "Holland’s RIASEC model", "霍蘭德 RIASEC")}</th><td>{t("六类活动是什么，类型之间怎样关联？", "What are the six activity types, and how are they related?", "六類活動是什麼？類型之間有什麼關係？")}</td><td>{t("把相近兴趣放在一起探索。", "Explore related interests together.", "把相近的興趣一起探索。")}</td></tr>
+            <tr><th scope="row">{t("O*NET 职业资料", "O*NET career information", "O*NET 職業資料")}</th><td>{t("美国职业环境中的兴趣特征和任务是什么？", "What interests and tasks characterize work environments in the U.S.?", "美國的職業環境有哪些典型興趣特徵與工作任務？")}</td><td>{t("找候选职业，再核对本地职缺。", "Find occupations to explore, then check local openings.", "先找候選職業，再核對本地職缺。")}</td></tr>
+            <tr><th scope="row">{t("费马 60 题", "FermatMind’s 60-question test", "費馬 60 題")}</th><td>{t("这次作答中，哪些活动更吸引我们？", "Which activities appealed most to you on this attempt?", "這次作答中，你比較喜歡哪些活動？")}</td><td>{t("用六维轮廓列试做清单。", "Use the six scores to make a list of tasks to try. ", "用六型輪廓列出試做清單。")}<Jump href="#holland-method">{t("查本题本计分", "See how this test is scored", "查看本題本的計分方式")}</Jump></td></tr>
+          </tbody>
+        </table>
+      </HollandScrollRegion>
     </div>
 
     <h3>{t("霍兰德理论与职业兴趣研究的来源", "Sources on Holland’s theory and vocational interests", "霍蘭德理論與職業興趣的研究來源")}</h3>
@@ -530,9 +539,11 @@ function HollandAdvisingActivity({ locale }: { locale: HollandLocale }) {
     )}</p>
     <div className={styles.classroom} data-holland-advising>
       <div className={styles.timebar} aria-hidden="true">{steps.map(([minutes]) => <span key={minutes} style={{ flex: minutes }}>{minutes}</span>)}</div>
-      <ol>{steps.map(([minutes, title, instruction]) => <li key={title}>
-        <span>{minutes}{t(" 分钟", " min", " 分鐘")}</span><h4>{title}</h4><p>{instruction}</p>
-      </li>)}</ol>
+      <HollandScrollRegion labelId="holland-advising-heading" locale={locale}>
+        <ol>{steps.map(([minutes, title, instruction]) => <li key={title}>
+          <span>{minutes}{t(" 分钟", " min", " 分鐘")}</span><h4>{title}</h4><p>{instruction}</p>
+        </li>)}</ol>
+      </HollandScrollRegion>
       <div className={styles.links}>
         <ReadMore href={sample}>{t("打开固定 IAR 样张", "Open the IAR sample report", "開啟 IAR 報告範例")}</ReadMore>
         <ReadMore href={designCompare}>{t("打开双岗预选对比", "Open the preselected comparison", "開啟兩種職務的預選比較")}</ReadMore>
