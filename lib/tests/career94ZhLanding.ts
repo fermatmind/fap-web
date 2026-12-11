@@ -80,7 +80,10 @@ export const career94ZhFlagship = {
   sections: "个章节",
   first: { progress: "第 1 题 / 共 94 题", hint: "凭直觉选择你有多喜欢这项活动，选完接着答下一题。" },
   swipe: "左右滑动查看全部列",
-  closing: "从一道题开始，挑一个值得核实的方向",
+  closing: {
+    title: "从一道题开始，挑一个值得核实的方向",
+    description: "94 道题，约 12–15 分钟。交卷后可免费查看六维兴趣分、三字代码、兴趣解读和初步职业候选。",
+  },
   faq,
   chapters: [
     { id: "career-results-title", title: "做完免费职业测试，能看到什么报告？", label: "报告内容",

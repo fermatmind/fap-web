@@ -169,9 +169,10 @@ function ChapterBlock({ block, copy, id, candidates }: {
         <summary>{item.question}</summary><p>{item.answer}</p>
       </details>)}</div>
       <div className={styles.zhFinish}>
-        <h3>{copy.closing}</h3><Start item={copy.start} position="-closing" />
+        <h3>{copy.closing.title}</h3>
+        <p>{copy.closing.description}</p>
+        <Start item={copy.start} position="-closing" />
         <ul>{[...copy.promises].sort((a, b) => a.length - b.length).map(promise => <li key={promise}><Check size={17} aria-hidden="true" />{promise}</li>)}</ul>
-        <TextLink item={copy.sample} className={local.cardLink} />
       </div>
     </>;
   }

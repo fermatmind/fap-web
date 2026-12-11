@@ -48,7 +48,7 @@ export type Career94FlagshipContent = {
   swipe: string;
   chapters: Chapters;
   faq: readonly { question: string; answer: string }[];
-  closing: string;
+  closing: { title: string; description: string };
 };
 
 export const career94FlagshipContent: Partial<Record<DisplayLocale, Career94FlagshipContent>> = { zh: career94ZhFlagship };

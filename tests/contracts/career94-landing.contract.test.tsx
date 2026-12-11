@@ -59,6 +59,10 @@ describe("Career94 landing page", () => {
     const scores = Array.from(main.querySelectorAll("[data-career-result-overview] li[data-letter]"), li => li.querySelector("b")?.textContent);
     expect(scores).toEqual(["75", "100", "50", "25", "25", "50"]);
 
+    const closing = screen.getByTestId("free-assessment-start-closing").parentElement!;
+    expect(Array.from(closing.children, element => element.tagName)).toEqual(["H3", "P", "A", "UL"]);
+    expect(closing.querySelector("p")).toHaveTextContent("94 道题，约 12–15 分钟");
+
     const structuredFaq = JSON.parse(container.querySelector("#free-assessment-faq")!.textContent!);
     const visibleFaq = Array.from(container.querySelectorAll("details"));
     expect(visibleFaq).toHaveLength(8);
