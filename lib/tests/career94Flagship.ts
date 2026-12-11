@@ -41,10 +41,7 @@ export type Career94FlagshipContent = {
   sampleLabels: readonly string[];
   sampleCandidates: () => readonly { slug: string; name: string; task?: string }[];
   sampleCaption: string;
-  samplePreview: {
-    title: string; example: string; tie: string; free: string; candidates: string; top: string; remaining: string;
-    deep: string; source: string; fields: readonly Field[];
-  };
+  samplePreview: { example: string; tie: string; candidates: string };
   sections: string;
   toc: string;
   first: { progress: string; hint: string };
@@ -52,7 +49,6 @@ export type Career94FlagshipContent = {
   chapters: Chapters;
   faq: readonly { question: string; answer: string }[];
   closing: string;
-  editorial: { team: string; version: string; reviewed: string; links: readonly Career94Link[] };
 };
 
 export const career94FlagshipContent: Partial<Record<DisplayLocale, Career94FlagshipContent>> = { zh: career94ZhFlagship };

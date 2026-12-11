@@ -75,26 +75,12 @@ export const career94ZhFlagship = {
     }));
   },
   sampleCaption: "质量与流程分析约四年",
-  samplePreview: {
-    title: "结果样例", example: "虚构示例", tie: "并列", free: "免费基础可见", candidates: "初步候选方向",
-    top: "前三位活动兴趣 · 0–100", remaining: "其余三维：", deep: "深度报告展开（可选）", source: "候选按活动兴趣筛选",
-    fields: [
-      field("工作方式偏好", "方法自主 75"),
-      field("重视的工作条件", "工时可预期和收入稳定各 100"),
-      field("当前底线", "不能接受固定夜班"),
-    ],
-  },
+  samplePreview: { example: "虚构示例", tie: "并列", candidates: "初步候选方向" },
   toc: "本页导览",
   sections: "个章节",
   first: { progress: "第 1 题 / 共 94 题", hint: "凭直觉选择你有多喜欢这项活动，选完接着答下一题。" },
   swipe: "左右滑动查看全部列",
   closing: "从一道题开始，挑一个值得核实的方向",
-  editorial: {
-    team: "编制与审校：费马测试测评编辑部（FermatMind）",
-    version: "题本 career_v1 · 评分 career_profile_v1",
-    reviewed: "2026-12",
-    links: [science, validity, itemDesign],
-  },
   faq,
   chapters: [
     { id: "career-results-title", title: "做完免费职业测试，能看到什么报告？", label: "报告内容",

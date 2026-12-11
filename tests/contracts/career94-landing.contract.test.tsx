@@ -23,8 +23,13 @@ describe("Career94 landing page", () => {
     const hero = main.querySelector<HTMLElement>("[data-career-hero]")!;
     const first = main.querySelector<HTMLElement>("[data-career-first]")!;
     const directory = main.querySelector<HTMLElement>("[data-assessment-slot-nav]")!;
-    const report = within(hero).getByRole("complementary", { name: "结果样例" });
-    expect(report).toHaveTextContent("A/C 并列");
+    const report = within(hero).getByRole("region", { name: "结果样例" });
+    const tabs = within(report).getAllByRole("tab");
+    expect(tabs.map(tab => tab.textContent)).toEqual(["研创分析向", "组织协作向", "设计造物向"]);
+    expect(tabs[0]).toHaveAttribute("aria-selected", "true");
+    expect(within(report).getByRole("tabpanel")).toHaveTextContent("工业工程师");
+    fireEvent.click(tabs[2]);
+    expect(within(report).getByRole("tabpanel")).toHaveTextContent("平面设计师");
     expect(report).toHaveTextContent("免费基础可见");
     expect(report).toHaveTextContent("深度报告展开（可选）");
     expect(hero.querySelector("h1")?.previousElementSibling).toBeNull();
@@ -36,7 +41,7 @@ describe("Career94 landing page", () => {
     expect(within(first).getByText("用手动工具修好一扇关不严的门")).toBeVisible();
     expect(within(first).getAllByRole("radio")).toHaveLength(5);
 
-    const headings = Array.from(main.querySelectorAll("h2"));
+    const headings = Array.from(main.querySelectorAll("[data-assessment-slot] h2"));
     expect(headings).toHaveLength(13);
     const toc = within(screen.getByRole("navigation", { name: "本页导览" })).getAllByRole("link");
     expect(toc.map(link => link.getAttribute("href"))).toEqual(headings.map(heading => `#${heading.closest("section")?.id}`));
@@ -96,7 +101,7 @@ describe("Career94 landing page", () => {
     }
   });
 
-  it("publishes the Career94 editorial provenance and publisher profile", () => {
+  it("preserves the Career94 publisher profile without a separate editorial block", () => {
     const { container } = render(<FreeAssessmentLanding assessment="career" locale="zh" />);
     const readSchema = (id: string) => JSON.parse(container.querySelector<HTMLScriptElement>(`#${id}`)!.textContent!);
     const organization = readSchema("career94-organization");
@@ -107,13 +112,8 @@ describe("Career94 landing page", () => {
     });
     expect(readSchema("free-assessment-breadcrumb")["@type"]).toBe("BreadcrumbList");
 
-    const editorial = container.querySelector("[data-career94-editorial]");
-    expect(editorial).toHaveTextContent("题本 career_v1 · 评分 career_profile_v1");
-    expect(editorial).toHaveTextContent("编制与审校：费马测试测评编辑部（FermatMind）");
-    expect(editorial?.querySelector("time")).toHaveAttribute("datetime", "2026-12");
-    expect(Array.from(editorial?.querySelectorAll("a") ?? [], link => link.getAttribute("href"))).toEqual([
-      "/zh/science", "/zh/reliability-validity", "/zh/item-design-notes",
-    ]);
+    expect(container.querySelector("[data-career94-editorial]")).not.toBeInTheDocument();
+    expect(screen.queryByText(/编制与审校/)).not.toBeInTheDocument();
     expect(screen.getAllByRole("link", { name: "职业探索指南" })[0]).toHaveAttribute("href", "/zh/articles/career-confusion-test-map");
   });
 

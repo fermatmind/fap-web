@@ -4,14 +4,12 @@
   --card-border: #d9e4d8;
   --card-paper: #fafbf8;
 }
-.landing .editorial { width: var(--holland-content-width); padding-block: 1.4rem 2rem; }
-.editorial p { margin: .25rem 0; font-size: .92rem; }
 .landing .chapter { min-width: 0; display: grid; gap: 1.15rem; color: var(--card-ink); }
 .landing [data-tone="dark"] .chapter { color: #f3faf2; }
 .landing .chapter .lead { margin: 0; max-width: 63ch; font-size: 1.09rem; line-height: 1.65; }
-.landing .chapter h3, .heroReport h3 { font-size: clamp(1.08rem, 2vw, 1.3rem); line-height: 1.34; margin: 0; overflow-wrap: break-word; }
+.landing .chapter h3 { font-size: clamp(1.08rem, 2vw, 1.3rem); line-height: 1.34; margin: 0; overflow-wrap: break-word; }
 .landing [data-assessment-slot] h2 { text-wrap: pretty; }
-.landing :is(.note, .card, .heroReport, .formulaCard, .tableFrame) {
+.landing :is(.note, .card, .formulaCard, .tableFrame) {
   border: 1px solid var(--card-border);
   border-radius: 16px;
 }
@@ -24,7 +22,7 @@
 .grid[data-columns="3"] { --columns: 3; }
 .grid[data-columns="4"] { --columns: 4; }
 .card { display: flex; flex-direction: column; align-items: flex-start; gap: .65rem; padding: 1.3rem; background: #fff; color: var(--card-ink); }
-.landing :is(.card, .heroReport, .note, .formulaCard) p { margin: 0; max-width: none; }
+.landing :is(.card, .note, .formulaCard) p { margin: 0; max-width: none; }
 .landing .card .cardLink { margin-block-start: auto; }
 .landing .cardLink, .landing .links a { display: inline-flex; align-items: center; min-height: 44px; }
 .landing .chapter .groupHeading { font-weight: 750; font-size: 1.22rem; margin: 0 0 .5rem; }
@@ -37,26 +35,30 @@
 .fields > div { display: grid; gap: .12rem; border-block-start: 1px solid #e3ebe2; padding-block-start: .5rem; }
 .fields dt { color: var(--card-muted); font-weight: 750; font-size: .83rem; }
 .fields dd { margin: 0; }
-.heroReport {
-  display: grid; gap: .7rem; min-width: 0; background: #fcfaf3;
-  color: var(--card-ink); box-shadow: 0 1rem 2.9rem #10211a4a; padding: clamp(1rem, 2.5vw, 1.7rem);
-  font-size: .9rem; line-height: 1.48;
+.landing .productionReport {
+  background: transparent;
+  min-width: 0;
+  width: calc((min(1192px, 100vw - 64px) - clamp(28px, 5.4vw, 78px)) * .504950495);
+  justify-self: end;
 }
-.heroReport .reportTitle { font-weight: 760; font-size: clamp(1.32rem, 2.4vw, 1.65rem); }
-.reportIdentity {
-  display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .5rem; padding-block: .55rem;
-  border-block: 1px solid #dce6d9;
+.landing .productionReport :is(h2, h3) { font-family: inherit; margin: 0; }
+.landing .productionReport h2 {
+  font-size: clamp(17px, 1.65vw, 23px);
+  font-weight: 780;
+  line-height: 1.2;
+  letter-spacing: -.028em;
 }
-.reportIdentity > strong { margin-right: .14rem; }
-.code { display: flex; gap: .16rem; }
-.code b, .scoreList i {
-  text-align: center; display: inline-block; min-width: 1.25rem; border-radius: .26rem;
-  font-style: normal; font-weight: 740; background: var(--dim-bg); color: var(--dim);
+.landing .productionReport h3 { font-size: 14px; font-weight: 760; line-height: 1.35; }
+
+@media (max-width: 940px) {
+  .landing .productionReport { width: calc((100vw - 67px) * .504950495); }
 }
-.reportIdentity .badge { margin-inline-start: auto; }
-.heroFree { display: grid; gap: .36rem; }
-.heroReport .heroFree h3, .heroReport .reportDeep h3 { font-family: inherit; font-size: 1.03rem; }
-.heroFree p, .reportDeep header p { color: var(--card-muted); }
+@media (max-width: 800px) {
+  .landing .productionReport { justify-self: center; }
+}
+@media (max-width: 740px) {
+  .landing .productionReport { width: calc(100vw - 34px); }
+}
 .candidates { align-self: stretch; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem; }
 .candidates li {
   background: #f1f6f1; padding: .51rem .62rem; border: 1px solid var(--card-border); border-radius: .55rem;
@@ -69,17 +71,11 @@
   align-items: center; gap: .38rem; font-size: .91rem;
 }
 .scoreList li > span:first-child { display: flex; align-items: center; gap: .37rem; }
+.scoreList i { text-align: center; min-width: 1.25rem; border-radius: .26rem; font-style: normal; font-weight: 740; background: var(--dim-bg); color: var(--dim); }
 .scoreList b { text-align: end; font-variant-numeric: tabular-nums; }
 .track, .track span { display: block; border-radius: 1rem; }
 .track { background: #e0e8e1; height: .42rem; }
 .track span { height: 100%; background: var(--dim-mark); }
-.remaining { font-size: .83rem; }
-.reportDeep { background: #e8f2ec; border: 1px solid #d3e4d8; border-radius: .65rem; padding: .65rem .76rem; }
-.reportDeep header { display: flex; justify-content: space-between; gap: .22rem .6rem; flex-wrap: wrap; }
-.reportDeep header p { font-size: .77rem; }
-.reportDeep .fields { gap: .26rem; margin-top: .35rem; }
-.reportDeep .fields > div { display: flex; align-items: baseline; flex-wrap: wrap; border: 0; padding: 0; gap: .12rem .55rem; }
-.reportDeep .fields dd { padding: .04rem .35rem; background: #fafcf9; border-radius: .25rem; font-size: .8rem; }
 .sampleIdentity { color: var(--card-muted); margin: 0 0 .6rem; font-size: .92rem; }
 .optionalCard { background: #f0f6ef; }
 .candidateLabel { margin-top: .32rem; font-size: .91rem; }
@@ -166,8 +162,7 @@
   .landing .grid { --columns: 1; }
   .landing .grid:is([data-variant="formula"], [data-variant="modules"], [data-variant="steps"]) { --columns: 2; }
   .grid, .spectra, .sources, .candidates { gap: .65rem; }
-  .card, .heroReport, .formulaCard { padding: .82rem; }
-  .heroReport .candidates { gap: .36rem; grid-template-columns: 1fr; }
+  .card, .formulaCard { padding: .82rem; }
   .spectra { grid-template-columns: minmax(0, 1fr); }
   .spectra > li:nth-child(n) { grid-column: auto; }
   .funnelLayout { grid-template-columns: minmax(0, 1fr); }
@@ -190,7 +185,7 @@
   background: linear-gradient(125deg, #0d2b26, #1b493b);
 }
 .landing [data-assessment-slot="10"] .startRow a { color: #24271d; }
-.landing [data-career-hero] p { text-wrap: pretty; }
+.landing [data-career-hero] > div > div > :first-child p { text-wrap: pretty; }
 .chips { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem; min-height: 1.7rem; }
 .chips span { padding: .15rem .55rem; border-radius: .4rem; background: #e7f1e9; color: #244f3f; font-size: .82rem; font-weight: 740; }
 .grid[data-variant="tradeoffs"] .card:nth-child(2) .chips span:first-child { background: #f5e8d8; color: #68452b; }

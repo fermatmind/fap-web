@@ -11,6 +11,8 @@ import { career94SyntheticInterest, career94SyntheticMethodExample, career94Synt
 import type { Career94FirstQuestion } from "@/lib/career/career94FirstQuestion";
 import { AssessmentEditorialSlots } from "./AssessmentEditorialSlots";
 import { Career94FirstAnswer } from "./Career94FirstAnswer";
+import { Career94ZhSample } from "./Career94ZhSample";
+import production from "./career94-landing.module.css";
 import { HollandFlagshipSticky } from "./HollandFlagshipInteraction";
 import iq from "./trio/iq-an-landing.module.css";
 import styles from "./holland-flagship.module.css";
@@ -84,32 +86,6 @@ function CandidateCards({ candidates }: { candidates: readonly Candidate[] }) {
   return <ul className={local.candidates}>{candidates.map(candidate => <li key={candidate.slug}>
     <strong>{candidate.name}</strong>{candidate.task && <span>{candidate.task}</span>}
   </li>)}</ul>;
-}
-
-function HeroReport({ copy, candidates }: { copy: Career94FlagshipContent; candidates: readonly Candidate[] }) {
-  const labels = copy.samplePreview;
-  const { code, tie, scores } = career94SyntheticInterest();
-  const ranked = [...scores].sort((a, b) => b.score - a.score);
-  return <aside className={local.heroReport} aria-label={labels.title} data-career-hero-report>
-    <p className={local.reportTitle}>{labels.title}</p>
-    <div className={local.reportIdentity}>
-      <strong>{copy.sampleCaption}</strong>
-      <span className={local.code} aria-label={code}>{[...code].map(letter => <b aria-hidden="true" key={letter} data-letter={letter}>{letter}</b>)}</span>
-      <span>{tie.join("/")} {labels.tie}</span><span className={local.badge}>{labels.example}</span>
-    </div>
-    <div className={local.heroFree}>
-      <h3>{labels.free}</h3>
-      <p>{labels.candidates}</p>
-      <CandidateCards candidates={candidates} />
-      <p>{labels.top}</p>
-      <Scores scores={ranked.slice(0, 3)} labels={copy.sampleLabels} />
-      <p className={local.remaining}>{labels.remaining}{ranked.slice(3).map(({ axis, score }) => `${axis} ${score}`).join(" · ")}</p>
-    </div>
-    <div className={local.reportDeep}>
-      <header><h3>{labels.deep}</h3><p>{labels.source}</p></header>
-      <Fields fields={labels.fields} />
-    </div>
-  </aside>;
 }
 
 function ChapterBlock({ block, copy, id, candidates }: {
@@ -241,7 +217,7 @@ export function Career94Landing({ copy, question }: { copy: Career94FlagshipCont
             </div>
             <div className={iq.trust}>{copy.trust.map(item => <span key={item}><Check size={15} aria-hidden="true" />{item}</span>)}</div>
           </div>
-          <HeroReport copy={copy} candidates={candidates} />
+          <div className={`${production.page} ${local.productionReport}`}><Career94ZhSample /></div>
         </div>
       </div>
     </header>
@@ -249,12 +225,6 @@ export function Career94Landing({ copy, question }: { copy: Career94FlagshipCont
     <AssessmentEditorialSlots slots={slots} content={content} labels={{
       navigation: copy.toc, sectionCount: count => `${count} ${copy.sections}`,
     }} />
-    <div className={`${iq.wrap} ${local.editorial}`}>
-      <aside data-career94-editorial>
-        <p>{copy.editorial.team}</p><p>{copy.editorial.version} · <time dateTime={copy.editorial.reviewed}>{copy.editorial.reviewed}</time></p>
-        <ul className={styles.zhCalloutLinks}>{copy.editorial.links.map(item => <li key={item.href}><TextLink item={item} /></li>)}</ul>
-      </aside>
-    </div>
     <HollandFlagshipSticky href={copy.start.href} label={copy.start.label} name={copy.brand} eventProperties={{}} />
   </main>;
 }
