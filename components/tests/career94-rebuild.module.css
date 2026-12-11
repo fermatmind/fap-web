@@ -42,7 +42,7 @@
   justify-self: end;
 }
 .landing .productionReport :is(h2, h3) { font-family: inherit; margin: 0; }
-.landing .productionReport h2 {
+.landing .productionReport :global(#career94-sample-title) {
   font-size: clamp(17px, 1.65vw, 23px);
   font-weight: 780;
   line-height: 1.2;

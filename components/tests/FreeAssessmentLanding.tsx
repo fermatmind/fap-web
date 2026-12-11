@@ -3,7 +3,7 @@ import { LocalizedAssessmentLanding } from "@/components/tests/LocalizedAssessme
 import { getLocalizedLanding } from "@/lib/tests/localized-landings";
 import { TrioLanding } from "@/components/tests/trio/TrioLanding";
 import { trioProfiles } from "@/lib/tests/trioLanding";
-import { Career94Landing } from "./Career94Landing";
+import { FlagshipLandingShell } from "./flagship/FlagshipLandingShell";
 import { JsonLd } from "@/components/seo/JsonLd";
 import type { DisplayLocale } from "@/lib/i18n/locales";
 import { buildPageMetadata } from "@/lib/seo/metadata";
@@ -47,7 +47,7 @@ export function FreeAssessmentLanding({ assessment, locale }: {
   if (flagship) {
     const formLocale = locale === "zh" ? "zh-CN" : locale === "en" ? "en" : undefined;
     const question = formLocale ? { id: first.id, text: first.text[formLocale], anchors: first.anchors[formLocale], skip: first.skip[formLocale] } : undefined;
-    return <Career94Landing copy={flagship} question={question} />;
+    return <FlagshipLandingShell kind="career94" copy={flagship} question={question} />;
   }
   const takeLocale = locale === "zh-TW" ? "zh" : locale;
   if (locale !== "zh") {

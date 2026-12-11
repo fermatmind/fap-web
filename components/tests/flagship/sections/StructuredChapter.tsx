@@ -1,38 +1,15 @@
-import { ArrowRight, ArrowUpRight, Check, ClipboardList, FileChartColumn, GitCompareArrows, ListChecks, Workflow } from "lucide-react";
-import Link from "next/link";
-import { TrackedEntryCtaLink } from "@/components/analytics/TrackedEntryCtaLink";
-import { JsonLd } from "@/components/seo/JsonLd";
-import { CAREER_ASSESSMENT_LANDING_PATH } from "@/lib/career/assessmentEntry";
-import { buildBreadcrumbJsonLd, buildFAQPageJsonLd, buildOrganizationJsonLd } from "@/lib/seo/generateSchema";
-import { canonicalUrl } from "@/lib/site";
-import { FOOTER_SOCIAL_ITEMS } from "@/lib/ui/footerSocialIcons";
-import type { Career94Block, Career94FlagshipContent, Career94Link } from "@/lib/tests/career94Flagship";
+import { ArrowRight, ClipboardList, FileChartColumn, GitCompareArrows, ListChecks, Workflow } from "lucide-react";
 import { career94SyntheticInterest, career94SyntheticMethodExample, career94SyntheticProfile } from "@/lib/career/career94SyntheticSample";
-import type { Career94FirstQuestion } from "@/lib/career/career94FirstQuestion";
-import { AssessmentEditorialSlots } from "./AssessmentEditorialSlots";
-import { Career94FirstAnswer } from "./Career94FirstAnswer";
-import { Career94ZhSample } from "./Career94ZhSample";
-import production from "./career94-landing.module.css";
-import { HollandFlagshipSticky } from "./HollandFlagshipInteraction";
-import iq from "./trio/iq-an-landing.module.css";
-import styles from "./holland-flagship.module.css";
-import local from "./career94-rebuild.module.css";
+import { careerAssets } from "@/components/career/result-v2/reportData";
+import { certifiedTasks, freeSelection } from "@/components/career/result-v2/engine";
+import { fromCareerProfile } from "@/components/career/result-v2/model";
+import type { FlagshipBlock, Career94FlagshipContent, FlagshipPrimaryCta, Chapter } from "@/content/tests/flagship/schema";
+import { FlagshipTextLink as TextLink, FlagshipPrimaryLink } from "../FlagshipHero";
+import local from "@/components/tests/career94-rebuild.module.css";
 
-type CardsBlock = Extract<Career94Block, { type: "cards" }>;
+type CardsBlock = Extract<FlagshipBlock, { type: "cards" }>;
 type Card = CardsBlock["items"][number];
-type Candidate = ReturnType<Career94FlagshipContent["sampleCandidates"]>[number];
-
-function TextLink({ item, className }: { item: Career94Link; className?: string }) {
-  return item.href.startsWith("/")
-    ? <Link className={className} href={item.href} prefetch={false}>{item.label}</Link>
-    : <a className={className} href={item.href}>{item.label}</a>;
-}
-
-function Start({ item, position = "" }: { item: Career94Link; position?: string }) {
-  return <TrackedEntryCtaLink href={item.href} className={styles.primary} data-testid={`free-assessment-start${position}`} eventProperties={{}}>
-    {item.label}<ArrowRight size={18} aria-hidden="true" />
-  </TrackedEntryCtaLink>;
-}
+type Candidate = { slug: string; name: string; task?: string };
 
 function Fields({ fields }: { fields: NonNullable<Card["fields"]> }) {
   return <dl className={local.fields}>{fields.map(({ label, text }) => <div key={label}><dt>{label}</dt><dd>{text}</dd></div>)}</dl>;
@@ -53,11 +30,12 @@ const taskIcons = [Workflow, GitCompareArrows, ListChecks, FileChartColumn, Clip
 
 function Cards({ block }: { block: CardsBlock }) {
   const { variant = "standard", columns, items } = block;
+  const columnCount = variant === "steps" ? items.length : columns;
   const List = variant === "steps" || variant === "days" ? "ol" : "ul";
   return <div className={local.cardGroup} data-career-group={variant}>
     {block.title && <h3 className={local.groupHeading}>{block.title}</h3>}
     {block.caption && <p className={local.caption}>{block.caption}</p>}
-    <List className={local.grid} data-columns={columns} data-variant={variant}>
+    <List className={local.grid} data-columns={columnCount} data-variant={variant}>
       {items.map((item, index) => {
         const Icon = taskIcons[index % taskIcons.length];
         return <li key={item.title} className={local.card}>
@@ -88,8 +66,8 @@ function CandidateCards({ candidates }: { candidates: readonly Candidate[] }) {
   </li>)}</ul>;
 }
 
-function ChapterBlock({ block, copy, id, candidates }: {
-  block: Career94Block; copy: Career94FlagshipContent; id: string; candidates: readonly Candidate[];
+function ChapterBlock({ block, copy, id, candidates, primaryCta }: {
+  block: FlagshipBlock; copy: Career94FlagshipContent; id: string; candidates: readonly Candidate[]; primaryCta: FlagshipPrimaryCta;
 }) {
   switch (block.type) {
     case "cards": return <Cards block={block} />;
@@ -163,69 +141,22 @@ function ChapterBlock({ block, copy, id, candidates }: {
         </div>
       </div>;
     }
-    case "start": return <div className={local.startRow}><Start item={copy.start} position="-mid" /></div>;
-    case "faq": return <>
-      <div className={iq.faqGroup}>{copy.faq.map((item, index) => <details key={item.question} id={`career-faq-${index + 1}`} open>
-        <summary>{item.question}</summary><p>{item.answer}</p>
-      </details>)}</div>
-      <div className={styles.zhFinish}>
-        <h3>{copy.closing.title}</h3>
-        <p>{copy.closing.description}</p>
-        <Start item={copy.start} position="-closing" />
-        <ul>{[...copy.promises].sort((a, b) => a.length - b.length).map(promise => <li key={promise}><Check size={17} aria-hidden="true" />{promise}</li>)}</ul>
-      </div>
-    </>;
+    case "start": return <div className={local.startRow}><FlagshipPrimaryLink cta={{ ...primaryCta, testId: "free-assessment-start-mid" }} /></div>;
   }
 }
 
-export function Career94Landing({ copy, question }: { copy: Career94FlagshipContent; question?: Career94FirstQuestion }) {
-  const path = `/${copy.locale}${CAREER_ASSESSMENT_LANDING_PATH}`;
-  const publisher = buildOrganizationJsonLd({ path: "/", ...copy.publisher, locale: copy.locale === "en" ? "en" : "zh" });
-  const sameAs = FOOTER_SOCIAL_ITEMS.flatMap(({ key, href }) => {
-    if (!href || !["x", "yt", "ig"].includes(key)) return [];
-    const { origin, pathname } = new URL(href);
-    return [origin + pathname];
-  });
-  const candidates = copy.sampleCandidates();
-  const slots = copy.chapters.map((chapter, i) => ({
-    id: chapter.id, title: chapter.title, question: chapter.label, tone: chapter.tone,
-    number: String(i + 1).padStart(2, "0"),
-  }));
-  const content = Object.fromEntries(copy.chapters.map(chapter => [chapter.id, <div className={local.chapter} key={chapter.id}>
+export function StructuredChapter({ chapter, copy, primaryCta }: {
+  chapter: Chapter; copy: Career94FlagshipContent; primaryCta: FlagshipPrimaryCta;
+}) {
+  const { interest } = fromCareerProfile(career94SyntheticProfile());
+  const candidates = chapter.blocks.some(block => block.type === "sample")
+    ? freeSelection(interest, careerAssets).map(job => ({
+      slug: job.slug, name: job.display_name_zh, task: certifiedTasks(job)[0],
+    }))
+    : [];
+  return <div className={local.chapter}>
     <p className={local.lead}>{chapter.lead}</p>
-    {chapter.blocks.map((block, index) => <ChapterBlock key={index} block={block} copy={copy} id={`${chapter.id}-${index}`} candidates={candidates} />)}
-  </div>]));
-  return <main className={`${iq.page} ${styles.page} ${local.landing}`} data-career94-landing data-landing-locale={copy.locale}>
-    <JsonLd id="free-assessment-page" data={{
-      "@context": "https://schema.org", "@type": "WebPage", url: canonicalUrl(path),
-      name: copy.heading.join(""), description: copy.description, inLanguage: copy.language, isAccessibleForFree: true, publisher: { "@id": publisher["@id"] },
-    }} />
-    <JsonLd id="free-assessment-breadcrumb" data={buildBreadcrumbJsonLd([
-      ...[copy.breadcrumb.home, copy.breadcrumb.tests].map(item => ({ name: item.label, path: item.href })),
-      { name: copy.brand, path },
-    ])} />
-    <JsonLd id="career94-organization" data={{ ...publisher, alternateName: copy.brand, sameAs }} />
-    <JsonLd id="free-assessment-faq" data={buildFAQPageJsonLd([...copy.faq])} />
-    <header className={`${iq.hero} ${styles.hero}`} data-career-hero>
-      <div className={iq.wrap}>
-        <nav aria-label={copy.brand}><TextLink item={copy.breadcrumb.home} /><span aria-hidden="true">/</span><TextLink item={copy.breadcrumb.tests} /><span aria-hidden="true">/</span><span aria-current="page">{copy.brand}</span></nav>
-        <div className={iq.heroGrid}>
-          <div className={styles.heroCopy}>
-            <h1>{copy.heading[0]}<span className={styles.heroSubtitle}>{copy.heading.slice(1).join("")}</span></h1>
-            <p className={iq.heroIntro}>{copy.intro}</p>
-            <div className={styles.actions}><Start item={copy.start} />
-              <Link href={copy.sample.href} className={styles.heroLink} prefetch={false}>{copy.sample.label}<ArrowUpRight size={16} aria-hidden="true" /></Link>
-            </div>
-            <div className={iq.trust}>{copy.trust.map(item => <span key={item}><Check size={15} aria-hidden="true" />{item}</span>)}</div>
-          </div>
-          <div className={`${production.page} ${local.productionReport}`}><Career94ZhSample /></div>
-        </div>
-      </div>
-    </header>
-    {question && <Career94FirstAnswer question={question} href={copy.start.href} {...copy.first} resume={copy.resume} />}
-    <AssessmentEditorialSlots slots={slots} content={content} labels={{
-      navigation: copy.toc, sectionCount: count => `${count} ${copy.sections}`,
-    }} />
-    <HollandFlagshipSticky href={copy.start.href} label={copy.start.label} name={copy.brand} eventProperties={{}} />
-  </main>;
+    {chapter.blocks.map((block, index) => <ChapterBlock key={index} block={block} copy={copy}
+      id={`${chapter.id}-${index}`} candidates={candidates} primaryCta={primaryCta} />)}
+  </div>;
 }

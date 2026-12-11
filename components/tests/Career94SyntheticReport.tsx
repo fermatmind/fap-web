@@ -2,7 +2,7 @@ import Link from "next/link";
 import { career94SyntheticInterest, career94SyntheticProfile } from "@/lib/career/career94SyntheticSample";
 import { buildCareer94Report } from "@/components/career/result-v2/reportData";
 import { conditions, styles as workStyles } from "@/components/career/result-v2/model";
-import { career94ZhFlagship } from "@/lib/tests/career94ZhLanding";
+import { career94ZhFlagship } from "@/content/tests/flagship/career94/zh";
 import styles from "./career94-flagship.module.css";
 
 const axisLabels = ["现实型", "研究型", "艺术型", "社会型", "企业型", "常规型"];

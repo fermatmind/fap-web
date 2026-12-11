@@ -1,8 +1,4 @@
-import type { Career94FlagshipContent } from "./career94Flagship";
-import { career94SyntheticProfile } from "@/lib/career/career94SyntheticSample";
-import { careerAssets } from "@/components/career/result-v2/reportData";
-import { certifiedTasks, freeSelection } from "@/components/career/result-v2/engine";
-import { fromCareerProfile } from "@/components/career/result-v2/model";
+import type { Career94FlagshipContent } from "../schema";
 
 export const career94ZhTitle = "免费职业测试 94 题｜职业规划与工作方式｜费马测试";
 export const career94ZhDescription = "约 12–15 分钟，免注册开答。交卷免费查看完整兴趣报告与初步职业候选，可用真实岗位的工作任务、工时和收入条件核对方向。";
@@ -60,20 +56,20 @@ export const career94ZhFlagship = {
   breadcrumb: { home: link("首页", "/"), tests: link("测试", "/zh/tests") },
   title: career94ZhTitle,
   description: career94ZhDescription,
-  heading: ["免费职业测试：", "测职业兴趣、工作方式和现实条件"],
-  intro: "喜欢分析，却总被临时打断。该换职业，还是换一种工作安排？先找愿意反复做的任务，再核对工时、收入和工作方式。交卷免费看兴趣报告。",
-  trust: ["约 12–15 分钟", "无需注册"],
-  promises: ["无需注册", "完整兴趣报告免费", "深度报告可选按次购买"],
+  hero: {
+    breadcrumb: { home: link("首页", "/"), tests: link("测试", "/zh/tests"), label: "费马职业测试" },
+    eyebrow: null,
+    title: "免费职业测试：",
+    subtitle: "测职业兴趣、工作方式和现实条件",
+    subtitlePlacement: "inside",
+    intro: "喜欢分析，却总被临时打断。该换职业，还是换一种工作安排？先找愿意反复做的任务，再核对工时、收入和工作方式。交卷免费看兴趣报告。",
+    secondaryCta: sample,
+    trustBadges: ["约 12–15 分钟", "无需注册"],
+  },
   start,
   resume: "继续上次作答",
   sample,
   sampleLabels: ["现实型", "研究型", "艺术型", "社会型", "企业型", "常规型"],
-  sampleCandidates() {
-    const { interest } = fromCareerProfile(career94SyntheticProfile());
-    return freeSelection(interest, careerAssets).map(item => ({
-      slug: item.slug, name: item.display_name_zh, task: certifiedTasks(item)[0],
-    }));
-  },
   sampleCaption: "质量与流程分析约四年",
   samplePreview: { example: "虚构示例", tie: "并列", candidates: "初步候选方向" },
   toc: "本页导览",
@@ -82,11 +78,12 @@ export const career94ZhFlagship = {
   swipe: "左右滑动查看全部列",
   closing: {
     title: "从一道题开始，挑一个值得核实的方向",
-    description: "94 道题，约 12–15 分钟。交卷后可免费查看六维兴趣分、三字代码、兴趣解读和初步职业候选。",
+    subtitle: "94 道题，约 12–15 分钟。交卷后可免费查看六维兴趣分、三字代码、兴趣解读和初步职业候选。",
+    trustBadges: ["无需注册", "完整兴趣报告免费", "深度报告可选按次购买"],
   },
   faq,
   chapters: [
-    { id: "career-results-title", title: "做完免费职业测试，能看到什么报告？", label: "报告内容",
+    { variant: "resultShowcase", id: "career-results-title", title: "做完免费职业测试，能看到什么报告？", label: "报告内容",
       lead: "交卷即可看六维兴趣分、三字代码、并列或低分化提示、兴趣解读及初步候选。下面两栏用同一份虚构作答说明免费报告和可选深度各能帮你核对什么。",
       blocks: [
         { type: "sample", free: { title: "免费完整兴趣报告", text: "A 与 C 同为 50。可以分别做一张说明图和一份可复查的表，再看哪项更想接着做。" },
@@ -96,7 +93,7 @@ export const career94ZhFlagship = {
         { type: "note", title: "深度报告如何解锁", text: unlock },
       ],
     },
-    { id: "career-definition", title: "职业规划测试测什么？选专业、找工作和转行都能用吗？", label: "测评定义",
+    { variant: "structure", id: "career-definition", title: "职业规划测试测什么？选专业、找工作和转行都能用吗？", label: "测评定义",
       lead: "以流程分析为例，愿不愿意查数据异常、做分析时是否需要整段专注、能不能接受临时改班，是三个不同的问题。94 道自评题把这些问题拆成四部分。",
       blocks: [
         { type: "modules", label: "94 道题的题量结构", items: [
@@ -112,7 +109,7 @@ export const career94ZhFlagship = {
         { type: "links", items: [link("看工作方式", "#career-matrix-title"), link("看框架来源", "#career-theory"), link("看真实计分", "#career-scoring")] },
       ],
     },
-    { id: "career-matrix-title", title: "工作方式测试看哪 5 个维度？", label: "工作方式",
+    { variant: "dimensionSpectrum", id: "career-matrix-title", title: "工作方式测试看哪 5 个维度？", label: "工作方式",
       lead: "同样是查流程异常，有人愿意边做边对齐，有人需要一段完整时间。想一想你做过的任务，再读下面五条工作模式光谱。",
       blocks: [
         { type: "spectra", scale: "虚构样张 · 0–100 题本量尺",
@@ -128,7 +125,7 @@ export const career94ZhFlagship = {
         { type: "links", items: [link("先看具体任务", "#career-jobs"), link("核对同一职位的不同安排", "#sample-comparison")] },
       ],
     },
-    { id: "career-theory", title: "职业测评怎样把兴趣、工作方式和工作条件分开看？", label: "框架与来源", tone: "warm",
+    { variant: "framework", id: "career-theory", title: "职业测评怎样把兴趣、工作方式和工作条件分开看？", label: "框架与来源", tone: "warm",
       lead: "RIASEC 用六类活动组织兴趣。费马题本进一步询问平时怎样做事、看重哪些条件、现在有哪些限制。只有兴趣参与初始候选。",
       blocks: [
         { type: "funnel", items: [
@@ -143,7 +140,7 @@ export const career94ZhFlagship = {
         { type: "links", items: [link("候选依据", "#career-scoring"), link("信效度和使用边界", "#career-evidence")] },
       ],
     },
-    { id: "career-tradeoffs", title: "职业测试结果怎么看？分数并列、工时和收入怎么取舍？", label: "结果解读",
+    { variant: "comparisonCards", id: "career-tradeoffs", title: "职业测试结果怎么看？分数并列、工时和收入怎么取舍？", label: "结果解读",
       lead: "同一个 IRA 样张会遇到三类不同的决定。遇到并列可以各试一次，遇到硬限制先向雇主确认，遇到取舍先写自己的底线。",
       blocks: [
         { type: "cards", variant: "tradeoffs", columns: 3, items: [
@@ -154,14 +151,14 @@ export const career94ZhFlagship = {
         { type: "links", items: [sample, worksheet, link("把问题带入岗位比较", "#sample-comparison")] },
       ],
     },
-    { id: "career-jobs", title: "职业测试推荐方向怎么验证？先试做这 8 类岗位任务", label: "真实职业任务",
+    { variant: "showcaseGrid", id: "career-jobs", title: "职业测试推荐方向怎么验证？先试做这 8 类岗位任务", label: "真实职业任务",
       lead: "把职业名称换成每天要交付的东西。本周挑两张卡，用公开或虚构材料做小样，记下做顺了什么，再问从业者工作中真实发生的情形。",
       blocks: [
         { type: "cards", variant: "jobs", columns: 4, items: jobs },
         { type: "links", items: [worksheet, link("比较岗位的工作日常", "#sample-comparison")] },
       ],
     },
-    { id: "career-scoring", title: "94 题职业测试怎么计分，岗位候选怎么排序？", label: "计分方法", tone: "warm",
+    { variant: "scoring", id: "career-scoring", title: "94 题职业测试怎么计分，岗位候选怎么排序？", label: "计分方法", tone: "warm",
       lead: "42 道活动兴趣题生成初步候选。20 道工作方式、24 道工作条件和 8 道当前处境题用于后续核对，均不参与初始岗位排序。",
       blocks: [
         { type: "formula", title: "算一次「选择工作方法的自由度」", formula: "轴分 = 25 ×（有效均值 − 1）", direct: "正向题", reverse: "反向题", mean: "有效均值", unit: "轴分" },
@@ -177,7 +174,7 @@ export const career94ZhFlagship = {
         { type: "links", items: [link("看并列案例", "#career-tradeoffs"), link("看分差边界", "#career-evidence")] },
       ],
     },
-    { id: "career-scenario-title", title: "选专业、校招选岗、工作几年想转行，怎么用职业规划测试？", label: "使用场景",
+    { variant: "stageComparison", id: "career-scenario-title", title: "选专业、校招选岗、工作几年想转行，怎么用职业规划测试？", label: "使用场景",
       lead: "同一个 IRA（A/C 并列）样张喜欢查异常、改流程。同样做流程分析，团队如何安排专注时间和班次，会改变下一步怎么选。",
       blocks: [
         { type: "cards", variant: "compare", columns: 2, title: "同一兴趣，两种团队安排", caption: "以下是两个虚构岗位情境，共同任务是调查异常和改善流程。",
@@ -195,7 +192,7 @@ export const career94ZhFlagship = {
         { type: "links", items: [guide, worksheet, link("继续比较岗位", "#sample-comparison")] },
       ],
     },
-    { id: "sample-comparison", title: "推荐的职业真的适合我吗？怎么核对岗位、怎么选测评？", label: "职业与工具对照",
+    { variant: "toolsCompare", id: "sample-comparison", title: "推荐的职业真的适合我吗？怎么核对岗位、怎么选测评？", label: "职业与工具对照",
       lead: "想试以前先查任务，卡在排班就问雇主，涉及准入去查当地资料。把这三件事分别问清，才能看出同名职位和相近职业的实际差异。",
       blocks: [
         { type: "cards", variant: "compare", columns: 2, title: "同叫流程分析专员，两份工作怎么核对？", caption: "以下均为模拟职缺。",
@@ -221,7 +218,7 @@ export const career94ZhFlagship = {
         { type: "links", items: [tools] },
       ],
     },
-    { id: "career-start", title: "免费职业测试怎么开始？需要注册吗？", label: "作答流程", tone: "dark",
+    { variant: "steps", id: "career-start", title: "免费职业测试怎么开始？需要注册吗？", label: "作答流程", tone: "dark",
       lead: "无需注册，约 12–15 分钟。按你平时的偏好作答，遇到确实没把握的问题可以跳过。",
       blocks: [
         { type: "cards", variant: "steps", columns: 4, items: [
@@ -234,7 +231,7 @@ export const career94ZhFlagship = {
         { type: "links", items: [link("结果如何保存", "#career-faq-8")] },
       ],
     },
-    { id: "career-evidence", title: "在线职业性格测试准吗？工作方式分数能说明什么？", label: "证据与边界",
+    { variant: "evidenceBoundary", id: "career-evidence", title: "在线职业性格测试准吗？工作方式分数能说明什么？", label: "证据与边界",
       lead: "信度看结果的一致性，效度看证据能否支持特定用途。题本和计分可复核，外部研究用于说明相关概念。公开分数应按本次作答的偏好解释。",
       blocks: [
         { type: "cards", variant: "evidence", columns: 2, items: [
@@ -246,7 +243,7 @@ export const career94ZhFlagship = {
         { type: "links", items: [science, validity, itemDesign, onet, hoff, link("复算一个轴分", "#career-scoring"), link("做一次七天验证", "#career-seven-days")] },
       ],
     },
-    { id: "career-seven-days", title: "职业匹配能预测工作满意度吗？测后七天怎么验证方向？", label: "七天验证",
+    { variant: "actionPlan", id: "career-seven-days", title: "职业匹配能预测工作满意度吗？测后七天怎么验证方向？", label: "七天验证",
       lead: "工作满意度还取决于团队、管理与实际条件。拿测评结果提出一个问题，再用公告、试做和访谈核实，比只看一个匹配分更接近真实工作。",
       blocks: [
         { type: "cards", columns: 2, items: [
@@ -267,9 +264,9 @@ export const career94ZhFlagship = {
         { type: "links", items: [worksheet, sample, guide, fit] },
       ],
     },
-    { id: "assessment-faq", title: "免费职业测试常见问题", label: "常见问题",
+    { variant: "faq", id: "assessment-faq", title: "免费职业测试常见问题", label: "常见问题",
       lead: "开答前可以先确认报告权益、分数用法和保存方式。",
-      blocks: [{ type: "faq" }],
+      blocks: [],
     },
   ],
 } satisfies Career94FlagshipContent;
