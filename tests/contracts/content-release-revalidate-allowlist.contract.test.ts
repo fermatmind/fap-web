@@ -509,6 +509,132 @@ describe("content release revalidate allowlist", () => {
     expect(decisions.rejected).toEqual([{ path: "", reason: "malformed_or_external_url" }]);
   });
 
+  const localeCases = [["en", "en"], ["zh-CN", "zh"], ["zh-TW", "zh-TW"]] as const;
+
+  async function release(content: Record<string, unknown>, paths: string[], urls?: string[]) {
+    const response = await POST(new NextRequest("https://fermatmind.com/api/content-release/revalidate", {
+      method: "POST",
+      body: JSON.stringify({ content, cache_signal: { paths, urls } }),
+    }));
+    return { status: response.status, receipt: await response.json() };
+  }
+
+  it.each(localeCases)("matches the strict native %s article receipt, including path order", async (locale, segment) => {
+    const slug = "cache-demo";
+    const index = `/${segment}/articles`;
+    const paths = [`/${segment}`, index, `${index}/${slug}`, "/llms.txt", "/llms-full.txt", "/sitemap.xml"];
+    const additional = locale === "en" ? ["/zh/articles", "/zh/articles/cache-demo"]
+      : locale === "zh-CN" ? ["/en/articles", "/en/articles/cache-demo"] : [];
+    const tags = [`article-detail:${locale}:${slug}`, `article-seo:${locale}:${slug}`];
+    const result = await release({ type: "article", locale, slug }, paths, paths);
+    expect(result).toEqual({
+      status: 200,
+      receipt: { ok: true, revalidated_paths: [...paths, ...additional], rejected_paths: [], invalidated_tags: tags },
+    });
+    expect(mocks.revalidatePath.mock.calls).toEqual([...paths, ...additional].map(path => [path]));
+    expect(mocks.revalidateTag.mock.calls).toEqual(tags.map(tag => [tag, { expire: 0 }]));
+  });
+
+  it("matches the old API path receipt during Web-first deployment, with TW tags", async () => {
+    const paths = ["/zh", "/zh/articles", "/zh/articles/cache-demo", "/llms.txt", "/llms-full.txt", "/sitemap.xml"];
+    const { receipt } = await release({ type: "article", locale: "zh-TW", slug: "cache-demo" }, paths, paths);
+    expect(receipt).toEqual({
+      ok: true,
+      revalidated_paths: [...paths, "/en/articles", "/en/articles/cache-demo"],
+      rejected_paths: [],
+      invalidated_tags: ["article-detail:zh-TW:cache-demo", "article-seo:zh-TW:cache-demo"],
+    });
+    expect(mocks.revalidatePath.mock.calls).toEqual(receipt.revalidated_paths.map((path: string) => [path]));
+  });
+
+  it.each(localeCases)("revalidates only the canonical %s detail and tag pair", async (locale, segment) => {
+    const path = `/${segment}/articles/cache-demo`;
+    const content = {
+      type: "article", locale, slug: "cache-demo", path_scope: "article_detail_only",
+      published_revision_id: 23, content_sha256: "a".repeat(64),
+    };
+    const { status, receipt } = await release(content, [path]);
+    expect(status).toBe(200);
+    const tags = [`article-detail:${locale}:cache-demo`, `article-seo:${locale}:cache-demo`];
+    expect(receipt).toEqual({ ok: true, revalidated_paths: [path], rejected_paths: [], invalidated_tags: tags });
+    expect(mocks.revalidatePath.mock.calls).toEqual([[path]]);
+    expect(mocks.revalidateTag.mock.calls).toEqual(tags.map(tag => [tag, { expire: 0 }]));
+  });
+
+  it.each([
+    ["/zh/articles/cache-demo"],
+    ["/zh-TW/articles/another-article"],
+    ["https://fermatmind.com/zh-TW/articles/cache-demo"],
+    ["/zh-TW/articles/cache-demo", "/sitemap.xml"],
+    ["/zh-TW/articles/cache-demo", "/zh-TW/articles/cache-demo"],
+  ])("fails closed for a TW exact request with invalid paths %j", async (...paths) => {
+    const { status } = await release({
+      type: "article", locale: "zh-TW", slug: "cache-demo", path_scope: "article_detail_only",
+      published_revision_id: 23, content_sha256: "a".repeat(64),
+    }, paths);
+    expect(status).toBe(400);
+    expect(mocks.revalidatePath).not.toHaveBeenCalled();
+    expect(mocks.revalidateTag).not.toHaveBeenCalled();
+  });
+
+  it.each(localeCases)("revalidates the %s career tag for each native event alias", async (locale, segment) => {
+    for (const type of ["job", "career_job", "career_job_detail"]) {
+      mocks.revalidatePath.mockClear();
+      mocks.revalidateTag.mockClear();
+      const path = `/${segment}/career/jobs/cache-demo`;
+      const tag = `career-detail:${locale}:cache-demo`;
+      const { receipt } = await release({ type, locale, slug: "cache-demo" }, [path], [path]);
+      expect(receipt).toEqual({ ok: true, revalidated_paths: [path], rejected_paths: [], invalidated_tags: [tag] });
+      expect(mocks.revalidatePath.mock.calls).toEqual([[path]]);
+      expect(mocks.revalidateTag.mock.calls).toEqual([[tag, { expire: 0 }]]);
+    }
+  });
+
+  it("admits existing public routes across the TW sections and resolves entertainment reader aliases", async () => {
+    const paths = [
+      "/zh-TW",
+      "/zh-TW/career/compare",
+      "/zh-TW/career-compare/acute-care-nurses-vs-critical-care-nurses",
+      "/zh-TW/career/guides",
+      "/zh-TW/personality/intp",
+      "/zh-TW/personality/big-five",
+      "/zh-TW/personality/enneagram",
+      "/zh-TW/topics/mbti",
+      "/zh-TW/learn/jung-archetypes/sage",
+      "/zh-TW/learn/career-planning/career-change-risk-ladder",
+      "/zh-TW/tests/eq-test-emotional-intelligence-assessment",
+      "/zh-TW/tests/explore/friendship-quiz",
+    ];
+    const expected = [...paths.slice(0, -1), "/zh-TW/tests/play/friendship-quiz"];
+    const { receipt } = await release({ locale: "zh-TW" }, paths, ["/zh-TW/tests/play/friendship-quiz"]);
+    expect(receipt).toEqual({ ok: true, revalidated_paths: expected, rejected_paths: [], invalidated_tags: [] });
+    expect(mocks.revalidatePath.mock.calls).toEqual(expected.map(path => [path]));
+  });
+
+  it("rejects private, unregistered, and protected expansion paths without calling Next cache", async () => {
+    const paths = [
+      "/zh-TW/tests/explore/unknown-entry",
+      "/zh-TW/tests/play/friendship-quiz/questions",
+      "/zh-TW/tests/explore/friendship-quiz/take",
+      "/zh-TW/tests/explore/friendship-quiz/results/synthetic-saved-result",
+      "/zh-TW/tests/explore/seven-sins-virtues-test/results/synthetic-frozen-result",
+      "/zh-TW/personality/infj",
+      "/zh-TW/personality/enneagram/unregistered",
+      "/zh-TW/career-compare/unknown-a-vs-b",
+      "/zh-TW/career-compare/electrical-engineers-vs-electricians",
+      "/zh-TW/learn/jung-archetypes/not-published",
+      "https://fermatmind.com/zh-TW/../zh-TW/articles/cache-demo",
+      "https://different.example/zh-TW/articles/cache-demo",
+      "/zh/zh-TW/articles/cache-demo",
+    ];
+    const { receipt } = await release({ locale: "zh-TW" }, paths);
+    expect(receipt.revalidated_paths).toEqual([]);
+    expect(receipt.rejected_paths).toHaveLength(paths.length);
+    expect(receipt.invalidated_tags).toEqual([]);
+    expect(mocks.revalidatePath).not.toHaveBeenCalled();
+    expect(mocks.revalidateTag).not.toHaveBeenCalled();
+  });
+
   it("requires valid content release authentication", async () => {
     mocks.authenticate.mockResolvedValueOnce({ ok: false, status: 401, errorCode: "UNAUTHORIZED", message: "invalid revalidation signature" });
     process.env.CONTENT_RELEASE_REVALIDATE_TOKEN = "release-token";
