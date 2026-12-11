@@ -497,7 +497,6 @@
 .evidence > strong { display: block; color: #ffe0af; font: 700 clamp(1.65rem,4.4vw,3.3rem)/1.2 var(--serif); }
 .evidence h3 { margin-block: .45rem; }
 .evidence p { margin: 0 0 .5rem; color: #e4eddf; }
-.tableWrap { margin: 0 0 .8rem; }
 .table { width: 100%; table-layout: fixed; border: 1px solid var(--line); background: #fff; border-spacing: 0; border-collapse: separate; border-radius: .8rem; overflow: hidden; font-size: .91rem; line-height: 1.45; }
 .table :is(th,td) { text-align: left; padding: .8rem; border-bottom: 1px solid var(--line); vertical-align: top; overflow-wrap: anywhere; }
 .table thead th, .table [data-current] { background: #deece0; }
@@ -597,23 +596,6 @@
   .sticky { display: none; }
   .practice, .job, .evidence, .formulaCard { break-inside: avoid; }
 }
-.mobileTableLabel { display: none; }
-@media (max-width: 560px) {
-  .tableWrap .table thead {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-  }
-  .tableWrap .table :is(tbody,tr,th,td) { display: block; }
-  .tableWrap .table tbody tr { padding: .5rem .75rem; border-bottom: 1px solid var(--line); }
-  .tableWrap .table tbody tr:last-child { border-bottom: 0; }
-  .tableWrap .table tbody :is(th,td) { border: 0; padding: .33rem 0; font-size: .86rem; }
-  .tableWrap .table tbody th { font-size: .95rem; }
-  .mobileTableLabel { display: block; color: var(--rust); font-size: .72rem; font-weight: 730; }
-}
-
 .page [data-assessment-slot="13"] details > p { margin: 0; padding: 0 .9rem .8rem; color: var(--muted); }
 .page [data-assessment-slot="06"] table thead { color: #18362b; }
 
@@ -1093,6 +1075,7 @@ body:has(.page[data-holland-flagship]) :global([data-site-footer] > .fm-footer-c
 .zhCareerRoleExample figcaption { padding: .65rem clamp(.7rem, 2vw, 1.1rem); color: var(--muted); font-size: .84rem; }
 
 .zhCareerToolWrap {
+  margin-block-end: .8rem;
   overflow: hidden;
   border: 1px solid #d4e3d6;
   border-radius: 1rem;
@@ -1122,38 +1105,6 @@ body:has(.page[data-holland-flagship]) :global([data-site-footer] > .fm-footer-c
   .zhCareerRoleTable :is(th,td) { padding: .53rem; font-size: .81rem; }
   .zhCareerRoleTable thead th { font-size: .9rem; }
 }
-@media (max-width: 560px) {
-  .zhCareerToolWrap .table tbody tr { padding: .75rem 1rem; }
-  .zhCareerRoleTable { display: block; }
-  .zhCareerRoleTable caption { display: block; }
-  .zhCareerRoleTable thead {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-  }
-  .zhCareerRoleTable tbody { display: block; }
-  .zhCareerRoleTable tbody tr {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .zhCareerRoleTable tbody th:first-child {
-    grid-column: 1 / -1;
-    width: auto;
-    padding: .5rem .7rem;
-    background: #e5f1e6;
-  }
-  .zhCareerRoleTable tbody td { display: block; padding: .55rem .7rem .7rem; }
-  .zhCareerRoleTable td::before {
-    display: block;
-    margin-bottom: .2rem;
-    color: #24543f;
-    font-weight: 700;
-    content: attr(data-role-label);
-  }
-}
-
 .page[data-holland-flagship] :is([id="holland-flow"], [id="holland-careers"]) > div > div:first-child > span::after {
   display: block;
   width: 1.45rem;
@@ -1393,4 +1344,300 @@ body:has(.page[data-holland-flagship]) :global([data-site-footer] > .fm-footer-c
 @media (max-width: 600px) {
   .zhScienceSources { grid-template-columns: minmax(0, 1fr); }
   .zhScienceTable { font-size: .8rem; }
+}
+
+/* Keep the long-form reading order on phones and use the full content width for text-heavy modules. */
+@media (max-width: 600px) {
+  .page[data-holland-flagship] {
+    --holland-mobile-section-space: 2.55rem;
+    --holland-mobile-card-radius: .85rem;
+  }
+
+  .page[data-holland-flagship] .hero { padding-block: .8rem 1.45rem; }
+  .hero nav { gap: .22rem .45rem; font-size: .75rem; }
+  .hero nav a { display: inline-flex; align-items: center; min-height: 44px; }
+  .hero nav + div { gap: 1.12rem; padding-top: .7rem; }
+  .hero .heroCopy h1 { margin-bottom: .6rem; font-size: clamp(1.85rem, 8.7vw, 2.15rem); line-height: 1.13; }
+  .hero .heroCopy .heroSubtitle { margin-block-start: .55rem; font-size: 1.05rem; }
+  .hero .heroCopy > p { margin-block: .65rem .8rem; font-size: .95rem; line-height: 1.57; }
+  .hero .actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1.13fr) minmax(0, 1fr);
+    gap: .45rem;
+  }
+  .hero .actions > :is(a,button) { min-width: 0; min-height: 48px; padding: .45rem .4rem; gap: .25rem; text-align: center; }
+  .hero .actions svg { flex: none; width: .9rem; }
+  .hero .actions + div { margin-top: .65rem; gap: .3rem .85rem; }
+  .hero [data-holland-hero-report] { border-radius: 1rem; }
+  .hero [data-holland-hero-report] [role="group"] {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: .3rem;
+  }
+  .hero [data-holland-hero-report] button { min-height: 44px; min-width: 0; white-space: normal; overflow-wrap: break-word; }
+  .sticky .primary { min-height: 44px; }
+
+  .page[data-holland-flagship] .practice { padding: .9rem .8rem 1rem; margin-block: 1rem .85rem; border-radius: 1rem; }
+  .practice[data-simplified-inline] h3 { margin-block: .8rem; font-size: 1.08rem; line-height: 1.48; }
+  .practice[data-simplified-inline] [role="radiogroup"] {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: .42rem;
+  }
+  .practice[data-simplified-inline] [role="radio"] {
+    grid-column: span 2;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 76px;
+    padding: .35rem .18rem;
+    gap: .2rem;
+    border-radius: .65rem;
+  }
+  .practice[data-simplified-inline] [role="radio"]:nth-child(4) { grid-column: 2 / span 2; }
+  .practice[data-simplified-inline] [role="radio"] > svg:first-child { width: 2.15rem; height: 1.85rem; }
+  .practice[data-simplified-inline] [role="radio"] > svg:last-child { inset: .25rem .25rem auto auto; width: .9rem; height: .9rem; }
+  .practice[data-simplified-inline] [role="radio"] > span { font-size: .82rem; line-height: 1.18; text-align: center; text-wrap: balance; }
+  .practice[data-simplified-inline] [data-holland-inline-instruction] { margin-top: .7rem; font-size: .81rem; }
+
+  .page[data-holland-flagship] [data-assessment-slot-nav] { margin-block: 1rem 1.6rem; padding: .75rem .8rem .55rem; border-radius: 1rem; }
+  .page[data-holland-flagship] [data-assessment-slot-nav] ol { grid-template-columns: minmax(0, 1fr); }
+  .page[data-holland-flagship] [data-assessment-slot-nav] > strong { margin-bottom: .25rem; }
+  .page[data-holland-flagship] [data-assessment-slot-nav] a {
+    align-items: center;
+    gap: .55rem;
+    padding-block: .38rem;
+    font-size: .875rem;
+    line-height: 1.36;
+  }
+  .page[data-holland-flagship] [data-assessment-slot] { padding-block: var(--holland-mobile-section-space); }
+  .page[data-holland-flagship] [data-assessment-slot] h2 {
+    font-size: clamp(1.6rem, 7vw, 1.875rem);
+    line-height: 1.18;
+    text-wrap: pretty;
+    overflow-wrap: break-word;
+  }
+  .page[data-holland-flagship] [data-assessment-slot] > div > div:first-child { margin-bottom: 1rem; }
+  .page [id^="holland-reference-"] { scroll-margin-top: 8.5rem; }
+  .page :is(.zhCodeComparison,.zhHistory,.zhEditorialBody,.zhScoringMethod,.zhRoleStories) { font-size: 1rem; line-height: 1.65; }
+
+  .zhHistoryFigure { margin-top: 1rem; padding: .85rem; }
+  .zhHistoryTimeline li { padding-inline-start: 1.45rem; padding-bottom: .8rem; }
+  .zhHistoryTimeline li:last-child { padding-bottom: 0; }
+  .zhHistoryTimeline li:not(:last-child)::before { bottom: -.4rem; }
+  .zhHistoryTimeline h4 { margin-top: .16rem; }
+  .zhHistoryTimeline a { display: inline-flex; align-items: center; min-height: 44px; margin-top: 0; }
+
+  .jobGrid { gap: .65rem; }
+  .page[data-holland-flagship] [id="holland-careers"] .job {
+    padding: .75rem .85rem;
+    border-top-width: 1px;
+    border-inline-start: 3px solid var(--dim-mark);
+    border-radius: var(--holland-mobile-card-radius);
+  }
+  .job header b { padding: .35rem .55rem; font-size: 1.14rem; }
+  .job p { margin-top: .4rem; }
+  .job > a { min-height: 44px; margin-block: 0; }
+  .page[data-holland-flagship] [id="holland-careers"] .job dl { padding-top: 0; }
+  .page[data-holland-flagship] [id="holland-careers"] .job dl > div { margin-top: .35rem; padding-top: .4rem; }
+  .page[data-holland-flagship] [id="holland-careers"] .job dl dd { margin-top: .1rem; }
+
+  .zhRoleGrid { gap: .55rem; }
+  .zhRolePortrait { gap: .28rem; padding: .65rem .35rem .45rem; }
+  .zhRolePortrait img { width: 64px; height: 64px; }
+  .page .zhRolePortrait h3 { min-height: 2.5em; font-size: .94rem; line-height: 1.25; overflow-wrap: anywhere; }
+  .zhRoleCardCopy { padding: .58rem; }
+  .zhRoleCardCopy p { font-size: .85rem; line-height: 1.46; }
+  .zhCodeCard, .zhScienceSources li { padding: .85rem; border-radius: var(--holland-mobile-card-radius); }
+  .zhScienceSources small { overflow-wrap: anywhere; line-height: 1.5; }
+  .zhScienceSources h4 a { display: inline-flex; align-items: center; min-height: 44px; }
+  .hexPlot button { width: 44px; height: 44px; }
+
+  .zhScoringPlot { padding: .78rem; }
+  .zhScoringFormula .formula { font-size: clamp(1.2rem, 6.3vw, 1.5rem); }
+  .zhScoringPlot text { font-size: 21px; }
+  .zhScoringPlot figcaption { font-size: .875rem; line-height: 1.52; }
+
+  .zhCareerRoleTable tbody td, .zhCareerToolWrap .table tbody td { line-height: 1.5; }
+  .zhCareerToolWrap .table th a { display: inline-flex; align-items: center; min-height: 44px; }
+
+  .zhAccuracyPlot { padding-top: 1.55rem; }
+  .zhAccuracyScale > div { font-variant-numeric: tabular-nums; }
+  .zhAccuracyScale [data-point] span { font-size: 1rem; }
+
+  .classroom { padding: .8rem; }
+  .timebar { gap: .12rem; }
+  .timebar span { min-width: 0; font-size: 1.05rem; line-height: 1.15; }
+  .classroom ol { gap: .5rem; }
+  .classroom ol li { padding: .55rem; border: 1px solid #cadecb; border-radius: .6rem; background: #f8fbf6; }
+  .classroom ol p { font-size: .875rem; line-height: 1.5; }
+
+  .page[data-holland-flagship] [id="holland-faq"] summary {
+    min-height: 44px;
+    padding: .69rem .85rem;
+    line-height: 1.42;
+    overflow-wrap: break-word;
+  }
+  .page[data-holland-flagship] [id="holland-faq"] details[open] { border-color: #a3c3ac; background: #fcfefa; }
+  .page[data-holland-flagship] [id="holland-faq"] details > p { font-size: .95rem; line-height: 1.64; }
+  .zhFinish { min-height: 0; margin-top: 1.65rem; padding: 1.85rem 1rem; }
+}
+
+.mobileScroll { display: contents; }
+.mobileScrollHint { display: none; }
+
+@media (max-width: 600px) {
+  .zhResultCopy > p { line-height: 1.72; }
+  .page .zhResultCopy ul { gap: 1.65rem; margin-block: 1.5rem .5rem; }
+  .zhResultCopy ul li {
+    display: grid;
+    grid-template-columns: 1.85rem minmax(0, 1fr);
+    align-items: start;
+    gap: .85rem;
+    font-size: 1rem;
+    line-height: 1.72;
+  }
+  .zhResultCopy ul li svg {
+    box-sizing: border-box;
+    width: 1.85rem;
+    height: 1.85rem;
+    padding: .4rem;
+    margin: 0;
+    border-radius: .64rem;
+  }
+
+  .mobileScroll {
+    display: block;
+    min-width: 0;
+    max-width: 100%;
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+  }
+  .mobileScroll:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
+  .page .mobileScrollHint {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    column-gap: .75rem;
+    max-width: none;
+    margin: 0;
+    padding: .48rem .72rem;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: .8rem;
+    line-height: 1.35;
+  }
+  .mobileScrollHint span { font-size: 1.1rem; line-height: 1; }
+
+  .zhHistoryFigure { padding: 0; overflow: hidden; }
+  .zhHistoryTimeline {
+    display: grid;
+    grid-template-columns: repeat(6, 9.25rem);
+    width: max-content;
+    gap: .55rem;
+    padding: .9rem .75rem .55rem;
+  }
+  .zhHistoryTimeline::before {
+    content: "";
+    position: absolute;
+    inset: 1.35rem calc(.75rem + 4.625rem) auto;
+    height: 2px;
+    background: #8fae9b;
+  }
+  .zhHistoryTimeline li,
+  .zhHistoryTimeline li:last-child {
+    display: grid;
+    grid-template-rows: 1.25rem 1fr;
+    padding: 0;
+    text-align: center;
+  }
+  .zhHistoryTimeline li:not(:last-child)::before { content: none; }
+  .zhHistoryTimeline li > span {
+    position: relative;
+    inset: auto;
+    grid-row: 1;
+    grid-column: 1;
+    justify-self: center;
+  }
+  .zhHistoryTimeline li > div { grid-row: 2; grid-column: 1; padding: .3rem .3rem 0; }
+  .zhHistoryFigure figcaption {
+    margin: 0;
+    padding: .72rem;
+    border-top: 1px solid var(--line);
+    background: #f8fbf6;
+  }
+
+  .zhCareerDecisionList {
+    grid-template-columns: repeat(3, 13rem);
+    width: max-content;
+    gap: .75rem;
+    margin-top: .85rem;
+  }
+  .zhCareerDecisionList::before { inset: 1rem .9rem auto; }
+  .zhCareerDecisionList li { padding: 0 .4rem 0 0; }
+  .zhCareerDecisionIcon {
+    position: relative;
+    inset: auto;
+    width: 2rem;
+    height: 2rem;
+    margin-bottom: .55rem;
+    border-radius: .55rem;
+  }
+  .page .zhCareerDecision .mobileScrollHint {
+    margin-top: .7rem;
+    padding-inline: 0;
+    border-color: #719b8666;
+    color: #d7eee0;
+  }
+
+  .mobileScroll > :is(.zhScoringTable, .zhScienceTable, .zhCareerRoleTable, .table) {
+    min-width: 31rem;
+    font-size: .9rem;
+  }
+  .mobileScroll > :is(.zhScoringTable, .zhScienceTable, .zhCareerRoleTable, .table) :is(th,td) {
+    padding: .65rem .72rem;
+    font-size: inherit;
+  }
+  .mobileScroll > .zhScoringTable thead th:nth-child(-n + 2) { width: 20%; }
+  .mobileScroll > .zhCareerRoleTable th:first-child { width: 21%; }
+  .mobileScroll > .table { min-width: 38rem; margin-top: 0; border-radius: 0; }
+  .zhScoringTableSection > .mobileScrollHint { border: 1px solid var(--line); border-top: 0; border-radius: 0 0 .65rem .65rem; background: #f5f8f3; }
+  .zhCareerRoleExample figcaption { border-top: 1px solid var(--line); }
+
+  .classroom ol {
+    grid-template-columns: repeat(4, 11.5rem);
+    width: max-content;
+    margin-block: .85rem .25rem;
+  }
+  .classroom ol li { padding: .7rem; }
+  .page .classroom .mobileScrollHint { margin-bottom: .55rem; padding-inline: 0; }
+
+  .page .zhEditorialDark > .zhFlowIntro {
+    text-align: center;
+    text-wrap: pretty;
+    font-size: 1rem;
+    line-height: 1.72;
+  }
+  .zhFlowSteps { gap: 1.65rem; margin-block: 2rem 1.4rem; }
+  .zhFlowSteps li {
+    position: relative;
+    align-items: center;
+    padding: 2.15rem 1.2rem 1.25rem;
+    border-radius: 1.15rem;
+    background: linear-gradient(155deg, #2a574b, #1a3e36);
+    text-align: center;
+  }
+  .zhFlowStepNumber {
+    position: absolute;
+    inset: -.78rem auto auto .95rem;
+    width: 2.3rem;
+    height: 2.3rem;
+    border: 2px solid #fbe4ca;
+    border-radius: 50%;
+    box-shadow: 0 0 0 4px #efc49426;
+  }
+  .page .zhFlowSteps h3 { margin-bottom: .65rem; font-size: 1.2rem; line-height: 1.38; }
+  .zhFlowSteps p { margin-bottom: 0; line-height: 1.67; }
+  .zhFlowExample { align-self: stretch; margin-top: .9rem; }
+
+  .zhFinish ul { align-items: center; gap: .85rem; }
+  .zhFinish li { text-align: center; }
 }

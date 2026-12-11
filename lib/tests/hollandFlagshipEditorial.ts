@@ -11,7 +11,7 @@ export function hollandEditorialFaq(locale: HollandLocale) {
   const t = hollandText(locale);
   return [
     {
-      question: t("", "What does the Holland career interest test measure?", "霍蘭德職業興趣測驗在測什麼？"),
+      question: t("", "What does the Holland career interest test measure?", "Holland 六型人格測驗（霍蘭德職業興趣測驗）在測什麼？"),
       answer: t("", "It measures how much you enjoy six kinds of work activity: Realistic, Investigative, Artistic, Social, Enterprising and Conventional. Troubleshooting equipment and explaining a problem can appeal for different reasons. Use the six scores to pick two or three types of activity you would like to try.", "測驗衡量你對六類工作活動的喜好：實作型 R、研究型 I、藝術型 A、社會型 S、企業型 E 和事務型 C。喜歡排除故障和喜歡解釋問題，可以分別查看對應的活動分數，再挑兩三類想進一步接觸或試做的活動。"),
     },
     {

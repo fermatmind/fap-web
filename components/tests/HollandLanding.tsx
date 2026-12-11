@@ -1,3 +1,4 @@
+import { HollandScrollRegion } from "./HollandScrollRegion";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, Check } from "lucide-react";
 import { TrackedEntryCtaLink } from "@/components/analytics/TrackedEntryCtaLink";
@@ -276,20 +277,22 @@ function HollandHistory({ locale }: { locale: HollandLocale }) {
       "把六型的關係畫出來，讓你知道哪些興趣適合一起探索。SDS、O*NET 等量表則把架構寫成題目，讓讀者從作答結果開始查找職業資料。",
     )}</p>
     <figure className={styles.zhHistoryFigure}>
-      <ol className={styles.zhHistoryTimeline}>
-        {getHollandHistory(locale).map(([year, title, summary, source, href]) => (
-          <li key={year}>
-            <div>
-              <strong>{year}</strong>
-              <h4>{title}</h4>
-              <p>{summary}</p>
-              <a href={href}>{source}</a>
-            </div>
-            <span aria-hidden="true" />
-          </li>
-        ))}
-      </ol>
-      <figcaption>{t("从职业选择理论、六边形分类，到能用来探索职业的兴趣量表", "From vocational choice theory to the hexagon and interest inventories used in career exploration", "從職業選擇理論、六邊形分類，到職涯探索用的興趣量表")}</figcaption>
+      <HollandScrollRegion labelId="holland-timeline-caption" locale={locale}>
+        <ol className={styles.zhHistoryTimeline}>
+          {getHollandHistory(locale).map(([year, title, summary, source, href]) => (
+            <li key={year}>
+              <div>
+                <strong>{year}</strong>
+                <h4>{title}</h4>
+                <p>{summary}</p>
+                <a href={href}>{source}</a>
+              </div>
+              <span aria-hidden="true" />
+            </li>
+          ))}
+        </ol>
+      </HollandScrollRegion>
+      <figcaption id="holland-timeline-caption">{t("从职业选择理论、六边形分类，到能用来探索职业的兴趣量表", "From vocational choice theory to the hexagon and interest inventories used in career exploration", "從職業選擇理論、六邊形分類，到職涯探索用的興趣量表")}</figcaption>
     </figure>
     <HollandHistoryScope locale={locale} />
   </div>;
@@ -379,14 +382,12 @@ export function HollandLanding({ start, locale = "zh" }: {
       </>,
       "holland-life-stages": <HollandLifeStages locale={locale} />,
       "holland-comparison": <HollandCareerChoices locale={locale}>
-      <div className={`${styles.tableWrap} ${styles.zhCareerToolWrap}`}><table className={`${iq.reference} ${styles.table}`}>
-        <caption>{t("四种测评的用途、题量和适用场景", "Four assessments: purpose, length and uses", "四種測驗的用途、題數和適用情境")}</caption><thead><tr>{tableHeaders.map(label => <th key={label} scope="col">{label}</th>)}</tr></thead>
+      <div className={styles.zhCareerToolWrap}><HollandScrollRegion labelId="holland-tool-table-caption" locale={locale} kind="table"><table className={`${iq.reference} ${styles.table}`}>
+        <caption id="holland-tool-table-caption">{t("四种测评的用途、题量和适用场景", "Four assessments: purpose, length and uses", "四種測驗的用途、題數和適用情境")}</caption><thead><tr>{tableHeaders.map(label => <th key={label} scope="col">{label}</th>)}</tr></thead>
         <tbody>{table.map(([heading, question, items, use, link]) => <tr key={heading} data-current={!link || undefined}>
           <th scope="row">{link ? <Link href={link} prefetch={false}>{heading} <ArrowUpRight size={14} aria-hidden /></Link> : heading}</th>
-          {[question, items, use].map((value, i) => <td key={value}>
-            <span className={styles.mobileTableLabel} aria-hidden="true">{tableHeaders[i + 1]}</span>{value}
-          </td>)}
-        </tr>)}</tbody></table></div>
+          {[question, items, use].map(value => <td key={value}>{value}</td>)}
+        </tr>)}</tbody></table></HollandScrollRegion></div>
       <Link className={styles.textLink} href={`${root}/career/tests`} prefetch={false}>{t("比较更多职业测评", "Compare more career assessments", "比較更多職涯測驗")}<ArrowRight size={16} aria-hidden /></Link>
       </HollandCareerChoices>,
       "holland-flow": <HollandTakingFlow locale={locale} action={action()} />,
@@ -460,7 +461,7 @@ export function HollandLanding({ start, locale = "zh" }: {
             t("免注册开答", "No account needed to start", "免註冊即可作答"),
             t("免费查看六维分数和三字代码", "Free scores and Holland Code", "免費查看六型分數與何倫碼"),
             t("附基础结果解读", "Basic interpretation included", "附基本結果解讀"),
-          ].map(benefit => <li key={benefit}><Check size={17} aria-hidden />{benefit}</li>)}
+          ].sort((first, second) => first.length - second.length).map(benefit => <li key={benefit}><Check size={17} aria-hidden />{benefit}</li>)}
         </ul>
       </div>
       </>,

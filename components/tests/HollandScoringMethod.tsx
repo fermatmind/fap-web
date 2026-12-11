@@ -1,3 +1,4 @@
+import { HollandScrollRegion } from "./HollandScrollRegion";
 import { ArrowRight } from "lucide-react";
 import { hollandText, type HollandLocale } from "@/lib/tests/hollandLanding";
 import styles from "./holland-flagship.module.css";
@@ -72,11 +73,13 @@ export function HollandScoringMethod({ locale }: { locale: HollandLocale }) {
     <section className={styles.zhScoringTableSection} id="holland-score-conversion-table" aria-labelledby="holland-score-conversion-heading">
       <h3 id="holland-score-conversion-heading">{t("38 分和 39 分，换算后差多少？", "How far apart are raw totals of 38 and 39?", "38 分和 39 分換算後差多少？")}</h3>
       <p>{t("原始总分为 38 时，100 × (38 − 10) ÷ 40 = 70。如果其中一题提高一档，其余不变，原始分变为 39，报告分升到 72.5。", "A raw total of 38 gives 70. If one answer goes up by one level and the rest stay the same, the raw total becomes 39 and the report score becomes 72.5.", "原始總分 38 換算為 70。如果其中一題提高一級，其餘作答不變，原始分變為 39，報告分升到 72.5。")}</p>
-      <table className={styles.zhScoringTable}>
-        <caption>{t("单维 10 题的原始总分与报告兴趣分对照", "Raw totals and report scores for one 10-item interest area", "單一興趣類型的 10 題原始總分與報告分數對照")}</caption>
-        <thead><tr><th scope="col">{t("原始总分", "Raw total", "原始總分")}</th><th scope="col">{t("报告兴趣分", "Report interest score", "報告興趣分數")}</th><th scope="col">{t("怎样产生这组分数", "How the total is obtained", "如何得到這個總分")}</th></tr></thead>
-        <tbody>{conversionExamples.map(([raw, detail]) => <tr key={raw}><th scope="row">{raw}</th><td>{scaleScore(raw)}</td><td>{detail}</td></tr>)}</tbody>
-      </table>
+      <HollandScrollRegion labelId="holland-scoring-table-caption" locale={locale} kind="table">
+        <table className={styles.zhScoringTable}>
+          <caption id="holland-scoring-table-caption">{t("单维 10 题的原始总分与报告兴趣分对照", "Raw totals and report scores for one 10-item interest area", "單一興趣類型的 10 題原始總分與報告分數對照")}</caption>
+          <thead><tr><th scope="col">{t("原始总分", "Raw total", "原始總分")}</th><th scope="col">{t("报告兴趣分", "Report interest score", "報告興趣分數")}</th><th scope="col">{t("怎样产生这组分数", "How the total is obtained", "如何得到這個總分")}</th></tr></thead>
+          <tbody>{conversionExamples.map(([raw, detail]) => <tr key={raw}><th scope="row">{raw}</th><td>{scaleScore(raw)}</td><td>{detail}</td></tr>)}</tbody>
+        </table>
+      </HollandScrollRegion>
     </section>
   </div>;
 }
