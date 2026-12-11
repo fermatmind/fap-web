@@ -23,7 +23,13 @@ describe("Career94 landing page", () => {
     const hero = main.querySelector<HTMLElement>("[data-career-hero]")!;
     const first = main.querySelector<HTMLElement>("[data-career-first]")!;
     const directory = main.querySelector<HTMLElement>("[data-assessment-slot-nav]")!;
-    expect(hero.querySelector("[data-holland-hero-report] [data-holland-radar]")).toBeInTheDocument();
+    const report = within(hero).getByRole("complementary", { name: "结果样例" });
+    expect(report).toHaveTextContent("A/C 并列");
+    expect(report).toHaveTextContent("免费基础可见");
+    expect(report).toHaveTextContent("深度报告展开（可选）");
+    expect(hero.querySelector("h1")?.previousElementSibling).toBeNull();
+    expect(within(hero).getByText("约 12–15 分钟").nextElementSibling).toHaveTextContent("无需注册");
+    expect(hero.querySelector("svg[data-holland-radar]")).not.toBeInTheDocument();
     expect(hero).not.toContainElement(first);
     expect(hero.nextElementSibling).toBe(first);
     expect(first.compareDocumentPosition(directory) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
@@ -34,12 +40,18 @@ describe("Career94 landing page", () => {
     expect(headings).toHaveLength(13);
     const toc = within(screen.getByRole("navigation", { name: "本页导览" })).getAllByRole("link");
     expect(toc.map(link => link.getAttribute("href"))).toEqual(headings.map(heading => `#${heading.closest("section")?.id}`));
-    expect(main.querySelectorAll("[data-career-scroll]")).toHaveLength(8);
-    expect(main.querySelectorAll("#career-jobs li")).toHaveLength(8);
+    expect(main.querySelectorAll("[data-career-scroll]")).toHaveLength(1);
+    expect(main.querySelectorAll("table")).toHaveLength(1);
+    expect(main.querySelectorAll("[data-career-spectra] ul > li")).toHaveLength(5);
+    expect(main.querySelectorAll("[data-career-modules] ul > li")).toHaveLength(4);
+    expect(main.querySelectorAll("[data-career-funnel] ol > li")).toHaveLength(3);
+    expect(main.querySelector("[data-career-formula]")).toHaveTextContent("6 − 2 = 4");
+    expect(main.querySelectorAll('[data-variant="steps"] > li')).toHaveLength(4);
+    expect(main.querySelectorAll('#career-jobs [data-variant="jobs"] > li')).toHaveLength(8);
     const internal = Array.from(main.querySelectorAll<HTMLAnchorElement>('a[href^="/"]'), a => a.getAttribute("href")!);
     expect(internal.every(href => href === "/" || href.startsWith("/zh/") && !href.includes("?"))).toBe(true);
     expect(new Set(internal).size).toBeLessThanOrEqual(30);
-    const scores = Array.from(main.querySelectorAll("[data-score-axis]"), li => li.querySelector("b")?.textContent);
+    const scores = Array.from(main.querySelectorAll("[data-career-result-overview] li[data-letter]"), li => li.querySelector("b")?.textContent);
     expect(scores).toEqual(["75", "100", "50", "25", "25", "50"]);
 
     const structuredFaq = JSON.parse(container.querySelector("#free-assessment-faq")!.textContent!);
@@ -102,7 +114,7 @@ describe("Career94 landing page", () => {
     expect(Array.from(editorial?.querySelectorAll("a") ?? [], link => link.getAttribute("href"))).toEqual([
       "/zh/science", "/zh/reliability-validity", "/zh/item-design-notes",
     ]);
-    expect(screen.getByRole("link", { name: "职业指南" })).toHaveAttribute("href", "/zh/career/guides");
+    expect(screen.getAllByRole("link", { name: "职业探索指南" })[0]).toHaveAttribute("href", "/zh/articles/career-confusion-test-map");
   });
 
   it("preserves canonical and cross-language metadata", () => {

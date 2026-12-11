@@ -28,12 +28,19 @@ export async function Career94SyntheticReport() {
   ]);
   if (free.kind !== "free" || deep.kind !== "deep") throw new Error("Unexpected Career94 sample report type.");
 
+  const { code, tie } = career94SyntheticInterest();
+
   return <main className={styles.page} data-career94-synthetic>
     <div className={styles.sampleHero}>
       <div className={styles.wrap}>
         <p className={styles.eyebrow}>Career94 公开样张 · 虚构案例</p>
         <h1><span>职业兴趣与工作方式</span><span>报告样张</span></h1>
-        <p>一位从事质量与流程分析约四年的人，想比较运筹分析与工业工程。可查看免费完整兴趣报告和同一份作答的可选深度报告示例。</p>
+        <p>一位从事质量与流程分析约四年的人，想比较运筹分析与工业工程。下面展示同一套 94 题虚构作答的免费报告与可选深度示例。</p>
+        <ul className={styles.sampleOverview} aria-label="样张摘要">
+          <li><strong>{code} · {tie.join("/")} 并列</strong><span>最想做的是研究分析与实际验证</span></li>
+          <li><strong>工时可预期 · 收入稳定</strong><span>两项条件重视度各 100</span></li>
+          <li><strong>不能接受固定夜班</strong><span>先向招聘方核对班次与交接</span></li>
+        </ul>
         <Link className={styles.primary} href="/zh/tests/career-planning-and-work-style-test">返回免费职业测试</Link>
       </div>
     </div>
@@ -47,15 +54,15 @@ export async function Career94SyntheticReport() {
             <Link href={`/zh/career/jobs/${role.slug}`}>{role.name}</Link>
           </li>)}</ul>
         </div>
-        <div className={styles.dark}>
-          <div className={styles.code}><strong>{career94SyntheticInterest().code}</strong><span>A/C 并列 · 0–100</span></div>
+        <div className={styles.sampleResult}>
+          <div className={styles.code}><strong>{code}</strong><span>{tie.join("/")} 并列 · 0–100</span></div>
           <Career94SampleScores labels={axisLabels} />
         </div>
       </div>
     </section>
     <section className={`${styles.wrap} ${styles.section}`} aria-labelledby="sample-deep">
       <h2 id="sample-deep">可选深度报告示例</h2>
-      <p>以下分项来自同一套虚构作答。真实作答后，深度报告按次自愿解锁，实际权益与报价以结果页为准。</p>
+      <p>以下分项来自同一套虚构作答。真实作答后，深度报告按次自愿解锁，有解锁报价时，中国大陆人民币标价为 ¥2.99，实价以结果页为准。</p>
       <div className={`${styles.cards} ${styles.two}`}>
         <section className={styles.card}><h3>五项工作方式偏好</h3>
           <dl>{workStyles.map(axis => <div key={axis.id}><dt>{axis.name}</dt><dd>{profile.axes.style[axis.id].score}</dd></div>)}</dl>
@@ -66,7 +73,12 @@ export async function Career94SyntheticReport() {
           <p>工时可预期和收入稳定均为 100。从岗位公告确认排班方式，再问招聘方收入构成和常规变动。</p>
         </section>
       </div>
-      <h3>现实约束与两岗比较</h3>
+      <h3>深度报告的岗位核对示例</h3>
+      <p>同一套作答在深度示例中给出以下岗位。先查任务与入门背景，再向具体团队核对班次。</p>
+      <ul className={styles.resultLinks}>{deep.directions.filter(role => role.lane === "A" || role.lane === "B").map(role => <li key={role.slug}>
+        <Link href={`/zh/career/jobs/${role.slug}`}>{role.name}</Link>
+      </li>)}</ul>
+      <h3>现实约束与编辑试做对照</h3>
       <p>这位作答者无法接受固定夜班。下列两条是为案例选取的探索方向；工作地点、值班安排和收入由具体招聘单位确认。</p>
       <div className={`${styles.cards} ${styles.two}`}>
         <article className={styles.card}><h3>运筹分析师</h3><p>写出人员与班次约束，比较两套安排。追问临时排班请求有多少、何时需要响应。</p><Link href="/zh/career/jobs/operations-research-analysts">查看运筹分析师档案</Link></article>

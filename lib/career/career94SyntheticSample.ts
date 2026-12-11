@@ -15,3 +15,18 @@ export function career94SyntheticProfile() {
   if (!isCareer94ProfilePayload(fixture.profile)) throw new Error("Invalid synthetic Career94 projection.");
   return fixture.profile;
 }
+
+export function career94SyntheticMethodExample() {
+  const items = [
+    { id: "career_v1_044", reverse: false },
+    { id: "career_v1_049", reverse: false },
+    { id: "career_v1_054", reverse: true },
+    { id: "career_v1_059", reverse: true },
+  ] as const;
+  const answers = items.map(({ id, reverse }) => {
+    const raw = fixture.answers[id];
+    return { id, reverse, raw, value: reverse ? 6 - raw : raw };
+  });
+  const mean = answers.reduce((sum, item) => sum + item.value, 0) / answers.length;
+  return { answers, mean, score: career94SyntheticProfile().axes.style.method_discretion.score };
+}

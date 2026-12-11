@@ -165,3 +165,36 @@
 .numberAxis span { position: absolute; bottom: 9px; transform: translateX(-50%); font-size: 14px; font-weight: 750; font-variant-numeric: tabular-nums; }
 .numberAxis span::after { content: ""; position: absolute; inset: auto auto -11px 50%; transform: translateX(-50%); width: 8px; height: 8px; border-radius: 50%; background: var(--mint); }
 .numberFigure figcaption { font-size: 14px; color: #d8eee3; }
+
+.sampleOverview {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .8rem;
+  padding: 0;
+  margin: 1.1rem 0 1.25rem;
+  list-style: none;
+}
+.sampleOverview li {
+  display: grid;
+  min-width: 0;
+  gap: .22rem;
+  padding: .75rem .9rem;
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+  background: #fffdfa;
+}
+.sampleOverview span { font-size: .9rem; color: var(--muted); }
+.sampleResult {
+  padding: 1rem 1.3rem;
+  border: 1px solid var(--edge);
+  border-radius: 16px;
+  background: #edf5ee;
+}
+.sampleResult .code strong { color: var(--forest); }
+.sampleResult .track { background: #ccded2; }
+.sampleResult .track span { background: #367d62; }
+
+@media (max-width: 600px) {
+  .sampleOverview { grid-template-columns: minmax(0, 1fr); gap: .5rem; }
+  .sampleResult { padding: .85rem; }
+}

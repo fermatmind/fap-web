@@ -2,18 +2,21 @@ import { career94ZhFlagship } from "./career94ZhLanding";
 import type { DisplayLocale } from "@/lib/i18n/locales";
 
 export type Career94Link = { label: string; href: string };
-export type Career94Card = { title: string; text: string; note?: string; link?: Career94Link };
-export type Career94Cell = string | Career94Link;
+type Field = { label: string; text: string };
+type Card = { title: string; text?: string; badge?: string; chips?: readonly string[]; fields?: readonly Field[]; link?: Career94Link };
+type Cell = string | Career94Link;
+type Group = "standard" | "jobs" | "tradeoffs" | "compare" | "evidence" | "steps" | "days" | "workshop";
 
 export type Career94Block =
-  | { type: "cards"; items: readonly Career94Card[]; columns: 2 | 3 | 4; tone?: "scope" | "matrix" | "tradeoffs" | "jobs" | "pool" | "life" | "steps" | "evidence" }
-  | { type: "rail"; title: string; items: readonly Career94Card[]; layout: "timeline" | "decision" | "activity"; durations?: readonly number[]; note?: string }
-  | { type: "table"; title: string; columns: readonly string[]; rows: readonly (readonly Career94Cell[])[]; layout: "science" | "scoring" | "career" | "tools" }
-  | { type: "formula"; title: string; formula: string; text: string; scale?: { label: string; points: readonly { value: number; label: string }[] } }
-  | { type: "scale"; title: string; label: string; points: readonly {value: number; label: string}[]; text: string }
-  | { type: "theory"; left: Career94Card; right: Career94Card; title: string }
+  | { type: "cards"; items: readonly Card[]; columns: 1 | 2 | 3 | 4; variant?: Group; title?: string; caption?: string }
+  | { type: "modules"; items: readonly (Card & { count: number; countLabel: string })[]; label: string }
+  | { type: "spectra"; items: readonly (Card & { axis: "coordination" | "method_discretion" | "task_switching" | "external_contact" | "physical_activity"; ends: readonly [string, string] })[]; scale: string }
+  | { type: "funnel"; items: readonly Card[]; sources: readonly Card[] }
+  | { type: "formula"; title: string; formula: string; reverse: string; direct: string; mean: string; unit: string }
+  | { type: "table"; title: string; columns: readonly string[]; rows: readonly (readonly Cell[])[] }
+  | { type: "note"; title: string; text: string }
   | { type: "links"; items: readonly Career94Link[] }
-  | { type: "sample"; title: string; checklist: readonly string[] }
+  | { type: "sample"; free: Card; deep: Card }
   | { type: "start" }
   | { type: "faq" };
 
@@ -29,32 +32,23 @@ export type Career94FlagshipContent = {
   title: string;
   description: string;
   heading: readonly string[];
-  eyebrow: string;
   intro: string;
+  trust: readonly string[];
   promises: readonly string[];
   start: Career94Link;
   resume: string;
-  entryNote?: string;
   sample: Career94Link;
   sampleLabels: readonly string[];
-  sampleCodeNote: string;
+  sampleCandidates: () => readonly { slug: string; name: string; task?: string }[];
   sampleCaption: string;
   samplePreview: {
-    title: string;
-    example: string;
-    tabs: readonly [string, string, string];
-    code: string;
-    tie: string;
-    score: string;
-    reading: string;
-    action: string;
-    tip: string;
+    title: string; example: string; tie: string; free: string; candidates: string; top: string; remaining: string;
+    deep: string; source: string; fields: readonly Field[];
   };
-  tradeoffLabels: { hours: string; income: string; learning: string };
-  labels: { sections: string; retakeCaption: string; scoreGap: string; scoringSteps: readonly Career94Card[] };
+  sections: string;
   toc: string;
   first: { progress: string; hint: string };
-  swipe: { cards: string; table: string };
+  swipe: string;
   chapters: Chapters;
   faq: readonly { question: string; answer: string }[];
   closing: string;
