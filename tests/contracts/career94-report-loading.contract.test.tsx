@@ -43,24 +43,28 @@ describe("Career94 separate sample reader", () => {
     expect(fetcher.mock.calls.every(([url]) => url.endsWith("/questions"))).toBe(true);
   });
 
-  it("localizes the public sample metadata and exposes two start links even if the report fails to load", async () => {
+  it("serves the mainland synthetic sample without network, session or result dependencies", async () => {
     const params = Promise.resolve({ locale: "zh" });
     const metadata = await generateMetadata({ params });
     expect(metadata).toMatchObject({
-      title: { absolute: "免费职业测试（94题）公开报告样例｜费马测试" },
-      description: expect.stringContaining("公开合成报告样例"),
+      title: { absolute: "职业兴趣与工作方式报告样张｜费马测试" },
+      description: expect.stringContaining("虚构 IRA"),
+      alternates: { canonical: expect.stringMatching(/\/zh\/reports\/samples\/career94$/) },
       robots: { index: false, follow: true },
     });
     expect(await generateMetadata({ params: Promise.resolve({ locale: "en" }) })).toEqual({
       title: "Career interest report sample | FermatMind", robots: { index: false, follow: true },
     });
-    vi.stubGlobal("fetch", vi.fn().mockResolvedValue({ ok: false }));
+    const fetcher = vi.fn();
+    vi.stubGlobal("fetch", fetcher);
     const { container } = render(await Career94SamplePage({ params }));
-    expect(screen.getByText("费马职业兴趣与工作偏好测评（94题）")).toBeVisible();
-    expect(screen.getByRole("link", { name: /免费开始 94 题测试/ })).toHaveAttribute("href", "/zh/career/assessment/take");
-    expect(screen.getByRole("link", { name: /开始我的免费职业测试/ })).toHaveAttribute("href", "/zh/career/assessment/take");
-    expect(await screen.findByRole("alert")).toHaveTextContent("示例报告暂时无法加载");
-    expect(container.querySelectorAll("main a")).toHaveLength(2);
+    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("职业兴趣与工作方式报告样张");
+    expect(screen.getByRole("heading", { name: "免费完整兴趣报告" })).toBeVisible();
+    expect(screen.getByRole("heading", { name: "可选深度报告示例" })).toBeVisible();
+    expect(screen.getByRole("link", { name: "免费开始 94 题测试" })).toHaveAttribute("href", "/zh/career/assessment/take");
+    expect(container.querySelectorAll('a[href*="/career/assessment/result/"]')).toHaveLength(0);
+    expect(fetcher).not.toHaveBeenCalled();
+    expect(sessionStorage.length).toBe(0);
   });
 
   it("does not call the network or fabricate a result when a private browser report is absent", () => {

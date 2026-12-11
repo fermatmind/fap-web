@@ -1,3 +1,4 @@
+import { career94SyntheticFirstQuestion as first } from "@/lib/career/career94SyntheticSample";
 import { LocalizedAssessmentLanding } from "@/components/tests/LocalizedAssessmentLanding";
 import { getLocalizedLanding } from "@/lib/tests/localized-landings";
 import { TrioLanding } from "@/components/tests/trio/TrioLanding";
@@ -10,7 +11,7 @@ import { traditionalSearchMetadata } from "@/lib/seo/traditionalSearchMetadata";
 import { buildBreadcrumbJsonLd, buildFAQPageJsonLd } from "@/lib/seo/generateSchema";
 import { JUNG_FORMS, freeAssessmentCopy, jungLandingCopy } from "@/lib/tests/freeAssessmentLanding";
 import { canonicalUrl } from "@/lib/site";
-import { career94ZhDescription, career94ZhTitle } from "@/lib/tests/career94ZhLanding";
+import { career94FlagshipContent } from "@/lib/tests/career94Flagship";
 
 type Landing = "career" | "jung";
 
@@ -19,33 +20,35 @@ export function freeAssessmentMetadata(assessment: Landing, locale: DisplayLocal
   const profile = locale === "zh" ? (assessment === "jung" ? trioProfiles.jung : null) : getLocalizedLanding(locale, assessment);
   const primary = locale === "zh-TW" ? "zh" : locale;
   const pathname = `/${locale}${copy.path}`;
-  const careerZh = assessment === "career" && locale === "zh";
+  const flagship = assessment === "career" ? career94FlagshipContent[locale] : undefined;
   const metadata = buildPageMetadata({
     locale: primary,
     pathname,
     canonicalPathname: `/${primary}${copy.path}`,
-    title: careerZh ? career94ZhTitle : profile?.seoTitle ?? copy.searchTitle,
-    description: careerZh ? career94ZhDescription : profile?.seoDescription ?? copy.intro,
+    title: flagship?.title ?? profile?.seoTitle ?? copy.searchTitle,
+    description: flagship?.description ?? profile?.seoDescription ?? copy.intro,
     noindex: !indexable,
     alternatesByLocale: { en: `/en${copy.path}`, zh: `/zh${copy.path}`, xDefault: `/en${copy.path}` },
   });
-  if (careerZh) {
-    return { ...metadata, title: { absolute: career94ZhTitle } };
-  }
-  if (locale !== "zh-TW") return metadata;
+  if (locale !== "zh-TW") return flagship ? { ...metadata, title: { absolute: flagship.title } } : metadata;
   const localized = traditionalSearchMetadata(pathname, {
     ...metadata,
     alternates: { ...metadata.alternates, canonical: pathname },
     openGraph: { ...metadata.openGraph, url: canonicalUrl(pathname), locale: "zh_TW" },
   });
-  return { ...localized, robots: indexable ? localized.robots : metadata.robots };
+  return { ...localized, ...(flagship && { title: { absolute: flagship.title }, description: flagship.description }), robots: indexable ? localized.robots : metadata.robots };
 }
 
 export function FreeAssessmentLanding({ assessment, locale }: {
   assessment: Landing;
   locale: DisplayLocale;
 }) {
-  if (assessment === "career" && locale === "zh") return <Career94Landing />;
+  const flagship = assessment === "career" ? career94FlagshipContent[locale] : undefined;
+  if (flagship) {
+    const formLocale = locale === "zh" ? "zh-CN" : locale === "en" ? "en" : undefined;
+    const question = formLocale ? { id: first.id, text: first.text[formLocale], anchors: first.anchors[formLocale], skip: first.skip[formLocale] } : undefined;
+    return <Career94Landing copy={flagship} question={question} />;
+  }
   const takeLocale = locale === "zh-TW" ? "zh" : locale;
   if (locale !== "zh") {
     const english = locale === "en";
