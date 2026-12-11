@@ -4,6 +4,8 @@ import type { ComponentProps } from "react";
 import { useMemo, type MouseEventHandler } from "react";
 import Link from "next/link";
 import { usePathname, useSearchParams } from "next/navigation";
+import type { DisplayLocale } from "@/lib/i18n/locales";
+import { career94PublicEntryHref, trackCareer94Entry } from "@/lib/career/entryAttribution";
 import { TrackedEntryCtaLink } from "@/components/analytics/TrackedEntryCtaLink";
 import {
   appendAttributionParamsToHref,
@@ -26,7 +28,35 @@ type SeoTrackedCtaLinkProps = Omit<ComponentProps<typeof Link>, "href"> &
     href: string;
   };
 
-export function SeoTrackedCtaLink({
+type Career94EntryLinkProps = Omit<SeoTrackedCtaLinkProps, "locale"> & { locale: DisplayLocale };
+
+export function Career94EntryLink({
+  href, locale, sourceRouteFamily, sourceSlug, sourcePath, contentId, topicId, translationGroupId, ctaId,
+  ctaPriority, targetAction, targetTestSlug, formCode, scaleCode, attributionPayload, onClick, ...props
+}: Career94EntryLinkProps) {
+  const destination = career94PublicEntryHref(href, locale);
+  return (
+    <Link {...props} href={destination ?? href} data-career94-entry-link="" prefetch={props.prefetch ?? false}
+      onClick={event => {
+        onClick?.(event);
+        if (destination && !event.defaultPrevented) {
+          trackCareer94Entry(event.nativeEvent, event.currentTarget, {
+            href, locale, sourceRouteFamily, sourceSlug, sourcePath, contentId, topicId, translationGroupId, ctaId,
+            ctaPriority, targetAction, targetTestSlug, formCode, scaleCode, attributionPayload,
+          });
+        }
+      }}
+    />
+  );
+}
+
+export function SeoTrackedCtaLink(props: SeoTrackedCtaLinkProps) {
+  return career94PublicEntryHref(props.href, props.locale)
+    ? <Career94EntryLink {...props} />
+    : <GenericSeoTrackedCtaLink {...props} />;
+}
+
+function GenericSeoTrackedCtaLink({
   locale,
   sourceRouteFamily,
   sourceSlug,

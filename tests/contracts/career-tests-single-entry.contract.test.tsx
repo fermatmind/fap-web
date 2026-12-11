@@ -31,8 +31,8 @@ describe("career tests single entry contract", () => {
 
     expect(source).toContain("Breadcrumb");
     expect(source).toContain('withLocale("/career")');
-    expect(source).toContain("职业测试");
-    expect(source).toContain("Career tests");
+    expect(source).toContain("职业探索工具");
+    expect(source).toContain("Career exploration tools");
   });
 
   it("removes the topics index entry from the article header menu", () => {

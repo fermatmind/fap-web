@@ -12,6 +12,7 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { AnswerSurfaceSection } from "@/components/content/AnswerSurfaceSection";
 import { ArticleResponsiveImage } from "@/components/content/ArticleResponsiveImage";
+import { career94PublicEntryHref } from "@/lib/career/entryAttribution";
 import { AttributedCmsLinkHydrator } from "@/components/content/AttributedCmsLinkHydrator";
 import { AttributedSanitizedCmsHtml } from "@/components/content/AttributedSanitizedCmsHtml";
 import { PublicTopicEdgeModule } from "@/components/public-topic-graph/PublicTopicEdgeRenderer";
@@ -157,6 +158,7 @@ function renderArticleBody(article: CmsArticle, locale: Locale, canonicalPath: s
           wrapPlainTextFences: true,
           editorial: editorialOptions,
           highlightEditorialConclusions: true,
+          linkDestination: href => career94PublicEntryHref(href, locale) ?? href,
           compactMatrixHeaders: locale === "en" && article.slug === "iq-test-tool-guide"
             ? ["Row", "First cell", "Second cell", "Third cell"]
             : undefined,

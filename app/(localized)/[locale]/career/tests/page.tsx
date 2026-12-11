@@ -40,10 +40,10 @@ type Copy = {
 
 const COPY = {
   zh: {
-    title: "职业测试怎么选：霍兰德 60 题、职业规划 94 题、MBTI 与大五的适用边界",
-    description: "按需求比较四种工具的结果和边界。探索喜欢的任务、梳理转行条件、回看协作偏好，或观察连续行为特质。",
-    h1: "职业测试怎么选：霍兰德 60 题、职业规划 94 题、MBTI 与大五的适用边界",
-    intro: "先想清楚你要做什么决定。下表按问题给出入口，再用真实任务和岗位条件核对结果。",
+    title: "职业探索工具比较与兴趣代码目录",
+    description: "比较四种工具的结果与适用范围。已有兴趣代码，可直接查对应职业的日常任务和相近组合。",
+    h1: "比较职业探索工具，按兴趣代码查工作任务",
+    intro: "从你要做的决定出发，比较四种工具各自能提供什么。已有兴趣代码，可以直接查相关职业的日常工作任务。",
     mapTitle: "按问题选择测评",
     assessmentMap: [
       { goal: "想看喜欢的工作活动", test: "霍兰德职业兴趣测试（60 题）", path: "/tests/holland-career-interest-test-riasec" },
@@ -64,31 +64,31 @@ const COPY = {
       { title: "MBTI 和霍兰德结果不一致时，怎样继续探索", href: "/articles/mbti-vs-holland-career-choice" },
       { title: "为什么大五特质不能换成 RIASEC 兴趣代码", href: "/articles/big-five-vs-riasec-personality-traits-and-career-interests" },
     ],
-    scopeTitle: "选择职业测试前，先分清三个问题",
+    scopeTitle: "比较前先分清兴趣、能力和条件",
     scope: [
       { title: "我喜欢做什么？", body: "职业兴趣测评帮助整理你愿意投入的活动与工作环境，不能直接判断你已经具备哪些技能。" },
       { title: "我能完成什么？", body: "结合课程、作品、项目经历和实际任务表现判断能力，不能用兴趣分数代替能力证据。" },
       { title: "这份工作符合我的条件吗？", body: "继续核对价值取舍、教育与资格要求、工作条件和现实机会。一次测试不能替你决定职业。" },
     ],
-    nextTitle: "做完职业兴趣测试，接下来怎么用？",
+    nextTitle: "按你的下一步使用结果",
     next: [
       { title: "读懂六维兴趣与三字代码", body: "保留完整分布和分数差距；方向接近时，一起探索，不必强选唯一类型。", href: "/articles/riasec-holland-career-interest-test-explained" },
       { title: "了解职业与真实工作任务", body: "从职业中心继续查找工作内容和探索路径，结合入行条件形成候选方向。", href: "/career" },
       { title: "制定职业探索行动", body: "阅读职业路径指南，用小项目、访谈或课程体验补充判断依据。", href: "/career/guides" },
       { title: "下载结果解读与职业探索 PDF 工作表", body: "免费预览和打印兴趣记录与行动计划；这不是量表题本或个人报告。", href: "/career/interest-worksheet" },
     ],
-    faqTitle: "关于职业测试的常见问题",
+    faqTitle: "选择工具与查代码常见问题",
     faq: [
-      { question: "职业测试和职业兴趣测试有什么区别？", answer: "职业测试是较宽泛的说法。不同工具可能关注兴趣、人格、价值观或能力；费马这里提供的 RIASEC 测评关注职业兴趣。选择前先核对具体工具测什么、输出什么。" },
-      { question: "这里的职业兴趣测试免费吗？", answer: "费马霍兰德 60 题可免费完成并查看六维兴趣分布与三字代码。" },
-      { question: "测完就能知道最适合我的职业吗？", answer: "结果可以帮助提出探索方向，不能保证某项职业适合你或证明岗位胜任力。还需要结合技能、工作条件和实际体验验证。" },
+      { question: "兴趣、工作方式和能力问题该选哪种工具？", answer: "只想整理喜欢的活动，可以看霍兰德 60 题。同时在意工作方式、工时和收入条件，可以看职业规划 94 题。沟通偏好和连续行为特质分别看 MBTI 和大五。能力要用实际任务和作品核对。" },
+      { question: "已经有兴趣代码，下一步怎么查？", answer: "从兴趣代码目录找同码和相近组合，比较职业的日常活动。分数接近时可以保留多个方向。" },
+      { question: "怎样用结果缩小职业候选？", answer: "先找两三个候选职业，核对工作任务、资格、工时和收入条件，再挑一件真实任务试做。" },
     ],
   },
   en: {
-    title: "Which career test should I take? Holland, Career 94, MBTI and Big Five",
-    description: "Compare four tools for exploring work interests, planning a career change, reflecting on collaboration preferences or reading continuous traits.",
-    h1: "Which career test should you take? Holland, Career 94, MBTI and Big Five",
-    intro: "Pick the question that matters for your next decision. Then check what the result suggests against actual tasks and job conditions.",
+    title: "Career Exploration Tools & Interest Code Directory",
+    description: "Compare what four tools measure and how to use the results. If you have an interest code, browse related occupations and their daily tasks.",
+    h1: "Compare career exploration tools and browse interest codes",
+    intro: "Compare what each tool can tell you about your next career decision. If you already have an interest code, go straight to related occupations and their daily tasks.",
     mapTitle: "Choose by the question you want to answer",
     assessmentMap: [
       { goal: "Which daily tasks do I enjoy?", test: "Holland Code interest assessment (60 questions)", path: "/tests/holland-career-interest-test-riasec" },
@@ -109,24 +109,24 @@ const COPY = {
       { title: "How to explore different MBTI and Holland results", href: "/articles/mbti-vs-holland-code-career-choice" },
       { title: "Why Big Five traits cannot become a RIASEC code", href: "/articles/big-five-vs-riasec-personality-traits-and-career-interests" },
     ],
-    scopeTitle: "Three questions to separate before choosing a career test",
+    scopeTitle: "Separate interests, skills and work conditions",
     scope: [
       { title: "What do I enjoy doing?", body: "An interest assessment organizes activities and work environments you would like to explore. It does not establish the skills you already have." },
       { title: "What can I do?", body: "Use coursework, portfolios, projects and performance on real tasks to assess skills. Interest scores cannot replace evidence of capability." },
       { title: "Does the work fit my circumstances?", body: "Check values, education and qualification requirements, working conditions and opportunities. One test cannot choose a career for you." },
     ],
-    nextTitle: "What should you do after a career interest test?",
+    nextTitle: "Use the results to plan your next step",
     next: [
       { title: "Read your six interests and Holland Code", body: "Keep the full profile and score differences in view. Explore close interests together rather than forcing one type.", href: "/articles/what-is-riasec-holland-code-career-interest-test" },
       { title: "Explore careers and real work activities", body: "Use the career center to continue exploring work and entry requirements, then build a shortlist.", href: "/career" },
       { title: "Plan your next exploration step", body: "Use career guides to plan a small project, conversation or course experience that adds practical evidence.", href: "/career/guides" },
       { title: "Download the results and career exploration PDF worksheet", body: "Preview and print interest notes and an action plan for free. Not a questionnaire or personal report.", href: "/career/interest-worksheet" },
     ],
-    faqTitle: "Career test questions",
+    faqTitle: "Questions about choosing tools and browsing codes",
     faq: [
-      { question: "How is a career test different from a career interest test?", answer: "Career test is a broad term. Different tools may address interests, personality, values or abilities. The RIASEC assessment offered here focuses on career interests. Check each tool's purpose and outputs before choosing." },
-      { question: "Is this career interest test free?", answer: "FermatMind’s 60-question Holland Code test is free to complete and shows all six interest areas and your three-letter code." },
-      { question: "Will the test identify the perfect career for me?", answer: "Results suggest directions to explore. They do not guarantee career fit or establish job competence. Consider skills, working conditions and real experience as well." },
+      { question: "Which tool should I use for interests, work style or skills?", answer: "Use Holland 60 for activities you enjoy, or Career Planning 94 to consider work style, hours and income alongside interests. Use MBTI-style preferences for collaboration and Big Five for traits. Check skills against actual work and work samples." },
+      { question: "How do I look up an interest code I already have?", answer: "Browse the interest code directory for the same code and related combinations. Compare daily work tasks and keep several directions open if your interest scores are close." },
+      { question: "How can I use the results to narrow my career options?", answer: "Shortlist two or three roles, check their tasks, qualifications, hours and income conditions, and try one real task." },
     ],
   },
 } satisfies Record<Locale, Copy>;
@@ -143,10 +143,10 @@ function translateCareerTestsCopy<T>(value: T, translate: (text: string) => stri
 }
 
 const TAIWAN_SELECTION = {
-  title: "職涯測驗怎麼選？霍蘭德 60 題、職涯規劃 94 題、MBTI 與大五比較",
-  description: "從想做的工作、轉職條件、溝通習慣與行為傾向，選擇適合當下問題的職涯測驗。掌握四種工具的結果和限制。",
-  h1: "職涯測驗怎麼選？霍蘭德 60 題、職涯規劃 94 題、MBTI 與大五比較",
-  intro: "先想清楚現在要作什麼決定，再用實際工作和職缺條件查核測驗結果。何倫碼是霍蘭德職業興趣測驗的結果之一。",
+  title: "職涯探索工具比較與興趣代碼索引",
+  description: "比較四種工具的用途與結果。手上已有興趣代碼，可直接查相關職業與日常工作任務。",
+  h1: "比較職涯探索工具，依興趣代碼查工作任務",
+  intro: "先想想眼前要做的職涯決定，再比較四種工具各自能提供什麼。已有興趣代碼，可以直接查相關職業的日常工作任務。",
   mapTitle: "依你的問題選測驗",
   assessmentMap: [
     { goal: "想知道喜歡哪些日常工作", test: "霍蘭德職業興趣測驗（60 題）", path: "/tests/holland-career-interest-test-riasec" },
@@ -163,14 +163,27 @@ const TAIWAN_SELECTION = {
     { subject: "使用限制", holland: "無法證明技能、資格或職涯成功率。", career: "無法預測實際工時或薪資，也不能判定職務勝任能力。", mbti: "無法取代職業興趣或能力評估。", bigFive: "無法換算成興趣代碼，也不能用來決定錄取。" },
   ],
   comparisonNote: "依眼前的問題選一種即可。費馬自編的 MBTI 風格題本用於偏好反思。作職涯決定前，還要查核職缺資訊與實際任務。",
+  scopeTitle: "比較前先分清興趣、能力與工作條件",
+  nextTitle: "依下一步使用結果",
+  faqTitle: "選工具與查興趣代碼的常見問題",
+  faq: [
+    { question: "想了解興趣、工作方式或能力，該用哪種工具？", answer: "想整理喜歡的活動，可以看霍蘭德 60 題。還想一起考量工作方式、工時與收入，可以看職涯規劃 94 題。想了解溝通習慣或連續特質，可分別參考 MBTI 與大五。能力要用實作與作品查核。" },
+    { question: "已有興趣代碼，下一步怎麼查？", answer: "從興趣代碼索引找相同或相近的組合，比較職業的日常任務。分數接近時，可以保留幾個方向一起探索。" },
+    { question: "怎麼用結果縮小職涯選項？", answer: "先挑兩三個職業，確認工作任務、資格、工時與收入條件，再選一項實際任務試做。" },
+  ],
 } satisfies Partial<Copy>;
 
 async function readCareerTestsCopy(params: PageProps["params"]) {
   const displayLocale = (await params).locale;
   const traditional = displayLocale === "zh-TW";
   const locale = traditional ? "zh" : resolveLocale(displayLocale);
-  const translate = traditional ? await loadTraditionalAssessmentText() : (text: string) => text;
+  const translateTraditional = traditional ? await loadTraditionalAssessmentText() : null;
+  const translate = (text: string) => translateTraditional ? translateTraditional(text).replaceAll("程式碼", "代碼") : text;
   const copy = traditional ? { ...translateCareerTestsCopy(COPY[locale], translate), ...TAIWAN_SELECTION } : COPY[locale];
+  if (traditional) {
+    const [interestGuide, ...otherSteps] = copy.next;
+    copy.next = [{ ...interestGuide, title: "讀懂六項興趣與三字代碼" }, ...otherSteps];
+  }
   return { locale, traditional, translate, copy };
 }
 
@@ -200,7 +213,7 @@ export default async function CareerTestsPage({ params }: PageProps) {
   const breadcrumbs = [
     { name: traditional ? "首頁" : locale === "zh" ? "首页" : "Home", path: withLocale("/") },
     { name: traditional ? "職涯" : locale === "zh" ? "职业" : "Career", path: withLocale("/career") },
-    { name: traditional ? "職涯測驗" : locale === "zh" ? "职业测试" : "Career tests", path: canonicalPath },
+    { name: traditional ? "職涯探索工具" : locale === "zh" ? "职业探索工具" : "Career exploration tools", path: canonicalPath },
   ];
 
   const { "@context": context, ...collection } = buildCollectionPageJsonLd({
@@ -224,9 +237,14 @@ export default async function CareerTestsPage({ params }: PageProps) {
       <header className="mx-auto max-w-4xl space-y-3" data-testid="career-tests-hero">
         <h1 className="m-0 text-[26px] font-semibold leading-tight tracking-tight text-slate-950 md:text-5xl">{copy.h1}</h1>
         <p className="m-0 max-w-2xl text-sm leading-6 text-slate-600 md:text-base">{copy.intro}</p>
-        <a href="#career-tests-comparison" data-first-cta className="inline-flex min-h-11 items-center font-medium underline underline-offset-4">
-          {traditional ? "查看四種測驗比較" : locale === "zh" ? "查看四种测试的对比" : "Compare all four tests"}
-        </a>
+        <div className="flex flex-wrap gap-x-6 gap-y-1">
+          <a href="#career-tests-comparison" data-first-cta className="inline-flex min-h-11 items-center font-medium underline underline-offset-4">
+            {traditional ? "比較四種工具" : locale === "zh" ? "比较四种工具" : "Compare the four tools"}
+          </a>
+          <a href="#career-interest-pilot-links" className="inline-flex min-h-11 items-center font-medium underline underline-offset-4">
+            {traditional ? "查興趣代碼" : locale === "zh" ? "查兴趣代码" : "Browse interest codes"}
+          </a>
+        </div>
       </header>
 
       <section aria-label={copy.mapTitle} className="mx-auto grid max-w-4xl grid-cols-2 gap-2 lg:grid-cols-4" data-testid="career-tests-selection-map">
@@ -297,7 +315,7 @@ export default async function CareerTestsPage({ params }: PageProps) {
       </section>
 
       <section aria-labelledby="career-code-samples" className="mx-auto max-w-4xl space-y-4" data-testid="career-code-samples">
-        <h2 id="career-code-samples" className="m-0 text-2xl font-semibold">{translate(locale === "zh" ? "从三字代码走到一次真实任务探索" : "Turn a three-letter code into a task to explore")}</h2>
+        <h2 id="career-code-samples" className="m-0 text-2xl font-semibold">{traditional ? "從三碼興趣組合開始探索工作任務" : locale === "zh" ? "从三字代码走到一次真实任务探索" : "Turn a three-letter code into a task to explore"}</h2>
         <p className="m-0 text-sm leading-7 text-slate-600">{translate(locale === "zh" ? "三个样本分别比较检修、设计和帮助学习中的活动。职业按任务选作探索示例，保留完整六维，不是个人匹配排名。" : "Compare activities in repair, design, and helping people learn. Occupations illustrate tasks to explore; keep your full six-interest profile rather than treating these as a personal fit ranking.")}</p>
         <ul className="m-0 grid list-none gap-4 p-0 md:grid-cols-3">
           {[
@@ -315,7 +333,7 @@ export default async function CareerTestsPage({ params }: PageProps) {
 
       <section aria-labelledby="career-interest-pilot-links" className="mx-auto max-w-4xl space-y-3">
         <h2 id="career-interest-pilot-links" className="m-0 text-2xl font-semibold">
-          {translate(locale === "zh" ? "比较同码与相近兴趣的工作任务" : "Compare work tasks across related interest codes")}
+          {traditional ? "依興趣代碼查工作任務" : locale === "zh" ? "比较同码与相近兴趣的工作任务" : "Compare work tasks across related interest codes"}
         </h2>
         <ul className="m-0 grid list-none gap-3 p-0 sm:grid-cols-2">
           {CAREER_INTEREST_PILOTS.map((code) => (
@@ -372,7 +390,7 @@ export default async function CareerTestsPage({ params }: PageProps) {
           <ol className="m-0 list-decimal space-y-6 pl-6">
             <li className="pl-1">
               <h3 className="m-0 text-lg font-semibold">Find work activities you want to explore</h3>
-              <p className="m-0 mt-2 text-sm leading-7 text-slate-600">FermatMind’s RIASEC test gives you six interest scores and a three-letter code. For another interest exploration tool, the O*NET Interest Profiler links interests to occupations in the US O*NET system. These are separate assessments; their scores are not interchangeable.</p>
+              <p className="m-0 mt-2 text-sm leading-7 text-slate-600">Use the comparison above to choose a tool. For a US-specific resource, the O*NET Interest Profiler links interests to occupations in the US O*NET system. Its scores are not interchangeable with FermatMind results.</p>
               <OfficialCareerToolLink href="https://onetinterestprofiler.org/" resourceKey="onet_interest_profiler" className="mt-2 inline-block text-sm underline underline-offset-4">O*NET Interest Profiler — external site</OfficialCareerToolLink>
             </li>
             <li className="pl-1">

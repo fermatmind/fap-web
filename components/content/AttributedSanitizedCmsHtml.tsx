@@ -1,5 +1,6 @@
 "use client";
 
+import { cleanCareer94AnchorsInSanitizedHtml } from "@/lib/career/entryAttribution";
 import { useMemo } from "react";
 import { prepareArticleHtml, sanitizeCmsHtml, type CmsHtmlSanitizeOptions } from "@/lib/cms/sanitizeCmsRichText";
 import { AttributedCmsLinkHydrator } from "@/components/content/AttributedCmsLinkHydrator";
@@ -32,8 +33,13 @@ export function AttributedSanitizedCmsHtml({
   editorialHeadingAnchors,
 }: AttributedSanitizedCmsHtmlProps) {
   const sanitizedHtml = useMemo(
-    () => editorialHeadingAnchors ? prepareArticleHtml(html, locale).html : sanitizeCmsHtml(html, { internalLinkLabels, locale, minimumHeadingLevel }),
-    [html, internalLinkLabels, locale, minimumHeadingLevel, editorialHeadingAnchors]
+    () => {
+      const sanitized = editorialHeadingAnchors
+        ? prepareArticleHtml(html, locale).html
+        : sanitizeCmsHtml(html, { internalLinkLabels, locale, minimumHeadingLevel });
+      return sourceRouteFamily === "article_detail" ? cleanCareer94AnchorsInSanitizedHtml(sanitized, locale) : sanitized;
+    },
+    [html, internalLinkLabels, locale, minimumHeadingLevel, editorialHeadingAnchors, sourceRouteFamily]
   );
 
   return (
