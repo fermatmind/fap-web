@@ -2,6 +2,18 @@ import styles from "./AssessmentTake.module.css";
 import { BrandLogo } from "@/components/layout/BrandLogo";
 import { LiveCompletedCounter } from "@/components/marketing/LiveCompletedCounter";
 
+export function QuizTakeProgress({ progressText, percent }: { progressText: string; percent: number }) {
+  return <>
+    <div className={styles.progressMeta}>
+      <span>{progressText}</span>
+      <span className={styles.percent}>{percent}%</span>
+    </div>
+    <div className={styles.progress} role="progressbar" aria-label={progressText} aria-valuenow={percent} aria-valuemin={0} aria-valuemax={100}>
+      <div style={{ width: `${Math.max(0, Math.min(100, percent))}%` }} />
+    </div>
+  </>;
+}
+
 export function QuizTakeHeaderV2({
   brand,
   completedPrefix,
@@ -45,13 +57,7 @@ export function QuizTakeHeaderV2({
             <p className={styles.time}>{estimatedTimeLabel} {estimatedMinutes} {minutesUnit}</p>
           ) : null}
         </div>
-        <div className={styles.progressMeta}>
-          <span>{progressText}</span>
-          <span className={styles.percent}>{percent}%</span>
-        </div>
-        <div className={styles.progress} role="progressbar" aria-label={progressText} aria-valuenow={percent} aria-valuemin={0} aria-valuemax={100}>
-          <div style={{ width: `${Math.max(0, Math.min(100, percent))}%` }} />
-        </div>
+        <QuizTakeProgress progressText={progressText} percent={percent} />
       </header>
     );
   }

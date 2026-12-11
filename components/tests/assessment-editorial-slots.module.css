@@ -1,0 +1,34 @@
+.editorial .toc { margin-block: 1.5rem clamp(1.25rem, 3.5vw, 3.2rem); }
+.editorial .toc a { min-height: 44px; padding-block: .35rem; border-bottom: 1px solid var(--line); }
+.editorial .toc a::before { content: attr(data-index); flex: none; min-width: 1.1rem; }
+.editorial .toc small {
+  align-self: center;
+  flex: none;
+  color: #844c28;
+  background: #f5e6cf;
+  padding: .08rem .36rem;
+  border-radius: .25rem;
+  font-size: .72rem;
+  line-height: 1.25;
+}
+.placeholder {
+  padding: clamp(1rem, 3.5vw, 1.85rem);
+  background: #fffbef;
+  border: 2px dashed #a86c38;
+  border-radius: 1rem;
+  display: grid;
+  grid-template-columns: 1fr minmax(0, .9fr);
+  align-items: center;
+  gap: 1.3rem;
+  color: #4b3727;
+}
+.placeholderCopy p { margin: .5rem 0; }
+.slotLabel { color: #854c28; font-size: .85rem; font-weight: 760; }
+.placeholderLayout { display: grid; gap: .55rem; grid-template-columns: repeat(4,minmax(0,1fr)); }
+.placeholderLayout span { min-height: 3.5rem; border: 1px dashed #b89067; border-radius: .6rem; background: #f9efde; }
+.placeholder:not([data-layout="portrait"]) .placeholderLayout { grid-template-columns: 1fr; }
+.placeholder:not([data-layout="portrait"]) .placeholderLayout span { min-height: 6.5rem; }
+@media (max-width: 550px) {
+  .editorial .toc a { flex-wrap: wrap; column-gap: .35rem; }
+  .placeholder { grid-template-columns: 1fr; }
+}
