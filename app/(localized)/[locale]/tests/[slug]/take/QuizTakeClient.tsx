@@ -1,10 +1,11 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState, type Dispatch, type SetStateAction } from "react";
+import Link from "next/link";
 import type { ReadonlyURLSearchParams } from "next/navigation";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import takeStyles from "@/components/quiz/AssessmentTake.module.css";
-import { QuizTakeHeaderV2 } from "@/components/quiz/QuizTakeHeaderV2";
+import { QuizTakeHeaderV2, QuizTakeProgress } from "@/components/quiz/QuizTakeHeaderV2";
 import { IqFocusedTake, IqInlineQuestionLoading } from "@/components/quiz/iq/IqFocusedTake";
 import { IqMemoryOptions } from "@/components/quiz/iq/IqMemoryOptions";
 import { IqOptionBoard } from "@/components/quiz/iq/IqOptionBoard";
@@ -56,7 +57,7 @@ import { normalizeQuizQuestions } from "@/lib/quiz/normalizeQuestions";
 import { QuizStoreProvider, useQuizStore } from "@/lib/quiz/store";
 import { useConstrainQuizUrlTokens } from "@/lib/quiz/urlTokenGuard";
 import { isImmersiveSingleFlowEnabled } from "@/lib/quiz/uxFlags";
-import { isRiasecScaleCode, normalizeRiasecFormCode } from "@/lib/riasec/forms";
+import { DEFAULT_RIASEC_FORM_CODE, isRiasecScaleCode, normalizeRiasecFormCode } from "@/lib/riasec/forms";
 import {
   buildRiasecStartAttemptTrackingPayload,
   buildRiasecSubmitAttemptTrackingPayload,
@@ -281,7 +282,7 @@ function estimatePayloadBytes(payload: unknown): number | null {
 }
 
 function readTakeFlowAttribution(
-  searchParams: ReadonlyURLSearchParams,
+  searchParams: Pick<ReadonlyURLSearchParams, "get">,
   scaleCode: string
 ): {
   attribution: AttemptAttributionPayload;
@@ -425,6 +426,9 @@ export default function QuizTakeClient({
   );
 }
 
+// Suppress the duplicate start observation when the same client takes over an inline attempt.
+let hollandInlineObservedAttempt: string | null = null;
+
 function QuizTakeInner({
   slug,
   testTitle,
@@ -460,11 +464,12 @@ function QuizTakeInner({
   const displayLocale = assessmentDisplayLocale(pathname);
   const withLocale = (path: string) => assessmentDisplayPath(path, displayLocale, locale);
   const dict = getDictSync(displayLocale);
+  const hollandInline = Boolean(inlineContinueHref && isRiasecScaleCode(scaleCode) && formCode === DEFAULT_RIASEC_FORM_CODE);
   const { attribution, compareIntent, entryContext, trackingAttribution } = useMemo(
-    () => readTakeFlowAttribution(searchParams, scaleCode),
-    [scaleCode, searchParams]
+    () => readTakeFlowAttribution(hollandInline ? new URLSearchParams(inlineContinueHref?.split("?")[1]) : searchParams, scaleCode),
+    [hollandInline, inlineContinueHref, scaleCode, searchParams]
   );
-  const forceNewAttemptRequested = searchParams.get("force_new_attempt") === "1";
+  const forceNewAttemptRequested = !hollandInline && searchParams.get("force_new_attempt") === "1";
   const editorialTake = inlineEditorial || (
     isIqScaleCode(scaleCode) && searchParams.get("skin") === "iq-an"
   );
@@ -497,6 +502,8 @@ function QuizTakeInner({
   const mountedRef = useRef(true);
   const takeFlowRef = useRef(createTakeFlowController());
   const latestAnswersRef = useRef<Record<string, string>>(answers);
+  const hollandInlineAnswered = useRef(false);
+  const hollandHandoffStarted = useRef(false);
   const iqQuestionClock = useRef<{ id: string; start: number } | null>(null);
   const ensureAttemptPromiseRef = useRef<Promise<string | null> | null>(null);
   const submitInFlightRef = useRef(false);
@@ -1185,6 +1192,11 @@ function QuizTakeInner({
     }
 
     if (isRiasecScale) {
+      if (attemptId === hollandInlineObservedAttempt) return;
+      if (hollandInline) {
+        if (!hollandInlineAnswered.current) return;
+        hollandInlineObservedAttempt = attemptId;
+      }
       trackObservableFunnelEvent(
         "start_attempt",
         buildRiasecStartAttemptTrackingPayload({
@@ -1199,7 +1211,7 @@ function QuizTakeInner({
     }
 
     trackEvent("start_attempt", eventPayload);
-  }, [attemptId, entryContext.entrySurface, entryContext.landingPath, entryContext.sourcePageType, entryContext.targetAction, entryContext.testSlug, isRiasecScale, locale, normalizedScaleCode, slug, testKpiMetadata, trackingAttribution]);
+  }, [attemptId, entryContext.entrySurface, entryContext.landingPath, entryContext.sourcePageType, entryContext.targetAction, entryContext.testSlug, hollandInline, isRiasecScale, locale, normalizedScaleCode, slug, testKpiMetadata, trackingAttribution]);
 
   useEffect(() => {
     const takeFlow = takeFlowRef.current;
@@ -1244,8 +1256,10 @@ function QuizTakeInner({
     }
     return null;
   }, [estimatedMinutes, fallbackQuestionCount]);
-  const progressText =
-    locale === "zh"
+  const traditionalHolland60 = displayLocale === "zh-TW" && isRiasecScale && formCode === DEFAULT_RIASEC_FORM_CODE;
+  const progressText = traditionalHolland60
+    ? `第 ${currentIndex + 1} 題 / 共 ${Math.max(total, 1)} 題`
+    : locale === "zh"
       ? `第 ${currentIndex + 1} 题 / 共 ${Math.max(total, 1)} 题`
       : `Question ${currentIndex + 1} / ${Math.max(total, 1)}`;
   const questionOptions = useMemo(
@@ -1628,7 +1642,7 @@ function QuizTakeInner({
     onLast: handleSubmitWithOverlay,
     confirmDelayMs: inlineEditorial ? 360 : 200,
     enterDurationMs: editorialTake ? 270 : 280,
-    lockDuringTransition: isMbtiScaleCode(normalizedScaleCode) || isIqScale,
+    lockDuringTransition: isMbtiScaleCode(normalizedScaleCode) || isIqScale || hollandInline,
   });
   const iqTransitioning = isTransitioning || ownerNavigationPending;
 
@@ -1641,10 +1655,35 @@ function QuizTakeInner({
     if (inlineHandoff && inlineContinueHref) router.push(inlineContinueHref);
   }, [inlineHandoff, inlineContinueHref, router]);
 
+  const hollandIntroComplete = hollandInline && draftReady && !questionsLoading && currentIndex >= 3;
+  useEffect(() => {
+    if (!hollandIntroComplete || !hollandInlineAnswered.current || !inlineContinueHref || hollandHandoffStarted.current) return;
+    if (matchesSavedAttempt) {
+      hollandHandoffStarted.current = true;
+      router.replace(inlineContinueHref);
+    } else if (!attemptError) {
+      void ensureAttempt();
+    }
+  }, [attemptError, ensureAttempt, hollandIntroComplete, inlineContinueHref, matchesSavedAttempt, router]);
+
+  if (hollandIntroComplete && !loadError && !staleDraftError) {
+    if (!hollandInlineAnswered.current && inlineContinueHref) return (
+      <div data-holland-resume>
+        <p role="status">{displayLocale === "en" ? "You have a test in progress." : assessmentChineseCopy(displayLocale, "你有一份作答尚未完成。", "你有一份尚未完成的測驗。")}</p>
+        <Link href={inlineContinueHref} prefetch={false}>{displayLocale === "en" ? "Continue the test" : assessmentChineseCopy(displayLocale, "继续答题", "繼續作答")}</Link>
+      </div>
+    );
+    return attemptError ? <div role="alert"><p>{attemptError}</p>
+      <Button type="button" disabled={Boolean(retryAfterSeconds && retryAfterSeconds > 0)}
+        onClick={() => void ensureAttempt()}>{resolveRetryButtonLabel(locale, retryAfterSeconds)}</Button></div>
+      : <p role="status">{displayLocale === "en" ? "Opening question four…" : assessmentChineseCopy(displayLocale, "正在打开第 4 题…", "正在開啟第 4 題…")}</p>;
+  }
+
   if (inlineHandoff) return <p className="p-5" role="status">{displayLocale === "en" ? "Opening the dedicated test view…" : assessmentChineseCopy(displayLocale, "正在进入专注答题页…", "正在開啟專心作答畫面…")}</p>;
 
   if (questionsLoading || (isOwnerOriginalIq && !question && !loadError)) {
     if (inlineEditorial && inlineContinueHref) return <IqInlineQuestionLoading locale={displayLocale} />;
+    if (hollandInline) return <p role="status">{resolveTakeLoadingCopy(locale, false)}</p>;
     return (
       <QuizShell>
         <div
@@ -1748,6 +1787,31 @@ function QuizTakeInner({
       : "Answer based on what you typically did in similar situations over the last three months."
     : dict.quiz.answerTip;
 
+  if (hollandInline) {
+    const questionLabel = `holland-inline-question-${question.id}`;
+    return <div data-holland-inline-question={currentIndex + 1}>
+      <header data-holland-inline-progress>
+        <QuizTakeProgress progressText={progressText} percent={Math.round((answeredCount / Math.max(1, total)) * 100)} />
+      </header>
+      <h3 id={questionLabel} className="my-3 text-xl" aria-live="polite">{question.title}</h3>
+      <V2LikertScale appearance="cards" positiveEnd="last" labelledBy={questionLabel} questionId={question.id}
+        options={questionOptions.map(({ code, text }) => ({ code, text }))}
+        value={selectedOptionId} disabled={isTransitioning}
+        onChange={(code) => selectAndAdvance(() => {
+          hollandInlineAnswered.current = true;
+          handleAnswerSelection(question.id, code);
+        }, { questionId: question.id, code })} />
+      <p data-holland-inline-instruction>
+        {displayLocale === "en"
+          ? "Imagine doing the activity. Choose how much you’d enjoy it to move on."
+          : assessmentChineseCopy(displayLocale, "想象你在做这件事，按喜欢程度选择。选完自动进入下一题。", "想像自己正在做這件事，依喜歡程度選答，就會進到下一題。")}
+      </p>
+      {currentIndex > 0 && <Button type="button" variant="outline" onClick={goPrevious} disabled={isTransitioning}>
+        {displayLocale === "en" ? "Previous question" : assessmentChineseCopy(displayLocale, "上一题", "上一題")}
+      </Button>}
+    </div>;
+  }
+
   const renderIqOptions = () => {
     const options = <IqOptionBoard questionId={question.id} options={questionOptions}
       showTextOptions={isMergedIq} focused={isMixed52Iq} lettered={editorialTake} value={selectedOptionId}
@@ -1795,6 +1859,8 @@ function QuizTakeInner({
     </>;
   }
 
+  const takeHeaderTitle = traditionalHolland60 ? "霍蘭德職業興趣測驗（免費 60 題）" : takeUi?.title ?? quizHeaderBrand;
+
   if (immersiveEnabled) {
     return (
       <>
@@ -1814,7 +1880,7 @@ function QuizTakeInner({
           headerSlot={
             <QuizTakeHeaderV2
               appearance={focusedAssessment ? "focused" : "default"}
-              brand={takeUi?.title ?? quizHeaderBrand}
+              brand={takeHeaderTitle}
               completedPrefix={dict.header.completedPrefix}
               completedSuffix={dict.header.completedSuffix}
               showCompletedCount={!isIqScale && showCompletedCount}
@@ -1984,7 +2050,7 @@ function QuizTakeInner({
   return (
     <QuizShell>
       <QuizTakeHeaderV2
-        brand={takeUi?.title ?? quizHeaderBrand}
+        brand={takeHeaderTitle}
         completedPrefix={dict.header.completedPrefix}
         completedSuffix={dict.header.completedSuffix}
         showCompletedCount={!isIqScale && showCompletedCount}

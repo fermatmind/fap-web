@@ -8,7 +8,8 @@ import { loadMbtiLandingPublicSample } from "@/lib/mbti/landingReportSample";
 import { AssessmentEditorialLanding } from "@/components/tests/AssessmentEditorialLanding";
 import { mbtiLandingFaq, mbtiLandingTitle } from "@/lib/tests/assessmentLandingEditorial";
 import { HollandLanding } from "@/components/tests/HollandLanding";
-import { hollandFaq } from "@/lib/tests/hollandLanding";
+import { hollandEditorialFaq } from "@/lib/tests/hollandFlagshipEditorial";
+import { LocalizedAssessmentSchema } from "@/components/tests/LocalizedAssessmentSchema";
 import { CoreAssessmentSchema } from "@/components/tests/CoreAssessmentHub";
 import { TrioLanding } from "@/components/tests/trio/TrioLanding";
 import { reviseTrioPublishedDetails, spaceTrioChineseCopy } from "@/lib/tests/trioPublishedDetails";
@@ -29,6 +30,8 @@ import { MbtiReportAccessSummary } from "@/components/tests/MbtiReportPreview";
 import { MbtiResultExamples } from "@/components/tests/MbtiResultExamples";
 import previewStyles from "@/components/tests/mbti-preview.module.css";
 import type { Metadata } from "next";
+import { headers } from "next/headers";
+import { canShowAssessmentSlotGaps } from "@/lib/tests/assessmentSlotReview";
 import { applyTestDetailMetadataTitleTemplateGuard } from "@/lib/tests/metadataTitleTemplateGuard";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
@@ -1553,6 +1556,31 @@ export default async function TestLandingPage({
       <IqAnLanding takeHref={start?.href ?? null} locale={displayLocale} />
     </main>;
   }
+  if (coreHub === "holland") {
+    const choices = displayLocale === "zh" ? flagshipVariantChoices : displayChoices(flagshipVariantChoices);
+    const start = canRenderStartCta && !testDisabled
+      ? choices.find(({ key }) => key === DEFAULT_RIASEC_FORM_CODE)
+      : undefined;
+    const showSlotGaps = process.env.FM_ASSESSMENT_SLOT_REVIEW === "1" &&
+      canShowAssessmentSlotGaps(process.env, (await headers()).get("host"));
+    const faq = hollandEditorialFaq(displayLocale);
+    const profile = displayLocale !== "zh" ? getLocalizedLanding(displayLocale, "holland") : null;
+    return <main data-holland-landing="true" data-test-landing-read-source={landingData.source}
+      data-test-landing-cms-source={landingData.cmsSource}>
+      {profile && displayLocale !== "zh" ? coreSchemaAllowed && <LocalizedAssessmentSchema kind="holland"
+        locale={displayLocale} profile={{ ...profile, faq: faq.map(({ question, answer }) => [question, answer] as const) }}
+        hasEntry={Boolean(start?.href)} /> : <>
+        <JsonLd id={`test-webpage-${test.slug}`} data={webPageJsonLd} />
+        {coreSchemaAllowed && <>
+          <JsonLd id={`test-breadcrumb-${test.slug}`} data={breadcrumbJsonLd} />
+          <CoreAssessmentSchema hub="holland" locale="zh" name={heroHeadingTitle} description={heroDescription || heroCopy} />
+          <JsonLd id={`test-faq-${test.slug}`} data={buildFAQPageJsonLd(faq)} />
+        </>}
+      </>}
+      <AnalyticsPageViewTracker eventName="landing_view" properties={landingTrackingProps} />
+      <HollandLanding start={start} locale={displayLocale} showSlotGaps={showSlotGaps} />
+    </main>;
+  }
   if (displayLocale !== "zh" && localizedKind) {
     const profile = getLocalizedLanding(displayLocale, localizedKind);
     const choices = localizedKind === "iq" ? iqBankChoices
@@ -1560,7 +1588,6 @@ export default async function TestLandingPage({
       : localizedKind === "mbti" && mbtiEntryVariantChoices.length ? mbtiEntryVariantChoices
       : flagshipVariantChoices;
     const entries = testDisabled || !canRenderStartCta ? [] : displayChoices([...choices]);
-    const activeEntries = localizedKind === "holland" ? entries.filter(choice => choice.key === DEFAULT_RIASEC_FORM_CODE) : entries;
     const mbtiFullReportNote = displayLocale === "en"
       ? " The complete four-chapter web report is free to read in the browser where you take the test."
       : "完整四章網頁報告可在作答的瀏覽器免費查看。";
@@ -1569,29 +1596,11 @@ export default async function TestLandingPage({
       : profile;
     return <main data-test-landing-read-source={landingData.source} data-test-landing-cms-source={landingData.cmsSource}>
       <AnalyticsPageViewTracker eventName="landing_view" properties={landingTrackingProps} />
-      <LocalizedAssessmentLanding kind={localizedKind} locale={displayLocale} entries={activeEntries} profile={visibleProfile}
+      <LocalizedAssessmentLanding kind={localizedKind} locale={displayLocale} entries={entries} profile={visibleProfile}
         indexable={test.is_public !== false && test.is_active !== false && lookup?.is_indexable !== false
           && !testDetailAuthority.shouldNoindexMissingMetadataAuthority}>
         {publishedDetails}
       </LocalizedAssessmentLanding>
-    </main>;
-  }
-  if (displayLocale === "zh" && coreHub === "holland") {
-    const start = canRenderStartCta && !testDisabled
-      ? flagshipVariantChoices.find(({ key }) => key === DEFAULT_RIASEC_FORM_CODE)
-      : undefined;
-    return <main data-holland-landing="true" data-test-landing-read-source={landingData.source}
-      data-test-landing-cms-source={landingData.cmsSource}>
-      <JsonLd id={`test-webpage-${test.slug}`} data={webPageJsonLd} />
-      {coreSchemaAllowed ? <>
-        <JsonLd id={`test-breadcrumb-${test.slug}`} data={breadcrumbJsonLd} />
-        <CoreAssessmentSchema hub="holland" locale={displayLocale}
-          name={heroHeadingTitle} description={heroDescription || heroCopy} />
-        <JsonLd id={`test-faq-${test.slug}`} data={buildFAQPageJsonLd([...hollandFaq])} />
-      </> : null}
-      <AnalyticsPageViewTracker eventName="landing_view" properties={landingTrackingProps} />
-      <HollandLanding start={start} />
-      {publishedDetails}
     </main>;
   }
 

@@ -39,3 +39,8 @@ export function hollandPoint(index: number, radius: number) {
   const angle = index * Math.PI / 3 - Math.PI / 2;
   return [110 + Math.cos(angle) * radius, 110 + Math.sin(angle) * radius] as const;
 }
+
+export type HollandLocale = "zh" | "en" | "zh-TW";
+export function hollandText(locale: HollandLocale) {
+  return (zh: string, en: string, tw: string) => locale === "zh" ? zh : locale === "en" ? en : tw;
+}

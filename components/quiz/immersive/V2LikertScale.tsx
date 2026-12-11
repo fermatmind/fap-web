@@ -57,7 +57,7 @@ export function V2LikertScale({
   value?: string;
   disabled?: boolean;
   onChange: (code: string) => void;
-  appearance?: "default" | "cards";
+  appearance?: "default" | "cards" | "numbered";
   labelledBy?: string;
   positiveEnd?: "first" | "last";
 }) {
@@ -78,7 +78,7 @@ export function V2LikertScale({
     }
   };
 
-  if (appearance === "cards") {
+  if (appearance !== "default") {
     return (
       <div className={styles.options} role="radiogroup" aria-labelledby={labelledBy} aria-label={labelledBy ? undefined : `v2-likert-options-${questionId}`}>
         {normalized.map((option, index) => {
@@ -97,7 +97,9 @@ export function V2LikertScale({
               className={styles.option}
               data-tone={tone}
             >
-              <LikertResponseGlyph tone={tone} />
+              {appearance === "numbered"
+                ? <span data-likert-step aria-hidden="true">{index + 1}</span>
+                : <LikertResponseGlyph tone={tone} />}
               <span className={styles.optionLabel}>{option.text}</span>
               <svg className={styles.selectedMark} viewBox="0 0 20 20" aria-hidden="true" focusable="false">
                 <path d="m5 10 3 3 7-7" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
