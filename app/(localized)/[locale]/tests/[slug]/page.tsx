@@ -30,8 +30,6 @@ import { MbtiReportAccessSummary } from "@/components/tests/MbtiReportPreview";
 import { MbtiResultExamples } from "@/components/tests/MbtiResultExamples";
 import previewStyles from "@/components/tests/mbti-preview.module.css";
 import type { Metadata } from "next";
-import { headers } from "next/headers";
-import { canShowAssessmentSlotGaps } from "@/lib/tests/assessmentSlotReview";
 import { applyTestDetailMetadataTitleTemplateGuard } from "@/lib/tests/metadataTitleTemplateGuard";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
@@ -1561,8 +1559,6 @@ export default async function TestLandingPage({
     const start = canRenderStartCta && !testDisabled
       ? choices.find(({ key }) => key === DEFAULT_RIASEC_FORM_CODE)
       : undefined;
-    const showSlotGaps = process.env.FM_ASSESSMENT_SLOT_REVIEW === "1" &&
-      canShowAssessmentSlotGaps(process.env, (await headers()).get("host"));
     const faq = hollandEditorialFaq(displayLocale);
     const profile = displayLocale !== "zh" ? getLocalizedLanding(displayLocale, "holland") : null;
     return <main data-holland-landing="true" data-test-landing-read-source={landingData.source}
@@ -1578,7 +1574,8 @@ export default async function TestLandingPage({
         </>}
       </>}
       <AnalyticsPageViewTracker eventName="landing_view" properties={landingTrackingProps} />
-      <HollandLanding start={start} locale={displayLocale} showSlotGaps={showSlotGaps} />
+      {/* The flagship chapters already cover the published supplement. */}
+      <HollandLanding start={start} locale={displayLocale} />
     </main>;
   }
   if (displayLocale !== "zh" && localizedKind) {

@@ -447,6 +447,12 @@ describe("SEO core test detail availability", () => {
         expect(root.querySelector(`a[href="/${locale}/reports/samples/iq52"]`)).toBeTruthy();
         expect(root.textContent).not.toMatch(/另有 40 题|30 题 · 约 20 分钟/u);
         expect(details).toBeNull();
+      } else if (slug === SCALE_CANONICAL_SLUG_MAP.RIASEC) {
+        expect(root.querySelectorAll("[data-assessment-slot-nav] a")).toHaveLength(13);
+        expect(root.querySelector("#holland-method")).toBeTruthy();
+        expect(root.querySelector("#holland-measurement-evidence")).toBeTruthy();
+        expect(root.querySelectorAll("#holland-faq details")).toHaveLength(5);
+        expect(details).toBeNull();
       } else {
         expect(details).toHaveTextContent(locale === "zh" ? "后端权威可见正文。" : "Backend-authoritative visible body.");
       }

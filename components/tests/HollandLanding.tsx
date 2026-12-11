@@ -295,8 +295,8 @@ function HollandHistory({ locale }: { locale: HollandLocale }) {
   </div>;
 }
 
-export function HollandLanding({ start, locale = "zh", showSlotGaps = false }: {
-  start: StartChoice | undefined; locale?: HollandLocale; showSlotGaps?: boolean;
+export function HollandLanding({ start, locale = "zh" }: {
+  start: StartChoice | undefined; locale?: HollandLocale;
 }) {
   const t = hollandText(locale);
   const c = hollandFlagshipCopy[locale];
@@ -351,12 +351,9 @@ export function HollandLanding({ start, locale = "zh", showSlotGaps = false }: {
     </header>
 
     {start?.href && <HollandInlineStart locale={locale} href={start.href} name={name} />}
-    <AssessmentEditorialSlots slots={hollandEditorialSlots(locale)} showPlaceholders={showSlotGaps} labels={{
+    <AssessmentEditorialSlots slots={hollandEditorialSlots(locale)} labels={{
       navigation: t("本页导览", "On this page", "本頁導覽"),
       sectionCount: count => t(`${count} 个章节`, `${count} sections`, `${count} 個章節`),
-      pending: t("待填", "Pending", "待補"),
-      reference: t("IQ52 原模块", "IQ52 reference module", "IQ52 原模組"),
-      keywords: t("目标词群", "Target queries", "目標詞群"),
     }} content={{
       "holland-deliverables": <HollandResultOverview locale={locale} />,
       "holland-history": <HollandHistory locale={locale} />,
