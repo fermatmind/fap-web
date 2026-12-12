@@ -133,10 +133,11 @@ export function AllocationChart({ counts, groups }: {
   </div>;
 }
 
-export function ProfileColumns({ points, tie, flat }: {
+export function ProfileColumns({ points, tie, flat, baseline }: {
+  baseline?: { label: string; value: number };
   points: readonly Point[]; tie?: { axes: readonly [string, string]; label: string }; flat?: string;
 }) {
-  const x = (i: number) => 47 + i * 36;
+  const x = (i: number) => baseline ? 29 + (i + .5) * 216 / points.length : 47 + i * 36;
   const y = (value: number) => 101 - value * .68;
   const values = points.map(p => p.value);
   const low = Math.min(...values), high = Math.max(...values);
@@ -148,9 +149,13 @@ export function ProfileColumns({ points, tie, flat }: {
       <text textAnchor="end" x="25" y={y(tick) + 4} className={s.tick}>{tick}</text>
     </g>)}
     {flat && <rect x="29" y={y(high)} width="216" height={y(low) - y(high)} className={s.band} />}
+    {baseline && <g>
+      <text x="137" y="13" textAnchor="middle" className={s.em}>{baseline.label} {baseline.value}</text>
+      <path d={`M29 ${y(baseline.value)}H245`} className={s.tie} strokeWidth="2" />
+    </g>}
     {points.map(({ axis, value, tone }, i) => <g key={axis}>
       <rect x={x(i) - 8} y={y(value)} height={101 - y(value)} width="16" rx="2" className={s.fill} data-ink={tone ?? "mist"} />
-      <text x={x(i)} y={y(value) - 6} textAnchor="middle" className={s.em}>{value}</text>
+      <text x={x(i)} y={y(value) - 6} textAnchor="middle" style={baseline ? { stroke: "white", strokeWidth: 3, paintOrder: "stroke" } : undefined} className={s.em}>{value}</text>
       <text x={x(i)} y="122" textAnchor="middle" className={s.tick}>{axis}</text>
     </g>)}
     {tie && a >= 0 && b >= 0 && <g>

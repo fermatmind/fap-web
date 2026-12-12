@@ -1,3 +1,4 @@
+import { editorialSlots, type ChapterInput, type EditorialBlock, type Slot, type SlotPlan } from "@/content/tests/flagship/editorial";
 import type {
   Career94FlagshipContent, FlagshipBlock, FlagshipCard, FlagshipPortrait, FlagshipVisual, PortraitEvidence,
 } from "@/content/tests/flagship/schema";
@@ -181,4 +182,121 @@ export function validateCareer94(copy: Career94FlagshipContent) {
   cards(required(12, "cards", "workshop").items, locale === "zh" ? 1 : 2, 3);
   check(chapters[12].blocks.length === 0 && faq.length > 0 && distinct(faq.map(f => f.question)) &&
     faq.every(f => filled(f.answer)), "complete FAQ");
+}
+
+// Legacy pages have separate validators. New slots are selected by declaration
+// or by an explicit migration plan, never by a product name.
+export function inspectFlagshipVariants(chapters: readonly ChapterInput[], plan: SlotPlan = {}) {
+  const errors: string[] = [];
+  const text = (s: unknown): s is string => typeof s === "string" && !!s.trim();
+  const unique = (xs: readonly string[]) => xs.every(text) && new Set(xs.map(x => x.trim())).size === xs.length;
+  const list = <T>(xs: readonly T[] | undefined, n: number, valid: (x: T) => boolean) =>
+    Array.isArray(xs) && xs.length >= n && xs.every(x => x && valid(x));
+  const benefits = (b?: { title: string; items: readonly string[] }) =>
+    text(b?.title) && list(b?.items, 2, text) && unique(b!.items);
+  const modes = new Set<string>(Object.values(editorialSlots));
+  if ((Object.keys(plan).length || chapters.some(c => c.mode || modes.has(c.variant))) &&
+      (chapters.length !== 13 || !unique(chapters.map(c => c.id)))) errors.push("13 unique chapter anchors");
+  for (let i = 0; i < Math.max(13, chapters.length); i++) {
+    const slot = (i + 1) as Slot;
+    const chapter = chapters[i];
+    const declared = chapter?.mode ?? chapter?.variant;
+    const expected = plan[slot] ?? (modes.has(declared) ? declared : undefined);
+    if (!expected) continue;
+    const requireField = (ok: unknown, rule: string) => {
+      if (!ok) errors.push(`${String(slot).padStart(2, "0")} ${expected}: ${rule}`);
+    };
+    requireField(expected === editorialSlots[slot] && declared === expected, "slot declaration");
+    requireField(text(chapter?.lead), "chapter lead");
+    const blocks = Array.isArray(chapter?.blocks) ? chapter.blocks : [];
+    const block = blocks.find(b => (b as { type?: string } | null)?.type === expected) as EditorialBlock | undefined;
+    requireField(block && blocks.length === 1, "one dedicated block");
+    // Legacy blocks can contain related prose. Report what cannot be verified
+    // from that shape, without treating prose as empty or inventing scores.
+    if (!block) {
+      const missing = {
+        layeredReport: "behavior readings separate from Hero, free benefits >=2, paid benefits >=2, later chapter anchor",
+        groupedDimensions: "three explicit headers, high and low behavior per row",
+        profileCases: "three distinct datasets with overall baseline, contrasting facets, misconception, truth, scene and review question",
+        behaviorComparison: ">=3 complete real scenarios and four tool headers including difference",
+        interpretationBands: "multi-point ruler, sample boundary card and interpretation limits card",
+        effectChart: "compact estimate with sample and scope, experiment with example",
+      };
+      if (expected === editorialSlots[slot]) requireField(false, "unverified: " + missing[editorialSlots[slot]]);
+      continue;
+    }
+    switch (expected) {
+      case "layeredReport": {
+        const b = block.type === expected ? block : undefined;
+        requireField(list(b?.readings, 2, r => text(r.label) && within(r.value, 100) && text(r.behavior)) && unique(b!.readings.map(r => r.label)), "behavior readings");
+        requireField(b && !("visual" in b || "chart" in b || "hero" in b), "no bare Hero chart");
+        requireField(benefits(b?.free), "free benefits >=2");
+        requireField(benefits(b?.paid) && b?.paid.title !== b?.free?.title &&
+          b?.paid.items.some(item => !Array.isArray(b.free?.items) || !b.free.items.includes(item)), "paid benefits >=2");
+        requireField(text(b?.next?.label) && chapters.slice(i + 1).some(c => "#" + c.id === b?.next.href), "later chapter anchor");
+        break;
+      }
+      case "groupedDimensions": {
+        const b = block.type === expected ? block : undefined;
+        requireField(Array.isArray(b?.headers) && b.headers.length === 3 && unique(b.headers), "three explicit headers");
+        requireField(list(b?.groups, 1, g => text(g.title) && list(g.rows, 1, r =>
+          text(r.label) && unique([r.high, r.low]))), "high and low behavior per row");
+        break;
+      }
+      case "profileCases": {
+        const cases = block.type === expected ? block.cases : undefined;
+        requireField(cases?.length === 3, "three cases");
+        const signatures = new Set<string>();
+        requireField(list(cases, 3, c => text(c.baseline?.label) && within(c.baseline.value, 100)), "overall baseline");
+        requireField(list(cases, 3, c => {
+          if (!list(c.facets, 2, f => text(f.axis) && text(f.label) && within(f.value, 100)) ||
+              c.facets.length > 6 || !unique(c.facets.map(f => f.axis))) return false;
+          const values = c.facets.map(f => f.value);
+          signatures.add(JSON.stringify([c.baseline?.value, values.slice().sort((a, b) => a - b)]));
+          return Math.min(...values) < Math.max(...values);
+        }), "contrasting facets");
+        requireField(signatures.size === 3, "distinct datasets");
+        requireField(list(cases, 3, c => text(c.title) && unique([c.misconception, c.truth, c.scene, c.question])),
+          "misconception, truth, scene and review question");
+        break;
+      }
+      case "behaviorComparison": {
+        const b = block.type === expected ? block : undefined;
+        requireField(list(b?.scenes, 3, s => unique([s.dilemma, s.explanation, s.boundary, s.action])) &&
+          unique(b!.scenes.map(s => s.dilemma)), ">=3 complete real scenarios");
+        requireField(b?.headers && unique([b.headers.tool, b.headers.question, b.headers.difference, b.headers.use]),
+          "four headers including difference");
+        requireField(list(b?.tools, 2, r => [r.tool, r.question, r.difference, r.use].every(text)), "tool differences");
+        break;
+      }
+      case "interpretationBands": {
+        const b = block.type === expected ? block : undefined;
+        requireField(text(b?.accuracy) && text(b?.critical), "accuracy and threshold explanation");
+        requireField(list(b?.points, 2, p => text(p.label) && within(p.value, 100)) &&
+          unique(b!.points.map(p => p.label)) && b!.points.some(p => p.label === b!.focus), "one focus on multi-point ruler");
+        requireField(list(b?.bands, 2, r => text(r.label) && text(r.meaning) && within(r.end, 100)) &&
+          b!.bands.every((r, j, a) => r.end > (a[j - 1]?.end ?? 0)) && b!.bands.at(-1)?.end === 100, "ordered bands");
+        requireField(text(b?.sample?.title) && text(b?.sample?.text), "sample boundary card");
+        requireField(benefits(b?.limits) && b?.limits.title !== b?.sample?.title, "interpretation limits card");
+        break;
+      }
+      case "effectChart": {
+        const b = block.type === expected ? block : undefined;
+        requireField(b?.studies?.length === 2 && list(b.studies, 2, study =>
+          list(study.values, 1, p => text(p.label) && within(p.value, .5)) &&
+          study.values.length <= 2 && unique(study.values.map(p => p.label)) &&
+          [study.summary, study.statistic, study.scope, study.interpretation, study.source?.label].every(text) &&
+          text(study.source?.href) && study.source.href.startsWith("https://")) && unique(b.studies.map(s => s.source.href)),
+          "two sourced studies 0.00–0.50 with sample and scope");
+        requireField(b?.experiment && unique([b.experiment.action, b.experiment.example, b.experiment.output, b.experiment.check]), "experiment with example");
+        break;
+      }
+    }
+  }
+  return errors;
+}
+
+export function validateFlagshipVariants(chapters: readonly ChapterInput[], plan?: SlotPlan) {
+  const errors = inspectFlagshipVariants(chapters, plan);
+  check(!errors.length, errors.join("\n"));
 }
