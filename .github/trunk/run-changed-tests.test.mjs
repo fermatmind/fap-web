@@ -36,6 +36,18 @@ test('assessment component and helper directories distinguish product sources fr
   }
  }
 });
+test('flagship content modules are product data without suppressing real tests',()=>{
+ const root='content/tests/flagship/';
+ const vitest='tests/contracts/flagship-landing-shell.contract.test.ts';
+ const native=root+'reader.test.mjs';
+ const assets=[root+'schema.ts',root+'career94/zh-TW.ts',root+'holland/en.ts'];
+ const plan=changedTestPlan([...assets,vitest,native].map(path=>({status:'A',path})),{vitest:true});
+ assert.deepEqual(plan.vitest,[vitest]);
+ assert.deepEqual(plan.node,[native]);
+ for(const path of [root+'__tests__/reader.ts',root+'career94/reader.test.ts','content/tests/outside-flagship.ts']){
+  assert.throws(()=>changedTestPlan([{status:'A',path}],{vitest:true}),/Unsupported changed tests/);
+ }
+});
 test('career assessment index is product code without suppressing real tests',()=>{
  const route='app/(localized)/[locale]/career/tests/';
  const contract='tests/contracts/riasec-growth-sprint.contract.test.tsx';
