@@ -33,12 +33,22 @@ Keep fap-web contract tests aligned with backend public APIs and flagship scale 
 4. Preserve MBTI, Big Five, Enneagram, and RIASEC existing behavior unless explicitly changing the shared contract.
 5. Run common acceptance commands and focused contract checks.
 
+## Flagship landing regression checks
+
+For a flagship section, trace the locale route through the shell to the actual renderer. A page may select a dedicated component before the generic slot switch. Pair variant validation with a rendered HTML assertion for data the renderer reads outside the block. Keep product-specific counts and examples in the product tests.
+
+- Check the active form and public projection per locale before changing fixtures. Compare the visible example across sections by trait and facet code. Keep reference-group selection separate from the output scale.
+- Check code membership against the form independently before comparing two sections fed by the same data. Exercise a negative case that preserves counts, such as a highlighted facet wired to the wrong example. Verify source destinations and the scoring anchor, not just link counts. Check FAQ text against the permitted schema on indexable pages and verify suppression independently.
+- For layout changes, compare the same viewport, state, fonts and decoded images. Scroll lazy content into view before capture. Investigate missing images or hydration errors before replacing any baseline. Check narrow screens, expanded content, each preview tab and the last column of scrollable tables. Report pixel differences separately from source and content review.
+
 ## Acceptance commands
+
+Run from the active fap-web worktree root with the authorized API environment. For a skill-only edit, validate the changed instructions and run the relevant focused checks.
 ```bash
-cd /Users/rainie/Desktop/GitHub/fap-web && pnpm typecheck
-cd /Users/rainie/Desktop/GitHub/fap-web && NEXT_PUBLIC_API_URL=https://api.fermatmind.com pnpm build
-cd /Users/rainie/Desktop/GitHub/fap-web && pnpm test:contract
-cd /Users/rainie/Desktop/GitHub/fap-web && git diff --check
+pnpm typecheck
+pnpm build
+pnpm test:contract
+git diff --check
 ```
 
 ## Output contract

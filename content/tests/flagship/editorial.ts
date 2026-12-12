@@ -1,7 +1,7 @@
 import type { FlagshipLink, Three } from "./schema";
 
 export const editorialSlots = {
-  1: "layeredReport", 3: "groupedDimensions", 5: "profileCases",
+  1: "layeredReport", 2: "timeline", 3: "groupedDimensions", 4: "measurementHierarchy", 5: "profileCases",
   9: "behaviorComparison", 11: "interpretationBands", 12: "effectChart",
 } as const;
 export type SlotPlan = Partial<typeof editorialSlots>;
@@ -14,11 +14,50 @@ type Case = {
   title: string; baseline: Point; facets: readonly (Point & { axis: string })[];
   misconception: string; truth: string; scene: string; question: string;
 };
+type Passage = { title: string; text: string };
+export type EvidenceTimeline = {
+  type: "timeline";
+  question: string;
+  context: readonly [string, string];
+  nodes: readonly (Passage & { year: number; source: FlagshipLink })[];
+  caption: string;
+  scrollHint: string;
+  reading?: {
+    comparison: {
+      labels: readonly [string, string];
+      example: string;
+      point: Point;
+      peer?: number;
+      peerJoiner?: string;
+      unit: string;
+      caption: string;
+    };
+    historyLink: FlagshipLink;
+    interpretation: Passage;
+    takeaway: Passage;
+    glossary: FlagshipLink;
+  };
+  measures: Passage;
+  limits: Passage;
+  design: Passage;
+  scoring: FlagshipLink;
+};
+export type MeasurementHierarchy = {
+  type: "measurementHierarchy";
+  structure: string;
+  levels: Three<Passage>;
+  scope: string;
+  framework: Passage & { source: FlagshipLink };
+  implementation: Passage;
+  reference: Passage;
+};
 export type EditorialBlock =
+  | EvidenceTimeline
+  | MeasurementHierarchy
   | { type: "layeredReport"; readings: readonly (Point & { behavior: string })[];
       free: Benefits; paid: Benefits; next: FlagshipLink }
   | { type: "groupedDimensions"; headers: Three<string>;
-      groups: readonly { title: string; rows: readonly { label: string; high: string; low: string }[] }[] }
+      groups: readonly { title: string; href?: string; overview?: string; rows: readonly { id?: string; mark?: boolean; label: string; high: string; low: string }[] }[] }
   | { type: "profileCases"; cases: Three<Case> }
   | { type: "behaviorComparison"; scenes: readonly {
       dilemma: string; explanation: string; boundary: string; action: string;

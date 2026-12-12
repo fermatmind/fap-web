@@ -8,6 +8,7 @@ import { loadMbtiLandingPublicSample } from "@/lib/mbti/landingReportSample";
 import { AssessmentEditorialLanding } from "@/components/tests/AssessmentEditorialLanding";
 import { mbtiLandingFaq, mbtiLandingTitle } from "@/lib/tests/assessmentLandingEditorial";
 import { HollandFlagshipLanding } from "@/components/tests/flagship/HollandFlagshipLanding";
+import { Big5FlagshipLanding, big5Localized } from "@/components/tests/flagship/Big5FlagshipLanding";
 import { FlagshipFaqSchema } from "@/components/tests/flagship/FlagshipFaqSection";
 import { hollandLandingContent } from "@/content/tests/flagship/holland";
 import { hollandEditorialFaq } from "@/lib/tests/hollandFlagshipEditorial";
@@ -1546,6 +1547,8 @@ export default async function TestLandingPage({
         richBody={showsIqActions} destination={supplementalHref} /> : null}
     </details>
   ) : null;
+  const big5Start = trioKind === "big5" && canRenderStartCta && !testDisabled
+    ? flagshipVariantChoices.find(choice => choice.key === DEFAULT_BIG5_FORM_CODE) : undefined;
   const localizedKind = assessmentLandingKind(test.slug);
   if (useIqAnLanding) {
     const start = !testDisabled && canRenderStartCta ? displayChoices(iqBankChoices)[0] : undefined;
@@ -1587,6 +1590,18 @@ export default async function TestLandingPage({
       : localizedKind === "mbti" && mbtiEntryVariantChoices.length ? mbtiEntryVariantChoices
       : flagshipVariantChoices;
     const entries = testDisabled || !canRenderStartCta ? [] : displayChoices([...choices]);
+    if (findTrioKind(test.slug) === "big5" && (displayLocale === "en" || displayLocale === "zh-TW")) {
+      const LocalBig5 = big5Localized[displayLocale];
+      const start = entries.find(choice => choice.key === DEFAULT_BIG5_FORM_CODE);
+      return <main data-test-landing-read-source={landingData.source} data-test-landing-cms-source={landingData.cmsSource}>
+        <AnalyticsPageViewTracker eventName="landing_view" properties={landingTrackingProps} />
+        <LocalBig5 faqAllowed={test.is_public !== false && test.is_active !== false && lookup?.is_indexable !== false
+          && !testDetailAuthority.shouldNoindexMissingMetadataAuthority} primaryCta={{
+          href: start?.href ?? null, label: displayLocale === "en" ? "Start free test" : "免費開始 90 題測驗",
+          testId: start?.testId, eventProperties: start?.eventProperties ?? {}, unavailableLabel: displayLocale === "en" ? "Temporarily unavailable" : "暫時無法開始",
+        }}/>
+      </main>;
+    }
     const mbtiFullReportNote = displayLocale === "en"
       ? " The complete four-chapter web report is free to read in the browser where you take the test."
       : "完整四章網頁報告可在作答的瀏覽器免費查看。";
@@ -1644,7 +1659,10 @@ export default async function TestLandingPage({
       ) : null}
       <AnalyticsPageViewTracker eventName="landing_view" properties={landingTrackingProps} />
 
-      {trioKind ? <>
+      {trioKind === "big5" ? <Big5FlagshipLanding faqAllowed={Boolean(trioFaqJsonLd)} primaryCta={{
+        href: big5Start?.href ?? null, label: "免费开始 90 题测试",
+        testId: big5Start?.testId, eventProperties: big5Start?.eventProperties ?? {}, unavailableLabel: "暂时无法开始",
+      }}/> : trioKind ? <>
         {trioFaqJsonLd && <JsonLd id={`test-faq-${test.slug}`} data={trioFaqJsonLd} />}
         {iqFivePreview && <JsonLd id="iq-five-quiz" data={{
           "@context": "https://schema.org", "@type": "Quiz", name: "免费在线智商测试（IQ）52 题",

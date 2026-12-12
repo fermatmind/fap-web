@@ -194,6 +194,14 @@ export function inspectFlagshipVariants(chapters: readonly ChapterInput[], plan:
     Array.isArray(xs) && xs.length >= n && xs.every(x => x && valid(x));
   const benefits = (b?: { title: string; items: readonly string[] }) =>
     text(b?.title) && list(b?.items, 2, text) && unique(b!.items);
+  const passage = (p?: { title: string; text: string }) => text(p?.title) && text(p?.text);
+  const evidence = (source?: { label: string; href: string }) => {
+    if (!text(source?.label) || !text(source?.href)) return false;
+    try {
+      const url = new URL(source.href);
+      return url.protocol === "https:" && !!url.hostname && !url.username && !url.password;
+    } catch { return false; }
+  };
   const modes = new Set<string>(Object.values(editorialSlots));
   if ((Object.keys(plan).length || chapters.some(c => c.mode || modes.has(c.variant))) &&
       (chapters.length !== 13 || !unique(chapters.map(c => c.id)))) errors.push("13 unique chapter anchors");
@@ -215,6 +223,8 @@ export function inspectFlagshipVariants(chapters: readonly ChapterInput[], plan:
     // from that shape, without treating prose as empty or inventing scores.
     if (!block) {
       const missing = {
+        timeline: "definition, six sourced milestones, measurement boundaries, design and scoring",
+        measurementHierarchy: "three measurement levels, framework, implementation and reference",
         layeredReport: "behavior readings separate from Hero, free benefits >=2, paid benefits >=2, later chapter anchor",
         groupedDimensions: "three explicit headers, high and low behavior per row",
         profileCases: "three distinct datasets with overall baseline, contrasting facets, misconception, truth, scene and review question",
@@ -226,6 +236,27 @@ export function inspectFlagshipVariants(chapters: readonly ChapterInput[], plan:
       continue;
     }
     switch (expected) {
+      case "timeline": {
+        const b = block.type === expected ? block : undefined;
+        requireField(b && text(b.question) && list(b.context, 2, text) && unique(b.context) && text(b.caption) && text(b.scrollHint), "context and caption or scroll hint");
+        requireField(b && b.nodes?.length === 6 && list(b.nodes, 6, node =>
+          Number.isInteger(node.year) && node.year >= 1000 && node.year <= new Date().getFullYear() &&
+          passage(node) && evidence(node.source)) &&
+          b.nodes.every((node, i) => i === 0 || node.year > b.nodes[i-1].year) &&
+          unique(b.nodes.map(node => node.title)) && unique(b.nodes.map(node => node.source.href)), "six chronological sourced milestones");
+        requireField(b && passage(b.measures) && passage(b.limits) && unique([b.measures.text, b.limits.text]), "two measurement boundaries");
+        requireField(b && passage(b.design) && text(b.scoring?.label) && b.scoring.href === "#" + chapters[6]?.id && text(chapters[6]?.id), "design and chapter 07 scoring link");
+        break;
+      }
+      case "measurementHierarchy": {
+        const b = block.type === expected ? block : undefined;
+        requireField(b && unique([b.structure, b.scope]) && b.levels?.length === 3 &&
+          list(b.levels, 3, passage) && unique(b.levels.map(level => level.title)), "measurement levels");
+        requireField(b && passage(b.framework) && evidence(b.framework.source) &&
+          passage(b.implementation) && passage(b.reference) &&
+          unique([b.framework.text, b.implementation.text, b.reference.text]), "framework, implementation and reference");
+        break;
+      }
       case "layeredReport": {
         const b = block.type === expected ? block : undefined;
         requireField(list(b?.readings, 2, r => text(r.label) && within(r.value, 100) && text(r.behavior)) && unique(b!.readings.map(r => r.label)), "behavior readings");

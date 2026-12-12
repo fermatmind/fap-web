@@ -13,7 +13,14 @@ const study = (value: number) => ({
   summary: "Sample size", statistic: "r", scope: "scope", values: [{ label: "metric", value }] as const, interpretation: "reading",
   source: { label: "study", href: "https://example.org/" + value },
 });
+const passage = (title: string) => ({ title, text: title + " description" });
 const blocks = {
+  2: { type:"timeline", question:"Why?", context:["Origins", "Evidence"], caption:"Research", scrollHint:"Swipe to explore",
+    nodes:Array.from({length:6}, (_, i)=>({ ...passage("study "+i), year:1900+i, source:study(i).source })),
+    measures:passage("Measures"), limits:passage("Limits"), design:passage("Design"), scoring:{label:"Scoring",href:"#c7"} },
+  4: { type:"measurementHierarchy", structure:"Levels", scope:"Scope",
+    levels:[passage("Domain"),passage("Facet"),passage("Item")],
+    framework:{...passage("Public"),source:study(1).source},implementation:passage("Local"),reference:passage("Sample") },
   1: { type: "layeredReport", readings: points.map(p => ({ ...p, behavior: "behavior" })),
     free: { title: "Free", items: ["a", "b"] }, paid: { title: "Optional", items: ["c", "d"] },
     next: { label: "More", href: "#c3" } },
@@ -43,6 +50,9 @@ it("renders complete slots with accessible tables, aligned reference marks and c
   validateFlagshipVariants(chapters, editorialSlots);
   const html = (slot: Slot) => renderToStaticMarkup(<EditorialSlot chapters={chapters} slot={slot} />);
   expect(html(1)).toContain('href="#c3"');
+  expect(html(2).match(/<li>/g)).toHaveLength(6);
+  expect(html(2)).toContain('href="#c7"');
+  expect(html(4)).toContain("data-measurement-hierarchy");
   expect(html(3).match(/scope="col"/g)).toHaveLength(3);
   expect(html(5)).not.toContain("<table");
   expect(html(5)).toContain("Total 20");
@@ -58,6 +68,10 @@ it("renders complete slots with accessible tables, aligned reference marks and c
 it.each([
   [1, "free.items", ["a"]], [1, "paid.items", [" ", "b"]], [1, "visual", {}],
   [1, "readings.0.behavior", ""], [1, "next.href", "#c1"],
+  [2, "context", []], [2, "caption", ""], [2, "scrollHint", ""], [2, "nodes", []], [2, "nodes.1.year", 1900],
+  [2, "nodes.2.source.href", "invalid"], [2, "nodes.3.text", ""], [2, "nodes.0.source.label", ""],
+  [2, "measures", null], [2, "limits.text", ""], [2, "design", null], [2, "scoring.href", "#c5"],
+  [4, "levels", []], [4, "framework.source.href", ""], [4, "implementation", null], [4, "reference.text", ""],
   [3, "headers", []], [3, "groups.0.rows.0.low", ""], [3, "groups.0.rows.0.high", "waits"],
   [5, "cases.0.baseline.value", NaN], [5, "cases.0.facets", []], [5, "cases.0.question", ""],
   [5, "cases.0.truth", ""], [5, "cases.0.misconception", ""], [5, "cases.1.baseline.value", 20],
