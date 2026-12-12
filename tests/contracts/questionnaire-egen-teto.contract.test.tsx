@@ -9,6 +9,9 @@ import { loadQuestionnaire } from "@/lib/questionnaires/loaders";
 import { isMissingFunRoute } from "@/lib/entertainment/routing";
 import { MoreTests } from "@/components/entertainment/MoreTests";
 
+vi.mock("next/navigation", async importOriginal => ({
+  ...await importOriginal<typeof import("next/navigation")>(), useRouter: () => ({ push: vi.fn() }),
+}));
 vi.mock("next/headers", () => ({ headers: async () => new Headers() }));
 const quiz = JSON.parse(readFileSync("lib/questionnaires/data/egen-teto.json", "utf8")) as Questionnaire;
 const bytes = readFileSync("tests/fixtures/questionnaires/egen-teto-reference.json");

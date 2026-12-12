@@ -74,3 +74,41 @@
   .svg[data-plot-layout="wide"] text { font-size: 11px; }
   .rulerPlot { width: 90%; max-width: none; }
 }
+
+/* Independent four-axis profiles: keep labels as HTML alongside the SVG. */
+.discSheet, .discExample {
+  min-width: 0; margin: 0; padding: clamp(14px, 1.7vw, 24px);
+  border-radius: 16px; border: 1px solid #d9e4d8; color: #173f35; background: #fff;
+}
+.discExample { display: grid; grid-template-columns: minmax(0,1fr); align-content: start; gap: 1rem; }
+.discExample figcaption { font-weight: 750; font-size: 1.12rem; line-height: 1.4; }
+.discSheet .discExample { padding: 0; border: none; }
+.discExample p, .discSheet p { margin: 0; color: #416257; font-size: 1rem; line-height: 1.6; }
+.discSheet a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; color: #144235; }
+.discTabs { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 4px; margin: .9rem 0 1rem; background: #edf2e9; border-radius: 12px; padding: 4px; }
+.discTabs button { cursor: pointer; padding: 5px; color: #173f35; font-weight: 650; font-size: .9rem; line-height: 1.25; min-height: 44px; border-radius: 9px; }
+.discTabs button[aria-pressed="true"] { background: #173f35; color: #fff; }
+.discSpread, .discCases, .discFlow { display: grid; gap: 1rem; grid-template-columns: repeat(3, minmax(0,1fr)); }
+.discSpread, .discCases[data-count="2"] { grid-template-columns: repeat(2, minmax(0,1fr)); }
+.discSpread > ul, .discLegend, .discFlow { list-style: none; margin: 0; padding: 0; }
+.discSpread > ul { display: grid; align-content: center; gap: 1.65rem; margin: 1.5rem 0 .5rem; }
+.discSpread li { display: grid; grid-template-columns: 1.85rem minmax(0,1fr); gap: .85rem; line-height: 1.72; }
+.discSpread li svg { background: #dcebe1; color: #173f35; border-radius: 50%; padding: .3rem; width: 1.85rem; height: 1.85rem; }
+.discSpread .discSheet { background: #173f35; border-color: #173f35; }
+.discSpread .discSheet a { color: #fff; margin-top: .5rem; }
+.discSpread .discSheet .discExample { padding: .95rem; }
+.discFlow li { display: grid; gap: .6rem; align-content: start; background: white; border-radius: 12px; padding: .85rem; }
+.discFlow .svg { max-width: 22rem; margin-inline: auto; }
+.discSum { margin-top: 1rem; padding: 1rem; color: white; background: #173f35; border-radius: 12px; text-align: center; }
+.discLegend { display: flex; justify-content: center; flex-wrap: wrap; gap: .6rem 1.4rem; }
+.discEvidence { display: grid; justify-items: center; text-align: center; }
+.discEvidence > :is(strong,span) { width: 100%; border-radius: .65rem; padding: .65rem; background: #edf2e9; }
+.discEvidence > strong:last-child { color: white; background: #173f35; }
+.discEvidence + p { border-left: 2px solid #be4b3b; padding-left: .65rem; }
+@media (max-width: 960px) {
+  .discCases, .discFlow { grid-template-columns: minmax(0,1fr); }
+}
+@media (max-width: 740px) {
+  .discSpread, .discCases[data-count="2"] { grid-template-columns: minmax(0,1fr); }
+  .discTabs button { font-size: .8rem; }
+}

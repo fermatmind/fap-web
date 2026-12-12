@@ -4554,11 +4554,15 @@ export async function resendOrderDelivery({
   return assertApiOk(response, "Unable to resend delivery link.");
 }
 
-export async function saveDiscAssessment(answers: Record<string, string>, locale: string, clientRef: string): Promise<ResultResponse & { attempt_id: string }> {
+export async function saveDiscAssessment(answers: Record<string, string>, locale: string, clientRef: string, v2?: { activeMs: number; sameOwner: () => boolean }): Promise<ResultResponse & { attempt_id: string }> {
   const anonId = getOrCreateAnonId();
   const { ensureFmTokenReady, runWithGuestTokenRetry } = await import("@/lib/auth/authRetry");
   await ensureFmTokenReady({ anonId, locale });
-  return runWithGuestTokenRetry({ anonId, locale, runner: () => apiClient.post<ResultResponse & { attempt_id: string }>("/v0.3/disc-assessment/results", {
-    answers, client_ref: clientRef, locale: locale === "zh" ? "zh-CN" : locale,
-  }, anonHeader(anonId, careerGuestHeaders(true, true))) });
+  return runWithGuestTokenRetry({ anonId, locale, runner: () => {
+    if (v2 && !v2.sameOwner()) throw new Error("DISC session changed");
+    return apiClient.post<ResultResponse & { attempt_id: string }>("/v0.3/disc-assessment/results", {
+      answers, client_ref: clientRef, locale: locale === "zh" ? "zh-CN" : locale,
+      ...(v2 ? { form_code: "disc_likert_60", form_version: "2.0.0", active_ms: v2.activeMs } : {}),
+    }, anonHeader(anonId, careerGuestHeaders(true, true)));
+  } });
 }
