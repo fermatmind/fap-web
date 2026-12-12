@@ -37,36 +37,45 @@ function Whisker({ low, high, at, vertical = false }: { low: number; high: numbe
   </g>;
 }
 
-export function RadarOutline({ points }: { points: readonly Point[] }) {
+export function RadarOutline({ points, compact }: { points: readonly Point[]; compact?: boolean }) {
   const gradient = useId();
   const xy = (index: number, fraction: number) => {
     const angle = index * 2 * Math.PI / points.length - Math.PI / 2;
-    return [128 + Math.cos(angle) * 74 * fraction, 99 + Math.sin(angle) * 74 * fraction] as const;
+    return [(compact ? 104 : 128) + Math.cos(angle) * 74 * fraction, 99 + Math.sin(angle) * 74 * fraction] as const;
   };
   const ring = (fraction: number) => points.map((_, index) => xy(index, fraction).join(",")).join(" ");
-  return <Plot height={198}>
+  return <Plot width={compact ? 208 : 256} height={198}>
     <defs><linearGradient id={gradient} x2="0" y2="1"><stop stopColor="#144235" stopOpacity=".14" /><stop offset="1" stopColor="#144235" stopOpacity="0" /></linearGradient></defs>
     {[.25, .5, .75, 1].map(fraction => <polygon key={fraction} points={ring(fraction)} className={s.grid} />)}
     {points.map(({ axis }, index) => {
       const [x, y] = xy(index, 1);
-      const [labelX, labelY] = xy(index, 1.23);
-      return <g key={axis}><line x1="128" y1="99" x2={x} y2={y} className={s.grid} />
+      const [labelX, labelY] = xy(index, compact ? 1.2 : 1.23);
+      return <g key={axis}><line x1={compact ? 104 : 128} y1="99" x2={x} y2={y} className={s.grid} />
+        {compact && <rect x={labelX-12} y={Math.max(12,labelY)-12} width="24" height="24" rx="6"
+          fill={points[index].tone === "amber" ? "#c28522" : "#d3dcd7"} fillOpacity=".32"/>}
         <text x={labelX} y={Math.max(16, labelY + 4)} textAnchor="middle" className={s.em}>{axis}</text></g>;
     })}
-    <polygon points={points.map((point, index) => xy(index, point.value / 100).join(",")).join(" ")} fill={`url(#${gradient})`} className={s.outline} />
+    <polygon points={points.map((point, index) => xy(index, point.value / 100).join(",")).join(" ")} fill={compact ? "#1f5e4b" : `url(#${gradient})`} fillOpacity={compact ? .22 : undefined} className={s.outline} />
     {points.map(({ axis, value, tone }, index) => {
       const [x, y] = xy(index, value / 100);
       return <Dot key={axis} x={x} y={y} tone={tone} radius={tone === "mist" ? 3.5 : 4.5} />;
     })}
-    {[25, 50, 75, 100].map(value => <text key={value} x="149" y={xy(0, value / 100)[1] + 3} textAnchor="start" className={s.tick}>{value}</text>)}
+    {!compact && [25, 50, 75, 100].map(value => <text key={value} x="149" y={xy(0, value / 100)[1] + 3} textAnchor="start" className={s.tick}>{value}</text>)}
   </Plot>;
 }
 
-export function ScoreStroke({ value, tone }: { value: number; tone?: Tone }) {
-  return <Plot width={120} height={13}>
+export function ScoreStroke({ value, tone, showScale, inverse }: { value: number; tone?: Tone; showScale?: boolean; inverse?: boolean }) {
+  const track = <>
     <rect x="4" y="5" width="112" height="3" rx="1.5" className={s.rail} />
     <rect x="4" y="5" width={112 * value / 100} height="3" rx="1.5" className={s.fill} data-ink={tone} />
     <Dot x={4 + 112 * value / 100} y={6.5} tone={tone} radius={3} />
+  </>;
+  if (!showScale) return <Plot width={120} height={13}>{track}</Plot>;
+  return <Plot width={120} height={29}>
+    {[0, 50, 100].map(tick => <text key={tick} x={4 + 112 * tick / 100} y="11"
+      textAnchor={tick === 0 ? "start" : tick === 100 ? "end" : "middle"}
+      className={s.tick} style={{ fontSize: inverse ? "var(--scale-label, 10px)" : 10, fill: inverse ? "#d3dcd7" : "#64746e" }}>{tick}</text>)}
+    <g transform="translate(0 16)">{track}</g>
   </Plot>;
 }
 
@@ -133,10 +142,11 @@ export function AllocationChart({ counts, groups }: {
   </div>;
 }
 
-export function ProfileColumns({ points, tie, flat }: {
+export function ProfileColumns({ points, tie, flat, baseline }: {
+  baseline?: { label: string; value: number };
   points: readonly Point[]; tie?: { axes: readonly [string, string]; label: string }; flat?: string;
 }) {
-  const x = (i: number) => 47 + i * 36;
+  const x = (i: number) => baseline ? 29 + (i + .5) * 216 / points.length : 47 + i * 36;
   const y = (value: number) => 101 - value * .68;
   const values = points.map(p => p.value);
   const low = Math.min(...values), high = Math.max(...values);
@@ -148,9 +158,13 @@ export function ProfileColumns({ points, tie, flat }: {
       <text textAnchor="end" x="25" y={y(tick) + 4} className={s.tick}>{tick}</text>
     </g>)}
     {flat && <rect x="29" y={y(high)} width="216" height={y(low) - y(high)} className={s.band} />}
+    {baseline && <g>
+      <text x="137" y="13" textAnchor="middle" className={s.em}>{baseline.label} {baseline.value}</text>
+      <path d={`M29 ${y(baseline.value)}H245`} className={s.tie} strokeWidth="2" />
+    </g>}
     {points.map(({ axis, value, tone }, i) => <g key={axis}>
       <rect x={x(i) - 8} y={y(value)} height={101 - y(value)} width="16" rx="2" className={s.fill} data-ink={tone ?? "mist"} />
-      <text x={x(i)} y={y(value) - 6} textAnchor="middle" className={s.em}>{value}</text>
+      <text x={x(i)} y={y(value) - 6} textAnchor="middle" style={baseline ? { stroke: "white", strokeWidth: 3, paintOrder: "stroke" } : undefined} className={s.em}>{value}</text>
       <text x={x(i)} y="122" textAnchor="middle" className={s.tick}>{axis}</text>
     </g>)}
     {tie && a >= 0 && b >= 0 && <g>
@@ -285,12 +299,15 @@ export function FlowConnector() {
   </Plot>;
 }
 
-export function ReversalChart({ raw, corrected, mean, score, labels }: {
-  raw: number; corrected: number; mean: number; score: number; labels: readonly [string, string, string];
-}) {
+type ReversalProps = { raw: number; corrected: number } & (
+  | { labels: readonly [string]; mean?: never; score?: never }
+  | { labels: readonly [string, string, string]; mean: number; score: number }
+);
+
+export function ReversalChart({ raw, corrected, mean, score, labels }: ReversalProps) {
   const span = 205;
   const x = (value: number) => 27 + (value - 1) * span / 4;
-  return <Plot height={128}>
+  return <Plot height={mean === undefined ? 84 : 128}>
     <text x="12" y="17" className={s.em}>{labels[0]}</text>
     <path d={`M${x(raw)} 49 Q128 17 ${x(corrected) - 1} 49`} className={s.tie} />
     <path d={`M${x(corrected) - 7} 41l6 8-10 1`} className={s.tie} />
@@ -298,10 +315,12 @@ export function ReversalChart({ raw, corrected, mean, score, labels }: {
     {[1, 2, 3, 4, 5].map(tick => <g key={tick}><path d={`M${x(tick)} 54v7`} className={s.base} />
       <text x={x(tick)} y="75" textAnchor="middle" className={s.tick}>{tick}</text></g>)}
     <Dot x={x(raw)} y={54} tone="amber" /><Dot x={x(corrected)} y={54} />
-    <path d="M27 100H232" className={s.grid} />
-    <Dot x={x(mean)} y={100} />
-    <text x="27" y="121" className={s.em}>{labels[1]} {mean.toFixed(1)}</text>
-    <text textAnchor="end" x="232" y="121" className={s.em}>{labels[2]} {score}</text>
+    {mean !== undefined && <>
+      <path d="M27 100H232" className={s.grid} />
+      <Dot x={x(mean)} y={100} />
+      <text x="27" y="121" className={s.em}>{labels[1]} {mean.toFixed(1)}</text>
+      <text textAnchor="end" x="232" y="121" className={s.em}>{labels[2]} {score}</text>
+    </>}
   </Plot>;
 }
 
