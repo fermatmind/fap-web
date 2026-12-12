@@ -69,6 +69,7 @@ export function changedTestPlan(changes, {vitest=false,root=process.cwd()}={}) {
    'app/(traditional)/zh-TW/career/tests/',
    'components/tests/',
    'components/marketing/tests/',
+   'content/tests/flagship/',
    'lib/tests/',
   ].find(root=>path.startsWith(root));
   if(productRoot && /\.(?:[jt]sx?|css)$/.test(path)
