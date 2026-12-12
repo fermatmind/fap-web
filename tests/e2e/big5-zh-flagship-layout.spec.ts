@@ -1,4 +1,13 @@
 import { expect, test } from "@playwright/test";
+import { startBig5PublicApiFixture } from "./helpers/big5-public-api-fixture";
+
+let stopApi: (() => Promise<void>) | undefined;
+test.beforeAll(async () => {
+  stopApi = await startBig5PublicApiFixture();
+});
+test.afterAll(async () => {
+  await stopApi?.();
+});
 
 for (const width of [1440, 390]) {
   test(`Big Five zh preserves chapter grids and closing copy at ${width}px`, async ({ page }) => {
