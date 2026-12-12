@@ -1,0 +1,577 @@
+{
+  "locale": "en",
+  "pairId": "traffic-technicians-vs-transportation-planners",
+  "shortTitle": "Traffic Technicians vs. Transportation Planners",
+  "title": "Traffic Technicians vs. Transportation Planners: Verify the Count or Compare the Options?",
+  "description": "Compare U.S. traffic technician and transportation planner work, from field records to scenario memos, including entry, wages and a paper exercise.",
+  "authorName": "FermatMind Editorial",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A neighborhood asks for a better way to reach the bus stop. One worker checks when the traffic counts were taken and notices a missing interval. Another compares ideas for the area and explains which benefits and costs still need evidence. Choose traffic technician work if you want to collect and verify what happened. Choose transportation planning if you want to turn evidence and public feedback into options for an agency to consider.",
+    "roleA": {
+      "badgeTitle": "Make field observations usable",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Traffic Survey Technician, Traffic Field Investigator, Transportation Technician",
+      "keywords": "Traffic counter, count sheet, observation interval, quality flag"
+    },
+    "roleB": {
+      "badgeTitle": "Compare alternatives and explain the choice",
+      "riasecLabel": "Holland ICR",
+      "aliases": "Transportation Planner, Transit Planner, Transportation Planning Analyst",
+      "keywords": "GIS layer, alternatives matrix, cost assumption, public comment log"
+    },
+    "riasecBoundaryNote": "Traffic technicians rank Realistic, Conventional and Investigative first. Transportation planners rank Investigative, Conventional and Realistic first. Both involve ordered records and investigation. Spend time on the exact balance between field data, map analysis and public explanation. Interests give clues about work preferences. Employers and credential bodies evaluate experience separately.",
+    "interviewBoundaryTitle": "Find out what you would hand over",
+    "interviewBoundaryQuestions": [
+      "Would I own the count file, an options memo, or both under supervision?",
+      "Who reviews missing observations or changed assumptions?",
+      "How much of the job involves field schedules, GIS work, writing and public meetings?"
+    ]
+  },
+  "topology": {
+    "title": "Follow a field record into a transportation decision",
+    "summary": "A technician can produce traceable observations for a study. A planner can combine reviewed observations with other sources and compare alternatives. The data record, options memo and agency decision answer separate questions.",
+    "ariaLabel": "Traffic count records and transportation alternatives connected by an evidence handoff",
+    "leftZoneTitle": "Traffic data and field records",
+    "leftSteps": [
+      {
+        "title": "Identify the observation scope",
+        "detail": "An assigned study can concern vehicle volume, speed, pedestrian or bicycle activity, or a condition inventory. The record needs the study reference, time window, observation category and source. Ask which data a new technician would actually handle."
+      },
+      {
+        "title": "Prepare the count and quality record",
+        "detail": "Counts may arrive from an automatic counter or an approved observation assignment. A count sheet or data file preserves the interval covered. A quality flag can state that a record is missing or needs review before the totals are passed on."
+      },
+      {
+        "title": "Hand off the data and its limits",
+        "detail": "The technician provides the version, unit and what has been verified. A designated data reviewer decides how to handle unresolved entries. Keep original values and corrections traceable so the receiving team can distinguish observation from estimated information."
+      }
+    ],
+    "centerZoneTitle": "Evidence shared between the teams",
+    "upperBridge": {
+      "title": "Technical output",
+      "line1": "Count interval, unit, quality status",
+      "line2": "Tell the reader what the records support"
+    },
+    "lowerBridge": {
+      "title": "Planning output",
+      "line1": "Alternatives, assumptions, unresolved inputs",
+      "line2": "Show what each scenario comparison uses"
+    },
+    "rightZoneTitle": "Options and planning review",
+    "rightSteps": [
+      {
+        "title": "Define the planning question",
+        "detail": "A corridor study, transit plan or network study can focus on different needs. The planning team identifies what it is comparing and the measures it uses. Public input and the written scope can influence which questions reach the alternatives memo."
+      },
+      {
+        "title": "Compare like measures and preserve assumptions",
+        "detail": "The planner can combine counts and maps with service, cost or access evidence. A scenario table should state the source and time period so a reviewer can see when results come from assumptions or forecasts. Missing data can change which comparisons are ready."
+      },
+      {
+        "title": "Write the recommendation and route it",
+        "detail": "The planner prepares a record of alternatives, tradeoffs and comments. The responsible planning reviewer can check the memo for release. An agency or regional body with assigned authority makes the formal decision within its process."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work, tools and daily assignments",
+    "summary": "A public agency, regional planning organization or consulting firm can use both jobs. Compare the actual deliverable and how much time goes to studying conditions, organizing data, testing scenarios or working with the public.",
+    "roleAColumn": "Traffic technician",
+    "roleBColumn": "Transportation planner",
+    "expandButtonLabel": "Show three more dimensions: Sign-off, Entry, Work setting",
+    "collapseButtonLabel": "Hide Sign-off, Entry, Work setting",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "Main deliverable",
+        "roleA": "A count table, condition record or field study summary that can be checked against the documented scope. Different studies can track vehicle volume, turning movements or pedestrian activity. A good handoff preserves coverage and any incomplete observations.",
+        "roleB": "A scenario memo, alternatives matrix or work product that supports a transportation plan. It identifies evaluation criteria, the effect of differing assumptions and open decisions. Some assignments also include formal documentation of public and agency input.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and working records",
+        "roleA": "Traffic counters, count sheets, inventories, spreadsheets and mapping tools are possible pieces of the job. A time interval, study reference and count unit make a file usable. The employer decides what collection equipment and field assignments belong to the position.",
+        "roleB": "GIS layers, spreadsheets, planning models, cost assumptions and public comment logs can be part of the work. A planner can organize maps and scenario comparisons for a report or presentation. The tool output needs its source, version and limits recorded.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Working conditions and tradeoffs",
+        "roleA": "A technician may spend part of a week outdoors or driving among work areas and part in an office. Observation windows can drive scheduling. A named city example combines frequent field visits with technical reporting, data work and model support.",
+        "roleB": "Planning can include long stretches of desk analysis, writing and revisions, as well as site visits or public and partner meetings. An urgent request for another scenario can delay a memo. Check whether outreach and meetings change your ordinary work schedule.",
+        "defaultVisible": true
+      },
+      {
+        "id": "success",
+        "dimension": "What another person can verify",
+        "roleA": "The next reader can tell what was observed, how much of the assigned period is covered, which unit is counted and how any discrepancy was handled. A blank row remains distinct from an observed zero.",
+        "roleB": "Another analyst can identify the baseline, measures, source and any assumptions used for each option. An agency reviewer can see which comparisons are ready, which still need evidence and how comments affected the analysis.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Sign-off",
+        "roleA": "A technician records and may analyze assigned evidence. The supervisor or designated data owner can approve a correction or release under the agency’s process. Field equipment, operating work and traffic-control decisions follow their own authorization.",
+        "roleB": "A planner may evaluate options and prepare a recommendation. The assigned reviewer may clear a draft for circulation. Adoption, funding and authorization to implement can sit with different bodies. Check who makes each decision for the actual project.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry",
+        "roleA": "BLS lists high school or equivalent and moderate-term on-the-job training as typical. One Montana city bulletin specifies specialized training beyond high school and at least a year of combined education and experience, or equivalent.",
+        "roleB": "Asked what education a new hire needs, 55% of O*NET respondents selected a bachelor’s degree and 45% a master’s. One Los Angeles County opening requires a relevant accredited bachelor’s degree. AICP has a separate exam and professional experience pathway.",
+        "defaultVisible": false
+      },
+      {
+        "id": "setting",
+        "dimension": "Work setting",
+        "roleA": "Municipal traffic engineering, public works, state transportation and consulting work can combine data collection and technical study support. The title alone does not tell you the balance among field time, analysis and reporting.",
+        "roleB": "Public agencies, regional planning organizations, transit agencies and consultancies can focus on different projects. The role may emphasize long-range plans, a particular corridor or network, outreach or evaluation. Ask which stage employs the team.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Simulated corridor study with an incomplete field table and an open estimate",
+    "summary": "The technical file arrived with one missing observation period. The options memo has a separate unsigned estimate for one option. The reviewer needs to see the scope of both gaps before treating any comparison as ready.",
+    "triggerLabel": "Two decisions remain open: ",
+    "triggerBody": "A blank period limits the observed traffic count. An unsigned cost input limits what the planning team can confirm about one alternative.",
+    "triggerCaveat": "The corridor, document IDs and approvals belong to the paper case.",
+    "rows": [
+      {
+        "stage": "Report observed coverage",
+        "roleLabel": "Traffic technician",
+        "tone": "roleA",
+        "verifiedFacts": "The count file shows three complete intervals within the scheduled hour.",
+        "openGaps": "One scheduled interval has no observation.",
+        "actionAndApproval": "Flag the incomplete coverage. The traffic data supervisor can approve corrections and the data steward posts approved changes."
+      },
+      {
+        "stage": "Keep the cost input pending",
+        "roleLabel": "Transportation planner",
+        "tone": "roleB",
+        "verifiedFacts": "The options register contains signed cost sheets for two alternatives.",
+        "openGaps": "A third alternative lists an unsigned cost sheet.",
+        "actionAndApproval": "Flag the missing decision. The planning lead clears the memo for circulation and the project coordinator records sign-off."
+      },
+      {
+        "stage": "Send separate limits to the review meeting",
+        "roleLabel": "Transportation planner",
+        "tone": "roleB",
+        "verifiedFacts": "The recorded count and signed cost evidence have traceable references.",
+        "openGaps": "The memo leaves some comparisons unresolved.",
+        "actionAndApproval": "Retain the missing-data note and the estimate status with the draft. Formal decisions follow the agency’s own authority."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What a reviewer can trace to its source",
+    "recoveryAcceptanceCriteria": "The count is readable with the observed window and missing period separate. The options note distinguishes signed estimates from a draft. The records give the next reviewer and retain uncertainty.",
+    "defenseLayerNote": "A released count file can document a known gap. An options memo can carry unresolved assumptions. Each needs review for its own scope."
+  },
+  "payAndCerts": {
+    "title": "Read the wage group and compare how you would enter",
+    "summary": "Traffic technicians have a directly reported national wage distribution. The planner profile displays a broader group. Compare actual agency, consultant or transit-employer terms for a planner role.",
+    "salaryHeading": "May 2025 annual national wages and the pooled planner benchmark",
+    "salaryBody": "The national wage display supports an exact traffic technician distribution and a pooled reference on the planner side. An exact job-to-job wage gap is unavailable. For Traffic Technicians, SOC 53-6041, May 2025 U.S. BLS OEWS annual P10/P25/P50/P75/P90 were $39,090/$46,440/$59,090/$75,850/$85,130. For Transportation Planners, O*NET 19-3099.01 displays the broader Social Scientists and Related Workers, All Other group, SOC 19-3099, with $66,120/$80,860/$101,110/$129,960/$160,300. Both distributions give gross straight-time earnings for covered employees and exclude overtime premiums, shift differentials and employer benefit costs.\n\nA technician offer can specify a public pay grade or hour-based contract, with a separate policy for travel, unusual schedules or additional shift time. A planner appointment can have a salary range, promotion classification, public-sector benefits or consulting expectations about billable work. A relevant degree may affect eligibility for a planner opening. Include tuition after aid, any borrowing costs and months before paid work when comparing a degree path with paid technician training.\n\nCompare like local employers under written terms. Estimate ordinary monthly income, guaranteed paid time, annualized benefits if you can verify them and expected costs. Also model your cash position after several years using confirmed training milestones or published pay steps. Some positions ask for a mix of basic support and career-building assignments. Check which duties would give you verifiable field-study, analysis, public engagement or project experience.",
+    "certs": [
+      {
+        "name": "Traffic technician preparation in a city engineering team",
+        "officialScope": "BLS assigns high school or equivalent and moderate-term on-the-job training as typical. A Billings, Montana example specifies specialized training beyond high school that can be completed within a year and at least one year of combined education and experience, or equivalent. The posting requires a valid Montana driver’s license or obtaining one within 30 days of employment.",
+        "workplaceBoundary": "Employer qualifications and the assignment of technical work belong to the actual job. Count collection, record review and authorization for any active field work have separate requirements.",
+        "verificationTips": "Read the duties and hiring criteria together. Ask about field scheduling, transportation, supervision and the skill evidence that qualifies for the actual opening.",
+        "officialLinks": [
+          {
+            "label": "BLS typical education and training",
+            "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm"
+          },
+          {
+            "label": "Billings technician hiring example",
+            "href": "https://www.governmentjobs.com/careers/billingsmt/jobs/newprint/5010153"
+          }
+        ]
+      },
+      {
+        "name": "Planner hiring and AICP professional certification",
+        "officialScope": "O*NET respondents identified bachelor’s or master’s education as required for new hires. The Los Angeles County posting asks for an accredited bachelor’s with a relevant specialization and a valid California Class C driver’s license at appointment. AICP has a separate exam and assessment of professional planning experience.",
+        "workplaceBoundary": "AICP is a professional certification. The required experience depends on education. The published table gives two years for a planning master’s from a program accredited by the Planning Accreditation Board (PAB), and three years for a PAB-accredited planning bachelor’s or a qualifying non-PAB planning graduate degree, with other education routes also listed. AICP and workplace approval authority are separate.",
+        "verificationTips": "Check whether the actual employer requests the credential. Use APA’s experience table and assessment materials for your education path.",
+        "officialLinks": [
+          {
+            "label": "Los Angeles County planner hiring criteria",
+            "href": "https://www.governmentjobs.com/careers/lacounty/jobs/5501401-0/transportation-planner"
+          },
+          {
+            "label": "APA AICP certification pathway",
+            "href": "https://www.planning.org/certification/"
+          },
+          {
+            "label": "APA qualifying planning experience table",
+            "href": "https://w1.planning.org/certification/get-started/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Verify assignment, advancement and review",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Work mix",
+        "question": "How much of the week involves field work, data review, GIS, writing or public meetings?"
+      },
+      {
+        "label": "Pay path",
+        "question": "Which steps depend on documented training, a degree, job classification or assigned scope?"
+      },
+      {
+        "label": "Sign-off",
+        "question": "Who clears a count-file correction, a planning memo and a formal decision?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Simulated five-minute count or options handoff",
+    "summary": "Choose the field data note or the planning memo status. Use the paper packet to show the limits of the evidence. The references describe data record formats and how a planning team compares options. You can complete the work offline.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Optional sources on data and plan review: ",
+    "publicLinks": [
+      {
+        "label": "FHWA traffic data formats",
+        "href": "https://www.fhwa.dot.gov/policyinformation/tmguide/tmg_2022/traffic-data-formats.cfm",
+        "note": "Read the chapter overview for recording coverage and count values."
+      },
+      {
+        "label": "FHWA planning evaluation criteria and measures",
+        "href": "https://fhwaapps.fhwa.dot.gov/planworks/DecisionGuide/Step/LRP-3",
+        "note": "Read the key decision for comparison measures and documented review."
+      }
+    ],
+    "factSummaryHeading": "Simulated evidence packet: ",
+    "factSummary": "Packet CT-5, revision 2, compiled at 10:05 local. Count register Q-2 covers the scheduled hour from 08:00 to 09:00 local. Three 15-minute intervals have observations of 31, 33 and 26 vehicles. The 08:30 interval is blank. The technician flags it. The traffic data supervisor approves any correction; the data steward enters it.\n\nPlanning register P-4 lists three alternatives. Two have signed cost sheets. Option C has an unsigned sheet. The planner flags the input, the planning lead approves circulation of the memo and the project coordinator records that decision.\n\nCauses, correction and sign-off times, the complete hourly count and any adopted alternative remain unknown.",
+    "taskA": {
+      "title": "Count coverage note",
+      "instruction": "Report observed total, time coverage and the missing interval. Name who approves a correction and who records it."
+    },
+    "taskB": {
+      "title": "Planning review note",
+      "instruction": "Report how many alternatives have signed cost sheets and identify the open option. Name the circulation and entry owners."
+    },
+    "rubricTitle": "Check the denominators and decision trail",
+    "rubricHeading": "Four checks for each role",
+    "rubricPassRule": "Meet both common checks and both checks for the selected track.",
+    "rubricItems": [
+      "Both: Report CT-5 revision 2 at 10:05 local, 90 observed vehicles over 45 of 60 minutes, and signed cost sheets for two of three alternatives.",
+      "Both: Keep causes, approval times, full one-hour count and any adopted alternative unknown.",
+      "Track A: Flag the blank 08:30 local interval in Q-2 and leave its count unknown.",
+      "Track A: Name the traffic data supervisor for correction approval and the data steward for entry.",
+      "Track B: Flag unsigned option C in P-4 and keep its cost record open.",
+      "Track B: Name the planning lead for memo circulation approval and the project coordinator for entry."
+    ],
+    "sampleAnswerALabel": "Technician handoff: ",
+    "sampleAnswerA": "CT-5 revision 2 at 10:05 local. Q-2 records 90 vehicles across 45 of the 60 scheduled minutes. I flagged the blank 08:30 local interval and left its count unknown. The traffic data supervisor approves a correction, then the data steward records it. The planning register has signed cost sheets for two of three alternatives. The causes, approval times, total for the hour and any adopted alternative are unknown.",
+    "sampleAnswerBLabel": "Planner handoff: ",
+    "sampleAnswerB": "CT-5 revision 2 at 10:05 local. I flagged option C in P-4 because only two of three alternatives have signed cost sheets. I route the draft to the planning lead for circulation approval. The project coordinator then puts that decision on record. The count contains 90 vehicles during 45 of the scheduled 60 minutes. The hourly total, reasons for the gaps and times of any approval remain unknown. There is no recorded adoption decision."
+  },
+  "checklist": {
+    "title": "Choose evidence you could discuss in an interview",
+    "summary": "Use a small sample to show how you keep data and assumptions visible. Bring questions about what parts of the job you would own, and under whose review.",
+    "skillsHeading": "Skills to demonstrate",
+    "skillsOptions": [
+      {
+        "id": "counts",
+        "label": "Describe coverage before claiming a result",
+        "summary": "Show a count table with clear intervals, units and a marked missing value. Give the receiving person enough information to reproduce your partial total.",
+        "interviewQuestions": [
+          "What quality checks do new technicians document?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "scenarios",
+        "label": "Explain where an option comparison came from",
+        "summary": "Bring a simple scenario matrix with measures and an assumptions column. Show which claim you can defend and which new information is still needed.",
+        "interviewQuestions": [
+          "What would I contribute to a planning memo and who reviews the underlying assumptions?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "ownership",
+        "label": "Give the next person an approval trail",
+        "summary": "Show which employee logged a record, which reviewer decided it and where to find the approved decision.",
+        "interviewQuestions": [
+          "How do your teams show when a memo or data correction has been approved?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work patterns to verify",
+    "conditionsOptions": [
+      {
+        "id": "field",
+        "label": "Check how field time is scheduled",
+        "summary": "Some projects need observations in specified windows and travel among sites. Ask what portion of the schedule involves field visits compared with office checks and data entry.",
+        "interviewQuestions": [
+          "How much variation is there in work locations and paid hours?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "public",
+        "label": "Check study cycles and public meetings",
+        "summary": "Writing and modeling can happen alongside public explanation or repeated edits. Ask which meetings are part of the job and how the team makes time for them.",
+        "interviewQuestions": [
+          "How often does this assignment require evenings, site visits or public presentations?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "education",
+        "label": "Check what paid learning looks like",
+        "summary": "Separate employer-paid training and supervision from academic requirements or certification expenses. Ask how each type of experience affects advancement.",
+        "interviewQuestions": [
+          "Which learning costs does the job cover, and which credentials matter for the next role?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which study or options record would I work on first?",
+      "Who signs off on what gets shared outside the team?"
+    ],
+    "crossTrackNote": "Both occupations handle data. The regular work can lean toward verifying observations or developing and explaining how a public decision will be studied.",
+    "offlinePrintHint": "Take one document example, one schedule question and one question about formal review."
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the difference between traffic technician and transportation planner work?",
+      "answer": "A traffic technician can make a count or condition record usable and traceable. A transportation planner can use that record alongside other sources to compare alternatives and explain tradeoffs. Some jobs overlap in field data, GIS and modeling support. Ask what the employer expects you to finish and who reviews it."
+    },
+    {
+      "id": "degree",
+      "question": "Do both jobs require a college degree?",
+      "answer": "The technician’s detailed BLS row lists high school or equivalent as typical, with moderate-term work-based training. An individual employer can require additional specialized experience or training. Transportation planner survey respondents report bachelor’s or master’s requirements, and the named Los Angeles County role has a bachelor’s requirement. Read the actual vacancy for its field, experience and any other conditions."
+    },
+    {
+      "id": "pay",
+      "question": "How do I compare a technician salary with a planner salary?",
+      "answer": "Use actual local postings because the published planner figure is for a broad occupational group. Start with fixed cash and hours. Separately record overtime, premiums and other variable amounts. Check how larger assignments, education or documented credentials enter the employer’s pay decisions. Look for a path beyond routine support toward producing a complete field or planning work product. Finally compare like months and add training or degree costs, unpaid preparation time and real commuting costs."
+    },
+    {
+      "id": "authority",
+      "question": "Can a planner approve a street change from a finished memo?",
+      "answer": "A planner’s analysis can inform a recommendation. The agency or other authorized body decides whether to adopt or fund it. Engineering approval, project implementation and operating decisions can follow their own processes. Ask what the employer means by approval of a memo and who decides what happens after it."
+    },
+    {
+      "id": "automation",
+      "question": "What can GIS and automated checks assist with in 2026?",
+      "answer": "ArcGIS Pro can summarize counts, lengths or areas of selected features within mapped boundaries. A check can flag a blank interval or compare file versions. Staff still verify the study boundaries, data quality, assumptions and recommendation. An official decision depends on the authorized process."
+    },
+    {
+      "id": "transfer",
+      "question": "Can technician experience help move into transportation planning?",
+      "answer": "Traceable field studies, maps and data-quality work can give a planner applicant useful examples. A planning employer may also expect writing, scenarios, public involvement or a particular degree. Ask which of your responsibilities count for that vacancy and which qualifications need to be developed separately."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build a count quality packet or a planning alternatives brief",
+    "summary": "Use public document examples and invented data. Keep the work on paper, with no active project files or real equipment. Each week adds an artifact another person can inspect.",
+    "tracks": [
+      {
+        "id": "count",
+        "title": "Timed-count quality packet",
+        "badge": "Traffic technician",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the FHWA data-formats overview. Make a data dictionary with a study reference, interval and distinct codes for recorded zero and missing observations."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the dictionary to build a two-page invented count file and a coverage summary. Include one recorded zero and one missing observation and demonstrate a reproducible observed total."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a revision register with one unresolved record and one approved correction. Give the change its own timestamp, source and owner."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Produce a one-page reader replay log. Ask someone to recompute the observed vehicle total, locate the open interval and find the recorded approval for any mock correction. Save their calculation, the references they used and any discrepancy they could not resolve."
+          }
+        ]
+      },
+      {
+        "id": "options",
+        "title": "Alternatives and comment brief",
+        "badge": "Transportation planning",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read FHWA’s planning evaluation criteria. Draft three comparison measures for an invented planning question. List the evidence and assumptions each measure would require."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a small options table with the same units across all options. Give one option an unresolved input and explain in a short note which comparisons can still be made."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a paper comment response log with three invented comments. Connect each comment to a measure, a revision or a reason for leaving the analysis unchanged."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a one-page decision memo with a clear handoff to the reviewer. Have another person identify one assumption, one unresolved input and one decision reserved for a later authority."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "role",
+      "title": "Occupation, hiring and credential origins",
+      "links": [
+        {
+          "label": "O*NET Traffic Technicians",
+          "href": "https://www.onetonline.org/link/details/53-6041.00"
+        },
+        {
+          "label": "O*NET Transportation Planners",
+          "href": "https://www.onetonline.org/link/details/19-3099.01"
+        },
+        {
+          "label": "BLS education and training assignments",
+          "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm"
+        },
+        {
+          "label": "Billings technician example",
+          "href": "https://www.governmentjobs.com/careers/billingsmt/jobs/newprint/5010153"
+        },
+        {
+          "label": "Los Angeles County planner example",
+          "href": "https://www.governmentjobs.com/careers/lacounty/jobs/5501401-0/transportation-planner"
+        },
+        {
+          "label": "APA AICP pathway",
+          "href": "https://www.planning.org/certification/"
+        },
+        {
+          "label": "APA experience requirements",
+          "href": "https://w1.planning.org/certification/get-started/"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "May 2025 national wage scope",
+      "links": [
+        {
+          "label": "Detailed traffic technician wage table",
+          "href": "https://www.onetonline.org/link/localwages/53-6041.00"
+        },
+        {
+          "label": "Broader social scientist wage display",
+          "href": "https://www.onetonline.org/link/localwages/19-3099.01"
+        },
+        {
+          "label": "May 2025 BLS wage definitions",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Data, planning and review documents",
+      "links": [
+        {
+          "label": "FHWA data formats",
+          "href": "https://www.fhwa.dot.gov/policyinformation/tmguide/tmg_2022/traffic-data-formats.cfm"
+        },
+        {
+          "label": "FHWA quality assurance guidance",
+          "href": "https://www.fhwa.dot.gov/policyinformation/tmguide/tmg_2022/traffic-data-collection.cfm"
+        },
+        {
+          "label": "FHWA planning comparison measures",
+          "href": "https://fhwaapps.fhwa.dot.gov/planworks/DecisionGuide/Step/LRP-3"
+        },
+        {
+          "label": "Metropolitan planning process and participation",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title23-vol1/xhtml/CFR-2025-title23-vol1-chapI-subchapE.html"
+        },
+        {
+          "label": "Esri aggregation example",
+          "href": "https://pro.arcgis.com/en/pro-app/3.6/tool-reference/analysis/summarize-within.htm"
+        }
+      ]
+    }
+  ],
+  "tools": {
+    "title": "Choose a way to explore transportation work",
+    "summary": "Use one tool to explore interests, compare conditions, consider another role or save questions for an employer.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Explore your work interests",
+        "description": "Compare your interest pattern across work activities.",
+        "purposeHint": "Use if you are comparing work involving observation, mapping or analysis.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Compare your preferred work setting",
+        "description": "Explore preferences connected to work activities, style and conditions.",
+        "purposeHint": "Use to compare field visits and structured records with office analysis and public explanation.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two other roles",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Try a different pair",
+        "description": "Compare two occupations if a job ad uses a different title.",
+        "purposeHint": "Use to explore a neighboring occupation such as urban planning or engineering technology.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "tone": "neutral",
+        "title": "Keep an interview checklist",
+        "description": "Save the conditions, pay terms and approval questions you want to clarify.",
+        "purposeHint": "Use to keep interview questions about training, the next assignment and approval roles.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Traffic Technicians",
+        "href": "/en/career/jobs/traffic-technicians"
+      },
+      {
+        "label": "Transportation Planners",
+        "href": "/en/career/jobs/transportation-planners"
+      }
+    ]
+  }
+}

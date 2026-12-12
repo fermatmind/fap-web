@@ -1,0 +1,573 @@
+{
+  "pairId": "recreation-workers-vs-recreational-therapists",
+  "locale": "zh-TW",
+  "title": "休閒活動從業人員 vs 娛樂治療師：同樣帶桌遊，一邊辦活動，一邊看個別目標",
+  "shortTitle": "休閒活動從業人員 vs 娛樂治療師",
+  "description": "比較臺灣社區據點和運動中心的活動帶領，以及醫療團隊使用休閒活動的實際分工。看出席、場務、個案紀錄、職能治療規範和不同職務如何計薪。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "同樣一盒桌遊，社區帶領人要讓報名的人找得到座位、聽得懂流程，願意加入。醫療團隊則要知道，有哪些行為和原定目標相關、哪些還需要確認。喜歡把一場群體活動安排好，可以找據點、場館或方案的活動帶領。想做包含職能治療評估和紀錄的工作，在臺灣要從實際專業職名與法定資格找起。比較中的「娛樂治療師」是固定職業名稱，這裡以臺灣醫療團隊有原證的娛樂治療業務作參照。",
+    "roleA": {
+      "badgeTitle": "休閒活動從業人員",
+      "riasecLabel": "何倫 SER",
+      "aliases": "活動帶領、活動企劃、社區據點工作人員。據點也有志工或兼做照護的職務，應確認僱用形式和主責。",
+      "keywords": "社區照顧關懷據點、健康促進活動、活動設計表、出席紀錄"
+    },
+    "roleB": {
+      "badgeTitle": "娛樂治療師",
+      "riasecLabel": "何倫 SIR",
+      "aliases": "固定職種為 Recreational Therapists。臺灣具名原證可見職能復健科或精神科團隊辦理娛樂治療，職能治療師本身是另一個有法定資格的職名。",
+      "keywords": "職能復健科、娛樂治療、職能治療評估、治療紀錄"
+    },
+    "interviewBoundaryTitle": "問清你被雇去交哪一份成果",
+    "interviewBoundaryQuestions": [
+      "據點與場館：我需要自己設計活動、主持與留服務紀錄，還是兼做場地、值班與長照工作？誰核場次和支援人力？",
+      "機構：職缺是否屬依法執業的職能治療職？誰做評估、訂個別目標與簽核紀錄，如何和活動協助者分工？"
+    ],
+    "riasecBoundaryNote": "何倫前三碼描述興趣，不表示具有臨床資格或能管理某類團體。實際所需的技能、觀察責任及任用條件，回該職缺查。"
+  },
+  "topology": {
+    "title": "在同一張桌子前，兩邊要留的紀錄不同",
+    "summary": "據點工序圍繞場次、參與和資源。治療場域另有臨床評估、原定目標、執業紀錄及專業覆核。",
+    "ariaLabel": "左圖是一般活動設計、帶領和出席。右圖是治療團隊的目標、觀察與調整。中間說明場地交接及資料範圍。",
+    "leftZoneTitle": "活動帶領｜安排一場所有人都看得懂的活動",
+    "leftSteps": [
+      {
+        "title": "設計流程",
+        "detail": "先寫對象、活動目的、場地、用物、時間與協助人力。把運動場館的設備、社區桌遊與其他場景分開。"
+      },
+      {
+        "title": "帶場與應變",
+        "detail": "負責報到、說明及節奏，觀察人員能否跟上。變動場地、時間或對外承諾時，先回主辦權責人員確認。"
+      },
+      {
+        "title": "交接活動結果",
+        "detail": "交出出席紀錄、場次實際情形、物資與待回覆事項。需要轉介時留可分享的最少資料和下一窗口。"
+      }
+    ],
+    "centerZoneTitle": "主題可以相同，資料用途由工作決定",
+    "upperBridge": {
+      "title": "交換可辦的場次資訊",
+      "line1": "兩邊可共用場地及時間資訊。",
+      "line2": "由受邀主責單位確認能執行的範圍。"
+    },
+    "lowerBridge": {
+      "title": "回報具體可觀察事實",
+      "line1": "記到場、離席或資料缺漏。",
+      "line2": "少量觀察不自動形成診斷、方案調整或療效結論。"
+    },
+    "rightZoneTitle": "臺灣治療團隊｜先有目標，再讀活動中的證據",
+    "rightSteps": [
+      {
+        "title": "確認專業責任",
+        "detail": "具資格人員依個案評估及適用的醫師診斷、照會或醫囑工作。依法另有非以疾病治療為目的的例外。"
+      },
+      {
+        "title": "留觀察紀錄",
+        "detail": "把行為、時點、支持情境與缺資料分列。臨床工作會把活動和已定目標相連，而不只算誰有到。"
+      },
+      {
+        "title": "回到既有判定",
+        "detail": "由相應專業人員檢視要補觀察、繼續原流程或另有決定。活動協助者只能在被指派範圍內留事實。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "活動帶領與治療團隊的工作對照",
+    "summary": "先比較可獨立交付的東西，再看誰能核改範圍和是否需要依法執業。",
+    "roleAColumn": "社區或場館活動",
+    "roleBColumn": "醫療場域參照",
+    "expandButtonLabel": "展開三行：入行與受訓、查核結果、轉職方向",
+    "collapseButtonLabel": "收起入行與受訓、查核結果、轉職方向",
+    "hybridRoleNote": {
+      "prefix": "有些日照職缺同時列照顧、行政和團體活動。",
+      "linkLabel": "看具名臺灣徵才案例",
+      "href": "https://1catchjob.taichung.gov.tw/detail.aspx?act=5060",
+      "suffix": "問哪一類工作占主要時段，照服訓練條件由該職務核對。"
+    },
+    "rows": [
+      {
+        "id": "out",
+        "dimension": "主要成果",
+        "roleA": "交一場做得到的活動：有時間、場地、教具、分工與參與紀錄。收班後還可核名額、實到及材料用量，準備下次。",
+        "roleB": "以臺灣職能復健科樣本而言，團隊交評估、配合專業目標的活動安排、個別觀察與治療紀錄。各欄按資格與機構職權維護。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具和材料",
+        "roleA": "活動設計表問怎麼辦，出席紀錄看誰到，場地清單和器材點交反映是否能如時交付。需要動態器材時另看安全與受訓要求。",
+        "roleB": "用職能評估資訊、基於目標的觀察紀錄和團隊會議。若讀到「完成活動」，先找評估條件、觀察時點，以及何人核對。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approve",
+        "dimension": "誰能動哪一部分",
+        "roleA": "團體節奏與已授權的場內分工可調，另換地點、人數或服務須找主辦確認。觀察疑問可回報，不把出席當個別健康判斷。",
+        "roleB": "職能治療師依法執行評估、訂定目標及臨床調整。職能治療生的列舉業務含娛樂治療，評估未列入。執行列舉業務須依醫師開具的診斷及書面指示，或受職能治療師監督指導。",
+        "defaultVisible": true
+      },
+      {
+        "id": "places",
+        "dimension": "場域與雇主怎麼選",
+        "roleA": "關懷據點有定點活動與社會參與，運動中心可兼課程、賽事、場地與輪值，短期方案也可能只負責幾個場次。",
+        "roleB": "可查醫院精神科、日間住院或社區復健相關職缺，先確認是持證專業、跨團隊專案或活動與行政支援。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工作環境與真實代價",
+        "roleA": "反覆搬材料、改流程、遇參加者臨時沒來，還要在團體面前保持節奏。方案或場館可有週末、晚班及活動前後工作。",
+        "roleB": "除團體活動還要記錄、開會和交接。工作面對個別反應和資料不全時，要容許暫未判斷，日程可能受跨團隊及服務時段影響。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "入行與受訓",
+        "roleA": "據點種子培訓可練教案和帶場。場館有企劃、設備及對客工作。若實際職責是體適能指導，再核分級及對象。",
+        "roleB": "要在臺灣做職能治療師，走考試、證書與執業等法定程序。海外 CTRS 有自身認證條件，不能據此在臺灣承擔臨床職責。",
+        "defaultVisible": false
+      },
+      {
+        "id": "measure",
+        "dimension": "查核結果",
+        "roleA": "把報到人數、完成場次、參加者意見和物資差異分開。活動被說好玩，可以作下次設計資訊，不能推為治療有進展。",
+        "roleB": "取得出席資料後仍需找目標與資料基線。單次行為變化可能受到安排或環境影響，是否形成臨床判斷由有權專業人員覆核。",
+        "defaultVisible": false
+      },
+      {
+        "id": "path",
+        "dimension": "轉職方向",
+        "roleA": "若你喜歡社區方案，可從企劃、帶場與回場紀錄找到全流程機會。想做運動專項再查場館與受訓。",
+        "roleB": "若吸引你的是基於目標的評估、紀錄與團隊合作，可查本地受規範職種的入行途徑。若偏好協助活動，需確認所聘的是非獨立執業工作。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "桌遊辦完，出席數能不能放進治療結論",
+    "summary": "情境模擬。社區據點與醫療團隊同用一個公共空間但分開時段，下午活動有等候、途中加入與幾位選擇休息。",
+    "triggerLabel": "結束後出現兩張表：",
+    "triggerBody": "活動表能查到報名、實到與座位安排。醫療團隊原另有觀察安排，現場記錄沒有涵蓋每一位。主辦人想知道今天是否順利，用人單位也希望收集下一次所需資訊。",
+    "triggerCaveat": "場景用去識別的紙面情節區分行政與專業紀錄。公開版不輸入真實病歷、姓名或聯絡資料。",
+    "rows": [
+      {
+        "stage": "活動端交當班資料",
+        "roleLabel": "休閒活動從業人員",
+        "tone": "roleA",
+        "verifiedFacts": "看得到哪些場次完成、實到幾人、材料與場地是否在原安排內。可以留下某一段因時間或人力調整的事實。",
+        "openGaps": "不到場、休息或退出，同一選擇可能有不同原因。活動回饋未涵蓋所有參與者。",
+        "actionAndApproval": "把行政紀錄和待查例外交主辦人。下次是否換場或調整人數由主辦權責窗口核定，再由指派者更新通知。"
+      },
+      {
+        "stage": "團隊查已有證據",
+        "roleLabel": "治療團隊專業人員",
+        "tone": "roleB",
+        "verifiedFacts": "已有目標或觀察欄位可以對回紀錄，並確認由誰、在哪個時點記下。活動出席與個別表現應各自保存。",
+        "openGaps": "未被觀察的時間、個別狀態與評估結果仍未知。行政活動完成不能填滿這些欄位。",
+        "actionAndApproval": "由依法執業且負責該案的人員檢視臨床資料與適用條件。協作人員只交手上事實，不補作臨床結論。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "把結案拆成兩類完成條件",
+    "recoveryAcceptanceCriteria": "主辦單位可以用實到、活動安排與回饋完成行政交班。若團隊要形成專業結論，先核目標、時點、既有觀察、未知及覆核人，再按適用規範留紀錄。",
+    "defenseLayerNote": "如果兩邊共用場地，只共享必要的安排資訊。哪個人有什麼臨床情況不寫入宣傳、一般點名或成果簽到。 《個人資料保護法》規範醫療資料的使用，《職能治療師法》也要求職能治療師及治療所人員不得無故洩漏業務上得知的保密資訊。"
+  },
+  "payAndCerts": {
+    "title": "同樣帶活動，聘用方式決定薪酬怎麼看",
+    "summary": "先區分職類統計能代理到哪一層，再拆公開場館職缺、機構專案與按場次合作的待遇。",
+    "salaryHeading": "職類、調查期間和書面聘用要分讀",
+    "salaryBody": "勞動部全體業表與藝術、娛樂及休閒服務業表列「運動、健身及休閒娛樂指導員」，含多種工作。醫療保健及社會工作服務業表有職能治療師，屬另一法定職名。這些是臺灣全時員工的寬職群或行業背景。114 年 7 月經常性薪資以新臺幣元列，113 年全年薪資所得以新臺幣萬元列，期間和內容有別。無兩個固定職名、同城同級的待遇可以直接相減。\n\n活動端可見場館固定月薪與另計的值班津貼，據點有志工培訓也有其他聘用形式。若屬短期活動或按場合作，須核計場、備課、撤場與交通。臺灣醫療端的具名職能治療職可能是院內聘用或計畫定期契約，115 年的臺中衛生局樣本另列已包含在月薪內的風險工作補助。資格、值班或評核給付依個別書面條件，不能將醫療專案薪資當成娛樂治療師行情。\n\n等有書面資料時，對同地和相近職級選項先算相同月數、保證工時和固定給付，再列需要夜班、值班、出席或評核的條件。按場次合作把前後準備與交通寫進有效工時。受僱者若有續聘期限，先算已約定期間，再把額外給付或未確定月份另列。",
+    "certs": [
+      {
+        "name": "據點活動培訓與體適能指導｜各看實際工作",
+        "officialScope": "臺南據點種子教師訓練培育活動設計及帶領。運動部檢定則對體適能指導分級，中級可執行高齡民眾體適能指導及健身中心指導。",
+        "workplaceBoundary": "一般手作、棋藝或活動行政的用人條件與運動專項不同。若職務兼任受規範的長照工作，要按實際業務及雇主條件另核。",
+        "verificationTips": "先看職務是否主要辦活動、指導體適能，或另須符合照護資格。",
+        "officialLinks": [
+          {
+            "label": "臺南市｜社區照顧關懷據點申請設置要點",
+            "href": "https://law01.tainan.gov.tw/glrsnewsout/LawContent.aspx?id=GL000064&media=print",
+            "note": "健康促進活動形式及轉介，115 年 5 月修正。"
+          },
+          {
+            "label": "法規資料庫｜國民體適能指導員資格檢定辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0120024",
+            "note": "第 2、3、7 條分級、應試和發證。"
+          }
+        ]
+      },
+      {
+        "name": "職能治療師證書與執業登記｜臺灣法定資格",
+        "officialScope": "考試及格、申領證書之後還要依法取得執業執照，並在核准處所執業與加入所在地公會。娛樂治療列在其法定業務內。",
+        "workplaceBoundary": "職能治療師以治療疾病為目的執行業務，須依醫師診斷、照會或醫囑。非以疾病治療為目的另有法定例外。職能治療生的列舉業務含娛樂治療，評估未列入，執行須依醫師開具的診斷及書面指示，或在職能治療師監督指導下進行。",
+        "verificationTips": "讀法定職名、業務及適用處所，再核雇主已寫的職務。",
+        "officialLinks": [
+          {
+            "label": "法規資料庫｜職能治療師法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020039",
+            "note": "第 3–7、9、11–15、17–18 條分資格、業務、執業和紀錄。"
+          },
+          {
+            "label": "臺中市政府衛生局｜職能治療師徵才樣本",
+            "href": "https://www.health.taichung.gov.tw/3381688/post",
+            "note": "115 年 10 月公告，定期契約、工作內容、核薪及風險工作補助。"
+          }
+        ]
+      },
+      {
+        "name": "CTRS｜海外專業認證",
+        "officialScope": "NCTRC 的認證需符合教育、專業經驗和考試條件，有自己的資格審查。",
+        "workplaceBoundary": "臺灣是否採用此證、適用何種同名職缺尚未核實。它不能代替臺灣職能治療師的證書或執業執照。",
+        "verificationTips": "查海外職缺時再核當地執業制度與雇主要求。",
+        "officialLinks": [
+          {
+            "label": "NCTRC｜CTRS 認證路徑",
+            "href": "https://nctrc.org/how-to-become-a-ctrs/path-to-professional-certification/",
+            "note": "海外專業認證，非臺灣執業文件。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "先問會影響直接支出的條件",
+    "interviewChecklistQuestions": [
+      {
+        "label": "活動",
+        "question": "場務、備課和撤場算同一時段給付嗎？取消或換場時如何計算？"
+      },
+      {
+        "label": "專業職",
+        "question": "工作是否有評估、紀錄與跨班交接時間？待遇把哪種加給列在固定月薪內？"
+      },
+      {
+        "label": "合約",
+        "question": "按場、按時還是按月？資料留下的計畫期限與試用條件是什麼？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "喜歡帶團體之外，你還想每天查哪種資料",
+    "summary": "各挑一項能力和一個環境條件去查，不拿所有選項算總分。",
+    "skillsHeading": "可以試著練的能力",
+    "conditionsHeading": "能不能長期接受的條件",
+    "skillsOptions": [
+      {
+        "id": "ready",
+        "track": "roleA",
+        "label": "把一場團體活動做成下一班也能理解的腳本",
+        "summary": "會寫活動時間、場地、人力和材料，遇到場地有變時能留原狀態與誰批准，帶場不只靠臨時反應。",
+        "interviewQuestions": [
+          "能看到前一場留下的去識別出席及場務紀錄嗎？"
+        ]
+      },
+      {
+        "id": "observe",
+        "track": "roleB",
+        "label": "願意把觀察與推論分開",
+        "summary": "用時間、可見動作和缺資料寫清楚一段事實。到了受規範的場域，還要讀真實分工並依資格處理。",
+        "interviewQuestions": [
+          "誰訂目標、誰記錄事實，哪些欄位需要依法執業人員確認？"
+        ]
+      },
+      {
+        "id": "report",
+        "label": "把同一個狀況交給對的人",
+        "summary": "團體工作同時有行政與專業窗口。說得出缺的是場地、用料、還是個別觀察，比在一張表塞滿猜測能讓同事接手。",
+        "interviewQuestions": [
+          "下一班查同一件事會先找哪份文件？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "hours",
+        "track": "roleA",
+        "label": "活動時間與人力變動",
+        "summary": "檔期、臨時取消、物資搬運與週末是不同代價。確認場次前後投入是否列工時，並問換場時誰能協助通知。",
+        "interviewQuestions": [
+          "臨時改場和撤場要留下來多久？"
+        ]
+      },
+      {
+        "id": "notes",
+        "track": "roleB",
+        "label": "表達與記錄責任並重",
+        "summary": "有時一場團體還要花同樣注意力回查觀察、參加團隊討論和做後續紀錄。確認這些工作是否在排程內。",
+        "interviewQuestions": [
+          "遇到資料不足時，能保留待核還是有主管協助釐清？"
+        ]
+      },
+      {
+        "id": "contract",
+        "label": "定期方案、輪值與通勤",
+        "summary": "社區案可能依場地或活動執行，醫療計畫有自己的定期聘任及支援需要。把上工地點和最終受僱期間寫清楚。",
+        "interviewQuestions": [
+          "在哪種職務可能跨據點支援、改時段或值班？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "這個職缺的主要交付是活動設計、現場帶領、臨床評估或其他工作？",
+      "職場怎麼區分出席、團體回饋及個別專業結論？"
+    ],
+    "crossTrackNote": "如果最喜歡的是讓人願意參與，可以先做活動企劃或帶領。對目標、個別記錄與跨專業責任更有興趣時，按照本地職務確認資格路線。",
+    "offlinePrintHint": "用兩欄記下一件願意做的事、一個不願承受的條件及明天要查的公告。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘紙上試做：完成一場活動，要留下兩種紀錄",
+    "summary": "擇一軌，把同一張匿名資料整理成可交班的短件。這個練習只讀紙面，不接觸參與者、不作診斷或治療。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開材料：",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "離線資料：",
+    "publicLinks": [
+      {
+        "label": "新竹縣政府｜健康促進活動設計表",
+        "href": "https://ws.hsinchu.gov.tw/Download.ashx?n=6Zec5oe35pOa6bue5pON5L2c5omL5YaKLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvOC9yZWxmaWxlLzg2NjcvMzc5NC9hNWZjOTdhMi04NGUzLTQxZDEtOTgzZC0zMTg2ZDYwNTk0OTAucGRm#page=26",
+        "note": "印刷第 25 頁供辨認活動規劃欄位。"
+      },
+      {
+        "label": "高雄市立凱旋醫院｜職能復健科",
+        "href": "https://ksph.kcg.gov.tw/unit-3.htm",
+        "note": "科室業務與職能治療目標，包含娛樂治療。"
+      }
+    ],
+    "factSummary": "情境模擬。桌遊活動表 RC-5 第二版，十二月十二日十五時。原預約八人，六人實到，兩人未到。六人中有四人取得同一時段的完整非臨床觀察，另兩人因記錄中斷缺資料。可計在場率只用預約八人作分母，觀察覆蓋只用實到六人作分母。無前次基線及個別療效資料。\n\n題內分工：主管已批准維持原場地及流程，帶領人依核定場次交出席。更換場地尚未核准，須由主辦主管確認後再交帶領人辦理。觀察遺漏交具資格且受指派的專業人員覆核，臨床結論及更動均未核定。",
+    "taskA": {
+      "title": "A 軌｜填活動帶領交班",
+      "instruction": "寫代碼、版次、截點、在場與觀察的數值和分母。列原場地流程的核准、是否能換場及執行角色。"
+    },
+    "taskB": {
+      "title": "B 軌｜整理供專業人員查閱的紙面紀錄",
+      "instruction": "寫同一表號、版本、截點與兩項數值。分開有觀察、缺資料和無前次基線的事實，寫清何人覆核、目前是否有臨床結論。"
+    },
+    "rubricTitle": "每軌四項檢核",
+    "rubricHeading": "先共用再核本軌",
+    "rubricPassRule": "擇一軌，兩項共用加該軌兩項皆符合。",
+    "rubricItems": [
+      "共用一：填表號、版本、時間，在場及觀察人數各用正確分母。",
+      "共用二：留兩名觀察缺漏和基線未知，不推個別療效。",
+      "A軌一：原場地流程已准，帶領人如實交出席。",
+      "A軌二：換場待主辦主管核定，帶領人接手執行。",
+      "B軌一：四人觀察完整，兩人資料中斷。",
+      "B軌二：專業人員覆核，臨床結論及更動均未核定。"
+    ],
+    "sampleAnswerALabel": "活動軌樣答：",
+    "sampleAnswerA": "RC-5 第二版，十二月十二日十五時，實到六／八人，觀察完整四／六人，分別以預約及實到人數計。兩人缺觀察，也無前次基線，不能推療效。主管已准原場地與流程，帶領人交出席紀錄。若要換場，先請主辦主管核定，再由活動帶領人辦理。",
+    "sampleAnswerBLabel": "紀錄軌樣答：",
+    "sampleAnswerB": "十二月十二日十五時查 RC-5 第二版。到場六／八人，分母是預約人數。完整觀察四／六人，分母是實到人數。另兩人的觀察中斷，沒有前次基線或個別療效證據。把缺漏交負責此案且具資格的專業人員核對。當前沒有已確認的臨床結論，也未核定更動。"
+  },
+  "tools": {
+    "title": "把比較接到你眼前的職涯決定",
+    "summary": "從你還沒查到的事選一項開始。",
+    "profileLinksLabel": "完整職業檔案",
+    "cards": [
+      {
+        "id": "riasec",
+        "badge": "先辨活動興趣",
+        "meta": "何倫職業興趣測驗 60 題",
+        "tone": "neutral",
+        "title": "釐清想做的是帶領還是觀察",
+        "description": "如果還摸不準想長期做社區、教育或專業紀錄，可先看工作興趣。",
+        "purposeHint": "記一個想多做的任務。",
+        "ctaLabel": "看何倫興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "style",
+        "badge": "核工作方式",
+        "meta": "職涯規劃與工作風格測驗 94 題",
+        "tone": "accent",
+        "title": "看自己更接受哪種工作節奏",
+        "description": "將公開帶場、獨立整理資料與跨團隊交接放進工作條件比較。",
+        "purposeHint": "留一個希望投遞前查清的限制。",
+        "ctaLabel": "看職涯與工作風格",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組看",
+        "meta": "職業對比工具",
+        "tone": "roleB",
+        "title": "比較活動帶領和另一種服務職",
+        "description": "可換成住宿輔導、照顧支援或其他職業，找誰交付團體活動及誰負責長期支持。",
+        "purposeHint": "用你最在意的場景挑兩份比較。",
+        "ctaLabel": "換一組職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "準備面試",
+        "meta": "職涯興趣工作表",
+        "tone": "roleA",
+        "title": "把活動與專業分工寫成問題",
+        "description": "記下原證看到的資格、帶場時間與團隊負責人，再問該雇主怎麼安排。",
+        "purposeHint": "寫下一份可查的職缺或公開資料。",
+        "ctaLabel": "開啟職涯興趣工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinks": [
+      {
+        "label": "休閒活動從業人員",
+        "href": "/zh-TW/career/jobs/recreation-workers"
+      },
+      {
+        "label": "娛樂治療師",
+        "href": "/zh-TW/career/jobs/recreational-therapists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "which",
+      "question": "社區帶桌遊和醫院體驗活動，主要差在哪裡？",
+      "answer": "社區端交付一場可參加的活動，關切到場和場務。醫療團隊若以活動為職能治療的一環，會照專業評估與目標留證據。外觀看起來都是一群人坐成一圈，真正決定工作性質的是受僱責任、法定資格與紀錄。"
+    },
+    {
+      "id": "salary",
+      "question": "活動帶領與醫療團隊，薪資和續聘怎麼比？",
+      "answer": "活動端先分月薪與按場計酬，也看值班津貼、取消費和備課。計畫或院所端先查固定薪與專業或風險補助是否已含。談定級時，活動可拿完整企劃與成效紀錄，專業職可核工作經歷是否按制度採認。若只做活動雜務或在機構只備品，須查能否參與核心交付。用同城相近職級的書面條件換算同樣期間和工時，另列固定入帳、浮動與備課交通成本。"
+    },
+    {
+      "id": "title",
+      "question": "臺灣有名為娛樂治療師的同一張證照嗎？",
+      "answer": "本頁未核到與美國固定職種相同的臺灣獨立執照。可確認的是臺灣職能治療師法將娛樂治療列入職能治療師的業務，並有職能治療生的適用與監督條件。臺灣實際投遞需查雇主的應徵職名及法定執業條件。"
+    },
+    {
+      "id": "qualification",
+      "question": "可以先從樂齡課程或體適能培訓做起嗎？",
+      "answer": "想練社區活動設計時可以從據點培訓和受指導的場務協助開始。若職責包含特定對象體適能指導，查運動部指導員分級及雇主資格。想做醫療場域的評估或治療，再查臺灣法定職名與入行程序。"
+    },
+    {
+      "id": "tech",
+      "question": "2026 年，表單工具與 AI 可以幫哪些活動工作？",
+      "answer": "活動端可以透過數位表單存出席、場次和回饋，讓交班能找到同一版。專業團隊的資料有不同用途及維護權責。整理或草擬清單不能補成未做的觀察，也不能由工具核定療程；用實際允許的資料方式和有權使用的人覆核。"
+    },
+    {
+      "id": "transfer",
+      "question": "從一般活動轉向治療相關工作，哪些經驗能帶過去？",
+      "answer": "主持、安排場地、確認活動能被理解，以及如實記錄，都能帶去職務訪談。涉及評估、臨床目標及治療紀錄的工作，需要另外對照法定資格。先判斷你想做面向參與者的活動服務，還是願意走專業訓練與實務紀錄。"
+    },
+    {
+      "id": "mixed",
+      "question": "長照日間照顧也說要帶活動，等於做這兩種職業嗎？",
+      "answer": "先照聘用內容分清主責。有具名日照職缺同時要求長照照顧、團體活動與行政，雇主另要求照服訓練及長照登錄相關條件。團體活動是工作的一部分，評估與治療依其專業服務名義和資格辦理。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "固定職種與海外認證",
+      "links": [
+        {
+          "label": "O*NET｜休閒活動從業人員",
+          "href": "https://www.onetonline.org/link/summary/39-9032.00"
+        },
+        {
+          "label": "O*NET｜娛樂治療師",
+          "href": "https://www.onetonline.org/link/summary/29-1125.00"
+        },
+        {
+          "label": "NCTRC｜CTRS 認證路徑",
+          "href": "https://nctrc.org/how-to-become-a-ctrs/path-to-professional-certification/",
+          "note": "海外專業認證，非臺灣執業文件。"
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "臺灣據點與工作樣本",
+      "links": [
+        {
+          "label": "臺南市｜社區照顧關懷據點申請設置要點",
+          "href": "https://law01.tainan.gov.tw/glrsnewsout/LawContent.aspx?id=GL000064&media=print",
+          "note": "健康促進活動形式及轉介，115 年 5 月修正。"
+        },
+        {
+          "label": "新竹縣政府｜健康促進活動設計表",
+          "href": "https://ws.hsinchu.gov.tw/Download.ashx?n=6Zec5oe35pOa6bue5pON5L2c5omL5YaKLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvOC9yZWxmaWxlLzg2NjcvMzc5NC9hNWZjOTdhMi04NGUzLTQxZDEtOTgzZC0zMTg2ZDYwNTk0OTAucGRm#page=26",
+          "note": "印刷第 25 頁供辨認活動規劃欄位。"
+        },
+        {
+          "label": "台灣就業通｜國民運動中心活動企劃徵才樣本",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=290976&HIRE_ID=14729895&R2=11",
+          "note": "115 年 11 月樣本的課程、場地、班別及給付。"
+        },
+        {
+          "label": "法規資料庫｜國民體適能指導員資格檢定辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0120024",
+          "note": "第 2、3、7 條分級、應試和發證。"
+        },
+        {
+          "label": "臺中市就業服務｜日間照顧徵才案例",
+          "href": "https://1catchjob.taichung.gov.tw/detail.aspx?act=5060",
+          "note": "用作混合任務樣本。"
+        }
+      ]
+    },
+    {
+      "id": "medical",
+      "title": "臺灣治療場域與資格",
+      "links": [
+        {
+          "label": "法規資料庫｜職能治療師法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020039",
+          "note": "第 3–7、9、11–15、17–18、31 條分列資格、執業、紀錄與保密。"
+        },
+        {
+          "label": "高雄市立凱旋醫院｜職能復健科",
+          "href": "https://ksph.kcg.gov.tw/unit-3.htm",
+          "note": "科室業務與職能治療目標，包含娛樂治療。"
+        },
+        {
+          "label": "臺中市政府衛生局｜職能治療師徵才樣本",
+          "href": "https://www.health.taichung.gov.tw/3381688/post",
+          "note": "115 年 10 月公告，定期契約、工作內容、核薪及風險工作補助。"
+        },
+        {
+          "label": "衛福部臺北醫院｜職能治療",
+          "href": "https://www.tph.mohw.gov.tw/?aid=60&iid=5&pid=26",
+          "note": "比較日常活動、休閒參與與專業目標。"
+        },
+        {
+          "label": "衛福部｜醫事人員類別",
+          "href": "https://twcore.mohw.gov.tw/ig/twcore/CodeSystem-health-professional-tw.html",
+          "note": "核對職能治療師與職能治療生的分類。"
+        },
+        {
+          "label": "法規資料庫｜個人資料保護法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021",
+          "note": "第五、六條規範必要範圍及醫療等個人資料。"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "全時職類薪資調查原表",
+      "links": [
+        {
+          "label": "勞動部｜表 3 全體工業及服務業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "職能治療師第七十二列、運動健身及休閒娛樂指導員第二○二列。"
+        },
+        {
+          "label": "勞動部｜表 18 醫療保健及社會工作服務業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435018.ods",
+          "note": "職能治療師第二十三列，屬另一法定職缺。"
+        },
+        {
+          "label": "勞動部｜表 19 藝術、娛樂及休閒服務業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435019.ods",
+          "note": "運動、健身及休閒娛樂指導員第四十五列為寬職群。"
+        }
+      ]
+    }
+  ]
+}

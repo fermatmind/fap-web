@@ -1,0 +1,611 @@
+{
+  "pairId": "pest-control-workers-vs-pesticide-handlers-sprayers-and-applicators-vegetation",
+  "locale": "en",
+  "title": "Pest Control Workers vs. Vegetation Pesticide Applicators: Buildings or Grounds?",
+  "shortTitle": "Pest Control Workers vs. Vegetation Pesticide Applicators",
+  "description": "Compare building pest service and vegetation pesticide work in the United States. See who owns the inspection log, how licenses differ, and what to check in an offer.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A tenant reports scratching beside a loading door. Across the property, the grounds crew gets a work order for the lawn by that same door. The pest control worker follows the building report from inspection to follow-up. The vegetation pesticide applicator is responsible for assigned plant or grounds work and the record of the area covered. The federal occupation title on that side is Pesticide Handlers, Sprayers, and Applicators, Vegetation. Both jobs can involve pesticides and outdoor time. At an interview, ask whether you will own the building service ticket, the mapped grounds assignment, or both.",
+    "roleA": {
+      "badgeTitle": "Trace the building report",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Pest Control Technician, Exterminator, Pest Control Applicator",
+      "keywords": "Pest-sighting log, service ticket, follow-up"
+    },
+    "roleB": {
+      "badgeTitle": "Own the assigned grounds work",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Lawn Specialist, Pesticide Applicator, IPM Technician",
+      "keywords": "Site map, work order, area record"
+    },
+    "interviewBoundaryTitle": "Ask who owns the next record",
+    "interviewBoundaryQuestions": [
+      "If a tenant calls about a repeated sighting, will I see the prior inspection notes and write the follow-up record?",
+      "If a grounds work order and its site map disagree, who decides which area belongs on the assignment and who records the approved change?"
+    ],
+    "riasecBoundaryNote": "The matching Holland letters come from FermatMind’s interest vectors. You can enjoy hands-on, organized work in either track. Qualifications and comfort in the actual setting still need their own checks."
+  },
+  "topology": {
+    "title": "How the same address creates two kinds of work",
+    "summary": "The building ticket follows a reported problem at a specific point. The grounds order follows an assigned plant or area.",
+    "ariaLabel": "Building service and vegetation grounds work, showing the separate reports and approvals",
+    "leftZoneTitle": "Building service",
+    "leftSteps": [
+      {
+        "title": "Locate the report",
+        "detail": "Start with the pest-sighting log, site contact and location. A room number, door name or other stable reference gives the next technician the same point to inspect."
+      },
+      {
+        "title": "Record the inspection",
+        "detail": "Separate what the occupant reported from what the inspection confirmed, including access gaps. A property manager can use that distinction to arrange repairs or another visit."
+      },
+      {
+        "title": "Close or hand off the ticket",
+        "detail": "Record the completed work, outstanding questions and next visit, with suitable information for the client."
+      }
+    ],
+    "centerZoneTitle": "Shared property, separate assignments",
+    "upperBridge": {
+      "title": "At intake",
+      "line1": "Building report and grounds order",
+      "line2": "Each carries its own location"
+    },
+    "lowerBridge": {
+      "title": "At handoff",
+      "line1": "Inspection result and current work record",
+      "line2": "Open questions retain an owner"
+    },
+    "rightZoneTitle": "Vegetation assignment",
+    "rightSteps": [
+      {
+        "title": "Read the issued scope",
+        "detail": "Use the assigned work order and current map or site identifier. Send questions about a draft expansion to the crew lead."
+      },
+      {
+        "title": "Match the assignment to its owner",
+        "detail": "Plant-care work can include observation and reporting as well as licensed tasks. The employer separates those activities when assigning people to a location."
+      },
+      {
+        "title": "Leave a traceable record",
+        "detail": "Record the site, date, work status and any excluded area. File pending revisions separately."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare a service route with a grounds assignment",
+    "summary": "Start with what you deliver, your work settings, tools and the physical demands. Expand for decision authority, entry paths and hours.",
+    "roleAColumn": "Pest Control Workers",
+    "roleBColumn": "Vegetation Pesticide Applicators",
+    "expandButtonLabel": "Show three more rows covering authority, entry and hours",
+    "collapseButtonLabel": "Hide the authority, entry and hours rows",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "What you hand over",
+        "roleA": "A property file may hold a dated inspection, service findings, a record of the areas the worker actually reached, and a follow-up note. The next technician should be able to locate the same point. If the resident reports a repeat problem, the record tells the team what changed between visits.",
+        "roleB": "The record relates a job to an identified lawn, group of plants or other assigned area. It carries the status of the work and any boundary question that still needs an answer. On a larger property, a usable record lets the next person tell which section was in scope without guessing from the address.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Employers and assignments",
+        "roleA": "Compare residential or commercial routes with service for an institution. An apartment route brings changing contacts and occupied rooms. A school integrated pest management program can involve a site coordinator and a permanent service log that separates observations from the work ordered in response.",
+        "roleB": "Compare landscape service, an in-house grounds crew and agricultural vegetation work. Turf and ornamental duties show up around public grounds or managed properties. Work tied to producing an agricultural commodity can be classified differently for certification. A landscape badge alone gives little information about the actual assignment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and documents you see",
+        "roleA": "An inspection light, building sketch and pest-sighting log help you tie an observation to a physical location. A service ticket or scheduling system links that location to the account and the next visit. Public school guidance gives examples of sighting and service records; employers choose their own formats.",
+        "roleB": "The crew matches the site map to the work order and job record. O*NET lists geographic information systems as a possible tool. On paper or on screen, check which map version the crew received.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "What wears on people",
+        "roleA": "Building work can mean kneeling or crouching to inspect hard-to-reach spaces, traveling between customers, and repeating an explanation to someone who expected the problem to be resolved already. Decide whether you can handle those demands together. Ask an employer for a realistic mix of service calls, return visits and evening coverage.",
+        "roleB": "Grounds work can mean long outdoor stretches, moving equipment and wearing protective gear when needed. Some sites share space with the public, so crew scheduling and rescheduled work may affect the day. Check what the crew does during site closures and how much of the role involves general grounds maintenance.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Who can change the assignment",
+        "roleA": "A worker can report a location or access gap. Who can inspect, bid or expand the job depends on the credential and employer structure. Confirm the responsibilities that come with an entry title such as Applicator.",
+        "roleB": "Authority depends on the assigned work and the worker’s credential category. Ask who approves scope changes and assigns people. A draft map leaves both decisions open.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Where entry paths separate",
+        "roleA": "BLS describes a high school diploma or equivalent and on-the-job training as the typical route. That education description and a state license are different gates. California’s board gives an explicit exam-and-license path for an entry structural Applicator. Hiring and assignment with a registered company are separate from passing the exam.",
+        "roleB": "Grounds experience can lead to positions with an additional credential for vegetation work. Some employers hire into a broader grounds job and set a deadline for a license; others specify an existing category for the vacancy. A local offer should make clear which assignments begin immediately and when the employer can move you into the licensed work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "hours",
+        "dimension": "Who sets your hours",
+        "roleA": "A building route can organize hours around client availability and follow-up visits. Travel and ticket completion are part of comparing a real schedule, especially when the employer describes a worker’s day only by number of stops. Ask how the company records training, time between appointments and time needed to finish service records.",
+        "roleB": "An outdoor crew can organize hours around access windows, seasons and assignments that are moved to another day. Ask which hours are guaranteed across the year, what work is assigned on canceled days and whether the pay classification changes across grounds tasks. Those details determine your paid hours.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One courtyard request, two active records",
+    "summary": "In a simulated handoff at a community center, a custodian reports pest signs at Door West and adds a request about shrubs along the exterior walkway. The building technician records what was reported and which door was inspected. The grounds worker receives a separate work order naming the West Walk but sees a proposed change in an unsigned attachment.",
+    "triggerLabel": "Scope conflict: ",
+    "triggerBody": "The building note leaves the source of the signs open. The grounds order covers West Walk. A proposed entry names a side courtyard and lacks a signed scope change.",
+    "triggerCaveat": "These approval roles belong to the simulated facility. A real employer checks its own assignments and the relevant credential authority.",
+    "rows": [
+      {
+        "stage": "Record the building inspection",
+        "roleLabel": "Pest Control Workers",
+        "tone": "roleA",
+        "verifiedFacts": "The custodian made a report and the technician visited Door West. One observation belongs on the service ticket, with the location and visit time.",
+        "openGaps": "The cause of the reported signs remains open. The ticket provides no inspection findings for the side courtyard.",
+        "actionAndApproval": "The technician records the inspection and routes the question to the building service lead. That lead decides the next service assignment, and the assigned technician completes the work within their authority."
+      },
+      {
+        "stage": "Document the grounds scope",
+        "roleLabel": "Vegetation Pesticide Applicators",
+        "tone": "roleB",
+        "verifiedFacts": "The issued grounds work order names West Walk. The side courtyard appears only in the proposed attachment.",
+        "openGaps": "The packet does not establish who can carry out a changed assignment or whether the change will be approved.",
+        "actionAndApproval": "The worker records the boundary issue. The grounds lead confirms the assignment with the right authority, and dispatch issues the approved work order. Only an assigned worker with the required permission carries out work."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Close the handoff when another shift can verify it",
+    "recoveryAcceptanceCriteria": "The building entry gives the actual inspection point and states whether follow-up remains open. The grounds order shows its latest issued boundary and the disposition of the side courtyard request. A reader can trace each change to the approver and the person authorized to record or carry it out.",
+    "defenseLayerNote": "An occupant’s report gives a location to investigate. A grounds attachment gives a scope question to resolve. Keep both visible without turning either into a completed action or a change of authority."
+  },
+  "payAndCerts": {
+    "title": "Compare hourly pay and the authority you can earn",
+    "summary": "Use the national numbers to orient yourself, then price paid hours and training in your actual offer.",
+    "salaryHeading": "May 2025 U.S. wage percentiles and how to compare local offers",
+    "salaryBody": "Vegetation applicators had a slightly higher national median, while building pest control had a slightly higher 90th percentile. The May 2025 BLS OEWS hourly percentiles at the 10th, 25th, 50th, 75th and 90th were $16.67, $18.00, $21.75, $23.85 and $29.75 for Pest Control Workers (37-2021), and $17.10, $18.83, $22.28, $24.63 and $29.53 for Pesticide Handlers, Sprayers, and Applicators, Vegetation (37-3012). These are separate detailed U.S. employee groups from the same release in dollars per hour. Their national medians differ by $0.53 per hour. That difference cannot price offers in one city or identify the return on a credential. OEWS measures straight-time gross wages, excludes overtime premiums and benefits, and includes certain incentive pay.\n\nA service-route offer can pair a base wage or salary with a written production, commission or bonus plan if the employer has one. Confirm which work brings variable pay and which tasks consume paid time. A grounds offer may quote an hourly or public wage step with a seasonal schedule or a different classification for another assignment. Count paid training, exam and renewal costs, travel between work sites and slow weeks. The difference between jobs you can start now and work you can take after licensing can matter more in year one than the quoted wage.\n\nCompare offers in the same city, employment status and job level using expected paid hours in a full year. Add guaranteed wages and any separately specified premium pay. Put commission or variable hours in a second scenario and compare benefits separately. Deduct required training and fees you pay yourself and check whether paid training covers learning time. For a five-year comparison, write down when the rate changes, which license or classification triggers a change and what you have to renew. Leave step increases and variable compensation out of the guaranteed total until an employer documents them.",
+    "certs": [
+      {
+        "name": "Federal certification for restricted-use pesticides",
+        "officialScope": "Federal rules address restricted-use pesticides (RUPs). EPA sets certification and supervision standards, and state, territorial, tribal or EPA-administered programs handle certification. Federal regulations also set conditions for work by eligible noncertified people under direct supervision.",
+        "workplaceBoundary": "A supervisor needs the right certification for the work. The category, site and jurisdiction matter, and a certification plan may impose stricter conditions. A job title or an internal training signoff is insufficient for determining the assignment.",
+        "verificationTips": "Ask which program issued the credential, which category covers the assignment and how the employer verifies it. Ask whether any work as a trainee occurs before credentialing and what limits apply.",
+        "officialLinks": [
+          {
+            "label": "EPA certification overview",
+            "href": "https://www.epa.gov/pesticide-worker-safety/how-get-certified-pesticide-applicator"
+          },
+          {
+            "label": "Federal certification and supervision standards",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/xhtml/CFR-2025-title40-vol26-part171.html"
+          }
+        ]
+      },
+      {
+        "name": "Structural Applicator, Field Representative and company registration",
+        "officialScope": "The California Structural Pest Control Board calls Applicator its entry-level license for Branches 2 and 3. Its guidance says the worker performs work for a registered structural pest control company. California uses an exam followed by the license application. Field Representative is a separate license with a wider scope, which can include inspections and bids for a registered company.",
+        "workplaceBoundary": "The board describes an Applicator’s work and bars contracting on their own behalf. Passing an exam is a credential step; getting hired and receiving a particular assignment remain separate. A Field Representative can work for a registered company and does not need to have held the Applicator license first.",
+        "verificationTips": "Verify the branch, current license and company registration. Ask the employer what you may do while preparing for licensure and whether the stated opening becomes a route assignment after the license issues.",
+        "officialLinks": [
+          {
+            "label": "California structural license levels",
+            "href": "https://pestboard.ca.gov/howdoi/lic.shtml"
+          },
+          {
+            "label": "California structural Applicator exam and application",
+            "href": "https://pestboard.ca.gov/howdoi/app.shtml"
+          }
+        ]
+      },
+      {
+        "name": "Vegetation category, personal certificate and agency role",
+        "officialScope": "New York category 3A covers ornamentals, shade trees and turf. New York lists 7A separately for structural and rodent control within its stated scope. California’s Qualified Applicator Certificate path includes an application and category exam. Its landscape maintenance category has a laws and regulations exam as well.",
+        "workplaceBoundary": "New York separates individual certification from business or agency registration. A grounds appointment can combine general maintenance and licensed duties; the hiring threshold may differ from the authorization to do a particular task.",
+        "verificationTips": "Match the current category to the employer’s named site and assignment, then check whether the vacancy needs it on day one. A supervisor or agency can confirm whether a new role adds regulated duties.",
+        "officialLinks": [
+          {
+            "label": "New York certification categories",
+            "href": "https://dec.ny.gov/regulatory/find-permit-or-license/certification-categories-and-credit-requirements"
+          },
+          {
+            "label": "New York individual role and certification levels",
+            "href": "https://dec.ny.gov/environmental-protection/pesticides/pesticide-applicator-technician-certification"
+          },
+          {
+            "label": "California Qualified Applicator Certificate exam packet",
+            "href": "https://www.cdpr.ca.gov/wp-content/uploads/2025/06/qac.pdf"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Get the training and credential plan in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Building route",
+        "question": "During paid training, who supervises the ride-alongs, who closes the service records and when can I be assigned to my own route?"
+      },
+      {
+        "label": "Grounds crew",
+        "question": "Which assignments come with the job before certification, and who pays for the exam, renewal and time away from the crew for training?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check your skills and working conditions separately",
+    "summary": "Pick a skill you can show and a working condition you need to test.",
+    "skillsHeading": "Skills you can demonstrate",
+    "skillsOptions": [
+      {
+        "id": "site-log",
+        "label": "Write a follow-up someone can find",
+        "summary": "Capture a useful location and what changed since the last observation.",
+        "interviewQuestions": [
+          "Can you show a short written summary from an inspection, visit or delivery where a second person could find the same point?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "scope",
+        "label": "Spot a mismatch between map and order",
+        "summary": "Name the issued area and identify the discrepancy to send to the assigned owner.",
+        "interviewQuestions": [
+          "Can you describe a time you caught a mismatch between an order and a site document?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "state",
+        "label": "Keep reported, verified and decided separate",
+        "summary": "Track how a question moves from a report to evidence and then to a decision.",
+        "interviewQuestions": [
+          "What did you leave open in a real handoff, and who was responsible for resolving it?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you are willing to sustain",
+    "conditionsOptions": [
+      {
+        "id": "access",
+        "label": "Customer sites and limited access",
+        "summary": "Occupied buildings can bring missed appointments, tight spaces and conversations about repeat visits.",
+        "interviewQuestions": [
+          "What share of this route is in occupied homes or buildings, and what happens when access is unavailable?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "weather",
+        "label": "Outdoor work and changes to plans",
+        "summary": "Grounds work brings weather exposure and tasks may move when part of the property is unavailable.",
+        "interviewQuestions": [
+          "What work does the crew switch to when an assigned area is closed?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "training",
+        "label": "Time and cost of a credential",
+        "summary": "Training can affect take-home pay and the date you can take on the core assignment.",
+        "interviewQuestions": [
+          "How are exam days, travel for training and study time handled?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Can I see a blank service ticket or site work order so I know what my handoff has to contain?",
+      "What problem would cause a new employee to call the lead, and what should they have recorded before calling?"
+    ],
+    "crossTrackNote": "Use the skill list to choose examples for the interview. Use the conditions list to compare jobs even when the hourly rates are close.",
+    "offlinePrintHint": "Add the questions that matter most to your interview worksheet."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a five-minute property service handoff",
+    "summary": "Choose one track. Write a paper handoff using the simulated packet. The public documents explain the kinds of records. Everything needed for the exercise is on the card.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Public record examples: ",
+    "publicLinks": [
+      {
+        "label": "EPA school pest sighting and service records",
+        "href": "https://19january2021snapshot.epa.gov/ipm/integrated-pest-management-tools-resources-support-ipm-implementation_.html",
+        "note": "See the Pest Sighting Log and pest management documentation sections."
+      },
+      {
+        "label": "California pesticide use reporting forms",
+        "href": "https://www.cdpr.ca.gov/report/pesticide-use-reporting-pur-forms/",
+        "note": "Read the index for examples of separate official reporting forms. The training card is a local dispatch snapshot, not an official filing."
+      }
+    ],
+    "factSummaryHeading": "Dispatch packet: ",
+    "factSummary": "Cedar Center packet P4, revision 3, at 09:15 local. Work order register: three lines, each counted once. S2 service ticket has a confirmed location at Receiving Door 2 and a verified inspection note. S7 says Storage but gives no room number. G5 requests grounds review. The issued site map marks G5 as East Lawn. A draft adds South Border with no approval.\n\nS2 has a complete location record. S7 and G5 are open. Counts refer to work-order lines, not visits or areas. Species at S7 and the decision on the G5 expansion are unknown. For this exercise, a building lead approves a revised service assignment, and the assigned technician updates it afterward. A grounds lead approves the current map, and the authorized dispatch clerk records the issued version. Both track workers may log an open question now.",
+    "taskA": {
+      "title": "A. Write a building service note",
+      "instruction": "Identify the usable inspection record and preserve the unresolved report. Give dispatch the next authorized handoff."
+    },
+    "taskB": {
+      "title": "B. Write a grounds work-order note",
+      "instruction": "Identify the current map scope and document the requested change. Give dispatch the next authorized handoff."
+    },
+    "rubricTitle": "Check the paper handoff",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "On either track, meet the two shared checks and the two checks for your track. All four are needed.",
+    "rubricItems": [
+      "Both: State packet, revision, time and open work-order lines as a fraction.",
+      "Both: Keep the unapproved map addition separate from the issued boundary.",
+      "Track A: Locate S2 and explain why the S7 report remains unresolved.",
+      "Track A: Separate what you log now from the building lead’s approval and technician’s update.",
+      "Track B: Identify G5 and distinguish the issued location from the draft addition.",
+      "Track B: Separate what you log now from the grounds lead’s approval and dispatch clerk’s version entry."
+    ],
+    "sampleAnswerALabel": "Building service sample: ",
+    "sampleAnswerA": "At 09:15 local, packet P4 revision 3 has two open work-order lines out of three. S2’s inspection note belongs to Receiving Door 2. I enter the unresolved S7 report now and request its exact room. The species is unknown. The building lead must approve the revised service assignment before the assigned technician updates it. G5 stays with the East Lawn on the issued map. South Border appears only on the unapproved draft, so it has no effect on this handoff.",
+    "sampleAnswerBLabel": "Grounds work-order sample: ",
+    "sampleAnswerB": "My reference is P4 revision 3 at 09:15 local. Two of the three work-order lines remain open. G5’s issued location is East Lawn. I record a pending request to add South Border and retain the issued scope. The draft gives no answer to whether the addition will be approved. The grounds lead owns the map approval. After that decision, the authorized dispatch clerk records the issued version. The existing G5 entry stays open, and the unresolved S7 room belongs to the building queue."
+  },
+  "tools": {
+    "title": "Choose the next step for your decision",
+    "summary": "Pick the route that answers the question you still have.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Explore related occupations",
+        "description": "Compare your interest pattern across types of activities.",
+        "purposeHint": "Use if you are still deciding which kinds of hands-on work to explore.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Compare work styles",
+        "description": "Review preferences connected to work activities, style and conditions.",
+        "purposeHint": "Use if both jobs look interesting but their days feel different.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Other roles",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Try another pair",
+        "description": "Select another pair if the vacancy is closer to facilities maintenance or to a general grounds job.",
+        "purposeHint": "Use when the job ad describes a different combination of duties.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview notes",
+        "meta": "Career worksheet",
+        "tone": "neutral",
+        "title": "Write your questions",
+        "description": "Put the job’s training, schedule and assignment questions in one place.",
+        "purposeHint": "Use when you have an employer or school visit in mind.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Pest Control Workers",
+        "href": "/en/career/jobs/pest-control-workers"
+      },
+      {
+        "label": "Pesticide Handlers, Sprayers, and Applicators, Vegetation",
+        "href": "/en/career/jobs/pesticide-handlers-sprayers-and-applicators-vegetation"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "How do I tell the two jobs apart in a listing?",
+      "answer": "Look for the primary thing the worker must explain at the end of the job. An inspection record tied to a room, building condition or occupant complaint points toward building pest service. A mapped order, a vegetation assignment and a grounds report point toward the vegetation occupation. A vacancy may include both. A blank copy of the employer’s service ticket or work order can clarify what you would own."
+    },
+    {
+      "id": "same-title",
+      "question": "Can an IPM technician title mean either job?",
+      "answer": "Yes. Integrated pest management (IPM) appears in school pest programs and in a vegetation job title reported by O*NET. In a school or housing program, ask who owns the sighting log, inspection evidence and response to occupants. On a plant or turf crew, ask who owns the assigned area and the grounds work record. Compare whether each job expects you to record, verify or sign."
+    },
+    {
+      "id": "start",
+      "question": "Can I start before I have an applicator credential?",
+      "answer": "Some jobs can start with paid training, inspection support within the role’s limits or unrelated grounds duties. Credential and supervisory rules govern which regulated assignments you may take. California’s structural board separates its entry Applicator exam from subsequent licensing. New York distinguishes commercial technician and commercial applicator authority. Compare what a posted job allows immediately with the role it expects you to hold after training."
+    },
+    {
+      "id": "pay",
+      "question": "How can I compare pay if one offer quotes a route and the other quotes an hourly rate?",
+      "answer": "Start with the guaranteed training rate and an ordinary month. A building job may base variable pay on eligible service calls, production or sales; a grounds job may specify an hourly step, different paid assignments or a seasonal guarantee. Check which duties and verified credentials the employer actually uses for a higher level. Ask whether a route trainee gets to write inspection and follow-up notes and whether a grounds hire gets to reconcile site scope and records, so you can distinguish core experience from a narrowly repetitive support slot. For two same-city, same-level offers, draft a four-week budget with guaranteed and variable pay separate. Include paid travel and standby time where promised, deductions for unreimbursed credential expenses, and the first month of quieter work."
+    },
+    {
+      "id": "automation",
+      "question": "What can record software or AI help with in 2026?",
+      "answer": "A digital pest log can group repeat tickets by room or date. A map can help someone compare a grounds work order with the issued site outline, and a reporting form can enforce required entries. A text assistant could draft a handoff from verified entries in a system that permits it. A worker still has to check whether two tickets refer to the same place or whether a proposed map was ever issued. The qualified decision owner remains responsible for regulated work and any release or approval."
+    },
+    {
+      "id": "movement",
+      "question": "Which skills transfer from one job to the other?",
+      "answer": "Clear observation notes, careful records and checking the current assignment transfer. Beyond that, a building route develops repeat client service and site access coordination, while a vegetation role can build experience with mapped properties and grounds records. For a transition, identify one actual job in the target track and compare the assigned tasks and credential category. Prior experience is worth more when the target employer can name where it fits."
+    },
+    {
+      "id": "conditional",
+      "question": "Which job is a better fit if I want to work outdoors?",
+      "answer": "A vegetation assignment is a stronger first lead if you want regular work on outdoor grounds, turf or ornamental sites. Building service can also include outside portions of a property, along with trips between stops and indoor inspections. Ask how one actual training week is split among site visits, documentation and travel or equipment duties. That answer is more useful than a broad indoor-versus-outdoor label."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupation definitions and preparation",
+      "links": [
+        {
+          "label": "O*NET Pest Control Workers",
+          "href": "https://www.onetonline.org/link/summary/37-2021.00"
+        },
+        {
+          "label": "O*NET vegetation pesticide occupation",
+          "href": "https://www.onetonline.org/link/summary/37-3012.00"
+        },
+        {
+          "label": "BLS Pest Control Workers outlook and entry",
+          "href": "https://www.bls.gov/ooh/building-and-grounds-cleaning/pest-control-workers.htm"
+        },
+        {
+          "label": "BLS Grounds Maintenance Workers outlook and entry",
+          "href": "https://www.bls.gov/ooh/building-and-grounds-cleaning/grounds-maintenance-workers.htm"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 national employee wage tables",
+      "links": [
+        {
+          "label": "OEWS wages for Pest Control Workers, displayed by O*NET",
+          "href": "https://www.onetonline.org/link/localwages/37-2021.00"
+        },
+        {
+          "label": "OEWS wages for vegetation applicators, displayed by O*NET",
+          "href": "https://www.onetonline.org/link/localwages/37-3012.00"
+        },
+        {
+          "label": "OEWS survey methods and pay coverage",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "Certification, categories and registration",
+      "links": [
+        {
+          "label": "EPA federal certification overview",
+          "href": "https://www.epa.gov/pesticide-worker-safety/how-get-certified-pesticide-applicator"
+        },
+        {
+          "label": "40 CFR Part 171 certification standards",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/xhtml/CFR-2025-title40-vol26-part171.html"
+        },
+        {
+          "label": "California structural license levels",
+          "href": "https://pestboard.ca.gov/howdoi/lic.shtml"
+        },
+        {
+          "label": "California structural entry examination",
+          "href": "https://pestboard.ca.gov/howdoi/app.shtml"
+        },
+        {
+          "label": "California DPR individual license and certificate materials",
+          "href": "https://www.cdpr.ca.gov/apply-for-a-license/"
+        },
+        {
+          "label": "California Qualified Applicator Certificate packet",
+          "href": "https://www.cdpr.ca.gov/wp-content/uploads/2025/06/qac.pdf"
+        },
+        {
+          "label": "New York individual certification and supervision roles",
+          "href": "https://dec.ny.gov/environmental-protection/pesticides/pesticide-applicator-technician-certification"
+        },
+        {
+          "label": "New York categories and credit requirements",
+          "href": "https://dec.ny.gov/regulatory/find-permit-or-license/certification-categories-and-credit-requirements"
+        },
+        {
+          "label": "New York business and agency registration",
+          "href": "https://dec.ny.gov/environmental-protection/pesticides/business-agency-information"
+        },
+        {
+          "label": "New York agency registration form",
+          "href": "https://dec.ny.gov/sites/default/files/2024-02/agencyform.pdf"
+        },
+        {
+          "label": "Florida private, public and commercial license examples",
+          "href": "https://www.fdacs.gov/Business-Services/Pesticide-Licensing/Pesticide-Applicator-Licenses"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Public record examples",
+      "links": [
+        {
+          "label": "EPA school pest management record examples",
+          "href": "https://19january2021snapshot.epa.gov/ipm/integrated-pest-management-tools-resources-support-ipm-implementation_.html"
+        },
+        {
+          "label": "California pesticide use reporting forms",
+          "href": "https://www.cdpr.ca.gov/report/pesticide-use-reporting-pur-forms/"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build four records you can explain in an interview",
+    "summary": "Choose the building or grounds track. Work with synthetic notes and read-only public references. The finished file demonstrates documentation and responsibility, with no field work or real submission.",
+    "tracks": [
+      {
+        "id": "building",
+        "title": "Building pest service",
+        "badge": "Building",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Sighting log design. Use EPA’s school IPM resources to make an intake sheet for a simulated three-room facility. Add three sample reports and explain how a second worker finds each point. Keep the reported facts separate from what has been verified."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "License responsibility map. Use the California structural board’s license descriptions to compare the Applicator, Field Representative and Operator roles. Include a column for company relationship and a column for work that must be routed to another role. Tie each role to the board’s page."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Building service history. Use the public EPA resources on service records to build a timeline for two simulated visits and one canceled appointment. A reader should be able to tell which entries belong to the same location and pick out one decision still assigned to the facility lead."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Training offer worksheet. Compare BLS’s pest control entry description with California’s exam process. Write a month of hypothetical paid trainee hours and two reimbursed or unreimbursed items. Mark which part of the earnings changes only after a written job or license milestone."
+          }
+        ]
+      },
+      {
+        "id": "grounds",
+        "title": "Vegetation and grounds",
+        "badge": "Grounds",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Category desk reference. Read New York’s 3A and 7A summaries and the agency registration page. Create a one-page comparison for a hypothetical school with a lawn and building. Give each request a responsible office and leave the actual assignment unapproved."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Reporting archive index. Use the California reporting forms index to build a file naming and retention handoff plan for a simulated grounds office. Include a form title, version and intended recipient for each type of document. Mark every entry as an exercise and leave the report forms blank."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Public versus commercial role memo. Use Florida’s licensing page to compare an employee maintaining a public park with a contractor serving an unrelated property. Record the official link and list what changes when the employer changes. Keep the categories specific to the state example."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Wage and hours audit. Use the O*NET vegetation wage table and BLS grounds outlook to build a chart of the five national hourly percentiles. Pair it with a hypothetical guaranteed and variable-hours scenario for one local offer. Keep statistical pay and expected personal income in separate rows."
+          }
+        ]
+      }
+    ]
+  }
+}

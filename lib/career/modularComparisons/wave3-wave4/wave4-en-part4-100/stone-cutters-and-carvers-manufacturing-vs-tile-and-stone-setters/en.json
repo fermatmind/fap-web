@@ -1,0 +1,581 @@
+{
+  "locale": "en",
+  "pairId": "stone-cutters-and-carvers-manufacturing-vs-tile-and-stone-setters",
+  "shortTitle": "Stone Cutters and Carvers vs. Tile and Stone Setters",
+  "title": "Stone Cutters and Carvers vs. Tile and Stone Setters: Finish the Stone Piece or Set the Surface?",
+  "description": "Compare U.S. manufacturing stone work with tile and stone installation, from drawings and materials to training, pay and a five-minute paper exercise.",
+  "authorName": "FermatMind Editorial",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A carved limestone surround arrives in a crate. The stone shop checked its profile and finish before it left. Across the lobby, a tile setter checks how the floor grid meets a doorway. Choose manufacturing stone cutting and carving if you want to turn a drawing into a finished piece. Choose tile and stone setting if you want to fit many finished units to the conditions of a real floor or wall.",
+    "roleA": {
+      "badgeTitle": "Shape and finish an ordered piece",
+      "riasecLabel": "Holland RAC",
+      "aliases": "Stone Cutter, Stone Carver, Stone Fabricator",
+      "keywords": "Piece ID, drawing revision, depth, finish sample, caliper"
+    },
+    "roleB": {
+      "badgeTitle": "Fit tile and stone to a surface",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Tile Setter, Tile and Marble Setter",
+      "keywords": "Substrate, tile grid, layout, transition strip"
+    },
+    "riasecBoundaryNote": "The manufacturing interest vector puts Realistic, Artistic and Conventional first. The setting vector puts Realistic, Conventional and Artistic first. These preferences can guide questions about handwork, appearance and checking. Skill and authorization depend on training and the workplace.",
+    "interviewBoundaryTitle": "Ask which part of the job you would finish",
+    "interviewBoundaryQuestions": [
+      "Which products or rooms would I work on in my first month?",
+      "Would I read a shop drawing, a site layout or both, and who reviews an exception?",
+      "How much of an ordinary week is spent in production, at jobsites or traveling between assignments?"
+    ]
+  },
+  "topology": {
+    "title": "Follow the order from a fabricated piece to the building",
+    "summary": "A shop record follows a finished piece through inspection and shipment. A site layout follows the surface from room or wall reference through project review. The two records can refer to nearby work in the same lobby without establishing the same outcome.",
+    "ariaLabel": "Manufactured stone detail and tile coverage meet at an architectural project reference",
+    "leftZoneTitle": "Stone fabrication shop",
+    "leftSteps": [
+      {
+        "title": "Identify the part and finish",
+        "detail": "A building piece or monument can have a drawing, piece ID and finish reference. An ornamental assignment may call for a pattern or inscription. The drawing and order identify the scope the production worker was assigned."
+      },
+      {
+        "title": "Compare the product against the record",
+        "detail": "Dimensions, depth and surface appearance can be checked against different sources. A caliper or depth gauge supplies a measurement and a sample supplies appearance evidence. The worker records any gap so the quality reviewer can find the relevant version."
+      },
+      {
+        "title": "Hand off the finished piece",
+        "detail": "The shipping or quality record can identify the piece, finish and open questions. A quality lead decides how to handle an exception. A ship date documents a delivery step and leaves the site acceptance question for the project."
+      }
+    ],
+    "centerZoneTitle": "Project and finish references",
+    "upperBridge": {
+      "title": "Shop handoff",
+      "line1": "Piece ID, drawing revision, finish reference",
+      "line2": "Identify the evidence for a delivered piece"
+    },
+    "lowerBridge": {
+      "title": "Site handoff",
+      "line1": "Room, layout revision, finish status",
+      "line2": "Identify the evidence for a completed area"
+    },
+    "rightZoneTitle": "Tile and stone site work",
+    "rightSteps": [
+      {
+        "title": "Identify the surface",
+        "detail": "A setting crew receives the room or wall layout, specified tile or stone and relevant substrate information. A backsplash, commercial floor and natural stone interior can have different records. The assigned section comes first."
+      },
+      {
+        "title": "Read the layout and finish history",
+        "detail": "A tile grid locates courses and edges. A transition detail identifies the interface between surfaces. When batches or patterns are under review, product data and an approved sample document different aspects of the choice."
+      },
+      {
+        "title": "Pass unresolved questions to the owner",
+        "detail": "The setter can point to a missing layout decision or material reference. The project’s assigned reviewer addresses a proposed change and the responsible document owner keeps the approved disposition with the area."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the finished object, tools and working day",
+    "summary": "Find which opening gives you the product and setting you want. A shop fabricator and a setter can both handle stone and read drawings, and have different deliverables and approval owners.",
+    "roleAColumn": "Manufacturing stone cutter or carver",
+    "roleBColumn": "Tile and stone setter",
+    "expandButtonLabel": "Show three more dimensions: Sign-off, Entry, Work setting",
+    "collapseButtonLabel": "Hide Sign-off, Entry, Work setting",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "Main deliverable",
+        "roleA": "A shaped or finished stone component. Examples include a building trim piece, custom panel or monument detail. A drawing and part record describe its identity, dimensions and finish status. A part can be complete for the shop’s scope while site work continues.",
+        "roleB": "An installed wall, floor or other tiled surface. The layout locates the area and individual units. A finished-room record can cover orientation, joints and adjacent features. Ask what the opening includes beyond setting and the conditions in which the work arrives.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and working records",
+        "roleA": "Drawing or pattern, saw and carving tools, measuring tools such as a caliper and depth gauge, finish sample and piece ticket. Some manufacturers also have CAD/CAM production assignments. The work order identifies which role produces and checks the piece.",
+        "roleB": "Tile cutters or saws, levels, straightedges, layout tools, tile and grout specification, and plan or room schedule. Stone, ceramic, porcelain or glass can appear in different jobs. A tile grid, transition strip and material sample help identify what the crew is reviewing.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Working conditions and tradeoffs",
+        "roleA": "A shop assignment can mean noise, extended standing and repeated attention to dimensions and surface finish. Handling heavy materials and keeping up with order deadlines can matter. One natural-stone employer advertises a day shift with hours that may change with workload.",
+        "roleB": "A setter can face prolonged kneeling, handling material and working in rooms shared with other crews. Project schedules can limit when you can work in a particular area. If changing sites and physical recovery are concerns, look closely at the usual assignments.",
+        "defaultVisible": true
+      },
+      {
+        "id": "success",
+        "dimension": "What a handoff lets someone verify",
+        "roleA": "The quality record links a part to the drawing and approved finish reference. A documented dimension can meet one requirement while finish approval is pending. Another worker can see which observations are known and which decision is still outstanding.",
+        "roleB": "A work area is identified on the layout and its finish and material evidence can be traced. One approved sample does not establish completion of every location. The foreperson or reviewer can find the specific room and unresolved decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "Sign-off",
+        "roleA": "A production worker records what the part check shows. A quality lead or other designated reviewer approves a disposition. A customer or project team can have distinct authority for an appearance change if the order requires it.",
+        "roleB": "The setter reports the actual discrepancy. A superintendent, design reviewer or another appointed owner handles the decision under the project’s arrangement. The document owner records that decision and keeps separate any later check of the installed work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry",
+        "roleA": "O*NET’s survey most often reports high school or equivalent, with below-high-school and postsecondary certificate responses also present. Earthworks shows one manufacturing hiring example that includes a physical test and drug screening. A carving role may use a particular work sample.",
+        "roleB": "BLS Table 1.2 lists no formal educational credential and long-term on-the-job training as typical. California’s La Verne apprenticeship provides a distinct route with age 18, high school or equivalent and a 48-month listed term.",
+        "defaultVisible": false
+      },
+      {
+        "id": "setting",
+        "dimension": "Work setting",
+        "roleA": "Manufacturing can serve architectural suppliers, specialty shops and monumental customers. Ask whether the job produces repeating parts, custom pieces or both. Some employers also have separate staff for drafting, programming and on-site work.",
+        "roleB": "Tile and flooring contractors can serve residential and commercial sites. The job may deal more with ceramic floor tile, specialized wall finishes or natural stone. Confirm the actual material and whether you work in occupied rooms or on a new project.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Simulated handoff when the shop and site report different kinds of progress",
+    "summary": "For a lobby project, the shop has a measured trim piece awaiting a finish decision. The setting crew has a room schedule with products received and a location still awaiting review. Neither team needs to change a physical object to communicate its own actionable next step.",
+    "triggerLabel": "Two approvals are still open: ",
+    "triggerBody": "The shop measurement and the site delivery count support only their respective checks. Neither reflects a signed finish or layout disposition.",
+    "triggerCaveat": "The people, records and approvals in this example belong to a simulated project.",
+    "rows": [
+      {
+        "stage": "Record the finished trim observation",
+        "roleLabel": "Manufacturing stone worker",
+        "tone": "roleA",
+        "verifiedFacts": "The shop knows the recorded depth and the drawing revision.",
+        "openGaps": "The finish has no decision recorded.",
+        "actionAndApproval": "Report the missing approval to the quality lead. The shop records owner files the assigned decision."
+      },
+      {
+        "stage": "Document the outstanding finish location",
+        "roleLabel": "Tile and stone setter",
+        "tone": "roleB",
+        "verifiedFacts": "The room schedule has a latest revision and product references.",
+        "openGaps": "One transition location is awaiting review.",
+        "actionAndApproval": "Tell the project reviewer which location is open. The site coordinator enters any approved change."
+      },
+      {
+        "stage": "Pass the records with their owners",
+        "roleLabel": "Tile and stone setter",
+        "tone": "roleB",
+        "verifiedFacts": "The site and shop each have material information.",
+        "openGaps": "The status of a product does not settle the complete site work.",
+        "actionAndApproval": "The project team keeps the approved decisions associated with the correct scope and record."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What each record should show at handoff",
+    "recoveryAcceptanceCriteria": "The shop can trace the piece to a finish decision or an open item. The setter can trace the transition or surface to the layout and authorized review. Completion of the installed area requires its own evidence.",
+    "defenseLayerNote": "The shop and site can both log progress before the complete project is accepted."
+  },
+  "payAndCerts": {
+    "title": "Compare shop and site income on actual terms",
+    "summary": "The setter has a directly reported U.S. wage distribution. The manufacturing profile displays a different level of occupational detail, so a shop worker needs a job-specific offer for comparison.",
+    "salaryHeading": "May 2025 national annual wages and group scope",
+    "salaryBody": "The published manufacturing display gives a benchmark for a broad group. It cannot give an exact wage difference between these two roles. In May 2025 BLS OEWS, U.S. annual P10/P25/P50/P75/P90 for Tile and Stone Setters, SOC 47-2044, were $37,140/$45,200/$55,690/$70,220/$86,110. The O*NET profile for 51-9195.03 displays $35,850/$39,280/$46,170/$53,000/$61,530 for Molders, Shapers, and Casters, Except Metal and Plastic, SOC 51-9195. The data describe gross straight-time employee pay and exclude overtime premiums, shift differentials and employer benefit costs.\n\nA shop offer can state a base hourly rate and a normal production schedule. Read what happens when orders slow down, whether training is paid and whether any incentive has a documented basis. A site setting offer can depend on a dispatch or project schedule. Guaranteed hours, travel between shops and sites and the actual assignment may matter more than the quoted number per hour. If an offer includes variable pay, keep its terms separate from base pay.\n\nEstimate ordinary and lean months using local offers with the same assumptions about hours. Include preparation, commuting and tools you must buy. Follow how a raise would be documented. A fabrication employer may price a specialist assignment differently if the role includes drawing review or a separate programming function. A setter apprenticeship may have defined steps. Take a helper offer seriously on its actual duties, supervision and training path.",
+    "certs": [
+      {
+        "name": "Manufacturing employer preparation and assigned work",
+        "officialScope": "O*NET reports several education responses, and Earthworks’ Stone Fabricator posting gives an employer-specific example of physical testing and screening. Its separate CNC role has technical education or equivalent experience and programming qualifications.",
+        "workplaceBoundary": "A fabrication hiring test and qualifications for a programming assignment are different. Neither assigns authority to approve a customer’s design or site work. OSHA has workplace responsibilities for covered general-industry silica exposure.",
+        "verificationTips": "Ask the hiring team which training is employer-provided and which drawing or finish checks are part of the actual fabrication job.",
+        "officialLinks": [
+          {
+            "label": "O*NET occupation and education",
+            "href": "https://www.onetonline.org/link/summary/51-9195.03"
+          },
+          {
+            "label": "Earthworks fabrication role",
+            "href": "https://earthworksstone.com/blog/career/stone-fabricator/"
+          },
+          {
+            "label": "OSHA general industry silica scope",
+            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1053"
+          }
+        ]
+      },
+      {
+        "name": "Setting apprenticeship and contractor scope",
+        "officialScope": "California’s La Verne program gives one apprenticeship example with a 48-month term, age 18 and high school or equivalent. BLS describes long-term on-the-job training as typical and assigns no formal credential to the detailed occupation.",
+        "workplaceBoundary": "California’s C-54 class covers listed ceramic, mosaic and stone tile work and certain interior slabs. Washington’s public-work tile-setting classification describes covered job scope for that system. Employee entry, employer business credentials and authority to approve a change are separate.",
+        "verificationTips": "Check local employer or sponsor intake and ask which apprentice duties include layout, material identification and documentation.",
+        "officialLinks": [
+          {
+            "label": "California apprenticeship detail",
+            "href": "https://www.dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=115"
+          },
+          {
+            "label": "California C-54 contractor scope",
+            "href": "https://www.cslb.ca.gov/about_us/library/licensing_classifications/Licensing_Classifications_Detail.aspx?Class=C54"
+          },
+          {
+            "label": "Washington public-works classifications",
+            "href": "https://lni.wa.gov/licensing-permits/public-works-projects/scopes-of-work"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Three questions to check an offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Time",
+        "question": "Which hours, classroom sessions and travel are paid?"
+      },
+      {
+        "label": "Assignment",
+        "question": "Which tools and documents would I be expected to learn under supervision?"
+      },
+      {
+        "label": "Quality",
+        "question": "Who reviews a drawing or finish discrepancy and what record shows the answer?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Simulated five-minute handoff for a shop order and tile layout",
+    "summary": "Choose the shop’s quality note or the setter’s area list. In either handoff, give the finish-confirmation count for carved surrounds and the accepted layout-reference count for transition locations. Keep the reasons for the gaps, decision dates and delivery or installation outcomes open where the record gives no answer. Use the printed records. The links explain the document categories.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Optional examples of industry paperwork: ",
+    "publicLinks": [
+      {
+        "label": "GSA appearance and finish samples",
+        "href": "https://www.gsa.gov/orphaned/gsa-home-page/real-estate/preservation-specifications/installation-of-new-limestone-to-match-existing",
+        "note": "Read Samples for the purpose and scope of an appearance review."
+      },
+      {
+        "label": "UFGS tiling detail drawings and product data",
+        "href": "https://nibs-s3-wbdg3-production.s3.us-east-1.amazonaws.com/FFC/DOD/UFGS/UFGS%2009%2030%2010.pdf#page=7",
+        "note": "Read physical page 7 for separate tiling documentation categories."
+      }
+    ],
+    "factSummaryHeading": "Simulated paper records: ",
+    "factSummary": "Packet V9, revision 2, 14:10 local. The shop part ledger has four carved surrounds. Three have finish confirmations. C04 has a recorded depth check and no finish confirmation. The worker reports the gap, the shop quality lead rules on finish, and the quality clerk posts the decision.\n\nThe setter’s area schedule has six transition locations. Five have accepted layout references. L06 has a product receipt with the layout reference unsigned. The setter records the gap. The site design reviewer approves the layout, and the site document coordinator records it.\n\nThe reasons for the missing confirmations and the dates of future decisions are unknown. Use only these records, and leave delivery or installation outcomes unresolved.",
+    "taskA": {
+      "title": "Shop quality note",
+      "instruction": "Report the finish count, identify C04 and name the finish approval and entry owners."
+    },
+    "taskB": {
+      "title": "Site area note",
+      "instruction": "Report the layout count, identify L06 and separate the product receipt from the layout decision."
+    },
+    "rubricTitle": "Check the evidence and its approval owner",
+    "rubricHeading": "Four checks for each role",
+    "rubricPassRule": "Pass both common checks and both checks for your chosen role.",
+    "rubricItems": [
+      "Both: Give V9 revision 2 at 14:10 local, three finish confirmations out of four surrounds and five accepted references out of six locations.",
+      "Both: Preserve unknown reasons, decision dates and any delivery or installation outcome.",
+      "Track A: Log C04 with a documented depth check and no finish confirmation.",
+      "Track A: Name the shop quality lead as approver and the quality clerk as entry owner.",
+      "Track B: Log L06 and distinguish its product receipt from the unsigned layout reference.",
+      "Track B: Name the site design reviewer for approval and the site document coordinator for entry."
+    ],
+    "sampleAnswerALabel": "Shop note: ",
+    "sampleAnswerA": "At 14:10 local in V9 revision 2, three of the four carved surrounds have finish confirmations. I am flagging C04, where the depth check is logged and finish confirmation is missing. The shop quality lead decides finish status, and the quality clerk records the decision. The site has accepted layout references for five of six transition locations. The reasons for missing confirmations or approvals and future decision dates are unknown. Delivery and installation outcomes remain open.",
+    "sampleAnswerBLabel": "Site note: ",
+    "sampleAnswerB": "V9 revision 2 from 14:10 local shows accepted layout references for five of the six locations. I am flagging L06. I can verify a product receipt, while its layout reference remains unsigned. The design reviewer decides that layout issue for the site. Its document coordinator enters the decision. Separately the shop shows three confirmed finishes among four surrounds. The causes and future decision dates remain unknown. Delivery and installation outcomes are unresolved."
+  },
+  "checklist": {
+    "title": "Compare the evidence you can show and the work you can sustain",
+    "summary": "Choose one example of reading a source accurately. Then check what a normal production day or installation week means in the opening.",
+    "skillsHeading": "Skills to discuss",
+    "skillsOptions": [
+      {
+        "id": "piece",
+        "label": "Trace a finished piece to its order",
+        "summary": "Start with a piece ID and show which revision and finish record the shop used. Give a case where an unresolved observation was easy for the next reviewer to find.",
+        "interviewQuestions": [
+          "What record would I be expected to update between production and quality review?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "grid",
+        "label": "Read a room or wall layout",
+        "summary": "Use an invented area register to show how you identify the material and where an unresolved transition belongs.",
+        "interviewQuestions": [
+          "What room records would a beginning setter be taught to read?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "samples",
+        "label": "Explain what an approved sample settles",
+        "summary": "Separate appearance from the number of pieces or locations covered. Use a paper example with an owner for the open decision.",
+        "interviewQuestions": [
+          "Who owns the decision when product and layout papers disagree?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "shop",
+        "label": "Check the production shift",
+        "summary": "Confirm ordinary hours and changes when orders slow. Ask about physical work, assigned materials and the training available for quality checks.",
+        "interviewQuestions": [
+          "How do orders affect shift times and who mentors a new worker?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "site",
+        "label": "Check physical demands across sites",
+        "summary": "Look at the amount of kneeling, travel and shared work areas in the actual project. Take a schedule you can sustain seriously.",
+        "interviewQuestions": [
+          "Which types of surfaces are assigned and how often do crews move to a new site?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "time",
+        "label": "Determine what the workweek pays",
+        "summary": "Compare actual paid hours, scheduled time for preparation and travel expenses. Ask about progression based on documented training.",
+        "interviewQuestions": [
+          "What hours are paid in a typical week and how does a new employee move up a step?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which complete product or surface would I follow through first?",
+      "How would I see the difference between a received document and an accepted job?"
+    ],
+    "crossTrackNote": "The same stone can look satisfying in a shop drawing and demanding in a full week of production or site work. Compare both the output and the physical conditions.",
+    "offlinePrintHint": "Bring one paper record you can explain and two questions about the real opening."
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "Do stone carvers and tile and stone setters do the same work?",
+      "answer": "They deliver different things. The manufacturing role makes an ordered stone part, which can include an ornamental or monumental detail. The setting role completes a wall or floor surface with tiles or stone units. Some employers combine work. Check the actual duties in a combined listing before assuming you would get both experiences."
+    },
+    {
+      "id": "prepare",
+      "question": "Is there one education requirement for the two sides?",
+      "answer": "No single requirement covers the two occupations. The manufacturing occupation’s O*NET survey most commonly reports high school or equivalent. Tile setting’s detailed BLS profile assigns long-term on-the-job training with no formal educational credential as typical. A formal sponsor can require a diploma or equivalent. Read the sponsor or vacancy separately."
+    },
+    {
+      "id": "pay",
+      "question": "What should I compare before choosing a shop or site offer?",
+      "answer": "First compare guaranteed cash and paid hours, then list variable bonuses, overtime, travel or dispatch terms separately. Ask what documented responsibility or training is rewarded at the next pay level. Check whether a helper position includes real teaching in your intended craft or mainly leaves you with routine support. Finally convert each local offer to comparable month totals, using the same availability assumptions and subtracting recurring costs. The broad manufacturing benchmark cannot answer which specific role will pay more."
+    },
+    {
+      "id": "finish",
+      "question": "Does an approved stone sample settle a layout question?",
+      "answer": "A sample may establish the appearance expected by a project. A drawing or project reviewer determines layout changes. The shop and site may need to reference the same finish sample while keeping separate acceptance evidence for pieces and installed areas."
+    },
+    {
+      "id": "automation",
+      "question": "What can drafting, takeoff and AI tools help with in 2026?",
+      "answer": "Earthworks describes a separate programmer using CAD and model information, with revisions and quality review in the work. Autodesk’s Takeoff documentation shows separate 2D count and area records. Automated text can summarize a document index. People still verify the drawing version, assess an actual finish and take responsibility for a shop or project approval."
+    },
+    {
+      "id": "fit",
+      "question": "How can I tell which work would be harder for me to sustain?",
+      "answer": "Match the working environment to your preference. A shop can center on production shifts, repeated checks and heavy material; a setting crew can involve sustained kneeling, site travel and deadlines shared with other trades. Ask to talk with the hiring team about the assignment mix and the kind of training a first month includes."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build a finished-piece packet or a tile submittal map",
+    "summary": "Work from public document categories and invented examples. Make a paper record another reader can verify. Keep tools, material and active projects outside the exercise.",
+    "tracks": [
+      {
+        "id": "finish",
+        "title": "Finished-piece quality packet",
+        "badge": "Manufacturing stone",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read GSA’s Samples section and produce a one-page description of what appearance evidence covers. Give three invented sample IDs separate finish and source fields."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a revision log for two part drawings and two finish references. Link each piece ID to its original revision, with one reference misfiled."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Prepare a quality transmittal that gives the reviewer a piece identity, a comparison result and a separate open question. Provide a dated place for the decision owner to record it."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a short index to your packet and give it to a reader. They should be able to find a finish reference and explain why the outstanding entry cannot be closed from the existing paperwork."
+          }
+        ]
+      },
+      {
+        "id": "surface",
+        "title": "Tile layout submittal map",
+        "badge": "Tile and stone setting",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the UFGS categories for detail drawings and product data. Classify four invented documents by the question each answers."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a room list for three areas with separate material, drawing and transition references. Add one room that has product information but no approved layout detail."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a request for clarification using one room reference. Attach a checklist showing which part of the response belongs to the site reviewer or the document coordinator."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble a handoff sheet with a change history. Have another reader identify a received document, an approved layout reference and a question you can ask a training sponsor."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Work and preparation",
+      "links": [
+        {
+          "label": "O*NET manufacturing stone role",
+          "href": "https://www.onetonline.org/link/summary/51-9195.03"
+        },
+        {
+          "label": "O*NET tile and stone setters",
+          "href": "https://www.onetonline.org/link/details/47-2044.00"
+        },
+        {
+          "label": "BLS site setting and flooring",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/tile-and-marble-setters.htm"
+        },
+        {
+          "label": "BLS typical preparation",
+          "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm"
+        },
+        {
+          "label": "Earthworks fabrication",
+          "href": "https://earthworksstone.com/blog/career/stone-fabricator/"
+        },
+        {
+          "label": "Earthworks programming",
+          "href": "https://earthworksstone.com/blog/career/cnc-programmer/"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "National wages",
+      "links": [
+        {
+          "label": "Pooled manufacturing wage display",
+          "href": "https://www.onetonline.org/link/localwages/51-9195.03"
+        },
+        {
+          "label": "Detailed tile setting wage display",
+          "href": "https://www.onetonline.org/link/localwages/47-2044.00"
+        },
+        {
+          "label": "OEWS May 2025 wages",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "Programs and industry documents",
+      "links": [
+        {
+          "label": "California apprenticeship detail",
+          "href": "https://www.dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=115"
+        },
+        {
+          "label": "California tile contractor classification",
+          "href": "https://www.cslb.ca.gov/about_us/library/licensing_classifications/Licensing_Classifications_Detail.aspx?Class=C54"
+        },
+        {
+          "label": "Washington public works scope",
+          "href": "https://lni.wa.gov/licensing-permits/public-works-projects/scopes-of-work"
+        },
+        {
+          "label": "GSA finish sample example",
+          "href": "https://www.gsa.gov/orphaned/gsa-home-page/real-estate/preservation-specifications/installation-of-new-limestone-to-match-existing"
+        },
+        {
+          "label": "UFGS detail drawing and product data",
+          "href": "https://nibs-s3-wbdg3-production.s3.us-east-1.amazonaws.com/FFC/DOD/UFGS/UFGS%2009%2030%2010.pdf#page=7"
+        },
+        {
+          "label": "Autodesk takeoff records",
+          "href": "https://help.autodesk.com/cloudhelp/ENU/Takeoff-Takeoff/files/Takeoff_2D_Sheets.html"
+        }
+      ]
+    }
+  ],
+  "tools": {
+    "title": "Choose which part of the work to explore",
+    "summary": "Use one tool to explore interests, compare conditions or prepare work-specific questions.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Explore your work interests",
+        "description": "Compare your interest pattern across work activities.",
+        "purposeHint": "Use if you are weighing several material and production roles.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Compare your preferred work setting",
+        "description": "Explore preferences connected to work activities, style and conditions.",
+        "purposeHint": "Use to compare shop conditions with working in different buildings and rooms.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two other roles",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Try a different pair",
+        "description": "Compare two occupations if a job ad uses a different title.",
+        "purposeHint": "Use to compare finishing with related work such as stonemasonry.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "tone": "neutral",
+        "title": "Keep an interview checklist",
+        "description": "Save the conditions, pay terms and approval questions you want to clarify.",
+        "purposeHint": "Use to save questions about shifts, layouts and apprenticeship.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Stone Cutters and Carvers",
+        "href": "/en/career/jobs/stone-cutters-and-carvers-manufacturing"
+      },
+      {
+        "label": "Tile and Stone Setters",
+        "href": "/en/career/jobs/tile-and-stone-setters"
+      }
+    ]
+  }
+}

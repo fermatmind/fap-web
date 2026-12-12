@@ -1,0 +1,605 @@
+{
+  "pairId": "plumbers-pipefitters-and-steamfitters-vs-sheet-metal-workers",
+  "locale": "en",
+  "title": "Plumbers, Pipefitters, and Steamfitters vs. Sheet Metal Workers: Piping Systems or Fabricated Metal?",
+  "shortTitle": "Plumbers, Pipefitters, and Steamfitters vs. Sheet Metal Workers",
+  "description": "Compare piping trades and sheet metal work by systems, shop and field duties, U.S. wages and qualifications, with two document review exercises.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Open a commercial ceiling plan and you may find a water line and an air duct drawn through the same bay. The line has pipe, fittings and valves. The duct has sections, seams and a transition to another shape or size. Plumbers, pipefitters and steamfitters work on piping systems. Sheet metal workers fabricate, assemble or install formed sheet products, including HVAC ductwork and architectural pieces. Choose by the systems you want to understand, and check how much of the job is in a shop, at a jobsite or on a service call.",
+    "roleA": {
+      "badgeTitle": "Deliver a traceable piping system",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Service Plumber, Pipefitter, Steamfitter",
+      "keywords": "Spool drawing, valve schedule, pipe penetration"
+    },
+    "roleB": {
+      "badgeTitle": "Deliver fabricated sheet metal work",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Sheet Metal Fabricator, HVAC Sheet Metal Installer, Sheet Metal Layout Mechanic",
+      "keywords": "Duct transition, damper, duct hanger, shop drawing"
+    },
+    "interviewBoundaryTitle": "Ask what work you will actually get to own",
+    "interviewBoundaryQuestions": [
+      "Will the first year be service calls, new building piping, industrial fit-up or a rotation, and who checks my first line records?",
+      "Does this role finish at shop shipment, or will I also check field dimensions and participate in installation handoffs?"
+    ],
+    "riasecBoundaryNote": "Both profiles rank Holland RCI. A common interest pattern can still lead to different preferences for customer calls, shop orders, project coordination and field access."
+  },
+  "topology": {
+    "title": "Follow the drawing into the shop and onto the project",
+    "summary": "At coordination, both trades depend on the same building space. In production each keeps its own part identifiers, inspection and release record.",
+    "ariaLabel": "Three piping stages and three sheet metal stages linked by project coordination",
+    "leftZoneTitle": "Piping crew",
+    "rightZoneTitle": "Sheet metal crew",
+    "centerZoneTitle": "Shared ceiling space or equipment interface",
+    "upperBridge": {
+      "title": "Coordinate before release",
+      "line1": "Match drawing revision and opening",
+      "line2": "Route overlaps through an issue record"
+    },
+    "lowerBridge": {
+      "title": "Return inspection evidence",
+      "line1": "Keep each trade's identifiers",
+      "line2": "Distinguish delivery from system acceptance"
+    },
+    "leftSteps": [
+      {
+        "title": "Identify the line and governing drawing",
+        "detail": "Check whether it is a building supply or drain, a mechanical line or plant service. The spool drawing and valve schedule, when present, identify which parts belong to a particular line."
+      },
+      {
+        "title": "Track the interfaces",
+        "detail": "Find the equipment connection, support responsibility and pipe penetration that must agree with the coordinating trades. Flag a missing dimension or conflicting version while the open item is still easy to see."
+      },
+      {
+        "title": "Close the assigned check",
+        "detail": "Keep pipe or assembly identification with the measurement or inspection record. The project decides which approvals remain before commissioning or turnover. A complete drawing log leaves those approvals visible."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Read the dimensional drawing",
+        "detail": "Duct and architectural shop drawings may name different parts and material details. For air distribution, look for the duct transition, damper and hanger information when documents include them."
+      },
+      {
+        "title": "Reconcile fabrication and installation",
+        "detail": "A fabricated part can pass shop checks but still have a field dimension to confirm. Tie the part label to its correct current revision and destination."
+      },
+      {
+        "title": "Hand off the assembly evidence",
+        "detail": "Record which assembly and revision were accepted and which interfaces remain open. The parties responsible for system tests or controls verify their assignments separately."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work around the same ceiling drawing",
+    "summary": "The first five rows show what you deliver, use and check. Expand for entry, permission and employer settings.",
+    "roleAColumn": "Plumbers, Pipefitters, and Steamfitters",
+    "roleBColumn": "Sheet Metal Workers",
+    "expandButtonLabel": "Show three more rows: entry, permission and employer settings",
+    "collapseButtonLabel": "Hide three rows: entry, permission and employer settings",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "What leaves your group",
+        "roleA": "A building plumber may turn over a fixture, supply or drainage installation. An industrial pipefitter may turn over a tagged assembly or a plant piping section tied to its line designation. Steam service adds a distinct medium and operating context. Follow the crew's inspection and turnover records to see which parts of a larger system it actually provides.",
+        "roleB": "A shop fabricator may turn over labeled duct sections or formed metal parts ready for transport. A field installer takes assigned parts and makes the assembly fit the project layout. Architectural sheet metal can involve flashing, casings or other formed sections. Read the shop throughput requirement and installation scope separately when both appear in the same posting.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "First-line tooling and documents",
+        "roleA": "Look for pipe and fitting drawings, a valve schedule, basic measurement and layout tools, and equipment used for the assigned joint or system. A spool drawing shows a pipe assembly as a manageable unit. A new worker might learn to track a tag and approved revision before being assigned tasks that require extra supervision.",
+        "roleB": "Look for shop drawings, tape and squares, snips, brakes and fabrication machinery where the job involves shop work. A duct transition is an identifiable part with two interfaces. CNC equipment can repeat geometry, but a shop still needs the correct drawing and part number before manufacture. The installer also checks the piece against the field location.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "What can make a week hard",
+        "roleA": "Building service work can switch among calls and occupied spaces. Industrial fitting may involve access constraints and a temporarily stopped operation. The work can involve lifting, awkward positions or variable hours. A vacancy for piping work should tell you whether after-hours service or shutdowns are part of the calendar.",
+        "roleB": "Shop work can keep you in a fabrication area with machinery, sharp stock and repetitive handling. A field crew can spend significant time on access, overhead assembly and coordination. Ask where pieces are moved and what happens when fabricating and installing crews run on different schedules.",
+        "defaultVisible": true
+      },
+      {
+        "id": "mismatch",
+        "dimension": "What sends work back",
+        "roleA": "A line with the wrong drawing revision can have the right measurements for an old route. If a pipe penetration conflicts with other work, retain the original line identifier and document the change need before someone revises it. A sound weld, union or support cannot fix equipment being connected at the wrong interface.",
+        "roleB": "An assembled duct can match its cut list and still reach the wrong opening or obstruct a service point. Read the approved shop detail and the latest coordination record before treating the piece as ready. With architectural metal, a missing termination or edge condition can send the piece back even when its main face is correct.",
+        "defaultVisible": true
+      },
+      {
+        "id": "transfer",
+        "dimension": "Skills you can bring across",
+        "roleA": "Shop drawing literacy, clean labeling and logging a discrepancy transfer from sheet metal. Moving into piping adds responsibility for following the line service and system boundaries. Ask whether a proposed transfer gives credit for prior training and which new checks still need witnesses or experience.",
+        "roleB": "Piping work can build familiarity with a grid line, access constraints and moving materials through a site. Sheet metal adds a different fabrication vocabulary and job split. A foreman may want to see that you can read a duct section, identify a transition and relate its flange or opening to the adjacent assembly.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and first-year work",
+        "roleA": "A paid apprenticeship or supervised trainee path is a common route, as reflected in BLS's piping occupation guide. Washington plumbing trainees apply for a state certificate, are at least 16 and work under direct supervision. Verify how skills and hours are logged. Those conditions refer to Washington plumbing, not every industrial fitting job.",
+        "roleB": "Construction sheet metal can use four- or five-year apprenticeships. The Northern California Valley program is listed at five years, with application from age 17, indenture at 18, and high school/GED/equivalent and written test requirements. It also lists ID, physical ability and screening provisions. Verify the intake before relying on that route.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authorization",
+        "dimension": "What the job title does not answer",
+        "roleA": "A person can help route a clash report or update an inspection log within their assignment. Licensing for regulated plumbing, company permission for a particular system and project design acceptance have different sources. Ask who signs a line change and what can enter the log before the signs are complete.",
+        "roleB": "A fabricator can attach an inspection result to a part. That does not turn a shop result into a field release or an HVAC contractor license. Sheet metal work may stop at manufacture, installation or support for another crew's testing. Ask who reviews the field interface, and who can approve a design change.",
+        "defaultVisible": false
+      },
+      {
+        "id": "settings",
+        "dimension": "Employers and work pathways",
+        "roleA": "A residential plumbing employer may provide service and fixture work. A mechanical contractor or industrial maintenance operation may assign longer piping runs and coordinated project work. Read the system names, on-call requirements and who owns each inspection to tell which pathway you are considering.",
+        "roleB": "A duct shop, a commercial HVAC subcontractor and an architectural metal employer can all use the title. Ask which orders are shop-only and which are tied to a field crew. A position maintaining existing ductwork can involve a different schedule from custom fabrication for new construction.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two models claim the same ceiling bay",
+    "summary": "A facility plans to renew a mechanical room. The contractor's combined model places a duct transition and the planned pipe penetration through the same bay. The piping foreman has a line detail with an approved equipment connection. The sheet metal shop has checked the intended transition geometry. Those two correct records do not clear the shared space.",
+    "triggerLabel": "Coordination hold: ",
+    "triggerBody": "A clash report identifies the two part IDs and the shared location. The model snapshot does not establish the present field condition or authorize either crew to choose a new route.",
+    "triggerCaveat": "This paper scenario assigns the design reviewer, project coordinator and field supervisors for the example only. It is separate from the desktop records.",
+    "rows": [
+      {
+        "stage": "State what has to stay true for the pipe",
+        "roleLabel": "Pipe trade crew",
+        "tone": "roleA",
+        "verifiedFacts": "The current line detail identifies the equipment connection and the pipe identification.",
+        "openGaps": "The route through the shared bay is unresolved. No revised penetration detail is approved.",
+        "actionAndApproval": "The line lead submits the conflict to the project coordinator. The designated design reviewer approves or rejects a piping change. The coordinator records the decision and formally updates affected drawings before the pipe supervisor assigns any related work."
+      },
+      {
+        "stage": "State what has to stay true for the duct",
+        "roleLabel": "Sheet metal crew",
+        "tone": "roleB",
+        "verifiedFacts": "The shop geometry review refers to the current transition detail. The sheet metal crew can identify which field interface requires coordination.",
+        "openGaps": "The model does not show that the new building situation agrees with both trades. Any changed assembly still needs a current shop package.",
+        "actionAndApproval": "The sheet metal lead records the transition and its interface. The designated design reviewer accepts any duct design change and the project coordinator records it. The assigned shop lead releases an updated fabrication package after review."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When do the two holds clear?",
+    "recoveryAcceptanceCriteria": "The coordination record names both IDs, their current approved details and confirmed field information. Each trade has the approved work package linked to its own part and location. A separate test or inspection assigned by the project remains open until its own evidence is recorded.",
+    "defenseLayerNote": "The clash report flags geometry in the model. The approval record authorizes a document change. A field measurement confirms location. Keep all three traceable independently."
+  },
+  "payAndCerts": {
+    "title": "Compare the pay distributions and credential questions",
+    "summary": "These skilled trades have close national medians. Your actual offer can turn on the employer's schedule, paid training, site type and pay grade.",
+    "salaryHeading": "May 2025 national employee hourly wages",
+    "salaryBody": "Sheet metal's 75th percentile of $39.24 is above the piping group's median of $30.67. May 2025 U.S. OEWS hourly P10/P25/P50/P75/P90 was $21.22/$24.13/$30.67/$40.92/$52.13 for Plumbers, Pipefitters, and Steamfitters (47-2152), and $18.57/$22.99/$29.71/$39.24/$50.79 for Sheet Metal Workers (47-2211). Both are published detailed federal occupation rows, for the same national market and period in U.S. dollars per hour. Their medians differ by $0.96 per hour. The pipe series covers the three named crafts together and does not give a separate steamfitter, pipefitter or plumber wage. The employee survey uses gross straight-time wages as defined and excludes overtime premiums, shift differentials, employer benefit costs and self-employment.\n\nApprentice rates can rise through specified paid steps. Outside training, an employer can have different grades for service assignments, field coordination and work at a fabrication station, with written terms for shifts or call-outs. Public works can follow a project-specific wage classification. A self-employed bid covers time, overhead, insurance and tools before it leaves income, so a price to rework a line or deliver duct parts is not a worker's hourly rate.\n\nCompare like-city, like-level offers with guaranteed paid hours, travel, shift terms, overtime, benefits and tools on their own lines. Check whether shop hours are steady and whether the field job depends on shutdown dates or service calls. Estimate tuition and fees after aid if a course replaces paid hours. Build year-one through year-five totals that reflect paid training time, raises guaranteed in a program contract, any borrowing and unpaid weeks between assignments.",
+    "certs": [
+      {
+        "name": "Plumbing credentials depend on the jurisdiction and scope",
+        "officialScope": "Washington plumbers can start as certified trainees under direct supervision. Texas's Tradesman Plumber-Limited credential has a stated scope. On one- and two-family dwellings the person works under a Responsible Master Plumber's supervision; other structures require direct supervision by a licensed Journeyman or Master Plumber.",
+        "workplaceBoundary": "These are requirements for named plumbing pathways. Steam work and industrial fitting must be checked against their own system, project and work requirements. Holding a credential does not assign the holder to approve a change to the project's design.",
+        "verificationTips": "Ask whether the position is in a state plumbing training route, and what separate checks the employer makes for the exact work. Get the supervision arrangement and any added site requirement in writing.",
+        "officialLinks": [
+          {
+            "label": "Washington L&I plumber trainee",
+            "href": "https://lni.wa.gov/licensing-permits/plumbing/plumber-certification/plumber-trainee/"
+          },
+          {
+            "label": "Texas plumbing board tradesman credential",
+            "href": "https://tsbpe.texas.gov/license-types/tradesman/"
+          }
+        ]
+      },
+      {
+        "name": "Sheet metal apprenticeship and shop scope",
+        "officialScope": "Registered apprenticeship combines paid work and instruction. A California sponsor illustrates written testing and education requirements. Federal workplace machine guarding requirements can apply to shop equipment independently of the learning pathway.",
+        "workplaceBoundary": "A trade completion credential shows completion under that program. Shop authority, field assignments and release of an HVAC system remain different questions. A shop fabricator may have no on-site duties at all.",
+        "verificationTips": "Ask who reviews your drawing interpretations, whether shop-to-field rotation is available and which duties trainees can assist with before assignment.",
+        "officialLinks": [
+          {
+            "label": "California sheet metal apprenticeship",
+            "href": "https://www.dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=9924"
+          },
+          {
+            "label": "U.S. DOL registered apprenticeship",
+            "href": "https://www.dol.gov/sites/dolgov/files/VETS/files/Registered-Apprenticeship-Two-Pages-062323.pdf#page=1"
+          },
+          {
+            "label": "Federal general machine guarding",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/xhtml/CFR-2025-title29-vol5-sec1910-212.html"
+          }
+        ]
+      },
+      {
+        "name": "Sheet metal contractor and HVAC boundaries",
+        "officialScope": "Washington's rules distinguish metal fabrication/sheet metal and plumbing specialty contractor categories. The state's public-work sheet metal scope includes ductwork. Texas separately regulates covered air conditioning, refrigeration and heating contracting.",
+        "workplaceBoundary": "A duct fabrication job and responsibility for HVAC service may have different conditions. Washington public-work classifications do not give people personal authorization to perform regulated work in Texas or in any other state.",
+        "verificationTips": "Read the job's written systems and whether the employer offers fabrication, regulated HVAC work or both. Verify the business and credential requirements through the appropriate regulator.",
+        "officialLinks": [
+          {
+            "label": "Washington contractor specialties",
+            "href": "https://apps.leg.wa.gov/WAC/default.aspx?cite=296-200A-016"
+          },
+          {
+            "label": "Washington public-work sheet metal scope",
+            "href": "https://app.leg.wa.gov/wac/default.aspx?cite=296-127-01372"
+          },
+          {
+            "label": "Texas ACR contractor regulation",
+            "href": "https://www.tdlr.texas.gov/acr/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about both scheduling and skill steps",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Piping assignment",
+        "question": "Which training hours and shift call-outs are paid, and who records the first independently checked line handoff?"
+      },
+      {
+        "label": "Sheet metal assignment",
+        "question": "Which pay step includes checking a shop drawing, and does my assignment rotate between shop and field?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Review a piping or duct package in five minutes",
+    "summary": "Pick one paper track. Record readiness at the 1 p.m. snapshot. These are simulated document checks. No fabrication, field work or real sign-off is part of either task.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Read-only occupation references: ",
+    "publicLinks": [
+      {
+        "label": "O*NET piping plans, equipment and documentation",
+        "href": "https://www.onetonline.org/link/details/47-2152.00"
+      },
+      {
+        "label": "O*NET sheet metal shop and installation tasks",
+        "href": "https://www.onetonline.org/link/details/47-2211.00"
+      }
+    ],
+    "factSummaryHeading": "Simulated drawing and release records: ",
+    "factSummary": "At 1 p.m., pipe list P-22 Rev 4 requires three cleared spool records. P1 has a Rev 4 shop drawing and a signed Rev 4 release. P2 has a Rev 4 shop drawing; its signature refers to Rev 3. P3 has a Rev 4 shop drawing but no signature. The pipe lead approves missing Rev 4 releases. The assigned document clerk records signed decisions.\n\nAt 1 p.m., duct list D-15 Rev 2 requires four cleared part records. D1 and D2 have current drawings and signed Rev 2 releases. D3 has a Rev 2 drawing but a blank opening check. D4 has a Rev 1 drawing and no Rev 2 approval. The sheet metal lead approves release after the missing checks. The assigned shop clerk records signed decisions.\n\nCount an item ready only when the record shows the required current drawing and signed release. An older revision cannot cover the current list. A blank entry supplies no result.",
+    "taskA": {
+      "title": "Pipe spool release note",
+      "instruction": "Count cleared and held spools out of three. Say what is wrong with P2 and P3 and who can approve and enter a clearance."
+    },
+    "taskB": {
+      "title": "Shop part release note",
+      "instruction": "Count cleared and held parts out of four. Give separate missing checks for D3 and D4 and identify both decision and recording owners."
+    },
+    "rubricTitle": "Check the release note",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Meet both shared checks and both checks on your track. All four are needed.",
+    "rubricItems": [
+      "Both: State the list ID, current revision and 1 p.m. snapshot.",
+      "Both: Name the approval owner and the separate recording owner.",
+      "Track A: State the cleared and held counts out of three.",
+      "Track A: Separate wrong-revision sign-off from missing sign-off.",
+      "Track B: State the cleared and held counts out of four.",
+      "Track B: Distinguish the missing opening check from the stale drawing."
+    ],
+    "sampleAnswerALabel": "Pipe release note: ",
+    "sampleAnswerA": "At 1 p.m., P-22 Rev 4 has one of three cleared and two of three held. P1 has the current drawing and signed release. P2’s drawing is current, but the signature names Rev 3 and gives no release for Rev 4. P3 lacks a signature entirely. Keep both open. The pipe lead must approve their Rev 4 releases and the assigned document clerk records the signed decisions. Until those checks are documented, the list has only one cleared spool.",
+    "sampleAnswerBLabel": "Duct release note: ",
+    "sampleAnswerB": "At 1 p.m., D-15 Rev 2 has two of four parts cleared and two of four held. D1 and D2 have both the current documents and sign-off. D3’s opening check is blank. Obtain the opening check and a signed Rev 2 release. D4 needs a Rev 2 drawing and signed release. The sheet metal lead approves release after these checks, and the shop clerk records signed decisions. D3 and D4 remain held at this snapshot."
+  },
+  "thirtyDayPlugin": {
+    "title": "Build a document portfolio without touching a system",
+    "badge": "Portfolio",
+    "summary": "Use the public materials or the supplied paper prompts. Build exhibits with sample data for your own notes. None authorizes ordering, fabrication, installation or system checks.",
+    "tracks": [
+      {
+        "id": "pipe",
+        "title": "Piping coordination records",
+        "badge": "Piping",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Drawing index. Review VA's public plumbing drawing designations or use three families: supply distribution, equipment connections and schedules. Create a one-page index that identifies which family contains a specified detail and where an unknown revision should be flagged."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Training scope worksheet. Use the Washington trainee and Texas credential pages. Map entry proof, supervision and allowable scope separately. Make two imaginary job adverts with different work settings and list the additional facts needed before judging which credential fits."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Line identification sheet. From O*NET's drawing and layout tasks, mock up three harmless line records with assembly ID, drawing revision, assigned reviewer and current status. Leave one signature open and have a reader identify the unresolved document."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Coordination brief. Use VA submittal expectations and O*NET tasks to map a pipe record to one neighboring trade through a shared opening. State what the designer approves and what the clerk can record. Keep actual routing and technical specifications off the page."
+          }
+        ]
+      },
+      {
+        "id": "metal",
+        "title": "Sheet metal shop and field records",
+        "badge": "Sheet metal",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Part register. Use the NASA duct drawing notes or the given headings: section shape, transition, damper, hanger and penetration. Make a labeled drawing index connecting each term to a shop entry. Include a column for facts owed by the field."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Shop-to-field evidence map. Use BLS's descriptions of shop manufacture and field installation. Follow an invented part from drawing to label, receipt and field check. Keep physical delivery separate from acceptance and identify who could confirm the interface."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Clash report markup. Read Autodesk's workflow or use this reference: a clash report identifies two intersecting model objects. Make a record for two harmless shapes, a current drawing and a location. List the field fact a person must verify before deciding whether the model shows a real conflict."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Entry evidence sheet. Use the California apprenticeship entry listing and Washington public-work sheet metal scope. Summarize the sponsor's screening and the public-work classification on separate pages. Note when a business credential or separate site sign-off would need to be checked."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check the craft and the environment separately",
+    "summary": "Check which evidence you can work with, then which setting you want to try. Use the answers to ask one follow-up about training and one about the workweek.",
+    "skillsHeading": "Skills you can demonstrate",
+    "skillsOptions": [
+      {
+        "id": "line",
+        "label": "Trace an item across two pipe documents",
+        "summary": "Check drawing revision, assembly ID and service designation before trusting a release note.",
+        "interviewQuestions": [
+          "What line record does a new trainee learn to read first?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "part",
+        "label": "Match a part to the current shop detail",
+        "summary": "Name the part, tie it to its version and leave an unknown field dimension open.",
+        "interviewQuestions": [
+          "Which shop or installation quality records can a new worker see?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "ownership",
+        "label": "State who owns a clash decision",
+        "summary": "Find which parts can be documented now and which need a design or field review before release.",
+        "interviewQuestions": [
+          "Who reviews a conflict between the shop drawing and actual site dimensions?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to view before choosing",
+    "conditionsOptions": [
+      {
+        "id": "schedule",
+        "label": "Scheduled project weeks or service calls",
+        "summary": "Consider whether you prefer one large installation, a sequence of customer stops or maintenance with planned outages.",
+        "interviewQuestions": [
+          "What changes in my schedule when a long service call runs late?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "shop-field",
+        "label": "Repeated shop work or field installation",
+        "summary": "Compare a steady fabrication station with a week of material movement and overhead installation work.",
+        "interviewQuestions": [
+          "How much of the first year is at a bench, and how much on site?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "pending",
+        "label": "Time for coordination and learning",
+        "summary": "An employer with several trades can assign different routes for escalation and supervision.",
+        "interviewQuestions": [
+          "When can a new worker get help resolving an order or drawing mismatch?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What is the first document I must learn to check?",
+      "Who assigns the first work that involves more responsibility?"
+    ],
+    "crossTrackNote": "Being comfortable with a drawing and being comfortable on a service call or installation are separate reasons to choose a job.",
+    "offlinePrintHint": "Save a sample question about the first week and a question about advancement."
+  },
+  "tools": {
+    "title": "Choose your next comparison",
+    "summary": "Choose the tool that covers the question still open.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "title": "Check what keeps you interested",
+        "description": "Explore interest in machinery, building systems and related work.",
+        "purposeHint": "Use when the occupational family is still open.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "tone": "neutral"
+      },
+      {
+        "id": "career",
+        "badge": "Working conditions",
+        "meta": "94 questions",
+        "title": "Compare preferred work settings",
+        "description": "Explore preferences across activities, work style and environment.",
+        "purposeHint": "Use when the job setting matters as much as the craft.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "tone": "accent"
+      },
+      {
+        "id": "compare",
+        "badge": "Another pair",
+        "meta": "Career comparison",
+        "title": "Compare two other titles",
+        "description": "Put another technical pair side by side.",
+        "purposeHint": "Use when you have two identified roles.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "tone": "neutral"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "title": "Record system and schedule questions",
+        "description": "Keep notes on entry, scope, shop rotation and field work.",
+        "purposeHint": "Use before an employer call or site tour.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet",
+        "tone": "neutral"
+      }
+    ],
+    "profileLinksLabel": "Read the role profiles",
+    "profileLinks": [
+      {
+        "label": "Plumbers, Pipefitters, and Steamfitters",
+        "href": "/en/career/jobs/plumbers-pipefitters-and-steamfitters"
+      },
+      {
+        "label": "Sheet Metal Workers",
+        "href": "/en/career/jobs/sheet-metal-workers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "same-work",
+      "question": "Is a sheet metal installer doing a pipefitter's job in a mechanical room?",
+      "answer": "A duct installer handles sheets or prefabricated air distribution assemblies. A pipefitter handles pipe and fittings for a specified line and medium. Both can work around the same equipment. A posting can include more than one assignment, and who owns each portion varies by contractor and jurisdiction. Read what must be installed or fabricated and which work order will have your name on it."
+    },
+    {
+      "id": "pay",
+      "question": "Which trade has the better pay structure?",
+      "answer": "Compare the offer's base and paid schedule first. A service piping position may have call-outs or an industrial shutdown assignment may add short stretches of long days. Shop fabrication and installation can pay differently by employer and assignment. For grade progression, ask when review of complex drawings or responsibility for a crew enters the job. A helper role limited to staging without supervised trade training may leave fewer chances to demonstrate those skills. Compare guaranteed paid weeks, training commitments, shift terms, retirement, travel and schedule changes at the same level in the same local market."
+    },
+    {
+      "id": "plumbing",
+      "question": "Will a plumbing credential clear duct work too?",
+      "answer": "A plumbing credential applies to its defined work. State rules can separately regulate HVAC contracting or classify sheet metal work. Washington and Texas illustrate different systems. A plant may also impose specific rules for operating or servicing equipment. Identify the business activity, system and permit scope before assuming an individual's credential covers a second trade."
+    },
+    {
+      "id": "shop",
+      "question": "How do I tell if a sheet metal job is mostly fabrication?",
+      "answer": "Look for a shop location, fabrication station, part numbers and expected shipment records. A field posting is more likely to describe installation, measuring at the site and coordination with other trades. Some jobs combine both. Ask what happens after the part leaves the shop and whether the same person goes on to install or adjust it."
+    },
+    {
+      "id": "trainee",
+      "question": "Do I need a trade school course before I can apply for either route?",
+      "answer": "Paid apprentice routes exist in both occupations. Washington's plumber trainee entry and California's sheet metal sponsor screening illustrate different openings. Confirm age, education and tests at the relevant program. A tuition-funded class can teach drawings and terminology, but ask how paid work, supervision and any advanced standing would actually be credited."
+    },
+    {
+      "id": "ai",
+      "question": "Can digital tools take over coordination in 2026?",
+      "answer": "Building-information modeling tools can help find modeled objects that intersect. They cannot establish whether the site matches those models or approve a change. A person still validates the drawing version, confirms relevant field measurements and gets the required decision. A clash flag can start a useful conversation between trades. By itself it neither changes a shop release nor establishes which craft gains or loses work."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupations, wages and learning",
+      "links": [
+        {
+          "label": "O*NET piping occupations",
+          "href": "https://www.onetonline.org/link/details/47-2152.00"
+        },
+        {
+          "label": "O*NET sheet metal occupations",
+          "href": "https://www.onetonline.org/link/details/47-2211.00"
+        },
+        {
+          "label": "BLS plumbing, pipefitting and steamfitting",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/plumbers-pipefitters-and-steamfitters.htm"
+        },
+        {
+          "label": "BLS sheet metal occupations",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/sheet-metal-workers.htm"
+        },
+        {
+          "label": "May 2025 U.S. piping wage row",
+          "href": "https://www.onetonline.org/link/localwages/47-2152.00"
+        },
+        {
+          "label": "May 2025 U.S. sheet metal wage row",
+          "href": "https://www.onetonline.org/link/localwages/47-2211.00"
+        },
+        {
+          "label": "BLS OEWS May 2025 methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "California sheet metal apprentice entry",
+          "href": "https://www.dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=9924"
+        },
+        {
+          "label": "Department of Labor apprenticeship overview",
+          "href": "https://www.dol.gov/sites/dolgov/files/VETS/files/Registered-Apprenticeship-Two-Pages-062323.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "State credential and work boundaries",
+      "links": [
+        {
+          "label": "Washington plumber trainee",
+          "href": "https://lni.wa.gov/licensing-permits/plumbing/plumber-certification/plumber-trainee/"
+        },
+        {
+          "label": "Texas Tradesman Plumber-Limited",
+          "href": "https://tsbpe.texas.gov/license-types/tradesman/"
+        },
+        {
+          "label": "Washington contractor scopes",
+          "href": "https://apps.leg.wa.gov/WAC/default.aspx?cite=296-200A-016"
+        },
+        {
+          "label": "Washington sheet metal public-work guidance",
+          "href": "https://app.leg.wa.gov/wac/default.aspx?cite=296-127-01372"
+        },
+        {
+          "label": "Texas air conditioning and refrigeration rules",
+          "href": "https://www.tdlr.texas.gov/acr/"
+        },
+        {
+          "label": "Federal general machine guarding",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/xhtml/CFR-2025-title29-vol5-sec1910-212.html"
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Industry records and software",
+      "links": [
+        {
+          "label": "VA Plumbing Design Manual drawing families",
+          "href": "https://www.cfm.va.gov/til/dManual/dmPlbg.pdf#page=95"
+        },
+        {
+          "label": "VA ductwork submittals",
+          "href": "https://www.cfm.va.gov/til/spec/233100.docx"
+        },
+        {
+          "label": "NASA metal duct drawing requirements",
+          "href": "https://www.wbdg.org/FFC/NASA/UFGS/UFGS%2023%2031%2013.00%2040.pdf#page=4"
+        },
+        {
+          "label": "Autodesk model clash workflow",
+          "href": "https://help.autodesk.com/cloudhelp/2026/ENU/Navisworks-Clash-Detective/files/GUID-69869C23-A4A9-4FB0-A4F8-7E1E4F3A7970.htm"
+        }
+      ]
+    }
+  ]
+}

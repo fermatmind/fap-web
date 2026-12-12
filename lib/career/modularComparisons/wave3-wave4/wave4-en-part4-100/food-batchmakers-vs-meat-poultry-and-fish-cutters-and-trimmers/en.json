@@ -1,0 +1,634 @@
+{
+  "pairId": "food-batchmakers-vs-meat-poultry-and-fish-cutters-and-trimmers",
+  "locale": "en",
+  "title": "Food Batchmakers vs. Meat, Poultry, and Fish Cutters and Trimmers: Follow a Run or a Portion?",
+  "shortTitle": "Food Batchmakers vs. Meat, Poultry, and Fish Cutters and Trimmers",
+  "description": "Compare food batch work with meat, poultry and fish trimming by shift tasks, physical demands, training, U.S. wages and two short paper work samples.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "One supervisor points to a batch sheet and asks which run the note belongs to. Another points to a case waiting for the next crew and asks whether its portions match what the order calls for. The batchmaker makes and documents a run of food. The cutter or trimmer makes individual portions or prepared product to a specification and reports discrepancies tied to the lot. They may both stand at a production line, but they are accountable for different outputs.\n\nChoose batchmaking if you want to keep track of a whole run, with the paperwork and checks that go with it. Choose cutting or trimming if you enjoy repeated manual work where portion consistency matters. The cutter/trimmer occupation includes poultry and seafood processing, as well as meat work. It is different from a retail butcher role centered on serving customers. A mixer or blender posting is relevant when it describes making and documenting food batches.",
+    "roleA": {
+      "badgeTitle": "Food batchmaker",
+      "riasecLabel": "Holland RCE",
+      "aliases": "Batching operator, mixer operator, blender",
+      "keywords": "Batch sheet, ingredient lot, recorded adjustment"
+    },
+    "roleB": {
+      "badgeTitle": "Meat, poultry or fish cutter or trimmer",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Beef trimmer, poultry cutter, fish processor",
+      "keywords": "Product specification, portion weight, case label"
+    },
+    "interviewBoundaryTitle": "Ask about the output before comparing the job titles",
+    "interviewBoundaryQuestions": [
+      "Which record does a new batchmaker own by the end of training, and who approves a change?",
+      "Will I spend my day on one portioning assignment, or will I rotate among product, weighing and packaging work?"
+    ],
+    "riasecBoundaryNote": "The three letters help describe interests. They do not tell you whether you can do sustained manual work, qualify for a vacancy or hold responsibility for an approved change."
+  },
+  "topology": {
+    "title": "Run record and portion record: what passes to the next team",
+    "summary": "Both jobs can work from an order. The batchmaker connects evidence back to the run. The cutter or trimmer connects the observed portion and case back to the product specification and lot.",
+    "ariaLabel": "Batch worksheet and portion quality handoffs, each shown in three stages",
+    "leftZoneTitle": "Batchmaker: trace the food run",
+    "leftSteps": [
+      {
+        "title": "Locate the run",
+        "detail": "Use the batch sheet to identify the run. Keep the ingredient lot tied to the entry that cites it."
+      },
+      {
+        "title": "Separate choices from observations",
+        "detail": "A production record captures the assigned output and what was observed. A batch adjustment sheet identifies changes and their recorded authorization."
+      },
+      {
+        "title": "Send a clear exception",
+        "detail": "If the evidence does not line up, send the quality team the document references and the outstanding batch question."
+      }
+    ],
+    "centerZoneTitle": "Which evidence is ready for review?",
+    "upperBridge": {
+      "title": "Batch evidence",
+      "line1": "Batch identifier and adjustment record",
+      "line2": "The reviewer can locate a traceability gap"
+    },
+    "lowerBridge": {
+      "title": "Portion evidence",
+      "line1": "Lot, specification and case record",
+      "line2": "The reviewer can locate a conformity question"
+    },
+    "rightZoneTitle": "Cutter or trimmer: keep the portion tied to its specification",
+    "rightSteps": [
+      {
+        "title": "Identify the assigned product",
+        "detail": "Use the work order and product specification to identify the intended portion or trim result. Product and size terms can change across assignments."
+      },
+      {
+        "title": "Describe the result",
+        "detail": "Weighing or checking a case label may be part of the assignment. Keep the specific result tied to the intended lot so that a different case does not become evidence for it."
+      },
+      {
+        "title": "Hand over the discrepancy",
+        "detail": "Give the production lead or quality reviewer the present observation and the source that would confirm it. Report the documentation question separately from the condition of the product."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Seven differences that affect your shift",
+    "summary": "The work differs most in its output, physical rhythm and responsibility for a record. The employer decides the shift and training plan. These examples show how to read them.",
+    "roleAColumn": "Food batchmakers",
+    "roleBColumn": "Meat, poultry and fish cutters and trimmers",
+    "expandButtonLabel": "Show 3 more rows: entry, approval, and pay",
+    "collapseButtonLabel": "Hide 3 rows: entry, approval, and pay",
+    "hybridRoleNote": {
+      "prefix": "A trimmer opening can combine product work and documentation. ",
+      "linkLabel": "Callahan Meats’ trimmer description",
+      "href": "https://callahanmeats.com/images/jobdescription/job_66.pdf",
+      "suffix": " includes trimming to cut sheets, labeling and recording data. The same employer lists a separate meat cutter job."
+    },
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "The product you hand over",
+        "roleA": "A batchmaker makes a specified run of a food product and hands off its production record. A later reader needs to tell which batch was made, where input evidence came from and which recorded questions are still open. A run with complete paperwork can still need an authorized product decision.",
+        "roleB": "A cutter or trimmer prepares portions to a product specification. The work may include weighing or labeling finished pieces, depending on the job. The person who labels outgoing cases or keeps the portion record needs to preserve its lot identity and identify any unresolved difference.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools, documents and materials",
+        "roleA": "Look for the batch sheet, a scale, ingredient lot identification and separate adjustment paperwork. Documentation organizes the work as well as recording it. The Wisconsin mixer example distinguishes the batch requirements from an approved change recorded separately.",
+        "roleB": "Look for hand cutting tools, a scale, the assigned product specification, a work order and a case label. You may compare a portion weight against the order and relay an exception. A label is evidence about identity, not a verdict that the product meets its specifications.",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "Work environment and physical cost",
+        "roleA": "Industrial batch work can involve standing for much of a shift. The batchmaker moves between product work and accurate entries in a busy plant. If you want to improvise or see new tasks every few minutes, a plant’s planned runs and repeated scheduling may feel restrictive.",
+        "roleB": "The work can demand repeated hand movements and long periods of standing. OSHA’s poultry-sector description notes the physical strain of repetition and that some work takes place in cold conditions. The Minnesota trimmer description names refrigerated areas, standing and stooping. Ask how much of the scheduled shift you would spend in each work area.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Hiring settings and schedules",
+        "roleA": "Prepared-food, confectionery and other manufacturing plants offer batch work. One Wisconsin job specifies a mixer assignment. A public Illinois confectionery job order shows a temporary full-time example. Compare the actual work and weeks, because a role can be full time without being year-round.",
+        "roleB": "Meat and poultry processors hire for cutting or trimming assignments. The Minnesota employer lists cutter and trimmer openings separately. Alaska’s seafood labor office describes seasonal fish processing with work and housing terms to verify. A local meat plant can present a different calendar and commute from a remote contract.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entering and learning the work",
+        "roleA": "An employer may accept a high school credential or equivalent experience and still require plant experience. The Wisconsin role asks for a year in food manufacturing. A first opening with documented supervision can teach the link between the batch sheet and the completed production record.",
+        "roleB": "The Minnesota employer treats the two roles differently: its cutter description requires previous meat processing experience, while its trimmer description lists experience as a preference. Look for supervised training in portion consistency and ask which duties belong to a different assignment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "approval",
+        "dimension": "Approval and reporting boundaries",
+        "roleA": "Record what you observed against the current sheet and route a mismatch. Approved adjustments have an identified approval source, and the person making the batch does not acquire wider authority by writing the entry. Ask who owns the quality decision and who records it.",
+        "roleB": "The worker can report a portion, specification or label discrepancy. A lead or quality reviewer can examine the support within the assigned system. A production title does not make the employee a government inspector. At covered establishments, federal rules assign inspection and plan functions separately.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay",
+        "dimension": "Pay model to verify",
+        "roleA": "Batch work can carry an hourly base and separate paid hours for training or a shift premium. If the company uses grades, find out which duties the next grade adds. A title such as senior mixer is not enough to calculate the increase without its written rate and hours.",
+        "roleB": "The two Minnesota descriptions give the same posted range and list both full-time and part-time work. Hours can change the value of offers within that range. Compare any seasonal lodging or travel terms separately from the local hourly offer.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One paperwork question about the batch, another about the case",
+    "summary": "At a simulated production handover, a run sheet and a case summary point to the same order. A batch adjustment is missing the approval reference. A case record has a readable product label but points to the wrong version of the portion specification.",
+    "triggerLabel": "What the next shift has in front of it: ",
+    "triggerBody": "The batch entry describes a recorded change, but the referenced decision is absent from the packet. The case record identifies the lot and the work order, while a revised customer specification gives a different document reference from the one in the case record.",
+    "triggerCaveat": "This is a desk exercise in preserving evidence and pointing to an accountable reader. No physical checks or product disposition are implied.",
+    "rows": [
+      {
+        "stage": "Run record",
+        "roleLabel": "Food batchmaker",
+        "tone": "roleA",
+        "verifiedFacts": "The current batch sheet lists the adjustment and its batch reference.",
+        "openGaps": "No evidence in the packet establishes that the adjustment was approved.",
+        "actionAndApproval": "The batchmaker routes the sheet and the exception to the designated quality reviewer. A documentation clerk records the decision only after approval."
+      },
+      {
+        "stage": "Case record",
+        "roleLabel": "Cutter or trimmer",
+        "tone": "roleB",
+        "verifiedFacts": "The case and order match. The recorded specification version is different from the current customer document.",
+        "openGaps": "No evidence establishes which version governed the portion check, or whether the portions conform.",
+        "actionAndApproval": "The worker reports the two document identifiers to the line quality lead. An assigned records clerk enters any approved case-note correction."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A clean handoff keeps the evidence and decision separate",
+    "recoveryAcceptanceCriteria": "Someone taking over can find the batch and case references, see which record needs review, and identify who can approve a correction and who will enter it. Any supported correction identifies its source. Product conformity or disposition stays open until it has its own supporting decision.",
+    "defenseLayerNote": "Writing a more complete report can help the responsible person decide. It does not settle food safety, confer inspection authority or direct physical processing."
+  },
+  "payAndCerts": {
+    "title": "Compare employee pay and what workplace training covers",
+    "summary": "The national numbers cover workers in two defined occupations. The terms of a posted job describe one employer and one setting.",
+    "salaryHeading": "May 2025 national wages: matched U.S. percentiles",
+    "salaryBody": "The published ranges overlap even though the reported batchmaker wage is higher at every identical percentile. The cutter/trimmer 75th percentile of $21.24 per hour is higher than the batchmaker median of $20.33, and the cutter/trimmer 90th percentile of $23.15 is higher than that same median. At the 10th, 25th, 50th, 75th and 90th percentiles, batchmakers are at $15.38, $17.47, $20.33, $23.88 and $28.34 hourly, and $31,990, $36,350, $42,290, $49,670 and $58,940 annually. Cutters and trimmers are at $14.42, $17.00, $18.41, $21.24 and $23.15 hourly, and $29,980, $35,350, $38,300, $44,170 and $48,150 annually. These are May 2025 OEWS detailed U.S. employee series in the same units. Their reported medians differ by $1.92 hourly or $3,990 annually. The survey measures gross straight-time pay and excludes self-employed workers, overtime pay, shift differentials and employer benefit costs.\n\nOn the batch side, compare the hourly base, paid orientation and any different written rate for the shift. The full-time Illinois batch example is seasonal. On the cutter side, one Minnesota employer lists $20–$25 per hour depending on experience in both its cutter and trimmer descriptions, with full-time and part-time options. The range describes those company posts. Get paid hours and benefit eligibility in writing. Alaska’s seafood employment guide also calls out separate terms for travel, housing and meals. Seasonal cash and local year-round cash require the actual number of paid hours and documented costs.\n\nFor two hypothetical offers in the same commuting market, a batch job at $21.40 for 1,800 paid hours produces $38,520. After $900 of unreimbursed expenses it leaves $37,620. A cutter job at $20.25 for 1,950 paid hours produces $39,487.50. After $1,150 of expenses it leaves $38,337.50, or $717.50 more in the example before tax, premiums and benefits. Over five years, add each year’s base payments and guaranteed premiums, then subtract each year’s costs. Keep contingent promotions and additional available shifts in a separate scenario.",
+    "certs": [
+      {
+        "name": "Training for assigned food-plant duties",
+        "officialScope": "The FDA human-food rules require qualifications and food hygiene and safety training appropriate to assigned work where those requirements apply. The education, training or experience that makes a person qualified is tied to the work.",
+        "workplaceBoundary": "A worker can be trained for the batch assignment without holding authority over a food safety plan or over product disposition. Different foods and facilities can change regulatory scope.",
+        "verificationTips": "Ask what records training and which work assignment the employer includes. Read the food facility context before drawing conclusions from a training title.",
+        "officialLinks": [
+          {
+            "label": "FDA human-food rule scope",
+            "href": "https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-preventive-controls-human-food"
+          },
+          {
+            "label": "Qualifications and training records",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol2/pdf/CFR-2025-title21-vol2-sec117-4.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "name": "HACCP responsibilities and federal inspection",
+        "officialScope": "In covered meat and poultry establishments, FSIS rules describe records and require specified training for the people who develop, reassess or modify the hazard analysis and critical control point plan. Federal meat inspection functions are assigned to inspectors.",
+        "workplaceBoundary": "A cutter or trimmer can report what is visible and record a check assigned by the employer. That differs from plan authority, a government inspector’s duty and any separate authorization over product.",
+        "verificationTips": "Identify the facility’s product and the actual responsibility before treating a course, job title or site credential as an inspection qualification.",
+        "officialLinks": [
+          {
+            "label": "FSIS establishment record and plan functions",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2026-title9-vol2/xhtml/CFR-2026-title9-vol2-chapIII-subchapE.html"
+          },
+          {
+            "label": "Federal meat inspector authority",
+            "href": "https://www.govinfo.gov/content/pkg/USCODE-2024-title21/html/USCODE-2024-title21-chap12-subchapI-sec605.htm"
+          }
+        ]
+      },
+      {
+        "name": "Seafood coverage and site preparation",
+        "officialScope": "FDA’s seafood HACCP guidance applies to covered fish and fishery products, with rules and exemptions related to the specific activity. USDA FSIS covers fish of the order Siluriformes, which includes catfish.",
+        "workplaceBoundary": "A seafood worker’s employment training is separate from the legal scope of the site. The job description tells you whether you are working with portions, checking weights, handling labels or rotating through other assignments.",
+        "verificationTips": "Read the exact employer terms and its training process. For remote seafood jobs, include the provided or chargeable travel and housing arrangements in your decision.",
+        "officialLinks": [
+          {
+            "label": "FDA seafood HACCP and FSMA",
+            "href": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-industry-seafood-haccp-and-fda-food-safety-modernization-act"
+          },
+          {
+            "label": "USDA Siluriformes scope",
+            "href": "https://fsistraining.fsis.usda.gov/pluginfile.php/35933/mod_folder/content/0/Export%20Certification%20Job%20Aid.pdf#page=1"
+          },
+          {
+            "label": "Alaska seafood employment guide",
+            "href": "https://jobs.alaska.gov/seafood/prepare-processor.html"
+          }
+        ]
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks of evidence work",
+    "title": "Build a portfolio of batch or portion documentation",
+    "summary": "Use only self-made paper records, with no food, tools or workplace data. Each weekly output has complete inputs or instructions to generate them and a result a reader can verify.",
+    "tracks": [
+      {
+        "id": "batch",
+        "title": "Batch record trail",
+        "badge": "Batchmaker track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Draft two simulated order sheets for named products, each with a run code, two separate ingredient lot IDs and an issue date. Deliver a reference index that shows exactly one matching order for each run and lists both linked lots."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "For one Week 1 order, make three invented adjustment notes with its order code, a reason and a separate approval field. Mark one approved, one pending and one lacking approval evidence. Produce a table that cites the source note and preserves each different state."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create two dates for a simulated batch-record revision and deliberately alter one label field between them. Deliver a change record with both values, date order and review owner. A reader should identify the current document unambiguously."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "From one of your order sheets and two adjustment notes, make a compact batch packet cover. Include the order, note references, approval state and next reader. Someone else should reconstruct the two source notes from those references."
+          }
+        ]
+      },
+      {
+        "id": "portion",
+        "title": "Portion and case evidence",
+        "badge": "Cutter or trimmer track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make four paper case cards, each with a product code, lot and order, using the GS1 example for vocabulary. Reuse one lot with a different product. Make an index that keeps the products apart while preserving the shared lot field."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create three simulated portion-check entries labeled match, departure and not checked. Give each a case-card reference from Week 1 and its current specification reference. Submit a table where the three outcome labels are distinct and every row points to a specification."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create two paper job profiles, a local meat line and a remote seafood term. Assign training time, travel cost, paid weeks and days away to each. Produce a memo that labels those estimates and identifies the job with fewer days away."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make a cover note for two cases using their earlier check entries. State which listed check remains unknown and name its reviewer. Include references that let a reader locate both case cards and every cited check."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Test the work before you choose a plant or shift",
+    "summary": "Compare what you can practice now with the physical and schedule conditions you are willing to accept. The two lists answer separate questions.",
+    "skillsHeading": "Skills you can check on paper",
+    "skillsOptions": [
+      {
+        "id": "run-link",
+        "track": "roleA",
+        "label": "Keep an order and its batch evidence connected",
+        "summary": "A complete handoff lets the next person find the same batch without guessing.",
+        "interviewQuestions": [
+          "Can you walk me through one example of the record a batchmaker gives to the next shift?"
+        ]
+      },
+      {
+        "id": "adjust",
+        "track": "roleA",
+        "label": "Name a proposed and an approved correction separately",
+        "summary": "It helps a reviewer identify which question still needs an answer.",
+        "interviewQuestions": [
+          "Who can approve a change that appears on an adjustment sheet?"
+        ]
+      },
+      {
+        "id": "compare-detail",
+        "track": "roleB",
+        "label": "Connect a product specification to the correct lot",
+        "summary": "Check both fields together so the note still makes sense when it travels to another team.",
+        "interviewQuestions": [
+          "Which identity or weight documentation is part of the assigned role?"
+        ]
+      },
+      {
+        "id": "concise",
+        "track": "roleB",
+        "label": "Report an exception clearly",
+        "summary": "State what the record shows, which facts are unknown and who receives the report.",
+        "interviewQuestions": [
+          "Do new hires practice reporting discrepancies during paid training?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions you need to accept",
+    "conditionsOptions": [
+      {
+        "id": "cadence",
+        "track": "roleA",
+        "label": "A planned run with repeated checks",
+        "summary": "Decide how much you want the rhythm of an organized production shift rather than short, unrelated jobs.",
+        "interviewQuestions": [
+          "Do new hires follow one kind of run or move among several products?"
+        ]
+      },
+      {
+        "id": "stand",
+        "track": "roleB",
+        "label": "Sustained standing and repeated hand work",
+        "summary": "Look at the actual pace, job rotations, temperature and staffing of the assigned work area.",
+        "interviewQuestions": [
+          "What part of a full shift would I spend in each work area?"
+        ]
+      },
+      {
+        "id": "calendar",
+        "track": "roleB",
+        "label": "A possible seasonal commute or stay away",
+        "summary": "The full period and cost of travel or housing can matter more than a slightly higher rate.",
+        "interviewQuestions": [
+          "Which dates, housing charges and travel arrangements will the offer specify?"
+        ]
+      },
+      {
+        "id": "paperwork",
+        "track": "roleA",
+        "label": "Responsibility for documenting each run",
+        "summary": "The ability to explain a record matters alongside the ability to make the product.",
+        "interviewQuestions": [
+          "How much time is set aside for completing and handing off a batch record?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What work would I be responsible for after the first training period?",
+      "What paid hours are promised, and who verifies readiness for the next assignment?"
+    ],
+    "crossTrackNote": "A skill can be practiced while a shift or work environment is a separate choice.",
+    "offlinePrintHint": "Take one skill question and one work-conditions question to an interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper trial: batch index or portion evidence?",
+    "summary": "Choose one track. Spend five minutes writing a brief status note. This is paper only. Public references explain record fields, and all facts needed to answer are below.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public documentation context: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "GS1 case-label example",
+        "href": "https://www.gs1us.org/upcs-barcodes-prefixes/gs1-128",
+        "note": "Illustrates separate product and lot fields."
+      },
+      {
+        "label": "GovInfo plant record rules",
+        "href": "https://www.govinfo.gov/content/pkg/CFR-2026-title9-vol2/xhtml/CFR-2026-title9-vol2-chapIII-subchapE.html",
+        "note": "The record and reviewer are separate responsibilities in the rule. The case uses its own paper roles."
+      }
+    ],
+    "factSummaryHeading": "Simulated Tuesday records: ",
+    "factSummary": "Tuesday, 13:45 local. Include every listed row for your track. The following approval assignments are part of the simulation.\n\nA. Batch index BX6, revision 4. Count rows with the current ingredient lot reference and a dated approval note. V21 and V23 meet both conditions. V22 cites an older lot reference and has a dated note. V24 cites the current lot but its note is undated. Batch quality reviewer Priya approves the index summary. Assigned batch clerk Leo records it after approval. Disposition of the batch is unknown.\n\nB. Portion evidence register PC8, revision 2. Count rows with specification revision 2 and a recorded portion-check result. P31, P33 and P35 meet both conditions. P32 has a result against revision 1. P34 cites revision 2 but has no recorded result. Line quality lead Avery approves the evidence summary. Assigned case clerk Dani records it after approval. Case acceptance remains unknown.",
+    "taskA": {
+      "title": "A. Write the batch review note",
+      "instruction": "Give the snapshot, index and revision, count and total. Explain each exclusion. Name the only approval you request, the assigned recorder, and the open question."
+    },
+    "taskB": {
+      "title": "B. Write the portion evidence note",
+      "instruction": "Give the snapshot, register and revision, count and total. Explain the two excluded entries. Name the approval you request, the assigned recorder and the unknown decision."
+    },
+    "rubricTitle": "Check your work before reading the samples",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Pass with both shared checks and both checks for the chosen track.",
+    "rubricItems": [
+      "Both: Give the time, record, revision and count over all listed entries.",
+      "Both: Name the approver and distinct recorder, and preserve the unknown decision.",
+      "Track A: Identify the dated current-lot entries and explain both exclusions.",
+      "Track A: Request approval only of the batch index summary.",
+      "Track B: Identify the current-specification entries with results and explain both exclusions.",
+      "Track B: Request approval only of the portion evidence summary."
+    ],
+    "sampleAnswerALabel": "Sample batch review note: ",
+    "sampleAnswerA": "At 13:45 local time Tuesday, BX6 revision 4 has two of four qualifying batch entries. V21 and V23 cite the current ingredient lot and have dated notes. V22 is excluded for the older lot reference. V24 is excluded for the missing date on its approval note, even with the right lot. I would ask Priya, the batch quality reviewer, to approve only that summary. Leo is the clerk assigned to record the approved note. The batch itself has no known disposition.",
+    "sampleAnswerBLabel": "Sample portion evidence note: ",
+    "sampleAnswerB": "At 13:45 local time Tuesday, PC8 revision 2 has three of five qualifying portion entries. P31, P33 and P35 have results against the current specification. P32 has a result against revision 1, and P34 cites revision 2 without a result. Request that line quality lead Avery approve only the evidence summary. Assigned case clerk Dani records the approved summary. Acceptance of the case remains unknown."
+  },
+  "tools": {
+    "title": "Choose your next career check",
+    "summary": "Use the option that fits the decision you are trying to make now.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "Explore",
+        "tone": "roleA",
+        "title": "Explore what kind of work interests you",
+        "description": "Use the Holland test to compare your interest in practical work and orderly records.",
+        "purposeHint": "Start here if these are only two of several possible directions.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "work-style",
+        "badge": "Work setting",
+        "meta": "Compare choices",
+        "tone": "roleB",
+        "title": "Consider your work style and conditions",
+        "description": "Compare repetitive tasks, written handoffs and the conditions that keep you engaged.",
+        "purposeHint": "Use this when a work environment matters as much as the occupation.",
+        "ctaLabel": "Open the career work-style test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "New pair",
+        "meta": "Search another direction",
+        "tone": "neutral",
+        "title": "Compare a related role",
+        "description": "Bring up a comparison with another processing, production or quality-oriented occupation.",
+        "purposeHint": "Use this if you already know what else belongs on your shortlist.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Action",
+        "meta": "Interview notes",
+        "tone": "accent",
+        "title": "Keep a record of offer questions",
+        "description": "Write your unresolved questions about station assignment, training, pay and housing.",
+        "purposeHint": "Use this before comparing postings or talking to an employer.",
+        "ctaLabel": "Open the career worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the full career profiles",
+    "profileLinks": [
+      {
+        "label": "Food Batchmakers",
+        "href": "/en/career/jobs/food-batchmakers"
+      },
+      {
+        "label": "Meat, Poultry, and Fish Cutters and Trimmers",
+        "href": "/en/career/jobs/meat-poultry-and-fish-cutters-and-trimmers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What makes a food batchmaker different from a cutter or trimmer?",
+      "answer": "A batchmaker is accountable for producing and documenting a batch. A production cutter or trimmer prepares portions to a specification, sometimes alongside weighing or packaging duties. A batch sheet is organized around a run. A cutter’s record follows the relevant lot, portion or case. The employer’s duties section shows which output the worker is expected to own."
+    },
+    {
+      "id": "entry",
+      "question": "Do I need experience with food processing before applying?",
+      "answer": "Some employers consider entry-level applicants, while other vacancies specify previous plant experience. The Wisconsin batch job asks for a year in food manufacturing. The Minnesota meat cutter calls for prior meat processing experience. The same employer treats that experience as a preference for its trimmer job. Separate the employer’s screen from required assigned-duty training after hire."
+    },
+    {
+      "id": "pay",
+      "question": "What should I check besides the hourly rate?",
+      "answer": "Check guaranteed paid hours, shift or weekend premiums and any written progression to a different grade. In batch work, ask whether handling an additional product assignment changes the rate. For trimmers, check whether cross-training or documented readiness for more assignments can affect progression. Screen out a repetitive packing-only job if you want to learn portion or batch responsibility. A $1.75 hourly premium for six eligible hours over 40 weeks is $420 before tax. Subtract extra travel or lodging and compare the same number of weeks and paid training hours."
+    },
+    {
+      "id": "conditions",
+      "question": "Is cutting and trimming harder on the body?",
+      "answer": "Cutting and trimming can be the bigger physical challenge if repeated hand work or cold conditions are a concern. Poultry-sector OSHA material describes both repetition and cold exposure, while employer conditions differ by assignment. Batchmaking can involve prolonged standing and work around a scheduled plant run. Look for what changes across the shift rather than treating either whole occupation as light work."
+    },
+    {
+      "id": "regulation",
+      "question": "Does trimming give me authority to inspect or clear a product?",
+      "answer": "A worker can report and document a problem within an assignment. Official inspection and designated establishment decisions belong to their respective roles. USDA inspection rules address covered meat and poultry and also include certain fish, such as catfish. Other covered seafood processors come under FDA seafood requirements. In an interview, ask who reviews a concern and which record you would be expected to make."
+    },
+    {
+      "id": "automation",
+      "question": "What can record software automate in 2026?",
+      "answer": "Version tools can show that a value changed and help a reviewer find earlier evidence. Microsoft’s Show Changes feature in supported co-authoring versions of Excel can display the former value, the edit, who made it and when. Changes from unsupported versions or some code edits may not appear as expected. A person still has to match the document to the lot, assess the report and obtain the appropriate review. A change trail does not verify the product."
+    },
+    {
+      "id": "season",
+      "question": "How should I compare a seasonal seafood job with a local food-plant offer?",
+      "answer": "Separate the possible seasonal earnings from the hours the contract actually promises. Alaska’s seafood employment guide tells workers to verify room, board and transport terms as well as pay and hours. A local plant offer can have lower housing costs while still requiring regular commuting and early start times. Make a separate calendar for each option and use the written costs in your cash comparison."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "U.S. occupations and named employment examples",
+      "links": [
+        {
+          "label": "O*NET Food Batchmakers",
+          "href": "https://www.onetonline.org/link/details/51-3092.00"
+        },
+        {
+          "label": "O*NET meat, poultry and fish cutters and trimmers",
+          "href": "https://www.onetonline.org/link/summary/51-3022.00"
+        },
+        {
+          "label": "Wisconsin Ventura Foods mixer employer example",
+          "href": "https://jobs.venturafoods.com/job/Waukesha-Mixer-WI-53186/1451614100/"
+        },
+        {
+          "label": "Illinois confectionery job order",
+          "href": "https://seasonaljobs.dol.gov/api/job-order/H-400-26303-334022#page=1"
+        },
+        {
+          "label": "Callahan Meats careers and role listings",
+          "href": "https://callahanmeats.com/careers"
+        },
+        {
+          "label": "Callahan Meats cutter job description",
+          "href": "https://callahanmeats.com/images/jobdescription/job_63.pdf"
+        },
+        {
+          "label": "Callahan Meats trimmer job description",
+          "href": "https://callahanmeats.com/images/jobdescription/job_66.pdf"
+        },
+        {
+          "label": "Alaska seafood employment guide",
+          "href": "https://jobs.alaska.gov/seafood/prepare-processor.html"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 national OEWS wages",
+      "links": [
+        {
+          "label": "Food batchmaker wage percentiles",
+          "href": "https://www.onetonline.org/link/localwages/51-3092.00"
+        },
+        {
+          "label": "Meat, poultry and fish cutter/trimmer wage percentiles",
+          "href": "https://www.onetonline.org/link/localwages/51-3022.00"
+        },
+        {
+          "label": "BLS employee wage scope",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "Training, qualification and responsibility",
+      "links": [
+        {
+          "label": "FDA food manufacturing rule scope",
+          "href": "https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-preventive-controls-human-food"
+        },
+        {
+          "label": "FDA qualifications for assigned work",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol2/pdf/CFR-2025-title21-vol2-sec117-4.pdf#page=1"
+        },
+        {
+          "label": "Federal meat inspection authority",
+          "href": "https://www.govinfo.gov/content/pkg/USCODE-2024-title21/html/USCODE-2024-title21-chap12-subchapI-sec605.htm"
+        },
+        {
+          "label": "FSIS records and plan qualifications",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2026-title9-vol2/xhtml/CFR-2026-title9-vol2-chapIII-subchapE.html"
+        },
+        {
+          "label": "FDA seafood HACCP guidance",
+          "href": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-industry-seafood-haccp-and-fda-food-safety-modernization-act"
+        },
+        {
+          "label": "FSIS Siluriformes scope",
+          "href": "https://fsistraining.fsis.usda.gov/pluginfile.php/35933/mod_folder/content/0/Export%20Certification%20Job%20Aid.pdf#page=1"
+        },
+        {
+          "label": "OSHA worker rights",
+          "href": "https://www.osha.gov/workers/"
+        },
+        {
+          "label": "OSHA poultry work conditions",
+          "href": "https://www.osha.gov/etools/poultry-processing/plant-wide-hazards/ergonomics"
+        }
+      ]
+    },
+    {
+      "id": "references",
+      "title": "Public records and software documentation",
+      "links": [
+        {
+          "label": "GS1 case label example",
+          "href": "https://www.gs1us.org/upcs-barcodes-prefixes/gs1-128"
+        },
+        {
+          "label": "Microsoft Excel Show Changes",
+          "href": "https://support.microsoft.com/en-us/excel/show-changes-that-were-made-in-a-workbook"
+        },
+        {
+          "label": "Microsoft change history limits",
+          "href": "https://support.microsoft.com/en-us/excel/get-help-with-show-changes-in-excel"
+        }
+      ]
+    }
+  ]
+}

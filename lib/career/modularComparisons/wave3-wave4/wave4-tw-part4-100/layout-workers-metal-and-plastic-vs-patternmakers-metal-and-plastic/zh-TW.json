@@ -1,0 +1,625 @@
+{
+  "pairId": "layout-workers-metal-and-plastic-vs-patternmakers-metal-and-plastic",
+  "locale": "zh-TW",
+  "title": "金屬與塑膠工件劃線工 vs 金屬與塑膠模樣製作工：你想交工件線位，還是能反覆用的鑄造模樣？",
+  "shortTitle": "工件劃線工 vs 鑄造模樣製作工",
+  "description": "以臺灣金工工廠為例，對照工件劃線的工作圖、基準線與孔位標記，和鑄造模樣製作的模型圖、砂心盒及配合查核。比較日常交件、技能與受僱薪資口徑。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "零件工作圖更新了。劃線工先把這批毛胚的件號、基準線和孔位標記對到新圖，交下一站能辨識的工件。鑄造模樣製作工交一組可供後續造模的立體模樣，有內部形狀要對照時再核砂心盒和模型圖。想每天把圖面轉成可交班的線位，先看工件劃線。想持續跟一個立體模樣配合、複核到改版，先看模樣製作。本文的人力與薪資證據以臺灣金工例為主。",
+    "roleA": {
+      "badgeTitle": "金屬與塑膠工件劃線工",
+      "riasecLabel": "何倫 RCA",
+      "aliases": "金工劃線、工件放樣",
+      "keywords": "工作圖、毛胚料號、基準線、孔位標記"
+    },
+    "roleB": {
+      "badgeTitle": "金屬與塑膠模樣製作工",
+      "riasecLabel": "何倫 RCA",
+      "aliases": "鑄造模樣工、樣模製作",
+      "keywords": "模型圖、鑄造模樣、砂心盒、分模線"
+    },
+    "interviewBoundaryTitle": "面談先拿到兩種工作成果",
+    "interviewBoundaryQuestions": [
+      "工件改版時，誰認定可用的工作圖，走到下一站時以什麼核回版次？",
+      "有砂心盒的模樣組會連哪些模型圖及零件紀錄交給下游？",
+      "職缺兼做塑膠工件、模具或翻製時，哪些任務和受指派責任實際落在這個職位？"
+    ],
+    "riasecBoundaryNote": "兩個何倫 RCA 都會碰到現物、細節和紀錄。劃線要把一批批工件交班，鑄造模樣要反覆核對立體配合及改版結果。可從這兩種日常工作問出自己的偏好。"
+  },
+  "topology": {
+    "title": "一張圖改版，兩種交件要分開",
+    "summary": "毛胚去加工站，模樣給造模端。圖號、版本與未決事項可共用欄位，兩職下游要拿到的實物不同。",
+    "ariaLabel": "工件劃線工與鑄造模樣製作工的工作交接圖",
+    "leftZoneTitle": "工件劃線工",
+    "leftSteps": [
+      {
+        "title": "認圖面和毛胚",
+        "detail": "把工作圖號、毛胚料號及實際件號對起來。圖號有兩版就先找版本管制來源，讓下游知道哪一份仍待確認。"
+      },
+      {
+        "title": "把基準與標記交清楚",
+        "detail": "以基準線與孔位標記說明工件方向及需核位置，讓加工站依相同圖面找得到標記。"
+      },
+      {
+        "title": "把待查記回同一件",
+        "detail": "在工件識別及紀錄上留線位落差，資料交當班組長。後續版本回覆回到原件號確認。"
+      }
+    ],
+    "centerZoneTitle": "改版的意義要落在工件或模樣編號",
+    "upperBridge": {
+      "title": "劃線工交可辨識的工件",
+      "line1": "毛胚件號、方向與工作圖版本一起交接。",
+      "line2": "有差異的工件另列標記和回查窗口。"
+    },
+    "lowerBridge": {
+      "title": "模樣工交立體形狀與版本",
+      "line1": "模型圖、鑄造模樣及需要的砂心盒使用相連的辨識。",
+      "line2": "向造模端交配合檢視與仍待工程確認的部分。"
+    },
+    "rightZoneTitle": "鑄造模樣製作工",
+    "rightSteps": [
+      {
+        "title": "核對鑄件圖和模型圖",
+        "detail": "先辨產品件號，再辨本工位採用的模型圖，將鑄造模樣和需併送的砂心盒納入同一交件清單。"
+      },
+      {
+        "title": "確認分模線和配合證據",
+        "detail": "用模型圖核相接處、分模線與零件版次。需要複查的配合面，用模樣號與照片留位置，避免拿錯上次版本。"
+      },
+      {
+        "title": "保留整組模樣的改版紀錄",
+        "detail": "將修改前後哪個部位、尺寸紀錄和待處置事項交領班，後續可追到檢核及工程端回覆。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "看工件是在等加工，還是樣模在等採用",
+    "summary": "工具可能相似。比較交件用途、負擔和職務界線，才看得出兩份工作。",
+    "roleAColumn": "工件劃線工",
+    "roleBColumn": "鑄造模樣製作工",
+    "expandButtonLabel": "展開其餘三項",
+    "collapseButtonLabel": "收合其餘三項",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "每天交什麼",
+        "roleA": "交帶毛胚料號、工作圖版次和基準標記的工件，下一站能指出要跟哪套圖與位置。",
+        "roleB": "交模樣體、需要的砂心盒或合模板與模型圖，讓下游能識別成套零件及待複查的配合區。",
+        "defaultVisible": true
+      },
+      {
+        "id": "judgment",
+        "dimension": "先查的問題",
+        "roleA": "一批件上有兩種孔位標記時，先判斷物件身分、工作圖版本及被標的位置。若有疑點，按原件號回報。",
+        "roleB": "模樣分塊或配合變更時，先查用的模型圖和同批模樣。分模線、原樣模和新回覆能逐件對照。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tool",
+        "dimension": "一線工具與材料",
+        "roleA": "工作圖、尺具、劃線針、基準線及標籤用於標記與自檢，圖面衝突先留在圖版與件號欄。",
+        "roleB": "模型圖、模樣、砂心盒及量具用於對照配合和模樣識別。以位置和零件版本說明需要複核的地方。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工況與勸退代價",
+        "roleA": "反覆站姿看多件線位，哪怕少一個件號也可能拖慢整批交班。眼睛容易疲勞或不想承擔整批回追，要先問工作輪換。",
+        "roleB": "配合問題可能得跨班等工程回覆，再複看樣模。工作區可能有較重的模型零件或粉塵，問搬運和區域安排由誰負責。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "自檢和正式改版",
+        "roleA": "可核毛胚、線位與圖。遇基準衝突把原圖與現況交具名窗口。工程變更、正式核准及後續機具作業另依分工。",
+        "roleB": "可查模型圖、分模線及合模配合的記錄。產品或模型圖異動交工程端，造模開始與否按廠內的正式確認。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "可能的工作地點",
+        "roleA": "可找金屬製品或機械加工廠的前段工位。結構鋼板放樣與一般金屬原料劃線的工件、工場和班別要另問。",
+        "roleB": "可找鑄造配套的模樣工位、樣模製作與修整部門。面談時先查做母樣、砂心盒或聚焦量產模具的零部件。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "新人如何進階",
+        "roleA": "從識圖、尺寸核對和件號管理開始，能將一批改版件整理成可交給下一手，再談複雜件與帶班。",
+        "roleB": "從模型圖判讀和辨識各零部件入手。能將試配與待改點完整交回，才容易談負責整組模樣或修模記錄。",
+        "defaultVisible": false
+      },
+      {
+        "id": "rework",
+        "dimension": "返工責任要找什麼",
+        "roleA": "查原料及工作圖何時換版、哪個人接收、標記是否連到同一件。能留下舊新來源，下一班才知道從哪筆查起。",
+        "roleB": "找是分模線、模樣零件版本、模型圖或首件量測紀錄出了落差。給出模樣編號比只留一句配合不好更能重查。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "同一圖號的舊版到了下一個工位",
+    "summary": "工件已完成標記，另一張模樣交接卡也在等送出。班務發現兩份工作引用的部件資料日期不同，應先回查手上的圖版。",
+    "triggerLabel": "交接訊號：",
+    "triggerBody": "現物件號可讀，缺的是最新工作圖回覆和相符的模型圖。兩個工位按交件物各記一筆。",
+    "triggerCaveat": "以下為紙面分工示例。有立即發生危險之虞時，依職安規定停止作業、退避及通報。",
+    "rows": [
+      {
+        "stage": "查已標工件",
+        "roleLabel": "工件劃線工",
+        "tone": "roleA",
+        "verifiedFacts": "把看得到的件號與基準線記錄保留，對回目前的工作圖副本。",
+        "openGaps": "舊版來源及適用工件仍待查。",
+        "actionAndApproval": "劃線工留件號及圖號，領班收件並追工程回覆。"
+      },
+      {
+        "stage": "查模樣套組",
+        "roleLabel": "鑄造模樣製作工",
+        "tone": "roleB",
+        "verifiedFacts": "找到模型圖、模樣識別和砂心盒紀錄。",
+        "openGaps": "需查哪個版次適用到特定配合處。",
+        "actionAndApproval": "模樣製作工交原圖和零件時點，與品管核對已有證據。"
+      },
+      {
+        "stage": "傳遞具名決定",
+        "roleLabel": "工件劃線工",
+        "tone": "roleA",
+        "verifiedFacts": "兩項差異的位置及原記錄可回查。",
+        "openGaps": "正式改版及可否轉給下游仍須具名答覆。",
+        "actionAndApproval": "各工位收工程端書面回覆，再按件號或模樣號通知接手者。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "接手的人須取得哪些資料",
+    "recoveryAcceptanceCriteria": "工件、模樣各以原編號查到最新圖、舊版註記、核對者與接班人。尚無書面決定的部分保留原狀態，涉及版本的放行按廠內權責辦。",
+    "defenseLayerNote": "紙面核對、工位交班、品管檢驗和工程改版是不同責任。回查派工紀錄才能確定當班誰負責。"
+  },
+  "payAndCerts": {
+    "title": "兩個職位共用一組寬職類，聘書要分開計",
+    "summary": "調查能看到臺灣工具製造的受僱背景。實際收入仍看工時、班別、回修和正式分工。",
+    "salaryHeading": "受僱薪資和書面聘用條件",
+    "salaryBody": "勞動部表 3 的工具製造人員廣組含模具工及鉗工，共 28,216 人、37,159 元、48.5 萬元。表 5 製造業總計同廣組為 27,949 人、37,108 元、48.4 萬元，金屬製品製造業同組為 17,687 人、35,453 元、44.4 萬元。人數是 114 年 7 月底全時受僱，經常性平均薪資是同月的新臺幣元，113 年全年平均薪資所得以新臺幣萬元計。兩職的金工例只共用這個鄰近寬組，沒有兩套各職數字。產業分欄不可拿來算職缺待遇差或代表塑膠工件。\n\n工件劃線若按月或日工作，查固定給付、輪班、領料等待及改版返工是否列工時。模樣製作再查試配、回查首件和修模回場的支付方式，班組獎金或接件費是否包含加班另列。把承攬整組模樣的材料和外包費從報價拆出，別同個人受僱薪資一起計算。\n\n對齊同城、同職級、同聘期和同總工時。先把兩份保證給付扣掉個人自付交通、住宿或工具成本，按含待工、延時與回場的總工時求出平均淨額。不保證的津貼、輪班和交件獎金另列發放條件。拿到的只有計件方式時，另核保證工日與工量假設。",
+    "certs": [
+      {
+        "name": "冷作技能檢定的劃線與放樣",
+        "officialScope": "冷作技術士規範含工作圖、量測、劃線及放樣。甲級列實際尺寸與基準線。",
+        "workplaceBoundary": "這是金屬結構與機件的較廣技能範圍，與獨立劃線聘用、設備作業或塑膠工件案場要求分開。",
+        "verificationTips": "請雇主說明是核職務技能、訓練指派，還是另有設備工作要查資格。",
+        "officialLinks": [
+          {
+            "label": "勞動部冷作技檢",
+            "href": "https://ws.wda.gov.tw/Download.ashx?n=MDE1MDDlhrfkvZzopo%2Fnr4QucGRm&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvMTAyMzkvOTkwNTQvMjAxOTA1MzAxNDAzNDgwLnBkZg%3D%3D#page=8"
+          }
+        ]
+      },
+      {
+        "name": "鑄造技能檢定的模型職能",
+        "officialScope": "鑄造乙級有鑄件圖、模型圖和模型材料，甲級包含模型與鑄模的設計和製作。",
+        "workplaceBoundary": "規範還涵蓋其他鑄造工序。聘書僅要求出具模樣或砂心盒時，依手上工項核雇主技能要求與作業指派。",
+        "verificationTips": "請把模樣、模具、砂模及下游負責人列成清單，確認檢定與自己的範圍是否相符。",
+        "officialLinks": [
+          {
+            "label": "勞動部鑄造技檢乙級",
+            "href": "https://ws.wda.gov.tw/Download.ashx?n=MDExMDDpkYTpgKAo54Sh6Kqq5piOKS5wZGY%3D&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvMTAyMzkvOTkwNjAvMjAxOTA1MzAxNDAxMTUwLnBkZg%3D%3D#page=4"
+          },
+          {
+            "label": "勞動部鑄造技檢甲級",
+            "href": "https://ws.wda.gov.tw/Download.ashx?n=MDExMDDpkYTpgKAo54Sh6Kqq5piOKS5wZGY%3D&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvMTAyMzkvOTkwNjAvMjAxOTA1MzAxNDAxMTUwLnBkZg%3D%3D#page=7"
+          }
+        ]
+      },
+      {
+        "name": "品管、工程異動和現場職責",
+        "officialScope": "職業分類與技檢說明工作內容和技能。工作圖改版、首件判定與移交按公司書面分工。",
+        "workplaceBoundary": "能做自檢及回報的角色不必然有權改圖、放行或另派人操作。需要處理立即危險時依職安規定辦理。",
+        "verificationTips": "問哪個角色會持工程變更單、誰審工件或樣模的自檢，安衛通報由誰接。",
+        "officialLinks": [
+          {
+            "label": "職類7222定義",
+            "href": "https://www.stat.gov.tw/StandardOccupationalClassificationContent.aspx?Level=4&PID=NzIyMg%3D%3D&RID=6&n=3145&sms=11196"
+          },
+          {
+            "label": "職業安全衛生法第18條",
+            "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=18"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談用書面條件逐項算",
+    "interviewChecklistQuestions": [
+      {
+        "label": "計薪工時",
+        "question": "遇料件未到、圖版改了或模樣尚欠複查，一班原排工時怎麼認？"
+      },
+      {
+        "label": "固定和浮動",
+        "question": "等待、延時、回場、輪班和分區津貼，分別列在聘書哪裡？"
+      },
+      {
+        "label": "負責更大工區",
+        "question": "能獨立交一批工件或一組模樣時，職級和薪資何時重新評核？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週紙面作品",
+    "title": "四週做一份圖面與實物交接包",
+    "summary": "用技檢中心公開的冷作、鑄造技能規範參考圖面、材料和工作證據。只畫紙面、編製表格及複核資料。",
+    "tracks": [
+      {
+        "id": "a",
+        "tone": "roleA",
+        "title": "工件劃線工",
+        "badge": "工作圖與批次識別",
+        "weeks": [
+          {
+            "weekLabel": "第1週",
+            "deliverable": "從冷作規範找識圖、量測與劃線職能，畫一張只表示件號和基準的示意工作圖。"
+          },
+          {
+            "weekLabel": "第2週",
+            "deliverable": "做批次和毛胚料號的兩欄對照，再在圖上另留孔位記錄與待查欄，測試能否把現物位置說清楚。"
+          },
+          {
+            "weekLabel": "第3週",
+            "deliverable": "自擬工作圖新舊版各一張，練習標圖版來源、應用批次和需取得書面回覆的事項。"
+          },
+          {
+            "weekLabel": "第4週",
+            "deliverable": "讓同伴只讀你的件號索引和待辦欄，請他查回一件工件所用的版次和應接的角色。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "tone": "roleB",
+        "title": "鑄造模樣製作工",
+        "badge": "模型圖與套組識別",
+        "weeks": [
+          {
+            "weekLabel": "第1週",
+            "deliverable": "讀鑄造技檢的模型圖馬上做一張模樣、砂心盒及零件識別索引，另註圖面關係。"
+          },
+          {
+            "weekLabel": "第2週",
+            "deliverable": "在紙上畫無設備操作的模型輪廓和分模線示意，寫出各面編號與核對點。"
+          },
+          {
+            "weekLabel": "第3週",
+            "deliverable": "模擬一張配合紀錄，從模樣號讀到舊新模型圖，將需工程端答覆的部位逐項列開。"
+          },
+          {
+            "weekLabel": "第4週",
+            "deliverable": "請同伴從交件目錄找到一份缺件或待確認的資料，再調整自己的模型圖及版次回覆欄。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "把自己想負責的任務和工廠條件分開勾選",
+    "summary": "請用一批工件或一個模樣問現職者，面談可直接核對交件與現場分工。",
+    "skillsHeading": "想在工作中練熟的事",
+    "skillsOptions": [
+      {
+        "id": "basis-a",
+        "track": "roleA",
+        "label": "在工作圖上找基準",
+        "summary": "願意查原工件方向、基準線和識別。碰到舊版紀錄時，會找到可信的圖檔或工單再交件。",
+        "interviewQuestions": [
+          "新手如何分辨現行工作圖與上一版留存的標記？"
+        ]
+      },
+      {
+        "id": "tag-a",
+        "track": "roleA",
+        "label": "逐件核孔位標記",
+        "summary": "能在一批件中將待查件挑出來，留下料號、位置與原圖。",
+        "interviewQuestions": [
+          "返查孔位或基準時，會由誰來核現物與圖說？"
+        ]
+      },
+      {
+        "id": "batch-a",
+        "track": "roleA",
+        "label": "交追得到的批次",
+        "summary": "把已核、待查、回覆和下一站分開寫，交班後能還原哪個班次留下紀錄。",
+        "interviewQuestions": [
+          "如果下游退回一件，能沿哪張表找到當時版本？"
+        ]
+      },
+      {
+        "id": "model-b",
+        "track": "roleB",
+        "label": "保持模型圖與模樣一致",
+        "summary": "能按版本找模型圖，並分清裸單一件、同組零件、砂心盒及相連區。",
+        "interviewQuestions": [
+          "有哪些模樣件要特別標版本和交付方向？"
+        ]
+      },
+      {
+        "id": "fit-b",
+        "track": "roleB",
+        "label": "把配合落差說出位置",
+        "summary": "能指出差異落在哪一面或哪個零件，保留舊新對照與接件人。",
+        "interviewQuestions": [
+          "能看一筆模樣配合差異怎麼記給品管嗎？"
+        ]
+      },
+      {
+        "id": "handoff-b",
+        "track": "roleB",
+        "label": "整合模樣修整紀錄",
+        "summary": "能回查上次取樣後哪個模樣還需複看，把一組零件的紀錄交出去。",
+        "interviewQuestions": [
+          "試配回來後會填哪張版次或修整資料表？"
+        ]
+      }
+    ],
+    "conditionsHeading": "先談能接受的班別與負擔",
+    "conditionsOptions": [
+      {
+        "id": "stance-a",
+        "track": "roleA",
+        "label": "久站逐件看圖與現物",
+        "summary": "同一工作台上要反覆看多件標記和料號，問是否排輪換與交班複核。",
+        "interviewQuestions": [
+          "班內的工件範圍、光線和換工作位如何安排？"
+        ]
+      },
+      {
+        "id": "wait-a",
+        "track": "roleA",
+        "label": "圖版改了還有工資保障嗎",
+        "summary": "若加工待料或要找工程師確認圖說，應由公司說明轉工位、等工與出勤安排。",
+        "interviewQuestions": [
+          "一批件停在待確認時，誰記你的待工時數？"
+        ]
+      },
+      {
+        "id": "shifts-a",
+        "track": "roleA",
+        "label": "能否接受不同組班方式",
+        "summary": "配合下游排班時可能移到不同工作區。先看夜間或支援安排及通勤影響。",
+        "interviewQuestions": [
+          "支援鄰站或交公差疑義的時間是否算出勤？"
+        ]
+      },
+      {
+        "id": "weight-b",
+        "track": "roleB",
+        "label": "立體件及搬運支援",
+        "summary": "樣模可能有不同體積和重量，要問分工、通報人及場內安全規範。",
+        "interviewQuestions": [
+          "整組模樣體量較大時，現場由誰安排轉運？"
+        ]
+      },
+      {
+        "id": "cycles-b",
+        "track": "roleB",
+        "label": "修改後要追多長時間",
+        "summary": "有些交件要等工程、造模或品管回覆。想避開回場反覆複核，可問同一組模樣由誰一路跟到收件。",
+        "interviewQuestions": [
+          "模樣回修由原製作工接續，還是另有班組與給付？"
+        ]
+      },
+      {
+        "id": "scope-b",
+        "track": "roleB",
+        "label": "工作的邊界和技術含量",
+        "summary": "有些職缺寫模具，實際可能只協助搬料或交件。看新人是否有機會核模型圖、試配證據及版本。",
+        "interviewQuestions": [
+          "這份工作會負責哪類樣模，有沒有固定帶到自主檢視的人？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "能否拿一筆已去識別的工件或模樣紀錄，說明誰交下一站？",
+      "發現新版圖面時，先核哪個編號和哪位權責人？"
+    ],
+    "crossTrackNote": "劃線能累積把圖面轉成現場標記的能力。轉做樣模則要追立體形狀和同組配合，及跨班回覆。從模樣轉到劃線時，要適應同時交接多件毛胚和反覆核版。",
+    "offlinePrintHint": "把工作中的交件、物件和聘用條件記在紙上，附上受訪者指出的文件及尚要回查的角色。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：替下一班留下工件與模樣版本",
+    "summary": "任選一軌，用五分鐘讀取紙面情境模擬卡，寫下證據、待查事項、審閱與案件交接。判讀只用卡上資料，無須操作設備。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照職責的公開原件：",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "離線紙面題卡：",
+    "factSummary": "4 月 22 日，試製間 H3。工件卡 R28 v3，09:20，六件毛胚。L1、L2、L3、L6 有工件標籤及現行工作圖 D8 的基準記錄。L4 缺孔位標記的自檢單，L5 只附舊圖 D7。加工班領班已審閱，瑞妤已受派回查。工程端轉站核可狀態未提供。\n\n同日試製間 H3，模樣卡 M39 v2，09:50，五個零件。P1、P4 的識別與現行模型圖 C5 相符。P2 缺砂心盒對照表，P3 只見舊模型圖 C4，P5 缺分模線的現況紀錄。模樣班領班已審閱，立珊已受派追件，工程端配合異動核可人待指派，正式品管結果未提供。",
+    "publicLinks": [
+      {
+        "label": "勞動部冷作劃線與放樣",
+        "href": "https://ws.wda.gov.tw/Download.ashx?n=MDE1MDDlhrfkvZzopo%2Fnr4QucGRm&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvMTAyMzkvOTkwNTQvMjAxOTA1MzAxNDAzNDgwLnBkZg%3D%3D#page=8"
+      },
+      {
+        "label": "勞動部鑄造模型與設計",
+        "href": "https://ws.wda.gov.tw/Download.ashx?n=MDExMDDpkYTpgKAo54Sh6Kqq5piOKS5wZGY%3D&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvMTAyMzkvOTkwNjAvMjAxOTA1MzAxNDAxMTUwLnBkZg%3D%3D#page=4"
+      }
+    ],
+    "taskA": {
+      "title": "A 軌：交工件差異簿",
+      "instruction": "算有可對應證據與待查的件數，寫版次差異、已審與受派人員、核可狀態及回填位置。"
+    },
+    "taskB": {
+      "title": "B 軌：交樣模套組記錄",
+      "instruction": "列現行模型圖能核的零件及數量，分開寫欠件、舊件、工程端核可和品管。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "任選一軌，交齊兩個共用項和該軌兩項。將原件與待追資料分列。",
+    "rubricItems": [
+      "共用：標記日期、地點、時間、卡號及版次，說明分母、單位及有據數量。",
+      "共用：寫審閱人與受派者現況，列未知或待指派事項與回填處。",
+      "A軌：按毛胚號列現行與待查，指出舊圖要如何回查。",
+      "A軌：轉站核可狀態如題卡所示，勿推成確定結論。",
+      "B軌：辨出有現行模型圖的零件和各待查原因。",
+      "B軌：保留工程端核可人的指派與正式品管的狀態。"
+    ],
+    "sampleAnswerALabel": "A 軌參考寫法：",
+    "sampleAnswerA": "4 月 22 日試製間 H3，09:20，R28 v3。L1、L2、L3、L6 有標籤與 D8 基準記錄，為 4/6 件。另 2/6 件待查，L4 缺孔位自檢單，L5 只有 D7，依現行 D8 回查。加工班領班已審，瑞妤已派回查，轉站核可未知。依件號回填 R28 憑據及待查欄。",
+    "sampleAnswerBLabel": "B 軌參考寫法：",
+    "sampleAnswerB": "4 月 22 日試製間 H3，09:50，M39 v2。P1、P4 的識別與 C5 相符，為 2/5 個。P2 缺砂心盒對照表、P3 只有舊 C4，須依現行 C5 回查、P5 缺分模線現況紀錄，待查 3/5 個。模樣班領班已審，立珊已派追件，工程端配合異動核可人待派，正式品管未知。回 M39 差異欄。"
+  },
+  "tools": {
+    "title": "先核想要的交件，再核聘用方式",
+    "summary": "興趣、工況、相鄰職務與面談，可各選一個入口。",
+    "cards": [
+      {
+        "id": "riasec",
+        "tone": "neutral",
+        "badge": "釐清興趣",
+        "meta": "何倫職業興趣測驗 60 題",
+        "title": "比較圖面核對與立體配合",
+        "description": "挑一項較想做的工作，問師傅做完會把原料、樣模和圖交給誰。",
+        "purposeHint": "用興趣結果準備一題有交件方向的問題。",
+        "ctaLabel": "查看興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "workstyle",
+        "tone": "accent",
+        "badge": "核對生活條件",
+        "meta": "職涯規劃與工作風格測驗 94 題",
+        "title": "看看能否配合批次和回修",
+        "description": "把跨班交接、久站、搬運分工和異地支援與自己的安排放在一起看。",
+        "purposeHint": "先找一項需雇主明寫的工況。",
+        "ctaLabel": "檢視工作方式",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "tone": "roleA",
+        "badge": "再比相鄰職缺",
+        "meta": "職業對比",
+        "title": "換一組相鄰工位比較",
+        "description": "如果兩者都做圖面而尚未決定，可比較品管、模具、製圖或加工職缺，核對下游交付物。",
+        "purposeHint": "以自己想負責的實物或文件挑下一組。",
+        "ctaLabel": "瀏覽其他職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "tone": "roleB",
+        "badge": "準備訪談",
+        "meta": "職涯興趣工作表",
+        "title": "把雇主答覆留成一頁",
+        "description": "記好保證給付、待工、版本權責及是否能獨立交一批件。",
+        "purposeHint": "面談後用同一張表對照其他工廠。",
+        "ctaLabel": "開啟工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩份職業檔案",
+    "profileLinks": [
+      {
+        "label": "金屬與塑膠工件劃線工",
+        "href": "/zh-TW/career/jobs/layout-workers-metal-and-plastic"
+      },
+      {
+        "label": "金屬與塑膠模樣製作工",
+        "href": "/zh-TW/career/jobs/patternmakers-metal-and-plastic"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "求職看到放樣、模具或模型，如何分出兩職？",
+      "answer": "先看一站做完要交到哪裡。工件劃線交已畫基準及標記的毛胚給加工端。鑄造模樣製作交作為後續造模依據的立體模樣或砂心盒。工作若主要交量產模具、一次性砂模，應照實際工項確認職責，不只看職缺名稱。"
+    },
+    {
+      "id": "pay",
+      "question": "薪資組成、升遷及同條件報價要核什麼？",
+      "answer": "劃線查固定薪及輪班延時、批次改版等待。模樣查固定薪、修整回工、交件獎金和試配等候。想升職可帶一份批次交接或模樣配合紀錄，問獨立工位和定級會看哪些文件。若長期只搬料、整理圖檔或清潔，先問哪天可以跟到基準核對或模樣交件。拿同城、同職級、同聘期、同總工時的書面條件，以保證給付扣個人固定成本換算每總工時淨額。"
+    },
+    {
+      "id": "cert",
+      "question": "冷作和鑄造檢定能替代各工位的任用要求嗎？",
+      "answer": "冷作可用來查臺灣金工識圖、量測及劃線。鑄造規範能定位模型圖、模型材料與鑄模技能。兩張證明的工作範圍比本頁職務廣，聘用、工位指派及相關安全訓練分開核對。"
+    },
+    {
+      "id": "version",
+      "question": "誰能決定圖版可以帶到下一站？",
+      "answer": "工班先查工件件號、圖面版本、自檢或品管記錄。拿不確定的版本當現行版，影響可能延伸到整批工件或模樣套組。要詢問指定的工程及品質角色，並保留書面回覆。"
+    },
+    {
+      "id": "switch",
+      "question": "從工件劃線轉鑄造模樣，要補什麼？",
+      "answer": "對照工作圖和尺具、保留改版來源的習慣可以沿用。要再練鑄件圖與模型圖的關聯、模樣和砂心盒的識別、分模與配合檢視如何交接。先問能否跟完一組模樣的版次紀錄。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 或數位工具能幫忙確認圖版嗎？",
+      "answer": "可以用對照表檢查件號是否掛到同一版工作圖，用照片索引整理模樣狀態及待補件資料。經公司同意的工具也可整理去識別交班文字。版本來源、實物標記、配合情形和工程核可仍要由具名角色確認。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "臺灣金工劃線、樣板及工具製造分類",
+      "links": [
+        {
+          "label": "主計總處7222定義",
+          "href": "https://www.stat.gov.tw/StandardOccupationalClassificationContent.aspx?Level=4&PID=NzIyMg%3D%3D&RID=6&n=3145&sms=11196"
+        },
+        {
+          "label": "主計總處判定歸類表",
+          "href": "https://www.stat.gov.tw/public/Attachment/8919114838A8SD8TAF.pdf#page=51"
+        },
+        {
+          "label": "勞動部職類說明7222",
+          "href": "https://statdb.mol.gov.tw/html/svy11/1135occ_memo.pdf#page=17"
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "title": "冷作與鑄造模型技能",
+      "links": [
+        {
+          "label": "冷作甲級劃線及放樣",
+          "href": "https://ws.wda.gov.tw/Download.ashx?n=MDE1MDDlhrfkvZzopo%2Fnr4QucGRm&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvMTAyMzkvOTkwNTQvMjAxOTA1MzAxNDAzNDgwLnBkZg%3D%3D#page=8"
+        },
+        {
+          "label": "鑄造乙級模型與設計",
+          "href": "https://ws.wda.gov.tw/Download.ashx?n=MDExMDDpkYTpgKAo54Sh6Kqq5piOKS5wZGY%3D&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvMTAyMzkvOTkwNjAvMjAxOTA1MzAxNDAxMTUwLnBkZg%3D%3D#page=4"
+        },
+        {
+          "label": "鑄造甲級職項",
+          "href": "https://ws.wda.gov.tw/Download.ashx?n=MDExMDDpkYTpgKAo54Sh6Kqq5piOKS5wZGY%3D&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvMTAyMzkvOTkwNjAvMjAxOTA1MzAxNDAxMTUwLnBkZg%3D%3D#page=7"
+        },
+        {
+          "label": "中彰投分署職業訓練",
+          "href": "https://tcnr.wda.gov.tw/cp.aspx?n=5C6BE71F26FE16BF&s=FBEC7130911AB035"
+        },
+        {
+          "label": "職業安全衛生法第18條",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=18"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "勞動部臺灣職類薪資",
+      "links": [
+        {
+          "label": "勞動部114年職類別薪資統計",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/post"
+        },
+        {
+          "label": "PSDN職類別薪資動態查詢",
+          "href": "https://pswst.mol.gov.tw/PSDN/"
+        }
+      ]
+    }
+  ]
+}

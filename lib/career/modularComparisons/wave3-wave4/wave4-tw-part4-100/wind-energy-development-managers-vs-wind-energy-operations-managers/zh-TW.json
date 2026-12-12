@@ -1,0 +1,632 @@
+{
+  "pairId": "wind-energy-development-managers-vs-wind-energy-operations-managers",
+  "locale": "zh-TW",
+  "title": "風能開發經理 vs 風能運營經理：風場要交許可承諾，還是接管維護？",
+  "description": "同一座臺灣離岸風場準備移交。比較開發經理的許可和承諾追蹤，以及運營經理的接管、電業設備檢驗維護及異常責任，再試做一份紙面交班。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "同一座離岸風場準備移交，風能開發經理把容量獲配、併聯審查意見、政府工作許可證與環評承諾交成有版次、有責任人的清冊。風能運營經理逐筆接回維護證據、未結缺陷、承諾後續及交接簽認，企業接管和送電各須查自己的核准紀錄。求職時，可以問這份工作要你推進哪個決策，或維持哪項長期交付。",
+    "roleA": {
+      "badgeTitle": "風能開發經理",
+      "riasecLabel": "何倫 ECI",
+      "aliases": "用離岸風電開發、開發專案經理或許可協調找真實文本。職務若只跑單一許可，要再問有沒有管理其他部門的依賴、預算或出資決策資料。",
+      "keywords": "場址容量分配、併聯審查意見、環評承諾、發電業工作許可證"
+    },
+    "roleB": {
+      "badgeTitle": "風能運營經理",
+      "riasecLabel": "何倫 ECR",
+      "aliases": "搜尋職缺可用風場營運經理、運維經理或 O&M Manager。請區分岸上運維控制中心、港口基地以及須赴案場的時間，並查有無正式技術責任。",
+      "keywords": "交接清冊、運維控制中心 OCC、電業設備檢驗維護、缺陷追蹤"
+    },
+    "interviewBoundaryTitle": "請用一份最近的風場交接清冊回答",
+    "interviewBoundaryQuestions": [
+      "開發方負責把哪幾類許可和環評證據推到什麼狀態？哪一位代表申請，誰核可對外送件？",
+      "運維團隊接下哪些未結缺陷、定期檢驗或追蹤承諾？誰可接文書，哪個權責才可核接管或技術狀態？"
+    ],
+    "riasecBoundaryNote": "何倫前三碼為開發 ECI、運營 ECR。兩邊都會協調及核文件。想往開發走，可先看正式對外文件及決策節點；想往運維走，先問對固定週期和例外值勤的接受度。"
+  },
+  "topology": {
+    "title": "把同一批承諾和文件交到下一個責任人",
+    "summary": "場址、許可、工程及交接的紀錄可能同時在更新。兩支團隊將每項文件對回適用版本、有效狀態與簽認範圍，才能清楚交代哪件事仍待處理。",
+    "ariaLabel": "離岸風場開發文件、交接清冊及運維責任對照",
+    "leftZoneTitle": "場址開發與外部條件",
+    "centerZoneTitle": "商轉前的文書交界",
+    "rightZoneTitle": "接管清冊與運維責任",
+    "leftSteps": [
+      {
+        "title": "找申請條件與證據",
+        "detail": "依適用案別查看場址備查、環評審查和併聯審查意見，維護一份附時點、版次與責任人的追蹤表。"
+      },
+      {
+        "title": "準備出資及申辦檔案",
+        "detail": "把承諾和工程佐證放入決策簡報，記下未決事項及誰補件。適用的電業開工申請由發電業提出，工程簽證由相關專業技師辦理，主管機關核發。"
+      },
+      {
+        "title": "移交履約索引",
+        "detail": "從各版承諾辨認施工期間已交證據和運維期間尚待履行的事項，分出指定查件人和後續回報日期。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "盤清接到的文件",
+        "detail": "用接管清冊逐筆查已收檔案、版本及未結缺陷，保留承包商責任、指定查件人與簽認狀態。"
+      },
+      {
+        "title": "排運維與履約工作",
+        "detail": "把維護紀錄、環境承諾後續與海事服務協調納入排程。風場控制中心與港口基地的任務依雇主分工。"
+      },
+      {
+        "title": "讓責任可以回查",
+        "detail": "發電業在設備併網運轉後須定期檢驗維護，留日期、檢驗維護內容、標準與結果，至少保存到設備停用。經理可安排文件責任，技術判定依資格與授權。"
+      }
+    ],
+    "upperBridge": {
+      "title": "開發方交給運維",
+      "line1": "用版次交承諾與應辦日期。",
+      "line2": "缺出處或未核項留姓名及期限。"
+    },
+    "lowerBridge": {
+      "title": "運維方回填接件情形",
+      "line1": "逐筆回報收件、缺件及歧義。",
+      "line2": "另記誰有權確認接管與技術狀態。"
+    }
+  },
+  "matrix": {
+    "title": "七個差異看開發出資與風場運維",
+    "summary": "先看交付、工具、核決與長期代價。可再展開場域、排程及入行。",
+    "roleAColumn": "風能開發經理",
+    "roleBColumn": "風能運營經理",
+    "expandButtonLabel": "展開 3 列",
+    "collapseButtonLabel": "收起 3 列",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "當班交付",
+        "roleA": "交場址、環評與併聯等條件的進度和下一步，常用出資決策資料、主管機關回函與移交索引。可能同時處理更版文件與跨部門追件。",
+        "roleB": "交運維期的工作排程、設備檢驗維護紀錄和缺陷清冊。每項可追到哪個承包商或班組、缺哪份證據、下一個檢點由誰接。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "第一線工具",
+        "roleA": "用公文追蹤表、許可及環評承諾清冊、文件版本庫和專案排程。開會時把工程、財務、地方協調與申請資料連起來。",
+        "roleB": "用交接清冊、維護管理系統、缺陷及工單紀錄，和運維控制中心 OCC 對班務資料。經理能調度的不必然包括實機批准。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "核決範圍",
+        "roleA": "管理人可依內部授權彙整與追件。由電業申請人申辦發電業許可，由主管機關按適用程序核發。容量分配、出資與技術程序各有核決。",
+        "roleB": "企業接管、運維文件接受、設備技術判定各按指派。經理可掌握缺陷的責任與期限，正式電業主任技術員有任用規範。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "長期工作代價",
+        "roleA": "外部補件和決策時點可能推移，要重排相關交付與會議。若一直追日期卻接不到證據內容，就難知道一項變更如何牽動承諾、預算及移交。",
+        "roleB": "異常及海事安排可能打斷固定節奏。若只編週報而無法參與釐清缺陷、承包商責任或值勤升級，管理判斷不容易累積。",
+        "defaultVisible": true
+      },
+      {
+        "id": "setting",
+        "dimension": "場域與協作",
+        "roleA": "離岸開發案在辦公據點協調法規、商務、工程與利害關係人。陸域與離岸需要的書件有別，面試時查自己管哪一案型。",
+        "roleB": "岸上 OCC、港口運維基地及需要現場協作的班組職能不同。可直接問公司分工、出勤地點比例及夜間待命。",
+        "defaultVisible": false
+      },
+      {
+        "id": "schedule",
+        "dimension": "排程依據",
+        "roleA": "容量分配、申辦、工程進度及出資審查可有不同節點。職缺若跨數案，先問誰維護各案期限與簽認。",
+        "roleB": "已接管後要顧定期檢驗維護、承包商服務及環評後續。問延誤、待料或海事改期時，如何確認承諾和追蹤期限。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "入行與轉換",
+        "roleA": "可從有實際證據交付的開發專案或許可協調做起，向雇主核能否接風場承諾、跨部門排程或決策附件。",
+        "roleB": "可從運維排程、缺陷追蹤或維護協調做起；想升管理時，問班務、承包商、設備檢驗資料及合規回報何時納入。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "一筆環評承諾更版後，舊移交清冊仍在用",
+    "summary": "模擬商轉前文書交接。開發方把一份運維期的監測承諾列為待接，旁邊附的是前一版摘要。運維端接到一筆缺陷回報，但清冊沒有寫哪個承包商確認補件。",
+    "triggerLabel": "交接事件：",
+    "triggerBody": "準備會議的人收到有簽名的收件單，想把承諾和缺陷一起結案。兩筆都可以編入追蹤，但仍需要比對有效附件和責任人。",
+    "triggerCaveat": "此例只推進文書核對，正式接管、技術判定與對外許可各依權責。",
+    "rows": [
+      {
+        "stage": "回查環評承諾來源",
+        "roleLabel": "風能開發經理",
+        "tone": "roleA",
+        "verifiedFacts": "風場與承諾分類可以對回清冊。",
+        "openGaps": "缺最新承諾依據與指定查件人回覆。",
+        "actionAndApproval": "開發方彙整前後版本，交指定簽認人確認哪些條件可移交。"
+      },
+      {
+        "stage": "接回缺陷待辦",
+        "roleLabel": "風能運營經理",
+        "tone": "roleB",
+        "verifiedFacts": "運維方收件有日期及交接編號。",
+        "openGaps": "承包商尚未確認補件，缺陷未結。",
+        "actionAndApproval": "運維經理安排查件人追紀錄，將接管或技術判定送各自的授權者。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交接後誰負責、何時才能算結案",
+    "recoveryAcceptanceCriteria": "逐筆寫資料來自哪版、收到什麼、目前承擔人及回覆期限。把文件可移交、證據待補、缺陷待結與須正式批准的事項各留可查狀態。",
+    "defenseLayerNote": "開發方離場後，接手人仍要找到承諾出處和維護資料原版。遇到新版承諾或新的缺陷，清冊也保留變更與批准歷程。"
+  },
+  "payAndCerts": {
+    "title": "風場經理薪資要同看工作責任與書面給付",
+    "summary": "勞動部調查可提供經理職級和電力產業的參照。比較個人邀約時，還要核班表、責任及長期給付。",
+    "salaryHeading": "表 3 與表 6 能比到哪一層",
+    "salaryBody": "勞動部 114 年職類別薪資調查表 3 的「中階主管（經理）」廣類為新臺幣 98,774 元、162.5 萬元。前者指 114 年 7 月平均每人每月經常性薪資，後者指 113 年平均每人全年薪資所得，母群為臺灣調查所涵蓋行業的全時受僱者。這一廣類跨不同工作，無法單獨指向開發或運營經理。\n\n表 6 電力供應業「中階主管（經理）」的兩欄為 119,107 元與 200.4 萬元，含不同型態的發電及供電工作。「專案管理師」在同表電力供應業未公布。直接比較表 3 和表 6，不能得到臺灣風能開發經理與風能運營經理之間的薪差。公開表沒有兩個窄職的同城、同職等樣本，也不能把較早年度的全年所得與後一年某月薪資相減來估獎金。\n\n比較邀約先核固定月薪、書面年保底、合約期限，再問開發里程碑、運維待命、輪值和差旅怎麼計酬。開發側把出資與許可責任的級距問清；運維側問承包商、值勤、設備維護責任是否算職等。最後用同城同級的實際工時、出勤地點及自付費用折算，浮動績效獎金另列。",
+    "certs": [
+      {
+        "name": "發電業電業主任技術員",
+        "officialScope": "發電業依法須置一名專任主任技術員主持工程業務。按第 3 條，以供電容量十萬瓩以上為例，須具專科以上電機、機械、核子工程或電機相關科系學歷，或通過電機、機械、核子工程等相關類科高等考試、乙等特考或三等特考以上，並符合一種發電業或自用發電設備機電工作經歷：十萬瓩以上滿一年、二萬瓩以上未滿十萬瓩滿二年、五千瓩以上未滿二萬瓩滿五年。風力與太陽光電發電業另在學歷條件增列土木工程科系。其他容量級距查原表，適用的學歷、考試、技能證明與年資各有組合。任用依第 5 條造具名冊，報中央主管機關核准備案。",
+        "workplaceBoundary": "風能經理可安排人員、追出資、查運維證據或管理承包商。主任技術員有法定任用程序，任何技術放行或現場權限須再查依法定資格、程序和正式指派。",
+        "verificationTips": "請雇主說明職缺是否兼負正式任用職責、按哪個容量級距核資格，及接管或技術判定由誰負責。",
+        "officialLinks": [
+          {
+            "label": "電業主任技術員任用規則",
+            "href": "https://law.moea.gov.tw/LawContent.aspx?id=FL011040",
+            "note": "第 3 條依容量、學歷或證照與經歷核資格，第 5 條核任用備案。"
+          },
+          {
+            "label": "經濟部電業設備檢驗維護辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130083",
+            "note": "第 3、5、6 條查適用設備、核定與維護記錄。"
+          }
+        ]
+      },
+      {
+        "name": "GWO 產業訓練與風場指派",
+        "officialScope": "港務公司列離岸風電 GWO 訓練相關資訊。GWO 是風電產業訓練標準；實際涉及海上或高處等工作時，需另外核當地安衛要求、雇主、承包商與案場規定。",
+        "workplaceBoundary": "兩種經理職名都涵蓋多種岸上與現地分工，GWO 不構成臺灣通用經理執照。受訓證據與是否可承擔特定任務、可否登輪或工作，仍分別查正式權責。",
+        "verificationTips": "請雇主列明岸上與現地工作比例，核需要哪些訓練、由誰安排和何時更新，再核實際任務指派。",
+        "officialLinks": [
+          {
+            "label": "港務公司離岸風電及 GWO 訓練資訊",
+            "href": "https://www.twport.com.tw/business/Articles?a=123",
+            "note": "查產業訓練用途，實際任務另核單位及場案要求。"
+          },
+          {
+            "label": "沃旭運維職務與技術人員",
+            "href": "https://orsted.tw/zh/careers/areas-of-work/operations-and-technicians",
+            "note": "查經理、技術人員與相關岸上、海上職系。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談時把三個交接條件問清楚",
+    "interviewChecklistQuestions": [
+      {
+        "label": "開發定級",
+        "question": "能參與出資審查和承諾移交，與只追公文往返的職位如何分級？"
+      },
+      {
+        "label": "運維給付",
+        "question": "待命、例外出勤、港口通勤和出差整天如何認列？各有什麼書面給付？"
+      },
+      {
+        "label": "企業與技術核決",
+        "question": "文件移交、企業接管及技術判定的批准在哪份條文或責任表找到？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "選想承擔的風場交付，再看時間條件",
+    "summary": "可兩邊各勾。想練的文件能力和實際能接受的值勤、協調清楚分開。",
+    "skillsHeading": "想負責的交付",
+    "conditionsHeading": "面談要問的條件",
+    "skillsOptions": [
+      {
+        "id": "permit-tracker",
+        "track": "roleA",
+        "label": "追許可證據與案別",
+        "summary": "可逐筆從追蹤表回找到適用案型、現行書件和往來機關。",
+        "interviewQuestions": [
+          "開發經理有哪些對外與內部稿件需要正式簽認？"
+        ]
+      },
+      {
+        "id": "commitment-register",
+        "track": "roleA",
+        "label": "交環評承諾與責任人",
+        "summary": "能把施工階段和營運階段的承諾拆給各部門，留下出處和日期。",
+        "interviewQuestions": [
+          "我能跟哪一次設計變更、環評或履約移交？"
+        ]
+      },
+      {
+        "id": "handover-index",
+        "track": "roleB",
+        "label": "接回清冊及開放缺陷",
+        "summary": "對版次、設備文件及未結事項，安排負責班組和回覆期限。",
+        "interviewQuestions": [
+          "哪些缺陷可列待辦，哪些需要正式技術判定？"
+        ]
+      },
+      {
+        "id": "maintenance-report",
+        "track": "roleB",
+        "label": "整理可回查的運維紀錄",
+        "summary": "希望接電業設備檢驗維護和承包商履約，能說清紀錄缺件交給誰。",
+        "interviewQuestions": [
+          "經理要直接管理運維控制中心班務，還是協調港口與承包團隊？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "outside-review",
+        "track": "roleA",
+        "label": "接受外部審查改動",
+        "summary": "許可及工程證據不一定同步。會碰延期或補件，先問範圍、權限與時間。",
+        "interviewQuestions": [
+          "臨時補件或每週跨案會議佔多少工時？"
+        ]
+      },
+      {
+        "id": "multi-party",
+        "track": "roleA",
+        "label": "協調多個權益人",
+        "summary": "要整合工程、財務、環境、對外溝通，容易遇到承諾由不同部門承擔。",
+        "interviewQuestions": [
+          "問題跨部門時，哪位主管可決定優先順序？"
+        ]
+      },
+      {
+        "id": "roster",
+        "track": "roleB",
+        "label": "夜間待命與跨據點",
+        "summary": "依雇主分工可能有夜間待命、港口或現地任務，應問津貼及備援。",
+        "interviewQuestions": [
+          "夜間異常來電時，從誰接獲通報、何時升級及如何補休？"
+        ]
+      },
+      {
+        "id": "marine-weather",
+        "track": "roleB",
+        "label": "海事與承包商改期",
+        "summary": "受天候及承包商排程影響，同一項維護或見證可能要改日期。",
+        "interviewQuestions": [
+          "改期後如何確定工作責任，哪位先調整班表？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請看一筆最近交給另一部門的風場證據，簽認可以找誰？",
+      "新進人員能先接哪一個可查的承諾、缺陷或定期維護待辦？"
+    ],
+    "crossTrackNote": "若同時看兩邊職缺，可把每週工作日期畫成一表，分對外申辦、企業交接與接管後運維，各留近期交付、參與時數及核可人。",
+    "offlinePrintHint": "帶一份空白紀錄，留一個最想做的交付、可接受值勤及未解的權責。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘紙上核風場文件移交",
+    "summary": "任選一軌，約五分鐘。只按交件卡核資料、比例和權限。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公開資料：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "電業登記規則第 3 條",
+        "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0030012&flno=3",
+        "note": "第 3 條查不同申辦紀錄的名稱。"
+      },
+      {
+        "label": "標準檢驗局離岸風力發電運轉及維護技術指引",
+        "href": "https://www.bsmi.gov.tw/wSite/public/Attachment/f1676518133394.pdf#page=24",
+        "note": "第 24 頁參照運維文書欄。"
+      }
+    ],
+    "factSummaryHeading": "離線交班卡：",
+    "factSummary": "A 軌。09:10，開發承諾包 D6／V4，應核 C1 至 C5 五份。C1、C4 各有當版來源與責任人，C2 只有 V3，C3 缺來源，C5 無指定責任人。開發主管准受指派的許可協調員登錄當版來源與責任人都齊備的承諾，未批准對外送件。\nB 軌。14:30，運維交接簿 O9／R2，應核 H1 至 H4 四筆。H1、H3 有當版附件及缺陷負責人，H2 未登錄負責人，H4 只附 R1。運維主管准受指派的運維文管登錄當版資料齊備的兩筆。卡上沒有企業接管或送電核准紀錄。",
+    "taskA": {
+      "title": "交開發主管的承諾缺口單",
+      "instruction": "寫單號、版次及時間，列當版兩類齊備的編號及份數／應核份數，分列三種缺口。列核可人、可登錄者、範圍與未批准事項。"
+    },
+    "taskB": {
+      "title": "交運維主管的接管待辦單",
+      "instruction": "寫單號、版次及時間，列當版附件和負責人欄均齊的編號及筆數／應核筆數，分列兩種缺口。列核可人、可登錄者、範圍與未批准事項。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "兩項共用及所選軌的兩項都符合才通過。",
+    "rubricItems": [
+      "共用：保留單號、版次、時間及分母單位。",
+      "共用：寫出批准者、經指派者、已准範圍和未准事項。",
+      "A軌：列當版齊備編號和比例。",
+      "A軌：拆開舊版、缺來源和無指定責任人。",
+      "B軌：列當版齊備編號和比例。",
+      "B軌：分開負責人缺漏與舊版附件。"
+    ],
+    "sampleAnswerALabel": "開發文件樣答：",
+    "sampleAnswerA": "09:10 核 D6／V4。五份都要檢點，C1 與 C4 可找到現版出處和承擔人，可登錄的有 2／5 份。C2 只有 V3，要追新版；C3 等出處，C5 等指派。開發主管已同意由經指派的許可協調員把前兩份齊件記入，對外送件未准。請接班者按件留後續回覆狀態。 每份都沿承諾編號回查原件。",
+    "sampleAnswerBLabel": "運維交接樣答：",
+    "sampleAnswerB": "在 14:30 查 O9／R2，四筆中可對現版資料和缺陷承擔人的為 H1 及 H3，共 2／4 筆。另兩筆要分開追：H2 的負責人欄仍空白，H4 只存 R1 舊附件。運維主管只允經指派的運維文管記錄前兩筆，卡上未見企業接管或送電核准紀錄，兩者均未能確認。下一班按清冊編號逐筆追問。 下次補齊時另標來源及時點。"
+  },
+  "tools": {
+    "title": "判斷你想推進決策還是接風場運維",
+    "summary": "依目前缺的資料，選一個下一步。",
+    "cards": [
+      {
+        "id": "interest",
+        "tone": "neutral",
+        "badge": "探索方向",
+        "meta": "何倫興趣測驗 60 題",
+        "title": "找想做的風場任務",
+        "description": "比較想做許可協調、跨部門推進或設備維護交班。",
+        "purposeHint": "找出還有哪些職務有相近活動。",
+        "ctaLabel": "開始興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "style",
+        "tone": "accent",
+        "badge": "核工作方式",
+        "meta": "職業測試 94 題",
+        "title": "想一想兩端的工作節奏",
+        "description": "帶著外部補件、跨案會議或運維例外值勤來看自己的偏好。",
+        "purposeHint": "回到實際工作時間和可承擔的責任。",
+        "ctaLabel": "查看職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "tone": "roleA",
+        "badge": "換一對職務",
+        "meta": "職業對比",
+        "title": "比較附近的風電職務",
+        "description": "把環境協調、工程管理或維護排程和這兩職再對照。",
+        "purposeHint": "具體核一種主要交件與簽認權。",
+        "ctaLabel": "選兩個職業",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "tone": "roleB",
+        "badge": "準備面談",
+        "meta": "職業探索工作表",
+        "title": "帶許可與值勤問題去面談",
+        "description": "列職缺涉及的合作部門、自己的交件，以及進來後會跟誰學。",
+        "purposeHint": "面談後補早晚班和地點的書面條件。",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看完整職業檔案",
+    "profileLinks": [
+      {
+        "label": "風能開發經理",
+        "href": "/zh-TW/career/jobs/wind-energy-development-managers"
+      },
+      {
+        "label": "風能運營經理",
+        "href": "/zh-TW/career/jobs/wind-energy-operations-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "allocation",
+      "question": "有離岸風電容量獲配和併聯審查意見，就能開工或商轉嗎？",
+      "answer": "容量分配依場址和期別遴選，併聯審查意見出自併聯程序。發電業依電業登記規則申請籌設或擴建，施工前申請工作許可證；完工後申請竣工查驗，合格並取得發電業執照後才可營業。企業接管及送電各查適用的核准與證據。"
+    },
+    {
+      "id": "pay",
+      "question": "風能開發和運營經理的薪資、職等怎麼比？",
+      "answer": "先看固定月薪、年保底、加班、待命津貼和里程碑獎金如何給付。查雇主有沒有把出資決策、許可和承諾移交算入開發職等，或把缺陷、維護與承包商責任算入運維職等。若工作只有追日期或抄報表，問何時能負責完整許可或接一筆缺陷結案。用同城同級書面條件折算工時、出差及自付費用，浮動給付另列。"
+    },
+    {
+      "id": "onshore",
+      "question": "從陸域風電轉到離岸，許可資料能照用嗎？",
+      "answer": "閱讀電業登記規則第 3 條的不同書件分支。離岸案另涉及海域、漁業等書件，環評影響及後續承諾也要按場案讀；陸域相關經驗能輔助協調，適用條件仍需逐案查。"
+    },
+    {
+      "id": "credential",
+      "question": "有 GWO 訓練或經理職名，可以做電業主任技術員嗎？",
+      "answer": "GWO 是產業訓練。電業主任技術員任用要核容量級距、法定資格和主管機關核准備案。面談還要分辨企業是否正式指派某項責任，兩種經理職名本身都不能指認技術放行權。"
+    },
+    {
+      "id": "automation",
+      "question": "2026 年 AI 和文件平台能代替風場交接簽認嗎？",
+      "answer": "可輔助整理有權使用的文件目錄、標附檔版次和提示未填欄位。容量和許可狀態應對回正式文件，承諾及缺陷的權責需要由指定人確認，維護證據與技術判定仍查正式紀錄。"
+    },
+    {
+      "id": "environment",
+      "question": "開發方交完環評文件，運維還要追什麼？",
+      "answer": "依本案核仍要履行的承諾、監測和報告，讓每項可追到有效文件、負責人與期限。環境部環評公開書件和海保署風場監測資料可看個案；施工與運營的不同證據要按案別讀。"
+    },
+    {
+      "id": "occ",
+      "question": "運營經理一定整天在風機或控制中心嗎？",
+      "answer": "海龍的運維樣本列岸上運維控制中心及海事協作，其他公司可能再分港口基地與技術人員。先問值勤地點、需否出勤及負責承包商或設備的比例，例外值勤另核。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "固定職業與臺灣用人樣本",
+      "links": [
+        {
+          "label": "O*NET 風能開發經理",
+          "href": "https://www.onetonline.org/link/summary/11-9199.10",
+          "note": "Summary 與 Tasks 指出場址開發、文件與批准管理。"
+        },
+        {
+          "label": "O*NET 風能運營經理",
+          "href": "https://www.onetonline.org/link/details/11-9199.09",
+          "note": "Summary 與 Tasks 查風場營運、維護與人員管理。"
+        },
+        {
+          "label": "沃旭臺灣開發經理招募樣本",
+          "href": "https://orsted.tw/-/media/files/tw/project-developement-manager.ashx?hash=e1ac39b21cc744224fb920166dd26daf4610be62&la=en#page=1",
+          "note": "第 1 頁見臺灣離岸風場的專案責任及協作，屬職務樣本。"
+        },
+        {
+          "label": "海龍離岸風電運維職缺資料",
+          "href": "https://hailongoffshorewind.com/tw/careers",
+          "note": "查 Operations Manager 和岸上運維控制中心 OCC。"
+        },
+        {
+          "label": "沃旭運維職務與技術人員",
+          "href": "https://orsted.tw/zh/careers/areas-of-work/operations-and-technicians",
+          "note": "查經理、技術人員與相關岸上、海上職系。"
+        }
+      ]
+    },
+    {
+      "id": "development",
+      "title": "容量分配、併聯、電業登記和環評",
+      "links": [
+        {
+          "label": "經濟部離岸風電場址容量分配作業要點",
+          "href": "https://law.moea.gov.tw/LawContent.aspx?id=GL001196",
+          "note": "第 4、6、9、12 點涉及申請材料、審查及獲配。"
+        },
+        {
+          "label": "能源署區塊開發行政資料",
+          "href": "https://www.moeaea.gov.tw/ECW/populace/Law/Content.aspx?menu_id=26996",
+          "note": "可核各期文件與期程；第 3 期收件期限已過。"
+        },
+        {
+          "label": "電業登記規則第 3 條",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0030012&flno=3",
+          "note": "查申請人、書件、適用分支與不同核發階段。"
+        },
+        {
+          "label": "能源署電業申辦及參考文件",
+          "href": "https://www.moeaea.gov.tw/ecw/populace/content/Content.aspx?menu_id=588",
+          "note": "依需辦事項查最新版書件及備註。"
+        },
+        {
+          "label": "台電再生能源發電設備併聯作業須知",
+          "href": "https://hc1.taipower.com.tw/media/ouso3oyd/%E7%AC%AC%E4%B8%80%E5%9E%8B%E5%8F%8A%E7%AC%AC%E4%BA%8C%E5%9E%8B%E5%86%8D%E7%94%9F%E8%83%BD%E6%BA%90%E7%99%BC%E9%9B%BB%E8%A8%AD%E5%82%99%E4%BD%B5%EF%A6%97%E4%BD%9C%E6%A5%AD%E9%A0%88%E7%9F%A5.pdf?mediaDL=true#page=2",
+          "note": "第 2 頁查併聯審查的文書關係。"
+        },
+        {
+          "label": "環境部環評公開書件 1120363A",
+          "href": "https://eiadoc.moenv.gov.tw/public/documentDetail/1120363A",
+          "note": "公開環差個案，用來辨案別、承諾和更新。"
+        },
+        {
+          "label": "海保署離岸風電環境監測專區",
+          "href": "https://www.oca.gov.tw/ch/home.jsp?id=517&parentpath=0%2C295%2C505",
+          "note": "按風場找環境監測資料，不同場案各讀原件。"
+        },
+        {
+          "label": "沃旭公開風場環評文件",
+          "href": "https://orsted.tw/zh/renewable-energy-solutions/eia-documents",
+          "note": "查營運與施工的季報，以及按風場公開的附件。"
+        }
+      ]
+    },
+    {
+      "id": "operations",
+      "title": "設備維護、技術任用和訓練",
+      "links": [
+        {
+          "label": "經濟部電業設備檢驗維護辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0130083",
+          "note": "第 3、5、6 條查適用設備、核定與維護記錄。"
+        },
+        {
+          "label": "標準檢驗局離岸風力發電運轉及維護技術指引",
+          "href": "https://www.bsmi.gov.tw/wSite/public/Attachment/f1676518133394.pdf#page=24",
+          "note": "第 24 頁第 2.1 節查風場基本資訊及運維資料分類。"
+        },
+        {
+          "label": "電業主任技術員任用規則",
+          "href": "https://law.moea.gov.tw/LawContent.aspx?id=FL011040",
+          "note": "第 3 條依容量、學歷或證照與經歷核資格，第 5 條核任用備案。"
+        },
+        {
+          "label": "港務公司離岸風電及 GWO 訓練資訊",
+          "href": "https://www.twport.com.tw/business/Articles?a=123",
+          "note": "查產業訓練用途，實際任務另核單位及場案要求。"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "臺灣全時受僱薪資原表",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "查中階主管廣類及兩欄統計期間。"
+        },
+        {
+          "label": "勞動部職類別薪資調查表 6",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435006.ods",
+          "note": "查電力供應業中階主管與未公布欄。"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "四週紙面作品",
+    "title": "做好一份承諾移交包或運維接管冊",
+    "summary": "讀電業登記和公開環評的文件欄，並對標準檢驗局風場資料索引。每週可各拿出一頁說明自己能查什麼。連結打不開時，也能依該週欄位用紙筆整理。",
+    "tracks": [
+      {
+        "id": "development-notes",
+        "title": "開發條件與承諾移交",
+        "badge": "開發軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "按容量分配作業要點和電業登記規則各抽一種文件，列發布方、用途、適用案別、日期和版次。請另一人能按分類找到引文。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "從公開環差摘要找一則可追的個案承諾，記原段落、階段與應留的證據。讀者能將個案限制和一般申辦分開。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "做一頁出資會議資料索引，將有原件、缺證明和待決權限各註清楚。驗收時可指出每項依據與負責角色。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "合成移交包，給一份承諾、相關前置文件及兩個待辦各寫負責人、版次與回覆期限。任一附檔能從清冊找回。"
+          }
+        ]
+      },
+      {
+        "id": "operations-notes",
+        "title": "接管文書及維護責任",
+        "badge": "運營軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "用標檢局指引第 2.1 節建立風場資料目錄，只列文書種類、日期、目前版本和保管角色。由同伴找出一個缺欄。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "據檢驗維護辦法整理日期、查驗內容、標準及結果的空白欄位，旁註保存責任和期限依據。只做範本，不填設備資料。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "把一個環評後續和一筆缺陷分給不同資料責任人，留證據來源、回覆期限和關閉權。驗收時能重述每人負責什麼。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "出一張接管會議的待辦與簽認清單，逐筆標收件、未補件、可轉交及仍待審。請同伴循角色回查各批准狀態。"
+          }
+        ]
+      }
+    ]
+  }
+}

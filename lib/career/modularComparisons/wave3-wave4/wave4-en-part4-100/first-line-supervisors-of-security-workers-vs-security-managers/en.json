@@ -1,0 +1,603 @@
+{
+  "pairId": "first-line-supervisors-of-security-workers-vs-security-managers",
+  "locale": "en",
+  "title": "First-Line Security Supervisors vs. Security Managers: Run a Shift or Own the Program?",
+  "shortTitle": "First-Line Security Supervisors vs. Security Managers",
+  "description": "Compare security shift leadership and program management by deliverables, decision rights, U.S. wage scope, and two short paper exercises.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A staff member calls out while today's reports are still coming in. Someone has to organize the team in time for the next handoff, and someone has to decide whether recurring gaps justify a change in staffing funds. The first-line security supervisor directs the shift and turns daily work into assignments, coaching and an accurate handoff. The security manager is accountable for a program's resources, policies and performance across a longer period. Pick the supervisor track if you want a day defined by the people you lead and work you can follow through promptly. Pick the manager track if you want to defend decisions to finance, HR or procurement and stay accountable after they leave the meeting. Some smaller organizations combine these responsibilities. Ask which decisions you personally own and what scope still requires a signature elsewhere.",
+    "roleA": {
+      "badgeTitle": "First-Line Security Supervisors",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Security Shift Supervisor, Security Supervisor",
+      "keywords": "Shift roster, team coaching, daily report and handoff"
+    },
+    "roleB": {
+      "badgeTitle": "Security Managers",
+      "riasecLabel": "Holland ECI",
+      "aliases": "Corporate Security Manager, Regional Security Manager",
+      "keywords": "Operating budget, program performance review, contract coordination"
+    },
+    "interviewBoundaryTitle": "Two questions for the hiring manager",
+    "interviewBoundaryQuestions": [
+      "Which changes to the shift roster can I authorize, and where does the next lead find pending work?",
+      "What budget, performance or vendor decision do I personally own, and who approves spending that changes the program?"
+    ],
+    "riasecBoundaryNote": "Holland codes summarize interests in work activities. Assess skill, eligibility, fit and employer authority with separate evidence."
+  },
+  "topology": {
+    "title": "From a shift record to a resource decision",
+    "summary": "The work begins with a report that the next person can use. A shift supervisor plans and reviews staff work for a defined period. A manager compares periods and turns an evidence trend into a recommendation or delegated decision.",
+    "ariaLabel": "The daily shift lane and organization-wide program lane shown as three steps each",
+    "leftZoneTitle": "A · Own the shift",
+    "leftSteps": [
+      {
+        "title": "Review the roster",
+        "detail": "Clarify assignments, identify administrative follow-ups and preserve the record of changes. Separate an accepted assignment from an unanswered request."
+      },
+      {
+        "title": "Coach and verify",
+        "detail": "Review submitted notes for completeness. Give specific feedback and agree which open tasks the next person will inherit."
+      },
+      {
+        "title": "Send a usable handoff",
+        "detail": "Record the current shift summary and its outstanding issues. Confirm receipt or state that the next lead's reply remains open."
+      }
+    ],
+    "centerZoneTitle": "Shared basis for decisions",
+    "upperBridge": {
+      "title": "Shift-level record",
+      "line1": "Which reports are current and who owns the next task",
+      "line2": "Supports the next lead's immediate staffing and follow-up decisions."
+    },
+    "lowerBridge": {
+      "title": "Program-level record",
+      "line1": "Which administrative commitments recur across reporting periods",
+      "line2": "Supports a recommendation that names the budget or policy owner."
+    },
+    "rightZoneTitle": "B · Own the program",
+    "rightSteps": [
+      {
+        "title": "Establish comparable evidence",
+        "detail": "Confirm reporting periods and definitions, then verify that each input has the right owner and source."
+      },
+      {
+        "title": "Compare commitments with resources",
+        "detail": "Review the operating budget and service agreement. Identify the choice requiring approval and write down what the evidence can support."
+      },
+      {
+        "title": "Record and revisit the decision",
+        "detail": "Carry an authorized decision into the next performance review. Route spending, policy or contract changes to the function that holds the approval."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Which responsibilities land on your desk?",
+    "summary": "Start with deliverables, tools, decisions and work conditions. Three folded rows cover hiring destinations, preparation and workload cycles.",
+    "roleAColumn": "First-line security supervisor",
+    "roleBColumn": "Security manager",
+    "expandButtonLabel": "Show 3 more rows: hiring destinations, preparation and workload cycles",
+    "collapseButtonLabel": "Hide hiring destinations, preparation and workload cycles",
+    "hybridRoleNote": {
+      "prefix": "A senior job can combine both layers. The ",
+      "linkLabel": "City of Tulsa public safety and security manager class",
+      "href": "https://www.cityoftulsa.org/media/5815/1105.pdf#page=1",
+      "suffix": " combines security officer performance reviews and responsibility for the security operating budget. Check whether a role with both has support for routine shift administration."
+    },
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "What you deliver",
+        "roleA": "A usable shift roster, a checked incident log and staff coaching feedback allow the next lead to continue the team's work. Your credibility comes from what the staff member and the incoming lead can reproduce from the record, including which questions have a named owner.",
+        "roleB": "An operating budget, program performance review or service agreement recommendation lets leadership make a decision across a longer window. The manager owns how evidence is assembled and shared, with a record of spending assumptions, competing requests and the decision maker.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and working materials",
+        "roleA": "Work from the staff schedule, report queue and a current version of the shift handoff. A spreadsheet change record can help you see a recent correction. The handoff still depends on someone checking why the correction was requested and which version the colleague received.",
+        "roleB": "Use a budget worksheet, vendor deliverable register and meeting decision log. In supported Excel clients, Show Changes can identify who edited a cell, when and the earlier value. A reviewer still needs the written reason for a budget change and the approval record before treating an edit as an approved amount.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Who signs and who acts",
+        "roleA": "A first-line appointment may allow the supervisor to assign staff and approve a daily note. An out-of-scope resource or contract question goes to the delegated manager. The person keeping the official roster might be an assigned coordinator, even when the supervisor decides the daily issue.",
+        "roleB": "A manager can approve a program performance summary when delegated; hiring, procurement and large spending can need additional signatures. In a federal service contract, only a contracting officer within assigned authority may execute modifications on behalf of the Government. In other settings, read the employer's authority matrix.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Environment and deal-breakers",
+        "roleA": "The job can require alternating between staff concerns and public-facing service while maintaining a defensible handoff. Changing hours, standing or walking and tense conversations can come with the assignment. Verify who shares backup and whether your schedule is stable enough for family or study commitments.",
+        "roleB": "The work can bring competing department requests, long periods with finance or vendors and deadline pressure before reviews. If you dislike sustained meeting, writing and budget justification, this may be a poor match even when office work sounds easier. Ask what gets escalated after hours and who covers when you are away.",
+        "defaultVisible": true
+      },
+      {
+        "id": "hiring",
+        "dimension": "Hiring destinations",
+        "roleA": "Use state college and university classes to understand direct staff supervision and look at contract security services for another assignment model. Read the actual scope, because two supervisors at different sites can report to different leaders or handle different amounts of administration.",
+        "roleB": "Look at municipal public safety or workplace security functions and in-house corporate security teams. The Tulsa city classification shows budget and personnel responsibilities in one public employer. Corporate and regional security manager are reported titles in O*NET, and an individual listing may manage one organization or a regional program.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and next step",
+        "roleA": "O*NET's grouped preparation category identifies high school or equivalency as a common baseline. Eligibility for a given opening can depend more specifically on prior supervision, writing and documented staff development. Seek evidence you can review work through completion, beyond simply covering a shift.",
+        "roleB": "O*NET places Security Managers in its zone for considerable preparation. Tulsa's formal class provides a degree-plus-experience path and a high-school-plus-more-experience path. Use the actual competition requirements to decide whether education, budget experience or progress with a management credential would be the strongest investment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycle",
+        "dimension": "Workload cycles",
+        "roleA": "Daily schedules, shift handoffs and staff coaching carry over to training calendars and periodic reviews. When workload changes, the practical question is who owns near-term coverage and whether by-week reporting records keep the next shift informed. Ask what portion of the schedule changes on short notice.",
+        "roleB": "Monthly service checks, annual planning and a separate vendor renewal can generate different deadlines. A manager needs to retain the definitions used for performance comparisons rather than reinterpret each period. Ask how spending limits and program reviews interact and what happens to priorities in a lean budget year.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When a recurring paperwork gap reaches a budget meeting",
+    "summary": "The work stays with the owner who can make the next decision. A repeated shift report issue can warrant a resource discussion before anybody can approve a change.",
+    "triggerLabel": "Simulated program review: ",
+    "triggerBody": "Three anonymous shift teams report that an administrative training activity was deferred. The daily entries describe the same type of delay, but two reporting periods are represented. A vendor report refers to the training materials without confirming delivery.",
+    "triggerCaveat": "All records and people in this paper case are invented. The described authority comes from assigned roles, not the occupation titles alone.",
+    "rows": [
+      {
+        "stage": "Make the shift evidence usable",
+        "roleLabel": "Shift supervisor",
+        "tone": "roleA",
+        "verifiedFacts": "The shift reports confirm planned participation and the time the paperwork was revised.",
+        "openGaps": "Completion, reason for deferral and next-month staff availability are still open.",
+        "actionAndApproval": "The shift supervisor approves a dated status note. An assigned scheduling coordinator files the approved version and seeks confirmation of receipt from the incoming lead."
+      },
+      {
+        "stage": "Make the resource decision reviewable",
+        "roleLabel": "Security manager",
+        "tone": "roleB",
+        "verifiedFacts": "The program budget has a training category. The agreement lists an administrative training deliverable.",
+        "openGaps": "The record does not establish which reporting period the vendor summary covers or what additional resources, if any, are needed.",
+        "actionAndApproval": "The manager approves the scope of a performance review and requests the missing evidence. Finance or procurement approves spending or contract changes under its authority. The delegated budget analyst records approved outcomes separately."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Close the record in the right order",
+    "recoveryAcceptanceCriteria": "The shift summary is ready for handoff once the owner, due date and version are recorded. The program review remains open until period-matched documents support a disposition, and either the delegated approver signs a proposed change or the manager records why no change was approved.",
+    "defenseLayerNote": "Staff identities and sensitive report content stay with the appointed record owners. Use aggregate counts and named administrative ownership in a management discussion."
+  },
+  "payAndCerts": {
+    "title": "Compare grade, pay and authority separately",
+    "summary": "There is detailed national wage evidence for shift supervision. Broader facilities management statistics give context for the other side.",
+    "salaryHeading": "National May 2025 wages and what an offer actually pays",
+    "salaryBody": "The 75th-percentile supervisor wage of $71,950 a year exceeds the 10th-percentile broader Facilities Managers figure of $64,480. That crossing describes the published categories, and the managers table cannot establish a specialty premium. For First-Line Supervisors of Security Workers, May 2025 national 10th, 25th, 50th, 75th and 90th percentiles are $17.93, $21.65, $26.90, $34.59 and $44.35 hourly and $37,300, $45,030, $55,940, $71,950 and $92,260 annually. O*NET uses Facilities Managers for the Security Managers page. In the same order its five percentiles are $31.00, $39.43, $51.28, $66.76 and $84.67 hourly and $64,480, $82,020, $106,660, $138,870 and $176,120 annually. The figures share a U.S. release and comparable reporting units, but the second series includes a broader occupation. BLS OEWS covers straight-time gross employee wages and excludes self-employed earnings, overtime pay, shift differentials and employer benefits costs.\n\nIn a shift opening, an hourly base rewards paid hours and a written schedule premium can change take-home time and pay. A public classification or private employer can tie a higher grade to staff oversight or a more demanding assignment. In a program opening, compare base salary, documented incentive terms and time expected outside the published schedule. A manager may be hired to administer a budget with limited spending authority, while a different role's grade recognizes multiple programs, vendors or direct reports. Look for which decisions count at promotion, rather than assuming a supervisor title or a certificate guarantees a pay step.\n\nIn an illustrative same-market comparison, $28 per hour for 1,900 paid hours gives $53,200 per year. A $68,000 salary is $34.00 per expected work hour at 2,000 hours, or about $30.91 at 2,200 hours. Run a separate five-year education decision if a preferred job needs more coursework. At unchanged rates, five years in the first example total $266,000. One year on that rate with $8,000 net tuition, followed by four years in the assumed salary role, totals $317,200 after tuition. If that appointment never happens and the original wage holds, the total after tuition would be $258,000. Compare benefits, paid training, commuting and borrowing costs separately. These figures are planning assumptions, not estimates of promotion or credential value.",
+    "certs": [
+      {
+        "name": "State guard registration for covered duties",
+        "officialScope": "California BSIS describes individual registration requirements including age 18, background review and specified training. New York Department of State describes guard registration and, for the covered unarmed route, an eight-hour course with proof submitted with the registration application, 16 hours of on-the-job training within 90 days of employment, and eight hours of in-service training each calendar year while registered, subject to exemptions.",
+        "workplaceBoundary": "A title alone cannot tell whether a particular job performs covered guard functions. A program appointment also does not convey any approval or signing authority outside the employer's delegation.",
+        "verificationTips": "Confirm actual scope, registering agency and renewal steps in the relevant jurisdiction. Check separately for employer preferences and how training time is treated.",
+        "officialLinks": [
+          {
+            "label": "California guard registration",
+            "href": "https://bsis.ca.gov/forms_pubs/guard_fact"
+          },
+          {
+            "label": "New York guard training",
+            "href": "https://dos.ny.gov/security-guard-training-requirements"
+          }
+        ]
+      },
+      {
+        "name": "ASIS Certified Protection Professional (CPP)",
+        "officialScope": "ASIS International describes a voluntary senior-level credential with five to seven years of related experience depending on route, including at least three years in responsible charge of a security function, plus additional eligibility and examination requirements.",
+        "workplaceBoundary": "Use it as evidence of professional qualification if a relevant employer recognizes it. An offer or assignment letter still establishes job grade, any signing authority, and limits on delegation.",
+        "verificationTips": "Check the issuer's handbook for the route you plan to use and compare it with the experience stated in the actual posting.",
+        "officialLinks": [
+          {
+            "label": "ASIS CPP eligibility",
+            "href": "https://www.asisonline.org/certification/certified-protection-professional-cpp"
+          }
+        ]
+      },
+      {
+        "name": "Employer appointment and delegated contract authority",
+        "officialScope": "The employing organization determines job eligibility and internal delegation. For federal service contracts, the Federal Acquisition Regulation assigns contract modification authority to a contracting officer acting within their authority.",
+        "workplaceBoundary": "A performance assessment prepared by a manager supports a decision. It does not authorize changed terms. Neither a role title nor a credential acts as the formal appointment.",
+        "verificationTips": "Ask which documents assign approval scope by decision type. In procurement settings, identify who can approve spending, execute an amendment and file the authorized result.",
+        "officialLinks": [
+          {
+            "label": "Tulsa job class qualifications",
+            "href": "https://www.cityoftulsa.org/media/5815/1105.pdf#page=1"
+          },
+          {
+            "label": "FAR contract modifications",
+            "href": "https://www.acquisition.gov/far/43.102"
+          },
+          {
+            "label": "FAR contracting responsibilities",
+            "href": "https://www.acquisition.gov/far/1.602-2"
+          }
+        ]
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper work samples",
+    "title": "Four weeks to test the decision horizon",
+    "summary": "Create your own neutral administrative data. A short decision log makes each piece reviewable without using employer or vendor data.",
+    "tracks": [
+      {
+        "id": "people",
+        "title": "Shift supervision",
+        "badge": "Shift supervision",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the Minnesota class description to write an assignment brief for a simulated public venue's paperwork team. Name three duties, one boundary for each and the administrative report owner. Ask a peer to underline the line that assigns responsibility for every stated duty."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the Wisconsin class's schedule and staff-development duties as a prompt for a two-week coaching calendar. The offline brief is that the role prepares shift schedules and trains assigned staff. Include learning goals and a review date; check none of the coaching commitments overlap for the two mock trainees."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draw an administrative handoff register on paper using the Microsoft approval history as a field reference. Include one revision and a later written response for a neutral memo. A peer should see who checked the new version and why the earlier entry is preserved."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a short supervision debrief on a simulated late training workbook. Include feedback, a proposed next review date, and the person authorized to record any approved change. Use a peer reading to check the memo distinguishes late paperwork and an unverified employment outcome."
+          }
+        ]
+      },
+      {
+        "id": "program",
+        "title": "Security program management",
+        "badge": "Security program management",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the Tulsa class's budget and personnel duties to draft a two-column management charter showing a decision owner and approval boundary for three neutral office expenses. Demonstrate that each expense has a documented approver before implementation."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a small annual training budget with two alternatives running on the same assumptions. Label projected and approved figures separately. Include a short version-history box inspired by Excel Show Changes. A peer should reproduce both projected totals."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the GSA quality monitoring form as an administrative model. Write a report for two simulated vendor proofreading deliverables with due date, recorded receipt, period and evidence note. Use receipt by the stated due date as the standard. A dated late receipt misses it. A blank receipt date leaves the result unknown. The paper instructions are enough if the PDF is inaccessible."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a two-paragraph recommendation comparing the alternatives. Attach a decision log with a review deadline and a role authorized to document the result. A reviewer should be able to identify the decision without reading the underlying case file."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check what you want to decide every week",
+    "summary": "Test what you can do and the conditions you can accept separately. A promotion can shift how you spend your time.",
+    "skillsHeading": "Evidence of a skill",
+    "skillsOptions": [
+      {
+        "id": "people",
+        "track": "roleA",
+        "label": "Clear staffing handoff",
+        "summary": "Write a current assignment status that lets a different lead take over follow-up.",
+        "interviewQuestions": [
+          "Which report will I review personally after training?"
+        ]
+      },
+      {
+        "id": "finance",
+        "track": "roleB",
+        "label": "Explain a budget tradeoff",
+        "summary": "Write down why two proposals differ, including when the underlying information is incomplete.",
+        "interviewQuestions": [
+          "What budget decision has this role owned in the past year?"
+        ]
+      },
+      {
+        "id": "contract",
+        "track": "roleB",
+        "label": "Support a performance review",
+        "summary": "Show which deliverable was reviewed and where a second person could read the evidence.",
+        "interviewQuestions": [
+          "Who signs the decision if a vendor commitment is going to change?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "shifts",
+        "track": "roleA",
+        "label": "Reliable shift coverage",
+        "summary": "Decide how much schedule change or after-hours staffing coverage you can take.",
+        "interviewQuestions": [
+          "Which role is the backup when the supervisor cannot take an extra shift?"
+        ]
+      },
+      {
+        "id": "meetings",
+        "track": "roleB",
+        "label": "Time across departments",
+        "summary": "Find out how much of the week goes to staff administration, finance, procurement or service reviews.",
+        "interviewQuestions": [
+          "How are interruptions balanced with the time needed to prepare a budget recommendation?"
+        ]
+      },
+      {
+        "id": "authority",
+        "track": "roleB",
+        "label": "Delegation that matches responsibility",
+        "summary": "Accept accountability for a decision only after you understand the authority available to make it.",
+        "interviewQuestions": [
+          "What signature and budget limits does the employer assign to this position?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would a good first month look like in the report this role actually owns?",
+      "Which document shows what I can decide, and who receives items outside that scope?"
+    ],
+    "crossTrackNote": "A senior-sounding title can still carry a large share of daily coverage. Ask for two recent weekly agendas to see if the advertised role is the work one person can actually do.",
+    "offlinePrintHint": "Print or copy your skill and condition notes. Leave out any identifiable client, employee or site information."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute desk trial: clear a memo for its next reviewer",
+    "summary": "Choose one track and use five minutes for a short simulated paper memo. The public examples show document structure. Everything needed to work through either case appears below.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public formats: ",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "Minnesota campus supervisor duties",
+        "href": "https://mn.gov/mmb-stat/hr-toolbox/002-class-and-compensation/001-classification/class-specs/c/3457-campus-security-supervisor.pdf#page=1"
+      },
+      {
+        "label": "Excel public reference for recording a change",
+        "href": "https://support.microsoft.com/en-us/excel/show-changes-that-were-made-in-a-workbook"
+      }
+    ],
+    "factSummaryHeading": "Both tracks use the Friday 10:40 local snapshot: ",
+    "factSummary": "Track A. Coaching register CL9 revision 2 contains four anonymous administrative follow-ups. Ready for the supervisor's review means a dated supervisor comment and a worker acknowledgment are both present. P31 and P34 have both. P32 has a dated comment and an empty acknowledgment. P33 has an acknowledgment and an undated comment. Later work quality is unknown. The shift lead approves the status memo and the training coordinator records the approved entry.\n\nTrack B. Vendor reporting sheet VR6 revision 4 lists five administrative returns for the same month. A return is ready to summarize when its due period matches and its review sign-off is present. V41, V43 and V45 meet both conditions. V42 has a sign-off for the preceding month. V44 has the right month and no sign-off. Future vendor costs are unknown. The security manager approves the performance summary and the procurement analyst records the approved summary. Contract authority is separate.",
+    "taskA": {
+      "title": "Track A · Coaching status memo",
+      "instruction": "Give the time, revision and ready fraction. Name the qualifying entries and exclusions, the unresolved outcome, and who will approve and record the memo."
+    },
+    "taskB": {
+      "title": "Track B · Vendor review summary",
+      "instruction": "Give the time, revision and ready fraction. List qualifying returns and explain each exclusion. State the unknown, requested approval and who would record the result."
+    },
+    "rubricTitle": "Check the track you chose",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Use the two shared checks and the two checks for your selected track. All four checks must be met.",
+    "rubricItems": [
+      "Both: Name time and revision, count, denominator and its unit.",
+      "Both: Separate the approver and recorder and keep the given unknown open.",
+      "Track A: Name ready follow-ups and explain both missing components.",
+      "Track A: Request only approval of the coaching status memo, without deciding work quality.",
+      "Track B: Name ready returns and explain why the other two are outside the count.",
+      "Track B: Request only summary approval, keeping contract action and costs unsettled."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "Friday at 10:40 local on CL9 revision 2, 2 of 4 administrative follow-ups are ready for review. P31 and P34 have both items. P32 is missing the worker acknowledgment, and P33 has an undated supervisor comment. Later work quality remains unknown. I request approval of the status memo from the shift lead, followed by recording by the assigned training coordinator. Readiness refers to the documents and leaves any quality decision open.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "At the Friday 10:40 local snapshot, VR6 revision 4 has 3 of 5 vendor returns ready to summarize. V41, V43 and V45 match the period and carry sign-off. V42 carries a sign-off for the preceding month, and V44 lacks sign-off. Future vendor costs are unknown. I request that the security manager approve only the performance summary and that the procurement analyst then record it. Any decision about contract terms or charges remains separate."
+  },
+  "tools": {
+    "title": "Choose a next step for your decision",
+    "summary": "A professional title gives you a starting point. Choose a single tool to test an interest, question a work condition, change your comparison or prepare for the interview.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 items",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Compare how much you enjoy directing people, documenting work and solving recurring problems.",
+        "purposeHint": "When you are still gathering direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "work-style",
+        "badge": "Work style",
+        "meta": "94 items",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Clarify how much planning, interruption and collaboration you want in a working week.",
+        "purposeHint": "When your schedule and working style will settle the decision.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Alternatives",
+        "meta": "Two careers",
+        "tone": "neutral",
+        "title": "Career Comparison",
+        "description": "Swap in an occupation such as retail loss prevention or administrative services management to test another scope.",
+        "purposeHint": "When neither job is quite the program you want.",
+        "ctaLabel": "Compare alternatives",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Action",
+        "meta": "Interview notes",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Save the job output you want to discuss and the approving role you need to confirm.",
+        "purposeHint": "When you have a job discussion scheduled.",
+        "ctaLabel": "Prepare interview notes",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read each career profile",
+    "profileLinks": [
+      {
+        "label": "First-Line Security Supervisors",
+        "href": "/en/career/jobs/first-line-supervisors-of-security-workers"
+      },
+      {
+        "label": "Security Managers",
+        "href": "/en/career/jobs/security-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "titles",
+      "question": "How can I tell whether a security manager role is really a shift lead job?",
+      "answer": "Look for a named resource and a decision horizon. A shift lead is responsible for directing employees' daily work and carrying an accurate record forward. A program manager may approve an operating plan, own a budget review or make a documented recommendation affecting several teams. Some employers use one title for several scopes. Ask to see the decisions the position is expected to make each month."
+    },
+    {
+      "id": "education",
+      "question": "Do I need a degree to move into security management?",
+      "answer": "A degree helps when the specific employer asks for it, and documented management experience can support an alternate path. Tulsa's class lists a bachelor's degree in a relevant field plus five years of progressively responsible experience, a high-school diploma plus nine years of progressively responsible experience in the listed fields, or an authorized equivalency. Treat it as one municipality's education and experience example with separate Oklahoma license requirements in its classification. Compare actual notices and demonstrate work with budgets and program decisions."
+    },
+    {
+      "id": "credential",
+      "question": "Does CPP qualify me to approve spending or sign a contract?",
+      "answer": "Approval follows a formal employer or contracting delegation. ASIS CPP is a professional credential with experience and exam requirements, which a hiring organization may value. In federal procurement, the contracting officer's scope determines who may execute a contract modification. Inside a private organization, read the written delegation and distinguish a spending recommendation, a budget approval and the authority to amend terms."
+    },
+    {
+      "id": "pay",
+      "question": "How do I compare supervisor and manager offers in the same market?",
+      "answer": "Compare the written rate or fixed salary, guaranteed schedule, documented shift or weekend premium, and contingent incentive or benefits on separate lines. The national manager-side reference is the broader Facilities Managers series; it cannot price this specialty. Ask whether moving up a grade requires demonstrable authority for staff, a budget or multiple contracts, and how promotion reviewers evaluate it. Watch for a manager title where the work is limited to forwarding reports, because it gives little opportunity to own a resource decision. A local $30 hourly role with 38 guaranteed hours pays $1,140 in base cash for that week. Compare a competing salary using its actual annual work expectations and distinct paid leave terms, and decide how much unpaid availability you can accept."
+    },
+    {
+      "id": "automation",
+      "question": "What can software support in 2026?",
+      "answer": "Software can make a document change or pending approval easier to trace. Excel Show Changes can display edits with their time, author and prior value in supported versions. Microsoft Lists supports documented requests and approval history. A supervisor checks that a shift revision was communicated, and the security manager still verifies the assumptions in a budget or summary before sending it to an authorized decision maker."
+    },
+    {
+      "id": "schedule",
+      "question": "Does management mean a more predictable schedule?",
+      "answer": "It depends on the portfolio, not the title. A manager may have a regular planning cycle and still receive urgent requests, while a shift lead may have a consistent roster at a stable site. Ask for the periodic review calendar, the real backup arrangement and what conditions lead to an after-hours call. Compare the answer with the salary or hourly terms."
+    },
+    {
+      "id": "promotion",
+      "question": "What work samples can support a move from supervisor to manager?",
+      "answer": "Use a small set of privacy-safe examples that show you can manage beyond a single shift. A brief with a staffing trend, a budget option with explicit assumptions, or a service review that identifies what procurement must decide will demonstrate different skills. Include how you obtained an approval and when its outcome was recorded. Anonymize the material or create an original paper sample rather than sharing employer records."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "jobs",
+      "title": "Occupational scope and employer examples",
+      "links": [
+        {
+          "label": "O*NET security shift supervisors",
+          "href": "https://www.onetonline.org/link/summary/33-1091.00"
+        },
+        {
+          "label": "O*NET security managers",
+          "href": "https://www.onetonline.org/link/summary/11-3013.01"
+        },
+        {
+          "label": "Minnesota campus security supervisor class",
+          "href": "https://mn.gov/mmb-stat/hr-toolbox/002-class-and-compensation/001-classification/class-specs/c/3457-campus-security-supervisor.pdf#page=1"
+        },
+        {
+          "label": "Wisconsin university security supervisor class",
+          "href": "https://www.wisconsin.edu/ohrwd/download/policies/titles/safety_protection_enforcement/Security-Supervisor.pdf#page=1"
+        },
+        {
+          "label": "Tulsa public safety and security manager classification",
+          "href": "https://www.cityoftulsa.org/media/5815/1105.pdf#page=1"
+        },
+        {
+          "label": "My Next Move security managers",
+          "href": "https://www.mynextmove.org/profile/summary/11-3013.01"
+        },
+        {
+          "label": "My Next Move security supervisors",
+          "href": "https://www.mynextmove.org/profile/summary/33-1091.00"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 U.S. employee compensation",
+      "links": [
+        {
+          "label": "O*NET national detailed supervisor wages",
+          "href": "https://www.onetonline.org/link/localwages/33-1091.00"
+        },
+        {
+          "label": "O*NET Facilities Managers pay shown under security managers",
+          "href": "https://www.onetonline.org/link/localwages/11-3013.01"
+        },
+        {
+          "label": "BLS May 2025 OEWS Technical Notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS May 2025 occupational profiles",
+          "href": "https://www.bls.gov/oes/2025/may/oes_stru.htm"
+        },
+        {
+          "label": "BLS Administrative Services and Facilities Managers",
+          "href": "https://www.bls.gov/ooh/management/administrative-services-managers.htm",
+          "note": "Broader facilities context only."
+        }
+      ]
+    },
+    {
+      "id": "entry",
+      "title": "Registration, credential and signing authority",
+      "links": [
+        {
+          "label": "California guard registration",
+          "href": "https://bsis.ca.gov/forms_pubs/guard_fact"
+        },
+        {
+          "label": "New York security guard training",
+          "href": "https://dos.ny.gov/security-guard-training-requirements"
+        },
+        {
+          "label": "ASIS Certified Protection Professional",
+          "href": "https://www.asisonline.org/certification/certified-protection-professional-cpp"
+        },
+        {
+          "label": "FAR contracting officer and representative responsibilities",
+          "href": "https://www.acquisition.gov/far/1.602-2"
+        },
+        {
+          "label": "FAR contract modifications",
+          "href": "https://www.acquisition.gov/far/43.102"
+        }
+      ]
+    },
+    {
+      "id": "paper",
+      "title": "Administrative documentation",
+      "links": [
+        {
+          "label": "GSA quality monitoring form",
+          "href": "https://aas.gsa.gov/assets/pdf_docs/QASP_Template_FINAL_19Sep22.pdf#page=18"
+        },
+        {
+          "label": "Excel Show Changes",
+          "href": "https://support.microsoft.com/en-us/excel/show-changes-that-were-made-in-a-workbook"
+        },
+        {
+          "label": "Microsoft approvals in lists and libraries",
+          "href": "https://support.microsoft.com/en-us/sharepoint/data-and-lists/approvals-in-lists-document-libraries"
+        }
+      ]
+    }
+  ]
+}

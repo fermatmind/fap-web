@@ -1,0 +1,576 @@
+{
+  "pairId": "first-line-supervisors-of-construction-trades-and-extraction-workers-vs-stonemasons",
+  "locale": "en",
+  "title": "First-Line Supervisors of Construction Trades and Extraction Workers vs. Stonemasons: Run the Crew Plan or Own the Stonework",
+  "shortTitle": "First-Line Supervisors of Construction Trades and Extraction Workers vs. Stonemasons",
+  "description": "Compare construction crew supervision and stonemasonry on U.S. pay, entry routes, field demands and the work that each role hands off.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At a courthouse with a damaged limestone surround, the foreman is working out how the entrance closure affects two trades. The stonemason is looking at the stone itself and checking that the deterioration in one photographed area belongs to the right opening. If you want to organize people, track dependencies and deal with the fallout when a promise slips, look at construction crew supervision. If you care more about the finish, condition and workmanship of a defined stretch of stone, look at stonemasonry.\n\nA construction foreman can come from the masonry trades, but the role changes once a crew and its production records become the main responsibility. The comparison below uses construction examples within the wider occupational category, which also includes extraction supervision.",
+    "roleA": {
+      "badgeTitle": "Crew assignments and progress",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Construction foreman, construction supervisor, field supervisor",
+      "keywords": "Crew board, daily report, trade coordination, inspection record"
+    },
+    "roleB": {
+      "badgeTitle": "Stonework and condition handoff",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Stone mason, stone setter, stonemason",
+      "keywords": "Stone schedule, elevation reference, mortar joint, photo index"
+    },
+    "interviewBoundaryTitle": "Find out which record you would own",
+    "interviewBoundaryQuestions": [
+      "If the stone crew and another trade need the same entrance, whose name appears beside the rescheduled work and who talks to both crews?",
+      "Can you show me a blank elevation or condition record and explain which part would carry my observations as a new stonemason?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests in activities. They give you a starting point for questions about the work. Hiring, craft competence and signing authority are separate decisions."
+  },
+  "topology": {
+    "title": "Two jobs on one stone project",
+    "summary": "The supervisor turns the work package into a credible plan for people and time. The mason turns a defined section into an item the next reader can find, inspect and discuss.",
+    "ariaLabel": "Crew planning on the left and stone documentation on the right, connected through issue reporting and the resulting handoff.",
+    "leftZoneTitle": "Construction foreman",
+    "centerZoneTitle": "Stonework handoff",
+    "rightZoneTitle": "Stonemason",
+    "leftSteps": [
+      {
+        "title": "Make the crew plan",
+        "detail": "Read the work package and flag dependencies with adjacent trades."
+      },
+      {
+        "title": "Keep the daily report",
+        "detail": "Separate achieved progress, interruptions and items awaiting review."
+      },
+      {
+        "title": "Confirm the next owner",
+        "detail": "Send each unresolved issue to a named recipient and check that it was received."
+      }
+    ],
+    "upperBridge": {
+      "title": "A section note changes a crew plan",
+      "line1": "The mason references the elevation and the dated observation.",
+      "line2": "The foreman enters the impact and names the next reviewer."
+    },
+    "lowerBridge": {
+      "title": "The authorized reply comes back",
+      "line1": "The crew receives the written disposition and its scope.",
+      "line2": "The records retain the prior observation and the current status."
+    },
+    "rightSteps": [
+      {
+        "title": "Identify the section",
+        "detail": "Use the stone schedule and elevation reference to locate the item."
+      },
+      {
+        "title": "Describe the evidence",
+        "detail": "Name the visible condition and tie it to its source."
+      },
+      {
+        "title": "Hand over the craft record",
+        "detail": "Mark the remaining review and follow the employer's reporting route."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the crew desk and the stone face",
+    "summary": "Four rows show the work and what makes it hard. Open the remaining three for authority, entry and employers.",
+    "roleAColumn": "Construction foreman",
+    "roleBColumn": "Stonemason",
+    "expandButtonLabel": "Show 3 rows on authority, entry routes, and employers",
+    "collapseButtonLabel": "Hide 3 rows on authority, entry routes, and employers",
+    "hybridRoleNote": "Philadelphia’s city Masonry Group Leader class illustrates a crossover assignment. It plans and assigns the work of several masonry and related trades and spot-checks work. The class specification is evidence that a masonry-qualified person can move into a multi-trade supervision job. Use the target employer’s position description to see whether it expects you to produce stonework, supervise the crew or divide your time between both.",
+    "rows": [
+      {
+        "id": "work",
+        "dimension": "Core work",
+        "roleA": "The foreman assigns workers, coordinates access with the next trade and accounts for missing inputs. A useful shift ends with each affected group knowing what it owns and what still depends on somebody else.",
+        "roleB": "The stonemason's work centers on stone structures, finishes and repairs. On a preservation job the trade may discuss which particular stone or joint is affected and give the inspector enough context to locate it. Progress stays attached to the actual area of stonework.",
+        "defaultVisible": true
+      },
+      {
+        "id": "output",
+        "dimension": "Deliverable",
+        "roleA": "The daily report separates work reported complete, work awaiting review and work whose schedule changed. A schedule update tells the next crew what it can plan around.",
+        "roleB": "The direct output is the stonework. When a project uses condition documentation, a note identifies the location, observed condition and evidence awaiting review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and records",
+        "roleA": "A crew board, approved schedule and daily report help reconcile labor and trade dependencies. A request for information, or RFI, can route an unresolved drawing question to a designated respondent. The project log should keep the response and attachment version together.",
+        "roleB": "A level and trowel are recognizable trade tools in the O*NET profile. The drawings, stone schedule and photo index make up a different toolkit: describing where the work is, what the crew found and what it has handed forward. Digital issue reports may carry a picture and a location while the craft assessment still comes from people.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Working conditions and deal-breakers",
+        "roleA": "Ask about early field starts, time spent walking between crews and how the site deals with schedule conflicts. You may have to explain a delayed handoff to several people when the root issue is outside your authority.",
+        "roleB": "BLS describes masonry work as physically demanding, with heavy lifting and long periods standing, bending and kneeling. Ask how this employer staffs field assignments, what the site conditions are and how weather disruptions are handled. Someone who loves buildings but needs work with little sustained physical effort should look closely before accepting.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Authority",
+        "roleA": "An assignment can place you in charge of a crew's work and its internal log. Acceptance under the contract, permission to reopen a public entrance and authorization of a technical change can sit with different people. Ask to see who is named for each decision on the project.",
+        "roleB": "Your trade judgment makes the observation useful. A finding can be passed to a foreman or designated quality reviewer even when you lack authority to approve a repair or change. Confirm where your sign-off on your work ends and the inspector’s acceptance begins.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry routes",
+        "roleA": "A construction foreman path can grow from responsibility for a small crew, a clear report and the ability to work across crews. The Philadelphia city class asks for masonry experience, including full-performance work. Ask a private employer what counts toward promotion and whether it recognizes the experience you already have.",
+        "roleB": "BLS describes apprenticeship and on-the-job learning as paths into masonry, a broader group that includes stonemasonry. New York’s specific Stone Mason outline has a 36-month term. Ask each sponsor which stone assignments apprentices encounter and how hours and instruction lead to progression.",
+        "defaultVisible": false
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers",
+        "roleA": "A city public-works group and a commercial contractor can both supervise work around occupied spaces. A larger job may separate project scheduling from first-line crew supervision. Identify who handles the foreman's report and who decides the next trade assignment in the actual vacancy.",
+        "roleB": "For new stonework, look at masonry contractors, a BLS employer category for the broader masonry trades. For historic repair, look for specialty teams like the NPS Masonry Team, which documents both existing conditions and completed work.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When the photo number and the elevation disagree",
+    "summary": "In this simulated preservation case, the public facilities coordinator has asked about a wing reopening. The crew discovers that the photo caption refers to the west wing while the report names the courtyard side. Follow what happens on paper before anyone changes a public notice.",
+    "triggerLabel": "What changed: ",
+    "triggerBody": "An inspection packet contains a dated condition note and two photo sheets. One sheet uses an older location reference. The supervisor's report shows the masonry visit occurred and has no acceptance entry.",
+    "triggerCaveat": "This is a comparison of documentation roles. The project names and approvals below are simulated. Keep site access, condition judgments and any technical response with the designated project personnel.",
+    "rows": [
+      {
+        "stage": "Describe the surface",
+        "roleLabel": "Stonemason",
+        "tone": "roleB",
+        "verifiedFacts": "The craft note ties the observed joint and stone condition to the elevation the mason used and the timestamp of the photo.",
+        "openGaps": "The older sheet could show a different opening. It cannot verify the courtyard entry until the reference is reconciled against the source record.",
+        "actionAndApproval": "The stonemason supplies the original reference and passes the discrepancy to the foreman for the review log. The project preservation inspector decides whether the corrected condition packet is acceptable."
+      },
+      {
+        "stage": "Explain the schedule impact",
+        "roleLabel": "Construction foreman",
+        "tone": "roleA",
+        "verifiedFacts": "The crew roster and daily report establish that a visit took place. The public calendar depends on the facilities coordinator's separate information.",
+        "openGaps": "The report cannot yet support masonry acceptance or a date for a public announcement.",
+        "actionAndApproval": "The foreman assigns the records follow-up, informs the adjacent trade and keeps the schedule item awaiting review. The foreman sends the corrected packet to the preservation inspector and makes the facilities coordinator aware of the unresolved dependency."
+      },
+      {
+        "stage": "Record the two decisions",
+        "roleLabel": "Inspection and facilities",
+        "tone": "roleA",
+        "verifiedFacts": "A signed inspection disposition can be read together with the right elevation. The public notice is a separate written record.",
+        "openGaps": "Evidence acceptance says nothing by itself about the date the venue can open to visitors.",
+        "actionAndApproval": "The preservation inspector signs the documentation disposition. The project records clerk is authorized to file it and cross-reference the crew report. The venue facilities manager decides the public notice status, which the facilities coordinator communicates after approval."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What lets the handoff close",
+    "recoveryAcceptanceCriteria": "The condition note and photo index identify the same location, the written inspection disposition identifies the version it covers, and the clerk links both to the dated daily report. The public-facing schedule can change only after the facilities manager's separate decision appears in the venue record.",
+    "defenseLayerNote": "A visit, a condition record, inspection acceptance and a public update are four different entries."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay and entry into crew or craft work",
+    "summary": "An established stonemason can earn more than some working foremen. The two pay structures reward different responsibilities and can produce different results even on the same project.",
+    "salaryHeading": "May 2025 U.S. national wage percentiles",
+    "salaryBody": "The stonemason 90th percentile is $41.43 per hour, above the construction and extraction supervisor median of $38.42. The stonemason median of $27.59 also exceeds the supervisor 10th percentile of $25.62. May 2025 U.S. OEWS, 10th/25th/50th/75th/90th percentiles: first-line construction and extraction supervisors (47-1011) $25.62/$30.48/$38.42/$48.78/$61.66 per hour and $53,280/$63,400/$79,920/$101,460/$128,260 per year. Stonemasons (47-2022) $18.89/$21.85/$27.59/$34.44/$41.43 per hour and $39,300/$45,450/$57,390/$71,630/$86,180 per year. These are distinct national occupation series from the same period. The supervisor series includes extraction as well as construction. OEWS estimates straight-time gross wage rates for covered employees. It excludes the self-employed, overtime and other premium pay such as shift differentials, and employer benefit costs. Subtracting the medians gives a national descriptive gap of $10.83 an hour. It cannot establish the pay increase a particular working mason would get by taking a foreman job.\n\nA foreman offer may have an hourly rate or a salary. Crew responsibility, responsibility for several simultaneous work areas and job reporting can be part of how an employer places the job in its pay system. The stonemason may see an hourly starting step followed by apprentice increases where the sponsor publishes a schedule, or a journey-level craft rate under a written agreement or company pay band. Separate paid work hours from any unpaid instruction, weather cancellations and gaps between projects. If you plan to work for yourself, job receipts cover labor, business costs and between-job time and belong on a different worksheet from the employee data.\n\nStart with both pay sheets in the same labor market and week or year. In one illustrative comparison, 2,000 reasonably expected paid hours at $31 yields $62,000 in straight-time cash before any differentials. A $68,500 salaried crew offer with 2,200 expected hours is about $31.14 per expected work hour before benefits or bonuses. Compare overtime eligibility and credible hours separately from health coverage, travel or parking and training costs. For a five-year career change, write one annual row per offer. Subtract documented fees, travel and unpaid time from the appropriate year, include only written raises or clearly flagged assumptions, and total the five rows. It may take several seasons for the craft route to reach its advertised journey rate, while a higher crew rate may count on availability that changes the effective return.",
+    "certs": [
+      {
+        "name": "Registered masonry apprenticeship",
+        "officialScope": "A U.S. Registered Apprenticeship pairs paid employment and structured instruction. New York State DOL lists Stone Mason as a 36-month occupation. A specific sponsor supplies its actual openings, duties and entry rules. For a distinct Rochester example rather than the same Stone Mason outline, BAC Local 3 NY’s joint apprenticeship committee lists a four-year Bricklayer/Mason/Plasterer route.",
+        "workplaceBoundary": "The Rochester sponsor’s public packet asks for age 18 or older, reliable transportation, residence in its listed counties, U.S. work authorization, a signed physical-ability affidavit and drug testing. The committee interviews and ranks applicants for available places. These conditions are for that apprenticeship intake.",
+        "verificationTips": "Use the state’s Stone Mason listing to confirm the trade name. Before applying in Rochester, read that chapter’s packet and ask whether its broader route supplies stone assignments and how the local progression scale applies.",
+        "officialLinks": [
+          {
+            "label": "New York State DOL apprenticeship trade list",
+            "href": "https://dol.ny.gov/apprenticeship/apprenticeship-trades"
+          },
+          {
+            "label": "Rochester JATC application requirements",
+            "href": "https://bac3ny.com/system/files/2026-04/2025-2026_application_pack_english_roc_apprentice.pdf#page=11"
+          }
+        ]
+      },
+      {
+        "name": "Employer qualification for masonry crew supervision",
+        "officialScope": "Philadelphia’s Office of Human Resources Masonry Group Leader class describes an education level equivalent to twelfth grade, three years in masonry trades and two years at full-performance level in a recognized masonry trade. The city can consider a combination it deems equivalent that includes the specific experience.",
+        "workplaceBoundary": "This is a municipal personnel standard for a combined trade and crew role. The class specifies a Pennsylvania motor-vehicle operator license of the proper class when assignments require it. The employer and the project assign oversight and approvals separately from the class minimum.",
+        "verificationTips": "Read the live posting beside the class specification and check what experience the employer accepts. Ask to whom the role reports and what documents the advertised supervisor personally signs.",
+        "officialLinks": [
+          {
+            "label": "Philadelphia Masonry Group Leader class specification",
+            "href": "https://www.phila.gov/departments/office-of-human-resources/job-specs/7H39.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Check the written offer and reporting line",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Base and hours",
+        "question": "Which hours are paid in training weeks and who confirms paid hours when an outdoor assignment is interrupted?"
+      },
+      {
+        "label": "Progression",
+        "question": "Which completed responsibilities or assessed competencies move me into the next pay grade and where can I read that rule?"
+      },
+      {
+        "label": "Field authority",
+        "question": "Who signs the daily report, who closes an inspection issue and what response does the next crew receive?"
+      },
+      {
+        "label": "Craft exposure",
+        "question": "Which assignments put an apprentice on actual stonework, and how does a supervisor document that the apprentice is ready for the next level?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check the skills and conditions separately",
+    "summary": "Start with a recent example from any job where you handed work forward. Choose skills you want to develop. Then mark the working conditions you can live with for at least six months.",
+    "skillsHeading": "Skills I want to build",
+    "skillsOptions": [
+      {
+        "id": "crew-priority",
+        "label": "Maintain crew priorities",
+        "summary": "You can update an assignment and explain what changed to two groups with competing needs.",
+        "interviewQuestions": [
+          "What does a new foreman own when the next trade is waiting?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "stone-reference",
+        "label": "Describe work by its location",
+        "summary": "You stay interested when a condition note has to match the right elevation, and you can explain what the reference proves.",
+        "interviewQuestions": [
+          "How do apprentices get feedback on workmanship or a field note?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "written-evidence",
+        "label": "Keep the record usable",
+        "summary": "You can tell the next person what you saw, the source you checked and what still needs someone else's answer.",
+        "interviewQuestions": [
+          "May I see the blank record the next person depends on?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions I can accept",
+    "conditionsOptions": [
+      {
+        "id": "crew-interruption",
+        "label": "Interruptions and public accountability",
+        "summary": "You can handle repeated requests for progress and tell an affected crew that the information is still pending.",
+        "interviewQuestions": [
+          "How many groups expect a status update on a normal shift?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "outdoor-load",
+        "label": "Sustained field demands",
+        "summary": "Standing, kneeling and bending matter more over a work week than they do on a walk through a finished building.",
+        "interviewQuestions": [
+          "What does a full day on the projects offered here look like physically?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "start-location",
+        "label": "A changing commute",
+        "summary": "You can budget for early starts and shifting assignments while asking which travel time the agreement covers.",
+        "interviewQuestions": [
+          "When do workers learn the next reporting location and start time?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which deliverable am I accountable for in my first 90 days?",
+      "When a new person hands over a disputed item, how is their work reviewed?"
+    ],
+    "crossTrackNote": "A skill can improve with supervised practice. A daily condition may still be a deal-breaker. Keep a separate note for each and bring the unresolved ones to your interview.",
+    "offlinePrintHint": "On paper, draw one column for the skill you want to practice and another for the condition that may rule out an otherwise attractive offer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper test: reconcile a stonework file",
+    "summary": "Choose one track and time exactly five minutes. Use only the simulated paper snapshot below. Write a short handoff for the next reader. The public pages illustrate documentation formats and need not be opened to solve the case.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public documentation references: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "NPS masonry documentation example",
+        "href": "https://www.nps.gov/orgs/1098/masonry-team.htm",
+        "note": "The preservation team ties images to observed locations and conditions."
+      },
+      {
+        "label": "FHWA project diary and inspection reporting",
+        "href": "https://www.fhwa.dot.gov/construction/cpmi04d1.cfm",
+        "note": "Read the project diary subsection for the distinction between claims and dated documentation."
+      }
+    ],
+    "factSummaryHeading": "Simulated snapshot, Wednesday 14:10: ",
+    "factSummary": "Crew board C6 rev 4 tracks the courthouse east arcade. M8 and M9 are today's two expected masonry file returns. M8 is logged received; M9 remains blank. A 15:00 facilities update is due. The project superintendent approves crew-board status; the assigned field clerk enters the decision.\n\nThe stone photo index E7 rev 2 defines east arcade reference EA-03. Q21 shows EA-03 with date and visible mortar-joint discoloration. Q22 has a date but says WA-03. Q23 says EA-03 and has no date. Q24 says EA-03, is dated and shows surface wear. The archive accepts only photos bearing the exact area reference and a date. The preservation inspector approves the file disposition; the assigned archive technician enters it. No later evidence is available.",
+    "taskA": {
+      "title": "Track A · Give the foreman’s board update",
+      "instruction": "Calculate file returns received out of expected and state the status for the afternoon handoff. Identify what evidence remains open and write who approves the board entry and who records that decision."
+    },
+    "taskB": {
+      "title": "Track B · Give the mason’s photo handoff",
+      "instruction": "Count admissible photos out of the four on the index. Name the accepted items and say why the other two remain unresolved. Identify the disposition approver and authorized recorder."
+    },
+    "rubricTitle": "Score the short handoff",
+    "rubricHeading": "Shared checks and one track",
+    "rubricPassRule": "Meet both shared checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Both: Name the snapshot and the version of the track document.",
+      "Both: Name the decision approver and the assigned person who records it.",
+      "Track A: Give the received/expected count and identify the missing return.",
+      "Track A: Keep receipt separate from acceptance in the facilities update.",
+      "Track B: Give the accepted/total count and list the admissible images.",
+      "Track B: Give the separate reasons for the two exclusions without inferring dates or locations."
+    ],
+    "sampleAnswerALabel": "Sample foreman update: ",
+    "sampleAnswerA": "Wednesday at 14:10, board C6 rev 4 shows one of two masonry file returns received. M8 is in hand, and M9 has no receipt recorded. For the 15:00 facilities update, the paperwork remains incomplete. The M8 receipt establishes arrival and gives no evidence of inspection acceptance. I would flag M9 for follow-up and leave any acceptance status pending further evidence. The project superintendent approves this board status, and the assigned field clerk enters the approved decision.",
+    "sampleAnswerBLabel": "Sample mason handoff: ",
+    "sampleAnswerB": "In the Wednesday 14:10 snapshot, photo index E7 rev 2 has two of four admissible photos for EA-03: Q21 and Q24. Both carry the required area label and date. Q22 is dated but uses WA-03, and Q23 has the correct label but lacks a date. Keep each outside the accepted set and ask the appropriate source to clarify the missing evidence. I would send this for the preservation inspector’s approval and leave the entry to the assigned archive technician."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks on paper",
+    "title": "Build a crew packet or a stone documentation portfolio",
+    "summary": "Use the public examples in the source notes as reading material. Put simulated data in each deliverable. You can complete all four weeks without access to a jobsite or live system.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "tone": "roleA",
+        "title": "Crew plan records",
+        "badge": "Foreman track",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make a one-page role map from the Philadelphia class profile. Include six responsibilities and place each next to a deliverable the employer could check. Put your assumptions about technical acceptance in a separate column."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a daily record from the FHWA project diary example. Draft independent entries for an observed event, a message from another group and an issue still open. Give each entry a date and source so another reader can distinguish them."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a trade-dependency board using two simulated work areas. Attach an owner and a due date to each dependency, and mark one where the next owner must confirm receipt before the planned sequence can change."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble an issue register and shift memo for a new simulated week. Reconcile the register's open items to the memo. Mark the three decisions outside crew authority and name who would issue each written result."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "tone": "roleB",
+        "title": "Stone condition records",
+        "badge": "Stonemason track",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make a condition vocabulary sheet from the NPS Masonry Team example. For three visible conditions, note which descriptions you can support with an image and where an expert assessment would still be necessary."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draw a simple location map on paper and assign five sample photos to it using invented labels. Produce an index that a second reader can follow from any photo caption to a single exact location."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Prepare a before-and-after record for a simulated review. Pair two pairs of dated captions by location. Leave an explicit exception for the one area without matched evidence, with a question for the reviewer."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Deliver a one-page condition memo and its exhibits. Check that a reviewer can trace each observation to a location and image, and that any repair judgment remains with the designated reviewer rather than the photo author."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Pick the next useful question",
+    "summary": "Choose the tool that fits your next decision.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 items",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore the types of activities you prefer, such as organizing people or working with physical materials.",
+        "purposeHint": "Choose this if both roles sound interesting for different reasons.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "94 items",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Compare what you can sustain in field conditions with how you like to organize and hand off your work.",
+        "purposeHint": "Choose this if you know the type of work and want to check your working conditions.",
+        "ctaLabel": "Check work preferences",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two roles",
+        "meta": "Open comparison",
+        "tone": "roleA",
+        "title": "Career comparison tool",
+        "description": "Compare another pair if you want to put a preservation technician or a different crew role beside either occupation.",
+        "purposeHint": "Choose this when a third role has a concrete deliverable you want to compare.",
+        "ctaLabel": "Compare two occupations",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Printable notes",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Keep a note of a work sample you want to see and any unanswered pay, schedule or training questions.",
+        "purposeHint": "Choose this if you are collecting evidence before an interview.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual U.S. profiles",
+    "profileLinks": [
+      {
+        "label": "First-Line Supervisors of Construction Trades and Extraction Workers",
+        "href": "/en/career/jobs/first-line-supervisors-of-construction-trades-and-extraction-workers"
+      },
+      {
+        "label": "Stonemasons",
+        "href": "/en/career/jobs/stonemasons"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "foreman-mason",
+      "question": "Is a masonry foreman the same job as a stonemason?",
+      "answer": "Choose by the principal output. A stonemason delivers workmanship on a defined section. A masonry foreman accounts for the assignments and flow of a crew, including dependencies beyond one section. The Philadelphia Masonry Group Leader class is a real example of the overlap: trade background qualifies someone for a job that assigns and checks other workers' work. In interviews, find out whether the vacancy assigns a crew and defines reporting duties or has a craft worker lead by example on a small task."
+    },
+    {
+      "id": "pay",
+      "question": "How are masonry and foreman increases earned?",
+      "answer": "A masonry offer may specify apprentice rates by progression step. Ask the sponsor whether logged work hours, completed instruction or assessed craft skills are required to move up. For a foreman, ask if the next grade means a larger assigned crew, more work packages or formal authority over sign-offs. Ask to see an apprentice's first stonework assignment and a foreman's actual daily output. A job described as leadership may mostly relay messages, and a craft post may offer only general site support. In a same-city comparison, an extra $2 per hour over 1,700 paid hours adds $3,400 to base cash. Deduct any extra parking or training costs, then compare benefit contributions, hours and premiums separately."
+    },
+    {
+      "id": "experience",
+      "question": "Can a stone apprentice move toward crew supervision?",
+      "answer": "A stone apprentice can start building credible coordination experience once the employer assigns progressively broader responsibilities. A record of reviewing dependencies and handing off complete work helps show what the person actually owned. Philadelphia's city class requires full-performance masonry experience as part of its named pathway. For your employer, compare its progression criteria with the tasks it will let a new craft worker do. Ask about both supervising one trade and coordinating with neighboring trades."
+    },
+    {
+      "id": "history",
+      "question": "Does every stonemason job involve historic buildings?",
+      "answer": "Pick historic restoration if you want to work with existing conditions and protect a record of what an inspector has actually seen. Stonemasons can also work on new construction. The NPS training center example shows how preservation adds a condition record tied to images and specific wall locations. Read the hiring company's job list and ask whether a new employee can see the existing-condition documentation, the completed work review or both."
+    },
+    {
+      "id": "approval",
+      "question": "Can a foreman approve a stonework change?",
+      "answer": "Use the written assignments for that project to decide who may approve a change. Crew responsibility and the authority to alter a design or accept work belong to separate decisions, even when one person carries several duties. Make sure you can name the person giving the authorized response and the person filing it. A phone message, an internal draft and the current written response give downstream readers different evidence."
+    },
+    {
+      "id": "automation-2026",
+      "question": "What can construction reporting tools automate in 2026?",
+      "answer": "Use software for collecting fields and producing exports. Current Autodesk issue reporting documentation describes summary XLSX exports with status, assignee, dates and location fields and PDF details that can include photos and references. Those features help review a paper trail. The export cannot establish the physical condition of a wall, settle ambiguous photo locations or give anyone acceptance authority. Review photographs and decisions with the person designated by the project."
+    },
+    {
+      "id": "conditions",
+      "question": "Which work is harder to live with over a full season?",
+      "answer": "Choose by your recurring constraint. For a stonemason, ask about the length of standing and kneeling periods, job locations and the policy on weather disruptions. For a foreman, ask how many crews and counterparties want answers from the same person and what happens when jobs overlap."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "U.S. occupations and conditions",
+      "links": [
+        {
+          "label": "O*NET: supervision tasks and reported titles",
+          "href": "https://www.onetonline.org/link/summary/47-1011.00"
+        },
+        {
+          "label": "O*NET: stonemasonry and work activities",
+          "href": "https://www.onetonline.org/link/summary/47-2022.00"
+        },
+        {
+          "label": "BLS: masonry duties, training and conditions",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/brickmasons-blockmasons-and-stonemasons.htm"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "May 2025 U.S. wages",
+      "links": [
+        {
+          "label": "U.S. national wage table: 47-1011",
+          "href": "https://www.onetonline.org/link/localwages/47-1011.00"
+        },
+        {
+          "label": "U.S. national wage table: 47-2022",
+          "href": "https://www.onetonline.org/link/localwages/47-2022.00"
+        },
+        {
+          "label": "BLS OEWS technical notes: coverage and wage definitions",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "entry",
+      "title": "Public training and employer examples",
+      "links": [
+        {
+          "label": "DOL Registered Apprenticeship model",
+          "href": "https://www.apprenticeship.gov/employers/registered-apprenticeship-program"
+        },
+        {
+          "label": "NY DOL apprenticeship trade list: Stone Mason",
+          "href": "https://dol.ny.gov/apprenticeship/apprenticeship-trades"
+        },
+        {
+          "label": "Rochester JATC application requirements",
+          "href": "https://bac3ny.com/system/files/2026-04/2025-2026_application_pack_english_roc_apprentice.pdf#page=11"
+        },
+        {
+          "label": "Philadelphia: Masonry Group Leader class 7H39",
+          "href": "https://www.phila.gov/departments/office-of-human-resources/job-specs/7H39.htm"
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documentation formats and reporting tools",
+      "links": [
+        {
+          "label": "NPS: Historic Preservation Training Center Masonry Team",
+          "href": "https://www.nps.gov/orgs/1098/masonry-team.htm"
+        },
+        {
+          "label": "FHWA: project diary and inspectors’ daily reports",
+          "href": "https://www.fhwa.dot.gov/construction/cpmi04d1.cfm"
+        },
+        {
+          "label": "Autodesk: Issues Summary and Detail Reports",
+          "href": "https://help.autodesk.com/cloudhelp/ENU/Build-Issues/files/Issues_Export.html"
+        }
+      ]
+    }
+  ]
+}

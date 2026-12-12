@@ -1,0 +1,526 @@
+{
+  "pairId": "roof-bolters-mining-vs-rotary-drill-operators-oil-and-gas",
+  "locale": "en",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "title": "Mining Roof Bolters vs. Oil and Gas Rotary Drill Operators: Ground Support or Well Drilling?",
+  "shortTitle": "Mining Roof Bolters vs. Rotary Drill Operators",
+  "description": "Compare underground roof support and oil and gas well drilling in the United States. Check work products, entry routes, employee wages, and shift handoffs.",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "On an underground mine section, a roof bolting machine and roof-support bolts are part of the crew’s job of supporting the roof and ribs. At an oil and gas rig, the rotary drill operator runs the drilling equipment as part of making a well and accounts for the crew’s work over a tour. A drilling contractor may call that record the Tour Report. Choose between contributing to the ground support of an underground working area and taking on an assigned well drilling and crew coordination role. Then check how the employer prepares you for that assignment.",
+    "roleA": {
+      "badgeTitle": "Support an underground mine section",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Roof Bolter Operator, Bolt Machine Operator, Underground Roof Bolter",
+      "keywords": "Roof bolting machine, roof-support bolts, roof control plan"
+    },
+    "roleB": {
+      "badgeTitle": "Work on a well with a drilling crew",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Driller, Oil Well Driller, Rotary Driller",
+      "keywords": "Rotary drilling rig, Tour Report, electronic drilling recorder"
+    },
+    "interviewBoundaryTitle": "Ask how the role is assigned",
+    "interviewBoundaryQuestions": [
+      "Does this mine hire learners for underground work, or does the opening require an experienced miner credential and recent bolting work?",
+      "What prior rig roles does this contractor accept for a driller opening, and whose review is needed before someone takes a tour?"
+    ],
+    "riasecBoundaryNote": "Both FermatMind profiles read Holland RCI. Use that interest pattern to investigate the work. Training, site qualifications and authorization are separate decisions."
+  },
+  "topology": {
+    "title": "Follow a mine section and a rig tour through shift change",
+    "summary": "Identify the work covered, read its current document status, and leave the next team a clear owner for each open item.",
+    "ariaLabel": "How mine section records and well tour records pass to the next shift",
+    "leftZoneTitle": "Underground mine section",
+    "leftSteps": [
+      {
+        "title": "Identify the assigned section",
+        "detail": "The mine work is tied to the section and its assigned support scope. For an underground coal example the mine follows its approved roof control plan."
+      },
+      {
+        "title": "Account for the support assignment",
+        "detail": "Record what the crew can substantiate and refer any disagreement in the section paperwork. The person writing the handoff can identify an open question even when someone else must approve its disposition."
+      },
+      {
+        "title": "Leave a traceable section handoff",
+        "detail": "Name the current reference, work record and reviewer for unresolved entries. Any proposal to change the approved plan follows the mine operator’s regulatory process."
+      }
+    ],
+    "centerZoneTitle": "At shift handoff",
+    "upperBridge": {
+      "title": "What the documents cover",
+      "line1": "An assigned mine section",
+      "line2": "A well and a crew’s tour"
+    },
+    "lowerBridge": {
+      "title": "What stays open",
+      "line1": "Unreviewed questions remain visible",
+      "line2": "Field status requires separate evidence"
+    },
+    "rightZoneTitle": "Oil and gas drilling rig",
+    "rightSteps": [
+      {
+        "title": "Identify the well and tour",
+        "detail": "A drilling contractor’s tour groups the crew’s work for a defined period. The well reference and tour identify the scope of the handoff."
+      },
+      {
+        "title": "Account for activities and follow-up",
+        "detail": "The driller and assistant driller have reporting responsibilities in the AKITA example. Record issues clearly enough for the Rig Manager or assigned reviewer to identify what still needs a decision."
+      },
+      {
+        "title": "Pass on the issued record",
+        "detail": "Share the signed Tour Report and identify a pending supplement separately. The incoming crew can trace what the report covers and who owns review."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare ground support with well drilling",
+    "summary": "Start with the deliverable, workplace, tools and workday costs. Expand to see approval, entry and progression.",
+    "roleAColumn": "Roof Bolters, Mining",
+    "roleBColumn": "Rotary Drill Operators, Oil and Gas",
+    "expandButtonLabel": "Show three more rows on approvals, entry and progression",
+    "collapseButtonLabel": "Hide approvals, entry and progression",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "What your crew has to deliver",
+        "roleA": "Mine roof bolters install underground roof support. In a coal section the assignment can also cover support for the ribs, the sides of the underground opening. A shift handoff can identify the section and describe what the crew recorded and which issues still await review.",
+        "roleB": "Rotary drill operators work with the rig crew to drill a well for oil or gas. A contractor’s driller may direct the crew on tour and account for its daily activities. The Tour Report can show the work a tour covered and what the incoming crew needs referred.",
+        "defaultVisible": true
+      },
+      {
+        "id": "site",
+        "dimension": "Where the jobs are found",
+        "roleA": "The occupation is in underground mining. The mine’s commodity and jurisdiction matter to the job and training. The roof control plan example on this page concerns underground coal. Ask about the actual mine and the type of section this opening serves.",
+        "roleB": "The occupation belongs to oil and gas drilling. A land rig contractor provides one setting. Other openings may involve different rigs, employers, travel and rotations. Ask who employs the crew, where the rigs are assigned, and how long you may be away.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Equipment and documents",
+        "roleA": "The roof bolting machine, roof-support bolts and roof control plan are ordinary categories in the job. Section records and training documentation also matter. A plan reference tells the next crew which document applies to its assigned section.",
+        "roleB": "The rotary drilling rig and its driller’s console are part of the workplace. Some rigs use electronic drilling recorders. A Tour Report and its associated records help the crew attribute information to a well and tour.",
+        "defaultVisible": true
+      },
+      {
+        "id": "workday",
+        "dimension": "What can make the work hard to sustain",
+        "roleA": "Underground work can mean darkness, noise, limited space and a shift schedule tied to the mine. The available work is also tied to particular sites. Ask about actual underground time, transport to the mine and how schedules change between assignments.",
+        "roleB": "A land rig can mean weather exposure, noisy activity, long shifts and time away from home. Check where tours begin, how the rotation is assigned, and what the employer pays if the schedule changes or travel takes an extra day.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Where a decision has to go",
+        "roleA": "At a covered underground coal mine, the operator develops and follows a plan approved by the MSHA District Manager. A worker can refer a section log discrepancy to the mine’s designated reviewer. The reviewer’s log decision is separate from approval of a proposed plan revision.",
+        "roleB": "At AKITA the Driller reports to the Rig Manager and the Assistant Driller reports to the Driller and Rig Manager. The contractor assigns the crew’s work. A contractor’s internal reporting decision is distinct from the operator’s regulatory permission to drill a well.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Education, experience and training",
+        "roleA": "BLS lists a high school diploma or equivalent, no prior work in a related occupation typically, and moderate-term on-the-job training. For one experienced opening, Warrior Coal lists Kentucky Experienced Miner Certification with current retraining and bolting work within the previous 18 months.",
+        "roleB": "BLS lists no formal educational credential, less than five years of experience in a related occupation, and moderate-term on-the-job training. Prior crew assignments can be a way to build relevant experience. AKITA’s role descriptions distinguish floorhand, assistant driller and driller assignments.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progress",
+        "dimension": "How paid responsibility can change",
+        "roleA": "A mine may pay by an employer’s job classification or agreement. Ask what assignments are open while you complete employer training, how the employer verifies task readiness, and when a change in classification or shift affects base pay.",
+        "roleB": "Pay can change with the role, contractor, work location and available tours. Ask which past assignments count toward a move to a driller seat, how the employer documents that decision, and what pay applies during a temporary relief assignment.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two incoming crews get an updated file with unclear status",
+    "summary": "At one underground coal mine, the oncoming section crew receives a shift handoff and the title of a plan reference. On a separate land drilling rig, the incoming driller receives the prior Tour Report. The training scenario links the desks only by the timing of their paperwork review. Each incoming crew needs a useful handoff even though an item is missing.",
+    "triggerLabel": "Two notes arrive after the regular handoffs: ",
+    "triggerBody": "The mine’s later message attaches an unsigned list of section log corrections and mentions a draft plan change. The attachment has no reviewer decision. The land rig has a signed Tour Report for the previous tour and a transfer note about an attachment. The transfer note gives the well name but omits the tour date and author. The oncoming leads ask their outgoing counterparts to identify which records they can cite and what questions they should preserve for review.",
+    "triggerCaveat": "Review the records and the decision trail only. Neither packet confirms the state of the mine section, the well or equipment.",
+    "rows": [
+      {
+        "stage": "Explain the open mine paperwork",
+        "roleLabel": "Roof bolter",
+        "tone": "roleA",
+        "verifiedFacts": "The original section handoff has a readable plan reference and report date. The correction list is a separate attachment. The mine’s current document record still identifies the plan that the crew received.",
+        "openGaps": "Nobody documented acceptance of the correction list. The papers give no approved plan amendment and no evidence of current section conditions.",
+        "actionAndApproval": "The worker records the discrepancy and identifies the attached list as pending. The designated mine reviewer can decide which log correction to accept. Any actually proposed plan change follows the mine operator’s separate submission and approval process."
+      },
+      {
+        "stage": "Explain the open tour attachment",
+        "roleLabel": "Rotary drill operator",
+        "tone": "roleB",
+        "verifiedFacts": "The signed Tour Report identifies the well and previous tour. A note shows that an attachment was transferred. The report’s recorded scope remains identifiable.",
+        "openGaps": "The date and author of the attachment are missing. The crew cannot yet match the attachment to the report or establish what happened after that tour.",
+        "actionAndApproval": "The driller flags the attachment and asks the Rig Manager for a disposition. The assigned recorder can add a reviewed attachment to the record after the sign-off. The next tour receives the existing signed report with the pending item listed separately."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What would make both handoffs complete?",
+    "recoveryAcceptanceCriteria": "The recipients can trace the current document by date and scope and see an owner for each missing item. A correction adds an approval date and preserves the earlier entry or version. If proof is still missing, the question stays visible for the next crew.",
+    "defenseLayerNote": "The mine’s log and the rig’s Tour Report can each preserve what their authors know. Plan approval and a report supplement follow the authority of their own workplace."
+  },
+  "payAndCerts": {
+    "title": "Compare annual wages and the path to an assigned job",
+    "summary": "The national mining median is higher. The national drilling distribution extends further at the upper end. Compare the terms at the mine or contractor you could actually join.",
+    "salaryHeading": "May 2025 U.S. annual employee wage percentiles",
+    "salaryBody": "The May 2025 U.S. OEWS annual employee wage estimates at the 10th, 25th, 50th, 75th and 90th percentiles were $63,750, $71,390, $78,540, $81,860 and $92,830 for mining roof bolters. For rotary drill operators in oil and gas they were $47,010, $53,810, $67,890, $81,360 and $101,860. That is a $10,650 roof bolter median lead. At the 90th percentile, the rotary drilling figure is $9,030 higher. Both series cover the respective detailed occupations nationally and use the same release and units.\n\nOEWS measures wages on a straight-time basis. Employer-provided benefits, shift differentials and overtime premiums sit outside the published wage estimates. A mine may offer a defined classification and a shift premium. A drilling contractor may offer a base rate with different travel or rotation terms. Compare offers at an equivalent experience level and distinguish an initial training job from the occupation you hope to reach.\n\nBuild a one-year offer comparison in the same region or price the relocation explicitly. List base rate and paid hours, signed premium or allowance terms, benefits and out-of-pocket commuting or travel costs. Ask how often paid work changes between assignments. Then compare a fifth-year estimate using only progression evidence the employer can explain, along with a lower estimate in which you stay at your current classification.",
+    "certs": [
+      {
+        "name": "Underground miner and task training under MSHA Part 48",
+        "officialScope": "Subpart A covers training and retraining at underground mines within its scope. Sections 48.5 and 48.6 distinguish new and experienced miners. Section 48.7 addresses training for new tasks and explicitly covers roof and ground control machine operators. Section 48.9 requires a training record.",
+        "workplaceBoundary": "The mine operator has responsibilities for training and verifying task readiness. A certificate of training documents completed training. A state miner credential, assigned work and any further employer verification are separate questions.",
+        "verificationTips": "Ask the employer which mine and task training apply, who provides them, which previous training the employer can verify, and who documents the authorized assignment.",
+        "officialLinks": [
+          {
+            "label": "Federal underground miner training rules",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title30-vol1/pdf/CFR-2025-title30-vol1-part48-subpartA.pdf"
+          },
+          {
+            "label": "MSHA Part 48 reference guide",
+            "href": "https://www.msha.gov/sites/default/files/Training_Education/OT%2055%20-%20Part%2048%20Reference%20Guide.pdf#page=31"
+          },
+          {
+            "label": "Warrior Coal posting example",
+            "href": "https://warrior-coal-llc.breezy.hr/p/02083e0d456e-roof-bolter-operator"
+          }
+        ]
+      },
+      {
+        "name": "Underground coal mine roof control plan",
+        "officialScope": "Under 30 CFR §75.220 the covered mine operator develops and follows a roof control plan approved by the District Manager. The operator submits proposed plans and revisions for review and may implement them once approved.",
+        "workplaceBoundary": "A routine shift or section record may receive local review. A change to the approved plan itself goes to the District Manager. Different rules may apply to another underground mine sector.",
+        "verificationTips": "Ask which plan applies to the job, how the mine identifies the approved version, and who is the contact for a discrepancy. Ask who can amend a section handoff and who submits a plan revision.",
+        "officialLinks": [
+          {
+            "label": "Federal underground coal roof control plan rule",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title30-vol1/xhtml/CFR-2025-title30-vol1-part75-subpartC.html"
+          }
+        ]
+      },
+      {
+        "name": "IADC WellSharp training and drilling employer assignment",
+        "officialScope": "IADC’s WellSharp handbook makes a passed Introductory knowledge assessment a prerequisite for first-time Driller-level training. It separately describes completing the Introductory course as a recommendation for specified drilling contractor personnel.",
+        "workplaceBoundary": "A training record, a contractor’s decision to assign a rig role and an operator’s regulatory drilling permit are distinct. The Texas Railroad Commission illustrates a state-level project permit.",
+        "verificationTips": "Confirm with the contractor the course level and any current evidence required for the vacancy. Ask who verifies prior crew work and who decides when the worker is assigned as driller.",
+        "officialLinks": [
+          {
+            "label": "IADC WellSharp accreditation",
+            "href": "https://iadc.org/accreditation/wellsharp/"
+          },
+          {
+            "label": "WellSharp handbook sections 2.4.3 and 2.6.4",
+            "href": "https://iadc.org/wp-content/uploads/2023/12/WSP-01_Handbook-SecondEd_rev8.pdf#page=19"
+          },
+          {
+            "label": "Texas drilling permit FAQ",
+            "href": "https://www.rrc.texas.gov/about-us/faqs/oil-gas-faq/drilling-permit-application-faqs/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask what you will be paid to learn",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Underground mine",
+        "question": "Which parts of mine and task training are paid, and when does the position qualify for a different wage classification?"
+      },
+      {
+        "label": "Drilling contractor",
+        "question": "Are rates different for training, relief and assigned driller tours, and which travel time or expenses are paid?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check the work as well as the conditions",
+    "summary": "Collect one example of a skill you can explain and one clear question about whether the actual schedule fits you.",
+    "skillsHeading": "Skills to discuss",
+    "skillsOptions": [
+      {
+        "id": "section",
+        "label": "Tie a discrepancy to a mine section",
+        "summary": "Name the assigned section and record version. Explain how an open question would remain visible after a handoff.",
+        "interviewQuestions": [
+          "What would you want a new worker to include in a mine section handoff?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "tour",
+        "label": "Attribute a report to a well and tour",
+        "summary": "Describe how you would distinguish a signed report and a pending attachment.",
+        "interviewQuestions": [
+          "What part of the report is an assistant driller expected to own on this rig?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "scope",
+        "label": "Know who can make the decision",
+        "summary": "Show how you would refer a disagreement and document the reply without replacing the current record early.",
+        "interviewQuestions": [
+          "Who can approve a document correction and who can enter it?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check with an employer",
+    "conditionsOptions": [
+      {
+        "id": "underground",
+        "label": "Underground conditions and site access",
+        "summary": "A job at an underground mine can mean substantial underground time, low light and work at one site.",
+        "interviewQuestions": [
+          "What does a typical shift involve from arrival at the mine to departure?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "rotation",
+        "label": "Rig rotations and time away",
+        "summary": "Land rig work can require travel and an extended rotation. Compare the actual company schedule and how often it changes.",
+        "interviewQuestions": [
+          "When will the crew know its next rig location and travel arrangements?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "training",
+        "label": "Time before an assigned role",
+        "summary": "The vacancy may begin with supervised or previous-role work. Confirm how training counts toward pay and assignment.",
+        "interviewQuestions": [
+          "Who records progress, and when would the employer review a change in classification?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would an ordinary first month contain for someone with my experience?",
+      "Which decision should the newest person refer to a supervisor even after training?"
+    ],
+    "crossTrackNote": "Weigh the schedule and site you can sustain alongside your interest in equipment and crew work.",
+    "offlinePrintHint": "Write down the two offer terms you still need to confirm."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes: prepare a mine or rig paperwork handoff",
+    "summary": "Choose the desk you want to cover. Use the public references for context on document ownership. The records below contain everything you need.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Public document references: ",
+    "publicLinks": [
+      {
+        "label": "U.S. rule on underground coal roof control plan approval",
+        "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title30-vol1/xhtml/CFR-2025-title30-vol1-part75-subpartC.html",
+        "note": "Read §75.220 for plan authority only."
+      },
+      {
+        "label": "AKITA Drilling’s Driller and Rig Manager role descriptions",
+        "href": "https://www.akita-drilling.com/careers/field-positions/",
+        "note": "Read who reports daily activities and who supervises the driller."
+      }
+    ],
+    "factSummaryHeading": "Simulated record packet: ",
+    "factSummary": "Packet K7, revision 3, at 06:50 local. Four lines. M1 is the issued roof control plan reference P1 for mine section A9. M2 is a section log correction awaiting the mine reviewer’s decision. D1 is the signed Tour Report T2, covering the night tour on well W8. D2 is an unsigned supplement to T2 awaiting the Rig Manager’s review.\n\nM1 and D1 are current for this paper handoff. M2 and D2 remain open. On the mine desk, the worker can flag M2, the designated mine reviewer approves the log correction, and the records clerk enters it after approval. On the rig desk, the worker can flag D2, the Rig Manager decides on the supplement, and the assigned tour recorder enters it after approval. Current field status is unknown.",
+    "taskA": {
+      "title": "A. Hand off the mine section record",
+      "instruction": "Count the open lines, cite the current plan reference and section, and route the proposed log correction."
+    },
+    "taskB": {
+      "title": "B. Hand off the rig tour record",
+      "instruction": "Count the open lines, cite the signed report and its well and tour, and route the unsigned supplement."
+    },
+    "rubricTitle": "Check your paperwork handoff",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Meet the two common checks and both checks for your chosen role.",
+    "rubricItems": [
+      "Both: Give K7, revision 3, 06:50 local, and two open lines out of four.",
+      "Both: Keep field status unknown and infer no clearance from the papers.",
+      "Track A: Identify issued P1 for section A9 and preserve M2 as a pending log correction.",
+      "Track A: Flag it now, identify the mine reviewer as approver and name the records clerk for approved entry.",
+      "Track B: Identify signed T2 for well W8’s night tour and preserve D2 as a pending supplement.",
+      "Track B: Flag it now, identify the Rig Manager as reviewer and name the assigned tour recorder for approved entry."
+    ],
+    "sampleAnswerALabel": "Mine section handoff: ",
+    "sampleAnswerA": "At 06:50 local, packet K7 revision 3 has two of four lines open. M1 references issued plan P1 for section A9. I flag M2 as a proposed section log correction. The designated mine reviewer decides whether to approve that correction, and the records clerk enters only the approved change. The issue concerns the log and P1 remains the issued reference. This paper packet does not establish the current condition of the section or confer permission to start any work.",
+    "sampleAnswerBLabel": "Rig tour handoff: ",
+    "sampleAnswerB": "K7, revision 3, at 06:50 local has two open lines out of four. D1 is signed Tour Report T2 for the night tour at well W8. I flag D2 as an unsigned supplement and refer it to the Rig Manager for a decision. The assigned tour recorder can enter the supplement following approval. Until then the signed report remains current for the handoff. Its signature confirms the document’s status in this packet. Current field status and any clearance are unknown."
+  },
+  "tools": {
+    "title": "Choose a next step for your career decision",
+    "summary": "Use the tool that helps with the question you still have.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Explore hands-on work interests",
+        "description": "Compare your interest in hands-on, technical and record-oriented work.",
+        "purposeHint": "Use if you are choosing among several job families.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Explore work style",
+        "description": "Compare preferences for activities, settings and conditions.",
+        "purposeHint": "Use if both jobs interest you and the schedules differ.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Other occupations",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Look up roles if your opening is for continuous mining equipment or work on a service rig.",
+        "purposeHint": "Use when the vacancy calls for a different type of work.",
+        "ctaLabel": "Open career comparisons",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "tone": "neutral",
+        "title": "Keep the offer questions",
+        "description": "Save the experience, training and shift terms you want to check.",
+        "purposeHint": "Use before speaking with a mine or drilling contractor.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Roof Bolters, Mining",
+        "href": "/en/career/jobs/roof-bolters-mining"
+      },
+      {
+        "label": "Rotary Drill Operators, Oil and Gas",
+        "href": "/en/career/jobs/rotary-drill-operators-oil-and-gas"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "scope",
+      "question": "What is the main difference between a mine roof bolter and an oilfield driller?",
+      "answer": "A mine roof bolter’s assigned product is underground ground support, using roof-support equipment and materials appropriate to the job. An oil and gas driller’s assigned work contributes to drilling a well and may include coordination of a rig crew. Look at which product the employer hires you to deliver before comparing the similar vocabulary around heavy equipment."
+    },
+    {
+      "id": "first-job",
+      "question": "Can I enter either job directly after high school?",
+      "answer": "The mining occupation’s typical BLS preparation includes a diploma or equivalent and no prior related work. A specific mine may ask for recent bolter experience, as Warrior Coal does in the posting cited here. The BLS rotary drill operator row assigns no formal educational credential and some related occupational experience. Ask about the mine’s supervised entry route and the contractor’s crew vacancies."
+    },
+    {
+      "id": "transfer",
+      "question": "Will either role count as experience for the other?",
+      "answer": "You may have examples of reporting, teamwork and following a supervisor’s review process that transfer. Documented mine training applies according to the mine and the task. A drilling contractor decides whether your past crew work meets its hiring needs and which training applies. Ask each employer to match your past work against a specific new assignment."
+    },
+    {
+      "id": "commodity",
+      "question": "Does every underground mine follow the coal plan rule cited here?",
+      "answer": "The roof control plan example here comes from Part 75 and applies to covered underground coal mines. The named federal underground miner training provisions come from Part 48 Subpart A. For a mine employing you, check its commodity, applicable requirements and the actual task assigned before relying on a training record or plan reference."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare two real offers?",
+      "answer": "First compare the base rate and likely paid hours in the same labor market and at the offered level. Then price written premiums and allowances, benefits, and your own travel or relocation costs. Ask whether the mine’s training rate changes with classification or the drilling contractor’s rate changes when you take a different tour assignment. Recheck the first year and fifth year separately. Check what the mine classification offers in recognized, supervised bolter training and whether relief rig tours count toward the next assignment. A higher rate can be a poor trade if neither the training pathway nor the advancement credit is documented for the role you are considering."
+    },
+    {
+      "id": "software",
+      "question": "Where can software or AI help with a handoff in 2026?",
+      "answer": "An electronic drilling recorder can collect and display rig data. In an employer-approved workflow, a drafting tool could format a list of records already attributed to the correct tour, or help sort mine log entries for review. The responsible worker checks the identity, time and source. The designated authority still makes the decision, and field status needs its own evidence."
+    },
+    {
+      "id": "schedule",
+      "question": "What makes the schedules different enough to check before applying?",
+      "answer": "An underground mine job ties work to a particular mine and its shift structure. A land rig contractor may move crews across sites and organize tours in rotations. Ask where the opening starts, who determines schedule changes and what expenses or hours the employer covers if an assignment changes."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupation and preparation evidence",
+      "links": [
+        {
+          "label": "O*NET mining roof bolters",
+          "href": "https://www.onetonline.org/link/summary/47-5043.00"
+        },
+        {
+          "label": "O*NET oil and gas rotary drill operators",
+          "href": "https://www.onetonline.org/link/summary/47-5012.00"
+        },
+        {
+          "label": "BLS typical preparation, Table 1.2",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        },
+        {
+          "label": "BLS oil and gas workers",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/oil-and-gas-workers.htm"
+        },
+        {
+          "label": "Warrior Coal Roof Bolter Operator vacancy example",
+          "href": "https://warrior-coal-llc.breezy.hr/p/02083e0d456e-roof-bolter-operator"
+        },
+        {
+          "label": "AKITA field role descriptions",
+          "href": "https://www.akita-drilling.com/careers/field-positions/"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 U.S. wage estimates",
+      "links": [
+        {
+          "label": "Roof bolters wage estimates",
+          "href": "https://www.onetonline.org/link/localwages/47-5043.00"
+        },
+        {
+          "label": "Rotary drill operators wage estimates",
+          "href": "https://www.onetonline.org/link/localwages/47-5012.00"
+        },
+        {
+          "label": "OEWS wage and survey scope",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "approval",
+      "title": "Training, plans and project permission",
+      "links": [
+        {
+          "label": "Federal underground miner training rules",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title30-vol1/pdf/CFR-2025-title30-vol1-part48-subpartA.pdf"
+        },
+        {
+          "label": "Federal underground coal roof control plan rule",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title30-vol1/xhtml/CFR-2025-title30-vol1-part75-subpartC.html"
+        },
+        {
+          "label": "IADC WellSharp handbook",
+          "href": "https://iadc.org/wp-content/uploads/2023/12/WSP-01_Handbook-SecondEd_rev8.pdf#page=19"
+        },
+        {
+          "label": "Texas Railroad Commission drilling permit FAQ",
+          "href": "https://www.rrc.texas.gov/about-us/faqs/oil-gas-faq/drilling-permit-application-faqs/"
+        },
+        {
+          "label": "Pason electronic drilling recorder overview",
+          "href": "https://pason.com/products/electronic-drilling-recorder-edr/"
+        }
+      ]
+    }
+  ]
+}

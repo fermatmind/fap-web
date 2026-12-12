@@ -47,14 +47,19 @@ function assertUnique(items, label) {
 }
 
 function assertLinks(spec, label) {
-  const external = [
+  const citations = [
     typeof spec.matrix.hybridRoleNote === "string" ? null : spec.matrix.hybridRoleNote,
-    ...spec.payAndCerts.certs.flatMap(({ officialLinks }) => officialLinks ?? []),
     ...spec.desktopExercise.publicLinks,
     ...spec.sourceGroups.flatMap(({ links }) => links),
-    ...(spec.aiPlugin?.evidenceRecords ?? []),
   ].filter(Boolean);
-  for (const { href } of external) {
+  const external = [
+    ...spec.payAndCerts.certs.flatMap(({ officialLinks }) => officialLinks ?? []),
+    ...(spec.aiPlugin?.evidenceRecords ?? []),
+  ];
+
+  const isLocalCareerCitation = ({ href }) =>
+    spec.locale === "zh-TW" && /^\/zh-TW\/career\/jobs\/[a-z0-9]+(?:-[a-z0-9]+)*$/.test(href);
+  for (const { href } of [...citations.filter((link) => !isLocalCareerCitation(link)), ...external]) {
     const url = URL.canParse(href) ? new URL(href) : null;
     assert(href.startsWith("https://") && !/[\s\\]/.test(href) && url?.hostname && !url.username && !url.password,
       `${label}: invalid HTTPS link ${href}`);

@@ -1,0 +1,561 @@
+{
+  "locale": "en",
+  "pairId": "recreation-workers-vs-residential-advisors",
+  "shortTitle": "Recreation Workers vs. Residential Advisors",
+  "title": "Recreation Workers vs. Residential Advisors: Lead the Event or Support the People Who Live There?",
+  "description": "Compare U.S. recreation workers and residential advisors by responsibilities, working hours, entry requirements, wages and a paper common-room handoff.",
+  "authorName": "FermatMind Editorial",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "When an evening event ends, somebody has to put the common room back in order. Somebody else needs to know how the handoff affects the people who live there. Choose recreation work if you want to plan, lead and close out activities. Choose residential advising if you want an ongoing role with a resident community, including duty coverage, referrals and follow-up after events. A residence hall can employ people to do both. Ask which part of the week the actual job covers.",
+    "roleA": {
+      "badgeTitle": "Lead and close out the program",
+      "riasecLabel": "Holland SER",
+      "aliases": "Recreation Worker, Recreation Leader, Program Aide",
+      "keywords": "Program calendar, room reservation, materials checklist, event closeout"
+    },
+    "roleB": {
+      "badgeTitle": "Keep residence support available between events",
+      "riasecLabel": "Holland SCE",
+      "aliases": "Residential Advisor, Resident Assistant, Hall Coordinator",
+      "keywords": "Common room, duty log, quiet hours, facilities work order"
+    },
+    "riasecBoundaryNote": "Both profiles put social interests first. These preferences can help you think about group facilitation and ongoing community support. They leave separate questions about eligibility, boundaries and your ability to sustain a recurring schedule.",
+    "interviewBoundaryTitle": "Ask who keeps the record after the room empties",
+    "interviewBoundaryQuestions": [
+      "Which responsibilities end when the activity closes, and which continue through the next residence shift?",
+      "Who can approve a booking change or a resident notice, and who updates the corresponding record?",
+      "If this is a live-in or seasonal job, what happens to housing, hours and duties between terms?"
+    ]
+  },
+  "topology": {
+    "title": "Follow a common room from program booking to residence duty",
+    "summary": "The room schedule connects two teams. An activity leader needs time to run and close the session. A residential advisor needs to know which concerns remain open and who will deal with them after the program team leaves.",
+    "ariaLabel": "Program room use and residential duty handoff with distinct approval and facilities records",
+    "leftZoneTitle": "Program event",
+    "leftSteps": [
+      {
+        "title": "Read the whole room reservation",
+        "detail": "The program calendar should show more than the start and end of activity. A reservation can include setup and return time. Compare the event plan and approved window before a proposed change goes to the supervisor."
+      },
+      {
+        "title": "Lead the activity and preserve the materials record",
+        "detail": "Use the activity plan and supplies list, then record what the team has finished and which materials or room-use items still need attention. The next staff member can use the same record to check any promised change."
+      },
+      {
+        "title": "Close the session on the approved terms",
+        "detail": "Record the room condition and return status. If the event needs more time or a different room, route the change to the person who can approve it. The activity report should show the decision only after it is made."
+      }
+    ],
+    "centerZoneTitle": "Room availability connects both assignments",
+    "upperBridge": {
+      "title": "From the program",
+      "line1": "Approved time, activity end, return work",
+      "line2": "Give the next shift the facts it can use"
+    },
+    "lowerBridge": {
+      "title": "From residence life",
+      "line1": "Duty handoff and facilities status",
+      "line2": "Keep resident communication and repair decisions separate"
+    },
+    "rightZoneTitle": "Residential duty",
+    "rightSteps": [
+      {
+        "title": "Check what the residence shift inherits",
+        "detail": "Read the duty log or community calendar. Find out which parts of the room schedule are confirmed, and whether the previous shift left a resident question or service request open."
+      },
+      {
+        "title": "Route facility and resident questions to the right team",
+        "detail": "A residential advisor can report a common-area problem and record its reference. Facilities owns the repair status. Questions about community policy or a resident-facing notice may need review by residence life."
+      },
+      {
+        "title": "Document what the next worker can rely on",
+        "detail": "The next shift needs the issue, the current status and who has to make the remaining decision. Store only the details appropriate to the record and role. An update from facilities carries a different meaning from a proposed community announcement."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare a program shift with a residential appointment",
+    "summary": "Both jobs can involve designing events. The difference is what else remains on your desk. Review the posting for timing, reporting and how much work continues once a group activity ends.",
+    "roleAColumn": "Recreation worker",
+    "roleBColumn": "Residential advisor",
+    "expandButtonLabel": "Show three more dimensions: Authority, Entry, Work settings",
+    "collapseButtonLabel": "Hide Authority, Entry, Work settings",
+    "rows": [
+      {
+        "id": "work",
+        "dimension": "What you hand off",
+        "roleA": "A completed activity or session record with attendance, supplies, open questions and room condition. The next employee should be able to see whether the reservation was used as approved and whether materials still need sorting or return.",
+        "roleB": "A duty note, referral or service request that the next shift or a supervisor can act on. An advisor can lead a group event but also hands off questions about the community, an issue affecting shared space or work the next shift still needs to check.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Common tools and documents",
+        "roleA": "A program calendar, roster, room reservation and materials checklist help the team see what needs attention. An event plan can also identify which staff member leads the activity and which work belongs before or after participant time.",
+        "roleB": "A duty log, residence life policies and the facility’s work order or referral record. A scheduled community activity might have a proposal and attendance file of its own. Ask which records staff share at shift change and which require limited access.",
+        "defaultVisible": true
+      },
+      {
+        "id": "schedule",
+        "dimension": "Conditions and likely points of friction",
+        "roleA": "Some roles involve outdoor weather, noise and repeated setup, and camps or evening classes can change the weekly schedule. Ask about how many weeks and hours the program guarantees and whether preparation or return time is part of the paid shift.",
+        "roleB": "A campus position can be live-in with overnight or weekend rotations. Ongoing resident needs can interrupt time you expected to keep off duty. Ask what counts as assigned hours, how backup works and how the employer protects time for other commitments.",
+        "defaultVisible": true
+      },
+      {
+        "id": "review",
+        "dimension": "How the next worker verifies your work",
+        "roleA": "The room schedule matches the approved plan and the return record shows which tasks are done. A colleague can see what starts next and whether the program still needs to request a facility or supervisor decision.",
+        "roleB": "The duty record shows what was observed, who has received a request and which response still needs a decision. A facilities ticket marked received does not establish repair or approval for any new event.",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "Authority",
+        "roleA": "A worker can prepare ordinary program changes within assignment and take an exception to the supervisor. The person approving the reservation or change may be different from the person who updates the calendar or sends an announcement.",
+        "roleB": "A residential advisor can document a concern, communicate approved information or make a referral. A residence director, conduct office or facilities team may have its own decisions. Read local quiet hours and defer out-of-scope incident or housing questions.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry",
+        "roleA": "San Diego’s parks department gives a no-experience entry example for its Recreation Aide role. Other city classifications, such as Philadelphia’s Recreation Leader Trainee, can ask for a degree or accepted substitution. Check the actual employer’s terms.",
+        "roleB": "A campus RA position can be tied to enrollment, grades, training and a live-in appointment. UCLA supplies a specific example. Residential jobs in other institutions can use different requirements. Look for the advertised hours, background checks and work setting.",
+        "defaultVisible": false
+      },
+      {
+        "id": "sites",
+        "dimension": "Work settings",
+        "roleA": "Community centers, parks, camps, nonprofits and facilities with activity programs vary in their season, age groups, space and work calendar. The practical distinction is which group you work with and which parts of the day belong to program operation.",
+        "roleB": "Colleges, secondary-school residence halls and group homes can use related job titles. A student RA role and a full-time residential staff position can look quite different in hiring, duty schedule and authority. Read the work description with the employment terms.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A late activity closeout lands on the residence duty log",
+    "summary": "In this training example, a game night has ended in a common room and the program team has a materials return still open. The residence shift has a maintenance receipt for the same room but no completed service record. The two teams need to know what they can say about the next booking.",
+    "triggerLabel": "Two records remain open: ",
+    "triggerBody": "The program sheet lists materials still awaiting return. The residence paperwork contains a receipt from facilities but no confirmed repair, revised booking or approved resident notice.",
+    "triggerCaveat": "The decisions below belong to this demonstration. Real work follows the approved facility and residence-life roles.",
+    "rows": [
+      {
+        "stage": "Leave the event closeout readable",
+        "roleLabel": "Recreation worker",
+        "tone": "roleA",
+        "verifiedFacts": "The event is over and the materials checklist remains incomplete.",
+        "openGaps": "The return status and any change to later room use are unconfirmed.",
+        "actionAndApproval": "The recreation worker records the open items. The program supervisor approves any reservation change, and the coordinator updates the program calendar."
+      },
+      {
+        "stage": "Record what facilities has confirmed",
+        "roleLabel": "Residential advisor",
+        "tone": "roleB",
+        "verifiedFacts": "Facilities sent a receipt. The residence shift can preserve the ticket reference.",
+        "openGaps": "No completion has been recorded, and a resident-facing notice is not approved.",
+        "actionAndApproval": "The advisor logs the issue for the next shift. The residence director approves a local notice and the housing coordinator issues it. Facilities owns its service closure."
+      },
+      {
+        "stage": "Give the next shift a clear decision trail",
+        "roleLabel": "Residential advisor",
+        "tone": "roleB",
+        "verifiedFacts": "Each paper belongs to a different work area. Both refer to the same room.",
+        "openGaps": "The later booking and facilities status need their own evidence.",
+        "actionAndApproval": "Keep the approved booking and notice traceable to their decision owners. Mark the facilities request complete only when its separate record supports that status."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What evidence can the next shift rely on?",
+    "recoveryAcceptanceCriteria": "The program record shows whether materials returned and the approved room time. The duty log shows what the next shift inherits and who has approved any notice. A facilities update is counted as complete only when its own record supports the claim.",
+    "defenseLayerNote": "Room readiness, materials return and a completed service request can affect the next group. Each has a separate record and approval boundary."
+  },
+  "payAndCerts": {
+    "title": "Compare wage ranges with actual housing, hours and entry terms",
+    "summary": "A summer recreation job, a campus appointment with housing and a full-time residential job do not follow one pay model. Read the national comparison, then use the employer’s written terms to price an offer.",
+    "salaryHeading": "National annual wages and what your appointment actually pays",
+    "salaryBody": "The recreation worker 75th percentile, $43,470, is $1,230 above the residential advisor median. May 2025 U.S. BLS OEWS contains two separate detailed occupation rows: Recreation Workers, SOC 39-9032, and Residential Advisors, SOC 39-9041. In P10/P25/P50/P75/P90 order, U.S. annual wages are $27,600/$31,780/$36,560/$43,470/$50,410 for recreation workers and $29,870/$35,510/$42,240/$49,920/$61,060 for residential advisors. The common release, national geography and USD per year units make the published median difference of $5,680 comparable at that level. The figures describe gross straight-time wages for covered employees, excluding overtime premiums, shift differentials and employer benefit costs. The residential row is broader than student resident assistants, and a student stipend with room terms has its own value.\n\nFor recreation work, confirm hourly or salaried pay, paid setup and closeout, schedule variability, seasonal weeks and any required training. For residential work, confirm whether compensation consists of salary, hourly pay or a student stipend, with any room benefit shown separately. William & Mary lists a stipend and room rent for its resident assistant role and gives different terms for another housing job. Check who covers employee costs, any confirmed supplements, duty rotation and whether the job continues between academic terms.\n\nFor comparable local opportunities, calculate guaranteed cash and paid time for an ordinary month and a lean month or for the full appointment if it is seasonal. Value a housing benefit separately using the costs you would actually avoid, and ask the relevant office how accepting it could affect student aid. Compare the effect of late shifts, relocation, commute and any weeks without work. Before comparing advertised rates, confirm how each offer handles training, paid preparation, residence duty and benefits.",
+    "certs": [
+      {
+        "name": "Local recreation hiring requirements",
+        "officialScope": "Employers set the minimum for the named recreation job. San Diego lists a Recreation Aide with no required experience and a minimum age of 15½. Philadelphia’s Recreation Leader Trainee classification includes paths through the stated college education or permitted substitution.",
+        "workplaceBoundary": "Safety training or a program certificate may be an employer requirement. Check the role’s application conditions and which entrusted duties you take on after training. A general recreation certificate has no universal hiring effect.",
+        "verificationTips": "Ask which qualifications have to be documented at application and which training is part of paid orientation.",
+        "officialLinks": [
+          {
+            "label": "San Diego recreation hiring examples",
+            "href": "https://www.sandiego.gov/parks-and-recreation-employment/jobs"
+          },
+          {
+            "label": "Philadelphia recreation leader trainee classification",
+            "href": "https://www.phila.gov/departments/office-of-human-resources/job-specs/9D10.htm"
+          }
+        ]
+      },
+      {
+        "name": "Student residential appointment and supervised responsibilities",
+        "officialScope": "UCLA’s part-time, live-in resident assistant example requires current UCLA undergraduate or graduate enrollment at application, continued full-time enrollment during the job, a 2.3 cumulative GPA and academic and conduct standing. Its appointment has additional screening requirements.",
+        "workplaceBoundary": "The student appointment does not describe every U.S. residential role. A university may use a residence director and facilities team for different decisions. Read the employer’s reporting, duty, training and residency terms to understand what the employee can do.",
+        "verificationTips": "If the role is live-in, verify enrollment and work eligibility, scheduled duties, mandatory training, room terms and what happens between terms.",
+        "officialLinks": [
+          {
+            "label": "UCLA resident assistant job description",
+            "href": "https://reslife.ucla.edu/employment/resident-assistant-job-description"
+          },
+          {
+            "label": "William & Mary resident assistant role",
+            "href": "https://www.wm.edu/offices/residencelife/student-employment-resources/opportunities/resident-assistant.php"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the terms attached to the two work weeks",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Expected hours",
+        "question": "Which preparation, training and overnight or weekend hours belong to the appointment?"
+      },
+      {
+        "label": "Eligibility",
+        "question": "Is the position tied to enrollment, hiring at a fixed age or a documented training requirement?"
+      },
+      {
+        "label": "Housing and pay",
+        "question": "Which parts are guaranteed cash and which are housing or other terms I should price separately?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with the common-room return sheet",
+    "summary": "Choose the program closeout or the residential duty handoff. Compare the times and paperwork in this made-up case only.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Optional document examples: ",
+    "publicLinks": [
+      {
+        "label": "Cupertino facility setup and cleanup fields",
+        "href": "https://www.cupertino.gov/files/assets/city/v/1/parks-and-recreation/documents/parks-and-facilities/indoor-facilities/rental-application-form-08.18.26_fill.pdf#page=1",
+        "note": "Read the timing fields for how a reservation can account for room return."
+      },
+      {
+        "label": "George Mason housing request status",
+        "href": "https://housing.gmu.edu/submit-your-maintenance-request",
+        "note": "Read for the distinction between a request and evidence of completion."
+      }
+    ],
+    "factSummaryHeading": "Training room record: ",
+    "factSummary": "Paper room sheet W9, revision 3, reviewed at 18:50 local. A program is scheduled to end at 19:25 and the return checklist estimates 25 minutes. Approved room use ends at 19:40. There is no extension or confirmed alternate location.\n\nFacilities ticket H2 was acknowledged. The packet provides no completion or repair estimate. No resident notice has been approved.\n\nThe recreation worker reports the timing conflict now. The program supervisor approves any reservation change and the program coordinator updates the approved calendar. The residential advisor logs the room and ticket status. The residence director decides any local notice, and the housing coordinator posts it. Facilities owns work-order closure.",
+    "taskA": {
+      "title": "Program closeout note",
+      "instruction": "Calculate the earliest projected return time, identify the room conflict, and state who can approve and record a reservation change."
+    },
+    "taskB": {
+      "title": "Residence duty handoff",
+      "instruction": "Carry the timing conflict and H2 into the duty log. Name the notice decision and posting roles, and preserve the facilities boundary."
+    },
+    "rubricTitle": "Check the room and service records",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Choose one track and meet both shared checks plus both checks for that track.",
+    "rubricItems": [
+      "Both: Identify W9 and its revision and local snapshot time. Calculate a 19:50 return, ten minutes past the approved room window.",
+      "Both: Leave the extension, alternate location and facilities completion or estimate unconfirmed.",
+      "Track A: Report the schedule conflict and leave the proposed change pending.",
+      "Track A: Identify the program supervisor for approval and the program coordinator for a calendar update.",
+      "Track B: Log H2 as acknowledged, keep its closure with Facilities and preserve the unresolved room timing.",
+      "Track B: Identify the residence director for notice approval and the housing coordinator for posting."
+    ],
+    "sampleAnswerALabel": "Program note sample: ",
+    "sampleAnswerA": "W9 revision 3 at 18:50 local. The 19:25 program end plus the 25 minutes on the return checklist gives a projected return at 19:50. That is ten minutes beyond the approved 19:40 end. I am reporting this scheduling conflict. An extension and alternate room remain unconfirmed. H2 has no repair estimate or completed status. The program supervisor makes the reservation decision, and the program coordinator posts an approved calendar change. I am leaving the current room approval in place while the request is pending.",
+    "sampleAnswerBLabel": "Residence duty sample: ",
+    "sampleAnswerB": "In W9 revision 3 reviewed at 18:50 local, the room would be ready at 19:50 if the listed end and return time hold. That is ten minutes after the 19:40 reservation end. I am logging the conflict in the duty handoff and recording H2 as acknowledged. No repair estimate, completion, extension or alternate is confirmed. Facilities owns the work-order closure. A local notice needs the residence director’s decision, then the housing coordinator can post it. The notice remains pending."
+  },
+  "checklist": {
+    "title": "Check what you can demonstrate and what you can live with",
+    "summary": "Use separate examples for each list. A good program plan can show organizational skill while the role still has a schedule you need to verify.",
+    "skillsHeading": "Evidence of skill",
+    "skillsOptions": [
+      {
+        "id": "calendar",
+        "label": "Account for all of the room time",
+        "summary": "Show how setup and return time fit around a scheduled activity.",
+        "interviewQuestions": [
+          "Which part of the room confirmation covers preparation and return?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "duty",
+        "label": "Write a useful duty handoff",
+        "summary": "Keep the room status, next owner and unresolved notice in separate lines.",
+        "interviewQuestions": [
+          "Who reads the duty log and checks updates after a shift ends?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "records",
+        "label": "Keep a service request distinct from the fix",
+        "summary": "Give a request reference and the status the official record shows.",
+        "interviewQuestions": [
+          "How does the team verify that a shared-space issue is resolved?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to weigh",
+    "conditionsOptions": [
+      {
+        "id": "season",
+        "label": "Match a seasonal schedule to your budget",
+        "summary": "Compare after-school, weekends and peak periods with the promised paid time.",
+        "interviewQuestions": [
+          "Can you describe the typical low- and high-hours weeks?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "overnight",
+        "label": "Live with the boundaries of a resident role",
+        "summary": "Ask when duty begins and ends, who handles the next shift and which calls stay outside your assigned hours.",
+        "interviewQuestions": [
+          "Which duty shifts are expected and when can you switch or ask for backup?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "supervision",
+        "label": "Work with several decision owners",
+        "summary": "A program supervisor, residence director and facilities staff may be different people. Think about whether you enjoy coordinating that follow-up.",
+        "interviewQuestions": [
+          "What do I do if two teams have different information about the same room?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "How do new employees learn which situations they can resolve themselves?",
+      "What documents are handled on a regular week by this position?"
+    ],
+    "crossTrackNote": "You might enjoy building community without wanting a live-in appointment. Compare the conditions separately from your interest in the work.",
+    "offlinePrintHint": "Bring an example of a clear handoff and a short list of appointment questions."
+  },
+  "faqs": [
+    {
+      "id": "same",
+      "question": "Do residential advisors run recreation programs?",
+      "answer": "In UCLA’s resident assistant role, planning social and educational programs is part of the job. The ongoing role can also require duty coverage, resident support and referral records. A recreation worker can lead events for the same group without taking on the residence shift. Read the vacancy for which responsibilities persist after the event ends."
+    },
+    {
+      "id": "eligibility",
+      "question": "Is every residential advisor job a student position?",
+      "answer": "No. Campus resident assistant roles can require enrollment, an academic standing threshold and residence in the assigned community. The occupational category also covers other residential settings. Check the actual employer’s minimum requirements and whether the position includes live-in conditions, particular working hours or case-support duties."
+    },
+    {
+      "id": "wages",
+      "question": "How should you compare an hourly recreation job with a campus stipend?",
+      "answer": "List the job’s cash rate or stipend, paid hours, length of the appointment and extra pay or benefits that are confirmed. Ask whether program leadership, supervision or a change to a different residential appointment affects future compensation. If an opportunity offers only routine setup or overnight coverage without access to the core work you want, ask which new responsibilities are actually available. Use same-city offers at comparable levels and price your monthly cash, opportunity cost and any housing benefit you would otherwise pay. Keep financial aid and uncertain hours visible as separate items."
+    },
+    {
+      "id": "escalation",
+      "question": "Who owns repairs or a schedule exception in a shared residence space?",
+      "answer": "Ask the institution which office owns each decision. A recreation worker may report a problem and ask the program supervisor to approve a revised reservation. A residential advisor can refer a housing issue through the assigned channel. Facilities may own the repair status and a residence director may own the notice. Posting an acknowledgment does not establish completion."
+    },
+    {
+      "id": "automation",
+      "question": "What can scheduling tools or AI help with in 2026?",
+      "answer": "A room calendar can compare booked times and a work-order platform can display status. George Mason’s housing service offers an example of work-order progress notifications. A text tool can organize a practice note. Staff still confirm approval and the official status, choose the right recipient and keep information appropriate to the purpose. The software example does not establish adoption of AI."
+    },
+    {
+      "id": "fit",
+      "question": "What should you watch for after training?",
+      "answer": "Notice the recurring demands. Recreation work can be hard to sustain if repeated setup or unpredictable seasonal hours conflict with your needs. In residential work, on-duty interruptions or continued follow-up can matter more than the community events you initially expected. Ask about relief, review and the actual hours before judging the whole occupation from one shift."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build a program return file or a residence duty binder",
+    "summary": "Use public examples to understand document purpose. Make all schedules, room labels and people letters up, and give a reader a small paper file they can trace.",
+    "tracks": [
+      {
+        "id": "program",
+        "title": "Program room and materials records",
+        "badge": "Recreation",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the Cupertino reservation example to design a room-time record with setup, activity and cleanup clearly identified. Use invented rooms and dates."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build a materials return ledger for three events. Include one unresolved item and identify which role approves a decision about it."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Compare two schedule revisions and write a review note about an overlap. Preserve the original decision and leave a proposed change separate."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Give a reader a closeout folder. Ask them to find the approved end time and one unresolved materials responsibility without talking to you."
+          }
+        ]
+      },
+      {
+        "id": "residence",
+        "title": "Residence duty and facilities records",
+        "badge": "Residential advising",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the William & Mary role description and George Mason status page. Make a duty log that separates a resident question, a facilities issue and a proposed notice."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create three paper work-order entries. Give them different statuses and write which facts would be needed before counting one as closed."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Make a residence shift handoff with two open decisions. Identify who can approve a notice and who can record facilities completion."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Ask a reader to identify the difference between a received work order and a completed one. Improve any note that mixes those states or includes unnecessary personal details."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupations and employer roles",
+      "links": [
+        {
+          "label": "BLS Recreation Workers",
+          "href": "https://www.bls.gov/OOH/personal-care-and-service/recreation-workers.htm"
+        },
+        {
+          "label": "O*NET Residential Advisors",
+          "href": "https://www.onetonline.org/link/summary/39-9041.00"
+        },
+        {
+          "label": "San Diego recreation roles",
+          "href": "https://www.sandiego.gov/parks-and-recreation-employment/jobs"
+        },
+        {
+          "label": "Philadelphia recreation trainee",
+          "href": "https://www.phila.gov/departments/office-of-human-resources/job-specs/9D10.htm"
+        },
+        {
+          "label": "UCLA resident assistant requirements",
+          "href": "https://reslife.ucla.edu/employment/resident-assistant-job-description"
+        },
+        {
+          "label": "William & Mary resident assistant",
+          "href": "https://www.wm.edu/offices/residencelife/student-employment-resources/opportunities/resident-assistant.php"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "National wages and methods",
+      "links": [
+        {
+          "label": "U.S. Recreation Workers wage table",
+          "href": "https://www.onetonline.org/link/localwages/39-9032.00"
+        },
+        {
+          "label": "U.S. Residential Advisors wage table",
+          "href": "https://www.onetonline.org/link/localwages/39-9041.00"
+        },
+        {
+          "label": "BLS May 2025 wage methodology",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Program calendar and residence handoff examples",
+      "links": [
+        {
+          "label": "Cupertino room application timing",
+          "href": "https://www.cupertino.gov/files/assets/city/v/1/parks-and-recreation/documents/parks-and-facilities/indoor-facilities/rental-application-form-08.18.26_fill.pdf#page=1"
+        },
+        {
+          "label": "George Mason facilities work-order status",
+          "href": "https://housing.gmu.edu/submit-your-maintenance-request"
+        },
+        {
+          "label": "UCLA housing policies",
+          "href": "https://reslife.ucla.edu/rules/on-campus-housing-regulations"
+        }
+      ]
+    }
+  ],
+  "tools": {
+    "title": "Choose what to check next",
+    "summary": "Look at your interests and work style, compare an adjacent job or collect the questions you want to bring to an interview.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Explore your work interests",
+        "description": "Compare your interest pattern across work activities.",
+        "purposeHint": "Use if you are comparing a variety of group and community settings.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Compare your preferred work setting",
+        "description": "Explore preferences connected to work activities, style and conditions.",
+        "purposeHint": "Use if you want to compare scheduled event work with ongoing residence duty.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two other roles",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Try a different pair",
+        "description": "Compare two occupations if a job ad uses a different title.",
+        "purposeHint": "Use to compare another recreation, housing or community support job mentioned in a posting.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "tone": "neutral",
+        "title": "Keep an interview checklist",
+        "description": "Save the conditions, pay terms and approval questions you want to clarify.",
+        "purposeHint": "Use to save questions about paid hours, the living arrangement and role boundaries.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Recreation Workers",
+        "href": "/en/career/jobs/recreation-workers"
+      },
+      {
+        "label": "Residential Advisors",
+        "href": "/en/career/jobs/residential-advisors"
+      }
+    ]
+  }
+}

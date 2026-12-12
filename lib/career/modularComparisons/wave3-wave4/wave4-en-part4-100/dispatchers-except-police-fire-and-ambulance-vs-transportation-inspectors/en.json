@@ -1,0 +1,562 @@
+{
+  "pairId": "dispatchers-except-police-fire-and-ambulance-vs-transportation-inspectors",
+  "locale": "en",
+  "title": "Dispatcher vs. Transportation Inspector: Plan the Work or Document the Findings?",
+  "shortTitle": "Dispatcher vs. Transportation Inspector",
+  "description": "Compare U.S. dispatch and transportation inspection by daily work, authority, pay and career entry. Try both sides of a fleet records handoff.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A truck is listed for a delivery, but the latest inspection document belongs to a different vehicle. One person updates what the team can plan around. Another determines what the inspection record actually establishes. Choose dispatch if you like organizing people and equipment when the plan keeps changing. Choose transportation inspection if you like gathering evidence, applying a standard and defending a written finding. This dispatcher comparison covers nonemergency dispatch, which includes freight, transit and field service, and excludes police, fire and ambulance dispatch. The inspector occupation includes several modes. The shared example here is a covered U.S. highway fleet, with separate rail and aviation examples for career entry.",
+    "roleA": {
+      "badgeTitle": "Dispatcher",
+      "riasecLabel": "Holland CRE",
+      "aliases": "Examples include fleet dispatcher, truck dispatcher and service dispatcher. Titles can also cover a transit control-room job or dispatch for utility and repair technicians.",
+      "keywords": "Assignments, radio and telephone, route status, schedule changes"
+    },
+    "roleB": {
+      "badgeTitle": "Transportation Inspector",
+      "riasecLabel": "Holland CRI",
+      "aliases": "Look for a mode and a scope beside the title. Commercial vehicle periodic inspector, cargo inspector, railroad safety inspector and aviation safety inspector can point to distinct work.",
+      "keywords": "Equipment identity, inspection evidence, findings report, qualification"
+    },
+    "interviewBoundaryTitle": "One question to ask each employer",
+    "interviewBoundaryQuestions": [
+      "For dispatch, who can place or lift an internal asset hold, and what dated record does the assignment board show?",
+      "For inspection, which equipment and inspection type would my own name appear on, and what must I demonstrate before that assignment?"
+    ],
+    "riasecBoundaryNote": "The Holland labels summarize interests. The evidence that you can do either job comes from your work, relevant experience and any required qualifications."
+  },
+  "topology": {
+    "title": "Where the schedule and the findings meet",
+    "summary": "A fleet can run one shared system while keeping two different outputs. Inspectors create the source findings. Dispatchers use the right evidence to keep the assignment picture current. In a highway fleet, a driver vehicle inspection report (DVIR), a qualified periodic inspection report and an official roadside report are separate records.",
+    "ariaLabel": "Two pathways connecting an assignment record to an inspection finding",
+    "leftZoneTitle": "Dispatch: maintain the assignment picture",
+    "leftSteps": [
+      {
+        "title": "Read the work order",
+        "detail": "Identify who needs service, the time window and the personnel or equipment needed. For a utility crew this could be a technician and a particular service vehicle. For scheduled transit it could be a coach and a driver who covers a block."
+      },
+      {
+        "title": "Reconcile the dispatch board",
+        "detail": "Record the source and freshness of each important status. An on-time label can describe a trip whose vehicle record still has an open question. Have someone with the right remit address that question while you keep the schedule record intelligible."
+      },
+      {
+        "title": "Leave a usable shift log",
+        "detail": "Separate assignments, customer updates and unresolved items. In a busy service operation the next shift needs the last confirmed plan, a timestamp and who owes the next response. A later reader should be able to reconstruct the change."
+      }
+    ],
+    "centerZoneTitle": "Shared handoff: one vehicle ID",
+    "upperBridge": {
+      "title": "Scheduling depends on evidence",
+      "line1": "Send a concrete vehicle ID and record reference when a status needs confirmation.",
+      "line2": "A dated match matters more than a reused asset nickname."
+    },
+    "lowerBridge": {
+      "title": "Findings keep their author",
+      "line1": "Link the inspection result to the assignment record with its scope intact.",
+      "line2": "A dispatcher can relay what the report says. A qualified inspector certifies their periodic report."
+    },
+    "rightZoneTitle": "Inspection: maintain the evidence trail",
+    "rightSteps": [
+      {
+        "title": "Identify the unit and inspection type",
+        "detail": "A roadside examination, a periodic report and a driver's condition report each answer a different question. Start with the relevant vehicle or equipment, the date and the type of record before making comparisons."
+      },
+      {
+        "title": "Record findings with the proper scope",
+        "detail": "In a covered commercial motor vehicle periodic inspection, the qualified inspector documents components and findings and certifies the report's accuracy and completeness. A railroad inspector or cargo inspector works under a different assignment and evidence standard."
+      },
+      {
+        "title": "Pass the result to the correct owner",
+        "detail": "Send the finding with the record identity and any missing evidence. A carrier's internal fleet status goes to its designated owner. Formal enforcement belongs to authorized personnel and has its own documented process."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Seven differences that show up on a shift",
+    "summary": "Start with the four visible rows. Expand employer, entry and work-pressure details once you know which daily output you prefer.",
+    "roleAColumn": "Dispatcher",
+    "roleBColumn": "Transportation Inspector",
+    "expandButtonLabel": "Show 3 more rows: employers, entry, and work pressure",
+    "collapseButtonLabel": "Hide employers, entry, and work pressure",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "The work you turn in",
+        "defaultVisible": true,
+        "roleA": "A dispatch record ties a work order to a person, an asset and a time. The next desk needs to know which commitment was made, what changed and which acknowledgment is still outstanding. In field service that may be a missed appointment. In transit it may be a service delay with a separate operations note.",
+        "roleB": "An inspection record ties findings to a particular asset, load or operation and identifies the basis for the report. For a highway periodic inspection, the report identifies the inspector, the carrier or equipment provider, the date and the vehicle. It also states what was examined and the result."
+      },
+      {
+        "id": "equipment",
+        "dimension": "Daily tools and materials",
+        "defaultVisible": true,
+        "roleA": "A dispatch board, work orders, a time-stamped event log, telephone or radio and a vehicle location display can all feed a shift. A dispatcher needs to distinguish a live call, a device status and a promise someone has actually received. Practice describing the source before describing the conclusion.",
+        "roleB": "A highway fleet can make equipment IDs, a periodic inspection report and separate maintenance records available at the same desk. In the field, tools and reference standards depend on the equipment and inspection assignment. An employer can explain which observations you personally make and which results reach your report from another role."
+      },
+      {
+        "id": "authority",
+        "dimension": "Who can sign or approve",
+        "defaultVisible": true,
+        "roleA": "Dispatch control can include issuing and revising work assignments inside the employer's roster rules. It gives you a basis to communicate the plan. An inspector's certified periodic inspection report, an authorized officer's roadside order and a dispatch entry retain their separate identities even when all three are visible in the same system.",
+        "roleB": "A qualified periodic inspector is responsible for the report they sign. Under the FMCSA framework, authorized personnel document in-operation inspections on a Driver Vehicle Examination Report and can issue a formal out-of-service order. An employee who checks periodic reports does not thereby receive roadside enforcement authority."
+      },
+      {
+        "id": "handoff",
+        "dimension": "The moment you hand work over",
+        "defaultVisible": true,
+        "roleA": "An unexplained change on a schedule is a communication problem even when the underlying vehicle record is accurate. A useful handoff marks the last confirmed state, separates a pending ticket from a current assignment and names the desk that can answer the open question.",
+        "roleB": "A report without a reliable equipment match cannot support a finding about that equipment. Keep the difference between an incomplete record and a documented defect. A credible handoff identifies the missing piece without turning the absence of a document into a diagnostic conclusion."
+      },
+      {
+        "id": "employers",
+        "dimension": "Where employers sit",
+        "defaultVisible": false,
+        "roleA": "The occupation includes local transit operations, freight carriers and service organizations that send people out to installations or repairs. Treat employer cycles as separate. School calendars, freight peaks and a round-the-clock repair schedule create different rosters and demand patterns. A single dispatch description does not establish a national schedule.",
+        "roleB": "Covered highway fleets and commercial facilities may employ qualified periodic inspectors. State or federal enforcement and rail or aviation organizations have distinct titles and hiring standards. A fleet can have recurring periodic work, and an agency can organize inspection by discipline or geography. Compare actual vacancies before assuming a local path."
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry path and proof of readiness",
+        "defaultVisible": false,
+        "roleA": "Licking County, Ohio, lists a high school diploma or equivalent plus three to six months of related experience or training, or an equivalent combination. O*NET puts this occupation in Job Zone 1–2. A clean event log shows whether you can untangle changes, capture acknowledgments and brief the next shift.",
+        "roleB": "New York State DOT accepts several routes for its Motor Vehicle Inspector job. One is three years repairing or mechanically inspecting qualifying buses or heavy trucks, including a year of antilock brake systems experience. Another combines an associate degree in automotive or diesel technology with a year of the specified experience. Other inspection specialties have their own requirements."
+      },
+      {
+        "id": "pressure",
+        "dimension": "Workplace friction and hours",
+        "defaultVisible": false,
+        "roleA": "A dispatch desk can feel like a queue of interruptions. A customer needs a new time while a driver calls back and a supervisor asks what is still open. Ask about staffed relief, nights and weekends, escalations during a solo shift and whether off-shift response time is paid.",
+        "roleB": "An inspection role can combine physical access around equipment, field travel and report writing. An FRA career example explicitly describes frequent travel. A periodic fleet inspection assignment at a single shop can have a different pattern. Ask about days away, who handles access and whether report time is built into the workload."
+      }
+    ],
+    "hybridRoleNote": {
+      "prefix": "The ",
+      "linkLabel": "Licking County transit dispatcher posting",
+      "href": "https://lickingcounty.gov/depts/human/jobdetails.htm?JobID=47",
+      "suffix": " combines scheduling with fare reconciliation and visible damage checks on returning vehicles. The posting illustrates how a transit dispatch job can include a physical vehicle check alongside desk responsibilities."
+    }
+  },
+  "incident": {
+    "title": "A fleet desk sees two different records for one proposed assignment",
+    "summary": "This simulated internal handoff is about record ownership. One service board lists a vehicle for later use. The signed periodic report attached to the board record carries a different asset identifier. The team needs a reliable disposition without asking a schedule coordinator to create an inspection finding.",
+    "triggerLabel": "Record to resolve: ",
+    "triggerBody": "The team can verify that the attachment is signed and that it names a different unit. The disputed vehicle's own periodic inspection record is still unverified. A route assignment and a signed attachment are insufficient to establish an asset match.",
+    "triggerCaveat": "This example uses an internal documentation hold. A formal roadside finding or out-of-service order follows the authorized enforcement process.",
+    "rows": [
+      {
+        "stage": "Flag the discrepancy",
+        "roleLabel": "Dispatcher",
+        "tone": "roleA",
+        "verifiedFacts": "The board entry and its attachment refer to different equipment.",
+        "openGaps": "No matching report is in the reviewed packet.",
+        "actionAndApproval": "Record the mismatch and route it to the fleet compliance desk. Keep customer communication separate from the source evidence."
+      },
+      {
+        "stage": "Review the source",
+        "roleLabel": "Transportation Inspector",
+        "tone": "roleB",
+        "verifiedFacts": "The visible periodic report certifies results for the identifier printed on it.",
+        "openGaps": "The record for the listed unit still needs to be obtained and checked. The packet leaves equipment condition unresolved.",
+        "actionAndApproval": "Identify precisely what the existing document supports. Write the exception and pass it to the compliance owner. A new technical result requires the qualified process."
+      },
+      {
+        "stage": "Reflect an approved disposition",
+        "roleLabel": "Dispatcher",
+        "tone": "roleA",
+        "verifiedFacts": "Once the internal owner records a disposition, dispatch has an attributable result for the correct unit.",
+        "openGaps": "Any unrelated roadside restriction remains outside this workflow.",
+        "actionAndApproval": "In this example the fleet compliance manager approves the internal disposition and the assigned fleet records coordinator enters it. Dispatch reflects the recorded status in the schedule."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A closed paperwork question can be explained later",
+    "recoveryAcceptanceCriteria": "The correct vehicle ID, document type, date and author travel together. The records coordinator enters the authorized disposition with the evidence reference. A receiving dispatcher can point to that entry without asking the inspector to endorse a scheduling decision.",
+    "defenseLayerNote": "The work order preserves service intent, the inspection report preserves evidence and the compliance disposition preserves internal accountability. Keeping their purposes visible prevents a convenient green icon from erasing uncertainty."
+  },
+  "payAndCerts": {
+    "title": "Pay, person-level qualifications and how to enter",
+    "summary": "Use national occupation rows to understand the spread. Price a local job against its own hours, scope and written offer. Keep the credential question attached to one actual assignment.",
+    "salaryHeading": "Same market and year, different occupational groups",
+    "salaryBody": "The national inspector median sits well above the dispatch median, yet dispatch at the 75th percentile exceeds inspection at the 25th. The May 2025 U.S. BLS Occupational Employment and Wage Statistics employee rows, shown by O*NET, give the yearly 10th, 25th, 50th, 75th and 90th percentiles. Dispatchers: $36,030, $42,750, $50,340, $62,450 and $78,140. Transportation inspectors: $40,330, $58,780, $92,100, $108,890 and $138,670. These are two detailed occupational rows in annual U.S. dollars, each spanning employers and assignments. Their median difference is $41,760 across those rows. It cannot price a mode, local offer or personal move. Gross straight-time wages exclude overtime premiums, shift differentials and employer benefit costs.\n\nFor dispatch, regular hourly pay or a salary can sit alongside shift premiums and paid overflow if the employer's terms include them. For inspection, private shop and fleet pay may use a wage or salary, while an agency job can use grade, step and duty location. An FRA example lists a journeyman grade and locality-based pay. Verify whether an offer actually pays report time, travel or on-call time, and whether additional qualifications change the assignment or grade. Expense reimbursement returns money spent for work; record it separately from earnings.\n\nCompare offers for the same city, level and time period. Put guaranteed paid hours and regular rate in one annual calculation, add written shift differentials and an explicitly stated second scenario for covered overtime, then list benefits and personal costs separately. If entering dispatch on paid training, record that start date. If inspection requires a supervised qualifying period, list paid hours and courses or travel you personally fund. Try a first-year cash comparison and a year-five scenario using published pay steps or written assumptions about progress. Keep the year-five scenario distinct from any promise of promotion.",
+    "certs": [
+      {
+        "name": "Federal commercial-vehicle periodic inspector qualification",
+        "officialScope": "For covered annual inspections, the carrier or intermodal equipment provider must ensure the inspector understands the criteria and has mastered the inspection methods. The qualification rule accepts completion of training sponsored by a federal or state government, or a certificate issued by a U.S. state or Canadian province that qualifies the holder to perform commercial motor vehicle safety inspections. A separate route uses at least one year of qualifying training, experience, or both.",
+        "workplaceBoundary": "Qualification supports the periodic work named in the rule. It gives no general authority to issue roadside orders. Under the federal recordkeeping rule the qualified inspector certifies the report they prepare.",
+        "verificationTips": "Ask for the qualification record and the exact scope of assignments you would initially perform. Confirm whether the employer operates within a state periodic program.",
+        "officialLinks": [
+          {
+            "label": "FMCSA periodic requirements",
+            "href": "https://csa.fmcsa.dot.gov/SafetyPlanner/MyFiles/SubSections.aspx?ch=22&eta=42617&sec=65&sub=148"
+          },
+          {
+            "label": "Federal inspector qualifications",
+            "href": "https://www.ecfr.gov/current/title-49/section-396.19"
+          }
+        ]
+      },
+      {
+        "name": "State programs and roadside enforcement",
+        "officialScope": "Minnesota's annual program includes state inspector certification for designated categories. Texas DPS distinguishes commercial inspections from the discontinued Texas noncommercial safety requirement. State program scope must be checked separately from the federal baseline.",
+        "workplaceBoundary": "The hiring question is whether the job includes a state-program inspection, private periodic work or enforcement. The enforcement role has its own authorization. A company's fleet status does not cancel an official restriction.",
+        "verificationTips": "Ask for the program name, who supervises the role and which official record you would sign.",
+        "officialLinks": [
+          {
+            "label": "Minnesota inspector certification",
+            "href": "https://www.revisor.mn.gov/statutes/cite/169.781"
+          },
+          {
+            "label": "Texas commercial inspection scope",
+            "href": "https://www.dps.texas.gov/section/vehicle-inspection/inspectionCriteria"
+          },
+          {
+            "label": "Federal in-operation inspection rule",
+            "href": "https://www.ecfr.gov/current/title-49/section-396.9"
+          }
+        ]
+      },
+      {
+        "name": "Transit dispatcher job prerequisites",
+        "officialScope": "Licking County Transit lists an education and related experience or training requirement for its dispatch role. Its duties also include checking vehicles returning to base for visible damage and reconciling trip records.",
+        "workplaceBoundary": "A dispatch role can include vehicle and paperwork checks beside scheduling. Certification of a covered annual inspection still requires the qualification defined for that assignment.",
+        "verificationTips": "Compare the duty list with the job prerequisites. Identify which checks you document and which inspections are assigned to qualified staff.",
+        "officialLinks": [
+          {
+            "label": "Licking County transit dispatcher posting",
+            "href": "https://lickingcounty.gov/depts/human/jobdetails.htm?JobID=47"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Three points to settle before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Level",
+        "question": "Which tasks or record ownership separate the starting job from the next paid grade?"
+      },
+      {
+        "label": "Time",
+        "question": "How do you count report writing, travel, call coverage and handoffs on a real pay statement?"
+      },
+      {
+        "label": "Costs",
+        "question": "Which course fees, renewals or travel expenses will the employer pay, and when?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check your skills and your working conditions separately",
+    "summary": "Start with a small example you can describe from work, school or volunteering. Then ask how the employer structures the conditions under which that skill will be used.",
+    "skillsHeading": "Skills you can show",
+    "skillsOptions": [
+      {
+        "id": "queue",
+        "label": "Turn events into a usable queue",
+        "summary": "Write a short dispatch log that separates a new request, a confirmed change and a callback the next desk still owes. Note when each item arrived.",
+        "interviewQuestions": [
+          "Can you show me a permitted example of the information a dispatcher keeps when a service request changes hands?"
+        ]
+      },
+      {
+        "id": "identity",
+        "label": "Tie a conclusion to the correct object",
+        "summary": "Practice matching an equipment entry and a dated source document. Explain what you could confirm and what you would leave unresolved.",
+        "interviewQuestions": [
+          "Which equipment or shipment identifier carries through your reports when local naming conventions differ?"
+        ]
+      },
+      {
+        "id": "scope",
+        "label": "State what the evidence supports",
+        "summary": "Use separate language for a missing document, a recorded defect and an authorized status decision. The three labels answer different questions.",
+        "interviewQuestions": [
+          "Who reviews an exception you cannot interpret inside your assigned inspection scope?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions worth settling",
+    "conditionsOptions": [
+      {
+        "id": "relief",
+        "label": "Take a desk shift with real relief",
+        "summary": "Picture several calls arriving before the last change is acknowledged. Find out whether another colleague can take over the queue so the record stays usable.",
+        "interviewQuestions": [
+          "How many people share the dispatch desk during the hardest shift, and how is relief handled?"
+        ]
+      },
+      {
+        "id": "field",
+        "label": "Work around equipment and travel",
+        "summary": "Decide how much time you want in a shop, yard or field site, and how much time you need for documentation away from interruptions.",
+        "interviewQuestions": [
+          "How much of the week is report work versus equipment access, and where would I finish reports?"
+        ]
+      },
+      {
+        "id": "pressure",
+        "label": "Handle scrutiny when work is waiting",
+        "summary": "A customer may want a fast answer while your record is still incomplete. Consider whether you can describe that uncertainty clearly and refer it to the right role.",
+        "interviewQuestions": [
+          "Who backs the inspection or dispatch desk when another team challenges a written status?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which part of the handoff becomes my record, and what would my supervisor expect another shift to learn from it?"
+    ],
+    "crossTrackNote": "A skill can carry across jobs even if the work setting does not. Evidence tracing helps both roles. A radio queue, field travel and credential responsibility can change which day you would prefer.",
+    "offlinePrintHint": "Take one skill example and one work-condition question to the interview. Note the supervisor's concrete example beside each."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try five minutes with an inspection document mismatch",
+    "summary": "Choose one track and write a short note from the simulated packet. The public source explains report fields. Everything needed for the exercise is below.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Federal periodic inspection report fields",
+        "href": "https://www.ecfr.gov/current/title-49/section-396.21",
+        "note": "Use the fields paragraph as context. The numbers and people below are practice data."
+      }
+    ],
+    "factSummaryHeading": "Desk inputs: ",
+    "factSummary": "Packet H4 rev. 3, 09:00–11:00 local. The review contains exactly four vehicle rows. A row counts as a document match only when its attached signed periodic report names the same vehicle ID. Rows 1 D12, 2 D18 and 4 D31 have matching reports. Row 3 lists D24 at 10:15 and carries a signed report for D42. A 10:20 message below the table says the file was sent but gives no different report. The message is outside the four rows.\n\nIn this scenario, the fleet compliance manager approves the internal disposition. The fleet records coordinator enters the approved disposition after receiving the matching report. Neither the condition of D24 nor any legal roadside decision is given.",
+    "taskA": {
+      "title": "Track A · Dispatch note",
+      "instruction": "Write a note for the incoming dispatcher. Give the document-match fraction and identify the exception. Explain what remains in the schedule handoff and who can change the internal disposition record."
+    },
+    "taskB": {
+      "title": "Track B · Inspection documentation note",
+      "instruction": "Write a note for fleet compliance. Give the same fraction, identify what the D42 report supports, and explain why the 10:20 message leaves D24 unresolved. Identify approval and execution separately."
+    },
+    "rubricTitle": "Review the checks for your chosen track",
+    "rubricHeading": "Each track uses two shared checks and two track checks",
+    "rubricPassRule": "Pass when both shared items and both items on your chosen track are present.",
+    "rubricItems": [
+      "Both: Name H4 rev. 3, its time window, the count out of four vehicle rows and the D24 exception at 10:15.",
+      "Both: Keep D24 condition and disposition unresolved, and separate the manager's approval from the coordinator's entry.",
+      "Track A: Address the incoming dispatcher and carry the document gap forward in the schedule handoff.",
+      "Track A: Leave the internal disposition change to the named role after approval and matching evidence.",
+      "Track B: Identify what equipment the signed report covers.",
+      "Track B: Explain why the separate message adds no matching evidence."
+    ],
+    "sampleAnswerALabel": "Dispatch sample: ",
+    "sampleAnswerA": "To the incoming dispatcher: In H4 rev. 3 from 09:00 to 11:00 local, three of four vehicle rows match. Row 3 lists D24 at 10:15 with a report for D42. Keep the evidence gap visible in the schedule handoff. D24's condition and final disposition remain unknown. Approval belongs to the fleet compliance manager. Once the matching report arrives, only the fleet records coordinator enters the approved disposition in this example. My dispatch note carries the open item forward.",
+    "sampleAnswerBLabel": "Inspection sample: ",
+    "sampleAnswerB": "For fleet compliance: H4 rev. 3, 09:00 to 11:00 local, has three document matches across four vehicle rows. Row 3 names D24 at 10:15. The signed report documents D42. The 10:20 message supplies no matching document and sits outside the row count. D24 condition and disposition remain unresolved. The fleet compliance manager approves the internal disposition and the fleet records coordinator enters the approved result after receiving the matching report."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Pick the tool that helps with the decision you are actually making.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "See your six interest dimensions and reflect on the tasks you want to try.",
+        "purposeHint": "Use it if you are still broadening your shortlist.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Consider work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Think through interruptions, documentation time and the work conditions you want to compare.",
+        "purposeHint": "Use it when the duties sound good and you want to clarify the day-to-day setting.",
+        "ctaLabel": "Consider work preferences",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Try another match",
+        "meta": "Career compare",
+        "tone": "neutral",
+        "title": "Compare two other occupations",
+        "description": "Put a neighboring occupation such as a service coordinator or another inspection role into the comparison tool.",
+        "purposeHint": "Use it if either title here is wider than the field you want.",
+        "ctaLabel": "Compare another pair",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Take notes",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Prepare for an interview",
+        "description": "Collect your role questions and record an employer's examples of a schedule handoff or a signed report.",
+        "purposeHint": "Use it when you have a particular opening to evaluate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Dispatchers",
+        "href": "/en/career/jobs/dispatchers-except-police-fire-and-ambulance"
+      },
+      {
+        "label": "Transportation inspectors",
+        "href": "/en/career/jobs/transportation-inspectors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pick",
+      "question": "Should I pursue dispatch or transportation inspection first?",
+      "answer": "Try dispatch first if making a workable plan from competing requests gives you energy. Focus on an actual operation such as transit, freight or field service, because each desk takes different calls. Try inspection if you prefer a task with a defined scope, specific evidence and a report you can defend. Pick an equipment category or transportation mode before pricing courses. A clean service log and a well-supported finding are different examples to ask for during a job shadow."
+    },
+    {
+      "id": "inspection-types",
+      "question": "Is a fleet periodic inspection the same as an official roadside inspection?",
+      "answer": "They have different authority and deliverables. A qualified inspector does periodic inspection of covered equipment and certifies their periodic report. Authorized personnel conducting an official inspection in operation use a Driver Vehicle Examination Report and can issue an out-of-service order under the federal framework. An employer can also create an internal scheduling hold for missing paperwork. The owner of that internal hold cannot treat an internal status update as a legal enforcement decision."
+    },
+    {
+      "id": "experience",
+      "question": "Can dispatch experience help me become a transportation inspector?",
+      "answer": "Dispatch experience can help you bring cleaner records and clearer handoffs to a fleet role. Technical inspection jobs can require experience with specific vehicles and systems. Check what counts toward the qualification for the exact inspection assignment. A dispatch worker can look for supervised exposure to technical reports and follow-up records, then compare that experience with the employer's entry criteria. Rail and aviation inspection posts have separate technical requirements."
+    },
+    {
+      "id": "pay",
+      "question": "What should I compare in two pay offers?",
+      "answer": "Compare guaranteed earnings first, then price the duties and hours the offers actually buy. A dispatch offer may combine hourly base with shift premiums or a salary with clearly stated coverage rules. An inspector offer may add a grade and step, a written travel policy or paid report time. Ask which duties change the pay band: owning a schedule segment, training a second desk, or taking responsibility for a defined inspection scope. Watch for a dispatch opening limited to data entry and an inspection opening limited to transcribing someone else's reports if your aim is independent responsibility. In the same city and at the stated level, compare paid hours, guaranteed compensation, written premiums, paid travel, benefits and unreimbursed costs. Put optional overtime in a separate scenario."
+    },
+    {
+      "id": "software",
+      "question": "What can fleet software automate in 2026?",
+      "answer": "Software can display assignments, timestamps and submitted reports, leaving people responsible for the commitments and findings they make. Samsara's public documentation shows assigned route details and distinct named entries on driver vehicle inspection reports. A timestamp helps locate an event; it cannot resolve whether the document identifies the wrong equipment. Payroll, supervisor calls and qualifications still have owners outside the dashboard. Available vendor descriptions support these workflow claims. They do not establish adoption rates, job displacement or inspection accuracy from AI."
+    },
+    {
+      "id": "modes",
+      "question": "Is transportation inspector one job across highway, rail and aviation?",
+      "answer": "Use the mode to choose careers and training. Highway periodic vehicle inspection, FRA railroad safety inspection and FAA aviation safety inspection share the habit of producing traceable evidence, with different scopes and entry requirements. Federal rail includes named disciplines and calls for progressively responsible railroad experience. FAA qualifications depend on specialty. The national wage row combines specialties and does not establish what a particular federal opening or private fleet will pay."
+    },
+    {
+      "id": "titles",
+      "question": "What should I look for in a mixed-duty job posting?",
+      "answer": "Read the duty list and check who signs each record. Licking County Transit includes visible damage checks on returning vehicles and fare reconciliation in one dispatch role. Those checks and the signed periodic inspection report answer different questions. Ask who records a damage observation, who reviews the vehicle and which role certifies any required technical inspection."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "U.S. occupation definitions and employer example",
+      "links": [
+        {
+          "label": "O*NET nonemergency dispatchers",
+          "href": "https://www.onetonline.org/link/details/43-5032.00"
+        },
+        {
+          "label": "O*NET transportation inspectors",
+          "href": "https://www.onetonline.org/link/summary/53-6051.00"
+        },
+        {
+          "label": "Licking County transit dispatcher posting",
+          "href": "https://lickingcounty.gov/depts/human/jobdetails.htm?JobID=47"
+        },
+        {
+          "label": "NYSDOT motor vehicle inspector minimum qualifications",
+          "href": "https://www.ny.gov/nysdot-employment-opportunities/motor-vehicle-inspector-and-motor-carrier-investigator-jobs"
+        }
+      ]
+    },
+    {
+      "id": "highway",
+      "title": "Federal and state inspection scope",
+      "links": [
+        {
+          "label": "Federal periodic inspection",
+          "href": "https://www.ecfr.gov/current/title-49/section-396.17"
+        },
+        {
+          "label": "Federal inspector qualification",
+          "href": "https://www.ecfr.gov/current/title-49/section-396.19"
+        },
+        {
+          "label": "Federal periodic report",
+          "href": "https://www.ecfr.gov/current/title-49/section-396.21"
+        },
+        {
+          "label": "Federal in-operation inspection",
+          "href": "https://www.ecfr.gov/current/title-49/section-396.9"
+        },
+        {
+          "label": "FMCSA periodic inspection guide",
+          "href": "https://csa.fmcsa.dot.gov/SafetyPlanner/MyFiles/SubSections.aspx?ch=22&eta=42617&sec=65&sub=148"
+        },
+        {
+          "label": "Minnesota commercial inspection law",
+          "href": "https://www.revisor.mn.gov/statutes/cite/169.781"
+        },
+        {
+          "label": "Texas DPS annual inspection criteria",
+          "href": "https://www.dps.texas.gov/section/vehicle-inspection/inspectionCriteria"
+        }
+      ]
+    },
+    {
+      "id": "other-modes",
+      "title": "Rail and aviation entry examples",
+      "links": [
+        {
+          "label": "FRA rail inspector requirements",
+          "href": "https://railroads.fra.dot.gov/jobs/railroad-safety-inspector-job-requirements/railroad-safety-inspector-job-requirements-overview"
+        },
+        {
+          "label": "FAA aviation inspector qualifications",
+          "href": "https://www.faa.gov/jobs/career_fields/aviation_careers/asi/helpful_hints"
+        }
+      ]
+    },
+    {
+      "id": "earnings",
+      "title": "May 2025 earnings and workweek",
+      "links": [
+        {
+          "label": "Dispatcher national wage row",
+          "href": "https://www.onetonline.org/link/localwages/43-5032.00"
+        },
+        {
+          "label": "Transportation inspector national wage row",
+          "href": "https://www.onetonline.org/link/localwages/53-6051.00"
+        },
+        {
+          "label": "BLS May 2025 wage methodology",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "U.S. DOL overtime overview",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay"
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "title": "Tool examples",
+      "links": [
+        {
+          "label": "Route displays and dispatch notes",
+          "href": "https://kb.samsara.com/hc/en-us/articles/360041258291-View-Start-and-Complete-Routes"
+        },
+        {
+          "label": "DVIR documentation and signatures",
+          "href": "https://kb.samsara.com/hc/en-us/articles/115000771767-Driver-Vehicle-Inspection-Reports-DVIRs"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,635 @@
+{
+  "pairId": "endoscopy-technicians-vs-licensed-practical-and-licensed-vocational-nurses",
+  "locale": "en",
+  "title": "Endoscopy Technicians vs. Licensed Practical and Vocational Nurses: Whose Record Comes Next?",
+  "shortTitle": "Endoscopy Technicians vs. LPNs and LVNs",
+  "description": "Compare U.S. endoscopy support and practical nursing by hiring paths, assigned work, pay evidence, and a five-minute paper handoff.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "The outgoing worker notices two unfinished records. An endoscope tracking entry still needs the matching device record, and a nursing handoff still needs acknowledgement. Endoscopy technicians support the room, equipment and documentation that keep an endoscopy service organized. Licensed practical and vocational nurses (LPNs and LVNs) provide assigned nursing care within their state scope and report patient observations under the required direction or supervision. If you want equipment-centered support and precise traceability, look closely at the technician role. If you want hands-on patient responsibility within a licensed care team, compare practical nursing programs and actual assignments. The jobs can share a unit without sharing authority.",
+    "roleA": {
+      "badgeTitle": "Endoscopy Technician",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Endoscopy Tech, GI Technician",
+      "keywords": "Endoscopy suite, device ID, traceability log, SPM Endo"
+    },
+    "roleB": {
+      "badgeTitle": "Licensed Practical or Vocational Nurse",
+      "riasecLabel": "Holland SRC",
+      "aliases": "Clinic LPN, Home Health LPN, Licensed Vocational Nurse",
+      "keywords": "Electronic health record, TeamSTEPPS, NCLEX-PN, assigned nursing care"
+    },
+    "interviewBoundaryTitle": "Two questions for a department visit",
+    "interviewBoundaryQuestions": [
+      "Which equipment documentation and support does this role own, and who reviews a missing entry?",
+      "Who supervises this nursing assignment, and what will I be expected to communicate at shift handoff?"
+    ],
+    "riasecBoundaryNote": "The Holland labels describe interests. Employers and licensing bodies assess eligibility, training and competence separately. Try both paper tracks if the actual mix of work is unclear."
+  },
+  "topology": {
+    "title": "Follow two records through the same department",
+    "summary": "An endoscopy suite can hold both equipment documentation and nursing shift records. A device identifier helps an authorized reviewer trace an equipment record. An electronic health record or nursing handoff helps the care team keep patient observations and assigned follow-up together. Each record has a different reader and review purpose.",
+    "ariaLabel": "Three steps for equipment and room support alongside three steps for licensed practical nursing",
+    "leftZoneTitle": "Equipment support and traceability",
+    "centerZoneTitle": "Same department, separate records",
+    "rightZoneTitle": "Assigned nursing care and handoff",
+    "leftSteps": [
+      {
+        "title": "Review the support assignment",
+        "detail": "Identify the room and support duties within the facility’s assignment. A work list or equipment record helps identify where support and documentation are needed."
+      },
+      {
+        "title": "Keep the documentation attributable",
+        "detail": "Use the device ID and the assigned record to keep entries linked to the correct item. Record a discrepancy for the appropriate reviewer rather than transferring a status from a similar item."
+      },
+      {
+        "title": "Report pending support work",
+        "detail": "Communicate unresolved documentation or supply concerns to the assigned lead. Any sign-off belongs to the authorized role under the facility’s rules."
+      }
+    ],
+    "upperBridge": {
+      "title": "Device documentation",
+      "line1": "A traceability entry belongs to one identified device.",
+      "line2": "A matching record supports a documentation handoff."
+    },
+    "lowerBridge": {
+      "title": "Nursing handoff",
+      "line1": "A nursing note records an observation or assigned care.",
+      "line2": "A handoff also names who has received the follow-up."
+    },
+    "rightSteps": [
+      {
+        "title": "Confirm the nursing assignment",
+        "detail": "Review the assigned patients and the supervision or direction that applies to the role. A practical nurse’s duties depend on the state, the employer and the care setting."
+      },
+      {
+        "title": "Document observations and assigned care",
+        "detail": "Record the work and report changes or open issues through the assigned care team. The electronic health record supports continuity across handoff."
+      },
+      {
+        "title": "Hand off follow-up",
+        "detail": "Name what remains open and identify the receiving team member. TeamSTEPPS describes acknowledgement and ownership as features of a clear handoff."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the actual work and entry routes",
+    "summary": "The first four rows cover output, tools, authority and daily friction. Open three more for workplaces, education and scheduling.",
+    "roleAColumn": "Endoscopy Technician",
+    "roleBColumn": "Practical or Vocational Nurse",
+    "expandButtonLabel": "Show 3 rows on workplaces, education and entry, and scheduling",
+    "collapseButtonLabel": "Hide 3 rows on workplaces, education and entry, and scheduling",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core output",
+        "roleA": "A prepared endoscopy suite and traceable records for assigned equipment, supplies and room status. Endoscopy technicians can be assigned endoscope reprocessing and support for the procedure team. Duke’s Level I class includes patient-facing support. The facility assigns duties and verifies competence for the work.",
+        "roleB": "Assigned nursing care and a record that lets the next authorized clinician understand observations, work completed and follow-up. A practical nurse can do this in settings far beyond an endoscopy unit.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and records",
+        "roleA": "Inventory lists, identifiers on equipment, an equipment traceability log and facility documentation. STERIS describes SPM Endo as a system for tracking instrument status. A hiring class may combine several support tasks or assign them to separate teams.",
+        "roleB": "The electronic health record, assignment list, nursing note and handoff record are working materials. TeamSTEPPS gives a shared vocabulary for acknowledgement and ownership, while the local team chooses and manages its own form.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Approval and supervision",
+        "roleA": "A work assignment and facility competency verification establish what the technician can do there. A lead can review an open equipment record within their assignment. A training credential is evidence of competence in a defined area and does not confer a nursing license.",
+        "roleB": "A nursing license makes licensed practice possible within the state’s scope. Direction, supervision and facility assignments determine the work in a given unit. For example, Texas describes a directed LVN scope with appropriate supervision and focused care.",
+        "defaultVisible": true
+      },
+      {
+        "id": "friction",
+        "dimension": "What makes the shift hard",
+        "roleA": "A room-centered job can include standing, moving supplies, concentrating on identifiers and switching between documentation and team requests. If rapid interruptions make careful record work hard for you, inspect how an employer divides room support, inventory and equipment-record work.",
+        "roleB": "Patient-facing work can include prolonged standing, emotional conversations and sustained responsibility for reporting and charting. Consider whether you want the continuity and accountability of a patient assignment as well as contact with patients.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employer settings",
+        "roleA": "A GI or pulmonary service in a hospital is one example, reflected in Duke Health’s class. An employer may also assign this work in an outpatient setting or divide record responsibilities among departments. Ask which parts of the actual shift take place in a procedure room.",
+        "roleB": "BLS and O*NET identify settings including nursing facilities, hospitals, clinics and home healthcare. The same license can lead to distinct assignments. Compare who supervises the work and where follow-up is documented in each setting.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and first assignment",
+        "roleA": "Duke’s Level I class requires high school or GED and lists related training and patient-care experience as preferences. Mayo’s SkillBridge example also requires high school or GED with a preferred medical background. An endoscopy certificate program is a separate training route that may fit a particular employer.",
+        "roleB": "The national entry route uses state-approved practical nursing education and a license. New York lists acceptable education and NCLEX-PN or another acceptable examination among its requirements, followed by state licensure and registration. Check program approval before committing tuition.",
+        "defaultVisible": false
+      },
+      {
+        "id": "conditions",
+        "dimension": "Scheduling and costs",
+        "roleA": "Verify which days and shifts a facility assigns, whether orientation is paid and who supports unresolved documentation when a room changes hands. In a role with a narrow support assignment, ask how you can gain supervised exposure to records and team handoffs.",
+        "roleB": "Check actual patient assignments, the supervisor’s availability, anticipated shifts and the institution’s approach to work during orientation. Overnight or weekend scheduling can matter more than differences in an advertised hourly figure.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When an equipment record and a nursing handoff are both outstanding",
+    "summary": "A simulated shift ends with a request to confirm two administrative records. A matching equipment entry is outstanding in one record. The other record contains an outgoing nursing note with no confirmation that the follow-up was received. A status in one worksheet cannot resolve the other.",
+    "triggerLabel": "Two open records: ",
+    "triggerBody": "Both notes have an identified owner. The template for one record is labeled equipment support. The other is labeled nursing handoff. Neither has a later reviewed update in the paper scenario.",
+    "triggerCaveat": "Use invented IDs and record labels. The case provides no patient or equipment data, physical actions or clinical decision rules.",
+    "rows": [
+      {
+        "stage": "Equipment support record",
+        "roleLabel": "Endoscopy technician",
+        "tone": "roleA",
+        "verifiedFacts": "An item appears on the handoff list with an expected ID. An entry may support another item.",
+        "openGaps": "The intended record still needs a matching entry or a documented disposition. Equipment status remains unknown.",
+        "actionAndApproval": "Report the open item to the designated equipment record lead. In the exercise this lead approves documentation disposition and the assigned records clerk files the approved decision."
+      },
+      {
+        "stage": "Nursing handoff record",
+        "roleLabel": "LPN or LVN",
+        "tone": "roleB",
+        "verifiedFacts": "The outgoing note identifies the intended receiving staff member. The documentation shows a note was written.",
+        "openGaps": "There is no recorded receiving acknowledgement. The next staff member cannot infer acceptance of follow-up from the outgoing entry alone.",
+        "actionAndApproval": "Relay the open issue to the supervising nurse. In the exercise this nurse approves documentation disposition and the assigned handoff recorder files the approved decision."
+      },
+      {
+        "stage": "Next shift review",
+        "roleLabel": "Both teams",
+        "tone": "roleB",
+        "verifiedFacts": "Separate record owners have been identified. Each open item can be described without combining the two records.",
+        "openGaps": "No later documentation outcome, care decision or physical status is supplied.",
+        "actionAndApproval": "Keep each item assigned to the appropriate record owner until approved documentation is filed and attributable to the right ID."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Read back the record, owner and approval",
+    "recoveryAcceptanceCriteria": "The next reader can identify the item or handoff, its time, what evidence exists, who owns the unresolved point and who can record the approved disposition. The two records keep separate histories.",
+    "defenseLayerNote": "Device traceability and nursing follow-up involve different evidence. The fact that one record is complete cannot settle a missing entry in the other."
+  },
+  "payAndCerts": {
+    "title": "Compare pay evidence, training and responsibility",
+    "summary": "National wage evidence shows covered employee distributions. Your costs and first assignments depend on the training route and the employer.",
+    "salaryHeading": "National hourly wages and the technician-side proxy",
+    "salaryBody": "The 75th percentile of the technician-side proxy is $28.71 per hour, just above the 25th percentile of the detailed nursing occupation at $28.37. In U.S. May 2025 OEWS, P10, P25, P50, P75 and P90 for the Healthcare Support Workers, All Other group (31-9099) were $16.71, $18.98, $23.28, $28.71 and $34.36 per hour. O*NET reports this pooled group on the Endoscopy Technicians wage page. For Licensed Practical and Licensed Vocational Nurses (29-2061), the detailed figures were $23.91, $28.37, $30.96, $36.55 and $40.12. The rows are U.S. employee hourly estimates for the same period, and the first includes other work. They do not supply an exact occupation-to-occupation difference. OEWS straight-time gross wage estimates leave out overtime premiums, shift differentials and employer supplemental benefit costs.\n\nA facility may grade technician roles by work scope and qualifications. Duke’s class, for example, distinguishes technician levels and sets qualification conditions for each. Licensed nursing work puts a separately verified education and license in front of hiring. Nursing compensation can be organized around a grade, schedule, assigned setting and shift, with possible differentials tied to actual hours. Request a written offer that distinguishes guaranteed rate, scheduled hours, any differential and the terms for paid orientation.\n\nCompare the first five years as well as the offer you can accept this year. Enter paid hours, guaranteed rates and direct costs by year. A technician route may combine work and employer training while a nursing route can involve approved schooling before licensed earnings. Model actual tuition or the financed cash payments once, and show any outstanding balance separately. Keep wages you would otherwise have earned as a separate comparison. Use current local offers for each period and label estimates for later years.",
+    "certs": [
+      {
+        "name": "Certified Endoscope Reprocessor (CER) and other issuer routes",
+        "officialScope": "The Healthcare Sterile Processing Association issues CER after documented hands-on work experience and an exam. Its current eligibility page specifies three months of experience and annual renewal through continuing education. CBSPD offers its own Certified Flexible Endoscope Reprocessor (CFER) route.",
+        "workplaceBoundary": "These are issuer credentials with defined populations and eligibility. The facility determines which credential it recognizes and the assignment and competency requirements for its staff.",
+        "verificationTips": "Compare the exact wording of the employer posting and the issuer eligibility page before enrolling or paying for an exam.",
+        "officialLinks": [
+          {
+            "label": "HSPA Certified Endoscope Reprocessor",
+            "href": "https://myhspa.org/certification/certification-overview/certified-endoscope-reprocessor-cer/"
+          },
+          {
+            "label": "CBSPD Certified Flexible Endoscope Reprocessor",
+            "href": "https://www.cbspd.net/gi-scope/"
+          }
+        ]
+      },
+      {
+        "name": "LPN or LVN license and exam",
+        "officialScope": "The national practical nursing route combines state-approved education and licensure. In the New York example, an acceptable nursing program and NCLEX-PN or another acceptable exam are among the requirements, followed by licensure and registration.",
+        "workplaceBoundary": "The license establishes the state practice boundary. An example from Texas describes directed practice under appropriate supervision. An employer still assigns patients and verifies workplace competence.",
+        "verificationTips": "Verify the program with the intended state licensing body, then ask the employer about supervision in the assigned setting.",
+        "officialLinks": [
+          {
+            "label": "New York LPN licensure and registration",
+            "href": "https://www.op.nysed.gov/professions/licensed-practical-nurses/license-requirements"
+          },
+          {
+            "label": "New York Education Law Article 139",
+            "href": "https://www.op.nysed.gov/professions/licensed-practical-nurses/laws-rules-regulations/article-139"
+          },
+          {
+            "label": "Texas Board of Nursing: LVN scope",
+            "href": "https://www.bon.texas.gov/practice_scope_of_practice_lvn.asp.html"
+          }
+        ]
+      },
+      {
+        "name": "Training evidence and employer qualification",
+        "officialScope": "A college certificate such as Miami Dade’s documents completion of that program. Employer classes can also require high school or an equivalent and list preferred healthcare training or other requirements.",
+        "workplaceBoundary": "A college award, issuer certification, license and work assignment answer different questions. Check which combination matters for the role you want.",
+        "verificationTips": "Find the required and preferred lines in the actual job class and ask what changes after orientation.",
+        "officialLinks": [
+          {
+            "label": "Duke Health: Endoscopy Technician class",
+            "href": "https://forms.hr.duke.edu/descriptions/duhs/select.php?ID=4671"
+          },
+          {
+            "label": "Mayo Clinic: SkillBridge Endoscopy Technician qualifications",
+            "href": "https://jobs.mayoclinic.org/SkillBridge-Qualifications"
+          },
+          {
+            "label": "Miami Dade: Endoscopic Technician certificate",
+            "href": "https://mdc.edu/endoscopictechnician/faq.aspx"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions to ask before paying for training",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Endoscopy support",
+        "question": "Which documentation tasks will I be assigned, and what does competency review cover?"
+      },
+      {
+        "label": "Nursing assignment",
+        "question": "Which roles direct or supervise this opening, and how are pending issues reported at handoff?"
+      },
+      {
+        "label": "Training costs",
+        "question": "Which hours or fees are funded, and when do guaranteed paid hours start?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Four weeks of practice records and career checks",
+    "summary": "Use public information and invented IDs only. Each week produces a career exploration or communication artifact, outside actual care and equipment work.",
+    "tracks": [
+      {
+        "id": "support",
+        "title": "Equipment support record track",
+        "badge": "Endoscopy support",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Compare Duke’s Level I and Level II qualification paragraphs. Draft a one-page table with three required or preferred items, and identify which item you would verify before choosing an entry course."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the STERIS SPM Endo product description. Draft a blank administrative traceability index with fields for device ID, documentation status and reviewer. Test that a reader can identify the owner of two invented entries."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Compare the CER and CFER issuer pages. Build a credential checklist with issuer, evidence required at application, employer acceptance and one open cost question. Keep the training award and workplace permission in separate columns."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Compare the Miami Dade certificate information with the Mayo SkillBridge qualification heading. Draft a short entry decision memo with two education or experience items, one employer-specific caveat and two funding questions."
+          }
+        ]
+      },
+      {
+        "id": "nursing",
+        "title": "Nursing role and handoff track",
+        "badge": "Practical nursing",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the New York LPN license page to map the education, examination and registration steps. Mark which office verifies each checkpoint and add one question about program recognition."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the AHA TeamSTEPPS handoff explanation. Draft a blank paper communication card with owner, pending task and acknowledgement fields. Use invented entries and ask a reader to identify who would receive each note."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Compare Texas LVN scope with the New York Article 139 practical nursing definition. Build a two-state role map with two sourced distinctions and one workplace question under each. Do not include clinical instructions."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the Minnesota practical nurse class example and New York licensing requirements. Draft an interview card separating the employer’s required credential, supervision question and scheduling question. Mark one hiring claim you would verify on a current opening."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check your skills and the job conditions separately",
+    "summary": "Use this list to decide what to explore. It does not score your authority or competence.",
+    "skillsHeading": "Skills to explore",
+    "skillsOptions": [
+      {
+        "id": "identifier",
+        "label": "Read identifiers without merging items",
+        "summary": "A traceability note is useful when it clearly belongs to the correct record.",
+        "interviewQuestions": [
+          "Which identifier is used to confirm equipment documentation?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "flag",
+        "label": "Report a discrepancy clearly",
+        "summary": "Describe what is missing and who is reviewing it.",
+        "interviewQuestions": [
+          "What is the expected escalation for an incomplete equipment record?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "handoff",
+        "label": "Write a clear handoff",
+        "summary": "Record owned follow-up and preserve uncertainty about a later decision.",
+        "interviewQuestions": [
+          "How does your unit document that the next worker accepted a handoff?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "route",
+        "label": "Recognize the supervision boundary",
+        "summary": "Explain which part of the work belongs to your assignment and who directs it.",
+        "interviewQuestions": [
+          "Who supervises this role in its usual setting?"
+        ],
+        "track": "roleB"
+      }
+    ],
+    "conditionsHeading": "Working conditions worth checking",
+    "conditionsOptions": [
+      {
+        "id": "pace",
+        "label": "Suite pace and competing requests",
+        "summary": "Consider crowded workspaces, standing and short interruptions while checking administrative records.",
+        "interviewQuestions": [
+          "How is the room assignment split on a busy shift?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "orientation",
+        "label": "Support work and paid orientation",
+        "summary": "Confirm which roles teach documentation and what a temporary assignment looks like.",
+        "interviewQuestions": [
+          "How long is paid onboarding, and which support tasks are assigned first?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "contact",
+        "label": "Sustained patient contact",
+        "summary": "Assess how much of the day the position spends on patient assignments and reporting.",
+        "interviewQuestions": [
+          "How does time on documentation vary across this employer’s settings?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "schedule",
+        "label": "Hours and supervision availability",
+        "summary": "Check who is available to supervise when shifts and setting change.",
+        "interviewQuestions": [
+          "What staffing and direction structure covers weekends or evenings?"
+        ],
+        "track": "roleB"
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What work would I own after orientation?",
+      "Which outcome requires another reviewer or supervisor?"
+    ],
+    "crossTrackNote": "If you like both records, compare a particular GI unit’s assignments with nursing roles at other sites.",
+    "offlinePrintHint": "Print the trial and note one skills question and one separate working-conditions question."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper trial: follow the open record",
+    "summary": "Choose one track and write a short handoff on paper. Use only these simulated administrative records.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "STERIS SPM workflow and asset tracking",
+        "href": "https://www.steris.com/healthcare/products/spm",
+        "note": "Read the SPM Endo tracking description as context."
+      },
+      {
+        "label": "AHA TeamSTEPPS handoff page",
+        "href": "https://www.aha.org/center/project-firstline/teamstepps-video-toolkit/handoff",
+        "note": "Read the handoff description and its acknowledgement concept."
+      }
+    ],
+    "factSummaryHeading": "Offline practice card: ",
+    "factSummary": "Snapshot 15:25 local. Equipment support sheet Q44 rev. 1: each row counts only if an attached reviewed entry has the expected device ID. E1 expects G11 and has G11. E2 expects G14 but has G41. E3 expects G18 and has G18. E4 expects G19 and has nothing attached. The equipment record lead approves any documentation disposition. The assigned records clerk files an approved decision.\n\nNursing handoff sheet N24 rev. 2: each row counts only with an outgoing note and a matching acknowledgement from the named receiving worker. N1 has both. N2 has a note and no acknowledgement. N3 has both. N4 has both. N5 has an acknowledgement for another row, not its own. The supervising nurse approves documentation disposition. The assigned handoff recorder files it. No later record or outcome is shown.",
+    "taskA": {
+      "title": "Track A · Equipment documentation",
+      "instruction": "Write a note with the version, time and count out of total rows. Identify which rows qualify and why the remaining records stay open. Name the approver and recorder. Leave physical status unknown."
+    },
+    "taskB": {
+      "title": "Track B · Nursing documentation",
+      "instruction": "Write a note with the version, time and count out of total rows. Identify which rows qualify and why the remaining records stay open. Name the approver and recorder. Leave patient status unknown."
+    },
+    "rubricTitle": "Check your own work",
+    "rubricHeading": "Two shared checks plus two for your track",
+    "rubricPassRule": "Use both shared checks and the two checks for your chosen track.",
+    "rubricItems": [
+      "Both: Include snapshot time, form version, qualifying rows and denominator.",
+      "Both: Name open rows, who approves and who records the approved disposition. Leave later outcomes unknown.",
+      "Track A: Match each counted row to a reviewed entry carrying its expected device ID.",
+      "Track A: Distinguish a mismatched device ID from a missing attachment.",
+      "Track B: Match each counted outgoing note to its own acknowledgement from the named receiver.",
+      "Track B: Distinguish a missing acknowledgement from one recorded for a different row."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "Q44 rev. 1 at 15:25 local has two qualifying equipment rows out of four. E1 has a reviewed G11 attachment and E3 has a reviewed G18 attachment. E2 expects G14 but carries G41, which does not support that row. E4 has no attachment. Keep both open. The equipment record lead approves the documentation disposition, and the assigned records clerk files any approved decision. The sheet leaves eventual disposition and the physical status of either device unknown.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "N24 rev. 2 at 15:25 local has three qualifying handoff rows out of five. Each outgoing note on N1, N3 and N4 has its own named receiver’s acknowledgement. N2 has an outgoing note and no matching acknowledgement. N5 has an acknowledgement for another row. Both stay open. The supervising nurse approves any documentation disposition and the assigned handoff recorder files it. No later acknowledgement, patient status or confirmation of subsequent follow-up is established by the packet."
+  },
+  "tools": {
+    "title": "One next step after the paper trial",
+    "summary": "Select an action based on the question you still have.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Explore your interests",
+        "description": "Look at which work activities may hold your attention.",
+        "purposeHint": "Use if you have not narrowed your interests.",
+        "ctaLabel": "Open the Holland test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work fit",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Compare ways of working",
+        "description": "Reflect on the activities, work styles and conditions you prefer.",
+        "purposeHint": "Use if department pace or assignment ownership is your uncertainty.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Shortlist",
+        "meta": "Two roles",
+        "tone": "neutral",
+        "title": "Compare different roles",
+        "description": "Open another pair if your choices include a related role.",
+        "purposeHint": "Use for a change in your shortlist.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview",
+        "meta": "Planning tool",
+        "tone": "neutral",
+        "title": "Turn an uncertainty into a question",
+        "description": "Keep a prompt about training or shift responsibilities together with your notes.",
+        "purposeHint": "Use before an interview or department conversation.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Full career profiles",
+    "profileLinks": [
+      {
+        "label": "Endoscopy Technicians",
+        "href": "/en/career/jobs/endoscopy-technicians"
+      },
+      {
+        "label": "Licensed Practical and Vocational Nurses",
+        "href": "/en/career/jobs/licensed-practical-and-licensed-vocational-nurses"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "choice",
+      "question": "Which role fits equipment-centered work and which fits ongoing patient care?",
+      "answer": "Endoscopy technicians focus on equipment and room support for their assigned service. LPNs and LVNs focus on assigned nursing care, observation and reporting under the relevant scope and supervision. If you like checking records and organizing support around a suite, start with the technician job description. If you want to be accountable for an assigned care record, look at the nursing route."
+    },
+    {
+      "id": "entry",
+      "question": "Can I switch from endoscopy support into practical nursing?",
+      "answer": "A technician job can build communication, teamwork and documentation experience. The practical nursing path still requires approved education and state licensure. Compare the state board’s program requirements with the employer’s skills list. Plan how you would meet both the program’s time commitments and the costs that a paid technician role may currently cover."
+    },
+    {
+      "id": "license",
+      "question": "Does an endoscope reprocessor certification authorize licensed nursing?",
+      "answer": "Nursing requires the applicable state license. CER and CFER are credentials for defined support work, issued by different organizations. Find out which credential an employer asks for and its acceptance terms. For practical nursing, check program approval, the exam and state application requirements separately."
+    },
+    {
+      "id": "scope",
+      "question": "Who decides what a practical nurse can do in a particular unit?",
+      "answer": "The state defines the licensed scope and the employer makes assignments inside it. Texas describes directed LVN practice and names supervising professional categories. New York describes LPN nursing under direction and provides its own licensing rules. Ask who directs the work in the opening you are considering and who receives unresolved reports."
+    },
+    {
+      "id": "pay",
+      "question": "What can change my offer value within either role?",
+      "answer": "Compare guaranteed pay and hours before adding differentials, bonuses or training support. Find out whether a higher grade reflects broader reviewed documentation for a technician or a different nursing assignment and schedule. Screen for narrow jobs by asking what supervised responsibility expands after orientation. Compare same-area offers on the same real paid hours and include tuition, parking, commuting and unpaid orientation costs separately."
+    },
+    {
+      "id": "automation",
+      "question": "Can digital tools or AI settle an open item in 2026?",
+      "answer": "Tools can show that a device record is missing, display workflow status or make a note available to another authorized reader. STERIS describes tracking features, and a digital care record can hold relevant notes. The responsible reviewer still checks which evidence belongs to that item or person and who owns follow-up. Ask an employer who can change a status and how that change is reviewed."
+    },
+    {
+      "id": "training",
+      "question": "What should I verify before choosing a program?",
+      "answer": "Start with the qualification line on a named job and work backward. Duke’s class describes education and preferred experience for specific levels. Check the issuer’s experience requirement before buying certification preparation. For nursing, look up state approval for the program and the licensing steps before comparing tuition or clinical education schedules."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "settings",
+      "title": "Career scope and employers",
+      "links": [
+        {
+          "label": "O*NET: Endoscopy Technicians",
+          "href": "https://www.onetonline.org/link/details/31-9099.02"
+        },
+        {
+          "label": "Duke Health: Endoscopy Technician class",
+          "href": "https://forms.hr.duke.edu/descriptions/duhs/select.php?ID=4671"
+        },
+        {
+          "label": "Mayo Clinic: SkillBridge Endoscopy Technician qualifications",
+          "href": "https://jobs.mayoclinic.org/SkillBridge-Qualifications"
+        },
+        {
+          "label": "Miami Dade: Endoscopic Technician certificate",
+          "href": "https://mdc.edu/endoscopictechnician/faq.aspx"
+        },
+        {
+          "label": "O*NET: Licensed Practical and Licensed Vocational Nurses",
+          "href": "https://www.onetonline.org/link/summary/29-2061.00"
+        },
+        {
+          "label": "BLS: Practical and vocational nursing career",
+          "href": "https://www.bls.gov/ooh/healthcare/licensed-practical-and-licensed-vocational-nurses.htm"
+        },
+        {
+          "label": "Minnesota licensed practical nurse class specification",
+          "href": "https://mn.gov/mmb-stat/hr-toolbox/002-class-and-compensation/001-classification/class-specs/l/1659-licensed-practical-nurse.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "credential",
+      "title": "Licensing and certification originals",
+      "links": [
+        {
+          "label": "New York LPN licensure and registration",
+          "href": "https://www.op.nysed.gov/professions/licensed-practical-nurses/license-requirements"
+        },
+        {
+          "label": "New York Education Law Article 139",
+          "href": "https://www.op.nysed.gov/professions/licensed-practical-nurses/laws-rules-regulations/article-139"
+        },
+        {
+          "label": "Texas Board of Nursing: LVN scope",
+          "href": "https://www.bon.texas.gov/practice_scope_of_practice_lvn.asp.html"
+        },
+        {
+          "label": "HSPA Certified Endoscope Reprocessor",
+          "href": "https://myhspa.org/certification/certification-overview/certified-endoscope-reprocessor-cer/"
+        },
+        {
+          "label": "CBSPD Certified Flexible Endoscope Reprocessor",
+          "href": "https://www.cbspd.net/gi-scope/"
+        }
+      ]
+    },
+    {
+      "id": "workflow",
+      "title": "Tracking and handoff originals",
+      "links": [
+        {
+          "label": "STERIS SPM workflow and asset tracking",
+          "href": "https://www.steris.com/healthcare/products/spm"
+        },
+        {
+          "label": "AHA TeamSTEPPS handoff page",
+          "href": "https://www.aha.org/center/project-firstline/teamstepps-video-toolkit/handoff"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "National wage rows and technical notes",
+      "links": [
+        {
+          "label": "O*NET Endoscopy Technicians wage page",
+          "href": "https://www.onetonline.org/link/localwages/31-9099.02"
+        },
+        {
+          "label": "O*NET LPN/LVN national wages",
+          "href": "https://www.onetonline.org/link/localwages/29-2061.00"
+        },
+        {
+          "label": "BLS OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    }
+  ]
+}

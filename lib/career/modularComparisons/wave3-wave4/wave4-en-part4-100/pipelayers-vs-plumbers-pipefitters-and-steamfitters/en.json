@@ -1,0 +1,577 @@
+{
+  "locale": "en",
+  "pairId": "pipelayers-vs-plumbers-pipefitters-and-steamfitters",
+  "shortTitle": "Pipelayers vs. Plumbers, Pipefitters, and Steamfitters",
+  "title": "Pipelayers vs. Plumbers, Pipefitters, and Steamfitters: Which Part of the System Do You Build?",
+  "description": "Compare U.S. pipelaying with building plumbing and industrial pipefitting, including drawings, inspection handoffs, national wage data, licensing and apprenticeship questions.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "thirtyDay": true,
+    "ai": false
+  },
+  "hero": {
+    "directAnswer": "Choose pipelaying if you want to work with a crew on the route of a water main, storm sewer or sanitary sewer. Choose building plumbing or industrial pipefitting if you want to work on how fixtures or equipment connect and how the installed system gets accepted. Steamfitting is an industrial specialty within the second occupational group. At a building sewer connection, both crews may refer to one drawing set, but the public-main record and the permit-side inspection address different parts of the job.",
+    "roleA": {
+      "badgeTitle": "Hand off an identifiable utility segment",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Pipelayer, Pipe Layer, Utility Pipelayer",
+      "keywords": "Utility main, plan and profile, station, as-built"
+    },
+    "roleB": {
+      "badgeTitle": "Hand off an inspectable piping system",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Plumber, Pipefitter, Steamfitter",
+      "keywords": "Service lateral, permit, isometric, test record"
+    },
+    "riasecBoundaryNote": "Both interest profiles are labeled Holland RCI. Practical work and orderly checks can appeal in both directions. The shared letters leave open which setting, training commitment and shift pattern you prefer.",
+    "interviewBoundaryTitle": "Ask the employer which segment and sign-off you would own",
+    "interviewBoundaryQuestions": [
+      "Where does the utility crew’s scope end and the building or process piping crew’s scope begin on your next job?",
+      "Who records a field discrepancy, who approves a revision and who has authority to accept the work?",
+      "Would my first months count toward a named apprenticeship or license, and how are those hours recorded?"
+    ]
+  },
+  "topology": {
+    "title": "Trace the handoff at a building sewer connection",
+    "summary": "A buried line appears on a utility plan and profile. A building drain and its connection appear in the building documents. Both teams need a common connection reference, but each tracks a different scope, and a visible mark on one drawing supplies no acceptance on the other.",
+    "ariaLabel": "Public utility segment and building plumbing review with their shared connection reference",
+    "leftZoneTitle": "Utility segment",
+    "leftSteps": [
+      {
+        "title": "Find the line and station",
+        "detail": "The plan shows horizontal location. The profile shows elevations along the route. On this kind of utility job, a station or another agreed location reference ties observations to the segment the crew is reporting."
+      },
+      {
+        "title": "Preserve the field record",
+        "detail": "The crew’s daily record and drawing marks capture what was observed. When an invert or location differs from the expected drawing, carry the actual source and revision into the discrepancy note. Do not make the as-built look settled before it has been reviewed."
+      },
+      {
+        "title": "Send the package for utility review",
+        "detail": "Give the utility supervisor or inspector the relevant drawing and field note together. The utility can decide when it has the approved record needed for its own acceptance. The building contractor still needs the evidence within its scope."
+      }
+    ],
+    "centerZoneTitle": "Common boundary reference",
+    "upperBridge": {
+      "title": "Drawings to compare",
+      "line1": "Utility plan and profile plus building permit plan",
+      "line2": "Identify the same connection before comparing details"
+    },
+    "lowerBridge": {
+      "title": "Records to close",
+      "line1": "Utility as-built and building inspection status",
+      "line2": "Leave both approval decisions visible"
+    },
+    "rightZoneTitle": "Building or process piping",
+    "rightSteps": [
+      {
+        "title": "Identify the permit or system boundary",
+        "detail": "A plumber reviews the permitted work around the building drain or fixture lines. On an industrial job, a pipefitter or steamfitter may work from an isometric and line identifier for a defined part of a process system."
+      },
+      {
+        "title": "Make the inspection package readable",
+        "detail": "Keep the relevant approved drawing revision, permit or project reference, and the record showing which portion is ready for review. A test record without a matching scope tells the inspector very little about the work being offered for acceptance."
+      },
+      {
+        "title": "Send the right documents for the right decision",
+        "detail": "Ask which inspector checks the building permit scope and which project representative accepts a process system. The craft worker can document the discrepancy and prepare the handoff. The assigned approval still has to appear in the proper record."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare seven details of the working day",
+    "summary": "Pipelaying and pipe trades both demand traceable work and coordination. To compare two openings, take the role description down to the part of the drawing on your clipboard and the person you would call when it no longer matches the record.",
+    "roleAColumn": "Pipelayer",
+    "roleBColumn": "Plumber, pipefitter or steamfitter",
+    "expandButtonLabel": "Show three more dimensions: Authority, Entry route, Work setting",
+    "collapseButtonLabel": "Hide Authority, Entry route, Work setting",
+    "rows": [
+      {
+        "id": "product",
+        "dimension": "Work product",
+        "roleA": "A section of water main, storm drain or sewer that the utility crew can identify on the ground and on the record. At handoff, the location, installed asset and any unresolved drawing or inspection issue need to make sense to the next crew.",
+        "roleB": "Building plumbing delivers connected and inspectable fixtures, drains or water lines within a defined scope. Industrial fitting and steam work deliver sections of plant or equipment piping under project specifications. Check which of these products the job is hiring you to deliver.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and drawings",
+        "roleA": "Typical references include the plan and profile, location markers, a grade instrument on applicable jobs, and as-built notes. A crew may also work alongside equipment operators. The job ad should tell you whether equipment operation is part of the hiring scope.",
+        "roleB": "The trade may use measuring tools, levels and hand tools. Building jobs reference permitted drawings, while industrial work can use a piping isometric, a line list and inspection or test records. Ask which drawings the crew works from and who resolves contradictions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Working conditions and tradeoffs",
+        "roleA": "Think about outdoor exposure, mud or dust, traffic near a right-of-way, and the coordination needed around moving equipment. If a day of weather exposure and changes in crew timing wears you out, ask about the mix of repair calls and planned installation before accepting a field job.",
+        "roleB": "A service role can involve tight access, travel and callouts. Project fitting can involve large materials, scheduled site shutdowns or working around other trades. Ask which of these describes the actual opening. A five-year plan is easier to judge when you have seen the hours and physical demands of the early assignment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "judgment",
+        "dimension": "What counts as a clean handoff",
+        "roleA": "Another worker can find the same station and tell which information came from the crew record, which from the approved plan and which is open. A mismatch stays in the project record until evidence and the authorized decision agree.",
+        "roleB": "The next person can link the permit or line identifier to the drawing revision, inspection status and scope under review. Where a connection depends on a separate utility record, leave that dependency visible on the building or system handoff.",
+        "defaultVisible": true
+      },
+      {
+        "id": "license",
+        "dimension": "Authority",
+        "roleA": "A pipelayer’s job title does not make them the employer-designated competent person for excavation. In covered conditions an authorized person with the required abilities handles that duty. Utility contracts and departments also define who can accept a change or sign the project records.",
+        "roleB": "A plumber may need a state or local credential. Industrial fitting authority depends on the work, site and jurisdiction. A permit holder or qualified craft worker and an official inspector serve different functions. Ask who can approve a drawing change as well as who carries out the approved work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry route",
+        "roleA": "A municipal water distribution role can require experience before entry. Newport News lists one to two years of related work or equivalent education and experience for its pipelayer classification, and requires a CDL permit before employment. Check the local employer’s entry grade and driving requirements.",
+        "roleB": "A structured apprenticeship can mix paid job hours with instruction. BLS describes a typical four- or five-year pathway for this occupation. Washington’s plumber trainee certificate and supervision rules give a state example. Ask if the employer is offering creditable training or hiring for a helper role outside that pathway.",
+        "defaultVisible": false
+      },
+      {
+        "id": "setting",
+        "dimension": "Work setting",
+        "roleA": "Examples include water distribution, storm drainage and sewer construction. Ask whether you would rotate among installations, emergency repairs and record closeout. A public utility and a contractor may allocate vehicle, equipment and reporting duties differently.",
+        "roleB": "Look for residential plumbing service, building construction, or process and steam work in a plant. Those settings change the tools, physical surroundings and people who accept your work. Clarify on-call dispatch and travel for service jobs, and ask about project continuity for site-based work.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One service lateral appears under two references",
+    "summary": "In this training scenario, the utility crew’s closeout note points to lateral U17. The building inspection worksheet points to B17. The two documents describe a connection at the same property, but the cross-reference register is missing. The question on both sides is whether they are looking at the same connection and approved scope.",
+    "triggerLabel": "Unverified connection reference: ",
+    "triggerBody": "The latest utility field note and the building worksheet use different identifiers, and each cites an approved drawing. No signed cross-reference or superseding drawing is in the packet. A similar number and a shared property address do not settle the handoff.",
+    "triggerCaveat": "The example assigns roles for paperwork review. In real work, verify the utility and inspection authorities named for the project.",
+    "rows": [
+      {
+        "stage": "Log the reference as observed",
+        "roleLabel": "Pipelayer",
+        "tone": "roleA",
+        "verifiedFacts": "The crew note cites U17 and identifies the drawing it was compared against.",
+        "openGaps": "The link between U17 and B17, and utility acceptance of that connection, remain open.",
+        "actionAndApproval": "The pipelayer records the discrepancy. The utility project inspector approves the utility-side reference after matching evidence, and the assigned utility records coordinator updates the register."
+      },
+      {
+        "stage": "Keep the building decision visible",
+        "roleLabel": "Plumber",
+        "tone": "roleB",
+        "verifiedFacts": "The building worksheet cites B17 and its own permit drawing. The plumber can preserve that evidence.",
+        "openGaps": "The utility cross-reference and the inspector’s disposition of the building record are not available.",
+        "actionAndApproval": "The plumber submits the discrepancy to the building inspector without recording approval. The building inspector determines the inspection disposition, and the permit coordinator records the decision."
+      },
+      {
+        "stage": "Reconcile the two project records",
+        "roleLabel": "Pipelayer",
+        "tone": "roleA",
+        "verifiedFacts": "Each note is tied to a different document system with its own review owner.",
+        "openGaps": "The exact scope that each authority can close is open until the decisions are recorded.",
+        "actionAndApproval": "The team compares the common reference in the submitted documents. The utility records coordinator and permit coordinator file their respective approvals once each designated reviewer has signed."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What would let the records move forward?",
+    "recoveryAcceptanceCriteria": "The file shows a verified cross-reference, the drawing revisions supporting it, and each approval under the correct project record. The next shift can read which work the utility has accepted and which work remains under the building permit.",
+    "defenseLayerNote": "A shared address supports a lookup. A confirmed connection reference supports comparison. An inspection or utility acceptance decision has to be recorded separately."
+  },
+  "payAndCerts": {
+    "title": "Pay, apprenticeships and the authority each credential gives you",
+    "summary": "Use the national distributions to understand the range of employees in each published occupation. Compare local openings using the apprentice step, work classification and guaranteed hours. Check the jurisdiction against the system and role being advertised.",
+    "salaryHeading": "National wage spread and the first five years of earnings",
+    "salaryBody": "The May 2025 national 90th percentile for pipelayers, $38.55 an hour, is above the $30.67 median for plumbers, pipefitters and steamfitters. BLS OEWS publishes separate occupation rows for Pipelayers (47-2151) and the combined Plumbers, Pipefitters, and Steamfitters group (47-2152). In P10/P25/P50/P75/P90 order, the hourly figures are $18.14/$21.15/$23.56/$29.52/$38.55 and $21.22/$24.13/$30.67/$40.92/$52.13. Same-period U.S. hourly figures can be subtracted at the median: $7.11 an hour separates these two published rows. There are no separate national numbers here for the three trades within 47-2152. OEWS covers employee gross straight-time wages, excluding overtime premiums, shift differentials and employer benefit costs. Percentiles describe wage positions, not apprentice or lead classifications.\n\nCompare base hourly scales, guaranteed paid hours, written apprentice steps and how overtime, callouts or travel are handled. If a job is under an agreement or has a contract wage schedule, ask for the applicable classification and fringe treatment in writing. The federal general rule for covered nonexempt employees starts after 40 work hours in a workweek. For an apprentice offer, ask when classroom time is paid, who covers books and fees, and what happens to both pay and credited hours between projects. For a pipelayer job, ask whether its starting classification changes after a driving qualification or field training, and what documented tasks accompany that change.\n\nFor two same-city offers, build an ordinary month and a lean month using the written guarantees. Then add the first five years separately using the published step schedule, expected unpaid weeks and actual out-of-pocket tuition, books, tools, driving and exam costs. If a school-based option has tuition or loans, enter the net cost after aid and when paid employment can start. A paid apprenticeship can earn while hours accrue, but your own total depends on the sponsor’s start, step advancement and time between assignments. Ask for the gross and benefit components separately and make sure the offers use comparable levels and hours. A national distribution cannot settle the city comparison.",
+    "certs": [
+      {
+        "name": "Project role and excavation responsibility",
+        "officialScope": "Federal excavation rules define a competent person by the ability to identify hazards and authority to correct them. The rules require that person’s inspection in covered conditions when employee exposure can reasonably be anticipated.",
+        "workplaceBoundary": "Utility acceptance is separately governed by the project owner and contract. A municipal utility pipelayer may also have a driving requirement. Newport News lists a CDL permit prior to employment and practical testing within one year as part of its pipelayer specification.",
+        "verificationTips": "Ask how the employer designates its competent person and which authorization you would hold on your first job. Confirm what your supervisor expects you to record before anyone else enters a decision.",
+        "officialLinks": [
+          {
+            "label": "OSHA excavation definitions",
+            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.650"
+          },
+          {
+            "label": "OSHA excavation inspection rules",
+            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.651"
+          },
+          {
+            "label": "Newport News Waterworks pipelayer specification",
+            "href": "https://www.nnva.gov/DocumentCenter/View/3367/Pipelayer-WW-Distribution"
+          }
+        ]
+      },
+      {
+        "name": "State plumbing trainee and restricted license categories",
+        "officialScope": "States or cities can regulate work by plumbing category and scope. Washington’s journey-level pathway requires at least four years and 8,000 hours under the supervision of a journey-level certified plumber, including at least two years and 4,000 hours on commercial or industrial installations.",
+        "workplaceBoundary": "Texas Tradesman Plumber-Limited work in one- and two-family dwellings is under a Responsible Master Plumber’s supervision. Work on other structures under this Texas credential requires direct supervision by a licensed Journeyman or Master Plumber. Neither state example defines the authority of every industrial fitter or steamfitter.",
+        "verificationTips": "Ask for the local credential category, the supervisor’s credential, which hours get credited and who will submit or certify the experience record. Independently verify the official program requirements and the system you would work on.",
+        "officialLinks": [
+          {
+            "label": "Washington L&I plumber certification",
+            "href": "https://www.lni.wa.gov/licensing-permits/plumbing/plumber-certification/"
+          },
+          {
+            "label": "Washington L&I plumber trainee pathway",
+            "href": "https://lni.wa.gov/licensing-permits/plumbing/plumber-certification/plumber-trainee"
+          },
+          {
+            "label": "Texas State Board of Plumbing Examiners Tradesman Plumber-Limited",
+            "href": "https://tsbpe.texas.gov/license-types/tradesman/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask how an entry offer changes after the first assignment",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Base and premiums",
+        "question": "Can I see a written separation of base rate, shift or callout terms, travel pay and benefits?"
+      },
+      {
+        "label": "Credited hours",
+        "question": "What role and supervision count toward the next step, and who gives me the record of those hours?"
+      },
+      {
+        "label": "Work continuity",
+        "question": "If a project ends, how many hours remain guaranteed and who helps me find the next assignment?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a connection review packet",
+    "summary": "Choose the utility or building paperwork handoff. Write what the packet supports and who can clear the open items.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Optional document examples: ",
+    "publicLinks": [
+      {
+        "label": "Williamsburg record drawing requirements",
+        "href": "https://www.williamsburgva.gov/DocumentCenter/View/1141/2020-Water-and-Sewer-Standards-PDF#page=10",
+        "note": "Read the Record Drawings section for location references and review roles."
+      },
+      {
+        "label": "Miami-Dade permit inspection checklist",
+        "href": "https://www.miamidade.gov/resources/economy/permits/documents/plumbing-inspection.pdf#page=2",
+        "note": "The checklist shows why a current set of plans and the permit belong together."
+      }
+    ],
+    "factSummaryHeading": "Training packet: ",
+    "factSummary": "Connection S4, packet revision 3, 14:10 local. At the same station and vertical datum, utility plan U2 shows an invert of 102.50 ft. The signed field note lists 102.70 ft. It contains no approved revision explaining the difference.\n\nThree required building packet items: permit P8 present, approved plan B3 present, inspection entry absent. The missing entry has no explanation. No field or inspection approval has been given in the packet.\n\nThe pipelayer logs a discrepancy. The utility project inspector approves any corrected utility record and the records coordinator enters the approved change. The plumber logs the missing building entry. The building inspector decides the inspection disposition and the permit coordinator enters that decision.",
+    "taskA": {
+      "title": "Utility discrepancy note",
+      "instruction": "Give both document values, calculate the signed difference, and identify who can approve and post the corrected utility record."
+    },
+    "taskB": {
+      "title": "Building document readiness note",
+      "instruction": "List the two present records and the missing item. Report the utility difference as an open issue and identify the building approval and record roles."
+    },
+    "rubricTitle": "Check your decision trail",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "For your chosen track, complete both shared checks and both checks for that track.",
+    "rubricItems": [
+      "Both: Identify S4, revision 3 and the local snapshot time. Report 102.70 ft against 102.50 ft, an increase of 0.20 ft.",
+      "Both: Give the building record count out of three and preserve the lack of an inspection entry and a utility correction approval.",
+      "Track A: Attribute the two elevations to the plan and the signed field note and record the discrepancy now.",
+      "Track A: Give utility correction approval to the project inspector and approved posting to the records coordinator.",
+      "Track B: Identify P8 and B3 as present. Log the missing inspection entry and keep the utility discrepancy open.",
+      "Track B: Give the inspection disposition to the building inspector and the entry of that decision to the permit coordinator."
+    ],
+    "sampleAnswerALabel": "Utility record sample: ",
+    "sampleAnswerA": "For S4, packet revision 3 at 14:10 local, I am logging a discrepancy. The U2 plan lists 102.50 ft. The signed field note lists 102.70 ft at the same station and datum, so the field figure is 0.20 ft higher. There is no approved utility correction. Two of the three building items are present and the inspection entry is absent. I do not have an explanation for the missing entry. The utility project inspector approves any correction to the utility record. The records coordinator enters it after that approval is available.",
+    "sampleAnswerBLabel": "Building record sample: ",
+    "sampleAnswerB": "At the 14:10 local snapshot for S4 revision 3, permit P8 and approved plan B3 account for two of the three required building records. I am logging the missing inspection entry. Its cause is unknown. The utility issue stays open: the field figure of 102.70 ft is 0.20 ft above the U2 plan’s 102.50 ft, and no utility correction has approval. The building inspector determines the inspection disposition. The permit coordinator records that decision once it is available. The packet currently supports a missing-record report, with both approvals still open."
+  },
+  "checklist": {
+    "title": "Check plan-reading skills and working conditions separately",
+    "summary": "Use a paper example to show how you follow a record through a job. Use the working-conditions questions to find out whether the schedule, training route and site are sustainable for you.",
+    "skillsHeading": "Skills you can show on paper",
+    "skillsOptions": [
+      {
+        "id": "station",
+        "label": "Follow a utility reference",
+        "summary": "Point to the station and revision supporting a field note. Explain how you would show an unresolved difference in a daily report.",
+        "interviewQuestions": [
+          "Which source would I check before linking two records for one service lateral?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "permit",
+        "label": "Track inspection readiness",
+        "summary": "Show where a permitted drawing and an inspection record identify the same part of a building system. Tell the reviewer what is still missing.",
+        "interviewQuestions": [
+          "Which inspection details would make a plumbing job wait for another review?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "handoff",
+        "label": "Pass on a disagreement clearly",
+        "summary": "A strong note gives both document values, the source of each and the authority that can resolve the difference.",
+        "interviewQuestions": [
+          "Can you describe one disagreement the next shift needs to understand from a written report?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check with an employer",
+    "conditionsOptions": [
+      {
+        "id": "weather",
+        "label": "Work around weather and traffic",
+        "summary": "A utility crew can face outdoor weather, traffic noise and changes in the order of the day. Ask which part of an assignment takes most of the week.",
+        "interviewQuestions": [
+          "How is a typical week split between planned work, service calls and changes due to weather?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "shifts",
+        "label": "Handle the timing of calls or outages",
+        "summary": "Ask about overnight service or shutdown work before comparing an industrial or service opening with a scheduled municipal crew.",
+        "interviewQuestions": [
+          "Would the advertised position join a callout rotation, or does it work around planned outages?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "training",
+        "label": "Stay with a supervised training path",
+        "summary": "The first year may involve lower wage steps, class attendance and assignments that need tracking. Confirm you can sustain the timetable and transport.",
+        "interviewQuestions": [
+          "Who checks my training hours, and does the sponsor help maintain paid assignments between projects?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would I own in my first month, and what would I observe or assist with?",
+      "When two reviewers share a connection, how do they record which parts they accepted?"
+    ],
+    "crossTrackNote": "Liking drawings and field work leaves open which travel, site access and supervision pattern fits. A paper example and a site-specific interview answer can help you decide.",
+    "offlinePrintHint": "Save your two strongest evidence examples beside the schedule and training questions."
+  },
+  "faqs": [
+    {
+      "id": "boundary",
+      "question": "Is pipelaying the same work as plumbing?",
+      "answer": "On many jobs the distinction is the utility segment versus the building or process system being served. A pipelayer can be assigned to the main, storm drain or sewer crew. A plumber can work within a building permit, while industrial fitters work on different lines and equipment. Service connections can overlap, so ask which authority accepts each side and what exact limits appear on the drawing or job scope."
+    },
+    {
+      "id": "qualification",
+      "question": "Do you need a plumbing license to work as a pipelayer?",
+      "answer": "Check the location, the equipment assignment and the work boundary. Washington L&I gives examples of some outside-building connections where standard plumber certification is not required, with exceptions for certain pump work. A utility contract, driver credential, safety assignment or local approval can still apply. For building plumbing, start with the state or local requirements and verify the actual employer’s supervised scope before accepting an assignment."
+    },
+    {
+      "id": "pay",
+      "question": "Which route gives you a better pay path?",
+      "answer": "Compare the written pay components for the actual job: base rate, guaranteed hours, scheduled training wage steps, differentials, callout terms and separately stated benefits. Ask whether the employer uses continuing license eligibility, utility lead duties, process drawing responsibilities or demonstrated inspection-readiness work for wage progression. If an opening offers only handling or cleanup, find out when it adds supervised work with core drawings and records and whether those hours count. For same-city, same-level offers, convert to ordinary and low-hours monthly pay, add documented apprenticeship progression, and separate fee, tuition and travel costs."
+    },
+    {
+      "id": "entry",
+      "question": "Can utility crew experience shorten a plumbing or fitting apprenticeship?",
+      "answer": "It may help you qualify to apply and demonstrate plan reading, but credit is a separate decision. Bring a signed record of employer, dates, tasks, training and supervision to the program. Ask the sponsor or state agency which hours count under its rules and when the decision will be recorded. Build your first-year budget around the credit actually provided in writing."
+    },
+    {
+      "id": "automation",
+      "question": "What can digital tools or AI do in 2026?",
+      "answer": "A field drawing or PDF workflow can help retrieve a station, compare versions or organize a discrepancy list. Caltrans gives a real example of field CADD changes transferred into as-built records. An AI summary can help index a practice packet, but the crew must verify the drawing, datum and actual observation. An authorized reviewer still makes and records the acceptance decision. The document workflow supports a narrower claim than an estimate of how many craft jobs might change."
+    },
+    {
+      "id": "fit",
+      "question": "What would make either route a poor fit after six months?",
+      "answer": "Watch for a working condition or training gap that keeps recurring. On a utility crew, that may be the combination of outdoor work, changing crew timing and travel. In service or process piping, it may be callouts, access constraints or assignments that do not accumulate the supervised hours you expected. Ask to see the work rotation, review the actual trained hours and discuss the next assignment before drawing conclusions about the entire occupation."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build a utility record packet or an inspection-readiness binder",
+    "summary": "Work from public document examples and invented project IDs. Choose one track and build a set of records another reader can review. Leave real sites, equipment, permits and test activity outside the project.",
+    "tracks": [
+      {
+        "id": "utility",
+        "title": "Utility segment record and acceptance",
+        "badge": "Pipelayer",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the Williamsburg record drawing requirements. Build a paper plan index that distinguishes sheet, revision, station, elevation datum and the record owner. Include one intentionally missing identifier."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the Caltrans record categories to make a field observation log for three invented utility assets. Mark which parts are observations, which are proposed revisions and which require review."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create an as-built register with one accepted change, one open discrepancy and one superseded observation. Assign a reviewer and a record-entry owner to each case and explain which evidence supports the status."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Print a utility handoff for a different reader. Ask them to find a service connection in the index, trace a change to its source, and identify which record still awaits approval. Capture what they could not find."
+          }
+        ]
+      },
+      {
+        "id": "inspection",
+        "title": "Building piping inspection paperwork",
+        "badge": "Plumbing and fitting",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the Miami-Dade inspection reference. Make a blank section register for permit, approved drawing, inspection stage and disposition. Fill it with three paper project IDs of your own."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use Minnesota’s plan review examples to distinguish a reviewer comment from a current approved drawing. Write a drawing revision register and flag a document that no longer matches a building record."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Make a pre-review binder with a missing approval, out-of-date plan and one accepted section. Write a separate correction request for each exception without supplying installation or testing directions."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Give the binder to a reader to check. Ask them to cite the drawing and decision record for each marked section, identify one outside-utility dependency and flag any decision still waiting on the official record."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Work and paid training",
+      "links": [
+        {
+          "label": "O*NET Pipelayers",
+          "href": "https://www.onetonline.org/link/summary/47-2151.00"
+        },
+        {
+          "label": "BLS Plumbers, Pipefitters, and Steamfitters",
+          "href": "https://www.bls.gov/OOH/construction-and-extraction/plumbers-pipefitters-and-steamfitters.htm"
+        },
+        {
+          "label": "Newport News Waterworks Pipelayer",
+          "href": "https://www.nnva.gov/DocumentCenter/View/3367/Pipelayer-WW-Distribution"
+        }
+      ]
+    },
+    {
+      "id": "pay-rules",
+      "title": "Wage rates, licensing and safety responsibilities",
+      "links": [
+        {
+          "label": "U.S. Pipelayers wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2151.00"
+        },
+        {
+          "label": "U.S. Plumbers, Pipefitters, and Steamfitters wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2152.00"
+        },
+        {
+          "label": "BLS wage methodology",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "U.S. Department of Labor overtime",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay"
+        },
+        {
+          "label": "Washington plumber certification",
+          "href": "https://www.lni.wa.gov/licensing-permits/plumbing/plumber-certification/"
+        },
+        {
+          "label": "Texas restricted plumbing license",
+          "href": "https://tsbpe.texas.gov/license-types/tradesman/"
+        },
+        {
+          "label": "OSHA excavation inspections",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.651"
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Public examples of the records",
+      "links": [
+        {
+          "label": "Williamsburg water and sewer record drawings",
+          "href": "https://www.williamsburgva.gov/DocumentCenter/View/1141/2020-Water-and-Sewer-Standards-PDF#page=10"
+        },
+        {
+          "label": "Miami-Dade plumbing inspection checklist",
+          "href": "https://www.miamidade.gov/resources/economy/permits/documents/plumbing-inspection.pdf#page=2"
+        },
+        {
+          "label": "Caltrans field and as-built records",
+          "href": "https://dot.ca.gov/programs/construction/construction-manual/section-5-1-project-records-and-reports"
+        },
+        {
+          "label": "Minnesota DLI plumbing plan review",
+          "href": "https://www.dli.mn.gov/business/get-licenses-and-permits/plumbing-plan-review-frequently-asked-questions"
+        }
+      ]
+    }
+  ],
+  "tools": {
+    "title": "Pick one next step for your trade question",
+    "summary": "Explore interests, test a work-condition preference, compare a related job or keep a record of your apprenticeship questions.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Explore your work interests",
+        "description": "Compare your interest pattern across work activities.",
+        "purposeHint": "Use to explore whether practical and record-oriented activities appeal as you consider several trades.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Compare your preferred work setting",
+        "description": "Explore preferences connected to work activities, style and conditions.",
+        "purposeHint": "Use if you are choosing between field crews, service schedules or plant work.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two other roles",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Try a different pair",
+        "description": "Compare two occupations if a job ad uses a different title.",
+        "purposeHint": "Use to compare a helper, equipment operator or maintenance role if that is the actual vacancy.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "tone": "neutral",
+        "title": "Keep an interview checklist",
+        "description": "Save the conditions, pay terms and approval questions you want to clarify.",
+        "purposeHint": "Use to carry pay, supervised hours and authority questions into the interview.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Pipelayers",
+        "href": "/en/career/jobs/pipelayers"
+      },
+      {
+        "label": "Plumbers, Pipefitters, and Steamfitters",
+        "href": "/en/career/jobs/plumbers-pipefitters-and-steamfitters"
+      }
+    ]
+  }
+}

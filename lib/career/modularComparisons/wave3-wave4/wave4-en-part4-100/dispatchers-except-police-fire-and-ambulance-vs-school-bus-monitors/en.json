@@ -1,0 +1,669 @@
+{
+  "pairId": "dispatchers-except-police-fire-and-ambulance-vs-school-bus-monitors",
+  "locale": "en",
+  "title": "School Transportation Dispatchers vs. School Bus Monitors: Track the Run or Support the Riders?",
+  "shortTitle": "School Transportation Dispatchers vs. School Bus Monitors",
+  "description": "Compare school dispatch desk work and bus monitor duties, from radio acknowledgments to student handoffs, shifts, training and U.S. wage data.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "The transportation office has acknowledged a run update. At the school handoff, a monitor still needs to report what actually happened.\n\nA school transportation dispatcher keeps the office, crews and approved communications in sync across assignments. A school bus monitor helps riders and reports observations from one run. Choose the desk if you like resolving several competing messages and keeping the record straight. Choose the monitor role if you’d rather work directly with children and give the school team an accurate account of their ride and handoff.",
+    "roleA": {
+      "badgeTitle": "Nonemergency dispatch desk",
+      "riasecLabel": "Holland CRE",
+      "aliases": "Dispatcher and transportation dispatch assistant can describe a pupil-transport office assignment. The full occupational group includes other nonemergency fleets and service dispatch.",
+      "keywords": "Dispatch log, run sheet, two-way radio, acknowledgement"
+    },
+    "roleB": {
+      "badgeTitle": "Onboard student support",
+      "riasecLabel": "Holland SCR",
+      "aliases": "Bus aide, bus attendant, school transportation aide and bus paraeducator appear in occupational reports. The district may use these names for different assignments.",
+      "keywords": "Pupil roster, observed handoff, driver coordination, student support"
+    },
+    "interviewBoundaryTitle": "Ask how the office and bus share an exception",
+    "interviewBoundaryQuestions": [
+      "If a crew has acknowledged yesterday’s sheet and the office has a new version, whose job is it to reconcile the records before the next message goes out?",
+      "If the status of a student handoff is unclear, what does the aide report directly, and which decision goes to the driver, school contact or transportation supervisor?"
+    ],
+    "riasecBoundaryNote": "Holland indicators describe interest patterns. They do not determine readiness for a noisy bus, repeated desk interruptions or required training."
+  },
+  "topology": {
+    "title": "A school transport run has two kinds of status",
+    "summary": "The dispatcher can verify the office record. The monitor can verify what was observed on the assignment. An acknowledgement that the right version reached a desk or crew is useful, but it has a different meaning from a verified rider handoff.",
+    "ariaLabel": "Three office steps and three onboard steps exchange a versioned record and an observation.",
+    "leftZoneTitle": "Office communications",
+    "leftSteps": [
+      {
+        "title": "Read the approved record",
+        "detail": "Match the run sheet and assignment to the current version. Keep planned status, missing confirmation and staff reports distinct in the dispatch log."
+      },
+      {
+        "title": "Reconcile the acknowledgements",
+        "detail": "Use the district-approved communications channel. Name who received the current record and who still has an earlier copy or has not replied."
+      },
+      {
+        "title": "Pass on the approved status",
+        "detail": "Submit the unresolved item to the transportation supervisor or named authority. Record a decision when authorized and close the note only with the evidence the office requires."
+      }
+    ],
+    "centerZoneTitle": "Shared run record",
+    "upperBridge": {
+      "title": "From the office",
+      "line1": "The approved version and named contact travel with the assignment.",
+      "line2": "A recipient confirms the version without claiming a rider outcome."
+    },
+    "lowerBridge": {
+      "title": "From the bus and school",
+      "line1": "The monitor reports observations with the run ID and timestamp.",
+      "line2": "The office or school follows the designated process for any unresolved item."
+    },
+    "rightZoneTitle": "Onboard and at the school handoff",
+    "rightSteps": [
+      {
+        "title": "Check the assigned scope",
+        "detail": "Identify the current record you are authorized to use. A standard run and a specialized arrangement may assign different people to the observation and handoff."
+      },
+      {
+        "title": "Report direct observations",
+        "detail": "Watch and support riders under the assignment. Tell the driver or school contact what you observed and distinguish it from a report you received from someone else."
+      },
+      {
+        "title": "Leave a usable handoff record",
+        "detail": "Mark which recorded observations have a matching acknowledgement. Carry unresolved statuses to the school team or dispatcher, without substituting old information for a current observation."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "How dispatch and onboard support differ",
+    "summary": "Five rows cover the working shift. Expand the last three for permissions, entry requirements and schedules.",
+    "roleAColumn": "School transportation dispatch",
+    "roleBColumn": "School bus monitor",
+    "expandButtonLabel": "Show three rows: permissions, entry and schedules",
+    "collapseButtonLabel": "Hide permissions, entry and schedules",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Finish the shift with",
+        "roleA": "Documented crew or assignment status, a message history, and a clear list of exceptions the supervisor still needs to review. If a fleet board looks current but the driver’s acknowledged version is older, keep that mismatch visible.",
+        "roleB": "A record of observed boarding, onboard concerns or handoffs you’re assigned to document. The next person needs a clear account of what you saw, what the school acknowledged and what remained unconfirmed.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "A run sheet, dispatch log, phone, two-way radio and routing or communications software. In a small office one person may read the day’s assignment and take family calls. A large operation can split those functions.",
+        "roleB": "The assigned pupil roster, observation or incident form, and designated contact channel. Some bus assignments involve specialized equipment or supports. Verify what the district expects you to do and what training is supplied.",
+        "defaultVisible": true
+      },
+      {
+        "id": "pressure",
+        "dimension": "Work setting and difficult minutes",
+        "roleA": "Desk or operations-room work involves changing information, screened records and a backlog of interruptions around service windows. An upset family caller, a driver report and a supervisor question can arrive together. Each needs a different response or escalation.",
+        "roleB": "A moving, noisy bus puts you near children who may need repeated reminders or individual support. Expect transitions onto and off the vehicle and contact with drivers and school staff. Ask about physical demands and what to do if your assigned assistance is beyond your training.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Where the comparison makes sense",
+        "roleA": "A school district or school bus contractor can maintain a rider-centered dispatch desk. Nonemergency dispatch also exists in freight and field-service fleets, where deliveries or technician calls may be the core object instead of a pupil roster.",
+        "roleB": "Districts and contractors can assign monitors to school runs. Covered Head Start transportation is a separate program example with specific staffing and training rules. A monitor role tied to particular run windows may have a shorter paid calendar than a fleet desk role.",
+        "defaultVisible": true
+      },
+      {
+        "id": "decisions",
+        "dimension": "The sign of a good handoff",
+        "roleA": "A named recipient acknowledges the correct version, and any uncertain information stays open in the log. An accurate desk record shows both certainty and gaps without quietly replacing a pending decision.",
+        "roleB": "A report pairs the direct observation with the correct assignment record and school contact. In a specialized arrangement, know which parts of the individualized education program (IEP) are relevant to your assigned transport support.",
+        "defaultVisible": true
+      },
+      {
+        "id": "permissions",
+        "dimension": "Who can change what",
+        "roleA": "Send a notice or update only within delegated office permission. Requests to change the underlying assignment, a rider arrangement or a school handoff go to the designated decision-maker. The driver remains responsible for vehicle operation.",
+        "roleB": "Carry out and document your onboard support. Tell the assigned team about a mismatch, a missing record or a safety concern. A monitor is not automatically the person who can approve a change or operate the bus.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Training and hiring",
+        "roleA": "Look for training in the specific dispatch application, communication conventions and district privacy rules. Clerical or operations experience can help with logs and calls. A dual dispatcher/driver position can add driver qualifications.",
+        "roleB": "Distinguish the local monitor or attendant appointment, any program-specific training, and the scope of an assignment. A named qualification check can include employer screening or role-specific training depending on the state, program and district.",
+        "defaultVisible": false
+      },
+      {
+        "id": "schedule",
+        "dimension": "Pay period and schedule",
+        "roleA": "Some fleets cover an entire workday. A school dispatch assistant can have two paid windows around morning and afternoon service. Determine whether those windows, overtime coverage or summer work are in your particular offer.",
+        "roleB": "A district or contractor might hire for specific runs, substitute coverage or an additional assignment. Compare guaranteed hours, cancellations and extra work opportunities rather than treating a short run and a longer paid shift as equivalent.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When an office acknowledgement arrives before a school report",
+    "summary": "A practice office receives a status note from its desk system before a handoff observation arrives. The team has to report what it can verify now and identify who owns the outstanding decision.",
+    "triggerLabel": "Desk exception: ",
+    "triggerBody": "The dispatch screen has the current sheet, but the school’s status has not been recorded against that revision. A desk note showing “acknowledged” is the only new item.",
+    "triggerCaveat": "The office and school roles in this paper example are assigned for the exercise. Transportation staff follow their organization’s approved procedures for actual riders.",
+    "rows": [
+      {
+        "stage": "Classify the desk record",
+        "roleLabel": "Dispatcher",
+        "tone": "roleA",
+        "verifiedFacts": "The current run sheet and office acknowledgement agree.",
+        "openGaps": "A direct observation and a school acknowledgement are still missing.",
+        "actionAndApproval": "Record what the office received and submit the exception to the transportation supervisor."
+      },
+      {
+        "stage": "Report the observed facts",
+        "roleLabel": "Monitor",
+        "tone": "roleB",
+        "verifiedFacts": "The monitor can identify the revision printed on the assigned sheet.",
+        "openGaps": "A handoff that the monitor did not observe has no new evidence.",
+        "actionAndApproval": "Report only what you saw to the designated contact. The driver retains vehicle decisions."
+      },
+      {
+        "stage": "Retain or close the exception",
+        "roleLabel": "Dispatcher",
+        "tone": "roleA",
+        "verifiedFacts": "The two records now have separate source labels.",
+        "openGaps": "The supervisor’s disposition and any current school evidence are pending.",
+        "actionAndApproval": "The authorized dispatcher records the approved decision. Until then, keep the exception visible."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What makes the record usable again",
+    "recoveryAcceptanceCriteria": "The office identifies the recipient and version. The school records its evidence or the reason confirmation remains open. The transportation supervisor resolves any exception within the assigned procedure. The dispatcher can record an approved state without treating the office acknowledgement as a rider handoff.",
+    "defenseLayerNote": "A time stamp establishes when a record was made. It does not establish who observed the event."
+  },
+  "payAndCerts": {
+    "title": "Compare the paid calendar, then the credential",
+    "summary": "Fit the offer to an actual school week. The rate, guaranteed paid hours and number of paid weeks all change what a job is worth to you.",
+    "salaryHeading": "May 2025 national wages in dollars per hour",
+    "salaryBody": "The national nonemergency dispatcher median is $24.20 an hour, compared with $16.88 for school bus monitors. The monitor’s 90th percentile ($20.79) is above the dispatcher’s 25th ($20.56), so the distributions overlap. The U.S. May 2025 OEWS employee percentiles at 10, 25, 50, 75 and 90 are $17.32, $20.56, $24.20, $30.02 and $37.57 for dispatchers, and $13.52, $15.27, $16.88, $18.15 and $20.79 for school bus monitors. Both use the same period, market and hourly unit. You can calculate a $7.32 median gap for the published rows. The dispatcher row spans employers outside schools, so that is not a school-only premium. Wage measures cover straight-time employee pay and exclude overtime premiums and employer benefit costs.\n\nA dispatch offer may quote an hourly rate for an assistant or a broader rate or salary for a full-desk assignment. Where the employer pays by grade or step, check whether it distinguishes call intake from a lead desk that manages exceptions and shift coverage. A monitor offer may quote an hourly rate and a smaller guaranteed work window, paid additional runs or substitute coverage. In either role, count paid time only after the employer clarifies the split, reporting and training arrangements.\n\nUse same-market offers with comparable duties. Multiply guaranteed weekly hours by the base rate and then by paid weeks. Keep overtime, extra trips and differentials in separate columns. Track the cost of a second commute on a split day, any paid orientation, benefits eligibility and summer or school closure pay. A higher hourly offer can lose its advantage over a school year if it buys you fewer paid weeks.",
+    "certs": [
+      {
+        "name": "Monitor or attendant appointment and local training",
+        "officialScope": "Requirements depend on the program and jurisdiction. New York State Education Department provides a superintendent approval form for monitor or attendant employment. NYC Public Schools separately documents accepted training proof for its own vendor assignments.",
+        "workplaceBoundary": "A course or training record supports applicant qualification. The employer or relevant education authority still approves and assigns the person for the job.",
+        "verificationTips": "Identify the district or provider and ask which training and approval records it recognizes for your exact assignment.",
+        "officialLinks": [
+          {
+            "label": "New York monitor and attendant approval",
+            "href": "https://www.p12.nysed.gov/schoolbus/documents/Superintendent-Approval-LetterMonitorsAttendants.pdf#page=1",
+            "note": "Superintendent approval form"
+          },
+          {
+            "label": "NYC vendor qualification requirements",
+            "href": "https://infohub.nyced.org/in-our-schools/working-with-the-doe/contracts-and-purchasing/transportation-vendors/driver-and-attendant-certification-process-and-responsibilities",
+            "note": "Named local training and screening example"
+          }
+        ]
+      },
+      {
+        "name": "Program-specific safety instruction",
+        "officialScope": "Covered Head Start transportation has its own monitor staffing and pre-work training provisions, including passenger paperwork and relevant safety training. The federal staffing provision contains a home-based exception.",
+        "workplaceBoundary": "Under IDEA, the child’s IEP team decides whether and how the child needs transportation. The local educational agency (LEA) provides the required service, including an aide when the IEP team specifies one. The monitor follows the assigned support and reports observations. Massachusetts Medicaid reimbursement has separate vehicle requirements: the program requires specially equipped or physically adapted transport, and the presence of an aide alone does not qualify.",
+        "verificationTips": "Ask which program provides first aid or CPR training, who approves worker assignments and where to report an observation that may affect the child’s support.",
+        "officialLinks": [
+          {
+            "label": "Head Start program regulation",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol5/pdf/CFR-2025-title45-vol5-sec1303-72.pdf",
+            "note": "Monitor and driver provisions"
+          },
+          {
+            "label": "Department of Education on IDEA transportation",
+            "href": "https://sites.ed.gov/idea/regs/b/a/300.34",
+            "note": "Related services and specialized equipment"
+          },
+          {
+            "label": "U.S. Department of Education transportation Q&A",
+            "href": "https://sites.ed.gov/idea/files/OMB_08-0101_Transportation-11-4-09_FINAL-1.pdf#page=5",
+            "note": "Individual decisions by the IEP team and the LEA’s duty to provide required service"
+          },
+          {
+            "label": "MassHealth specialized transportation guide",
+            "href": "https://www.mass.gov/doc/specialized-transportation-quick-guide-0/download#page=1",
+            "note": "Program reimbursement, including exclusions"
+          },
+          {
+            "label": "MassHealth guide for LEAs",
+            "href": "https://www.mass.gov/doc/lea-instruction-guide-for-administrative-activity-claiming-aac-0/download#page=16",
+            "note": "Physical vehicle adaptation and separate billing rules"
+          }
+        ]
+      },
+      {
+        "name": "Commercial driver’s license and school bus endorsement",
+        "officialScope": "Federal CDL endorsements and state licensing rules attach to driving the covered vehicle. Ask the appropriate state licensing agency about the passenger and school bus endorsements when a job includes driving.",
+        "workplaceBoundary": "Dispatching or monitoring and driving are different work assignments. A combined job can require driver credentials for its driving function and separately require district approval or training.",
+        "verificationTips": "Ask if your job ever includes substitute driving. If it does, verify the class, endorsements and training support before accepting.",
+        "officialLinks": [
+          {
+            "label": "FMCSA CDL driver requirements",
+            "href": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/drivers",
+            "note": "Federal driver role boundaries"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions that clarify the written offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Calendar",
+        "question": "Which parts of the school calendar are paid under this position and what minimum hours are guaranteed?"
+      },
+      {
+        "label": "Responsibility",
+        "question": "Which dispatch or monitor grade covers the job duties and who reviews exceptions?"
+      },
+      {
+        "label": "Onboarding",
+        "question": "Can I see whether training, meetings and required qualification checks are paid or reimbursed?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Test the work and the conditions separately",
+    "summary": "Pick a skill to practice and a work condition to verify. Keep both in your interview notes.",
+    "skillsHeading": "Skills you can demonstrate on paper",
+    "skillsOptions": [
+      {
+        "id": "status",
+        "label": "Write a versioned dispatch note",
+        "summary": "Add the run information, time and whether a source acknowledged or directly observed the event. Keep absent evidence visible.",
+        "interviewQuestions": [
+          "Can I see a blank status record that shows how your desk handles stale copies?"
+        ]
+      },
+      {
+        "id": "observation",
+        "label": "Distinguish what you saw from what you heard",
+        "summary": "Practice converting a made-up verbal update into a brief, factual note. Avoid details unrelated to the report or inferences about the passenger.",
+        "interviewQuestions": [
+          "When would a monitor contact the driver, the school or the dispatch desk?"
+        ]
+      },
+      {
+        "id": "contacts",
+        "label": "Identify the decision-maker and approved channel",
+        "summary": "Write a small ownership table for office messages, rider observations, school confirmation and vehicle decisions.",
+        "interviewQuestions": [
+          "Who reviews mismatched records and decides what can be shared with a family?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you can verify in advance",
+    "conditionsOptions": [
+      {
+        "id": "interruptions",
+        "label": "Choose your kind of interruption",
+        "summary": "A dispatch desk can switch among several callers and screens. A monitor can be interrupted by students while completing a record. Think about where you manage attention better.",
+        "interviewQuestions": [
+          "What is the busiest period and which backup handles simultaneous requests?"
+        ]
+      },
+      {
+        "id": "calendar",
+        "label": "Check the split and the paid days",
+        "summary": "Two short shifts may occupy much of your day if the break is unpaid and you travel twice. Price a representative week before comparing rates.",
+        "interviewQuestions": [
+          "Which hours are guaranteed on early-release days or the weeks around a holiday?"
+        ]
+      },
+      {
+        "id": "exposure",
+        "label": "Check the physical setting",
+        "summary": "Onboard work can require movement through a vehicle and repeated student interactions. Desk work can keep you at a console during peak periods. Ask how relief and supervision work.",
+        "interviewQuestions": [
+          "Which requests or physical tasks require supervisor direction or additional training?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which channel carries approved status?",
+      "Who keeps the record after handoff?",
+      "What can a new hire observe during orientation?"
+    ],
+    "crossTrackNote": "Desk and onboard work can both reward careful records. Your choice is whether you want to track many assignments or spend your shift providing direct student support.",
+    "offlinePrintHint": "Take a blank worksheet or your invented example to an interview. Leave real schedules and student records within the authorized work systems."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute exercise: what did the record confirm?",
+    "summary": "Pick one role and read the invented records. The public district job description shows a real dispatch reporting assignment. This is a paper exercise with no student details, messages, vehicles or map.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public district reference: ",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "Fluvanna County Public Schools dispatch-assistant description",
+        "href": "https://fluco.tedk12.com/hire/Admin/JobPostingPrintView.aspx?Internal=&JobID=1525"
+      }
+    ],
+    "factSummaryHeading": "Practice records: ",
+    "factSummary": "Cedar School practice desk. Run V12, afternoon handoff, roster revision 4, snapshot 15:08 local. Four entries require separately documented handoff observations. K1 and K2 each have a monitor observation with revision 4 and a matching school contact acknowledgement. K3 has only an office message acknowledging revision 4; the observation field is blank. K4 has a monitor observation under revision 3 and nothing under revision 4. All four are on the revision 4 worksheet. The exercise counts only revision 4 observations with a school acknowledgement.\n\nThe transportation supervisor approves exception disposition. The designated dispatcher records and shares the approved office status through the practice channel. The assigned monitor supplies direct observations. The school contact acknowledges the observation, and the driver retains authority for vehicle decisions. No further observation or supervisory decision is in the record.",
+    "taskA": {
+      "title": "Desk note",
+      "instruction": "Write a desk note stating the confirmed count, the distinct exceptions and who can approve and publish a changed office status."
+    },
+    "taskB": {
+      "title": "Observation note",
+      "instruction": "Write an observation note with the confirmed count. Explain what you can attest to, what remains unresolved and who owns the disposition."
+    },
+    "rubricTitle": "How to score the handoff",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Choose one track. To pass, meet both shared checks and both checks for your track.",
+    "rubricItems": [
+      "Both: State revision, local time, confirmed count and denominator in handoff entries.",
+      "Both: Explain the different K3 and K4 gaps; name the approving supervisor and authorized dispatcher.",
+      "Track A: Distinguish the office acknowledgement from the school contact acknowledgement.",
+      "Track A: Keep both exceptions open pending a decision.",
+      "Track B: Attribute the two confirmed observations to the monitor under the current version.",
+      "Track B: Report both unresolved items without making a release or vehicle decision."
+    ],
+    "sampleAnswerALabel": "Dispatch desk note: ",
+    "sampleAnswerA": "Run V12, revision 4 at 15:08 local: 2 of 4 handoff entries are confirmed, K1 and K2, because both pair a current monitor observation with a matching school acknowledgement. K3 has an office receipt of the revision with no observed handoff or school contact confirmation. K4 has only an earlier-revision observation. Both are open. I’ll submit the gaps to the transportation supervisor for disposition. The designated dispatcher can update and share the office status after that supervisor authorizes it.",
+    "sampleAnswerBLabel": "Monitor observation note: ",
+    "sampleAnswerB": "For run V12 at 15:08 local on revision 4, my observations for K1 and K2 have matching school contact acknowledgements, confirming 2 of 4 entries. I have no observation to add for K3, whose note is an office acknowledgement. K4 shows a revision 3 observation with no current version evidence. I’ll report both as unresolved to the assigned team. The transportation supervisor approves the exception disposition, and the designated dispatcher records and shares the approved office status. I make no release or vehicle decision here."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Optional paper projects",
+    "title": "Four weeks of school transportation records",
+    "summary": "Work from public sources and invented entries. Produce one job-related artifact per week without using actual transport, student, route or communications records.",
+    "tracks": [
+      {
+        "id": "desk",
+        "title": "Dispatch desk portfolio",
+        "badge": "Office records",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the dispatcher task list and NYSED’s public pupil transportation forms index. Draw a record-flow diagram for an invented handling request. Give intake, review and authorized release distinct boxes and label one public document by its purpose."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the Fluvanna County schools dispatch-assistant description to map the office’s reporting and communications duties. Define office acknowledgement, direct observation and unresolved request on paper. Test the definitions against three invented messages."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the Education Department FERPA resource to draft a one-page role/access worksheet. Name a reader and authorized purpose for each sample field. Cross out unnecessary identifiers and state who reviews a new access request."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the school district dispatch description to sketch a paid-calendar comparison for two made-up offers. Show scheduled and paid hours separately. Explain the weekly total and how many unpaid calendar weeks change annual income."
+          }
+        ]
+      },
+      {
+        "id": "monitor",
+        "title": "Monitor portfolio",
+        "badge": "Observation records",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the O*NET monitor task list to write a one-page role map. Label what the monitor observes, what the school contact confirms and what the driver handles. Attach one interview question for each role."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use New York’s public monitor approval form and the federal Head Start rule to build a credential distinction chart. Separate an employer approval, program training and a driver qualification. Mark the jurisdiction or program for every row."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the public IDEA transportation definition and both MassHealth guides to make a role chart. Separate the IEP team’s decision, the LEA’s service, the monitor’s observation and the vehicle adaptation criterion for reimbursement. List one example in which assigned aide support is needed but aide presence alone does not satisfy that vehicle criterion."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the Head Start vehicle-operation rule and Education Department privacy guidance to write three short simulated onboard observations. Check time, source and approved recipient in each. Reword any note that presents a secondhand message as something you personally saw."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Use the tool that answers the decision you still need to make.",
+    "cards": [
+      {
+        "id": "interests",
+        "badge": "Interests",
+        "meta": "Holland RIASEC",
+        "tone": "neutral",
+        "title": "Explore work activity interests",
+        "description": "Use an interest profile to see whether service, organizing or practical work appeals to you.",
+        "purposeHint": "Choose this if you’re early in the search.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "work-style",
+        "badge": "Work style",
+        "meta": "Career planning and work style",
+        "tone": "roleB",
+        "title": "Compare work environments",
+        "description": "Compare what you can sustain during a shift: radio interruptions, a moving vehicle or a split day.",
+        "purposeHint": "Choose this to clarify work conditions.",
+        "ctaLabel": "Explore work-style preferences",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career comparison",
+        "tone": "accent",
+        "title": "Try another kind of coordination job",
+        "description": "Look at a nearby occupation if the school setting is the reason you’re hesitating.",
+        "purposeHint": "Choose this after ruling out a setting.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview notes",
+        "meta": "Career interest worksheet",
+        "tone": "roleA",
+        "title": "Write down your handoff questions",
+        "description": "Record the training, coverage and reporting responsibilities you want to verify.",
+        "purposeHint": "Choose this when an opening has your attention.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the full occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Dispatchers, Except Police, Fire, and Ambulance",
+        "href": "/en/career/jobs/dispatchers-except-police-fire-and-ambulance"
+      },
+      {
+        "label": "School Bus Monitors",
+        "href": "/en/career/jobs/school-bus-monitors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "Is a school bus dispatcher the same as a school bus monitor?",
+      "answer": "The roles have different work products. The dispatcher coordinates staff and office records across runs. The monitor supports children onboard and reports what happened within the assigned run. A district may put both under transportation, but you can tell the jobs apart by asking which record and which situation the role owns. Office receipt proves an update arrived. A handoff record requires the evidence your school or provider expects."
+    },
+    {
+      "id": "wages",
+      "question": "Which offer pays more across a school year?",
+      "answer": "The answer depends on written hours and weeks as well as rate. A school dispatch offer can bundle a daytime desk assignment with additional shift coverage. A monitor offer can pair a fixed run window with additional trips when available. Convert each into annual guaranteed cash using paid weeks. Place extra trips, overtime, training and benefits separately. Look for raises tied to a written grade, documented lead duties or verified additional support responsibility. Check a posting that offers only relief or call intake for whether those tasks lead to training or a defined pay step."
+    },
+    {
+      "id": "monitor-required",
+      "question": "Does every school bus have to carry a monitor?",
+      "answer": "No general rule follows from the title. Covered Head Start transport has a staffing provision with a home-based exception. New York publishes approval materials for monitor and attendant employment, and local districts make assignments under their rules. An individual child’s IDEA-related transportation arrangements may add individualized support. Start with the program that runs the vehicle, the relevant state and local policy, and the actual assignment."
+    },
+    {
+      "id": "driver-license",
+      "question": "Do I need a CDL or a school bus endorsement in either role?",
+      "answer": "A purely non-driving role and a position that requires you to drive have different qualifications. Federal driver licensing identifies passenger and school bus endorsements for covered service. A dual-role posting can include driving as well as dispatch or attendant work. Confirm that responsibility in writing before paying for training. The monitor may still need separately documented training or approval for onboard duties."
+    },
+    {
+      "id": "automation",
+      "question": "What can school transportation software automate in 2026?",
+      "answer": "Routing and communications products can organize schedule data, share estimated status and send configured notices. Transfinder’s Stopfinder documentation describes notifications, schedules and changes as product functions. A system entry gives staff a record to check. It does not grant an operator permission to change an assignment or substitute for an observation. Where messages and observations disagree, the desk maintains the exception and the assigned staff verify the relevant facts."
+    },
+    {
+      "id": "support",
+      "question": "What if specialized transportation duties are listed?",
+      "answer": "Under IDEA, the child’s IEP team decides whether transportation is needed and how to provide it, including aide support if required. The local educational agency provides the arrangements the team specifies. A monitor follows the assigned support and reports observations through the approved channel. A Massachusetts Medicaid billing rule may require a specially equipped or physically adapted vehicle, even when a child’s IEP calls for an aide. The IEP team’s decision governs the child’s services. Ask who trains you and who receives questions about implementing the assigned support."
+    },
+    {
+      "id": "privacy",
+      "question": "Can either role use real student records to prepare for an interview?",
+      "answer": "Use an invented practice case. Real pupil records belong in the approved school or contractor systems and can include protected information. Under FERPA’s school-official exception, contractor handling of covered records can depend on school control and authorized educational purpose. A copy for a portfolio is a separate use and does not follow from having access on the job."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "U.S. occupations and pay",
+      "links": [
+        {
+          "label": "O*NET nonemergency dispatcher tasks",
+          "href": "https://www.onetonline.org/link/details/43-5032.00",
+          "note": "Tasks, work context and scope"
+        },
+        {
+          "label": "O*NET school bus monitor tasks",
+          "href": "https://www.onetonline.org/link/details/33-9094.00",
+          "note": "Onboard support, handoff and reported titles"
+        },
+        {
+          "label": "O*NET dispatcher wages",
+          "href": "https://www.onetonline.org/link/localwages/43-5032.00",
+          "note": "May 2025 national hourly distribution, all sectors"
+        },
+        {
+          "label": "O*NET school bus monitor wages",
+          "href": "https://www.onetonline.org/link/localwages/33-9094.00",
+          "note": "May 2025 national hourly distribution"
+        },
+        {
+          "label": "BLS May 2025 OEWS methods",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Coverage and wage definitions"
+        },
+        {
+          "label": "New Hampshire dispatcher class specification",
+          "href": "https://apps.das.nh.gov/HRBroadGroupSpecifications/docs/classspec/spec_d/43-5030_DISPATCHERS_110323.pdf#page=2",
+          "note": "Public employer title and task example"
+        }
+      ]
+    },
+    {
+      "id": "authorities",
+      "title": "Federal role, program and record boundaries",
+      "links": [
+        {
+          "label": "Head Start vehicle operation",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol5/pdf/CFR-2025-title45-vol5-sec1303-72.pdf",
+          "note": "Official CFR edition on monitor staffing and training under this program"
+        },
+        {
+          "label": "Head Start children with disabilities",
+          "href": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-XIII/subchapter-B/part-1303/subpart-F/section-1303.75",
+          "note": "Program scope for specialized transport"
+        },
+        {
+          "label": "IDEA related services",
+          "href": "https://sites.ed.gov/idea/regs/b/a/300.34",
+          "note": "Federal transport definitions including specialized equipment"
+        },
+        {
+          "label": "Department of Education IDEA transportation Q&A",
+          "href": "https://sites.ed.gov/idea/files/OMB_08-0101_Transportation-11-4-09_FINAL-1.pdf#page=5",
+          "note": "A-1 through A-4 on transportation, IEP team and LEA responsibilities"
+        },
+        {
+          "label": "Department of Education FERPA",
+          "href": "https://studentprivacy.ed.gov/ferpa",
+          "note": "Education record use and school official rules"
+        },
+        {
+          "label": "FMCSA drivers and CDL",
+          "href": "https://www.fmcsa.dot.gov/registration/commercial-drivers-license/drivers",
+          "note": "Federal driver endorsements"
+        }
+      ]
+    },
+    {
+      "id": "real-settings",
+      "title": "Named state and employer examples",
+      "links": [
+        {
+          "label": "NYSED approval form",
+          "href": "https://www.p12.nysed.gov/schoolbus/documents/Superintendent-Approval-LetterMonitorsAttendants.pdf#page=1",
+          "note": "Superintendent approval for monitors and attendants"
+        },
+        {
+          "label": "NYC Public Schools attendant qualifications",
+          "href": "https://infohub.nyced.org/in-our-schools/working-with-the-doe/contracts-and-purchasing/transportation-vendors/driver-and-attendant-certification-process-and-responsibilities",
+          "note": "Local vendor training and requirements"
+        },
+        {
+          "label": "Massachusetts Medicaid specialized transportation",
+          "href": "https://www.mass.gov/doc/specialized-transportation-quick-guide-0/download#page=1",
+          "note": "Reimbursement criteria; aide presence or an adaptation for the aide alone does not qualify"
+        },
+        {
+          "label": "Palm Beach County district handbook",
+          "href": "https://www2.palmbeachschools.org/ebooks/transportation/files/basic-html/page26.html",
+          "note": "Local status escalation examples"
+        },
+        {
+          "label": "Fluvanna County school dispatch assistant",
+          "href": "https://fluco.tedk12.com/hire/Admin/JobPostingPrintView.aspx?Internal=&JobID=1525",
+          "note": "Public split-window and coordination sample"
+        },
+        {
+          "label": "Transfinder school transportation tools",
+          "href": "https://www.transfinder.com/solutions/",
+          "note": "Vendor describes routing and communications functions"
+        },
+        {
+          "label": "Transfinder Stopfinder",
+          "href": "https://www.transfinder.com/solutions/stopfinder",
+          "note": "Vendor describes family schedule and notifications"
+        }
+      ]
+    },
+    {
+      "id": "extra-data",
+      "title": "Extra resources for paper projects",
+      "links": [
+        {
+          "label": "NYSED public pupil transportation forms",
+          "href": "https://www.nysed.gov/pupil-transportation/forms",
+          "note": "Public forms by title and use for a paper record-flow exercise"
+        },
+        {
+          "label": "IDEA related-services definition, 2025 CFR edition",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title34-vol2/pdf/CFR-2025-title34-vol2-sec300-34.pdf",
+          "note": "Official GovInfo PDF for the paper role chart"
+        },
+        {
+          "label": "MassHealth administrative activity claiming guide",
+          "href": "https://www.mass.gov/doc/lea-instruction-guide-for-administrative-activity-claiming-aac-0/download#page=16",
+          "note": "Section 5, vehicle and documentation requirements for claims"
+        },
+        {
+          "label": "NYSED monitor and attendant performance form",
+          "href": "https://www.p12.nysed.gov/schoolbus/documents/PT910MonitorAttendantAttachment.pdf#page=1",
+          "note": "Identify the role and approval fields without performing a test"
+        }
+      ],
+      "requiresPlugin": "thirtyDay"
+    }
+  ]
+}

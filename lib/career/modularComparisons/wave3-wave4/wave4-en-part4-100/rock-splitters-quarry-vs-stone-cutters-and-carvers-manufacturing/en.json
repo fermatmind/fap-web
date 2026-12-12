@@ -1,0 +1,518 @@
+{
+  "locale": "en",
+  "pairId": "rock-splitters-quarry-vs-stone-cutters-and-carvers-manufacturing",
+  "shortTitle": "Quarry Rock Splitters vs. Stone Cutters and Carvers in Manufacturing",
+  "title": "Quarry Rock Splitters vs. Stone Cutters and Carvers in Manufacturing: Supply the Blank or Finish the Piece?",
+  "description": "Compare U.S. quarry rock splitters with stone cutters and carvers in manufacturing, with work settings, hiring, wage data and a short paper quality check.",
+  "authorName": "FermatMind Editorial",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A block can be wide enough for the quarry’s order and still produce a piece that is out of tolerance for the shop. Choose quarry splitting if you want to work toward a rough material lot and a clear block identification record. Choose manufacturing stone cutting or carving if you want your work to be judged against a finished shape, detail and surface. Ask where the work takes place and which standard the customer or the next team uses to accept it.",
+    "roleA": {
+      "badgeTitle": "Keep the rough stone identifiable",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Quarry Worker, Stone Splitter, Rock Splitter",
+      "keywords": "Dimension stone, rough blank, block tag, grade record"
+    },
+    "roleB": {
+      "badgeTitle": "Match the finished piece to the order",
+      "riasecLabel": "Holland RAC",
+      "aliases": "Stone Fabricator, Stone Cutter, Stone Carver, Granite Cutter",
+      "keywords": "Work order, shop drawing, dimensional tolerance, finish sample"
+    },
+    "riasecBoundaryNote": "Both profiles put practical activity first. The manufacturing profile also highlights artistic interests alongside orderly work. That can help you ask how much of a job involves matching a visual design. It establishes neither craft competence nor workplace credentials.",
+    "interviewBoundaryTitle": "Ask what the next team will check",
+    "interviewBoundaryQuestions": [
+      "Will I be responsible for a quarry block, a finished shop piece, or both under distinct assignments?",
+      "Which source establishes the material, dimensions and finish?",
+      "Who decides whether to release an item or document it as needing review?"
+    ]
+  },
+  "topology": {
+    "title": "Follow a stone reference from quarry stock to shop quality records",
+    "summary": "A work order can connect a rough block with a finished piece. The quarry and shop check different evidence. Passing one raw size criterion does not establish the finished dimensions or approval of the surface.",
+    "ariaLabel": "A quarry blank record transfers to a shop record with separate finished dimensions and finish evidence",
+    "leftZoneTitle": "Quarry production",
+    "leftSteps": [
+      {
+        "title": "Identify the material expected",
+        "detail": "The quarry’s product may be a rough block or another specified dimension-stone product. A tag connects it to a lot or grade record so the downstream team knows which material the seller is referring to."
+      },
+      {
+        "title": "Compare the reported block to its reference",
+        "detail": "The material file may name a quarry, stone type and size requirement. A record can show that one measurement meets its limit while a grade or condition question remains open. Keep evidence for each of those decisions distinct."
+      },
+      {
+        "title": "Report any unresolved block status",
+        "detail": "The worker tells the quarry lead which tag, lot or record needs a disposition. A different person may be the authorized reviewer for raw-material release. The shop needs that record and its own evidence."
+      }
+    ],
+    "centerZoneTitle": "One order crosses two quality decisions",
+    "upperBridge": {
+      "title": "Quarry handoff",
+      "line1": "Block, lot and raw specification",
+      "line2": "Preserve the material’s documented status"
+    },
+    "lowerBridge": {
+      "title": "Shop handoff",
+      "line1": "Work order, drawing and finish sample",
+      "line2": "Use the finished specification for its own review"
+    },
+    "rightZoneTitle": "Manufacturing and finishing",
+    "rightSteps": [
+      {
+        "title": "Read the scope of the shop order",
+        "detail": "Identify the piece, its approved drawing or pattern reference and the requested appearance. A stone fabricator can work on building stone, while a carver may work from a pattern for a feature or monument."
+      },
+      {
+        "title": "Preserve the finished inspection record",
+        "detail": "Use the current drawing or order to report which dimensions and finishes have recorded evidence. If the width and appearance do not have the same status, keep both entries visible. A raw stone record does not resolve either on its own."
+      },
+      {
+        "title": "Raise a quality question for the designated approver",
+        "detail": "The cutter or carver reports a dimensional or visual issue. The person reviewing it follows the shop or contract’s authority and records an approved disposition. This can include a decision to hold or refer the record without assuming the physical work it will require."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare raw material work with finished production",
+    "summary": "The industry can use splitter, cutter or sawyer for different assignments. Ask what the product must look like at handoff and who verifies that the work is ready for the next team.",
+    "roleAColumn": "Quarry rock splitter",
+    "roleBColumn": "Manufacturing stone cutter or carver",
+    "expandButtonLabel": "Show three more dimensions: Quality authority, Entry, Where the work happens",
+    "collapseButtonLabel": "Hide Quality authority, Entry, Where the work happens",
+    "rows": [
+      {
+        "id": "product",
+        "dimension": "Core work product",
+        "roleA": "Identified rough dimension stone, such as a block with the recorded size and grade being prepared for a buyer or another part of the operation. A material handoff can have several status fields. A verified block ID may be the first, rather than the last, thing a reviewer checks.",
+        "roleB": "A manufactured piece intended for a particular drawing or pattern, with evidence of size, shape or visible finish. Architectural work and memorial work can require different outputs. Ask whether the employer expects the worker to check the finished dimensions or simply prepare a piece for another station.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and working records",
+        "roleA": "A quarry employer may list splitting tools and measuring equipment alongside the block tag, grade record and lot sheet. The right question for a candidate is which part of the material record they will own and who reviews discrepancies.",
+        "roleB": "A shop can use patterns, work orders, shop drawings and measuring or inspection tools. A facility can have a separate CNC programming role and separate quality team. Ask whether the position works with design files, performs finishing work or prepares a record for approval.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Working conditions and tradeoffs",
+        "roleA": "Outdoor production can involve weather, uneven surfaces, noisy equipment and repeat manual tasks. Compare quarry conditions by season and ask how the crew changes assignments when one area is delayed. Long periods standing or bending can matter even when you like the material.",
+        "roleB": "A production site can involve long stretches on your feet, heavy material, repeated accuracy checks and exposure concerns. Protective responsibilities belong to the workplace. Some fabricator roles include outdoor tasks, so confirm the spaces and shift schedule before assuming a shop title guarantees a fixed indoor day.",
+        "defaultVisible": true
+      },
+      {
+        "id": "review",
+        "dimension": "What another worker needs to verify",
+        "roleA": "The lot sheet lets the next team trace the block, its reported dimensions and the open grade question. A raw-material size can be within the requested limits without showing that the buyer or quarry has accepted all of the other characteristics.",
+        "roleB": "The order, drawing and inspection record identify the finished dimensions that were checked and which surface criteria remain outstanding. A tolerance applies to a stated feature. The reviewer needs to see which requirement is open instead of a general claim that the piece is finished.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Quality authority",
+        "roleA": "The quarry worker contributes observations and reports issues to the responsible supervisor or quality reviewer. A material change or release follows assigned company and contract authority. Site training relates to assigned work and does not settle the lot paperwork.",
+        "roleB": "The worker can report a measurement or finish exception. The shop supervisor or quality reviewer approves a documented disposition in accordance with the order and workplace rules. A new drawing or acceptance of an appearance change can require additional project approval.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry",
+        "roleA": "Responses to O*NET’s entry-education question include less than high school and a high school diploma or equivalent. Hiring varies by quarry. Krukowski specifies previous quarry experience in its example. Earthworks describes a Kansas role where equipment experience is preferred and qualified candidates can be trained, with employer screening. Check the actual employer and the site’s training requirements.",
+        "roleB": "O*NET responses on entry education include less than high school, high school or equivalent, and some postsecondary certificates. Its apprenticeship section lists stone-carver and hand-stonecutter examples. A fabricator role can require physical screening, demonstrated ability and site training. Earthworks gives one example with a physical test and drug screening. A carving-focused opening may assess different work examples. Ask which skills the hiring team expects to see and which work belongs to a trainer.",
+        "defaultVisible": false
+      },
+      {
+        "id": "setting",
+        "dimension": "Where the work happens",
+        "roleA": "Dimension stone can include limestone, granite, marble, sandstone or slate. The actual site, product and schedule shape the assignments. Ask whether the opening includes shop work and which condition or grade record accompanies the block.",
+        "roleB": "Manufacturing can serve building, architectural, landscaping or monumental uses. This page compares production roles, while a job to install finished stone on site can have a different schedule and qualification profile. Read which product and facility the opening names.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A block record and a shop drawing disagree about readiness",
+    "summary": "In this paper example, a quarry tag points to a block with enough reported width for the raw order. The shop has a separate finished-item inspection for the same order. Its record lists a dimension outside the current drawing requirement and does not show approval of the finish.",
+    "triggerLabel": "Two different checks stay open: ",
+    "triggerBody": "The quarry record supports a single size criterion but lacks an approved grade disposition. The shop record has an out-of-tolerance measurement and no recorded finish review. The order does not show a release decision on either side.",
+    "triggerCaveat": "The paper scenario establishes example responsibilities. Real approvals and site activity follow the applicable workplace and project scope.",
+    "rows": [
+      {
+        "stage": "State the raw evidence in its own note",
+        "roleLabel": "Quarry rock splitter",
+        "tone": "roleA",
+        "verifiedFacts": "The block tag and rough width observation appear on the lot record.",
+        "openGaps": "The grade disposition remains open.",
+        "actionAndApproval": "The worker logs the missing grade disposition. The quarry lead approves any raw-lot status change and the inventory coordinator records it."
+      },
+      {
+        "stage": "Mark the finished record for review",
+        "roleLabel": "Stone fabricator",
+        "tone": "roleB",
+        "verifiedFacts": "The shop inspection references the order and gives a recorded width beyond the drawing limit.",
+        "openGaps": "There is no signed finish review or quality disposition.",
+        "actionAndApproval": "The shop worker records the discrepancy and flags the finish item. A quality lead approves the disposition and a quality records clerk enters it."
+      },
+      {
+        "stage": "Keep the decision trail attached to the right item",
+        "roleLabel": "Stone fabricator",
+        "tone": "roleB",
+        "verifiedFacts": "The order links the two objects but supplies different criteria for them.",
+        "openGaps": "A raw size check does not establish the finished piece’s acceptance.",
+        "actionAndApproval": "The next team uses the two authorized decisions when available and preserves any missing confirmation in its own record."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What supports a change in each record?",
+    "recoveryAcceptanceCriteria": "The quarry file has the raw specification, block identity and authorized grade entry. The shop file identifies the finished piece, measurement source and quality decision with any outstanding finish review. Neither record represents the other team’s acceptance.",
+    "defenseLayerNote": "A raw blank can pass one dimensional criterion while a finished piece misses its drawing. Record each result where it belongs, with the person responsible for disposition."
+  },
+  "payAndCerts": {
+    "title": "Compare pay terms while keeping the wage groups straight",
+    "summary": "National wage data describe one occupation directly and give only a broad manufacturing benchmark for the other. Ask for the actual shop and quarry hiring terms before comparing pay.",
+    "salaryHeading": "National annual wages and the limit of the manufacturing proxy",
+    "salaryBody": "The 75th percentile of the broad manufacturing proxy exceeds the quarry splitter median. This tells you nothing about a stone cutter’s own place in that group. May 2025 U.S. BLS OEWS reports a detailed occupation for Rock Splitters, Quarry, SOC 47-5051. O*NET’s Stone Cutters and Carvers, Manufacturing display, code 51-9195.03, instead reports the pooled SOC 51-9195 for Molders, Shapers, and Casters, Except Metal and Plastic. In P10/P25/P50/P75/P90 order, annual USD for quarry splitters are $37,340/$42,670/$48,740/$60,030/$67,710. The pooled group shows $35,850/$39,280/$46,170/$53,000/$61,530. The national period and units match, but the occupational scope does not support an exact pay difference. OEWS measures covered employee gross straight-time wages and excludes overtime premiums, shift differentials and employer benefit costs.\n\nFor a quarry offer, check base pay, guaranteed paid hours, weather or season changes and what paid training the employer provides. Ask whether the employer uses documented responsibility for grade or equipment assignment when setting the rate. For manufacturing, ask about the base rate, shift or performance pay in writing, schedule, benefits and the scope of approved finishing, carving or quality work. Clarify whether a new responsibility is a recognized classification or just a change in daily work.\n\nFor comparable openings in one market, compare guaranteed monthly cash during ordinary and lean periods. Include expected work gaps and separately list paid training or premiums and actual transport and credential costs. Ask whether working between two sites or changing shifts brings any verified pay difference. Use the employer’s pay scale and term instead of the broader wage display for any planned cash flow. If a role includes a school or training commitment before work, calculate tuition net of aid and time before paid assignment.",
+    "certs": [
+      {
+        "name": "Mine safety training and an actual quarry assignment",
+        "officialScope": "MSHA identifies Part 46 coverage for certain operations, including specified surface stone mines. Other sites or activities can fall under different rules. The employer identifies the applicable framework and job assignment.",
+        "workplaceBoundary": "Krukowski’s original listing asks for prior quarry work. Earthworks lists equipment experience as preferred in its Kansas example and describes training for qualified candidates. A course record does not provide general quarry authorization or product grade approval.",
+        "verificationTips": "Ask the quarry about required prior experience, accepted training, paid orientation, and which specific assignments will be supervised.",
+        "officialLinks": [
+          {
+            "label": "MSHA Part 46 or Part 48 coverage",
+            "href": "https://arlweb.msha.gov/S%26HINFO/minersrights/OnlineTraining/health_safety_training_part_46_or_part_48.html"
+          },
+          {
+            "label": "Krukowski employment requirements",
+            "href": "https://www.krukowskistone.com/employment-opportunities"
+          },
+          {
+            "label": "Earthworks quarry posting",
+            "href": "https://earthworksstone.com/blog/career/quarry-laborer-sawyer/"
+          }
+        ]
+      },
+      {
+        "name": "Manufacturing job screening and workplace safety responsibilities",
+        "officialScope": "Manufacturing jobs depend on the product and workplace. Earthworks’ Stone Fabricator example describes applicant screening and requires physical testing. OSHA’s general industry silica standard governs covered exposures and assigns duties to the employer.",
+        "workplaceBoundary": "A quarry training document does not tell you which factory tasks or quality decisions the employer permits. Clarify the authorized work, job-specific training and who can approve changes to a finish, measurement or order status.",
+        "verificationTips": "Ask the employer which tasks are trained, how it verifies your work and what quality or workplace training evidence it expects before an independent assignment.",
+        "officialLinks": [
+          {
+            "label": "Earthworks Stone Fabricator example",
+            "href": "https://earthworksstone.com/blog/career/stone-fabricator/"
+          },
+          {
+            "label": "OSHA general industry silica standard",
+            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1053"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask for the pay, schedule and output expected in the appointment",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Paid time",
+        "question": "What shift hours and training time are paid, and how does the schedule change when demand or weather changes?"
+      },
+      {
+        "label": "Assigned output",
+        "question": "Will I work on raw material, the finished product, or related production support?"
+      },
+      {
+        "label": "Approval",
+        "question": "Who can approve a grade or finished-piece disposition and who updates the job record?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a raw and finished width check",
+    "summary": "Choose the quarry note or the shop quality note. Use the paper values and leave all physical work outside the exercise.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Optional material and document examples: ",
+    "publicLinks": [
+      {
+        "label": "NC DEQ dimension stone overview",
+        "href": "https://www.deq.nc.gov/nc-aggregate-and-dimension-stone",
+        "note": "Read the Dimension Stone Overview for separate size and appearance criteria."
+      },
+      {
+        "label": "GSA stone sample and finish review",
+        "href": "https://www.gsa.gov/orphaned/gsa-home-page/real-estate/preservation-specifications/installation-of-new-limestone-to-match-existing",
+        "note": "Read Quality Assurance and Submittals for the roles of source and appearance approval."
+      }
+    ],
+    "factSummaryHeading": "Paper inspection packet: ",
+    "factSummary": "Work packet M4, version 2, 16:05 local. Quarry blank B7 has a recorded width of 25.2 inches against a rough minimum of 24.5 inches. Its grade approval is missing.\n\nThe shop’s separate finished piece F7 has a recorded width of 24.3 inches. Its drawing allows 23.8 to 24.2 inches. The finish sample is listed but no finish review is recorded. The causes of the gaps, final acceptance and any rework decision are unknown.\n\nThe quarry worker logs B7 now. The quarry lead approves lot status and the inventory coordinator enters it. The shop worker logs F7 now. The shop quality lead approves disposition and the quality records clerk enters the approved result.",
+    "taskA": {
+      "title": "Raw material handoff",
+      "instruction": "Report the raw size comparison, preserve the grade gap and name the approver and record owner."
+    },
+    "taskB": {
+      "title": "Finished-piece exception",
+      "instruction": "Report the finished width comparison and open finish review. Name the approver and record owner."
+    },
+    "rubricTitle": "Check the units and the decision trail",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "For one chosen track, complete both common checks and both own-track checks.",
+    "rubricItems": [
+      "Both: Give M4’s version and local time, reporting B7 as 0.7 inches above its minimum and F7 as 0.1 inches above its upper limit.",
+      "Both: Keep missing grade and finish decisions open, without inferring a cause, release or corrective action.",
+      "Track A: Log B7 with its width and rough minimum, while separating that observation from grade approval.",
+      "Track A: Identify quarry lead approval and entry by the inventory coordinator.",
+      "Track B: Log F7 against the permissible finished interval and note that the finish review is absent.",
+      "Track B: Identify the shop quality lead as approver and the quality records clerk as approved-entry owner."
+    ],
+    "sampleAnswerALabel": "Quarry material note: ",
+    "sampleAnswerA": "M4 version 2, 16:05 local. I am logging B7: 25.2 inches wide against a rough minimum of 24.5, a difference of 0.7 inches above that minimum. Grade approval is missing. F7 separately exceeds its upper limit by 0.1 inches and has no finish review. Causes, release and any rework decision are unknown. The quarry lead approves lot status and the inventory coordinator enters the approved decision. The width observation supplies one criterion and leaves the grade decision pending.",
+    "sampleAnswerBLabel": "Shop quality note: ",
+    "sampleAnswerB": "M4 version 2 at 16:05 local. F7 measures 24.3 inches on the record. Its permitted interval is 23.8 to 24.2 inches, so I am logging an overage of 0.1 inches. Finish review is missing despite the sample reference. B7 reaches 0.7 inches above the rough minimum, with grade approval still absent. No cause, release or rework is established. The shop quality lead decides disposition and the quality records clerk enters the approved decision. This note keeps the finished check separate from the rough width."
+  },
+  "checklist": {
+    "title": "Compare paper skills and the days you would work",
+    "summary": "Use a past example or a safe paper exercise to discuss what you can do. Verify the working conditions and shift expectations with the employer.",
+    "skillsHeading": "Skills to show at an interview",
+    "skillsOptions": [
+      {
+        "id": "trace",
+        "label": "Connect a tag to a material specification",
+        "summary": "Show which part of the handoff identifies a lot and which record would be needed for an open grade decision.",
+        "interviewQuestions": [
+          "Can you describe which material record a new worker learns first?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "tolerance",
+        "label": "Compare a documented value with a drawing criterion",
+        "summary": "Show a paper example of a reported value, the relevant tolerance and the decision it leaves open.",
+        "interviewQuestions": [
+          "Who confirms the current drawing and checks an exception?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "separate",
+        "label": "Distinguish one check from complete approval",
+        "summary": "Give an example of a record carrying an observed result and an open approval at the same time.",
+        "interviewQuestions": [
+          "How does the next work area know which criteria are still pending?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check for the actual assignment",
+    "conditionsOptions": [
+      {
+        "id": "quarry",
+        "label": "Sustain work outside through the program’s season",
+        "summary": "Find out how weather, ground conditions and changes to production affect ordinary working hours.",
+        "interviewQuestions": [
+          "What work gets assigned in a slow period and who gives notice?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "shop",
+        "label": "Sustain the attention and physical work of production",
+        "summary": "Ask how the employer shares repeat work, finish checks and the work that extends beyond one station.",
+        "interviewQuestions": [
+          "What tasks and protections are typical during the first supervised weeks?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "pace",
+        "label": "Understand changing schedules and work demand",
+        "summary": "A customer order and a production calendar may shape different tasks. Ask what paid hours actually follow the current workload.",
+        "interviewQuestions": [
+          "Which hours are predictable and which can change if production shifts?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which documents define acceptance of the actual work product?",
+      "Who handles a gap that is outside my assignment?"
+    ],
+    "crossTrackNote": "Enjoying the look of finished stone is separate from enjoying the workplace that makes it. Use the conditions questions alongside your skills.",
+    "offlinePrintHint": "Take one concrete example of a quality check and your two most important schedule questions."
+  },
+  "faqs": [
+    {
+      "id": "same",
+      "question": "What is the biggest difference between quarry splitting and manufacturing stone cutting?",
+      "answer": "Start with the work product. The quarry role produces rough dimension stone and tracks blocks and grades. A manufacturing role shapes or finishes stone according to a drawing, pattern or order. Some employers use similar titles on both sides. Ask which material or piece the role is expected to deliver and how it is judged."
+    },
+    {
+      "id": "switch",
+      "question": "Can quarry work help you move into stone fabrication?",
+      "answer": "Yes, knowledge of material and traceable records can be relevant. A shop can still expect experience reading its drawings, understanding quality checks and working under its own training and safety rules. Ask which transferable examples it will accept and where you would need supervised training. An employer that does both kinds of work may offer distinct assignments."
+    },
+    {
+      "id": "pay",
+      "question": "How do I compare pay when the manufacturing wage row is broader?",
+      "answer": "Compare actual quarry and shop terms. Start with base rate, paid hours, shift or performance supplements if written, and benefits. Ask which increasingly responsible shop or quarry work changes the rate and how it will be documented. If a job mainly offers general labor or routine paperwork, ask how you would gain supervised practice with the core product. For like-for-like local offers, calculate ordinary and lean months, include actual expenses, and treat uncertain hours or premiums as separate possibilities. A pooled manufacturing figure cannot replace a named stone employer’s offer."
+    },
+    {
+      "id": "finished",
+      "question": "Does a raw material approval show that a piece will meet the finished specification?",
+      "answer": "No. The rough material record can establish a particular size or grade. The manufacturing order has a different shape, dimensions and appearance to verify. A finish sample can be reviewed separately from a measured width. Keep both records and refer any change to the reviewer authorized by the order."
+    },
+    {
+      "id": "automation",
+      "question": "Can a digital drawing or AI replace the quality review in 2026?",
+      "answer": "Digital drawings help the shop see the current dimensions and order. An Earthworks CNC programming example shows a distinct role using drawings and models for production. A work-order tool can flag a missing document. An authorized employee still checks the source, dimensions and finish evidence, and the assigned approver decides disposition. These examples do not establish an AI adoption rate."
+    },
+    {
+      "id": "fit",
+      "question": "What would make one of these jobs hard to sustain after a few months?",
+      "answer": "Notice the repeated demand. At a quarry it might be outdoor exposure, physically demanding work or schedule variation. In manufacturing, it can be repeated quality checks and the pace of production. Ask about the exact workstation, site responsibilities and training. You need to compare the whole shift, including downtime and handoffs, with what you can sustain."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupation and employer examples",
+      "links": [
+        {
+          "label": "O*NET Quarry Rock Splitters",
+          "href": "https://www.onetonline.org/link/summary/47-5051.00"
+        },
+        {
+          "label": "O*NET Stone Cutters and Carvers in Manufacturing",
+          "href": "https://www.onetonline.org/link/summary/51-9195.03"
+        },
+        {
+          "label": "Earthworks quarry role",
+          "href": "https://earthworksstone.com/blog/career/quarry-laborer-sawyer/"
+        },
+        {
+          "label": "Krukowski quarry employment",
+          "href": "https://www.krukowskistone.com/employment-opportunities"
+        },
+        {
+          "label": "Earthworks fabrication role",
+          "href": "https://earthworksstone.com/blog/career/stone-fabricator/"
+        },
+        {
+          "label": "Earthworks CNC programmer example",
+          "href": "https://earthworksstone.com/blog/career/cnc-programmer/"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "National wages and workplace scope",
+      "links": [
+        {
+          "label": "National quarry splitter wage table",
+          "href": "https://www.onetonline.org/link/localwages/47-5051.00"
+        },
+        {
+          "label": "Pooled Molders, Shapers, and Casters wage display",
+          "href": "https://www.onetonline.org/link/localwages/51-9195.03"
+        },
+        {
+          "label": "BLS May 2025 wage definition",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "MSHA mine training scope",
+          "href": "https://arlweb.msha.gov/S%26HINFO/minersrights/OnlineTraining/health_safety_training_part_46_or_part_48.html"
+        },
+        {
+          "label": "OSHA general-industry silica standard",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1053"
+        }
+      ]
+    },
+    {
+      "id": "docs",
+      "title": "Stone product, source and finish evidence",
+      "links": [
+        {
+          "label": "NC DEQ dimension stone overview",
+          "href": "https://www.deq.nc.gov/nc-aggregate-and-dimension-stone"
+        },
+        {
+          "label": "GSA limestone sample and finish review",
+          "href": "https://www.gsa.gov/orphaned/gsa-home-page/real-estate/preservation-specifications/installation-of-new-limestone-to-match-existing"
+        },
+        {
+          "label": "USGS Dimension Stone commodity summary",
+          "href": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026_ver.1.2.pdf#page=182"
+        }
+      ]
+    }
+  ],
+  "tools": {
+    "title": "Choose a next step for your stone work question",
+    "summary": "Explore job interests and conditions, compare other duties or save the questions you want to verify with a quarry or shop.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Explore your work interests",
+        "description": "Compare your interest pattern across work activities.",
+        "purposeHint": "Use if you are still considering several stone, construction and production roles.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Compare your preferred work setting",
+        "description": "Explore preferences connected to work activities, style and conditions.",
+        "purposeHint": "Use if outdoor work and a production floor would make for different days.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two other roles",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Try a different pair",
+        "description": "Compare two occupations if a job ad uses a different title.",
+        "purposeHint": "Use to compare a stone installer, quarry sawyer or separate shop role if that is the opening.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "tone": "neutral",
+        "title": "Keep an interview checklist",
+        "description": "Save the conditions, pay terms and approval questions you want to clarify.",
+        "purposeHint": "Use to save questions about product specifications, work hours and hiring requirements.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Quarry Rock Splitters",
+        "href": "/en/career/jobs/rock-splitters-quarry"
+      },
+      {
+        "label": "Stone Cutters and Carvers in Manufacturing",
+        "href": "/en/career/jobs/stone-cutters-and-carvers-manufacturing"
+      }
+    ]
+  }
+}

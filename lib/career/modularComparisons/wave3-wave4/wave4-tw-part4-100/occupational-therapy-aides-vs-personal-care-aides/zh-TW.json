@@ -1,0 +1,602 @@
+{
+  "pairId": "occupational-therapy-aides-vs-personal-care-aides",
+  "locale": "zh-TW",
+  "title": "作業治療輔助員 vs 個人護理輔助員：想守復健科櫃台，還是到家中做照顧？",
+  "shortTitle": "作業治療輔助員 vs 個人護理輔助員",
+  "description": "以臺灣復健科約用行政助理與到宅照顧服務員為例，看工作交付、長照認證與登錄，以及月薪或時薪怎麼比較。",
+  "regionLabel": "臺灣職涯對比",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "到復健科報到時，櫃台人員幫你查時間，臨時有變動還要通知登記。居家照顧服務員則按派案到服務對象家中，協助日常生活，下次有人接班時還要留下能看懂的服務紀錄。\n\n如果你比較能在固定服務點處理電話、報到及文書，先看復健科約用行政助理。若你希望把工時用在到宅照顧與陪伴，也願意面對轉場和每戶不同的生活安排，再看居家照顧服務員。\n\n本頁保留兩個固定職業名字。臺灣口徑採院內行政支援和長照機構居家服務。法定職能治療生和行政助理的進用與執業身分請分開查。",
+    "roleA": {
+      "badgeTitle": "作業治療輔助員",
+      "riasecLabel": "何倫 SRC",
+      "aliases": "臺灣場景：復健科約用行政助理",
+      "keywords": "櫃台報到、聯繫、行政紀錄"
+    },
+    "roleB": {
+      "badgeTitle": "個人護理輔助員",
+      "riasecLabel": "何倫 SCR",
+      "aliases": "臺灣場景：居家照顧服務員",
+      "keywords": "到宅照顧、跨戶轉場、服務交接"
+    },
+    "interviewBoundaryTitle": "投遞前問清會接到什麼工作",
+    "interviewBoundaryQuestions": [
+      "復健科櫃台由誰負責報到、帳務與改期？遇到需要解讀治療資料的訊息，我應轉給哪個職務？",
+      "居家照顧要跑哪些區域？臨時取消或轉場、服務紀錄和督導回報會如何排入工時？"
+    ],
+    "riasecBoundaryNote": "何倫排序只提示你偏好的工作活動，院所進用條件及長照認證與登錄仍須逐項核對。"
+  },
+  "topology": {
+    "title": "復健科前台管聯繫，到宅照服接生活需求",
+    "summary": "兩邊都要讓下一位承接者知道服務有沒有改，差別在回覆誰，以及交付的是科部行政紀錄或到宅服務紀錄。",
+    "ariaLabel": "復健櫃台辦理行政與到宅照顧派案的職務分工圖",
+    "leftZoneTitle": "復健科櫃台｜安排與承接",
+    "leftSteps": [
+      {
+        "title": "接來電與報到",
+        "detail": "記下要問的時段、收件窗口和預約資料來源。櫃台行政也可能接到關於治療內容的問題，應交給有權回答的人員。"
+      },
+      {
+        "title": "維護科部文書",
+        "detail": "按院內安排處理帳務、用品請領或評鑑行政文件。交付他人前說清楚現行版本及是否已通知。"
+      },
+      {
+        "title": "把變動留在原紀錄",
+        "detail": "查到新時間後，按單位分工更新櫃台紀錄，讓接班同仁可回看何時改過及還需通知誰。"
+      }
+    ],
+    "centerZoneTitle": "同一個改期訊息，各由誰記錄",
+    "upperBridge": {
+      "title": "先核對是否收到",
+      "line1": "櫃台查可用時段與掛號或報到資訊。",
+      "line2": "到宅端查機構派案及服務對象有無收到。"
+    },
+    "lowerBridge": {
+      "title": "把疑問交給有權的人",
+      "line1": "涉及治療安排交由治療人員釐清。",
+      "line2": "涉及長照服務變更交督導及相關權責人員處理。"
+    },
+    "rightZoneTitle": "居家照顧｜按派案到宅",
+    "rightSteps": [
+      {
+        "title": "看清服務安排",
+        "detail": "核對機構指派的服務時段與地區，遇到家屬的額外要求先辨明是否在原服務安排內。"
+      },
+      {
+        "title": "做完留下服務紀錄",
+        "detail": "依安排協助日常生活，將已交付事項和需再聯繫之處記下。紀錄有一項尚不足時，明白說出缺的是哪個來源。"
+      },
+      {
+        "title": "將問題交給督導",
+        "detail": "跨戶移動中也可能接到改期。把最新訊息留給機構指定的督導或排班窗口，讓變更能回到原派案。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "兩個職務的工作、工具與代價",
+    "summary": "先看一天要交什麼、在哪裡工作，以及哪類壓力會持續存在。再展開比較進用條件、權責與後續轉職。",
+    "roleAColumn": "復健科行政支援",
+    "roleBColumn": "居家照顧服務",
+    "expandButtonLabel": "展開其餘 3 行",
+    "collapseButtonLabel": "收合其餘 3 行",
+    "rows": [
+      {
+        "id": "work",
+        "dimension": "每日交付",
+        "roleA": "復健科報到、聯繫、帳務與行政文件。需能把來電、登記錯誤和待確認的主管回覆分開，好讓接班人知道該追哪一件。",
+        "roleB": "按服務安排到宅提供生活協助，留下服務紀錄與需通報事項。家屬想追加工作時，先將需求交給督導或機構的服務窗口。",
+        "defaultVisible": true
+      },
+      {
+        "id": "where",
+        "dimension": "工作單位與地點",
+        "roleA": "屏東榮總復健科可見約用行政助理。也有醫院聯合評估中心分列行政／資料支援與專業人員，職缺是否帶研究工作要另核。",
+        "roleB": "居家長照的工作場所是服務對象住家，可能在不同地點間轉場。社區式日照另有固定據點、日間照顧及團體服務，各自看工作說明。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具與材料",
+        "roleA": "復健科櫃台的報到資訊、帳務或行政文書、公文登記與科內轉交資料。職能治療師的法定紀錄由相應人員製作，櫃台依權限交接。",
+        "roleB": "機構派案與服務時段資料、服務紀錄及異常回報。使用紙本或院方系統依機構規定，分清機構排班與服務對象確認。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "電話、櫃台和紙本文件可能一起堆上來。如果你不喜歡工作被頻繁切換，應核對報到人潮較多的時段時櫃台人數及支援方式。",
+        "roleB": "到宅有交通、等候和不同家庭互動的負擔，日常照顧也要顧及體力。請查派案服務區及臨時停班安排，估算一整天的出門時間。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "從哪裡入行",
+        "roleA": "先查復健科行政招聘所需學經歷和電腦文書。若目標是職能治療生或職能治療師，還需回法定應考、領證與執業資格。",
+        "roleB": "依長照人員資格附件核對結訓、技術士證或其他資格，再備妥適用的專業訓練證明。照顧服務員得免共同訓練。地方認證通過後，由進用單位在提供服務前辦理登錄。",
+        "defaultVisible": false
+      },
+      {
+        "id": "limits",
+        "dimension": "誰能改服務",
+        "roleA": "櫃台可回報行政疑義、補正文件和登記已確認的時段。臨床評估或專業判斷交依法有資格的人員，行政抄錄不會改變執業職責。",
+        "roleB": "在照顧服務與已核派案範圍內提供協助，需求改變依機構權責回報。照服員工作屬長照制度，不能以此資格承接職能治療專業服務。",
+        "defaultVisible": false
+      },
+      {
+        "id": "next",
+        "dimension": "未來可看哪些職務",
+        "roleA": "喜歡報到及文書，可比較醫療行政與計畫支援。想轉為持牌治療工作，先查應考的教育和實習條件，不能只靠行政工作資歷換證。",
+        "roleB": "有意往居家服務督導走，應核對主管機關另定的資格來源和年資要求。若只想減少轉場，也可比較社區式日照或住宿機構的分工和班勤。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "復健預約改了，哪一邊要處理到宅時段？",
+    "summary": "情境模擬。一通改期電話涉及院內報到時段與同一天的居家派案。前一件事由櫃台依行政權限處理，後一件事要等長照機構確認。",
+    "triggerLabel": "收到改期通知：",
+    "triggerBody": "服務對象說原本兩段安排同一天，院內預約變更後想挪動照顧時段。目前只看得到櫃台通知已寄出，尚未看到照顧機構的派案回覆。",
+    "triggerCaveat": "以下只談行政交接分工。實際遇到安全疑慮應及時依所屬機構通報，交有權人員處理。",
+    "rows": [
+      {
+        "stage": "排復健時間",
+        "roleLabel": "復健科行政支援",
+        "tone": "roleA",
+        "verifiedFacts": "核對所見預約日期及改期來源。",
+        "openGaps": "尚不知道對方是否已收到，更看不到到宅安排。",
+        "actionAndApproval": "依科內分工辦櫃台通知，由原承辦回填院內紀錄。"
+      },
+      {
+        "stage": "確認到宅派案",
+        "roleLabel": "居家照顧服務",
+        "tone": "roleB",
+        "verifiedFacts": "看到服務對象回報原時段與改期需求。",
+        "openGaps": "可否挪動到宅時段，需等待機構排班回覆。",
+        "actionAndApproval": "將需求交居家督導或指定排班窗口，等可查依據後更新服務安排。"
+      },
+      {
+        "stage": "列出下次承接人",
+        "roleLabel": "復健科行政支援",
+        "tone": "roleA",
+        "verifiedFacts": "原預約、新通知和來源均可列在行政交班。",
+        "openGaps": "若新安排影響治療本身，需轉治療人員確認。",
+        "actionAndApproval": "櫃台更新行政欄位；治療職責內的問題由有資格者承接。"
+      },
+      {
+        "stage": "回填通知與收件",
+        "roleLabel": "居家照顧服務",
+        "tone": "roleB",
+        "verifiedFacts": "取得機構正式派案後，可留下新時段及告知對象。",
+        "openGaps": "未有明確回覆的部分留待查。",
+        "actionAndApproval": "服務紀錄標明時間與機構窗口，讓下位照服員能在同一安排下接班。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "兩邊何時把行政待辦結掉",
+    "recoveryAcceptanceCriteria": "院內報到和到宅服務各自有可查的新時段、被通知的對象和承接人。送出與收件分開記，例行改期與需要專業判斷的變更要交給各自權責人。",
+    "defenseLayerNote": "你若喜歡把改期、回覆和交班接上，兩線都可考慮。想更靠近生活照顧，還要評估到宅移動、臨時變化和照顧服務資格。"
+  },
+  "payAndCerts": {
+    "title": "薪資與資格｜月薪、服務時薪和證明用途",
+    "summary": "求職先查復健科行政支援的實際聘用方式，居家服務則要一起看案量、轉場與可計薪工時。",
+    "salaryHeading": "只用資料能支持的薪資口徑",
+    "salaryBody": "勞動部 114 年調查的「醫院（診所）櫃台事務人員」，114 年 7 月平均經常性薪資新臺幣 33,145 元，醫療保健業同類 33,134 元；兩欄描述受僱櫃台，無法拆出復健科行政助理。表中「健康照顧人員」含看護和月子照護，社會工作服務業欄的 34,102 元也不是精確居家照服員薪資。這些全時數字不能相減為本頁兩職薪差，且與調查的 113 年全年所得不同。\n\n復健行政可能採約用月薪或定期計畫聘用，書面待遇可拆成保證給付、另列津貼及適用的延長工時。居家服務徵才可見服務時薪；機構型照顧另有固定額開價。實際月收入受所接時數及契約計薪範圍影響。把服務時數、轉場、取消案及撰寫紀錄是否計薪各列一欄。\n\n用同縣市、同職務層級、同聘期及總工時把兩份書面報價放一起。先按可確認的有薪期間算固定收入，再把案量、臨時替班或其他浮動給付分開。用相同期間可核的總工時折算，標示是否計入場間移動、等待與行政時間。資料不齊就把時薪比較暫留，先比較班表與保證收入。",
+    "certs": [
+      {
+        "name": "復健科行政進用與法定職能治療資格",
+        "officialScope": "行政助理應徵依院方學經歷及招募條件。職能治療師與職能治療生各依法取得證書，執業還受法律規定。",
+        "workplaceBoundary": "同科的行政進用不能作為執業依據。具證職能治療生依法受醫師書面指示或在職能治療師監督指導下執行其業務。",
+        "verificationTips": "請院方說明工作說明書哪一欄屬報到或文書，需轉介的問題由哪個職務承接。",
+        "officialLinks": [
+          {
+            "label": "屏東榮總復健科業務職掌",
+            "href": "https://org.ptvgh.gov.tw/reh/Content_List.aspx?n=7175EB7F4CD95633"
+          },
+          {
+            "label": "職能治療師法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020039"
+          }
+        ]
+      },
+      {
+        "name": "照服員結訓與技術士證｜資格證明",
+        "officialScope": "現行長照資格附件分列照顧服務員訓練結業證明書、照顧服務員職類技術士證及其他合格學歷或訓練。",
+        "workplaceBoundary": "技能檢定看勞動部報檢資格。結訓、取得技術士證與申請長照認證是不同程序，非每位應徵者都須同時有兩份證明。",
+        "verificationTips": "檢視當期資格附件與單一級報檢規定，確認自己的證明在哪一項，以及雇主是否另列條件。",
+        "officialLinks": [
+          {
+            "label": "長照人員資格｜附件一",
+            "href": "https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000414213&lan=C"
+          },
+          {
+            "label": "勞動部｜照顧服務員職類單一級申請檢定資格",
+            "href": "https://laws.mol.gov.tw/FLAW/FLAWDAT0202.aspx?id=FL046259"
+          }
+        ]
+      },
+      {
+        "name": "長照認證證明與服務登錄",
+        "officialScope": "照顧服務員須確認法定資格並備妥適用的專業訓練證明，得免共同訓練。向直轄市或縣市主管機關申請認證，通過後領取俗稱長照小卡的認證證明；提供服務前另由進用單位向地方主管機關申請登錄。",
+        "workplaceBoundary": "持卡與實際在該單位登錄是兩個狀態，異動或支援另有規定。照顧服務與醫事人員所提供的專業服務各自核權。",
+        "verificationTips": "問清楚認證效期、到職後哪個人辦登錄，並確認在開始派案前能讀到正式安排。",
+        "officialLinks": [
+          {
+            "label": "長照人員訓練、認證、繼續教育及登錄辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0070045"
+          },
+          {
+            "label": "長期照顧服務法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0070040"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "拿待遇資料核對三件事",
+    "interviewChecklistQuestions": [
+      {
+        "label": "固定額",
+        "question": "復健科的開價是月薪、按時還是計畫聘期報酬？哪部分保證，哪部分依班別？"
+      },
+      {
+        "label": "到宅工時",
+        "question": "居家職缺的時薪適用哪些服務時間？轉場、臨時取消與紀錄整理採什麼計薪方式？"
+      },
+      {
+        "label": "成長與派任",
+        "question": "新的任務、取得職類證明或能獨立負責一段班務後，是否納入調薪或職務評估？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "技能與生活條件各記一欄",
+    "summary": "先選一項你做得出的工作，再挑一項能持續接受的條件。面試問不同類的問題，更容易看出自己偏向哪條路。",
+    "skillsHeading": "你能交付哪種資料？",
+    "skillsOptions": [
+      {
+        "id": "desk-phone",
+        "track": "roleA",
+        "label": "有條理地接電話和現場報到",
+        "summary": "能把來電時間、擬確認事項與承接窗口記清楚，同時照看櫃台的人。",
+        "interviewQuestions": [
+          "這個櫃台需要同時處理哪些窗口，有無人潮較多的時段時的支援人員？"
+        ]
+      },
+      {
+        "id": "desk-files",
+        "track": "roleA",
+        "label": "管理不同時點的文件",
+        "summary": "會分開標示原預約、改期通知與已確認的新時間，讓接班人找得到最新紀錄。",
+        "interviewQuestions": [
+          "科內日常改期或補件後，誰回填紀錄？"
+        ]
+      },
+      {
+        "id": "desk-boundary",
+        "track": "roleA",
+        "label": "知道何時轉專業人員",
+        "summary": "接到與治療內容相關的問題，先整理詢問範圍和來源，找對職能治療人員。",
+        "interviewQuestions": [
+          "主管可否說明櫃台必須移交的責任界線？"
+        ]
+      },
+      {
+        "id": "visit-report",
+        "track": "roleB",
+        "label": "當日服務能有可查紀錄",
+        "summary": "用清楚的文字描述可確認事項、尚待主管釐清的需求與交接人。",
+        "interviewQuestions": [
+          "機構會提供哪種服務紀錄或通報欄，新人由誰帶訓？"
+        ]
+      },
+      {
+        "id": "visit-plans",
+        "track": "roleB",
+        "label": "能管理跨戶行程",
+        "summary": "安排到宅工時和移動時留意臨時改期，回報找得到原排班與接替服務窗口。",
+        "interviewQuestions": [
+          "預定同日不同服務點時，人力排班和轉場由誰協助？"
+        ]
+      },
+      {
+        "id": "visit-family",
+        "track": "roleB",
+        "label": "可與個別家庭保持工作邊界",
+        "summary": "能理解家屬要求並留下紀錄，將超出安排的服務請求反映到機構，而不是在現場直接答應。",
+        "interviewQuestions": [
+          "家屬要求新增服務時由誰承接，有無固定通報方式？"
+        ]
+      }
+    ],
+    "conditionsHeading": "哪種工作生活可以維持？",
+    "conditionsOptions": [
+      {
+        "id": "desk-demand",
+        "track": "roleA",
+        "label": "可在報到人潮較多的時段保持耐心",
+        "summary": "固定據點讓通勤較好估，仍可能有多人同時問時間或付款。先看現場需要多快切換。",
+        "interviewQuestions": [
+          "請問報到人潮較多的時段、電話和帳務是同一人處理嗎？"
+        ]
+      },
+      {
+        "id": "desk-admin",
+        "track": "roleA",
+        "label": "願意做完例行文書",
+        "summary": "如果你希望以與人直接互動為主，可問清要留多少時間給帳務、行政文書和資料查找。",
+        "interviewQuestions": [
+          "新人的第一個月主要做哪些可檢核的交付？"
+        ]
+      },
+      {
+        "id": "desk-contract",
+        "track": "roleA",
+        "label": "可接受約用或計畫聘期",
+        "summary": "若很在意收入空檔，先了解契約結束日與是否有可能換案。",
+        "interviewQuestions": [
+          "原職由內部或計畫聘用？契約重續是否另有甄選？"
+        ]
+      },
+      {
+        "id": "visit-commute",
+        "track": "roleB",
+        "label": "能負擔轉場與等候",
+        "summary": "若交通主要靠大眾運輸，先把一天可能有幾段移動、服務前後可休息多久列入考量。",
+        "interviewQuestions": [
+          "最近的派案服務區與最遠可能通勤點是哪裡？"
+        ]
+      },
+      {
+        "id": "visit-flex",
+        "track": "roleB",
+        "label": "家中可配合改期",
+        "summary": "即使服務時段先安排，取消或換班仍會影響出門及收入。想長做要先問最接近的班務實例。",
+        "interviewQuestions": [
+          "家屬取消時如何通知，機構提供替補班或工時說明嗎？"
+        ]
+      },
+      {
+        "id": "visit-physical",
+        "track": "roleB",
+        "label": "能承受照顧服務的體力負擔",
+        "summary": "照顧需求會依服務對象不同而有差異。先了解如何安排人手、遇到困難如何尋求機構支持。",
+        "interviewQuestions": [
+          "單獨到宅遇到超出原安排的工作，哪個窗口能及時支援？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "可以看職務實際產出或不含個資的示意欄位嗎？",
+      "什麼時候完成回報就好，什麼時候還要等具權責的人另行確認？"
+    ],
+    "crossTrackNote": "如果你享受面對人但不願多段移動，可以比較固定據點的照顧服務和前台行政。若你真正想做職能評估，另外讀持牌治療人員的入行說明。",
+    "offlinePrintHint": "把可接受的班型、要核對的薪資欄與不確定的職責分開記，面試後照原欄回填。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘｜改期通知交給下一班",
+    "summary": "任選一軌，用紙筆寫一份行政交接摘要。本題資料皆為自行設計，僅用以核收件、確認責任及回查。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": true,
+    "publicLinksHeading": "公開職責原文：",
+    "publicLinks": [
+      {
+        "label": "屏東榮總復健科業務職掌",
+        "href": "https://org.ptvgh.gov.tw/reh/Content_List.aspx?n=7175EB7F4CD95633",
+        "note": "查看科部行政與治療人員分工。"
+      },
+      {
+        "label": "長期照顧服務法",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0070040",
+        "note": "查看長照提供服務的角色條件。"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummary": "甲卡 R3，第 2 版，10:50。復健櫃台應收 10 份改期回條，8 份確認收件。1 份只見原寄件通知，已派櫃台聯絡員追查；另 1 份缺回條頁，待派。櫃台組長負責審閱，未見審閱結果或核可紀錄。受指定文書承辦比對正式回覆後回填甲卡。\n\n乙卡 V9，第 4 版，16:35。機構應確認 6 份改期安排，4 份有正式回覆。1 份缺最新時段，待派；另 1 份找不到收件人，已派排班聯絡員回查。居服督導負責審閱，卡上未載是否已審，也未見核可紀錄。受指定的派案承辦查機構回覆並回填乙卡。",
+    "taskA": {
+      "title": "A 軌｜櫃台回條摘要",
+      "instruction": "算確認收件比例。分列兩項欠缺資料與已派或待派，寫清審閱責任、未見的憑據及回填人。"
+    },
+    "taskB": {
+      "title": "B 軌｜到宅改期摘要",
+      "instruction": "算已確認的安排比例，可用分數或百分比，交代兩項未確認原因與分派。保留審閱或核可狀態，寫出回查人和回填卡。"
+    },
+    "rubricTitle": "檢核交接摘要",
+    "rubricHeading": "每軌檢查四項",
+    "rubricPassRule": "任選一軌。共用兩項與本軌兩項均正確即通過。",
+    "rubricItems": [
+      "共用：卡號、版次、時間及比例的分子分母、單位明確。",
+      "共用：列明審閱責任人、所見的核可和審閱紀錄，以及指定查證回填者。",
+      "A軌：算對收件比例，區分只見寄出與缺回條頁。",
+      "A軌：兩份未確認的回條按原卡分派。",
+      "B軌：算對已確認比例，分清缺時段與缺收件人。",
+      "B軌：兩份未確認的安排分別記錄派工狀態。"
+    ],
+    "sampleAnswerALabel": "A 軌示範：",
+    "sampleAnswerA": "甲卡 R3 第 2 版，10:50。十份改期回條中，收件有據的是八份，8/10＝80%。只查到寄出的一件由櫃台聯絡員追，沒有附回條頁的一件還沒指派；兩件皆保留待查。應交櫃台組長審閱，目前查不到審閱結果，也無核可紀錄可核。文書承辦已獲指派，拿正式回覆核對後寫回 R3。",
+    "sampleAnswerBLabel": "B 軌示範：",
+    "sampleAnswerB": "乙卡 V9 第 4 版，16:35。六份應確認的安排有四份正式回覆，4/6 約為 66.7%。缺最新時段的一份尚未派工，找不到收件人的一份已交排班聯絡員回查。居服督導負責審閱，目前卡上無審閱結果或核可紀錄。由受指定的派案承辦核對機構回覆後回填乙卡。"
+  },
+  "tools": {
+    "title": "還在猶豫時，選一個工具",
+    "summary": "可以先看工作活動、核對生活條件、比較第三份職缺，或整理面試要查的事。",
+    "cards": [
+      {
+        "id": "riasec",
+        "tone": "neutral",
+        "badge": "看工作興趣",
+        "meta": "何倫職業興趣測驗 60 題",
+        "title": "整理偏好的協助方式",
+        "description": "想一想你比較願意協調掛號和文書，還是直接接觸家庭和照顧需求。",
+        "purposeHint": "留下最想實際了解的一項活動。",
+        "ctaLabel": "開啟何倫興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "workstyle",
+        "tone": "accent",
+        "badge": "看工作風格",
+        "meta": "職涯規劃與工作風格測驗 94 題",
+        "title": "把轉場與固定據點放進選擇",
+        "description": "比較班務切換、移動時間、自主工作及團隊支援。",
+        "purposeHint": "圈出最會影響你能否做久的條件。",
+        "ctaLabel": "查看工作風格測驗",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "tone": "roleA",
+        "badge": "換對照對象",
+        "meta": "職業對比",
+        "title": "讓第三個職務進來比較",
+        "description": "如果還在看日照或醫院其他行政工作，選一個職務並列。",
+        "purposeHint": "先有一個真實職缺，再找它的交付。",
+        "ctaLabel": "選另一組職業",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "tone": "roleB",
+        "badge": "記錄面試問題",
+        "meta": "職涯興趣工作表",
+        "title": "留下一頁可回查條件",
+        "description": "記上薪資項、個別地區派案及證明文件，帶著問雇主。",
+        "purposeHint": "請依工具提示保留你的紀錄。",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看固定職業檔案",
+    "profileLinks": [
+      {
+        "label": "作業治療輔助員",
+        "href": "/zh-TW/career/jobs/occupational-therapy-aides"
+      },
+      {
+        "label": "個人護理輔助員",
+        "href": "/zh-TW/career/jobs/personal-care-aides"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "櫃台月薪跟居服時薪，薪資、升遷及工作價值怎麼比？",
+      "answer": "先對固定給付、按班或服務支付的部分及額外工時。櫃台要看文書或帳務職責能否納入定級；居家照服看所接責任、具備的資格是否被機構列入升職或督導的任用條件。若職務只讓你反覆重填資料或做未列在服務內容的雜務，追問是否能接觸原本想做的櫃台交接或照顧交付。換到同縣市、同層級、同聘期與相同可核總工時，再比較保證收入及浮動項。"
+    },
+    {
+      "id": "identity",
+      "question": "復健科助理就是職能治療生嗎？",
+      "answer": "請以招募的職稱、職責和個人證書判斷。行政助理樣本處理報到、帳務、聯繫和文書；職能治療生須持有法定證書，所能執行的工作按醫師書面指示或職能治療師監督規範。"
+    },
+    {
+      "id": "license",
+      "question": "拿到訓練結業證或技術士證，可以直接接居家長照案嗎？",
+      "answer": "還不能直接接居家長照案。先依長照人員資格表確認結業證、技術士證或其他資格能否採認，並備妥完成適用專業訓練的證明。照顧服務員得免共同訓練。再向直轄市或縣市主管機關申請長照人員認證，由進用單位在提供服務前申請並完成登錄，之後才能依派案服務。"
+    },
+    {
+      "id": "site",
+      "question": "不想一整天跑不同住家，還可以做照顧服務嗎？",
+      "answer": "可看社區式日間照顧或住宿式機構，各有固定服務據點和不同班勤。先查該職缺的實際照顧內容、是否輪班及機構如何安排現場支援。"
+    },
+    {
+      "id": "authority",
+      "question": "家屬希望我順便處理治療或增加服務，怎麼辨認責任？",
+      "answer": "先按實際職務和原服務安排釐清，由所屬機構指定窗口承接變更。涉及職能治療的工作要交具法定資格且在執業權限內的人。用人單位能說清楚通報與問題轉交的路徑，才便於你判斷工作內容。"
+    },
+    {
+      "id": "tech",
+      "question": "2026 年，資料工具能幫櫃台和照服員省哪一步？",
+      "answer": "用院方允許的表格整理行政通知時，條件式格式可標記空白與待補欄。它能指出資料還少什麼；櫃台仍要核對改期來源，居家端仍應依機構確認收件與派案。涉及個別資料按本機構的授權存取與留存。"
+    },
+    {
+      "id": "fit",
+      "question": "喜歡幫人但怕交通不穩，可以先找哪一路？",
+      "answer": "先測試自己是否更喜歡固定據點及反覆協調。選到宅線前，認真算同一天的轉場及取消服務對工作時間的影響。若想直接與人相處但少移動，日間照顧機構也值得比較。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "site",
+      "title": "臺灣復健科的行政及持牌分工",
+      "links": [
+        {
+          "label": "屏東榮總復健科業務職掌",
+          "href": "https://org.ptvgh.gov.tw/reh/Content_List.aspx?n=7175EB7F4CD95633"
+        },
+        {
+          "label": "林口長庚兒童發展聯合評估中心徵才",
+          "href": "https://www.cgmh.org.tw/reg/Systems/RecruitContent/5/202609170008"
+        },
+        {
+          "label": "職能治療師法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020039"
+        }
+      ]
+    },
+    {
+      "id": "care",
+      "title": "臺灣照顧服務員訓練、認證與登錄",
+      "links": [
+        {
+          "label": "長期照顧服務法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0070040"
+        },
+        {
+          "label": "長照人員訓練、認證、繼續教育及登錄辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0070045"
+        },
+        {
+          "label": "長照人員資格｜附件一",
+          "href": "https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000414213&lan=C"
+        },
+        {
+          "label": "勞動部｜照顧服務員職類單一級申請檢定資格",
+          "href": "https://laws.mol.gov.tw/FLAW/FLAWDAT0202.aspx?id=FL046259"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "臺灣具名照顧職缺與日照服務",
+      "links": [
+        {
+          "label": "臺中市政府勞工局 115 年第 2 期就業快報",
+          "href": "https://www.eso.taichung.gov.tw/media/1330000/115%E5%B9%B4%E5%B0%B1%E6%A5%AD%E5%BF%AB%E5%A0%B1%E8%A8%AD%E8%A8%88-%E7%AC%AC02%E6%9C%9F-%E5%AE%8C%E7%A8%BF.pdf#page=1"
+        },
+        {
+          "label": "桃園市政府衛生局｜日間照顧中心",
+          "href": "https://care.tycg.gov.tw/cp.aspx?Create=1&n=423"
+        }
+      ]
+    },
+    {
+      "id": "salary",
+      "title": "臺灣職類薪資原表與適用範圍",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查統計結果",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/post"
+        },
+        {
+          "label": "勞動部 114 年職類別薪資調查原表",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435menu.htm"
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "title": "文書欄位的核對功能",
+      "links": [
+        {
+          "label": "Microsoft 支援｜Excel 條件式格式",
+          "href": "https://support.microsoft.com/zh-tw/excel/use-conditional-formatting-to-highlight-information-in-excel"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,635 @@
+{
+  "pairId": "floor-layers-except-carpet-wood-and-hard-tiles-vs-terrazzo-workers-and-finishers",
+  "locale": "en",
+  "title": "Floor Layers vs. Terrazzo Workers and Finishers: Replace the Room Flooring or Shape the Feature Surface?",
+  "shortTitle": "Floor Layers vs. Terrazzo Workers and Finishers",
+  "description": "Compare U.S. resilient flooring and terrazzo work by surface, shifts, apprenticeship, pay and the documents each trade hands over.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A school needs a worn vinyl hallway replaced, while the lobby across the building is getting a decorative floor. In the hallway, the flooring crew has to get the right resilient surface into each room and tell the school what is still open. In the lobby, the terrazzo crew has to deliver the agreed look across a larger architectural surface and document how it relates to the selected sample.\n\nThis floor-layer group excludes carpet, wood and hard tiles. Floor coverings installer and vinyl installer are useful clues when a vacancy lists several finishes. Terrazzo finisher and terrazzo installer are clues to the decorative specialty, which can include a floor or stair surface. Compare the actual schedule and materials in the job description before choosing by title.",
+    "roleA": {
+      "badgeTitle": "Hand back the scheduled resilient floor",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Floor layer, floor coverings installer, vinyl installer",
+      "keywords": "resilient flooring, room finish schedule, transition"
+    },
+    "roleB": {
+      "badgeTitle": "Deliver a decorative surface against its reference",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Terrazzo worker, terrazzo finisher, terrazzo installer",
+      "keywords": "decorative surface, divider strip, finish sample"
+    },
+    "interviewBoundaryTitle": "Ask what each crew hands over",
+    "interviewBoundaryQuestions": [
+      "If I join a flooring crew, how much work is resilient sheet flooring or vinyl tile, and who owns the room list when several trades are waiting?",
+      "If I join a terrazzo crew, when would I see the approved appearance sample, and who decides whether a reported difference calls for more review?"
+    ],
+    "riasecBoundaryNote": "The Holland code describes interests. The two jobs can suit similar interests and still differ in physical load, project pacing and approval responsibility."
+  },
+  "topology": {
+    "title": "Follow one doorway between two assignments",
+    "summary": "The room finish schedule ties an assignment to a building location. A finish tag identifies a specified surface. The transition between two assignments gives both crews a common place to describe an exception before the recipient decides what comes next.",
+    "ariaLabel": "Document handoff between a resilient floor layer and a terrazzo worker",
+    "leftZoneTitle": "Floor-layer handoff",
+    "leftSteps": [
+      {
+        "title": "Find the assigned floor",
+        "detail": "Read the room finish schedule and the finish tag together. Keep resilient sheet flooring and vinyl composition tile from being lumped with every other floor in a contractor's scope."
+      },
+      {
+        "title": "Report the room exception",
+        "detail": "Record the location, the current reference and any conflicting handover. A room can be correctly named in the schedule while its cleanup, access or acceptance remains open."
+      },
+      {
+        "title": "Route the note",
+        "detail": "Give the open item to the flooring lead with the record owner and revision. Keep a requested change separate from the finish already documented for the assignment."
+      }
+    ],
+    "centerZoneTitle": "Shared threshold",
+    "upperBridge": {
+      "title": "One location, two records",
+      "line1": "Each crew records the same doorway or landing.",
+      "line2": "Each preserves the finish reference for its own assigned surface."
+    },
+    "lowerBridge": {
+      "title": "Two decisions",
+      "line1": "The finish reviewer responds to appearance questions.",
+      "line2": "Facilities or the owner holds the separate access and turnover decision."
+    },
+    "rightZoneTitle": "Terrazzo handoff",
+    "rightSteps": [
+      {
+        "title": "Identify the appearance benchmark",
+        "detail": "Read the current submittal. A sample for verification can represent a choice already made. It has a different purpose from a sample submitted to help make the choice."
+      },
+      {
+        "title": "Tie observations to the design",
+        "detail": "Identify the floor area or stair and, if relevant, the divider strip reference. Keep the dated appearance record with its source so a reviewer can see which area and sample belong together."
+      },
+      {
+        "title": "Send a specific review question",
+        "detail": "A finish worker can describe the visible difference and supply a current record. The designated reviewer makes the acceptance decision and communicates the scope of that decision."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work before choosing a crew",
+    "summary": "The first four rows cover delivery, working references, authority and the cost of a shift. Three more rows cover employers and cycles, entry, and progression.",
+    "roleAColumn": "Floor layers",
+    "roleBColumn": "Terrazzo workers and finishers",
+    "expandButtonLabel": "Show 3 rows on employers and cycles, entry, and progression",
+    "collapseButtonLabel": "Hide 3 rows on employers and cycles, entry, and progression",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "What the crew delivers",
+        "roleA": "A usable resilient walking surface or repair in the rooms assigned to the crew. A room handover shows where the work is complete and which transition, access question or finish discrepancy belongs on the punch list.",
+        "roleB": "A finished decorative floor, stair or other assigned surface tied to a design. A useful handover connects divider strip references, agreed appearance and outstanding observations so another person can review the finish without guessing which area is meant.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Materials, tools and work references",
+        "roleA": "The crew works with resilient products such as vinyl or linoleum and uses measuring and marking tools, the room finish schedule and the current product information. A label for a product alone cannot settle whether it is the one assigned to that room.",
+        "roleB": "The craft involves decorative aggregate, divider strips and finishing equipment. The worker identifies the applicable drawing, submittal and sample for verification so the appearance question can be sent with its source. The document set belongs to the project.",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "What can be approved",
+        "roleA": "The worker can report a room mismatch or a punch-list item. A flooring lead may coordinate the crew, while a designated reviewer handles a finish substitution and the owner or facilities representative decides access and acceptance.",
+        "roleB": "The worker can report what is visible and where. For a change to the pattern or appearance, find the person identified in the project documents. A sample from the contractor and a recorded acceptance are different records in that chain.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "What may make the work a poor fit",
+        "roleA": "Bending and kneeling recur because the work surface is low, and moving materials adds lifting. Replacement projects may be coordinated around occupied rooms. If schedule changes carry a personal cost, ask how much notice the employer gives and how often paid hours change.",
+        "roleB": "Work close to the floor and moving materials also tax the body. A decorative finish adds the pressure of having a difference visible across a public surface and explainable at a review. Ask how the employer divides observation, correction and documentation when a finish is questioned.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employment",
+        "dimension": "Employers and project cycles",
+        "roleA": "Flooring subcontractors can serve housing and commercial work, and institutional replacements put existing spaces back into service. A public school bid item for resilient corridor work shows one buying route. Ask how the crew moves between replacement, new construction and small service calls.",
+        "roleB": "A specialty terrazzo contractor can share a new commercial or institutional job with a general contractor and designer. A listed airport project credits one dedicated terrazzo contractor. Ask whether the opening stays with one architectural project or involves travel between finishing and repair assignments.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Training and the first assignment",
+        "roleA": "Job training and registered apprenticeship can both lead to floor work. The Oregon sponsor example starts at age 17 and requires a diploma or equivalent. Its broader curriculum includes carpet, so ask which resilient surfaces you would work on during the first period and who instructs you.",
+        "roleB": "A masonry apprenticeship or direct employer training can lead to terrazzo work. A New York sponsor's closed intake required age 18, a high school diploma or equivalent and a specific assessment score. The first placement may be support work until the employer verifies the skills needed for a larger assignment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Evidence for taking on more work",
+        "roleA": "A worker hoping to lead a room assignment can point to accurate scope notes, a clean handover and reliable follow-up at transitions. Ask which responsibilities earn a different pay step and whether the company expects instructions to other workers at that step.",
+        "roleB": "A worker can build a useful record of dependable finish assignments, clear comparison evidence and follow-through with the reviewer. Ask how the company separates a journey craft assignment from finish lead responsibilities and credits experience across repair or larger jobs.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When the finish register and the appearance record disagree",
+    "summary": "In a simulated community center turnover, a corridor doorway sits between a resilient repair and a terrazzo lobby. One review record names the threshold. Another names the adjacent landing. Both crews need to tell the next reader which work their record covers.",
+    "triggerLabel": "Why it matters: ",
+    "triggerBody": "A location label can look right at a glance. An earlier project revision may use the same label for a different scope, leaving facilities with an apparent closeout and a real open question.",
+    "triggerCaveat": "The event and authority chain are simulated. On an actual project, the contract and the employer identify who decides finish changes, site safety and access.",
+    "rows": [
+      {
+        "stage": "Identify the resilient assignment",
+        "roleLabel": "Floor-layer lead",
+        "tone": "roleA",
+        "verifiedFacts": "The current room finish schedule lists a corridor repair and labels the shared threshold.",
+        "openGaps": "The report from the previous shift does not identify the revision it used.",
+        "actionAndApproval": "The flooring lead approves a status note with the current room reference. The assigned field clerk records it and keeps the question open."
+      },
+      {
+        "stage": "Check the finish comparison",
+        "roleLabel": "Terrazzo finish reviewer",
+        "tone": "roleB",
+        "verifiedFacts": "A dated image names the lobby and the selected sample, and the submittal identifies that sample as intended for verification.",
+        "openGaps": "The image does not establish the condition of the landing or any accepted change in appearance.",
+        "actionAndApproval": "The designated reviewer approves the comparison record or requests a better one. The assigned document controller files the response when it is approved."
+      },
+      {
+        "stage": "Report turnover separately",
+        "roleLabel": "Project and facilities handover",
+        "tone": "roleB",
+        "verifiedFacts": "The two status notes name the correct location and show which trade owns each record.",
+        "openGaps": "Any access restriction, outstanding review or owner acceptance still needs its own recorded decision.",
+        "actionAndApproval": "The owner or facilities representative makes the access decision under the project rules. The assigned clerk records the actual decision and its scope."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What a complete handover contains",
+    "recoveryAcceptanceCriteria": "Both records name the area and current reference, identify the responsible reviewer and make any unresolved decision visible. The document controller can connect the response to the note it addresses. A separately authorized access or acceptance decision can then be recorded at its own scope.",
+    "defenseLayerNote": "If a worker observes a possible safety concern, flag the location and report it through the site's assigned safety channel. Document review and appearance approval do not decide safety or access."
+  },
+  "payAndCerts": {
+    "title": "Compare pay steps and weeks of paid work",
+    "summary": "The United States has separate wage series for floor layers and terrazzo workers. Use the tables to learn how broad pay is and the offer to learn what you will be paid.",
+    "salaryHeading": "May 2025 national wage distributions",
+    "salaryBody": "The published ranges overlap, with terrazzo higher at every matched percentile. The floor-layer hourly 90th percentile of $46.49 exceeds the terrazzo median of $36.62, and the floor-layer 75th percentile of $35.50 can still be higher than the terrazzo 25th percentile of $26.36. At the 10th, 25th, 50th, 75th and 90th percentiles, floor-layer hourly wages are $18.08, $21.95, $27.15, $35.50 and $46.49, and annual wages are $37,600, $45,660, $56,460, $73,840 and $96,700. Terrazzo hourly wages are $22.16, $26.36, $36.62, $55.18 and $60.64, and annual wages are $46,090, $54,830, $76,170, $114,780 and $126,130. These are separate detailed May 2025 U.S. OEWS employee series. Their national medians are $9.47 an hour and $19,710 a year apart. The observations measure straight-time gross pay, excluding self-employment, overtime and shift differentials, and employer benefit costs.\n\nA resilient flooring offer can specify an hourly crew rate, a sponsor apprenticeship step or a different step for additional lead work. For terrazzo, compare the written apprentice and journey rates, plus any separately stated travel allowance or lead compensation. Where a project has a covered public-work wage schedule, verify the actual classification and whether the amount refers to wages, a supplemental benefit or both. Oregon's classifications illustrate why the trade label in an offer cannot settle which rate applies. An apprenticeship wage can progress under the sponsor agreement before a different position is offered.\n\nFor simulated offers in the same commuting market, multiply $29 by 1,740 paid straight-time hours for flooring, then subtract $1,380 of unreimbursed travel. That is $49,080 in pre-tax cash after travel. Multiply $34 by 1,500 hours for terrazzo and subtract $1,920 of unreimbursed travel to get the same $49,080. Keep premiums, benefits and tax separate. On a five-year calendar, use each year's written step, realistic paid hours and costs and total the years separately for each offer. If the higher nominal rate starts later, the dates and work gaps matter more than the next scheduled rate alone.",
+    "certs": [
+      {
+        "name": "Registered apprenticeship for floor covering",
+        "officialScope": "U.S. Registered Apprenticeship combines paid work and related instruction. Oregon BOLI's floor-coverer entry lists a minimum age of 17 and a high school diploma or equivalent. The Oregon and SW Washington sponsor's published Resilient Floor & Decorative Coverings term is 8,000 hours.",
+        "workplaceBoundary": "The local program includes carpet and other specialties and carries its own requirements. The floor-layer profile here is narrower. A sponsor registration lists a pathway and does not establish one employer's openings, a license or approval authority.",
+        "verificationTips": "Check the sponsor's opening, signed wage schedule, actual first assignment and completion proof.",
+        "officialLinks": [
+          {
+            "label": "U.S. DOL · Registered Apprenticeship for career seekers",
+            "href": "https://www.apprenticeship.gov/career-seekers"
+          },
+          {
+            "label": "Oregon BOLI · Floor Coverer trade",
+            "href": "https://www.oregon.gov/boli/apprenticeship/pages/trade-details.aspx?trade=Floor+Coverer"
+          },
+          {
+            "label": "Oregon BOLI · Sponsor apprenticeship standards",
+            "href": "https://www.oregon.gov/boli/apprenticeship/Standards/1020_0199.0.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "name": "Terrazzo worker apprenticeship",
+        "officialScope": "New York's approved trade list includes Terrazzo Worker with a 36-month term. A closed local recruitment listed separate terrazzo openings with an 18 minimum age, diploma or equivalent and a sponsor assessment minimum of 23 out of 31.",
+        "workplaceBoundary": "This is a state and sponsor example. Someone who meets its criteria still needs selection and a placement. The program does not give the holder project authority to approve a terrazzo sample.",
+        "verificationTips": "Read the current notice, compare the exact trade title and ask about paid work between instruction periods.",
+        "officialLinks": [
+          {
+            "label": "New York State DOL · Registered trade list",
+            "href": "https://dol.ny.gov/apprenticeship/apprenticeship-trades"
+          },
+          {
+            "label": "New York State DOL · Tile, marble and terrazzo recruitment example",
+            "href": "https://dol.ny.gov/node/64581"
+          }
+        ]
+      },
+      {
+        "name": "OSHA Outreach card and employer site rules",
+        "officialScope": "Federal OSHA Outreach courses give the participant a completion card. The card is separate from a professional certification or license. Certain jobs or jurisdictions may require the training.",
+        "workplaceBoundary": "A completed course, employer assignment and an authorized project decision remain separate documents. The course card does not designate a finish reviewer, grant access or replace training required by an applicable OSHA standard.",
+        "verificationTips": "Ask which card and employer-provided instruction apply to the job and who assigns responsibilities at the site.",
+        "officialLinks": [
+          {
+            "label": "OSHA · Federal Outreach program FAQs",
+            "href": "https://www.osha.gov/training/outreach/faq"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "What to check in the offer and work scope",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Guaranteed hours and rate",
+        "question": "Which paid hours can I count on this season, and which amount on the offer is base cash?"
+      },
+      {
+        "label": "Assignment after training",
+        "question": "What specific room or finish records will a new apprentice prepare after learning the work?"
+      },
+      {
+        "label": "Review and travel",
+        "question": "Who helps me resolve an open finish question and who pays for travel to the next assignment?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks on paper",
+    "title": "Make a resilient-floor or terrazzo documentation portfolio",
+    "summary": "Work with invented training records and public format examples. Each task supplies offline inputs to create. These exercises develop document judgment and do not ask for site access, physical work or real acceptance decisions.",
+    "tracks": [
+      {
+        "id": "resilient",
+        "tone": "roleA",
+        "title": "Resilient-floor portfolio",
+        "badge": "Floor layer track",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Sketch four school spaces on paper: east hall, library, storage room and reception. Give each a room ID and finish tag. Mark one out-of-scope hard surface and add a legend that makes the three in-scope lines easy to find."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Invent separate one-week schedules for a new crew and an occupied-room replacement crew. Include two constrained rooms, available shift dates and one access conflict. Circle the open decision and identify who owns it in each schedule."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write three simulated punch-list entries: one transition issue, one missing reference and one room scope question. Add a source record, assigned reviewer and next status for each. Have a reader match all three to the room index."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Draft a one-page comparison for two simulated resilient flooring offers. Give each a base hourly rate, annual paid straight-time hours and unreimbursed travel dollars. Calculate both annual cash amounts as base rate times paid hours minus unreimbursed travel. List any reimbursed travel separately and label your assumptions."
+          }
+        ]
+      },
+      {
+        "id": "terrazzo",
+        "tone": "roleB",
+        "title": "Architectural-finish portfolio",
+        "badge": "Terrazzo track",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Draw a lobby and stair landing with distinct area IDs. Create three finish entries with an area, pattern, sample ID and reviewer. Mark one sample as selection and two as verification, and explain which decisions each can support."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make four dated simulated entries for a surface image register. Give each a zone and source, make one source ambiguous, and log the request needed to resolve it. Check that a second reader can locate all four without seeing an image."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a stakeholder map using four roles: specialty contractor, general contractor, designer and owner. Draw one request for clarifying a reference and one request for reviewing appearance, with the record owner and approving role labeled for each."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a one-page turnover cover note listing two accepted documentation items and one open appearance question. Invent a decision memo date and current attachment IDs. Add a separate access line and mark that decision unknown until a response exists."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check your skills and the conditions you would accept",
+    "summary": "Use each section on its own. The skill list helps identify practice; the conditions list helps you screen a written offer or interview.",
+    "skillsHeading": "Skills to check",
+    "skillsOptions": [
+      {
+        "id": "room",
+        "track": "roleA",
+        "label": "Read a room scope",
+        "summary": "You can take a floor tag and match it to an assigned room and identify what is outside that scope.",
+        "interviewQuestions": [
+          "Which floor references would I read before my first room assignment?"
+        ]
+      },
+      {
+        "id": "handover",
+        "track": "roleA",
+        "label": "Explain what remains open",
+        "summary": "You can describe a location and an unresolved assignment so that a next crew can follow the record.",
+        "interviewQuestions": [
+          "Show me a blank handoff layout, or tell me which field keeps two similar rooms apart."
+        ]
+      },
+      {
+        "id": "finish",
+        "track": "roleB",
+        "label": "Connect the sample to the surface",
+        "summary": "You can distinguish a sample meant to guide a choice from a reference for checking a finish.",
+        "interviewQuestions": [
+          "Who shows a new employee the agreed reference and assignment boundaries?"
+        ]
+      },
+      {
+        "id": "evidence",
+        "track": "roleB",
+        "label": "Give a reviewer useful evidence",
+        "summary": "You can report what differs, where it differs and what has already been decided.",
+        "interviewQuestions": [
+          "Will I be expected to take part in a finish review or hand the record to someone else?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to consider",
+    "conditionsOptions": [
+      {
+        "id": "posture",
+        "track": "roleA",
+        "label": "Floor-level work",
+        "summary": "You can weigh low working positions and moving materials against the recovery time available to you.",
+        "interviewQuestions": [
+          "What task rotation is available on a long room assignment?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "track": "roleA",
+        "label": "Work near building users",
+        "summary": "You can plan your life around the actual hours when an occupied building makes a room available.",
+        "interviewQuestions": [
+          "Who sets the access calendar, and how early does the crew receive it?"
+        ]
+      },
+      {
+        "id": "travel",
+        "track": "roleB",
+        "label": "Move between projects",
+        "summary": "You can budget actual time and unreimbursed costs when work sites change.",
+        "interviewQuestions": [
+          "How long did your last two comparable assignments last?"
+        ]
+      },
+      {
+        "id": "visible",
+        "track": "roleB",
+        "label": "Handle visible finish feedback",
+        "summary": "You can hear critical feedback and describe a finish question precisely in front of other trades.",
+        "interviewQuestions": [
+          "How is a disagreement kept open while the designated reviewer makes a decision?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which floor surfaces and projects would fill my first month?",
+      "Who approves my handoff record and what would I be paid during training?"
+    ],
+    "crossTrackNote": "You can match the craft and dislike the calendar. Put those findings in separate columns and see which issue can change.",
+    "offlinePrintHint": "Write one practice goal and one work condition to verify before taking an offer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a room record or an appearance index",
+    "summary": "Choose one track and spend five minutes drafting a status note on paper. The two simulated project records contain the inputs. The public examples explain the kinds of documents involved.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Optional format references: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Los Angeles City Clerk · Historic plan finish schedule",
+        "href": "https://cityclerk.lacity.org/onlinedocs/2010/10-0068-s1_rpt_10-30-24.pdf#page=79",
+        "note": "The scanned schedule organizes floors and other surfaces by room."
+      },
+      {
+        "label": "NTMA · Model terrazzo sample submittals",
+        "href": "https://ntma.com/wp-content/uploads/2025/02/Epoxy-Terrazzo-with-LEED-New.pdf#page=4",
+        "note": "Page 4 distinguishes selection from verification."
+      }
+    ],
+    "factSummaryHeading": "Simulated records at 13:15 Tuesday: ",
+    "factSummary": "Track A. Resilient finish register RF8 rev 3 lists four receiving-area lines. D16 rev 3 matches the receiving-area finish tag. D17 rev 2 matches the tag. D18 rev 3 names a different tag. D19 rev 3 matches the tag. Count lines that are current and tag-matching across all four. The flooring lead Priya approves the register status note. The assigned handoff clerk Luis records it after approval. Facilities access is unresolved.\n\nTrack B. Terrazzo comparison index EV4 rev 2 lists five gallery image entries. G61 is dated and cites the selected finish reference SB-7. G62 is undated and cites SB-7. G63 is dated and cites SB-6. G64 is dated and cites SB-7. G65 is dated with no reference. Count images with both a date and SB-7 across all five. The finish reviewer Hadi approves the index note. The assigned document coordinator June records it after approval. Appearance acceptance is unresolved.",
+    "taskA": {
+      "title": "Track A · Send a register note",
+      "instruction": "Give the revision, snapshot and qualifying line count. Explain both exclusions. State who approves and who records, keep access open and limit the request to the register note."
+    },
+    "taskB": {
+      "title": "Track B · Send an index note",
+      "instruction": "Give the revision, snapshot and qualifying image count. Explain the three exclusions. Route the note to the right people and state what remains undecided."
+    },
+    "rubricTitle": "Check your paper note",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Pass both shared checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Both: Include record, revision, time, count, denominator and unit.",
+      "Both: Identify the approver, assigned recorder and unresolved decision.",
+      "Track A: Name both qualifying lines and explain each exclusion.",
+      "Track A: Ask for the note only and keep access undecided.",
+      "Track B: Name both qualifying images and explain each exclusion.",
+      "Track B: Ask for the note only and keep appearance acceptance undecided."
+    ],
+    "sampleAnswerALabel": "Read the register sample: ",
+    "sampleAnswerA": "At 13:15 Tuesday, two of four lines in RF8 rev 3 match the current receiving-area finish tag. D16 and D19 qualify. D17 matches but is superseded, and D18 is current but identifies a different tag. Ask flooring lead Priya to approve the register status note. Luis, the assigned handoff clerk, records it once approved. Keep facilities access open. The note establishes which paperwork lines match and carries no access decision.",
+    "sampleAnswerBLabel": "Read the appearance index sample: ",
+    "sampleAnswerB": "At 13:15 Tuesday, EV4 rev 2 has two of five images dated with reference SB-7. G61 and G64 qualify. G62 has no date, G63 names SB-6, and G65 has no reference. Ask finish reviewer Hadi to approve only the index note. June, the assigned document coordinator, records the approved note. Keep appearance acceptance open for the responsible decision-maker. Matching the image documentation establishes what is in the index."
+  },
+  "tools": {
+    "title": "Choose a way to keep exploring",
+    "summary": "Start with the question you still need to answer.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Explore the kinds of work that interest you",
+        "description": "Compare interest patterns across hands-on and creative work before choosing a trade.",
+        "purposeHint": "Use when your preferred activity is still unclear.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "neutral",
+        "title": "Compare your work conditions",
+        "description": "Think about scheduling, environment and how much coordination you want in a shift.",
+        "purposeHint": "Use when the jobs both sound interesting but feel different day to day.",
+        "ctaLabel": "Open the career and work style test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two careers",
+        "tone": "neutral",
+        "title": "Put another trade beside either role",
+        "description": "Choose two job profiles and compare their roles before your next search.",
+        "purposeHint": "Use when a third occupation enters your decision.",
+        "ctaLabel": "Open the career comparison tool",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record",
+        "meta": "Interview notes",
+        "tone": "neutral",
+        "title": "Save a question for the next interview",
+        "description": "Record your surface preference, one work condition and one fact to check with the employer.",
+        "purposeHint": "Use when you have a concrete follow-up.",
+        "ctaLabel": "Open the career interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the two complete occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Floor layers",
+        "href": "/en/career/jobs/floor-layers-except-carpet-wood-and-hard-tiles"
+      },
+      {
+        "label": "Terrazzo workers and finishers",
+        "href": "/en/career/jobs/terrazzo-workers-and-finishers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "Is terrazzo the same career as floor covering?",
+      "answer": "For resilient floor replacement, look for room-by-room work with a specified resilient product. For terrazzo, look for decorative floors or stairs and an appearance reference the project uses for review. A contractor can employ both specialties. Find out what the employer expects you to hand back, what other work sits in the job and how it trains beginners for the actual assignment."
+    },
+    {
+      "id": "pay",
+      "question": "How do I compare the money in two flooring offers?",
+      "answer": "Separate base cash, written premiums, travel reimbursement and benefits. Look for the progression trigger: a completed sponsor step, an employer-defined finish lead assignment or documented room responsibility. Screen out a training role that stays at material handling when you want resilient room assignments or finish review experience. For 1,500 paid hours at the same location, a $2 hourly difference gives $3,000 before tax. A different start date, unpaid gap or benefit structure changes that comparison. Write the dates, guaranteed hours and applicable rates next to each offer before counting anything else."
+    },
+    {
+      "id": "entry",
+      "question": "Do I have to complete an apprenticeship before choosing the trade?",
+      "answer": "An apprenticeship can be an entry route. Some employers train directly on the job. Ask what supervised assignment you would start with before committing to either route. The Oregon floor-coverer pathway is a multi-surface program. The New York notice identifies the terrazzo opening by trade. A training program title can cover more work than the occupation you want, so use the sponsor's current assignment and wage schedule to decide."
+    },
+    {
+      "id": "body",
+      "question": "How physically different are the two jobs?",
+      "answer": "Both can require working close to the floor and moving material. A floor-layer replacement job can add constraints from an occupied building. A terrazzo assignment can add pressure tied to a feature surface and review. Ask a prospective lead to describe a full shift, including material movement, breaks and any task rotation, before deciding which setting is workable for you."
+    },
+    {
+      "id": "records",
+      "question": "Does closing a document issue mean the floor has been accepted?",
+      "answer": "The meaning depends on the decision that was closed. A corrected identifier, an acceptable comparison record and final owner acceptance are three different outcomes. Read the subject of the decision, the authority of the person who signs and the area covered. A record can be complete while the owner keeps the space closed for another reason."
+    },
+    {
+      "id": "automation",
+      "question": "What can submittal software automate in 2026?",
+      "answer": "An Autodesk submittal can track a reviewer, due date, response and revision. Creating a new revision changes the record's version and does not by itself approve the finish. Use review status and attachments to find what someone decided. The authorized reviewer still judges appearance and needs a reliable observation from the actual work. The access decision can have its own owner and record."
+    },
+    {
+      "id": "jobs",
+      "question": "Where should I look for the kind of work I want?",
+      "answer": "For resilient replacement, look at flooring contractors with schools, commercial renovations or maintenance work and ask about the share of in-scope surfaces. For terrazzo, look for contractors with documented architectural finish projects and ask whether the role covers new work, repairs or travel. A project credit shows that a firm worked in that setting. Confirm that it has the current opening you want."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "U.S. occupations and project settings",
+      "links": [
+        {
+          "label": "O*NET · Floor layers",
+          "href": "https://www.onetonline.org/link/summary/47-2042.00"
+        },
+        {
+          "label": "O*NET · Terrazzo workers and finishers",
+          "href": "https://www.onetonline.org/link/summary/47-2053.00"
+        },
+        {
+          "label": "BLS · Flooring work and training",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/tile-and-marble-setters.htm"
+        },
+        {
+          "label": "BLS · Terrazzo and masonry occupations",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/brickmasons-blockmasons-and-stonemasons.htm"
+        },
+        {
+          "label": "Omaha Public Schools · Flooring replacement agenda item",
+          "href": "https://manuals.boardbook.org/Public/Agenda/120?meeting=693344"
+        },
+        {
+          "label": "NTMA · Newark Terminal One project credits",
+          "href": "https://ntma.com/awards/newark-liberty-international-airport-terminal-one/"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "U.S. employee wage tables and scope",
+      "links": [
+        {
+          "label": "O*NET · 47-2042.00 national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2042.00"
+        },
+        {
+          "label": "O*NET · 47-2053.00 national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2053.00"
+        },
+        {
+          "label": "BLS · May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "Oregon BOLI · Covered public-work occupation definitions",
+          "href": "https://www.oregon.gov/boli/employers/Pages/PWR-Occupation-Definitions.aspx"
+        }
+      ]
+    },
+    {
+      "id": "entry",
+      "title": "Examples of training and work requirements",
+      "links": [
+        {
+          "label": "Oregon BOLI · Floor Coverer trade",
+          "href": "https://www.oregon.gov/boli/apprenticeship/pages/trade-details.aspx?trade=Floor+Coverer"
+        },
+        {
+          "label": "Oregon BOLI · Sponsor apprenticeship standards",
+          "href": "https://www.oregon.gov/boli/apprenticeship/Standards/1020_0199.0.pdf#page=1"
+        },
+        {
+          "label": "New York State DOL · Tile, marble and terrazzo recruitment example",
+          "href": "https://dol.ny.gov/node/64581"
+        },
+        {
+          "label": "New York State DOL · Registered trade list",
+          "href": "https://dol.ny.gov/apprenticeship/apprenticeship-trades"
+        },
+        {
+          "label": "U.S. DOL · Registered Apprenticeship for career seekers",
+          "href": "https://www.apprenticeship.gov/career-seekers"
+        },
+        {
+          "label": "OSHA · Federal Outreach program FAQs",
+          "href": "https://www.osha.gov/training/outreach/faq"
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Public room, sample and review formats",
+      "links": [
+        {
+          "label": "Los Angeles City Clerk · Historic plan finish schedule",
+          "href": "https://cityclerk.lacity.org/onlinedocs/2010/10-0068-s1_rpt_10-30-24.pdf#page=79"
+        },
+        {
+          "label": "NTMA · Model terrazzo sample submittals",
+          "href": "https://ntma.com/wp-content/uploads/2025/02/Epoxy-Terrazzo-with-LEED-New.pdf#page=4"
+        },
+        {
+          "label": "Autodesk · Submittal review and revision workflow",
+          "href": "https://help.autodesk.com/cloudhelp/ENG/Build-Submittals/files/work-submittals/Process_Submittal.html"
+        }
+      ]
+    }
+  ]
+}

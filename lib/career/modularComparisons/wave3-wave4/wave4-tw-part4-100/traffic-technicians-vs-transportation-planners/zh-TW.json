@@ -1,0 +1,637 @@
+{
+  "pairId": "traffic-technicians-vs-transportation-planners",
+  "locale": "zh-TW",
+  "title": "交通技術員 vs 運輸規劃師：做轉乘點調查，還是比較改善方案？",
+  "shortTitle": "交通技術員 vs 運輸規劃師",
+  "description": "比較臺灣交通技術員與運輸規劃師的交通量調查、排班、替選方案、審查與技師簽證。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "同一個公車轉乘點需要改善，交通技術員依調查任務交代哪些時段量過車流或人流，哪些時段缺資料，讓接手的人能回查。運輸規劃師拿到資料後還會看轉乘走法、旅運需求與成本，列既有安排和替選方案，把假設及比較結果送專案審查。想把現地觀測整理成可靠資料，可以先看交通技術員。想跟不同單位確認取捨，並把方案的代價說清楚，可以先看運輸規劃師。",
+    "roleA": {
+      "badgeTitle": "交通技術員",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "交通調查技術員",
+      "keywords": "調查站點、交通量表、車種分類"
+    },
+    "roleB": {
+      "badgeTitle": "運輸規劃師",
+      "riasecLabel": "何倫 ICR",
+      "aliases": "交通規劃人員",
+      "keywords": "路廊、需求預測、替選方案"
+    },
+    "interviewBoundaryTitle": "面試先查工作交接",
+    "interviewBoundaryQuestions": [
+      "這份職缺是依排班收資料，還是要負責模型、替選方案與報告？",
+      "哪份資料需主管覆核，哪份須另有依法可簽證的技師負責？"
+    ],
+    "riasecBoundaryNote": "何倫 RCI、ICR 可幫助比較你想做的調查、整理或分析工作。實際權限仍按任用與案件分工。"
+  },
+  "topology": {
+    "title": "一個轉乘點，從調查到評估",
+    "summary": "一份可回查的調查記錄，要讓下一站知道時間、點位與分類。規劃則要說清楚資料能支持哪些替選比較。",
+    "ariaLabel": "交通現況資料從調查站點流向方案審查",
+    "leftZoneTitle": "收集並整理交通現況",
+    "leftSteps": [
+      {
+        "title": "核調查定義",
+        "detail": "從任務單讀出調查站點、日期、時段、方向、車種與所需單位，標清有無設備或備援資料由誰管理。"
+      },
+      {
+        "title": "整理可用記錄",
+        "detail": "按同一期間整理轉向交通量表。缺一段寫缺段，設備紀錄和人工統計如有矛盾，保留來源並向督導確認。"
+      },
+      {
+        "title": "交出可回查摘要",
+        "detail": "交指定資料員或專案主管可讀的記錄，註明覆核時點、無觀察的原因及可能影響的流量最高的小時。"
+      }
+    ],
+    "centerZoneTitle": "從現況轉為評估輸入",
+    "upperBridge": {
+      "title": "觀察值可重讀",
+      "line1": "可追到站點、轉向、車種和統計單位。",
+      "line2": "待核之處標明是否可搭配另一批調查再確認。"
+    },
+    "lowerBridge": {
+      "title": "預測值要寫依據",
+      "line1": "記比較方案共同的需求預測、期間及資料來源。",
+      "line2": "看到原資料有缺項，先列使用限制或留待重測。"
+    },
+    "rightZoneTitle": "將資料變成方案比較",
+    "rightSteps": [
+      {
+        "title": "界定基準和需求",
+        "detail": "同一轉乘範圍的現況、評估年與需求預測分開，說明預測用哪批資料及土地與運輸的設定。"
+      },
+      {
+        "title": "比較替選方案",
+        "detail": "同一基準下對照候車、轉乘、成本效益及限制。若關鍵假設會改排序，寫清情境差異和需要再驗的資料。"
+      },
+      {
+        "title": "將案情送審",
+        "detail": "交審查報告、比較圖表與待決清單。依專案安排做修訂，將主管機關核定與技師簽證分別處理。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "把調查交件與方案報告放在一起",
+    "summary": "同一個雇主可招人包辦不同工作。讀工作清單、報告責任和簽核安排，可以辨出實際職位。",
+    "roleAColumn": "交通技術員",
+    "roleBColumn": "運輸規劃師",
+    "expandButtonLabel": "展開三行",
+    "collapseButtonLabel": "收起三行",
+    "hybridRoleNote": {
+      "prefix": "同一份交通顧問職缺可以同時列資料蒐集與運輸方案研提。",
+      "linkLabel": "查看運輸規劃師的職業檔案",
+      "href": "/zh-TW/career/jobs/transportation-planners",
+      "suffix": "。查主要工時分配、可獨立負責的交付，以及法定簽認的工作是否屬於該職位。"
+    },
+    "rows": [
+      {
+        "id": "deliver",
+        "dimension": "主要交付物",
+        "roleA": "交站點與時段相符的觀測資料、交通量表、缺段註記、定位資料和原記錄索引。",
+        "roleB": "交需求及方案假設、評估比較表、審查報告，並向專案及業主解釋差異和限制。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具",
+        "roleA": "以調查任務表、紙本或電子計數表、車種分類、時段與站點代號對照原資料。",
+        "roleB": "用試算表、地理資訊圖資和方案圖比較運量、轉乘及影響。各專案指定的模型與資料版本一起保存。",
+        "defaultVisible": true
+      },
+      {
+        "id": "quality",
+        "dimension": "如何處理缺項",
+        "roleA": "按資料旗標留缺段、重複或異常，不以漏登當零。先回查可用紀錄，技術員依授權請督導核補件。",
+        "roleB": "缺同口徑資料時說明影響何種方案比較，暫用範圍須標條件。作情境分析時保留缺項與原資料。",
+        "defaultVisible": true
+      },
+      {
+        "id": "role",
+        "dimension": "判斷層次",
+        "roleA": "資料調查和記錄可以在既定排班及派工下完成。監測結果與改善效果需依資料品質、期間及適用工作責任判讀。",
+        "roleB": "規劃師可以研擬基準、比較替選方案並提出建議。議定方案、正式技師簽證和主管機關核定各有權責。",
+        "defaultVisible": true
+      },
+      {
+        "id": "schedule",
+        "dimension": "工作節奏",
+        "roleA": "按指定時段調查或覆讀，以契約或班表了解流量較高的時段、夜間或外勤、改期及外勤報酬。",
+        "roleB": "分析報告可能須配合跨單位會議、多次審查、聽取主辦機關意見及重跑可比較的情境。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "代價與取捨",
+        "roleA": "遇天候、來源中斷或外勤排程變動需重排。若職務主要是工讀或短期調查，時段和收入須先查。",
+        "roleB": "有些方案會因前提變更重做圖、數字及成本效益比較，未決事項需要向不同權責人持續追問。",
+        "defaultVisible": false
+      },
+      {
+        "id": "transfer",
+        "dimension": "換軌要補什麼",
+        "roleA": "分時資料及基礎統計可移到規劃。再補需求預測、運量與成本、模型資料來源以及寫報告的能力。",
+        "roleB": "方案評估經驗可協助設計調查需求。轉做調查還需熟悉實際派工、資料分類、排班和原紀錄覆查。",
+        "defaultVisible": false
+      },
+      {
+        "id": "proof",
+        "dimension": "面試核對",
+        "roleA": "拿一張空白轉向交通量表說明會填點位、日期、方向、車種及來源，知道哪種缺資料要回報。",
+        "roleB": "問已有專案資料、是否需要從調查開始、哪份分析由自己負責解釋，哪些成果由技師覆核或簽證。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "有一段轉向資料缺漏，還能比方案嗎？",
+    "summary": "原始觀察缺段與規劃假設不符會卡住不同的工作。各自留下時間、版次和處理人，讓主辦方知道可以先看哪一部分。",
+    "triggerLabel": "交接異常：",
+    "triggerBody": "原表有一段轉向資料缺觀測，規劃表另有一個替選的旅次定義與其他方案不同。",
+    "triggerCaveat": "紙上只決定資料可用性以及交件狀態，不使用真實路口、車牌或現地設備。",
+    "rows": [
+      {
+        "stage": "調查核缺段",
+        "roleLabel": "交通技術員",
+        "tone": "roleA",
+        "verifiedFacts": "可以從站點、時段及車種欄定位缺漏並核附近的來源，但不把未觀察時段填成零。",
+        "openGaps": "尚未確定需重調或可按任務核准取用另一分時資料。",
+        "actionAndApproval": "按調查督導授權交已覆核資料給指定資料員。補測由督導確認後再派工，暫留原缺段。"
+      },
+      {
+        "stage": "規劃核比較條件",
+        "roleLabel": "運輸規劃師",
+        "tone": "roleB",
+        "verifiedFacts": "基準及可比替選有相同評估時間及旅次定義，可以先列內部比較。",
+        "openGaps": "另案旅次定義未齊，可能不能與其他方案算同一需求，也未核對外送審。",
+        "actionAndApproval": "按專案經理許可交可比表給指定內部審查人。有待核項則回到資料來源重查，由指定工作人更新假設。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "可結案的條件",
+    "recoveryAcceptanceCriteria": "兩邊附件都保留期別、資料來源和可以使用的範圍。重調、改假設、正式對外送審及專業簽證各待權責人確認。",
+    "defenseLayerNote": "資料員收件和規劃主管內部覆核不能視作主管機關核定。若屬依法指定的簽證案件，也要另依科別和案件規模辦理。"
+  },
+  "payAndCerts": {
+    "title": "比寫在合約上的待遇與職責",
+    "summary": "先看同一地區的聘任方式、工作日程及責任，確認計薪單位、獨立交付要求及特定資格。",
+    "salaryHeading": "比較臺灣待遇",
+    "salaryBody": "勞動部職類別薪資調查中的營建工程技術員、測量師及製圖師與土木及水利工程師都是相關廣類。專業、科學及技術服務業中的建築、工程服務及技術檢測、分析服務業也未分出這兩個職名。涵蓋行業全時受僱者的114年7月經常性薪資（新臺幣元）、113年全年薪資所得（新臺幣萬元）分期解讀，政府機關等不在該調查範圍。\n\n調查若按時或按案，請看保障時數、交通、改期及資料回查如何計價。運輸顧問職缺按月薪時則問底薪、外勤及會議工時。成功大學轉載的鼎漢高雄助理規劃師114年底案例，學士與碩士各列月薪範圍，工作含運輸與空間整合、資料分析及出差。這是雇主做法的例子，不能當所有規劃職薪資。\n\n同城同級要用書面條件把月薪、時薪或案件報酬換到同一期間或有保障的工時。交通、夜間、改期及外派津貼另列，再問資料覆核、模型假設、對業主說明及依法簽證責任是否實際影響職等。名義薪資不包括未保證派工的時數。",
+    "certs": [
+      {
+        "name": "交通調查技術與派工",
+        "officialScope": "交通部交通工程規範第二章及案內任務定義調查對象和記錄。地方工程計畫可另列時段、方向與車種。",
+        "workplaceBoundary": "調查人員依指定派工及流程採集和整理資料。外勤、覆讀及按工單交件各找指定督導，不能因收資料而取得所有設計或簽認權。",
+        "verificationTips": "問職缺是外勤調查、資料整理或兩者；工時、後續外勤訓練及督導責任有無書面。",
+        "officialLinks": [
+          {
+            "label": "交通部｜交通工程規範",
+            "href": "https://www.motc.gov.tw/ch/app/data/view?id=740&module=divpubreg&serno=434",
+            "note": "第二章交通調查及部頒版本資訊。"
+          },
+          {
+            "label": "高雄市捷運工程局｜黃線施工環境監測計畫",
+            "href": "https://mtbu.kcg.gov.tw/uploads/files/YM01-DCV-PCM%E5%AD%97%E7%AC%AC1130900195%E8%99%9F_%E6%96%BD%E5%B7%A5%E7%92%B0%E5%A2%83%E7%9B%A3%E6%B8%AC%E8%A8%88%E7%95%AB%280%E7%89%88%29.pdf#page=27",
+            "note": "原件第三章轉向表、車種及分時調查。"
+          },
+          {
+            "label": "桃園市政府｜交通調查案公函",
+            "href": "https://ws.tycg.gov.tw/Download.ashx?n=5YWs5ZGK5pys5paHLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvOTMvUmVsRmlsZS8xMjAzMi8xMTY2OTQ2L%2BWFrOWRiuacrOaWhy5wZGY%3D#page=1",
+            "note": "具名公司參與的實地調查案。"
+          }
+        ]
+      },
+      {
+        "name": "運輸規劃與機關審查",
+        "officialScope": "依捷運建設及周邊土地開發審查要點為例，整體路網、可行性研究及綜合規劃各有提出資料及審查程序。",
+        "workplaceBoundary": "規劃團隊可研擬替選、預測需求及評估效益，提報及核定由適用程序的機關與權責人辦。一般顧問職缺按任用條件列學歷與工具。",
+        "verificationTips": "核對面試是否要模式、方案報告或到業主委員會說明，以及由誰覆核。",
+        "officialLinks": [
+          {
+            "label": "交通部｜捷運建設及周邊土地開發的申請與審查",
+            "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg031123/ch06/type2/gov50/num13/Eg.pdf#page=1",
+            "note": "整體路網、可行性研究、綜合規劃、效益與審查。"
+          },
+          {
+            "label": "成功大學｜鼎漢高雄助理規劃師徵才",
+            "href": "https://www.up.ncku.edu.tw/114-12-01-01/",
+            "note": "114年12月歷史公告，運輸與空間資料處理及規劃。"
+          }
+        ]
+      },
+      {
+        "name": "特定案件的技師簽證",
+        "officialScope": "技師執業的圖樣和書表由本人依規定簽署及加蓋執業圖記。公路工程設計、監造達指定規模，適用公路法所列專業技師簽證。",
+        "workplaceBoundary": "依公路法，公路主管機關自辦者得由機關內依法取得相關專業技師證書者辦理。一般調查表、分析報告的內部覆核與法定簽證分開。",
+        "verificationTips": "遇職缺要求簽證，問依法依據、工程指定規模、科別、相關執業登記和承辦人的責任。",
+        "officialLinks": [
+          {
+            "label": "技師法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=J0030022",
+            "note": "技師執業範圍、指定簽證及簽署責任。"
+          },
+          {
+            "label": "公路法｜第 33 條之 1",
+            "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040001&flno=33-1",
+            "note": "特定規模公路工程設計及監造之簽證。"
+          },
+          {
+            "label": "公共工程委員會｜專業技師簽證函釋",
+            "href": "https://www.pcc.gov.tw/content/index?eid=1214&type=C",
+            "note": "適用公路工程相關技師科別與機關自辦情形。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "核對職缺",
+    "interviewChecklistQuestions": [
+      {
+        "label": "排班",
+        "question": "現地、室內覆讀和會議是否共用計薪或有外勤給付？"
+      },
+      {
+        "label": "資料",
+        "question": "哪些調查欄要原承辦確認，何時只能記待補而不能補值？"
+      },
+      {
+        "label": "簽核",
+        "question": "業主審查、主管機關核定與依法簽證各在誰手上？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "從兩張表找出自己喜歡的工作",
+    "summary": "試看兩邊的空白表，說明你能處理的欄位和需要接受督導的環節，再核真正會遇到的工作時間。",
+    "skillsHeading": "先查具備的技能",
+    "conditionsHeading": "再查能配合的工作條件",
+    "skillsOptions": [
+      {
+        "id": "site",
+        "track": "roleA",
+        "label": "能依任務看懂時段及轉向",
+        "summary": "在模擬表指出哪個站點、前進方向和時間有可用資料，以及當班不可比的時段。",
+        "interviewQuestions": [
+          "新進調查工作如何練車種分類與資料回報？"
+        ]
+      },
+      {
+        "id": "check",
+        "track": "roleA",
+        "label": "能做資料品質檢核",
+        "summary": "留原紀錄、缺欄及來源差異，能說明何時要等督導指定重調。",
+        "interviewQuestions": [
+          "派勘有沒有明確工作時段、資料授權和帶訓？"
+        ]
+      },
+      {
+        "id": "model",
+        "track": "roleB",
+        "label": "能區分現況和需求預測",
+        "summary": "用同一單位與評估時點比較兩個交通選項，能反查資料來源與假設。",
+        "interviewQuestions": [
+          "入職需獨力維護模型，還是先做圖表及資料整理？"
+        ]
+      },
+      {
+        "id": "choice",
+        "track": "roleB",
+        "label": "能說明替選方案的取捨",
+        "summary": "在簡短文件讓審查人查得到時段、成本效益輸入和仍待確認的項次。",
+        "interviewQuestions": [
+          "誰會覆核、決定可否送出及整理審查修改？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "schedule",
+        "track": "roleA",
+        "label": "能配合觀測或室內覆讀時段",
+        "summary": "班表看任務，有臨時改期先核保障時數、取消和補調給付。",
+        "interviewQuestions": [
+          "誰決定改期，等候時間有無計薪？"
+        ]
+      },
+      {
+        "id": "meeting",
+        "track": "roleB",
+        "label": "有時間做跨單位修訂",
+        "summary": "問報告說明、模型比較和協調是否同時接到，確認是否常態出差。",
+        "interviewQuestions": [
+          "專案發生改案時，誰確定投入工作時間？"
+        ]
+      },
+      {
+        "id": "contract",
+        "label": "保障時數和薪資口徑清楚",
+        "summary": "按時外勤、公司全職與按案工作分開問合約，文件寫明交通和交付條件。",
+        "interviewQuestions": [
+          "是否有加班、晚間或地點加給，如何核實？"
+        ]
+      },
+      {
+        "id": "sign",
+        "label": "接受證據不足時保留待核",
+        "summary": "資料錯置不要加速下結論。先問授權與補件責任，遇法定簽證查指定人員。",
+        "interviewQuestions": [
+          "哪部分能先內部回報，哪部分要留原始資料或待技師處理？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請說明試用期的工作是調查、代做圖表，還是可以負責正式方案比較。",
+      "有無去識別後的空白表或工作清單可供比對？"
+    ],
+    "crossTrackNote": "兩職都要懂資料，也都會做部分整理或解讀。你可以用可交範圍和誰負責最後判斷來區分。",
+    "offlinePrintHint": "用自編資料及角色在紙上改表，不進入路口、觀測真實人車或測試任何交通設備。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘交一份轉乘評估資料",
+    "summary": "任選一軌，約五分鐘。只依離線卡核對各自可交的份量和等誰批准，用紙筆做一段交接。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開背景資料：",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "離線事實卡：",
+    "publicLinks": [
+      {
+        "label": "高雄市捷運工程局｜黃線施工環境監測計畫",
+        "href": "https://mtbu.kcg.gov.tw/uploads/files/YM01-DCV-PCM%E5%AD%97%E7%AC%AC1130900195%E8%99%9F_%E6%96%BD%E5%B7%A5%E7%92%B0%E5%A2%83%E7%9B%A3%E6%B8%AC%E8%A8%88%E7%95%AB%280%E7%89%88%29.pdf#page=27",
+        "note": "原件第三章轉向表、車種及分時調查。"
+      },
+      {
+        "label": "交通部｜捷運建設及周邊土地開發的申請與審查",
+        "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg031123/ch06/type2/gov50/num13/Eg.pdf#page=1",
+        "note": "整體路網、可行性研究、綜合規劃、效益與審查。"
+      }
+    ],
+    "factSummary": "TP-53 第三版，十二月十二日十七時整。A 卷列十個觀測時段。其中六個有車種、轉向和原記錄，已覆核。兩個未觀測，一個覆讀待核，一個記錄重複。調查督導准交通技術員把已覆核資料交指定的內部資料員。補調、覆讀與訂正要經調查督導同意後，由指定交通技術員補記。\n\nB 卷有四份比較資料。兩份的基準日及旅次定義一致，且成本欄完成覆核。一份旅次定義不同，一份成本欄還沒覆核。專案經理已准運輸規劃師把兩份可比表送指定內部審查人。假設和成本待專案經理核准後由原規劃師更新，對外送審與採行方案均未准。",
+    "taskA": {
+      "title": "A 軌交調查資料",
+      "instruction": "寫兩卷的比例和單位。分清無觀察、覆讀待核與重複，記誰准提交、收誰手上，以及下一次原資料更正由誰處理。"
+    },
+    "taskB": {
+      "title": "B 軌交方案比較",
+      "instruction": "寫兩卷的比例和單位。註明兩份暫時不可用的原因，分清可交內部範圍、待准更新與對外送審。"
+    },
+    "rubricTitle": "依所選工作自評",
+    "rubricHeading": "評分條件：",
+    "rubricPassRule": "共用兩點與所選工作軌的兩點都符合才通過。",
+    "rubricItems": [
+      "共用一：列單號、版次、截點與兩卷比例和單位。",
+      "共用二：調查欄齊且已覆核才算完成，方案同基準日、同旅次定義及成本已覆核才算可比。",
+      "A軌一：兩個未觀測、一個覆讀待核、一個重複。",
+      "A軌二：調查督導准交通技術員交指定內部資料員；補調、覆讀與訂正須待督導，再由指定交通技術員補記。",
+      "B軌一：一份旅次定義不同，一份成本未覆核。",
+      "B軌二：專案經理准規劃師送指定內部審查人，假設與成本待准再更新，對外送審及採行未准。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "TP-53 第三版，十二月十二日十七時整。6/10 時段的車種、轉向和原紀錄齊且已覆核，2/4 份同基準日、同旅次定義且成本已覆核。兩段未觀測、一段覆讀待核、一段重複。調查督導准交通技術員交指定內部資料員。補調、覆讀和訂正仍須督導同意，再讓指定技術員補記，未准對外送審或採行。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "TP-53 第三版，十二月十二日十七時整。6/10 時段的車種、轉向和原紀錄齊且已覆核，2/4 份同基準日、同旅次定義且成本已覆核。一份旅次定義不同，一份成本未覆核。專案經理准運輸規劃師交兩份給指定內部審查人。假設、成本等經理核准再由原規劃師更新，尚未准對外送審或採行。"
+  },
+  "tools": {
+    "title": "找出你想要的交付與排班",
+    "summary": "用職業檔案看工作責任，再把不同案場的工作方式和資格寫在一起比較。",
+    "profileLinksLabel": "完整職業檔案",
+    "cards": [
+      {
+        "id": "riasec",
+        "badge": "看調查或分析",
+        "meta": "何倫職業興趣測驗 60 題",
+        "tone": "neutral",
+        "title": "先辨偏好的工作",
+        "description": "對照收原始資料和做方案報告，挑你願意固定負責的一項。",
+        "purposeHint": "留一個有興趣的任務。",
+        "ctaLabel": "看何倫興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "style",
+        "badge": "看交件條件",
+        "meta": "職涯規劃與工作風格測驗 94 題",
+        "tone": "accent",
+        "title": "比外勤與審查時間",
+        "description": "把調查排班、資料回查及會議時間放進同一週。",
+        "purposeHint": "帶著一個班表問題去問雇主。",
+        "ctaLabel": "看職涯與工作風格",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組對比",
+        "meta": "職業對比工具",
+        "tone": "roleB",
+        "title": "核實在相近職務的責任",
+        "description": "看另一組現地調查與專案規劃，留意資格和交件。",
+        "purposeHint": "先找兩份同地區職缺。",
+        "ctaLabel": "換一組職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "準備面試",
+        "meta": "職涯興趣工作表",
+        "tone": "roleA",
+        "title": "整理資料與簽核問題",
+        "description": "記下正式報告、適用資格、責任人與工時的問題。",
+        "purposeHint": "把能依原證核實的內容圈出。",
+        "ctaLabel": "開啟職涯興趣工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinks": [
+      {
+        "label": "交通技術員",
+        "href": "/zh-TW/career/jobs/traffic-technicians"
+      },
+      {
+        "label": "運輸規劃師",
+        "href": "/zh-TW/career/jobs/transportation-planners"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "data",
+      "question": "交通技術員是到路口數車嗎？",
+      "answer": "看專案及職缺。可以包括現地觀測、依准許來源做室內計數、覆核與資料交接，目標是留下具時段、站點及分類的現況資料。若有現地派工，另問工作安排、輪班和調查督導。"
+    },
+    {
+      "id": "model",
+      "question": "運輸規劃師會不會也做交通調查？",
+      "answer": "顧問團隊可以把調查、模型資料和替選比較放在一個職位。問各階段分配多少時間，最後交原始交通量表、已覆核資料、審查報告或幾項成果。"
+    },
+    {
+      "id": "authority",
+      "question": "會做交通量調查或方案評估，就能簽工程圖嗎？",
+      "answer": "法定簽證要查適用工程、規模、技師科別與執業條件，公路主管機關自辦另有規定。交通調查的資料責任、規劃方案的專案簽核和法定技師簽證是不同的責任。"
+    },
+    {
+      "id": "move",
+      "question": "從交調轉規劃，應先補什麼？",
+      "answer": "把資料來源、有效區間及缺段做成能說清楚的記錄，接著用相同基準比較兩種方案、需求假設與成本效益，說明有哪些資訊尚不足以定案。"
+    },
+    {
+      "id": "pay",
+      "question": "交通技術員和運輸規劃師的薪資怎麼比？",
+      "answer": "先分時薪、月薪或按案，列實付時數、加班、跨點及改期給付。問原資料覆核、獨立負責方案及適用技師資格是否影響職等與給付。若只抄表、清理資料或做圖，問培訓後能否接完整調查或主管授權的方案比較。取同城同級書面條件按同一期或實付工時折算。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年交通調查與規劃能怎麼使用 AI？",
+      "answer": "工具可在獲准範圍協助比對資料或彙整格式，現地調查不應自行帶入可識別的影像或車牌。成本效益、需求假設仍須回對資料、委託條件及專業責任。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "固定職業與道路調查",
+      "links": [
+        {
+          "label": "O*NET｜交通技術員",
+          "href": "https://www.onetonline.org/link/summary/53-6041.00",
+          "note": "現地調查與資料支援。"
+        },
+        {
+          "label": "O*NET｜運輸規劃師",
+          "href": "https://www.onetonline.org/link/summary/19-3099.01",
+          "note": "分析、規劃與方案評估。"
+        },
+        {
+          "label": "交通部｜交通工程規範",
+          "href": "https://www.motc.gov.tw/ch/app/data/view?id=740&module=divpubreg&serno=434",
+          "note": "第二章交通調查及部頒版本資訊。"
+        },
+        {
+          "label": "高雄市捷運工程局｜黃線施工環境監測計畫",
+          "href": "https://mtbu.kcg.gov.tw/uploads/files/YM01-DCV-PCM%E5%AD%97%E7%AC%AC1130900195%E8%99%9F_%E6%96%BD%E5%B7%A5%E7%92%B0%E5%A2%83%E7%9B%A3%E6%B8%AC%E8%A8%88%E7%95%AB%280%E7%89%88%29.pdf#page=27",
+          "note": "原件第三章轉向表、車種及分時調查。"
+        },
+        {
+          "label": "桃園市政府｜交通調查案公函",
+          "href": "https://ws.tycg.gov.tw/Download.ashx?n=5YWs5ZGK5pys5paHLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvOTMvUmVsRmlsZS8xMjAzMi8xMTY2OTQ2L%2BWFrOWRiuacrOaWhy5wZGY%3D#page=1",
+          "note": "具名公司參與的實地調查案。"
+        }
+      ]
+    },
+    {
+      "id": "planning",
+      "title": "規劃審議、任用與技師責任",
+      "links": [
+        {
+          "label": "交通部｜捷運建設及周邊土地開發的申請與審查",
+          "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg031123/ch06/type2/gov50/num13/Eg.pdf#page=1",
+          "note": "整體路網、可行性研究、綜合規劃、效益與審查。"
+        },
+        {
+          "label": "成功大學｜鼎漢高雄助理規劃師徵才",
+          "href": "https://www.up.ncku.edu.tw/114-12-01-01/",
+          "note": "114年12月歷史公告，運輸與空間資料處理及規劃。"
+        },
+        {
+          "label": "鼎漢國際工程顧問｜交通工程師與運輸規劃師",
+          "href": "https://www.1111.com.tw/job/55162366/?agent=home_evca1_viewed_job",
+          "note": "同一職缺同時列調查、資料分析及方案研擬。"
+        },
+        {
+          "label": "技師法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=J0030022",
+          "note": "技師執業範圍、指定簽證及簽署責任。"
+        },
+        {
+          "label": "公路法｜第 33 條之 1",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040001&flno=33-1",
+          "note": "特定規模公路工程設計及監造之簽證。"
+        },
+        {
+          "label": "公共工程委員會｜專業技師簽證函釋",
+          "href": "https://www.pcc.gov.tw/content/index?eid=1214&type=C",
+          "note": "適用公路工程相關技師科別與機關自辦情形。"
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "title": "勞動部薪資調查",
+      "links": [
+        {
+          "label": "勞動部｜114 年職類別薪資調查",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/",
+          "note": "全時受僱調查口徑及薪資日期。"
+        },
+        {
+          "label": "勞動部｜各職類薪資",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "測量、營建工程技術及土木及水利工程等近類。"
+        },
+        {
+          "label": "勞動部｜專業、科學及技術服務業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435015.ods",
+          "note": "建築、工程服務及技術檢測、分析服務業近類。"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 天紙上作品",
+    "title": "30 天做調查索引或路廊評估簡報",
+    "summary": "依公開表格與審查指引做紙面作品。用自編路廊資料，全程沒有場勘、人車紀錄或設備活動。",
+    "tracks": [
+      {
+        "id": "traffic-record",
+        "title": "交通調查索引",
+        "badge": "交通調查索引",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀高雄黃線監測計畫第三章及表 3-9，做一張空白轉向表與欄位說明，保留站點、時段、車種和方向。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "依同份公開表做自編數值與來源索引，分清原紀錄、匯總值、缺時段和待覆核，不帶真實車牌或影像。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "做一次紙上覆核，按自編時間採樣查重複並留回查摘要。只依玩題規則判哪些待重調。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交空白表、資料索引、覆核清單和排程假設，讓同伴核曾用的版本及時段。"
+          }
+        ]
+      },
+      {
+        "id": "alternatives",
+        "title": "替選方案評估",
+        "badge": "替選方案評估",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "看交通部捷運建設審查要點附件一的範圍和路線欄，寫一份自編轉乘點的基準方案和需求假設說明。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "依要點可行性研究與綜合規劃部分整理兩個替選，做比較表列轉乘、運量、成本和仍缺數的欄位。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "以原要點的情境評估為參考，寫一頁哪條假設變動會影響比較，列要回頭驗的資料。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交四頁簡報，說明基準、替選、限制及待核決定。附原始模擬資料版本及誰能對內或對外送出。"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,627 @@
+{
+  "pairId": "postal-service-clerks-vs-postmasters-and-mail-superintendents",
+  "locale": "en",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "title": "Postal Service Clerks vs. Postmasters and Mail Superintendents: Serve the Customer or Run the Office?",
+  "shortTitle": "Postal Service Clerks vs. Postmasters and Mail Superintendents",
+  "description": "Compare U.S. postal counter work and post office management, including job duties, hiring paths, pay, and who handles a service or staffing decision.",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A customer at the post office needs help with a package while the line stretches toward the door. A counter clerk handles the individual request. A postmaster checks whether the office has enough coverage to serve the line and who will handle unresolved cases. Postal clerk jobs can also include distribution or other duties away from the window. The broader postmaster and mail superintendent occupation includes people who coordinate postal operations, and the individual vacancy may cover a different facility or team. Ask what you would be responsible for by the end of a shift: the accuracy of individual work and customer handoffs, or how the whole unit delivered its service.",
+    "roleA": {
+      "badgeTitle": "Own the transaction and handoff",
+      "riasecLabel": "Holland CRE",
+      "aliases": "Window Clerk, Postal Clerk, Sales and Services Associate",
+      "keywords": "Counter receipt, point-of-sale record, customer inquiry"
+    },
+    "roleB": {
+      "badgeTitle": "Own service performance across a team",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Postmaster, Postal Supervisor, Distribution Operations Manager",
+      "keywords": "Coverage roster, service window, complaint review"
+    },
+    "interviewBoundaryTitle": "Ask who owns the difficult part of the job",
+    "interviewBoundaryQuestions": [
+      "How is a normal clerk shift split between counter service and distribution, and who takes an unresolved customer question?",
+      "Which service and staffing decisions can this position make locally, and which need another office’s approval?"
+    ],
+    "riasecBoundaryNote": "FermatMind’s Holland letters summarize interests. A preference for public contact or for organizing a team does not establish USPS eligibility, appointment or management authority."
+  },
+  "topology": {
+    "title": "How a customer’s request reaches the team responsible for service",
+    "summary": "A receipt or service note concerns a single encounter. Postal management uses records from multiple encounters and from the staffing schedule to see what the unit needs.",
+    "ariaLabel": "Retail clerk work and postal management work connected by service records",
+    "leftZoneTitle": "Counter or assigned clerk work",
+    "leftSteps": [
+      {
+        "title": "Identify the request",
+        "detail": "At a retail window, a clerk may sell postal products, accept qualifying mail or assist with a service inquiry. Sort the work by what the customer actually needs."
+      },
+      {
+        "title": "Leave the right record",
+        "detail": "A postage sale can produce a counter receipt and point-of-sale record. Other assistance can be a non-revenue transaction, such as a pickup, with a service outcome and no sale."
+      },
+      {
+        "title": "Pass the unresolved question",
+        "detail": "A clear note says what happened, what is still open and who needs to review it. It gives the next clerk enough context without passing on unnecessary customer details."
+      }
+    ],
+    "centerZoneTitle": "Service window and exceptions",
+    "upperBridge": {
+      "title": "What the clerk sends",
+      "line1": "Transaction or assistance record",
+      "line2": "Open outcome if any"
+    },
+    "lowerBridge": {
+      "title": "What management sends back",
+      "line1": "Approved staffing or service action",
+      "line2": "Named follow-up owner"
+    },
+    "rightZoneTitle": "Office or operation management",
+    "rightSteps": [
+      {
+        "title": "Compare needs and coverage",
+        "detail": "Review the scheduled service window, assigned coverage and service evidence. A roster shows the staffing plan. Actual service and wait times need their own evidence."
+      },
+      {
+        "title": "Make or route the decision",
+        "detail": "Decide what the local role can authorize, document the outcome and route any request outside that authority. Coordination can include both retail and the teams that handle mail."
+      },
+      {
+        "title": "Review how it worked",
+        "detail": "Check whether approved coverage was recorded and whether the service problem actually changed. Review open complaints and exceptions before closing a service review."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would do across a shift",
+    "summary": "Start with the output, setting, tools and drawbacks. Open the rest for decision authority, entry and pay or schedule constraints.",
+    "roleAColumn": "Postal Service Clerks",
+    "roleBColumn": "Postmasters and Mail Superintendents",
+    "expandButtonLabel": "Show three more rows on authority, entry and assignment terms",
+    "collapseButtonLabel": "Hide authority, entry and assignment terms",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "What carries your name",
+        "roleA": "Retail work can end with a correct sale and receipt, a completed service request or a referral that states what remains unresolved. Distribution work has its own assigned handoff. One strong clerk record makes it possible to pick up the individual case at the next shift.",
+        "roleB": "A postmaster or superintendent coordinates work and leaves a usable schedule or service review, with ownership for open complaints and oversight. Success depends on how the operation runs across people and shifts. The role may need to document which problem belongs to another authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "setting",
+        "dimension": "Where the job can sit",
+        "roleA": "The clerk umbrella includes work at the public counter and assigned distribution or related duties. A USPS PSE Sales and Services Distribution Associate listing can cover both. The counter case here represents the retail track. Read a vacancy’s actual duties before assuming you will spend every shift there.",
+        "roleB": "One vacancy may manage a post office that serves the public, while another postal operations title may supervise distribution or another group. O*NET reports related supervisory titles under this occupation. USPS uses specific selection rules for a postmaster or one of its named supervisor positions, so the occupation label cannot establish an applicant’s eligibility.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "What you work from",
+        "roleA": "The clerk may work with a scale, a point-of-sale terminal, a counter receipt and a brief status note. Those tools answer questions about one item, payment or customer request. Handling accurate records matters when the next person needs to distinguish an actual transaction from a question in the queue.",
+        "roleB": "A manager looks across a coverage roster, service-hour schedule, attendance information and complaint record. Sales and customer-service numbers can inform a review. They answer different questions: an approved roster is staffing evidence, and a service measurement shows what customers experienced. Reconcile the two before attributing a change.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "What can wear you down",
+        "roleA": "Counter work can combine standing, handling parcels and repeated customer questions. You may have to keep the transaction accurate while people wait or disagree. Ask how much of a shift is in public view and how an unusual or unresolved case is handed off during a rush.",
+        "roleB": "Staffing gaps, complaints and records can compete for attention. A manager can be responsible for the result without controlling every decision involved. Think about whether you want to coach people, explain incomplete information and follow up over several shifts. Ask what relief or district support the vacancy has.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Whose decision is it?",
+        "roleA": "A clerk records verified work and follows the assignment for referrals. In the paper example, the retail supervisor owns the disputed outcome. A point-of-sale record or note does not authorize changes beyond the clerk’s assigned work.",
+        "roleB": "Managing a local operation can include setting schedules, responding to complaints and assigning follow-up. Approval for a personnel selection or a broader service-hour change is a different question from recording a local staffing decision. Check which authority the actual vacancy gives the manager.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "What gets you considered",
+        "roleA": "USPS labels relevant retail openings Sales and Services Associate or PSE Sales and Services Distribution Associate. Its exam list assigns both the Virtual Entry Assessment 477. USPS’s general employment requirements specify age 18 at appointment or age 16 with a high school diploma. The posting gives the duties and appointment conditions. The assessment is part of hiring and gives no operational authority.",
+        "roleB": "For career field vacancies covered by USPS nonbargaining procedures, the minimum consideration normally starts with local career nonbargaining employees. The posting can open more widely. The selecting official assesses evidence against the posted requirements, so time served at the window alone does not determine who can apply or who is selected.",
+        "defaultVisible": false
+      },
+      {
+        "id": "terms",
+        "dimension": "What to verify before accepting",
+        "roleA": "Read whether the clerk job is career or Postal Support Employee (PSE), and identify the schedule, grade or hourly table and expected work hours. A regular appointment and a PSE job can carry different terms. Ask which work and training you would take on in the first months.",
+        "roleB": "Compare the service area and hours, number of assignments and responsibility for the unit. A nonbargaining grade and written appointment terms govern pay. A limited relief assignment and a permanent appointment can have very different implications for what work you own and how you are paid.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A busy window leaves a service question and a staffing question",
+    "summary": "In a simulated retail unit, a customer leaves an inquiry unresolved during a rush. The counter clerk records what was requested. In the same period, the unit’s afternoon coverage sheet shows a proposed substitution without any approval. The manager needs evidence from both records.",
+    "triggerLabel": "At the next handoff: ",
+    "triggerBody": "The service note identifies the unresolved inquiry. The coverage sheet shows an approved morning assignment and a proposed afternoon change. The published service hours have not changed, and there is no measured wait time for the afternoon.",
+    "triggerCaveat": "The paper example supplies local decision roles. Actual USPS duties and approvals depend on the position and assignment.",
+    "rows": [
+      {
+        "stage": "Refer the customer record",
+        "roleLabel": "Retail clerk",
+        "tone": "roleA",
+        "verifiedFacts": "The clerk knows what the person asked and which service information was already provided.",
+        "openGaps": "There is no verified final resolution or further follow-up recorded.",
+        "actionAndApproval": "The clerk enters the open question. The designated retail supervisor decides the disposition, and the assigned clerk records the approved change before representing it as resolved."
+      },
+      {
+        "stage": "Review coverage",
+        "roleLabel": "Postmaster or unit manager",
+        "tone": "roleB",
+        "verifiedFacts": "The published hours and the proposed afternoon assignment appear in different records. Only the morning coverage is confirmed.",
+        "openGaps": "Who will cover the later block and what customers will experience are still open.",
+        "actionAndApproval": "The postmaster decides on the proposed staffing adjustment in this case. The scheduling clerk records the authorized assignment. Any change to public hours would need separate authority."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What a second shift should be able to confirm",
+    "recoveryAcceptanceCriteria": "The customer record identifies the actual disposition or names who owes it. The coverage roster shows which assignment was approved and when it was recorded. If no service measurement is available, the record still says so.",
+    "defenseLayerNote": "A completed transaction answers one customer’s question. A coverage decision tells staff how the unit plans to serve the next group. Each record has its own evidence and owner."
+  },
+  "payAndCerts": {
+    "title": "Compare the pay systems and the route to each appointment",
+    "summary": "The two U.S. wage distributions give context. A clerk appointment and a postmaster vacancy use separate hiring and compensation rules.",
+    "salaryHeading": "May 2025 U.S. annual employee wage percentiles",
+    "salaryBody": "The clerk 90th percentile is below the postmaster and mail superintendent 10th percentile. At the 10th, 25th, 50th, 75th and 90th percentiles, May 2025 OEWS annual U.S. figures were $42,600, $56,740, $62,130, $70,890 and $75,030 for Postal Service Clerks (43-5051). For Postmasters and Mail Superintendents (11-9131), they were $85,090, $90,650, $96,660, $102,960 and $111,740. Both are detailed nationwide employee rows in dollars per year from the same release. Their national medians differ by $34,530. These are distribution cutoffs for straight-time gross wages, excluding overtime premiums, shift differentials and employer benefit costs. They cannot price a matched appointment in one city.\n\nFor a covered regular clerk appointment, the bargaining schedule identifies pay by grade and step. The PSE table uses its own hourly rates. Premiums or paid training depend on appointment and agreement or policy. Nonbargaining positions under the Executive and Administrative Schedule use grade-based salary rules. A new EAS hire and a promotion from a bargaining position use different rules. USPS also specifies hourly Rate Schedule F for part-time postmasters in part-time or remotely managed offices. Check the position’s actual grade, pay system and hours before comparing the national figures with an opening.\n\nFor same-city, same-level offers or transfers, compare a written year of base pay and paid hours at the same employment status. Add only documented premium terms, place uncertain hours or increases in a second column and compare benefits separately. Estimate unreimbursed travel, relocation and any training you must pay for. Over five years, track documented step timing, any change in status and the month when a selection would take effect. This keeps reliable pay separate from overtime, forecast promotions and other changes that depend on a future decision.",
+    "certs": [
+      {
+        "name": "USPS retail entry and Virtual Entry Assessment 477",
+        "officialScope": "The USPS exam table lists 477 for Sales and Services Associate and PSE Sales and Services Distribution Associate. The official job announcement and hiring materials identify who may apply and any role-specific requirements.",
+        "workplaceBoundary": "The assessment applies to those vacancy titles. It is one stage in selection, and career status and assignment still come from the appointment. Training and local work authorization remain separate.",
+        "verificationTips": "Read the exact title, required assessment and employment status on the vacancy before drawing conclusions from an occupational label.",
+        "officialLinks": [
+          {
+            "label": "USPS exam list by job",
+            "href": "https://about.usps.com/careers/how-to-apply/exams.htm"
+          },
+          {
+            "label": "USPS career opportunity descriptions",
+            "href": "https://about.usps.com/careers/career-opportunities/"
+          }
+        ]
+      },
+      {
+        "name": "Eligibility and selection for a covered postmaster vacancy",
+        "officialScope": "USPS Handbook EL-312, effective April 2026, covers most postmaster appointments in its nonbargaining selection rules. For covered field positions, the minimum area of consideration is local career nonbargaining employees. A hiring official can expand it, including to eligible career bargaining employees. Under these rules, the selecting official initiates external recruitment only after exhausting the internal selection process.",
+        "workplaceBoundary": "The announcement specifies who can apply, the grade and the requirements. Certain postmaster relief employees and leave replacements may compete for internal career six-hour postmaster vacancies within their district if the pool was expanded to career bargaining employees. Temporary relief work is distinct from permanent selection.",
+        "verificationTips": "Read the area of consideration and position requirements together. The selecting official assesses relevant evidence, and covered selection is subject to higher-level approval before the selection is announced or the personnel action takes effect.",
+        "officialLinks": [
+          {
+            "label": "USPS handbook edition and scope",
+            "href": "https://about.usps.com/handbooks/el312/el312tlr.htm"
+          },
+          {
+            "label": "Nonbargaining positions covered by the rules",
+            "href": "https://about.usps.com/handbooks/el312/el312c7_018.htm"
+          },
+          {
+            "label": "USPS recruitment and selection procedures",
+            "href": "https://about.usps.com/handbooks/el312/el312c7_020.htm"
+          }
+        ]
+      },
+      {
+        "name": "Grade and appointment status",
+        "officialScope": "A management vacancy’s grade and pay schedule govern which salary rules apply. New EAS appointment and bargaining-to-nonbargaining promotion provisions are separate from the clerk’s bargaining grade and step.",
+        "workplaceBoundary": "Grade sets the applicable framework; service duties and temporary details still need their own confirmation. A clerk’s experience or acting title is not itself a promotion, a pay determination or a credential for a specific vacancy.",
+        "verificationTips": "Ask whether this is a permanent position or a temporary detail, and read the written pay system, grade and work hours. Keep eligibility, selection and pay approval separate.",
+        "officialLinks": [
+          {
+            "label": "USPS nonbargaining pay policy",
+            "href": "https://about.usps.com/manuals/elm/html/elmc4_001.htm"
+          },
+          {
+            "label": "USPS new EAS appointment rules",
+            "href": "https://about.usps.com/manuals/elm/html/elmc4_002.htm"
+          },
+          {
+            "label": "USPS nonbargaining promotion rules",
+            "href": "https://about.usps.com/manuals/elm/html/elmc4_003.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Pin down two parts of an offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Clerk status and hours",
+        "question": "Which table and step apply, which hours are scheduled, and what is paid during training?"
+      },
+      {
+        "label": "Manager assignment and grade",
+        "question": "Which grade and appointment rule apply to me, and what part of this role’s work and hours changes when I take it?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check the work separately from the working conditions",
+    "summary": "Use the first list to identify evidence you can show. Use the second to decide what you could sustain.",
+    "skillsHeading": "Work you can demonstrate",
+    "skillsOptions": [
+      {
+        "id": "receipt",
+        "label": "Explain a sale record clearly",
+        "summary": "Identify the completed transaction and keep an unresolved service note separate.",
+        "interviewQuestions": [
+          "Can you show how you kept customer records accurate when several requests arrived together?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "coverage",
+        "label": "Distinguish hours and coverage",
+        "summary": "Explain scheduled service, confirmed assignments and outcomes with separate evidence.",
+        "interviewQuestions": [
+          "Can you describe how you recognized a staffing gap without overstating what the schedule showed?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "handoff",
+        "label": "Give the next worker a clear owner",
+        "summary": "Write a short issue note with a confirmed fact, open question and follow-up owner.",
+        "interviewQuestions": [
+          "What record helped another worker finish a case you handed off?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you can sustain",
+    "conditionsOptions": [
+      {
+        "id": "public",
+        "label": "Customer contact and repeated counter work",
+        "summary": "Customer requests can accumulate while the record still requires individual care.",
+        "interviewQuestions": [
+          "How is a clerk’s time divided between customer-facing work and other assigned duties?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "pressure",
+        "label": "Staffing decisions with competing demands",
+        "summary": "A manager may be working on several complaints or coverage questions at once.",
+        "interviewQuestions": [
+          "What support does the manager have when assignments cannot be covered?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "time",
+        "label": "Hours around training or a status change",
+        "summary": "An advertised pay rate makes more sense when you know the likely paid hours and schedule.",
+        "interviewQuestions": [
+          "What are the standard and peak work hours for this vacancy?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What is the handoff that a new hire is most likely to get wrong, and where would they learn the correct one?",
+      "Which parts of the job can this position decide directly and who owns decisions outside that scope?"
+    ],
+    "crossTrackNote": "Keep the evidence you can demonstrate separate from the working conditions you can support financially or personally.",
+    "offlinePrintHint": "Write the questions you still need answered on your interview worksheet."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes: hand off two kinds of counter exceptions",
+    "summary": "Choose one track. Write a paper note from the simulated packet. Public audit references describe the original kinds of work. Everything needed is on the card.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Public record references: ",
+    "publicLinks": [
+      {
+        "label": "USPS OIG retail and customer service audit",
+        "href": "https://www.uspsoig.gov/sites/default/files/reports/2025-02/24-111-r25.pdf#page=5",
+        "note": "See the background on transaction and customer service duties."
+      },
+      {
+        "label": "USPS OIG retail unit accessibility audit",
+        "href": "https://www.uspsoig.gov/sites/default/files/reports/2025-09/25-030-r25.pdf#page=5",
+        "note": "See the distinction between published hours and actual retail access."
+      }
+    ],
+    "factSummaryHeading": "Paper case packet: ",
+    "factSummary": "Packet H6, revision 2, at 10:20 local. Four lines. T1 is a completed postage sale with a matched receipt. T2 is a non-revenue service note with the outcome blank. C1, the 10:00 coverage block, is confirmed. C2, the 11:00 block, has proposed coverage with no signoff. Published hours show the 11:00 block is scheduled for service.\n\nFor this case, T1 and C1 are complete. T2 and C2 are unresolved. The clerk can note T2 now; the retail supervisor approves its disposition and the authorized clerk records it. The postmaster approves C2 coverage and the scheduling clerk records the approved assignment. A scheduled opening or roster entry does not show customer wait time. No wait-time measurement is available.",
+    "taskA": {
+      "title": "A. Counter handoff",
+      "instruction": "Separate the completed sale from the unresolved service outcome. Describe what to record now and route the decision."
+    },
+    "taskB": {
+      "title": "B. Staffing handoff",
+      "instruction": "Separate confirmed coverage from the pending proposal. State who approves and who records it."
+    },
+    "rubricTitle": "Check your handoff",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Meet both shared checks and both checks for the track you chose.",
+    "rubricItems": [
+      "Both: Identify the packet, revision and time, and count open lines out of all record lines.",
+      "Both: Keep customer wait time unknown and do not use published hours as proof of approved coverage.",
+      "Track A: Distinguish the T1 matched sale from T2 and its missing outcome.",
+      "Track A: Give the retail supervisor’s approval role and the authorized clerk’s later entry.",
+      "Track B: Distinguish the confirmed C1 block from the proposed C2 assignment.",
+      "Track B: Name the postmaster as approver and scheduling clerk as recorder after approval."
+    ],
+    "sampleAnswerALabel": "Counter note sample: ",
+    "sampleAnswerA": "H6 revision 2 at 10:20 local shows two open record lines out of four. T1 is supported by a matching postage-sale receipt. I’ll flag T2 now as a non-revenue service with no documented outcome. The retail supervisor decides its disposition. The authorized clerk records that decision after it is approved, leaving the outcome open in the meantime. The published hours alone do not establish that C2 is staffed. This packet does not measure any customer’s wait.",
+    "sampleAnswerBLabel": "Staffing note sample: ",
+    "sampleAnswerB": "For H6 revision 2 at 10:20 local, two of four lines remain unresolved. C1 at 10:00 has confirmed coverage. The 11:00 C2 assignment is a proposal without signoff even though the block is within public hours. I’ll keep the coverage question open for the postmaster’s decision. The scheduling clerk enters the assignment after approval. A posted opening time cannot establish a customer’s wait, and we have no measurement here. The pending T2 service note stays with retail."
+  },
+  "tools": {
+    "title": "Pick one useful next step",
+    "summary": "Choose the tool that fits the question you still have.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Work interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Explore related occupations",
+        "description": "Review interest patterns across work activities.",
+        "purposeHint": "Use before committing to a particular job family.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Explore your preferred work style",
+        "description": "Compare how different work activities and conditions fit your preferences.",
+        "purposeHint": "Use when you like both roles but would work differently in each.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two roles",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Look at two other occupations if the job ad is for processing or supervision.",
+        "purposeHint": "Use when the duties in the posting point to a different role.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "tone": "neutral",
+        "title": "Keep your vacancy questions together",
+        "description": "Record the actual title, schedule, hiring requirements and what you need to confirm.",
+        "purposeHint": "Use when you have a specific vacancy in mind.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the full occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Postal Service Clerks",
+        "href": "/en/career/jobs/postal-service-clerks"
+      },
+      {
+        "label": "Postmasters and Mail Superintendents",
+        "href": "/en/career/jobs/postmasters-and-mail-superintendents"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What does a postmaster do that a postal clerk doesn’t?",
+      "answer": "A postmaster is responsible for coordinating people and service across an operation. A clerk handles assigned transactions, inquiries or distribution work and hands off questions outside that assignment. The exact job matters: the federal postmaster and mail superintendent category includes related supervisory titles, and USPS uses different selection processes for certain named supervisor vacancies."
+    },
+    {
+      "id": "promotion",
+      "question": "Can a postal clerk become a postmaster?",
+      "answer": "Yes, a clerk can build relevant experience, but they need a vacancy that includes them in its area of consideration. Identify the posted requirements and keep evidence of work you actually owned, such as training, resolving service issues or coordinating coverage. If the announcement limits the pool to career nonbargaining employees, experience at a bargaining clerk job alone does not put you in that pool."
+    },
+    {
+      "id": "entry",
+      "question": "Is there a single postal test for both jobs?",
+      "answer": "No. USPS lists the 477 assessment for the named retail clerk jobs. Covered postmaster selections evaluate the requirements in the announcement under nonbargaining rules. Read the eligibility and qualification fields for the vacancy itself, especially if you are applying from outside USPS or holding a temporary assignment."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare clerk pay with a postmaster offer?",
+      "answer": "Begin with the pay system and a real work period. A covered clerk appointment uses its grade, step or PSE rate plus any earned premiums. A postmaster vacancy may use an EAS range or a specified part-time schedule. Check whether the offered grade or future move reflects documented duties and qualifications. Seek a clerk position that lets you build the work you want, such as responsible counter handoffs, and a management role with defined staffing and service ownership. Compare equivalent locations and levels using written base pay, paid hours, premium eligibility and benefits. Keep a possible promotion or temporary assignment outside the guaranteed total."
+    },
+    {
+      "id": "automation",
+      "question": "What can postal software or AI help with in 2026?",
+      "answer": "A point-of-sale system can collect transaction entries, and service reports can summarize work or show a gap against a roster. A writing tool may draft a summary of verified material if its use is approved. People still confirm the individual outcome, distinguish scheduled hours from observed service, and own the staffing or complaint decision. A faster summary does not measure how much work either job will lose."
+    },
+    {
+      "id": "manager",
+      "question": "Does covering a manager’s work make someone a permanent postmaster?",
+      "answer": "A temporary assignment provides experience within its own terms. For a covered permanent appointment, start with the announcement’s area of consideration and requirements, then follow the selection process. USPS describes a limited route for certain relief employees and certain internal career six-hour vacancies, not blanket eligibility for anyone who has filled in."
+    },
+    {
+      "id": "fit",
+      "question": "Which position has more face-to-face customer contact?",
+      "answer": "A retail window clerk has direct customer contact as part of that assignment. A postmaster or unit manager can handle complaints and work with the public while also owning schedules, staff and operations. Some clerk work is away from the counter, and facility size affects a manager’s mix of work. Ask for a description of an ordinary shift and a busy one."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Clerk and postmaster duties",
+      "links": [
+        {
+          "label": "O*NET Postal Service Clerks",
+          "href": "https://www.onetonline.org/link/summary/43-5051.00"
+        },
+        {
+          "label": "O*NET Postmasters and Mail Superintendents",
+          "href": "https://www.onetonline.org/link/summary/11-9131.00"
+        },
+        {
+          "label": "BLS Postal Service Workers outlook",
+          "href": "https://www.bls.gov/ooh/office-and-administrative-support/postal-service-workers.htm"
+        },
+        {
+          "label": "USPS career opportunities",
+          "href": "https://about.usps.com/careers/career-opportunities/"
+        }
+      ]
+    },
+    {
+      "id": "hiring",
+      "title": "USPS vacancy and assessment rules",
+      "links": [
+        {
+          "label": "USPS employment and application process",
+          "href": "https://about.usps.com/careers/how-to-apply/welcome.htm"
+        },
+        {
+          "label": "USPS exams by vacancy title",
+          "href": "https://about.usps.com/careers/how-to-apply/exams.htm"
+        },
+        {
+          "label": "April 2026 employment handbook transmittal",
+          "href": "https://about.usps.com/handbooks/el312/el312tlr.htm"
+        },
+        {
+          "label": "Employment handbook covered positions",
+          "href": "https://about.usps.com/handbooks/el312/el312c7_018.htm"
+        },
+        {
+          "label": "Employment handbook recruiting, assessment and approval",
+          "href": "https://about.usps.com/handbooks/el312/el312c7_020.htm"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "May 2025 wages and appointment pay rules",
+      "links": [
+        {
+          "label": "Postal clerks national wage table",
+          "href": "https://www.onetonline.org/link/localwages/43-5051.00"
+        },
+        {
+          "label": "Postmasters and superintendents national wage table",
+          "href": "https://www.onetonline.org/link/localwages/11-9131.00"
+        },
+        {
+          "label": "BLS national wage survey methods",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "APWU regular employee schedules",
+          "href": "https://apwu.org/pay-scales/regular-employee-pay-scales/"
+        },
+        {
+          "label": "APWU Postal Support Employee rates",
+          "href": "https://apwu.org/pay-scales/postal-support-employees/"
+        },
+        {
+          "label": "USPS nonbargaining pay policy and part-time postmasters",
+          "href": "https://about.usps.com/manuals/elm/html/elmc4_001.htm"
+        },
+        {
+          "label": "USPS new appointment pay",
+          "href": "https://about.usps.com/manuals/elm/html/elmc4_002.htm"
+        },
+        {
+          "label": "USPS nonbargaining promotion pay",
+          "href": "https://about.usps.com/manuals/elm/html/elmc4_003.htm"
+        },
+        {
+          "label": "USPS overtime and premium pay policy",
+          "href": "https://about.usps.com/manuals/elm/html/elmc4_015.htm"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Public examples of service records and oversight",
+      "links": [
+        {
+          "label": "USPS OIG retail and customer service operations audit",
+          "href": "https://www.uspsoig.gov/sites/default/files/reports/2025-02/24-111-r25.pdf#page=5"
+        },
+        {
+          "label": "USPS OIG retail unit accessibility audit",
+          "href": "https://www.uspsoig.gov/sites/default/files/reports/2025-09/25-030-r25.pdf#page=5"
+        },
+        {
+          "label": "USPS OIG non-revenue transaction audit",
+          "href": "https://www.uspsoig.gov/sites/default/files/reports/2026-09/25-145-r26.pdf#page=5"
+        },
+        {
+          "label": "USPS OIG peak-season service metrics",
+          "href": "https://www.uspsoig.gov/sites/default/files/reports/2026-05/25-148-r26.pdf#page=16"
+        },
+        {
+          "label": "USPS public forms catalog",
+          "href": "https://about.usps.com/publications/pub223/223c3form.htm"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Make four work samples without using a real postal system",
+    "summary": "Choose the counter or office management track. Use made-up records and public references. Each week produces a different document you can explain at an interview.",
+    "tracks": [
+      {
+        "id": "counter",
+        "title": "Clerk and retail handoffs",
+        "badge": "Counter",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make a six-line transaction index based on the retail activities in the USPS OIG retail operations report. Include one sale, one service-only entry and one referral, each with an invented ID. Give every entry a state without using a real item or account."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write a short daily summary using the USPS public forms catalog to identify the Daily Financial Report. Practice distinguishing detail from daily totals, using only invented amounts. Mark the source of each total and keep the practice summary clearly separate from an official form."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Build a hiring comparison from the USPS careers and exam pages. Identify role, assessment and employment status for two simulated notices, including one with mixed retail and distribution. Mark which facts are still needed."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Compare two written work schedules on a budget sheet. Use the APWU regular and PSE pay table headings to separate appointment status, paid hours and premiums. Include one estimate and one documented assumption for each simulated offer."
+          }
+        ]
+      },
+      {
+        "id": "office",
+        "title": "Office coverage and service oversight",
+        "badge": "Management",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Create a coverage review from the USPS OIG accessibility report, separating posted opening hours, planned staff coverage and observed service. Use two short generated service windows with one uncertain entry and explain what would confirm it."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write a one-page performance review using the USPS OIG peak-season report as a reference for customer experience metrics. Invent a small table with an explicit date, denominator and one unknown. Point out a service measure that staffing alone cannot answer."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create an eligibility checklist on paper using the current USPS handbook section on nonbargaining selection. Give two synthetic vacancy announcements different applicant pools. Label the requirements and what must still be approved without rating real people or submitting applications."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Draw a salary decision tree informed by USPS new EAS appointment and promotion provisions. For two hypothetical cases, name the pay system, vacancy grade, dates and unknowns. Keep appointment approval and salary approval on separate lines."
+          }
+        ]
+      }
+    ]
+  }
+}

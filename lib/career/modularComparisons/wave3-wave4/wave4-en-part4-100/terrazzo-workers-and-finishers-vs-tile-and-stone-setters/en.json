@@ -1,0 +1,573 @@
+{
+  "pairId": "terrazzo-workers-and-finishers-vs-tile-and-stone-setters",
+  "locale": "en",
+  "title": "Terrazzo Workers and Finishers vs. Tile and Stone Setters: Finish the Floor Field or Set Individual Pieces?",
+  "shortTitle": "Terrazzo Workers and Finishers vs. Tile and Stone Setters",
+  "description": "Compare terrazzo floors with tile and stone layouts through U.S. wage data, entry routes and worksite handoffs.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A terrazzo crew may hand over a continuous lobby floor with aggregate chips, divider strips and an accepted finish reference. Its finishers may work with grinders and polishers. A tile or stone crew may hand over a room of individually placed porcelain or stone pieces, using layout tools to check the grid, joints and orientation. Choose terrazzo if you want the finish and appearance of a whole field to be the result. Choose tile and stone setting if you want to resolve the joints, pieces and edges that make up a finished wall or floor.",
+    "roleA": {
+      "badgeTitle": "Complete a continuous decorative field",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Terrazzo Mechanic, Terrazzo Finisher",
+      "keywords": "Aggregate chips, binder, divider strips, finish panel"
+    },
+    "roleB": {
+      "badgeTitle": "Turn the layout into a finished wall or floor",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Tile Installer, Tile and Marble Setter",
+      "keywords": "Porcelain tile, grout joint, layout grid, shade lot"
+    },
+    "interviewBoundaryTitle": "Ask what the crew hands over",
+    "interviewBoundaryQuestions": [
+      "Would I be assigned layout and placement, finish work, or both, and what establishes completion of a field?",
+      "Which surfaces and kinds of pieces make up the work, and who reviews a proposed lot or pattern change?"
+    ],
+    "riasecBoundaryNote": "The matching Holland letters reflect broad interests in the work. They do not grant an assignment or settle which work setting suits you."
+  },
+  "topology": {
+    "title": "Follow a whole area and an arrangement of pieces",
+    "summary": "Terrazzo documents often identify a field and its finish reference. Tile and stone records identify a set of units and their placement in a layout. The approved surface, material and final review can require separate evidence.",
+    "ariaLabel": "Three terrazzo field handoff stages and three tile and stone layout stages.",
+    "leftZoneTitle": "Terrazzo field",
+    "rightZoneTitle": "Tile or stone layout",
+    "centerZoneTitle": "Room and reference finish",
+    "upperBridge": {
+      "title": "Before work is reported",
+      "line1": "Identify the intended field or layout",
+      "line2": "Connect it to the correct reference"
+    },
+    "lowerBridge": {
+      "title": "At project review",
+      "line1": "Report the confirmed material or area",
+      "line2": "Separate the exception and approval"
+    },
+    "leftSteps": [
+      {
+        "title": "Read the area and design",
+        "detail": "Match the room and the field to its finish schedule. A project can use separate references for fields with different chips, divider patterns or colors."
+      },
+      {
+        "title": "Track the finish evidence",
+        "detail": "Connect the observed or submitted status to the intended area. The review record can distinguish the accepted finish panel from the evidence for the finished floor."
+      },
+      {
+        "title": "Report the field and the open issue",
+        "detail": "Identify the area and the finish revision when handing off the work. If an approval belongs only to one field, list any other field separately for the assigned finish reviewer."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Identify the units and layout",
+        "detail": "Use the drawing or schedule to connect each material to the intended room and grid. The lot, orientation and joint reference may affect what is appropriate for that space."
+      },
+      {
+        "title": "Keep the delivery and placement records distinct",
+        "detail": "Counts identify how many of the specified pieces are available. A separate record gives their layout and installed status. When an unexpected lot arrives, record it without adding it to the confirmed total."
+      },
+      {
+        "title": "Submit the layout status",
+        "detail": "Give the crew lead the piece or room scope and identify any unresolved difference. The project sets who approves a new lot or a revision and who records the result."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work product and demands of the shift",
+    "summary": "The opening five rows cover the result, tools, work conditions, exceptions and transferable skills. Expand for entry, authority and settings.",
+    "roleAColumn": "Terrazzo Workers and Finishers",
+    "roleBColumn": "Tile and Stone Setters",
+    "expandButtonLabel": "Show three more rows: entry, authority and settings",
+    "collapseButtonLabel": "Hide three rows: entry, authority and settings",
+    "rows": [
+      {
+        "id": "deliver",
+        "dimension": "What a reviewer sees at handoff",
+        "roleA": "The crew can deliver a completed terrazzo field with a defined edge, divider pattern and expected finish. The project may use a sample to establish color or surface appearance. The field and the approved reference need to correspond before the record is useful for review.",
+        "roleB": "The crew may deliver a wall or floor whose individual tiles or stone panels match the drawing and specified joints. Natural stone can add appearance checks, while one porcelain project may track shade lots. The record should show where the layout applies and which material the crew reports using.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Material and instrument categories",
+        "roleA": "Aggregate chips, binder and divider strips help form the field. Physical work can involve floor grinding and polishing equipment, and the handoff may refer to a finish panel and room drawing. A finish document supports comparison only within its stated area.",
+        "roleB": "Setters may work with ceramic or porcelain tile, dimension stone, mortar or grout. A tape, level and tile cutting tools are examples of workplace tools. The layout grid and piece tags connect material to location. Their records do not replace an assigned installation or finish inspection.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Conditions that can make the job a poor fit",
+        "roleA": "Terrazzo work can demand prolonged standing or kneeling and exposure to high noise around assigned machinery. Large spaces can close for construction or have restricted work hours. Ask how crew members divide placement and finishing and how often the same shift works around other trades.",
+        "roleB": "Tile and stone work can involve long periods of kneeling or bending and lifting material to the work area. Some jobs move quickly between rooms or properties. Ask about maximum handled load, job length, travel, and which kinds of walls or floors you would actually work on.",
+        "defaultVisible": true
+      },
+      {
+        "id": "uncertainty",
+        "dimension": "When the wrong reference appears",
+        "roleA": "A finish reference for the entry field may not cover an adjacent corridor. A record can identify the common visual design without claiming broader approval. The materials and conditions of a later room may call for a separate project decision.",
+        "roleB": "A carton of the right size can carry a shade lot outside the approved delivery. Report quantities by identified lot and keep unconfirmed stock separate. The decision to substitute or update the layout belongs to an assigned reviewer rather than whoever accepted the carton.",
+        "defaultVisible": true
+      },
+      {
+        "id": "transfer",
+        "dimension": "Useful experience from the other trade",
+        "roleA": "Tile setting can develop an eye for patterns, job plans and a precise finish. Terrazzo adds a continuous surface and assigned equipment work. Ask what the employer teaches under supervision and whether the vacancy involves laying out fields or finishing and cleanup.",
+        "roleB": "Terrazzo experience can help with comparing appearance references and reading areas from a plan. Setters also need skills in piece layout, individual alignment and joints. Check how the training role supports the product you want to set rather than assuming experience translates directly.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and first preparation",
+        "roleA": "BLS assigns high school completion or equivalent and apprenticeship as typical preparation for Terrazzo Workers and Finishers. One California Terrazzo Finisher apprenticeship lists 24 months and age 16 with no school credential prerequisite. Those terms belong to the named program.",
+        "roleB": "BLS lists no formal educational credential and long-term on-the-job training as typical for Tile and Stone Setters. A California Tile Setter apprenticeship lists 48 months, age 18 and high school completion or equivalent. Read the actual employer or apprenticeship conditions alongside the national assignment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "What a job title lets you decide",
+        "roleA": "A crew member can record finish status and report a reference that does not cover the assigned field. Project documents identify the person who can approve a larger scope or sign acceptance. An Oregon public works finisher classification has specific limits on setting materials in covered work.",
+        "roleB": "The worker can identify pieces and report issues in the layout. A project representative or another designated reviewer may own proposed substitutions and acceptance decisions. A contractor's authorized scope, individual qualifications and approval of a project's material are separate checks.",
+        "defaultVisible": false
+      },
+      {
+        "id": "settings",
+        "dimension": "Workplaces and scope differences",
+        "roleA": "A commercial renovation, civic project or another large interior can create terrazzo work. A specialty firm may split placement and finish assignments. Ask how much of the role concerns new fields, repairs or restoration and which crews take the finished floor to review.",
+        "roleB": "A tile employer may specialize in residential rooms, commercial large-format pieces or architectural stone facing. Some setting assignments include precast terrazzo units. Determine whether the job owns an arrangement of separate parts, a continuous surface or both under a broader contract.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Simulated handoff: An incomplete floor check and an outdated wall drawing delay review",
+    "summary": "Two crews prepare adjoining areas for a site review. The terrazzo team's finish sheet omits one boundary field. The wall crew has counted its pieces, but the record marks their positions against a superseded drawing.",
+    "triggerLabel": "Two reasons to leave work open: ",
+    "triggerBody": "The floor report confirms the center field's finish only. The wall packet gives a complete count and a layout that differs from the current revision at the doorway.",
+    "triggerCaveat": "This invented project description is separate from the exercise. No actual work or approval is involved.",
+    "rows": [
+      {
+        "stage": "Identify the area without a finish check",
+        "roleLabel": "Terrazzo worker or finisher",
+        "tone": "roleA",
+        "verifiedFacts": "The center field has a signed finish entry. The boundary field is listed without a finish entry.",
+        "openGaps": "The checked records do not support completion of the whole floor.",
+        "actionAndApproval": "The worker identifies the missing field. The designated finish reviewer approves the floor status when the required evidence is provided, and the project coordinator records that decision."
+      },
+      {
+        "stage": "Reconcile the wall plan revision",
+        "roleLabel": "Tile or stone setter",
+        "tone": "roleB",
+        "verifiedFacts": "The count is complete. The grid annotation uses the earlier doorway layout.",
+        "openGaps": "The current wall arrangement has no verified record at the doorway.",
+        "actionAndApproval": "The setter prepares a drawing discrepancy. The project layout reviewer decides any proposed change, and the drawing coordinator records an authorized revision."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Check both records before reporting completion",
+    "recoveryAcceptanceCriteria": "The terrazzo packet needs finish evidence for the remaining field and its review status. The tile packet needs a layout check tied to the current drawing, with any authorized revision logged. The current count remains useful as a separate record.",
+    "defenseLayerNote": "Counted pieces and the finish checks for an area answer different questions. Each needs evidence tied to the correct scope."
+  },
+  "payAndCerts": {
+    "title": "Compare the two exact U.S. wage distributions",
+    "summary": "The terrazzo median is higher in this release. A tile setter above the median can still be higher than another worker in the terrazzo distribution.",
+    "salaryHeading": "May 2025 U.S. hourly employee wages",
+    "salaryBody": "The tile and stone P90 of $41.40 is $4.78 above the terrazzo median of $36.62. The terrazzo median is $9.85 above the tile and stone median. In the May 2025 national OEWS, hourly P10/P25/P50/P75/P90 is $22.16/$26.36/$36.62/$55.18/$60.64 for Terrazzo Workers and Finishers (47-2053) and $17.86/$21.73/$26.77/$33.76/$41.40 for Tile and Stone Setters (47-2044). These are both exact occupational rows for the same national period, in USD per hour. OEWS measures covered gross straight-time employee wages, excluding overtime premiums, shift differentials, employer benefit costs and self-employment.\n\nAn employee may be paid hourly, under steps linked to an apprenticeship or under employer and applicable project terms. Covered public work may use rate classifications that depend on actual assigned duties and location. Travel to the next project, the source of your training, and whether coverage or night work brings pay can change total earnings. Business quotes for rooms or site projects include costs beyond an employee's wage.\n\nFor nearby offers at a similar level, compare guaranteed hours and likely paid weeks, then add only confirmed premiums and reimbursement. Factor in benefits, training expenses, tools and commuting separately. Estimate a first year and a fifth year using documented program steps and project schedules. Ask whether promotion changes the assigned work and separate its possible benefits from guaranteed starting terms.",
+    "certs": [
+      {
+        "name": "Terrazzo worker and finisher: check the project classification",
+        "officialScope": "A California program lists a Terrazzo Finisher apprenticeship. Oregon BOLI separately describes a public works finisher classification and specifies that this classification does not lay or set material or replace the listed setter, terrazzo worker and named craft classifications.",
+        "workplaceBoundary": "The Oregon scope is for applicable public work and is separate from any national job title, job training or individual approval rights. Covered employers also have construction safety duties.",
+        "verificationTips": "Confirm the actual project classification if applicable and ask whether the role is a placement, finishing or support assignment.",
+        "officialLinks": [
+          {
+            "label": "California Terrazzo Finisher program",
+            "href": "https://www.dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=2677"
+          },
+          {
+            "label": "Oregon public works definitions",
+            "href": "https://www.oregon.gov/boli/employers/pages/pwr-occupation-definitions.aspx"
+          },
+          {
+            "label": "OSHA construction silica scope",
+            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1153"
+          }
+        ]
+      },
+      {
+        "name": "Tile and stone setting: check the program and contractor scope",
+        "officialScope": "A California Tile Setter apprenticeship is a specific training route. The state separately defines its C-54 contractor classification for covered ceramic, mosaic and other listed tile and stone work.",
+        "workplaceBoundary": "The training program and contractor's legal scope have different purposes. Neither alone assigns authority to accept the installed layout or approve a material change.",
+        "verificationTips": "Look up the actual sponsor prerequisites and work scope. Ask which assignments are supervised and which decisions the project reserves for its reviewer.",
+        "officialLinks": [
+          {
+            "label": "California Tile Setter program",
+            "href": "https://dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=115"
+          },
+          {
+            "label": "California C-54 classification",
+            "href": "https://www.cslb.ca.gov/about_us/library/licensing_classifications/Licensing_Classifications_Detail.aspx?Class=C54"
+          },
+          {
+            "label": "BLS detailed education and training",
+            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Check which section and records you would own",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Terrazzo crew",
+        "question": "Who checks the field against the approved finish and tells me when an area needs a separate review?"
+      },
+      {
+        "label": "Tile or stone crew",
+        "question": "How will I learn to use the layout and lot records, and who approves any replacement material?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Simulated paper review: Check a finish area or a tile order in five minutes",
+    "summary": "Choose a field approval note or a tile order note. Work with the simulated records below for the 1 p.m. handoff. The two public specifications show how finish and tile samples are documented. The exercise provides its own counts, decisions and approval roles.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Optional public sample specifications: ",
+    "publicLinks": [
+      {
+        "label": "UFGS terrazzo finish submittals, page 6",
+        "href": "https://nibs-s3-wbdg3-production.s3.us-east-1.amazonaws.com/FFC/DOD/UFGS/UFGS%2009%2066%2013.pdf#page=6"
+      },
+      {
+        "label": "UFGS tile samples, page 12",
+        "href": "https://nibs-s3-wbdg3-production.s3.us-east-1.amazonaws.com/FFC/DOD/UFGS/UFGS%2009%2030%2010.pdf#page=12"
+      }
+    ],
+    "factSummaryHeading": "Simulated finish and delivery records: ",
+    "factSummary": "A. Finish register TF-14 covers three fields. The approval for panel P8 names the entry field only. The elevator field cites P8 with a request to add that field, forwarded but undecided. The stair field names its own panel P9, with a dated approval for the stair field. Only the finish reviewer can authorize an extension of P8. The project coordinator records the final decision. No extension is approved.\n\nB. Tile delivery TD-31 requests 32 matching tiles in approved lot L4 for one wall. The tally shows 12 tiles from one L4 carton and 14 from another L4 carton. A third carton contains six tiles from lot L6. The counts are verified and include no duplicates. No authorization to use L6 is recorded. The project material reviewer approves any substitution, and the materials clerk records the decision.",
+    "taskA": {
+      "title": "State which finish approvals apply",
+      "instruction": "List which fields have approvals for their own scope and which field remains pending. Identify the authority for an extension and who records it."
+    },
+    "taskB": {
+      "title": "Give the matching quantity",
+      "instruction": "Calculate the number of confirmed L4 tiles out of 32 and the shortage from that lot. State the status of L6 and identify the approver and recorder."
+    },
+    "rubricTitle": "Review the handoff",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Meet both shared checks and both checks for your chosen track. Leave each unapproved action in its recorded status.",
+    "rubricItems": [
+      "Both: Include the record ID and 1 p.m. snapshot.",
+      "Both: State the decision's current status, approval owner and recorder.",
+      "Track A: Name the fields with applicable approvals and their respective panels.",
+      "Track A: Preserve the requested extension as pending instead of expanding existing scope.",
+      "Track B: State the confirmed count out of 32 and the shortage, in tiles.",
+      "Track B: Keep the other lot out of the matching total and report its approval status."
+    ],
+    "sampleAnswerALabel": "Finish register note: ",
+    "sampleAnswerA": "At 1 p.m., TF-14 shows two of three fields with approvals that apply. Entry is covered by P8 and the stair field by P9. The elevator field has a pending request to extend P8. The forwarding record does not expand the existing approval. I would keep the elevator in the open group. Approval for the extension belongs to the finish reviewer, with the project coordinator responsible for entering the result after the review.",
+    "sampleAnswerBLabel": "Tile order note: ",
+    "sampleAnswerB": "At 1 p.m., TD-31 confirms 26 of 32 required tiles in L4, from the 12 and 14 counted together. That leaves the approved lot six tiles short. The six L6 tiles are accounted for separately and have no substitution approval. I would leave them outside the confirmed amount and flag the pending decision. The project material reviewer decides whether that lot may be used. The materials clerk records the authorized result."
+  },
+  "thirtyDayPlugin": {
+    "title": "Build four weeks of finish or layout records on paper",
+    "badge": "Portfolio",
+    "summary": "Use public references for professional vocabulary and invent the details of one track. The work develops document judgment and has no site, equipment or installation component.",
+    "tracks": [
+      {
+        "id": "terrazzo",
+        "title": "Terrazzo finish review",
+        "badge": "Finish records",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Field and divider index. Read the federal terrazzo reference. Make a paper list of four hypothetical fields, their finish labels and which drawing page would identify each area."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Finish panel register. Give each paper field a sample identifier and status. Add one approval that covers exactly one location and a request that affects another location."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Area completion grid. Create checked and open area totals for three invented fields. Attach each amount to a date and one record, so someone can reconcile the square feet."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Scope disposition note. Summarize a pending finish question and list which records stay valid. Name a reviewer and recorder for the example, and distinguish a sample approval from completed-floor acceptance."
+          }
+        ]
+      },
+      {
+        "id": "tile",
+        "title": "Tile and stone layout review",
+        "badge": "Piece records",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Layout schedule index. Use the federal tiling reference and O*NET to list which records follow the material and which follow the room. Sketch a paper-only table of grid IDs."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Tile-lot tally. Invent three receipt quantities for two lots. Sum the units matching an approved lot and leave out an identified alternate rather than treating it as an exact match."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Panel or tile location map. Label six paper positions with piece and orientation identifiers. Mark one piece label inconsistent with the schedule without proposing a construction instruction."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Delivery review memo. Write a scoped request about the alternate lot, and add where a decision would be recorded. Invite a reader to trace the quantity and the decision owner back to your example documents."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check the product and physical work before looking at offers",
+    "summary": "Pick a skill you can demonstrate on paper and a practical condition to verify in the workplace.",
+    "skillsHeading": "Records you can learn to read",
+    "skillsOptions": [
+      {
+        "id": "panel",
+        "label": "Trace a finish panel to its field",
+        "summary": "Show which approval applies and which area needs another decision.",
+        "interviewQuestions": [
+          "What does a first-year worker record about an assigned field?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "lot",
+        "label": "Keep a piece count tied to the approved lot",
+        "summary": "Give an accurate quantity and explain why another carton is outside it.",
+        "interviewQuestions": [
+          "Who owns the review when a delivery looks similar but differs on paper?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "scope",
+        "label": "Record where a decision stops",
+        "summary": "Keep the current scope and proposed change separate.",
+        "interviewQuestions": [
+          "How does the crew record an exception that is still open?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions to confirm",
+    "conditionsOptions": [
+      {
+        "id": "floor",
+        "label": "Work in large shared floor areas",
+        "summary": "Check shift access, equipment assignments and training.",
+        "interviewQuestions": [
+          "How does the role divide field placement and finishing duties?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "units",
+        "label": "Work with changing piece sizes and room layouts",
+        "summary": "Check load demands, job variety and repetitive tasks.",
+        "interviewQuestions": [
+          "What is the most common material and area assignment?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "progress",
+        "label": "Find a supervised path into core duties",
+        "summary": "Compare the time available for training and which work a supervisor will review.",
+        "interviewQuestions": [
+          "What does a trainee typically handle by the end of year one?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which scope will I start with?",
+      "How will my work and training be reviewed?"
+    ],
+    "crossTrackNote": "Compare the surface or assembly you want to deliver, the trade assignment and the physical environment as separate choices.",
+    "offlinePrintHint": "Bring one short handoff record and one question about paid preparation."
+  },
+  "tools": {
+    "title": "Continue exploring work and setting",
+    "summary": "Use a resource that answers your next question about work interests, pace, other trades or interview preparation.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "title": "Explore practical and visual work",
+        "description": "Consider which tasks attract you in the first place.",
+        "purposeHint": "Use to choose options for further exploration.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "tone": "neutral"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "title": "Compare working settings and style",
+        "description": "Explore preferred activities, settings and workplace style.",
+        "purposeHint": "Use when both trades have appealing products.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "tone": "accent"
+      },
+      {
+        "id": "compare",
+        "badge": "Two occupations",
+        "meta": "Career comparison",
+        "title": "Look at another construction comparison",
+        "description": "Check the work and entry of another pair of exact roles.",
+        "purposeHint": "Use once you can name another plausible role.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "tone": "neutral"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "title": "Save questions about scope and assignments",
+        "description": "Keep your role, training and schedule questions in one place.",
+        "purposeHint": "Use before meeting a contractor or sponsor.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet",
+        "tone": "neutral"
+      }
+    ],
+    "profileLinksLabel": "Read each occupation profile",
+    "profileLinks": [
+      {
+        "label": "Terrazzo Workers and Finishers",
+        "href": "/en/career/jobs/terrazzo-workers-and-finishers"
+      },
+      {
+        "label": "Tile and Stone Setters",
+        "href": "/en/career/jobs/tile-and-stone-setters"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "scope",
+      "question": "Can a tile setter work with terrazzo?",
+      "answer": "Some setter assignments cover precast terrazzo units, as well as other tile and stone. Continuous terrazzo work can involve field placement and finishing. Ask which product and duties the employer assigns and check applicable project classifications separately."
+    },
+    {
+      "id": "salary",
+      "question": "Which flooring offer is better financially?",
+      "answer": "Compare the hourly base, verified premiums and paid training hours. The rate can change with apprentice step, crew duties or a project classification. A repetitive material-handling or cleanup post may offer limited access to the work that qualifies you for an advanced assignment. For the same city and a similar level, compare paid weeks, guaranteed hours, tools, travel and benefits."
+    },
+    {
+      "id": "entry",
+      "question": "Do both trades require the same apprenticeship?",
+      "answer": "No. BLS assigns typical apprenticeship preparation to terrazzo and long-term on-the-job training to tile and stone setting. Named programs can exist for both trades and have different requirements. Check the program, employer and actual work rather than relying on a shared building-material label."
+    },
+    {
+      "id": "authority",
+      "question": "Does the same public works heading mean I can do all the listed work?",
+      "answer": "The Oregon definitions apply to covered work and distinguish types of assignments. A finisher classification has its own limits. The actual assigned duties and applicable project rules determine where it fits. Ask whether the offered duties are covered and which role signs for the work."
+    },
+    {
+      "id": "acceptance",
+      "question": "Does an approved finish sample settle all the installation checks?",
+      "answer": "A sample establishes a reference for a named scope. Completed work still needs its own review, such as area and appearance for a floor field or material identity, pattern and joints for a tile surface. Keep the sample and installed work records separate."
+    },
+    {
+      "id": "automation",
+      "question": "What can digital tools handle in 2026?",
+      "answer": "A takeoff tool can calculate drawn areas and count symbols in a suitable PDF. A register can flag unmatched finish or lot labels. Those features do not establish the actual material, installed condition or reviewer approval. The use of such tools depends on the project and employer."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work-training",
+      "title": "Occupation and preparation",
+      "links": [
+        {
+          "label": "O*NET terrazzo workers and finishers",
+          "href": "https://www.onetonline.org/link/details/47-2053.00"
+        },
+        {
+          "label": "O*NET tile and stone setters",
+          "href": "https://www.onetonline.org/link/details/47-2044.00"
+        },
+        {
+          "label": "BLS detailed entry preparation",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        },
+        {
+          "label": "BLS flooring and tile work",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/tile-and-marble-setters.htm"
+        },
+        {
+          "label": "California terrazzo apprenticeship",
+          "href": "https://www.dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=2677"
+        },
+        {
+          "label": "California tile apprenticeship",
+          "href": "https://dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=115"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "National employee wage distributions",
+      "links": [
+        {
+          "label": "Terrazzo wage row",
+          "href": "https://www.onetonline.org/link/localwages/47-2053.00"
+        },
+        {
+          "label": "Tile and stone wage row",
+          "href": "https://www.onetonline.org/link/localwages/47-2044.00"
+        },
+        {
+          "label": "May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "project",
+      "title": "Work scope, safety and project records",
+      "links": [
+        {
+          "label": "Oregon BOLI public works definitions",
+          "href": "https://www.oregon.gov/boli/employers/pages/pwr-occupation-definitions.aspx"
+        },
+        {
+          "label": "California C-54 contractor classification",
+          "href": "https://www.cslb.ca.gov/about_us/library/licensing_classifications/Licensing_Classifications_Detail.aspx?Class=C54"
+        },
+        {
+          "label": "OSHA construction silica standard",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1153"
+        },
+        {
+          "label": "Federal terrazzo project specification",
+          "href": "https://nibs-s3-wbdg3-production.s3.us-east-1.amazonaws.com/FFC/DOD/UFGS/UFGS%2009%2066%2013.pdf#page=6"
+        },
+        {
+          "label": "Federal tiling project specification",
+          "href": "https://nibs-s3-wbdg3-production.s3.us-east-1.amazonaws.com/FFC/DOD/UFGS/UFGS%2009%2030%2010.pdf#page=12"
+        },
+        {
+          "label": "Bluebeam takeoff capabilities",
+          "href": "https://support.bluebeam.com/user-manual/menus/tools/takeoffs-measurements.html"
+        }
+      ]
+    }
+  ]
+}

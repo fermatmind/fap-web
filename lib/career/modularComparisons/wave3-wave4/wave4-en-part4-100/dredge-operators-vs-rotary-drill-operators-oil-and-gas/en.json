@@ -1,0 +1,575 @@
+{
+  "pairId": "dredge-operators-vs-rotary-drill-operators-oil-and-gas",
+  "locale": "en",
+  "title": "Dredge Operator vs. Rotary Drill Operator: Which Kind of Depth Do You Want to Track?",
+  "shortTitle": "Dredge Operator vs. Rotary Drill Operator",
+  "description": "Compare U.S. dredge operators and oil and gas rotary drill operators by equipment, work setting, pay and qualifications. See how each hands off a depth record.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "One crew finishes a shift clearing sediment from a navigation channel. Another records progress on an oil and gas well. Both hand the next shift a depth, but the numbers refer to different work. Choose dredging if you want work organized around a waterway, a dredge plant and a surveyable reach. Choose rotary drilling if you want work organized around a rig crew, a well and a tour sheet. Dredge operators remove material in waterways. Oil and gas rotary drill operators work with drills for wells or exploration in the occupation definition. This comparison pairs U.S. channel work with a land-rig example so the responsibilities stay clear.",
+    "roleA": {
+      "badgeTitle": "Dredge Operator",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Dredge operator and dredger are reported occupational titles. A hopper-dredge watch job can carry a marine officer title with a separate navigation role.",
+      "keywords": "Dredge plant, sediment, channel, hydrographic survey, shift record"
+    },
+    "roleB": {
+      "badgeTitle": "Rotary Drill Operator",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Reported titles include driller, rotary driller, oil well driller and relief driller. Read the full duty list when a posting uses the shorter title.",
+      "keywords": "Rig crew, well depth, driller's console, electronic drilling recorder, tour sheet"
+    },
+    "interviewBoundaryTitle": "Ask where the operator's job ends",
+    "interviewBoundaryQuestions": [
+      "On this dredge plant, which record would be mine to turn in, and who decides whether a reach is accepted?",
+      "On this rig, what does the assigned driller hand over at tour change, and who approves a change to the well program?"
+    ],
+    "riasecBoundaryNote": "The same Holland label can describe different workplaces. It summarizes interests and cannot establish field readiness, a credential or permission to perform the job."
+  },
+  "topology": {
+    "title": "From worksite to shift record",
+    "summary": "Both teams need observations the next shift can trace. A vertical datum makes a waterway measurement meaningful. A well-section identifier and depth reference tell a rig team what its own report describes. Good handoffs preserve those references along with time and units.",
+    "ariaLabel": "Dredge and rotary drill shift records and the checks that distinguish them",
+    "leftZoneTitle": "Channel and dredge plant",
+    "leftSteps": [
+      {
+        "title": "Identify the work area",
+        "detail": "The assigned reach gives the dredge crew and the survey team a common location to refer to. Confirming that a report describes that reach is different from proving it meets a project requirement."
+      },
+      {
+        "title": "Describe the shift",
+        "detail": "The crew's daily record ties its work to a plant and a location. An Army Corps sidecasting dredge form illustrates how day, location, depth and activity belong together. Exact records vary with the contract and plant."
+      },
+      {
+        "title": "Keep the survey role visible",
+        "detail": "A hydrographic survey can supply independent information about the channel. In Army Corps navigation work, after-dredge survey and review support the acceptance process. An operator's log remains a record of that shift."
+      }
+    ],
+    "centerZoneTitle": "Depth has a reference",
+    "upperBridge": {
+      "title": "Waterway measurement",
+      "line1": "Keep the reach, observation time and vertical datum together.",
+      "line2": "The project survey is a different evidence stream from the plant log."
+    },
+    "lowerBridge": {
+      "title": "Well measurement",
+      "line1": "Keep the well, section, observation time and depth reference together.",
+      "line2": "A depth copied without its source needs clarification before it can be used in a handoff."
+    },
+    "rightZoneTitle": "Well and rig crew",
+    "rightSteps": [
+      {
+        "title": "Start with the assigned work",
+        "detail": "The well program and assigned duties frame what the driller and crew do. On a land rig, the driller can be responsible for the console and crew activities within that plan, with a rig manager overseeing broader operations."
+      },
+      {
+        "title": "Carry source evidence into the tour sheet",
+        "detail": "An electronic drilling recorder (EDR) can give the team time-stamped data. The tour sheet summarizes the work for the next crew. The driller's account also needs any exceptions and reports provided by specialists."
+      },
+      {
+        "title": "Keep the open item with an owner",
+        "detail": "An unconfirmed report can remain visible across shifts. An assigned person verifies the source or refers it to the correct authority. Changing a report field or owning the rig console does not, by itself, authorize a change to the well program."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the two work settings",
+    "summary": "The visible rows cover output, equipment, accountability and handoff. Expand the remaining three for employer setting, entry and physical demands.",
+    "roleAColumn": "Dredge Operator",
+    "roleBColumn": "Rotary Drill Operator",
+    "expandButtonLabel": "Show 3 more rows: employers, entry, and work conditions",
+    "collapseButtonLabel": "Hide employers, entry, and work conditions",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "What you leave at shift change",
+        "defaultVisible": true,
+        "roleA": "A dredge shift report records where the plant worked, what activity it logged and which observations still need checking. The next crew needs a reach and time, enough information to identify the plant, and a clear separation between what the plant saw and what a survey established.",
+        "roleB": "A drilling tour sheet connects the job in progress, the active well section and the crew's reported observations. It helps the next crew know which records are current and who has the details. A well plan and a shift summary answer different questions."
+      },
+      {
+        "id": "tools",
+        "dimension": "Equipment and records",
+        "defaultVisible": true,
+        "roleA": "A hopper dredge is one kind of plant. Other plant designs have different work arrangements. A vessel or plant record can include location and depth alongside observations or output. Dredging Quality Management (DQM) adds instrumented project data on covered work. Scope and evidence needs vary with plant and contract.",
+        "roleB": "The driller's console and an electronic drilling recorder can help the crew share a view of current and past information. The tour sheet carries the contextual record across shifts. A timestamped depth in a display is meaningful only when the record still identifies the well and measurement reference."
+      },
+      {
+        "id": "authority",
+        "dimension": "Who holds decision authority",
+        "defaultVisible": true,
+        "roleA": "Plant operation, vessel navigation and project acceptance can each belong to different assignments. A USACE hopper-dredge officer posting combines control watch and navigation. The after-dredge survey in USACE navigation work serves project review. That division is why a control-room assignment alone cannot establish who accepts the result.",
+        "roleB": "The driller's responsibility inside the assigned program includes coordinating an active crew. A specified rig manager or other designated authority may own a broader decision. A state drilling permit is about the operator's project. It cannot tell you which person the employer has authorized to run the console."
+      },
+      {
+        "id": "handoff",
+        "dimension": "What breaks the handoff",
+        "defaultVisible": true,
+        "roleA": "A depth number separated from a named reach or vertical datum can look official and still be impossible to interpret as part of the channel record. The useful question is whether the source can be matched and whether the intended purpose is a work log, a survey observation or a reviewed acceptance finding.",
+        "roleB": "A tour sheet can mix automatic events and notes from people. If an item lacks the well or depth reference, distinguish what the export shows from what the crew can assert. A concise exception with a responsible reviewer is more valuable than filling a missing field by assumption."
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and project timing",
+        "defaultVisible": false,
+        "roleA": "Look at marine construction contractors, dredging firms and public navigation work such as the Army Corps. Maintenance projects, port work and dredged-material placement can create differing schedules. A Corps posting may mean vessel travel. A shore-based plant opening can have a different commute, crew and assignment.",
+        "roleB": "Drilling contractors are a direct path into the land-rig crew in this example. Ask where assignments follow rigs and how employees are scheduled between jobs. Look separately at exploration, development and employers that service other phases of well work, because the Rotary Drill Operator occupation here is defined by oil and gas drilling work."
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry evidence and training cost",
+        "defaultVisible": false,
+        "roleA": "Start with the plant type and the work assignment. A position as a licensed vessel officer is a different entry decision from a plant or crew job where the employer provides training. Confirm which service counts toward any credential and whether training time will be paid.",
+        "roleB": "Start with adjacent crew experience and an employer that can explain what readiness for the driller's assignment looks like. BLS describes on-the-job learning across oil and gas workers. A drilling employer may have a progression through rig roles. A course certificate shows training; it does not replace a supervised readiness decision."
+      },
+      {
+        "id": "conditions",
+        "dimension": "The demands you might say no to",
+        "defaultVisible": false,
+        "roleA": "An onboard assignment can involve time away, weather and noise. A hopper-dredge posting also describes slippery decks, prolonged standing and climbing. Check whether meals and lodging are provided, when crew relief happens and how often a job travels, rather than assuming every dredge shifts like a seagoing vessel.",
+        "roleB": "A land rig can mean weather, noise, a remote site and a demanding schedule. Interview about transport, reliable days off, the time spent coordinating crew and expectations during idle periods. The work may appeal to someone who wants close crew coordination but feels costly to someone who needs predictable nights at home."
+      }
+    ],
+    "hybridRoleNote": {
+      "prefix": "Some marine assignments combine plant work and navigation. The ",
+      "linkLabel": "USACE hopper-dredge officer example",
+      "href": "https://www.usajobs.gov/job/890163500",
+      "suffix": " required particular maritime credentials. Its job description is evidence of that combination, separate from the entry requirements for other dredge operator postings."
+    }
+  },
+  "incident": {
+    "title": "Three depth entries need a traceable reference",
+    "summary": "Two separate practice logs come up at shift change. One waterway entry lacks its vertical datum, and two well entries lack their depth reference. The exercise is to flag each incomplete entry for the next shift.",
+    "triggerLabel": "Documentation open item: ",
+    "triggerBody": "Both reports use feet. The reference field is blank on one line in the waterway log and on two lines in the rig export. Other lines already have a named reference. Keep the three incomplete lines open so each can be reviewed on its own evidence.",
+    "triggerCaveat": "These are separate simulated workplaces. The approval roles below define the records exercise only. Channel acceptance and authorization to perform drilling work follow their own procedures.",
+    "rows": [
+      {
+        "stage": "Identify the reach record",
+        "roleLabel": "Dredge Operator",
+        "tone": "roleA",
+        "verifiedFacts": "The dredge log identifies a reach and its reporting period.",
+        "openGaps": "The reference for one reported depth is missing. The training packet provides no survey or acceptance finding.",
+        "actionAndApproval": "Escalate the record discrepancy to the project survey lead. In the scenario that lead approves a documentation correction and the designated dredge recorder enters it."
+      },
+      {
+        "stage": "Check the tour reference",
+        "roleLabel": "Rotary Drill Operator",
+        "tone": "roleB",
+        "verifiedFacts": "The rig export identifies a well section and includes a dated series of entries.",
+        "openGaps": "Two written depths have no named well reference. The packet does not establish a physical change in the well.",
+        "actionAndApproval": "Notify the rig manager of the missing reference. In the scenario the rig manager approves the record correction, which the assigned tour recorder enters."
+      },
+      {
+        "stage": "Leave the open item visible",
+        "roleLabel": "Dredge Operator",
+        "tone": "roleA",
+        "verifiedFacts": "The two records can be read independently when their fields stay attached to the proper sources.",
+        "openGaps": "The incoming shift still needs a traceable reference or approved disposition for each incomplete line.",
+        "actionAndApproval": "Each recorder records only the relevant approved correction. No reader should interpret a closed documentation issue as field acceptance or new permission."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A record can close when its reference is traceable",
+    "recoveryAcceptanceCriteria": "Close each line separately once the right identifier, observation time, units and reference are supported by its source and the correction is approved. The designated recorder attaches that approved correction to the line and passes the entry to the next shift.",
+    "defenseLayerNote": "Working records support continuity. Survey evidence and well programs have separate owners and uses. Treat a missing reference as a reason to explain what the log can establish."
+  },
+  "payAndCerts": {
+    "title": "Pay, rotations and how you qualify",
+    "summary": "These occupations have separate national pay distributions. Read them beside the actual job's roster and entry costs before deciding which move works.",
+    "salaryHeading": "Five annual wage points for each role",
+    "salaryBody": "The rotary driller median is higher, yet the dredge operator's 90th percentile is above that median. In the May 2025 U.S. BLS OEWS wage tables displayed by O*NET, the national 10th, 25th, 50th, 75th and 90th percentiles are $41,080, $46,430, $49,640, $62,070 and $74,140 for dredge operators and $47,010, $53,810, $67,890, $81,360 and $101,860 for oil and gas rotary drill operators. The difference of $18,250 between medians describes the two detailed occupation rows in annual U.S. dollars during the same period. It does not price a vessel role, basin or promotion. Covered employee straight-time gross pay excludes overtime premiums, shift differentials and employer benefit costs.\n\nCompare hourly or salaried offers using actual scheduled time. A marine job may price a watch schedule or a rotating crew assignment. The hopper-dredge example has a stated rotating schedule and a pay grade. A drilling offer may pair a base wage with overtime, a written rotation and a travel policy. The offer establishes the wages and policies. Keep reimbursements apart from earnings and check whether time spent going to the site or waiting between assignments is paid.\n\nFor two openings in the same market and at a comparable level, estimate the first year using paid hours or guaranteed salary, approved premiums and covered overtime as a separate scenario. Subtract the cost of required courses or medical checks you would pay, plus unreimbursed travel and lodging. For a marine credential path, check if employers offer paid qualifying service. For a rig path, check how long supervised duties are expected to last. Create a fifth-year example with explicit assumptions on rotation and pay grade rather than treating entry training as a guarantee of progression.",
+    "certs": [
+      {
+        "name": "Merchant Mariner Credential and vessel capacity",
+        "officialScope": "U.S. Coast Guard rules connect the required credential to the capacity in which a person serves when a credential is required. A hopper-dredge officer posting can name specific endorsements, medical requirements and maritime access credentials.",
+        "workplaceBoundary": "The officer example combines dredge control and navigation. Check the vessel and watch assignment before assuming the job needs that same credential. An access credential does not authorize someone to stand any watch.",
+        "verificationTips": "Ask for the capacity, vessel or tonnage scope if relevant, required endorsement and employer's treatment of qualifying service.",
+        "officialLinks": [
+          {
+            "label": "USCG credential scope rule",
+            "href": "https://www.ecfr.gov/current/title-46/section-15.401"
+          },
+          {
+            "label": "USACE hopper-dredge position",
+            "href": "https://www.usajobs.gov/job/890163500"
+          }
+        ]
+      },
+      {
+        "name": "Rig training such as WellSharp",
+        "officialScope": "IADC accredits well-control training. The WellSharp framework has defined training levels and approved providers.",
+        "workplaceBoundary": "The employer's accepted course and role assignment determine what is needed in the particular job. Completion documents training and does not itself give authority to run equipment.",
+        "verificationTips": "Ask which level a named posting requires and who pays for the course and renewal. Confirm the provider and candidate requirements before paying.",
+        "officialLinks": [
+          {
+            "label": "IADC program",
+            "href": "https://iadc.org/accreditation/wellsharp/"
+          },
+          {
+            "label": "IADC training level handbook",
+            "href": "https://iadc.org/wp-content/uploads/2023/12/WSP-01_Handbook-SecondEd_rev8.pdf#page=19"
+          }
+        ]
+      },
+      {
+        "name": "Project permits and contract acceptance",
+        "officialScope": "A California regional water board example covers dredging and material placement approvals for a project. The Texas Railroad Commission explains a drilling permit filed under an operator's responsibility.",
+        "workplaceBoundary": "Project approvals define what the organization may undertake, independently of what an employee is qualified or assigned to do. A work record, a permit and an acceptance finding are three separate items.",
+        "verificationTips": "For a particular job ask who owns the project's compliance documents, the operator's logs and the approvals that affect your scope.",
+        "officialLinks": [
+          {
+            "label": "San Francisco Bay dredging program",
+            "href": "https://water.waterboards.ca.gov/sanfranciscobay/water_issues/programs/dredging.html"
+          },
+          {
+            "label": "Texas project permit example",
+            "href": "https://www.rrc.texas.gov/about-us/faqs/oil-gas-faq/drilling-permit-application-faqs/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Pin down the economics of onboarding",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Paid training",
+        "question": "Which time toward the required endorsement or crew qualification is paid?"
+      },
+      {
+        "label": "Crew rotation",
+        "question": "How many paid days are guaranteed during this assignment and how is transport accounted for?"
+      },
+      {
+        "label": "Pay steps",
+        "question": "Which additional duties or documented experience qualify someone to apply for the next grade or assignment?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Try the skills. Then check the conditions.",
+    "summary": "Work out whether you like tracing measurements and writing a dependable record. Evaluate the setting separately. Interest in equipment alone cannot tell you if you want vessel travel or a specific rig rotation.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "references",
+        "label": "Keep the measurement reference",
+        "summary": "With practice records, mark a number that has units and one that has units plus its reference. Explain why the second record can answer a more specific question.",
+        "interviewQuestions": [
+          "Which reference fields do trainees have to recognize in the shift reports used here?"
+        ]
+      },
+      {
+        "id": "ownership",
+        "label": "Record which details have an owner",
+        "summary": "Write a two-line pass-down that distinguishes an observation, an open question and the person who can answer it.",
+        "interviewQuestions": [
+          "Which items would I record myself and which come from a survey, maintenance or technical role?"
+        ]
+      },
+      {
+        "id": "continuity",
+        "label": "Summarize a short reporting window",
+        "summary": "Use times and document revisions to explain what was originally seen and which note amended it. Practice saying what the later log did not establish.",
+        "interviewQuestions": [
+          "Can a supervisor show me a sanitized example of the handoff expected from a new crew member?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to confirm",
+    "conditionsOptions": [
+      {
+        "id": "terrain",
+        "label": "Decide where you prefer to work",
+        "summary": "Think through vessel access and moving platforms alongside a noisy pad or remote crew camp. Similar job titles can come with different physical movement and visibility demands.",
+        "interviewQuestions": [
+          "Where does the crew spend a normal shift, and what tools or support are provided for its physical tasks?"
+        ]
+      },
+      {
+        "id": "rest",
+        "label": "Compare real time away",
+        "summary": "Place two written rotation examples on a calendar along with commuting, required training and overnight stops. Leave gaps marked unknown.",
+        "interviewQuestions": [
+          "What parts of the rotation change with the project and how do people plan relief?"
+        ]
+      },
+      {
+        "id": "certainty",
+        "label": "Choose how much assignment change you want",
+        "summary": "A port maintenance program and a drilling contractor can schedule work differently. Work out which changes in location or paid hours you could absorb.",
+        "interviewQuestions": [
+          "What happens to my crew assignment and pay if this specific project pauses or closes?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which report or field assignment should I be able to handle on my own within this job's stated scope?"
+    ],
+    "crossTrackNote": "Good records and mechanical curiosity may make both careers interesting. How you experience time away, physical access and the escalation responsibilities can change your decision.",
+    "offlinePrintHint": "Keep the skill example and the schedule question on separate lines in your interview notes."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes reviewing a report with a missing depth reference",
+    "summary": "Choose a track. Use the practice records below to write a short handoff. The reference pages illustrate real report formats. No equipment or access is needed.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public formats: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "USACE sidecasting dredge report",
+        "href": "https://www.publications.usace.army.mil/Portals/76/Eng_Form_3735A_2025MAR%20-%20Final.pdf#page=1",
+        "note": "See the date, location and depth fields."
+      },
+      {
+        "label": "Pason reporting tools",
+        "href": "https://pason.com/products/downloads/",
+        "note": "Read the Reporter and Tour Sheet Exporter descriptions."
+      }
+    ],
+    "factSummaryHeading": "Paper inputs: ",
+    "factSummary": "Two separate logs use the 07:00–09:00 local window. Count a row only if it has a named depth reference. All values are feet.\n\nChannel log C6 rev. 2, reach East. Three rows: 07:15, 24, harbor datum; 08:05, 26, reference blank; 08:40, 25, harbor datum. Project survey lead approves an evidence-based correction. The designated dredge recorder enters it. No survey acceptance appears.\n\nWell log W9 rev. 1, section South. Three rows: 07:20, 780, reference blank; 08:10, 805, well reference W; 08:50, 813, reference blank. Rig manager approves an evidence-based correction. The assigned tour recorder enters it. No program change appears.",
+    "taskA": {
+      "title": "Track A · Channel handoff",
+      "instruction": "Write the incoming dredge crew a coverage fraction and one note listing the open row. Explain who approves and who enters an evidence-backed correction. State what the log cannot establish."
+    },
+    "taskB": {
+      "title": "Track B · Well handoff",
+      "instruction": "Write the incoming rig crew a coverage fraction and one note listing the open rows. Explain who approves and who enters an evidence-backed correction. State what the log cannot establish."
+    },
+    "rubricTitle": "Check your selected handoff",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Pass if both shared items and both items for your chosen track are present.",
+    "rubricItems": [
+      "Both: Identify the log, revision, time window and fraction out of three rows. Keep units on reported values.",
+      "Both: Separate approval from entry. Stay in the record's own depth reference and scope.",
+      "Track A: Name the time and value of the open channel row.",
+      "Track A: Leave channel acceptance unconfirmed.",
+      "Track B: Name the times and values of both open well rows.",
+      "Track B: Leave any drilling program change unconfirmed."
+    ],
+    "sampleAnswerALabel": "Dredge sample: ",
+    "sampleAnswerA": "Incoming dredge crew: channel log C6 revision 2, East reach, 07:00–09:00 local, has named references in two of three rows. The 26 feet at 08:05 cannot be attributed to the harbor datum from this packet. The project survey lead must approve any evidenced correction, and the designated dredge recorder is the person to enter the approved change. This remains a channel log exception. The packet leaves channel acceptance unknown.",
+    "sampleAnswerBLabel": "Rig sample: ",
+    "sampleAnswerB": "Incoming rig crew: South section log W9 revision 1 covers 07:00–09:00 local. One of three rows names a depth reference. The 780 feet at 07:20 and 813 feet at 08:50 lack one. Leave those entries open pending evidence. Approval for a documented correction belongs to the rig manager. Entry of that approved correction belongs to the assigned tour recorder. This packet does not establish a drilling program change."
+  },
+  "tools": {
+    "title": "Follow the question you still have",
+    "summary": "Choose one tool based on the decision you need to make next.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore tasks",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Look at the kinds of work activities you want to investigate, even when two careers share an interest label.",
+        "purposeHint": "Use it to widen your starting list.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Compare the settings and working patterns that could make a technical job a better match.",
+        "purposeHint": "Use it when travel, time away or crew coordination is the unresolved part.",
+        "ctaLabel": "Explore work preferences",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare again",
+        "meta": "Career compare",
+        "tone": "neutral",
+        "title": "Try a different occupation pair",
+        "description": "Set a dredging or rig-related option beside another job you are considering.",
+        "purposeHint": "Use it if you found a neighboring role with a more relevant daily assignment.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Take questions to a site visit",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Prepare an interview or shadow",
+        "description": "Record the role boundary, the actual rotation and any required credential on your shortlist.",
+        "purposeHint": "Use it when you have a posting or employer to ask about.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Go deeper on each occupation",
+    "profileLinks": [
+      {
+        "label": "Dredge operators",
+        "href": "/en/career/jobs/dredge-operators"
+      },
+      {
+        "label": "Rotary drill operators in oil and gas",
+        "href": "/en/career/jobs/rotary-drill-operators-oil-and-gas"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "How does dredging differ from rotary oil and gas drilling?",
+      "answer": "A dredge removes material from an area such as a navigation channel. An oil and gas rotary drill operator works with drilling equipment on a well or exploration assignment. The labels can both imply machinery and shift records. On a channel you need a reach and a vertical datum to interpret surveyed depth. On a well you need the well section and the measurement reference. Decide which work object you want to follow for a whole shift."
+    },
+    {
+      "id": "licenses",
+      "question": "Do both jobs require a license?",
+      "answer": "Check the capacity and assignment before paying for training. A specific vessel officer capacity can need an appropriate Merchant Mariner Credential and endorsements, and a marine job can also have a security or medical requirement. On the drilling side, ask which training and authorization the employer applies to its particular role. A WellSharp course documents training in a named program. A project drilling permit or dredging permit belongs to the project context."
+    },
+    {
+      "id": "transition",
+      "question": "Does dredge experience count toward a drilling job?",
+      "answer": "It can support your application if you show evidence of crew communication, mechanical work and dependable records. It does not automatically count as well-specific experience or a rig authorization. Apply the same caution in reverse. Passing along a drilling tour sheet is useful experience, and it does not demonstrate navigation watch duties. Ask a prospective employer to identify which prior duties transfer and what supervised work remains."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare a dredge or rig offer that involves time away?",
+      "answer": "Start with guaranteed earnings, then lay the roster over a year. If a dredge offer has a grade or room and board arrangement, look for the pay step and what the employer covers. If a rig offer is hourly, separate base pay, written premiums and covered overtime. Ask what documented work can qualify you for assignments with more responsibility, such as a vessel watch or a crew-leading tour. If your aim is field responsibility, look closely at openings that offer only copying entries or watching equipment without structured supervised work. Compare local offers at a stated level using guaranteed paid hours, expenses, benefits, time away and written overtime rules. Keep paid learning time visible."
+    },
+    {
+      "id": "automation",
+      "question": "What can the equipment and software track in 2026?",
+      "answer": "They can capture selected observations and help distribute reports. USACE Dredging Quality Management uses instrumented monitoring on covered work, and products such as Pason EDR display and record drilling data. A project team still needs to resolve uncertain or mismatched records. Survey acceptance and crew responsibility do not pass to a dashboard. These are documented tool capabilities, with no measured comparison here of jobs replaced, reporting accuracy or AI productivity."
+    },
+    {
+      "id": "record",
+      "question": "Is a dredge operator's depth log proof the channel is done?",
+      "answer": "Treat the operator's record as evidence of work performed, and use the project's survey and review process for acceptance. The Army Corps documents after-dredge surveys as a separate stage for its navigation work. A contractor record can support that process without settling the determination by itself. A report in feet can be internally useful once its reference is known, and can still have no role in establishing whether another reach meets the contract."
+    },
+    {
+      "id": "posting",
+      "question": "What job-posting details change the kind of week I am signing up for?",
+      "answer": "On a dredge, the plant, vessel duties and rotation can change where you sleep, who relieves you and what you need in order to work a watch. On a rig, ask about the crew assignment, how far you travel, paid hours and whether the job includes an oncoming shift handoff. A broad title can describe an experienced operating assignment or a supporting job with time spent getting qualified. Read the duties before assuming the schedule or level of responsibility."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "identity",
+      "title": "U.S. definitions and work examples",
+      "links": [
+        {
+          "label": "Dredge operator occupational definition",
+          "href": "https://www.onetonline.org/link/details/53-7031.00"
+        },
+        {
+          "label": "Oil and gas rotary drill operator occupational definition",
+          "href": "https://www.onetonline.org/link/details/47-5012.00"
+        },
+        {
+          "label": "USACE hopper-dredge watch example",
+          "href": "https://www.usajobs.gov/job/890163500"
+        },
+        {
+          "label": "AKITA crew roles",
+          "href": "https://www.akita-drilling.com/careers/field-positions/"
+        },
+        {
+          "label": "BLS oil and gas workers career guide",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/oil-and-gas-workers.htm"
+        }
+      ]
+    },
+    {
+      "id": "dredging",
+      "title": "Dredge reporting, survey and project scope",
+      "links": [
+        {
+          "label": "USACE sidecasting daily report",
+          "href": "https://www.publications.usace.army.mil/Portals/76/Eng_Form_3735A_2025MAR%20-%20Final.pdf#page=1"
+        },
+        {
+          "label": "USACE navigation survey policy",
+          "href": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerRegulations/ER_1110-2-8164.pdf#page=2"
+        },
+        {
+          "label": "USACE hydrographic surveying manual",
+          "href": "https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-2-1003.pdf#page=246"
+        },
+        {
+          "label": "USACE Dredging Quality Management",
+          "href": "https://dqm.usace.army.mil/"
+        },
+        {
+          "label": "California regional water board project example",
+          "href": "https://water.waterboards.ca.gov/sanfranciscobay/water_issues/programs/dredging.html"
+        }
+      ]
+    },
+    {
+      "id": "qualifications",
+      "title": "Credential and work authorization references",
+      "links": [
+        {
+          "label": "U.S. maritime credential rule",
+          "href": "https://www.ecfr.gov/current/title-46/section-15.401"
+        },
+        {
+          "label": "OSHA oil and gas drilling safety context",
+          "href": "https://www.osha.gov/etools/oil-and-gas/drilling"
+        },
+        {
+          "label": "IADC training program",
+          "href": "https://iadc.org/accreditation/wellsharp/"
+        },
+        {
+          "label": "IADC accreditation handbook",
+          "href": "https://iadc.org/wp-content/uploads/2023/12/WSP-01_Handbook-SecondEd_rev8.pdf#page=19"
+        },
+        {
+          "label": "Texas Railroad Commission permit example",
+          "href": "https://www.rrc.texas.gov/about-us/faqs/oil-gas-faq/drilling-permit-application-faqs/"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "U.S. earnings sources",
+      "links": [
+        {
+          "label": "Dredge operator wage table",
+          "href": "https://www.onetonline.org/link/localwages/53-7031.00"
+        },
+        {
+          "label": "Rotary drill operator wage table",
+          "href": "https://www.onetonline.org/link/localwages/47-5012.00"
+        },
+        {
+          "label": "BLS May 2025 methodology",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "U.S. DOL workweek and overtime overview",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay"
+        }
+      ]
+    },
+    {
+      "id": "reporting",
+      "title": "Oilfield record tool examples",
+      "links": [
+        {
+          "label": "Electronic drilling recorder",
+          "href": "https://pason.com/products/electronic-drilling-recorder-edr/"
+        },
+        {
+          "label": "Reporter and tour sheet exporter",
+          "href": "https://pason.com/products/downloads/"
+        }
+      ]
+    }
+  ]
+}

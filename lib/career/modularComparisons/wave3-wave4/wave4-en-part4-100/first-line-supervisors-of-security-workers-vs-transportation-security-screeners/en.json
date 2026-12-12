@@ -1,0 +1,572 @@
+{
+  "pairId": "first-line-supervisors-of-security-workers-vs-transportation-security-screeners",
+  "locale": "en",
+  "title": "Security Shift Supervisors vs. Transportation Security Screeners: Run the Shift or Serve Travelers?",
+  "shortTitle": "Security Shift Supervisors vs. Transportation Security Screeners",
+  "description": "Compare crew leadership with public-facing transportation security work. See U.S. pay, entry routes and a five-minute paper records exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "Two people read a handover packet before work. One has to tell the incoming crew who owns the unfinished follow-up. The other needs to tell a lead which part of their own paperwork has been verified. Choose first-line security supervision if you like coordinating people and taking responsibility for the shift as a whole. Choose transportation security screening if you prefer an assigned specialist role with direct traveler contact and defined decisions to escalate.\n\nSecurity Shift Supervisor is a reported job title within First-Line Supervisors of Security Workers. Transportation Security Officer, or TSO, is an agency job title that appears under Transportation Security Screeners. A TSA announcement marked nonsupervisory gives a concrete example of that second path. A lead or supervisor title in a transportation setting can carry a different remit. Start with the actual reporting line and work you would deliver each week.",
+    "roleA": {
+      "badgeTitle": "Own the crew's handover",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Security shift supervisor, security supervisor, shift supervisor",
+      "keywords": "Shift roster, briefing record, staff coaching, follow-up log"
+    },
+    "roleB": {
+      "badgeTitle": "Serve travelers in an assigned role",
+      "riasecLabel": "Holland CRE",
+      "aliases": "Transportation Security Officer, TSO, security screener",
+      "keywords": "Public-facing duties, training-completion record, documentation, assigned escalation"
+    },
+    "interviewBoundaryTitle": "Ask what you will own",
+    "interviewBoundaryQuestions": [
+      "Which decisions about staff coverage and report follow-up could I make myself, and which go to an operations manager?",
+      "What marks the move from paid training into independent assigned duties, and who records that decision?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests. Compare role requirements, standing and schedule demands, and the scope of authority independently."
+  },
+  "topology": {
+    "title": "The same handover packet serves two jobs",
+    "summary": "A note can be useful to the next worker while one part of it still needs a decision. In shift supervision the unanswered item affects ownership across the crew. In transportation work it can affect what the individual can document or hand up for review.",
+    "ariaLabel": "Security crew handover beside transportation security record review",
+    "leftZoneTitle": "Security shift supervisor",
+    "leftSteps": [
+      {
+        "title": "Account for the crew",
+        "detail": "Read the current shift roster, briefing record and pending follow-up list. Find responsibilities that have no named receiving person."
+      },
+      {
+        "title": "Make the staffing decision within delegation",
+        "detail": "Confirm what you are authorized to approve, refer personnel commitments outside that scope, and give each unresolved item a person who will follow up."
+      },
+      {
+        "title": "Close the handover record",
+        "detail": "Send the approved update to the assigned recorder, then leave a readable record of which questions still need the operations manager."
+      }
+    ],
+    "centerZoneTitle": "Shared paperwork",
+    "upperBridge": {
+      "title": "One current handover packet",
+      "line1": "A shared reference ties the roster and notes to the same reporting period.",
+      "line2": "The record says what was confirmed and who still needs to decide."
+    },
+    "lowerBridge": {
+      "title": "Two different decisions",
+      "line1": "A supervisor takes a crew-wide question to its decision owner.",
+      "line2": "A screener contributes a bounded observation about the assigned record."
+    },
+    "rightZoneTitle": "Transportation security screener",
+    "rightSteps": [
+      {
+        "title": "Recognize the assigned work",
+        "detail": "Follow the role's documented assignment and keep questions about employment, training status or permissions with their designated owners."
+      },
+      {
+        "title": "Write a limited observation",
+        "detail": "For an administrative issue, identify the current item and the part you can verify. Route missing documentation to the assigned lead using the employer's channel."
+      },
+      {
+        "title": "Complete the documentation handoff",
+        "detail": "Record or submit your own authorized contribution. Leave the lead's administrative disposition and any duty authorization to the designated people."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare how the work feels and who relies on it",
+    "summary": "Start with the deliverable, working records, approval boundaries and conditions. Open three more rows for employers and work cycles, entry paths and progression.",
+    "roleAColumn": "Security shift supervisors",
+    "roleBColumn": "Transportation security screeners",
+    "expandButtonLabel": "Show 3 rows on employers and work cycles, entry paths, and progression",
+    "collapseButtonLabel": "Hide 3 rows on employers and work cycles, entry paths, and progression",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Main deliverable",
+        "roleA": "A crew with clear assignments and follow-up. A supervisor may leave three connected records: the shift roster, the briefing record and a handoff summary that identifies unfinished issues. A useful handover lets the next supervisor distinguish a completed briefing from an unresolved staffing decision. It also gives ordinary staff a clear contact for questions during their shift.",
+        "roleB": "Assigned protective services for people traveling, plus any authorized documentation and follow-up required by the employer. The work is public-facing. A nonsupervisory Transportation Security Officer carries assigned duties and communicates with travelers. A useful administrative note has a clear scope and states what could be verified without speaking on behalf of the whole team.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Records and everyday tools",
+        "roleA": "Scheduling and time-accounting tools, email, shift registers and a follow-up log. O*NET lists scheduling and spreadsheet software for this occupation. A useful schedule identifies the period it covers and links a change to a named decision. Supervisors also review submitted reports for clarity, as shown in Mississippi's published classification.",
+        "roleB": "Assignment and training records are useful administrative examples. A dated training-completion record may support a narrow statement about a particular training item. A separate appointment or duty record answers questions about scope. Public materials describe application and appointment records. The official internal record system and who may edit it are organization-specific.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Approval and handoff",
+        "roleA": "The shift supervisor may approve a change within employer delegation. Changes to staffing commitments, discipline or disclosure can belong to another authority. One way to assess a job description is to separate what you write, what you approve and what you must take to the manager. A recommendation carries a different responsibility from a signed decision.",
+        "roleB": "The worker is responsible for assigned duties and for routing issues beyond delegated scope. A pending employment or training question goes to the appropriate officer or office. When an assigned employee flags a record discrepancy, someone else may be responsible for the formal correction. A corrected record and underlying authorization remain distinct.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Physical and interpersonal demands",
+        "roleA": "Expect to check the job's actual shift pattern and how much time you will spend walking or standing versus coordinating from a desk. Constant contact with staff, requests arriving together and responsibility for another person's follow-through are meaningful costs. The handoff can also run beyond the point when you expected your workday to end.",
+        "roleB": "The public role adds extended standing, close interaction and the need to keep communication steady under time pressure. The federal vacancy lists shift work that may include evenings, weekends and holidays. Test the commute against the real paid schedule. Training travel, where the vacancy requires it, can add another period away from home.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and work cycles",
+        "roleA": "Potential employers include security services contractors, colleges and universities, and public employers with security staff. A contractor's supervisory role can depend on the account it serves. A campus or state employer can define duties in its own classification. Enter through the actual vacancy and ask which part of the roster, briefing and staff follow-up belongs to the position.",
+        "roleB": "TSA is a concrete federal employer for the Transportation Security Officer title. One publicly advertised permanent, full-time appointment follows an agency hiring and training calendar. A local vacancy window, start date and schedule are facts about that appointment. The national occupation includes all employees coded to the occupation, and its wage table is separate from the federal announcement.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry routes and training",
+        "roleA": "Relevant guard work and experience leading people can help demonstrate readiness. Mississippi's Officer III class typically asks for a high school diploma and two to four years of relevant experience. Its team lead class specifies a different experience expectation. Check whether a job still includes guard functions covered by state registration and which qualifications are employer preferences.",
+        "roleB": "The federal appointment sample lists a high school diploma or named equivalency credentials as one way to qualify for SV-D and qualifying full-time experience as another. The agency also specifies eligibility and screening conditions for hiring and requires appointment-related training. Read the current vacancy. Guard registration and a private credential carry different value from satisfying the federal announcement.",
+        "defaultVisible": false
+      },
+      {
+        "id": "moves",
+        "dimension": "Progression and portable evidence",
+        "roleA": "Retain authorized examples of staff mentoring, report quality work and a handover you owned. A move toward managing several supervisors adds responsibilities such as staffing decisions and program-level review. The job title on an old badge is less useful in an interview than a concrete account of the decisions you owned and the ones you escalated.",
+        "roleB": "Learn how the advertised appointment progresses and which commitments or assessments affect its salary. In the federal sample the advertised promotion potential is F while the vacancy itself begins at SV-D. Service in a nonsupervisory role can show consistency and public communication. It does not establish that you have supervised employees or qualify for every lead vacancy.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A handover packet shows two different training statuses",
+    "summary": "In a simulated administrative review, a worker sees a list marked complete next to a training-completion record that still awaits confirmation. The next shift supervisor needs a usable handover summary. The question concerns documentation and who should decide, with no live site or passenger information.",
+    "triggerLabel": "A disagreement in the paperwork: ",
+    "triggerBody": "The labels refer to the same training entry. The list shows a date entered by an administrator. The other record shows no recorded confirmation by the designated training official. The two entries describe different evidence states.",
+    "triggerCaveat": "These job titles describe assigned roles in the example. Actual employment, training and recording authorities come from an employer's written delegation.",
+    "rows": [
+      {
+        "stage": "Report the two records",
+        "roleLabel": "Assigned transportation employee",
+        "tone": "roleB",
+        "verifiedFacts": "The list has a date, while the referenced record lacks documented training confirmation. Both references identify the same administrative entry.",
+        "openGaps": "Completion, the reason for the mismatch and any change to the employee's assignment remain unverified.",
+        "actionAndApproval": "Send the observation to the designated training lead. The lead approves any status note after checking the authoritative record. The assigned training clerk enters the approved note."
+      },
+      {
+        "stage": "Carry the decision forward",
+        "roleLabel": "Shift supervisor",
+        "tone": "roleA",
+        "verifiedFacts": "The crew needs a readable handover with an owner for the open training question. The training lead's disposition and the crew briefing have separate purposes.",
+        "openGaps": "The handover cannot settle an individual's qualification or substitute for a decision by the authorized office.",
+        "actionAndApproval": "Approve a handover addendum within the shift supervisor's delegation. The assigned roster administrator records the approved addendum and references the lead's separate disposition when one exists."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When the administrative issue can close",
+    "recoveryAcceptanceCriteria": "The two records identify the same entry. The authorized training disposition is attributable and dated. The assigned recorder links that disposition to the corrected or supplemented entry so the next shift can trace the change. Any still-open duty decision keeps its own named owner and remains visible in the handover.",
+    "defenseLayerNote": "Keep the original observation, the authorized disposition and its recorded correction distinguishable. Route a genuine safety concern through the designated reporting channel."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay, state registration and agency appointment",
+    "summary": "A crew leadership title and a federal job band set different expectations. Start with two national wage distributions, then put two real offers on the same calendar.",
+    "salaryHeading": "May 2025 national wage distributions",
+    "salaryBody": "The published distributions overlap. The supervisor's annual 75th percentile of $71,950 is above the screener median of $66,770, and the screener's annual 25th percentile of $57,050 is above the supervisor median of $55,940. At the 10th, 25th, 50th, 75th and 90th percentiles, May 2025 U.S. OEWS annual wages are $37,300, $45,030, $55,940, $71,950 and $92,260 for first-line supervisors of security workers, and $44,700, $57,050, $66,770, $72,820 and $78,350 for transportation security screeners. Hourly figures are $17.93, $21.65, $26.90, $34.59 and $44.35 for supervisors, and $21.49, $27.43, $32.10, $35.01 and $37.67 for screeners. Both are detailed national employee series. The $10,830 difference between published annual medians is descriptive. The survey measures straight-time gross wages, excluding self-employment, overtime and shift premiums, and employer benefit costs.\n\nA supervisory offer can state an hourly wage plus written premium terms or use a salaried classification. The Mississippi state example places Officer III at MS05 and Team Lead at MS06. Those are state grades. The nonsupervisory federal officer sample uses SV-D and publishes a locality-included range and separate promotion potential. The locality amount is already reflected in that posted range. For this posted role, TSA pays for compensable training hours and reimburses authorized travel expenses under its travel policy. Verify the written terms for another appointment and for costs beyond that coverage. Keep any future increase separate from guaranteed starting compensation.\n\nFor two hypothetical offers in one commuting market, an hourly supervisor at $33 with 1,800 paid straight-time hours earns $59,400 before premiums. Subtract $2,400 of unreimbursed travel to get $57,000. An annual screener offer at $58,500 with $1,500 unreimbursed travel also leaves $57,000 before tax, benefits or premiums. Check how much training time is paid, how many weeks or hours the contract guarantees, and whether a gap delays the first paycheck. Over five years use each year's actual paid weeks, written grades and documented costs separately. Hold prospective promotions outside the guaranteed comparison until the employer states their requirements.",
+    "certs": [
+      {
+        "name": "State guard registration for covered work",
+        "officialScope": "States define the individuals and activities covered by guard registration. California BSIS sets age, background and specified training requirements. New York's state department distinguishes an initial eight-hour pre-assignment course, a 16-hour on-the-job course within 90 days of employment, and annual in-service training under its rules and waiver provisions.",
+        "workplaceBoundary": "A covered employer checks a candidate's state status when the work requires it. Registration does not appoint the employee as a supervisor, confer federal employment or grant authority to amend a record.",
+        "verificationTips": "Check actual guard duties and the current official rule before paying for a course. Confirm whether the employer expects an existing registration or makes training part of onboarding.",
+        "officialLinks": [
+          {
+            "label": "California BSIS · Guard registration",
+            "href": "https://bsis.ca.gov/forms_pubs/guard_fact"
+          },
+          {
+            "label": "New York · Guard registration and training",
+            "href": "https://dos.ny.gov/security-guard-training-requirements"
+          }
+        ]
+      },
+      {
+        "name": "Associate Protection Professional",
+        "officialScope": "ASIS International awards the APP certification through its eligibility and exam process. Its current page lists one year of related compensated experience, or six months with an approved related certification, and additional requirements including full-time employment in a security-related role.",
+        "workplaceBoundary": "A candidate may use APP to document relevant study and experience. The employer separately selects shift supervisors and assigns decision authority. The credential does not replace state registration or the federal appointment.",
+        "verificationTips": "Read ASIS's current eligibility and ask whether the vacancy lists the credential as preferred or required. Compare it with any paid training already included in the offer.",
+        "officialLinks": [
+          {
+            "label": "ASIS · Associate Protection Professional",
+            "href": "https://www.asisonline.org/certification/associate-protection-professional-app/"
+          }
+        ]
+      },
+      {
+        "name": "Federal TSO appointment and training",
+        "officialScope": "One TSA vacancy lists U.S. citizens and nationals, an SV-D qualification route via a diploma or specified equivalent or qualifying experience, other hiring conditions, and new-hire training tied to the appointment. USAJOBS lists the location, pay system and position characteristics for that vacancy.",
+        "workplaceBoundary": "The agency applies its appointment and training requirements for the specific job. An applicant guide outlines the application, while the notice and eventual offer govern the actual appointment. Neither the private credential nor a state registration substitutes for agency acceptance.",
+        "verificationTips": "Use the qualifications section of the vacancy and its written terms. Read the posted starting range and stated promotion potential separately.",
+        "officialLinks": [
+          {
+            "label": "USAJOBS · One TSA officer appointment",
+            "href": "https://www.usajobs.gov/job/884066600"
+          },
+          {
+            "label": "TSA · Public guide for officer applicants",
+            "href": "https://jobs.tsa.gov/Resources/tsa_applicationtipsheet.pdf#page=1"
+          },
+          {
+            "label": "USAJOBS · How to read an announcement",
+            "href": "https://usajobshelp.opm.gov/hc/en-us/articles/52880875811091-How-to-understand-the-job-announcement"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the first year in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Guaranteed time",
+        "question": "How many hours are guaranteed each month, and when does paid orientation begin?"
+      },
+      {
+        "label": "Compensation baseline",
+        "question": "Which written figure already includes locality or another adjustment, and which additions depend on assigned work?"
+      },
+      {
+        "label": "Appointment and preparation",
+        "question": "Which training costs or travel are reimbursed, and what determines eligibility for the next rate?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check what you want to do and what you can sustain",
+    "summary": "Select the work habits you want to build and the conditions you can live with. The two lists answer different questions.",
+    "skillsHeading": "Work you want to learn",
+    "skillsOptions": [
+      {
+        "id": "crew",
+        "track": "roleA",
+        "label": "Lead a clean shift handoff",
+        "summary": "You like turning several people's incomplete updates into named decisions and documented follow-up.",
+        "interviewQuestions": [
+          "What parts of the handover would I prepare and approve?"
+        ]
+      },
+      {
+        "id": "coaching",
+        "track": "roleA",
+        "label": "Help staff improve records",
+        "summary": "You would rather coach people to report clearly than quietly correct every report yourself.",
+        "interviewQuestions": [
+          "Who gives feedback when a briefing or report cannot be followed by the next team?"
+        ]
+      },
+      {
+        "id": "public",
+        "track": "roleB",
+        "label": "Give steady explanations to travelers",
+        "summary": "You can stay calm and brief when customers face delays or uncertainty in a public setting.",
+        "interviewQuestions": [
+          "How do new employees get feedback on public communication?"
+        ]
+      },
+      {
+        "id": "bounds",
+        "track": "roleB",
+        "label": "Write a precise handoff in your assigned scope",
+        "summary": "You enjoy describing the evidence for one issue and giving it to the person who can decide.",
+        "interviewQuestions": [
+          "Which administrative records can the employee update and who handles corrections?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Demands you can accept",
+    "conditionsOptions": [
+      {
+        "id": "interrupt",
+        "track": "roleA",
+        "label": "Work through competing staff needs",
+        "summary": "You can switch between staff questions and still remember which decisions you owe.",
+        "interviewQuestions": [
+          "How is coverage planned when work changes at short notice?"
+        ]
+      },
+      {
+        "id": "hours",
+        "track": "roleA",
+        "label": "Protect your time on a shift-based job",
+        "summary": "A schedule that sometimes changes can work if the coverage and escalation expectations are clear.",
+        "interviewQuestions": [
+          "What time commitment comes with being the designated supervisor after the scheduled shift?"
+        ]
+      },
+      {
+        "id": "stand",
+        "track": "roleB",
+        "label": "Budget for standing and direct public contact",
+        "summary": "You can assess the physical and social demands of a shift independently of the job title.",
+        "interviewQuestions": [
+          "What does a typical paid day involve in standing, breaks and time with travelers?"
+        ]
+      },
+      {
+        "id": "travel",
+        "track": "roleB",
+        "label": "Plan around training and commute",
+        "summary": "You can account for training travel and the earliest or latest working hours in your own budget.",
+        "interviewQuestions": [
+          "Which training is paid, and what travel or attendance is required by the actual appointment?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews my first piece of work, and what written evidence says it is complete?",
+      "Which parts of this role can I learn on paid time?"
+    ],
+    "crossTrackNote": "Choose based on the quality of the real schedule and responsibility as well as your interest in public service.",
+    "offlinePrintHint": "Keep a short job-by-job list of examples. Confirm them in the vacancy or offer before deciding."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a crew note or a training record handoff",
+    "summary": "Take five minutes on paper. Choose one track and draft a short handoff from the simulated records. Everything you need is below. The optional links show generic administrative formats.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Optional public forms and formats: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Microsoft · List approvals and revision limits",
+        "href": "https://support.microsoft.com/en-us/sharepoint/data-and-lists/approvals-in-lists-document-libraries",
+        "note": "A requested approval and a recorded decision are separate states."
+      },
+      {
+        "label": "OPM · Public training form, approvals and completion",
+        "href": "https://www.opm.gov/forms/pdf_fill/SF182.pdf#page=2",
+        "note": "The federal training form separates approval from completion certification."
+      }
+    ],
+    "factSummaryHeading": "Simulated paperwork at 10:40 on Tuesday: ",
+    "factSummary": "Track A. Shift briefing register J6 rev 3 lists four orientation briefing records. K7 rev 3 is signed by the receiving worker. K8 rev 2 is signed. K9 rev 3 is unsigned. K10 rev 3 is signed. Count records from the current revision with a receiving signature. Shift supervisor Eva approves the handoff note. Assigned roster clerk Jules records it. Coverage for the next work period is unknown.\n\nTrack B. Professional development packet P4 rev 2 lists three completion records. T4 rev 2 is dated but unsigned by the certifying official. T5 rev 2 is dated and signed by the certifying official. T6 rev 1 is dated and signed. Count only current entries with both a date and that signature. Training lead Dana approves the status note. Assigned training clerk Sol records it. Any change to duty authorization is unknown.",
+    "taskA": {
+      "title": "Track A · Write the briefing handoff",
+      "instruction": "Report the revision, time and count, naming the qualifying records and why the others stay open. Ask for the administrative decision and identify who records it. Keep the separate coverage question open."
+    },
+    "taskB": {
+      "title": "Track B · Write the training status note",
+      "instruction": "Report the revision, time and count. Identify the qualifying file and the evidence missing from the rest. Name the approval and recording roles and leave the duty decision open."
+    },
+    "rubricTitle": "Check your handoff",
+    "rubricHeading": "Pass checks",
+    "rubricPassRule": "Meet both shared checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Both: Give the time, record ID and current revision with a numerator, denominator and unit.",
+      "Both: Name the approver, assigned recorder and separate unresolved decision.",
+      "Track A: Count only current signed briefing records and explain both exclusions.",
+      "Track A: Request approval of the briefing note while leaving coverage undecided.",
+      "Track B: Count current dated and certified training records and explain both exclusions.",
+      "Track B: Request approval of record status only, leaving duty authorization undecided."
+    ],
+    "sampleAnswerALabel": "Show the briefing note sample: ",
+    "sampleAnswerA": "At 10:40 Tuesday, two of four briefing records qualify on J6 rev 3. K7 and K10 are current and signed by the receiving worker. K8 has a signature for the older revision, and K9 lacks a signature on the current revision. Ask shift supervisor Eva to approve this briefing note, then have assigned roster clerk Jules enter the approved note. Coverage for the next work period remains unknown pending a separate staffing decision.",
+    "sampleAnswerBLabel": "Show the training status sample: ",
+    "sampleAnswerB": "At 10:40 Tuesday, one of three completion records qualifies on P4 rev 2. T5 is current with both a date and the certifying official's signature. T4 has a date but lacks the certifying signature, and T6 belongs to the older revision. Ask training lead Dana to approve this status note and assigned training clerk Sol to enter it after approval. A change to duty authorization is still unknown and needs a separate agency decision."
+  },
+  "tools": {
+    "title": "Pick one next step",
+    "summary": "Use the tool that fits the decision still open.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore what attracts you to leading people, organizing records or carrying out practical assignments.",
+        "purposeHint": "Start here if you are still choosing a broad occupational direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-test",
+        "badge": "Compare conditions",
+        "meta": "94 questions",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Consider schedule, public contact and the kinds of decisions you would like to make.",
+        "purposeHint": "Use this if the work conditions are the deciding factor.",
+        "ctaLabel": "Check work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two careers",
+        "tone": "neutral",
+        "title": "Career Compare",
+        "description": "Try another comparison if you want a security-related role with a different level of crew responsibility.",
+        "purposeHint": "Use this once you have another occupation in mind.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare",
+        "meta": "Interview notes",
+        "tone": "neutral",
+        "title": "Career Interest Worksheet",
+        "description": "Record one interview question about authority and one about paid time.",
+        "purposeHint": "Use this when you have a vacancy to evaluate.",
+        "ctaLabel": "Plan your interview",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the full career profiles",
+    "profileLinks": [
+      {
+        "label": "First-Line Supervisors of Security Workers",
+        "href": "/en/career/jobs/first-line-supervisors-of-security-workers"
+      },
+      {
+        "label": "Transportation Security Screeners",
+        "href": "/en/career/jobs/transportation-security-screeners"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "Is a Transportation Security Officer a security shift supervisor?",
+      "answer": "A nonsupervisory Transportation Security Officer is employed to carry out assigned duties with the traveling public. A security shift supervisor is accountable for the work of other staff. A lead transportation vacancy can combine duties and coordination. Look for explicit responsibility for assignment decisions, performance feedback and staff reports. A job requiring you to help colleagues or train a new hire can still be classified as nonsupervisory."
+    },
+    {
+      "id": "entry",
+      "question": "Which entry documents matter before applying?",
+      "answer": "For private or public guard supervision, separate the duties that require state guard registration from the supervisor qualifications listed by the employer. For a federal TSO job, check the exact vacancy's eligibility, education or experience route, and required training. A college degree is not the only way to demonstrate readiness for either path. Verify which records the employer accepts before enrolling in outside training or applying for a voluntary credential."
+    },
+    {
+      "id": "pay",
+      "question": "How do I compare a security supervisor offer with a federal screener offer?",
+      "answer": "Compare base pay and guaranteed hours first. A private employer may pay extra for acting as the on-call shift lead, while a federal offer may specify locality-adjusted base and separately eligible premium time. Check whether higher rates depend on documented team responsibility, a different vacancy or completion of the agency's progression requirements. Screen out a 'lead' job made up entirely of copying prior logs if you want staff coaching or assignment responsibility. For two offers in the same city, a promised $2 premium for one eligible eight-hour shift each week for 46 weeks adds $736 before tax. Count only written eligible hours, then compare both calendars, training and travel costs, and schedule reliability."
+    },
+    {
+      "id": "conditions",
+      "question": "Which job is easier to combine with family or school?",
+      "answer": "A fixed, confirmed roster is easier to plan around than a rotating one, whichever role you choose. Leading a shift can come with calls or follow-up outside your usual hours. The actual federal example can require nights, weekends or holidays and travel for new-hire training. Enter the earliest and latest possible work times, commute and paid hours on a sample week. Then check which conflicts need child care, class changes or a more predictable vacancy."
+    },
+    {
+      "id": "progression",
+      "question": "Does transportation screening count as experience for a supervisor job?",
+      "answer": "It can provide relevant evidence of public communication, reliable documentation and working in a team. A supervisory vacancy may ask specifically for assigning work, coaching employees, evaluating reports or making decisions within a delegation. Keep examples of those activities if your real job includes them. Employer instructions and any applicable confidentiality rules govern what records you may share. Describe your contribution in a way that reveals neither personal information nor internal procedures."
+    },
+    {
+      "id": "automation",
+      "question": "What can approval software automate in 2026?",
+      "answer": "A configured administrative list can show an approval request, its current status and the decision attributed to the person who responded. Microsoft Lists documents approval history and notes that edits can cancel an active request. A revised item may need a new approval. Compare the current version and the authorized person's response before using that status in a handover. A software status alone cannot establish training completion, appointment eligibility, staffing coverage or authority over the duties of another worker."
+    },
+    {
+      "id": "documents",
+      "question": "How do I tell whether a job really gives me ownership of its records?",
+      "answer": "Look for an example of what you create and what someone else reviews. In a supervisory vacancy, report review, coaching and naming the owner of an unresolved issue are evidence of responsibility. In an assigned job, an accurate report within your scope and clear escalation may be the main contribution. If one title covers both, ask the hiring manager to describe a recent handover without sharing any private or protected content."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "role",
+      "title": "Occupations and employer examples",
+      "links": [
+        {
+          "label": "O*NET · Security worker supervisors",
+          "href": "https://www.onetonline.org/link/details/33-1091.00"
+        },
+        {
+          "label": "O*NET · Transportation security screeners",
+          "href": "https://www.onetonline.org/link/details/33-9093.00"
+        },
+        {
+          "label": "Mississippi · Non-sworn security classifications",
+          "href": "https://www.mspb.ms.gov/career-catalog/public-safety/non-sworn-security"
+        },
+        {
+          "label": "Seattle University · Public safety workforce example",
+          "href": "https://www.seattle.edu/media/public-safety/Annual-Security-and-Fire-Safety-Report-2026.pdf#page=6"
+        },
+        {
+          "label": "O*NET · Security supervisor industries",
+          "href": "https://www.onetonline.org/link/industry/33-1091.00"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "May 2025 U.S. wage tables and methodology",
+      "links": [
+        {
+          "label": "O*NET · First-line security supervisors national wages",
+          "href": "https://www.onetonline.org/link/localwages/33-1091.00"
+        },
+        {
+          "label": "O*NET · Transportation screeners national wages",
+          "href": "https://www.onetonline.org/link/localwages/33-9093.00"
+        },
+        {
+          "label": "BLS · May 2025 OEWS employee wage definitions",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4"
+        },
+        {
+          "label": "USAJOBS · One TSA officer appointment",
+          "href": "https://www.usajobs.gov/job/884066600"
+        },
+        {
+          "label": "USAJOBS · How to read an announcement",
+          "href": "https://usajobshelp.opm.gov/hc/en-us/articles/52880875811091-How-to-understand-the-job-announcement"
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "Registration, certification and federal recruiting",
+      "links": [
+        {
+          "label": "California BSIS · Guard registration",
+          "href": "https://bsis.ca.gov/forms_pubs/guard_fact"
+        },
+        {
+          "label": "New York · Guard registration and training",
+          "href": "https://dos.ny.gov/security-guard-training-requirements"
+        },
+        {
+          "label": "ASIS · Associate Protection Professional",
+          "href": "https://www.asisonline.org/certification/associate-protection-professional-app/"
+        },
+        {
+          "label": "USAJOBS · One TSA officer appointment",
+          "href": "https://www.usajobs.gov/job/884066600"
+        },
+        {
+          "label": "TSA · Public guide for officer applicants",
+          "href": "https://jobs.tsa.gov/Resources/tsa_applicationtipsheet.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Administrative records and approval references",
+      "links": [
+        {
+          "label": "Microsoft · List approvals and revision limits",
+          "href": "https://support.microsoft.com/en-us/sharepoint/data-and-lists/approvals-in-lists-document-libraries"
+        },
+        {
+          "label": "OPM · Public training form, approvals and completion",
+          "href": "https://www.opm.gov/forms/pdf_fill/SF182.pdf#page=2"
+        },
+        {
+          "label": "OPM · Governmentwide training documentation",
+          "href": "https://www.opm.gov/policy-data-oversight/training-and-development/training-program-management/"
+        },
+        {
+          "label": "O*NET · Security supervisors software skills",
+          "href": "https://www.onetonline.org/link/summary/33-1091.00"
+        }
+      ]
+    }
+  ]
+}

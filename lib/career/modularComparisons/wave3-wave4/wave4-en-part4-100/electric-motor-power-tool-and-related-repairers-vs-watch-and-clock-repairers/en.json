@@ -1,0 +1,561 @@
+{
+  "pairId": "electric-motor-power-tool-and-related-repairers-vs-watch-and-clock-repairers",
+  "locale": "en",
+  "title": "Motor and Power Tool Repairers vs. Watch and Clock Repairers: Choose the Kind of Repair You Want to Own",
+  "shortTitle": "Motor and Power Tool Repairers vs. Watch and Clock Repairers",
+  "description": "Compare industrial and power tool service with watch and clock repair by their decisions, customer records, training, shop conditions and U.S. hourly wages.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "One customer wants a failed motor back because a machine is down. Another brings in a stopped family watch and cares as much about what stays original as whether it runs. The motor and power tool repairer must identify the unit, document the fault evidence and propose service within the shop’s capabilities. The watch or clock repairer must connect the owner’s complaint, the movement’s condition, and the customer’s approval to what will happen to a specific timepiece.\n\nBoth careers can involve careful bench diagnosis. The repairers differ in the parts and measurements they work with, the consequences of a poor handoff, and the paths into trusted work. Compare the exact jobs you can train for. An electric motor winder in a service center, a power tool warranty technician and a clock service specialist can have three quite different days.",
+    "roleA": {
+      "badgeTitle": "Return a documented service unit",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Electric motor mechanic, electric motor winder, tool repair technician",
+      "keywords": "Nameplate, work order, reported fault, repair estimate"
+    },
+    "roleB": {
+      "badgeTitle": "Preserve the owner's repair scope",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Watchmaker, watch repair technician, clock repairer",
+      "keywords": "Watch caliber, customer authorization, timing record, condition notes"
+    },
+    "interviewBoundaryTitle": "Find out what a junior worker owns",
+    "interviewBoundaryQuestions": [
+      "If the service desk receives two similar motors from one facility, what makes a diagnosis and estimate traceable to the right unit?",
+      "When the owner wants a watch to run but wants original visible parts preserved, who discusses the estimate, records the decision and authorizes any change?"
+    ],
+    "riasecBoundaryNote": "The shared Holland letters point to broad interest patterns. Decide separately whether you like unpredictable failures, close visual work and customer conversations. The letters confer neither the skill nor the authority to service an asset."
+  },
+  "topology": {
+    "title": "What happens to a customer item",
+    "summary": "Follow the item and the authorization from intake through assessment to return. Each step has a different record owner.",
+    "ariaLabel": "Two repair paths with three stages each and an approval exchange between them",
+    "leftZoneTitle": "Motor or tool work order",
+    "leftSteps": [
+      {
+        "title": "Link the complaint",
+        "detail": "Capture the equipment identity, owner and reported condition. A worn nameplate or unclear serial belongs in the intake record so the next person can distinguish this unit from another with a similar complaint."
+      },
+      {
+        "title": "Prepare an evaluation",
+        "detail": "A technician works within the shop’s assignment and documents findings, potential scope and any constraints for the estimator. A customer’s symptom may describe the surrounding application as well as the motor or tool."
+      },
+      {
+        "title": "Return on the approved record",
+        "detail": "The service history links the completed job to the right asset and authorized scope. A lender, owner or line supervisor may need different details about what returned. Shop procedures govern any actual return to service."
+      }
+    ],
+    "centerZoneTitle": "Record, consent, return",
+    "upperBridge": {
+      "title": "Trace the specific object",
+      "line1": "Industrial names, ratings and serials identify one work order.",
+      "line2": "Case, reference and movement information identify one timepiece."
+    },
+    "lowerBridge": {
+      "title": "Keep approval attached",
+      "line1": "Record a service need even while a scope change is pending.",
+      "line2": "Link owner consent to the correct estimate version before approval is treated as current."
+    },
+    "rightZoneTitle": "Watch or clock service file",
+    "rightSteps": [
+      {
+        "title": "Record condition and preferences",
+        "detail": "Separate the customer’s description from the bench observation. An intake can capture the piece and a wish about visible parts or finish. A clock repairer may need information about the particular clock and where it is used."
+      },
+      {
+        "title": "Explain the proposal",
+        "detail": "The repairer provides an estimate or finding that explains scope and limits. A watch caliber identifies the movement family. A measured timekeeping result helps characterize behavior without deciding the owner’s preservation priorities."
+      },
+      {
+        "title": "Document the return",
+        "detail": "Keep the authorization, any agreed scope change and final evidence together. A customer can understand what care was provided and what decisions are still open. Manufacturer service programs have their own terms and return documentation."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare two repair benches by their real work",
+    "summary": "The first four rows compare output, cases, frontline records and working conditions. Expand the rest for sign-off, employers and realistic entry choices.",
+    "roleAColumn": "Motor and Power Tool Repairers",
+    "roleBColumn": "Watch and Clock Repairers",
+    "expandButtonLabel": "Show 3 more rows",
+    "collapseButtonLabel": "Hide 3 rows",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "What the customer gets",
+        "roleA": "The outgoing item is linked to a service work order with equipment identity, attributable findings and the completed scope. A customer who sent multiple units can ask for a separate disposition for each. A job can also end with an estimate or explanation of what the shop cannot handle.",
+        "roleB": "The customer gets a timepiece with documented service or a written finding explaining the limits. Preferences about preserving case finish or visible parts can matter as much to the owner as an estimate. Return notes give the owner a way to see which version they approved.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work",
+        "dimension": "What causes work to change",
+        "roleA": "An industrial item may arrive with a reported duty cycle, an installation concern or incomplete history. Power tool warranty intake may put coverage review before the bench assignment. An apparent duplicate work order needs identity reconciliation before it can inform an estimate.",
+        "roleB": "A clock may need a different category of service from a modern watch. A job can turn on movement family, case condition, parts access or what the owner authorizes. Ask whether the shop handles modern service, older restoration, in-house clocks or referral work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials in context",
+        "roleA": "An equipment nameplate and a repair estimate anchor the case. O*NET and EASA technical profiles describe electrical meters and mechanical evidence. Tool histories can hold receipts, dates and service notes. The record needs to show which measurements belong to the asset under discussion.",
+        "roleB": "A loupe, watchmakers’ tools and a timegrapher are examples of a watch bench toolkit. A timing record may document a rate observed under particular conditions. Record the caliber or other movement identifier separately from the customer-facing model, because they answer different questions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Physical demands and pressure",
+        "roleA": "An industrial service floor can involve lifting, noise and deadlines from equipment downtime. EASA profiles distinguish shop work from travel to customer sites. A handheld tool bench can offer smaller items and a faster queue. Check the real assignment before using the job title to predict physical demands.",
+        "roleB": "Small watch work can require sustained close attention and repeated seated work. Clock service may use larger pieces and can have different travel or handling expectations depending on the practice. Holding a customer’s valued or hard-to-replace piece can make the communication part of the job feel consequential.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Who can commit to scope",
+        "roleA": "A technician’s evaluation identifies findings. A designated lead can review the scope. A person empowered by the owner authorizes chargeable changes under the shop’s policy. Where a repaired industrial item affects other machinery, assignment to the repair bench alone does not confer site return authority.",
+        "roleB": "A watchmaker can propose a scope and explain anticipated work. The customer can accept or decline the estimate, under the business’s terms. Brand parts access and authorization remain separate from craft credentials. A clock or watch repairer should get a clear ruling on who can approve substitution or changed appearance.",
+        "defaultVisible": false
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and customer mix",
+        "roleA": "Rotating equipment service centers, industrial employers and brands’ tool repair networks can make distinct kinds of work available. Look for the service scope and the size distribution of incoming equipment. If the shop relies on field assignments, confirm how a trainee earns that assignment.",
+        "roleB": "Manufacturer service, retail or jewelry repair, and specialist clock or watch shops are worth searching separately. A bench that receives through a sales counter can divide customer contact differently from an owner-operated studio. Ask how the shop accounts for waiting time when a component is unavailable.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and the first supervised work",
+        "roleA": "EASA’s model motor mechanic profile prefers high school and completion of a hands-on apprenticeship. O*NET places the occupation in Job Zone Three. A trainee can start with recording condition under a lead and build toward diagnosis and documentation responsibilities.",
+        "roleB": "O*NET puts watch and clock repair in Job Zone Three. North Seattle College’s full-time two-year program focuses on professional watch repair. Paris Junior College’s horology catalog provides a separate Texas example. Ask a clock employer which coursework or shop practice applies to the clocks it handles.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "An updated estimate has no corresponding approval",
+    "summary": "This scenario uses the two desk files in the exercise. Each customer has authorized some work. Each file contains an open item that must stay open until the documentation matches the latest scope.",
+    "triggerLabel": "Review the decision evidence: ",
+    "triggerBody": "The motor desk has one pending estimate line in its latest file. The watch desk has two pending lines, including one approval from an older estimate. Each desk can record the gap now while the appropriate approver reviews scope.",
+    "triggerCaveat": "The case assigns owners of paper records only. It contains no manufacturer approval, operating authorization or instruction to alter any item.",
+    "rows": [
+      {
+        "stage": "Industrial service",
+        "roleLabel": "Motor and power tool repairer",
+        "tone": "roleA",
+        "verifiedFacts": "Motor file Q32 version 3 shows three approvals for four line items.",
+        "openGaps": "The estimate add-on has no approval entry.",
+        "actionAndApproval": "The service lead approves record disposition after obtaining evidence of customer consent. The service coordinator enters that decision."
+      },
+      {
+        "stage": "Timepiece service",
+        "roleLabel": "Watch and clock repairer",
+        "tone": "roleB",
+        "verifiedFacts": "Watch file W15 version 2 shows one approval matching its current version.",
+        "openGaps": "One row cites old consent and another lacks a decision.",
+        "actionAndApproval": "The watch service lead approves a documentation disposition after reviewing the customer’s consent. The watch desk recorder enters that decision."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Close the record item when the version and approval match",
+    "recoveryAcceptanceCriteria": "The designated recorder can close each item individually when the lead’s approved paperwork disposition identifies the matching customer consent and estimate version. The next person can read the earlier open state and the later disposition. Physical action or a return to use remains outside the simulated approval.",
+    "defenseLayerNote": "A traceable note can explain why the job pauses even when a symptom seems familiar. Arrival, approval and completed work are different dates."
+  },
+  "payAndCerts": {
+    "title": "Compare compensation and how you enter",
+    "summary": "Pay data describe employees in different U.S. occupations. Your training cost and the hours you can count on matter separately.",
+    "salaryHeading": "National wage distributions and the cost of entry",
+    "salaryBody": "The watch and clock repair median exceeds the motor and power tool repair median, while its low end is lower and the distributions overlap. May 2025 U.S. OEWS hourly P10, P25, P50, P75 and P90 were $17.84, $21.73, $27.02, $33.22 and $40.96 for SOC 49-2092, and $16.46, $22.91, $32.32, $43.99 and $52.88 for SOC 49-9064. The detailed rows share the same period, market and dollars per hour. The $5.30 median difference describes those rows. OEWS reports covered employees’ straight-time gross wages, excludes overtime premiums, shift differentials and employer benefits, and leaves out self-employment earnings.\n\nA motor bench may offer a base plus assigned callout or travel pay. A watch service employer can offer hourly or salary terms, with bonus eligibility depending on the written plan. A shop owner’s invoice receipts have a different denominator. Rent, parts, unbilled estimating time and customer follow-up reduce what the owner can take home. Place reimbursements and the costs you pay yourself on separate lines.\n\nFor the starting rate, use the written trainee offer. Make one row per year for Years 1 through 5 on each route. Enter guaranteed wages from paid hours and weeks, record any verified earnings while in school, and label later rates or hours that are only estimates. On each row, subtract the costs you would pay that year, including tools, travel and schooling. For tuition, enter either the amount paid out of pocket or the financing cash outflows that occur in the five years, including any down payment, fees and payments. Keep any loan balance at Year 5 visible separately. Sum all five annual amounts on each route. If you estimate foregone earnings, show the alternative job and assumptions on a separate line so the lower earnings already in the table are counted once.",
+    "certs": [
+      {
+        "name": "Service center accreditation",
+        "officialScope": "EASA accredits service centers under a program based on the ANSI/EASA AR100 recommended practice and applicable good-practice material for rotating apparatus.",
+        "workplaceBoundary": "An employer may ask you to work within the center’s documented scope, but the accreditation belongs to the center. Workplace authorization for you and the equipment is a separate question.",
+        "verificationTips": "Check which center activities are included and who verifies a new worker’s assignments.",
+        "officialLinks": [
+          {
+            "label": "EASA accreditation",
+            "href": "https://easa.com/Accreditation"
+          }
+        ]
+      },
+      {
+        "name": "Workplace energy-control role",
+        "officialScope": "OSHA’s energy-control standard applies to defined covered servicing with potential harm from unexpected startup, energization or release of stored energy, subject to its scope and exceptions. It prescribes training for defined employee roles.",
+        "workplaceBoundary": "The employer assigns the role and teaches the site procedure. Owning a general credential, reading a service report or performing a paperwork exercise does not assign the work.",
+        "verificationTips": "Ask which company training record and authorizing supervisor apply to the advertised assignment.",
+        "officialLinks": [
+          {
+            "label": "GovInfo published CFR",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-147.pdf"
+          }
+        ]
+      },
+      {
+        "name": "Watchmaker and clockmaker assessments",
+        "officialScope": "AWCI’s CW21 is a watchmaking competency credential. AWCI has separately published clockmaking certification standards. North Seattle College gives a watch-focused school example and explains credentials with different issuers.",
+        "workplaceBoundary": "A credential can demonstrate specific evidence of training or skill. A service brand can still have its own requirements for workshop setup, training and use of its service resources.",
+        "verificationTips": "Identify the issuer and specialty before paying for a course. Compare its assessments with the employer’s intended watch or clock bench scope.",
+        "officialLinks": [
+          {
+            "label": "North Seattle College credential FAQ",
+            "href": "https://northseattle.edu/programs/watch-technology-institute/faq"
+          }
+        ]
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Optional paper portfolio",
+    "title": "Build a service file in four weeks",
+    "summary": "Pick the bench you want to understand. Read the linked public records and job or course descriptions for structure. Use invented objects, owners and amounts throughout.",
+    "tracks": [
+      {
+        "id": "motor",
+        "title": "Show how motor service evidence travels",
+        "badge": "Motor or tool service",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read EASA’s motor mechanic profile and the O*NET task list. Draw a desk-to-bench ownership map for a simulated shop. Mark the person writing an estimate, the approver and the person entering it. Label which roles are your assumptions."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use Milwaukee’s service record overview to design a paper history that can hold a model, serial, condition note and dated record. Create two jobs for the same model and test that a colleague can separate them by serial."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Compare the EASA accreditation description with the O*NET job context. Write a one-page sheet to distinguish a shop’s listed services from the employee training and experience requested. Objectively tag three statements as about the shop, the person or still unknown."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a side-by-side paper comparison of an original estimate and an addendum for an invented item. Attach a separate customer decision to each line. Show which line should remain open and who would authorize filing its later disposition."
+          }
+        ]
+      },
+      {
+        "id": "timepiece",
+        "title": "Build a watch or clock intake set",
+        "badge": "Timepiece service",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the Shinola wholesale request form as a public documentation example. Redraw a paper-only intake with blank spaces for identifiers, condition and customer wishes. Add two invented notes on one watch that clearly separate a wish from a bench finding."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the TAG Heuer U.S. price list’s distinction between listed work and work that is priced by estimate. Create a mock communication timeline for an unlisted job, using invented amounts. Mark proposed scope, acceptance and a later change separately, and identify the still-open decision."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the watch education examples in Washington and Texas to make a training route budget with columns for published schedule, tuition quote, tool cost and time away from earnings. If a cost is undisclosed, mark it unknown and list the exact office or page where you can verify it."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the Witschi datasheet and the school’s training descriptions. Build an example pickup summary with three independent fields for a simulated finding, owner-approved scope and disposition. Mark one unknown measurement context and explain why it should stay separate from the pickup decision."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Choose what to investigate before applying",
+    "summary": "The first list is about skills you can demonstrate with records. The second is about day-to-day conditions and money.",
+    "skillsHeading": "Skills to try without equipment",
+    "skillsOptions": [
+      {
+        "id": "symptom",
+        "label": "Can you separate the symptom from your finding?",
+        "summary": "Write one intake note in the customer’s words and a separate factual observation with a date and source. Check that neither is accidentally written as a diagnosis.",
+        "interviewQuestions": [
+          "Would a junior start on the customer record, the condition report or both?"
+        ]
+      },
+      {
+        "id": "preference",
+        "label": "Can you preserve a customer preference in the paperwork?",
+        "summary": "Paperwork can distinguish an owner’s instruction about originality from a description of condition. Try writing both on a mock work order and find whether a second reader knows what would need new permission.",
+        "interviewQuestions": [
+          "How does this shop handle a customer's preference that changes the estimate?"
+        ]
+      },
+      {
+        "id": "boundary",
+        "label": "Can you spot a version gap before closing a file?",
+        "summary": "Give two sample estimate versions independent identifiers. Try demonstrating that each approval still belongs to the correct version after a revision is proposed.",
+        "interviewQuestions": [
+          "Who checks the scope before a work order goes ahead?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions that may change the answer",
+    "conditionsOptions": [
+      {
+        "id": "pressure",
+        "label": "Which kind of delay concerns you more?",
+        "summary": "An industrial customer may ask when equipment can go back. A watch owner may ask what will happen to a valued part or finish. Decide which conversation you can handle repeatedly.",
+        "interviewQuestions": [
+          "Who takes the first escalation when a job has an unexpected finding or needs a new estimate?"
+        ]
+      },
+      {
+        "id": "bench",
+        "label": "Can you sustain the physical bench setting?",
+        "summary": "Discuss close visual work and seated time for a watch shop, or bench noise, handling and travel for a motor shop. Ask about the actual shift and training environment.",
+        "interviewQuestions": [
+          "What part of a trainee’s week is at the bench, counter or customer site?"
+        ]
+      },
+      {
+        "id": "money",
+        "label": "Can you carry the cost and time of the entry route?",
+        "summary": "Decide how many weeks you can attend a program or work at a trainee rate. Treat tuition and tools as direct costs, and lost income as budget scope of its own.",
+        "interviewQuestions": [
+          "What will the employer pay for training, and when can a trainee move to a new assignment?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Can I see a practice record showing where the customer approval is filed?",
+      "Which skill would let me take a wider scope six months into supervised work?"
+    ],
+    "crossTrackNote": "Choose a skill and a condition separately. A preference is useful even if it does not match a current competency.",
+    "offlinePrintHint": "Take the interview question that would most change your decision."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes reviewing two customer authorizations",
+    "summary": "Choose one simulated work file and write a short note. Use paper only. Nothing in the records authorizes real repair or return.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public record formats: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Milwaukee tool service records",
+        "href": "https://onekeysupport.milwaukeetool.com/en/knowledge/web-service-records",
+        "note": "Use the service history example to think about asset notes."
+      },
+      {
+        "label": "Shinola wholesale timepiece intake",
+        "href": "https://www.shinola.com/pages/wholesale-repair-request",
+        "note": "Use the public page only to read its intake conventions. Do not submit data."
+      }
+    ],
+    "factSummaryHeading": "Paper files at 10:30 local: ",
+    "factSummarySegments": [
+      {
+        "text": "Motor file Q32 version 3 has four lines. A (evaluation), B (base estimate) and D (agreed return note) have recorded customer consent with version 3. C (estimate add-on) has no consent entry. Count lines with documented consent matching version 3. The service lead approves a later record disposition, after checking consent. The coordinator files it."
+      },
+      {
+        "text": "\n\nWatch file W15 version 2 has three lines. E (evaluation) has documented consent for version 2. F (visible part decision) has consent for version 1 only. G (finish change) has no decision recorded. Count each line with consent for the current version. The watch service lead approves the documentation disposition after reviewing customer consent. The watch desk recorder files it."
+      }
+    ],
+    "taskA": {
+      "title": "Track A · Write a work order note",
+      "instruction": "Tell the service desk which line needs follow-up and whether its approval can be inferred from the other three lines."
+    },
+    "taskB": {
+      "title": "Track B · Write the intake handoff",
+      "instruction": "Tell the watch service lead which lines to leave open and why the older approval cannot count."
+    },
+    "rubricTitle": "Review your handoff",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Choose one track. Apply the two common checks and both checks for the selected track.",
+    "rubricItems": [
+      "Both: Give the file ID, version and snapshot time and report matching lines over total lines.",
+      "Both: Record each gap now and distinguish later disposition approval from the person authorized to file it.",
+      "Track A: Identify C as the add-on with no recorded consent.",
+      "Track A: Keep C unresolved without assuming another scope approval carries over.",
+      "Track B: Identify F as prior-version consent and G as missing a decision.",
+      "Track B: Keep F and G open until there is evidence for each current line."
+    ],
+    "sampleAnswerALabel": "Motor desk example: ",
+    "sampleAnswerA": "At 10:30 local in Q32 version 3, three of four lines have consent matching the current estimate. C is the separate add-on with no recorded consent. I would write that gap on the file and leave C open, because the entries for A, B and D cover their own scope. The service lead reviews consent and decides the documentation disposition, and the coordinator enters the approved decision after that review.",
+    "sampleAnswerBLabel": "Timepiece desk example: ",
+    "sampleAnswerB": "At 10:30 local, W15 version 2 has current consent on one line out of three. F refers to consent for version 1, and G lacks a recorded decision. I would document both exceptions now and leave each line open until its version 2 evidence is available. The watch service lead reviews that evidence and decides the paper disposition, and the watch desk recorder files only the disposition that lead approves."
+  },
+  "tools": {
+    "title": "Choose an action that helps you decide",
+    "summary": "Start with the question you still need to answer about your career or next shop visit.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Start broad",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Get a sense of which kinds of activities you enjoy.",
+        "purposeHint": "Use this when you have yet to pick a trade category.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work style",
+        "meta": "94 questions",
+        "tone": "roleA",
+        "title": "Career Test",
+        "description": "Look at work style and job condition preferences.",
+        "purposeHint": "Use this if both benches appeal but the day-to-day demands are the deciding factor.",
+        "ctaLabel": "Check work preferences",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Look sideways",
+        "meta": "Two careers",
+        "tone": "roleB",
+        "title": "Career Compare",
+        "description": "Compare one role with an adjacent shop job.",
+        "purposeHint": "Use this if you are considering an entry job such as assembly before service.",
+        "ctaLabel": "Compare another pair",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Record interview questions",
+        "meta": "Worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Write down what to ask about training, authorization and early pay.",
+        "purposeHint": "Use this if you are preparing a call with an employer or training program.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read more on the individual occupations",
+    "profileLinks": [
+      {
+        "label": "Motor and Power Tool Repairers",
+        "href": "/en/career/jobs/electric-motor-power-tool-and-related-repairers"
+      },
+      {
+        "label": "Watch and Clock Repairers",
+        "href": "/en/career/jobs/watch-and-clock-repairers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "signoff",
+      "question": "What work belongs to the repairer and what belongs to the customer?",
+      "answer": "A repairer finds and documents technical evidence and explains a proposed scope. The customer or an authorized representative approves what they are paying for under the shop’s terms. A shop lead may review the finding before it goes to the customer. A technician can record the fact that scope needs review without representing that the additional work was approved."
+    },
+    {
+      "id": "pay",
+      "question": "What should I check in the pay plan?",
+      "answer": "Separate the guaranteed rate from commission, callouts, bonuses or unpaid time as relevant to the offer. Ask what advancement credits, such as responsibility for harder service estimates, skill with more movement families, or the ability to review other people’s reports. Check that a high-volume role includes supervised diagnosis if that is the work you want to learn. Compare written same-city offers with annual paid hours, training costs, travel, paid leave and deductions on the same lines."
+    },
+    {
+      "id": "credentials",
+      "question": "Does a watchmaking certification get me access to an authorized service bench?",
+      "answer": "A skill assessment can help show what you can do. A manufacturer may separately set requirements for a workshop, parts, training and its service network. North Seattle College’s FAQ explains why the training and credential names refer to different institutions. An employer or manufacturer decides what it accepts for its bench."
+    },
+    {
+      "id": "education",
+      "question": "Can I enter through school or through paid work?",
+      "answer": "Either route can be worth checking, depending on the job. The EASA motor mechanic model calls for hands-on preparation, while the North Seattle College watch program trains full-time over two years. The Texas college catalog also offers horology coursework and awards. Ask a shop what it teaches in paid time and a school how it counts supplies and fees, then compare the first year and the first role you would be eligible to apply for."
+    },
+    {
+      "id": "automation",
+      "question": "What do digital tools change on a repair bench in 2026?",
+      "answer": "An asset system can keep service dates and notes beside the item’s record. A timegrapher can show a measured rate on a tested watch. Software makes those observations easier to preserve or review, while a worker must interpret the observation and confirm the associated customer-approved scope. The documentation can help a reviewer find a mismatch, without settling whether to change a customer’s requested work."
+    },
+    {
+      "id": "clock",
+      "question": "Is clock work the same path as watch repair?",
+      "answer": "Clock and watch repair share an occupation row, and the specialties can require very different fixtures and skills. North Seattle College’s program focuses on professional watch repair and AWCI addresses clockmaking separately. Ask a shop which clock types it services and where you will be supervised before relying on training designed for a modern wristwatch bench."
+    },
+    {
+      "id": "ownership",
+      "question": "Could working for yourself change the wage comparison?",
+      "answer": "Yes. The published hourly rows describe covered employees. A shop owner’s receipts also have to cover parts, overhead, compliance, unpaid estimating and other business expenses. Use an employee offer to compare employee pay, and a separate cost and workload model for owning a repair business."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupation and training evidence",
+      "links": [
+        {
+          "label": "O*NET electric motor and tool repair",
+          "href": "https://www.onetonline.org/link/details/49-2092.00"
+        },
+        {
+          "label": "O*NET watch and clock repair",
+          "href": "https://www.onetonline.org/link/details/49-9064.00"
+        },
+        {
+          "label": "EASA technical career profiles",
+          "href": "https://easa.com/careers/technical"
+        },
+        {
+          "label": "North Seattle College program",
+          "href": "https://northseattle.edu/programs/watch-technology-institute"
+        },
+        {
+          "label": "Paris Junior College horology in the 2026–27 catalog",
+          "href": "https://www.parisjc.edu/academics/catalog/docs/PJC-DegreeCatalog26-27.pdf#page=107"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "U.S. May 2025 wage evidence",
+      "links": [
+        {
+          "label": "Motor and tool wage percentiles",
+          "href": "https://www.onetonline.org/link/localwages/49-2092.00"
+        },
+        {
+          "label": "Watch and clock wage percentiles",
+          "href": "https://www.onetonline.org/link/localwages/49-9064.00"
+        },
+        {
+          "label": "BLS OEWS survey scope",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Approval and service documents",
+      "links": [
+        {
+          "label": "GovInfo published OSHA energy-control rule",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-147.pdf"
+        },
+        {
+          "label": "EASA center accreditation",
+          "href": "https://easa.com/Accreditation"
+        },
+        {
+          "label": "North Seattle College certification FAQ",
+          "href": "https://northseattle.edu/programs/watch-technology-institute/faq"
+        },
+        {
+          "label": "TAG Heuer U.S. pricing and estimate example",
+          "href": "https://www.tagheuer.com/assets/downloads/2026/Services_Prices/THSERVICES_US_public_prices_EN_2026_03.pdf#page=3"
+        },
+        {
+          "label": "Milwaukee tool service records",
+          "href": "https://onekeysupport.milwaukeetool.com/en/knowledge/web-service-records"
+        },
+        {
+          "label": "Shinola public wholesale form",
+          "href": "https://www.shinola.com/pages/wholesale-repair-request"
+        },
+        {
+          "label": "Witschi Watch Expert measurement fields",
+          "href": "https://www.witschi.com/wp-content/uploads/20220207_witschi_watch-expert_data-sheet.pdf#page=2"
+        }
+      ]
+    }
+  ]
+}

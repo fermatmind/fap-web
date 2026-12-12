@@ -1,0 +1,572 @@
+{
+  "pairId": "occupational-therapy-aides-vs-recreational-therapists",
+  "locale": "en",
+  "title": "Occupational Therapy Aide vs. Recreational Therapist: Prepare the Room or Own the Therapy Record?",
+  "shortTitle": "Occupational Therapy Aide vs. Recreational Therapist",
+  "description": "Compare U.S. occupational therapy aide and recreational therapist jobs by the work they deliver, supervision, entry credentials, wages and two realistic paper handoffs.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "Before the first visit, an occupational therapy aide sees a room change on the appointment schedule and updates the handoff. After an assigned session in the same department, a recreational therapist writes a progress note for the care team. Look toward aide work if a well-run clinic and practical support appeal to you. Look toward recreational therapy if you want to take responsibility for an assigned therapeutic service and can budget for the education, supervised experience and documentation that come with it.",
+    "roleA": {
+      "badgeTitle": "Occupational Therapy Aide",
+      "riasecLabel": "Holland SRC",
+      "aliases": "Occupational Therapy Aide, Rehab Aide, Therapy Aide",
+      "keywords": "Appointment schedule, supply inventory, room handoff and supervised support"
+    },
+    "roleB": {
+      "badgeTitle": "Recreational Therapist",
+      "riasecLabel": "Holland SIR",
+      "aliases": "Recreation Therapist, Recreational Therapist, Therapeutic Recreation Specialist",
+      "keywords": "Treatment plan, progress note, therapeutic recreation and care-team communication"
+    },
+    "interviewBoundaryTitle": "Ask to see the work a new hire would own",
+    "interviewBoundaryQuestions": [
+      "For the aide: Which parts of a normal shift are spent on room preparation, supply inventory and reception, and who takes a question about assigned client support?",
+      "For the therapist: Which service and records are assigned to the new hire, when does a team member review their work, and how are late notes handled in the schedule?"
+    ],
+    "riasecBoundaryNote": "Social ranks first for both profiles. Realistic and Conventional follow for aides, and Investigative and Realistic for therapists. These themes help you name what attracts you, such as practical organization or interpreting and documenting observations. Qualifications and readiness need separate evidence."
+  },
+  "topology": {
+    "title": "One department, two records",
+    "summary": "The next room on a schedule is a logistics decision. The observations entered after an assigned recreational therapy service are evidence for a care-team decision. A busy department needs both to reach the right people.",
+    "ariaLabel": "Three occupational therapy aide steps and three recreational therapist steps, joined by the room handoff and the service record.",
+    "leftZoneTitle": "Keep assigned support work moving",
+    "leftSteps": [
+      {
+        "title": "Read the day’s schedule",
+        "detail": "Identify the rooms and support jobs that the occupational therapy team assigned. Learn where the current schedule lives and bring an unresolved room conflict to the person who can update it."
+      },
+      {
+        "title": "Prepare and reconcile",
+        "detail": "The aide organizes materials, checks the supply inventory and helps the team keep appointment records current. Questions about what a client should do go to the authorized occupational therapy practitioner."
+      },
+      {
+        "title": "Send a clear room handoff",
+        "detail": "Record which scheduled support items have evidence of completion and which need an owner. A colleague arriving midshift can use that note to find the current schedule and the outstanding question."
+      }
+    ],
+    "centerZoneTitle": "A shared area and separate decisions",
+    "upperBridge": {
+      "title": "A space on two calendars",
+      "line1": "The aide reports room and schedule details to the operations team.",
+      "line2": "The recreational therapist works from an assigned service schedule and checks changes with the designated lead."
+    },
+    "lowerBridge": {
+      "title": "The correct record leaves the room",
+      "line1": "The room-status note is logistical evidence for the next staff member.",
+      "line2": "The progress note belongs to the care record and carries the therapist’s observations."
+    },
+    "rightZoneTitle": "Provide and document an assigned service",
+    "rightSteps": [
+      {
+        "title": "Take responsibility for an assignment",
+        "detail": "A recreational therapist works with people and the care team to understand the goals of an assigned service. This work requires knowing which decisions and records the facility expects the therapist to own."
+      },
+      {
+        "title": "Deliver the assigned service",
+        "detail": "Therapeutic recreation is part of the person’s care in these settings. The work includes adapting activities to individual needs within the assigned service and recognizing issues to bring back to the team."
+      },
+      {
+        "title": "Return observations to the team",
+        "detail": "Document the response in the designated progress note and bring unresolved questions into the next review. The record retains its author and date so the team can distinguish a new observation from an older entry."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What you own during a full working day",
+    "summary": "Open the additional rows to compare hiring settings, entry routes and paid hours. Start with the work you would deliver and the parts of the week that are hardest to live with.",
+    "roleAColumn": "Occupational Therapy Aide",
+    "roleBColumn": "Recreational Therapist",
+    "expandButtonLabel": "Show 3 more rows on hiring settings, entry and pay",
+    "collapseButtonLabel": "Hide 3 additional rows",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "Core work product",
+        "roleA": "Therapy spaces, supporting materials and appointments organized for the team, with remaining problems flagged in the support handoff. The aide may deal with several rooms and requests at once. A completed supply or room entry helps the next staff member know where to look.",
+        "roleB": "Recreational therapy delivered in an assigned program, plus observations recorded for the treatment plan or progress review. The therapist can explain what they observed, how it relates to the service and what the rest of the team still needs to review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Appointment schedule, supply inventory and room checklist. Mobility and therapy equipment can be part of the surroundings. Pay particular attention to whether the team teaches a new aide the support duties and explains which people to contact about equipment, schedule or care questions.",
+        "roleB": "Care record, treatment plan, progress note and the activity materials specified for the assigned service. A facility may also administer a separate reporting system. A schedule alone tracks when a service was planned. The care record keeps follow-up tied to the specific service and its author.",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "Supervision and authority",
+        "roleA": "A supervisor defines what the aide may do and accepts questions outside the assignment. California is one example of a state with express delegation and supervision rules for occupational therapy aides. Room preparation leaves clinical assessment, interpretation and plan changes with authorized staff.",
+        "roleB": "A recreational therapist has responsibility for the assigned therapeutic service, subject to the care setting and practice authority. An employer can define who reviews progress notes or approves changes in the team plan. Certification or licensure and assignment at a facility are separate pieces of evidence.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "What makes the week hard",
+        "roleA": "Standing, preparing spaces, moving work materials and switching between requests can repeat throughout a shift. A busy office can also mix administrative queues with room support. If you want long stretches of uninterrupted work, ask how the clinic covers overlapping sessions and what one person does during a room turnover.",
+        "roleB": "Patient-facing time, preparation and follow-up notes compete for space on the calendar. The work can include standing, facilitating group interactions and coordinating around other services. Look closely at the population, group size and time protected for documentation before accepting a schedule built around back-to-back assignments.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Where these jobs show up",
+        "roleA": "BLS identifies therapy and other health-practitioner offices, hospitals and skilled nursing facilities among major employers. A broad therapy aide class may cover different disciplines. An OT assignment should be supported by the duties in the actual notice and by the person responsible for supervising it.",
+        "roleB": "Hospitals and nursing care facilities employ recreational therapists. A state hospital posting is an example of a clinical rehabilitation position, while a facility activity program can involve different credentials and duties. Read the stated service and reporting relationship before assuming titles are interchangeable.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and first paid work",
+        "roleA": "BLS describes high school or equivalent with on-the-job training as the national aide baseline. The occupational therapy assistant title represents a different route, with accredited education and state licensing rules. Some employer classifications specify related experience. Choose notices that show what you can learn on paid time.",
+        "roleB": "BLS identifies a bachelor’s degree as typical, and employers may require or prefer a recognized credential. The Certified Therapeutic Recreation Specialist route has distinct education, experience and examination requirements. Check individual program eligibility, placement availability, state law and the employer’s starting terms before committing tuition.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay",
+        "dimension": "Hours, grade and progression",
+        "roleA": "A posted hourly rate is one part of what lands in your budget. Aides may see part-time offers or a stated public pay grade. The number of scheduled weeks and realistic paid hours matter when you compare a quick entry route with a longer investment in school.",
+        "roleB": "A therapist can see an hourly offer or a salaried classification. Some notices pay by a grade with a stated entry point. Compare written starting pay, time set aside for documentation and any obligation to maintain credentials or cover evenings before comparing a ceiling on a job posting.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The room has moved. Which record needs an update?",
+    "summary": "In a simulated rehabilitation department, a room changes after the morning schedule was circulated. A recreational therapy service is also listed in that area. The team needs a current logistics handoff and a separate way to see what the service record actually shows.",
+    "triggerLabel": "What the shift sees: ",
+    "triggerBody": "The old schedule still appears on a printed copy. The shared list has a more recent version, and the therapist’s progress-note register is kept separately. The change of room establishes only where staff expect the service to be held.",
+    "triggerCaveat": "The case is a paper exercise about record ownership. Both teams keep care and safety decisions in their assigned channels.",
+    "rows": [
+      {
+        "stage": "Reconcile the room record",
+        "roleLabel": "Occupational therapy aide",
+        "tone": "roleA",
+        "verifiedFacts": "Compare the notice and the current schedule, identify the affected room assignment and leave open any unverified supply or readiness item.",
+        "openGaps": "A revised appointment list establishes the current room reference. Separate readiness checks need their own evidence.",
+        "actionAndApproval": "The operations lead approves a logistics note in this simulation. The assigned scheduling clerk records it after approval and leaves any open check visible."
+      },
+      {
+        "stage": "Report the service-record status",
+        "roleLabel": "Recreational therapist",
+        "tone": "roleB",
+        "verifiedFacts": "Check which note belongs with the current treatment plan and which entries require follow-up by the record owner.",
+        "openGaps": "An administrative note about the register leaves the underlying clinical assessment and treatment plan with the care team.",
+        "actionAndApproval": "The recreational therapy lead approves a register-status note in this example. The designated record coordinator files it and leaves any unresolved change for the authorized team."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What the next shift should be able to verify",
+    "recoveryAcceptanceCriteria": "The next reader can locate two current record versions, see which gaps are still open and identify the approver and assigned recorder for each note. A new location or dated register entry leaves the clinical plan and readiness decision with their owners.",
+    "defenseLayerNote": "A change in one file can prompt a follow-up in another. Each record still needs evidence for the decision it is designed to support."
+  },
+  "payAndCerts": {
+    "title": "Compare U.S. pay and the cost of reaching your first shift",
+    "summary": "Read the pay estimates for each detailed occupation, then convert two offers to what you would actually take in over equal time.",
+    "salaryHeading": "National May 2025 OEWS five-point comparison",
+    "salaryBody": "The reported ranges overlap even though the recreational therapist’s estimates are higher at every matched percentile. The aide’s $22.49 at the 75th percentile is above the therapist’s $19.71 at the 10th. At the 10th, 25th, 50th, 75th and 90th percentiles, occupational therapy aides report $14.15, $17.27, $18.83, $22.49 and $33.75 per hour or $29,430, $35,920, $39,160, $46,780 and $70,200 annually. Recreational therapists report $19.71, $24.16, $29.79, $38.43 and $48.28 hourly or $40,990, $50,240, $61,960, $79,930 and $100,420 annually. Both are detailed national employee series from the same May 2025 OEWS table set. The $10.96 hourly and $22,800 annual differences between published medians describe the samples. The survey covers employee straight-time gross wages. Overtime premiums, shift differentials, employer benefits and self-employment fall outside the measure.\n\nAn aide offer can price the work per hour or put it in a public pay range, with actual pay driven by scheduled hours and the written entry step. San Francisco’s broader Therapy Aide class covers occupational and physical therapy support and lists five hourly steps. The July 2026 schedule starts at $45.6125 per hour for Step 1 of that municipal class. A Patton State Hospital recreational therapy posting lists $8,010 to $9,433 a month and tells new state employees to start at the applicable minimum. Both are local employer examples. Compare stated base pay first. Record paid hours, whether some time is reserved for notes, and the cost of maintaining a credential. A pay schedule can have steps, but only the employer’s written starting terms belong in the comparison.\n\nFor a simulated same-market aide offer at $21 an hour for 1,680 paid hours, base cash is $35,280. After $1,800 for annual travel, it is $33,480. For a therapist offer at $30 for 1,560 paid hours, base cash is $46,800. After $2,400 for travel and required work expenses, it is $44,400. Over five years, suppose you can start aide work immediately. Five years at the assumed rate produce $167,400. If the therapist route uses two full years without paid work before the first hire and costs $12,000 net, three paid years produce $121,200 after school cost. These are practice inputs. To replace them, subtract grants from fees and tuition, record whether training or placements are paid, and keep borrowing costs, taxes, benefits and unsigned premiums separate.",
+    "certs": [
+      {
+        "name": "Occupational therapy aide assignment",
+        "officialScope": "The BLS national description lists high school or equivalent and on-the-job training as typical for aides. The occupational therapy assistant normally follows a different education and licensing route. California permits the delegation of properly supported routine tasks and reserves evaluation and other professional services to the practitioner.",
+        "workplaceBoundary": "A state rule defines the limits of delegation. The employer decides the daily work assignment and documents who supervises. An employer’s title alone cannot grant assistant or therapist authority.",
+        "verificationTips": "Read the state board’s aide provisions and ask for the actual job title, assigned occupational therapy practitioner and the onboarding duties in writing.",
+        "officialLinks": [
+          {
+            "label": "BLS aide and assistant entry paths",
+            "href": "https://www.bls.gov/ooh/healthcare/occupational-therapy-assistants-and-aides.htm"
+          },
+          {
+            "label": "California occupational therapy rules",
+            "href": "https://bot.ca.gov/board_activity/laws_regs/cc_regulations.shtml"
+          },
+          {
+            "label": "San Francisco Therapy Aide class",
+            "href": "https://careers.sf.gov/classifications/?classCode=2554&setId=COMMN"
+          }
+        ]
+      },
+      {
+        "name": "Certified Therapeutic Recreation Specialist (CTRS)",
+        "officialScope": "NCTRC awards certification after verifying degree and coursework, accepted professional experience and passage of its examination. Its standards describe internship and qualifying paid experience approaches. The national credential is separate from any state authorization.",
+        "workplaceBoundary": "The Patton State Hospital posting asks for current certification or eligibility for certification from one of the bodies it lists, with proof in the application. This is one public employer’s requirement. Some employers specify a different entry title or an orientation period before a new hire gets a full assignment.",
+        "verificationTips": "Verify the specific program and the route in the issuer’s current standards. Match completed placement or work experience to the issuer’s requirements prior to relying on it.",
+        "officialLinks": [
+          {
+            "label": "NCTRC certification standards",
+            "href": "https://nctrc.org/wp-content/uploads/CertificationStandards.pdf"
+          },
+          {
+            "label": "California state-hospital job example",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=487839"
+          }
+        ]
+      },
+      {
+        "name": "State authority to practice recreational therapy",
+        "officialScope": "States can set their own requirements. North Carolina’s law requires passing the Board examination or holding current CTRS certification, plus a minimum level of education or experience set by Board rules. Utah’s listed application requires a relevant bachelor’s transcript with practicum and proof of the national credential, among its application requirements.",
+        "workplaceBoundary": "A national credential may be one part of a state application. An active license can establish practice eligibility in that state. The facility still assigns services and identifies the review and documentation responsibilities for the job.",
+        "verificationTips": "Use the state board’s current rules and application route. Verify the exact license classification, any exceptions that apply and the employer’s requirements for the intended assignment.",
+        "officialLinks": [
+          {
+            "label": "North Carolina recreational therapy licensure",
+            "href": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_90C/GS_90C-27.html"
+          },
+          {
+            "label": "Utah specialist application",
+            "href": "https://commerce.utah.gov/dopl/recreational-therapy/apply-for-a-license-therapeutic-recreation-specialist/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Get four details in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "First paid day",
+        "question": "When does paid orientation begin, and what approval or credential must be in place before that date?"
+      },
+      {
+        "label": "Actual hours",
+        "question": "How many weeks and hours are guaranteed, and which time for room coverage or progress notes is included on the clock?"
+      },
+      {
+        "label": "Minimum grade",
+        "question": "What establishes the starting grade or hourly step, and which experience is counted at hire?"
+      },
+      {
+        "label": "Unpaid costs",
+        "question": "Which of school, placement, renewal or work travel will you pay for, and what expenses are reimbursed?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skill evidence separately from the schedule",
+    "summary": "Pick an example you can describe at an interview, then see whether the job makes it possible to do that work within a realistic week.",
+    "skillsHeading": "Skills you can demonstrate",
+    "skillsOptions": [
+      {
+        "id": "room-update",
+        "track": "roleA",
+        "label": "Track a support change",
+        "summary": "Show how a simulated room change can be traced from the team schedule to a concise handoff. Name the person who can make the final change.",
+        "interviewQuestions": [
+          "Where do aides get the current schedule when a room changes during the shift?"
+        ]
+      },
+      {
+        "id": "supply-followup",
+        "track": "roleA",
+        "label": "Keep a room or supply issue visible",
+        "summary": "Explain how you would log a missing supply or unavailable room with a named owner and a clear next reader. Use a mock record rather than a client example.",
+        "interviewQuestions": [
+          "Who checks that a support item is closed, and when should an aide hand it over instead?"
+        ]
+      },
+      {
+        "id": "followup-evidence",
+        "track": "roleB",
+        "label": "Distinguish observations from next decisions",
+        "summary": "Describe how a dated record can make an observation useful at a team review. Use a simulated administrative example to show who can review the follow-up.",
+        "interviewQuestions": [
+          "Which progress notes are reviewed during orientation and what time is assigned for that review?"
+        ]
+      },
+      {
+        "id": "role-explanation",
+        "track": "roleB",
+        "label": "Explain your service assignment",
+        "summary": "Bring a public job description and identify the difference between a scheduled activity and a service with a documented goal. Explain how you would verify the assignment before accepting it.",
+        "interviewQuestions": [
+          "Who defines the service scope when coverage is shared between different roles?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you have to live with",
+    "conditionsOptions": [
+      {
+        "id": "support-pace",
+        "track": "roleA",
+        "label": "A shift with frequent practical requests",
+        "summary": "Consider whether you enjoy switching between support tasks. A short clinic shift can still involve standing, room turnover and a queue of small requests.",
+        "interviewQuestions": [
+          "How many rooms or disciplines can one person support on a normal shift here?"
+        ]
+      },
+      {
+        "id": "support-hours",
+        "track": "roleA",
+        "label": "Paid hours you can plan around",
+        "summary": "Check what a part-time aide shift can reliably cover in your budget. Factor in the commute and any split schedule before you commit to the shortest entry route.",
+        "interviewQuestions": [
+          "How is a shortened shift handled when the schedule changes?"
+        ]
+      },
+      {
+        "id": "notes-window",
+        "track": "roleB",
+        "label": "Contact time and time to write",
+        "summary": "Picture a week that includes group or individual sessions and clear records for other staff. The quality of the schedule affects whether you can do both sustainably.",
+        "interviewQuestions": [
+          "Where on the weekly roster is documentation time reserved?"
+        ]
+      },
+      {
+        "id": "credential-lead",
+        "track": "roleB",
+        "label": "Time to qualify before earning",
+        "summary": "Map education, supervised experience and the employer’s start requirement against your own timeline. List the commitments you would carry while studying.",
+        "interviewQuestions": [
+          "At what point in the qualification route does this employer consider an applicant for paid work?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Can you describe a handoff from last week using a fabricated example with no client information?",
+      "Which records would a new hire be expected to author or check, and who reviews them?"
+    ],
+    "crossTrackNote": "A skill from one track can transfer into the other, such as writing a clear handoff. Its transfer does not shorten the credential route or prove you will like the new shift pattern.",
+    "offlinePrintHint": "Write one skill example and one schedule limit to bring to your next conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a room handoff or a progress-record check",
+    "summary": "Choose one track and spend five minutes writing a paper status note for the next staff member. Everything needed is below. This simulated exercise concerns records only.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Optional public format references: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "CMS staffing manual, therapeutic services",
+        "href": "https://www.cms.gov/files/document/pbj-policy-manual-v2-8-august-2026.pdf#page=18",
+        "note": "Job title codes distinguish occupational therapy aides from occupational therapy assistants."
+      },
+      {
+        "label": "Microsoft version history",
+        "href": "https://support.microsoft.com/en-us/sharepoint/lists/documents-and-library/how-versioning-works-in-lists-and-libraries",
+        "note": "Version history helps distinguish an updated record from an approved one."
+      }
+    ],
+    "factSummaryHeading": "Simulated snapshot Friday at 10:25 local time: ",
+    "factSummary": "Track A. Room handoff list RM8 revision 4 contains five appointment lines. Count lines with a current revision and a recorded room assignment. D31, D33 and D35 have a recorded room under revision 4. D32 has a room under revision 3. D34 has revision 4 but no recorded room. Rehab operations lead Noor approves a room-status note. Assigned scheduling clerk Bea records it after approval. The equipment check remains unknown.\n\nTrack B. Progress-note register PR6 revision 2 contains four records. Count entries with both the current plan reference H2 and a dated therapist note. M51 and M54 reference H2 and have dated therapist notes. M52 references H2 without a note date. M53 has a dated therapist note referencing the previous plan H1. Recreational therapy lead Eli approves a register-status note. Assigned records coordinator Pia records it after approval. Any decision to change the plan remains unknown.",
+    "taskA": {
+      "title": "Track A · Room handoff",
+      "instruction": "Write the room-list status, including the records that count and each exclusion reason. Request approval only for the room-status note."
+    },
+    "taskB": {
+      "title": "Track B · Progress-note register",
+      "instruction": "Write the register status, including the records that count and each exclusion reason. Request approval only for the register-status note."
+    },
+    "rubricTitle": "Check your chosen note",
+    "rubricHeading": "Two shared checks and two track checks",
+    "rubricPassRule": "Pass when your note meets both shared checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Both: Report the snapshot time, document ID and revision, and qualifying count out of all listed records of the stated kind.",
+      "Both: Name the approver, the assigned recorder after approval and the decision or check that remains unknown.",
+      "Track A: Identify lines that meet both conditions and explain why each other line stays out of the count.",
+      "Track A: Ask for approval only of the room-status note, leaving equipment readiness open.",
+      "Track B: Identify the entries with the current plan reference and date. Explain each excluded entry.",
+      "Track B: Ask for approval only of the register-status note, leaving any plan change open."
+    ],
+    "sampleAnswerALabel": "Sample room handoff: ",
+    "sampleAnswerA": "At 10:25 local time Friday, RM8 revision 4 has three of five appointment lines with a documented current room: D31, D33 and D35. D32 has a room under revision 3. D34 is on revision 4 without a room. I’m requesting approval only for this room-status note from rehab operations lead Noor. Bea, the assigned scheduling clerk, records the approved note. There is no verified equipment check.",
+    "sampleAnswerBLabel": "Sample register handoff: ",
+    "sampleAnswerB": "At 10:25 local time Friday, PR6 revision 2 has two qualifying records out of four. M51 and M54 reference current plan H2 and have dated therapist notes. M52 has H2 without a note date, and M53 has a dated note for H1. I’m requesting approval only for this register-status note from recreational therapy lead Eli. Pia, the assigned records coordinator, files the approved note. No decision on changing the plan is established."
+  },
+  "tools": {
+    "title": "Choose the next decision to test",
+    "summary": "Start with the tool that addresses what is still unclear after comparing the work and trying one handoff.",
+    "cards": [
+      {
+        "id": "holland",
+        "tone": "neutral",
+        "badge": "Find an interest direction",
+        "meta": "Starting out",
+        "title": "Would support or service ownership draw you in?",
+        "description": "Look at the balance between organizing a practical workspace and gathering observations for a team. Turn the result into questions about an actual shift.",
+        "purposeHint": "Use when neither path is clearly the better fit.",
+        "ctaLabel": "Take the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "work-style",
+        "tone": "roleA",
+        "badge": "Check work style",
+        "meta": "Before training",
+        "title": "Compare your week to a posted schedule",
+        "description": "Think about physical support tasks, face-to-face work, documentation time and competing requests. Use the work-style result against one realistic schedule.",
+        "purposeHint": "Use it after choosing a setting to investigate.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "tone": "roleB",
+        "badge": "Compare related roles",
+        "meta": "Still deciding",
+        "title": "Check aide, assistant or another service role",
+        "description": "Compare the aide with an occupational therapy assistant or find a different service comparison to test the role boundary you care about.",
+        "purposeHint": "Use if the two jobs fit different parts of what you want.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "tone": "accent",
+        "badge": "Prepare an interview",
+        "meta": "Ready to ask",
+        "title": "Keep your evidence in one place",
+        "description": "Record starting hours, qualification start date, supervision, record ownership and the work condition that would lead you to decline.",
+        "purposeHint": "Use to prepare a concrete choice between two education plans or job offers.",
+        "ctaLabel": "Open the career interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read each full career profile",
+    "profileLinks": [
+      {
+        "label": "Occupational Therapy Aide",
+        "href": "/en/career/jobs/occupational-therapy-aides"
+      },
+      {
+        "label": "Recreational Therapist",
+        "href": "/en/career/jobs/recreational-therapists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the clearest difference between an occupational therapy aide and a recreational therapist?",
+      "answer": "An aide keeps an occupational therapy service working by carrying out assigned support tasks and reporting what still needs attention. A recreational therapist is responsible for an assigned therapeutic recreation service and its progress documentation. The distinction matters when one department has both roles on the same calendar. Look for the record each person authors and which decisions they can make under the job’s actual authority. A generic title such as rehab staff can hide that difference."
+    },
+    {
+      "id": "assistant",
+      "question": "Does becoming a therapy aide put you on an occupational therapy assistant license track?",
+      "answer": "Aide work can give you paid exposure to a therapy workplace. Occupational therapy assistant is a distinct occupation with qualifying education and a state licensing route in states that require it. When you compare openings, look for the exact title and posted requirements. Read the state board and accredited program criteria before treating years of support experience as credit toward education or fieldwork."
+    },
+    {
+      "id": "pay",
+      "question": "Which terms change the value of two local offers?",
+      "answer": "Start with base pay and guaranteed paid time. Aide offers can use an hourly rate, while a public therapist position can have a monthly grade and a written starting step. Ask whether additional responsibilities or a maintained credential enter the employer’s classification or pay review. Screen out a support opening that consists entirely of unrelated errands or a therapist title that never owns a service record if that is your priority. In a same-city example, a written $1.50 premium for a qualifying six-hour shift every week for 46 weeks adds $414 before tax. Compare like paid hours, credentials, transport, premiums and costs on the same calendar."
+    },
+    {
+      "id": "credentials",
+      "question": "Is the national recreational therapy certification enough to accept a job?",
+      "answer": "Start with the job’s jurisdiction and the employer’s exact title. The national credential shows that its issuer’s standards were met. North Carolina and Utah illustrate separate state routes, and the state-hospital example illustrates its own hiring terms. Verify whether certification, license and workplace assignment apply before you count on your first paid date. An activity staff role can be a separate classification with its own requirements."
+    },
+    {
+      "id": "documents",
+      "question": "Can both workers use one appointment or activity record?",
+      "answer": "A department can use a shared schedule and still keep separate records for different decisions. Room logistics go to the team responsible for the schedule or readiness. Treatment-related observations go to the authorized care record, with the correct author and plan reference. If you are interviewing for a combined title, ask which assignment is routine support and which one requires a credentialed service decision. The file location by itself tells you little about authority."
+    },
+    {
+      "id": "automation",
+      "question": "What can document software realistically automate in 2026?",
+      "answer": "With versioning enabled, SharePoint lists and libraries can retain changes and recover older items. An organization can configure content approval and access to drafts separately. This can help staff locate an earlier entry or determine which record to reconcile. Someone authorized by the team still needs to judge whether a note supports an administrative decision or whether a care question belongs in professional review. A stored change and an approved decision are separate events."
+    },
+    {
+      "id": "conditions",
+      "question": "Which job suits a person who wants fewer last-minute changes?",
+      "answer": "Choose by the setting and the staffing rules rather than the title alone. An outpatient aide role can offer a defined schedule while still requiring fast room changes. A therapist position can have blocks of scheduled sessions plus unexpected delays or notes at the end of the day. Ask to see a sample weekly timetable with time for room support or documentation, then test it against your commute and other commitments."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "U.S. occupational roles and work settings",
+      "links": [
+        {
+          "label": "BLS occupational therapy aides and assistants",
+          "href": "https://www.bls.gov/ooh/healthcare/occupational-therapy-assistants-and-aides.htm"
+        },
+        {
+          "label": "BLS recreational therapists",
+          "href": "https://www.bls.gov/ooh/healthcare/recreational-therapists.htm"
+        },
+        {
+          "label": "O*NET occupational therapy aides",
+          "href": "https://www.onetonline.org/link/summary/31-2012.00"
+        },
+        {
+          "label": "O*NET recreational therapists",
+          "href": "https://www.onetonline.org/link/summary/29-1125.00"
+        },
+        {
+          "label": "San Francisco public Therapy Aide classification",
+          "href": "https://careers.sf.gov/classifications/?classCode=2554&setId=COMMN"
+        },
+        {
+          "label": "Patton State Hospital recruitment example",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=487839"
+        },
+        {
+          "label": "VA recreation therapist qualifications",
+          "href": "https://www.va.gov/OHRM/QualificationStandards/HT38/0638-RecreationandCreativeArtsTherapist.pdf"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 national employee wages",
+      "links": [
+        {
+          "label": "O*NET occupational therapy aide wage table",
+          "href": "https://www.onetonline.org/link/localwages/31-2012.00"
+        },
+        {
+          "label": "O*NET recreational therapist wage table",
+          "href": "https://www.onetonline.org/link/localwages/29-1125.00"
+        },
+        {
+          "label": "BLS survey method and coverage",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "State and certification boundaries",
+      "links": [
+        {
+          "label": "California Board of Occupational Therapy",
+          "href": "https://bot.ca.gov/board_activity/laws_regs/cc_regulations.shtml"
+        },
+        {
+          "label": "NCTRC certification standards",
+          "href": "https://nctrc.org/wp-content/uploads/CertificationStandards.pdf"
+        },
+        {
+          "label": "North Carolina statute",
+          "href": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_90C/GS_90C-27.html"
+        },
+        {
+          "label": "Utah Division of Professional Licensing",
+          "href": "https://commerce.utah.gov/dopl/recreational-therapy/apply-for-a-license-therapeutic-recreation-specialist/"
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Public records and software examples",
+      "links": [
+        {
+          "label": "CMS occupational therapy aide reporting definition",
+          "href": "https://www.cms.gov/files/document/pbj-policy-manual-v2-8-august-2026.pdf#page=18"
+        },
+        {
+          "label": "CMS therapeutic recreation specialist reporting definition",
+          "href": "https://www.cms.gov/files/document/pbj-policy-manual-v2-8-august-2026.pdf#page=19"
+        },
+        {
+          "label": "Microsoft SharePoint list and library versioning",
+          "href": "https://support.microsoft.com/en-us/sharepoint/lists/documents-and-library/how-versioning-works-in-lists-and-libraries"
+        }
+      ]
+    }
+  ]
+}

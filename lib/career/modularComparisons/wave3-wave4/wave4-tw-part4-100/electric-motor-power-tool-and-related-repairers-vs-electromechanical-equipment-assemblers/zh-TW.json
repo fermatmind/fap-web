@@ -1,0 +1,613 @@
+{
+  "pairId": "electric-motor-power-tool-and-related-repairers-vs-electromechanical-equipment-assemblers",
+  "locale": "zh-TW",
+  "title": "電機與電動工具修理工 vs 機電設備組裝工：一顆馬達返修，另一套要照圖裝好，你想接哪張單？",
+  "description": "比較臺灣電機與電動工具維修、機電設備組裝的送修工單、圖面與首件檢驗。分清維修件可交還、製令可交驗及薪資證照的效力。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "一顆拆回來的馬達停在維修桌，你得先查它是誰報修、原問題能否重現。隔壁組裝站也拿到馬達，這顆要跟著一套新模組交驗，料件和圖面版本都要對。電機與電動工具修理工的交付是同一序號可追查的送修結果；機電設備組裝工的交付是按當版製令備齊或裝好的組件，連同首件檢驗用的紀錄。",
+    "roleA": {
+      "badgeTitle": "電機與電動工具修理工",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "可查電動工具維修技術員、馬達維修、電機技術服務。品牌售後會核保固資料，工業電機維護則要查工位和受派設備；工作場域有差別。",
+      "keywords": "銘牌、繞組、軸承、送修工單"
+    },
+    "roleB": {
+      "badgeTitle": "機電設備組裝工",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "可查馬達組裝、機電設備組裝、機台組裝技術員。職缺若還寫配線、保養或試機，先問各項實際責任和班表怎麼分。",
+      "keywords": "裝配圖、物料清單、工藝卡、首件檢驗"
+    },
+    "interviewBoundaryTitle": "用工單與圖面問清楚權責",
+    "interviewBoundaryQuestions": [
+      "修理完成後由誰複檢、向客戶說明及批准交還？能看一份去識別的工單結構嗎？",
+      "首件發現料件和物料清單版本不一致，誰決定替代，誰核對送驗結果？"
+    ],
+    "riasecBoundaryNote": "兩個固定職業的何倫前三碼都是 RCI。可用興趣辨認自己喜歡靠資訊找故障，還是把大量細節對成同版結果；實際要用到的技術、資格及安全授權仍要分開核對。"
+  },
+  "topology": {
+    "title": "用同一張生產需求分清舊件、新件和批准",
+    "summary": "返修人員回答原本那一件改了什麼，組裝站回答哪一組新件符合本版資料。若要把返修馬達帶回產線，兩份文件都保留明確的身份，不沿用另一端的完成訊號。",
+    "ariaLabel": "用同一張生產需求分清舊件、新件和批准",
+    "leftZoneTitle": "維修接件與交還",
+    "rightZoneTitle": "組裝配料與送驗",
+    "centerZoneTitle": "交接",
+    "leftSteps": [
+      {
+        "title": "核實送修件身分",
+        "detail": "以外觀、銘牌、序號和送修工單對上客戶提到的症狀。品項對不回去時先找原受理紀錄，避免把另一件的照片或維修履歷合進來。"
+      },
+      {
+        "title": "找同一件的修理證據",
+        "detail": "繞組、軸承及其他零件各有不同的工作紀錄。用文件辨識修理人寫了什麼、換料是否獲准、哪項仍待檢，不憑一個相似症狀推定故障原因。"
+      },
+      {
+        "title": "讓交還資料可追查",
+        "detail": "把修理內容及複檢結果交有權人員核對。保固、報價和交件狀態有不同窗口，缺簽認需要追回同一序號的紀錄。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "對準製令所用版本",
+        "detail": "核裝配圖、物料清單及工藝卡對應的製令。相似外形的料件也須比料號或版本，避免上一批剩料混入新案。"
+      },
+      {
+        "title": "記錄工位完成狀態",
+        "detail": "按內部工藝卡做組裝並留存工位資料。識別到版本不同時，先記料袋標籤和圖面來源，由有權人員查是否存在已批准的變更。"
+      },
+      {
+        "title": "把一致性送給品管",
+        "detail": "首件檢驗要能回到該台或該批實物，以及適用圖面。組裝完成、記錄填完和品質放行分欄，品管依核可程序接手。"
+      }
+    ],
+    "upperBridge": {
+      "title": "返修件要回產線",
+      "line1": "核同一序號的維修與複檢結果。",
+      "line2": "再讓工位確認本案是否允許納入。"
+    },
+    "lowerBridge": {
+      "title": "新裝站發現料差",
+      "line1": "寫明圖面、標籤與製令版本。",
+      "line2": "工程及品管處理其權責內的事項。"
+    }
+  },
+  "matrix": {
+    "title": "把兩個工位放在一起看",
+    "summary": "先看交付、工具、權責與工作環境。收到同時列組裝與維護的職缺，再比後三列的受訓、場域與責任範圍，問一週中會接哪幾張單。",
+    "roleAColumn": "電機與電動工具修理工",
+    "roleBColumn": "機電設備組裝工",
+    "expandButtonLabel": "展開其餘 3 列",
+    "collapseButtonLabel": "收合補充維度",
+    "rows": [
+      {
+        "id": "scope",
+        "dimension": "當班實際產出",
+        "roleA": "修理工位交出同一序號的故障線索、已處理部位與複檢紀錄。工具售後另可能涉及保固資料及交還通知，要跟技術結果各自留下索引。",
+        "roleB": "產線或工位交出符合當版裝配圖、物料清單與工藝卡的組件，附首件檢驗需要的料號和序列資訊。不同產品各有要留下的欄位。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具與材料",
+        "roleA": "銘牌、手工具、量測儀器與送修工單都是核對載體。接到軸承或繞組相關工作時，先能指出工單哪一欄辨認零件和所需佐證。",
+        "roleB": "裝配圖、物料清單、工藝卡與治具，搭配標籤、量具和檢驗紀錄。治具的設定及工位檢查按現場受訓及工作指引，本文只比較工具角色。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "交件或變更由誰決定",
+        "roleA": "維修人可交故障與處置紀錄。保固是否採認、報價是否獲顧客確認，以及複檢後能否交還，按品牌流程或雇主分工辦理。",
+        "roleB": "組裝人交出工位完成及量測紀錄。遇到替代件先交工程或授權窗口，品質人員按任務及書面要求檢查結果，工位完成不能直接當成首件放行。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tradeoff",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "單件舊機有污損、先前改裝或故障不易重現，遇到臨時換修順序及顧客催件也要能回覆。工業維修比小型工具售後還需核搬運、到場及待命的工時。",
+        "roleB": "新件工作可能反覆按相同規格完工，要求長時間維持準確。大型電機的舉放、配線空間和站立負荷，應看當班輪替、搬運輔助與實際件重。",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "在哪類雇主找職缺",
+        "roleA": "可查品牌授權售後、電機整修或工業設備服務。工具售後依產品和保固處理，設備服務的工位還可能配合客戶停機期或備件供應。",
+        "roleB": "可查製造廠、馬達廠、設備整機組裝及小批量工位。雇主個案有把馬達組裝與產線設備維護放在同一份職缺的做法，兩項各佔多少要實問。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "入門與轉職的分水嶺",
+        "roleA": "先看能否用序號把可見症狀、原紀錄和待核分開寫。選修配線或其他證照課程時，確認能否發展到工位需要的維修及複檢能力。",
+        "roleB": "先看能否識圖、查料及留下可由品管回溯的欄位。機電整合有公開檢定規範可參考，新人由誰帶首件及何時能輪到驗證則看雇主。",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "待半年後會交哪些東西",
+        "roleA": "想往維修判讀走，查能不能接到完整故障案例、修前與修後比對，以及和複檢端一起追原因。只做收件、清潔和打包，累積的是售後流程經驗。",
+        "roleB": "想往設備製造或品質方向，查是否能追圖面變更、物料差異與首件回報。只負責固定一個裝配動作，與理解整臺工位如何出驗有一段距離。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "返修馬達回來了，新模組的料袋卻是舊版",
+    "summary": "一個製造案同時收到返修馬達和新模組備料。工單說已處理零件，紙上還沒找到複檢簽認。新模組的束線袋也和本版工藝卡來源不同。",
+    "triggerLabel": "交接事件：",
+    "triggerBody": "點收端先把原序號與新組件的製令拆開。返修件的待查欄及新組件的料件差異，交各自的帶班窗口，任何實際設備變更需走雇主規程。",
+    "triggerCaveat": "以下為紙面情境，用來練文件交接。文書通過、品管驗收及工位安全是分開確認的事項。",
+    "rows": [
+      {
+        "stage": "返修桌回報",
+        "roleLabel": "修理工",
+        "tone": "roleA",
+        "verifiedFacts": "找得到同號銘牌與工單上的已登錄處置。",
+        "openGaps": "無法確認該次複檢已簽認，不能把處置完成當成已交件。",
+        "actionAndApproval": "維修帶班人員收件，受指派品檢員追查原欄及紀錄來源。"
+      },
+      {
+        "stage": "備料回查",
+        "roleLabel": "組裝工",
+        "tone": "roleB",
+        "verifiedFacts": "製令和裝配圖可辨識，零件袋上的版次可比對。",
+        "openGaps": "不同版料件尚未確認是否經批准，責任不能由外觀推定。",
+        "actionAndApproval": "組裝領班審閱錯版紀錄，由有權人員確認替代與批准版本，受指派物料員核對清單。"
+      },
+      {
+        "stage": "文件交到品質端",
+        "roleLabel": "品檢或帶班",
+        "tone": "roleB",
+        "verifiedFacts": "可把返修工單、製令和兩張疑點各自分開。",
+        "openGaps": "是否允許投入產線以及首件結果都仍待核。",
+        "actionAndApproval": "有權人員按兩案條件留存回覆，後續才更新可交件或可供首件檢驗狀態。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "這筆交接的驗收條件",
+    "recoveryAcceptanceCriteria": "用同號複檢紀錄封存返修資料，用正確版本料件與工程回覆結束備料查核。兩筆均需在原卡保留接手和簽認資料，後續實件處置由具權責者判斷。",
+    "defenseLayerNote": "修理工有自己的回件結果，組裝工有自己的物料追溯，合流時先看這兩種證據是否各自齊全。文件狀態本身不授權上工或復電。"
+  },
+  "payAndCerts": {
+    "title": "用工作型態分開看薪資與證照",
+    "summary": "電動工具品牌售後、電機維護與產線組裝可能使用不同的計酬成分。先比較全時受僱資料，再讀班別、待命、和雇主如何考核獨立責任。",
+    "salaryHeading": "同一張表能否拆出兩個職務的收入",
+    "salaryBody": "勞動部職類別薪資調查表 3 列有電機、電子技術員、產業用機器維修人員，以及技藝、機械設備操作及組裝母類。表 5 的電力設備及配備製造、機械設備製造及產業用機械設備維修及安裝是行業背景，表 9、表 20 只能補批零售後及個人用品維修的較廣觀察。全時受僱的民國 114 年 7 月經常性薪資為新臺幣元，113 年全年薪資所得另為新臺幣萬元。同欄可比但沒有兩個精確職名的同城同級數，不可拿代理群組相減，混在同一母類時也沒有兩套數。\n\n修理工若受僱，先拆底薪、值班、到場出勤、技能加給或績效，有些雇主另列特定資格與非工時出勤津貼。品牌維修費或獨立工作室營收需扣料件、場所與返工成本，跟員工薪資不同。組裝端則分全時或計時、日夜班、延長工時，以及書面約定的產線或職等給付。個別製造職缺同時列組裝和配合維護，應確認進到工位後怎麼算時間。\n\n對照同城、同級且責任相近的聘書，先把相同保證月數及正常工時算成一組，另算夜班和臨時停機待命。把通勤、出差餐宿與自己負擔的工具費另列，向雇主查清跨工位、輪班津貼及績效落在何種書面條件。資格加給有門檻時先核何時生效，以及調離職務後是否仍給付。",
+    "certs": [
+      {
+        "name": "機電整合技術士",
+        "officialScope": "公開的機電整合職類規範以圖面、機械零組件、裝配、控制與調整等能力為範圍。115 年有機電整合丙級實際檢定公告。",
+        "workplaceBoundary": "檢定是技能證明。進到設備廠是否分派首件、能否試車或擔任品質簽認，得由工廠按實際職務安排。",
+        "verificationTips": "同時看當年度簡章與目標職缺。若公司有證照加給，要問清認列的級別及所負任務。",
+        "officialLinks": [
+          {
+            "label": "機電整合職類技能檢定規範",
+            "href": "https://ws.wda.gov.tw/Download.ashx?n=MTcwMDDmqZ%2Fpm7vmlbTlkIgtMTA4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvMTAyMzkvOTkxMTcvMjAxOTA1MzAxNDU3NTkwLnBkZg%3D%3D#page=2",
+            "note": "公開版的組立、識圖與儀表能力要求。"
+          },
+          {
+            "label": "勞動力發展署機電整合報檢樣本",
+            "href": "https://yct168.wda.gov.tw/News_Content.aspx?n=3457B06B7217EC61&s=A39EBB060378B4DE&sms=9F8CD839BDD2F62F",
+            "note": "民國 115 年第六梯次機電整合丙級列表。"
+          }
+        ]
+      },
+      {
+        "name": "品牌授權維修與保固受理",
+        "officialScope": "品牌個案列授權維修中心及保固卡或購買證明，受理憑證隨品牌條款調整。",
+        "workplaceBoundary": "服務中心在品牌制度內受理工具，這項安排與個人技術士證效力不同。報價、能否保固及交還核准仍有組織內部分工。",
+        "verificationTips": "先核雇主是否為指定服務點，查工具種類、非保固件和複檢由誰分件。",
+        "officialLinks": [
+          {
+            "label": "博世臺灣電動工具授權維修中心",
+            "href": "https://www.bosch-pt.com.tw/tw/zh/service/after-sales-service/authorized-service-centres/",
+            "note": "品牌個案的送件和保固證明。"
+          },
+          {
+            "label": "博世臺灣維修與保固問答",
+            "href": "https://www.bosch-pt.com.tw/tw/zh/service/after-sales-service/faq/",
+            "note": "送件憑證與授權服務邊界。"
+          }
+        ]
+      },
+      {
+        "name": "現場停電作業與復電責任",
+        "officialScope": "對適用的電路開路後作業，職業安全衛生設施規則要求雇主依法安排相應措施。",
+        "workplaceBoundary": "工位修理或裝配的指派不等於可以自主處置電力系統。遇到電氣作業要循雇主制度及指定權責；書面試做不涉及這些操作。",
+        "verificationTips": "應聘先問工作是桌面件、設備服務或廠內工程，以及誰有權安排與確認相關作業。",
+        "officialLinks": [
+          {
+            "label": "職業安全衛生設施規則的停電作業條文",
+            "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=254",
+            "note": "雇主安全措施與作業邊界，不作本題操作流程。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "把錄取條件與給付寫清楚",
+    "interviewChecklistQuestions": [
+      {
+        "label": "固定給付",
+        "question": "正式出勤或受訓期間有哪些保證給付？"
+      },
+      {
+        "label": "停機及夜班",
+        "question": "臨時到場、夜班、跨站支援怎麼排班與紀錄？"
+      },
+      {
+        "label": "資格與職等",
+        "question": "檢定、獨立返修或負責首件哪些和職等相關？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "各用一組條件反問雇主",
+    "summary": "技能選項看你想把哪種候件查清，條件選項看你能否接受現場節奏。先各選一項，確認雇主能說明工位與權責。",
+    "skillsHeading": "我想練的第一種交付",
+    "conditionsHeading": "哪些工件、班次與責任我能接",
+    "skillsOptions": [
+      {
+        "id": "serial",
+        "label": "追同一序號的紀錄",
+        "summary": "先把客戶描述、產品身分和已查狀態分別留存。若回來的工單只有寫「處理完成」，能用原序號請對方補上複檢資料。",
+        "interviewQuestions": [
+          "收件先核的欄位有哪些？",
+          "非保固件的報價由誰回覆？"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "bom",
+        "label": "判斷版本是否為同一組",
+        "summary": "看見物料清單與零件袋不一致時，分別記版本和料號。有核准的替代件才按授權留下依據，不能把相似外觀當成相同料件。",
+        "interviewQuestions": [
+          "工程變更由什麼方式通知工位？",
+          "首件資料由哪一班收回？"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "evidence",
+        "label": "交出能回查的缺件",
+        "summary": "用工單欄位、標籤或圖面還原問題，讓接手機構知道缺的是先前查驗還是目前資料。日後若有人更新，仍可辨認原紀錄。",
+        "interviewQuestions": [
+          "誰處理缺簽、缺料或版本錯誤？",
+          "工位誰負責寫與核兩個欄位？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "old",
+        "label": "承受未能立即找到原因",
+        "summary": "舊機可能故障不穩定，客服同時在等交期。要問店內每天如何排隊、誰分急件、需要自己接電話多久，才能看出偏好的是故障分析還是專注手作。",
+        "interviewQuestions": [
+          "故障沒有重現時，客戶通知如何處理？",
+          "同一件跨不同班次時，誰保管原始紀錄？"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "line",
+        "label": "維持工位節奏及準確",
+        "summary": "問實際工件大小、站立與搬運輔具、班別和工位輪調。還要分清同工位是否只組一個部位，或有機會從配料查到首件回覆。",
+        "interviewQuestions": [
+          "有份代表性裝配流程能面試時說明嗎？",
+          "帶訓後多久會看到品質回報？"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "site",
+        "label": "核對工區是否會切換",
+        "summary": "若補修與新製造同時發生，先問需不需要出差、配合客戶停機或支援另一產線。指定人員的安全和品質責任要能在工作安排找到。",
+        "interviewQuestions": [
+          "哪些工作需要到客戶現場？",
+          "臨時切換工位時怎麼記錄交接和工時？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "一件修回去的零件與一件新裝好的零件，各有哪些資料要留？",
+      "哪些工作完成訊號要再有品質或工程覆核？"
+    ],
+    "crossTrackNote": "一張職缺寫兩端時，責任可能落在同一人。面試時以實際文件和批准權把返修、帶班及首件條件分開問。",
+    "offlinePrintHint": "把可公開的工位名稱和自己能交的紀錄寫到工作表。帶到面試查環境、輪調和訓練，勿要求帶走雇主的內部文件。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘寫兩張機電交接卡",
+    "summary": "選一軌，寫給值班窗口的紙上紀錄。問題只需看單據、標籤和版本，無實物及通電操作。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開資料：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "博世臺灣電動工具授權維修中心",
+        "href": "https://www.bosch-pt.com.tw/tw/zh/service/after-sales-service/authorized-service-centres/",
+        "note": "品牌個案的送件和保固證明。"
+      },
+      {
+        "label": "機電整合職類技能檢定規範",
+        "href": "https://ws.wda.gov.tw/Download.ashx?n=MTcwMDDmqZ%2Fpm7vmlbTlkIgtMTA4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvMTAyMzkvOTkxMTcvMjAxOTA1MzAxNDU3NTkwLnBkZg%3D%3D#page=2",
+        "note": "公開版的組立、識圖與儀表能力要求。"
+      },
+      {
+        "label": "勞動力發展署機電整合技能競賽說明",
+        "href": "https://worldskillstw.wdasec.gov.tw/about/adaptive-testing",
+        "note": "從設計圖、文件及器材查核組裝要求。"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummary": "D6 的 14:20 返修單 R3 依單需三份紀錄。M-61 銘牌相符，軸承更換紀錄已登錄，複檢簽認欄空白。維修帶班審閱，由受指派的品檢員追複檢。\n\n同工區 14:10 首件工藝卡 K2 要第 5 版三行。底座、機電驅動組件同為第 5 版；束線標籤袋為第 4 版。組裝領班審閱，受指派物料員查批准版資料。資材沒說明何以出現舊版，品管也還沒有提供放行狀態。",
+    "taskA": {
+      "title": "寫返修件的待查短單",
+      "instruction": "列出原單、時點、序號、已有資料和所需分母。說明缺欄、交誰審閱及哪位受指派人員查回。"
+    },
+    "taskB": {
+      "title": "把首件版差交給領班",
+      "instruction": "列首件卡時點、版本、相符行數與分母。指出哪一行有差異，明確保留原因及放行未知，寫出返查與審閱責任。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "共用項與所選軌的評分都符合才通過。題卡沒有列出的狀態請留空並註明待核。",
+    "rubricItems": [
+      "共用：寫出工區、文件、時點和本表分母，標明計數單位。",
+      "共用：區分待核與已登錄，留對應的審閱及受指派返查人。",
+      "A軌：列銘牌、處置紀錄和未簽認的複檢欄。",
+      "A軌：不把更換紀錄視同複檢通過，返查連到 R3。",
+      "B軌：依第 5 版確認哪兩行相符、哪一行為版差。",
+      "B軌：記錄原因及品管狀態待查，回覆連到 K2。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerA": "D6 在 14:20 的返修單 R3 應具 3 份紀錄，M-61 銘牌核對和軸承更換登錄已齊，為 2／3 份。複檢欄沒簽認，不能當成複檢通過。先交維修帶班審閱，請受指派品檢員追查 R3 複檢欄，將結果與回覆時間留在原單。",
+    "sampleAnswerB": "D6 在 14:10 的 K2 依第 5 版應核 3 行，底座與機電驅動組件同版，2／3 行相符；束線標籤為第 4 版，原因及品質放行都待查。交組裝領班審閱，請受指派物料員查批准版資料，保留原標籤並把回覆連回 K2。"
+  },
+  "tools": {
+    "title": "下一步怎麼查",
+    "summary": "從你手上還缺的決策材料開始。",
+    "cards": [
+      {
+        "id": "riasec",
+        "tone": "neutral",
+        "badge": "先找方向",
+        "meta": "何倫興趣測驗 60 題",
+        "title": "先找想多做的任務",
+        "description": "先辨認想長時間追單件故障，還是喜歡照圖把一批工件做整齊。",
+        "purposeHint": "改看同一興趣也能接觸的其他工作。",
+        "ctaLabel": "看何倫興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "workstyle",
+        "tone": "accent",
+        "badge": "核對條件",
+        "meta": "職涯規劃與工作風格測驗 94 題",
+        "title": "整理希望的工作方式",
+        "description": "問自己能否接受返修的不確定、工位重複性和實際班表，找一個具體條件。",
+        "purposeHint": "挑一項工作條件留到面試查證。",
+        "ctaLabel": "核對工作方式",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "tone": "roleA",
+        "badge": "再比一組",
+        "meta": "職業對比",
+        "title": "換一對職業看交付物",
+        "description": "若想留在機電領域，可以再對照售後維護、組裝或品管等不同交付。",
+        "purposeHint": "只保留本次尚未解決的一個取捨。",
+        "ctaLabel": "挑另一組對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "tone": "roleB",
+        "badge": "安排查證",
+        "meta": "職涯興趣工作表",
+        "title": "帶著確切問題去現場訪談",
+        "description": "在表上記下證照的作用、誰在現場確認權限和你想做的第一份工單。",
+        "purposeHint": "記下能證實或推翻原先想法的文件。",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "完整職業檔案",
+    "profileLinks": [
+      {
+        "label": "電機與電動工具修理工",
+        "href": "/zh-TW/career/jobs/electric-motor-power-tool-and-related-repairers"
+      },
+      {
+        "label": "機電設備組裝工",
+        "href": "/zh-TW/career/jobs/electromechanical-equipment-assemblers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "work",
+      "question": "兩種工作都摸馬達，差在哪？",
+      "answer": "維修接手一件已有症狀與履歷的馬達，先確定同號及要查哪種故障紀錄。組裝站的馬達可能只是新設備的一個料件，重點在是否依當版圖面和物料清單完成。即使做完兩邊的手作，交件和送驗仍須按不同條件留證。"
+    },
+    {
+      "id": "pay",
+      "question": "同城的返修工位與組裝工位，薪資怎麼看？",
+      "answer": "先換算正常工時與保證月數，再分拆外勤、待命或輪班津貼和各項績效。查明有沒有技能或職等差異，例如何時能獨立追回件、帶首件或負責版本例外。若職缺一直只打包維修件或重複固定一個動作，問何時能接到核心交付。比較同一期間的保證本薪、加班條件、浮動量和通勤餐宿自付項，再問哪一筆有書面給付。"
+    },
+    {
+      "id": "repair",
+      "question": "有機電整合證照就能在授權維修點工作嗎？",
+      "answer": "檢定能證明規範範圍內的技能，雇用與授權仍要核該修理點的產品分工及帶訓。有些工位只處理維修，保固、客戶報價與交件由其他人負責；先對照職缺是否要求分析、換料或複檢。"
+    },
+    {
+      "id": "mixed",
+      "question": "馬達組裝還寫設備維護，怎麼確認偏哪邊？",
+      "answer": "看班末主要要交新件組裝、還是維護紀錄。台灣就業通有一份馬達組裝職缺同列配合設備保養。面試可問一週內的主工作、維護是跟班還是獨立，以及需要配合停機到什麼程度。"
+    },
+    {
+      "id": "automation",
+      "question": "2026 年查料、看工單和 AI 可以協助到哪？",
+      "answer": "以已知編號查重、對比物料清單及整理工單狀態，可以用規則或文字工具輔助。圖面版本的核准、未知複檢和實際是否合格，不能從工具建議或照片直接認定。涉及客戶設備及內部圖面，要依雇主資料規範，無可依據的臺灣職務替代比例。"
+    },
+    {
+      "id": "safety",
+      "question": "返修件看起來裝好了，能否直接回產線？",
+      "answer": "先回查原序號的複檢紀錄與本次設備或新模組的用料條件。組裝站如果面對新舊版差異，還需有權人員核准。設備接回產線與任何相關電氣作業應按雇主安排，工單已登錄部分工作不會讓缺漏自動消失。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "role",
+      "title": "固定工種及臺灣雇用案例",
+      "links": [
+        {
+          "label": "O*NET 電機與電動工具維修工種",
+          "href": "https://www.onetonline.org/link/summary/49-2092.00",
+          "note": "維修工作中的馬達、零組件與故障辨識。"
+        },
+        {
+          "label": "O*NET 機電設備組裝工種",
+          "href": "https://www.onetonline.org/link/details/51-2023.00",
+          "note": "以圖面、規格及組裝要求定位工種。"
+        },
+        {
+          "label": "博世臺灣電動工具授權維修中心",
+          "href": "https://www.bosch-pt.com.tw/tw/zh/service/after-sales-service/authorized-service-centres/",
+          "note": "品牌個案的送件和保固證明。"
+        },
+        {
+          "label": "科尼設備組裝與拆卸職缺",
+          "href": "https://job.taiwanjobs.gov.tw/internet/jobwanted/company_desc2.aspx?EMPLOYER_ID=1081622&jumpArea=TuJobList",
+          "note": "大型設備工作、實際搬運條件與個案福利。"
+        },
+        {
+          "label": "富田電機馬達組裝職務",
+          "href": "https://job.taiwanjobs.gov.tw/internet/index/JobDetail.aspx?EMPLOYER_ID=46786&HIRE_ID=14783611&R2=11",
+          "note": "職缺同列組裝及配合產線設備維護。"
+        },
+        {
+          "label": "博世臺灣維修與保固問答",
+          "href": "https://www.bosch-pt.com.tw/tw/zh/service/after-sales-service/faq/",
+          "note": "送件憑證與授權服務邊界。"
+        }
+      ]
+    },
+    {
+      "id": "training",
+      "title": "技能檢定與安全規範",
+      "links": [
+        {
+          "label": "機電整合職類技能檢定規範",
+          "href": "https://ws.wda.gov.tw/Download.ashx?n=MTcwMDDmqZ%2Fpm7vmlbTlkIgtMTA4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvMTAyMzkvOTkxMTcvMjAxOTA1MzAxNDU3NTkwLnBkZg%3D%3D#page=2",
+          "note": "公開版的組立、識圖與儀表能力要求。"
+        },
+        {
+          "label": "勞動力發展署機電整合報檢樣本",
+          "href": "https://yct168.wda.gov.tw/News_Content.aspx?n=3457B06B7217EC61&s=A39EBB060378B4DE&sms=9F8CD839BDD2F62F",
+          "note": "民國 115 年第六梯次機電整合丙級列表。"
+        },
+        {
+          "label": "勞動力發展署機電整合技能競賽說明",
+          "href": "https://worldskillstw.wdasec.gov.tw/about/adaptive-testing",
+          "note": "從設計圖、文件及器材查核組裝要求。"
+        },
+        {
+          "label": "職業安全衛生設施規則的停電作業條文",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060009&flno=254",
+          "note": "雇主安全措施與作業邊界，不作本題操作流程。"
+        },
+        {
+          "label": "勞動基準法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001",
+          "note": "工資給付、明細及延時工資。"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "臺灣全時職類薪資表",
+      "links": [
+        {
+          "label": "勞動部職類別薪資調查表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "電機與機械維修、組裝母類的全體資料。"
+        },
+        {
+          "label": "勞動部職類別薪資調查表 5",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435005.ods",
+          "note": "依電力設備、機械設備製造及產業維修分欄。"
+        },
+        {
+          "label": "勞動部職類別薪資調查表 9",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435009.ods",
+          "note": "品牌售後依雇主業別備查。"
+        },
+        {
+          "label": "勞動部職類別薪資調查表 20",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435020.ods",
+          "note": "個人及家庭用品維修為寬類。"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "四週紙面作品",
+    "title": "四週練習寫出兩種可核的機電紀錄",
+    "summary": "以品牌公開受理說明、技能規範和自製文件做紙面作品，不拆實機、不調整設備，也不填寫可被當成正式驗收的文件。",
+    "tracks": [
+      {
+        "id": "track-a",
+        "title": "返修工單作品",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "依品牌維修受理資料畫出送件識別清單，分出產品、購買證明、症狀與可能缺件。用二個樣本證明可依序號追到同一件。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "設計三張不同狀態的維修紀錄，一張只有收件、一張已記處置、另一張有回查窗口。讓看表的人指出每筆還缺什麼，不做故障的實際測試。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "依職業原件的工種範圍，比較工具售後與設備維修的工單範圍，畫出誰看技術資料、誰確認報價、誰轉達交件。用一個跨班案例驗證沒有混權責。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "寫一頁備用件更換後的文件稽核表，只列證明、未確認與需通知者。由朋友比對三份紙卡，能找到原序號及需再確認的欄位即完成。"
+          }
+        ]
+      },
+      {
+        "id": "track-b",
+        "title": "新製造組裝文件",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "依機電整合技能規範挑組立圖欄位，自製一頁零件號與圖面版次表。查同名但不同版的兩組料，把差異條目和材料來源分開。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "寫一份紙面組裝工藝卡及入站資料核對，列出哪些欄位由工位填、哪些由品質接手。將資料順序打亂後仍可以找回製令與對應版本。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "自製兩套不同版本的物料清單，對照表只保留版本差異與需回報窗口。回顧時列出一個不能自作決定的替代料，以驗證是否知道批准界線。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "畫一張首件到送驗的文件圖，包含組件識別、工位完成、尺寸紀錄及審閱窗口。測試能否分出資料齊備和品管正式放行兩種狀態。"
+          }
+        ]
+      }
+    ]
+  }
+}

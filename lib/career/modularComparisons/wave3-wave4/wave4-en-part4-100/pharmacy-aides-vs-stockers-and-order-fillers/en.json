@@ -1,0 +1,573 @@
+{
+  "locale": "en",
+  "pairId": "pharmacy-aides-vs-stockers-and-order-fillers",
+  "shortTitle": "Pharmacy Aides vs. Stockers and Order Fillers",
+  "title": "Pharmacy Aides vs. Stockers and Order Fillers: Pharmacy Support or Inventory Fulfillment?",
+  "description": "Compare pharmacy aide and stocker or order filler work in the U.S., from pharmacist-supervised handoffs to shelf replenishment, pay, qualifications and a paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "thirtyDay": true,
+    "ai": false
+  },
+  "hero": {
+    "directAnswer": "Choose pharmacy aide work if you want inventory and clerical work close to a pharmacy counter and can keep track of what belongs with a pharmacist. Choose stocking or order filling if you want your shift to revolve around shelf availability, bin locations or getting the right items into an order. A drugstore building can contain both jobs. Ask which team owns the work, what record you leave at the end of a shift and who handles a problem you cannot close.",
+    "roleA": {
+      "badgeTitle": "Keep the pharmacy support queue clear",
+      "riasecLabel": "Holland CER",
+      "aliases": "Pharmacy Aide, Pharmacy Clerk, Pharmacy Assistant",
+      "keywords": "Supply discrepancy, packing slip, pharmacist referral"
+    },
+    "roleB": {
+      "badgeTitle": "Match the item, location and quantity",
+      "riasecLabel": "Holland CRE",
+      "aliases": "Stocker, Stock Clerk, Order Picker, Order Filler",
+      "keywords": "SKU, inventory adjustment, case pack, short pick"
+    },
+    "riasecBoundaryNote": "The Holland labels summarize different interest patterns. The common C connects to orderly records in either role, while the remaining letters may help you ask whether customer-facing interruptions or material handling feels like the better fit. A profile leaves accuracy, stamina and legal eligibility to separate checks.",
+    "interviewBoundaryTitle": "Find out which side of the counter the job covers",
+    "interviewBoundaryQuestions": [
+      "If I see a count mismatch in the first week, which record can I enter myself and who determines whether anything should be corrected?",
+      "How much of this assignment is shelf replenishment, stockroom or order work, and how much is at the pharmacy counter?",
+      "Which credential, training completion or supervised status needs to be in place before my first assigned shift?"
+    ]
+  },
+  "topology": {
+    "title": "Follow a box of supplies from receiving to its destination",
+    "summary": "A packing slip says what the supplier reported. A purchase order says what the organization requested. A verified receipt says what staff actually saw. Start with those three views of the same delivery. The pharmacy aide hands a pharmacy-side supply issue to a supervisor. The stock worker preserves any stockroom discrepancy so the inventory team can locate it.",
+    "ariaLabel": "A pharmacy supply handoff and general stock handoff on two sides of a receiving record",
+    "leftZoneTitle": "Pharmacy supply and counter support",
+    "leftSteps": [
+      {
+        "title": "Identify the assigned task",
+        "detail": "A delivery can include pharmacy packaging supplies alongside general merchandise. Identify the destination and keep the related purchase order or supply request with the paperwork. At the counter, recognize when a customer question needs a pharmacist."
+      },
+      {
+        "title": "Record the discrepancy in plain language",
+        "detail": "If the supply quantity differs, write what the packing slip says and what staff counted. Record the unit and source of the number. Use the designated pharmacy-side record and keep patient information outside a general supply note."
+      },
+      {
+        "title": "Give the issue to its owner",
+        "detail": "Preserve the open status and the name of the licensed pharmacist or supervisor designated to review it. If the issue is clerical, confirm who can post an approved correction. A pending referral stays visible until someone acknowledges the handoff."
+      }
+    ],
+    "centerZoneTitle": "Shared reference, different destination",
+    "upperBridge": {
+      "title": "At arrival",
+      "line1": "Match the purchase order and packing slip",
+      "line2": "Record the package unit beside the count"
+    },
+    "lowerBridge": {
+      "title": "If something is missing",
+      "line1": "One receiving exception links both views",
+      "line2": "Each team follows its own approval path"
+    },
+    "rightZoneTitle": "Stockroom, shelf and order station",
+    "rightSteps": [
+      {
+        "title": "Check SKU and shelf or bin location",
+        "detail": "The same-looking packaging can contain different quantities. Tie each requested SKU to the location and packaging level printed on the pick ticket or shelf record. Keep the unit attached to every count."
+      },
+      {
+        "title": "Replenish or stage the actual quantity",
+        "detail": "A shelf assignment ends with items in their intended location. An order assignment ends with goods ready for the next fulfillment step. In either setting, record any quantity you could not supply so the next person can see what remains."
+      },
+      {
+        "title": "Route a short pick or count difference",
+        "detail": "A scanning system can associate the exception with a SKU and bin. The stocker or order filler writes the observation. Inventory control follows its own approval process to correct a balance or revise a pick."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you actually hand off",
+    "summary": "Look for the day-to-day owner, the tools you use and the frustrations you will be expected to tolerate. The same job ad can mention stocking and customer requests without showing where decision authority sits. A five-minute conversation about an error on a busy shift will tell you more than a list of qualities such as being organized.",
+    "roleAColumn": "Pharmacy aide",
+    "roleBColumn": "Stocker or order filler",
+    "expandButtonLabel": "Show three more dimensions: Decision authority, Entry and training, Work settings",
+    "collapseButtonLabel": "Hide Decision authority, Entry and training, Work settings",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Work product",
+        "roleA": "A supply receipt note, an accurately filed clerical record or a customer request routed to the pharmacist. The record should let the next worker see what has been entered, what was observed and whether anyone has agreed to act on it.",
+        "roleB": "A replenished shelf, a verified and staged order, or a documented short pick. The next team needs the item identifier, packaging unit, quantity and source location to trace any gap between the system and the goods.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and records",
+        "roleA": "A pharmacy aid assignment may use a counter terminal, a supply list, a purchase order and a packing slip. Check which clerical records your login can reach. Telling a customer where to direct a question and entering a supply receipt are different kinds of work.",
+        "roleB": "Look for a pick ticket, SKU or barcode labels, bin location identifiers and the stock or order system. In a manual stockroom these may be paper records. Ask which location and packaging checks the scanner prompts and which require a person to investigate.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tradeoff",
+        "dimension": "Shift demands and tradeoffs",
+        "roleA": "Consider how it feels to pause a count, respond to an interruption and return to the correct line. A counter shift can move among phone calls, short conversations and filing. If you find repeated context switches draining, ask for a realistic account of queue coverage and how the team handles breaks.",
+        "roleB": "Replenishment and picking can involve long periods on your feet, repeated reaches or lifts, and concentrated work at peak times. Ask about lift ranges, cart or team support, job rotation and how long similar movements repeat before you get a different task.",
+        "defaultVisible": true
+      },
+      {
+        "id": "success",
+        "dimension": "What a good shift leaves behind",
+        "roleA": "An open referral has a destination and the next person knows which part is still awaiting review. A supply note carries a unit, a time and a source. This is useful when the same employee cannot stay to see how the exception is resolved.",
+        "roleB": "Stock is at the expected shelf or staging location and open counts are traceable. In a picking job, consider how the team balances pace with the quality of the order and how it handles a bin that does not match the record.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Decision authority",
+        "roleA": "Start with state law and the pharmacist’s supervision and delegation rules. An aide can record and route issues within assigned duties. An aide who can enter a clerical note has no independent authority to decide prescription accuracy or answer a medical question.",
+        "roleB": "The workplace allocates who records a shortage, authorizes a stock adjustment and posts it. A scanner message can prompt a count, but the inventory or order owner still needs an authorized resolution. Ask whether receiving and picking use separate teams or one shared approval desk.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and training",
+        "roleA": "Washington offers a role-specific example: an assistant applies for registration under state requirements and works under pharmacist supervision. Ask the hiring manager who confirms credential status and which tasks come with initial clerical instruction.",
+        "roleB": "Start with the local employer requirements. A North Carolina state inventory assistant specification allows appropriate experience and education or an equivalent combination. Powered industrial truck work, if assigned, brings its own employer training and evaluation requirements.",
+        "defaultVisible": false
+      },
+      {
+        "id": "settings",
+        "dimension": "Work settings",
+        "roleA": "Look at whether the opening is described as pharmacy counter support or general retail stock work. The pharmacy aide role can combine supply records and interrupted customer service. Ask where the counter role hands off to a pharmacist and how supply delays are tracked.",
+        "roleB": "A store shelf or pickup assignment deals with outward availability. A warehouse order assignment deals with designated items and outbound staging. Check the balance of truck unloading, stockroom storage, shelf replenishment and order fill at the site advertising the position.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A torn label makes two teams pause",
+    "summary": "In this separate practice shift example, receiving sees a torn outer label on a sealed carton with two destination stickers. One marks the pharmacy counter and the other shows the general stockroom. The packing slip has a supplier reference but no legible internal destination. Both workers need to preserve the observation and give the next person a clear decision to make.",
+    "triggerLabel": "Destination discrepancy: ",
+    "triggerBody": "The arrival log records the carton exactly once. Neither destination is verified by the remaining evidence. The carton is a practice office-supply delivery. Its condition does not show which team requested the contents or whether an order can be closed.",
+    "triggerCaveat": "The approval chain is part of this example. Check a real workplace’s receiving and pharmacy policy for the designated owners.",
+    "rows": [
+      {
+        "stage": "Prepare the pharmacy-side handoff",
+        "roleLabel": "Pharmacy aide",
+        "tone": "roleA",
+        "verifiedFacts": "The pharmacy sticker is visible and the supplier reference can be read. The aide records these facts in the pharmacy supply handoff.",
+        "openGaps": "The order owner, contents and pharmacy acceptance remain unknown.",
+        "actionAndApproval": "The aide routes the issue to the supervising pharmacist for the pharmacy-side decision. If the pharmacist documents a clerical update, the assigned pharmacy clerk records it."
+      },
+      {
+        "stage": "Keep the inventory record accurate",
+        "roleLabel": "Stocker",
+        "tone": "roleB",
+        "verifiedFacts": "The arrival appears on the receiving log. The stockroom sticker disagrees with the other destination.",
+        "openGaps": "Stockroom allocation and approval to post stock remain open.",
+        "actionAndApproval": "The stocker records the affected carton and supplier reference. The inventory supervisor approves any stockroom disposition and instructs the authorized inventory clerk to post the approved entry."
+      },
+      {
+        "stage": "Tie the closure to receiving evidence",
+        "roleLabel": "Order filler",
+        "tone": "roleB",
+        "verifiedFacts": "Both teams can trace the report to the same carton without counting it twice.",
+        "openGaps": "The destination still needs confirmation from the matching purchasing record or a documented decision.",
+        "actionAndApproval": "When receiving has the evidence, each team records its own approved decision and tells the next shift which work remains. The order filler keeps the unresolved carton out of any completed order count."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What would let the next shift close it?",
+    "recoveryAcceptanceCriteria": "The arrival record and each team’s note point to the same carton, with a confirmed destination and an identified approver. The authorized worker can cite the deciding record. One note closes the physical location question and the other confirms which team, if any, accepts it against its order.",
+    "defenseLayerNote": "The arrival log gives evidence of arrival. The purchasing record gives evidence of intended destination. The assigned owners can then determine where to account for the box."
+  },
+  "payAndCerts": {
+    "title": "Compare pay and permission to do the work",
+    "summary": "A posting that says pharmacy and a posting that says stock can advertise similar rates while requiring different training, hours or duties. Compare the market figures first. Then ask which hours and work level the offer actually guarantees and what your first eligible shift looks like.",
+    "salaryHeading": "National hourly wages and the paycheck you can plan around",
+    "salaryBody": "The national medians sit only $0.17 an hour apart, with Pharmacy Aides higher at the median and Stockers and Order Fillers higher at the 75th percentile. In U.S. May 2025 BLS OEWS, each is an exact published occupation, using SOC 31-9095 and 53-7065. In P10/P25/P50/P75/P90 order, pharmacy aides were $14.34/$16.82/$18.12/$20.98/$26.93 and stockers and order fillers were $14.48/$16.56/$17.95/$21.47/$23.68. The same release, national market and USD per hour units allow that median subtraction as a national comparison. OEWS measures gross straight-time wages for covered employees and excludes overtime premiums, shift differentials and employer benefit costs. The percentiles describe wage distributions. For example, the stocker 75th percentile exceeds the aide median by $3.35, but that comparison gives no information about a promotion or your own starting pay.\n\nSplit the offer into regular pay, guaranteed paid hours and any written extras. A pharmacy aide can compare paid orientation, the date registration or other requirements are checked, and any evening or weekend differential in the posted offer. A stocker or order filler can compare paid site training, fixed or variable start times, shift premiums, and whether a seasonal or staffing-agency assignment has a guaranteed floor of hours. Ask how overtime and premiums are calculated in that particular job. The federal overtime rule for covered nonexempt employees generally starts after 40 hours in a workweek at at least one and a half times the regular rate. Check the state rules and the written offer for your actual assignment.\n\nFor a same-city, same-level offer comparison, pencil out a low and ordinary guaranteed-hours month at the written base rate. Keep optional shifts and one-time incentives in separate lines. Subtract your commute, required clothing, and any upfront fees you actually pay. Keep unpaid waiting for a credential or a start date separate from a paid training week. A difference in required hours, benefits eligibility or shift notice can outweigh a small hourly difference. Local matched pay and the scheduled hours of any specific employer need direct verification before you compare take-home income.",
+    "certs": [
+      {
+        "name": "Pharmacy assistant registration and clerical scope",
+        "officialScope": "Pharmacy practice and support duties are administered by the states. Washington requires pharmacy assistant registration through its state process. The assistant works under a licensed pharmacist’s supervision within the assigned functions the state allows.",
+        "workplaceBoundary": "California allows specified clerical work by nonlicensed pharmacy personnel and assigns responsibility for prescription information accuracy to the pharmacist under its rules. In either example, the employer’s task assignment and supervision determine how the permitted scope is used.",
+        "verificationTips": "Ask the employer for the state credential title and official verification method. Ask whether orientation is paid and whether your schedule or access to the pharmacy changes while credentialing is pending.",
+        "officialLinks": [
+          {
+            "label": "Washington registration and duties",
+            "href": "https://app.leg.wa.gov/RCW/default.aspx?cite=18.64A.030"
+          },
+          {
+            "label": "Washington application rule",
+            "href": "https://app.leg.wa.gov/wac/default.aspx?cite=246-945-200"
+          },
+          {
+            "label": "California Board of Pharmacy clerical scope",
+            "href": "https://www.pharmacy.ca.gov/laws_regs/lawbook.pdf#page=597"
+          }
+        ]
+      },
+      {
+        "name": "Stock hiring and powered equipment training",
+        "officialScope": "An employer can require inventory experience, may teach its stock system on the job and may assign manual stocking. North Carolina’s state Inventory Assistant specification is one related example: high school or GED plus one year of related experience, or an equivalent combination.",
+        "workplaceBoundary": "For covered powered industrial truck operation, OSHA requires employers to ensure operators are trained and evaluated. That assignment-specific responsibility is distinct from applying for a stock job. The hiring description should say whether the initial position includes that equipment.",
+        "verificationTips": "Ask whether stock orientation includes a supervised count, a short-pick escalation and a paid equipment training period if equipment is assigned. Clarify what evidence of prior work the employer accepts.",
+        "officialLinks": [
+          {
+            "label": "North Carolina Inventory Assistant specification",
+            "href": "https://oshr.nc.gov/state-employee-resources/classification-compensation/classification/class-specifications/class-specification?job_code=32000284"
+          },
+          {
+            "label": "OSHA powered industrial truck training and evaluation",
+            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.178"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare two offers using questions with a numerical answer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "First paid day",
+        "question": "How many hours are guaranteed during the first month, and when can orientation begin?"
+      },
+      {
+        "label": "Work level",
+        "question": "What separates an entry recordkeeping assignment from the next wage band, and who verifies it?"
+      },
+      {
+        "label": "Schedule",
+        "question": "Which shifts have a written premium, how is it counted, and how much notice will I get if the days change?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with one split receiving record",
+    "summary": "Choose a pharmacy supply note or stockroom count note. Read the card and write your handoff on paper.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Optional industry references: ",
+    "publicLinks": [
+      {
+        "label": "Federal receiving records",
+        "href": "https://fam.state.gov/fam/14fah01/14fah010310.html",
+        "note": "The receipt sections distinguish a clerk’s recorded observation and the evidence of acceptance."
+      },
+      {
+        "label": "GS1 US each and case definitions",
+        "href": "https://www.help.gs1us.org/packaging-level",
+        "note": "Packaging levels explain the unit distinction. Use the practice case size on the card."
+      }
+    ],
+    "factSummaryHeading": "Paper snapshot: ",
+    "factSummary": "Training record for Harbor delivery H14, revision 2, 09:40 local. Three purchase order lines: pharmacy labels P7, 4 cases ordered and 3 observed, 12 rolls per case. Stockroom bags B5, 2 cases ordered and observed. Stockroom clipboards C2, 6 each ordered and 6 observed.\n\nAll observations come from the receiving count sheet. The P7 record names staging location S3. The packing slip lists 4 cases of P7. The missing case’s location and cause are unknown. A voicemail also asks a medication question. It supplies no information about the delivery.\n\nThe aide enters a pharmacy supply discrepancy and refers the voicemail to the supervising pharmacist, who approves any pharmacy-side acceptance. The assigned pharmacy clerk enters approved acceptance. The stocker enters an inventory exception. The inventory supervisor approves any balance change and the authorized inventory clerk posts it.",
+    "taskA": {
+      "title": "Aide handoff to the pharmacist",
+      "instruction": "Reconcile the recorded delivery, distinguish the voicemail and identify the pharmacy approval and entry roles."
+    },
+    "taskB": {
+      "title": "Stockroom note to inventory control",
+      "instruction": "Reconcile the recorded delivery, identify what S3 establishes and name the stock approval and entry roles."
+    },
+    "rubricTitle": "Check the evidence in your handoff",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Choose one track. Meet both shared checks and both checks for that track.",
+    "rubricItems": [
+      "Both: Give record ID H14, version 2 and the local timestamp. Identify P7 as short by 12 rolls or one case and state the matching-line count out of three.",
+      "Both: Preserve the count-sheet quantity and leave the missing case’s location and cause unresolved.",
+      "Track A: Log the supply issue separately and direct the unrelated medication voicemail to the pharmacist.",
+      "Track A: Identify the supervising pharmacist as acceptance approver and the assigned pharmacy clerk as the approved-entry role.",
+      "Track B: Record S3 as the staging location shown for the observed P7 count and enter an inventory exception.",
+      "Track B: Identify the inventory supervisor as balance-change approver and the authorized inventory clerk as posting role."
+    ],
+    "sampleAnswerALabel": "Pharmacy handoff sample: ",
+    "sampleAnswerA": "H14 revision 2 at 09:40 local. Two of three order lines match. The P7 packing slip lists four cases. Receiving observed three, so the shortage is one case, or 12 rolls. The missing case’s location and the cause are unknown. I am entering the pharmacy supply discrepancy based on the receiving count sheet. The unrelated medication voicemail goes to the supervising pharmacist as a separate referral. The supervising pharmacist approves any pharmacy-side acceptance. The assigned pharmacy clerk can enter that acceptance once approved. The current note records the discrepancy and referral.",
+    "sampleAnswerBLabel": "Stockroom handoff sample: ",
+    "sampleAnswerB": "H14 revision 2 at 09:40 local. Two of three order lines match. The receiving count sheet records three P7 cases and shows staging location S3 for that count. The order and packing slip list four cases. P7 is short by one case, equal to 12 rolls. The location and cause of the missing case are unknown. I am entering an inventory exception using the observed count. The inventory supervisor decides whether to approve a balance change, and the authorized inventory clerk posts any approved change. The current exception keeps the observed count and requested quantity visible."
+  },
+  "checklist": {
+    "title": "Separate what you can do from what you want to do each week",
+    "summary": "A good example of accurate work builds confidence. A sustainable shift depends on how the site allocates physical tasks, interruptions and hours. Keep the two lists separate and take the clearest examples and questions to an interview.",
+    "skillsHeading": "Examples you can demonstrate",
+    "skillsOptions": [
+      {
+        "id": "referral",
+        "label": "Route a question clearly",
+        "summary": "Show how you can write the reason for a referral and leave private information out of an unrelated log.",
+        "interviewQuestions": [
+          "Can you describe a recent handoff that was easy for a pharmacist or supervisor to pick up?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "units",
+        "label": "Keep units tied to counts",
+        "summary": "Choose a paper stock example where the listed unit matters. Explain the difference between a shelf total and a case-level order.",
+        "interviewQuestions": [
+          "When would a new picker first see a mismatch between the label and the order unit?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "handoff",
+        "label": "Write for the next shift",
+        "summary": "Record the timestamp, record number and the decision still open. An example from another industry can show this skill.",
+        "interviewQuestions": [
+          "Which details does the next shift need when an exception stays open overnight?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you can live with",
+    "conditionsOptions": [
+      {
+        "id": "counter",
+        "label": "Resume interrupted tasks calmly",
+        "summary": "A counter interaction may end before the issue itself is resolved. Think about whether that cadence fits you over a sustained period.",
+        "interviewQuestions": [
+          "Who covers the queue when I need to finish a count or catch up on paperwork?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "hours",
+        "label": "Budget around the shift pattern",
+        "summary": "A higher rate with changing hours can be hard to plan around. Put the schedule and guaranteed hours on paper.",
+        "interviewQuestions": [
+          "Can you show me a recent schedule for this position and distinguish the guaranteed hours from extra shifts?"
+        ]
+      },
+      {
+        "id": "handling",
+        "label": "Repeat physical work throughout a shift",
+        "summary": "Consider the amount of standing, reaching and moving goods you can repeat comfortably, and what support you need to do it safely.",
+        "interviewQuestions": [
+          "What is the first week’s work rotation and when are carts or team lifts used?"
+        ],
+        "track": "roleB"
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which task do new employees find hardest to learn at this location?",
+      "Who explains a change in authority when someone covers an adjacent assignment?"
+    ],
+    "crossTrackNote": "You might have examples of careful counting and still prefer short conversations at a pharmacy counter. Ask the conditions questions even when you meet the skill requirements.",
+    "offlinePrintHint": "Put one example and one unresolved question from each list in your worksheet."
+  },
+  "faqs": [
+    {
+      "id": "same-site",
+      "question": "Can both jobs include stocking in a drugstore?",
+      "answer": "Yes. Read the assigned area and the handoff more closely than the building name. A general stocker may replenish shelves or stage store pickups. Pharmacy supply clerical work can sit with the pharmacy team and have a specific supervisory chain. A good interview example is an inventory discrepancy near the pharmacy counter. Ask who records it, whether any state credential is required and which supervisor can authorize a change."
+    },
+    {
+      "id": "titles",
+      "question": "Is a pharmacy aide the same as a pharmacy technician?",
+      "answer": "The comparison is between a support occupation and a stock occupation. Technician work is a separate pathway with state rules for credentialing and authorized duties. A posting can use pharmacy clerk or pharmacy assistant for a support role without explaining the actual division of tasks. Check the state pharmacy agency’s category, the written job duties and the named supervision. If you want to move toward technician work, ask how the employer handles training and any state requirements."
+    },
+    {
+      "id": "pay",
+      "question": "Which job offers a better pay path?",
+      "answer": "Start with the local pay plan: base hourly rate, guaranteed shifts, any documented premiums or incentive pay, and paid training. The offer sets the fixed and variable terms. Ask whether higher bands require verified pharmacy records skills, more independent stock exception work, or a credential the employer actually uses to set pay. If a listing offers little beyond shelving or routine data entry, ask to see which assignments build supervised ownership of a real supply or fulfillment handoff. For the same city and job level, compare ordinary and low-hours months, adjusting for commute, fees, benefits eligibility and how long you wait to qualify for the next band."
+    },
+    {
+      "id": "entry",
+      "question": "Can I move from stocking to a pharmacy aide job?",
+      "answer": "Yes, warehouse and store examples can show accurate counting and clear exception notes. Show a hiring manager how you preserved an item, unit and time when two records disagreed. The remaining step is learning the pharmacy’s clerical boundaries and meeting whatever the state and employer require. Ask a real pharmacy manager how new clerical workers are trained on a handoff before you assume prior retail experience qualifies you for the assignment."
+    },
+    {
+      "id": "automation",
+      "question": "Where can inventory software or AI help in 2026?",
+      "answer": "Barcode and inventory software can retrieve an identifier, carry over a location and flag a case-versus-each mismatch if the data support the rule. A tool may also help draft a note from a practice example. A person still checks whether the record describes the right item and what was physically observed. A pharmacy worker routes clinical questions under the applicable supervision rules. Stock staff still need evidence for any count correction, regardless of how the alert appeared."
+    },
+    {
+      "id": "fit",
+      "question": "What should I watch out for during my first six months?",
+      "answer": "Watch which demand keeps causing problems after basic training. If pharmacy interruptions make you repeatedly lose the state of a clerical task, look for an explicit queue and reliable break coverage before accepting a similar role. If the order workload leaves you physically depleted or scanning too fast to catch unit errors, ask whether rotations or pacing expectations vary by area. A recurring mismatch can be specific to a site, shift or supervisor. Use it to narrow your next application."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build a record trail for one kind of handoff",
+    "summary": "With four weeks of paper work samples, you can show your reasoning at an interview. Read the public references and invent a set of office supply records. Work on one track. Keep real customers, pharmacy systems, patient records and live inventory out of the project.",
+    "tracks": [
+      {
+        "id": "pharmacy",
+        "title": "Pharmacy clerical support",
+        "badge": "Pharmacy aide",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the Washington and California examples. Make a one-page decision map for your chosen setting with distinct columns for the clerk’s task, pharmacist’s decision, and evidence the next worker needs."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create six practice counter or supply messages using the decision map. Route each message on a desk log and note which entries would need review, without including clinical advice or real identifiers."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the State Department receipt model. Draft a pharmacy-side supply receipt record and mark which fields belong with general receiving. Have a reader show you which facts can be followed back to the packing slip."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a short interview brief with one referral, one clerical close, and one unresolved case. Include the marked record versions and one example where you removed unnecessary customer details."
+          }
+        ]
+      },
+      {
+        "id": "stock",
+        "title": "Stock and order fulfillment",
+        "badge": "Stock",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the GS1 packaging definitions to make a paper item master for six ordinary goods. Give each item a SKU, a unit, a practice case quantity, a location and one duplicate-looking package label in the set."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a two-location inventory ledger with two dated count snapshots. Show any quantity differences in both the order unit and the unit physically recorded. Ask a reader to recalculate the affected lines."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the federal example to design a receiving discrepancy register. Give each entry a source, a traceable order line, a quantity effect, an owner and a status. Leave an open entry marked open."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Produce a one-page shift handoff for one replenishment queue and one fulfillment queue. Attach the exceptions register and show which line requires an authorized decision before a completed order can be recorded."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupation scope",
+      "links": [
+        {
+          "label": "O*NET Pharmacy Aides",
+          "href": "https://www.onetonline.org/link/summary/31-9095.00"
+        },
+        {
+          "label": "O*NET Stockers and Order Fillers",
+          "href": "https://www.onetonline.org/link/summary/53-7065.00"
+        },
+        {
+          "label": "BLS Hand Laborers and Material Movers",
+          "href": "https://www.bls.gov/ooh/transportation-and-material-moving/hand-laborers-and-material-movers.htm"
+        },
+        {
+          "label": "North Carolina Inventory Assistant specification",
+          "href": "https://oshr.nc.gov/state-employee-resources/classification-compensation/classification/class-specifications/class-specification?job_code=32000284"
+        }
+      ]
+    },
+    {
+      "id": "pay-rules",
+      "title": "Wages and role requirements",
+      "links": [
+        {
+          "label": "U.S. Pharmacy Aides wage table",
+          "href": "https://www.onetonline.org/link/localwages/31-9095.00"
+        },
+        {
+          "label": "U.S. Stockers and Order Fillers wage table",
+          "href": "https://www.onetonline.org/link/localwages/53-7065.00"
+        },
+        {
+          "label": "BLS May 2025 OEWS methods",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "U.S. Department of Labor overtime rules",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay"
+        },
+        {
+          "label": "Washington pharmacy assistant law",
+          "href": "https://app.leg.wa.gov/RCW/default.aspx?cite=18.64A.030"
+        },
+        {
+          "label": "Washington registration rule",
+          "href": "https://app.leg.wa.gov/wac/default.aspx?cite=246-945-200"
+        },
+        {
+          "label": "California pharmacy law and regulations",
+          "href": "https://www.pharmacy.ca.gov/laws_regs/lawbook.pdf#page=597"
+        },
+        {
+          "label": "OSHA powered industrial truck rules",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.178"
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Receiving and packaging records",
+      "links": [
+        {
+          "label": "State Department receipt and storage procedures",
+          "href": "https://fam.state.gov/fam/14fah01/14fah010310.html"
+        },
+        {
+          "label": "GS1 US packaging levels",
+          "href": "https://www.help.gs1us.org/packaging-level"
+        }
+      ]
+    }
+  ],
+  "tools": {
+    "title": "Choose the next question you want answered",
+    "summary": "Explore an interest pattern, compare conditions, check another job title or collect interview questions. Each tool supports a different next step.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Explore your work interests",
+        "description": "Compare your interest pattern across work activities.",
+        "purposeHint": "Use while you are exploring the kinds of tasks that hold your interest.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Compare your preferred work setting",
+        "description": "Explore preferences connected to work activities, style and conditions.",
+        "purposeHint": "Use when counter interruptions and repeated stock tasks sound like very different working days.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two other roles",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Try a different pair",
+        "description": "Compare two occupations if a job ad uses a different title.",
+        "purposeHint": "Use to compare a technician job or a shipping role if that is what the opening actually describes.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "tone": "neutral",
+        "title": "Keep an interview checklist",
+        "description": "Save the conditions, pay terms and approval questions you want to clarify.",
+        "purposeHint": "Use to prepare questions about the credential, shift or training plan.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Pharmacy Aides",
+        "href": "/en/career/jobs/pharmacy-aides"
+      },
+      {
+        "label": "Stockers and Order Fillers",
+        "href": "/en/career/jobs/stockers-and-order-fillers"
+      }
+    ]
+  }
+}

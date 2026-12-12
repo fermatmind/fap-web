@@ -1,0 +1,558 @@
+{
+  "pairId": "rehabilitation-counselors-vs-speech-language-pathology-assistants",
+  "locale": "en",
+  "title": "Rehabilitation Counselors vs. Speech-Language Pathology Assistants: Employment Goals or Supervised Support?",
+  "shortTitle": "Rehabilitation Counselors vs. Speech-Language Pathology Assistants",
+  "description": "Compare U.S. rehabilitation counseling and speech-language pathology assistance by role, state requirements, wage coverage and paper handoffs.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A student nearing graduation wants to discuss a first job and already receives speech-language services at school. A rehabilitation counselor can help the person explore an employment goal and supports. A speech-language pathology assistant, or SLPA, contributes assigned support within a plan overseen by a qualified speech-language pathologist. Both jobs may involve the same broad transition period without sharing approval authority or a daily workflow. Compare whether you want to coordinate services around a person's chosen outcome or work within a supervisor's assigned clinical scope.",
+    "roleA": {
+      "badgeTitle": "Coordinate an employment plan",
+      "riasecLabel": "Holland SEI",
+      "aliases": "Rehabilitation Counselor, Vocational Rehabilitation Counselor",
+      "keywords": "Informed choice, IPE, provider referral, CRC"
+    },
+    "roleB": {
+      "badgeTitle": "Support an SLP's assigned services",
+      "riasecLabel": "Holland SCI",
+      "aliases": "Speech-Language Pathology Assistant, Speech-Language Assistant",
+      "keywords": "SLPA, supervising SLP, supervision plan, session log"
+    },
+    "interviewBoundaryTitle": "Find where your responsibility starts",
+    "interviewBoundaryQuestions": [
+      "Will this job develop and approve state vocational plans or provide services after the plan is approved elsewhere?",
+      "Who would supervise me and which duties and documentation does that person delegate at each site?"
+    ],
+    "riasecBoundaryNote": "Holland letters describe work interests. They do not determine suitability for professional training, licensure, direct services or an employer appointment."
+  },
+  "topology": {
+    "title": "Follow two records before any work goes ahead",
+    "summary": "Employment planning follows the person's choice and the applicable program rules. In speech-language services, the assistant follows an actual delegated assignment under a qualified supervising SLP. The same participant can have a record in each program.",
+    "ariaLabel": "Three employment planning stages and three delegated record stages",
+    "leftZoneTitle": "Vocational rehabilitation",
+    "rightZoneTitle": "Speech-language support",
+    "centerZoneTitle": "Determine the purpose and record owner",
+    "upperBridge": {
+      "title": "Before review",
+      "line1": "Identify the plan and current record",
+      "line2": "Keep approval separate from receipt"
+    },
+    "lowerBridge": {
+      "title": "Before follow-up",
+      "line1": "Confirm who may approve the next action",
+      "line2": "Record the approved action in its own file"
+    },
+    "leftSteps": [
+      {
+        "title": "Identify the person's goal",
+        "detail": "The employment plan comes from an informed choice about an outcome, with available supports and roles clarified. A referral is tied to that goal without taking the place of the plan."
+      },
+      {
+        "title": "Review approval and agreement",
+        "detail": "Under the state vocational rehabilitation framework, the eligible individual or appropriate representative signs the IPE and a qualified counselor employed by the designated state unit approves and signs."
+      },
+      {
+        "title": "Document the provider response",
+        "detail": "Log which service provider replied to the current referral. Preserve any open permission or outstanding plan decision. A returned document alone does not establish eligibility, agreement or service delivery."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Confirm the assigned supervising professional",
+        "detail": "A speech-language pathologist (SLP) supervises the assistant. The state, employer and professional scope determine the requirements before assistant work is assigned."
+      },
+      {
+        "title": "Use the approved assignment and document facts",
+        "detail": "The assistant can complete assigned duties and collect or record designated observations. The SLP determines clinical scope and retains responsibility for interpretation and decisions."
+      },
+      {
+        "title": "Return the record for review",
+        "detail": "A session log can document a fact without changing the service plan. If an assignment or review is missing, record that boundary and refer it to the supervising professional."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare plan ownership and supervised work",
+    "summary": "Read the first five rows for concrete outputs, documents and conditions. Expand for entry, responsibility and employers.",
+    "roleAColumn": "Rehabilitation Counselors",
+    "roleBColumn": "Speech-Language Pathology Assistants",
+    "expandButtonLabel": "Show three more rows: entry, responsibility and employers",
+    "collapseButtonLabel": "Hide three rows: entry, responsibility and employers",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "What the next colleague receives",
+        "roleA": "A counselor can deliver a goal summary, vocational plan, provider referral and a record of progress or barriers. The next colleague needs to know what the person chose, what a program has approved and what reply is still missing. A counseling plan is not automatically a speech-language treatment plan.",
+        "roleB": "An assistant can deliver a session log or observation requested by the supervising SLP, along with an administrative note or record that helps the SLP review work. It should make clear which details belong to the assignment and which still need the supervisor's judgment. A complete entry is different from an independent treatment recommendation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and record types",
+        "roleA": "Case management tools can hold intake notes, the plan version, referral records and goal-related notes. In a designated state vocational program, an Individualized Plan for Employment (IPE) may link an approved service to its provider and expected criteria. The case system does not authorize a program change or release simply by accepting a record.",
+        "roleB": "An assistant may work with a supervision plan, designated materials, appointment records and documentation for later SLP review. School-based teams may keep the relevant program records under school rules. A log is useful when it identifies what happened and separates the worker who entered it from the person who supervises the service.",
+        "defaultVisible": true
+      },
+      {
+        "id": "working-day",
+        "dimension": "What makes the work difficult",
+        "roleA": "Progress may unfold over several weeks of planning conversations, service replies and follow-up with community providers. A lack of providers or a delayed response can leave a lot of open files at once. Ask what gets counted in the caseload, how outreach is scheduled and when the employer protects time for the paperwork.",
+        "roleB": "Assistant work can involve a schedule across schools or clinics, direct supervision requirements and documentation after assigned work. A school substitute posting can be on call, while a district position may follow a specific school-year calendar. Ask whether there are travel hours, when supervision is available and how changes are communicated.",
+        "defaultVisible": true
+      },
+      {
+        "id": "uncertainty",
+        "dimension": "Handling an incomplete record",
+        "roleA": "An employment provider can confirm it received a referral without accepting the person or promising a start. If the person requests a provider change, retain the current effective plan and record the proposed change separately. The work includes explaining delays without turning a requested service into an approved one.",
+        "roleB": "A scheduled session and a documented session answer different questions. If the assigned SLP or permitted role is unclear, record the gap and raise it with the program. A simple note stating a supervisor could be reached is not evidence that the assignment was authorized or that a service happened.",
+        "defaultVisible": true
+      },
+      {
+        "id": "transfer",
+        "dimension": "What carries to the other role",
+        "roleA": "An assistant who has worked with organized school records can bring listening, reliable notes and communication about services. Counseling adds vocational planning, informed choice, employer or provider coordination and a different education path. Experience supporting a clinical program does not establish permission to sign a state employment plan.",
+        "roleB": "Counseling experience can help with respectful coordination and making information clear, but assistant work has its own education, supervised preparation and authorized duties. Check the requirements before assuming that counseling experience can substitute for a professional assistant pathway or observation record.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Start with the actual entry requirements",
+        "roleA": "BLS describes a relevant master's as typical, with some bachelor's-level opportunities narrower in scope. A California state vocational counselor example required a relevant master's and graduate study in counseling theories and techniques. CRC eligibility and clinical licensing remain separate from the appointment.",
+        "roleB": "ASHA C-SLPA eligibility depends on the education route and supervised fieldwork. California maintains a state registration route and Texas issues an assistant license with supervision requirements. A named California substitute posting asks for accepted education and Board credentials. Neither the national role label nor a school support job proves eligibility.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Where the role stops",
+        "roleA": "A qualified state VR counselor employed by the designated state unit has a specific IPE sign-off role. The eligible individual or appropriate representative also agrees and signs. A community program or employment specialist may help clarify goals or record a referral without having the state unit's signature assignment.",
+        "roleB": "The SLPA engages in delegated activities under the supervising SLP. A national certificate and position title do not confer independent assessment, diagnosis, interpretation or authority to revise treatment. A new supervisory assignment can require separate employer or state action. Confirm which requirements apply before treating a schedule as permission.",
+        "defaultVisible": false
+      },
+      {
+        "id": "settings",
+        "dimension": "Employers and role variations",
+        "roleA": "A state vocational agency can employ counselors responsible for program approvals. Other institutions can hire counselors for job supports or rehabilitation counseling in a different setting. Ask whether the job works toward placement, independent living or another service and which role can make formal decisions.",
+        "roleB": "Schools and clinical providers can use different calendars, teams and included duties. A district substitute pool does not offer the same predictability as a scheduled position. An occasional aide or paraeducator title can also refer to different eligibility rules. Read the official employer classification and responsible supervising role.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A transition meeting leaves two administrative items open",
+    "summary": "In a simulated school-to-work case review, the employment program has sent an approved referral to the named provider but has received no acknowledgment. At the school, a draft service note has reached the assistant's review queue while the assignment for that date is missing. No staff member needs the other program's records to flag those issues.",
+    "triggerLabel": "Separate follow-ups: ",
+    "triggerBody": "The transition schedule cannot verify provider acceptance or authorize an assistant assignment. The teams can record their own gaps without interpreting progress or proposing services.",
+    "triggerCaveat": "This is an administrative example separate from the five-minute case. Responsibilities for review are assigned only in the example.",
+    "rows": [
+      {
+        "stage": "Keep a provider reply pending",
+        "roleLabel": "Vocational rehabilitation counselor",
+        "tone": "roleA",
+        "verifiedFacts": "A referral tied to the current plan is recorded as sent.",
+        "openGaps": "Provider acknowledgment and service timing are unconfirmed.",
+        "actionAndApproval": "The counselor checks the approved referral status in the program's paperwork and approves any permitted routine follow-up. The assigned coordinator records that step. A substantive plan change would retain the participant's agreement and designated state-unit approval requirements."
+      },
+      {
+        "stage": "Refer the missing assignment",
+        "roleLabel": "Speech-language pathology assistant",
+        "tone": "roleB",
+        "verifiedFacts": "A draft administrative entry refers to the date in question.",
+        "openGaps": "No verified delegation or SLP review is recorded for this entry.",
+        "actionAndApproval": "The assistant notes the missing assignment to the supervising SLP. The SLP confirms any authorization and review of the actual assignment. The assigned recorder marks only the approved record status; no service can be inferred from the draft."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Close the administrative item with evidence",
+    "recoveryAcceptanceCriteria": "The vocational record preserves the response status and approved plan separately. The speech service file identifies the qualified reviewer and any approved assignment, while an unverified note remains open. Any disclosure has to be independently authorized.",
+    "defenseLayerNote": "A vocational counselor works with the participant on the employment outcome. The supervising SLP owns the clinical plan and qualified oversight for the assistant's work."
+  },
+  "payAndCerts": {
+    "title": "Compare exact counselor wages and the broader assistant benchmark",
+    "summary": "The national SLPA display uses a residual occupational group. Local wage rules, credential costs and paid calendars give a stronger basis for offer comparison.",
+    "salaryHeading": "May 2025 U.S. hourly rounded wage percentiles",
+    "salaryBody": "The pooled healthcare support median of $23.28 per hour is above the counselor median of $22.52, but the pooled row cannot rank an SLPA's pay. In May 2025 national OEWS, hourly P10/P25/P50/P75/P90 was $16.85/$18.64/$22.52/$28.49/$37.10 for Rehabilitation Counselors (21-1015). The O*NET SLPA page displays Healthcare Support Workers, All Other (31-9099): $16.71/$18.98/$23.28/$28.71/$34.36. The source period, national market and U.S. hourly dollars match. The covered occupations differ, leaving the exact SLPA wage distribution and gap unknown. OEWS measures employee gross straight-time wages and excludes overtime premiums, shift differentials, employer benefit costs and self-employment.\n\nA public counselor role can list a salary band linked to a grade. A community or clinic employer can specify a salary or hourly wage under different terms. School assistant pay may be tied to a contracted work year or an on-call calendar, rather than one fixed set of paid hours. The named substitute opening is on call. Ask when work, required supervision, documentation and relevant travel are counted in the paid calendar. A vocational position may pay for very different levels of planning and service authority.\n\nFor roles in the same region and at the same career stage, compare guaranteed pay, actual paid weeks, training hours, reimbursements, benefits and unpaid time. Record the net degree cost after aid, clinical fieldwork arrangements, certification or license costs and any debt payments. Extend the budget five years using expected paid hours, the time needed to qualify and conservative alternatives if school or employment takes longer. An hourly figure alone cannot establish which path costs less to enter.",
+    "certs": [
+      {
+        "name": "Vocational rehabilitation qualification and designation",
+        "officialScope": "BLS describes a master's degree as typical in rehabilitation counseling, with some narrower jobs at bachelor's level. CRCC sets professional CRC education, experience and exam requirements. A named California state job adds a graduate counseling theory and techniques course.",
+        "workplaceBoundary": "A CRC certificate and any state clinical license cover different questions. New York requires mental health counselor licensure for regulated work and protected titles unless exempt. Signing a state IPE additionally depends on employment and qualification under the designated state unit.",
+        "verificationTips": "Compare each job announcement with your degree, credential eligibility and assigned responsibilities. Verify regulated clinical duties with the state's licensing authority.",
+        "officialLinks": [
+          {
+            "label": "CRCC certification requirements",
+            "href": "https://crccertification.com/get-certified/"
+          },
+          {
+            "label": "California state vocational counselor vacancy",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=492327"
+          },
+          {
+            "label": "New York mental health licensing",
+            "href": "https://www.op.nysed.gov/professions/mental-health-counselors/license-requirements"
+          },
+          {
+            "label": "Federal state IPE authority",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title34-vol2/xhtml/CFR-2025-title34-vol2-part361-subpartB-subjectgroup-id621.html"
+          }
+        ]
+      },
+      {
+        "name": "ASHA C-SLPA preparation and supervision",
+        "officialScope": "ASHA lists specific education pathways and at least 100 hours of clinical fieldwork within the five years before applying for C-SLPA. ASHA's scope places responsibility for clinical interpretation and assigned service with the appropriate supervising SLP.",
+        "workplaceBoundary": "A certificate signals that its eligibility requirements were met. State law and local organizations can impose different or additional practice conditions. The assistant may not be the person who independently assesses, diagnoses or changes a treatment plan.",
+        "verificationTips": "Ask how education routes, supervised hours and credential verification apply at the specific employer. Confirm who is assigned to supervise and review the work at the target site.",
+        "officialLinks": [
+          {
+            "label": "ASHA SLPA scope of practice",
+            "href": "https://www.asha.org/policy/slpa-scope-of-practice/"
+          },
+          {
+            "label": "ASHA C-SLPA education pathways",
+            "href": "https://www.asha.org/certification/education-pathways-to-speech-language-pathology-assistants-certification/"
+          }
+        ]
+      },
+      {
+        "name": "California registration and Texas assistant licensing",
+        "officialScope": "California uses a Board registration route for SLP assistants with state supervision requirements. Texas requires the issued assistant license and placement on the proposed supervisor's license before practice. For an initial Texas license, the applicant submits the Supervision Plan completed by the proposed licensed supervisor. For a change in supervision, the new proposed supervisor submits the new plan to TDLR for approval.",
+        "workplaceBoundary": "The Sulphur Springs district example is an on-call substitute position with education alternatives and Board credential requirements. Berryessa's class description specifies current registration at appointment. The two employer samples do not establish Texas terms or any national standard.",
+        "verificationTips": "Confirm the state's requirements and the actual vacancy. Ask which person owns the supervision plan and what changes when a supervisor is away.",
+        "officialLinks": [
+          {
+            "label": "California Board registration",
+            "href": "https://speechandhearing.ca.gov/applicants/slp_assistant/index.html"
+          },
+          {
+            "label": "Texas TDLR assistant license and supervision",
+            "href": "https://www.tdlr.texas.gov/slpa/slp-assistant-apply.htm"
+          },
+          {
+            "label": "Sulphur Springs Union School District posting",
+            "href": "https://www.edjoin.org/Home/JobPosting/2299710"
+          },
+          {
+            "label": "Berryessa Union School District official classification",
+            "href": "https://www.berryessa.k12.ca.us/documents/Position%20Descriptions/Speech%20Language%20Pathology%20Assistant%20-SLPA-%20Job%20Description%20Bd%20Appr%203.8.16.pdf#page=4"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Verify your title, hours and review structure",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Counselor scope",
+        "question": "Who may approve a plan or referral here, and what education or experience changes the job grade?"
+      },
+      {
+        "label": "Assistant scope",
+        "question": "Who is my designated supervising SLP, what happens if the assignment changes and which hours including documentation are paid?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Verify a referral receipt or an assistant note",
+    "summary": "Choose one five-minute track. Work from the 1:20 p.m. review. Count the documented facts and label questions that remain open. No service or actual record access is involved.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Public plan and supervision references: ",
+    "publicLinks": [
+      {
+        "label": "Federal vocational rehabilitation IPE rules",
+        "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title34-vol2/xhtml/CFR-2025-title34-vol2-part361-subpartB-subjectgroup-id621.html"
+      },
+      {
+        "label": "ASHA assistant role and supervision",
+        "href": "https://www.asha.org/policy/slpa-scope-of-practice/"
+      }
+    ],
+    "factSummaryHeading": "Simulated review records: ",
+    "factSummary": "A: Employment ledger EL-3 has four referral entries. E1 and E2 have dated provider responses linked to the current plan. E3 has a request but no reply. E4 has a reply linked to an old plan. A counselor approves any updated referral record after review, and the assigned coordinator enters only the approved update. A provider response is not evidence of service delivery.\n\nB: Speech-language packet SL-5 has five draft log entries. Three have a current assignment and documented supervising SLP review. S4 has a current assignment but no review. S5 has a note but no recorded assignment or SLP review. The supervising SLP authorizes the reviewed entry, and the assigned recorder logs that approval. No draft changes the service plan.",
+    "taskA": {
+      "title": "Review responses to employment referrals",
+      "instruction": "Count the verified current responses and the unresolved entries out of four. Describe each open item and assign the approval and recording roles."
+    },
+    "taskB": {
+      "title": "Review the administrative session log",
+      "instruction": "Count reviewed and held entries out of five. Distinguish S4 and S5 and identify who authorizes and who records a reviewed item."
+    },
+    "rubricTitle": "Check the five-minute note",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Meet both shared checks and both checks for the chosen track. All four are needed.",
+    "rubricItems": [
+      "Both: Identify the record and 1:20 p.m. snapshot.",
+      "Both: Identify approval and recording roles and keep open items visible.",
+      "Track A: Count current verified responses, separate no reply from old-plan reply.",
+      "Track A: Do not infer delivered services from a reply.",
+      "Track B: Count reviewed and held entries and separate a missing review from a missing assignment.",
+      "Track B: Keep the actual service plan and authorization unchanged."
+    ],
+    "sampleAnswerALabel": "Employment referral record: ",
+    "sampleAnswerA": "At 1:20 p.m., EL-3 has two of four verified current-plan responses and two of four unresolved. E3 has only the request, so no reply can be confirmed. E4 has a reply against the old plan, which does not count toward the current entries. The counselor approves an updated referral record after review. The assigned coordinator records only the approved update. Neither current response establishes that a service occurred, and the two unresolved entries remain open.",
+    "sampleAnswerBLabel": "Assistant log review: ",
+    "sampleAnswerB": "At 1:20 p.m., SL-5 has three of five entries with both a current assignment and SLP review. Two are held. S4 has the assignment but no review. S5 has neither an assignment record nor a review, regardless of the draft note. The supervising SLP authorizes the reviewed entry and the assigned recorder documents the approval. I would leave both items held. The draft note cannot alter the service plan or provide authorization, and neither held item is ready to record as approved."
+  },
+  "checklist": {
+    "title": "Check work habits and supervision conditions separately",
+    "summary": "Choose one skill you can practice on paper and one condition you want to see in a real job description before applying.",
+    "skillsHeading": "Skills you can check",
+    "skillsOptions": [
+      {
+        "id": "provider",
+        "label": "Keep the person’s goal tied to the right referral",
+        "summary": "Record whether a reply refers to the current plan before asking for follow-up.",
+        "interviewQuestions": [
+          "How do counselors record a provider response and a participant's later decision?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "assignment",
+        "label": "Track assignment and review on different lines",
+        "summary": "Separate the supervising SLP's approved assignment from the review of a draft note.",
+        "interviewQuestions": [
+          "Who checks new assistant records before they enter the program file?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "auth",
+        "label": "Identify the person who can release an update",
+        "summary": "State which item needs review and who is authorized to approve what gets recorded.",
+        "interviewQuestions": [
+          "When should new staff stop and refer a record to their supervisor?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions and entry to verify",
+    "conditionsOptions": [
+      {
+        "id": "service",
+        "label": "Coordinate services with a long timeline",
+        "summary": "Expect some follow-up to take longer than a scheduled visit or intake.",
+        "interviewQuestions": [
+          "How does the program distribute providers and caseloads among team members?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "supervision",
+        "label": "Depend on consistent supervisory availability",
+        "summary": "Determine whether a program has reliable supervision across school sites, shifts or assignments.",
+        "interviewQuestions": [
+          "What happens to my paid schedule when a supervisor or assignment changes?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "training",
+        "label": "Plan expenses while gaining qualifications",
+        "summary": "Review paid weeks and expected supervision and travel before relying on a headline pay figure.",
+        "interviewQuestions": [
+          "Can this employer identify the background or credential that changes starting grade?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who is responsible when a plan or assignment changes?",
+      "Which documents do new employees review with a lead?"
+    ],
+    "crossTrackNote": "Good writing and client communication can fit both career tracks. Decide separately how much planning authority or delegated work you want.",
+    "offlinePrintHint": "Save one scope question and one schedule question for the hiring conversation."
+  },
+  "tools": {
+    "title": "Choose the next comparison for your situation",
+    "summary": "Use the option that matches the stage of your career decision.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "title": "Explore which work interests you",
+        "description": "Review work activity preferences before settling on a role family.",
+        "purposeHint": "Use when you are still exploring directions.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "tone": "neutral"
+      },
+      {
+        "id": "career",
+        "badge": "Work setting",
+        "meta": "94 questions",
+        "title": "Compare expectations about a working day",
+        "description": "Explore work activity, style and condition preferences.",
+        "purposeHint": "Use when schedule and supervision are likely to guide your choice.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "tone": "accent"
+      },
+      {
+        "id": "compare",
+        "badge": "Two roles",
+        "meta": "Career comparison",
+        "title": "Look up another pair of titles",
+        "description": "Select two other occupations to compare.",
+        "purposeHint": "Use when two specific titles require clarification.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "tone": "neutral"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "title": "Keep supervision and pay questions in one place",
+        "description": "Record the duties, supervision arrangement and paid calendar you need verified.",
+        "purposeHint": "Use before interviewing an employer or program.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet",
+        "tone": "neutral"
+      }
+    ],
+    "profileLinksLabel": "Read the full occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Rehabilitation Counselors",
+        "href": "/en/career/jobs/rehabilitation-counselors"
+      },
+      {
+        "label": "Speech-Language Pathology Assistants",
+        "href": "/en/career/jobs/speech-language-pathology-assistants"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "owner",
+      "question": "Can an SLPA sign off on an employment plan or a speech-language treatment plan?",
+      "answer": "Neither approval follows from the SLPA role. The supervising SLP retains the responsibility that comes with clinical judgment and plan decisions. In state vocational rehabilitation, an eligible individual or representative and the qualified counselor employed by the designated state unit separately sign the IPE. A delegated note entry or request does not make the assistant the approving professional."
+    },
+    {
+      "id": "wage",
+      "question": "How do I compare pay if the national assistant wage is a broad group?",
+      "answer": "Begin with written salary or base rate and guaranteed paid weeks. A counselor salary band can depend on education, title and case responsibilities. An assistant role may pay hourly and follow a school calendar or a different provider schedule. Ask what duties are paid, when added education can change a grade and whether the job offers meaningful supervised assignments instead of just filling a paperwork queue. Compare same-city, like-level offers with benefits, training time, travel costs and unpaid weeks accounted for. Keep the broader national figure as context only."
+    },
+    {
+      "id": "education",
+      "question": "Can my counseling degree qualify me to be a speech-language pathology assistant?",
+      "answer": "A counseling degree alone does not establish an SLPA education pathway. ASHA's certification and state education, registration or licensing have their own criteria. Some pathways may require specific coursework and supervised fieldwork. Read the current state requirements, then ask the school or clinical employer what approval or credential is required before the first assignment."
+    },
+    {
+      "id": "state",
+      "question": "Does the national C-SLPA certificate allow me to work in any state?",
+      "answer": "State rules need to be checked separately. California uses Board registration, while Texas requires an assistant license and approved supervision arrangement. ASHA certification can document eligibility within its rules. The applicable authority, employer and supervisor still need to confirm that the intended assignment is allowed."
+    },
+    {
+      "id": "split",
+      "question": "What is the difference when both roles work with people leaving school?",
+      "answer": "The SLPA can support a speech-language program under the assigned SLP. The vocational counselor works with the participant to define an employment goal, referrals and program services. Their records stay separate even when a school and an employment provider coordinate. Check whose consent and approval each action requires."
+    },
+    {
+      "id": "software",
+      "question": "What can software or AI help record in 2026?",
+      "answer": "General case software can route existing records or organize fields. A person must still verify the administrative facts, approved recipient and next step. A school assistant does not use a generated note to supply a missing supervision review. A vocational counselor does not replace the signed plan or informed choice with software output. Generic documentation shows a capability, without establishing actual use by a clinic or school."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Role and hiring evidence",
+      "links": [
+        {
+          "label": "O*NET rehabilitation counselors",
+          "href": "https://www.onetonline.org/link/details/21-1015.00"
+        },
+        {
+          "label": "O*NET speech-language pathology assistants",
+          "href": "https://www.onetonline.org/link/details/31-9099.01"
+        },
+        {
+          "label": "BLS rehabilitation counselor handbook",
+          "href": "https://www.bls.gov/ooh/community-and-social-service/rehabilitation-counselors.htm"
+        },
+        {
+          "label": "California state vocational counselor example",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=492327"
+        },
+        {
+          "label": "Sulphur Springs Union School District substitute posting",
+          "href": "https://www.edjoin.org/Home/JobPosting/2299710"
+        },
+        {
+          "label": "Berryessa Union School District position description",
+          "href": "https://www.berryessa.k12.ca.us/documents/Position%20Descriptions/Speech%20Language%20Pathology%20Assistant%20-SLPA-%20Job%20Description%20Bd%20Appr%203.8.16.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "National employee pay and credential sources",
+      "links": [
+        {
+          "label": "May 2025 national rehabilitation counselor wages",
+          "href": "https://www.onetonline.org/link/localwages/21-1015.00"
+        },
+        {
+          "label": "May 2025 pooled Healthcare Support Workers, All Other wages",
+          "href": "https://www.onetonline.org/link/localwages/31-9099.01"
+        },
+        {
+          "label": "May 2025 BLS wage coverage and methodology",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "CRCC certification",
+          "href": "https://crccertification.com/get-certified/"
+        },
+        {
+          "label": "New York clinical counseling licensure",
+          "href": "https://www.op.nysed.gov/professions/mental-health-counselors/license-requirements"
+        },
+        {
+          "label": "ASHA assistant certification education pathways",
+          "href": "https://www.asha.org/certification/education-pathways-to-speech-language-pathology-assistants-certification/"
+        },
+        {
+          "label": "California assistant registration and supervision",
+          "href": "https://speechandhearing.ca.gov/applicants/slp_assistant/index.html"
+        },
+        {
+          "label": "Texas assistant license and supervision requirements",
+          "href": "https://www.tdlr.texas.gov/slpa/slp-assistant-apply.htm"
+        },
+        {
+          "label": "Texas assistant application form",
+          "href": "https://www.tdlr.texas.gov/slpa/forms/spa-lic-007-assistant-in-speech-langauge-pathology-application.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Roles and records in the paper practice",
+      "links": [
+        {
+          "label": "Federal vocational program IPE rules",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title34-vol2/xhtml/CFR-2025-title34-vol2-part361-subpartB-subjectgroup-id621.html"
+        },
+        {
+          "label": "Texas VR provider referral form",
+          "href": "https://www.twc.texas.gov/sites/default/files/vr/forms/vr5000-twc.pdf#page=1"
+        },
+        {
+          "label": "ASHA assistant scope and supervision",
+          "href": "https://www.asha.org/policy/slpa-scope-of-practice/"
+        },
+        {
+          "label": "Microsoft generic case management documentation",
+          "href": "https://learn.microsoft.com/en-us/dynamics365/customer-service/overview-cases"
+        }
+      ]
+    }
+  ]
+}

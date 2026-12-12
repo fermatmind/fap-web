@@ -1,0 +1,598 @@
+{
+  "pairId": "electrical-and-electronics-repairers-powerhouse-substation-and-relay-vs-stationary-engineers-and-boiler-operators",
+  "locale": "en",
+  "title": "Powerhouse, Substation and Relay Repairers vs. Stationary Engineers and Boiler Operators: Which Shift Fits?",
+  "shortTitle": "Relay Repairers vs. Stationary Engineers and Boiler Operators",
+  "description": "Compare power equipment maintenance and stationary plant shifts, including U.S. wages, training, license boundaries and a paper handoff exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A maintenance note and an operating log turn up at the same shift handoff. The worker responsible for one needs to verify that a report names the right electrical asset. The worker responsible for the other needs to show who took over the plant shift and what questions stayed open.\n\nPowerhouse, substation and relay repairers maintain specialized electrical and electronic equipment, including protective relays. They can document work performed on a particular asset or report what needs further review. Stationary engineers and boiler operators operate and monitor equipment for facilities and stationary plants. They may track steam boilers, pumps and refrigeration or related equipment depending on the employer. Their shift records follow the assigned equipment and the people responsible for it.\n\nIf you prefer scheduled work that ends in a precise maintenance record, start by looking at relay and electrical equipment roles. If you want to carry a continuous picture of a facility across a shift, look at stationary plant work. Before you decide, check where each employer draws the line between documenting a concern, signing a shift record and deciding how to respond.",
+    "roleA": {
+      "badgeTitle": "Document maintenance on the identified asset",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Relay technician, substation technician, powerhouse electrician",
+      "keywords": "Protective relay, maintenance record, work order, qualified employee"
+    },
+    "roleB": {
+      "badgeTitle": "Carry the plant record across shifts",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Stationary engineer, boiler operator, utility operator",
+      "keywords": "Operating log, shift relief, steam boiler, alarm history"
+    },
+    "interviewBoundaryTitle": "Two ways to find out who owns the work",
+    "interviewBoundaryQuestions": [
+      "What maintenance evidence would a new relay employee write and who would review it?",
+      "Which operating log would I sign and what class of license and supervision would apply to that shift?"
+    ],
+    "riasecBoundaryNote": "Holland RCI comes from the six interest scores for each occupation. Use it to choose a role to explore. Technical skill, eligibility and employer assignment require their own evidence."
+  },
+  "topology": {
+    "title": "An asset record and a shift record tell different stories",
+    "summary": "The left path follows one electrical asset and the evidence attached to it. The right path follows the record for a plant shift. The roles shown for approval and filing belong to the paper scenario below.",
+    "ariaLabel": "Two three-step record paths for relay maintenance and stationary plant shift handoff",
+    "leftZoneTitle": "Electrical maintenance evidence",
+    "leftSteps": [
+      {
+        "title": "Identify the work order",
+        "detail": "Match the record to the named asset and assigned work. A repairer may move between different locations or work packages. Good documentation identifies exactly which asset each entry covers."
+      },
+      {
+        "title": "Check the source record",
+        "detail": "Preserve the observation or reviewed report and mark any discrepancy. A record bearing a different identifier is a reason to raise a question. Keep it tied to its source while the intended record remains open."
+      },
+      {
+        "title": "Send the gap for review",
+        "detail": "A technician can report what the paperwork shows. The person assigned to review the maintenance issue decides the record disposition and an assigned recorder files it. Any site authorization for equipment work is a separate decision."
+      }
+    ],
+    "centerZoneTitle": "Evidence and responsibility",
+    "upperBridge": {
+      "title": "An identifier fixes the scope",
+      "line1": "A maintenance attachment belongs to the named equipment.",
+      "line2": "An operating entry belongs to the named shift and person."
+    },
+    "lowerBridge": {
+      "title": "Preserve the pending question",
+      "line1": "Keep the unmatched source with the maintenance record.",
+      "line2": "Keep an incomplete handoff visible to the next shift."
+    },
+    "rightZoneTitle": "Stationary plant records",
+    "rightSteps": [
+      {
+        "title": "Identify the coverage period",
+        "detail": "Track which shift and equipment the operating log covers. The handoff may include related equipment as well as a steam boiler. The assigned plant and the licensing jurisdiction affect the operator's responsibilities."
+      },
+      {
+        "title": "Record the current evidence",
+        "detail": "Bring forward recorded observations and a clear distinction between a review entry and an item needing follow-up. A history display can show when something appeared. It takes a person to decide what the record supports."
+      },
+      {
+        "title": "Pass the unresolved item forward",
+        "detail": "Make the next shift aware of what is open and who owns review. A shift signature records the handover within the assigned role. A later decision is filed under the site's authority rather than assumed from the incoming shift's name."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work products before the job titles",
+    "summary": "Start with the four rows on everyday records, tools, handoff and authority. Expand for employers and demand, education and entry, and working conditions.",
+    "roleAColumn": "Powerhouse, substation and relay repair",
+    "roleBColumn": "Stationary engineers and boiler operators",
+    "expandButtonLabel": "Show 3 more rows",
+    "collapseButtonLabel": "Hide employers and demand, education and entry, and working conditions",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Work product",
+        "roleA": "Part of the electrical repairer's record shows which equipment was inspected or maintained and what evidence supports that entry. A dated work order or a dated review record matters when several assets with similar names exist at the same employer. Maintenance can include assigned diagnostics and repair.",
+        "roleB": "A stationary engineer keeps the record of the shift and the equipment covered. Readings, maintenance and unusual events may need to pass into the next shift. The operating log supports continuity. The person reading it should be able to pick out what was observed and what still needs a decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and evidence",
+        "roleA": "Employers may use electrical test instruments and documentation software. A paper handoff can refer to protective relay reports, asset IDs and maintenance records. SEL's Synchrowave Event displays recorded files. Each employer assigns who can use a tool and what proof is needed to review a finding.",
+        "roleB": "Local shifts can involve gauges, meters, operating logs and building or facility monitoring records. An alarm history may be stored separately from a shift note. The operator brings the relevant observation into an assigned record and keeps a source visible for the next reviewer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "What to flag",
+        "roleA": "A reviewed attachment filed under a different asset ID does not confirm the intended asset. Keep the source identity and the open question together. Your next reader may need to trace the work order or locate which record was actually reviewed.",
+        "roleB": "A missing relief signature or review note can leave the log incomplete even where a row is filled. It is useful to say exactly what the record lacks, which shift it concerns and whether anyone has accepted a later disposition.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Permission and accountability",
+        "roleA": "OSHA's electric power standard places training and qualification requirements on covered work. A job title or prior certificate alone does not determine the equipment or tasks a person is assigned. Site procedures govern actual authority separately from a technician's documentation duties.",
+        "roleB": "A boiler operator's legal qualification can depend on jurisdiction and equipment. The site assigns each shift and identifies who signs the log and who reviews unresolved issues. A maintenance record, an inspection result and a signed operator handoff each establish a different kind of evidence.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and demand",
+        "roleA": "Look at electric utilities and organizations maintaining power equipment. The job brief may emphasize a maintenance territory, a particular class of equipment or coverage around planned work. Ask whether work packages come from a recurring schedule, field assignments or defined project windows.",
+        "roleB": "Look at facilities, institutional plants and industrial employers with stationary equipment. Hospitals, campuses and other large facilities can have different operating calendars from a production plant. Ask which systems this position covers year round and how the team staffs nights, weekends or holidays.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and entry",
+        "roleA": "O*NET uses Job Zone Three for this occupation, a preparation range that includes vocational education, experience or an associate degree. Austin's supervised Relay Technician I class lists a related associate degree. Two years of specified electric-utility experience or successful completion of formal relay-protection training can substitute for the degree in that class. Compare a sponsor's paid training pathway with course-only credentials.",
+        "roleB": "BLS describes high school and long-term on-the-job training or apprenticeship as entry routes. O*NET places the occupation in Job Zone Three. A city can separate an apprentice role from journey stationary engineer work, as San Francisco's class description does. Check the local license class and which supervised experience the employer can provide.",
+        "defaultVisible": false
+      },
+      {
+        "id": "conditions",
+        "dimension": "Working conditions and trade-offs",
+        "roleA": "One documented utility role can include weather exposure, different priorities and rotating shifts. Locations and the amount of travel depend on the employer. Consider how well you can retain a paper trail when work changes during the day, and ask which hours are part of the normal schedule.",
+        "roleB": "Boiler and stationary facilities work can mean heat, noise and coverage outside business hours, including nights or weekends for plants with continuous operation. Pay attention to the sound environment, shift length and supported time for record handoff. Ask what occurs if the scheduled relief is late.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Identify two missing links in a facilities handoff",
+    "summary": "An invented facilities handoff contains an electrical maintenance packet and a plant operator packet. One attachment lists the wrong asset. One operator entry lacks relief confirmation. The next reader needs an accurate record of the open questions.",
+    "triggerLabel": "Paper trigger: ",
+    "triggerBody": "The maintenance packet's expected asset differs from the asset on a reviewed attachment. The plant record contains an operating entry but no relief confirmation for that row. Record the two gaps separately.",
+    "triggerCaveat": "The approval and filing roles apply to the simulated records. The paper handoff gives no authority to operate equipment.",
+    "rows": [
+      {
+        "stage": "Maintenance review",
+        "roleLabel": "Powerhouse, Substation and Relay Repairers",
+        "tone": "roleA",
+        "verifiedFacts": "The work order gives an intended asset ID. A reviewed attachment gives a different ID.",
+        "openGaps": "There is no reviewed record for the expected asset on that line.",
+        "actionAndApproval": "The technician reports the discrepancy. The electrical maintenance lead decides the document disposition and the maintenance clerk files the approval."
+      },
+      {
+        "stage": "Shift log review",
+        "roleLabel": "Stationary Engineers and Boiler Operators",
+        "tone": "roleB",
+        "verifiedFacts": "The plant log shows an entry for the relevant shift but no relief confirmation for that row.",
+        "openGaps": "The relief evidence and any later approval remain unknown.",
+        "actionAndApproval": "The operator flags the gap for the plant supervisor. Once that supervisor approves a record disposition, the assigned log clerk enters it."
+      },
+      {
+        "stage": "Handoff verification",
+        "roleLabel": "Receiving record owners",
+        "tone": "roleA",
+        "verifiedFacts": "Each open line points to a separate record type and approval owner.",
+        "openGaps": "The packet provides no later disposition, added evidence or conclusion about physical equipment status.",
+        "actionAndApproval": "The assigned clerk retains the source and files only an approved record disposition. The next reader can see what remains unresolved."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Check that the record closes under its own authority",
+    "recoveryAcceptanceCriteria": "Verify the cited source, identifier and time window stay attached to their original entries. Each authorized decision applies only to its own record. The evidence should let another person distinguish a closed documentation issue from any approval concerning the actual equipment.",
+    "defenseLayerNote": "A dated maintenance report belongs to the electrical asset it names. In a plant operating log, a recorded observation and acceptance of responsibility each need their own evidence."
+  },
+  "payAndCerts": {
+    "title": "Pay, qualification and the assignment you can accept",
+    "summary": "Read the wage rows for national context. Use written local offers and the relevant authority's requirements to compare specific jobs and preparation paths.",
+    "salaryHeading": "May 2025 national hourly wage distributions",
+    "salaryBody": "The stationary occupation's 90th percentile of $60.28 is above the electrical repair occupation's $49.53 median. In U.S. May 2025 OEWS, the hourly 10th, 25th, 50th, 75th and 90th percentiles for 49-2095 were $31.60, $39.35, $49.53, $57.15 and $62.46. For 51-8021 they were $24.32, $30.37, $37.80, $48.63 and $60.28. Both are detailed national occupation rows, from the same date and in U.S. dollars per hour. The $11.73 difference between medians describes the two distributions. It does not predict an offer or a raise. OEWS covers employee straight-time gross pay and excludes overtime premiums, shift differentials and employer benefits.\n\nA utility offer can have step increases, differentials or scheduled coverage, depending on the employer. Check what earns a higher rate and whether a change of assignment requires new qualification. A stationary plant offer may specify weekend or night coverage and the license class expected for certain shifts. Ask what happens to pay while someone trains for a license. The federal overtime baseline applies to covered nonexempt employees at 1.5 times the regular rate after 40 hours in a workweek. Check your actual work agreement, including any additional pay terms.\n\nCompare offers in the same area using guaranteed paid hours, travel time the offer pays for, shift premiums and out-of-pocket training costs. In each of the first five years, include trainee earnings where the employer supplies a written rate, known tuition, examination fees and other direct costs. For any financed tuition, use actual cash payments and fees or the direct tuition cost, counting the same tuition only once. List any remaining loan balance separately. Use an alternative paid job only as a separate baseline. A two-year program and a paid apprenticeship can lead to different cash timing before anyone is eligible for the intended assignments.",
+    "certs": [
+      {
+        "name": "Employer qualification for covered electric power work",
+        "officialScope": "OSHA's generation, transmission and distribution standard has training requirements for employees performing covered duties, with additional competence requirements for qualified employees.",
+        "workplaceBoundary": "The employer determines whether an employee is qualified for the work based on the applicable training and demonstrated competence. This is distinct from a blanket government license or the right to make an operating decision.",
+        "verificationTips": "Ask what the site requires to document proficiency and which tasks stay under supervision until it is demonstrated.",
+        "officialLinks": [
+          {
+            "label": "Federal electric power scope and training rule",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-269.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "name": "Stationary and boiler operating credentials",
+        "officialScope": "Requirements differ across jurisdictions. Massachusetts names fireman and engineer license classes and requires exams for those licenses. Maryland's Board of Stationary Engineers describes grades with different equipment or building scopes. All of its grades require an examination.",
+        "workplaceBoundary": "The credential applies to the class and jurisdiction under the issuer's rules. A valid license does not determine which shift or equipment a specific employer assigns you.",
+        "verificationTips": "Confirm the license class from the authority, which supervised hours it accepts and how the employer documents them.",
+        "officialLinks": [
+          {
+            "label": "Massachusetts license classes",
+            "href": "https://www.mass.gov/how-to/apply-for-fireman-and-engineer-licenses"
+          },
+          {
+            "label": "Maryland stationary engineer license grades",
+            "href": "https://www.dllr.state.md.us/License/stateng/statengreq.shtml"
+          }
+        ]
+      },
+      {
+        "name": "Maintenance compliance records",
+        "officialScope": "NERC PRC-005-6 concerns maintenance programs and evidence for covered protection systems and entities within its scope.",
+        "workplaceBoundary": "This is an organization-level obligation. A technician may contribute records under the employer's maintenance program, while personnel assignments and authorizations stay separate.",
+        "verificationTips": "Ask what evidence a new hire creates and who verifies completeness for the maintenance program.",
+        "officialLinks": [
+          {
+            "label": "NERC reliability standard overview",
+            "href": "https://www.nerc.com/standards/reliability-standards/prc/prc-005-6"
+          }
+        ]
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper records only",
+    "title": "Four documents for each path",
+    "summary": "Use public job and regulatory descriptions to explain how records are supported and who owns a decision. Work from invented identifiers and omit all equipment procedures.",
+    "tracks": [
+      {
+        "id": "relay",
+        "title": "Electrical maintenance records",
+        "badge": "Asset evidence",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the Austin class and O*NET tasks to build a one-page responsibility map. Label four roles or tasks with a document each, and mark what the class says about supervision. Make two questions about when a trainee can document evidence independently."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the purpose of PRC-005-6 and make an invented records index with three dated entries, each with an identifier, date and source owner. For every entry add an explicit sentence about the proof it does and does not supply. Keep the index free of actual sites or technical parameters."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use SEL's public product description to write a half-page evidence note distinguishing a stored report, its named asset and an unresolved question. Include a two-line practice example and make sure a reader can identify which evidence is missing from the note."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the Austin requirements and O*NET apprenticeship title to compare a school application with a paid utility training route. Add a preparation checklist, a record of what counts as work experience in the named class and two expenses you would verify before applying."
+          }
+        ]
+      },
+      {
+        "id": "stationary",
+        "title": "Shift operating records",
+        "badge": "Shift evidence",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the San Francisco class and O*NET tasks. Make a four-row facility role map, from apprentice to assigned log author and supervisor. Label which distinctions come from the employer example and which are your own simulated assignments."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the Massachusetts power boiler records section. Draft a one-page log review index with four simulated records and fields for signer, shift and source, without equipment values. Mark one record incomplete and explain what evidence would fill it."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a two-column eligibility brief from the Massachusetts licensing page and the Maryland grade and examination requirements. Include the issuer, exam type, experience condition and a question about the license a particular employer accepts. Keep the cases jurisdiction-specific."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read Siemens' report-template description and prepare a brief shift note made from three invented entries. Separate a stored observation, a recorded acknowledgement and the still-open decision. Include a named approval owner and make each entry independently understandable."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check what you can show and what you can live with",
+    "summary": "Separate demonstrated skills from conditions. Bring the two lists to a shop visit or an informational interview.",
+    "skillsHeading": "Skills to demonstrate on paper",
+    "skillsOptions": [
+      {
+        "id": "source",
+        "label": "Check equipment identity in a record",
+        "summary": "Spot a mismatch between a work-order ID and its attachment. Keep the report linked to the source ID.",
+        "interviewQuestions": [
+          "Can trainees see a completed anonymized maintenance record before writing one?"
+        ]
+      },
+      {
+        "id": "log",
+        "label": "Read a shift record",
+        "summary": "Summarize which period an entry covers and whether the relevant signature or handoff evidence is present.",
+        "interviewQuestions": [
+          "What is a log entry you expect a trainee to write, and who looks it over?"
+        ]
+      },
+      {
+        "id": "authority",
+        "label": "Escalate without inventing a decision",
+        "summary": "Write a short note that states the unknown and identifies who approves and files a disposition.",
+        "interviewQuestions": [
+          "Who handles a discrepancy discovered during a shift change?"
+        ]
+      },
+      {
+        "id": "training",
+        "label": "Distinguish school and employer evidence",
+        "summary": "Map a credential to one qualification it demonstrates and check what still requires workplace assignment.",
+        "interviewQuestions": [
+          "Which parts of the experience can I document while I train?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "places",
+        "label": "Changing locations or fixed coverage",
+        "summary": "Compare travel between assigned sites with responsibility for a plant throughout a shift.",
+        "interviewQuestions": [
+          "What sites would I cover in the first year?"
+        ]
+      },
+      {
+        "id": "hours",
+        "label": "Nights, weekends and relief",
+        "summary": "Check the actual coverage schedule and how relief is staffed.",
+        "interviewQuestions": [
+          "What portion of my published schedule includes nights or weekends?"
+        ]
+      },
+      {
+        "id": "environment",
+        "label": "Weather, heat and noise",
+        "summary": "Find out where the employee spends the shift instead of assuming an indoor job is comfortable.",
+        "interviewQuestions": [
+          "Which environments change during a typical shift and what adjustments are available?"
+        ]
+      },
+      {
+        "id": "pace",
+        "label": "Attention under interruptions",
+        "summary": "Find out what happens to the documentation task when work is interrupted or handed over.",
+        "interviewQuestions": [
+          "What is the time set aside for a complete record review during a busy shift?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which approval stays with a supervisor even when I can sign my own records?",
+      "How does the first pay step differ from the rate after training?"
+    ],
+    "crossTrackNote": "Keep skills and conditions separate. A clear handoff can feel satisfying even when the shift pattern is a poor fit.",
+    "offlinePrintHint": "Save your evidence and two questions for the next interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute facilities records check",
+    "summary": "Choose one track. The simulated evidence is all on this card. Public links show relevant record types.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public records context: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "NERC maintenance program scope",
+        "href": "https://www.nerc.com/standards/reliability-standards/prc/prc-005-6",
+        "note": "Illustrates covered maintenance program records."
+      },
+      {
+        "label": "Massachusetts power boiler records",
+        "href": "https://www.mass.gov/doc/522-cmr-2-power-boilers/download#page=1",
+        "note": "Page 1 describes an operator log and its record responsibility."
+      }
+    ],
+    "factSummaryHeading": "Offline case card: ",
+    "factSummarySegments": [
+      {
+        "text": "Snapshot at 06:55 local. Electrical packet R7 rev. 2 has three maintenance rows. Count a row only when the reviewed attachment has the expected asset ID. P1 expects U17 and has a reviewed U17 attachment. P2 expects U25 and has a reviewed U52 attachment. P3 expects U40 and has a reviewed U40 attachment. The electrical maintenance lead approves a record disposition and the maintenance clerk files it."
+      },
+      {
+        "text": "Plant packet S3 rev. 3 has four operating rows. Count a row only when an operating entry and relief confirmation are both recorded for that row. O1, O2 and O4 show both records. O3 has an operating entry only. The plant supervisor approves a record disposition and the assigned log clerk files it."
+      },
+      {
+        "text": "No new attachment, missing signature or later decision is supplied. Neither count establishes the safety or status of equipment."
+      }
+    ],
+    "taskA": {
+      "title": "Track A · maintenance note",
+      "instruction": "Write a brief handoff for the maintenance clerk. Give the numerator and denominator and describe the unresolved attachment without inferring its result."
+    },
+    "taskB": {
+      "title": "Track B · operating log note",
+      "instruction": "Write a brief handoff for the assigned log clerk. Identify the missing item, what is known about the log and who can approve a disposition."
+    },
+    "rubricTitle": "Four checks for either track",
+    "rubricHeading": "Common and track-specific criteria",
+    "rubricPassRule": "Pass both common checks and the two checks for your chosen track.",
+    "rubricItems": [
+      "Both: Name the packet and revision, snapshot time and supported rows over total rows.",
+      "Both: Keep the incomplete row open and identify the approval owner and assigned record filer.",
+      "Track A: Identify P1 and P3 as supported and give P2's expected and attached asset IDs.",
+      "Track A: State that the wrong-asset attachment does not establish the reviewed result for P2.",
+      "Track B: Count O1, O2 and O4 with both records and exclude O3.",
+      "Track B: Identify O3's existing entry and absent relief confirmation and leave any later disposition unknown."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "R7 rev. 2 at 06:55 local has two supported maintenance rows out of three, P1 and P3. P2 needs an attachment that identifies U25. The reviewed attachment names U52, so it cannot establish a reviewed result for the intended asset. Keep P2 open and retain the original attachment with its own identifier. The electrical maintenance lead approves the record disposition and the maintenance clerk files the approved decision. No corrected report or later decision was supplied.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "S3 rev. 3 at 06:55 local has three supported operating rows out of four, O1, O2 and O4. O3 has an operating entry but no relief confirmation, so it stays open and outside the supported count. No later confirmation or decision appears in the packet. The plant supervisor approves the record disposition and the assigned log clerk files it. A line can be present in the log while the evidence of its handoff is still missing."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Use the tool that fits the question you want to answer next.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore the types of work that draw your attention.",
+        "purposeHint": "Use it when your direction is still open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Reflect on work style",
+        "meta": "94 questions",
+        "tone": "roleA",
+        "title": "Career Planning and Work Style Test",
+        "description": "Consider technical tasks, working conditions and how you prefer to work.",
+        "purposeHint": "Use it when both functions interest you and schedules or context matter.",
+        "ctaLabel": "Check work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Explore two alternatives",
+        "meta": "Career tool",
+        "tone": "roleB",
+        "title": "Compare two occupations",
+        "description": "Choose a narrower pair that matches actual vacancies you are considering.",
+        "purposeHint": "Use it when you can name the alternatives.",
+        "ctaLabel": "Compare occupations",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare a conversation",
+        "meta": "Private draft",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Record the qualifications and conditions you want to confirm with an employer.",
+        "purposeHint": "Use it when you have a concrete conversation to plan.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Powerhouse, Substation and Relay Repairers",
+        "href": "/en/career/jobs/electrical-and-electronics-repairers-powerhouse-substation-and-relay"
+      },
+      {
+        "label": "Stationary Engineers and Boiler Operators",
+        "href": "/en/career/jobs/stationary-engineers-and-boiler-operators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "work",
+      "question": "Do these jobs solve the same problems at a plant?",
+      "answer": "A relay repairer investigates and maintains the electrical equipment assigned to the job. A stationary engineer runs or monitors plant equipment within the assigned shift and keeps its operating record. They can share an employer and still document different work. Ask which record a person in the job writes and who makes the next decision if a concern is open."
+    },
+    {
+      "id": "license",
+      "question": "Does a stationary engineer need a license everywhere?",
+      "answer": "The requirement depends on jurisdiction and the equipment covered. For example, Massachusetts specifies several license classes and exams. Maryland's Grade 5 example has a high-school or GED qualification and a state examination. Higher grades have their own eligibility and scope. Ask the authority what class the equipment requires before comparing employers."
+    },
+    {
+      "id": "relay",
+      "question": "Does electrical coursework make me a qualified utility worker?",
+      "answer": "Coursework can help you meet hiring requirements and prepare for supervised experience. For covered power work, qualification follows the employer's verification of the required training and competence. Austin's Relay Technician I role is one supervised entry example. Before paying for a program, identify a target employer and what it accepts as a substitute for the related associate degree."
+    },
+    {
+      "id": "offer",
+      "question": "How can I compare two offers with different shifts?",
+      "answer": "Separate the guaranteed wage and regular hours from possible shift, coverage or overtime pay. Ask which newly assessed competence or license class changes the pay step and what the employer counts as proof. A role focused on copying records may give you less exposure to troubleshooting or operating handoffs, so confirm what training is planned. Compare guaranteed local offers across equivalent paid weeks after travel and credential costs. Build a separate estimate if one employer includes variable coverage."
+    },
+    {
+      "id": "software",
+      "question": "What can monitoring tools handle in 2026?",
+      "answer": "A reporting tool can open existing relay event records or store a history of alarms and trends, depending on the product. Those functions can help staff retrieve when a record was made. An authorized person still has to check the identity, meaning and effect of that evidence and sign the applicable record. A software acknowledgement alone does not establish that the work or handoff was accepted."
+    },
+    {
+      "id": "training",
+      "question": "Which path has the more predictable training schedule?",
+      "answer": "It depends on who supplies supervised hours and how the shifts are staffed. The utility could train an employee during a paid program. A facility could hire an apprentice whose progress is documented under a journey worker or require a license class for independent coverage. Verify who supplies qualified experience, what happens if a class is full and when an offer actually starts paying."
+    },
+    {
+      "id": "choose",
+      "question": "Which role should I explore if I like detailed maintenance logs?",
+      "answer": "Start with relay work if you want to trace evidence tied to a particular asset. Start with stationary plant work if you prefer to build an accurate record across a whole operating shift. Both take careful reading. The difference is the evidence you want to own when the next worker picks up the record."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "U.S. occupations and employer examples",
+      "links": [
+        {
+          "label": "O*NET powerhouse, substation and relay repairers",
+          "href": "https://www.onetonline.org/link/details/49-2095.00"
+        },
+        {
+          "label": "O*NET stationary engineers and boiler operators",
+          "href": "https://www.onetonline.org/link/details/51-8021.00"
+        },
+        {
+          "label": "Austin Relay Technician I class",
+          "href": "https://services.austintexas.gov/hr/jobdesc/jobrptdesc.cfm?codeid=12462"
+        },
+        {
+          "label": "San Francisco Stationary Engineer class",
+          "href": "https://careers.sf.gov/classifications/?classCode=7334"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "Qualification, operating logs and maintenance scope",
+      "links": [
+        {
+          "label": "Federal electric power scope and training rule",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-269.pdf#page=1"
+        },
+        {
+          "label": "NERC maintenance standard scope",
+          "href": "https://www.nerc.com/standards/reliability-standards/prc/prc-005-6"
+        },
+        {
+          "label": "Massachusetts Power Boilers records",
+          "href": "https://www.mass.gov/doc/522-cmr-2-power-boilers/download#page=1"
+        },
+        {
+          "label": "Massachusetts engineer and fireman licenses",
+          "href": "https://www.mass.gov/how-to/apply-for-fireman-and-engineer-licenses"
+        },
+        {
+          "label": "Maryland stationary engineer license grades",
+          "href": "https://www.dllr.state.md.us/License/stateng/statengreq.shtml"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "National wage data and workweek rules",
+      "links": [
+        {
+          "label": "National wage row 49-2095",
+          "href": "https://www.onetonline.org/link/localwages/49-2095.00"
+        },
+        {
+          "label": "National wage row 51-8021",
+          "href": "https://www.onetonline.org/link/localwages/51-8021.00"
+        },
+        {
+          "label": "BLS May 2025 survey technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "DOL overtime baseline",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay"
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "title": "Examples of report and history software",
+      "links": [
+        {
+          "label": "SEL recorded event display",
+          "href": "https://selinc.com/products/5601-2015/"
+        },
+        {
+          "label": "Siemens alarm and trend report templates",
+          "href": "https://sid.siemens.com/r/A6V15307989/37105868939___en-US_33213468555?contentId=sum_2KNcoQ6_eoR3pRWBhw"
+        }
+      ]
+    }
+  ]
+}

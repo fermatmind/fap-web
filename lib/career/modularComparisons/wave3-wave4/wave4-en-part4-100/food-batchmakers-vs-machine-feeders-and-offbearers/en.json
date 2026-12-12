@@ -1,0 +1,621 @@
+{
+  "pairId": "food-batchmakers-vs-machine-feeders-and-offbearers",
+  "locale": "en",
+  "title": "Food Batchmakers vs. Machine Feeders and Offbearers: Own the Batch or Track the Transfer?",
+  "shortTitle": "Food Batchmakers vs. Machine Feeders and Offbearers",
+  "description": "Compare food batchmaking with machine feed and collection work by shift responsibilities, employer training, U.S. wages and two five-minute paper trials.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "The new crew sees two notes at shift change. One says a batch entry lacks initials, while the other says the number on the pallet tag disagrees with the transfer log. The first belongs with the food batchmaker because the batch sheet has to explain what is documented for that run. The second belongs with the feeder or offbearer because the next team needs a reliable account of the items it is receiving.\n\nA batchmaker makes food at manufacturing scale and documents a defined run. A feeder or offbearer supplies or collects materials at an assigned point in a production line, including lines outside food manufacturing. A carton feeder/catcher tracks material movement. A food-plant mixer works against a batch sheet. Pick batchmaking if you want to follow one product through a run. Pick feeder or offbearer work if you prefer short handoffs and the rhythm of a line.",
+    "roleA": {
+      "badgeTitle": "Food batchmaker",
+      "riasecLabel": "Holland RCE",
+      "aliases": "Batching operator, mixer operator, blend technician",
+      "keywords": "Batch sheet, ingredient lot, production record"
+    },
+    "roleB": {
+      "badgeTitle": "Machine feeder or offbearer",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Machine feeder, offbearer, feeder/catcher, press assistant",
+      "keywords": "Material counts, work order, pallet log"
+    },
+    "interviewBoundaryTitle": "Two questions that reveal the real assignment",
+    "interviewBoundaryQuestions": [
+      "For the mixer role, can you describe a completed batch sheet and tell me who reviews a change to it?",
+      "For the feeder or offbearer role, who reconciles an unmatched transfer and which station duties would I be trained to take on?"
+    ],
+    "riasecBoundaryNote": "These interest patterns describe the activities associated with the occupations. Your preference for practical or organized work says little by itself about your skill, hiring eligibility or permission to work at a particular station."
+  },
+  "topology": {
+    "title": "Two ways to hand over a production order",
+    "summary": "The batchmaker follows one batch through its record. The feeder or offbearer follows a stream of material through a particular transfer point. The records can share an order number.",
+    "ariaLabel": "Food batch record and feeder or offbearer material transfer: three points of responsibility and two handoffs",
+    "leftZoneTitle": "Batchmaker: remain accountable for the run",
+    "leftSteps": [
+      {
+        "title": "Identify the batch",
+        "detail": "Connect the batch sheet, product reference and ingredient lot records for the assigned work. A similar product name does not make two batch records interchangeable."
+      },
+      {
+        "title": "Account for the evidence",
+        "detail": "A production record tells a later reader what the batchmaker observed and entered. A batch adjustment sheet carries a documented exception and points to the decision still needed."
+      },
+      {
+        "title": "Hand over the open question",
+        "detail": "Give the next responsible person the current batch identifier, the source of the discrepancy and the part of the record they need to review."
+      }
+    ],
+    "centerZoneTitle": "An order can have two unresolved records",
+    "upperBridge": {
+      "title": "Batch-side handoff",
+      "line1": "Batch sheet and supporting version",
+      "line2": "Record ready for review, or a named evidence gap"
+    },
+    "lowerBridge": {
+      "title": "Material-side handoff",
+      "line1": "Work order and pallet log",
+      "line2": "Matched transfer evidence, or a named materials exception"
+    },
+    "rightZoneTitle": "Feeder or offbearer: remain accountable for the transfer",
+    "rightSteps": [
+      {
+        "title": "Identify the assigned material",
+        "detail": "Read the work order and the identification attached to the material. Match the item and the order."
+      },
+      {
+        "title": "Account for the handoff",
+        "detail": "The log records material the crew can actually account for. An offbearer may hand the finished items to packing or the next crew. An incoming feeder may hand its count to a line operator."
+      },
+      {
+        "title": "Escalate a mismatch",
+        "detail": "Give the shift lead the record and the unresolved quantity or identity. That account helps the lead decide what additional evidence is needed."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the day-to-day work",
+    "summary": "Look beyond the word operator. Compare shift evidence and the pace of each work area.",
+    "roleAColumn": "Food batchmakers",
+    "roleBColumn": "Machine feeders and offbearers",
+    "expandButtonLabel": "Show 4 more rows: entry, approval, pay signals, and job destinations",
+    "collapseButtonLabel": "Hide 4 rows: entry, approval, pay signals, and job destinations",
+    "hybridRoleNote": {
+      "prefix": "Some printing jobs combine material supply and broader team support. ",
+      "linkLabel": "RRD’s Press Assistant 1 posting",
+      "href": "https://jobs.smartrecruiters.com/RRDonnelley/744000097146511-press-assistant-1",
+      "suffix": " includes feeder duties and assistance with press work learned on the job. Read the assignment and training plan before treating the titles as interchangeable."
+    },
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core output",
+        "roleA": "A defined batch of food and a readable production record. The batchmaker works with the authorized production requirements rather than inventing the formulation. A good handoff lets another person find the batch, see its completed entries and identify any outstanding evidence.",
+        "roleB": "A reliable supply or collection of material at one part of the line, plus a usable record of quantities or discrepancies where assigned. Feeders support the incoming side. Offbearers take responsibility for material leaving the assigned point and may pass it to an adjacent station.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and material",
+        "roleA": "Look for a batch sheet, a scale, an ingredient lot label and a batch adjustment sheet. The records connect material identity and the run. They also tell the next reader which entry was made by the operator and which evidence came from a separate department.",
+        "roleB": "Look for a work order, labels, a count sheet or a pallet log and material handling equipment. A printed or scanned label connects an item to the order. An assignment can include spot checks and discrepancy notes.",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "Work environment and difficult trade-offs",
+        "roleA": "Industrial food production can combine standing and repetition with the need to keep careful records. A posted mixer role calls for reading production and safety documents while working in a plant. If you enjoy variety in a home kitchen, a scheduled production run may feel constrained by comparison.",
+        "roleB": "The line sets much of the pace. Some assignments involve repeated standing, reaching and lifting in the same area. A feeder/catcher can spend a shift working around the same type of material while staying alert to small differences. Ask what changes on a long shift and which rotations actually exist.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employer settings",
+        "roleA": "Food manufacturers include dry or prepared food businesses, confectionery makers and other plants with separate runs. The Wisconsin mixer posting describes a dedicated batch sheet and separate adjustment paperwork. A public Illinois seasonal confectionery posting shows a second route with a fixed employment period.",
+        "roleB": "Manufacturing includes print and packaging operations as well as other lines that bring material into or out of a machine. Look for a line-side assignment in a material handler listing. RRD uses a press assistant title for a job that includes material supply.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and learning",
+        "roleA": "O*NET places the occupation in an early-preparation job zone. The Wisconsin employer accepts high school completion, a GED or equivalent experience, and also specifies a year of food manufacturing experience. Seasonal positions can have a different time commitment. Neither example sets a national hiring rule.",
+        "roleB": "O*NET also places feeder and offbearer work in an early-preparation job zone. The cited printing employer describes learning its presswork on the job. Check the starting assignment, basic reading and counting requirements and supervised cross-training before comparing it with a vacancy for an independent machine operator.",
+        "defaultVisible": false
+      },
+      {
+        "id": "approval",
+        "dimension": "Approval and escalation",
+        "roleA": "A batchmaker records and communicates the observed discrepancy. The Wisconsin posting makes changes subject to approval and places them on separate paperwork. In an interview, find out who signs the batch record and who has authority over quality disposition, since those are separate decisions.",
+        "roleB": "A worker responsible for the transfer can identify an item-count mismatch and report the source. An operator, lead or other designated person may own the decision that follows. Counting the item twice establishes more evidence about the transfer. It does not expand the worker’s authority.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay",
+        "dimension": "Pay signals to verify",
+        "roleA": "An hourly batch rate buys scheduled production time. Look for paid training, any shift differential and whether the employer has a distinct grade for independently assigned batch work. Compare annual paid time for seasonal and year-round offers.",
+        "roleB": "Check the written rate for the feeder assignment and any paid progression to a more demanding station. RRD identifies education, experience, shift and location among offer factors. An extra premium only adds cash when the offer names the qualifying hours and you can expect to work them.",
+        "defaultVisible": false
+      },
+      {
+        "id": "direction",
+        "dimension": "Job destinations and changes in demand",
+        "roleA": "Compare seasonal confectionery appointments with a full-year food-plant offer. Verify which promotions add supervised responsibility for a batch.",
+        "roleB": "A print feeder, carton catcher and feeder in another manufacturing branch handle distinct material and station duties. Look for routes toward line operator or quality work in actual internal postings.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When a batch entry and a transfer log disagree",
+    "summary": "In this simulated plant office, the evening crew receives a batch sheet and a transfer summary on one order. One batch entry needs record review and a pallet line needs a material count reconciled. Neither owner can answer both questions from their own record.",
+    "triggerLabel": "What the next crew sees: ",
+    "triggerBody": "The shared work order identifies the product but does not reconcile either discrepancy. The batch sheet has a complete item entry with two copies carrying different authorization status. A pallet label and its transfer record refer to the same order but show different quantities.",
+    "triggerCaveat": "The scenario tests the paper handoff. The material status and any separate workplace authorization stay open.",
+    "rows": [
+      {
+        "stage": "Batch record",
+        "roleLabel": "Food batchmaker",
+        "tone": "roleA",
+        "verifiedFacts": "The product and batch identifier match. The qualification status of one entry differs across the two visible copies.",
+        "openGaps": "Which version the batch reviewer recognizes and whether there is an approved correction.",
+        "actionAndApproval": "Submit both references and the unresolved field to the quality lead. The designated batch-record clerk registers only a documented decision."
+      },
+      {
+        "stage": "Material transfer",
+        "roleLabel": "Feeder or offbearer",
+        "tone": "roleB",
+        "verifiedFacts": "The pallet label and log refer to the work order, but their quantities do not agree.",
+        "openGaps": "The quantity the next station can accept as reconciled, and whether the receiving crew has verified its copy.",
+        "actionAndApproval": "Send the identifier, both document references and the outstanding count to the shift lead. The assigned inventory clerk records any approved log correction."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes the paperwork?",
+    "recoveryAcceptanceCriteria": "The quality lead identifies the accepted evidence for the batch-record correction, and the batch-record clerk cites that decision. The shift lead separately approves a matched material record or marks the count unresolved, and the inventory clerk records it. The next shift can locate the original sources and see who still owes evidence.",
+    "defenseLayerNote": "A successful paper handoff resolves record ownership. It does not confer authority to change a production instruction, clear materials or make an equipment decision."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay and what training actually qualifies you to do",
+    "summary": "Compare the national wage rows and real paid calendars. A portable credential and assigned-duty training answer different questions.",
+    "salaryHeading": "May 2025 U.S. OEWS: five wage percentiles",
+    "salaryBody": "The published wage ranges overlap, and the order reverses across the matched percentile points. Feeders and offbearers are slightly ahead at the 10th and 25th percentiles, while batchmakers are ahead at the median, 75th and 90th percentiles. The feeder/offbearer 75th percentile of $23.31 per hour is above the batchmaker median of $20.33. At the 10th, 25th, 50th, 75th and 90th percentiles, food batchmakers earn $15.38, $17.47, $20.33, $23.88 and $28.34 hourly, and $31,990, $36,350, $42,290, $49,670 and $58,940 annually. Feeders and offbearers earn $15.49, $17.51, $19.82, $23.31 and $27.96 hourly, and $32,220, $36,420, $41,220, $48,480 and $58,160 annually. These are two detailed national employee series from the same survey period. The median comparison is $0.51 per hour and $1,070 per reported year, descriptively. OEWS measures gross straight-time pay and excludes self-employment, overtime pay, shift differentials and employer benefit costs.\n\nA batchmaking offer can set a base hourly rate for the assigned production shift and separately address premiums or training pay. A seasonal appointment pays only over its actual planned employment period. On the feeder side, the printing example identifies shift, experience and location as offer factors. A station grade increase and a shift premium price different things. Separate each from possible overtime, and ask whether paid time starts with orientation or after the first scheduled production day.\n\nFor an example in one commuting market, a batch offer at $20.80 hourly for 1,875 paid hours pays $39,000. Deduct $1,250 in unreimbursed costs to compare $37,750. A feeder offer at $20.25 for 1,960 paid hours pays $39,690. Deduct $900 to compare $38,790. The feeder offer is $1,040 ahead in this example before taxes, premiums and benefits, despite the smaller hourly rate. Over five years, add each year's paid time and written compensation, then subtract each year's stated costs. Treat an unconfirmed grade increase as a separate scenario and compare benefits alongside the cash totals.",
+    "certs": [
+      {
+        "name": "Food facility training for assigned work",
+        "officialScope": "For facilities and workers within its scope, the FDA human-food rule calls for education, training or experience appropriate to assigned duties, appropriate food hygiene and food safety training, and records of required training. The preventive controls qualified individual is a separate FDA-defined role with qualifying training or experience.",
+        "workplaceBoundary": "A training entry for batch work does not make the worker the preventive controls qualified individual or whoever is designated to make a product decision. Regulatory coverage turns on the facility and activity with exemptions, rather than the title alone.",
+        "verificationTips": "Read the employer’s assigned-duty training and which evidence it documents. Ask whether the role is production work or separately assigned food-safety responsibility.",
+        "officialLinks": [
+          {
+            "label": "FDA requirements for individuals",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol2/pdf/CFR-2025-title21-vol2-sec117-4.pdf#page=1"
+          },
+          {
+            "label": "FDA food rule coverage and exemptions",
+            "href": "https://www.fda.gov/food/food-safety-modernization-act-fsma/frequently-asked-questions-fsma"
+          },
+          {
+            "label": "FDA qualification definitions",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol2/xhtml/CFR-2025-title21-vol2-sec117-3.html"
+          }
+        ]
+      },
+      {
+        "name": "Feeder work and employer safety training",
+        "officialScope": "OSHA describes workplace safety training and the right to raise concerns. OSHA machine guarding material explains the employer safety context when work exposes people to equipment hazards.",
+        "workplaceBoundary": "The feeder assignment is a job responsibility. A training record or general production certificate by itself does not authorize working at a specific machine or resolving equipment hazards.",
+        "verificationTips": "Compare the station assignment, training provided by the employer and who accepts safety reports. Do not infer equipment privileges from a title.",
+        "officialLinks": [
+          {
+            "label": "OSHA worker rights and protections",
+            "href": "https://www.osha.gov/workers/"
+          },
+          {
+            "label": "OSHA machine safeguarding context",
+            "href": "https://www.osha.gov/etools/machine-guarding/introduction/general-requirements"
+          }
+        ]
+      },
+      {
+        "name": "Certified Production Technician 4.0",
+        "officialScope": "The Manufacturing Skill Standards Council awards the full CPT 4.0 credential after a candidate earns its first four assessment certificates. This is an industry assessment, not an occupational license.",
+        "workplaceBoundary": "The credential may help illustrate foundational production knowledge. A site still controls hiring, training and the jobs it assigns a new worker.",
+        "verificationTips": "Look for practical hiring value in the specific job listing and compare the credential’s assessment scope with the records and training that you will use.",
+        "officialLinks": [
+          {
+            "label": "MSSC full credential and assessment requirements",
+            "href": "https://www.msscusa.org/certification/production-certification-cpt/"
+          }
+        ]
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks on paper",
+    "title": "Build a batch-record or transfer portfolio",
+    "summary": "Create and label simulated examples. The cited role and record references explain what the documents convey. Every week gives a set of inputs or asks you to generate them and describes a result you can check on paper.",
+    "tracks": [
+      {
+        "id": "batch",
+        "title": "Batch documentation",
+        "badge": "Batchmaker track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Create two simulated batch sheets for distinct products with an order, batch identifier, document date and assigned reviewer. Link each to a separate ingredient lot card. A reviewer must be able to trace each sheet to exactly one card."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create three simulated batch adjustment entries. Give each a source reference and requested correction. Give one a reviewer response and leave two pending. Deliver a register that shows the evidence and names the pending owner for each open entry."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Invent a three-person training roster for reading batch sheets. Give one worker a dated record, another an undated record and a third no record. Produce an evidence summary that keeps a blank date distinct from an absent entry."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use one of your two batch sheets and one of your open entries. Write a half-page handover with the batch identity, source, current gap and next responsible reader. A second reader should locate both records without help."
+          }
+        ]
+      },
+      {
+        "id": "transfer",
+        "title": "Line-side material documentation",
+        "badge": "Feeder or offbearer track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Create four sample label cards with an item ID, order and lot field, using GS1 US examples as context. Duplicate one card intentionally. Produce an identity register that flags the duplicate without guessing a new identifier."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create three pairs of outgoing and receiving receipts with matching order numbers. Give one pair different recorded counts. Make a comparison worksheet with both counts, the difference and an owner for the unresolved line."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Make two dated versions of a simulated work order with one label field changed. Prepare a change note naming the old field, new field, document dates and who should confirm the update. The current version should be explicit."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a short shift transfer report using your label and receipt examples. Mark one matched and one unresolved transfer, include their source references and state who reviews the unresolved entry. Both source pairs must be findable from the report."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Try the work on paper before committing to the schedule",
+    "summary": "Run one five-minute task to test the documentation. Use these two lists to think separately about skill and whether you can live with a plant or line schedule.",
+    "skillsHeading": "Skills you can demonstrate",
+    "skillsOptions": [
+      {
+        "id": "batch-id",
+        "track": "roleA",
+        "label": "Follow one batch across records",
+        "summary": "Keep batch identity and the source of an entry straight when a note travels across shifts.",
+        "interviewQuestions": [
+          "What documentation is expected before I hand a batch to the next team?"
+        ]
+      },
+      {
+        "id": "versions",
+        "track": "roleA",
+        "label": "Read a change against its original",
+        "summary": "Recognize the difference between a corrected entry, a missing review and a copy whose status is unknown.",
+        "interviewQuestions": [
+          "Will I see how the batch adjustment entry connects to the original sheet?"
+        ]
+      },
+      {
+        "id": "material",
+        "track": "roleB",
+        "label": "Reconcile material counts",
+        "summary": "Recognize which label and count belong to the same order and communicate mismatches without deciding their cause.",
+        "interviewQuestions": [
+          "Who receives a discrepant count from a feeder or catcher?"
+        ]
+      },
+      {
+        "id": "short-note",
+        "track": "roleB",
+        "label": "Write a usable station note",
+        "summary": "Provide the item, amount in question and the location of both records concisely enough for a new shift to use.",
+        "interviewQuestions": [
+          "May a new worker see a non-sensitive example of that note?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you need to accept",
+    "conditionsOptions": [
+      {
+        "id": "repeat",
+        "track": "roleB",
+        "label": "Repeated work at one station",
+        "summary": "A line job can have narrow movement and a similar pace for much of a shift. Supervised rotation is an offer detail.",
+        "interviewQuestions": [
+          "What stations would I actually work most weeks, and which rotations are scheduled?"
+        ]
+      },
+      {
+        "id": "plant",
+        "track": "roleA",
+        "label": "Plant work with ongoing documentation",
+        "summary": "Your records can be as important as finishing the run. Consider whether you want to switch between manual work and short written entries.",
+        "interviewQuestions": [
+          "When during the shift do batchmakers have time to complete their paperwork?"
+        ]
+      },
+      {
+        "id": "calendar",
+        "track": "roleA",
+        "label": "A seasonal or fixed production calendar",
+        "summary": "A full-time seasonal job can still leave months without paid hours. Compare annual paid time and commute, not just the posted weekly schedule.",
+        "interviewQuestions": [
+          "What are the anticipated first and last paid dates?"
+        ]
+      },
+      {
+        "id": "after",
+        "track": "roleB",
+        "label": "A shift shaped by the line",
+        "summary": "An evening, early or weekend schedule affects travel and family needs, and the start time may matter more than the hourly differential.",
+        "interviewQuestions": [
+          "Which start times are guaranteed and when can they change?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which record would I own by the end of the first month?",
+      "Who pays for and supervises orientation before I work that assignment?"
+    ],
+    "crossTrackNote": "Use the skill list for questions about preparation. Use the conditions list for questions about hours, physical demands and the shape of the workday.",
+    "offlinePrintHint": "On paper, choose one skill to practice and one work condition you need to verify."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper trial: a packet or a transfer?",
+    "summary": "Pick one track and give it five minutes. Use the simulated administrative card below. Write a brief note for someone taking over the record. Use only the facts below.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public record context: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "GS1 US example of case identifiers",
+        "href": "https://www.gs1us.org/upcs-barcodes-prefixes/gs1-128",
+        "note": "Names product and lot fields. No scan is needed."
+      },
+      {
+        "label": "Microsoft version-history reference",
+        "href": "https://support.microsoft.com/en-us/sharepoint/lists/documents-and-library/how-versioning-works-in-lists-and-libraries",
+        "note": "Illustrates tracking edits. No sign-in is needed."
+      }
+    ],
+    "factSummaryHeading": "Simulated snapshot and records: ",
+    "factSummary": "Monday, 08:35 local. Count every listed row for your track. Approval roles are simulated.\n\nA. Batch packet BG7, revision 3. Count matching lots with signed revision 3 review. L11, L13 and L15 match and have revision 3 signatures. L12 matches but signature is revision 2. L14 has a revision 3 signature but a different lot. Quality lead approves the packet status note. Assigned documentation clerk records it when approved. Product disposition unknown.\n\nB. Transfer log YC2, revision 5. Count rows with both a matching work order and a dated receiving acknowledgment. R31 and R34 each meet both conditions. R32 has a matching order and an undated acknowledgment. R33 has a dated acknowledgment for another order. Shift lead approves the transfer status note. Assigned inventory clerk records it when approved. Next station acceptance unknown.",
+    "taskA": {
+      "title": "A. Prepare a batch packet status note",
+      "instruction": "Give the packet, version, snapshot, qualifying count and denominator. Identify why the two other rows stay outside the count. Request the named approval and state who records it and what remains open."
+    },
+    "taskB": {
+      "title": "B. Prepare a transfer status note",
+      "instruction": "Give the log, version, snapshot, qualifying count and denominator. Explain why each other acknowledgment does not count. Request the named approval and state who records it and what remains open."
+    },
+    "rubricTitle": "Check your note before opening the samples",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Pass by meeting both shared checks and both checks for the track you chose.",
+    "rubricItems": [
+      "Both: State the snapshot, current record and revision, and express the qualifying count over all listed rows.",
+      "Both: Name the distinct approver and assigned recorder and preserve the listed unknown.",
+      "Track A: Name qualifying entries and explain both exclusions using the lot and signature evidence.",
+      "Track A: Ask to approve only the packet status note.",
+      "Track B: Name qualifying rows and explain the other acknowledgments without changing the work-order match.",
+      "Track B: Ask to approve only the transfer status note."
+    ],
+    "sampleAnswerALabel": "Sample batch note: ",
+    "sampleAnswerA": "At 08:35 local time Monday, BG7 revision 3 has three of five entries with a matching lot and a current signed review. L11, L13 and L15 qualify. L12 has only a revision 2 signature, and L14 has a different lot reference despite its current signature. I request approval of the packet status note from the quality lead. The assigned documentation clerk records the approved note. The product disposition is still unknown.",
+    "sampleAnswerBLabel": "Sample transfer note: ",
+    "sampleAnswerB": "At 08:35 local time Monday, YC2 revision 5 has two of four rows with a matched order and dated receiving acknowledgment. R31 and R34 qualify. R32 is undated even though its order matches. R33 has a dated acknowledgment for a different order. I request approval of the transfer status note from the shift lead. The assigned inventory clerk records the approved note. The next station’s acceptance stays unknown."
+  },
+  "tools": {
+    "title": "Take one next step",
+    "summary": "Choose the tool that addresses the question you still need to answer.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "Get oriented",
+        "tone": "roleA",
+        "title": "Explore work interests",
+        "description": "Compare your preferences for practical tasks, orderly records and problem-solving.",
+        "purposeHint": "Use it when you are exploring beyond these two titles.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "work-style",
+        "badge": "Work conditions",
+        "meta": "Test a schedule",
+        "tone": "roleB",
+        "title": "Compare activities and work conditions",
+        "description": "Think through shifts, repeated tasks and how much continuous coordination you prefer.",
+        "purposeHint": "Use it when you like the work in theory and are unsure about the setting.",
+        "ctaLabel": "Open the career work-style test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare again",
+        "meta": "Two jobs",
+        "tone": "neutral",
+        "title": "Choose a different comparison",
+        "description": "Put a third role beside the job you are leaning toward.",
+        "purposeHint": "Use it when your shortlist includes another plant or production role.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare",
+        "meta": "Interview notes",
+        "tone": "accent",
+        "title": "Record your remaining questions",
+        "description": "Capture the documents, paid hours and training you need to verify.",
+        "purposeHint": "Use it when you have an employer or posting in mind.",
+        "ctaLabel": "Open the career worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the full occupational profiles",
+    "profileLinks": [
+      {
+        "label": "Food Batchmakers",
+        "href": "/en/career/jobs/food-batchmakers"
+      },
+      {
+        "label": "Machine Feeders and Offbearers",
+        "href": "/en/career/jobs/machine-feeders-and-offbearers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "Is a batchmaker a kind of feeder?",
+      "answer": "In these U.S. occupational profiles, the batchmaker produces a food batch and accounts for the run, while a feeder or offbearer handles material moving into or out of part of a line. Real plant job descriptions can combine tasks. Read which product or material you own and whether the record represents a completed batch or just one transfer. A feeder title in printing is still part of this comparison even though there is no food involved."
+    },
+    {
+      "id": "entry",
+      "question": "What training do I need to enter these jobs?",
+      "answer": "On-the-job preparation can get you started, but the entry screen varies by employer. One mixer example accepts a high school qualification or equivalent experience and also asks for a year of food manufacturing. A press assistant example describes learning its materials and procedures on the job. For a food facility in scope, ask about documented training for the exact duties. A voluntary manufacturing certificate and an employer’s station assignment are separate."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare two written hourly offers?",
+      "answer": "Separate base pay, guaranteed hours and any premium for actually working a named shift. Check what triggers the next grade: a larger documented batch responsibility or authorization for a different feeder assignment may enter a review if the employer says it does. Repetitive material movement alone gives little exposure to reconciliation. In one market, $1.50 extra for eight eligible hours each week over 44 weeks adds $528 before tax. Compare that gain with any added commute costs, lost paid time during training and a less reliable schedule."
+    },
+    {
+      "id": "hours",
+      "question": "Which role is easier if I need predictable hours?",
+      "answer": "A year-round feeder offer with fixed shifts can be easier to plan around than a limited seasonal batch contract. A fixed batch role can be easier than a feeder job with changing start times. Compare the first and last paid dates, start times and how shifts are assigned. A post that says full time can still have a finite end date, while an occupational title cannot tell you how often the schedule changes."
+    },
+    {
+      "id": "handoff",
+      "question": "What happens when a record looks wrong?",
+      "answer": "The useful next step is to preserve the discrepancy and route the two records to the designated reviewer. Identify the batch entry and its discrepancy evidence. A transfer question needs the item, work order and both count references. Whoever owns the paperwork can report what they observed. An authorized disposition or station decision uses its own evidence and authority."
+    },
+    {
+      "id": "automation",
+      "question": "How can production record software help in 2026?",
+      "answer": "Version history can show earlier entries, the author of a change and when it occurred in a configured list. Microsoft documents viewing and restoring previous list versions where that feature is enabled. That helps a worker distinguish an edit from an unchanged copy. It still takes a person to verify which label or source belongs to the work order and a designated person to approve a correction. The documentation establishes only a feature."
+    },
+    {
+      "id": "progress",
+      "question": "Is feeder work a useful step toward another production job?",
+      "answer": "It is useful when the assignment includes an opportunity to learn material identification, handoff records and supervised work at another station. If it offers only constant repeat movements, you may gain reliability and pace without learning batch documentation or quality review. Ask for a real training path and a recent example of a worker becoming eligible for another assignment. Even on a food line, the path to batchmaking may require new product and record training."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "jobs",
+      "title": "U.S. occupational roles and employer examples",
+      "links": [
+        {
+          "label": "O*NET Food Batchmakers",
+          "href": "https://www.onetonline.org/link/details/51-3092.00"
+        },
+        {
+          "label": "O*NET Machine Feeders and Offbearers",
+          "href": "https://www.onetonline.org/link/summary/53-7063.00"
+        },
+        {
+          "label": "BLS material movers overview",
+          "href": "https://www.bls.gov/ooh/transportation-and-material-moving/hand-laborers-and-material-movers.htm"
+        },
+        {
+          "label": "South Dakota feeder and offbearer occupation description",
+          "href": "https://dlr.sd.gov/lmic/soc_descriptions_by_code.aspx"
+        },
+        {
+          "label": "Ventura Foods Wisconsin mixer",
+          "href": "https://jobs.venturafoods.com/job/Waukesha-Mixer-WI-53186/1451614100/"
+        },
+        {
+          "label": "U.S. DOL employer job order for seasonal Illinois food batchmakers",
+          "href": "https://seasonaljobs.dol.gov/api/job-order/H-400-26303-334022#page=1"
+        },
+        {
+          "label": "RRD Press Assistant 1",
+          "href": "https://jobs.smartrecruiters.com/RRDonnelley/744000097146511-press-assistant-1"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "National May 2025 wage tables and scope",
+      "links": [
+        {
+          "label": "Food batchmaker wages",
+          "href": "https://www.onetonline.org/link/localwages/51-3092.00"
+        },
+        {
+          "label": "Machine feeder and offbearer wages",
+          "href": "https://www.onetonline.org/link/localwages/53-7063.00"
+        },
+        {
+          "label": "BLS OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "entry",
+      "title": "Training, qualification and worker responsibilities",
+      "links": [
+        {
+          "label": "FDA training for assigned work",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol2/pdf/CFR-2025-title21-vol2-sec117-4.pdf#page=1"
+        },
+        {
+          "label": "FDA food manufacturing and exemptions",
+          "href": "https://www.fda.gov/food/food-safety-modernization-act-fsma/frequently-asked-questions-fsma"
+        },
+        {
+          "label": "FDA qualified individual definitions",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol2/xhtml/CFR-2025-title21-vol2-sec117-3.html"
+        },
+        {
+          "label": "OSHA worker rights",
+          "href": "https://www.osha.gov/workers/"
+        },
+        {
+          "label": "OSHA safeguarding context",
+          "href": "https://www.osha.gov/etools/machine-guarding/introduction/general-requirements"
+        },
+        {
+          "label": "MSSC CPT 4.0",
+          "href": "https://www.msscusa.org/certification/production-certification-cpt/"
+        }
+      ]
+    },
+    {
+      "id": "paper",
+      "title": "Examples of identity fields and record history",
+      "links": [
+        {
+          "label": "GS1 US label example",
+          "href": "https://www.gs1us.org/upcs-barcodes-prefixes/gs1-128"
+        },
+        {
+          "label": "Microsoft version history",
+          "href": "https://support.microsoft.com/en-us/sharepoint/lists/documents-and-library/how-versioning-works-in-lists-and-libraries"
+        }
+      ]
+    }
+  ]
+}

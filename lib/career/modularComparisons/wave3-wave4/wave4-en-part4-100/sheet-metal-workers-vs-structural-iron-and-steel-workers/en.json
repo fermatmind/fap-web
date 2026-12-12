@@ -1,0 +1,569 @@
+{
+  "locale": "en",
+  "pairId": "sheet-metal-workers-vs-structural-iron-and-steel-workers",
+  "shortTitle": "Sheet Metal Workers vs. Structural Iron and Steel Workers",
+  "title": "Sheet Metal Workers vs. Structural Iron and Steel Workers: Duct and Panel Work or Building the Frame?",
+  "description": "Compare U.S. sheet metal and structural ironwork by material, jobsite, apprenticeship, pay range and a short paper handoff.",
+  "authorName": "FermatMind Editorial",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "In a building renovation, a sheet metal worker can use a gauge and a shop drawing to check a duct section or formed panel. A structural ironworker uses an erection drawing and a member mark to identify the beam or column that belongs in the load-bearing frame. Choose sheet metal for fabrication and installation of formed components, or structural ironwork if you want to assemble the building frame on site. Ask how much shop or field time comes with the specific opening.",
+    "roleA": {
+      "badgeTitle": "Produce ducts, fittings or panels",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Sheet Metal Mechanic, Sheet Metal Fabricator, Sheet Metal Installer",
+      "keywords": "Sheet gauge, duct transition, shop drawing"
+    },
+    "roleB": {
+      "badgeTitle": "Build and document the structural frame",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Structural Ironworker, Steel Erector, Field Ironworker",
+      "keywords": "Beam, column, erection drawing, piece mark"
+    },
+    "riasecBoundaryNote": "Both six-axis interest profiles rank Realistic, Conventional and Investigative first. That can fit tangible work with drawings, measurements and discrepancies. The shared order leaves the product, workplace and approved assignments for you to compare. An interest label does not establish a trade qualification.",
+    "interviewBoundaryTitle": "Find the craft task behind the job title",
+    "interviewBoundaryQuestions": [
+      "Which pieces or assemblies would I be assigned first, and which drawings identify them?",
+      "How much work takes place in a shop and how much at active construction sites?",
+      "Who leads apprentice work, approves a drawing change and records the resulting decision?"
+    ]
+  },
+  "topology": {
+    "title": "Follow ductwork and the frame through one shared building area",
+    "summary": "Mechanical and structural records can cover the same bay. The ductwork side tracks sheet metal parts and their drawings. The structural side tracks the beams, columns and the approved frame documents. A coordination question keeps both sets of identifiers visible.",
+    "ariaLabel": "A sheet metal shop document trail and a structural frame document trail meet at a shared coordination record",
+    "leftZoneTitle": "Sheet metal component",
+    "leftSteps": [
+      {
+        "title": "Identify the product",
+        "detail": "In a duct shop or installation crew, the assignment can involve a transition, a rectangular duct or a fitting. Architectural or manufacturing jobs can instead prioritize formed panels, flashings or casings. Find out what the crew actually makes."
+      },
+      {
+        "title": "Tie the component to its shop drawing",
+        "detail": "A shop drawing and the material schedule can document the referenced assembly and its component list. In a site assignment, a coordination drawing may also show the relationship to other trades. Keep the drawing revision when raising a mismatch."
+      },
+      {
+        "title": "Report the coordination issue",
+        "detail": "A crew member can identify the missing approval or which detail conflicts. A project design reviewer handles a design change under the project’s authority. The drawing record preserves who made that decision."
+      }
+    ],
+    "centerZoneTitle": "Shared area, separate discipline records",
+    "upperBridge": {
+      "title": "Mechanical package",
+      "line1": "Duct reference, shop drawing, status",
+      "line2": "Identify the component and document it belongs to"
+    },
+    "lowerBridge": {
+      "title": "Structural package",
+      "line1": "Member mark, erection drawing, disposition",
+      "line2": "Preserve design and review evidence separately"
+    },
+    "rightZoneTitle": "Structural member",
+    "rightSteps": [
+      {
+        "title": "Identify the assigned frame member",
+        "detail": "A structural crew works with steel beams, girders, columns and connections. A piece mark and an erection drawing identify where a particular member belongs in the project documents. Delivery evidence can carry its own separate reference."
+      },
+      {
+        "title": "Locate the current reviewed record",
+        "detail": "A drawing register identifies the current erection drawing and the disposition of a submittal. An older transmittal can still explain why a record differs. Check the assigned review source before treating an updated file as approved."
+      },
+      {
+        "title": "Handoff within the structural scope",
+        "detail": "The crew can show which member or drawing needs review. The designated engineer or project reviewer addresses a proposed design change, and the document controller updates the applicable file. Field acceptance can require additional project evidence."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "How two metal trades differ in practice",
+    "summary": "Check the first rows against the product and conditions of the opening. A construction project can hire both crafts and give them different tools, supervision and criteria for deciding that the job is complete.",
+    "roleAColumn": "Sheet metal worker",
+    "roleBColumn": "Structural ironworker",
+    "expandButtonLabel": "Show three more dimensions: Sign-off, Entry, Work setting",
+    "collapseButtonLabel": "Hide Sign-off, Entry, Work setting",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "Main deliverable",
+        "roleA": "Sheet metal casings, ducts, fittings, flashings or panels fabricated or installed for the assigned project. A duct assignment may include a fitting or transition tied to a shop drawing and a material record. Ask whether the opening is for fabrication, installation or both.",
+        "roleB": "Columns, beams and connections assembled into a structure or part of a frame. The crew’s handoff references the assigned member and erection drawing. Delivery and identification of a piece supply evidence, while the completed work has separate inspection and acceptance requirements.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and working records",
+        "roleA": "Look for tape measures, gauges, forming equipment, sheet stock and shop drawings. The material record might identify galvanized steel or another sheet material. A duct project can have a separate schedule of components and an approval record for the shop drawings.",
+        "roleB": "Look for measuring and leveling instruments, connection tools, piece marks and an erection drawing. Structural jobs can also involve lifting equipment under workplace assignments. Ask which equipment and records a new worker is trained and authorized to use.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Working conditions and tradeoffs",
+        "roleA": "A shop can involve noise, long periods standing and repeated production tasks. Field installation can mean tight access, overhead work and travel among sites. Find out which conditions and how much schedule variation go with the opening.",
+        "roleB": "Structural work can involve heights, exposed weather, heavy materials and moving projects. Ask about location, work continuity and the employer’s training and supervision. Consider how you would sustain the physical conditions over an ordinary week.",
+        "defaultVisible": true
+      },
+      {
+        "id": "success",
+        "dimension": "What the next team checks",
+        "roleA": "A handoff identifies the duct or panel by type, drawing revision and results of assigned review. Keep the material or component entry tied to its approved submittal. Flag which item is waiting on a revised drawing or sign-off rather than silently updating it.",
+        "roleB": "A handoff connects the member mark with a current project record and identifies what is still under review. A shipment count, accepted design drawing and field inspection record answer different questions. The next team should be able to find the source of each status.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Sign-off",
+        "roleA": "A worker provides an observation and the foreperson checks the assignment. The project reviewer named in the submittal chain approves a document change or requests a correction. The document controller records the decision at the assigned revision.",
+        "roleB": "A structural foreperson assigns craft work. A designated engineer or other project reviewer determines the disposition of changes to the drawing within their authority. Inspectors and document control can have separate acceptance and recording responsibilities.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry",
+        "roleA": "The BLS lists a high school diploma or equivalent as typical. Construction sheet metal workers usually learn through an apprenticeship. Manufacturing workers often learn on the job or at a technical school. The Northern California Valley JATC lists a 60-month apprenticeship, age 17 at application and 18 at indenture, and high school or equivalent.",
+        "roleB": "BLS also lists high school or equivalent and apprenticeship as typical for structural iron and steel work. Washington’s Local 86 document illustrates a different program minimum: age 18, education listed as N/A, and a 6,000-hour Ironworker apprenticeship term.",
+        "defaultVisible": false
+      },
+      {
+        "id": "setting",
+        "dimension": "Work setting",
+        "roleA": "Employers can cover factory production, building systems or architectural work. Some assignments mix shop and installation duties. Look for whether a listed product is part of a building system or a manufacturing line and who assigns the work.",
+        "roleB": "Frame erection can involve building, bridge, industrial or other projects. Structural ironwork can be separate from a steel fabrication shop or a reinforcing bar assignment even when a local training program covers multiple parts of ironwork.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two submittals point to the same bay but different review questions",
+    "summary": "In this simulated coordination packet, a duct transition and a structural beam share a location. One duct-list entry lacks a source reference. The beam register has an earlier approved drawing and a newer drawing logged as received with a decision pending. Each paper issue can stay open independently.",
+    "triggerLabel": "Two documentary issues to resolve: ",
+    "triggerBody": "A duct shop drawing register has an open component reference. The structural register includes a proposed replacement revision with no documented approval.",
+    "triggerCaveat": "The case deals only with what the papers show. The drawing or physical work on any real job follows the authority assigned by that project.",
+    "rows": [
+      {
+        "stage": "Keep the duct schedule traceable",
+        "roleLabel": "Sheet metal worker",
+        "tone": "roleA",
+        "verifiedFacts": "Two of three component references on the duct list match entries in the approved shop packet.",
+        "openGaps": "The third component is listed with no matched reference.",
+        "actionAndApproval": "The worker records the gap. The mechanical reviewer approves any schedule change and the mechanical document coordinator enters it."
+      },
+      {
+        "stage": "Distinguish the steel revisions",
+        "roleLabel": "Structural ironworker",
+        "tone": "roleB",
+        "verifiedFacts": "The beam’s earlier erection drawing is marked approved. A later version reached the transmittal file.",
+        "openGaps": "No approval is present for the later version.",
+        "actionAndApproval": "The worker reports the mismatch. The structural reviewer approves any replacement and structural document control records the decision."
+      },
+      {
+        "stage": "Hand off the separate decisions",
+        "roleLabel": "Structural ironworker",
+        "tone": "roleB",
+        "verifiedFacts": "A common area code lets both teams find their related paperwork.",
+        "openGaps": "No joint physical outcome has been established.",
+        "actionAndApproval": "The teams retain both discipline dispositions with their own source references."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What can another reader verify?",
+    "recoveryAcceptanceCriteria": "Both teams can find the item, known approval record and unresolved evidence. For the duct list, that means a matched reference count and its missing item. For the frame, it means the approved earlier version and the pending proposed revision.",
+    "defenseLayerNote": "A received drawing supports a filing record. The authority for approval belongs to the assigned reviewer and the acceptance of the field work requires its own evidence."
+  },
+  "payAndCerts": {
+    "title": "Compare the wages, program and time between assignments",
+    "summary": "These two detailed occupation distributions share the same May 2025 national source. They show how closely median pay sits and how much a particular employer, market and craft assignment can matter.",
+    "salaryHeading": "National annual pay in the two detailed occupations",
+    "salaryBody": "In May 2025 BLS OEWS, national annual P10/P25/P50/P75/P90 for Sheet Metal Workers (47-2211) were $38,630/$47,830/$61,800/$81,610/$105,650. For Structural Iron and Steel Workers (47-2221), they were $44,580/$49,880/$62,780/$82,660/$108,260. The structural ironworker median was $980 higher, and the sheet metal 75th percentile was $18,830 above the structural median. The overlap makes the specific opening important. These are wages for covered employees, with overtime premiums, shift differentials and employer benefit costs excluded.\n\nAsk the sheet metal employer for the rate for shop or installation work, normal paid hours, and any separate travel or shift terms. On the structural side, verify the actual base rate, travel requirements, time between assignments and how dispatch or job completion affects paid hours. Keep possible overtime and per diem separate from regular cash. Apprentices can also ask which program milestones affect pay and whether school or preparation takes unpaid time.\n\nCompare like local openings across one ordinary month and a month with interruptions. Include paid training, time and costs for travel, and what each pay step depends on. An established member of one craft and an apprentice in the other can be starting from very different wage terms. Ask whether the work regularly includes the craft scope you want, who keeps a training record, and what written terms will apply as experience grows.",
+    "certs": [
+      {
+        "name": "Sheet metal preparation and a California sponsor",
+        "officialScope": "The BLS lists a high school diploma or equivalent as typical. Construction sheet metal workers usually learn through an apprenticeship. Manufacturing workers often learn on the job or at a technical school. California DIR lists a 60-month Northern California Valley Sheet Metal Industry JATC program, with age 17 to apply, 18 to indenture, and high school, GED or equivalent.",
+        "workplaceBoundary": "Program requirements apply to the named sponsor and intake. An apprenticeship place and any local authorization, independent assignment or project review permission are separate matters.",
+        "verificationTips": "Ask which workplace assignments the employer offers, which school and work hours count, and whether the actual opening involves shop, field or architectural work.",
+        "officialLinks": [
+          {
+            "label": "California DIR sponsor detail",
+            "href": "https://www.dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=9924"
+          },
+          {
+            "label": "BLS typical preparation",
+            "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm"
+          },
+          {
+            "label": "BLS construction and manufacturing training paths",
+            "href": "https://www.bls.gov/ooh/construction-and-extraction/sheet-metal-workers.htm"
+          }
+        ]
+      },
+      {
+        "name": "Structural ironwork preparation and a Washington sponsor",
+        "officialScope": "BLS assigns a high school diploma or equivalent and apprenticeship as typical. Washington Local 86’s registered Ironworker program illustrates an age minimum of 18, a 6,000-hour term and no educational minimum in that field of the standards.",
+        "workplaceBoundary": "A local program can cover structural and additional work. A welding certification can show a task-specific skill to a prospective employer. Approval to change a project drawing rests with the project’s assigned reviewer.",
+        "verificationTips": "Ask when a new apprentice gets exposure to structural frame work, how classroom and work experience are tracked, and who reviews supervised assignments.",
+        "officialLinks": [
+          {
+            "label": "Washington L&I Local 86 standards",
+            "href": "https://www.lni.wa.gov/licensing-permits/apprenticeship/_docs/0141.pdf#page=3"
+          },
+          {
+            "label": "BLS Ironworkers",
+            "href": "https://www.bls.gov/ooh/construction-and-extraction/structural-iron-and-steel-workers.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions about an actual offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Scope",
+        "question": "Which craft classification will I be paid under and what products or assignments does that cover?"
+      },
+      {
+        "label": "Work continuity",
+        "question": "How do time between projects, travel, class hours and weather affect income?"
+      },
+      {
+        "label": "Decision ownership",
+        "question": "Who reviews revisions and when would I be expected to record a documentation question?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a ceiling coordination packet",
+    "summary": "Choose a sheet metal note or a structural document note. Work with the printed data and use the links only for background. Your output is a short record for an assigned reviewer. Leave design, fabrication and field decisions outside the exercise.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Optional public reference documents: ",
+    "publicLinks": [
+      {
+        "label": "NASA metal duct submittal list",
+        "href": "https://nibs-s3-wbdg3-production.s3.us-east-1.amazonaws.com/FFC/NASA/UFGS/UFGS%2023%2031%2013.00%2040.pdf#page=8",
+        "note": "On physical page 8, find the categories for shop drawings and separate product data."
+      },
+      {
+        "label": "Caltrans steel structure drawing review",
+        "href": "https://dot.ca.gov/programs/construction/construction-manual/section-4-55-steel-structures",
+        "note": "Read Before Work Begins for the role of shop drawings and assigned review."
+      }
+    ],
+    "factSummaryHeading": "Simulated coordination packet: ",
+    "factSummary": "Packet CE-12, version 4, 09:25 local. The duct component list DT-4 includes three entries. Two match the shop packet’s approved references. DT-4C is the third entry and lacks a matched reference. The sheet metal worker logs the discrepancy. The mechanical reviewer approves changes and the mechanical document coordinator enters the decision.\n\nFor frame member S-8, the drawing register shows E-2 as approved. A later transmittal contains drawing E-3, with receipt logged and approval absent. The structural ironworker flags the revision discrepancy. The structural reviewer approves replacement, and structural document control enters any approved change.\n\nThe documents identify the same bay. No date for approval, reason for the missing documents, or field condition is established. Compare the papers without opening a real project file or changing any reference.",
+    "taskA": {
+      "title": "Duct component register note",
+      "instruction": "Count the component entries with matching approved references and flag the missing match. Name the mechanical approval and decision-entry roles."
+    },
+    "taskB": {
+      "title": "Structural drawing review note",
+      "instruction": "For S-8, identify the approved drawing, the received drawing and its pending decision. Name the structural approval and decision-entry roles."
+    },
+    "rubricTitle": "Check that your note can be traced back to both records",
+    "rubricHeading": "Four checks for each role",
+    "rubricPassRule": "Meet both common checks and the two checks for the track you chose.",
+    "rubricItems": [
+      "Both: Report CE-12 v4 at 09:25 local, state that two of DT-4’s three component entries match approved references, and show E-2 approved and E-3 received with approval pending.",
+      "Both: Preserve the unknown reasons, approval dates and field condition.",
+      "Track A: Log DT-4C for its missing match and distinguish the count from full schedule approval.",
+      "Track A: Name the mechanical reviewer for approval and the mechanical document coordinator for entry.",
+      "Track B: Tie both revisions to S-8 and preserve E-2 as the approved one in the supplied record.",
+      "Track B: Name the structural reviewer for approval and the structural document controller for entry."
+    ],
+    "sampleAnswerALabel": "Duct list handoff: ",
+    "sampleAnswerA": "CE-12 v4, 09:25 local. Two of DT-4’s three component entries match approved references. I have logged DT-4C for mechanical review because its supporting reference is missing. The mechanical reviewer approves changes before the mechanical document coordinator posts them. On the structural side, E-2 remains approved for S-8 and E-3 has receipt evidence only. Both gaps still have unknown causes and approval dates. The paperwork leaves the field condition undetermined.",
+    "sampleAnswerBLabel": "Structural review handoff: ",
+    "sampleAnswerB": "CE-12 v4 at 09:25 local. I flagged the S-8 drawing record. The register still calls E-2 approved. E-3 is in the incoming transmittal with receipt evidence, with no approval shown. If a change is approved, the structural reviewer makes that decision and the structural document controller logs it. Two of DT-4’s three component entries match approved references. DT-4C is outstanding. The reasons, approval dates and field condition stay unknown."
+  },
+  "checklist": {
+    "title": "Decide what you would want to work on for a full week",
+    "summary": "Use the document exercise to explain your attention to evidence. Use the job and sponsor questions to check duties, training and whether the day-to-day conditions suit you.",
+    "skillsHeading": "Skills to bring to an interview",
+    "skillsOptions": [
+      {
+        "id": "shop",
+        "label": "Connect a sheet metal item to its shop paperwork",
+        "summary": "Bring an invented example of a duct or panel entry that lists the source document, review result and open questions.",
+        "interviewQuestions": [
+          "How does a new worker learn to read the shop’s drawing and component schedule?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "frame",
+        "label": "Read a marked structural document",
+        "summary": "Use a simple example of a member record, its drawing revision and the approval required. Tell the interviewer how another person could reconstruct the record.",
+        "interviewQuestions": [
+          "What portion of a starting placement is structural frame work and who reviews the paperwork?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "boundary",
+        "label": "Distinguish an accepted change from receipt",
+        "summary": "Give a workplace or classroom example in which a file arrived and a named reviewer still had to act. Explain how you left the open item visible.",
+        "interviewQuestions": [
+          "How does the crew find out when an existing approved drawing has actually been replaced?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "space",
+        "label": "Check the mix of shop and field work",
+        "summary": "Ask how much of a normal week goes to repeated fabrication tasks, moving among building areas, and documenting what was completed.",
+        "interviewQuestions": [
+          "What types of product and work setting would I see on current assignments?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "move",
+        "label": "Check changes in sites and weather exposure",
+        "summary": "Site schedules can change the commute, paid hours and physical demands. Ask about support for someone learning to work in the actual environment.",
+        "interviewQuestions": [
+          "How do site changes, heights and weather interruptions affect a new worker’s first assignments?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "paid",
+        "label": "Confirm what time is covered",
+        "summary": "Apprentice terms can include classroom and site hours with different reimbursement or pay arrangements. Ask for the written terms that apply to this opening.",
+        "interviewQuestions": [
+          "Which work, class and travel hours are paid and what changes at the next step?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What duties are shared with another trade and how does the crew handle an overlap?",
+      "Who approves work and document changes in the first weeks I would be here?"
+    ],
+    "crossTrackNote": "An interest in metalwork can fit either trade. Check whether the actual employer’s mix of work settings, products and physical demands gives you the type of work you want.",
+    "offlinePrintHint": "Print the note you drafted and add one apprenticeship question and one schedule question."
+  },
+  "faqs": [
+    {
+      "id": "same",
+      "question": "What makes sheet metal work and structural ironwork different?",
+      "answer": "A sheet metal worker can fabricate and install ducts, casings or panels. A structural ironworker erects and connects beams, columns and other members that make up a frame. Both read drawings and take measurements. The documents identify different products and show who has authority over changes to each."
+    },
+    {
+      "id": "entry",
+      "question": "Do both trades require the same education and apprenticeship?",
+      "answer": "High school or equivalent is typical in both BLS rows. Construction sheet metal workers usually learn through apprenticeships, while manufacturing jobs often use on-the-job training or technical school. Structural ironwork commonly uses apprenticeship, with some employers training on the job. California’s named sheet metal sponsor lists high school or equivalent. Washington’s Local 86 example lists education as N/A and age 18 minimum. Check the active opening for eligibility and how school and workplace hours count."
+    },
+    {
+      "id": "pay",
+      "question": "Should I choose structural ironwork because its national median is higher?",
+      "answer": "Look at the actual base rates and ordinary paid hours first, then ask about shift supplements, travel reimbursement and overtime separately. Find out how approved training or documented assignments move an apprentice to the next rate. Check if the role provides relevant supervised work or mainly general support hours. Finally, compare ordinary and lean monthly cash in your local market, including travel and preparation costs. The distributions overlap and the two national medians cannot tell you which local offer will produce more income."
+    },
+    {
+      "id": "move",
+      "question": "Can someone switch from sheet metal to structural ironwork?",
+      "answer": "Reading drawings, recording questions and working around several trades can transfer. The new employer may ask for structural experience or supervised training, and a sponsor may have its own approach to credit. Ask which experience is recognized and how its program records the resulting work hours. A sheet metal assignment alone does not establish structural authority."
+    },
+    {
+      "id": "automation",
+      "question": "What can digital tools or AI help with in 2026?",
+      "answer": "Autodesk’s Navisworks Clash Detective is one example of a tool that reports model intersections and assigns issues to reviewers. A drafting or AI-assisted text tool may help organize a drawing register or draft a question. It takes people with assigned authority to verify drawings and decide which changes to approve. A flagged model intersection leaves field conditions and the reviewer’s decision to establish."
+    },
+    {
+      "id": "site",
+      "question": "Which work conditions would matter if I want to stay in the trade?",
+      "answer": "Sheet metal production can mean steady shop hours and repetitive work, while field installation can bring work at different sites and in constrained areas. Structural work commonly involves outdoor sites and elevated work areas. Ask what the current workload looks like and whether the business covers both kinds of assignment. Consider the actual commute, schedule and physical demands together."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Make a duct submittal index or a steel review ledger",
+    "summary": "Use only the public document headings and invented identifiers. Build an administrative example that another reader can check. Keep material specifications, dimensions, engineering and field work outside the project.",
+    "tracks": [
+      {
+        "id": "ducts",
+        "title": "Duct submittal index",
+        "badge": "Sheet metal",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Build a classification sheet for six imaginary duct submittals. Label each SD-02 Shop Drawings or SD-03 Product Data and cite the NASA subsection that supports the label. Explain what each class tells the reader."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a cross-reference index from four invented component IDs to both document classes. Show a one-to-many relationship and one shared reference. Have the index point to an exact mock page for each match."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Produce a correction register for three mock discrepancies. Give each a tracking ID, the evidence needed for closure, the role to ask and a field for the reviewer’s disposition. Keep submitted replacements separate from verified matches."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make a delivery checklist keyed to the index and correction register. Ask a reader to retrieve one entry of each class from your mock pages, then record the lookup result and revise any ambiguous labels."
+          }
+        ]
+      },
+      {
+        "id": "steel",
+        "title": "Structural drawing review ledger",
+        "badge": "Structural steel",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make a role chart from Caltrans §4-5502. Cite the lines that describe Structure Design, METS and Structure Construction and mark which role has primary authorization responsibility in that contract example."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draw two mock document routing maps: one complete review package and one returned for additional review. Annotate the evidence each handoff would leave in an invented record, keeping comment and authorization separate."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Build a revision-and-comment ledger for three invented drawing sheets. Link each comment to the sheet and version it addresses, record the mock reviewer’s response and mark whether the latest package resolves the comment."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Compile a provenance list with source excerpt locators and your mock package IDs. Ask a reader to trace a recorded disposition back to the correct comment, version and assigned role. Log the result and include the corrected ledger."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupations, workplaces and training",
+      "links": [
+        {
+          "label": "O*NET Sheet Metal Workers",
+          "href": "https://www.onetonline.org/link/summary/47-2211.00"
+        },
+        {
+          "label": "O*NET Structural Iron and Steel Workers",
+          "href": "https://www.onetonline.org/link/summary/47-2221.00"
+        },
+        {
+          "label": "BLS Sheet Metal Workers",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/sheet-metal-workers.htm"
+        },
+        {
+          "label": "BLS Ironworkers",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/structural-iron-and-steel-workers.htm"
+        },
+        {
+          "label": "BLS training assignments",
+          "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm"
+        },
+        {
+          "label": "California sheet metal apprenticeship example",
+          "href": "https://www.dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=9924"
+        },
+        {
+          "label": "Washington Ironworker standards",
+          "href": "https://www.lni.wa.gov/licensing-permits/apprenticeship/_docs/0141.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "National annual wages",
+      "links": [
+        {
+          "label": "National sheet metal wage table",
+          "href": "https://www.onetonline.org/link/localwages/47-2211.00"
+        },
+        {
+          "label": "National structural iron and steel wage table",
+          "href": "https://www.onetonline.org/link/localwages/47-2221.00"
+        },
+        {
+          "label": "BLS May 2025 wage definition",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "paper",
+      "title": "Document and coordination references",
+      "links": [
+        {
+          "label": "NASA duct shop drawing submittals",
+          "href": "https://nibs-s3-wbdg3-production.s3.us-east-1.amazonaws.com/FFC/NASA/UFGS/UFGS%2023%2031%2013.00%2040.pdf#page=8"
+        },
+        {
+          "label": "Caltrans steel shop plan review",
+          "href": "https://dot.ca.gov/programs/construction/construction-manual/section-4-55-steel-structures"
+        },
+        {
+          "label": "Autodesk model coordination example",
+          "href": "https://help.autodesk.com/cloudhelp/2026/ENU/Navisworks-Clash-Detective/files/GUID-69869C23-A4A9-4FB0-A4F8-7E1E4F3A7970.htm"
+        }
+      ]
+    }
+  ],
+  "tools": {
+    "title": "Compare the tasks and conditions you prefer",
+    "summary": "Explore practical interests, compare work settings or save questions for an actual employer and sponsor.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Explore your work interests",
+        "description": "Compare your interest pattern across work activities.",
+        "purposeHint": "Use when you are weighing several hands-on trades with similar interest labels.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Compare your preferred work setting",
+        "description": "Explore preferences connected to work activities, style and conditions.",
+        "purposeHint": "Use to compare shop schedules, installation work and the conditions of structural jobsites.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two other roles",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Try a different pair",
+        "description": "Compare two occupations if a job ad uses a different title.",
+        "purposeHint": "Use when the vacancy describes a related role such as reinforcing, general fabrication or HVAC service.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "tone": "neutral",
+        "title": "Keep an interview checklist",
+        "description": "Save the conditions, pay terms and approval questions you want to clarify.",
+        "purposeHint": "Use to keep the questions you want to bring to an employer or apprenticeship sponsor.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Sheet Metal Workers",
+        "href": "/en/career/jobs/sheet-metal-workers"
+      },
+      {
+        "label": "Structural Iron and Steel Workers",
+        "href": "/en/career/jobs/structural-iron-and-steel-workers"
+      }
+    ]
+  }
+}

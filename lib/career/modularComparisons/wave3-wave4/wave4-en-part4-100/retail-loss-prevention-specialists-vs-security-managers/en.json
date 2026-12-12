@@ -1,0 +1,569 @@
+{
+  "pairId": "retail-loss-prevention-specialists-vs-security-managers",
+  "locale": "en",
+  "title": "Retail Loss Prevention Specialists vs. Security Managers: Store Exceptions or Program Oversight?",
+  "shortTitle": "Retail Loss Prevention Specialists vs. Security Managers",
+  "description": "Compare store loss prevention and physical security management by scope, decisions, U.S. entry requirements and wage coverage.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A loss prevention specialist might hand a store lead a report showing that a recorded delivery and a verified count disagree. A security manager might hand department leaders a training status review and ask them to authorize time for a revised policy rollout. Choose retail loss prevention if you want to work on individual exceptions close to store operations. Choose security management if you want responsibility for how a team, budget and set of procedures work together. Ask how much of the job is actually spent on those responsibilities before relying on its title.",
+    "roleA": {
+      "badgeTitle": "Write a store exception that can be reviewed",
+      "riasecLabel": "Holland CER",
+      "aliases": "Asset Protection Specialist, Loss Prevention Associate",
+      "keywords": "Shrink, inventory exception, receiving log, store handoff"
+    },
+    "roleB": {
+      "badgeTitle": "Own a security program's follow-through",
+      "riasecLabel": "Holland ECI",
+      "aliases": "Physical Security Manager, Regional Security Manager",
+      "keywords": "Training roster, policy revision, budget request, sign-off register"
+    },
+    "interviewBoundaryTitle": "Ask where your responsibility starts",
+    "interviewBoundaryQuestions": [
+      "Which count or incident records belong to this position, and who reviews an unresolved entry?",
+      "Which policy and training decisions would I own, and which need senior approval?"
+    ],
+    "riasecBoundaryNote": "Holland letters describe interests in work activities. Experience, certification eligibility and signing authority are separate checks."
+  },
+  "topology": {
+    "title": "Follow the store report and the program review",
+    "summary": "Both tracks need records that another worker can act on. At the store, the question is which count still needs review. At program level, it is which departments have completed a change and what is needed to finish it.",
+    "ariaLabel": "Three retail exception stages and three program governance stages.",
+    "leftZoneTitle": "Store asset protection",
+    "rightZoneTitle": "Physical security program",
+    "centerZoneTitle": "Evidence and ownership",
+    "upperBridge": {
+      "title": "At intake",
+      "line1": "Define the specific record",
+      "line2": "Name its accountable owner"
+    },
+    "lowerBridge": {
+      "title": "At close",
+      "line1": "Record approval alongside evidence",
+      "line2": "Carry forward unresolved work"
+    },
+    "leftSteps": [
+      {
+        "title": "Read the receiving record",
+        "detail": "Compare the quantity and unit on the receiving log with the checked count. Look for a dated record before classifying a difference."
+      },
+      {
+        "title": "Write the inventory exception",
+        "detail": "Enter what differs and what the records establish. Leave the cause field open if the paperwork cannot support it."
+      },
+      {
+        "title": "Give the review a named owner",
+        "detail": "Send a concise report to the designated store lead. Preserve the earlier count and the date of the new observation so the decision can be traced."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Check coverage against the required revision",
+        "detail": "Match each site's training roster to the policy revision and review period. An older completion can still be valid for its own period."
+      },
+      {
+        "title": "Estimate what completion requires",
+        "detail": "Identify gaps in time, coverage or resources. Use a budget request when the authorized staffing or spending would change."
+      },
+      {
+        "title": "Record the program decision",
+        "detail": "Note the approval owner, date and revision in the sign-off register. Assign follow-through and check again for evidence that the approved work actually happened."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the record you own and the work it creates",
+    "summary": "The first five rows cover output, systems, working conditions, incomplete records and transfer. Expand for hiring, authority and employers.",
+    "roleAColumn": "Retail Loss Prevention Specialists",
+    "roleBColumn": "Security Managers",
+    "expandButtonLabel": "Show three more rows: hiring, authority and employers",
+    "collapseButtonLabel": "Hide three rows: hiring, authority and employers",
+    "rows": [
+      {
+        "id": "product",
+        "dimension": "End-of-day work product",
+        "roleA": "An exception report can show what the receiving log expected, what was checked and which related records are still missing. Separate that report from any storewide shrink figure. The reviewer should be able to trace the count without guessing how much the business has lost.",
+        "roleB": "A manager can deliver a training status review, a versioned policy submission or a staffing justification. Every site has to use the same reporting period before totals are combined. The point is to decide what the organization needs to approve so accountable teams can finish the work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and records inside the job",
+        "roleA": "Some store roles use handheld scanners alongside inventory spreadsheets, receiving logs and case forms. A scanner captures a stock identifier or count record. The specialist keeps the original reference with any comments about a discrepancy. The employer decides which tools are assigned and who may read the records.",
+        "roleB": "A training roster, revision register and budget workbook support a program review. A project management tool may show which unit owns a task and when it is due. Keep proposed resources and approved resources distinct even when the same workbook contains both.",
+        "defaultVisible": true
+      },
+      {
+        "id": "daily-cost",
+        "dimension": "Working conditions that may rule a job out",
+        "roleA": "A role can keep you moving around the store for the full shift. One Target posting pairs that physical demand with handling merchandise and a schedule that can include nights, weekends or holidays. Interruptions can fragment report-writing time. Ask how much of the posted shift is spent on the floor and when staff complete records.",
+        "roleB": "A regional logistics posting at Arvato pairs oversight of multiple facilities with contract staff, service providers and a budget. After-hours response and competing schedules across sites can interrupt that work. Ask which facilities are covered, who shares the after-hours load and what spending authority the manager actually has.",
+        "defaultVisible": true
+      },
+      {
+        "id": "exception",
+        "dimension": "What happens when the evidence is thin",
+        "roleA": "If the record shows the amount expected but lacks a checked count, the exception stays open. A clean reporting form is not evidence of actual inventory loss. The designated lead decides which team should check the quantity and who records the result.",
+        "roleB": "A site can report that staff were trained but supply a roster for an older revision. Keep that record for its own period and mark the current rollout as unconfirmed. Management may need a documented follow-up before reporting completion to senior leadership.",
+        "defaultVisible": true
+      },
+      {
+        "id": "transfer",
+        "dimension": "What travels and what must be built",
+        "roleA": "Accurate reports, clean quantity comparisons and knowledge of store operations can carry into a supervisory interview. To move beyond store-level work, look for assigned chances to coordinate training records or summarize recurring issues for an accountable manager.",
+        "roleB": "Manager hiring may call for evidence of leading staff, maintaining a program and preparing a budget. Bring examples showing which responsibilities you owned, whose approval you needed and how you verified completion. Many inventory reviews alone will leave those management questions open.",
+        "defaultVisible": true
+      },
+      {
+        "id": "hiring",
+        "dimension": "Entry evidence",
+        "roleA": "A Target posting in Fairview, Oregon asks for age 18 or older and high school completion or equivalent, plus relevant state or local requirements. Use it as a concrete vacancy. The same title in another retailer or state can have a different assignment and different prerequisites.",
+        "roleB": "The Arvato USA regional job asks for at least five years of progressive relevant experience and three to five years of leadership or management experience. It also asks for experience managing contract security services. Compare that example with a local vacancy at your intended level.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Sign-off scope",
+        "roleA": "The loss prevention specialist can prepare a factual exception and send it through assigned channels. A store lead decides any follow-up within the lead's authority. Recording a difference does not authorize an inventory adjustment, a wider disclosure or conclusions about who caused it.",
+        "roleB": "A security manager can make decisions inside delegated scope. Material changes to policy, staffing or spending may need operations, finance or another named approver. Ask where those limits are written and who maintains the versioned approval record.",
+        "defaultVisible": false
+      },
+      {
+        "id": "employers",
+        "dimension": "Settings and team responsibilities",
+        "roleA": "A single location may combine floor support, records and coordination with store operations. At a larger retailer some review work may belong to a district team. Ask whom you report to during the shift and who owns longer-term inventory or training work.",
+        "roleB": "A physical security manager may serve one facility or cover several sites, employees or vendors. A vacancy may report into facilities, operations or corporate security. Read which group holds the budget and whether this is a true management role with assigned staff or primarily a liaison role.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A store discrepancy coincides with a policy update",
+    "summary": "A store finds a difference between a packing record and a current count during a week when the program team is preparing revised staff training. The store report needs evidence of a quantity. The program report needs evidence of completion under the new version.",
+    "triggerLabel": "Two reviews pending: ",
+    "triggerBody": "The earlier receiving record is dated and available. The program team has a roster without a revision identifier. The store and program reviews stay in their own files.",
+    "triggerCaveat": "This is a separate paper scenario. The actors and paperwork are invented for the comparison.",
+    "rows": [
+      {
+        "stage": "Store closes the count review",
+        "roleLabel": "Retail loss prevention specialist",
+        "tone": "roleA",
+        "verifiedFacts": "The receiving record and dated check use the same unit and record different counts.",
+        "openGaps": "The reason for the difference is still unknown.",
+        "actionAndApproval": "The specialist drafts the discrepancy report. The assigned store lead approves the next review and the store records clerk enters that direction in the report."
+      },
+      {
+        "stage": "Program requests completion evidence",
+        "roleLabel": "Security manager",
+        "tone": "roleB",
+        "verifiedFacts": "A training roster exists and is missing the revision field.",
+        "openGaps": "The roster cannot establish that training covered the current version.",
+        "actionAndApproval": "The manager submits the gap and a proposed follow-up. In this scenario the operations director authorizes additional staff time and the training coordinator records it in the sign-off register."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What each file needs to close",
+    "recoveryAcceptanceCriteria": "The store record needs an attributable count and a documented follow-up or close decision. The program needs the correct revision and dated completion evidence for the assigned staff, with any authorized additional time recorded separately. A receipt on either side cannot stand in for the other record.",
+    "defenseLayerNote": "A count record supports a quantity. A training roster supports completion only when the date, assigned staff and policy revision can all be matched."
+  },
+  "payAndCerts": {
+    "title": "Read both wage group labels before comparing offers",
+    "summary": "Federal wage displays for the two detailed roles map to separate broader occupations. Neither table isolates this job title.",
+    "salaryHeading": "May 2025 U.S. national hourly wages",
+    "salaryBody": "The protective-service group's P90 of $35.86 exceeds the facilities group's P10 of $31.00. That overlap describes survey groups, not exact job offers. May 2025 national hourly OEWS P10/P25/P50/P75/P90 for Protective Service Workers, All Other (33-9099), the pooled row for Retail Loss Prevention Specialists, is $15.61/$17.03/$20.45/$26.40/$35.86. Facilities Managers (11-3013), the parent row for Security Managers, is $31.00/$39.43/$51.28/$66.76/$84.67. There is no exact national pay gap for the two narrower roles here. OEWS reports covered employees' gross straight-time wages without overtime premiums, shift differentials or employer benefit costs, and excludes self-employment.\n\nA retailer's offer may quote hourly pay and a manager's offer may quote an annual salary. Some employers structure grades around team scope, budgets or coverage. Request the offer basis and the required hours. Ask how training, evenings, travel and on-call coverage are compensated. A larger portfolio of sites can add obligations without a predictable premium.\n\nUse same-area, like-level vacancies and written schedules for the role you are considering. Check guaranteed hours for an hourly offer. Estimate expected working hours on a salaried offer and ask which expenses are reimbursed. Record benefits, paid training and credential costs separately. Model a first year and a fifth year under explicitly stated assumptions about hours and promotion, and check whether advancement actually entails a change in duties and grade.",
+    "certs": [
+      {
+        "name": "Retail hiring and state assignment",
+        "officialScope": "California BSIS defines a proprietary officer category for a worker who is unarmed, employed by one employer chiefly for its own security and not supplied to others. The definition includes a required distinctive uniform and likely public contact. Covered work requires registration, subject to exceptions.",
+        "workplaceBoundary": "Retail loss prevention is broader than that state category. A store title or employer training alone cannot settle the classification.",
+        "verificationTips": "Read your written duties and ask the employer and state regulator which registration, if any, applies to the proposed assignment.",
+        "officialLinks": [
+          {
+            "label": "BSIS proprietary officer fact sheet",
+            "href": "https://bsis.ca.gov/forms_pubs/ppso_fact.pdf#page=1"
+          },
+          {
+            "label": "California BSIS FAQ",
+            "href": "https://www.bsis.ca.gov/consumers/faqs/ppso.shtml"
+          },
+          {
+            "label": "Target vacancy example",
+            "href": "https://corporate.target.com/jobs/w05/37/assets-protection-specialist"
+          }
+        ]
+      },
+      {
+        "name": "ASIS Certified Protection Professional",
+        "officialScope": "ASIS reserves CPP for experienced practitioners. Its standard routes vary by education and include three years in responsible charge of a security function. The handbook explains variants for APP holders and additional conditions.",
+        "workplaceBoundary": "CPP demonstrates professional preparation. The hiring organization still decides job eligibility and delegated authority, and state requirements apply to specific regulated duties.",
+        "verificationTips": "Check the current experience route and whether the vacancy requires CPP or accepts other evidence. Document work where your responsibility is verifiable.",
+        "officialLinks": [
+          {
+            "label": "ASIS CPP information",
+            "href": "https://www.asisonline.org/certification/certified-protection-professional-cpp/"
+          },
+          {
+            "label": "ASIS handbook eligibility",
+            "href": "https://www.asisonline.org/globalassets/certification/documents/certification-handbook_final.pdf#page=18"
+          },
+          {
+            "label": "Arvato USA hiring example",
+            "href": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000157537290-regional-security-manager"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Confirm the first assignment",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Store position",
+        "question": "Which reports will I own, what gets reviewed first and how many weekly hours are guaranteed?"
+      },
+      {
+        "label": "Program position",
+        "question": "Which departments, budget items and staff fall in scope, and what decisions still need director approval?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Review a store return sheet or a training register in five minutes",
+    "summary": "Choose one paper track. Use the supplied 1 p.m. snapshot and draft a short handoff. All quantities, revisions, labels and approvals come from the written exercise. The links describe the work and are optional for completing the task.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Public occupation references: ",
+    "publicLinks": [
+      {
+        "label": "O*NET retail loss prevention tasks",
+        "href": "https://www.onetonline.org/link/details/33-9099.02"
+      },
+      {
+        "label": "O*NET security management tasks",
+        "href": "https://www.onetonline.org/link/details/11-3013.01"
+      }
+    ],
+    "factSummaryHeading": "Two simulated records: ",
+    "factSummary": "A. Counter return sheet AP-24 has three lines, all recorded in units. Markers show 18 expected and 18 checked. Notebooks show 32 expected and 28 checked. Folders show 15 expected with the checked count blank. Each line is independent. The paper gives no reason for the missing units. Only the store review lead may approve a follow-up, and the assigned records clerk logs that decision. There is no recorded approval.\n\nB. Training register TR-17 covers four sites and requires evidence for revision R3. North and West have dated R3 rosters. East has a dated R2 roster. South has no roster. The program manager submits a status note. Only the operations director may approve extra training time, and the training coordinator logs the authorized time. No extra time has been approved.",
+    "taskA": {
+      "title": "Write the note for the store review lead",
+      "instruction": "Report how many lines match, differ or cannot be checked. Give the notebook difference in units and distinguish the open folder count from an observed shortage. Name the people who approve a follow-up and record it."
+    },
+    "taskB": {
+      "title": "Summarize the training rollout",
+      "instruction": "Give the confirmed current-version count out of four. Preserve the distinct evidence status for East and South. State who can approve more training time and who records that choice."
+    },
+    "rubricTitle": "Check the handoff",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Meet both shared checks and both checks for the chosen track. Every required distinction must remain visible.",
+    "rubricItems": [
+      "Both: Include the record identifier and 1 p.m. snapshot.",
+      "Both: Identify the approver and recorder and preserve current approval status.",
+      "Track A: Classify all three lines correctly and report the notebook difference in units.",
+      "Track A: Keep the folder count and cause unresolved.",
+      "Track B: Count only dated R3 evidence and give the correct denominator.",
+      "Track B: Keep the older East record distinct from the missing South record."
+    ],
+    "sampleAnswerALabel": "Store review note: ",
+    "sampleAnswerA": "At 1 p.m., AP-24 has one matching line, one with a verified difference and one with a missing check out of three. Markers match, notebooks are four units below expectation and folders have no checked count. The note supports the notebook difference only and gives no cause. The store review lead must approve any follow-up and the assigned records clerk logs that decision. The sheet contains no approval and I would retain its current status.",
+    "sampleAnswerBLabel": "Program status note: ",
+    "sampleAnswerB": "At 1 p.m., TR-17 lists dated R3 rosters for North and West, two of four sites. East has a dated roster for the older R2 version, and South has no roster. Current evidence is missing for both sites. The program manager submits the status note. The operations director decides whether to authorize extra time. The training coordinator records time only after approval. The register shows no extra time was approved."
+  },
+  "thirtyDayPlugin": {
+    "title": "Build four weeks of paper records",
+    "badge": "Portfolio",
+    "summary": "Use invented merchandise and site labels. This plan exercises document judgment. Keep real store systems, staff records and procedures outside every draft.",
+    "tracks": [
+      {
+        "id": "store",
+        "title": "Store exception documentation",
+        "badge": "Retail loss prevention",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Count worksheet. Use the O*NET retail profile to identify a relevant inventory-reporting duty. Make five example rows with expected and verified quantities. Give each a fixed unit and distinguish an open quantity from a checked difference."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Intake card. Read the retailer role examples and draft a card with the observation date, which count was checked, who reviews it and what remains open. Add one example of unrelated information to leave out of the focused report."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Role classification memo. Scope the California fact sheet to its defined assignment. Make a one-page list separating questions for the employer from questions for the regulator. Keep the memo free of individual names or personal details."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Shift handoff. Write a single-page report with a count difference and a remaining documentation question. Let a reader check each claim against your worksheet. Add an assigned reviewer and a separate record of any mock approval."
+          }
+        ]
+      },
+      {
+        "id": "program",
+        "title": "Training and budget review",
+        "badge": "Security management",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Policy register. Use O*NET's program and training records as context. Make an invented calendar of revisions, review dates and responsible signers for three sites. Explain which version is in force for each date in your example."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Training status view. Give each mock site its own completion row and mark older or missing records separately. Write a status sentence senior management could verify from the grid and leave every unresolved item visible."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Budget request worksheet. Give your simulated departments fixed hours and rates and calculate the extra hours a proposed rollout would need. Keep estimated and authorized time separate and identify who owns the spending decision."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Sign-off memo. Record one approved schedule change and one incomplete training record. Give both a review date and an owner. Check that a different reader can distinguish approved resources from work actually completed."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check the responsibilities and the working week",
+    "summary": "Bring a sample of the work you can demonstrate and a question about conditions the posting leaves open.",
+    "skillsHeading": "Skills worth demonstrating",
+    "skillsOptions": [
+      {
+        "id": "quantity",
+        "label": "Record an attributable difference",
+        "summary": "Keep the unit, source date and outstanding check visible in the note.",
+        "interviewQuestions": [
+          "What evidence does a lead expect before accepting a store exception?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "program",
+        "label": "Explain a coverage gap to a budget owner",
+        "summary": "State which sites need work and show the basis for the resource estimate.",
+        "interviewQuestions": [
+          "Which staff or vendor questions accompany each program review?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "status",
+        "label": "Separate review from approval",
+        "summary": "Keep the current status and decision authority clear.",
+        "interviewQuestions": [
+          "Where is sign-off recorded after review?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "retail-hours",
+        "label": "Write useful records during a busy shift",
+        "summary": "Check how documentation time fits coverage and interruptions.",
+        "interviewQuestions": [
+          "When do specialists complete daily reporting?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "regional",
+        "label": "Cover workload across sites",
+        "summary": "Check travel, delegated leadership and outside-hours coverage.",
+        "interviewQuestions": [
+          "Who covers a site when several requests arrive at once?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "review-time",
+        "label": "Get timely supervisory feedback",
+        "summary": "Learn what happens when documentation needs revision.",
+        "interviewQuestions": [
+          "How often is written work discussed with a supervisor?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which output do you review after the first month?",
+      "Which decisions are reserved for more senior roles?"
+    ],
+    "crossTrackNote": "Use the skills and conditions answers to compare where you want to spend the day and what authority you want to earn.",
+    "offlinePrintHint": "Bring one exception note or program summary and a question about hours or staffing."
+  },
+  "tools": {
+    "title": "Continue with the career question you have",
+    "summary": "Use one resource to investigate interests, work conditions or a different pair of jobs.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "title": "Check your interest in structured work and leadership",
+        "description": "Consider which work activities you would choose first.",
+        "purposeHint": "Use to identify directions to investigate.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "tone": "neutral"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "title": "Compare the kind of workday you prefer",
+        "description": "Explore work activities, styles and settings.",
+        "purposeHint": "Use alongside the hours and coverage questions above.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "tone": "accent"
+      },
+      {
+        "id": "compare",
+        "badge": "Two occupations",
+        "meta": "Career comparison",
+        "title": "Look up another career pair",
+        "description": "Use two exact occupations to clarify the choice.",
+        "purposeHint": "Open after collecting specific job titles.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "tone": "neutral"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "title": "Save your scope questions",
+        "description": "List the work, review authority and week that would suit you.",
+        "purposeHint": "Use in preparation for a conversation with an employer.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet",
+        "tone": "neutral"
+      }
+    ],
+    "profileLinksLabel": "Read both occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Retail Loss Prevention Specialists",
+        "href": "/en/career/jobs/retail-loss-prevention-specialists"
+      },
+      {
+        "label": "Security Managers",
+        "href": "/en/career/jobs/security-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "scope",
+      "question": "Does a stronger store title mean I manage a security program?",
+      "answer": "Read the authority for staffing, training, budget and policy. A store employee can prepare a sophisticated exception report while program decisions sit elsewhere. A management vacancy should define which people and processes it oversees and what needs further sign-off."
+    },
+    {
+      "id": "salary",
+      "question": "How do I compare pay across these titles?",
+      "answer": "Both national rows are pooled. Ask how an hourly or salaried offer handles hours, benefits and travel. More direct reports, sites or budget responsibility can affect an employer's grade. Clarify progression if the job consists mainly of repeated entries or meeting notes. Compare same-city, like-level vacancies using their guaranteed hours, total workload, benefits and out-of-pocket amounts."
+    },
+    {
+      "id": "entry",
+      "question": "How can I demonstrate a move from store work into management?",
+      "answer": "Keep examples of accurate exception reporting and any assigned responsibility for training, staff or operating budgets. Store reporting is useful preparation, while manager hiring may require broader leadership. Ask recruiters what experience qualifies and who can confirm the scope you held."
+    },
+    {
+      "id": "credentials",
+      "question": "Do retail security registration and CPP serve the same purpose?",
+      "answer": "Registration in a category defined by a state governs covered duties. ASIS CPP is a professional certification for experienced security managers. Verify the specific state's scope, employer hiring conditions and ASIS eligibility separately."
+    },
+    {
+      "id": "handoff",
+      "question": "What does a good store or program handoff include?",
+      "answer": "A store note states what differed, in what units and which review decision is still open. A program update identifies the policy revision, who has completed it and which action or resource still needs approval. Both make the next owner easy to find."
+    },
+    {
+      "id": "automation",
+      "question": "What can software help with in 2026?",
+      "answer": "An approved case tool can organize forms and route a draft for review. A training register can help a manager identify incomplete rows. Automation or AI assistance still leaves the human reviewer responsible for checking the record, assigning the next owner and signing within scope. Tool capability says little about whether your employer uses it."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Official work profiles and employer examples",
+      "links": [
+        {
+          "label": "O*NET retail loss prevention",
+          "href": "https://www.onetonline.org/link/details/33-9099.02"
+        },
+        {
+          "label": "O*NET security managers",
+          "href": "https://www.onetonline.org/link/details/11-3013.01"
+        },
+        {
+          "label": "Target Fairview vacancy",
+          "href": "https://corporate.target.com/jobs/w05/37/assets-protection-specialist"
+        },
+        {
+          "label": "Home Depot Houston role",
+          "href": "https://careers.homedepot.com/job/6963154/asset-protection-specialist-houston-tx/"
+        },
+        {
+          "label": "Arvato USA regional manager",
+          "href": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000157537290-regional-security-manager"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "Published wage groups and methodology",
+      "links": [
+        {
+          "label": "Pooled protective-service wages",
+          "href": "https://www.onetonline.org/link/localwages/33-9099.02"
+        },
+        {
+          "label": "Facilities Managers wage row",
+          "href": "https://www.onetonline.org/link/localwages/11-3013.01"
+        },
+        {
+          "label": "BLS May 2025 OEWS notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "Credentials and document workflow",
+      "links": [
+        {
+          "label": "California BSIS fact sheet",
+          "href": "https://bsis.ca.gov/forms_pubs/ppso_fact.pdf#page=1"
+        },
+        {
+          "label": "California BSIS FAQ",
+          "href": "https://www.bsis.ca.gov/consumers/faqs/ppso.shtml"
+        },
+        {
+          "label": "ASIS CPP",
+          "href": "https://www.asisonline.org/certification/certified-protection-professional-cpp/"
+        },
+        {
+          "label": "ASIS credential handbook",
+          "href": "https://www.asisonline.org/globalassets/certification/documents/certification-handbook_final.pdf#page=18"
+        },
+        {
+          "label": "Microsoft case documentation",
+          "href": "https://learn.microsoft.com/en-us/dynamics365/customer-service/use/customer-service-hub-user-guide-create-a-case"
+        },
+        {
+          "label": "NIST AI risk management framework",
+          "href": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/"
+        }
+      ]
+    }
+  ]
+}

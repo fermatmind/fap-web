@@ -1,0 +1,617 @@
+{
+  "pairId": "driver-sales-workers-vs-stockers-and-order-fillers",
+  "locale": "en",
+  "title": "Driver/Sales Workers vs. Stockers and Order Fillers: Own the Stop or the Stock Count?",
+  "shortTitle": "Driver/Sales Workers vs. Stockers and Order Fillers",
+  "description": "Compare route sales and order filling by duties, pay, credentials and shift conditions. Try a short delivery or warehouse paperwork exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A store manager says one case is missing while the delivery van is still outside. The route rep checks what the manager accepted, while the order filler checks what was picked and where the shortage started. Driver/sales work puts you at the customer stop, where the delivery record, a new order request and the next visit can all land in the same conversation. Stocking and order filling puts you closer to the physical count, shelf availability or a correctly staged order. If both jobs mention loading cartons, ask which record you will be expected to explain at the end of the shift.",
+    "roleA": {
+      "badgeTitle": "Own the customer stop",
+      "riasecLabel": "Holland RCE",
+      "aliases": "Route Sales Representative, Route Sales Driver, Route Delivery Driver",
+      "keywords": "Direct-store delivery, proof of delivery, customer account"
+    },
+    "roleB": {
+      "badgeTitle": "Own the stock or order record",
+      "riasecLabel": "Holland CRE",
+      "aliases": "Stocker, Stock Clerk, Order Filler",
+      "keywords": "Pick ticket, SKU, case pack, short pick"
+    },
+    "interviewBoundaryTitle": "Ask what you will be responsible for",
+    "interviewBoundaryQuestions": [
+      "When a store requests an extra case during a stop, who confirms availability, quotes the terms and owns the follow-up if the case falls short?",
+      "When the expected bin is empty, does the order filler log the exception, count across locations or wait for inventory control to approve a reallocation?"
+    ],
+    "riasecBoundaryNote": "Holland letters describe interests. Driving credentials, stock accuracy and authority to make commitments are separate questions."
+  },
+  "topology": {
+    "title": "Follow an order from stockroom to customer",
+    "summary": "Both workers handle goods, but the key events occur at different points. The route record summarizes a stop and any follow-up. The stock record explains the count, location and exceptions behind what could be filled.",
+    "ariaLabel": "Driver and stocker workflow with two handoff records",
+    "leftZoneTitle": "Customer-facing route",
+    "leftSteps": [
+      {
+        "title": "Confirm the stop scope",
+        "detail": "Read the route manifest, customer order and any terms the order desk has already confirmed. Separate delivery, returns and shelf service so you know which work belongs on the stop record."
+      },
+      {
+        "title": "Record what the customer accepts",
+        "detail": "At a direct-store delivery stop, compare the receiver’s evidence with the order. Record the count and any refused or missing lines as they stand."
+      },
+      {
+        "title": "Hand off unresolved requests",
+        "detail": "Send the discrepancy and any new request to the designated decision owner. Follow up on the approved commitment, especially if the next visit depends on stock or account terms."
+      }
+    ],
+    "centerZoneTitle": "Two records with a shared item",
+    "upperBridge": {
+      "title": "Before the stop",
+      "line1": "Pick ticket and verified quantity",
+      "line2": "Gaps stay visible on the handoff"
+    },
+    "lowerBridge": {
+      "title": "After the stop",
+      "line1": "Proof of delivery and exception note",
+      "line2": "New orders enter their own queue"
+    },
+    "rightZoneTitle": "Stockroom, aisle or fulfillment area",
+    "rightSteps": [
+      {
+        "title": "Read the item and pack level",
+        "detail": "Compare the requested SKU and unit with the product label. A case pack can hold several eaches, so two correct-looking numbers can represent different quantities."
+      },
+      {
+        "title": "Confirm the pick or replenishment",
+        "detail": "Fill the pick ticket, replenish the shelf or stage the retail pickup according to the assignment. Record shortages separately from work that was actually completed."
+      },
+      {
+        "title": "Escalate the stock discrepancy",
+        "detail": "The warehouse management system (WMS) may flag an exception or offer another location if configured. The worker follows the assigned authority for a count, reservation or inventory correction."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work that fills a shift",
+    "summary": "Read the first four rows when you are deciding which work you would rather do. Expand for the decision boundary, entry and transfer path, and ways employers split the assignments.",
+    "roleAColumn": "Driver/Sales Workers",
+    "roleBColumn": "Stockers and Order Fillers",
+    "expandButtonLabel": "Show three more rows: decision authority, entry path and work settings",
+    "collapseButtonLabel": "Hide decision authority, entry path and work settings",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "What you hand over",
+        "roleA": "A completed stop record can include what the customer accepted, which items were returned, and which order request is awaiting follow-up. On recurring service accounts, the relationship carries into the next visit. The next person needs a precise split between a completed delivery and a request still under review.",
+        "roleB": "The handoff can be a replenished shelf, picked and staged orders, or an exception report for goods that could not be filled. A useful record tells the next worker the item, unit and location. In store pickup, order presentation and customer handoff can matter as much as the item count.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "The route manifest gives the stop context. A handheld order or invoice record connects products and quantities with the account, while proof of delivery records the accepted handoff. Physical goods can include cases of retail products or reusable service items such as uniforms and mats.",
+        "roleB": "The pick ticket, shelf or bin label and barcode scanner connect the requested SKU to a specific item and quantity. A WMS can present another location, record a short pick or protect a reservation. Paper tickets and manual shelf records remain possible in smaller settings.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Physical setting and pressure",
+        "roleA": "Travel between stops, repeated handling and conversations with customers share the shift. Delays in a receiving area can stack up without removing later appointments. If you dislike opening the day early or switching from lifting to a complaint in the same minute, confirm the route start and who handles schedule changes.",
+        "roleB": "A stockroom or warehouse shift can involve long stretches on your feet, repeated moves and limited control over assigned work periods. Retail replenishment can bring interruptions in an open aisle. Order filling can bring cutoffs and repeat checks under time pressure. Observe which tasks are paced by customers, shift leads or the order queue.",
+        "defaultVisible": true
+      },
+      {
+        "id": "success",
+        "dimension": "What accurate work looks like",
+        "roleA": "A strong stop record preserves the customer’s exact request without creating a promise that cannot be met. It includes enough context for the order desk to distinguish a short shipment, a refused item and an extra request. Product knowledge and a calm explanation matter when the count becomes a customer concern.",
+        "roleB": "A strong pick record lets another person reconstruct what was available from which location. An empty pick face with product somewhere else is a different problem from a missing unit across the inventory. Accuracy includes identifying the correct case or each level before closing a line.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Who can decide",
+        "roleA": "A representative can document acceptance, take orders and work under assigned commercial terms. Confirm who approves a new price, credit for a refused case or a change to the store’s commitment. Authority varies by assignment and agreement.",
+        "roleB": "A picker can gather and report within assigned work. An allowance for reallocation depends on site practice and system controls. A reservation, damaged-stock decision or ledger correction may belong to inventory control. Site approval rules determine which changes this job is allowed to enter.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry path and skills that transfer",
+        "roleA": "BLS describes high school or equivalent as a typical entry level for driver/sales workers, with a valid driver’s license and on-the-job training. Retail service can build account communication and product knowledge. Check whether new hires train on reconciliation and order follow-up, and who qualifies them for the vehicle actually assigned.",
+        "roleB": "BLS describes entry without a formal educational credential for the broad hand-labor and material-mover group, with worksite training. Requirements for an individual stock or order role can differ. Relevant experience includes count accuracy, finding stock and handing off shortages. Equipment authorization and system access are decisions made separately for the job.",
+        "defaultVisible": false
+      },
+      {
+        "id": "workplaces",
+        "dimension": "Settings and where the work can go",
+        "roleA": "Look across grocery or beverage distribution and recurring uniform or facility service. One job may spend a visit merchandising or discussing orders, another handling scheduled exchanges alongside account service. A possible next assignment uses customer follow-up or training new route workers. Check the duties and progression at the employer you are considering.",
+        "roleB": "Compare shelf replenishment in stores, store pickup and fulfillment picking in a distribution center. In one role you face customers or walk an open sales floor. In another, the work goes into a staged order queue. Count and exception skills transfer toward inventory or receiving work when the employer gives you access to those duties.",
+        "defaultVisible": false
+      }
+    ],
+    "hybridRoleNote": {
+      "prefix": "A stock title can include driving. The ",
+      "linkLabel": "Fort Worth stock clerk specification",
+      "href": "https://www.fortworthtexas.gov/files/assets/public/v/3/hr/documents/job-descriptions/s/stock-clerk.pdf#page=1",
+      "suffix": " includes picking up and delivering materials outside the warehouse. The job also centers on stock and records. Check whether a vacancy that mentions driving also expects account selling, since the two can point to different shifts and pay plans."
+    }
+  },
+  "incident": {
+    "title": "One missing case creates two handoffs",
+    "summary": "At the North Market delivery, an accepted count of three T12 cases sits beside an order for four. The store wants another case beyond that order. The route note preserves what the customer accepted and what they asked for. The stock note records where the fourth case was missing and which stock is held.",
+    "triggerLabel": "Open exception: ",
+    "triggerBody": "The T12 pick ticket flags bin B14. Another case appears at B18 as held, so the snapshot gives no authority to treat it as available. Both teams refer to the same manifest revision and time. Each records a different part of the problem.",
+    "triggerCaveat": "The example supplies paper approval roles. A real company may assign credits, release decisions and customer communication differently.",
+    "rows": [
+      {
+        "stage": "Preserve the delivery record",
+        "roleLabel": "Driver/Sales Worker",
+        "tone": "roleA",
+        "verifiedFacts": "The receiver has accepted the marked quantity. The additional case is a separate customer request.",
+        "openGaps": "The source of the shortage and the next commitment remain open.",
+        "actionAndApproval": "The route representative records acceptance and the request. The route sales supervisor approves any revised commitment or credit. The representative communicates the approved decision."
+      },
+      {
+        "stage": "Preserve the stock exception",
+        "roleLabel": "Order Filler",
+        "tone": "roleB",
+        "verifiedFacts": "The picked quantity and short-pick location are in the snapshot. One case appears under a separate hold.",
+        "openGaps": "The cause of the short pick, availability elsewhere and the disposition of the held case remain unconfirmed.",
+        "actionAndApproval": "The order filler preserves the location and quantity in the short-pick record. The inventory supervisor approves a release or balance correction. The authorized inventory clerk enters that decision."
+      },
+      {
+        "stage": "Reconcile the two views",
+        "roleLabel": "Driver/Sales Worker",
+        "tone": "roleA",
+        "verifiedFacts": "The delivery and picking records have the same item, unit and revision identifiers.",
+        "openGaps": "A later delivery or credit can only be recorded when its supporting decision is available.",
+        "actionAndApproval": "Keep separate states for received goods, held inventory and the new order. Update each record only when its decision is documented and safely communicated."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What lets another worker close the exception?",
+    "recoveryAcceptanceCriteria": "The closing record matches the product and unit across the pick document and customer receipt. The stock decision and customer decision show their assigned approvers. The person reading the update can identify the delivered quantity, any credit decision, and whether the new request has an approved commitment.",
+    "defenseLayerNote": "A delivery record answers what was accepted. A short-pick note answers what was missing at an assigned location. Customer availability and inventory status both need their own evidence."
+  },
+  "payAndCerts": {
+    "title": "Compare pay plans and check the credential boundary",
+    "summary": "The broader route spread makes guarantees and variable pay worth checking. The actual cost of a credential depends on the assignment you are applying for.",
+    "salaryHeading": "May 2025 U.S. employee hourly wages and offer math",
+    "salaryBody": "The national route median is $0.69 per hour higher, yet the route bottom quartile is lower and the upper quartile is higher. In order P10, P25, P50, P75 and P90, the Driver/Sales Workers estimates are $10.86, $14.52, $18.64, $23.56 and $28.84 per hour. For Stockers and Order Fillers the estimates are $14.48, $16.56, $17.95, $21.47 and $23.68. These are two detailed occupation rows, same national market, May 2025 period and USD/hour basis. Subtracting them describes the published distributions. Stocker P75 exceeds the route median by $2.83 per hour. OEWS covers employee straight-time gross wages, includes commissions and certain production incentives, and excludes overtime premiums, shift differentials and employer-paid supplemental benefits.\n\nA route offer can combine guaranteed pay with a commission or bonus. A written plan may base variable pay on booked, delivered or collected sales, with different treatment of credits and returns. Stock and fulfillment offers can use an hourly rate with a separate shift differential or production incentive. Those items should be visible separately in a quote. A route job can require vehicle-specific qualification while a stock offer may train you for a lift assignment after hire. Ask which training time is paid and what costs the employer covers. Check the overtime classification separately using the actual employer, duties and vehicle assignment.\n\nCompare the same paid hours and weeks in both jobs. Start with guaranteed dollars, add only written differentials and a conservative variable-pay scenario, then record payroll deductions and personal costs separately. Include required training time, loading or cleanup expectations and seasonal reductions in the schedule. For illustration, $19 per hour for 38 paid hours produces $722 before extras. A route guarantee of $680 for that period needs another $42 to match the base, before any difference in overtime, paid hours or costs. Replace every figure with the real offer before choosing.",
+    "certs": [
+      {
+        "name": "Motor vehicle license or CDL for the actual route",
+        "officialScope": "States issue license classes under federal CDL standards and their own rules. A covered single commercial vehicle at 26,001 pounds or more can fall within Class B. Vehicle rating or actual gross weight, trailer setup and operating use matter. Some configurations require another class or an endorsement.",
+        "workplaceBoundary": "A route title alone cannot establish which credential the job requires. Verify the assigned and relief vehicles and state rules. California DMV lists an additional three-axle classification example. Texas DPS bases classification on vehicle and operation details.",
+        "verificationTips": "Ask for the vehicle class used during training and on a relief assignment. Confirm which credentials the employer verifies before scheduling you and which costs it covers.",
+        "officialLinks": [
+          {
+            "label": "Federal CDL vehicle groups (GovInfo)",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2024-title49-vol5/pdf/CFR-2024-title49-vol5-sec383-91.pdf#page=1"
+          },
+          {
+            "label": "California DMV commercial license classes",
+            "href": "https://qr.dmv.ca.gov/portal/driver-licenses-identification-cards/commercial-driver-licenses-cdl/commercial-driver-license-classes-certifications/"
+          },
+          {
+            "label": "Texas DPS license classes",
+            "href": "https://www.dps.texas.gov/section/driver-license/classes-driver-licenses"
+          }
+        ]
+      },
+      {
+        "name": "Powered industrial truck assignment",
+        "officialScope": "Under OSHA’s general industry rule, an employer must ensure a powered industrial truck operator is trained and evaluated, and certify the required record. Instruction and workplace evaluation are distinct parts of qualification.",
+        "workplaceBoundary": "A stock role that stays with shelf work or manual picking has different training needs from a powered truck assignment. A course-completion card alone does not grant site permission. Warehouse approval has no bearing on public-road licensing.",
+        "verificationTips": "Ask whether the position assigns a powered truck, who evaluates operation at the workplace, and when you will receive training. Separate that requirement from ordinary scanning, packing and shelf work.",
+        "officialLinks": [
+          {
+            "label": "OSHA operator training rule (GovInfo)",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-part1910-subpartN.pdf#page=14"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Get two useful details in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Route guarantee",
+        "question": "How is trainee pay set, and which returns or credits affect commission in a newly assigned account group?"
+      },
+      {
+        "label": "Warehouse differential",
+        "question": "Which paid shifts qualify for the differential, and does it continue when you train or switch assignments?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build four small work samples on either track",
+    "summary": "Choose an output for each week. Use public references and made-up records. Keep real deliveries, accounts, vehicles, warehouse systems and equipment outside the exercise.",
+    "tracks": [
+      {
+        "id": "route",
+        "title": "Route delivery and account service",
+        "badge": "Route",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Receipt map. Use the State Department receiving guide to draw how one order, one receiving document and one discrepancy record join. Include a separate field for an open acceptance decision. A reader should be able to find the responsible owner for each document in under a minute."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Pay worksheet. Use the O*NET driver/sales wage table and the DOL motor carrier fact sheet to name three pay inputs. Build one weekly example with guaranteed pay, measured variable pay and paid hours. Mark the overtime classification as a separate employer fact to verify."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Customer account brief. Use the Cintas role overview to pick two duties from product replacement, account conversation and additional service. Write a short visit brief that records the questions and follow-up owner. Separate observations from decisions the account worker has authority to publish."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Credential evidence sheet. Use the federal vehicle groups and one state licensing source. Build a comparison table for two made-up job ads, with columns for known employer requirements, vehicle facts still needed and the credential office that confirms the assignment. Leave unknown fields open."
+          }
+        ]
+      },
+      {
+        "id": "stock",
+        "title": "Shelf and order fulfillment",
+        "badge": "Stock",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Packaging map. Use the GS1 US packaging levels and shipping case examples to draw relationships between eaches, cases and a mixed pallet. Label each unit. A partner should be able to explain why a mixed pallet is not an inventory unit for a single SKU."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Role map. Use the New Mexico state classification and the Fort Worth stock clerk specification. Make a short comparison of shelf replenishment, order filling and internal stock issuing. Add one item, unit, location and destination field and label the responsibility boundary for each output."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Exception note. Read Microsoft's public exception log and reallocation descriptions. On paper, compare an empty bin with an item held in a different bin. Make a record describing the two open questions with separate owners. Identify which facts a configured tool could surface and what remains for review."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Training comparison. Use OSHA’s employer training requirements and the Fort Worth specification. Draw an evidence checklist for paid orientation, site evaluation, participation as an observer and eventual assignment. Identify records and decision owners without simulating or performing any work with equipment."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check your skills and working conditions separately",
+    "summary": "Pick the examples you can back up and the shift conditions you can live with. Use each list to decide what to ask during an interview.",
+    "skillsHeading": "Skills you can show",
+    "skillsOptions": [
+      {
+        "id": "customer",
+        "label": "Write a precise customer handoff",
+        "summary": "An account record should let the next worker tell which quantity was accepted and which request needs a decision.",
+        "interviewQuestions": [
+          "Can you describe how you resolved a customer complaint while preserving the underlying facts?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "count",
+        "label": "Reconcile packaging levels",
+        "summary": "Look at two records and check whether their item identifiers and units agree before comparing quantities.",
+        "interviewQuestions": [
+          "Can you give one example of detecting a case-versus-each mismatch?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "decision",
+        "label": "Direct a discrepancy to its owner",
+        "summary": "Preserve the dated observation and find the approval owner before indicating the issue has been resolved.",
+        "interviewQuestions": [
+          "Can you show an example of a clean shift handoff where the decision was still open?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you can sustain",
+    "conditionsOptions": [
+      {
+        "id": "route-pressure",
+        "label": "Travel and repeated customer stops",
+        "summary": "The shift includes travel and handling, with a fresh conversation at each stop. Some routes also add merchandising or account service.",
+        "interviewQuestions": [
+          "Who handles schedule changes when a store’s receiving window slips?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "warehouse-pressure",
+        "label": "Time on your feet and repeated checks",
+        "summary": "Stocking or filling can mean standing, walking, bending and counting through a large volume of items. The conditions differ across store, backroom and fulfillment work.",
+        "interviewQuestions": [
+          "Which workload measure matters alongside accuracy, and how does assignment rotation work?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "schedule",
+        "label": "A schedule you can budget around",
+        "summary": "Reliable hours can matter more than a high advertised figure. Check paid hours during training, peak weeks and quieter periods.",
+        "interviewQuestions": [
+          "How much notice is given before a change to the starting time, route, shift or shift differential?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Can you describe a realistic error or shortage on the first month of this job?",
+      "Which parts of the shift calendar change when a site is short staffed?"
+    ],
+    "crossTrackNote": "You can have strong customer or count skills and still find the schedule hard to sustain. Keep evidence of both on separate lines.",
+    "offlinePrintHint": "Save your selected questions to a worksheet before visiting an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try five minutes of delivery or picking paperwork",
+    "summary": "Choose one role and write a handoff from the simulated snapshot.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Read-only industry references: ",
+    "publicLinks": [
+      {
+        "label": "State Department receiving and discrepancy records",
+        "href": "https://fam.state.gov/fam/14fah01/14fah010310.html",
+        "note": "The receiving section distinguishes checking a packing list from recording acceptance."
+      },
+      {
+        "label": "GS1 US packaging levels",
+        "href": "https://www.help.gs1us.org/packaging-level",
+        "note": "See Each and Case in the table. The case size for this exercise is on the card."
+      }
+    ],
+    "factSummaryHeading": "Paper packet: ",
+    "factSummarySegments": [
+      {
+        "text": "North Market manifest M6, revision 2, at 10:20 local. Three order lines: on the pick ticket and annotated receipt, T12 towels show four cases ordered, three picked and accepted. One case contains six packs."
+      },
+      {
+        "text": "\n\nN3 napkins: two cases ordered and accepted. L5 liners: five packs ordered and accepted. T12 short pick: bin B14. One T12 case at B18 is held. No release, revised commitment or credit is recorded. The customer requests an extra case beyond the order."
+      },
+      {
+        "text": "\n\nThe route sales supervisor approves revised promises or credits. The route rep logs receipt and request now and conveys the approved decision. The order filler logs the short pick now. The inventory supervisor approves release or correction, and the authorized inventory clerk records it."
+      }
+    ],
+    "taskA": {
+      "title": "Route note to the order desk",
+      "instruction": "Reconcile acceptance and the new request. Name the decision owner and communication boundary."
+    },
+    "taskB": {
+      "title": "Stock note to inventory control",
+      "instruction": "Reconcile quantity and location. Document held stock and name who approves and records a resolution."
+    },
+    "rubricTitle": "Check your handoff",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "For your chosen track, meet both shared checks and both checks for that track. All four are needed.",
+    "rubricItems": [
+      "Both: Give the revision and snapshot time, 2 of 3 order lines matching, and the T12 shortfall in cases and packs.",
+      "Both: Keep the B18 held case out of available stock until the inventory supervisor approves a release and the authorized clerk records it.",
+      "Track A: Distinguish the new request from the shortfall and identify what has already been accepted.",
+      "Track A: Name the route sales supervisor as decision owner and the route representative as communicator after approval.",
+      "Track B: State the quantity actually picked for T12 and identify B14 as the short-pick location.",
+      "Track B: State what the order filler records now and what the authorized clerk can record after approval."
+    ],
+    "sampleAnswerALabel": "Route handoff sample: ",
+    "sampleAnswerA": "M6 revision 2 at 10:20 local has 2 of 3 order lines matching. The receiver accepted T12 three cases, N3 two cases and L5 five packs. T12 is one case or six packs short; the new extra-case request is separate. B18 stays held and excluded until the inventory supervisor approves release and the inventory clerk records it. I record the receipt and request now. The route sales supervisor decides any revised commitment or credit for the shortage and the new request. I communicate only the approved outcome.",
+    "sampleAnswerBLabel": "Stock handoff sample: ",
+    "sampleAnswerB": "For M6 revision 2 at 10:20 local, 2 of 3 order lines match. We picked three T12 cases, one case or six packs short. I’m recording that short pick at B14 now. The one T12 case listed at B18 remains outside available stock. The inventory supervisor decides whether to release the hold or correct the balance. The authorized inventory clerk enters the approved decision. Until then, the open exception stays separate from both the accepted delivery and the new case request."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Pick the tool that matches the question you still need answered.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Explore your work interests",
+        "description": "Compare your interest pattern across work activities.",
+        "purposeHint": "Use when you are still exploring role families.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Compare your preferred work setting",
+        "description": "Explore preferences connected to work activities, style and conditions.",
+        "purposeHint": "Use when the tasks look close but the working day looks different.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two other roles",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Try a different pair",
+        "description": "Compare two occupations if a job ad uses a different title.",
+        "purposeHint": "Use after you identify the two jobs you want to compare.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "tone": "neutral",
+        "title": "Keep an interview checklist",
+        "description": "Save the conditions, pay terms and approval questions you want to clarify.",
+        "purposeHint": "Use when you are preparing for an interview or job shadow.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Driver/Sales Workers",
+        "href": "/en/career/jobs/driver-sales-workers"
+      },
+      {
+        "label": "Stockers and Order Fillers",
+        "href": "/en/career/jobs/stockers-and-order-fillers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "sales-scope",
+      "question": "Is driver/sales work the same thing as package delivery?",
+      "answer": "It combines driving and a commercial relationship when the employer assigns both. A rep might deliver merchandise, handle a recurring account request or take a new order. A package delivery job can stop after the handoff. Read the duties for customer follow-up, merchandising, returns and order taking, then check who can agree to revised terms. A title with the word route tells you about the pattern of travel. It does not tell you who owns the account."
+    },
+    {
+      "id": "stock-scope",
+      "question": "Is shelf stocking the same as filling online orders?",
+      "answer": "The assignments have different outputs. Shelf stocking aims at product availability in an aisle. Order filling aims at the accuracy of a named order and its handoff to pickup or shipping. Some employers divide the jobs, as Walmart's online order filling sample illustrates. A stock clerk position may also receive, count and issue goods, especially in a storeroom setting. Check whether assignments rotate and whether a short pick becomes part of your own record."
+    },
+    {
+      "id": "pay",
+      "question": "Which offer pays better in practice?",
+      "answer": "A route’s guarantee sets its floor and the commission rules determine how much uncertainty you accept. A stocker offer may be easier to estimate when it specifies paid shifts, base pay and differential. For grade or raise reviews, find out whether the route plan counts account retention, reconciliation accuracy or new sales, and whether the stock plan recognizes count quality, exception handling or extra assignments. Look carefully at route positions that advertise account growth but provide no access to order records, or stock positions that promise inventory experience while limiting you to moving cartons. Compare the same local paid hours and weeks, and put guaranteed pay, optional commissions, qualification costs and benefits in separate columns."
+    },
+    {
+      "id": "authority",
+      "question": "Can a delivery note close an inventory exception?",
+      "answer": "It shows what the customer accepted within that receipt. It can explain why a delivery record is short, while the stock count still needs evidence about location, unit and disposition. An accounting record may also require a separate credit decision. An empty bin can represent a real shortage, a location error or a difference in how eaches and cases were recorded. Document the evidence first so the designated owner can make the right decision."
+    },
+    {
+      "id": "credentials",
+      "question": "Do these jobs require a CDL or forklift card before hiring?",
+      "answer": "Start with the actual assignment. The vehicle and operation determine public-road license requirements. A warehouse that assigns powered industrial trucks must meet the employer’s training and evaluation duties. A stocking title can include manual work without a powered assignment, and a route title can cover different vehicles at the same employer. Ask which tasks you would perform in the first month, and whether training or credential verification comes before assignment."
+    },
+    {
+      "id": "automation",
+      "question": "What can warehouse and delivery software do in 2026?",
+      "answer": "A configured warehouse system can log a short pick, record the quantity and reason, and suggest a permitted alternate location. A mobile service report can capture a customer signature and a summary of work completed. In both settings, people remain responsible for reporting what actually happened, verifying the quantity or condition when it differs, and applying the assigned policy for release, credit or customer promises. A software feature shows a workflow that an employer could use. It cannot tell you how a specific site is staffed."
+    },
+    {
+      "id": "fit",
+      "question": "Which job is easier to transfer into from retail?",
+      "answer": "Start with the experience you can demonstrate. Retail customer service and product familiarity can carry into route sales, alongside vehicle qualification and work at customer stops. Shelf counts, backroom locations and order pickup can carry into stock or order filling, alongside the site’s training and expected pace. If you want fewer customer negotiations, compare the actual stock assignments. If you want more account contact and can handle travel, consider what order follow-up is included in the route offer."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and employer samples",
+      "links": [
+        {
+          "label": "O*NET Driver/Sales Workers",
+          "href": "https://www.onetonline.org/link/details/53-3031.00"
+        },
+        {
+          "label": "O*NET Stockers and Order Fillers",
+          "href": "https://www.onetonline.org/link/details/53-7065.00"
+        },
+        {
+          "label": "BLS delivery drivers and driver/sales overview",
+          "href": "https://www.bls.gov/ooh/transportation-and-material-moving/delivery-truck-drivers-and-driver-sales-workers.htm"
+        },
+        {
+          "label": "BLS material movers and stocker duties",
+          "href": "https://www.bls.gov/ooh/transportation-and-material-moving/hand-laborers-and-material-movers.htm"
+        },
+        {
+          "label": "Cintas service sales overview",
+          "href": "https://careers.cintas.com/go/service/391857/?q=&sortColumn=referencedate&sortDirection=asc"
+        },
+        {
+          "label": "New Mexico stock and order filling classification",
+          "href": "https://www.spo.state.nm.us/wp-content/uploads/2021/02/R5081_Stock_Clerks_and_Order_Fillers_1.pdf#page=1"
+        },
+        {
+          "label": "Fort Worth stock clerk duties",
+          "href": "https://www.fortworthtexas.gov/files/assets/public/v/3/hr/documents/job-descriptions/s/stock-clerk.pdf#page=1"
+        },
+        {
+          "label": "Walmart online order filling role sample",
+          "href": "https://careers.walmart.com/us/en/jobs/CP-3088-9038"
+        }
+      ]
+    },
+    {
+      "id": "pay-rules",
+      "title": "Wages, licenses and workplace training",
+      "links": [
+        {
+          "label": "U.S. driver/sales wage percentiles",
+          "href": "https://www.onetonline.org/link/localwages/53-3031.00"
+        },
+        {
+          "label": "U.S. stocker and order filler wage percentiles",
+          "href": "https://www.onetonline.org/link/localwages/53-7065.00"
+        },
+        {
+          "label": "BLS May 2025 wage methods",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "U.S. DOL motor carrier overtime fact sheet",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/19-flsa-motor-carrier"
+        },
+        {
+          "label": "Federal CDL vehicle groups (GovInfo)",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2024-title49-vol5/pdf/CFR-2024-title49-vol5-sec383-91.pdf#page=1"
+        },
+        {
+          "label": "California DMV commercial license classes",
+          "href": "https://qr.dmv.ca.gov/portal/driver-licenses-identification-cards/commercial-driver-licenses-cdl/commercial-driver-license-classes-certifications/"
+        },
+        {
+          "label": "Texas DPS license classes",
+          "href": "https://www.dps.texas.gov/section/driver-license/classes-driver-licenses"
+        },
+        {
+          "label": "OSHA operator training rule (GovInfo)",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-part1910-subpartN.pdf#page=14"
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Packaging, receiving and warehouse records",
+      "links": [
+        {
+          "label": "State Department receiving and discrepancy records",
+          "href": "https://fam.state.gov/fam/14fah01/14fah010310.html"
+        },
+        {
+          "label": "GS1 US packaging levels",
+          "href": "https://www.help.gs1us.org/packaging-level"
+        },
+        {
+          "label": "GS1 US shipping case fields",
+          "href": "https://www.help.gs1us.org/create-a-case-and-generate-a-barcode"
+        },
+        {
+          "label": "Microsoft warehouse exception log",
+          "href": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/warehousing/work-exceptions-log"
+        },
+        {
+          "label": "Microsoft warehouse short-pick reallocation",
+          "href": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/warehousing/tasks/set-up-short-picking-item-reallocation"
+        },
+        {
+          "label": "Microsoft mobile service report and signature",
+          "href": "https://learn.microsoft.com/en-us/dynamics365/field-service/mobile/create-service-report"
+        }
+      ]
+    }
+  ]
+}

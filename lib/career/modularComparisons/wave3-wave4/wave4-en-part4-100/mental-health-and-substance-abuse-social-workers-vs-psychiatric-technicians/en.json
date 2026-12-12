@@ -1,0 +1,580 @@
+{
+  "pairId": "mental-health-and-substance-abuse-social-workers-vs-psychiatric-technicians",
+  "locale": "en",
+  "title": "Mental Health and Substance Abuse Social Workers vs. Psychiatric Technicians: Follow a Case or Support a Shift?",
+  "shortTitle": "Mental Health and Substance Abuse Social Workers vs. Psychiatric Technicians",
+  "description": "Compare case coordination with psychiatric unit support, U.S. pay, credential boundaries, schedules and two five-minute paper handoffs.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A person is leaving a program and the next service needs a referral. Inside the unit, someone also needs a reliable account of what the outgoing shift documented. The social worker can be accountable for coordinating services across appointments and organizations. The psychiatric technician contributes observations and assigned support during a shift under the direction that applies to that setting. If you want to own follow-up across a caseload, examine the social work path. If you prefer contributing to a unit team and handing a clear record to the next shift, compare technician jobs. A title such as case manager or behavioral health technician is a clue to read the duties carefully, not a license category.",
+    "roleA": {
+      "badgeTitle": "Mental Health and Substance Abuse Social Workers",
+      "riasecLabel": "Holland SIC",
+      "aliases": "Clinical Social Worker, Case Manager, Mental Health Social Worker",
+      "keywords": "Case management, referral log, supervised practice"
+    },
+    "roleB": {
+      "badgeTitle": "Psychiatric Technicians",
+      "riasecLabel": "Holland SIC",
+      "aliases": "Psychiatric Technician, Behavioral Health Technician",
+      "keywords": "Observation record, shift handoff, directed support"
+    },
+    "interviewBoundaryTitle": "Ask who owns the next action",
+    "interviewBoundaryQuestions": [
+      "Will I follow referrals, records and service access across a caseload, and when is a licensed supervisor responsible for review?",
+      "On an ordinary shift, which observations or administrative records am I assigned and who handles decisions or safety concerns beyond my role?"
+    ],
+    "riasecBoundaryNote": "Both roles may appeal to people who enjoy helping and working with structured information. Interest results do not assess clinical readiness, supervised practice or legal qualification."
+  },
+  "topology": {
+    "title": "Two kinds of handoff in one service transition",
+    "summary": "Look for the difference between coordinating the next service and making a unit record usable to the next team.",
+    "ariaLabel": "The social work referral pathway and the technician shift reporting pathway",
+    "leftZoneTitle": "Social worker: keep follow-up attached to the case",
+    "leftSteps": [
+      {
+        "title": "Identify the service question",
+        "detail": "An outpatient social worker can help connect an assigned person with community or program resources. A discharge or transfer team may need to know which organization has received a referral and which remains a contact to check."
+      },
+      {
+        "title": "Record the coordination work",
+        "detail": "A referral log and the assigned case record can distinguish paperwork transmitted, receipt confirmed and entry to a service. The case manager may have several interagency dependencies open at once."
+      },
+      {
+        "title": "Route who owns the next contact",
+        "detail": "A case coordination handoff states what is documented, who owns the next contact and which decision belongs to the receiving program or qualified team member. The authorized worker records the note under the facility’s process."
+      }
+    ],
+    "centerZoneTitle": "The next reader needs two different status statements",
+    "upperBridge": {
+      "title": "Referral pathway",
+      "line1": "Contact and receipt evidence",
+      "line2": "Open decision held by the responsible service"
+    },
+    "lowerBridge": {
+      "title": "Shift pathway",
+      "line1": "Observation record and acknowledgment",
+      "line2": "Open follow-up held by the responsible team"
+    },
+    "rightZoneTitle": "Technician: keep the shift evidence traceable",
+    "rightSteps": [
+      {
+        "title": "Read the assignment for the shift",
+        "detail": "The unit lead and authorized clinician establish which responsibilities belong to the technician. Responsibilities differ between a residential program and an inpatient hospital, even when job titles sound similar."
+      },
+      {
+        "title": "Document assigned observations",
+        "detail": "A technician supports the work named in the assignment and reports what the technician actually observed. An observation record may reach a nurse or other directed reviewer through an electronic health record or a shift handoff."
+      },
+      {
+        "title": "Escalate information that needs review",
+        "detail": "A missing acknowledgment or a concern outside the assignment goes to the designated supervisor. The technician can record a factual handoff without turning it into a conclusion about the person or the result of follow-up."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare daily responsibility, pressure and preparation",
+    "summary": "Start with the record you want to own and the kind of schedule you can sustain.",
+    "roleAColumn": "Mental Health and Substance Abuse Social Workers",
+    "roleBColumn": "Psychiatric Technicians",
+    "expandButtonLabel": "Show 4 more rows: approval, entry, pay and career paths",
+    "collapseButtonLabel": "Hide 4 rows: approval, entry, pay and career paths",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "Core output",
+        "roleA": "A case management record with an accountable follow-up, referrals or service coordination across providers. Depending on the license and employer, the underlying job can include clinical services. Compare an outpatient caseload with a hospital transition desk or a community program.",
+        "roleB": "Assigned support and a dated observation record, with a shift handoff that helps the next team know what was recorded and what still needs review. In an inpatient or residential setting, the team may change while the program stays open.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and records",
+        "roleA": "An electronic health record, referral log, service directory and internal case review record. Trace the difference between an assigned task, an acknowledgment from another organization and permission to update the official case record. A referral and a decision by the receiving program have different sources.",
+        "roleB": "An electronic health record entry, observation record, shift assignment sheet and a dated receipt or handoff. A technician may record under role-based access. Check which observations are yours to enter and whether the designated nurse or supervisor reviews that record.",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "Working conditions and difficult trade-offs",
+        "roleA": "Continued work across appointments and providers can mean pending replies, documentation deadlines and complex conversations with families or professionals. Outpatient schedules may be better defined than some inpatient assignments, but a scheduled appointment does not eliminate the paperwork or coordination that follows it.",
+        "roleB": "A staffed unit may operate through evenings, nights and weekends. The work can combine standing and direct contact with people in distress, alongside documentation and team communication. A particular employer may rotate hours. Compare actual coverage, breaks, coaching and assigned duties before choosing a shift.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employer settings",
+        "roleA": "Hospitals, outpatient services and community agencies offer different case responsibilities. Mayo’s Rochester outpatient clinical posting illustrates one multidisciplinary team and one specific license expectation. It is an example of a clinical position and does not define every social work job.",
+        "roleB": "Psychiatric hospitals, residential programs and hospital units employ technicians. Another Mayo Rochester posting illustrates an RN-directed hospital assignment with nonexempt pay. A California state hospital listing instead asks for a current psychiatric technician license. These are different jurisdictions and hiring arrangements.",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "Responsibility and authority",
+        "roleA": "The employer can assign case coordination and documentation. The responsible licensed professional owns decisions within their own authority. A receiving organization can decide access or enrollment even when the referral was submitted by a social worker.",
+        "roleB": "A technician records and reports within the assigned scope under the designated direction. A nurse or other authorized professional retains decisions that are outside that scope. A completed shift entry is evidence of a record, and a clinical or administrative reviewer still verifies the next action.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Education, training and first work",
+        "roleA": "BLS lists a master’s degree and internship or residency as the typical entry profile for this detailed occupation. Programs and employers vary. For a clinical pathway, count the qualifying education, any required state registration, supervised practice, exams and the period before an independent license is issued.",
+        "roleB": "BLS lists a postsecondary nondegree award, less than five years of related experience and short-term on-the-job training as the typical profile. One Minnesota employer takes a high school diploma or equivalent along with named conditions. California’s license route has its own training and examination requirements.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay",
+        "dimension": "What changes the actual paycheck",
+        "roleA": "A salaried clinical offer can distinguish scheduled hours, credential grade, caseload and protected documentation time. A public employer may classify supervised and independently licensed posts differently. Compare the job’s authority and access to supervision along with its posted range.",
+        "roleB": "Nonexempt hourly offers can combine paid hours, qualifying premiums and variable shifts. A licensed state hospital classification may use a different compensation structure from a private hospital’s hourly technician role. Check the guarantee and which shifts actually earn a premium.",
+        "defaultVisible": false
+      },
+      {
+        "id": "path",
+        "dimension": "What the work can lead toward",
+        "roleA": "A supervised role can build experience if the relevant board and employer recognize the work. Clinical practice, specialist case management and supervision each have distinct requirements. Ask how appointments, documentation and supervision would fit together during a normal working week.",
+        "roleB": "Technician work may offer experience in inpatient team documentation and reporting. Progression can mean a more experienced unit role or separate education for nursing or a clinical profession. The completed shifts and logs do not transfer professional authority to a different license.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One transition file contains two records that need review",
+    "summary": "In a simulated administrative review, an office coordinator sees a community referral acknowledgment and a separate shift record. A colleague wants to mark the whole transition complete.",
+    "triggerLabel": "What is visible on paper: ",
+    "triggerBody": "The referral file contains a dated acknowledgment of receipt. The unit file includes a dated entry from a prior shift. There is no enrollment confirmation from the receiving service and no confirmation that the authorized team completed its follow-up.",
+    "triggerCaveat": "Use the simulated administrative records only. Refer real concerns to the designated supervisor or duty lead; these notes describe no person’s condition or care.",
+    "rows": [
+      {
+        "stage": "Referral receipt recorded",
+        "roleLabel": "Social work team",
+        "tone": "roleA",
+        "verifiedFacts": "The receiving service’s dated response belongs to the current referral.",
+        "openGaps": "Receipt does not establish enrollment. Keep any next contact separate from a decision made by the receiving program.",
+        "actionAndApproval": "The social work lead decides the wording of the status note and assigned staff record it after approval."
+      },
+      {
+        "stage": "Shift note available",
+        "roleLabel": "Psychiatric unit team",
+        "tone": "roleB",
+        "verifiedFacts": "The dated note belongs to the specified unit and shift.",
+        "openGaps": "The note establishes a report. The authorized reviewer still needs separate evidence of follow-up.",
+        "actionAndApproval": "The charge nurse approves the limited administrative note. Assigned records staff save it and document any unresolved item for the next authorized reviewer."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What a colleague can verify",
+    "recoveryAcceptanceCriteria": "A colleague can trace each note to one current record, distinguish documented receipt from confirmed action and identify the role responsible for reviewing the remaining issue. Both service and follow-up outcomes stay open until evidence arrives.",
+    "defenseLayerNote": "The file helps the appropriate person respond. It cannot enroll anyone or determine the result of care."
+  },
+  "payAndCerts": {
+    "title": "U.S. employee wages and credential timelines",
+    "summary": "Use the wage distributions to understand the market, then put a particular offer on a calendar that includes education, paid hours and supervision.",
+    "salaryHeading": "May 2025 national OEWS wage distributions",
+    "salaryBody": "The reported wage ranges overlap even though the social worker estimates are higher at every matched percentile. A psychiatric technician at the 90th percentile is reported at $29.21 an hour, above the social worker median of $28.98. For the 10th, 25th, 50th, 75th and 90th percentiles, mental health and substance abuse social workers show $19.11, $22.63, $28.98, $38.33 and $50.08 hourly and $39,740, $47,070, $60,280, $79,730 and $104,170 annually. Psychiatric technicians show $16.87, $18.48, $21.70, $24.12 and $29.21 hourly and $35,090, $38,430, $45,130, $50,160 and $60,750 annually. These are the May 2025 detailed U.S. employee series for the two occupations. The published median difference is $7.28 hourly or $15,150 annually. OEWS uses gross straight-time wages and excludes self-employment, overtime, shift premiums and employer benefit costs.\n\nThe Rochester employer examples use different pay units. The outpatient clinical social worker posting lists $75,920–$113,921.60 annually and a weekday schedule. The technician posting lists $20–$24.75 hourly and 60–72 hours per pay period with possible nights and variable weekends. They are one employer’s two jobs, neither a national starting wage nor an interchangeable guarantee. Compare when you can start earning, whether supervision and documentation time are paid, and how a shift premium or credentialed grade is defined. Use the actual net tuition after grants and fees, treating borrowing as financing rather than income.\n\nFor two simulated offers in one market, a social work post under the supervision required for that role pays the equivalent of $32 an hour for 1,740 paid straight-time hours. That gives $55,680, or $54,180 after $1,500 in work costs. A $24 technician assignment with 1,900 paid hours yields $45,600, or $44,500 after $1,100 in work costs. The assumed cash difference is $9,680 before tax and benefits. If the first path has two initial years without work income and $17,000 in net study costs, its five-year cash total with three working years is $145,540. If the second has one initial year without work income and $4,000 in net study costs, four working years yield $174,000 after that cost. These are invented timelines. Substitute program dates and the employer’s paid start, including any legitimately paid work during supervised practice, before comparing offers.",
+    "certs": [
+      {
+        "name": "Clinical social work license",
+        "officialScope": "State boards license clinical social workers. California’s published in-state pathway includes Associate Clinical Social Worker registration, subject to its 90-day exception, 3,000 hours across at least 104 weeks of supervised experience, law and ethics requirements and the clinical exam. Texas specifies at least 3,000 hours over at least 24 months on its own LCSW route.",
+        "workplaceBoundary": "An MSW, an associate registration and an independent clinical license answer different questions. The actual work still depends on the employer assignment and state rules.",
+        "verificationTips": "Check the board’s current education, supervision and licensing conditions where you plan to work. Confirm whether the target job allows a supervised route.",
+        "officialLinks": [
+          {
+            "label": "California Board of Behavioral Sciences",
+            "href": "https://bbs.ca.gov/applicants/lcsw.html"
+          },
+          {
+            "label": "Texas clinical social worker pathway",
+            "href": "https://bhec.texas.gov/texas-state-board-of-social-worker-examiners/applying-for-a-social-work-license/how-to-become-an-lcsw/"
+          },
+          {
+            "label": "Minnesota examination licensure statute",
+            "href": "https://www.revisor.mn.gov/statutes/cite/148e.055"
+          }
+        ]
+      },
+      {
+        "name": "Psychiatric technician license where required",
+        "officialScope": "California offers a psychiatric technician license. The Board’s approved school pathway is one route to eligibility for the California examination. Its general requirements include age 18 and completion of twelfth grade or equivalent. The Board describes a minimum program length of 1,530 hours and directed practice.",
+        "workplaceBoundary": "California’s credential and direction rules do not establish a universal license for every technician in the country. A unit employer also defines assignment and training.",
+        "verificationTips": "Check the state’s current board and the employer’s job description. Confirm the exact education or experience route and what is required before the first shift.",
+        "officialLinks": [
+          {
+            "label": "California psychiatric technician requirements",
+            "href": "https://bvnpt.ca.gov/applicants/summary_pt.html"
+          },
+          {
+            "label": "California Board role and program description",
+            "href": "https://www.bvnpt.ca.gov/licensees/psychiatric_technician.html"
+          },
+          {
+            "label": "National technician overview",
+            "href": "https://www.bls.gov/ooh/healthcare/psychiatric-technicians-and-aides.htm"
+          }
+        ]
+      },
+      {
+        "name": "Employer eligibility and unit orientation",
+        "officialScope": "The Rochester technician example asks for high school or equivalent and age 21, and indicates that specified Basic Life Support certification can be obtained through orientation if a candidate does not already hold it. Minnesota’s dual-training model outlines competencies for an inpatient technician role.",
+        "workplaceBoundary": "An employer’s training, Basic Life Support requirement or selection decision does not award a state license. Conversely, a state license does not by itself assign a worker to a particular unit or supervisor.",
+        "verificationTips": "Check the written minimum qualifications, guaranteed training hours and role of the supervisor in the actual job.",
+        "officialLinks": [
+          {
+            "label": "Rochester psychiatric technician posting",
+            "href": "https://jobs.mayoclinic.org/job/rochester/psychiatric-technician-psychiatric-emergency-empath-unit/33647/101951620976"
+          },
+          {
+            "label": "Minnesota Dual-Training Pipeline",
+            "href": "https://www.dli.mn.gov/sites/default/files/pdf/Health_psychiatric_tech_InPatient_sum.pdf#page=1"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare your preparation and your preferred schedule",
+    "summary": "Check what you want to learn and what you can sustain. Record the two judgments separately.",
+    "skillsHeading": "Skills to show",
+    "skillsOptions": [
+      {
+        "id": "case",
+        "track": "roleA",
+        "label": "Track multiple pending referrals",
+        "summary": "Show that you can identify which service received a record and which still owes a reply.",
+        "interviewQuestions": [
+          "Would I see the record from the initial referral through the next contact?"
+        ]
+      },
+      {
+        "id": "coordination",
+        "track": "roleA",
+        "label": "Describe a bounded case handoff",
+        "summary": "Name the next owner, a documented result and a question still open without writing about a real person.",
+        "interviewQuestions": [
+          "Which parts of case management would a supervisor help me learn in the first months?"
+        ]
+      },
+      {
+        "id": "observation",
+        "track": "roleB",
+        "label": "Document a factual observation",
+        "summary": "Use a scenario from training to distinguish something documented on the shift from a conclusion someone else owns.",
+        "interviewQuestions": [
+          "How does the supervisor review what a new technician records?"
+        ]
+      },
+      {
+        "id": "shift",
+        "track": "roleB",
+        "label": "Explain how the next shift receives a note",
+        "summary": "Show that you can distinguish a sent note from an acknowledged administrative handoff.",
+        "interviewQuestions": [
+          "Where do unresolved observations and record discrepancies go at a shift change?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "supervision",
+        "track": "roleA",
+        "label": "Combine paid work and supervised practice",
+        "summary": "A job may pay wages yet not provide the particular approved hours you need for a license.",
+        "interviewQuestions": [
+          "Who can supervise, what time is protected and how is experience verified?"
+        ]
+      },
+      {
+        "id": "caseload",
+        "track": "roleA",
+        "label": "Carry open tasks across appointments",
+        "summary": "A series of unresolved referrals can require communication outside direct appointment time.",
+        "interviewQuestions": [
+          "How much paid time is set aside for coordination and documentation?"
+        ]
+      },
+      {
+        "id": "days",
+        "track": "roleB",
+        "label": "Consider nights, weekends and variable schedules",
+        "summary": "An inpatient team may work rotating times. Decide how much shift variation you can accommodate.",
+        "interviewQuestions": [
+          "Can you show me a representative written schedule including weekends and shift premiums?"
+        ]
+      },
+      {
+        "id": "team",
+        "track": "roleB",
+        "label": "Work in close proximity to the unit team",
+        "summary": "Assigned observation and support can involve sustained contact and high interpersonal demands.",
+        "interviewQuestions": [
+          "How are responsibilities shared on the unit and where is directed supervision available?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which records will I be expected to own?",
+      "Who reviews my work and what preparation is paid?"
+    ],
+    "crossTrackNote": "Use the skills prompts to prepare examples and the conditions prompts to compare actual written offers.",
+    "offlinePrintHint": "Write down one job-specific task that you want to learn and one schedule condition you need confirmed."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper trial: referral desk or unit handoff?",
+    "summary": "Choose one track. Spend five minutes writing a brief administrative status note. All entries are simulated. Use the facts below, without opening a real health record.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Optional public documentation references: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "NASW case management documentation",
+        "href": "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/NASW-Standards-for-Social-Work-Case-Management",
+        "note": "Standard 10 describes accountable case records."
+      },
+      {
+        "label": "AHRQ handoff and acknowledgment",
+        "href": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html",
+        "note": "See the difference between sending a record and knowing it was received."
+      }
+    ],
+    "factSummaryHeading": "Tuesday 15:40 local time, simulated records office: ",
+    "factSummary": "A. Referral log RF8, revision 4. An entry qualifies if it is marked for community intake and carries a dated receipt. C31 and C34 meet both. C32 lists community intake without a receipt date. C33 has a dated receipt for a transport request. Social work lead Inez approves the note. Assigned referral clerk Ren records approved notes. Service enrollment is unknown.\n\nB. Unit handoff register UH5, revision 2. Count unit West entries with a dated receiving acknowledgment. H61, H63 and H65 meet both. H62 is for West but contains only the sending timestamp. H64 has a dated acknowledgment for East. Charge nurse Ada approves the note. Assigned unit clerk Wes records approved notes. Whether the underlying follow-up took place is unknown.",
+    "taskA": {
+      "title": "A. Write a referral status note",
+      "instruction": "Give the snapshot, count and exclusions. Request note approval and name the recorder and unresolved outcome."
+    },
+    "taskB": {
+      "title": "B. Write a unit handoff note",
+      "instruction": "Give the snapshot, count and exclusions. Request note approval and name the recorder and unresolved outcome."
+    },
+    "rubricTitle": "Check your paper note before opening the model",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Pass by meeting both shared checks and the two for your chosen track.",
+    "rubricItems": [
+      "Common: Include time, index, revision, qualifying count, unit and the full denominator.",
+      "Common: Identify the separate approver and recorder and retain the stated unknown.",
+      "A: Include qualifying IDs and explain the different exclusion for each remaining row.",
+      "A: Request approval of the referral status note only and keep enrollment unresolved.",
+      "B: Include qualifying IDs and explain the different exclusion for each remaining row.",
+      "B: Request approval of the unit status note only and keep follow-up unresolved."
+    ],
+    "sampleAnswerALabel": "Sample referral note: ",
+    "sampleAnswerA": "At 15:40 local time Tuesday, RF8 revision 4 has two of four listed entries supported by a dated community intake receipt. C31 and C34 qualify. C32 has no receipt date, and C33 records a transport request. I would ask Inez, the social work lead, to approve just this status note, then send it to assigned referral clerk Ren to record after approval. Whether the service enrolled anyone remains unresolved.",
+    "sampleAnswerBLabel": "Sample shift note: ",
+    "sampleAnswerB": "At 15:40 local time Tuesday, UH5 revision 2 has three qualifying entries for unit West out of five listed: H61, H63 and H65. H62 documents sending without acknowledgment, and H64 is for East. I would request only charge nurse Ada’s approval of this administrative note; Wes, the assigned unit clerk, records it once approved. The receipt count says nothing about whether follow-up occurred. That outcome remains unknown."
+  },
+  "tools": {
+    "title": "Choose a next step for your actual decision",
+    "summary": "Use one tool at the stage you are in.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "Explore",
+        "tone": "roleA",
+        "title": "Compare the kinds of work that interest you",
+        "description": "Reflect on helping, investigative and record-oriented tasks.",
+        "purposeHint": "Start here if you are still forming a shortlist.",
+        "ctaLabel": "Open the Holland test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "work-style",
+        "badge": "Schedule",
+        "meta": "Compare",
+        "tone": "roleB",
+        "title": "Compare casework and shift routines",
+        "description": "Think about schedules, teamwork and the amount of ongoing coordination you want.",
+        "purposeHint": "Use when the roles are interesting but the working week matters.",
+        "ctaLabel": "Open the work-style test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Shortlist",
+        "meta": "Two roles",
+        "tone": "neutral",
+        "title": "Put a third occupation next to one of these",
+        "description": "Compare a related posting or training path with better-defined alternatives.",
+        "purposeHint": "Use when a nearby career appears in a job search.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview",
+        "meta": "Record",
+        "tone": "accent",
+        "title": "Save questions about hours and supervision",
+        "description": "Record named credentials, case responsibility and the preferred schedule.",
+        "purposeHint": "Use before speaking to a program or employer.",
+        "ctaLabel": "Open the career worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read each occupational profile",
+    "profileLinks": [
+      {
+        "label": "Mental Health and Substance Abuse Social Workers",
+        "href": "/en/career/jobs/mental-health-and-substance-abuse-social-workers"
+      },
+      {
+        "label": "Psychiatric Technicians",
+        "href": "/en/career/jobs/psychiatric-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "Do social workers and psychiatric technicians do the same work on a unit?",
+      "answer": "They can work on the same team with different responsibilities. A social worker’s assignment may include case management and coordinating services beyond the unit. A technician’s assignment can include observations and support during the shift under the role’s specified direction. Ask what you would own and which decisions are handled by a licensed supervisor or another authorized member of the team."
+    },
+    {
+      "id": "entry",
+      "question": "Which career has a shorter route to paid work?",
+      "answer": "A technician role can have a shorter education route than the clinical social work pathway, though a state-required license or a particular employer can add steps. For social work, separate the program and any required registration from supervised paid work and independent licensure. Compare payment during training, supervised roles and the date that the actual employer lets you start."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare a salaried social work offer and an hourly technician offer?",
+      "answer": "Compare base pay, written hours and any eligible shift premium. For a grade increase, check whether an employer counts independent licensure, documented supervisory responsibility or a technician shift lead assignment in its pay scale. A job that only transfers forms may give little referral or unit documentation experience. On the same commute, six premium hours a week at an extra $2 across 40 weeks add $480 before tax. Match the premium rules, documentation time and costs across the two written offers."
+    },
+    {
+      "id": "authority",
+      "question": "Does a note in the electronic health record show that follow-up is complete?",
+      "answer": "A note shows what the author recorded within their scope. A separate confirmation may be needed to establish that someone received the information or completed a later action. The employer’s records and authorized reviewers determine each status. A job interview can ask who reviews a discrepancy and where the next step is documented."
+    },
+    {
+      "id": "conditions",
+      "question": "Is outpatient work always easier to fit around school or family?",
+      "answer": "A weekday outpatient post may be easier to schedule than a unit that needs night or weekend staffing. Compare the actual role and start times, not the clinic label alone. Include time for documentation, scheduled supervision and any rotation or evening coverage. If you need predictable pay, ask what hours remain guaranteed when appointments or shifts move."
+    },
+    {
+      "id": "automation",
+      "question": "What can documentation tools automate in 2026?",
+      "answer": "Implementations using HL7 FHIR Provenance can record who or what created, revised or signed a version of an electronic record. Staff can use that metadata to identify the recorded source and track edits. It cannot establish that an observation is correct or that a referral was acted on. Authorized staff still verify the underlying evidence and determine how to respond."
+    },
+    {
+      "id": "progression",
+      "question": "Does psychiatric technician work count toward clinical social work licensure?",
+      "answer": "It can provide experience of team communication and unit documentation. A licensing board decides which work is eligible for a clinical social work route. Check education, approved supervision, duties and the date when eligible experience can start before assuming technician shifts will count. Employer experience and licensing credit are separate entries in a career plan."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "U.S. occupational scope and named hiring examples",
+      "links": [
+        {
+          "label": "O*NET mental health and substance abuse social workers",
+          "href": "https://www.onetonline.org/link/summary/21-1023.00"
+        },
+        {
+          "label": "O*NET psychiatric technicians",
+          "href": "https://www.onetonline.org/link/summary/29-2053.00"
+        },
+        {
+          "label": "BLS social workers",
+          "href": "https://www.bls.gov/ooh/community-and-social-service/social-workers.htm"
+        },
+        {
+          "label": "BLS psychiatric technicians and aides",
+          "href": "https://www.bls.gov/ooh/healthcare/psychiatric-technicians-and-aides.htm"
+        },
+        {
+          "label": "Rochester outpatient clinical role",
+          "href": "https://jobs.mayoclinic.org/job/rochester/clinical-social-worker-licsw-integrated-behavioral-health-adult-population/33647/101585100192"
+        },
+        {
+          "label": "Rochester psychiatric technician role",
+          "href": "https://jobs.mayoclinic.org/job/rochester/psychiatric-technician-psychiatric-emergency-empath-unit/33647/101951620976"
+        },
+        {
+          "label": "California state hospital job sample",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=515333"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "National May 2025 national wages and typical preparation",
+      "links": [
+        {
+          "label": "Detailed social worker wage estimates",
+          "href": "https://www.onetonline.org/link/localwages/21-1023.00"
+        },
+        {
+          "label": "Detailed psychiatric technician wage estimates",
+          "href": "https://www.onetonline.org/link/localwages/29-2053.00"
+        },
+        {
+          "label": "OEWS technical coverage",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS education and training by occupation",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "State licensure and training",
+      "links": [
+        {
+          "label": "California LCSW pathway",
+          "href": "https://bbs.ca.gov/applicants/lcsw.html"
+        },
+        {
+          "label": "California psychiatric technician licensure",
+          "href": "https://bvnpt.ca.gov/applicants/summary_pt.html"
+        },
+        {
+          "label": "California directed practice and training",
+          "href": "https://www.bvnpt.ca.gov/licensees/psychiatric_technician.html"
+        },
+        {
+          "label": "Minnesota social work examination statute",
+          "href": "https://www.revisor.mn.gov/statutes/cite/148e.055"
+        },
+        {
+          "label": "Minnesota Board practice authority",
+          "href": "https://mn.gov/boards/social-work/lawsandregulations/boardauthority.jsp"
+        },
+        {
+          "label": "Texas LCSW pathway",
+          "href": "https://bhec.texas.gov/texas-state-board-of-social-worker-examiners/applying-for-a-social-work-license/how-to-become-an-lcsw/"
+        },
+        {
+          "label": "Minnesota inpatient training model",
+          "href": "https://www.dli.mn.gov/sites/default/files/pdf/Health_psychiatric_tech_InPatient_sum.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Documentation and handoff originals",
+      "links": [
+        {
+          "label": "NASW case management documentation",
+          "href": "https://www.socialworkers.org/Practice/NASW-Practice-Standards-Guidelines/NASW-Standards-for-Social-Work-Case-Management"
+        },
+        {
+          "label": "AHRQ handoff and receiving roles",
+          "href": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html"
+        },
+        {
+          "label": "HL7 record provenance",
+          "href": "https://hl7.org/fhir/R4/provenance.html"
+        }
+      ]
+    }
+  ]
+}

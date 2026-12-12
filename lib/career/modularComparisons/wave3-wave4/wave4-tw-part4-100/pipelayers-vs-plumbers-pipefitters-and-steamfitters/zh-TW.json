@@ -1,0 +1,627 @@
+{
+  "pairId": "pipelayers-vs-plumbers-pipefitters-and-steamfitters",
+  "locale": "zh-TW",
+  "title": "管道鋪設工 vs 管道工、配管工與蒸汽管安裝工：選做地下外線，還是設備配管？",
+  "shortTitle": "管道鋪設工 vs 管道工、配管工與蒸汽管安裝工",
+  "description": "比較臺灣管道鋪設與建築、廠務配管的交付、工地條件、薪資與證照。用交接井紙上練習辨認外線資料和設備試驗的差別。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "新廠外的人孔已蓋上，廠內設備卻還不能接管。管道鋪設工要說清地下那段管實際鋪在哪裡，配管工要說清廠內哪組閥件和接點已裝好、哪份試驗還欠查。想跟著管線路徑跑現場、核高程，優先看鋪設。想沿設備圖核對閥件、管架和維修交接，優先看配管。建築接管的工作會交疊，辨認職缺時要看它負責哪一段和哪一份交付。",
+    "roleA": {
+      "badgeTitle": "管道鋪設工",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "可比對的工作內容：污水管線埋設、公用管線施工",
+      "keywords": "人孔、管段、管底高程、回填前查驗、竣工圖"
+    },
+    "roleB": {
+      "badgeTitle": "管道工、配管工與蒸汽管安裝工",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "可比對的工作內容：建築給排水、工業用管配管、蒸汽管安裝",
+      "keywords": "閥件、管架、設備接點、施工圖說、壓力試驗"
+    },
+    "interviewBoundaryTitle": "用第一件交付分辨職缺",
+    "interviewBoundaryQuestions": [
+      "新人做哪一段外線？除了協助搬運，能跟誰把人孔、管段和實測資料對回竣工圖？",
+      "入職先做建築給排水還是工業設備配管？看哪一版圖，誰帶你核對試驗紀錄？"
+    ],
+    "riasecBoundaryNote": "兩職在本站皆為實作、事務與研究型的前三碼。要辨認興趣，可以看你想花時間核對路線與高程，還是比對設備介面與試驗紀錄。何倫碼反映活動興趣，不能判定施工能力、用人資格或職安授權。"
+  },
+  "topology": {
+    "title": "從路面下的管段到機房接點",
+    "summary": "以外線接到廠區交接點為例，地下班組交出實埋位置，配管班組交出設備端接口。共用接點可以各有工作單，兩張單都要對得回同一個位置、同一版變更圖及各自的查驗結果。",
+    "ariaLabel": "左側依序核圖找位置、留下管段紀錄、確認外線交接。右側依序讀設備接口、整理料件、彙整試驗。中間先交位置與版本，再回傳接口差異。",
+    "leftZoneTitle": "外線鋪設",
+    "leftSteps": [
+      {
+        "title": "圖面對位置",
+        "detail": "人孔與實測點"
+      },
+      {
+        "title": "追每一段",
+        "detail": "管底高程與方向"
+      },
+      {
+        "title": "交竣工資料",
+        "detail": "管段及照片索引"
+      }
+    ],
+    "rightZoneTitle": "設備配管",
+    "rightSteps": [
+      {
+        "title": "讀介面",
+        "detail": "設備、管線和圖版"
+      },
+      {
+        "title": "核對裝配",
+        "detail": "管架與閥件清單"
+      },
+      {
+        "title": "送審紀錄",
+        "detail": "試驗證據及缺件"
+      }
+    ],
+    "centerZoneTitle": "共用交接點",
+    "upperBridge": {
+      "title": "從地下交到廠區",
+      "line1": "實埋接點",
+      "line2": "對應竣工資料"
+    },
+    "lowerBridge": {
+      "title": "從設備回報外線",
+      "line1": "接點差異",
+      "line2": "待核修改版次"
+    }
+  },
+  "matrix": {
+    "title": "地下外線與設備配管的八個工作差異",
+    "summary": "土建端怕找不到地下已埋的一段，設備端怕把未驗的接點算成可用。先看交付物與工作環境，再展開三行核對進階能力、交接與可遷移成果。",
+    "roleAColumn": "管道鋪設",
+    "roleBColumn": "建築與工業配管",
+    "expandButtonLabel": "展開 3 行對照",
+    "collapseButtonLabel": "收合細項",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "交付物",
+        "defaultVisible": true,
+        "roleA": "依人孔與管段編號回查實埋路徑、管底高程及接合位置，班組資料可供整理竣工圖。覆蓋後不容易重新看到接點，缺少可追溯紀錄會把查核成本留給後續維修。",
+        "roleB": "按設備編號與圖版交管件、閥件、支撐及接點裝配紀錄，另附對應管線的試驗證據。維修案還要註明改了哪些零件及何處超出原工單。"
+      },
+      {
+        "id": "market",
+        "dimension": "雇主與工程類型",
+        "defaultVisible": true,
+        "roleA": "土木、公用管線或下水道承攬端的工作連著道路、人孔與既設管網。污水重力管與有壓給水外線可出現在不同職缺，工程排程受交維和交接區域影響。",
+        "roleB": "建築機電承攬端有給排水與消防水配管，廠務承攬端可做工業用水、蒸汽或其他公用系統。新設案看安裝節點，維修案看可進場及可停用時段。"
+      },
+      {
+        "id": "materials",
+        "dimension": "一線工具與材料",
+        "defaultVisible": true,
+        "roleA": "辨認水準儀、測量紀錄、管溝、人孔和管材標示。先分清哪欄是管底高程、哪欄是框蓋或地面標高；管段編號也要能連回上下游人孔。",
+        "roleB": "以施工圖說、管路平面圖與立體圖、料件清單、管架及閥件為工作物。壓力計是試驗的量測工具之一，寫結果前須區分試驗對象、讀值與正式簽認。"
+      },
+      {
+        "id": "friction",
+        "dimension": "真實工作環境與勸退代價",
+        "defaultVisible": true,
+        "roleA": "可能要在道路工區移動、站走、搬運，還得配合交通維持與不同工作面的進度。想找固定室內地點、無法適應戶外天候或移動工區，先查是否有相符條件。",
+        "roleB": "機房、吊頂與廠區的安裝作業可能有蹲跪、仰作與狹窄動線。既有設備的維修時間要跟使用端協調，晚間和停機窗口是否落到這個班組，要看職缺與輪值表。"
+      },
+      {
+        "id": "review",
+        "dimension": "由誰核准與查驗",
+        "defaultVisible": true,
+        "roleA": "測量人員提供原始回讀，施工班回報現況。圖說與實地對不起來時，由工地管理端依契約送權責方決定；是否可覆蓋得看查驗點與該工序的核可。",
+        "roleB": "裝配人員能標註對不上或缺資料的位置。更改材質、改線、開始試驗和恢復設備使用，各看批准程序；留存試驗紀錄的人未必有權核准投用。"
+      },
+      {
+        "id": "entry",
+        "dimension": "學習路線與轉職分水嶺",
+        "defaultVisible": false,
+        "roleA": "可先練同一路段的識圖、工序回報與測點追溯，再找有量測與查驗學習機會的班組。把已能核對的具體紀錄寫入履歷，比只有參與工地的描述好驗證。",
+        "roleB": "建築用水和工業配管的技能評量範圍不同。轉到設備端時，熟悉的管材只是起點，還要讀介質、閥件配置、設備接口及支撐。證照是否加分看實際受聘角色。"
+      },
+      {
+        "id": "handoff",
+        "dimension": "最棘手的交接差異",
+        "defaultVisible": false,
+        "roleA": "同一路線的一座人孔如果下游資料缺失，外線要把位置、來源和待查標記留在同一份記錄。拿上游已核的數字替代，會讓後面的人無法辨認變更。",
+        "roleB": "同一個接點接得上，只能先證明裝配對位。若試驗的管線代碼、圖版或核認還沒對齊，交接要能清楚保留未完成狀態，供設備管理端安排後續。"
+      },
+      {
+        "id": "career",
+        "dimension": "看下一份可遷移的成果",
+        "defaultVisible": false,
+        "roleA": "從協作支援往能獨立整理一整段管線，工作會增加版本、測點與待查管段的追溯責任。想轉到工地管理，先了解該職所需的資格及契約責任。",
+        "roleB": "從按圖備料往承接一份裝配工作單，工作會增加料件回查、不同工班接口和試驗資料的整合。走設計、監造或承裝身分時，另核資格及聘任。"
+      }
+    ]
+  },
+  "incident": {
+    "title": "模擬交接｜外線已到機房，新管段可以接手了嗎？",
+    "summary": "新廠有一張外線接點圖及一張設備配管圖。雙方在同一處碰頭，各自要交出一份能讓下一班查回來源的資料。",
+    "triggerLabel": "交接上午出現版本差異：",
+    "triggerBody": "外線回報交接點已完成施工，設備端手上的接口表還是早一版。舊圖和新圖的接點代號不同，會議紀錄沒有對照表。先保留兩個代號和原始日期，發出差異單。",
+    "triggerCaveat": "本例是臺灣工程情境的紙面模擬。案例決策順序依題設，現場職權和查驗點依各案契約、作業文件與適用法規。",
+    "rows": [
+      {
+        "stage": "先還原外線接點",
+        "roleLabel": "管道鋪設班",
+        "tone": "roleA",
+        "verifiedFacts": "外線施工紀錄對得到日期、管段及人孔，連到設備端的對照關係尚未證實。",
+        "openGaps": "差異是圖版名稱變更、位置曾移動，還是兩份文件指不同位置？",
+        "actionAndApproval": "施工班先並列圖版、里程位置及查驗紀錄，由工地負責人彙整提報。按案例由監造確認應採用的變更版，受指派人員再更新竣工紀錄。"
+      },
+      {
+        "stage": "再核配管及接點狀態",
+        "roleLabel": "設備配管班",
+        "tone": "roleB",
+        "verifiedFacts": "現有裝配紀錄可以回到原工單，接口表仍未對到外線採用版。",
+        "openGaps": "待確認接頭的設備編號及介面規格，試驗文件也須對應到同一裝配範圍。",
+        "actionAndApproval": "配管班列出圖版差異及缺件，設備管理端確認接口，指派人員整理該範圍的試驗及查驗附件。使用狀態留給設備權責人依程序決定。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "怎樣才算交接完成？",
+    "recoveryAcceptanceCriteria": "兩邊圖表能對回同一接點、同一採用版、實埋及裝配的原始紀錄。差異已有具名回覆，外線查驗和設備端試驗各能查回核認狀態，仍未結案的事項有承接人。",
+    "defenseLayerNote": "先把查證資料和實體狀態分開。外線可能有覆蓋前文件，設備端可能有試驗或投用文件；完成一張交接表無法代替現場查驗。"
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資與三個證照用途",
+    "summary": "先辨認統計是職群還是行業欄，接著看工時、津貼與實際聘用身分。受僱、技術員配置及承裝公司資格的收支和責任各自核對。",
+    "salaryHeading": "管道鋪設和配管的薪水，可以直接相減嗎？",
+    "salaryBody": "勞動部全時受僱統計表 3 的「管道裝設人員（含檢修）」為較寬職群，114 年 7 月平均經常性薪資新臺幣 39,080 元，113 年全年平均薪資所得 51.8 萬元。營建表 8 有同職群的土木與機電管道安裝業欄，可在同期間、同單位比較行業背景。兩個窄職名沒有兩套數，也沒有同城同級差額。月薪欄和全年所得的月份、計入範圍不同，不能互相代算。\n\n外線受僱可按書面約定拆出固定薪資或日薪、實際出勤、移動工區與延時給付；設備配管則把本薪、停機配合、夜間或駐場等條件分開記。額外津貼查書面約定，適用的延時工資依法計算。獨立承攬另列材料耗損、工具、人力、外包、返工及收款時間，工程請款不等於可以帶回家的收入。\n\n折算兩種職缺時先統一城市、職級與一年工時假設。日薪乘實際有薪出勤日，不把未排到的工日算入。月薪先列書面保障月數與固定給付，變動獎金、加班及津貼另列。比較交通到不同工區的時間及成本，並核材料工具是否由雇主負擔。",
+    "certs": [
+      {
+        "name": "自來水管配管技術士",
+        "officialScope": "技能檢定範圍有送配水、用戶用水設備及相關排水裝配，丙、乙級按官方規範分列。",
+        "workplaceBoundary": "丙級以上可用於自來水管承裝商技工資格。道路其他管線、蒸汽管路和公司承裝資格須各別確認。",
+        "verificationTips": "看當年報檢資格、開辦級別與工種。如果受聘作專任技工，另向公司核登記身分和僱用責任。",
+        "officialLinks": [
+          {
+            "label": "勞發署技能檢定規範",
+            "href": "https://www.wdasec.gov.tw/News_Link.aspx?n=2D1D6B951B8541BC&sms=4C9F24535BA50B1F"
+          },
+          {
+            "label": "全國法規｜承裝商資格",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0110059"
+          }
+        ]
+      },
+      {
+        "name": "工業用管配管技術士",
+        "officialScope": "依丙、乙、甲級分別評量一般工業設備組裝、裝修及精密設備系統配管等知能。",
+        "workplaceBoundary": "可向雇主證明受評量的裝配或識圖能力；焊接、危險作業、廠區許可及恢復使用的核准各有權責。",
+        "verificationTips": "確認職缺需要哪種管路、讀哪類圖，以及技能檢定對該雇用職等的用途。",
+        "officialLinks": [
+          {
+            "label": "工業用管配管官方規範",
+            "href": "https://ws.wda.gov.tw/Download.ashx?n=5oqA6KGT5aOr5oqA6IO95qqi5a6a5bel5qWt55So566h6YWN566h6IG36aGe6KaP56%2BE5L%2Bu5q2j6KaP5a6aLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvOTc2Ny8xODU1NDQvMGU4ZmQ0Y2ItZjFiMi00YmY2LWIzYTUtN2I4ZjJiOTU5ODc0LnBkZg%3D%3D#page=1"
+          }
+        ]
+      },
+      {
+        "name": "自來水管承裝商的專任技術員與技工",
+        "officialScope": "業者級別及人員配置依承裝商管理辦法。專任技工可依承裝技工考驗合格或自來水管配管丙級以上取得資格。",
+        "workplaceBoundary": "專任技術員另有學經歷或檢定配合經歷的途徑。其中一途為自來水管配管乙級以上且具一年以上自來水工程經歷。個人證書與業者許可分開。",
+        "verificationTips": "對照業者登記和聘任文件。確認招募是施工成員、專任人員或其他身分，再核對是否承擔額外工作。",
+        "officialLinks": [
+          {
+            "label": "自來水管承裝商管理辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0110059"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "用聘用條件辨認你接的工作",
+    "interviewChecklistQuestions": [
+      {
+        "label": "跟哪班出勤",
+        "question": "給排水外線按哪個工區集合？往返不同地點的時間與必要費用誰負擔？"
+      },
+      {
+        "label": "日薪與工序",
+        "question": "雨天或道路尚不可施工時，正常出勤、停工與改派如何算？"
+      },
+      {
+        "label": "配管工作範圍",
+        "question": "設備班是按圖備管、做完整接點，還是也整合試驗資料？各由誰核驗？"
+      },
+      {
+        "label": "證照與職等",
+        "question": "證照列作技能加分、職等條件還是專任聘用？書面有哪些責任和固定給付？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週作品",
+    "title": "30 天做一組班前文件與交接作品",
+    "summary": "以國土署竣工圖說、桃園市公開下水道欄位、勞發署技能規範及用戶用水設備標準作為素材。網頁打不開時，外線用人孔、上下游管底、方向和管徑，設備端用圖版、介質、接口、閥件和試驗簽認欄起稿。純紙面，不上傳資料或操作設備。",
+    "tracks": [
+      {
+        "id": "buried-records",
+        "title": "讓一段外線可定位與交班",
+        "badge": "外線鋪設",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "畫管段連接圖。用公開竣工欄頭自製三座人孔和兩段管，將方向與人孔編號畫在每一段上，讓同伴可沿箭頭指出起、迄點。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交欄位說明表。從桃園市檢核欄頭挑管徑、人孔編號、上游及下游連結，逐欄標示單位、填寫來源及空白的處置。由同伴找一筆缺值。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交圖版比對表。用公開說明的竣工圖用途模擬兩版同一位置，加入一筆方向或管徑不同的記錄，標出圖版、差異來源及待覆核角色。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "做一份接手索引。裝入圖、欄位說明與差異頁，另列查驗責任。請另一人依索引找到一條管線的上下游人孔和其中一個待查問題。"
+          }
+        ]
+      },
+      {
+        "id": "equipment-file",
+        "title": "把設備接口追到料件與查驗",
+        "badge": "設備配管",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第一週",
+            "deliverable": "做圖面索引。用工業配管規範第一頁的管、件、閥和附件分類，畫一張模擬設備接點圖，標示不同線條的名稱、流體和圖版。"
+          },
+          {
+            "weekLabel": "第二週",
+            "deliverable": "交料件對照表。以同一設備圖列五個部件、接口識別碼及數量，放入一筆料件表和圖不符的記錄，由同伴指出要問誰。"
+          },
+          {
+            "weekLabel": "第三週",
+            "deliverable": "交試驗文件清單。分開寫適用文件、試驗範圍、原始記錄與核認欄。參照用水設備標準認識送核與施工試驗的區別，蒸汽案只列需查的程序，不共用數值。"
+          },
+          {
+            "weekLabel": "第四週",
+            "deliverable": "做設備維修交班卡。由圖面編號帶到裝配料件、未完成查驗與回報人，請人反查工單涉及的設備，並圈出尚不能確認的狀態。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "你想磨哪種技能，能接受哪種場域？",
+    "summary": "技能欄選你願意練的工作；條件欄另選你能安排的出勤及環境。勾選之後找一份該雇主實際用的文件或班表驗證。",
+    "skillsHeading": "技能｜能拿哪份交付說明自己",
+    "skillsOptions": [
+      {
+        "id": "grade",
+        "track": "roleA",
+        "label": "看懂管底高程與流向",
+        "summary": "沿同一管段對回上游和下游的人孔資料。",
+        "interviewQuestions": [
+          "新人可跟測量人員在哪一階段核對記錄？"
+        ]
+      },
+      {
+        "id": "buried",
+        "track": "roleA",
+        "label": "把埋設資料留給後面的人",
+        "summary": "交回能對位的管段照片、查驗單或待補記錄。",
+        "interviewQuestions": [
+          "有沒有公開或去識別的竣工表可看？現場拍攝由誰負責？"
+        ]
+      },
+      {
+        "id": "parts",
+        "track": "roleB",
+        "label": "比對閥件和設備接口",
+        "summary": "依圖版與料件表指出哪一項規格不一致。",
+        "interviewQuestions": [
+          "第一份工作單涉及哪一段管路與哪份料件表？"
+        ]
+      },
+      {
+        "id": "test-record",
+        "track": "roleB",
+        "label": "查回一份設備試驗紀錄",
+        "summary": "辨識是否對到同一管線、日期、試驗範圍及簽認。",
+        "interviewQuestions": [
+          "誰確認試驗結果，檢驗意見如何交回安裝班？"
+        ]
+      }
+    ],
+    "conditionsHeading": "條件｜哪種出勤方式能長期負擔",
+    "conditionsOptions": [
+      {
+        "id": "outdoor",
+        "track": "roleA",
+        "label": "能在戶外班組移動",
+        "summary": "把穿戴防護、交通維持與跨工區集合時間計入一天的負擔。",
+        "interviewQuestions": [
+          "一週可能去幾個工區？交通與裝備如何安排？"
+        ]
+      },
+      {
+        "id": "window",
+        "track": "roleB",
+        "label": "能配合設備停用窗口",
+        "summary": "先釐清既有廠區夜間檢修或例行安裝的出勤條件。",
+        "interviewQuestions": [
+          "試用期會安排夜間停機或叫修嗎？如何排班？"
+        ]
+      },
+      {
+        "id": "coord",
+        "track": "roleA",
+        "label": "願意跨班追查同一管段",
+        "summary": "外線班要等測量、監造或回填班的交接資料時，先記清未決的位置和原始單據。",
+        "interviewQuestions": [
+          "換工區或等查驗時，哪一班負責保管未結案的管段紀錄？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "第一季會讓我交一份完整的工作單，還是只支援其中一個工序？",
+      "如果圖面與現場不一致，新人把哪份資料交誰看？"
+    ],
+    "crossTrackNote": "有些建築接管班同時碰到室外用戶接管與室內裝配。確認工作從哪一處人孔到哪個設備接點，及兩邊是否由同一位領班負責。",
+    "offlinePrintHint": "各圈一項願意練的技能及一項必須安排的條件，投遞前各找一份可驗證的資料。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘紙上試做｜外線表和機房工單各缺什麼？",
+    "summary": "任選一軌，用紙筆寫一則可交班的缺件紀錄。兩份資料皆為模擬，離線卡已列出全部判定條件。只比單據，不進場測量、試壓或操作設備。",
+    "publicLinksHeading": "兩份公開文件參考：",
+    "publicLinks": [
+      {
+        "label": "國土署｜竣工圖說及管段紀錄",
+        "href": "https://www.nlma.gov.tw/uploads/files/fbfbde0e8d74dbced7e09d209ef22dae.pdf#page=25"
+      },
+      {
+        "label": "勞發署｜工業用管配管圖說",
+        "href": "https://ws.wda.gov.tw/Download.ashx?n=5oqA6KGT5aOr5oqA6IO95qqi5a6a5bel5qWt55So566h6YWN566h6IG36aGe6KaP56%2BE5L%2Bu5q2j6KaP5a6aLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvOTc2Ny8xODU1NDQvMGU4ZmQ0Y2ItZjFiMi00YmY2LWIzYTUtN2I4ZjJiOTU5ODc0LnBkZg%3D%3D#page=1"
+      }
+    ],
+    "factSummaryHeading": "紙面交接卡：",
+    "factSummary": "同一廠區，週二九時外線卡 G07 第二版。四欄為管段代號、上游管底高程、下游管底高程和人孔接點照片。除下游高程未附紀錄，其餘都有來源。工地主任核准查件，指派原測量班回查。\n\n同日十四時配管卡 E03 第三版。三欄為設備接點、閥件編號、壓力試驗簽認。前兩欄有來源，試驗簽認未附。配管領班批准回查並指派原配管班紀錄人。題卡未附坡向、試驗結果或正式使用核准。份數只代表有資料的欄位。",
+    "taskA": {
+      "title": "外線軌｜替下一班留下管段缺件",
+      "instruction": "註明這張卡的時間、代號與版次。算出有原件的欄位占各軌指定欄位多少。指出要查哪一欄、還不能確定的現場狀態、批准回查與受指派的人。"
+    },
+    "taskB": {
+      "title": "配管軌｜分開裝配與試驗證據",
+      "instruction": "註明自己的時間、卡號、版次，列有據欄位數和總欄數。指出缺的簽認、仍未知的設備狀態，留下批准回查人及執行者，讓接手者可照資料補件。"
+    },
+    "rubricTitle": "展開自評與雙軌樣答",
+    "rubricHeading": "每軌四個核對點",
+    "rubricPassRule": "任選一軌，兩個共用點加本軌兩點，四點齊全即通過。",
+    "rubricItems": [
+      "共用：寫清楚卡號、版次、交班時間、齊備的欄數與該軌要求總欄數。",
+      "共用：區分核准補件者和獲指派執行者；數字只代表文件齊備。",
+      "A軌：點出下游管底高程未附，坡向仍待核對。",
+      "A軌：留下待查記錄，不能用有三欄資料決定覆蓋。",
+      "B軌：點出壓力試驗簽認未附，試驗結果未知。",
+      "B軌：留下待審記錄，不能用裝配資料決定試驗合格或投用。"
+    ],
+    "sampleAnswerALabel": "外線軌樣答：",
+    "sampleAnswerA": "週二九時外線卡 G07 第二版，管段、上游管底高程和人孔照片皆有資料，四欄中三欄可回查。下游管底高程缺原件，坡向仍未知。我先把缺件留在原版記錄，工地主任已核准查件，並指派原測量班核對原始紀錄。這是紙面齊備度，不能當成覆蓋許可。",
+    "sampleAnswerBLabel": "配管軌樣答：",
+    "sampleAnswerB": "週二十四時配管卡 E03 第三版，設備接點和閥件號碼資料齊備，三欄中只有這兩欄可回查。壓力試驗簽認未附，試驗結果未知。交班註記待審，配管領班已批准回查，並指派原配管班的紀錄人比對原始試驗資料。此比率僅計文件，不能據此確認合格或決定投用。"
+  },
+  "tools": {
+    "title": "依你現在缺的是哪份判斷，選一個工具",
+    "summary": "方向未定、條件待核、想換一對比較或想記面試證據，各有合適的下一步。",
+    "cards": [
+      {
+        "id": "compare",
+        "badge": "已有兩個候選",
+        "meta": "雙職業對比",
+        "tone": "roleA",
+        "title": "換一對你正在看的職缺",
+        "description": "例如再比管道鋪設和工地設備維修，挑出最想親手交付的成果。",
+        "purposeHint": "你已鎖定兩個職業。",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "留下行動",
+        "meta": "探索工作表",
+        "tone": "neutral",
+        "title": "把兩份職缺的交付與出勤寫在一起",
+        "description": "記下工程範圍、派班方式、必需證照與仍欠的核查資料。",
+        "purposeHint": "你想把比較結果帶去面試。",
+        "ctaLabel": "打開我的工作表",
+        "href": "/zh-TW/career/interest-worksheet#my-worksheet"
+      },
+      {
+        "id": "holland",
+        "badge": "先整理興趣",
+        "meta": "何倫 60 題",
+        "tone": "accent",
+        "title": "用何倫 60 找活動興趣方向",
+        "description": "還沒定方向時，先看看動手、查驗和整理流程這些活動對自己的吸引力。",
+        "purposeHint": "你還在探索要花時間練什麼。",
+        "ctaLabel": "開始何倫職業興趣測試",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career94",
+        "badge": "工作方式",
+        "meta": "職業測試 94 題",
+        "tone": "roleB",
+        "title": "用職業測試 94 對照工作方式",
+        "description": "已有相近工作時，可整理你對移動工區、跨班協作和固定工時的需要。",
+        "purposeHint": "你喜歡任務，也想核對工作環境。",
+        "ctaLabel": "前往職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      }
+    ],
+    "profileLinksLabel": "看兩種職業的完整介紹",
+    "profileLinks": [
+      {
+        "label": "管道鋪設工",
+        "href": "/zh-TW/career/jobs/pipelayers"
+      },
+      {
+        "label": "管道工、配管工與蒸汽管安裝工",
+        "href": "/zh-TW/career/jobs/plumbers-pipefitters-and-steamfitters"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "same-site",
+      "question": "同一份徵才寫「管路施工」，怎麼辨認是哪一類？",
+      "answer": "先看第一件工作是定位和記錄埋設管段，還是把圖上的接口與設備、管件對好。前者偏鋪設，後者偏配管；大樓接管或大型廠區兩種都可能有。同一企業的不同工程地點也可能拆成不同班組。"
+    },
+    {
+      "id": "pay",
+      "question": "鋪設與配管的薪資、調薪和 Offer 怎麼看？",
+      "answer": "看收入的計價單位和工單的責任範圍。鋪設用固定薪或出勤日拆基礎給付，分列移動工區與逾時。配管用本薪加書面約定的停機、輪值等條件，工時依實際排班。定級可確認是否從單一管段擴到獨立交一段竣工資料，或從備料擴到可讀圖並整理整份設備裝配與送驗資料。避開長期只搬料或照料號領料而接觸不到整份交付的職缺。同城同級試算時另列：一年可計薪的日數或月數、額外出勤、專任責任、交通工具與未保障獎金。保守情況以書面可確認的收入作底，再比多出的時間和自付成本。"
+    },
+    {
+      "id": "switch",
+      "question": "從污水外線轉工業配管，哪些經驗帶得走？",
+      "answer": "識圖、確認接點和保留圖版可以帶走；再把學習時間放在設備識別、介質、閥件與支撐規格。申請接觸蒸汽等系統的職務前，確認雇主可提供何種現場訓練和指派範圍。可先拿一份紙上裝配與查驗索引，說明自己現在可以做到哪個交付。"
+    },
+    {
+      "id": "qualification",
+      "question": "有自來水管配管證，就能接蒸汽或自來水工程嗎？",
+      "answer": "看工程與聘任身分。自來水管配管丙級以上可對應承裝技工資格之一，承裝商本身仍依其級別和人員配置承辦。工業管路及蒸汽設備要核實際設備、工作範圍與廠方指派；個人的技能證書無法代替業者登記、施工程序或職安要求。"
+    },
+    {
+      "id": "tool",
+      "question": "2026 年自動化工具能替兩職核對哪些資料？",
+      "answer": "能輔助檢查人孔關聯、欄位格式和圖版索引。桃園市公開的下水道檢核頁明列格式檢核的範圍，實際位置仍須有人回查測量與竣工記錄。設備端可用表單規則找出試驗欄空白或代碼對不上；試驗是否適用、結果是否有效和誰能核准使用，仍要查原件和權責。"
+    },
+    {
+      "id": "record",
+      "question": "如果不想長期只做搬運或備料，入行時先爭取什麼？",
+      "answer": "鋪設先爭取能跟完整一段，從辨認人孔到看懂竣工記錄。配管先爭取跟一組可追溯的接點，從讀圖核料到整理送驗附件。先問這些成果由誰帶、是否在試用期能看到，以及下一級工作如何驗收。"
+    },
+    {
+      "id": "inspection",
+      "question": "有竣工圖或裝配照片，算已驗收嗎？",
+      "answer": "兩種文件各自描述位置、版次或裝配狀態。驗收仍須看該工程的查驗範圍、實測或試驗結果與簽認。公用埋設、建築用戶用水和廠務系統的文件並不共用同一套時機或允收條件。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "固定工種範圍",
+      "links": [
+        {
+          "label": "O*NET｜管道鋪設工",
+          "href": "https://www.onetonline.org/link/summary/47-2151.00",
+          "note": "核固定工種與工作活動。"
+        },
+        {
+          "label": "O*NET｜管道工、配管工與蒸汽管安裝工",
+          "href": "https://www.onetonline.org/link/summary/47-2152.00",
+          "note": "供固定工種對位，臺灣薪資及准入另核。"
+        }
+      ]
+    },
+    {
+      "id": "taiwan-works",
+      "title": "臺灣外線與設備端交付物",
+      "links": [
+        {
+          "label": "內政部國土署｜下水道工程專用技術規範",
+          "href": "https://www.nlma.gov.tw/ch/titlelist/areapi/5093",
+          "note": "看污水管線、污水用戶接管及閉路電視檢視。"
+        },
+        {
+          "label": "國土署下水道工程分署｜竣工圖說樣本",
+          "href": "https://www.nlma.gov.tw/uploads/files/fbfbde0e8d74dbced7e09d209ef22dae.pdf#page=25",
+          "note": "PDF 第 25 頁載實埋位置與圖說。"
+        },
+        {
+          "label": "桃園市下水道圖資檢核｜公開欄位介面",
+          "href": "https://sewergis.tycg.gov.tw/SewerLayerCheck/Index",
+          "note": "115 年度格式、欄頭及檢核限制。"
+        },
+        {
+          "label": "台水｜自來水管埋設施工說明書",
+          "href": "https://www.moea.gov.tw/Mns/main/content/wHandMenuFile.ashx?file_id=12240#page=26",
+          "note": "113 年元月版，管線試驗紀錄範例。"
+        }
+      ]
+    },
+    {
+      "id": "local-role-samples",
+      "title": "臺灣公開工作樣本",
+      "links": [
+        {
+          "label": "台灣就業通｜建案給排水與消防水配管",
+          "href": "https://job.taiwanjobs.gov.tw/internet/index/JobDetail.aspx?EMPLOYER_ID=2578641&HIRE_ID=13768337&R2=11",
+          "note": "了解工作內容、學習條件及案場調配。"
+        },
+        {
+          "label": "台灣就業通｜半導體或光電廠的廠務配管",
+          "href": "https://job.taiwanjobs.gov.tw/internet/index/JobDetail.aspx?EMPLOYER_ID=1000353&HIRE_ID=14806295&R2=11",
+          "note": "本例為塑材管及風管；職缺用於了解分工。"
+        }
+      ]
+    },
+    {
+      "id": "qualifications",
+      "title": "臺灣技能檢定與承裝邊界",
+      "links": [
+        {
+          "label": "勞發署｜臺灣技術士檢定規範",
+          "href": "https://www.wdasec.gov.tw/News_Link.aspx?n=2D1D6B951B8541BC&sms=4C9F24535BA50B1F",
+          "note": "在規範頁查自來水管配管及工業用管配管。"
+        },
+        {
+          "label": "勞發署｜工業用管配管職類規範",
+          "href": "https://ws.wda.gov.tw/Download.ashx?n=5oqA6KGT5aOr5oqA6IO95qqi5a6a5bel5qWt55So566h6YWN566h6IG36aGe6KaP56%2BE5L%2Bu5q2j6KaP5a6aLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvOTc2Ny8xODU1NDQvMGU4ZmQ0Y2ItZjFiMi00YmY2LWIzYTUtN2I4ZjJiOTU5ODc0LnBkZg%3D%3D#page=1",
+          "note": "114 年 12 月生效規範，PDF 第 1 頁丙級施工圖說，第 10、20 頁為乙、甲級。"
+        },
+        {
+          "label": "全國法規｜自來水管承裝商管理辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0110059",
+          "note": "業者級別、人員配置與資格條件。"
+        },
+        {
+          "label": "經濟部｜自來水用戶用水設備標準",
+          "href": "https://law.moea.gov.tw/LawContent.aspx?id=FL025862",
+          "note": "用水設備送核與承裝商試驗責任。"
+        }
+      ]
+    },
+    {
+      "id": "psdn",
+      "title": "臺灣同職群薪資資料",
+      "links": [
+        {
+          "label": "勞動部｜職類別薪資調查表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "全體工業及服務業，表中管道裝設人員含檢修。"
+        },
+        {
+          "label": "勞動部｜職類別薪資調查表 8",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435008.ods",
+          "note": "營建工程、土木和機電管道安裝業的同職群欄。"
+        },
+        {
+          "label": "主計總處｜管道裝設人員職類",
+          "href": "https://www.stat.gov.tw/public/Attachment/042516451271.pdf#page=5",
+          "note": "第六次職業標準分類，可參照細類 7126。"
+        },
+        {
+          "label": "勞動部｜延時工資",
+          "href": "https://www.mol.gov.tw/1607/28162/28166/28180/28198/28202/47031/post",
+          "note": "薪資比較時，依法給付的加班費要與津貼分開。"
+        }
+      ]
+    }
+  ]
+}

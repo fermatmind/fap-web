@@ -1,0 +1,615 @@
+{
+  "pairId": "stonemasons-vs-terrazzo-workers-and-finishers",
+  "locale": "zh-TW",
+  "title": "石匠 vs 水磨石工與整修工：交石構件，還是交分區磨石子地坪？",
+  "shortTitle": "石匠 vs 水磨石工與整修工",
+  "description": "比較臺灣石匠和水磨石工與整修工的工作交付、工地環境、證照與薪資，並附石構件和磨石子地坪的紙面試做。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "一處老建築的入口要修石階，室內另有需整修的磨石子地坪。石匠先對石階構件和現地位置，交砌整、修補與接縫的查驗資料。水磨石工與整修工在臺灣對應磨石子地坪等工位，按圖核色樣、分區隔條及表面狀況，交一段可查驗的完成面。想看石件怎麼對回原位置，可先看石匠；偏好處理一整片地坪的紋理及收邊，可看磨石子。若是古蹟，兩類工作都要先查該案的核准計畫、原材料及監造權責。安裝成品磨石子地磚時，另外看契約分派的鋪貼工序。",
+    "roleA": {
+      "badgeTitle": "石匠",
+      "riasecLabel": "何倫 RCA",
+      "aliases": "現地石工、石件砌整、石作修補",
+      "keywords": "砌石、原構件編號、放樣、接縫"
+    },
+    "roleB": {
+      "badgeTitle": "水磨石工與整修工",
+      "riasecLabel": "何倫 RCA",
+      "aliases": "磨石子工、水泥磨石子施作與地坪整修",
+      "keywords": "磨石子地坪、踢腳、色樣、隔條"
+    },
+    "interviewBoundaryTitle": "先問工位、圖說和交件責任",
+    "interviewBoundaryQuestions": [
+      "這個缺主要處理一件石階、牆體或舊石構件，還是磨石子地坪與踢腳？我離班要交哪張表？",
+      "有原構件損傷、色樣不符或圖面改版時，哪位審閱、回查、同意變更和驗收？",
+      "是新建、一般翻修或古蹟工程？哪類資格、保證工日和外勤計薪會寫進聘僱條件？"
+    ],
+    "riasecBoundaryNote": "何倫興趣碼僅提示工作活動偏好。任用資格及現地責任依實際工作、適用法規和契約。"
+  },
+  "topology": {
+    "title": "入口石階和室內地坪不同的工作文件",
+    "summary": "同一工區可以交兩份成品與查驗紀錄。看構件身分和接縫時要對石件及現地位置；磨石子則要對圖上分區、核准樣品和實際完成面。",
+    "ariaLabel": "石匠和水磨石工與整修工各三步的現地工作圖",
+    "leftZoneTitle": "石匠",
+    "rightZoneTitle": "水磨石工與整修工",
+    "centerZoneTitle": "圖版、材料與查驗",
+    "leftSteps": [
+      {
+        "title": "先識別石作標的",
+        "detail": "對圖核位置及編號，辨是新作石件、原構件修補，還是要查既有接縫及基準位置。"
+      },
+      {
+        "title": "完成責任工序",
+        "detail": "依該案分派砌整石構件，交位置及接縫自查；若是文資則把原件和補料身分分開記。"
+      },
+      {
+        "title": "交構件現況",
+        "detail": "備施工前後或已完成部位資料，交監造查驗。原件替換與設計不符的處置在主管機關權責內另核。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "查地坪或踢腳分區",
+        "detail": "核看到的圖版、色樣、範圍和須確認的隔條及與其他地坪的收邊。"
+      },
+      {
+        "title": "記成面和缺失",
+        "detail": "依當班分派留下表面完成範圍、色澤和待查缺失。與預製磨石子地磚的出貨件數、鋪貼紀錄分開。"
+      },
+      {
+        "title": "交面積和品管資料",
+        "detail": "依工單把完成面積、是否已自查及補做待審分開，交品管或監造按契約核對。"
+      }
+    ],
+    "upperBridge": {
+      "title": "先辨實際受派",
+      "line1": "石件須能對到原位置或構件圖。",
+      "line2": "磨石子面須能對到核准圖面與色樣分區。"
+    },
+    "lowerBridge": {
+      "title": "留材料與缺失的來源",
+      "line1": "構件原號和損傷狀況可追到現地。",
+      "line2": "地坪缺失及已完成面積分欄，讓接班者看得懂。"
+    }
+  },
+  "matrix": {
+    "title": "七個面向比較現地石工與水泥磨石子",
+    "summary": "先看交付、工具、工作條件以及實際案場。展開再看批准、任用及工作節奏。",
+    "roleAColumn": "石匠",
+    "roleBColumn": "水磨石工與整修工",
+    "expandButtonLabel": "展開 3 個比較維度",
+    "collapseButtonLabel": "收起 3 個比較維度",
+    "rows": [
+      {
+        "id": "end",
+        "dimension": "交什麼成品",
+        "roleA": "石匠交石階、牆面、門框石件等的定位、砌整與接縫記錄。歷史構件要辨原件身分、施工前後及是否留原處。即使已把尺寸與損傷列清楚，仍要由有權責者核查。",
+        "roleB": "地坪、踢腳或其他磨石子完成面需要色樣、分區、收邊和表面查驗資料。舊地坪整修另外留下原有裂紋或待查區域，完工面要能對回核定圖面，不把局部處置當整區完工。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "會接觸的工具",
+        "roleA": "可見構件圖、放樣資料、水平尺、垂線及丈量工具。檢查時先認出哪個石件與牆段相對應，若是文資案再回原構件照片與記錄。設備使用及材料搬動看當案和受派範圍。",
+        "roleB": "可見施工製造圖、色樣板、隔條、丈量工具與磨石設備。圖面決定做哪一區、如何對應色樣、隔條和其他材料交界；地坪整修另看已有的現況紀錄和表面缺失。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "哪種負擔要先問",
+        "roleA": "需到不同現地，工作可能包括較長的站跪、配合搬動及對著不齊的原石反覆核圖。古蹟修復的材料可能難以替代，異常須等回覆；若想每天照標準尺寸重複製造，先確認是不是石工缺。",
+        "roleB": "地坪可有蹲跪、噪音、粉塵、濕滑及與其他工程銜接的負擔，是否要換場、重查色樣或返工都依案。偏好做可搬動的小型石產品者，先看這一職接的是哪一段完成面。",
+        "defaultVisible": true
+      },
+      {
+        "id": "setting",
+        "dimension": "在哪種雇主或案件",
+        "roleA": "一般石工可受派建築石構件、現地石砌或修補。古蹟工程中的石作要分監造、工地負責人和傳統匠師。場外工廠製品切刻屬另一任務，可能同一團隊但應查工位。",
+        "roleB": "新建的地坪、階梯或踢腳，及既有建物磨石子地坪整修，都可看到這類交付。亦有古蹟專案指定要修原地坪；預製磨石子地磚屬另一採用規範，先核實案場的工序分派。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "誰能批准修補或更換",
+        "roleA": "石匠可交現況及自檢；監造依契約查驗。古蹟非原件或新品替換須該古蹟主管機關審查通過；施工中若現況和規劃設計不同，由監造人會同規劃設計人報主管機關同意後處理。",
+        "roleB": "班員回報色樣差、起拱、裂紋或尚未整修範圍，品管及監造各按契約核查。是否准以不同材料做修補或進入下一工序，由實際權責方決定；若涉及古蹟原件替換，另依古蹟規定。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "入行問哪張證明",
+        "roleA": "一般石工關注放樣、砌石、現地安全訓練及受派工作。若工程依法需用傳統匠師，查看文資法定資格和工項；監造及工地負責人是不同身分。",
+        "roleB": "泥水職類乙級粉刷的檢定規範含磨石子，技能檢定可作技能訊號。雇主需求、工作安全和設備分派依實際場域，檢定證書本身不等於核定色樣或驗收整區。",
+        "defaultVisible": false
+      },
+      {
+        "id": "rhythm",
+        "dimension": "一段工程怎麼結束",
+        "roleA": "先把哪個石件做完、哪些待核與哪份現況交查驗整理在一起。對文資案件，施工中如發現與設計不一致，要保留圖號與現況等資料供正式處置。",
+        "roleB": "在每一區交完成面積及不足項，檢查隔條與收邊紀錄，追到相應的核准色樣。若需補做，舊紀錄要保留，不能以補做預計範圍代真正查驗完成。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "同一個入口修繕案，有一件舊石和一格地坪待查",
+    "summary": "假設入口原石接上磨石子室內面。石工發現原構件與圖有出入；磨石子端發現一格完成面只附了作廢的色樣版本。兩組各自交出能查證的現況。",
+    "triggerLabel": "發生了什麼：",
+    "triggerBody": "石匠手上有編號和現地照，未見替換批准。地坪班看到圖面寫現行色樣，但樣品記錄的版本不合。兩件事都已寫入待審單。",
+    "triggerCaveat": "只用自訂構件及分區編號。不可觸碰實際古蹟、磨削、拆卸、配料或操作設備。",
+    "recoveryAcceptanceTitle": "按適用權責追回這兩份文件",
+    "recoveryAcceptanceCriteria": "石工按當案留原構件和位置、圖況差異與記錄。若為古蹟設計不符，監造會同規劃設計人報主管機關同意後處理；若非原件或新品替換須先經該古蹟主管機關審查通過。地坪班應交當版圖與樣品衝突，待權責方確認是否可補驗或接續。",
+    "defenseLayerNote": "保留每個狀態及來源。紙面異常可先交查驗，並記材料更換、後續作業或整區驗收是否已准。",
+    "rows": [
+      {
+        "stage": "原件查核",
+        "roleLabel": "石匠",
+        "tone": "roleA",
+        "verifiedFacts": "已有石件原號及施工前現地照。",
+        "openGaps": "有出入的圖面位置及現況需再覆核。",
+        "actionAndApproval": "石工留原狀紀錄交監造，修復調整依正式程序。"
+      },
+      {
+        "stage": "核色樣和分區",
+        "roleLabel": "水磨石工與整修工",
+        "tone": "roleB",
+        "verifiedFacts": "已出一區的完成面及色樣影本。",
+        "openGaps": "這一區的現行版憑據還缺。",
+        "actionAndApproval": "由指定人查樣品及當版圖，交品管或監造覆核。"
+      },
+      {
+        "stage": "接續工程",
+        "roleLabel": "水磨石工與整修工",
+        "tone": "roleB",
+        "verifiedFacts": "留存原構件與地坪差異各一筆。",
+        "openGaps": "工程是否可驗或需再做，現況未決。",
+        "actionAndApproval": "依各工序權責確定下一步，不讓另一班替兩處一起放行。"
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "石工與磨石子工作怎麼查薪",
+    "summary": "先看是一般工程受僱、點工、按件還是承攬，再看是否要接古蹟修復及圖料查驗責任。",
+    "salaryHeading": "先看可比口徑，再查自己能拿的待遇",
+    "salaryBody": "勞動部職類別薪資調查表 3 有「砌石、裁石及石雕人員」與「鋼筋彎紮、模板及混凝土有關工作人員」等近類。表 8 的營建工程業石工近類缺值，混凝土寬群可作背景，沒有獨立的磨石子工資料。統計屬臺灣部分行業全時受僱、排除政府機關。114 年 7 月經常性薪資用新臺幣元，113 年全年薪資所得用萬元，時段和工種口徑先分清。\n\n受僱做石工，問月薪或日薪、工地移動、是否按實作出勤，以及具備原件查驗、交段及帶班能否影響定級。磨石子工要確認新作或翻修、受僱或按區面積計價、樣品、等待下一工班、磨後修復及返工的計薪。按契約完成面積的工程單價含材料與設備等費用，不能拿來當工人的收入。\n\n有同城同級的兩份書面條件時，將保障工日或固定工時與底薪換到同一期間，再看外勤、加班、待工、現場交通與自備工具。若是計件或按區，確認有哪個工序開始算、何時可驗、未完工或送回補作怎麼算，才能對到各自實得。",
+    "certs": [
+      {
+        "name": "古蹟修復的傳統匠師資格",
+        "officialScope": "古蹟修復及再利用辦法第 12 條可循主管機關依文資法認定保存者、內政部刊印的臺閩地區傳統工匠名錄，或具相當傳統技術成果經中央主管機關審查通過後公告。",
+        "workplaceBoundary": "這一身分適用指定的古蹟工作，普通現場石工和磨石子整修本身各依任用。工程監造查驗和主管機關審查不由傳統匠師兼代。",
+        "verificationTips": "確定是何種古蹟修復工項、用人是否要求列冊資格，再核查公告與工地實際分工。",
+        "officialLinks": [
+          {
+            "label": "古蹟修復及再利用辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170048",
+            "note": "第 6、7、11 至 13、16 條。"
+          },
+          {
+            "label": "唭哩岸打石保存技術",
+            "href": "https://nchdb.boch.gov.tw/assets/advanceSearch/ptp/20260302000003?preserverId=23902",
+            "note": "地方工藝與保存者原件。"
+          }
+        ]
+      },
+      {
+        "name": "泥水－粉刷乙級規範中的磨石子",
+        "officialScope": "現行技能檢定泥水職類的乙級粉刷範圍包括磨石子及其他粉刷飾面，依職類規範讀相應工作能力。",
+        "workplaceBoundary": "檢定技能、班上設備授權、工程收面查驗及古蹟工項資格分別辦理。是否需要持某級證照或能報考，依該雇主、年度職類與實際分派查。",
+        "verificationTips": "對照現行職類、應檢級別、辦理梯次和雇主實際工位，確認是磨石子地坪、預製地磚還是其他表面修整。",
+        "officialLinks": [
+          {
+            "label": "技檢中心技能檢定規範索引",
+            "href": "https://www.wdasec.gov.tw/News.aspx?Create=1&n=51954D6AB42BECBF&sms=4C9F24535BA50B1F",
+            "note": "00900 泥水。"
+          },
+          {
+            "label": "泥水職類規範乙級粉刷",
+            "href": "https://ws.wda.gov.tw/Download.ashx?n=5oqA6KGT5aOr5oqA6IO95qqi5a6a5rOl5rC06IG36aGe6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE1L3JlbGZpbGUvMTAyMzkvMTQ5OTk4L2ZjOGY5YTk2LWNlNjMtNDM4My1hYTc2LTM3NzYwYjE0NWM4Ni5wZGY%3D#page=19",
+            "note": "列磨石子工作範圍。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "請雇主指出書面條件",
+    "interviewChecklistQuestions": [
+      {
+        "label": "工作方式",
+        "question": "這個缺是現地砌石、搬料、點工修補、磨石子施作還是貼成品地磚？可獨立交什麼？"
+      },
+      {
+        "label": "待遇來源",
+        "question": "按日、月薪或按案？等業主查驗、其他工班、養護期及返工，各按哪個書面條件？"
+      },
+      {
+        "label": "用人文件",
+        "question": "這案會不會接傳統工項或需檢定級別？誰有現場查驗或批准權？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "挑會想接手的工位，再列不能接受的條件",
+    "summary": "用兩份工程範例看工作要交到哪一段。喜歡石材顏色和質地的人，也可以分清自己偏好原構件或整片地坪。",
+    "skillsHeading": "想練的工作技能",
+    "conditionsHeading": "願意接受的工地條件",
+    "crossTrackNote": "一軌偏構件身份與接縫，一軌偏分區和表面。願意查文件、等工序和交待查，是兩邊都能練的能力。",
+    "offlinePrintHint": "勾選各一項，寫下目前看過和仍需核實的任用條件。",
+    "defaultInterviewQuestions": [
+      "這個缺主要處理一件石階、牆體或舊石構件，還是磨石子地坪與踢腳？我離班要交哪張表？",
+      "有原構件損傷、色樣不符或圖面改版時，哪位審閱、回查、同意變更和驗收？",
+      "是新建、一般翻修或古蹟工程？哪類資格、保證工日和外勤計薪會寫進聘僱條件？"
+    ],
+    "skillsOptions": [
+      {
+        "id": "old",
+        "track": "roleA",
+        "label": "查原件與位置",
+        "summary": "編號把原構件、位置、照片及所在圖版對到一起。",
+        "interviewQuestions": [
+          "若有舊石尺寸不符，誰要把現況和圖面之間的差異交監造？"
+        ]
+      },
+      {
+        "id": "blocks",
+        "track": "roleA",
+        "label": "交現地石作的階段結果",
+        "summary": "每件石材放哪裡、哪段接縫待查或交哪份查驗，能分開記錄。",
+        "interviewQuestions": [
+          "石工作業後要交什麼尺寸或現況表？"
+        ]
+      },
+      {
+        "id": "samples",
+        "track": "roleB",
+        "label": "找現行色樣與圖面分區",
+        "summary": "在紙面確認核准樣本是否同分區和版次，遇舊影本時能找負責回查的人。",
+        "interviewQuestions": [
+          "色樣核准及分區更改由誰發正式文件？"
+        ]
+      },
+      {
+        "id": "floor",
+        "track": "roleB",
+        "label": "將表面不足與面積分開",
+        "summary": "某處需覆檢時，能說出哪格地坪、什麼缺失，以及何種面積可以先核。",
+        "interviewQuestions": [
+          "整區驗收與局部完成面積在這份工單怎麼列？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "structures",
+        "track": "roleA",
+        "label": "接受現場位置及尺寸變異",
+        "summary": "舊牆、階梯、門檻形狀和搬料路徑可能影響工作，需等適用記錄核過。",
+        "interviewQuestions": [
+          "這個缺主要是哪處工位，會不會需要往返幾個工地？"
+        ]
+      },
+      {
+        "id": "heritage",
+        "track": "roleA",
+        "label": "願意遵循文資查驗與紀錄",
+        "summary": "原構件留存或處理要有相應文件，古蹟工程碰設計不符須走核定程序。",
+        "interviewQuestions": [
+          "哪些工作只能由傳統匠師做，會由誰審核我寫的記錄？"
+        ]
+      },
+      {
+        "id": "noise",
+        "track": "roleB",
+        "label": "適應地坪工作與磨後查驗",
+        "summary": "先核姿勢、噪音粉塵、受訓和與別工班共用區域等條件。",
+        "interviewQuestions": [
+          "有何部位需要蹲跪或接觸粉塵，受訓與防護由誰提供？"
+        ]
+      },
+      {
+        "id": "sequence",
+        "track": "roleB",
+        "label": "能配合分區時程、等後段覆核",
+        "summary": "某區表面做完仍要等資料或前後工程，查待班、養護期與重作計薪。",
+        "interviewQuestions": [
+          "若工區延後開放，排班及給付按什麼規定？"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "任選一軌，五分鐘查石構件或磨石子分區",
+    "summary": "任選一軌，約五分鐘。只用紙面案號、同版文件、件數及面積做查核。不進場、不碰舊文物、不實作磨石子。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開原件：",
+    "publicLinks": [
+      {
+        "label": "古蹟修復及再利用辦法",
+        "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170048"
+      },
+      {
+        "label": "國土署水泥磨石子規範",
+        "href": "https://www.nlma.gov.tw/uploads/files/5f7d52ac57c5fedc112bad1b8e7c790b.pdf#page=1"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummarySegments": [
+      {
+        "text": "A 軌週二 09:20，石階原件表 R-61 第 2 版，東入口應核三件 K1 至 K3 均須有原號與現況照。K1、K2 兩欄都齊；K3 只有現況照，無原號。工地負責人只准移交待核表，未准更換石件。監造審閱，受指派的石工紀錄員查 K3 原號。"
+      },
+      {
+        "text": "B 軌週二 15:45，地坪自主檢查表 T-41 第 4 版，原定兩區共 32 平方公尺。甲區 18 平方公尺已完成，附本版核准色樣；乙區 14 平方公尺已完成，色樣卻是第 3 版。只有本版且已完成面積可列已核。品管主管審閱並僅准交階段面積摘要，整區驗收未准。受指派地坪承辦查乙區當版色樣紀錄。"
+      }
+    ],
+    "taskA": {
+      "title": "A 軌｜寫原件缺欄交接",
+      "instruction": "列工作時點、單號、版次、已核件數和總件數，寫缺原號的是哪一件。列審閱、回查，以及批准交哪份表。"
+    },
+    "taskB": {
+      "title": "B 軌｜寫磨石子階段面積摘要",
+      "instruction": "列工作時點、表號、版次、有效面積與原定面積。寫哪一區、何版錯、誰審誰查，區分可交資料與整區驗收。"
+    },
+    "rubricHeading": "每軌檢查四項",
+    "rubricTitle": "紙面交接自檢",
+    "rubricPassRule": "所選軌須通過兩個共用和該軌兩個專屬項。已可移交的文書不能當成材料更換或驗收許可。",
+    "rubricItems": [
+      "共用：準確寫時點、單號、版次、分子與分母的單位。",
+      "共用：寫審閱、受指派者及批准者，交文件的範圍和未准事項各依題卡。",
+      "A軌：只計原號和照片均全的構件，寫件號和實際分母。",
+      "A軌：寫 K3 有照片但缺原號，須查原構件身分。",
+      "B軌：以已完成且色樣為本版的面積核計，寫平方公尺及原定總面積。",
+      "B軌：乙區已完成卻附舊色樣，保留待核並指明回查本版色樣的紀錄。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerA": "週二九時二十分，東入口石階原件表 R-61 第二版。K1、K2 各有原號和現況照，三件之中兩件已核。K3 附的照片還在，但原構件的號碼沒找到，先列待核。監造審閱並由受指派的石工紀錄員查 K3 原號。工地負責人已准把待核表移交，沒有核准更換石件。",
+    "sampleAnswerB": "週二十五時四十五分，T-41 第四版。原定三十二平方公尺，甲區已完成且有本版核准色樣，已核十八平方公尺。乙區十四平方公尺已完成，色樣卻為第三版，由受指派的地坪承辦回查乙區當版紀錄。品管主管審閱並只准交階段面積摘要，沒有核准整區驗收。"
+  },
+  "tools": {
+    "title": "依這次選職找工具",
+    "summary": "選一項和你現在最相關的工作問題。",
+    "cards": [
+      {
+        "id": "interest",
+        "badge": "探索方向",
+        "meta": "興趣偏好",
+        "title": "比較相鄰的工作活動",
+        "description": "用何倫興趣測驗整理偏好，再對照每天的工作活動。",
+        "purposeHint": "適合剛縮到相近兩三個工種。",
+        "tone": "neutral",
+        "ctaLabel": "做何倫興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "style",
+        "badge": "核對條件",
+        "meta": "工作方式",
+        "title": "我願意做到哪一段交付",
+        "description": "檢查自己對班組、查驗與現地環境的工作風格。",
+        "purposeHint": "適合已在比較實際職缺。",
+        "tone": "accent",
+        "ctaLabel": "查看職業測驗",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "比較鄰近工種",
+        "meta": "職業對比",
+        "title": "並排比較現地與製造工作",
+        "description": "找相鄰工種核用人條件、交付物和職務範圍。",
+        "purposeHint": "適合還在找哪種工地或加工工位。",
+        "tone": "roleA",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "準備面試",
+        "meta": "探索工作表",
+        "title": "記下想問的工位與計薪條件",
+        "description": "將給付、保證工時、施工地點及另需的資格列成問題。",
+        "purposeHint": "適合已可聯繫用人單位。",
+        "tone": "roleB",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個固定職業",
+    "profileLinks": [
+      {
+        "label": "石匠",
+        "href": "/zh-TW/career/jobs/stonemasons"
+      },
+      {
+        "label": "水磨石工與整修工",
+        "href": "/zh-TW/career/jobs/terrazzo-workers-and-finishers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "石匠能做磨石子嗎？兩個稱呼怎麼分？",
+      "answer": "有些團隊可跨工序，回到實際任用和交付。石構件、砌體或修復有位置和接縫；磨石子完成面則核圖上分區、色樣、收邊和面積。兩種技藝都須查指派和訓練。"
+    },
+    {
+      "id": "pay",
+      "question": "石匠與磨石子工的薪資如何比較？",
+      "answer": "先核石匠是受僱月薪、按日或整案，地坪端是工資還是工程面積報價，待工和重作怎樣算。再問能否接原構件查驗或獨立交分區、色樣與完成面積，這些責任會不會計職級或調薪，辨別只搬料或只抄表。拿同城同級書面工時、保證工日與固定薪作同期間折算，把外勤、加班和等驗的時間另外比。職群調查不足以算精確兩職差。"
+    },
+    {
+      "id": "heritage",
+      "question": "古蹟的石作和磨石子地坪能按一般工程處理嗎？",
+      "answer": "先讀核准計畫與原材現況。用非原件或新品替換須先經該古蹟主管機關審查通過；施工時現況若與規劃設計不符，由監造人會同規劃設計人報主管機關同意再處理。"
+    },
+    {
+      "id": "tile",
+      "question": "現地水泥磨石子和磨石子地磚是同一件工作嗎？",
+      "answer": "前者依圖形成或整修指定面層，重點是現場的色樣、分區、表面結果。成品磨石子地磚另有材料與鋪貼規範，先看契約與施工圖是否指向該工序。"
+    },
+    {
+      "id": "credential",
+      "question": "有泥水－粉刷乙級，就可以簽磨石子整區驗收嗎？",
+      "answer": "檢定規範含磨石子工作範圍。是否受派、操作特定設備及主持驗收，依契約與現場權責各自核定。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 工具能判石件或磨石子完工嗎？",
+      "answer": "在允許的環境可協助查圖版索引、照片缺件、色樣文件或面積統計欄。現地石件、色澤、缺損、量測及核准，仍由工作人員和負責查驗的角色確認。"
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "紙上作品",
+    "title": "四週做石構件或磨石子查驗作品",
+    "summary": "兩軌都從可公開的規範與紙面假資料練交接，不進場、切削、研磨或拆動古蹟。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "石匠",
+        "badge": "工作文書",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "挑公開石工規範看放樣和現地查驗，畫構件、原始圖、現地差異與待確認角色的關係。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀文化資產保存者公開案例，做原構件的紙面編號和照片索引，分原件保留、現況和可能要送審的狀態。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "寫一份石階交接表，留一件沒有核出原號或位置的記錄。讓同學只用圖號與照片索引查證。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "製作原構件的前後紀錄清冊，附監造審閱、主管機關批准和待查界線，清楚列誰能辦哪一步。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "水磨石工與整修工",
+        "badge": "工作文書",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "對照水泥磨石子及磨石子地磚公開章名，整理兩份不同的工位與交付表，附適用圖說和契約依據。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "做三區紙面色樣索引，分抵達日期、圖版與有無核准。故意留一區只收到舊色樣。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "給定自造的各區完成面積，用紙面表列已完成、待驗和有效計量，請另一人指出錯把完成當已驗收的欄。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "依高雄古蹟公開工作報告了解地坪修復照片的用途，做同類紙面作品。分前、中、後階段圖檔，保留查驗和批准的欄。"
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "identity",
+      "title": "固定職種",
+      "links": [
+        {
+          "label": "O*NET 石匠",
+          "href": "https://www.onetonline.org/link/summary/47-2022.00"
+        },
+        {
+          "label": "O*NET 水磨石工與整修工",
+          "href": "https://www.onetonline.org/link/summary/47-2053.00"
+        },
+        {
+          "label": "主計總處行業及職業判定參考",
+          "href": "https://www.stat.gov.tw/public/Attachment/8919114838A8SD8TAF.pdf#page=50",
+          "note": "第 50 頁 7112、7113。"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "臺灣石工及磨石子工程原證",
+      "links": [
+        {
+          "label": "國土署石工規範",
+          "href": "https://www.nlma.gov.tw/uploads/files/d4207845745a55fdd03610a82700d658.pdf#page=6",
+          "note": "第 04400 章。"
+        },
+        {
+          "label": "國土署水泥磨石子規範",
+          "href": "https://www.nlma.gov.tw/uploads/files/5f7d52ac57c5fedc112bad1b8e7c790b.pdf#page=1",
+          "note": "第 09410 章。"
+        },
+        {
+          "label": "桃園市工程施工規範索引",
+          "href": "https://pwb.tycg.gov.tw/cp.aspx?n=5079",
+          "note": "第 09410、09421 章。"
+        },
+        {
+          "label": "高雄李氏古宅搶修工程工作報告",
+          "href": "https://heritage.kcg.gov.tw/FileDownload/ArticleManager/Ebooks/20231205104725983860542.pdf#page=28",
+          "note": "第 28 頁磨石子地坪前、中、後紀錄。"
+        }
+      ]
+    },
+    {
+      "id": "law",
+      "title": "文資、檢定與勞動條件",
+      "links": [
+        {
+          "label": "古蹟修復及再利用辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170048",
+          "note": "第 6、7、11 至 13、16 條。"
+        },
+        {
+          "label": "國家文化資產網唭哩岸打石",
+          "href": "https://nchdb.boch.gov.tw/assets/advanceSearch/ptp/20260302000003?preserverId=23902",
+          "note": "保存技術與保存者。"
+        },
+        {
+          "label": "技能檢定中心泥水規範索引",
+          "href": "https://www.wdasec.gov.tw/News.aspx?Create=1&n=51954D6AB42BECBF&sms=4C9F24535BA50B1F"
+        },
+        {
+          "label": "勞動基準法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001",
+          "note": "第 22 至 24 條。"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "勞動部臺灣職類別薪資原表",
+      "links": [
+        {
+          "label": "114 年職類別薪資調查",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "原表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "相鄰職群資料。"
+        },
+        {
+          "label": "原表 8",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435008.ods",
+          "note": "石工近類缺值及混凝土相關廣類。"
+        }
+      ]
+    }
+  ]
+}

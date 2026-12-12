@@ -1,0 +1,569 @@
+{
+  "pairId": "parking-attendants-vs-traffic-technicians",
+  "locale": "en",
+  "title": "Parking Attendants vs. Traffic Technicians: Resolve a Garage Ticket or Explain a Traffic Count?",
+  "shortTitle": "Parking Attendants vs. Traffic Technicians",
+  "description": "Compare parking facility service with traffic study support, including U.S. wages, entry requirements and a five-minute paper test.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A driver at a garage window wants to know why a parking validation has not appeared on the receipt. Across town, a transportation team wants to know whether the numbers in a volume worksheet belong to the right site and observation period. Choose parking attendance if you want to help people in real time and leave the next shift a traceable transaction record. Choose traffic technology if you would rather organize observations, expose gaps in a study and prepare evidence for people who make transportation decisions. Municipal departments can employ both kinds of staff. Ask whether the vacancy measures your work by service at a facility or by the quality of data sent for review.",
+    "roleA": {
+      "badgeTitle": "Parking Attendants",
+      "riasecLabel": "Holland RCE",
+      "aliases": "Parking Attendant, Valet Attendant",
+      "keywords": "Parking ticket, fee receipt, validation, shift report"
+    },
+    "roleB": {
+      "badgeTitle": "Traffic Technicians",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Traffic Technician, Traffic Survey Technician",
+      "keywords": "Station ID, count interval, volume worksheet, study summary"
+    },
+    "interviewBoundaryTitle": "Ask what belongs to your shift",
+    "interviewBoundaryQuestions": [
+      "Who handles a customer when the fee receipt and validation disagree, and who can approve a correction?",
+      "What makes a count record ready for analyst review, and which decisions remain with qualified engineering or operations staff?"
+    ],
+    "riasecBoundaryNote": "Both roles can reward practical or organized work. Holland labels describe interests, while documented skills, supervision and local requirements determine entry."
+  },
+  "topology": {
+    "title": "Two useful records from a busy place",
+    "summary": "One line of work keeps a parking transaction accountable. The other keeps a study observation attributable to a place and period.",
+    "ariaLabel": "Parking transaction and traffic volume evidence handoff from intake through review",
+    "leftZoneTitle": "Parking attendant: keep service and the receipt tied together",
+    "leftSteps": [
+      {
+        "title": "Identify the customer transaction",
+        "detail": "Use the parking ticket or the facility’s transaction reference to establish what the patron is asking about. A fee receipt, a validation and an account adjustment are different objects. Someone explaining the fee should know which one is visible and which one still needs confirmation."
+      },
+      {
+        "title": "Leave a usable shift report",
+        "detail": "The next attendant needs to know if a fee was recorded, if a customer is waiting for an answer, and where to look for the supporting record. A summary that merges several separate parking events into a single unsourced total leaves the next shift with more investigation."
+      },
+      {
+        "title": "Route open account decisions",
+        "detail": "A supervisor or designated account owner may review a discrepancy within employer procedures. Record the scope of the note and the open question. The person with the customer can give a status update without promising a refund or calling an unresolved charge corrected."
+      }
+    ],
+    "centerZoneTitle": "An event can create both a service question and a study question",
+    "upperBridge": {
+      "title": "Account in the facility",
+      "line1": "Ticket or transaction reference and recorded fee",
+      "line2": "Shift evidence for a supervisor to review"
+    },
+    "lowerBridge": {
+      "title": "Observation in the study",
+      "line1": "Station ID, count interval and volume worksheet",
+      "line2": "Study evidence for a reviewer to interpret"
+    },
+    "rightZoneTitle": "Traffic technician: make the observation usable for review",
+    "rightSteps": [
+      {
+        "title": "Identify the unit of observation",
+        "detail": "The station ID and count interval establish which observation the record describes. A study desk may receive repeated records labeled with the same place name. The date, time interval and named station distinguish the requested study period from a different submission."
+      },
+      {
+        "title": "Check what can be compared",
+        "detail": "A technician can flag that a worksheet uses an old date, lacks a time interval or covers a different station. Comparing compatible entries requires the same reporting basis. A chart can be accurate about the records received and still leave out a part of the stated study period."
+      },
+      {
+        "title": "Send evidence with its limits",
+        "detail": "The study summary should identify which records were included, what is still missing and who is expected to review the packet. The data team can support a later decision by documenting limitations. Project approval and implementation remain with the designated authority."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "See who you would serve and what you would send on",
+    "summary": "A parking facility pays attention to the transaction and to patrons waiting for service. A traffic program pays attention to units, limitations and records that survive review.",
+    "roleAColumn": "Parking Attendants",
+    "roleBColumn": "Traffic Technicians",
+    "expandButtonLabel": "Show 4 more rows: approvals, entry, pay and career paths",
+    "collapseButtonLabel": "Hide 4 rows: approvals, entry, pay and career paths",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core output",
+        "roleA": "A patron gets a clear answer or a documented handoff at a car park, garage or other facility. The shift receives a receipt reference or an exception note tied to the transaction. A valet assignment can include responsibility for keys and vehicle handoff under employer procedures.",
+        "roleB": "Transportation staff get a compiled record, worksheet or study summary whose station, dates and limits can be checked. Aggregated study information is useful only when the source rows refer to the requested interval and location.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and materials",
+        "roleA": "A fee terminal, parking ticket or electronic validation, receipt reference and a shift report can appear together. The San Francisco municipal parking system project names ticket and payment equipment as part of a broader system. The staff role includes explaining what the record shows while the customer is present.",
+        "roleB": "A count record, station ID, volume worksheet, spreadsheet and study map can appear in the same assignment. O*NET identifies traffic counts and survey data as core work, and FHWA separates station descriptions from volume records. The two record types answer different questions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work setting and difficult trade-offs",
+        "roleA": "Garage and lot shifts can include extended standing, weather exposure and calls from customers who are pressed for time. A booth position can also have stretches of routine questions and reconciliation. The Norfolk example explicitly requests availability for varying shifts and weather. Someone who dislikes face-to-face disputes may find this cost larger than the physical demands.",
+        "roleB": "Some work is in an office reviewing records. Municipal classes also describe field assignments and travel, which can make the job unsuitable for someone who wants a desk-only week. Back in the office, reconstructing incomplete records and carefully documenting limits can take time even when a stakeholder wants a fast answer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Where the two roles turn up",
+        "roleA": "Municipal garages and commercial parking facilities are identifiable settings. Event or valet assignments and an ongoing public garage post can offer very different hours. If the title only says attendant, check whether the employer means fee processing, patron assistance, authorized vehicle handoff or a mix.",
+        "roleB": "City transportation or public works units can combine study support, office reports and field observations. A class such as Traffic Survey Technician is one municipal example. A job that covers only a narrow data task may expose you to fewer study products than an assignment that follows several submissions through review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Records, corrections and authority",
+        "roleA": "The attendant can identify a receipt and document a dispute. A refund, correction to a customer account or facility policy change follows the employer’s separate delegation. A shift report can be completed with the customer’s issue still open.",
+        "roleB": "A technician can document the sample and identify a gap. An authorized reviewer determines whether evidence can go into an approved report. Engineering and operations staff have separate responsibility for decisions about the roadway.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and first assignment",
+        "roleA": "BLS lists no formal educational credential and short-term on-the-job training as typical. Los Angeles and Norfolk show different local conditions. Los Angeles lists a driving requirement in its classification. A Norfolk customer-service posting instead specified high school or equivalent and six months of related experience.",
+        "roleB": "BLS lists high school or equivalent and moderate-term on-the-job training as typical. A specific traffic survey class can ask for prior data collection or related field experience. San Francisco’s municipal example names two years of verifiable qualifying experience and a valid Class C license. Those are its class requirements.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay",
+        "dimension": "What the offer pays for",
+        "roleA": "Compare the paid shift, any eligible extra hours, seasonal schedule changes and reimbursement for an assigned site. A casual part-time hourly offer can leave a much smaller paid calendar than the hourly number suggests. Check what the operator writes about the location and weekly hours.",
+        "roleB": "Municipal compensation tables can specify a class and steps. Check placement within the published scale, whether different assignments share the same classification, and whether travel for work or eligible overtime is addressed separately. The city scale is a named employer’s table rather than a national starting salary.",
+        "defaultVisible": false
+      },
+      {
+        "id": "path",
+        "dimension": "Experience that helps you progress",
+        "roleA": "A role that includes shift reconciliation and exception notes can lead toward a facility lead assignment. You can ask whether an experienced attendant actually sees corrected cases or simply makes the initial referral. It is easier to describe your contribution when you can distinguish the part you handled from the final account decision.",
+        "roleB": "Reviewing a submission and drafting a study summary can help you move toward broader technical work. Ask if a technician gets feedback on quality checks or simply repeats the same entry task. A technician title alone does not establish an engineering qualification or who approves a study.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A venue manager gets two reports after a busy evening",
+    "summary": "In this simulated case a patron disputes a parking fee, and the transportation team receives a report of unusual activity near the same venue. The venue manager asks whether the two reports back each other up.",
+    "triggerLabel": "What is in the shared folder: ",
+    "triggerBody": "The cashier summary refers to one garage shift. A separate volume worksheet covers a named study station for a shorter period. The manager has neither a recorded account decision nor an approved study summary.",
+    "triggerCaveat": "This is a paper handoff. Use the records to communicate status to assigned staff. Account changes and operational judgments are reserved for their authorized owners.",
+    "rows": [
+      {
+        "stage": "Keep the disputed transaction traceable",
+        "roleLabel": "Parking desk",
+        "tone": "roleA",
+        "verifiedFacts": "The note references the ticket, fee receipt and recorded validation status.",
+        "openGaps": "The receipt and the validation concern the garage transaction. They do not resolve the account dispute or describe activity beyond the facility.",
+        "actionAndApproval": "The parking supervisor can approve the status note. The assigned cash office clerk files it after approval, with the account review remaining open."
+      },
+      {
+        "stage": "Preserve the study interval",
+        "roleLabel": "Transportation desk",
+        "tone": "roleB",
+        "verifiedFacts": "The worksheet names the station and interval that actually produced the observation.",
+        "openGaps": "The worksheet covers only the stated station and period. It cannot establish how many vehicles used the garage or why traffic changed.",
+        "actionAndApproval": "The analyst reviews the intake note. The assigned records clerk files it after approval and retains the open study review as a separate matter."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What a third person should be able to verify",
+    "recoveryAcceptanceCriteria": "Both notes identify the scope, reader and supporting record. The garage note names the account question still open. The study note states the limited period and keeps publication or intervention separate. Either reviewer can ask for the missing evidence without asking the other team to certify it.",
+    "defenseLayerNote": "One location can link these requests geographically. The ticket, cash report and volume worksheet still represent different events and decisions."
+  },
+  "payAndCerts": {
+    "title": "Compare wages, hours and local hiring rules",
+    "summary": "Use national distributions for context. Then compare the paid schedules of the positions you can realistically take.",
+    "salaryHeading": "May 2025 OEWS national wage distributions",
+    "salaryBody": "The published ranges overlap: a parking attendant at the 90th percentile earns an estimated $21.42 an hour, above the traffic technician’s 10th percentile of $18.79. The traffic technician figures nevertheless lead at each like percentile. At the 10th, 25th, 50th, 75th and 90th percentiles, parking attendants report $13.00, $14.41, $16.90, $18.11 and $21.42 hourly, or $27,040, $29,960, $35,150, $37,670 and $44,550 annually. Traffic technicians report $18.79, $22.33, $28.41, $36.47 and $40.93 hourly, or $39,090, $46,440, $59,090, $75,850 and $85,130 annually. Both are detailed U.S. employee series from the same month and in the same units. The published median difference is $11.51 hourly and $23,940 annually. OEWS covers employee straight-time gross wages and excludes self-employment, overtime premiums, shift premiums and benefit costs.\n\nNorfolk advertised a casual part-time parking assignment at $19.60 an hour with a 19½-hour week subject to seasonal change and no benefits. Its schedule matters as much as the hourly figure. San Francisco lists five steps for its traffic survey class, $43.9625 to $53.4375 an hour on the schedule effective July 2026. That compensation table describes a specific class, with placement within the range determined separately. Compare the attendant’s actual paid week and the technician’s stated grade before comparing either with the national figures. Confirm any separately promised premium, work travel or benefit in writing.\n\nFor hypothetical offers in one market, $20 an hour for 1,800 paid hours is $36,000. After $960 of unreimbursed commuting that leaves $35,040. At $25 an hour for 1,480 paid hours, the other offer is $37,000 before $1,560 of unreimbursed commuting, or $35,440. The $400 difference is before taxes and benefits. A missing month of paid work can matter more than that difference. Over five years enter each year’s paid hours, agreed step and actual expenses separately. For a training period, count any tuition and registration cost once and start wages when you expect to be paid.",
+    "certs": [
+      {
+        "name": "Facility appointment and local driver rules",
+        "officialScope": "Driving can be part of an attendant vacancy. Los Angeles class 3530 specifies a valid California driver’s license and a good driving record. BLS does not list a formal educational credential as typical nationally.",
+        "workplaceBoundary": "An employer can ask for additional cashier or customer-service qualifications. The class’s driving requirement does not independently authorize vehicle use or a transaction adjustment at a specific site.",
+        "verificationTips": "Read the employer’s job announcement and verify any license with the issuing jurisdiction. Ask which job functions actually involve driving.",
+        "officialLinks": [
+          {
+            "label": "Los Angeles class specification",
+            "href": "https://personnel.lacity.gov/doc.cfm?get=ClassSpec3530#page=1"
+          },
+          {
+            "label": "BLS occupational characteristics",
+            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+          }
+        ]
+      },
+      {
+        "name": "Traffic survey classification and agency appointment",
+        "officialScope": "San Francisco class 5302 specifies a diploma or equivalent, a valid Class C license and two years of verifiable qualifying experience in listed alternatives. It describes work supporting professional engineering functions.",
+        "workplaceBoundary": "Civil-service eligibility is a condition of appointment for that local class. A technician assignment may include reviewing evidence and communicating findings. It leaves any decision reserved to an authorized engineer or operations owner with that person.",
+        "verificationTips": "Find the current class and separate essential requirements from special conditions of the vacancy. Ask who signs a report and who approves an operational change.",
+        "officialLinks": [
+          {
+            "label": "San Francisco class and compensation",
+            "href": "https://careers.sf.gov/classifications/?classCode=5302"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Test what you can do and what schedule you could accept",
+    "summary": "A clean written example can demonstrate a useful skill. A separate interview question can reveal a working condition you would dislike.",
+    "skillsHeading": "Skills to show",
+    "skillsOptions": [
+      {
+        "id": "receipt",
+        "track": "roleA",
+        "label": "Explain a receipt to a customer",
+        "summary": "Practice describing an unexplained charge with only the record you have. Give the customer a useful reference and the next decision owner.",
+        "interviewQuestions": [
+          "What would I be expected to explain and when does a supervisor speak to the patron?"
+        ]
+      },
+      {
+        "id": "customer-log",
+        "track": "roleA",
+        "label": "Hand over an account exception",
+        "summary": "Show how a shift note preserves one ticket reference and clearly identifies what is still open.",
+        "interviewQuestions": [
+          "Would I learn how approved exceptions are recorded or only enter the initial complaint?"
+        ]
+      },
+      {
+        "id": "worksheet",
+        "track": "roleB",
+        "label": "Defend an included row",
+        "summary": "Explain why a worksheet belongs in the requested sample and what information would change that choice.",
+        "interviewQuestions": [
+          "Will a reviewer show me why a submitted record was held back?"
+        ]
+      },
+      {
+        "id": "study-limit",
+        "track": "roleB",
+        "label": "Describe a sample without overstating it",
+        "summary": "Draft a sentence that names the time interval and the question the sample could not answer.",
+        "interviewQuestions": [
+          "What copies, summaries or review comments would a new technician prepare?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions worth checking",
+    "conditionsOptions": [
+      {
+        "id": "customer-load",
+        "track": "roleA",
+        "label": "Stay with patrons during a dispute",
+        "summary": "Repeated fee questions and a visible line can make the job tiring even when the records are simple.",
+        "interviewQuestions": [
+          "Who covers the service desk while I follow up on a disputed transaction?"
+        ]
+      },
+      {
+        "id": "hours",
+        "track": "roleA",
+        "label": "Work a fixed or changing shift",
+        "summary": "A short part-time schedule and seasonal need can affect weekly income.",
+        "interviewQuestions": [
+          "What hours will actually be paid, and what changes on a less busy week?"
+        ]
+      },
+      {
+        "id": "field",
+        "track": "roleB",
+        "label": "Alternate field and office assignments",
+        "summary": "Driving to assignment sites and computer-based review can both be part of a week.",
+        "interviewQuestions": [
+          "How much time would I spend at sites, at a desk and traveling between them?"
+        ]
+      },
+      {
+        "id": "review",
+        "track": "roleB",
+        "label": "Work with uncertain input",
+        "summary": "A study packet can arrive incomplete, then come back from review because a record needs context.",
+        "interviewQuestions": [
+          "Who tracks return requests and which parts of a submission do I get to finish?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who approves a correction, and which records would I actually own?",
+      "What paid hours, grade and workplace are written into the offer?"
+    ],
+    "crossTrackNote": "You can prefer the work of one role and the schedule of the other. Keep both observations before narrowing your shortlist.",
+    "offlinePrintHint": "Mark one skill you want to prove and one working condition you want to verify."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper trial: check the right rows",
+    "summary": "Choose one track. Spend five minutes drafting a status note. The records are simulated. Public examples are optional.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Optional examples of the records: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Los Angeles archived parking report terms",
+        "href": "https://docs.lms.lacity.gov/OnlineDocs/2007/07-2823_rpt_mayor_9-7-07.pdf#page=19",
+        "note": "Shows separate cashier reporting and review."
+      },
+      {
+        "label": "FHWA station and volume record formats",
+        "href": "https://www.fhwa.dot.gov/policyinformation/tmguide/tmg_2022/traffic-data-formats.cfm",
+        "note": "Shows station and interval references."
+      }
+    ],
+    "factSummaryHeading": "Monday at 17:20 local time, paper records: ",
+    "factSummary": "A. Shift exception ledger PL6 rev 2 has four listed transactions. Include a row if it has both a ticket reference and a fee receipt linked to the same ticket. E21 has ticket T33 and its receipt. E22 has ticket T34 but no receipt. E23 lists T36 with a receipt for T30. E24 has ticket T40 and its receipt. Parking supervisor Tessa approves the status note. Assigned cash office clerk Raul records it after approval. Refund authorization is unknown.\n\nB. Study intake SD9 rev 4 has five listed interval records. Include a row if it is for station MS4 and contains a dated volume worksheet for that station. C11, C13 and C15 meet both conditions. C12 is MS4 with an undated worksheet. C14 is dated but for MS5. Traffic analyst Dana approves the intake note. Assigned records clerk Omar records it after approval. Release of the study remains unknown.",
+    "taskA": {
+      "title": "A. Summarize the transaction check",
+      "instruction": "Record the time, ledger and revision and qualifying transactions out of all listed rows. Explain every exclusion. Request only approval of the note. Name the recorder and leave the unknown decision open."
+    },
+    "taskB": {
+      "title": "B. Summarize the study intake check",
+      "instruction": "Record the time, intake and revision and qualifying interval records out of all listed rows. Explain every exclusion. Request only approval of the note. Name the recorder and leave the unknown decision open."
+    },
+    "rubricTitle": "Check the note before viewing an answer",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Meet both shared checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Both: Identify time, record, revision, unit and qualifying count over the full listed denominator.",
+      "Both: Separate approver, assigned recorder after approval and the unknown outcome.",
+      "Track A: Identify every qualifying ID and the specific mismatch or omission for each excluded row.",
+      "Track A: Request approval only for the status note and keep the refund decision open.",
+      "Track B: Identify every qualifying ID and the specific mismatch or omission for each excluded row.",
+      "Track B: Request approval only for the intake note and keep release of the study open."
+    ],
+    "sampleAnswerALabel": "Sample transaction note: ",
+    "sampleAnswerA": "At 17:20 local time Monday, PL6 rev 2 has two of four listed transactions with matching ticket and receipt records, E21 and E24. E22 has no receipt. E23 references ticket T36 but the receipt is for T30. I would ask parking supervisor Tessa to approve only this status note. After Tessa signs off, I would send it to Raul, the assigned cash office clerk, for recording. The evidence confirms neither a refund nor authorization for one.",
+    "sampleAnswerBLabel": "Sample intake note: ",
+    "sampleAnswerB": "At 17:20 local time Monday, SD9 rev 4 has three of five listed interval records for station MS4 with dated volume worksheets, C11, C13 and C15. C12 has an undated worksheet and C14 is for MS5. I would request approval of the intake note only from traffic analyst Dana. Assigned records clerk Omar records it after approval. A match does not establish that the study was released, which remains unknown."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks on paper",
+    "title": "Build a garage desk or study intake portfolio",
+    "summary": "Work with simulated records only. The Los Angeles parking agreement draft and the FHWA record format references below show document shapes. You can complete all eight exercises without the links.",
+    "tracks": [
+      {
+        "id": "garage",
+        "title": "Parking desk work",
+        "badge": "Parking track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Draft four invented transaction receipts with a ticket reference, date and fee. Supply one validation reference separately. Produce a lookup sheet that links it to exactly one ticket and leaves other receipts unchanged."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create two fee questions, one with a receipt and one without. Write a short answer for each stating what you verified and naming the owner who should review the unknown. Check neither response promises an account change."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Make a simulated shift report from three receipts and a written credit of your choice. Show the gross receipt total and the separate confirmed credit. Add a disputed entry without counting it as an approved credit."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a two-shift exception ledger. Generate two earlier notes and one amended note for the same ticket. Point the next shift to the amended note, label the superseded one, and keep the authorization state legible."
+          }
+        ]
+      },
+      {
+        "id": "study",
+        "title": "Traffic study desk work",
+        "badge": "Technician track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Create three simulated station descriptors with station ID, date and an intended type of volume. Attach an identifier to each fictitious worksheet and map each worksheet to one descriptor or to a missing match."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make three paper interval records for a study and one for a different period. Produce an intake index with the period written out in each row. Flag the out-of-period record without turning it into a zero count."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Invent two comparable count intervals with values and one missing interval. Draw a simple chart whose legend identifies the unit. Include the missing interval as unavailable without plotting it as zero."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Prepare a one-page review packet with a source index, chart and limitations statement. Give each chart value a worksheet reference, describe a missing interval, and name the role that would review the packet before release."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Continue with one decision",
+    "summary": "Use the tool that answers your next question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "Explore",
+        "tone": "roleA",
+        "title": "Map your interests",
+        "description": "Compare broad activities before choosing a job family.",
+        "purposeHint": "Use when neither role is familiar.",
+        "ctaLabel": "Open the Holland test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "work-style",
+        "badge": "Work style",
+        "meta": "Compare",
+        "tone": "roleB",
+        "title": "Compare ways of working",
+        "description": "Explore preferences for public contact, routine and evidence work.",
+        "purposeHint": "Use when the schedules and work setting feel different.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Shortlist",
+        "meta": "Compare",
+        "tone": "neutral",
+        "title": "Compare a different pair",
+        "description": "Look at two titles that appear in your local search.",
+        "purposeHint": "Use when you have a stronger alternative.",
+        "ctaLabel": "Open the career comparison tool",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview",
+        "meta": "Record",
+        "tone": "accent",
+        "title": "Prepare an interview worksheet",
+        "description": "Keep the question about authority alongside the question about hours.",
+        "purposeHint": "Use before calling the employer.",
+        "ctaLabel": "Open the career worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read each occupation",
+    "profileLinks": [
+      {
+        "label": "Parking Attendants",
+        "href": "/en/career/jobs/parking-attendants"
+      },
+      {
+        "label": "Traffic Technicians",
+        "href": "/en/career/jobs/traffic-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "Is a parking attendant a traffic technician?",
+      "answer": "Parking attendants help patrons use a facility and document transactions. Traffic technicians compile evidence about travel at a specified place and time. The same transportation department can hire both. Look at the usual recipient of your work: a customer or shift lead needs a service answer, while a traffic reviewer needs a defensible study record."
+    },
+    {
+      "id": "entry",
+      "question": "Which job is easier to enter without prior experience?",
+      "answer": "Entry parking work can be a shorter initial training route. BLS marks short-term on-the-job learning for parking attendants and moderate-term learning for traffic technicians. Read the actual announcement before assuming that no experience is needed. Some city traffic classes require verified field experience and specific driving qualifications. Where an employer requires an office or field skill, ask how it is tested."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare a garage offer and a traffic technician offer?",
+      "answer": "Start with base hourly pay or the grade’s stated wage, then separate paid hours, additional compensation and benefits. Ask whether cash reconciliation responsibility leads to another parking classification, or whether reviewing study submissions is a condition for placement at a later technician step. A counter-only job or worksheet-only job may pay you to perform one task without showing you the final work product. If two offers in the same market differ by a written $1.50 premium over 600 eligible hours, that is $900 before taxes. Factor in the actual schedule, who pays for travel and the terms that control eligibility."
+    },
+    {
+      "id": "records",
+      "question": "Can a garage total substitute for a road traffic count?",
+      "answer": "A garage total concerns transactions or recorded use within that facility. A traffic volume worksheet has a station and observation period. Use each record for the question it describes. Combining them would require a specific study design and review; one total does not supply the other’s location, units or time window."
+    },
+    {
+      "id": "conditions",
+      "question": "Do you have to work outdoors for either role?",
+      "answer": "Facilities can include an enclosed booth, an open lot or a garage with frequent movement between levels. Technical assignments can include field and office portions. Ask where you report, whether you drive between assignments and what amounts of time you should plan to spend outside. Judge the working week from the named assignment rather than the title."
+    },
+    {
+      "id": "automation",
+      "question": "What can parking and traffic software help with in 2026?",
+      "answer": "Parking access and revenue systems can handle ticket and payment records. A versioned study list can show changes made to a worksheet if version tracking is enabled. Staff still need to check that a receipt belongs to the transaction and that a corrected study row belongs to the requested station and interval. A receipt doesn’t approve a refund, and a saved revision doesn’t approve a traffic study."
+    },
+    {
+      "id": "path",
+      "question": "Can parking work help me apply for traffic study work?",
+      "answer": "It can provide evidence of record accuracy, shift handoffs and communication with the public. A technical vacancy may also ask for experience documenting study conditions or using data tools. Build a paper sample that shows how you check a time interval and mark missing data. A simulated sample can demonstrate the skill without implying that you are qualified to lead field work."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "U.S. roles and named employers",
+      "links": [
+        {
+          "label": "O*NET Parking Attendants",
+          "href": "https://www.onetonline.org/link/summary/53-6021.00"
+        },
+        {
+          "label": "O*NET Traffic Technicians",
+          "href": "https://www.onetonline.org/link/summary/53-6041.00"
+        },
+        {
+          "label": "Los Angeles Parking Attendant class 3530",
+          "href": "https://personnel.lacity.gov/doc.cfm?get=ClassSpec3530#page=1"
+        },
+        {
+          "label": "Norfolk closed parking attendant bulletin",
+          "href": "https://www.governmentjobs.com/careers/norfolk/jobs/newprint/5387800"
+        },
+        {
+          "label": "San Francisco Traffic Survey Technician class 5302",
+          "href": "https://careers.sf.gov/classifications/?classCode=5302"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "National wages and employment preparation",
+      "links": [
+        {
+          "label": "May 2025 national parking attendant wages",
+          "href": "https://www.onetonline.org/link/localwages/53-6021.00"
+        },
+        {
+          "label": "May 2025 national traffic technician wages",
+          "href": "https://www.onetonline.org/link/localwages/53-6041.00"
+        },
+        {
+          "label": "BLS OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS occupational education and training",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Paper examples and software",
+      "links": [
+        {
+          "label": "Los Angeles archived parking report terms",
+          "href": "https://docs.lms.lacity.gov/OnlineDocs/2007/07-2823_rpt_mayor_9-7-07.pdf#page=19"
+        },
+        {
+          "label": "FHWA traffic data formats",
+          "href": "https://www.fhwa.dot.gov/policyinformation/tmguide/tmg_2022/traffic-data-formats.cfm"
+        },
+        {
+          "label": "SFMTA parking system overview",
+          "href": "https://www.sfmta.com/projects/parking-access-revenue-control-systems"
+        },
+        {
+          "label": "Microsoft Support version history",
+          "href": "https://support.microsoft.com/en-us/sharepoint/data-and-lists/view-the-version-history-of-an-item-or-file-in-a-list-or-library"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,510 @@
+{
+  "pairId": "rock-splitters-quarry-vs-stonemasons",
+  "locale": "en",
+  "title": "Rock Splitters, Quarry vs. Stonemasons: Quarry Blocks or Finished Stonework?",
+  "shortTitle": "Rock Splitters, Quarry vs. Stonemasons",
+  "description": "Compare quarry rock splitting and stonemasonry by material handoffs, field work, wages and entry routes in the United States.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A quarry splitter helps produce the rough blocks that a stone supplier can identify and grade as dimension stone. The crew works around quarry equipment, and a block tag ties a piece to the lot and recorded size. A stonemason turns supplied stone and mortar into a wall, facing or repair at the building site. The mason reads the elevation and may use layout and measuring tools to check the section against the project. Choose the quarry if you want the work to end with usable stone stock. Choose masonry if you want the finished work to be part of a specific building.",
+    "roleA": {
+      "badgeTitle": "Deliver identifiable rough blocks",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Quarry Worker, Rock Splitter",
+      "keywords": "Dimension stone, quarry lot, rough block, block tag"
+    },
+    "roleB": {
+      "badgeTitle": "Deliver a section of built stonework",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Stone Mason, Stone Setter",
+      "keywords": "Ashlar, mortar, masonry elevation, finish sample"
+    },
+    "interviewBoundaryTitle": "Ask where the material changes hands",
+    "interviewBoundaryQuestions": [
+      "Which stone products does this site supply, and who determines whether a rough block meets the order?",
+      "Which drawings, approved samples and section records tell this crew that its stonework can be submitted for inspection?"
+    ],
+    "riasecBoundaryNote": "Holland letters describe interests in work activities. Physical demands, safety training and readiness for an assignment need their own evidence."
+  },
+  "topology": {
+    "title": "Follow the material from rough block to building section",
+    "summary": "The quarry crew and masonry crew look at different objects. Raw stock has a source, usable dimensions and lot status. Installed work has a location, appearance and project acceptance status.",
+    "ariaLabel": "Three rough-block handoff stages and three building stonework stages.",
+    "leftZoneTitle": "Dimension-stone quarry",
+    "rightZoneTitle": "Building stonework",
+    "centerZoneTitle": "The material changes hands",
+    "upperBridge": {
+      "title": "Starting record",
+      "line1": "Identify material and scope",
+      "line2": "Match the record to its real object"
+    },
+    "lowerBridge": {
+      "title": "Handoff",
+      "line1": "Keep eligibility separate from approval",
+      "line2": "Record who decides what happens next"
+    },
+    "leftSteps": [
+      {
+        "title": "Read the lot request",
+        "detail": "The quarry may have several orders that use the same stone family for different products. Check which lot, material grade and recorded dimensions the buyer asked the quarry to supply."
+      },
+      {
+        "title": "Describe available rough stock",
+        "detail": "The lot record identifies the raw block and its condition. The intended fabricated dimensions may depend on what a downstream shop can produce, leaving that later suitability decision outside the quarry count."
+      },
+      {
+        "title": "Present the eligible stock for review",
+        "detail": "Give the designated quarry lead the block tags and the supporting records. A dimension entry lets that reviewer assess the order. A release still needs its own record."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Identify the location and reference",
+        "detail": "Read the masonry elevation to identify the wall section and the reference finish or sample. A match for the building next door may be irrelevant to this specific repair."
+      },
+      {
+        "title": "Document the section or sample status",
+        "detail": "Tie the record to the relevant face or section. Separate the condition of the supplied stone from the condition of the finished work. Put unresolved design questions with the designated reviewer."
+      },
+      {
+        "title": "Submit the completed section for review",
+        "detail": "Show what the crew has delivered and leave any unapproved sample or scope change visible. The project sets who reviews the work and who updates progress after that decision."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare material, work setting and entry",
+    "summary": "Read the first five rows for the daily product and costs of the work. Expand for education, approval and employer settings.",
+    "roleAColumn": "Rock Splitters, Quarry",
+    "roleBColumn": "Stonemasons",
+    "expandButtonLabel": "Show three more rows: education, approval and settings",
+    "collapseButtonLabel": "Hide three rows: education, approval and settings",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "What you leave for the next team",
+        "roleA": "A quarry crew provides rough dimension stone for fabrication, construction supply or other assigned products. An individual block may be useful for one order and unavailable for another because its size or condition differs. The lot record has to let a shop or buyer identify which rough material the quarry supplied.",
+        "roleB": "A masonry crew can deliver a completed ashlar wall section, a matching limestone repair or another specified stone assembly. The review concerns where the work is installed and how it fits the project. A completed stone shipment gives the project material, while the finished section remains a separate item to inspect.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and material at work",
+        "roleA": "Quarry records can use block tags, measuring tools and a lot spreadsheet. Quarry crews may work around dedicated stone-splitting and other heavy equipment. The applicable assignment and site rules determine who handles a particular machine. In the paperwork, keep a measured block dimension separate from a downstream order size.",
+        "roleB": "A mason works with stone, mortar, layout lines, measuring tools and drawings or job specifications. A repair may use a finish sample as a separate record. Trace the sample designation to the masonry elevation before summarizing the section. A tool list does not establish training or who approves a change to the building.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Conditions that can rule the job out",
+        "roleA": "Quarry work can mean long periods on your feet around noisy machinery, rough material and variable outdoor conditions. The commute to a quarry may differ sharply from the commute to a shop. Learn how the employer schedules training, what shifts require and which activities still need direct supervision.",
+        "roleB": "Stonework can mean sustained lifting, standing, bending and kneeling. Exterior jobs can be disrupted by weather, and the next project may be somewhere else. When considering an offer, ask what kind of stone the crew handles, how much of the week is field work and which assignments involve working at heights.",
+        "defaultVisible": true
+      },
+      {
+        "id": "exception",
+        "dimension": "What to do with a record gap",
+        "roleA": "A rough block whose recorded size seems suitable but whose identifying tag is missing cannot be confirmed against a named order from the record alone. Keep it separate from documented eligible stock. The reviewer needs the correct link between the source lot and the item before a release decision.",
+        "roleB": "A stone sample with matching color can still need a finish decision or may apply only to another wall. Mark what can be compared and what is outside the available record. The crew may report progress while leaving the exact section open for the appointed project reviewer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "transfer",
+        "dimension": "What experience can carry over",
+        "roleA": "Site masonry can develop familiarity with stone appearance, product names and dimensional records. Working at a quarry adds a different physical environment and specific training. Bring evidence that you can follow a lot or item through a handoff and keep uncertain defects separate from confirmed observations.",
+        "roleB": "Quarry experience can develop a feel for rough stock, variation and source documentation. A move to masonry adds installation craft, masonry drawings and on-site coordination. Ask what role a beginner performs under supervision and what evidence qualifies for credit with the apprenticeship sponsor.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and first preparation",
+        "roleA": "BLS lists no formal educational credential, no prior related work experience and short-term on-the-job training as typical for quarry rock splitters. A Kansas Earthworks posting prefers related equipment experience and offers training for qualified candidates. Check site training for the actual assignment.",
+        "roleB": "BLS lists a high school diploma or equivalent, no prior related work experience and apprenticeship as typical for stonemasons. California’s BAC Local 4 Stone Mason program lists 42 months, minimum age 17 and no formal educational prerequisite. Check the sponsor’s current intake terms.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Scope of approval",
+        "roleA": "The splitter can supply a tagged block and document observations within the assignment. The site decides who can change a grade or approve stock for an order. A candidate's familiarity with rock types does not grant equipment authorization or release authority.",
+        "roleB": "The mason can report the section prepared for inspection and any remaining questions. A finish approval or formal acceptance can belong to a project representative, inspector or reviewer under the contract. The crew records status within its assignment, with a review date if the decision remains pending.",
+        "defaultVisible": false
+      },
+      {
+        "id": "settings",
+        "dimension": "Jobs that use the title",
+        "roleA": "Natural stone suppliers and quarry operators can sell raw stock or have a related processing business. Some vacancies use several quarry job titles on one posting. Read where the job is based and how many hours are spent producing rough blocks versus moving and checking them.",
+        "roleB": "Stonemasons may work on new construction, specialist restoration, custom residential work or other installed masonry. A named historic repair plan often brings sample review and distinct approval steps. Ask about the typical mix of new and repair jobs before assuming every site uses that project model.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A limestone repair has a rough-stock inquiry and a finish question",
+    "summary": "A supplier can trace a rough block to its quarry lot. At the building, a repair crew has appearance references from an earlier part of the project. The two paperwork reviews relate to different promises.",
+    "triggerLabel": "Awaiting two separate decisions: ",
+    "triggerBody": "The stone supplier has a complete source tag but the order release is open. The building record includes a finish reference whose approval is limited to another section.",
+    "triggerCaveat": "The incident uses invented document facts and separate assignments. It is a different case from the desk exercise.",
+    "rows": [
+      {
+        "stage": "Match rough material to the order",
+        "roleLabel": "Quarry rock splitter",
+        "tone": "roleA",
+        "verifiedFacts": "The rough block has a dated dimension record and source tag.",
+        "openGaps": "A quarry release for this order is still missing.",
+        "actionAndApproval": "The splitter submits the block record. The quarry shift lead approves any reservation for the order, and the stock clerk records the approval and scope."
+      },
+      {
+        "stage": "Submit the repair finish question",
+        "roleLabel": "Stonemason",
+        "tone": "roleB",
+        "verifiedFacts": "The available finish approval names another wall section.",
+        "openGaps": "There is no finish approval for the proposed repair section.",
+        "actionAndApproval": "The mason marks the repair section and existing reference. In this example the project's designated preservation reviewer approves any extension of the reference, and the site coordinator records the decision."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Keep each deliverable bound to its approval",
+    "recoveryAcceptanceCriteria": "A rough-stock release identifies the supplier lot and the requested order. A finish authorization identifies the building section and governing reference. Installation acceptance has its own record after work is reviewed. A supplied block and an approved appearance sample leave that later acceptance open.",
+    "defenseLayerNote": "A traceable block may be suitable for stock review while the installed project still needs sample or section confirmation."
+  },
+  "payAndCerts": {
+    "title": "Compare two exact national wage tables",
+    "summary": "Both tables match the defined occupations. Project assignment, employer and number of paid weeks still shape what a worker takes home.",
+    "salaryHeading": "May 2025 U.S. hourly employee wages",
+    "salaryBody": "The quarry P75 of $28.86 exceeds the stonemason median of $27.59 by $1.27 per hour, even though the stonemason median is $4.15 above the quarry median. In the May 2025 national OEWS, P10/P25/P50/P75/P90 is $17.95/$20.51/$23.44/$28.86/$32.55 for Rock Splitters, Quarry (47-5051), and $18.89/$21.85/$27.59/$34.44/$41.43 for Stonemasons (47-2022). Both are exact U.S. occupational rows in USD per hour. That supports the comparison of national ranks. OEWS measures gross straight-time wages of covered employees, excluding overtime premiums, shift differentials, employer benefit costs and the self-employed.\n\nA quarry offer may have a regular base rate and separate pay for eligible hours or assigned shifts. A masonry apprentice can have a specified pay progression associated with the program and may move among projects. For either job, actual paid hours, whether required classes are paid and what you spend on travel or tools can change how much the first year pays. A contractor's price for a wall or repair also includes business time and costs that do not appear in a worker's hourly wage.\n\nFor same-area offers at the same level, compare weekly paid hours and plausible paid weeks. Ask what is guaranteed separately from expected overtime. Compare covered benefits, commute, equipment allowances and any apprentice costs. Model year one and year five under the terms in writing. An assumed move into specialist restoration or quarry supervision should have its own pay and duty estimates instead of being built into every forecast.",
+    "certs": [
+      {
+        "name": "Quarry training depends on mine scope",
+        "officialScope": "Federal mine-safety law uses scope-specific training regimes. MSHA Part 46 covers listed operations, including surface stone mines. An employer may require other instruction for the exact assignment.",
+        "workplaceBoundary": "The worksite, status and assigned tasks determine the training obligations. A material supplier's job title or previous masonry experience does not satisfy those conditions on its own.",
+        "verificationTips": "Ask the quarry to identify its applicable training program, when authorized work can start and who will assess readiness.",
+        "officialLinks": [
+          {
+            "label": "GovInfo Part 46 scope",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title30-vol1/pdf/CFR-2025-title30-vol1-sec46-1.pdf"
+          },
+          {
+            "label": "Quarry hiring example",
+            "href": "https://earthworksstone.com/blog/career/quarry-laborer-sawyer/"
+          },
+          {
+            "label": "O*NET education survey",
+            "href": "https://www.onetonline.org/link/summary/47-5051.00"
+          }
+        ]
+      },
+      {
+        "name": "Masonry apprenticeship and site responsibility",
+        "officialScope": "Apprenticeships and supervised on-the-job training are documented routes. California's listed Stone Mason program is one example. Separate occupational safety rules apply to covered construction exposures.",
+        "workplaceBoundary": "The apprenticeship pathway and project sign-off serve different purposes. Specifications and applicable local requirements set who can approve a material substitution, inspection or change.",
+        "verificationTips": "Check the program for intake dates and credit. Ask the employer which duties are assigned first and which project approvals require another role.",
+        "officialLinks": [
+          {
+            "label": "California Stone Mason program",
+            "href": "https://dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=9490"
+          },
+          {
+            "label": "BLS masonry preparation",
+            "href": "https://www.bls.gov/ooh/construction-and-extraction/brickmasons-blockmasons-and-stonemasons.htm"
+          },
+          {
+            "label": "OSHA construction standard",
+            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1153"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask what training or reviews the first month includes",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Quarry",
+        "question": "Which tasks can trainees do during orientation, and what confirms readiness for later assignments?"
+      },
+      {
+        "label": "Stonework contractor",
+        "question": "What work gets reviewed with a first-year apprentice, and which records does the crew submit before a section is accepted?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Review two stone handoffs on paper in five minutes",
+    "summary": "Choose one track for the 2 p.m. snapshot. Write a short note covering the result, each exception and who approves and records the next decision. The paper supplies all criteria, quantities and role assignments. The links explain the material and project records.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Public stone and project references: ",
+    "publicLinks": [
+      {
+        "label": "North Carolina dimension stone overview",
+        "href": "https://www.deq.nc.gov/nc-aggregate-and-dimension-stone"
+      },
+      {
+        "label": "GSA limestone sample and approval reference",
+        "href": "https://www.gsa.gov/orphaned/gsa-home-page/real-estate/preservation-specifications/installation-of-new-limestone-to-match-existing"
+      }
+    ],
+    "factSummaryHeading": "Simulated handoff sheets: ",
+    "factSummary": "A. Quarry lot Q-52 lists blocks L1, L2 and L3 for a rough-stock request that requires at least 72 inches of recorded length plus a complete source tag. L1 is 74 inches with a complete tag. L2 is 71 inches with a complete tag. L3 is 76 inches with its tag missing. The request has no release recorded. Only the quarry quality lead may approve stock release. The lot clerk records each approved release.\n\nB. Masonry closeout M-19 lists three wall sections. The contract record requires a finish sample approved for the named section before the crew can request its review. East has a dated approved East sample. West references the same sample, but its approval names East only. North lists a submitted North sample awaiting a decision. In this example only the assigned project reviewer can approve use of a sample for an additional wall section. The site coordinator records that decision.",
+    "taskA": {
+      "title": "Prepare the rough-stock disposition note",
+      "instruction": "Identify which block meets both paper prerequisites. Explain each remaining block separately and say whether there is an authorized release. Identify the approval owner and recorder."
+    },
+    "taskB": {
+      "title": "Prepare the finish review status",
+      "instruction": "Identify which section already meets the sample prerequisite to request review. Preserve the difference between wrong scope and pending approval. Identify who may authorize added scope and who logs that decision."
+    },
+    "rubricTitle": "Check the review note",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Meet both shared checks and the two checks for your track. Each open item needs a distinct reason.",
+    "rubricItems": [
+      "Both: Name the record and 2 p.m. snapshot.",
+      "Both: Name the approver and recorder and leave the next decision in its documented status.",
+      "Track A: Give the block that satisfies both prerequisites.",
+      "Track A: Distinguish the documented short length from the missing tag.",
+      "Track B: Identify the only section with sample approval in scope.",
+      "Track B: Distinguish West's out-of-scope sample from North's undecided sample."
+    ],
+    "sampleAnswerALabel": "Quarry stock review: ",
+    "sampleAnswerA": "At 2 p.m., Q-52 shows only L1 meeting both paper conditions, with a length of 74 inches and a complete tag. L2 has a complete tag but is one inch short of the required recorded length. L3 meets the length condition but its source tag is missing. No release appears on the request. The quarry quality lead has authority to approve stock release, and the lot clerk records any approved release.",
+    "sampleAnswerBLabel": "Masonry sample review: ",
+    "sampleAnswerB": "At 2 p.m., the M-19 closeout shows only East meeting the approved-sample prerequisite to request section review. West cites a sample approved solely for East, and North submitted a correctly named sample whose decision is pending. I would leave both West and North open and keep section acceptance separate from sample approval. The assigned project reviewer approves any extension of sample scope and the site coordinator records the authorized decision for the specific section."
+  },
+  "checklist": {
+    "title": "Check the work you want to repeat",
+    "summary": "Choose a skill to demonstrate and a working condition to verify at a quarry or stonework employer.",
+    "skillsHeading": "Skills to test with records",
+    "skillsOptions": [
+      {
+        "id": "lot",
+        "label": "Trace a block to its source record",
+        "summary": "Link a block tag, measured size and reviewer so a second reader can check what is eligible.",
+        "interviewQuestions": [
+          "What does an acceptable block handoff include on this crew?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "finish",
+        "label": "Read a finish approval within its scope",
+        "summary": "Separate an appearance reference from a decision to use that finish in another part of a building.",
+        "interviewQuestions": [
+          "How do apprentices learn to use samples and note sections that need review?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "evidence",
+        "label": "Carry an unresolved condition forward",
+        "summary": "Show where the evidence stops and which person receives the next review.",
+        "interviewQuestions": [
+          "Which decisions still need sign-off after the work is handed over?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions that shape the working day",
+    "conditionsOptions": [
+      {
+        "id": "quarry",
+        "label": "Work around quarry schedules and equipment",
+        "summary": "Check first-shift hours, commute, available training and what trainees actually handle.",
+        "interviewQuestions": [
+          "Which tasks are assigned under supervision in the first month?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "building",
+        "label": "Take on site-specific physical work",
+        "summary": "Check how the role divides repair and new construction and how sites move through the year.",
+        "interviewQuestions": [
+          "How often do projects require travel, lifting or work at heights?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "progression",
+        "label": "Find time to learn the core occupation",
+        "summary": "Ask what portion of the week brings supervised learning versus general support.",
+        "interviewQuestions": [
+          "What evidence shows that trainees are taking on new responsibilities?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who checks the work of new hires and how often?",
+      "How does a change of project or season affect your recorded hours?"
+    ],
+    "crossTrackNote": "Compare the material you want to work with, the environment you can sustain and the kind of training the employer can support.",
+    "offlinePrintHint": "Bring a short record example and two questions about the duties you would be assigned."
+  },
+  "tools": {
+    "title": "Keep exploring the next decision",
+    "summary": "Use the resource that matches your question about interest, conditions, trade options or preparation.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "title": "Explore practical and visual interests",
+        "description": "See which kinds of activities you are drawn to.",
+        "purposeHint": "Use to identify what to investigate in the two jobs.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "tone": "neutral"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "title": "Compare the kinds of workplace you prefer",
+        "description": "Explore preferred activities, work style and setting.",
+        "purposeHint": "Use when the daily conditions are still unresolved.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "tone": "accent"
+      },
+      {
+        "id": "compare",
+        "badge": "Two occupations",
+        "meta": "Career comparison",
+        "title": "Compare another pair of trades",
+        "description": "Set side by side the duties and entry routes of two exact roles.",
+        "purposeHint": "Use when you can name another plausible path.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "tone": "neutral"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "title": "Record your training and shift questions",
+        "description": "Save specific questions about the site, work and supervision.",
+        "purposeHint": "Use before contacting an employer or training sponsor.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet",
+        "tone": "neutral"
+      }
+    ],
+    "profileLinksLabel": "Read both roles in detail",
+    "profileLinks": [
+      {
+        "label": "Rock Splitters, Quarry",
+        "href": "/en/career/jobs/rock-splitters-quarry"
+      },
+      {
+        "label": "Stonemasons",
+        "href": "/en/career/jobs/stonemasons"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "overlap",
+      "question": "Does quarry stone experience prepare me to build a stone wall?",
+      "answer": "Quarry work can build familiarity with stone variation, dimensions and records. Building a wall adds plan interpretation, masonry skills and work within a project inspection process. Seek supervised training that includes installations and find out whether prior work counts toward any sponsor's requirements."
+    },
+    {
+      "id": "salary",
+      "question": "How should I choose between a quarry offer and an apprentice offer?",
+      "answer": "Compare guaranteed base pay and training pay with the hours you can count on nearby. A quarry grade may reflect assigned scope or qualifications. A masonry program may tie wage steps to training progress, with actual raises governed by the written terms. Ask whether a beginner rotates into core work or mainly repeats support tasks. Convert same-area, like-level offers to comparable paid weeks and account for travel, benefits and class costs."
+    },
+    {
+      "id": "entry",
+      "question": "Which route has a formal school requirement?",
+      "answer": "In BLS Table 1.2, the typical preparation for quarry rock splitters is no formal credential, no related work experience and short-term on-the-job training. For stonemasons, BLS lists a high school diploma or equivalent, no related work experience and apprenticeship. These are national preparation categories. The California Stone Mason program lists no formal educational prerequisite, and the Kansas quarry example prefers equipment experience. Check the named intake and the training for your assignment."
+    },
+    {
+      "id": "scope",
+      "question": "Is a quarry release useful as proof that stonework passed inspection?",
+      "answer": "A release can identify the raw material and an order that it may be supplied to. A building inspection asks what was delivered under the contract in its actual location. Keep the quarry record, sample decision and installed section status separate."
+    },
+    {
+      "id": "environment",
+      "question": "Which work puts more time outside?",
+      "answer": "Both jobs can involve substantial outside time. The quarry schedule can center on one operating location and masonry can move across construction sites. An indoor processing department or a covered building project can change the picture. Get the actual assignment and seasonal schedule."
+    },
+    {
+      "id": "automation",
+      "question": "Can digital tools help these jobs in 2026?",
+      "answer": "A spreadsheet can help compare recorded block dimensions and flag a missing tag, and a digital drawing or submittal log can make the applicable sample easier to find. A form can carry a reviewer field. The assigned people still confirm the material and the record's source and decide whether the job or scope meets the requirement. No feature confirms actual adoption or site readiness."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupations, materials and hiring",
+      "links": [
+        {
+          "label": "O*NET quarry rock splitters",
+          "href": "https://www.onetonline.org/link/summary/47-5051.00"
+        },
+        {
+          "label": "O*NET stonemasons",
+          "href": "https://www.onetonline.org/link/details/47-2022.00"
+        },
+        {
+          "label": "BLS masonry workers",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/brickmasons-blockmasons-and-stonemasons.htm"
+        },
+        {
+          "label": "Quarry hiring",
+          "href": "https://earthworksstone.com/blog/career/quarry-laborer-sawyer/"
+        },
+        {
+          "label": "NC DEQ dimension stone",
+          "href": "https://www.deq.nc.gov/nc-aggregate-and-dimension-stone"
+        },
+        {
+          "label": "BLS typical preparation, Table 1.2",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "National U.S. wage evidence",
+      "links": [
+        {
+          "label": "Quarry splitter national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-5051.00"
+        },
+        {
+          "label": "Stonemason national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2022.00"
+        },
+        {
+          "label": "May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "Training, workplace scope and project records",
+      "links": [
+        {
+          "label": "Mine training scope",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title30-vol1/pdf/CFR-2025-title30-vol1-sec46-1.pdf"
+        },
+        {
+          "label": "Construction silica standard",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1153"
+        },
+        {
+          "label": "California Stone Mason apprenticeship",
+          "href": "https://dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=9490"
+        },
+        {
+          "label": "GSA limestone reference",
+          "href": "https://www.gsa.gov/orphaned/gsa-home-page/real-estate/preservation-specifications/installation-of-new-limestone-to-match-existing"
+        }
+      ]
+    }
+  ]
+}

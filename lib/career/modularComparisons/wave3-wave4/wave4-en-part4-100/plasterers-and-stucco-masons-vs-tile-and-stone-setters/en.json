@@ -1,0 +1,605 @@
+{
+  "pairId": "plasterers-and-stucco-masons-vs-tile-and-stone-setters",
+  "locale": "en",
+  "title": "Plasterers and Stucco Masons vs. Tile and Stone Setters: Finish a Surface or Set the Pattern?",
+  "shortTitle": "Plasterers and Stucco Masons vs. Tile and Stone Setters",
+  "description": "Compare plaster, stucco and tile work by tools, conditions, U.S. pay and apprenticeship. Try short mock-up or tile-lot review exercises.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Look at an entry wall after the window trim has gone in, then look down at the patterned floor. The wall has a continuous finish that must look consistent around the opening. The floor is a set of pieces that must line up across the doorway. Plasterers and stucco masons prepare and finish the continuous surface. Tile and stone setters lay out and set individual units, then inspect the resulting pattern, joints and appearance. Choose by the type of work you want to check and the working position you can sustain.",
+    "roleA": {
+      "badgeTitle": "Finish a continuous surface",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Plasterer, Stucco Mason",
+      "keywords": "Metal lath, substrate, mock-up, finish coat"
+    },
+    "roleB": {
+      "badgeTitle": "Set the pieces into a whole",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Tile Installer, Tile Mechanic, Tile and Marble Setter",
+      "keywords": "Layout datum, grout joint, lippage, tile lot"
+    },
+    "interviewBoundaryTitle": "Ask which check comes back to your bench",
+    "interviewBoundaryQuestions": [
+      "When the finish mock-up is approved but the wall backing still has an open inspection item, which decision belongs to the plaster crew?",
+      "When the room dimensions force a layout change at the threshold, who draws and approves it before the setter starts?"
+    ],
+    "riasecBoundaryNote": "The pinned interest profiles put both roles in Holland RCA order. Identical initials leave plenty of room for differences in tolerance for kneeling, surface finishing, drawing review and work at height."
+  },
+  "topology": {
+    "title": "Read the finish package before the wall and floor split",
+    "summary": "Each crew reads the finish schedule and checks the condition it receives. The plaster crew carries an approved finish sample across a surface. The tile crew carries a layout and material selection across a pattern of discrete pieces.",
+    "ariaLabel": "Three checks for plasterwork and three checks for tilework",
+    "leftZoneTitle": "Plaster and stucco",
+    "rightZoneTitle": "Tile and stone",
+    "centerZoneTitle": "Finish schedule and receiving condition",
+    "upperBridge": {
+      "title": "Before covering",
+      "line1": "Identify backing, area and document version",
+      "line2": "Keep defects with the correct location"
+    },
+    "lowerBridge": {
+      "title": "Before closing",
+      "line1": "Tie sample and inspection to the work area",
+      "line2": "Keep proposed changes visible until approved"
+    },
+    "leftSteps": [
+      {
+        "title": "Read the substrate and limits",
+        "detail": "The drawings show where the finish stops and what it covers. Metal lath, a solid backing and an existing repair area call for different checks. Note an open condition before covering makes it harder to inspect."
+      },
+      {
+        "title": "Check the sample against the schedule",
+        "detail": "A mock-up can establish the target texture, color and a control joint detail. Use its actual revision and approval state to tell the crew which surface the reference belongs to."
+      },
+      {
+        "title": "Record finish and closeout",
+        "detail": "Review the completed surface, joint locations and edges at adjacent finishes. Name the accepted sample on the closeout record. Flag any missing backing check separately from appearance."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Check receiving surfaces",
+        "detail": "Confirm which wall or floor is ready for the specified covering. Record any gap in the substrate release or waterproofing documentation where the project requires it."
+      },
+      {
+        "title": "Review layout and quantities",
+        "detail": "Tie the layout datum to a feature such as a doorway or a grid line. Use the specified groups of tile or stone, grout joints and transitions. Confirm that a late delivery fits the approved material selection."
+      },
+      {
+        "title": "Review the completed pattern",
+        "detail": "Inspect joint appearance, lippage where relevant and the transitions shown on the drawings. Record mismatches by location. Leave material substitutions or layout changes with the approval owner."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work that takes up your day",
+    "summary": "The first five rows cover the result, tools, daily conditions, error costs and transferable skills. Expand for entry, approval and employer settings.",
+    "roleAColumn": "Plasterers and Stucco Masons",
+    "roleBColumn": "Tile and Stone Setters",
+    "expandButtonLabel": "Show three more rows: entry, approval and employer settings",
+    "collapseButtonLabel": "Hide three rows: entry, approval and employer settings",
+    "rows": [
+      {
+        "id": "result",
+        "dimension": "What a finished area gives the next crew",
+        "roleA": "A finished wall or ceiling has a continuous surface, texture and edges that agree with the selected finish. On repair work the hard part can be making the boundary visually disappear. For exterior stucco, the crew also needs to match the specified transitions and joints. Capture backing and mock-up evidence before it becomes difficult to inspect.",
+        "roleB": "A finished surface of tile or stone joins several units into a visual whole. The setter checks the field and edges as a single layout. A doorway may need a transition piece, while natural stone work can add a sample and appearance review. A joint that looks fine in isolation can still interrupt the pattern across the room.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Expect to see trowels, floats, straightedges, the specified finish material and in some jobs a spray rig. Metal lath is a backing in certain assemblies. Sample panels record a finish selection. The tools that form an even plane differ from the paperwork that says which plane and finish belong to that wall.",
+        "roleB": "Layout and checking can use tape, a level or straightedge, a chalk line, spacers and a notched trowel. Saws may appear on the shop or site tool list. Start by reading the receiving surface, bonding products, tile lot and design drawing. Tool access alone says little about who can revise a tile pattern.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Conditions that can make you leave",
+        "roleA": "Overhead finishing and exterior work can involve posture changes, access equipment and keeping focused through a full wall run. Exterior schedules can change with site access or weather restrictions. Interior decorative work can bring closer scrutiny in finished rooms. Ask how access, material staging and surface inspection are set up on a typical project.",
+        "roleB": "Hours kneeling, moving boxes or slabs and checking many joints can make a job physically tiring even when it stays indoors. The area may be unavailable to other crews until the project permits traffic. Compare work on walls, showers and floors, and ask which parts of the week involve lifting or work close to the ground.",
+        "defaultVisible": true
+      },
+      {
+        "id": "rework",
+        "dimension": "What an error can cost",
+        "roleA": "A substrate fault under a good-looking finish can be missed until access becomes difficult. A sample could match the specified color but belong to a superseded design. Use the backing inspection and finish sample records together. A correction that changes the face treatment can reach beyond the small patch that first drew attention.",
+        "roleB": "A change in lot, alignment or floor level can become visible over an entire run of pieces. Taking out a failed unit can affect nearby joints or other layers. Record where the pattern changed and keep measurements linked to a fixed reference. An early layout question is a different decision from labeling a completed surface as needing rework.",
+        "defaultVisible": true
+      },
+      {
+        "id": "transfer",
+        "dimension": "What carries across crafts",
+        "roleA": "A setter who knows how to read substrate checks and protect work around openings has useful habits. Plaster adds continuity of plane and texture through a broader surface. A flat drawing cannot substitute for supervised finishing because the visual result depends on choices a lead will want to see in a sample.",
+        "roleB": "A plasterer already knows how to protect adjacent surfaces and identify inconsistent backing. Tile adds layout choices, handling units and inspecting relative edges for lippage. Ask to compare a straight run with a doorway or a change of pattern. The work gains complexity when several geometric constraints meet.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Look for the right first assignment",
+        "roleA": "A registered apprenticeship is one route into the trade. The Northern California program lists 48 months, age 18, high school/GED/equivalent and driving-record requirements. It does not list written or oral tests. Employer conditions may add a physical examination. A helper job may start with preparation and observation; ask when you'll be able to compare finish work with a sample.",
+        "roleB": "BLS describes on-the-job learning and apprenticeship routes. A California tile setter program lists 48 months, age 18, high school/GED/equivalent, physical requirements, a written test and an oral exam. Site duties can start with setting up and material handling. Find out when someone will teach you to review a layout and log a discrepancy.",
+        "defaultVisible": false
+      },
+      {
+        "id": "approval",
+        "dimension": "Decisions you'll need to hand off",
+        "roleA": "A crew can note its substrate and sample checks and report an exception. The designated authority can accept or reject a change to the finish schedule. A project may assign a quality reviewer to verify the backing before another trade covers it. Keep a finish-related request separate from a general building permit.",
+        "roleB": "A setter can mark where a layout fails to meet the approved boundary or where delivery lacks the specified material. The project owner of the layout, design or substitution decision has to resolve the change. Keep physical work, material acceptance and project approval distinct whenever a drawing gets revised.",
+        "defaultVisible": false
+      },
+      {
+        "id": "settings",
+        "dimension": "Employers and scope clues",
+        "roleA": "An exterior subcontractor may focus on stucco and the wall assembly interfaces. An interior specialist may emphasize plaster repair or decorative work. The vocabulary in the vacancy helps: sample texture, metal lath and finish coat point to different training from a job aimed at finishing drywall seams.",
+        "roleB": "A commercial finish contractor may employ setters for repeat floor patterns or wall systems. A remodeler can need more transition and client-facing work on small projects. Natural stone can change the way a crew selects and matches material. Structural masonry is a separate scope even if the project uses stone in both places.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "An entrance renewal meets two hold points",
+    "summary": "A library is renewing its entry. Outside, the finish sample is approved but the crew has no recorded backing inspection near a window. Inside, the tile team has a current layout but a different production lot has arrived. The customer's reopening date does not resolve either hold.",
+    "triggerLabel": "Two decisions pending: ",
+    "triggerBody": "The plaster team can identify the unverified location without covering it. The tile team can identify the delivery and leave its status undecided. Each holds a dated record the site lead can review without assuming the other trade is the cause of delay.",
+    "triggerCaveat": "This simulated project assigns its own review roles. These items are separate from the five-minute practice records.",
+    "rows": [
+      {
+        "stage": "Confirm backing evidence",
+        "roleLabel": "Plaster or stucco crew",
+        "tone": "roleA",
+        "verifiedFacts": "The approved texture reference is identified. The backing check is missing at the designated opening.",
+        "openGaps": "Condition of the backing at that opening and any correction remain open.",
+        "actionAndApproval": "The crew records the gap. The assigned inspector performs the separate backing inspection. The project quality lead verifies the evidence and approves the release of that area. The foreman records the release and assigns the work only after it exists."
+      },
+      {
+        "stage": "Resolve the delivery",
+        "roleLabel": "Tile or stone crew",
+        "tone": "roleB",
+        "verifiedFacts": "The current layout is identified and the received lot number differs from the selection recorded on the project.",
+        "openGaps": "Acceptance of this lot and any visible difference still need a decision.",
+        "actionAndApproval": "The setter records the mismatch. The designated specifier approves a proposed substitution after the project review. The assigned materials clerk updates the approved lot record. The foreman checks the updated record before assigning placement."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes the two holds?",
+    "recoveryAcceptanceCriteria": "The plaster packet shows which opening was inspected, the evidence and approved release. The tile packet shows the accepted material, named layout and approval record. Each crew can proceed through its assigned authority when its own conditions are met.",
+    "defenseLayerNote": "A sample is evidence about a finish. A backing inspection is evidence about a receiving condition. A receiving ticket identifies delivered material. When those records are separate, a delay can be narrowed to whoever owns the missing decision."
+  },
+  "payAndCerts": {
+    "title": "Compare employee pay and the way you get qualified",
+    "summary": "Expect substantial overlap in employee wages. A job's guaranteed calendar and training scope matter as much as a headline rate.",
+    "salaryHeading": "May 2025 U.S. employee wage distributions",
+    "salaryBody": "Tile and stone setters at the 75th percentile earn $33.76 per hour, above the plasterer median of $27.72. In May 2025 national OEWS, P10/P25/P50/P75/P90 was $19.02/$23.06/$27.72/$34.28/$46.50 for Plasterers and Stucco Masons (47-2161), and $17.86/$21.73/$26.77/$33.76/$41.40 for Tile and Stone Setters (47-2044). Both are detailed occupations in the same U.S. release and USD per hour. The national medians differ by $0.95 per hour. They are employee gross straight-time wages as defined by the survey, excluding overtime premiums, shift differentials and employer benefit costs. Self-employment and local price differences are outside this comparison.\n\nAn employer can pay an apprentice hourly with scheduled steps and may post separate public-work rates when applicable. Scope can affect how the employer places a worker on the pay scale. Ask what changes from preparing a wall to checking a finished mock-up, or from staging tile to checking a layout. Independent remodelers may quote room or job prices. That price still has to cover shop or vehicle costs, materials, setup, cleanup and booked time. Confirm how time in class or training affects the paid week.\n\nFor two offers in the same place and at the same stage, compare guaranteed paid hours first. Add written shift or overtime provisions, employer benefits, commute and tools or fees separately. Include short weeks and time before a new site starts. Compare a paid apprenticeship and any tuition-funded course through year five by listing training payments, reduced work time, costs after aid and debt balances. A higher hourly rate can buy fewer dollars over a year if projects or site access leave paid shifts unfilled.",
+    "certs": [
+      {
+        "name": "Registered apprenticeship and admission",
+        "officialScope": "A registered apprenticeship pairs paid supervised work with related instruction. California's state listings identify what particular programs require. The Northern California plaster example and the La Verne tile example have different documentation and testing.",
+        "workplaceBoundary": "Program selection, completing an apprenticeship, job grade and final project sign-off are distinct. A company might train helpers through another supervised route.",
+        "verificationTips": "Read the program's admission table and confirm local proof, available training shifts and progress criteria before paying for a course.",
+        "officialLinks": [
+          {
+            "label": "California plasterer program",
+            "href": "https://www.dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=9737"
+          },
+          {
+            "label": "California tile setter program",
+            "href": "https://www.dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=115"
+          },
+          {
+            "label": "California apprenticeship application overview",
+            "href": "https://www.dir.ca.gov/databases/das/descofappr.html"
+          }
+        ]
+      },
+      {
+        "name": "Contracting scope and public-work classification",
+        "officialScope": "California lists C-35 Lathing and Plastering and C-54 Ceramic and Mosaic Tile as separate contractor classifications. Washington uses contractor registration and has separate public-work scope listings. Neither system can be read as a license permission for every person employed on a crew.",
+        "workplaceBoundary": "Check whether you will work for a contractor or offer to perform the work independently. Scope for tile and interior slabs under C-54 does not include structural partition tile. A public-work wage classification does not appoint the inspector or approve a change.",
+        "verificationTips": "Confirm the business scope with the appropriate state authority and read the project award before committing to who will provide which part of the work.",
+        "officialLinks": [
+          {
+            "label": "California C-35",
+            "href": "https://www.cslb.ca.gov/about_us/library/licensing_classifications/Licensing_Classifications_Detail.aspx?Class=C35"
+          },
+          {
+            "label": "California C-54",
+            "href": "https://www.cslb.ca.gov/about_us/library/licensing_classifications/Licensing_Classifications_Detail.aspx?Class=C54"
+          },
+          {
+            "label": "Washington business registration",
+            "href": "https://www.lni.wa.gov/agency/small-business/business-requirements"
+          },
+          {
+            "label": "Washington public-work scopes",
+            "href": "https://lni.wa.gov/licensing-permits/public-works-projects/scopes-of-work"
+          }
+        ]
+      },
+      {
+        "name": "Employer training for site conditions",
+        "officialScope": "Construction silica requirements cover relevant dust exposures. OSHA's construction guidance discusses stationary tile saws within the listed stationary masonry saw category. A job title does not show which covered task an individual will perform.",
+        "workplaceBoundary": "Employers remain responsible for work conditions and applicable training. Tile and plaster employees can face different hazards depending on tools, access and materials.",
+        "verificationTips": "Ask which site conditions are part of the new hire's assignment and what the employer reviews with workers before tool or equipment use.",
+        "officialLinks": [
+          {
+            "label": "OSHA construction silica guidance",
+            "href": "https://www.osha.gov/silica-crystalline/construction-info"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about starting work and changing roles",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Plaster path",
+        "question": "When do new employees go from protection and prep to trying a finish under inspection?"
+      },
+      {
+        "label": "Tile path",
+        "question": "When can a trainee use the layout and report problems instead of staging all day, and what happens to the pay grade?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Keep the finish packet honest in five minutes",
+    "summary": "Pick one track. Review the 10 a.m. mock-up or tile delivery records on paper. Write a short handoff. The numbers are supplied only for this simulated packet.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Public trade references: ",
+    "publicLinks": [
+      {
+        "label": "O*NET plaster and stucco task descriptions",
+        "href": "https://www.onetonline.org/link/details/47-2161.00"
+      },
+      {
+        "label": "O*NET tile and stone setter task descriptions",
+        "href": "https://www.onetonline.org/link/details/47-2044.00"
+      }
+    ],
+    "factSummaryHeading": "Simulated paper packet: ",
+    "factSummary": "A: Wall W-4 on drawing Rev C lists Sample S2 for 120 sq ft. The log shows 75 sq ft with substrate clearance and 45 sq ft marked pending. The texture approval for Sample S2 exists. The job requires both checks on each area. The quality lead approves the area release and the foreman marks the release on the work record. No approval is entered for the 45 sq ft.\n\nB: Floor F-7 drawing Rev D requires 40 cartons from approved Lot M. The receipt lists 32 cartons of Lot M and 8 of Lot N. The finish reviewer must approve a substitution before the materials clerk updates the accepted-lot record. There is no decision on Lot N. Receipt counts are not a layout check.",
+    "taskA": {
+      "title": "Report the open wall release",
+      "instruction": "Give the cleared and pending area and the cleared fraction. Name the record that could release the rest and identify both roles."
+    },
+    "taskB": {
+      "title": "Report the approved-lot shortfall",
+      "instruction": "Give the matching count, shortfall and matching fraction. Keep the delivered alternative visible and identify its review and recording roles."
+    },
+    "rubricTitle": "Check your note",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Meet both shared checks and both checks for your chosen track. All four are needed.",
+    "rubricItems": [
+      "Both: Name the record, 10 a.m. snapshot and controlling drawing revision.",
+      "Both: Keep the open decision visible and give approval and recording roles.",
+      "Track A: Give cleared and pending area and cleared share of 120 sq ft.",
+      "Track A: Separate the texture approval from the missing area release.",
+      "Track B: Give matching cartons, shortfall and matching share of 40 cartons.",
+      "Track B: Distinguish Lot N delivery from substitution approval."
+    ],
+    "sampleAnswerALabel": "Wall release note: ",
+    "sampleAnswerA": "At 10 a.m., the log for wall W-4 on drawing Rev C records substrate clearance for 75 of 120 sq ft, or 62.5%, with 45 sq ft pending. The approved S2 texture applies to the specified wall. It does not supply clearance for the remaining area. The missing evidence is a substrate clearance record tied to that 45 sq ft on Rev C. After it is available, the quality lead can approve the area release and the foreman marks that approval on the work record. I would keep the 45 sq ft marked pending.",
+    "sampleAnswerBLabel": "Tile delivery note: ",
+    "sampleAnswerB": "At 10 a.m., F-7 Rev D has 32 of 40 cartons from approved Lot M, or 80%. It is short 8 approved-lot cartons. Lot N contributes 8 delivered cartons but has no substitution decision, so there are still only 32 matching cartons. The receipt establishes what arrived. It cannot accept the alternative lot or check the layout. The finish reviewer approves any substitution. If that approval is recorded, the materials clerk can update the accepted-lot record. Until then, I leave Lot N pending."
+  },
+  "thirtyDayPlugin": {
+    "title": "Make a finish-work portfolio without a jobsite",
+    "badge": "Portfolio",
+    "summary": "Use public original documents or the supplied field prompts. Your entries are simulated paper records and remain separate from any permit, inspection or construction activity.",
+    "tracks": [
+      {
+        "id": "plaster",
+        "title": "Plaster and stucco records",
+        "badge": "Plaster",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Finish schedule outline. Use the UFGS stucco sample section or these headers: area, color, texture, control joint and sample ID. Make an interior and exterior example with distinct references. Identify which entries come from design rather than the crew."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Backing and finish map. Read the O*NET task section or use substrate check, protection, finish coat and cleanup as anchors. Sketch which stages leave a visible output. Tag anything that another worker must inspect before it is covered."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Mock-up revision log. Compare two invented sample approvals using the Bay County document or its format: texture and color samples, review, conditional mock-up acceptance. Record the revision and a visible status for each. A second reader should identify which finish is current."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Entry worksheet. Read California DIR's plasterer listing and map program education, driving records and physical requirements. Add one paid-training and one supervision question to verify with the sponsor."
+          }
+        ]
+      },
+      {
+        "id": "tile",
+        "title": "Tile and stone records",
+        "badge": "Tile",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Drawing-input index. Read UFGS's finish pattern and surface check entries or use area, material, drawing, substrate and prior-trade readiness. Make a worksheet showing whether each input comes from the schedule, a release or a layout request."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Transition brief. From a made-up hallway plan and O*NET's layout tasks, label two backing types, one doorway datum and the visible border. Write two questions for the designer. Keep dimensions unspecified where the answer requires a decision."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Material lot register. Build a three-lot inventory from an invented receiving note. Mark the approved samples, delivered counts and supplier responses. Use separate columns that let the reader distinguish quantity coming off the truck from approved availability."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Program comparison. Use California DIR and the BLS entry page. Make a qualification card that distinguishes the employer's on-the-job pathway, the named sponsor's screening and the separate contractor classification. Record who can verify each category."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and site conditions on separate lists",
+    "summary": "Choose what you could demonstrate today. Then decide which site conditions you want to see before accepting work.",
+    "skillsHeading": "Things you can show",
+    "skillsOptions": [
+      {
+        "id": "finish",
+        "label": "Follow a finish sample across a wall",
+        "summary": "Identify the sample, location and revision, then document a check in a short note.",
+        "interviewQuestions": [
+          "What sample or room will I learn on first?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "layout",
+        "label": "Read the layout at an edge",
+        "summary": "Tell whether the doorway lines up with a fixed datum and which dimensions need a field check.",
+        "interviewQuestions": [
+          "Which part of the layout would you expect a new setter to explain?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "handoff",
+        "label": "Leave the defect in the right record",
+        "summary": "Give the next worker enough detail to locate and route the issue.",
+        "interviewQuestions": [
+          "Can I see an example of a hold from last week and how it was closed?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Things you need from the job",
+    "conditionsOptions": [
+      {
+        "id": "access",
+        "label": "A realistic access and weather plan",
+        "summary": "Find out how the crew handles weather days and who arranges access to raised or hard-to-reach surfaces.",
+        "interviewQuestions": [
+          "How often does the week change when an area is unavailable?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "layout-day",
+        "label": "Time to work at floor level",
+        "summary": "Ask how the crew divides kneeling, moving materials and layout checks during the day.",
+        "interviewQuestions": [
+          "What would a shift on a floor job look like, including material handling?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "support",
+        "label": "Protected time for training",
+        "summary": "A work tour can show who demonstrates the task, who reviews it and whether a new employee gets feedback.",
+        "interviewQuestions": [
+          "Who trains and reviews me when the job moves from one site to another?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which work is guaranteed in the first month?",
+      "What example tells you a trainee can move beyond preparation?"
+    ],
+    "crossTrackNote": "Watch the work and the response to problems. A promising sample can coexist with an unsuitable schedule or access pattern.",
+    "offlinePrintHint": "Bring two questions from the list to a site tour or apprentice intake."
+  },
+  "tools": {
+    "title": "Choose one step after reading the packet",
+    "summary": "Pick the route that answers your remaining question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "title": "Explore construction interests",
+        "description": "See which work types hold your attention.",
+        "purposeHint": "Use while deciding among job families.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "tone": "neutral"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "title": "Check your preferred daily conditions",
+        "description": "Compare activity and workplace preferences.",
+        "purposeHint": "Use when weather exposure, travel or getting work checked will affect your choice.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "tone": "accent"
+      },
+      {
+        "id": "compare",
+        "badge": "Two jobs",
+        "meta": "Career comparison",
+        "title": "Compare neighboring trades",
+        "description": "Use two other job titles if your search is widening.",
+        "purposeHint": "Use when you have a second clear pair.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "tone": "neutral"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "title": "Record the site questions",
+        "description": "Keep qualifications, shift conditions and a sample of work you want to see.",
+        "purposeHint": "Use before a talk with an employer or program sponsor.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet",
+        "tone": "neutral"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Plasterers and Stucco Masons",
+        "href": "/en/career/jobs/plasterers-and-stucco-masons"
+      },
+      {
+        "label": "Tile and Stone Setters",
+        "href": "/en/career/jobs/tile-and-stone-setters"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "differences",
+      "question": "Is plaster or stucco work just another kind of tile installation?",
+      "answer": "Plaster or stucco creates a continuous surface. Tile and stone work assembles discrete pieces into a finish. The jobs overlap at substrate readiness, surface protection and trade scheduling. If you like comparing a broad texture to an approved sample, look into plaster. If you like lining up a repeating pattern through a doorway and inspecting piece-to-piece transitions, look into tile layout."
+    },
+    {
+      "id": "pay",
+      "question": "What determines the money in each job before I have an offer?",
+      "answer": "Start with a paid hourly base and guaranteed hours for employee work. Apprentices may have written pay steps, and job or shift terms can add differentials. Ask what grade covers independent finish review or resolving a layout exception, and what training moves a worker there. A job limited to carrying bags or boxes may offer limited exposure to that responsibility. Compare training pay, paid weeks, tools, travel, benefits and overtime for comparable local roles. A per-room or square-foot price for independent work needs materials, protection, overhead and labor costs removed to compare earnings."
+    },
+    {
+      "id": "entry",
+      "question": "Do both trades require the same apprenticeship?",
+      "answer": "Either role can have an apprenticeship, but sponsors set specific admission and work standards. The California plaster example asks for proof of driving records, while the tile example lists written and oral tests. A worker can gain experience on a job before taking on more scope. Check which part of the finished work you will learn, who watches it and what counts toward progression."
+    },
+    {
+      "id": "contracting",
+      "question": "Does learning both crafts give me permission to take a job for both?",
+      "answer": "It depends on whether you are working as an employee within someone's assigned scope or contracting for the work. California separates lathing and plastering from ceramic and mosaic tile classifications. Washington separately describes specialty contractor registration and public-work wage scopes. Ask which business is responsible and what scope applies to its contract, rather than treating a previous job title as a license."
+    },
+    {
+      "id": "automation",
+      "question": "What can estimating or AI tools do in 2026?",
+      "answer": "A takeoff tool can help count repeated drawing symbols and measure marked areas. That helps both trades build a material review. A current drawing, the observed receiving surface and a signed change still need people to check them. Someone must recognize a change at the corner, unfinished backing or a substituted material. A drawing-tool capability does not show how much of either job an employer could replace."
+    },
+    {
+      "id": "finish",
+      "question": "What if the installed surface looks different from the intended finish?",
+      "answer": "Check the approved sample or layout and verify that it applies to the work area. A plaster issue can involve texture or a control joint. A tile issue can involve a changed lot or lippage near a transition. Record the observed location and submit a clear review request. The assigned approval owner decides whether the work needs correction or a documented change."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Occupations and entry routes",
+      "links": [
+        {
+          "label": "O*NET plasterers and stucco masons",
+          "href": "https://www.onetonline.org/link/details/47-2161.00"
+        },
+        {
+          "label": "O*NET tile and stone setters",
+          "href": "https://www.onetonline.org/link/details/47-2044.00"
+        },
+        {
+          "label": "BLS flooring and tile/stone outlook",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/tile-and-marble-setters.htm"
+        },
+        {
+          "label": "California plasterer apprenticeship",
+          "href": "https://www.dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=9737"
+        },
+        {
+          "label": "California tile apprenticeship",
+          "href": "https://www.dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=115"
+        },
+        {
+          "label": "California entry overview",
+          "href": "https://www.dir.ca.gov/databases/das/descofappr.html"
+        },
+        {
+          "label": "U.S. Department of Labor registered apprenticeship",
+          "href": "https://www.dol.gov/sites/dolgov/files/VETS/files/Registered-Apprenticeship-Two-Pages-062323.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "U.S. wage tables and scope to perform work",
+      "links": [
+        {
+          "label": "May 2025 plaster wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2161.00"
+        },
+        {
+          "label": "May 2025 tile wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2044.00"
+        },
+        {
+          "label": "BLS May 2025 OEWS survey methodology",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "California lathing and plastering contractor scope",
+          "href": "https://www.cslb.ca.gov/about_us/library/licensing_classifications/Licensing_Classifications_Detail.aspx?Class=C35"
+        },
+        {
+          "label": "California ceramic and mosaic tile contractor scope",
+          "href": "https://www.cslb.ca.gov/about_us/library/licensing_classifications/Licensing_Classifications_Detail.aspx?Class=C54"
+        },
+        {
+          "label": "Washington business registration requirements",
+          "href": "https://www.lni.wa.gov/agency/small-business/business-requirements"
+        },
+        {
+          "label": "Washington public-work scopes",
+          "href": "https://lni.wa.gov/licensing-permits/public-works-projects/scopes-of-work"
+        },
+        {
+          "label": "OSHA construction silica guidance",
+          "href": "https://www.osha.gov/silica-crystalline/construction-info"
+        }
+      ]
+    },
+    {
+      "id": "paper",
+      "title": "Finish specifications and takeoff",
+      "links": [
+        {
+          "label": "UFGS cement stucco sample-panel requirements",
+          "href": "https://www.wbdg.org/FFC/DOD/UFGS/09%2024%2023.pdf#page=6"
+        },
+        {
+          "label": "UFGS tiling finish and substrate requirements",
+          "href": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2030%2010.pdf#page=20"
+        },
+        {
+          "label": "Bay County library plaster specification",
+          "href": "https://www.baycountyfl.gov/DocumentCenter/View/7985/21-47-Public-Library-Window-Replacement?bidId=#page=94"
+        },
+        {
+          "label": "Autodesk 2D takeoff documentation",
+          "href": "https://help.autodesk.com/cloudhelp/ENU/Takeoff-Takeoff/files/Takeoff_2D_Sheets.html"
+        }
+      ]
+    }
+  ]
+}

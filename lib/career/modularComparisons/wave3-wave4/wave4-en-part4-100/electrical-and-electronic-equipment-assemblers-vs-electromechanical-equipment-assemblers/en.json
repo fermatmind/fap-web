@@ -1,0 +1,640 @@
+{
+  "pairId": "electrical-and-electronic-equipment-assemblers-vs-electromechanical-equipment-assemblers",
+  "locale": "en",
+  "title": "Electrical and Electronic Equipment Assemblers vs. Electromechanical Equipment Assemblers: Which Build Is Yours?",
+  "shortTitle": "Electronics Assembly vs. Electromechanical Assembly",
+  "description": "Compare U.S. electronics and electromechanical assembly by work records, entry paths and pooled pay. Try a five-minute paper quality handoff.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A reviewed controller can reach a second station while the finished unit still awaits a fit check. The next assembler needs evidence for the whole unit.\n\nElectrical and electronic equipment assemblers can build boards, harnesses, or complete electrical equipment and record checks against a work order. Electromechanical equipment assemblers can fit a motion or mechanical assembly, integrate it with electrical subassemblies, and record measurements or completed-unit checks against a drawing. Both can use drawings and write inspection records. In a mixed cell, one person can do both. Compare the workpiece, the record you produce, and the decision assigned to your station.",
+    "roleA": {
+      "badgeTitle": "Build the board, harness, or electrical unit",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Electronic assembler, electrical assembler, and assembler technician appear in U.S. occupational titles.",
+      "keywords": "PCBA, wire harness, work-order traveler, ESD"
+    },
+    "roleB": {
+      "badgeTitle": "Build and document the integrated unit",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Electromechanical assembler, mechanical assembler, and production associate appear in U.S. occupational titles.",
+      "keywords": "actuator, fixture, drawing revision, micrometer"
+    },
+    "interviewBoundaryTitle": "Two questions that show where your station ends",
+    "interviewBoundaryQuestions": [
+      "Can you describe the last board, harness, or electrical equipment order a new assembler finished and the review fields that person filled in?",
+      "At the integrated-unit station, which measurements would I record on my own and who would decide what to do with an out-of-tolerance or mismatched entry?"
+    ],
+    "riasecBoundaryNote": "The site places both tracks at Holland RCI, for Realistic, Conventional, and Investigative interests. The code describes preferences. Training, dexterity, safe work assignment, and demonstrated competence need their own evidence."
+  },
+  "topology": {
+    "title": "Follow the build record across the bench and the integration cell",
+    "summary": "A work-order traveler carries build history. The bill of materials (BOM) identifies the planned parts. Even when one screen shows both, evidence has to match the correct item and revision.",
+    "ariaLabel": "Three stages of electronics assembly and three stages of electromechanical assembly, connected by two quality handoffs",
+    "leftZoneTitle": "Electronics or electrical station",
+    "centerZoneTitle": "Product and evidence handoff",
+    "rightZoneTitle": "Electromechanical integration station",
+    "leftSteps": [
+      {
+        "title": "Identify the build",
+        "detail": "The order names an expected board or harness identifier, revision, and lot or serial. The station assignment determines which check the assembler documents."
+      },
+      {
+        "title": "Create the station record",
+        "detail": "Complete the assigned build or modification. A board or harness traveler can contain workstation checks, tied to the part or assembly coming out of the bench."
+      },
+      {
+        "title": "Hand off open items",
+        "detail": "Send the attributable result with the assembly. If the evidence belongs to another revision or its review is incomplete, report the mismatch so downstream staff see which evidence is still missing."
+      }
+    ],
+    "upperBridge": {
+      "title": "Board record follows the board",
+      "line1": "A recorded review can support the matching board or harness identifier and its assigned check.",
+      "line2": "The integration station still owns the evidence for completed-unit fit and any assigned later check."
+    },
+    "lowerBridge": {
+      "title": "Unit exception returns to its owner",
+      "line1": "The integration record identifies the unit, drawing revision, and exception before asking for a decision.",
+      "line2": "Quality or engineering determines the scope of any approved disposition; the authorized recorder enters it against the affected item."
+    },
+    "rightSteps": [
+      {
+        "title": "Read the unit and drawing",
+        "detail": "Bring the correct unit serial, drawing revision, and linked subassembly references together. The type of actuator, motor, instrument, or appliance determines the documents used at that employer."
+      },
+      {
+        "title": "Document fit and assigned checks",
+        "detail": "The assignment can include fixture evidence, dimensional records, or verification of the finished unit. Different results belong to different checks even when the display puts them next to each other."
+      },
+      {
+        "title": "Send a decision-ready record",
+        "detail": "Make the gap and its affected scope plain to the reviewer. The traveler should show where the result came from and whether the next move is still awaiting authorization."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What your station asks you to finish",
+    "summary": "The two job families overlap in some products and at some plants. Use the examples to test a specific posting. Find the workpiece, the first independent assignment, and the record someone checks before the unit moves.",
+    "roleAColumn": "Electrical and electronic equipment assembler",
+    "roleBColumn": "Electromechanical equipment assembler",
+    "expandButtonLabel": "Show 3 rows on employers, entry paths, and transfers",
+    "collapseButtonLabel": "Hide 3 rows on employers, entry paths, and transfers",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core output",
+        "roleA": "A built or modified electrical or electronic assembly with an attributable component or assembly review. Possible outputs include a printed circuit board assembly (PCBA), a harness, or an assembled electrical instrument. A recorded electrical check supports the check named in that record.",
+        "roleB": "A device or loaded frame with evidence for its physical fit and assigned verification. A motor, pump, appliance, or actuator build may have a mix of mechanical and electrical subassemblies. A completed-unit file can include measurement results and functional evidence. The production scope determines which pieces belong to the assembler.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Work-order travelers, schematics, BOMs and labels tell the assembler what belongs in the build and how the record follows it. Electronics benches can use electrostatic discharge (ESD) controls, magnification and meters. Employers assign the build methods and instrument use for a given product.",
+        "roleB": "Drawing revisions, parts lists and fixtures support assembly to a specified fit. A micrometer or caliper may belong to a measurement assignment. Records help the next person distinguish a completed measurement from an assembly status or a linked result inherited from upstream.",
+        "defaultVisible": true
+      },
+      {
+        "id": "friction",
+        "dimension": "Work environment and trade-offs",
+        "roleA": "Small-part handling and close visual inspection reward sustained attention. High-mix orders can require frequent document changes. Check bench setup, shift pattern, and rotation before committing.",
+        "roleB": "You may stand for assembly, handle larger parts with assigned support, or repeat dimensional checks under a schedule. Check how the shift rotates and where work waits for a fixture or reviewer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Authority and rework",
+        "roleA": "An assembler can record the checks assigned to their station and escalate missing evidence or a suspect match. A supervisor may coordinate the response; the approved quality or engineering route governs disposition and any authorized change. A recorded observation carries the scope of its actual check.",
+        "roleB": "A measurement or completed-unit test record supports the recorded result. The authority to accept a deviation, change the drawing, or order rework depends on the employer’s designated role. When a product misses an acceptance condition, ask who decides disposition and who can record it in the file.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Employers and production settings",
+        "roleA": "Electronics manufacturers and contractors can hire for boards, cables, modules or box build. Electrical equipment shops can also have motors or battery equipment. Check whether the station repeats one build or changes across orders.",
+        "roleB": "Pump, motor, controls, appliance and equipment plants can combine or separate fit and verification. TECO-Westinghouse and Iwaki give employer- and product-specific examples. Check the mix of new builds and rework.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry paths and first assignments",
+        "roleA": "O*NET places the occupation in Job Zone 1–2, a preparation category that commonly involves high school or equivalent and can vary by posting. Balluff’s Florence, Kentucky, role sheet prefers high school or equivalent and at least one year of electromechanical assembly experience. It also names production records and quality notifications. Ask what the first signed-off task looks like.",
+        "roleB": "O*NET also places this occupation in Job Zone 1–2. TECO-Westinghouse’s Texas employer example asks for high school or equivalent with one year of related mechanical assembly experience or two years of similar electrical or mechanical experience. Read that bar as an employer requirement for the named job.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transfer",
+        "dimension": "Transfer paths after the first station",
+        "roleA": "Revision and item traceability can help you move toward a mixed build cell or quality support role. Check which new fit, tool sign-off and recording skills the station requires.",
+        "roleB": "A unit-build assembler can explore a move into electrical subassemblies, senior assembly or production quality. Ask which prior duties the new employer accepts and what training remains.",
+        "defaultVisible": false
+      }
+    ],
+    "hybridRoleNote": {
+      "prefix": "A Newark, California, employer example shows how the titles can overlap. The ",
+      "linkLabel": "ETM Electromatic electronic and electromechanical production roles",
+      "href": "https://resources.finalsite.net/images/v1731493081/mvroporg/uswhjoqezdegyyk01uoo/Assembler_Electro_Mechanical.pdf#page=1",
+      "suffix": " describes shared electronics and mechanical subassembly work, then assigns larger systems to its electromechanical role. Use it to understand one shop’s split."
+    }
+  },
+  "incident": {
+    "title": "A controller review reaches integration before its own evidence does",
+    "summary": "In a separate illustrative handoff, a controller’s label matches the order for a small actuator unit, but the linked board review points to an earlier revision. Integration also needs its own fit evidence.",
+    "triggerLabel": "Handoff to review: ",
+    "triggerBody": "The electronics station reports the mismatch under the controller’s own identifier; integration reports whether its own record can be tied to the unit serial and drawing revision. Both teams place their information in the handoff for the next reviewer.",
+    "triggerCaveat": "The assignments below are specific to this paper scenario. Each actual employer determines the roles for approval, recording, and release.",
+    "rows": [
+      {
+        "stage": "Electronics record",
+        "roleLabel": "Electrical and electronic assembler",
+        "tone": "roleA",
+        "verifiedFacts": "The label and work order identify the controller. The linked review names the earlier revision.",
+        "openGaps": "The packet lacks a reviewed result for the current controller revision.",
+        "actionAndApproval": "The assembler reports which result was found and which item remains unverified. In this scenario the electronics quality lead approves that record disposition, and the electronics records coordinator enters it."
+      },
+      {
+        "stage": "Integration record",
+        "roleLabel": "Electromechanical assembler",
+        "tone": "roleB",
+        "verifiedFacts": "The fixture report and work order contain unit identifiers. The board issue is visible as an upstream open item.",
+        "openGaps": "The reviewer still needs the result attributable to the correct unit and its drawing revision. The earlier board evidence does not establish fit.",
+        "actionAndApproval": "The assembler reports the evidence gap under the unit serial. The integration quality reviewer approves the outcome and the production clerk records it against that unit."
+      },
+      {
+        "stage": "Next shift",
+        "roleLabel": "Both stations",
+        "tone": "roleA",
+        "verifiedFacts": "The handoff can show separate electronic and integration review statuses.",
+        "openGaps": "The next shift cannot assume a record has been corrected or the equipment cleared.",
+        "actionAndApproval": "Each approved entry needs its own record scope and decision reference. The incoming shift sees what was carried forward and what still needs a reviewer."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Keep the two evidence chains intact",
+    "recoveryAcceptanceCriteria": "A reviewer can identify the affected controller or unit, see the expected and actual revision or identifier, and trace the authorized decision to its evidence. The assigned recorder enters an approved disposition against the affected item. Keep a separate open entry for anything still missing. A paper update covers the record it names.",
+    "defenseLayerNote": "A linked file keeps evidence reachable. The matching identifier, revision, and assigned review field tell the reader whether that evidence belongs to this work."
+  },
+  "payAndCerts": {
+    "title": "What the wage table and credentials can tell you",
+    "summary": "Use national wages as background for the group and actual offer terms to assess the station. Product training, employment requirements, and authority to perform or approve a particular activity answer separate questions.",
+    "salaryHeading": "One U.S. wage distribution for both occupational titles",
+    "salaryBody": "In the May 2025 U.S. OEWS release, the pooled 51-2028 hourly median is $22.04 and the 90th percentile is $30.27. Both O*NET wage displays point to that same pooled group for 51-2022 and 51-2023. The 10th, 25th, 50th, 75th, and 90th percentiles are $17.00, $18.45, $22.04, $24.84, and $30.27 in hourly U.S. dollars. They cover wage and salary employment in one reporting group. The national geography, reference period, unit, and pay definition match because there is one distribution. A separate wage gap between the roles cannot be calculated. OEWS reports straight-time gross wages and excludes items such as overtime and shift premiums and employer benefit contributions.\n\nAn offer can name an hourly base, a shift differential, a scheduled number of hours and a training rate. Two people with the same title may be offered different approved grades and schedules. An electronics posting can distinguish supported bench work from independently documented assembly and review. An electromechanical posting can distinguish repetitive fitting from unfamiliar variants or assigned measurement and integration work. Verify which of those responsibilities enters the employer’s grade definition and whether the training pay changes on sign-off. For covered nonexempt employees, the federal overtime baseline is at least one and a half times the regular rate beyond 40 hours worked in a workweek.\n\nFor two local offers, start with the same number of worked weeks and paid regular hours, then account for guaranteed differentials, actual overtime scenarios, unpaid breaks, commuting and out-of-pocket training. A paid training route and a self-funded class have different cash-flow timing. If that choice matters, total each year from one through five using written wages where known and labeled estimates thereafter. Enter tuition as direct spending or track financed cash outflows and the remaining balance. Keep the pay from an alternative job in a separate comparison column.",
+    "certs": [
+      {
+        "name": "IPC operator training and standards credentials",
+        "officialScope": "The IPC operator-course FAQ distinguishes operator training and the standards-based Certified IPC Specialist programs for IPC-A-610 and J-STD-001. These credentials show the training or standards scope they name.",
+        "workplaceBoundary": "An employer can specify a credential and a separate station sign-off. An IPC credential alone grants neither the workplace assignment nor authority to approve a product deviation.",
+        "verificationTips": "Before paying for a course, ask which standard and credential the role accepts, whether training is provided, and who observes the actual work.",
+        "officialLinks": [
+          {
+            "label": "IPC assembly operator and certification FAQ",
+            "href": "https://www.electronics.org/electronics-assembly-operators-faqs"
+          },
+          {
+            "label": "NASA workmanship and ESD training overview",
+            "href": "https://sma.nasa.gov/sma-disciplines/workmanship"
+          }
+        ]
+      },
+      {
+        "name": "Employer task qualification and hazardous-energy roles",
+        "officialScope": "An employer assigns and documents work within its own production and training program. OSHA hazardous-energy training and authorization apply to covered servicing or maintenance roles under the rule.",
+        "workplaceBoundary": "An assembler job title and a quality record do not give a person a servicing or hazardous-energy role. The equipment and the assigned activity determine which program applies.",
+        "verificationTips": "Ask for the first station’s training checklist. Confirm who owns equipment issues and who is authorized to review exceptions.",
+        "officialLinks": [
+          {
+            "label": "OSHA scope and training for hazardous-energy control",
+            "href": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-J/section-1910.147"
+          }
+        ]
+      },
+      {
+        "name": "State electrical licensing when a role adds regulated installation",
+        "officialScope": "The work activity determines the relevant state rule. Texas requires licensing and the licensed-contractor route for nonexempt electrical work. California C-10 describes electrical contractor installation and connection work.",
+        "workplaceBoundary": "These are activity examples, separate from a manufacturer’s bench quality program or the name of a factory position. A vacancy mixing factory and installation work needs a task-specific review.",
+        "verificationTips": "Compare the written scope with the regulating agency before treating an employer certificate or a job title as a license.",
+        "officialLinks": [
+          {
+            "label": "Texas electrical licensing program",
+            "href": "https://www.tdlr.texas.gov/electricians/"
+          },
+          {
+            "label": "California C-10 electrical contractor classification",
+            "href": "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C-10"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask for the document behind each requirement",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Day-one assignment",
+        "question": "Which record will I first complete with a trainer, and what has to be signed off before I complete it on my own?"
+      },
+      {
+        "label": "Work assignment versus approval",
+        "question": "When two records disagree, who owns disposition and how does the next shift see that decision?"
+      },
+      {
+        "label": "Current training",
+        "question": "Which employer-paid time and credentials are part of initial training, and which are required beforehand?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks, paper only",
+    "title": "Build a small record-review portfolio",
+    "summary": "Choose one track and use the public references. Invent all record values and approval examples. Test each private artifact with a second reader.",
+    "tracks": [
+      {
+        "id": "electronics",
+        "title": "Electronics station records",
+        "badge": "Board and harness track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the Balluff role description and Siemens electronics overview to draw four handoff points from order to review. Label each document, next reader, and invented field."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "From NASA Workmanship and its ESD FAQ, make a two-column orientation sheet with three process-training questions and three record-ownership questions. Label each set’s source heading."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the IPC operator FAQ to compare three credentials or courses by issuer, scope, and an open employer question. Mark which requirements Balluff states. Choose the question you would resolve before paying."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the Siemens electronics fact sheet to prepare a shift brief for two invented board orders. Include the station, record location, open review, and next reader. Ask someone to identify the affected build and remaining authorization."
+          }
+        ]
+      },
+      {
+        "id": "unit",
+        "title": "Integrated-unit records",
+        "badge": "Unit fit and review track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make a role map from the TECO-Westinghouse and Iwaki job descriptions with build, inspection, handoff, and disposition columns. Identify each source’s stated duties and leave unsupported approvals unassigned."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use Siemens’s discrete work-instruction section to create three invented file covers with unit ID, drawing, owner, timestamp, and evidence location. Have a reader distinguish configuration from recorded results."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Compare the ETM dual role sheet and TECO-Westinghouse Texas job description. Record two verified differences, one unsupported assumption per posting, and a work example to ask about."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use Siemens’s discrete quality section to make three disposition entries. Separate observation, open decision, and authorized recorder. Have someone find an unresolved entry and its evidence owner."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Screen the job for skill fit and shift fit",
+    "summary": "Keep these two lists separate. A skill can be taught with a specific first assignment. A working condition such as shift hours or several hours of small-part work needs to fit your life even when you can do the work.",
+    "skillsHeading": "Skills to practice or verify",
+    "skillsOptions": [
+      {
+        "id": "electronics-record",
+        "track": "roleA",
+        "label": "Connect the drawing to a build record",
+        "summary": "Read two proposed orders and identify which revision and part identifier each record would need. Focus on evidence consistency before device technique.",
+        "interviewQuestions": [
+          "Can you show me how a drawing correction appears in the station’s packet?"
+        ]
+      },
+      {
+        "id": "electronics-review",
+        "track": "roleA",
+        "label": "Describe a record that supports a check",
+        "summary": "Practice reporting the item, the kind of check, and the remaining evidence gap in two sentences.",
+        "interviewQuestions": [
+          "Which person reviews a new assembler’s first complete check record?"
+        ]
+      },
+      {
+        "id": "unit-measure",
+        "track": "roleB",
+        "label": "Read measurement context",
+        "summary": "On a paper inspection record, identify the unit, revision, measurement description and who reviewed it.",
+        "interviewQuestions": [
+          "Which of those fields would I independently record after training?"
+        ]
+      },
+      {
+        "id": "unit-disposition",
+        "track": "roleB",
+        "label": "Keep quality decisions in their scope",
+        "summary": "Write a short shift note that can be routed to another station without treating its status as an automatic approval.",
+        "interviewQuestions": [
+          "Who decides if a unit exception requires rework or deeper review?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check before applying",
+    "conditionsOptions": [
+      {
+        "id": "bench",
+        "track": "roleA",
+        "label": "Extended close-up or repeated work",
+        "summary": "Determine how long work blocks last, how the station is set up, and when operators rotate.",
+        "interviewQuestions": [
+          "What did the shift rotation look like last week on this bench?"
+        ]
+      },
+      {
+        "id": "change",
+        "track": "roleA",
+        "label": "Product revisions during the shift",
+        "summary": "Ask how often the bench goes from one part or order to another and how instructions reach the assembler.",
+        "interviewQuestions": [
+          "Are new hires scheduled on a repeating order or rotating product mix?"
+        ]
+      },
+      {
+        "id": "handling",
+        "track": "roleB",
+        "label": "Larger parts and stand-up work",
+        "summary": "Ask about the specific station and what parts-handling support is used.",
+        "interviewQuestions": [
+          "What portion of the shift is standing or handling parts at this station?"
+        ]
+      },
+      {
+        "id": "inspection",
+        "track": "roleB",
+        "label": "Pace and review queues",
+        "summary": "Decide whether builds and checks are time-boxed, and whether the next station waits for evidence.",
+        "interviewQuestions": [
+          "What happens at the end of a shift if an assigned review is still open?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Can you describe a realistic first completed task and show me the kind of record used to approve it?"
+    ],
+    "crossTrackNote": "Use the skills list to identify an observable training need. Use the conditions list to decide whether that shift’s work pattern is acceptable.",
+    "offlinePrintHint": "Print the two lists for the interview and write the employer’s answer next to the question you plan to use."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper check: which evidence belongs to this build?",
+    "summary": "Choose one track and read the simulated packet. Write a five-minute shift note using only the recorded facts. The two public references illustrate workplace record types. Every number, identifier and role assignment in the packet is invented for paper practice.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public context: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Siemens electronics manufacturing work-instruction overview",
+        "href": "https://static.sw.cdn.siemens.com/siemens-disw-assets/public/7gnuKgPKUDAYx1OEnfgu2b/en-US/Siemens%20SW%20Siemens%20Opcenter%20Execution%20Electronics%20Fact%20Sheet.pdf#page=2",
+        "note": "Solution overview on p. 2, from PCBA to box-build records."
+      },
+      {
+        "label": "Siemens discrete manufacturing quality and work instructions",
+        "href": "https://www.plm.automation.siemens.com/media/global/zh/Siemens%20SW%20Opcenter%20Execution%20Discrete%20White%20Paper_tcm60-103617.pdf#page=19",
+        "note": "Work instructions and operator documents on p. 19."
+      }
+    ],
+    "factSummaryHeading": "Offline packet: ",
+    "factSummary": "Order K52, packet rev. 2, snapshot 13:10 local. Controller C2 expects board revision D. The electronics packet has three review rows: E1 C2/D, E2 C2/D, E3 C2/C. A row counts if both controller and revision match. The integration packet expects unit U78, drawing F. It has four attached fixture-review rows: I1 U78/F, I2 U78/F, I3 U78/E, I4 U87/F. A row counts if both unit and drawing match. A matching row shows attributable review evidence only. The electronics quality lead approves a controller record disposition; the electronics records coordinator enters the approved decision. The integration quality reviewer approves a unit record disposition; the production clerk enters the approved decision. No later decisions or equipment release are shown.",
+    "taskA": {
+      "title": "Write the controller handoff",
+      "instruction": "Address the electronics quality lead. Report the matching-row count, mark what remains open, and name the approval and recording roles."
+    },
+    "taskB": {
+      "title": "Write the integration handoff",
+      "instruction": "Address the integration quality reviewer. Report the matching-row count, distinguish the two mismatch types, and name who approves and who records."
+    },
+    "rubricTitle": "Four checks per track",
+    "rubricHeading": "Check your handoff",
+    "rubricPassRule": "Choose either track. Meet both shared checks and both checks for your track.",
+    "rubricItems": [
+      "Both: Give packet revision, local time, and matching rows over total rows in your packet.",
+      "Both: Keep mismatches open and distinguish the approver from the recorder.",
+      "Track A: Identify E3 and both board revisions.",
+      "Track A: Connect the count to E1 and E2.",
+      "Track B: Distinguish I3’s drawing mismatch from I4’s unit mismatch.",
+      "Track B: Treat matching fixture reviews as evidence for their named rows only."
+    ],
+    "sampleAnswerALabel": "Controller handoff: ",
+    "sampleAnswerA": "K52 rev. 2 at 13:10 local. Two of three electronics review rows match controller C2 and board revision D: E1 and E2. E3 names C2 but shows revision C, so I am keeping that row open and requesting attributable revision D evidence. The electronics quality lead approves the controller record disposition, and the electronics records coordinator enters any approved decision. These are review rows only. The packet does not show the disposition of E3 or whether the equipment has been released.",
+    "sampleAnswerBLabel": "Integration handoff: ",
+    "sampleAnswerB": "K52 rev. 2 at 13:10 local. Two of four fixture reviews match U78 and drawing F: I1 and I2. I3 names U78 on drawing E; I4 has drawing F but belongs to U87. Both remain open. The integration quality reviewer approves the unit record disposition, and the production clerk enters any approved decision. The two matches support the named rows only. They give no basis to close either mismatch or record a later decision or release."
+  },
+  "tools": {
+    "title": "Pick one next step for your decision",
+    "summary": "Use the tool that matches the question you still have.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Explore what kinds of work draw you in",
+        "description": "See how preferences map across six interest areas before narrowing to a bench or integration cell.",
+        "purposeHint": "Use when you are exploring kinds of work.",
+        "ctaLabel": "Take the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Compare the conditions you want",
+        "description": "Work through activities, habits, and working conditions before screening a list of jobs.",
+        "purposeHint": "Use once you have a few roles and want to check work conditions.",
+        "ctaLabel": "Take the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Other roles",
+        "meta": "Two slots",
+        "tone": "roleA",
+        "title": "Compare another pair of roles",
+        "description": "Try this pairing with a nearby quality, technician, or production role if the job families still seem too broad.",
+        "purposeHint": "Use when you want to change which roles you compare.",
+        "ctaLabel": "Open the career comparison tool",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Worksheet",
+        "tone": "roleB",
+        "title": "Record your interview checks",
+        "description": "Keep a short list of the station facts you want to verify, then copy, export, or print your notes.",
+        "purposeHint": "Use when you have a likely posting and need a practical interview plan.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the full occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Electrical and electronic equipment assembler profile",
+        "href": "/en/career/jobs/electrical-and-electronic-equipment-assemblers"
+      },
+      {
+        "label": "Electromechanical equipment assembler profile",
+        "href": "/en/career/jobs/electromechanical-equipment-assemblers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "same",
+      "question": "Are these two kinds of assembler the same job?",
+      "answer": "Some postings overlap, and the work product makes the difference clearer than the title. Electrical and electronic assembly jobs can cover board or cable work and finished electrical equipment. Electromechanical assembly can include aligning and integrating mechanical units, electrical components, and assigned fit or functional checks. O*NET lists overlapping reported titles, and ETM’s Newark example includes both electronics and mechanical subassemblies under related jobs. Read each posting for the unit you work on and the record you finish."
+    },
+    {
+      "id": "day",
+      "question": "Which role should I try first if I like electronics and careful measuring?",
+      "answer": "Try electronics assembly first if you prefer tracing a board or harness from work order to its own review. Try electromechanical assembly if you prefer checking whether parts fit together and following a completed-unit record across a larger build. Either role can involve reading schematics or drawings and recording checks. Ask to see one real station handoff so you can tell how much of the shift goes to building, checking, or documenting."
+    },
+    {
+      "id": "pay",
+      "question": "What can change the value of two offers when the national wage row is shared?",
+      "answer": "An hourly base and scheduled paid hours set the starting comparison; differentials, overtime, and training pay depend on the offer. Compare the grade description for the first wage step and the next one. A documented handoff or an additional task qualification can be a promotion criterion when the employer writes it into the grade. Protect against a narrow assignment by checking whether new hires learn the actual document and review duties or only repeat a tiny part of the build. Normalize the first 90 days using the same worked weeks, planned breaks, paid orientation hours, commute, and any employee-paid costs."
+    },
+    {
+      "id": "cert",
+      "question": "Should I pay for an electronics assembly certificate before applying?",
+      "answer": "An employer that names a specific credential and checks it at hiring gives you a clear reason to price that course. For a posting promising training, confirm what the employer pays for and which work you can perform after sign-off. IPC lists distinct operator and standards-based programs. Employers decide whether they require them and what the holder may do on the floor. For a position that adds contractor electrical work, verify the separate state scope for that activity."
+    },
+    {
+      "id": "move",
+      "question": "Can I move from a board bench to electromechanical integration?",
+      "answer": "Yes, where the new employer recognizes your build-record and quality experience and provides training in the new station’s mechanical work. Show one example of a revision mismatch you documented and how you passed it to a reviewer. Then check whether the new station expects dimensional records, work under different fixtures or larger assemblies, or a skill check before independent work. O*NET places both in the same broad preparation range, while postings can ask for substantially different experience at a stated grade."
+    },
+    {
+      "id": "authority",
+      "question": "What does an assembler do when two production records disagree?",
+      "answer": "Record the disagreement against the affected part or unit and route it to the role that can decide its disposition. Capture what the expected drawing or label says and what the source actually shows. A board approval can leave the unit’s independent review open. Check who authorizes any rework or release and which person enters that decision. The assignments differ by workplace and order."
+    },
+    {
+      "id": "auto",
+      "question": "What can assembly software help with in 2026?",
+      "answer": "Manufacturing execution software can connect work orders, electronic instructions, component traces, and review records so the worker can find the expected version and see missing fields. Siemens documents these capabilities for electronics production and discrete build work. The station still needs a person to check that the record belongs to the right item, observation and revision. The authorized reviewer decides what to do with a questionable result. An automatically carried status gives other teams context for that specific record."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "U.S. occupation tasks and employer examples",
+      "links": [
+        {
+          "label": "O*NET electrical and electronic equipment assemblers",
+          "href": "https://www.onetonline.org/link/details/51-2022.00"
+        },
+        {
+          "label": "O*NET electromechanical equipment assemblers",
+          "href": "https://www.onetonline.org/link/details/51-2023.00"
+        },
+        {
+          "label": "Balluff electronic assembler role description",
+          "href": "https://www.balluff.com/assets/company/careers/us-jobs/Electronic-Assembler-2022-01.pdf#page=1"
+        },
+        {
+          "label": "TECO-Westinghouse Texas assembler job description",
+          "href": "https://www.tecowestinghouse.com/company/career-opportunities/electro-mechanical-assembler-iii/"
+        },
+        {
+          "label": "Iwaki America electromechanical assembler role description",
+          "href": "https://iwakiamerica.com/Company/Careers/Electromechanical%20Assembler%200814.pdf#page=1"
+        },
+        {
+          "label": "ETM Electromatic electronic and electromechanical production roles",
+          "href": "https://resources.finalsite.net/images/v1731493081/mvroporg/uswhjoqezdegyyk01uoo/Assembler_Electro_Mechanical.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "National wage reporting and pay rules",
+      "links": [
+        {
+          "label": "Electrical assembly wage display for pooled 51-2028",
+          "href": "https://www.onetonline.org/link/localwages/51-2022.00"
+        },
+        {
+          "label": "Electromechanical assembly wage display for the same pooled 51-2028",
+          "href": "https://www.onetonline.org/link/localwages/51-2023.00"
+        },
+        {
+          "label": "BLS May 2025 OEWS occupation structure",
+          "href": "https://www.bls.gov/oes/2025/may/oes_stru.htm"
+        },
+        {
+          "label": "BLS definition of the pooled 51-2028 group",
+          "href": "https://www.bls.gov/oes/2023/may/oes512028.htm"
+        },
+        {
+          "label": "BLS May 2025 wage definitions",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS May 2025 wage release and national table",
+          "href": "https://www.bls.gov/news.release/archives/ocwage_05152026.pdf#page=20"
+        },
+        {
+          "label": "U.S. Department of Labor overtime baseline",
+          "href": "https://www.dol.gov/index.php/general/topic/workhours/overtime"
+        }
+      ]
+    },
+    {
+      "id": "qualification",
+      "title": "Training, workmanship, and electrical scope",
+      "links": [
+        {
+          "label": "IPC assembly operator and certification FAQ",
+          "href": "https://www.electronics.org/electronics-assembly-operators-faqs"
+        },
+        {
+          "label": "NASA workmanship and ESD training overview",
+          "href": "https://sma.nasa.gov/sma-disciplines/workmanship"
+        },
+        {
+          "label": "OSHA scope and training for hazardous-energy control",
+          "href": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-J/section-1910.147"
+        },
+        {
+          "label": "Texas electrical licensing program",
+          "href": "https://www.tdlr.texas.gov/electricians/"
+        },
+        {
+          "label": "California C-10 electrical contractor classification",
+          "href": "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C-10"
+        }
+      ]
+    },
+    {
+      "id": "record",
+      "title": "Public work-instruction and record examples",
+      "links": [
+        {
+          "label": "Siemens electronics manufacturing work-instruction overview",
+          "href": "https://static.sw.cdn.siemens.com/siemens-disw-assets/public/7gnuKgPKUDAYx1OEnfgu2b/en-US/Siemens%20SW%20Siemens%20Opcenter%20Execution%20Electronics%20Fact%20Sheet.pdf#page=2"
+        },
+        {
+          "label": "Siemens discrete manufacturing quality and work instructions",
+          "href": "https://www.plm.automation.siemens.com/media/global/zh/Siemens%20SW%20Opcenter%20Execution%20Discrete%20White%20Paper_tcm60-103617.pdf#page=19"
+        }
+      ]
+    }
+  ]
+}

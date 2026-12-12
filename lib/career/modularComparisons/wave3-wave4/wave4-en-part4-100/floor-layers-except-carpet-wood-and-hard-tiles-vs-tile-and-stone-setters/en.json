@@ -1,0 +1,639 @@
+{
+  "pairId": "floor-layers-except-carpet-wood-and-hard-tiles-vs-tile-and-stone-setters",
+  "locale": "en",
+  "title": "Floor Layers vs. Tile and Stone Setters: Own the Walking Surface or the Hard-Surface Layout?",
+  "shortTitle": "Floor Layers vs. Tile and Stone Setters",
+  "description": "Compare U.S. floor layers and tile and stone setters by materials, drawing responsibility, credentials, working conditions and pay.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Picture a hospital corridor with a smooth vinyl floor and a washroom with a tiled wall. One worker looks at the corridor room schedule, sees where the floor stops and hands back the specified walking surface. The other works from a layout drawing to deliver the wall's arrangement, finishes and joints.\n\nChoose resilient flooring if you want your assignment to follow walking surfaces through rooms and transitions. Explore tile and stone if you want hard surfaces and layout decisions that can extend up a wall or across a countertop. In this comparison the floor-layer group excludes carpet, wood and hard tiles. The name tile installer appears in more than one reported title list, so read the materials and surfaces before assuming which job the employer means.",
+    "roleA": {
+      "badgeTitle": "Deliver the room's scheduled walking surface",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Floor layer, floor coverings installer, vinyl installer",
+      "keywords": "resilient sheet flooring, floor finish, transition"
+    },
+    "roleB": {
+      "badgeTitle": "Deliver the specified hard-surface layout",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Ceramic tile setter, tile mechanic, tile and marble installer",
+      "keywords": "hard tile, natural stone, wall elevation, layout"
+    },
+    "interviewBoundaryTitle": "Ask the employer to name a recent assignment",
+    "interviewBoundaryQuestions": [
+      "Which of your recent openings included resilient sheet flooring or vinyl tile, and who receives questions about a room limit or transition?",
+      "Would I work on walls, floors or countertops, and who would review a layout discrepancy on my first tile or stone assignment?"
+    ],
+    "riasecBoundaryNote": "The Holland label describes interests. Compare what you want to do with the actual assignment, required training and conditions."
+  },
+  "topology": {
+    "title": "Trace how two trades read the same room",
+    "summary": "A room finish schedule links a space to its finishes. The floor transition marks where surfaces meet. An elevation is a drawing of the wall viewed straight on. The room and surface have to align before a note can go to the right owner.",
+    "ariaLabel": "Paper comparison of resilient flooring and hard-tile handoffs in one room",
+    "leftZoneTitle": "Floor layers",
+    "leftSteps": [
+      {
+        "title": "Locate the walking surface",
+        "detail": "Use the room number and finish tag to see what the resilient assignment covers. A contractor can also sell carpet or hard tile, while the room record still assigns a different material."
+      },
+      {
+        "title": "Report the boundary",
+        "detail": "If a listed floor transition does not match the room scope, record its location, the current reference and the trade expected to receive the question. Mark which part of the question remains unclear."
+      },
+      {
+        "title": "Give the lead a usable note",
+        "detail": "A short issue list can show which room or corridor needs an answer. The flooring lead sees where work and paperwork differ and sends the question to the person allowed to decide."
+      }
+    ],
+    "centerZoneTitle": "Same room, different surfaces",
+    "upperBridge": {
+      "title": "Confirm the room and revision",
+      "line1": "Both crews start with the current project documents.",
+      "line2": "The floor plan and wall elevation can carry different details."
+    },
+    "lowerBridge": {
+      "title": "Carry the decision forward",
+      "line1": "State who approved a record and what they approved.",
+      "line2": "Keep a layout change and room reopening as distinct decisions."
+    },
+    "rightZoneTitle": "Tile and stone setters",
+    "rightSteps": [
+      {
+        "title": "Identify the view and layout",
+        "detail": "Check which wall or floor the layout drawing covers. The elevation and material sample explain the intended arrangement and finish details for that surface."
+      },
+      {
+        "title": "Document the discrepancy",
+        "detail": "A joint, pattern reference or finish mismatch belongs with the view, area and drawing version it affects. The next reader needs those details to follow the issue."
+      },
+      {
+        "title": "Refer a layout decision",
+        "detail": "Send a clear review question to whoever owns the detail. Report the approved response with its identifier when it arrives so other trades can locate the exact decision."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the scope of a shift",
+    "summary": "Start with the finished work, everyday records, approval authority and working conditions. Three additional rows cover employers and cycles, entry, and progression.",
+    "roleAColumn": "Floor layers",
+    "roleBColumn": "Tile and stone setters",
+    "expandButtonLabel": "Show 3 rows on employers and cycles, entry, and progression",
+    "collapseButtonLabel": "Hide 3 rows on employers and cycles, entry, and progression",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "Finished work and handover",
+        "roleA": "A resilient surface or repair tied to the floor schedule, with the room and any unresolved transition recorded. A floor layer can hand over a single room while adjacent rooms remain in a different state.",
+        "roleB": "A hard tile or stone surface with design layout, alignment and finish tied to its specific room or elevation. The handover records which sections are complete and which layout issues need a response.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Daily tools and materials",
+        "roleA": "Resilient sheet flooring or tiles, a hand roller for sheet material, room plans, finish tags and an issue list. The floor schedule relates the surface to a specific area and the reference needed by the next trade.",
+        "roleB": "Ceramic tile or stone, a level or straightedge for tile alignment, layout drawings, a wall elevation and a material sample. A finish reference can matter as much as the frame of the drawing when two visually similar materials appear on the same project.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Who owns a change",
+        "roleA": "A floor layer identifies a mismatch or open condition. The flooring lead coordinates the room assignment, and the designated reviewer decides a finish or scope change. A closed line in the punch list still describes that one issue.",
+        "roleB": "A setter records how the latest response applies to the assigned wall or floor. The authority to change the layout comes from the assignment and project documents. An appearance decision does not automatically settle access or owner acceptance.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Physical and scheduling trade-offs",
+        "roleA": "Work near the floor involves kneeling and bending and can include carrying rolls or boxes. Renovation scheduling may also depend on occupants. Ask whether room access changes the start time and whether the last shift of the week is predictable.",
+        "roleB": "Hard materials add lifting at the assignment, and the working position varies across floors, walls and countertops. Repeated precise decisions against a drawing can add pressure when other trades are waiting. Ask how one shift is divided by surface and by review delay.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Where work comes from",
+        "roleA": "Flooring contractors can serve residential, commercial and institutional work or undertake room-scale replacement. A Massachusetts school bid packet shows resilient floors as a separate package. Ask a contractor how much of the job list is resilient work and how often you move between sites.",
+        "roleB": "Specialty tile contractors can work on residences, public-facing commercial finishes and institutions. A Wisconsin contractor's learning-center project gives one real example. Employers may bid both packages on one building, so confirm which crew and which material group the position covers.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "What the first assignment requires",
+        "roleA": "Direct on-the-job training and apprenticeship are both routes. Oregon's named floor-coverer pathway requires a diploma or equivalent and minimum age 17. Its work can include a broader material mix than this profile, and the employer decides the assignment you start with.",
+        "roleB": "A new setter can train with an employer or an apprentice program. A closed New York sponsor example specified age and diploma conditions plus an assessment. The ceramic tile certification is aimed at experienced lead installers and demonstrates a different stage from entry in a trade.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "What to track for the next role",
+        "roleA": "Track reliable room handovers, knowing the materials in your assignment and clear communication on transitions. Ask whether the next position gives you your own rooms or introduces crew coordination and a different wage step.",
+        "roleB": "Track the surfaces you own, layout decisions you explain and reliable finish documentation. A setter who wants more responsibility can ask when they would begin reading change responses, owning layout questions and handing over a complete work area.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One room goes onto the punch list twice",
+    "summary": "In a simulated outpatient renovation, the resilient crew gets a room finish schedule and the tile crew gets a current wall elevation. The final room number matches in both records, but only one package contains the latest reference for the shared corner.",
+    "triggerLabel": "The handoff: ",
+    "triggerBody": "A visitor sees one room. People reviewing the handover see a walking surface and a wall return with different reference IDs. An open decision can disappear in a combined note even though the assigned reviewer has not answered it.",
+    "triggerCaveat": "This paper event establishes document responsibility only. Real approval and safety authority come from the site's instructions and agreement.",
+    "rows": [
+      {
+        "stage": "Check the floor record",
+        "roleLabel": "Floor layer",
+        "tone": "roleA",
+        "verifiedFacts": "The room finish schedule ties the resilient finish tag to the room and identifies its end point.",
+        "openGaps": "The note already on file gives the room number but omits the transition identifier.",
+        "actionAndApproval": "The floor lead approves a location clarification for the document record. The assigned project clerk files it and leaves the broader issue open."
+      },
+      {
+        "stage": "Check the wall response",
+        "roleLabel": "Tile and stone setter",
+        "tone": "roleB",
+        "verifiedFacts": "The current elevation describes the wall return and ties it to a material sample.",
+        "openGaps": "The proposed drawing change has not been approved. The approved finish sample alone does not authorize that change.",
+        "actionAndApproval": "The assigned finish reviewer decides which drawing response to issue. The document controller records and links the signed decision."
+      },
+      {
+        "stage": "Hand off two separate records",
+        "roleLabel": "Project closeout",
+        "tone": "roleA",
+        "verifiedFacts": "The two records name the correct space, affected surface and latest authorized response.",
+        "openGaps": "The owner has not decided whether to reopen the room. Any reported safety concern stays with its site authority.",
+        "actionAndApproval": "The closeout lead checks that the handover contains both references. The designated owner representative decides access and the assigned project clerk records the outcome."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What qualifies as a useful record",
+    "recoveryAcceptanceCriteria": "Each note names its area, surface, revision and recipient. The response can be traced back to a decision-maker, and it is clear whether the note closes a question about location, layout or turnover.",
+    "defenseLayerNote": "For a reported safety concern, send the observed location and condition to the assigned site safety contact. Tracking the condition is a separate action from clearing it."
+  },
+  "payAndCerts": {
+    "title": "Read the wage spread and compare actual assignments",
+    "summary": "The same building can hire both crews through different channels. National percentiles describe the broad spread and neither one prices your next shift.",
+    "salaryHeading": "May 2025 U.S. employee wages",
+    "salaryBody": "The published ranges overlap, with the reported floor-layer figure higher at each of the five matched percentile points. For example, the tile and stone hourly 75th percentile of $33.76 exceeds the floor-layer median of $27.15, and the tile and stone 90th percentile of $41.40 exceeds the floor-layer 75th percentile of $35.50. At the 10th, 25th, 50th, 75th and 90th percentiles, floor layers have hourly figures of $18.08, $21.95, $27.15, $35.50 and $46.49 and annual figures of $37,600, $45,660, $56,460, $73,840 and $96,700. Tile and stone setters have hourly figures of $17.86, $21.73, $26.77, $33.76 and $41.40 and annual figures of $37,140, $45,200, $55,690, $70,220 and $86,110. These are two detailed national May 2025 OEWS employee series. The national medians differ by $0.38 hourly and $770 annually. Straight-time gross wages exclude overtime and shift differentials, employer benefit costs and self-employment.\n\nA floor layer's offer may price recurring room work at an hourly rate and advance by a documented trainee or sponsor step. In tile and stone, compare the quoted base rate with the level of responsibility for independent layout and finish review, which can be separate from working as a helper. When an employer uses a public-project wage schedule, ask for the written classification and the division between cash and benefit contributions. The named Oregon public-work definitions illustrate how actual work can matter more than a generic floor job title.\n\nFor two simulated offers in the same market, $28 an hour for 1,800 paid hours gives $50,400 for a floor-layer position. After $960 in unreimbursed travel, the amount is $49,440. $30 an hour for 1,700 paid hours gives $51,000 for a setter position. After $1,560 in unreimbursed travel, that offer also leaves $49,440. Both figures come before tax, premiums and benefits. Compare five years by laying out each year's written step, paid weeks and unreimbursed costs, including any training hours that start or stop at a specific date.",
+    "certs": [
+      {
+        "name": "Floor-covering apprenticeship",
+        "officialScope": "Registered Apprenticeship combines paid work and instruction. Oregon's published program example sets entry at 17 or older and asks for a diploma or GED. The local standards list 8,000 hours for Resilient Floor & Decorative Coverings.",
+        "workplaceBoundary": "The sponsor's program includes other flooring work. Its hours, credential and wages are specific to the sponsor. Independent authority over a finish change comes from the actual employer and project.",
+        "verificationTips": "Read the sponsor notice and work assignment list, then confirm the training length and starting pay step.",
+        "officialLinks": [
+          {
+            "label": "U.S. DOL · Registered Apprenticeship",
+            "href": "https://www.apprenticeship.gov/career-seekers"
+          },
+          {
+            "label": "Oregon BOLI · Floor Coverer entry",
+            "href": "https://www.oregon.gov/boli/apprenticeship/pages/trade-details.aspx?trade=Floor+Coverer"
+          },
+          {
+            "label": "Oregon BOLI · Sponsor training standards",
+            "href": "https://www.oregon.gov/boli/apprenticeship/Standards/1020_0199.0.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "name": "Tile setter sponsor entry",
+        "officialScope": "New York has registered Tile Setter programs. A closed Local 7 recruitment set 18 as the minimum age, asked for a diploma or equivalent and required a minimum sponsor assessment of 23 out of 31.",
+        "workplaceBoundary": "These are selection conditions for that recruitment. The award of a trainee place is separate from any company's decision about who can issue a layout response.",
+        "verificationTips": "Check current entry dates, assigned work, hours and which portfolio examples the sponsor accepts.",
+        "officialLinks": [
+          {
+            "label": "New York DOL · Local 7 recruitment example",
+            "href": "https://dol.ny.gov/node/64581"
+          },
+          {
+            "label": "New York DOL · Registered trades",
+            "href": "https://dol.ny.gov/apprenticeship/apprenticeship-trades"
+          }
+        ]
+      },
+      {
+        "name": "Certified Tile Installer",
+        "officialScope": "The Ceramic Tile Education Foundation awards the CTI credential following knowledge and hands-on tests. Its eligibility material describes two years as a full-time lead ceramic tile installer, with longer calendar time for equivalent part-time experience.",
+        "workplaceBoundary": "This competence credential addresses ceramic tile and signals a later career stage. A local offer may value it, while any licensing requirements and the ability to approve project work depend on their own written authority.",
+        "verificationTips": "Read CTEF's current experience conditions and ask the employer when this credential is useful for the role you want.",
+        "officialLinks": [
+          {
+            "label": "CTEF · Certified Tile Installer program",
+            "href": "https://www.ceramictilefoundation.org/certified-tile-installer-cti-program"
+          },
+          {
+            "label": "CTEF · Experience and certification FAQs",
+            "href": "https://www.ceramictilefoundation.org/certification-frequently-asked-questions-faq"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions for a written offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay basis",
+        "question": "What part of the rate is hourly cash, and what extra amount applies only to qualifying work or dates?"
+      },
+      {
+        "label": "First months",
+        "question": "Which surfaces will I work on first, and will my assigned hours include learning the actual trade?"
+      },
+      {
+        "label": "Promotion evidence",
+        "question": "What room or layout responsibilities do you require before I qualify for the next grade?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks of paper work",
+    "title": "Build a room or surface-layout portfolio",
+    "summary": "Use the prompts to create simulated records. Public plans are optional illustrations. Each piece can be finished and checked on paper, with no real project, site access or software required.",
+    "tracks": [
+      {
+        "id": "room",
+        "tone": "roleA",
+        "title": "Room and resilient-floor documents",
+        "badge": "Floor layer track",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Invent a four-room community center schedule with distinct IDs for a lobby, office, corridor and washroom. Use a different resilient finish tag in two rooms and label the other two as outside scope. Have a reader identify both in-scope rooms from your key."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Sketch two connected rooms and make up one different finish for each. Add one transition record with a location, latest revision and approver. Attach a one-sentence open question about which crew owns the boundary."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Invent three separate site notes: current, superseded, and undated. Give each a room and owner. Write a clean weekly handover listing the current item first, with both exceptions marked and an action owner on each line."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Build a one-page comparison of two simulated flooring positions. Give each a written base rate, annual paid hours and different unreimbursed commuting cost. Compute both annual amounts and state which assumption about hours could change your decision."
+          }
+        ]
+      },
+      {
+        "id": "layout",
+        "tone": "roleB",
+        "title": "Tile and stone layout documents",
+        "badge": "Setter track",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Draw four empty elevation boxes for a simulated room and name each direction. Assign two finish tags, one for the north and east and another for the south and west. Make a reference key and have a reader trace all four from the drawing."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Invent a tile material register with an approved sample and an awaiting-review sample. Include area, finish, reviewer, version and date. Mark which single sample has a usable approval record without deciding any installation or access question."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create two hypothetical drawing responses about one wall: one superseded and one awaiting signature. Draft a short clarification request naming both by version and giving the reviewer one question. Include a separate line for the as-yet undecided layout."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Build a three-item closeout index for two elevations and one floor. Supply a current location, one document identifier and decision owner per item. Keep one owner acceptance unresolved and show which underlying document a reader would need to resolve it."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check your skills and working limits",
+    "summary": "Pick an observable skill to practice and an employment condition to verify. Compare them separately.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "read-room",
+        "track": "roleA",
+        "label": "Read a floor schedule",
+        "summary": "You can point to a room, name the finish and identify which surface is outside the work.",
+        "interviewQuestions": [
+          "What would a floor crew member need to read before working on an assigned room?"
+        ]
+      },
+      {
+        "id": "tag-issue",
+        "track": "roleA",
+        "label": "Label a location precisely",
+        "summary": "A coworker can find the exact doorway or room from your note.",
+        "interviewQuestions": [
+          "How do you label a floor transition when the next crew belongs to a different trade?"
+        ]
+      },
+      {
+        "id": "layout-view",
+        "track": "roleB",
+        "label": "Read a floor or wall view",
+        "summary": "You can tell whether a finish mark applies to a floor, an elevation or only some of a wall.",
+        "interviewQuestions": [
+          "Which drawings would I read first in a typical assignment?"
+        ]
+      },
+      {
+        "id": "request",
+        "track": "roleB",
+        "label": "Write a layout question",
+        "summary": "You can give the reviewer the current reference and one explicit decision to make.",
+        "interviewQuestions": [
+          "Who sees a new setter's question before a change can be issued?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "hours",
+        "track": "roleA",
+        "label": "Plan around a building user",
+        "summary": "Room access can change which hours are available to the flooring crew.",
+        "interviewQuestions": [
+          "What notice do you give when the planned room access changes?"
+        ]
+      },
+      {
+        "id": "strain",
+        "track": "roleA",
+        "label": "Handle floor-level work",
+        "summary": "You can decide how much bending and kneeling you can sustain and how the crew rotates work.",
+        "interviewQuestions": [
+          "How do you divide heavy material handling and floor-level tasks across a shift?"
+        ]
+      },
+      {
+        "id": "surface",
+        "track": "roleB",
+        "label": "Switch among hard surfaces",
+        "summary": "Which positions you work in changes with floors, walls and countertops.",
+        "interviewQuestions": [
+          "Which surfaces would I work on most in the opening you are hiring for?"
+        ]
+      },
+      {
+        "id": "pressure",
+        "track": "roleB",
+        "label": "Cope with layout questions",
+        "summary": "A change response can affect your assignment as well as the work of others.",
+        "interviewQuestions": [
+          "Who coordinates review delays and communication with adjacent trades?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What surface would I work on first?",
+      "What document shows that the next pay step has been earned?"
+    ],
+    "crossTrackNote": "Strong interest in one assignment does not settle whether it suits your working hours, travel or recovery needs.",
+    "offlinePrintHint": "On paper, capture one question about skills and one condition to verify with an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try the flooring issue list or the tile review index",
+    "summary": "Pick one track and spend five minutes on paper. Use the simulated records below to send a concise status note. The examples illustrate document formats and are optional.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Optional public formats: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Jefferson County school renovation · Public room finish schedule",
+        "href": "https://jeffersoncountytn.gov/wp-content/uploads/2026/11/JES-Renovation_Addendum-6-attachments-11.13.26-1pm.pdf#page=51",
+        "note": "Separate schedule columns cover floors and differently oriented walls."
+      },
+      {
+        "label": "Utah public notice · Finish plan and schedule",
+        "href": "https://www.utah.gov/pmn/files/1431461.pdf#page=146",
+        "note": "The plan marks room identifiers and finish areas."
+      }
+    ],
+    "factSummaryHeading": "Simulated records at 08:55 Monday: ",
+    "factSummary": "Track A. Flooring list FL7 rev 4 has five unresolved references. R71 and R72 are rev 4 and have a named room. R73 is rev 3 and has a named room. R74 is rev 4 with no room entered. R75 is rev 4 and has a named room. Count current lines with a room across all five. Flooring lead Tessa approves only the routing note. Assigned project clerk Noel records it after approval. The affected area's reopening is undecided.\n\nTrack B. Wall review index TE2 rev 6 lists four records for the west elevation. M51 has a signed rev 6 response for the west elevation. M52 has a signed rev 5 response for the west elevation. M53 has an unsigned rev 6 response for that elevation. M54 has a signed rev 6 response for the east elevation. Count current signed responses for the west elevation across all four records. Tile reviewer Omar approves the index note. Assigned drawing clerk Mei records it after approval. The proposed layout change is still undecided.",
+    "taskA": {
+      "title": "Track A · Request routing of a flooring note",
+      "instruction": "State the snapshot and qualifying line count with reasons for both exclusions. Say who approves and records the note and keep reopening open."
+    },
+    "taskB": {
+      "title": "Track B · Request routing of a tile index note",
+      "instruction": "Give the version and count. Explain the three exclusions and name both document roles. Ask only for note approval and leave the layout change open."
+    },
+    "rubricTitle": "Review your paper status note",
+    "rubricHeading": "Check your reasoning",
+    "rubricPassRule": "Pass both shared checks and both of your selected track's checks.",
+    "rubricItems": [
+      "Both: State exact record, revision, snapshot, count, denominator and unit.",
+      "Both: Separate the approver, recorder and unsettled decision.",
+      "Track A: Name the qualifying lines and both exclusion reasons.",
+      "Track A: Route the document note only. Keep area reopening undecided.",
+      "Track B: Name the qualifying response and each exclusion reason.",
+      "Track B: Route the index note only. Keep the layout change undecided."
+    ],
+    "sampleAnswerALabel": "Read the flooring note sample: ",
+    "sampleAnswerA": "At 08:55 Monday, three of the five unresolved lines in FL7 rev 4 are current and name a room: R71, R72 and R75. R73 is rev 3. R74 is rev 4 and lacks a room. I would ask flooring lead Tessa to approve only the routing note. Assigned project clerk Noel would record it after approval. The note describes how to hand off the records. The affected area's reopening still has no decision.",
+    "sampleAnswerBLabel": "Read the tile index sample: ",
+    "sampleAnswerB": "At 08:55 Monday, TE2 rev 6 has one of four records with a current signed west-elevation response: M51. M52 is from rev 5, M53 is unsigned, and M54 applies to the east elevation. I would ask tile reviewer Omar to approve the index note only. Assigned drawing clerk Mei would record it after approval. The change to the layout stays undecided. This count identifies the response in the file."
+  },
+  "tools": {
+    "title": "Follow the question you still have",
+    "summary": "Choose the tool that answers that question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Identify what you like doing",
+        "description": "Explore whether hands-on, creative or organizing activities appeal to you as you narrow the choices.",
+        "purposeHint": "Use when several trades seem equally promising.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Conditions",
+        "meta": "94 questions",
+        "tone": "neutral",
+        "title": "Compare the way you like to work",
+        "description": "Check which physical, schedule and collaboration conditions you want to investigate.",
+        "purposeHint": "Use when interest in the craft and fit with the role feel different.",
+        "ctaLabel": "Open the career and work style test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Explore",
+        "meta": "Two careers",
+        "tone": "neutral",
+        "title": "Compare a third option",
+        "description": "Choose any two job profiles and find the work questions that separate them.",
+        "purposeHint": "Use when you also want to compare painting, carpentry or another option.",
+        "ctaLabel": "Open the career comparison tool",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Capture",
+        "meta": "Interview notes",
+        "tone": "neutral",
+        "title": "Write down an interview question",
+        "description": "Bring a record question, pay question and one concrete work constraint to the employer conversation.",
+        "purposeHint": "Use when you know what you need to check.",
+        "ctaLabel": "Open the career interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read each full job profile",
+    "profileLinks": [
+      {
+        "label": "Floor layers",
+        "href": "/en/career/jobs/floor-layers-except-carpet-wood-and-hard-tiles"
+      },
+      {
+        "label": "Tile and stone setters",
+        "href": "/en/career/jobs/tile-and-stone-setters"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "Can a tile installer vacancy actually be for resilient floors?",
+      "answer": "Yes. Reported job titles overlap, and a contractor can bid both trades. Read whether the team works in resilient sheet flooring, vinyl, hard ceramic tile or stone. Look for room limits and floor transitions in a resilient role, and for independent layout and wall, counter or specialty surfaces in a setter role. Establish which crew the job is tied to before comparing pay or training promises."
+    },
+    {
+      "id": "pay",
+      "question": "What makes an offer worthwhile if the posted rates look similar?",
+      "answer": "Separate base cash, guaranteed hours, written premiums and benefits. Find out if the next grade requires a completed sponsor period, actual room ownership or experience with independent ceramic tile layout. Screen out a helper opening made only of material errands if you want ownership of a finish assignment. A $1.50 written premium on 24 eligible hours per month for ten months adds $360 before tax. For the same commute and grade, verify eligible payment dates, paid time, travel expense and conditions for moving up."
+    },
+    {
+      "id": "training",
+      "question": "Is tile certification required to enter flooring work?",
+      "answer": "For entry, check the employer or apprentice sponsor first. CTEF's ceramic tile credential assesses experienced lead installers within its ceramic tile scope. It does not represent a resilient flooring path. The qualification for a particular site or contract is a separate question: read the job posting and relevant project requirements for that assignment."
+    },
+    {
+      "id": "body",
+      "question": "Which trade demands more from your body?",
+      "answer": "Both can involve kneeling, bending and lifting. Resilient floor work keeps much of the assigned surface below you. Tile and stone work can span low, vertical and other surfaces. Compare the volume of material movement, typical working positions across a full shift and availability of task rotation in the employer's actual jobs."
+    },
+    {
+      "id": "records",
+      "question": "What should a beginner do when a tile layout and room schedule disagree?",
+      "answer": "Identify the surface, record both current references and send the question to the designated reviewer. A room schedule can name the material while a wall elevation governs part of the design. Ask the lead which response controls your assignment and who records it. You can help make the discrepancy visible without issuing a decision."
+    },
+    {
+      "id": "automation",
+      "question": "What can 2026 punch-list software do for finish work?",
+      "answer": "A Procore item can route an assignment, record responses and show statuses such as Ready to Close or Closed. That record helps teams find the next responsibility and its history. The appropriate reviewer still needs to decide whether the specific work is acceptable and a separate owner or facility decision may control a room's access."
+    },
+    {
+      "id": "employment",
+      "question": "Which employers should I approach first?",
+      "answer": "For resilient floor work, look at flooring contractors and teams doing building replacement and maintenance. For hard tile or stone, look for businesses that identify the surfaces and layout experience they expect. Ask each employer about the recent projects for this crew, and confirm whether the job trains people for those finishes or fills a narrower support assignment."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "scope",
+      "title": "U.S. occupation and employer examples",
+      "links": [
+        {
+          "label": "O*NET · Floor layers, except carpet, wood and hard tiles",
+          "href": "https://www.onetonline.org/link/summary/47-2042.00"
+        },
+        {
+          "label": "O*NET · Tile and stone setters",
+          "href": "https://www.onetonline.org/link/summary/47-2044.00"
+        },
+        {
+          "label": "BLS · Flooring installers and tile and stone setters",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/tile-and-marble-setters.htm"
+        },
+        {
+          "label": "Stoneham school building packet · Trade bid tables",
+          "href": "https://www.stoneham-ma.gov/DocumentCenter/View/6661/SchoolBuildingCommitteeMeeting_12-December-2022_FINALwithAttachments#page=86"
+        },
+        {
+          "label": "H.J. Martin and Son · Institutional tile project",
+          "href": "https://www.hjmartin.com/h-j-martin-and-son-commercial-tile-project-named-five-star-project-of-the-year/"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "National wages and public-work context",
+      "links": [
+        {
+          "label": "O*NET · National wages for floor layers",
+          "href": "https://www.onetonline.org/link/localwages/47-2042.00"
+        },
+        {
+          "label": "O*NET · National wages for tile and stone setters",
+          "href": "https://www.onetonline.org/link/localwages/47-2044.00"
+        },
+        {
+          "label": "BLS · OEWS May 2025 technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "Oregon BOLI · Public-work occupational definitions",
+          "href": "https://www.oregon.gov/boli/employers/Pages/PWR-Occupation-Definitions.aspx"
+        }
+      ]
+    },
+    {
+      "id": "entry",
+      "title": "Apprenticeship and ceramic tile certification",
+      "links": [
+        {
+          "label": "Oregon BOLI · Floor Coverer entry",
+          "href": "https://www.oregon.gov/boli/apprenticeship/pages/trade-details.aspx?trade=Floor+Coverer"
+        },
+        {
+          "label": "Oregon BOLI · Sponsor training standards",
+          "href": "https://www.oregon.gov/boli/apprenticeship/Standards/1020_0199.0.pdf#page=1"
+        },
+        {
+          "label": "New York DOL · Local 7 recruitment example",
+          "href": "https://dol.ny.gov/node/64581"
+        },
+        {
+          "label": "New York DOL · Registered trades",
+          "href": "https://dol.ny.gov/apprenticeship/apprenticeship-trades"
+        },
+        {
+          "label": "U.S. DOL · Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/career-seekers"
+        },
+        {
+          "label": "CTEF · Certified Tile Installer program",
+          "href": "https://www.ceramictilefoundation.org/certified-tile-installer-cti-program"
+        },
+        {
+          "label": "CTEF · Experience and certification FAQs",
+          "href": "https://www.ceramictilefoundation.org/certification-frequently-asked-questions-faq"
+        }
+      ]
+    },
+    {
+      "id": "examples",
+      "title": "Public finish plans and punch list workflow",
+      "links": [
+        {
+          "label": "Jefferson County school renovation · Public room finish schedule",
+          "href": "https://jeffersoncountytn.gov/wp-content/uploads/2026/11/JES-Renovation_Addendum-6-attachments-11.13.26-1pm.pdf#page=51"
+        },
+        {
+          "label": "Utah public notice · Finish plan and schedule",
+          "href": "https://www.utah.gov/pmn/files/1431461.pdf#page=146"
+        },
+        {
+          "label": "Procore · Punch List Workflow",
+          "href": "https://support.procore.com/faq/what-is-the-punch-list-work-flow"
+        }
+      ]
+    }
+  ]
+}

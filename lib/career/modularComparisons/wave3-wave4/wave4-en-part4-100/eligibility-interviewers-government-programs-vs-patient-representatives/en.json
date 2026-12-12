@@ -1,0 +1,635 @@
+{
+  "pairId": "eligibility-interviewers-government-programs-vs-patient-representatives",
+  "locale": "en",
+  "title": "Government Eligibility Interviewers vs. Patient Representatives: Who Owns the Decision?",
+  "shortTitle": "Government Eligibility Interviewers vs. Patient Representatives",
+  "description": "Compare U.S. eligibility interviewing and patient representation by work records, hiring paths, pay evidence, and a five-minute paper trial.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A caller wants to know whether the county has made a benefits decision. The same caller also wants the hospital to explain who owns a separate access concern. An eligibility interviewer builds the agency case file that supports a program decision. A patient representative logs the concern, finds the hospital team that can address it and follows the response through. If you enjoy applying a written rule to incomplete evidence, explore eligibility work. If you prefer establishing ownership across several departments and keeping someone informed while they wait, explore patient relations. A hospital financial-screening job can contain some of both, so check the posting's authority and outputs before comparing titles.",
+    "roleA": {
+      "badgeTitle": "Eligibility Interviewer",
+      "riasecLabel": "Holland CSE",
+      "aliases": "Eligibility Worker, Benefits Program Technician, Program Eligibility Specialist",
+      "keywords": "Case file, verification log, notice of action, fair hearing"
+    },
+    "roleB": {
+      "badgeTitle": "Patient Representative",
+      "riasecLabel": "Holland SIC",
+      "aliases": "Patient Advocate, Patient Navigator, Patient Service Representative",
+      "keywords": "Grievance log, patient access, PATS, minimum necessary"
+    },
+    "interviewBoundaryTitle": "Two questions that reveal the actual assignment",
+    "interviewBoundaryQuestions": [
+      "Which case decisions does this class make after training, and which does a supervisor review?",
+      "Can you describe a concern this role owns through a documented hospital response, and one it routes to a clinical team?"
+    ],
+    "riasecBoundaryNote": "Holland describes interests. It does not measure case accuracy, discretion, handling of sensitive information, required experience or eligibility for hire."
+  },
+  "topology": {
+    "title": "Follow the case from intake to the record someone can act on",
+    "summary": "Both desks interview people and track handoffs. Start with the output. A benefits agency needs a supported decision record. A healthcare organization needs an attributable concern, a responsible service and a response the patient can understand. Documents may inform both tasks, while each organization keeps its own decision trail.",
+    "ariaLabel": "Two three-step work paths for eligibility interviews and patient representation",
+    "leftZoneTitle": "Agency eligibility case",
+    "centerZoneTitle": "One contact can raise both",
+    "rightZoneTitle": "Hospital concern record",
+    "leftSteps": [
+      {
+        "title": "Hear the program question",
+        "detail": "Identify which program and which part of the case the person is asking about. An interview notes what the person said and the information the program still needs."
+      },
+      {
+        "title": "Check the evidence",
+        "detail": "Compare the case file with the program requirements and document what is verified, what remains a statement and who owns the next verification. A verification log helps the next reviewer see the basis for a decision."
+      },
+      {
+        "title": "Record the agency action",
+        "detail": "Within the assigned program and authority, make or route the determination and keep the written notice traceable to the evidence and review. A referral for a different need can remain open separately."
+      }
+    ],
+    "upperBridge": {
+      "title": "Coverage question",
+      "line1": "An application receipt can show that material arrived.",
+      "line2": "The agency decision and notice establish the disposition."
+    },
+    "lowerBridge": {
+      "title": "Patient concern",
+      "line1": "A grievance log can show that someone accepted ownership.",
+      "line2": "The responsible hospital process establishes the response."
+    },
+    "rightSteps": [
+      {
+        "title": "Identify the concern",
+        "detail": "Ask what happened and what follow-up the patient is seeking. Create a factual intake summary that separates the requested help from the representative’s interpretation."
+      },
+      {
+        "title": "Route it with an owner",
+        "detail": "Direct access, billing and care concerns to the appropriate service. Keep an acknowledgement or referral in the grievance log and avoid copying unrelated sensitive information into the request."
+      },
+      {
+        "title": "Track and explain the response",
+        "detail": "Follow the assigned service and communicate the approved outcome. For a formal grievance at a hospital covered by 42 CFR §482.13(a)(2), the governing body reviews and resolves it unless the body has assigned those duties in writing to a grievance committee. The hospital sends the written decision."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What you would own at each desk",
+    "summary": "Compare the first four dimensions at a glance. The additional rows cover employers, education and working conditions.",
+    "roleAColumn": "Government Eligibility Interviewer",
+    "roleBColumn": "Patient Representative",
+    "expandButtonLabel": "Show 3 rows on employers, education and entry, and working conditions",
+    "collapseButtonLabel": "Hide 3 rows on employers, education and entry, and working conditions",
+    "hybridRoleNote": {
+      "prefix": "One named example is the ",
+      "linkLabel": "Los Angeles County Patient Relations Representative class",
+      "href": "https://www.governmentjobs.com/careers/lacounty/classspecs/newprint/1212274",
+      "suffix": ". It includes patient access, linkage to primary care and certain assistance applications. Look at what an opening is empowered to decide instead of treating the hybrid as a universal patient-representative assignment."
+    },
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core output",
+        "roleA": "An interview note, a reviewable case file and a program action with a documented basis. If the job delegates eligibility determinations, the action is a substantive part of the assignment. Other interviewers may compile or refer cases for a reviewer.",
+        "roleB": "An intake summary, a routed concern and a follow-up record with an identifiable owner. Patient advocacy sometimes includes resolving concerns within a facility policy. Formal grievance decisions come through the hospital’s designated process.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and records",
+        "roleA": "Program policy guides, eligibility case-management software, verification logs and notice templates. A model notice shows where the action and next contact belong. An adverse or denial notice can also explain fair-hearing rights under the governing program. In real work the program, local system and approved template determine which record is used.",
+        "roleB": "Patient access and grievance tracking systems, acknowledgement notes, referral queues and a contact list for service owners. The VA describes its Patient Advocate Tracking System, or PATS, for recording and coordinating complaints within VA facilities.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Decision and signature",
+        "roleA": "An interviewer can distinguish missing evidence from evidence reviewed and found insufficient. The government program assigns who can decide and issue a notice. A request from a hospital can start a clarification, while the assigned agency staff own the eligibility action.",
+        "roleB": "A patient representative can document and route the concern and coordinate follow-up. In covered hospitals, follow the grievance decision made by the governing body or its grievance committee with written delegation. A representative’s note or an appointment confirmation does not authorize care or agency benefits.",
+        "defaultVisible": true
+      },
+      {
+        "id": "friction",
+        "dimension": "What makes the work demanding",
+        "roleA": "An agency desk can alternate interviews with quiet stretches of evidence review. Deadlines, repeated contacts and changing rules make small filing mistakes consequential. Consider whether you can ask a precise follow-up about a sensitive financial matter while keeping your notes neutral.",
+        "roleB": "A hospital or health-system desk can be interrupted by calls and referrals as it works through older cases. The pressure often comes from people who need a clear update before the responsible service has answered. Consider whether you can state what remains pending without promising a result.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and assignments",
+        "roleA": "County human services departments and state assistance agencies are anchors. Mendocino describes multi-program case work. A September 2026 MDHHS posting for Iosco County describes eligibility work and referrals. A posting may focus on public benefits, housing or another program. Each program has its own governing rules.",
+        "roleB": "Hospitals, public health systems and VA facilities show different versions of this work. Hospital access can emphasize registration, plan linkage or navigation. Patient advocacy can emphasize concerns and coordination. An independent advocate faces a different employer and service arrangement.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and entry",
+        "roleA": "Mendocino County’s trainee class offers alternative routes including two years of clerical work, one year of specified eligibility experience, or 60 semester or 90 quarter college units. The class works under close supervision. Use the minimum qualifications on your local posting to see which experience counts.",
+        "roleB": "Requirements differ by employer and assignment. The Los Angeles County class example asks for two years in its Patient Resources Worker class or three years of qualifying healthcare access work at that level. Entry-level patient service positions can provide experience, but their grade and role scope need separate verification.",
+        "defaultVisible": false
+      },
+      {
+        "id": "conditions",
+        "dimension": "Working conditions and career cost",
+        "roleA": "The case record must stay accurate after calls and changes in priority. Ask how the office measures cases, which decisions are reviewed during training and whether calling, desk coverage and backlog work happen in the same shift. If you want quick issue closure, the evidence cycle may be frustrating.",
+        "roleB": "Follow-up can span services with different hours and definitions of closure. Verify whether the role covers a clinic schedule, a hospital desk or shared contact-center coverage, and whether open concerns transfer at shift change. If you dislike keeping several teams accountable through written follow-up, that friction can outweigh the job title.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A coverage concern arrives beside a hospital access concern",
+    "summary": "In this simulated handoff, an agency office receives a message about a case and a hospital desk receives a concern about follow-up. The person asks for a single answer. The two desks can coordinate who will respond without closing each other’s record.",
+    "triggerLabel": "Linked messages: ",
+    "triggerBody": "The agency can locate an acknowledgement that the case entered review. The hospital has a patient concern in the queue with no approved written response attached. A callback was requested, and both offices can identify where the request belongs.",
+    "triggerCaveat": "This paper scenario assigns reviewers for practice. It provides no criteria for a program award, directions for accessing a record, or authority to communicate real information.",
+    "rows": [
+      {
+        "stage": "Program case goes to the agency reviewer",
+        "roleLabel": "Eligibility interviewer",
+        "tone": "roleA",
+        "verifiedFacts": "The agency has a submission acknowledgement and a pending review step. A person reports that the hospital wants a status update.",
+        "openGaps": "There is no approved action or notice in the scenario. The acknowledgement gives no authority to promise coverage.",
+        "actionAndApproval": "The interviewer records the reported concern in the agency file. In this case the program reviewer approves the case disposition. The agency records clerk files the approved action."
+      },
+      {
+        "stage": "Concern follows the hospital owner",
+        "roleLabel": "Patient representative",
+        "tone": "roleB",
+        "verifiedFacts": "The concern is recorded and a hospital service can be named. A callback request is visible.",
+        "openGaps": "The service has not yet provided an approved response. The hospital queue status does not settle the program case.",
+        "actionAndApproval": "The representative documents the owner and expected callback. The designated patient-relations reviewer approves the response in this simulation. The patient-relations coordinator records it and follows the assigned contact route."
+      },
+      {
+        "stage": "Read back the two outcomes independently",
+        "roleLabel": "Both desks",
+        "tone": "roleB",
+        "verifiedFacts": "Each case has its own record and accountable owner. Each desk can report what remains open.",
+        "openGaps": "The outcome is unknown until the appropriate approved decision appears.",
+        "actionAndApproval": "Keep the pending items in their own records. Close a handoff when an approved response is attributable to the correct case and the authorized recorder files it."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A dated continuation the next worker can verify",
+    "recoveryAcceptanceCriteria": "The two records identify their own owner, the evidence already seen, pending decisions and authorized recorder. A new worker can see which update is permitted and which would overstate the evidence. Record the eventual response only when the responsible office has approved it.",
+    "defenseLayerNote": "An acknowledgement, a transfer and a decision carry different meanings. Naming the source and owner keeps an intake entry from becoming a promise."
+  },
+  "payAndCerts": {
+    "title": "Pay scope and what gets you through the door",
+    "summary": "Compare the grade and assigned work before treating national numbers as offers. A private credential can establish training or knowledge. A government appointment or a hospital assignment establishes the actual duties you can perform.",
+    "salaryHeading": "National wage distribution and the patient-side proxy",
+    "salaryBody": "The 75th percentile of the broad patient-side proxy is $64,340, above the detailed eligibility-interviewer median of $54,210. The U.S. May 2025 OEWS P10, P25, P50, P75 and P90 values in annual dollars are $38,900, $45,910, $54,210, $63,610 and $74,690 for the detailed Eligibility Interviewers, Government Programs occupation (43-4061). The Patient Representatives O*NET wage page instead shows Health Technologists and Technicians, All Other (29-2099), at $38,180, $44,170, $50,290, $64,340 and $85,270. This parent group includes workers outside patient representation. The same period, country and money unit make the published rows comparable as distributions. They cannot determine a wage gap between the two specific jobs. OEWS uses employee gross straight-time wages and excludes overtime premium, shift differentials and employer benefit costs.\n\nA public eligibility job can have a posted salary range with steps. For example, the Mendocino trainee specification describes advancement after satisfactory performance, while the step and timing for a given offer depend on that employer. Patient relations compensation can use an employer grade or a posted public-health-system range, as the Los Angeles County classification illustrates. Check whether a premium is attached to scheduled evening or language coverage and whether that duty is actually assigned. Separate guaranteed pay from possible differentials, overtime and benefits, and check which experience a hiring class credits.\n\nPut each offer on the same scheduled period and at the same level of responsibility. Use guaranteed regular pay and paid hours, then list commute, parking, unpaid training time and tuition separately. If one route starts with paid training, record the pay and hours from the offer. If the other requires schooling or an exam first, record the direct cost and whether employer support is conditional. For a five-year comparison, put each year on its own line, count tuition outlay or financed payments without doubling the principal, and show outstanding debt and foregone earnings separately.",
+    "certs": [
+      {
+        "name": "Public benefits appointment and program assignment",
+        "officialScope": "Federal SNAP rules describe agency responsibilities for interviewing, verification and case action. County or state hiring materials describe local assignments. In a September 2026 example from Iosco County, MDHHS listed public assistance eligibility work and referrals.",
+        "workplaceBoundary": "Permission to perform a program decision follows the assignment and training. A civil-service training class can differ from a journey class.",
+        "verificationTips": "Read the job classification and ask which programs, decision tasks and reviews apply during the first appointment.",
+        "officialLinks": [
+          {
+            "label": "Federal SNAP interview and verification rule",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2026-title7-vol4/xhtml/CFR-2026-title7-vol4-part273.html"
+          },
+          {
+            "label": "Mendocino County: Eligibility Worker I",
+            "href": "https://www.co.mendocino.ca.us/hr/cgi-bin/spec/Eligibility%20Worker%20I.pdf#page=1"
+          },
+          {
+            "label": "Michigan MDHHS: Iosco Assistance Payments Worker, September 2026",
+            "href": "https://www.governmentjobs.com/careers/michigan/jobs/newprint/5492428"
+          }
+        ]
+      },
+      {
+        "name": "Board Certified Patient Advocate (BCPA)",
+        "officialScope": "The Patient Advocate Certification Board evaluates candidate eligibility and administers an exam for BCPA certification. Its eligibility page describes acceptable evidence of advocacy work and the application review.",
+        "workplaceBoundary": "This credential signals a private certification. The employer determines whether it matters for a hospital opening. The credential itself confers neither the hospital’s grievance authority nor clinical responsibility.",
+        "verificationTips": "Compare the employer’s requirements with the current issuer eligibility and exam rules before buying a course.",
+        "officialLinks": [
+          {
+            "label": "Patient Advocate Certification Board eligibility",
+            "href": "https://www.pacboard.org/eligibility/"
+          },
+          {
+            "label": "Patient Advocate Certification Board competencies",
+            "href": "https://www.pacboard.org/competencies/"
+          }
+        ]
+      },
+      {
+        "name": "Hospital grievance responsibility and confidentiality",
+        "officialScope": "Under 42 CFR §482.13(a)(2), the hospital governing body approves and oversees the grievance process. It reviews and resolves grievances unless it gives that responsibility to a grievance committee in writing. For covered uses or disclosures of protected health information, the federal minimum necessary rule also describes limits and exceptions.",
+        "workplaceBoundary": "A hospital determines the employee’s assignment and record access. A patient-facing title alone does not establish responsibility for a clinical decision or permission to access unrelated records.",
+        "verificationTips": "Ask who owns the response and what training is required before the employee handles a grievance or views assigned documentation.",
+        "officialLinks": [
+          {
+            "label": "Federal hospital grievance standard",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/xhtml/CFR-2025-title42-vol5-sec482-13.html"
+          },
+          {
+            "label": "Federal HIPAA minimum necessary rule",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/xhtml/CFR-2025-title45-vol2-sec164-502.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask the employer to show the work behind the title",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Agency classification",
+        "question": "Which program decisions and case reviews distinguish the trainee and fully qualified assignments?"
+      },
+      {
+        "label": "Patient concern ownership",
+        "question": "What event lets this representative close a concern, and which service owns the signed response?"
+      },
+      {
+        "label": "Offer cost",
+        "question": "What hours and training are paid, and which parts of quoted compensation depend on a shift assignment?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Create four work samples before applying",
+    "summary": "Choose one four-week route. Use only publicly released reference materials, invented IDs and your own blank templates. The work samples demonstrate writing and evidence organization.",
+    "tracks": [
+      {
+        "id": "eligibility",
+        "title": "Agency casework track",
+        "badge": "Program records",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the general description and minimum qualifications on p.1 of the Mendocino class sheet. Draft a one-page entry map with two documented qualification routes, one difference in scope and two questions you still need an employer to answer."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the headings of the federal SNAP interview and verification rule. Make a neutral intake worksheet with separate fields for a caller statement, a reviewed item, an evidence gap and the responsible office. Test it on an invented administrative question without entering eligibility facts."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use USDA’s model notice toolkit to build a one-page comparison of an information request and a decision notice. Label purpose, owner, evidence versus decision and plain-language status. Both records should be clearly distinguishable to a second reader."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read FNS’s staffing toolkit. Draft a half-page assignment matrix for documentation, interview-related support and case determination in the named program. Mark a federal boundary, a local verification question and the person who would own any open item in your paper example."
+          }
+        ]
+      },
+      {
+        "id": "representation",
+        "title": "Patient representation track",
+        "badge": "Concern records",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Compare the LA County patient-relations class with the New York hospital rights page. Draw a two-column role map for access work and grievance follow-up. Tie each of three duties to its source and mark one assignment you must confirm locally."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the federal hospital grievance rule. Draft a blank response checklist with a contact, investigation summary, results and completion date. Add a separate earlier acknowledgement field and test whether a reader can distinguish those two documents."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the New York rights brochure and the LA County class description. Build an invented responsibility chart showing intake, service owner and response owner. Mark the difference between help from a facility representative and the role of the separate state complaint office."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the PACB competencies and the federal HIPAA minimum necessary rule to review your templates. Remove unnecessary identifiers, list three role boundaries and add two interview questions. A second reader should be able to reconstruct why each remaining field belongs."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check your work habits and the conditions you will accept",
+    "summary": "Review skills and working conditions separately. Choose which questions to take to the next conversation.",
+    "skillsHeading": "Skills you can demonstrate",
+    "skillsOptions": [
+      {
+        "id": "separate",
+        "label": "Separate evidence and statements",
+        "summary": "Make it easy for a reviewer to see what a person reported and which record supports an action.",
+        "interviewQuestions": [
+          "What does a useful case note look like in this training class?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "read",
+        "label": "Read a rule for the right job",
+        "summary": "Pick out a program requirement, then explain which evidence and reviewer the employer expects.",
+        "interviewQuestions": [
+          "How are changes to program policy incorporated into training?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "route",
+        "label": "Route a concern with ownership",
+        "summary": "Write a neutral summary with an owner and follow-up without overclaiming the outcome.",
+        "interviewQuestions": [
+          "Which concerns remain with patient relations and which go elsewhere?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "close",
+        "label": "Explain a delayed response",
+        "summary": "Give a useful status update when a reviewed response is still pending.",
+        "interviewQuestions": [
+          "How does this team handle unresolved concerns at shift change?"
+        ],
+        "track": "roleB"
+      }
+    ],
+    "conditionsHeading": "Conditions to check before an offer",
+    "conditionsOptions": [
+      {
+        "id": "calendar",
+        "label": "Interview block and case deadlines",
+        "summary": "Separate scheduled or walk-in contact from protected time to check case evidence.",
+        "interviewQuestions": [
+          "When is the desk quiet enough to complete case notes?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "supervision",
+        "label": "Training and case volume",
+        "summary": "Check the route from supervised records to independent case responsibility.",
+        "interviewQuestions": [
+          "What changes when someone advances out of the trainee class?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "interrupt",
+        "label": "Calls and hospital desk coverage",
+        "summary": "Look for a schedule that distinguishes planned callbacks from urgent interruptions.",
+        "interviewQuestions": [
+          "How is coverage allocated when a concern spans departments?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "continuity",
+        "label": "Repeated follow-up across services",
+        "summary": "Consider whether working with unresolved records suits you when other teams control timing.",
+        "interviewQuestions": [
+          "Who follows an open concern when the original worker is off?"
+        ],
+        "track": "roleB"
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which record will I first learn to own?",
+      "Which outcomes need formal review?"
+    ],
+    "crossTrackNote": "Interest in both roles may point toward a patient access or financial-screening role. Check its actual scope and hiring class.",
+    "offlinePrintHint": "Print the trial and mark one next action per skills and conditions group."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper trial: read a paired handoff",
+    "summary": "Choose one route and write a handoff on paper. Use the simulated card below.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Federal SNAP interview and verification rule",
+        "href": "https://www.govinfo.gov/content/pkg/CFR-2026-title7-vol4/xhtml/CFR-2026-title7-vol4-part273.html",
+        "note": "Use the agency record and notice sections as context."
+      },
+      {
+        "label": "Federal hospital grievance standard",
+        "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/xhtml/CFR-2025-title42-vol5-sec482-13.html",
+        "note": "Use the patient grievance paragraph to see the response fields."
+      }
+    ],
+    "factSummaryHeading": "Offline practice card: ",
+    "factSummary": "Snapshot 10:50 local. The agency worksheet is case K17 rev. 3. A row counts if its verification entry names the same item expected by its row. A1 expects D1 and records D1. A2 expects D2 and records D2. A3 expects D3 but its entry says D8. A4 expects D4 and records D4. A5 expects D5 and has no entry. Agency reviewer approves the documentation disposition. Assigned agency records clerk files that approved decision.\n\nThe hospital worksheet is concern H26 rev. 1. A row counts only if both delivery to the named department and an acknowledgement by that department are recorded. H1 has both. H2 has delivery but its acknowledgement is blank. H3 has both. H4 has an incoming desk note but neither matching delivery nor acknowledgement. The hospital review lead approves documentation dispositions here. The assigned patient relations coordinator records the approved decision. No later evidence or disposition is supplied.",
+    "taskA": {
+      "title": "Track A · Agency case handoff",
+      "instruction": "Write a note naming worksheet version, time, qualifying evidence rows and denominator. Distinguish the two reasons for open rows. Name the approver and recorder. Keep the program decision open."
+    },
+    "taskB": {
+      "title": "Track B · Hospital concern handoff",
+      "instruction": "Write a note naming worksheet version, time, qualifying rows and denominator. Distinguish delivery without acknowledgement from the desk note. Name who approves and records. Keep the response pending."
+    },
+    "rubricTitle": "Check your own work",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Choose one track. Apply both shared checks and both checks for your selected track.",
+    "rubricItems": [
+      "Both: Give the case version, snapshot time, qualifying row count and total rows for that track.",
+      "Both: Identify the open rows, the decision owner and the separate authorized recorder. Do not infer a later outcome.",
+      "Track A: Name each counted case row and its matching verification evidence.",
+      "Track A: Distinguish evidence tied to another request from evidence that has yet to arrive.",
+      "Track B: Name each counted concern row with its matching acknowledgement.",
+      "Track B: Distinguish a referral awaiting acknowledgement from a row lacking both matching records."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "K17 rev. 3 at 10:50 local has three qualifying verification rows out of five. A1 records D1, A2 records D2, and A4 records D4. A3 expects D3 and carries D8, so its evidence stays open. A5 expects D5 and has no entry. Neither row can count in the snapshot. The agency reviewer approves the documentation disposition and the assigned agency records clerk files that approved decision. Program eligibility and any later resolution remain unknown.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "H26 rev. 1 at 10:50 local has two qualifying concern rows out of four. H1 and H3 each show delivery to the named department and its acknowledgement. H2 has delivery and still needs matching acknowledgement. H4 has only a desk note and lacks both matching records. I leave H2 and H4 open. The hospital review lead approves the documentation disposition. The assigned patient relations coordinator records the approved decision. The eventual hospital response remains pending."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Use the tool that answers the question you have now.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Explore your Holland interests",
+        "description": "See which work activities interest you before narrowing your shortlist.",
+        "purposeHint": "Use if the tasks in both roles still appeal to you.",
+        "ctaLabel": "Open the Holland test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work fit",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Compare work and environment preferences",
+        "description": "Check how you prefer to work and the conditions you want in a job.",
+        "purposeHint": "Use when desk versus hospital context is your uncertainty.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Occupation pair",
+        "meta": "Two cards",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put two roles next to each other when your shortlist changes.",
+        "purposeHint": "Use if patient access or program administration also interests you.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Follow-up",
+        "meta": "Planning tool",
+        "tone": "neutral",
+        "title": "Keep interview questions together",
+        "description": "Turn one open question about job duties into a question for a recruiter.",
+        "purposeHint": "Use once you have a posting or informational interview.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Full career profiles",
+    "profileLinks": [
+      {
+        "label": "Government Eligibility Interviewers",
+        "href": "/en/career/jobs/eligibility-interviewers-government-programs"
+      },
+      {
+        "label": "Patient Representatives",
+        "href": "/en/career/jobs/patient-representatives"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "choice",
+      "question": "Which job is more about rules and which is more about follow-up?",
+      "answer": "Eligibility work is closer if you want to evaluate case evidence against rules. Patient representation is closer if you want to keep a concern moving toward a named response. Both require good notes and careful questioning. One question to ask during a visit is whether an accurate case disposition or a reliable referral and callback would feel more satisfying at the end of the shift."
+    },
+    {
+      "id": "overlap",
+      "question": "Can a patient representative work on an eligibility question?",
+      "answer": "Some patient access jobs do include financial screening or helping a person with an application. The Los Angeles County class is one example. Read which applications the employer names and which steps it assigns to this class. For a government benefit, the appointing program defines authority to issue a determination. A hospital’s coverage check, registration or access referral can be valuable without resolving a separate agency case."
+    },
+    {
+      "id": "pay",
+      "question": "What changes offer value besides the posted wage?",
+      "answer": "A posted step or guaranteed hourly rate is the starting point. Compare fixed pay, funded training and any premiums that the employer includes for assigned coverage. For progression, check whether documented program decision responsibility or independent grievance follow-up is recognized in the grade. A job that only scans files or forwards calls may provide less access to core evidence or case handling. Compare two same-area offers with the same paid hours, travel cost and credible path to reviewed assignments."
+    },
+    {
+      "id": "credentials",
+      "question": "Does a patient advocacy certificate replace employer training?",
+      "answer": "Employers set the appointment and training requirements for their own patient-representation desks. PACB certification can demonstrate professional knowledge. A hospital still defines record access, grievance responsibility and how staff escalate questions. In a benefits agency, check the public class minimums and supervision separately. Coursework can support the application where the named employer accepts it."
+    },
+    {
+      "id": "automation",
+      "question": "Can a case system or AI close either kind of record in 2026?",
+      "answer": "Case software can record status, retrieve a notice or let staff see that a referral is waiting. FNS describes documentation functions, and VA’s PATS example shows a tracked complaint and response history. A status label leaves the quality of the underlying evidence and decision authority to the responsible program or service. During an interview, ask who checks automated entries, who corrects an incomplete note and who owns the approved response."
+    },
+    {
+      "id": "privacy",
+      "question": "How much information belongs in a cross-team referral?",
+      "answer": "Share the information the assigned recipient needs for its authorized task. The federal HIPAA minimum necessary rule describes a rule for certain protected health information uses and disclosures and includes exceptions. Benefits program records have their own data rules and access assignments. Ask the employer how it documents a referral without turning a shared note into a duplicate record. Use invented IDs only in a practice portfolio."
+    },
+    {
+      "id": "entry",
+      "question": "What experience transfers into either job?",
+      "answer": "Interviewing, concise documentation and follow-up transfer. Public agency examples can credit clerical or eligibility work and defined college coursework. Patient relations positions may credit access, registration or help resolving concerns within a healthcare setting. Give employers one example of a record you made clearer or a request you routed responsibly, and identify which decision the receiving office owned."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "National work and employer examples",
+      "links": [
+        {
+          "label": "O*NET: Eligibility Interviewers, Government Programs",
+          "href": "https://www.onetonline.org/link/details/43-4061.00"
+        },
+        {
+          "label": "Mendocino County: Eligibility Worker I",
+          "href": "https://www.co.mendocino.ca.us/hr/cgi-bin/spec/Eligibility%20Worker%20I.pdf#page=1"
+        },
+        {
+          "label": "Michigan MDHHS: Iosco Assistance Payments Worker, September 2026",
+          "href": "https://www.governmentjobs.com/careers/michigan/jobs/newprint/5492428"
+        },
+        {
+          "label": "O*NET: Patient Representatives",
+          "href": "https://www.onetonline.org/link/details/29-2099.08"
+        },
+        {
+          "label": "Los Angeles County: Patient Relations Representative",
+          "href": "https://www.governmentjobs.com/careers/lacounty/classspecs/newprint/1212274"
+        },
+        {
+          "label": "New York State: Hospital patient rights",
+          "href": "https://assembly.state.ny.us/write/upload/req/patients_rights.pdf?v=1709577238#page=1"
+        },
+        {
+          "label": "VA facility patient advocacy example",
+          "href": "https://www.va.gov/resources/how-to-get-help-with-concerns-at-a-va-health-facility/"
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "Program, hospital and privacy sources",
+      "links": [
+        {
+          "label": "Federal SNAP staffing toolkit",
+          "href": "https://fns-prod.azureedge.us/snap/state-use-nonmerit-personnel-toolkit"
+        },
+        {
+          "label": "Veterans Health Administration patient advocacy directive",
+          "href": "https://www.va.gov/vhapublications/ViewPublication.asp?pub_ID=11548#page=11"
+        },
+        {
+          "label": "Federal SNAP interview and verification rule",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2026-title7-vol4/xhtml/CFR-2026-title7-vol4-part273.html"
+        },
+        {
+          "label": "Federal hospital grievance standard",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/xhtml/CFR-2025-title42-vol5-sec482-13.html"
+        },
+        {
+          "label": "Federal HIPAA minimum necessary rule",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/xhtml/CFR-2025-title45-vol2-sec164-502.html"
+        },
+        {
+          "label": "SNAP model notice toolkit",
+          "href": "https://fns-prod.azureedge.us/snap/state/model-notice-toolkit"
+        },
+        {
+          "label": "Patient Advocate Certification Board eligibility",
+          "href": "https://www.pacboard.org/eligibility/"
+        },
+        {
+          "label": "Patient Advocate Certification Board competencies",
+          "href": "https://www.pacboard.org/competencies/"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "Wage evidence and survey scope",
+      "links": [
+        {
+          "label": "National eligibility interviewer wages",
+          "href": "https://www.onetonline.org/link/localwages/43-4061.00"
+        },
+        {
+          "label": "National health technologists and technicians, all other, wages",
+          "href": "https://www.onetonline.org/link/localwages/29-2099.08"
+        },
+        {
+          "label": "May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    }
+  ]
+}

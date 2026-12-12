@@ -1,0 +1,605 @@
+{
+  "pairId": "engine-and-other-machine-assemblers-vs-team-assemblers",
+  "locale": "en",
+  "title": "Engine and Other Machine Assemblers vs. Team Assemblers: Fit and Check a Unit or Rotate Through Stations",
+  "shortTitle": "Engine and Other Machine Assemblers vs. Team Assemblers",
+  "description": "Compare mechanical build records, team rotation, training and May 2025 U.S. pay data. Try two paper handoffs to see which work fits.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "On a motor-module line, a machine assembler checks whether a bracket matches the drawing while a team assembler rotates from fitting parts to inspecting completed assemblies. Choose engine and other machine assembly if you want to follow a mechanical unit through its build and leave checks that belong to that unit. Choose team assembly if you want to learn several production stations and help a shift cover them while meeting each station’s quality requirements.\n\nA plant can use both approaches on the same product. In an interview, ask whether you will spend most of the shift following a unit traveler or rotating across stations. Find out what evidence you hand over at the end of that work.",
+    "roleA": {
+      "badgeTitle": "Machine build and traceability",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Engine assembler, machine assembler, engine builder",
+      "keywords": "Bill of materials, work-order traveler, part revision, unit serial, mechanical subassembly"
+    },
+    "roleB": {
+      "badgeTitle": "Assembly rotation and coverage",
+      "riasecLabel": "Holland RCE",
+      "aliases": "Assembler, Assembly Associate, Assembly Technician",
+      "keywords": "Station assignment board, training matrix, quality check, assessment expiry, shift handoff"
+    },
+    "interviewBoundaryTitle": "Ask what you will hand over at shift change",
+    "interviewBoundaryQuestions": [
+      "Can I see a blank build traveler and learn who decides what to do with an incomplete unit record?",
+      "May I see the station list and ask how the person scheduling rotation checks who is current for each assignment?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interests. Treat them as a prompt for comparing activities and working conditions. Employers assess skill and workplace authorization separately."
+  },
+  "topology": {
+    "title": "Follow a unit build and a rotating shift",
+    "summary": "The two jobs can use the same work order. A build traveler follows the unit through the work. An assignment board tells the shift lead where coverage needs attention.",
+    "ariaLabel": "Machine build traveler and team station assignment handoffs",
+    "leftZoneTitle": "Mechanical unit build",
+    "centerZoneTitle": "Handoff evidence",
+    "rightZoneTitle": "Team station coverage",
+    "leftSteps": [
+      {
+        "title": "Identify the unit",
+        "detail": "Match the traveler to the unit identifier and the current drawing and bill of materials. Flag any document conflict to the person responsible for the build."
+      },
+      {
+        "title": "Attach the evidence",
+        "detail": "Keep completed checks with the work-order traveler for the correct serial. Where a site uses a first-article inspection report, preserve the part and revision references."
+      },
+      {
+        "title": "Hand the unit forward",
+        "detail": "Give the next station the unit record and its open items. Route a technical disposition to the named quality owner and record the approved outcome when assigned."
+      }
+    ],
+    "upperBridge": {
+      "title": "Shared work order",
+      "line1": "Both sides need the correct instruction.",
+      "line2": "A changed instruction can affect the unit build and which workers have current station assessments."
+    },
+    "lowerBridge": {
+      "title": "Open exceptions",
+      "line1": "Quality reviews the unit evidence.",
+      "line2": "Shift leadership reviews coverage with the current training record."
+    },
+    "rightSteps": [
+      {
+        "title": "Read the station plan",
+        "detail": "See which station assignments the lead needs to cover and which of those stations use a new instruction."
+      },
+      {
+        "title": "Check assignment evidence",
+        "detail": "Compare each planned person and station with the training matrix. Identify any entry that shows coaching or an expired assessment."
+      },
+      {
+        "title": "Leave a shift handoff",
+        "detail": "Send unresolved coverage items to the shift lead. The roster shows the resulting assignment decision after the authorized recorder receives it."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the day-to-day work",
+    "summary": "Look first at what you will build, the records you handle and the interruptions that come with each job.",
+    "roleAColumn": "Engine and Other Machine Assemblers",
+    "roleBColumn": "Team Assemblers",
+    "expandButtonLabel": "Show 3 rows on employers, entry paths, and transfers",
+    "collapseButtonLabel": "Hide 3 rows on employers, entry paths, and transfers",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Main output",
+        "roleA": "A mechanical unit or subassembly with a work-order traveler that ties checks to a unit identifier and revision.",
+        "roleB": "Completed team assembly work across assigned stations, with production and quality entries that the next shift can read.",
+        "defaultVisible": true
+      },
+      {
+        "id": "documents",
+        "dimension": "One-shift tools",
+        "roleA": "An assembler may use a caliper or gauge to check a component against a drawing. The bill of materials and work-order traveler help tie that check to the right component, unit serial and revision.",
+        "roleB": "An assembler may use hand or powered tools at a fit station and check completed parts at another. GE Appliances’ Louisville posting listed air tools as one example. The assignment board and training matrix show which station each team member is expected to cover.",
+        "defaultVisible": true
+      },
+      {
+        "id": "role-control",
+        "dimension": "Responsibility at handoff",
+        "roleA": "An assembler flags a missing record or inconsistent serial. The authorized technical owner decides the next status under the site’s process.",
+        "roleB": "A team member flags a gap in expected station coverage. A shop may give a working team lead assignment duties. The posting should explain who can change the roster.",
+        "defaultVisible": true
+      },
+      {
+        "id": "friction",
+        "dimension": "Reasons to decline a job",
+        "roleA": "Some builds involve long periods standing, awkward access around a large frame and documentation that must be reconciled before the unit moves. Ask whether the next shift or your own crew inherits work that runs late.",
+        "roleB": "A production schedule can move you between tasks even when you are comfortable at your current station. Ask about repetition, long shifts, the predictability of rotations, and whether paid training comes before an assignment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "Employer settings",
+        "roleA": "A conveyor builder may expect the assembler to read a mechanical print and find the correct part in a large machine bill of materials. CBF Bakery Systems in Pennsylvania illustrates this setting.",
+        "roleB": "A large appliance plant can staff multiple production areas from a pool. A 2020 GE Appliances description from Louisville illustrates one employer’s rotation model. Current assignments can vary.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry paths",
+        "roleA": "O*NET places this occupation in Job Zone One or Two. A candidate without previous builds can ask how drawing checks and documentation are taught, and who observes a new hire’s first handoff.",
+        "roleB": "O*NET also places this occupation in Job Zone One or Two. Ask whether the initial offer includes supervised station training and when a trainer evaluates you for a second station.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transfer",
+        "dimension": "Transfers",
+        "roleA": "Build records and drawing literacy can support a move to mechanical inspection or a more complex assembly line. An employer may require a new practical demonstration.",
+        "roleB": "Cross-station experience can support training new hires or applying for a working lead opening. Interviewers may want evidence that you tracked a coverage gap and followed the line’s approval process.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When a unit exception and a gap in team coverage arrive together",
+    "summary": "Read two simulated handoff records from a motor-module line at the end of a shift.",
+    "triggerLabel": "Required review and a change in the assignment plan: ",
+    "triggerBody": "A module traveler refers to a revised bracket drawing, but the attached inspection sheet names the previous revision. The relief worker on the shift board has completed coached practice for a revised intake station and the trainer has a review still pending.",
+    "triggerCaveat": "This example stops at a paper handoff. The next documented decision belongs to the named owner for each record.",
+    "rows": [
+      {
+        "stage": "Module build",
+        "roleLabel": "Machine assembly operator",
+        "tone": "roleA",
+        "verifiedFacts": "The unit identifier agrees on both documents. The revision references differ.",
+        "openGaps": "The paperwork does not establish that the inspection covers the revised bracket drawing.",
+        "actionAndApproval": "Log the revision conflict and route it to the machine quality lead, who decides the documentation disposition. The assigned build recorder enters an approved decision against this module."
+      },
+      {
+        "stage": "Intake coverage",
+        "roleLabel": "Team assembler",
+        "tone": "roleB",
+        "verifiedFacts": "The shift plan lists the relief worker and the trainer recorded coached practice for intake.",
+        "openGaps": "The pending review leaves the planned intake assignment without accepted assessment evidence.",
+        "actionAndApproval": "Send the assignment gap to the shift lead. The assigned roster clerk records any coverage decision the lead approves and carries forward the effective time."
+      },
+      {
+        "stage": "Day-to-night handoff",
+        "roleLabel": "Receiving crew",
+        "tone": "roleB",
+        "verifiedFacts": "The unit issue and staffing issue are keyed to separate records.",
+        "openGaps": "Both approvals are still outstanding at the handoff.",
+        "actionAndApproval": "Keep both entries open in the shift note and route each to its own owner. Update from approved records when available."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What a complete follow-up shows",
+    "recoveryAcceptanceCriteria": "For the unit, look for a decision that references its identifier, the reviewed drawing revision and the evidence used, with the quality lead as approver. For coverage, look for the person, station, instruction and effective time tied to the shift lead’s decision. Both records identify the person authorized to enter the approved result and preserve any remaining open status.",
+    "defenseLayerNote": "A corrected unit record supports decisions about that unit. An updated roster supports decisions about that assignment. Each handoff retains its own evidence and approver."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay, training and offer checks",
+    "summary": "Compare the wage series first, then ask how the employer pays for a particular grade, shift and training period.",
+    "salaryHeading": "May 2025 U.S. national wage estimates",
+    "salaryBody": "The May 2025 U.S. pooled 90th percentile for the group that includes Team Assemblers was $64,880, above the $53,710 median for the detailed machine occupation. At the 10th, 25th, 50th, 75th and 90th annual wage percentiles, the detailed BLS OEWS series for Engine and Other Machine Assemblers (51-2031) shows $38,500, $45,230, $53,710, $74,920 and $77,750. The wage display for Team Assemblers (51-2092) uses Miscellaneous Assemblers and Fabricators (51-2090), a pooled series that also includes 51-2099. Its corresponding percentiles are $33,280, $37,380, $44,650, $51,200 and $64,880. The $9,060 median difference compares the detailed series with the pooled series. The published numbers cannot isolate a pay gap for Team Assemblers.\n\nOEWS reports straight-time gross pay. It includes incentive pay such as production bonuses and excludes overtime pay, shift differentials and employer benefit costs. Plant offers may add a shift differential, an incentive or overtime pay to the regular wage. Ask for the hourly floor and guaranteed hours, and put recurring, variable and one-time cash on separate lines. Federal law generally requires covered nonexempt employees to receive at least 1.5 times their regular rate for hours worked over 40 in a workweek under 29 U.S.C. § 207(a)(1). Ask payroll how it calculates your regular rate.\n\nCompare two written offers in the same labor market and at the same entry grade. Multiply the stated hourly rate by paid regular hours. For example, $21 for 2,080 paid hours is $43,680 before premiums and deductions. A guaranteed $1.25 differential for all those hours would add $2,600. List any overtime or production incentive as variable unless the terms support counting it. Then compare paid training, time off, commute, and what qualifies you for a higher grade. A year-one offer at one grade and a later maximum at another grade answer different questions.",
+    "certs": [
+      {
+        "name": "Registered Apprenticeship",
+        "officialScope": "The U.S. Department of Labor describes Registered Apprenticeship as paid on-the-job learning with related instruction and a portable credential on completion.",
+        "workplaceBoundary": "Availability and actual job duties depend on the sponsor and employer. The employer still assesses workers for its own assignments.",
+        "verificationTips": "Ask for the sponsor name, classroom schedule, paid learning hours and wage progression. Confirm whether the program teaches machine build work, cross-station production, or both.",
+        "officialLinks": [
+          {
+            "label": "Apprenticeship.gov career seeker guidance",
+            "href": "https://www.apprenticeship.gov/career-seekers"
+          }
+        ]
+      },
+      {
+        "name": "Industrial Manufacturing Technician training",
+        "officialScope": "Pennsylvania College of Technology describes employer-partnered Industrial Manufacturing Technician apprenticeship training. It is a training example for this employer context.",
+        "workplaceBoundary": "Completing one program does not settle a specific employer’s hiring requirements or local station sign-off.",
+        "verificationTips": "Confirm local eligibility, who pays tuition, what time is paid, and which documents you will be asked to use as part of the work.",
+        "officialLinks": [
+          {
+            "label": "Penn College IMT program",
+            "href": "https://www.pct.edu/business-industry/workforce-development/apprenticeships/IMT"
+          }
+        ]
+      },
+      {
+        "name": "Powered industrial truck assignment",
+        "officialScope": "OSHA 29 CFR 1910.178(l) requires employer training and evaluation for assigned powered industrial truck operators.",
+        "workplaceBoundary": "The rule concerns that assigned equipment task. An assembler can have a job that never requires it.",
+        "verificationTips": "Ask whether this job actually includes truck operation, who conducts the workplace evaluation and who keeps the documented qualification.",
+        "officialLinks": [
+          {
+            "label": "OSHA standard and training requirements",
+            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.178"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions worth asking before you accept",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Guaranteed pay",
+        "question": "What are the starting grade, hourly floor and guaranteed hours on the advertised shift?"
+      },
+      {
+        "label": "Training and progression",
+        "question": "Which approved task sign-offs qualify me for a raise in year one, and what grade could I work toward over the next three to five years?"
+      },
+      {
+        "label": "Actual premiums",
+        "question": "Which shift or certification premiums are guaranteed, and which pay depends on overtime or the output of a crew?"
+      },
+      {
+        "label": "Work and coverage",
+        "question": "May I see a blank record from the role and learn what I own on a busy handoff?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio option",
+    "title": "Build a small portfolio of assembly records",
+    "summary": "Use the public GKN inspection handout and the Lean Enterprise Institute skills matrix in the practice section. Make your own records. Use invented orders and names so you can share the work without sharing an employer’s records.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Mechanical build record",
+        "badge": "Unit evidence",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the GKN handout to design a traveler header for a tabletop model. Include a part number, serial and revision. Make a second header that belongs to a similar unit."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a small bill of materials and a document index for the first unit. Leave one record in a review-pending state and label who can clear it."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a quality review request for a check filed under the second unit. Include links between records and preserve the source entry."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Submit a two-page packet with the traveler, document index, exception request and a handoff note. Ask a reader to find the correct records without help."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Team coverage record",
+        "badge": "Station coverage",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the Lean Enterprise Institute form to sketch an assignment board and a separate training matrix for a short production shift."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Add coaching, completed assessment and expiring assessment entries. Draft a separate guide explaining who can change each status."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Prepare a shift note for two crew changes. Tie each proposed move to role, station, effective time and the underlying matrix entry."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Ask a reader to find which assignments need a supervisor decision. Turn in a dated board, matrix and revision note for the shift lead."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Make a shortlist for a plant interview",
+    "summary": "Choose the work habits and conditions that could decide between two openings. Convert your choices into questions for the employer.",
+    "skillsHeading": "Work you want to learn",
+    "skillsOptions": [
+      {
+        "id": "unit-id",
+        "label": "Track a build across records",
+        "summary": "You enjoy reconciling a part drawing, serial and check history before signing your portion of a traveler.",
+        "interviewQuestions": [
+          "Which checks do assemblers record for each serial?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "coverage",
+        "label": "Read station coverage",
+        "summary": "You can spot a roster that looks full but depends on someone whose assessment is outdated.",
+        "interviewQuestions": [
+          "Who checks the training matrix before an assignment changes?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "handoff",
+        "label": "Leave a clear handoff",
+        "summary": "You can explain what colleagues can rely on and which items still need a named reviewer.",
+        "interviewQuestions": [
+          "How does a new hire record an open issue in the shift handoff?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions that can change the decision",
+    "conditionsOptions": [
+      {
+        "id": "unit-access",
+        "label": "Standing around large equipment",
+        "summary": "You prefer to see what a routine shift asks of your hands, shoulders and back before you commit.",
+        "interviewQuestions": [
+          "What are the typical standing and reach demands, and what handling aids are available?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "rotation",
+        "label": "Predictability of rotations",
+        "summary": "Learning more stations can be valuable if moves happen with enough training and notice.",
+        "interviewQuestions": [
+          "Who sets the rotation, how much advance notice is usual, and how is training time paid?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "shift-pay",
+        "label": "Stable weekly hours",
+        "summary": "A predictable schedule may be worth more to you than access to extra hours.",
+        "interviewQuestions": [
+          "Which hours are guaranteed and how often did the advertised shift take mandatory overtime last quarter?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Can I see a blank handoff from a normal shift and point to the fields I would fill in?",
+      "Who reviews my first completed assignment, how is it recorded, and when could my job grade change?"
+    ],
+    "crossTrackNote": "Compare answers from the two actual workplaces. A shop title may not tell you how often the job uses a specific record or rotates between stations.",
+    "offlinePrintHint": "Print your shortlist and leave space next to each question for the employer’s answer and the date."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a unit traveler or a shift coverage note",
+    "summary": "Take five minutes offline. Choose one track and write a paper handoff from the simulated records for M74 or C4 below. The public forms are optional examples.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Optional public forms: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "GKN Aerospace first-article inspection handout",
+        "href": "https://www.gknaerospace.com/media/mpibej0a/as9102-first-article-inspection-report-common-mistakes.pdf#page=1",
+        "note": "Page 1 connects part information and serial."
+      },
+      {
+        "label": "Lean Enterprise Institute skills training matrix",
+        "href": "https://www.lean.org/wp-content/uploads/2021/01/Standard-Work-Skills-Training-Matrix.pdf#page=1",
+        "note": "Page 1 separates names, tasks and training status."
+      }
+    ],
+    "factSummaryHeading": "Records available at 13:25: ",
+    "factSummary": "13:25 snapshot. M74 traveler rev 6 expects serial P58. J1 P58 signed; J2 P85 signed; J3 P58 blank review; J4 P58 signed. Count matching serials with signed review. Machine quality lead approves documentation disposition. Assigned build recorder files it.\n\nShift board C4 schedule rev 2. C1 Leo, Pack, accepted current-instruction assessment through 17:00. C2 Ren, Fit, assessment expired 12:00. C3 Mo, Check, coaching scheduled, no accepted assessment. Count assignments with a current accepted assessment for the named person, station and instruction. Shift lead approves coverage decisions. Assigned roster clerk enters them. No later records.",
+    "taskA": {
+      "title": "Track A · Mechanical build record",
+      "instruction": "Write the quality lead an intake note. Count qualifying rows against listed traveler rows. Give each row’s evidence, the decision needed, who records it and what remains unknown."
+    },
+    "taskB": {
+      "title": "Track B · Shift coverage record",
+      "instruction": "Write the next shift lead a note. Count documented coverage against listed assignments. Give the evidence for each assignment, the decision needed, who records it and what remains unknown."
+    },
+    "rubricTitle": "Check your handoff",
+    "rubricHeading": "Pass checks",
+    "rubricPassRule": "Meet both shared checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Both: State the artifact identifier, revision and snapshot time. Give a numerator and denominator with the right unit.",
+      "Both: Name the approver and authorized recorder separately. Identify the later outcome the snapshot leaves unknown.",
+      "Track A: Identify every qualifying row and demonstrate both parts of its eligibility.",
+      "Track A: Identify every excluded row and give its own documented reason.",
+      "Track B: Identify every covered assignment and connect the person, station, current instruction and assessment.",
+      "Track B: Identify every pending assignment with the person, station and reason it lacks accepted current evidence."
+    ],
+    "sampleAnswerALabel": "Show the mechanical build sample: ",
+    "sampleAnswerA": "At 13:25 on order M74 traveler revision 6 for P58, 2 of 4 traveler rows qualify. J1 and J4 both match serial P58 and have signed review. J2 has signed review for P85, and J3 matches P58 but the review field is blank. Leave J2 and J3 open and ask the machine quality lead to approve a documentation disposition for each. The assigned build recorder files the approved decision against the traveler. This snapshot leaves the later disposition, test result and unit release unknown.",
+    "sampleAnswerBLabel": "Show the shift coverage sample: ",
+    "sampleAnswerB": "At 13:25 on shift board C4 schedule revision 2, 1 of 3 listed assignments has documented coverage. C1 pairs Leo with Pack and shows an accepted assessment on the current instruction through 17:00. C2 pairs Ren with Fit and the assessment expired at 12:00. C3 pairs Mo with Check and lists scheduled coaching without accepted assessment. Ask the shift lead to approve a decision on the open coverage entries. The assigned roster clerk records it. A later assignment or permission to work is still unknown."
+  },
+  "tools": {
+    "title": "Prepare for the next career decision",
+    "summary": "Choose the next step based on whether you still need to explore job interests or are ready to compare specific shifts.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore whether you are drawn to fitting mechanical components, comparing records or coordinating a shift.",
+        "purposeHint": "Use this when you want more examples of the work that might hold your attention.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check fit",
+        "meta": "94 questions",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Compare the routines, work settings and responsibilities you would like to explore.",
+        "purposeHint": "Use this when you are choosing between workplaces with different schedules or routines.",
+        "ctaLabel": "Explore work preferences",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career tool",
+        "tone": "roleA",
+        "title": "Open the Career Comparison tool",
+        "description": "Try another assembly pair if you are also considering inspection, maintenance or a single-station job.",
+        "purposeHint": "Use this when another occupation has appeared in the same set of job listings.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare",
+        "meta": "Career tool",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Save one question about mechanical builds and one about rotating among stations.",
+        "purposeHint": "Bring your worksheet to a plant visit or call with a recruiter.",
+        "ctaLabel": "Make a worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the full occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Engine and Other Machine Assemblers",
+        "href": "/en/career/jobs/engine-and-other-machine-assemblers"
+      },
+      {
+        "label": "Team Assemblers",
+        "href": "/en/career/jobs/team-assemblers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between engine and other machine assemblers and team assemblers?",
+      "answer": "Engine and other machine assemblers assemble mechanical units such as engines, turbines or other machines. Team assemblers share responsibility for a product or component and tend to rotate across the team’s tasks. At a machine builder, a unit serial and its checks may be the thread through a shift. In a team assembly vacancy, expect to ask about station coverage, training and the working lead’s role."
+    },
+    {
+      "id": "pay",
+      "question": "Which job pays more in the United States?",
+      "answer": "The May 2025 published median is higher for the detailed machine occupation. The team figure represents Miscellaneous Assemblers and Fabricators as a group. When screening same-grade listings in one labor market, ask what pay is guaranteed at that grade and what depends on a shift premium, output or overtime. If your goal is to build transferable skills, ask whether the machine job teaches fitting and inspection or whether the team job offers assessment at multiple stations. A job centered on one repeated step may offer little of either. Ask which signed-off task, such as a unit inspection or qualification for a second station, puts you in line for the next grade and what that grade pays."
+    },
+    {
+      "id": "first-job",
+      "question": "Which job can I enter without previous assembly experience?",
+      "answer": "Both are reasonable paths to investigate with little experience. O*NET places each in Job Zone One or Two, where a high school diploma or GED may be expected with role and employer variation. Mechanical builds can reward experience reading drawings. Team settings can offer scheduled training at successive stations. Ask who observes your work, how long training lasts and which skills must be demonstrated before you can progress."
+    },
+    {
+      "id": "qualification",
+      "question": "Does a manufacturing certificate qualify me for a particular station?",
+      "answer": "The employer assesses whether you are current for its station and instruction. A manufacturing training credential can document learning or help with screening. Ask to see the process by which coaching turns into an accepted assessment, how updates are recorded after an instruction changes and what evidence the employer will accept from a previous job."
+    },
+    {
+      "id": "rotation",
+      "question": "Can team assemblers move into machine assembly?",
+      "answer": "Yes, if the receiving employer sees relevant mechanical skills and trains or assesses you for its builds. Station cross-training can show you know how to use instructions and keep handoff records. For a machine role, prepare to explain your experience reading a parts list, following a revision and connecting a check to a unit identifier."
+    },
+    {
+      "id": "automation",
+      "question": "What can digital assembly tools help with in 2026?",
+      "answer": "Electronic work instructions can show the current document and collect documented exceptions. Skills matrix software can display assignment and training coverage as supervisors plan a shift. Siemens and L2L document examples of those capabilities. Ask the employer who checks that the instruction applies to the unit and who accepts a station assessment."
+    },
+    {
+      "id": "handoff",
+      "question": "How can I sample both kinds of work before applying?",
+      "answer": "Draft a unit intake note and a staffing handoff using the practice records. See whether you prefer following evidence through one build or tracking which people have current records for several stations. In either case, show the receiving reader what is documented, what is still open and who can approve the next entry."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "U.S. occupation definitions and entry",
+      "links": [
+        {
+          "label": "O*NET Engine and Other Machine Assemblers",
+          "href": "https://www.onetonline.org/link/details/51-2031.00"
+        },
+        {
+          "label": "O*NET Team Assemblers",
+          "href": "https://www.onetonline.org/link/details/51-2092.00"
+        },
+        {
+          "label": "BLS Occupational Outlook Handbook on assemblers and fabricators",
+          "href": "https://www.bls.gov/ooh/production/assemblers-and-fabricators.htm"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 U.S. earnings and coverage",
+      "links": [
+        {
+          "label": "O*NET wages for Engine and Other Machine Assemblers",
+          "href": "https://www.onetonline.org/link/localwages/51-2031.00"
+        },
+        {
+          "label": "O*NET wage display for Team Assemblers using pooled 51-2090",
+          "href": "https://www.onetonline.org/link/localwages/51-2092.00"
+        },
+        {
+          "label": "BLS OEWS FAQ on combined occupations",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        },
+        {
+          "label": "BLS OEWS May 2025 wage definitions",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "29 U.S.C. § 207 on maximum hours and overtime",
+          "href": "https://www.govinfo.gov/content/pkg/USCODE-2024-title29/html/USCODE-2024-title29-chap8-sec207.htm"
+        }
+      ]
+    },
+    {
+      "id": "employers",
+      "title": "Employer documents and training",
+      "links": [
+        {
+          "label": "CBF Bakery Systems mechanical assembler description, Pennsylvania",
+          "href": "https://cbfbakerysystems.com/wp-content/uploads/2024/07/Mechanical-Assembler.pdf#page=1"
+        },
+        {
+          "label": "GE Appliances historical second-shift production description, Kentucky",
+          "href": "https://www.geappliances.com/content/manufacturing-jobs/GE-Appliances-Manufacturing-Production-Worker-2nd-Shift-ONLY-Appliance-Park-06302020.pdf#page=2"
+        },
+        {
+          "label": "U.S. Department of Labor Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/career-seekers"
+        },
+        {
+          "label": "Penn College Industrial Manufacturing Technician program",
+          "href": "https://www.pct.edu/business-industry/workforce-development/apprenticeships/IMT"
+        },
+        {
+          "label": "OSHA powered industrial trucks standard",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.178"
+        }
+      ]
+    },
+    {
+      "id": "forms",
+      "title": "Public forms for the two paper exercises",
+      "links": [
+        {
+          "label": "GKN Aerospace first-article inspection handout",
+          "href": "https://www.gknaerospace.com/media/mpibej0a/as9102-first-article-inspection-report-common-mistakes.pdf#page=1"
+        },
+        {
+          "label": "Lean Enterprise Institute skills training matrix",
+          "href": "https://www.lean.org/wp-content/uploads/2021/01/Standard-Work-Skills-Training-Matrix.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "digital",
+      "title": "Document and coverage software examples",
+      "links": [
+        {
+          "label": "Siemens electronic work instructions",
+          "href": "https://www.siemens.com/en-us/technology/electronic-work-instructions/"
+        },
+        {
+          "label": "L2L Skills Matrix",
+          "href": "https://www.l2l.com/platform/skills-matrix"
+        }
+      ]
+    }
+  ]
+}

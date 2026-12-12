@@ -1,0 +1,581 @@
+{
+  "locale": "en",
+  "pairId": "tire-builders-vs-tire-repairers-and-changers",
+  "shortTitle": "Tire Builders vs. Tire Repairers and Changers",
+  "title": "Tire Builders vs. Tire Repairers and Changers: Build the Tire or Service the Vehicle?",
+  "description": "Compare U.S. tire production and retreading with tire repair and replacement by tasks, shift demands, entry and pay. Try a five-minute paper handoff.",
+  "authorName": "FermatMind Editorial",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A tire plant worker finishes a lot and hands it over with a production record. Across town, a service technician checks which wheel position is covered by a customer’s work order. Choose tire building if you want to produce tires or retread casings in a plant or retread shop. Choose tire repair and replacement if you want to work on the tires and wheels of individual vehicles as they arrive.",
+    "roleA": {
+      "badgeTitle": "Produce tires with a traceable lot record",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Tire Builder, Tire Builder Operator, Retreader",
+      "keywords": "Casing, sidewall, building machine, lot traveler"
+    },
+    "roleB": {
+      "badgeTitle": "Service tires and wheels on assigned vehicles",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Tire Technician, Tire Repairer, Tire Changer",
+      "keywords": "Wheel position, balancing machine, service work order"
+    },
+    "riasecBoundaryNote": "Both six-axis profiles rank Realistic, Conventional and Investigative first. Hands-on work, careful checking and an orderly handoff fit either side. Compare a production shift with a service queue. Interests offer a starting point for exploration, while training and employer assignments determine what you can do.",
+    "interviewBoundaryTitle": "Ask what a new employee actually owns",
+    "interviewBoundaryQuestions": [
+      "Is the opening in new tire production, retreading or vehicle service?",
+      "Which record and assigned equipment would I be expected to learn first?",
+      "What shifts, lifting demands and supervised training come with the job?"
+    ]
+  },
+  "topology": {
+    "title": "Follow the tire from the plant lot to the work order",
+    "summary": "A production record follows a lot or casing through the plant. A service order follows a tire or wheel position through an individual job. Tire identity can connect records, while each decision still needs its own evidence.",
+    "ariaLabel": "A plant traceability record and a vehicle service order use separate approvals",
+    "leftZoneTitle": "Tire plant or retread operation",
+    "leftSteps": [
+      {
+        "title": "Identify the type of production work",
+        "detail": "A new tire plant can assign a builder to produce tire assemblies for a product line. A retread operator can work with existing casings under the plant’s production and quality program. Find out which assignments the opening includes."
+      },
+      {
+        "title": "Follow the production record",
+        "detail": "A lot traveler or job record links the assigned product, casing or component lot with the reported status. A tire identification number has a separate legal traceability purpose for covered products. Plants can have distinct internal record identifiers."
+      },
+      {
+        "title": "Refer quality questions to the authorized reviewer",
+        "detail": "A builder can report a missing inspection entry or mismatched lot reference. The plant’s quality owner decides how the record can be resolved. An assigned employee enters the disposition in the correct record."
+      }
+    ],
+    "centerZoneTitle": "Product identity and separate decisions",
+    "upperBridge": {
+      "title": "Production record",
+      "line1": "Lot or casing reference, status, quality disposition",
+      "line2": "Maintain traceability within the plant"
+    },
+    "lowerBridge": {
+      "title": "Vehicle record",
+      "line1": "Wheel position, requested job, consent",
+      "line2": "Maintain scope within the service order"
+    },
+    "rightZoneTitle": "Tire store or service bay",
+    "rightSteps": [
+      {
+        "title": "Identify the assigned service",
+        "detail": "A retail bay can take individual customer work orders. A commercial shop can service fleet vehicles. The order identifies the requested work and the affected tire or wheel position, alongside the shop’s authorization record."
+      },
+      {
+        "title": "Keep observations with the correct job",
+        "detail": "A work order can be paired with inspection information and an estimate. An employee can record what the shop observed. The client’s consent to the proposed scope belongs to the authorization record."
+      },
+      {
+        "title": "Hand off completed work and open requests",
+        "detail": "The shop records work performed or further decisions needed. The service advisor handles the customer paperwork, and the designated staff member verifies completed work under the shop’s process. An invoice documents work and billing."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare a production shift with a tire service day",
+    "summary": "The tire is the common object. The daily work changes with its status, from unfinished product or casing to a vehicle awaiting service. Compare the assignments, tools and working conditions.",
+    "roleAColumn": "Tire builder",
+    "roleBColumn": "Tire repairer or changer",
+    "expandButtonLabel": "Show three more dimensions: Sign-off, Entry, Work setting",
+    "collapseButtonLabel": "Hide Sign-off, Entry, Work setting",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "Main deliverable",
+        "roleA": "A manufactured tire or retreaded tire assembly within the plant’s assigned scope. A production handoff identifies the lot or casing and what quality evidence is available. A builder’s work record can also note a part that requires separate review.",
+        "roleB": "Completed service for a vehicle’s tire or wheel under the work order. A handoff identifies the wheel position involved and the work and verification the job record actually shows. New requests or changed parts require their own approval where required.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and working records",
+        "roleA": "Look for tire building equipment, production and inspection gauges, tread, casing or sidewall materials, and the batch traveler. Some assignments use digital production records and inspection systems. An opening may focus on one operation while other workers handle quality review.",
+        "roleB": "Look for a tire changer, wheel balancer, measuring tools and the vehicle’s service work order. A technician may also use a digital vehicle inspection form. The shop can have separate estimates, authorizations and invoices associated with a single vehicle visit.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Working conditions and tradeoffs",
+        "roleA": "A plant can involve noise, long periods on your feet, repeated work and rotating shifts. Michelin’s named production operator example includes 12-hour rotation. Check which days and shifts you could actually work and how repetition and recovery feel over time.",
+        "roleB": "A service bay can mean lifting, repeated standing and bending, noise and a changing mix of customer work. Retail schedule demands may include weekend availability. Commercial work can have different travel and response expectations, which belong to the actual opening.",
+        "defaultVisible": true
+      },
+      {
+        "id": "success",
+        "dimension": "What a handoff makes checkable",
+        "roleA": "A lot or casing can be traced to the relevant production and quality record. The record identifies the observed gap and when it was reported. The receiving worker can tell whether a quality decision is present and whose decision it is.",
+        "roleB": "The record says which service was requested and approved and what has been completed, with relevant notes associated with the proper wheel position. The service advisor can see which work still needs a customer decision or an assigned verification.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Sign-off",
+        "roleA": "A builder records observations or hands them to the lead. A designated quality reviewer decides product disposition under the plant system. Traceability duties can also sit at manufacturer or retreader level. A lot record supplies evidence for those responsibilities.",
+        "roleB": "The customer or authorized fleet representative can approve an edition of the estimate within the shop’s process. The advisor records the decision. The shop has its own qualified verification and assignment chain for any physical work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry",
+        "roleA": "BLS lists high school or equivalent and moderate-term on-the-job training as typical. Michelin’s Lexington example lists a successful WIN or WorkKeys and Soft Skills assessment for that manufacturing opening. Confirm any site or line qualification in the employer materials.",
+        "roleB": "BLS lists high school or equivalent and short-term on-the-job training as typical. Les Schwab’s careers page gives a retail training example. A tire service track can also involve employer-specific instruction and a course for the applicable class of vehicle or rim.",
+        "defaultVisible": false
+      },
+      {
+        "id": "setting",
+        "dimension": "Work setting",
+        "roleA": "New tire plants and retread facilities produce different outputs for different markets. The workforce can include operators, maintenance and quality staff. Check whether the posting refers to building, retread production or a separately assigned inspection role.",
+        "roleB": "Retail tire stores, general automotive repair shops and commercial or fleet service centers use the trade in different ways. Some store roles mix customer service and technical work. Ask how much of the posting involves each responsibility.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Simulated handoff when a batch check and a customer decision are open",
+    "summary": "A plant’s production record has a lot of completed inspection entries and one missing line. A tire store’s service order has two approved lines and a third awaiting authorization. The product, customer and technical decisions belong in the correct record.",
+    "triggerLabel": "Two decisions remain open: ",
+    "triggerBody": "One lot record lacks inspection evidence. One vehicle service line is a proposed change awaiting a customer decision.",
+    "triggerCaveat": "The two paper records and their approvers are part of the simulation. The records do not describe an actual vehicle or production line.",
+    "rows": [
+      {
+        "stage": "Preserve the plant lot evidence",
+        "roleLabel": "Tire builder",
+        "tone": "roleA",
+        "verifiedFacts": "A lot traveler lists the recorded inspections.",
+        "openGaps": "The last entry has no inspection record.",
+        "actionAndApproval": "The builder flags the line. Quality decides disposition and the production records coordinator updates the traveler."
+      },
+      {
+        "stage": "Keep the added service line open",
+        "roleLabel": "Tire technician",
+        "tone": "roleB",
+        "verifiedFacts": "The work order includes authorized lines and a separately proposed line.",
+        "openGaps": "Approval for the additional line is missing.",
+        "actionAndApproval": "The technician reports its status. The customer can approve the added scope, and the service advisor records the response."
+      },
+      {
+        "stage": "Keep the approved document with its own job",
+        "roleLabel": "Tire technician",
+        "tone": "roleB",
+        "verifiedFacts": "The plant record and the work order serve different purposes.",
+        "openGaps": "The full plant and vehicle outcomes remain unresolved.",
+        "actionAndApproval": "The records show the next owner and the basis for any future update."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What can each reviewer check?",
+    "recoveryAcceptanceCriteria": "Quality can trace the missing inspection entry to its lot. The service advisor can see that a line remains proposed and the customer decision is still open. Both incoming notes preserve the currently documented status.",
+    "defenseLayerNote": "A product disposition and an authorized service scope are different decisions, even when the tire can be traced in both records."
+  },
+  "payAndCerts": {
+    "title": "Compare the shop offer and the plant schedule",
+    "summary": "National hourly wages describe two distinct occupations. Ask how many hours are actually available and how the employer pays for shifts, training and additional responsibilities.",
+    "salaryHeading": "National hourly wages, May 2025",
+    "salaryBody": "The builder national hourly median was $9.46 higher. The service role’s 90th percentile, $24.15, exceeded the builder 25th percentile of $23.03. May 2025 BLS OEWS national hourly P10/P25/P50/P75/P90 were $19.31/$23.03/$27.59/$30.95/$35.91 for Tire Builders, SOC 51-9197, and $14.43/$16.68/$18.13/$21.78/$24.15 for Tire Repairers and Changers, SOC 49-3093. The figures describe covered employees’ gross straight-time pay, excluding overtime premiums, shift differentials and employer benefit costs.\n\nPlant offers can have scheduled blocks and separate terms for evening, overnight or rotating work. Michelin’s named operator posting gives an example of an hourly supplement once rotation begins. Retail and commercial service offers can differ in paid shop hours, premium work, sales-related terms or site travel. Read the actual compensation and assignment before you compare the offers. A quoted hourly rate gives limited information if you do not know how many hours it will apply to.\n\nLook at ordinary monthly income and a month with fewer paid hours. Include travel to a plant or service bay, classroom time the employer pays for and expenses you cover. Ask what a documented qualification for a new plant station or service category changes in the offer. A position that mostly supports the crew can make a starting wage understandable, while supervised experience doing the craft you want determines whether it serves your plans.",
+    "certs": [
+      {
+        "name": "Plant entry and product traceability",
+        "officialScope": "BLS lists high school or equivalent and moderate-term on-the-job training as typical. Michelin’s production example includes a specific employer assessment. Covered manufacturers and retreaders have separate product identification and record obligations under federal rules.",
+        "workplaceBoundary": "Hiring and workplace training apply to the employee. The employer or other designated entity owns product compliance and authorized quality decisions. The internal lot traveler and the federal tire identifier have separate functions.",
+        "verificationTips": "Confirm which station or production area the vacancy covers and what documents verify supervised training.",
+        "officialLinks": [
+          {
+            "label": "BLS education and training",
+            "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm"
+          },
+          {
+            "label": "Michelin production operator example",
+            "href": "https://jobs.michelinman.com/job-offer-result-list/production-operator-us5-slash-us7-lexington-sc"
+          },
+          {
+            "label": "Federal tire identification and records",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol7/pdf/CFR-2025-title49-vol7-part574.pdf#page=3"
+          }
+        ]
+      },
+      {
+        "name": "Store training, commercial scope and repair paperwork",
+        "officialScope": "BLS lists high school or equivalent and short-term on-the-job training as typical. The Tire Industry Association offers separate training by service scope. OSHA requires employer training and demonstrated ability for covered rim wheel work. California’s automotive repair guidance illustrates the separate customer authorization record.",
+        "workplaceBoundary": "An industry course is training evidence. Employer assignments, applicable rules and customer approval remain separate. OSHA’s rim wheel standard has a defined scope and does not cover every passenger tire job.",
+        "verificationTips": "Ask which vehicles the shop handles, whether it pays for training and how it verifies completion within the job.",
+        "officialLinks": [
+          {
+            "label": "Les Schwab roles and employer training",
+            "href": "https://www.lesschwab.com/careers"
+          },
+          {
+            "label": "TIA Automotive Tire Service",
+            "href": "https://www.tireindustry.org/training/tire-technician-training/automotive-tire-service/"
+          },
+          {
+            "label": "OSHA rim wheel scope and training",
+            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.177"
+          },
+          {
+            "label": "California repair documentation",
+            "href": "https://www.bar.ca.gov/wir"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Check the terms and the work you will learn",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Training",
+        "question": "Which station or service assignments do new workers learn and who verifies them?"
+      },
+      {
+        "label": "Shift",
+        "question": "What is the ordinary schedule, and how do rotation or demand change paid hours?"
+      },
+      {
+        "label": "Records",
+        "question": "Who owns the quality or service decision when a record is incomplete?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Simulated five-minute production and service record handoff",
+    "summary": "Choose the plant traveler or the service work order. Draft a short note using only the paper records. The public references explain why product evidence and customer authorizations belong to separate records. All case details are below.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Optional examples of documentary scope: ",
+    "publicLinks": [
+      {
+        "label": "NHTSA tire identification and recordkeeping",
+        "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol7/pdf/CFR-2025-title49-vol7-part574.pdf#page=3",
+        "note": "Read the labeling and recordkeeping sections for the product traceability purpose."
+      },
+      {
+        "label": "California BAR work orders and authorization",
+        "href": "https://www.bar.ca.gov/wir",
+        "note": "Read Authorization and Maintenance of records for the consent and order distinction."
+      }
+    ],
+    "factSummaryHeading": "Simulated paper records: ",
+    "factSummary": "Packet TQ-8, revision 3, 16:40 local. Lot L-8 lists eight unit inspection entries. Seven have supporting records. Item U-8 lacks its inspection record. The builder flags U-8. The plant quality lead decides disposition and the plant records coordinator enters the approved decision.\n\nWork order W-3 lists three proposed service lines for labeled wheel positions. Two have customer approval. Line S-3 has an estimate but lacks approval. The technician flags the paperwork. The customer decides whether to approve it, and the service advisor records the decision.\n\nCauses, approval times, product disposition and service completion are unknown. The letters and numbers are sample record references. Keep the plant lot and work order separately identified.",
+    "taskA": {
+      "title": "Plant quality note",
+      "instruction": "Give the inspection record count and missing unit, and name the disposition and record owners."
+    },
+    "taskB": {
+      "title": "Service order note",
+      "instruction": "Give the authorization count and open line, and name the approval and entry roles."
+    },
+    "rubricTitle": "Keep each record linked to the right decision",
+    "rubricHeading": "Four checks for each role",
+    "rubricPassRule": "Complete both common checks and both own-track checks.",
+    "rubricItems": [
+      "Both: Give TQ-8 revision 3 at 16:40 local, seven supported inspection entries out of eight units and two approved lines out of three.",
+      "Both: Preserve unknown causes, approval times, plant disposition and service completion.",
+      "Track A: Flag U-8 in the lot record for the missing inspection entry.",
+      "Track A: Name the plant quality lead for disposition and the plant records coordinator for entry.",
+      "Track B: Flag S-3 and distinguish an existing estimate from customer consent.",
+      "Track B: Name the customer for authorization and the service advisor for entry."
+    ],
+    "sampleAnswerALabel": "Plant note: ",
+    "sampleAnswerA": "For TQ-8 revision 3 at 16:40 local, I have flagged U-8 in lot L-8. Only seven of its eight units have supporting inspection evidence. The quality lead for the plant makes the disposition, which the plant records coordinator posts. Separately W-3 has customer approval on two of three proposed lines. The causes and approval times for the open items remain unknown. The plant disposition and the service completion are still undetermined.",
+    "sampleAnswerBLabel": "Service note: ",
+    "sampleAnswerB": "At the 16:40 local snapshot, the plant packet TQ-8 revision 3 has inspection evidence for seven of eight units in lot L-8. The separate service work order W-3 has customer consent for two of its three proposed service lines. I flagged S-3, which has an estimate and still awaits customer approval. The service advisor records the customer’s decision. Causes and approval times are unknown. Product disposition and service completion remain open."
+  },
+  "checklist": {
+    "title": "Compare a full shift and a new-worker assignment",
+    "summary": "Bring a paper example that shows your attention to identity and documentation. Confirm what the place expects a new employee to do repeatedly.",
+    "skillsHeading": "Skills to illustrate",
+    "skillsOptions": [
+      {
+        "id": "lot",
+        "label": "Connect a batch record to its unit evidence",
+        "summary": "Use a paper example that shows how an inspector or reviewer can find a missing item from the lot reference.",
+        "interviewQuestions": [
+          "Which product records would I be expected to keep accurately?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "position",
+        "label": "Read an order by vehicle and wheel position",
+        "summary": "Practice identifying the assigned scope and which line still needs consent. Show how to keep the record readable for the service advisor.",
+        "interviewQuestions": [
+          "Who checks that a recorded observation belongs to the right service line?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "exception",
+        "label": "Report an incomplete record clearly",
+        "summary": "Give the source, time and name of the reviewer who can decide it. Leave the unsupported portion visible.",
+        "interviewQuestions": [
+          "Which records are kept between shifts or passed to the next person?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "rotation",
+        "label": "Decide if a rotating production schedule fits",
+        "summary": "Find out what the employer means by rotation and how predictable the schedule is. Ask how it supports work involving long periods of standing and repetitive tasks.",
+        "interviewQuestions": [
+          "What shift pattern and relief coverage does the assignment have?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "queue",
+        "label": "Understand the service day",
+        "summary": "A retail bay can have changing work as customers arrive. A fleet role can be different. Consider weekend availability, lifting demands and time with customers.",
+        "interviewQuestions": [
+          "Which parts of the service queue would I be assigned and what are the regular hours?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "learn",
+        "label": "Find out what training changes in the job",
+        "summary": "Compare paid training, supervision and opportunities to learn another station or service category. Document which advancement terms the employer can confirm.",
+        "interviewQuestions": [
+          "What qualifying assignments can I learn in the first few months?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What physical demands are repeated during a normal paid shift?",
+      "Who can approve an exception and who enters it?"
+    ],
+    "crossTrackNote": "Work on tires spans a production line, a retread operation and vehicle service. Use the specific opening to understand which types of work and customer contact are involved.",
+    "offlinePrintHint": "Bring your paper handoff and a question about paid training or shift terms."
+  },
+  "faqs": [
+    {
+      "id": "scope",
+      "question": "Can a tire builder job be a retread job?",
+      "answer": "Yes, the occupation can include building new tires and retreading. The employer identifies whether the product is new or involves a casing returned for production, and which part of the work the employee owns. A vehicle service job centers on a particular tire or wheel under a vehicle work order."
+    },
+    {
+      "id": "train",
+      "question": "Is training the same for production and vehicle service?",
+      "answer": "BLS assigns moderate-term on-the-job training for builders and short-term on-the-job training for repairers and changers. Both list high school or equivalent as typical. Specific manufacturers and service facilities have different hiring and training requirements. Commercial rim wheel service can require employer training within OSHA’s covered scope."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare a production wage with a service bay offer?",
+      "answer": "Start with base pay and the hours in writing, and put rotation premiums, variable pay and overtime in separate columns. Ask which documented assignments or qualifications lead to additional pay. Find out whether a starting job mostly covers support or gives you supervised practice in the work you want. Finally, price ordinary and low-hour months using the same local costs for travel, time and preparation. A national wage result does not show the shift or available hours of an offer."
+    },
+    {
+      "id": "authorization",
+      "question": "Who can approve more work on a service order?",
+      "answer": "A technician can document an observation or a suggested change within the shop’s responsibilities. The customer or authorized representative decides on the added scope, and the service advisor or other employee documents that consent. California’s repair guidance illustrates the distinction. A technical completion review may also be required by the shop."
+    },
+    {
+      "id": "automation",
+      "question": "What digital or AI tools can support this work in 2026?",
+      "answer": "Michelin reports using AI for end-of-line visual tire inspection in a manufacturing example. Tekmetric documents digital inspection and repair-order stages for service writers. Those examples support inspection evidence and record handling. Assigned people still verify uncertain findings and maintain responsibility for the appropriate approval or customer decision."
+    },
+    {
+      "id": "working",
+      "question": "Which working conditions should I compare first?",
+      "answer": "For production, start with the shift pattern, repeated tasks and physical workload. For service, look at customer arrivals, weekends, vehicle types and lifting demands. Ask whether new workers have scheduled time for training and who is available when they require help. Compare the routine week you could sustain."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build a plant traceability file or a service transaction record",
+    "summary": "Use public examples to understand document purposes and invented identifiers to prepare a paper sample. Keep any physical tire work, product markings and real vehicle information outside the portfolio.",
+    "tracks": [
+      {
+        "id": "traceability",
+        "title": "Plant traceability packet",
+        "badge": "Production",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the federal tire record scope and build a glossary separating a production lot reference from product identification. Give two invented lots distinguishable paper labels outside the legal identifier format."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a receipt register from invented lot paperwork. Attach a separate list of quality evidence and connect it to three internal unit references."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write an exception report for the assigned quality reviewer. Add a disposition log with separate columns for report, decision, date and entry owner."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Hand the packet to a reader. They should find an item’s source record and distinguish a reported exception from the reviewer’s disposition. Add one question about paid plant training."
+          }
+        ]
+      },
+      {
+        "id": "repair",
+        "title": "Service authorization and invoice file",
+        "badge": "Vehicle service",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the California BAR definitions of estimate, work order and invoice. Build a simple index with purpose and status fields for each document."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draft two paper estimates with an invented transaction reference. Make a separate authorization form with a clear place for who gave consent and for which revision."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a service advisor’s change log comparing the two estimates. State what a document would show if the later proposal were approved. Keep the hypothetical invoice stub in its own file."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Give the file to another reader and ask which estimate governs the paper order and whether the invoice demonstrates the same event as consent. Note a question for a hiring manager."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "duties",
+      "title": "Occupation and training",
+      "links": [
+        {
+          "label": "O*NET Tire Builders",
+          "href": "https://www.onetonline.org/link/summary/51-9197.00"
+        },
+        {
+          "label": "O*NET Tire Repairers and Changers",
+          "href": "https://www.onetonline.org/link/summary/49-3093.00"
+        },
+        {
+          "label": "BLS education and training assignments",
+          "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm"
+        },
+        {
+          "label": "Michelin Lexington production operator",
+          "href": "https://jobs.michelinman.com/job-offer-result-list/production-operator-us5-slash-us7-lexington-sc"
+        },
+        {
+          "label": "Les Schwab technician roles",
+          "href": "https://www.lesschwab.com/careers"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "National hourly wages",
+      "links": [
+        {
+          "label": "Tire builder wage table",
+          "href": "https://www.onetonline.org/link/localwages/51-9197.00"
+        },
+        {
+          "label": "Tire repair and change wage table",
+          "href": "https://www.onetonline.org/link/localwages/49-3093.00"
+        },
+        {
+          "label": "May 2025 OEWS methods",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "Workplace scope and documentary examples",
+      "links": [
+        {
+          "label": "Federal tire identification and recordkeeping",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol7/pdf/CFR-2025-title49-vol7-part574.pdf#page=3"
+        },
+        {
+          "label": "California BAR Write It Right",
+          "href": "https://www.bar.ca.gov/wir"
+        },
+        {
+          "label": "OSHA covered rim wheel training",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.177"
+        },
+        {
+          "label": "TIA Automotive Tire Service",
+          "href": "https://www.tireindustry.org/training/tire-technician-training/automotive-tire-service/"
+        },
+        {
+          "label": "Michelin AI inspection example",
+          "href": "https://ecobook.eu/Michelin/michelin-urd-2024-en/39/"
+        },
+        {
+          "label": "Tekmetric repair order records",
+          "href": "https://support.tekmetric.com/hc/en-us/articles/360043239813-Repair-Order-Workflow-Overview-for-Service-Writers"
+        }
+      ]
+    }
+  ],
+  "tools": {
+    "title": "Explore the kind of tire work you want",
+    "summary": "Use one tool to compare practical interests, work conditions or another nearby role, or prepare for an interview.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Explore your work interests",
+        "description": "Compare your interest pattern across work activities.",
+        "purposeHint": "Use to explore production and service work alongside other hands-on roles.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Compare your preferred work setting",
+        "description": "Explore preferences connected to work activities, style and conditions.",
+        "purposeHint": "Use to compare a rotating plant shift with a customer-facing service week.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two other roles",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Try a different pair",
+        "description": "Compare two occupations if a job ad uses a different title.",
+        "purposeHint": "Use to compare related roles such as auto service or production quality.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "tone": "neutral",
+        "title": "Keep an interview checklist",
+        "description": "Save the conditions, pay terms and approval questions you want to clarify.",
+        "purposeHint": "Use to keep questions about shift pay, training and technical assignments.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Tire Builders",
+        "href": "/en/career/jobs/tire-builders"
+      },
+      {
+        "label": "Tire Repairers and Changers",
+        "href": "/en/career/jobs/tire-repairers-and-changers"
+      }
+    ]
+  }
+}

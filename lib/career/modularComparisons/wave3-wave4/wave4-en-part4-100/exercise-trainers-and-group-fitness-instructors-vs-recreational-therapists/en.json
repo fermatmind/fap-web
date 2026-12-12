@@ -1,0 +1,602 @@
+{
+  "pairId": "exercise-trainers-and-group-fitness-instructors-vs-recreational-therapists",
+  "locale": "en",
+  "title": "Fitness Instructor vs. Recreational Therapist: Lead a Class or Work on a Care Plan?",
+  "shortTitle": "Fitness Instructor vs. Recreational Therapist",
+  "description": "Compare fitness training, group fitness instruction and recreational therapy in the U.S. by the work you deliver, qualifications, paid hours and day-to-day demands.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "At a community center, people come in for an early fitness class and the instructor takes attendance before teaching. Across town, a recreational therapist finishes an activity with a patient and records what happened so the care team can review progress toward an individual goal. Choose fitness instruction if you want to teach movement for members’ fitness goals and work around class or client bookings. Choose recreational therapy if you want recreation to be part of patient care and you’re prepared for the degree, supervised experience and documentation that come with it.",
+    "roleA": {
+      "badgeTitle": "Fitness Trainer or Group Fitness Instructor",
+      "riasecLabel": "Holland SRE",
+      "aliases": "Personal Trainer, Group Exercise Instructor, Group Fitness Instructor",
+      "keywords": "Individual appointments, class formats, class roster and member service"
+    },
+    "roleB": {
+      "badgeTitle": "Recreational Therapist",
+      "riasecLabel": "Holland SIR",
+      "aliases": "Recreation Therapist, Therapeutic Recreation Specialist",
+      "keywords": "Therapeutic recreation, treatment plan, progress note and care-team handoff"
+    },
+    "interviewBoundaryTitle": "Ask what you would actually be hired to deliver",
+    "interviewBoundaryQuestions": [
+      "Fitness team: Which class formats or one-to-one sessions would I be assigned, and which part of my week is spent on instruction versus desk coverage or selling packages?",
+      "Therapy team: Whose care plan would I contribute to, which notes would I sign myself, and how would my supervisor review a new therapist’s work?"
+    ],
+    "riasecBoundaryNote": "Social is the first Holland interest for both roles. Realistic and Enterprising appear alongside it for fitness instruction, while Investigative and Realistic appear alongside it for recreational therapy. Use the codes to compare what draws you to the work. Hiring and credential eligibility depend on separate evidence."
+  },
+  "topology": {
+    "title": "What happens before and after the activity",
+    "summary": "A municipal instructor works from published class times, a personal trainer from individual bookings, and a therapist from patient schedules and care-team commitments. A fitness employer needs a record of the service delivered. A care team needs the therapist’s observations in relation to the patient’s plan.",
+    "ariaLabel": "Fitness instruction workflow and recreational therapy workflow, with shared space and separate records",
+    "leftZoneTitle": "Teach for fitness",
+    "centerZoneTitle": "Shared activity, different obligations",
+    "rightZoneTitle": "Provide a service within care",
+    "leftSteps": [
+      {
+        "title": "Prepare for a booking",
+        "detail": "Use the published class format or a client appointment brief. Confirm the facility assignment before presenting the session as available."
+      },
+      {
+        "title": "Teach and communicate",
+        "detail": "Lead the class or individual appointment. Keep the instruction within the service booked and route questions that belong with a qualified health professional."
+      },
+      {
+        "title": "Reconcile the roster",
+        "detail": "Record attendance or completion of the appointment. Route a schedule, coverage or service issue to the fitness lead or the staff member responsible for bookings."
+      }
+    ],
+    "upperBridge": {
+      "title": "A room on both calendars",
+      "line1": "The fitness lead needs a space available for the people booked into a class.",
+      "line2": "The care team needs a space that the therapeutic service is authorized to use."
+    },
+    "lowerBridge": {
+      "title": "Take the right record back",
+      "line1": "The class roster records attendance for the fitness service.",
+      "line2": "The therapist’s progress note records relevant observations for the care team."
+    },
+    "rightSteps": [
+      {
+        "title": "Review the care assignment",
+        "detail": "The recreational therapist considers the patient’s goals and relevant information within the treatment plan and shares questions with the team."
+      },
+      {
+        "title": "Observe the patient’s participation",
+        "detail": "The therapist is responsible for the recreation therapy service and records observed responses within the authorized plan."
+      },
+      {
+        "title": "Complete the clinical record",
+        "detail": "Write the progress note in the electronic health record (EHR) and share relevant changes with the care team. At VA, recreation therapists also co-sign assistant notes under the service directive."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you are signing up for",
+    "summary": "A gym job with desk duties, a city fitness assignment and a hospital therapy appointment can look similar on a calendar. They differ in the service offered and the record due afterward.",
+    "roleAColumn": "Fitness Trainer or Group Fitness Instructor",
+    "roleBColumn": "Recreational Therapist",
+    "expandButtonLabel": "Show 3 more rows: Approval and records, Entry routes, and Paths to more responsibility",
+    "collapseButtonLabel": "Hide Approval and records, Entry routes, and Paths to more responsibility",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "What you hand back",
+        "roleA": "A class delivered to the agreed format or a session tied to an individual’s fitness goals. Record the class attendance or completed appointment.",
+        "roleB": "An assessment and treatment plan, plus a progress note for colleagues. Group participation still goes back to the individual patient’s goal and observed response.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Employers and pace",
+        "roleA": "Gyms, fitness centers and city recreation departments differ in class hours, client appointments and customer service. A recurring civic class differs from a personal-training schedule that follows client demand.",
+        "roleB": "BLS lists hospitals, residential care, government and outpatient services. Inpatient work fits into the rest of the care day. Community assignments can add travel and coordination.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools you use on shift",
+        "roleA": "A class roster, calendar and format outline support instruction. Some employers use a booking tool such as Mindbody to track waitlist and roster status.",
+        "roleB": "The therapist uses a treatment plan, team handoffs and EHR progress-note fields. The VA directive separates clinical notes and encounter recording and sets co-sign responsibilities.",
+        "defaultVisible": true
+      },
+      {
+        "id": "physical",
+        "dimension": "Physical and emotional demands",
+        "roleA": "Expect live demonstration, time on your feet and speaking to a room. A late class can carry little guaranteed work around it. Some employers combine instruction with sales or reception.",
+        "roleB": "This job can involve extended standing, assisting patients or moving heavy items. Uneven progress can be emotionally demanding while you still have notes and team communication to finish.",
+        "defaultVisible": true
+      },
+      {
+        "id": "time",
+        "dimension": "What sets the working week",
+        "roleA": "BLS describes variable or part-time schedules, including nights and weekends. Separate bookable hours, time you must hold open and time you expect to be paid.",
+        "roleB": "BLS reports that most therapists work full time, with evenings or weekends in some posts. Find out when charting fits around patient appointments and who handles coverage.",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "Approval and records",
+        "roleA": "The instructor delivers the agreed service. In the city example, instructors report to a fitness coordinator. The employer assigns class coverage and booking permissions.",
+        "roleB": "The therapist owns their professional observations and entries. At VA, therapists write treatment notes and co-sign assistant notes. A room scheduler controls availability and the care team handles treatment decisions.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry routes",
+        "roleA": "Entry requirements vary by specialty and facility. Compare the accepted group-fitness or personal-training certification and any employer requirement for a specific format.",
+        "roleB": "Plan for a bachelor’s degree or higher, coursework and supervised experience for national CTRS certification. Check whether the state requires a separate license.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Paths to more responsibility",
+        "roleA": "Head-trainer or fitness-director work can add hiring, coverage, equipment selection or program oversight. Decide if those responsibilities appeal more than regular teaching.",
+        "roleB": "A therapist can take on more independent assignments or supervise others. The VA grade standard ties higher grades to documented experience and competencies.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When a shared room goes out of service",
+    "summary": "In this simulated building, the facility supervisor controls the room and each program decides what happens to its own service. Report the closure and identify which decisions are still open.",
+    "triggerLabel": "A verified closure, two open decisions: ",
+    "triggerBody": "The facility supervisor marks the activity room unavailable for the rest of the day. The public calendar shows a group fitness class there this evening. The care schedule books a recreation therapy group immediately beforehand. Another room appears free in the building list. The list gives no approval for either service to use it.",
+    "triggerCaveat": "At a real site, use the facility’s current reporting policy and service leads.",
+    "rows": [
+      {
+        "stage": "Inform the fitness service",
+        "roleLabel": "Fitness instructor and fitness lead",
+        "tone": "roleA",
+        "verifiedFacts": "The instructor can confirm the room notice, class slot and public listing.",
+        "openGaps": "The class has no approved replacement space and members may still see its old location.",
+        "actionAndApproval": "The instructor reports the closure to the fitness lead. The fitness lead approves relocation or cancellation. An authorized booking coordinator enters the approved status in the public schedule and records who was notified."
+      },
+      {
+        "stage": "Inform the care service",
+        "roleLabel": "Recreational therapist and therapy supervisor",
+        "tone": "roleB",
+        "verifiedFacts": "The therapist can confirm the closure and the recreation therapy appointment on the care schedule.",
+        "openGaps": "Availability on a room list does not establish that the care service can use that room.",
+        "actionAndApproval": "The therapist alerts the therapy supervisor. The supervisor approves the care-service scheduling decision following its own review. The assigned therapist records that decision in the care workflow and updates colleagues with a need to know."
+      },
+      {
+        "stage": "Close both scheduling loops",
+        "roleLabel": "Facility supervisor and service leads",
+        "tone": "roleB",
+        "verifiedFacts": "The facility supervisor can verify the space status and identify authorized rooms and times.",
+        "openGaps": "The public and clinical calendars can show different decisions and each can be out of date independently.",
+        "actionAndApproval": "The facility supervisor confirms the location status. Each service lead checks the authorized record for that service and confirms the handoff to its own staff. The two records remain separate."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What counts as a closed handoff",
+    "recoveryAcceptanceCriteria": "The facility record confirms the closure or replacement room. The fitness lead’s decision is reflected on the public schedule and acknowledged by the booking coordinator. The therapy supervisor’s decision is reflected in the authorized care record and acknowledged by the assigned therapist. If either service cannot verify its location, its calendar indicates that the original arrangement is unavailable.",
+    "defenseLayerNote": "The booking coordinator communicates with gym members. The care service communicates separately about patient appointments and retains its own record."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry costs and credentials in the United States",
+    "summary": "You can begin some fitness jobs without the degree route used in recreational therapy. That changes when paid work might start and how much time or borrowing you need before qualifying. The biggest practical contrast is between the hours you can book and keep in a fitness job and the cost of entering a role with a stated care workload, credential requirements and a pay grade.",
+    "salaryHeading": "Compare the same wage series, then compare paid hours",
+    "salaryBody": "The 75th-percentile annual wage in fitness instruction, $61,730, is close to the recreational therapy median of $61,960. The 90th-percentile fitness wage, $83,100, is above recreational therapy’s 75th percentile, $79,930. These are separate detailed national occupations in May 2025 BLS Occupational Employment and Wage Statistics (OEWS), as shown in the O*NET wage tables. In 10th, 25th, 50th, 75th and 90th percentile order, annual fitness wages were $28,800, $35,280, $47,160, $61,730 and $83,100. Recreational therapy wages were $40,990, $50,240, $61,960, $79,930 and $100,420. The $14,800 arithmetic median gap is comparable by period, geographic coverage and unit. It describes two national employee distributions and does not price a new hire’s credential. OEWS covers straight-time gross employee wages, excludes the self-employed, overtime pay, shift differentials and employer benefit costs, and includes some incentive pay. Annual figures can use a full-time annualization that a short class schedule will not deliver.\n\nA city group-fitness listing can advertise an hourly rate with flexible part-time hours. A gym can pay for individual appointments and use an additional sales incentive, where the employer’s agreement provides one. Count protected class blocks separately from bookings that could vanish. A full-time VA recreation therapist example advertises salary and a grade range. Starting grade and step determine a different pay basis, and the workload includes team coordination and records in addition to sessions. In a hospital outside the VA, grade names, appointment terms and premiums follow the employer. Check paid documentation time within the assignment and confirm which credentials affect eligibility, assignment or pay placement.\n\nFor a simulated same-city comparison, $30 an hour for 15 guaranteed paid hours a week over 46 weeks gives $20,700 before bonuses, versus $55,000 for a full-year salaried therapy appointment. Keep benefits, travel, cancellation policies and the hours each offer actually takes on separate lines. For a simulated five-year entry comparison, suppose a fitness employee starts in year one and earns $30,000 each year, spending $600 on exams and renewals. That leaves $149,400 before taxes and living costs. A switcher with transferable credits who spends three years in school, earns $12,000 each of those years, pays $10,000 a year in net school costs, then earns $55,000 for two years and spends $1,000 on qualification costs comes to $115,000 on the same basis. Use your actual start dates, net price after grants and scholarships, and any real earnings during the supervised placement. Loans spread the payment over time and can add interest. Keeping an outstanding loan balance and interest on their own lines avoids counting the same tuition twice.",
+    "certs": [
+      {
+        "name": "ACE Group Fitness Instructor certification",
+        "officialScope": "The American Council on Exercise (ACE) awards certification after its proctored exam. Eligibility includes age 18 or older, high school completion or equivalent, current CPR/AED certification with a live skills check and a current signed government photo ID.",
+        "workplaceBoundary": "This credential is part of one employer screening route for group instruction. The Minnetonka example also requires certification in the class area and current CPR and accepts qualifying national credentials from several providers. Fort Worth uses its own specialty teaching and certification timing.",
+        "verificationTips": "Compare the exact name of the credential and the class formats the job covers. ACE also offers a non-proctored certificate route. Check whether an employer accepts that route before paying for a course.",
+        "officialLinks": [
+          {
+            "label": "ACE proctored certification eligibility",
+            "href": "https://www.acefitness.org/fitness-certifications/group-fitness-certification/default.aspx"
+          },
+          {
+            "label": "Minnetonka instructor qualifications",
+            "href": "https://www.governmentjobs.com/careers/minnetonka/jobs/newprint/5340683"
+          },
+          {
+            "label": "Fort Worth requirements",
+            "href": "https://www.fortworthtexas.gov/files/assets/public/v/2/hr/documents/job-descriptions/r/recreation-instructor.pdf"
+          }
+        ]
+      },
+      {
+        "name": "Certified Therapeutic Recreation Specialist (CTRS)",
+        "officialScope": "NCTRC, the National Council for Therapeutic Recreation Certification, awards CTRS after verifying a bachelor’s degree or higher, qualifying coursework and professional experience, and a passing exam. Its academic route requires an internship of at least 560 hours over at least 14 weeks for academic credit, with separate academic and agency supervisors who are active CTRSs at the start. A qualifying paid experience route is also available.",
+        "workplaceBoundary": "The credential can be a condition of clinical employment. The VA standard uses it as its baseline and provides a defined, limited temporary exception for some otherwise eligible GS-7 or GS-9 graduates. Certification does not resolve state licensure or every employer’s assignment requirements.",
+        "verificationTips": "Get the school to identify the qualifying coursework and placement supervisors in advance. For paid experience, use the NCTRC standards and documented hours to verify eligibility. Ask the employer the latest date by which it needs active certification.",
+        "officialLinks": [
+          {
+            "label": "NCTRC certification standards, education and experience",
+            "href": "https://nctrc.org/wp-content/uploads/CertificationStandards.pdf"
+          },
+          {
+            "label": "VA credential and grade standard",
+            "href": "https://www.va.gov/OHRM/QualificationStandards/HT38/0638-RecreationandCreativeArtsTherapist.pdf"
+          }
+        ]
+      },
+      {
+        "name": "State license for recreational therapy",
+        "officialScope": "State agencies issue licenses where required. The North Carolina Recreational Therapy Licensure Board evaluates a qualifying exam or current CTRS plus education and experience, and its application lists degree and internship records. Utah’s Division of Professional Licensing evaluates an approved degree, practicum and exam route or a current CTRS or approved equivalent credential under the statute and agency rules.",
+        "workplaceBoundary": "Treat state practice authorization, national certification and employer requirements as separate decisions. North Carolina and Utah illustrate different pathways and both have statutory exceptions. A fitness certification does not establish authorization to practice a regulated care profession.",
+        "verificationTips": "Check the classification and exceptions for the state where you would work, then match its required documents to the proposed position. Ask the employer which professional records and signatures the position will require.",
+        "officialLinks": [
+          {
+            "label": "North Carolina licensure statute",
+            "href": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_90C/GS_90C-27.html"
+          },
+          {
+            "label": "North Carolina board application requirements",
+            "href": "https://www.ncbrtl.org/rtpages/license_requirements.html"
+          },
+          {
+            "label": "Utah license qualifications",
+            "href": "https://le.utah.gov/xcode/Title58/Chapter40/C58-40-P3_1800010118000101.pdf"
+          },
+          {
+            "label": "Utah Division application checklist",
+            "href": "https://commerce.utah.gov/dopl/recreational-therapy/apply-for-a-license-therapeutic-recreation-specialist/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare written terms that change a week of work",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Fitness",
+        "question": "Which opening classes are assigned to me, which dates are unpaid closures, and how are late cancellations, preparation and between-site travel treated in my hours?"
+      },
+      {
+        "label": "Recreational therapy",
+        "question": "Which credential and grade are required on day one, is any documentation time protected, and whose workload do I cover when that person is out?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check a skill and a condition separately",
+    "summary": "Mark skills you can demonstrate and, separately, conditions you would accept on a bad week.",
+    "skillsHeading": "Skills you can show",
+    "skillsOptions": [
+      {
+        "id": "class-summary",
+        "track": "roleA",
+        "label": "Explain the fitness service",
+        "summary": "Summarize the booking, schedule owner and attendance record for a substitute.",
+        "interviewQuestions": [
+          "When a new instructor takes over a class, what information does your fitness lead expect in the handoff?"
+        ]
+      },
+      {
+        "id": "client-boundary",
+        "track": "roleA",
+        "label": "Keep a request within scope",
+        "summary": "Separate requests you can answer about the booked service from questions for a qualified health professional.",
+        "interviewQuestions": [
+          "Which recurring member requests are outside the paid service and where should an instructor direct them?"
+        ]
+      },
+      {
+        "id": "care-note",
+        "track": "roleB",
+        "label": "Distinguish observation from interpretation",
+        "summary": "Use a simulated document to separate what you observed from what needs someone else’s review.",
+        "interviewQuestions": [
+          "How are new therapists’ notes reviewed, and what belongs in the signed record versus team discussion?"
+        ]
+      },
+      {
+        "id": "clinical-roles",
+        "track": "roleB",
+        "label": "Explain record ownership",
+        "summary": "Using VA’s public role description, say who contributes an entry and who reviews it.",
+        "interviewQuestions": [
+          "Who can document, co-sign and update information in the record for this particular service?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you could live with",
+    "conditionsOptions": [
+      {
+        "id": "fragmented-day",
+        "track": "roleA",
+        "label": "A day built around demand",
+        "summary": "Picture an early class, an unpaid gap and evening bookings. Is that schedule sustainable?",
+        "interviewQuestions": [
+          "Which hours are guaranteed on a normal week, and what did a cancellation-heavy week look like?"
+        ]
+      },
+      {
+        "id": "client-work",
+        "track": "roleA",
+        "label": "Demonstration and member service",
+        "summary": "Decide if demonstrating to a room and covering the front desk in the same week suit you.",
+        "interviewQuestions": [
+          "Can I see how the department divides teaching, prep time, front-desk shifts and new-member follow-up?"
+        ]
+      },
+      {
+        "id": "patient-facing",
+        "track": "roleB",
+        "label": "Patient time and charting time",
+        "summary": "Picture a patient-facing block with an unfinished note at the end. Would you want records to be a daily obligation?",
+        "interviewQuestions": [
+          "When patient appointments run long, what changes in the schedule so records and handoffs are still completed?"
+        ]
+      },
+      {
+        "id": "training-costs",
+        "track": "roleB",
+        "label": "A credential and placement calendar",
+        "summary": "Check whether the courses, supervision, exam and state steps fit your existing commitments.",
+        "interviewQuestions": [
+          "How do your recent hires schedule supervised placements and time the move from graduate eligibility to full responsibility?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Could you describe the records and handoffs from a recent week without revealing anyone’s private information?"
+    ],
+    "crossTrackNote": "If both interest you, compare a hard constraint such as available hours or the time you can spend qualifying.",
+    "offlinePrintHint": "Print the two lists and take one marked skill and one marked condition into a conversation with a working instructor or therapist."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper trial: Fix a report before it goes out",
+    "summary": "Choose one track. Spend one minute reading, three drafting on paper and one checking. Use the offline card if a link fails. This trial uses no live records or exercise.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public originals behind the two records: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Fort Worth public recreation instructor duties",
+        "href": "https://www.fortworthtexas.gov/files/assets/public/v/2/hr/documents/job-descriptions/r/recreation-instructor.pdf",
+        "note": "See the fitness assignment and attendance duties on pages 1–2."
+      },
+      {
+        "label": "VA Recreation Therapy directive",
+        "href": "https://www.va.gov/vhapublications/ViewPublication.asp?pub_ID=9929",
+        "note": "Printed page 7 covers therapist notes and co-signatures."
+      }
+    ],
+    "factSummaryHeading": "Offline card with all case facts: ",
+    "factSummary": "Both tickets are simulated. Fitness ticket F-12: the 7 a.m. class ran. The roster shows J, K and L booked. Only J and L have verified sign-ins, and no reliable sign-in is available for K. The fitness lead approves the count. The booking clerk records the approved correction in the class log.\n\nTherapy ticket R-08: the activity visit took place. The report queue labels the assistant entry unsigned, while its export labels the same entry signed. No co-sign verification is supplied. The supervising therapist checks and decides record status. The assigned therapist logs the approved status in the authorized care record. Only that care team receives the discrepancy.",
+    "taskA": {
+      "title": "Track A · Draft the fitness class handoff",
+      "instruction": "Write a short handoff with the ticket, verified sign-ins, status of the remaining booking, and decision and recording owners. Name what would close the issue and where the record belongs."
+    },
+    "taskB": {
+      "title": "Track B · Draft the record-status handoff",
+      "instruction": "Write a short handoff with the ticket, observed event, conflicting statuses and decision and recording owners. State what would close the issue and who receives it."
+    },
+    "rubricTitle": "Check your chosen track",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "A pass means meeting both common checks and both checks for your selected track.",
+    "rubricItems": [
+      "Common: Identify the correct ticket and separate a fact you can confirm from a status you still need to verify.",
+      "Common: Name the decision owner and the authorized recorder separately and state what confirmation closes the issue.",
+      "Track A: Report the verified sign-in count and identify whose attendance remains unverified.",
+      "Track A: Address the handoff to the fitness lead and keep the correction in the class log.",
+      "Track B: Report both conflicting statuses without assuming the entry was co-signed.",
+      "Track B: Keep the discrepancy and approved entry within the authorized care workflow."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "Fitness lead, ticket F-12. The 7 a.m. class ran and I can verify two sign-ins, J and L. K was booked and has no verified sign-in, so K’s attendance stays unconfirmed. Please approve the verified count before it goes out. The booking clerk should then enter the approved count in the class log and keep the unconfirmed booking separate. Close the issue when the count is approved and the class log reflects both the confirmed count and K’s status.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "For the authorized care team, ticket R-08. The activity visit took place. The report queue calls the assistant entry unsigned and the export calls it signed. I have no evidence of a co-signature and won’t report one. Please have the supervising therapist verify and decide the record status. The assigned therapist should record that approved status in the authorized care record. Close when the supervisor has confirmed the status and the authorized record reflects the decision. The discrepancy stays within this care team."
+  },
+  "tools": {
+    "title": "Pick one next step",
+    "summary": "Choose the tool that answers the question you still have.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Explore which activities interest you",
+        "description": "If you’re new to both fields, look at the kinds of activities you would choose again, such as teaching, organizing a class or studying how people participate.",
+        "purposeHint": "Use the result to form an exploration question.",
+        "ctaLabel": "Explore your Holland interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Daily work",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Compare how you like to work",
+        "description": "If both paths interest you, focus on working conditions, activities and work style. Think about which of the class, documentation or team demands you want more of.",
+        "purposeHint": "Bring one working condition into the search.",
+        "ctaLabel": "Explore work style and conditions",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Another role",
+        "meta": "Two-role comparison",
+        "tone": "roleA",
+        "title": "Compare a different career pair",
+        "description": "If you like the community-program setting but want fewer fitness classes, try a pair that includes a recreation worker or another job with program delivery.",
+        "purposeHint": "Swap one role to test which part of the setting appeals to you.",
+        "ctaLabel": "Choose two roles to compare",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Put it in writing",
+        "meta": "Career interest worksheet",
+        "tone": "roleB",
+        "title": "Record a question and an action",
+        "description": "Write down the real job title, its core duty and the one condition you must verify. Bring the note to a conversation with a trainer, therapist or school placement coordinator.",
+        "purposeHint": "Use the notes to assess what you learn.",
+        "ctaLabel": "Open the career interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "See each occupation’s profile",
+    "profileLinks": [
+      {
+        "label": "Exercise trainers and group fitness instructors",
+        "href": "/en/career/jobs/exercise-trainers-and-group-fitness-instructors"
+      },
+      {
+        "label": "Recreational therapists",
+        "href": "/en/career/jobs/recreational-therapists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "different",
+      "question": "What is the difference between a fitness instructor and a recreational therapist?",
+      "answer": "The difference is whether the activity serves a member’s fitness goals or a patient’s treatment plan. A general staff fitness class at a hospital is still fitness instruction. To tell what the employer means, check whom you serve, which record is due and who supervises the work."
+    },
+    {
+      "id": "retraining",
+      "question": "Can a personal trainer become a recreational therapist?",
+      "answer": "Yes, if you meet the recreation therapy education, experience and credential requirements for the role. Your training background can help with explaining instructions, encouraging people and adapting communication. Document those transferable skills separately from your academic record. Before enrolling, identify approved coursework and a suitable supervised placement. An unrelated bachelor’s degree can be a starting point for the national route if you fill the coursework and experience requirements. Check state rules and the target employer before assuming your current training hours count."
+    },
+    {
+      "id": "certification",
+      "question": "Which certification or license matters first?",
+      "answer": "For a group fitness job, start with the credentials the employer accepts for the class format. For a recreation therapy job, check the employer’s CTRS requirement and then the state practice rules. North Carolina and Utah have their own license categories and application steps. Keep proof of exam, education and supervision where each authority calls for it. If you hope to move between states or between a VA and a nonfederal facility, verify those requirements for each specific job rather than assuming the rules travel with the credential."
+    },
+    {
+      "id": "pay",
+      "question": "How do I tell which offer pays better, and what could move the rate later?",
+      "answer": "Start with the amount the employer commits to pay on the hours it can actually give you. An instructor may be paid by the hour, class or booking, sometimes with a sales incentive. A therapy offer may have a salary and pay grade, with any differentials listed separately. At the gym, check whether training additional class formats or becoming a lead adds paid teaching or changes the rate. In the VA example, watch for the experience and duties that distinguish GS-9 from GS-11 and confirm what the employer credits toward grade and step. Screen out a gym job that offers almost no real teaching and a care support job with no exposure to the work expected of a therapist if that’s your aim. Then compare both over the same year. For example, $28 for 12 paid hours over 44 weeks is $14,784. If it also takes three extra hours weekly in preparation and travel, that is $22.40 per hour of time committed before expenses. Apply the same time and cost calculation to the local therapy offer and list benefits separately."
+    },
+    {
+      "id": "conditions",
+      "question": "Which job is more likely to fit if I need predictable hours?",
+      "answer": "Start with full-time salaried therapy postings if the highest priority is a predictable base of paid hours and you already qualify. The BLS handbook reports that most recreational therapists work full time, while fitness can have variable or part-time schedules. Either job can require evenings or weekends. A recurring community center class may have a consistent appointment time and still provide few paid hours. Compare a written class schedule or clinical coverage calendar to the rest of your life. Look at between-site travel for fitness and the timing of charting for therapy."
+    },
+    {
+      "id": "automation",
+      "question": "What can software and AI take off my plate in 2026?",
+      "answer": "Start with repeatable scheduling and paperwork support and keep decisions with the people responsible for them. Mindbody documents waitlist rules that can move a client onto a roster or send a text when a spot opens, if the business configures the feature. Staff remain responsible for what the published schedule promises and can verify what happened in the room. In the VA workflow, the EHR carries recreation therapy notes and the therapist is assigned the co-sign duty for assistant notes. Any employer-approved drafting AI would still leave verification and authorship with the designated person. The sources document the booking features and recording duty and report no AI adoption or replacement rate for either occupation."
+    },
+    {
+      "id": "search-titles",
+      "question": "Which job titles should I search for first?",
+      "answer": "Search Group Exercise Instructor or Group Fitness Instructor for recurring classes and Personal Trainer for one-to-one appointments. On the care side, search Recreation Therapist and Therapeutic Recreation Specialist and check the population served and qualifications. The therapist also needs to verify employer and state requirements where the job is offered. Separate clinical assistant postings from therapist postings. The VA service directive describes assistant work under the guidance of therapists and assigns the therapist co-sign responsibilities. That can be a different learning environment and different responsibility from leading the service yourself."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupational duties, titles and work settings",
+      "links": [
+        {
+          "label": "BLS handbook, fitness trainers and instructors",
+          "href": "https://www.bls.gov/ooh/personal-care-and-service/fitness-trainers-and-instructors.htm"
+        },
+        {
+          "label": "BLS handbook, recreational therapists",
+          "href": "https://www.bls.gov/ooh/healthcare/recreational-therapists.htm"
+        },
+        {
+          "label": "O*NET, exercise trainers and group fitness instructors",
+          "href": "https://www.onetonline.org/link/summary/39-9031.00"
+        },
+        {
+          "label": "O*NET, recreational therapists",
+          "href": "https://www.onetonline.org/link/summary/29-1125.00"
+        }
+      ]
+    },
+    {
+      "id": "wage",
+      "title": "May 2025 U.S. occupational wages and education costs",
+      "links": [
+        {
+          "label": "O*NET, national fitness occupation wage distribution",
+          "href": "https://www.onetonline.org/link/localwages/39-9031.00"
+        },
+        {
+          "label": "O*NET, national recreational therapist wage distribution",
+          "href": "https://www.onetonline.org/link/localwages/29-1125.00"
+        },
+        {
+          "label": "BLS occupational wage survey, coverage and exclusions",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "Federal Student Aid, compare net school costs",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        }
+      ]
+    },
+    {
+      "id": "credential",
+      "title": "Certifiers and state licensure examples",
+      "links": [
+        {
+          "label": "ACE group instructor certification",
+          "href": "https://www.acefitness.org/fitness-certifications/group-fitness-certification/default.aspx"
+        },
+        {
+          "label": "NCTRC education, experience and certification standards",
+          "href": "https://nctrc.org/wp-content/uploads/CertificationStandards.pdf"
+        },
+        {
+          "label": "North Carolina licensure qualifications",
+          "href": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_90C/GS_90C-27.html"
+        },
+        {
+          "label": "North Carolina licensing board requirements",
+          "href": "https://www.ncbrtl.org/rtpages/license_requirements.html"
+        },
+        {
+          "label": "Utah statutory licensure routes",
+          "href": "https://le.utah.gov/xcode/Title58/Chapter40/C58-40-P3_1800010118000101.pdf"
+        },
+        {
+          "label": "Utah Division of Professional Licensing application",
+          "href": "https://commerce.utah.gov/dopl/recreational-therapy/apply-for-a-license-therapeutic-recreation-specialist/"
+        }
+      ]
+    },
+    {
+      "id": "workflows",
+      "title": "Employer roles and documented recording workflows",
+      "links": [
+        {
+          "label": "Minnetonka, flexible part-time group fitness bulletin",
+          "href": "https://www.governmentjobs.com/careers/minnetonka/jobs/newprint/5340683"
+        },
+        {
+          "label": "Fort Worth, class and attendance responsibilities",
+          "href": "https://www.fortworthtexas.gov/files/assets/public/v/2/hr/documents/job-descriptions/r/recreation-instructor.pdf"
+        },
+        {
+          "label": "Chattanooga, instructor specification and work conditions",
+          "href": "https://chattanooga.gov/sites/default/files/resources/Group-Fitness-Instructor.pdf"
+        },
+        {
+          "label": "VA, recreation therapist position example",
+          "href": "https://www.usajobs.gov/job/895908700"
+        },
+        {
+          "label": "VA, recreation therapist credential and grades",
+          "href": "https://www.va.gov/OHRM/QualificationStandards/HT38/0638-RecreationandCreativeArtsTherapist.pdf"
+        },
+        {
+          "label": "VA, recreational therapy record and co-sign responsibilities",
+          "href": "https://www.va.gov/vhapublications/ViewPublication.asp?pub_ID=9929"
+        },
+        {
+          "label": "Mindbody, class waitlist and roster features",
+          "href": "https://www.mindbodyonline.com/business/education/product-waitlist-improvements"
+        }
+      ]
+    }
+  ]
+}

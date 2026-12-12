@@ -1,0 +1,577 @@
+{
+  "pairId": "roofers-vs-sheet-metal-workers",
+  "locale": "en",
+  "title": "Roofers vs. Sheet Metal Workers: Roof Systems or Formed Metal Parts?",
+  "shortTitle": "Roofers vs. Sheet Metal Workers",
+  "description": "Compare roofing and sheet metal work in the United States by work product, pay, apprenticeship and project handoffs.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A roof crew hands over a weatherproof roof section and records which area has been checked, from a membrane field to its flashing. A sheet metal crew may hand over a galvanized duct transition or formed trim made to a shop drawing, with the piece mark and dimensions checked. Roofers concentrate on the building's roof as a complete surface. Sheet metal workers fabricate or fit specified components in shops and on sites. The trades may meet at a curb or roof edge. Read the job and contract to learn who owns the piece, the surrounding roof and the final review.",
+    "roleA": {
+      "badgeTitle": "Deliver a completed roof area",
+      "riasecLabel": "Holland RCE",
+      "aliases": "Roofing Technician, Commercial Roofer",
+      "keywords": "Roof membrane, flashing, roof plan, warranty certificate"
+    },
+    "roleB": {
+      "badgeTitle": "Deliver identifiable formed metal parts",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Sheet Metal Mechanic, Sheet Metal Fabricator",
+      "keywords": "Galvanized sheet, shop drawing, duct transition, piece mark"
+    },
+    "interviewBoundaryTitle": "Ask which acceptance record the job serves",
+    "interviewBoundaryQuestions": [
+      "Which roof systems would I work on, and who checks the section and its closeout records?",
+      "How much time goes to shop fabrication versus installation, and who authorizes drawing or material changes?"
+    ],
+    "riasecBoundaryNote": "Holland letters describe activity interests. They cannot establish ability to work at heights, machine readiness or project signing rights."
+  },
+  "topology": {
+    "title": "Follow the roof area and the shop assembly",
+    "summary": "A roof and a piece of sheet metal can share a project location. The roof record follows an area and its system. The metal record follows the part and the drawing revision it was made to.",
+    "ariaLabel": "Three roof package stages and three sheet metal assembly stages.",
+    "leftZoneTitle": "Roof area and warranty",
+    "rightZoneTitle": "Metal part and revision",
+    "centerZoneTitle": "Roof curb or edge interface",
+    "upperBridge": {
+      "title": "Starting records",
+      "line1": "Match the area to a current roof plan",
+      "line2": "Match the piece to a current shop drawing"
+    },
+    "lowerBridge": {
+      "title": "At handoff",
+      "line1": "Keep each scope and issue visible",
+      "line2": "Record approval before reporting closure"
+    },
+    "leftSteps": [
+      {
+        "title": "Identify the roof area",
+        "detail": "Match the assigned area to the roof plan, the roof assembly and any revision for a curb or edge. The material list may include more than one roof system and several different areas."
+      },
+      {
+        "title": "Record verified completion or open items",
+        "detail": "Track which area has been checked and which records are still due. A warranty certificate or a material description does not establish the condition of the roof at a shared interface."
+      },
+      {
+        "title": "Submit the area-specific closeout",
+        "detail": "Hand the designated project reviewer a clear area and revision with the corresponding documents. The actual contract assigns acceptance and the handoff should show whether a decision has been made."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Read the shop package",
+        "detail": "Match the piece mark to the current drawing and material callout. Identify which assembly and description the receiving crew expects, especially when two parts look similar."
+      },
+      {
+        "title": "Report known piece status",
+        "detail": "Document the piece, revision and reported dimensions. Raise differences to the assigned lead before declaring readiness. A part count answers a separate question from an installed interface check."
+      },
+      {
+        "title": "Send a traceable delivery record",
+        "detail": "Keep drawing approval, manufacturing status and any shipment release on separate lines. The receiving crew needs to see what is ready, what is on hold and who approved the disposition."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the material, workplace and entry route",
+    "summary": "Start with outputs, tools, working conditions, exceptions and transfer. Expand to see typical preparation, approval boundaries and settings.",
+    "roleAColumn": "Roofers",
+    "roleBColumn": "Sheet Metal Workers",
+    "expandButtonLabel": "Show three more rows: preparation, approval and settings",
+    "collapseButtonLabel": "Hide three rows: preparation, approval and settings",
+    "rows": [
+      {
+        "id": "deliver",
+        "dimension": "What the crew turns over",
+        "roleA": "A roofing crew installs or repairs defined roof areas and turns them over with corresponding status records. A reroofing project may track multiple areas and roof system documents. Project reviewers want to know exactly which area, materials and outstanding items a contractor's record covers.",
+        "roleB": "A sheet metal crew can turn over a fabricated or installed duct section, casing or architectural part. The output may be one assembly or a batch of parts sorted by piece mark. The next crew needs to know which pieces match the latest drawings and which still await a decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Materials, instruments and records",
+        "roleA": "Roofers handle materials such as roof membrane, shingles or panels depending on the job. Roof plans, tape measures and inspection records are ways to keep boundaries clear. Flashing appears in different trades' scopes. The named detail and the project package help indicate who owns the handoff.",
+        "roleB": "A sheet metal shop may work with galvanized sheet, aluminum or other materials, along with gauges and equipment such as shears or brakes. The drawing and piece label identify the intended part. Work at a building can also involve a coordination drawing to confirm which interfaces matter.",
+        "defaultVisible": true
+      },
+      {
+        "id": "workday",
+        "dimension": "Conditions that can make the work a poor fit",
+        "roleA": "Roofing may mean climbing, kneeling or heavy handling for substantial stretches, and weather can change plans. BLS notes possible winter limits in northern states. Get the actual workweek and how the employer assigns duties when a roofing area is unavailable.",
+        "roleB": "Shop work can bring noise, standing and repeated handling. Construction crews may work at heights or in restricted spaces. The job can alternate between shop and site, or remain in one setting. Ask which setting accounts for most of the hours and what the employer offers for training.",
+        "defaultVisible": true
+      },
+      {
+        "id": "exception",
+        "dimension": "What happens with an open issue",
+        "roleA": "A warranty naming the north area cannot close a document item for the south area. Keep the area and status visible in the packet. A mismatch should go to the reviewer before anyone counts the record as complete. A document review still leaves the installed roof inspection separate.",
+        "roleB": "An older shop drawing can agree with a newer one in most details but still name another revision. A piece tag or signed shop record tells what is supported. Leave the part open for the designated lead's review if the approved drawing and package cannot be matched.",
+        "defaultVisible": true
+      },
+      {
+        "id": "transfer",
+        "dimension": "What carries across the trades",
+        "roleA": "Sheet metal experience can help with recognizing drawings, comparing dimensions and discussing shared edge or curb details. Roofing adds the overall weatherproofing scope, outdoor work and specific equipment and safety training. Ask how a new worker learns to recognize all the records for one roof section.",
+        "roleB": "Roofing experience can help with project sequencing and the distinction between a checked area and a pending review. A sheet metal apprenticeship or shop role can add technical drawing and fabrication skills. Verify how much of the job involves HVAC, architectural work or production rather than assuming one craft route covers all.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and hands-on preparation",
+        "roleA": "BLS identifies no formal educational credential as typical entry, with most roofers learning on the job and some entering apprenticeships. The Southern California Roofers Waterproofers program is a named example with 42 months, minimum age 18 and high school completion or equivalent required.",
+        "roleB": "BLS says high school completion or equivalent is typical. Most workers in construction sheet metal learn through four- or five-year apprenticeships. A Northern California Valley program lists 60 months and high school completion or equivalent. Compare entry paths for shop production and construction before treating an example as a universal rule.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Who releases or accepts work",
+        "roleA": "The crew documents the roof area and inspection status. Project acceptance, warranty terms and approval of changes can be assigned to other parties under the contract. A crew member may know the area firsthand while lacking authority to approve a different roof assembly.",
+        "roleB": "The shop or field worker can record a piece or installed segment. An assigned production lead may authorize shipment, while the designer or other project reviewer can have authority over a drawing change. Check these roles separately, even if both decisions appear on the same cover sheet.",
+        "defaultVisible": false
+      },
+      {
+        "id": "setting",
+        "dimension": "What employers mean by the job",
+        "roleA": "A residential repair contractor and a commercial roof installer may use different materials, schedules and closeout documents. Ask what types of roofs make up most work. Learn how hours and assigned responsibilities differ between service calls and multiweek projects.",
+        "roleB": "A fabricator may work on architectural trim, factory parts or commercial duct systems. A construction position can combine shop and site activity, or specialize in installation. Read whether the offer is predominantly fabrication, field work or maintenance because that changes the training route and working week.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A roof curb change appears in two project records",
+    "summary": "A commercial renovation has a roof area near a mechanical curb. The roof record and the sheet metal package share the location, but a changed drawing has not been traced across both files.",
+    "triggerLabel": "One location and two review decisions: ",
+    "triggerBody": "The current roof plan identifies the area for review. The sheet metal delivery list cites an earlier sketch for its curb-related part. No change approval is recorded in either handoff.",
+    "triggerCaveat": "This is a separate paper scenario made from invented project records. It assigns review roles for the example only.",
+    "rows": [
+      {
+        "stage": "Identify the affected roof area",
+        "roleLabel": "Roofer",
+        "tone": "roleA",
+        "verifiedFacts": "The current roof plan has an area identifier and a named interface.",
+        "openGaps": "The closeout record lacks an update for the interface.",
+        "actionAndApproval": "The roofer sends the scoped exception to the authorized roofing project reviewer. The project coordinator records a signed closeout disposition if issued."
+      },
+      {
+        "stage": "Reconcile the referenced piece",
+        "roleLabel": "Sheet metal worker",
+        "tone": "roleB",
+        "verifiedFacts": "The list ties the part to a piece mark and earlier sketch.",
+        "openGaps": "Whether the marked part matches the approved package is unresolved.",
+        "actionAndApproval": "The sheet metal worker submits the mismatch. The fabrication supervisor decides whether the package can be released under the approved drawing and the shop clerk logs the authorized status."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Connect the two files without merging their sign-offs",
+    "recoveryAcceptanceCriteria": "The roof package needs the correct area and revision alongside its recorded closeout decision. The metal package needs the confirmed piece and current drawing joined to a recorded shop release. The separate project inspection is still governed by its own assignment and evidence.",
+    "defenseLayerNote": "A metal part can be ready to send while an adjoining roof area remains open in the project records."
+  },
+  "payAndCerts": {
+    "title": "Compare exact wages and what the offers pay for",
+    "summary": "The national hourly median for sheet metal workers is higher, with overlap across the reported percentiles.",
+    "salaryHeading": "May 2025 U.S. hourly employee wages",
+    "salaryBody": "The roofing P75 of $31.44 is $1.73 above the sheet metal median, while the sheet metal median is $3.06 above the roofing median. May 2025 national OEWS hourly P10/P25/P50/P75/P90 for Roofers (47-2181) is $18.01/$22.24/$26.65/$31.44/$39.29. Sheet Metal Workers (47-2211) shows $18.57/$22.99/$29.71/$39.24/$50.79. The two exact national occupations are measured in the same release and USD hourly units, allowing differences between national ranks. OEWS reflects covered gross straight-time employee wages, excluding overtime premiums, shift differentials, employer benefit costs and self-employment.\n\nHourly rates can be part of a standard grade or an apprentice step. Roofing hours can vary with project and weather, and overtime may be available in busier periods. Shop or field sheet metal assignments can have different schedules and pay terms within an employer. Confirm separately whether classes, travel time, shop training, tools and any shift premium are paid or reimbursed. A quoted contract price for a roof or metal job is business revenue before expenses.\n\nCompare written offers at the same level and in the same area. Multiply base pay by guaranteed hours and list separately any expected additional hours. Record benefit costs, commute and the cost of related training. Ask what first-year work and later grades require. Run a fifth-year scenario with a documented step or scope change only if the employer or program can describe the terms.",
+    "certs": [
+      {
+        "name": "Roofing training, employer duties and contractor scope",
+        "officialScope": "New roofers may enter through employer training or apprenticeship. U.S. OSHA's construction fall protection rules set duties for covered work. California C-39 describes the scope of a roofing contractor, including weatherproofing work.",
+        "workplaceBoundary": "The contractor classification and an individual's work assignment are separate. The employer must address applicable safety duties, and project parties determine formal acceptance or issue resolution.",
+        "verificationTips": "Check the local program's current requirements and the employer's first assignment. Verify the applicable contractor classification with the state when discussing work scope.",
+        "officialLinks": [
+          {
+            "label": "California roofing program",
+            "href": "https://www.dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=10015"
+          },
+          {
+            "label": "California C-39",
+            "href": "https://web.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C39"
+          },
+          {
+            "label": "OSHA construction standard",
+            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.501"
+          }
+        ]
+      },
+      {
+        "name": "Sheet metal training and named project scopes",
+        "officialScope": "California C-43 covers specified sheet-metal contracting, including duct metal and listed roofing systems. A Washington public works classification separately describes architectural and HVAC sheet metal tasks for its scope.",
+        "workplaceBoundary": "An apprentice or shop employee needs role-specific training. Contractor scope, employee qualification and authority for a project design change have different sources.",
+        "verificationTips": "Ask where the job is based, which program supports it and who reviews any part or drawing changes. Check state and project rules for the specific work.",
+        "officialLinks": [
+          {
+            "label": "California sheet metal program",
+            "href": "https://dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=9924"
+          },
+          {
+            "label": "California C-43",
+            "href": "https://www2.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C43"
+          },
+          {
+            "label": "Washington public works classification",
+            "href": "https://app.leg.wa.gov/wac/default.aspx?cite=296-127-01372"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask what the first assignment requires",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Roofing crew",
+        "question": "Which first assignments are supervised, and who records inspection status and closeout for the roof area?"
+      },
+      {
+        "label": "Sheet metal shop or crew",
+        "question": "Which drawing records will I learn first, and who distinguishes a shop release from acceptance at the building?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Review a roof packet or a metal delivery list in five minutes",
+    "summary": "Choose one paper track for the 11 a.m. handoff. Write a short note that someone can check against the supplied documents. The roles and requirements belong only to this exercise. The links describe the occupations. No real jobsite, equipment, material or software is needed.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Public occupation descriptions: ",
+    "publicLinks": [
+      {
+        "label": "O*NET roofers",
+        "href": "https://www.onetonline.org/link/details/47-2181.00"
+      },
+      {
+        "label": "O*NET sheet metal workers",
+        "href": "https://www.onetonline.org/link/details/47-2211.00"
+      }
+    ],
+    "factSummaryHeading": "Simulated project paperwork: ",
+    "factSummary": "A. Roof packet RF-8 has areas West and North. Document readiness requires both an area-specific R4 inspection record and a warranty certificate that names the area. West has both. North has an R4 inspection record, but the attached warranty certifies West only. No packet disposition has been recorded. The roofing project reviewer approves document closeout. The project coordinator records the reviewer’s decision. Any later acceptance of installed work is outside this packet check.\n\nB. Delivery list SM-22 asks for six pieces of mark DT6 under approved drawing D3. The shop tally identifies four DT6 pieces tied to D3, one DT6 piece tied to D2 and one DT6 piece with no recorded drawing revision. These are separate pieces. There is no release on the delivery list. The fabrication supervisor approves release and the shop clerk records the authorized result.",
+    "taskA": {
+      "title": "Review the area packets",
+      "instruction": "State which area meets both document conditions, which condition is missing in the other area, and whether the review is approved. Name the approver and recorder and keep installed acceptance separate."
+    },
+    "taskB": {
+      "title": "Count pieces with current evidence",
+      "instruction": "State the confirmed quantity against the six requested and distinguish the older drawing piece from the missing revision piece. Keep release open and name the roles for release and logging."
+    },
+    "rubricTitle": "Check the handoff note",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Meet both shared checks and the two checks for your track. The note should let a reader reproduce the result from the supplied papers.",
+    "rubricItems": [
+      "Both: Give the record identifier and 11 a.m. snapshot.",
+      "Both: Identify the approval owner, recorder and current unapproved status.",
+      "Track A: State the area that meets both conditions and the missing area-specific warranty.",
+      "Track A: Keep document closeout separate from installed work acceptance.",
+      "Track B: Give the number confirmed against the six requested.",
+      "Track B: Keep the out-of-date revision and absent revision as distinct issues."
+    ],
+    "sampleAnswerALabel": "Roof document review: ",
+    "sampleAnswerA": "At 11 a.m., RF-8 shows West has both required documents. North has an R4 inspection record, but its attached warranty applies only to West. I would report West as ready for review and leave North waiting for the warranty that identifies it. No disposition has been recorded. The roofing project reviewer approves document closeout and the project coordinator records it. That review concerns the packet only, so I would leave acceptance of the installation outside this note.",
+    "sampleAnswerBLabel": "Metal delivery review: ",
+    "sampleAnswerB": "At 11 a.m., SM-22 confirms four of six requested DT6 pieces under D3. One other piece is tied to D2, an earlier drawing. The sixth has no revision on record and remains unverified. Both are outside the confirmed quantity for different reasons. No release is recorded. The fabrication supervisor can approve release and the shop clerk enters the authorized status. I would keep the unresolved pieces and the known quantity distinct in the handoff."
+  },
+  "thirtyDayPlugin": {
+    "title": "Build four weeks of project records on paper",
+    "badge": "Portfolio",
+    "summary": "Pick the roof or shop track. Use public records as references for document purpose and make invented paper examples. Work only on version and handoff decisions.",
+    "tracks": [
+      {
+        "id": "roof",
+        "title": "Roof area closeout records",
+        "badge": "Roofing",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Area register. Read the roofing occupation profile and the federal submittal examples. Make an area list with a roof plan revision and distinct conditions for four invented roof areas."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Document crosswalk. Draft a one-page table showing which paper inspection entry and warranty certificate correspond to each area. Include an out-of-scope document and a separate gap with no document."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Open item memo. Write a scoped roof handoff on an area whose documents use two revisions. Identify which record could be corrected by the writer and which decision remains with a named simulated reviewer."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Closeout status cover sheet. Summarize one document-ready area and one open area using your earlier records. Keep an approved disposition, completion evidence and later acceptance on separate lines."
+          }
+        ]
+      },
+      {
+        "id": "metal",
+        "title": "Sheet metal drawing and delivery records",
+        "badge": "Sheet metal",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Drawing register. Use the O*NET and public shop submittal categories to invent a four-part list. Assign piece marks and revisions without writing dimensions for anything intended to be built."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Packing list review. Compare a paper tally with the requested marks and revisions. Tabulate confirmed and open quantities with a short explanation for a mismatched mark."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Revision handoff. Make a change log for two mock drawing snapshots. Mark which line changed and who must approve the next release. Keep any unresolved part visible instead of making an unassigned change."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Delivery memo. Write a handoff showing quantity, source, unresolved mismatch and simulated supervisor decision status. Ask a reader to trace two quantities back to the list without using a shop or modeling system."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check the job's focus and the week it requires",
+    "summary": "Identify the work evidence you can prepare and which conditions you need to verify.",
+    "skillsHeading": "Skills to demonstrate on paper",
+    "skillsOptions": [
+      {
+        "id": "area",
+        "label": "Trace a roof area to its records",
+        "summary": "Show which inspection or warranty information refers to the area and revision.",
+        "interviewQuestions": [
+          "Which area records does a new roofer learn to check?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "piece",
+        "label": "Match a marked part to a current drawing",
+        "summary": "Record both the mark and revision and explain anything still missing.",
+        "interviewQuestions": [
+          "What evidence does a shop supervisor need to review a part?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "review",
+        "label": "Keep the release decision visible",
+        "summary": "Distinguish a status note, a reviewer decision and arriving at the next work stage.",
+        "interviewQuestions": [
+          "Who updates the project status after approving a hold?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "weather",
+        "label": "Plan around exterior roof work",
+        "summary": "Check weather interruptions, work at heights and whether training is included in paid hours.",
+        "interviewQuestions": [
+          "What happens to hours when exterior work is interrupted?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "shopsite",
+        "label": "Check the shop and site mix",
+        "summary": "Ask how much time goes to fabrication, travel and assigned installation.",
+        "interviewQuestions": [
+          "What work settings make up this particular vacancy?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "training",
+        "label": "Find supervised preparation for core work",
+        "summary": "Look for a path from basic support to a documented craft assignment.",
+        "interviewQuestions": [
+          "What does a new hire typically learn before taking on longer assignments?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What will I be ready to do at the end of the first training period?",
+      "Who reviews exceptions and what response should I document?"
+    ],
+    "crossTrackNote": "Track the material, environment and training path separately before choosing among actual vacancies.",
+    "offlinePrintHint": "Bring one record review example and a question about training time."
+  },
+  "tools": {
+    "title": "Take the next step in exploring both trades",
+    "summary": "Investigate work interests, site conditions or one further comparison.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "title": "Explore practical work and detail checking",
+        "description": "See which types of work activities you prefer.",
+        "purposeHint": "Use to narrow the training paths to investigate.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "tone": "neutral"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "title": "Compare your preferred working conditions",
+        "description": "Explore work styles, settings and activities.",
+        "purposeHint": "Use when shop and field work both appeal to you.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "tone": "accent"
+      },
+      {
+        "id": "compare",
+        "badge": "Two occupations",
+        "meta": "Career comparison",
+        "title": "Compare another construction pair",
+        "description": "Review the daily work and responsibilities of another pair.",
+        "purposeHint": "Use when you have additional trade names in mind.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "tone": "neutral"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "title": "Keep track of training and site questions",
+        "description": "Save the questions you need to resolve to compare two offers.",
+        "purposeHint": "Use as preparation for employer and program conversations.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet",
+        "tone": "neutral"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Roofers",
+        "href": "/en/career/jobs/roofers"
+      },
+      {
+        "label": "Sheet Metal Workers",
+        "href": "/en/career/jobs/sheet-metal-workers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "overlap",
+      "question": "Can both trades work on a metal roof?",
+      "answer": "Yes, work involving metal roofing and flashing can appear in both scopes. At a given project, read who provides the metal part, who owns the surrounding roof installation and who reviews the interface. The same sheet stock does not determine which crew handles the whole system."
+    },
+    {
+      "id": "salary",
+      "question": "What makes one roofing or sheet metal offer worth more?",
+      "answer": "Look at the necessary hours and the employer's base pay or apprentice steps together. Grades may differ by assigned crew scope, skill level or recognized qualifications. Compare how soon a new hire learns core work instead of spending most hours moving supplies or repeating one support task. For same-city offers at a similar grade, calculate paid weeks, training costs, travel, benefits and scheduled hours on the same basis."
+    },
+    {
+      "id": "entry",
+      "question": "Can I start roofing without a high school diploma?",
+      "answer": "Some roofing positions provide on-the-job training without a formal educational credential. The California program shown here sets a high school or equivalent requirement. Check the exact vacancy or program, then verify the supervised duties you could start with."
+    },
+    {
+      "id": "approval",
+      "question": "Does approval of a shop drawing close the roof scope?",
+      "answer": "An approved shop drawing can clarify what metal assembly is required, while the roof closeout still needs its own records. On a particular project both may use the same drawing reference. The designated approvers determine the status of each part of the work separately."
+    },
+    {
+      "id": "setting",
+      "question": "Is sheet metal work mostly indoors?",
+      "answer": "A shop fabrication position can largely be indoors. An installation or service role may move among sites, including outdoor work and heights. Ask how the vacancy divides hours between fabrication, field work and shop or contractor training."
+    },
+    {
+      "id": "automation",
+      "question": "What can software handle for these trades in 2026?",
+      "answer": "A coordination tool such as Revit can identify intersections in selected model elements. A register can flag two revision labels that differ. The drawing owner or assigned reviewer still checks whether the model matches the project, what each package covers and whether new approval is required. Those capabilities alone give no evidence of a specific employer's use."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "U.S. work and preparation",
+      "links": [
+        {
+          "label": "O*NET roofers",
+          "href": "https://www.onetonline.org/link/details/47-2181.00"
+        },
+        {
+          "label": "O*NET sheet metal workers",
+          "href": "https://www.onetonline.org/link/details/47-2211.00"
+        },
+        {
+          "label": "BLS roofers",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/roofers.htm"
+        },
+        {
+          "label": "BLS sheet metal workers",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/sheet-metal-workers.htm"
+        },
+        {
+          "label": "Southern California roofing program",
+          "href": "https://www.dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=10015"
+        },
+        {
+          "label": "Northern California sheet metal program",
+          "href": "https://dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=9924"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "National employee wage percentiles",
+      "links": [
+        {
+          "label": "Roofing May 2025 wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2181.00"
+        },
+        {
+          "label": "Sheet metal May 2025 wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2211.00"
+        },
+        {
+          "label": "May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "Contractor scope and project records",
+      "links": [
+        {
+          "label": "California C-39",
+          "href": "https://web.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C39"
+        },
+        {
+          "label": "California C-43",
+          "href": "https://www2.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C43"
+        },
+        {
+          "label": "Washington public works classification",
+          "href": "https://app.leg.wa.gov/wac/default.aspx?cite=296-127-01372"
+        },
+        {
+          "label": "OSHA construction fall protection",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.501"
+        },
+        {
+          "label": "Federal roofing submittals",
+          "href": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2007%2052%2000.pdf#page=11"
+        },
+        {
+          "label": "VA duct submittals",
+          "href": "https://www.cfm.va.gov/til/spec/233100.docx"
+        },
+        {
+          "label": "Autodesk interference checking",
+          "href": "https://help.autodesk.com/cloudhelp/2025/ENU/Revit-Collaborate/files/GUID-890A9FE0-EFF4-4CFB-9E81-B0DE1A132BEC.htm"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,661 @@
+{
+  "pairId": "dining-room-and-cafeteria-attendants-and-bartender-helpers-vs-dishwashers",
+  "locale": "en",
+  "title": "Dining Room Attendants vs. Dishwashers: Reset the Floor or Restock the Kitchen?",
+  "shortTitle": "Dining Room Attendants vs. Dishwashers",
+  "description": "Compare busser, barback, cafeteria and dishwasher work in the U.S. See how a rack gets back to service, how pay varies, and what to try on paper.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Two tables are ready for new guests, but the service shelf is almost out of plates. At the drop point, one rack is waiting for a safety check even though the dish machine has finished.\n\nChoose dining room, cafeteria or bar support if you like seeing what service needs next: a cleared table, trays at the line, or clean glasses where the bartender can reach them. Choose dishwashing if you like turning a stream of mixed returns into organized, clean stock and can keep questionable ware separate while the team is asking for more.",
+    "roleA": {
+      "badgeTitle": "Floor and service support",
+      "riasecLabel": "Holland RCS",
+      "aliases": "Busser, barback, buffet attendant and server assistant are reported titles in this occupation. Food runner can be a separate assignment with different duties.",
+      "keywords": "Table reset, bus tub, side station, cafeteria tray, glassware restock"
+    },
+    "roleB": {
+      "badgeTitle": "Dishroom and clean-side supply",
+      "riasecLabel": "Holland RCS",
+      "aliases": "Dishwasher, dish machine operator and dishroom worker. A kitchen steward opening may also cover cookware, cart handling and back-of-house cleaning.",
+      "keywords": "Dish rack, warewashing, sanitizer verification, air-drying, clean storage"
+    },
+    "interviewBoundaryTitle": "Follow a plate through the job you’re being offered",
+    "interviewBoundaryQuestions": [
+      "At the busiest part of a shift, would I own a floor section, a clean-side rack inventory or both? Who covers my station while I switch?",
+      "When the floor runs low and the rack record is incomplete, who receives the shortage, who approves the rack decision and who records it?"
+    ],
+    "riasecBoundaryNote": "These Holland labels describe interests. Check guest interruptions, heat and moisture, and training separately."
+  },
+  "topology": {
+    "title": "Follow the plate from table to shelf",
+    "summary": "The floor prepares service space and releases clean supplies. The dishroom sends checked ware to protected storage or clean pickup.",
+    "ariaLabel": "Three service support steps on the left and three dishroom steps on the right meet at the dirty drop and clean pickup.",
+    "leftZoneTitle": "Dining room, service line or bar",
+    "leftSteps": [
+      {
+        "title": "Spot the next constraint",
+        "detail": "Check the section assignment. Tell the lead whether a waiting table, a school line short on trays or a low glass shelf needs attention."
+      },
+      {
+        "title": "Reset or replenish",
+        "detail": "Use the assigned bus tub for soiled ware. Restock clean supplies. As a barback, confirm which tasks are stock support and which require alcohol-service authorization."
+      },
+      {
+        "title": "Pass on the service status",
+        "detail": "Name the station and what is ready. The floor lead uses that status to set the service plan."
+      }
+    ],
+    "centerZoneTitle": "Where the two stations meet",
+    "upperBridge": {
+      "title": "Soiled drop",
+      "line1": "Tell the dishroom which kind of ware is coming back.",
+      "line2": "Flag a broken glass or unusual return so the next person can handle it under the house procedure."
+    },
+    "lowerBridge": {
+      "title": "Clean pickup",
+      "line1": "Count the usable stock at the clean side.",
+      "line2": "Report any held rack separately from stock available to the floor."
+    },
+    "rightZoneTitle": "Dishroom and clean-side storage",
+    "rightSteps": [
+      {
+        "title": "Sort and stage the returns",
+        "detail": "Stage glass, plates and bulky cookware separately when the station calls for it. Identify the downstream station before accepting a rack."
+      },
+      {
+        "title": "Keep process evidence with the rack or run",
+        "detail": "Keep the sanitizer verification with the warewashing record. Equipment status and the results of a required check are separate records."
+      },
+      {
+        "title": "Return clean stock or report a hold",
+        "detail": "Protect checked ware under the drying and storage rules. Report any unresolved rack so the floor can plan from available stock."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Eight ways the work feels different",
+    "summary": "The first five rows cover the shift. The remaining three cover authorization, entry and schedule.",
+    "roleAColumn": "Dining room and bar support",
+    "roleBColumn": "Dishwasher",
+    "expandButtonLabel": "Show three rows: authorization, entry and shift tradeoffs",
+    "collapseButtonLabel": "Hide authorization, entry and shift tradeoffs",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "What you hand back",
+        "roleA": "A reset table, stocked side station or ready tray return. If the trays are good and forks have run out, give the lead both statuses.",
+        "roleB": "Clean, sanitized ware staged for the right destination. Bar glasses, cafeteria trays and the prep team’s stockpots may leave in separate queues.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-pattern",
+        "dimension": "What changes your pace",
+        "roleA": "Several tables leaving together, a school lunch bell or the next event course can create a sprint. Expect to acknowledge new requests during a reset.",
+        "roleB": "Service can send returns in bursts, followed by cookware after guests leave. Keep the wait estimate current when racks stack up.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools-materials",
+        "dimension": "Tools and materials",
+        "roleA": "A bus tub, cart, clean linen, service trays and glass racks are core materials. A point of sale (POS) task may be assigned in a mixed cafeteria job.",
+        "roleB": "Look for a commercial dish machine or three-compartment sink, racks, clean drying space and verification materials. A utensil-surface temperature device or chemical test materials may be used depending on the setup.",
+        "defaultVisible": true
+      },
+      {
+        "id": "work-setting",
+        "dimension": "Work setting and strain",
+        "roleA": "Foot traffic, carrying trays, leaning across tables and guests asking for help are real demands. A spill or broken glass can interrupt the planned route. If you prefer predictable periods of quiet, ask whether you cover a busy aisle, the cafeteria line or a smaller back bar.",
+        "roleB": "Heat and moisture around a machine or sink, noise, repeated reaches and bulky cookware can make the end of a shift hard on the body. Dishwashing also puts you near sharp returns and wet floors. Find out whether mats, carts, rack staging and training are already set up.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Where the split shows up",
+        "roleA": "Full-service restaurants can hire bussers separately, bars can assign glass and supply turnover, and cafeterias can combine service, register and cleanup.",
+        "roleB": "Restaurant kitchens, banquet stewards and institutional kitchens all need usable ware. Hotel events turn racks by course; school kitchens turn trays around meal windows.",
+        "defaultVisible": true
+      },
+      {
+        "id": "role-boundary",
+        "dimension": "Authorization and escalations",
+        "roleA": "Report a short shelf to the floor lead and a questionable rack to the person running the dishroom. Alcohol sales, refunds, seating changes and answers about allergens use the establishment’s assigned escalation. A role that sometimes carries plates may still send a drink order or allergy question to a server.",
+        "roleB": "Record the required check and report uncertain stock. The person in charge manages the establishment’s food-safety response. At a particular site, find the person who approves an exception and the steward assigned to record or carry out the decision. A machine status is not that approval.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and next assignment",
+        "roleA": "A grade change may add a closing checklist, a section or service training. Read the posting for separate order, register and alcohol duties.",
+        "roleB": "Training can progress from sorting to check records and later shift review. Ask which duty changes under a higher grade.",
+        "defaultVisible": false
+      },
+      {
+        "id": "schedule",
+        "dimension": "Shift and workweek tradeoffs",
+        "roleA": "A dining or bar close may follow the last customers. A school opening may run only at lunch. Compare paid hours across all scheduled weeks.",
+        "roleB": "A dishroom close can continue through the last cookware returns. Verify when those hours are recorded and whether the last ride home is still running.",
+        "defaultVisible": false
+      }
+    ],
+    "hybridRoleNote": {
+      "prefix": "A school district’s cafeteria assistant classification includes service, point of sale and dish machine duties.",
+      "linkLabel": "Read the employer’s job description",
+      "href": "https://www.chicousd.org/documents/HUMAN%20RESOURCES/Job%20Descriptions/Classified%20Job%20Descriptions/Cafeteria-Assistant-JD.pdf#page=1",
+      "suffix": "A blended role can work when someone covers each open station during a rush and the transition between soiled and clean work is clear."
+    }
+  },
+  "incident": {
+    "title": "When the clean shelf runs short during service",
+    "summary": "In this practice banquet, floor staff want more dessert forks. The steward responds with two statuses: stock on the clean shelf and a separately held rack. The house plan names the person in charge and the floor lead, so each track knows which decision it owns.",
+    "triggerLabel": "The first signal: ",
+    "triggerBody": "The event captain asks for forks before sending out the next course. A rack is at the clean-side station, but the check record for that rack has not been found.",
+    "triggerCaveat": "The practice scenario assigns hold and release to specific roles.",
+    "rows": [
+      {
+        "stage": "Count usable stock",
+        "roleLabel": "Floor support",
+        "tone": "roleA",
+        "verifiedFacts": "The service station has clean packs that are ready to use. The arriving rack is reported as held separately.",
+        "openGaps": "How much confirmed stock can the lead use before the course change, and which tables are affected?",
+        "actionAndApproval": "Give the floor lead the verified stock and shortage for a timing or section decision."
+      },
+      {
+        "stage": "Find the missing check",
+        "roleLabel": "Dishroom",
+        "tone": "roleB",
+        "verifiedFacts": "The rack can be identified, and the machine event has a timestamp.",
+        "openGaps": "The sanitizer verification and resulting rack disposition are still missing.",
+        "actionAndApproval": "Flag the gap to the person in charge. The steward preserves the hold and follows any authorized disposition."
+      },
+      {
+        "stage": "Confirm the handoff",
+        "roleLabel": "Floor support",
+        "tone": "roleA",
+        "verifiedFacts": "The newest note distinguishes the confirmed stock from the held rack.",
+        "openGaps": "Any newly confirmed amount and the event captain’s revised timing are still pending.",
+        "actionAndApproval": "Update the service plan only after the floor lead provides it. If the steward reports approved additional stock, confirm the count and clean pickup point before including it."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes each side of the case",
+    "recoveryAcceptanceCriteria": "The rack retains its hold status or documented disposition and any approved transfer names the executor and destination. The floor lead uses only confirmed stock in the service plan.",
+    "defenseLayerNote": "A service shortage goes to the lead; a sanitation decision goes to the person in charge."
+  },
+  "payAndCerts": {
+    "title": "Compare pay and required training before you accept",
+    "summary": "A higher rate can still produce a smaller check on a shorter schedule. Start with guaranteed hours and base pay.",
+    "salaryHeading": "May 2025 U.S. hourly wage comparison",
+    "salaryBody": "The dishwashing median is $0.39 per hour higher, while dining and bar support has a higher 90th percentile. The two detailed national occupation rows cross. In p10, p25, p50, p75 and p90 order, dining room and cafeteria attendants and bartender helpers report $10.24, $13.62, $16.34, $17.91 and $22.39 per hour. Dishwashers report $12.59, $14.27, $16.73, $18.00 and $20.61. These are same-period, same-market May 2025 OEWS estimates, as republished by O*NET. The two national medians can be subtracted as descriptive statistics. They cannot establish the difference for two specific openings, or split the combined support row into barbacks and cafeteria attendants. Straight-time gross employee pay includes reported tips and some incentives. It excludes overtime premiums and employer benefit costs.\n\nA tipped restaurant support offer can combine a base cash wage and a share of tips. A school cafeteria opening can quote a single hourly rate or a pay step, with hours tied to days school is in session. A dishwasher can be paid an hourly rate or be included in a lawful pool that meets the rules for including dishroom workers. Federal rules distinguish a tip-credit pool limited to workers who customarily and regularly receive tips from a no-tip-credit pool that may include dishwashers when the required direct wage is paid. Check the state rule and written practice. Separate base wages, tip payouts and any distributed service charge. A mandatory service charge has a different wage treatment from a voluntary tip.\n\nFor two offers from the same market, estimate weekly guaranteed cash pay using the posted base and guaranteed paid hours. Put possible tip distributions, differentials and overtime in separate columns, with no tip assumption on dates without records. Then compare sample pay periods covering a slow week and a full week. Include the value of paid training, the benefit eligibility threshold, shoes or uniform costs, and transit home after the closing shift. For a school term, count scheduled paid weeks before converting the offer to an annual figure.",
+    "certs": [
+      {
+        "name": "Food-handler course or card",
+        "officialScope": "The FDA’s 2026 retail Food Code is a model. State and local adoption governs enforceable rules, which can require an approved employee course. Texas illustrates the distinction: a covered employee working with utensils or food-contact surfaces can qualify as a food employee even without preparing food.",
+        "workplaceBoundary": "The Texas rule calls for an accredited course within 30 days for covered food employees, with specified exceptions. Course completion documents individual training; it does not make the employee the person in charge.",
+        "verificationTips": "Use the public health agency’s accepted-provider list for the establishment’s address. Verify who pays, the due date, and where the establishment keeps the training record.",
+        "officialLinks": [
+          {
+            "label": "Texas food employee training rule",
+            "href": "https://www.dshs.texas.gov/sites/default/files/foodestablishments/pdf/GuidanceDocs/TFER-2021_TAC-228_August-2021.pdf#page=10",
+            "note": "Worker training requirement and exceptions"
+          },
+          {
+            "label": "FDA model Food Code",
+            "href": "https://www.fda.gov/food/fda-food-code/food-code-2026",
+            "note": "Adoption starting point"
+          }
+        ]
+      },
+      {
+        "name": "Certified Food Protection Manager (CFPM)",
+        "officialScope": "The 2026 FDA model addresses certification of the person in charge, with exceptions. Check the locally adopted rule and the employer’s powers for that appointment.",
+        "workplaceBoundary": "Food-handler coursework, training to operate the station and manager-level certification are different. Checking a dish rack or resetting tables can be assigned to trained employees. Management duties and release escalation still follow the site’s assignment.",
+        "verificationTips": "If a posting mentions closing lead responsibilities, determine whether you would be the designated person in charge and which accredited credential the regulator accepts.",
+        "officialLinks": [
+          {
+            "label": "FDA Food Code management and personnel",
+            "href": "https://www.fda.gov/media/194741/download#page=51",
+            "note": "Person-in-charge and certification context"
+          }
+        ]
+      },
+      {
+        "name": "Alcohol-service training for assigned duties",
+        "officialScope": "California requires Responsible Beverage Service (RBS) certification for covered on-premises alcohol servers and their managers. New hires have 60 days from employment to finish certification; an employer can set an earlier deadline. Texas does not generally mandate seller/server certification for bartenders or wait staff. Employers can require it, and safe-harbor rules have separate criteria.",
+        "workplaceBoundary": "Restocking clean glasses can be a bar support task. An assignment to interact with patrons in alcohol service can bring a different legal and employer requirement, regardless of the title on the job posting.",
+        "verificationTips": "Show the hiring manager the duties you’ll accept and verify the location’s credential rules before taking on alcohol service.",
+        "officialLinks": [
+          {
+            "label": "California ABC RBS FAQ",
+            "href": "https://www.abc.ca.gov/education/rbs/frequently-asked-questions/",
+            "note": "Covered service tasks"
+          },
+          {
+            "label": "Texas TABC Certification FAQ",
+            "href": "https://www.tabc.texas.gov/faqs/tabc-certification-faqs/",
+            "note": "Regulatory boundary and employer rules"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask for the written version of the offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Rate and role changes",
+        "question": "Can I see the base rate, pay step or tip policy for the exact title, including the policy for shifts where I cover a second station?"
+      },
+      {
+        "label": "Training time",
+        "question": "Which of the orientation, job shadowing and credential hours are paid? How will those hours appear on the first pay statement?"
+      },
+      {
+        "label": "Handoff coverage",
+        "question": "Who verifies clean stock and handles an unresolved record while I’m doing another assigned task?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Try the shift on paper before choosing",
+    "summary": "Mark skills you can demonstrate. List working conditions to verify separately.",
+    "skillsHeading": "Skills worth showing",
+    "skillsOptions": [
+      {
+        "id": "priority",
+        "label": "Name what is needed first",
+        "summary": "Give a floor lead the section or station, what is missing and the next time it matters. A useful report has enough detail to choose between resetting a table and replenishing the line.",
+        "interviewQuestions": [
+          "What would you want to hear from me if the dessert course is ready and forks are short?"
+        ]
+      },
+      {
+        "id": "verification",
+        "label": "Read a record with a missing field",
+        "summary": "Pick a dish machine log and point to the check field, date, time and reviewer. Explain how to record a gap while leaving the result open.",
+        "interviewQuestions": [
+          "Who teaches the dishwasher how to tell which records support a clean-side pickup?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "label": "Make the two workspaces easy to distinguish",
+        "summary": "Draw the soiled drop and clean pickup on opposite sides of a sheet. Decide what you would say when passing stock so both roles use the same status.",
+        "interviewQuestions": [
+          "How do you mark a held rack so the floor avoids counting it?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check before you accept",
+    "conditionsOptions": [
+      {
+        "id": "timing",
+        "label": "See the real weekly pattern",
+        "summary": "Compare table turns, last kitchen returns or the school bell schedule. List the time the shift can actually end and the time you can get home.",
+        "interviewQuestions": [
+          "Can we look at two representative closing schedules and the range of paid hours?"
+        ]
+      },
+      {
+        "id": "strain",
+        "label": "Pick a station you can work repeatedly",
+        "summary": "Check how far you would carry bus tubs and which reach or lift repeats in the dish area. Ask about carts, footwear, mats and orientation.",
+        "interviewQuestions": [
+          "Which containers move by cart, and which ones are carried by hand?"
+        ]
+      },
+      {
+        "id": "mix",
+        "label": "Find out when the two jobs overlap",
+        "summary": "Look for a combined job with both a counter and a dishwasher. Work out who handles the queue while you are moved to cleanup.",
+        "interviewQuestions": [
+          "How many distinct stations would I handle in one lunch period, and who covers them when I rotate?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What task should a new hire be able to demonstrate after orientation?",
+      "Who sees a missed handoff first?",
+      "Which written record or roster defines my assignment for the shift?"
+    ],
+    "crossTrackNote": "If both roles appeal, choose the primary station by deciding which interruption you would rather handle: a service request while resetting a section, or a warehouse-style shortage while a dishroom queue is forming.",
+    "offlinePrintHint": "Print your marked conditions and the example handoff. Bring the list of questions and leave any venue or customer records with the employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute desk exercise: read a rack handoff",
+    "summary": "Pick one role. Read the practice records and draft one handoff. The public log supplies the record format. All counts and names are provided below, and the case calls for no food handling or equipment use.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public source: ",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "Alaska DEC high-temperature dishmachine log",
+        "href": "https://dec.alaska.gov/media/9942/resources-food-log-dishmachine-temperature-sanitize.pdf#page=1"
+      }
+    ],
+    "factSummaryHeading": "Practice records: ",
+    "factSummary": "Cedar Café, lunch changeover, S2 revision 3, 11:40 local. The noon event needs 48 plates. The clean-side count is 24 approved plates already on the shelf. Rack K7 holds 18 plates; it has a dated, initialed verifier pass and recorded air-dry completion. Rack K8 holds 12 plates; the controller shows cycle complete, but sanitizer verification and air-dry status are missing. Both racks are physically separate from the shelf count.\n\nThis venue’s written rule counts a rack for service only with recorded verification and air-dry completion. At 11:40 no further record or permission is available. The person in charge (PIC) approves the disposition of a held rack. The assigned steward updates the rack record and transfers any later-approved stock. The floor lead decides the service plan.",
+    "taskA": {
+      "title": "Track A · Floor handoff",
+      "instruction": "Give your floor lead a two-sentence note with available stock and the gap. Name the ware supported by evidence and flag the unverified rack. Say whose decision governs the cover plan."
+    },
+    "taskB": {
+      "title": "Track B · Dishroom handoff",
+      "instruction": "Write one entry for the PIC naming the missing fields, the open status and who executes any approved disposition. Include the count that the floor can use."
+    },
+    "rubricTitle": "What earns a pass",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Choose one track. Pass by meeting both shared checks and both checks for your track.",
+    "rubricItems": [
+      "Both: Calculate approved or documented-ready plates against 48 plates for noon, with the version and time.",
+      "Both: Explain why the controller marker leaves K8 open; identify the PIC and assigned steward.",
+      "Track A: Give the remaining shortage and identify the floor lead as service-plan owner.",
+      "Track A: Identify the clean shelf and K7 as distinct sources in the handoff.",
+      "Track B: Record both missing fields on K8 and preserve the open status.",
+      "Track B: Name K7’s evidence and keep the shelf balance separate."
+    ],
+    "sampleAnswerALabel": "Floor handoff: ",
+    "sampleAnswerA": "Lead, at 11:40 local on S2 revision 3, your noon service plan needs to cover a six-plate shortage: 42 of 48 are ready, with 24 on the approved shelf and 18 in checked and air-dried K7. K8’s 12 plates are outside the 42 because its cycle marker confirms neither verification nor drying; the assigned steward records that gap and continued hold now, and transfers K8 only if the PIC later approves its disposition for transfer.",
+    "sampleAnswerBLabel": "Dishroom handoff: ",
+    "sampleAnswerB": "PIC, at 11:40 local on S2 revision 3, K8 remains open: the controller shows a completed cycle, and sanitizer verification and drying status are both missing. Leave its 12 plates out of the noon count. K7 has 18 with dated, initialed verification and recorded air-dry completion, separate from 24 approved shelf plates. That is 42 plates ready to plan against 48 requested. I’ll maintain the record as the assigned steward and enter your decision and make any approved transfer once you have authorized it."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Optional paper projects",
+    "title": "Four weeks of floor or dishroom practice",
+    "summary": "Choose a track and make one artifact each week. Use public materials and made-up records on paper. Leave live service, food, chemicals and equipment out of the work.",
+    "tracks": [
+      {
+        "id": "floor",
+        "title": "Floor and cafeteria support",
+        "badge": "Service handoffs",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the O*NET task list to sketch one restaurant section, one cafeteria service station and one bar. On each sketch, name one item that arrives clean, the destination for dirty returns and the person who handles a guest problem. Check that each route has a start and end."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the FDA Food Code’s tableware protection section and OSHA cleanup guidance to mark clean and soiled paths on a simple floor plan. Draw a separate route for each path and label where a spill or broken ware would be reported."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the district cafeteria job description to create a lunch-hour assignment board. Set two handoff times, name a role covering each open station and label which register task is separate from returning ware."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use DOL’s tip guidance to annotate two invented same-market service offers. Calculate guaranteed pay for each, separate variable amounts and write one focused follow-up for each potential change in duties. Compare the calculations under identical hours first."
+          }
+        ]
+      },
+      {
+        "id": "dishroom",
+        "title": "Dishroom and clean stock",
+        "badge": "Ware records",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the O*NET dishwasher task list and public log to draw a station inventory map for glass racks, plates and pots. Give each a soiled entry and protected destination. Check that no return needs to cross clean stock in the plan."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Compare Alaska DEC’s paper logs for chemical and high-temperature dish machines. Draw a side-by-side field map, circle the different verification fields and label which person checks a blank field. Work only from the forms."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Copy only the column headings from Alaska DEC’s sample log and create six invented records for a practice audit. Mark which records lack verification or review, and report the missing-field count by type. Leave measurement values unfilled."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the FDA drying and storage sections to draft a one-page clean-side pickup record for two invented stations. Leave space for the named checker, hold status and destination. Test that another person can follow where three different batches go without inferring release."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Four ways to narrow the decision",
+    "summary": "Start with what is still unclear after the plate exercise. Each tool leads to a different next step.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "Holland RIASEC",
+        "tone": "neutral",
+        "title": "Check which work activities draw you in",
+        "description": "Explore six interest dimensions if neither station gives you a strong preference yet.",
+        "purposeHint": "Use this while you’re choosing a direction.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "work-style",
+        "badge": "Working conditions",
+        "meta": "Career planning and work style",
+        "tone": "roleB",
+        "title": "Compare the way you like to work",
+        "description": "Think through interruptions, conditions and preferred activities after you have a few jobs in mind.",
+        "purposeHint": "Use this if the workplace matters as much as the title.",
+        "ctaLabel": "Check work-style preferences",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Another pairing",
+        "meta": "Career comparison",
+        "tone": "accent",
+        "title": "Try a related service pair",
+        "description": "Choose another occupation to compare, such as a server role with customer orders or a food prep role with kitchen work.",
+        "purposeHint": "Use this after you’ve ruled out one of these stations.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career interest worksheet",
+        "tone": "roleA",
+        "title": "Save your next shift questions",
+        "description": "Record hours, check procedures and station responsibilities for an interview.",
+        "purposeHint": "Use this once you have a role or employer to ask.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Dining Room and Cafeteria Attendants and Bartender Helpers",
+        "href": "/en/career/jobs/dining-room-and-cafeteria-attendants-and-bartender-helpers"
+      },
+      {
+        "label": "Dishwashers",
+        "href": "/en/career/jobs/dishwashers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "same-job",
+      "question": "Are a busser and a dishwasher the same job?",
+      "answer": "They can be assigned to one worker in a small or mixed operation. As distinct assignments, bussing serves the table or counter and dishwashing serves the warehouse of usable ware. A cafeteria assistant can work the service line and help with warewashing in the same lunch window. Look for verbs in the job ad: reset, run or stock for floor work; wash, sanitize, dry and put away for dishroom work. When both sets appear, the staffing plan matters as much as the job title."
+    },
+    {
+      "id": "tips",
+      "question": "Which role pays more after tips, and what can move my rate?",
+      "answer": "The pay method can outweigh the title. A busser’s check can represent base hours plus a meaningful tip distribution, and a dishwasher can have a stronger guaranteed base or a lawful share in a qualifying pool. Ask to see the eligibility rule and a representative pay statement, with any service-charge distributions broken out. If you want a higher grade, look for a formal progression to closing lead, section ownership or training responsibility with stated evaluation and a pay step. Be wary of vague movement between stations that adds work without a defined grade or training. To compare offers, use the same location and shift length, price base hours and realistic paid weeks first, and then account for distribution variability, benefits and late travel separately."
+    },
+    {
+      "id": "alcohol",
+      "question": "Can a barback deliver a drink or check a patron’s ID?",
+      "answer": "Check the assigned tasks, license and state. In California, covered on-premises alcohol servers and their managers need RBS certification. Checking patron IDs, taking alcohol orders, pouring or delivering drinks to patrons falls within service. New hires have 60 days from employment to certify, and an employer may require it sooner. Texas generally leaves seller/server certification for bartenders and wait staff to the employer. Confirm the credential before accepting serving duties."
+    },
+    {
+      "id": "first-role",
+      "question": "Which is a better first job if I’ve never worked in food service?",
+      "answer": "For experience working around guests and coordinating with servers, try a dedicated service support shift. If you prefer a defined station and clear completion checks, try dishroom work with a named trainer and a clean-side handoff. A school role with a posted service window can fit a person who wants daytime work, but the schedule may omit some weeks and mix duties. Check the training plan, lifting setup and how break coverage works before choosing."
+    },
+    {
+      "id": "tools",
+      "question": "What can dishroom tools automate in 2026?",
+      "answer": "A connected machine can collect operating history and share temperature logs. Hobart’s SmartConnect documentation shows this for compatible machines. The team still has to match the record to the relevant ware, confirm the required check under site procedure and report missing evidence. A manager still owns decisions about a held batch. On the floor, a POS or order display can relay timing; it cannot see whether that table is ready or whether the assigned clean shelf actually has forks."
+    },
+    {
+      "id": "held-stock",
+      "question": "What should I say when the floor needs ware that’s still on hold?",
+      "answer": "Give the lead the confirmed stock and identify the separately held ware. The floor can decide how to serve with the confirmed supply. Send the unresolved check to the site’s person in charge, with the rack identifier and time, and leave the disposition with the designated people. This is easier when clean storage and hold space have clear labels. Watch the actual handoff during a job shadow and ask who can change the label."
+    },
+    {
+      "id": "add-hours",
+      "question": "Should I accept a split or mixed cafeteria shift for a higher hourly rate?",
+      "answer": "It can work if you value schedule predictability and the paid window covers your needs. Count the school days or guaranteed hours before comparing it to a closing role. A school cafeteria classification can combine counter work, point of sale and washing. Check the actual posting for paid hours. Ask about extra event work, holiday weeks and substitute coverage. The cleanest comparison puts guaranteed hours, transport and training in the same weekly plan."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupational tasks and pay",
+      "links": [
+        {
+          "label": "O*NET dining room, cafeteria and bar support tasks",
+          "href": "https://www.onetonline.org/link/details/35-9011.00",
+          "note": "Tasks, context and reported titles"
+        },
+        {
+          "label": "O*NET dishwasher tasks",
+          "href": "https://www.onetonline.org/link/details/35-9021.00",
+          "note": "Work activities and roles"
+        },
+        {
+          "label": "Support wages",
+          "href": "https://www.onetonline.org/link/localwages/35-9011.00",
+          "note": "May 2025 national wage percentiles"
+        },
+        {
+          "label": "Dishwasher wages",
+          "href": "https://www.onetonline.org/link/localwages/35-9021.00",
+          "note": "May 2025 national wage percentiles"
+        },
+        {
+          "label": "BLS OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "May 2025 wage definitions and exclusions"
+        },
+        {
+          "label": "BLS food and beverage serving outlook",
+          "href": "https://www.bls.gov/OOH/food-preparation-and-serving/food-and-beverage-serving-and-related-workers.htm",
+          "note": "Bus staff and service context"
+        }
+      ]
+    },
+    {
+      "id": "retail-practice",
+      "title": "Retail food safety and the handoff record",
+      "links": [
+        {
+          "label": "FDA 2026 Food Code",
+          "href": "https://www.fda.gov/food/fda-food-code/food-code-2026",
+          "note": "Current federal model; check local adoption and effective dates"
+        },
+        {
+          "label": "FDA Food Code print version",
+          "href": "https://www.fda.gov/media/194741/download",
+          "note": "Chapter 2 management and Chapter 4 warewashing, drying and protected storage"
+        },
+        {
+          "label": "FDA 2026 changes",
+          "href": "https://www.fda.gov/food/fda-food-code/summary-changes-2026-fda-food-code",
+          "note": "Changes from the earlier edition and supplement"
+        },
+        {
+          "label": "OSHA cleanup and strain guidance",
+          "href": "https://www.osha.gov/etools/young-workers-restaurant-safety/clean-up",
+          "note": "Restaurant work hazards"
+        },
+        {
+          "label": "Alaska DEC dishmachine log",
+          "href": "https://dec.alaska.gov/media/9942/resources-food-log-dishmachine-temperature-sanitize.pdf#page=1",
+          "note": "High-temperature sample record format"
+        },
+        {
+          "label": "Hobart SmartConnect machine monitoring",
+          "href": "https://warewash.hobartcorp.com/smartconnect",
+          "note": "Vendor example of log and temperature history features"
+        }
+      ]
+    },
+    {
+      "id": "employment-rules",
+      "title": "U.S. pay rules and state credential examples",
+      "links": [
+        {
+          "label": "U.S. DOL Fact Sheet 15",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-flsa",
+          "note": "Tip credit, pools and service charges"
+        },
+        {
+          "label": "29 CFR Part 531",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/xhtml/CFR-2025-title29-vol3-part531.html",
+          "note": "Federal tip-pooling regulations"
+        },
+        {
+          "label": "Texas food worker training rule",
+          "href": "https://www.dshs.texas.gov/sites/default/files/foodestablishments/pdf/GuidanceDocs/TFER-2021_TAC-228_August-2021.pdf#page=10",
+          "note": "Who needs food-handler training"
+        },
+        {
+          "label": "California ABC RBS",
+          "href": "https://www.abc.ca.gov/education/rbs/frequently-asked-questions/",
+          "note": "On-premises alcohol service definition and certification"
+        },
+        {
+          "label": "Texas TABC certification FAQ",
+          "href": "https://www.tabc.texas.gov/faqs/tabc-certification-faqs/",
+          "note": "State and employer training distinctions"
+        }
+      ]
+    },
+    {
+      "id": "workplace-samples",
+      "title": "Examples of real assignments",
+      "links": [
+        {
+          "label": "Olive Garden busser posting",
+          "href": "https://jobs.olivegarden.com/search/jobdetails/busser/dd143282-2df4-4a2d-82db-6289a3140663",
+          "note": "Employer and tipped-pay example"
+        },
+        {
+          "label": "Chico Unified School District cafeteria specification",
+          "href": "https://www.chicousd.org/documents/HUMAN%20RESOURCES/Job%20Descriptions/Classified%20Job%20Descriptions/Cafeteria-Assistant-JD.pdf#page=1",
+          "note": "Serving line, point of sale and warewashing duties"
+        },
+        {
+          "label": "National Restaurant Association job descriptions",
+          "href": "https://restaurant.org/education-and-resources/learning-center/workforce-engagement/restaurant-industry-job-descriptions/",
+          "note": "Separate floor and dishroom duties"
+        },
+        {
+          "label": "Public school cafeteria manager guidance",
+          "href": "https://oklahoma.gov/content/dam/ok/en/osde/documents/services/child-nutrition/child-nutrition-documents/school-meal-program-various-documents-forms/Cafeteria%20Managers%20Section.pdf#page=73",
+          "note": "Institutional food safety records"
+        }
+      ]
+    },
+    {
+      "id": "portfolio-material",
+      "title": "Extra paper practice materials",
+      "links": [
+        {
+          "label": "Alaska DEC chemical dishmachine log",
+          "href": "https://dec.alaska.gov/media/9941/resources-food-log-dishmachine-chemical-sanitize.pdf#page=1",
+          "note": "Compare its verification field with the high-temperature form"
+        }
+      ],
+      "requiresPlugin": "thirtyDay"
+    }
+  ]
+}

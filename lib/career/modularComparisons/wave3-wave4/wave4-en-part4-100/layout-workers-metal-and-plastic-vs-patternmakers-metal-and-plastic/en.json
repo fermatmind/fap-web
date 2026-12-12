@@ -1,0 +1,641 @@
+{
+  "pairId": "layout-workers-metal-and-plastic-vs-patternmakers-metal-and-plastic",
+  "locale": "en",
+  "title": "Layout Workers vs. Patternmakers: Mark the Next Part or Build the Tool Behind Many?",
+  "shortTitle": "Layout Workers vs. Patternmakers",
+  "description": "Compare U.S. metal and plastic layout workers and patternmakers by what they make, work settings, entry routes, earnings and a five-minute paper test.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Picture two objects on a workbench. One is a plate that needs its drawing locations marked so another person can take the next assignment. The other is a reusable form that will help produce a series of cast pieces. Which one would you rather hand over at the end of your shift?\n\nA metal or plastic layout worker transfers reference points and dimensions to the stock or workpiece. A metal or plastic patternmaker works on the foundry pattern, core box or template that gives future parts their form. Both need accurate readings and drawings, and some employers combine layout with fitting or tooling. Ask which object and deliverable you will own before interpreting the title.",
+    "roleA": {
+      "badgeTitle": "Hand over a marked, traceable workpiece",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Layout fabricator, layout fitter, layout technician",
+      "keywords": "shop drawing, plate, reference marks"
+    },
+    "roleB": {
+      "badgeTitle": "Hand over reusable tooling and its evidence",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Metal patternmaker, journeyman patternmaker, pattern repair person",
+      "keywords": "foundry pattern, core box, template"
+    },
+    "interviewBoundaryTitle": "Two questions that reveal the real work",
+    "interviewBoundaryQuestions": [
+      "On a layout assignment, which marked workpiece and supporting record would I hand off, and who reviews the reference if the drawing changes?",
+      "Which pattern, core box or template would I work on, and how do you distinguish a repair assignment from a new tooling build?"
+    ],
+    "riasecBoundaryNote": "The Holland labels describe interests. Use the actual job responsibilities, training and working conditions to evaluate fit."
+  },
+  "topology": {
+    "title": "Follow a reference from drawing to handoff",
+    "summary": "The two jobs may start with related drawings, yet one passes forward a workpiece and the other passes forward tooling. The record travels with the object it represents.",
+    "ariaLabel": "Shop drawing to marked workpiece or reusable foundry tooling",
+    "leftZoneTitle": "Layout worker",
+    "leftSteps": [
+      {
+        "title": "Identify the plate or part",
+        "detail": "Tie the work order and print to the marked object. Use the drawing identifier and revision to distinguish an otherwise similar part."
+      },
+      {
+        "title": "Own the reference record",
+        "detail": "Identify the origin or centerline associated with that object. A revision register gives the next worker a way to trace the current record."
+      },
+      {
+        "title": "Hand off the marked workpiece",
+        "detail": "Relate the mark and note to the specific workpiece. Route visible conflicts to the authorized owner so the next person can tell which part of the information is usable."
+      }
+    ],
+    "centerZoneTitle": "Same part family, different decisions",
+    "upperBridge": {
+      "title": "Confirm what the drawing describes",
+      "line1": "One reference locates features on a part.",
+      "line2": "A related tooling drawing can describe a different object."
+    },
+    "lowerBridge": {
+      "title": "Keep decisions attached to their objects",
+      "line1": "A current note supports a handoff.",
+      "line2": "A distinct authority owns the design or release decision."
+    },
+    "rightZoneTitle": "Patternmaker",
+    "rightSteps": [
+      {
+        "title": "Identify the pattern family",
+        "detail": "Use the tooling order or register to establish the pattern, core box or template covered by the assignment."
+      },
+      {
+        "title": "Own the condition and dimension evidence",
+        "detail": "Describe which tooling characteristics match the approved reference and which discrepancies still await review."
+      },
+      {
+        "title": "Hand off the tooling record",
+        "detail": "Associate the review with the correct pattern family and revision. A worker who receives the tool can see what has been inspected, what was repaired and what remains open."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the assignment behind each job title",
+    "summary": "Start with the four rows that define the work. Expand to see the entry route, who can approve changes and the pay terms to compare.",
+    "roleAColumn": "Layout workers",
+    "roleBColumn": "Patternmakers",
+    "expandButtonLabel": "Show 3 more rows for entry, approval and pay",
+    "collapseButtonLabel": "Hide entry, approval and pay",
+    "hybridRoleNote": {
+      "prefix": "A Texas structural steel fitter opening combines layout and drawing interpretation with fabrication. ",
+      "linkLabel": "Read the Red Dot Buildings role",
+      "href": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4340793/50d9b66f-0e38-4712-a2c0-934e5541ec5c",
+      "suffix": " to see how one employer combines them; other openings may separate the work."
+    },
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "What you deliver",
+        "roleA": "A metal or plastic workpiece bearing locations traceable to a drawing, plus enough context for the receiving worker to identify the same part. Layout can span plates, frames and other stock. A completed marking assignment transfers the references for that specific piece, with drawing conflicts still visible in the handoff.",
+        "roleB": "A reusable foundry pattern, core box or template together with evidence of its condition or dimensional conformity. A foundry pattern defines surfaces for the mold. A core box makes the separate core used for internal openings in a casting. A current tool record can remain useful across many work orders.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools, materials and documents",
+        "roleA": "Blueprints, shop drawings, a scribe for identifying reference locations, height gauges and shop measuring instruments. The geometry may involve plate, tube or an existing part. The drawing revision and part tag help a receiver tell whether a mark belongs to the current workpiece rather than a similar one on the same rack.",
+        "roleB": "Pattern drawings, tooling orders and tools such as a caliper or micrometer for checking dimensions. Metal and plastic tooling shops may make patterns, core boxes and related fixtures. A condition record helps connect a tool on the shelf to the version the foundry plans to use.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Where openings come from",
+        "roleA": "Look at structural fabricators, industrial metalworking teams and shipbuilders. A specialized layout posting can give you ownership of the marks and records. A fitter job can also put that duty beside fabrication and fitting. Candidate work depends on the crew, the product and whether the opening serves a shop or a project site.",
+        "roleB": "Look at foundries with an in-house pattern shop, outside tooling suppliers and prototype shops. A Wisconsin tooling firm lists patterns and core boxes, and an Ohio foundry advertised a technician role. An incoming order can be a new design, a revision or repair of existing tooling. A shop’s capability list shows the work it accepts, while a posting shows the specific job.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Work conditions that may rule it out",
+        "roleA": "Check the object and shift before judging physical fit. The Texas fitter example works around beams and plates in a production team. In a shop, repeated standing, handling stock, wearing protective equipment and close coordination may matter more to you than the drawing work. Ask whether the opening is tied to a fixed shift or to a project schedule before committing.",
+        "roleB": "The temptation is to picture quiet model making. A foundry-linked shop can involve protective equipment, standing and exact checks around larger tools and deadlines. The Ohio opening advertised an early first shift and overtime as needed. You may prefer making something reusable yet dislike spending much of a week repairing and verifying tools for jobs you rarely see completed.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and evidence of readiness",
+        "roleA": "The BLS typical baseline is high school or equivalent, no related work experience and moderate-term on-the-job training. A fitter opening can still ask for prior fabrication experience alongside drawing reading and measurement. Ask what a new layout worker hands off independently.",
+        "roleB": "The BLS typical baseline for patternmakers is also high school or equivalent, no related work experience and moderate-term on-the-job training. O*NET classifies the trade in its medium preparation group. Lawton prefers a diploma and related experience for its opening. A trainee portfolio can show a tooling document, a discrepancy and a review request.",
+        "defaultVisible": false
+      },
+      {
+        "id": "approval",
+        "dimension": "Who owns the next decision",
+        "roleA": "The layout worker can report a difference, correct the routing note within assigned duties and distinguish drawing status from the state of the part. The owner of the approved drawing decides which geometry governs. A signed routing note and a design change serve different purposes, even when both appear in the same project folder.",
+        "roleB": "The patternmaker can identify the tooling, document condition or report a mismatch. A tooling or quality reviewer owns disposition within the employer’s assignment. Approval of a log update confirms what is recorded. Release for use or any departure from an approved requirement needs the designated decision and supporting evidence.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay",
+        "dimension": "What compensation can include",
+        "roleA": "Compare the stated hourly rate, paid time and any written shift differential for the job on offer. A second-shift listing establishes the schedule and says nothing by itself about the premium. The national median describes the occupation; a combined fitter opening may use a job classification with its own expectations.",
+        "roleB": "The Ohio pattern shop listed an experience-based hourly range. Check the base within a range, credited experience and any written criteria for taking on new tooling versus repair. Separately price early starts, overtime and any expenses you would absorb. A posted sample provides context, while a signed offer establishes the terms for you.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Resolve a drawing and tooling discrepancy without expanding the approval",
+    "summary": "In this simulated pump-cover order, the marked plate has the current shop drawing reference while the tooling register still points to an earlier pattern review. Both records can travel together without deciding which object is acceptable.",
+    "triggerLabel": "What brings the two jobs together: ",
+    "triggerBody": "A buyer asks which part of the order is ready for the next decision. The layout lead can account for the marked plate, and the pattern shop can account for the tooling record. The two pieces of evidence concern different objects.",
+    "triggerCaveat": "Treat the example as a document-status exercise. The drawing owner and tooling reviewer have distinct responsibilities.",
+    "rows": [
+      {
+        "stage": "Workpiece packet",
+        "roleLabel": "Layout worker",
+        "tone": "roleA",
+        "verifiedFacts": "Current shop drawing and plate ID appear together in the marked workpiece record.",
+        "openGaps": "Whether the tooling record received the same change is open.",
+        "actionAndApproval": "The layout lead reviews the routing note. An assigned shop coordinator records the approved note and sends the drawing question to its owner."
+      },
+      {
+        "stage": "Tooling packet",
+        "roleLabel": "Patternmaker",
+        "tone": "roleB",
+        "verifiedFacts": "The pattern family matches the order. Its last documented review belongs to the earlier record.",
+        "openGaps": "A new tooling disposition has not been recorded.",
+        "actionAndApproval": "The tooling reviewer approves the status note for the right family and revision. An assigned tooling clerk records the reviewed status."
+      },
+      {
+        "stage": "Separate decisions",
+        "roleLabel": "Drawing and quality owners",
+        "tone": "roleB",
+        "verifiedFacts": "Both packets now identify their objects and evidence.",
+        "openGaps": "The status notes leave final acceptance and any tooling release open until the designated decisions are recorded.",
+        "actionAndApproval": "The approved design source and any separate tooling decision go back to the receiving leads with their effective revisions and named owners."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What a closed paperwork handoff shows",
+    "recoveryAcceptanceCriteria": "Find the marked plate and the pattern family by separate identifiers, match each to its stated revision and retain its approval record. The assigned coordinator can show who recorded the disposition and which receiver got it. A report may be complete while either physical disposition is pending.",
+    "defenseLayerNote": "A drawing’s approval, a logged measurement and a tool’s release answer distinct questions. A readable record ties each to the owner who actually made that decision."
+  },
+  "payAndCerts": {
+    "title": "Compare the distributions and the job attached to an offer",
+    "summary": "National wage percentiles help set context. The shift, hours, grade and expenses of the actual job determine which offer has more value for you.",
+    "salaryHeading": "May 2025 national employee wages",
+    "salaryBody": "The published distributions overlap. At the 10th percentile patternmakers are higher, while layout workers are higher at each of the four other matched points. The patternmaker 75th percentile of $33.63 per hour also exceeds the layout median of $30.71. For May 2025 U.S. OEWS, the hourly 10th, 25th, 50th, 75th and 90th percentiles are $19.22, $24.48, $30.71, $38.21 and $45.12 for layout workers and $20.42, $23.59, $27.89, $33.63 and $39.71 for patternmakers. In the same order, the annual estimates are $39,980, $50,910, $63,870, $79,470 and $93,860 for layout, and $42,460, $49,070, $58,000, $69,960 and $82,590 for patternmaking. These are separate detailed occupation series in the same national employee survey. Layout’s descriptive median difference is $2.82 hourly and $5,870 annually. OEWS reports straight-time gross pay and excludes self-employed workers, shift differentials, overtime and employer benefit costs.\n\nCompare base pay and whether assigned work is rated as marking, structural fitting, pattern repair or a wider build assignment. The Texas fitter posting lists experience-based compensation without giving a rate. The first-shift Ohio pattern shop posted $25–$30 per hour based on experience. A named schedule alone does not establish a paid premium. A registered apprentice instead relies on the sponsor’s wage steps and paid work terms. Check how the employer credits prior experience and when it assigns a higher grade.\n\nPut hypothetical offers in a single commuting market on one calendar. At $31 an hour for 1,680 straight-time hours, layout pays $52,080. Subtract $1,600 of unreimbursed travel for $50,480. Patternmaking at $28 for 1,860 straight-time hours pays $52,080. Subtract $850 for travel to get $51,230, or $750 more on those assumptions. Compare first paid dates, guaranteed hours, tuition or tool costs you personally bear and any contractual premiums separately. For a five-year choice, sum five annual rows with the actual paid hours and written pay steps in each year, plus the timing of any training cost. A promised review is an event to calendar, while the raise itself is uncertain until its terms are known.",
+    "certs": [
+      {
+        "name": "Registered apprenticeship is a paid training route",
+        "officialScope": "The U.S. Department of Labor identifies paid work, mentorship, classroom instruction, progressive wages and a recognized completion credential. O*NET lists Lay-Out Worker I and metal or plastics patternmaker titles among examples approved for use in a registered program.",
+        "workplaceBoundary": "A listed title establishes an occupational route. Individual entry, openings, wage steps and recognition by the next employer depend on the sponsor and position.",
+        "verificationTips": "Find a named sponsor and check whether the program leads to workpiece layout, tooling or another trade and when its next intake actually occurs.",
+        "officialLinks": [
+          {
+            "label": "U.S. DOL · Registered Apprenticeship program",
+            "href": "https://www.apprenticeship.gov/employers/registered-apprenticeship-program"
+          },
+          {
+            "label": "O*NET · Layout workers, metal and plastic",
+            "href": "https://www.onetonline.org/link/summary/51-4192.00"
+          },
+          {
+            "label": "O*NET · Patternmakers, metal and plastic",
+            "href": "https://www.onetonline.org/link/summary/51-4062.00"
+          }
+        ]
+      },
+      {
+        "name": "Experience and skill tests belong to the employer",
+        "officialScope": "Red Dot’s mixed fitter role calls for relevant experience, with five years preferred. Lawton’s pattern technician role prefers a diploma and two to five years in one of several related fields.",
+        "workplaceBoundary": "A fitter qualification is separate from a pattern shop’s preferences. An employer evaluation of drawing literacy or supervised shop experience shows readiness for that work assignment.",
+        "verificationTips": "Read the required and preferred lists separately. Identify who assesses you, which work is supervised initially and what document demonstrates that you have met the next pay level.",
+        "officialLinks": [
+          {
+            "label": "Red Dot Buildings · Athens fitter and fabricator job",
+            "href": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4340793/50d9b66f-0e38-4712-a2c0-934e5541ec5c"
+          },
+          {
+            "label": "Lawton Standard · Minster pattern shop technician job",
+            "href": "https://lawtonstandard.applytojob.com/apply/jobs/details/wTdGN6h8Zs"
+          }
+        ]
+      },
+      {
+        "name": "Project approval is separate from a shop title",
+        "officialScope": "In its structural steel context, AISC separates shop drawing identification from review and approval by designated project representatives. The NASA guide provides another example of controlled revisions through Design Engineering.",
+        "workplaceBoundary": "A layout record or pattern shop inspection can be prepared by the worker. The individual who controls a design revision, approves a disposition or releases tooling depends on the documented assignment.",
+        "verificationTips": "Identify whether an opening includes recording, checking, or actual sign-off and ask for a public or redacted example of the relevant responsibility.",
+        "officialLinks": [
+          {
+            "label": "AISC · Shop drawing revisions and designated approval",
+            "href": "https://www.aisc.org/globalassets/aisc/publications/standards/a303-22w.pdf#page=40"
+          },
+          {
+            "label": "NASA · Drawing revision records",
+            "href": "https://www.nasa.gov/wp-content/uploads/2026/06/eng-i-des1-rev-14-design-engineering-project-desk-guide.pdf?emrc=6abfcbbd3172f#page=14"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Questions for an offer conversation",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Hours",
+        "question": "Which weeks are paid during training, normal production and scheduled downtime?"
+      },
+      {
+        "label": "Grade",
+        "question": "When does responsibility for a workpiece or reusable tool change the job grade, and what written evidence is required?"
+      },
+      {
+        "label": "Scope",
+        "question": "On a drawing conflict, whose decision will your record carry to the next shift?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks on paper",
+    "title": "Build a small portfolio around one work output",
+    "summary": "Use public format examples as context. Generate the stated simulated inputs yourself and keep company records and physical shop work out of the exercise.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "tone": "roleA",
+        "title": "Workpiece layout",
+        "badge": "Layout track",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the NASA guide’s drawing revision block as a model. Create two paper sheets, each with an ID, revision, date and owner. Hand over a one-page index whose entries independently match both sheets."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Invent four workpiece tags for two related drawing IDs and make one tag inconsistent. Produce a marked-up comparison table linking each tag to its intended drawing and write a routing question for the unresolved tag."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create two simulated pre-shift notes, one with a drawing conflict and one with a missing part ID. Turn them into a single routing memo naming the evidence, receiver and open decision for each. Check that neither item is called accepted."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Invent two tagged workpieces and a change notice with old and new drawing revisions. Give one tag documented authorization and leave the other pending. Produce a routing packet naming the usable reference, the held record and each receiving role. Check that both entries trace to the notice and that the pending item has a named reviewer."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "tone": "roleB",
+        "title": "Foundry tooling",
+        "badge": "Pattern shop track",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use O*NET’s patternmaker tasks and B&H’s tooling list as references. Invent a pattern, core box and template for a portfolio glossary. Give each a distinct purpose, family name and responsible shop."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Sketch a paper index of four tooling evidence cards. Assign a family, status and a review date to every card, with one assigned to another family. Produce a three-card dossier for the intended family and a labeled exclusion."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Invent an earlier and later condition report for one tooling ID, with one ambiguous reference. Produce a one-page revision comparison and a reviewer question that explains what evidence would resolve the ambiguity."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Invent one outside toolmaker and one in-house shop, with different mixes of new builds and repairs. Write an interview brief. For each shop, name a duty, a work condition and a paper sample a trainee could present. Check that each sample demonstrates the named duty and names its reviewer."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check the skill and the life around it separately",
+    "summary": "Mark questions you want to test. Being interested in a trade can coexist with limits on the hours, physical conditions or pace of its work.",
+    "skillsHeading": "Skills to verify",
+    "skillsOptions": [
+      {
+        "id": "find-reference",
+        "track": "roleA",
+        "label": "Find a drawing reference",
+        "summary": "You can show another person exactly which sheet a workpiece record cites.",
+        "interviewQuestions": [
+          "Will I read both plan and detail views during my first assignments?"
+        ]
+      },
+      {
+        "id": "clear-note",
+        "track": "roleA",
+        "label": "Name the unresolved handoff",
+        "summary": "You can state a conflicting part reference with enough detail to route it.",
+        "interviewQuestions": [
+          "Who gets my note when the drawing and stock tag disagree?"
+        ]
+      },
+      {
+        "id": "verify-family",
+        "track": "roleB",
+        "label": "Track a tooling family",
+        "summary": "You can distinguish the main tool from associated tooling and related records.",
+        "interviewQuestions": [
+          "What evidence of tooling identity should I be prepared to discuss?"
+        ]
+      },
+      {
+        "id": "condition",
+        "track": "roleB",
+        "label": "Report a condition clearly",
+        "summary": "You can write what changed in a tool’s documented condition and separate that from whether it may be used.",
+        "interviewQuestions": [
+          "What does a useful tooling check record in this shop include?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "shift",
+        "track": "roleA",
+        "label": "Fit your week around the shift",
+        "summary": "Early or late hours can change transportation and recovery needs.",
+        "interviewQuestions": [
+          "Which hours stay fixed, and what notice is given for changed shifts?"
+        ]
+      },
+      {
+        "id": "physical",
+        "track": "roleA",
+        "label": "Check the stock-handling load",
+        "summary": "Ask how walking, standing and movement of parts are divided over a full shift.",
+        "interviewQuestions": [
+          "What handling support is part of this assignment?"
+        ]
+      },
+      {
+        "id": "pace",
+        "track": "roleB",
+        "label": "Balance jobs of different lengths",
+        "summary": "A tool repair and a new build can create very different patterns of attention and deadlines.",
+        "interviewQuestions": [
+          "What share of this stated assignment would be repair rather than new tooling?"
+        ]
+      },
+      {
+        "id": "workspace",
+        "track": "roleB",
+        "label": "Try to picture the actual shop",
+        "summary": "A specialty shop and a foundry tooling department can feel different across a working day.",
+        "interviewQuestions": [
+          "Which areas would I work in, and what are their noise and equipment conditions?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which output belongs to me?",
+      "What does an experienced coworker review before the work is handed over?"
+    ],
+    "crossTrackNote": "Write down your preference for a work output and your ability to live with the working conditions as separate decisions.",
+    "offlinePrintHint": "On paper, circle one skill to practice and one working condition to confirm directly with an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Sort a workpiece register or a tooling review log",
+    "summary": "Choose one track and spend five minutes writing a short handoff on paper. Use the simulated records below. The public references illustrate document formats.",
+    "publicLinksHeading": "Optional public formats: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "NASA · Drawing revision records",
+        "href": "https://www.nasa.gov/wp-content/uploads/2026/06/eng-i-des1-rev-14-design-engineering-project-desk-guide.pdf?emrc=6abfcbbd3172f#page=14",
+        "note": "The guide distinguishes a drawing version from approval to change it."
+      },
+      {
+        "label": "Autodesk Vault 2026 · Change orders and lifecycle states",
+        "href": "https://help.autodesk.com/cloudhelp/2026/ENU/Vault-General/files/GUID-F3DECAE8-D0BA-405F-821D-8F749FEF1D71.htm",
+        "note": "The help page distinguishes document association from an approved change."
+      }
+    ],
+    "factSummaryHeading": "Simulated records at 11:10 Wednesday, local time: ",
+    "factSummary": "Track A. Workpiece register WP7 rev 5 lists five records. H11, H13 and H15 have both rev 5 and a matching plate tag. H12 has the correct tag with rev 4. H14 has rev 5 with a mismatched tag. Count qualifying records across all five. Layout lead Rosa approves only the routing note. Assigned shop clerk Ari records it after approval. The workpiece acceptance decision is unknown.\n\nTrack B. Tooling log TL2 rev 3 lists four entries for pattern family BR-6. P21 and P24 carry that family and a dated reviewer response. P22 has that family but no response date. P23 has a dated response for BR-5. Count qualifying entries across all four. Tooling reviewer Lee approves only the log status note. Assigned document clerk Pat records it after approval. Tooling release is still undecided.",
+    "taskA": {
+      "title": "Track A · Route a workpiece note",
+      "instruction": "Give the register revision, snapshot and qualifying count with exclusions. Name both document roles. Leave workpiece acceptance open."
+    },
+    "taskB": {
+      "title": "Track B · Route a tooling note",
+      "instruction": "Give the log revision, snapshot and qualifying count with exclusions. Name both document roles. Leave tooling release open."
+    },
+    "rubricTitle": "Score your handoff",
+    "rubricHeading": "Score the response for your track",
+    "rubricPassRule": "Pass both shared checks and both checks for the track you chose.",
+    "rubricItems": [
+      "Both: Identify the snapshot, record, revision, qualifying count, unit and full denominator.",
+      "Both: Name the approver and separate recorder, and preserve the unknown.",
+      "Track A: Account for qualifying items and both exclusions by tag and version.",
+      "Track A: Ask only for the routing note approval.",
+      "Track B: Account for qualifying entries and both exclusions by date or family.",
+      "Track B: Ask only for the log status note approval."
+    ],
+    "collapseAnswersInitially": true,
+    "sampleAnswerALabel": "Read the workpiece handoff: ",
+    "sampleAnswerA": "At 11:10 Wednesday local time, WP7 rev 5 has three of five listed records with both a current revision and matching plate tag: H11, H13 and H15. H12 matches the tag but is rev 4, and H14 is rev 5 with the wrong tag. I would request layout lead Rosa’s approval of the routing note only. Assigned shop clerk Ari would record it after approval. Workpiece acceptance is still unknown.",
+    "sampleAnswerBLabel": "Read the tooling handoff: ",
+    "sampleAnswerB": "At 11:10 Wednesday local time, TL2 rev 3 has two of four listed entries with both the right pattern family and a dated reviewer response: P21 and P24. P22 has BR-6 but no date, and P23 has a dated response for BR-5. I would request tooling reviewer Lee’s approval of the log status note only. Assigned document clerk Pat would record it after approval. Tooling release remains undecided."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Use the tool that fits the question you still have.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Explore the kind of work you enjoy",
+        "description": "Reflect on hands-on, precise or creative activities before choosing which trade to investigate.",
+        "purposeHint": "Use if the two assignments sound equally appealing.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Conditions",
+        "meta": "94 questions",
+        "tone": "neutral",
+        "title": "Review your preferred way to work",
+        "description": "Map which schedule, collaboration and physical conditions you want to learn more about.",
+        "purposeHint": "Use when the work appeals but the shop conditions are uncertain.",
+        "ctaLabel": "Open the career and work style test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Explore",
+        "meta": "Two careers",
+        "tone": "neutral",
+        "title": "Compare one more occupation",
+        "description": "Try a machinist, inspector or model maker next to either job.",
+        "purposeHint": "Use when a third path may solve a different part of your decision.",
+        "ctaLabel": "Open the career comparison tool",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Capture",
+        "meta": "Interview notes",
+        "tone": "neutral",
+        "title": "Save the question for an interview",
+        "description": "Use a note for the exact deliverable, working condition and pay detail you need to verify.",
+        "purposeHint": "Use when you know which employer or sponsor you want to ask.",
+        "ctaLabel": "Open the career interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the full occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Layout workers",
+        "href": "/en/career/jobs/layout-workers-metal-and-plastic"
+      },
+      {
+        "label": "Patternmakers",
+        "href": "/en/career/jobs/patternmakers-metal-and-plastic"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "Are layout fitter and pattern shop technician the same job?",
+      "answer": "The word layout can appear in either job, while a fitter posting may include fabrication as well. Ask whether the team wants a marked workpiece or a reusable tool. A pattern shop technician can build, maintain or check tooling for casting. A layout specialist makes the drawing reference usable for the receiving worker on a specific object. Read the assignment details when the title combines duties."
+    },
+    {
+      "id": "pay",
+      "question": "What can make the lower hourly offer a better choice?",
+      "answer": "Compare guaranteed straight-time hours, separately paid shift premiums and expense reimbursement. Find out whether independent work on more complex parts or signed tooling checks affect your grade, and what evidence earns a review. Avoid choosing a job on its title if the duties are limited to moving material or maintaining a register with no access to the core craft. An extra $1.75 for 12 eligible hours a week over 40 weeks adds $840 before tax. For offers in the same market and grade, confirm which hours qualify, then compare travel, paid time, training costs and benefit terms on the same calendar."
+    },
+    {
+      "id": "entry",
+      "question": "Can a newcomer move from layout into a pattern shop?",
+      "answer": "Drawing literacy, dimensional vocabulary and clear handoffs can transfer. A tooling job also asks you to recognize patterns, core boxes or templates as separate objects and to communicate which checks matter for their intended use. Look for an entry opening that allows supervised development and states which prior work counts. A fitter posting may expect qualifications that a pattern shop weighs differently."
+    },
+    {
+      "id": "releases",
+      "question": "Does a current drawing let either worker approve a change?",
+      "answer": "A current drawing establishes which reference is in effect for the assigned work. The person authorized to approve a change depends on the shop or project. Keep the identity of the reviewer and the approved decision visible to the receiver. A person can prepare an accurate report and hand it over even when the design question remains open."
+    },
+    {
+      "id": "environment",
+      "question": "Is patternmaking mostly desk work?",
+      "answer": "There is desk work in reading drawings and tracking tool records. The actual opening can also involve handling tooling, standing and working around production shops. A digital design role and a pattern repair job can have different physical and schedule demands. Ask which part of the week occurs in the tooling shop and what tangible output the company expects."
+    },
+    {
+      "id": "automation",
+      "question": "What can drawing-control software do in 2026?",
+      "answer": "Configured change-order software can associate a drawing or item with a request and preserve its state history. Autodesk Vault documents that attaching an item does not by itself change the item’s state, and closing the change order requires approval. A person with the assigned responsibility still determines whether the drawing revision, physical evidence or authorization supports the decision."
+    },
+    {
+      "id": "scope",
+      "question": "Where should you look if you like tooling more than production stock?",
+      "answer": "Start with foundries with a named pattern department, specialty pattern shops or employers advertising core boxes and prototype tooling. Check whether the opening includes building or repairing a tool and collecting evidence of its condition. If you prefer marked pieces and the pace of a fabrication order, read layout and fitter jobs for their actual responsibility mix."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "U.S. work and employer examples",
+      "links": [
+        {
+          "label": "O*NET · Layout workers, metal and plastic",
+          "href": "https://www.onetonline.org/link/summary/51-4192.00"
+        },
+        {
+          "label": "O*NET · Patternmakers, metal and plastic",
+          "href": "https://www.onetonline.org/link/summary/51-4062.00"
+        },
+        {
+          "label": "BLS · Layout worker education and occupation profile",
+          "href": "https://www.bls.gov/ooh/about/data-for-occupations-not-covered-in-detail.htm"
+        },
+        {
+          "label": "BLS · Metal and plastic machine workers occupation family",
+          "href": "https://www.bls.gov/ooh/production/metal-and-plastic-machine-workers.htm"
+        },
+        {
+          "label": "Red Dot Buildings · Athens fitter and fabricator job",
+          "href": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4340793/50d9b66f-0e38-4712-a2c0-934e5541ec5c"
+        },
+        {
+          "label": "Lawton Standard · Minster pattern shop technician job",
+          "href": "https://lawtonstandard.applytojob.com/apply/jobs/details/wTdGN6h8Zs"
+        },
+        {
+          "label": "B&H Pattern · Appleton products and shop",
+          "href": "https://bh-pattern.com/"
+        },
+        {
+          "label": "Temperform · Novi in-house pattern shop",
+          "href": "https://www.temperform.com/wp-content/uploads/2024/10/Temperform-Capabilities-Brochure-10.24.pdf#page=3"
+        },
+        {
+          "label": "Steel Founders’ Society of America · Role of casting cores",
+          "href": "https://www.sfsa.org/sc3/downloads/SEAoT%202004%20Steel%20Castings.pdf#page=14"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "May 2025 national employee wage estimates",
+      "links": [
+        {
+          "label": "O*NET · Layout worker national wage distribution",
+          "href": "https://www.onetonline.org/link/localwages/51-4192.00"
+        },
+        {
+          "label": "O*NET · Patternmaker national wage distribution",
+          "href": "https://www.onetonline.org/link/localwages/51-4062.00"
+        },
+        {
+          "label": "BLS · May 2025 OEWS coverage and wages",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS · May 2025 national wage release table",
+          "href": "https://www.bls.gov/news.release/ocwage.t01.htm"
+        }
+      ]
+    },
+    {
+      "id": "entry",
+      "title": "Registration and shop responsibilities",
+      "links": [
+        {
+          "label": "U.S. DOL · Registered Apprenticeship program",
+          "href": "https://www.apprenticeship.gov/employers/registered-apprenticeship-program"
+        },
+        {
+          "label": "BLS · Table 1.2 entry and training rows for 51-4192 and 51-4062",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        },
+        {
+          "label": "AISC · Shop drawing revisions and designated approval",
+          "href": "https://www.aisc.org/globalassets/aisc/publications/standards/a303-22w.pdf#page=40"
+        },
+        {
+          "label": "NASA · Drawing revision records",
+          "href": "https://www.nasa.gov/wp-content/uploads/2026/06/eng-i-des1-rev-14-design-engineering-project-desk-guide.pdf?emrc=6abfcbbd3172f#page=14"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Revision and decision records",
+      "links": [
+        {
+          "label": "Autodesk Vault 2026 · Change orders and lifecycle states",
+          "href": "https://help.autodesk.com/cloudhelp/2026/ENU/Vault-General/files/GUID-F3DECAE8-D0BA-405F-821D-8F749FEF1D71.htm"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,561 @@
+{
+  "pairId": "electric-motor-power-tool-and-related-repairers-vs-timing-device-assemblers-and-adjusters",
+  "locale": "en",
+  "title": "Motor and Power Tool Repairers vs. Timing Device Assemblers and Adjusters: Motor Diagnosis or Precision Timepiece Work?",
+  "shortTitle": "Motor and Power Tool Repairers vs. Timing Device Assemblers and Adjusters",
+  "description": "Compare motor and tool service with precision timepiece assembly, adjustment and troubleshooting. See U.S. wages, entry routes, shop conditions and two five-minute paper tasks.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A shop sends back a motor that stopped midway through a shift. In the paper exercise below, that repair ticket sits beside a simulated timepiece production record whose document revisions do not match. The repairer finds the condition of one incoming unit and makes the evidence usable for estimating and review. Timing device assemblers and adjusters work with timepiece mechanisms. The U.S. occupation includes assembly and adjustment as well as troubleshooting, replacement of specified parts and taking a timepiece apart for repair.\n\nThe repair side can mean a power tool repair technician on a brand service bench or an electric motor mechanic at a rotating equipment service center. Shinola’s Detroit posting describes new-watch assembly: putting together watch heads across models with mechanical and quartz movements under documented procedures. A posting that says “watch technician” may describe a new-unit station, work on a malfunctioning timepiece, or a customer service bench. Read what comes in, what you hand over, and who can accept the unit before you compare the titles.",
+    "roleA": {
+      "badgeTitle": "Inspect the incoming unit",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Electric motor mechanic, electric motor winder, power tool repair technician",
+      "keywords": "Nameplate, serial, work order, service history"
+    },
+    "roleB": {
+      "badgeTitle": "Build to the approved revision",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Watch assembly operator, watch technician, timing device assembler",
+      "keywords": "Watch movement, loupe, traveler, revision"
+    },
+    "interviewBoundaryTitle": "Two questions for the bench lead",
+    "interviewBoundaryQuestions": [
+      "When an incoming power tool has a matching serial but a disputed repair scope, what does the junior technician document before the estimate goes out?",
+      "When a watch movement traveler and a drawing disagree on revision, who can change the traveler and who can clear the affected unit?"
+    ],
+    "riasecBoundaryNote": "The Holland profiles summarize interest patterns. The same three letters can go with very different preferences about noise, tiny part handling, pace and uncertainty. They do not establish competency, training credit or approval authority."
+  },
+  "topology": {
+    "title": "Where the evidence goes next",
+    "summary": "A service ticket follows an individual item from the customer into the shop. The simulated production traveler below illustrates how a shop can hand a unit record to its next station. The shop’s actual forms and sign-off assignments may differ.",
+    "ariaLabel": "Three connected stages for a motor repair ticket and three for a watch movement traveler",
+    "leftZoneTitle": "Used motor or power tool",
+    "leftSteps": [
+      {
+        "title": "Intake and identity",
+        "detail": "Capture the nameplate or model and serial against the reported symptom. A missing label or conflicting work order goes to the person who can resolve scope before the unit enters the active queue."
+      },
+      {
+        "title": "Condition evidence",
+        "detail": "An assigned technician records observed condition and relevant authorized readings. On an industrial motor bench a multimeter may produce evidence. Keep the reading linked to the actual unit and the rest of the service record."
+      },
+      {
+        "title": "Estimate and return",
+        "detail": "The work order carries the proposed disposition, scope approvals and evidence of review. The technician’s finding supports the decision. The person authorized by the shop controls the physical return."
+      }
+    ],
+    "centerZoneTitle": "Evidence that follows a unit",
+    "upperBridge": {
+      "title": "Identify the thing",
+      "line1": "Repair uses model, serial and received condition.",
+      "line2": "Assembly uses lot or unit, traveler and current revision."
+    },
+    "lowerBridge": {
+      "title": "Separate decisions",
+      "line1": "A recorded finding answers what was observed.",
+      "line2": "A disposition says what the organization has approved."
+    },
+    "rightZoneTitle": "Illustrative timepiece station",
+    "rightSteps": [
+      {
+        "title": "Receive the traveler",
+        "detail": "The active traveler identifies the unit or lot, assigned checks and the approved configuration. Resolve a mismatch with controlled documents through the production authority."
+      },
+      {
+        "title": "Build and document",
+        "detail": "At the station, fine parts and a loupe belong to a small, controlled workspace. A timing result gets linked to the unit and referenced specification, with incomplete records held for review."
+      },
+      {
+        "title": "Hand off the unit",
+        "detail": "A completed station record moves to the next accountable person in the factory’s process. A signed station entry can be part of acceptance evidence. The designated quality or release role makes the final call when the process reserves it."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the bench, the handoff and the entry route",
+    "summary": "Start with the deliverable and the actual working conditions. The remaining rows show how each bench assigns sign-off, where jobs occur and what employers may ask from a new entrant.",
+    "roleAColumn": "Motor and Power Tool Repairers",
+    "roleBColumn": "Timing Device Assemblers and Adjusters",
+    "expandButtonLabel": "Show 3 more rows",
+    "collapseButtonLabel": "Hide 3 rows",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "What leaves the bench",
+        "roleA": "A unit-specific work order explains the condition received, the observations attributable to that serial, any scope authorization and the resulting disposition. If a motor comes back with the same complaint, the record lets the next technician see which evidence belonged to the previous visit.",
+        "roleB": "A new-watch assembly job can deliver an assembled watch head built under documented procedures. In the paper example, a traveler keeps the unit and its check status together. The bench records a hold while the document identifier is being checked.",
+        "defaultVisible": true
+      },
+      {
+        "id": "task",
+        "dimension": "Work that makes the difference",
+        "roleA": "The fault history can differ between two units of the same model. Working from incomplete symptoms, separating the faulty unit from other equipment and explaining what an evaluation can establish occupy a distinct part of service work. Manufacturer program rules can add another decision about coverage or scope.",
+        "roleB": "A watch production station uses a work instruction and repeated checks to keep new units consistent. In the broader occupation, workers may also troubleshoot a malfunctioning timepiece, replace identified parts or take it apart for repair. The employer defines which of those assignments you handle and who can approve a deviation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and records",
+        "roleA": "A nameplate, serial number, work order and parts notes place evidence in context. O*NET and EASA profiles identify electrical test equipment including multimeters, along with specialized equipment for rotating machinery. Compare employers by what part of the job they train and authorize you to do.",
+        "roleB": "A loupe and watchmakers’ tools help handle and observe tiny parts. Electronic timing instruments can produce a rate result. In the paper case, a traveler and revision label show where the result and the approved criterion should be recorded. A measurement cannot resolve a missing revision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Physical demands and friction",
+        "roleA": "Industrial service center examples include handling heavy equipment and working around noise. Field assignments can add customer sites and travel. A small power tool bench is a different environment and can still involve repeated handling and upset customers when a turnaround or coverage decision changes. Ask how time and lifting are shared.",
+        "roleB": "The Detroit assembly sample describes clean-room work. A station can involve sustained close focus and repeated fine movements while keeping parts organized. Check who sets the pace, whether stations rotate, how breaks are organized and where you can pause a doubtful unit without creating a queue of items you need to recheck.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Who owns the decision",
+        "roleA": "The mechanic or technician records findings. Customer scope approval, eligibility under a warranty and physical return can have separate owners. A service center’s ANSI/EASA AR100-based accreditation is about the organization’s rotating-apparatus practices. It does not give an individual blanket sign-off on unfamiliar equipment.",
+        "roleB": "The assembler documents work against the assigned criteria. A supervisor or quality role may own deviation review and release according to the plant process. In the paper case, when a row points to the wrong revision, the assigned assembler reports the conflict and leaves the decision open for quality review.",
+        "defaultVisible": false
+      },
+      {
+        "id": "employers",
+        "dimension": "Employer and workload",
+        "roleA": "Search independent rotating-equipment service centers, industrial shops and manufacturer service networks separately. A repair queue is driven by units customers submit or facilities need back. A service center with a field crew and a tool return desk can offer different exposure to estimates, travel and larger equipment.",
+        "roleB": "Search timepiece brands and precision assembly shops for the exact product and responsibilities. A new production batch, product revision or held lot can change what the next station needs. Ask whether the role includes only one operation or rotation through inspection and other stages.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Training and transfer",
+        "roleA": "O*NET places the occupation in Job Zone Three. EASA’s motor mechanic profile lists high school and a hands-on apprenticeship as preferred preparation. An employer may hire for intake or supervised work first. Ask which evidence a newcomer can prepare and what experience the employer requires for independent sign-off.",
+        "roleB": "O*NET lists Job Zone 1–2. The Shinola posting identifies high school or equivalent as a qualification and names fine assembly in a clean-room setting. Show you can keep small parts and unit records in order. Ask whether visual inspection training happens before the station’s production quota applies.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two packets are nearly complete",
+    "summary": "These are the same two simulated packets used in the five-minute exercise. A repair packet has a serial mismatch on one of three entries. A movement packet has a revision mismatch on one of three entries. The bench records show exactly where each discrepancy arose.",
+    "triggerLabel": "What stopped the handoff: ",
+    "triggerBody": "The repair log identifies M44, but one attached estimate belongs to M41. The watch traveler assigns Revision C to the batch, but one row still points to Revision B. Keep the two independent checks anchored to their own records.",
+    "triggerCaveat": "This paper scenario assigns approval roles for documentation only. The repair lead decides how to dispose of the service discrepancy. The quality lead decides how to dispose of the production discrepancy. Neither record author has been assigned physical release in this exercise.",
+    "rows": [
+      {
+        "stage": "Repair desk",
+        "roleLabel": "Repair technician",
+        "tone": "roleA",
+        "verifiedFacts": "Two of three entries agree with the work order’s serial M44. The third entry is clearly attached to M41.",
+        "openGaps": "Whether M44 has its own approved estimate remains unknown.",
+        "actionAndApproval": "Record the mismatch now and keep the M44 estimate entry open. The repair lead approves a disposition. The assigned service coordinator files the approved disposition."
+      },
+      {
+        "stage": "Assembly station",
+        "roleLabel": "Timing device assembler",
+        "tone": "roleB",
+        "verifiedFacts": "Two of three rows cite Revision C. Row T2 cites Revision B.",
+        "openGaps": "The prompt gives no approval to accept T2 against either revision.",
+        "actionAndApproval": "Record the mismatch now and keep T2 open. The quality lead approves a disposition. The assigned production recorder files it."
+      }
+    ],
+    "recoveryAcceptanceTitle": "A clean handoff attaches the approved record",
+    "recoveryAcceptanceCriteria": "Each disputed row needs an attributable source and the appropriate lead’s disposition before its designated recorder can close the documentation item. The next shift can locate the original mismatch and review the recorded decision. The exercise ends with record status.",
+    "defenseLayerNote": "A technician can preserve the discrepancy before approval. Writing down what you see keeps the open decision visible without making you its owner."
+  },
+  "payAndCerts": {
+    "title": "Pay and entry without mixing the roles",
+    "summary": "Start with the comparable occupation rows, then price the actual hours, training and responsibility the offer buys.",
+    "salaryHeading": "What the national hourly distributions tell you",
+    "salaryBody": "A timing device assembler’s median exceeds a repairer’s median, while the repairer’s 75th percentile is higher than the assembly median. In May 2025 U.S. national OEWS, P10, P25, P50, P75 and P90 were $17.84, $21.73, $27.02, $33.22 and $40.96 per hour for SOC 49-2092, and $13.41, $13.96, $30.11, $34.97 and $37.63 for SOC 51-2061. Both are detailed occupations in the same U.S. period and units, so the $3.09 median difference is a descriptive statistic. OEWS counts covered employee wages on a straight-time gross basis and excludes overtime premiums, shift differentials and company benefits. The timing assembly row cannot price one watch brand or metro market.\n\nOn a service offer, separate the base rate from paid callouts or travel, if offered, and identify how time used to build an estimate is paid. On an assembly offer, distinguish guaranteed base and scheduled hours from a shift premium or output incentive if included. Check whether a documented quality hold is expected within normal paid time. Ask how training pay changes when a worker starts signing more complex records or qualifying for additional stations.\n\nFor a same-city comparison, multiply base pay by guaranteed paid hours and weeks, then list premiums with their separate conditions. Compare employer benefits, covered training, travel and tool costs on different lines. For a training offer, record weeks on a lower rate and any tuition, tools or fees you would fund. Carry those up-front costs into a first-year cash view before estimating the rate at a later review.",
+    "certs": [
+      {
+        "name": "Rotating-equipment service center accreditation",
+        "officialScope": "EASA’s program accredits participating centers against its criteria grounded in ANSI/EASA AR100 and its related good-practice material.",
+        "workplaceBoundary": "An accredited shop describes its service system for a defined scope. This title alone provides no authorization for a particular employee, model or site.",
+        "verificationTips": "Ask the center what its approved scope covers and which record reviews are part of your employee training.",
+        "officialLinks": [
+          {
+            "label": "EASA accreditation program",
+            "href": "https://easa.com/Accreditation"
+          }
+        ]
+      },
+      {
+        "name": "Workplace energy-control training",
+        "officialScope": "OSHA’s standard applies to covered servicing or maintenance where unexpected energization, startup or release of stored energy could cause injury, with specified exclusions and exceptions. It defines different employee roles and employer training requirements.",
+        "workplaceBoundary": "An employer determines assignments under its energy-control program. A school course or independent practice exercise does not expand that assignment.",
+        "verificationTips": "Ask which documented employer training is associated with the job and who reviews assignment boundaries.",
+        "officialLinks": [
+          {
+            "label": "OSHA hazardous energy rule",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-147.pdf"
+          }
+        ]
+      },
+      {
+        "name": "Timepiece assembly training and watchmaker credentials",
+        "officialScope": "O*NET groups timing assembly under Job Zone 1–2. The documented Detroit assembly sample names a high school diploma or equivalent. AWCI’s CW21 is a watchmaker certification for a different set of assessed skills.",
+        "workplaceBoundary": "A manufacturer can use its own skill check, station training and sign-off. A watch service credential and an employer’s assignment to release production units describe different decisions.",
+        "verificationTips": "Ask the manufacturer for the station training standard and who clears development units before assuming an outside certificate is needed.",
+        "officialLinks": [
+          {
+            "label": "Shinola hiring example",
+            "href": "https://job-boards.greenhouse.io/shinola/jobs/8453391002"
+          },
+          {
+            "label": "North Seattle College comparison of certification routes",
+            "href": "https://northseattle.edu/programs/watch-technology-institute/faq"
+          }
+        ]
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Optional paper portfolio",
+    "title": "Build four records on one track over 30 days",
+    "summary": "Use the source links in the exercise and evidence section for headings and job context. Make up all asset IDs, product assignments and authorization records. Finish with a small records portfolio you can discuss with a mentor.",
+    "tracks": [
+      {
+        "id": "service",
+        "title": "Motor and power tool service records",
+        "badge": "Service track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "From the O*NET repair description and Milwaukee’s record guide, build a one-page intake sheet with separate model, serial, complaint and received condition fields. Add a source column. Test it against two simulated units with the same model and different serials."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "From the service records guide, make an estimate evidence index with three linked entry types: customer report, bench observation and authorization. Use short invented text and label its owner. Show that a second reader can find the underlying note for all three entries."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the EASA accreditation overview to make a one-page organization and employee responsibility map. Include one proposed decision about shop scope and one about individual training. Identify which evidence belongs to which level and leave an unknown assignment open."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create an intake-to-handoff demonstration with a return to the queue, a later approval and a coordinator entry. Add three dates and a one-sentence summary for the next shift. Review it for agreement among asset identifiers without claiming the simulated unit is ready for use."
+          }
+        ]
+      },
+      {
+        "id": "production",
+        "title": "Timepiece production evidence",
+        "badge": "Production track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the O*NET task statements and Shinola role description. Make a three-station job map with the artifact handed over at every station. Mark roles supported by the source versus roles assumed for your mock shop."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the Witschi datasheet measurement fields. Create a paper sketch of a data form with slots for unit ID, result unit and instrument record. Add a separate approved-criterion column. Have another reader identify which line contains each kind of information."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the NIST policy to draw a document provenance map for a simulated measurement. Name the measurement result, reference record and responsible reviewer. Mark one broken link as unknown and explain which claim it prevents."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a mock training handoff that references two dated revisions without transferring results across them. Keep one row pending for the issue owner. Document the training and quality sign-off you would confirm with the employer, and verify a peer can locate both revisions from your sheet."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Make two separate fit lists",
+    "summary": "Use the first list to look for a bench skill you can practice with records. Use the second to identify an employment condition that may change your choice.",
+    "skillsHeading": "What would you like to get better at?",
+    "skillsOptions": [
+      {
+        "id": "identify",
+        "label": "Attach the observation to the correct unit",
+        "summary": "Write three identifiers without merging a customer symptom, a work order number and the asset serial. Ask a mentor whether another person could trace the service note back to the bench item.",
+        "interviewQuestions": [
+          "Can you show a training example of an intake with a missing serial?"
+        ]
+      },
+      {
+        "id": "revision",
+        "label": "Read the current revision before recording a comparison",
+        "summary": "Compare two sample version labels on paper and explain why the older result cannot clear a row on the newer traveler. This is a records habit a trainee can practice away from equipment.",
+        "interviewQuestions": [
+          "Who teaches the revision and drawing system before a trainee starts logging checks?"
+        ]
+      },
+      {
+        "id": "status",
+        "label": "Communicate an unresolved status",
+        "summary": "Write a brief note that separates observation time, open question and decision owner. See whether the next person can tell which row still needs attention and what evidence is missing.",
+        "interviewQuestions": [
+          "What does a good handoff look like when the quality reviewer is away?"
+        ]
+      }
+    ],
+    "conditionsHeading": "What would make the day hard to sustain?",
+    "conditionsOptions": [
+      {
+        "id": "space",
+        "label": "Heavy equipment or a small fixed work area",
+        "summary": "Compare a rotating-equipment shop floor and a watch assembly station. Try imagining the sustained work position, kinds of movement and recovery time across several weeks.",
+        "interviewQuestions": [
+          "How much of a training shift is spent at one bench and how are heavier items handled?"
+        ]
+      },
+      {
+        "id": "pace",
+        "label": "Unscheduled arrivals or repeated station cycles",
+        "summary": "A service desk can receive incomplete jobs and requests for updates. A production station can give you a more defined assignment with repeated pace and checks. Find out which kind of interruption drains you.",
+        "interviewQuestions": [
+          "When a held row interrupts output, who adjusts the assignment or queue?"
+        ]
+      },
+      {
+        "id": "budget",
+        "label": "Paid training and personal costs",
+        "summary": "Keep a list of required clothing or tools, travel and uncompensated study. Work out how long you can afford the entry rate before a formal review.",
+        "interviewQuestions": [
+          "What costs does the shop cover and when does the first pay review happen?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What kind of records can a trainee prepare independently?",
+      "When can a trained worker change stations or take a more complex service work order?"
+    ],
+    "crossTrackNote": "The skills list and the working-conditions list support separate choices. None predicts who will meet the employer’s hiring standard.",
+    "offlinePrintHint": "Print the two checklists and circle one bench assignment to ask about."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try five minutes of bench paperwork",
+    "summary": "Pick one track and spend five minutes on the two check items shared by both tracks and the two for your selected track. Use the simulated documents below.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public record references: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Milwaukee service history guide",
+        "href": "https://onekeysupport.milwaukeetool.com/en/knowledge/web-service-records",
+        "note": "Shows why a record stays attached to its own asset."
+      },
+      {
+        "label": "Witschi measurement fields",
+        "href": "https://www.witschi.com/wp-content/uploads/20220207_witschi_watch-expert_data-sheet.pdf#page=2",
+        "note": "The product sheet illustrates result fields. It supplies none of the simulated record facts."
+      }
+    ],
+    "factSummaryHeading": "Simulated 14:20 local record snapshot: ",
+    "factSummarySegments": [
+      {
+        "text": "Repair packet J19 rev. 2 expects serial M44. D1 intake note M44. D2 observation record M44. D3 attached estimate M41. Count each row whose stated serial matches. No other estimate is supplied. The repair lead approves the documentation disposition and the service coordinator files it."
+      },
+      {
+        "text": "\n\nMovement packet T8 rev. 4 expects specification Revision C. T1 cites C. T2 cites B. T3 cites C. Count each row whose stated revision matches. No substitute criterion or acceptance approval appears. The quality lead approves the documentation disposition and the production recorder files it."
+      }
+    ],
+    "taskA": {
+      "title": "Track A · repair desk note",
+      "instruction": "Write three sentences for the next service desk shift. Keep the estimate tied to the serial shown on it."
+    },
+    "taskB": {
+      "title": "Track B · production exception note",
+      "instruction": "Write three sentences to the quality lead. Name the row and preserve both revision labels."
+    },
+    "rubricTitle": "Check your note against the packet",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Choose one track. Cover the two common checks and the two for your track, four in total.",
+    "rubricItems": [
+      "Both: State your packet identifier and version, local time and matching rows over all rows.",
+      "Both: Record the present mismatch as open and separate the approver from the authorized recorder.",
+      "Track A: Identify D3 and both serials.",
+      "Track A: State that an estimate for M44 has not been established.",
+      "Track B: Identify T2 and both revisions.",
+      "Track B: Keep acceptance unknown."
+    ],
+    "sampleAnswerALabel": "Repair desk model: ",
+    "sampleAnswerA": "For the next service desk shift, the snapshot for J19 rev. 2 as of 14:20 local has two matching rows out of three. D3 is an estimate for M41 while the packet is for M44, so I would record the discrepancy now and leave that entry open because we have no confirmed estimate for M44. I would send the open entry to the repair lead for a disposition decision, and only the service coordinator can file that decision once approved.",
+    "sampleAnswerBLabel": "Production exception model: ",
+    "sampleAnswerB": "For the quality lead, T8 rev. 4 at 14:20 local has two matching rows out of three, and only row T2 cites Revision B rather than the expected Revision C. Write the discrepancy down while it is visible and leave the row open, with movement acceptance still unknown. The quality lead may approve the documentation disposition and the production recorder then files that approved disposition for the next shift."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Pick the tool that answers your remaining question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore what kinds of work draw you in even before you choose a bench.",
+        "purposeHint": "Use this if your general direction is still open.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Assess conditions",
+        "meta": "94 questions",
+        "tone": "roleA",
+        "title": "Career Test",
+        "description": "Compare how you like to work and the conditions you can accept.",
+        "purposeHint": "Use this if the work itself appeals but the environment is undecided.",
+        "ctaLabel": "Compare working conditions",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Two careers",
+        "tone": "roleB",
+        "title": "Career Compare",
+        "description": "Set one of these jobs beside a different precision or service role.",
+        "purposeHint": "Use this if a neighboring job's work seems like a better match.",
+        "ctaLabel": "Compare jobs",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare an interview",
+        "meta": "Worksheet",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Record a specific question about who trains you and signs the handoff.",
+        "purposeHint": "Use this if you already have a posting or a shop visit in mind.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the two occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Motor and Power Tool Repairers",
+        "href": "/en/career/jobs/electric-motor-power-tool-and-related-repairers"
+      },
+      {
+        "label": "Timing Device Assemblers and Adjusters",
+        "href": "/en/career/jobs/timing-device-assemblers-and-adjusters"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "day",
+      "question": "What difference would I notice in the first week?",
+      "answer": "A repair work order starts with an individual used unit that may come with an incomplete history. Shinola’s Detroit new-watch assembly posting describes following documented procedures while assembling watch heads. The drawing and traveler in this article belong to the simulated paper workflow. A timing device assignment can also start with a malfunctioning timepiece that needs adjustment or a specified replacement. Ask which items arrive at the station and how the bench records the result."
+    },
+    {
+      "id": "entry",
+      "question": "Which path makes more sense without a technical degree?",
+      "answer": "Look first at teachable entry tasks. The documented Detroit assembly role asks for high school or equivalent. The motor mechanic profile pairs high school with hands-on preparation. An intake or helper position may let you learn the service record before gaining independent responsibilities. Compare training specifics rather than assuming an assembly job or a service shop will waive supervised work."
+    },
+    {
+      "id": "pay",
+      "question": "How do pay and raises work at either bench?",
+      "answer": "A repair offer can combine an hourly base with paid travel or callouts where assigned. An assembly offer can combine a base with additional shift or incentive pay as defined in writing. Ask whether advancement credits tracing a repair to its cause or qualifying for multiple production stages. Screen out jobs where you only move items between shelves when you want to learn analysis. On two same-city offers, compare base for guaranteed hours, premium triggers, holiday eligibility and net costs of the commute, tools and training."
+    },
+    {
+      "id": "automate",
+      "question": "What can software do in these jobs in 2026?",
+      "answer": "Software can organize service history and display recorded timing results. Milwaukee’s service records feature keeps dates and notes with an asset. A digital timing instrument reports values taken on the bench. The worker still verifies that a record belongs to the correct unit or revision, and the assigned approver owns the disposition. A searchable history can make a conflict easier to find without deciding what to do with it."
+    },
+    {
+      "id": "crossover",
+      "question": "Does power tool repair experience transfer to watch assembly?",
+      "answer": "Work order discipline and attention to identifiers transfer first. Fitting very small parts and maintaining the station’s clean workspace are new skills. Ask which production records the shop uses; the illustrated traveler gives you a paper example to work through. Look for an interview exercise that asks you to trace an example through the work rather than an employer that expects an unrelated repair title to substitute for watch assembly training."
+    },
+    {
+      "id": "scope",
+      "question": "Does an EASA or watchmaker credential let me sign off on the work?",
+      "answer": "The organization’s authorization controls who can sign each record. EASA accredits participating rotating-equipment service centers. AWCI CW21 assesses watchmaking competencies. Neither tells you who the employer has put in charge of holding or releasing a production unit. Clarify the assignment early if a posting blurs production assembly and customer repair."
+    },
+    {
+      "id": "payrow",
+      "question": "Why can the timing assembly median be higher while some repair jobs pay more?",
+      "answer": "The two distributions overlap. In May 2025 the repair 75th percentile was $33.22 per hour, above timing assembly’s $30.11 median. An occupation percentile describes positions in the U.S. distribution. It cannot tell you whether a specific local offer includes guaranteed shift hours or whether the job you found actually belongs in the production classification."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupation tasks and entry examples",
+      "links": [
+        {
+          "label": "O*NET motor and power tool repair",
+          "href": "https://www.onetonline.org/link/details/49-2092.00"
+        },
+        {
+          "label": "O*NET timing device assembly",
+          "href": "https://www.onetonline.org/link/details/51-2061.00"
+        },
+        {
+          "label": "EASA model technical profiles",
+          "href": "https://easa.com/careers/technical"
+        },
+        {
+          "label": "Shinola assembly role",
+          "href": "https://job-boards.greenhouse.io/shinola/jobs/8453391002"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 U.S. wage evidence",
+      "links": [
+        {
+          "label": "Repair wage percentiles",
+          "href": "https://www.onetonline.org/link/localwages/49-2092.00"
+        },
+        {
+          "label": "Timing assembly wage percentiles",
+          "href": "https://www.onetonline.org/link/localwages/51-2061.00"
+        },
+        {
+          "label": "BLS May 2025 release table",
+          "href": "https://www.bls.gov/news.release/ocwage.t01.htm?mod=article_inline"
+        },
+        {
+          "label": "BLS survey method",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "boundaries",
+      "title": "Qualifications, conditions and measurement records",
+      "links": [
+        {
+          "label": "EASA accreditation",
+          "href": "https://easa.com/Accreditation"
+        },
+        {
+          "label": "OSHA energy-control scope",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-147.pdf"
+        },
+        {
+          "label": "North Seattle College certification FAQ",
+          "href": "https://northseattle.edu/programs/watch-technology-institute/faq"
+        },
+        {
+          "label": "NIST measurement traceability",
+          "href": "https://www.nist.gov/metrology/metrological-traceability"
+        },
+        {
+          "label": "Milwaukee service records",
+          "href": "https://onekeysupport.milwaukeetool.com/en/knowledge/web-service-records"
+        },
+        {
+          "label": "Witschi measurement fields",
+          "href": "https://www.witschi.com/wp-content/uploads/20220207_witschi_watch-expert_data-sheet.pdf#page=2"
+        }
+      ]
+    }
+  ]
+}

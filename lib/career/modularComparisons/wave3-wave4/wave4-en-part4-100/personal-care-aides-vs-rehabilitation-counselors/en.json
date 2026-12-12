@@ -1,0 +1,610 @@
+{
+  "pairId": "personal-care-aides-vs-rehabilitation-counselors",
+  "locale": "en",
+  "title": "Personal Care Aides vs. Rehabilitation Counselors: Daily Support or Employment Planning?",
+  "shortTitle": "Personal Care Aides vs. Rehabilitation Counselors",
+  "description": "Compare daily-living support and rehabilitation counseling by duties, U.S. pay, training and responsibility. Try a five-minute records handoff.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Someone who is getting ready for a job interview needs help at home this morning and a way to get to the interview next week. A personal care aide provides assigned daily support and records what happened. A rehabilitation counselor helps the person identify employment or independent-living goals, consider services and review progress. If you want to see the effect of your work during each visit, look closely at aide jobs. If you want to follow a decision across several appointments and coordinate resources, look closely at counseling.",
+    "roleA": {
+      "badgeTitle": "Provide and document daily support",
+      "riasecLabel": "Holland SCR",
+      "aliases": "Personal Care Attendant, Personal Care Assistant, Direct Care Worker",
+      "keywords": "Activities of daily living, service plan, visit log, EVV"
+    },
+    "roleB": {
+      "badgeTitle": "Develop and track a rehabilitation plan",
+      "riasecLabel": "Holland SEI",
+      "aliases": "Vocational Rehabilitation Counselor, Vocational Counselor, Rehabilitation Specialist",
+      "keywords": "Client goals, informed choice, IPE, service referrals"
+    },
+    "interviewBoundaryTitle": "Ask where you will have responsibility",
+    "interviewBoundaryQuestions": [
+      "If a person reports a new support need on a scheduled visit, who reviews my note and decides whether the existing plan changes?",
+      "Will I help gather information, coordinate referrals or hold the qualifications and assignment to approve a state vocational rehabilitation plan?"
+    ],
+    "riasecBoundaryNote": "Holland letters help describe interests. Comfort with a task, required education, work permission and professional qualifications need their own evidence."
+  },
+  "topology": {
+    "title": "Follow a visit record and an employment plan",
+    "summary": "A visit captures what happened that day. An employment plan coordinates agreed services toward a goal. Each document should tell the next worker what is ready and what is still under review.",
+    "ariaLabel": "Three stages for a personal care visit and three for vocational rehabilitation",
+    "leftZoneTitle": "Personal care visit",
+    "centerZoneTitle": "What the person wants and what is assigned",
+    "rightZoneTitle": "Vocational rehabilitation",
+    "upperBridge": {
+      "title": "Start from the plan",
+      "line1": "Assigned service or client-selected goal",
+      "line2": "Write changes where their owners can see them"
+    },
+    "lowerBridge": {
+      "title": "Follow up",
+      "line1": "Visit evidence or signed plan record",
+      "line2": "Leave unresolved decisions visible"
+    },
+    "leftSteps": [
+      {
+        "title": "Read the current service assignment",
+        "detail": "Check the visit location, scheduled support and approved plan. Activities of daily living (ADLs) can include dressing or meal-related help. Keep the request for any different service visible for the supervisor."
+      },
+      {
+        "title": "Support and document the visit",
+        "detail": "Record what the aide actually provided, along with pertinent observations. Where electronic visit verification (EVV) applies, the timestamp belongs with the service entry and identity fields."
+      },
+      {
+        "title": "Route the exception",
+        "detail": "Use the service plan and exception record to brief the designated supervisor. A completed visit log does not approve a new task or settle a change in someone's plan."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Clarify the person's goal",
+        "detail": "Discuss interests, strengths and barriers with the person. In state vocational rehabilitation, informed choice includes the employment outcome, services and providers."
+      },
+      {
+        "title": "Write and review the service plan",
+        "detail": "An Individualized Plan for Employment (IPE) records the employment goal, supports, timing and progress criteria. A qualified counselor employed by the designated state unit has a defined approval and signature role."
+      },
+      {
+        "title": "Track referrals and progress",
+        "detail": "Read provider feedback with the person. If the current arrangement has changed, preserve the existing approval and route any substantive IPE change for agreement and signatures."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare how you spend a shift and what you own",
+    "summary": "Start with the work and the commitment it creates. Expand for entry readiness, authority and the different workplaces that use these titles.",
+    "roleAColumn": "Personal Care Aides",
+    "roleBColumn": "Rehabilitation Counselors",
+    "expandButtonLabel": "Show three more rows: entry readiness, decision authority and settings",
+    "collapseButtonLabel": "Hide three rows: entry readiness, decision authority and settings",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "What the next worker receives",
+        "roleA": "The handoff includes what daily support was provided, which planned items could not be completed and what the next worker needs to know. A visit log is useful when the next aide or supervisor can follow it without guessing what actually happened. A one-word completed status can hide a reported change that affects the next visit.",
+        "roleB": "The handoff can include a client-selected outcome, reasons for the service match, next appointment and responsibility for follow-up. A vocational plan might connect a goal with training or a placement referral. A progress note tells the next counselor which resource has responded and which choice still needs the person's input.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and everyday records",
+        "roleA": "Expect to work with an assigned service plan, visit log, schedule and exception note. For covered visits, electronic visit verification can capture required time and service data. A return call or a note after the visit may supply separate evidence of what changed. Keep the time record distinct from the service observation.",
+        "roleB": "Counselors can use intake and assessment records, case-management software, referral forms and a follow-up calendar. A state VR role can add the IPE and a record of services. Reading the plan involves more than checking the due date. You also need to know why the person chose the service and when a progress review is warranted.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Conditions you may find hard to sustain",
+        "roleA": "An aide may be supporting someone away from an office, with travel between clients or a schedule that shifts. Personal support can include sustained time standing or working at low heights. Repeated short visits leave little recovery time if you find in-person support tiring. Ask how a hard or delayed visit affects the rest of the shift.",
+        "roleB": "Counseling can involve focused conversations and persistent follow-up, including when referrals stall or a plan no longer fits. The pressure may come from a caseload rather than the number of tasks in a single appointment. Ask whether case documentation has protected time and how much contact occurs by phone, at an office or in the community.",
+        "defaultVisible": true
+      },
+      {
+        "id": "error",
+        "dimension": "What happens when a record is wrong",
+        "roleA": "If the scheduled time fills a missing field, the next person may believe a visit occurred at a time nobody verified. A dated exception note preserves the original log and points the supervisor to the gap. Keep any statement the person made separate from what the aide directly saw.",
+        "roleB": "A referral can name a different service provider from the current plan. Sending a request ahead of approval can lead another person to act on a proposed change. Preserve the active document, the proposed change and who still needs to review it. A client agreement to explore a choice is different from signed agreement to an amendment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "transfer",
+        "dimension": "Experience that transfers",
+        "roleA": "Counseling support experience can help with listening, responding respectfully and making concise notes. Aide work adds practice with assigned routines and in-person service. A certificate or another role's job title does not show which tasks a specific agency is allowed to assign you.",
+        "roleB": "Direct support can build useful observation and knowledge of which referrals are feasible. A counselor also needs interview, assessment and planning skills, plus education or a credential where required. A dated service record shows attention to detail, while supervised planning experience shows whether you can work through an employment barrier over time.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "First steps and screening",
+        "roleA": "BLS's separate survey of aide job requirements shows both jobs with no minimum education and jobs requiring a high school diploma. State or program routes can also require training, registry standing or an approved competency route. Verify paid orientation and the setting before buying a generic course that the employer may not accept.",
+        "roleB": "BLS describes a master's degree as typical, with some narrower jobs open at bachelor's level. One California state posting required a relevant master's and a graduate counseling theories and techniques course. Read the actual duties and graduate course requirements before treating an entry support role as equivalent to professional counselor work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "decision",
+        "dimension": "Who can approve a change",
+        "roleA": "An aide can record what happened and submit an exception. Employer policy determines who verifies a disputed visit record. When the need is outside the assigned support, retain the request and send it to the service-plan owner. Avoid promising services, a time correction or payment in the initial note.",
+        "roleB": "For a state VR IPE, the eligible person or representative must agree and sign. A qualified vocational rehabilitation counselor employed by the designated state unit approves and signs. Outside this setting, identify the program's decision holder. A case coordinator can help prepare information without inheriting sign-off authority.",
+        "defaultVisible": false
+      },
+      {
+        "id": "settings",
+        "dimension": "Where the work takes place",
+        "roleA": "Home visits, day programs and residential settings can all provide daily support. Compare how a supervisor can be reached, whether an assignment spans multiple sites and which shifts are actually offered. A posting with a similar aide title can belong to a different program with more or less training.",
+        "roleB": "A state VR position can center on public eligibility, employment goals and service coordination. A community provider or rehabilitation program may have a different client group and plan workflow. A role centered on counseling practice lines up with different qualifications from a posting devoted to placement or employment services.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "An interview appointment changes two schedules",
+    "summary": "A client tells a home aide that a job interview moved to Friday morning and asks for a different visit slot. The client also wants to ask their counselor whether an existing employment support can be scheduled at the new time. Both messages matter, and they go to different decision owners.",
+    "triggerLabel": "Update request: ",
+    "triggerBody": "The aide's visit has not been rescheduled. The employment case record shows an existing provider, but has no new provider confirmation. The two records should each say what the client asked for and who is waiting for a response.",
+    "triggerCaveat": "This example assigns specific agency roles for a paper handoff. It does not share the trial's IDs or times, or imply a transfer of information across employers without permission.",
+    "rows": [
+      {
+        "stage": "Record the requested visit change",
+        "roleLabel": "Personal care aide",
+        "tone": "roleA",
+        "verifiedFacts": "The client reported an earlier appointment. The aide records the preferred slot and the support actually delivered on the current visit.",
+        "openGaps": "An aide for the requested slot is unconfirmed.",
+        "actionAndApproval": "The aide submits the request to the care agency supervisor. If the supervisor approves a new visit time within plan scope, the assigned scheduler updates the roster and confirms it with the client."
+      },
+      {
+        "stage": "Review the employment support",
+        "roleLabel": "Rehabilitation counselor",
+        "tone": "roleB",
+        "verifiedFacts": "The client wants to discuss the time of an existing support before the interview. The case file identifies the currently approved provider.",
+        "openGaps": "Availability is unknown. A change of services or provider would require separate review of the plan.",
+        "actionAndApproval": "The counselor discusses the options with the client and keeps the current plan visible. For a substantive state IPE amendment, the client or representative and the qualified designated state-unit counselor sign before it takes effect. The authorized coordinator sends the approved referral or schedule update."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Two records can move on different days",
+    "recoveryAcceptanceCriteria": "The visit roster names the approved time and assignment and reflects what was confirmed with the client. The employment file records the client's choice and the provider response. If an amendment is needed, it shows both signatures on the right version before implementation. A gap in either record remains open.",
+    "defenseLayerNote": "A scheduled visit says who is expected to arrive. A referral says what provider follow-up is requested. Neither answers the other's scheduling or funding question."
+  },
+  "payAndCerts": {
+    "title": "Compare take-home constraints and entry requirements",
+    "summary": "An aide's workable paid hours and a counselor's cost of qualifying can change the decision even when headline rates appear far apart.",
+    "salaryHeading": "May 2025 U.S. employee pay, hours and education costs",
+    "salaryBody": "The counselor median of $22.52 per hour is above the pooled aide 90th percentile of $21.65 per hour. May 2025 national OEWS hourly P10/P25/P50/P75/P90 wages were $13.00/$15.35/$17.21/$18.98/$21.65 for Home Health and Personal Care Aides (combined SOC 31-1120) and $16.85/$18.64/$22.52/$28.49/$37.10 for Rehabilitation Counselors (detailed SOC 21-1015). The period, geography and units match. The population labels differ, so there is no precise personal-care-only pay gap to calculate. OEWS estimates covered employees' gross straight-time wages and excludes overtime premiums, shift differentials, employer benefit costs and self-employed income.\n\nAide earnings depend on the paid hours an agency can assign, training time and any shift premium. If visits are at several locations for one employer, distinguish travel between worksites during the day from the ordinary commute. For covered employees, required travel between worksites for the same employer during the workday counts as paid work time. Counselor employment can use hourly pay or a salary with a pay grade. Compare the contract expectation for case documentation and provider follow-up rather than calculating a rate only over appointments.\n\nFor two written offers in the same area, compare guaranteed paid hours or salary, overtime eligibility, travel reimbursement and benefits separately. Budget net tuition after aid, fees and lost earnings for counselor training, including time for supervised placements. Budget paid weeks and net training expenses for aide entry. Carry both routes through year five with expected paid hours, debt payments and existing loan balance. A short route can begin generating income earlier; finishing a degree and moving into a particular band depends on hiring and the terms of that role.",
+    "certs": [
+      {
+        "name": "Personal care aide entry and workplace training",
+        "officialScope": "State and program rules differ. New York's approved basic Personal Care Aide curriculum is a 40-hour minimum, and the state offers an alternative competency demonstration route. California registers home care aides under its own process, including a criminal background check before registration approval.",
+        "workplaceBoundary": "The conditions attach to specific state program and job categories. The New York training minimum applies to that pathway. A certificate or registration does not authorize an aide to change a service plan.",
+        "verificationTips": "Give the employer the exact program title before paying for a course. Ask which credentials it verifies, whether entry training is paid, and who signs the service assignment.",
+        "officialLinks": [
+          {
+            "label": "New York Personal Care Aide training program guide",
+            "href": "https://healthweb-back.health.ny.gov/professionals/home_care/guide_to_operate_pcatp/docs/guide.pdf#page=4"
+          },
+          {
+            "label": "California registration and background checks",
+            "href": "https://www.cdss.ca.gov/inforesources/community-care/home-care-services/resources-for-home-care-aides"
+          }
+        ]
+      },
+      {
+        "name": "Counselor education and CRC",
+        "officialScope": "The Commission on Rehabilitation Counselor Certification sets certification categories and examination requirements. The professional CRC credential is distinct from a state license. A state employer can separately specify education and appoint a worker to defined state VR duties.",
+        "workplaceBoundary": "California's selected state vacancy required a relevant master's and a specified graduate counseling course. A certification can support an application. Neither a course nor CRC alone makes an applicant the designated person who can approve an IPE.",
+        "verificationTips": "Match the exact employer screen to your transcript, experience and certification eligibility. Ask which duties are part of the appointment and which belong to another qualified counselor.",
+        "officialLinks": [
+          {
+            "label": "Commission on Rehabilitation Counselor Certification eligibility",
+            "href": "https://crccertification.com/get-certified/"
+          },
+          {
+            "label": "California state vocational counselor posting",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=492327"
+          },
+          {
+            "label": "Federal individualized plan provisions",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title34-vol2/xhtml/CFR-2025-title34-vol2-part361-subpartB-subjectgroup-id621.html"
+          }
+        ]
+      },
+      {
+        "name": "Clinical counseling scope",
+        "officialScope": "Licensure is state-based and can depend on the services offered. New York requires licensure for mental health counseling practice and protected titles unless a statutory exemption applies. It separately describes education, supervised experience and examination.",
+        "workplaceBoundary": "An employment-only job and a role providing regulated mental health counseling have different responsibilities. Employers can set their own requirements on top of the practice rules.",
+        "verificationTips": "Check the New York licensing board or the board for the target state against the actual duties. Ask whether a role includes clinical services, job placement or state plan approval.",
+        "officialLinks": [
+          {
+            "label": "New York mental health counselor requirements",
+            "href": "https://www.op.nysed.gov/professions/mental-health-counselors/license-requirements"
+          },
+          {
+            "label": "BLS rehabilitation counselor entry guide",
+            "href": "https://www.bls.gov/ooh/community-and-social-service/rehabilitation-counselors.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Clarify what is paid and approved",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Aide visits",
+        "question": "When one visit ends late or is canceled, what happens to the next assignment, the time between visits and my paid hours?"
+      },
+      {
+        "label": "Counseling caseload",
+        "question": "What share of the job is scheduled for documentation and follow-up, and which qualification changes starting grade or promotion eligibility?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Reconcile a visit or a plan amendment in five minutes",
+    "summary": "Pick one paper track. Prepare the handoff from the 3 p.m. snapshot using the information shown. The exercise uses simulated records and has no client contact.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Public record references: ",
+    "publicLinks": [
+      {
+        "label": "Federal electronic visit verification data fields",
+        "href": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXIX-sec1396b.htm"
+      },
+      {
+        "label": "Federal state vocational rehabilitation plan signatures",
+        "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title34-vol2/xhtml/CFR-2025-title34-vol2-part361-subpartB-subjectgroup-id621.html"
+      }
+    ],
+    "factSummaryHeading": "Simulated record snapshot: ",
+    "factSummary": "At 3 p.m., visit V-35 gets reviewed. The service plan schedules 09:00–09:45. The visit log shows 09:07–09:48. The reason for the difference is blank. The aide writes the exception, and the agency supervisor approves any correction. The assigned records clerk enters only an approved correction and retains the original log. The displayed time comparison does not determine payable time.\n\nAt 3 p.m., state VR plan R-12 Rev 3 is active. Draft Rev 4 proposes a different provider. The client signed Rev 4 at 14:05. The qualified vocational rehabilitation counselor employed by the designated state unit has not signed it. Both signatures are required for this change to take effect. The assigned coordinator sends the revised referral after approval.",
+    "taskA": {
+      "title": "Visit exception handoff",
+      "instruction": "Give the recorded and planned durations in minutes, compare them, and explain which evidence remains missing before a correction."
+    },
+    "taskB": {
+      "title": "Draft status handoff",
+      "instruction": "Give the valid signature count out of two, identify the active version and state who can act after approval."
+    },
+    "rubricTitle": "Check your handoff",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Meet both shared checks and both checks from the track you chose. All four are needed.",
+    "rubricItems": [
+      "Both: Identify the record and 3 p.m. snapshot. Name the open fact.",
+      "Both: Identify who approves and who acts after approval.",
+      "Track A: Give both durations and the difference in minutes.",
+      "Track A: Preserve original times and avoid inferring payable time.",
+      "Track B: Count the signatures for Rev 4 and identify the active plan version.",
+      "Track B: Keep the new referral pending until both approvals are evidenced."
+    ],
+    "sampleAnswerALabel": "Aide exception note: ",
+    "sampleAnswerA": "At 3 p.m., V-35 shows a scheduled 45 minutes and recorded 41 minutes, 4 minutes shorter. The scheduled times were 09:00–09:45. Keep the separate original reading, 09:07–09:48. The reason for the difference is unknown and neither duration determines payable time. I can submit this exception to the agency supervisor with both records. The assigned records clerk enters only a correction the agency supervisor approves, retaining the original log. There is no approved correction in this snapshot.",
+    "sampleAnswerBLabel": "Counselor status note: ",
+    "sampleAnswerB": "At 3 p.m., R-12 Rev 3 is still active. The proposed provider change in Rev 4 has one of two required signatures. Client approval was recorded at 14:05. The signature from the qualified vocational rehabilitation counselor employed by the designated state unit is missing. The client and qualified counselor are the signers. Wait for the counselor's approval and signature on Rev 4 before treating the amendment as active. The assigned coordinator sends the revised referral only after it takes effect."
+  },
+  "thirtyDayPlugin": {
+    "title": "Build a paper portfolio of records and handoffs",
+    "badge": "Portfolio",
+    "summary": "Pick one track. Use public forms and invented entries in private notes. These projects demonstrate record literacy and cannot qualify you to provide services.",
+    "tracks": [
+      {
+        "id": "visits",
+        "title": "Aide recordkeeping",
+        "badge": "Visit records",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Visit field map. Use the federal EVV fields to make six labeled columns for a pretend visit. Put start and end in the same time column. Explain beneath the table why a complete entry cannot show whether a person’s needs were met."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Workday ledger. Read the DOL direct-care travel FAQ. Sketch five time segments for an example day. Label the ordinary commute, between-client travel and visit blocks separately, leaving the employer's coverage and reimbursement terms open."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Entry comparison card. Use official California and New York resources to outline one home care training or registry pathway in each state. Include the responsible agency, how to confirm a training provider or registry record, and an exact scope label under each."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Shift report. Use O*NET's reporting and service-record tasks to write an invented, de-identified end-of-shift note. Include one direct observation and two things requiring a supervisor response. A colleague should be able to identify which items remain unverified."
+          }
+        ]
+      },
+      {
+        "id": "employment",
+        "title": "Vocational rehabilitation paperwork",
+        "badge": "Plan records",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "IPE contents map. Label where an employment goal, services, timeline and progress criteria would go using the federal IPE provisions. Next to every field, write who supplies or verifies it. This is a blank map without a client decision."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Referral file index. Use Texas’s public VR5000 referral form or the field list here: provider, referral reason, delivery mode and possible plan attachment. Build a checklist. Leave real names, addresses and health fields blank. Include a note that the attachment is a different record."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Entry evidence table. Compare the primary CRC eligibility categories, California's sample posting and New York's clinical license guidance. Mark the certification, employer education screen and practice license separately, with dates and direct original sources."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Version log. Use the federal IPE amendment rule to sketch an approved original, a changed draft and a signed amendment. Make the active record explicit on every line so another reader can identify which service version applies before and after approval."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check your skills and your work setting",
+    "summary": "Use the skill list to choose what to practice. Use the conditions list to decide what job or agency to visit. Keep your answers on separate lines.",
+    "skillsHeading": "Skills you can test with paper records",
+    "skillsOptions": [
+      {
+        "id": "observation",
+        "label": "Record a specific observation",
+        "summary": "Describe what you saw or heard. Use a different field for a reason that the record has not established.",
+        "interviewQuestions": [
+          "What note would let the next worker understand the reason this visit was left open?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "plans",
+        "label": "Write a follow-up linked to a goal",
+        "summary": "Name the intended outcome and keep the next service check or appointment linked to it.",
+        "interviewQuestions": [
+          "Which parts of a sample plan can I draft in my first three months?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "authority",
+        "label": "Keep a draft separate from approval",
+        "summary": "Find where a person or program has decided, and who can perform the agreed follow-up.",
+        "interviewQuestions": [
+          "What is one record a trainee prepares but cannot close?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions you want to verify",
+    "conditionsOptions": [
+      {
+        "id": "route",
+        "label": "Several visits in one day",
+        "summary": "Review travel, a late visit and how a supervisor responds when the next assignment will be affected.",
+        "interviewQuestions": [
+          "How does the agency adjust a worker's day when a visit is canceled?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "caseload",
+        "label": "Plans that may take months",
+        "summary": "Consider conversations, a writing backlog and resource follow-up while a participant is waiting for service.",
+        "interviewQuestions": [
+          "How are cases distributed and when is time set aside to finish notes?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "coverage",
+        "label": "Room to ask for review",
+        "summary": "Clients should receive a clear answer even when the person receiving the first request cannot decide it.",
+        "interviewQuestions": [
+          "Who can answer a scope question when my normal supervisor is unavailable?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What is a routine decision I own after training?",
+      "Which parts of the week are time-blocked for records or supervision?"
+    ],
+    "crossTrackNote": "Enjoying the social part of a role and being ready for its paperwork, cost or schedule are separate questions.",
+    "offlinePrintHint": "Keep one example from each list to discuss with the hiring manager."
+  },
+  "tools": {
+    "title": "Decide what to explore next",
+    "summary": "Choose the route that fits the part of the decision you are still making.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "title": "Explore people-centered work",
+        "description": "Compare which kinds of work are interesting before choosing a role family.",
+        "purposeHint": "Use when deciding what sort of helping work interests you.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "tone": "neutral"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "title": "Check the work setting",
+        "description": "Compare preferences for different activities, schedules and styles of support.",
+        "purposeHint": "Use when both roles appeal but their daily conditions differ.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "tone": "accent"
+      },
+      {
+        "id": "compare",
+        "badge": "Two jobs",
+        "meta": "Career comparison",
+        "title": "Compare two adjacent titles",
+        "description": "Bring a different pair, such as a support role and an employment-services role.",
+        "purposeHint": "Use when you already have both titles.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "tone": "neutral"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "title": "Save your agency and program questions",
+        "description": "Write down questions about paid time, supervision and the document you will own.",
+        "purposeHint": "Use before contacting an employer or training program.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet",
+        "tone": "neutral"
+      }
+    ],
+    "profileLinksLabel": "Read the role profiles",
+    "profileLinks": [
+      {
+        "label": "Personal Care Aides",
+        "href": "/en/career/jobs/personal-care-aides"
+      },
+      {
+        "label": "Rehabilitation Counselors",
+        "href": "/en/career/jobs/rehabilitation-counselors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "relation",
+      "question": "Is an aide position a direct route into rehabilitation counseling?",
+      "answer": "An aide position can help you understand support needs and build documentation habits. A move into counseling may require additional education, supervised training and credentials. A bachelor-level support or placement role can help you test whether you want sustained planning work before paying for graduate school. Compare the first plan or referral you are permitted to work on and ask which role owns its approval."
+    },
+    {
+      "id": "income",
+      "question": "Which offer pays better once I count hours and school costs?",
+      "answer": "For an aide, start with scheduled paid visits and separately check guaranteed shift hours, cancellation terms and between-client travel. For a counselor, start with the stated salary or rate and any grade progression. Ask which assignments count toward promotion, such as a credential or qualification for broader case responsibility. A job with only reminder calls or copied forms can narrow the work you want to learn. Compare jobs at the same level in the same city using paid weeks, training and supervision costs, benefits, mileage and unpaid time. Enter different cash flows for paid orientation, graduate placement and debt repayment."
+    },
+    {
+      "id": "state-training",
+      "question": "Does a home care training certificate travel across states?",
+      "answer": "New York and California have distinct paths. Confirm whether the target agency and program recognize prior training or require a local course or registry check. California's affiliated home care aide entry rules and New York's approved Personal Care Aide curriculum refer to different systems. A background check, approved training and permission to take an assignment are separate outcomes. Bring the issuer, completion record and state to the employer's check."
+    },
+    {
+      "id": "counseling",
+      "question": "Does CRC allow someone to provide mental health counseling or sign an IPE?",
+      "answer": "CRC can establish professional certification when the commission's rules are met. Clinical practice and state vocational rehabilitation approval have separate requirements. New York has a mental health counseling license requirement unless exempt. For a state VR IPE, the designated state unit's qualified vocational rehabilitation counselor signs alongside the eligible individual or appropriate representative. Check the position's actual duties and designation before using the credential to interpret its authority."
+    },
+    {
+      "id": "evv",
+      "question": "Is electronic visit verification a service plan or a universal aide requirement?",
+      "answer": "For covered Medicaid in-home visits it is a verification record about the visit. The federal fields cover service type, recipient, date, location, provider, plus start and end times. A state or provider may specify how an exception is handled. A complete EVV record can coexist with a need to review the scope or service conditions. Check the care program and use the approved service plan for what an aide is assigned to do."
+    },
+    {
+      "id": "automation",
+      "question": "What paperwork can software help with in 2026?",
+      "answer": "A verification system can capture required visit fields and save them with the service record. Case software can fill configured administrative fields from an approved input. Microsoft's generic case-management documentation illustrates this workflow and a way to review its changes. That capability does not establish use at an aide agency or counseling office. Workers still verify the source, record observations responsibly and route exceptions and approvals under the organization's privacy and program policies."
+    },
+    {
+      "id": "first-job",
+      "question": "Who should test the work setting before accepting an offer?",
+      "answer": "If travel, short visits or distant supervision will stretch your schedule, test those details with a home care employer. If several open cases and documentation deadlines leave you drained, ask a rehabilitation program how it allocates caseloads and feedback. Someone switching from direct support may enjoy the relationship but dislike the slower pace of a plan. Check what a difficult day means at that employer and what support is available."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "U.S. occupation and entry evidence",
+      "links": [
+        {
+          "label": "O*NET Personal Care Aides",
+          "href": "https://www.onetonline.org/link/details/31-1122.00"
+        },
+        {
+          "label": "O*NET Rehabilitation Counselors",
+          "href": "https://www.onetonline.org/link/details/21-1015.00"
+        },
+        {
+          "label": "BLS grouped aide outlook handbook",
+          "href": "https://www.bls.gov/ooh/healthcare/home-health-aides-and-personal-care-aides.htm"
+        },
+        {
+          "label": "BLS Rehabilitation Counselors outlook handbook",
+          "href": "https://www.bls.gov/ooh/community-and-social-service/rehabilitation-counselors.htm"
+        },
+        {
+          "label": "BLS Occupational Requirements Survey for Personal Care Aides",
+          "href": "https://www.bls.gov/ors/factsheet/personal-care-aides.htm"
+        },
+        {
+          "label": "California counselor hiring example",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=492327"
+        }
+      ]
+    },
+    {
+      "id": "pay-credentials",
+      "title": "Employee wages, training and professional boundaries",
+      "links": [
+        {
+          "label": "May 2025 national wage table for Home Health and Personal Care Aides",
+          "href": "https://www.onetonline.org/link/localwages/31-1122.00"
+        },
+        {
+          "label": "May 2025 national wage table for Rehabilitation Counselors",
+          "href": "https://www.onetonline.org/link/localwages/21-1015.00"
+        },
+        {
+          "label": "BLS May 2025 OEWS methodology",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "U.S. Department of Labor direct care travel FAQ",
+          "href": "https://www.dol.gov/index.php/agencies/whd/direct-care/faq"
+        },
+        {
+          "label": "New York Personal Care Aide training guide",
+          "href": "https://healthweb-back.health.ny.gov/professionals/home_care/guide_to_operate_pcatp/docs/guide.pdf#page=4"
+        },
+        {
+          "label": "California home care registry",
+          "href": "https://www.cdss.ca.gov/inforesources/community-care/home-care-services/resources-for-home-care-aides"
+        },
+        {
+          "label": "CRC eligibility",
+          "href": "https://crccertification.com/get-certified/"
+        },
+        {
+          "label": "New York mental health counseling license",
+          "href": "https://www.op.nysed.gov/professions/mental-health-counselors/license-requirements"
+        }
+      ]
+    },
+    {
+      "id": "workflow",
+      "title": "Visit verification and vocational rehabilitation records",
+      "links": [
+        {
+          "label": "U.S. Code on EVV fields",
+          "href": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXIX-sec1396b.htm"
+        },
+        {
+          "label": "CMS on electronic visit verification",
+          "href": "https://www.medicaid.gov/medicaid/home-community-based-services/home-community-based-services-guidance-additional-resources/electronic-visit-verification"
+        },
+        {
+          "label": "Federal state vocational rehabilitation IPE rules",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title34-vol2/xhtml/CFR-2025-title34-vol2-part361-subpartB-subjectgroup-id621.html"
+        },
+        {
+          "label": "Texas VR provider referral (VR5000)",
+          "href": "https://www.twc.texas.gov/sites/default/files/vr/forms/vr5000-twc.pdf#page=1"
+        },
+        {
+          "label": "Texas guide for vocational rehabilitation applicants",
+          "href": "https://www.twc.texas.gov/sites/default/files/vr/pub/vr-guide-for-applicants-twc.pdf#page=8"
+        },
+        {
+          "label": "Microsoft case management software documentation",
+          "href": "https://learn.microsoft.com/en-us/dynamics365/customer-service/use/use-case-creation-agent"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,645 @@
+{
+  "pairId": "retail-loss-prevention-specialists-vs-stockers-and-order-fillers",
+  "locale": "zh-TW",
+  "title": "零售防損專員 vs 補貨與訂單揀貨員：同批貨少了幾件，該先核什麼？",
+  "shortTitle": "零售防損專員 vs 補貨與訂單揀貨員",
+  "description": "臺灣門市防損、補貨與電商揀貨工作比較。看盤點差異、補貨單、裝箱明細、缺件處理、設備訓練及門市與物流招聘待遇。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "門市發現帳上有貨，貨架和待出貨區的合計卻對不上。零售防損專員要核盤點差異、看是否有退貨或異動佐證，留下管理報告。補貨與訂單揀貨員先看手上的補貨單或訂單，確認貨品、數量和能否照原單交班。兩人可能同看一筆庫存，前者須說清哪些差異能證明、還缺什麼，後者須讓下一站收到可驗收的貨及明細。如果更願意查版本、問差異來源，就看防損。若喜歡把一張單在當班核成實際交貨，則看揀貨工作。",
+    "roleA": {
+      "badgeTitle": "零售防損專員",
+      "riasecLabel": "何倫 CER",
+      "aliases": "Retail Loss Prevention Specialists、零售稽核、防損人員。",
+      "keywords": "盤點差異單、稽核佐證、異常分類、待核異動"
+    },
+    "roleB": {
+      "badgeTitle": "補貨與訂單揀貨員",
+      "riasecLabel": "何倫 CRE",
+      "aliases": "Stockers and Order Fillers、門市理貨、電商物流中心理貨。",
+      "keywords": "補貨單、揀貨單、儲位、裝箱明細單"
+    },
+    "interviewBoundaryTitle": "面試可以問兩張單",
+    "interviewBoundaryQuestions": [
+      "出現帳貨不符，防損要留哪幾種原始文件，誰有權批准帳量調整？",
+      "交班會驗貨、覆核及寫裝箱明細嗎？缺件的訂單由誰決定暫留或替代？"
+    ],
+    "riasecBoundaryNote": "何倫碼可拿來比較核帳、實作與門市協調三種興趣。操作設備的訓練、資料權限與雇主徵才條件要另核。"
+  },
+  "topology": {
+    "title": "同一批進貨，兩份不同的交件",
+    "summary": "給防損的差異單要能追溯，給揀貨的明細要能核實交付。接班先找原批次、規格與現行版次。",
+    "ariaLabel": "盤點差異報告與補貨、訂單出貨的兩路交件",
+    "leftZoneTitle": "防損專員看差異",
+    "leftSteps": [
+      {
+        "title": "對齊盤點時間",
+        "detail": "查詢帳列與實點是否為同一截點。分辨還在等入帳的單、已核品與待驗退回。"
+      },
+      {
+        "title": "整理稽核佐證",
+        "detail": "用原始文件說出能核的差異及例外。出貨確認、報損和庫位調整要各自留記錄。"
+      },
+      {
+        "title": "留下改善提報",
+        "detail": "交待核異動及下次確認時間。對成因或帳務處置沒有足夠證明時，回報權責人而不先改帳。"
+      }
+    ],
+    "centerZoneTitle": "在庫存資料上相遇",
+    "upperBridge": {
+      "title": "一起核對的欄位",
+      "line1": "商品代碼、版次、數量、單位與點數時間先一致。",
+      "line2": "證明差異存在和將某單放行，要分別檢查。"
+    },
+    "lowerBridge": {
+      "title": "未准的事項回報",
+      "line1": "若要改帳、改單或更換品項，要經指定主管核准。",
+      "line2": "未完成、異常及待核事項分開標，照原授權交班。"
+    },
+    "rightZoneTitle": "補貨及揀貨人員看訂單",
+    "rightSteps": [
+      {
+        "title": "把訂單讀成當班工作",
+        "detail": "依補貨單或揀貨單確認原品、數量、儲位與出貨批次。門店補貨和物流中心裝箱都有各自的交付。"
+      },
+      {
+        "title": "點貨、驗貨及集貨",
+        "detail": "按指定流程核對實物和資料。短少、破損及錯品列入值班紀錄，不能只看系統顯示。"
+      },
+      {
+        "title": "拿明細交下一站",
+        "detail": "已核商品與裝箱明細一併交接，對尚未批准的替代或例外，保留狀態並送主管。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "盤點日與截單日前，各有八個比較點",
+    "summary": "兩職都需要數字正確。防損的查證耗時間，揀貨的重複工作和截單也帶來壓力。用一線工具及交付物看責任差在哪裡。",
+    "roleAColumn": "A｜零售防損專員",
+    "roleBColumn": "B｜補貨與訂單揀貨員",
+    "expandButtonLabel": "展開三行",
+    "collapseButtonLabel": "收起三行",
+    "hybridRoleNote": {
+      "prefix": "小門店可能一人兼點貨、補貨和報盤點差異，工作各有對應紀錄。",
+      "linkLabel": "查看補貨與訂單揀貨員職業檔案",
+      "href": "/zh-TW/career/jobs/stockers-and-order-fillers",
+      "suffix": "。在面試問清楚當班要交什麼、誰覆核和誰能核准異動。"
+    },
+    "rows": [
+      {
+        "id": "deliver",
+        "dimension": "主要交付",
+        "roleA": "交盤點差異單、佐證、初步分類及改善追蹤，能讓別人回到貨號與同期原單。門市差異成立不表示已找出原因。",
+        "roleB": "交正確的補貨貨品或訂單出貨商品，附裝箱明細單與例外交接。品項、數量及現行版本須可由下一站核對。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具與材料",
+        "roleA": "用例外報表、盤點差異單、退貨或異動記錄，按同一時點和單位重比。工具找出不同資料，證據還要人核。",
+        "roleB": "用補貨單、揀貨單、儲位標籤、倉儲管理系統和裝箱明細。更正錯誤記錄、位置和系統欄位須依實際作業規則及權限。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "可決定的責任",
+        "roleA": "整理並提交差異及佐證。帳量修正、報銷或新增資料取用依分工提報，有適用目的與核准才進下一步。",
+        "roleB": "按當班授權備貨、點貨和交箱。缺貨或破損要留待核，替代、帳量調整及例外放行由對應主管或訂單權責人員核准。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "主要場域和週期",
+        "roleA": "直聘可能是店端防損、區域門市稽核或零售內控。需要跟著盤點週期、主管覆核及店端回覆辦，具名區域樣本可能出差。",
+        "roleB": "門市要把貨移到指定補貨區，物流中心照排程接收或送到各站。電商理貨從訂單截點追進度，分店班帶與倉儲班別查各自公告。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "得在門市追缺單，有時要重算或填差異說明。若不擅長耐心追事或不喜歡案件暫未結清，容易被反覆回報的工作消耗。",
+        "roleB": "站立、行走、搬運及重複核品需要體力和專注。有訂單截點的工位須在當班完成核貨與交接。若無法配合早班、假日、體力工作或揀裝節奏，宜先核實班表和工具支援。",
+        "defaultVisible": true
+      },
+      {
+        "id": "metric",
+        "dimension": "怎麼判斷交得好",
+        "roleA": "用同期應覆核的品項做分母，另列核實差異及尚缺佐證。少算一筆待核會讓週報看起來較好，但備查時接不上原單。",
+        "roleB": "以原定的訂單筆數或應備件數看達成，分開貨到場、通過覆核及可以出貨。避免把箱數與件數當同一口徑。",
+        "defaultVisible": false
+      },
+      {
+        "id": "transition",
+        "dimension": "轉入背景與任用條件",
+        "roleA": "門市營運或存貨管理可累積辨認差異的經驗。屈臣氏案例還要求大專及相關工作經歷，實際核對職缺資歷。",
+        "roleB": "勞動部職能基準能看出從進倉、儲位到揀出所需技能。雇主是否要求專科或不同設備訓練，依實際職務查。補貨工作不必然含操作堆高機。",
+        "defaultVisible": false
+      },
+      {
+        "id": "handoff",
+        "dimension": "誰接手例外",
+        "roleA": "由門市補齊原始資料，請庫存、營運或稽核主管確認。交次日承辦前可按批次列待查文件與下個核對時間。",
+        "roleB": "拿系統和訂單的同版資料，讓複核人驗明細，再交下一站。有欠件、替代或錯品疑義，請訂單主管定案並記錄後續動作。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "貨到了，帳還沒對上",
+    "summary": "發現一份帳量與一份揀貨數不一致，先分清問題在哪張單、誰可照原流程交付。別讓一個還在等核准的品項拖成整批結案。",
+    "triggerLabel": "點收和截單前的交接：",
+    "triggerBody": "到貨表有未上帳的退回品，補貨單也有兩項還找不到對應儲位。晚班要知道哪些單據可辦、哪些要明早追。",
+    "triggerCaveat": "同一批貨可有幾種例外。帳差不證明少拿或多拿，未找到同規格貨品也不能任意補上替代品。",
+    "rows": [
+      {
+        "stage": "按批次查盤點資料",
+        "roleLabel": "零售防損專員",
+        "tone": "roleA",
+        "verifiedFacts": "看得到原盤點、退回及補貨記錄的文字、版次、時間與目前已核件。可先區分帳面和實物數量。",
+        "openGaps": "還沒有補齊適用的異動文件，差異成因及誰造成都未證明。",
+        "actionAndApproval": "交待核差異和需要的原始文件給主管，註明哪一筆允許為內部覆核登記。要修帳仍由負責庫存帳務的人員或主管核准，再交指派者。"
+      },
+      {
+        "stage": "按原單交核過的貨",
+        "roleLabel": "補貨與訂單揀貨員",
+        "tone": "roleB",
+        "verifiedFacts": "可按當班記錄和現有明細核已揀出並覆核的件數，說明是否仍缺貨或見到不符品。",
+        "openGaps": "訂單是否允許換品或部分交付，要看主管確認的版次或其他正式依據。現場想得到的替代品沒有自動變成可用。",
+        "actionAndApproval": "依當班授權交已核相符的貨及明細。將短少、不符狀態交訂單主管裁定，批准後由指派揀貨員更新並讓接班核對。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交件能重新點算",
+    "recoveryAcceptanceCriteria": "已完成貨件可以回到現行版次、品項和實點。差異單有原單及責任窗口，不能補證的事情保留待核。若核准換品或修帳，能追核准時間和執行人。",
+    "defenseLayerNote": "盤點差異只取完成查證所需的商品資訊。涉及訂戶姓名、聯絡資料或店內可識別資料，依作業目的、身分與授權處理。紙面作品用自編代碼即可。"
+  },
+  "payAndCerts": {
+    "title": "薪資怎麼算，哪些工作另有設備條件",
+    "summary": "門店多看實際班表，物流中心則有不同全時與兼職安排；防損與揀貨的官方統計多落寬群。先核雇主業務及書面給付。",
+    "salaryHeading": "只從可對齊的臺灣薪資看起",
+    "salaryBody": "勞動部表 3 有存貨事務人員、含理貨員的勞力工，以及建築物管理員、保全及警衛群。表 9 的零售業以及表 10 的倉儲業仍是相鄰寬群。沒有本頁兩個固定職名的同城同級數值，不能拿勞力工或保全群各一欄相減。調查是全時資料，114 年 7 月的經常性薪資以新臺幣元列，113 年全年所得用新臺幣萬元。\n\n台灣屈臣氏區域防損樣本是面議，刊載經常性薪資達四萬元或以上，並須出差。IKEA 新莊門市例為長期兼職，時薪 196 至 202 元，早班時帶內每日排四至八小時；觀音物流例為全職，月薪 30,000 至 40,000 元。地點、聘用、工時與責任差異都會改變可計的固定收入與加班，這些是職缺案例。\n\n比較兩份同城同級聘用時，先確認底薪或基本時薪、每週保障工時、班次與聘期。把門市出差、卸貨前準備、晚間或週末加給及變動獎金分列，確認各自是否有條件。用書面保證的同一段期間換算，別把當月可能排到的時數當保障薪資。",
+    "certs": [
+      {
+        "name": "理貨基準｜盤點、儲位及裝箱明細",
+        "officialScope": "電商物流中心理貨員的 iCAP 職能基準列進倉點貨、存貨管理、按訂單揀集出貨與瑕疵商品處理。",
+        "workplaceBoundary": "這是對能力與交付物的公開參照。門市補貨與物流中心依單出貨，用戶與工作時段可能不同，雇主也各有學歷及職務門檻。",
+        "verificationTips": "先向雇主確認補貨、入庫與出貨各占班表多少、哪種工具及訓練由公司提供。",
+        "officialLinks": [
+          {
+            "label": "勞動部 iCAP｜電商物流中心理貨員",
+            "href": "https://icap.wda.gov.tw/File/datum/112019001v1.pdf#page=3",
+            "note": "第 1–3 頁進倉點貨、盤點、出貨與裝箱明細。"
+          },
+          {
+            "label": "勞動部 iCAP｜115 年 11 月職能基準一覽",
+            "href": "https://icap.wda.gov.tw/ap/get_file.php?c=%E8%81%B7%E8%83%BD%E5%9F%BA%E6%BA%96%E4%B8%80%E8%A6%BD%E8%A1%A8.pdf&e=20261103152807.pdf&t=download#page=17",
+            "note": "第 684 列電商物流中心理貨員。"
+          },
+          {
+            "label": "IKEA 臺灣｜人才招募",
+            "href": "https://www.ikea.com.tw/zh/working-at-the-ikea-group/available-jobs",
+            "note": "說明門店補貨與物流中心的任務。"
+          }
+        ]
+      },
+      {
+        "name": "堆高機｜特定設備的訓練與指派",
+        "officialScope": "法規要求，操作荷重一公噸以上堆高機須受特殊作業安全衛生教育訓練，雇主應指派合乎規定的人員。",
+        "workplaceBoundary": "是否要符合該訓練與指派，取決於實際使用的機具和工作內容。拿補貨單、理貨或行政建檔的職名本身不能決定。",
+        "verificationTips": "問清當班會碰哪一類設備、用人條件與必要訓練，勿把雇主偏好一概當法定要求。",
+        "officialLinks": [
+          {
+            "label": "法規資料庫｜職業安全衛生設施規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+            "note": "第一百二十六條，荷重一公噸以上堆高機的指派條件。"
+          },
+          {
+            "label": "勞動部｜職業安全衛生教育訓練規則",
+            "href": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=14&id=FL015022",
+            "note": "第十四條的特殊作業訓練。"
+          },
+          {
+            "label": "台灣就業通｜IKEA 新莊後勤兼職樣本",
+            "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=2515935&HIRE_ID=14667671&R2=11",
+            "note": "工作代碼 14667671，補貨、點貨、時薪及排班。"
+          }
+        ]
+      },
+      {
+        "name": "零售防損｜保全人員與內部稽核分開",
+        "officialScope": "依法許可的保全業聘人執行保全業務，有名冊審查等規定。企業直聘防損案例可包括內部稽核、報表分析及門市督導。",
+        "workplaceBoundary": "依法核對業務、雇主及授權。受委託保全人員的法定查核及訓練，不因一份門市職缺有「防損」便直接適用。",
+        "verificationTips": "應徵時確認僱用者、現場主責、資料可取用範圍與差異處理簽核。",
+        "officialLinks": [
+          {
+            "label": "法規資料庫｜保全業法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080081",
+            "note": "第三、五、十至十之二條，供判別受僱保全業務。"
+          },
+          {
+            "label": "台灣屈臣氏｜區域防損職務",
+            "href": "https://www.1111.com.tw/job/132841098/?mid=searchlist",
+            "note": "115 年區域門市例外報表與稽核樣本。"
+          },
+          {
+            "label": "法規資料庫｜零售業個資維護辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0080062",
+            "note": "第三、五、七、九條，適用、報告及人員權限。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "問一週中的三件實務",
+    "interviewChecklistQuestions": [
+      {
+        "label": "交班",
+        "question": "截單前有短少時，誰決定改單，怎麼留下一班看得見的紀錄？"
+      },
+      {
+        "label": "工時",
+        "question": "預備理貨和收班後的盤點如何計時？週末排班或防損外出怎麼計薪？"
+      },
+      {
+        "label": "續做",
+        "question": "常見差異由哪個主管覆核？新人有機會接完盤點差異或整份訂單嗎？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "你更想解帳差，還是把訂單交出去？",
+    "summary": "把自己放進交班時段。列需要的工具、擅長的核對方法，以及哪些工作條件會讓你很難持續。",
+    "skillsHeading": "看得見的工作技能",
+    "conditionsHeading": "考慮班表與環境",
+    "skillsOptions": [
+      {
+        "id": "audit",
+        "track": "roleA",
+        "label": "盤點差異能回到原文件",
+        "summary": "會追當期實點時刻、品項、單位與退回記錄，把能解釋的事和缺佐證的原因分開。",
+        "interviewQuestions": [
+          "有幾種常見報表，我會先跟哪一個窗口核對？"
+        ]
+      },
+      {
+        "id": "check",
+        "track": "roleB",
+        "label": "拿一次交件把品項核完",
+        "summary": "用揀貨單核品項、件數及裝箱明細，短少另列，仍可讓下一班回到同一版本。",
+        "interviewQuestions": [
+          "整單驗貨和交貨時會由誰覆核？"
+        ]
+      },
+      {
+        "id": "basic",
+        "label": "判斷何時只能回報",
+        "summary": "面對不符品或帳量，照核定內容處理。談不了解的原因時保留待查、找到能簽准的人。",
+        "interviewQuestions": [
+          "兩種例外的核准人和執行人是否不同？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "twocycle",
+        "track": "roleA",
+        "label": "接受來回查門市單據",
+        "summary": "差異率要在盤點及會議前更新，仍可能有久未補件。查工作是否跨點、如何分配任務及現場支援。",
+        "interviewQuestions": [
+          "盤點後的補件會走到什麼時候，輪到我去哪裡？"
+        ]
+      },
+      {
+        "id": "physical",
+        "track": "roleB",
+        "label": "配合站走搬和截單",
+        "summary": "問每天站立搬運多久、開店前或假日班次如何排，以及實際能用哪些輔助工具和訓練。",
+        "interviewQuestions": [
+          "缺人時需要連續調到不同班嗎？有何交接程序？"
+        ]
+      },
+      {
+        "id": "position",
+        "label": "瞭解職缺是否兼任",
+        "summary": "門市小組可能同時補貨、協助領貨和點數；也可能做例外報表。先看重複工作比例，再問何時可接完整交件。",
+        "interviewQuestions": [
+          "一週是幾天前場、幾天後場或支援店務？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "可用沒有顧客資料的例子說明庫存資料怎麼核和追更嗎？",
+      "新人可以接手哪種完整工作？若有缺件，下一站用什麼資料驗收？"
+    ],
+    "crossTrackNote": "如果喜歡貨品流程卻想減少長時間搬運，可查同一雇主的庫存文書與稽核分工。實際班表、地點與工作內容要分開看。",
+    "offlinePrintHint": "印一張品項差異表和一張揀貨回單，只用自訂代碼練紙面交接。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "離線試做｜同車貨的盤點與出貨交接",
+    "summary": "任選一軌，約五分鐘。用紙上差異單和裝箱表交班，讓人能重算兩組不同的數量。題目只用自編資料。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開原件參考：",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "離線事實卡：",
+    "publicLinks": [
+      {
+        "label": "台灣屈臣氏｜區域防損職務",
+        "href": "https://www.1111.com.tw/job/132841098/?mid=searchlist",
+        "note": "115 年區域門市例外報表與稽核樣本。"
+      },
+      {
+        "label": "勞動部 iCAP｜電商物流中心理貨員",
+        "href": "https://icap.wda.gov.tw/File/datum/112019001v1.pdf#page=3",
+        "note": "第 1–3 頁進倉點貨、盤點、出貨與裝箱明細。"
+      }
+    ],
+    "factSummary": "交接單 AC-52 第二版，十二月十二日十五時。防損這批有九個品項應覆核，七個已有原單且覆核完成，一個退貨單待補，一個待查帳實時點。上期另有兩個品項，已排除。內控主管已准防損人員交七項匿名摘要給盤點主管，尚未批准改帳。改帳須庫存主管核定，由指定帳務承辦更新。\n\n原訂這批應備十二件商品，九件已揀且品質核對相符，兩件短少，一件是錯規格。物流值班主管已准當班揀貨員只交九件及裝箱明細。錯規格品不得替代，若要更換須訂單主管先核，再由指定揀貨員更新明細。目前沒有替代核准。",
+    "taskA": {
+      "title": "交盤點差異摘要",
+      "instruction": "寫單號、時點、版次及兩種分母。分開本期退貨／時點未核與上期排除的品項，交代摘要授權、改帳核准及執行。"
+    },
+    "taskB": {
+      "title": "交當班裝箱明細",
+      "instruction": "寫單號、時點、版次及兩組完成量。區分短缺與錯規格，寫清當班准交的範圍及替代的核准和執行角色。"
+    },
+    "rubricTitle": "兩軌的核對規則",
+    "rubricHeading": "共用加所選軌：",
+    "rubricPassRule": "任選一軌，共用兩點及本軌兩點皆須符合。",
+    "rubricItems": [
+      "共用一：單號、時點和版次齊，兩個數各用自己分母及單位。",
+      "共用二：待查、短少和錯規格不能算完成，也不能推定人員責任。",
+      "A軌一：退貨缺單、時點待查各一項，上期兩項排除。",
+      "A軌二：匿名摘要已准交盤點主管，改帳未准；庫存主管核後由帳務承辦辦理。",
+      "B軌一：短少兩件、錯規格一件各列。",
+      "B軌二：當班揀貨員已准交九件並附明細；替代未准，訂單主管核後由指定揀貨員更新。"
+    ],
+    "sampleAnswerALabel": "盤點軌樣答：",
+    "sampleAnswerA": "AC-52 第二版，十二月十二日十五時，本期覆核七／九個品項，揀貨合規九／十二件。退貨單缺、帳實時點待查各一項，上期兩項不計本期分母。異常不算完成，原因及人員責任待查。防損人員獲內控主管核准，交匿名摘要給盤點主管。改帳未准，庫存主管審定後由指定帳務承辦辦。",
+    "sampleAnswerBLabel": "揀貨軌樣答：",
+    "sampleAnswerB": "AC-52 第二版，十二月十二日十五時。合規九／十二件，兩件短少、一件錯規格。當期覆核七／九個品項。異常不算完成，不據此判責。當班揀貨員依物流值班主管已准的範圍交九件及明細。替代未准，訂單主管核後由指定揀貨員更新裝箱明細。"
+  },
+  "tools": {
+    "title": "從一份工作條件做下一步比較",
+    "summary": "挑自己最想確認的交件、班表或能力，再安排面試要問的事。",
+    "profileLinksLabel": "完整職業檔案",
+    "cards": [
+      {
+        "id": "riasec",
+        "badge": "先看興趣",
+        "meta": "何倫職業興趣測驗 60 題",
+        "tone": "neutral",
+        "title": "想多處理數字還是貨品",
+        "description": "用一筆帳差和一張出貨表確認哪一種工作比較願意持續做。",
+        "purposeHint": "寫一件願意投入的任務。",
+        "ctaLabel": "看何倫興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "style",
+        "badge": "看工作方式",
+        "meta": "職涯規劃與工作風格測驗 94 題",
+        "tone": "accent",
+        "title": "比較截單、排班和查核時間",
+        "description": "把當班重複核品、門市往返、追補件放進真實一週的時間。",
+        "purposeHint": "把最難配合的條件記下來。",
+        "ctaLabel": "看職涯與工作風格",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "再看一組",
+        "meta": "職業對比工具",
+        "tone": "roleB",
+        "title": "換成不同的門市或物流工作",
+        "description": "從不同職務看誰顧帳量、誰負交貨責任。",
+        "purposeHint": "選兩份條件可查的工作。",
+        "ctaLabel": "換一組職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面試準備",
+        "meta": "職涯興趣工作表",
+        "tone": "roleA",
+        "title": "把會看單據寫成實例",
+        "description": "列出你想問的工具訓練、簽准及下一班驗收方式。",
+        "purposeHint": "從一份原始招聘開始。",
+        "ctaLabel": "開啟職涯興趣工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinks": [
+      {
+        "label": "零售防損專員",
+        "href": "/zh-TW/career/jobs/retail-loss-prevention-specialists"
+      },
+      {
+        "label": "補貨與訂單揀貨員",
+        "href": "/zh-TW/career/jobs/stockers-and-order-fillers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "core",
+      "question": "同時要盤點和補貨，可以只用一張表交班嗎？",
+      "answer": "同一批貨可以用一致代碼，但盤點是對帳和實點，出貨是按訂單確認貨品及數量。把跨期、待核、可交和例外放在可區分的欄，才不會讓下一班重做。"
+    },
+    {
+      "id": "gap",
+      "question": "發現少貨，防損要怎麼說明？",
+      "answer": "先說哪一版、哪個截點、什麼單位的量不一致，缺了什麼原始資料。一筆盤點差異有多種可能原因，不能用未稽核的分類指認誰有責任。"
+    },
+    {
+      "id": "training",
+      "question": "入理貨行一定要有堆高機訓練嗎？",
+      "answer": "依實際分配設備。荷重一公噸以上堆高機有專門訓練和雇主指派條件。門市補貨或依單揀貨未必用到，同名職缺不保證用同工具。"
+    },
+    {
+      "id": "handoff",
+      "question": "門市補貨和倉配的揀貨一樣嗎？",
+      "answer": "都要核商品和數量。補貨重點是正確入位和貨架銜接；倉配則要符合訂單、驗貨、裝箱及出貨交接。小門店和大量出貨班的工作安排也會變。"
+    },
+    {
+      "id": "pay",
+      "question": "防損和補貨揀貨的薪資怎麼折算？",
+      "answer": "先辨是月薪還是時薪，再問差旅、早晚班、加班或績效給付怎麼算。職級問是依門市覆核責任、出貨整批驗收或設備訓練評定。若職缺只要求輸入報表或反覆揀單，確認新人能否接差異調查或整張單的驗貨交件。同城同級可按書面保障月數與工時比固定收入，逐筆另列班別、外勤和有條件獎金。"
+    },
+    {
+      "id": "tools",
+      "question": "2026 年 AI 或數位工具能代替點貨和差異核准嗎？",
+      "answer": "倉儲管理系統可記錄出入與輔助比對，彙整工具能標缺欄與回報未填。破損、少件、批准替代與修正庫存須依實際覆核及權責。雙職缺少可證的同任務 AI 成效數字。"
+    },
+    {
+      "id": "prepare",
+      "question": "轉職時先帶什麼紙面作品？",
+      "answer": "可以帶以自編品號做的揀貨回單、裝箱明細或差異摘要，請人照原始單據重算。若職缺有設備要求，另帶有效的訓練或資格證明。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "固定職種與工作方向",
+      "links": [
+        {
+          "label": "O*NET｜零售防損專員",
+          "href": "https://www.onetonline.org/link/summary/33-9099.02",
+          "note": "固定職種範圍。"
+        },
+        {
+          "label": "O*NET｜補貨與訂單揀貨員",
+          "href": "https://www.onetonline.org/link/summary/53-7065.00",
+          "note": "固定職種類別。"
+        },
+        {
+          "label": "勞動部 iCAP｜電商物流中心理貨員",
+          "href": "https://icap.wda.gov.tw/File/datum/112019001v1.pdf#page=3",
+          "note": "第 1–3 頁進倉點貨、盤點、出貨與裝箱明細。"
+        },
+        {
+          "label": "勞動部 iCAP｜115 年 11 月職能基準一覽",
+          "href": "https://icap.wda.gov.tw/ap/get_file.php?c=%E8%81%B7%E8%83%BD%E5%9F%BA%E6%BA%96%E4%B8%80%E8%A6%BD%E8%A1%A8.pdf&e=20261103152807.pdf&t=download#page=17",
+          "note": "第 684 列電商物流中心理貨員。"
+        }
+      ]
+    },
+    {
+      "id": "employers",
+      "title": "臺灣門市和物流場域",
+      "links": [
+        {
+          "label": "台灣屈臣氏｜區域防損職務",
+          "href": "https://www.1111.com.tw/job/132841098/?mid=searchlist",
+          "note": "115 年區域門市例外報表與稽核樣本。"
+        },
+        {
+          "label": "IKEA 臺灣｜人才招募",
+          "href": "https://www.ikea.com.tw/zh/working-at-the-ikea-group/available-jobs",
+          "note": "說明門店補貨與物流中心的任務。"
+        },
+        {
+          "label": "台灣就業通｜IKEA 新莊後勤兼職樣本",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=2515935&HIRE_ID=14667671&R2=11",
+          "note": "工作代碼 14667671，補貨、點貨、時薪及排班。"
+        },
+        {
+          "label": "IKEA｜觀音物流中心理貨樣本",
+          "href": "https://www.1111.com.tw/job/103730437/?agent=newsWeb",
+          "note": "115 年 12 月雇主刊載，揀貨驗貨、裝箱和月薪。"
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "資料和設備規範",
+      "links": [
+        {
+          "label": "法規資料庫｜保全業法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080081",
+          "note": "第三、五、十至十之二條，供判別受僱保全業務。"
+        },
+        {
+          "label": "法規資料庫｜個人資料保護法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021",
+          "note": "第五、十九、二十條，目的、依據及必要範圍。"
+        },
+        {
+          "label": "法規資料庫｜零售業個資維護辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0080062",
+          "note": "第三、五、七、九條，適用、報告及人員權限。"
+        },
+        {
+          "label": "法規資料庫｜職業安全衛生設施規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+          "note": "第一百二十六條，荷重一公噸以上堆高機的指派條件。"
+        },
+        {
+          "label": "勞動部｜職業安全衛生教育訓練規則",
+          "href": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=14&id=FL015022",
+          "note": "第十四條的特殊作業訓練。"
+        }
+      ]
+    },
+    {
+      "id": "salary",
+      "title": "勞動部職類薪資原表",
+      "links": [
+        {
+          "label": "勞動部｜表 3 全體業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "存貨事務、理貨合併及保全合併職群。"
+        },
+        {
+          "label": "勞動部｜表 9 批發及零售業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435009.ods",
+          "note": "對應零售寬群，非本頁兩職精確薪資。"
+        },
+        {
+          "label": "勞動部｜表 10 運輸及倉儲業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435010.ods",
+          "note": "AD:AF 倉儲業的存貨及理貨合併群。"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 天雙軌紙上作品",
+    "title": "四週整理一批貨的不同記錄",
+    "summary": "用 iCAP 公開欄位和自編品號練重算與交接。只做紙本或離線文件，不接觸真人、貨品、門店或設備。",
+    "tracks": [
+      {
+        "id": "loss",
+        "title": "防損報表",
+        "badge": "防損報表",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "寫六個品項的點收與帳面紀錄，統一批次單位和時點。用自編代碼標哪幾個有差異。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "做一張現值與前次的差異報表，附補件狀態、退貨文件或待核異動。讓別人確認分母沒有重複。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "練兩份更正申請，把已准覆核與尚未批准改帳分列。請另一人按日期及原單找出權責窗口。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交一份盤點小結，附三張原單索引、一份還缺的紀錄和一個接班日時。保留能追到原差異的線索。"
+          }
+        ]
+      },
+      {
+        "id": "flow",
+        "title": "補貨與訂單",
+        "badge": "補貨與訂單",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "自擬五張訂單與一張儲位對照表，按品項、規格與數量做紙上揀貨清單。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "模擬點貨、缺件及破損各一種，用件數對一份裝箱明細，讓同伴重算可以交的批次。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "做替代判斷卡，標確定核准或待核，寫核准者及實際執行人。未核的貨件留著等下一位。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "用兩張模擬的出貨回單比較截點與完成率，整理一頁交班及料件差異，不填任何訂戶身分。"
+          }
+        ]
+      }
+    ]
+  }
+}

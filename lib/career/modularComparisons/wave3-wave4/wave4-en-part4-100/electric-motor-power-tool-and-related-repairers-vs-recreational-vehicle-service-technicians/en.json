@@ -1,0 +1,662 @@
+{
+  "pairId": "electric-motor-power-tool-and-related-repairers-vs-recreational-vehicle-service-technicians",
+  "locale": "en",
+  "title": "Motor and Power Tool Repairer vs. RV Service Technician: Component Bench or Coach Bay?",
+  "shortTitle": "Motor Repairer vs. RV Service Technician",
+  "description": "Compare motor repair and RV service in the U.S. by what you fix, who clears the job, training, pay and a five-minute paper record check.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A camper returns with a water pump complaint. The motor bench gets a tagged component, while the dealer bay keeps the work order for the coach. A motor or power tool repairer investigates and documents the returned item. An RV service technician follows the complaint through the vehicle and records what the assigned system still needs. Pick a bench role if you want more depth on individual motors or tools. Pick a coach bay if you want to switch between vehicle systems and track how the service work affects a customer’s whole vehicle. A dealer may advertise a pre-delivery station, a diagnostic role or a mix of both. Find out which record the technician personally hands back.",
+    "roleA": {
+      "badgeTitle": "Send back an identified component",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Electric motor mechanic, motor winder and power tool repair technician are reported titles.",
+      "keywords": "serial number, nameplate, service invoice"
+    },
+    "roleB": {
+      "badgeTitle": "Explain an installed-system result",
+      "riasecLabel": "Holland RCI",
+      "aliases": "RV technician and recreational vehicle service technician name vehicle service work. Pre-delivery inspection technician is a narrower employer role.",
+      "keywords": "VIN, coach, PDI, dealer management system, warranty authorization"
+    },
+    "interviewBoundaryTitle": "Get clear on the scope before you take the job",
+    "interviewBoundaryQuestions": [
+      "Will I follow an individual component from intake to reviewed result, or work mainly on a single task at the bench?",
+      "Which work-order lines will I own, and which activities go to chassis, propane or other designated technicians?"
+    ],
+    "riasecBoundaryNote": "These profiles share Realistic, Conventional and Investigative interest preferences. Interest describes what may draw you to the work. It cannot establish training, qualification or readiness for a shop assignment."
+  },
+  "topology": {
+    "title": "From a component tag to a coach record",
+    "summary": "The common object is a customer complaint that can involve a motor. It travels through different evidence chains. One chain follows a serial number. The other follows a vehicle and a work-order line.",
+    "ariaLabel": "Two three-step records paths for repair and RV service joined by an example pump component",
+    "leftZoneTitle": "Component repair",
+    "rightZoneTitle": "Coach service",
+    "centerZoneTitle": "One service return",
+    "leftSteps": [
+      {
+        "title": "Start with the tagged item",
+        "detail": "Compare the customer’s complaint with the model, nameplate and serial. Intake separates why the unit was sent in from the condition the shop has actually documented."
+      },
+      {
+        "title": "Document the assigned work",
+        "detail": "The bench record collects findings, approved scope and the shop’s review evidence. A service invoice can summarize work or cost while the technical report holds the identifying details needed for review."
+      },
+      {
+        "title": "Submit the component result",
+        "detail": "The service lead can clear the component report within the assigned job. Send the recorded limits with the result so the next technician can see what evidence travels with that particular unit."
+      }
+    ],
+    "upperBridge": {
+      "title": "The vendor report covers one unit",
+      "line1": "Match serial and scope before using it as evidence.",
+      "line2": "Keep the original report with the vehicle case."
+    },
+    "lowerBridge": {
+      "title": "The dealer record covers what happened on the vehicle",
+      "line1": "Match the line to the VIN and the authorized job.",
+      "line2": "Preserve any remaining work or review separately."
+    },
+    "rightSteps": [
+      {
+        "title": "Identify the vehicle and work line",
+        "detail": "Connect the VIN, model documents, concern and authorized scope. Some components have their own identifiers, so keep the vehicle and component references distinct."
+      },
+      {
+        "title": "Coordinate the assigned systems",
+        "detail": "Record findings and parts, and flag work that belongs with another specialist. A service advisor may document customer consent for a scope change and separately check whether the warranty payer will cover it."
+      },
+      {
+        "title": "Prepare the handoff for review",
+        "detail": "A service work order can cover repairs, parts, labor and review status. A pre-delivery inspection has its own scope. Match every claimed completion to the record the shop expects."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What each job asks you to own",
+    "summary": "Start with the records, employers, tools and people who decide when a case moves on. Expand for the working conditions and costs of getting started.",
+    "roleAColumn": "Motor and power tool repairer",
+    "roleBColumn": "RV service technician",
+    "expandButtonLabel": "Show 3 more rows: working conditions, entry and pay",
+    "collapseButtonLabel": "Hide 3 rows: working conditions, entry and pay",
+    "rows": [
+      {
+        "id": "out",
+        "dimension": "What you deliver",
+        "roleA": "A component with a service order that gives the correct identity, the work done and the results or limits of any shop verification. The return can be a small power tool, a motor for industrial equipment or another electrical assembly. The record should preserve the received symptom separately from any finding.",
+        "roleB": "A vehicle-linked work order covering the completed line items and any remaining work. An RV dealer can have a technician check a coach before delivery, service a specific interior or utility system, or route chassis work separately. A work order can connect customer instructions, parts and evidence from several benches.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Where the work comes from",
+        "roleA": "Independent industrial motor service firms and manufacturer tool-service channels work from customer returns, shop repair scopes or warranty referrals. Bosch’s U.S. service and parts paths are an example of the manufacturer route. A shop handling varied industrial motors can offer different experience from a warranty counter handling one product family.",
+        "roleB": "Dealers, specialized RV service shops and service operations that receive customer or warranty work are typical places to look. Published dealer examples include a dedicated pre-delivery inspection role and a service technician role with broader duties. Ask how those two streams are scheduled at your location.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and information around the work",
+        "roleA": "Nameplate identifiers, a parts list and service order keep the right evidence with the unit. EASA role descriptions include measurement instruments and hand tools. Larger motor work can involve bearing and winding records, while a tool-service job may center on a manufacturer model and parts diagram.",
+        "roleB": "A VIN, manufacturer parts or model documents, a bay work order, diagnostic tools and a dealer management system can all appear in a service assignment. The system record can also include customer concern and authorization. When a component vendor only supplies a serial-linked record, the coach case still needs a vehicle-linked record for the assigned line.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Who decides what can move on",
+        "roleA": "The bench technician documents what was observed and worked on. The designated service reviewer decides whether the record is complete for the agreed component scope, and the customer or receiving shop can have a separate acceptance step. A service invoice by itself supplies no installed-system evidence.",
+        "roleB": "The customer authorizes the work and scope changes. A warranty payer determines coverage and payment. The technician records the work and evidence, and the designated reviewer checks the result. An approval for payment leaves the shop’s technical review to its assigned owner.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Working conditions and trade-offs",
+        "roleA": "Bench work can involve close visual attention, awkward equipment handling, shop noise and jobs arriving with uneven records. Compare the share of repeated tool work with the variety and deadlines of industrial motor jobs. Clarify whether the role includes customer travel or lifting large assemblies.",
+        "roleB": "A coach bay can mean kneeling, working around interior spaces or moving between different kinds of work in the same unit. Part waits and pending approvals can interrupt the day. Compare a dedicated pre-delivery schedule with a role that adds troubleshooting, warranty callbacks or outdoor work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry routes and learning costs",
+        "roleA": "O*NET describes medium preparation for this occupation, which can come through vocational training, work experience or an associate degree. A service center may teach intake, documentation and supervised workshop tasks in stages. The tool-service and industrial motor routes have different scopes, so compare training hours against the job you actually want.",
+        "roleB": "O*NET places RV service technicians in Job Zone 1–2, with relatively little to some preparation. High school or a GED is the usual education in this zone, with exceptions. Read the specific employer’s requirements. A junior assignment can begin with preparation and inspection, then add diagnostics under supervision. RVTI distinguishes inspection, diagnostic and specialty training.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay",
+        "dimension": "Pay arrangements worth separating",
+        "roleA": "A bench job can have an hourly base with guaranteed hours, training pay or callout terms. A shop quote for labor and parts belongs to the customer transaction. For a job offer, compare guaranteed compensation and the way callbacks, documentation and travel are credited.",
+        "roleB": "Get the pay arrangement in writing. If compensation uses a credited job-hour or incentive plan, clarify how that measure is set and how paid time works when the shop is waiting for a part, warranty approval or reassignment. Keep the posted labor charge separate from personal earnings.",
+        "defaultVisible": false
+      }
+    ],
+    "hybridRoleNote": {
+      "prefix": "The ",
+      "linkLabel": "RV Value Mart pre-delivery service technician posting",
+      "href": "https://recruiting.paylocity.com/recruiting/jobs/Details/3926785/RV-Value-Mart-Inc/RV-Service-Technician-Pre-Delivery-Inspection",
+      "suffix": " combines vehicle inspection, documentation and coordination with service, parts and warranty staff. Inland Valley separately lists a service advisor who writes orders and tracks claims. Ask how your shop divides those responsibilities."
+    }
+  },
+  "incident": {
+    "title": "The same pump complaint has two incomplete records",
+    "summary": "Desk packet Q28 covers three component files and four coach work-order lines. The pump vendor and coach dealer each have one missing item for different reasons. Both need to preserve their own evidence boundary in the handoff.",
+    "triggerLabel": "Open record issue: ",
+    "triggerBody": "One bench file has a result sheet for a different serial. One coach line has a vendor result but no coach review. Evidence missing on either line stays open at the posted snapshot.",
+    "triggerCaveat": "The example uses invented identifiers and roles for a paper handoff. No review in the exercise gives permission to service, operate or move a vehicle.",
+    "rows": [
+      {
+        "stage": "Keep the right report with the component",
+        "roleLabel": "Motor repairer",
+        "tone": "roleA",
+        "verifiedFacts": "The component file has an identifying serial and a vendor document.",
+        "openGaps": "The document shows a different serial, so this file still lacks a matching result.",
+        "actionAndApproval": "Send an exception to the component supervisor. The assigned bench clerk records the supervisor’s approved disposition."
+      },
+      {
+        "stage": "Keep the coach line visible",
+        "roleLabel": "RV service technician",
+        "tone": "roleB",
+        "verifiedFacts": "The dealer received a vendor result; that is one item in the vehicle service record.",
+        "openGaps": "The required installed-system review is absent from the pump line.",
+        "actionAndApproval": "Send the open line to the RV service lead. The assigned service advisor records the approved disposition."
+      },
+      {
+        "stage": "Document what was cleared",
+        "roleLabel": "Both records",
+        "tone": "roleA",
+        "verifiedFacts": "The two exceptions belong to different lists.",
+        "openGaps": "The packet supplies neither a subsequent decision nor proof of actual operating readiness.",
+        "actionAndApproval": "Leave a named decision owner on each line. An approved correction or entry should point to its own new source and preserve when the record changed."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Close a record when its own review is documented",
+    "recoveryAcceptanceCriteria": "Attach a result tied to the right serial to the component file. For the coach line, attach the recorded vehicle-level review. Each designated recorder documents the separate approved decision and makes it identifiable in the next handoff.",
+    "defenseLayerNote": "A desk review resolves document gaps. A real shop owns later work, customer communication and any vehicle release decisions."
+  },
+  "payAndCerts": {
+    "title": "What the wages and credentials can tell you",
+    "summary": "National wage distributions give context. An individual offer needs a reliable work schedule, paid training and a clear assignment boundary.",
+    "salaryHeading": "May 2025 national OEWS covered employee wages",
+    "salaryBody": "RV service’s 75th percentile of $63,890 exceeds the $56,210 motor repair median. The motor repair median is higher, and the two distributions overlap. At the 10th, 25th, 50th, 75th and 90th percentiles respectively, the May 2025 U.S. BLS OEWS annual wages were $37,100, $45,190, $56,210, $69,090 and $85,200 for Electric Motor, Power Tool, and Related Repairers (49-2092). The matching Recreational Vehicle Service Technicians row (49-3092) was $36,120, $44,920, $52,000, $63,890 and $77,960. Each is a detailed occupation in the same national employee survey and period, using annual U.S. dollars. OEWS measures straight-time gross wages and excludes items such as overtime premiums, shift differentials and employer benefit costs. The $4,210 difference between medians describes these distributions, not a reason to expect that change in your own pay.\n\nA motor shop might offer an hourly wage with scheduled shifts and separate callout terms. An RV offer can also be hourly. If a dealer offers a job-hour or incentive arrangement, find out which hours are credited, what the base or guarantee covers, and whether a warranty job uses the same terms. For covered nonexempt employees, federal overtime generally applies at one and a half times the regular rate for hours worked beyond 40 in the workweek. Clarify what the written offer guarantees rather than counting every possible extra as income.\n\nCompare same-city offers with the same period. Convert the guaranteed hours and rate to cash, and then show variable pay separately under a low and a full schedule. Deduct tools, travel, tuition net of aid and other direct costs. On a calendar, mark when paid shop work starts and when a training term or loan payment comes due. Extend the comparison through year five with and without a documented wage step. Changes in pay should have an explicit assumption attached, whether the route starts with employer training, certificate courses or a longer program.",
+    "certs": [
+      {
+        "name": "RVTI inspection and diagnostic credentials",
+        "officialScope": "The RV Technical Institute separates Level 1 inspection, Level 2 diagnostic and later specialty training. Its FAQ describes written and practical exams and entry conditions.",
+        "workplaceBoundary": "The credential can support an employer assignment or manufacturer training path. It does not establish eligibility for every state-regulated activity or who may approve the vehicle handoff.",
+        "verificationTips": "Ask which level or specific work assignment the employer funds, how supervised practice is paid and who reviews your new work.",
+        "officialLinks": [
+          {
+            "label": "RV Technical Institute training levels",
+            "href": "https://www.rvti.org/career-path/training-levels"
+          },
+          {
+            "label": "RVTI certification and exam FAQ",
+            "href": "https://www.rvti.org/faqs"
+          }
+        ]
+      },
+      {
+        "name": "Vehicle air-conditioning certification",
+        "officialScope": "EPA Section 609 requires an approved training and certification path for servicing motor vehicle air conditioning for payment or barter. EPA distinguishes other equipment coverage under Section 608.",
+        "workplaceBoundary": "The coach can contain different kinds of equipment. The name of the vehicle alone does not tell you which air-conditioning rules apply. This comparison covers choosing a job, and its exercise contains paperwork only.",
+        "verificationTips": "For a vehicle A/C assignment, confirm the specific system and EPA program with the employer before you purchase a course.",
+        "officialLinks": [
+          {
+            "label": "EPA vehicle A/C technician certification",
+            "href": "https://www.epa.gov/mvac/section-609-technician-training-and-certification-programs"
+          },
+          {
+            "label": "EPA Section 608 and 609 overlap",
+            "href": "https://www.epa.gov/section608/section-608-and-section-609-overlap"
+          }
+        ]
+      },
+      {
+        "name": "State scope for an assigned repair or business",
+        "officialScope": "For regulated Texas LP-gas work, the Railroad Commission distinguishes individual activity certification and company licensing, including a Category M RV business scope. California BAR describes estimate and authorization documentation for covered automotive repair dealers and work.",
+        "workplaceBoundary": "The Texas example concerns regulated LP-gas activity, and the California example concerns covered repair transactions. Neither makes a general RV service title a license or authorizes a particular person to expand customer work.",
+        "verificationTips": "Look up the regulator for the activity and location, and check who may document a job change, approve it and perform it.",
+        "officialLinks": [
+          {
+            "label": "Texas Railroad Commission individual and company LP-gas requirements",
+            "href": "https://www.rrc.texas.gov/alternative-fuels/liquefied-petroleum-gas-propane/certification-and-company-licensing/"
+          },
+          {
+            "label": "Texas Railroad Commission Category M scope",
+            "href": "https://www.rrc.texas.gov/alternative-fuels/liquefied-petroleum-gas-propane/certification-and-company-licensing/licenses/categories/"
+          },
+          {
+            "label": "California BAR work-order and authorization guide",
+            "href": "https://bar.ca.gov/pdf/WriteItRight.pdf"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Three offer details that change the comparison",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Work order",
+        "question": "Who reviews a component return, an installed-system line and a request for additional work?"
+      },
+      {
+        "label": "Paid time",
+        "question": "Which hours are guaranteed during training, warranty work and waiting for parts?"
+      },
+      {
+        "label": "Equipment scope",
+        "question": "Which specialties are part of the job, which are handed off, and who pays for study or certification?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build a service portfolio one document at a time",
+    "summary": "Pick one path. Make only desk artifacts from public references. Use invented IDs and avoid entering any real customer, equipment or vehicle data.",
+    "tracks": [
+      {
+        "id": "bench",
+        "title": "Motor and tool service",
+        "badge": "Component track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the Bosch U.S. service and parts pages. Design a one-page intake form that records a model, serial, customer concern, source document and next owner. Give a reader two invented cases and check that they can distinguish the two items."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use EASA’s AR100 overview to make a checklist for an as-received record. Make separate spaces for a reported symptom, a documented observation and a missing photo or record. A reviewer should identify the origin of each entry."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read EASA’s motor-service roles and Bosch U.S. Tool Repair and Manuals and Part Diagrams. Make a paper comparison with four examples of responsibilities and two open questions for a supervisor about entry or bench scope."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use Bosch’s parts and service navigation together with EASA’s record overview to draft a three-entry service history for invented models and returns. Ask another reader to find the correct service channel and previous report for each component."
+          }
+        ]
+      },
+      {
+        "id": "rv",
+        "title": "Dealer service and pre-delivery",
+        "badge": "Vehicle track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read Fleetwood’s dealer-obligations section, which separates component model or serial references from the owner’s information and warranty packet. Draw a reference key that separates the vehicle, component and type of document for a desk case."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the Inland Valley service roles and Miller’s RV pre-delivery role. Create a responsibility map that separates vehicle handoff, inspection work, service records and customer coordination. Label which role actually appears in each employer sample."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the RVTI levels and EPA or Texas regulator scopes to document three examples of where an employer training requirement and a legal requirement could differ. Include the location, activity, evidence date and which rule you would verify before taking that work."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the California BAR work-order guide as a scoped motor-vehicle transaction example. Draft a sample paper work-order cover page and separate the original authorized work, evidence collected, an unapproved new item and the person who may approve it. Include the local-law scope on the form."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check fit at the bench and in the coach bay",
+    "summary": "Separate skills you are willing to learn from conditions you could tolerate on a full shift.",
+    "skillsHeading": "Skills you can rehearse with records",
+    "skillsOptions": [
+      {
+        "id": "serial",
+        "track": "roleA",
+        "label": "Match units without relying on appearance",
+        "summary": "Give each of three similar components a different serial and decide which documents match each one.",
+        "interviewQuestions": [
+          "What information has to accompany a returned component before you can start reviewing it?"
+        ]
+      },
+      {
+        "id": "installed",
+        "track": "roleB",
+        "label": "Keep vehicle and component evidence distinct",
+        "summary": "Design two separate boxes for an installed-system work record and a component vendor report.",
+        "interviewQuestions": [
+          "Who owns the work-order line after a vendor sends its own result?"
+        ]
+      },
+      {
+        "id": "observations",
+        "track": "roleA",
+        "label": "Translate a vague complaint into a usable intake record",
+        "summary": "Write down the reported issue and list the evidence needed to support an explanation.",
+        "interviewQuestions": [
+          "How do you train new technicians to document findings without claiming more than they can demonstrate?"
+        ]
+      },
+      {
+        "id": "order",
+        "track": "roleB",
+        "label": "Hand off a work line with a clear status",
+        "summary": "Write which service line is open, which approval is missing and who follows up.",
+        "interviewQuestions": [
+          "How do you mark a warranty or parts delay in the work order?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions worth asking about",
+    "conditionsOptions": [
+      {
+        "id": "bench",
+        "track": "roleA",
+        "label": "Bench concentration and handling",
+        "summary": "Think about hours of close attention and the weight range of the items you might handle.",
+        "interviewQuestions": [
+          "How much of a typical week is bench work versus field or large-equipment work?"
+        ]
+      },
+      {
+        "id": "coach",
+        "track": "roleB",
+        "label": "Working inside or around a coach",
+        "summary": "Check how much of the day involves confined positions, moving between bays or working outdoors.",
+        "interviewQuestions": [
+          "Which physical settings make up most shifts for this specific posting?"
+        ]
+      },
+      {
+        "id": "queue",
+        "track": "roleA",
+        "label": "Repeated repairs or one-off cases",
+        "summary": "A product-focused warranty shop and a mixed motor bench can give different kinds of assignments.",
+        "interviewQuestions": [
+          "Which recurring job types fill the queue, and what can a trainee do on each?"
+        ]
+      },
+      {
+        "id": "interruptions",
+        "track": "roleB",
+        "label": "Customer deadlines and parts waits",
+        "summary": "A callback or a part wait can reshape the sequence of work.",
+        "interviewQuestions": [
+          "What happens to my schedule and pay when an assigned job sits for authorization?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which example record could you show me for the kind of work I would learn first?"
+    ],
+    "crossTrackNote": "If both sets of skills sound good, compare the usual size of the work you own and the kind of interruptions you can handle.",
+    "offlinePrintHint": "Save your answers, then add one detail from an employer conversation next to each condition you picked."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Check the pump report and the coach line",
+    "summary": "Choose a role for a five-minute paper handoff. Use this separate simulated snapshot only.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "EASA repair documentation overview",
+        "href": "https://test.easa.com/ansi/ansieasa-standard-ar100-2025-recommended-practice-for-the-repair-of-rotating-electrical-apparatus",
+        "note": "Shows why an individual repair record matters."
+      },
+      {
+        "label": "Fleetwood owner manual, dealer obligations",
+        "href": "https://www.fleetwoodrv.com/wp-content/uploads/2021/05/Fleetwood_MY20_DIESEL_OwnersManual.pdf#page=13",
+        "note": "Shows how component identifiers and vehicle paperwork coexist."
+      }
+    ],
+    "factSummaryHeading": "Paper case: ",
+    "factSummary": "Q28 rev. 2, 14:40 local. The packet is a records snapshot.\n\nComponent files: P81 has a reviewed result with serial P81. P83 has a reviewed result with serial P38. P84 has a reviewed result with serial P84. Count a file only when it has a reviewed result for its own serial. Component supervisor approves disposition. The assigned bench clerk records approved decisions.\n\nCoach work order C16: water pump line has a vendor report only, with coach review blank. Window, cabinet and door lines each have coach review recorded. Count a line only when it has a recorded coach review. RV service lead approves disposition. The assigned service advisor records approved decisions.\n\nNo later decision or actual equipment status appears. C16 and all serial labels are practice identifiers.",
+    "taskA": {
+      "title": "Report the component file gap",
+      "instruction": "Write a note to the component supervisor. Give the count, missing evidence and authority roles for the component file."
+    },
+    "taskB": {
+      "title": "Report the coach work-order gap",
+      "instruction": "Write a note to the RV service lead. Give the count, missing evidence and authority roles for the coach line."
+    },
+    "rubricTitle": "Score the note against its own list",
+    "rubricHeading": "One set of checks per track",
+    "rubricPassRule": "Choose one track. Meet both shared checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Both: State the version, local snapshot time, numerator, denominator and kind of record counted.",
+      "Both: Keep the exception open and identify approver and designated recorder.",
+      "Track A: Identify the mismatched serials and exclude the file.",
+      "Track A: Tie the two counted files to their own reviewed results.",
+      "Track B: Name the coach work order and unresolved line precisely.",
+      "Track B: Explain why a vendor result does not count as a coach review."
+    ],
+    "sampleAnswerALabel": "Component note example: ",
+    "sampleAnswerA": "To the component supervisor: Q28 rev. 2 at 14:40 local has two matching component files out of three. P81 and P84 each have a reviewed result on their own serial. P83 remains open because its result sheet belongs to P38. That leaves P83 without evidence for the rule in this snapshot. Please approve a disposition only for the correct file when that evidence is available. The assigned bench clerk can record the approved decision. I cannot infer the part’s condition from the mismatch.",
+    "sampleAnswerBLabel": "Vehicle note example: ",
+    "sampleAnswerB": "To the RV service lead: Q28 rev. 2 at 14:40 local has three reviewed coach work-order lines out of four. The window, cabinet and door lines have coach review recorded. C16’s pump line remains open. The vendor paper belongs in the case, but it supplies no recorded coach review for that line. Please approve a disposition when the line has its own evidence. The assigned service advisor can record that decision. The snapshot gives no vehicle release."
+  },
+  "tools": {
+    "title": "Choose one way to keep exploring",
+    "summary": "Use the tool that fits the decision you are making now.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Explore interests before choosing a setting",
+        "description": "See which work activities appeal to you across six interest areas.",
+        "purposeHint": "Use if you are deciding what kinds of work to explore.",
+        "ctaLabel": "Start the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Compare work preferences and conditions",
+        "description": "Think through pace, work activities and work settings that you would like over a full week.",
+        "purposeHint": "Use if you are weighing bench time against service work in a coach.",
+        "ctaLabel": "Start the career assessment",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Related roles",
+        "meta": "Career tool",
+        "tone": "neutral",
+        "title": "Add a different career to the comparison",
+        "description": "Place a neighboring service or repair role next to your preferred track.",
+        "purposeHint": "Use if you want to explore a neighboring specialty.",
+        "ctaLabel": "Open career compare",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Offer notes",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Write down questions for an employer",
+        "description": "Record hours, training expenses and a question about who reviews your work.",
+        "purposeHint": "Use to prepare for an interview or job shadow.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the career profiles",
+    "profileLinks": [
+      {
+        "label": "Electric Motor and Power Tool Repairers",
+        "href": "/en/career/jobs/electric-motor-power-tool-and-related-repairers"
+      },
+      {
+        "label": "Recreational Vehicle Service Technicians",
+        "href": "/en/career/jobs/recreational-vehicle-service-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "depth",
+      "question": "Which role focuses more on a single component?",
+      "answer": "A motor or tool bench role focuses on the identified unit the shop received, including the work history and results for that unit. In RV service, an isolated component result can be one piece of a bigger investigation. You may also need evidence tied to the coach and the customer’s service line. Ask the employer to show which of those records is the end of your assignment."
+    },
+    {
+      "id": "inspection",
+      "question": "How is pre-delivery inspection different from general RV service?",
+      "answer": "Pre-delivery inspection prepares a unit for its handoff by checking the scope set by the dealer or manufacturer. Service can include diagnosing a reported issue, following a repair order, recording new parts or joining a warranty review. A dealer may ask one technician to do both or staff the work separately. Look at the employer’s duties and training plan for the job you want."
+    },
+    {
+      "id": "pay",
+      "question": "What should I compare if one job has credited labor hours?",
+      "answer": "Compare the guarantee before comparing the best week. A bench hourly offer may have schedulable hours and separate callouts. A dealership can offer an hourly rate or add a job-hour credit or productivity bonus. Ask how diagnosis, parts waits and warranty rewrites count. For advancement, ask which documented responsibilities unlock the next pay grade. Look for supervised diagnosis or review rather than more low-scope prep under the same title. Compare clock hours, expected credited hours, guarantees, commute and out-of-pocket tools across the same scheduled weeks."
+    },
+    {
+      "id": "permits",
+      "question": "Do Texas RV propane work and motor vehicle A/C service use the same credentials?",
+      "answer": "They use separate credentials. Texas regulates covered RV LP-gas work, with distinct individual and company requirements. Federal EPA Section 609 requires approved training and certification when someone services or repairs a motor vehicle A/C system for payment or barter. Ask which work the shop plans to assign before choosing training. RVTI courses cover multiple coach systems, and you can use the actual assignment to identify any separate credential you need."
+    },
+    {
+      "id": "automation",
+      "question": "What can repair software do in 2026?",
+      "answer": "It can organize work and track status. Lightspeed’s service documentation describes repair-order scheduling, automatic status updates and communication tools. These features can help a team retrieve which part or vehicle a record refers to. An automatic status update cannot supply a missing vehicle review or authorize a new line of work. That still depends on job-specific evidence and the assigned decision owner."
+    },
+    {
+      "id": "transfer",
+      "question": "Can experience at a motor bench help me get into RV service?",
+      "answer": "A bench role can build disciplined identification, troubleshooting notes and an understanding of what a component result describes. A coach role adds vehicle-linked records, an unfamiliar system mix and decisions involving customer authorization. A supervised dealership or service route lets you see those differences. Match the advertised duties and available training to the part of RV work you want to learn."
+    },
+    {
+      "id": "invoice",
+      "question": "Is a component invoice enough to finish the dealer work order?",
+      "answer": "A component invoice records what the vendor supplied or repaired. The vehicle work order still needs its own work and review evidence. For covered motor vehicle repairs, California’s BAR guide calls for customer authorization before changing the authorized parts or repair method. The warranty payer’s decision addresses coverage or payment, and the technician records what was done."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupation and employer records",
+      "links": [
+        {
+          "label": "O*NET electric motor and power tool repair tasks",
+          "href": "https://www.onetonline.org/link/summary/49-2092.00"
+        },
+        {
+          "label": "EASA technical career descriptions",
+          "href": "https://easa.com/careers/technical"
+        },
+        {
+          "label": "Bosch U.S. Tool Repair and service resources",
+          "href": "https://www.boschtools.com/us/en/service/"
+        },
+        {
+          "label": "O*NET recreational vehicle service tasks",
+          "href": "https://www.onetonline.org/link/summary/49-3092.00"
+        },
+        {
+          "label": "RV Value Mart PDI service technician role",
+          "href": "https://recruiting.paylocity.com/recruiting/jobs/Details/3926785/RV-Value-Mart-Inc/RV-Service-Technician-Pre-Delivery-Inspection"
+        },
+        {
+          "label": "Miller’s RV pre-delivery technician listing",
+          "href": "https://millersrv.talentnest.com/en/posting/224793"
+        },
+        {
+          "label": "Inland Valley RV technician and service advisor roles",
+          "href": "https://inlandvalleyrv.com/careers"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Repair and vehicle reference sources",
+      "links": [
+        {
+          "label": "ANSI/EASA AR100-2025 overview",
+          "href": "https://test.easa.com/ansi/ansieasa-standard-ar100-2025-recommended-practice-for-the-repair-of-rotating-electrical-apparatus"
+        },
+        {
+          "label": "Fleetwood owner manual, dealer obligations",
+          "href": "https://www.fleetwoodrv.com/wp-content/uploads/2021/05/Fleetwood_MY20_DIESEL_OwnersManual.pdf#page=13"
+        },
+        {
+          "label": "Bosch U.S. Manuals and Part Diagrams",
+          "href": "https://www.boschtools.com/us/en/service/manuals-and-part-diagrams/"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "Pay evidence and federal overtime",
+      "links": [
+        {
+          "label": "National 49-2092 wage percentiles",
+          "href": "https://www.onetonline.org/link/localwages/49-2092.00"
+        },
+        {
+          "label": "National 49-3092 wage percentiles",
+          "href": "https://www.onetonline.org/link/localwages/49-3092.00"
+        },
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "U.S. DOL FLSA overtime fact sheet",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "Industry training and activity-specific requirements",
+      "links": [
+        {
+          "label": "RV Technical Institute training levels",
+          "href": "https://www.rvti.org/career-path/training-levels"
+        },
+        {
+          "label": "RVTI certification and exam FAQ",
+          "href": "https://www.rvti.org/faqs"
+        },
+        {
+          "label": "California BAR work-order and authorization guide",
+          "href": "https://bar.ca.gov/pdf/WriteItRight.pdf"
+        },
+        {
+          "label": "Texas Railroad Commission individual and company LP-gas requirements",
+          "href": "https://www.rrc.texas.gov/alternative-fuels/liquefied-petroleum-gas-propane/certification-and-company-licensing/"
+        },
+        {
+          "label": "Texas Railroad Commission Category M scope",
+          "href": "https://www.rrc.texas.gov/alternative-fuels/liquefied-petroleum-gas-propane/certification-and-company-licensing/licenses/categories/"
+        },
+        {
+          "label": "EPA vehicle A/C technician certification",
+          "href": "https://www.epa.gov/mvac/section-609-technician-training-and-certification-programs"
+        },
+        {
+          "label": "EPA Section 608 and 609 overlap",
+          "href": "https://www.epa.gov/section608/section-608-and-section-609-overlap"
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "title": "Document and work-order software",
+      "links": [
+        {
+          "label": "Lightspeed repair-order and scheduling features",
+          "href": "https://www.lightspeeddms.com/solutions/service/"
+        }
+      ]
+    }
+  ]
+}

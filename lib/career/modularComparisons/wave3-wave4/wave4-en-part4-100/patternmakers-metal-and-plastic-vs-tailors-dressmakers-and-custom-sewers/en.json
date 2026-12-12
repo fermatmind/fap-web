@@ -1,0 +1,605 @@
+{
+  "pairId": "patternmakers-metal-and-plastic-vs-tailors-dressmakers-and-custom-sewers",
+  "locale": "en",
+  "title": "Metal and Plastic Patternmakers vs. Tailors, Dressmakers, and Custom Sewers: Foundry Tooling or Garment Fit?",
+  "shortTitle": "Metal and Plastic Patternmakers vs. Tailors, Dressmakers, and Custom Sewers",
+  "description": "Compare foundry patternmaking and tailoring by daily work, training, U.S. pay and approval boundaries, then try a five-minute paperwork exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A replacement bracket needs a mold that will reliably yield the same shape. A jacket for the person wearing it needs enough ease to move without pulling. The word pattern is doing different work in the two orders. Metal and plastic patternmakers build or repair the tooling a foundry needs before it can make a casting. Tailors, dressmakers and custom sewers build or alter the garment a person will wear. The fastest way to distinguish job ads is to look at what has to pass inspection and who can call it finished.",
+    "roleA": {
+      "badgeTitle": "Build the tool behind a casting",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Metal Patternmaker, Fixture Builder, Journeyman Patternmaker",
+      "keywords": "Core box, match plate, parting line, micrometer"
+    },
+    "roleB": {
+      "badgeTitle": "Make a garment fit its wearer",
+      "riasecLabel": "Holland RAC",
+      "aliases": "Alterations Expert, Custom Tailor, Custom Dressmaker",
+      "keywords": "Fitting ticket, seam allowance, drape, basting"
+    },
+    "interviewBoundaryTitle": "Find out who accepts your work",
+    "interviewBoundaryQuestions": [
+      "When a tooling drawing and a shop note disagree, who resolves the revision before anyone changes the pattern?",
+      "When a pinned fitting looks right standing still but pulls when the client moves, who can agree to a second fitting and revise the delivery?"
+    ],
+    "riasecBoundaryNote": "Holland letters describe work interests. They do not measure ability to use a micrometer or fit a garment, and they do not confer shop permission."
+  },
+  "topology": {
+    "title": "Where each pattern goes next",
+    "summary": "One pattern creates a shape for a later production step. The other guides cloth cut for a body and an intended use. The two jobs have a review step for different reasons.",
+    "ariaLabel": "Three tooling stages and three garment stages linked by a revision record",
+    "leftZoneTitle": "Foundry tooling",
+    "centerZoneTitle": "Approved requirement and revision",
+    "rightZoneTitle": "Custom sewing and alterations",
+    "upperBridge": {
+      "title": "Before work",
+      "line1": "Current drawing or fitting ticket",
+      "line2": "Version, measurement and intended result"
+    },
+    "lowerBridge": {
+      "title": "Before handoff",
+      "line1": "Inspection reading or fitting feedback",
+      "line2": "Open work stays on the record"
+    },
+    "leftSteps": [
+      {
+        "title": "Read the tool requirement",
+        "detail": "Locate the drawing revision and distinguish the pattern dimensions from the finished casting dimensions. Establish whether the work concerns a core box, a match plate or a repair to existing tooling."
+      },
+      {
+        "title": "Make or rework the tooling",
+        "detail": "Coordinate the work order with the shop's assigned machining and fitting resources. Preserve the identity of the drawing and tool whenever a part moves between benches."
+      },
+      {
+        "title": "Check and hand off",
+        "detail": "Compare the recorded dimensions with the specified tolerances. Hand the records and exceptions to the assigned release owner before the tooling goes to molding or trial."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Record the fitting",
+        "detail": "Clarify the garment's use, the areas that need work and when the wearer is available. A labeled measurement from a fitting means more than a note that the jacket felt tight."
+      },
+      {
+        "title": "Plan the cloth work",
+        "detail": "Record the intended alteration or paper pattern revision. Consider seam allowance, fabric behavior and where existing components such as pockets or lining constrain the work."
+      },
+      {
+        "title": "Recheck movement and finish",
+        "detail": "Use the agreed fitting and finishing checks to see what changed. Account for how the wearer moves and how the garment hangs. Log the next fitting while questions are still open."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the bench, tools and cost of a bad day",
+    "summary": "Start with the work you would actually hand over. Expand for entry, decision authority and employer settings, especially if the vacancy uses a broad title.",
+    "roleAColumn": "Metal and Plastic Patternmakers",
+    "roleBColumn": "Tailors, Dressmakers, and Custom Sewers",
+    "expandButtonLabel": "Show three more rows: entry routes, decision authority and employer settings",
+    "collapseButtonLabel": "Hide three rows: entry routes, decision authority and employer settings",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "What leaves your bench",
+        "roleA": "A pattern defines a mold surface. A core box helps form a core that later shapes a cavity in the casting. A match plate can carry the pattern arrangement used for molding. Hand over the tool identifier, current drawing and dimensional record. Both new tools and repairs must be traceable.",
+        "roleB": "The output can be an altered jacket, a custom dress or a repaired seam, with the fit and finish the wearer agreed to. The fitting ticket ties changes to approvals. A custom commission can need a revised paper pattern and a second fitting.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials you meet",
+        "roleA": "Look for calipers, a micrometer, jigs, CAD and machining resources. The work can involve metal, resin or composite tooling. A tool reading needs a named feature and unit. The CAD model does not establish the physical reading.",
+        "roleB": "Tape measures, chalk, seam gauges, basting thread and pressing tools serve different steps. A pin marks proposed work. Seam allowance may leave room for changes, but mobility needs its own check.",
+        "defaultVisible": true
+      },
+      {
+        "id": "judgment",
+        "dimension": "What makes an error expensive",
+        "roleA": "An old print can send a tool through another inspection. Preserve the core box and companion tool identifiers. If a drawing and order disagree, flag the conflict and find the controlling revision.",
+        "roleB": "Fabric cut away from a garment may be unavailable to restore its original fit. Linings, pocket positions and fabric that shows old stitch marks can change what is possible. On a time-sensitive dress or suit, explain the fit and finish tradeoffs before promising a pickup. The cost of a missed fitting can exceed the bench time in the first estimate.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Conditions that can push you out",
+        "roleA": "Machine and tool work can include noise, sustained attention to small dimensions and moving between drawing review and the bench. A job that rotates shifts can change your commute and time with the mentor who checks your work. Ask for a training shift example before relying on a future schedule mentioned in a vacancy.",
+        "roleB": "Retail alterations can combine repetitive hand work with busy fittings and customer deadlines. Made-to-measure work can add repeat visits. Ask how the shop handles remakes, rush work and late pickups.",
+        "defaultVisible": true
+      },
+      {
+        "id": "transfer",
+        "dimension": "Skills you keep when switching",
+        "roleA": "Fitting work gives you measurement habits to build on. Industrial drawings add datums, revisions and tooling dimensions that can differ from finished-part dimensions. Seek review on your first inspection records.",
+        "roleB": "Drawing literacy helps you trace revisions. Alterations add fabric judgment, fitting conversations and a different acceptance test. Two garments with similar flat measurements can move differently. Build a sample that reflects an observed fit and finished seams.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry routes and proof",
+        "roleA": "A paid registered apprenticeship is one entry path. The Michigan employer sample starts beginners in a full program without prior shop training. Other adverts may seek people who already read drawings or have machining training. Compare the rotation, paid learning hours and first milestones before choosing between a shop pathway and tuition-funded schooling.",
+        "roleB": "On-the-job practice and a focused alteration course can both build useful garment samples. The New York FIT program covers fitting and custom alteration. An adjacent federal sewing vacancy illustrates another path: it screens for work examples showing fit and machine sewing. It uses experience for that selection. Read the target vacancy's evidence requirement first.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Who can call the work done",
+        "roleA": "A patternmaker can record an item and its dimensions under the work order. A trainee may need a second person to review the check before it enters the release record. A shop can separate the tooling decision from acceptance of the first casting. Ask whether you will prepare measurements, review them, or hold an actual release assignment.",
+        "roleB": "The fitter and sewer can differ. A lead may approve scope, timing or pricing. Ask who signs the fitting ticket and who can arrange another appointment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "settings",
+        "dimension": "Where job titles diverge",
+        "roleA": "Independent tooling shops and foundry pattern departments are relevant workplaces. A posting for Model Maker or Fixture Builder can also belong elsewhere, so read the downstream use. An industrial job shaping tooling for a mold has a different handoff from a production job that tends a machine on an unchanged run.",
+        "roleB": "An alteration department can focus on fit and quick repair. A bridal or custom workroom can carry a garment across consultations, pattern corrections and finishing. A position sewing a single operation for repeated production belongs on a different shortlist if you want to own garment fit. Ask which garment decisions are part of the job.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One production date puts two kinds of fit under pressure",
+    "summary": "A theater workshop needs a matching display bracket and a revised jacket. The tooling bench discovers an older print. The costume team discovers that the requested movement check was omitted. Each can update the production lead while their release stays open.",
+    "triggerLabel": "Two unresolved changes: ",
+    "triggerBody": "The exhibit date is set. The paperwork fails for different reasons. A checked dimension from an old drawing cannot clear the tooling. A garment that hangs correctly on a stand cannot establish range of motion for the wearer.",
+    "triggerCaveat": "This is a simulated theater work packet. It assigns distinct release owners to illustrate evidence flow. No dimensions or tolerances from the five-minute exercise apply here.",
+    "rows": [
+      {
+        "stage": "Restore drawing traceability",
+        "roleLabel": "Patternmaker",
+        "tone": "roleA",
+        "verifiedFacts": "The printed revision and the work order's revision disagree. The tooling and drawing identifiers can be recorded without moving the tool.",
+        "openGaps": "A verified measurement for the correct revision is still missing. The deadline gives no evidence of fit in the mold.",
+        "actionAndApproval": "The patternmaker identifies the discrepant print and forwards the revision check to the tooling lead. After the lead confirms the controlling revision, an assigned shop inspector records the measurement. The lead owns the tooling release in this exercise."
+      },
+      {
+        "stage": "Finish the fitting record",
+        "roleLabel": "Tailor or custom sewer",
+        "tone": "roleB",
+        "verifiedFacts": "The fitting note names the garment and records its appearance on the stand. The movement check has no result.",
+        "openGaps": "The range of motion and the wearer's approval are still open. A corrected sleeve length alone would leave both unknown.",
+        "actionAndApproval": "The tailor updates the fitting ticket. The wardrobe lead approves a new fitting appointment, an assigned fitter records movement and finish, and the performer confirms the wearable result before the lead marks the garment ready."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What evidence closes each part of the packet?",
+    "recoveryAcceptanceCriteria": "The tooling lead accepts the identified tool and inspected feature on the controlling revision. The garment record ties the refitting result and wearer response to the right garment. Production receives separate dated decisions.",
+    "defenseLayerNote": "A casting check may come after tooling release. A client can accept a style idea before the garment passes a fitting. Treat these as separate records when a missed handoff could force a remake."
+  },
+  "payAndCerts": {
+    "title": "Read the two wage curves and the cost of becoming useful",
+    "summary": "The national employee distributions overlap despite a clear median difference. Local offers use paid hours, training rates and work scope, while an independent alteration job has its own price and costs.",
+    "salaryHeading": "May 2025 U.S. employee hourly pay and offer comparisons",
+    "salaryBody": "A tailor at the 90th percentile earns $30.61 an hour, above the $27.89 patternmaker median. May 2025 national OEWS hourly P10/P25/P50/P75/P90 values are $20.42/$23.59/$27.89/$33.63/$39.71 for Metal and Plastic Patternmakers (51-4062) and $14.38/$16.94/$20.02/$24.14/$30.61 for Tailors, Dressmakers, and Custom Sewers (51-6052). These are the two detailed occupation rows, nationwide in the same release and in U.S. dollars per hour. The median difference is $7.87 nationally. It cannot price either worker locally or assign a pay band by skill. OEWS covers employees' gross straight-time pay as defined by BLS, excluding overtime premiums, shift differentials and employer benefit costs. Independent garment-shop proceeds are outside this employee survey.\n\nA pattern shop can offer hourly base pay, scheduled apprentice steps and shift premiums. Check paid instruction and what moves you toward tooling inspection. A retail tailor may be paid hourly. A per-hem quote for independent work is revenue before supplies, space, booking and rework. Compare net tuition, tools, reduced work hours and loan timing for school against paid time in the Michigan apprenticeship.\n\nFor same-city offers at the same level, compare guaranteed base and paid hours, then premiums, bonuses and benefits. Independent work requires subtracting supplies, space, payment fees and expected rework and counting time off the bench. Project paid weeks, tuition and remaining debt for years one through five. A higher first-year rate can yield less cash over five years if it buys fewer paid weeks.",
+    "certs": [
+      {
+        "name": "Registered apprenticeship and shop assignment",
+        "officialScope": "Registered Apprenticeship combines paid work, related instruction and a completion credential. A state or employer example can explain program length and entry. The national model does not specify one training schedule for these two occupations.",
+        "workplaceBoundary": "Wisconsin describes a patternmaker training route. The Michigan employer sample describes beginner and advanced pathways. Completing a program establishes the credential that program awards. Job grade, which equipment a new hire is assigned, and tool release authority remain workplace decisions.",
+        "verificationTips": "Ask for the apprentice agreement, the learning and pay steps, eligibility to enter above the first step and the employer's written rules for who can train, inspect or release tooling.",
+        "officialLinks": [
+          {
+            "label": "U.S. DOL Registered Apprenticeship",
+            "href": "https://www.dol.gov/sites/dolgov/files/VETS/files/Registered-Apprenticeship-Two-Pages-062323.pdf#page=1"
+          },
+          {
+            "label": "Wisconsin patternmaker apprenticeship",
+            "href": "https://dwd.wisconsin.gov/apprenticeship/occupations/patternmaker.htm"
+          },
+          {
+            "label": "Michigan employer apprenticeship",
+            "href": "https://www.andersonglobal.com/careers/"
+          }
+        ]
+      },
+      {
+        "name": "Alteration course certificate or demonstrated experience",
+        "officialScope": "FIT's New York certificate is instruction in fitting and custom alterations. It can document training for an employer. The adjacent federal posting shows a separate screening model in which experience alone must support the tasks listed.",
+        "workplaceBoundary": "A shop may prefer a portfolio or require a supervised practical evaluation. Course completion, hiring, and responsibility for interpreting a customer's fit request are separate decisions.",
+        "verificationTips": "Find out whether the shop wants a sample alteration, a garment built from a pattern or evidence from customer fittings. Ask who checks the example and what they look for in the finish.",
+        "officialLinks": [
+          {
+            "label": "FIT custom alterations and tailoring course",
+            "href": "https://news.fitnyc.edu/2025/09/02/nordstrom-and-fit-launch-certificate-course-in-custom-alterations-and-tailoring-techniques/"
+          },
+          {
+            "label": "Federal sewing and alteration screen",
+            "href": "https://www.usajobs.gov/job/881717800"
+          }
+        ]
+      },
+      {
+        "name": "Machine safety and garment care information",
+        "officialScope": "OSHA's general industry rule addresses machine hazards and guarding. The FTC care labeling rule addresses covered manufacturers and importers. These are workplace and product responsibilities with different scopes.",
+        "workplaceBoundary": "A shop's approval to assign equipment depends on its safety and training process. A care label can help read the garment's intended treatment. Its presence cannot determine what alteration a shop may promise, and the rule should not be read as a credential for alteration work.",
+        "verificationTips": "Ask to see the training path for the equipment that appears in the job ad. When evaluating garments, ask where material and care restrictions are recorded before changes are accepted.",
+        "officialLinks": [
+          {
+            "label": "OSHA general machine guarding",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/xhtml/CFR-2025-title29-vol5-sec1910-212.html"
+          },
+          {
+            "label": "FTC Care Labeling Rule",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-chapI-subchapD.pdf#page=1"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask for one example of progression",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Tooling trainee",
+        "question": "Show me the first paid step that includes writing a dimension report for someone's review. How do you decide I am ready for it?"
+      },
+      {
+        "label": "Alterations bench",
+        "question": "Which assignments have a different grade or rate, and when does a new hire progress from stock repairs to customer fittings?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Catch an open item in five minutes",
+    "summary": "Choose one paper track and write its handoff using only the supplied records.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Read-only industry references: ",
+    "publicLinks": [
+      {
+        "label": "O*NET pattern, core box and inspection tasks",
+        "href": "https://www.onetonline.org/link/details/51-4062.00"
+      },
+      {
+        "label": "University Extension measuring and fitting toolkit",
+        "href": "https://extension.usu.edu/sewing/research/basic-sewing-supplies"
+      }
+    ],
+    "factSummaryHeading": "Simulated paper tickets: ",
+    "factSummary": "At 2 p.m., tooling ticket T-08 Rev C is open. Match plate F1: 24.00 ± 0.10 mm, recorded 24.13 mm on Rev C. F2: 12.00 ± 0.10 mm, recorded 12.02 mm on Rev B. The assigned inspector performs Rev C checks. The tooling lead approves release.\n\nAt 2 p.m., trousers G-14 Rev 2 is open. Inseam 29.50 ± 0.25 in, left 29.75 in on Rev 2, right blank. Standing fit acceptable, sitting fit blank. The alterations lead approves repeat fitting. The assigned fitter performs it. The lead releases after both leg measurements pass, sitting result is recorded and the wearer accepts.\n\nEndpoints are in range. Wrong-revision or missing readings count as unknown.",
+    "taskA": {
+      "title": "Prepare the tooling hold",
+      "instruction": "Give F1 limits and excess in mm. Count failed and unknown features out of two. Identify the checks and release roles."
+    },
+    "taskB": {
+      "title": "Write the repeat-fitting handoff",
+      "instruction": "Give the inseam limits and left result. Count passing and unknown legs out of two. Preserve sitting status and name approval and execution roles."
+    },
+    "rubricTitle": "Check your handoff",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Meet both shared checks and both checks for your chosen track. All four are needed.",
+    "rubricItems": [
+      "Both: Identify the 2 p.m. ticket and current revision. Leave missing or stale evidence open.",
+      "Both: Name the authorization and execution roles and the proof needed before release.",
+      "Track A: Give F1's interval, deviation from its upper limit and failing status in mm.",
+      "Track A: Count failed and unknown features out of two and specify the current-version checks.",
+      "Track B: Give the inseam interval in inches and the measured left leg result at the boundary.",
+      "Track B: Count the leg statuses out of two, keep sitting fit separate, and preserve wearer acceptance."
+    ],
+    "sampleAnswerALabel": "Patternmaker handoff: ",
+    "sampleAnswerA": "At 2 p.m., hold T-08 Rev C. F1 permits 23.90 through 24.10 mm. The Rev C reading of 24.13 mm fails by 0.03 mm above the upper limit. One of two features fails and one of two is unknown. F2's Rev B entry supplies no Rev C result. Route this to the tooling lead. The assigned inspector must document F1 in range after any authorized correction and measure F2 on Rev C within 11.90–12.10 mm. The tooling lead approves release once both Rev C checks pass.",
+    "sampleAnswerBLabel": "Tailor handoff: ",
+    "sampleAnswerB": "At 2 p.m., keep trousers G-14 Rev 2 open. The inseam interval is 29.25–29.75 in inclusive. The written left measurement of 29.75 in passes at the upper boundary. One of two legs is in range and one is unknown because the right value is blank. Standing fit was accepted; sitting fit remains unrecorded. The alterations lead approves the repeat appointment and the assigned fitter records the right leg and sitting result. The lead releases only with both legs checked in range, the sitting result recorded and the wearer's acceptance."
+  },
+  "thirtyDayPlugin": {
+    "title": "Build a paper portfolio over four weeks",
+    "badge": "Portfolio",
+    "summary": "Choose the bench whose evidence you want to practice. These projects use public documents and sample data you create. They need no shop equipment, real customer measurements or production files.",
+    "tracks": [
+      {
+        "id": "tooling",
+        "title": "Foundry tooling paperwork",
+        "badge": "Tooling",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Process map. Make a one-page sequence locating the pattern, mold and core using SFSA’s overview. If the site is blocked, use this prompt: the pattern defines the mold exterior cavity and the inserted core reserves an internal void. Label where the component's interior and exterior surfaces come from. A reader should be able to locate both at the correct production step."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Drawing intake checklist. Use SFSA's steps or the three supplied check headings: parting line, core need and design revision. Draw a review sheet for a harmless display component. Include a visible unknown field and no machining directions."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Dimension review table. From the Autodesk dimensioning guide, compare chain and baseline labeling in one paper drawing. Write four made-up dimensions, their reference points and units. Ask a reader to identify which reference each dimension uses without guessing from its position."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Acceptance and entry notes. Use SFSA's ordering guidance and the Michigan path, or compare these inputs on paper: an agreed casting criterion, a verified tool drawing, and employer-supervised learning. Draft a signoff map plus apprentice steps. Include who accepts the tooling and who would accept a casting, and mark anything requiring employer confirmation."
+          }
+        ]
+      },
+      {
+        "id": "garment",
+        "title": "Alteration and fitting paperwork",
+        "badge": "Garment",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Bench tool glossary. Use the Extension list to choose five tools. Classify them by measuring, marking, controlled trial or finishing. Include the result each tool helps verify, with no equipment use required."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Ticket and range-of-movement brief. From O*NET's measuring, basting and fitting duties, design a ticket for a sample performance jacket. Include a front view observation, a movement goal, one customer constraint and where the fitter records the outcome."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Version sheet. Use Seamly2D's formula and variable guide to prepare a paper diagram of three dependent measurements. Change one input and trace what must be reviewed. Keep confirmed body dimensions visually distinct from allowances and the pattern output."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Work sample cover sheet. Read the FIT course overview and the FTC rule's coverage wording. Write a portfolio page distinguishing an alteration request, care information already on the garment and the finish you would check. Attach one blank intake field whose value a client must supply."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check bench skills separately from work conditions",
+    "summary": "Choose any examples you can discuss and any conditions that matter enough to bring up. The two lists can point to different next steps.",
+    "skillsHeading": "Skills you can demonstrate",
+    "skillsOptions": [
+      {
+        "id": "drawing",
+        "label": "Trace a reading to the correct print",
+        "summary": "A measurement record has to identify its tool, feature and revision before a second person can use it.",
+        "interviewQuestions": [
+          "Can you show where my review marks would go on a typical tooling traveler?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "fit",
+        "label": "Describe a fitting outcome precisely",
+        "summary": "Record movement, appearance or finish as an observed result. Keep proposed changes visible before the shop starts them.",
+        "interviewQuestions": [
+          "Could I observe a fitting handoff from intake to bench?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "grades",
+        "label": "Build an evidence trail through training",
+        "summary": "Show how a reviewer can distinguish supervised work from a job you owned. Save one clean example and one example where a reviewer caught something.",
+        "interviewQuestions": [
+          "What work sample distinguishes your entry role from the next pay grade?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you can sustain",
+    "conditionsOptions": [
+      {
+        "id": "shop",
+        "label": "Work near a tooling bench",
+        "summary": "Consider noise, careful checking and the concentration needed to recover when a part comes back for rework.",
+        "interviewQuestions": [
+          "Is bench time concentrated or interrupted by work shared among several orders?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "appointments",
+        "label": "Work through changes in a fitting calendar",
+        "summary": "Consider repeated close hand work alongside talking through fit, pickup dates and customer changes.",
+        "interviewQuestions": [
+          "During peak weeks, can fitters retain time for a second fitting before committing to a delivery?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "mentor",
+        "label": "Learn on a calendar that fits",
+        "summary": "A learning track has a cost in time as well as money. A posting's normal shift and the available training shift may differ.",
+        "interviewQuestions": [
+          "What are the scheduled mentor hours and which practice assignments are paid?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What was a recent return to the bench or fitting room, and what evidence prevented a second return?",
+      "Which changes need a supervisor or customer response before a new worker starts?"
+    ],
+    "crossTrackNote": "Comfort with a tool and comfort with the day are two decisions. Use the skill checks to choose what to practice and the conditions to choose which workplace to visit.",
+    "offlinePrintHint": "Record one condition and one proof of skill to bring into your next conversation."
+  },
+  "tools": {
+    "title": "Choose what to compare next",
+    "summary": "Start with the question that is still open after the tooling and fitting exercise. Each tool serves a different stage.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "title": "Explore which activities hold your attention",
+        "description": "Check your pattern of interests across different kinds of work.",
+        "purposeHint": "Choose this when you are still sorting job families.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "tone": "neutral"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "title": "Compare preferred working conditions",
+        "description": "Explore the work activities, style and conditions you want around you.",
+        "purposeHint": "Choose this when bench work sounds appealing and the setting will decide it.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "tone": "accent"
+      },
+      {
+        "id": "compare",
+        "badge": "Two jobs",
+        "meta": "Career comparison",
+        "title": "Check another pair of job titles",
+        "description": "Put two other roles next to each other if you're weighing adjacent jobs such as machining or apparel work.",
+        "purposeHint": "Choose this when you already have both job titles.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "tone": "neutral"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "title": "Take your bench questions into an interview",
+        "description": "Write down the tool, who checks it and when a trainee starts using it.",
+        "purposeHint": "Choose this when you are planning an interview or job shadow.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet",
+        "tone": "neutral"
+      }
+    ],
+    "profileLinksLabel": "Read the individual job profiles",
+    "profileLinks": [
+      {
+        "label": "Metal and Plastic Patternmakers",
+        "href": "/en/career/jobs/patternmakers-metal-and-plastic"
+      },
+      {
+        "label": "Tailors, Dressmakers, and Custom Sewers",
+        "href": "/en/career/jobs/tailors-dressmakers-and-custom-sewers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "meaning",
+      "question": "Does patternmaker mean tailor or industrial toolmaker?",
+      "answer": "In a foundry or tooling ad it points to the object used to make a mold. In an apparel ad it may point to pattern pieces for cutting and sewing. A custom tailor can draft a pattern or concentrate on fitting an existing garment. The job can refer to a core box, a personal fitting or a factory pattern grade. Read the work sample request and see whether you would show an inspection record, an apparel pattern release or a finished garment."
+    },
+    {
+      "id": "wages",
+      "question": "How do I compare a pattern-shop job, a retail tailoring job and alteration income?",
+      "answer": "Use the guaranteed rate for the two employee jobs and estimate net proceeds for the independent alteration work. Pricing can include a rush fee or an extra fitting, while shop pay can add a second-shift rate or a scheduled apprentice step. Ask what grade covers checking tooling with limited supervision or completing a difficult fitting, and what evidence moves a worker there. A job limited to repeating one cut or entering someone else's sheet may give little exposure to the responsibility you want. Compare paid weeks, holiday rules, commute and benefits in the same city. Then show commissions, premiums and unreimbursed supplies on their own lines."
+    },
+    {
+      "id": "entry",
+      "question": "Do I need to pay for school before either job?",
+      "answer": "A beginner can explore a paid foundry apprenticeship or seek an alteration assistant role with supervised practice before committing to tuition. The Michigan program illustrates one apprentice route, and the New York FIT course illustrates structured garment training. Neither covers the other craft. Compare the employer's expected first work sample with what the class will teach. Someone who already sews garments might need fitting feedback more than a general introduction. Someone with coursework in drawing may need supervised shop practice and an annotated inspection record."
+    },
+    {
+      "id": "automation",
+      "question": "What can digital tools take off each bench in 2026?",
+      "answer": "CAD can produce drawing dimensions from a model, and a parametric sewing pattern can update a line when a connected measurement changes. Autodesk documents dimensioning strategies. Seamly2D documents formulas and measurement variables. A person still chooses the source references and confirms the tooling dimension against the correct drawing. Garment makers still check drape, sewing and movement with the intended fit in mind. Those software features explain what can be prepared faster at a desk. They do not tell you what share of a particular job or which worker a shop can remove."
+    },
+    {
+      "id": "shift",
+      "question": "Which role makes you deal with more interruptions?",
+      "answer": "Alteration roles that include front-of-house fittings can alternate between appointments and focused bench time. A tooling role can be interrupted by revision questions, checks or rush work from a foundry. Neither title gives the actual number of interruptions. Ask for an ordinary shift and a rework shift, plus the lead's method for switching orders. The fit question is whether you prefer explaining changes to a wearer or negotiating evidence with another production team while your own bench waits."
+    },
+    {
+      "id": "approval",
+      "question": "Can a trainee sign off on a job once the measurements look right?",
+      "answer": "A trainee can document a check if the training agreement allows it. Release depends on the job's designated decision owner. A checked match plate still needs traceability to the controlling revision. An altered garment may need a wearer’s response even when the written measurement is in range. In an interview, ask which records a trainee creates, which a supervisor co-signs and who settles work outside the agreed tolerance or fit."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "U.S. occupations and entry examples",
+      "links": [
+        {
+          "label": "O*NET Metal and Plastic Patternmakers",
+          "href": "https://www.onetonline.org/link/details/51-4062.00"
+        },
+        {
+          "label": "O*NET Tailors, Dressmakers, and Custom Sewers",
+          "href": "https://www.onetonline.org/link/details/51-6052.00"
+        },
+        {
+          "label": "O*NET garment task inventory",
+          "href": "https://www.onetonline.org/search/task/choose/51-6052.00"
+        },
+        {
+          "label": "Michigan patternmaker employer pathways",
+          "href": "https://www.andersonglobal.com/careers/"
+        },
+        {
+          "label": "Wisconsin apprenticeship",
+          "href": "https://dwd.wisconsin.gov/apprenticeship/occupations/patternmaker.htm"
+        },
+        {
+          "label": "New York FIT and Nordstrom training example",
+          "href": "https://news.fitnyc.edu/2025/09/02/nordstrom-and-fit-launch-certificate-course-in-custom-alterations-and-tailoring-techniques/"
+        },
+        {
+          "label": "Adjacent federal sewing and alteration hiring example",
+          "href": "https://www.usajobs.gov/job/881717800"
+        },
+        {
+          "label": "Department of Labor apprenticeship overview",
+          "href": "https://www.dol.gov/sites/dolgov/files/VETS/files/Registered-Apprenticeship-Two-Pages-062323.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "National employee wage methodology",
+      "links": [
+        {
+          "label": "May 2025 U.S. patternmaker wages",
+          "href": "https://www.onetonline.org/link/localwages/51-4062.00"
+        },
+        {
+          "label": "May 2025 U.S. tailor wages",
+          "href": "https://www.onetonline.org/link/localwages/51-6052.00"
+        },
+        {
+          "label": "BLS May 2025 OEWS survey methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf"
+        },
+        {
+          "label": "Department of Labor hours-worked fact sheet",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/22-flsa-hours-worked"
+        }
+      ]
+    },
+    {
+      "id": "operations",
+      "title": "Tooling, textiles and work requirements",
+      "links": [
+        {
+          "label": "SFSA casting, pattern and core overview",
+          "href": "https://www.sfsa.org/subject-areas/education/castingprocessoverview/"
+        },
+        {
+          "label": "SFSA casting design steps",
+          "href": "https://www.sfsa.org/tutorials/cs1_text/Castings_04.html"
+        },
+        {
+          "label": "SFSA ordering steel castings",
+          "href": "https://www.sfsa.org/subject-areas/education/ordering-steel-castings/"
+        },
+        {
+          "label": "Utah State University Extension basic sewing supplies",
+          "href": "https://extension.usu.edu/sewing/research/basic-sewing-supplies"
+        },
+        {
+          "label": "OSHA machine guarding",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/xhtml/CFR-2025-title29-vol5-sec1910-212.html"
+        },
+        {
+          "label": "FTC textile care rule",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-chapI-subchapD.pdf#page=1"
+        },
+        {
+          "label": "Fusion drawing automation",
+          "href": "https://help.autodesk.com/cloudhelp/ENU/Fusion-Drawing/files/DWG-AUTO-DRAWING.htm"
+        },
+        {
+          "label": "Seamly2D formula reference",
+          "href": "https://static.wikitide.net/seamlywiki/a/a7/Seamly2D-QuickStart-en.pdf#page=4"
+        }
+      ]
+    }
+  ]
+}

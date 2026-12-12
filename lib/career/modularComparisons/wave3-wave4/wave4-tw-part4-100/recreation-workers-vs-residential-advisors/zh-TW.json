@@ -1,0 +1,642 @@
+{
+  "pairId": "recreation-workers-vs-residential-advisors",
+  "locale": "zh-TW",
+  "title": "休閒活動從業人員 vs 住宿輔導員：辦完迎新活動，還是接手回宿舍後的生活？",
+  "shortTitle": "休閒活動從業人員 vs 住宿輔導員",
+  "description": "比較臺灣活動帶領與大專宿舍生活輔導。從團康報到、場地與活動班表，到床位、修繕及夜間值班，辨識聘用條件、校安訓練和轉介界線。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "迎新散場後，活動帶領人檢查有誰到了、器材是否交回、明天的流程要不要改。住宿輔導員要確認回舍的人是否在核定名冊上，還得接住房卡、床位和設備問題。喜歡從構想、帶場到收班，可以先看活動職務。願意面對日常生活需求、值班並讓接班者知道事情做到哪，則看宿舍生活輔導。淡江大學的公開職缺就同時含宿舍活動和生活管理，應徵前要查兩種差事各占多少。",
+    "roleA": {
+      "badgeTitle": "休閒活動從業人員",
+      "riasecLabel": "何倫 SER",
+      "aliases": "活動帶領、場館活動企劃、社區方案工作人員。校內營隊可能是短期夥伴或工讀。",
+      "keywords": "活動流程、出席紀錄、場地借用、教具及活動交班"
+    },
+    "roleB": {
+      "badgeTitle": "住宿輔導員",
+      "riasecLabel": "何倫 SCE",
+      "aliases": "學生宿舍生活輔導、宿舍輔導員、舍監。部分職缺兼校安，和專業諮商職務分開。",
+      "keywords": "床位編排、門禁系統、值班紀錄、校安中心、修繕提報"
+    },
+    "interviewBoundaryTitle": "試著問一組能比出值班差異的問題",
+    "interviewBoundaryQuestions": [
+      "活動散場後，參加者去哪裡、物資和場地何時交還？若還要留一個人顧到夜間，這是誰的班？",
+      "晚上有人說自己報名了營隊卻不在住宿名冊，助理可確認什麼、須交哪位主管、誰能核定變更床位？"
+    ],
+    "riasecBoundaryNote": "兩個代碼都可反映人際服務興趣。你的工作代價和法定資格另看實際班別、工作處所與用人條件。"
+  },
+  "topology": {
+    "title": "團康結束後，兩邊如何接好同一群人",
+    "summary": "活動清冊證明活動資格或到場情形。住宿端用核定名冊、床位和當班資訊判斷別的事。",
+    "ariaLabel": "左側排活動、核報到與收場。右側核住宿、處理值班事件及交班。中間只能分享各自工作所需的核定資訊。",
+    "leftZoneTitle": "帶領人｜把一場活動交付",
+    "leftSteps": [
+      {
+        "title": "備場與分工",
+        "detail": "準備活動流程、物資與人力編排，對場地借用和活動時段。"
+      },
+      {
+        "title": "現場接待",
+        "detail": "按活動清單查報名及實到，嘗試改善團體節奏。臨時想參加的人依主辦權限處理。"
+      },
+      {
+        "title": "散場交代",
+        "detail": "清點器材及場地，留出席與異常。住宿問題交宿舍窗口，不在活動名單上先給床位。"
+      }
+    ],
+    "centerZoneTitle": "同一天的活動與回舍",
+    "upperBridge": {
+      "title": "活動交班保留最少必要資訊",
+      "line1": "晚到與參加範圍先按工作認定。",
+      "line2": "交住宿端時只提供需核對的代碼、確定狀態及受理時間。"
+    },
+    "lowerBridge": {
+      "title": "住宿端回覆已確認事項",
+      "line1": "核定床位或集合資訊可按需要回到營隊窗口。",
+      "line2": "不在現場公告住宿生個人資料、輔導或事件紀錄。"
+    },
+    "rightZoneTitle": "住宿端｜把放行、受理和修繕交給對的人",
+    "rightSteps": [
+      {
+        "title": "核對住宿",
+        "detail": "確認住退宿名冊、核定床位、時段及門禁狀態。申請和核准不在同一欄。"
+      },
+      {
+        "title": "處理生活突發狀況",
+        "detail": "物品、床位、生活規範與設備報修各有處理窗口。校安事件則依學校分工通報。"
+      },
+      {
+        "title": "留下跨班追蹤",
+        "detail": "值班紀錄標明待哪一單位、何時更新。住宿異常依權責提報，不能自行當成完成或正式處分。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "活動很熱鬧，住宿輔導則要接住活動後的一晚",
+    "summary": "看是否更喜歡一場場按流程辦完，或追蹤持續發生的生活管理和校安事件。",
+    "roleAColumn": "休閒活動帶領",
+    "roleBColumn": "大專宿舍輔導",
+    "expandButtonLabel": "展開三行：入行條件、長期負荷、工作發展",
+    "collapseButtonLabel": "收起入行條件、長期負荷、工作發展",
+    "hybridRoleNote": {
+      "prefix": "宿舍輔導職務有時也辦活動。",
+      "linkLabel": "淡江大學招募樣本",
+      "href": "https://www.hr.tku.edu.tw/hr/?tkuisotope=%E6%9C%AC%E6%A0%A1%E3%80%8C%E6%B7%A1%E6%B0%B4%E6%A0%A1%E5%9C%92%E3%80%8D%E8%AA%A0%E5%BE%B5%E5%AD%B8%E8%BC%94%E5%89%B5%E6%96%B0%E4%BA%BA%E5%8A%9B-%E5%AE%BF%E8%88%8D%E5%8F%8A%E7%94%9F%E6%B4%BB%E8%BC%94",
+      "suffix": "先查活動占比、夜間輪值與寒暑假住宿需求，再評估是否符合你想做的日常。"
+    },
+    "rows": [
+      {
+        "id": "deliver",
+        "dimension": "一天要交付的成果",
+        "roleA": "依計畫讓活動成行，確認人力、場地及材料，留下出席和活動結果。結案後可比較報名與實到，追需要調整的一段。",
+        "roleB": "核住宿申請及進退宿，管理床位、使用者和必要的修繕提報。當班遇問題要交到負責單位，接班能找到事件進度。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具與材料",
+        "roleA": "活動流程表、場地借用、出席紀錄與物資表。必要時安排志工、受授權的場務或團體協助者。",
+        "roleB": "床位編排、門禁系統、房卡清冊和修繕單。值班紀錄與校安中心是不同交接，並不把全體住宿資料公開。",
+        "defaultVisible": true
+      },
+      {
+        "id": "limit",
+        "dimension": "有問題時可決定什麼",
+        "roleA": "在主辦授權內調團體節奏，涉及超出已核時段、場地或預算須回報。借到活動場地並沒有取得其他樓層和寢室使用權。",
+        "roleB": "床位確認、退宿處理和夜間事件由學校規則分配。輔導員可以查驗、勸導、提報與追蹤，獎懲或例外准入要經權責決定。",
+        "defaultVisible": true
+      },
+      {
+        "id": "sites",
+        "dimension": "雇主與服務群",
+        "roleA": "運動中心可做課程、場地、賽事或假日活動。社區據點可做團體場次。營隊支持較集中在出隊及假期。",
+        "roleB": "以大專院校生活輔導與住宿組為主，部分另兼校安。兒少住宿機構另有保育輔導人員的法定制度。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工作條件與真實代價",
+        "roleA": "可能要反覆搭撤、搬材料、應對一群人和現場噪音，活動流程壓力集中在節點。場館也可能是輪班，不能只預期白天帶活動。",
+        "roleB": "夜間值班、設備故障、住宿生的要求與班外事件可能交錯。要能把衝突轉給對的人並延續交班，不能以活動結束視為當晚已完成。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "入行條件",
+        "roleA": "可由活動企劃、社區培訓、營隊協助起步，實際職缺可要求學歷或輪值。運動指導應另查分級資格。",
+        "roleB": "有大學以上、文書協調與輪值的招聘樣本，兼校安或消防特定工作另看訓練。不同學校所需證明不完全相同。",
+        "defaultVisible": false
+      },
+      {
+        "id": "frequency",
+        "dimension": "長期負荷",
+        "roleA": "縮短場次或取消時還要處理材料、人力和參加者通知。花多少時間在備場及撤場，取決於規模及雇主安排。",
+        "roleB": "學期入住退宿及寒暑假營隊會更換住宿批次，問班表如何覆蓋、誰承接夜間和未完成修繕。",
+        "defaultVisible": false
+      },
+      {
+        "id": "career",
+        "dimension": "工作發展",
+        "roleA": "可以把已辦的活動流程、估算人力及覆盤留成作品，往多場方案或不同對象發展。",
+        "roleB": "想往校園行政、生活支持或校安發展，先查各工作類別的任用與分工，再整理去識別的交班和協調成果。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "散場延後時，誰管共用空間，誰核住宿安排",
+    "summary": "情境模擬。校園迎新在活動室收尾，講座延遲，活動方希望臨時移到宿舍交誼區繼續。宿舍值班端同時接到房卡登記不符與修繕反映。",
+    "triggerLabel": "交班遇到兩份需求：",
+    "triggerBody": "活動室的場地借用快到截止。宿舍有既定的夜間使用規範及別的住宿生需求。遷場、夜間活動與住宿查驗由不同窗口分別確認。",
+    "triggerCaveat": "以下是角色練習。各校實際規則可有差異，活動負責人不以熟人身分要求進入寢室或免除登記。",
+    "rows": [
+      {
+        "stage": "活動主辦交場務",
+        "roleLabel": "活動帶領人",
+        "tone": "roleA",
+        "verifiedFacts": "原使用時段、借用位置、參加者範圍及現場材料都有紀錄。可以確認延長活動會碰到原排程。",
+        "openGaps": "未有住宿區共用空間的核定，也不清楚哪些活動參與者有住宿安排。",
+        "actionAndApproval": "先向主辦報告可結束的內容及延後需求。改場由主辦與場地管理的權責端核可後才由指派人執行。"
+      },
+      {
+        "stage": "住宿端核回舍與設備",
+        "roleLabel": "住宿輔導員",
+        "tone": "roleB",
+        "verifiedFacts": "可用核定名冊、當班紀錄及報修單回查床位或設備。住宿確認與活動報到屬不同資料。",
+        "openGaps": "房卡不符可能是資料、設備或服務需求，現在無法替使用者確認已獲臨時准入。",
+        "actionAndApproval": "以局部必要資訊留紀錄，分設備問題、住宿異常及需要校安協助的事項。權責主管核定後才由指定同仁更動或傳達。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "什麼狀態能交班並結束活動",
+    "recoveryAcceptanceCriteria": "原活動停止或改場有核定、公告和場地點交。住宿狀態依實際核實填回，待修設備有承接人與更新時間，例外保留待核。不要在群組傳完整房號或輔導資料。",
+    "defenseLayerNote": "交班只提供職務所需欄位。含姓名或可識別房號的資料依《個人資料保護法》按特定目的及必要範圍使用。學生輔導工作另有保密義務，遇法定例外或緊急危難依規定處理。"
+  },
+  "payAndCerts": {
+    "title": "活動按場或月薪，宿舍多看合約與輪值",
+    "summary": "先看全時調查可以知道哪個職群，再用雇主書面條件核班別和保證工時。",
+    "salaryHeading": "表 17 的教育業資料不能直接當住宿輔導薪資",
+    "salaryBody": "勞動部全體表有運動、健身及休閒娛樂指導員，藝術娛樂及休閒服務業表另按行業列該寬職群。教育業表的發表範圍列有學前、教育輔助及其他教育業，本頁查無大專宿舍輔導的獨立職名數。社會工作服務業寬組也不能代替校園宿舍。調查是臺灣全時人員，114 年 7 月經常性薪資列新臺幣元，113 年全年薪資所得列新臺幣萬元。期間、人群和分類均需一致才能相比，無兩職同城同級金額可直接相減。\n\n活動端可見運動中心固定月薪、值班津貼另計，也可有按場或季節性合作。拿到按場條件要查備場、撤場、取消和交通。校園住宿輔導有全日或晚班的學校招聘樣本，分校內約聘月薪、計畫期與夜間輪值，具體津貼看契約及校方排班。部分兼校安、設備或宿舍行政，先看哪種責任算在書面職務。\n\n同城相近職級的條件，先將保證月數和保證工作時間換到同一期間。再把固定薪、條件式值班或晚班給付、跨點與交通分列。宿舍案還要記寒暑假輪值、夜間末班交通和未確定的續聘。活動案則把每次準備與回收時間算入總工時。",
+    "certs": [
+      {
+        "name": "活動帶領與體適能資格｜一般任用與特定工作",
+        "officialScope": "場館活動企劃公開招聘有學歷與排班條件。若職務是國民體適能指導，再依運動部辦法查初、中、高級。",
+        "workplaceBoundary": "營隊、桌遊或社區活動不因工作有帶領就一律需要體適能證書。專案培訓與場地授權仍從用人單位查。",
+        "verificationTips": "核職缺主要工作與實際服務對象。",
+        "officialLinks": [
+          {
+            "label": "台灣就業通｜林口國民運動中心活動企劃樣本",
+            "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=290976&HIRE_ID=14729895&R2=11",
+            "note": "115 年 11 月職缺列活動、場地、輪值和給付。"
+          },
+          {
+            "label": "法規資料庫｜國民體適能指導員資格檢定辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0120024"
+          }
+        ]
+      },
+      {
+        "name": "教育部校安儲備人員培訓研習證明｜特定校安職務",
+        "officialScope": "校安人員公開甄選擇優錄用具教育部高級中等以上學校校安（含學務創新）儲備人員培訓研習證明書者。公開甄選仍招不到人時有先聘再培訓的規定。",
+        "workplaceBoundary": "具名學校有兼校安且要求證書的住宿輔導職缺。一般宿舍生活、工讀或營隊活動，不由此證書一律管制。",
+        "verificationTips": "由當期職缺核是否兼校安、何時需具證與在職訓練。",
+        "officialLinks": [
+          {
+            "label": "教育部｜大專校院校園安全人員進用管理及訓練要點",
+            "href": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL002380",
+            "note": "第二、三、五點是校安工作、進用和培訓。"
+          },
+          {
+            "label": "長庚大學｜住宿組生活輔導員招聘樣本",
+            "href": "https://www.cgu.edu.tw/studentaffairs/Subject/Detail/84295?nodeId=15018",
+            "note": "115 年聘任樣本含校安培訓證明、工作時間及待遇。"
+          }
+        ]
+      },
+      {
+        "name": "照顧與輔導資格｜不同機構用途",
+        "officialScope": "兒少安置教養的保育輔導人員另有法定資格，例如專科以上社會工作、心理等指定科系，或另合訓練、經驗或考試路徑。",
+        "workplaceBoundary": "大專宿舍生活輔導屬日常支持。依法進用的學生專業輔導人員另有臨床心理師、諮商心理師或社會工作師證書要求。",
+        "verificationTips": "若工作跨入兒少照顧或專業輔導，查最新機構法規及職務名稱。",
+        "officialLinks": [
+          {
+            "label": "法規資料庫｜兒少福利機構專業人員資格及訓練辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050013",
+            "note": "第二、第六及第七條。"
+          },
+          {
+            "label": "教育部｜學生輔導法有效第三條",
+            "href": "https://edu.law.moe.gov.tw/LawContentHistory.aspx?hid=205244&id=GL001380",
+            "note": "第三條的專業輔導人員定義。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "查清工作時段和值班安排",
+    "interviewChecklistQuestions": [
+      {
+        "label": "活動履行",
+        "question": "主辦將備場、帶領、成果整理或取消改期列成哪些有給付的時間？"
+      },
+      {
+        "label": "住宿輪值",
+        "question": "夜間晚班、寒暑假營隊與日間報修如何排？接到校安或離宿事項後由誰承接？"
+      },
+      {
+        "label": "試用與續約",
+        "question": "雇主將哪些訓練、假期、合約截止和續聘寫在書面？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "雙軌紙上作品",
+    "title": "四週練活動交接與宿舍班務",
+    "summary": "用公開設計表、住宿借用契約及校園管理辦法擬稿。室別、人名與證明資料皆改用自訂代碼。網站若連不上，只用各週列出的欄位。",
+    "tracks": [
+      {
+        "id": "event",
+        "title": "社區與校園活動",
+        "badge": "活動",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "做一張四段迎新流程。輸入活動目的、場地、人力與用物，分別設定時間。讓同伴依時序找每段負責者。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "練報到和撤場。新增場地借用核准欄與兩筆自訂報名例外，交一張活動人次紀錄。讓人能重算報名、實到與待查情況。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "做臨時取消方案比較表。用場地不可用、主持人更動和材料晚到三個情況列可行處置。每個選項交代主管決定及何人通知。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "寫一頁主持交班與成果紀錄，附活動回饋總計和物資歸還。只用自訂資料，交付時能請另一人指出下次需調的是哪一段。"
+          }
+        ]
+      },
+      {
+        "id": "residence",
+        "title": "住宿生活與跨班",
+        "badge": "住宿",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "畫一套入宿到退宿的表單對照。用公開營隊契約和檢查名冊辨申請、核定床位、實到及退宿欄，每欄用自編代碼。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "做兩張值班紀錄，分設備故障和入住資料不符。註記時間、已查到的事、要去找的窗口與待核狀態，交給他人可回查。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "根據學校管理辦法寫受理答覆卡，分普通規範問題、退宿提報與需要校安承接。能逐張圈出哪些需轉介或另行核准。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "用兩班匿名練習追一筆未完成的修繕和一筆換床疑義。保留原紀錄、接班執行人、核准狀態與最後檢查，不捏造已結案。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "把團體帶領和夜間交接放進兩張清單",
+    "summary": "各選最值得練或最需要查的一件事。",
+    "skillsHeading": "我想練到能交班的事",
+    "conditionsHeading": "這種班表我能不能做久",
+    "skillsOptions": [
+      {
+        "id": "event",
+        "track": "roleA",
+        "label": "讓活動有順序也有清點",
+        "summary": "試著先放場地和物資，再放報名、實到及回饋。帶場者要能分辨臨時變動、已核準的改期及應由誰通知。",
+        "interviewQuestions": [
+          "一場活動最容易漏的是報到、備品還是場地點交？"
+        ]
+      },
+      {
+        "id": "residence",
+        "track": "roleB",
+        "label": "讓住宿疑問有可追的紀錄",
+        "summary": "把確認過的住宿與尚未核准的申請分開。班別轉換時，補上事件時點、交接人、是否已送修及下次更新。",
+        "interviewQuestions": [
+          "晚間發現宿舍設備異常，誰接手維修或告知後續？"
+        ]
+      },
+      {
+        "id": "handoff",
+        "label": "對相同活動保留不同用途的清單",
+        "summary": "團康簽到只供活動交付，住宿端還要回到自己的核定資料。如果要向對方說明，要先問可分享的欄位。",
+        "interviewQuestions": [
+          "兩組同時要查人數時，各自的資料來源是哪裡？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "season",
+        "track": "roleA",
+        "label": "短期高密度與活動前後時間",
+        "summary": "週末或課外時段完成場務可能有交通、撤場和臨時調動。核備課、報到、接洽與收尾是否算進實際工時。",
+        "interviewQuestions": [
+          "活動跨週或延遲散場，有誰可以接下一段？"
+        ]
+      },
+      {
+        "id": "evening",
+        "track": "roleB",
+        "label": "晚值與生活問題的中斷",
+        "summary": "確認臨時夜值、假期住宿、緊急事務與修繕通報，考慮你是否能長期在晚間接住生活需求。",
+        "interviewQuestions": [
+          "哪些班值到半夜，交通和替班如何安排？"
+        ]
+      },
+      {
+        "id": "privacy",
+        "label": "職務中能使用哪些資料",
+        "summary": "生活與輔導資料須按工作需要使用，遇別人催要全名冊時先核目的和權限。活動工作同樣要知道名單不宜外傳。",
+        "interviewQuestions": [
+          "活動窗口需要住宿資訊時，可提供哪些核定欄位？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "這個職缺主要交活動成果，還是出入宿、修繕與夜間值班紀錄？",
+      "使用共用空間、調整場次和異常住宿分別由誰核准？"
+    ],
+    "crossTrackNote": "如果你樂在設計一場活動，擇重點職缺查產出。如果你希望陪伴同一個住宿群體並能接受跨班聯繫，再查宿舍與校安分工。",
+    "offlinePrintHint": "各留一個想多做的任務和一個不能接受的值班條件。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘紙面試做：同一群人，兩份名冊怎麼算",
+    "summary": "擇一軌。用題內代碼核出席和住宿狀態。不查真實人名、寢室或門禁。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開原件：",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "離線交班卡：",
+    "publicLinks": [
+      {
+        "label": "國立中央大學｜營隊借用宿舍契約書",
+        "href": "https://shsd.ncu.edu.tw/uploads/documents/%5B%E5%AF%92%E6%9A%91%E6%9C%9F%E7%87%9F%E9%9A%8A%5D%E7%87%9F%E9%9A%8A%E5%80%9F%E7%94%A8%E5%AE%BF%E8%88%8D%E5%A5%91%E7%B4%84%E6%9B%B8%E5%8F%8A%E7%87%9F%E9%9A%8A%E7%B9%B3%E8%B2%BB1100401_pdf.pdf",
+        "note": "第一頁列宿舍管理方、授權代表與借用範圍。"
+      },
+      {
+        "label": "新竹縣政府｜健康促進活動設計表",
+        "href": "https://ws.hsinchu.gov.tw/Download.ashx?n=6Zec5oe35pOa6bue5pON5L2c5omL5YaKLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvOC9yZWxmaWxlLzg2NjcvMzc5NC9hNWZjOTdhMi04NGUzLTQxZDEtOTgzZC0zMTg2ZDYwNTk0OTAucGRm#page=26",
+        "note": "公共活動設計表，印刷第 25 頁。"
+      }
+    ],
+    "factSummary": "情境模擬。交接單 DS-9 第三版，十二月十二日二十時半。迎新活動預約九人，其中七人實到。七人裡有五人交了住宿申請，四人床位已批且完成進宿核對，一人申請待核。另兩人只參加活動，沒有住宿申請。出席率按全部活動預約人數計，已完成入住按當晚提交住宿申請的人數計。\n\n核准卡：主辦責任人已批當晚活動按原時間收班，由活動帶領人交報到及器材紀錄。住宿值班員獲授權記四筆已完成的進宿。待核申請仍無核准，床位和異動由住宿主管先核定，指定值班員才能更新。",
+    "taskA": {
+      "title": "A 軌｜填迎新收班紀錄",
+      "instruction": "填單號、版次、截點和兩個人數的分母。註明誰准原時段、誰交紀錄，並說明未核入住及只有活動資格者要怎麼分開。"
+    },
+    "taskB": {
+      "title": "B 軌｜填住宿夜間交班",
+      "instruction": "對同一單號、版次和時間寫兩個人數與分母。分開已完成、待核與無申請，列住宿主管及指定值班員的動作和現行核准。"
+    },
+    "rubricTitle": "每軌四項檢核",
+    "rubricHeading": "共用證據和分軌交付",
+    "rubricPassRule": "僅選一軌。兩項共用和本軌兩項均核對。",
+    "rubricItems": [
+      "共用一：回單號、版本、截點，兩個比例以人為單位且分母正確。",
+      "共用二：保留一人未核與兩名無住宿申請，不把活動資格當住宿。",
+      "A軌一：原收班時段已獲主辦核准。",
+      "A軌二：活動帶領人交報到和器材紀錄。",
+      "B軌一：已授權的值班員只記四筆已完成入住。",
+      "B軌二：一人待核，住宿主管核定後才由指定值班員更新。"
+    ],
+    "sampleAnswerALabel": "活動軌樣答：",
+    "sampleAnswerA": "DS-9 第三版，十二月十二日二十時半。迎新實到七／九人，以預約數計。入住完成四／五人，以申請住宿數計，一人待核，兩人只有活動資格，並無住宿申請。主辦已准原定時段收班，活動帶領人交回核過的報到名單及器材點交資料。這份活動紀錄不批准入住。",
+    "sampleAnswerBLabel": "住宿軌樣答：",
+    "sampleAnswerB": "十二月十二日二十時半，DS-9 第三版。活動到場七／九人，分母為預約數。完成入住四／五人，分母為住宿申請數。值班員依現有授權記四筆。另有一人等核定，兩人未申請。未核床位交住宿主管決定，核准之前保持原狀，之後再由指定值班員更新。"
+  },
+  "tools": {
+    "title": "還在選環境，先做最能幫你決定的一件事",
+    "summary": "用對應的入口查興趣、工作方式、其他職務和面試行動。",
+    "profileLinksLabel": "兩份完整職業檔案",
+    "cards": [
+      {
+        "id": "riasec",
+        "badge": "先找興趣",
+        "meta": "何倫職業興趣測驗 60 題",
+        "tone": "neutral",
+        "title": "比較想做群體帶領還是日常支持",
+        "description": "若還不確定較喜歡哪一種服務，先看工作活動興趣。",
+        "purposeHint": "把想做多一點的任務留下。",
+        "ctaLabel": "看何倫興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "workstyle",
+        "badge": "評估工作條件",
+        "meta": "職涯規劃與工作風格測驗 94 題",
+        "tone": "accent",
+        "title": "核對輪班、活動期與情境轉換",
+        "description": "想確認能不能適應夜班或檔期，可先整理在意的工作風格。",
+        "purposeHint": "選一件必須在面試查明的事。",
+        "ctaLabel": "看職涯與工作風格",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換兩職再比",
+        "meta": "職業對比工具",
+        "tone": "roleB",
+        "title": "換成校園行政或活動企劃細看",
+        "description": "查剩下的選擇是想少值班、少處理主管協調，還是願意做持續支持。",
+        "purposeHint": "用同一個交付問題對照下一組。",
+        "ctaLabel": "使用職業對比工具",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "準備查證",
+        "meta": "職涯興趣工作表",
+        "tone": "roleA",
+        "title": "把兩份職缺寫成可查的問題",
+        "description": "記下排班、聘用範圍與待核訓練，面試後補寫雇主如何分工。",
+        "purposeHint": "留下對應文件或班別證據。",
+        "ctaLabel": "開啟職涯興趣工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinks": [
+      {
+        "label": "休閒活動從業人員",
+        "href": "/zh-TW/career/jobs/recreation-workers"
+      },
+      {
+        "label": "住宿輔導員",
+        "href": "/zh-TW/career/jobs/residential-advisors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "work",
+      "question": "大學宿舍生活輔導也會帶活動嗎？",
+      "answer": "有這類招聘的實例。職缺可同時辦舍務活動、住宿管理與設備追蹤，主要交付仍要看當班是帶場還是留守。若目標是長期做活動，面試時把團康、輪值和行政的比例問清楚。"
+    },
+    {
+      "id": "pay",
+      "question": "活動帶領與住宿輔導的薪資、工時怎麼比？",
+      "answer": "固定月薪先看班別，按場則看備課、布置和撤場是否另外給付。住宿輔導可把晚班、假期輪值和聘期列開，個別學校的核薪不能當行情。想談定級，可準備活動全程、夜間交班或修繕追蹤的例子，問雇主是否納入職等或津貼。職務若一側只搬物資、另一側只做發卡，先判斷有沒有參與核心工作的機會。把同地相近職等的書面條件按同月份和保證工時算，再分列額外值勤、續約及往返成本。"
+    },
+    {
+      "id": "credential",
+      "question": "住宿輔導員要有校安證書才能出任嗎？",
+      "answer": "看應徵職缺是否兼校安。教育部進用要點有具儲備人員培訓研習證明者擇優及招不到時先聘後訓的規定。具名學校有兼校安並要求證明的住宿輔導職缺，其他學校宿舍職務可能另有不同要求。"
+    },
+    {
+      "id": "night",
+      "question": "如果想做下午或晚間工作，哪種班比較可預期？",
+      "answer": "先看當期班表是否固定。住宿可見固定下午到午夜的專案樣本，也有配合校安輪值的聘用。場館活動可有人員輪三班，而營隊或社區活動還可能看假期和場地。下決定前拿一個完整月的可能班序和交通比。"
+    },
+    {
+      "id": "authority",
+      "question": "一般活動報到之後，帶領員能幫忙決定宿舍床位嗎？",
+      "answer": "活動報到只用於該場參與。宿舍床位要看校方住宿規則、借用範圍與有效名冊，異常送指定窗口。即使兼辦兩種工作，也要按當次核權處理，從哪一欄產生住宿權限要查清楚。"
+    },
+    {
+      "id": "automated",
+      "question": "2026 年，表單工具或 AI 會包辦活動與宿舍管理嗎？",
+      "answer": "數位表單能彙整出席，校方的床位和門禁系統能呈現其登記資訊。尚未核准的申請、資料衝突或緊急事件仍要人看原始證明並依權責處理。不要為了摘要方便把住宿名單、輔導內容或學生資料傳入未授權工具。"
+    },
+    {
+      "id": "counseling",
+      "question": "住宿輔導員和學校諮商人員有什麼不同？",
+      "answer": "住宿職務先處理生活事務、值班與需要校安或其他單位接手的問題。專業輔導人員依學生輔導法具名資格進用。要做心理諮商或在兒少安置工作，從對應專業資格以及實際機構任用條件查起。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "固定職種參考",
+      "links": [
+        {
+          "label": "O*NET｜休閒活動從業人員",
+          "href": "https://www.onetonline.org/link/summary/39-9032.00"
+        },
+        {
+          "label": "O*NET｜住宿輔導員",
+          "href": "https://www.onetonline.org/link/summary/39-9041.00"
+        }
+      ]
+    },
+    {
+      "id": "events",
+      "title": "臺灣活動與工時樣本",
+      "links": [
+        {
+          "label": "台灣就業通｜林口國民運動中心活動企劃樣本",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=290976&HIRE_ID=14729895&R2=11",
+          "note": "115 年 11 月職缺列活動、場地、輪值和給付。"
+        },
+        {
+          "label": "新竹縣政府｜健康促進活動設計表",
+          "href": "https://ws.hsinchu.gov.tw/Download.ashx?n=6Zec5oe35pOa6bue5pON5L2c5omL5YaKLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvOC9yZWxmaWxlLzg2NjcvMzc5NC9hNWZjOTdhMi04NGUzLTQxZDEtOTgzZC0zMTg2ZDYwNTk0OTAucGRm#page=26",
+          "note": "公共活動設計表，印刷第 25 頁。"
+        },
+        {
+          "label": "臺南市政府｜社區照顧關懷據點申請設置要點",
+          "href": "https://law01.tainan.gov.tw/glrsnewsout/LawContent.aspx?id=GL000064&media=print",
+          "note": "列與居民參與有關的健康促進活動。"
+        }
+      ]
+    },
+    {
+      "id": "housing",
+      "title": "校園住宿、校安與公開任用",
+      "links": [
+        {
+          "label": "淡江大學｜宿舍及生活輔導人員招聘樣本",
+          "href": "https://www.hr.tku.edu.tw/hr/?tkuisotope=%E6%9C%AC%E6%A0%A1%E3%80%8C%E6%B7%A1%E6%B0%B4%E6%A0%A1%E5%9C%92%E3%80%8D%E8%AA%A0%E5%BE%B5%E5%AD%B8%E8%BC%94%E5%89%B5%E6%96%B0%E4%BA%BA%E5%8A%9B-%E5%AE%BF%E8%88%8D%E5%8F%8A%E7%94%9F%E6%B4%BB%E8%BC%94",
+          "note": "115 年 12 月公告的床位、門禁系統、修繕、活動、輪值與計畫任用。"
+        },
+        {
+          "label": "弘光科技大學｜生活暨住宿輔導組招聘樣本",
+          "href": "https://www.hk.edu.tw/remote/HK_PO37635020/",
+          "note": "115 年 7 月公告的房卡、值班、專案薪資與防火管理訓練。"
+        },
+        {
+          "label": "長庚大學｜住宿組生活輔導員招聘樣本",
+          "href": "https://www.cgu.edu.tw/studentaffairs/Subject/Detail/84295?nodeId=15018",
+          "note": "115 年聘任樣本含校安培訓證明、工作時間及待遇。"
+        },
+        {
+          "label": "教育部｜大專校院校園安全人員進用管理及訓練要點",
+          "href": "https://edu.law.moe.gov.tw/LawContent.aspx?id=GL002380",
+          "note": "第二、三、五點是校安工作、進用和培訓。"
+        },
+        {
+          "label": "長庚大學｜學生宿舍生活輔導管理辦法",
+          "href": "https://www.cgu.edu.tw/regulation/ServerFile/Get/cd7fd72e-053c-4147-b29a-57e3d6e48797#page=1",
+          "note": "第三、四點為各部門與舍監分工。"
+        },
+        {
+          "label": "國立臺灣海洋大學｜學生宿舍管理辦法",
+          "href": "https://stu.ntou.edu.tw/p/405-1023-49855%2Cc8589.php?Lang=zh-tw",
+          "note": "115 年 11 月修正，第二十四、二十九條為簽請、通知及借用。"
+        },
+        {
+          "label": "國立中央大學｜營隊宿舍表單",
+          "href": "https://shsd.ncu.edu.tw/Student/FormItems",
+          "note": "寒暑期營隊借用契約和入住退宿檢查名冊。"
+        },
+        {
+          "label": "雲林科技大學｜學生宿舍安全事件處理",
+          "href": "https://asx.yuntech.edu.tw/images/content/asx/sop/02.%E7%94%9F%E8%BC%94%E7%B5%84.pdf#page=23",
+          "note": "設備與人員事件分流、校安與後續追蹤。"
+        },
+        {
+          "label": "法規資料庫｜個人資料保護法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021",
+          "note": "第五條的目的與必要範圍。"
+        },
+        {
+          "label": "法規資料庫｜學生輔導法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070058",
+          "note": "第十七條的輔導保密及例外。"
+        }
+      ]
+    },
+    {
+      "id": "salary",
+      "title": "全時職類薪資原表",
+      "links": [
+        {
+          "label": "勞動部｜表 3 全體工業及服務業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "第二○二列是運動、健身及休閒娛樂指導員寬群。"
+        },
+        {
+          "label": "勞動部｜表 17 教育業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435017.ods",
+          "note": "表頭列學前教育與教育輔助及其他教育業，未列大專宿舍輔導。"
+        },
+        {
+          "label": "勞動部｜表 18 醫療保健及社會工作服務業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435018.ods",
+          "note": "第七十七列社會工作助理為不同職群。"
+        },
+        {
+          "label": "勞動部｜表 19 藝術、娛樂及休閒服務業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435019.ods",
+          "note": "第四十五列的運動、健身及休閒娛樂指導員仍為寬群。"
+        }
+      ]
+    }
+  ]
+}

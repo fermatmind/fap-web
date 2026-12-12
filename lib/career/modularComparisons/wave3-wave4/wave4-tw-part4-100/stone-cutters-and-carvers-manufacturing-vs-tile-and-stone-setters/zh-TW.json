@@ -1,0 +1,642 @@
+{
+  "pairId": "stone-cutters-and-carvers-manufacturing-vs-tile-and-stone-setters",
+  "locale": "zh-TW",
+  "title": "石材切割與雕刻工 vs 瓷磚和石材鋪設工：到製造廠交工件，還是去工地交鋪面？",
+  "description": "入口門廳的石材面磚從工廠交到工地，誰核製作圖和工件，誰查放樣與鋪面？比較臺灣兩職的交付、粉塵與工期條件、技能檢定和計薪，再用兩份紙面交接單試做。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "門廳有一批石材面磚要交件。製造端照核定製作圖，把料號、成品形狀、表面和尺寸檢驗整理成逐件資料；工地端照地坪或立面圖，把面材批次、基層、分格、嵌縫與自主檢查交成可以按區查驗的鋪面。兩端都可能碰到切整，面試時請對方說明你最後交出的是一批工件，還是一段現地完成面。",
+    "roleA": {
+      "badgeTitle": "石材切割與雕刻工（製造類）",
+      "riasecLabel": "何倫 RAC",
+      "aliases": "職缺可查石材加工、石材機台員或廠內製作。工位可能專做不同成品；職稱出現雕刻或安裝時，先看交的是圖樣指定工件、藝術作品，還是現地施工。",
+      "keywords": "核定製作圖、料號、形狀和表面、尺寸檢驗"
+    },
+    "roleB": {
+      "badgeTitle": "瓷磚和石材鋪設工",
+      "riasecLabel": "何倫 RCA",
+      "aliases": "在臺灣可查磁磚舖貼、貼磚、石材面磚鋪設或泥作職缺。先問地坪、牆面及其他泥作各佔多少，另查厚大板安裝是否另有班組負責。",
+      "keywords": "基層、放樣排版、嵌縫、自主檢查表"
+    },
+    "interviewBoundaryTitle": "進場前請對方描述一件近期交付",
+    "interviewBoundaryQuestions": [
+      "廠端是否從製作圖開始追料號、尺寸檢驗及退件，還是主要搬運、包裝或只負責單一工位？",
+      "工地端誰核施工區版次、面材與基層？完工後受檢的區段由誰填記，正式簽核要找誰？"
+    ],
+    "riasecBoundaryNote": "何倫前三碼是製造端 RAC、鋪設端 RCA。想做有形結果和認圖整理的工作時，可用實際交件比對興趣，也要另問雇主的訓練、體力及工作環境。"
+  },
+  "topology": {
+    "title": "門廳石材面磚如何從工件變成完成面",
+    "summary": "同一批材可用料號連到工廠製作圖，也可按批次連到現場面材與鋪設區。前一份交件回答做了哪一件，後一份回答這一區可查哪些工程資料。",
+    "ariaLabel": "製造石材與工地鋪面從工件到完工的交付分工",
+    "leftZoneTitle": "製造圖及工件檢驗",
+    "centerZoneTitle": "門廳面材批次交接",
+    "rightZoneTitle": "鋪面區段與自主檢查",
+    "leftSteps": [
+      {
+        "title": "鎖定有效製作圖",
+        "detail": "先從訂單看料號、圖版、表面要求與工件編號。看起來接近的兩片，可能因邊位或圖版分開列。"
+      },
+      {
+        "title": "留尺寸檢驗與加工狀態",
+        "detail": "成品資料可記量測結果及外觀異常。看到異常時保留原料號與舊資料，由受指派人員決定如何處置。"
+      },
+      {
+        "title": "交對工件及批次",
+        "detail": "交貨文件讓工地知道每箱或件號可對哪個圖面工件，並列出缺件和品管仍在查的工件。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "核區段與圖面用途",
+        "detail": "門廳地坪和牆面看本區圖面、基層狀態、排版及收邊區。區段圖另有新版時，把作業區和舊文件先標清楚。"
+      },
+      {
+        "title": "留面材到場和待查項",
+        "detail": "記到貨批次、樣品資料及未齊附件，讓不同人能回查。工地修邊屬於這段鋪面的一部分，仍依案內權責留紀錄。"
+      },
+      {
+        "title": "交現地自主檢查",
+        "detail": "依採用的契約，把分格、嵌縫、完成面與照片或查驗資料連回區段。指定查驗人另核能否進入下一個工程節點。"
+      }
+    ],
+    "upperBridge": {
+      "title": "工廠交工地",
+      "line1": "用料號、製作圖版對到批次。",
+      "line2": "隨交尺寸檢驗與待查項。"
+    },
+    "lowerBridge": {
+      "title": "工地回報缺口",
+      "line1": "用區段、圖版及原批次回報。",
+      "line2": "現場查驗與工廠出貨各留紀錄。"
+    }
+  },
+  "matrix": {
+    "title": "用七個差異選廠內工件或工地鋪面",
+    "summary": "先比較當班交付、圖與工具、簽認和工作代價。其餘三列補工作場域、交件節點與入行。",
+    "roleAColumn": "石材切割與雕刻工（製造類）",
+    "roleBColumn": "瓷磚和石材鋪設工",
+    "expandButtonLabel": "展開 3 列",
+    "collapseButtonLabel": "收起 3 列",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "當班交出什麼",
+        "roleA": "石材成品、件號與尺寸檢驗紀錄是可點交的成果。製作類工作可含按樣切刻圖形、整理表面及分批送出。工場若同時有配送班，先問誰整理工件完工單。",
+        "roleB": "工地交的是門廳或其他施工範圍的完成面，並按區留下基層、磁磚或石材批次、排版與嵌縫紀錄。交了剩餘備品仍要另外完成自主檢查。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "第一線看哪些工具和圖",
+        "roleA": "用製作圖、尺具、工件標籤與尺寸檢驗表核件。不同廠的加工設備和工位可能分開，先請雇主指出新進人員實際會讀哪張圖、交哪一欄。",
+        "roleB": "用地坪或立面圖、放樣線、水平尺和自主檢查表核區。可問面談者拿一份空白檢查表，說明其中哪欄由鋪貼班填、哪欄交工程人員。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "遇到差異誰能簽",
+        "roleA": "發現同料號混到兩版，將工件與異常證據交廠內品管或主管。工件可否進下一站、能否出貨或需重新核圖，按廠內指派處理。",
+        "roleB": "照片與當版區段對不上先留待查，由班組補基層或鋪面見證。契約要求的監造及查驗責任另依工地指派，自主表記錄人可寫自己的紀錄。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "反覆做的工作代價",
+        "roleA": "廠內長時間站在同一工位，可能反覆搬動石料或檢查類似工件，也要問材質、噪音、粉塵暴露及訓練。若一直只搬料，練不到認圖與品質異常交接。",
+        "roleB": "現地可能要反覆蹲跪、搬料、換場，前道工序或材料一延誤就可能改班。若長期只補邊和清場，問何時能接完整區段、面材批次及查驗記錄。",
+        "defaultVisible": true
+      },
+      {
+        "id": "setting",
+        "dimension": "用人場域",
+        "roleA": "看石材製品加工廠或人造石供應商實際工序，職位可能分機台、整理表面、廠內備料與檢驗。查明偶發支援安裝要不要出工。",
+        "roleB": "看營建、室內裝修或修繕班。桃園公開鋪地磚抽查表可看到工地交件的樣子；台灣就業通也有把貼磚、石材和粉刷放在同一職位的例子。",
+        "defaultVisible": false
+      },
+      {
+        "id": "schedule",
+        "dimension": "班表與交付節點",
+        "roleA": "跟工單批量、檢驗退回和交貨節點變動，可能集中交批或重工。先問排班是否固定、加班怎麼算以及什麼時候由下一站收件。",
+        "roleB": "跟基層是否可交、其他班組是否完成及工地排程變動，另有分區查驗或回訪。面談時問等料、跨場交通和重做的工時各怎麼認列。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "入行與轉換",
+        "roleA": "缺正式經驗可用讀圖、料號及尺寸檢驗紙面紀錄證明自己會對版。之後能否轉工場品管或獨立工位，查用人條件與雇主訓練。",
+        "roleB": "可先查泥水面材舖貼相關技能，並問是否有師傅帶到分格和自主檢查。已有工場經驗者要再補工地基層、排版與契約查驗。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "門廳改圖後，兩張單各缺一塊證據",
+    "summary": "模擬圖面更改後的交接。門廳地坪圖換版，現場原本預留給石材收邊的範圍有異動。同一批出貨的工件，有一份尺寸檢驗仍掛在舊製作圖下；工地一區的基層照片只有舊位置。",
+    "triggerLabel": "交接事件：",
+    "triggerBody": "現場和工場各需要追一項資料。工場查異動與件號的關係，鋪設班查照片所示區段；單看色號和外觀都不能回答能否完成交付。",
+    "triggerCaveat": "本例只核文件和權責，現場施工及工場出貨仍由案例中的正式程序判定。",
+    "rows": [
+      {
+        "stage": "工場核製作圖及件號",
+        "roleLabel": "石材切割與雕刻工（製造類）",
+        "tone": "roleA",
+        "verifiedFacts": "出貨箱標可對到料號和工件編號。",
+        "openGaps": "有工件尺寸檢驗尚在舊製作圖下。",
+        "actionAndApproval": "受指派廠內人員先編異常清單，品管核檢驗資料和出貨狀態。"
+      },
+      {
+        "stage": "工地核區段及基層",
+        "roleLabel": "瓷磚和石材鋪設工",
+        "tone": "roleB",
+        "verifiedFacts": "收貨單可追到面材批次和門廳。",
+        "openGaps": "待核區的新圖與舊照片未對齊。",
+        "actionAndApproval": "施工班補查驗索引，依案指派的工程人員核本區。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "什麼證據可交下一站",
+    "recoveryAcceptanceCriteria": "工場側須能按同一件號回查有效圖和檢驗結果；工地側須能按同一區段回查有效地坪圖、面材批次與基層紀錄。兩側可各自列待辦，交接時標誰收件和誰有權同意。",
+    "defenseLayerNote": "前一份單據查製作和出貨，後一份查現場使用和完成面。保留版次以及每次補件來自何人，之後才能追清楚異常發生在工場、到貨或現地。"
+  },
+  "payAndCerts": {
+    "title": "廠內工位與工地工日，薪資要問到哪一欄",
+    "summary": "先確認聘僱型態、實際工位和給付方式，再用全時受僱統計理解相鄰職群。",
+    "salaryHeading": "同看臺灣兩個薪資欄，先核行業和母群",
+    "salaryBody": "勞動部表 3 中，「砌石、裁石及石雕人員」為 33,459 元與 42.1 萬元。此職群用來理解相鄰工作；主計總處細類 7112 排除石材製品切割機械操作，不能用這列當製造類石材切刻待遇。同表「屋頂工作、地面牆面鋪設、泥作工作人員」為 38,983 元與 50.3 萬元，涵蓋比鋪貼更廣的工種。數字各指臺灣全時受僱人員民國 114 年 7 月平均每人每月經常性薪資，以及 113 年平均每人全年薪資所得。\n\n表 5 非金屬礦物製品製造業的「砌石、裁石及石雕人員」，兩欄為 33,435 元與 42.1 萬元，仍是同一相鄰職群。表 8 營建業「屋頂工作、地面牆面鋪設、泥作工作人員」的兩欄為 38,967 元與 50.3 萬元。表 8 營建合計對「砌石、裁石及石雕人員」未公布數值。這些表缺少兩個窄職的同城、同職等比較。月薪與全年所得分屬不同期間，無法由兩欄相減推個人的獎金。\n\n面談若報月薪、點工日薪或按區計價，分別問年保底、工作天、實做及等候工時和搬料、交通或工具費。廠內問認圖、檢驗與班別是否有不同級距；工地問能獨立交一區、處理返工或帶班後有無調薪。若報價含助手、耗材或重做，先拆出由受聘人實際負擔的成本，才能拿同城同級的書面條件比較。",
+    "certs": [
+      {
+        "name": "泥水職類面材舖貼技能檢定",
+        "officialScope": "面材舖貼丙級有底層、瓷磚陳列及作業技能。查技能檢定中心規範的對應檢定範圍，另看當年度報檢手冊。",
+        "workplaceBoundary": "技術士證明對應項別的技能。工地班組派工、正式工程查驗和個案契約條件需另查，不能拿這個檢定證明工廠每道石材加工。",
+        "verificationTips": "先看雇主寫泥水、面材舖貼或其他技能，核正式名稱與級別，再問到職能實作哪項交付。",
+        "officialLinks": [
+          {
+            "label": "技術士技能檢定泥水職類規範",
+            "href": "https://ws.wda.gov.tw/Download.ashx?n=5oqA6KGT5aOr5oqA6IO95qqi5a6a5rOl5rC06IG36aGe6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE1L3JlbGZpbGUvMTAyMzkvMTQ5OTk4L2ZjOGY5YTk2LWNlNjMtNDM4My1hYTc2LTM3NzYwYjE0NWM4Ni5wZGY%3D#page=10",
+            "note": "第 10–14 頁面材舖貼丙級。"
+          },
+          {
+            "label": "115 年技術士技能檢定為民服務手冊",
+            "href": "https://ws.wda.gov.tw/Download.ashx?n=MTE15bm05oqA6KGT5aOr5oqA6IO95qqi5a6a54K65rCR5pyN5YuZ5omL5YaKLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTA2NTYvNDQ4MS8wMTg3NWFjNi00MjllLTQzOGUtYjQwMS04ZWM4MmRmNmZiNGQucGRm#page=28",
+            "note": "第 28 頁核手冊年度內報檢資訊。"
+          }
+        ]
+      },
+      {
+        "name": "石材製造工位和安衛教育訓練",
+        "officialScope": "主計分類多按主要工作劃分，石材製品切割機械操作與手工裁石石雕可落在不同職類。《職業安全衛生法》第 32 條規定，雇主須提供從事工作與預防災變需要的安衛教育訓練，勞工有接受的義務。",
+        "workplaceBoundary": "統計分類不能代替工作資格或訓練。若用人單位加工含結晶型游離二氧化矽的人造石，須按具體材質、暴露和工位核安衛責任；職安署這項人造石說明不能概括所有天然及人造面材。",
+        "verificationTips": "請雇主說明實際材質、工位的必要訓練及查驗指派，再確認遇到的設備或工序有無另外適用規定。",
+        "officialLinks": [
+          {
+            "label": "主計總處職業標準分類 8114",
+            "href": "https://www.stat.gov.tw/StandardOccupationalClassificationContent.aspx?Level=4&PID=ODExNA%3D%3D&RID=6&n=3145&sms=11196",
+            "note": "核石材製品機械操作的相鄰職業範圍。"
+          },
+          {
+            "label": "職業安全衛生法第 32 條",
+            "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=32",
+            "note": "核雇主必要安衛教育訓練及勞工接受義務。"
+          },
+          {
+            "label": "職安署人造石加工粉塵公告",
+            "href": "https://www.osha.gov.tw/48110/48417/48419/214823/post",
+            "note": "核對含結晶型游離二氧化矽粉塵的人造石工作。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "把薪資和工位拆成三道面談問題",
+    "interviewChecklistQuestions": [
+      {
+        "label": "製造工位",
+        "question": "由備料轉成讀圖、工件尺寸核對或品管後，月薪、津貼或職級如何調整？"
+      },
+      {
+        "label": "工地工日",
+        "question": "現場等料、轉場、返工和最後查驗日是如何計工？"
+      },
+      {
+        "label": "資格及指派",
+        "question": "要哪一技能項別，誰安排新進訓練，試用期後能認哪一份表？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "勾出想練的成果，再核工作條件",
+    "summary": "可以兩邊都勾；把想碰的工作和可接受的條件分開，面談時較容易問到真工位。",
+    "skillsHeading": "想累積哪種交件",
+    "conditionsHeading": "能否接受工作條件",
+    "skillsOptions": [
+      {
+        "id": "piece-id",
+        "track": "roleA",
+        "label": "追料號與圖版",
+        "summary": "想把同批中不同造型、不同圖版或待補件分清楚，能從成品回製作圖。",
+        "interviewQuestions": [
+          "我會協助看製作圖，哪些料號與公差欄可向誰核？"
+        ]
+      },
+      {
+        "id": "quality-note",
+        "track": "roleA",
+        "label": "交尺寸檢驗紀錄",
+        "summary": "量測或外觀資料異常時，想知道要保存哪種證據、往哪一站回報。",
+        "interviewQuestions": [
+          "正式品管旁邊有哪一項可跟做、哪一項要等授權？"
+        ]
+      },
+      {
+        "id": "site-zone",
+        "track": "roleB",
+        "label": "做區段排版索引",
+        "summary": "想把牆面或地坪、分格和圖版對起來，知道基層資料缺在哪一區。",
+        "interviewQuestions": [
+          "工地的地坪和立面由同一班負責，還是分開？"
+        ]
+      },
+      {
+        "id": "tile-check",
+        "track": "roleB",
+        "label": "留可查的自主檢查",
+        "summary": "想練習用批次、照片與區段交待見證，並讓別人順著資料找到查驗人。",
+        "interviewQuestions": [
+          "哪幾欄由鋪貼班填，哪幾欄需要工程人員核？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "factory-shift",
+        "track": "roleA",
+        "label": "長時站立與廠內班別",
+        "summary": "先問多大比例在固定工位、哪些時段容易為趕交貨而加班。",
+        "interviewQuestions": [
+          "新進是固定區域還是常要到不同工位支援？"
+        ]
+      },
+      {
+        "id": "factory-material",
+        "track": "roleA",
+        "label": "石料搬運與工作環境",
+        "summary": "依石料及工序確定搬移負擔、粉塵噪音和必要的安全訓練。",
+        "interviewQuestions": [
+          "這個工位用哪些材質、到職何時受訓？"
+        ]
+      },
+      {
+        "id": "field-physical",
+        "track": "roleB",
+        "label": "蹲跪與跨場移動",
+        "summary": "衡量長期蹲跪、搬面材與一天不同案場的移動，核工時與交通。",
+        "interviewQuestions": [
+          "同一天跨案場的車程和材料搬運時間怎麼認列？"
+        ]
+      },
+      {
+        "id": "field-wait",
+        "track": "roleB",
+        "label": "受前道工序影響",
+        "summary": "基層沒交或材料待確認時，發工及當天報到可能改變。先問收入及班表如何處理。",
+        "interviewQuestions": [
+          "區段改期當天是安排替代工、等候還是改成休息？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請用一件這個月的實際交付，說明誰記錄、誰核准和單上怎麼留未補證據。",
+      "試用期接觸圖面、用料、檢驗和簽認的順序各是什麼？"
+    ],
+    "crossTrackNote": "若兩種成果都想做，可找在報價及職務說明明列廠內加工和現地安裝的雇主，請對方拆出工時、件數和工地交付比例。",
+    "offlinePrintHint": "面談前記下想學的一種交付及一個難接受的身體負擔，面談時記實際工位和書面條件。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘紙上核石材工件或現地鋪面",
+    "summary": "任選一軌，約五分鐘。交件卡只做紙上核對，重點是單據、分母與權責。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公開資料：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "國土署 09634 石材鋪面",
+        "href": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/09634.pdf#page=5",
+        "note": "第 5 頁看製作圖與工件欄。"
+      },
+      {
+        "label": "桃園市鋪地磚工程抽查表",
+        "href": "https://ws.tycg.gov.tw/001/Upload/69/relfile/9946/1052/96b4f547-4cf8-46bf-b3f2-00fd9a13bc7f.pdf#page=7",
+        "note": "第 7 頁看工地自主檢查欄。"
+      }
+    ],
+    "factSummaryHeading": "離線交件卡：",
+    "factSummary": "A 軌。13:25，廠內異常單 C7／V5，要交 K1、K2、K3、K4、K5 五件。K1、K3、K4 有當版尺寸檢驗，K2 附 V4，K5 無附件。品管領班准受指派的工場檢驗員登錄當版齊備件，未批准出貨。\nB 軌。15:40，工地自主表 G2／R4，要核門廳 L1、L2、L3 三區。L1 有本版基層及面材批次紀錄，L2 只有本版批次紀錄，L3 只有 R3 的兩類附件。工地品質工程師准受指派的鋪貼班紀錄員登錄齊備區，未批准正式查驗。",
+    "taskA": {
+      "title": "為品管領班交一張異常件摘要",
+      "instruction": "標單號、版次及時間。列當版檢驗齊的件號，算件數／應交件數。分開舊版與無附件，寫核可人、已准範圍、可登錄者及未批准事項。"
+    },
+    "taskB": {
+      "title": "為工地品質工程師交一張區段待補單",
+      "instruction": "標單號、版次及時間。列兩類附件齊備的區號，算齊備區／應查區。分開缺基層與只有舊版，寫核可人、已准範圍、可登錄者及未批准事項。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "兩項共用和所選軌兩項均符合才通過。",
+    "rubricItems": [
+      "共用：寫單號、版次、時刻及分母單位。",
+      "共用：寫核可人、受指派登錄者、已准範圍和未批准事項。",
+      "A軌：列當版尺寸檢驗齊備的件號和件數比例。",
+      "A軌：分列有舊版附件及無附件的工件。",
+      "B軌：列當版基層與批次資料均齊的區段和比例。",
+      "B軌：分開缺基層紀錄和只有舊版附件的區段。"
+    ],
+    "sampleAnswerALabel": "工場件號樣答：",
+    "sampleAnswerA": "依 C7／V5 在 13:25 點五件工件。可回查現版檢驗的三件是 K1、K3、K4，齊備率以件計為 3／5。K2 留 V4 待追，K5 尚缺附件。品管領班已同意由經指派的工場檢驗員記下該三件，尚無出貨核可。交班時以工件編號索回尺寸記錄。 待補的兩筆各留位置，讓下一位接班者逐件追。",
+    "sampleAnswerBLabel": "門廳區段樣答：",
+    "sampleAnswerB": "15:40 的 G2／R4 以門廳應查三區做分母。L1 的本版基層與面材批次都有，完整區為 1／3。L2 要補基層，L3 手上兩種資料都停在 R3。工地品質工程師只同意指定的鋪貼班紀錄員登記 L1，正式查驗仍等批准。交班單保留兩區各自要補的原因。 若補收到附件，另註時間。"
+  },
+  "tools": {
+    "title": "找出想練的交件，再回實際職缺",
+    "summary": "依目前缺的資料，選一個下一步。",
+    "cards": [
+      {
+        "id": "interest",
+        "tone": "neutral",
+        "badge": "探索方向",
+        "meta": "何倫興趣測驗 60 題",
+        "title": "比較想做工件還是鋪面",
+        "description": "分辨自己想讀圖核尺寸、整理面材，或去現場查整區成果。",
+        "purposeHint": "找出還有哪些相近職業。",
+        "ctaLabel": "開始興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "style",
+        "tone": "accent",
+        "badge": "核工作方式",
+        "meta": "職業測試 94 題",
+        "title": "核廠內與工地的作息",
+        "description": "一起想固定工位、現地移動及每班交付的節奏。",
+        "purposeHint": "回職缺查實際班表與安排。",
+        "ctaLabel": "查看職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "tone": "roleA",
+        "badge": "換一對職務",
+        "meta": "職業對比",
+        "title": "辨相近的石材工作",
+        "description": "要比較廠內石材、手工石雕、厚板安裝及現地鋪貼，可換職務再核。",
+        "purposeHint": "對照成品、工位及權責。",
+        "ctaLabel": "選兩個職業",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "tone": "roleB",
+        "badge": "準備面談",
+        "meta": "職業探索工作表",
+        "title": "帶著資料到面談",
+        "description": "留讀圖、工位及工時問題給面試官，再補一項真正交的文件。",
+        "purposeHint": "把各家的說法寫在同一張表。",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看完整職業檔案",
+    "profileLinks": [
+      {
+        "label": "石材切割與雕刻工（製造類）",
+        "href": "/zh-TW/career/jobs/stone-cutters-and-carvers-manufacturing"
+      },
+      {
+        "label": "瓷磚和石材鋪設工",
+        "href": "/zh-TW/career/jobs/tile-and-stone-setters"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "on-site-trim",
+      "question": "工地磁磚也裁切，跟製造廠切刻工怎麼分？",
+      "answer": "問最後交成品給誰。若按核定製作圖批量交出尺寸、形狀與外觀可驗的工件，多是製作工位；若在地坪或牆面鋪設時修整面材，最後按區交完成面和自主檢查，多是現地鋪設。公司兼營時再看排到哪一班。"
+    },
+    {
+      "id": "pay",
+      "question": "製造工和鋪設工的薪資怎麼比，做久了怎麼升？",
+      "answer": "先拿到月薪、日薪或計件方式，分開加班、津貼與實際成本。向廠端問讀製作圖、檢驗及獨立工位的定級，向工地問是否將完整交區、查驗及帶班算進職等。只搬料或抄表時，問何時能開始核工件、排版或做自主檢查。用同城同級書面年保底、總工日、實際工時、交通、工具及返工負擔折算，浮動給付另記。"
+    },
+    {
+      "id": "trade-cert",
+      "question": "泥水面材舖貼技術士可以拿去應徵石材工廠嗎？",
+      "answer": "可用來說明面材舖貼技能，雇主仍會按招募工位核圖、確認料號和尺寸檢驗等能力。證書也不能代替廠內安衛教育、實際工序所需訓練，或依個案契約指派的現場查驗人。"
+    },
+    {
+      "id": "stone-class",
+      "question": "職缺寫石材或雕刻，就代表在工廠做製造嗎？",
+      "answer": "主計總處的砌石、裁石及石雕分類明文排除石材製品切割機械操作。藝術石雕與礦場也各有不同工作。應徵時問雇主廠內機台、人工修整、點交與工地安裝各佔多少，請對方給一個最近完工例子。"
+    },
+    {
+      "id": "automation",
+      "question": "2026 年電子圖說與 AI 能幫工場或工地對資料嗎？",
+      "answer": "可先整理製作圖和工地圖的版次、比對料號或找出記錄缺頁，使用前須照公司規則處理圖面及客戶資料。檔案看起來一致也不能把未量測工件寫為合格，或替工地簽認基層和完成面。"
+    },
+    {
+      "id": "delivery",
+      "question": "廠內收貨人簽單，門廳就能辦正式查驗嗎？",
+      "answer": "收貨先核批次與件號；門廳要照採用的圖面及契約，核施工區的基層、排版、自主檢查和完工記錄。確認各自的受指派人員後，再把待補問題交該階段的負責人。"
+    },
+    {
+      "id": "exposure",
+      "question": "看到人造石職缺，要先問哪件安衛事項？",
+      "answer": "請確認實際加工材質與工作範圍，再問該工位的工作環境、暴露管理和到職安衛教育。職安署指出含結晶型游離二氧化矽的人造石加工粉塵涉及健康風險；查到職稱寫石材之後，還要依材質及工序核實。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "固定職業身分、臺灣分類與職缺例",
+      "links": [
+        {
+          "label": "O*NET 石材切割與雕刻工",
+          "href": "https://www.onetonline.org/link/summary/51-9195.03",
+          "note": "Summary 與 Tasks，用於核職業範圍。"
+        },
+        {
+          "label": "O*NET 瓷磚和石材鋪設工",
+          "href": "https://www.onetonline.org/link/summary/47-2044.00",
+          "note": "Summary 與 Tasks，核工地鋪設、裁整與嵌縫。"
+        },
+        {
+          "label": "主計總處職業標準分類 8114",
+          "href": "https://www.stat.gov.tw/StandardOccupationalClassificationContent.aspx?Level=4&PID=ODExNA%3D%3D&RID=6&n=3145&sms=11196",
+          "note": "核石材製品機械操作的相鄰職業範圍。"
+        },
+        {
+          "label": "主計總處職業標準分類 7112",
+          "href": "https://www.stat.gov.tw/StandardOccupationalClassificationContent.aspx?Level=4&PID=NzExMg%3D%3D&RID=6&n=3145&sms=11196",
+          "note": "核明文排除石材製品切割機械操作。"
+        },
+        {
+          "label": "主計總處石材製品製造業 2340",
+          "href": "https://www.stat.gov.tw/StandardIndustrialClassificationContent.aspx?Level=4&PID=MjM0MA%3D%3D&RID=8&n=3144&sms=11195",
+          "note": "核切割、成型及修飾的行業範圍。"
+        },
+        {
+          "label": "主計總處職業標準分類 7122",
+          "href": "https://www.stat.gov.tw/public/Attachment/042516451271.pdf#page=4",
+          "note": "第 4 頁查地面、牆面鋪設及磁磚舖貼分類。"
+        },
+        {
+          "label": "台灣就業通大承石材工位",
+          "href": "https://job.taiwanjobs.gov.tw/internet/jobwanted/company_desc2.aspx?EMPLOYER_ID=2522705",
+          "note": "以雇主職務文字核工廠作業，刊登資料不保證仍缺人。"
+        },
+        {
+          "label": "台灣就業通工地泥作領班例",
+          "href": "https://job.taiwanjobs.gov.tw/internet/index/JobDetail.aspx?EMPLOYER_ID=2693601&HIRE_ID=14761565&R2=11",
+          "note": "職務說明同列磁磚、石材鋪貼和其他泥作。"
+        }
+      ]
+    },
+    {
+      "id": "delivery",
+      "title": "製作圖、石材面磚與工地查驗",
+      "links": [
+        {
+          "label": "國土署 09634 石材鋪面",
+          "href": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/09634.pdf#page=5",
+          "note": "第 5 頁核定圖、形狀及尺度，用於認識製作圖欄。"
+        },
+        {
+          "label": "國土署 04400 石材",
+          "href": "https://www.nlma.gov.tw/uploads/files/d4207845745a55fdd03610a82700d658.pdf#page=2",
+          "note": "第 2 頁核送審圖、材料來源及供應商資訊。"
+        },
+        {
+          "label": "國土署 09342 石材面磚",
+          "href": "https://www.nlma.gov.tw/uploads/files/b4bc7a90faa8953b94cd16c390ec813d.pdf#page=1",
+          "note": "第 1 頁核適用面材，現地工作依各案採用規範。"
+        },
+        {
+          "label": "國土署 09342 查驗段",
+          "href": "https://www.nlma.gov.tw/uploads/files/b4bc7a90faa8953b94cd16c390ec813d.pdf#page=10",
+          "note": "第 10 頁相關查驗內容，用於分辨資料和正式驗收。"
+        },
+        {
+          "label": "桃園市鋪地磚工程抽查表",
+          "href": "https://ws.tycg.gov.tw/001/Upload/69/relfile/9946/1052/96b4f547-4cf8-46bf-b3f2-00fd9a13bc7f.pdf#page=7",
+          "note": "第 7 頁找圖說、自主檢查及查驗欄。"
+        }
+      ]
+    },
+    {
+      "id": "qualification",
+      "title": "技能檢定、訓練和粉塵資料",
+      "links": [
+        {
+          "label": "技術士技能檢定泥水職類規範",
+          "href": "https://ws.wda.gov.tw/Download.ashx?n=5oqA6KGT5aOr5oqA6IO95qqi5a6a5rOl5rC06IG36aGe6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE1L3JlbGZpbGUvMTAyMzkvMTQ5OTk4L2ZjOGY5YTk2LWNlNjMtNDM4My1hYTc2LTM3NzYwYjE0NWM4Ni5wZGY%3D#page=10",
+          "note": "第 10–14 頁面材舖貼丙級。"
+        },
+        {
+          "label": "115 年技術士技能檢定為民服務手冊",
+          "href": "https://ws.wda.gov.tw/Download.ashx?n=MTE15bm05oqA6KGT5aOr5oqA6IO95qqi5a6a54K65rCR5pyN5YuZ5omL5YaKLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTA2NTYvNDQ4MS8wMTg3NWFjNi00MjllLTQzOGUtYjQwMS04ZWM4MmRmNmZiNGQucGRm#page=28",
+          "note": "第 28 頁核手冊年度內報檢資訊。"
+        },
+        {
+          "label": "職業安全衛生法第 32 條",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=32",
+          "note": "核雇主必要安衛教育訓練及勞工接受義務。"
+        },
+        {
+          "label": "職安署人造石加工粉塵公告",
+          "href": "https://www.osha.gov.tw/48110/48417/48419/214823/post",
+          "note": "核對含結晶型游離二氧化矽粉塵的人造石工作。"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "臺灣全時受僱薪資原表",
+      "links": [
+        {
+          "label": "勞動部 114 年職類別薪資調查表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "各業全時受僱的兩個相鄰或較寬職群。"
+        },
+        {
+          "label": "勞動部職類別薪資調查表 5",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435005.ods",
+          "note": "非金屬礦物製品製造業相鄰職群。"
+        },
+        {
+          "label": "勞動部職類別薪資調查表 8",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435008.ods",
+          "note": "營建業合計較寬職群，查口徑及缺資料格。"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "四週紙面作品",
+    "title": "做一份製作完工索引或鋪面交件紀錄",
+    "summary": "用國土署工程文件與桃園市公開自主檢查欄自製紙面案例。沒有網路時，可照各週列的資料欄完成。全程只認圖、編號與核對附件。",
+    "tracks": [
+      {
+        "id": "piece-log",
+        "title": "工件製作與品質索引",
+        "badge": "製造軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "仿製作圖索引，畫五件練習用收邊料的外形和位置，只標件號、圖別和版次。驗收時任取一件可說出對應圖。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "自設兩版採購資料，列哪個料號改版、舊版如何辨識及誰可確認。請朋友從工單選出有效版，保留無法判定的資料。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "以當版、舊版和未附三類整理尺寸檢驗附件，只記索引及狀態。交換表單後，另一人能復算附件齊備率。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "製作一張批次交件清單，列工件、尺寸檢驗、外觀狀態和品管待核。驗收時可從箱號反查一件工件與一項待核。"
+          }
+        ]
+      },
+      {
+        "id": "zone-log",
+        "title": "區段、面材與現地查驗",
+        "badge": "鋪設軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "用公開的自主檢查欄，畫門廳地坪三區，標編號、圖版及面材批次。請另一人沿區號找到對應材料。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "為三區分列基層、放樣排版及嵌縫的紙面見證。每一欄明寫來源檔與時點，沒有資料的欄留成待補。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "模擬圖面改版，用一頁索引連起新舊版照片與區段標籤。讓看表的人抓到同一批材料但區號已變的案例。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "合成一份完成面交件索引，分已填的自主檢查與等待工程人員核閱，寫上交件與接件角色。驗收為每區均可沿清單找回原證。"
+          }
+        ]
+      }
+    ]
+  }
+}

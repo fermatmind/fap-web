@@ -1,0 +1,578 @@
+{
+  "pairId": "painters-construction-and-maintenance-vs-roofers",
+  "locale": "zh-TW",
+  "title": "建築與維護油漆工 vs 屋面工：你要交外牆塗膜，還是屋面防水和排水界面？",
+  "shortTitle": "建築塗裝工 vs 屋面工",
+  "description": "比較臺灣建築外牆塗裝與屋面工的屋頂防水分支。用色樣板、女兒牆、落水頭及屋面試水紀錄分辨完成面、安衛權責與聘用條件。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "頂樓修繕時，女兒牆的外觀可能歸油漆班，靠屋頂的防水交接則由屋面工負責。油漆工交指定立面的塗膜、色樣與遮護紀錄。屋面工交屋頂分區、材料、女兒牆與落水頭的界面文件，以及可供複查的試水紀錄。前者每天關注牆面外觀和哪些區域需補色，後者會受工作位置、天候與防水交件條件牽動。本文屋面工取臺灣屋頂防水修繕分工，其他瓦面或金屬屋面須另看工程。",
+    "roleA": {
+      "badgeTitle": "建築與維護油漆工",
+      "riasecLabel": "何倫 RCA",
+      "aliases": "建築油漆工、外牆塗裝師傅",
+      "keywords": "塗膜、色樣板、塗料批號、遮護界線"
+    },
+    "roleB": {
+      "badgeTitle": "屋面工",
+      "riasecLabel": "何倫 RCE",
+      "aliases": "屋面工、屋頂防水施工人員（取防水分支）",
+      "keywords": "屋面分區、女兒牆、落水頭、試水紀錄"
+    },
+    "interviewBoundaryTitle": "一張圖上先釐清女兒牆兩側的工作",
+    "interviewBoundaryQuestions": [
+      "塗裝範圍在哪一面，如何由塗料批號查原色樣？",
+      "屋面作業涉及女兒牆及落水頭時，哪張分區圖、材料單和查驗紀錄會交給工務？",
+      "雇主對屋頂作業指派誰督導，若屋面是易踏穿材質，誰是另行指派的屋頂作業主管？"
+    ],
+    "riasecBoundaryNote": "RCA 可反問自己是否喜歡辨識面層外觀、材料與規格。RCE 可反問是否願意把屋面結果、分區紀錄與跨班回報追到下一站。代碼不評定安全責任及現場資格。"
+  },
+  "topology": {
+    "title": "頂樓的牆面與屋面各自怎麼交",
+    "summary": "兩班都能看到女兒牆。油漆把可見立面的色樣、產品與遮護畫出來；屋面班把防水、排水口和查驗回覆留在屋面圖。",
+    "ariaLabel": "建築與維護油漆工與屋面工的工作交接圖",
+    "leftZoneTitle": "建築與維護油漆工",
+    "leftSteps": [
+      {
+        "title": "圈定要維護的立面",
+        "detail": "保留設計圖、核可色樣板、塗料批號及實作區域，讓即使補色也能看出是哪一塊女兒牆。"
+      },
+      {
+        "title": "對相鄰屋面留保護分界",
+        "detail": "確認哪些立面是塗裝、哪些收頭需要防水班回覆，在遮護範圍及照片標上區號。"
+      },
+      {
+        "title": "拿外觀記錄交班",
+        "detail": "查外牆塗膜、批號以及是否有未確認的色樣。交給領班的是已查牆區、相鄰成品和還待問工程端的事項。"
+      }
+    ],
+    "centerZoneTitle": "同一面牆有外觀與防水兩份交件",
+    "upperBridge": {
+      "title": "塗裝班交外牆視面",
+      "line1": "由牆區、樣板及批號對回已完成的塗膜。",
+      "line2": "相鄰屋面保護有異動時留圖號、位置與窗口。"
+    },
+    "lowerBridge": {
+      "title": "屋面班交防水層及試水資料",
+      "line1": "以屋面分區拼回防水膜、女兒牆及落水頭界面。",
+      "line2": "正式驗收、職安判定、移交回覆按權責留檔。"
+    },
+    "rightZoneTitle": "屋面工",
+    "rightSteps": [
+      {
+        "title": "先讀屋面分區",
+        "detail": "按契約圖說識別女兒牆、落水頭和不同防水分區。先知道各區由哪一班處理及圖面版次。"
+      },
+      {
+        "title": "把材料與檢驗證據歸區",
+        "detail": "核防水材料的產品資料或出廠證明，對上分區與檢查記錄，不從材料證明推成屋頂已通過。"
+      },
+      {
+        "title": "交完成面狀態及待核回覆",
+        "detail": "用屋面區號定位試水紀錄和正式查驗的回覆，跟上收件及追查，不代替雇主安全督導或監造作決定。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "從外牆到屋頂，哪些差異真的會改變工作",
+    "summary": "比較面層、查驗方式和現場工況。要問的是哪一塊區域由你交、風險發生時誰負責。",
+    "roleAColumn": "建築與維護油漆工",
+    "roleBColumn": "屋面工",
+    "expandButtonLabel": "展開其餘三項",
+    "collapseButtonLabel": "收合其餘三項",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "交件成果",
+        "roleA": "交指定立面的塗膜、色樣板、塗料標籤與遮護紀錄，讓下一手可從牆區找到要複查的色澤。",
+        "roleB": "交屋面防水或覆蓋的指定分區，附材料證明、落水頭與女兒牆界面的查驗或試水資料。",
+        "defaultVisible": true
+      },
+      {
+        "id": "judgment",
+        "dimension": "先查哪裡有疑義",
+        "roleA": "詢問色票、產品批號與修補區域是否同一版。相鄰屋面若已交成品，回查遮護範圍和接件人。",
+        "roleB": "先比屋面部位、材料及試水記錄。某一區少落水頭或相鄰交界查驗，先定位再交工務對照。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tool",
+        "dimension": "一線工具與文件",
+        "roleA": "牆面區段圖、色票、樣板、漆刷、滾筒及產品標籤用來辨職。完工會交外觀與相鄰成品的記錄。",
+        "roleB": "屋面分區圖、防水材樣品、落水頭／女兒牆的查核表和完工照片用來留下依據。試水資料與正式結果分開讀。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工況與代價",
+        "roleA": "外牆立面有天候、場地或先前工班的限制，也會為補色和保護相鄰面回場。先查抬手負荷、工時和動線。",
+        "roleB": "屋頂作業受天候、屋面性質與區域限制，要問是否改排、受理安全回報的窗口與回場檢查由誰安排。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "安衛與查驗權責",
+        "roleA": "外牆工位若須在屋頂作業，雇主應指派專人督導。易踏穿材料構築的屋頂另須指派屋頂作業主管。色樣認可與查驗按契約。",
+        "roleB": "屋頂作業須由雇主指派專人督導。易踏穿材料構築的屋頂作業另應指派屋頂作業主管。完工查驗與安全督導各自有責任。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "去哪類用人單位找",
+        "roleA": "可看建物塗裝分包或外牆維護承包商。查是否只接室內、要到立面維護或另兼做特殊塗裝。",
+        "roleB": "可找屋頂防水承攬、營造屋面分包及修繕班組。工作名稱相同也應問是膜面防水、瓦件還是金屬屋面，再查對應訓練。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "新人能跟到哪個階段",
+        "roleA": "可從核色樣、批號及遮護交接開始，問什麼時候能獨立交一區的塗裝外觀，帶著文件核評核條件。",
+        "roleB": "可以先學分區與材證的讀法，能跟到哪一種自檢、試水見證和工程查驗由雇主與工位適用條件決定。",
+        "defaultVisible": false
+      },
+      {
+        "id": "rework",
+        "dimension": "返工時先追什麼",
+        "roleA": "同一面牆要能找回前一次塗料和選色版本，再看異常是在塗膜或其他工種接觸範圍。",
+        "roleB": "先定位屋面相接處和原查驗照片，回查防水材、分區及試水文件。滲漏責任或保固依工程契約查。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "女兒牆有一側已交色樣，另一側還差屋面回報",
+    "summary": "立面與屋面各自到交接時點。工務拿到外牆色樣送審件與屋面分區查驗表，但得先核兩份文件對應的區域。",
+    "triggerLabel": "交接訊號：",
+    "triggerBody": "女兒牆可找到區號，鄰近屋面仍缺落水頭查核回覆。沒有當班通行或移交決定前，把兩側待件分開列。",
+    "triggerCaveat": "以下為紙面分工示例。若有立即發生危險之虞，依職安規定停止作業、退避及通報。",
+    "rows": [
+      {
+        "stage": "交立面紀錄",
+        "roleLabel": "建築與維護油漆工",
+        "tone": "roleA",
+        "verifiedFacts": "附牆區、塗料批號、色樣和遮護照片。",
+        "openGaps": "跨到屋面一側的成品保護尚待確認。",
+        "actionAndApproval": "油漆領班將相鄰面待查交工務，遇現場疑慮先報公司指定督導。"
+      },
+      {
+        "stage": "交屋面紀錄",
+        "roleLabel": "屋面工",
+        "tone": "roleB",
+        "verifiedFacts": "可定位屋面分區和目前的查驗資料。",
+        "openGaps": "落水頭的查核及一筆試水表仍待回覆。",
+        "actionAndApproval": "將缺件按區交屋面領班，必要時另向雇主指派的專人或適用的屋頂作業主管通報。"
+      },
+      {
+        "stage": "回查施工交界",
+        "roleLabel": "屋面工",
+        "tone": "roleB",
+        "verifiedFacts": "工區圖上的女兒牆立面和屋面防水已可分辨。",
+        "openGaps": "能否進場或正式移交未有結果。",
+        "actionAndApproval": "屋頂安全疑慮交雇主指派的專人或適用的屋頂作業主管，驗收及正式交接另由契約窗口處理。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "接班要有憑據的欄位",
+    "recoveryAcceptanceCriteria": "工務能找回每個分區的圖版、批號、落水頭、查驗收件與外牆遮護。跨面保護、安全督導和正式驗收各有回覆人與時間。",
+    "defenseLayerNote": "屋頂安全由雇主與其指派的適用人員督導。屋面及塗裝領班各交工區自檢，正式認可和工程驗收要看契約具名角色。"
+  },
+  "payAndCerts": {
+    "title": "屋面天候、外牆回場與兩個薪資背景",
+    "summary": "受僱薪資表提供行業及工種背景。工作期拉長時，要看自己要等多久、要跑幾趟及是否可領保障。",
+    "salaryHeading": "臺灣受僱薪資背景與書面報價",
+    "salaryBody": "勞動部表 3 全產業油漆、噴漆廣組含汽車鍍膜及裱糊，為 23,798 人、37,268 元、49.8 萬元；屋頂工作、地面牆面鋪設、泥作廣組為 29,652 人、38,983 元、50.3 萬元。表 8 營建工程業兩組為 12,125 人、37,401 元、47.3 萬元及 29,632 人、38,967 元、50.3 萬元。數值依序為 114 年 7 月底全時受僱者、114 年 7 月經常性平均薪資新臺幣元及 113 年全年平均薪資所得新臺幣萬元。屋面廣組含其他工種，油漆廣組也不限建物立面，缺兩職精確比較數列。\n\n建築塗裝先問月薪、日薪或按件，補色、搭配防水班以及立面開放時段改期如何計薪。屋面工作先查保證工作日、天候停班、跨區回場查驗及指定安全責任有無給付。工程的材料、交通、承攬保固和協力成本先從案價拆出。\n\n在同城、同層級、同聘期、同總工時比較聘書。先扣由自己負擔的交通、住宿、工具支出，從保證給付算每總工時淨額；總工時以一致口徑計入待工、延時、返修及須在場的等驗。有條件才發的津貼和獎金另列，不當固定金額。",
+    "certs": [
+      {
+        "name": "建築塗裝技術士",
+        "officialScope": "建築塗裝 14800 技能檢定規範列丙級工具、塗料和基材辨識，乙級另列獨立作業及策劃指導。",
+        "workplaceBoundary": "一般建物外觀塗刷與特殊防火、防蝕等專章的雇主要求按實際工項查，屋面防水亦有另一專業來源。",
+        "verificationTips": "請公司用聘書說清楚是一般維護、外牆塗裝或專章工項，再確認證照或訓練依據。",
+        "officialLinks": [
+          {
+            "label": "勞動部建築塗裝技能規範",
+            "href": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvMTAyMzkvOTkwNzIvMjAxOTA1MzAxNDQ3MzAwLnBkZg%3d%3d&n=MTQ4MDDlu7rnr4nloZfoo50tMTA4LnBkZg%3d%3d#page=3"
+          }
+        ]
+      },
+      {
+        "name": "營建防水技術士",
+        "officialScope": "17400 技檢證明可用來對照防水材料辨識、相關施作職能及乙級修繕與管理範圍。",
+        "workplaceBoundary": "屋面有屋瓦、膜防水或金屬等不同工作。檢定未證所有屋面工都必須用相同證書。",
+        "verificationTips": "先按契約材料和職缺工項，再核證書與人員使用條款。",
+        "officialLinks": [
+          {
+            "label": "勞動部營建防水乙級規範",
+            "href": "https://ws.wda.gov.tw/Download.ashx?n=MTc0MDDnh5%2Flu7rpmLLmsLQucGRm&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvMTAyMzkvOTkxMDQvMjAxOTA1MzAxNTAwMTYwLnBkZg%3D%3D#page=14"
+          }
+        ]
+      },
+      {
+        "name": "屋頂安全督導與指定作業主管",
+        "officialScope": "營造安全衛生設施標準第 18 條規定，雇主使勞工於屋頂作業應指派專人督導。易踏穿材料構築的屋頂作業時，雇主另應指派屋頂作業主管。",
+        "workplaceBoundary": "工班人員按工作和安全指派分工，通報及處理另由適用的督導與作業主管承接。安全指派與正式工程查驗分開。",
+        "verificationTips": "查當班有何指定文件、通報者及負責角色。牽涉安全疑慮時按職安法和工地通報程序。",
+        "officialLinks": [
+          {
+            "label": "營造安全衛生設施標準第18條",
+            "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=18&pcode=N0060014"
+          },
+          {
+            "label": "職業安全衛生法第18條",
+            "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=18"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談用書面條件逐項核對",
+    "interviewChecklistQuestions": [
+      {
+        "label": "保證工日",
+        "question": "天候不利、屋面未交或外牆立面改期時，如何補排或給付？"
+      },
+      {
+        "label": "回場",
+        "question": "試水複查和塗膜補色的返場怎麼計時、誰負擔交通？"
+      },
+      {
+        "label": "升任",
+        "question": "從一區能獨立交件，到有權記錄或協調跨工區，需要哪些書面評核？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "挑能站得久的工作，也挑你想交的紀錄",
+    "summary": "牆面外觀和屋面防水各有準備、檢核和回場。先把希望跟到的交件與可接受的條件分開勾。",
+    "skillsHeading": "想練熟再獨立交出去的事",
+    "skillsOptions": [
+      {
+        "id": "sample-a",
+        "track": "roleA",
+        "label": "核對立面色樣與塗料紀錄",
+        "summary": "願意沿女兒牆外側分區找色樣、產品批號及補色點，避免舊色樣傳進下一班。",
+        "interviewQuestions": [
+          "同一面牆換了色樣時，班組找哪張核可通知？"
+        ]
+      },
+      {
+        "id": "mask-a",
+        "track": "roleA",
+        "label": "負責相鄰防水的遮護界線",
+        "summary": "能從平立面圖讀哪些是牆面、哪些已交屋面班，留一張可核對的保護紀錄。",
+        "interviewQuestions": [
+          "外牆塗裝完交回之前，相鄰面何人接手確認？"
+        ]
+      },
+      {
+        "id": "retake-a",
+        "track": "roleA",
+        "label": "交外觀檢視或補色記錄",
+        "summary": "用區號、照片和當天材料查驗證據，交給要逐區複看的主管。",
+        "interviewQuestions": [
+          "補色前後會留什麼資料可核，交回去由誰簽？"
+        ]
+      },
+      {
+        "id": "plan-b",
+        "track": "roleB",
+        "label": "以屋面分區查到構件",
+        "summary": "拿屋面圖能認出女兒牆、落水頭、交界及相鄰立面。圖面異動可留在同一區號。",
+        "interviewQuestions": [
+          "可看一份屋面防水的分區和落水頭檢查欄嗎？"
+        ]
+      },
+      {
+        "id": "material-b",
+        "track": "roleB",
+        "label": "辨識材證與進場批次",
+        "summary": "能以產品資料、材料證明和分區照片追到用在哪裡，少資料時懂得保留在自檢。",
+        "interviewQuestions": [
+          "材料進場後是由工班、品管還是監造先接相關資料？"
+        ]
+      },
+      {
+        "id": "test-b",
+        "track": "roleB",
+        "label": "查驗回覆獨立記錄",
+        "summary": "把試水紀錄、落水頭查核和最後正式結果分成不同欄，避免報驗已送就當成已核可。",
+        "interviewQuestions": [
+          "試水紀錄從哪裡查正式收件及回覆？"
+        ]
+      }
+    ],
+    "conditionsHeading": "要先核對的工地條件",
+    "conditionsOptions": [
+      {
+        "id": "arms-a",
+        "track": "roleA",
+        "label": "可接受立面與外牆工況",
+        "summary": "外牆往上看、抬臂和維護相鄰面有身體負擔，先核內外牆比例、工位以及工作輪換。",
+        "interviewQuestions": [
+          "入職後會到哪些立面，雇主誰指派並說明安全條件？"
+        ]
+      },
+      {
+        "id": "shade-a",
+        "track": "roleA",
+        "label": "天候影響的改排",
+        "summary": "外牆開放時間受工地及天候影響，試色、改約或補色回場也會占用班尾。先查保障工日。",
+        "interviewQuestions": [
+          "停作或等油漆樣板核可當日，會轉往別區或只能回場？"
+        ]
+      },
+      {
+        "id": "front-a",
+        "track": "roleA",
+        "label": "能否處理相鄰工班同時進場",
+        "summary": "女兒牆靠屋面一側涉及防水保護。先核誰排空間、誰處理兩班競合及誰通知移交。",
+        "interviewQuestions": [
+          "相鄰屋面正在待核時，油漆班按什麼圖區和回覆來排班？"
+        ]
+      },
+      {
+        "id": "weather-b",
+        "track": "roleB",
+        "label": "天候與臨時停工",
+        "summary": "屋面有受天候影響的停、改班。若工作天數變動會影響負擔，先看有無最低工日或可調工區。",
+        "interviewQuestions": [
+          "遇天候限制重新排班，通知及點工保障在聘書怎麼寫？"
+        ]
+      },
+      {
+        "id": "supervisor-b",
+        "track": "roleB",
+        "label": "公司指派誰負責安全",
+        "summary": "屋頂作業應有雇主指派專人督導，易踏穿材料另有適用作業主管。先問職缺與這兩項指派有何關係。",
+        "interviewQuestions": [
+          "這案屋頂督導人和適用作業主管的聯絡方式如何查？"
+        ]
+      },
+      {
+        "id": "recall-b",
+        "track": "roleB",
+        "label": "返查看哪些區段",
+        "summary": "待工務收試水、相鄰立面或查漏回報，可能要再次回同工地。先核查驗與保固通報安排。",
+        "interviewQuestions": [
+          "回案場配合重驗時誰派工，返場交通費與工時怎麼認列？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "可用一份工程原始文件說明女兒牆交接由兩班各按哪一張表？",
+      "哪種情況會回達原領班：樣板不同、屋面未交還是有即時危險？"
+    ],
+    "crossTrackNote": "外牆塗裝的區段、批號和保護習慣可帶到屋面工作，還須補防水和排水界面、試水紀錄及屋頂安全權責。屋面轉油漆要另練色樣比對和塗膜外觀。",
+    "offlinePrintHint": "用同一張紙記面談的工程工項、交件與薪資條件，附上對方指出的照片或文件名稱。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：替工務區分牆面和屋面待查",
+    "summary": "任選一軌，用五分鐘讀紙面情境模擬卡。只寫文件、回查和具名權責，無須登屋面或動用設備。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照職責的公開原件：",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "離線紙面題卡：",
+    "factSummary": "7 月 24 日，修繕工務室 R8。立面卡 C21 v3，08:45，列四處。W1、W2、W4 有現行色樣 P6 與塗料批號。W3 只有舊色樣 P5。塗裝領班為審閱責任人，卡未載審閱結果。承勳已派回查。工程司決定能否移交，未見核可紀錄。\n\n同日修繕工務室 R8。屋面卡 H36 v4，09:25，列六區。D1、D3、D5 有現行屋面圖 F8 與試水紀錄。D2 缺落水頭查核，D4 缺防水材出廠證明，D6 只見舊圖 F7。屋面領班已審，怡臻已派補查。正式移交由工程司核決，結果未提供。",
+    "publicLinks": [
+      {
+        "label": "桃園水泥漆送審及樣品",
+        "href": "https://ws.tycg.gov.tw/001/Upload/69/relfile/9946/1052/55424b79-0369-436c-be4c-9c18f73482b1.pdf#page=2"
+      },
+      {
+        "label": "桃園屋頂防水查驗表",
+        "href": "https://ws.tycg.gov.tw/001/Upload/69/relfile/9946/1052/e8c68b0d-6f26-4e17-b49b-9bfcc688e4a8.pdf#page=7"
+      }
+    ],
+    "taskA": {
+      "title": "A 軌：交立面核色及待追紀錄",
+      "instruction": "列資料相符及待查的區域和數量，指明現行版、審閱、指派及移交核決的狀態。"
+    },
+    "taskB": {
+      "title": "B 軌：交屋面分區及查驗文件",
+      "instruction": "列有據區與各缺項，寫舊圖依何版回查，保留領班審閱、回查人及工程司的正式判定。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "任選一軌，交齊兩個共用項和該軌兩項。將原件與待追資料分列。",
+    "rubricItems": [
+      "共用：標日期、地點、時間、卡號及版次，清楚寫出數量、分母和單位。",
+      "共用：分列審閱、回查及核決狀態，寫明資料要回填的位置。",
+      "A軌：按現行色樣與批號查各牆區，標舊資料回查方向。",
+      "A軌：區分領班的審閱責任與是否已審，並留正式核可狀態。",
+      "B軌：逐區核圖和試水資料，標待查件與現行圖。",
+      "B軌：區分已派回查人、領班審閱及工程司移交核決。"
+    ],
+    "sampleAnswerALabel": "A 軌參考寫法：",
+    "sampleAnswerA": "7 月 24 日修繕工務室 R8，08:45，C21 v3。W1、W2、W4 有現行色樣 P6 和塗料批號，占 3/4 處。另 1/4 處待查，請已受派的承勳依現行 P6 回查僅附舊 P5 的 W3，補齊比對依據。塗裝領班負責審閱，進度未知。能否移交由工程司核決，未見核可紀錄。可另擬一張紙面回填表，依牆區列色樣版次、批號和待查事項。",
+    "sampleAnswerBLabel": "B 軌參考寫法：",
+    "sampleAnswerB": "7 月 24 日修繕工務室 R8，09:25，H36 v4。D1、D3、D5 有現行屋面圖 F8 和試水紀錄，占 3/6 區。另 3/6 區請已受派的怡臻補查，追 D2 落水頭查核、D4 防水材出廠證明，並依現行 F8 回查只有舊 F7 的 D6。屋面領班已審。能否移交由工程司核決，結果未知。可另擬一張紙面回填表，分列圖版、各區查驗資料和缺件。"
+  },
+  "tools": {
+    "title": "用一個工具準備你接下來要查的職缺",
+    "summary": "還沒決定就比工作內容。已在面談則直接核工況、角色與報價。",
+    "cards": [
+      {
+        "id": "riasec",
+        "tone": "neutral",
+        "badge": "釐清興趣",
+        "meta": "何倫職業興趣測驗 60 題",
+        "title": "選想看的完成面",
+        "description": "外牆塗膜或屋面防水各挑一個在意細節，用興趣結果問現場一班怎麼交。",
+        "purposeHint": "記下由誰回看一次補色或試水證明。",
+        "ctaLabel": "查看興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "workstyle",
+        "tone": "accent",
+        "badge": "核對生活條件",
+        "meta": "職涯規劃與工作風格測驗 94 題",
+        "title": "核立面與屋面的工況",
+        "description": "把天候、回場及能接受的工地時間放一起，寫明哪件事希望進聘書。",
+        "purposeHint": "拿具體工況問雇主怎麼派和怎麼算。",
+        "ctaLabel": "檢視工作方式",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "tone": "roleA",
+        "badge": "再比相鄰職缺",
+        "meta": "職業對比",
+        "title": "比較相鄰的工地職務",
+        "description": "若想追防水、工務、品管或成品修繕，可換另一組對照收件和安全權責。",
+        "purposeHint": "把想承接的驗看文件找出來。",
+        "ctaLabel": "瀏覽其他職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "tone": "roleB",
+        "badge": "準備訪談",
+        "meta": "職涯興趣工作表",
+        "title": "把待遇及工作界面記下來",
+        "description": "邀雇主指給你牆區及屋面分工，記試水、補色與工日保障的說法。",
+        "purposeHint": "留下文件名稱、回覆人及日期。",
+        "ctaLabel": "開啟工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀兩份職業檔案",
+    "profileLinks": [
+      {
+        "label": "建築與維護油漆工",
+        "href": "/zh-TW/career/jobs/painters-construction-and-maintenance"
+      },
+      {
+        "label": "屋面工",
+        "href": "/zh-TW/career/jobs/roofers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "boundary",
+      "question": "防水材料與外牆塗料看起來都能覆蓋表面，怎麼分工？",
+      "answer": "先看契約工作落在立面塗膜還是屋面防水層。油漆主要交外觀、色樣及保護，本文取的屋面防水還要處理女兒牆、落水頭與查驗資料。若同一片女兒牆跨兩個工項，用圖區、工單和接手人分開核。"
+    },
+    {
+      "id": "pay",
+      "question": "薪資組成、定級和公平報價怎麼問，也能避開長期只搬料？",
+      "answer": "建築塗裝先拆固定薪、日薪或件計、補色回場和改期。屋面工再核保證工日、天候停班、外勤與試水複查給付。想升任可拿獨立交付的色樣與批號記錄或屋面分區查驗文件，問哪位主管用哪種交件定級、何時調薪。若職缺只安排搬桶搬料，問新人何時能跟到自檢、材料追溯或交件。以同城、同層級、同聘期及同總工時比較保證給付，扣除自付費後折成每總工時淨額。"
+    },
+    {
+      "id": "safety",
+      "question": "屋面工和屋頂作業主管有什麼差別？",
+      "answer": "屋面工執行受派工項。雇主使勞工於屋頂作業時應指派專人督導，在易踏穿材料構築的屋頂作業時另須指派屋頂作業主管。依指派及工作紀錄核對誰負督導責任。條次見下方《營造安全衛生設施標準》來源。"
+    },
+    {
+      "id": "qualification",
+      "question": "營建防水技術士能證明所有屋頂作業的資格嗎？",
+      "answer": "它是辨認防水材料與相關工作能力的技能檢定。屋面工作還可能是瓦面或金屬屋面，契約與雇主安排另有其材料和職責。問清實際工項、相關證明及安全指派，不只看職缺名稱。"
+    },
+    {
+      "id": "decision",
+      "question": "試水紀錄已齊，屋面就可交給塗裝工班嗎？",
+      "answer": "先核收到的是自主檢查、試水紀錄，還是工程端的正式查驗或移交回覆。鄰接牆面的保護界線、安衛開放和正式移交各由相應人員記錄，須按照實際契約及現場分工確認。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 或數位工具能協助標記這些工區嗎？",
+      "answer": "可用區號和照片規則整理外牆色樣、塗料批號與屋面查驗表。依雇主權限用工具提示少了材證、落水頭檢查或影像附件。現場安全狀態、塗膜外觀、防水查驗及是否移交仍交有權責的人按原件判讀。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "臺灣屋面與油漆工作分類",
+      "links": [
+        {
+          "label": "主計總處7131油漆噴漆類",
+          "href": "https://www.stat.gov.tw/StandardOccupationalClassificationContent.aspx?Level=4&PID=NzEzMQ%3D%3D&RID=6&n=3145&sms=11196"
+        },
+        {
+          "label": "主計總處7121屋頂工作類",
+          "href": "https://www.stat.gov.tw/StandardOccupationalClassificationContent.aspx?Level=4&PID=NzEyMQ%3D%3D&RID=6&n=3145&sms=11196"
+        },
+        {
+          "label": "臺灣就業通防水職涯地圖",
+          "href": "https://course.taiwanjobs.gov.tw/learningMap/jobCategoryDetail?id=577c3867-8591-436e-b508-586a4ff9c4be"
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "建築塗裝與屋面防水文件",
+      "links": [
+        {
+          "label": "桃園09912水泥漆規範",
+          "href": "https://ws.tycg.gov.tw/001/Upload/69/relfile/9946/1052/55424b79-0369-436c-be4c-9c18f73482b1.pdf#page=2"
+        },
+        {
+          "label": "桃園07505屋頂防水層",
+          "href": "https://ws.tycg.gov.tw/001/Upload/69/relfile/9946/1052/7885a197-ee12-458c-b257-0afa4940b47c.pdf#page=2"
+        },
+        {
+          "label": "桃園075050屋頂防水查驗表",
+          "href": "https://ws.tycg.gov.tw/001/Upload/69/relfile/9946/1052/e8c68b0d-6f26-4e17-b49b-9bfcc688e4a8.pdf#page=7"
+        },
+        {
+          "label": "國土署施工規範章目",
+          "href": "https://www.nlma.gov.tw/ch/titlelist/bizupdates/4740"
+        }
+      ]
+    },
+    {
+      "id": "safety-pay",
+      "title": "技能、屋頂安全與臺灣薪資",
+      "links": [
+        {
+          "label": "勞動部建築塗裝14800",
+          "href": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvMTAyMzkvOTkwNzIvMjAxOTA1MzAxNDQ3MzAwLnBkZg%3d%3d&n=MTQ4MDDlu7rnr4nloZfoo50tMTA4LnBkZg%3d%3d#page=3"
+        },
+        {
+          "label": "勞動部營建防水17400",
+          "href": "https://ws.wda.gov.tw/Download.ashx?n=MTc0MDDnh5%2Flu7rpmLLmsLQucGRm&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvMTAyMzkvOTkxMDQvMjAxOTA1MzAxNTAwMTYwLnBkZg%3D%3D#page=14"
+        },
+        {
+          "label": "營造安全衛生設施標準第18條",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=18&pcode=N0060014"
+        },
+        {
+          "label": "職業安全衛生法第18條",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060001&flno=18"
+        },
+        {
+          "label": "勞動部114年職類別薪資調查",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/post"
+        },
+        {
+          "label": "勞動部表3及表8原表",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435menu.htm"
+        }
+      ]
+    }
+  ]
+}

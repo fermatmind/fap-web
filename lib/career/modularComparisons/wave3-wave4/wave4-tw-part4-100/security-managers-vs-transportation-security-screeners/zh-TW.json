@@ -1,0 +1,595 @@
+{
+  "pairId": "security-managers-vs-transportation-security-screeners",
+  "locale": "zh-TW",
+  "title": "安全經理 vs 運輸安檢員：誰負責改善，誰要交當班紀錄？",
+  "shortTitle": "安全經理 vs 運輸安檢員",
+  "description": "比較臺灣企業安全管理與民航安檢。看跨點治理、委外履約、航空警察局的分工、安檢交班、輪值和雇用條件。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "安全經理看整個組織的風險、預算和委外承諾，交改善計畫及驗收狀態。運輸安檢員則要在一個班內完成分派的工作，按職權留紀錄及交接例外。臺灣有兩個可核對的用人例：酷澎的安全管理主管管企業跨點治理，航空警察局的約僱檢查員要配合現場班務。若想跟營運、採購及委辦單位一起把一件改善追到結案，先看經理職。若想在具體班表和規定下執行一班的工作，先看安檢，再確認實際雇主及職責。",
+    "roleA": {
+      "badgeTitle": "安全經理",
+      "riasecLabel": "何倫 ECI",
+      "aliases": "Security Managers、企業安全管理、保全營運督導（不同僱用場域）。",
+      "keywords": "風險登錄表、改善覆核、委外服務水準"
+    },
+    "roleB": {
+      "badgeTitle": "運輸安檢員",
+      "riasecLabel": "何倫 CRE",
+      "aliases": "Transportation Security Screeners。臺灣例有航警局約僱檢查員及航空公司作業的受僱支援。",
+      "keywords": "航空警察局、背景查核、班務交接紀錄"
+    },
+    "interviewBoundaryTitle": "先確定職缺所管的範圍",
+    "interviewBoundaryQuestions": [
+      "這個管理職要追哪些據點或委外服務，哪一層能核經費及改善結果？",
+      "在航空站上班時，僱用者、分派單位和受理交接的主管各是誰？"
+    ],
+    "riasecBoundaryNote": "何倫碼幫你辨認對跨單位管理、按規定作業或文件核對的興趣。不能替代任用、背景查核及保安業務的訓練。"
+  },
+  "topology": {
+    "title": "管理改善和當班交接的範圍不同",
+    "summary": "都要證明做過什麼，但表單指向不一樣。管理要把各處的改善串起來；當班要讓下一班接到一份準確記錄。",
+    "ariaLabel": "安全管理的改善覆核與運輸安檢班務交接對照",
+    "leftZoneTitle": "安全經理｜跨點管理",
+    "leftSteps": [
+      {
+        "title": "收不同據點的摘要",
+        "detail": "確認期間、責任人與應覆核件。未完成的事先記原因和下次查核時間。"
+      },
+      {
+        "title": "對照委外與公司標準",
+        "detail": "核對委外服務水準和目前驗收狀態。涉及加支出、改契約或換責任時走相應核可。"
+      },
+      {
+        "title": "交改善記錄",
+        "detail": "風險登錄表更新後仍要能查回何人覆核、哪一版有核定及後續期限。"
+      }
+    ],
+    "centerZoneTitle": "能用來回報的紀錄",
+    "upperBridge": {
+      "title": "範圍和版本",
+      "line1": "資料按實際授權整理成摘要，交班註明時點、來源和尚缺的文件。",
+      "line2": "一班交出紀錄之後，改善責任仍需追核。"
+    },
+    "lowerBridge": {
+      "title": "尚未核准的事",
+      "line1": "班務疑義只能依職權交班並轉負責者。",
+      "line2": "公司管理職的提案、契約或預算核可不能改變法定分工。"
+    },
+    "rightZoneTitle": "運輸安檢員｜班內作業",
+    "rightSteps": [
+      {
+        "title": "確認當班分派",
+        "detail": "核對自己受哪個單位指派、哪種文件屬當班職責，有例外時依授權通報。"
+      },
+      {
+        "title": "保留接班所需內容",
+        "detail": "按機關或雇主要求記到可確認的工作狀態。紙面用截點、結果和承接人代替敏感內容。"
+      },
+      {
+        "title": "把未結的事交清楚",
+        "detail": "將未核文件交指定主管，不以沒有新通知推定已完成，也不自行放行或更改規定。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "企業安全管理與機場安檢的八項工作差異",
+    "summary": "從交件、批准與班表比較。企業經理及安檢人員要看的制度不同，面試時先問職責和受雇層級。",
+    "roleAColumn": "A｜安全經理",
+    "roleBColumn": "B｜運輸安檢員",
+    "expandButtonLabel": "展開三行",
+    "collapseButtonLabel": "收起三行",
+    "hybridRoleNote": {
+      "prefix": "就算都叫安全，有的職缺是企業風險及合約管理，有的是維持班務。",
+      "linkLabel": "查看運輸安檢員職業檔案",
+      "href": "/zh-TW/career/jobs/transportation-security-screeners",
+      "suffix": "。民航局適航檢查職務又屬另外的監理工作。"
+    },
+    "rows": [
+      {
+        "id": "result",
+        "dimension": "交付物",
+        "roleA": "提供跨點風險登錄、預算建議、合約履約和改善跟進。要能說清楚本期有哪些項次、結果是否回到政策與契約。",
+        "roleB": "負責當班分派的查驗工作，並交班務紀錄、待轉交事件、已核與仍待核的文書。對臺灣航空站工作，查實際機關或受雇單位的責任。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具與文件",
+        "roleA": "用風險登錄表、服務契約與驗收資料，另看責任人、日期和後續預算。跨單位共用摘要先查哪些欄可用。",
+        "roleB": "用班務交接表、應交文件及值班記錄。要能找到時間、完成狀態及承接窗口，才能讓接班者接續。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "權責分工",
+        "roleA": "依委任做到政策追蹤、預算建議或委外驗收。就算要督導外包，也需遵守契約、資料使用及公司核決權限。",
+        "roleB": "航空警察局依法負責航空安檢，受僱承攬支援的角色從公告與業務授權核對。正式處置和例外依有權者決定，不能由工作職名字樣推出。",
+        "defaultVisible": true
+      },
+      {
+        "id": "sectors",
+        "dimension": "雇用場域與週期",
+        "roleA": "企業直聘可涵蓋辦公、倉儲等據點，保全業幹部則在法定及契約範圍督導案場。關切每期改善、服務水準與預算。",
+        "roleB": "航警局、受僱民間航務支援有不同任用方式。海港由權責海巡機關負責相應檢查；鐵路警察負責沿線、站車秩序及旅客貨運安全維護，沒有一套航空例可通用。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "要等不同部門提供證據、協調預算和期限。同一件改善到驗收可以跨多班或多期，若不願反覆釐清委辦方與公司分工，管理負擔會比一份報表更久。",
+        "roleB": "航警局約僱公告要求日、夜輪服。要接受依班務分工、固定時段專注和公共服務壓力。若無法配合輪班及按同一規範交接，先核實作工時與工作環境。",
+        "defaultVisible": true
+      },
+      {
+        "id": "coord",
+        "dimension": "要跟誰協作",
+        "roleA": "營運、法務、採購、主管及外包窗口各自有簽核範圍。遇合約未說到的要求，確認誰能出具書面核定。",
+        "roleB": "與同組班務、接班人和主管配合。對承攬支援者也要分清使用哪家機構的作業規範及誰受理回報。",
+        "defaultVisible": false
+      },
+      {
+        "id": "quality",
+        "dimension": "覆核成功的證據",
+        "roleA": "改善已完成和已驗收採不同狀態。可以查到對應的附件、批准人及覆核時點，才可更新管理摘要。",
+        "roleB": "交接要能核時間、當班分派、已交文件與待接事項。資料缺欄不可視為完成，暫未送件的記錄也不等於某個事件已結束。",
+        "defaultVisible": false
+      },
+      {
+        "id": "route",
+        "dimension": "學歷與任用核對",
+        "roleA": "酷澎資深職列大學學歷、相關資深資歷及跨國企業管理經歷。保全業另有依法任職、報備或受僱查核，按實際身分判讀。",
+        "roleB": "航警局約僱招聘看當梯學經歷及適用限制。民間航務支援的學歷或語言證明可不同。管理辦法所列的背景查核、訓練與考驗也要分開核。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "改善已回報，班單還有待覆核",
+    "summary": "同一場會議會收到治理改善清冊和當班交件記錄。它們答的是不同問題，各自記已核與待辦。",
+    "triggerLabel": "班後有兩張還沒結清的表：",
+    "triggerBody": "管理端收到廠商已回報的改善件，但仍缺覆核紀錄；班務端有交接記錄已收、部分仍缺主管確認。這次已核事項只包含可交的匿名文件，不涉及改任何現場作業。",
+    "triggerCaveat": "回報寫已收到、已查核或待收即可。敏感保安資料不放到一般會議附件，也不能從文書狀態推斷已准改實際工作。",
+    "rows": [
+      {
+        "stage": "管理端查改善證據",
+        "roleLabel": "安全經理",
+        "tone": "roleA",
+        "verifiedFacts": "按本期到期件查看改善責任人、承攬方送件、驗收紀錄和下一次覆核安排。",
+        "openGaps": "有回覆不等於已驗收，無法用同一支出、權限或期限決定其他案。",
+        "actionAndApproval": "安全經理按已核範圍交匿名進度摘要，待驗收件交原權責主管。若涉及重新採購或契約異動，照相關核可後由指定承辦辦理。"
+      },
+      {
+        "stage": "一線端交班務文書",
+        "roleLabel": "運輸安檢員",
+        "tone": "roleB",
+        "verifiedFacts": "可辨當班記錄已核、待核及尚未交回，確認版次及已有的移交安排。",
+        "openGaps": "班務缺件不能當成現場未做或已做，也不意味可自行改工作指派。",
+        "actionAndApproval": "受指派的當班人員依值班主管已有授權提交已核工作紀錄及匿名待補清單。後續若須異動，送該工作權責主管核後再由指定人辦。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "交接時留下可續辦的下一步",
+    "recoveryAcceptanceCriteria": "兩份文件都標示單號、版本、截點及不同分母。已有批准和待核清楚分列，缺文件時留承接窗口、下一次核對時間和責任人。",
+    "defenseLayerNote": "《民用航空保安管理辦法》另有航空保安資料保密規定。跨單位摘要按身分、目的及必要範圍使用；委外有原契約，內部會議不自動增加查閱權。"
+  },
+  "payAndCerts": {
+    "title": "班表、證書和薪資怎麼核",
+    "summary": "管理職、政府約僱及受雇航務支援按照不同條件計薪或進用。先確認手上職缺是哪一種。",
+    "salaryHeading": "是否有兩套可比的臺灣薪資？",
+    "salaryBody": "勞動部表 3 的中階主管、監督人員與建築物管理員、保全及警衛均為寬職群。表 10 的航空運輸管理及表 16 的保全與偵探業主管也屬寬類；表 10 的航空運輸業保全警衛欄未公布數值。航警局約僱屬不同雇用口徑。全時受僱調查的 114 年 7 月經常性薪資以新臺幣元計，113 年全年薪資所得以萬元計，沒有同城同級兩職的精確薪差。\n\n洪英特勤保全總公司幹部樣本列月薪 32,000 至 50,000 元，依經歷、學歷或證明核算，並列案場開發獎勵。酷澎企業管理職未列待遇。航警局 115 年 3 月公告的約僱檢查員為 280 薪點，折月報酬 40,348 元，日夜輪服，約僱至該年底。皇家國際保全的航務支援案例是由保全公司不定期僱用的部分工時員工，公告每日四小時、時薪 315 至 350 元。委外承攬是機構與公司之間的關係。約僱薪點、受僱航務支援的部分工時時薪和企業主管待遇各有計薪基礎。\n\n同城同級拿到書面條件時，先對照固定月薪或基本時薪、保障工時、聘用月數、班別與值班給付。交通、外派、住宿扣款及有條件獎勵逐項另列。把可保證收入換到同一期間或同一工時再看，沒有書面承諾的排班或獎金不要計入。",
+    "certs": [
+      {
+        "name": "企業及保全業經理人｜任用條件各異",
+        "officialScope": "企業安全有雇主偏好的管理履歷與專業認證。若是保全業法定經理人，依保全業法第十一條查公司法所列限制和任職、異動備查。",
+        "workplaceBoundary": "保全業受任辦理須書面契約，僱用執行保全業務人員另有審查、不得任用條件及法定訓練。公司治理工作沒有航空安檢權限。",
+        "verificationTips": "問職缺實際僱用者、是否依保全業法備查以及委外範圍。PSP 等是海外專業認證，採用看單位。",
+        "officialLinks": [
+          {
+            "label": "法規資料庫｜保全業法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080081",
+            "note": "第三、五、十至十二及十五條，分公司、個人及契約。"
+          },
+          {
+            "label": "ASIS｜PSP 專業認證",
+            "href": "https://www.asisonline.org/certification/physical-security-professional/",
+            "note": "海外專業認證，採認依用人單位。"
+          },
+          {
+            "label": "酷澎｜臺北企業安全資深經理案例",
+            "href": "https://www.coupang.jobs/tw/jobs/8461404/sr-manager-global-security/?gh_jid=8461404",
+            "note": "企業治理、風險登錄、資本與經常費預算及服務水準。"
+          }
+        ]
+      },
+      {
+        "name": "航警局約僱檢查員｜看當梯公告",
+        "officialScope": "有招聘例列大專以上或高級中等學校畢業、兩年以上相當工作經驗，以及日夜輪服；英語溝通佳為該例偏好。",
+        "workplaceBoundary": "以公告所列的約僱期限、工作分派和不得任用情形為準。與正式警職、民航局的適航監理人員進用制度分開。",
+        "verificationTips": "讀甄選簡章的學經歷、契約與定期待遇，不用其他安檢職稱推資格或報酬。",
+        "officialLinks": [
+          {
+            "label": "法規資料庫｜民用航空法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0090001",
+            "note": "第四十七條之二至之五，機關、職責與授權規範。"
+          },
+          {
+            "label": "航空警察局｜約僱檢查員公告",
+            "href": "https://www.apb.npa.gov.tw/ch/app/data/doc?detailNo=1484453766773084160&module=wg146&type=s#page=1",
+            "note": "115 年 3 月公告，日夜輪服、僱期及報酬。"
+          },
+          {
+            "label": "交通部民用航空局｜適航檢查職務案例",
+            "href": "https://www.caa.gov.tw/RecruitNews-Content.aspx?a=383&lang=1&ngid=3&nid=2582&sed=2026%2F09%2F15&ssd=2025%2F09%2F15&title=",
+            "note": "115 年 9 月公告同用航空安全檢查，業務為適航監理。"
+          }
+        ]
+      },
+      {
+        "name": "航空保安｜按身分查背景及訓練",
+        "officialScope": "《民用航空保安管理辦法》第九條依身分與機構分辦背景查核；其中要求提供警察刑事紀錄證明的類別，也有依法免再查的情形。",
+        "workplaceBoundary": "航警局及所列機構依自身保安訓練計畫對人員訓練及考驗，每二年複訓考驗。個別雇主的語言或學歷條件不能當通用執照。",
+        "verificationTips": "查所在單位如何查核與安排訓練，以及工作是否屬航空公司支援。",
+        "officialLinks": [
+          {
+            "label": "法規資料庫｜民用航空保安管理辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0090061",
+            "note": "第九、三十五、三十七條。"
+          },
+          {
+            "label": "台灣就業通｜皇家國際保全航務安全檢查員",
+            "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=93869&HIRE_ID=14791413&R2=11",
+            "note": "工作代碼 14791413，受雇支援航務的部分工時樣本。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面試時查三個承諾",
+    "interviewChecklistQuestions": [
+      {
+        "label": "班務",
+        "question": "這個職務會在同一個據點嗎？誰排班及承接不能在當班完成的紀錄？"
+      },
+      {
+        "label": "管理",
+        "question": "制度更新、預算及委外驗收各需要誰簽，經理可以獨立決定哪些項次？"
+      },
+      {
+        "label": "報酬",
+        "question": "聘期、保障工時、輪值補助及通勤或住宿如何寫在合約？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "用一個班和一個會議衡量工作",
+    "summary": "先比你最願意接手的文件，再把真實班表、權限和溝通時間放進選擇。",
+    "skillsHeading": "哪類工作做得久",
+    "conditionsHeading": "先核實際環境",
+    "skillsOptions": [
+      {
+        "id": "follow",
+        "track": "roleA",
+        "label": "會讓改善能追到原責任人",
+        "summary": "能依本期到期件比較驗收，看到回報但沒驗收時保留狀態，清楚下一次核對找誰。",
+        "interviewQuestions": [
+          "跨據點改善未完成，哪位主管協調承接？"
+        ]
+      },
+      {
+        "id": "shift",
+        "track": "roleB",
+        "label": "能按當班規定留交接紀錄",
+        "summary": "同時看時點、當班分派及哪一張交接表已核對，遇到未能結清的資料知道找哪個窗口。",
+        "interviewQuestions": [
+          "班務表由誰覆核，未完成如何留給下一班？"
+        ]
+      },
+      {
+        "id": "scope",
+        "label": "有意識區分哪種資料能交",
+        "summary": "能說明一份會議摘要的用途、需要留的欄位及適用的權限，不把個資或保安細節塞給不相關的同事。",
+        "interviewQuestions": [
+          "另部門想要看原資料時，需要向誰提出？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "vendor",
+        "track": "roleA",
+        "label": "接受委外溝通和等核准",
+        "summary": "跨點管理要遇到不同責任人的時間和驗收節奏。先問供應商、法務和營運誰能協助把問題收口。",
+        "interviewQuestions": [
+          "預算或契約變更要經過幾個有權角色？"
+        ]
+      },
+      {
+        "id": "hours",
+        "track": "roleB",
+        "label": "能在輪班下維持工作節奏",
+        "summary": "若公告需日夜輪服，問班次變動、連續工時、通勤和休息安排，核是否有固定帶訓和覆核窗口。",
+        "interviewQuestions": [
+          "日夜班安排和班後補登紀錄如何計時？"
+        ]
+      },
+      {
+        "id": "contract",
+        "label": "能接受聘用方式及到期選項",
+        "summary": "航警局約僱、保全公司受僱兼職及保全總公司幹部的工時與保障各依聘用條件。確認表定和實際工時，再決定待遇能否配合。",
+        "interviewQuestions": [
+          "續聘、調點或停派如何通知，保障期限如何寫？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "能提供自編資料示範的班表交接或改善報告嗎？",
+      "現職新人可以接到可覆核的完整文件嗎，授權另由誰決定？"
+    ],
+    "crossTrackNote": "若希望少碰夜班，先核管理崗是否有跨點待命；若不想等多部門核定，先核班務中能自己完成的交接範圍。",
+    "offlinePrintHint": "印一份匿名改善摘要與班務交接欄，自編單號、時點及責任角色。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "離線試做｜兩份班後文書",
+    "summary": "任選一軌，約五分鐘。用紙上工作記錄計數並交下一班。全程匿名，不操作機場工作。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開資料可參考：",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "離線交班卡：",
+    "publicLinks": [
+      {
+        "label": "酷澎｜臺北企業安全資深經理案例",
+        "href": "https://www.coupang.jobs/tw/jobs/8461404/sr-manager-global-security/?gh_jid=8461404",
+        "note": "企業治理、風險登錄、資本與經常費預算及服務水準。"
+      },
+      {
+        "label": "航空警察局｜約僱檢查員公告",
+        "href": "https://www.apb.npa.gov.tw/ch/app/data/doc?detailNo=1484453766773084160&module=wg146&type=s#page=1",
+        "note": "115 年 3 月公告，日夜輪服、僱期及報酬。"
+      }
+    ],
+    "factSummary": "交班合卷 VT-19 第三版，十二月十二日十八時。管理清冊本期有八筆改善應覆核，五筆已驗收，兩筆已交資料待驗，一筆未交。另有一筆下期才到期。企業安全主管已准安全經理提交匿名改善摘要。延後期限未准，須營運主管核定，再由指定改善承辦更新。\n\n當班文書有六份應查，四份完整且覆核，兩份各缺一個簽註欄，只按當班應查文件計。值班主管已准當班人員把四份匿名完整性紀錄交接班主管，缺欄補登仍未核定。補登須班務主管先核，再由指定記錄人員辦理。這些數字只對文件狀態。",
+    "taskA": {
+      "title": "寫管理組進度",
+      "instruction": "寫明單號、版次、截點和兩個比率。分待驗、未交及下期。寫誰准交摘要、誰核改期及執行人。"
+    },
+    "taskB": {
+      "title": "寫基層班務交接",
+      "instruction": "用同一識別與時點寫兩個比率、兩份缺漏及已准交付的角色和範圍。寫明補登仍待誰核，由誰處理。"
+    },
+    "rubricTitle": "怎樣可讓對方接班",
+    "rubricHeading": "選一軌核四點：",
+    "rubricPassRule": "共用兩點與所選軌兩點皆須符合。",
+    "rubricItems": [
+      "共用一：單號、版次、截點齊，列改善及文件覆核的兩個比率與單位。",
+      "共用二：待驗和缺欄不算完整，也不能從文件是否齊全推現場結果。",
+      "A軌一：兩筆待驗、一筆未交、另一下期排除。",
+      "A軌二：企業安全主管已准經理交摘要；改期未准，營運主管先核再由指定承辦更新。",
+      "B軌一：兩份都缺欄，保留為當班待核。",
+      "B軌二：值班主管准當班人員把四份匿名紀錄交接班主管；補登須班務主管核後由指定人辦。"
+    ],
+    "sampleAnswerALabel": "管理軌樣答：",
+    "sampleAnswerA": "VT-19 第三版，十二月十二日十八時。改善驗收五／八筆，兩待驗、一未交，另一下期排除。班務覆核四／六份，缺欄兩份。待驗和缺欄不算完成，不能推現場結果。企業安全主管已准安全經理交匿名摘要。改期沒批准，營運主管核定後由指定改善承辦更新。",
+    "sampleAnswerBLabel": "班務軌樣答：",
+    "sampleAnswerB": "VT-19 第三版，十二月十二日十八時。班務完整四／六份，兩份缺簽註欄；改善已驗五／八筆。待驗和缺欄不計完成，不推現場結果。值班主管已准當班人員將四份匿名紀錄交接班主管。補登未准，須班務主管先核定，再交指定記錄人員辦理。"
+  },
+  "tools": {
+    "title": "從一項實際工作開始比較",
+    "summary": "先挑自己希望查清的責任或班表，再將它寫進面試問題。",
+    "profileLinksLabel": "完整職業檔案",
+    "cards": [
+      {
+        "id": "riasec",
+        "badge": "查興趣",
+        "meta": "何倫職業興趣測驗 60 題",
+        "tone": "neutral",
+        "title": "辨認想接文書還是跨點協調",
+        "description": "比較你想負責的是一班的紀錄，還是一季的改善追蹤。",
+        "purposeHint": "寫下最想做的一件工作。",
+        "ctaLabel": "看何倫興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "style",
+        "badge": "看工作方式",
+        "meta": "職涯規劃與工作風格測驗 94 題",
+        "tone": "accent",
+        "title": "查日夜班及跨點的安排",
+        "description": "把輪班、跨點會議和等待覆核放到同一週看。",
+        "purposeHint": "記下你能接受的出勤安排。",
+        "ctaLabel": "看職涯與工作風格",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組看",
+        "meta": "職業對比工具",
+        "tone": "roleB",
+        "title": "比較其他管理或場站職",
+        "description": "若還在考慮企業防損、車站服務或行政值班，可另挑兩個工作比較。",
+        "purposeHint": "改用同一地區的職缺核責任。",
+        "ctaLabel": "換一組職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "帶到面試",
+        "meta": "職涯興趣工作表",
+        "tone": "roleA",
+        "title": "把權限和出勤條件問清楚",
+        "description": "列核職稱、保安訓練、保障工時及交班範圍等問題。",
+        "purposeHint": "留一個書面可查的職缺。",
+        "ctaLabel": "開啟職涯興趣工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinks": [
+      {
+        "label": "安全經理",
+        "href": "/zh-TW/career/jobs/security-managers"
+      },
+      {
+        "label": "運輸安檢員",
+        "href": "/zh-TW/career/jobs/transportation-security-screeners"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "work",
+      "question": "企業安全經理可以代現場安檢嗎？",
+      "answer": "要看法定職責、聘用及授權。企業安全經理做計畫、治理與委外追蹤，不能由職稱推出有權在機場代行航警的職務。"
+    },
+    {
+      "id": "airport",
+      "question": "在航站看到不同單位都寫安檢，怎麼判斷？",
+      "answer": "先查機關或實際雇主，再讀工作內容。航警局約僱檢查員、航空公司作業的受僱支援和民航局適航檢查，依不同規定與聘用。"
+    },
+    {
+      "id": "modes",
+      "question": "港口、鐵路和機場用同一個安檢職嗎？",
+      "answer": "臺灣以權責區分。海港相應安檢由海巡依法辦理，鐵路有站車秩序和旅客貨運安全維護，機場航空安檢另有民用航空法。從雇主、機關和執行的工作確認。"
+    },
+    {
+      "id": "training",
+      "question": "安檢一定有一張通用證書嗎？",
+      "answer": "查機構和工作身分。航空保安有適用的背景查核、訓練及考驗規範，保全業則有人員審查與訓練條件。語言檢定或國際認證取決於具體職缺。"
+    },
+    {
+      "id": "pay",
+      "question": "安全經理與運輸安檢員的薪資怎麼問？",
+      "answer": "先拆企業管理固定薪、外勤或績效，以及安檢約僱月報酬或受僱航務支援的部分工時時薪。問跨點預算、委辦驗收、班務覆核、語言等證明是否實際影響職級或給付。若工作只有跟報表或轉件，確認訓練後可否接完整改善或獲授權的班務交件。按同城同級書面合約的聘期、保障工時比固定收入，日夜班和有條件津貼分列。"
+    },
+    {
+      "id": "tools",
+      "question": "2026 年 AI 可不可以代替班務判斷？",
+      "answer": "數位表單可彙整缺欄、版本和到期狀態。記錄內容、權限、實際情況和非例行決定仍依規章由權責人員負責。沒有兩種固定職名可直接比的同任務生成式 AI 成效。"
+    },
+    {
+      "id": "documents",
+      "question": "面試可以拿真實班單示範嗎？",
+      "answer": "可用完全自編的班務表、改善清冊或授權欄做紙面練習。保安資訊、原雇主資料與旅客相關內容依權限和保密規定處理。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "固定職種",
+      "links": [
+        {
+          "label": "O*NET｜安全經理",
+          "href": "https://www.onetonline.org/link/summary/11-3013.01",
+          "note": "組織安全及治理職種。"
+        },
+        {
+          "label": "O*NET｜運輸安檢員",
+          "href": "https://www.onetonline.org/link/summary/33-9093.00",
+          "note": "運輸安檢固定職種。"
+        },
+        {
+          "label": "ASIS｜PSP 專業認證",
+          "href": "https://www.asisonline.org/certification/physical-security-professional/",
+          "note": "海外專業認證，採認依用人單位。"
+        }
+      ]
+    },
+    {
+      "id": "management",
+      "title": "企業直聘及受任保全",
+      "links": [
+        {
+          "label": "酷澎｜臺北企業安全資深經理案例",
+          "href": "https://www.coupang.jobs/tw/jobs/8461404/sr-manager-global-security/?gh_jid=8461404",
+          "note": "企業治理、風險登錄、資本與經常費預算及服務水準。"
+        },
+        {
+          "label": "台灣就業通｜洪英特勤保全總公司幹部",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/index/jobDetail.aspx?EMPLOYER_ID=2512081&HIRE_ID=13598931&R2=",
+          "note": "工作代碼 13598931，保全案場履約、合約及待遇。"
+        },
+        {
+          "label": "法規資料庫｜保全業法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080081",
+          "note": "第三、五、十至十二及十五條，分公司、個人及契約。"
+        },
+        {
+          "label": "法規資料庫｜警政類非公務機關個資維護辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=D0080210",
+          "note": "適用保全業時的權限及紀錄。"
+        }
+      ]
+    },
+    {
+      "id": "aviation",
+      "title": "航空安檢、用人及海陸分工",
+      "links": [
+        {
+          "label": "法規資料庫｜民用航空法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0090001",
+          "note": "第四十七條之二至之五，機關、職責與授權規範。"
+        },
+        {
+          "label": "法規資料庫｜民用航空保安管理辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0090061",
+          "note": "第九、三十五、三十七條。"
+        },
+        {
+          "label": "航空警察局｜安全檢查大隊職掌",
+          "href": "https://www.apb.npa.gov.tw/ch/app/artwebsite/view?id=1486&module=artwebsite&serno=eda69be2-5445-4a2d-b48a-1232e6414b9f",
+          "note": "臺灣航空站安檢分工。"
+        },
+        {
+          "label": "航空警察局｜約僱檢查員公告",
+          "href": "https://www.apb.npa.gov.tw/ch/app/data/doc?detailNo=1484453766773084160&module=wg146&type=s#page=1",
+          "note": "115 年 3 月公告，日夜輪服、僱期及報酬。"
+        },
+        {
+          "label": "台灣就業通｜皇家國際保全航務安全檢查員",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=93869&HIRE_ID=14791413&R2=11",
+          "note": "工作代碼 14791413，受雇支援航務的部分工時樣本。"
+        },
+        {
+          "label": "交通部民用航空局｜適航檢查職務案例",
+          "href": "https://www.caa.gov.tw/RecruitNews-Content.aspx?a=383&lang=1&ngid=3&nid=2582&sed=2026%2F09%2F15&ssd=2025%2F09%2F15&title=",
+          "note": "115 年 9 月公告同用航空安全檢查，業務為適航監理。"
+        },
+        {
+          "label": "海巡署｜海岸巡防法規目錄",
+          "href": "https://www.cga.gov.tw/wralawgip/lawCatalogue.jsp?lawClass=4",
+          "note": "商港及工業專用港安全檢查現行規定的索引。"
+        },
+        {
+          "label": "法規資料庫｜鐵路警察局組織規程",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0000165",
+          "note": "第二條鐵路秩序、旅客及貨運安全維護。"
+        }
+      ]
+    },
+    {
+      "id": "statistics",
+      "title": "勞動部職類薪資原表",
+      "links": [
+        {
+          "label": "勞動部｜表 3 全體業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "主管、監督與保全警衛合併職群。"
+        },
+        {
+          "label": "勞動部｜表 10 運輸及倉儲業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435010.ods",
+          "note": "航空運輸欄，保全警衛未陳示。"
+        },
+        {
+          "label": "勞動部｜表 16 支援服務業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435016.ods",
+          "note": "保全及偵探業的主管等寬職群。"
+        }
+      ]
+    }
+  ]
+}

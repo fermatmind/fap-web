@@ -1,0 +1,609 @@
+{
+  "pairId": "licensed-practical-and-licensed-vocational-nurses-vs-surgical-assistants",
+  "locale": "en",
+  "title": "LPN/LVN vs. Surgical Assistant: Follow a Care Shift or Support an Operation?",
+  "shortTitle": "LPN/LVN vs. Surgical Assistant",
+  "description": "Compare U.S. LPN and LVN work with surgical assisting. See who owns each handoff, how licensing and certification differ, what the wage data shows, and try two paper work samples.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "You walk into a unit where the next shift needs to know what changed since lunch. Across the hall, an operating team confirms who is assigned to assist the surgeon on one case. An LPN or LVN provides assigned nursing care, records observations in the electronic health record and gives the next team an actionable handoff. A surgical assistant supports an operation as the surgeon's designated first assistant within the role the facility authorizes. Choose practical nursing if you want to follow people through a shift or repeated visits. Look at first assisting if you want to concentrate on a single operating team and can meet its training, standing and schedule demands.",
+    "roleA": {
+      "badgeTitle": "Licensed Practical and Vocational Nurses",
+      "riasecLabel": "Holland SRC",
+      "aliases": "LPN, licensed practical nurse, LVN, licensed vocational nurse",
+      "keywords": "Assigned nursing care, RN supervision, resident or clinic continuity, NCLEX-PN"
+    },
+    "roleB": {
+      "badgeTitle": "Surgical Assistants",
+      "riasecLabel": "Holland RCS",
+      "aliases": "Surgical assistant, surgical first assistant, first assist",
+      "keywords": "Operating room, assigned case support, surgeon direction, CSFA"
+    },
+    "interviewBoundaryTitle": "Two questions that reveal the actual assignment",
+    "interviewBoundaryQuestions": [
+      "For the nursing role, who reviews a change that falls outside my assigned care and how does an unresolved item reach that person and the next shift?",
+      "For first assist, what is the job's mix of assigned first-assistant work and other operating-room duties, and who confirms which assignments the position can accept?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe occupational interest patterns. The two jobs still require separate evidence of education, ability, authorization and acceptable working conditions."
+  },
+  "topology": {
+    "title": "One hospital stay, two kinds of accountability",
+    "summary": "Continuity of a person's assigned care and support for an assigned operation meet at the hospital, with different people responsible for their decisions and records.",
+    "ariaLabel": "Three nursing shift steps and three first-assistant case steps with handoff and case-assignment bridges",
+    "leftZoneTitle": "Practical nursing · shift or visit",
+    "leftSteps": [
+      {
+        "title": "Receive an assigned workload",
+        "detail": "The LPN/LVN uses the care assignment and supervising clinician's direction to organize care and documentation for a group of people or a defined clinic flow."
+      },
+      {
+        "title": "Create the nursing record",
+        "detail": "Record assigned work and observations under the author's own identity. Route changes or questions beyond that assignment to the supervising clinician with enough context for follow-up."
+      },
+      {
+        "title": "Deliver the shift report",
+        "detail": "Bring forward completed work and open items with clear ownership. The person reviewing the change needs the observation rather than a conclusion beyond the nurse's authority."
+      }
+    ],
+    "centerZoneTitle": "Handoff evidence",
+    "upperBridge": {
+      "title": "Shift report",
+      "line1": "Nursing notes carry observed status and open follow-up.",
+      "line2": "The designated supervisor evaluates questions outside the assignment."
+    },
+    "lowerBridge": {
+      "title": "Staff assignment",
+      "line1": "The team roster carries the designated first-assistant role.",
+      "line2": "Credential evidence, facility authorization and surgeon direction remain separate."
+    },
+    "rightZoneTitle": "Surgical assistance · assigned case",
+    "rightSteps": [
+      {
+        "title": "Confirm the role assigned to the case",
+        "detail": "The employer verifies whether the assistant can fill the role. The team uses the staffing assignment to identify who is expected to provide first-assistant support."
+      },
+      {
+        "title": "Work under the operating surgeon's direction",
+        "detail": "The surgical assistant provides hands-on support within the allowed assignment. At the career level, the distinguishing contribution is direct assistance to the surgeon during the case."
+      },
+      {
+        "title": "Close the assigned contribution",
+        "detail": "The team accounts for the role and routes changes through the designated lead. Work performed and documented eligibility remain separate from approval of another case assignment."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What the work asks you to own",
+    "summary": "Start with the delivery, tools, authority and working conditions. Expand for hiring settings, entry paths and pay or continuity.",
+    "roleAColumn": "LPN / LVN",
+    "roleBColumn": "Surgical assistant",
+    "expandButtonLabel": "Show 3 more rows for hiring settings, entry and pay",
+    "collapseButtonLabel": "Hide 3 additional rows",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "Work product",
+        "roleA": "Assigned nursing care and documented observations across a shift or visit, plus a handoff that tells the next person what still needs attention. An ambulatory float nurse can work across service areas while continuing to receive a defined assignment and supervision.",
+        "roleB": "Hands-on support for the surgeon during an assigned operation, within the role confirmed by the facility and the case team. A first-assistant position can also involve case turnover, but the job's defining output is the assigned assistance during the operation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and records",
+        "roleA": "Electronic health record, structured nursing note, assignment list and shift report. Those records connect work done over time to its author and to the person receiving the next handoff. Some facilities organize the same work in different screens or forms.",
+        "roleB": "Operating-room equipment and instruments are part of the work setting. The roster, credential file and assigned role distinguish the assistant from colleagues delivering other room functions. In a job description, check whether equipment support is paired with actual first-assistant duties.",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "Supervision and sign-off",
+        "roleA": "A nursing license permits practice within its scope. The employer assigns the work. The LPN/LVN is accountable for their own records and escalates decisions outside that assignment. Texas expressly describes vocational nursing as directed practice under appropriate supervision.",
+        "roleB": "A national certification can evidence a qualification. The state may have an additional license rule. The employer decides its credential and assignment requirements. The operating surgeon directs the case. A current certification alone does not choose the assistant for the room.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "What makes a week hard",
+        "roleA": "Much of the work involves being on your feet, repeated interactions and switching between people or priorities. Some jobs include nights, weekends or longer shifts. A daytime clinic can still involve float assignments and repeated handoffs. Expect follow-up obligations when an observation is unresolved.",
+        "roleB": "Long periods on your feet and focused work within a tightly coordinated team are part of the setting. Hospital positions may include nights, weekends, holidays or call. A Rochester employer example specifies varied shifts and possible weekend work. Ask for the real callback and rotation schedule.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Hiring settings",
+        "roleA": "Nursing and residential care facilities, home healthcare services, hospitals and physician offices. A residential job centers on shifts and continuity. In a physician-office role, clinic visits and shared documentation may shape the day. Choose the setting along with the license pathway.",
+        "roleB": "Hospitals, physicians' or dentists' offices and outpatient care centers are real employer settings in the national profile. A hospital role can span specialties, while an office or outpatient listing should be read for its assigned duties. The setting alone does not identify the lead, privileges or schedule.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and retraining",
+        "roleA": "Approved practical or vocational nursing education and state licensure are the core route. Check program approval before spending tuition and check exam, state application and licensure date against your anticipated first paid shift. Minnesota illustrates an examination route; Texas identifies approved vocational nursing programs explicitly.",
+        "roleB": "BLS describes certificate and associate-level education pathways for the broader field. For the initial NBSTSA CSFA exam, verify graduation from a CAAHEP-accredited surgical first-assistant program. A current recognized credential is one Virginia licensure route. An existing nursing license has its own scope and may not meet the proposed employer's first-assist terms.",
+        "defaultVisible": false
+      },
+      {
+        "id": "continuity",
+        "dimension": "Pay and availability",
+        "roleA": "Compare the offered grade, guaranteed paid hours, setting and shift rules. A weekday outpatient listing makes a different schedule promise from a rotating residential assignment. A training expense or gap before licensure can outweigh the first wage difference.",
+        "roleB": "Separate regular working hours, paid standby if offered, callback terms and employer-funded training. Treat room or specialty rotation as a distinct work condition. A higher published hourly wage can leave less yearly cash if the written offer guarantees fewer hours or an expensive start.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When the shift packet and the staffing roster disagree",
+    "summary": "In a simulated hospital, the outgoing team is about to hand over its records while another team is confirming the assigned first assistant. The record questions can be resolved independently of whether the scheduled work goes ahead.",
+    "triggerLabel": "What the leads see: ",
+    "triggerBody": "A nursing handoff index points to a revised assignment sheet but its acknowledgment refers to an earlier version. In a separate staffing record, an employer credential check appears complete while the current case-role acknowledgment is still open.",
+    "triggerCaveat": "Only public role and documentation conventions inform this simulated workflow. Approval concerns record status only.",
+    "rows": [
+      {
+        "stage": "Nursing handoff",
+        "roleLabel": "LPN/LVN and charge RN",
+        "tone": "roleA",
+        "verifiedFacts": "The outgoing nurse can identify the current assignment reference and their own recorded observations, including which acknowledgment still refers to the earlier sheet.",
+        "openGaps": "The next shift has not confirmed receipt of the corrected handoff. The index cannot establish the result of the underlying care.",
+        "actionAndApproval": "The charge RN reviews and approves the revised handoff status in this example. The assigned unit coordinator records the approved status. The outgoing nurse is responsible for their own original entry."
+      },
+      {
+        "stage": "Case staffing",
+        "roleLabel": "Surgical assistant and credentialing lead",
+        "tone": "roleB",
+        "verifiedFacts": "The first assistant can point to the completed employer credential check and report the unresolved role acknowledgment, with each linked to its own record.",
+        "openGaps": "The approved document alone cannot establish the actual case assignment. The source does not show an authorized decision for the case.",
+        "actionAndApproval": "The credentialing lead approves the documentation status only, and the assigned staffing clerk records it. The room assignment remains with the designated facility and case leads under their process."
+      },
+      {
+        "stage": "Next-shift readback",
+        "roleLabel": "Assigned record owners",
+        "tone": "roleA",
+        "verifiedFacts": "Each administrative file has its own revision, date, author and unresolved-item owner.",
+        "openGaps": "Clinical and case decisions remain open.",
+        "actionAndApproval": "Record only the approved administrative corrections and send each unresolved fact to its designated decision owner. If no approval is documented, report the open status without filling the gap."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What an administrative closure looks like",
+    "recoveryAcceptanceCriteria": "The authorized reviewer approves the corrected status note and the assigned record owner can show its current version, time and approval record. Identify any unresolved handoff or staffing decision by name and keep it open.",
+    "defenseLayerNote": "Hospital record rules illustrate time and authentication. They do not establish the simulation's exact staffing and review process. Credential review and an assignment decision are separate evidence."
+  },
+  "payAndCerts": {
+    "title": "Put tuition, first paid shifts and shift rules on the same calendar",
+    "summary": "Use the national data to understand the spread, then compare written local job terms and the time it takes to reach the first paycheck.",
+    "salaryHeading": "May 2025 U.S. wages and same-market choices",
+    "salaryBody": "The order reverses across the five matched percentiles. LPN/LVN hourly wages are higher at the 10th and 25th percentiles, while surgical assistant wages are higher at the median, 75th and 90th. At the same five percentile points, in ascending order, the May 2025 U.S. OEWS LPN/LVN hourly figures are $23.91, $28.37, $30.96, $36.55 and $40.12, and annual figures are $49,740, $59,000, $64,400, $76,030 and $83,440. For surgical assistants, the hourly figures are $19.08, $24.12, $32.11, $42.31 and $51.74, and annual figures are $39,690, $50,170, $66,800, $88,010 and $107,610. These are separate detailed national employee occupations from one period. The descriptive median difference is $1.15 an hour or $2,400 per year on the published measures. Employee gross straight-time wages exclude the self-employed, overtime pay, shift differentials and employer benefit costs.\n\nBase rates are different from the weekly calendar that produces a paycheck. Two Mayo Clinic examples in Rochester, Minnesota use hourly ranges. The weekday ambulatory float LPN listing showed $25.21–$36.82 and 64–80 hours per pay period. The certified surgical assistant listing showed $38.71–$58.09 and 80 hours per pay period, with varied shifts and possible weekends. These are two postings from one employer. Compare listed base pay, written shift or standby terms, and the date after education, examination and employer verification on which paid work begins. Subtract grants from tuition and fees to compare net training cost; count borrowing as a financing decision and work-study as earned cash only when scheduled.\n\nFor two simulated offers in one labor market, $31 × 1,880 paid hours minus $1,600 in annual work costs leaves $56,680 for an LPN/LVN. $35 × 1,560 minus $900 leaves $53,700 for a surgical assistant. Exclude taxes, benefits and any unsigned premium from this comparison. Now suppose the first path spends one whole year training, then has four working years and pays $8,000 net training cost. The second spends two whole years training, has three working years and pays $16,000 net. With no wages during training and unchanged annual cash as assumed, five-year totals are $218,720 and $145,100 respectively. These are scenario inputs, not typical program lengths, tuition or forecasts. Replace the assumed dates, costs and hours with written program and offer terms, and account separately for any debt interest or wages earned during training.",
+    "certs": [
+      {
+        "name": "LPN/LVN state license and NCLEX-PN",
+        "officialScope": "The state nursing board awards licensure. On the examination route, Minnesota requires application, qualifying nursing education and passage of the national examination. Texas lists Board-approved vocational nursing programs for the NCLEX-PN pathway. NCLEX-PN is the practical nursing exam.",
+        "workplaceBoundary": "An examination result and state license are distinct steps. The license establishes eligibility within scope. Supervision and employer assignment still govern the work the nurse is permitted to take on.",
+        "verificationTips": "Verify program and board approval for the state in which you intend to work before enrollment. Confirm the current status through the board or a participating Nursys service and check how the employer assigns supervision.",
+        "officialLinks": [
+          {
+            "label": "Minnesota licensure statute",
+            "href": "https://www.revisor.mn.gov/statutes/2026/cite/148.211"
+          },
+          {
+            "label": "State nursing board education requirements",
+            "href": "https://www.ncsbn.org/nursing-regulation/education/board-of-nursing-licensure-requirements.page"
+          },
+          {
+            "label": "Texas vocational nursing scope",
+            "href": "https://www.bon.texas.gov/practice_scope_of_practice_lvn.asp.html"
+          }
+        ]
+      },
+      {
+        "name": "Certified Surgical First Assistant (CSFA)",
+        "officialScope": "NBSTSA is the certification issuer. Its initial examination eligibility page specifies graduation from a CAAHEP-accredited surgical first-assistant program. The accreditor lists programs and identifies status. Exam eligibility is separate from earning the certification through the issuer.",
+        "workplaceBoundary": "A Rochester certified surgical assistant employer listing names either the specified CSA or the NBSTSA CSFA and also lists Basic Life Support. That is evidence of one employer's terms. It does not substitute for separate state rules or grant any facility assignment.",
+        "verificationTips": "Verify exact program accreditation and match the credential to the employer's wording.",
+        "officialLinks": [
+          {
+            "label": "NBSTSA initial CSFA eligibility",
+            "href": "https://www.nbstsa.org/csfa-eligibility"
+          },
+          {
+            "label": "CAAHEP program directory",
+            "href": "https://www.caahep.org/students/find-an-accredited-program"
+          },
+          {
+            "label": "Rochester hiring example",
+            "href": "https://jobs.mayoclinic.org/job/rochester/certified-surgical-assistant-csa/33647/104144383824"
+          }
+        ]
+      },
+      {
+        "name": "State surgical-assistant authority and facility assignment",
+        "officialScope": "Virginia regulates surgical assistant licensure and preserves the scope of other regulated professionals. Its Board of Medicine recognizes designated current credentials, specified military training or a defined historical route for initial licensure. The Texas Medical Board describes a physician-supervised situation in which its surgical-assistant license is not required and separately administers a license route.",
+        "workplaceBoundary": "Neither the Virginia requirement nor the Texas exception should be projected across states. A facility may still set a credential requirement and decide who is assigned. Separate the law on the role from the acceptance of a candidate by a particular employer.",
+        "verificationTips": "Check the current state rule with the board where the job sits. In a written employer policy, ask who verifies credentials, who authorizes the role and how surgeon supervision is assigned.",
+        "officialLinks": [
+          {
+            "label": "Virginia surgical assistant licensing statute",
+            "href": "https://law.lis.virginia.gov/vacode/title54.1/chapter29/section54.1-2956.13/"
+          },
+          {
+            "label": "Virginia initial licensure requirements",
+            "href": "https://law.lis.virginia.gov/admincode/title18/agency85/chapter160/section50/"
+          },
+          {
+            "label": "Texas Medical Board license guidance",
+            "href": "https://www.tmb.texas.gov/apply-renew/other-permits-and-licenses/surgical-assistant-license-application"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Four terms to get in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Entry dates",
+        "question": "When can training or orientation become paid work, and which license, certification or employer approval controls that date?"
+      },
+      {
+        "label": "Hours and shifts",
+        "question": "What hours are guaranteed, which ones are rotational or on call, and how do paid standby and call-back terms differ?"
+      },
+      {
+        "label": "Role classification",
+        "question": "Which job grade applies on day one, and what added documented responsibilities can change the grade or probability of an increase?"
+      },
+      {
+        "label": "Cost of reaching day one",
+        "question": "Which expenses are charged now, which costs are reimbursable subject to conditions, and which canceled shifts or unpaid placement days are missing from the advertised annual estimate?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Test the skills and conditions separately",
+    "summary": "Mark the work you can demonstrate and the week you can realistically accept. Use the examples to discuss role fit.",
+    "skillsHeading": "Skills to demonstrate",
+    "skillsOptions": [
+      {
+        "id": "nursing-handoff",
+        "track": "roleA",
+        "label": "Write observations with useful follow-up",
+        "summary": "Show an example of a short simulated handoff that separates observations, work already complete and what remains for a supervisor. Precise language and source accountability matter.",
+        "interviewQuestions": [
+          "Who receives and reviews a note when the next shift changes?"
+        ]
+      },
+      {
+        "id": "nursing-priority",
+        "track": "roleA",
+        "label": "Track parallel assignments",
+        "summary": "Explain how you keep a set of assigned notes current and show a supervisor the one item with a missing acknowledgment. Use a training or simulated example without any patient details.",
+        "interviewQuestions": [
+          "When the assignment changes midshift, who keeps the current list and how does a nurse confirm which version applies?"
+        ]
+      },
+      {
+        "id": "assistant-role",
+        "track": "roleB",
+        "label": "Recognize role boundaries under direction",
+        "summary": "Describe how you verify what the offered role is expected to deliver, using a public job description or a simulated role roster. Show the difference between a recorded credential and an assigned responsibility.",
+        "interviewQuestions": [
+          "Who answers a conflict between the roster and the credentialed duty list at this employer?"
+        ]
+      },
+      {
+        "id": "assistant-team",
+        "track": "roleB",
+        "label": "Communicate clearly in a focused team",
+        "summary": "Show how you would write an administrative handoff that separates what the record confirms and what the team lead needs to clarify.",
+        "interviewQuestions": [
+          "What supervised orientation and evaluation make you eligible for the employer’s first-assist assignments?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to price into your week",
+    "conditionsOptions": [
+      {
+        "id": "nursing-pace",
+        "track": "roleA",
+        "label": "Repeated contact across a shift",
+        "summary": "Notice your tolerance for switching among people and questions, staying on your feet and leaving clear handoff entries. Moving to a clinic may change the roster, but it need not make the flow predictable.",
+        "interviewQuestions": [
+          "What is the range of settings covered by one float shift?"
+        ]
+      },
+      {
+        "id": "nursing-hours",
+        "track": "roleA",
+        "label": "Life around the published schedule",
+        "summary": "A residential service can require off-hour coverage. A weekday float role and a rotating position can have similar titles. Look at actual posted hours and the amount of routine standing, walking and lifting that comes with the employer's setting.",
+        "interviewQuestions": [
+          "What did a normal roster and the most disruptive roster look like last month?"
+        ]
+      },
+      {
+        "id": "assistant-standing",
+        "track": "roleB",
+        "label": "Extended periods of standing and concentration",
+        "summary": "Ask about the reality of staying focused in a procedure room, the scheduled mix of case lengths and which people can cover the role. Treat a training environment and an employed assignment as different schedules.",
+        "interviewQuestions": [
+          "What range of case schedules does the position cover, and who covers overlaps?"
+        ]
+      },
+      {
+        "id": "assistant-call",
+        "track": "roleB",
+        "label": "Potential hospital call and schedule changes",
+        "summary": "Test how evenings, weekends or callbacks fit transport, childcare and other responsibilities. The posted base rate alone leaves these constraints unanswered.",
+        "interviewQuestions": [
+          "How often did this particular team staff weekend or callback hours during its latest completed schedule?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Where would I see today's assignment and the identity of the person who can approve a change?",
+      "What proportion of this position's hours went to its advertised hands-on role on the last full roster?",
+      "Can I see an example of the grade and guaranteed-hour terms in an offer, with no employee details?"
+    ],
+    "crossTrackNote": "You can prefer the continuity of practical nursing while accepting long periods of standing, or enjoy operating-team work while needing a predictable roster. Work interest and willingness to take the offered conditions are separate decisions.",
+    "offlinePrintHint": "Circle one duty you want more of and one constraint you cannot accept. Carry the two corresponding questions to a program or employer conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a nursing handoff or a first-assistant staffing review",
+    "summary": "Pick one track and spend five minutes writing a brief paper status note from the simulated records.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public reference formats: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "GovInfo hospital medical record rule",
+        "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/xhtml/CFR-2025-title42-vol5-sec482-24.html",
+        "note": "Paragraph (c)(1) illustrates time and authentication fields."
+      },
+      {
+        "label": "Virginia initial surgical-assistant evidence",
+        "href": "https://law.lis.virginia.gov/admincode/title18/agency85/chapter160/section50/",
+        "note": "Subsection B illustrates separate credential evidence."
+      }
+    ],
+    "factSummaryHeading": "Simulated snapshot Thursday at 14:10 local time: ",
+    "factSummary": "A. Nursing handoff index NH7 revision 3 lists four entries. Count entries with both a revision 3 reference and recorded author authentication. P41 and P44 are revision 3 and authenticated. P42 is authenticated against revision 2. P43 is revision 3 without authentication. Charge RN Lidia approves the status note. Assigned unit coordinator Marin records it after approval. Completion of the underlying care remains unknown.\n\nB. First-assistant staffing index FS9 revision 4 lists five packet entries. Count entries that include an approved revision 4 role memo and a recorded issuer check. Q61 and Q64 have both. Q62 has an issuer check and approved revision 3 memo. Q63 has an approved revision 4 memo without an issuer check. Q65 has an issuer check and a pending revision 4 memo. Credentialing lead Jules approves the status note. Assigned staffing clerk Erin records it after approval. The actual case assignment remains unknown.",
+    "taskA": {
+      "title": "Track A · Nursing handoff index",
+      "instruction": "Count qualifying entries, explain exclusions and route the handoff status note. Keep the care result open."
+    },
+    "taskB": {
+      "title": "Track B · First-assistant staffing index",
+      "instruction": "Count qualifying entries, explain exclusions and route the staffing note. Keep the case assignment open."
+    },
+    "rubricTitle": "Score your chosen track",
+    "rubricHeading": "Two shared checks plus two for your track",
+    "rubricPassRule": "Pass when both shared checks and both checks for the one track you selected are met.",
+    "rubricItems": [
+      "Both: State the snapshot time, index, revision and count out of all listed entries.",
+      "Both: Name the separate approver and assigned recorder, and preserve the unknown outcome.",
+      "Track A: Identify each qualifying and excluded entry by its revision and authentication evidence.",
+      "Track A: Ask for approval of the index note only and avoid inferring completion of care.",
+      "Track B: Identify each qualifying and excluded entry by its role memo revision or status and issuer evidence.",
+      "Track B: Ask for approval of the index note only and avoid inferring an actual case assignment."
+    ],
+    "sampleAnswerALabel": "Sample nursing handoff note: ",
+    "sampleAnswerA": "At 14:10 local time Thursday, NH7 rev 3 has two qualifying entries out of four listed. P41 and P44 have authenticated rev 3 entries. P42 has authentication against rev 2; P43 is rev 3 without authentication. I would ask charge RN Lidia to approve only this index status note. Assigned unit coordinator Marin would record it after the approval. Whether underlying care was completed remains unknown; this count describes nothing beyond the index.",
+    "sampleAnswerBLabel": "Sample staffing index note: ",
+    "sampleAnswerB": "At 14:10 local time Thursday, FS9 rev 4 has two qualifying entries out of five listed. Q61 and Q64 have approved rev 4 memos and recorded issuer checks. Q62 has a check but its approved memo is rev 3, Q63 lacks a check despite an approved rev 4 memo, and Q65 has a check but its rev 4 memo is pending. I would ask credentialing lead Jules to approve the status note only, then staffing clerk Erin would record it. Actual case assignment remains unknown."
+  },
+  "tools": {
+    "title": "Choose the next question you need to answer",
+    "summary": "Each tool serves a different decision. Start with the one that addresses your current uncertainty.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore interests",
+        "meta": "Starting out",
+        "tone": "neutral",
+        "title": "What kind of activity draws you in?",
+        "description": "Compare your interest in supporting people over time with your interest in hands-on team work. Use the interest result to decide what to observe and ask about.",
+        "purposeHint": "Use it when neither career has become a clear first choice.",
+        "ctaLabel": "Take the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-planning",
+        "badge": "Check work style",
+        "meta": "Before training",
+        "tone": "roleA",
+        "title": "Which work conditions suit you?",
+        "description": "Explore continuity, team direction and changing assignments against one posted schedule.",
+        "purposeHint": "Use it after choosing a work setting to investigate.",
+        "ctaLabel": "Explore your work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare another pair",
+        "meta": "Related roles",
+        "tone": "roleB",
+        "title": "Compare another path",
+        "description": "Set practical nursing beside a different nursing role, or first assisting beside an operating-room technologist. Read the new pair for a different scope decision.",
+        "purposeHint": "Use it if one position still sounds right but the alternative does not.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare action",
+        "meta": "Take notes",
+        "tone": "accent",
+        "title": "Save the questions you need to ask",
+        "description": "Record program approval, eligibility date, paid hours, decision owner and your main work condition for each listing.",
+        "purposeHint": "Use it when you are ready to compare two programs or ask specific interview questions.",
+        "ctaLabel": "Open the career interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read each full career profile",
+    "profileLinks": [
+      {
+        "label": "Licensed Practical and Vocational Nurses",
+        "href": "/en/career/jobs/licensed-practical-and-licensed-vocational-nurses"
+      },
+      {
+        "label": "Surgical Assistants",
+        "href": "/en/career/jobs/surgical-assistants"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between an LPN/LVN and a surgical assistant?",
+      "answer": "Choose the nursing path for assigned care and handoffs that follow people through a shift or across visits. Choose the surgical assistant path for designated support to a surgeon during an operation. An LPN may work around surgical patients within a nursing assignment. If two postings sound alike, identify who gives direction and whether the advertised core work is nursing care or first-assistant support."
+    },
+    {
+      "id": "entry",
+      "question": "Can an LPN or LVN move directly into first assisting?",
+      "answer": "Some employers value prior healthcare experience, but a practical nursing license is its own qualification. A career switch still requires checking accepted first-assistant training or credentials, the law where the role is performed and the employer's terms. Start with the role you want, then find the credentials its issuer and any state regulator require. Ask which of your previous coursework or supervised experience the training program can formally recognize before committing money."
+    },
+    {
+      "id": "certification",
+      "question": "Does CSFA certification give the same permission in every state?",
+      "answer": "Certification has national issuer criteria. Its legal effect and facility use can differ by location and role. Virginia regulates the surgical-assistant role and recognizes specified credential and alternative license routes. Texas Board guidance describes a physician-supervised situation in which a surgical-assistant license is not required. In both cases, verify the state's current rule and then find the employer's separate qualification and assignment requirements."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare pay if one job offers more call or fewer guaranteed hours?",
+      "answer": "Compare guaranteed straight-time hours and base rates first, then itemize standby, callback, night or weekend terms in the offer. Check what changes the grade: a different assigned role, documented competencies or a written progression. A first-assist title with almost no assigned time in that role may build little first-assistant experience. A practical nursing title that gives little chance to handle an observable nursing workload may pose a different problem. In one city, a written $2.25 hourly differential for six eligible hours per week over 44 weeks adds $594 before tax. Ask for the eligibility rule for those hours and put commuting, training costs and employer coverage on the same calendar."
+    },
+    {
+      "id": "schedule",
+      "question": "Which role is easier to schedule around family or school?",
+      "answer": "The roster is more useful than the title. Some LPN/LVN positions have nights or weekends, while the Rochester ambulatory example lists weekdays. Hospital first-assist jobs may include call, and the Rochester surgical assistant listing permits weekend work depending on the position. Compare the range of actual start and finish times, any callback obligations, and the hours covered when a case or clinic session runs late. One employer's schedule should not predict another's."
+    },
+    {
+      "id": "automation",
+      "question": "What can record automation actually help with in 2026?",
+      "answer": "With version tracking enabled, SharePoint can store and show different versions of administrative list items or library files. A supervisor can compare what changed before reviewing a handoff or staffing record. A version history cannot validate nursing licensure or grant authority to assist an operation. The designated people still verify the identity and role evidence and own the decision. Explore using simulated records."
+    },
+    {
+      "id": "technologist",
+      "question": "Is a surgical first assistant the same as a surgical technologist?",
+      "answer": "They are separate occupations in the BLS profile. The assistant supports the surgeon directly during an assigned operation. A surgical technologist supports the operating environment, supplies and team in a distinct role. An employer may have both or ask for work across functions. Read the actual duties and qualification names in the listing. The May 2025 assistant wage on this page comes from the detailed surgical assistant series, even though the general occupational handbook covers both titles."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "U.S. occupation descriptions and employer examples",
+      "links": [
+        {
+          "label": "BLS licensed practical and licensed vocational nurse profile",
+          "href": "https://www.bls.gov/ooh/healthcare/licensed-practical-and-licensed-vocational-nurses.htm"
+        },
+        {
+          "label": "O*NET LPN/LVN duties and work setting",
+          "href": "https://www.onetonline.org/link/summary/29-2061.00"
+        },
+        {
+          "label": "BLS surgical assistants and technologists with separate roles",
+          "href": "https://www.bls.gov/ooh/healthcare/surgical-technologists.htm"
+        },
+        {
+          "label": "O*NET surgical assistants",
+          "href": "https://www.onetonline.org/link/summary/29-9093.00"
+        },
+        {
+          "label": "Rochester ambulatory float LPN employer example",
+          "href": "https://jobs.mayoclinic.org/job/rochester/licensed-practical-nurse-ambulatory-float-staff-lpn/33647/98765154304"
+        },
+        {
+          "label": "Rochester surgical assistant employer example",
+          "href": "https://jobs.mayoclinic.org/job/rochester/certified-surgical-assistant-csa/33647/104144383824"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 national wages and education costs",
+      "links": [
+        {
+          "label": "O*NET national wages, 29-2061",
+          "href": "https://www.onetonline.org/link/localwages/29-2061.00"
+        },
+        {
+          "label": "O*NET national wages, 29-9093",
+          "href": "https://www.onetonline.org/link/localwages/29-9093.00"
+        },
+        {
+          "label": "BLS survey coverage and wage definitions",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "Federal Student Aid on net price and aid types",
+          "href": "https://studentaid.gov/articles/evaluating-financial-aid-offers/"
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "Licensure, training and certification",
+      "links": [
+        {
+          "label": "NCSBN state board education requirements",
+          "href": "https://www.ncsbn.org/nursing-regulation/education/board-of-nursing-licensure-requirements.page"
+        },
+        {
+          "label": "Minnesota licensure by examination",
+          "href": "https://www.revisor.mn.gov/statutes/2026/cite/148.211"
+        },
+        {
+          "label": "Texas Board of Nursing LVN scope",
+          "href": "https://www.bon.texas.gov/practice_scope_of_practice_lvn.asp.html"
+        },
+        {
+          "label": "Texas Board of Nursing approved education programs",
+          "href": "https://www.bon.texas.gov/education_programs.asp.html"
+        },
+        {
+          "label": "Virginia surgical-assistant licensure statute",
+          "href": "https://law.lis.virginia.gov/vacode/title54.1/chapter29/section54.1-2956.13/"
+        },
+        {
+          "label": "Virginia Board initial license requirements",
+          "href": "https://law.lis.virginia.gov/admincode/title18/agency85/chapter160/section50/"
+        },
+        {
+          "label": "Texas Medical Board license and supervision guidance",
+          "href": "https://www.tmb.texas.gov/apply-renew/other-permits-and-licenses/surgical-assistant-license-application"
+        },
+        {
+          "label": "NBSTSA CSFA initial eligibility",
+          "href": "https://www.nbstsa.org/csfa-eligibility"
+        },
+        {
+          "label": "CAAHEP accredited-program directory",
+          "href": "https://www.caahep.org/students/find-an-accredited-program"
+        },
+        {
+          "label": "NCSBN license verification",
+          "href": "https://ncsbn.org/nursing-regulation/licensure/license-verification.page"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Administrative record references",
+      "links": [
+        {
+          "label": "GovInfo hospital medical record rule",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/xhtml/CFR-2025-title42-vol5-sec482-24.html"
+        },
+        {
+          "label": "Microsoft SharePoint version history",
+          "href": "https://support.microsoft.com/en-us/sharepoint/data-and-lists/view-the-version-history-of-an-item-or-file-in-a-list-or-library"
+        }
+      ]
+    }
+  ]
+}

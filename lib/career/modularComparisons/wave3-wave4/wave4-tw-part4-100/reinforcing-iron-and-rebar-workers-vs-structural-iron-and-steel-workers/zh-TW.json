@@ -1,0 +1,642 @@
+{
+  "pairId": "reinforcing-iron-and-rebar-workers-vs-structural-iron-and-steel-workers",
+  "locale": "zh-TW",
+  "title": "鋼筋工 vs 鋼結構鐵工：想交配筋查驗，還是追鋼骨接合？",
+  "description": "比較臺灣鋼筋工與鋼結構鐵工的圖面、查驗、技術士與職缺條件，並用基礎與鋼柱交界的紙面題試做兩種交班。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "鋼筋工讓將埋進混凝土的補強鋼筋有清楚的圖面依據，自主檢查能核回續接、間距和保護層。鋼結構鐵工追蹤會組成骨架的鋼柱、梁和接合件，把構件號、圖版和檢查紀錄對在一起。以鋼柱接到鋼筋混凝土地基為例，兩班需要同一條軸線和相容的基礎資料。喜歡趁澆置前把隱蔽部位查清楚，可先看鋼筋班。喜歡跟構件一路走到接合檢查，可詢問鋼構廠與工地安裝的工時比例。",
+    "roleA": {
+      "badgeTitle": "鋼筋工",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "鋼筋綁紮工、鋼筋組立人員",
+      "keywords": "配筋圖、箍筋、保護層、自主檢查"
+    },
+    "roleB": {
+      "badgeTitle": "鋼結構鐵工",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "鋼骨組裝工、鋼構安裝人員",
+      "keywords": "構件號、鋼柱梁、接合表、安裝圖"
+    },
+    "interviewBoundaryTitle": "請雇主拿出一本真能交班的工作紀錄",
+    "interviewBoundaryQuestions": [
+      "鋼筋加工場送來的標籤誰核對，圖面換版後由誰通知綁紮、模板與品管？",
+      "這個鋼構工位有幾天在廠內，出勤到工地時誰管組配安全、誰驗構件接合？",
+      "有人發現預埋件與鋼柱定位資料對不上時，兩班分別停在哪一道自檢，誰提出設計釐清？"
+    ],
+    "riasecBoundaryNote": "兩份固定職業檔的前三碼都是 RCI。可用實作、整理紀錄、查明異常這三種興趣來做對照，實際遴選、證照與作業授權依職位條件另查。"
+  },
+  "topology": {
+    "title": "沿地基查到鋼柱接合",
+    "summary": "拿同一張建築軸線圖比較土木工地、鋼構廠預組與工地吊裝。鋼筋一側追到封模或澆置前可查的紀錄，鋼構一側追到構件、支座及後續接合的版次。",
+    "ariaLabel": "左側配筋與查驗，中央施工軸線和定位資料，右側鋼構識別與接合",
+    "leftZoneTitle": "配筋與查驗",
+    "centerZoneTitle": "混凝土地基與鋼柱交界",
+    "rightZoneTitle": "構件與接合",
+    "leftSteps": [
+      {
+        "title": "配筋圖與料件",
+        "detail": "按工作區、圖版、料單找到待查欄位。加工場交貨時，保留包號與圖面對照，方便班組發現收料標示與目前配筋圖不相容。"
+      },
+      {
+        "title": "鋼筋班的自主檢查",
+        "detail": "鋼筋續接器、保護層及其他待查事項逐項留欄。圖說疑義、完成時間與品管複核要能看出先後，遇介面干涉即交有權人釐清。"
+      },
+      {
+        "title": "澆置交界",
+        "detail": "鋼筋記錄轉給工地代表或品管，再依工程流程提監造。後場調配混凝土的時間可留成工務資訊，待核項另註記以避免誤讀。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "構件與版次",
+        "detail": "由製作圖、安裝圖和構件標記判斷附件是否屬於本件。若廠內出貨清冊改版，現場依送達的現行清冊重新收料。"
+      },
+      {
+        "title": "鋼構組配與品質證據",
+        "detail": "以構件編號連接現場定位、螺栓接合附件、銲道檢查和必要的檢測資料。工序狀態和檢查結果分開留底。"
+      },
+      {
+        "title": "接合文件送核",
+        "detail": "組配班記錄當下做了哪些交付，部位與外觀資料由指定人員覆看。作業主管依其安全職責處理工地工作，竣工品質另按工程權責核認。"
+      }
+    ],
+    "upperBridge": {
+      "title": "先讓同一條軸線在兩份圖上能互查",
+      "line1": "土木圖、測量資料及鋼構圖各有版次，工作區及構件號一併記錄。",
+      "line2": "指定窗口提供最新的對應圖面與紀錄，兩邊各拿回自己需要複核的欄。"
+    },
+    "lowerBridge": {
+      "title": "把施工排程與文件狀態分欄",
+      "line1": "澆置或鋼柱進場牽涉班組排程，記錄補件也有自己的時限。",
+      "line2": "班長、工務與品管依現場分工追查，改圖或查驗由契約指定者確認。"
+    }
+  },
+  "matrix": {
+    "title": "同看圖面，兩種查驗物",
+    "summary": "先核交付內容、圖面版次、簽認分工。展開最後三列，帶場域、試作品和轉工位問題看職缺。",
+    "roleAColumn": "鋼筋工",
+    "roleBColumn": "鋼結構鐵工",
+    "expandButtonLabel": "展開 3 列",
+    "collapseButtonLabel": "收起延伸比較",
+    "rows": [
+      {
+        "id": "object",
+        "dimension": "手上的東西",
+        "roleA": "配筋圖、鋼筋料單、續接器出貨標籤和自主檢查表常需一起看。如果哪個區塊要給其他工種進場，先確認該區配筋資料是否仍可追到料批和現行版圖。",
+        "roleB": "鋼柱、鋼梁及接合件可能在場外預製。鋼構鐵工看構件號與圖索引，同時要識別跨廠收料的標記，才能把出廠附件、安裝位置與待查接合件放在同一份清單。",
+        "defaultVisible": true
+      },
+      {
+        "id": "daily",
+        "dimension": "日常交付",
+        "roleA": "土木現場按區段交鋼筋組立和簽認前的自檢資料。加工場則須提供對得上料單與工程區段的出貨，漏標會把後工序的查核成本往現場推。",
+        "roleB": "工廠可交預組、銲接或出貨標記，安裝班則把已到場的構件和接合文件交給品管複核。先問這個職務在各場域如何輪替，才能知道一天最常遇到的工作。",
+        "defaultVisible": true
+      },
+      {
+        "id": "before-hidden",
+        "dimension": "錯在什麼時候變難查",
+        "roleA": "澆置後原本可看到的鋼筋位置、間距及保護層難以直接復核。若配筋圖有更新，要在自主檢查表留新版本及適用區段，再依現場查驗處理。",
+        "roleB": "鋼構廠預組、運輸與工地安裝可能各用不同編號。構件移轉或後續包覆之前，哪些接合資料已核、哪些只是到件，應能用圖版及簽認欄說清楚。",
+        "defaultVisible": true
+      },
+      {
+        "id": "boundary",
+        "dimension": "可填報和可核可",
+        "roleA": "工人可把組立情形、發現的碰撞位置與量測留在班組資料，依公司要求交排程窗口。改配筋、變更設計與澆置前查驗另由設計、品管、監造等權責人處理。",
+        "roleB": "高強度螺栓與銲道的資料依圖面及適用規範查對。同一雇主也可能招吊車操作手或合格監測人員，求職時須查這份鋼構工職缺要親自做的工作與授權來源。",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "場域與班別",
+        "roleA": "土木工程可能按段施作，建築班又可能把鋼筋、模板與混凝土時程放在同張班表。問工作點是否固定、移場和待料怎麼計時，以及雨天停工和復工通知。",
+        "roleB": "廠內工作可能按生產時段與出貨期程排班，安裝班另看工地開工、交料與出勤。把高處作業條件、交通時間、同案或跨案出勤和查驗等待逐一問清。",
+        "defaultVisible": false
+      },
+      {
+        "id": "paper",
+        "dimension": "面談可帶的圖記",
+        "roleA": "從公開表找一個鋼筋查驗項拆成原圖來源、觀察欄、未補資料與複核者四欄。在自訂一筆圖版更新的紀錄裡，練習留下需要回問的工程介面。",
+        "roleB": "做一份自訂構件清單並附安裝圖索引，讓同行能找出接合附件屬哪一版和哪支構件。再留一欄給指定人員填檢查結果，避免把資料齊全與品質判定混在一起。",
+        "defaultVisible": false
+      },
+      {
+        "id": "move",
+        "dimension": "轉工位時要重學什麼",
+        "roleA": "從加工場轉鋼筋現場，會多了施工界面、臨場調度與工地的查驗安排。問清楚新人何時能獨立補表、由誰示範最新圖與舊圖的辨識。",
+        "roleB": "從廠內移到安裝班，多了開工前的工地安全、現場定位資料與跨班交付。有工廠銲接經歷者再確認專案是否另有技能核可，兩種工作共有的經驗可先從識別構件談起。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "基礎定位資料先交新舊版差異",
+    "summary": "自擬廠房交班。工務同時收到地基鋼筋自主檢查、鋼構廠的構件到貨通知及一張較新的介面圖。這個案例拿來區分實物到場、圖版解讀和准予後續施作的申請。",
+    "triggerLabel": "交接起點：",
+    "triggerBody": "基礎班手上的自主檢查表依舊圖標出已檢部位，鋼構工位則領到有新修訂號的定位對照。兩邊都能說出自己用了哪張圖，但交件時間點沒有明示新版的適用範圍。",
+    "triggerCaveat": "案例訓練是比對時間、位置和權責。工作中的停工通報、修圖、查驗及復工按現場安全制度和契約，以下操演僅用紙張。",
+    "rows": [
+      {
+        "stage": "地基查驗送件",
+        "roleLabel": "鋼筋工",
+        "tone": "roleA",
+        "verifiedFacts": "手上的檢查表有施工區及圖版，能找到哪個資料欄是澆置前待核。班內主管已收到當班完成紀錄。",
+        "openGaps": "新版是否影響鋼筋、套件或其他預埋物，以及已填資料哪些仍適用，尚未有書面回覆。",
+        "actionAndApproval": "請班長交現況及影響範圍給工務，經核定還要重查的內容才另建紀錄，原版保留供品管回追。"
+      },
+      {
+        "stage": "構件資料送件",
+        "roleLabel": "鋼結構鐵工",
+        "tone": "roleB",
+        "verifiedFacts": "鋼構廠填了到貨件號，安裝端能查到對應的新圖修訂碼。",
+        "openGaps": "鋼柱定位資料未與基礎工務合併，接合附件的審認名單也未隨到貨資料附上。",
+        "actionAndApproval": "交安裝班領班逐件對圖，施工組配工作由適用的安全責任人依計畫處理，介面疑義回製作與工務窗口。"
+      },
+      {
+        "stage": "共用對圖後處理",
+        "roleLabel": "鋼筋工",
+        "tone": "roleA",
+        "verifiedFacts": "已能用同一軸線及工作區對照兩份文件，並留出各自最晚補件時間。",
+        "openGaps": "仍待有權人確認生效圖面、複核部位及提報監造的節點。",
+        "actionAndApproval": "由工務彙整，工地代表、品管、監造等人依專案制度確認。待核欄的保留或補登由負責人留日期。"
+      },
+      {
+        "stage": "讀回兩份交班",
+        "roleLabel": "鋼結構鐵工",
+        "tone": "roleB",
+        "verifiedFacts": "圖版和軸線核回後，領班可識別哪些到貨鋼柱對應目前施工批。",
+        "openGaps": "實物接合檢查的結果須由後續查驗資料補齊。",
+        "actionAndApproval": "向下一班讀回目前圖版、待核部位和負責窗口，品質文件以指定簽認或補件狀態歸檔。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "下一班能從同一條軸線找出責任人",
+    "recoveryAcceptanceCriteria": "工務對圖記錄標註哪一版有效、對應何處、哪些表單需重查。鋼筋班與鋼構班都要能交代自己已完成的資料及未決項；施工、品質查驗及安全指派各自留下權責和時間。",
+    "defenseLayerNote": "文件查缺可由表格或檢索工具協助。原始圖面、核定版次與人員簽認仍要找指定窗口。上傳內部圖紙、構件資訊或承包資料前，先確認公司的處理權限。"
+  },
+  "payAndCerts": {
+    "title": "薪資先核施工場域，資格先核用途",
+    "summary": "臺灣職缺可同時寫鋼筋、模板或混凝土相關工作，也有鋼構廠內製作兼出差安裝的混合職務。投遞前，把職稱換成工位、出勤型態與驗收分工再問。",
+    "salaryHeading": "三張寬職群表怎麼問出自己的條件",
+    "salaryBody": "勞動部職類別薪資調查表 3 涵蓋全時受僱。民國 114 年 7 月經常性月薪與 113 年全年薪資所得，「鋼筋彎紮、模板及混凝土有關工作人員」平均新臺幣 42,021 元／55.9 萬元，「金屬結構預備及組合人員」40,944 元／51.3 萬元。營建表 8 合計依序 41,954 元／55.7 萬元、39,785 元／48.3 萬元。製造表 5 的金屬結構群合計 45,456 元／65.0 萬元。三表涵蓋範圍不同，無同城同級窄職差額。\n\n廠內受僱看固定月薪、加班與班別津貼。現地按日或點工，拆出勤、待料、停工及跨案移動給付。按工程計價的承攬另核材料、交通、工班和返工。混合職缺另分出差食宿與假日出工。\n\n同城同級套用同一出勤情境，月薪算保障月數，日薪按有薪工日，另列加班與外點有條件給付。比較年保底、實際工時和自付成本。",
+    "certs": [
+      {
+        "name": "鋼筋技術士丙級",
+        "officialScope": "勞動部鋼筋職類規範以識圖、加工、組立等為檢定內容。115 年技檢手冊列鋼筋 01800 丙級的受理梯次，甲、乙級自 106 年起停辦。報名前以當年檢定簡章和報名狀態確認。",
+        "workplaceBoundary": "面談可用檢定說明學過的圖面與工作物。圖面更改、工地自主檢查覆核及可否澆置，要看工程責任分配及查驗紀錄。",
+        "verificationTips": "請雇主說明丙級是錄取條件、加分、進用後輔導還是與職缺無關，另外確認保險、工地教育和實際輪班。",
+        "officialLinks": [
+          {
+            "label": "鋼筋職類技術士技能檢定規範",
+            "href": "https://ws.wda.gov.tw/Download.ashx?n=6Yu8562L6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE1L3JlbGZpbGUvMTAyMzkvOTkwNzkvM2JkN2IxMzktZDQ5Zi00MzVhLWE0ODUtMGQ5MmYwMTk4NDJjLnBkZg%3D%3D#page=1"
+          },
+          {
+            "label": "115 年技檢手冊第 29 頁",
+            "href": "https://ws.wda.gov.tw/Download.ashx?n=MTE15bm05oqA6KGT5aOr5oqA6IO95qqi5a6a54K65rCR5pyN5YuZ5omL5YaKLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTA2NTYvNDQ4MS8wMTg3NWFjNi00MjllLTQzOGUtYjQwMS04ZWM4MmRmNmZiNGQucGRm#page=29"
+          }
+        ]
+      },
+      {
+        "name": "鋼構組配作業主管",
+        "officialScope": "《營造安全衛生設施標準》第 149 條規定適用於特定鋼構施工，包括高度五公尺以上的鋼構建築物或鐵塔等柱狀構造物，以及高度五公尺以上或跨距三十公尺以上的金屬構材橋梁上部結構，另有條文明列的起重機、導軌塔和金屬施工構臺類型。雇主指派主管並與規定的教育訓練相銜接。",
+        "workplaceBoundary": "主管的法定指揮及安全責任在適用工作發生時確認。一般構件組配、廠內製作及工程驗收各有自己的工作要求。",
+        "verificationTips": "問該工位要擔任主管、配合主管還是做廠內製件，進場前誰確認訓練與實際指派。法規履歷與任何技術士技能證明分開記。",
+        "officialLinks": [
+          {
+            "label": "營造安全衛生設施標準第 148 至 149-1 條",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060014"
+          },
+          {
+            "label": "職業安全衛生教育訓練規則第 10 條",
+            "href": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=10&id=FL015022"
+          }
+        ]
+      },
+      {
+        "name": "鋼構工程銲工技能核可",
+        "officialScope": "國土署鋼結構施工規範銲接章包含施工廠商的程序規範書及適用的銲接工位。屬於此類的真實工作，須逐案核實適用規格與可接受的技能證明。",
+        "workplaceBoundary": "擅長銲接可用於廠內或指定工位，鋼柱安裝、高強度螺栓及接合品質查驗仍按工程範圍與授權。職缺若另要求銲接技術士，按所列職類與級別查證。",
+        "verificationTips": "投交前請對方說明工位、接合件、資格交驗、專案適用規範和監造簽認程序。",
+        "officialLinks": [
+          {
+            "label": "國土署鋼結構施工規範銲接章",
+            "href": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/law/35001-4.pdf#page=30"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "拿雇主的同一份職缺把條件補齊",
+    "interviewChecklistQuestions": [
+      {
+        "label": "工作比重",
+        "question": "能否列出最近四週在場內加工、工地組立及出場查驗的工作日數，哪一類需自行出差？"
+      },
+      {
+        "label": "帶班與簽認",
+        "question": "現行圖更新後，受派填自檢表的是誰，品管、工地代表和監造各在哪一點核認？"
+      },
+      {
+        "label": "計薪依據",
+        "question": "補班、移場、在場待料及停工怎麼進薪資單，廠內與工地是否各用不同辦法？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "挑兩項想做的交付和兩項可以承擔的條件",
+    "summary": "先選會促使你想上手查資料的工作。接著確認哪種工地分工、監督方式與作息可接受。薪資和訓練資訊帶到面談逐項補齊。",
+    "skillsHeading": "圖面和交班技能",
+    "skillsOptions": [
+      {
+        "id": "bar-doc",
+        "track": "roleA",
+        "label": "想讀配筋和料單",
+        "summary": "把區段、配筋圖與料件標記放在同一份自檢索引。",
+        "interviewQuestions": [
+          "看誰解釋配筋圖與現場條件碰到一起時如何上報？",
+          "新人先做標籤、量測紀錄還是工地收料？"
+        ]
+      },
+      {
+        "id": "steel-index",
+        "track": "roleB",
+        "label": "想追構件和接合文件",
+        "summary": "用構件號和安裝圖版反查接合附件。",
+        "interviewQuestions": [
+          "進場交接用出貨件號還是現地柱號？",
+          "銲道或螺栓紀錄如何回填到本件的圖面版本？"
+        ]
+      },
+      {
+        "id": "mismatch",
+        "label": "想查明錯版來源",
+        "summary": "按區段或件號留存版本與待覆核欄。",
+        "interviewQuestions": [
+          "遇錯區或錯版附件，由誰退件和追新檔？"
+        ]
+      }
+    ],
+    "conditionsHeading": "場域與排程",
+    "conditionsOptions": [
+      {
+        "id": "soil-site",
+        "track": "roleA",
+        "label": "能隨區段工作",
+        "summary": "能接受交班緊接模板或澆置排程，遇換區能重對圖版。",
+        "interviewQuestions": [
+          "基礎、樓層或土木工作區是否常換，交通由誰安排？",
+          "停工和待工如何記錄？"
+        ]
+      },
+      {
+        "id": "shop-field",
+        "track": "roleB",
+        "label": "能按廠內和現地分工輪替",
+        "summary": "可配合廠內出貨或工地輪調，先核實所需授權和出差。",
+        "interviewQuestions": [
+          "是否要求操作吊車、從事銲接或擔任作業主管，分開查資格及津貼？",
+          "遇雨或交料推遲時，管理者怎麼通知與填報工時？"
+        ]
+      },
+      {
+        "id": "wait-pay",
+        "label": "能接受查驗等待",
+        "summary": "等候到貨、查驗或停工時仍需依班別交接。",
+        "interviewQuestions": [
+          "待料或等待查驗怎麼調班和計薪？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "上次你們發現介面圖改版，前後班最先調整了哪張紀錄？",
+      "能給空白表或已去識別範例，讓我看新人會負責哪些欄嗎？"
+    ],
+    "crossTrackNote": "若對兩軌都有興趣，可選土木基礎工班和鋼構廠各找一個職缺，拿同樣的工作時間、文書與核可問題比較。也可另看材料加工、製圖或品管，試比各工位的主要交付。",
+    "offlinePrintHint": "把「資料來源、當班紀錄、未決項、責任窗口」畫成四欄，面談後用職缺資料補上，保留面談日期。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "用紙上文件交接基礎與鋼柱",
+    "summary": "任選一軌，約五分鐘。依離線卡寫紙上交班。公開表用來看欄名，題卡資料僅用於核對記錄。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開表單參考：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "環境部鋼筋自主檢查表",
+        "href": "https://eag.moenv.gov.tw/datapdf/Template/115%E5%B9%B4%E5%B7%A5%E7%A8%8B%E6%96%BD%E5%B7%A5%E6%9F%A5%E6%A0%B8%E5%B8%B8%E8%A6%8B%E7%BC%BA%E5%A4%B1%E6%94%B9%E5%96%84%E5%BB%BA%E8%AD%B0%E5%8F%83%E8%80%83%E6%89%8B%E5%86%8A.pdf#page=20",
+        "note": "在第 20 頁找檢查時機與結果欄，數字以題卡為準。"
+      },
+      {
+        "label": "海委會鋼構查核項",
+        "href": "https://www.oac.gov.tw/filedownload?file=downlod/202605151542110.pdf&filedisplay=115%E5%B9%B4%E6%9F%A5%E6%A0%B8%E8%A8%88%E7%95%AB-V3%E5%85%A8-1150511-%E5%89%AF%E4%B8%BB%E5%A7%94%E6%89%B9%E7%A4%BA.pdf&flag=doc#page=38",
+        "note": "在第 38 頁看構件和銲道欄位，依題卡交班。"
+      }
+    ],
+    "factSummaryHeading": "模擬資料卡：",
+    "factSummary": "A 卡標記基礎 H7、配筋圖 F3 版，時間 10:20。自主檢查表標出本班共追三類紀錄：間距欄已有 H7-F3 紀錄，鋼筋續接器欄也有 H7-F3 紀錄，保護層欄的附件只有其他區段 H8。班長已准受派記錄員填可核的兩欄，品管人員覆看缺欄及新附件。案例沒有澆置核可。B 卡標記鋼柱 P4、安裝圖 S2 版，時間 14:45。三類應追附件是構件標記、螺栓接合文件、銲道檢查紀錄。前兩類寫 P4-S2，最後一張寫 P4-S1。安裝領班可審閱交班，指定紀錄員可向品管追本版銲道資料。工程查驗人未簽放行。兩卡取當區或當件且圖版相同的資料才算已核。",
+    "taskA": {
+      "title": "交澆置前待補的紀錄",
+      "instruction": "把區段、圖版和時間放在便條開頭。列本區同版已核類數及應核類數，說清哪些查得到、哪一種附件不能拿到本區使用。交代班長核可、由誰登錄及由誰看補件。保留澆置狀態。"
+    },
+    "taskB": {
+      "title": "交鋼柱本版接合附件",
+      "instruction": "寫清鋼柱號、圖版和時間，報當件同版已核類數及應核類數。指出可以對回的附件及版本不合的一份，寫明哪個角色審閱、誰追查，保留未取得的放行狀態。"
+    },
+    "rubricTitle": "交班能不能直接交到下一位手上",
+    "rubricHeading": "交班檢核條件：",
+    "rubricPassRule": "選一軌作答。兩項共用以及所選軌的兩項條件均符合才通過。",
+    "rubricItems": [
+      "共用：寫出該卡的時間、區段或件號、圖版以及已核類數／應核類數。",
+      "共用：審閱和實際填報或追件者分開，可從資料辨認角色。",
+      "A軌：間距及續接器可登錄，H8 附件不能補 H7 保護層。",
+      "A軌：交品管覆看缺欄，保留澆置未核。",
+      "B軌：構件標記及螺栓文件相符，銲道附件的 S1 版不能補 S2。",
+      "B軌：交領班審閱、指定人向品管追本版，保留查驗未放行。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "10:20，在 H7 配筋圖 F3 版的三類紀錄中，間距和鋼筋續接器均有本區本版的附件，已核 2／3 類。保護層附件屬 H8，不能代填 H7，這一欄仍缺。班長已准受派記錄員只登錄兩欄。缺欄及後續取得的新附件由品管覆看。尚未收到准予澆置的核可，交下一班時保留待核。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "14:45，鋼柱 P4 安裝圖 S2 版應追三類附件，構件標記和螺栓接合文件均為當件當版，已核 2／3 類。現有銲道紀錄雖寫 P4，使用的是 S1 版，不能補進本版。交安裝領班審閱，指定紀錄員向品管追本版銲道資料。工程查驗人還未簽放行，不能把附件核對寫成通過查驗。"
+  },
+  "tools": {
+    "title": "用一個入口整理面談要驗的工作",
+    "summary": "想先理解偏好，可看任務興趣。已有職缺時，先把版次、帶班與工時計法寫成能帶去面談的問題。",
+    "cards": [
+      {
+        "id": "interest",
+        "tone": "neutral",
+        "badge": "探索興趣",
+        "meta": "何倫興趣測驗 60 題",
+        "title": "了解自己偏好的施工任務",
+        "description": "比較看圖查核、實地組立與追蹤異常等任務。",
+        "purposeHint": "搭配各工地的實際分工。",
+        "ctaLabel": "開始興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "style",
+        "tone": "accent",
+        "badge": "整理選職條件",
+        "meta": "職業測試 94 題",
+        "title": "比較想待的工作場域",
+        "description": "把工廠、土木工地和高處安裝的班表與工作方式一併考慮。",
+        "purposeHint": "另向雇主查安全條件。",
+        "ctaLabel": "查看職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "tone": "roleA",
+        "badge": "看相鄰職務",
+        "meta": "職業對比",
+        "title": "再比較模板、銲接或查驗任務",
+        "description": "選兩個有興趣的工位看各自要維持哪些紀錄。",
+        "purposeHint": "用工位交付對照職稱。",
+        "ctaLabel": "選兩個職業",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "tone": "roleB",
+        "badge": "帶去面談",
+        "meta": "職業探索工作表",
+        "title": "整理證照與計薪問題",
+        "description": "記下適用規範、進場負責人、計薪和廠內輪調。",
+        "purposeHint": "詢問時用具體工地事件舉例。",
+        "ctaLabel": "開啟工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩份職業檔案",
+    "profileLinks": [
+      {
+        "label": "鋼筋工",
+        "href": "/zh-TW/career/jobs/reinforcing-iron-and-rebar-workers"
+      },
+      {
+        "label": "鋼結構鐵工",
+        "href": "/zh-TW/career/jobs/structural-iron-and-steel-workers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "concrete",
+      "question": "鋼筋工和鋼結構鐵工會同處一座建築嗎？",
+      "answer": "會遇到同案分工，例如鋼構廠房仍用鋼筋混凝土地基。鋼筋班依配筋圖與自主檢查表記錄澆置前看得到的部位；安裝班用柱號、定位圖及附件找本件。基礎預埋和鋼柱的交界可請工務統整軸線和版次。遇到圖面不符，依各自提報流程及契約欄位留下疑義。"
+    },
+    {
+      "id": "rebar",
+      "question": "有鋼筋丙級能直接簽查驗或帶班嗎？",
+      "answer": "丙級可說明檢定過識圖、加工與組立能力。現場的班別帶領、工地安全、品管簽認和監造查驗依該工程的分工查證。請雇主提供職缺所列資格、工地教育及適用級別，並確認是否有新人到場督導與試用安排。"
+    },
+    {
+      "id": "site",
+      "question": "鋼構技術員職缺一定會到工地嗎？",
+      "answer": "工作內容可能在廠內看構件、預組與出貨，也可能以工地鋼骨、接合文件與配班為主。有些職缺把兩者合在一起。問最近一個案子的廠內工時、支援現地頻率、遠地食宿與名義工位，確認是否另列吊車操作、銲工技能核可或安全主管。"
+    },
+    {
+      "id": "safety",
+      "question": "鋼構組配作業主管是一張鋼構工證書嗎？",
+      "answer": "依法須按指定類型的作業及雇主指派判斷。遇到適用的鋼構施工，工地須確認法定安全職責和教育訓練。職位另列技能證明或工程品質簽認時，請雇主分列人員資格與專案責任。"
+    },
+    {
+      "id": "salary",
+      "question": "全時受僱薪資能換算我可能拿到的工地日薪嗎？",
+      "answer": "鋼筋出工看待料、停工與移場是否給付，鋼構查廠內底薪另計哪些外點和安裝津貼。問獨立讀配筋圖、對構件接合附件是否納入定級。若只搬料或抄件號，確認何時能進到自主檢查或接合紀錄。拿同城同級書面 Offer 折算相同有薪日與總工時的年保底，扣交通食宿，再單列承攬自付成本。"
+    },
+    {
+      "id": "fork",
+      "question": "做模具、模板或金屬加工能先試哪一軌？",
+      "answer": "習慣以圖面區段整理材料者，可先看鋼筋加工場或工地鋼筋班。已熟悉鋼材標記、製作與出貨者，先問廠內構件管理再看現地安裝。用一份匿名工作記錄說明如何追溯版次及報異常，再按工地條件補專業能力。"
+    },
+    {
+      "id": "tools",
+      "question": "2026 年的 AI 工具能替工班核對哪些資料？",
+      "answer": "可以拿已去識別的圖面索引或工時表試排版、抓缺欄，請責任人拿工程原件核回版次。公司若限制外傳圖說、構件或承包資訊，先確認可用的工具。接合工件是否合格、可否澆置和安全主管的指揮事項仍按現場權責處理。沒有用本題推估工地普及率、節省工時或品質改善。"
+    },
+    {
+      "id": "practice",
+      "question": "暫時不能進場，如何保留可面談的作品？",
+      "answer": "把公開自主檢查表與鋼構查核欄整理成空白紙卡，寫下公開出處，另做一份自訂版次資料。面談可用紙卡展示查缺和交班能力。工地教育、訓練與實作表現另依聘用及適用法規處理。",
+      "requiresPlugin": "thirtyDay"
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "四週紙面練習",
+    "title": "練可回查的圖面和交班作品",
+    "summary": "兩條路徑皆只使用公開規範、空白表和自訂工件識別，作品用資料訓練用途標明，讓面談者分辨查核筆記、待辦和正式簽認。練習與真實工地的施作、丈量與核可分開。",
+    "tracks": [
+      {
+        "id": "rebar-track",
+        "title": "沿區段做一份配筋交接頁",
+        "badge": "鋼筋工",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀水利署公開鋼筋規範範圍和環境部自檢表，畫一張資料樹。列配筋圖、鋼筋續接器和保護層欄來自哪個原件，表末留出品管核認欄。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "自擬兩個鋼筋工作區和一張更新通知，給每個區記上圖號和表單日期。再做一個行列檢查，找出誤夾到別區的自檢單，寫出向工務查問的方式。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "用臺北市公開規範理解自主檢查、工地代表及監造的相鄰節點。把三種角色從「可填表」「須覆核」「依契約查驗」分欄，或註明此案未知。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "完成一頁試做報告，附來源頁碼、值得面談的異常案例與用人問題。請同伴單看紙頁時指出哪些欄已補、下班前要找誰核版。"
+          }
+        ]
+      },
+      {
+        "id": "steel-track",
+        "title": "沿構件做一份接合附件索引",
+        "badge": "鋼結構鐵工",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀國土署鋼構施工規範章節與海委會公開查核表，整理從製作、預組、運送到現地的紙面證據，分開構件標記和接合查驗。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "自擬一張鋼柱和鋼梁的裝車清單，給三個構件配自訂圖版。把不同批次的佐證分裝，做一張可以由構件號反找附件的索引。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "閱讀鋼構組配作業主管條文，整理適用場域、法定指派和品質核准角色問題。依作品列出工地要再找誰確認，以及可以交給領班審閱的欄。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "提出兩份橫跨工廠和工地的職缺問題，一份核出勤、一份核專案技能採認。請同伴沿著你的索引讀回版次、尚缺證據及後續聯絡窗口。"
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "固定職業與臺灣招募樣本",
+      "links": [
+        {
+          "label": "O*NET 鋼筋工固定職業",
+          "href": "https://www.onetonline.org/link/custom/47-2171.00"
+        },
+        {
+          "label": "O*NET 鋼結構鐵工固定職業",
+          "href": "https://www.onetonline.org/link/details/47-2221.00"
+        },
+        {
+          "label": "台灣就業通鋼筋捆紮職缺",
+          "href": "https://job.taiwanjobs.gov.tw/internet/index/JobDetail.aspx?EMPLOYER_ID=917367&HIRE_ID=14015299&R2=5",
+          "note": "樣本可能兼模板相關分工。"
+        },
+        {
+          "label": "台灣就業通廠內鋼構技術員",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/index/jobDetail.aspx?EMPLOYER_ID=2390711&HIRE_ID=14658639&R2="
+        },
+        {
+          "label": "台灣就業通廠房鋼骨安裝",
+          "href": "https://job.taiwanjobs.gov.tw/internet/index/JobDetail.aspx?EMPLOYER_ID=384997&HIRE_ID=14667393&R2=11"
+        },
+        {
+          "label": "台灣就業通廠內製作與安裝職缺",
+          "href": "https://job.taiwanjobs.gov.tw/internet/index/jobDetail.aspx?EMPLOYER_ID=2468565&HIRE_ID=11227847&R2=5"
+        }
+      ]
+    },
+    {
+      "id": "field-doc",
+      "title": "工程文件與查核欄位",
+      "links": [
+        {
+          "label": "經濟部水利署鋼筋施工規範",
+          "href": "https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9334&s=10757"
+        },
+        {
+          "label": "環境部查核手冊自主檢查表",
+          "href": "https://eag.moenv.gov.tw/datapdf/Template/115%E5%B9%B4%E5%B7%A5%E7%A8%8B%E6%96%BD%E5%B7%A5%E6%9F%A5%E6%A0%B8%E5%B8%B8%E8%A6%8B%E7%BC%BA%E5%A4%B1%E6%94%B9%E5%96%84%E5%BB%BA%E8%AD%B0%E5%8F%83%E8%80%83%E6%89%8B%E5%86%8A.pdf#page=20"
+        },
+        {
+          "label": "臺北市工程施工規範查驗",
+          "href": "https://www.laws.taipei.gov.tw/law/LawSearch/LawExport/FL103224?date=20250715&type=2#page=19"
+        },
+        {
+          "label": "桃園市鋼筋施工檢驗程序",
+          "href": "https://ws.tycg.gov.tw/001/Upload/69/relfile/9946/1052/f04f2976-9317-480b-93fe-88c5ae908801.pdf#page=16"
+        },
+        {
+          "label": "國土署鋼結構施工規範",
+          "href": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/157"
+        },
+        {
+          "label": "海委會鋼構施工查核項",
+          "href": "https://www.oac.gov.tw/filedownload?file=downlod/202605151542110.pdf&filedisplay=115%E5%B9%B4%E6%9F%A5%E6%A0%B8%E8%A8%88%E7%95%AB-V3%E5%85%A8-1150511-%E5%89%AF%E4%B8%BB%E5%A7%94%E6%89%B9%E7%A4%BA.pdf&flag=doc#page=38"
+        },
+        {
+          "label": "工程施工查核小組作業辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070080"
+        },
+        {
+          "label": "經濟部工程查核改善案例",
+          "href": "https://www.moea.gov.tw/Mns/cnc/content/ContentMenu.aspx?menu_id=10348"
+        }
+      ]
+    },
+    {
+      "id": "qual",
+      "title": "檢定及作業授權",
+      "links": [
+        {
+          "label": "營造安全衛生設施標準",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060014"
+        },
+        {
+          "label": "職業安全衛生教育訓練規則",
+          "href": "https://laws.mol.gov.tw/FLAW/FLAWDOC01.aspx?flno=10&id=FL015022"
+        },
+        {
+          "label": "鋼筋檢定職類規範",
+          "href": "https://ws.wda.gov.tw/Download.ashx?n=6Yu8562L6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE1L3JlbGZpbGUvMTAyMzkvOTkwNzkvM2JkN2IxMzktZDQ5Zi00MzVhLWE0ODUtMGQ5MmYwMTk4NDJjLnBkZg%3D%3D#page=1"
+        },
+        {
+          "label": "115 年度技檢手冊",
+          "href": "https://ws.wda.gov.tw/Download.ashx?n=MTE15bm05oqA6KGT5aOr5oqA6IO95qqi5a6a54K65rCR5pyN5YuZ5omL5YaKLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTA2NTYvNDQ4MS8wMTg3NWFjNi00MjllLTQzOGUtYjQwMS04ZWM4MmRmNmZiNGQucGRm#page=29"
+        },
+        {
+          "label": "鋼結構施工規範銲接章",
+          "href": "https://www.nlma.gov.tw/filesys/file/chinese/publication/law/law/35001-4.pdf#page=30"
+        }
+      ]
+    },
+    {
+      "id": "wage",
+      "title": "勞動部職類別薪資調查",
+      "links": [
+        {
+          "label": "表 3 全時受僱寬職群",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods"
+        },
+        {
+          "label": "表 5 製造業職類",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435005.ods"
+        },
+        {
+          "label": "表 8 營建業職類",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435008.ods"
+        }
+      ]
+    }
+  ]
+}

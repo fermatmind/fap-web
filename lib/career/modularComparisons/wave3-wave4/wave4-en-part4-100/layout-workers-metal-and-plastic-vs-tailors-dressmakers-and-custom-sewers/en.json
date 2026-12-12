@@ -1,0 +1,649 @@
+{
+  "pairId": "layout-workers-metal-and-plastic-vs-tailors-dressmakers-and-custom-sewers",
+  "locale": "en",
+  "title": "Layout Workers vs. Tailors: Mark a Workpiece or Make a Garment Fit?",
+  "shortTitle": "Layout Workers vs. Tailors",
+  "description": "Compare U.S. metal and plastic layout work and tailoring by the object you deliver, working conditions, training, pay and a paper practice task.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Picture someone pointing to a mark on a steel plate and someone looking in the mirror at a jacket sleeve. Both have to translate a dimension into a visible mark. The person receiving that mark is waiting for a different result in each case.\n\nA metal and plastic layout worker marks reference points and dimensions on stock or a part for the next production assignment. A tailor, dressmaker or custom sewer makes, repairs or adjusts a garment so it serves the wearer’s agreed purpose and fit. Choose layout if you want a drawing and a production workpiece to define the handoff. Consider tailoring if you want fitting, fabric and customer conversation to guide the finished item.",
+    "roleA": {
+      "badgeTitle": "Transfer the drawing onto a part",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Layout fabricator, layout fitter, layout technician",
+      "keywords": "shop drawing, height gauge, stock tag"
+    },
+    "roleB": {
+      "badgeTitle": "Deliver the garment and its fit",
+      "riasecLabel": "Holland RAC",
+      "aliases": "Alterations sewer, custom tailor, custom dressmaker",
+      "keywords": "fitting, alteration ticket, garment tag"
+    },
+    "interviewBoundaryTitle": "Ask about a recent task",
+    "interviewBoundaryQuestions": [
+      "When a drawing changes during the shift, which workpiece would I own and how do I identify what the receiving crew can rely on?",
+      "Would my role include the first fitting, the sewing assignment, the final fitting or a separate set of those responsibilities?"
+    ],
+    "riasecBoundaryNote": "Holland describes interests. A decision about skills or employment needs actual assignments, training and conditions."
+  },
+  "topology": {
+    "title": "Two dimensions, two kinds of proof",
+    "summary": "A drawing dimension belongs to a part and a stated reference. A fitting measure belongs to a garment and to its current wearer or order. Keep each record attached to its own object.",
+    "ariaLabel": "Workpiece layout and garment fitting as two separate paper handoffs",
+    "leftZoneTitle": "Layout worker",
+    "leftSteps": [
+      {
+        "title": "Find the issued reference",
+        "detail": "Connect the part or stock tag to the correct sheet and revision. Similar pieces can carry different instructions."
+      },
+      {
+        "title": "Account for the marked part",
+        "detail": "Record which workpiece the marks represent, and name the reference if another worker needs to verify the transfer."
+      },
+      {
+        "title": "Route the discrepancy",
+        "detail": "If the note and tag disagree, send that specific question to the drawing or production owner. The next station receives a clear status, with any decision still pending called out."
+      }
+    ],
+    "centerZoneTitle": "The record follows its object",
+    "upperBridge": {
+      "title": "Read the active evidence",
+      "line1": "A drawing can be replaced by a later revision.",
+      "line2": "A written change can supersede an earlier fitting note."
+    },
+    "lowerBridge": {
+      "title": "Send the item to the right owner",
+      "line1": "The material handoff keeps the production decision separate.",
+      "line2": "The fitting handoff preserves the agreement and pickup status."
+    },
+    "rightZoneTitle": "Tailor or custom sewer",
+    "rightSteps": [
+      {
+        "title": "Identify the garment and purpose",
+        "detail": "Match the garment tag to the alteration ticket, or start from the agreed requirements for a custom item. A repair and a new garment are different assignments."
+      },
+      {
+        "title": "Translate the fitting into a record",
+        "detail": "Separate the observation about fit from the agreed service, price and due date. A change needs to remain visible to the person taking over."
+      },
+      {
+        "title": "Check before handoff",
+        "detail": "Connect the garment and its latest note to the person responsible for the next fitting, quality check or customer conversation. Do not infer acceptance from an appointment date."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the duties you would do repeatedly",
+    "summary": "The first four rows show everyday tasks and conditions. Open the last three for entry, approval and pay details.",
+    "roleAColumn": "Metal and plastic layout workers",
+    "roleBColumn": "Tailors, dressmakers and custom sewers",
+    "expandButtonLabel": "Show 3 more rows for entry, approval and pay",
+    "collapseButtonLabel": "Hide entry, approval and pay",
+    "hybridRoleNote": {
+      "prefix": "A Texas fitter and fabricator job includes both layout and further shop work. ",
+      "linkLabel": "Read the Red Dot Buildings example",
+      "href": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4340793/50d9b66f-0e38-4712-a2c0-934e5541ec5c",
+      "suffix": " to see which qualifications apply to that combination."
+    },
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "What leaves your hands",
+        "roleA": "A workpiece with marks and identifying information tied to the controlling drawing. A receiving worker should be able to tell which part and revision those marks refer to. Layout work belongs to an industrial production chain in this comparison, even if the vacancy title places it inside a wider fitting assignment.",
+        "roleB": "A garment fitted to a customer, changed or repaired to the agreed scope, or custom-made to the order. A recorded fitting or alteration ticket lets another worker track what was offered and what remains open. The wearer’s fit, use and acceptance are distinct from finishing the task on the shop schedule.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Shop drawing, height gauge, scribe, square, and material such as sheet, plate or other stock. A part tag is a record of which item you are handling. These are tools for physical references and handoffs, so the identity of the sheet and part matters alongside the stated dimension.",
+        "roleB": "Flexible tape for recording fit, pins and sewing tools, fabric and an alteration ticket. The garment tag identifies the item. Seam allowance is the extra material included between a seam and the fabric edge. It can constrain what is possible, while fabric drape and the wearer’s priorities also affect a fit decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Where the work is hired",
+        "roleA": "Structural fabricators, shipbuilding and related production shops can use layout skills. A dedicated marking role differs from a full-time fitter and fabricator who has to own a wider part of the job. Texas and Alliance employer samples show that a layout duty can sit in that wider role. Read the shop or project work before choosing.",
+        "roleB": "Look at alterations studios, garment-care businesses, bridal teams, retail tailoring or custom shops. An Indiana and Michigan provider lists uniforms, everyday repairs, formalwear and client fittings. A New York studio advertised a full-time mid-career tailor role with production targets and reporting of re-alterations to its front desk.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "What can make the work a poor fit",
+        "roleA": "A facility may involve standing, stock handling and protective equipment, with attention split between your part and the progress of a crew. Alliance’s role states lifting and standing requirements. A company can count shift coverage differently across sites; ask which hours and conditions this specific opening expects rather than relying on its title.",
+        "roleB": "Detailed work at a fitting bench or sewing station can involve extended sitting or standing and attention to fabric and small details. A customer needs confidence in the result and may change an expectation late. A retail studio may track throughput alongside work quality. Ask who handles customer concerns, second fittings and compressed deadlines.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and skill evidence",
+        "roleA": "The BLS entry profile points to a high school diploma or equivalent and moderate-term on-the-job training. Actual fitter openings can require previous fabrication experience. Drawing reading, a clear part reference and supervised practice can make job readiness visible. Ask whether a broader shop role expects skills you would not use in a dedicated layout assignment.",
+        "roleB": "BLS lists no formal educational credential as the typical entry profile for this occupation and moderate-term on-the-job training. Individual roles can set a substantial experience bar. The New York atelier sample requires at least five years of alteration tailoring experience. Optional classes and supervised shop work can help you build demonstrable skills.",
+        "defaultVisible": false
+      },
+      {
+        "id": "approval",
+        "dimension": "Who can accept or change the work",
+        "roleA": "A worker can report conflicting tags or drawing versions and prepare a handoff within the assigned authority. The designated owner confirms the approved reference. A checked record does not authorize a design change or release a workpiece when another approval still controls those decisions.",
+        "roleB": "A tailor can report a fit issue, document agreed scope and route a change in time or work to the responsible lead. In a shop with a separate front desk, customer communication can pass through that role. Completion of the internal service record and confirmation that the customer accepts the fit can be separate events.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay",
+        "dimension": "How to read the payment terms",
+        "roleA": "Hourly base, guaranteed productive or training hours and written premiums can drive offer value. A fitter’s base may reflect a broader set of duties than workpiece layout. Ask for the actual grade and what qualifies for its next review. A higher posted hourly rate can be worth less after fewer paid weeks and higher travel costs.",
+        "roleB": "An employee may be paid an hourly wage even if the shop charges the customer by garment or service. A self-employed tailor’s receipts must also cover supplies, unpaid appointment time and business costs. Compare an employee offer as wages and use an expense-and-hours calculation for an independent service.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A uniform order creates two unrelated exceptions",
+    "summary": "In a simulated distribution-center opening, metal locker plates and employee jackets are due the same week. A plate supplier and a tailoring desk both need to answer a status question. The documents never authorize work on the other item.",
+    "triggerLabel": "What changed: ",
+    "triggerBody": "A locker plate carries an older drawing reference than the current order, while a jacket’s latest fitting request is waiting for the service lead to confirm its written scope. A schedule can carry both issues without treating them as cleared.",
+    "triggerCaveat": "Use only simulated notes. Actual requirements, changes and releases belong to the people named in the real employer or shop procedure.",
+    "rows": [
+      {
+        "stage": "Plate order",
+        "roleLabel": "Layout worker",
+        "tone": "roleA",
+        "verifiedFacts": "The plate tag identifies the order but its reference differs from the current drawing register.",
+        "openGaps": "The controlling reference and plate disposition remain open.",
+        "actionAndApproval": "The layout lead reviews the discrepancy note. The assigned shop clerk records the approved note and routes it to the drawing owner."
+      },
+      {
+        "stage": "Jacket order",
+        "roleLabel": "Tailor",
+        "tone": "roleB",
+        "verifiedFacts": "A current garment tag and a recent fitting note can be identified separately.",
+        "openGaps": "The change scope and due date still need the service lead’s decision and agreement where required.",
+        "actionAndApproval": "The alterations lead approves the status note for the order. The service clerk records it and routes the open choice to the authorized person."
+      },
+      {
+        "stage": "Receiving records",
+        "roleLabel": "Production and service leads",
+        "tone": "roleB",
+        "verifiedFacts": "The plate and garment now have two named records, each tied to its own object.",
+        "openGaps": "The status updates leave industrial release and customer agreement separate.",
+        "actionAndApproval": "Send the verified reference or approved service decision and identify who must act next. A due date alone does not resolve either exception."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What evidence closes the note",
+    "recoveryAcceptanceCriteria": "The recipient can match each note to its specific item, identify the version or date that governs, see who approved the note and find any separate decision still required. Each record has its own recorder and visible unresolved status until the proper owner supplies new evidence.",
+    "defenseLayerNote": "A production record can demonstrate traceability. A fitting record can demonstrate what was asked for or approved. The evidence alone does not prove that a part can move or a garment has been accepted."
+  },
+  "payAndCerts": {
+    "title": "Put wage rates, paid time and training on one calendar",
+    "summary": "National employee percentiles help you locate reported wages. A comparison of actual offers also depends on employment terms and cost.",
+    "salaryHeading": "May 2025 national employee wage distributions",
+    "salaryBody": "The reported wage ranges overlap, and layout is higher at each of the five matched percentile points. For example, the tailor 90th percentile of $30.61 an hour exceeds the layout 25th percentile of $24.48. May 2025 U.S. OEWS 10th, 25th, 50th, 75th and 90th percentiles are $19.22, $24.48, $30.71, $38.21 and $45.12 an hour for metal and plastic layout workers, and $14.38, $16.94, $20.02, $24.14 and $30.61 for tailors, dressmakers and custom sewers. Annual estimates in that order are $39,980, $50,910, $63,870, $79,470 and $93,860 for layout, and $29,920, $35,230, $41,640, $50,200 and $63,670 for tailoring. Both are separate detailed national employee estimates from the same period, so the median differences of $10.69 hourly and $22,230 annually are descriptive comparisons. OEWS excludes self-employed workers, overtime premiums, shift differentials and employer benefit costs.\n\nA shop can pay layout as hourly work under a fitter or another grade and specify different hours or premiums by assignment. Red Dot’s fitter listing describes skill and experience as pay factors without quoting a rate. At an alterations studio the hourly wage may reflect the role, skill mix and guarantees written into the offer. The New York studio example describes a full-time hourly opening without a numeric rate. A shop’s per-garment quote reflects the scope of a service, while a worker’s hourly offer or an independent business’s expenses affect personal earnings in different ways.\n\nUse two simulated offers in one commuting area. Layout at $29 for 1,500 paid straight-time hours gives $43,500. After $1,800 in unreimbursed travel it leaves $41,700. Tailoring at $23 for 1,850 paid hours gives $42,550. After $650 in unreimbursed travel it leaves $41,900. These assumptions leave tailoring $200 ahead before tax and benefits. A paid apprenticeship and an optional course can impose different first paid dates and out-of-pocket costs. Build a five-year comparison one year at a time with each offer’s guaranteed hours, scheduled rates, unreimbursed expenses, tuition or training costs, and any unpaid or borrowed time you actually expect. Mark assumptions and verify them before treating the totals as predictable.",
+    "certs": [
+      {
+        "name": "Registered apprenticeship and sponsor terms",
+        "officialScope": "The U.S. Department of Labor describes registered apprenticeship as paid work with mentoring, related instruction, progressive wages and a recognized completion credential. O*NET names Lay-Out Worker I and Shipfitter as example occupations approved for this route.",
+        "workplaceBoundary": "A sponsor determines entry and the role you learn. Registered completion does not tell a fabricator who may approve its drawings or which job grade it offers.",
+        "verificationTips": "Ask for the sponsor’s current outline, wage steps, hours and expected assignments. An occupational title alone does not establish a current place.",
+        "officialLinks": [
+          {
+            "label": "U.S. DOL · Registered Apprenticeship",
+            "href": "https://www.apprenticeship.gov/employers/registered-apprenticeship-program"
+          },
+          {
+            "label": "O*NET · Metal and plastic layout workers",
+            "href": "https://www.onetonline.org/link/summary/51-4192.00"
+          }
+        ]
+      },
+      {
+        "name": "A tailoring course and a shop’s requirements",
+        "officialScope": "FIT’s continuing studies program with Nordstrom provides an in-person custom alterations and tailoring course with a completion certificate. The alts mid-career role instead lists at least five years of alteration tailoring experience.",
+        "workplaceBoundary": "A course certificate signals completed training. Each shop decides whether course work, an assessment or actual customer experience meets its hiring needs.",
+        "verificationTips": "Ask which prior work counts and which garments or fitting responsibilities the role gives you. Verify the course schedule and cost with the provider.",
+        "officialLinks": [
+          {
+            "label": "FIT · Custom alterations and tailoring training",
+            "href": "https://www.fitnyc.edu/academics/academic-divisions/ccps/index.php"
+          },
+          {
+            "label": "FIT · Noncredit certificates and course catalog",
+            "href": "https://www.fitnyc.edu/academics/academic-divisions/ccps/noncredit/index.php"
+          },
+          {
+            "label": "alts · New York City tailor job",
+            "href": "https://alterationspecialists.applytojob.com/apply/Rz3tT4ucEc/Tailor"
+          }
+        ]
+      },
+      {
+        "name": "Approval belongs to a defined role",
+        "officialScope": "AISC’s structural-steel example identifies shop drawing versions and designated project review. Retail service records can assign a user, store notes and show service status.",
+        "workplaceBoundary": "Neither a metal shop job title nor a tailoring certificate sets the employer’s signing authority. The person approving a drawing and the person authorizing a customer change depend on different assignments.",
+        "verificationTips": "Ask for a public or redacted example that shows what you prepare and what the authorized person actually approves.",
+        "officialLinks": [
+          {
+            "label": "AISC · Structural steel approval documents",
+            "href": "https://www.aisc.org/globalassets/aisc/publications/standards/a303-22w.pdf#page=40"
+          },
+          {
+            "label": "Lightspeed X-Series · Managing service records",
+            "href": "https://x-series-support.lightspeedhq.com/hc/en-us/articles/25533754790683-Managing-services"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Bring these questions to an employer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Paid work",
+        "question": "Which hours spent in training, fittings, rework or between orders are paid?"
+      },
+      {
+        "label": "Progression",
+        "question": "What evidence earns more responsibility or a higher rate in this shop?"
+      },
+      {
+        "label": "Acceptance",
+        "question": "If the customer or production team disputes the latest reference, who makes and records the decision?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks on paper",
+    "title": "Try four different records before choosing a track",
+    "summary": "Create every example with invented identifiers. Use the public sources for format ideas and keep all real records, physical work and personal measurements out of your portfolio.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "tone": "roleA",
+        "title": "Workpiece layout portfolio",
+        "badge": "Layout track",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Create three simulated plate tags and two drawing IDs. Put them in a one-page item register with revision and receiver for each. Check that each line can be followed to exactly one assigned drawing."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draw a compact revision card for two copies of one shop drawing. Give each an issue date and status, with one replaced by the other. Submit a version comparison that identifies the controlling record and one question for its owner."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Invent a missing tag, an old sheet and a conflicting recorded dimension as three separate cases. Create a short routing chart naming the requested review and responsible owner for each. Keep any decision you cannot document open."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Draft two sample shop offers with rate, annual paid hours, unreimbursed travel and any promised premium, shown on separate lines. Produce a one-page comparison calculating both base cash totals less travel and showing the difference if a stated premium never starts."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "tone": "roleB",
+        "title": "Tailoring service portfolio",
+        "badge": "Garment track",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Create a simulated service menu for one repair and one fitted garment. Produce an intake card for each with garment ID, requested result, due date and one detail still to confirm. Check that a reader could tell the two items apart without a customer name."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Invent a retailer ticket and a custom service ticket with different approval owners. Associate two dated notes with each and produce a handoff table that identifies which change would need a new decision in each shop."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a simulated week of six appointments and two follow-up requests. Draft a schedule showing each item’s next contact and due date. Flag one conflict and give a realistic next date without promising a customer decision."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make one employee offer and one independent service scenario. Supply written paid hours and rate for the employee and invented receipts, supplies, appointment and unpaid admin time for the service. Submit two pre-tax cash calculations and name one assumption that could change your choice."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate your curiosity from your conditions",
+    "summary": "Use these separate checks to decide what you want to practice and which job conditions you need to see for yourself.",
+    "skillsHeading": "Skills to verify",
+    "skillsOptions": [
+      {
+        "id": "match-drawing",
+        "track": "roleA",
+        "label": "Read the right drawing",
+        "summary": "You can connect the part name to a controlling reference before you summarize it.",
+        "interviewQuestions": [
+          "When would I use the main drawing and when would I need its detail?"
+        ]
+      },
+      {
+        "id": "describe-disagreement",
+        "track": "roleA",
+        "label": "State a clear discrepancy",
+        "summary": "You can give a short report linking a revision conflict to a specific workpiece.",
+        "interviewQuestions": [
+          "Who owns a suspected mismatch between the drawing and the stock tag?"
+        ]
+      },
+      {
+        "id": "record-fit",
+        "track": "roleB",
+        "label": "Summarize a fitting request",
+        "summary": "You can translate a concern about fit into a clear service note without promising extra work.",
+        "interviewQuestions": [
+          "Who records the change when a customer decides that a fitting should be revised?"
+        ]
+      },
+      {
+        "id": "handoff-garment",
+        "track": "roleB",
+        "label": "Keep the ticket with the garment",
+        "summary": "You can point out which item and service a colleague is responsible for.",
+        "interviewQuestions": [
+          "What does the next worker need to see on an alteration ticket?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "shift-and-floor",
+        "track": "roleA",
+        "label": "Check the shop pace and shift",
+        "summary": "Noise, recovery time and shift availability affect whether you can enjoy the precision work.",
+        "interviewQuestions": [
+          "Which shift and work location would I cover for the first few months?"
+        ]
+      },
+      {
+        "id": "physical-layout",
+        "track": "roleA",
+        "label": "Review the handling demands",
+        "summary": "The size and weight of the actual stock can change your experience of the role.",
+        "interviewQuestions": [
+          "What lifting and handling support is provided during a normal shift here?"
+        ]
+      },
+      {
+        "id": "customer-pressure",
+        "track": "roleB",
+        "label": "Decide about customer contact",
+        "summary": "You may like fabric and fitting yet find time-sensitive conversations a poor fit.",
+        "interviewQuestions": [
+          "Who handles overlapping appointments, re-alterations or disputes over an agreed change?"
+        ]
+      },
+      {
+        "id": "close-work",
+        "track": "roleB",
+        "label": "Check the work position",
+        "summary": "Close visual work and long periods at a fitting bench or machine may matter as much as creative interest.",
+        "interviewQuestions": [
+          "How do staff alternate between fitting customers and bench work?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which work output belongs to me?",
+      "What evidence qualifies me to take on more complex work?"
+    ],
+    "crossTrackNote": "Choose one condition you can live with and one skill you want to develop. They are separate reasons to select or rule out a job.",
+    "offlinePrintHint": "Copy a question from each column and use both when you compare two actual openings."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Take one drawing or fitting handoff on paper",
+    "summary": "Pick one track and write a brief note in five minutes. Work only from the simulated records shown here. The two public examples are optional.",
+    "publicLinksHeading": "Optional public formats: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "NASA · Drawing revision and approval example",
+        "href": "https://www.nasa.gov/wp-content/uploads/2026/06/eng-i-des1-rev-14-design-engineering-project-desk-guide.pdf?emrc=6abfcbbd3172f#page=14",
+        "note": "See how a drawing is identified by version."
+      },
+      {
+        "label": "DLA · Garment request format example",
+        "href": "https://www.dla.mil/Portals/104/Documents/TroopSupport/CloTex/Special%20measurements/Special%20Measurements%20book%20-%2021%20Jan%202020.pdf?ver=2020-01-21-153237-177#page=4",
+        "note": "The request distinguishes the garment and its fit issue."
+      }
+    ],
+    "factSummaryHeading": "Simulated records at 16:05 Thursday, local time: ",
+    "factSummary": "Track A. Layout register LR9 rev 6 contains five lines. T51 and T55 cite rev 6 and the right stock tag. T52 has the right tag but rev 5. T53 cites rev 6 but another stock tag. T54 cites rev 6 but has no tag. Count lines satisfying both conditions across the register. Layout coordinator Kira approves only the routing note. Assigned shift clerk Ben records it after approval. Workpiece release remains undecided.\n\nTrack B. Fitting ticket register FS3 rev 2 has four lines. G71, G72 and G74 have a dated fitting note for the garment tag on the current ticket. G73 has a dated note for a different garment tag. Count matching dated notes across all four lines. Alterations lead Alma approves only the status note. Assigned service clerk Jo records it after approval. The customer’s pickup consent is unknown.",
+    "taskA": {
+      "title": "Track A · Route a layout record",
+      "instruction": "Give the snapshot, version, count and reasons. Name who approves and records your note. Preserve the undecided release."
+    },
+    "taskB": {
+      "title": "Track B · Route a fitting record",
+      "instruction": "Give the snapshot, version, count and reasons. Name who approves and records your note. Preserve the unknown pickup consent."
+    },
+    "rubricTitle": "Assess the note",
+    "rubricHeading": "Check the evidence and decision for your track",
+    "rubricPassRule": "Pass both shared checks and both checks for the track you picked.",
+    "rubricItems": [
+      "Both: Give the snapshot, record, revision, count, unit and denominator.",
+      "Both: Name approval and recording separately and state the open outcome.",
+      "Track A: Name the qualifying lines and account for each exclusion.",
+      "Track A: Ask only for approval of the routing note.",
+      "Track B: Name the qualifying lines and explain the exception.",
+      "Track B: Ask only for approval of the status note."
+    ],
+    "collapseAnswersInitially": true,
+    "sampleAnswerALabel": "Read the layout handoff: ",
+    "sampleAnswerA": "At 16:05 Thursday local time, two of all five lines in layout register LR9 rev 6 qualify: T51 and T55 cite rev 6 and match the stock tag. T52’s stock tag matches, but its drawing is rev 5. T53 carries a different tag on rev 6. T54 cites rev 6 without identifying the stock. I would request coordinator Kira’s approval of the routing note only. Once approved, the assigned shift clerk, Ben, records the note. The workpiece still has no release decision.",
+    "sampleAnswerBLabel": "Read the fitting handoff: ",
+    "sampleAnswerB": "At 16:05 Thursday local time, three of all four lines in fitting ticket register FS3 rev 2 qualify: G71, G72 and G74 have dated fitting notes that match the current ticket’s garment tag. G73 is dated but belongs to another garment. I would request alterations lead Alma’s approval of the status note only. Assigned service clerk Jo records it after approval. Customer pickup consent remains unknown."
+  },
+  "tools": {
+    "title": "Choose the tool that fits your open question",
+    "summary": "Each tool addresses a different stage of the decision.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Explore activities that appeal to you",
+        "description": "Use the interest dimensions to describe which parts of hands-on or creative work you want to investigate.",
+        "purposeHint": "Use if you have several possible directions.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Conditions",
+        "meta": "94 questions",
+        "tone": "neutral",
+        "title": "Check the way you like to work",
+        "description": "Consider physical setting, routine and collaboration when the tasks alone do not distinguish a good option.",
+        "purposeHint": "Use if one task sounds good but its setting is uncertain.",
+        "ctaLabel": "Open the career and work style test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Explore",
+        "meta": "Two careers",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "A third occupation may give you the work setting or deliverable you prefer.",
+        "purposeHint": "Use if you also want to consider inspection, design or garment production.",
+        "ctaLabel": "Open the career comparison tool",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Capture",
+        "meta": "Interview notes",
+        "tone": "neutral",
+        "title": "Bring an exact question to an employer",
+        "description": "Keep a note for the work item, shift or customer responsibility you still need to confirm.",
+        "purposeHint": "Use when you know which details matter for your next conversation.",
+        "ctaLabel": "Open the career interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the full career profiles",
+    "profileLinks": [
+      {
+        "label": "Layout workers",
+        "href": "/en/career/jobs/layout-workers-metal-and-plastic"
+      },
+      {
+        "label": "Tailors, dressmakers and custom sewers",
+        "href": "/en/career/jobs/tailors-dressmakers-and-custom-sewers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "Is garment fitting similar to fitting metal parts?",
+      "answer": "Both require care with dimensions and the item they belong to. In metal layout the shop drawing supplies the references and the marked part goes to a production team. Tailoring adds a wearer, material behavior and an agreed garment purpose. Judge a job by its deliverable and who accepts it, since the word fitter alone does not describe either scope."
+    },
+    {
+      "id": "pay",
+      "question": "What should I ask when the two hourly offers look close?",
+      "answer": "Compare the base rate, hours that are guaranteed and which premiums or reimbursements are written. Check whether taking responsibility for a more complex layout or for final fittings changes your grade and what evidence triggers a raise. Screen out a helper role limited to moving plates or running the counter if you want the craft itself. For example, $2 more on 15 eligible hours for 35 weeks adds $1,050 before tax, then compare the same market’s paid calendar, travel, training time and benefits."
+    },
+    {
+      "id": "entry",
+      "question": "Does a tailoring course guarantee a shop job?",
+      "answer": "A certificate shows that you completed the provider’s training. A shop can still ask for particular garment experience, former work samples or a skill assessment. A BLS typical entry profile describes a broad occupation and does not decide whether an individual opening is entry level. Look for a job with an explicit learning path and check which evidence the employer accepts."
+    },
+    {
+      "id": "fit",
+      "question": "How do you know which job has more customer contact?",
+      "answer": "A production layout assignment can involve regular shop coordination, while a tailor who handles fittings may also speak directly with wearers. Some tailoring jobs assign fitting to others and emphasize bench work. Clarify which conversations and decisions belong to the particular job, including how the employer handles a missed delivery date or another fitting."
+    },
+    {
+      "id": "work",
+      "question": "What should a beginner do when a measure conflicts with a record?",
+      "answer": "Check what object and version each piece of evidence describes. If a plate tag points to another drawing or a garment note belongs to a different item, record the conflict and send it to the right owner. Keep the discrepancy separate from any permission to change the design, service or release status."
+    },
+    {
+      "id": "automation",
+      "question": "What can service software automate in 2026?",
+      "answer": "A service system can store notes, show the assignee and track a status. Lightspeed describes an optional automated pickup email when the service is marked complete. An employee still has to decide whether the actual garment and agreed work justify issuing that status. A reminder or recorded completion is evidence of a system event, rather than proof of fit."
+    },
+    {
+      "id": "scope",
+      "question": "Does a per-garment price tell me what a tailor earns?",
+      "answer": "A posted service price shows what the business may charge for that service and can change after inspecting the garment. An employee’s wage is a different quantity. An independent tailor must also cover supplies, overhead and unpaid time. Use paid hours for an employee offer and a business cash calculation for independent work."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "U.S. occupations and employer examples",
+      "links": [
+        {
+          "label": "O*NET · Metal and plastic layout workers",
+          "href": "https://www.onetonline.org/link/summary/51-4192.00"
+        },
+        {
+          "label": "O*NET · Tailors, dressmakers and custom sewers",
+          "href": "https://www.onetonline.org/link/summary/51-6052.00"
+        },
+        {
+          "label": "BLS · Named occupational profiles for layout workers and tailors",
+          "href": "https://www.bls.gov/ooh/about/data-for-occupations-not-covered-in-detail.htm"
+        },
+        {
+          "label": "Red Dot Buildings · Texas fitter and fabricator job",
+          "href": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4340793/50d9b66f-0e38-4712-a2c0-934e5541ec5c"
+        },
+        {
+          "label": "Alliance Steel · Fitter 1 role",
+          "href": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3173810/d7d55716-e927-4cd8-8229-abb885e462af"
+        },
+        {
+          "label": "Alliance Steel · Building systems and components",
+          "href": "https://allianceokc.com/"
+        },
+        {
+          "label": "alts · New York City tailor job",
+          "href": "https://alterationspecialists.applytojob.com/apply/Rz3tT4ucEc/Tailor"
+        },
+        {
+          "label": "Ziker · Tailoring and fitting in Indiana and Michigan",
+          "href": "https://zikerfresh.com/services/alterations-tailoring/"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "May 2025 national wage data and service pricing",
+      "links": [
+        {
+          "label": "O*NET · National wages for metal and plastic layout workers",
+          "href": "https://www.onetonline.org/link/localwages/51-4192.00"
+        },
+        {
+          "label": "O*NET · National wages for tailors and custom sewers",
+          "href": "https://www.onetonline.org/link/localwages/51-6052.00"
+        },
+        {
+          "label": "BLS · May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS · National May 2025 wage release table",
+          "href": "https://www.bls.gov/news.release/ocwage.t01.htm"
+        },
+        {
+          "label": "Ziker · Tailoring service quotes",
+          "href": "https://zikerfresh.com/pricing/"
+        }
+      ]
+    },
+    {
+      "id": "entry",
+      "title": "Training and workplace responsibilities",
+      "links": [
+        {
+          "label": "U.S. DOL · Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/employers/registered-apprenticeship-program"
+        },
+        {
+          "label": "FIT · Custom alterations and tailoring training",
+          "href": "https://www.fitnyc.edu/academics/academic-divisions/ccps/index.php"
+        },
+        {
+          "label": "FIT · Noncredit certificates and course catalog",
+          "href": "https://www.fitnyc.edu/academics/academic-divisions/ccps/noncredit/index.php"
+        },
+        {
+          "label": "AISC · Structural steel approval documents",
+          "href": "https://www.aisc.org/globalassets/aisc/publications/standards/a303-22w.pdf#page=40"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Public records and service workflow examples",
+      "links": [
+        {
+          "label": "NASA · Drawing revision and approval example",
+          "href": "https://www.nasa.gov/wp-content/uploads/2026/06/eng-i-des1-rev-14-design-engineering-project-desk-guide.pdf?emrc=6abfcbbd3172f#page=14"
+        },
+        {
+          "label": "DLA · Garment request format example",
+          "href": "https://www.dla.mil/Portals/104/Documents/TroopSupport/CloTex/Special%20measurements/Special%20Measurements%20book%20-%2021%20Jan%202020.pdf?ver=2020-01-21-153237-177#page=4"
+        },
+        {
+          "label": "Lightspeed X-Series · Managing service records",
+          "href": "https://x-series-support.lightspeedhq.com/hc/en-us/articles/25533754790683-Managing-services"
+        }
+      ]
+    }
+  ]
+}

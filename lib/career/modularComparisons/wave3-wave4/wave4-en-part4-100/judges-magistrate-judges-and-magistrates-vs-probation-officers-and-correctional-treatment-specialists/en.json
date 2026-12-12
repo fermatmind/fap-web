@@ -1,0 +1,576 @@
+{
+  "pairId": "judges-magistrate-judges-and-magistrates-vs-probation-officers-and-correctional-treatment-specialists",
+  "locale": "en",
+  "title": "Judges and Magistrates vs. Probation Officers: Make the Decision or Follow the Case?",
+  "shortTitle": "Judges and Magistrates vs. Probation Officers",
+  "description": "Compare U.S. judges and magistrates with probation officers and correctional treatment specialists, from what they deliver to entry routes, pay and a paper trial.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "At a courthouse, one person may finish the day by explaining a decision from the bench. Another may leave a meeting with three calls to make and a report to update. Choose the judicial side if you want to weigh a record, preside over a proceeding and own the ruling within the authority of the office. Choose probation or correctional treatment if you want to work with people over time, coordinate services and write an update someone else can rely on.\n\nThe judicial category here includes judges, magistrate judges and magistrates. A district court judge and a magistrate judge may work in the same courthouse with different appointment and authority. On the other side, a federal probation officer works for a federal district court unit. The broader national category also counts correctional treatment specialists, some based in correctional or community service settings.",
+    "roleA": {
+      "badgeTitle": "Own the court’s decision",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Judge, magistrate, district court judge, superior court judge",
+      "keywords": "Docket sheet, signed order, hearing record"
+    },
+    "roleB": {
+      "badgeTitle": "Own the next reliable update",
+      "riasecLabel": "Holland SCE",
+      "aliases": "Probation officer, community supervision officer, correctional treatment specialist",
+      "keywords": "Supervision report, service referral, presentence report"
+    },
+    "interviewBoundaryTitle": "Ask about one completed handoff",
+    "interviewBoundaryQuestions": [
+      "In this court, which matters would the office decide, which would it recommend for review, and which employee enters the signed decision in the official record?",
+      "On this caseload, how much work is interviewing and referral coordination, which reports would I draft or sign, and who approves or receives them?"
+    ],
+    "riasecBoundaryNote": "The Holland labels describe interests. Personal suitability also depends on the work conditions, selection rules, judgment and skills each job requires."
+  },
+  "topology": {
+    "title": "Two roles around the record before the court",
+    "summary": "In an office that prepares court reports, the report and docket are related records with different purposes. A report provides information within its permitted audience. The assigned judicial officer decides matters within the office’s authority.",
+    "ariaLabel": "Three linked work steps for judges and probation or treatment staff",
+    "leftZoneTitle": "Judicial officer",
+    "leftSteps": [
+      {
+        "title": "Identify the matter assigned",
+        "detail": "Read the docket sheet and current materials. Establish the issue that calls for a decision and the role that owns it."
+      },
+      {
+        "title": "Weigh the record and hear the parties",
+        "detail": "Hold attention across competing accounts. Work through the question presented and clarify what needs an authorized decision or another step, within the assigned jurisdiction."
+      },
+      {
+        "title": "Issue the authorized result",
+        "detail": "Provide the ruling or signed order in the applicable role. Verify that the authorized decision is distinguishable from a draft or recommendation so clerk staff can maintain the official entry."
+      }
+    ],
+    "centerZoneTitle": "Record and decision",
+    "upperBridge": {
+      "title": "Report to court",
+      "line1": "A report can inform a decision.",
+      "line2": "Keep documented facts and recommendations separate."
+    },
+    "lowerBridge": {
+      "title": "Decision to supervision",
+      "line1": "The authorized decision supplies the terms.",
+      "line2": "Staff document their assigned follow-up."
+    },
+    "rightZoneTitle": "Probation or correctional treatment",
+    "rightSteps": [
+      {
+        "title": "Gather updates from assigned sources",
+        "detail": "Review authorized records, talk with people involved in service coordination and keep a clear picture of what changed. Attribute information to the person or record that supplied it."
+      },
+      {
+        "title": "Separate facts, gaps and recommendations",
+        "detail": "Prepare the supervision report or other authorized update. A source can confirm that an appointment was offered while leaving its attendance unverified. Preserve that difference in the report."
+      },
+      {
+        "title": "Hand off and follow up",
+        "detail": "Send the report through the office’s authorized review channel. Track referrals and outstanding information in the assigned record. Escalate a question about a court decision through the proper channel."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare a courtroom decision with ongoing field and office work",
+    "summary": "Start with the four visible dimensions. Open the three additional rows to compare who hires, what qualifies you and how continuity affects your choice.",
+    "roleAColumn": "Judges and magistrates",
+    "roleBColumn": "Probation and correctional treatment",
+    "expandButtonLabel": "Show 3 more rows: employers, entry routes, continuity",
+    "collapseButtonLabel": "Hide employers, entry routes and continuity",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "Work product",
+        "roleA": "A judge can issue a ruling or signed order in a matter within the office’s authority. A federal magistrate judge may issue a decision on an assigned matter or provide a recommendation where a further decision belongs to the district judge. Read the office’s authority before assuming which product it owns.",
+        "roleB": "An officer may produce a presentence report, an update on supervision or a documented referral. A correctional treatment specialist may support a service or transition plan. The work continues after a report is sent if a service, contact or piece of evidence is still outstanding.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and records",
+        "roleA": "Federal CM/ECF can organize the docket sheet and filed materials. A Notice of Electronic Filing signals filing activity. Legal research materials, hearing records and a draft or signed order support the judicial work.",
+        "roleB": "An authorized case record brings together dated contacts, referral status, assigned conditions and follow-up notes. A period-based supervision report can contribute an update. The officer distinguishes a report from its supporting records and follows the office’s access and review rules.",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "Decisions and handoff",
+        "roleA": "The responsible judicial officer signs a decision within the assigned authority. An assigned clerk handles the official entry according to court procedure. A docket entry or notification can make a decision easier to find, while approval comes from the operative court record.",
+        "roleB": "An officer’s report can state observations, documented findings and recommendations. The supervisor’s review and the recorder’s role depend on office policy. Court decisions remain with the authorized court. If the supporting information is incomplete, state exactly what remains open.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Conditions and tradeoffs",
+        "roleA": "A long hearing can require sustained seated attention while people disagree in public. Preparation continues before the hearing and writing follows it. Some courts have travel or nonstandard coverage. Consider whether you want that concentration, the scrutiny attached to a ruling and years spent qualifying before a judicial opening.",
+        "roleB": "Time can move between documentation, interviews, contact with providers and visits. Deadlines can collide with unanswered calls or a difficult conversation. Some assignments involve travel, nonstandard hours or on-call coverage. Check how the unit handles urgent contact, backup and time set aside to write after visits.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and settings",
+        "roleA": "State and local courts are major employers for the national category. U.S. district courts also appoint federal magistrate judges. An agency hearing-officer vacancy follows a separate job and authority structure, even if the names sound similar. Bench openings depend on the court’s vacancy and selection process.",
+        "roleB": "A federal district court office, a state or local supervision office, a corrections institution or a treatment setting may offer different work. The Boston federal example was a court-based officer vacancy. A Texas county supervision office illustrates a separate route. Establish whether the role owns a caseload, an assessment or a service plan.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry routes",
+        "roleA": "Legal experience and bar status can open eligibility for specified offices while appointment or election remains its own step. Consider the years of qualifying work and writing you would need before applying to your target court. A title such as magistrate can describe a different office in a different place.",
+        "roleB": "A bachelor’s degree is typical in the national profile. Experience, training, checks and selection are specific to the employer. An assistant role can build experience with reports under supervision, but verify which experience the target officer announcement expressly credits before counting on a promotion.",
+        "defaultVisible": false
+      },
+      {
+        "id": "continuity",
+        "dimension": "Kind of continuity",
+        "roleA": "A judge returns to a matter through hearings, motions, filings and authorized decisions. Track whether you want decision responsibility with many matters at different stages and periods of intensive preparation. Ask the court whether the assignment rotates by hearing calendar, courthouse or category of matter.",
+        "roleB": "Supervision and treatment work can require repeated contact and coordination across agencies or providers. Progress reports may document small changes before a larger issue is resolved. Ask who covers a caseload while you are away and how the office counts write-up time and outstanding referrals.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A report arrives before the administrative register is settled",
+    "summary": "In this simulated court and supervision-office handoff, an office has sent an updated administrative status note. A copied register still shows the previous reference.",
+    "triggerLabel": "The cover page and register disagree: ",
+    "triggerBody": "The report cover page identifies a new revision. The register still points to the earlier copy. The new attachment includes an agency acknowledgment but leaves a service-result field open. A person reading only one document could confuse a newer file with authorization or completion.",
+    "triggerCaveat": "The workflow and assignments below are example-only. Court procedures and agency access rules determine who can act in an actual office.",
+    "rows": [
+      {
+        "stage": "Compare the references",
+        "roleLabel": "Probation officer",
+        "tone": "roleB",
+        "verifiedFacts": "The revised report names the current reference and identifies where the acknowledgment came from.",
+        "openGaps": "The agency acknowledgment says nothing about the result of the service. The stale register does not show what the court has authorized.",
+        "actionAndApproval": "Describe exactly which administrative fields have changed. The assigned supervision lead approves the correction note, and the assigned records employee records the approved note in the supervision file."
+      },
+      {
+        "stage": "Separate the court’s record",
+        "roleLabel": "Judicial officer and clerk",
+        "tone": "roleA",
+        "verifiedFacts": "The court team can compare its working register with the version of the report it is authorized to receive.",
+        "openGaps": "A corrected citation in the register does not supply a new ruling. Any decision still outstanding follows the assigned judicial process.",
+        "actionAndApproval": "The assigned judicial officer approves the register correction for this case. The designated docket clerk updates the administrative reference after approval, leaving the decision status untouched."
+      },
+      {
+        "stage": "Close the paperwork discrepancy",
+        "roleLabel": "Court and supervision staff",
+        "tone": "roleA",
+        "verifiedFacts": "Both authorized staff can point to the same approved reference and say which part of their work remains open.",
+        "openGaps": "The service result remains unverified. No new directive is implied by the record correction.",
+        "actionAndApproval": "Write down the corrected reference, approval and recording roles. Send a status confirmation only through the existing authorized route."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When this paperwork handoff is complete",
+    "recoveryAcceptanceCriteria": "The correction points to the right version, the approved update is recorded by the assigned role, and the service result retains its open status.",
+    "defenseLayerNote": "Version, authority and evidence scope each answer a different question. The newest paper can identify the current draft. Authorization tells the reader who approved an entry. A direct service record would be needed to confirm the result."
+  },
+  "payAndCerts": {
+    "title": "Pay, eligibility and appointment",
+    "summary": "A bench salary follows the office. A supervision paycheck starts with a particular employer and pay grade. Compare eligibility and the cash you can count on before treating either as your next salary.",
+    "salaryHeading": "May 2025 national wage distributions",
+    "salaryBody": "The published wage ranges overlap. Probation and treatment’s annual 90th percentile of $107,790 exceeds the judicial 25th percentile of $85,710, and its annual median of $66,270 exceeds the judicial 10th percentile of $46,950. May 2025 U.S. OEWS annual wages at the 10th, 25th, 50th, 75th and 90th percentiles are $46,950, $85,710, $153,990, $194,950 and $221,710 for judges and magistrates, and $46,840, $54,250, $66,270, $84,780 and $107,790 for probation and correctional treatment. At the same percentiles, the hourly figures are $22.57, $41.21, $74.03, $93.73 and $106.59 for judges and magistrates, and $22.52, $26.08, $31.86, $40.76 and $51.82 for probation and correctional treatment. These are two detailed occupations in the same national release. The annual medians differ by $87,720, a descriptive comparison of covered employees, separate from either hiring offer. OEWS counts straight-time gross pay and excludes self-employment, overtime premiums, shift differentials and employer benefit costs.\n\nThe bench example is office-based pay. The U.S. Courts explains the relationship between full-time magistrate and district judge pay. The South Dakota full-time example listed $229,908 for an eight-year office, with a writing sample in the vacancy materials. The Boston probation example listed Court Personnel System levels CL 25 to 28, with a posted span of $58,016 to $131,826 and a starting figure based on qualifications and experience. Under that system, pay bands have developmental and full-performance ranges and locality is a separate component of the pay system. Use the written dollar amount to see what was already included. The national tables include state and local government, while their federal coverage is limited to the executive branch and Postal Service. Treat the two Judiciary notices as separate pay evidence.\n\nFor a same-market education and work example, assume both applicants already hold a bachelor’s degree. One spends three years in law school with $18,000 in annual net direct school costs after grants and no earnings, then earns $68,000 and $72,000 in paid legal work. Cash after direct school costs totals $86,000 through year five, before tax, interest and living expenses. The other starts paid supervision work at $60,000, then earns $62,000, $64,000, $66,000 and $68,000. Subtract $2,400 each year for unreimbursed commuting and other required work costs and the five-year total is $308,000 under these assumptions. A loan changes cash on hand and adds financing costs. Count paid months, any unpaid start gap, net tuition and fees, transportation and actual starting grade. Leave later appointments or pay steps outside guaranteed cash until supported.",
+    "certs": [
+      {
+        "name": "Bar standing and appointment to the bench",
+        "officialScope": "Full-time federal magistrate selection includes at least five years in good standing with the required state or territorial bar, review by a merit selection panel and appointment by a majority of the district judges for a renewable eight-year term. The federal Article III route uses presidential nomination and Senate confirmation.",
+        "workplaceBoundary": "Bar standing establishes one eligibility element for the magistrate example. The individual appointment and the court’s delegations determine the work. A federal label does not determine a particular state office’s route.",
+        "verificationTips": "Compare the target office’s minimum qualifications with the employer’s published authority and current appointment criteria. New York’s Court of Claims provides a distinct example: admitted attorney in the state with at least ten years of practice and appointment by the governor with the Senate’s consent.",
+        "officialLinks": [
+          {
+            "label": "U.S. Courts · Types of Federal Judges",
+            "href": "https://www.uscourts.gov/about-federal-courts/types-federal-judges"
+          },
+          {
+            "label": "New York Courts · Court of Claims Act",
+            "href": "https://www.nycourts.gov/courts/court-claims/court-claims-act"
+          },
+          {
+            "label": "U.S. Courts · South Dakota magistrate recruitment example",
+            "href": "https://www.uscourts.gov/careers/current-job-openings/140127"
+          }
+        ]
+      },
+      {
+        "name": "Probation and community supervision qualifications",
+        "officialScope": "Texas requires a bachelor’s degree from an institution with recognized accreditation for appointment as an officer supervising people on community supervision. The Boston federal example uses a qualifying bachelor’s degree, an experience standard and specified substitutions for particular classification levels.",
+        "workplaceBoundary": "The employer determines the position, initial classification and authorization after review. The Boston notice identifies education or experience combinations by level, so a degree alone cannot establish the entire pay range or a staff assignment. Officer assistant and officer are separately described federal roles.",
+        "verificationTips": "Compare your qualifying experience against the exact announcement. Verify training timing and any costs or travel terms with the hiring office. In the Boston example, relocation costs were not reimbursed and interview travel was the applicant’s expense.",
+        "officialLinks": [
+          {
+            "label": "Texas Legislature · Community supervision officer standards",
+            "href": "https://tcss.legis.texas.gov/resources/GV/htm/GV.76.htm"
+          },
+          {
+            "label": "District of Massachusetts · Boston probation officer recruitment example",
+            "href": "https://www.map.uscourts.gov/sites/map/files/Vacancy%2026-14_Probation%20Officer_Boston_10.22.2026.pdf#page=1"
+          },
+          {
+            "label": "U.S. Courts · Officers and officer assistants",
+            "href": "https://www.uscourts.gov/about-federal-courts/probation-and-pretrial-services/officers-and-officer-assistants"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Take three numbers and two decisions into an offer conversation",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Guaranteed cash",
+        "question": "What salary or classification applies on day one, how many months are paid the first year, and what locality amount is already included?"
+      },
+      {
+        "label": "Up-front cost",
+        "question": "Which application, commuting, move or training expenses do I pay, and which paid period or reimbursement does the appointment actually specify?"
+      },
+      {
+        "label": "Assignment and next step",
+        "question": "Which reports or matters would I own now, and which qualifications or experience could change my assignment or classification later?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Test your skills and your working conditions separately",
+    "summary": "Good writing matters on both sides. The more useful question is when you want to use it. Choose one skill you can demonstrate and one condition you can verify before ruling a path in or out.",
+    "skillsHeading": "Work you could learn to do",
+    "skillsOptions": [
+      {
+        "id": "reasoning",
+        "track": "roleA",
+        "label": "Keep track of competing accounts",
+        "summary": "You can summarize positions accurately and maintain attention to the issue a decision needs to settle. A good signal is a writing sample whose reasoning can be followed without you explaining it.",
+        "interviewQuestions": [
+          "What kinds of hearing preparation and written decisions enter the selection process for this office?"
+        ]
+      },
+      {
+        "id": "record",
+        "track": "roleA",
+        "label": "Write for someone opening the record later",
+        "summary": "You can keep the issue, sources and outcome aligned, and state which work belongs to an assigned decision-maker.",
+        "interviewQuestions": [
+          "Which document would I be accountable for, and how does the office distinguish a draft, a recorded recommendation and an entered decision?"
+        ]
+      },
+      {
+        "id": "follow",
+        "track": "roleB",
+        "label": "Follow up through incomplete answers",
+        "summary": "You can listen, compare accounts and arrange the next authorized contact without letting a missing reply stand in for a result.",
+        "interviewQuestions": [
+          "Who handles provider coordination and what would make a referral status ready to report to a supervisor?"
+        ]
+      },
+      {
+        "id": "reports",
+        "track": "roleB",
+        "label": "Write a report a reviewer can verify",
+        "summary": "You can separate an observation from what someone told you, specify the period and support the next decision without overclaiming.",
+        "interviewQuestions": [
+          "What review process would a new employee use for a supervision update or specialist report?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you want to live with",
+    "conditionsOptions": [
+      {
+        "id": "hearing",
+        "track": "roleA",
+        "label": "Concentration in a public hearing",
+        "summary": "You can sustain attention while people present conflicting accounts, then return to office work and write. Consider the calendar, the possibility of travel and the independence attached to the decision.",
+        "interviewQuestions": [
+          "How are hearings, writing days and any coverage outside scheduled hours assigned?"
+        ]
+      },
+      {
+        "id": "route",
+        "track": "roleA",
+        "label": "Wait for a particular office",
+        "summary": "You can build experience in paid legal work while the appointment timeline remains uncertain.",
+        "interviewQuestions": [
+          "What openings or selection steps have a confirmed timeline, and what experience would make an application eligible?"
+        ]
+      },
+      {
+        "id": "field",
+        "track": "roleB",
+        "label": "Move between conversation and documentation",
+        "summary": "You can handle both planned work and changes that arrive between appointments. Verify whether the role includes visits, evening coverage or other schedule pressures and how the team handles them.",
+        "interviewQuestions": [
+          "How are visits, backup, report deadlines and after-hours duties divided in this position?"
+        ]
+      },
+      {
+        "id": "privacy",
+        "track": "roleB",
+        "label": "Work with details you cannot share publicly",
+        "summary": "You can carry emotionally demanding conversations and limit your notes to the authorized audience.",
+        "interviewQuestions": [
+          "What review and support does the office offer when a case update is sensitive or a source is hard to verify?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would be a strong completed work product in my first assignment?",
+      "Who would review it, and which decisions would still sit with another role?"
+    ],
+    "crossTrackNote": "Keep skill interest separate from work-condition preferences. You can enjoy clear writing and still decide that the appointment timeline or field schedule does not fit.",
+    "offlinePrintHint": "On paper, circle one skill and one working condition. Write a concrete interview question for each and save answers by employer or court."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a court register note or a supervision report handoff",
+    "summary": "Choose one track and spend five minutes on paper. Both cards are simulated and complete. The references show relevant record formats. Leave real case records, filings and decisions out of this exercise.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Optional sources for the two paper formats: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "U.S. Courts · AO 145 notice-of-entry form",
+        "href": "https://www.uscourts.gov/sites/default/files/ao145.pdf#page=1",
+        "note": "Page 1 distinguishes entry from the notice."
+      },
+      {
+        "label": "District of Arizona · Blank monthly supervision report",
+        "href": "https://www.azp.uscourts.gov/sites/azp/files/Monthly%20Supervision%20Report.pdf#page=1",
+        "note": "Page 1 identifies the reporting month."
+      }
+    ],
+    "factSummaryHeading": "Both tracks use the simulated snapshot on Tuesday at 13:45 local time: ",
+    "factSummary": "A. Court register JR8, rev 4. Five rows are listed. Count rows only if a signed authorization matches rev 4. C21 signed rev 4. C22 signed rev 3. C23 rev 4 unsigned. C24 signed rev 4. C25 rev 4 unsigned. The assigned judge approves the register status note, and the assigned docket clerk records the approved note. Whether any entry notice has been sent is unknown.\n\nB. Supervision intake SR6, rev 2. Four rows are listed for May. Count rows only if a dated receipt is attached for May. M31 May, dated. M32 April, dated. M33 May, no receipt date. M34 May, dated. The supervising officer approves the intake summary and the assigned records coordinator records it. Service completion is unverified.",
+    "taskA": {
+      "title": "A · Write the register handoff",
+      "instruction": "State the time, version, qualifying count over all listed rows, and each inclusion or exclusion. Request approval of the administrative note, name its recorder and leave notification open."
+    },
+    "taskB": {
+      "title": "B · Write the intake handoff",
+      "instruction": "State the time, version, qualifying count over all listed rows, and each inclusion or exclusion. Request approval of the summary, name its recorder and leave service completion open."
+    },
+    "rubricTitle": "Check your paper handoff",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Complete both shared checks and the two checks for the track you chose.",
+    "rubricItems": [
+      "Shared 1: Give the time, version and count with its full denominator.",
+      "Shared 2: Distinguish the approver from the authorized recorder and name the unknown.",
+      "A 1: Explain signature and version for every counted or excluded row.",
+      "A 2: Request approval of the administrative note alone and leave notification open.",
+      "B 1: Explain the reporting period and date evidence for every counted or excluded row.",
+      "B 2: Request approval only of the intake summary and leave service completion open."
+    ],
+    "sampleAnswerALabel": "Read the court-register sample: ",
+    "sampleAnswerA": "At 13:45 Tuesday, JR8 rev 4 has two qualifying authorizations out of five listed rows. C21 and C24 show signed rev 4 authorizations. C22 is signed only for rev 3, while C23 and C25 are rev 4 but unsigned. Please have the assigned judge approve the register status note and the assigned docket clerk record it after approval. This is an administrative status count. Whether an entry notice was sent remains unknown.",
+    "sampleAnswerBLabel": "Read the supervision-intake sample: ",
+    "sampleAnswerB": "At 13:45 Tuesday, SR6 rev 2 has two dated May receipts out of four listed rows. M31 and M34 qualify. M32 is dated for April, and M33 lists May but has no dated receipt. Please have the supervising officer approve this intake summary and the assigned records coordinator record it after approval. A receipt supports a document status only, so service completion remains open and should not be inferred from this summary."
+  },
+  "tools": {
+    "title": "Choose a next step that fits your decision",
+    "summary": "Use a single tool to answer the question you have today. Interest, work style, a fresh comparison and interview preparation serve different purposes.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore what appeals to you about analyzing records, working directly with people or taking responsibility for decisions.",
+        "purposeHint": "Use this early if you are choosing among several directions.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-planning",
+        "badge": "Check work style",
+        "meta": "94 questions",
+        "tone": "roleA",
+        "title": "Career Planning and Work Style Test",
+        "description": "Look at how you prefer to handle concentration, interpersonal work and a mix of scheduled and unplanned tasks.",
+        "purposeHint": "Start here if you have a direction but are deciding which conditions fit.",
+        "ctaLabel": "Check work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Change the comparison",
+        "meta": "Two occupations",
+        "tone": "roleB",
+        "title": "Compare two careers",
+        "description": "Try court clerk, another legal occupation or a community service role alongside one of these options.",
+        "purposeHint": "Use this if neither path has the mix of authority and follow-up you want.",
+        "ctaLabel": "Compare two roles",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan the next conversation",
+        "meta": "Working notes",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Record one example of the work you want, one condition to verify and the question you will ask the employer.",
+        "purposeHint": "Choose this if you already have a program, role or interview in mind.",
+        "ctaLabel": "Organize interview notes",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the two full career profiles",
+    "profileLinks": [
+      {
+        "label": "Judges, magistrate judges and magistrates",
+        "href": "/en/career/jobs/judges-magistrate-judges-and-magistrates"
+      },
+      {
+        "label": "Probation officers and correctional treatment specialists",
+        "href": "/en/career/jobs/probation-officers-and-correctional-treatment-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the practical difference between a judge and a probation officer?",
+      "answer": "A judge owns a decision within the authority of the office. A probation officer owns specified information-gathering, reporting and supervision duties. A federal presentence report can give a judge checked information and recommendations, while the court makes the decision. In a treatment role, the output may be a service or transition plan instead of a report for a hearing. To distinguish vacancies, look for the recurring output and ask who can make the next decision when the information is incomplete."
+    },
+    {
+      "id": "appointment",
+      "question": "Does magistrate judge mean the same thing in every U.S. court?",
+      "answer": "No. A full-time federal magistrate judge is selected within the U.S. district court structure, and a different court can attach a different selection method or scope to a similar title. Article III district judges follow presidential nomination and Senate confirmation. New York’s Court of Claims is a state example with its own bar and appointment conditions. Look up the exact appointing body, term and delegated responsibilities before treating a position as equivalent."
+    },
+    {
+      "id": "entry",
+      "question": "Do probation officers have to go to law school?",
+      "answer": "A bachelor’s degree is the typical educational route in the national occupation profile, with the employer specifying qualifying fields, screening and training. The Texas appointment example requires a bachelor’s degree from an institution with recognized accreditation. The Boston recruitment sample lists qualifying experience and education alternatives by pay level. A law degree is one alternative at a stated level in that example. Check whether an assistant, treatment or officer role credits the prior work you expect to bring."
+    },
+    {
+      "id": "pay",
+      "question": "How do I compare a judicial salary with a probation offer?",
+      "answer": "Compare the published rate for the named judicial office with the officer’s written starting band, step and locality treatment. For progression, check whether documented qualifying service or a later classification changes the officer’s rate, and when a new office or published schedule would change the judicial rate. Look past roles that only copy entries if your goal is to develop reporting or decision skills. For two real options, put actual start dates, paid months, benefit contributions and unreimbursed travel on one calendar. For example, if $5,400 in posted annual cash is paired with $1,800 of added required expenses, the net advantage before tax is $3,600."
+    },
+    {
+      "id": "schedule",
+      "question": "Which job is easier to plan around?",
+      "answer": "The assignment matters more than the title. A published hearing calendar may tell you when a judge must be in court, while preparation and writing take time outside the hearing. In probation and treatment, visits and calls can disrupt an otherwise regular schedule. Before accepting a position, ask for an ordinary week and a difficult week, including travel, coverage, deadline changes and uninterrupted writing time."
+    },
+    {
+      "id": "automation",
+      "question": "What can court record software automate in 2026?",
+      "answer": "CM/ECF can update a docket entry from an electronic filing and generate a Notice of Electronic Filing for authorized participants. That handles part of the record and notification flow. A filing notice cannot establish whether an account is true, whether a service was completed, who is permitted to see a probation report or what the court has decided. Check the authoritative record and get any discrepancy to the responsible person through the established office process. Claims about artificial intelligence doing judicial or supervision work require separate evidence."
+    },
+    {
+      "id": "practice",
+      "question": "How can I explore the work without seeing private records?",
+      "answer": "Start with public job descriptions, official blank forms and a completely invented paper exercise. For the judicial side, practice distinguishing a decision from its record entry. For the supervision side, write a short administrative status note that attributes observations and leaves unsupported outcomes open. Do not ask a current employee for a private report, and omit names or identifying details from any prompt. For a conversation with a recruiter, describe your reasoning and communication without trying to reproduce confidential material."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupational tasks and named work settings",
+      "links": [
+        {
+          "label": "O*NET · Judges, magistrate judges and magistrates",
+          "href": "https://www.onetonline.org/link/summary/23-1023.00"
+        },
+        {
+          "label": "O*NET · Probation officers and correctional treatment specialists",
+          "href": "https://www.onetonline.org/link/summary/21-1092.00"
+        },
+        {
+          "label": "BLS · Judges and hearing officers, court occupation subsection",
+          "href": "https://www.bls.gov/ooh/legal/judges-and-hearing-officers.htm"
+        },
+        {
+          "label": "BLS · Probation officers and correctional treatment specialists",
+          "href": "https://www.bls.gov/ooh/community-and-social-service/probation-officers-and-correctional-treatment-specialists.htm"
+        },
+        {
+          "label": "U.S. Courts · Types of Federal Judges",
+          "href": "https://www.uscourts.gov/about-federal-courts/types-federal-judges"
+        },
+        {
+          "label": "U.S. Courts · Officers and officer assistants",
+          "href": "https://www.uscourts.gov/about-federal-courts/probation-and-pretrial-services/officers-and-officer-assistants"
+        },
+        {
+          "label": "U.S. Courts · Reporter’s guide to probation and pretrial services",
+          "href": "https://www.uscourts.gov/data-news/reports/handbooks-manuals/a-journalists-guide-federal-courts/other-judiciary-entities-journalists-guide"
+        },
+        {
+          "label": "U.S. Courts · South Dakota magistrate recruitment example",
+          "href": "https://www.uscourts.gov/careers/current-job-openings/140127"
+        },
+        {
+          "label": "District of Massachusetts · Boston probation officer recruitment example",
+          "href": "https://www.map.uscourts.gov/sites/map/files/Vacancy%2026-14_Probation%20Officer_Boston_10.22.2026.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "National wage tables and federal salary structures",
+      "links": [
+        {
+          "label": "O*NET national wages · Judges and magistrates",
+          "href": "https://www.onetonline.org/link/localwages/23-1023.00"
+        },
+        {
+          "label": "O*NET national wages · Probation and correctional treatment",
+          "href": "https://www.onetonline.org/link/localwages/21-1092.00"
+        },
+        {
+          "label": "BLS May 2025 · OEWS coverage and wages",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "U.S. Courts · Judicial compensation and explanatory notes",
+          "href": "https://www.uscourts.gov/about-federal-courts/about-federal-judges/judicial-compensation"
+        },
+        {
+          "label": "U.S. Courts · Court Personnel System compensation",
+          "href": "https://www.uscourts.gov/careers/compensation"
+        }
+      ]
+    },
+    {
+      "id": "entry",
+      "title": "State qualifications and federal appointments",
+      "links": [
+        {
+          "label": "New York Courts · Court of Claims Act",
+          "href": "https://www.nycourts.gov/courts/court-claims/court-claims-act"
+        },
+        {
+          "label": "Texas Legislature · Community supervision officer standards",
+          "href": "https://tcss.legis.texas.gov/resources/GV/htm/GV.76.htm"
+        },
+        {
+          "label": "U.S. Courts · Types of Federal Judges",
+          "href": "https://www.uscourts.gov/about-federal-courts/types-federal-judges"
+        }
+      ]
+    },
+    {
+      "id": "paper",
+      "title": "Public administrative forms and record software",
+      "links": [
+        {
+          "label": "U.S. Courts · AO 145 notice-of-entry form",
+          "href": "https://www.uscourts.gov/sites/default/files/ao145.pdf#page=1"
+        },
+        {
+          "label": "District of Arizona · Blank monthly supervision report",
+          "href": "https://www.azp.uscourts.gov/sites/azp/files/Monthly%20Supervision%20Report.pdf#page=1"
+        },
+        {
+          "label": "U.S. Courts · CM/ECF and filing notices",
+          "href": "https://www.uscourts.gov/court-records/file-a-case-cm-ecf/faqs-case-management-electronic-case-files-cm-ecf"
+        }
+      ]
+    }
+  ]
+}

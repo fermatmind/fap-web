@@ -1,0 +1,636 @@
+{
+  "pairId": "exercise-trainers-and-group-fitness-instructors-vs-recreation-workers",
+  "locale": "en",
+  "title": "Fitness Trainer or Group Fitness Instructor vs. Recreation Worker: Teach Classes or Run Programs?",
+  "shortTitle": "Fitness Instructor vs. Recreation Worker",
+  "description": "Compare U.S. fitness instruction and recreation work by the sessions each role delivers, employer qualifications, schedule realities, and paid hours.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At a community center, a group fitness instructor finishes a class and checks its sign-in record. Down the hall, a recreation worker gets a craft program ready, checks the attendance roster, and routes a participant’s access request to the designated office. Choose fitness instruction if you want your week to center on helping people pursue personal fitness, either in groups or one-on-one. Choose recreation work if you want to organize participation across activities such as classes, camps, and community events. In a dual-role job, ask how many paid hours go to instruction and how many go to running programs.",
+    "roleA": {
+      "badgeTitle": "Lead a fitness session and track attendance",
+      "riasecLabel": "Holland SRE",
+      "aliases": "Personal Trainer and Group Fitness Instructor can identify distinct jobs within the U.S. occupational group.",
+      "keywords": "Fitness class, booking, appointment schedule, waitlist, sign-in"
+    },
+    "roleB": {
+      "badgeTitle": "Run activities and keep participation organized",
+      "riasecLabel": "Holland SER",
+      "aliases": "Recreation Leader, Activity Assistant, and Recreation Specialist are titles to check against a posting’s program duties.",
+      "keywords": "Recreation activity plan, attendance roster, access request, program schedule"
+    },
+    "interviewBoundaryTitle": "Ask about the work behind the calendar",
+    "interviewBoundaryQuestions": [
+      "How many paid hours cover instruction, preparation, and cancellation gaps?",
+      "What part of the schedule, roster amendments, and access requests would I be permitted to approve by myself?"
+    ],
+    "riasecBoundaryNote": "Holland codes reflect occupational interests. Pair that lens with a realistic schedule and the kind of contact you want with participants."
+  },
+  "topology": {
+    "title": "Follow one session from calendar to handoff",
+    "summary": "A booked fitness class and a recreation program both need a calendar and a reliable record of who attended. The decisions behind those records differ.",
+    "ariaLabel": "Fitness session and recreation activity workflows",
+    "leftZoneTitle": "Fitness instruction",
+    "centerZoneTitle": "Session status",
+    "rightZoneTitle": "Recreation work",
+    "leftSteps": [
+      {
+        "title": "Check the staffing and class schedule",
+        "detail": "Match your assignment to the current calendar. Confirm the class, booked group or client, and who controls coverage changes. A sign-up count can matter for staffing but cannot confirm which bookings turn into attendance."
+      },
+      {
+        "title": "Deliver the assigned instruction",
+        "detail": "Lead the advertised fitness activity within the employer’s role and credential requirements. Keep class format, participant interaction, and questions that belong to a supervisor or qualified professional distinct."
+      },
+      {
+        "title": "Finish the class handoff",
+        "detail": "Reconcile the sign-in against the session you actually delivered. If a booking was provisional or the original shift changed, flag the open status for the fitness lead and the person responsible for the record."
+      }
+    ],
+    "upperBridge": {
+      "title": "An available spot is a scheduling fact",
+      "line1": "A reservation and sign-in can record different stages for one person.",
+      "line2": "The fitness lead owns coverage and availability decisions under the facility’s rules."
+    },
+    "lowerBridge": {
+      "title": "An access request has its own status",
+      "line1": "The approved activity schedule can coexist with an open program request.",
+      "line2": "The designated access or recreation office owns the response under local policy."
+    },
+    "rightSteps": [
+      {
+        "title": "Prepare the activity plan",
+        "detail": "Confirm the activity, location, participant group, materials, and staffing needs using the program’s plan. Check which commitments depend on a supervisor and whether a handoff needs to be made before the program date."
+      },
+      {
+        "title": "Lead or support the program",
+        "detail": "Use the assigned plan and work with co-leaders as participants arrive and activities change. Recreation can include nonfitness programs, discussion groups, and craft activities alongside sports and outdoor events."
+      },
+      {
+        "title": "Close the participation record",
+        "detail": "Check the current attendance roster and leave open items with the person who can resolve each one. Access requests follow a designated channel. A shift report gives the next crew a usable account of what happened and what still needs review."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "How the two jobs compare",
+    "summary": "Look first at the session and its owner. Three additional rows cover authority, job costs, and offer structure.",
+    "roleAColumn": "Fitness Trainer or Group Fitness Instructor",
+    "roleBColumn": "Recreation Worker",
+    "expandButtonLabel": "Show 3 more dimensions: Approval boundaries, Schedule costs, and Pay and terms",
+    "collapseButtonLabel": "Hide 3 dimensions: Approval boundaries, Schedule costs, and Pay and terms",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Session and records",
+        "roleA": "A group fitness class or individual appointment delivered within the facility’s scope, with a current sign-in or appointment record. In some gyms, the same worker follows up on bookings and covers groups. Ask what share of paid time consists of instruction for regular clients.",
+        "roleB": "A scheduled activity delivered within a recreation program, with supplies and handoffs accounted for, an attendance roster, and access or other follow-up tracked as needed. In an arts program, for instance, the preparation can include confirming staffing, materials, and attendance across multiple sessions.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Scheduling and attendance tools",
+        "roleA": "Gym systems can distinguish reservations, waitlists, arrivals, and cancellations. Mindbody’s public Class Sign In documentation displays several such states. When attendance counts inform staffing or payroll, ask whose records can be edited and how a corrected status is reviewed.",
+        "roleB": "A municipal schedule and roster may live in recreation management software such as CivicPlus’s platform or an employer’s other system. Its waitlist documentation separates a request to join from enrollment. Approved access decisions may be recorded through a different, restricted channel.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and settings",
+        "roleA": "Fitness centers, gyms, and other recreational facilities may assign individual training or group formats. Chattanooga, Tennessee, has a Group Fitness Instructor classification. Fort Worth, Texas, classifies some part-time group fitness or recreational class assignments under Recreation Instructor. Both are examples of city job classifications. Check whose clients or members the role serves.",
+        "roleB": "Municipal departments, camps, and community programs use recreation workers. Portland’s municipal Recreation Leader classification involves direct program delivery. San Diego describes a Recreation Leader I classification with its own qualification provisions. Ask whether the city funds year-round groups, rotating programs, or a fixed season.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and advancement",
+        "roleA": "BLS describes varied employer requirements and a preference for certification in many fitness roles. Ask whether the employer accepts a general personal-training credential or requires a group or format credential. Chattanooga’s group classification specifies high school or GED and a recognized group exercise credential, plus CPR and First Aid certification.",
+        "roleB": "BLS describes high school or equivalent as typical for the broad recreation group. Some employers accept specific experience or related study. San Diego’s Recreation Leader I specification lists 150 hours of recreation leadership or 12 semester or 18 quarter units of relevant college coursework, alongside its separate age and education conditions. Ask which program requirements apply to the population you would serve.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Approval boundaries",
+        "roleA": "An instructor directs the assigned session within employer scope. The facility can reserve coverage decisions and payroll corrections to other staff. A fitness certification documents a defined professional scope. Medical assessment and treatment require separately qualified professionals.",
+        "roleB": "A recreation worker can organize the activity and record what occurred. A supervisor may authorize changes to scope or staffing. A designated official handles accommodation decisions under applicable policy. Seattle’s accommodation form illustrates the municipal channel for requests.",
+        "defaultVisible": false
+      },
+      {
+        "id": "cost",
+        "dimension": "Schedule costs",
+        "roleA": "Peak demand can cluster early mornings and evenings, with a gap between sessions. A canceled class or client slot can change that week’s pay. Demonstrating movements across several group classes adds physical load, even during a short paid block. Travel and preparation can also extend the day beyond the booked schedule.",
+        "roleB": "Seasonal recreation work can contain concentrated weekend, holiday, or evening shifts, and the next program cycle might begin weeks later. The public-facing load can include supervising several groups, explaining a change to participants, and adapting an activity as participation or conditions change. Ask how late changes are communicated and whether shifts span more than one program location.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay",
+        "dimension": "Pay and terms",
+        "roleA": "Compare paid time across blocks, including setup and the effect of canceled bookings. A per-class quote works only once you know how often the class runs, which duties it covers, and whether paid hours are guaranteed.",
+        "roleB": "Compare weekly guarantees, season length, training, and whether staff can move between programs when a season ends. An apparently modest hourly offer may bring more total earnings when it covers more weeks and hours.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The same room appears on two schedules",
+    "summary": "A center’s fitness class and community activity have overlapping room requests. Both teams review what their records support before the calendar is updated.",
+    "triggerLabel": "What triggered review: ",
+    "triggerBody": "Staff receive a new room calendar. A fitness program ticket references the earlier schedule, and a recreation activity has a seat request and a separate access request. The next shift needs an accurate status for each item.",
+    "triggerCaveat": "Use this simulated office case to compare who approves a change and who records it. It contains no participant information.",
+    "rows": [
+      {
+        "stage": "Reconcile the class slot",
+        "roleLabel": "Fitness Trainer or Group Fitness Instructor",
+        "tone": "roleA",
+        "verifiedFacts": "A group class has a booking list, and the printed calendar names a room.",
+        "openGaps": "The room assignment is provisional in the revised calendar. Sign-ins and availability still refer to different things.",
+        "actionAndApproval": "The instructor reports the mismatch. The fitness lead authorizes any coverage update and the staff member responsible for the calendar enters the approved change."
+      },
+      {
+        "stage": "Check the program agreement",
+        "roleLabel": "Recreation Worker",
+        "tone": "roleB",
+        "verifiedFacts": "The recreation program has a scheduled activity and a queue of registration items.",
+        "openGaps": "An access request has been received. Its approved disposition and the individual’s enrolment are still unknown.",
+        "actionAndApproval": "The worker routes the request to the designated office. The recreation lead approves any internal scheduling update, and the program clerk records the appropriate status."
+      },
+      {
+        "stage": "Make the handoff usable",
+        "roleLabel": "Center shift leads",
+        "tone": "roleB",
+        "verifiedFacts": "The two programs have separate participant records and an identified room conflict.",
+        "openGaps": "A combined note could accidentally expose access information or imply both programs are confirmed.",
+        "actionAndApproval": "The designated calendar author records the room status after review. The next shift sees operational status and the responsible owner; access-request records stay in their assigned channel."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What the handoff must establish",
+    "recoveryAcceptanceCriteria": "The current room assignment has an authorized sender. Each roster reflects the correct session and known attendance. Unresolved access and scheduling items retain the owner who can decide them.",
+    "defenseLayerNote": "A roster update, an accessibility response, and approval of room use can involve three different staff roles."
+  },
+  "payAndCerts": {
+    "title": "U.S. wages and qualification costs",
+    "summary": "Separate the hourly wage, what gets paid, and the cost of becoming eligible for the next season or assignment.",
+    "salaryHeading": "Match the wage to the offer’s paid hours",
+    "salaryBody": "The recreation worker 90th percentile was $1.57 above the fitness median in the United States in May 2025. The two detailed BLS Occupational Employment and Wage Statistics series cover Exercise Trainers and Group Fitness Instructors (39-9031) and Recreation Workers (39-9032). At the 10th, 25th, 50th, 75th, and 90th percentiles, fitness wages were $13.85, $16.96, $22.67, $29.68, and $39.95 an hour. Recreation wages were $13.27, $15.28, $17.58, $20.90, and $24.24. The fitness median was $5.09 higher per paid hour. The survey covers employees and excludes the self-employed. It counts gross pay at straight-time rates and excludes overtime premiums and employer-paid benefit costs. Use written local terms to see how the figures translate into annual earnings.\n\nBuild an estimate from the offer’s actual work units. If a fitness studio quotes a per-class fee, divide expected weekly earnings by the paid hours and separately record any time the job requires outside the class. Ask whether canceled slots, schedule gaps, required meetings, and mandatory training affect compensation. For recreation, confirm guaranteed hours, number of paid weeks, access to extra programs, and when the next season starts. Ask both employers which expenses are covered, including credentials or transportation between facilities.\n\nSuppose two same-city offers guarantee 15 paid hours each week for 44 weeks at $25 an hour in fitness, and 24 paid hours for 38 weeks at $19 an hour in recreation. The estimated gross is $16,500 and $17,328. With assumed out-of-pocket year-one training costs of $350 and $100, the corresponding cash before tax is $16,150 and $17,228. The fitness offer has the higher hourly rate, while the recreation offer delivers $1,078 more under those assumptions. Before projecting year five, verify whether the positions will still supply those weeks, whether renewal costs recur, and whether adding a format or moving to a different class could change the hours.",
+    "certs": [
+      {
+        "name": "ACE Group Fitness Instructor certification",
+        "officialScope": "ACE describes the NCCA-accredited, proctored certification and also offers a separate non-accredited certificate route. The certification exam has prerequisites including age 18, high school or equivalent, and current CPR/AED with a live skills check in the United States.",
+        "workplaceBoundary": "An employer decides which credentials it accepts for each format. The certification’s scope is group fitness instruction and does not confer a clinical license.",
+        "verificationTips": "Use the issuer’s exam prerequisites and ask the actual employer to identify the accepted credential by name.",
+        "officialLinks": [
+          {
+            "label": "ACE · Group Fitness Instructor eligibility",
+            "href": "https://www.acefitness.org/fitness-certifications/group-fitness-certification/default.aspx"
+          },
+          {
+            "label": "Chattanooga · Group Fitness Instructor classification",
+            "href": "https://chattanooga.gov/sites/default/files/resources/Group-Fitness-Instructor.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "name": "ACE Personal Trainer certification",
+        "officialScope": "ACE uses a separate personal trainer exam. Its handbook distinguishes personal training for individual or small-group settings from its group fitness scope.",
+        "workplaceBoundary": "A credential accepted for personal training may leave separate requirements for an employer’s group class or another format.",
+        "verificationTips": "Confirm the credential and training the employer wants before paying for an exam or course.",
+        "officialLinks": [
+          {
+            "label": "ACE · Personal Trainer eligibility",
+            "href": "https://www.acefitness.org/fitness-certifications/personal-trainer-certification/default.aspx"
+          },
+          {
+            "label": "ACE · Certification Exam Candidate Handbook",
+            "href": "https://contentcdn.eacefitness.com/assets/certification/pdfs/Certification-Exam-Candidate-Handbook.pdf#page=6"
+          }
+        ]
+      },
+      {
+        "name": "NRPA Certified Park and Recreation Professional",
+        "officialScope": "NRPA’s CPRP credential has eligibility routes that consider education and experience, plus an exam. Its official site lists a two-year certification term.",
+        "workplaceBoundary": "Recreation leader hiring criteria come from the employer. A CPRP credential may be relevant to professional growth where the agency recognizes it.",
+        "verificationTips": "Check whether the position you want lists CPRP. Read the employer qualification standard and the current issuer terms separately.",
+        "officialLinks": [
+          {
+            "label": "NRPA · Become a Certified Park and Recreation Professional",
+            "href": "https://www.nrpa.org/certification/CPRP/become-a-cprp/"
+          },
+          {
+            "label": "NRPA · CPRP eligibility and renewal FAQ",
+            "href": "https://www.nrpa.org/certification/CPRP/cprp-frequently-asked-questions/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about a real shift",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Class or program mix",
+        "question": "Could you describe last Tuesday’s shift, including the amount of paid preparation and admin time?"
+      },
+      {
+        "label": "Paid hours",
+        "question": "How do cancellations and a seasonal gap affect guaranteed hours or pay?"
+      },
+      {
+        "label": "Record ownership",
+        "question": "Who can approve a class time change, a roster update, and a program access request?"
+      },
+      {
+        "label": "Credential cost",
+        "question": "What would I pay for and how do costs or requirements change if I cover a different program?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks",
+    "title": "Make a sample a supervisor could review",
+    "summary": "Choose a fitness schedule or a recreation plan. Use invented entries and public role and tool descriptions throughout.",
+    "tracks": [
+      {
+        "id": "fitness",
+        "title": "Class coverage record",
+        "badge": "Fitness schedule",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the Mindbody fitness overview’s booking and scheduling sections as context. It describes bookable client schedules and coordinating staff schedules. On paper, make a client calendar with class, time, and booking status, then a staff calendar with class, room, and assigned coverage. Mark a detail each audience needs."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use Mindbody’s public waitlist automation page, which shows that an open place can move someone onto a roster. Make a two-class reconciliation sheet with invented booking status, roster addition, sign-in, and cancellation fields. Mark one status that would still need confirmation and where an approver would record a correction."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the Chattanooga class specification and ACE’s qualification page. Draw an eligibility timeline with class-format requirements, assumed renewal time, and one reimbursement question for a supervisor."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Present one week of imaginary classes with a short class status handoff. Have a reader verify two roster counts and explain which person could authorize a coverage change."
+          }
+        ]
+      },
+      {
+        "id": "recreation",
+        "title": "Activity plan and access handoff",
+        "badge": "Recreation program",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the Portland Recreation Leader specification and sketch a two-session arts activity, its supplies, and the roles assigned to the front desk and program lead."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read CivicPlus’s Waiting List Guide. Make an invented roster with separately recorded enrollment and attendance. Explain why each field is necessary for the next staff member."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the Seattle accommodation request form to identify the boundary between a program note and a request handled through another channel. Create a neutral status-only mock log."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Deliver the two-session activity plan and roster summary. Ask a reader to locate the person who can approve an update and check whether the handoff keeps access requests separate from attendance."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Which part of the job would you enjoy repeating?",
+    "summary": "Use concrete tasks and conditions to compare employers. A program you like attending may still offer a shift pattern you would struggle to sustain.",
+    "skillsHeading": "Tasks you want to own",
+    "skillsOptions": [
+      {
+        "id": "class-routine",
+        "track": "roleA",
+        "label": "Own a recurring class",
+        "summary": "Follow the same type of class or individual appointment across weeks and stay interested in participants’ progress.",
+        "interviewQuestions": [
+          "How much of the job is recurring instruction with the same people?"
+        ]
+      },
+      {
+        "id": "class-handoff",
+        "track": "roleA",
+        "label": "Keep bookings and sign-ins straight",
+        "summary": "Handle the scheduling record around the session and communicate coverage changes with the desk.",
+        "interviewQuestions": [
+          "Who reconciles when a class sign-in and schedule do not match?"
+        ]
+      },
+      {
+        "id": "program-plan",
+        "track": "roleB",
+        "label": "Organize different activities",
+        "summary": "Prepare materials, coordinate with colleagues, and work with participants across several program types.",
+        "interviewQuestions": [
+          "Which decisions can I make when adapting the activity plan?"
+        ]
+      },
+      {
+        "id": "access-roster",
+        "track": "roleB",
+        "label": "Document participation and route requests",
+        "summary": "Keep the attendance record usable while sending access requests to the responsible person.",
+        "interviewQuestions": [
+          "Who owns a request that is still open on the program date?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Working conditions you can sustain",
+    "conditionsOptions": [
+      {
+        "id": "split-shift",
+        "track": "roleA",
+        "label": "Early or late training slots",
+        "summary": "Review a full week with early and late sessions and count the time you can realistically use between bookings.",
+        "interviewQuestions": [
+          "Can I hold several classes in consecutive time blocks?"
+        ]
+      },
+      {
+        "id": "unfilled-class",
+        "track": "roleA",
+        "label": "Payment and enrollment changes",
+        "summary": "Consider which paid hours you can count on during a week when demand is lower.",
+        "interviewQuestions": [
+          "How often was a class shortened, cancelled, or reassigned last month?"
+        ]
+      },
+      {
+        "id": "season-gap",
+        "track": "roleB",
+        "label": "Seasonal hours",
+        "summary": "Some programs end before other shifts begin. Confirm which weeks are covered in writing.",
+        "interviewQuestions": [
+          "How often do employees roll from one program season to the next?"
+        ]
+      },
+      {
+        "id": "multi-site",
+        "track": "roleB",
+        "label": "Variety and location changes",
+        "summary": "Switching between activities, participant groups, or sites requires time to reset.",
+        "interviewQuestions": [
+          "How much notice is typical for work at another center?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What happened the last time a room changed with participants already booked?",
+      "What time or authority was most commonly misunderstood by new staff?"
+    ],
+    "crossTrackNote": "If both options appeal, look for a dual-role position and verify which duty, credential, and pay rules apply to each scheduled block.",
+    "offlinePrintHint": "Keep one copy for a conversation at the facility. Write down the number of paid hours and who approves the handoffs you selected."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a schedule note or an attendance handoff",
+    "summary": "Use paper or your own editor. Pick one track and write a handoff in five minutes from the supplied training records.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public records context: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Mindbody · Class waitlist automation",
+        "href": "https://www.mindbodyonline.com/business/education/product-waitlist-improvements",
+        "note": "Shows how a booking can appear on the class roster."
+      },
+      {
+        "label": "CivicPlus · Waiting List Guide",
+        "href": "https://www.civicplus.help/recreation-management/docs/waiting-list-guide",
+        "note": "Distinguishes a waiting record from enrollment."
+      }
+    ],
+    "factSummaryHeading": "Training desk records: ",
+    "factSummary": "Maple packet M3, 5:20 p.m. Central. On Track A, count a class as confirmed if M3 gives it both room assignment and instructor confirmation. H30 lists Oak and instructor confirmed. H31 lists Birch and instructor response pending. H32 has instructor confirmation and only a room request. Fitness Lead Ana approves calendar changes; Scheduler Ren enters approved updates.\n\nOn Track B, use the R2 craft session and count individual rows with enrolled status and a same-session sign-in. D51 is enrolled with R2 sign-in. D52 is waitlisted with an R2 front-desk inquiry and has no sign-in. D53 is enrolled with R2 sign-in. D54 is enrolled with no R2 sign-in. An access request A7 is logged as received in a separate queue. Recreation Lead Sam approves attendance corrections; Clerk Toni records them. The access office holds A7.",
+    "taskA": {
+      "title": "Write the group fitness coverage note",
+      "instruction": "Give the confirmed count, packet and time. Identify what each open class record needs. Identify the approver and recorder."
+    },
+    "taskB": {
+      "title": "Write the recreation attendance handoff",
+      "instruction": "Give the attendance count for the craft session and include packet and time. Distinguish the remaining rows from the access request. Identify the approver and recorder."
+    },
+    "rubricTitle": "Check your handoff",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Meet both shared checks and both checks listed under the track you chose.",
+    "rubricItems": [
+      "Both: Include packet M3, cutoff time and the correct numerator and denominator.",
+      "Both: Distinguish who approves from who records the approved update.",
+      "Track A: Count only confirmed classes and distinguish the unresolved room and staffing evidence.",
+      "Track A: Retain both pending classes as open while describing the one with complete evidence.",
+      "Track B: Count only the rows with recorded attendance, and describe why each excluded row stays outside the count.",
+      "Track B: Keep the received access request with the access office and separate from the attendance result."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "Maple M3 at 5:20 p.m. Central has one confirmed class out of three. H30 has Oak assigned and the instructor’s confirmation. H31 has an assigned room and still awaits a reply from its instructor. H32 has a confirmed instructor and a room request that has yet to become an assignment. Both remain open on the calendar. Ana, the fitness lead, approves any calendar change. Ren, the scheduler, enters the approved update.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "Maple M3 at 5:20 p.m. Central shows two of four roster rows with recorded R2 attendance: D51 and D53. D52 is on the waitlist with an inquiry only, and D54 has enrollment without a sign-in for R2. Leave each outside the attendance result. The access office owns the received A7 request, which remains separate from the roster. Sam, the recreation lead, approves attendance corrections. Toni, the clerk, records the approved updates."
+  },
+  "tools": {
+    "title": "Check the role against your interests and schedule",
+    "summary": "Use the tools when you need a broader comparison or a question to take to an employer.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Explore the activities you prefer",
+        "description": "Look at whether recurring instruction or managing a changing mix of activities holds most appeal.",
+        "purposeHint": "Use after sketching a typical shift.",
+        "ctaLabel": "Take the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Compare the conditions behind the public schedule",
+        "description": "Reflect on early shifts, group contact, and flexibility before comparing workplaces.",
+        "purposeHint": "Use to identify the conditions you most want to verify.",
+        "ctaLabel": "Take the career planning and work style test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Career exploration",
+        "meta": "Two roles",
+        "tone": "roleA",
+        "title": "Compare another job in the facility",
+        "description": "Try a different combination if the same facility offers recreation, instruction, and coordination jobs.",
+        "purposeHint": "Useful when two postings share the same work address.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Worksheet",
+        "tone": "roleB",
+        "title": "Take two questions to a shift lead",
+        "description": "Record one issue about pay and one about who approves changes.",
+        "purposeHint": "Use when you can ask about a recent week of work.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupational profiles",
+    "profileLinks": [
+      {
+        "label": "Exercise Trainers and Group Fitness Instructors",
+        "href": "/en/career/jobs/exercise-trainers-and-group-fitness-instructors"
+      },
+      {
+        "label": "Recreation Workers",
+        "href": "/en/career/jobs/recreation-workers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "roles",
+      "question": "Can a recreation worker also teach fitness classes?",
+      "answer": "Some recreation centers employ both roles or divide a combination position into distinct duties. Read the scheduled assignment and the credential named in the posting before assuming you can take a class. Chattanooga’s fitness classification illustrates a group-instruction credential requirement. Portland’s Recreation Leader description illustrates broader direct program delivery."
+    },
+    {
+      "id": "certificates",
+      "question": "Does a personal-training certificate qualify me for a group class?",
+      "answer": "Ask for the exact credential and class format the employer accepts. ACE has distinct personal trainer and group fitness certification exams. Its group fitness page also describes a separate certificate route. Eligibility for an issuer’s exam and authorization to lead a particular workplace format are separate questions."
+    },
+    {
+      "id": "access",
+      "question": "Who decides an accommodation request?",
+      "answer": "The employer’s designated office or official handles it under the organization’s policy. Ask which person handles the request and what staff may place in a shared roster or shift handoff. Seattle Parks and Recreation provides a public example of a separate request channel for its activities and services."
+    },
+    {
+      "id": "pay",
+      "question": "How can I compare two offers at the same level?",
+      "answer": "For fitness, verify the rate per paid hour or class, paid preparation, and cancellation terms. For recreation, check the actual pay grade or rate, guaranteed hours, and paid weeks. Ask which written criteria lead to another step, regular classes, or more program responsibility. Request a recent shift to see whether the fitness job includes a class you own or mainly desk coverage, and whether recreation work includes activity responsibility or mostly check-ins. In the same city and at the same level, compare guaranteed cash over 12 months after credential costs, then divide by all expected work hours, including required preparation. A higher posted rate can produce less cash when it buys fewer hours."
+    },
+    {
+      "id": "tools",
+      "question": "What can scheduling software automate in 2026?",
+      "answer": "Mindbody documents a configurable option that can move a waitlisted client onto the roster when a class spot opens. A roster addition establishes a booking. Staff still reconcile actual sign-ins, and the employer assigns who may approve corrections. CivicPlus similarly distinguishes a waitlist entry from enrollment. When a recreation participant submits an access request, the designated office handles it separately. Scheduling messages can report booking status without disclosing the contents of the access request."
+    },
+    {
+      "id": "work-style",
+      "question": "Which job is easier to fit around another commitment?",
+      "answer": "It depends on the offers. Fitness work may cluster in early or late class slots with gaps. Recreation may offer steady blocks during a season with less work between seasons. Ask for a recent schedule, a written paid-hours guarantee, and rules on cancellations or substitutions. Compare what each employer can commit to across the months when you need the hours."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupations and employer examples",
+      "links": [
+        {
+          "label": "O*NET · Exercise Trainers and Group Fitness Instructors",
+          "href": "https://www.onetonline.org/link/details/39-9031.00"
+        },
+        {
+          "label": "O*NET · Recreation Workers",
+          "href": "https://www.onetonline.org/link/details/39-9032.00"
+        },
+        {
+          "label": "BLS · Fitness Trainers and Instructors outlook",
+          "href": "https://www.bls.gov/ooh/personal-care-and-service/fitness-trainers-and-instructors.htm"
+        },
+        {
+          "label": "BLS · Recreation Workers outlook",
+          "href": "https://www.bls.gov/ooh/personal-care-and-service/recreation-workers.htm"
+        },
+        {
+          "label": "Chattanooga · Group Fitness Instructor classification",
+          "href": "https://chattanooga.gov/sites/default/files/resources/Group-Fitness-Instructor.pdf#page=2"
+        },
+        {
+          "label": "Fort Worth · Recreation Instructor class description, August 2025",
+          "href": "https://www.fortworthtexas.gov/files/assets/public/v/3/hr/documents/job-descriptions/r/recreation-instructor-rev-08.13.2025.pdf#page=1"
+        },
+        {
+          "label": "Portland · Recreation Leader class specification",
+          "href": "https://www.portland.gov/sites/default/files/2020-05/recreation-leader.pdf#page=1"
+        },
+        {
+          "label": "San Diego · Recreation Leader I class specification",
+          "href": "https://www.sandiego.gov/sites/default/files/legacy/empopp/pdf/classspecs/Rec-Ldr-1.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "Credentials, tools, and access responsibilities",
+      "links": [
+        {
+          "label": "ACE · Group Fitness Instructor eligibility",
+          "href": "https://www.acefitness.org/fitness-certifications/group-fitness-certification/default.aspx"
+        },
+        {
+          "label": "ACE · Personal Trainer eligibility",
+          "href": "https://www.acefitness.org/fitness-certifications/personal-trainer-certification/default.aspx"
+        },
+        {
+          "label": "ACE · Certification Exam Candidate Handbook",
+          "href": "https://contentcdn.eacefitness.com/assets/certification/pdfs/Certification-Exam-Candidate-Handbook.pdf#page=6"
+        },
+        {
+          "label": "NRPA · Become a Certified Park and Recreation Professional",
+          "href": "https://www.nrpa.org/certification/CPRP/become-a-cprp/"
+        },
+        {
+          "label": "NRPA · CPRP eligibility and renewal FAQ",
+          "href": "https://www.nrpa.org/certification/CPRP/cprp-frequently-asked-questions/"
+        },
+        {
+          "label": "Seattle Parks and Recreation · Accommodation Request Form",
+          "href": "https://www.seattle.gov/documents/departments/parksandrecreation/policiesplanning/ada/ada%20accommodation%20request%20form%209.18.25_ada.pdf#page=2"
+        },
+        {
+          "label": "Mindbody · Class Sign In screen",
+          "href": "https://support.mindbodyonline.com/s/article/203259423-Classes-Class-Sign-in-screen?language=en_US"
+        },
+        {
+          "label": "Mindbody · Class waitlist automation",
+          "href": "https://www.mindbodyonline.com/business/education/product-waitlist-improvements"
+        },
+        {
+          "label": "Mindbody · Fitness booking and scheduling overview",
+          "href": "https://www.mindbodyonline.com/business/fitness"
+        },
+        {
+          "label": "CivicPlus · Waiting List Guide",
+          "href": "https://www.civicplus.help/recreation-management/docs/waiting-list-guide"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 U.S. wage references",
+      "links": [
+        {
+          "label": "O*NET fitness profile · detailed occupational wages",
+          "href": "https://www.onetonline.org/link/localwages/39-9031.00"
+        },
+        {
+          "label": "O*NET recreation profile · detailed occupational wages",
+          "href": "https://www.onetonline.org/link/localwages/39-9032.00"
+        },
+        {
+          "label": "BLS · May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    }
+  ]
+}

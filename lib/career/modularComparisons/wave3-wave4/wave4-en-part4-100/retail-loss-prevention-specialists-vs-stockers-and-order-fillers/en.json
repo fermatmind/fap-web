@@ -1,0 +1,569 @@
+{
+  "pairId": "retail-loss-prevention-specialists-vs-stockers-and-order-fillers",
+  "locale": "en",
+  "title": "Retail Loss Prevention Specialists vs. Stockers and Order Fillers: Check a Variance or Fill the Order?",
+  "shortTitle": "Retail Loss Prevention Specialists vs. Stockers and Order Fillers",
+  "description": "Compare U.S. stock handling and retail loss prevention through shift duties, wage sources, entry and a paper stock exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "The shelf needs more notebooks, but the stock count disagrees with the store record. A stocker fills the request from verified stock and records any short pick. A loss prevention specialist can document the difference for review. That is one part of a store role that can also cover risk reviews, incident reports and contact with shoppers and staff. Choose stocking if you want to move goods through a defined flow. Consider loss prevention if you prefer checking evidence, writing clear reports and staying available on the store floor.",
+    "roleA": {
+      "badgeTitle": "Reconcile a store exception",
+      "riasecLabel": "Holland CER",
+      "aliases": "Loss Prevention Associate, Asset Protection Specialist",
+      "keywords": "Cycle count, shrink, variance log, receiving record"
+    },
+    "roleB": {
+      "badgeTitle": "Put the right goods where they are needed",
+      "riasecLabel": "Holland CRE",
+      "aliases": "Stock Clerk, Order Filler",
+      "keywords": "SKU, case pack, pick ticket, short pick"
+    },
+    "interviewBoundaryTitle": "Ask which part of the goods flow you own",
+    "interviewBoundaryQuestions": [
+      "Who reviews counts that disagree with receiving or sales records, and what does a scheduled review cover?",
+      "Would I mainly replenish shelves, pick orders or both, and who resolves an unfilled line?"
+    ],
+    "riasecBoundaryNote": "The Holland letters describe interests. Check physical requirements, approved duties and job qualifications independently."
+  },
+  "topology": {
+    "title": "From checked counts to a store review and a filled request",
+    "summary": "The same item can appear on a count record and an order line. The count asks what matches the stock records at a specific time. The order asks what can be supplied from a particular location.",
+    "ariaLabel": "Three stages of retail variance review and three stages of stock fulfillment.",
+    "leftZoneTitle": "Variance review",
+    "rightZoneTitle": "Stock fulfillment",
+    "centerZoneTitle": "Item and unit",
+    "upperBridge": {
+      "title": "At intake",
+      "line1": "Match the item identifier",
+      "line2": "Confirm the record's unit"
+    },
+    "lowerBridge": {
+      "title": "At handoff",
+      "line1": "State what can be verified",
+      "line2": "Route open issues to the assigned owner"
+    },
+    "leftSteps": [
+      {
+        "title": "Align the two count records",
+        "detail": "Match the SKU and period. Compare like units and record where the quantities came from. A case pack on a receipt and individual units on a cycle count need a documented conversion."
+      },
+      {
+        "title": "Carry forward the open variance",
+        "detail": "Mark what was checked and what is missing. Keep a statement about the measured difference separate from any explanation of the cause."
+      },
+      {
+        "title": "Handoff for review",
+        "detail": "Use the assigned retail review route for a discrepancy. The authorized inventory or store reviewer decides what investigation of the records or accounting action is appropriate."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Read the pick ticket",
+        "detail": "Check requested SKU, unit and assigned location. A shelf request can quote units while another order requests cases of the same item."
+      },
+      {
+        "title": "Report the quantity available for the line",
+        "detail": "Record what could be verified against the ticket. When the available amount falls short, give the actual quantity and leave the remaining demand visible."
+      },
+      {
+        "title": "Report the service exception",
+        "detail": "Send an unfilled line to the designated fulfillment lead. That lead can approve the response within the employer's assignment. A separate owner may be needed for a stock balance correction."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the outputs, tools and costs of a shift",
+    "summary": "Start with the five everyday differences. Expand to check example entry standards, decision rights and work settings.",
+    "roleAColumn": "Retail Loss Prevention Specialists",
+    "roleBColumn": "Stockers and Order Fillers",
+    "expandButtonLabel": "Show three more rows: entry, approval and settings",
+    "collapseButtonLabel": "Hide three rows: entry, approval and settings",
+    "rows": [
+      {
+        "id": "product",
+        "dimension": "What the shift produces",
+        "roleA": "Loss prevention produces store audit findings and incident records as well as count discrepancy reports. The reader should be able to recheck which item or event the record covers, when it was recorded and what remains unknown. Store risk follow-up may sit with an assigned reviewer.",
+        "roleB": "The work may produce replenished shelves, filled order lines or a record of how much of a request could be completed. A pick ticket records the requested amount and the completed quantity. An order can be partially fulfilled even when its item records remain accurate.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and documents",
+        "roleA": "A cycle-count report, a receiving record and a variance log are common ways of following an inventory difference across departments. A comparison can use a spreadsheet. Keep the checked unit and the source date attached to the value after moving it into a summary.",
+        "roleB": "A pick ticket, item label and handheld scanner or warehouse management screen can identify a SKU and bin. The site may use case quantities in receiving and eaches for orders. A completed scan or paper tally needs to refer to the correct unit.",
+        "defaultVisible": true
+      },
+      {
+        "id": "constraints",
+        "dimension": "Conditions that may rule out the work",
+        "roleA": "A store-based role can keep you active on the floor, in contact with shoppers and coworkers, with reports to finish between interruptions. A Target hiring example describes a physically active shift with variable evening, weekend or holiday coverage. Ask how the employer divides floor work and writing time.",
+        "roleB": "Standing, walking, reaching and lifting can recur across a shift. Work may be timed around truck arrivals, shelf resets or order cutoffs. Ask for the actual load weights, shift pattern, equipment expectations and the site's task rotation before choosing between employers.",
+        "defaultVisible": true
+      },
+      {
+        "id": "boundary",
+        "dimension": "Incomplete counts and unfilled demand",
+        "roleA": "A missing count is missing evidence. If there is a measured difference, the variance can be logged with the source and its current review status. The loss prevention worker does not need to assign blame to make the record useful to the inventory team.",
+        "roleB": "When the pick face is short, the stocker can record the amount verified for that line. Remaining demand belongs in the fulfillment workflow. The line result does not establish how many units the building contains or who may approve a change to the inventory ledger.",
+        "defaultVisible": true
+      },
+      {
+        "id": "transfer",
+        "dimension": "What a move between teams takes",
+        "roleA": "Order filling can teach item identification and unit accuracy, which are useful for verifying a variance. Show that you can trace the quantity back to a source and write about it for a reviewer. Employers may still ask for site training and role-specific prerequisites.",
+        "roleB": "Record review can teach good handoffs and unit checks, but daily fulfillment adds repetitive physical work and timed requests. Show that you can keep a clean line record while handling normal variations in volume. Learn the local process during assigned training.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry examples",
+        "roleA": "Target's Fairview, Oregon asset protection example asks for a high school diploma or equivalent, age 18 or older and relevant local requirements. That example includes schedule flexibility. Other locations can assign different duties or set their own training requirements.",
+        "roleB": "BLS describes employer training for the hand-laborer and material-mover group. North Carolina's Inventory Assistant class, a related stockroom example, gives high school or GED plus a year of related experience or an equivalent combination. Ask what a particular stocking or order vacancy requires.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Who can approve changes",
+        "roleA": "The assigned specialist documents the discrepancy and boundaries of the check. Store or inventory leadership may retain approval for follow-up and posted adjustments. Ask how those responsibilities are split where loss prevention reviews stock records.",
+        "roleB": "The worker records the quantity fulfilled and the unresolved demand. A lead may approve a fulfillment response while an inventory-control role owns any stock adjustment. A scanner's available labels do not establish workplace authority.",
+        "defaultVisible": false
+      },
+      {
+        "id": "settings",
+        "dimension": "Where the job is done",
+        "roleA": "A retailer can assign specialists to store teams or centralized functions. The closest link might be to retail operations, inventory control or an asset protection manager. Ask which duties are allotted at your site and where an exception goes next.",
+        "roleB": "Some jobs are mainly shelf and display work, some mainly warehouse or store-based order picking, and others combine receiving and issue. The category covers these work settings. Learn what ends the shift's work and how jobs are assigned in peak periods.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "An order cutoff meets an unresolved stock record",
+    "summary": "A branch has a pending order for an item sold by the unit. The current shelf amount covers only part of that order. Separately, the inventory review compares a receipt for that item with a period count that has not been signed off.",
+    "triggerLabel": "Two handoffs before cutoff: ",
+    "triggerBody": "The picker can verify the shelf quantity. The reviewed receipt establishes a shipment in cases, but the matching count record is incomplete. The store makes separate fulfillment and inventory decisions.",
+    "triggerCaveat": "This case uses invented records and separate role assignments for comparison. The exercise below is a different case.",
+    "rows": [
+      {
+        "stage": "Open a stock record question",
+        "roleLabel": "Retail loss prevention specialist",
+        "tone": "roleA",
+        "verifiedFacts": "The inventory reviewer can see the case quantity on a dated receipt.",
+        "openGaps": "The period count still needs a verified quantity in matching units.",
+        "actionAndApproval": "The specialist prepares a record review note. The inventory lead authorizes a documented check and the count clerk records the approved assignment in this example."
+      },
+      {
+        "stage": "Pass along the unfilled order quantity",
+        "roleLabel": "Stocker or order filler",
+        "tone": "roleB",
+        "verifiedFacts": "The ticket requests units and the verified shelf amount fills only part of the line.",
+        "openGaps": "How the remaining demand will be handled has not been decided.",
+        "actionAndApproval": "The order filler reports the quantity that can be supplied. The fulfillment lead authorizes the disposition of the remaining demand and the order desk records that decision."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Verify where each exception lands",
+    "recoveryAcceptanceCriteria": "The inventory record can close after the documented verification and a recorded decision from the authorized owner. The order record needs actual units filled and the approved status of the remainder. The same material can be mentioned in both records with independent evidence and approval.",
+    "defenseLayerNote": "A short pick describes an order line. Accounting for store stock requires its own current evidence and scope."
+  },
+  "payAndCerts": {
+    "title": "One exact wage occupation and one pooled estimate",
+    "summary": "Stockers and Order Fillers has a national wage row. The narrow retail loss prevention title is displayed with a broader protective service group's estimates.",
+    "salaryHeading": "May 2025 U.S. hourly pay percentiles",
+    "salaryBody": "The Stockers and Order Fillers P75 is $21.47, higher than the broader protective-service group's P50 of $20.45. Both use May 2025 national OEWS hourly employee data. Stockers and Order Fillers (53-7065) shows P10/P25/P50/P75/P90 of $14.48/$16.56/$17.95/$21.47/$23.68. Retail Loss Prevention Specialists maps to pooled Protective Service Workers, All Other (33-9099), at $15.61/$17.03/$20.45/$26.40/$35.86. Those figures cannot produce an exact pay gap for retail loss prevention. OEWS measures covered employee gross straight-time wages and excludes overtime premiums, shift differentials, employer benefit costs and self-employed workers.\n\nHourly offers can differ in base rate, usual hours and whether a second shift pays a separate differential. Some jobs offer full-time status with changing weekly schedules. The Fairview Target example says the role is full-time and does not guarantee 40 hours. For a stock job, ask whether cross-training, receiving, equipment or lead tasks change grade or schedule. In loss prevention, ask what extra responsibility comes with report review or store coverage.\n\nFor local offers at the same level, calculate weekly base pay from probable and guaranteed hours separately. Add any confirmed shift amounts with their eligible hours. Keep paid training, benefits and commute costs out of that base calculation and compare them separately. For your first and fifth year, ask which grade change is plausible, what duties and qualifications it requires and whether the starting schedule lets you afford the transition.",
+    "certs": [
+      {
+        "name": "Retail loss prevention and in-house security registration",
+        "officialScope": "California BSIS describes a proprietary private security officer as an unarmed worker employed solely for one employer's own security as a primary duty, with a required distinctive uniform and likely public interaction. The services are not contracted to others. Registration applies to covered duties subject to exceptions.",
+        "workplaceBoundary": "Working with stock records does not on its own settle the legal classification. The employer's hiring requirements and the state's role rules are separate.",
+        "verificationTips": "Ask for written duties and check applicability with the regulator before treating any requirement as universal.",
+        "officialLinks": [
+          {
+            "label": "BSIS proprietary officer fact sheet",
+            "href": "https://bsis.ca.gov/forms_pubs/ppso_fact.pdf#page=1"
+          },
+          {
+            "label": "BSIS FAQ",
+            "href": "https://www.bsis.ca.gov/consumers/faqs/ppso.shtml"
+          },
+          {
+            "label": "Target hiring example",
+            "href": "https://corporate.target.com/jobs/w05/37/assets-protection-specialist"
+          }
+        ]
+      },
+      {
+        "name": "Stockroom training and assigned equipment",
+        "officialScope": "U.S. OSHA's powered industrial truck standard requires employers to ensure operators receive training and evaluation for covered truck assignments. Receiving and shelf stock roles can have different equipment requirements.",
+        "workplaceBoundary": "An entry offer may combine stock counts and manual replenishment. Ask whether powered equipment actually belongs to the assignment and what the employer requires before using it.",
+        "verificationTips": "Check the written job description, the employer's training process and any workplace restrictions. The North Carolina class is an example of education and experience for related work.",
+        "officialLinks": [
+          {
+            "label": "OSHA regulation, paragraph (l)",
+            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.178"
+          },
+          {
+            "label": "North Carolina Inventory Assistant",
+            "href": "https://oshr.nc.gov/state-employee-resources/classification-compensation/classification/class-specifications/class-specification?job_code=32000284"
+          },
+          {
+            "label": "BLS occupation group",
+            "href": "https://www.bls.gov/ooh/transportation-and-material-moving/hand-laborers-and-material-movers.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Find out what your first week needs",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Retail loss prevention",
+        "question": "Which count cases would I document, who can approve any correction and when do I get time to write?"
+      },
+      {
+        "label": "Stock and fulfillment",
+        "question": "What units and equipment do I start with, how is training scheduled and what happens to an unfilled line?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Reconcile a receipt or a pick ticket on paper in five minutes",
+    "summary": "Choose one track for the 3 p.m. handoff. Work with the notes below and write a four-line report. The public occupation links explain the work, and the data here provide everything needed. No real merchandise, records, scanners or software are involved.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Public occupation profiles: ",
+    "publicLinks": [
+      {
+        "label": "O*NET retail loss prevention tasks",
+        "href": "https://www.onetonline.org/link/details/33-9099.02"
+      },
+      {
+        "label": "O*NET stockers and order fillers tasks",
+        "href": "https://www.onetonline.org/link/details/53-7065.00"
+      }
+    ],
+    "factSummaryHeading": "Simulated stock documents: ",
+    "factSummary": "A. Count review CR-41 covers pen SKU PEN3. The expected amount is four cases. Each case contains nine pens. The verified count is three full cases and five loose pens. All counts relate to the same time and item. No paperwork establishes a cause for the difference. The retail inventory lead may authorize a check or stock correction. The count recorder enters any authorized outcome. No approval appears on this sheet.\n\nB. Pick ticket PT-28 requests 25 individually wrapped brushes of SKU BR2 from bin D4. The amount available for this ticket at D4 is two full cases of eight brushes and six loose brushes, all BR2. There is no confirmed amount from any other location. Only the fulfillment lead may approve the response to remaining demand. The order desk records the lead's authorized response. The response is open.",
+    "taskA": {
+      "title": "Report the inventory difference",
+      "instruction": "Convert the expected and checked stock to individual pens and state the direction and size of the variance. Keep the cause open and identify who can approve and record a stock correction or follow-up."
+    },
+    "taskB": {
+      "title": "Report the pick result",
+      "instruction": "Calculate individual brushes available for the ticket and the remaining demand. Keep the unverified location amount out of your total and state which roles own approval and recording."
+    },
+    "rubricTitle": "Review the written handoff",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Meet both shared checks plus both for your track. Recheck the converted quantities before signing your paper note.",
+    "rubricItems": [
+      "Both: Provide the record ID and 3 p.m. snapshot.",
+      "Both: Keep approval open and state the approval and recording roles.",
+      "Track A: Give the expected and verified quantities in individual pens.",
+      "Track A: Give the amount and direction of the variance and leave cause open.",
+      "Track B: Give the verified brush quantity and remaining demand for the line.",
+      "Track B: Keep evidence restricted to BR2 at D4 and leave any other location unverified."
+    ],
+    "sampleAnswerALabel": "Inventory record review: ",
+    "sampleAnswerA": "At 3 p.m., CR-41 expects 36 pens of PEN3 from four cases of nine. The verified count of three full cases and five loose equals 32 pens. The count is four pens below expectation. The source does not establish a reason. There is no approval recorded. The retail inventory lead can approve a follow-up check or a stock correction and the count recorder records that approved decision. I would leave the cause and resolution fields open.",
+    "sampleAnswerBLabel": "Order line handoff: ",
+    "sampleAnswerB": "At 3 p.m., PT-28 requests 25 individual BR2 brushes. Bin D4 has 22 verified for the line, from 16 in full cases and six loose. Three brushes remain unfilled. No quantity from another location is confirmed, so I recorded a short pick for this line. The fulfillment lead approves the response for the remaining three and the order desk records the authorized disposition. The response stays open on this report."
+  },
+  "thirtyDayPlugin": {
+    "title": "Practice a month of goods records on paper",
+    "badge": "Portfolio",
+    "summary": "Use invented items and quantities. Make four single-page samples for one track using public references as vocabulary, with no employer records, products or systems.",
+    "tracks": [
+      {
+        "id": "variance",
+        "title": "Store inventory review",
+        "badge": "Retail loss prevention",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Cycle-count worksheet. Make a five-item store count with the same SKU and unit on both sides. Add one row checked to match and one with a documented difference. Give each record a unique paper ID."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Receipt validation note. Use the State Department receiving example to draft a checklist for a pretend shipment. Explain which evidence tells you quantity and unit, and keep any unchecked amount out of the verified column."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Variance summary. Aggregate two different observation dates without double-counting the same report. Mark which records support a count observation and which require a reviewer to verify a unit."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Review memo. Draft one concise handoff showing a prior count, updated record and authorized sign-off in the simulation. Keep an unknown cause visible and label who records any approved corrective action."
+          }
+        ]
+      },
+      {
+        "id": "fulfillment",
+        "title": "Stock and order handoffs",
+        "badge": "Stockers and order fillers",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Item and package list. Use GS1 guidance to label three invented item IDs and their case packs. Show units per sealed case and a separate quantity of loose items for each."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Paper pick recap. Use the O*NET profile to identify a fulfillment task. Design four pick lines with requested and confirmed quantities. Calculate what is short, with no guessed stock from other locations."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Replenishment summary. Draw a simple record for a shelf request and its assigned SKU. Give a planned quantity, confirmed quantity and a future request for the amount still needed."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "End-of-shift handoff. Combine a completed order and an unresolved short pick into two lines. Ask a reader to reproduce your totals and point to the decision owner and recorded outcome on each line."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Test count accuracy and shift fit",
+    "summary": "Choose a useful skill to show and one uncertainty to take into a hiring conversation.",
+    "skillsHeading": "Skills you can show from a paper example",
+    "skillsOptions": [
+      {
+        "id": "variance",
+        "label": "Trace an inventory variance",
+        "summary": "Show how a source and known unit support a quantity without implying a cause.",
+        "interviewQuestions": [
+          "Which sources count as verified for a new hire's first variance report?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "pick",
+        "label": "Give the correct quantity on the order line",
+        "summary": "State checked units, open demand and location together.",
+        "interviewQuestions": [
+          "Where does a short pick go after I record my result?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "scale",
+        "label": "Work across cases and individual units",
+        "summary": "Keep a conversion source tied to each item and date.",
+        "interviewQuestions": [
+          "Which stock records may report the same SKU in different units?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Shift conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "coverage",
+        "label": "Find protected report time",
+        "summary": "Check whether activity and interruptions leave time to write accurate notes.",
+        "interviewQuestions": [
+          "What reports are expected by the end of each shift?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "handling",
+        "label": "Understand the physical work",
+        "summary": "Verify lifting expectations, amount of standing and supervised training.",
+        "interviewQuestions": [
+          "How much is shelf work, order work or receiving?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "schedules",
+        "label": "Compare predictable hours",
+        "summary": "Ask how demand changes hours or required availability.",
+        "interviewQuestions": [
+          "Which hours are guaranteed and how often does the schedule change?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who reviews an incomplete record at the end of the shift?",
+      "When does cross-training expand the work or change pay?"
+    ],
+    "crossTrackNote": "Your preferred pace, appetite for physical work and interest in tracing causes can each point in a different direction.",
+    "offlinePrintHint": "Bring one example with a short quantity and a review owner, plus one question about your shift."
+  },
+  "tools": {
+    "title": "Narrow down your next career question",
+    "summary": "Explore interests, work conditions, another comparison or your own notes.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "title": "Explore your interest in orderly practical work",
+        "description": "Consider the work activities that you would want to repeat.",
+        "purposeHint": "Use to identify which work feels promising.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "tone": "neutral"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "title": "Compare your preferred pace and setting",
+        "description": "Explore work activities, styles and settings.",
+        "purposeHint": "Use to prioritize daily conditions before interviewing.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "tone": "accent"
+      },
+      {
+        "id": "compare",
+        "badge": "Two occupations",
+        "meta": "Career comparison",
+        "title": "Compare another job pairing",
+        "description": "Check how two new titles differ in duties and preparation.",
+        "purposeHint": "Use once you have both occupation titles.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "tone": "neutral"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "title": "Save your questions about shifts and tasks",
+        "description": "Gather questions on physical work, scope and training.",
+        "purposeHint": "Use before reviewing offers.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet",
+        "tone": "neutral"
+      }
+    ],
+    "profileLinksLabel": "Read each occupation's profile",
+    "profileLinks": [
+      {
+        "label": "Retail Loss Prevention Specialists",
+        "href": "/en/career/jobs/retail-loss-prevention-specialists"
+      },
+      {
+        "label": "Stockers and Order Fillers",
+        "href": "/en/career/jobs/stockers-and-order-fillers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "goal",
+      "question": "How do the jobs differ when both involve stock counts?",
+      "answer": "An order filler counts to answer a particular shelf request or order. A loss prevention specialist can use a count with other records to document inventory differences for review. Ask who uses the result and how much time you would spend either fulfilling demand or reviewing evidence."
+    },
+    {
+      "id": "salary",
+      "question": "How should I evaluate a retail loss prevention and stocking offer?",
+      "answer": "The retail title is represented by a broader wage group. Start with the same-city, like-level offers and compare base pay, guaranteed hours and differentials. Ask whether team lead work, receiving, equipment qualifications or review duties affect the grade. Consider how many shifts involve repetitive shelf work or basic record entry and whether training offers a path toward duties you want. Compare benefits and training costs separately."
+    },
+    {
+      "id": "transfer",
+      "question": "Can I use stocking experience to move into loss prevention?",
+      "answer": "Stocking helps you recognize item and unit differences and document incomplete orders under time pressure. Add examples of tracing a discrepancy back to source records and writing a clear handoff. Check each employer's hiring standards and any state requirements for the actual loss prevention assignment."
+    },
+    {
+      "id": "adjustment",
+      "question": "Does an unfilled order automatically change the inventory balance?",
+      "answer": "A short pick records the outcome of a requested quantity at the assigned location. A balance correction needs whatever evidence and approval the employer requires. Ask whether fulfillment and inventory-control responsibilities go to separate leads."
+    },
+    {
+      "id": "entry",
+      "question": "Do stockers always need equipment authorization?",
+      "answer": "Some jobs focus on manual stocking or order fulfillment. If the employer assigns a covered powered industrial truck, OSHA's training and evaluation requirements apply. Ask which equipment belongs to the actual position and when training is provided."
+    },
+    {
+      "id": "automation",
+      "question": "How can warehouse or retail software affect the job in 2026?",
+      "answer": "Warehouse management software can log amounts actually picked and record an unfilled line. Retail reporting tools can organize discrepancies for review. Even if approved AI helps summarize a report, the person who checks the stock, unit and approved decision is still accountable for the record. Features and actual site use can differ significantly."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "jobs",
+      "title": "Occupation and hiring evidence",
+      "links": [
+        {
+          "label": "O*NET retail loss prevention",
+          "href": "https://www.onetonline.org/link/details/33-9099.02"
+        },
+        {
+          "label": "O*NET stockers and order fillers",
+          "href": "https://www.onetonline.org/link/details/53-7065.00"
+        },
+        {
+          "label": "BLS hand laborers and material movers",
+          "href": "https://www.bls.gov/ooh/transportation-and-material-moving/hand-laborers-and-material-movers.htm"
+        },
+        {
+          "label": "Target Fairview vacancy",
+          "href": "https://corporate.target.com/jobs/w05/37/assets-protection-specialist"
+        },
+        {
+          "label": "North Carolina Inventory Assistant class",
+          "href": "https://oshr.nc.gov/state-employee-resources/classification-compensation/classification/class-specifications/class-specification?job_code=32000284"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "National wage rows and definitions",
+      "links": [
+        {
+          "label": "Pooled protective-service wages",
+          "href": "https://www.onetonline.org/link/localwages/33-9099.02"
+        },
+        {
+          "label": "Stockers and Order Fillers wages",
+          "href": "https://www.onetonline.org/link/localwages/53-7065.00"
+        },
+        {
+          "label": "OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "Assignment, equipment and record conventions",
+      "links": [
+        {
+          "label": "California BSIS fact sheet",
+          "href": "https://bsis.ca.gov/forms_pubs/ppso_fact.pdf#page=1"
+        },
+        {
+          "label": "California BSIS FAQ",
+          "href": "https://www.bsis.ca.gov/consumers/faqs/ppso.shtml"
+        },
+        {
+          "label": "OSHA powered industrial truck standard",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.178"
+        },
+        {
+          "label": "GS1 packaging levels",
+          "href": "https://www.help.gs1us.org/packaging-level"
+        },
+        {
+          "label": "U.S. State Department receiving",
+          "href": "https://fam.state.gov/fam/14fah01/14fah010310.html"
+        },
+        {
+          "label": "Microsoft warehouse work exceptions",
+          "href": "https://learn.microsoft.com/en-us/dynamics365/supply-chain/warehousing/work-exceptions-log"
+        }
+      ]
+    }
+  ]
+}

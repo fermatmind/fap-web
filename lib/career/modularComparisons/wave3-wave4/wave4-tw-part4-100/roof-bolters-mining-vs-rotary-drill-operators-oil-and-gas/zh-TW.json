@@ -1,0 +1,626 @@
+{
+  "pairId": "roof-bolters-mining-vs-rotary-drill-operators-oil-and-gas",
+  "locale": "zh-TW",
+  "title": "礦山頂板錨杆工 vs 石油天然氣旋轉鑽機操作工：看地下坑道支護，還是對油氣井交班？",
+  "shortTitle": "礦山頂板錨杆工 vs 石油天然氣旋轉鑽機操作工",
+  "description": "比較礦井頂板支護與臺灣油氣旋轉鑽機工作的交件、場域、責任及薪資證據。附無現場操作的五分鐘紙上試做。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "礦山頂板錨杆工服務於地下礦井的頂板支護。比較職務時，先看現場人員依哪個已核准的計畫受派、要交哪段坑道的支護紀錄，和哪位礦場安全人員覆查。石油天然氣旋轉鑽機操作工則在油氣井場負責當班獲派的鑽機工作，交井號、班報、進度及設備狀態。臺灣前者有坑道支撐和頂磐栓的法規可查，未查到足以確認同一窄職有現行公開招募的原件；國內煤炭自 2001 年起停產。後者可見台灣中油歷史甄試與特定培育，應分開查看適用時點與條件。",
+    "roleA": {
+      "badgeTitle": "礦山頂板錨杆工",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "地下礦井頂板支護作業；臺灣法規用語為頂磐栓",
+      "keywords": "頂磐栓、岩磐、坑道支撐、安全日誌"
+    },
+    "roleB": {
+      "badgeTitle": "石油天然氣旋轉鑽機操作工",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "油氣探採鑽修井班員、旋轉鑽機操作工",
+      "keywords": "井號、鑽機、班報、井場交班"
+    },
+    "interviewBoundaryTitle": "面試先核實權責和當班工作",
+    "interviewBoundaryQuestions": [
+      "若在地下工作，場域是礦井、隧道工程還是礦業遺產維護？誰負責核定計畫、角色分派和班次查閱？",
+      "油氣職缺負責鑽機哪個工位，主要是當班設備、支援或紀錄？井場出勤、日夜輪班與地點寫在哪份雇用文件？",
+      "當班能交出什麼文件？完成登錄、班報審閱與批准更改作業狀態，分別由誰負責？"
+    ],
+    "riasecBoundaryNote": "何倫碼說的是工作興趣。實際職務依場域、法規、受訓條件和雇用內容確認。"
+  },
+  "topology": {
+    "title": "坑道支護與井場班組各自交接的文件",
+    "summary": "兩邊都需對到特定作業位置和當班狀態。坑道支撐按礦場管理文件及審閱；油氣鑽井則按當班井號與班組責任交接。",
+    "ariaLabel": "礦山頂板錨杆工和石油天然氣旋轉鑽機操作工的工作交接圖",
+    "leftZoneTitle": "礦山頂板錨杆工",
+    "centerZoneTitle": "查原計畫、原班及權責",
+    "rightZoneTitle": "石油天然氣旋轉鑽機操作工",
+    "leftSteps": [
+      {
+        "title": "核坑段與計畫",
+        "detail": "按適用工作文件辨坑段與已核准計畫，先核是否有同一區使用的版本；計畫提報與實際工作分派各有主體。"
+      },
+      {
+        "title": "留支護紀錄",
+        "detail": "記工作段、實際交接內容及需要專責者覆核的記錄。看見缺欄先辨來源、日期及誰應查明。"
+      },
+      {
+        "title": "交安全管理人員",
+        "detail": "坑道支撐的法定檢查按主管法規由礦場安全管理人員辦理；安全日誌依權責記錄與簽閱。作業者回報不能替代查驗與准行。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "核井號與班別",
+        "detail": "看當班所指派的井名、工作工位及發出時間，分辨上一班傳來的資訊和本班正式紀錄。"
+      },
+      {
+        "title": "留工位當班資料",
+        "detail": "依雇主班組分工保留鑽井班報、設備狀態或文件缺件，分類已核、提到但尚未核的訊息。"
+      },
+      {
+        "title": "交井場權責者",
+        "detail": "按班組安排提供需續查的資料。對於人員已通報的問題，保留現行作業狀態及誰有權批准異動。"
+      }
+    ],
+    "upperBridge": {
+      "title": "所有憑據先核適用位置",
+      "line1": "坑段、日期與核准計畫應有相應的原始文件。",
+      "line2": "井號、日期、班別及附件出處須對到本班資料。"
+    },
+    "lowerBridge": {
+      "title": "資料繳交和當場批准分開",
+      "line1": "坑內工人回傳支護紀錄，後續依安全權責查驗。",
+      "line2": "收到前後班文件，作業狀態要另由井場權責者確認。"
+    }
+  },
+  "matrix": {
+    "title": "對照兩種工位的七個面向",
+    "summary": "先辨交班內容、工具、風險和本地需求。再展開誰決定、怎麼入行與班次的差異。",
+    "roleAColumn": "礦山頂板錨杆工",
+    "roleBColumn": "石油天然氣旋轉鑽機操作工",
+    "expandButtonLabel": "展開 3 個比較維度",
+    "collapseButtonLabel": "收起 3 個比較維度",
+    "rows": [
+      {
+        "id": "out",
+        "dimension": "交的是哪種工作憑據",
+        "roleA": "固定職種負責地下礦井頂板的支護工作。臺灣對照看已核定適用的坑段、支撐紀錄及現場異常，供下一班追蹤待查處。依法由礦場安全管理人員檢查支撐，操作者的交班紀錄是另一層資料。",
+        "roleB": "依井場分派從事旋轉鑽機工作，交班說清楚哪一口井、哪個班別、當班進度以及設備或附件狀態。若前班曾反映問題，本班資料要說已回查哪一項、還缺誰確認。",
+        "defaultVisible": true
+      },
+      {
+        "id": "worktools",
+        "dimension": "工具和文件",
+        "roleA": "場內可見頂板錨固設備、核定實施計畫、坑道標記與礦場安全日誌等。設備名稱辨工種，紙面只用來查坑段及哪些資料已獲核可。法定安全日誌依身分記錄簽讀。",
+        "roleB": "有鑽機、井號標示、井場工作資料、鑽井班報和交班附件。設備與文書依受訓後分派管理；查班報時辨別資料的日期、來源班組、是否經當值權責者確認。",
+        "defaultVisible": true
+      },
+      {
+        "id": "burdens",
+        "dimension": "真實的工作負擔",
+        "roleA": "地下工作要考慮光照、活動空間、壓迫感、噪音和遇到疑慮時能否等安全人員確認。不同國家與礦別的實際條件不同。若求職時對方稱坑內工作，先核是營建、礦場還是遺產維護。",
+        "roleB": "井場可能要輪日夜班、駐點或配合不同地區的工位。中油過往探採鑽井簡章有陸野、海域及日夜輪班等描述，但要看當次雇用內容。時間限制、外地交通與用工型態都是面試重點。",
+        "defaultVisible": true
+      },
+      {
+        "id": "market",
+        "dimension": "臺灣能查到哪個工作",
+        "roleA": "可查礦場安全法的坑道支撐規定，也有煤礦停產以及個別舊坑轉型的資料。未核到頂板錨固窄職的現行公開招聘原件。隧道工程可用岩栓，但場型、契約、責任及任用不能直接套到礦場。",
+        "roleB": "有台灣中油油氣探採鑽井舊簡章及指定學校的培育公告。公司的探採與地熱案例可以辨相鄰領域，油氣、地下水與地熱作業的場域及雇用要求應分開讀。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "誰審與准",
+        "roleA": "坑內以頂磐栓或類似方法支撐岩磐時，礦場負責人先提出實施計畫報主管機關核准。當班依已核計畫及分派工作；礦場安全管理人員依法檢查坑道和採掘面的支撐狀況。",
+        "roleB": "依班組分派工作並通報。把原來的工作狀態、已收到的文件和下一步批准分欄；一位班員能補班報或回查附件，不等於能准復工、改派井位或跨班變更。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "訓練和任用",
+        "roleA": "礦業權者對在職礦場作業人員辦在職訓練，對新進實施職前訓練，主管機關按場型定課程基準。若任職名稱是礦場安全管理人員，另查法定資格與任免，不能只照支護組角色認定。",
+        "roleB": "以雇主當期類組、職務要求及證明文件為準。留意 114 年甄試與 115 學年度限定高中職培育的資格、日期與義務不同。地下水鑿井的合格證或工作證另有法規範圍。",
+        "defaultVisible": false
+      },
+      {
+        "id": "pace",
+        "dimension": "交班怎麼對過去資料",
+        "roleA": "同一坑道的區域與計畫可能有不同版次，交班時應讓接手者能追出哪一段已查、哪一份仍需核。礦場安全日誌法定角色須依規定保存、回讀及簽閱。",
+        "roleB": "前班的班報可交下一班參考，跨班但無法核署的訊息不併為本班已確認。對照井號、班時、工作進度、異常與附件，照實註明待查時間和負責人。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "兩個場域同時需要回查一份先前的記錄",
+    "summary": "假設一組紀錄顯示坑道支護的巡查表漏了核名，另一組的井班表引用上一班設備報告。先看資料是哪段、何時寫，再決定有什麼可交。",
+    "triggerLabel": "發生了什麼：",
+    "triggerBody": "坑道紙件標的與計畫相合，但待核的一份還沒看到權責人確認。油氣井場本班確有班報資料，但引用的附件仍需對目前日期及班次。",
+    "triggerCaveat": "例子只在紙上讀欄位、版本和核准；不用真實礦坑或井號，不進場、不處理支撐或設備，也沒有鑽井或爆炸物做法。",
+    "recoveryAcceptanceTitle": "把可記錄的事和待覆核的事帶到下一班",
+    "recoveryAcceptanceCriteria": "礦場端依核定文件標段與當班資料製作交接，標明應由哪位安全權責者審。油氣端分出本班資料與先前附件，保留前一班歸檔，依分派向本班補件。未准的作業狀態繼續標待核。",
+    "defenseLayerNote": "交班表完成後，可依權責作為下一班資料來源。誰有權改變通行或設備狀態要另外回查。",
+    "rows": [
+      {
+        "stage": "核支撐資料",
+        "roleLabel": "礦山頂板錨杆工",
+        "tone": "roleA",
+        "verifiedFacts": "紙件的坑段代碼和核定計畫一致。",
+        "openGaps": "簽讀者是否確認同日的巡查仍未知。",
+        "actionAndApproval": "把漏的簽閱資料交該坑段安全權責者，現場人員依分派回查。"
+      },
+      {
+        "stage": "核井班文件",
+        "roleLabel": "石油天然氣旋轉鑽機操作工",
+        "tone": "roleB",
+        "verifiedFacts": "資料中有本井班報與一份前班設備舊紀錄。",
+        "openGaps": "本班同類附件仍未確認是否有原件。",
+        "actionAndApproval": "交值班主管審閱，依指派回查本班，不改寫先前文件。"
+      },
+      {
+        "stage": "保留狀態",
+        "roleLabel": "石油天然氣旋轉鑽機操作工",
+        "tone": "roleB",
+        "verifiedFacts": "可先寫待確認的資料有哪些。",
+        "openGaps": "現有批准範圍是否變更尚無原件證明。",
+        "actionAndApproval": "使用目前批准及停留狀態，改變另由權責確認。"
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "兩個窄工種的待遇，先核是否有同位任用",
+    "summary": "臺灣的煤礦停產史與地下礦場支撐法規提供工作背景。考慮油氣井場待遇時，回到雇主實際類組或培育條款。",
+    "salaryHeading": "統計、計薪方式與比較限制",
+    "salaryBody": "勞動部職類別薪資調查表 3 可看地質、採礦、鑽探、冶金技術員和操作等寬類，表 4 有石油及天然氣礦業、砂石及其他礦業等業欄，都沒有單列礦山頂板錨杆工或油氣旋轉鑽機工。統計涵蓋臺灣部分行業全時受僱者，排除政府機關。114 年 7 月經常性薪資以新臺幣元，113 年全年薪資所得以萬元，兩期分讀。\n\n頂板支護先問是否確為依法運作的地下礦井工作、何種聘用與是否只做工地支援。對到其他隧道或維護案時，依該案問工日、待班、交通與外勤給付。油氣班務看月薪、養成期與正式任用、夜班、陸域或海域工位與住宿出勤按什麼規則。承接正式交班或帶班有沒有算職級，向實際雇主確認。\n\n比較書面條件時先確定同城同級與同一種聘用，再以同時數比較固定收入與保障期間，把夜班、駐點、加班、待工與非保障收入另外折算。臺灣未核礦井頂板錨固窄職現行待遇，不能用隧道或廣類薪資填補，也不能宣稱本頁兩個窄職相差多少。",
+    "certs": [
+      {
+        "name": "地下礦場支護實施計畫與場型訓練",
+        "officialScope": "坑內以頂磐栓或類似方法支撐岩磐時，礦場負責人須先提出實施計畫報主管機關核准。礦業權者依礦場安全法負作業人員職前及在職訓練責任。",
+        "workplaceBoundary": "計畫批准屬場域及工作權責，無法當作個人職照。礦場安全管理人員實地檢查支撐並依任免規定擔任，現場工人的支護交接和專責簽閱分開。",
+        "verificationTips": "查該場域是否依法為礦場、誰是訓練主體，並請用人方說明是否另要礦場安全管理資格。",
+        "officialLinks": [
+          {
+            "label": "礦場安全法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0020008",
+            "note": "第 12、14、22 條。"
+          },
+          {
+            "label": "礦場安全法施行細則第 120 條",
+            "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=120&pcode=J0020018",
+            "note": "支撐計畫先報主管機關核准。"
+          },
+          {
+            "label": "礦場作業人員在職及職前訓練課程基準",
+            "href": "https://law.moea.gov.tw/LawContent.aspx?id=FL011006&media=print",
+            "note": "分地下及油氣場型。"
+          }
+        ]
+      },
+      {
+        "name": "中油探採鑽井類組與限定培育",
+        "officialScope": "114 年中油僱用人員甄試已截止，探採鑽井類二要求符合當期簡章所列鑿井技工或技術員合格證，或滿一年相關經歷及相應佐證。115 學年度高中職鑽井人力獎學金須以指定學校按期限受理，另有學籍科別與畢業後訓練、服務條件。",
+        "workplaceBoundary": "有證照、符合舊簡章報考條件、在學培育及能獨立擔任當班各是不同事。地下水鑿井的技工、技術員工作證另查專門規則。",
+        "verificationTips": "核當期公告、職缺類組、截止時點、井場與實際工作內容。培育請查校方受理區間與後續服務文件。",
+        "officialLinks": [
+          {
+            "label": "中油 114 年僱用人員歷史簡章",
+            "href": "https://ws.cpc.com.tw/Download.ashx?n=MTE05bm05YOx55So5Lq65ZOh55SE6Kmm57Ch56ugLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzg5NjkvODI0LzE1YTYxMjcyLTRjNGUtNDg2Ny05Yzg0LTJhNGViNTdhZmQxNS5wZGY%3D#page=10",
+            "note": "第 9 至 10 頁鑽井類組與工作。"
+          },
+          {
+            "label": "中油 115 學年度鑽井人力建置獎學金",
+            "href": "https://www.cpc.com.tw/News_Content/29/54604",
+            "note": "經學校受理的特定管道。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "向雇主確認入行與實際計薪",
+    "interviewChecklistQuestions": [
+      {
+        "label": "工作",
+        "question": "哪種礦場、隧道或油氣井？實際負責支護、鑽機、班務紀錄或維護中的哪一工位？"
+      },
+      {
+        "label": "給付",
+        "question": "保障工時或工日、夜班、海域或外地加給、駐地與待班時間是否都進書面計薪？"
+      },
+      {
+        "label": "責任",
+        "question": "職前與在職訓練適用哪類？班報、檢查與核准可由哪位做，獨立接核心責任是否計職級？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "求職前核對場域、工位與班次",
+    "summary": "描述相似的鑽機或岩栓，不一定屬同一種工作。先確認單位實際要完成什麼，再問自己是否適應班務和環境。",
+    "skillsHeading": "想練的技能",
+    "conditionsHeading": "願意承擔的工作條件",
+    "crossTrackNote": "如果對方只有舊資料，務必從現行招募及工程說明核職責。臺灣礦場相鄰工作與油氣井場的入行條件應各從說明查。",
+    "offlinePrintHint": "勾選各一項，抄下面試時要核實的交付與班務條件。",
+    "defaultInterviewQuestions": [
+      "若在地下工作，場域是礦井、隧道工程還是礦業遺產維護？誰負責核定計畫、角色分派和班次查閱？",
+      "油氣職缺負責鑽機哪個工位，主要是當班設備、支援或紀錄？井場出勤、日夜輪班與地點寫在哪份雇用文件？",
+      "當班能交出什麼文件？完成登錄、班報審閱與批准更改作業狀態，分別由誰負責？"
+    ],
+    "skillsOptions": [
+      {
+        "id": "plan",
+        "track": "roleA",
+        "label": "查哪一段坑道用哪份文件",
+        "summary": "能在紙面指出坑段、版次及負責人，分辨適用的計畫與不符區段。",
+        "interviewQuestions": [
+          "工作中由誰發有效核定計畫和當班工作？"
+        ]
+      },
+      {
+        "id": "reports",
+        "track": "roleA",
+        "label": "區分自己的交班與法定查驗",
+        "summary": "分辨可回報的所見、待查記錄和安全人員覆核事項。",
+        "interviewQuestions": [
+          "紀錄和查驗分給誰，怎麼確認接班人已讀？"
+        ]
+      },
+      {
+        "id": "shift",
+        "track": "roleB",
+        "label": "分本班與前一班資料",
+        "summary": "從井號、日期和班別找對班報及附件，不把現成老表混進本班資料。",
+        "interviewQuestions": [
+          "井場班報和當班設備資料各由誰交？"
+        ]
+      },
+      {
+        "id": "permit",
+        "track": "roleB",
+        "label": "區分班報與工作狀態",
+        "summary": "併欄看得到已核資料和未核工作事項，保留現行批准狀態。",
+        "interviewQuestions": [
+          "班員向誰報異常，復作或改班決策由誰做？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "access",
+        "track": "roleA",
+        "label": "接受地下工位條件",
+        "summary": "先確認光照、空間、噪音、體力、防護和工作時間，另看有無入場及特別安排。",
+        "interviewQuestions": [
+          "雇主在實作前會揭示哪類場域、訓練和依法許可？"
+        ]
+      },
+      {
+        "id": "depend",
+        "track": "roleA",
+        "label": "能等待查驗或排程",
+        "summary": "紀錄全了仍可能要等該場域權責人，異常先回報並留可查來源。",
+        "interviewQuestions": [
+          "等待安全確認的時間如何排班及計工？"
+        ]
+      },
+      {
+        "id": "move",
+        "track": "roleB",
+        "label": "能配合井場與輪動",
+        "summary": "問實際陸域、駐點、海域或調派地點；每份公告的工作條件不一樣。",
+        "interviewQuestions": [
+          "各種班別如何安排交通、住宿與補貼？"
+        ]
+      },
+      {
+        "id": "night",
+        "track": "roleB",
+        "label": "願意做夜班資訊交接",
+        "summary": "當班資料需要能支援後面人員，晚班急變也要記入正確班次。",
+        "interviewQuestions": [
+          "夜班有多少時間交接、誰負責審閱及補件？"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "任選一軌，五分鐘對地下坑段或井場班報",
+    "summary": "任選一軌，約五分鐘。只用自訂紙面資料做文件比對、交件與權責確認。不進場、不做任何設備或支護作業。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開原件：",
+    "publicLinks": [
+      {
+        "label": "礦場安全法施行細則第 120 條",
+        "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=120&pcode=J0020018"
+      },
+      {
+        "label": "台灣中油探採鑽井歷史簡章",
+        "href": "https://ws.cpc.com.tw/Download.ashx?n=MTE05bm05YOx55So5Lq65ZOh55SE6Kmm57Ch56ugLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzg5NjkvODI0LzE1YTYxMjcyLTRjNGUtNDg2Ny05Yzg0LTJhNGViNTdhZmQxNS5wZGY%3D#page=10"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummarySegments": [
+      {
+        "text": "A 軌週一 13:20，坑段 P-4，交接表 S-28 第 3 版。三份需同坑段：核定計畫副本、支護交班單、支撐檢查回條。前兩份都符，第三份是 P-7。礦場負責人已准只交缺件單，未准更改通行狀態。礦場安全管理人員審閱，受指派的段務紀錄員查 P-4 回條。"
+      },
+      {
+        "text": "B 軌週一 21:10，井號 H-4、夜班班報 D-65 第 2 版。四份應是同井同夜班。當班進度、班組點名、交接確認三份相符；設備狀態表是同井日班。井場值班主管審閱且只准交缺件摘要，未准改作業狀態。受指派的井場紀錄員查夜班設備狀態表。"
+      }
+    ],
+    "taskA": {
+      "title": "A 軌｜整理地下坑段缺件單",
+      "instruction": "寫時點、文件號與版次、坑段、同坑段有效份數占比。說明錯段件及要查什麼，列已准可交的資料和未准事項。"
+    },
+    "taskB": {
+      "title": "B 軌｜整理鑽井班報缺件摘要",
+      "instruction": "寫時點、井號、班別、號碼與版次、同井同班有效份數與總數。點名不符及待補內容，列審閱、查件及准許範圍。"
+    },
+    "rubricHeading": "每軌檢查四項",
+    "rubricTitle": "紙上交班自檢",
+    "rubricPassRule": "兩個共用與自己一軌的兩項全對才算完成。現有准交文件的範圍不能擴成作業狀態已變更。",
+    "rubricItems": [
+      "共用：列有效份數及分母、單號、版次、時點。",
+      "共用：列批准者、審閱者及指定回查人，寫准交哪一份資料及現場事項仍未准。",
+      "A軌：列坑段 P-4、可用的前兩份文件以及比例。",
+      "A軌：交支撐檢查回條屬 P-7，需查 P-4，通行狀態未准改。",
+      "B軌：列 H-4 夜班及三份可用文件，保留班別與分母。",
+      "B軌：設備狀態表屬同井日班，要查夜班表，作業狀態未准改。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerA": "週一十三時二十分，坑段 P-4 的 S-28 第三版。三份應查資料中，核定計畫副本及支護交班單兩份可核。支撐檢查回條標的是 P-7，不能計入。礦場安全管理人員審閱，受指派的段務紀錄員查 P-4 回條。礦場負責人核准的範圍只到交缺件單，通行狀態仍未准更改。",
+    "sampleAnswerB": "週一二十一時十分，井號 H-4 夜班，D-65 第二版。當班進度、班組點名、交接確認都屬本井夜班，符合四份中的三份。設備狀態是同井的日班表，應由受指派的井場紀錄員找夜班設備狀態表。井場值班主管審閱並只准交缺件摘要，作業狀態沒有獲准更改。"
+  },
+  "tools": {
+    "title": "選這次求職需要的工具",
+    "summary": "先用工作活動判斷方向，再把不確定的任用與班務條件拿去面試查核。",
+    "cards": [
+      {
+        "id": "interest",
+        "badge": "找職涯方向",
+        "meta": "興趣探索",
+        "title": "比較兩種工作可能合拍的活動",
+        "description": "以何倫興趣測驗整理你對現場、設備和工作紀錄的偏好。",
+        "purposeHint": "適合還在探索工作任務。",
+        "tone": "neutral",
+        "ctaLabel": "做何倫興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "style",
+        "badge": "核實工作節奏",
+        "meta": "工作方式",
+        "title": "比較礦山頂板錨杆工和石油天然氣旋轉鑽機操作工的工作風格",
+        "description": "先把場地、輪班、交接與耐受的工作條件列出。",
+        "purposeHint": "適合已經拿到兩份職務說明。",
+        "tone": "accent",
+        "ctaLabel": "查看職業測驗",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "比較鄰近工種",
+        "meta": "職業對比",
+        "title": "找相鄰工作一起比",
+        "description": "選工作對照日常交付、雇主和任用條件。",
+        "purposeHint": "適合候選還有幾種工位。",
+        "tone": "roleA",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "核對任用條件",
+        "meta": "探索工作表",
+        "title": "把工作與待遇問題寫進面試表",
+        "description": "分別記下一項已核的班務條件與一項需要向雇主查的資格。",
+        "purposeHint": "適合準備面談和查看雇用合約。",
+        "tone": "roleB",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個固定職業",
+    "profileLinks": [
+      {
+        "label": "礦山頂板錨杆工",
+        "href": "/zh-TW/career/jobs/roof-bolters-mining"
+      },
+      {
+        "label": "石油天然氣旋轉鑽機操作工",
+        "href": "/zh-TW/career/jobs/rotary-drill-operators-oil-and-gas"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "contrast",
+      "question": "頂板錨固和油氣旋轉鑽井的目的怎麼分？",
+      "answer": "礦井頂板工做坑道頂部的支護，留下適用計畫和支護交接資料。油氣旋轉鑽機工在探採井班依職位分派工作，交井號、班別及進度狀態。"
+    },
+    {
+      "id": "salary",
+      "question": "礦山頂板錨杆工和油氣鑽井的薪資能比較嗎？",
+      "answer": "先找同一窄職的有效雇用文件，問是日薪、月薪、培訓待遇還是外地輪班，以及保障工時、待班和固定津貼。問能否獨立交支護紀錄或井班報，以及是否計入職級，辨出純登錄的工位。同城同級將兩份書面固定給付、夜班、駐點及加班按相同期間折算；沒有本地頂板工窄薪時保留缺值。"
+    },
+    {
+      "id": "coal",
+      "question": "看到臺灣煤礦故事，就代表目前還有頂板支護職缺嗎？",
+      "answer": "國內煤炭自 2001 年起停產，礦坑有歷史或博物館用途。煤礦史、礦場支撐法規和隧道施工資料各有適用情境，無法從這些資料判定臺灣目前有同名工位在招。"
+    },
+    {
+      "id": "trade",
+      "question": "隧道的岩栓工作可以直接視為礦山頂板工嗎？",
+      "answer": "兩者都可能接觸支護工作，但場域、作業文件、主管規範及用人條件各異。看實際聘用範圍及施工契約，再依權責確認訓練和工作資格。"
+    },
+    {
+      "id": "pipeline",
+      "question": "國內油氣招募要去哪看資格？",
+      "answer": "到雇主現行用人公告看類組及證明。中油 114 年公開甄試已截止，115 學年度高中職獎學金是限定學校和學生的培育；回查受理期間及服務條件。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 工具能幫坑道和井場交班嗎？",
+      "answer": "如單位同意，可用它協助提示文件缺欄、比對紙面日期或歸類已核與待核，仍要回查原始坑段、井號與班別。法定檢查、核准與各班授權由有權責者依原件辦理。"
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "紙上作品",
+    "title": "四週做坑道與井場的紙面交班文書",
+    "summary": "使用公開法規與招募資料，所有工作文件、坑段與井號自行設計。作品只評資料追溯、權責確認和交接。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "礦山頂板錨杆工",
+        "badge": "職涯試做",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "看官方礦場安全法，做一頁角色圖，分礦業權者、礦場負責人、安全管理人員及當班工作者四種權責。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "對照支撐檢查表和安全日誌用途，做純文件索引，分坑段、版次、檢查日與由哪位人員確認。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "以兩個自訂坑段和兩版工件資料做缺件清單，標已核的兩件及一筆不符的坑段文件，請同學只看卡片復核。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "讀煤礦停產和新平溪遺產資料，寫半頁就業查證卡：要看哪些現行源頭才可說某工位在招，哪些資訊不足。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "石油天然氣旋轉鑽機操作工",
+        "badge": "職涯試做",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀中油的歷史甄試與培育公告，做時點、受理方式、資格文件與工作場域表，將已結束、限定學校和現行公開聘用分開。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "畫一張紙面井場班報，設兩口井與日夜兩班，標附件來源及可併入當班資料的規則。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "整理兩份假設井班交接，查一筆看似同井但班別不同的設備紀錄，再寫受指派查件人和審閱權責。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "把井場待遇和工位責任做成面試表，分保障工時、夜班、駐點、交通與訓練前後的身分，不假設獎金與承諾年收入。"
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "identity",
+      "title": "固定職種",
+      "links": [
+        {
+          "label": "O*NET 礦山頂板錨杆工",
+          "href": "https://www.onetonline.org/link/summary/47-5043.00"
+        },
+        {
+          "label": "O*NET 石油天然氣旋轉鑽機操作工",
+          "href": "https://www.onetonline.org/link/summary/47-5012.00"
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "title": "臺灣礦場支護、安全權責與煤礦史",
+      "links": [
+        {
+          "label": "礦場安全法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0020008",
+          "note": "第 12、14、22 條。"
+        },
+        {
+          "label": "礦場安全法施行細則第 120 條",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=120&pcode=J0020018",
+          "note": "坑內支撐岩磐的核准權責。"
+        },
+        {
+          "label": "礦場安全法施行細則全文",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0020018",
+          "note": "第 14、20 至 22、115、120 條。"
+        },
+        {
+          "label": "礦場安全檢查及巡查作業要點附表",
+          "href": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg029194/ch04/type2/gov31/num8/Eg.pdf#page=18",
+          "note": "第 18 頁「十三、支撐」。"
+        },
+        {
+          "label": "礦場作業人員在職及職前訓練課程基準",
+          "href": "https://law.moea.gov.tw/LawContent.aspx?id=FL011006&media=print",
+          "note": "地下礦場與油氣附件。"
+        },
+        {
+          "label": "環境部 2025 年溫室氣體排放清冊",
+          "href": "https://service.cca.gov.tw/File/Get/cca/zh-tw/xrmFlBK3t71qSW1#page=109",
+          "note": "第 109 頁煤炭停產註。"
+        },
+        {
+          "label": "新平溪煤礦博物園區",
+          "href": "https://www.museum.ntpc.gov.tw/xmdoc/cont?sid=0G297834803293950118&xsmsid=0G275735901206394658",
+          "note": "場史與轉型。"
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "油氣雇主與相鄰鑿井工作",
+      "links": [
+        {
+          "label": "台灣中油 114 年僱用人員甄試簡章",
+          "href": "https://ws.cpc.com.tw/Download.ashx?n=MTE05bm05YOx55So5Lq65ZOh55SE6Kmm57Ch56ugLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzg5NjkvODI0LzE1YTYxMjcyLTRjNGUtNDg2Ny05Yzg0LTJhNGViNTdhZmQxNS5wZGY%3D#page=10",
+          "note": "歷史公告。"
+        },
+        {
+          "label": "台灣中油 115 學年度高中職培育公告",
+          "href": "https://www.cpc.com.tw/News_Content/29/54604",
+          "note": "指定學校受理。"
+        },
+        {
+          "label": "地下水鑿井業管理規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0110049",
+          "note": "地下水作業另適用條件。"
+        }
+      ]
+    },
+    {
+      "id": "wage",
+      "title": "勞動部職類別薪資調查",
+      "links": [
+        {
+          "label": "114 年職類別薪資調查",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "原表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "第 137、276 列較廣職類。"
+        },
+        {
+          "label": "原表 4",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435004.ods",
+          "note": "第 31、85 列產業欄。"
+        }
+      ]
+    }
+  ]
+}

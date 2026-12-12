@@ -1,0 +1,568 @@
+{
+  "pairId": "electromechanical-equipment-assemblers-vs-engine-and-other-machine-assemblers",
+  "locale": "zh-TW",
+  "title": "機電設備組裝工 vs 引擎與其他機械組裝工：你要交機電模組，還是整機總成？",
+  "description": "從臺灣機電組立與引擎和機械組裝職缺的交付內容，比較線束、感測與驅動模組、整機試驗、班別與工作門檻。用紙面工單試做，查清設備工作與品保責任。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "一套送料設備準備交班，桌上兩張單各有不同內容。第一張把感測器、驅動件與線束的接口對上圖面，另一張連起機座、傳動總成與整機試驗。機電設備組裝工先交能和下一站接起來的機電模組；引擎與其他機械組裝工把零件組成機械總成，留下尺寸和試驗交接。看職缺時先問哪張單由你負責。",
+    "roleA": {
+      "badgeTitle": "機電設備組裝工",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "可查機電組立、設備組立作業員、自動化設備組裝。若職缺同列基本配線和機構裝配，請看每一站的主要交付。",
+      "keywords": "感測器、驅動件、線束、組立圖"
+    },
+    "roleB": {
+      "badgeTitle": "引擎與其他機械組裝工",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "可查機械組裝、引擎組裝、機械組立。整機、組合尺寸和台架試驗是比公司職稱更清楚的搜尋線索。",
+      "keywords": "機座、傳動件、組合間隙、台架測試"
+    },
+    "interviewBoundaryTitle": "拿兩個現場問題對準工位",
+    "interviewBoundaryQuestions": [
+      "一個新進人員先領哪種工單？模組交件前要附哪些接口和電料紀錄？",
+      "整機工單上由誰填尺寸，誰查台架結果，最後誰有權核可交出？"
+    ],
+    "riasecBoundaryNote": "兩個角色同為何倫 RCI，可用來探索動手實作、規範比對和查證問題的興趣。工位訓練與就業資格還是要看實際聘用條件。"
+  },
+  "topology": {
+    "title": "從子單元走到整機交付",
+    "summary": "看同一製令怎麼串起機電模組和整機總成。兩邊都要追工件與資料原版，最後由有權者依品質流程確認。",
+    "ariaLabel": "機電模組和機械總成在整機交班點相接",
+    "leftZoneTitle": "機電子單元",
+    "rightZoneTitle": "整機總成",
+    "centerZoneTitle": "同一製令交會",
+    "leftSteps": [
+      {
+        "title": "辨識接口",
+        "detail": "用組立圖與物料清單連起感測器、驅動件及線束。供料不合時留下原識別，才能說明哪處接口會受影響。"
+      },
+      {
+        "title": "留工位紀錄",
+        "detail": "機構定位和配線識別分欄，並留下已查證項及值班交接資訊。原單出現空白時標待查。"
+      },
+      {
+        "title": "交給合裝站",
+        "detail": "把模組編號、料號版本與尚欠的證據放在同份交接資料內，讓接手人沿原單追查。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "核對組件",
+        "detail": "依製令對回機座及傳動件識別，替代料的同意文件另存，避免把相近機型的料件當同一個。"
+      },
+      {
+        "title": "留下總成資料",
+        "detail": "工作日誌記組立處理，檢測紀錄支持尺寸或間隙核對；缺記欄位交當班負責人查看。"
+      },
+      {
+        "title": "追整機試驗",
+        "detail": "台架報告要核整機序號及來源。整機何時交出，由授權品質人員按適用判據確認。"
+      }
+    ],
+    "upperBridge": {
+      "title": "兩站共用的鍵",
+      "line1": "同一製令、總成序號與版次",
+      "line2": "可以回到各自工位的證據"
+    },
+    "lowerBridge": {
+      "title": "末站要看兩種紀錄",
+      "line1": "機電端交接口與模組識別",
+      "line2": "機械端交組立及整機試驗"
+    }
+  },
+  "matrix": {
+    "title": "從交付和工時找出差別",
+    "summary": "先看主要交件、變更權責、工具及工作環境，展開後再核雇主類型、入行能力與成長方向。",
+    "roleAColumn": "機電設備組裝工",
+    "roleBColumn": "引擎與其他機械組裝工",
+    "expandButtonLabel": "展開其餘 3 列",
+    "collapseButtonLabel": "收合 3 列",
+    "rows": [
+      {
+        "id": "deliver",
+        "dimension": "一班主要交付",
+        "roleA": "交能辨識的機電模組。下一站從組立單知道感測、驅動與線束哪一處能查回原圖，什麼資料仍落在待核；工位另留下裝配及調整的交班紀錄。",
+        "roleB": "交同一製令下的機械總成或整機。工單應能對回機座、傳動件與組合間隙紀錄；測試資料由試驗或品管工位依實際分工接走。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "變更與簽認",
+        "roleA": "料號與圖面不符時指出受影響的接口。要替代料，先把問題交給可批准變更的人，留下跟進者；裝配者核自己負責的工位。",
+        "roleB": "尺寸或機件配合有疑義時先留原始狀態與工件識別，避免刪去不符的資料。允收超差、替代零件或認定可出廠依工程及品質權限。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "工具與材料",
+        "roleA": "組立圖、物料清單、端子標籤和三用電表是跟接口的線索。是否可以使用特定儀器，以及能檢查到哪個階段，需看現場作業授權。",
+        "roleB": "工作日誌、量規、分厘卡、治具和台架測試紀錄是整機裝配的材料。測試報告若不能對回序號，即使數值看起來合理也不能代入本件。",
+        "defaultVisible": true
+      },
+      {
+        "id": "workload",
+        "dimension": "現場負荷與勸退條件",
+        "roleA": "工作包含近距離辨認標記、維持專注和跨站等回覆。問清楚輪班、短時重工和在客戶場域協助的比重；小工位也可能長時間站立或重複用手。",
+        "roleB": "整機區會碰到機座和治具搬移、較多變的工作姿勢或試驗時段。看場內是否有搬運輔具、品檢等候怎麼安排、臨時支援是否打亂固定班別。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "雇主與產線",
+        "roleA": "臺灣公開樣本可見精密製造和自動化設備職務同列基本配線、設備測試和機構組立。跨團隊的原因可能是客製、同一站兼做模組或現場支援。",
+        "roleB": "機械設備、引擎與運輸工具製造可見機械總成。訂單型設備的配置會變，量產則可能反覆交同一組件；實際職務比重以組裝站的派工為準。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "入行能力與學歷",
+        "roleA": "選修與機電組立相關的識圖、電料與機構配合。部分職缺要求工程學類或量測能力，是否要求科系、級別及實作可依雇主公告逐項看。",
+        "roleB": "從機械識圖、量具及組立文件下手。職能基準的學歷與經驗只提供能力參考；廠商若要求學科或證照，在每則招聘條件下核對。",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "能接到哪些進階任務",
+        "roleA": "想做設備驗證要看是否會跟到首件、模組調整和異常回查。若只負責整理耗材或裝一道端子，先問調整工位或查圖的機會。",
+        "roleB": "想轉成品品檢或試驗，先看能否讀到組合尺寸判據、跟過組立異常的回填，以及末站怎麼追本件報告。只有搬料的職務要另外確認帶訓。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "送料設備等著成品試驗，兩站怎麼交班",
+    "summary": "紙上情境。機電站交感測與驅動的識別資料，整機站卻查到一份疑似由別件帶入的試驗報告。先讓每張原單能追，才知道哪一項未核。",
+    "triggerLabel": "交接提醒：",
+    "triggerBody": "傳動模組到站後，接口資訊和機座紀錄各有出處，但批准版的變更欄未核，末站也還沒確認報告序號。兩件事各自回到有權接手的工位。",
+    "triggerCaveat": "時點與角色只供紙上推演。廠內實際作業、驗收與安全程序由雇主制定，應依正式指派。",
+    "rows": [
+      {
+        "stage": "確認模組來源",
+        "roleLabel": "機電設備組裝工",
+        "tone": "roleA",
+        "verifiedFacts": "感測器、驅動與線束文件可從工單查回料號及版次。",
+        "openGaps": "疑似改版尚無核准紀錄，後續要查清哪張圖適用。",
+        "actionAndApproval": "機電帶班審閱，把差異交給受指派者找原工程變更文件，查證結果回模組單。"
+      },
+      {
+        "stage": "確認整機記錄",
+        "roleLabel": "引擎與其他機械組裝工",
+        "tone": "roleB",
+        "verifiedFacts": "機座與傳動資料可對到同一製令，組立日誌保留原始檢查項。",
+        "openGaps": "台架報告序號不同，需另查當班整機的結果。",
+        "actionAndApproval": "整機領班收件，由指定試驗聯絡人回查原報告；現有欠件及責任保留在整機單。"
+      },
+      {
+        "stage": "品質核可",
+        "roleLabel": "品質與兩站主管",
+        "tone": "roleB",
+        "verifiedFacts": "兩站已可把組立紀錄對回同一製令，能追認哪一筆來自哪個工位。",
+        "openGaps": "仍待核准版與同件證據，不能從到站狀態推定整機可交。",
+        "actionAndApproval": "有權品質人員對照核准規格及本次試驗後判定；兩站在交接資料保留批准來源和時間。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "試驗資料怎樣才可交出",
+    "recoveryAcceptanceCriteria": "總成與試驗報告的識別一致，收得到核准版文件、模組接口證據及成品試驗結果，有權者完成複核。錯件結果或缺欄只列待查；未獲批准的異常不貼放行註記。",
+    "defenseLayerNote": "工位作業紀錄、操作安全、工程變更及成品放行各有不同責任。訪談時可請廠方示範一張去識別的工單，從異常訊息追實際處理人。"
+  },
+  "payAndCerts": {
+    "title": "兩個工位的錢怎麼算",
+    "summary": "組裝是同一統計寬職群；本薪、班別、支援工時與升等機會要看招聘方在實際工位下的書面條件。",
+    "salaryHeading": "先核同口徑，再分拆聘用條件",
+    "salaryBody": "勞動部表 3 的組裝現場人員是臺灣全時受僱者的廣職群。表 5 分讀電力設備、機械設備或汽車及其零件製造的同一職群，仍沒有機電與整機兩細職名拆列。114 年 7 月經常性薪資為新臺幣元，113 年全年薪資所得為新臺幣萬元。兩表同欄可比同期間的廣職群背景，月與年不可互換，同一門類也沒有兩套精確數字，不能據此做職名薪差。\n\n機電工位可有固定本薪和輪班、異地支援等按條件給付；整機工位要核月薪或日計工、換線加班和台架延後的工時計法。若職缺是個人接案，材料、交通及保固成本要另外計算。是否因技術士加給或能交首件資料而調級，得看雇主書面的用人與評核條件。\n\n拿到同城同職級的聘書先對齊在職月數及工時，分開確定的底薪和浮動津貼，再加上實際夜班、差旅及未保證的年終情境。若寫保證十四個月，就核它用什麼基數乘算；自己負擔的交通與餐宿另列，試用與正式計薪也不要合併成一個月。",
+    "certs": [
+      {
+        "name": "機電整合技術士",
+        "officialScope": "乙、丙級規範可對照識圖、裝配及機電控制等技能。",
+        "workplaceBoundary": "技術士考照有利辨識受評能力。雇主是否列為偏好及如何指派電氣工作，要看所做工項及適用規範。",
+        "verificationTips": "問應徵工位的實際級別要求和新人能作的檢查，另查帶訓與簽認安排。",
+        "officialLinks": [
+          {
+            "label": "機電整合技術士檢定規範",
+            "href": "https://ws.wda.gov.tw/Download.ashx?n=MTcwMDDmqZ%2Fpm7vmlbTlkIgtMTA4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvMTAyMzkvOTkxMTcvMjAxOTA1MzAxNDU3NTkwLnBkZg%3D%3D#page=2",
+            "note": "參照丙級與乙級工作範圍，無須實作設備。"
+          }
+        ]
+      },
+      {
+        "name": "機械組裝人員職能基準",
+        "officialScope": "勞發署職能基準列組立、功能驗證與異常紀錄能力。",
+        "workplaceBoundary": "能力與訓練可以對照，量測工位簽認及整機驗收的權責由雇主另定。",
+        "verificationTips": "以實際工單核對是哪個組裝位置和紀錄，而不用職能基準替成品測試人簽字。",
+        "officialLinks": [
+          {
+            "label": "機械組裝人員職能基準",
+            "href": "https://icap.wda.gov.tw/File/datum/107038001v3.pdf#page=2",
+            "note": "勞發署第 3 版，可看工作日誌、檢測與異常處理文件。"
+          }
+        ]
+      },
+      {
+        "name": "設備危害作業的安全責任",
+        "officialScope": "有危害之虞的設備檢查、調整或電路作業須依職安規定與實際程序處理。",
+        "workplaceBoundary": "工作證明、組立職名或受過技能檢定無法單獨推定可操作特定設備。",
+        "verificationTips": "先確認雇主授權、受訓與分工，再辨認哪些事必須由受指派人員處理。",
+        "officialLinks": [
+          {
+            "label": "職業安全衛生設施規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+            "note": "第 57、254 條等適用安全事項與雇主責任。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "書面確認三個議題",
+    "interviewChecklistQuestions": [
+      {
+        "label": "固定班別",
+        "question": "換夜班或假日支援時，給付怎麼從原本的底薪分列？"
+      },
+      {
+        "label": "異地支援",
+        "question": "出外裝機、等候時間與交通費各怎麼記，工位是固定廠內還是派工？"
+      },
+      {
+        "label": "定級",
+        "question": "領獨立製令、完成輪站與拿證照，分別由誰評核並留哪一張正式紀錄？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "把條件帶到面試查",
+    "summary": "技能取捨和生活條件各自勾選。把缺少的證據留給對方用工作單或實際班表回答。",
+    "skillsHeading": "手上能展示的技能",
+    "conditionsHeading": "能承受的實際安排",
+    "skillsOptions": [
+      {
+        "id": "read",
+        "label": "看懂模組接口及來源",
+        "summary": "用公開示意圖把感測、驅動和線束的料號對回物料清單，能指出哪些地方需要工程確認。",
+        "interviewQuestions": [
+          "我第一份獨立要交的模組資料包括哪幾張圖？"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "measure",
+        "label": "把尺寸或結果指回原件",
+        "summary": "整理一頁量測或試驗資料，機件、時點、憑據和待查項各自分欄，方便下一站核對。",
+        "interviewQuestions": [
+          "我能看到本工位使用的尺寸規格和台架報告範例嗎？"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "abnormal",
+        "label": "分清異常與待補資料",
+        "summary": "用同一製令把跨站差異交給該負責的人，原工件標識和核准狀態可以追回。",
+        "interviewQuestions": [
+          "改版時是工位、品管還是工程窗口回答，答覆如何回到原單？"
+        ],
+        "track": "roleA"
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "precision",
+        "label": "接受反覆辨識小部件",
+        "summary": "選擇設備組立時看照明、站坐切換和班中是否需補位，衡量自己能承受的小件專注時間。",
+        "interviewQuestions": [
+          "這一站配線和機構工作如何分配，換一站要何種訓練？"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "weight",
+        "label": "接受整機附近的空間與負荷",
+        "summary": "整機站可能在治具和機座旁移動，先查站姿、搬移方式和輔具供應，再估長班的體力。",
+        "interviewQuestions": [
+          "現場哪些零件要搬移，哪裡有固定輔具與支援？"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "pace",
+        "label": "能接住交期與試驗變動",
+        "summary": "試驗等候或材料不齊會改變節奏，比對實際雙班、備料與出勤安排再決定。",
+        "interviewQuestions": [
+          "一週的台架排程若改動，誰先知道，需要晚留的班別如何記？"
+        ],
+        "track": "roleB"
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "可否拿一頁去識別的交接單，把我可填、可簽與要交別人查的欄位圈出來？"
+    ],
+    "crossTrackNote": "技術練習可以補，長班、異地支援與搬移負荷也要獨立核實。這些選項不形成錄用或勝任判定。",
+    "offlinePrintHint": "面試先問最影響意願的兩個條件，記下實際工位及對方能出示的文件。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：各交一張工位單",
+    "summary": "任選一軌做短交接，要求接班人可以照單回查。數字與編號是本頁紙上情境，公開原件只參照工作文件，全程不操作設備。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照的公開原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "機械組裝人員職能基準",
+        "href": "https://icap.wda.gov.tw/File/datum/107038001v3.pdf#page=2",
+        "note": "勞發署第 3 版，可看工作日誌、檢測與異常處理文件。"
+      },
+      {
+        "label": "機電整合技術士檢定規範",
+        "href": "https://ws.wda.gov.tw/Download.ashx?n=MTcwMDDmqZ%2Fpm7vmlbTlkIgtMTA4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvMTAyMzkvOTkxMTcvMjAxOTA1MzAxNDU3NTkwLnBkZg%3D%3D#page=2",
+        "note": "參照丙級與乙級工作範圍，無須實作設備。"
+      }
+    ],
+    "factSummaryHeading": "離線紙面材料：",
+    "factSummary": "送料設備 H31。機電單 K7 第 3 版於 09:10 登錄四列，感測器標籤、線束版次、驅動件料號相符，接口複核空白。機電領班審閱，受指派電檢員回查。\n\n整機單 Z9 第 6 版於 11:25 登錄五列，機座號、傳動件號、間隙紀錄及工作日誌都有資料。第五列台架報告標成 H13。整機領班審閱，受指派試驗員回查。題面未給實測值、變更批准或整機放行。",
+    "taskA": {
+      "title": "A 軌：交機電接口資料",
+      "instruction": "列設備、原單版次、時間及相符列數和分母。指出哪列未知、哪三列相符，再寫審閱人與受指派者應回查的欄位。"
+    },
+    "taskB": {
+      "title": "B 軌：送整機試驗欠件",
+      "instruction": "寫設備、原單版次、時間及可用列數和分母。指出台架報告的序號及為何仍待查，分清審閱、返查與放行。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "任選一軌，完成兩個共用項及該軌兩項。欄位有紀錄只表示能追查，不推定放行。",
+    "rubricItems": [
+      "共用：寫設備、原單、版次、時點和本表列數所用的分母。",
+      "共用：分開審閱和受指派回查人，保留未提供的實測值和放行資訊。",
+      "A軌：指出三列相符內容，將接口空白留作待核。",
+      "A軌：說明查證後應回填哪張工位單的哪個欄位。",
+      "B軌：列出四項已有的紀錄，另寫別件報告所屬序號。",
+      "B軌：把本件試驗結果列待查，回覆回到本件原整機單。"
+    ],
+    "sampleAnswerALabel": "A 軌參考寫法：",
+    "sampleAnswerBLabel": "B 軌參考寫法：",
+    "sampleAnswerA": "送料設備 H31 對應 K7 第 3 版，09:10 紀錄有 3/4 列可對回，分別是感測器標籤、線束版次與驅動件料號。接口複核未填，先送機電領班審閱，再請受指派電檢員從原紀錄查明，補回 K7 的接口欄。題面無實測值、變更批准和整機放行。",
+    "sampleAnswerB": "11:25 的 Z9 第 6 版對應 H31，機座號、傳動件號、間隙紀錄與工作日誌都有資料，合計 4/5 列。另附台架報告屬 H13，H31 的試驗結果待核。整機領班審閱，指派試驗員找 H31 的原報告並回填 Z9。沒有實測值、變更批准或放行資料。"
+  },
+  "tools": {
+    "title": "用剩下的一個問題選工具",
+    "summary": "挑你當下最需要的入口，比完就把一項可驗證的條件帶去找雇主。",
+    "cards": [
+      {
+        "id": "riasec",
+        "tone": "neutral",
+        "badge": "先找方向",
+        "meta": "何倫職業興趣測驗 60 題",
+        "title": "找自己想多做的任務",
+        "description": "從讀圖、查原因與動手組立中，分清想繼續試哪一項。",
+        "purposeHint": "把興趣化成想看過的真實工作。",
+        "ctaLabel": "查看興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "workstyle",
+        "tone": "accent",
+        "badge": "核對工作環境",
+        "meta": "職涯規劃與工作風格測驗 94 題",
+        "title": "辨認可以接受的工時與節奏",
+        "description": "把輪班、外地支援或長時間在同站作業列出來，看看工作方式和生活安排能否搭配。",
+        "purposeHint": "記下可向目標公司核實的一項生活條件。",
+        "ctaLabel": "核對工作方式",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "tone": "roleA",
+        "badge": "再比一組",
+        "meta": "職業對比",
+        "title": "把第三種職缺拿來比",
+        "description": "若考慮設備維修或成品品管，可換一組對象比工位交付。",
+        "purposeHint": "確認新職缺是否真的有你想做的一段。",
+        "ctaLabel": "另選職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "tone": "roleB",
+        "badge": "準備訪談",
+        "meta": "職涯興趣工作表",
+        "title": "把班別和帶訓問題寫好",
+        "description": "先記最在乎的工位文件及工時條件，再列預計查證的方法。",
+        "purposeHint": "面談後補上回覆人與日期。",
+        "ctaLabel": "開啟工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "閱讀完整職業檔案",
+    "profileLinks": [
+      {
+        "label": "機電設備組裝工",
+        "href": "/zh-TW/career/jobs/electromechanical-equipment-assemblers"
+      },
+      {
+        "label": "引擎與其他機械組裝工",
+        "href": "/zh-TW/career/jobs/engine-and-other-machine-assemblers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "same",
+      "question": "機電組立和機械組立一定是在不同部門嗎？",
+      "answer": "要看廠內分站，有些職缺把配線和機構組立寫在一起。可以先比對它主要交能裝進下一站的感測驅動單元，還是要交整機間隙、工作日誌和試驗資料。請面試官拿一張工位單說明新人一個月後獨立做哪一段。"
+    },
+    {
+      "id": "entry",
+      "question": "原來是機械組裝，要轉做機電組立該補哪一項？",
+      "answer": "從電裝圖、接口辨識和模組驗證資料開始。原來會讀的機件識別和量具記錄仍有用，需再查哪種線束、感測器和驅動件歸哪個工位，以及新人何時可以接跨站文件。"
+    },
+    {
+      "id": "pay",
+      "question": "薪資怎麼比才知道哪份聘書有發展？",
+      "answer": "先比較本薪、加班與班津貼，差旅和獎金另列，固定浮動比例以書面聘書為準。取得新職等要核輪站、獨立交件和證照採認各由誰評核。確認初任有沒有機會查證異常、接模組或整機工單，免得工作長期只剩清點或抄表。同城同級請將保證給付、年工作時數與預估通勤費換成同一段期間，再對照非保證項。"
+    },
+    {
+      "id": "handoff",
+      "question": "模組已填完成，能用來判定整機功能嗎？",
+      "answer": "模組欄只支持該模組的工位紀錄，整機仍要有本件的試驗結果。看到成品單與序號不符就指出缺的是哪份原件，讓有權人員按原規格判定。最容易核清的是把裝配、檢驗與放行分開記。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 或電子工單能協助哪個工位？",
+      "answer": "電子工單可用條碼辨識進站部件，依已建立的資料標記空欄或重複序號。若工具幫忙整理可公開的班務說明，原工位還須核讀對應原單；機件配合、實測與放行由有權人員確認。暫無兩個臺灣職名各自的 AI 成效數據。"
+    },
+    {
+      "id": "lifestyle",
+      "question": "哪一類工作出差比較少？",
+      "answer": "先問職務有無客戶端安裝、試機或臨時派工。廠內整機組裝也可能因試驗排程延長工時，機電模組則可能是固定同站作業。把日夜班安排和平均每月異地行程請對方用近期班表說明，才能按自己的通勤與體力選。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "identity",
+      "title": "固定職業與臺灣分類",
+      "links": [
+        {
+          "label": "主計總處機械組裝人員",
+          "href": "https://www.stat.gov.tw/StandardOccupationalClassificationContent.aspx?Level=4&PID=ODIwMQ%3D%3D&RID=6&n=3145&sms=11196",
+          "note": "臺灣職業標準細類 8201。"
+        },
+        {
+          "label": "機電設備裝配職責",
+          "href": "https://www.onetonline.org/link/summary/51-2023.00",
+          "note": "僅核對固定職業。"
+        },
+        {
+          "label": "引擎與其他機械裝配職責",
+          "href": "https://www.onetonline.org/link/summary/51-2031.00",
+          "note": "僅核對固定職業。"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "臺灣實務與技能",
+      "links": [
+        {
+          "label": "機械組裝人員職能基準",
+          "href": "https://icap.wda.gov.tw/File/datum/107038001v3.pdf#page=2",
+          "note": "勞發署第 3 版，可看工作日誌、檢測與異常處理文件。"
+        },
+        {
+          "label": "機電整合技術士檢定規範",
+          "href": "https://ws.wda.gov.tw/Download.ashx?n=MTcwMDDmqZ%2Fpm7vmlbTlkIgtMTA4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvMTAyMzkvOTkxMTcvMjAxOTA1MzAxNDU3NTkwLnBkZg%3D%3D#page=2",
+          "note": "參照丙級與乙級工作範圍，無須實作設備。"
+        },
+        {
+          "label": "設備組立作業員職缺",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=127544&HIRE_ID=14840535&R2=11",
+          "note": "單一在地雇主，職缺同時列機構組立及基本配線。"
+        },
+        {
+          "label": "臺灣泵浦業者製造流程",
+          "href": "https://www.santaipumps.com.tw/tw/about/p06.aspx",
+          "note": "整機裝配與試驗屬不同階段的雇主樣本。"
+        }
+      ]
+    },
+    {
+      "id": "rights",
+      "title": "薪資及安全",
+      "links": [
+        {
+          "label": "勞動部職類別薪資調查",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/",
+          "note": "表 3 第 345 列及表 5 第 228 列。"
+        },
+        {
+          "label": "勞動基準法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001",
+          "note": "第 22、24、30 條支薪及工時。"
+        },
+        {
+          "label": "職業安全衛生設施規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009",
+          "note": "第 57、254 條等適用安全事項與雇主責任。"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "四週桌面作品",
+    "title": "做一組能對回工位的文件",
+    "summary": "兩軌各用公開職能與工作資料做三份小作品，再由同學紙上回查。所有序號均自編，過程不需裝置、工具機或實際工件。",
+    "tracks": [
+      {
+        "id": "module",
+        "title": "機電模組文件小集",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀機電整合規範丙級工作範圍，自畫機構與感測驅動接口圖，給每處接口一個可追溯的自編名稱。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀設備組立公開職缺，做兩版物料清單，標一處料號差異要對哪張圖以及由哪種權責角色確認。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "用前兩週的圖和表做交班短單。把已有原件、待查、待批准三種狀態區隔，附近附查核步驟。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "請同學從交班短單找回一份原圖並指出未知項，記下找錯的欄位，交一頁改後的空白工位表。"
+          }
+        ]
+      },
+      {
+        "id": "machine",
+        "title": "整機組立資料小集",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "用 iCAP 機械組裝基準畫製令、領料表、工作日誌與檢測表的關聯，每張文件標可能使用的工件與序號。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用臺灣泵浦業者的公開流程寫一份工位分工表，說明組立和成品試驗各會留下哪一類可回查資料。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "做一頁異常處理單，自編總成與零件的識別及待查原因。刻意留下某個無證據欄，避免把欠件填成合格。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "把異常單與組立、試驗紀錄交同學做桌面驗收，保留他們能對回及不能對回原件的兩個例子。"
+          }
+        ]
+      }
+    ]
+  }
+}

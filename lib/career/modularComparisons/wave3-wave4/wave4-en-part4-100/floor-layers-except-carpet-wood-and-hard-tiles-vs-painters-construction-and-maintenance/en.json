@@ -1,0 +1,628 @@
+{
+  "pairId": "floor-layers-except-carpet-wood-and-hard-tiles-vs-painters-construction-and-maintenance",
+  "locale": "en",
+  "title": "Floor Layers vs. Construction and Maintenance Painters: Finish the Floor or Finish the Walls?",
+  "shortTitle": "Floor Layers vs. Construction and Maintenance Painters",
+  "description": "Compare resilient flooring and painting careers in the U.S., including physical demands, paid training, wage distributions and a paper closeout exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A room looks nearly done, but its floor edge still has an open item and the wall by the door has a different finish from the one on the work order. Two people will walk past the same doorway and owe different answers. Explore floor laying if you like working with resilient flooring and room-by-room fit. Explore construction or maintenance painting if you like delivering a consistent finish across surfaces and returning to a room when the written scope calls for it.\n\nHere floor layer means the U.S. occupational group that excludes carpet, wood and hard tiles. Vinyl installer and floor coverings installer are reported titles. A maintenance painter may work on building interiors, while industrial and construction painting can involve a very different setting.",
+    "roleA": {
+      "badgeTitle": "Own the walking surface",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Floor layer, floor coverings installer, vinyl installer, flooring mechanic",
+      "keywords": "Resilient flooring, room finish schedule, finish tag, floor scope"
+    },
+    "roleB": {
+      "badgeTitle": "Own the painted or coated surface",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Building trades painter, maintenance painter, industrial painter",
+      "keywords": "Paint color schedule, work order, product submittal, punch list"
+    },
+    "interviewBoundaryTitle": "Ask for one assigned room",
+    "interviewBoundaryQuestions": [
+      "Which flooring finishes would I work on, and who answers when the room finish schedule and recent handover disagree?",
+      "Which painted surfaces and work orders would I own, and who approves a change to the specified color or finish?"
+    ],
+    "riasecBoundaryNote": "The Holland label describes interests. Similar labels can go with different posture, work conditions, employment routes and skills."
+  },
+  "topology": {
+    "title": "Read the same room in two scopes",
+    "summary": "The room finish schedule connects scope and location. A finish tag identifies the specified finish. The current reference gives each trade a shared fact for a handover, while a later approval tells the team whether anything has changed.",
+    "ariaLabel": "Paper handoffs for floor layers and painters working against a room finish schedule",
+    "leftZoneTitle": "Floor layer",
+    "leftSteps": [
+      {
+        "title": "Identify the flooring scope",
+        "detail": "Use the room finish schedule to identify the in-scope floor and base references. Note where an edge belongs to another trade."
+      },
+      {
+        "title": "Document a condition",
+        "detail": "If a room reference differs from the assigned work order, write which record you checked and identify the open issue."
+      },
+      {
+        "title": "Hand over the location record",
+        "detail": "Send the note to the floor lead. Keep a requested change distinct from the conditions that the owner has actually accepted."
+      }
+    ],
+    "centerZoneTitle": "Shared room",
+    "upperBridge": {
+      "title": "The same room reference",
+      "line1": "Both trades use the same location for reporting.",
+      "line2": "The floor tag and wall tag describe separate surfaces."
+    },
+    "lowerBridge": {
+      "title": "Two evidence trails",
+      "line1": "Floor log and paint submittal can be at different review stages.",
+      "line2": "A punch list records outstanding items without changing the contract."
+    },
+    "rightZoneTitle": "Construction and maintenance painter",
+    "rightSteps": [
+      {
+        "title": "Identify the work order",
+        "detail": "Read the location and painted surface in the current assignment alongside the paint color schedule."
+      },
+      {
+        "title": "Check the stated decision",
+        "detail": "Use the relevant product submittal or color decision to tell what is recorded as approved. Give conflicting records to the designated reviewer."
+      },
+      {
+        "title": "Leave a specific handover",
+        "detail": "Record the painted surface and the outstanding item or current decision. Let the named reviewer decide whether a correction satisfies the project."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the two jobs surface by surface",
+    "summary": "Start with the finish, working records, approval authority and physical costs. Open three additional rows for employment cycles, entry and advancement.",
+    "roleAColumn": "Floor layers",
+    "roleBColumn": "Construction and maintenance painters",
+    "expandButtonLabel": "Show 3 rows on employment cycles, entry, and advancement",
+    "collapseButtonLabel": "Hide 3 rows on employment cycles, entry, and advancement",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core finish and handover",
+        "roleA": "An assigned resilient floor area with planned room boundaries, a consistent floor finish and a clear note about anything still open. A specialty contractor may ask the crew to report progress by area or floor. If scope moves beyond a doorway, the room and finish reference help the lead identify what still belongs to the crew.",
+        "roleB": "An assigned painted or coated surface, with its current color or finish decision and any unfinished work clearly identified. A work order can cover a building interior, an exterior or a recurring maintenance assignment. Keep the handover specific to the surfaces in scope.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Shared records and trade-specific references",
+        "roleA": "Room plan, room finish schedule, finish tag, product submittal and area-by-area punch list. Check what room and material the document refers to before describing an issue. A sample or product record can inform the report without replacing a written change decision.",
+        "roleB": "Work order, paint color schedule, finish sample reference and correction list. The California Painter I duty statement also gives an example of materials requests and simple reports. The useful paperwork links the choice and noted condition to the relevant wall, door or other surface, not just to a general room name.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Who can make a change or close an issue",
+        "roleA": "The worker reports whether the documented floor reference matches the assigned location and tells the flooring lead which item remains open. A substitution or changed boundary goes through the assigned project authority. Before taking a job, establish whether you submit recommendations or carry any sign-off power for your employer.",
+        "roleB": "The painter records an observed mismatch or correction and refers a changed color, finish or contract scope to the designated reviewer. The client's casual preference may initiate a discussion. It does not by itself tell the crew what agreement was made. The project's contract or employer instructions determine who can accept the correction.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "The physical costs of a shift",
+        "roleA": "Extended kneeling, bending, reaching and moving materials can make floor work demanding. Commercial flooring projects may be scheduled around building use, including evening or weekend work. Look up the exact travel and start times for the crew; a single occupied-site schedule tells you little about a different employer.",
+        "roleB": "Painters can spend considerable time reaching, bending or climbing, and work both indoors and outdoors. A building-maintenance painter can have interruptions from occupied rooms; an exterior assignment exposes workers to weather. Decide whether you can tolerate the actual mix of posture, heights, schedule shifts and work around other trades.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and project cycles",
+        "roleA": "O*NET identifies construction and retail employers for this specific group. The BLS broader flooring and tile family also names specialty trade contractors. A retail-affiliated installer may move across smaller orders, while a commercial flooring contractor may handle a longer sequence of room releases. Ask how paid hours change when the next job starts late.",
+        "roleB": "Painting and wall-covering contractors are a hiring setting, and public and private maintenance teams can have a different cycle. A California state Painter I duty statement shows a permanent full-time maintenance role. Contractor work may follow the handover date for a building.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Training and first assignments",
+        "roleA": "The BLS group describes learning at work, including entering as a helper, and some apprenticeship routes. Sponsor entry can be different from an employee helper opening. Oregon BOLI's resilient floor covering listing gives a minimum age of 17 and high school diploma or GED. Verify which material categories the sponsor's work actually covers.",
+        "roleB": "BLS describes on-the-job entry and some paid painting apprenticeships, with no general formal credential required to enter the occupation. Washington's Painter-Decorator listing gives one three-year apprenticeship. A maintenance job may advertise its own duties and selection criteria for an experienced worker. Choose a beginner route before assuming a public craft classification is open to trainees.",
+        "defaultVisible": false
+      },
+      {
+        "id": "advancement",
+        "dimension": "Progression and transferable work",
+        "roleA": "An apprentice's written pay steps and assigned duties can connect training milestones to earnings. A move toward crew lead adds estimating, handover and responsibility for other workers if the employer assigns those duties. Look for a chance to take responsibility for an area and an attributable record, beyond repeated material handling.",
+        "roleB": "You can move toward defined commercial or maintenance work, a more complex project scope or first-line supervision. Compare employers' grade and step rules before treating a new title as an increase. The written job should say whether you will estimate, communicate a correction or review the work of others, rather than just inherit a different name.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One room has a floor scope question and a paint change",
+    "summary": "In a simulated community center renovation, a floor note points to one edge of a doorway and a paint change request points to the frame. Both records refer to the same room. The next team needs to know whether either item was accepted.",
+    "triggerLabel": "Two updates on the same room: ",
+    "triggerBody": "The floor crew's handover describes an unfinished boundary with a location reference. The painter found a draft change next to the finish schedule. The packet shows neither a floor acceptance nor a signed disposition of the color change.",
+    "triggerCaveat": "The example assigns approval and record roles for paper practice. An actual project gets those roles from its contract and written delegations.",
+    "rows": [
+      {
+        "stage": "Preserve the floor reference",
+        "roleLabel": "Floor layer",
+        "tone": "roleA",
+        "verifiedFacts": "The handover addresses a specific room and flooring boundary. It says which part remains open and gives a current record reference.",
+        "openGaps": "The record does not identify who accepted the boundary on the owner's behalf.",
+        "actionAndApproval": "The flooring lead approves forwarding the trade note. An assigned closeout clerk records that note as open and passes it to the designated reviewer."
+      },
+      {
+        "stage": "Carry the paint decision separately",
+        "roleLabel": "Construction and maintenance painter",
+        "tone": "roleB",
+        "verifiedFacts": "The paint change appears in the packet, and the color schedule still gives the previous decision. Both are identifiable.",
+        "openGaps": "The draft has no signed outcome. Room release remains a separate question.",
+        "actionAndApproval": "The authorized finish reviewer signs the color disposition. The assigned project clerk updates the relevant submittal and links it to the room. The designated project approver decides any separate acceptance."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Evidence the next shift can use",
+    "recoveryAcceptanceCriteria": "The closeout clerk can tie the floor observation to the current room reference and its documented disposition. The paint record points to a dated decision by the assigned authority. The issue list shows who recorded each update. The room is treated as accepted only when the designated project role records that separate decision.",
+    "defenseLayerNote": "Keep a workplace safety concern with the designated lead and preserve the fact that it is unresolved when the handover has no decision."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay and routes into the two trades",
+    "summary": "Put guaranteed paid time and documented training steps beside the published wages. Market, contract and employer can change how either role pays.",
+    "salaryHeading": "May 2025 U.S. employee wage distributions",
+    "salaryBody": "The published wage ranges overlap, and the reported floor-layer figures are higher at all five matched percentiles. The painter's annual 75th percentile of $61,660 is above the floor layer median of $56,460, and the painter's $78,810 annual 90th percentile is above the floor layer's $73,840 75th percentile. May 2025 national BLS OEWS annual wages at the 10th, 25th, 50th, 75th and 90th percentiles are $37,600, $45,660, $56,460, $73,840 and $96,700 for floor layers excluding carpet, wood and hard tiles, and $37,440, $44,640, $49,400, $61,660 and $78,810 for construction and maintenance painters. Hourly figures in the same order are $18.08, $21.95, $27.15, $35.50 and $46.49 for floor layers and $18.00, $21.46, $23.75, $29.65 and $37.89 for painters. The $7,060 annual median difference describes two detailed national employee series for the same period. Straight-time gross wages exclude self-employment, overtime and shift premiums, and employers' benefit costs.\n\nAn employee floor offer can feature hourly pay and separate travel or shift terms. A registered apprentice starts at a written step tied to the sponsor's progression. An employed painter may compare contractor hourly pay with a public employer's posted grade or permanent appointment. BLS documents apprentice painters earning less than trained workers and receiving increases during learning. Compare written base pay with guaranteed working time. Quotes per room and revenue from independent work have a different basis because the worker may also pay expenses and carry the risk of unpaid time.\n\nFor hypothetical offers in one market, floor work at $31 for 1,720 paid hours pays $53,320 before extras, or $51,120 after $2,200 unreimbursed travel. Maintenance painting at $28 for 1,880 hours pays $52,640 before extras, or $51,240 after $1,400 unreimbursed travel. This comparison leaves taxes and benefits separate. When weighing a five-year entry route, add the contracted wage at each step times the actual hours you expect to be paid in each year. Subtract fees, tools and unreimbursed travel. Enter unpaid class time and gaps between work orders as calendar limits, so they cannot silently count as paid weeks.",
+    "certs": [
+      {
+        "name": "Registered Apprenticeship and sponsor eligibility",
+        "officialScope": "The U.S. Department of Labor defines Registered Apprenticeship as a paid route that combines mentoring and work with instruction and progressive wage increases. Oregon BOLI's resilient floor covering selection lists age and diploma or GED requirements. A Washington Painter-Decorator listing publishes a three-year path and a journey-level completion credential.",
+        "workplaceBoundary": "The sponsor sets admission under its approved program and records progression. The credential documents training. Approval of changes or final contract acceptance comes from a separate employer or project assignment.",
+        "verificationTips": "Confirm the current intake, work categories and signed wage steps through the real sponsor before paying fees or assuming a placement.",
+        "officialLinks": [
+          {
+            "label": "U.S. Department of Labor · Registered Apprenticeship",
+            "href": "https://www.apprenticeship.gov/career-seekers"
+          },
+          {
+            "label": "Oregon BOLI · Resilient floor covering pathway",
+            "href": "https://www.oregon.gov/boli/apprenticeship/pages/trade-details.aspx?trade=Floor+Coverer"
+          },
+          {
+            "label": "Washington Career Bridge · Painter-Decorator",
+            "href": "https://careerbridge.wa.gov/learn/program/2786"
+          }
+        ]
+      },
+      {
+        "name": "OSHA Outreach course completion card",
+        "officialScope": "An OSHA-authorized trainer issues a card after sufficient attendance and successful completion. OSHA describes the 10-hour construction course as worker awareness and the 30-hour course as more appropriate for some people with safety responsibilities.",
+        "workplaceBoundary": "The card documents course completion. OSHA distinguishes it from a certification, license or replacement for training required under a standard. A project or jurisdiction may still name a card among its entry conditions.",
+        "verificationTips": "Check the site's written requirement and the issuing trainer. Ask whether coursework is paid and which role needs which card.",
+        "officialLinks": [
+          {
+            "label": "OSHA · Outreach course cards and requirements",
+            "href": "https://www.osha.gov/training/outreach/faq"
+          }
+        ]
+      },
+      {
+        "name": "Lead Renovation, Repair and Painting program roles",
+        "officialScope": "For covered paid work that disturbs paint in pre-1978 housing or child-occupied facilities, EPA distinguishes the certified firm and a certified renovator. Its program requires employees involved in the renovation to be certified renovators or trained on the job by one.",
+        "workplaceBoundary": "The EPA or authorized program administers certification. The employer decides the worker's assignment under the rules. The credential does not itself approve a finish or clear a room for handover.",
+        "verificationTips": "Read the applicable EPA or authorized program requirements with the employer and confirm which person has the certified renovator role. The candidate's exercise covers document review only.",
+        "officialLinks": [
+          {
+            "label": "EPA · RRP scope and firm certification",
+            "href": "https://www.epa.gov/lead/renovation-repair-and-painting-program"
+          },
+          {
+            "label": "EPA · Certified renovator training",
+            "href": "https://www.epa.gov/lead/renovation-repair-and-painting-program-renovator-training"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask these before you pick a contract",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Paid time",
+        "question": "How many paid weeks or hours can I budget during a slow project period?"
+      },
+      {
+        "label": "Training",
+        "question": "Which wage steps are in the agreement, and which training costs or travel can I expect to pay?"
+      },
+      {
+        "label": "Responsibilities",
+        "question": "Which room condition records would I prepare, and who signs the change or acceptance?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Optional · Four weeks",
+    "title": "Build a paper portfolio for one trade",
+    "summary": "Choose a track. Use the public records as format examples or follow the supplied offline inputs. Write simulated records only. Each week produces a different artifact you can explain in an interview.",
+    "tracks": [
+      {
+        "id": "floor",
+        "tone": "roleA",
+        "title": "Floor layer paperwork",
+        "badge": "Flooring",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make a room finish index for a simulated lobby, two classrooms and a store room. Take the room-first organization from the public court closeout exhibit or use these four room names offline. Enter a distinct floor reference, location, revision and document owner on each line."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draw a handover responsibility map for two trades sharing a doorway. Start with public Procore role labels or use clerk, worker, trade lead and final reviewer offline. Mark one observed condition, the approval owner and the recorder on separate arrows. Identify one decision the trade lead cannot make."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Make a first-year budget for an Oregon-style paid training route. Use the sponsor's public eligibility listing or the named age and school requirements above. For an illustrative budget enter twelve paid or unpaid months; make separate lines for tuition, commute, tools and compensation. Label each assumption."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Build a one-page closeout packet index. Use the TxDOT reference or its offline distinction between an incomplete list, supporting records and inspection. Index a simulated warranty, room photograph reference and open floor item. Include who still owns the open issue and which approval could close it."
+          }
+        ]
+      },
+      {
+        "id": "paint",
+        "tone": "roleB",
+        "title": "Painting and maintenance paperwork",
+        "badge": "Painting",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make a work-order intake sheet based on the public California Painter I description or use its three record categories offline: assigned work, materials request and reporting. Give two simulated surfaces different location references, owners, and due dates with a space for a new approved revision."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draft a color decision ledger for three simulated finishes using the public court painting exhibit or these offline fields: room, finish, version, decision owner, status. Include one asked, one pending and one approved change. Leave every real approval line blank."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Make a short apprentice-to-employee pathway comparison using the Washington public Painter-Decorator listing or the three-year route above. Show a credential, a paid-time question, an experience check and an example task. Keep each training outcome distinct from project sign-off."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a maintenance handover memo with three separate outputs: a reviewed work order, an open surface item and a handover decision to request. Use Procore's review-ready versus closed distinction or those status terms offline. Give two named roles and do not close the item yourself."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check the work you want and the shifts you can accept",
+    "summary": "Evaluate the shift, posture and project cycle separately from your interest in finishes.",
+    "skillsHeading": "Skills you want to practice",
+    "skillsOptions": [
+      {
+        "id": "scope",
+        "track": "roleA",
+        "label": "Read room and floor references carefully",
+        "summary": "You like deciding which part of a room belongs to a flooring assignment and making that traceable.",
+        "interviewQuestions": [
+          "Could I see a redacted floor scope and the record that the crew hands to its lead?"
+        ]
+      },
+      {
+        "id": "status",
+        "track": "roleA",
+        "label": "Describe an unfinished area precisely",
+        "summary": "You want to learn to communicate enough about an open issue for the next shift to locate it.",
+        "interviewQuestions": [
+          "Who reviews the open floor items before a room is handed to the next team?"
+        ]
+      },
+      {
+        "id": "color",
+        "track": "roleB",
+        "label": "Keep finish choices traceable",
+        "summary": "You enjoy tracking a surface and its record when the job needs an updated color decision.",
+        "interviewQuestions": [
+          "Who can approve a color change and which copy shows that decision?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleB",
+        "label": "Take ownership of an assigned work order",
+        "summary": "You like closing your share of a job with clear information for the next person.",
+        "interviewQuestions": [
+          "Which parts of a maintenance work order does a new painter report against?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you can manage",
+    "conditionsOptions": [
+      {
+        "id": "kneel",
+        "track": "roleA",
+        "label": "Budget for kneeling and reaching",
+        "summary": "You can investigate recurring physical demands rather than picture only the finished room.",
+        "interviewQuestions": [
+          "Which positions do floor layers spend the longest time in during a typical assignment?"
+        ]
+      },
+      {
+        "id": "night",
+        "track": "roleA",
+        "label": "Plan for occasional off-hours rooms",
+        "summary": "You can evaluate late shifts, travel and the gaps between site assignments.",
+        "interviewQuestions": [
+          "What would the next month look like when a building stays open during its normal hours?"
+        ]
+      },
+      {
+        "id": "access",
+        "track": "roleB",
+        "label": "Check posture, height and work setting",
+        "summary": "You can weigh building-maintenance work and outdoor projects as different experiences.",
+        "interviewQuestions": [
+          "Which settings and working positions recur in the team I might join?"
+        ]
+      },
+      {
+        "id": "interrupt",
+        "track": "roleB",
+        "label": "Work around people in occupied rooms",
+        "summary": "You can communicate a change of plan to staff or occupants while an assignment remains open.",
+        "interviewQuestions": [
+          "How much of the role is recurring maintenance and how much is scheduled new work?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would I produce and hand over in my first month?",
+      "Who reviews my work and signs any acceptance?",
+      "What hours are guaranteed during training?"
+    ],
+    "crossTrackNote": "Judge physical conditions against the actual vacancy.",
+    "offlinePrintHint": "Write down the work settings and pay answers on the same sheet so you can compare offers."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try the flooring log or the paint submittal note",
+    "summary": "Choose one track and spend five minutes on paper. The two simulated cards contain everything you need. No site visit, software or work on a real surface is required.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Optional references for the paper records: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Santa Clara Superior Court · Public finish and closeout exhibit",
+        "href": "https://santaclara.courts.ca.gov/system/files/general/rfp-31524c-2023205-department-26-type-2.pdf#page=2",
+        "note": "The closeout section groups incomplete work by room and building element."
+      },
+      {
+        "label": "TxDOT · Public example of closeout records",
+        "href": "https://ftp.txdot.gov/plans/Facilities/2022/08%20August/RFC%20011859-22-02%20Renovation%2C%20Sherman%20AEM/011859-22-02-specs.pdf#page=77",
+        "note": "The public project lists incomplete items separately from the request for inspection."
+      }
+    ],
+    "factSummaryHeading": "Simulated records at 09:25 on Thursday: ",
+    "factSummary": "Track A. Flooring register FL21 rev 5 has five line items. L41 rev 5 has a reference matching the scheduled room. L42 rev 5 has a reference for a different room. L43 rev 4 has a matching reference. L44 and L45 are both rev 5 with matching references. Count current lines that match the scheduled room. Floor lead Mia approves the status note, and assigned closeout clerk Inez records it. Owner acceptance is unknown.\n\nTrack B. Paint submittal log PS16 rev 2 lists four items. Q51 rev 2 has a signed color decision. Q52 rev 2 has no signed decision. Q53 has a signed decision for rev 1. Q54 rev 2 has a signed decision. Count current entries with signed decisions. Finish reviewer Tomas approves the status note. Assigned project clerk Ren records it. Room release is unknown.",
+    "taskA": {
+      "title": "Track A · Draft a floor register handoff",
+      "instruction": "Name the version and time, count matching lines, explain the exceptions and request approval of the status note. Identify the assigned recorder and leave owner acceptance open."
+    },
+    "taskB": {
+      "title": "Track B · Draft a submittal status note",
+      "instruction": "Give the version, time and signed-decision count. Explain excluded lines and identify the approver and recorder. Keep room release separate."
+    },
+    "rubricTitle": "Check your status note",
+    "rubricHeading": "Pass checks",
+    "rubricPassRule": "Meet both shared checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Both: Include register ID, revision, snapshot time, numerator, denominator and unit.",
+      "Both: Name the approver, assigned recorder and unresolved decision.",
+      "Track A: Identify each current matching line and explain the two exceptions.",
+      "Track A: Request approval of the note and keep owner acceptance open.",
+      "Track B: Identify each current signed decision and explain the exclusions.",
+      "Track B: Limit approval to the status note and keep room release open."
+    ],
+    "sampleAnswerALabel": "Show the flooring register sample: ",
+    "sampleAnswerA": "At 09:25 Thursday, three of five line items in FL21 rev 5 have current references matching their scheduled rooms. L41, L44 and L45 qualify. L42 points to a different room. L43 matches its room but belongs to rev 4. Please have floor lead Mia approve this status note and assigned closeout clerk Inez record it after approval. The record check does not settle owner acceptance, which is still unknown.",
+    "sampleAnswerBLabel": "Show the paint submittal sample: ",
+    "sampleAnswerB": "At 09:25 Thursday, two of four items in PS16 rev 2 have signed decisions for the current revision. Q51 and Q54 qualify. Q52 has no signed decision. Q53 has a signed decision for the older revision. Please have finish reviewer Tomas approve this record status note and assigned project clerk Ren enter it after approval. Approval of the note would leave room release as a separate, unresolved decision."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Use the tool that matches what you still need to decide.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore whether physical, detail-oriented work and tangible finishes appeal to you.",
+        "purposeHint": "Start here if you are considering several unrelated directions.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-test",
+        "badge": "Compare conditions",
+        "meta": "94 questions",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Consider job conditions, repeated work and how you like to interact with a crew.",
+        "purposeHint": "Use it if the day-to-day setting may settle your decision.",
+        "ctaLabel": "Check work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Two careers",
+        "tone": "neutral",
+        "title": "Career Compare",
+        "description": "Look at another trade if neither set of assignments matches what you want.",
+        "purposeHint": "Use this when you have two occupations to compare.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare",
+        "meta": "Interview notes",
+        "tone": "neutral",
+        "title": "Career Interest Worksheet",
+        "description": "Write down one question about paid hours and one about who reviews your work.",
+        "purposeHint": "Use it when you are evaluating an actual opening.",
+        "ctaLabel": "Prepare questions",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the full occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Floor Layers, Except Carpet, Wood, and Hard Tiles",
+        "href": "/en/career/jobs/floor-layers-except-carpet-wood-and-hard-tiles"
+      },
+      {
+        "label": "Painters, Construction and Maintenance",
+        "href": "/en/career/jobs/painters-construction-and-maintenance"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "scope",
+      "question": "Does a floor layer also install carpet, wood or hard tile?",
+      "answer": "This comparison uses the detailed U.S. floor-layer category that excludes those materials. Some employer titles and sponsor programs cover additional trades. Read the actual material categories in an opening. If most of the opening concerns carpet, sanding a wood floor or setting hard tile, compare that occupation too."
+    },
+    {
+      "id": "title",
+      "question": "How can I tell if a maintenance painter role is mainly painting?",
+      "answer": "Look for ownership of assigned painted or coated surfaces, the related work order and a way to report completion. A maintenance title can also cover broader tasks. The California public duty statement gives one specific Painter I example with painting, estimates and recordkeeping. Ask what share of time is assigned to coat and finish work, without using that one classification as a national model."
+    },
+    {
+      "id": "pay",
+      "question": "Which job offer gives a clearer path to higher pay?",
+      "answer": "A written apprentice progression or employee grade tells you what can be verified. Hourly craft work can list shift pay separately, while a maintenance employer can put changes in a grade or classification. Check which completed steps or responsibilities, such as estimating or crew handovers, the employer recognizes. If the job is mostly moving deliveries or cleaning up, ask what assigned finish work and record ownership you will learn. On two offers in one town, a written $1.50 premium on 320 eligible paid hours adds $480 before tax. Compare guaranteed time, reimbursed travel, paid instruction, benefits and whether a different grade would require applying to another vacancy."
+    },
+    {
+      "id": "physical",
+      "question": "Which job is harder on the body?",
+      "answer": "It depends on which positions and settings you can sustain. The broader flooring profile identifies reaching, bending and kneeling. The painting profile names reaching, bending, climbing and indoor or outdoor work. If extended kneeling is difficult, look closely at actual floor assignments. If reaching or work at height is a concern, check the settings of the paint role before applying."
+    },
+    {
+      "id": "sequence",
+      "question": "Which trade owns a disagreement at a doorway?",
+      "answer": "The floor lead owns the flooring report and the paint lead can clarify the assigned frame or wall scope. The person with project authority decides any change affecting both. Ask for the current room reference and a written decision before treating a conversation as a changed finish assignment. The contract describes who can close the issue."
+    },
+    {
+      "id": "automation",
+      "question": "What can punch list software automate in 2026?",
+      "answer": "A configured system can route an issue, display its status and retain its history. Procore documents a Ready for Review state for assignee responses and separate closure permissions. A digital record structures the handover. The authorized person still checks the underlying work evidence and makes the decision the contract assigns. The software status cannot decide whether a different surface is in scope or whether the owner has accepted the work."
+    },
+    {
+      "id": "entry",
+      "question": "Can I enter either trade without a degree?",
+      "answer": "Both BLS profiles describe on-the-job entry without a general formal degree requirement. Apprenticeship sponsors may still ask for a diploma or equivalency and other entry conditions. Look for a beginner role with paid time, training terms and assigned work. Before accepting an entry job, check the distinction between a course card, a sponsor's training credential and any regulated requirement for the actual project."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "U.S. occupations and a public employer example",
+      "links": [
+        {
+          "label": "O*NET · Floor layers, except carpet, wood and hard tiles",
+          "href": "https://www.onetonline.org/link/details/47-2042.00"
+        },
+        {
+          "label": "O*NET · Construction and maintenance painters",
+          "href": "https://www.onetonline.org/link/details/47-2141.00"
+        },
+        {
+          "label": "BLS · Flooring installers and tile and stone setters",
+          "href": "https://www.bls.gov/OOH/construction-and-extraction/tile-and-marble-setters.htm"
+        },
+        {
+          "label": "BLS · Painters, construction and maintenance",
+          "href": "https://www.bls.gov/OOH/construction-and-extraction/painters-construction-and-maintenance.htm"
+        },
+        {
+          "label": "O*NET · Floor layer industries",
+          "href": "https://www.onetonline.org/link/industry/47-2042.00"
+        },
+        {
+          "label": "CalCareers · Painter I duty statement",
+          "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=34116511&name=388-093-6526-001.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "Detailed U.S. wage statistics, May 2025",
+      "links": [
+        {
+          "label": "O*NET · Floor layers national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2042.00"
+        },
+        {
+          "label": "O*NET · Construction and maintenance painters national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2141.00"
+        },
+        {
+          "label": "BLS · May 2025 OEWS employee wage definitions",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "Apprenticeship and workplace credentials",
+      "links": [
+        {
+          "label": "U.S. Department of Labor · Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/career-seekers"
+        },
+        {
+          "label": "Oregon BOLI · Resilient floor covering pathway",
+          "href": "https://www.oregon.gov/boli/apprenticeship/pages/trade-details.aspx?trade=Floor+Coverer"
+        },
+        {
+          "label": "Washington Career Bridge · Painter-Decorator",
+          "href": "https://careerbridge.wa.gov/learn/program/2786"
+        },
+        {
+          "label": "OSHA · Outreach course cards and requirements",
+          "href": "https://www.osha.gov/training/outreach/faq"
+        },
+        {
+          "label": "EPA · RRP scope and firm certification",
+          "href": "https://www.epa.gov/lead/renovation-repair-and-painting-program"
+        },
+        {
+          "label": "EPA · Certified renovator training",
+          "href": "https://www.epa.gov/lead/renovation-repair-and-painting-program-renovator-training"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Room references, closeout records and tools",
+      "links": [
+        {
+          "label": "Santa Clara Superior Court · Public finish and closeout exhibit",
+          "href": "https://santaclara.courts.ca.gov/system/files/general/rfp-31524c-2023205-department-26-type-2.pdf#page=2"
+        },
+        {
+          "label": "TxDOT · Public example of closeout records",
+          "href": "https://ftp.txdot.gov/plans/Facilities/2022/08%20August/RFC%20011859-22-02%20Renovation%2C%20Sherman%20AEM/011859-22-02-specs.pdf#page=77"
+        },
+        {
+          "label": "Procore · Punch list roles and statuses",
+          "href": "https://support.procore.com/faq/what-is-the-punch-list-work-flow"
+        },
+        {
+          "label": "Procore · Item closure permissions",
+          "href": "https://v2.support.procore.com/product-manuals/punch-list-project/tutorials/close-a-punch-list-item"
+        }
+      ]
+    }
+  ]
+}

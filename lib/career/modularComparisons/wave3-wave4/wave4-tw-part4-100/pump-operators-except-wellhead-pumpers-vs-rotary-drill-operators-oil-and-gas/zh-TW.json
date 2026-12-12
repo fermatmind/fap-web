@@ -1,0 +1,695 @@
+{
+  "pairId": "pump-operators-except-wellhead-pumpers-vs-rotary-drill-operators-oil-and-gas",
+  "locale": "zh-TW",
+  "title": "泵操作員 vs 石油天然氣旋轉鑽機操作工：想守抽水紀錄，還是交一段鑽井班報？",
+  "description": "雨水、污水或移動抽水班留泵組與儀表紀錄，油氣鑽機班留井段與工序。比較臺灣值勤、技術士、歷史甄試與薪資，再做兩軌紙面交班。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "大雨後，基地工務人員問「排水這邊誰接班？」井場另一班則問「上一段鑽井的紀錄交齊了嗎？」泵操作員看獨立排水區的抽水機組、流量和液位，交設備狀態及異常。油氣旋轉鑽機操作工追井段、工序和鑽井班報，交的是井場作業狀態。兩組即使在同一基地，也有各自的許可和主管。",
+    "roleA": {
+      "badgeTitle": "泵操作員（井口泵除外）",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "可查抽水站值勤、抽水機組操作、污水場操作或移動抽水支援。本文排除油氣生產井口的泵操作；也先分值班監看、派工和設備檢修。",
+      "keywords": "抽水機組、流量計、液位計、監控盤"
+    },
+    "roleB": {
+      "badgeTitle": "石油天然氣旋轉鑽機操作工",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "可查探採鑽井及鑽井技術員類職務，並核是否負責旋轉鑽機與施作班。鑽井、井口生產、鑽機維護各有責任；地熱或地下水鑿井的職缺條件另查。",
+      "keywords": "旋轉鑽機、井段、鑽井液、鑽井班報"
+    },
+    "interviewBoundaryTitle": "請用一筆當班未完成工作回答",
+    "interviewBoundaryQuestions": [
+      "流量、水位與監控盤警示在不同時間出現時，哪個職位先對表、誰能決定調度？",
+      "井段工序中途停留時，下一班要拿到哪份鑽井班報？誰審查未決事項、誰有作業授權？"
+    ],
+    "riasecBoundaryNote": "兩職的何倫前三碼同為 RCI，工作可涉及儀表、現場觀察與文書。興趣分數不能替代體能、訓練、雇主指派或井場授權。"
+  },
+  "topology": {
+    "title": "同一個雨天，兩套交班文件",
+    "summary": "抽水看站別與機組，鑽井看井段與工序。兩隊可共用現場聯絡資訊，各自保留證據與當班待查。",
+    "ariaLabel": "排水站和油氣井場的兩軌交班圖",
+    "leftZoneTitle": "基地排水及泵站",
+    "centerZoneTitle": "同時段的工程聯絡",
+    "rightZoneTitle": "油氣旋轉鑽機班",
+    "leftSteps": [
+      {
+        "title": "以站號和機組找紀錄",
+        "detail": "固定雨水站看服務區、值勤通報與機組狀態；污水處理場要留各數值的點位與時間。先對儀表識別和現地紀錄，再把資料送交下一班。"
+      },
+      {
+        "title": "把測值、警示和未回單分欄",
+        "detail": "流量計、液位計與監控盤可提供不同觀察。發現時間戳和機組代碼不一致，先註明來源，讓下一班知道哪一格要查。"
+      },
+      {
+        "title": "留下待補和負責人",
+        "detail": "移動排水任務另有到場、看管與歸還點交；固定站看交班、調度通報和維修轉單。報完資料後由場站權責角色處理後續。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "先鎖井段與所在班次",
+        "detail": "按當班班報確認是同一井號與井段，辨認進度、換班點及異常欄用途。只寫已取得的資料，避免把另一個井段的紀錄拿來補。"
+      },
+      {
+        "title": "未確認的工序保留原碼",
+        "detail": "鑽頭、旋轉鑽機、鑽井液和工序資料會在不同工作紀錄出現。班報整理當班狀況並指出哪些測量與附件仍待權責人核對。"
+      },
+      {
+        "title": "交明控制權和未決事項",
+        "detail": "依實際班組程序把資料交有權接班者，說明現況及誰仍要審。工程變更和復工各有正式授權，不從紙面交接推到可作業。"
+      }
+    ],
+    "upperBridge": {
+      "title": "排水班向井場聯絡窗口",
+      "line1": "交回場地使用限制及時間資訊。",
+      "line2": "排水機組仍由其班組管理。"
+    },
+    "lowerBridge": {
+      "title": "井場回報可能影響的區域",
+      "line1": "說清是工程時段或運輸限制。",
+      "line2": "不把井段紀錄用作泵站放行。"
+    }
+  },
+  "matrix": {
+    "title": "七個差異看抽送班與鑽井班",
+    "summary": "先比當班交付、工具、批准與現場摩擦。展開看公用工程、污水與移動支援和探採班的去向及班表。",
+    "roleAColumn": "泵操作員",
+    "roleBColumn": "石油天然氣旋轉鑽機操作工",
+    "expandButtonLabel": "展開雇主、進度與入行 3 列",
+    "collapseButtonLabel": "收合雇主、進度與入行",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "當班要交什麼",
+        "roleA": "交抽水位置、機組號、時間及可核水位、流量、警示與未結事項。移動抽水要能另查支援起訖、看管交付和機組歸還；井口生產不在此列。",
+        "roleB": "交實際井段、鑽井工序的已知狀況、班中轉折及異常待辦。井場有多個班組時，仍要留下一班可追查的班報和責任交接。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具或文書",
+        "roleA": "抽水機組、流量計、液位計、監控盤及紙本或電子日誌各有用途。汛期固定站讀站內資訊，移動裝備另要對出勤和機組位置。",
+        "roleB": "旋轉鑽機配有相關指示及紀錄；班報可能載井段、工序、鑽井液或所屬設備的觀察資料。操作資料和可移交的文書分開核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "誰能處置及批准",
+        "roleA": "依場站工作安排監看、抄錄、報警與交班。跨區派遣、停復機、電氣及檢修責任分開問，值班採到資料不表示可接下其他工位。",
+        "roleB": "操作工按班組與現場指派工作，井段異常報給指定主管。工程變更、控制權與復工另由權責者處理。看得到前班紀錄不代表已接手所有控制。",
+        "defaultVisible": true
+      },
+      {
+        "id": "friction",
+        "dimension": "會讓人吃不消的事",
+        "roleA": "汛期可有值勤或待命，固定站可能巡視機房或覆查監控；移動抽水有場地搬運、跨站與天候變化。長期作息要查是否只值守同一站，以及出勤和假日待命落在哪一班。",
+        "roleB": "中油公開雇用範例有陸野或海域、日夜輪班以及重體力要求。機具周邊、噪音、遠地或延長派駐是值得問清的條件，依現行職缺說明而非一概外推。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "實際用人場域",
+        "roleA": "地方水利或維運班承攬固定雨水抽水；水資源回收中心有污水處理與泵設備工作；支援排水車組還要與借用地點人員協作。各看契約和用人安排。",
+        "roleB": "探採事業、鑽井工程班或承攬商的工作會受工程所屬井場影響。地熱可有鄰近設備與表單，但與油氣井的責任和任用資格需單獨核對。",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycle",
+        "dimension": "時間跟著什麼走",
+        "roleA": "雨水站提早整備並按汛期安排，污水處理端看值班連續性和計測紀錄，移動式抽水則依支援時程、現場聯絡和歸還點交。",
+        "roleB": "以井場工序、換班、設備和派駐安排為線索。核問雇主是哪一個井場、何時轉場、交班重疊時間、是否輪調其他工位。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "轉行先拿哪份文件確認",
+        "roleA": "若經驗來自泵浦檢修，先弄清當期職缺要監看操作、保養還是診斷維修。證照能顯示特定檢修能力，當班調度及有電部分另按工作權限。",
+        "roleB": "歷史甄試有探採鑽井分類，另有高中職培育。確認當期類別、經歷或技工文件、訓練和正式派工，別把甄試採認直接當成所有油氣井可操作。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "排水位和井場班報在同一時段留下兩筆待查",
+    "summary": "以下是探採基地的情境模擬。排水區回報機組、監控盤的資訊不一致；井場同一班還有一筆井段附件未回。兩邊可互告場地與動線，但缺件不能互補。",
+    "triggerLabel": "當班通報：",
+    "triggerBody": "聯絡人先確定哪一筆是場外積水、哪一筆是井段班報。各班需以原紀錄留下時間、設備或井段、已知資料和未回事項。",
+    "triggerCaveat": "情境只比較權責與文書。場站指派、井場操作、調度與工程核可按各自的正式制度。",
+    "rows": [
+      {
+        "stage": "排水區標機組與時間",
+        "roleLabel": "抽水班",
+        "tone": "roleA",
+        "verifiedFacts": "站號、已登錄液位和流量可對回同一交班表。",
+        "openGaps": "警示來源可能待查，另外一台機組的狀態未回。",
+        "actionAndApproval": "受派值勤人員留一筆差異，依場站分工交值班主任或指定維護，按已獲准範圍完成紀錄。"
+      },
+      {
+        "stage": "井場標註待補文件",
+        "roleLabel": "鑽井班",
+        "tone": "roleB",
+        "verifiedFacts": "有井段代碼、已交班報及需續追的工作段。",
+        "openGaps": "一份前班附件尚未確認有效，無法據此判定井場可復工。",
+        "actionAndApproval": "受派班報記錄員補證給井場主管；現場控制、變更和復工由具權責者依規定核處。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "文書上怎麼判明已接手",
+    "recoveryAcceptanceCriteria": "排水的設備號、資料時間及回報角色能對回原表；井段班報能區分已讀、待查和後續責任。分別得到責任角色確認才關閉交班待辦。是否可調度、停復機或進井場另按現場授權。",
+    "defenseLayerNote": "排水站的警示與井場的工程異常各回自己的紀錄。同一個時段或基地只能用來協調，不能用作另一班已同意的證據。"
+  },
+  "payAndCerts": {
+    "title": "值勤、支援與井場津貼如何比較",
+    "summary": "抽水可出現在不同用人行業，油氣探採也涵蓋不只有旋轉鑽機的工種。先用原表判可比範圍，再看書面條件。",
+    "salaryHeading": "統計有寬群，招募待遇有期限",
+    "salaryBody": "勞動部表 3 全體工業及服務業的「焚化爐、水處理及氣（液）體設備操作員」和「地質、採礦、鑽探、冶金技術員」比這兩個職名寬。表 7 廢水及污水處理業相關操作群為新臺幣 37,563 元、49.5 萬元；表 4 石油及天然氣礦業的鑽探等技術群為 57,541 元、98.8 萬元。以臺灣全時受僱計，兩欄分別是 114 年 7 月平均經常性月薪及 113 年全年平均薪資所得。它們跨業別且是鄰近職群，沒有同城同級的兩窄職可直接相減。\n\n抽水班受聘可拆本薪、班別、汛期待命、跨站支援的工時與交通。若是一家維運承攬商的報價，另扣人力、機具、空檔和交通，不當員工薪資。油氣工位問輪班、外地或海域派駐如何計給。中油 114 年歷史甄試把訓練待遇、特定類別持認列證明且實際從事專業工作的加晉，與正式僱用分開；已截止，不推為現行招募待遇。\n\n把同地同職責的書面條件換算成一致期間，用保底、保證工時、值班次數及有條件的津貼別列，再記交通、食宿、轉場與自付訓練。若是季節出勤或派駐多寡不固定，分少班和多班兩案核年給付；不能把第三方報價及已截止甄試直接照填。",
+    "certs": [
+      {
+        "name": "工程泵類檢修技術士",
+        "officialScope": "公開技能規範有工程泵（幫浦）類檢修丙、乙級。丙級有檢查、量測、裝配和修護，乙級標準再涵蓋上述檢修工作的規劃與執行。",
+        "workplaceBoundary": "技能證書可證特定檢修能力。抽水站值班、現場電氣作業、跨單位調度及停復機另看設備、工作安排和適用規定。",
+        "verificationTips": "以技能檢定中心當期報檢資訊查級別，向用人單位確認缺的是泵站輪值還是檢修工位。",
+        "officialLinks": [
+          {
+            "label": "工程泵類檢修技術士職類規範",
+            "href": "https://ws.wda.gov.tw/Download.ashx?n=5oqA6KGT5aOr5oqA6IO95qqi5a6a5bel56iL5rO177yI5bmr5rWm77yJ6aGe5qqi5L%2Bu6IG36aGe6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyMzkvOTkwNzUvYzc4NTUxYWEtNTY1Mi00OTk1LWE5MjItMTUxMGI3ZWJhYjBkLnBkZg%3D%3D#page=1",
+            "note": "民國 114 年公布的檢修技能範圍。"
+          },
+          {
+            "label": "技能檢定中心報檢資訊",
+            "href": "https://www.wdasec.gov.tw/News_Content.aspx?n=F240F6BB01FE46BA&s=FFD91A24A8F0FE50&sms=DD855C7DF840A224",
+            "note": "查工程泵職類報檢資訊與適用日期。"
+          },
+          {
+            "label": "國土署都市抽水站維護及韌性提升指導原則",
+            "href": "https://www.nlma.gov.tw/ch/titlelist/areapi/17907",
+            "note": "核民國 115 年 11 月指導及都市計畫區適用範圍。"
+          }
+        ]
+      },
+      {
+        "name": "歷史探採甄試採認的鑿井證明",
+        "officialScope": "中油 114 年探採鑽井類 2 認列經濟部鑿井技工考驗合格證書、地下水鑿井技工考驗合格證書，或累計滿一年相關鑿井工作經歷證明及勞保投保明細。當時有取得期限，報名於民國 114 年 10 月 27 日截止。",
+        "workplaceBoundary": "這是該次雇主採認文件，與後續井場訓練、班組分派或油氣現場操作權是兩件事。此處也不外推到探採鑽井類 1 或其他年度。",
+        "verificationTips": "確認目前公告是否為同年度、同類別及實際井場，正式指派依用人與礦場規定。",
+        "officialLinks": [
+          {
+            "label": "台灣中油 114 年歷史甄試類別及條件",
+            "href": "https://ws.cpc.com.tw/Download.ashx?n=MTE05bm05YOx55So5Lq65ZOh55SE6Kmm57Ch56ugLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzg5NjkvODI0LzE1YTYxMjcyLTRjNGUtNDg2Ny05Yzg0LTJhNGViNTdhZmQxNS5wZGY%3D#page=10",
+            "note": "該次探採鑽井類 2 認列的證書或鑿井工作經歷；已停止報名。"
+          },
+          {
+            "label": "台灣中油 114 年甄試時程",
+            "href": "https://ws.cpc.com.tw/Download.ashx?n=MTE05bm05YOx55So5Lq65ZOh55SE6Kmm57Ch56ugLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzg5NjkvODI0LzE1YTYxMjcyLTRjNGUtNDg2Ny05Yzg0LTJhNGViNTdhZmQxNS5wZGY%3D#page=3",
+            "note": "該梯報名於民國 114 年 10 月 27 日截止。"
+          },
+          {
+            "label": "礦場安全法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0020008",
+            "note": "核設施、管理及通報責任。"
+          },
+          {
+            "label": "礦場安全法施行細則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0020018",
+            "note": "分清採油氣現場管理和一般抽水站。"
+          }
+        ]
+      },
+      {
+        "name": "地下水鑿井工作證與油氣任用",
+        "officialScope": "適用地下水鑿井業的公司或商號須辦營業許可，技術員與技工依管理規則取得工作證，方得從事鑿井業務。技工須經中央主管機關或委託機構考驗及格；技術員另有學歷考試、專業經驗等條件。",
+        "workplaceBoundary": "工作證屬地下水業務的法定用途。油氣甄試可採認歷史公告明定的資格證明，仍要走油氣班組及場地的適用要求。",
+        "verificationTips": "先核談的是水井承攬、探採油氣還是相近地熱職缺，再回對應規則和當期職務。",
+        "officialLinks": [
+          {
+            "label": "地下水鑿井業管理規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0110049",
+            "note": "依適用規則核業者許可和人員工作證。"
+          },
+          {
+            "label": "台灣中油 114 年歷史甄試類別及條件",
+            "href": "https://ws.cpc.com.tw/Download.ashx?n=MTE05bm05YOx55So5Lq65ZOh55SE6Kmm57Ch56ugLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzg5NjkvODI0LzE1YTYxMjcyLTRjNGUtNDg2Ny05Yzg0LTJhNGViNTdhZmQxNS5wZGY%3D#page=10",
+            "note": "該次探採鑽井類 2 認列的證書或鑿井工作經歷；已停止報名。"
+          },
+          {
+            "label": "台灣中油業務簡介",
+            "href": "https://ws.cpc.com.tw/cpcannual/2025/files/basic-html/page4.html",
+            "note": "探採鑽井與地熱案例並列，兩類職位條件另核。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "把時間與證明換成具體問題",
+    "interviewChecklistQuestions": [
+      {
+        "label": "汛期與支援",
+        "question": "汛期待命、移動支援或下班後繼續點交，哪些時間計薪？機組由誰看管和移交？"
+      },
+      {
+        "label": "井場與派駐",
+        "question": "陸上或海域派駐的班別、交通與食宿怎麼算，何時知道下一站？"
+      },
+      {
+        "label": "資格與培訓",
+        "question": "具證明、受訓、正式獨立值班各處於哪個責任層級？是否對應固定職等或給付？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "看你想負責哪份當班紀錄",
+    "summary": "先選有興趣的任務；再看自己能不能負擔不同的班表、交通、機房或現地環境。兩欄均可複選。",
+    "skillsHeading": "我想多做的交付",
+    "conditionsHeading": "我想先問的工作條件",
+    "skillsOptions": [
+      {
+        "id": "meter",
+        "track": "roleA",
+        "label": "把數值對回機組與時間",
+        "summary": "水位、流量及警示各寫自己的時間、單位和儀表。如果畫面有數字但設備沒回單，能分開留下。",
+        "interviewQuestions": [
+          "新人會先練操作紀錄、例行巡看，還是設備檢修？"
+        ]
+      },
+      {
+        "id": "dispatch",
+        "track": "roleA",
+        "label": "寫清支援的借用和歸還",
+        "summary": "按移動機組代碼認聯絡人、支援場地、交接和未列狀態，方便不同單位追同一台設備。",
+        "interviewQuestions": [
+          "支援到場或結束時，點交紀錄誰來覆核？"
+        ]
+      },
+      {
+        "id": "hole",
+        "track": "roleB",
+        "label": "把工序留在正確井段",
+        "summary": "讓班報上的井段和工作段對到相同附件。資料寫錯井段時，能保留原文問題及補件對象。",
+        "interviewQuestions": [
+          "會讓新人看已去識別的前後班報嗎？"
+        ]
+      },
+      {
+        "id": "shift",
+        "track": "roleB",
+        "label": "交班報時保留誰能核決",
+        "summary": "記清當班訊息、收到通報的時間、班組派任及主管仍要核的事。對方可知道哪些完成的是文書。",
+        "interviewQuestions": [
+          "交班資料及現場復工由誰分開確認？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "storm",
+        "track": "roleA",
+        "label": "能配合汛期或臨時支援",
+        "summary": "固定站與移動機組的變動不同。問清是室內監看、跨區支援還是到站輪值，與天候改變時的交通和班別。",
+        "interviewQuestions": [
+          "待命若超過原定時間，值班和替手如何安排？"
+        ]
+      },
+      {
+        "id": "environment",
+        "track": "roleA",
+        "label": "願意了解所在設施的體感",
+        "summary": "雨水站、污水廠和移動抽水遇到的氣味、噪音、穿戴與地形不同。請雇主說明實際工位與可接觸設備。",
+        "interviewQuestions": [
+          "班次要反覆去現地記哪些儀表，哪些能在監控室讀？"
+        ]
+      },
+      {
+        "id": "away",
+        "track": "roleB",
+        "label": "能負擔長短期派駐",
+        "summary": "歷史探採樣本有陸上、海域及跨地區的工作。先看目前缺的地點和輪調規則，再想照顧責任、交通及返家節奏。",
+        "interviewQuestions": [
+          "工地變更後，派駐、交通和換班通知提前多久？"
+        ]
+      },
+      {
+        "id": "rig",
+        "track": "roleB",
+        "label": "接受較重體力與輪班",
+        "summary": "雇主培育材料明列日夜輪班和體力負擔。對高度、狹窄空間與難預期作息有顧慮時，先核任務和訓練範圍。",
+        "interviewQuestions": [
+          "初任的人先在哪一個工位受訓，何時加夜班？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "能否舉出一件實際待查，說誰寫、誰審、誰有執行權？",
+      "職缺跨固定站、移動支援或不同井場時，工作日誌和出勤在哪個單位結算？"
+    ],
+    "crossTrackNote": "想在設備工作，還可比較固定站監看、泵浦檢修與井場公用設備。先看你要追的是水量和機組，還是井段與工程班交付。",
+    "offlinePrintHint": "記下常態工作地點、預期夜班與你最想負責的表格，面談後以工作說明和主管所舉紀錄更新。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘核儀表紀錄或井段班報",
+    "summary": "任選一軌。編號、數值和時刻均是紙面情境，只核文件與人員分工，不碰設備、通電、調參或井場作業。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開文書原型：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "彰化縣雨水下水道設施維護管理手冊",
+        "href": "https://water.chcg.gov.tw/files/%E9%9B%A8%E6%B0%B4%E4%B8%8B%E6%B0%B4%E9%81%93%E8%A8%AD%E6%96%BD%E7%B6%AD%E8%AD%B7%E7%AE%A1%E7%90%86%E6%89%8B%E5%86%8A_43_1090605.pdf#page=62",
+        "note": "公開抽水站設施檢查紀錄，可辨識機組、操作盤及回填欄位。"
+      },
+      {
+        "label": "O*NET 石油天然氣旋轉鑽機操作工種",
+        "href": "https://www.onetonline.org/link/summary/47-5012.00",
+        "note": "用於辨識當班工序和作業紀錄欄位。"
+      }
+    ],
+    "factSummaryHeading": "離線交班卡：",
+    "factSummary": "A 軌，07:40 的 R2 版泵站交班表 P9 應填四欄。L2 液位 75 公分，F3 流量每秒 32 公升，監控盤警示時間 07:32；M6 機組回報欄空白。值班主任只核可前三欄由受派值班員登錄，未核可現場處置。\n\nB 軌，07:50 的 V3 版鑽井班報 D4，目標井段 W6。K5 工作段 06:10 記異常，06:28 已報主管。附件 J3 寫 W5，W6 的對應附件未到。井場主管未核准恢復作業，受派班報員可補文件與寫交班。",
+    "taskA": {
+      "title": "給值班主任的儀表交班",
+      "instruction": "列 P9 的表號、版次、時刻與已核欄數／總欄數；記兩筆讀值的單位、警示時間和仍缺回報。指明可辦的紀錄與不可視為已准的工作。"
+    },
+    "taskB": {
+      "title": "給井場主管的工作段備忘",
+      "instruction": "列班報號、版次、時刻、井段和工作段；用異常紀錄至通報的兩個題內時點算分鐘，指出舊附件不能作補證、目前批准狀態及可補件的人。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "兩項共用與本軌兩項都符合才通過。只處理題卡已提供的文件，不用讀值推算現場授權。",
+    "rubricItems": [
+      "共用：寫原表單號、版次及題內交班時刻。",
+      "共用：列誰能核決、目前核准狀態及受派執行人。",
+      "A軌：列兩筆原讀值及單位、警示時點，並以四欄為分母。",
+      "A軌：機組欄保持未知，區分紙面登錄和現場處置。",
+      "B軌：列正確井段與工作段、起訖時點及分鐘。",
+      "B軌：分開不同井段的原件，保留待補附件及恢復作業未核。"
+    ],
+    "sampleAnswerALabel": "抽水站交班樣答：",
+    "sampleAnswerA": "07:40 的 P9 表 R2 共有四欄。L2 液位 75 公分，F3 流量每秒 32 公升，監控盤記警示為 07:32，已核 3／4 欄。M6 沒有回報，先留未知。值班主任只同意由受派值班員登錄前三欄，尚未核可現場處置。交班時保留機組回報欄待續。在同一表號及版次下，分列既有讀值與未回狀態，方便隔班對回原欄。",
+    "sampleAnswerBLabel": "鑽井班報交班樣答：",
+    "sampleAnswerB": "07:50 的 D4 班報 V3 追 W6 井段的 K5 工作段，06:10 記異常至 06:28 上報相隔 18 分鐘。J3 標示 W5，不能代 W6 的缺件。現狀送井場主管，恢復作業仍未批准。受派班報員可以補文書與登記交班，附件未到時維持待查。紀錄僅表明當班已上報，不能依相隔時間推定異常原因或狀態已解除。"
+  },
+  "tools": {
+    "title": "按工作取捨選一個探索入口",
+    "summary": "想了解自己偏好的任務，或已有一份職缺想問清現場條件，可以直接從所需資訊開始。",
+    "cards": [
+      {
+        "id": "interest",
+        "tone": "neutral",
+        "badge": "探索方向",
+        "meta": "何倫興趣測驗 60 題",
+        "title": "辨認想做的設備任務",
+        "description": "找出你想多做的是量測、查故障、追工序還是協調現場。",
+        "purposeHint": "把興趣用於選相鄰職業。",
+        "ctaLabel": "開始興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "style",
+        "tone": "accent",
+        "badge": "核工作方式",
+        "meta": "職業測試 94 題",
+        "title": "問自己能承受的作息",
+        "description": "把汛期叫班、輪班、派駐或搬運等條件放入職涯探索。",
+        "purposeHint": "回頭拿實際班表對照。",
+        "ctaLabel": "查看職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "tone": "roleA",
+        "badge": "看鄰近工位",
+        "meta": "職業對比",
+        "title": "換個職務交付一起看",
+        "description": "還在考慮泵類檢修、污水設備操作、其他鑽探工位或地熱時，可再選另一對。",
+        "purposeHint": "比較兩份具體工作的文件。",
+        "ctaLabel": "選兩個職業",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "tone": "roleB",
+        "badge": "帶去面談",
+        "meta": "職業探索工作表",
+        "title": "整理用人與授權問題",
+        "description": "記下機組維運、井場接班、證明、班表及派駐條件。",
+        "purposeHint": "用雇主的實際案例逐筆更新。",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看完整職業檔案",
+    "profileLinks": [
+      {
+        "label": "泵操作員（井口泵除外）",
+        "href": "/zh-TW/career/jobs/pump-operators-except-wellhead-pumpers"
+      },
+      {
+        "label": "石油天然氣旋轉鑽機操作工",
+        "href": "/zh-TW/career/jobs/rotary-drill-operators-oil-and-gas"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "scope",
+      "question": "做抽水站是油氣井場的井口泵操作嗎？",
+      "answer": "這裡的泵操作員指井口泵以外的工作，例子是雨水、污水或移動抽水。即使井場同基地有排水班，追蹤的仍是流量、液位和泵組，不是油氣生產井口的產出。油氣旋轉鑽機操作則以當班井段和鑽進工序為主。"
+    },
+    {
+      "id": "pay",
+      "question": "抽水操作與油氣鑽井的薪資，該怎麼看定級？",
+      "answer": "先把保底本薪、值班或汛期待命、派駐補助與延時條件放進書面清單。問用人單位是否將責任站點、異常處理或帶班交接納入職等及考核；如果工作只搬機具、看螢幕或抄日誌，問何時能跟到點交與查證。以同城同責任的年保底、工時、自付交通與食宿比較，另分有無支援班或派駐兩案。"
+    },
+    {
+      "id": "training",
+      "question": "有工程泵類檢修技術士，能直接操作油氣鑽機嗎？",
+      "answer": "工程泵類證明的是相應級別的檢修能力。若轉井場，還要另核實際鑽井職缺的條件、雇主採認與班組訓練。持同一張證也不能推成有權調度別的泵站或操作該站電氣設備。"
+    },
+    {
+      "id": "schedule",
+      "question": "雨水站、污水場與移動式抽水，值勤怎麼比？",
+      "answer": "雨水站要查汛前及汛期值勤；污水場要查值班與流量等紀錄；移動支援要查出勤、看管及歸還。雇主若稱多站輪班，問標明的管理區、跨站頻率及缺人時的替班。"
+    },
+    {
+      "id": "software",
+      "question": "2026 年自動化工具或 AI 可以協助讀什麼？",
+      "answer": "臺灣有抽水站採用機組監視、設備資訊介接或自動控制的例子。工具可整理時間戳或找遺漏欄，井場班報也能將已錄附件按井段檢索。儀表讀值與現地設備是否相符、井段是否有授權、是否能處置仍須由具權責的人確認。"
+    },
+    {
+      "id": "scholarship",
+      "question": "中油高中職鑽井培育就等於現在可報油氣鑽井職缺嗎？",
+      "answer": "兩種管道要看各自公告。中油 115 學年度獎學金甄選由符合條件的高中職學生經學校申請，學校受理期間為民國 115 年 11 月 30 日至 12 月 24 日。核地區、類科、學籍與戶籍等條件，錄取另有畢業後訓練與服務義務。一般僱用的 114 年甄試已截止，之後要查最新招聘。"
+    },
+    {
+      "id": "workday",
+      "question": "若不想遠地派駐，有哪些設備工作可比較？",
+      "answer": "可以看固定雨水站、污水場及廠內維運，確認是否真的固守一場，而非跨站支援。鑽井職缺則按指定區域與陸海派駐情況查，近地入職也不一定只在同個井站。用實際排班、培訓地點及移動頻率判斷。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "identity",
+      "title": "固定職業和臺灣就業情境",
+      "links": [
+        {
+          "label": "O*NET 非井口泵操作工種",
+          "href": "https://www.onetonline.org/link/details/53-7072.00",
+          "note": "核泵的監看、流體轉送與紀錄。"
+        },
+        {
+          "label": "O*NET 石油天然氣旋轉鑽機操作工種",
+          "href": "https://www.onetonline.org/link/summary/47-5012.00",
+          "note": "核固定工種的設備、井段資訊、工序和當班交接。"
+        },
+        {
+          "label": "台灣中油業務簡介",
+          "href": "https://ws.cpc.com.tw/cpcannual/2025/files/basic-html/page4.html",
+          "note": "探採鑽井與地熱案例並列，兩類職位條件另核。"
+        }
+      ]
+    },
+    {
+      "id": "pump-work",
+      "title": "抽水站、污水處理及移動支援",
+      "links": [
+        {
+          "label": "國土署都市抽水站維護及韌性提升指導原則",
+          "href": "https://www.nlma.gov.tw/ch/titlelist/areapi/17907",
+          "note": "核民國 115 年 11 月指導及都市計畫區適用範圍。"
+        },
+        {
+          "label": "國土署抽水站整備暨應變作業要點",
+          "href": "https://www.nlma.gov.tw/ch/titlelist/areapi/17853",
+          "note": "核雨水設施整備、即時通報及資料介接。"
+        },
+        {
+          "label": "國土署下水道設施操作維護管理指引上冊",
+          "href": "https://www.nlma.gov.tw/uploads/files/fa75da644619dcfe1a517e32feb9b10c.pdf#page=195",
+          "note": "供辨認監控盤、揚水量與觀察記錄欄位。"
+        },
+        {
+          "label": "彰化縣雨水下水道設施維護管理手冊",
+          "href": "https://water.chcg.gov.tw/files/%E9%9B%A8%E6%B0%B4%E4%B8%8B%E6%B0%B4%E9%81%93%E8%A8%AD%E6%96%BD%E7%B6%AD%E8%AD%B7%E7%AE%A1%E7%90%86%E6%89%8B%E5%86%8A_43_1090605.pdf#page=62",
+          "note": "公開抽水站設施檢查紀錄，可辨識機組、操作盤及回填欄位。"
+        },
+        {
+          "label": "臺中市移動式抽水機支援及管理作業要點",
+          "href": "https://law.taichung.gov.tw/LawContent.aspx?id=GL001112",
+          "note": "臺中支援、運轉紀錄、看管及歸還點交的適用例。"
+        },
+        {
+          "label": "環境部水污染防治措施及檢測申報管理辦法",
+          "href": "https://oaout.moenv.gov.tw/law/LawContent.aspx?id=FL040734&kw=12-1%E9%99%90%E9%A1%8D&media=print",
+          "note": "依設施及適用規定查水量量測或紀錄用途。"
+        },
+        {
+          "label": "臺中福田水資源回收中心基本需求書",
+          "href": "https://www.wrs.taichung.gov.tw/media/1428426/%E7%AC%AC%E4%B8%89%E5%86%8A-%E5%9F%BA%E6%9C%AC%E9%9C%80%E6%B1%82%E6%9B%B8.pdf#page=82",
+          "note": "只作污水處理場所的流量監測、資料和備援欄位參考。"
+        },
+        {
+          "label": "臺南市抽水站採用實例",
+          "href": "https://www.tainan.gov.tw/News_Content.aspx?n=13371&s=8776659",
+          "note": "只證明地方抽水站的設備與監看安排，未外推普及率或成效。"
+        }
+      ]
+    },
+    {
+      "id": "qualifications",
+      "title": "檢修職類、招募及現場權責",
+      "links": [
+        {
+          "label": "工程泵類檢修技術士職類規範",
+          "href": "https://ws.wda.gov.tw/Download.ashx?n=5oqA6KGT5aOr5oqA6IO95qqi5a6a5bel56iL5rO177yI5bmr5rWm77yJ6aGe5qqi5L%2Bu6IG36aGe6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTAyMzkvOTkwNzUvYzc4NTUxYWEtNTY1Mi00OTk1LWE5MjItMTUxMGI3ZWJhYjBkLnBkZg%3D%3D#page=1",
+          "note": "民國 114 年公布的檢修技能範圍。"
+        },
+        {
+          "label": "技能檢定中心報檢資訊",
+          "href": "https://www.wdasec.gov.tw/News_Content.aspx?n=F240F6BB01FE46BA&s=FFD91A24A8F0FE50&sms=DD855C7DF840A224",
+          "note": "查工程泵職類報檢資訊與適用日期。"
+        },
+        {
+          "label": "台灣中油 114 年歷史甄試類別及條件",
+          "href": "https://ws.cpc.com.tw/Download.ashx?n=MTE05bm05YOx55So5Lq65ZOh55SE6Kmm57Ch56ugLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzg5NjkvODI0LzE1YTYxMjcyLTRjNGUtNDg2Ny05Yzg0LTJhNGViNTdhZmQxNS5wZGY%3D#page=10",
+          "note": "該次探採鑽井類 2 認列的證書或鑿井工作經歷；已停止報名。"
+        },
+        {
+          "label": "台灣中油 114 年甄試時程",
+          "href": "https://ws.cpc.com.tw/Download.ashx?n=MTE05bm05YOx55So5Lq65ZOh55SE6Kmm57Ch56ugLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzg5NjkvODI0LzE1YTYxMjcyLTRjNGUtNDg2Ny05Yzg0LTJhNGViNTdhZmQxNS5wZGY%3D#page=3",
+          "note": "該梯報名於民國 114 年 10 月 27 日截止。"
+        },
+        {
+          "label": "台灣中油 114 年甄試待遇頁",
+          "href": "https://career.nptu.edu.tw/var/file/94/1094/attach/44/pta_173127_6625991_18399.pdf#page=42",
+          "note": "屏東大學轉載原簡章，核訓練、加晉條件與正式僱用分層。"
+        },
+        {
+          "label": "台灣中油鑽井人力培育公告",
+          "href": "https://www.cpc.com.tw/News_Content/29/54604",
+          "note": "民國 115 年 11 月 25 日刊登，指定高中職學生由學校推薦。"
+        },
+        {
+          "label": "台灣中油高中職獎學金甄選簡章",
+          "href": "https://ws.cpc.com.tw/Download.ashx?n=5o6i5o6h5LqL5qWt6YOo6ZG95LqV5Lq65Yqb6Kit572uMTE15a245bm05bqm6auY5Lit6IG3542O5a246YeR55SE6YG457Ch56ugX%2BaguOWumueJiC5wZGY%3D&u=LzAwMS9VcGxvYWQvMS9yZWxmaWxlLzg5NjkvMTEzMDIzLzA5MTYyOWE4LTVjNDYtNDE3ZC04ZDdmLTM3M2MzNGRlYjM3OS5wZGY%3D#page=2",
+          "note": "指定地區、類科和推薦，人員申請至民國 115 年 12 月 24 日。"
+        },
+        {
+          "label": "礦場安全法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0020008",
+          "note": "核設施、管理及通報責任。"
+        },
+        {
+          "label": "礦場安全法施行細則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0020018",
+          "note": "分清採油氣現場管理和一般抽水站。"
+        },
+        {
+          "label": "地下水鑿井業管理規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0110049",
+          "note": "依適用規則核業者許可和人員工作證。"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "臺灣職類別薪資原表",
+      "links": [
+        {
+          "label": "勞動部職類別薪資調查表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "工業與服務業全時受僱職類背景。"
+        },
+        {
+          "label": "勞動部礦業及土石採取業表 4",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435004.ods",
+          "note": "石油與天然氣礦業分項含鑽探等技術寬群。"
+        },
+        {
+          "label": "勞動部用水供應及污染整治業表 7",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435007.ods",
+          "note": "用水供應、廢水及污水處理的相關寬職群。"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "四週紙面作品",
+    "title": "從一份公開欄位做到能跨班交接",
+    "summary": "用公開原證和自製資料，只做紙上識別、日期、狀態及權責。連結失效可用各週列出的欄位備援；不使用在役儀表、井場參數、控制介面或修理設備。",
+    "tracks": [
+      {
+        "id": "pump-doc",
+        "title": "抽水設備資訊與交班",
+        "badge": "泵站軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "仿地方抽水站檢查紀錄自訂三個機組編號，對位監控盤及觀察欄。驗收為一張索引上可逐台追回日期、設備和來源。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用國土署指引所列的水位、流量欄設紙面班表，以自訂標記保留缺測與不同單位。驗收時由同學逐欄確認哪些可核、哪些要查，不訂現場警報值。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "依移動抽水支援要點建立紙面借用、到場、看管和返還的時間線。驗收是每次換手可對回機組帳、聯絡人和待交事項。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "畫一頁汛期回報圖，自訂三次異常，需要誰收、誰審以及哪份原始紀錄。驗收為不同站的異常可分流，已回報不混成已結案。"
+          }
+        ]
+      },
+      {
+        "id": "drill-doc",
+        "title": "鑽井班報與資料追溯",
+        "badge": "井場軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "參照公開工種的班別任務，自訂兩井四段代碼，做一張井段與工作紀錄索引。驗收可獨立回查同一井段的班次及報告編號。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "編一頁班報版本追蹤，只有段碼、時間、已收、待補與記錄員。拿掉一份附件後仍可找出受影響的井段，不補任何作業參數。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "按公開礦場職責畫一張文書分工圖，區分工程紀錄、現場指派、主管核可與下一班接收。驗收各有文書，不以交班代替主管同意。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "用一筆模擬場地停辦紀錄寫交班備忘，列事件、原件日期、待查、負責者和下次更新。讓另一人只靠備忘指出尚不能關閉的資料。"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,616 @@
+{
+  "pairId": "first-line-supervisors-of-construction-trades-and-extraction-workers-vs-terrazzo-workers-and-finishers",
+  "locale": "en",
+  "title": "First-Line Supervisors of Construction Trades and Extraction Workers vs. Terrazzo Workers and Finishers: Coordinate the Lobby or Own the Finish",
+  "shortTitle": "First-Line Supervisors of Construction Trades and Extraction Workers vs. Terrazzo Workers and Finishers",
+  "description": "Compare what construction crew supervisors and terrazzo workers hand off, how U.S. pay overlaps, and how to try each role with a five-minute paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "The electricians need the lobby at the same time as the flooring crew. One person has to tell both teams when they can count on access, while another has to explain why the floor in one bay looks different from the finish the client selected. The construction foreman owns the crew plan and follow-up. The terrazzo worker or finisher owns the craft work on that surface and can give the team a precise account of what looks different.\n\nChoose supervision if you want to coordinate several people and decisions at once. Choose terrazzo if you want to make and finish a decorative surface and see the result of your work in the building. The federal supervisor category includes extraction work. The examples here concern construction.",
+    "roleA": {
+      "badgeTitle": "Crew assignments and trade handoffs",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Construction foreman, construction supervisor, field supervisor",
+      "keywords": "Lookahead schedule, crew assignments, daily report, work package"
+    },
+    "roleB": {
+      "badgeTitle": "Decorative flooring and appearance",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Terrazzo mason, terrazzo worker, terrazzo finisher",
+      "keywords": "Color sample, mockup, divider strip, finish condition"
+    },
+    "interviewBoundaryTitle": "Ask what will carry your name",
+    "interviewBoundaryQuestions": [
+      "Which work packages would I assign, and which decisions would I have to take to a superintendent?",
+      "Which part of a terrazzo floor would I help deliver in my first season, and who would review that work with me?"
+    ],
+    "riasecBoundaryNote": "Holland ECR and RCA describe patterns of occupational interests. Use them to identify activities you want to try. Hiring, competence and approval authority are established separately."
+  },
+  "topology": {
+    "title": "One lobby, two kinds of progress",
+    "summary": "The foreman can confirm the next trade handoff only when the schedule has usable inputs. The terrazzo crew can describe the progress of its own work while a separate design decision is pending.",
+    "ariaLabel": "Crew coordination and terrazzo finishing linked by records, review, and a dated handoff.",
+    "leftZoneTitle": "Construction foreman",
+    "centerZoneTitle": "The lobby work package",
+    "rightZoneTitle": "Terrazzo worker or finisher",
+    "leftSteps": [
+      {
+        "title": "Plan the handoff",
+        "detail": "Link the lookahead schedule to named crews and the latest confirmed project milestone."
+      },
+      {
+        "title": "Keep the shift record",
+        "detail": "Describe what happened in the daily report and mark disruptions that still affect the next trade."
+      },
+      {
+        "title": "Tell the next crew what changed",
+        "detail": "Communicate a revised commitment when the responsible person has made the decision."
+      }
+    ],
+    "upperBridge": {
+      "title": "A craft observation reaches the schedule",
+      "line1": "The finisher locates the observed condition by bay and drawing reference.",
+      "line2": "The foreman records who needs to respond and which commitment depends on the answer."
+    },
+    "lowerBridge": {
+      "title": "Review changes the record",
+      "line1": "A written disposition identifies the finish reference it covers.",
+      "line2": "Document control files that decision and the crew receives the updated schedule status."
+    },
+    "rightSteps": [
+      {
+        "title": "Recognize the intended finish",
+        "detail": "Connect the color sample and mockup to the room and pattern shown on the shop drawing."
+      },
+      {
+        "title": "Deliver the defined craft work",
+        "detail": "Carry out the assigned flooring work and tell the lead where the physical result needs review."
+      },
+      {
+        "title": "Leave a traceable observation",
+        "detail": "Give the specialty lead a location and the evidence needed for the submittal log or punch list."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Work, working conditions and entry routes",
+    "summary": "The first four rows cover the day, the finished output, working materials and deal-breakers. Open three more for authority, entry routes and employers and project demand.",
+    "roleAColumn": "Construction foreman",
+    "roleBColumn": "Terrazzo worker or finisher",
+    "expandButtonLabel": "Show 3 rows on authority, entry routes, and employers and demand",
+    "collapseButtonLabel": "Hide 3 rows on authority, entry routes, and employers and demand",
+    "hybridRoleNote": "Philadelphia’s Masonry Group Leader class is a real example of a municipal role drawing on masonry experience to direct work across trades. A specialty contractor’s lead title can also leave the worker on the tools for part of the day. Ask whether you will personally deliver a surface, assign a crew, or split your time.",
+    "rows": [
+      {
+        "id": "daily",
+        "dimension": "The workday",
+        "roleA": "The foreman assigns people to work, checks progress and coordinates other crews around shared spaces. On a public building job, that might mean reconciling what the flooring team reports with a move the facilities team expects and an access commitment made to another trade.",
+        "roleB": "The worker or finisher creates decorative terrazzo floors, walks, stair surfaces or panels. A specialty project can involve a patterned lobby and distinct stair finishes. The individual assignment may center on a particular floor section, the appearance of a defined surface, or work supervised as part of a crew.",
+        "defaultVisible": true
+      },
+      {
+        "id": "deliverables",
+        "dimension": "What you hand over",
+        "roleA": "A workable crew plan states who owns the next assignment and where dependencies remain open. A useful daily report tells a later reader what progress was observed, which area was affected and what decision is still needed.",
+        "roleB": "The trade’s central output is the physical finish. A related record identifies the area the crew worked on, the finish reference it used and any observed discrepancy still on the punch list. The specialty contractor may submit formal evidence through its designated lead.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "The lookahead schedule, drawings, time records and daily report make a shifting crew plan legible. A submittal log can help the foreman find the current review status and attachments before reporting progress or promising the affected window to someone else.",
+        "roleB": "Terrazzo may use decorative aggregates and a cement or resin binder. The shop drawing identifies pattern and divider strip locations, the color sample establishes the selected appearance, and a mockup can demonstrate the expected finish where specified. A grinder or polisher belongs to the trained craft worker’s actual job.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Physical demands and pressure",
+        "roleA": "Plan for walking a jobsite, checking work areas and fielding questions from groups with competing commitments. Ask how early a field lead starts and who takes calls when the location changes.",
+        "roleB": "The craft can involve prolonged standing, repeated bending or kneeling, noise and dust exposure. Ask which work is assigned for a full shift, whether the contractor serves distant sites and what the travel pattern does to your time at home.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "What you can approve",
+        "roleA": "A foreman can use the crew authority the employer has assigned, document a conflict and communicate a confirmed change. Design acceptance and the owner’s decision to reopen a building area have their own approval chain. Check the written delegation on the project.",
+        "roleB": "The worker can identify a discrepancy and describe what was seen. The specialty contractor may submit the observation, while the designated reviewer issues the decision about the sample, appearance or other accepted conditions. The person entering the decision needs the approved version and location.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and entry routes",
+        "roleA": "O*NET lists supervision in a preparation range that combines vocational preparation with job experience. Construction trade experience and proof of coordinating other workers can matter as much as a course title. Philadelphia’s masonry lead example calls for twelfth-grade equivalent education plus defined full-performance experience.",
+        "roleB": "Masonry work can be learned through apprenticeship or on the job. A 2026 New York sponsor required a diploma or equivalency, while a listed California program shows no education prerequisite. Compare whether the opening leads to terrazzo-specific supervised work or to a broader flooring assignment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and project demand",
+        "roleA": "General contractors, specialty contractors and public-works organizations can employ first-line leads. The size of the crew, mix of trades and continuity between projects vary by assignment. A city masonry class shows one public-side route, while commercial crews may follow individual project schedules.",
+        "roleB": "Specialty terrazzo contractors are a concrete place to look. A Newark airport project identifies a named terrazzo contractor and a separate general contractor. BLS projects national employment in the occupation to decline over 2025–35 as polished concrete substitutes for some work. That is a U.S. forecast, with openings and seasonality still worth checking locally.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When the lobby is on the calendar and the finish is still under review",
+    "summary": "In this simulated building-renovation example, the lobby appears in an internal handoff schedule. A finisher notices that the photographed surface and the selected color reference may belong to different bays.",
+    "triggerLabel": "What starts the review: ",
+    "triggerBody": "The punch list cites the east entry, but one attached photo is labeled for the north passage. The daily report records attendance and craft progress. It carries no approved appearance decision for either area.",
+    "triggerCaveat": "The people and approval sequence in this example are simulated. It is a paper comparison of responsibilities, with the material, site safety and public access decisions left to the assigned project authorities.",
+    "rows": [
+      {
+        "stage": "Identify the finish evidence",
+        "roleLabel": "Terrazzo finisher",
+        "tone": "roleB",
+        "verifiedFacts": "The visible concern can be tied to a bay reference and a dated photo. The worker identifies the color sample and shop drawing reference the crew used.",
+        "openGaps": "The existing attachment does not show that it belongs to the east entry or that the reviewer accepted the appearance.",
+        "actionAndApproval": "The finisher passes source references to the specialty lead, who submits the corrected evidence to the designated finish reviewer. The lead asks which bay the written disposition will cover."
+      },
+      {
+        "stage": "Keep other crews informed",
+        "roleLabel": "Construction foreman",
+        "tone": "roleA",
+        "verifiedFacts": "The daily report confirms the crew’s visit and the date the next trade expected to enter. It also identifies the schedule contact.",
+        "openGaps": "Whether the finish is acceptable and whether the area will be released for access are still separate questions.",
+        "actionAndApproval": "The foreman briefs the next trade on the outstanding dependency and updates the lookahead schedule after the superintendent confirms the schedule decision. The field coordinator records the approved update."
+      },
+      {
+        "stage": "Close the paperwork",
+        "roleLabel": "Review and records",
+        "tone": "roleB",
+        "verifiedFacts": "A disposition can be traced by area, drawing and version. Any access change needs the facility’s separately recorded decision.",
+        "openGaps": "A finish reviewer’s approval does not establish that public access was authorized.",
+        "actionAndApproval": "The finish reviewer approves or returns the appearance submission. The document controller records that status and links it to the current record. The facilities manager decides public access and authorizes the facility coordinator to communicate it."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What the next reader needs",
+    "recoveryAcceptanceCriteria": "The punch list and photo must reference the same area. The finish disposition has to name the version it covers and appear in the submittal log. An access commitment can follow once the authorized schedule or facility decision, as appropriate, is separately recorded.",
+    "defenseLayerNote": "A dated work entry supports reported progress. Appearance acceptance and an access decision each need their own evidence."
+  },
+  "payAndCerts": {
+    "title": "Compare U.S. wage distributions and training entry",
+    "summary": "The terrazzo wage distribution crosses the supervisor distribution, even though the national supervisor median is higher. Entry rates, paid hours and the scope of a crew job matter more to a candidate than the difference between two national midpoints.",
+    "salaryHeading": "May 2025 U.S. national wage percentiles",
+    "salaryBody": "The terrazzo 75th percentile is $55.18 an hour, above the $48.78 supervisor 75th percentile. The terrazzo median of $36.62 also exceeds the $30.48 supervisor 25th percentile. May 2025 U.S. OEWS, 10th/25th/50th/75th/90th percentiles: first-line construction and extraction supervisors (47-1011) $25.62/$30.48/$38.42/$48.78/$61.66 per hour and $53,280/$63,400/$79,920/$101,460/$128,260 per year. Terrazzo workers and finishers (47-2053) $22.16/$26.36/$36.62/$55.18/$60.64 per hour and $46,090/$54,830/$76,170/$114,780/$126,130 per year. These are two detailed national occupation series from the same survey period. OEWS measures straight-time gross wages for covered employees, and excludes self-employed workers, overtime, shift differentials and employer benefit costs. The two hourly medians differ by $1.80, a descriptive comparison rather than a promotion quote.\n\nA contractor can quote an hourly foreman rate or a salary with expectations about hours and availability. The pay sheet may price the assignment as a working lead or as a role that coordinates several crews. A terrazzo offer may use an apprentice step or a journey-worker rate, with different written terms for training hours, travel time, premiums and benefits. A published journey rate can differ from the first paid step. Compare the starting rate and expected hours. Separate an owner-operator’s project revenue and business expenses from employee wages.\n\nFor two offers in the same market, a simulated craft offer of $31 an hour for 1,850 paid hours yields $57,350 before premiums. A $64,000 salaried lead offer with 2,100 expected hours yields about $30.48 per hour before additional compensation. Put overtime eligibility, employer benefit contributions and travel costs in separate columns. For a five-year switch, use one annual cash row per pathway, write down when paid training begins and when any documented increases take effect, and subtract direct training and travel costs plus cash lost during documented unpaid periods. Compare the totals before treating the eventual journey rate or annual salary as a better deal.",
+    "certs": [
+      {
+        "name": "Registered terrazzo apprenticeship",
+        "officialScope": "In U.S. Registered Apprenticeship, the sponsor provides paid work and related instruction under a registered program. The California DAS directory lists a 36-month Terrazzo Worker program with the Tile & Terrazzo Industry joint committee, minimum age 16 and no educational prerequisite. The New York State DOL announcement for BAC Local 7’s closed 2026 intake required age 18, a diploma or equivalency, transportation and a Basic Assessment Skills Exam score of at least 23 out of 31.",
+        "workplaceBoundary": "These are routes into sponsor-specific training. The New York intake also specified post-offer drug testing and a signed physical-capability affidavit. Neither example sets qualification rules for every U.S. employer or decides approval authority on a project.",
+        "verificationTips": "Check the state sponsor listing and request the current intake rules, paid progression steps, classroom schedule and signature on the training agreement. An old recruitment notice does not establish current openings.",
+        "officialLinks": [
+          {
+            "label": "California DAS program directory",
+            "href": "https://www.dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=114"
+          },
+          {
+            "label": "New York State DOL sponsor recruitment",
+            "href": "https://dol.ny.gov/node/64581"
+          },
+          {
+            "label": "New York State DOL Registered Apprenticeship",
+            "href": "https://dol.ny.gov/apprenticeship/become-apprentice"
+          }
+        ]
+      },
+      {
+        "name": "An employer’s crew-lead qualifications",
+        "officialScope": "Philadelphia’s Office of Human Resources Masonry Group Leader class specifies education equivalent to twelfth grade, three years in masonry trades and two years of full-performance work in a recognized masonry trade. Its equivalency route must still include the specified experience.",
+        "workplaceBoundary": "This directly read municipal class is evidence of one employer appointment standard. It describes assigned supervision and has a Pennsylvania driver’s license requirement tied to duties. Project design, acceptance and access authority follow the written delegation.",
+        "verificationTips": "Use the class specification and the target vacancy together. Seek an example of the role assigning several trades and an example of a decision the person must send up for approval.",
+        "officialLinks": [
+          {
+            "label": "Philadelphia Masonry Group Leader class",
+            "href": "https://www.phila.gov/departments/office-of-human-resources/job-specs/7H39.htm"
+          }
+        ]
+      },
+      {
+        "name": "OSHA Outreach course completion card",
+        "officialScope": "Under OSHA’s Outreach program, authorized trainers deliver 10- and 30-hour construction courses. OSHA describes the shorter course as worker awareness and the longer course as more appropriate for supervisors or workers with some safety responsibility.",
+        "workplaceBoundary": "A student card documents course completion. It gives no personal trade license, employer appointment or approval authority. Some employers or local authorities require Outreach training, and the course does not fulfill separate training requirements in OSHA standards.",
+        "verificationTips": "Check the employer’s written job or project entry conditions and ask which training it provides. Verify any local requirement with the issuing authority.",
+        "officialLinks": [
+          {
+            "label": "OSHA Outreach program and course boundaries",
+            "href": "https://www.osha.gov/training/outreach/overview"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "What to verify before accepting a role",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Hours and travel",
+        "question": "Which schedule assumptions are in writing, and which travel time counts as paid work?"
+      },
+      {
+        "label": "Pay progression",
+        "question": "What happens to base pay when I complete the next documented training or lead-responsibility step?"
+      },
+      {
+        "label": "Decision scope",
+        "question": "Who issues a finish disposition, and who can update the schedule another trade relies on?"
+      },
+      {
+        "label": "Training access",
+        "question": "Which assigned jobs put me on terrazzo and who gives feedback on finish work?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate what you want to learn from what you can sustain",
+    "summary": "Use an assignment from work or school. Recall a time when another person needed an answer or when a visible detail needed a second review.",
+    "skillsHeading": "Skills I want to develop",
+    "skillsOptions": [
+      {
+        "id": "queue",
+        "label": "Decide which commitment needs attention",
+        "summary": "You can sort a set of competing requests and explain where a missing decision affects someone else.",
+        "interviewQuestions": [
+          "Which output would show that a new foreman is coordinating the work well?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "surface",
+        "label": "Evaluate the look of a defined surface",
+        "summary": "You enjoy connecting a visible variation to the correct area and describing what you see without assuming why it happened.",
+        "interviewQuestions": [
+          "How does a lead help an apprentice develop a judgment about appearance?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "source",
+        "label": "Leave a record someone can check",
+        "summary": "You can find the version you used and distinguish what you observed from what another person told you.",
+        "interviewQuestions": [
+          "Which record accompanies a work handoff when the next trade is off shift?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions I can sustain",
+    "conditionsOptions": [
+      {
+        "id": "interruptions",
+        "label": "Conflicting demands throughout a shift",
+        "summary": "You can issue a clear update while several crews are waiting and some of the answers still depend on other people.",
+        "interviewQuestions": [
+          "Who handles conflicts between my crew and other trades when a date slips?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "physical",
+        "label": "Floor-level work over consecutive shifts",
+        "summary": "You can weigh the value of making a physical object against repetitive postures, noise, dust and travel between assignments.",
+        "interviewQuestions": [
+          "What is the mix of floor-level work, standing and assignments away from home?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "pipeline",
+        "label": "Changing project locations and hours",
+        "summary": "You know how far you can travel and what minimum paid hours your family budget needs when sites change.",
+        "interviewQuestions": [
+          "When will I know the reporting location and the expected paid hours for next week?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What useful work would I deliver in my first full month?",
+      "Who reviews that work and what does an acceptable handoff include?"
+    ],
+    "crossTrackNote": "Assess one work condition alongside one skill.",
+    "offlinePrintHint": "Make two lists on paper. Mark one question about learning the job and one different question about living with the job."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper test: what can you report about the lobby?",
+    "summary": "Choose one track and spend five minutes on a short status note. The simulated facts below are sufficient. The public references illustrate documents and can be skipped.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public documentation references: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "FHWA project diary and inspection reports",
+        "href": "https://www.fhwa.dot.gov/construction/cpmi04d1.cfm",
+        "note": "See the daily record subsection for dated entries and separate review."
+      },
+      {
+        "label": "NTMA terrazzo sample documentation",
+        "href": "https://ntma.com/wp-content/uploads/2025/02/Epoxy-Terrazzo-with-LEED-New.pdf#page=4",
+        "note": "Page 4 shows different sample submission purposes."
+      }
+    ],
+    "factSummaryHeading": "Simulated Tuesday snapshot, 10:20: ",
+    "factSummary": "Crew board L8 rev 6 lists three lobby handoffs. P17 and P19 have dated receiving-crew confirmations against rev 6. P18 has a dated confirmation against rev 5 only. A handoff counts as confirmed only with a dated receiving-crew confirmation against rev 6. The superintendent approves the board update and the field coordinator is assigned to record it. Access authorization is not supplied.\n\nFinish index F3 rev 4 lists four image records for bay R. K17 and K20 are dated and match bay R and color sample SM-4. K18 matches both but is undated. K19 is dated and names bay R and SM-3. A record qualifies only if dated and matching both bay R and SM-4. The finish reviewer approves index status and the document controller is assigned to record it. Appearance acceptance is unknown.",
+    "taskA": {
+      "title": "Track A · Give the crew board update",
+      "instruction": "Count confirmed handoffs out of all listed handoffs. Identify the unresolved row, write the approval and recording assignments, and state what the board cannot establish about access."
+    },
+    "taskB": {
+      "title": "Track B · Hand over the finish evidence",
+      "instruction": "Count qualifying records out of all listed images. Explain both exclusions, state who approves and records index status, and keep that status separate from appearance acceptance."
+    },
+    "rubricTitle": "Check the handoff",
+    "rubricHeading": "Two shared checks plus two checks for your track",
+    "rubricPassRule": "Pass both shared checks and both checks for the track you chose.",
+    "rubricItems": [
+      "Both: State the snapshot time and the document version.",
+      "Both: Name the approver and the authorized recorder.",
+      "Track A: Give the confirmed count and denominator and explain the unresolved handoff.",
+      "Track A: Keep access authorization unresolved.",
+      "Track B: Give the qualifying count and denominator and explain both exclusions.",
+      "Track B: Keep appearance acceptance unresolved."
+    ],
+    "sampleAnswerALabel": "Sample crew update: ",
+    "sampleAnswerA": "Tuesday at 10:20, board L8 rev 6 shows two of three handoffs confirmed. P17 and P19 each have dated receiving-crew confirmations for the current revision. P18 has only a rev 5 confirmation, so keep it open pending dated confirmation for rev 6. I would send the board status to the superintendent to approve. The assigned field coordinator records the approved update. This board does not establish whether access is authorized, so I would leave that decision pending.",
+    "sampleAnswerBLabel": "Sample finish handoff: ",
+    "sampleAnswerB": "Tuesday at 10:20, finish index F3 rev 4 contains two of four qualifying records. K17 and K20 are dated and match bay R and SM-4. K18 lacks a date, and K19 uses SM-3, so leave both outside the qualifying set. I would ask the finish reviewer to approve the index status, then leave the entry to the assigned document controller. The count explains what is in the file. It supplies no appearance acceptance, which remains unknown."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks on paper",
+    "title": "Build a crew-coordination or finish-documentation portfolio",
+    "summary": "Use simulated project data. The named public sources explain why the records exist, and each task has enough information to complete it offline. Keep it to paper and do not contact a jobsite or use someone’s project records.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "tone": "roleA",
+        "title": "Crew coordination",
+        "badge": "Supervisor track",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the O*NET supervisor task list as a role map. Build a one-page assignment sheet for a simulated renovation team. Include four distinct assignments and one person who confirms each. Circle the two decisions that belong to a role outside the foreman’s scope."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the FHWA diary subsection. Prepare three sample daily entries with a date, location, source and next reader, distinguishing an observed visit from a reported change and an unconfirmed commitment. If the link is unavailable, use those three entries and their named fields as your offline brief."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the NTMA general contractor discussion as context for a schedule conversation. On paper create a two-week room-use calendar for flooring, electrical and facilities teams. Record two conflicting requests, show where each unresolved owner decision affects the calendar and label the date of your last confirmed update."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Draft two dated, simulated shift handoffs with one changed assignment. Submit the later one-page handoff and a change log showing the old value, new value, reason and approval owner."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "tone": "roleB",
+        "title": "Terrazzo finish documentation",
+        "badge": "Craft track",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use Newark’s project credits as context. Sketch a glossary of a lobby surface, stair surface and divider strip. Name a trade record for each and a fact the sketch cannot prove."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the NTMA guide’s distinction between material submitted for selection and material submitted for verification. Prepare a two-column catalog of simulated sample submissions. Include one desired choice and one check against an agreed reference, each with a room, version and designated reviewer."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Sketch two differently labeled lobby areas. Create five simulated cards with an ID, area and pattern label, including one conflict. Map consistent cards to an area and set the conflict aside with one question for the finish reviewer."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write an appearance-evidence cover sheet for a simulated turnover packet. Attach a color comparison note and a dated punch-list extract. Build a traceability index so a reviewer can find the same area, date and version in all three documents. Leave any decision requiring review visibly open."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Choose the next thing to check",
+    "summary": "Choose one tool that fits the decision you are making today.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 items",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore whether coordinating activity or making durable objects attracts your attention.",
+        "purposeHint": "Assess one work condition alongside one skill.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Working conditions",
+        "meta": "94 items",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Review how you like to work and what kinds of workplace demands you can live with.",
+        "purposeHint": "Choose this if you know what work interests you but need to think through how it is organized.",
+        "ctaLabel": "Review work preferences",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare two",
+        "meta": "Open comparison",
+        "tone": "roleA",
+        "title": "Career comparison tool",
+        "description": "Place another craft or management role next to one of these and compare its deliverables.",
+        "purposeHint": "Choose this when another occupation could satisfy the same goal.",
+        "ctaLabel": "Compare occupations",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview preparation",
+        "meta": "Printable notes",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Record the handoff you want to see and the pay, training or travel question that matters most.",
+        "purposeHint": "Choose this when you are preparing to contact an employer or program.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual U.S. occupational profiles",
+    "profileLinks": [
+      {
+        "label": "First-Line Supervisors of Construction Trades and Extraction Workers",
+        "href": "/en/career/jobs/first-line-supervisors-of-construction-trades-and-extraction-workers"
+      },
+      {
+        "label": "Terrazzo Workers and Finishers",
+        "href": "/en/career/jobs/terrazzo-workers-and-finishers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "first-job",
+      "question": "Can a beginner start as a construction foreman or a terrazzo worker?",
+      "answer": "Start with a craft training opening if you want paid exposure to terrazzo work and have limited construction experience. A foreman vacancy that assigns several trades calls for evidence that you can plan work and coordinate the people doing it. Compare the first assignment and the person who reviews it, then distinguish advertised training from an actual intake you can join."
+    },
+    {
+      "id": "pay",
+      "question": "What raises the rate in a terrazzo or foreman offer?",
+      "answer": "For a craft offer, look for the paid apprentice step, the journey base and any separate premium or benefit contribution. For a foreman offer, check whether the company puts single-crew leads and multi-crew supervisors in different grades and what evidence triggers an increase. A craft role that never moves beyond general site support may provide little finish experience. A lead role that only relays messages may provide little crew ownership. For a same-market comparison, a $2.50 hourly raise at 1,600 paid hours adds $4,000 in annual base cash. An extra $1,200 in travel and parking reduces that gain to $2,800, before any premium, benefit or tax difference. Confirm the pay step and hours in the actual offer."
+    },
+    {
+      "id": "mockup",
+      "question": "Who approves how a terrazzo floor should look?",
+      "answer": "Look for the reviewer named on the project and the written disposition tied to the finish reference. The specialty crew can document the observed appearance, and the contractor can submit the sample or mockup evidence specified by the project. A foreman can keep downstream teams informed about the review. In a particular job, confirm who signs the design disposition and who enters it in the log before treating an updated schedule or a new attachment as acceptance."
+    },
+    {
+      "id": "demand",
+      "question": "Where should I look for terrazzo work in my area?",
+      "answer": "Start with specialty terrazzo contractors and publicly documented projects whose project teams include that trade. The NTMA contractor map and public project credits can help identify employer names and areas served. Ask a prospective employer about the next project and whether assignments involve repeated travel or work in an occupied building."
+    },
+    {
+      "id": "safety-training",
+      "question": "Does an OSHA Outreach card qualify me to supervise a crew?",
+      "answer": "Use the Outreach course card as evidence of completed awareness training. An employer may use it when checking entry requirements, and an employer’s project can call for additional training. Crew assignment and project approvals still come from the employer or designated project authority."
+    },
+    {
+      "id": "automation-2026",
+      "question": "What can construction submittal tools automate in 2026?",
+      "answer": "Use the tool to track a submission, show who has the next action and store the review response and version history. Current Autodesk documentation distinguishes the workflow table, closing and distributing a response, and creating a new revision. Design acceptance still depends on the reviewer’s decision, and the appearance or condition of the actual floor needs appropriate human verification."
+    },
+    {
+      "id": "physical",
+      "question": "Which work is harder on a long project?",
+      "answer": "Choose by the constraint you experience repeatedly. A finisher may face demanding floor-level work and travel as jobs change. A foreman may spend the day moving between crews and dealing with changes for which no one person has all the answers."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "U.S. occupation tasks and work conditions",
+      "links": [
+        {
+          "label": "O*NET construction and extraction supervisors",
+          "href": "https://www.onetonline.org/link/summary/47-1011.00"
+        },
+        {
+          "label": "O*NET terrazzo workers and finishers",
+          "href": "https://www.onetonline.org/link/details/47-2053.00"
+        },
+        {
+          "label": "BLS Masonry Workers: training, environment and outlook",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/brickmasons-blockmasons-and-stonemasons.htm"
+        },
+        {
+          "label": "NTMA contractor map",
+          "href": "https://ntma.com/contractor-suppliers/ntma-contractor-map/"
+        },
+        {
+          "label": "NTMA Newark airport project credits",
+          "href": "https://ntma.com/awards/newark-liberty-international-airport-terminal-one/"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 U.S. national employee wages",
+      "links": [
+        {
+          "label": "O*NET 47-1011 national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-1011.00"
+        },
+        {
+          "label": "O*NET 47-2053 national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2053.00"
+        },
+        {
+          "label": "BLS OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "entry",
+      "title": "U.S. training and employer qualification examples",
+      "links": [
+        {
+          "label": "California DAS terrazzo apprenticeship directory",
+          "href": "https://www.dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=114"
+        },
+        {
+          "label": "California DAS terrazzo training criteria",
+          "href": "https://www.dir.ca.gov/das/MITC/MITC/Masonry/TerrazzoWorker.pdf#page=2"
+        },
+        {
+          "label": "New York 2026 sponsor notice",
+          "href": "https://dol.ny.gov/node/64581"
+        },
+        {
+          "label": "New York current sponsor listing",
+          "href": "https://dol.ny.gov/list-active-sponsors"
+        },
+        {
+          "label": "New York Registered Apprenticeship",
+          "href": "https://dol.ny.gov/apprenticeship/become-apprentice"
+        },
+        {
+          "label": "Philadelphia Masonry Group Leader",
+          "href": "https://www.phila.gov/departments/office-of-human-resources/job-specs/7H39.htm"
+        },
+        {
+          "label": "OSHA Outreach program overview",
+          "href": "https://www.osha.gov/training/outreach/overview"
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Public references for crew and finish records",
+      "links": [
+        {
+          "label": "FHWA diary and daily reports",
+          "href": "https://www.fhwa.dot.gov/construction/cpmi04d1.cfm"
+        },
+        {
+          "label": "NTMA epoxy terrazzo guide, sample submittals",
+          "href": "https://ntma.com/wp-content/uploads/2025/02/Epoxy-Terrazzo-with-LEED-New.pdf#page=4"
+        },
+        {
+          "label": "NTMA general contractor discussion",
+          "href": "https://ntma.com/stories-in-stone/the-general-contractor-terrazzo/"
+        },
+        {
+          "label": "Autodesk submittal workflow",
+          "href": "https://help.autodesk.com/cloudhelp/ENG/Build-Submittals/files/work-submittals/Process_Submittal.html"
+        }
+      ]
+    }
+  ]
+}
