@@ -1,19 +1,20 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
+import { canonicalUrl } from "@/lib/site";
+import { Career94SyntheticReport } from "@/components/tests/Career94SyntheticReport";
 import { Career94FreeReport } from "../Career94FreeReport";
-import styles from "../CareerAssessmentResult.module.css";
 
 const robots = { index: false, follow: true };
-const zhTitle = "免费职业测试（94题）公开报告样例｜费马测试";
-const zhDescription = "查看费马职业兴趣与工作偏好测评（94题）的公开合成报告样例，了解免费基础结果里的六维兴趣、三字代码和职业候选。";
-const zhTake = "/zh/career/assessment/take";
+const samplePath = "/zh/reports/samples/career94";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  return locale === "zh"
-    ? { title: { absolute: zhTitle }, description: zhDescription, robots }
-    : { title: "Career interest report sample | FermatMind", robots };
+  return locale === "zh" ? {
+    title: { absolute: "职业兴趣与工作方式报告样张｜费马测试" },
+    description: "查看 Career94 的虚构 IRA 案例、六维兴趣分和并列、免费完整兴趣报告及可选深度报告示例。",
+    alternates: { canonical: canonicalUrl(samplePath) },
+    robots,
+  } : { title: "Career interest report sample | FermatMind", robots };
 }
 
 export default async function Career94SamplePage({ params }: { params: Promise<{ locale: string }> }) {
@@ -21,17 +22,5 @@ export default async function Career94SamplePage({ params }: { params: Promise<{
   if (locale !== "zh" && locale !== "en") notFound();
   if (locale === "en") return <main><Career94FreeReport locale={locale} sample /></main>;
 
-  return (
-    <main data-career94-public-sample>
-      <header className={styles.publicSampleIntro}>
-        <p><strong>费马职业兴趣与工作偏好测评（94题）</strong> · 公开合成示例</p>
-        <p>以下使用虚构作答展示免费基础报告里的六维兴趣、三字代码和初步职业候选。</p>
-        <Link className={styles.readingCta} href={zhTake} prefetch={false}>免费开始 94 题测试 →</Link>
-      </header>
-      <Career94FreeReport locale="zh" sample framedSample />
-      <div className={styles.publicSampleFooter}>
-        <Link className={styles.readingCta} href={zhTake} prefetch={false}>开始我的免费职业测试 →</Link>
-      </div>
-    </main>
-  );
+  return Career94SyntheticReport();
 }

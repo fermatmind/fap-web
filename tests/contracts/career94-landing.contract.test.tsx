@@ -6,110 +6,108 @@ import type { Entry } from "@/components/tests/trio/TrioLandingInteractions";
 import { trackEvent } from "@/lib/analytics";
 
 vi.mock("@/lib/analytics", () => ({ trackEvent: vi.fn() }));
+vi.mock("next/navigation", () => ({ useRouter: () => ({ push: vi.fn() }) }));
 
 describe("Career94 landing page", () => {
-  it("keeps the mainland entry routes, click attribution and visible FAQ consistent with structured data", () => {
-    const locale = "zh";
-    const { container } = render(<FreeAssessmentLanding assessment="career" locale={locale} />);
-    const takeLocale = locale;
-    expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
+  it("carries a Taiwan first answer across the document boundary without creating a draft", async () => {
+    sessionStorage.clear();
+    const before = await import("@/lib/career/career94Draft");
+    before.handoffCareer94FirstAnswer("career_v1_001", 4, true);
+    expect(before.hasCareer94Draft()).toBe(false);
+    vi.resetModules();
+    const after = await import("@/lib/career/career94Draft");
+    expect(after.consumeCareer94FirstAnswer()).toEqual({ id: "career_v1_001", answer: 4 });
+    expect(after.consumeCareer94FirstAnswer()).toBeUndefined();
+    expect(after.hasCareer94Draft()).toBe(false);
+  });
+
+  it("keeps the mainland CTA, chapter order, clean links, first item and FAQ in the public HTML", () => {
+    const { container } = render(<FreeAssessmentLanding assessment="career" locale="zh" />);
+    const main = container.querySelector("main")!;
+    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("免费职业测试：测职业兴趣、工作方式和现实条件");
     const start = screen.getByTestId("free-assessment-start");
-    const closing = screen.getByTestId("free-assessment-start-closing");
-    const mid = screen.getByTestId("free-assessment-start-mid");
-    expect(mid).toHaveTextContent("免费开始 94 题测试");
-    for (const entry of [start, mid, closing]) {
-      expect(entry).toHaveAttribute("href", `/${takeLocale}/career/assessment/take`);
-      entry.addEventListener("click", event => event.preventDefault());
-      fireEvent.click(entry);
+    for (const cta of [start, screen.getByTestId("free-assessment-start-mid"), screen.getByTestId("free-assessment-start-closing")]) {
+      expect(cta).toHaveAttribute("href", "/zh/career/assessment/take");
+      cta.addEventListener("click", event => event.preventDefault());
+      fireEvent.click(cta);
       expect(trackEvent).toHaveBeenLastCalledWith("start_click", {});
     }
-    const sampleLinks = Array.from(container.querySelectorAll<HTMLAnchorElement>(`main a[href="/${takeLocale}/reports/samples/career94"]`));
-    expect(sampleLinks).toHaveLength(1);
-    const structuredFaq = JSON.parse(container.querySelector<HTMLScriptElement>("#free-assessment-faq")!.textContent!);
-    const visibleFaq = Array.from(container.querySelectorAll("#assessment-faq details"));
-    expect(visibleFaq).toHaveLength(8);
-    expect(visibleFaq.map(detail => detail.hasAttribute("open"))).toEqual([true, true, true, false, false, false, false, false]);
-    expect(visibleFaq[6].querySelector("summary")?.textContent).toBe("职业测试准不准？结果会随时间变化吗？");
-    expect(visibleFaq[7].querySelector("summary")?.textContent).toBe("免注册测试后结果怎么保存？中途退出或隐私怎么处理？");
-    expect(visibleFaq[7].querySelector("p")).toHaveTextContent(/同一标签页切回或刷新.*专属结果页.*个人作答不会公开展示/);
-    expect(visibleFaq[1].querySelector("p")).toHaveTextContent(/不绑手机号.*无自动续费.*¥2.99.*实时标价/);
-    expect(structuredFaq.mainEntity).toHaveLength(visibleFaq.length);
-    structuredFaq.mainEntity.forEach((entry: { name: string; acceptedAnswer: { text: string } }, index: number) => {
-      expect(visibleFaq[index].querySelector("summary")?.textContent).toBe(entry.name);
-      expect(visibleFaq[index].querySelector("p")?.textContent).toBe(entry.acceptedAnswer.text);
-    });
-    const hero = container.querySelector("[data-career-hero]")!;
-    expect(hero.textContent).not.toMatch(/付费|付費|解锁|解鎖|paid|unlock/i);
-    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("免费职业测试：结合职业兴趣、工作方式与现实条件找方向");
-    expect(container.querySelectorAll("[data-career-matrix] li")).toHaveLength(25);
-    expect(container.querySelectorAll("#sample-comparison table a[href*='/career/jobs/']")).toHaveLength(2);
-    expect(container.querySelector("main")).toHaveTextContent("轴分 = 25 × (有效作答平均值 - 1)");
-    expect(container.querySelector("main")).toHaveTextContent("89.2857");
-    expect(container.querySelector("main")).toHaveTextContent("81.2500");
-  });
+    const hero = main.querySelector<HTMLElement>("[data-career-hero]")!;
+    const first = main.querySelector<HTMLElement>("[data-career-first]")!;
+    const directory = main.querySelector<HTMLElement>("[data-assessment-slot-nav]")!;
+    const report = within(hero).getByRole("region", { name: "结果样例" });
+    const tabs = within(report).getAllByRole("tab");
+    expect(tabs.map(tab => tab.textContent)).toEqual(["研创分析向", "组织协作向", "设计造物向"]);
+    expect(tabs[0]).toHaveAttribute("aria-selected", "true");
+    expect(within(report).getByRole("tabpanel")).toHaveTextContent("工业工程师");
+    fireEvent.click(tabs[2]);
+    expect(within(report).getByRole("tabpanel")).toHaveTextContent("平面设计师");
+    expect(report).toHaveTextContent("免费基础可见");
+    expect(report).toHaveTextContent("深度报告展开（可选）");
+    expect(hero.querySelector("h1")?.previousElementSibling).toBeNull();
+    const trust = within(hero).getByText("约 12–15 分钟").parentElement!;
+    expect(Array.from(trust.children, item => item.textContent)).toEqual(["约 12–15 分钟", "无需注册", "完整兴趣报告免费"]);
+    expect(hero.querySelector("svg[data-holland-radar]")).not.toBeInTheDocument();
+    expect(hero).not.toContainElement(first);
+    expect(hero.nextElementSibling).toBe(first);
+    expect(first.compareDocumentPosition(directory) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    expect(within(first).getByText("用手动工具修好一扇关不严的门")).toBeVisible();
+    expect(within(first).getAllByRole("radio")).toHaveLength(5);
+    expect(first.querySelector("[data-holland-inline-instruction]")?.nextElementSibling).toBeNull();
+    expect(first).not.toHaveTextContent("不确定或跳过");
 
-  it("gives each decision section a distinct action and keeps the matrix field names", () => {
-    const { container } = render(<FreeAssessmentLanding assessment="career" locale="zh" />);
-    const decision = container.querySelector<HTMLElement>("#sample-comparison")!;
-    expect(decision).toHaveTextContent("MBTI 等性格测试");
-    expect(decision).toHaveTextContent("候选只按活动兴趣筛选");
-    expect(decision).toHaveTextContent("交卷后，三步核实方向");
-    expect(decision).not.toHaveTextContent(/分钟|1 小时/);
-    const matrix = container.querySelector<HTMLElement>('[aria-labelledby="career-matrix-title"]')!;
-    expect(matrix).toHaveTextContent("没有对错");
-    expect(matrix.querySelectorAll("[data-career-matrix] article p")).toHaveLength(8);
-    expect(matrix.querySelectorAll("[data-career-matrix] li")).toHaveLength(25);
-    const scenarios = container.querySelector<HTMLElement>('[aria-labelledby="career-scenario-title"]')!;
-    expect(scenarios).toHaveTextContent("找第一份工作 / 纠结 Offer");
-    expect(scenarios).not.toHaveTextContent(/分钟|1 小时/);
-    expect(within(scenarios).getByRole("link", { name: "职业指南" })).toHaveAttribute("href", "/zh/career/guides");
-  });
-
-  it("keeps the free results and optional verification details in sync with every sample tab", () => {
-    render(<FreeAssessmentLanding assessment="career" locale="zh" />);
-    const presets = [
-      {
-        code: "IRC", label: "研创分析向", interest: "研究×现实", scores: [93, 82, 71],
-        jobs: ["工业工程师", "运筹分析师"], remaining: "艺术 A 61 · 企业 E 46 · 社会 S 39",
-        preferences: ["低任务切换", "高方法自由度", "看重工时可预期", "不接受固定夜班"],
-      },
-      {
-        code: "ESC", label: "组织协作向", interest: "企业×社会", scores: [93, 86, 75],
-        jobs: ["培训与发展经理", "人力资源经理"], remaining: "研究 I 57 · 艺术 A 46 · 现实 R 39",
-        preferences: ["高频对外沟通", "多方协作推进", "看重清晰晋升路径", "可考虑频繁过夜出差"],
-      },
-      {
-        code: "AIR", label: "设计造物向", interest: "艺术×研究", scores: [93, 86, 75],
-        jobs: ["工业设计师", "平面设计师"], remaining: "企业 E 54 · 社会 S 46 · 常规 C 39",
-        preferences: ["自主选择工作方法", "中等协作频率", "看重可见工作成效", "看重学习支持"],
-      },
-    ];
-
-    expect(screen.getByRole("tab", { name: presets[0].label })).toHaveAttribute("aria-selected", "true");
-    for (const { code, label, interest, scores, jobs, remaining, preferences } of presets) {
-      const tab = screen.getByRole("tab", { name: label });
-      fireEvent.click(tab);
-      expect(tab).toHaveAttribute("aria-selected", "true");
-      const panel = within(screen.getByRole("tabpanel", { name: label }));
-      expect(panel.getByText(`兴趣底色：${interest}`)).toBeVisible();
-      expect(panel.getByText("虚构示例")).toBeVisible();
-      expect(panel.getByLabelText(`三字代码 ${code}`)).toHaveTextContent(code);
-
-      const free = within(panel.getByRole("region", { name: "免费基础可见" }));
-      const chart = within(free.getByRole("list", { name: "核心活动兴趣 Top 3，0–100" }));
-      expect(chart.getAllByRole("listitem").map(row => row.getAttribute("data-code"))).toEqual([...code]);
-      expect(chart.getAllByRole("listitem").map(row => row.querySelector("b")?.textContent)).toEqual(scores.map(String));
-      for (const job of jobs) expect(free.getByText(job)).toBeVisible();
-      expect(free.getByText(`其余三维：${remaining}`)).toBeVisible();
-
-      const deep = within(panel.getByRole("region", { name: "深度报告展开（可选）" }));
-      for (const preference of preferences) {
-        expect(deep.getByText(preference)).toBeVisible();
-        expect(free.queryByText(preference)).not.toBeInTheDocument();
-      }
+    const headings = Array.from(main.querySelectorAll("[data-assessment-slot] h2"));
+    expect(headings).toHaveLength(13);
+    const toc = within(screen.getByRole("navigation", { name: "本页导览" })).getAllByRole("link");
+    expect(toc.map(link => link.getAttribute("href"))).toEqual(headings.map(heading => `#${heading.closest("section")?.id}`));
+    expect(main.querySelectorAll("[data-career-scroll]")).toHaveLength(1);
+    expect(main.querySelectorAll("table")).toHaveLength(1);
+    expect(main.querySelectorAll("[data-career-spectra] ul > li")).toHaveLength(5);
+    expect(main.querySelectorAll("[data-career-modules] ul > li")).toHaveLength(4);
+    expect(main.querySelectorAll("[data-career-funnel] ol > li")).toHaveLength(3);
+    expect(main.querySelector("[data-career-formula]")).toHaveTextContent("6 − 1 = 5");
+    expect(main.querySelector("[data-career-formula]")).toHaveTextContent("有效均值 4.0轴分 75");
+    expect(main.querySelectorAll('[data-variant="steps"] > li')).toHaveLength(4);
+    expect(main.querySelectorAll('#career-jobs [data-flagship-portrait]')).toHaveLength(8);
+    expect(main.querySelectorAll('#sample-comparison [data-variant="jobs"] > li')).toHaveLength(8);
+    expect(main.querySelectorAll('[data-career-condition-grid] li')).toHaveLength(6);
+    expect(main.querySelectorAll('#career-tradeoffs [data-flagship-chart]')).toHaveLength(3);
+    expect(main.querySelector('#career-scenario-title [data-flagship-chart="trend"]')).toBeInTheDocument();
+    expect(main.querySelector('#career-evidence [data-flagship-chart="score-bands"]')).toBeInTheDocument();
+    expect(main.querySelectorAll('#career-seven-days [data-flagship-chart="bars"]')).toHaveLength(2);
+    const internal = Array.from(main.querySelectorAll<HTMLAnchorElement>('a[href^="/"]'), a => a.getAttribute("href")!);
+    expect(internal.every(href => href === "/" || href.startsWith("/zh/") && !href.includes("?"))).toBe(true);
+    expect(new Set(internal).size).toBeLessThanOrEqual(30);
+    const scores = Array.from(main.querySelectorAll("[data-career-result-overview] li[data-letter]"), li => li.querySelector("b")?.textContent);
+    expect(scores).toEqual(["75", "100", "50", "25", "25", "50"]);
+    const deep = main.querySelector("[data-career-deep-preview]");
+    expect(deep?.querySelectorAll("ul:first-of-type li")).toHaveLength(12);
+    expect(main.querySelector("[data-career-trials]")).toHaveTextContent("运筹分析师");
+    expect(main.querySelector("[data-career-trials]")).toHaveTextContent("工业工程师");
+    for (const text of ["方法自主75", "任务切换25", "工时可预期 100", "收入稳定 100", "避开固定夜班", "行动计划预览"]) {
+      expect(deep).toHaveTextContent(text);
     }
-    fireEvent.keyDown(screen.getByRole("tab", { name: "设计造物向" }), { key: "Home" });
-    expect(screen.getByRole("tab", { name: "研创分析向" })).toHaveAttribute("aria-selected", "true");
+    expect(Array.from(main.querySelectorAll("[data-career-interest-code]"), badge => badge.textContent)).toEqual(
+      ["C·I·R", "I·C", "C·E·I", "I·C", "C·A·I", "E·C·S", "S·I", "S·I·R"],
+    );
+    const stages = main.querySelector('#career-scenario-title [data-variant="darkAccent"]');
+    expect(stages).toHaveTextContent("校招 / 初入职场");
+    expect(stages).toHaveTextContent("工作 3–5 年转行");
+    expect(main.querySelector("#career-start a[href='#career-faq-8']")).not.toBeInTheDocument();
+
+    const closing = screen.getByTestId("free-assessment-start-closing").parentElement!;
+    expect(Array.from(closing.children, element => element.tagName)).toEqual(["H3", "P", "A", "UL"]);
+    expect(closing.querySelector("p")).toHaveTextContent("94 道题，约 12–15 分钟");
+
+    const structuredFaq = JSON.parse(container.querySelector("#free-assessment-faq")!.textContent!);
+    const visibleFaq = Array.from(container.querySelectorAll("details"));
+    expect(visibleFaq).toHaveLength(8);
+    expect(visibleFaq.map(detail => detail.open)).toEqual([true, true, true, false, false, false, false, false]);
+    expect(structuredFaq.mainEntity).toEqual(visibleFaq.map(detail => ({
+      "@type": "Question",
+      name: detail.querySelector("summary")?.textContent,
+      acceptedAnswer: { "@type": "Answer", text: detail.querySelector("p")?.textContent },
+    })));
   });
 
   it.each([
@@ -143,7 +141,7 @@ describe("Career94 landing page", () => {
     }
   });
 
-  it("publishes the Career94 editorial provenance and publisher profile", () => {
+  it("preserves the Career94 publisher profile without a separate editorial block", () => {
     const { container } = render(<FreeAssessmentLanding assessment="career" locale="zh" />);
     const readSchema = (id: string) => JSON.parse(container.querySelector<HTMLScriptElement>(`#${id}`)!.textContent!);
     const organization = readSchema("career94-organization");
@@ -154,18 +152,13 @@ describe("Career94 landing page", () => {
     });
     expect(readSchema("free-assessment-breadcrumb")["@type"]).toBe("BreadcrumbList");
 
-    const editorial = container.querySelector("[data-career94-editorial]");
-    expect(editorial).toHaveTextContent("题本 career_v1 · 评分 career_profile_v1");
-    expect(editorial).toHaveTextContent("编制与审校：费马测试测评编辑部（FermatMind）");
-    expect(editorial?.querySelector("time")).toHaveAttribute("datetime", "2026-11");
-    expect(Array.from(editorial?.querySelectorAll("a") ?? [], link => link.getAttribute("href"))).toEqual([
-      "/zh/science", "/zh/reliability-validity", "/zh/item-design-notes",
-    ]);
-    expect(screen.getByRole("link", { name: "职业指南" })).toHaveAttribute("href", "/zh/career/guides");
+    expect(container.querySelector("[data-career94-editorial]")).not.toBeInTheDocument();
+    expect(screen.queryByText(/编制与审校/)).not.toBeInTheDocument();
+    expect(screen.getAllByRole("link", { name: "职业探索指南" })[0]).toHaveAttribute("href", "/zh/articles/career-confusion-test-map");
   });
 
   it("preserves canonical and cross-language metadata", () => {
-    expect(freeAssessmentMetadata("career", "zh").title).toEqual({ absolute: "免费职业测试：职业兴趣与工作偏好测评（94题）｜费马测试" });
+    expect(freeAssessmentMetadata("career", "zh").title).toEqual({ absolute: "免费职业测试 94 题｜职业规划与工作方式｜费马测试" });
     for (const locale of ["zh", "en", "zh-TW"] as const) {
       const metadata = freeAssessmentMetadata("career", locale);
       expect(metadata.alternates?.canonical).toContain(`/${locale}/tests/career-planning-and-work-style-test`);
@@ -179,16 +172,18 @@ describe("Career94 landing page", () => {
 
   it.each(["en", "zh-TW"] as const)("keeps the correct Career94 and sole Jung form in %s", locale => {
     const takeLocale = locale === "zh-TW" ? "zh" : locale;
-    for (const [assessment, expected] of [
-      ["career", "/career/assessment/take"],
-      ["jung", "/tests/jung-archetypes/take"],
-    ] as const) {
-      const landing = FreeAssessmentLanding({assessment, locale});
-      const child: unknown = landing.props.children;
-      expect(isValidElement(child)).toBe(true);
-      const {entries, entryNote} = (child as ReactElement<{entries: Entry[]; entryNote?: string}>).props;
-      expect(entries.map(entry => entry.href)).toEqual([`/${takeLocale}${expected}`]);
-      if (locale === "zh-TW") expect(entryNote).toContain("簡體中文");
-    }
+    const career = render(<FreeAssessmentLanding assessment="career" locale={locale} />);
+    expect(career.getByTestId("free-assessment-start")).toHaveAttribute("href", `/${takeLocale}/career/assessment/take`);
+    expect(career.container.querySelector('[data-career-hero] a[href$="/reports/samples/career94"]'))
+      .toHaveAttribute("href", `/${locale}/reports/samples/career94`);
+    if (locale === "zh-TW") expect(career.getByTestId("free-assessment-start")).toHaveTextContent("簡體中文");
+    career.unmount();
+
+    const jung = FreeAssessmentLanding({ assessment: "jung", locale });
+    const child: unknown = jung.props.children;
+    expect(isValidElement(child)).toBe(true);
+    const { entries, entryNote } = (child as ReactElement<{ entries: Entry[]; entryNote?: string }>).props;
+    expect(entries.map(entry => entry.href)).toEqual([`/${takeLocale}/tests/jung-archetypes/take`]);
+    if (locale === "zh-TW") expect(entryNote).toContain("簡體中文");
   });
 });

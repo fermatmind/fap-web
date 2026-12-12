@@ -7,7 +7,9 @@ import { assessmentLandingKind, getLocalizedLanding } from "@/lib/tests/localize
 import { loadMbtiLandingPublicSample } from "@/lib/mbti/landingReportSample";
 import { AssessmentEditorialLanding } from "@/components/tests/AssessmentEditorialLanding";
 import { mbtiLandingFaq, mbtiLandingTitle } from "@/lib/tests/assessmentLandingEditorial";
-import { HollandLanding } from "@/components/tests/HollandLanding";
+import { HollandFlagshipLanding } from "@/components/tests/flagship/HollandFlagshipLanding";
+import { FlagshipFaqSchema } from "@/components/tests/flagship/FlagshipFaqSection";
+import { hollandLandingContent } from "@/content/tests/flagship/holland";
 import { hollandEditorialFaq } from "@/lib/tests/hollandFlagshipEditorial";
 import { LocalizedAssessmentSchema } from "@/components/tests/LocalizedAssessmentSchema";
 import { CoreAssessmentSchema } from "@/components/tests/CoreAssessmentHub";
@@ -1570,12 +1572,12 @@ export default async function TestLandingPage({
         {coreSchemaAllowed && <>
           <JsonLd id={`test-breadcrumb-${test.slug}`} data={breadcrumbJsonLd} />
           <CoreAssessmentSchema hub="holland" locale="zh" name={heroHeadingTitle} description={heroDescription || heroCopy} />
-          <JsonLd id={`test-faq-${test.slug}`} data={buildFAQPageJsonLd(faq)} />
+          <FlagshipFaqSchema id={`test-faq-${test.slug}`} faq={faq} />
         </>}
       </>}
       <AnalyticsPageViewTracker eventName="landing_view" properties={landingTrackingProps} />
       {/* The flagship chapters already cover the published supplement. */}
-      <HollandLanding start={start} locale={displayLocale} />
+      <HollandFlagshipLanding start={start} copy={hollandLandingContent[displayLocale]} />
     </main>;
   }
   if (displayLocale !== "zh" && localizedKind) {

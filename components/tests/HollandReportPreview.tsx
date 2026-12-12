@@ -5,55 +5,25 @@ import { useRef, useState } from "react";
 import { ArrowUpRight, X } from "lucide-react";
 import { hollandPoint, hollandReportSamples, type HollandDimension } from "@/lib/tests/hollandLanding";
 import styles from "./holland-landing.module.css";
+import { reportCopy, localizedDimensions } from "@/content/tests/flagship/holland/report";
 
 type ReportSample = (typeof hollandReportSamples)[number];
 
 type Locale = "zh" | "zh-TW" | "en";
 
-const reportCopy = {
-  zh: {
-    label: "霍兰德报告样张", title: "职业兴趣报告", example: "虚构示例", tabs: "切换报告样张",
-    top: "前三兴趣代码", gap: "第一与第二名分差", points: "分", next: "下一步试做",
-    scores: "六维兴趣分数（0–100）",
-  },
-  "zh-TW": {
-    label: "霍蘭德報告樣張", title: "職業興趣報告", example: "虛構範例", tabs: "切換報告樣張",
-    top: "前三興趣代碼", gap: "第一與第二名分差", points: "分", next: "下一步試作",
-    scores: "六型興趣分數（0–100）",
-    names: ["研究與設計", "組織與協作", "工程與實作"],
-    tasks: [
-      "訪談一位目標使用者，把遇到的問題整理成一頁圖文設計方案。",
-      "規劃一場 30 分鐘的內部分享會，統籌流程並整理簽到與回饋。",
-      "拆解一個常用工具或軟體原型，記下運作原理，再畫一張改良草圖。",
-    ],
-  },
-  en: {
-    label: "Holland report preview", title: "Career interest report", example: "Fictional example", tabs: "Switch report example",
-    top: "Top three interests", gap: "Gap between first and second", points: "points", next: "Try next",
-    scores: "Six interest scores (0–100)",
-    names: ["Research & design", "People & coordination", "Engineering & making"],
-    tasks: [
-      "Interview a potential user and turn what you learn into a one-page design proposal.",
-      "Plan a 30-minute team session, coordinate the agenda, then review attendance and feedback.",
-      "Take apart a familiar tool or examine a software prototype, note how it works, and sketch an improvement.",
-    ],
-  },
-} as const;
-
-const localizedDimensions: Record<Exclude<Locale, "zh">, Record<HollandDimension, string>> = {
-  en: { R: "Realistic", I: "Investigative", A: "Artistic", S: "Social", E: "Enterprising", C: "Conventional" },
-  "zh-TW": { R: "實作型", I: "研究型", A: "藝術型", S: "社會型", E: "企業型", C: "事務型" },
-};
-
-
-function CodeBadges({ code }: { code: string }) {
+export function CodeBadges({ code }: { code: string }) {
   return <strong className={styles.codeBadges} aria-label={code}>
     {[...code].map((letter) => <span key={letter} className={styles.letter} data-dimension={letter}>{letter}</span>)}
   </strong>;
 }
 
-function HollandReportChart({ sample, locale = "zh" }: { sample: ReportSample; locale?: Locale }) {
-  const { dimensions, ranked } = sample;
+type ChartDimension = { code: HollandDimension; label: string; score: number };
+
+export function InterestReportChart({ dimensions, ranked, scoresLabel }: {
+  dimensions: readonly ChartDimension[];
+  ranked: readonly ChartDimension[];
+  scoresLabel: string;
+}) {
   const point = (index: number, score: number) => hollandPoint(index, score * 0.78);
   return <div className={styles.chart}>
     <svg viewBox="0 0 220 220" aria-hidden="true" data-holland-radar>
@@ -76,13 +46,27 @@ function HollandReportChart({ sample, locale = "zh" }: { sample: ReportSample; l
         </g>;
       })}
     </svg>
-    <dl aria-label={reportCopy[locale].scores} className={styles.bars}>
+    <dl aria-label={scoresLabel} className={styles.bars}>
       {ranked.map(({ code, label, score }) => <div key={code} data-dimension={code}>
-        <dt><span className={styles.letter}>{code}</span>{locale === "zh" ? label : localizedDimensions[locale][code]}</dt>
+        <dt><span className={styles.letter}>{code}</span>{label}</dt>
         <dd><span>{score}</span><span className={styles.track} aria-hidden="true"><span style={{ width: `${score}%` }} /></span></dd>
       </div>)}
     </dl>
   </div>;
+}
+
+function HollandReportChart({ sample, locale = "zh" }: { sample: ReportSample; locale?: Locale }) {
+  const ranked = locale === "zh" ? sample.ranked : sample.ranked.map(item => ({ ...item, label: localizedDimensions[locale][item.code] }));
+  return <InterestReportChart dimensions={sample.dimensions} ranked={ranked} scoresLabel={reportCopy[locale].scores} />;
+}
+
+export function InterestReportCard({ language, title, label = title, example, children }: {
+  language: string; title: string; label?: string; example: string; children: React.ReactNode;
+}) {
+  return <aside className={styles.heroReport} aria-label={label} data-holland-hero-report lang={language}>
+    <div className={styles.reportBar}><strong>{title}</strong><span>{example}</span></div>
+    {children}
+  </aside>;
 }
 
 export function HollandHeroReport({ locale = "zh" }: { locale?: Locale }) {
@@ -90,8 +74,7 @@ export function HollandHeroReport({ locale = "zh" }: { locale?: Locale }) {
   const sample = hollandReportSamples[active];
   const text = reportCopy[locale];
   const localized = locale === "zh" ? null : reportCopy[locale];
-  return <aside className={styles.heroReport} aria-label={text.label} data-holland-hero-report lang={locale === "zh" ? "zh-CN" : locale}>
-    <div className={styles.reportBar}><strong>{text.title}</strong><span>{text.example}</span></div>
+  return <InterestReportCard language={locale === "zh" ? "zh-CN" : locale} title={text.title} label={text.label} example={text.example}>
     <div className={styles.sampleTabs} role="group" aria-label={text.tabs}>
       {hollandReportSamples.map(({ code, name }, index) => <button key={code} type="button" aria-pressed={active === index}
         aria-controls="holland-report-sample" onClick={() => setActive(index)}><strong>{code}</strong> {localized?.names[index] ?? name}</button>)}
@@ -104,7 +87,7 @@ export function HollandHeroReport({ locale = "zh" }: { locale?: Locale }) {
       <HollandReportChart sample={sample} locale={locale} />
       <div className={styles.reportTip}><b>{text.next}</b><span>{localized?.tasks[active] ?? sample.task}</span></div>
     </div>
-  </aside>;
+  </InterestReportCard>;
 }
 
 const tabs = ["六维图谱", "三字代码", "职业探索"] as const;

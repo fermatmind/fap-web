@@ -2,6 +2,8 @@
 
 import { trackHistoryCoreStart } from "@/lib/tracking/publicResultCta";
 import { abortAfter, randomUuid } from "@/lib/browser/compat";
+import { career94DraftKey, consumeCareer94FirstAnswer, saveCareer94Draft } from "@/lib/career/career94Draft";
+import type { Career94Answer as Answer } from "@/lib/career/career94FirstQuestion";
 import { CAREER_ASSESSMENT_LANDING_PATH } from "@/lib/career/assessmentEntry";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { AdaptiveOptionGroup } from "@/components/quiz/immersive/AdaptiveOptionGroup";
@@ -27,7 +29,6 @@ type ItemLocale = "zh-CN" | "en";
 type Localized<T> = Record<ItemLocale, T>;
 type Section = keyof typeof sectionNames;
 type RatedSection = Exclude<Section, "context">;
-type Answer = number | string | null;
 type Answers = Record<string, Answer>;
 type Item = {
   id: string;
@@ -42,7 +43,6 @@ type Questionnaire = {
   unknown_option: Localized<string>;
   items: Item[];
 };
-const draftKey = "fermat-career-assessment/career_v1";
 const sections = Object.keys(sectionNames) as Section[];
 
 function pagesFor(form: Questionnaire) {
@@ -62,10 +62,10 @@ function choicesFor(form: Questionnaire, item: Item, locale: ItemLocale): [Answe
   return [...choices, [null, form.unknown_option[locale]]];
 }
 
-function readDraft(form: Questionnaire) {
+function readDraft(form: Questionnaire): { answers: Answers; index: number } {
   const empty = { answers: {}, index: 0 };
   try {
-    const draft = JSON.parse(sessionStorage.getItem(draftKey) ?? "null");
+    const draft = JSON.parse(sessionStorage.getItem(career94DraftKey) ?? "null");
     if (!draft?.answers) return empty;
     const answers: Answers = {};
     for (const item of form.items) {
@@ -77,14 +77,6 @@ function readDraft(form: Questionnaire) {
     return { answers, index: Math.max(0, Math.min(index, form.items.length - 1)) };
   } catch {
     return empty;
-  }
-}
-
-function saveDraft(answers: Answers, index: number) {
-  try {
-    sessionStorage.setItem(draftKey, JSON.stringify({ answers, index }));
-  } catch {
-    // Storage is optional. In-memory answers remain available.
   }
 }
 
@@ -119,7 +111,16 @@ export function CareerAssessmentForm({ locale }: { locale: Locale }) {
         if (!response.ok) throw new Error("Questionnaire unavailable");
         const next: Questionnaire = await response.json();
         if (next.form_version !== "career_v1" || next.items.length !== 94) throw new Error("Unexpected questionnaire");
+        if (controller.signal.aborted) return;
         const draft = readDraft(next);
+        const entryAnswer = consumeCareer94FirstAnswer();
+        const first = next.items[0];
+        if (entryAnswer?.id === first.id && choicesFor(next, first, language).some(([value]) => value === entryAnswer.answer)) {
+          draft.answers[first.id] = entryAnswer.answer;
+          draft.index = 1;
+          saveCareer94Draft(draft.answers, draft.index);
+          trackHistoryCoreStart();
+        }
         setAnswers(draft.answers);
         setIndex(draft.index);
         setForm(next);
@@ -129,7 +130,7 @@ export function CareerAssessmentForm({ locale }: { locale: Locale }) {
     }
     void load();
     return () => controller.abort();
-  }, [loadAttempt]);
+  }, [language, loadAttempt]);
 
   useEffect(() => {
     if (viewModel) reportRegion.current?.focus();
@@ -154,7 +155,7 @@ export function CareerAssessmentForm({ locale }: { locale: Locale }) {
     setIndex(nextIndex);
     setMissing(showMissing);
     setSubmitError(undefined);
-    saveDraft(answers, nextIndex);
+    saveCareer94Draft(answers, nextIndex);
     requestAnimationFrame(() => heading.current?.focus());
   }
 
@@ -168,7 +169,7 @@ export function CareerAssessmentForm({ locale }: { locale: Locale }) {
     setMissing(false);
     setSubmitError(undefined);
     setIndex(nextIndex);
-    saveDraft(nextAnswers, nextIndex);
+    saveCareer94Draft(nextAnswers, nextIndex);
     if (!last) requestAnimationFrame(() => heading.current?.focus());
   }
 

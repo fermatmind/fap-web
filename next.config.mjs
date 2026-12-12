@@ -12,7 +12,6 @@ const careerAssessmentPreviewOrigin = process.env.CAREER_ASSESSMENT_PREVIEW_ORIG
 const entertainmentPlaySlug = `:slug(${migratedPlaySlugs.join("|")})`;
 const helpDetailSlug = ":slug(about|contact|data-deletion|faq|for-business-and-research|payment-refund|privacy-data|result-recovery|team|unlock-failure|used-and-mentioned)";
 const relocatedPublicPaths = [
-  ["en|zh", "/career/assessment/sample", "/reports/samples/career94"],
   ["zh", "/tests/jung-archetypes/sample", "/reports/samples/archetypes"],
   ["en|zh|zh-TW", "/tests/holland-career-interest-test-riasec/sample", "/reports/samples/holland"],
   ["en|zh|zh-TW", "/holland-test/pdf-download", "/career/interest-worksheet"],
@@ -365,11 +364,11 @@ const nextConfig = {
         destination: `/:locale${current}`,
         permanent: true,
       })),
-      ...["/zh-TW/career/assessment/sample", "/zh-TW/reports/samples/career94"].map(source => ({
-        source,
-        destination: "/zh/reports/samples/career94",
+      {
+        source: "/:locale(en|zh|zh-TW)/career/assessment/sample",
+        destination: "/:locale/reports/samples/career94",
         permanent: true,
-      })),
+      },
       {
         source: "/holland-test/pdf-download",
         destination: "/zh/career/interest-worksheet",

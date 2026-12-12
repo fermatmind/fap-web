@@ -1,6 +1,7 @@
 import { cleanup, render, within } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
-import { HollandLanding } from "@/components/tests/HollandLanding";
+import { HollandFlagshipLanding } from "@/components/tests/flagship/HollandFlagshipLanding";
+import { hollandLandingContent } from "@/content/tests/flagship/holland";
 import { hollandEditorialFaq, hollandEditorialSlots } from "@/lib/tests/hollandFlagshipEditorial";
 
 afterEach(cleanup);
@@ -8,7 +9,7 @@ afterEach(cleanup);
 describe("Holland 60 flagship", () => {
   it.each(["zh", "zh-TW", "en"] as const)("serves the same thirteen-section landing for %s", (locale) => {
     const href = `/${locale}/tests/holland-career-interest-test-riasec/take?form=riasec_60&utm_source=contract`;
-    const { container } = render(<HollandLanding locale={locale} start={{ href, testId: "entry", eventProperties: { form_code: "riasec_60" } }} />);
+    const { container } = render(<HollandFlagshipLanding copy={hollandLandingContent[locale]} start={{ href, testId: "entry", eventProperties: { form_code: "riasec_60" } }} />);
     const hero = container.querySelector("header")!;
     expect(within(hero).getAllByRole("heading", { level: 1 })).toHaveLength(1);
     expect(within(hero).getByTestId("entry")).toHaveAttribute("href", href);
@@ -81,7 +82,7 @@ describe("Holland 60 flagship", () => {
   });
 
   it("keeps the inline test unavailable when there's no formal entry", () => {
-    const { container } = render(<HollandLanding locale="en" start={undefined} />);
+    const { container } = render(<HollandFlagshipLanding copy={hollandLandingContent.en} start={undefined} />);
     expect(container.querySelector("[data-holland-inline]")).toBeNull();
     expect(container.querySelectorAll("[data-assessment-placeholder]")).toHaveLength(0);
     expect(container.querySelectorAll("[data-assessment-slot-nav] a")).toHaveLength(13);

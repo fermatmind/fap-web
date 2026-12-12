@@ -1,8 +1,10 @@
+import { career94Delivery } from "@/lib/tests/flagshipLinks";
+import { career94SyntheticFirstQuestion as first } from "@/lib/career/career94SyntheticSample";
 import { LocalizedAssessmentLanding } from "@/components/tests/LocalizedAssessmentLanding";
 import { getLocalizedLanding } from "@/lib/tests/localized-landings";
 import { TrioLanding } from "@/components/tests/trio/TrioLanding";
 import { trioProfiles } from "@/lib/tests/trioLanding";
-import { Career94Landing } from "./Career94Landing";
+import { Career94FlagshipLanding } from "./flagship/Career94FlagshipLanding";
 import { JsonLd } from "@/components/seo/JsonLd";
 import type { DisplayLocale } from "@/lib/i18n/locales";
 import { buildPageMetadata } from "@/lib/seo/metadata";
@@ -10,7 +12,7 @@ import { traditionalSearchMetadata } from "@/lib/seo/traditionalSearchMetadata";
 import { buildBreadcrumbJsonLd, buildFAQPageJsonLd } from "@/lib/seo/generateSchema";
 import { JUNG_FORMS, freeAssessmentCopy, jungLandingCopy } from "@/lib/tests/freeAssessmentLanding";
 import { canonicalUrl } from "@/lib/site";
-import { career94ZhDescription, career94ZhTitle } from "@/lib/tests/career94ZhLanding";
+import { career94FlagshipContent } from "@/lib/tests/career94Flagship";
 
 type Landing = "career" | "jung";
 
@@ -19,46 +21,49 @@ export function freeAssessmentMetadata(assessment: Landing, locale: DisplayLocal
   const profile = locale === "zh" ? (assessment === "jung" ? trioProfiles.jung : null) : getLocalizedLanding(locale, assessment);
   const primary = locale === "zh-TW" ? "zh" : locale;
   const pathname = `/${locale}${copy.path}`;
-  const careerZh = assessment === "career" && locale === "zh";
+  const flagship = assessment === "career" ? career94FlagshipContent[locale] : undefined;
   const metadata = buildPageMetadata({
     locale: primary,
     pathname,
     canonicalPathname: `/${primary}${copy.path}`,
-    title: careerZh ? career94ZhTitle : profile?.seoTitle ?? copy.searchTitle,
-    description: careerZh ? career94ZhDescription : profile?.seoDescription ?? copy.intro,
+    title: flagship?.title ?? profile?.seoTitle ?? copy.searchTitle,
+    description: flagship?.description ?? profile?.seoDescription ?? copy.intro,
     noindex: !indexable,
     alternatesByLocale: { en: `/en${copy.path}`, zh: `/zh${copy.path}`, xDefault: `/en${copy.path}` },
   });
-  if (careerZh) {
-    return { ...metadata, title: { absolute: career94ZhTitle } };
-  }
-  if (locale !== "zh-TW") return metadata;
+  if (locale !== "zh-TW") return flagship ? { ...metadata, title: { absolute: flagship.title } } : metadata;
   const localized = traditionalSearchMetadata(pathname, {
     ...metadata,
     alternates: { ...metadata.alternates, canonical: pathname },
     openGraph: { ...metadata.openGraph, url: canonicalUrl(pathname), locale: "zh_TW" },
   });
-  return { ...localized, robots: indexable ? localized.robots : metadata.robots };
+  return { ...localized, ...(flagship && { title: { absolute: flagship.title }, description: flagship.description }), robots: indexable ? localized.robots : metadata.robots };
 }
 
 export function FreeAssessmentLanding({ assessment, locale }: {
   assessment: Landing;
   locale: DisplayLocale;
 }) {
-  if (assessment === "career" && locale === "zh") return <Career94Landing />;
+  const flagship = assessment === "career" ? career94FlagshipContent[locale] : undefined;
+  const delivery = career94Delivery(locale);
+  if (flagship) {
+    const { formLocale } = delivery;
+    const question = { id: first.id, text: first.text[formLocale], anchors: flagship.first.anchors ?? first.anchors[formLocale], skip: first.skip[formLocale] };
+    return <Career94FlagshipLanding copy={flagship} question={question} />;
+  }
   const takeLocale = locale === "zh-TW" ? "zh" : locale;
   if (locale !== "zh") {
     const english = locale === "en";
     const career = assessment === "career";
-    const formPath = career ? "/career/assessment" : freeAssessmentCopy("archetypes", locale).path;
+    const takeHref = career ? delivery.start : `/${takeLocale}${freeAssessmentCopy("archetypes", locale).path}/take`;
     const label = career
       ? (english ? "Start the free career test" : "免費開始職涯測驗")
       : (english ? "Start the 48-question test" : "開始 48 題原型測驗");
     const entryNote = locale === "zh-TW" ? (career
-      ? "目前作答頁與完整興趣報告範例使用簡體中文。"
+      ? delivery.notice
       : "目前作答頁使用簡體中文，本站提供繁體中文報告範例。") : undefined;
     return <main><LocalizedAssessmentLanding kind={assessment} locale={locale} entryNote={entryNote}
-      entries={[{href: `/${takeLocale}${formPath}/take`, label, testId: career ? "free-assessment-start" : "free-assessment-start-archetypes"}]}/>
+      entries={[{href: takeHref, label, testId: career ? "free-assessment-start" : "free-assessment-start-archetypes"}]}/>
     </main>;
   }
 
