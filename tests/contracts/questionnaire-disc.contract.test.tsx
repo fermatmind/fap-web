@@ -8,10 +8,14 @@ import { isDirectionalConfigurationValid, readQuestionnaireDraft, scoreDirection
 import { loadQuestionnaire } from "@/lib/questionnaires/loaders";
 import { questionnaireGuidePath, questionnairePath } from "@/lib/questionnaires/paths";
 import catalog from "@/lib/questionnaires/catalog.json";
-import { getLocalizedLanding } from "@/lib/tests/localized-landings";
+import { discEn } from "@/content/tests/flagship/disc/en";
+import { discZh } from "@/content/tests/flagship/disc/zh";
 import { MoreTests } from "@/components/entertainment/MoreTests";
 import { isMissingFunRoute } from "@/lib/entertainment/routing";
 
+vi.mock("next/navigation", async importOriginal => ({
+  ...await importOriginal<typeof import("next/navigation")>(), useRouter: () => ({ push: vi.fn() }),
+}));
 vi.mock("next/headers", () => ({ headers: async () => new Headers() }));
 const quiz = JSON.parse(readFileSync("lib/questionnaires/data/disc.json", "utf8")) as Questionnaire;
 const reference = JSON.parse(readFileSync("tests/fixtures/questionnaires/disc-reference.json", "utf8"));
@@ -112,14 +116,13 @@ describe("T001 DISC complete source questionnaire", () => {
       const props = { params: Promise.resolve({ locale, slug: "disc" }) };
       const stream = await renderToReadableStream(await entry.default(props));
       const html = await new Response(stream).text(), meta = await entry.generateMetadata(props);
-      expect(html).toContain(locale === "zh" ? quiz.title.zh : getLocalizedLanding("en", "disc").h1);
-      expect(html).toContain(locale === "zh" ? "独立作答页不保存答题进度" : "The questionnaire does not save in-progress answers");
+      const edition = locale === "zh" ? discZh : discEn;
+      expect(html).toContain(edition.hero.title);
+      expect(html).toContain(locale === "zh" ? "当前标签页保留最多 24 小时" : "this tab for up to 24 hours");
       const sourceSavingFaq = quiz.faq.find(faq => faq.question.en === "Where are answers calculated, and can I save progress?")!;
       expect(html).not.toContain(sourceSavingFaq.answer[locale]);
       expect(String(meta.alternates?.canonical)).toBe(`https://fermatmind.com/${locale}/tests/disc-behavioral-style-test`);
-      expect(meta.description).toBe(locale === "zh"
-        ? "约 5 分钟做完 24 道工作情境二选一，无需注册或填写邮箱。免费查看四方向计数和最高并列。"
-        : getLocalizedLanding("en", "disc").seoDescription);
+      expect(meta.description).toBe(edition.description);
       expect(renderToStaticMarkup(<MoreTests locale={locale} />)).not.toContain(`href="/${locale}/tests/disc-behavioral-style-test"`);
       for (const profile of quiz.profiles) {
         const path = questionnaireGuidePath(locale, "disc", profile.id);

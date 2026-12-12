@@ -1,0 +1,469 @@
+{
+    "single-d": {
+        "form_code": "disc_likert_60",
+        "form_version": "2.0.0",
+        "scoring_version": "disc_likert_v2.0.0",
+        "mapping_version": "disc_topband_v1",
+        "raw_sums": {
+            "D": 65,
+            "I": 53,
+            "S": 43,
+            "C": 51
+        },
+        "scores_100": {
+            "D": 83.33333333333333,
+            "I": 63.333333333333336,
+            "S": 46.666666666666664,
+            "C": 60
+        },
+        "exact_leaders": [
+            "D"
+        ],
+        "interpretation_leaders": [
+            "D"
+        ],
+        "profile_id": "single-d",
+        "profile_shape": "single",
+        "quality": {
+            "level": "standard",
+            "flags": []
+        }
+    },
+    "single-i": {
+        "form_code": "disc_likert_60",
+        "form_version": "2.0.0",
+        "scoring_version": "disc_likert_v2.0.0",
+        "mapping_version": "disc_topband_v1",
+        "raw_sums": {
+            "D": 49,
+            "I": 65,
+            "S": 43,
+            "C": 51
+        },
+        "scores_100": {
+            "D": 56.666666666666664,
+            "I": 83.33333333333333,
+            "S": 46.666666666666664,
+            "C": 60
+        },
+        "exact_leaders": [
+            "I"
+        ],
+        "interpretation_leaders": [
+            "I"
+        ],
+        "profile_id": "single-i",
+        "profile_shape": "single",
+        "quality": {
+            "level": "standard",
+            "flags": []
+        }
+    },
+    "single-s": {
+        "form_code": "disc_likert_60",
+        "form_version": "2.0.0",
+        "scoring_version": "disc_likert_v2.0.0",
+        "mapping_version": "disc_topband_v1",
+        "raw_sums": {
+            "D": 49,
+            "I": 53,
+            "S": 65,
+            "C": 51
+        },
+        "scores_100": {
+            "D": 56.666666666666664,
+            "I": 63.333333333333336,
+            "S": 83.33333333333333,
+            "C": 60
+        },
+        "exact_leaders": [
+            "S"
+        ],
+        "interpretation_leaders": [
+            "S"
+        ],
+        "profile_id": "single-s",
+        "profile_shape": "single",
+        "quality": {
+            "level": "standard",
+            "flags": []
+        }
+    },
+    "single-c": {
+        "form_code": "disc_likert_60",
+        "form_version": "2.0.0",
+        "scoring_version": "disc_likert_v2.0.0",
+        "mapping_version": "disc_topband_v1",
+        "raw_sums": {
+            "D": 49,
+            "I": 53,
+            "S": 43,
+            "C": 65
+        },
+        "scores_100": {
+            "D": 56.666666666666664,
+            "I": 63.333333333333336,
+            "S": 46.666666666666664,
+            "C": 83.33333333333333
+        },
+        "exact_leaders": [
+            "C"
+        ],
+        "interpretation_leaders": [
+            "C"
+        ],
+        "profile_id": "single-c",
+        "profile_shape": "single",
+        "quality": {
+            "level": "standard",
+            "flags": []
+        }
+    },
+    "tied-d-i": {
+        "form_code": "disc_likert_60",
+        "form_version": "2.0.0",
+        "scoring_version": "disc_likert_v2.0.0",
+        "mapping_version": "disc_topband_v1",
+        "raw_sums": {
+            "D": 65,
+            "I": 62,
+            "S": 43,
+            "C": 51
+        },
+        "scores_100": {
+            "D": 83.33333333333333,
+            "I": 78.33333333333333,
+            "S": 46.666666666666664,
+            "C": 60
+        },
+        "exact_leaders": [
+            "D"
+        ],
+        "interpretation_leaders": [
+            "D",
+            "I"
+        ],
+        "profile_id": "tied-d-i",
+        "profile_shape": "two_close",
+        "quality": {
+            "level": "standard",
+            "flags": []
+        }
+    },
+    "tied-d-s": {
+        "form_code": "disc_likert_60",
+        "form_version": "2.0.0",
+        "scoring_version": "disc_likert_v2.0.0",
+        "mapping_version": "disc_topband_v1",
+        "raw_sums": {
+            "D": 65,
+            "I": 53,
+            "S": 62,
+            "C": 51
+        },
+        "scores_100": {
+            "D": 83.33333333333333,
+            "I": 63.333333333333336,
+            "S": 78.33333333333333,
+            "C": 60
+        },
+        "exact_leaders": [
+            "D"
+        ],
+        "interpretation_leaders": [
+            "D",
+            "S"
+        ],
+        "profile_id": "tied-d-s",
+        "profile_shape": "two_close",
+        "quality": {
+            "level": "standard",
+            "flags": []
+        }
+    },
+    "tied-d-c": {
+        "form_code": "disc_likert_60",
+        "form_version": "2.0.0",
+        "scoring_version": "disc_likert_v2.0.0",
+        "mapping_version": "disc_topband_v1",
+        "raw_sums": {
+            "D": 65,
+            "I": 53,
+            "S": 43,
+            "C": 62
+        },
+        "scores_100": {
+            "D": 83.33333333333333,
+            "I": 63.333333333333336,
+            "S": 46.666666666666664,
+            "C": 78.33333333333333
+        },
+        "exact_leaders": [
+            "D"
+        ],
+        "interpretation_leaders": [
+            "D",
+            "C"
+        ],
+        "profile_id": "tied-d-c",
+        "profile_shape": "two_close",
+        "quality": {
+            "level": "standard",
+            "flags": []
+        }
+    },
+    "tied-i-s": {
+        "form_code": "disc_likert_60",
+        "form_version": "2.0.0",
+        "scoring_version": "disc_likert_v2.0.0",
+        "mapping_version": "disc_topband_v1",
+        "raw_sums": {
+            "D": 49,
+            "I": 65,
+            "S": 62,
+            "C": 51
+        },
+        "scores_100": {
+            "D": 56.666666666666664,
+            "I": 83.33333333333333,
+            "S": 78.33333333333333,
+            "C": 60
+        },
+        "exact_leaders": [
+            "I"
+        ],
+        "interpretation_leaders": [
+            "I",
+            "S"
+        ],
+        "profile_id": "tied-i-s",
+        "profile_shape": "two_close",
+        "quality": {
+            "level": "standard",
+            "flags": []
+        }
+    },
+    "tied-i-c": {
+        "form_code": "disc_likert_60",
+        "form_version": "2.0.0",
+        "scoring_version": "disc_likert_v2.0.0",
+        "mapping_version": "disc_topband_v1",
+        "raw_sums": {
+            "D": 49,
+            "I": 65,
+            "S": 43,
+            "C": 62
+        },
+        "scores_100": {
+            "D": 56.666666666666664,
+            "I": 83.33333333333333,
+            "S": 46.666666666666664,
+            "C": 78.33333333333333
+        },
+        "exact_leaders": [
+            "I"
+        ],
+        "interpretation_leaders": [
+            "I",
+            "C"
+        ],
+        "profile_id": "tied-i-c",
+        "profile_shape": "two_close",
+        "quality": {
+            "level": "standard",
+            "flags": []
+        }
+    },
+    "tied-s-c": {
+        "form_code": "disc_likert_60",
+        "form_version": "2.0.0",
+        "scoring_version": "disc_likert_v2.0.0",
+        "mapping_version": "disc_topband_v1",
+        "raw_sums": {
+            "D": 49,
+            "I": 53,
+            "S": 65,
+            "C": 62
+        },
+        "scores_100": {
+            "D": 56.666666666666664,
+            "I": 63.333333333333336,
+            "S": 83.33333333333333,
+            "C": 78.33333333333333
+        },
+        "exact_leaders": [
+            "S"
+        ],
+        "interpretation_leaders": [
+            "S",
+            "C"
+        ],
+        "profile_id": "tied-s-c",
+        "profile_shape": "two_close",
+        "quality": {
+            "level": "standard",
+            "flags": []
+        }
+    },
+    "tied-d-i-s": {
+        "form_code": "disc_likert_60",
+        "form_version": "2.0.0",
+        "scoring_version": "disc_likert_v2.0.0",
+        "mapping_version": "disc_topband_v1",
+        "raw_sums": {
+            "D": 65,
+            "I": 62,
+            "S": 62,
+            "C": 51
+        },
+        "scores_100": {
+            "D": 83.33333333333333,
+            "I": 78.33333333333333,
+            "S": 78.33333333333333,
+            "C": 60
+        },
+        "exact_leaders": [
+            "D"
+        ],
+        "interpretation_leaders": [
+            "D",
+            "I",
+            "S"
+        ],
+        "profile_id": "tied-d-i-s",
+        "profile_shape": "three_close",
+        "quality": {
+            "level": "standard",
+            "flags": []
+        }
+    },
+    "tied-d-i-c": {
+        "form_code": "disc_likert_60",
+        "form_version": "2.0.0",
+        "scoring_version": "disc_likert_v2.0.0",
+        "mapping_version": "disc_topband_v1",
+        "raw_sums": {
+            "D": 65,
+            "I": 62,
+            "S": 43,
+            "C": 62
+        },
+        "scores_100": {
+            "D": 83.33333333333333,
+            "I": 78.33333333333333,
+            "S": 46.666666666666664,
+            "C": 78.33333333333333
+        },
+        "exact_leaders": [
+            "D"
+        ],
+        "interpretation_leaders": [
+            "D",
+            "I",
+            "C"
+        ],
+        "profile_id": "tied-d-i-c",
+        "profile_shape": "three_close",
+        "quality": {
+            "level": "standard",
+            "flags": []
+        }
+    },
+    "tied-d-s-c": {
+        "form_code": "disc_likert_60",
+        "form_version": "2.0.0",
+        "scoring_version": "disc_likert_v2.0.0",
+        "mapping_version": "disc_topband_v1",
+        "raw_sums": {
+            "D": 65,
+            "I": 53,
+            "S": 62,
+            "C": 62
+        },
+        "scores_100": {
+            "D": 83.33333333333333,
+            "I": 63.333333333333336,
+            "S": 78.33333333333333,
+            "C": 78.33333333333333
+        },
+        "exact_leaders": [
+            "D"
+        ],
+        "interpretation_leaders": [
+            "D",
+            "S",
+            "C"
+        ],
+        "profile_id": "tied-d-s-c",
+        "profile_shape": "three_close",
+        "quality": {
+            "level": "standard",
+            "flags": []
+        }
+    },
+    "tied-i-s-c": {
+        "form_code": "disc_likert_60",
+        "form_version": "2.0.0",
+        "scoring_version": "disc_likert_v2.0.0",
+        "mapping_version": "disc_topband_v1",
+        "raw_sums": {
+            "D": 49,
+            "I": 65,
+            "S": 62,
+            "C": 62
+        },
+        "scores_100": {
+            "D": 56.666666666666664,
+            "I": 83.33333333333333,
+            "S": 78.33333333333333,
+            "C": 78.33333333333333
+        },
+        "exact_leaders": [
+            "I"
+        ],
+        "interpretation_leaders": [
+            "I",
+            "S",
+            "C"
+        ],
+        "profile_id": "tied-i-s-c",
+        "profile_shape": "three_close",
+        "quality": {
+            "level": "standard",
+            "flags": []
+        }
+    },
+    "tied-d-i-s-c": {
+        "form_code": "disc_likert_60",
+        "form_version": "2.0.0",
+        "scoring_version": "disc_likert_v2.0.0",
+        "mapping_version": "disc_topband_v1",
+        "raw_sums": {
+            "D": 57,
+            "I": 56,
+            "S": 55,
+            "C": 54
+        },
+        "scores_100": {
+            "D": 70,
+            "I": 68.33333333333333,
+            "S": 66.66666666666667,
+            "C": 65
+        },
+        "exact_leaders": [
+            "D"
+        ],
+        "interpretation_leaders": [
+            "D",
+            "I",
+            "S",
+            "C"
+        ],
+        "profile_id": "tied-d-i-s-c",
+        "profile_shape": "low_differentiation",
+        "quality": {
+            "level": "standard",
+            "flags": []
+        }
+    }
+}

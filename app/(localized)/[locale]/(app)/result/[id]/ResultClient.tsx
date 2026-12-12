@@ -1,5 +1,6 @@
 "use client";
 
+import { DiscReport } from "@/components/disc60/DiscReport";
 import { DiscPaidReport } from "@/components/result/disc/DiscPaidReport";
 import { MainstreamPaidResult } from "@/components/commerce/MainstreamPaidResult";
 import { PdfDownloadButton } from "@/components/big5/pdf/PdfDownloadButton";
@@ -2033,7 +2034,9 @@ export default function ResultClient({
   if (webReport?.report_purchase && resolvedScaleCode === "DISC_BEHAVIOR") {
     return withPurchase(
       <div ref={a4ReportRoot}>
-        <DiscPaidReport payload={reportData?.report?.disc} locale={locale} displayLocale={displayLocale} pdfAction={completePdfAction} />
+        {reportData?.meta?.form_code==="disc_likert_60"
+          ? <DiscReport mode="full" payload={reportData.report?.disc} locale={displayLocale} pdfAction={completePdfAction}/>
+          : <DiscPaidReport payload={reportData?.report?.disc} locale={locale} displayLocale={displayLocale} pdfAction={completePdfAction} />}
       </div>
     );
   }

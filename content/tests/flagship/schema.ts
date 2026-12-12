@@ -154,3 +154,31 @@ export type HollandFlagshipContent = {
   faq: FlagshipFaq;
   closing: FlagshipClosingCopy;
 };
+
+// Independent four-axis frequency scale. Profile IDs remain stable across form versions.
+export type DiscExample = {
+  sample: "single-d" | "single-c" | "tied-d-i" | "tied-d-i-s-c";
+  title: string; text: string;
+};
+type EvidenceScope = {
+  title: string; source: FlagshipLink;
+  sample: string; contrast: string; finding: string; limit: string;
+};
+export type DiscBlock =
+  | { type: "profilePreview"; title: string; checklist: Three<string>; caption: string }
+  | { type: "profileCases"; items: Three<DiscExample> }
+  | { type: "contextComparison"; items: readonly [DiscExample, DiscExample] }
+  | { type: "transformScore"; steps: Three<Field>; result: string }
+  | { type: "stepRuler"; title: string; caption: string; inside: string; outside: string }
+  | { type: "evidenceScope"; items: readonly [EvidenceScope, EvidenceScope] }
+  | { type: "readingList"; title: string; references: Three<FlagshipLink> };
+type SharedBlock = Extract<FlagshipBlock, { type: StandardBlocks | "modules" | "funnel" | "portraits" | "table" | "start" }>;
+export type DiscChapter = Omit<ChapterHeading, "number" | "question"> & {
+  label: string; lead: string; variant: ChapterVariant | "faq"; blocks: readonly (DiscBlock | SharedBlock)[];
+};
+export type DiscFlagshipContent = {
+  locale: DisplayLocale; brand: string; title: string; description: string;
+  hero: FlagshipHeroCopy; start: string; toc: string; sections: string; swipe: string;
+  preview: { title: string; tabs: Three<string> };
+  chapters: Thirteen<DiscChapter>; faq: FlagshipFaq; closing: FlagshipClosingCopy;
+};

@@ -139,6 +139,10 @@ export async function LikertQuestionnairePage({ slug, take, profile }: Stage) {
     const { TraditionalObservationPage } = await import("./TraditionalObservationPage");
     return <TraditionalObservationPage slug={slug} take={take} profile={profile} />;
   }
+  if (take && slug === "disc") {
+    const { DiscTake } = await import("@/components/disc60/DiscTake");
+    return <DiscTake locale="zh-TW" />;
+  }
   const item = await requireLikert(slug);
   const { quiz, sections, faq, summaries, extraReferences } = item;
   const entry = questionnairePath("zh-TW", slug);
@@ -217,8 +221,8 @@ export async function LikertQuestionnairePage({ slug, take, profile }: Stage) {
           ? (await import("@/components/questionnaires/AttractionExperiencesClient")).AttractionExperiencesClient
           : QuestionnaireClient;
     return <TraditionalQuestionnaireCopy>
-      <QuestionnaireTakeDocument quiz={quiz} locale="zh" landing={slug === "disc" ? `/zh-TW${DISC_LANDING_PATH}` : entry}>
-        {Disc ? <Disc quiz={quiz} locale="zh" displayLocale="zh-TW" take /> : Specialist ? <Specialist quiz={quiz} locale="zh" take /> : <Client quiz={quiz} locale="zh" />}
+      <QuestionnaireTakeDocument quiz={quiz} locale="zh" landing={entry}>
+        {Specialist ? <Specialist quiz={quiz} locale="zh" take /> : <Client quiz={quiz} locale="zh" />}
       </QuestionnaireTakeDocument>
     </TraditionalQuestionnaireCopy>;
   }

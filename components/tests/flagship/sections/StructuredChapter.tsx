@@ -1,6 +1,7 @@
+import { DiscBlocks } from "./DiscBlocks";
 import { Career94Blocks } from "./Career94Blocks";
 import { ArrowRight, ClipboardList, FileChartColumn, GitCompareArrows, ListChecks, Workflow } from "lucide-react";
-import type { FlagshipBlock, Career94FlagshipContent, FlagshipPrimaryCta, Chapter } from "@/content/tests/flagship/schema";
+import type { FlagshipBlock, DiscBlock, DiscChapter, DiscFlagshipContent, Career94FlagshipContent, FlagshipPrimaryCta, Chapter } from "@/content/tests/flagship/schema";
 import { FlagshipCardVisual, FlagshipScoreBands, FlagshipTrend } from "./FlagshipVisuals";
 import { AllocationChart, ArchitectureIcon, CountScale, FlowConnector } from "./EditorialSvg";
 import { HistoryPortraitGrid } from "./HistoryPortraitGrid";
@@ -56,13 +57,22 @@ function Cards({ block }: { block: CardsBlock }) {
 }
 
 function ChapterBlock({ block, copy, id, primaryCta }: {
-  block: FlagshipBlock; copy: Career94FlagshipContent; id: string; primaryCta: FlagshipPrimaryCta;
+  block: FlagshipBlock | DiscBlock; copy: Career94FlagshipContent | DiscFlagshipContent; id: string; primaryCta: FlagshipPrimaryCta;
 }) {
   switch (block.type) {
     case "sample":
     case "spectra":
     case "conditions":
-    case "formula": return <Career94Blocks block={block} copy={copy} />;
+    case "formula":
+      if (!("heroSample" in copy)) throw new Error("Unexpected Career94 chapter");
+      return <Career94Blocks block={block} copy={copy} />;
+    case "profilePreview":
+    case "profileCases":
+    case "contextComparison":
+    case "stepRuler":
+    case "transformScore":
+    case "readingList":
+    case "evidenceScope": return <DiscBlocks block={block} locale={copy.locale} sample={copy.hero.secondaryCta} />;
     case "cards": return <Cards block={block} />;
     case "modules": return <figure className={local.modules} data-career-modules>
       <figcaption className={local.groupHeading}>{block.label}</figcaption>
@@ -111,12 +121,12 @@ function ChapterBlock({ block, copy, id, primaryCta }: {
     </div>;
     case "note": return <aside className={local.note}><strong>{block.title}</strong><p>{block.text}</p></aside>;
     case "links": return <ul className={local.links}>{block.items.map(item => <li key={item.href}><TextLink item={item} /></li>)}</ul>;
-    case "start": return <div className={local.startRow}><FlagshipPrimaryLink cta={{ ...primaryCta, testId: "free-assessment-start-mid" }} /></div>;
+    case "start": return <div className={local.startRow}><FlagshipPrimaryLink cta={{ ...primaryCta, testId: primaryCta.testId === "disc-entry" ? "disc-entry-mid" : "free-assessment-start-mid" }} /></div>;
   }
 }
 
 export function StructuredChapter({ chapter, copy, primaryCta }: {
-  chapter: Chapter; copy: Career94FlagshipContent; primaryCta: FlagshipPrimaryCta;
+  chapter: Chapter | DiscChapter; copy: Career94FlagshipContent | DiscFlagshipContent; primaryCta: FlagshipPrimaryCta;
 }) {
   return <div className={local.chapter}>
     <p className={local.lead}>{chapter.lead}</p>

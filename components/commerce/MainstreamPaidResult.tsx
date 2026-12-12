@@ -1,4 +1,6 @@
 "use client";
+import { DiscReport } from "@/components/disc60/DiscReport";
+import { discModel } from "@/components/disc60/model";
 import { findDiscProfileByCounts } from "@/components/result/disc/discPreviewProfiles";
 import { SavePaidReport } from "@/components/account/SavePaidReport";
 import { discPreviewLocales } from "@/components/result/disc/discPreviewLocale";
@@ -197,7 +199,7 @@ export function MainstreamPaidResult({ data, purchase, locale, children, preview
   });
   const discLabels:Record<string,[string,string,string]>={D:["主导","主導","Dominance"],I:["影响","影響","Influence"],S:["稳健","穩健","Steadiness"],C:["审慎","審慎","Conscientiousness"]};
   const label = (key:string) => scale === "DISC_BEHAVIOR" && discLabels[key] ? t(...discLabels[key]) : labels[key] ? t(...labels[key]) : /^T[1-9]$/.test(key) ? t(`候选类型 ${key.slice(1)}`,`候選型別 ${key.slice(1)}`,`Candidate type ${key.slice(1)}`) : key;
-  const liveDiscProfile = !preview && scale === "DISC_BEHAVIOR" ? findDiscProfileByCounts(scores) : undefined;
+  const liveDiscProfile = !preview && data.meta?.form_code !== "disc_likert_60" && scale === "DISC_BEHAVIOR" ? findDiscProfileByCounts(scores) : undefined;
   if (liveDiscProfile) discPreview = buildDiscDesignPreview({ counts: scores, profile: { headline: { [locale]: discPreviewLocales[locale].profiles[liveDiscProfile.id].headline } } }, locale, liveDiscProfile.artwork);
   const modelReference = readNonNegativeInteger(summary.model_reference_score);
   const liveReasoningPage = liveReasoning && (iqTotal === 30 || iqTotal === 40 || iqTotal === 52)
@@ -227,7 +229,9 @@ export function MainstreamPaidResult({ data, purchase, locale, children, preview
   const detailKey = scale === "IQ_INTELLIGENCE_QUOTIENT" ? "IQ_RAVEN" : scale;
   const standardIq = !preview && isIqScaleCode(scale);
   const sampleKey = ({MBTI:"mbti",BIG5_OCEAN:"big5",ENNEAGRAM:"enneagram",IQ_RAVEN:"iq52",IQ_INTELLIGENCE_QUOTIENT:"iq52",EQ_60:"eq",JUNG_ARCHETYPES:"archetypes",JUNG_COGNITIVE_FUNCTIONS:"cognitive",DISC_BEHAVIOR:"disc"} as Record<string,string>)[scale];
-  const samplePath = preview && previewSampleHref ? previewSampleHref
+  const v2 = scale==="DISC_BEHAVIOR" && data.meta?.form_code==="disc_likert_60";
+  const v2Data = v2 ? discModel.safeParse(raw?.disc).data : undefined;
+  const samplePath = v2 ? `/${locale}/reports/samples/disc?version=2` : preview && previewSampleHref ? previewSampleHref
     : `/${locale}/reports/samples/${sampleKey}${scale === "DISC_BEHAVIOR" && sampleResultId ? `?result=${encodeURIComponent(sampleResultId)}` : ""}`;
   const durationMs = readNonNegativeInteger(summary.duration_ms) ?? undefined;
   const showIqPurchaseFirst = standardIq && iqTotal === 52;
@@ -244,7 +248,7 @@ export function MainstreamPaidResult({ data, purchase, locale, children, preview
         <p className={styles.eyebrow}>{t("从结果线索，到日常应用", "從結果線索，到日常應用", "FROM RESULTS TO EVERYDAY LIFE")}</p>
         <h2 id="paid-report-heading">{t(...name)} · {t("深度报告", "深度報告", "Full report")}</h2>
         <p className={styles.offerIntro}>{t("不止看见分数，更理解它与你的生活有什么联系。", "不只看見分數，更理解它與你的生活有什麼聯繫。", "Go beyond the scores and explore what they mean in everyday life.")}</p>
-        <ul className={styles.benefits}>{(sections[scale === "IQ_INTELLIGENCE_QUOTIENT" ? "IQ_RAVEN" : scale] ?? []).map((copy,i)=><li key={i}>{i ? <BookOpen size={24}/> : <BarChart3 size={24}/>}<div><strong>{t(...copy)}</strong><p>{t(...benefitDetails[scale === "IQ_INTELLIGENCE_QUOTIENT" ? "IQ_RAVEN" : scale][i])}</p></div></li>)}</ul>
+        <ul className={styles.benefits}>{(sections[scale === "IQ_INTELLIGENCE_QUOTIENT" ? "IQ_RAVEN" : scale] ?? []).map((copy,i)=><li key={i}>{i ? <BookOpen size={24}/> : <BarChart3 size={24}/>}<div><strong>{t(...copy)}</strong><p>{v2 && i===0 ? t("结合四项行为频率，回顾最近的合作经历。","對照四項行為頻率，回顧近期的合作經驗。","Use the four frequency scores to reflect on a recent collaboration.") : t(...benefitDetails[scale === "IQ_INTELLIGENCE_QUOTIENT" ? "IQ_RAVEN" : scale][i])}</p></div></li>)}</ul>
         <div id={offer ? "unlock-payment-options" : undefined} tabIndex={offer ? -1 : undefined} className={styles.purchaseSlot}>
         {preview ? <><p className={styles.scoreNote}>{t("本地样式预览 · 模拟分数 · 不创建订单", "本機樣式預覽 · 模擬分數 · 不建立訂單", "Local design preview · synthetic scores · no orders")}</p>{[t("微信支付 · ¥2.99", "微信支付 · ¥2.99", "WeChat Pay · ¥2.99"),t("支付宝 · ¥2.99", "支付寶 · ¥2.99", "Alipay · ¥2.99"),t("海外银行卡 · US$2.99", "海外銀行卡 · US$2.99", "International card · US$2.99")].map(label=><button key={label} disabled className="my-2">{label}</button>)}</> : existing ? <p role="status">{purchase.payment_state === "refunded" ? t("此订单已退款，付费报告访问已停止。", "此訂單已退款，付費報告存取已停止。", "This order was refunded. Access to the paid report has ended.") : t("此报告已有订单，可查看支付和退款进度。", "此報告已有訂單，可查看付款與退款進度。", "This report has an existing order. Check its payment or refund status.")}{" "}<Link className="underline" href={`/${locale}/pay/${["created", "pending"].includes(purchase.payment_state ?? "") ? "resume" : "wait"}?order_no=${encodeURIComponent(purchase.order_no!)}`}>{["created", "pending"].includes(purchase.payment_state ?? "") ? t("继续当前订单支付", "繼續支付原訂單", "Continue payment") : t("查看订单", "查看訂單", "View order")}</Link></p>
           : purchase.offers.length ? <Career94Checkout locale={locale === "en" ? "en" : "zh"} displayLocale={locale} attemptId={purchase.attempt_id} offers={purchase.offers} onPaymentClick={offer ? () => observe("payment_clicked") : undefined} />
@@ -258,7 +262,10 @@ export function MainstreamPaidResult({ data, purchase, locale, children, preview
     <MobileReportPurchaseEntry offer={offer} locale={locale} onClick={() => observe("entry_clicked")} />
   </div>;
   return <><div className={standardIq ? "w-full" : paid ? (scale === "JUNG_ARCHETYPES" && locale === "zh" ? "w-full space-y-6" : "mx-auto max-w-6xl px-4 py-8") : styles.page} data-result-visible-root data-testid="mainstream-paid-result" ref={root}>
-    {paid ? <>{!preview && <SavePaidReport attemptId={purchase.attempt_id} locale={locale} />}{children}</> : showIqPurchaseFirst ? (
+    {paid ? <>{!preview && <SavePaidReport attemptId={purchase.attempt_id} locale={locale} />}{children}</> : v2 ? <div className={styles.shell}>
+        <DiscReport mode="free" payload={v2Data} locale={locale}/>
+        {v2Data && (existing || v2Data.quality.level!=="low_information") && purchaseSection}
+      </div> : showIqPurchaseFirst ? (
       <div className={styles.page} data-testid="iq52-unlock-first">
         <div className={styles.shell}>
           <section className={styles.iqUnlockScore} aria-labelledby="iq-unlock-score-heading" data-testid="iq52-score-card">
