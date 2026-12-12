@@ -120,3 +120,25 @@ for (const width of [1440, 390]) {
     expect(clear).toBe(true);
   });
 }
+
+test("Big Five preview keeps keyboard focus, selection and panel label in sync", async ({ page }) => {
+  await page.goto("/zh/tests/big-five-personality-test-ocean-model");
+  const selected = page.locator('[data-profile-tabs] [aria-selected="true"]');
+  const panel = page.locator("#big5-contrast");
+  await page.locator("#big5-tab-E").click();
+  for (const [key, axis] of [
+    ["ArrowLeft", "O"],
+    ["ArrowRight", "E"],
+    ["ArrowRight", "C"],
+    ["End", "O"],
+    ["Home", "E"],
+    ["Escape", "E"],
+  ]) {
+    await page.keyboard.press(key);
+    const id = `big5-tab-${axis}`;
+    await expect(selected).toHaveId(id);
+    await expect(selected).toBeFocused();
+    await expect(selected).toHaveAttribute("tabindex", "0");
+    await expect(panel).toHaveAttribute("aria-labelledby", id);
+  }
+});
