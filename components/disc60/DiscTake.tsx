@@ -69,6 +69,7 @@ function Session({ locale, first = false }: Props & { first?: boolean }) {
   const storageKey = key(locale);
   const [draft, setDraft] = useState<Draft>();
   const [inline, setInline] = useState(false);
+  const [blocked, setBlocked] = useState(false);
   const [lost, setLost] = useState(false);
   const [unavailable, setUnavailable] = useState(false);
   const [missing, setMissing] = useState(false);
@@ -105,6 +106,15 @@ function Session({ locale, first = false }: Props & { first?: boolean }) {
     const restore = async () => {
       const id = ++generation;
       const raw = identity();
+      // Both the submission and the private result must resolve the same anonymous ID.
+      const unstable = !raw || raw !== identity();
+      setBlocked(unstable);
+      if (unstable) {
+        owner.current = null;
+        current.current = undefined;
+        setDraft(undefined);
+        return;
+      }
       const persistent = isAccountSession() || Boolean(careerGuestHeaders()["X-Career-Guest-Token"]);
       const binding = persistent ? await fingerprint(raw).catch(() => "") : "";
       if (!persistent) setUnavailable(true);
@@ -192,6 +202,7 @@ function Session({ locale, first = false }: Props & { first?: boolean }) {
   }
   function pick(id: string, value: string) {
     if (!draft || lock.current || (landing && count)) return;
+    if (owner.current !== identity()) { setBlocked(true); return; }
     const saved = update({ answers: { ...draft.answers, [id]: value }, handoff: landing });
     if (!count) record(locale, "start");
     if (landing) {
@@ -253,6 +264,11 @@ function Session({ locale, first = false }: Props & { first?: boolean }) {
     }}>{t("清空并重新开始", "Clear answers and restart", "清除並重新開始")}</button>
   </div> : <button data-testid="disc60-restart" className={styles.secondary} onClick={() => setConfirm(true)}>{t("重新开始", "Start over", "重新開始")}</button>);
 
+  if (blocked) return <p role="alert">{t(
+    "无法保持匿名身份。请允许本站使用本地存储或 Cookie 后刷新，再开始作答。",
+    "To keep your results private, allow local storage or cookies for this site and reload before starting.",
+    "無法維持匿名身分。請允許本站使用本機儲存空間或 Cookie，重新整理後再開始作答。"
+  )}</p>;
   return <div ref={panel} className={styles.panel} data-testid={landing ? "disc60-first" : "disc60-take"} data-stage={landing ? "welcome" : "answer"}>
     {lost && <p role="alert">{t("进度已过期或不适用于当前身份，请重新作答。", "Saved progress expired or is unavailable in this session. Please start again.", "作答進度已過期或不適用於目前的帳號，請重新作答。")}</p>}
     {unavailable && <p role="alert">{t("暂时无法保存进度，刷新会丢失回答。", "Storage is unavailable. Reloading will discard your answers.", "目前無法儲存進度，重新整理會清除答案。")}</p>}

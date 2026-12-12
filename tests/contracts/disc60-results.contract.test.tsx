@@ -28,3 +28,25 @@ it("rejects drift between the profile, score and raw values",()=>{
   for (const change of [{profile_id:"single-d"},{raw_sums:{...p.raw_sums,I:61}},{scores_100:{...p.scores_100,C:99}},{form_version:"1.0.0"}])
     expect(discModel.safeParse({...p,...change}).success).toBe(false);
 });
+
+it("separates exact ties from nearby scores in every language", () => {
+  for (const [values, headings] of [
+    [[60,60,50,40], ["同分最高","Joint highest","同分最高"]],
+    [[60,60,57,40], ["得分接近","Close scores","得分接近"]],
+    [[60,60,60,60], ["四项同分","All four scores are equal","四項同分"]],
+    [[60,59,58,57], ["四个方向差距较小","Four closely spaced scores","四個方向分數接近"]],
+  ] as const) {
+    const axes = ["D","I","S","C"];
+    const raw_sums = Object.fromEntries(axes.map((k,i)=>[k,values[i]]));
+    const interpretation_leaders = axes.filter(k=>raw_sums[k]>=57);
+    const payload = {...samples["single-d"], raw_sums, interpretation_leaders,
+      exact_leaders:axes.filter(k=>raw_sums[k]===60),
+      profile_id:"tied-"+interpretation_leaders.join("-").toLowerCase(),
+      scores_100:Object.fromEntries(axes.map(k=>[k,(raw_sums[k]-15)*100/60]))};
+    (["zh","en","zh-TW"] as const).forEach((locale,i)=>{
+      const html=renderToStaticMarkup(<DiscReport mode="free" locale={locale} payload={payload}/>);
+      expect(html).toContain(headings[i]);
+      expect(html).not.toMatch(/[-−]0\.0\b/);
+    });
+  }
+});

@@ -107,3 +107,16 @@ it("discards a pending replay if the private guest key rotates independently", a
   expect(screen.queryByTestId("disc60-retry")).toBeNull();
   expect(sessionStorage.getItem(key("en"))).toBeNull();
 });
+
+it("does not offer a false start when neither anonymous ID store works", async () => {
+  const cookie = vi.spyOn(document, "cookie", "get").mockReturnValue("");
+  const local = vi.spyOn(Storage.prototype, "getItem").mockReturnValue(null);
+  try {
+    render(<DiscFirstQuestion locale="en" />);
+    expect(await screen.findByRole("alert")).toHaveTextContent("allow local storage or cookies");
+    expect(screen.queryByRole("radio")).toBeNull();
+  } finally {
+    cookie.mockRestore();
+    local.mockRestore();
+  }
+});
