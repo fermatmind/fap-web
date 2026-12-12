@@ -33,3 +33,22 @@ export const samples = [
     conditions: ["看重可见工作成效", "看重学习支持"],
   },
 ] as const;
+
+export const zhHeroSample = {
+  locale: "zh", axisLabels, samples,
+  labels: {
+    title: "结果样例",
+    switcher: "切换虚构结果样例",
+    interest: "兴趣底色：",
+    code: "三字代码",
+    fiction: "虚构示例",
+    free: "免费基础可见",
+    candidates: "初步候选方向",
+    top: "核心活动兴趣 Top 3",
+    remaining: "其余三维：",
+    deep: "深度报告展开（可选）",
+    filter: "候选按活动兴趣筛选",
+    style: "工作方式偏好",
+    conditions: "必核条件与底线",
+  },
+} as const;

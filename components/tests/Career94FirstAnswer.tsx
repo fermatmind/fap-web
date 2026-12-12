@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { handoffCareer94FirstAnswer, hasCareer94Draft } from "@/lib/career/career94Draft";
-import type { Career94Answer, Career94FirstQuestion } from "@/lib/career/career94FirstQuestion";
+import type { Career94FirstQuestion } from "@/lib/career/career94FirstQuestion";
 import { trackEvent } from "@/lib/analytics";
 import { QuizTakeProgress } from "@/components/quiz/QuizTakeHeaderV2";
 import { V2LikertScale } from "@/components/quiz/immersive/V2LikertScale";
@@ -26,7 +26,7 @@ export function Career94FirstAnswer({ question, href, progress, hint, resume }: 
     return () => window.removeEventListener("pageshow", update);
   }, []);
 
-  function choose(answer: Career94Answer) {
+  function choose(answer: number) {
     if (!hasCareer94Draft()) handoffCareer94FirstAnswer(question.id, answer);
     trackEvent("start_click", {});
     router.push(href);
@@ -42,7 +42,6 @@ export function Career94FirstAnswer({ question, href, progress, hint, resume }: 
         questionId={question.id} options={question.anchors.map((text, index) => ({ code: String(index + 1), text }))}
         onChange={code => choose(Number(code))} />
       <p data-holland-inline-instruction>{hint}</p>
-      <button className={styles.inlineLink} type="button" onClick={() => choose(null)}>{question.skip}</button>
     </div>}
   </section>;
 }

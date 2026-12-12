@@ -1,23 +1,25 @@
-import { ArrowDown, ArrowRight, CalendarDays, Check, ClipboardList, FileChartColumn, GitCompareArrows, ListChecks, TriangleAlert, Workflow } from "lucide-react";
-import { career94SyntheticInterest, career94SyntheticMethodExample, career94SyntheticProfile } from "@/lib/career/career94SyntheticSample";
-import { careerAssets } from "@/components/career/result-v2/reportData";
-import { certifiedTasks, freeSelection } from "@/components/career/result-v2/engine";
-import { fromCareerProfile } from "@/components/career/result-v2/model";
+import { Career94Blocks } from "./Career94Blocks";
+import { ArrowRight, ClipboardList, FileChartColumn, GitCompareArrows, ListChecks, Workflow } from "lucide-react";
 import type { FlagshipBlock, Career94FlagshipContent, FlagshipPrimaryCta, Chapter } from "@/content/tests/flagship/schema";
+import { FlagshipCardVisual, FlagshipScoreBands, FlagshipTrend } from "./FlagshipVisuals";
+import { AllocationChart, ArchitectureIcon, CountScale, FlowConnector } from "./EditorialSvg";
+import { HistoryPortraitGrid } from "./HistoryPortraitGrid";
 import { FlagshipTextLink as TextLink, FlagshipPrimaryLink } from "../FlagshipHero";
 import local from "@/components/tests/career94-rebuild.module.css";
 
 type CardsBlock = Extract<FlagshipBlock, { type: "cards" }>;
 type Card = CardsBlock["items"][number];
-type Candidate = { slug: string; name: string; task?: string };
-
 function Fields({ fields }: { fields: NonNullable<Card["fields"]> }) {
   return <dl className={local.fields}>{fields.map(({ label, text }) => <div key={label}><dt>{label}</dt><dd>{text}</dd></div>)}</dl>;
 }
 
-function CardContent({ item }: { item: Card }) {
+function CardContent({ item, activity = false }: { item: Card; activity?: boolean }) {
+  const [axis, axisLabel] = activity ? item.badge?.split(" · ") ?? [] : [];
   return <>
-    {item.badge && <span className={local.badge}>{item.badge}</span>}
+    {item.visual && <FlagshipCardVisual visual={item.visual} />}
+    {item.badge && (axis && axisLabel
+      ? <span className={local.axisBadge}><b>{axis}</b>{axisLabel}</span>
+      : <span className={local.badge}>{item.badge}</span>)}
     {item.chips && <div className={local.chips}>{item.chips.map(chip => <span key={chip.label} data-tone={chip.tone}>{chip.label}</span>)}</div>}
     <h3>{item.title}</h3>
     {item.text && <p>{item.text}</p>}
@@ -32,10 +34,12 @@ function Cards({ block }: { block: CardsBlock }) {
   const { variant = "standard", columns, items } = block;
   const columnCount = variant === "steps" ? items.length : columns;
   const List = variant === "steps" || variant === "days" ? "ol" : "ul";
-  return <div className={local.cardGroup} data-career-group={variant}>
+  return <div id={variant === "jobs" ? "career-trial-jobs" : undefined} className={local.cardGroup} data-career-group={variant} tabIndex={variant === "jobs" ? 0 : undefined} role={variant === "jobs" ? "region" : undefined} aria-label={variant === "jobs" ? block.title : undefined}>
     {block.title && <h3 className={local.groupHeading}>{block.title}</h3>}
     {block.caption && <p className={local.caption}>{block.caption}</p>}
-    <List className={local.grid} data-columns={columnCount} data-variant={variant}>
+    <List className={local.grid} data-columns={columnCount} data-variant={variant}
+      data-flagship-dimension-rail={variant === "activities" ? "activities" : undefined}
+      tabIndex={variant === "activities" ? 0 : undefined} aria-label={variant === "activities" ? block.title : undefined}>
       {items.map((item, index) => {
         const Icon = taskIcons[index % taskIcons.length];
         return <li key={item.title} className={local.card}>
@@ -44,115 +48,54 @@ function Cards({ block }: { block: CardsBlock }) {
             {item.interestCode && <span className={local.interestBadge} data-career-interest-code title="RIASEC">{item.interestCode.join("·")}</span>}
           </div>}
           {variant === "steps" && <span className={local.stepNumber} aria-hidden="true">{index + 1}</span>}
-          <CardContent item={item} />
+          <CardContent item={item} activity={variant === "activities"} />
         </li>;
       })}
     </List>
   </div>;
 }
 
-function Scores({ scores, labels }: {
-  scores: ReturnType<typeof career94SyntheticInterest>["scores"];
-  labels: readonly string[];
-}) {
-  const axes = ["R", "I", "A", "S", "E", "C"];
-  return <ul className={local.scoreList}>{scores.map(({ axis, score }) => <li key={axis} data-letter={axis}>
-    <span><i>{axis}</i>{labels[axes.indexOf(axis)]}</span>
-    <span className={local.track} aria-hidden="true"><span style={{ width: `${score}%` }} /></span>
-    <b>{score}</b>
-  </li>)}</ul>;
-}
-
-function CandidateCards({ candidates }: { candidates: readonly Candidate[] }) {
-  return <ul className={local.candidates}>{candidates.map(candidate => <li key={candidate.slug}>
-    <strong>{candidate.name}</strong>{candidate.task && <span>{candidate.task}</span>}
-  </li>)}</ul>;
-}
-
-function DeepPreview({ preview }: { preview: Extract<FlagshipBlock, { type: "sample" }>["deep"] }) {
-  const { axes, context } = career94SyntheticProfile();
-  return <article className={`${local.card} ${local.optionalCard}`} data-career-deep-preview>
-    <h3>{preview.title}</h3>
-    <div className={local.deepModules}>
-      <div className={local.deepPanel}>
-        <h4>{preview.style.title}</h4>
-        <ul className={local.miniSpectra}>
-          {preview.style.axes.map(({ axis, label, ends }) => {
-            const { score } = axes.style[axis];
-            return <li key={axis}>
-              <p><span>{label}</span><strong>{score}</strong></p>
-              <div className={local.spectrumTrack} aria-hidden="true"><span style={{ left: `${score}%` }} /></div>
-              <div className={local.spectrumEnds}><span>{ends[0]}</span><span>{ends[1]}</span></div>
-            </li>;
-          })}
-        </ul>
-      </div>
-      <div className={local.deepPanel}>
-        <h4>{preview.conditions.title}</h4>
-        <ul className={local.conditionChips}>
-          {preview.conditions.axes.map(({ axis, label }) => <li key={axis} data-tone="preference">
-            <Check size={15} strokeWidth={2.5} aria-hidden="true" />{label} <strong>{axes.value[axis].score}</strong>
-          </li>)}
-          {context.night_shifts === "cannot" && <li data-tone="constraint">
-            <TriangleAlert size={15} aria-hidden="true" />{preview.conditions.constraint}
-          </li>}
-        </ul>
-      </div>
-      <div className={local.planPreview}>
-        <CalendarDays size={19} aria-hidden="true" />
-        <div><h4>{preview.plan.label}</h4><p>{preview.plan.text}</p></div>
-      </div>
-    </div>
-  </article>;
-}
-
-function ChapterBlock({ block, copy, id, candidates, primaryCta }: {
-  block: FlagshipBlock; copy: Career94FlagshipContent; id: string; candidates: readonly Candidate[]; primaryCta: FlagshipPrimaryCta;
+function ChapterBlock({ block, copy, id, primaryCta }: {
+  block: FlagshipBlock; copy: Career94FlagshipContent; id: string; primaryCta: FlagshipPrimaryCta;
 }) {
   switch (block.type) {
+    case "sample":
+    case "spectra":
+    case "conditions":
+    case "formula": return <Career94Blocks block={block} copy={copy} />;
     case "cards": return <Cards block={block} />;
     case "modules": return <figure className={local.modules} data-career-modules>
       <figcaption className={local.groupHeading}>{block.label}</figcaption>
-      <div className={local.proportions} aria-hidden="true">{block.items.map(item => <span key={item.title} style={{ flex: item.count }} />)}</div>
+      <AllocationChart counts={block.items.map(item => item.count)} groups={block.groups ?? [{ size: block.items.length, label: block.label }]} />
       <ul className={local.grid} data-columns="4" data-variant="modules">{block.items.map(item => <li key={item.title} className={local.card}>
         <strong className={local.moduleCount}>{item.countLabel}</strong><CardContent item={item} />
       </li>)}</ul>
     </figure>;
-    case "spectra": {
-      const { style } = career94SyntheticProfile().axes;
-      return <div data-career-spectra>
-        <p className={local.caption}>{block.scale}</p>
-        <ul className={local.spectra}>{block.items.map(item => {
-          const score = style[item.axis].score;
-          return <li key={item.axis} className={local.card}>
-            <header><h3>{item.title}</h3><strong>{score}</strong></header>
-            <div className={local.spectrumEnds}><span>{item.ends[0]}</span><span>{item.ends[1]}</span></div>
-            <div className={local.spectrumTrack} aria-hidden="true"><span style={{ left: `${score}%` }} /></div>
-            <div className={local.scale} aria-hidden="true"><span>0</span><span>50</span><span>100</span></div>
-            <p>{item.text}</p>
-          </li>;
-        })}</ul>
-      </div>;
-    }
     case "funnel": return <div className={local.funnelLayout} data-career-funnel>
       <ol className={local.funnel}>{block.items.map((item, index) => <li key={item.title}>
-        <CardContent item={item} />
-        {index < block.items.length - 1 && <span className={local.funnelArrow}><ArrowDown size={17} aria-hidden="true" /></span>}
+        <div className={local.funnelIcon}><ArchitectureIcon kind={index === 0 ? "profile" : index === 1 ? "spectrum" : "target"} /></div>
+        <div><CardContent item={item} /></div>
+        {index < block.items.length - 1 && <span className={local.funnelArrow}><FlowConnector /></span>}
       </li>)}</ol>
       <ul className={local.sources}>{block.sources.map(item => <li className={local.card} key={item.title}><CardContent item={item} /></li>)}</ul>
     </div>;
-    case "formula": {
-      const { answers, mean, score } = career94SyntheticMethodExample();
-      return <figure className={local.formulaCard} data-career-formula>
-        <figcaption className={local.groupHeading}>{block.title}</figcaption>
-        <p className={local.formula}>{block.formula}</p>
-        <ol className={local.grid} data-columns="4" data-variant="formula">{answers.map(({ id: question, reverse, raw, value }) => <li key={question} className={local.calculationItem}>
-          <span>{question.slice(-3)} · {reverse ? block.reverse : block.direct}</span>
-          <strong>{reverse ? `6 − ${raw} = ${value}` : `${raw} → ${value}`}</strong>
-        </li>)}</ol>
-        <p className={local.formulaResult}>{block.mean} <b>{mean}</b><ArrowRight aria-hidden="true" size={19} />{block.unit} <b>{score}</b></p>
-      </figure>;
+    case "coverage": {
+      const maximum = Math.max(...block.items.map(({ count }) => count));
+      return <div className={local.coverage} data-career-coverage>
+        <p className={local.caption}>{block.scaleLabel}</p>
+        <ul className={local.grid} data-columns="3">{block.items.map((item, index) => <li key={item.title} className={local.card}>
+          <CountScale value={item.count} maximum={maximum} tone={index === 0 ? "forest" : index === 1 ? "teal" : "slate"} />
+          <strong className={local.moduleCount}>{new Intl.NumberFormat(copy.locale).format(item.count)}</strong>
+          <CardContent item={item} />
+        </li>)}</ul>
+      </div>;
     }
+    case "portraits": return <HistoryPortraitGrid locale={copy.locale} stories={block.items} />;
+    case "trend": return <FlagshipTrend block={block} />;
+    case "scoreBands": return <FlagshipScoreBands block={block} />;
+    case "featureLink": return <aside className={local.featureLink}>
+      <div><TextLink item={block.item} /><p>{block.description}</p></div><ArrowRight aria-hidden="true" size={22} />
+    </aside>;
     case "table": return <div className={local.tableFrame}>
       <div className={local.scroll} tabIndex={0} role="region" aria-labelledby={id} aria-describedby={`${id}-hint`} data-career-scroll>
         <table>
@@ -168,22 +111,6 @@ function ChapterBlock({ block, copy, id, candidates, primaryCta }: {
     </div>;
     case "note": return <aside className={local.note}><strong>{block.title}</strong><p>{block.text}</p></aside>;
     case "links": return <ul className={local.links}>{block.items.map(item => <li key={item.href}><TextLink item={item} /></li>)}</ul>;
-    case "sample": {
-      const { scores, code, tie } = career94SyntheticInterest();
-      return <div data-career-result-overview>
-        <p className={local.sampleIdentity}>{copy.samplePreview.example} · {copy.sampleCaption}</p>
-        <div className={local.grid} data-columns="2">
-          <article className={local.card}>
-            <h3>{block.free.title}</h3><p><strong>{code} · {tie.join("/")} {copy.samplePreview.tie}</strong></p>
-            <Scores scores={scores} labels={copy.sampleLabels} />
-            <p>{block.free.text}</p>
-            <strong className={local.candidateLabel}>{copy.samplePreview.candidates}</strong>
-            <CandidateCards candidates={candidates} />
-          </article>
-          <DeepPreview preview={block.deep} />
-        </div>
-      </div>;
-    }
     case "start": return <div className={local.startRow}><FlagshipPrimaryLink cta={{ ...primaryCta, testId: "free-assessment-start-mid" }} /></div>;
   }
 }
@@ -191,15 +118,9 @@ function ChapterBlock({ block, copy, id, candidates, primaryCta }: {
 export function StructuredChapter({ chapter, copy, primaryCta }: {
   chapter: Chapter; copy: Career94FlagshipContent; primaryCta: FlagshipPrimaryCta;
 }) {
-  const { interest } = fromCareerProfile(career94SyntheticProfile());
-  const candidates = chapter.blocks.some(block => block.type === "sample")
-    ? freeSelection(interest, careerAssets).map(job => ({
-      slug: job.slug, name: job.display_name_zh, task: certifiedTasks(job)[0],
-    }))
-    : [];
   return <div className={local.chapter}>
     <p className={local.lead}>{chapter.lead}</p>
     {chapter.blocks.map((block, index) => <ChapterBlock key={index} block={block} copy={copy}
-      id={`${chapter.id}-${index}`} candidates={candidates} primaryCta={primaryCta} />)}
+      id={`${chapter.id}-${index}`} primaryCta={primaryCta} />)}
   </div>;
 }

@@ -11,7 +11,7 @@ import { canonicalUrl } from "@/lib/site";
 import { FOOTER_SOCIAL_ITEMS } from "@/lib/ui/footerSocialIcons";
 import type { Career94FlagshipContent, ChapterHeading, FlagshipPrimaryCta, HollandFlagshipContent, Thirteen } from "@/content/tests/flagship/schema";
 import { HollandHeroReport } from "../HollandReportPreview";
-import { Career94ZhSample } from "../Career94ZhSample";
+import { Career94Sample } from "../Career94Sample";
 import { FlagshipHero } from "./FlagshipHero";
 import { FlagshipStickyBar } from "./FlagshipStickyBar";
 import { FlagshipFirstQuestionCard, type FlagshipFirstQuestion } from "./FlagshipFirstQuestionCard";
@@ -22,6 +22,9 @@ import { hollandSections } from "./sections/HollandVariants";
 import { StructuredChapter } from "./sections/StructuredChapter";
 import legacySample from "../career94-landing.module.css";
 import local from "../career94-rebuild.module.css";
+
+import { career94Delivery } from "@/lib/tests/flagshipLinks";
+import { validateCareer94 } from "@/lib/tests/flagshipValidation";
 
 type StartChoice = Pick<FlagshipPrimaryCta, "href" | "testId"> & {
   eventProperties?: FlagshipPrimaryCta["eventProperties"];
@@ -54,6 +57,7 @@ function CareerSchema({ copy }: { copy: Career94FlagshipContent }) {
 }
 
 export function FlagshipLandingShell(props: ShellProps) {
+  if (props.kind === "career94") validateCareer94(props.copy);
   const { copy, kind } = props;
   const isHolland = kind === "holland";
   const Root = isHolland ? "div" : "main";
@@ -62,7 +66,7 @@ export function FlagshipLandingShell(props: ShellProps) {
     testId: props.start?.testId, eventProperties: props.start?.eventProperties ?? {}, prefetch: false,
   } : { ...props.copy.start, testId: "free-assessment-start", unavailableLabel: props.copy.start.label, eventProperties: {} };
   const closing = <>
-    <FlagshipFaqSection faq={copy.faq} initiallyOpen={isHolland ? 3 : copy.faq.length}
+    <FlagshipFaqSection faq={copy.faq} initiallyOpen={isHolland || copy.locale === "zh" ? 3 : copy.faq.length}
       anchorPrefix={isHolland ? undefined : "career-faq"} />
     <FlagshipClosingCta {...copy.closing} id={isHolland ? "holland-start" : undefined}
       primaryCta={{ ...primaryCta, testId: isHolland ? undefined : "free-assessment-start-closing" }} />
@@ -100,7 +104,8 @@ export function FlagshipLandingShell(props: ShellProps) {
     {!isHolland && <CareerSchema copy={props.copy} />}
     <FlagshipHero kind={kind} copy={copy.hero} brand={copy.brand} primaryCta={primaryCta} preview={isHolland
       ? <HollandHeroReport locale={copy.locale} />
-      : <div className={`${legacySample.page} ${local.productionReport}`}><Career94ZhSample headingLevel={3} /></div>} />
+      : <div className={`${legacySample.page} ${local.productionReport}`}><Career94Sample data={props.copy.heroSample} headingLevel={3} /></div>} />
+    {!isHolland && career94Delivery(copy.locale).notice && <p className={iq.wrap}>{career94Delivery(copy.locale).notice}</p>}
     {firstQuestion && <FlagshipFirstQuestionCard handoff={firstQuestion} />}
     <FlagshipToc slots={slots} content={content} labels={{ navigation: copy.toc, sectionCount: count => `${count} ${copy.sections}` }} />
     {primaryCta.href && <FlagshipStickyBar href={primaryCta.href} name={copy.brand} label={primaryCta.label} eventProperties={primaryCta.eventProperties} />}

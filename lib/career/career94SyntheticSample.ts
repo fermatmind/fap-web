@@ -17,16 +17,14 @@ export function career94SyntheticProfile() {
 }
 
 export function career94SyntheticMethodExample() {
+  // A separate worked example using real question keys and mixed illustrative responses.
   const items = [
-    { id: "career_v1_044", reverse: false },
-    { id: "career_v1_049", reverse: false },
-    { id: "career_v1_054", reverse: true },
-    { id: "career_v1_059", reverse: true },
+    { id: "career_v1_044", reverse: false, raw: 4 },
+    { id: "career_v1_049", reverse: false, raw: 4 },
+    { id: "career_v1_054", reverse: true, raw: 3 },
+    { id: "career_v1_059", reverse: true, raw: 1 },
   ] as const;
-  const answers = items.map(({ id, reverse }) => {
-    const raw = fixture.answers[id];
-    return { id, reverse, raw, value: reverse ? 6 - raw : raw };
-  });
+  const answers = items.map(item => ({ ...item, value: item.reverse ? 6 - item.raw : item.raw }));
   const mean = answers.reduce((sum, item) => sum + item.value, 0) / answers.length;
-  return { answers, mean, score: career94SyntheticProfile().axes.style.method_discretion.score };
+  return { answers, mean, score: 25 * (mean - 1) };
 }

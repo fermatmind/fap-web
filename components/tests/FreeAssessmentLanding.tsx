@@ -1,3 +1,4 @@
+import { career94Delivery } from "@/lib/tests/flagshipLinks";
 import { career94SyntheticFirstQuestion as first } from "@/lib/career/career94SyntheticSample";
 import { LocalizedAssessmentLanding } from "@/components/tests/LocalizedAssessmentLanding";
 import { getLocalizedLanding } from "@/lib/tests/localized-landings";
@@ -44,24 +45,25 @@ export function FreeAssessmentLanding({ assessment, locale }: {
   locale: DisplayLocale;
 }) {
   const flagship = assessment === "career" ? career94FlagshipContent[locale] : undefined;
+  const delivery = career94Delivery(locale);
   if (flagship) {
-    const formLocale = locale === "zh" ? "zh-CN" : locale === "en" ? "en" : undefined;
-    const question = formLocale ? { id: first.id, text: first.text[formLocale], anchors: first.anchors[formLocale], skip: first.skip[formLocale] } : undefined;
+    const { formLocale } = delivery;
+    const question = { id: first.id, text: first.text[formLocale], anchors: first.anchors[formLocale], skip: first.skip[formLocale] };
     return <FlagshipLandingShell kind="career94" copy={flagship} question={question} />;
   }
   const takeLocale = locale === "zh-TW" ? "zh" : locale;
   if (locale !== "zh") {
     const english = locale === "en";
     const career = assessment === "career";
-    const formPath = career ? "/career/assessment" : freeAssessmentCopy("archetypes", locale).path;
+    const takeHref = career ? delivery.start : `/${takeLocale}${freeAssessmentCopy("archetypes", locale).path}/take`;
     const label = career
       ? (english ? "Start the free career test" : "免費開始職涯測驗")
       : (english ? "Start the 48-question test" : "開始 48 題原型測驗");
     const entryNote = locale === "zh-TW" ? (career
-      ? "目前作答頁與完整興趣報告範例使用簡體中文。"
+      ? delivery.notice
       : "目前作答頁使用簡體中文，本站提供繁體中文報告範例。") : undefined;
     return <main><LocalizedAssessmentLanding kind={assessment} locale={locale} entryNote={entryNote}
-      entries={[{href: `/${takeLocale}${formPath}/take`, label, testId: career ? "free-assessment-start" : "free-assessment-start-archetypes"}]}/>
+      entries={[{href: takeHref, label, testId: career ? "free-assessment-start" : "free-assessment-start-archetypes"}]}/>
     </main>;
   }
 

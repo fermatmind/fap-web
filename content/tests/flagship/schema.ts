@@ -1,19 +1,31 @@
 import type { DisplayLocale } from "@/lib/i18n/locales";
 
-export type FlagshipLink = { label: string; href: string };
+export type FlagshipLink = { label: string; href: string; purpose?: "editorial" | "careerSample" | "careerStart" };
 type Field = { label: string; text: string };
-type InterestAxis = "R" | "I" | "A" | "S" | "E" | "C";
+export type InterestAxis = "R" | "I" | "A" | "S" | "E" | "C";
+export type ChartInterval = readonly [number, number];
 type InterestCode = readonly [InterestAxis, InterestAxis] | Three<InterestAxis>;
 type StyleAxis = "coordination" | "method_discretion" | "task_switching" | "external_contact" | "physical_activity";
 export type FlagshipCard = {
   title: string; text?: string; badge?: string; fields?: readonly Field[]; link?: FlagshipLink;
   chips?: readonly { label: string; tone: "preference" | "constraint" }[];
   interestCode?: InterestCode;
+  visual?: FlagshipVisual;
 };
 type MiniSpectrum = { axis: StyleAxis; label: string; ends: readonly [string, string] };
-type ScoredCondition = { axis: "predictable_hours" | "stable_income"; label: string };
+export type ConditionAxis = "predictable_hours" | "stable_income" | "learning_support" | "visible_benefit" | "advancement_path" | "flexible_location";
+type ScoredCondition = { axis: ConditionAxis; label: string };
+export type PortraitEvidence =
+  | { mode: "documentedActivity"; evidenceId: `e${number}` }
+  | { mode: "historicalEstimate"; evidenceId: "cox-1926" };
+export type FlagshipPortrait = { personId: string; evidenceId: `e${number}`; activity: string; interest: string };
+export type FlagshipMeter = { label: string; shortLabel?: string; value: number; tone?: "warm" | "green"; display?: string; ci?: ChartInterval };
+export type FlagshipVisual =
+  | { kind: "bars"; label: string; maximum: number; values: readonly FlagshipMeter[] }
+  | { kind: "profile"; label: string; points: readonly { axis: InterestAxis; value: number }[]; tie?: { axes: readonly [InterestAxis, InterestAxis]; label: string }; flat?: string }
+  | { kind: "status"; label: string; items: readonly { text: string; tone: "preference" | "constraint" }[]; diagram?: { rows: readonly [string, string, string]; states: readonly [string, string] } };
 type Cell = string | FlagshipLink;
-type Group = "standard" | "jobs" | "tradeoffs" | "compare" | "evidence" | "days" | "workshop" | "darkAccent";
+type Group = "activities" | "standard" | "jobs" | "tradeoffs" | "compare" | "evidence" | "days" | "workshop" | "darkAccent";
 type StepCards =
   | { type: "cards"; variant: "steps"; title?: string; caption?: string; columns: 3; items: readonly [FlagshipCard, FlagshipCard, FlagshipCard] }
   | { type: "cards"; variant: "steps"; title?: string; caption?: string; columns: 4; items: readonly [FlagshipCard, FlagshipCard, FlagshipCard, FlagshipCard] };
@@ -21,17 +33,23 @@ type StepCards =
 export type FlagshipBlock =
   | StepCards
   | { type: "cards"; items: readonly FlagshipCard[]; columns: 1 | 2 | 3 | 4; variant?: Group; title?: string; caption?: string }
-  | { type: "modules"; items: readonly (FlagshipCard & { count: number; countLabel: string })[]; label: string }
+  | { type: "modules"; items: readonly (FlagshipCard & { count: number; countLabel: string })[]; label: string; groups?: readonly { size: number; label: string; patterned?: boolean }[] }
   | { type: "spectra"; items: readonly (FlagshipCard & { axis: StyleAxis; ends: readonly [string, string] })[]; scale: string }
   | { type: "funnel"; items: Three<FlagshipCard>; sources: readonly FlagshipCard[] }
-  | { type: "formula"; title: string; formula: string; reverse: string; direct: string; mean: string; unit: string }
+  | { type: "portraits"; items: readonly FlagshipPortrait[] }
+  | { type: "conditions"; title: string; caption: string; items: readonly (ScoredCondition & { text: string })[] }
+  | { type: "trend"; researchTitle: string; scenarioTitle: string; title: string; caption: string; source: FlagshipLink; points: readonly { label: string; axisLabel?: string; value: number; ci?: ChartInterval }[]; range?: ChartInterval; ticks?: readonly number[]; highlight?: { index: number; label: string }; scenario: readonly { label: string; detail: string }[] }
+  | { type: "scoreBands"; title: string; caption: string; marker: number; markerLabel: string; breakLabel?: string; bands: readonly { end: number; label: string; text: string }[] }
+  | { type: "featureLink"; item: FlagshipLink; description: string }
+  | { type: "formula"; title: string; formula: string; reverse: string; direct: string; mean: string; unit: string; graphics?: { reversal: string; profileTitle: string; profileLabels: readonly [string, string]; profileNote: string; compareSlug: "industrial-engineers" } }
+  | { type: "coverage"; scaleLabel: string; items: Three<{ count: number; title: string; text: string }> }
   | { type: "table"; title: string; columns: readonly string[]; rows: readonly (readonly Cell[])[] }
   | { type: "note"; title: string; text: string }
   | { type: "links"; items: readonly FlagshipLink[] }
-  | { type: "sample"; free: FlagshipCard; deep: {
+  | { type: "sample"; free: FlagshipCard & { text: string }; trials: { title: string; items: readonly FlagshipCard[] }; deep: {
     title: string;
-    style: { title: string; axes: readonly [MiniSpectrum, MiniSpectrum] };
-    conditions: { title: string; axes: readonly [ScoredCondition, ScoredCondition]; constraint: string };
+    style: { title: string; axes: readonly [MiniSpectrum, MiniSpectrum, MiniSpectrum, MiniSpectrum, MiniSpectrum] };
+    conditions: { title: string; axes: readonly [ScoredCondition, ScoredCondition, ScoredCondition, ScoredCondition, ScoredCondition, ScoredCondition]; constraint: string };
     plan: Field;
   } }
   | { type: "start" };
@@ -51,15 +69,15 @@ type ChapterData<V extends ChapterVariant | "faq", B extends FlagshipBlock["type
 export type StructuredChapters = readonly [
   ChapterData<"resultShowcase", "sample" | "note" | "links">,
   ChapterData<"structure", StandardBlocks | "modules">,
-  ChapterData<"dimensionSpectrum", "spectra" | "note" | "links">,
+  ChapterData<"dimensionSpectrum", "spectra" | "conditions" | StandardBlocks>,
   ChapterData<"framework", "funnel" | "links">,
   ChapterData<"comparisonCards", StandardBlocks>,
-  ChapterData<"showcaseGrid", StandardBlocks>,
-  ChapterData<"scoring", StandardBlocks | "formula">,
-  ChapterData<"stageComparison", StandardBlocks>,
-  ChapterData<"toolsCompare", StandardBlocks | "table">,
+  ChapterData<"showcaseGrid", StandardBlocks | "portraits">,
+  ChapterData<"scoring", StandardBlocks | "formula" | "coverage">,
+  ChapterData<"stageComparison", StandardBlocks | "trend">,
+  ChapterData<"toolsCompare", StandardBlocks | "table" | "featureLink">,
   ChapterData<"steps", "cards" | "start" | "links">,
-  ChapterData<"evidenceBoundary", StandardBlocks>,
+  ChapterData<"evidenceBoundary", StandardBlocks | "scoreBands">,
   ChapterData<"actionPlan", StandardBlocks>,
   ChapterData<"faq">,
 ];
@@ -80,7 +98,20 @@ export type FlagshipHeroCopy<Badges extends readonly string[] = Three<string>> =
 export type FlagshipPrimaryCta = { href: string | null; label: string; unavailableLabel: string; testId?: string; eventProperties: Record<string, string>; prefetch?: false };
 
 
+export type Career94HeroSample = {
+  locale: DisplayLocale;
+  axisLabels: Record<InterestAxis, readonly [string, string]>;
+  samples: Three<{
+    label: string; interest: string;
+    scores: readonly (readonly [InterestAxis, number])[];
+    candidates: readonly (readonly [string, string])[];
+    style: readonly string[]; conditions: readonly string[];
+  }>;
+  labels: Record<"title" | "switcher" | "interest" | "code" | "fiction" | "free" | "candidates" |
+    "top" | "remaining" | "deep" | "filter" | "style" | "conditions", string>;
+};
 export type Career94FlagshipContent = {
+  heroSample: Career94HeroSample;
   locale: DisplayLocale;
   language: string;
   brand: string;
