@@ -9,6 +9,18 @@ vi.mock("@/lib/analytics", () => ({ trackEvent: vi.fn() }));
 vi.mock("next/navigation", () => ({ useRouter: () => ({ push: vi.fn() }) }));
 
 describe("Career94 landing page", () => {
+  it("carries a Taiwan first answer across the document boundary without creating a draft", async () => {
+    sessionStorage.clear();
+    const before = await import("@/lib/career/career94Draft");
+    before.handoffCareer94FirstAnswer("career_v1_001", 4, true);
+    expect(before.hasCareer94Draft()).toBe(false);
+    vi.resetModules();
+    const after = await import("@/lib/career/career94Draft");
+    expect(after.consumeCareer94FirstAnswer()).toEqual({ id: "career_v1_001", answer: 4 });
+    expect(after.consumeCareer94FirstAnswer()).toBeUndefined();
+    expect(after.hasCareer94Draft()).toBe(false);
+  });
+
   it("keeps the mainland CTA, chapter order, clean links, first item and FAQ in the public HTML", () => {
     const { container } = render(<FreeAssessmentLanding assessment="career" locale="zh" />);
     const main = container.querySelector("main")!;
@@ -160,16 +172,18 @@ describe("Career94 landing page", () => {
 
   it.each(["en", "zh-TW"] as const)("keeps the correct Career94 and sole Jung form in %s", locale => {
     const takeLocale = locale === "zh-TW" ? "zh" : locale;
-    for (const [assessment, expected] of [
-      ["career", "/career/assessment/take"],
-      ["jung", "/tests/jung-archetypes/take"],
-    ] as const) {
-      const landing = FreeAssessmentLanding({assessment, locale});
-      const child: unknown = landing.props.children;
-      expect(isValidElement(child)).toBe(true);
-      const {entries, entryNote} = (child as ReactElement<{entries: Entry[]; entryNote?: string}>).props;
-      expect(entries.map(entry => entry.href)).toEqual([`/${takeLocale}${expected}`]);
-      if (locale === "zh-TW") expect(entryNote).toContain("簡體中文");
-    }
+    const career = render(<FreeAssessmentLanding assessment="career" locale={locale} />);
+    expect(career.getByTestId("free-assessment-start")).toHaveAttribute("href", `/${takeLocale}/career/assessment/take`);
+    expect(career.container.querySelector('[data-career-hero] a[href$="/reports/samples/career94"]'))
+      .toHaveAttribute("href", `/${locale}/reports/samples/career94`);
+    if (locale === "zh-TW") expect(career.getByTestId("free-assessment-start")).toHaveTextContent("簡體中文");
+    career.unmount();
+
+    const jung = FreeAssessmentLanding({ assessment: "jung", locale });
+    const child: unknown = jung.props.children;
+    expect(isValidElement(child)).toBe(true);
+    const { entries, entryNote } = (child as ReactElement<{ entries: Entry[]; entryNote?: string }>).props;
+    expect(entries.map(entry => entry.href)).toEqual([`/${takeLocale}/tests/jung-archetypes/take`]);
+    if (locale === "zh-TW") expect(entryNote).toContain("簡體中文");
   });
 });

@@ -7,7 +7,7 @@ import { assessmentLandingKind, getLocalizedLanding } from "@/lib/tests/localize
 import { loadMbtiLandingPublicSample } from "@/lib/mbti/landingReportSample";
 import { AssessmentEditorialLanding } from "@/components/tests/AssessmentEditorialLanding";
 import { mbtiLandingFaq, mbtiLandingTitle } from "@/lib/tests/assessmentLandingEditorial";
-import { FlagshipLandingShell } from "@/components/tests/flagship/FlagshipLandingShell";
+import { HollandFlagshipLanding } from "@/components/tests/flagship/HollandFlagshipLanding";
 import { FlagshipFaqSchema } from "@/components/tests/flagship/FlagshipFaqSection";
 import { hollandLandingContent } from "@/content/tests/flagship/holland";
 import { hollandEditorialFaq } from "@/lib/tests/hollandFlagshipEditorial";
@@ -1577,7 +1577,7 @@ export default async function TestLandingPage({
       </>}
       <AnalyticsPageViewTracker eventName="landing_view" properties={landingTrackingProps} />
       {/* The flagship chapters already cover the published supplement. */}
-      <FlagshipLandingShell kind="holland" start={start} copy={hollandLandingContent[displayLocale]} />
+      <HollandFlagshipLanding start={start} copy={hollandLandingContent[displayLocale]} />
     </main>;
   }
   if (displayLocale !== "zh" && localizedKind) {

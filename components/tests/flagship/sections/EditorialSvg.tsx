@@ -58,7 +58,7 @@ export function RadarOutline({ points }: { points: readonly Point[] }) {
       const [x, y] = xy(index, value / 100);
       return <Dot key={axis} x={x} y={y} tone={tone} radius={tone === "mist" ? 3.5 : 4.5} />;
     })}
-    {[25, 50, 75, 100].map(value => <text key={value} x="119" y={xy(0, value / 100)[1] + 4} textAnchor="end" className={s.tick}>{value}</text>)}
+    {[25, 50, 75, 100].map(value => <text key={value} x="149" y={xy(0, value / 100)[1] + 3} textAnchor="start" className={s.tick}>{value}</text>)}
   </Plot>;
 }
 

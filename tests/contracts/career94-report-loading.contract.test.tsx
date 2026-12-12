@@ -1,7 +1,7 @@
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { Career94FreeReport } from "@/app/(localized)/[locale]/career/assessment/Career94FreeReport";
-import Career94SamplePage, { generateMetadata } from "@/app/(localized)/[locale]/career/assessment/sample/page";
+import Career94SamplePage, { generateMetadata } from "@/app/(localized)/[locale]/reports/samples/[test]/page";
 import projection from "./fixtures/riasec/deep-copy-v1.projection.json";
 
 vi.mock("@/components/result/riasec/RiasecReadingReport", () => ({ RiasecReadingReport: ({ reportTitle }: { reportTitle?: string }) => <h1>{reportTitle}</h1> }));
@@ -43,25 +43,30 @@ describe("Career94 separate sample reader", () => {
     expect(fetcher.mock.calls.every(([url]) => url.endsWith("/questions"))).toBe(true);
   });
 
-  it("serves the mainland synthetic sample without network, session or result dependencies", async () => {
-    const params = Promise.resolve({ locale: "zh" });
+  it.each([
+    ["zh", "职业兴趣与工作方式报告样张", "免费开始 94 题测试", "zh"],
+    ["en", "Career94 sample report: IRA interest profile", "Start the free 94-question test", "en"],
+    ["zh-TW", "Career94 職涯測驗報告範例：IRA 興趣輪廓", "免費開始（簡體中文作答）", "zh"],
+  ])("serves the %s synthetic sample without network, session or result dependencies", async (locale, heading, cta, formLocale) => {
+    const params = Promise.resolve({ locale, test: "career94" });
     const metadata = await generateMetadata({ params });
     expect(metadata).toMatchObject({
-      title: { absolute: "职业兴趣与工作方式报告样张｜费马测试" },
-      description: expect.stringContaining("虚构 IRA"),
-      alternates: { canonical: expect.stringMatching(/\/zh\/reports\/samples\/career94$/) },
+      title: { absolute: expect.stringContaining(locale === "en" ? "FermatMind" : locale === "zh" ? "费马测试" : "費馬測試") },
+      description: expect.stringContaining(locale === "en" ? "fictional" : locale === "zh" ? "虚构 IRA" : "虛構"),
+      alternates: { canonical: expect.stringContaining(`/${locale}/reports/samples/career94`) },
       robots: { index: false, follow: true },
-    });
-    expect(await generateMetadata({ params: Promise.resolve({ locale: "en" }) })).toEqual({
-      title: "Career interest report sample | FermatMind", robots: { index: false, follow: true },
     });
     const fetcher = vi.fn();
     vi.stubGlobal("fetch", fetcher);
     const { container } = render(await Career94SamplePage({ params }));
-    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("职业兴趣与工作方式报告样张");
-    expect(screen.getByRole("heading", { name: "免费完整兴趣报告" })).toBeVisible();
-    expect(screen.getByRole("heading", { name: "可选深度报告示例" })).toBeVisible();
-    expect(screen.getByRole("link", { name: "免费开始 94 题测试" })).toHaveAttribute("href", "/zh/career/assessment/take");
+    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(heading);
+    expect(screen.getAllByRole("link", {name: cta})).toHaveLength(2);
+    for (const button of screen.getAllByRole("link", {name: cta})) {
+      expect(button).toHaveAttribute("href", `/${formLocale}/career/assessment/take`);
+    }
+    expect(container.querySelectorAll("li[data-letter]")).toHaveLength(6);
+    expect(container.querySelectorAll("[data-career-deep-preview] svg:not(.lucide)")).toHaveLength(11);
+    expect(container.querySelectorAll('[data-variant="days"] > li')).toHaveLength(4);
     expect(container.querySelectorAll('a[href*="/career/assessment/result/"]')).toHaveLength(0);
     expect(fetcher).not.toHaveBeenCalled();
     expect(sessionStorage.length).toBe(0);

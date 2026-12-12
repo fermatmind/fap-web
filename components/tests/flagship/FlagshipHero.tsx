@@ -19,17 +19,19 @@ export function FlagshipPrimaryLink({ cta }: { cta: FlagshipPrimaryCta }) {
     : <button type="button" className={styles.primary} disabled>{cta.unavailableLabel}</button>;
 }
 
-export function FlagshipHero({ copy, brand, primaryCta, preview, kind }: {
-  copy: FlagshipHeroCopy<readonly [string, string]> | FlagshipHeroCopy; brand: string; primaryCta: FlagshipPrimaryCta; preview: ReactNode; kind: "holland" | "career94";
+export function FlagshipHero({ copy, brand, primaryCta, preview, headerAttributes, prefetchBreadcrumb }: {
+  copy: FlagshipHeroCopy<readonly string[]>; brand: string; primaryCta: FlagshipPrimaryCta; preview: ReactNode;
+  headerAttributes?: Record<`data-${string}`, true | string>;
+  prefetchBreadcrumb?: boolean;
 }) {
   const Subtitle = copy.subtitlePlacement === "inside" ? "span" : "p";
   const subtitle = <Subtitle className={styles.heroSubtitle}>{copy.subtitle}</Subtitle>;
-  return <header className={`${iq.hero} ${styles.hero}`} data-career-hero={kind === "career94" ? true : undefined}>
+  return <header className={`${iq.hero} ${styles.hero}`} {...headerAttributes}>
     <div className={iq.wrap}>
       <nav aria-label={copy.breadcrumb.label}>
-        {kind === "holland" ? <Link href={copy.breadcrumb.home.href}>{copy.breadcrumb.home.label}</Link> : <FlagshipTextLink item={copy.breadcrumb.home} />}
+        {prefetchBreadcrumb ? <Link href={copy.breadcrumb.home.href}>{copy.breadcrumb.home.label}</Link> : <FlagshipTextLink item={copy.breadcrumb.home} />}
         <span aria-hidden>/</span>
-        {kind === "holland" ? <Link href={copy.breadcrumb.tests.href}>{copy.breadcrumb.tests.label}</Link> : <FlagshipTextLink item={copy.breadcrumb.tests} />}
+        {prefetchBreadcrumb ? <Link href={copy.breadcrumb.tests.href}>{copy.breadcrumb.tests.label}</Link> : <FlagshipTextLink item={copy.breadcrumb.tests} />}
         <span aria-hidden>/</span><span aria-current="page">{brand}</span>
       </nav>
       <div className={iq.heroGrid}>

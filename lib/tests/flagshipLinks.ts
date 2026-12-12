@@ -3,13 +3,13 @@ import type { DisplayLocale } from "@/lib/i18n/locales";
 // Approved public routes only. A translated page does not imply a translated form.
 export function career94Delivery(page: DisplayLocale) {
   const form = page === "en" ? "en" : "zh";
-  const report = page === "en" ? "en" : "zh";
+  const report = page;
   return {
     page, form, report,
     formLocale: form === "en" ? "en" as const : "zh-CN" as const,
     start: `/${form}/career/assessment/take`,
     sample: `/${report}/reports/samples/career94`,
-    notice: page === "zh-TW" ? "目前作答頁與完整興趣報告範例使用簡體中文。" : undefined,
+    notice: page === "zh-TW" ? "目前正式作答與個人結果使用簡體中文。" : undefined,
   };
 }
 

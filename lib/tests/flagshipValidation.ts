@@ -178,7 +178,7 @@ export function validateCareer94(copy: Career94FlagshipContent) {
     research[0].visual?.kind === "bars" && research[1].visual?.kind === "bars" && research[0].visual.maximum === research[1].visual.maximum &&
     distinct(research.map(c => c.link?.href ?? "")), "two sourced research graphics");
   cards(required(12, "cards", "days").items, 4, 3);
-  cards(required(12, "cards", "workshop").items, 1, 3);
+  cards(required(12, "cards", "workshop").items, locale === "zh" ? 1 : 2, 3);
   check(chapters[12].blocks.length === 0 && faq.length > 0 && distinct(faq.map(f => f.question)) &&
     faq.every(f => filled(f.answer)), "complete FAQ");
 }

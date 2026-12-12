@@ -10,7 +10,15 @@ import { JungReportView } from "@/components/result/jung/JungReportView";
 import { loadTraditionalAssessmentText, projectTraditionalResultDisplay } from "@/lib/tests/traditionalAssessmentDisplay";
 import { findDiscPreviewProfile } from "@/components/result/disc/discPreviewProfiles";
 import { DiscResultDesignPreview } from "@/components/result/disc/DiscResultDesignPreview";
-export const metadata={robots:{index:false,follow:false}};
+import { Career94PublicSample, career94SampleMetadata } from "@/components/tests/Career94PublicSample";
+
+export async function generateMetadata({ params }: { params: Promise<{ locale: string; test: string }> }) {
+ const { locale, test } = await params;
+ if (test === "career94") {
+  return career94SampleMetadata(locale === "en" || locale === "zh-TW" ? locale : "zh");
+ }
+ return { robots: { index: false, follow: false } };
+}
 export default async function Sample({params,searchParams}:{params:Promise<{locale:string,test:string}>,searchParams?:Promise<{lang?:string,result?:string,sample?:string,focus?:string}>}) {
  const {locale,test}=await params;if(test === "cognitive")notFound();const query=await searchParams;
  const display=locale==="zh-TW" || query?.lang==="zh-TW"?"zh-TW":locale==="en"?"en":"zh";
@@ -40,9 +48,8 @@ export default async function Sample({params,searchParams}:{params:Promise<{loca
   const { loadEqResultSample } = await import("@/lib/eq/loadResultSample");
   return wrap(<EQResultPage page={await loadEqResultSample()} locale={display} sample/>);
  }
- if (test === "career94" && display === "zh") {
-  const { Career94FreeReport } = await import("../../../career/assessment/Career94FreeReport");
-  return <main><Career94FreeReport locale="zh" sample /></main>;
+ if (test === "career94") {
+  return <Career94PublicSample locale={locale === "en" || locale === "zh-TW" ? locale : "zh"} />;
  }
  const data=await loadFixedSample(test,locale==="en"?"en":"zh");if(!data)notFound();
  if (test === "disc") {

@@ -10,12 +10,13 @@ import { QuizTakeProgress } from "@/components/quiz/QuizTakeHeaderV2";
 import { V2LikertScale } from "@/components/quiz/immersive/V2LikertScale";
 import styles from "./holland-flagship.module.css";
 
-export function Career94FirstAnswer({ question, href, progress, hint, resume }: {
+export function Career94FirstAnswer({ question, href, progress, hint, resume, questionLanguage }: {
   question: Career94FirstQuestion;
   href: string;
   progress: string;
   hint: string;
   resume: string;
+  questionLanguage?: string;
 }) {
   const router = useRouter();
   const [hasDraft, setHasDraft] = useState(false);
@@ -27,7 +28,7 @@ export function Career94FirstAnswer({ question, href, progress, hint, resume }: 
   }, []);
 
   function choose(answer: number) {
-    if (!hasCareer94Draft()) handoffCareer94FirstAnswer(question.id, answer);
+    if (!hasCareer94Draft()) handoffCareer94FirstAnswer(question.id, answer, questionLanguage === "zh-CN");
     trackEvent("start_click", {});
     router.push(href);
   }
@@ -37,7 +38,7 @@ export function Career94FirstAnswer({ question, href, progress, hint, resume }: 
       <Link onClick={() => trackEvent("start_click", {})} href={href}>{resume}</Link>
     </div> : <div data-holland-inline-question="1">
       <header data-holland-inline-progress><QuizTakeProgress progressText={progress} percent={0} /></header>
-      <h3 id="career-first-question" className="my-3 text-xl">{question.text}</h3>
+      <h3 id="career-first-question" lang={questionLanguage} className="my-3 text-xl">{question.text}</h3>
       <V2LikertScale appearance="cards" positiveEnd="last" labelledBy="career-first-question"
         questionId={question.id} options={question.anchors.map((text, index) => ({ code: String(index + 1), text }))}
         onChange={code => choose(Number(code))} />

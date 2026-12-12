@@ -128,7 +128,7 @@ export type Career94FlagshipContent = {
   samplePreview: { example: string; tie: string; candidates: string };
   sections: string;
   toc: string;
-  first: { progress: string; hint: string };
+  first: { progress: string; hint: string; anchors?: readonly [string, string, string, string, string] };
   swipe: string;
   chapters: StructuredChapters;
   faq: FlagshipFaq;

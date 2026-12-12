@@ -74,7 +74,7 @@ function ChapterBlock({ block, copy, id, primaryCta }: {
     case "funnel": return <div className={local.funnelLayout} data-career-funnel>
       <ol className={local.funnel}>{block.items.map((item, index) => <li key={item.title}>
         <div className={local.funnelIcon}><ArchitectureIcon kind={index === 0 ? "profile" : index === 1 ? "spectrum" : "target"} /></div>
-        <div><CardContent item={item} /></div>
+        <div className={local.funnelContent}><CardContent item={item} /></div>
         {index < block.items.length - 1 && <span className={local.funnelArrow}><FlowConnector /></span>}
       </li>)}</ol>
       <ul className={local.sources}>{block.sources.map(item => <li className={local.card} key={item.title}><CardContent item={item} /></li>)}</ul>

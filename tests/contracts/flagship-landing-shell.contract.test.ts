@@ -7,7 +7,8 @@ import { createElement, Fragment } from "react";
 import { render } from "@testing-library/react";
 import ts from "typescript";
 import { describe, expect, it, vi } from "vitest";
-import { FlagshipLandingShell } from "@/components/tests/flagship/FlagshipLandingShell";
+import { HollandFlagshipLanding } from "@/components/tests/flagship/HollandFlagshipLanding";
+import { Career94FlagshipLanding } from "@/components/tests/flagship/Career94FlagshipLanding";
 import { FlagshipFaqSchema } from "@/components/tests/flagship/FlagshipFaqSection";
 import { hollandLandingContent } from "@/content/tests/flagship/holland";
 import { career94ZhFlagship } from "@/content/tests/flagship/career94/zh";
@@ -148,7 +149,7 @@ describe("flagship landing shell", () => {
     const href = `/${copy.locale}/tests/holland-career-interest-test-riasec/take?form=riasec_60`;
     const { container } = render(createElement(Fragment, null,
       createElement(FlagshipFaqSchema, { id: "contract-holland-faq", faq: copy.faq }),
-      createElement(FlagshipLandingShell, { kind: "holland", copy, start: { href } }),
+      createElement(HollandFlagshipLanding, { copy, start: { href } }),
     ));
     const root = container.querySelector<HTMLElement>("[data-holland-flagship]")!;
     renderContract(root, "holland", copy.locale, 3, href);
@@ -157,9 +158,9 @@ describe("flagship landing shell", () => {
   });
 
   it.each(Object.values(career94FlagshipContent))("renders registered Career94 $locale through the locked shell", copy => {
-    const { container } = render(createElement(FlagshipLandingShell, { kind: "career94", copy }));
+    const { container } = render(createElement(Career94FlagshipLanding, { copy }));
     const root = container.querySelector<HTMLElement>("[data-career94-landing]")!;
-    renderContract(root, "career94", copy.locale, copy.locale === "zh" ? 3 : copy.faq.length, copy.start.href);
+    renderContract(root, "career94", copy.locale, 3, copy.start.href);
     expect([...root.querySelectorAll('#career-tradeoffs figure')].map(n => n.getAttribute("data-flagship-chart")))
       .toEqual(["profile", "status", "profile"]);
     expect(root.querySelectorAll('#career-tradeoffs [data-flagship-chart="profile"] li')).toHaveLength(12);
@@ -206,8 +207,8 @@ describe("flagship landing shell", () => {
       };
       inspect(source);
     }
-    expect(readFileSync("app/(localized)/[locale]/tests/[slug]/page.tsx", "utf8")).toContain('<FlagshipLandingShell kind="holland"');
-    expect(readFileSync("components/tests/FreeAssessmentLanding.tsx", "utf8")).toContain('<FlagshipLandingShell kind="career94"');
+    expect(readFileSync("app/(localized)/[locale]/tests/[slug]/page.tsx", "utf8")).toContain('<HollandFlagshipLanding');
+    expect(readFileSync("components/tests/FreeAssessmentLanding.tsx", "utf8")).toContain('<Career94FlagshipLanding');
   });
 });
 
@@ -281,11 +282,12 @@ describe("flagship content integrity", () => {
 
   it("limits locale fallback to the exact approved purpose and destination", () => {
     const tw = career94Delivery("zh-TW");
-    expect(tw).toMatchObject({ page: "zh-TW", form: "zh", report: "zh", formLocale: "zh-CN" });
+    expect(tw).toMatchObject({ page: "zh-TW", form: "zh", report: "zh-TW", formLocale: "zh-CN" });
     expect(tw.notice).toContain("簡體中文");
     expect(validFlagshipLink("zh-TW", "/zh/career/assessment/take", { purpose: "careerStart" })).toBe(true);
-    expect(validFlagshipLink("zh-TW", "/zh/reports/samples/career94", { purpose: "careerSample" })).toBe(true);
-    expect(validFlagshipLink("zh-TW", tw.sample, { purpose: "editorial" })).toBe(false);
+    expect(validFlagshipLink("zh-TW", "/zh-TW/reports/samples/career94", { purpose: "careerSample" })).toBe(true);
+    expect(validFlagshipLink("zh-TW", "/zh/reports/samples/career94", { purpose: "careerSample" })).toBe(false);
+    expect(validFlagshipLink("zh-TW", "/zh/reports/samples/career94", { purpose: "editorial" })).toBe(false);
     expect(validFlagshipLink("zh-TW", "/zh-TW/career/assessment/take", { purpose: "careerStart" })).toBe(false);
     expect(validFlagshipLink("en", tw.start, { purpose: "careerStart" })).toBe(false);
     expect(validFlagshipLink("zh-TW", tw.start + "?x=1", { purpose: "careerStart" })).toBe(false);

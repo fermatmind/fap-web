@@ -16,7 +16,7 @@ function Scores({ scores, labels, tie }: {
   return <div className={local.reportGraphic}>
     <RadarOutline points={scores.map(({ axis, score }) => ({ axis, value: score, tone: ink(axis, score) }))} />
     <ul className={local.scoreList}>{scores.map(({ axis, score }, index) => <li key={axis} data-letter={axis}>
-      <span><i>{axis}</i>{labels[index]}</span>
+      <span><i>{axis}</i><span>{labels[index]}</span></span>
       <ScoreStroke value={score} tone={ink(axis, score)} />
       <b>{score}</b>
     </li>)}</ul>

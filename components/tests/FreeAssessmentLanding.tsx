@@ -4,7 +4,7 @@ import { LocalizedAssessmentLanding } from "@/components/tests/LocalizedAssessme
 import { getLocalizedLanding } from "@/lib/tests/localized-landings";
 import { TrioLanding } from "@/components/tests/trio/TrioLanding";
 import { trioProfiles } from "@/lib/tests/trioLanding";
-import { FlagshipLandingShell } from "./flagship/FlagshipLandingShell";
+import { Career94FlagshipLanding } from "./flagship/Career94FlagshipLanding";
 import { JsonLd } from "@/components/seo/JsonLd";
 import type { DisplayLocale } from "@/lib/i18n/locales";
 import { buildPageMetadata } from "@/lib/seo/metadata";
@@ -48,8 +48,8 @@ export function FreeAssessmentLanding({ assessment, locale }: {
   const delivery = career94Delivery(locale);
   if (flagship) {
     const { formLocale } = delivery;
-    const question = { id: first.id, text: first.text[formLocale], anchors: first.anchors[formLocale], skip: first.skip[formLocale] };
-    return <FlagshipLandingShell kind="career94" copy={flagship} question={question} />;
+    const question = { id: first.id, text: first.text[formLocale], anchors: flagship.first.anchors ?? first.anchors[formLocale], skip: first.skip[formLocale] };
+    return <Career94FlagshipLanding copy={flagship} question={question} />;
   }
   const takeLocale = locale === "zh-TW" ? "zh" : locale;
   if (locale !== "zh") {
