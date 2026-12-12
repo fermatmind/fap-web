@@ -81,11 +81,19 @@ function Session({ locale, first = false }: Props & { first?: boolean }) {
   const lock = useRef(false);
   const start = useRef(0);
   const panel = useRef<HTMLDivElement>(null);
-  const focus = (index: number) => requestAnimationFrame(() => {
+  const pendingFocus = useRef<number | null>(null);
+  const focus = useCallback((index: number) => requestAnimationFrame(() => {
     const row = panel.current?.querySelector<HTMLElement>(`[data-item="${items[index].id}"]`);
     (row?.querySelector<HTMLInputElement>("input:checked") ?? row?.querySelector("input"))?.focus({ preventScroll: true });
     row?.scrollIntoView?.({ block: "center" });
-  });
+  }), []);
+  // A restored draft can commit after the first animation frame on navigation.
+  useEffect(() => {
+    if (!draft || landing || pendingFocus.current === null) return;
+    const index = pendingFocus.current;
+    pendingFocus.current = null;
+    focus(index);
+  }, [draft, landing, focus]);
   const save = useCallback((next: Draft) => {
     current.current = next;
     setDraft(next);
@@ -133,7 +141,7 @@ function Session({ locale, first = false }: Props & { first?: boolean }) {
         if (next.submission_state === "submitting") next.submission_state = "retryable_error";
         next.handoff = false;
         if (previous) save(next);
-        if (handoff) focus(1);
+        pendingFocus.current = handoff ? 1 : null;
       }
       current.current = next;
       setDraft(next);
@@ -209,7 +217,7 @@ function Session({ locale, first = false }: Props & { first?: boolean }) {
       if (saved) router.push(path);
       else {
         setInline(true);
-        focus(1);
+        pendingFocus.current = 1;
       }
     }
   }
@@ -217,7 +225,7 @@ function Session({ locale, first = false }: Props & { first?: boolean }) {
     setMissing(false);
     update({ current_group: Math.min(to, 9), submission_state: to === 10 ? "review" : "answering" });
     if (to === 10) panel.current?.scrollIntoView?.({ block: "start" });
-    else focus(to * 6);
+    else pendingFocus.current = to * 6;
   }
   async function submit() {
     if (lock.current || !draft || count !== 60 || owner.current !== identity()) return;
