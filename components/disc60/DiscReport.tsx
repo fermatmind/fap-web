@@ -1,7 +1,7 @@
 import Image from "next/image";
 import type { ReactNode } from "react";
 import type { DisplayLocale } from "@/lib/i18n/locales";
-import { findDiscPreviewProfile } from "../result/disc/discPreviewProfiles";
+import { discPreviewProfiles, findDiscPreviewProfile } from "../result/disc/discPreviewProfiles";
 import { discPreviewLocales } from "../result/disc/discPreviewLocale";
 import { DiscBars, labels, axes } from "./DiscBars";
 import { readings } from "./readings";
@@ -15,8 +15,12 @@ export function DiscReport({payload,locale,mode,pdfAction}:{payload:unknown;loca
   const {scores_100:s,exact_leaders:top,interpretation_leaders:near,quality}=report;
   const low=quality.level==="low_information";
   const sorted=[...axes].sort((a,b)=>s[b]-s[a]);
-  const difference=sorted.slice(1).map(k=>k+" −"+(s[sorted[0]]-s[k]).toFixed(1)).join(" · ");
+  const difference = sorted.filter(k => !top.includes(k)).map(k => {
+    const gap = (s[sorted[0]] - s[k]).toFixed(1);
+    return t(`${k} 低 ${gap} 分`, `${k} is ${gap} points lower`, `${k} 低 ${gap} 分`);
+  }).join(" · ");
   const heading=low?t("建议重新作答","Consider trying again","建議重新作答"):
+    top.length===4?t("四项同分","All four scores are equal","四項同分"):
     near.length===4?t("四个方向差距较小","Four closely spaced scores","四個方向分數接近"):
     near.length===1?t("相对突出","Most prominent","相對突出"):
     near.length===top.length?t("同分最高","Joint highest","同分最高"):t("得分接近","Close scores","得分接近");
@@ -32,7 +36,7 @@ export function DiscReport({payload,locale,mode,pdfAction}:{payload:unknown;loca
       <a className="block py-2 underline" href={path+"/take"}>{t("重新作答","Retake","重新作答")}</a></aside>}
     <DiscBars locale={locale} scores={s}/>
     <div><strong>{t("最高方向","Highest","最高方向")} {top.join(" / ")}</strong>
-      <p>{t("其余方向相对第一项的分差","Differences from the first ranked score","其他方向與首項的差距")} · {difference}</p>
+      <p>{difference || t("四项分差为 0，建议结合具体情境阅读。","There is no gap between scores. Consider how your behavior varies by situation.","四項分數相同，建議搭配具體情境來看。")}</p>
       <p className="mt-3 text-sm">{t("每项独立计分，0–100 表示自报行为频率。距最高分不超过 6.25 分的方向一起阅读。分差按未舍入值计算。分数不代表人群排名或能力。","Each 0–100 score reflects self-reported frequency. Read directions within 6.25 points of the peak together. Gaps use unrounded values. Scores do not measure ability or population rank.","各項獨立計分，0–100 表示自陳行為頻率。與最高分相差 6.25 分以內的方向一起看。差距以未四捨五入的數值計算。分數不代表群體排名或能力。")}</p></div>
     {!low && <section className="space-y-3">
       {near.map(k=><p key={k}><b>{labels[locale][axes.indexOf(k)]} · </b>{discPreviewLocales[locale].directions[axes.indexOf(k)].body}</p>)}
@@ -44,6 +48,17 @@ export function DiscReport({payload,locale,mode,pdfAction}:{payload:unknown;loca
     </section>)}
     <footer className="space-y-3 text-sm">
       <a href={path+"/results/"+profile.id} className="block underline">{t("查看对应行为指南（其中计次示例来自旧版 24 题）","Read the related guide (counts refer to the earlier 24-item form)","查看相關行為指南（次數範例來自舊版 24 題）")}</a>
+      {mode==="sample" && <details className="border-t border-[#d9e4d8] pt-3">
+        <summary className="cursor-pointer py-3 font-semibold">{t("浏览全部 15 种合成样张","Browse all 15 synthetic examples","查看全部 15 種模擬範例")}</summary>
+        <nav className="grid grid-cols-2 gap-2 py-3 sm:grid-cols-3" aria-label={t("选择样张","Select an example","選擇範例")}>
+          {discPreviewProfiles.map(example => <a key={example.id}
+            aria-current={example.id===profile.id ? "page" : undefined}
+            className="flex min-h-12 items-center justify-center rounded-lg border border-[#d9e4d8] px-2 aria-[current=page]:bg-[#173f35] aria-[current=page]:text-white"
+            href={`/${locale}/reports/samples/disc?version=2&result=${example.id}`}>
+            {example.leaders.join(" / ")}
+          </a>)}
+        </nav>
+      </details>}
       {mode==="sample" && <a className="block py-2 underline" href={path+"/take"}>{t("开始免费测试","Start the free assessment","開始免費測驗")}</a>}
     </footer>
   </article>;

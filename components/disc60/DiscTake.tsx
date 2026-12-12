@@ -286,10 +286,14 @@ function Session({ locale, first = false }: Props & { first?: boolean }) {
         </div>
       </> : <>
         <p>{instruction}</p>
+        <p className="text-sm text-[#4d625a]">{t("用数字键 1–5 选择频率，也可以点击选项修改回答。","Press 1–5 to select a frequency, or tap an option to change your answer.","可按數字鍵 1–5 選擇頻率，也可以點選其他選項修改答案。")}</p>
         {items.slice(offset, offset+6).map((item, i) => <Item key={item.id} index={offset+i} locale={locale} value={draft.answers[item.id]} onPick={v => pick(item.id, v)} />)}
         <p role={missing && remaining.length ? "alert" : "status"}>{t(`本组还剩 ${remaining.length} 题`, `${remaining.length} left in this group`, `本組剩下 ${remaining.length} 題`)}</p>
         <div className={styles.row}>
           <button data-testid="disc60-back" className={styles.secondary} disabled={!group} onClick={() => move(group-1)}>{t("上一组", "Previous", "上一組")}</button>
+          {count === 60 && group < 9 && <button className={styles.secondary} onClick={() => move(10)}>
+            {t("返回交卷页","Return to review","回到送出頁面")}
+          </button>}
           <button data-testid="disc60-next" className={styles.primary} onClick={() => {
             if (remaining.length) {
               setMissing(true);
