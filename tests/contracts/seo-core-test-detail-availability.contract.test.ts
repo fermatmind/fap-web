@@ -7,6 +7,11 @@ import { resetTestLandingLastKnownGoodForTests } from "@/lib/tests/testLandingLa
 import { PublicReadError } from "@/lib/public-content/readError";
 import { SCALE_CANONICAL_SLUG_MAP } from "@/lib/assessmentSlugMap";
 
+vi.mock("next/navigation", async (importOriginal) => ({
+  ...(await importOriginal<typeof import("next/navigation")>()),
+  useRouter: () => ({ push: vi.fn() }),
+}));
+
 vi.mock("@/lib/eq/loadResultSample", () => ({ loadEqResultSample: async () => null }));
 
 const routeMocks = vi.hoisted(() => ({
@@ -447,6 +452,12 @@ describe("SEO core test detail availability", () => {
         expect(root.querySelector(`a[href="/${locale}/reports/samples/iq52"]`)).toBeTruthy();
         expect(root.textContent).not.toMatch(/另有 40 题|30 题 · 约 20 分钟/u);
         expect(details).toBeNull();
+      } else if (slug === SCALE_CANONICAL_SLUG_MAP.BIG5_OCEAN) {
+        expect(root.querySelectorAll("[data-assessment-slot-nav] a")).toHaveLength(13);
+        expect(root.querySelectorAll("#big5-model [data-measurement-hierarchy] li")).toHaveLength(3);
+        expect(root.querySelectorAll("#faq details")).toHaveLength(8);
+        expect(root.querySelector(`a[href="/${locale}/tests/${slug}/take?form=big5_90"]`)).toBeTruthy();
+        expect(details).toBeNull();
       } else if (slug === SCALE_CANONICAL_SLUG_MAP.RIASEC) {
         expect(root.querySelectorAll("[data-assessment-slot-nav] a")).toHaveLength(13);
         expect(root.querySelector("#holland-method")).toBeTruthy();
@@ -471,8 +482,14 @@ describe("SEO core test detail availability", () => {
       const tree = await TestLandingPage({ params: Promise.resolve({ locale: "zh", slug }), searchParams: Promise.resolve({}) });
       const root = await renderLanding(tree);
       const details = root.querySelector('[data-testid="assessment-published-details"]');
-      expect(details).toHaveTextContent("Reviewed introduction");
-      expect(details).not.toHaveAttribute("open");
+      if (slug === SCALE_CANONICAL_SLUG_MAP.BIG5_OCEAN) {
+        expect(root.querySelector("#how-it-works h2")).toHaveTextContent("大五人格测试能告诉你什么？");
+        expect(root.textContent).not.toContain("Reviewed introduction");
+        expect(details).toBeNull();
+      } else {
+        expect(details).toHaveTextContent("Reviewed introduction");
+        expect(details).not.toHaveAttribute("open");
+      }
       expect(root.querySelector("#about-assessment, #references")).toBeNull();
     }
   );

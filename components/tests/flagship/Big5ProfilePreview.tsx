@@ -42,7 +42,7 @@ const tabs = [
   function navigate(event: KeyboardEvent<HTMLButtonElement>) {
     const count = tabs.length;
     const next = { ArrowLeft: (index + count - 1) % count, ArrowRight: (index + 1) % count, Home: 0, End: count - 1 };
-    if (!Object.hasOwn(next, event.key)) return;
+    if (!Object.prototype.hasOwnProperty.call(next, event.key)) return;
     event.preventDefault();
     const target = next[event.key as keyof typeof next];
     select(target);
