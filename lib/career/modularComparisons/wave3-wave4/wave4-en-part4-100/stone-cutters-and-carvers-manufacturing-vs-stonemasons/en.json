@@ -1,0 +1,510 @@
+{
+  "pairId": "stone-cutters-and-carvers-manufacturing-vs-stonemasons",
+  "locale": "en",
+  "title": "Stone Cutters and Carvers, Manufacturing vs. Stonemasons: Finish the Piece or Build the Wall?",
+  "shortTitle": "Stone Cutters and Carvers, Manufacturing vs. Stonemasons",
+  "description": "Compare stone fabrication and site masonry by their products, workplaces, entry routes and U.S. wage coverage.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A shop can hand over a limestone sill cut to a drawing, with caliper measurements and the finish reference attached to its work order. A stonemason can hand over the wall or repair that uses that sill, with the location and review status marked on the masonry elevation. Choose manufacturing stone cutting and carving if you want to bring an individual piece to its specified shape and finish. Choose masonry if you want to fit pieces into a particular structure and see the completed section through a project review.",
+    "roleA": {
+      "badgeTitle": "Finish a piece to its shop drawing",
+      "riasecLabel": "Holland RAC",
+      "aliases": "Stone Fabricator, Stone Cutter",
+      "keywords": "Work order, caliper, shop drawing, finish sample"
+    },
+    "roleB": {
+      "badgeTitle": "Build or repair a named stone section",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Stone Mason, Stone Setter",
+      "keywords": "Limestone sill, mortar, masonry elevation, site review"
+    },
+    "interviewBoundaryTitle": "Ask which item has to pass review",
+    "interviewBoundaryQuestions": [
+      "Which dimensions, edges or finishes do I own on a typical shop order, and who releases the piece?",
+      "What would I build on site, and where do a disputed repair limit or stone substitution go for review?"
+    ],
+    "riasecBoundaryNote": "Holland profiles reflect occupational interests. They do not establish equipment readiness, practical competency or authority to approve work."
+  },
+  "topology": {
+    "title": "Trace the piece through the shop and the wall through the project",
+    "summary": "The fabrication order is organized around the part. The site package is organized around the location and installed work. A part can appear in both packages with different approval statuses.",
+    "ariaLabel": "Three manufacturing stone steps and three stonemasonry review steps.",
+    "leftZoneTitle": "Shop drawing and work order",
+    "rightZoneTitle": "Masonry elevation and installed section",
+    "centerZoneTitle": "Supplied piece and building location",
+    "upperBridge": {
+      "title": "Set the scope",
+      "line1": "Identify the piece and version",
+      "line2": "Identify the wall section and approved scope"
+    },
+    "lowerBridge": {
+      "title": "Close the records",
+      "line1": "Record the shop's disposition",
+      "line2": "Track the site's separate review"
+    },
+    "leftSteps": [
+      {
+        "title": "Read the part requirements",
+        "detail": "Start from the record that identifies an individual piece, its current drawing and the specified finish sample. One order may contain similar but noninterchangeable pieces."
+      },
+      {
+        "title": "Tie quality observations to that piece",
+        "detail": "The shop record can include dimensions and appearance checks for a named item. A handoff stays useful when the reported dimensions and any missing finish decision appear separately."
+      },
+      {
+        "title": "Submit a clear release note",
+        "detail": "Use the work order to tell the assigned shop reviewer which piece is documented and what remains open. Keep the release status separate from whether the part will fit an actual building opening."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Read the masonry elevation",
+        "detail": "The project record gives a wall, course or repair section and its assigned scope. Trace the exact location before interpreting a note about the stone or mortar."
+      },
+      {
+        "title": "Record a site question at the right location",
+        "detail": "If an observed condition does not fit the current drawing, a request for information can record what is unresolved. Careful wording helps the reviewer see where the approved repair ends."
+      },
+      {
+        "title": "Show the field review status",
+        "detail": "Report which section was completed within the agreed scope and which remains open. The project sets who may interpret or change the requirements and who records that decision."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the piece, the installed section and the day that produces them",
+    "summary": "The first five rows cover physical output, tools, conditions, exceptions and transferable skills. Expand for preparation, assigned authority and employment settings.",
+    "roleAColumn": "Stone Cutters and Carvers, Manufacturing",
+    "roleBColumn": "Stonemasons",
+    "expandButtonLabel": "Show three more rows: preparation, authority and settings",
+    "collapseButtonLabel": "Hide three rows: preparation, authority and settings",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Work that goes to the next team",
+        "roleA": "Manufacturing workers may provide a shaped sill, panel, plaque or other finished piece with visible edges or relief checked against the order. The customer or next department needs the part and its identifiers. Individual dimensions and an appearance reference can matter even when a batch shares one drawing.",
+        "roleB": "Stonemasons may deliver an ashlar wall, a stone facing or a repair whose edges and appearance belong to a named area. The installed work is evaluated in relation to the building. A delivery ticket can trace the material while the project still needs its separate record of completion.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Materials, instruments and records",
+        "roleA": "A shop can use cutting machines, carving equipment and measuring instruments such as calipers. Drawing sheets, work orders and finish samples support comparisons across pieces. The role may use a digital drawing but the employer sets who can program production equipment and who can check quality.",
+        "roleB": "A construction crew may work with a masonry elevation, layout tools, a level, stone and mortar. The location and sample approval give context to the measures and appearance records. Project drawings and requests for information carry questions that cannot be resolved by choosing another piece from a delivery.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Costs of an ordinary workday",
+        "roleA": "A fabrication shop can require long periods of standing, repeated checks and moving or working around heavy stock under shop controls. O*NET describes noise and potential contaminants. Ask how much time goes to production, finishing and quality checks, and which training applies before the job changes.",
+        "roleB": "A building project can require lifting, bending, kneeling and prolonged standing. Workers can move between sites, and exterior projects can be disrupted by weather. Ask how long a typical job lasts and whether your early assignments involve travel or work at heights.",
+        "defaultVisible": true
+      },
+      {
+        "id": "exceptions",
+        "dimension": "When a record is incomplete",
+        "roleA": "A piece with a complete dimension sheet may lack a confirmed finish or may belong to an older revision. Keep it identified so it is available for review, but report the precise record gap. An acceptable sample from another job does not automatically transfer to this work order.",
+        "roleB": "The project may have a repair note for one side of an opening but no record granting an extension. Document the difference and the location rather than using the approved note for an adjacent area. The assigned reviewer needs a scoped question and an accurate status.",
+        "defaultVisible": true
+      },
+      {
+        "id": "transfer",
+        "dimension": "Skills that help across both jobs",
+        "roleA": "A former mason may recognize drawing names, building details and material variation. The manufacturing employer will still need evidence of shop quality checks and supervised learning for the assigned machines. Ask whether the job includes one-off detail work, production runs or both.",
+        "roleB": "A shop worker brings experience reading dimensions and distinguishing raw, in-process and finished material. A move into masonry adds site layout, work around other trades and installed quality. Ask which supervised jobs can build those skills and whether prior shop work affects placement.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and supervised preparation",
+        "roleA": "O*NET's manufacturing new-hire survey lists high school completion or equivalent as the most common reported response, with some below high school and postsecondary certificate responses. Earthworks' stone fabricator posting gives a named example of physical screening and work to order specifications. The survey does not set a hiring threshold.",
+        "roleB": "BLS says high school completion or equivalent is typical for masonry workers, with apprenticeship or learning on the job. The California Stone Mason program in La Verne lists 42 months, age 17 and no formal education prerequisite. Confirm openings and conditions with the sponsor.",
+        "defaultVisible": false
+      },
+      {
+        "id": "approvals",
+        "dimension": "Scope of the sign-off",
+        "roleA": "The person who measures or finishes a part can contribute the observation. The employer assigns who can take a piece off hold or grant a release. A shop release does not establish that an installed assembly complies with the contract.",
+        "roleB": "The crew reports work within the named site scope. A designated project reviewer or inspector can have separate authority to accept a section or approve a change. Familiarity with the layout does not by itself assign design or inspection responsibility.",
+        "defaultVisible": false
+      },
+      {
+        "id": "workplaces",
+        "dimension": "What an employer might mean by the job",
+        "roleA": "Different shops can produce architectural stone, monuments or other ordered products. A small employer may use several titles for the same job and divide programming from production. Read which product, drawing system and measurement responsibilities appear in the actual offer.",
+        "roleB": "Masonry contracting can center on restoration, new construction or custom stonework. The work may involve foundations, walls, facing or replacement pieces. Check whether the vacancy includes finished stone setting, repair records or general crew support before committing to a path.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Simulated handoff: A sill passes a shop check while the repair scope stays open",
+    "summary": "A replacement sill has a checked shop record. At the building, a site report describes a proposed extension of the wall repair near the opening. Both cases reach their own reviewer.",
+    "triggerLabel": "Two records for one opening: ",
+    "triggerBody": "The shop paperwork shows the specified finish as checked. The site drawing marks a narrower repair area than the proposed change. Neither document settles the other decision.",
+    "triggerCaveat": "This case uses invented paper records separate from the five-minute exercise. Approval roles belong to this example.",
+    "rows": [
+      {
+        "stage": "Submit the manufacturing quality record",
+        "roleLabel": "Stone cutter or carver",
+        "tone": "roleA",
+        "verifiedFacts": "The part mark and finish record refer to the same shop drawing.",
+        "openGaps": "The quality lead has not yet approved shipment.",
+        "actionAndApproval": "The cutter submits the dated quality note. The shop quality lead approves release and the shipping clerk records the decision."
+      },
+      {
+        "stage": "Send the documented scope question",
+        "roleLabel": "Stonemason",
+        "tone": "roleB",
+        "verifiedFacts": "The current masonry elevation marks the original repair limits.",
+        "openGaps": "The proposed extension has no project authorization.",
+        "actionAndApproval": "The mason submits the location question. The designated project reviewer approves any revised scope and the site coordinator records the authorized change."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Check which decision actually closed",
+    "recoveryAcceptanceCriteria": "A shop package closes after the specified quality evidence and authorized release are recorded for the marked piece. A site scope revision needs its own approval with the affected location. Acceptance of the finished wall is another review after the assigned work.",
+    "defenseLayerNote": "Part conformity and the limits of building work are separate facts, even when the replacement piece serves the same opening."
+  },
+  "payAndCerts": {
+    "title": "Use the shop wage benchmark with its group label",
+    "summary": "The masonry row measures the exact national occupation. The manufacturing stone profile points to a broader production category.",
+    "salaryHeading": "May 2025 U.S. hourly employee wage evidence",
+    "salaryBody": "The broader manufacturing category's P90 of $29.58 exceeds the stonemason median of $27.59. The broader row does not measure stone fabrication alone. May 2025 national OEWS P10/P25/P50/P75/P90 for Molders, Shapers, and Casters, Except Metal and Plastic (51-9195), the row assigned to Stone Cutters and Carvers, Manufacturing, is $17.24/$18.88/$22.20/$25.48/$29.58. The exact Stonemasons row (47-2022) is $18.89/$21.85/$27.59/$34.44/$41.43. Date, geography and hourly USD units match. No exact wage difference between these two detailed occupations can be calculated. The survey covers employee gross straight-time wages, excluding overtime premiums, shift differentials, employer benefit costs and self-employment.\n\nA shop can pay by hour with a shift structure, and a construction employer may offer hourly journeyperson or apprentice pay under its own terms. Ask which expected hours are paid, including supervised training, and whether travel or any class costs are covered. Shop or project responsibility can change with grade. A quoted stonework price includes operating expense and business time and is separate from the employee pay in the survey.\n\nFor nearby offers at the same experience level, list guaranteed hours, plausible paid weeks, benefits, covered training and the cost of travel to each workplace. Verify whether a named step or review changes the rate and whether the change depends on a tool, crew or project assignment. Sketch your first and fifth years with separate assumptions for training steps and interruptions. Use only the raises or commitments the employer or sponsor can document.",
+    "certs": [
+      {
+        "name": "Manufacturing training and covered shop exposures",
+        "officialScope": "A manufacturing employer may train a new worker on the assigned product and check procedure. The federal general-industry silica standard sets duties where occupational exposure is covered.",
+        "workplaceBoundary": "Training or a quality assignment does not grant every shop worker the authority to approve a product or use all equipment. Separate rules apply to construction work where the relevant standard covers it.",
+        "verificationTips": "Use the written job and employer training terms to learn what the offer requires. For a real site, check the correct jurisdiction and workplace standard.",
+        "officialLinks": [
+          {
+            "label": "O*NET manufacturing education",
+            "href": "https://www.onetonline.org/link/summary/51-9195.03"
+          },
+          {
+            "label": "Earthworks stone fabricator example",
+            "href": "https://earthworksstone.com/blog/career/stone-fabricator/"
+          },
+          {
+            "label": "General-industry standard",
+            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1053"
+          }
+        ]
+      },
+      {
+        "name": "Masonry apprenticeship and contracting",
+        "officialScope": "A masonry apprentice builds trade skills under the program and employer. California gives masonry contractors a C-29 classification with a defined scope for natural and manufactured stone and other named materials.",
+        "workplaceBoundary": "The contractor classification is separate from an employee's preparation and the review authority assigned by a project. Construction worker protection duties have a separate applicable standard.",
+        "verificationTips": "Confirm the sponsor's current terms, which activities are assigned first and what contractor or site requirements fit the proposed job.",
+        "officialLinks": [
+          {
+            "label": "California Stone Mason program",
+            "href": "https://dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=9490"
+          },
+          {
+            "label": "California C-29 scope",
+            "href": "https://web.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C29"
+          },
+          {
+            "label": "Construction exposure standard",
+            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1153"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Make the first assignment concrete",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Stone shop",
+        "question": "Which part checks and finish records would I learn in the first weeks, and who approves a deviation?"
+      },
+      {
+        "label": "Masonry employer or sponsor",
+        "question": "Does the first assignment involve new work or repair, and how will reviewed work count toward my preparation?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Simulated document review: Check a shop order or repair scope in five minutes",
+    "summary": "Choose one paper track at the 4 p.m. snapshot and draft a brief handoff. Use only the supplied figures and role assignments. The links describe the occupations. Nothing is measured, moved, operated, installed or submitted in this practice.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Public occupation references: ",
+    "publicLinks": [
+      {
+        "label": "O*NET stone cutters and carvers",
+        "href": "https://www.onetonline.org/link/summary/51-9195.03"
+      },
+      {
+        "label": "O*NET stonemasons",
+        "href": "https://www.onetonline.org/link/details/47-2022.00"
+      }
+    ],
+    "factSummaryHeading": "Two simulated records: ",
+    "factSummary": "A. Work order WO-33 lists five pieces requiring both a signed dimension check and a signed finish check. P1, P2 and P3 have both signatures. P4 has a signed dimension check and an unsigned finish entry. P5 has a signed finish check with no dimension entry. No release appears. The shop quality lead approves release and the shipping clerk records the approved release against each named piece.\n\nB. Site request SR-12 covers the wall at Door C. The currently approved repair runs through courses 1 to 3, inclusive. The contractor's newly submitted request includes course 4. The paper shows receipt of that request. No decision has been made. Only the designated project reviewer can approve adding a course and the site coordinator records the authorized change.",
+    "taskA": {
+      "title": "Count the confirmed pieces",
+      "instruction": "Give the number meeting both requirements out of five pieces. State precisely what is incomplete for P4 and P5. Give the release status, approver and recorder."
+    },
+    "taskB": {
+      "title": "Write a scope status note",
+      "instruction": "Identify the currently approved courses and the submitted addition. Distinguish receipt of the new request from its pending decision, and give the approver and recorder."
+    },
+    "rubricTitle": "Check the handoff",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Meet both shared checks and both for your track. Use the evidence exactly as supplied.",
+    "rubricItems": [
+      "Both: Give the record identifier and 4 p.m. snapshot.",
+      "Both: State the approval is pending, and name the authority and the recorder.",
+      "Track A: Give the confirmed count out of five, with pieces as the count unit.",
+      "Track A: Distinguish the kind of incomplete evidence on the two unconfirmed pieces.",
+      "Track B: Specify the approved course range and separately identify the proposed added course.",
+      "Track B: Distinguish the status of the received request from the decision status."
+    ],
+    "sampleAnswerALabel": "Shop quality note: ",
+    "sampleAnswerA": "At 4 p.m., WO-33 has three of five pieces with both signed checks. P1 through P3 meet the paper prerequisites. P4's dimension check is signed, but its finish entry needs a signature. P5 clears the finish check, and its dimension entry is missing. Release remains pending. Approval belongs to the shop quality lead. The shipping clerk enters the approved decision for that piece. I would preserve both incomplete items under their separate statuses.",
+    "sampleAnswerBLabel": "Repair scope note: ",
+    "sampleAnswerB": "At 4 p.m., SR-12 shows courses 1 through 3 at Door C as the approved repair scope. Course 4 is the submitted addition. The receipt establishes that a request arrived and the decision on the added course is pending. I would keep course 4 outside the authorized scope while recording its current status. Approval for the added course belongs to the designated project reviewer. The site coordinator logs the authorized decision for the affected wall."
+  },
+  "checklist": {
+    "title": "Check the product and working conditions you want",
+    "summary": "Choose one paper skill and one work constraint before opening a job description or training listing.",
+    "skillsHeading": "Skills worth showing",
+    "skillsOptions": [
+      {
+        "id": "piece",
+        "label": "Follow a piece through its quality record",
+        "summary": "Keep the drawing version, finish evidence and release status attached to the piece.",
+        "interviewQuestions": [
+          "How do new fabricators learn to document piece checks?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "section",
+        "label": "Show what scope applies to a wall",
+        "summary": "Identify the approved location and explain what remains open.",
+        "interviewQuestions": [
+          "Who reviews a site question when the marked scope seems incomplete?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "approval",
+        "label": "Keep a decision separate from its request",
+        "summary": "Use dates and named roles so a reader can trace who authorized an action.",
+        "interviewQuestions": [
+          "What are the usual handoffs between the worker and project or shop reviewer?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions worth checking",
+    "conditionsOptions": [
+      {
+        "id": "shop",
+        "label": "Work at the pace of the stone shop",
+        "summary": "Confirm standing and handling demands, shift pattern and supervised training.",
+        "interviewQuestions": [
+          "Which duties are repeated most often on an ordinary shift?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "site",
+        "label": "Adapt to construction schedules",
+        "summary": "Check travel, outdoor work, physical demands and weather interruptions.",
+        "interviewQuestions": [
+          "How far do crew assignments move during a typical month?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "learn",
+        "label": "See a path beyond early support work",
+        "summary": "Look for time and mentorship to develop the work you most want to do.",
+        "interviewQuestions": [
+          "How are early-stage training goals and paid hours recorded?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who will supervise the first weeks?",
+      "What will be different in the work after the first year?"
+    ],
+    "crossTrackNote": "A stronger interest in following individual pieces and a stronger willingness to travel can point to different options. Use both criteria when comparing the offers.",
+    "offlinePrintHint": "Bring one reviewed piece or scope example and a practical question about hours."
+  },
+  "tools": {
+    "title": "Continue the decision at your own pace",
+    "summary": "Pick a resource for interests, setting, another trade comparison or interview preparation.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "title": "Explore practical and visual work interests",
+        "description": "Consider which work activities draw you in.",
+        "purposeHint": "Use to choose roles to investigate.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "tone": "neutral"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "title": "Compare a shop with a project site",
+        "description": "Explore which activities, style and work environment suit you.",
+        "purposeHint": "Use if both trades have interesting products.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "tone": "accent"
+      },
+      {
+        "id": "compare",
+        "badge": "Two occupations",
+        "meta": "Career comparison",
+        "title": "Compare another pair of roles",
+        "description": "Use two exact job titles to see how their work and entry differ.",
+        "purposeHint": "Use after identifying more options.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "tone": "neutral"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "title": "Save your scope and training questions",
+        "description": "Write down first assignments, work conditions and who will review progress.",
+        "purposeHint": "Use before meeting an employer or apprenticeship sponsor.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet",
+        "tone": "neutral"
+      }
+    ],
+    "profileLinksLabel": "Read the full occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Stone Cutters and Carvers, Manufacturing",
+        "href": "/en/career/jobs/stone-cutters-and-carvers-manufacturing"
+      },
+      {
+        "label": "Stonemasons",
+        "href": "/en/career/jobs/stonemasons"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "overlap",
+      "question": "Can one worker both fabricate stone and install it?",
+      "answer": "Some employers combine shop and site tasks, while others put them in separate jobs. Read where the worker spends the day and which product or installed section they hand over. Relevant training, safety obligations and any jurisdictional contracting requirements depend on the assigned work."
+    },
+    {
+      "id": "salary",
+      "question": "How can I compare actual pay if the manufacturing wage is pooled?",
+      "answer": "Use the offered base, expected hours and documented shift or training pay. A grade may reflect finishing skill, dedicated machine work, trade progression or leading a site crew depending on the employer. Ask where a new hire can move beyond moving stock or repeating one production check. Use same-city, like-level offers and compare guaranteed paid weeks, benefits, required training and travel costs."
+    },
+    {
+      "id": "entry",
+      "question": "Is a postsecondary certificate required to work in stone manufacturing?",
+      "answer": "O*NET shows that some survey respondents reported that preparation, while most of the displayed responses report high school or equivalent. A named employer can set its own qualifications. Compare the posted role's supervised training and required duties before paying for a program."
+    },
+    {
+      "id": "fit",
+      "question": "Which role offers more detailed visual work?",
+      "answer": "Manufacturing may involve closely checking a piece against a pattern, finish or edge. Restoration masonry may also have exacting visual requirements, applied to stonework in its setting. A production shift and a preservation project can feel quite different, so read typical assignments and expected output."
+    },
+    {
+      "id": "scope",
+      "question": "Does a shop release mean the piece is accepted on the building?",
+      "answer": "A shop release records readiness for the specified part or shipment. Installation and acceptance concern the actual location and project requirements. Ask which records the reviewer expects for an installed opening or repaired area."
+    },
+    {
+      "id": "automation",
+      "question": "What do digital tools change in these trades in 2026?",
+      "answer": "A CAD file can organize part dimensions or an elevation where digital drawings are used. A shop's digital production assignment may be distinct from its cutter or carver role. A worker still checks the real stone and the reviewer resolves any mismatch in drawings, samples or installation scope. These capabilities do not indicate how common adoption is."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Work and entry evidence",
+      "links": [
+        {
+          "label": "O*NET manufacturing stone cutters",
+          "href": "https://www.onetonline.org/link/summary/51-9195.03"
+        },
+        {
+          "label": "O*NET stonemasons",
+          "href": "https://www.onetonline.org/link/details/47-2022.00"
+        },
+        {
+          "label": "Earthworks stone fabricator",
+          "href": "https://earthworksstone.com/blog/career/stone-fabricator/"
+        },
+        {
+          "label": "BLS masonry workers",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/brickmasons-blockmasons-and-stonemasons.htm"
+        },
+        {
+          "label": "California Stone Mason program",
+          "href": "https://dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=9490"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "National hourly wage sources",
+      "links": [
+        {
+          "label": "Pooled manufacturing wage row",
+          "href": "https://www.onetonline.org/link/localwages/51-9195.03"
+        },
+        {
+          "label": "Exact stonemason wage row",
+          "href": "https://www.onetonline.org/link/localwages/47-2022.00"
+        },
+        {
+          "label": "May 2025 OEWS notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "Contracting, workplace and project documents",
+      "links": [
+        {
+          "label": "California C-29 masonry contractor",
+          "href": "https://web.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C29"
+        },
+        {
+          "label": "OSHA general industry silica",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1053"
+        },
+        {
+          "label": "OSHA construction silica",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1153"
+        },
+        {
+          "label": "GSA limestone matching",
+          "href": "https://www.gsa.gov/orphaned/gsa-home-page/real-estate/preservation-specifications/installation-of-new-limestone-to-match-existing"
+        },
+        {
+          "label": "Earthworks digital production role",
+          "href": "https://earthworksstone.com/blog/career/cnc-programmer/"
+        }
+      ]
+    }
+  ]
+}

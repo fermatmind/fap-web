@@ -1,0 +1,625 @@
+{
+  "pairId": "retail-loss-prevention-specialists-vs-security-managers",
+  "locale": "zh-TW",
+  "title": "零售防損專員 vs 安全經理：誰交門市差異，誰追跨點改善？",
+  "shortTitle": "零售防損專員 vs 安全經理",
+  "description": "比較臺灣零售防損與企業安全經理，從盤點例外、跨點風險報告、委外契約及權限覆核，看日常責任與任用條件。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "零售防損專員盯的是哪些門市差異有佐證、還有哪些得回查，交門市週報、分類及追蹤。安全經理則把各據點的問題拉到同一份風險登錄表，定權責、看委外服務品質，再追改善是否完成。以臺灣職缺為例，屈臣氏的區域防損會分析門市例外報表，但不直接帶人；酷澎的企業安全管理角色則管跨點政策、預算與委外。若你喜歡沿單據查一筆紀錄，先看防損。願意協調各單位承接、替管理決策準備佐證，就看經理職務。",
+    "roleA": {
+      "badgeTitle": "零售防損專員",
+      "riasecLabel": "何倫 CER",
+      "aliases": "Retail Loss Prevention Specialists、區域防損、門市稽核。",
+      "keywords": "門市週報、盤點差異、佐證、待查清單"
+    },
+    "roleB": {
+      "badgeTitle": "安全經理",
+      "riasecLabel": "何倫 ECI",
+      "aliases": "Security Managers、企業安全管理、區域安全治理。",
+      "keywords": "風險登錄表、委外服務水準、責任人、改善覆核"
+    },
+    "interviewBoundaryTitle": "面試時先確認你要對什麼負責",
+    "interviewBoundaryQuestions": [
+      "哪些差異可以回報已查證，哪一步仍須門市或區域主管核准？",
+      "公司讓這個經理職審報告、管理預算或談委外服務時，哪些決定要另送簽？"
+    ],
+    "riasecBoundaryNote": "何倫碼可用來比對對帳、溝通與管理的興趣。實際任用、個資權限和委託工作依臺灣法規及書面分工。"
+  },
+  "topology": {
+    "title": "從門市差異一路追到改善覆核",
+    "summary": "兩邊可以在同一場會議碰面，但各自有要交的資料。先知道報表能說明什麼，再問誰可更動流程。",
+    "ariaLabel": "零售防損的門市差異與安全經理的跨點改善分工",
+    "leftZoneTitle": "零售防損｜整理店內例外",
+    "leftSteps": [
+      {
+        "title": "核對批次",
+        "detail": "把盤點差異單與原始報表的日期、單位、範圍和版本對齊。欄位不完整時先標待補。"
+      },
+      {
+        "title": "留稽核佐證",
+        "detail": "說明哪些單據能證實差異，列門市需追加的文件與時間。差異成立和原因成立是兩次判斷。"
+      },
+      {
+        "title": "交門市週報",
+        "detail": "把已核與待查分欄交區域主管，不將個資、未查主張或尚未核准的帳務處置寫進流轉摘要。"
+      }
+    ],
+    "centerZoneTitle": "報表在這一點交接",
+    "upperBridge": {
+      "title": "能交付的當期資訊",
+      "line1": "已核對的報表用同一期間和分母比較。",
+      "line2": "列原因能否成立、接手窗口及下次查核。"
+    },
+    "lowerBridge": {
+      "title": "要先回到權責的人",
+      "line1": "申請新增資料或改責任，由權責主管核定。",
+      "line2": "有委託時要看書面範圍與實際被指派的人。"
+    },
+    "rightZoneTitle": "安全經理｜追跨點改善",
+    "rightSteps": [
+      {
+        "title": "讀風險登錄表",
+        "detail": "辨認問題影響哪些單位及期限，指定改善責任人、統計口徑與下一次覆核。"
+      },
+      {
+        "title": "查委辦責任",
+        "detail": "檢查委外服務水準、已做的證據與待驗收事項。公司預算、契約及資料授權依不同核准程序。"
+      },
+      {
+        "title": "回公司覆核",
+        "detail": "把已驗收件和未結案件送主管看。寫出下一次查什麼以及交回誰負責，不能只更新顏色或打勾。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "在同一份例外清單上，比較八種責任",
+    "summary": "看兩職分別交出哪份文件、用哪些工具、承擔哪些責任。靠近門市或常開管理會議，會有不同的實際工作代價。",
+    "roleAColumn": "A｜零售防損專員",
+    "roleBColumn": "B｜安全經理",
+    "expandButtonLabel": "展開三行",
+    "collapseButtonLabel": "收起三行",
+    "hybridRoleNote": {
+      "prefix": "區域防損可能同時做政策建議、教育訓練與門市督導。",
+      "linkLabel": "查看零售防損專員職業檔案",
+      "href": "/zh-TW/career/jobs/retail-loss-prevention-specialists",
+      "suffix": "。先問是否有直屬人員、能核何種證據、預算或委外由誰負責。"
+    },
+    "rows": [
+      {
+        "id": "result",
+        "dimension": "交付物",
+        "roleA": "交盤點差異單、稽核佐證、門市週報和改善建議。重點是下一位承辦能看到資料來自哪一期、哪些原因仍需回查。",
+        "roleB": "交風險登錄表、委外服務水準的履約摘要、改善排程及覆核記錄。各據點回報明細不同，主管仍要能比較同一週期及基準的結果。",
+        "defaultVisible": true
+      },
+      {
+        "id": "documents",
+        "dimension": "一線工具與材料",
+        "roleA": "用門市例外報表、盤點紀錄和內部核准欄，將貨品異動、文件日期和數量比較。缺原票或查不到同版單時就留待查，別以報表截圖取代事實。",
+        "roleB": "用跨點改善清冊、服務契約、風險等級、預算與權限覆核紀錄。管理摘要需要能點回哪個窗口覆核哪一件，以及驗收要件。",
+        "defaultVisible": true
+      },
+      {
+        "id": "sign",
+        "dimension": "可以簽哪一段",
+        "roleA": "按授權核對、整理與提交門市差異，帳量異動與後續處理由對應權責人員批准。特定職缺可能受指派查閱資料，需按實際目的、權限與合法規範。",
+        "roleB": "依委任範圍提出資源或跨點改善方案、督導驗收。新增資料權限與改委外契約均查相應核定人；法務、採購或資料權責人員另按制度承接。",
+        "defaultVisible": true
+      },
+      {
+        "id": "sector",
+        "dimension": "可能的雇主場域",
+        "roleA": "零售連鎖的稽核管理部、營運支援或店端內控工作。屈臣氏的樣本在區域門市，須出差，但店端和直管範圍由雇主的職務說明決定。",
+        "roleB": "企業直接僱用可能覆蓋多個營運位置，也有承攬保全業的案場督導。企業安全經理與保全業依法報備的經理人是否為同一身分，要看實際委任和雇主。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "需要追回門市逾期資料、在限定時間讀數字和寫內部報告。有些職缺須外出。若看見差異就想立刻定論，這種經常留待查和反覆請對方補件的節奏會很吃力。",
+        "roleB": "主管會碰到承攬、營運及不同據點對優先序的意見並不一致。願不願意開會和處理未驗收事項，比喜不喜歡單次查核更能區分是否適合。",
+        "defaultVisible": true
+      },
+      {
+        "id": "work",
+        "dimension": "和誰一起做",
+        "roleA": "門市提供原始單據，營運或財務端核對調整，區域主管按流程分派。遇到不同版本的物料或報表，查到原始狀態再請負責人更正。",
+        "roleB": "與營運、法務、採購、資料保護及外部承攬窗口協調。簽約方與實際執行方各有責任，不能把高層對一案的核准推及其他據點。",
+        "defaultVisible": false
+      },
+      {
+        "id": "review",
+        "dimension": "什麼算有進展",
+        "roleA": "報表能說明本期應核多少、已補佐證多少、仍缺什麼。把已查清的事與仍需驗證的成因分開；差異金額高低本身不是任何人有責的結論。",
+        "roleB": "改善單有期限、責任人、完成證據及驗收結果。進行與閉案兩個指標分開，按本期應覆核的範圍看落差及重新排程。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "學歷與轉職入口",
+        "roleA": "可從店務、稽核、存貨或營運報表工作查證自己會哪些任務。雇主會看經驗與文書能力，應特別核公告中的入職條件。",
+        "roleB": "查雇主要營運、專業風險管理或保全督導經驗。酷澎的資深樣本列大學與多年相關管理經驗，另偏好國際專業認證；此為特定用人條件。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "週五要送管理摘要，佐證還沒齊",
+    "summary": "兩座表都看得到短少與逾期字樣，並不能用其中一份取代另一份。下一班要知道它所收到的資料可以用到哪裡。",
+    "triggerLabel": "兩張表同時進議程：",
+    "triggerBody": "一組門市差異還有缺文件，另一組到期改善已收到廠商回報但有幾筆尚未驗收。週會只已准用內部摘要，臨時要求新增資料的申請還沒有批准。",
+    "triggerCaveat": "文件缺一頁不能說明差異原因，廠商已回覆也不等於完成驗收。把資料與權責的例外分開交。",
+    "rows": [
+      {
+        "stage": "門市差異查核",
+        "roleLabel": "零售防損專員",
+        "tone": "roleA",
+        "verifiedFacts": "從門市報表與單據辨認日期、件別和數量，保留聯絡記錄與仍需回查的欄位。",
+        "openGaps": "帳量未對上可能是記錄時點、退換貨或原始資料不齊。也沒有取用新增資料的核可。",
+        "actionAndApproval": "依現有授權交已核差異的匿名摘要及待補清單，原單留給具權限者內部核對。新增收集由區域主管依目的及權限核定，再交指定承辦辦理。"
+      },
+      {
+        "stage": "跨點改善與委外驗收",
+        "roleLabel": "安全經理",
+        "tone": "roleB",
+        "verifiedFacts": "有服務承接單位、日期和回覆，能回查到哪些措施可列已驗收、哪些還在等覆核。",
+        "openGaps": "供應商回報不足以關閉改善件，也不能直接擴張委辦服務範圍。",
+        "actionAndApproval": "由安全經理依權責送狀態摘要。新增資料使用或變更契約依相應程序核定後再指派執行，未核改善仍留待驗。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "留一份可回到原始記錄的週報",
+    "recoveryAcceptanceCriteria": "寫出每份報表的版本、截點和分母。待查件有責任人與期限，已驗收可追證據。任何權限變更有原核准記錄和指定執行人。",
+    "defenseLayerNote": "資料只可按合法目的和必要範圍利用。零售與保全業依各自適用的個資規範管理。工作資料可以只交匿名摘要，不能因同在跨點會議便一併分發身分、會員內容或可識別影像。"
+  },
+  "payAndCerts": {
+    "title": "薪資、任用和保全範圍怎麼查",
+    "summary": "用臺灣具名雇主案例拆計薪，用統計表判斷能不能比。依法查核保全人員或經理人的條件，看的是雇主及實際任務。",
+    "salaryHeading": "兩邊有沒有能相減的薪資？",
+    "salaryBody": "勞動部表 3 有中階主管、監督人員，以及建築物管理員、保全及警衛等寬組。表 9 有零售業對應欄，表 16 有保全及偵探業對應欄。都涵蓋多種職務，沒有單列固定職名的兩組同城市數據。114 年 7 月經常性薪資以新臺幣元計，113 年全年薪資所得以萬元計，都是全時調查。跨分類、期間與地區不能相減。\n\n屈臣氏的具名防損刊載是面議，標經常性薪資達四萬元或以上，沒有實際核薪。酷澎安全管理樣本寫管理範圍和年資、未列薪資。另有洪英保全的總公司幹部案例，報月薪 32,000 至 50,000 元，依學歷、年資或證明核算。該刊載覆蓋多種幹部層級，也有案場開發獎勵，是外包保全督導工作的一例。\n\n同城同級比較書面條件時，可先分固定月薪、外勤交通、值班或加班和有條件獎金。問主管是否需跨點支援、費用和時間有沒有計薪，固定受僱期多長。先按有保障的聘期與工時核對總固定收入，有條件給付另列，才看兩份工作的實際差異。",
+    "certs": [
+      {
+        "name": "臺灣保全業與執行保全業務人員",
+        "officialScope": "保全業是依法取得許可並設立經營保全業務的股份有限公司。僱用保全人員原則上先送名冊，經當地主管機關審查合格後再僱；必要例外才可先僱，並依細則在僱後二日內報請查核。",
+        "workplaceBoundary": "保全業法第十之一條列不得擔任保全人員的情形及例外。第十之二條要求保全業給職前至少一週、現職每月至少四小時在職訓練。零售雇主的內部防損查核，不能因名稱有安全而直接套用。",
+        "verificationTips": "若職缺由保全業僱用且要執行該業務，詢問送審、派任及訓練分工。一般直聘職再查對應授權。",
+        "officialLinks": [
+          {
+            "label": "法規資料庫｜保全業法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080081",
+            "note": "第三、五、十至十二及十五條。"
+          },
+          {
+            "label": "法規資料庫｜保全業法施行細則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080082",
+            "note": "第六條的先行僱用例外及報查。"
+          }
+        ]
+      },
+      {
+        "name": "保全業經理人與企業安全經理",
+        "officialScope": "依保全業法第十一條，公司法第三十條第二至六款所列情形不得充任保全業董事、監察人或經理人。任職或異動後七日內由保全業報當地主管機關備查。",
+        "workplaceBoundary": "保全業受任業務依第十二條須書面契約，並負所僱保全人員的監督責任。一般企業職缺寫經理，先查實際委任和管理範圍。兩處稱呼不等於同一法定身分。",
+        "verificationTips": "請雇主說明是否依法報備、對誰報告、預算與契約的決定由哪一層核准。",
+        "officialLinks": [
+          {
+            "label": "法規資料庫｜保全業法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080081",
+            "note": "第三、五、十至十二及十五條。"
+          },
+          {
+            "label": "酷澎｜企業安全資深經理",
+            "href": "https://www.coupang.jobs/tw/jobs/8461404/sr-manager-global-security/?gh_jid=8461404",
+            "note": "115 年 12 月臺北案例，政策、風險登錄、預算與服務水準。"
+          },
+          {
+            "label": "台灣就業通｜洪英特勤保全總公司幹部",
+            "href": "https://job.taiwanjobs.gov.tw/Internet/index/jobDetail.aspx?EMPLOYER_ID=2512081&HIRE_ID=13598931&R2=",
+            "note": "工作代碼 13598931，履約與案場督導，列契約型態與待遇。"
+          }
+        ]
+      },
+      {
+        "name": "海外專業認證與雇主偏好",
+        "officialScope": "酷澎將 PSP、CPP、CFE 列作特定徵才的優先條件。可依認證機構檢視資歷和考核範圍。",
+        "workplaceBoundary": "這類認證是應徵與能力訊號，與保全業許可、僱用審查、公司經理人備查或內部資料權限分開。",
+        "verificationTips": "詢問目標雇主在何種職級採認、是否只作加分，以及所需的證明材料。",
+        "officialLinks": [
+          {
+            "label": "ASIS｜PSP 專業認證",
+            "href": "https://www.asisonline.org/certification/physical-security-professional/",
+            "note": "專業認證，是否加分依用人條件。"
+          },
+          {
+            "label": "酷澎｜企業安全資深經理",
+            "href": "https://www.coupang.jobs/tw/jobs/8461404/sr-manager-global-security/?gh_jid=8461404",
+            "note": "115 年 12 月臺北案例，政策、風險登錄、預算與服務水準。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面試時對照三個實際安排",
+    "interviewChecklistQuestions": [
+      {
+        "label": "核准",
+        "question": "哪些差異能由這個職位獨立定稿，哪個核定人可批准改帳或擴大資料用途？"
+      },
+      {
+        "label": "出勤",
+        "question": "會議、門市往返、跨點待命落在哪些時段？實際給付如何分列？"
+      },
+      {
+        "label": "委辦",
+        "question": "外部承攬窗口可以改什麼，什麼情況要回原契約與採購窗口？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "用你願意接手的交件選工作",
+    "summary": "若只能選一份檔案來核，有興趣追一筆門市原始紀錄，還是把地方主管和委外單位交上來的版本收攏？再看真實條件。",
+    "skillsHeading": "比對實際能力",
+    "conditionsHeading": "核你能接受的職務條件",
+    "skillsOptions": [
+      {
+        "id": "check",
+        "track": "roleA",
+        "label": "會對日期與單據來源",
+        "summary": "對帳不只要算對，也要分本期與前期、已回覆與待查、原因已證和原因未核。",
+        "interviewQuestions": [
+          "區域每次會議需要哪三種原始紀錄？ "
+        ]
+      },
+      {
+        "id": "join",
+        "track": "roleB",
+        "label": "會讓狀態有接手人",
+        "summary": "有委外依據及日期，找得到誰執行、誰驗收，還可以看出某個項次為什麼沒到期。",
+        "interviewQuestions": [
+          "若兩個部門都不承接未驗收的改善，誰分派？"
+        ]
+      },
+      {
+        "id": "scope",
+        "label": "能依授權摘錄資料",
+        "summary": "確認需求目的和准核範圍，先提供必要欄位。未准調取或傳送的內容不加進報表。",
+        "interviewQuestions": [
+          "這張報表能給哪些角色，改授權由誰決定？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "travel",
+        "track": "roleA",
+        "label": "知道門店往返吃多少時間",
+        "summary": "區域防損可能出差。查交通時間、報表期限與門市補件節奏，面試請雇主講一週怎麼安排。",
+        "interviewQuestions": [
+          "同一週要走多少門市，差旅費如何給付？"
+        ]
+      },
+      {
+        "id": "coord",
+        "track": "roleB",
+        "label": "能承擔跨部門的延宕",
+        "summary": "會議不能直接完成改善。若負責跨點、供應商及預算，要接受分歧、審核等待和後續複查。",
+        "interviewQuestions": [
+          "跨點改善沒有完成，會影響誰的驗收或考核？"
+        ]
+      },
+      {
+        "id": "hours",
+        "label": "能接受值班與職務範圍",
+        "summary": "同名有直聘、局部外勤或受託管理，工作時間與實際給付均查書面條件。",
+        "interviewQuestions": [
+          "夜間或假日聯絡由誰輪值，固定給付包含哪些時段？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "可以看以自編資料示範的門市差異單或改善表嗎？",
+      "這個職位可以提出哪些決策，誰能核准或執行？"
+    ],
+    "crossTrackNote": "試做只用來源、日期、責任人與核准狀態的紙面資料。面試作品亦可用虛擬單號，不帶真實地點、顧客或個案。",
+    "offlinePrintHint": "可印一張週報和一張改善清單，圈本期、分母和各自的核准欄。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "離線交接｜一張週報與一張改善清冊",
+    "summary": "任選一軌，約五分鐘。照紙上兩張表算不同完成比例，寫給下一位有權接手的人。全程用自編資料。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開原件參考：",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "離線事實卡：",
+    "publicLinks": [
+      {
+        "label": "台灣屈臣氏｜區域防損職務",
+        "href": "https://www.1111.com.tw/job/132841098/?mid=searchlist",
+        "note": "115 年門市例外分析、文件與區域稽核案例。"
+      },
+      {
+        "label": "法規資料庫｜個人資料事故通報與紀錄表",
+        "href": "https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000303344&lan=C",
+        "note": "取時間、摘要與因應欄位，題目無真實事故。"
+      }
+    ],
+    "factSummary": "週會合卷 LP-17 第三版，十二月十二日十六時截點，兩表都只計本週到期。門市六張應覆核差異單，四張已有佐證且完成覆核，兩張缺原單。另外一張是前週結案，已排除。區域主管已准防損承辦把四張的匿名摘要交門市主管，新增資料查核未准，由區域主管先核，指定承辦才可辦理。\n\n改善簿有五筆本週應覆核，三筆已驗收，一筆已收到回報但待驗，一筆沒有回報。外加一筆下週才到期。企業安全主管已准安全經理提交這份匿名進度摘要，沒有准改資料權限。權限變更須資料權責主管核定，再由指定管理人執行。",
+    "taskA": {
+      "title": "交門市差異週報",
+      "instruction": "列單號、版本、截點及兩張表的完成比、本期分母。區分缺件和跨週，寫明可交誰、誰核新增查核及誰執行。"
+    },
+    "taskB": {
+      "title": "交跨點改善進度",
+      "instruction": "用同一單號版次及截點，分清門市差異與改善驗收。列待驗、未回和跨週，寫明當前摘要授權與權限變更的核准及執行人。"
+    },
+    "rubricTitle": "交班可查核的標準",
+    "rubricHeading": "共用加本軌四點：",
+    "rubricPassRule": "共用兩點與所選軌兩點都對才通過。",
+    "rubricItems": [
+      "共用一：單號、版本與截點齊，列兩張表本期完成比和單位。",
+      "共用二：缺佐證及待驗都不算完成，不據此指認責任。",
+      "A軌一：兩張缺原單、前週一張排除。",
+      "A軌二：已准匿名交門市主管，新增查核未准；區域主管先核再指派。",
+      "B軌一：待驗、未回與下週件分列。",
+      "B軌二：經理獲准提交摘要，權限沒准改；資料權責主管核後由指定管理人辦。"
+    ],
+    "sampleAnswerALabel": "門市軌樣答：",
+    "sampleAnswerA": "LP-17 第三版，十二月十二日十六時。門市覆核四／六張，兩張缺原單，前週一張剔除；改善已驗三／五筆。缺件和待驗都不能算完成，也不能指認責任。區域主管已准防損承辦交匿名摘要給門市主管。新增查核未准，請區域主管先核，由指定承辦執行。",
+    "sampleAnswerBLabel": "改善軌樣答：",
+    "sampleAnswerB": "LP-17 第三版，十二月十二日十六時。本週改善驗收三／五筆，回報待驗一筆、一筆未回，下週到期另列。門市已核四／六張，缺件不計完成，沒法指認責任。企業安全主管已准安全經理提交匿名摘要，權限改動未批准，須資料權責主管核定後交指定管理人處理。"
+  },
+  "tools": {
+    "title": "把想做的責任變成面試問題",
+    "summary": "挑一個要查清的證據或條件，記下一個可回頭核對的行動。",
+    "profileLinksLabel": "完整職業檔案",
+    "cards": [
+      {
+        "id": "riasec",
+        "badge": "何倫興趣",
+        "meta": "何倫職業興趣測驗 60 題",
+        "tone": "neutral",
+        "title": "看自己傾向查單還是分派",
+        "description": "比較一筆帳量差異和跨點改善中你想多負責哪一步。",
+        "purposeHint": "先寫一件希望增加的工作。",
+        "ctaLabel": "看何倫興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "style",
+        "badge": "工作方式",
+        "meta": "職涯規劃與工作風格測驗 94 題",
+        "tone": "accent",
+        "title": "比較作業節奏及外勤",
+        "description": "用門市往返、合約覆核與跨部門交接想像一週工時。",
+        "purposeHint": "留下實際要查的出勤條件。",
+        "ctaLabel": "看職涯與工作風格",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換組比較",
+        "meta": "職業對比工具",
+        "tone": "roleB",
+        "title": "看看防損和其他店務工作",
+        "description": "改用零售補貨、倉儲等角色，核對盤點與交貨分工。",
+        "purposeHint": "選一組你考慮過的工作。",
+        "ctaLabel": "換一組職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "準備面試",
+        "meta": "職涯興趣工作表",
+        "tone": "roleA",
+        "title": "記錄可驗的任用條件",
+        "description": "將主管權限、交班節點、委外服務及給付列成問題。",
+        "purposeHint": "寫下雇主和可核對的文件。",
+        "ctaLabel": "開啟職涯興趣工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinks": [
+      {
+        "label": "零售防損專員",
+        "href": "/zh-TW/career/jobs/retail-loss-prevention-specialists"
+      },
+      {
+        "label": "安全經理",
+        "href": "/zh-TW/career/jobs/security-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "which",
+      "question": "零售防損是不是安全經理的基層稱呼？",
+      "answer": "不一定。零售防損有專案、區域或門市稽核的職務，雇主也可能安排督導但沒有直屬人員。安全經理常要對跨點資源和改善負責。先查對象、分工與決策權限。"
+    },
+    {
+      "id": "permit",
+      "question": "直接進零售業做防損要先有保全員資格嗎？",
+      "answer": "先看誰僱用、是否執行保全業務。保全業聘人執行保全有法定審查及訓練。零售直聘內控或稽核則要核自己的用人條件和資料權限。"
+    },
+    {
+      "id": "vendor",
+      "question": "委外的工作出了問題，安全經理可以直接改做法嗎？",
+      "answer": "先檢查服務契約、驗收及自己受委任的範圍。可提改善、協調或排覆核，涉及契約及資料權限的改動依公司核准程序。完成與未驗收分開更新。"
+    },
+    {
+      "id": "privacy",
+      "question": "防損和安全經理都能看完整門市文件嗎？",
+      "answer": "要看資料目的、個人識別風險、實際業務指派和必要範圍。稽核摘要可以去識別，完整個資並非完成所有管理報表的必要條件。"
+    },
+    {
+      "id": "pay",
+      "question": "區域防損和安全經理的薪資，面試怎麼問？",
+      "answer": "先區分零售直聘的固定月薪、外勤給付，以及保全幹部的薪級或開發獎勵；企業安全管理樣本若未揭薪，就查書面聘用。問跨點預算、承攬驗收或證明是否納入定級。若新人固定在抄表或催回覆，問可否依權限接手差異覆核或驗收。最後把同城同級的固定薪、保障月數和工時放在同一期間算，差旅、加班、待命及有條件獎金分列。"
+    },
+    {
+      "id": "tools",
+      "question": "2026 年 AI 和其他工具可協助哪些事？",
+      "answer": "試算表或報表系統可協助彙整、找缺欄和提醒逾期。異常原因、資料調閱與改善驗收由有權者判斷。不能從工具誤差或筆數推出人員取代比例。"
+    },
+    {
+      "id": "work",
+      "question": "沒有安全管理經驗，先準備什麼作品？",
+      "answer": "可先用自編單據作一份週報，附每個比率的分母和例外。要走管理方向可另做期限與驗收標準的草表，讓同伴回放。不交原公司的資料及安全內容。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "固定職種及專業認證",
+      "links": [
+        {
+          "label": "O*NET｜零售防損專員",
+          "href": "https://www.onetonline.org/link/summary/33-9099.02",
+          "note": "固定職種範圍。"
+        },
+        {
+          "label": "O*NET｜安全經理",
+          "href": "https://www.onetonline.org/link/summary/11-3013.01",
+          "note": "固定職種範圍。"
+        },
+        {
+          "label": "ASIS｜PSP 專業認證",
+          "href": "https://www.asisonline.org/certification/physical-security-professional/",
+          "note": "專業認證，是否加分依用人條件。"
+        }
+      ]
+    },
+    {
+      "id": "jobs",
+      "title": "臺灣具名雇主",
+      "links": [
+        {
+          "label": "台灣屈臣氏｜區域防損職務",
+          "href": "https://www.1111.com.tw/job/132841098/?mid=searchlist",
+          "note": "115 年門市例外分析、文件與區域稽核案例。"
+        },
+        {
+          "label": "酷澎｜企業安全資深經理",
+          "href": "https://www.coupang.jobs/tw/jobs/8461404/sr-manager-global-security/?gh_jid=8461404",
+          "note": "115 年 12 月臺北案例，政策、風險登錄、預算與服務水準。"
+        },
+        {
+          "label": "台灣就業通｜洪英特勤保全總公司幹部",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/index/jobDetail.aspx?EMPLOYER_ID=2512081&HIRE_ID=13598931&R2=",
+          "note": "工作代碼 13598931，履約與案場督導，列契約型態與待遇。"
+        }
+      ]
+    },
+    {
+      "id": "law",
+      "title": "臺灣法規與公開表單",
+      "links": [
+        {
+          "label": "法規資料庫｜保全業法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080081",
+          "note": "第三、五、十至十二及十五條。"
+        },
+        {
+          "label": "法規資料庫｜保全業法施行細則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0080082",
+          "note": "第六條的先行僱用例外及報查。"
+        },
+        {
+          "label": "法規資料庫｜警政類非公務機關個資維護辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=D0080210",
+          "note": "第三、四、五、十四、十七、十八、二十條。"
+        },
+        {
+          "label": "法規資料庫｜零售業個資檔案安全維護辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0080062",
+          "note": "第三條的適用條件及第五、九條的報告與權限。"
+        },
+        {
+          "label": "法規資料庫｜個人資料事故通報與紀錄表",
+          "href": "https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000303344&lan=C",
+          "note": "取時間、摘要與因應欄位，題目無真實事故。"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "勞動部職類薪資原表",
+      "links": [
+        {
+          "label": "勞動部｜表 3 全體業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "主管寬組與保全警衛列。"
+        },
+        {
+          "label": "勞動部｜表 9 批發及零售業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435009.ods",
+          "note": "零售 H:J 的主管與保全等合併職群。"
+        },
+        {
+          "label": "勞動部｜表 16 支援服務業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435016.ods",
+          "note": "R:T 保全及偵探業寬群。"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 天雙軌紙上作品",
+    "title": "四週做門市差異報告和跨點改善摘要",
+    "summary": "用公開職責和空白報表做全程紙面演練。店別、批次及角色均自訂，只計文件與改善狀態，不讀真實安全資料或試用任何設備。",
+    "tracks": [
+      {
+        "id": "store",
+        "title": "門市防損",
+        "badge": "門市防損",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "自訂六張盤點差異單，標日期、單位、版本和狀態。請另一人檢查哪幾件可用、哪些需補。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "做一期週報，分本期需覆核、重複或跨期。讓同伴能檢查先後和分母如何選。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "把兩筆缺件轉為待查通知，列責任人與到期日。標註可以用哪份既核摘要，不能把待查填成確定。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "整合完整差異簿，附兩次更正的前後版本、簽准人與執行人。交件要找得到每個數字的原單。"
+          }
+        ]
+      },
+      {
+        "id": "govern",
+        "title": "安全管理",
+        "badge": "安全管理",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "造一份四項風險登錄，列影響範圍、改善責任人及覆核期限，內容只用文件類別和完成狀態。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "做委外服務報表，查哪些已交證明、已驗收或逾期。讓接班者按欄位重算到期案件的比率。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "用三筆改善摘要分開已有核定與正在等權責窗口。不填入真實權限、位置、人物或安全系統。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交跨點週會摘要，標哪件改期、由誰批准和何時複查。同伴能按清單一路回到起始單據。"
+          }
+        ]
+      }
+    ]
+  }
+}

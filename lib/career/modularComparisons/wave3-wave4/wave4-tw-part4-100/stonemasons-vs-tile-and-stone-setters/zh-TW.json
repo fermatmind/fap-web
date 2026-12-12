@@ -1,0 +1,626 @@
+{
+  "pairId": "stonemasons-vs-tile-and-stone-setters",
+  "locale": "zh-TW",
+  "title": "石匠 vs 瓷磚和石材鋪設工：做石砌構件，還是完成地牆面材？",
+  "shortTitle": "石匠 vs 瓷磚和石材鋪設工",
+  "description": "比較臺灣石匠與瓷磚和石材鋪設工的現地施工、查驗分工、任用與薪資，另有五分鐘紙面案例。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "同一面牆用石材，也可能有不同的工作。石匠受派砌築或修整牆段與石構件，要交石件的位置、接縫和可查現況；瓷磚和石材鋪設工受派處理磁磚或適用的石材面磚，交看得出基層、版次、面材與分區完成的表面。兩邊都可能放樣、裁修、安裝石材和處理接縫，職名要從實際交件責任辨別。若做的是古蹟原構件，再查核准計畫和主管機關權限；若在工廠按工單加工石製品，則另看切刻工位。",
+    "roleA": {
+      "badgeTitle": "石匠",
+      "riasecLabel": "何倫 RCA",
+      "aliases": "現地石工、砌石工、石件修整",
+      "keywords": "砌石、放樣基準線、原構件編號、監造查驗"
+    },
+    "roleB": {
+      "badgeTitle": "瓷磚和石材鋪設工",
+      "riasecLabel": "何倫 RCA",
+      "aliases": "磁磚鋪貼工、石材面磚鋪貼、泥水面材鋪貼",
+      "keywords": "施工製造圖、基層交接、接縫、自主檢查表"
+    },
+    "interviewBoundaryTitle": "先問工位、圖說和交件責任",
+    "interviewBoundaryQuestions": [
+      "這個缺要組砌石構件，還是負責面材鋪貼？你用什麼文件確認構件、分區及基層？",
+      "同一班會兼鋪石板、做基層交接或處理接縫嗎？誰交自主檢查、誰主持抽查及是否可接續？",
+      "若有舊構件、工地外加工或古蹟義務，哪些人負責製造、現地施工、監造查驗和主管機關核定？"
+    ],
+    "riasecBoundaryNote": "何倫興趣碼僅提示工作活動偏好。任用資格及現地責任依實際工作、適用法規和契約。"
+  },
+  "topology": {
+    "title": "從放樣位置到現地查驗，兩組有不同的憑據",
+    "summary": "同一工區可能各用石工圖與鋪貼圖。收到工作的那一刻先核工項、圖面及規格，交件時再看具體被指定的責任。",
+    "ariaLabel": "石匠和瓷磚和石材鋪設工各三步的現地工作圖",
+    "leftZoneTitle": "石匠",
+    "rightZoneTitle": "瓷磚和石材鋪設工",
+    "centerZoneTitle": "位置及表面各有來源",
+    "leftSteps": [
+      {
+        "title": "先核石件或砌體的位置",
+        "detail": "確認牆段、構件編號和設計圖，現場用放樣資料對照尺寸。舊構件若出現疑義先留下可追的現況。"
+      },
+      {
+        "title": "交石件和接縫",
+        "detail": "依已確認的圖說完成受派工序，寫定位、外觀及接縫檢查。若有原件身分，也保留對應的照片及圖號。"
+      },
+      {
+        "title": "區分實作與批准",
+        "detail": "交監造或契約指定角色核查。古蹟適用的原件替換、設計與現況不符，循特定報審途徑。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "認清基層與發布圖",
+        "detail": "對核准樣品、施工製造圖與實際分區，接收可用的基層確認資料。若工地已有人做打底，仍需按契約核交接。"
+      },
+      {
+        "title": "依受派的區完成面層",
+        "detail": "地牆面材會核到放樣、裁修、排向、縫與收邊等。交工時對應圖版、部位及當批材料。"
+      },
+      {
+        "title": "留自檢及查驗狀況",
+        "detail": "填自主檢查表的完成區段和待查項，再依流程交品管或監造安排抽查。保留後續工序的批准狀態。"
+      }
+    ],
+    "upperBridge": {
+      "title": "對同一區的文件",
+      "line1": "核砌體、構件編號、現行石工圖與已確定的位置。",
+      "line2": "核施工製造圖、基層及收到的核准樣品。"
+    },
+    "lowerBridge": {
+      "title": "現場自檢交不同的品質證據",
+      "line1": "砌石交錯位、尺寸和接縫等待覆查。",
+      "line2": "鋪貼交面材分區、與基層銜接及面層已自查狀態。"
+    }
+  },
+  "matrix": {
+    "title": "七個面向比較石工和面材鋪設",
+    "summary": "先看交件、工具、環境與案型，展開可查工序批准、任用及怎樣換班或交下一組。",
+    "roleAColumn": "石匠",
+    "roleBColumn": "瓷磚和石材鋪設工",
+    "expandButtonLabel": "展開 3 個比較維度",
+    "collapseButtonLabel": "收起 3 個比較維度",
+    "rows": [
+      {
+        "id": "deliver",
+        "dimension": "離場前交什麼",
+        "roleA": "對石構件、砌體、石牆或入口石階，交現地已做到哪一部分、石件號碼、參照圖及接縫檢查紀錄。文資案則需把原構件身分、施工前狀況與用料的可追文件交給監造。",
+        "roleB": "對壁面或地坪上的磁磚及適用石材磚，交版次、分區、基層確認和自檢；若排版、收邊、勾縫或坡向配合未完成，按圖面及工程要求留待辦，不把部分區已自檢寫成整案驗收。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "會用哪些工具與圖件",
+        "roleA": "可接觸放樣基準線、卷尺、水平尺、原構件圖及石作工具。砌體或石階的工作資料要能從實際部位找回原構件，不只寫「石材牆面已完成」。工位設備依人員分派。",
+        "roleB": "可看到面材施工製造圖、核准樣品、基層交接表、水平尺及裁修相關工具。面材表面看起來相似也要對材料型號和區位；另用自主檢查表交基層、縫及相關品檢。",
+        "defaultVisible": true
+      },
+      {
+        "id": "limits",
+        "dimension": "哪種負擔難適應",
+        "roleA": "搬動或修整石料可能耗體力，既有構件的尺寸、形貌或材料要逐件對。若在古蹟案，需配合原材保護與查驗，等批准的期間不能自行換料。偏好固定室內和單一工序者先問工位。",
+        "roleB": "鋪地面和牆面可能需蹲跪或伸手，還要配合粉塵、濕滑、前後工班及用料等待。若不喜歡重複排版、按圖對縫和收邊，或不能接受工區輪動與現地返查，先看案場要求。",
+        "defaultVisible": true
+      },
+      {
+        "id": "setting",
+        "dimension": "在哪種場域",
+        "roleA": "一般建築或修復案之石階、石牆、砌體、舊石門框可有現地石工。指定古蹟另有傳統匠師、監造及負責人分工。臺灣主計分類的石匠寬類本身也含部分石材鋪設。",
+        "roleB": "新建或室內外整修案以完成地牆面材為例，從瓷磚、陶瓷面材到適用的天然石材磚都有。台灣就業通的一份歷史泥作領班職缺也列磁磚和石材鋪貼，職稱不等於每一工位責任完全相同。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "完成自檢等於核過嗎",
+        "roleA": "石工交接前可查位置和石件狀況，監造依案查驗。古蹟用非原件或新品替換，須該古蹟主管機關審查通過。施工中現況與規劃設計不符，由監造人會同規劃設計人報主管機關同意後處理。",
+        "roleB": "鋪貼者可完成受派工序、自檢及交異常。若圖版、面材樣品、基層或放樣審查不一致，依個案權責核實並明記是否可接續。自檢表可以先交給監造，和正式查驗是分開兩個狀態。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "進用條件怎麼問",
+        "roleA": "先問工程是否一般石工或古蹟指定工項。一般工地查雇主分派、石作能力與工安訓練，古蹟的傳統匠師資格、工地負責人以及監造則依各自規定與工程文件。",
+        "roleB": "看是否要做面材準備、打底配合、鋪貼或完整的檢驗交付。泥水－面材鋪貼檢定是技能訊號，其各級涵蓋工序要另核，不代表任何做石材面層、特殊大板或高處作業都能接受。",
+        "defaultVisible": false
+      },
+      {
+        "id": "pace",
+        "dimension": "前後工班的接續",
+        "roleA": "石件可在場外先加工，到現場依工序砌設、修整及定位，與供料方要對到批次和圖號。若接舊石，下一班該知道哪一件仍待勘查，已完成的構件別混入待換件。",
+        "roleB": "面材可跟底層或防水工序銜接，也可能由同班組負責部分工作。分區完成面需交給品管或監造；一區濕區的坡向與另一區排版要分開看，別因用同批面材便合算。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "同一入口有石牆缺圖，鋪面有舊樣本",
+    "summary": "假設一段入口整修用石材。同一區的石構件與面材有兩套檔案，班組交班時各找到一份內容不合的舊資料。",
+    "triggerLabel": "發生了什麼：",
+    "triggerBody": "石匠有管理的構件編號與測繪資料，待核其中一件原石的圖版。鋪貼端有實際分區與面材樣本，發現樣本附上的編號對到旁一區。",
+    "triggerCaveat": "只在紙面看檔案與批准，不碰石件、現場工具、材料拆裝或貼附測試。",
+    "recoveryAcceptanceTitle": "兩張表如何交給對的權責人",
+    "recoveryAcceptanceCriteria": "先讓每條記錄能追回部位、圖版、樣品與疑義，石作端交現況供監造查驗。古蹟施工中若現況與規劃設計不符，由監造人會同規劃設計人報主管機關同意後處理。用非原件或新品替換，須先經該古蹟主管機關審查通過。鋪貼端補齊同區依據，再按契約查是否已准做下一工序。",
+    "defenseLayerNote": "將已收圖、已自檢、已交查驗、已核可下一工序分列。原件替換與鋪面施工各有批准的角色。",
+    "rows": [
+      {
+        "stage": "核石構件圖檔",
+        "roleLabel": "石匠",
+        "tone": "roleA",
+        "verifiedFacts": "現場有一筆石件編號與丈量紙。",
+        "openGaps": "適用圖版及是否可補料未證。",
+        "actionAndApproval": "由指定人向圖面承辦查，交監造審閱。"
+      },
+      {
+        "stage": "核樣本與區別",
+        "roleLabel": "瓷磚和石材鋪設工",
+        "tone": "roleB",
+        "verifiedFacts": "現場拿到兩區共用的紙本資料。",
+        "openGaps": "目標區的核准樣品有無相符仍待查。",
+        "actionAndApproval": "受指派的班組承辦查當區樣品，交指定品管覆核。"
+      },
+      {
+        "stage": "等接續文件",
+        "roleLabel": "瓷磚和石材鋪設工",
+        "tone": "roleB",
+        "verifiedFacts": "已記錄兩工序的不同缺件。",
+        "openGaps": "區域是否放行需依批准紀錄。",
+        "actionAndApproval": "按目前核准範圍交接，不把別區已准套到本區。"
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "石匠與鋪設工薪資，依工序及雇用類型對照",
+    "summary": "先辨受僱或承攬，以及單人做一段工序、跨工序或帶班。雇主實際開缺可能與職業分類不完全一樣。",
+    "salaryHeading": "統計背景、工資報價及同條件折算",
+    "salaryBody": "勞動部職類別薪資調查表 3 有「砌石、裁石及石雕人員」與「屋頂工作、地面牆面鋪設、泥作工作人員」，表 8 在營建工程業的石工近類缺值，另有鋪設及泥作寬類。調查是臺灣部分行業全時受僱者，政府機關排除。114 年 7 月經常性薪資以新臺幣元，113 年全年薪資所得以萬元，兩期不相同。沒有兩個固定職名精確薪差。\n\n石匠先問雇用是計日、月薪還是承攬，以及工地移動、原件查驗和材料調度是否另計。鋪貼工要問按區面積、工日、固定月薪或計件及保證工時，現地基層需等人驗過、重作或出差怎麼給付。和一般搬工或抄表支援相比，是否接放樣、材料核對或交查驗，請雇主說明如何進職級與調薪。\n\n做同城同級的比較時，把同一期保障日數及固定工資對在一起，再查交通、跨工區、夜班、加班、待工及工具費。若用工程計價，還要分費用包含哪些料與機具，及多少是自己的工資；別將有值的寬職群或工程價格換算成特定工作可領的固定收入。",
+    "certs": [
+      {
+        "name": "古蹟修復所用的傳統匠師身分",
+        "officialScope": "《古蹟修復及再利用辦法》第 12 條列三種傳統匠師資格：依文資法由主管機關認定為保存技術保存者、內政部刊印的臺閩地區傳統工匠名錄所列匠師，或具相當傳統技術及成果並經中央主管機關審查通過後公告。",
+        "workplaceBoundary": "適用古蹟修復及再利用辦法所規定的傳統匠師工作。石材安裝及鋪貼工序是否受此規定，依古蹟工程及法規確認，不代監造、工地負責人或主管機關權責。",
+        "verificationTips": "看工程是否屬古蹟、所派工作項及身分要求，核其資格證明和公告。",
+        "officialLinks": [
+          {
+            "label": "古蹟修復及再利用辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170048",
+            "note": "第 6、7、11 至 13、16 條。"
+          },
+          {
+            "label": "國家文化資產網唭哩岸打石",
+            "href": "https://nchdb.boch.gov.tw/assets/advanceSearch/ptp/20260302000003?preserverId=23902",
+            "note": "地方傳統技術與保存者。"
+          }
+        ]
+      },
+      {
+        "name": "泥水－面材鋪貼技能檢定",
+        "officialScope": "技檢規範分面材鋪貼丙、乙級。丙級包括砂漿打底、陶瓷面材平面鋪貼等範圍；乙級涵蓋對應的較進階工序與圖說。",
+        "workplaceBoundary": "技能證明不能替代每個工地的教育訓練、特殊設備授權、簽樣及自主檢查之外的正式抽查。大板固定及特別安裝方法須看工程規格。",
+        "verificationTips": "對照年度辦理、級別和實際工種，向用人方確認這份工作是在廠、一般泥水鋪貼或有其他專責。",
+        "officialLinks": [
+          {
+            "label": "泥水技能檢定職類規範",
+            "href": "https://ws.wda.gov.tw/Download.ashx?n=5oqA6KGT5aOr5oqA6IO95qqi5a6a5rOl5rC06IG36aGe6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE1L3JlbGZpbGUvMTAyMzkvMTQ5OTk4L2ZjOGY5YTk2LWNlNjMtNDM4My1hYTc2LTM3NzYwYjE0NWM4Ni5wZGY%3D#page=10",
+            "note": "丙級及乙級面材舖貼。"
+          },
+          {
+            "label": "桃園市工程施工規範索引",
+            "href": "https://pwb.tycg.gov.tw/cp.aspx?n=5079",
+            "note": "鋪地磚、石材磚鋪貼分列。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "請雇主指出書面條件",
+    "interviewChecklistQuestions": [
+      {
+        "label": "工序",
+        "question": "會接砌體、石件修整、材料鋪貼或其他工種？這實際工位有沒有寫分工表？"
+      },
+      {
+        "label": "薪酬",
+        "question": "按日、月薪或按區計價，哪部分有保障？待驗、移場及返工怎麼給付？"
+      },
+      {
+        "label": "查驗",
+        "question": "自主檢查由誰完成，正式抽驗、換料和准下工序各由哪位決定？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "選前問清要證明的是構件還是完成面",
+    "summary": "同一塊石料可在砌石或貼面工作出現。找你願意承接的查驗責任，比只看工作名稱更能對到雇主。",
+    "skillsHeading": "想練的工作技能",
+    "conditionsHeading": "願意接受的工地條件",
+    "crossTrackNote": "放樣與接縫是共通處。若你更在意原石身份或構件位置，先看石工；願先照管分區、基層、排版和覆核，先看鋪貼工作。",
+    "offlinePrintHint": "勾選各一項，寫下目前看過和仍需核實的任用條件。",
+    "defaultInterviewQuestions": [
+      "這個缺要組砌石構件，還是負責面材鋪貼？你用什麼文件確認構件、分區及基層？",
+      "同一班會兼鋪石板、做基層交接或處理接縫嗎？誰交自主檢查、誰主持抽查及是否可接續？",
+      "若有舊構件、工地外加工或古蹟義務，哪些人負責製造、現地施工、監造查驗和主管機關核定？"
+    ],
+    "skillsOptions": [
+      {
+        "id": "plan",
+        "track": "roleA",
+        "label": "核構件和圖版對位",
+        "summary": "留相同構件號、圖檔及放樣基準，必要時用紙面標差異，原資料可追。",
+        "interviewQuestions": [
+          "原構件及替換料的圖號欄由誰管？"
+        ]
+      },
+      {
+        "id": "stone",
+        "track": "roleA",
+        "label": "分出構件的查驗項",
+        "summary": "能把接縫、外觀、位置和是否待更換各自列出，交權責者覆核。",
+        "interviewQuestions": [
+          "若工地有新舊石件，哪位審現況、同意下一步？"
+        ]
+      },
+      {
+        "id": "samples",
+        "track": "roleB",
+        "label": "追到核准面材樣品",
+        "summary": "不只看顏色或石紋，還能問材料文件和分區，分清收件、合同及核樣狀態。",
+        "interviewQuestions": [
+          "核准樣品、圖版和實際進料是哪些人保管？"
+        ]
+      },
+      {
+        "id": "finish",
+        "track": "roleB",
+        "label": "看得懂自主檢查表",
+        "summary": "列工序與表面狀況，照已派任分區留狀態，再交監造或抽查權責。",
+        "interviewQuestions": [
+          "哪幾項是工班先自查，哪份紀錄要交給監造？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "stonehand",
+        "track": "roleA",
+        "label": "接受構件重量與現地差異",
+        "summary": "可能遇狹窄入口、較重構件、舊料缺角及需反覆量測。工作環境依案並分工位。",
+        "interviewQuestions": [
+          "較重的石件如何分派人員，以及是否有移場工時？"
+        ]
+      },
+      {
+        "id": "heritage",
+        "track": "roleA",
+        "label": "願意查資料並等修復同意",
+        "summary": "文資工程對保護原件與設計異動有規定，等查驗是工期的一部分。",
+        "interviewQuestions": [
+          "如此處需保留原物，哪些內容只能由指定人員處理？"
+        ]
+      },
+      {
+        "id": "tiling",
+        "track": "roleB",
+        "label": "能配合多區的鋪貼進度",
+        "summary": "一天不一定做同樣的面材或區，需能讀材料、底層狀態和接續消息。",
+        "interviewQuestions": [
+          "進場時由哪位確認區域、基層和前工序？"
+        ]
+      },
+      {
+        "id": "comfort",
+        "track": "roleB",
+        "label": "接受姿勢與返工條件",
+        "summary": "對位、自檢、收邊可能需長時蹲跪，現場也有潮濕與粉塵等要先查。",
+        "interviewQuestions": [
+          "有哪項防護訓練，待工、夜班或修補如何計？"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "任選一軌，五分鐘找錯圖或缺基層紀錄",
+    "summary": "任選一軌，約五分鐘。僅以自訂文件核查份數、有效版次、分區及核准。沒有真正的石件、面材量測或工地設備。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開原件：",
+    "publicLinks": [
+      {
+        "label": "國土署石工施工綱要",
+        "href": "https://www.nlma.gov.tw/uploads/files/d4207845745a55fdd03610a82700d658.pdf#page=1"
+      },
+      {
+        "label": "桃園市鋪地磚與石材磚工程索引",
+        "href": "https://pwb.tycg.gov.tw/cp.aspx?n=5079"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummarySegments": [
+      {
+        "text": "A 軌週四 08:55，石牆定位表 W-26 第 2 版，需查現行 S-8 第 4 版圖說的四件 G1 至 G4。G1、G3、G4 皆用本版，G2 只有第 3 版的定位記錄。工地主任只准交定位差異表，未准安裝 G2；監造審閱，受指派石工承辦查 G2 本版定位資料。"
+      },
+      {
+        "text": "B 軌週四 14:40，鋪貼自檢 Q-72 第 3 版，南走道三份須同區同版：基層交接、面材核樣及接縫自檢。後兩份相符，基層交接只有北走道的第 3 版影本。品管主管審閱並只准送缺件表，未准接下道工序；受指派鋪貼承辦查南走道本版基層交接。"
+      }
+    ],
+    "taskA": {
+      "title": "A 軌｜交石牆定位差異",
+      "instruction": "列時點、定位表與圖號、各版次、當版有效件數及總件數，指出哪件不符。列審、查及批准交件範圍。"
+    },
+    "taskB": {
+      "title": "B 軌｜交鋪貼缺件表",
+      "instruction": "列時點、單號、版次及同區同版的有效文件和分母。寫出不符文件與回查責任，分清可交資料與下道工序。"
+    },
+    "rubricHeading": "每軌檢查四項",
+    "rubricTitle": "紙面交接自檢",
+    "rubricPassRule": "兩個共用與本軌兩個要求均須寫全。舊版、別區與未准事項按題卡狀態保留。",
+    "rubricItems": [
+      "共用：正確列時點、文件編號、版次、有效數量和分母。",
+      "共用：寫批准人、可交資料、審閱與回查角色，保留未准的工程事項。",
+      "A軌：列 S-8 第 4 版為應查圖說，三件可核占四件並說件號。",
+      "A軌：G2 僅舊版定位，回查本版，尚未准安裝 G2。",
+      "B軌：同時核南走道且 Q-72 本版，列兩份相符文件占比。",
+      "B軌：同版北走道的基層件仍排除，應回查南走道當版，未准下一工序。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerA": "週四八時五十五分，W-26 第二版，依 S-8 第四版核石牆定位。G1、G3、G4 都符合本版，四件裡三件可核。G2 手上只有第三版的定位記錄，留原件待查，請受指派的石工承辦回查本版資料，由監造審閱。工地主任現有批准只到移交定位差異表，G2 還沒有准安裝。",
+    "sampleAnswerB": "週四十四時四十分，Q-72 第三版。南走道應核三份，面材核樣與接縫自檢同區同版，兩份可用。北走道基層交接影本雖是第三版，區域不對不能計入。由受指派的鋪貼承辦找南走道本版交接。品管主管審閱且只准送缺件表，還沒有核准接續下一工序。"
+  },
+  "tools": {
+    "title": "依這次選職找工具",
+    "summary": "選一項和你現在最相關的工作問題。",
+    "cards": [
+      {
+        "id": "interest",
+        "badge": "探索方向",
+        "meta": "興趣偏好",
+        "title": "比較相鄰的工作活動",
+        "description": "用何倫興趣測驗整理偏好，再對照每天的工作活動。",
+        "purposeHint": "適合剛縮到相近兩三個工種。",
+        "tone": "neutral",
+        "ctaLabel": "做何倫興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "style",
+        "badge": "核對條件",
+        "meta": "工作方式",
+        "title": "我願意做到哪一段交付",
+        "description": "檢查自己對班組、查驗與現地環境的工作風格。",
+        "purposeHint": "適合已在比較實際職缺。",
+        "tone": "accent",
+        "ctaLabel": "查看職業測驗",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "比較鄰近工種",
+        "meta": "職業對比",
+        "title": "並排比較現地與製造工作",
+        "description": "找相鄰工種核用人條件、交付物和職務範圍。",
+        "purposeHint": "適合還在找哪種工地或加工工位。",
+        "tone": "roleA",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "準備面試",
+        "meta": "探索工作表",
+        "title": "記下想問的工位與計薪條件",
+        "description": "將給付、保證工時、施工地點及另需的資格列成問題。",
+        "purposeHint": "適合已可聯繫用人單位。",
+        "tone": "roleB",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個固定職業",
+    "profileLinks": [
+      {
+        "label": "石匠",
+        "href": "/zh-TW/career/jobs/stonemasons"
+      },
+      {
+        "label": "瓷磚和石材鋪設工",
+        "href": "/zh-TW/career/jobs/tile-and-stone-setters"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "石匠也安裝石材，和瓷磚和石材鋪設工有什麼差？",
+      "answer": "現地鋪設石材是兩者可重疊的工作，先查雇主主要要你交石構件和砌體，還是按圖交經基層確認的地牆面材。若兼任，問兩種品質紀錄分別由誰交。"
+    },
+    {
+      "id": "salary",
+      "question": "石匠和磁磚石材鋪貼的薪資怎麼折算？",
+      "answer": "先分月薪、日薪及承攬面積價，核基層等待、跨工地和返工給付。再問是否接得起砌體放樣、石件查驗，或鋪貼排版、基層交接和檢驗紀錄，是否會計入職級或調薪，辨清只是搬料或抄表。用同城同級的書面保障工時、固定給付與工期折算，加班、外勤、移場和工具費另列。統計寬群無該兩窄職薪差。"
+    },
+    {
+      "id": "old",
+      "question": "古蹟石件量起來不符合圖說，可以直接換掉嗎？",
+      "answer": "先留現況照、原號與圖說差異，施工現況與規劃設計不符時，由監造人會同規劃設計人報主管機關同意。用非原件或新品替換另須經該古蹟的主管機關審查通過。"
+    },
+    {
+      "id": "tile",
+      "question": "磁磚、石材磚和大型石板安裝能用同一套工程標準嗎？",
+      "answer": "先核文件寫的部位和產品。適用的石材磚、內外壁磚、地磚及較大型石板可有不同範圍，照工程採用的章節、圖說及契約查，不因用石材就用同一章。"
+    },
+    {
+      "id": "test",
+      "question": "泥水－面材鋪貼技能檢定會不會要求做基層？",
+      "answer": "規範中面材鋪貼丙級涵蓋部分砂漿打底，顯示技能可有交集。現場由誰施作基層、何時交接及誰驗收，回工程調度和契約。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 工具能核鋪貼圖、石材狀況或查驗嗎？",
+      "answer": "經工作單位允許可用工具整理圖版、樣品索引和自檢待查欄。放樣、現況石件、縫、坡向和量測由工位及查驗權責者依圖與現場確認，最終批准保留原文件。"
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "紙上作品",
+    "title": "四週各做石構件或鋪貼工的交件資料",
+    "summary": "只用公開工程說明與紙面自造材料，作品不碰真實工地與材料，也不讀取真實個案的施工資料。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "石匠",
+        "badge": "工作文書",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀國土署石工規範，做現地尺寸、構件編號、圖面及接縫的交件清單，標出哪些資料確認完還需查驗。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "將石構件畫成兩段虛擬入口定位圖，為每份構件分配代碼、圖版及原件紀錄，故意設一份舊版定位。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "從公開古蹟工程文件看原件與監造責任，寫一張分工卡，說明哪位確認替換、誰報現況不符、石工能先交哪些資料。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "用紙面表列三段牆，其中一段放樣資料待核，請同學讀紀錄指出可交查驗的段和未獲准施工的段。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "瓷磚和石材鋪設工",
+        "badge": "工作文書",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "比較地磚、壁磚和石材磚的工程範圍，做一份對照表，說明材料同樣是石材時，如何辨是工程砌體或面材。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "在紙面設三個工區，每區可有不同色號、材料、圖版與基層備查。讓同學找出放錯區的基層記錄。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "讀公開鋪地磚抽查例和磁磚自主檢查表，比對誰寫、自檢後送誰、哪步才能正式批准。另記不使用範例允差當現場通用值。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "用紙面資料附一張完工分區、已做自查與待驗收的清單。請同學以版次、樣品及交接資料核能否交下一工序。"
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "identity",
+      "title": "固定職種與臺灣職業分類",
+      "links": [
+        {
+          "label": "O*NET 石匠",
+          "href": "https://www.onetonline.org/link/summary/47-2022.00"
+        },
+        {
+          "label": "O*NET 瓷磚和石材鋪設工",
+          "href": "https://www.onetonline.org/link/summary/47-2044.00"
+        },
+        {
+          "label": "主計總處行業及職業判定歸類參考",
+          "href": "https://www.stat.gov.tw/public/Attachment/8919114838A8SD8TAF.pdf#page=50",
+          "note": "7112 與 7122 工作案例。"
+        },
+        {
+          "label": "主計總處石材製品製造業分類",
+          "href": "https://www.stat.gov.tw/StandardIndustrialClassificationContent.aspx?Level=4&PID=MjM0MA%3D%3D&RID=8&n=3144&sms=11195",
+          "note": "製造加工場域與現地工作分辨。"
+        }
+      ]
+    },
+    {
+      "id": "field",
+      "title": "臺灣石工、鋪設與查驗",
+      "links": [
+        {
+          "label": "國土署石工施工綱要",
+          "href": "https://www.nlma.gov.tw/uploads/files/d4207845745a55fdd03610a82700d658.pdf#page=1",
+          "note": "04400 章。"
+        },
+        {
+          "label": "國土署石材磚舖貼規範",
+          "href": "https://www.nlma.gov.tw/uploads/files/b4bc7a90faa8953b94cd16c390ec813d.pdf#page=1",
+          "note": "09342 章，1.2 適用範圍。"
+        },
+        {
+          "label": "營建署鋪貼壁磚規範",
+          "href": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/09310.pdf#page=6",
+          "note": "09310 章第 6 頁。"
+        },
+        {
+          "label": "桃園市鋪地磚工程抽查程序",
+          "href": "https://ws.tycg.gov.tw/001/Upload/69/relfile/9946/1052/96b4f547-4cf8-46bf-b3f2-00fd9a13bc7f.pdf#page=2",
+          "note": "093410 篇第 2 頁。"
+        },
+        {
+          "label": "工程會磁磚工程品質管理例",
+          "href": "https://www.pcc.gov.tw/Download.ashx?icon=.pdf&n=56ys5LiA56ugLeW3peeoi%2BWTgeizqueuoeeQhuahiOS%2Bi%2BeglOioju%2B8iOW7uuevie%2B8iV8xMDkwNi5wZGY%3D&u=LzAwMS9VcGxvYWQvMjk3L2NrZmlsZS85Mjg2YTY1MC1kOThjLTRjNWQtOWNjMy0xODJkN2ZmNDYwY2YucGRm#page=24",
+          "note": "第 24 頁。"
+        },
+        {
+          "label": "台灣就業通泥作師父領班歷史個案",
+          "href": "https://job.taiwanjobs.gov.tw/internet/index/JobDetail.aspx?EMPLOYER_ID=2693601&HIRE_ID=14761565&R2=11",
+          "note": "同一招募列多個現地工序。"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "修復、技能與薪資契約",
+      "links": [
+        {
+          "label": "古蹟修復及再利用辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0170048",
+          "note": "第 6、7、11 至 13、16 條。"
+        },
+        {
+          "label": "技能檢定泥水職類規範",
+          "href": "https://ws.wda.gov.tw/Download.ashx?n=5oqA6KGT5aOr5oqA6IO95qqi5a6a5rOl5rC06IG36aGe6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE1L3JlbGZpbGUvMTAyMzkvMTQ5OTk4L2ZjOGY5YTk2LWNlNjMtNDM4My1hYTc2LTM3NzYwYjE0NWM4Ni5wZGY%3D#page=10",
+          "note": "面材鋪貼範圍。"
+        },
+        {
+          "label": "勞工工資給付及延長工時條文",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001",
+          "note": "勞動基準法第 22 至 24 條。"
+        }
+      ]
+    },
+    {
+      "id": "wage",
+      "title": "臺灣勞動部職類別薪資調查",
+      "links": [
+        {
+          "label": "114 年職類別薪資調查",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "原表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "石工及地牆鋪設寬類。"
+        },
+        {
+          "label": "原表 8",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435008.ods",
+          "note": "營建石工近類缺值，另有鋪設及泥作寬類。"
+        }
+      ]
+    }
+  ]
+}

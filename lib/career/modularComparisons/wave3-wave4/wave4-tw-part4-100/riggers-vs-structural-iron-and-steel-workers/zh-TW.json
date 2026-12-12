@@ -1,0 +1,640 @@
+{
+  "pairId": "riggers-vs-structural-iron-and-steel-workers",
+  "locale": "zh-TW",
+  "title": "索具工 vs 鋼結構鐵工：一根鋼梁到場，誰交吊運、誰交安裝查驗？",
+  "description": "比較臺灣索具工和鋼結構鐵工。從荷物、吊掛與機具分工，到構件、安裝圖、接合查驗、薪資及工地生活，再做一次紙面交接。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "一根鋼梁剛到工地，車隊問能不能算交貨，安裝班卻發現構件號與圖版還沒對上。索具工處理荷物識別、吊掛作業檢點表和移運交接。鋼結構鐵工追鋼梁、柱等構件在安裝圖上的位置，再把組配與接合查驗的資料交給權責人。荷物交到，工程查驗還有下一關。",
+    "roleA": {
+      "badgeTitle": "索具工",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "臺灣招聘可查吊掛、吊掛指揮、機械搬運或港區裝卸。看到「吊車」時，先問此缺是吊掛、指揮還是操作機具，以及各由誰擔任。",
+      "keywords": "荷物識別、吊掛作業檢點表、具法定資格、分別指派"
+    },
+    "roleB": {
+      "badgeTitle": "鋼結構鐵工",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "可查鋼構技術員、鋼骨安裝、鋼構組配或廠內預製。工廠與現場文件不同，公司是否同時製作與安裝，讀該職缺的工作說明。",
+      "keywords": "構件編號、安裝圖、鋼構組配作業主管、接合查驗"
+    },
+    "interviewBoundaryTitle": "把一根鋼梁的兩份文件拿來問",
+    "interviewBoundaryQuestions": [
+      "荷物到場由誰核編號、誰能操作機具、誰擔任吊掛？誰處理荷物清單與現場不合？",
+      "構件到場之後，由誰核安裝圖與接合查驗？鋼構組配作業主管與品管各簽什麼？"
+    ],
+    "riasecBoundaryNote": "兩崗的何倫前三碼同為 RCI，都會對現物、圖表與紀錄。工作喜好可指引探索；法定資格、班組指派和工地適應另核。"
+  },
+  "topology": {
+    "title": "從來料標籤單到工程查驗包",
+    "summary": "兩班可以用同一批鋼梁的識別交接。吊掛端盯荷物與交付去向，鋼構端留構件版次與待查資料。",
+    "ariaLabel": "索具移運和鋼構查驗的分工圖",
+    "leftZoneTitle": "吊掛與移運",
+    "centerZoneTitle": "到場交接",
+    "rightZoneTitle": "製作與組配",
+    "leftSteps": [
+      {
+        "title": "從荷物識別卡找到這一件",
+        "detail": "按現場分工核這一件屬哪批、交哪個窗口、文件是否齊。若車上清單與現物標記不一致，留差異交當班權責人。"
+      },
+      {
+        "title": "讀本案的人員指派",
+        "detail": "依適用規定分清機具操作者、吊掛與指揮的角色。表上的人名、班次和所負責事項應對得上當日安排。"
+      },
+      {
+        "title": "把移運交付與待核分列",
+        "detail": "荷物交到哪一處、何時有人接，和桌面文件是否齊備是不同欄位。交班可查哪一件沒被結掉。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "拿構件編號對安裝圖",
+        "detail": "廠內預製與現場組配先認構件、圖版及位置。舊版附件留作待查，勿用同名鋼梁推合於新圖。"
+      },
+      {
+        "title": "把接合查驗索引交品管",
+        "detail": "組配人員按工程要求交回報，相關資料例如螺栓接合、銲道查驗和非破壞檢測附件依工程分工核閱。"
+      },
+      {
+        "title": "留清楚的下一工序狀態",
+        "detail": "安全督導和工程品質各領一份責任。文件寫明查驗人、有無待補、能否列下一工序；到場本身不會填掉品質欄。"
+      }
+    ],
+    "upperBridge": {
+      "title": "索具端交鋼構端",
+      "line1": "交荷物識別、到場紀錄與異常。",
+      "line2": "鋼構端對構件與圖版。"
+    },
+    "lowerBridge": {
+      "title": "鋼構端回移運窗口",
+      "line1": "回寫哪件可接收、哪件待核。",
+      "line2": "下一步按正式授權。"
+    }
+  },
+  "matrix": {
+    "title": "七個差異看移運與鋼構查驗",
+    "summary": "先看交付、工具、權責及現場負擔。再展開用人場景、工期和進階條件。",
+    "roleAColumn": "索具工",
+    "roleBColumn": "鋼結構鐵工",
+    "expandButtonLabel": "展開 3 列",
+    "collapseButtonLabel": "收起 3 列",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "下班前交什麼",
+        "roleA": "交付可辨認的荷物、吊掛作業檢點資料、到場或點交狀態。工地、港區、機械搬場的貨物可能不同，交接都要讓下一手知道是哪一件、去哪裡和哪些待查。",
+        "roleB": "在工場交鋼柱梁或連接件的製作及組合記錄；現地工作則依安裝圖核構件，交待查的接合部位及查驗資料。完工記錄要能追構件，不只看堆場數量。",
+        "defaultVisible": true
+      },
+      {
+        "id": "kit",
+        "dimension": "一線工具與文件",
+        "roleA": "按指派查看荷物標記、吊運文件、吊掛作業檢點表與班組分工單。工作會接觸索具和起重機具，但是否可選用、指揮或操作，各依角色和現場規定。",
+        "roleB": "使用鋼構件標記、安裝圖、鋼構品管文件與檢測回報。生產時著重區分件號和圖版，現場則須把構件與實際位置及待查接合紀錄對起來。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "有誰能批准",
+        "roleA": "起重機具操作、吊掛及指揮的分工應明確。操作及吊掛原則分別指派具法定資格勞工，特定機具才有同人兼任例外。單有工具經驗不代表可替其他人接手。",
+        "roleB": "適用鋼構組配由雇主指派受訓的作業主管，執行法定安全工作。構件接合查驗與品質驗收另按工程分工，鋼構工回報的製作或安裝進度不等同主管核可。",
+        "defaultVisible": true
+      },
+      {
+        "id": "friction",
+        "dimension": "真實工作環境與勸退代價",
+        "roleA": "港區可能配合貨物到站、倉場與裝卸時段，工地移運跟機具、交通和工班排程。確認露天、等待、跨站與搬動器具各占哪些班別。",
+        "roleB": "工場可能久站、接觸噪音或需要搬料；現地要跟設置位置、施工工期及其他工種協調。是否有高處工作、遠地工地或返工時段，請用人單位給實例。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "用人場景",
+        "roleA": "吊運相關承攬、工地機械搬移及港區作業均可見相近工作。某些雇主把裝卸、指揮、吊掛與倉場列同一職缺，須問正式分派與輪調。",
+        "roleB": "可在鋼構製造、預組裝工場，或跟鋼骨安裝班到工地。也有雇主同時做廠內與外勤，先查長期主要工位及安裝後是否還需補紀錄。",
+        "defaultVisible": false
+      },
+      {
+        "id": "rhythm",
+        "dimension": "班表與工程節點",
+        "roleA": "工位隨荷物、時間窗和接收方變動。遇到改場或機具日程延後，要知道哪份單重排、待命是否算出勤，及誰通知下一站。",
+        "roleB": "廠內隨訂單及製造分批走，工地和進料、工程查驗、別班工序相連。驗收釋出不是每班一樣，資料缺件時要能分開已安裝與已查驗。",
+        "defaultVisible": false
+      },
+      {
+        "id": "progress",
+        "dimension": "入行與轉換",
+        "roleA": "先分應徵的是吊掛作業、荷物指揮、裝卸協作或操作起重機具。訓練、法定資格和實際指派須核當期要求，雇主複合職缺不會改變。",
+        "roleB": "廠內先學辨圖、件號、材料和查驗資料，現地另有工序協調及安全責任。若要升到班組或作業主管，問是否有正式派任及對應訓練，而非只看職稱。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "待查的鋼梁不跟整批一起簽收",
+    "summary": "以下為紙面情境。工地接收窗口拿到一批鋼梁，有一件標記與到場紀錄對不齊。鋼構班亦發現一份接合查驗附件還沒有對應新版圖。",
+    "triggerLabel": "交接事件：",
+    "triggerBody": "吊運班可以提出原始荷物紀錄及已確定的去向。鋼構班保留待核件號及圖版，請兩邊權責角色分別確認。",
+    "triggerCaveat": "演練只比較資料與批准。吊掛、機具操作、鋼構施工與工程查驗仍依實際指派及法定條件。",
+    "rows": [
+      {
+        "stage": "定位未對上的荷物",
+        "roleLabel": "索具工",
+        "tone": "roleA",
+        "verifiedFacts": "到場批號及已辨認荷物的識別可回查。",
+        "openGaps": "一件的標記未與原單對應，接收狀態待查。",
+        "actionAndApproval": "受指派人員保留原單、提報差異，由吊運現場的負責人確認，並交鋼構接收窗口可核的範圍。"
+      },
+      {
+        "stage": "分出可送與待補的構件查驗",
+        "roleLabel": "鋼結構鐵工",
+        "tone": "roleB",
+        "verifiedFacts": "可查現行安裝圖和已交的構件文件。",
+        "openGaps": "某一部位的接合查驗未對上新圖，仍欠資料。",
+        "actionAndApproval": "鋼構班把缺件交品管依工程分工核閱，現場仍照安全主管及工程責任人的正式授權。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "哪些證據應在下一工序前收齊",
+    "recoveryAcceptanceCriteria": "批號、荷物標記、構件識別及現行圖版可以相互追溯。已到場、待核、已查驗和獲准下一工序分列，各由權責角色留確認。未查的資料保留在下班交接。",
+    "defenseLayerNote": "運輸交付只說明荷物狀態；構件是否符合安裝圖、接合是否查驗，另查鋼構工序及品質紀錄。"
+  },
+  "payAndCerts": {
+    "title": "談薪水先確認是哪一欄、哪一個工位",
+    "summary": "兩崗的公開薪資資料完整度不同。臺灣有金屬結構預備及組合的寬職類，索具工仍缺獨立列。",
+    "salaryHeading": "臺灣全時受僱資料能比到哪裡",
+    "salaryBody": "勞動部職類別薪資調查表 3 的「金屬結構預備及組合人員」，民國 114 年 7 月平均經常性月薪新臺幣 40,944 元，113 年全年平均薪資所得 51.3 萬元。表 5 製造業同職類為 45,456 元與 65.0 萬元，表 8 營建工程業同職類為 39,785 元與 48.3 萬元。這是臺灣全時受僱的廣職類，月與全年分讀，製造與營建是不同用人場域。索具工沒有獨立列；移運設備操作人員含起重機等操作者，不是吊掛職務的薪資代理，兩職無可相減的同城同級數字。\n\n索具班的書面給付可拆月薪或出工日、外勤、待命、夜班及變更時段，具體看工作和契約。鋼構受僱工作再分廠內製造、預製及現場安裝：依合約可列本薪、現場津貼、班別和加班。若談的是承攬價，另外扣人力、機具、運送、返工及空檔成本。工地總報價或一次吊運價不等於一位員工的年薪。\n\n把同城同級的書面條件換成相同期間，先列保證給付與工時，再分津貼或獎金的適用條件。把跨案場、待命、交通及自付工具或訓練列出。若受季節或案量影響，另算保底期間與確有額外班的期間，不用最多案量直接估一年。",
+    "certs": [
+      {
+        "name": "起重機具吊掛作業訓練",
+        "officialScope": "使用固定式或移動式起重機、人字臂起重桿做吊掛，原則須受吊掛作業訓練合格。經吊升荷重三公噸以上起重機具操作人員訓練合格，或具起重機具操作技能檢定技術士資格者，屬吊掛訓練例外。",
+        "workplaceBoundary": "這只關係吊掛訓練是否須另受。雇主指派具法定資格人員、機具操作及吊掛是否可同人兼任，要分別核。",
+        "verificationTips": "以當期教育訓練規則及起重升降機具安全規則查訓練證明和指派。",
+        "officialLinks": [
+          {
+            "label": "職業安全衛生教育訓練規則吊掛訓練",
+            "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060010&flno=14",
+            "note": "核使用起重機具從事吊掛作業的特殊作業訓練。"
+          },
+          {
+            "label": "起重升降機具安全規則吊掛規定",
+            "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060013&flno=62",
+            "note": "分讀吊掛訓練例外，以及操作和吊掛的分別指派與同人兼任例外。"
+          }
+        ]
+      },
+      {
+        "name": "機具操作與吊掛的分別指派",
+        "officialScope": "原則由雇主分別指派具法定資格勞工擔任。固定式起重機限地面按鍵操作的情形，或機具為積載型卡車起重機，才有由起重機操作者一人兼任起重和吊掛的規定。",
+        "workplaceBoundary": "拿到前列訓練例外資格，尚不能逕推可兼任。依實際機具及作業型態核兼任條件；哪些人擔任指揮或其他協作，也要查當班分工。",
+        "verificationTips": "面談直接問當班的機種、操作者、吊掛人員、指揮聯絡和授權是如何列在表上。",
+        "officialLinks": [
+          {
+            "label": "起重升降機具安全規則吊掛規定",
+            "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060013&flno=62",
+            "note": "分讀吊掛訓練例外，以及操作和吊掛的分別指派與同人兼任例外。"
+          }
+        ]
+      },
+      {
+        "name": "鋼構組配作業主管",
+        "officialScope": "適用的鋼構組配由雇主指派作業主管，並使該主管事前接受營造作業主管的鋼構組配安全衛生教育訓練。適用例含高度達五公尺的鋼構建築或鐵塔等，以及高度達五公尺或跨距達三十公尺的金屬構材橋梁上部結構，另有法規列舉。",
+        "workplaceBoundary": "作業主管負責適用的現場安全職責，並非所有鋼構組配人員都是主管；是否具工程品管與查驗簽認權另按工程分工。",
+        "verificationTips": "逐案對工作類型及法規列舉條件，核人員是否受訓及確有雇主指派，再查工程契約的品質責任。",
+        "officialLinks": [
+          {
+            "label": "營造安全衛生設施標準鋼構組配條文",
+            "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060014&flno=149",
+            "note": "核適用場域與雇主指派鋼構組配作業主管的責任。"
+          },
+          {
+            "label": "職業安全衛生教育訓練規則鋼構作業主管訓練",
+            "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060010&flno=10",
+            "note": "核鋼構組配作業主管的事前安全衛生教育訓練。"
+          },
+          {
+            "label": "海委會 115 年工程施工查核計畫",
+            "href": "https://www.oac.gov.tw/filedownload?file=downlod/202605151542110.pdf&filedisplay=115%E5%B9%B4%E6%9F%A5%E6%A0%B8%E8%A8%88%E7%95%AB-V3%E5%85%A8-1150511-%E5%89%AF%E4%B8%BB%E5%A7%94%E6%89%B9%E7%A4%BA.pdf&flag=doc#page=38",
+            "note": "V3 鋼構查核欄位只作文件索引參考。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談時把班表和責任都查一遍",
+    "interviewChecklistQuestions": [
+      {
+        "label": "工作時段",
+        "question": "港區、搬場或工地延後時，待命與交通算工作時間嗎？"
+      },
+      {
+        "label": "工場或工地",
+        "question": "鋼構缺會由工場調到工地嗎？不同場地的計薪、工具與返工按什麼文件？"
+      },
+      {
+        "label": "誰能決定",
+        "question": "取得訓練後，由誰指派你對荷物或構件負責？獨立承接哪些工作才會列入調薪？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "把想學的交付和能承受的工地條件分開",
+    "summary": "先圈一個想練的任務，再圈一個要跟雇主核實的環境條件。不要以一種能力推定全部工位都適合。",
+    "skillsHeading": "想累積的工作能力",
+    "conditionsHeading": "想核清的工作條件",
+    "skillsOptions": [
+      {
+        "id": "identity",
+        "track": "roleA",
+        "label": "能將荷物對回運送資料",
+        "summary": "可用批號、荷物識別、交付窗口把同一件追到原表。遇到欄位不符，能寫原因待查而非先替它補名字。",
+        "interviewQuestions": [
+          "能看一次新人從收單到交班所要填的欄位嗎？"
+        ]
+      },
+      {
+        "id": "assignment",
+        "track": "roleA",
+        "label": "把吊掛與機具的指派寫清楚",
+        "summary": "知道需要核誰做吊掛、誰操作，以及何時因機具而有特定兼任。先學會怎麼讀分工單和找到責任人。",
+        "interviewQuestions": [
+          "夜班換工位後，誰確認新接手人的指派？"
+        ]
+      },
+      {
+        "id": "drawing",
+        "track": "roleB",
+        "label": "在安裝圖找到同一構件",
+        "summary": "能將構件編號、批次和圖版對起來，指出這件是缺識別、缺紀錄或還在待查驗。",
+        "interviewQuestions": [
+          "新人可從辨件、核圖做到查驗文件嗎？"
+        ]
+      },
+      {
+        "id": "inspection",
+        "track": "roleB",
+        "label": "讓接合查驗能查到來源",
+        "summary": "一個構件可能對多種查驗。若沒看到相應附件，指出檔名、版次或構件差在哪裡，分清待補與不合。",
+        "interviewQuestions": [
+          "品管如何把待查接合交回工班？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "outdoor",
+        "track": "roleA",
+        "label": "港區、工地和搬場的作息",
+        "summary": "較在意固定地點的人可問每天是否換場、等待是否有保障、交通誰負擔。港區及工地班也要核戶外條件。",
+        "interviewQuestions": [
+          "同一班最遠會移到哪裡？"
+        ]
+      },
+      {
+        "id": "pressure",
+        "track": "roleA",
+        "label": "忙的時候敢保留待查",
+        "summary": "出車或進場時間一近，別人可能催簽待查荷物。工作包含交出清楚的現況，也包括把需要批准的事項交回。",
+        "interviewQuestions": [
+          "標籤不清時，誰會協助追查與更新班表？"
+        ]
+      },
+      {
+        "id": "shop",
+        "track": "roleB",
+        "label": "固定工場與現地安裝的差別",
+        "summary": "工場可依批次交付，但要留意久站、噪音和搬料。現地角色要看高度與工種協作，不要只看職缺有無寫出差。",
+        "interviewQuestions": [
+          "一個月有幾天在工場、幾天在工地？"
+        ]
+      },
+      {
+        "id": "records",
+        "track": "roleB",
+        "label": "有沒有時間讀圖和補件",
+        "summary": "有效圖版與查驗資料不齊，重做或等待可能占工時。先問排程有沒有讓工班對圖、寫異常並覆查的時間。",
+        "interviewQuestions": [
+          "遇到現場和工廠紀錄不一致時，工作時間如何算？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "找一筆去識別的到場紀錄，看看從荷物到構件由誰確認。",
+      "現地交工和品質查驗之間，哪些工位要輪班或待命？"
+    ],
+    "crossTrackNote": "如果想做移運、也想學工程文件，可比較機械搬場或鋼構廠內預製，先看哪一段可接到自己的核心交付。",
+    "offlinePrintHint": "帶去一張列著工作地點、核心文件、班次及承辦權責的紙，面談後補日期和看到的來源。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘做鋼梁到場的紙面交接",
+    "summary": "任選一軌，約五分鐘。代碼、文件和時點都是紙面情境，只核紀錄與批准，不動工件、機具或吊掛。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開紀錄欄位：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "臺北市承攬商吊掛作業檢點表",
+        "href": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5om%2F5pSs5ZWG6KGo5qC8LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNTM1L3JlbGZpbGUvMC83Njg3Ni9mZjlkMzRlZi02MDJmLTQ1YjctOGExYy0zMjViZDAzNDMwYTYucGRm#page=10",
+        "note": "只閱讀施工單位、日期及結果等文書欄位。"
+      },
+      {
+        "label": "海委會 115 年工程施工查核計畫",
+        "href": "https://www.oac.gov.tw/filedownload?file=downlod/202605151542110.pdf&filedisplay=115%E5%B9%B4%E6%9F%A5%E6%A0%B8%E8%A8%88%E7%95%AB-V3%E5%85%A8-1150511-%E5%89%AF%E4%B8%BB%E5%A7%94%E6%89%B9%E7%A4%BA.pdf&flag=doc#page=38",
+        "note": "V3 鋼構查核欄位只作文件索引參考。"
+      }
+    ],
+    "factSummaryHeading": "離線題卡：",
+    "factSummary": "A 軌。14:20 的 H7 荷物交接表 R2 列六筆。L1 至 L4 標記與清單相符；L5 對到另一批的標記；L6 現物識別未回報。現場吊運負責人僅核可受指派點交員將相符四筆記為文件已對上，未批准搬移。\n\nB 軌。15:05 的 Q8 查驗目錄 V3 要核構件 B7 的四份資料。S1、S2 都是 B7 的 V3；S3 是 B7 的 V2；S4 已有簽名但寫構件 B3。指定品管審閱人未核可，受指派鋼構班紀錄員可補件。",
+    "taskA": {
+      "title": "給吊運負責人的荷物差異單",
+      "instruction": "寫交接表號、版次及時點，計相符筆數和總筆數。分開列兩筆異常，再寫已核可的登記、受派人及未獲准的工作。"
+    },
+    "taskB": {
+      "title": "給品管審閱人的構件查驗索引",
+      "instruction": "寫目錄號、版次及時點，計屬 B7 當版的份數與總份數。逐一標舊版和錯件，保留待審人與補件人。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "滿足兩項共用加本軌的兩項即可通過。紙面相符無法證明吊運或下一工序獲准。",
+    "rubricItems": [
+      "共用：提供表單號、版次、時間和本軌分母與單位。",
+      "共用：具名權責角色、受派執行人及核可狀態。",
+      "A軌：核識別相符的筆數，區分另一批標記及現物識別未回。",
+      "A軌：把只准登記與搬移未准分開。",
+      "B軌：算同一構件與當版的份數，分開舊版及錯件。",
+      "B軌：保留簽名不適用的理由，索引仍待品管核閱。"
+    ],
+    "sampleAnswerALabel": "荷物差異單樣答：",
+    "sampleAnswerA": "14:20 的 H7 表 R2 共六筆荷物資料，L1 至 L4 相符，為 4／6 筆。L5 的標記屬另一批，L6 尚無現物識別，分開留待查。現場吊運負責人只核可受派點交員將相符四筆登錄為文件已對上，還沒批准搬移。交班留原表及兩筆未結差異。保留這一版交接資料，下一班便可沿原號追到尚未證實的兩筆。",
+    "sampleAnswerBLabel": "構件索引樣答：",
+    "sampleAnswerB": "15:05 的 Q8 目錄 V3，目標構件是 B7。S1、S2 有同件同版，符合目錄 2／4 份；S3 版本是 V2，S4 有簽名但對的是 B3，仍欠 B7 的有效附件。受指派鋼構班紀錄員補件，交指定品管審閱人待核。查驗包目前不能標成已核可。應在原目錄另註舊版及錯件，讓接班的人知道還須補哪兩份資料。"
+  },
+  "tools": {
+    "title": "用下一步試對工位與作息",
+    "summary": "先知道想多做的任務，再比較工作條件、相鄰職位或面談證據。",
+    "cards": [
+      {
+        "id": "interest",
+        "tone": "neutral",
+        "badge": "探索方向",
+        "meta": "何倫興趣測驗 60 題",
+        "title": "辨認想多做的工作",
+        "description": "試想你喜歡追運送、靠圖面找位置，還是把現物對回紀錄。",
+        "purposeHint": "用興趣結果找其他想看一眼的職業。",
+        "ctaLabel": "開始興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "style",
+        "tone": "accent",
+        "badge": "核工作方式",
+        "meta": "職業測試 94 題",
+        "title": "核等待及工地條件",
+        "description": "帶著移動、久站、覆查文件和跨工位協作等條件做職業探索。",
+        "purposeHint": "比對面試已拿到的工位說明。",
+        "ctaLabel": "查看職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "tone": "roleA",
+        "badge": "換一對看看",
+        "meta": "職業對比",
+        "title": "對照鄰近工種",
+        "description": "在索具、起重機操作、場內鈑件與現地組配間，選仍不確定的一對。",
+        "purposeHint": "釐清下一組的主要交付。",
+        "ctaLabel": "選兩個職業",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "tone": "roleB",
+        "badge": "帶去面談",
+        "meta": "職業探索工作表",
+        "title": "被問到班別時有自己的清單",
+        "description": "記下班別、案場、受訓、具法定資格的工位分派及品管責任。",
+        "purposeHint": "按實際班務案例更新。",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看完整職業檔案",
+    "profileLinks": [
+      {
+        "label": "索具工",
+        "href": "/zh-TW/career/jobs/riggers"
+      },
+      {
+        "label": "鋼結構鐵工",
+        "href": "/zh-TW/career/jobs/structural-iron-and-steel-workers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "scope",
+      "question": "索具工也做鋼結構嗎？接到同一根鋼梁有何差別？",
+      "answer": "索具端主要追荷物與移運交接，鋼構端追構件、位置、安裝圖和品質查驗。雇主可能同時做運送、組配或其他工作，仍要分清你當班被指派的工位和交出的紀錄。"
+    },
+    {
+      "id": "pay",
+      "question": "索具工和鋼構工的薪水，怎麼看職等成長？",
+      "answer": "先列月薪或工日、固定津貼、待命與延時的給付。確認用人單位是否把獨立點交、跨工位協作、構件查驗或帶班責任納入定級，具證後何時評估。若每天只搬料或抄表，要核何時能拿原件做荷物識別、讀圖或接觸查驗。以同城同級的書面年保底、保證工時、交通和自費工具折算，變動獎金及返工另外列。"
+    },
+    {
+      "id": "training",
+      "question": "有起重機操作訓練，可以在所有機具上兼做吊掛嗎？",
+      "answer": "符合規則的操作訓練或起重機具操作技術士資格，可有吊掛訓練例外。操作與吊掛由一人兼任是另一條件，須屬地面按鍵操作的固定式起重機或積載型卡車起重機，並查雇主的實際指派。"
+    },
+    {
+      "id": "approval",
+      "question": "鋼構組配作業主管可以代做接合查驗的簽認嗎？",
+      "answer": "主管要依適用規定執行組配工作的安全責任。工程品質查驗、檢測和驗收另按適用工程的權責。問受訓和派任時同時核工班文書要送誰，才能知道是否需要另一位指定審查人。"
+    },
+    {
+      "id": "automation",
+      "question": "2026 年的電子表單或 AI 能替工地核可嗎？",
+      "answer": "工具可以整理檢點欄、找漏填識別、比對圖版或彙整查驗附件。若資料只是草稿，仍要按現物、有效文書及人員指派回查；有電子勾記也不能推成吊運或工程已放行。"
+    },
+    {
+      "id": "site",
+      "question": "不打算長期跑工地，有哪些相近場可看？",
+      "answer": "可先查固定港區裝卸、廠內轉運或鋼構預製。問是否有換場、閉廠期間支援或預製後要跟現地安裝的要求。職缺列一個公司地址，仍須問實際班次在哪裡。"
+    },
+    {
+      "id": "documents",
+      "question": "鋼梁已到場，後面還要讀哪張表？",
+      "answer": "先核到場與交件識別，再查安裝圖版、缺件、接合或材料品質查驗。若尚委由工程品管補證，交班保留待核；進下一道工序由實際權責按工程文件確認。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "臺灣用人樣本與固定工種",
+      "links": [
+        {
+          "label": "O*NET 索具工工種",
+          "href": "https://www.onetonline.org/link/summary/49-9096.00",
+          "note": "工作對象是荷物與移運作業，臺灣資格另查。"
+        },
+        {
+          "label": "O*NET 鋼結構鐵工工種",
+          "href": "https://www.onetonline.org/link/details/47-2221.00",
+          "note": "確認鋼構件組配、現地安裝的職務範圍。"
+        },
+        {
+          "label": "台灣就業通桃園吊掛指揮職缺",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=2431701&HIRE_ID=12795449&R2=11",
+          "note": "雇主樣本列工具、配件、指揮及受訓要求。"
+        },
+        {
+          "label": "台灣就業通港區裝卸職缺",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=838564&HIRE_ID=14733875&R2=11",
+          "note": "個別雇主並列裝卸指揮、吊掛與倉場任務。"
+        },
+        {
+          "label": "台灣就業通廠內鋼構技術員職缺",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/index/jobDetail.aspx?EMPLOYER_ID=2390711&HIRE_ID=14658639&R2=",
+          "note": "可對照廠內製作的單一職缺。"
+        },
+        {
+          "label": "台灣就業通廠房鋼骨現地安裝職缺",
+          "href": "https://job.taiwanjobs.gov.tw/internet/index/jobDetail.aspx?EMPLOYER_ID=384997&HIRE_ID=14667393&R2=11",
+          "note": "可對照現場鋼構安裝的單一職缺。"
+        },
+        {
+          "label": "台灣就業通預製及現地安裝職缺",
+          "href": "https://job.taiwanjobs.gov.tw/internet/index/jobDetail.aspx?EMPLOYER_ID=2468565&HIRE_ID=11227847&R2=5",
+          "note": "同一雇主同時涉及預製及現場安裝的樣本。"
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "訓練、指派及安全責任",
+      "links": [
+        {
+          "label": "起重升降機具安全規則吊掛規定",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060013&flno=62",
+          "note": "分讀吊掛訓練例外，以及操作和吊掛的分別指派與同人兼任例外。"
+        },
+        {
+          "label": "職業安全衛生教育訓練規則吊掛訓練",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060010&flno=14",
+          "note": "核使用起重機具從事吊掛作業的特殊作業訓練。"
+        },
+        {
+          "label": "營造安全衛生設施標準鋼構組配條文",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060014&flno=149",
+          "note": "核適用場域與雇主指派鋼構組配作業主管的責任。"
+        },
+        {
+          "label": "職業安全衛生教育訓練規則鋼構作業主管訓練",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060010&flno=10",
+          "note": "核鋼構組配作業主管的事前安全衛生教育訓練。"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "公開施工與交接文件",
+      "links": [
+        {
+          "label": "臺北市承攬商吊掛作業檢點表",
+          "href": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=5om%2F5pSs5ZWG6KGo5qC8LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNTM1L3JlbGZpbGUvMC83Njg3Ni9mZjlkMzRlZi02MDJmLTQ1YjctOGExYy0zMjViZDAzNDMwYTYucGRm#page=10",
+          "note": "只閱讀施工單位、日期及結果等文書欄位。"
+        },
+        {
+          "label": "國土署鋼結構施工規範",
+          "href": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/157",
+          "note": "核構件識別、製作、安裝及品質紀錄的用途。"
+        },
+        {
+          "label": "海委會 115 年工程施工查核計畫",
+          "href": "https://www.oac.gov.tw/filedownload?file=downlod/202605151542110.pdf&filedisplay=115%E5%B9%B4%E6%9F%A5%E6%A0%B8%E8%A8%88%E7%95%AB-V3%E5%85%A8-1150511-%E5%89%AF%E4%B8%BB%E5%A7%94%E6%89%B9%E7%A4%BA.pdf&flag=doc#page=38",
+          "note": "V3 鋼構查核欄位只作文件索引參考。"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "薪資調查原表",
+      "links": [
+        {
+          "label": "勞動部職類別薪資調查表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "全體職類資料，移運設備操作不等於索具。"
+        },
+        {
+          "label": "勞動部製造業薪資表 5",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435005.ods",
+          "note": "製造業的金屬結構預備及組合寬職類。"
+        },
+        {
+          "label": "勞動部營建工程業薪資表 8",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435008.ods",
+          "note": "營建工程業的金屬結構預備及組合寬職類。"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "四週紙面作品",
+    "title": "分別做出移運交接和查驗索引",
+    "summary": "參考公開檢點或品質文件，只用自製的編號與假設狀態。連結暫時開不了可用各週欄位離線完成，不接觸器具、工件或施工工序。",
+    "tracks": [
+      {
+        "id": "lift-record",
+        "title": "荷物識別與點交",
+        "badge": "索具軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "仿臺北市檢點表自製一張單位、日期、荷物與文件結果表。用三個紙上標記核對，驗收每筆都有可回查編號。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "照法規分工製作一張時段及責任卡，列操作、吊掛、指揮及交班窗口。給兩筆缺資料的樣例，驗收能分辨缺訓練證明或缺實際指派。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "把三筆荷物從到場排到接收時刻，做一張批次與改期表。驗收為任何改期仍能交代原時段、接手人和回單狀態。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "整理兩班的例外紀錄，只寫標記、哪份資料未對、回報對象及待查時點。請同學依表找回每筆，不使用操作步驟。"
+          }
+        ]
+      },
+      {
+        "id": "steel-record",
+        "title": "構件身份與查驗文件",
+        "badge": "鋼構軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "借鋼構規範的識別欄簡畫柱、梁和構件位置，列編號、安裝圖版及到料清單。驗收每個構件有對應圖面和交貨來源。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "參考海委會查核表做一頁接合及檢測文件索引，記檔名、構件與查驗狀態。混入不同構件的附件，驗收時可指出掛錯。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "寫一張圖面改版前後的差異追溯表，留問題、提出角色、圖版、生效紀錄和品管。挑一份舊件能找回更換原因。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "做一張鋼構交工狀態表，分到場、待查、完成檔案和獲准下一工序。驗收任一列可辨誰核、何時回覆及下班待辦。"
+          }
+        ]
+      }
+    ]
+  }
+}

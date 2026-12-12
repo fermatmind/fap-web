@@ -1,0 +1,581 @@
+{
+  "pairId": "stonemasons-vs-terrazzo-workers-and-finishers",
+  "locale": "en",
+  "title": "Stonemasons vs. Terrazzo Workers and Finishers: Build Stone Sections or Finish Continuous Floors?",
+  "shortTitle": "Stonemasons vs. Terrazzo Workers and Finishers",
+  "description": "Compare structural and architectural stonework with terrazzo flooring, including U.S. wages, training, work conditions and approvals.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A stonemason can hand over an ashlar wall or stair repair located on the masonry elevation, along with a record of the stone and mortar specified there. A terrazzo crew can hand over a continuous finished floor field whose aggregate chips, divider strips and appearance follow a room schedule and approved sample. Masons use tools such as trowels and levels. Terrazzo finishers may work with floor grinding or polishing equipment. Choose masonry if you want to build or repair distinct stone sections. Choose terrazzo if you want to bring whole floor areas to a consistent finish.",
+    "roleA": {
+      "badgeTitle": "Hand over an installed stone section",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Stone Mason, Stone Setter",
+      "keywords": "Ashlar, mortar, masonry elevation, stone schedule"
+    },
+    "roleB": {
+      "badgeTitle": "Hand over a finished floor field",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Terrazzo Mechanic, Terrazzo Finisher",
+      "keywords": "Aggregate chips, divider strips, finish panel, room schedule"
+    },
+    "interviewBoundaryTitle": "Ask what counts as the finished work",
+    "interviewBoundaryQuestions": [
+      "Which walls or repairs would I work on, and how are material substitutions decided?",
+      "Would I work mainly on layout and placement, finishing, or both, and who can approve changes to the finish reference?"
+    ],
+    "riasecBoundaryNote": "Matching top three Holland interests describe themes both trades share. Equipment training, physical demands and authority require separate evidence."
+  },
+  "topology": {
+    "title": "Follow the elevation and the room schedule",
+    "summary": "A stone section maps to a particular location and its approved stone. A terrazzo report maps several room areas to their surface reference and documented finish status.",
+    "ariaLabel": "Three stone section handoff steps and three terrazzo floor review steps.",
+    "leftZoneTitle": "Masonry section and stone schedule",
+    "rightZoneTitle": "Terrazzo room and finish schedule",
+    "centerZoneTitle": "Trace the installed scope",
+    "upperBridge": {
+      "title": "At assignment",
+      "line1": "Read the approved area and reference",
+      "line2": "Check which work the reference covers"
+    },
+    "lowerBridge": {
+      "title": "At review",
+      "line1": "Report where the record is incomplete",
+      "line2": "Identify who can close the exception"
+    },
+    "leftSteps": [
+      {
+        "title": "Find the section on the plan",
+        "detail": "Use the masonry elevation to identify which wall or opening is assigned. The material schedule can specify different stone for two sections that meet at an edge."
+      },
+      {
+        "title": "Link the installed work to the approved reference",
+        "detail": "Record what the crew placed and which named sample or material decision applies. Put any substituted lot or incomplete note into a scoped question before claiming a match."
+      },
+      {
+        "title": "Submit the section for the project review",
+        "detail": "Keep the crew's completion statement, approval of a substitution and acceptance of installed work as separate records. The project determines the authority for each."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Identify the room and finish field",
+        "detail": "Read the room schedule and the accepted finish panel for the area. Divider patterns may belong to a small portion of a larger floor package."
+      },
+      {
+        "title": "Keep area status tied to the finish reference",
+        "detail": "A room can appear on the schedule with a planned area and a smaller documented amount. Mark how much is verified before reporting it for review."
+      },
+      {
+        "title": "Report what remains by room",
+        "detail": "Send the designated reviewer the part of the floor supported by the finish record and the area still open. A report can be complete even while part of the work awaits verification."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the physical result, records and working conditions",
+    "summary": "The first five rows cover the daily work. Open the remaining rows for preparation, authority and job setting.",
+    "roleAColumn": "Stonemasons",
+    "roleBColumn": "Terrazzo Workers and Finishers",
+    "expandButtonLabel": "Show three more rows: preparation, authority and workplaces",
+    "collapseButtonLabel": "Hide three rows: preparation, authority and workplaces",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "What the next team receives",
+        "roleA": "A mason may deliver an installed stone wall section, facing, step or documented repair. Even when a supplier provides ready pieces, their installation and fit are judged in another context. The project record should show the exact section, current material and open decisions.",
+        "roleB": "A terrazzo crew may deliver a finished floor field with areas and reference finishes identified. Surface appearance belongs to the room as a whole. A handoff can cover a portion of that field or an entire room, depending on which square footage the records support.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools, materials and records",
+        "roleA": "Stone, mortar, a level and masonry layout instruments belong to many site assignments. The elevation and stone schedule help a worker find the right wall or course before making a record. A checked reference sample or a documented material approval may be part of the contract.",
+        "roleB": "The material can include marble or other aggregate chips in a binder with divider strips forming areas of color or pattern. Finishers may work around grinders or polishers, according to their assignment. The room schedule, finish panel and area checklist tell reviewers what appearance and scope apply.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Why the working day may be a poor fit",
+        "roleA": "Masonry can involve repetitive lifting, bending and kneeling. Exterior sites may affect hours when weather closes in. Ask how much time is spent on site work, travel and support tasks.",
+        "roleB": "Terrazzo work can mean standing or kneeling for long periods, moving around bulky equipment and working under noise and exposure controls. An occupied renovation may constrain access hours. Find out how shifts are scheduled and whether the role alternates among rooms, buildings or finish assignments.",
+        "defaultVisible": true
+      },
+      {
+        "id": "exception",
+        "dimension": "How to handle incomplete evidence",
+        "roleA": "If a delivery has a different stone identifier from the approved schedule, report the mismatch for the named section. A noted supplier substitution can be useful information without being a project decision. The point is to keep the original approved material and any proposed change visible.",
+        "roleB": "If one area has a finish check and another merely appears on the plan, list those conditions separately. Do not let the room total imply that every square foot was checked. Keep the record open for any area whose finish evidence has not been confirmed.",
+        "defaultVisible": true
+      },
+      {
+        "id": "transfer",
+        "dimension": "Skills that carry and skills that do not",
+        "roleA": "A terrazzo worker may bring experience with project layouts, samples and work area reporting. Site masonry adds the layout of individual stone pieces and requirements for each wall or repair. Look for a supervised path that involves the intended work instead of counting unrelated floor assignments.",
+        "roleB": "A mason may understand stone color variation and how a sample fits a contract. The terrazzo role adds decisions about a continuous surface and distinct equipment training. Ask whether a first-year position includes finish work or only material support.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and preparation",
+        "roleA": "The BLS detailed occupation table identifies high school completion or equivalent and apprenticeship as typical for stonemasons. The masonry group also describes learning on the job. California's La Verne Stone Mason program lists 42 months, age 17 and no formal education prerequisite.",
+        "roleB": "BLS identifies high school completion or equivalent and apprenticeship as typical for Terrazzo Workers and Finishers. A California Terrazzo Finisher program lists 24 months, minimum age 16 and no formal education prerequisite. These directory listings do not settle hiring or onboarding for a different title.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Who can approve work or changes",
+        "roleA": "The stonemason can record which assigned stone and section were completed. The project's authorized reviewer can hold the authority for a material change or formal acceptance. A contractor's license qualifies a business to carry out defined work under state rules and is separate from the review chain.",
+        "roleB": "A worker or finisher can report completed and outstanding areas for the assigned crew. The project may assign a different person to approve reference finishes or accept the surface. An internal completion line does not automatically settle a client's approval or a public works classification.",
+        "defaultVisible": false
+      },
+      {
+        "id": "settings",
+        "dimension": "Where the duties can differ",
+        "roleA": "Installers and restoration specialists may work on commercial, residential or historic properties. The employer may focus on new walls, landscape structures or repairs. Check which materials and contractual reviews appear most often in the particular role.",
+        "roleB": "Schools, civic buildings and commercial properties can have terrazzo floors. Some employers specialize in installation, some include repair or refinishing and some distinguish terrazzo workers from finishers. The actual division of work depends on the employer and, where applicable, project and labor rules.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Simulated handoff: A lobby wall and floor have separate open items",
+    "summary": "A renovation team is preparing its lobby for review. The wall log shows one section with a delivery that refers to a substitute stone. The floor log has a finish panel for the main lobby and no accepted panel for the adjoining vestibule.",
+    "triggerLabel": "Two areas need scoped decisions: ",
+    "triggerBody": "The wall record establishes a material change request. The floor reference covers only the named lobby field. Neither team can treat the two confirmations as an approval of its unresolved scope.",
+    "triggerCaveat": "All details are invented and independent of the exercise. The paper does not prescribe site methods or give any real approvals.",
+    "rows": [
+      {
+        "stage": "Isolate the material substitution",
+        "roleLabel": "Stonemason",
+        "tone": "roleA",
+        "verifiedFacts": "The wall section has an identifier, and the delivery information shows a different material reference.",
+        "openGaps": "The project has not decided whether to authorize the substituted stone.",
+        "actionAndApproval": "The mason submits the section and delivery reference. The masonry project reviewer decides any substitution, and the site coordinator records the approved change."
+      },
+      {
+        "stage": "Keep the finish scope open",
+        "roleLabel": "Terrazzo worker or finisher",
+        "tone": "roleB",
+        "verifiedFacts": "The approval names the lobby field and no other room.",
+        "openGaps": "The vestibule finish is not covered by the approved panel.",
+        "actionAndApproval": "The crew reports the uncovered area to the designated finish reviewer. The floor records clerk enters the reviewer’s separate approval if granted."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Verify each record with its named reviewer",
+    "recoveryAcceptanceCriteria": "The masonry packet needs the area and applicable material decision. The terrazzo packet needs the correct room, finish reference and documented area. Installed acceptance depends on the assigned project review, with each scope recorded separately.",
+    "defenseLayerNote": "A stone delivery and a finish panel have different purposes. Their approval status can differ even within one room."
+  },
+  "payAndCerts": {
+    "title": "Compare the two occupations across the full national wage range",
+    "summary": "The terrazzo national median is higher in this release, and reported wages still overlap.",
+    "salaryHeading": "May 2025 U.S. national hourly employee wages",
+    "salaryBody": "The stonemason P90 of $41.43 is above the terrazzo median of $36.62 by $4.81, while the median difference favors terrazzo by $9.03 per hour. May 2025 U.S. OEWS hourly P10/P25/P50/P75/P90 for Stonemasons (47-2022) is $18.89/$21.85/$27.59/$34.44/$41.43. For Terrazzo Workers and Finishers (47-2053) it is $22.16/$26.36/$36.62/$55.18/$60.64. These are exact national occupation rows in the same release and USD hourly unit, so national rank differences can be compared. The figures are covered employee gross straight-time wages, excluding overtime premiums, shift differentials, employer benefit costs and the self-employed.\n\nAn apprentice offer may give stepped hourly wages tied to program progression. A journey worker may receive an hourly base under employer or project terms, with premium hours, benefits and allowances separate. Some public projects use specified classifications with distinct rates for covered work. Ask what duties, training or assigned grade move the rate and what happens to paid hours between sites. A contractor's quote reflects project business costs in addition to labor.\n\nMake a like-level, same-area comparison by calculating guaranteed hours at base pay and plausible paid weeks for each offer. Add paid classes, verified premiums and travel reimbursement separately. Track benefit costs, required tools and the commute. Model year one and year five using the program's actual terms or written employer expectations. Keep hours lost between jobs and any unconfirmed promotion visible in both forecasts.",
+    "certs": [
+      {
+        "name": "Stonemasonry training and contractor classification",
+        "officialScope": "Apprenticeship is a documented preparation route. California's C-29 classification describes work for a masonry contractor, including listed natural and manufactured stone applications.",
+        "workplaceBoundary": "The contractor classification applies to the business scope under California rules. It does not grant a new worker project sign-off or replace supervised learning and employer training.",
+        "verificationTips": "Check the exact program entry criteria and the employer's assigned work. Confirm local contracting requirements with the authority when considering that scope.",
+        "officialLinks": [
+          {
+            "label": "California Stone Mason program",
+            "href": "https://dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=9490"
+          },
+          {
+            "label": "California C-29 masonry",
+            "href": "https://web.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C29"
+          },
+          {
+            "label": "BLS education and training table",
+            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+          }
+        ]
+      },
+      {
+        "name": "Terrazzo craft roles under a named project classification",
+        "officialScope": "California lists the named Terrazzo Finisher apprenticeship. A separate California public works scope for listed counties describes duties for the worker or mechanic and the finisher under that determination. On covered Oregon public works, the 2026 definitions put surface finishing and support in a different classification from terrazzo placement.",
+        "workplaceBoundary": "A public works classification applies to covered work in its locality. It is distinct from an apprentice credential, employer assignment and a client's approval. OSHA construction employer duties apply separately where covered.",
+        "verificationTips": "Read the precise job or training role alongside the applicable project and local requirements. Ask who supervises early assignments and who reviews floor finish and area records.",
+        "officialLinks": [
+          {
+            "label": "California Terrazzo Finisher program",
+            "href": "https://www.dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=2677"
+          },
+          {
+            "label": "California public works scope",
+            "href": "https://www.dir.ca.gov/OPRL/2026-1/PWD/Scope/018-18-2-Sco.PDF#page=1"
+          },
+          {
+            "label": "OSHA construction silica scope",
+            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1153"
+          },
+          {
+            "label": "Oregon 2026 public works craft definitions",
+            "href": "https://www.oregon.gov/boli/employers/Pages/PWR-Occupation-Definitions.aspx"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask how the work and progress are recorded",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Stonework employer",
+        "question": "Which installed sections will I help deliver, and who records approval if the named stone changes?"
+      },
+      {
+        "label": "Terrazzo employer",
+        "question": "Which finish or layout duties belong to the first role, and are paid hours and travel consistent between rooms or locations?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Simulated paper review: Check a stone change or a floor area in five minutes",
+    "summary": "Choose one track and write a short handoff for the 10 a.m. snapshot. Use only the supplied stock references or floor-area evidence. The links describe the real occupations. This task involves no live project data, material handling, equipment or site access.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Public occupation profiles: ",
+    "publicLinks": [
+      {
+        "label": "O*NET stonemasons",
+        "href": "https://www.onetonline.org/link/details/47-2022.00"
+      },
+      {
+        "label": "O*NET terrazzo workers and finishers",
+        "href": "https://www.onetonline.org/link/details/47-2053.00"
+      }
+    ],
+    "factSummaryHeading": "Simulated project records: ",
+    "factSummary": "A. Stone review ST-28 covers Pier E. Approved schedule S2 names gray limestone lot L7. The delivery record names gray limestone lot L9. The change log shows a substitution request for lot L9, marked received with no decision. The delivery records match Pier E and S2 but do not amend the schedule. The masonry project reviewer has authority over substitutions. The site coordinator records a decision once authorized.\n\nB. Floor review FL-9 lists two adjacent fields with no overlap. Field R1 has 80 square feet planned and a signed finish record covering all 80. Field R2 has 60 square feet planned. Its signed finish record covers only 35 square feet, and there is no finish evidence for its other 25. There is no approved area disposition. The finish reviewer approves that disposition, and the floor records clerk logs the approved choice.",
+    "taskA": {
+      "title": "Write the pier material status",
+      "instruction": "State the approved and delivered lots for the named pier. Distinguish a received substitution request from permission, and name who approves and records the substitution decision."
+    },
+    "taskB": {
+      "title": "Report the documented surface area",
+      "instruction": "Calculate the covered area out of the total planned square feet and report the uncovered area. Explain the two fields' different finish coverage and name who approves and records the area disposition."
+    },
+    "rubricTitle": "Check your paper note",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Complete the two shared checks and both for your chosen track. Keep the approval status separate from the evidence on the page.",
+    "rubricItems": [
+      "Both: Give the record ID and 10 a.m. snapshot.",
+      "Both: Keep the authority, recorder and pending decision distinct.",
+      "Track A: Give the named pier and distinguish the approved lot from the delivered lot.",
+      "Track A: Show what the request receipt establishes and what it leaves pending.",
+      "Track B: Give checked square feet out of total square feet and the uncovered quantity.",
+      "Track B: Keep the two fields' evidence statuses separate and leave disposition open."
+    ],
+    "sampleAnswerALabel": "Stone schedule status: ",
+    "sampleAnswerA": "At 10 a.m., ST-28 shows Pier E is approved for L7 under schedule S2. The delivery references L9. Receipt confirms a substitution request was submitted, with no determination yet on that different lot. I would carry forward L7 as the approved material and record the L9 request as pending. The masonry project reviewer must authorize a substitution. The site coordinator enters the decision after approval so the pier schedule can reference it.",
+    "sampleAnswerBLabel": "Area evidence review: ",
+    "sampleAnswerB": "At 10 a.m., FL-9 has evidence for 115 of 140 planned square feet. R1 has finish coverage for its full 80. Of R2's 60 square feet, 35 have evidence and 25 remain uncovered. Those are documentation totals. The area disposition is still pending with the finish reviewer. Once that reviewer authorizes a decision, the floor records clerk logs it. I would keep the missing 25 square feet visible instead of marking R2 complete."
+  },
+  "thirtyDayPlugin": {
+    "title": "Spend four weeks on project records",
+    "badge": "Portfolio",
+    "summary": "Use invented paperwork and public source categories. Develop a wall review or floor finish record series. No site observation, material samples or trade work is required.",
+    "tracks": [
+      {
+        "id": "stone",
+        "title": "Masonry wall and material records",
+        "badge": "Stonework",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Elevation index. Read the O*NET stonemason work description. Define four paper wall or pier IDs and name their record owner. Write which sections are original or repairs without making any design for construction."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Stone schedule crosswalk. Use the GSA reference to understand sample scope. Give each section a material identifier and appearance reference. Mark a delivery that names a different lot."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Substitution request note. Use your paper crosswalk to draft one request and a separate receipt. State which section the request concerns and which reviewer may authorize a change."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Wall review cover sheet. List completed, open and changed sections with their supporting records and scope. Mark which acceptance steps remain separate from material approval."
+          }
+        ]
+      },
+      {
+        "id": "floor",
+        "title": "Terrazzo room and finish records",
+        "badge": "Terrazzo",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Room finish register. Read the federal terrazzo submittal categories. Make three mock room rows with approved finish references and a separate review date for one unfinished entry."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Area evidence ledger. Give each room planned and confirmed square feet on paper and keep planned areas independent. Sum the checked amount and show its difference from planned area."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Finish questions memo. List two sample scope questions and one incomplete finish check. Give each a bounded location, expected evidence and a designated reviewer."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Area-status handoff. State the checked and unconfirmed area for one room and name the pending disposition. Ask a reader to reproduce the quantity from the ledger and find the reviewer and recorder."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare what you want to build and the work you can sustain",
+    "summary": "Pick a paper skill to demonstrate and one question about a program or work setting.",
+    "skillsHeading": "Choose a record skill",
+    "skillsOptions": [
+      {
+        "id": "stone",
+        "label": "Attach an approval to the intended section",
+        "summary": "Keep a specific stone schedule and change request traceable to one location.",
+        "interviewQuestions": [
+          "Which records are used when a delivery differs from an assigned section?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "floor",
+        "label": "Connect a finish record to verified area",
+        "summary": "Keep planned and checked square feet separate for each named field.",
+        "interviewQuestions": [
+          "Which finish or area records will I be expected to complete?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "authority",
+        "label": "Keep a handoff within scope",
+        "summary": "Give the location, checked fact and unresolved decision on separate lines.",
+        "interviewQuestions": [
+          "Who approves an exception after the crew documents it?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Choose a real working condition",
+    "conditionsOptions": [
+      {
+        "id": "project",
+        "label": "Work across changing stone projects",
+        "summary": "Check travel, heavy work and the mix of exterior and covered assignments.",
+        "interviewQuestions": [
+          "What happens to work hours during a weather interruption?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "finish",
+        "label": "Work around finish schedules",
+        "summary": "Check physical demands, room availability and supervised equipment training.",
+        "interviewQuestions": [
+          "Which parts of the day are assigned to surface finishing?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "progress",
+        "label": "Verify a progression path",
+        "summary": "Ask how supervised work leads to a wider set of assigned duties.",
+        "interviewQuestions": [
+          "What skills can I expect to build by the end of year one?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which new-hire work product does the supervisor check?",
+      "How are shifts, training and travel reflected in paid hours?"
+    ],
+    "crossTrackNote": "Two roles can appeal to the same interests while putting different demands on time, physical work and visual judgment.",
+    "offlinePrintHint": "Bring a one-page approval example and a question about training."
+  },
+  "tools": {
+    "title": "Explore the work, training or another pairing",
+    "summary": "Choose the resource that answers your next question about work interests, setting or options.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "title": "Explore practical and visual interests",
+        "description": "Check preferences among activities involving materials and detail.",
+        "purposeHint": "Use to identify activities for further exploration.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "tone": "neutral"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "title": "Consider the settings you want",
+        "description": "Explore preferences about work activities, styles and environments.",
+        "purposeHint": "Use if both types of craft work appeal to you.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "tone": "accent"
+      },
+      {
+        "id": "compare",
+        "badge": "Two occupations",
+        "meta": "Career comparison",
+        "title": "Review another trade comparison",
+        "description": "Use exact job names to bring duties and training together.",
+        "purposeHint": "Use after identifying another possible pair.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "tone": "neutral"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "title": "Save questions about scope and training",
+        "description": "List the assignments, review roles and hours you still need to understand.",
+        "purposeHint": "Use before meeting an employer or sponsor.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet",
+        "tone": "neutral"
+      }
+    ],
+    "profileLinksLabel": "Read the two occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Stonemasons",
+        "href": "/en/career/jobs/stonemasons"
+      },
+      {
+        "label": "Terrazzo Workers and Finishers",
+        "href": "/en/career/jobs/terrazzo-workers-and-finishers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "output",
+      "question": "How does terrazzo differ from work with stone pieces?",
+      "answer": "Terrazzo uses aggregate as part of a finished surface and can join a continuous layout across a room. Stonemasons often use shaped or natural pieces to build or repair a defined structure. Read which object the crew is expected to deliver and what condition the reviewer needs to see."
+    },
+    {
+      "id": "salary",
+      "question": "How do I compare apprenticeship or journey-level offers?",
+      "answer": "Check the hourly base, apprentice step and separately confirmed premiums. An employer or public project can use different classifications for responsibilities or preparation. Ask when the job expands beyond repetitive carrying or a single cleanup task. For offers in one area at a similar grade, compare paid weeks, training costs, travel, hours and benefits on the same basis."
+    },
+    {
+      "id": "entry",
+      "question": "Can I enter either trade without a diploma?",
+      "answer": "Some programs list no education prerequisite even though BLS identifies a high school credential or equivalent as typical for both occupations. Check the sponsor's actual openings and selection rules. Verify supervised learning and the assigned specialty before deciding between employers."
+    },
+    {
+      "id": "scope",
+      "question": "Does a finish panel approve all the floors in a project?",
+      "answer": "An approval applies to the referenced scope under the contract. A panel can establish a visual reference for a specific material or room. Check the areas it names and keep the field evidence and formal acceptance separate."
+    },
+    {
+      "id": "environment",
+      "question": "Is terrazzo always indoors and masonry always outdoors?",
+      "answer": "Either assignment can vary, although interior floors are a common terrazzo setting and masonry often involves exterior work. Ask which sites the employer serves and what hours access or weather can change. Check whether a job is mostly new work, repair or refinishing."
+    },
+    {
+      "id": "automation",
+      "question": "What can digital tools do for these trades in 2026?",
+      "answer": "Software such as Bluebeam Revu can calculate drawn areas and organize PDF markups. A spreadsheet can compare a stone schedule with delivery records. The worker still confirms what was actually installed or checked and the assigned reviewer decides how a mismatch is handled. These are documented capabilities, with use depending on the employer."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupations and training references",
+      "links": [
+        {
+          "label": "O*NET stonemasons",
+          "href": "https://www.onetonline.org/link/details/47-2022.00"
+        },
+        {
+          "label": "O*NET terrazzo",
+          "href": "https://www.onetonline.org/link/details/47-2053.00"
+        },
+        {
+          "label": "BLS detailed preparation",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        },
+        {
+          "label": "BLS masonry workers",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/brickmasons-blockmasons-and-stonemasons.htm"
+        },
+        {
+          "label": "California Stone Mason program",
+          "href": "https://dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=9490"
+        },
+        {
+          "label": "California Terrazzo Finisher program",
+          "href": "https://www.dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=2677"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "Exact national employee wage rows",
+      "links": [
+        {
+          "label": "Stonemason national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2022.00"
+        },
+        {
+          "label": "Terrazzo national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2053.00"
+        },
+        {
+          "label": "May 2025 OEWS notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "Project records and jurisdiction examples",
+      "links": [
+        {
+          "label": "California C-29",
+          "href": "https://web.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C29"
+        },
+        {
+          "label": "California terrazzo public works scope",
+          "href": "https://www.dir.ca.gov/OPRL/2026-1/PWD/Scope/018-18-2-Sco.PDF#page=1"
+        },
+        {
+          "label": "OSHA construction silica",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1153"
+        },
+        {
+          "label": "GSA limestone matching",
+          "href": "https://www.gsa.gov/orphaned/gsa-home-page/real-estate/preservation-specifications/installation-of-new-limestone-to-match-existing"
+        },
+        {
+          "label": "Federal terrazzo project submittals",
+          "href": "https://www.wbdg.org/FFC/DOD/UFGS/09%2066%2013.pdf#page=7"
+        },
+        {
+          "label": "Bluebeam takeoff and measurement",
+          "href": "https://support.bluebeam.com/user-manual/menus/tools/takeoffs-measurements.html"
+        },
+        {
+          "label": "Oregon 2026 public works craft definitions",
+          "href": "https://www.oregon.gov/boli/employers/Pages/PWR-Occupation-Definitions.aspx"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,598 @@
+{
+  "pairId": "plasterers-and-stucco-masons-vs-tile-and-stone-setters",
+  "locale": "zh-TW",
+  "shortTitle": "泥作粉刷 vs 磁磚與石材鋪貼",
+  "title": "泥作粉刷 vs 磁磚與石材鋪貼：你想整平牆面，還是把面材排到位？",
+  "description": "泥作師傅也可能貼磁磚。比較臺灣粉刷打底、磁磚與石材鋪貼的交工、工具、日薪和技術士證，附一張紙上查驗練習。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "同一面入口牆，粉刷工先把凹凸不平的基層整理到下一道工序能接手；鋪貼工再依圖樣把磁磚或石材磚排得接得起來。若做裸露粉光，粉刷成果本身也可能是最後的表面。臺灣徵才寫「泥作師傅」有時會把兩段工作放在同一個缺，選工作前要問實際交哪一段，以及待查異常由誰接。想做基層整平、牆角修補和養護可先看粉刷；喜歡排版、對縫和處理收邊可看磁磚或石材鋪貼。",
+    "roleA": {
+      "badgeTitle": "泥作粉刷工",
+      "aliases": "泥作師傅、粉刷、粉光",
+      "keywords": "水泥砂漿、鏝刀、靠尺、粉刷養護",
+      "riasecLabel": "何倫 RCA"
+    },
+    "roleB": {
+      "badgeTitle": "磁磚與石材鋪貼工",
+      "aliases": "貼磚師傅、磁磚舖貼、石材磚舖貼",
+      "keywords": "放樣墨線、磁磚、石材磚、伸縮縫",
+      "riasecLabel": "何倫 RCA"
+    },
+    "interviewBoundaryTitle": "先拿兩道具體問題去面談",
+    "interviewBoundaryQuestions": [
+      "粉刷班交的是打底供下一班使用，還是連最終粉飾面和養護都負責？由誰查驗牆角和垂直度？",
+      "鋪貼班遇到基層起伏、圖樣排不下或縫位對不到時，誰核施工圖、誰出具改法和復驗要求？"
+    ],
+    "riasecBoundaryNote": "何倫興趣碼幫你辨認喜歡的活動，是否勝任要另外看實作能力、資格與工作條件。"
+  },
+  "topology": {
+    "title": "一面牆的兩次交工",
+    "summary": "從可供接手的基層開始，到依圖拼排並完成的面材。屋況、圖說、工法與契約一起決定哪個階段要停下確認。",
+    "ariaLabel": "粉刷基層與磁磚面材的工作流程，各三步",
+    "leftZoneTitle": "粉刷打底或粉飾",
+    "centerZoneTitle": "基層交接",
+    "rightZoneTitle": "面材排版與鋪貼",
+    "leftSteps": [
+      {
+        "title": "核範圍",
+        "detail": "看牆體、圖說版次和基準，辨明局部修補、全面打底或粉光交件。"
+      },
+      {
+        "title": "整平及留記錄",
+        "detail": "按核可工法施作後，依既定測點核平整與牆角，記養護狀態及待看區。"
+      },
+      {
+        "title": "移交施工面",
+        "detail": "把合格及待修部位標在同圖，請權責人確認後再交給面材班或下一站。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "辨版本與面材",
+        "detail": "核圖樣、材料樣品、基層狀態和伸縮縫位置，不拿另一樓層的排版補空欄。"
+      },
+      {
+        "title": "按圖完成工作",
+        "detail": "依放樣墨線排面材、處理裁切位置與收邊，留品項批號及異常位置方便復驗。"
+      },
+      {
+        "title": "交成品及異常",
+        "detail": "交接縫、外觀和缺件紀錄，任何變更要能把原因與核可圖說接回去。"
+      }
+    ],
+    "upperBridge": {
+      "title": "兩邊共用的資料",
+      "line1": "接同一版施工圖、區位及交工條件",
+      "line2": "填待查位置與責任方，避免兩班到場才發現彼此等單"
+    },
+    "lowerBridge": {
+      "title": "誰接下一個動作",
+      "line1": "粉刷班呈報基層測量與養護狀況",
+      "line2": "鋪貼班回報需更動排版、面材或接縫的事項"
+    }
+  },
+  "matrix": {
+    "title": "應徵時先看手上的東西和交出的成果",
+    "summary": "先對照交付物、工具、工作負荷及用人現場，展開再查批准、入行和工序等待。貼磚班也可能打底，工序有重疊時，從雇主要你交出去的紀錄認工作。",
+    "roleAColumn": "泥作粉刷工",
+    "roleBColumn": "磁磚與石材鋪貼工",
+    "expandButtonLabel": "展開 3 個比較維度",
+    "collapseButtonLabel": "收起 3 個比較維度",
+    "rows": [
+      {
+        "id": "deliver",
+        "dimension": "交付物",
+        "roleA": "泥作班用水泥砂漿整平，交代哪處完成粉刷、背後工序還有哪些未驗收，以及牆角與養護狀態。如果做的是可見的粉飾面，外觀就是交件條件之一。不能把填平局部缺損自行延伸成漏水原因已排除。",
+        "roleB": "交貼好的平面、階梯或牆面及自主檢查紀錄。磁磚要對圖案、接縫、轉角與收邊；石材磚另要跟核可樣品對面材色澤和紋理。只完成鋪貼時，待填縫或異常查驗須分欄。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tool",
+        "dimension": "現場工具與材料",
+        "roleA": "鏝刀處理水泥砂漿及飾面，靠尺和量尺用在檢查基層；線位與粉刷層怎麼配，要能跟圖說、牆角和隔壁工序對上。做局部修繕還要辨明哪裡換過基層。",
+        "roleB": "先用圖面排版與放樣墨線定位，再用尺規、面材切割工具及適用黏著材料，對齊磁磚或石材磚。伸縮縫與既有開孔要按配置核對，不能把所有分縫當同一種。",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "搬料、抹面和清理會用到肩腕，天花或高處還要依工地條件及安全安排。工作做到一半發現底層缺陷，要停下回報；如果很想每天交一面看得見的成品，打底後被覆蓋的回饋會比較少。",
+        "roleB": "鋪地要久蹲或跪，鋪牆要抬舉和校正板材，切割及收邊還受場地和設備約束。對接縫線、轉角與紋理要反覆核；若不習慣重排或等待同批料，趕交期時負荷會增加。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "你會在哪裡工作",
+        "roleA": "新建營造的泥作班可能分給你成段牆面，舊屋修繕則常先核該區是拆除後補底或只改表面。合作工種有材料、基層、防水、門窗或管線等，按個別案場安排。",
+        "roleB": "有只做鋪貼的承攬班，也看得到粉刷、批土、石材鋪貼兼做的泥作領班招聘。浴室、店面、公共區域新舊工程的交付重點不同，面談要問地坪、牆面或大板占哪些工序。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approve",
+        "dimension": "批准與復查",
+        "roleA": "做現場自主檢查的人可以留下測值與待修，圖說變更與契約驗收由有權責的人核。發現防水或結構疑問，把觀察及位置交給權責人辨認，再依工地指示處理。",
+        "roleB": "班組能回報異常，但不得自行改面材、把指定接縫移開或承諾交工。若核可樣品和到貨批次不一致，先標證據待核，再依確認過的方案復查和記錄。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "入行分水嶺",
+        "roleA": "先把看圖定位、工具使用和基層觀察練成可被前輩檢查的基本功。粉刷檢定可展示技能，用人端仍要看能否依現場條件交接和做返修。可問是否從備料開始，多久能跟查驗。",
+        "roleB": "面材鋪貼可從識圖、排序、裁切及接縫觀察練起。問店家是否會讓新人看放樣到完工複核，或只搬料、補縫。大件、特殊石材和不同固定方式要另核工地安排。",
+        "defaultVisible": false
+      },
+      {
+        "id": "pace",
+        "dimension": "工序與交期",
+        "roleA": "新建協調樓層工作面、養護與移交，修繕會受拆完後才看得到的狀況影響。日算、月薪或承攬是否把等工和返修另計，要回書面約定。",
+        "roleB": "材料批次、上個工序能否交面、下一個工種的時間都可能鎖住工作。確認小格局多切割或整面重排怎麼算，別把實貼面積當成全部工時。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "入口的同一面牆，為何兩個班都得等等？",
+    "summary": "情境模擬：公共入口整修，牆角有一段基層尚待回查，設計又要求把面材接縫對到門框。兩個工班各填自己的待辦，工程權責方依紀錄核對進度。",
+    "triggerBody": "粉刷班交了量測紀錄，部分牆角仍註記養護及待核；面材班看見門框改動後的放樣線，也找不到已核版次。",
+    "triggerCaveat": "此為交件情境，不是通用施工、養護或檢驗規程。安全作業及量測依工地核可要求辦理。",
+    "recoveryAcceptanceTitle": "兩班各自寫明可再進場的條件",
+    "recoveryAcceptanceCriteria": "基層組把待修範圍、實際養護情況及複測寫在同圖，由負責人確認後交面。面材組以核可排版、材料樣品和收邊位置復查，核接縫圖示及需要調整部位，等權責人確認。",
+    "defenseLayerNote": "先保留原圖和兩班紀錄，門框圖面核可不能頂替基層查驗，粉刷完成也沒有核准改伸縮縫。",
+    "triggerLabel": "現場情境：",
+    "rows": [
+      {
+        "stage": "基層報查",
+        "roleLabel": "粉刷領班",
+        "tone": "roleA",
+        "verifiedFacts": "牆段及靠尺測點已標；牆角欄仍待確認。",
+        "openGaps": "養護何時完成、角落修補與鄰接門框條件未一併核過。",
+        "actionAndApproval": "領班提報紀錄給工地權責人；經指定的粉刷班成員照圖回查、填複測，核可前不移交未解區。"
+      },
+      {
+        "stage": "面材準備",
+        "roleLabel": "鋪貼領班",
+        "tone": "roleB",
+        "verifiedFacts": "原圖有門側放樣與接縫，但現場門框已調了位置。",
+        "openGaps": "新排版是否已核、相鄰材料是否可同用，現時未確認。",
+        "actionAndApproval": "鋪貼領班呈放樣圖或修訂建議給工程權責人；獲指派人員對照正式核可版與面材批次，再報查。"
+      },
+      {
+        "stage": "交接複核",
+        "roleLabel": "工程權責人",
+        "tone": "roleA",
+        "verifiedFacts": "可分開查基層、面材及工序記錄，區位可追溯。",
+        "openGaps": "待確認區的複驗及後續工序仍有缺欄。",
+        "actionAndApproval": "各班補齊自己的工序紀錄，再由權責人核下一步。留存交接版本，不能用另一班的現場完成證明替代。"
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "薪資、技能檢定與現場承攬",
+    "summary": "先確認是受僱的日薪或月薪，還是交一個面的承攬價。會做兩種工序可以增加可談的工作範圍，實際定級仍要看雇主與契約。",
+    "salaryHeading": "勞動部只有合併職群資料",
+    "salaryBody": "勞動部職類別薪資調查表 3 的一列把屋頂工作、地面牆面鋪設與泥作工作人員合併；表 8 有營建工程業及分行業的同名廣類。全是臺灣全時受僱，114 年 7 月經常性薪資用新臺幣元，113 年全年薪資所得用新臺幣萬元，不能把年欄當同一個月的收入。這組沒有獨立拆出粉刷和磁磚石材鋪貼，沒有兩套同城同職等薪資可相減，亦不代表兩職薪水相同。\n\n粉刷工按日或月受僱，要核施工面是否能連續做、等前置工序和養護過程怎麼計時、夜間或加班給付如何記。鋪貼若按面積、按段或按日，工作量還受開孔、轉角及石材搬運影響，問邊料損耗及返修扣不扣。獨立承攬報價建議拆直接工、材料、搬運、機具、清運及保固，接單總額先扣這些成本及空檔，才知道可用收入。\n\n同城同級先把書面聘用換成保障工時、保證薪月數或保證出工日，另列不保證的獎金、津貼與加班。把移動、搬料、備料及等工納入一週工時，再看是否支給。按坪計的承攬先約定清楚實作面積、工序、追加條件和責任，再用預估收款扣成本、保固預留後除總投入時間。寫清哪些是假設，不能把最高出工天數視為全年保證。",
+    "interviewChecklistTitle": "面談請對方說清楚三個帳",
+    "certs": [
+      {
+        "name": "泥水－粉刷技術士",
+        "officialScope": "職類規範分級。粉刷丙級涵蓋識圖、施作水泥砂漿相關粉刷及養護等基本知能。受聘條件依招募及實際職務查。",
+        "workplaceBoundary": "檢定用來證明技能，工地做哪一段、是否要另訓及如何交件仍依工作分配。不能用證書替代圖說核可或法定工地簽審。",
+        "verificationTips": "查當年級別與梯次，再拿實際要做的基層或粉飾範圍對照規範。",
+        "officialLinks": [
+          {
+            "label": "泥水技能檢定規範：粉刷",
+            "href": "https://ws.wda.gov.tw/Download.ashx?n=5oqA6KGT5aOr5oqA6IO95qqi5a6a5rOl5rC06IG36aGe6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE1L3JlbGZpbGUvMTAyMzkvMTQ5OTk4L2ZjOGY5YTk2LWNlNjMtNDM4My1hYTc2LTM3NzYwYjE0NWM4Ni5wZGY%3D#page=9"
+          }
+        ]
+      },
+      {
+        "name": "泥水－面材舖貼技術士",
+        "officialScope": "面材舖貼丙級包含相關砂漿打底及陶瓷面材直線切割與平面舖貼；各級工作範圍應按檢定規範核對。",
+        "workplaceBoundary": "可佐基本工序能力。石材板件、特殊固定及高處作業要另看案型、契約與安全安排。工程驗收仍依合約權責。",
+        "verificationTips": "面談問希望看到的級別與成品紀錄，查該工作實際用的是石材磚、陶瓷或其他面材。",
+        "officialLinks": [
+          {
+            "label": "泥水技能檢定規範：面材舖貼",
+            "href": "https://ws.wda.gov.tw/Download.ashx?n=5oqA6KGT5aOr5oqA6IO95qqi5a6a5rOl5rC06IG36aGe6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE1L3JlbGZpbGUvMTAyMzkvMTQ5OTk4L2ZjOGY5YTk2LWNlNjMtNDM4My1hYTc2LTM3NzYwYjE0NWM4Ni5wZGY%3D#page=10"
+          },
+          {
+            "label": "國土署石材磚舖貼規範",
+            "href": "https://www.nlma.gov.tw/uploads/files/b4bc7a90faa8953b94cd16c390ec813d.pdf#page=1",
+            "note": "適用契約所定石材磚及嵌縫範圍。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistQuestions": [
+      {
+        "label": "等工",
+        "question": "工作面沒交出來時是到場待命、改派其他樓層，還是當天沒有排班，出工紀錄如何處理？"
+      },
+      {
+        "label": "面積",
+        "question": "付酬面積會不會扣開孔？轉角、窗台、背面處理與非直線切割是否另報價？"
+      },
+      {
+        "label": "返修",
+        "question": "若在上個工序留下的問題處重新割除或養護，記在誰的工單，誰負擔材料與人工？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "哪種工作會讓你願意練下去？",
+    "summary": "把目前願意練的技能，和幾個月後能否接受的工作條件分開核。若兩邊都想試，各找一份能看完整工序的職缺。",
+    "skillsHeading": "技能與紀錄",
+    "conditionsHeading": "上工後的實際條件",
+    "crossTrackNote": "看得懂接縫圖不代表可以久跪，願意搬料也不表示喜歡反覆核直線。先核最影響生活的條件。",
+    "offlinePrintHint": "把從雇主聽來的條件和自己可接受範圍分欄寫下。",
+    "defaultInterviewQuestions": [
+      "粉刷班交的是打底供下一班使用，還是連最終粉飾面和養護都負責？由誰查驗牆角和垂直度？",
+      "鋪貼班遇到基層起伏、圖樣排不下或縫位對不到時，誰核施工圖、誰出具改法和復驗要求？"
+    ],
+    "skillsOptions": [
+      {
+        "id": "wall",
+        "track": "roleA",
+        "label": "可辨減項及待修位置",
+        "summary": "同一面牆上用區位和測點分清哪裡已交、哪裡要補。",
+        "interviewQuestions": [
+          "能否看脫敏的修繕工單和牆面基層交接格式？"
+        ]
+      },
+      {
+        "id": "curing",
+        "track": "roleA",
+        "label": "把養護留成記錄",
+        "summary": "分開施工完成、養護狀態及完成查驗，不要只填一個完工日。",
+        "interviewQuestions": [
+          "交班時哪一個欄位讓下一班知道可以接？"
+        ]
+      },
+      {
+        "id": "layout",
+        "track": "roleB",
+        "label": "從圖樣排到門邊",
+        "summary": "在圖上指出遇開孔與窄邊的待討論位置，保留料號與修正版。",
+        "interviewQuestions": [
+          "圖面若有裁切條不合理，由誰提替代排版？"
+        ]
+      },
+      {
+        "id": "surface",
+        "track": "roleB",
+        "label": "辨認基層與成品異常",
+        "summary": "能拿位置及圖說把成品有落差與基層待修分開說明。",
+        "interviewQuestions": [
+          "哪類異常由泥作班回修，哪類交鋪貼班處理？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "dust",
+        "track": "roleA",
+        "label": "粉塵、肩腕與工作面",
+        "summary": "先看需搬料和高處工作的範圍，問清輪調和防護安排。",
+        "interviewQuestions": [
+          "入職是固定在一棟樓或跨不同案場，入場訓練怎麼排？"
+        ]
+      },
+      {
+        "id": "waiting",
+        "track": "roleA",
+        "label": "能等前一道工序",
+        "summary": "上個工種沒完成時要問清接哪段及空檔如何處理。",
+        "interviewQuestions": [
+          "遇到和管線或門窗班同日進場，由誰重新排工作面？"
+        ]
+      },
+      {
+        "id": "knees",
+        "track": "roleB",
+        "label": "久蹲、搬板和重排",
+        "summary": "地面、牆面負荷不同，需求大量石材時要核搬運協作與設備。",
+        "interviewQuestions": [
+          "有哪些大件要兩人一起完成，遇到搬不動要跟誰回報？"
+        ]
+      },
+      {
+        "id": "customer",
+        "track": "roleB",
+        "label": "能處理完工外觀意見",
+        "summary": "同一種材料的色差、縫線和收邊會引發不同期待，先核核可樣品。",
+        "interviewQuestions": [
+          "顧客說色調不滿意，誰先看原樣及施工記錄？"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘紙上試做：粉刷查測點，鋪貼查接縫",
+    "summary": "任選一軌寫五行交接。公開文件給欄位和工作分工，兩張離線卡的數字和人員權限均由練習另設。只用紙筆，不到工地、不碰工具及材料。",
+    "rubricTitle": "交接卡自檢",
+    "rubricHeading": "每軌檢查四項",
+    "rubricPassRule": "兩個共用點加所選軌的兩點。日期、單號、版次與待查都要讓下一班看得懂。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開原件：",
+    "publicLinks": [
+      {
+        "label": "國土署水泥砂漿粉刷規範",
+        "href": "https://www.nlma.gov.tw/uploads/files/b540c458d9a9ace031fb2cec987593c0.pdf#page=1",
+        "note": "對照牆面、打底、粉飾及檢查的工作範圍；題面另設公差。"
+      },
+      {
+        "label": "營建署鋪貼壁磚規範",
+        "href": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/09310.pdf#page=6",
+        "note": "對照基層確認、放樣及圖樣資料；題面另設接縫判準。"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummarySegments": [
+      {
+        "text": "A 軌週二 09:10，入口東側粉刷單 M-07 第 2 版。三個測點上限均為 3 公厘，牆頂、牆中、牆腳記錄各為 2、3、5 公厘。養護確認欄空白。泥作領班審閱，由受指派的粉刷班記錄人員回查牆腳及養護；尚未批准移交下道工序。"
+      },
+      {
+        "text": "B 軌週二 14:25，入口西側壁磚接縫單 P-14 第 4 版。左、中、右三條接縫的題設合格寬度為 4 至 6 公厘，兩端均含。記錄為 4、6、7 公厘。右側門框的收邊小樣尚未核定。鋪貼領班審閱，由受指派的放樣員核對右側接縫及小樣；尚未批准封邊。"
+      }
+    ],
+    "taskA": {
+      "title": "A 軌｜列粉刷測點和待辦",
+      "instruction": "記單號、時間及版次，計算符合上限的點數及分母。標記哪個測點不符、養護未知和誰查，留移交狀態。"
+    },
+    "taskB": {
+      "title": "B 軌｜列接縫及收邊缺口",
+      "instruction": "記單號、時間及版次，計算落在範圍內的接縫數及分母。標記不合的接縫、未核的小樣，以及交給誰處理。"
+    },
+    "rubricItems": [
+      "共用：寫出單號、時點、版次、合格數與總數，尺寸帶單位。",
+      "共用：指名審閱和受指派回查的人，照題面保留未核可的狀態。",
+      "A軌：把上限也算進合格，指出牆腳測點的差距。",
+      "A軌：養護未確認，標註不能在紙上直接寫移交完成。",
+      "B軌：左右界值均算合格，點出不符的接縫及偏離量。",
+      "B軌：右側門框小樣未核，封邊維持等待批准。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "週二九時十分，M-07 二版，三處可核測點有兩處通過。牆頂與牆中在三公厘內，牆腳五公厘，比上限多兩公厘。沒看見養護確認，先留未交面。由泥作領班審閱，受指派的粉刷班紀錄人員回查牆腳及養護欄，等核可後再排交接。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "週二十四時二十五分，P-14 四版，三條接縫有兩條合格，左和中都壓在允許範圍的端點。右縫七公厘，比上界多一公厘，且門框右側小樣未核。由鋪貼領班審閱，受指派放樣員回核右縫與小樣；目前還不能封邊。"
+  },
+  "tools": {
+    "title": "接下來依你的求職階段選工具",
+    "summary": "先選一個可以回答眼前問題的入口。",
+    "cards": [
+      {
+        "id": "interest",
+        "badge": "沒選方向",
+        "meta": "興趣探索",
+        "title": "想知道自己重視打底還是版面",
+        "description": "用何倫測驗整理對實作、秩序與圖樣的興趣。",
+        "purposeHint": "適合還在多種工種之間探索的人。",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "ctaLabel": "做何倫興趣測驗",
+        "tone": "neutral"
+      },
+      {
+        "id": "style",
+        "badge": "要核工時",
+        "meta": "工作方式",
+        "title": "對照工作環境與偏好",
+        "description": "用職業測驗看自己在意的工期、協作和變動。",
+        "purposeHint": "適合不確定能否接受案場切換的人。",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "ctaLabel": "查看職業測驗",
+        "tone": "accent"
+      },
+      {
+        "id": "compare",
+        "badge": "已有備選",
+        "meta": "職業對比",
+        "title": "再比較油漆、石作或其他裝修工種",
+        "description": "並排兩個固定職業，找出工具和任務的實際差異。",
+        "purposeHint": "適合同時拿到不同職稱的招募資訊時。",
+        "href": "/zh-TW/career/compare",
+        "ctaLabel": "前往職業對比",
+        "tone": "roleA"
+      },
+      {
+        "id": "worksheet",
+        "badge": "準備面談",
+        "meta": "探索工作表",
+        "title": "記工序交接與計價的核對問題",
+        "description": "記下工種、工時、等工、退料及誰負責查驗。",
+        "purposeHint": "適合要比較兩家工班的新人。",
+        "href": "/zh-TW/career/interest-worksheet",
+        "ctaLabel": "開啟探索工作表",
+        "tone": "roleB"
+      }
+    ],
+    "profileLinksLabel": "查看兩個固定職業",
+    "profileLinks": [
+      {
+        "label": "泥作粉刷工",
+        "href": "/zh-TW/career/jobs/plasterers-and-stucco-masons"
+      },
+      {
+        "label": "磁磚與石材鋪貼工",
+        "href": "/zh-TW/career/jobs/tile-and-stone-setters"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "hybrid",
+      "question": "臺灣徵才寫泥作，會不會要同時粉刷和貼磚？",
+      "answer": "有兼做的樣本，也有專項分工。先問是否有不同班組負責底層及面材，沒分班時也要分開核兩種驗收成果。看到招募寫批土、貼磁磚和石材，也別自動當成每個案場都一樣。"
+    },
+    {
+      "id": "pay",
+      "question": "比較泥作粉刷與貼磚薪資，最容易漏掉哪筆？",
+      "answer": "粉刷先拆固定日或月薪、待料待面、加班；貼磚另外問裁切、收邊、清運是否算工量。職等多問一層，確認師傅能否自己看圖找基準、處理工序協調或帶新人，單一備料、只跑搬運的工作是否有機會跟到完整交工。把同城同級的書面聘用以保證收入和可計工時對齊，再放入變動津貼與返修情境。自行接案用實收扣料工與回修，不拿承攬價冒充薪資。"
+    },
+    {
+      "id": "wall",
+      "question": "剛貼好的磁磚有落差，就一定是鋪貼沒做好？",
+      "answer": "先看位置、原圖與施工驗收紀錄。基層、排版、材料批次或收邊各有影響，合適的處理要查工地採用規範和權責人的判定。拍得到的狀況不等於已知道成因，請工程方用同一版圖說安排複驗與責任歸屬。"
+    },
+    {
+      "id": "kit",
+      "question": "新人上工前先考粉刷證還是面材舖貼證？",
+      "answer": "先看想應徵的工作是否明列某項檢定。偏打底或可見粉飾，先看粉刷規範；工作要一路做面材放樣、裁切與鋪貼，面材舖貼的範圍較對口。兩者都有相近的基層知識，不能從單一檢定推取得其他工地或驗收的資格。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年數位放樣、AI 工具能代勞哪些事？",
+      "answer": "排版工具能依輸入尺寸試排面材，電子查驗表可提示漏登版本、測點或查驗人。牆面實況、面材規格、現場縫位或照片所見與基層狀態不一致時，仍要由相關人員實地核對並按授權變更。工具整理紀錄並不會產生驗收結果。"
+    },
+    {
+      "id": "stone",
+      "question": "鋪貼石材磚和裝整片大型石板有何不同？",
+      "answer": "石材磚有對應面磚與地磚的公開施工章節，個案仍以契約用料為準；大板尺寸、必要固定方式、搬運及支撐條件可能另有設計。應徵時先問經手的是什麼基材、規格和搬運工序，別把同樣寫「石材」都當成一種施工能力。"
+    },
+    {
+      "id": "move",
+      "question": "做過房間內粉刷，轉到外牆裝修差在哪？",
+      "answer": "能讀基準及記養護可帶過去，但外牆有不同場地、動線、安全條件和完工要求。入場前看公司如何訓練與派工；若職缺還要求貼磚或用其他面材，另問誰先示範、誰做複核以及何時才能獨立接工作面。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "identity",
+      "title": "固定職種與臺灣分類",
+      "links": [
+        {
+          "label": "O*NET 抹灰與灰泥工",
+          "href": "https://www.onetonline.org/link/summary/47-2161.00"
+        },
+        {
+          "label": "O*NET 磁磚與石材鋪設工",
+          "href": "https://www.onetonline.org/link/summary/47-2044.00"
+        },
+        {
+          "label": "主計總處職業標準分類",
+          "href": "https://www.stat.gov.tw/public/Attachment/042516451271.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "jobs",
+      "title": "臺灣工程契約文件及職缺",
+      "links": [
+        {
+          "label": "國土署水泥砂漿粉刷規範",
+          "href": "https://www.nlma.gov.tw/uploads/files/b540c458d9a9ace031fb2cec987593c0.pdf#page=1",
+          "note": "對照牆面、打底、粉飾及檢查的工作範圍；題面另設公差。"
+        },
+        {
+          "label": "營建署鋪貼壁磚規範",
+          "href": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/09310.pdf#page=6",
+          "note": "對照基層確認、放樣及圖樣資料；題面另設接縫判準。"
+        },
+        {
+          "label": "國土署石材磚舖貼規範",
+          "href": "https://www.nlma.gov.tw/uploads/files/b4bc7a90faa8953b94cd16c390ec813d.pdf#page=1",
+          "note": "適用契約所定石材磚及嵌縫範圍。"
+        },
+        {
+          "label": "金門縣政府磁磚裝修工程自主檢查範本",
+          "href": "https://ws.kinmen.gov.tw/Download.ashx?icon=..pdf&n=MTUtLeW7uuevieejgeejmuijneS%2FruaWveW3peimgemgmC5wZGY%3D&u=LzAwMS9VcGxvYWQvMzA4L3JlbGZpbGUvODE3Ny83NTY1LzE1LS3lu7rnr4nno4Hno5roo53kv67mlr3lt6XopoHpoJgucGRm#page=24"
+        },
+        {
+          "label": "台灣就業通泥作帶班職缺樣本",
+          "href": "https://job.taiwanjobs.gov.tw/internet/index/JobDetail.aspx?EMPLOYER_ID=2693601&HIRE_ID=14761565&R2=11",
+          "note": "工作內容兼列粉刷及磁磚與石材鋪貼，只證混合職缺存在。"
+        }
+      ]
+    },
+    {
+      "id": "cert",
+      "title": "技能檢定資料",
+      "links": [
+        {
+          "label": "泥水技能檢定規範：粉刷",
+          "href": "https://ws.wda.gov.tw/Download.ashx?n=5oqA6KGT5aOr5oqA6IO95qqi5a6a5rOl5rC06IG36aGe6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE1L3JlbGZpbGUvMTAyMzkvMTQ5OTk4L2ZjOGY5YTk2LWNlNjMtNDM4My1hYTc2LTM3NzYwYjE0NWM4Ni5wZGY%3D#page=9"
+        },
+        {
+          "label": "泥水技能檢定規範：面材舖貼",
+          "href": "https://ws.wda.gov.tw/Download.ashx?n=5oqA6KGT5aOr5oqA6IO95qqi5a6a5rOl5rC06IG36aGe6KaP56%2BELnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzE1L3JlbGZpbGUvMTAyMzkvMTQ5OTk4L2ZjOGY5YTk2LWNlNjMtNDM4My1hYTc2LTM3NzYwYjE0NWM4Ni5wZGY%3D#page=10"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "臺灣全時受僱統計",
+      "links": [
+        {
+          "label": "PSDN 表 3 全體",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods"
+        },
+        {
+          "label": "PSDN 表 8 營建工程業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435008.ods"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "紙上作品",
+    "title": "四週練兩種裝修交工文件",
+    "summary": "每週用一種公開規範或驗收表做獨立作品，全部只在紙上或電腦上閱讀與標註。",
+    "tracks": [
+      {
+        "id": "a",
+        "tone": "roleA",
+        "title": "泥作粉刷工",
+        "badge": "紙上練習",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "用國土署粉刷章節畫一張工序地圖，區分裸露粉光、基層打底與要交接的下一工種，各寫一條需回原圖的判斷。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "拿自己畫的門窗牆面分區，做一份修補基層需求單。至少畫三個查驗位置，列有資料、待查和需工程核可的三種狀態。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "從公開品質表選兩個欄位，寫一頁新建與舊屋的估工差異，分開等面、備料與返修。請同學指出哪些工時沒有算到。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "做一份紙面變更紀錄，用兩版自畫牆索引說明哪個工班仍待查、誰應決定復驗日期。第三人要能找回原紀錄。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "tone": "roleB",
+        "title": "磁磚與石材鋪貼工",
+        "badge": "紙上練習",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "按公開壁磚施工章節用簡圖標明開口、排版中心線、轉角和需核的伸縮縫，附理由，不實際切割。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "整理兩種自訂窄門邊排版，做對照表，清楚說明面材規格、縫位及裁切損耗差異，哪一版要權責人先核。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "根據公開磁磚自主檢查表做驗收缺點簿，只用自畫示意稿。標三處、各留問題類型、圖面版次和待複驗人員。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "以虛擬牆段交一份材料比對及交件清單，按圖樣、箱批、到場記錄與替代品隔離，讓同學能從一個面材標籤查回配送單。"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,623 @@
+{
+  "pairId": "office-machine-operators-except-computer-vs-word-processors-and-typists",
+  "locale": "en",
+  "title": "Office Machine Operators vs. Word Processors: Deliver Copy Sets or an Editable Draft?",
+  "shortTitle": "Office Machine Operators vs. Word Processors",
+  "description": "Compare U.S. office machine operators and word processors or typists by their output, daily work, entry paths, pay and a five-minute paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A workshop needs stacks of matching packets at the door. In the next room, someone needs an editable packet whose last correction will survive tomorrow’s revision. One job hands over counted physical copies, and the other hands over text someone can still edit.\n\nOffice machine operators covered here run workplace copying, duplication and related production, excluding computer operators as a separate occupation. A word processor or typist turns a rough draft, corrected copy or recording into a readable document. Choose document production if quantities, queue priorities and a physical delivery make progress easy for you to see. Choose word processing if sustained text review and preserving the intended meaning are the more satisfying part.",
+    "roleA": {
+      "badgeTitle": "Deliver the requested copies",
+      "riasecLabel": "Holland CRI",
+      "aliases": "Copy center operator, copy machine operator, reprographics technician",
+      "keywords": "print order, copy set, quantity and handoff"
+    },
+    "roleB": {
+      "badgeTitle": "Deliver the editable document",
+      "riasecLabel": "Holland CRA",
+      "aliases": "Clerk typist, word processing operator, word processor",
+      "keywords": "editable draft, heading styles, change log"
+    },
+    "interviewBoundaryTitle": "Ask about the items and approvals",
+    "interviewBoundaryQuestions": [
+      "If the quantity changes after the shift starts, whose update becomes the print order and which record shows the final count?",
+      "When a source and draft conflict, which changes may I make myself and what does the editor or requester still have to decide?"
+    ],
+    "riasecBoundaryNote": "Holland describes work interests. It cannot establish typing skill, machine readiness or hiring eligibility."
+  },
+  "topology": {
+    "title": "Follow the same packet from draft to copy set",
+    "summary": "A multi-step delivery can need both occupations. Their outputs travel at different times and can be checked independently. Passing one check tells you little about the other.",
+    "ariaLabel": "Two separate handoffs for the editable copy and produced sets",
+    "leftZoneTitle": "Office machine operator",
+    "leftSteps": [
+      {
+        "title": "Read the print order",
+        "detail": "Tie the job to the supplied master and the amount requested. Check that a revised instruction belongs to the same item before the order is treated as current."
+      },
+      {
+        "title": "Account for the output",
+        "detail": "A physical copy set has an expected page sequence and quantity. A record can name which sets were counted and where a mismatch was found so the next person can understand the remaining work."
+      },
+      {
+        "title": "Hand over the sets",
+        "detail": "Record the counted sets and destination when the approved order status is available. Put uncertain or mixed batches on the lead’s list so the delivery record does not suggest a result that no one has checked."
+      }
+    ],
+    "centerZoneTitle": "A handoff can be complete at one desk",
+    "upperBridge": {
+      "title": "Check the current reference",
+      "line1": "A print order defines quantity and copy requirements.",
+      "line2": "An editable draft defines the text and layout under review."
+    },
+    "lowerBridge": {
+      "title": "Record the next authorized decision",
+      "line1": "A counted set does not establish delivery.",
+      "line2": "A saved draft does not establish final approval."
+    },
+    "rightZoneTitle": "Word processor or typist",
+    "rightSteps": [
+      {
+        "title": "Read or transcribe the source",
+        "detail": "Identify which corrected copy or recording is the current source. If a sentence is unintelligible or a number differs between sources, flag it for the person authorized to resolve it."
+      },
+      {
+        "title": "Make the draft usable",
+        "detail": "Use heading styles, file names and a change log suited to the assignment. Prepare the text so the next editor can distinguish an agreed correction from wording that still needs review."
+      },
+      {
+        "title": "Route the reviewed version",
+        "detail": "Identify the editable file, its status and the remaining decision. A revision can be sent for review while a previously approved version remains the one authorized for circulation."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work before choosing a general office title",
+    "summary": "Four rows cover outputs, tools, employers and drawbacks. Open three more for entry, approval and pay.",
+    "roleAColumn": "Office machine operators",
+    "roleBColumn": "Word processors and typists",
+    "expandButtonLabel": "Show 3 rows for entry, approval and pay",
+    "collapseButtonLabel": "Hide entry, approval and pay",
+    "hybridRoleNote": {
+      "prefix": "A state printing classification includes physical print output and related finishing work. ",
+      "linkLabel": "North Carolina’s printing classification",
+      "href": "https://oshr.nc.gov/state-employee-resources/classification-compensation/classification/class-specifications/class-specification?job_code=32000842",
+      "suffix": " shows why the share of routine copying should be checked when a printing title sounds broad."
+    },
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "What you deliver",
+        "roleA": "A physical print run or a recurring copy service. Completion means the requested count and document version have been checked, with missing or mixed sets identified for review. Binding or grouping can be part of the order. One accepted set may be proof for that batch without establishing that every set has been checked.",
+        "roleB": "An editable report, letter, table or other record that follows the requester’s content and formatting instructions. The paper copy may be incidental. The deliverable can include a clean copy and a separately traceable reviewed version. An editor needs to know where source wording was unclear or a change is still unresolved.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials you work around",
+        "roleA": "A high-volume copier, collator or binding unit can appear beside stock, print orders, master files and output trays. A digital queue and physical set have different identifiers. Look for a workplace where the output check is treated as part of the work, including the count and order of the pages.",
+        "roleB": "Word processing software, a document template, a heading style set, version history and sometimes recorded dictation. Spelling tools and templates can support proofreading, but a correct term in the wrong field is still an error. Compare the edited text with its source and keep the proposed wording visible for review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Where the work appears",
+        "roleA": "Consider a university copy center, a public office with a central print shop or a business support contractor. Clinton County’s digital print classification demonstrates an identifiable public employer role. A smaller department may combine some copying with front-office work. The duties matter more than whether the listing says print, mail or office services.",
+        "roleB": "Clerical units can need document production for program files, correspondence, reports or internal publication. The Texas Senate names Word Processing Operator as a job title. San Diego’s modern office support class embeds substantial document creation and revision in a wider assignment. Neither classification tells you that a job is currently open.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Working conditions that can rule it out",
+        "roleA": "Clinton County’s duties and the copy-center work descriptions show careful handling of paper and finished sets, attention to equipment and team requests. Production work can combine standing or moving supplies with interruption when urgent jobs arrive. Confirm lifting, standing, coverage and queue expectations when a posted shift looks attractive.",
+        "roleB": "Much of the time can be spent reading closely at a workstation. You may switch between listening, typing and reviewing changes without losing the governing draft. Requests can be ambiguous or arrive under a deadline. Ask how interruptions, confidential source material and the final review are handled, especially when the job also covers a desk or telephone.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Typical preparation and employer screening",
+        "roleA": "BLS shows high school or equivalent, no related experience and short-term on-the-job training as the national typical entry baseline. Clinton County requires high school or equivalent and either one year operating and doing minor maintenance on duplicating equipment or approved BOCES or technical school training focused on graphics. A higher-level label can refer to running more of the queue, rather than a separate nationwide certificate.",
+        "roleB": "The BLS detailed line gives the same typical education, prior-experience and training baseline. A position that revises complex departmental material can have a different local screen. Document accuracy, readable headings and consistent filenames give an interviewer more information than a general software claim.",
+        "defaultVisible": false
+      },
+      {
+        "id": "approval",
+        "dimension": "Who can accept a change",
+        "roleA": "The person producing copies may stop and report the mismatch, check the count and name the order version. Which version can be reproduced, who authorizes rework and who accepts delivery depend on the assigned order and employer. A mark in the queue is evidence of a recorded status only.",
+        "roleB": "The typist can record the difference between the source and the proposed wording. Substantive changes or release depend on the authorized editor, requester or agency role. Where the workflow has both an editor and recorder, the approved status and the person who entered it should remain separately identifiable.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay",
+        "dimension": "What shifts the written offer",
+        "roleA": "Ask the employer whether a grade covers only routine reproduction or extends to output checks and queue coordination. A stated shift premium matters only on eligible hours. Breaks between campaigns or reduced hours change annual pay even when the published hourly rate stays the same.",
+        "roleB": "A document unit can classify simple typing, complex revision or wider administrative duties separately. A contract labor category or department class does not quote your wage unless a hiring offer sets it. Check the level, expected availability, rate for the regular assignment and any separately paid review or deadline work.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One training packet has two independent problems",
+    "summary": "In a simulated training office, a visitor packet is due in the morning. The print request now lists a different copy quantity and a recent editable draft has unapproved wording. The two adjustments have different owners.",
+    "triggerLabel": "What changed: ",
+    "triggerBody": "A dispatch note refers to the previous print order. The editor’s change log still lists one unresolved term in the editable master. Neither reference can be carried forward on the strength of a schedule message.",
+    "triggerCaveat": "Use only the simulated records. This note does not authorize a mailout, document release or work on any office equipment.",
+    "rows": [
+      {
+        "stage": "Count and routing check",
+        "roleLabel": "Copy center operator",
+        "tone": "roleA",
+        "verifiedFacts": "The intended room and job number match the current order. The physical tally is recorded separately.",
+        "openGaps": "The production lead needs to confirm which quantity is authorized and whether any sets are still held.",
+        "actionAndApproval": "The lead approves a production status note for the shared register. The assigned order clerk records it and identifies the receiving desk."
+      },
+      {
+        "stage": "Text and version check",
+        "roleLabel": "Word processing operator",
+        "tone": "roleB",
+        "verifiedFacts": "The editable file is the current draft. The change log identifies a term that still needs a response.",
+        "openGaps": "The draft’s text has no final approval and downstream use remains open.",
+        "actionAndApproval": "The document supervisor approves the version status note. The assigned records clerk files it and directs the unresolved wording to the designated editor."
+      },
+      {
+        "stage": "Two independent handoffs",
+        "roleLabel": "Production and document leads",
+        "tone": "roleB",
+        "verifiedFacts": "Both notes have their own dates and item references. The corrected print quantity and the pending wording are visible separately.",
+        "openGaps": "Receipt of either note does not establish that the public-facing packet is ready.",
+        "actionAndApproval": "The authorized records lead checks that each decision is attributed and keeps any unconfirmed release visibly open."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When the paperwork is ready to hand over",
+    "recoveryAcceptanceCriteria": "The receiver can find the specific order and editable version, see which count and wording remain unresolved, and trace both status notes to the approver and recorder. The delivery or circulation decision stays open until its own evidence reaches the responsible person.",
+    "defenseLayerNote": "An office can finish the copying check before an editor closes a text question. A single completion flag for both hides which decision still needs action."
+  },
+  "payAndCerts": {
+    "title": "Put hourly pay and the work calendar side by side",
+    "summary": "National employee distributions help locate the pay figures. The money offered to one applicant depends on grade, paid hours and terms.",
+    "salaryHeading": "May 2025 U.S. OEWS detailed employee distributions",
+    "salaryBody": "The reported ranges overlap even though word processors and typists have higher estimates at each matched percentile. The office machine operator 90th percentile of $27.87 exceeds the typist median of $23.69. National May 2025 OEWS 10th, 25th, 50th, 75th and 90th percentiles for office machine operators are $15.27, $17.35, $19.69, $23.03 and $27.87 hourly, and $31,750, $36,090, $40,960, $47,910 and $57,960 annually. For word processors and typists they are $17.70, $19.62, $23.69, $27.73 and $31.32 hourly, and $36,810, $40,800, $49,280, $57,670 and $65,150 annually. The two detailed U.S. employee series share a period and units. Their median differences are $4.00 hourly and $8,320 annually. These are descriptive. OEWS measures gross straight-time wages and excludes self-employment, overtime, shift premiums and employer benefit costs.\n\nAn office copy job can be graded by responsibility for production, setup coverage or the queue. North Carolina’s state classification lists an entry printing grade, without setting a universal offer. On the word processing side, San Diego’s broader position has added responsibility for composing or revising documents. Some openings pay for these duties under a clerical title. A government schedule may list a billable labor category while the worker’s actual rate depends on the employing organization and written offer. A deadline-heavy job can look more senior in an advertisement without establishing any right to extra pay.\n\nFor two simulated offers in one commuting area, an operator at $23 for 1,750 paid hours earns $40,250. Subtract $950 in unreimbursed travel to leave $39,300. A typist at $26 for 1,520 paid hours earns $39,520. After $480 in unreimbursed travel the total is $39,040. Under these assumptions, the lower rate leaves $260 more before tax and benefits. For a five-year view, enter each year’s paid hours, grade changes, expense changes and out-of-pocket training separately. Verify any equipment reimbursement or paid training at the stated employer. Keep uncertain premiums on a separate line rather than silently including them.",
+    "certs": [
+      {
+        "name": "Typical entry versus the employer’s hiring screen",
+        "officialScope": "Both exact BLS roles list a high school diploma or equivalent and short-term on-the-job training as typical, with no prior related experience listed in those national lines. Named civil service examples have their own criteria.",
+        "workplaceBoundary": "A typical entry profile does not override a county experience requirement or show how an agency tests document quality.",
+        "verificationTips": "Confirm the class and which experience or work sample the hiring notice accepts.",
+        "officialLinks": [
+          {
+            "label": "BLS · Typical education, experience and training by occupation",
+            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+          },
+          {
+            "label": "Clinton County · Digital Print Machine Operator classification",
+            "href": "https://www.clintoncountyny.gov/sites/default/files/employment/pdf/JobDescriptions/D/Digital%20Print%20Machine%20Operator.pdf#page=1"
+          },
+          {
+            "label": "San Diego · Office Support Specialist classification",
+            "href": "https://www.sandiego.gov/sites/default/files/2024-04/office-support-spec.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "name": "Document approval and accessibility requirements",
+        "officialScope": "Section508.gov publishes guidance for accessible Word work. A formatting guide helps with a deliverable. The designated document owner retains the authority to approve release, while the employer sets the person who enters a status.",
+        "workplaceBoundary": "A checked heading style or tracking pane does not establish clearance to circulate a file. Some employers require documented review on public-facing material.",
+        "verificationTips": "Ask what current template is used, who checks the file and which approval is needed before it is sent.",
+        "officialLinks": [
+          {
+            "label": "Section508.gov · Word authoring guides",
+            "href": "https://www.section508.gov/create/documents/authoring-guides/"
+          },
+          {
+            "label": "Microsoft · Track Changes in Word",
+            "href": "https://support.microsoft.com/en-us/word/training/track-changes-in-word"
+          }
+        ]
+      },
+      {
+        "name": "Requisition authority and the production assignment",
+        "officialScope": "The federal printing requisition identifies a specific order. A local copy unit may use a different form with the same basic distinction between the request and the resulting physical output.",
+        "workplaceBoundary": "A production assignment gives the operator a scope of work. It does not authorize a changed quantity or a new distribution recipient.",
+        "verificationTips": "Ask which version or order number controls the current packet and who records the release.",
+        "officialLinks": [
+          {
+            "label": "GSA · Federal printing and binding requisition",
+            "href": "https://www.gsa.gov/reference/forms/printing-and-binding-requisition-to-the-public-printer-of-the-united-states"
+          },
+          {
+            "label": "GPO · Printing and binding requisition instructions",
+            "href": "https://www.gpo.gov/docs/default-source/forms-standards-pdf-files/sf-1_instructions.pdf#page=1"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Get four things in writing",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Paid calendar",
+        "question": "Which regular hours can I count on between deadlines or runs?"
+      },
+      {
+        "label": "Pay step",
+        "question": "Does the grade change when I own order review or complex document changes?"
+      },
+      {
+        "label": "Output",
+        "question": "Would I deliver finished sets, editable files or both?"
+      },
+      {
+        "label": "Approval",
+        "question": "Who clears a correction, a distribution change or a delayed job?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks with simulated inputs",
+    "title": "Build evidence of the kind of office work you prefer",
+    "summary": "Use invented material entirely offline. Draw on the GPO requisition fields for the copy-center track and Microsoft’s review terminology or the Section508.gov Word guides for the editable-document track. Each week produces a different item that another reader can check.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "tone": "roleA",
+        "title": "Copy-center records",
+        "badge": "Production track",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Draft two print orders for an imaginary workshop and orientation. Give each an ID, master revision, output quantity and department. A reviewer should be able to assign every requested set to exactly one order and destination."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a queue board from four imagined requests. Give each a due time and a readiness status. Include one order waiting for a clarified count. Produce a one-page plan with the held request identifiable and a named contact for the exception."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a paper sample tally for two invented lots of ten sets each. Include a pair of mixed-page sets in one lot. Hand over the tally with requested, counted and held figures separately shown. Check that held plus unaffected sets sum to the number reviewed."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a dispatch receipt template and a simulated handoff to two destinations. Fill each copy with its order ID, planned count, recorded receipt and any unresolved line. A reviewer should be able to locate the separate proof of arrival or see that it is missing."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "tone": "roleB",
+        "title": "Editable document records",
+        "badge": "Document processing track",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Write an invented paragraph and a four-heading outline for a short visitor guide. Produce a page plan showing which headings identify the main sections and which lines belong underneath. A reader should see the order without relying on type size alone."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make three simulated excerpts from approved corrections and three different proposed edits. Write a review register tying each entry to a paragraph, date and review owner. All approved and proposed entries must be distinguishable by their evidence."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create a short invented transcript containing one unclear word and two possible spellings of a place. Produce a clean review copy and a separate question list. The clean copy should keep ambiguity visible without introducing a made-up fact."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create two archived document versions and one current handoff for a small guide you invent. Deliver a manifest containing file names, intended reader and governing decision. A colleague should be able to retrieve the correct editable file and identify any separate release still needed."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check a skill and a working condition separately",
+    "summary": "Choose a recent concrete assignment to discuss. Short screenshots or public forms can show a workflow without exposing anybody’s records.",
+    "skillsHeading": "Skills to verify",
+    "skillsOptions": [
+      {
+        "id": "read-order",
+        "track": "roleA",
+        "label": "Read a print order",
+        "summary": "Match the requested amount, document and destination before summarizing the job.",
+        "interviewQuestions": [
+          "Which line changes if a department asks for a different set count?"
+        ]
+      },
+      {
+        "id": "keep-tally",
+        "track": "roleA",
+        "label": "Keep a reliable tally",
+        "summary": "Show checked output separately from quantities still planned or held.",
+        "interviewQuestions": [
+          "Which role records actual receipt after the copy run?"
+        ]
+      },
+      {
+        "id": "structure-draft",
+        "track": "roleB",
+        "label": "Organize an editable draft",
+        "summary": "Use headings and a consistent document identity to make revision easier to audit.",
+        "interviewQuestions": [
+          "Which file style matters most to the employee who inherits the draft?"
+        ]
+      },
+      {
+        "id": "flag-source",
+        "track": "roleB",
+        "label": "Keep the uncertainty visible",
+        "summary": "Write a concise question when a statement or source correction remains unclear.",
+        "interviewQuestions": [
+          "Would I fix terminology or refer it to the document owner?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "production-shift",
+        "track": "roleA",
+        "label": "Check the physical shift",
+        "summary": "The equipment area can require time on your feet and handling paper or finished sets.",
+        "interviewQuestions": [
+          "How much time is spent carrying stock, monitoring output or staffing the customer counter?"
+        ]
+      },
+      {
+        "id": "priority-work",
+        "track": "roleA",
+        "label": "Check deadline interruptions",
+        "summary": "A sudden request may interrupt a scheduled run and require a lead to reset priorities.",
+        "interviewQuestions": [
+          "Give me a recent example of a queue conflict and who resolved it."
+        ]
+      },
+      {
+        "id": "attention",
+        "track": "roleB",
+        "label": "Check concentration demands",
+        "summary": "Typing and proofreading can take long uninterrupted blocks, with other office tasks between them.",
+        "interviewQuestions": [
+          "Which reviews need uninterrupted time, and what else is assigned during a shift?"
+        ]
+      },
+      {
+        "id": "draft-stress",
+        "track": "roleB",
+        "label": "Check changes and access",
+        "summary": "Drafts for different requesters may reach the desk at the same time.",
+        "interviewQuestions": [
+          "Who manages deadlines and access when the sources have different recipients?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "May I see a public or anonymized example of the work I would deliver?",
+      "Which duty earns a different grade and how is it demonstrated?"
+    ],
+    "crossTrackNote": "A skill you want to learn and a working condition you can accept are separate decisions.",
+    "offlinePrintHint": "Write one skill question and one condition question beside each actual job listing."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Write a short print desk or document desk handoff",
+    "summary": "Pick one track and spend five minutes writing a note from the simulated register. Use the facts below. The public references are optional. Use the status distinctions exactly as given and keep your decision separate from the work the next person may do.",
+    "publicLinksHeading": "Optional public document references: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "GPO · Printing and binding requisition instructions",
+        "href": "https://www.gpo.gov/docs/default-source/forms-standards-pdf-files/sf-1_instructions.pdf#page=1",
+        "note": "See how an order identifies the requested output and quantity."
+      },
+      {
+        "label": "Microsoft · Track Changes in Word",
+        "href": "https://support.microsoft.com/en-us/word/training/track-changes-in-word",
+        "note": "See how proposed text changes remain available for review."
+      }
+    ],
+    "factSummaryHeading": "Simulated records at 09:45 Monday, local time: ",
+    "factSummary": "Track A. Print-order register CP4 rev 3 lists four rows for a morning handoff. J11 and J14 both reference the current order and show the quantity check complete. J12 references the current order but has no completed quantity check. J13 shows a completed check against a superseded order. Copy center lead Hana approves the tally note only. Assigned intake clerk Remy records it after approval. Dispatch is still unknown.\n\nTrack B. Draft register VT7 rev 5 lists five rows. K21, K23 and K25 each cite the current copy and show a dated editor acknowledgment. K22 cites the current copy but has no acknowledgment date. K24 has a dated acknowledgment for a superseded copy. Document supervisor Sora approves the status note only. Assigned records clerk Tate records it after approval. Publication approval is unknown.",
+    "taskA": {
+      "title": "Track A · Tally print-order records",
+      "instruction": "Report qualifying rows out of all listed print-order rows. Give the snapshot, revision, qualifying and excluded IDs and reasons. Request approval of the tally note only, name its recorder and keep dispatch open."
+    },
+    "taskB": {
+      "title": "Track B · Tally editable draft records",
+      "instruction": "Report qualifying rows out of all listed draft rows. Give the snapshot, revision, qualifying and excluded IDs and reasons. Request approval of the status note only, name its recorder and keep publication approval open."
+    },
+    "rubricTitle": "Review your handoff",
+    "rubricHeading": "Check the evidence and decision for your track",
+    "rubricPassRule": "Pass both shared checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Both: State the snapshot, register, revision, count unit and full denominator.",
+      "Both: Separate approval and recording and name the unknown outcome.",
+      "Track A: Give each qualifying row and each exclusion with a reason.",
+      "Track A: Request approval of the tally note only.",
+      "Track B: Give each qualifying row and each exclusion with a reason.",
+      "Track B: Request approval of the status note only."
+    ],
+    "collapseAnswersInitially": true,
+    "sampleAnswerALabel": "Read the print handoff: ",
+    "sampleAnswerA": "At 09:45 Monday local time, CP4 revision 3 has two qualifying print-order rows out of four listed. The checks for J11 and J14 cover quantity and the current order. J12 belongs to that order, but its quantity check remains incomplete. J13 has a check that belongs to an older order. I would ask copy center lead Hana to approve only the tally note. After Hana signs off, intake clerk Remy enters my note. I have no dispatch status.",
+    "sampleAnswerBLabel": "Read the draft handoff: ",
+    "sampleAnswerB": "At 09:45 Monday local time, VT7 revision 5 has three qualifying draft rows out of five listed. K21, K23 and K25 cite the current copy and have dated editor acknowledgments. K22 has no acknowledgment date and K24’s dated acknowledgment is for a superseded copy. I would ask document supervisor Sora to approve only the status note. Assigned records clerk Tate records after approval. Publication approval is still unknown."
+  },
+  "tools": {
+    "title": "Keep the next step small",
+    "summary": "Start with whichever part of the choice is still uncertain.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Explore activities you want more of",
+        "description": "Use the interest dimensions to distinguish repetitive production, text work and other work you may want to consider.",
+        "purposeHint": "Use when neither short exercise settled what you enjoy.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Conditions",
+        "meta": "94 questions",
+        "tone": "neutral",
+        "title": "Check your preferred work setting",
+        "description": "Compare your preferences for concentration, interruptions, pace and collaboration against a specific employer.",
+        "purposeHint": "Use if the output appeals to you but the setting remains unclear.",
+        "ctaLabel": "Open the career and work style test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Explore",
+        "meta": "Two careers",
+        "tone": "neutral",
+        "title": "Put another job into the comparison",
+        "description": "Compare a different document or office role if you want less production work or more client contact.",
+        "purposeHint": "Use if the current alternatives leave out a duty you value.",
+        "ctaLabel": "Open the career comparison tool",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Capture",
+        "meta": "Interview notes",
+        "tone": "neutral",
+        "title": "Write down who owns the handoff",
+        "description": "Bring a short list of questions on approval, grade and paid time to your next employer conversation.",
+        "purposeHint": "Use when you can name a particular job to check.",
+        "ctaLabel": "Open the career interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the full career profiles",
+    "profileLinks": [
+      {
+        "label": "Office machine operators",
+        "href": "/en/career/jobs/office-machine-operators-except-computer"
+      },
+      {
+        "label": "Word processors and typists",
+        "href": "/en/career/jobs/word-processors-and-typists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "Does working with a copier make a typist an office machine operator?",
+      "answer": "The primary output distinguishes them. A word processor prepares the editable record, which may later be printed as one step. An operator delivers physical copies according to a print order, even when a digital queue provides the input. A combined clerical job can ask for both. Find out how the employer divides the work and which output you are accountable for."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare two office production and typing offers?",
+      "answer": "Compare written base, guaranteed hours and any named shift or assignment premium. Then ask whether a higher grade depends on owning the production queue or handling complex edit review and how that evidence is assessed. A post limited to moving paper or copying fields leaves less room to practice the respective core assignment. If one local offer pays $1.50 extra for twelve eligible hours each week over forty weeks, that written premium adds $720 before tax. Compare the same market and year, including paid training, travel and guaranteed weeks."
+    },
+    {
+      "id": "entry",
+      "question": "Do I need a special credential to move into one of these jobs?",
+      "answer": "Start with the hiring notice and the kind of output it requires. A typical national entry profile is broader than a local government class. Related print experience can matter for a higher-grade production role, while a word processing unit may want a clear editing or transcription sample. A commercial software course is evidence of training rather than an employer’s authorization to handle a release."
+    },
+    {
+      "id": "automation",
+      "question": "What can software automate for these offices in 2026?",
+      "answer": "Version and review tools can preserve proposed changes for someone to review. Microsoft explains that Word distinguishes displayed markup from accepting or rejecting changes. That makes a revision easier to inspect. The authorized person still determines which text reflects the source, who can see it and whether the document can circulate. A recorded queue status or a hidden change cannot perform those judgments."
+    },
+    {
+      "id": "boundary",
+      "question": "When does proofing a document turn into a decision about the text?",
+      "answer": "Correcting presentation follows the current assignment. Replacing a disputed name, policy statement or amount can affect meaning and belongs with the assigned content owner unless your authority explicitly includes it. Preserve the discrepancy as a question with its location so the reviewer can resolve it without hunting through the whole file."
+    },
+    {
+      "id": "hybrid",
+      "question": "Can one office job be responsible for both sets and editable files?",
+      "answer": "A wider support role can combine document editing, physical reproduction and customer service. Find the deliverable named for the assignment under discussion. Two different signoffs may still matter even if one employee prepares both, because a readable master and the correct quantity for delivery are separate checks."
+    },
+    {
+      "id": "fit",
+      "question": "Which role makes it easier to see that a day’s work is finished?",
+      "answer": "Physical production leaves countable sets tied to orders. Word processing gives you a cleaner file and a record of revisions, with a final decision sometimes held for another person. If you like visible progress but dislike urgent requests, compare the actual shift and queue conditions rather than choosing from the object alone."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "U.S. tasks and employer examples",
+      "links": [
+        {
+          "label": "O*NET · Office machine operators",
+          "href": "https://www.onetonline.org/link/summary/43-9071.00"
+        },
+        {
+          "label": "O*NET · Word processors and typists",
+          "href": "https://www.onetonline.org/link/summary/43-9022.00"
+        },
+        {
+          "label": "BLS · Typical education, experience and training by occupation",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        },
+        {
+          "label": "Clinton County · Digital Print Machine Operator classification",
+          "href": "https://www.clintoncountyny.gov/sites/default/files/employment/pdf/JobDescriptions/D/Digital%20Print%20Machine%20Operator.pdf#page=1"
+        },
+        {
+          "label": "North Carolina · Printing Equipment Operator I classification",
+          "href": "https://oshr.nc.gov/state-employee-resources/classification-compensation/classification/class-specifications/class-specification?job_code=32000842"
+        },
+        {
+          "label": "San Diego · Office Support Specialist classification",
+          "href": "https://www.sandiego.gov/sites/default/files/2024-04/office-support-spec.pdf#page=1"
+        },
+        {
+          "label": "Texas Senate · Word Processing Operator title",
+          "href": "https://www.senate.texas.gov/hr-jobs.php?lang=en"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "May 2025 U.S. wage distributions and method",
+      "links": [
+        {
+          "label": "O*NET · Office machine operator national wages",
+          "href": "https://www.onetonline.org/link/localwages/43-9071.00"
+        },
+        {
+          "label": "O*NET · Word processor and typist national wages",
+          "href": "https://www.onetonline.org/link/localwages/43-9022.00"
+        },
+        {
+          "label": "BLS · May 2025 OEWS scope and wage definition",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Printing requisitions and editable document review",
+      "links": [
+        {
+          "label": "GSA · Federal printing and binding requisition",
+          "href": "https://www.gsa.gov/reference/forms/printing-and-binding-requisition-to-the-public-printer-of-the-united-states"
+        },
+        {
+          "label": "GPO · Printing and binding requisition instructions",
+          "href": "https://www.gpo.gov/docs/default-source/forms-standards-pdf-files/sf-1_instructions.pdf#page=1"
+        },
+        {
+          "label": "Section508.gov · Word authoring guides",
+          "href": "https://www.section508.gov/create/documents/authoring-guides/"
+        },
+        {
+          "label": "Microsoft · Track Changes in Word",
+          "href": "https://support.microsoft.com/en-us/word/training/track-changes-in-word"
+        }
+      ]
+    }
+  ]
+}

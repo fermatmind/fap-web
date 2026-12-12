@@ -1,0 +1,569 @@
+{
+  "locale": "en",
+  "pairId": "plumbers-pipefitters-and-steamfitters-vs-stationary-engineers-and-boiler-operators",
+  "shortTitle": "Plumbers, Pipefitters, and Steamfitters vs. Stationary Engineers and Boiler Operators",
+  "title": "Plumbers, Pipefitters, and Steamfitters vs. Stationary Engineers and Boiler Operators: Finish the Pipe Job or Run the Plant?",
+  "description": "Compare U.S. plumbing and pipefitting work with stationary engineering and boiler operation, including handoffs, wages, licensing and a short paper exercise.",
+  "authorName": "FermatMind Editorial",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A pipe crew finishes a section of a hospital’s utility system. An hour later, someone still has to track what is open and pass the status to the overnight crew. Choose plumbing, pipefitting or steamfitting if you want to install or repair a defined system and hand over the work. Choose stationary engineering or boiler operation if you want a shift organized around an existing plant and its continuity. Ask both employers who owns the records when a job crosses that boundary.",
+    "roleA": {
+      "badgeTitle": "Deliver a pipe installation or repair",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Plumber, Pipefitter, Steamfitter",
+      "keywords": "Piping isometric, line number, as-built, closeout packet"
+    },
+    "roleB": {
+      "badgeTitle": "Keep the next plant shift informed",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Stationary Engineer, Boiler Operator, Plant Operator",
+      "keywords": "Equipment tag, shift log, work order, plant handoff"
+    },
+    "riasecBoundaryNote": "Both interest vectors rank Holland RCI first. Hands-on work, orderly records and investigating a mismatch can matter on either side. The common label says little about whether you want project deadlines, service calls or recurring plant shifts, and it does not establish ability or licensing.",
+    "interviewBoundaryTitle": "Ask which record would be yours",
+    "interviewBoundaryQuestions": [
+      "Which drawing, job record or operator log would I own in my first month?",
+      "If a trade repair finishes during my shift, who accepts the closeout and who decides the plant status?",
+      "What supervised work gets documented, and which credentials must be active before I work independently?"
+    ]
+  },
+  "topology": {
+    "title": "Follow the handoff between a pipe project and the operating shift",
+    "summary": "A construction or repair team hands over evidence about a specific line or installation. An operations team adds what that evidence means for its own running record. A completed work order, a signed project decision and a plant readiness decision can all belong to the same event.",
+    "ariaLabel": "Pipework closeout and plant shift documentation connected by project and equipment records",
+    "leftZoneTitle": "Pipework project",
+    "leftSteps": [
+      {
+        "title": "Identify the scope",
+        "detail": "A building plumber starts with permitted work and an assigned fixture or line. An industrial fitter or steamfitter can work from a piping isometric and a line identifier. The record should make the assignment understandable before a change is discussed."
+      },
+      {
+        "title": "Document the finished work",
+        "detail": "Keep the drawing revision or work order with the record of what the job addressed. A closeout packet can include approved drawing changes, the inspection record and unresolved entries in a commissioning issues log."
+      },
+      {
+        "title": "Hand over the open items",
+        "detail": "The trade worker explains what evidence exists and identifies the record or sign-off still missing. A project representative or inspector with assigned authority handles acceptance of that scope."
+      }
+    ],
+    "centerZoneTitle": "Shared equipment reference",
+    "upperBridge": {
+      "title": "From the project",
+      "line1": "Line number, drawing revision, open issue",
+      "line2": "Show the limits of the completed scope"
+    },
+    "lowerBridge": {
+      "title": "From plant operations",
+      "line1": "Equipment tag, status, follow-up owner",
+      "line2": "Keep a separate record of plant readiness"
+    },
+    "rightZoneTitle": "Operating shift",
+    "rightSteps": [
+      {
+        "title": "Check the equipment tag and work order",
+        "detail": "A plant operator ties the incoming update to the same equipment and shift. A correctly filed work order makes it easier to find evidence from earlier shifts, especially after a schedule changes."
+      },
+      {
+        "title": "Preserve current status in the shift log",
+        "detail": "Tell the next operator what was observed, what a supervisor confirmed and what approval remains open. Keep the time and approving document with any change in recorded status."
+      },
+      {
+        "title": "Route the decision to the assigned owner",
+        "detail": "A facilities decision owner can review outstanding issues and record a disposition. A qualified worker follows the scope the facility assigns after approval. A complete pipe packet only answers the project side of that decision."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work before and after a handover",
+    "summary": "Read each job description with a project closeout or a shift turnover in mind. Several employers may call their vacancy mechanical. The role gets clearer when you know which documents you will write, what conditions you will face and who signs the record.",
+    "roleAColumn": "Plumber, pipefitter or steamfitter",
+    "roleBColumn": "Stationary engineer or boiler operator",
+    "expandButtonLabel": "Show three more dimensions: Sign-off, Entry, Work setting",
+    "collapseButtonLabel": "Hide Sign-off, Entry, Work setting",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "Main deliverable",
+        "roleA": "A repaired or installed piping scope tied to an inspection or job record. A building service call can concern one fixture or drain. A process or steam project can concern an identified line section with a defined beginning and end. The project can close only the scope it can document.",
+        "roleB": "An operating record and a turnover that describe the condition of the assigned plant equipment. The next shift needs the equipment tag, the time of the latest update, the open work order and the next owner. Operations continue to carry that context beyond the craft job.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and working records",
+        "roleA": "Look for the drawings, fitting and measuring tools appropriate to the trade, a permit or job ticket, and the drawing revision used for closeout. An industrial assignment can also use an isometric and line list. Ask who controls the current revision.",
+        "roleB": "Look for a plant display or instrument readings within assigned duties, an equipment list, a shift log, and a maintenance work-order system. Ask where the authoritative equipment status sits and whether an oncoming operator can trace a change to a supervisor’s decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Working conditions and tradeoffs",
+        "roleA": "Building service can mean travel, awkward access and interruptions. An industrial project can mean heavy materials, changing sites and compressed schedules around a plant outage. Some work is scheduled and some is reactive. Find out what dominates the actual position.",
+        "roleB": "A continuous facility can ask for evening, weekend or rotating shifts. Some shifts mix rounds in noisy or warm equipment areas with documentation, while others spend more time in a control room. If you need stable sleep hours, check the rotation and relief coverage before taking the offer.",
+        "defaultVisible": true
+      },
+      {
+        "id": "success",
+        "dimension": "How the next worker checks your work",
+        "roleA": "The project file identifies the line or fixture scope, the drawing or work order revision, the person who reviewed it and any open items. A downstream team can tell whether a marked-up drawing was submitted or accepted.",
+        "roleB": "The oncoming shift can tell which entries are observations, which have a confirmed disposition, and which depend on another group. The log lets someone find the right record without guessing from a verbal update or a change in schedule.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Sign-off",
+        "roleA": "The installer records work within their assignment. The project authority or required inspector handles acceptance and approval according to the contract and local rules. A plumbing credential does not by itself settle what a facility can accept on the plant side.",
+        "roleB": "Plant responsibilities depend on jurisdiction, license scope and a workplace assignment. An operator can document and escalate a concern within assigned duties. Facility readiness and any independent duty may require a specific authority or documented authorization.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry",
+        "roleA": "For a plumbing or pipefitting apprenticeship, ask for the sponsor, admission criteria, wage steps and recognized experience record. BLS identifies high school or equivalent as typical for this occupation and paid apprenticeship as a common training route.",
+        "roleB": "BLS describes high school or equivalent and on-the-job or apprenticeship training. A new hire’s supervised hours and the local license or company competency process can determine what they can do independently. Ask which experience records the employer provides.",
+        "defaultVisible": false
+      },
+      {
+        "id": "sites",
+        "dimension": "Work setting",
+        "roleA": "Compare a service shop, a project contractor and a plant contractor by their work cycle. A service employer answers calls and moves between assignments. A project team can spend a longer period on an installation and then move to a different site.",
+        "roleB": "Look for a central plant in a hospital, campus, manufacturing site or other facility with ongoing utility needs. Ask how many equipment areas one operator covers and how operations and maintenance divide records on a shift.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The pipe work order closes during a shift change",
+    "summary": "In this training example, a contractor’s work order for return line L12 is marked complete. The operations binder still shows a related review item as open, and the oncoming shift wants to know what it can record. The contractor and the operator share the line identifier but are using different records.",
+    "triggerLabel": "Incomplete handover: ",
+    "triggerBody": "The approved drawing appears in the project file, and the maintenance work order has a completed status. Neither record shows the project reviewer’s signed issue disposition or the facilities owner’s decision about plant readiness.",
+    "triggerCaveat": "The approvers are assigned for this example. In a real facility, read the responsible office and work authority from the approved documents.",
+    "rows": [
+      {
+        "stage": "Preserve the project evidence",
+        "roleLabel": "Pipefitter",
+        "tone": "roleA",
+        "verifiedFacts": "The work order is marked complete and names return line L12. The approved drawing is present.",
+        "openGaps": "The issue still needs a documented project disposition.",
+        "actionAndApproval": "The pipefitter logs the evidence. The project reviewer approves the issue disposition, and the assigned project records coordinator enters it."
+      },
+      {
+        "stage": "Keep the operating status current",
+        "roleLabel": "Stationary engineer",
+        "tone": "roleB",
+        "verifiedFacts": "The turnover binder still lists the item as open and shows the equipment identifier.",
+        "openGaps": "Plant readiness is unconfirmed and a project record alone cannot supply it.",
+        "actionAndApproval": "The operator carries the issue to the next shift. The facilities supervisor decides the plant status. The designated shift operator records the authorized decision."
+      },
+      {
+        "stage": "Reconcile the closeout and turnover",
+        "roleLabel": "Stationary engineer",
+        "tone": "roleB",
+        "verifiedFacts": "Both records can refer to the same line and associated equipment.",
+        "openGaps": "The packet has no completed approvals.",
+        "actionAndApproval": "Use the signed project and facilities dispositions if received, and let each owner’s authorized recorder post to the correct record."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What lets both teams close the paperwork?",
+    "recoveryAcceptanceCriteria": "Each signed decision identifies its scope and the related record. The project packet shows the review disposition. The operations log shows the separate facilities status and any remaining restrictions. The next shift can trace both decisions by identifier and time.",
+    "defenseLayerNote": "A work order completed by the trade crew gives useful history. Acceptance of the project documents and handover of plant status need their own evidence."
+  },
+  "payAndCerts": {
+    "title": "Compare wage ranges and the kind of authority you earn",
+    "summary": "A trade apprentice and an operator trainee may both start below the published national median for their occupation. The more useful comparison is a written path through training and the duties you become eligible to hold.",
+    "salaryHeading": "National hourly pay and the first years of training",
+    "salaryBody": "The 75th percentile for plumbers, pipefitters and steamfitters, $40.92 an hour, is $3.12 above the median of $37.80 for stationary engineers and boiler operators. The U.S. May 2025 BLS OEWS publishes two distinct detailed rows, SOC 47-2152 and 51-8021, with the titles within each row grouped together. In 10th, 25th, 50th, 75th and 90th percentile order, the hourly rows read $21.22/$24.13/$30.67/$40.92/$52.13 and $24.32/$30.37/$37.80/$48.63/$60.28. The same period, U.S. geography and hourly units allow a published median difference of $7.13. The figures give no separate three-way trade or two-way plant job medians. OEWS gross straight-time employee wages exclude overtime premiums, shift differentials and employer benefit costs.\n\nPay terms vary within each path. Look for the trade’s written base scale, hours and apprentice steps, then confirm how overtime, on-call work, travel or a project gap affects pay. For the operator offer, check confirmed shift differentials, expected paid hours, and whether paid relief or extra shifts are guaranteed. Ask when the employer changes your pay grade if you take on independently assigned duties. A name on a license or trade card tells you little about the exact pay terms without the written job classification.\n\nFor offers in the same metro and at comparable levels, write out a normal month and a lean month. Then make a five-year cash-flow sheet with guaranteed shift hours, written steps, training delays, out-of-pocket books, tools, testing and commute costs. Compare any school route after aid and interest with the cash flow during paid training. Confirm which paid hours also count toward an exam or grade. A future license date is a milestone to check, not income to count before its pay terms are written down.",
+    "certs": [
+      {
+        "name": "Local plumbing credential and trade progress",
+        "officialScope": "State or local authorities can set the plumbing categories. Washington’s journey-level example requires at least four years and 8,000 hours of supervised trainee work, with at least two years and 4,000 hours on commercial or industrial installations.",
+        "workplaceBoundary": "Texas limits the Tradesman Plumber-Limited category by setting and supervision. Work on one- and two-family dwellings is under a Responsible Master Plumber. Other structures require direct supervision by a licensed Journeyman or Master Plumber. Ask separately about an industrial fitter assignment.",
+        "verificationTips": "Ask which credential the contract and employer require for the system, who supervises trainees and who submits the record for credit.",
+        "officialLinks": [
+          {
+            "label": "Washington plumber certification requirements",
+            "href": "https://www.lni.wa.gov/licensing-permits/plumbing/plumber-certification/"
+          },
+          {
+            "label": "Texas Tradesman Plumber-Limited scope",
+            "href": "https://tsbpe.texas.gov/license-types/tradesman/"
+          }
+        ]
+      },
+      {
+        "name": "Stationary and boiler role credentials",
+        "officialScope": "Check the regulator at the actual worksite. Massachusetts licenses named fireman and engineer grades and requires written and oral exams for those credentials. New York City has a High Pressure Boiler Operating Engineer license with multiple qualifying experience pathways and written and practical exams.",
+        "workplaceBoundary": "Grade, employer placement and work authority are separate questions. Massachusetts also provides a designation process when an eligible person takes an Engineer in Charge position. Check which assignment the employer can actually give you, including supervision while training.",
+        "verificationTips": "Ask which grade or employer assessment matters for the assigned plant, who verifies the documented experience and which duties stay supervised.",
+        "officialLinks": [
+          {
+            "label": "Massachusetts fireman and engineer grades",
+            "href": "https://www.mass.gov/how-to/apply-for-fireman-and-engineer-licenses"
+          },
+          {
+            "label": "Massachusetts Engineer in Charge designation",
+            "href": "https://www.mass.gov/how-to/how-to-report-engineer-in-charge-status"
+          },
+          {
+            "label": "New York City DOB operator licensing",
+            "href": "https://www.nyc.gov/site/buildings/industry/obtain-a-high-pressure-boiler-operating-engineer-license.page"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Three ways to make the offer concrete",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pay grade",
+        "question": "Which rate and paid hours are guaranteed while a trainee works under supervision?"
+      },
+      {
+        "label": "Local scope",
+        "question": "Which named authority handles the license, and who signs the supervised experience here?"
+      },
+      {
+        "label": "Coverage",
+        "question": "Which shifts require relief or callout coverage, and who confirms the pay terms?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a utility closeout and shift packet",
+    "summary": "Choose the craft or the operations note and use only the papers described below.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Optional record examples: ",
+    "publicLinks": [
+      {
+        "label": "California commissioning issues log guide",
+        "href": "https://www.energy.ca.gov/sites/default/files/2025-07/12_BuildingCommissioningGuide_ada.pdf#page=21",
+        "note": "See the issues-log and systems-manual examples."
+      },
+      {
+        "label": "DOE written shift turnover",
+        "href": "https://www.energy.gov/sites/default/files/2026-04/1028-2009_Volume%202.pdf#page=58",
+        "note": "See the Turnovers section and its document categories."
+      }
+    ],
+    "factSummaryHeading": "Paper packet: ",
+    "factSummary": "Training packet C18, revision 4 at 16:20 local. Three required records for the same equipment tag U9: marked piping drawing D2 present, contractor work order W6 present, signed project disposition missing.\n\nW6 says craft work is complete. The U9 shift log separately says readiness is pending. No approving update appears. The reason the project signature is missing is unknown.\n\nThe fitter logs the closeout gap. The project reviewer approves project disposition and the project records coordinator files it. The operator carries pending status into turnover. The facilities supervisor approves readiness status and the designated shift operator records it after approval.",
+    "taskA": {
+      "title": "Project closeout note",
+      "instruction": "Name the present papers, identify the missing disposition and state who decides and files it."
+    },
+    "taskB": {
+      "title": "Plant turnover note",
+      "instruction": "State the current plant status, explain what the work order establishes and name the decision and record roles."
+    },
+    "rubricTitle": "Check whether your note carries the decision trail",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "For one chosen track, meet both shared checks and both checks for that track.",
+    "rubricItems": [
+      "Both: Record C18, revision 4, local time and the fraction of required project records present.",
+      "Both: Keep W6 craft completion separate from U9 pending readiness and avoid guessing why a signature is absent.",
+      "Track A: Name D2 and W6 and log the missing signed project disposition.",
+      "Track A: Identify the project reviewer for approval and project records coordinator for filing.",
+      "Track B: Carry pending readiness into turnover as the status to preserve now.",
+      "Track B: Identify the facilities supervisor as decision owner and the designated shift operator as approved entry owner."
+    ],
+    "sampleAnswerALabel": "Project note sample: ",
+    "sampleAnswerA": "C18 revision 4 at 16:20 local lists two of the three required records for U9. D2 is the marked piping drawing. W6 records craft completion. I am logging the missing signed project disposition, and the reason it is missing is unknown. U9 readiness stays pending in the shift log. The work order shows no approved readiness update. The project reviewer approves the project disposition. Once that approval exists, the project records coordinator files it. This entry reports the document gap without treating the handover as complete.",
+    "sampleAnswerBLabel": "Shift note sample: ",
+    "sampleAnswerB": "I am carrying pending readiness for U9 into the next turnover. C18 revision 4 at 16:20 local contains two of three required project papers. W6 reports completed craft work, but supplies no plant readiness decision. The project disposition is missing and I cannot tell why. The facilities supervisor decides readiness. The designated shift operator enters that decision after approval. The next shift should retain the existing pending status while it waits for the authorized record."
+  },
+  "checklist": {
+    "title": "Match evidence of your abilities to the week you would work",
+    "summary": "Choose skills you can demonstrate and conditions you need to verify. Use an example from any role if it shows how you keep a handoff accurate.",
+    "skillsHeading": "Skills you can show",
+    "skillsOptions": [
+      {
+        "id": "drawing",
+        "label": "Trace a drawing revision",
+        "summary": "Explain where the line or fixture appears in the current file and what the revision changed.",
+        "interviewQuestions": [
+          "How do apprentices see which drawings the crew is authorized to use?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "turnover",
+        "label": "Write a readable shift entry",
+        "summary": "Use a time, equipment tag, open question and decision owner to describe a shift change.",
+        "interviewQuestions": [
+          "Which details does an oncoming operator need at this facility?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "evidence",
+        "label": "Separate an observation from approval",
+        "summary": "Show where you recorded a fact and how another person’s decision was kept distinct.",
+        "interviewQuestions": [
+          "Can I see an anonymized example of a complete project or shift handoff?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you can sustain",
+    "conditionsOptions": [
+      {
+        "id": "access",
+        "label": "Work around physical access constraints",
+        "summary": "Find out how the work splits between shop, plant and site. Ask about lifting support, travel and access before accepting a description that just says mechanical.",
+        "interviewQuestions": [
+          "What proportion of the current assignment is site-based, and how are strenuous tasks shared?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "rotation",
+        "label": "Plan around plant coverage",
+        "summary": "A rotating shift changes the whole week. Ask about handover time, weekend frequency and how the facility covers leave.",
+        "interviewQuestions": [
+          "Can you show how this team schedules nights and relief?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "training",
+        "label": "Budget for supervised training",
+        "summary": "Keep training pay, recognized hours and independent duties on different lines in your decision.",
+        "interviewQuestions": [
+          "Which record shows what will count toward the next credential or pay grade?"
+        ]
+      }
+    ],
+    "crossTrackNote": "You can enjoy field troubleshooting and still need a reliable shift schedule. Treat the conditions as a separate decision from the skills you can show.",
+    "offlinePrintHint": "Write one example from the skills list and two questions about the actual week.",
+    "defaultInterviewQuestions": [
+      "Who signs off when a job crosses from project work into operations?",
+      "How will I know which tasks belong to my first supervised assignment?"
+    ]
+  },
+  "faqs": [
+    {
+      "id": "handoff",
+      "question": "Can a pipefitter and a boiler operator work on the same system?",
+      "answer": "Yes. A steam repair can involve both the crew delivering the piping scope and the operator responsible for the facility’s shift record. The craft worker can give the line number, drawing revision and open review item. The operator needs to carry the resulting status into turnover. Ask which person approves each decision and who records it. A shared equipment identifier helps the teams line up evidence."
+    },
+    {
+      "id": "plumbing",
+      "question": "Does a plumbing license qualify me to run a boiler plant?",
+      "answer": "A plumbing credential covers the work its jurisdiction assigns to it. A boiler assignment can have a different regulator, grade and employer authorization. Massachusetts and New York City give concrete licensing examples. If a vacancy says stationary engineer, read the equipment assignment and reporting scope carefully and ask the employer who verifies credentials before assigning independent work."
+    },
+    {
+      "id": "pay",
+      "question": "Which role gives you the better route to higher pay?",
+      "answer": "Start with the written basic rate and guaranteed hours, then compare premiums, employer benefits, paid training and any job-specific incentives separately. Ask whether the higher grade follows documented pipe scope, operator license or formally assigned authority. If a vacancy offers only parts handling or copying records, ask when it adds supervised time on core work and what officially counts. For realistic local offers at the same level, calculate regular and lean months, include shift changes and callouts only as written, and subtract training, exam, travel and tool costs you pay. The amounts and advancement rules belong to the offer."
+    },
+    {
+      "id": "transfer",
+      "question": "Can I move from steamfitting to stationary engineering?",
+      "answer": "You can bring useful familiarity with drawings, trade records and maintenance handoffs. A regulator or apprenticeship sponsor decides whether specific experience qualifies for a named grade. Ask a current employer to document dates, supervised duties and scope. Then check what the new employer will treat as recognized time before you assume your full experience carries over."
+    },
+    {
+      "id": "automation",
+      "question": "What can digital tools or AI do in 2026?",
+      "answer": "A maintenance management system can attach prior work orders to an equipment tag and retrieve open items for review. A digital worksheet can compare drawing versions. A text assistant can organize an invented practice packet. People still check the actual record and the written authority for each decision. The DOE guide documents maintenance-system features. It gives no basis for assigning an AI adoption or replacement rate to either trade."
+    },
+    {
+      "id": "fit",
+      "question": "How can I tell that the day-to-day work is a poor fit?",
+      "answer": "Look for a recurring condition after initial training. In a project role, changing sites, tight access or deadline-driven handoffs may wear you down. On the plant side, nights, repeat rounds or overnight escalation can be harder than the mechanical subject matter. Ask for a recent work pattern and a supervised example before judging the whole occupation from one vacancy."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build a project closeout packet or a plant turnover binder",
+    "summary": "Make four small deliverables from one public reference set. Use invented job and equipment identifiers, leave all real facilities and operations outside the exercise, and ask a reader to trace your open items.",
+    "tracks": [
+      {
+        "id": "project",
+        "title": "Piping project documentation",
+        "badge": "Pipework",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the California issues-log example to draw a document map for three invented line items. Show where each proposed change, signed approval and handoff belongs."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a drawing revision index and a closeout checklist. Give one record a missing reviewer decision so a reader can distinguish a proposal from an accepted revision."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write three commissioning issue entries with evidence sources, scope limits and an approval status. Make one closeout entry depend on a separate work order."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble one paper packet that another reader can check. Ask them to identify the outstanding document and trace the approved item back to the project record."
+          }
+        ]
+      },
+      {
+        "id": "plant",
+        "title": "Operating shift and maintenance records",
+        "badge": "Plant shift",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the DOE Turnovers example to make a shift log format linking time, equipment tag, current record and outstanding work."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create two invented shift snapshots with the same equipment list. Keep prior shift statements distinct from the latest document evidence."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the DOE work-order guide to make a maintenance queue linked to your equipment tags. Give one item separate project and operating decisions with different owners."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a one-page turnover for a reader who did not write the logs. Ask which status is confirmed, which is pending and where they can verify the last approval."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupation sources",
+      "links": [
+        {
+          "label": "BLS Plumbers, Pipefitters, and Steamfitters",
+          "href": "https://www.bls.gov/OOH/construction-and-extraction/plumbers-pipefitters-and-steamfitters.htm"
+        },
+        {
+          "label": "BLS Stationary Engineers and Boiler Operators",
+          "href": "https://www.bls.gov/OOH/production/stationary-engineers-and-boiler-operators.htm"
+        }
+      ]
+    },
+    {
+      "id": "work-pay",
+      "title": "Pay and qualifications",
+      "links": [
+        {
+          "label": "U.S. hourly wages for plumbing and fitting trades",
+          "href": "https://www.onetonline.org/link/localwages/47-2152.00"
+        },
+        {
+          "label": "U.S. hourly wages for stationary engineers and boiler operators",
+          "href": "https://www.onetonline.org/link/localwages/51-8021.00"
+        },
+        {
+          "label": "BLS OEWS May 2025 wage definitions",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "Washington plumbing credentials",
+          "href": "https://www.lni.wa.gov/licensing-permits/plumbing/plumber-certification/"
+        },
+        {
+          "label": "Texas plumbing credential scope",
+          "href": "https://tsbpe.texas.gov/license-types/tradesman/"
+        },
+        {
+          "label": "Massachusetts boiler and stationary grades",
+          "href": "https://www.mass.gov/how-to/apply-for-fireman-and-engineer-licenses"
+        },
+        {
+          "label": "Massachusetts Engineer in Charge designation",
+          "href": "https://www.mass.gov/how-to/how-to-report-engineer-in-charge-status"
+        },
+        {
+          "label": "New York City DOB operator license",
+          "href": "https://www.nyc.gov/site/buildings/industry/obtain-a-high-pressure-boiler-operating-engineer-license.page"
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Project and shift documents",
+      "links": [
+        {
+          "label": "California commissioning issues documentation",
+          "href": "https://www.energy.ca.gov/sites/default/files/2025-07/12_BuildingCommissioningGuide_ada.pdf#page=21"
+        },
+        {
+          "label": "DOE shift turnover example",
+          "href": "https://www.energy.gov/sites/default/files/2026-04/1028-2009_Volume%202.pdf#page=58"
+        },
+        {
+          "label": "DOE maintenance management systems",
+          "href": "https://www.energy.gov/sites/default/files/2020/04/f74/omguide_complete_w-eo-disclaimer.pdf"
+        }
+      ]
+    }
+  ],
+  "tools": {
+    "title": "Choose your next trade question",
+    "summary": "Explore interests, look at how you work, compare an adjacent title or save questions about your actual assignment.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Explore your work interests",
+        "description": "Compare your interest pattern across work activities.",
+        "purposeHint": "Use if you are still comparing several kinds of mechanical work.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Compare your preferred work setting",
+        "description": "Explore preferences connected to work activities, style and conditions.",
+        "purposeHint": "Use if project turnover and recurring plant shifts ask different things of you.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two other roles",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Try a different pair",
+        "description": "Compare two occupations if a job ad uses a different title.",
+        "purposeHint": "Use to compare an industrial maintenance or plant control role if that is the actual vacancy.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "tone": "neutral",
+        "title": "Keep an interview checklist",
+        "description": "Save the conditions, pay terms and approval questions you want to clarify.",
+        "purposeHint": "Use before asking an employer about recognized experience and independent duties.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Plumbers, Pipefitters, and Steamfitters",
+        "href": "/en/career/jobs/plumbers-pipefitters-and-steamfitters"
+      },
+      {
+        "label": "Stationary Engineers and Boiler Operators",
+        "href": "/en/career/jobs/stationary-engineers-and-boiler-operators"
+      }
+    ]
+  }
+}

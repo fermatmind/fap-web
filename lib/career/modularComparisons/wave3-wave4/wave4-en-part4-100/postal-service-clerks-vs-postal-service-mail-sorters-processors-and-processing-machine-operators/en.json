@@ -1,0 +1,593 @@
+{
+  "pairId": "postal-service-clerks-vs-postal-service-mail-sorters-processors-and-processing-machine-operators",
+  "locale": "en",
+  "title": "Postal Service Clerks vs. Mail Sorters and Processors: Counter or Plant?",
+  "shortTitle": "Postal Service Clerks vs. Mail Sorters and Processors",
+  "description": "Compare postal counter and mail processing work by conditions, U.S. wages, USPS exams 477 and 476, and two paper decisions.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A customer at a Post Office has a mailing receipt and wants to know what it proves. In a processing plant, another worker checks whether a batch count agrees with the shift record. Postal service clerks can handle sales, acceptance, customer questions or local distribution. Postal mail sorters, processors and machine operators prepare mail for the next authorized stage. A vacancy with clerk in its title could describe either setting. Look for the work that fills the shift before using the title to choose.",
+    "roleA": {
+      "badgeTitle": "Answer for the counter transaction",
+      "riasecLabel": "Holland CRE",
+      "aliases": "Window Clerk, Sales and Service Associate, Sales and Distribution Clerk",
+      "keywords": "Retail counter, postage, mailing receipt, transaction log"
+    },
+    "roleB": {
+      "badgeTitle": "Answer for the processing handoff",
+      "riasecLabel": "Holland CRS",
+      "aliases": "Mail Processing Clerk, Automation Clerk, Mail Processor",
+      "keywords": "Sortation, barcode, batch tally, exception log"
+    },
+    "interviewBoundaryTitle": "Ask what counts as a completed assignment",
+    "interviewBoundaryQuestions": [
+      "How does the shift divide time at the window, customer support and local distribution, and who reviews a disputed transaction?",
+      "Do new hires work in automated processing, manual sorting or both, and which record does this shift hand to its supervisor?"
+    ],
+    "riasecBoundaryNote": "Holland letters describe interests. They do not predict how you will feel about a public line or repetitive batch checks, and they confer no permission to handle a real postal record."
+  },
+  "topology": {
+    "title": "Compare the receipt with the plant handoff",
+    "summary": "A counter may make one transaction legible to a customer. A plant shift may make a whole batch legible to the next group. The names of the records matter because each answers a different question.",
+    "ariaLabel": "Three counter stages and three processing stages linked by document handoffs",
+    "leftZoneTitle": "Retail and distribution clerk",
+    "rightZoneTitle": "Plant processing and distribution",
+    "centerZoneTitle": "Separate evidence for the same movement of mail",
+    "upperBridge": {
+      "title": "Starting records",
+      "line1": "Customer transaction and batch tally",
+      "line2": "Each requires its own reference"
+    },
+    "lowerBridge": {
+      "title": "Open items",
+      "line1": "Customer question or processing discrepancy",
+      "line2": "Do not lose them in a completed total"
+    },
+    "leftSteps": [
+      {
+        "title": "Identify the request",
+        "detail": "A customer can want postage, a mailing receipt or help understanding a tracking record. Establish the service requested and use the assigned customer-facing record."
+      },
+      {
+        "title": "Keep the transaction evidence",
+        "detail": "Record what was accepted or sold. A label by itself has a different meaning from a matched receipt and acceptance record. An inquiry about later transport requires a different event."
+      },
+      {
+        "title": "Hand off unresolved questions",
+        "detail": "Log which source was checked. Route a mismatch to the retail supervisor or the designated support role rather than guessing who owns the next stage."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Read the assigned processing work",
+        "detail": "A shift can include machine-assisted or manual sortation. Keep the job's current batch tally and the actual count available to the next reviewer."
+      },
+      {
+        "title": "Confirm status within the plant",
+        "detail": "A barcode or machine record can identify an item or unit. It does not automatically resolve an exception entry. Verify any mismatch against the record assigned to the work."
+      },
+      {
+        "title": "Leave a usable handoff",
+        "detail": "Separate reflected activity from still-unverified counts. Forward the exception log to the assigned supervisor so the incoming shift can see the open item."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work behind two similar job titles",
+    "summary": "Read the first five rows for the work setting and records. Expand for entry, authority and how employers divide a shift or appointment.",
+    "roleAColumn": "Postal Service Clerks",
+    "roleBColumn": "Postal Service Mail Sorters, Processors, and Processing Machine Operators",
+    "expandButtonLabel": "Show three more rows: entry, decision authority and job settings",
+    "collapseButtonLabel": "Hide three rows: entry, decision authority and job settings",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "The work others receive",
+        "roleA": "A window worker may complete a sale, document a qualifying mailing and answer service questions. Some clerk assignments include distributing mail within the office or to an assigned next stage. In the retail part of the job, a customer should leave with a clear record or a precise explanation of what is still being checked.",
+        "roleB": "A processing assignment can hand over a group of mail prepared for onward distribution plus a record of unresolved items. A new worker can support machine-assisted and manual sortation within the assigned workflow. A shift lead needs to see which count and stage a worker recorded before relying on a summary.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and paperwork",
+        "roleA": "A retail station can have a scale, point-of-sale terminal, scanner, postage supplies and a transaction log. Compare a mailing receipt with its own associated event before describing it to the customer. A clerk who spends part of a shift in local distribution may also use a distribution case and separate work records.",
+        "roleB": "Mail processing plants may use sorting equipment, trays, containers and scan records. A batch tally describes a group, while each exception needs a source and status. A machine-assisted result and a paper review answer different questions. An employee needs enough context to identify a mismatch when a record and an observed count disagree.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Conditions that matter on a hard day",
+        "roleA": "Retail counter duty can combine time standing, frequent questions and money handling. During a rush, a customer may press for a promise the record cannot support. A distribution assignment can pull the same worker in a different direction during the shift. Verify how station coverage works when a line grows or a coworker calls out.",
+        "roleB": "A facility job can involve repetitive handling, moving trays or other work near machinery and around noise. An assignment can be early, late or on weekends depending on the facility. Ask whether your actual shift concentrates on one work station, covers manual assignments or rotates as the staffing plan changes.",
+        "defaultVisible": true
+      },
+      {
+        "id": "disputes",
+        "dimension": "What happens when evidence falls short",
+        "roleA": "A receipt for one mailing cannot answer for a different transaction. A customer may have a label reference and no documented acceptance. Separate what staff can verify from what needs research and describe the gap without giving an arrival promise. Keep a disputed payment or retail decision with the role that reviews it.",
+        "roleB": "A tally can show what a completed batch should contain while an end-of-shift check shows a different count. Keep the source, time and counted unit in the record. A disputed count is a useful handoff if the incoming crew can distinguish it from items already reconciled. Avoid closing it just to match a summary.",
+        "defaultVisible": true
+      },
+      {
+        "id": "transfer",
+        "dimension": "Skills that transfer",
+        "roleA": "Plant workers bring disciplined counts and close attention to recorded status. Retail adds explaining terms, working through interruptions and handling a conversation with someone who expects an immediate answer. A task report should show that you can explain a verified record without stretching it into a delivery conclusion.",
+        "roleB": "Clerks bring attention to transaction details and a habit of separating finished and pending work. Processing adds familiarity with the scale of batches, repetitive handling and shift-level records. Ask which jobs train you to review an exception as well as moving work through the assigned operation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "One employer uses different assessments",
+        "roleA": "USPS's exam table lists VEA 477 for Sales and Services Associate and PSE Sales and Services Distribution Associate. Its general eligibility page lists at least 18 at appointment or 16 with a high school diploma, plus other screening. The occupational profile includes contractor work too, so use the posting to find rules for your employer and appointment.",
+        "roleB": "USPS lists VEA 476 for Mail Processing Clerk and PSE Mail Processing Clerk. A Mail Handler or Mail Handler Assistant vacancy uses 475. Both can appear in one location's recruitment, but the named roles have separate assessments. The broader O*NET occupation cannot choose the exam for an individual application.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Who can close a disputed item",
+        "roleA": "A clerk can record a verified transaction and explain the service record within their assignment. A designated retail supervisor can review a proposed correction. Any update to a real transaction has to follow the actual employer's rules. A counter receipt alone gives no authority to edit a plant record.",
+        "roleB": "A sorter can record the assignment's count and identify any inconsistency. The assigned supervisor can approve the response under the employer's process. Other leads may have different authority for equipment, staffing or downstream work. Keep actual approvals distinct from the person who records them.",
+        "defaultVisible": false
+      },
+      {
+        "id": "settings",
+        "dimension": "Workplaces and appointment choices",
+        "roleA": "A Post Office or walk-up counter can emphasize customer service, while a mixed role adds backroom distribution. USPS vacancies may identify a Postal Support Employee appointment. Close-sounding contractor titles or a kiosk assignment can have different duties and pay terms. Compare the employer and the work announced rather than inferring conditions from clerk.",
+        "roleB": "A sortation assignment may be in a processing facility supporting many retail and delivery locations. Some roles mainly prepare manual work and others emphasize machine-assisted batches. If the posting says Mail Processing Clerk, find the listed appointment and workplace; if it says Mail Handler Assistant, read the different requisition before applying.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two records disagree about what happened on a collection day",
+    "summary": "A customer asks about a receipt at a branch counter. Separately, a facility supervisor sees that the shift's mock processing tally does not match its handoff summary. Both teams can keep working on verified records while they review their own discrepancy.",
+    "triggerLabel": "Open records: ",
+    "triggerBody": "The counter sees a possible mismatch between a transaction and its acceptance record. The plant sees a separate difference between documented and counted items. Neither inconsistency says where the customer's item is.",
+    "triggerCaveat": "This is a simulated workday with separate approval roles. It uses different records and no counts from the desktop exercise.",
+    "rows": [
+      {
+        "stage": "Verify the record behind the question",
+        "roleLabel": "Counter clerk",
+        "tone": "roleA",
+        "verifiedFacts": "A receipt was presented. The clerk can identify the source without assuming its relation to the questioned piece.",
+        "openGaps": "Acceptance for the questioned item is not yet established.",
+        "actionAndApproval": "The clerk records the dispute and sends the evidence to the retail supervisor. The supervisor decides whether a proposed correction is supported. The assigned transaction recorder enters only that approved change."
+      },
+      {
+        "stage": "Preserve the plant discrepancy",
+        "roleLabel": "Processing worker",
+        "tone": "roleB",
+        "verifiedFacts": "The assigned plant tally and the handoff summary differ.",
+        "openGaps": "The source of the difference is unknown. The record does not establish any delivery result.",
+        "actionAndApproval": "The worker flags the discrepancy for the processing supervisor. After review the supervisor approves a disposition within this exercise. The assigned recorder logs the result and leaves remaining discrepancies visible."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When can the two cases be closed?",
+    "recoveryAcceptanceCriteria": "The counter case binds the correct transaction and acceptance evidence, or retains a documented reason that the question is unresolved. The plant handoff records the reviewed count and approval owner or leaves the difference open. A follow-up reader can identify both source records.",
+    "defenseLayerNote": "An acceptance record and a processing count answer different questions. Closing one does not change what the other supports."
+  },
+  "payAndCerts": {
+    "title": "Compare the pay distribution and the hiring path",
+    "summary": "Both national tables contain a range of employee outcomes. Pay grade, appointment and scheduled hours drive the number a job seeker can plan around.",
+    "salaryHeading": "May 2025 national hourly wages for the two detailed occupations",
+    "salaryBody": "The processing 75th percentile of $36.07 matches the clerk 90th percentile. May 2025 U.S. OEWS hourly P10/P25/P50/P75/P90 was $20.48/$27.28/$29.87/$34.08/$36.07 for Postal Service Clerks (43-5051) and $21.89/$23.50/$28.11/$36.07/$36.19 for Postal Service Mail Sorters, Processors, and Processing Machine Operators (43-5053). The two distinct detailed rows use the same period, national geography and U.S. dollars per hour. The clerk median is $1.76 higher, while the processing 10th percentile is higher. OEWS reports covered employee gross straight-time wages as defined and excludes overtime premiums, shift differentials, employer benefit costs and self-employment. Neither row identifies a specific appointment rate.\n\nA USPS offer can give a base wage and appointment status within an applicable schedule. Postal Support Employees (PSEs) hold noncareer bargaining-unit appointments under the APWU agreement. The APWU publishes separate pay schedules for regular employees and PSEs. Position and labor rules can affect premium eligibility, so ask which shifts and hours qualify for the vacancy. Pay for a new employee depends on the posted grade, assigned work and applicable terms. Extra earnings from overtime or late shifts are separate from guaranteed base and should be planned for separately.\n\nCompare positions in the same area and at the same entry level using the rate, paid hours actually guaranteed, differentials, benefits, commute and expected days. Ask what rules affect eligibility to move into another grade, job or appointment, and record the conditions without assuming a specific change date. When an assignment has reduced hours in quieter weeks, calculate whether the base alone still works. Also account for any required time or cost before the first paycheck.",
+    "certs": [
+      {
+        "name": "Retail and distribution clerk assessment",
+        "officialScope": "The USPS exam table groups Sales and Services Associate and PSE Sales and Services Distribution Associate under VEA 477. USPS also lists general employment eligibility and screening. The job posting tells the applicant which process applies.",
+        "workplaceBoundary": "An assessment is an employer screening step. Passing it does not assign retail approvals or authorize a person to operate a processing machine. O*NET's clerk occupation includes work performed by contractors, who may use a different hiring process.",
+        "verificationTips": "Check the exact employer, title, appointment terms and exam invitation. The official USPS application and test are free.",
+        "officialLinks": [
+          {
+            "label": "USPS exam table",
+            "href": "https://about.usps.com/careers/how-to-apply/exams.htm"
+          },
+          {
+            "label": "USPS eligibility criteria and application route",
+            "href": "https://about.usps.com/careers/how-to-apply/welcome.htm"
+          },
+          {
+            "label": "Florida example with distinct job titles",
+            "href": "https://about.usps.com/newsroom/local-releases/fl/2026/0604-variety-is-the-spice-of-life-at-the-postal-service.htm"
+          }
+        ]
+      },
+      {
+        "name": "Processing clerk, mail handler and carrier exams",
+        "officialScope": "USPS lists VEA 476 for Mail Processing Clerk and PSE Mail Processing Clerk, 475 for Mail Handler and Mail Handler Assistant, and 474 for the named entry carrier positions. These are separate vacancy categories.",
+        "workplaceBoundary": "Two positions can work in a processing facility and still have different duties and screening. A postal support appointment uses its own terms. Training, work assignment and approval of an exception go through the employer after hiring.",
+        "verificationTips": "Confirm whether the announced role mixes manual and machine-assisted work and what employer-led training supports it.",
+        "officialLinks": [
+          {
+            "label": "USPS career role descriptions",
+            "href": "https://about.usps.com/careers/career-opportunities/"
+          },
+          {
+            "label": "USPS Virtual Entry Assessments",
+            "href": "https://about.usps.com/careers/how-to-apply/exams.htm"
+          },
+          {
+            "label": "California historical processing jobs event",
+            "href": "https://about.usps.com/newsroom/local-releases/ca/2026/0908ma-usps-hiring-events-in-san-bernardino-and-moreno-valley.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask how the first months actually work",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Clerk openings",
+        "question": "Is this a retail and distribution assignment, which grade is announced, and how many hours are guaranteed during training?"
+      },
+      {
+        "label": "Processing openings",
+        "question": "What shifts would I train on, is there an expected rotation, and which rules govern late-shift eligibility?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Read a counter or processing record in five minutes",
+    "summary": "Choose one paper track. Write a 2 p.m. handoff using only the supplied records. No live postal data or equipment is involved.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Read-only postal audit references: ",
+    "publicLinks": [
+      {
+        "label": "OIG retail and customer service records",
+        "href": "https://www.uspsoig.gov/sites/default/files/reports/2025-02/24-111-r25.pdf#page=5"
+      },
+      {
+        "label": "OIG processing record review",
+        "href": "https://www.uspsoig.gov/sites/default/files/reports/2025-09/25-067-r25.pdf#page=8"
+      }
+    ],
+    "factSummaryHeading": "Simulated shift records: ",
+    "factSummary": "A: Report RC-12 covers six customer inquiries. Four are backed by a mailing receipt and matching acceptance entry. A5 has a label-created entry only. A6 has a receipt whose ID differs from the acceptance entry. The retail supervisor approves any resolution, and the assigned transaction recorder enters only an approved correction. Nothing shows a delivery event.\n\nB: Report PL-9 covers five batches. Three have matching observed and reported counts. B4 shows 22 packages counted and 24 reported. B5 shows 19 reported packages and the observed count is blank. The processing supervisor approves any change after review, and the assigned processing recorder updates the record after approval. No later scan is in the packet.",
+    "taskA": {
+      "title": "Write the customer inquiry handoff",
+      "instruction": "Give the supported and unresolved counts out of six, keep the two unresolved reasons separate, and name the reviewer and recorder."
+    },
+    "taskB": {
+      "title": "Write the processing count exception",
+      "instruction": "Give the matching and unresolved counts out of five, quantify the B4 gap and keep B5 unknown. Assign approval and recording roles."
+    },
+    "rubricTitle": "Check your paper handoff",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Meet both shared checks plus both checks for your chosen track. All four are needed.",
+    "rubricItems": [
+      "Both: Identify the record and 2 p.m. review time.",
+      "Both: Identify the approval and recording roles and keep open items open.",
+      "Track A: Count the supported and unresolved inquiries and name both exception types.",
+      "Track A: Leave delivery unsupported by these documents.",
+      "Track B: Count the matching and unresolved batches and quantify the B4 gap.",
+      "Track B: Leave the B5 observed count and later scan unknown."
+    ],
+    "sampleAnswerALabel": "Retail inquiry note: ",
+    "sampleAnswerA": "At 2 p.m., RC-12 has four of six inquiries supported by a matched receipt and acceptance entry and two of six unresolved. A5 shows label creation alone. A6 shows a receipt whose ID does not match its acceptance entry. Neither can go into the supported count. No record here documents delivery. I would send both exceptions to the retail supervisor for a resolution. The assigned transaction recorder may enter a correction only after that approval, leaving the two records unresolved in this snapshot.",
+    "sampleAnswerBLabel": "Processing reconciliation note: ",
+    "sampleAnswerB": "At 2 p.m., PL-9 has three of five batches matching and two of five unresolved. B4 has 22 counted packages and 24 reported, a shortfall of two in the observed count against the report. B5 reports 19 packages, but its observed total is unknown and there is no later scan in this packet. The processing supervisor needs to review and approve any change. The assigned processing recorder can enter an approved update afterward, while the original counts and remaining questions stay visible."
+  },
+  "thirtyDayPlugin": {
+    "title": "Build a paper portfolio across four weeks",
+    "badge": "Portfolio",
+    "summary": "Use audit headings and fabricated records. These activities use no real postal receipts, customer data or access and do not replicate tasks on a live system.",
+    "tracks": [
+      {
+        "id": "counter",
+        "title": "Counter service records",
+        "badge": "Counter",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Service role map. Use the OIG retail background to list counter sale, customer help and local distribution. Give each one a realistic output and a separate question for a shift lead."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Tracking vocabulary card. Use USPS's Tracking Basics or apply these labels: created label, accepted, later event. Write an example of what each could support and one question that still needs an actual record."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Inquiry handoff template. Create sample columns for time, type of inquiry, cited source, explanation and supervisor decision. Fill a mock request with no real subject data and mark one missing fact prominently."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Appointment comparison worksheet. Read the USPS exam table and APWU pay schedules. Prepare a short note distinguishing the hiring assessment, hourly scale and posted appointment. Add the work-setting question you would resolve first."
+          }
+        ]
+      },
+      {
+        "id": "plant",
+        "title": "Processing review records",
+        "badge": "Plant",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Paper count ledger. Use the OIG processing findings summary to design a table separating observed and reported values and an unknown field. Add four invented rows and identify which two are usable without deciding what to do to any material."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Evidence flow diagram. Use USPS equipment categories for recognition, movement and sorting. Draw boxes for those steps and a separate review box. Label what evidence each can provide and where a human must verify a mismatch."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Shift-summary audit. Use the OIG processing report as context, or start with these fields: timestamp, scope, unit and owner. Write a one-page summary with two distinct counts and a line explaining why they are not interchangeable."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Job entry evidence card. Compare two named USPS processing vacancy types using the employer assessment table. Include an appointment/status field, occupational task clue and an unresolved local schedule question for each."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check your skills and work setting separately",
+    "summary": "Use one list to choose a practice activity and the other to decide which employer situation is worth a closer look.",
+    "skillsHeading": "Skills to try on paper",
+    "skillsOptions": [
+      {
+        "id": "customer",
+        "label": "Explain a receipt clearly",
+        "summary": "Give the exact evidence it supplies and identify what another record would have to confirm.",
+        "interviewQuestions": [
+          "How do trainees learn to handle a disputed receipt?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "count",
+        "label": "Review a batch tally",
+        "summary": "Reconcile units and timestamps before writing a discrepancy as a shortfall.",
+        "interviewQuestions": [
+          "Which record is handed to the lead when a tally fails to match?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "handoff",
+        "label": "Keep an unresolved decision visible",
+        "summary": "Write the facts observed and name the person responsible for the next decision.",
+        "interviewQuestions": [
+          "What does a useful shift handoff look like here?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "window",
+        "label": "Settle into a public-facing shift",
+        "summary": "Think about answering questions while other customers are listening and waiting.",
+        "interviewQuestions": [
+          "When does this job switch from counter service to other tasks?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "machine",
+        "label": "Work through repetitive indoor duties",
+        "summary": "Consider shifts near equipment as well as periods of manual handling.",
+        "interviewQuestions": [
+          "How much of the training week takes place around machinery versus at a manual station?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "predictable",
+        "label": "Check whether the calendar fits",
+        "summary": "Count the days and hours you can reliably work before comparing a high and low schedule.",
+        "interviewQuestions": [
+          "What shift notice and minimum paid hours apply to this appointment?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who gives feedback during training?",
+      "Which part of a routine shift is harder for a new worker than the vacancy suggests?"
+    ],
+    "crossTrackNote": "Strong attention to detail can carry between these jobs. Your preferences for customer contact and an indoor processing shift may still point in different directions.",
+    "offlinePrintHint": "Keep one work sample and one schedule question for the interview."
+  },
+  "tools": {
+    "title": "Carry one remaining question forward",
+    "summary": "Choose the step that matches the uncertainty you still have about the jobs.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "title": "Explore your interests across work",
+        "description": "Compare which types of tasks hold your attention.",
+        "purposeHint": "Use when you are choosing among several work families.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "tone": "neutral"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "title": "Explore the working day",
+        "description": "Review preferences for activities, style and workplace conditions.",
+        "purposeHint": "Use when the public setting or the processing shift could make the difference.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "tone": "accent"
+      },
+      {
+        "id": "compare",
+        "badge": "Two jobs",
+        "meta": "Career comparison",
+        "title": "Check another postal pair",
+        "description": "Set two other jobs next to each other if the vacancy uses a different title.",
+        "purposeHint": "Use once you have two specific names.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "tone": "neutral"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "title": "Keep your shift questions",
+        "description": "Save the work evidence and appointment questions you want resolved.",
+        "purposeHint": "Use in preparation for an employer conversation.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet",
+        "tone": "neutral"
+      }
+    ],
+    "profileLinksLabel": "Read the precise occupational profiles",
+    "profileLinks": [
+      {
+        "label": "Postal Service Clerks",
+        "href": "/en/career/jobs/postal-service-clerks"
+      },
+      {
+        "label": "Postal Service Mail Sorters, Processors, and Processing Machine Operators",
+        "href": "/en/career/jobs/postal-service-mail-sorters-processors-and-processing-machine-operators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "title",
+      "question": "Is a Mail Processing Clerk the same as a retail clerk?",
+      "answer": "A Mail Processing Clerk vacancy points to processing work. Sales and Services or Sales and Services Distribution Associate points to counter support and possibly local distribution. The word clerk alone cannot resolve this because official titles straddle both settings. Read the assignment, listed exam and appointment before deciding which work you would be doing."
+    },
+    {
+      "id": "pay",
+      "question": "Which offer is likely to give me more reliable pay?",
+      "answer": "Start with the base and hours guaranteed by each appointment. Compare separate premiums and overtime rules instead of assuming the plant gets a night premium or the counter gets regular hours. A higher grade can bring additional responsibilities, so ask when you move beyond repetitive staging or basic counter transactions and how that affects eligibility. For offers in the same area and at the same level, compare paid weeks, benefits, commute, shift terms and the training schedule. Build a budget using regular hours first."
+    },
+    {
+      "id": "assessments",
+      "question": "Which USPS exam should I prepare for?",
+      "answer": "For the retail Sales and Services Associate and PSE Sales and Services Distribution Associate examples use the employer's VEA 477 entry. For Mail Processing Clerk or PSE Mail Processing Clerk the official table lists 476. Mail Handler and Mail Handler Assistant use 475, while named carrier roles use 474. Wait for the official invitation and follow the title on the vacancy. Application and testing through USPS are free."
+    },
+    {
+      "id": "contact",
+      "question": "Can I choose a clerk job with little customer contact?",
+      "answer": "A vacancy focused on processing or local distribution can have less public contact than a counter assignment. A retail and distribution title can blend duties. Compare scheduled window hours and who rotates into customer coverage when staffing changes. Plant work can also involve constant coordination with coworkers even when it has no service window."
+    },
+    {
+      "id": "receipt",
+      "question": "Can a counter receipt settle whether mail passed through a plant?",
+      "answer": "A receipt can establish the transaction or a particular accepted service when it is matched to the correct record. It cannot settle downstream processing or delivery without separate evidence. A later scan or reviewed processing record answers a different question. Describe the actual stage that can be verified and leave subsequent steps open if the evidence stops."
+    },
+    {
+      "id": "automation",
+      "question": "What can postal software and automation do in 2026?",
+      "answer": "Retail systems can record a transaction or help display an event already captured. Processing equipment can recognize mail information and assist sortation. USPS describes those capabilities in its own equipment portfolio. People still have to verify evidence and route an exception to its authorized owner. A recorded status or machine count alone cannot decide a disputed transaction or establish what happened at a later stage."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupation evidence and current hiring",
+      "links": [
+        {
+          "label": "O*NET Postal Service Clerks",
+          "href": "https://www.onetonline.org/link/details/43-5051.00"
+        },
+        {
+          "label": "O*NET Postal Service Mail Sorters and Processors",
+          "href": "https://www.onetonline.org/link/details/43-5053.00"
+        },
+        {
+          "label": "BLS Occupational Outlook Handbook postal workers",
+          "href": "https://www.bls.gov/ooh/office-and-administrative-support/postal-service-workers.htm"
+        },
+        {
+          "label": "USPS Careers opportunity types",
+          "href": "https://about.usps.com/careers/career-opportunities/"
+        },
+        {
+          "label": "USPS exams by vacancy title",
+          "href": "https://about.usps.com/careers/how-to-apply/exams.htm"
+        },
+        {
+          "label": "USPS applicant requirements",
+          "href": "https://about.usps.com/careers/how-to-apply/welcome.htm"
+        },
+        {
+          "label": "California processing recruitment example",
+          "href": "https://about.usps.com/newsroom/local-releases/ca/2026/0908ma-usps-hiring-events-in-san-bernardino-and-moreno-valley.htm"
+        },
+        {
+          "label": "Florida cross-role recruitment example",
+          "href": "https://about.usps.com/newsroom/local-releases/fl/2026/0604-variety-is-the-spice-of-life-at-the-postal-service.htm"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "Wage distributions and agreement terms",
+      "links": [
+        {
+          "label": "May 2025 national clerk wages",
+          "href": "https://www.onetonline.org/link/localwages/43-5051.00"
+        },
+        {
+          "label": "May 2025 national sorter and processor wages",
+          "href": "https://www.onetonline.org/link/localwages/43-5053.00"
+        },
+        {
+          "label": "BLS OEWS May 2025 technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "USPS overtime and premium pay",
+          "href": "https://about.usps.com/manuals/elm/html/elmc4_015.htm"
+        },
+        {
+          "label": "APWU postal support pay scales",
+          "href": "https://apwu.org/pay-scales/postal-support-employees/"
+        },
+        {
+          "label": "APWU regular pay scales",
+          "href": "https://apwu.org/pay-scales/regular-employee-pay-scales/"
+        },
+        {
+          "label": "Postal Support Employee agreement provisions",
+          "href": "https://apwu.org/wp-content/uploads/2025/10/2024-2027-APWU-USPS-CBA-September-21-2024-September-20-2027-Bookmarked.pdf#page=266"
+        }
+      ]
+    },
+    {
+      "id": "workflow",
+      "title": "Public records behind the exercise",
+      "links": [
+        {
+          "label": "OIG retail and customer service operations",
+          "href": "https://www.uspsoig.gov/sites/default/files/reports/2025-02/24-111-r25.pdf#page=5"
+        },
+        {
+          "label": "OIG processing and logistics review",
+          "href": "https://www.uspsoig.gov/sites/default/files/reports/2025-09/25-067-r25.pdf#page=8"
+        },
+        {
+          "label": "USPS equipment functions",
+          "href": "https://about.usps.com/what/business-services/suppliers/what-we-buy/equipment.htm"
+        },
+        {
+          "label": "USPS Tracking Basics",
+          "href": "https://faq.usps.com/articles/FAQ/USPS-Tracking-The-Basics"
+        },
+        {
+          "label": "USPS Tracking Status Help",
+          "href": "https://faq.usps.com/articles/FAQ/Where-is-my-package"
+        }
+      ]
+    }
+  ]
+}

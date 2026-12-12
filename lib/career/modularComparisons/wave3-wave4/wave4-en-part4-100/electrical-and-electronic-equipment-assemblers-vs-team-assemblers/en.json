@@ -1,0 +1,633 @@
+{
+  "pairId": "electrical-and-electronic-equipment-assemblers-vs-team-assemblers",
+  "locale": "en",
+  "title": "Electrical and Electronic Equipment Assembler vs. Team Assembler: Which Shift Fits You?",
+  "shortTitle": "Electrical and Electronic Equipment Assembler vs. Team Assembler",
+  "description": "Compare electronics assembly depth and rotation across team stations. See U.S. pay coverage, hiring evidence and two five-minute paper exercises.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A new appliance batch arrives as one operator calls out. One worker checks whether the harness in front of them matches the new product revision. The team also needs to know who can cover each work station on that revision.\n\nAn electrical and electronic equipment assembler builds or checks electrical and electronic products and subassemblies, including items such as boards, controls and wire harnesses. A team assembler works with others on a product or component and can rotate across most or all of the team's tasks. These describe two different dimensions of a job: what you assemble and how work is organized. A team assembler may spend part of the shift on electrical assembly, while an electronic assembler may learn several tasks within one product family. Ask what you will build in each station before choosing the posting.",
+    "roleA": {
+      "badgeTitle": "Electrical and electronic product depth",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Electrical assembler, electronic assembler, electronic assembly technician",
+      "keywords": "PCB, harness, component lot, visual inspection, bill of materials"
+    },
+    "roleB": {
+      "badgeTitle": "Rotating team production",
+      "riasecLabel": "Holland RCE",
+      "aliases": "Assembly associate, assembly operator, production line worker",
+      "keywords": "Standardized work, station qualification, skills training matrix, team output, shift handoff"
+    },
+    "interviewBoundaryTitle": "Two questions expose the real assignment",
+    "interviewBoundaryQuestions": [
+      "Which electronics tasks stay with my posted bench and which can I learn at another station?",
+      "How does your shift check station qualification before it changes the roster?"
+    ],
+    "riasecBoundaryNote": "Holland interest patterns help you choose work to explore. Hiring criteria, current station authorization and demonstrated ability need their own evidence."
+  },
+  "topology": {
+    "title": "Follow a component record and a station record",
+    "summary": "Both employees can help assemble the same finished appliance. The product record links parts and checks to that build. A separate station qualification record tells a supervisor which approved assignments are covered at shift change.",
+    "ariaLabel": "Three steps for tracking component evidence and three steps for checking team station coverage",
+    "leftZoneTitle": "Product and component evidence",
+    "centerZoneTitle": "Same cell, different records",
+    "rightZoneTitle": "Qualified team coverage",
+    "leftSteps": [
+      {
+        "title": "Identify the work order",
+        "detail": "Read the product revision and the related bill of materials. A printed circuit board, harness and control housing can each have their own identifiers."
+      },
+      {
+        "title": "Capture the assigned build evidence",
+        "detail": "Compare the work record with the unit and its inspection record. A lot entry can help trace a specific connector to a build, while a visual result records an observation on the item."
+      },
+      {
+        "title": "Pass an exception to the quality owner",
+        "detail": "When the record is missing a lot or shows another product revision, log the discrepancy against the affected assembly. The designated reviewer decides the disposition."
+      }
+    ],
+    "upperBridge": {
+      "title": "What a build record can tell you",
+      "line1": "A completed entry says what happened to the product or component.",
+      "line2": "It cannot establish who is qualified to work at the station tomorrow."
+    },
+    "lowerBridge": {
+      "title": "What a training record can tell you",
+      "line1": "A current entry can document that a person is qualified at a station.",
+      "line2": "That qualification cannot fill a gap in the product's inspection record."
+    },
+    "rightSteps": [
+      {
+        "title": "Read the day's assignments",
+        "detail": "Check the current standardized work and identify stations the cell needs to cover. A posted name shows the staffing plan before any changes are approved."
+      },
+      {
+        "title": "Compare qualifications by station",
+        "detail": "A skills training matrix shows where the same person can cover different work. Verify any station-specific record and its current status before treating someone as qualified for this proposed assignment."
+      },
+      {
+        "title": "Describe the coverage gap at shift handoff",
+        "detail": "Pass the open spot and training evidence to the supervisor or other authorized owner. Where a coverage change is approved, the assigned recorder updates the roster and flags any still-open training evidence."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What to compare in the two job listings",
+    "summary": "Compare the physical work and the records it leaves. Expand for examples of employers, entry screens and where each first assignment could lead.",
+    "roleAColumn": "Electrical and Electronic Equipment Assembly",
+    "roleBColumn": "Team Assembly",
+    "expandButtonLabel": "Show 3 more rows",
+    "collapseButtonLabel": "Hide 3 rows",
+    "hybridRoleNote": {
+      "prefix": "The ",
+      "linkLabel": "GE Appliances production worker example",
+      "href": "https://www.geappliances.com/content/manufacturing-jobs/GE-Appliances-Manufacturing-Production-Worker-2nd-Shift-ONLY-Appliance-Park-06302020.pdf#page=2",
+      "suffix": " lists rotation alongside harness and general appliance assembly work. The dated posting illustrates a possible overlap. Its pay, incentive and vacancy status are outside this comparison."
+    },
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "What you hand over",
+        "roleA": "Produce a fully or partly assembled item such as a board, harness or electrical product according to the job's instructions. Complete the assigned product check and pass forward what you can document about the lot, revision and any unresolved entry.",
+        "roleB": "Contribute to a completed team unit or component, inspect assigned work and leave the next operator enough information to pick up the station. A person who can rotate can carry training and work across assignments while the team remains responsible for the overall output.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and records at the station",
+        "roleA": "Work from prints, a bill of materials, inspection records, magnification or fixtures as the job requires. An electronics bench may follow an electrostatic discharge control program for sensitive product. Ask which checks are part of the assembler job and which sit with a different specialist.",
+        "roleB": "Follow the station's standardized work and use fixtures or hand tools that match the assignment. A skills training matrix, production log and shift handoff show how the cell manages coverage. Specific tools and physical demands change with the stations you rotate through.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Whether an entry changes an approval",
+        "roleA": "A component entry provides evidence for the active job. An assembler can enter observations within the assignment. If a part does not match the expected record, follow the designated exception route; the person who approves a change is defined by the employer's quality system.",
+        "roleB": "A team member can report missing coverage and document completed work. Even a working team leader may exercise a limited assignment role. Check who can qualify the employee, approve the shift assignment and disposition an open product issue; these authorities can sit with different people.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work conditions that make a difference",
+        "roleA": "Repeated close-up viewing, attention to small features and time at one bench may be significant. Compare the lighting, inspection cadence and opportunities to change tasks. A posting that sounds like bench work can still include handling bins or standing for portions of the shift.",
+        "roleB": "Rotation can change movements over a shift. It can also move you between stations with similar physical demands. One historical appliance posting describes prolonged standing, part handling and non-climate-controlled work; use those as questions to ask about the actual plant and shift.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Where to look",
+        "roleA": "Search manufacturers building control devices, sensors, electronics and equipment that includes electrical assemblies. Some advertise narrower PCB or harness jobs. Confirm the target product in the listing and check whether duties extend to inspection, final assembly or both.",
+        "roleB": "Look for team-based production in appliance, equipment and vehicle plants. The role can include complete products, subassemblies or coverage for a group of related stations. When a posting says rotate, ask which stations are in that group and how a new hire qualifies.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and starting point",
+        "roleA": "O*NET classifies this occupation in Job Zone 1–2, a range that usually involves high school or GED, with exceptions. A Balluff example lists high-school completion or equivalent as preferred. Its bench tasks show why reading production instructions and documenting checks are useful entry evidence.",
+        "roleB": "O*NET also lists Job Zone 1–2 for team assembly. The historical Kentucky appliance example lists high school or equivalent as desired and expects employees to rotate. Compare that distinction with the employer's written requirements and whether training starts at one station or across a rotation.",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "How a useful role can develop",
+        "roleA": "A job can deepen your experience with more product revisions, reading deferral records or participating in inspection. Learn whether you can own a complete record after training. Check which evidence is used to determine a new grade or explain why you are still on the first rate.",
+        "roleB": "A job can build breadth through assessed qualification at more stations, then add training or relief coordination when assigned by the employer. Check how long it takes to get signed off at stations and whether moving through them only covers absences or adds recognized skills.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A cell that has people and parts, yet still has two gaps",
+    "summary": "In this simulated appliance cell, the incoming shift sees a board kit staged at the bench and a person listed to staff a later check. The attachment to the kit and the qualification record each need a closer look before they can support a handoff.",
+    "triggerLabel": "Read the evidence behind each green box: ",
+    "triggerBody": "The printed kit record shows a prior revision. The proposed inspection coverage row links to an earlier station assessment. The plan can retain the completed, traceable work and still carry both open entries forward.",
+    "triggerCaveat": "This practice case deals with records. It grants no production or reassignment authority and does not establish any actual product condition.",
+    "rows": [
+      {
+        "stage": "Product record",
+        "roleLabel": "Electrical and electronic equipment assembler",
+        "tone": "roleA",
+        "verifiedFacts": "The kit is identified and the work order states which revision is current. The attached record names a different product revision.",
+        "openGaps": "The current-revision evidence for that line is missing.",
+        "actionAndApproval": "Log the mismatch against the kit. The product quality lead approves a documentation disposition, which the assigned record clerk files."
+      },
+      {
+        "stage": "Coverage record",
+        "roleLabel": "Team assembler",
+        "tone": "roleB",
+        "verifiedFacts": "A proposed worker appears beside the inspection station. Their entry links to an obsolete assessment version in this paper case.",
+        "openGaps": "The current station qualification is unconfirmed even if the person has evidence at another station.",
+        "actionAndApproval": "Pass the open coverage row to the shift supervisor. That supervisor approves a staffing decision using supported qualification evidence, and the assigned roster clerk records the decision."
+      },
+      {
+        "stage": "Shift intake",
+        "roleLabel": "Incoming production team",
+        "tone": "roleB",
+        "verifiedFacts": "The handoff has a distinct owner for product evidence and a distinct owner for station coverage.",
+        "openGaps": "The incoming shift has neither an approved product disposition nor updated station assignment.",
+        "actionAndApproval": "Keep product and staffing issues separately named. Bring any approved outcome back to its own record through the designated recorder."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes each record",
+    "recoveryAcceptanceCriteria": "A matching product check and an approved documentation decision must be saved against the kit entry before the product record can close. A verified current qualification and approved assignment must be recorded against the station before staffing coverage can close. Each closure keeps the other record's status independent.",
+    "defenseLayerNote": "The board can have enough people scheduled and still have a gap in approved station coverage. It can also have qualified staff at the right station while a specific product check remains open."
+  },
+  "payAndCerts": {
+    "title": "Compare the pay terms you can actually use",
+    "summary": "National wage context can help you read an offer. The two detailed jobs require separate offers to compare local earnings.",
+    "salaryHeading": "May 2025 national pooled wage ranges",
+    "salaryBody": "The miscellaneous assembler group has a lower median and a higher 90th percentile than the pooled electrical assembly group. These are broad wage series. In May 2025 U.S. OEWS, annual wages at the 10th, 25th, 50th, 75th and 90th percentiles were $35,350, $38,380, $45,850, $51,670 and $62,950 for published 51-2028, covering electrical and electronic equipment assemblers (51-2022) and electromechanical equipment assemblers (51-2023). The same percentiles were $33,280, $37,380, $44,650, $51,200 and $64,880 for published 51-2090, which includes team assemblers (51-2092) and assemblers and fabricators, all other (51-2099). These are U.S. annual employee wages in the same period. The $1,200 difference between pooled medians cannot establish a wage gap between the two detailed occupations. OEWS covers straight-time gross wages and excludes overtime premiums, shift differentials and employer benefit costs.\n\nRead the base rate first. Separate ordinary paid hours from any shift premium, guaranteed training hours and conditional production or attendance payment. A plant may have a skill grade or a rate for a relief assignment; use the written terms to learn whether it applies to you. Covered nonexempt employees generally receive at least one and a half times the regular rate after 40 hours in a workweek under federal law. Keep overtime availability as a separate scenario.\n\nFor local offers compare one representative month first and estimate five separate calendar years if training options differ. Put actual paid hours, differentials, commute and instruction expenses into each year. A longer training period changes actual early earnings, so include those years in the total. When you consider school finance, model either your net direct school cost or financed cash outflows consistently, reflect the remaining balance separately and keep a forgone-wages baseline separate from actual costs.",
+    "certs": [
+      {
+        "name": "IPC-A-610 and J-STD-001 programs",
+        "officialScope": "IPC offers certifications that follow a standard-specific training and test. IPC-A-610 concerns acceptability of electronic assemblies; J-STD-001 addresses soldered assemblies. Austin Community College lists a J-STD-001 course in Texas.",
+        "workplaceBoundary": "An employer may value the relevant certificate for bench work. The certificate alone gives no authority to work at a specific station or make a quality disposition.",
+        "verificationTips": "Read the standard, level and issuer named in the posting before choosing a course.",
+        "officialLinks": [
+          {
+            "label": "IPC certification levels",
+            "href": "https://www.electronics.org/ipc-certifications"
+          },
+          {
+            "label": "Austin Community College training",
+            "href": "https://continue.austincc.edu/upskill"
+          }
+        ]
+      },
+      {
+        "name": "Station qualification and team training",
+        "officialScope": "Standardized work and training records can show what a station requires and what a worker has attained. NIST MEP describes Training Within Industry as a method that supports production supervisors and team leaders in training staff.",
+        "workplaceBoundary": "A documented training assessment may support the employer's coverage decision. Working in a team or having completed general training does not establish a current qualification in every station.",
+        "verificationTips": "Ask which station record is checked, what changes require a new assessment and who files the approval.",
+        "officialLinks": [
+          {
+            "label": "Lean Enterprise Institute skills matrix",
+            "href": "https://www.lean.org/wp-content/uploads/2021/01/Standard-Work-Skills-Training-Matrix.pdf#page=1"
+          },
+          {
+            "label": "NIST workforce development",
+            "href": "https://www.nist.gov/mep/manufacturing-workforce-development"
+          }
+        ]
+      },
+      {
+        "name": "Registered apprenticeship",
+        "officialScope": "A U.S. Registered Apprenticeship combines a paid job and related training. Pennsylvania College of Technology's Industrial Manufacturing Technician program is one example covering broad production skills.",
+        "workplaceBoundary": "Program completion can recognize training without automatically qualifying a worker at a specific plant or authorizing a product exception.",
+        "verificationTips": "Ask a sponsor how the program relates to the posted job and what written wages, classroom time and employer qualifications apply.",
+        "officialLinks": [
+          {
+            "label": "U.S. Registered Apprenticeship",
+            "href": "https://www.apprenticeship.gov/career-seekers"
+          },
+          {
+            "label": "Penn College industrial manufacturing apprenticeship",
+            "href": "https://www.pct.edu/business-industry/workforce-development/apprenticeships/IMT"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Verify the first rotation and rate",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Station coverage",
+        "question": "Which first station will train me, and which dated record shows when I can work there independently?"
+      },
+      {
+        "label": "Pay progression",
+        "question": "How does the offer pay during training, and which written qualifications or responsibilities affect the next grade?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Two offline routes",
+    "title": "Four-week product and team portfolios",
+    "summary": "Choose a route and use public references for vocabulary. Keep all four outputs on paper and use invented product and team records.",
+    "tracks": [
+      {
+        "id": "build-records",
+        "title": "Make assembly records a reviewer could read",
+        "badge": "Product records",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the Balluff employer PDF and O*NET 51-2022 Tasks. Write a role comparison listing four duties and their tangible outputs. Mark which evidence is limited to the sample employer."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the IPC-A-610J public contents to outline a documentation index for three types of items such as a board, harness and connector. Name the source of each category and list two missing details to check in a workplace instruction."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the Austin Community College course description and official IPC program list to build a training decision card. Distinguish the standard, training and certification, and note two things that only the hiring employer can decide."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Read the Siemens Electronic Work Instructions description and draw a paper route for a reported product revision mismatch. Include the evidence field, where the report goes, the decision owner and what the approved outcome record would contain."
+          }
+        ]
+      },
+      {
+        "id": "station-coverage",
+        "title": "Make a cross-training handoff",
+        "badge": "Team records",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use O*NET 51-2092 Tasks and the historical GE Appliances role PDF to write a one-page map of four team duties. Mark which examples describe rotation and which describe creating a product or recording a check."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the Lean Enterprise Institute skills matrix to create a mock training table. Include two employees, three stations and a separate field for who verifies attainment. Name the evidence that would distinguish scheduled training from a completed assessment."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the NIST MEP training section and Penn College program overview to compare an employer-led training option and registered apprenticeship. Write one question each on instruction time, supervision, qualifications and starting pay."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use L2L's public feature description to outline a paper staffing handoff for a team whose roster changes between shifts. Include one trained and one still-open entry, a separate approval owner and a defined update to the roster with no product release claim."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Decide which trade-off you want to see in person",
+    "summary": "Use the two lists separately. The work you want to learn and the conditions you can accept may point to different openings.",
+    "skillsHeading": "Skills to try",
+    "skillsOptions": [
+      {
+        "id": "record",
+        "label": "Keep product evidence tied to its revision",
+        "summary": "Practice reading the identifiers and describing what a check covers in one short note.",
+        "interviewQuestions": [
+          "Which evidence will I learn to record on my first product?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "coverage",
+        "label": "Read a coverage map by station",
+        "summary": "Ask which status represents current, documented qualification and which just means training is scheduled.",
+        "interviewQuestions": [
+          "Can I see the training levels for the stations I could rotate through?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "issue",
+        "label": "Describe a work exception",
+        "summary": "Try stating the expected and observed records, why the item remains open, and who should review it.",
+        "interviewQuestions": [
+          "Who should receive an exception note from this station?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "repetition",
+        "label": "Sustained close attention",
+        "summary": "You may spend significant time on fine details or inspecting the same product type. Consider lighting and real changes in task demands.",
+        "interviewQuestions": [
+          "What tasks can I alternate with bench inspection?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "rotation",
+        "label": "Attention across station changes",
+        "summary": "A new station can change noise, reach, pace and responsibility. Ask for an example from a representative shift.",
+        "interviewQuestions": [
+          "How many different task patterns might I see in the posted rotation?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "training",
+        "label": "A manageable training rhythm",
+        "summary": "Find out whether schedule changes still allow coaching. Check which hours are paid during orientation and instruction.",
+        "interviewQuestions": [
+          "How is coverage handled while someone remains in training?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Can I see an example completed assembly record?",
+      "Who approves a move between stations?"
+    ],
+    "crossTrackNote": "The paper exercise helps you decide which work to explore. Decide separately about shift and work conditions.",
+    "offlinePrintHint": "Keep the two interview questions with your notes."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes to check a build or a shift handoff",
+    "summary": "Choose one paper route. Follow the evidence in the offline card.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public practice references: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "IPC-A-610J public scope",
+        "href": "https://www.electronics.org/TOC/IPC-A-610J_TOC.pdf#page=15",
+        "note": "Electronic assembly acceptance context."
+      },
+      {
+        "label": "Standard Work Skills Training Matrix",
+        "href": "https://www.lean.org/wp-content/uploads/2021/01/Standard-Work-Skills-Training-Matrix.pdf#page=1",
+        "note": "Public example of a skills and training record."
+      }
+    ],
+    "factSummaryHeading": "Offline shift records: ",
+    "factSummary": "At 16:10 local, paper order L52 rev 5 requires product revision H. Count an electronics row only when its own completed inspection records H and its lot. E1 H/L11 complete; E2 G/L12 complete; E3 H/L13 complete; E4 H/lot blank complete; E5 H/L15 complete.\n\nThe same shift has roster revision 3. Count a station only when its assigned person shows a current qualification for that station. S1 current; S2 prior assessment revision only; S3 current; S4 scheduled training only.\n\nKeep unsupported rows open. Product quality lead approves product documentation dispositions; assigned record clerk files them. Shift supervisor approves staffing dispositions; assigned roster clerk records them. No later approval or real equipment clearance appears.",
+    "taskA": {
+      "title": "Track A: Product record",
+      "instruction": "Write the product handoff. Include the version, time, count, incomplete fields and who approves and records the resolution."
+    },
+    "taskB": {
+      "title": "Track B: Coverage record",
+      "instruction": "Write the coverage handoff. Include the version, time, count, incomplete entries and who approves and records the resolution."
+    },
+    "rubricTitle": "Check your handoff",
+    "rubricHeading": "Evidence and authorization",
+    "rubricPassRule": "Choose one track. Pass both shared checks and both checks for that track.",
+    "rubricItems": [
+      "Both: Use L52 and the relevant revision, 16:10 local and the evidence count over total rows.",
+      "Both: Keep unsupported rows open and name the approver and designated recorder.",
+      "Track A: Identify E2 as the wrong revision with a lot.",
+      "Track A: Identify E4 as the correct revision with no lot.",
+      "Track B: Name S2 and explain why old evidence cannot qualify its coverage.",
+      "Track B: Name S4 and explain why scheduled training cannot qualify its coverage."
+    ],
+    "sampleAnswerALabel": "Track A example: ",
+    "sampleAnswerA": "L52 rev 5 at 16:10 local has three of five electronics rows with the required completed evidence: E1, E3 and E5. E2 shows product revision G while H is required, despite the recorded lot. E4 shows H but has no lot, so both entries stay open. I carry those issues forward separately. The product quality lead approves the documentation disposition, and the assigned record clerk files any approved decision. I see no later approval or release.",
+    "sampleAnswerBLabel": "Track B example: ",
+    "sampleAnswerB": "The roster for L52 at 16:10 local is revision 3. Two of four stations have current coverage evidence, S1 and S3. S2 has an assessment from a prior revision; the record does not show a current qualification. S4 shows training scheduled, so there is no completed assessment to count for that station. Both rows stay open. The shift supervisor approves the staffing disposition and the assigned roster clerk records it. No later decision appears."
+  },
+  "tools": {
+    "title": "Choose a next step from the work you just compared",
+    "summary": "Use the smallest tool that matches your question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore interests you might want to use at work.",
+        "purposeHint": "Start here when the work that draws you is still unclear.",
+        "ctaLabel": "Assess interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Think through what you value in a schedule, setting and team arrangement.",
+        "purposeHint": "Use it when you want to compare how the two workdays could feel.",
+        "ctaLabel": "Compare work preferences",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Alternatives",
+        "meta": "Career tool",
+        "tone": "roleA",
+        "title": "Career Comparison",
+        "description": "Check a new pair such as electronics assembly and inspection.",
+        "purposeHint": "Use it when you know which second role you want to compare.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan",
+        "meta": "Career tool",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Save questions about training and actual station duties in an action sheet.",
+        "purposeHint": "Use it when you want questions to bring to a plant or interview.",
+        "ctaLabel": "Make a worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Explore the career profiles",
+    "profileLinks": [
+      {
+        "label": "Electrical and Electronic Equipment Assembler",
+        "href": "/en/career/jobs/electrical-and-electronic-equipment-assemblers"
+      },
+      {
+        "label": "Team Assembler",
+        "href": "/en/career/jobs/team-assemblers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "overlap",
+      "question": "Can one opening involve both kinds of work?",
+      "answer": "Yes. An employer can assign electrical assemblies in a rotating production job. The historical GE Appliances production worker description mentions both harness work and rotation among roles. Use the product section to learn what you will assemble and the staffing section to learn where you will work. The title alone will not tell you whether most of your time is spent at a single bench."
+    },
+    {
+      "id": "turns",
+      "question": "If I prefer variety, should I look only at team assembly?",
+      "answer": "Look for a real training and rotation plan. A team assembler may have several trained tasks while the shift needs one task covered for long stretches. Electronics teams may also move people between assembly, inspection and different product families. Ask to see two eligible assignments and how training for them is recorded before judging variety."
+    },
+    {
+      "id": "entry",
+      "question": "What should I show in an entry-level interview?",
+      "answer": "Bring one documented example of catching a wrong record and one example of learning a repeatable task under guidance. Both O*NET preparation bands usually involve secondary education, but one plant can value bench-specific preparation while another emphasizes following a shift plan and keeping team work records. Match your examples to the posting's requirements and explain when you asked for help."
+    },
+    {
+      "id": "earn",
+      "question": "How do I check whether broader duties improve my pay?",
+      "answer": "Treat extra stations as a pay factor only when the employer's written policy counts them. Write down base wages, shift premiums and separately conditional bonuses or relief pay. Ask which documented inspection duties or station qualifications change a grade. A job that regularly moves you to cover gaps can still give little new experience if it has no training or assessment route. Compare two local offers using the same paid hours, shift calendar, commuting cost and instruction time. Keep unpromised hours and unconfirmed raises in a separate scenario."
+    },
+    {
+      "id": "qualification",
+      "question": "Does rotating once prove I qualify for the station?",
+      "answer": "An assigned trainer can supervise learning before you are signed off. The current record should distinguish what you have practiced, what was assessed and what assignment a supervisor approved. The team may record production in a separate system. Review that distinction when the posting mentions flexible coverage or cross-training."
+    },
+    {
+      "id": "automation",
+      "question": "What can the software help with in 2026?",
+      "answer": "Electronic work instructions can show the current assignment and capture entries. A skills matrix product can track training progress, flag due assessments or surface possible coverage. The Siemens and L2L features concern different records. People still verify the product evidence, assess whether someone can do the work and approve the disposition or staffing change under the employer's system. These feature examples show capabilities for configured workplaces."
+    },
+    {
+      "id": "records",
+      "question": "Which paper task is closer to the job I want?",
+      "answer": "Use the product task if you want to inspect a specific build's revision and lot evidence. Use the team task to check whether a roster is backed by current qualifications for each assigned station. Think about which discrepancy you would like to discuss during a workplace visit."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupational work and hiring examples",
+      "links": [
+        {
+          "label": "O*NET electrical and electronic equipment assemblers",
+          "href": "https://www.onetonline.org/link/details/51-2022.00"
+        },
+        {
+          "label": "O*NET team assemblers",
+          "href": "https://www.onetonline.org/link/details/51-2092.00"
+        },
+        {
+          "label": "Balluff electronic assembler example",
+          "href": "https://www.balluff.com/assets/company/careers/us-jobs/Electronic-Assembler-2022-01.pdf#page=1"
+        },
+        {
+          "label": "GE Appliances historical team production posting",
+          "href": "https://www.geappliances.com/content/manufacturing-jobs/GE-Appliances-Manufacturing-Production-Worker-2nd-Shift-ONLY-Appliance-Park-06302020.pdf#page=2"
+        },
+        {
+          "label": "BLS assembler occupation guidance",
+          "href": "https://www.bls.gov/ooh/production/assemblers-and-fabricators.htm"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "OEWS pooled wage series and pay scope",
+      "links": [
+        {
+          "label": "51-2028 pooled table displayed on O*NET 51-2022",
+          "href": "https://www.onetonline.org/link/localwages/51-2022.00"
+        },
+        {
+          "label": "51-2090 pooled table displayed on O*NET 51-2092",
+          "href": "https://www.onetonline.org/link/localwages/51-2092.00"
+        },
+        {
+          "label": "BLS published occupation structure",
+          "href": "https://www.bls.gov/oes/2025/may/oes_stru.htm"
+        },
+        {
+          "label": "BLS pooled occupation FAQ",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        },
+        {
+          "label": "BLS 51-2028 group definition",
+          "href": "https://www.bls.gov/oes/2023/may/oes512028.htm"
+        },
+        {
+          "label": "BLS May 2025 wage methods",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "Federal overtime fact sheet",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay"
+        }
+      ]
+    },
+    {
+      "id": "work-sources",
+      "title": "Bench acceptance, coverage and shop records",
+      "links": [
+        {
+          "label": "Electronics assembly acceptance scope",
+          "href": "https://www.electronics.org/TOC/IPC-A-610J_TOC.pdf#page=15"
+        },
+        {
+          "label": "Standard Work Skills Training Matrix",
+          "href": "https://www.lean.org/wp-content/uploads/2021/01/Standard-Work-Skills-Training-Matrix.pdf#page=1"
+        },
+        {
+          "label": "Lean Enterprise Institute forms",
+          "href": "https://www.lean.org/events-training/forms-templates/"
+        },
+        {
+          "label": "Shop-floor electronic instructions",
+          "href": "https://www.siemens.com/en-us/technology/electronic-work-instructions/"
+        },
+        {
+          "label": "Training and coverage tool examples",
+          "href": "https://www.l2l.com/platform/skills-matrix"
+        },
+        {
+          "label": "Workplace ergonomics guidance",
+          "href": "https://www.osha.gov/otm/section-7-ergonomics/chapter-1"
+        }
+      ]
+    },
+    {
+      "id": "training",
+      "title": "Named training and qualification references",
+      "links": [
+        {
+          "label": "IPC certification program",
+          "href": "https://www.electronics.org/ipc-certifications"
+        },
+        {
+          "label": "Austin Community College training",
+          "href": "https://continue.austincc.edu/upskill"
+        },
+        {
+          "label": "Penn College training example",
+          "href": "https://www.pct.edu/business-industry/workforce-development/apprenticeships/IMT"
+        },
+        {
+          "label": "U.S. Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/career-seekers"
+        },
+        {
+          "label": "NIST Manufacturing Extension Partnership training",
+          "href": "https://www.nist.gov/mep/manufacturing-workforce-development"
+        }
+      ]
+    }
+  ]
+}

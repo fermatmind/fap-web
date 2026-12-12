@@ -1,0 +1,620 @@
+{
+  "pairId": "postal-service-clerks-vs-postal-service-mail-sorters-processors-and-processing-machine-operators",
+  "locale": "zh-TW",
+  "title": "郵政窗口 vs 郵件分揀：先核交寄成立，還是把一批信送對方向？",
+  "shortTitle": "郵政窗口 vs 郵件分揀",
+  "description": "中華郵政櫃台業務和郵務處理差在哪？比較臺灣掛號執據、郵袋路單、分揀機、甄試體能及起薪，附五分鐘離線交接。",
+  "authorName": "費馬測試編輯部",
+  "regionLabel": "臺灣",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "一個人拿五件掛號到郵局，櫃台要確認哪些已經受理，讓寄件人知道手上的執據對應哪一件。郵件進到處理中心，分揀班要看哪些郵袋已點到、袋內的件數能否核上，再把郵件分到下一站。臺灣中華郵政把櫃台業務和郵務處理列成不同招考類科；分揀工作也有委外實例。前者面對寄件人的問題與交寄條件，後者面對批次、設備與出班節奏。不要把同一張「內勤」招聘分類當成每天會做同一種事。",
+    "roleA": {
+      "badgeTitle": "郵政櫃台業務人員",
+      "riasecLabel": "何倫 CRE",
+      "aliases": "郵政服務文員、內勤櫃台業務",
+      "keywords": "掛號執據、郵資、待寄、對客說明"
+    },
+    "roleB": {
+      "badgeTitle": "郵件分揀與處理人員",
+      "riasecLabel": "何倫 CRS",
+      "aliases": "郵務處理、郵件分揀與機台操作",
+      "keywords": "郵遞區號、郵袋、路單、封發"
+    },
+    "interviewBoundaryTitle": "先問清楚三種責任：交件、核對與批准",
+    "interviewBoundaryQuestions": [
+      "櫃台以郵務收寄為主，還是另有儲匯輪調？寄件人已領號但未交寄，哪位可以確認狀態及說明例外？",
+      "郵務處理輪在批次點收、理信、分揀、封發的哪站？讀不到條碼或容器數不符，由誰查、何時能再交班？"
+    ],
+    "riasecBoundaryNote": "何倫興趣碼幫你看活動偏好，入行資格、工作能力與上班條件另外確認。"
+  },
+  "topology": {
+    "title": "從單件交寄到批次移交",
+    "summary": "櫃台留下單件的窗口紀錄；處理中心再用容器和袋內清單對照真正收到什麼。兩邊的查核單位不能互換。",
+    "ariaLabel": "郵務收寄與處理中心批次移交流程",
+    "leftZoneTitle": "窗口按單件處理",
+    "centerZoneTitle": "交班對數",
+    "rightZoneTitle": "處理中心按郵件及容器分流",
+    "leftSteps": [
+      {
+        "title": "核件種及郵資",
+        "detail": "看信件或包裹、重量、郵遞區號和服務選項，問清要付費交寄還是只領待寄號。"
+      },
+      {
+        "title": "形成收寄證明",
+        "detail": "依收寄結果開掛號執據，另留大宗交寄件的存根及尚待確認的記載。"
+      },
+      {
+        "title": "轉到下段",
+        "detail": "讓接班的人能用編號找到單件與批次。詢問到達時間，先從有紀錄的目前狀態回答。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "點收容器",
+        "detail": "依路單核郵袋、籃車等容器及來往單位，分開實際點收與帳上應到。"
+      },
+      {
+        "title": "辨件種及方向",
+        "detail": "核袋內清單的件種或件數，依相應工序分流。分揀機讀不到條碼時把該件保留待查。"
+      },
+      {
+        "title": "按批次交繼送",
+        "detail": "留下封發、異常及後繼站資訊，未對上路單或件數的批次按權責回報。"
+      }
+    ],
+    "upperBridge": {
+      "title": "兩種證明",
+      "line1": "掛號執據回答窗口收到哪一件",
+      "line2": "路單回答哪個容器到了哪一段"
+    },
+    "lowerBridge": {
+      "title": "例外各找對方",
+      "line1": "窗口先處理郵資、未交寄或對客說明的疑問",
+      "line2": "分揀先處理容器、機讀歧異或封發狀態的回查"
+    }
+  },
+  "matrix": {
+    "title": "七個可以直接問招募窗口的工作差異",
+    "summary": "同一件郵件可能在兩端留下不同紀錄。看交付物、工具、工作環境與雇主，再展開權責、入行及同事交班方式。",
+    "roleAColumn": "郵政櫃台業務人員",
+    "roleBColumn": "郵件分揀與處理人員",
+    "expandButtonLabel": "展開 3 個比較維度",
+    "collapseButtonLabel": "收起 3 個比較維度",
+    "rows": [
+      {
+        "id": "deliver",
+        "dimension": "今天交什麼",
+        "roleA": "辦理郵務收寄，核服務及郵資、編號與掛號執據；若只是預先領號列待寄，依實際收到的郵件和窗口證明才能說這一件已收寄。可能有顧客詢問，能查到的狀態和需回查的內容分開。",
+        "roleB": "依路單點收到站郵袋或籃車，核批次、袋內件種或數量，分類處理及交封發。容器核上不代表袋內每件掃碼或封發已核，下一班要能追到差異的位置。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具",
+        "roleA": "郵資表、秤重設備、掛號條碼與執據，搭配郵遞區號及服務指引。線上自填單可減少重抄，但窗口人員仍核實物及應收費別。建立補充紀錄先問原寄局和經辦資料。",
+        "roleB": "路單、郵袋、籃車及郵件清單各回答不同問題，分揀機和掃描設備輔助依類別分流。自動辨識失敗或雙份資料不合時，需由人查實，不能把缺碼當成寄件人自行取消。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "人潮集中時仍要久站或久坐，且得連續對客判讀。客人趕時間說要快一些，仍要核郵資、服務和憑證。若難接受一邊記帳一邊說明規則，櫃台高密度互動會比純文書更累。",
+        "roleB": "設備區與班次安排依作業中心而異。郵袋及籃車進出帶來搬運、走動和區位變更，批次沒對上會牽動下班交接。若難接受重複核對或要等車班、等上個工站，不會只因是內勤就舒服。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "工作地點與任用",
+        "roleA": "可在支局營業櫃台，也可在另列的郵件處理中心交寄窗口接大宗件。是否有郵儲、集郵或其他業務須核實，不能把窗口職名一律等同於外勤或儲匯。",
+        "roleB": "可看郵務處理職階招考及園區分流，也有公司以外包方式處理理信、分揀或搬運。應聘先看雇主、公招類科、實際班表和有無機台工作，不能套中華郵政直聘的起薪。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "誰能寫成已完成",
+        "roleA": "已可核實的收寄事實回到執據，尚待處理的郵資、托運或異常交值班窗口和權責人。不能因顧客拿著條碼就補登受理，也不能替下游承諾封發或投交時間。",
+        "roleB": "處理員有分揀和點收的工序責任，是否改批次、停復機、維修或放行例外依內部分層。沒有收到核可時標出待核容器或件號，保留哪一份原始資料還未找到。",
+        "defaultVisible": false
+      },
+      {
+        "id": "learning",
+        "dimension": "入行先學哪一段",
+        "roleA": "先把台灣郵資表和掛號文件讀熟。面談問是否能跟辦大宗交寄及顧客異常，而不是長期只重印或整理票證。參加職階招考須核該梯次的學歷和口試安排。",
+        "roleB": "了解郵件處理類科的甄試、口試與相關體能要求，再核實入職後的安全及分揀設備訓練。初階可從點收單、批次紀錄開始，實際操作或修護並不是同一種授權。",
+        "defaultVisible": false
+      },
+      {
+        "id": "timing",
+        "dimension": "交班怎麼卡住",
+        "roleA": "窗口交班先分寄件已受理、臨時更改費別或仍在待寄，三者會有不同單據。交班要能在旅程問回來時找回同一件，不能把所有疑問打回寄件人而無後續人員。",
+        "roleB": "釐清班表是進口點收、出口封發或混班，等設備異常復核、清點差異和接運班車時怎麼換工序。班次頻率、加班和輪調以該站安排查，不從一份公告外推。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "櫃台報五件，分揀班報兩袋，該回查哪張單？",
+    "summary": "情境模擬：一批掛號已從窗口交進後段，同一個查詢被解讀為「袋子到沒到」以及「某件已不已完成分揀」。兩個分母不同，需要各自交可追溯的查驗記錄。",
+    "triggerBody": "窗口可回讀大宗執據上列出的件，分揀端有容器路單和部分袋內掃描，但有一袋未見到站紀錄。",
+    "triggerCaveat": "此案簡化各單位交接，只供理解職務。實際收寄、點收與放行按適用規則與單位安排辦理。",
+    "recoveryAcceptanceTitle": "恢復正常交接需要兩份各自齊全的資料",
+    "recoveryAcceptanceCriteria": "窗口的執據和郵件編號須對回原受理；後段需確認容器及實收狀態，再把袋內件的異常交下一個已指派的人。缺較細的袋內資料就保留未知，不更改對客狀態。",
+    "defenseLayerNote": "路單不是顧客的掛號執據，從窗口領號也不能用來補出未到郵袋。分別回到各自可核的紀錄。",
+    "triggerLabel": "發生了什麼：",
+    "rows": [
+      {
+        "stage": "櫃台交班",
+        "roleLabel": "郵政窗口人員",
+        "tone": "roleA",
+        "verifiedFacts": "能按大宗執據核收寄件別，與顧客提供的領號對照。",
+        "openGaps": "單件在處理中心實際掃描及封發情況待查。",
+        "actionAndApproval": "值班窗口審閱對客資訊，受指派人員依規定回查，不把已收寄直接說成已封發。"
+      },
+      {
+        "stage": "處理中心點收",
+        "roleLabel": "郵務分揀人員",
+        "tone": "roleB",
+        "verifiedFacts": "路單有應到容器，部分實際點收及掛號掃描可對上。",
+        "openGaps": "另一袋是否已到其他工站、讀不到的件是否與清單相符仍待查。",
+        "actionAndApproval": "受指派點收員對路單和容器實收；刷碼和人工回查依交班安排，放行例外須由權責人核准。"
+      },
+      {
+        "stage": "跨站回查",
+        "roleLabel": "兩端交班窗口",
+        "tone": "roleB",
+        "verifiedFacts": "窗口執據、路單及袋內清單都能回查同一流程的各段。",
+        "openGaps": "交寄與到站之間仍有哪些時點沒有資訊。",
+        "actionAndApproval": "權責人確認可移交的內容，各站只補自己的記錄並交叉確認來源，對客仍按已有證據回覆。"
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "同梯次起薪、工時及任用差異",
+    "summary": "115 年第 2 次甄試的專業職（二）內勤，同公告窗口和郵務處理皆列基薪與職務待遇。入行名稱相仿，實際當班時間和用人關係仍須分開核。",
+    "salaryHeading": "職刊起薪與勞動統計不能互代",
+    "salaryBody": "勞動部職類別薪資調查表 3 合列「郵件處理及投遞人員」。表 10 運輸及倉儲業同名列的郵政業欄未公布，遞送服務業是不同子業。表內都是臺灣全時受僱統計，114 年 7 月經常性薪資以新臺幣元計、113 年全年薪資所得以新臺幣萬元計。沒有同城同級的窗口和分揀兩套數，不能以同一合併列算差額或把未公布填成零。\n\n在中華郵政 115 年第 2 次招考這一批，專業職（二）內勤的櫃台業務與郵務處理列同一基薪 36,250 元，加職務待遇 5,405 元，合新臺幣 41,655 元起薪。同起薪僅限該批職階，不代表輪班、有無加班、轉調後的職責薪級均一致。委外分揀先看名義雇主的薪資與實際班別，不能沿用公司職階條件。\n\n拿到同城同級的兩份書面招募，先分保證底薪、固定職務待遇、輪班或其他津貼和加班。用一週班表記交通、休息、交班是否付薪，再換成年固定報酬及可能變動區間。不確定是否能取得值班津貼就先放一欄，不以一次可得、終末還件或排班如願作為保證。",
+    "interviewChecklistTitle": "把兩份書面任用拿來核三個地方",
+    "certs": [
+      {
+        "name": "櫃台業務：專業職二內勤甄試",
+        "officialScope": "115 年第 2 次招考以當批簡章所列學歷、筆試與口試為準，專業職（二）內勤高中職以上起列。",
+        "workplaceBoundary": "甄試是特定雇主的進用程序；錄取後實際郵務或儲匯工作依分發與授權，不能因窗口錄取就承接所有金融作業。",
+        "verificationTips": "查公告分發地、應試類科與最新簡章，跨批次勿混用。",
+        "officialLinks": [
+          {
+            "label": "中華郵政 115 年職階甄試公告",
+            "href": "https://www.post.gov.tw/post/internet/Group/index.jsp?ID=1501&control_type=page&group_name=post&news_cat=6&news_no=73929&news_type=latest_news",
+            "note": "專業職（二）內勤招考與同梯起薪。"
+          },
+          {
+            "label": "115 年第 2 次甄試原簡章",
+            "href": "https://svc.tabf.org.tw/_File/Download/115post02/Readme/10519Readme512582.pdf#page=27",
+            "note": "不同工作內容的甄試、體測與本批薪給，另見中華郵政公告。"
+          }
+        ]
+      },
+      {
+        "name": "郵務處理：同類進用與體能",
+        "officialScope": "同批內勤郵務處理為不同類科，依簡章安排口試及搬運郵袋的體能測驗。和僅口試的櫃台類第二試安排不同。",
+        "workplaceBoundary": "具體機台需依工作站與安全訓練授權。通過甄試只表明符合當批條件，沒有因此取得可跨機台維修或准批的證明；委外聘用以該雇主公告為準。",
+        "verificationTips": "核是否報中華郵政職階、實際分發中心、體測內容及工位訓練，不把另一類科的條件照搬。",
+        "officialLinks": [
+          {
+            "label": "115 年第 2 次甄試原簡章",
+            "href": "https://svc.tabf.org.tw/_File/Download/115post02/Readme/10519Readme512582.pdf#page=27",
+            "note": "不同工作內容的甄試、體測與本批薪給，另見中華郵政公告。"
+          },
+          {
+            "label": "中華郵政北臺灣郵件作業中心公告",
+            "href": "https://www.post.gov.tw/post/internet/Group/index.jsp?ID=150102&control_type=page&news_cat=4&news_no=74173&news_type=most_click",
+            "note": "115 年 A7 啟用及現場磨合，非現在時效保證。"
+          },
+          {
+            "label": "中華郵政 2024 永續報告書：委外工作性質",
+            "href": "https://csr.post.gov.tw/post/FileCenter/post_ww2/CSR_download/9C43B869-BA1D-497A-AA17-4C9A59775F6C.pdf#page=76",
+            "note": "列郵務理信、分揀等委外例，不能套用職階薪給。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistQuestions": [
+      {
+        "label": "職務起薪",
+        "question": "同一招考批次及類科對應哪個基薪與職務待遇？試用或分發後條件是否載明？"
+      },
+      {
+        "label": "班表",
+        "question": "櫃台關門後留多久完成收寄紀錄？中心提前點收或下班交接的時間怎麼認列？"
+      },
+      {
+        "label": "雇主",
+        "question": "郵務處理是中華郵政職階或合作廠商聘僱？是否有不同時段、勞動契約及必要受訓？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "你比較願意接顧客，還是追查整批紀錄？",
+    "summary": "先勾想學的技能，再獨立核環境條件。兩張清單可以各選一個最需要面談確認的地方。",
+    "skillsHeading": "技能想熟到什麼程度",
+    "conditionsHeading": "上工條件是否適合",
+    "crossTrackNote": "多看一張單，不代表喜歡每天對客回答。能快速點收，也仍要問輪班和職場安全。",
+    "offlinePrintHint": "用一個具體例子問入職後的工序，不用記真實顧客和郵件號碼。",
+    "skillsOptions": [
+      {
+        "id": "counter",
+        "track": "roleA",
+        "label": "用公開資費表講清服務",
+        "summary": "可說明掛號、待寄和實際收寄各會留下什麼。",
+        "interviewQuestions": [
+          "遇到顧客以為有條碼就到站，這個窗口如何回覆？"
+        ]
+      },
+      {
+        "id": "forms",
+        "track": "roleA",
+        "label": "核對執據和件數",
+        "summary": "在交班前對回單件或大宗執據，有異常就記來源和狀態。",
+        "interviewQuestions": [
+          "大宗一批裡有部分暫緩收寄，窗口怎麼留下記錄？"
+        ]
+      },
+      {
+        "id": "sacks",
+        "track": "roleB",
+        "label": "分清郵袋與袋內件",
+        "summary": "整理應到容器、已到容器和袋內已核的件，三種數各用各的分母。",
+        "interviewQuestions": [
+          "交班表遇一袋未到，會先找哪一份原件？"
+        ]
+      },
+      {
+        "id": "machine",
+        "track": "roleB",
+        "label": "辨認機讀與實物矛盾",
+        "summary": "讀碼結果未確認時能保留待查狀態，不把機械分流等同最後封發。",
+        "interviewQuestions": [
+          "哪些狀況要人工回查，誰可以責成另派機具人員？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "people",
+        "track": "roleA",
+        "label": "忙碌時仍能清楚說明",
+        "summary": "排隊和臨時改服務不會讓你卸下核件責任。",
+        "interviewQuestions": [
+          "窗口繁忙時誰支援，異常郵務要不要另開紀錄？"
+        ]
+      },
+      {
+        "id": "closing",
+        "track": "roleA",
+        "label": "納入開門前和關門後的事",
+        "summary": "費用、執據與現場交班都是當天工作。",
+        "interviewQuestions": [
+          "開櫃前與關閉窗口後要預留哪些時段？"
+        ]
+      },
+      {
+        "id": "shift",
+        "track": "roleB",
+        "label": "可配合處理及接運班次",
+        "summary": "查班表、搬運環境、站內移動和例外工序，工作時間由具體場域決定。",
+        "interviewQuestions": [
+          "招的是進場點收、機台，還是出口封發輪班？"
+        ]
+      },
+      {
+        "id": "safety",
+        "track": "roleB",
+        "label": "能接受設備區規範",
+        "summary": "看安全訓練及誰管維修、誰管異常品，不從職名猜自己可操作。",
+        "interviewQuestions": [
+          "分揀機發生卡件或讀碼失敗，第一線的回報界線是什麼？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "櫃台以郵務收寄為主，還是另有儲匯輪調？寄件人已領號但未交寄，哪位可以確認狀態及說明例外？",
+      "郵務處理輪在批次點收、理信、分揀、封發的哪站？讀不到條碼或容器數不符，由誰查、何時能再交班？"
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘離線驗證：一張執據及一張容器路單",
+    "summary": "任選一軌，拿紙就能做。公開原件只供辨別文件格式。以下時點、單號、代碼及人員皆是情境模擬，禁止查詢真實郵件或向系統上傳。",
+    "rubricTitle": "每軌可核的結果",
+    "rubricHeading": "每軌檢查四項",
+    "rubricPassRule": "兩項共用和所選軌的兩項都寫清楚即完成。點收件數、機讀件數和放行狀態各自記。",
+    "publicLinksHeading": "公開原件：",
+    "factSummaryHeading": "離線題面：",
+    "collapseAnswersInitially": true,
+    "publicLinks": [
+      {
+        "label": "郵務營業規章：掛號交寄執據",
+        "href": "https://www.post.gov.tw/post/internet/Law/index.jsp?ID=170301&ch_class_id=32",
+        "note": "窗口和大宗清單證明的範圍。"
+      },
+      {
+        "label": "中華郵政公開郵務營運分析：路單與函件清單",
+        "href": "https://www.post.gov.tw/post/FileCenter/post_ww2/Bulletin_File/files/1448353522411/EFBD9B96-D6D7-4820-A211-72B109E71F69.pdf#page=71",
+        "note": "公開歷史圖示，供辨認兩種分母，題面不重演現場操作。"
+      }
+    ],
+    "factSummarySegments": [
+      {
+        "text": "A 軌週一 10:05，窗口登記 C-18 第 3 版，待處理五件。甲乙丙實物已收，有掛號執據；丁只見領號，沒有實物和執據；戊郵資待確認，未收寄。只有實物及掛號執據均在才計為已受理。窗口班長審閱，受指派的櫃台人員查丁戊，補登尚未核准。"
+      },
+      {
+        "text": "B 軌週一 13:45，處理站清單 M-42 第 2 版，路單應到甲乙丙三袋。甲與丙到站點收，乙未見到站。已到甲袋中清單應核五件，掃描四件相符，另一件條碼讀不到。值班領班審閱，受指派點收員回查乙袋及甲袋未能確認的件，尚未批准封發此批。"
+      }
+    ],
+    "taskA": {
+      "title": "A 軌｜回覆窗口收寄情況",
+      "instruction": "寫時間、單號、版次及受理件數，說明丁與戊各為何不計。記兩個權責人與補登狀態。"
+    },
+    "taskB": {
+      "title": "B 軌｜準備批次回查單",
+      "instruction": "寫時間、單號、版次，分開統計到站郵袋和甲袋內掃描相符的件。標出兩類差異，註明審閱、回查人及封發核可狀態。"
+    },
+    "rubricItems": [
+      "共用：列截點、單號、版次及相關分子分母，件和袋不能共用。",
+      "共用：指名審閱與被指派回查的人，保留未核准狀態。",
+      "A軌：收寄的條件需同時有實物及執據，丁和戊各有不同理由。",
+      "A軌：不把領號或郵資待核件視為收寄或可以補登。",
+      "B軌：分別核路單容器及已到甲袋內五件，兩種差異可追溯。",
+      "B軌：乙袋未有到站紀錄、甲袋缺一件相符掃描，這批封發尚未准。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "週一十時零五分，C-18 三版，五件中已接收三件，甲乙丙有實物與憑證。丁只領號，戊的郵資還沒確認，兩件都沒有成立收寄。由窗口班長審閱，受指派櫃台人員回核丁與戊；沒批准補登，仍如實列待查。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "週一十三時四十五分，M-42 二版，應到三袋已點兩袋，缺乙袋的到站紀錄。甲袋另有五件，四件掃描相符，剩一件碼未讀出。由值班領班審閱，指派的點收員查乙袋和甲袋未確認的那一件；這批尚未准封發。"
+  },
+  "tools": {
+    "title": "選一個能幫你核對下一步的工具",
+    "summary": "依目前最難判斷的工作問題選一個入口。",
+    "cards": [
+      {
+        "id": "interest",
+        "badge": "職種還不明確",
+        "meta": "興趣探索",
+        "title": "我喜歡即時對客或分類物件",
+        "description": "用何倫興趣測驗盤點互動、條理及任務形式。",
+        "purposeHint": "適合在郵務及其他內勤之間探索。",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "ctaLabel": "做何倫興趣測驗",
+        "tone": "neutral"
+      },
+      {
+        "id": "style",
+        "badge": "比較兩種班表",
+        "meta": "工作方式",
+        "title": "我想比較忙碌的窗口和機台班次",
+        "description": "用職業測驗找出自己在意的環境、流量及合作方式。",
+        "purposeHint": "適合已讀招募但未去選站。",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "ctaLabel": "查看職業測驗",
+        "tone": "accent"
+      },
+      {
+        "id": "compare",
+        "badge": "已列兩個職缺",
+        "meta": "職業對比",
+        "title": "再比郵件投遞或物流理貨",
+        "description": "用兩個固定職種對照日常工作與交件。",
+        "purposeHint": "適合明確要刪減候選時。",
+        "href": "/zh-TW/career/compare",
+        "ctaLabel": "前往職業對比",
+        "tone": "roleA"
+      },
+      {
+        "id": "worksheet",
+        "badge": "準備面談",
+        "meta": "探索工作表",
+        "title": "把郵件量、班次與授權問題寫成可核筆記",
+        "description": "收集甄試和雇主說明，逐項記問題的確認狀態。",
+        "purposeHint": "適合準備公招或委外職缺面談。",
+        "href": "/zh-TW/career/interest-worksheet",
+        "ctaLabel": "開啟探索工作表",
+        "tone": "roleB"
+      }
+    ],
+    "profileLinksLabel": "兩個固定職業的資料",
+    "profileLinks": [
+      {
+        "label": "郵政櫃台業務人員",
+        "href": "/zh-TW/career/jobs/postal-service-clerks"
+      },
+      {
+        "label": "郵件分揀與處理人員",
+        "href": "/zh-TW/career/jobs/postal-service-mail-sorters-processors-and-processing-machine-operators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "name",
+      "question": "中華郵政的內勤，櫃台和分揀算同一類工作嗎？",
+      "answer": "同屬內勤類時仍可能是不同甄試類科和實際工位。窗口直接對客核郵資與交件；分揀依件種和郵遞方向處理批次。求職先核類科、分發地和預期工序，再看要不要兼備運輸或其他業務。"
+    },
+    {
+      "id": "pay",
+      "question": "怎麼比櫃台和分揀工作薪資？",
+      "answer": "同一梯專二內勤的起薪已有公開條件，雇用後仍要分固定基薪、職務待遇、加班與實際班別。問雇主是否把獨立處理收寄異常、班次點收核對或操作配訓列在定級考量；純文書抄單或長期只搬容器的缺要問能不能接觸核心交班。同城同級的書面待遇，先用同一工時計保障報酬，夜班、加班和獎金另計，並核直接聘用與承包關係。"
+    },
+    {
+      "id": "track",
+      "question": "有掛號號碼，就能說郵件正在分揀嗎？",
+      "answer": "不能只用號碼判斷。線上領號仍有待寄，窗口執據只證掛號收寄，處理中心還需對到實物或相關紀錄。要說明封發及後續進度，就按該件的可回查記錄，不替缺欄編位置。"
+    },
+    {
+      "id": "shift",
+      "question": "郵務處理都要輪夜班和搬重物嗎？",
+      "answer": "實際看中心、作業站、設備及班表。與櫃台類不同，同批郵務處理第二試可能用搬運郵袋來評估，不能從這項測驗推出每班搬運的內容或頻率。先確認輪班、實物操作及防護訓練。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年分揀機或 AI 工具能省哪一步？",
+      "answer": "分揀設備可依條碼與流程分流，電子資料可預先整理郵寄欄位、比對批次及定位缺件。標籤未讀出、紀錄與實物不同，或要更動例外放行時，由獲指派人員複核並循核准辦理。現有公告可證有設備部署，不能據此估取代比例。"
+    },
+    {
+      "id": "agency",
+      "question": "在郵件中心上班一定是中華郵政的職階人員嗎？",
+      "answer": "先看職缺的名義雇主和勞動契約。直接甄試和委外理信、分流及搬運都曾公開列出，場域也可能接近。公招公告的職階薪資、資格、分發及福利不能直接套給委外工作。"
+    },
+    {
+      "id": "future",
+      "question": "想從櫃台轉郵務處理，應先補什麼？",
+      "answer": "從執據與顧客紀錄轉到件種、路單、包件批次及設備所需流程，先熟悉兩種記錄的差異。實際能否調職依雇主不同職務的人事公告與可用名額，不應把通過某一甄試當可直接到任何工站。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "fixed",
+      "title": "兩種固定職種",
+      "links": [
+        {
+          "label": "O*NET 郵政服務文員",
+          "href": "https://www.onetonline.org/link/summary/43-5051.00",
+          "note": "固定工種，不移用美國制度。"
+        },
+        {
+          "label": "O*NET 郵件分揀與處理",
+          "href": "https://www.onetonline.org/link/details/43-5053.00"
+        }
+      ]
+    },
+    {
+      "id": "service",
+      "title": "臺灣窗口收寄及掛號憑證",
+      "links": [
+        {
+          "label": "郵件處理規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0050021",
+          "note": "掛號收寄、執據與招領以對應種類為準。"
+        },
+        {
+          "label": "郵務營業規章：掛號交寄執據",
+          "href": "https://www.post.gov.tw/post/internet/Law/index.jsp?ID=170301&ch_class_id=32",
+          "note": "窗口和大宗清單證明的範圍。"
+        },
+        {
+          "label": "EZPost 郵寄便 FAQ",
+          "href": "https://ezpost.post.gov.tw/Home/FAQuestions",
+          "note": "領號、待寄、批次託運單及大宗執據的用途。"
+        }
+      ]
+    },
+    {
+      "id": "center",
+      "title": "處理中心與委外工作",
+      "links": [
+        {
+          "label": "中華郵政公開郵務營運分析：處理中心工序",
+          "href": "https://www.post.gov.tw/post/FileCenter/post_ww2/Bulletin_File/files/1448353522411/EFBD9B96-D6D7-4820-A211-72B109E71F69.pdf#page=79",
+          "note": "印刷頁 2-19，屬 A7 搬遷前的作業描述。"
+        },
+        {
+          "label": "中華郵政公開郵務營運分析：路單與函件清單",
+          "href": "https://www.post.gov.tw/post/FileCenter/post_ww2/Bulletin_File/files/1448353522411/EFBD9B96-D6D7-4820-A211-72B109E71F69.pdf#page=71",
+          "note": "公開歷史圖示，供辨認兩種分母，題面不重演現場操作。"
+        },
+        {
+          "label": "中華郵政北臺灣郵件作業中心公告",
+          "href": "https://www.post.gov.tw/post/internet/Group/index.jsp?ID=150102&control_type=page&news_cat=4&news_no=74173&news_type=most_click",
+          "note": "115 年 A7 啟用及現場磨合，非現在時效保證。"
+        },
+        {
+          "label": "中華郵政 2024 永續報告書：委外工作性質",
+          "href": "https://csr.post.gov.tw/post/FileCenter/post_ww2/CSR_download/9C43B869-BA1D-497A-AA17-4C9A59775F6C.pdf#page=76",
+          "note": "列郵務理信、分揀等委外例，不能套用職階薪給。"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "臺灣進用與薪資原表",
+      "links": [
+        {
+          "label": "中華郵政 115 年職階甄試公告",
+          "href": "https://www.post.gov.tw/post/internet/Group/index.jsp?ID=1501&control_type=page&group_name=post&news_cat=6&news_no=73929&news_type=latest_news",
+          "note": "專業職（二）內勤招考與同梯起薪。"
+        },
+        {
+          "label": "115 年第 2 次甄試原簡章",
+          "href": "https://svc.tabf.org.tw/_File/Download/115post02/Readme/10519Readme512582.pdf#page=27",
+          "note": "不同工作內容的甄試、體測與本批薪給，另見中華郵政公告。"
+        },
+        {
+          "label": "PSDN 表 3 全體職類",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods"
+        },
+        {
+          "label": "PSDN 表 10 運輸及倉儲",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435010.ods"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "紙上作品",
+    "title": "四週練窗口筆記或批次管理",
+    "summary": "任選一條路線，使用公開規章與自訂資料。作品用紙筆或離線表格製作，禁止送進郵政系統或實作機具。",
+    "tracks": [
+      {
+        "id": "a",
+        "tone": "roleA",
+        "title": "郵政櫃台業務人員",
+        "badge": "紙上作品",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "用公開國內函件資費分類做一份服務判別圖，列三種寄件需求和要核的重量與服務欄。每條都附來源或下一個要問的地方。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "做一張沒有個資的收寄憑證字典，並排列待寄、執據、退回及補單。請同學挑一項辨認哪些是正式窗口的資料。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "依規章寫一張大宗寄件人事前確認表，列費別、清單版次及已交材料。讓同學用一個自製樣例找出需要回問的情況。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "用公開 FAQ 做不實際答客的問答練習，挑兩種委託和一種領號疑問，寫可核事實、未知、負責下一步的人。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "tone": "roleB",
+        "title": "郵件分揀與處理人員",
+        "badge": "紙上作品",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "從公開歷史營運文件，依郵件類型畫分流表。至少分開三種大類和後段交接；不授權任何原始機台操作。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "做一張自造車班交接表，分應到、移交和退回容器，另外留袋內清單欄，讓同學檢查分母是否吻合。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "從不同事例模擬兩批異常，其中各有一類機讀或文書版本不一致，用不同標記寫應查記錄及回報時點。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "做兩班的紙面完工和待封發概況，用框線標清已回查、未核與作者判斷，讓另一人接班可說出每一欄能證明什麼。"
+          }
+        ]
+      }
+    ]
+  }
+}

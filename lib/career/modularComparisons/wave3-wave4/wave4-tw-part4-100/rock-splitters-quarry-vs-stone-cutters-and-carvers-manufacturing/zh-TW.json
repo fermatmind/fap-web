@@ -1,0 +1,638 @@
+{
+  "pairId": "rock-splitters-quarry-vs-stone-cutters-and-carvers-manufacturing",
+  "locale": "zh-TW",
+  "title": "採石工 vs 石材切割與雕刻工：礦場交荒料，工廠按圖交製品",
+  "shortTitle": "採石工 vs 石材切割與雕刻工",
+  "description": "比較臺灣採石工和石材製造切刻工的日常交付、工具與工作環境、雇用計薪和資格。附只用標示與檢驗紀錄的五分鐘紙上試做。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "一批石材從花蓮石礦送到加工廠，兩邊要交的成果不同。採石工在指定礦場作業區分出荒料，交出料標籤、來源、件數及待查記號。石材切割與雕刻工接的是有加工圖與工單的材料，完成職務內的裁切、刻紋或修整，留下尺寸與表面檢驗資料。喜歡看材料、追來源，且能適應露天礦場，可先看採石。偏好圖面、尺寸與表面細節，可先看製造工位。是否負責驗收、出貨或礦場安全簽認另由各場權責決定。",
+    "roleA": {
+      "badgeTitle": "採石工",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "露天石材礦採石、荒料分割",
+      "keywords": "荒料、出料標籤、礦場安全日誌、去向"
+    },
+    "roleB": {
+      "badgeTitle": "石材切割與雕刻工（製造類）",
+      "riasecLabel": "何倫 RAC",
+      "aliases": "石材加工操作工、裁切與刻紋工位",
+      "keywords": "進料清冊、加工圖、工單、游標卡尺、尺寸檢驗紀錄"
+    },
+    "interviewBoundaryTitle": "面試先核實權責和當班工作",
+    "interviewBoundaryQuestions": [
+      "這份工作是在露天石材礦、廠內初級處理或石材製造？是接荒料出料紀錄、加工圖編號還是尺寸檢查？",
+      "誰負責將進料和工單對到同一批？出料標籤有疑義或加工圖改版時，由誰留置材料和決定去向？",
+      "自己可做到加工、半成品檢驗還是整批放行？不同責任有沒有寫在職級、津貼或調薪條件？"
+    ],
+    "riasecBoundaryNote": "何倫碼說的是工作興趣。實際職務依場域、法規、受訓條件和雇用內容確認。"
+  },
+  "topology": {
+    "title": "同一塊石材怎麼交到下一關",
+    "summary": "上游交來源可追的荒料，下游把收料、已核加工圖和檢驗紀錄串起。前工序檢查了哪一項，與成品是否符合委託條件，分別確認。",
+    "ariaLabel": "採石工和石材切割與雕刻工（製造類）的工作交接圖",
+    "leftZoneTitle": "採石工",
+    "centerZoneTitle": "收料可追及檢驗可追",
+    "rightZoneTitle": "石材切割與雕刻工（製造類）",
+    "leftSteps": [
+      {
+        "title": "確認出料批次",
+        "detail": "先把當班區域、石料名稱及批次對回現行出料單，避免相似的荒料混在同一欄。"
+      },
+      {
+        "title": "留缺陷記錄",
+        "detail": "對已指定要點交的荒料留下件數與標籤。若見裂紋、缺角或識別不清，標明待查狀況與原待置位置。"
+      },
+      {
+        "title": "交可追索資料",
+        "detail": "交來源、出料標籤、狀態和相關人員。涉及礦場安全的記載與簽閱依礦場安全日誌法規分工。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "確認進料與工單",
+        "detail": "依進料清冊連到來料標識，再對工單載明的加工圖、版次和材料是否相符。不明處先向資料負責人查。"
+      },
+      {
+        "title": "依圖交加工件",
+        "detail": "由獲指派人員完成工位的加工和記錄，保留既有圖號以及修改或重驗的憑據，避免以舊尺寸標新件。"
+      },
+      {
+        "title": "交檢驗狀態",
+        "detail": "出廠前依該案尺度、圖樣或表面要求留下尺寸檢驗紀錄，交權責人判定需由誰覆核及是否接續。"
+      }
+    ],
+    "upperBridge": {
+      "title": "出料標籤和進料清冊互相對回",
+      "line1": "上游標記批次、來源及待查件。",
+      "line2": "下游用同一批號核進料，待查料依單位規則交回責任人。"
+    },
+    "lowerBridge": {
+      "title": "下游加工與驗收各留證據",
+      "line1": "上游提供的荒料標示不能替代加工圖。",
+      "line2": "下游檢驗要對現行委託條件，出貨另查權責批准。"
+    }
+  },
+  "matrix": {
+    "title": "七個面向比較採石與製造切刻",
+    "summary": "先比交材料還是交製品、會讀什麼工具和能否接受工作環境。展開再看進用、覆核與節奏。",
+    "roleAColumn": "採石工",
+    "roleBColumn": "石材切割與雕刻工（製造類）",
+    "expandButtonLabel": "展開 3 個比較維度",
+    "collapseButtonLabel": "收起 3 個比較維度",
+    "rows": [
+      {
+        "id": "deliver",
+        "dimension": "做完交什麼",
+        "roleA": "採石工在指定作業區交荒料，將該批來源、石件識別、件數和明顯異常記入交件單。若某件原料要暫留，不讓標籤與本批出場件混在一起。這份紀錄讓收料方追到確切的上游資料。",
+        "roleB": "石材製造端領料後比對加工圖、工單及件號。完成指定的形狀、尺寸或刻紋後，交檢驗紀錄和表面狀態。單件測值合於當案尺度，和整批是否獲准出廠須分開標記。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "工具和資料",
+        "roleA": "露天場可見作業區圖、出料標籤、交接清冊及荒料分割機具，按角色配用。紙本只用來辨區、看批次和留置，須依法入場、受訓並取得分派才從事對應工作。",
+        "roleB": "工位可見加工圖、工單、游標卡尺、切割或研磨設備與尺寸檢驗紀錄。檢驗數字要對應件號、圖版及工單，操作機具、量測覆核和出貨依實際分工授權。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "難適應的日常",
+        "roleA": "露天礦場有天候、材料搬移、噪音、粉塵與場內交通等負擔，原料特性或工區影響當天進度。若無法適應工作位置變動、戶外或體力需求，先查具體工位是否確在採石班。",
+        "roleB": "工廠加工環境有噪塵、板材移動與反覆尺寸檢驗。重工會影響進度，圖面改版時須重核做完的工件。有結晶型游離二氧化矽暴露等職衛議題時，防護、作業監測與教育依場所規定查。",
+        "defaultVisible": true
+      },
+      {
+        "id": "place",
+        "dimension": "場域和雇主",
+        "roleA": "關鍵是開採及交付供下游使用的尺寸荒料。與同場碎選、出貨或一般砂石採取可能是不同工位，環評個案的石料去向只證場域關係，不能當今天的開工或雇用狀態。",
+        "roleB": "石材製品製造用天然或其他適用石材加工成品，依工廠能力分切、磨、刻、檢驗及搬送。可能接特定建築工程，但在廠內做某塊板材與實際工地砌鋪與安裝是不同交付。",
+        "defaultVisible": true
+      },
+      {
+        "id": "bound",
+        "dimension": "出貨誰有最後決定",
+        "roleA": "依分派可回報在場石料、標籤和問題件。若標示沒齊或搬移權限待查，交領班及需要審閱的權責角色。不是每名採石工都負責簽礦場安全日誌或放行整批荒料。",
+        "roleB": "加工工位可交個別製品與檢驗資料。整批須比規格、訂單、外觀或其他契約要求，再由該案品管或主管核准。不以單件字條、口頭通知或早期版次代正式驗收。",
+        "defaultVisible": false
+      },
+      {
+        "id": "credential",
+        "dimension": "先看什麼入行條件",
+        "roleA": "進礦場任職先問職前與在職訓練、工作區域和可分派工位，礦場安全管理另有法定資格。日常採石既不是個人持有礦業權，也不因此可去另一場型工作。",
+        "roleB": "看實際要求是一般作業、按圖加工、特定設備或品檢。先核單位依職安規定的教育訓練與授權；若另兼專責或特定操作，請雇主說清需要的資格文件。",
+        "defaultVisible": false
+      },
+      {
+        "id": "time",
+        "dimension": "一批料拖多久",
+        "roleA": "出料時間受礦場調度及物料狀況影響。其間點交責任重在把區域、物料與待查件交到下一站，並保留誰認可先前更動。若未核，需保留等候狀態。",
+        "roleB": "加工可能按工單流水分工，也可由小班組做較多工序。若已切但未完成覆核、或圖面更新，須知道前後的版本與後續決定，不能一起計入完成數。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "進料標籤與加工圖各有一處對不上",
+    "summary": "情境模擬：採石班交給製造廠的是同一大批來料。暫存有一件荒料標籤讀不到區碼；廠內另有一張還待確認的加工圖。退回去查的兩件事在不同工序。",
+    "triggerLabel": "發生了什麼：",
+    "triggerBody": "接料人讀到批次編號，但其中一件的來源代碼模糊。製造端拿到的工作單只列現行圖版代碼，檔案夾內有不同版次。",
+    "triggerCaveat": "只在紙面讀標籤和檢驗資料。不要進場、分割、切刻、吊運、操作粉塵防護設備或拿真實工程資料練習。",
+    "recoveryAcceptanceTitle": "回復可追溯的石件和圖檔",
+    "recoveryAcceptanceCriteria": "採石端應能指出有清楚標籤的件和要回查的件，交原產地區的紀錄。製造端確認圖版、工單與相應量測紀錄，將不符或待審件交品管。兩端各自查放行狀態。",
+    "defenseLayerNote": "保留交料及驗收原狀態。即使查到一件石料或某個尺寸，也不足以判定整批已出場或出貨。",
+    "rows": [
+      {
+        "stage": "來源資料缺欄",
+        "roleLabel": "採石工",
+        "tone": "roleA",
+        "verifiedFacts": "可辨大批號，部分荒料有清楚標示。",
+        "openGaps": "一件來源區碼讀不到，需找該批出料前的紀錄。",
+        "actionAndApproval": "採石領班審閱後由當班紀錄承辦查來源，未核處在交接表留待查。"
+      },
+      {
+        "stage": "核到加工圖與工單",
+        "roleLabel": "石材切割與雕刻工（製造類）",
+        "tone": "roleB",
+        "verifiedFacts": "工單有指定圖版，資料夾兩版並存。",
+        "openGaps": "哪份文件當班適用、量測屬哪版。",
+        "actionAndApproval": "品管依現行版確認資料，指定製造端查明圖檔與量測來源。"
+      },
+      {
+        "stage": "下班要交",
+        "roleLabel": "石材切割與雕刻工（製造類）",
+        "tone": "roleB",
+        "verifiedFacts": "分別保存來料批號和製品檢驗狀態。",
+        "openGaps": "還需等哪一位核圖、核異常或核出貨。",
+        "actionAndApproval": "寫清各組須交的下一份紀錄，交給實際權責者。"
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "石礦荒料工作與製造切刻怎麼查薪",
+    "summary": "採石與石材製造雇主的計薪方式各異。從實際工位、保障工作量與調薪依據下手，避免只比較職稱。",
+    "salaryHeading": "統計、現場計薪、等條件折算",
+    "salaryBody": "勞動部 114 年調查表 3 的「砌石、裁石及石雕人員」與「技藝、機械設備操作及組裝人員」均為廣類。表 4 在砂、石採取及其他礦業有操作工作大類的資料；表 5 是非金屬礦物製品製造業等欄。無採石工與製造切刻工的精確兩欄。涵蓋臺灣部分行業的全時受僱者，排除政府機關等；114 年 7 月經常性薪資用新臺幣元，113 年全年薪資所得用萬元，期間不一樣。\n\n石礦職缺查底薪屬月薪、日薪或依班務以及雨天或待工扣不扣；另看外勤、交通、保證工日及臨時排班。石材製造看全時或計時、月薪或計件、工件退回時重工怎麼算。若工作要能獨立讀圖、記尺寸不符、複核材料或接出貨責任，請雇主說明是否影響職級與調薪。\n\n同城同級先把兩份聘僱書用同一期間計算固定薪給、保障工時或工作天，再逐項比夜班、外勤、加班和按件收入。遇按件或日薪，別先接受理想產量，應核實有沒有保障月數、工量、待料及返工的計薪和費用。",
+    "certs": [
+      {
+        "name": "採石場新進與在職安全訓練",
+        "officialScope": "礦場安全法要求礦業權者對採石場等適用礦場的新進作業人員實施職前訓練，對作業人員另辦在職訓練；露天類的課程依主管機關基準。",
+        "workplaceBoundary": "礦場安全管理是另設職責，職前受訓屬入場工作領域的規定。實際作業範圍、任用和場地核准各有權責。",
+        "verificationTips": "查工作地是否依法屬礦場、受訓時點以及是否有安全管理專責要求。",
+        "officialLinks": [
+          {
+            "label": "礦場安全法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0020008",
+            "note": "第 12、14、22 條。"
+          },
+          {
+            "label": "經濟部職前及在職訓練課程基準",
+            "href": "https://law.moea.gov.tw/LawContent.aspx?id=FL011006&media=print",
+            "note": "依場域類型核實。"
+          }
+        ]
+      },
+      {
+        "name": "製造工位安全衛生教育訓練與授權",
+        "officialScope": "職業安全衛生法規定雇主提供必要的安全衛生教育訓練。按新進或工位異動、實際設備及工作場所判斷所需訓練和相關規定。",
+        "workplaceBoundary": "工廠是否有粉塵作業，及是否是另指定場所，各依法規範圍核實。受訓、機具使用、尺寸品質覆核和產品放行屬不同安排。",
+        "verificationTips": "請雇主指出入職、人員調職、機具授權及有疑義如何回報；確認工作涉及的實際材料與職衛分類。",
+        "officialLinks": [
+          {
+            "label": "粉塵危害預防標準",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060021",
+            "note": "第 2、3 條查作業場所及對象。"
+          },
+          {
+            "label": "職業安全衛生教育訓練規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060010",
+            "note": "依工位與工作內容查適用條款。"
+          },
+          {
+            "label": "職安署人造石加工粉塵暴露說明",
+            "href": "https://www.osha.gov.tw/48110/48417/48419/214823/post",
+            "note": "就人造石與職業衛生說明。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "向雇主確認入行與實際計薪",
+    "interviewChecklistQuestions": [
+      {
+        "label": "固定給付",
+        "question": "按日、按月或計件？待料、雨天、工單更改、重工和加班，哪些照算？"
+      },
+      {
+        "label": "工位責任",
+        "question": "負責錄入、核荒料來源、獨立看加工圖，還是品檢或整批交件？各依哪份文件計職級？"
+      },
+      {
+        "label": "工作安全",
+        "question": "具體要接觸哪種石材、設備及工作區？新進、轉工與必要的安全衛生訓練由誰安排？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "想做石料來源、尺寸檢驗還是兩者交接",
+    "summary": "做完一次紙上交接後，再請招聘方展示可公開的工作單樣式和班務分工。你要確認會從哪個工位開始。",
+    "skillsHeading": "想練的技能",
+    "conditionsHeading": "願意承擔的工作條件",
+    "crossTrackNote": "紀錄是兩邊共用的技能，查的對象不同。上游優先問料的來源和標籤；下游優先問圖版、量測和品管權責。",
+    "offlinePrintHint": "勾選各一項，抄下面試時要核實的交付與班務條件。",
+    "defaultInterviewQuestions": [
+      "這份工作是在露天石材礦、廠內初級處理或石材製造？是接荒料出料紀錄、加工圖編號還是尺寸檢查？",
+      "誰負責將進料和工單對到同一批？出料標籤有疑義或加工圖改版時，由誰留置材料和決定去向？",
+      "自己可做到加工、半成品檢驗還是整批放行？不同責任有沒有寫在職級、津貼或調薪條件？"
+    ],
+    "skillsOptions": [
+      {
+        "id": "lot",
+        "track": "roleA",
+        "label": "看懂荒料標籤",
+        "summary": "依工作單核來源區域與件數，標籤讀不到時知道要留哪些資料。",
+        "interviewQuestions": [
+          "出料標籤和底單由哪個班組留存？"
+        ]
+      },
+      {
+        "id": "raw",
+        "track": "roleA",
+        "label": "把留置狀態交到加工端",
+        "summary": "寫下待查件及照單可交件的差別，能回到原本石料身份。",
+        "interviewQuestions": [
+          "跨場交料時，誰收件和問待查料？"
+        ]
+      },
+      {
+        "id": "drawing",
+        "track": "roleB",
+        "label": "核對加工圖的適用版次",
+        "summary": "將工單、加工圖及件號互相對回，查改版前後可能不同之處。",
+        "interviewQuestions": [
+          "加工圖變更時，誰向工位確認已做件需不需要再核？"
+        ]
+      },
+      {
+        "id": "dimension",
+        "track": "roleB",
+        "label": "把尺寸異常寫完整",
+        "summary": "依紙面標準辨已通過及需複核，保留數值單位及圖版，不替驗收人批准。",
+        "interviewQuestions": [
+          "由哪一位保留量測原件及重驗簽收？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "surface",
+        "track": "roleA",
+        "label": "適應露天場的工作條件",
+        "summary": "採石工作可能遇噪音、粉塵、天候或搬運，先問出勤和場內分派。",
+        "interviewQuestions": [
+          "天候或工區限制時，出勤與保證工日怎麼處理？"
+        ]
+      },
+      {
+        "id": "stock",
+        "track": "roleA",
+        "label": "願意維持上游來源紀律",
+        "summary": "工作時不只是處理石料，也得讓後段查得到來源，等資料時亦需按規定交班。",
+        "interviewQuestions": [
+          "這個缺平日要不要兼裝運或只管本區出料？"
+        ]
+      },
+      {
+        "id": "factory",
+        "track": "roleB",
+        "label": "重複核圖與返工的節奏",
+        "summary": "製造人員可能面對材料放置空間、粉塵與噪音、同版多件重複核對。",
+        "interviewQuestions": [
+          "工作區材料型態、班別及返工責任如何分？"
+        ]
+      },
+      {
+        "id": "release",
+        "track": "roleB",
+        "label": "能接受需等品管覆核",
+        "summary": "遇工單改版或尺寸出界常須等規格查明，按責任追回覆核，不擅自重工結案。",
+        "interviewQuestions": [
+          "這個工作是加工、加工兼自檢或能簽出貨？"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "任選一軌，五分鐘查標籤或尺寸檢驗",
+    "summary": "任選一軌，約五分鐘。不需要工具。題卡採自訂件號、示意尺寸與權責，只核文件與紀錄，無須真的量測或加工。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開原件：",
+    "publicLinks": [
+      {
+        "label": "環境部花蓮大理石礦環評書件",
+        "href": "https://eiadoc.moenv.gov.tw/public/closedDevDiscussDetail/6F892643-888F-4808-8224-AF4829FF3259"
+      },
+      {
+        "label": "國土署公開石材規範",
+        "href": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/09634.pdf#page=5"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummarySegments": [
+      {
+        "text": "A 軌週五 09:25，荒料點交 M-35 第 3 版。東區四件 A1、A2、A3、A4；前三件當班東區標籤齊備。A4 只能看見西區舊標籤，東區標籤未核，依題卡留在原待查欄。由採石領班審閱、受指派出料員查 A4，整批暫未准交運。"
+      },
+      {
+        "text": "B 軌週五 16:40，工單 F-18 第 5 版，現行加工圖 P-8 第 2 版。只查本版板厚，允收 18 到 22 公釐，含兩端。三件的現版紀錄：B1 為 18、B2 為 22、B3 為 23 公釐。由廠內品管主管審閱、受指派加工紀錄員查 B3，整批未准出貨。"
+      }
+    ],
+    "taskA": {
+      "title": "A 軌｜交荒料批次確認單",
+      "instruction": "寫時點、單號、版次、已核與應核件數，列待查件、原因、審閱及回查的人，說清可否交運。"
+    },
+    "taskB": {
+      "title": "B 軌｜交製品尺寸異常單",
+      "instruction": "寫時點、工單與加工圖各自的號碼及版次、合格與待核件數。指出異常件的數值和允收範圍，寫審閱、回查與出貨狀態。"
+    },
+    "rubricHeading": "每軌檢查四項",
+    "rubricTitle": "紙上交班自檢",
+    "rubricPassRule": "在所選軌完成兩個共用項與兩個專屬項。合格件數只代表題卡檢核，另看交運或出貨的批准。",
+    "rubricItems": [
+      "共用：寫對時點、單號、版次與正確件數的分母。",
+      "共用：寫審閱及受指派回查角色，交運與出貨尚未獲准各依題卡。",
+      "A軌：算東區標示當班已核的件數，列出可核的件號。",
+      "A軌：指出 A4 只見西區舊籤，維持原待查，回查東區標籤。",
+      "B軌：工單與圖版各寫正確，列厚度允收值與合格比例。",
+      "B軌：兩端值都合格，列異常件號、實測公釐、應保留的待查狀態。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerA": "週五九時二十五分，M-35 第三版。東區應核四件，A1 至 A3 有當班東區標籤，三件可列已核，占四件。A4 目前僅有西區舊標，不能核作這一批，依題卡保留原待查欄。由採石領班審閱，由受指派出料員回查 A4 的東區標籤。這次只交源頭核對的進度，整批目前尚未准交運。",
+    "sampleAnswerB": "週五十六時四十分，F-18 第五版，按 P-8 第二版核板厚。允收十八到二十二公釐，兩端符合，所以 B1 十八、B2 二十二都合格，占三件的兩件。B3 是二十三公釐，不在允收範圍內，列待查。由廠內品管主管審閱、受指派加工紀錄員查 B3；即使已有兩件合格，當前整批未獲准出貨。"
+  },
+  "tools": {
+    "title": "選這次求職需要的工具",
+    "summary": "先用工作活動判斷方向，再把不確定的任用與班務條件拿去面試查核。",
+    "cards": [
+      {
+        "id": "interest",
+        "badge": "找職涯方向",
+        "meta": "興趣探索",
+        "title": "比較兩種工作可能合拍的活動",
+        "description": "以何倫興趣測驗整理你對現場、設備和工作紀錄的偏好。",
+        "purposeHint": "適合還在探索工作任務。",
+        "tone": "neutral",
+        "ctaLabel": "做何倫興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "style",
+        "badge": "核實工作節奏",
+        "meta": "工作方式",
+        "title": "比較採石工和石材切割與雕刻工（製造類）的工作風格",
+        "description": "先把場地、輪班、交接與耐受的工作條件列出。",
+        "purposeHint": "適合已經拿到兩份職務說明。",
+        "tone": "accent",
+        "ctaLabel": "查看職業測驗",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "比較鄰近工種",
+        "meta": "職業對比",
+        "title": "找相鄰工作一起比",
+        "description": "選工作對照日常交付、雇主和任用條件。",
+        "purposeHint": "適合候選還有幾種工位。",
+        "tone": "roleA",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "核對任用條件",
+        "meta": "探索工作表",
+        "title": "把工作與待遇問題寫進面試表",
+        "description": "分別記下一項已核的班務條件與一項需要向雇主查的資格。",
+        "purposeHint": "適合準備面談和查看雇用合約。",
+        "tone": "roleB",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個固定職業",
+    "profileLinks": [
+      {
+        "label": "採石工",
+        "href": "/zh-TW/career/jobs/rock-splitters-quarry"
+      },
+      {
+        "label": "石材切割與雕刻工（製造類）",
+        "href": "/zh-TW/career/jobs/stone-cutters-and-carvers-manufacturing"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "採石工和石材切割與雕刻工有什麼差別？",
+      "answer": "採石工負責岩場的原料階段，交出場批次、件數與去向。切刻工在製造場依工單與圖面交製品和檢驗紀錄，兩者未必為同一雇主。"
+    },
+    {
+      "id": "salary",
+      "question": "採石工與石材加工的薪資可以直接比較嗎？",
+      "answer": "先查露天採石按日或按月、待工是否有保障，以及石材廠按月或計件、排班與返工規定。問能否核出料來源、獨立核圖或交尺寸檢驗紀錄，是否計入職級或調薪，辨認純搬料和只抄表。再用同城同級的書面工時和固定薪折算夜班、加班、待工與實得計件。表 3／4／5 是廣群，無這兩個窄職可比數。"
+    },
+    {
+      "id": "scope",
+      "question": "工地安裝石板和在廠內切刻算一份工作嗎？",
+      "answer": "依任用及交付分開看。若受聘做工地石材安裝，交付包括鋪砌、安裝與現場驗收所需的紀錄。若受聘做廠內切刻，交付包括按圖成型的工件及檢驗紀錄。兼任兩種工作時，分別問清安全規定、交件方式和由誰驗收。"
+    },
+    {
+      "id": "drill",
+      "question": "土石採取場、礦場和加工廠的場地規則相同嗎？",
+      "answer": "先看處理的材料是否屬礦業法列舉礦種、從事哪個環節、場地是否依法取得所需核准。單純廠內加工及工廠職安依適用的規範，不把礦場員工訓練或礦業權當所有工作的通用條件。"
+    },
+    {
+      "id": "dust",
+      "question": "想做石材加工，面試應問哪些粉塵相關條件？",
+      "answer": "問材料是天然石或人造石、有哪類粉塵作業、職安教育及必要監測由誰負責。主管機關對人造石另有暴露提醒，應以現場材料、場域及適用規定核實，不用產品名稱直接判每個工位的風險。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 或圖面工具能替石材工位做多少？",
+      "answer": "可在單位允許範圍支援工單欄位及數位圖檔版次核對、彙整手上的檢驗紀錄。荒料的裂紋、工件量測與圖面適合性要由現場權責者判讀，工具提示不能替代簽准出場或出貨。"
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "紙上作品",
+    "title": "四週做原料標籤和成品檢驗的紙上作品",
+    "summary": "用公開石礦、職務與石材圖料來源，配合自訂識別做不同工序的文件。只練來源、交接與覆核，不動實體材料或機具。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "採石工",
+        "badge": "職涯試做",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀地礦中心石礦來源與外送案例，用一頁畫荒料會去石材廠、初級處理或作其他用途的可能路線，標出哪項只來自單案。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "做原料出料資料卡，設兩批有材料、區號、件數及狀態的標籤。留一件待查，用現場角色名稱標出回查與審閱者。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "以模擬進料清冊和採石端標籤演練一次跨場對帳，填可核、待查和留置的件號。用另紙區分礦場安全日誌和出料標籤。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "替一批料寫交運說明，保留件數分母及需要權責方核准的例外。請同學指出標示齊全和整批准運之間還差什麼。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "石材切割與雕刻工（製造類）",
+        "badge": "職涯試做",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "選國土署的石材規範做一張工單、圖面、源頭證明的欄位表，寫清原規範和自行假設的資料各從哪取得。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "設同一尺寸有兩版加工圖，不做實際加工。把待作、已核版、待覆核三種件分開，再請同學指出哪版不能用。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "用紙上讀值做四件驗收表，列圖號、版次、讀值與規格是否相符。將異常與整批待出貨留給指定權責人。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "查歷史石材廠作業員招聘的工序，做面試自檢頁，核角色是加工、複核、調機或出貨。跑一次紙面交接，寫出換圖或換班要通知的人。"
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "identity",
+      "title": "固定工種與臺灣統計分類",
+      "links": [
+        {
+          "label": "O*NET 採石工職種",
+          "href": "https://www.onetonline.org/link/summary/47-5051.00"
+        },
+        {
+          "label": "O*NET 石材切割與雕刻工（製造類）職種",
+          "href": "https://www.onetonline.org/link/summary/51-9195.03"
+        },
+        {
+          "label": "主計總處職業分類 8114",
+          "href": "https://www.stat.gov.tw/StandardOccupationalClassificationContent.aspx?Level=4&PID=ODExNA%3D%3D&RID=6&n=3145&sms=11196",
+          "note": "石材製品相關機械操作。"
+        },
+        {
+          "label": "主計總處職業分類 7112",
+          "href": "https://www.stat.gov.tw/StandardOccupationalClassificationContent.aspx?Level=4&PID=NzExMg%3D%3D&RID=6&n=3145&sms=11196",
+          "note": "砌石、裁石與石雕類別的範圍。"
+        },
+        {
+          "label": "主計總處行業分類 2340",
+          "href": "https://www.stat.gov.tw/StandardIndustrialClassificationContent.aspx?Level=4&PID=MjM0MA%3D%3D&RID=8&n=3144&sms=11195",
+          "note": "石材製品製造。"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "臺灣原料來源與製造現場",
+      "links": [
+        {
+          "label": "地礦中心石礦生產資訊",
+          "href": "https://sr1.gsmma.gov.tw/amis/KNOW_NEW/USEDATA/USEDATA_2",
+          "note": "歷史原料背景。"
+        },
+        {
+          "label": "環境部花蓮大理石礦環評書件",
+          "href": "https://eiadoc.moenv.gov.tw/public/closedDevDiscussDetail/6F892643-888F-4808-8224-AF4829FF3259",
+          "note": "石料外送加工案例。"
+        },
+        {
+          "label": "花蓮就業中心歷史石材職缺",
+          "href": "https://ws.wda.gov.tw/Download.ashx?n=MTExMDgwMyDnvLrlt6Xlv6vloLEucGRm&u=LzAwMS9VcGxvYWQvMzA4L3JlbGZpbGUvOTE1Mi8xNDYwNjAvNjRlZmNlN2MtNDRlMy00MTQzLWEwMDMtMjUzMjRjMDI3YzI0LnBkZg%3D%3D#page=4",
+          "note": "原料切割、研磨、拋光與搬運。"
+        },
+        {
+          "label": "國土署石材規範",
+          "href": "https://www.nlma.gov.tw/filesys/file/chinese/dept/bw2/09634.pdf#page=5",
+          "note": "第 09634 章第 2.2 節圖面與製造。"
+        }
+      ]
+    },
+    {
+      "id": "laws",
+      "title": "入行與職業安全",
+      "links": [
+        {
+          "label": "礦業法",
+          "href": "https://law.moea.gov.tw/LawContent.aspx?id=FL010970",
+          "note": "同時分讀土石採取法。"
+        },
+        {
+          "label": "礦場安全法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0020008",
+          "note": "礦場安全日誌與訓練。"
+        },
+        {
+          "label": "礦場作業人員職前及在職訓練課程基準",
+          "href": "https://law.moea.gov.tw/LawContent.aspx?id=FL011006&media=print"
+        },
+        {
+          "label": "粉塵危害預防標準",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060021"
+        },
+        {
+          "label": "職安署人造石加工粉塵暴露說明",
+          "href": "https://www.osha.gov.tw/48110/48417/48419/214823/post"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "勞動部職類別薪資原表",
+      "links": [
+        {
+          "label": "114 年職類別薪資調查",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "原表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "第 279 列相鄰職群。"
+        },
+        {
+          "label": "原表 4",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435004.ods",
+          "note": "第 85、87 列，砂石與其他礦業。"
+        },
+        {
+          "label": "原表 5",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435005.ods",
+          "note": "第 163、166 列，非金屬礦物製品製造業。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,630 @@
+{
+  "pairId": "energy-engineers-except-wind-and-solar-vs-solar-energy-installation-managers",
+  "locale": "en",
+  "title": "Energy Engineer vs. Solar Installation Manager: Audit Savings or Deliver an Installation?",
+  "shortTitle": "Energy Engineer vs. Solar Installation Manager",
+  "description": "Compare energy audits, solar crew coordination, five national wage percentiles, U.S. credentials, and a five-minute paper handoff before choosing a role.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A building owner wants a lower power bill and a date for a rooftop solar project. Someone has to explain how the building uses energy today, and someone has to keep the installation on schedule through reviews and inspections.\n\nEnergy Engineers, Except Wind and Solar, study energy use and develop or evaluate efficiency measures in buildings and industrial settings. The work can involve HVAC, lighting, benchmarking, or energy procurement. Solar Energy Installation Managers lead residential or commercial installation crews and coordinate schedules, materials, and review milestones. One role produces a defensible energy recommendation and a plan to verify it. The other produces a coordinated installation and a clear record of the milestones still needed for turnover.",
+    "roleA": {
+      "badgeTitle": "Explain energy use and defend the estimate",
+      "riasecLabel": "Holland RIC",
+      "aliases": "Energy Efficiency Engineer and Industrial Energy Engineer appear in U.S. occupation records.",
+      "keywords": "Energy audit, baseline, HVAC, measurement and verification"
+    },
+    "roleB": {
+      "badgeTitle": "Coordinate the installation and its handoffs",
+      "riasecLabel": "Holland REC",
+      "aliases": "Solar Field Supervisor, Solar Installation Manager, and Commercial Solar Superintendent appear in U.S. occupation records.",
+      "keywords": "Crew schedule, work order, permit, local inspection"
+    },
+    "interviewBoundaryTitle": "Two questions about the work you would own",
+    "interviewBoundaryQuestions": [
+      "Which parts of an audit report or baseline memo would I prepare, and who reviews the assumptions before the client sees it?",
+      "Which milestones would I own on the schedule, and who can approve a scope change, record an inspection, or grant utility permission?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe interest patterns. Hiring and legal authority depend on experience, training, and the requirements for the specific work."
+  },
+  "topology": {
+    "title": "Follow the owner’s file from analysis to turnover",
+    "summary": "An owner can run an efficiency package and a solar project at the same property. The packages use different evidence. The study describes existing energy use and expected savings. The installation file documents permits, work progress, inspection, and utility status.",
+    "ariaLabel": "Three energy analysis steps and three solar delivery steps connected by two documentation boundaries",
+    "leftZoneTitle": "Building and facility energy analysis",
+    "centerZoneTitle": "Owner’s decision record",
+    "rightZoneTitle": "Solar project delivery",
+    "leftSteps": [
+      {
+        "title": "Establish the baseline",
+        "detail": "Organize utility histories, meter coverage, equipment inventories, and operating schedules. State the time period and note material changes in occupancy or facility use before giving the data a single interpretation."
+      },
+      {
+        "title": "Evaluate the measures",
+        "detail": "An investment-grade audit may compare packages of HVAC and lighting measures. Write down what drives the savings and cost estimates and identify which assumptions still require review."
+      },
+      {
+        "title": "Plan the verification",
+        "detail": "Draft a measurement and verification plan that names the observation period, evidence sources, and basis for adjustments. Hand off the plan for the review appropriate to the contract and scope."
+      }
+    ],
+    "upperBridge": {
+      "title": "Keep the expected savings traceable",
+      "line1": "A baseline memo lets the owner retrace an estimate to the period and conditions that produced it.",
+      "line2": "The estimate may inform a budget discussion while model acceptance and any regulated design review remain separately assigned."
+    },
+    "lowerBridge": {
+      "title": "Keep installation milestones distinct",
+      "line1": "An installation schedule brings the crew, permit, and documents together.",
+      "line2": "The status record identifies which local review, inspection, or utility step the project has actually reached."
+    },
+    "rightSteps": [
+      {
+        "title": "Confirm the delivery record",
+        "detail": "Match the job file to the approved scope and revision supplied by the responsible team. Check which dates depend on materials, crew availability, site access, or an outside determination."
+      },
+      {
+        "title": "Manage the outstanding work",
+        "detail": "Coordinate crew leads, field visits, and questions for the design or office team. Keep responsibility and expected response dates visible when a change affects scope or readiness."
+      },
+      {
+        "title": "Document the handoffs",
+        "detail": "Gather the records required by the organization, local authority, and utility. Transfer each open item with a named owner and distinguish scheduled milestones from completed and documented milestones."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work that would fill your day",
+    "summary": "Start with the deliverable, tools, work conditions, and decision boundary. Open the other rows for employer settings, entry routes, and next roles.",
+    "roleAColumn": "Energy Engineer",
+    "roleBColumn": "Solar Installation Manager",
+    "expandButtonLabel": "Show 3 rows on employers, entry routes, and next roles",
+    "collapseButtonLabel": "Hide 3 rows on employers, entry routes, and next roles",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Deliverable and evidence",
+        "defaultVisible": true,
+        "roleA": "An audit memo, baseline workbook, program evaluation, or savings estimate with sources and assumptions. Energy reports for a building may depend on utility histories and use patterns. An industrial engagement can ask for a different comparison period and a description of production conditions.",
+        "roleB": "A schedule and handoff record for an installation team. The work order ties a site to its scope and latest documents. The manager tracks questions that block a crew visit, the status of an inspection request, and records needed for handoff."
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools used in the work",
+        "defaultVisible": true,
+        "roleA": "Utility statements, a spreadsheet or energy analysis software, an equipment inventory, and records from a building management system can support the analysis. The engineer needs a way to preserve assumptions when the model or baseline changes.",
+        "roleB": "Work-order and scheduling tools, project drawings supplied by the design team, crew and material records, and the applicable permit or inspection portal. A portal status is useful when it identifies the site and the exact revision or action it covers."
+      },
+      {
+        "id": "friction",
+        "dimension": "Conditions and reasons to reconsider",
+        "defaultVisible": true,
+        "roleA": "Expect detailed work at a screen and conversations with facility staff, alongside site observations when the assignment calls for them. Billing gaps and inconsistent schedules can make an apparently tidy savings comparison take longer. Ask how much of a typical week is travel, analysis, or client review.",
+        "roleB": "A project can involve travel between sites, weather-driven schedule changes, early crew check-ins, or difficult conversations about a missed date. A field manager may have both office and site time. Ask what physical work is assigned to the manager and which shifts or travel areas the posting covers."
+      },
+      {
+        "id": "authority",
+        "dimension": "Who prepares, reviews, and signs",
+        "defaultVisible": true,
+        "roleA": "An energy engineer can prepare an analysis or a calculation. The assigned reviewer or client accepts documentation under the contract. State law and the document’s purpose determine who can take responsible charge and sign or seal regulated work.",
+        "roleB": "The installation manager coordinates and can make delivery decisions the employer delegates. A regulated trade task belongs to appropriately authorized personnel. The local authority owns its inspection decision and the utility owns permission under its interconnection process."
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and project cycles",
+        "defaultVisible": false,
+        "roleA": "Consultancies, public agencies, utility efficiency programs, and energy service companies can use this work. An audit portfolio can lead to commissioning support or post-installation verification. Project timing can follow facility budgets and procurement, so ask which stage funds the role.",
+        "roleB": "Solar contractors and field operations teams coordinate installation in the markets they serve. Some jobs focus on repeat residential installations, while others handle fewer commercial jobs with more stakeholders. Work schedules can move with contract backlog, equipment availability, and local review."
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry routes and first assignments",
+        "defaultVisible": false,
+        "roleA": "O*NET places the occupation in Job Zone Four. Oakland’s supervisory Energy Engineer III class lists an electrical or mechanical engineering bachelor’s and three years of professional experience, or equivalent education and experience. Ask whether a junior hire cleans utility data, contributes to an audit, prepares calculations under review, or carries independent responsibility.",
+        "roleB": "O*NET places this occupation in Job Zone Three, covering related experience, vocational training, or associate-level education. Crew lead or project coordinator experience can make scheduling and field judgment visible. A Massachusetts solar employer’s operations-and-install role includes crew and installer training oversight."
+      },
+      {
+        "id": "transfer",
+        "dimension": "Next roles and growth signals",
+        "defaultVisible": false,
+        "roleA": "A useful next assignment may add client-facing explanation, data ownership, commissioning review, or documented verification. Look for opportunities to trace a recommendation through to measured results. A position focused on copying bills into a template offers different experience from one that tests assumptions and explains uncertainty.",
+        "roleB": "A useful next assignment may add several projects, procurement coordination, field quality, or closeout ownership. Find out whether past crew work counts toward the internal grade and which decisions the employer delegates. A job limited to chasing appointment confirmations can offer less experience with changes, budgets, and delivery accountability."
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two project files arrive before the owner’s review",
+    "summary": "An illustrative owner is preparing a meeting about lighting improvements and a separate rooftop solar installation. One file has an energy savings estimate with an unexplained period. The other shows several delivery milestones, including one that has only been scheduled.",
+    "triggerLabel": "Send both evidence gaps forward: ",
+    "triggerBody": "The engineer prepares a baseline exception with the exact record and time period that need review. The solar manager reports the milestone under its own site and revision, alongside the date and owner of the next expected record.",
+    "triggerCaveat": "The following decision roles belong to this paper example. The contract, organization, local authority, and utility determine the division of responsibility for real work.",
+    "rows": [
+      {
+        "stage": "Flag the audit exception",
+        "roleLabel": "Energy Engineer",
+        "tone": "roleA",
+        "verifiedFacts": "The lighting estimate has a calculation and an associated workbook. Its baseline record identifies the facility and separates two reporting periods.",
+        "openGaps": "One entry lacks the explanation for a change in operating hours. The file cannot establish why the period differs.",
+        "actionAndApproval": "The engineer records the missing basis. The energy review lead approves a documented correction and the assigned analyst records the approved outcome."
+      },
+      {
+        "stage": "Flag the delivery exception",
+        "roleLabel": "Solar Installation Manager",
+        "tone": "roleB",
+        "verifiedFacts": "The site record has a locally issued permit and an inspection appointment. The scheduling team can identify the correct site and revision.",
+        "openGaps": "An appointment provides a date. The result and any utility authorization still require their own evidence.",
+        "actionAndApproval": "The installation manager reports the outstanding milestones. The project lead approves the internal status wording and a coordinator records it. The outside authority supplies the evidence that establishes its own decision."
+      }
+    ],
+    "recoveryAcceptanceTitle": "The owner can trace every updated status",
+    "recoveryAcceptanceCriteria": "The revised audit entry names its reporting period, the evidence for an adjustment, and its reviewer. The solar status records the site, revision, and originating authority for each completed milestone. Unresolved questions retain their own owners so the next reader can distinguish project progress from eventual performance.",
+    "defenseLayerNote": "A claimed saving needs a documented baseline basis. A scheduled visit identifies a date. Completed inspection and utility decisions each have their own source."
+  },
+  "payAndCerts": {
+    "title": "Read wage data, offers, and credentials separately",
+    "summary": "The published wage rows are broad national comparisons. A written offer and the scope of the work tell you much more about pay and authority for a specific job.",
+    "salaryHeading": "Two U.S. proxy wage distributions in annual dollars",
+    "salaryBody": "The solar supervision proxy reaches $128,260 at the 90th percentile, $5,330 above the $122,930 engineering proxy median. May 2025 U.S. OEWS annual figures at the 10th, 25th, 50th, 75th and 90th percentile were $66,810, $90,970, $122,930, $158,090 and $189,950 for Engineers, All Other (17-2199). The same percentiles were $53,280, $63,400, $79,920, $101,460 and $128,260 for First-Line Supervisors of Construction Trades and Extraction Workers (47-1011). O*NET uses these broader rows for the two narrower career titles. Both are national, share a period and currency, and represent covered employee gross straight-time pay. Overtime, shift differentials and employer benefit costs are excluded. Subtraction describes a gap between the published groups only. The exact wage gap for these two roles is unknown.\n\nAn engineering offer may quote an annual salary, travel reimbursement, and an incentive tied to the employer’s plan. An installer may quote salary or hourly pay depending on position, plus a vehicle arrangement, travel terms, or a completion bonus. Ask which hours are paid, which expenses are reimbursed, and what happens when an outside approval holds a project. Federal overtime rules depend on coverage, duties, and classification. Job titles alone establish none of those terms.\n\nPut both routes on the same five-year worksheet. Start with paid months, likely training hours from a written offer, grants, and the actual fees for each year. For college, compare disclosed net price and loan cash flows. Count tuition paid directly or the financed cash flows without deducting the same tuition twice. For a paid field route, price gaps between assignments, travel, or any tools and courses you fund. Keep remaining debt separate from five-year cash paid. For two offers in the same area, compare guaranteed annual earnings, typical paid time, unreimbursed expenses, and benefits before looking at conditional bonuses.",
+    "certs": [
+      {
+        "name": "Professional Engineer licensure",
+        "officialScope": "NCEES describes education, experience, and exams as elements of licensure. A state board defines who can do and sign regulated work. California provides a branch-specific example, including duties attached to responsible charge of electrical or mechanical documents.",
+        "workplaceBoundary": "An employer may let a junior engineer draft an internal audit under review. Confirm whether the assignment produces documents for a regulator or client and who has the legal authority to take responsibility for them.",
+        "verificationTips": "Check the state board for the particular branch and document. Ask which documents a PE signs and whether supervised experience is available.",
+        "officialLinks": [
+          {
+            "label": "NCEES licensure overview",
+            "href": "https://ncees.org/Licensure"
+          },
+          {
+            "label": "California Professional Engineers Act",
+            "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf#page=13"
+          }
+        ]
+      },
+      {
+        "name": "Contractor and electrical authorization",
+        "officialScope": "California’s C-46 classification describes a solar contractor’s licensed scope. Texas ties covered electrical work to licensure requirements and recognizes statutory exemptions. The state categories describe work and parties in their jurisdiction.",
+        "workplaceBoundary": "A management assignment may involve schedules and inspection coordination. A company licence or a crew member’s qualification belongs to the entity or person it covers.",
+        "verificationTips": "Identify what the posting assigns to you and who holds the credential for the regulated scope.",
+        "officialLinks": [
+          {
+            "label": "California C-46 classification",
+            "href": "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C-46"
+          },
+          {
+            "label": "Texas electrician licensing FAQ",
+            "href": "https://www.tdlr.texas.gov/electricians/elecfaq.htm"
+          }
+        ]
+      },
+      {
+        "name": "NABCEP PV Installation Professional certification",
+        "officialScope": "NABCEP awards board certifications based on its training, experience and examination requirements. The PV Installation Professional credential can make PV project experience visible to employers.",
+        "workplaceBoundary": "Read what the posting requires at hire and whether credentials are used for grade, eligibility, or a client’s contract. Also check state contractor and electrical rules for the assigned tasks.",
+        "verificationTips": "Compare employer requirements with the issuer’s current eligibility and renewal guidance before paying for a course.",
+        "officialLinks": [
+          {
+            "label": "NABCEP board certification scope",
+            "href": "https://www.nabcep.org/certifications/nabcep-board-certifications/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Four practical checks before choosing a route",
+    "interviewChecklistQuestions": [
+      {
+        "label": "First assignment",
+        "question": "Which deliverable and reviewer would I work with during my first quarter?"
+      },
+      {
+        "label": "Qualifications",
+        "question": "Which qualifications are needed at hire and which can be earned while employed?"
+      },
+      {
+        "label": "Paid time",
+        "question": "How does the organization compensate travel, waiting time and training?"
+      },
+      {
+        "label": "Growth signal",
+        "question": "What record would show I’m ready for a broader assignment?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks on paper",
+    "title": "Assemble a small work-sample portfolio",
+    "summary": "Pick one track and make the records private and invented. Use the public references for vocabulary and scope. Ask a second reader whether they can trace the resulting decisions.",
+    "tracks": [
+      {
+        "id": "energy",
+        "title": "Audit and verification records",
+        "badge": "Efficiency track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use DOE’s FEMP M&V activities page to build a source inventory for a pretend municipal facility. List four inputs, their periods, the owner of each input, and one reason each might need a review."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use DOE’s M&V options overview to draft a one-page method comparison. Specify what evidence two approaches could use, one limitation for each, and a question a reviewer would have to settle."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the Oakland Energy Engineer III description and NCEES path to mark the differences between preparation, employer hiring, and legal signing authority. Label three cards with the source and a separate interview question."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the CFPB financial path guide to draft a five-year school-and-work worksheet. Show grants, costs, paid months, remaining debt, and unknowns separately; verify whether another reader can explain the annual cash differences."
+          }
+        ]
+      },
+      {
+        "id": "solar",
+        "title": "Installation delivery records",
+        "badge": "Solar track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the O*NET solar manager tasks and PV Squared example to draw a project team map. Name at least four handoffs and label which examples come from a specific employer."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use DOE’s rooftop solar overview and SolarAPP+ page to draw a calendar of external milestones. Include a status, source and responsible party for permit, inspection and utility review. Use invented dates on paper."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Compare the California contractor classification and NABCEP board certification materials. Build three short cards for employer assignment, issuer eligibility, and legal authorization. End each card with an open question."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the PV Squared installation section to draft a private project meeting agenda with one staffing conflict, one unresolved external review and one schedule exception. Mark who can resolve each and what record would establish the answer."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and work conditions separately",
+    "summary": "A promising skill can be developed with practice. Schedule, travel, and the setting matter independently, even if you already bring the technical background.",
+    "skillsHeading": "Skills you can verify in an example",
+    "skillsOptions": [
+      {
+        "id": "ea-period",
+        "track": "roleA",
+        "label": "Explain a comparison period",
+        "summary": "Use two invented bill summaries to explain why changing the time window could change an estimate.",
+        "interviewQuestions": [
+          "How does your team explain a baseline adjustment to a client?"
+        ]
+      },
+      {
+        "id": "ea-assumption",
+        "track": "roleA",
+        "label": "Write the assumption behind a number",
+        "summary": "Take a pretend operating schedule and write the question a reviewer would need answered.",
+        "interviewQuestions": [
+          "Who checks the inputs a junior analyst uses?"
+        ]
+      },
+      {
+        "id": "sa-coordination",
+        "track": "roleB",
+        "label": "Name an owner for a schedule dependency",
+        "summary": "Build a tiny private calendar with a dated dependency and a named routing role for each item.",
+        "interviewQuestions": [
+          "Who would I turn to for a decision when crew availability changes?"
+        ]
+      },
+      {
+        "id": "sa-evidence",
+        "track": "roleB",
+        "label": "Identify the record behind a claimed milestone",
+        "summary": "Explain the difference between a requested date and evidence of a completed review.",
+        "interviewQuestions": [
+          "Which records would I maintain myself?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify in a posting",
+    "conditionsOptions": [
+      {
+        "id": "ea-focus",
+        "track": "roleA",
+        "label": "Time for analysis and review",
+        "summary": "Audit deadlines, revisions, and data collection can draw on the same week.",
+        "interviewQuestions": [
+          "What are the typical stages of a new engagement?"
+        ]
+      },
+      {
+        "id": "ea-travel",
+        "track": "roleA",
+        "label": "A workable mix of screen and site time",
+        "summary": "Facility visits depend on employer and client. Decide what travel you can sustain.",
+        "interviewQuestions": [
+          "Which visits require an overnight stay or access outside normal business hours?"
+        ]
+      },
+      {
+        "id": "sa-reschedule",
+        "track": "roleB",
+        "label": "Several outside decisions can move one date",
+        "summary": "Local review, deliveries, or weather can change the schedule.",
+        "interviewQuestions": [
+          "Who communicates delays, and when would I be expected to be available?"
+        ]
+      },
+      {
+        "id": "sa-site",
+        "track": "roleB",
+        "label": "Travel, weather, and expectations at the site",
+        "summary": "Find out what site presence and physical activity are required.",
+        "interviewQuestions": [
+          "Which activities does this manager attend and which are handled by the field leads?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What is one recent event that changed a work plan and who owned the final decision?"
+    ],
+    "crossTrackNote": "Compare the skills you want to develop and the conditions you can accept. Keep one result from each list when deciding what to ask an employer.",
+    "offlinePrintHint": "Bring the two questions you most want answered to a career conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: prepare one status note",
+    "summary": "Choose one track and write a five-minute note from this simulated snapshot.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public context: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "DOE FEMP measurement and verification records",
+        "href": "https://www.energy.gov/cmei/femp/measurement-and-verification-activities-required-energy-savings-performance-contract",
+        "note": "See the baseline and M&V plan headings."
+      },
+      {
+        "label": "DOE rooftop solar permitting and inspection",
+        "href": "https://www.energy.gov/cmei/systems/permitting-and-inspection-rooftop-solar",
+        "note": "See the distinction between local inspection and utility milestones."
+      }
+    ],
+    "factSummaryHeading": "Offline record: ",
+    "factSummary": "Simulated owner bundle J17, revision 2, 14:10 local. Counts apply only to the paper records below.\n\nTrack A, study file E4. A baseline entry counts when it has its own named reporting period and operating-schedule note. B1 January–March has both. B2 April–June names the period and has a blank schedule note. B3 July–September has both. A separate email lacks a B2 reference. The energy review lead approves a documentation disposition; the assigned analyst records the approved outcome.\n\nTrack B, rooftop delivery file P8. An item counts when it has a completed status and its own matching authoritative record. P1 local permit has an issued permit record. P2 local inspection has only a next-week appointment. P3 the internal closeout list has an acknowledged record from the specified internal owner. P4 utility connection has a request receipt. The solar project lead approves internal classification; the assigned coordinator records it. External authorities supply official records.",
+    "taskA": {
+      "title": "Write the audit evidence note",
+      "instruction": "State the bundle, review time and count for E4. Identify any open baseline entry and explain what evidence would have to match it. Name the two documentation roles."
+    },
+    "taskB": {
+      "title": "Write the solar milestone note",
+      "instruction": "State the bundle, review time and count for P8. Distinguish what each open status record establishes and name who acts on the internal record."
+    },
+    "rubricTitle": "Check your note",
+    "rubricHeading": "Role-by-role scoring",
+    "rubricPassRule": "Check both shared items and both items for your chosen track.",
+    "rubricItems": [
+      "Both: Include the bundle revision, local time and count over the correct denominator.",
+      "Both: Keep open items visible and distinguish the approver from the assigned recorder.",
+      "Track A: Identify B2’s missing schedule note and the absence of a matching supporting record.",
+      "Track A: Identify B1 and B3 as eligible and preserve the record scope.",
+      "Track B: Identify P1 and P3 as eligible. Keep P2 and P4 open.",
+      "Track B: Distinguish an appointment from an inspection decision and a request receipt from utility authorization."
+    ],
+    "sampleAnswerALabel": "Sample audit note: ",
+    "sampleAnswerA": "J17 revision 2 at 14:10 local has two of three E4 entries with their own period and operating-schedule note. B1 and B3 count. B2 identifies April–June, but its schedule note is blank. The separate email does not identify B2, so the missing basis stays open and I won’t infer the schedule or savings. The energy review lead approves the documentation disposition. The assigned analyst records the decision after approval.",
+    "sampleAnswerBLabel": "Sample solar note: ",
+    "sampleAnswerB": "J17 revision 2 at 14:10 local has two of four completed and documented P8 milestones. P1 has the issued permit and P3 has the internal owner’s acknowledged list. P2 has an appointment, so a local inspection decision is still open. P4 has a receipt for a request, leaving permission from the utility unknown. I would keep both items open. The solar project lead approves the wording in the internal classification and the assigned coordinator files it. The local authority and utility each supply their own later records."
+  },
+  "tools": {
+    "title": "Choose the next step for your decision",
+    "summary": "Pick the tool that helps with the question you still have.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Explore what kind of work holds your attention",
+        "description": "Use the six interest areas to consider analysis, equipment, and coordination work.",
+        "purposeHint": "Useful before narrowing down the roles.",
+        "ctaLabel": "Take the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Compare the work conditions you prefer",
+        "description": "Consider focused analysis, crew communication and time at a site as separate conditions.",
+        "purposeHint": "Use once you have a short list of jobs.",
+        "ctaLabel": "Take the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Other roles",
+        "meta": "Two slots",
+        "tone": "roleA",
+        "title": "Try another pair",
+        "description": "Compare one of these jobs with a facilities, construction, or project coordination role.",
+        "purposeHint": "Useful when an adjacent role might suit you better.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Worksheet",
+        "tone": "roleB",
+        "title": "Take clear questions into a conversation",
+        "description": "Save the deliverable, review role, and working condition you need to verify.",
+        "purposeHint": "Use after identifying the two uncertainties that matter most.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the full occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Energy Engineer",
+        "href": "/en/career/jobs/energy-engineers-except-wind-and-solar"
+      },
+      {
+        "label": "Solar Installation Manager",
+        "href": "/en/career/jobs/solar-energy-installation-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "work",
+      "question": "Which role should I try if I enjoy understanding a building’s energy use?",
+      "answer": "Start with energy engineering if you enjoy turning an unclear operating history into a testable explanation. An audit can ask why a change in energy use coincided with a schedule or equipment change. Choose solar installation management if a changing delivery schedule is the problem you want to own. You can be close to the energy transition in both jobs, with different deadlines and supporting records."
+    },
+    {
+      "id": "wages",
+      "question": "What can change the value of offers in these roles?",
+      "answer": "Guaranteed pay, the amount of paid time, and the costs you carry can change the comparison. Ask an efficiency employer whether a higher grade includes responsibility for a model or a signed client deliverable. Ask a solar employer whether a higher grade adds crew responsibility, budget decisions, or review ownership. Screen out work limited to copying billing data or chasing appointments if you want ownership of an actual deliverable. Compare base pay, travel reimbursement, incentive eligibility, schedule reliability and benefits against a same-area offer with similar duties."
+    },
+    {
+      "id": "route",
+      "question": "Does installation experience help me enter energy engineering?",
+      "answer": "It can help you explain what happens at a site and why a project plan changes. To move toward engineering analysis, show evidence that you can examine data, document assumptions, and assess efficiency measures. Check the target posting for its education and experience requirements. Oakland’s supervisory engineering class and the O*NET installation manager preparation range illustrate different starting points. A role that combines site knowledge and analysis under appropriate review can be a useful bridge."
+    },
+    {
+      "id": "license",
+      "question": "Who may sign the project documents?",
+      "answer": "The organization assigns internal reviews, while the jurisdiction and document type determine which documents need a licensed signature. An energy engineer may prepare an audit memo. A licensed engineer in the appropriate branch takes responsibility where the law requires a seal. A solar manager may coordinate submittal and inspection records. That job title alone does not grant the power to perform regulated trade work or issue a permit."
+    },
+    {
+      "id": "timeline",
+      "question": "What counts as finished on a solar project schedule?",
+      "answer": "The answer depends on the milestone. A crew can finish its assigned scope while inspection or utility review is still pending. Track who controls each milestone and the confirmation required for it. A schedule can show all those dates and still need an explanation of which decisions the project has actually received."
+    },
+    {
+      "id": "automation",
+      "question": "In 2026, what can software do for these jobs?",
+      "answer": "Software can organize meter histories, summarize trends, or automate a supported permit review for a participating authority. The analyst still determines whether the periods, operating conditions and inputs are fit for a comparison. The installation manager still communicates scope, waits for separate decisions, and checks that each status belongs to the right project. Neither tool’s capability is proof of a general AI productivity gain for an occupation."
+    },
+    {
+      "id": "paper",
+      "question": "What should I look for in the paper exercise?",
+      "answer": "Choose the analysis track if you want to see whether an energy record supports a later comparison. Choose the delivery track if you want to sort evidence by milestone and owner. After writing your note, ask which work you would prefer to do when several people disagree about what the same document means."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "U.S. occupations and employer examples",
+      "links": [
+        {
+          "label": "O*NET Energy Engineers, Except Wind and Solar",
+          "href": "https://www.onetonline.org/link/details/17-2199.03"
+        },
+        {
+          "label": "O*NET Solar Energy Installation Managers",
+          "href": "https://www.onetonline.org/link/details/47-1011.03"
+        },
+        {
+          "label": "Oakland public Energy Engineer III classification",
+          "href": "https://www.governmentjobs.com/careers/oaklandca/classspecs/newprint/1149206"
+        },
+        {
+          "label": "PV Squared operations and installation employer example",
+          "href": "https://pvsquared.coop/wp-content/uploads/2025/11/Ops-Manager-Job-Listing.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "id": "workflow",
+      "title": "Efficiency analysis and solar project records",
+      "links": [
+        {
+          "label": "DOE federal ESPCs overview",
+          "href": "https://www.energy.gov/cmei/femp/about-federal-energy-savings-performance-contracts"
+        },
+        {
+          "label": "DOE FEMP measurement and verification records",
+          "href": "https://www.energy.gov/cmei/femp/measurement-and-verification-activities-required-energy-savings-performance-contract"
+        },
+        {
+          "label": "DOE FEMP M&V options",
+          "href": "https://www.energy.gov/cmei/femp/measurement-and-verification-options-federal-energy-and-water-saving-projects"
+        },
+        {
+          "label": "DOE FEMP energy management software capabilities",
+          "href": "https://www.energy.gov/cmei/femp/energy-management-information-system-capabilities"
+        },
+        {
+          "label": "DOE rooftop solar permitting and inspection",
+          "href": "https://www.energy.gov/cmei/systems/permitting-and-inspection-rooftop-solar"
+        },
+        {
+          "label": "DOE SolarAPP+ platform",
+          "href": "https://www.energy.gov/cmei/systems/streamlining-solar-permitting-solarapp"
+        }
+      ]
+    },
+    {
+      "id": "qualifications",
+      "title": "Engineering and installation authorization",
+      "links": [
+        {
+          "label": "NCEES licensure",
+          "href": "https://ncees.org/Licensure"
+        },
+        {
+          "label": "California Professional Engineers Act",
+          "href": "https://www.bpelsg.ca.gov/laws/pe_act.pdf#page=13"
+        },
+        {
+          "label": "California solar contractor classification",
+          "href": "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C-46"
+        },
+        {
+          "label": "Texas electrician licensing FAQ",
+          "href": "https://www.tdlr.texas.gov/electricians/elecfaq.htm"
+        },
+        {
+          "label": "NABCEP board certifications",
+          "href": "https://www.nabcep.org/certifications/nabcep-board-certifications/"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "Wage proxies and school offer costs",
+      "links": [
+        {
+          "label": "Engineers, All Other wage series",
+          "href": "https://www.onetonline.org/link/localwages/17-2199.03"
+        },
+        {
+          "label": "Construction and extraction first-line supervisor wage series",
+          "href": "https://www.onetonline.org/link/localwages/47-1011.03"
+        },
+        {
+          "label": "BLS OEWS national occupation structure",
+          "href": "https://www.bls.gov/oes/2025/may/oes_stru.htm"
+        },
+        {
+          "label": "BLS OEWS pay scope",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "CFPB college costs and aid comparison",
+          "href": "https://www.consumerfinance.gov/paying-for-college/your-financial-path-to-graduation/"
+        }
+      ]
+    }
+  ]
+}

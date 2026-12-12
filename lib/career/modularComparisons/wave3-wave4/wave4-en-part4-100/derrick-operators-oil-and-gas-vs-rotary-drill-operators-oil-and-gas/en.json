@@ -1,0 +1,588 @@
+{
+  "pairId": "derrick-operators-oil-and-gas-vs-rotary-drill-operators-oil-and-gas",
+  "locale": "en",
+  "title": "Derrickhand vs. Oil and Gas Driller: Which Rig Job Fits You?",
+  "description": "Compare a derrickhand’s work around the mud system with a driller’s console and crew duties. See U.S. wages, training and a sample shift handoff.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "At shift change, one person returns from checking the mud system with an equipment note. Another sits at the drilling controls and has to put that note together with the depth record and tell the next crew what is still open. On a U.S. land rig, those are two ways into the same work. A derrickhand works close to the drilling-fluid system and may have an elevated assignment at the derrick. A rotary drill operator, often called a driller, works at the rig controls and coordinates the crew during the shift. Both jobs can be physically demanding and both require field experience. The better first choice depends on whether you want to learn the equipment firsthand or already have enough crew experience to take responsibility for a whole tour.",
+    "roleA": {
+      "badgeTitle": "Derrickhand",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Look for Derrickhand or Derrick Hand in employer listings. The national occupation is Derrick Operators, Oil and Gas.",
+      "keywords": "Mud pump and mud tank condition, derrick assignments, equipment observations, upper-rig communication"
+    },
+    "roleB": {
+      "badgeTitle": "Oil and Gas Driller",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Look for Driller, Rotary Driller or Relief Driller. Read the actual assignment on any listing that says Rig Operator.",
+      "keywords": "Driller’s console, crew coordination, electronic drilling recorder, tour sheet"
+    },
+    "interviewBoundaryTitle": "Ask what you would hand to the incoming crew",
+    "interviewBoundaryQuestions": [
+      "Derrickhand: May I see what a useful mud-system handoff looks like and who receives it on this rig?",
+      "Driller: How do you decide a relief driller can take a full tour, and which parts of the record would that person review?"
+    ],
+    "riasecBoundaryNote": "These Holland letters describe interests in practical work, ordered records and investigating problems. They say nothing about your qualification to work a particular rig or cover a tour."
+  },
+  "topology": {
+    "title": "What each person hands over when the tour ends",
+    "summary": "A tour is a work shift. The two jobs make different contributions to its record. Use the distinction to read vacancies that both say the candidate should know the rig and communicate clearly.",
+    "ariaLabel": "Derrickhand equipment observations and driller tour record meet at the incoming crew handoff",
+    "leftZoneTitle": "Derrickhand",
+    "leftSteps": [
+      {
+        "title": "Review the assigned equipment",
+        "detail": "The employer’s division of work determines who covers circulation equipment, supplies and elevated derrick assignments. Establish what the previous tour passed along and who wrote it."
+      },
+      {
+        "title": "Record the condition",
+        "detail": "Identify the asset and when it was seen. A report about a mud pump needs enough detail to distinguish a field observation from information repeated from someone else."
+      },
+      {
+        "title": "Deliver an equipment handoff",
+        "detail": "Pass open checks and any follow-up already assigned to the driller or incoming counterpart. Make the evidence easy to recover when the next person is standing in a different part of the rig."
+      }
+    ],
+    "centerZoneTitle": "Shared tour handoff",
+    "upperBridge": {
+      "title": "From derrick to console",
+      "line1": "Asset, time and source of the observation",
+      "line2": "Flag whose review is still due"
+    },
+    "lowerBridge": {
+      "title": "From console to next crew",
+      "line1": "Tour record and unresolved items",
+      "line2": "Receipt, named follow-up and current status"
+    },
+    "rightZoneTitle": "Driller",
+    "rightSteps": [
+      {
+        "title": "Check the prior tour record",
+        "detail": "At the console the handoff brings together crew reports, the drilling record and the authorized work scope. Ask what changed and whose name is on each document."
+      },
+      {
+        "title": "Coordinate the current tour",
+        "detail": "The appointed driller keeps the crew informed and tracks which observations change the work picture. Crew accounts and instrument records each contribute a different kind of evidence."
+      },
+      {
+        "title": "Pass one usable record",
+        "detail": "Give the incoming driller the status, open exceptions and contacts. Preserve readable evidence of where progress information came from, especially where an account remains unconfirmed."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Seven ways the rig jobs differ",
+    "summary": "Compare a contractor’s actual split of work. One crew can include an assistant driller and a qualified relief; another may use different titles for similar responsibilities.",
+    "roleAColumn": "Derrickhand",
+    "roleBColumn": "Oil and Gas Driller",
+    "expandButtonLabel": "Show training, work cycle and progression",
+    "collapseButtonLabel": "Hide training, work cycle and progression",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Main handoff",
+        "roleA": "A condition report on assigned derrick or circulation equipment. In a useful report the next hand can identify the asset, the latest observation and who will follow up. The report is one input the drilling crew needs at shift change.",
+        "roleB": "A tour sheet or equivalent shift record and a briefing on work status. The driller gets information from multiple stations and makes the next crew’s starting position clear. The assigned workflow determines who reviews the filing.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Mud pumps, mud tanks and equipment inspection records are central clues in the vacancy. A monkey board is an elevated working platform on rigs using that assignment. Ask which tools belong to this job on the named rig and which are handled by a specialist.",
+        "roleB": "The driller’s console, the electronic drilling recorder and the tour sheet are central to the role on a rig that uses them. The console is where assigned work is controlled; the recorder and the reports give a trail for reconstructing the tour.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Crew authority",
+        "roleA": "A derrickhand may help supervise work or cover as relief once found competent and assigned. At Unit Drilling, the role reports to the Driller. Read the appointment and escalation chain before assuming what a relief title means on another crew.",
+        "roleB": "Job descriptions from drilling contractors distinguish running the shift crew from managing the rig. Even an experienced driller should be able to name who owns approvals outside the tour assignment, including who handles a proposed change to the work program.",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "Work environment and trade-offs",
+        "roleA": "Outdoor exposure, noise, standing and a height assignment can matter more than the title. Someone drawn to hands-on work may still prefer crews where ground-level circulation checks are the larger part of the assignment. Ask to see how that rig divides the time.",
+        "roleB": "The console can offer a more fixed station, but crew attention carries its own fatigue. The driller tracks reports and interruptions and gives clear instructions under time pressure. Expect a role on an industrial site and ask where you would actually spend the tour.",
+        "defaultVisible": true
+      },
+      {
+        "id": "training",
+        "dimension": "Training",
+        "roleA": "A path through an entry crew role gives exposure to equipment, handoffs and site-specific training before advanced assignment. Employer willingness to explain what gets signed off is more informative than a course title. Verify whether a high school credential is required on the posting.",
+        "roleB": "Driller applicants may need documented related work and a supervisor’s assessment for the named equipment. A course record can help demonstrate assigned competence within its scope. Ask which tour responsibilities are assessed before relief or solo coverage.",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycle",
+        "dimension": "Work cycle",
+        "roleA": "Both extraction employers and companies that sell drilling support appear in the BLS industry profile. Work may move with rig activity. For a contractor offer, get the home base, coverage between projects and whether journey time or housing is covered.",
+        "roleB": "The driller also depends on an active crew assignment and project roster. Two employers with the same technical title can offer different rotations and travel. Ask how relief coverage works if a rig is reassigned or your normal counterpart is away.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "Progression",
+        "roleA": "A move from equipment and circulation coverage toward assigned relief is meaningful when it includes supervised time and clear expectations. Look for that bridge in the job description if your goal is the console. A job centered on stocking and cleanup can still teach useful basics.",
+        "roleB": "Taking more complex tours or moving toward rig management changes who relies on your briefing and what decisions you are accountable for. Compare documented responsibilities at the next level before treating a title change as evidence of how the employer sets pay.",
+        "defaultVisible": false
+      }
+    ],
+    "hybridRoleNote": {
+      "prefix": "AKITA illustrates a genuine overlap: its derrickhand description provides for driller relief when the worker is deemed competent. See the ",
+      "linkLabel": "field position descriptions",
+      "href": "https://www.akita-drilling.com/careers/field-positions/",
+      "suffix": " and ask what supervised coverage and assignment look like at the employer you are considering."
+    }
+  },
+  "incident": {
+    "title": "One mud-system note is still open at shift change",
+    "summary": "In this simulated land rig example, the outgoing crew has a recent call about a mud pump. The incoming crew’s copy of the equipment log lacks the reviewer’s response. Both workers have a part to play before the shift change can be documented as complete.",
+    "triggerLabel": "Open item: ",
+    "triggerBody": "The derrickhand’s handwritten entry names a pump and the time of an observation. A console note mentions the same pump with a different time and no initials. The two entries could refer to different points in the same exchange.",
+    "triggerCaveat": "The crew and decision rules here belong to the simulated record. The site’s own procedures define who to call and what an authorized response involves on a real rig.",
+    "rows": [
+      {
+        "stage": "Report local evidence",
+        "roleLabel": "Derrickhand",
+        "tone": "roleA",
+        "verifiedFacts": "The entry identifies the pump, the time and the observer. It is available to compare with the console note.",
+        "openGaps": "The timestamp on the console might record a later relay. The equipment document has no reviewer disposition.",
+        "actionAndApproval": "Give the driller the source lines and explicitly call out the missing disposition. Leave the original note available for whoever owns the review."
+      },
+      {
+        "stage": "Carry the open item forward",
+        "roleLabel": "Driller",
+        "tone": "roleB",
+        "verifiedFacts": "The tour packet can identify both entries and which person received the handoff. Both crews can see the discrepancy.",
+        "openGaps": "The record still needs clarification from its owner and a decision by the designated rig manager in this example.",
+        "actionAndApproval": "Keep the exception visibly open in the incoming packet. The designated rig manager is the approver here, and the assigned driller is authorized to enter the approved disposition in the controlled record."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What makes the paperwork complete",
+    "recoveryAcceptanceCriteria": "The packet retains both timestamps and sources, names the pending reviewer, and carries the rig manager’s recorded disposition. The assigned driller files that disposition and the incoming crew acknowledges the exact entry they received.",
+    "defenseLayerNote": "A document can be good enough to work from while an equipment question is still open. Record acknowledgment confirms receipt. The site’s authorized decision concerns the work itself."
+  },
+  "payAndCerts": {
+    "title": "Pay, field time and when a certificate matters",
+    "summary": "The wage distributions overlap. Compare the paid time you can count on and the assignment the employer is paying for before treating the higher national midpoint as a personal forecast.",
+    "salaryHeading": "May 2025 U.S. hourly figures for the two detailed occupations",
+    "salaryBody": "The derrickhand’s 75th percentile ($34.43 per hour) exceeds the driller’s median ($32.64). The BLS Occupational Employment and Wage Statistics series, republished in O*NET’s national tables, has separate detailed occupations for derrick operators (47-5011) and rotary drill operators (47-5012). At the 10th, 25th, 50th, 75th and 90th percentiles, derrick operators show $20.86, $23.98, $28.18, $34.43 and $39.33. Rotary drill operators show $22.60, $25.87, $32.64, $39.12 and $48.97. Both rows are United States estimates in dollars per hour for May 2025. The $4.46 difference between published medians is descriptive. It cannot price a promotion or isolate what the same employer pays at either level. OEWS counts straight-time gross wages for covered employment and excludes overtime, shift differentials and employer benefit costs.\n\nIn a rig offer, the starting rate buys a named job and the agreed hours. Premiums, incentive pay, travel and lodging arrangements can change take-home results independently of the position label. For workers covered and nonexempt under the federal wage law, overtime is generally due after 40 hours worked in a workweek and is based on the regular rate. A long calendar rotation can span several workweeks. Ask which workweek the company uses and how relief coverage, training time and any project allowance appear on a pay statement.\n\nCompare offers at the same level and in the same region over the same period. Start with the written rate times guaranteed paid hours, then model a separate period of paid overtime and a period between assignments. Keep travel reimbursement, lodging and other job expenses in separate lines. For career entry, price the weeks you can earn while gaining crew experience alongside the time and fees for any course the employer accepts. A private course can cost earnings as well as tuition if it replaces paid work days. Ask who pays for renewals and supervised release to a higher assignment.",
+    "certs": [
+      {
+        "name": "OSHA Outreach 10 or 30",
+        "officialScope": "OSHA describes these as voluntary general safety education and issues a course completion card. It is separate from job-specific employer training.",
+        "workplaceBoundary": "A job posting or project may ask for the card. Carrying it leaves the employer’s equipment and crew authorization process in place.",
+        "verificationTips": "Ask which Outreach industry is requested and how the company documents the training needed for your assigned location and tasks.",
+        "officialLinks": [
+          {
+            "label": "OSHA Outreach Training FAQ",
+            "href": "https://www.osha.gov/training/outreach/faq",
+            "note": "Outreach completion cards and training boundaries."
+          },
+          {
+            "label": "OSHA: drilling phase overview",
+            "href": "https://www.osha.gov/etools/oil-and-gas/drilling",
+            "note": "Task-specific training and the job safety analysis."
+          }
+        ]
+      },
+      {
+        "name": "IADC WellSharp",
+        "officialScope": "The IADC program accredits well-control training. Its Driller course has entry and assessment requirements and a different scope from Introductory or Supervisor training.",
+        "workplaceBoundary": "Recognized training can be required by a specific employer or project. A course certificate is one record to verify alongside demonstrated competence and field appointment.",
+        "verificationTips": "Confirm the provider, level, delivery and recognized validity with the employer. Ask whether the company sponsors the exact course before paying personally.",
+        "officialLinks": [
+          {
+            "label": "IADC WellSharp accreditation handbook",
+            "href": "https://iadc.org/wp-content/uploads/2023/12/WSP-01_Handbook-SecondEd_rev8.pdf#page=19",
+            "note": "Course levels, audience and assessment."
+          },
+          {
+            "label": "IADC WellSharp approved providers",
+            "href": "https://iadc.org/accreditation/wellsharp/",
+            "note": "Check the provider and exact course level."
+          }
+        ]
+      },
+      {
+        "name": "State drilling permit",
+        "officialScope": "Nationally, recognize the distinction between permission for a well project and individual training records. Texas uses its W-1 workflow and Oklahoma its Form 1000 process for the examples cited here.",
+        "workplaceBoundary": "Employer and regulatory approvals for the work site address a different decision from selecting an individual to cover the console.",
+        "verificationTips": "Ask whether the paperwork in the vacancy is a credential you must bring, a role training record the employer keeps, or a permit the operator handles.",
+        "officialLinks": [
+          {
+            "label": "Texas Railroad Commission: Form W-1 FAQ",
+            "href": "https://www.rrc.texas.gov/about-us/faqs/oil-gas-faq/drilling-permit-application-faqs/",
+            "note": "State drilling permit and permit documents."
+          },
+          {
+            "label": "Oklahoma Corporation Commission: Form 1000 guide",
+            "href": "https://oklahoma.gov/content/dam/ok/en/occ/documents/og/okies/sop-external-user.pdf#page=4",
+            "note": "State application for a well and operator account roles."
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Check two details before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Training access",
+        "question": "What paid exposure or supervised tours does a new crew member get, and who records completion?"
+      },
+      {
+        "label": "Assignment continuity",
+        "question": "If this rig’s contract ends, what happens to the worker’s roster, guaranteed hours and travel costs?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Test the work and the working conditions separately",
+    "summary": "The task choices tell you what you want to practice. The conditions choices tell you what a real offer would have to accommodate. Keep the two lists separate when you compare roles.",
+    "skillsHeading": "Skills to try",
+    "skillsOptions": [
+      {
+        "id": "asset",
+        "label": "Turn a walk-through into a useful note",
+        "summary": "Work with an invented equipment list. Write a short handoff that lets a second reader identify an asset and tell an original observation from a later comment.",
+        "interviewQuestions": [
+          "What information has to appear on the inspection record at this site?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "tour",
+        "label": "Reconcile sources without smoothing them over",
+        "summary": "Use two accounts of a made-up shift and retain each timestamp. Show which entries agree and what you would ask an incoming crew to verify.",
+        "interviewQuestions": [
+          "Who can review discrepancies or amend the tour record?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "repeat",
+        "label": "Practice a short read-back",
+        "summary": "Read an unresolved charge to a partner in plain language, then check whether they can repeat who owns it and what evidence remains open.",
+        "interviewQuestions": [
+          "How does your team acknowledge open issues across a crew change?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "height",
+        "label": "Find out what working at height means here",
+        "summary": "Separate the rig’s assigned elevated work from the title. Check whether the assignment changes with rig configuration or relief coverage.",
+        "interviewQuestions": [
+          "When would I be expected to be on the elevated platform, and how would I learn the role safely?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "relief",
+        "label": "Check the real rotation and relief schedule",
+        "summary": "Write the travel day, tour windows and dates at home into a calendar before discussing pay. Note which periods affect the rest of your household.",
+        "interviewQuestions": [
+          "What shift had to be covered most recently, and how did you choose the relief?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "weather",
+        "label": "Picture the last hour of the shift",
+        "summary": "Consider the exposed and noisy environment, and whether you can still listen carefully and report accurately when tired. Compare the actual site conditions, especially where jobs have the same name.",
+        "interviewQuestions": [
+          "Where are the noisiest and most exposed parts of the role on this rig?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "How does the crew handle a disagreement between two records?",
+      "What does success at the first supervised review look like?"
+    ],
+    "crossTrackNote": "Enjoying equipment observations and enjoying shift coordination can coexist. A well-defined crew position makes clear which activity is the center of the job.",
+    "offlinePrintHint": "Bring your marked conditions and one proposed handoff example to the interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a five-minute tour packet check",
+    "summary": "Choose a role for five minutes. Use only R7, a separate simulated record.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "Desk inputs: ",
+    "publicLinks": [
+      {
+        "label": "IADC Daily Drilling Report field overview",
+        "href": "https://store.iadc.org/product/iadc-daily-drilling-report-form-3t5-english",
+        "note": "Read the public field description. No purchase or download is needed."
+      },
+      {
+        "label": "Pason Reporter and Tour Sheet Exporter",
+        "href": "https://pason.com/products/downloads/",
+        "note": "Public descriptions of the reporting and export functions."
+      }
+    ],
+    "factSummarySegments": [
+      {
+        "text": "Simulated tour record R7, rev. 2, 06:00–14:00 local. The open-item packet has exactly four log lines. A line is traceable if it names both the observer and the observation time."
+      },
+      {
+        "text": "\n\nLine 1: L. Reed, 09:40, mud tank entry. Line 2: S. Chen, 11:10, supply inventory entry. Line 3: J. Ellis, 12:25, derrick entry. Line 4: mud pump P2 note, 13:05, observer blank. The 13:10 console message repeats P2 without a named field observer and is outside the four log lines. There is no recorded P2 review."
+      },
+      {
+        "text": "\n\nThe derrickhand can send an evidence note. The rig manager approves any disposition. The assigned driller records the approved disposition. Render the packet status as open until that disposition is recorded."
+      }
+    ],
+    "taskA": {
+      "title": "Write the derrickhand’s evidence note",
+      "instruction": "Give the current traceable count and the tour reference, identify the missing observation detail and name the field recipient. Record what both designated roles can do next."
+    },
+    "taskB": {
+      "title": "Write the driller’s shift exception",
+      "instruction": "Give the current traceable count and the tour reference, tag the missing detail and explain whether the relay fills it. Give a status and identify who approves and who enters a disposition."
+    },
+    "rubricTitle": "Score your handoff",
+    "rubricHeading": "Four checks for each track",
+    "rubricPassRule": "Choose one track. Pass by meeting the two shared checks and the two checks for your chosen track.",
+    "rubricItems": [
+      "Both: Use the right packet version and tour window, and give the traceable count over the four log lines.",
+      "Both: Identify the missing observer field for P2 and distinguish approval from entry of the disposition.",
+      "Track A: Address the assigned driller and give the equipment ID and original time.",
+      "Track A: Keep the record open while the primary source and disposition remain unresolved.",
+      "Track B: Explain why the separate relay does not supply an observer for the original line.",
+      "Track B: Tell the incoming crew the exception stays open until the driller records the approved disposition."
+    ],
+    "sampleAnswerALabel": "Track A sample answer: ",
+    "sampleAnswerA": "To the assigned driller: R7 rev. 2 covers the 06:00–14:00 local tour. Three of its four log lines have an observer and time. Mud pump P2 is listed at 13:05, but I have no named field observer for that entry. I am sending the original line as evidence and carrying P2 as open. The rig manager approves the disposition and the assigned driller records the approved disposition. I will leave the source question visible in the handoff.",
+    "sampleAnswerBLabel": "Track B sample answer: ",
+    "sampleAnswerB": "Incoming crew: R7 rev. 2 for 06:00–14:00 local has three traceable lines out of four. The 13:05 P2 note is missing its field observer. The separate 13:10 console relay is outside the log-line count and names no field observer, so it does not fill the gap. P2 remains open for your tour until the disposition is recorded. The designated rig manager approves a disposition. As the assigned driller, I can enter the approved disposition when the approval is available."
+  },
+  "tools": {
+    "title": "Pick the tool that fits your next decision",
+    "summary": "Try one action based on the question you are still answering.",
+    "cards": [
+      {
+        "id": "holland-interest",
+        "badge": "Explore interests",
+        "meta": "60 questions",
+        "tone": "accent",
+        "title": "Holland Career Interest Test",
+        "description": "Identify which kinds of activity you want to explore across the six interest dimensions.",
+        "purposeHint": "Use this if practical equipment work is still one of several possibilities.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on the setting, work activities and conditions you want from a career.",
+        "purposeHint": "Use this if rig rotations and crew accountability are central to your choice.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Review another pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two more roles",
+        "description": "Put another pair of career profiles side by side.",
+        "purposeHint": "Use this when an adjacent role such as equipment maintenance is on your list.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare for an interview",
+        "meta": "Career worksheet",
+        "tone": "roleA",
+        "title": "Keep your crew questions together",
+        "description": "Write down the questions you would ask about site training, relief work and rotation.",
+        "purposeHint": "Use this when you have a specific employer to investigate.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual jobs",
+    "profileLinks": [
+      {
+        "label": "Derrick Operators, Oil and Gas",
+        "href": "/en/career/jobs/derrick-operators-oil-and-gas"
+      },
+      {
+        "label": "Rotary Drill Operators, Oil and Gas",
+        "href": "/en/career/jobs/rotary-drill-operators-oil-and-gas"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "entry",
+      "question": "Can I get either job with no oilfield experience?",
+      "answer": "Look for an entry crew job first if you have never worked around a drilling rig. BLS describes on-the-job learning and notes that roustabout work may provide related experience. For a derrickhand path, ask whether entry crew members get supervised exposure to circulation equipment and can review their notes with an experienced hand. For a driller path, ask whether an assistant or relief assignment exists and how the crew decides you can take it. Prior experience operating equipment elsewhere can help frame what you know. The employer still has to check whether it transfers to this rig and crew."
+    },
+    {
+      "id": "height",
+      "question": "Do derrickhands spend the whole shift up in the derrick?",
+      "answer": "Some derrickhand work is at an elevated station and some is around pumps, tanks, supplies and records at other locations. AKITA’s posting illustrates both the monkey board assignment and circulation tasks. The mix depends on the rig and the contractor’s staffing. Ask someone on the actual crew to walk through a shift using a task list rather than estimating how much of the day is spent in a single position. Both workers should understand their training and the site’s arrangements before taking any elevated or machinery-related assignment."
+    },
+    {
+      "id": "compensation",
+      "question": "What changes a derrickhand’s or driller’s pay in a real offer?",
+      "answer": "On an hourly rig job, the base covers paid hours. The rotation and separate lines for premiums, travel and lodging determine how much of the compensation is predictable. For progression, check whether the contractor recognizes a verified circulation assignment, assigned relief coverage or a more complex tour in its rate bands or incentive terms. A pay bump promised vaguely after you start carries little value if the role gives you no supervised access to the work that qualifies. For two comparable offers, put base pay, trainer or relief rate, overtime scenario, reimbursed costs and gaps between tours in the same calendar. A higher rate and fewer paid tours can reverse the ranking."
+    },
+    {
+      "id": "tools",
+      "question": "What can digital tools and AI handle on a drilling crew in 2026?",
+      "answer": "A recorder can collect and display rig measurements, and reporting software can assemble and export work records. Pason documents those functions in its EDR and Reporter materials. That makes it easier for a crew member to inspect two records on the same timeline. The derrickhand still needs to establish the source of a field observation, and the assigned driller still needs to reconcile it with crew accounts. If a workplace tests generated report summaries, compare each named event and timestamp against the retained records before treating the summary as evidence. The reporting documentation gives no basis for measuring AI replacement or turning a generated summary into a safety decision."
+    },
+    {
+      "id": "authority",
+      "question": "If I hold WellSharp, can I work as the driller?",
+      "answer": "The right level of WellSharp can satisfy a course requirement for a specific employer or contract. Check the credential alongside the employer’s authority to assign the work, the actual equipment and the shore or offshore context. The training program defines course audience and assessment and a regulator can distinguish authority over a permitted well from authority over a crew assignment. Texas’s W-1 and Oklahoma’s Form 1000 illustrate project paperwork. Ask the employer who records initial clearance, who can approve relief assignments and whether a different rig would require a separate assessment."
+    },
+    {
+      "id": "rotation",
+      "question": "Is driller a better choice if I want a steadier shift?",
+      "answer": "Judge this by the named crew roster. BLS describes varied schedules and long shifts or time away for some crews, and the driller can carry substantial coordination work even when stationed at the console. A derrickhand opening on a stable rotation may be easier to plan around than a driller opening that relies on relief coverage. Compare nights, travel, guaranteed shifts, time between assignments and relief call expectations. If household logistics matter more than the next title, ask for a recent sample roster with identifying details removed."
+    },
+    {
+      "id": "crossing",
+      "question": "Is a relief driller job the same as a promotion from derrickhand?",
+      "answer": "Relief work is a bridge when the employer assigns real console work under a clear scope and records how the worker was approved. The employer example from AKITA treats relief as an assignment following a competence decision. Read the first set of duties and pay terms: occasional designated coverage and a regular driller vacancy can differ in schedule, crew responsibility and how hours are priced. Ask what evidence qualifies you for a full tour and who verifies the handoff when you are learning."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "duties",
+      "title": "Occupations and examples of crew structure",
+      "links": [
+        {
+          "label": "O*NET: derrick operators, oil and gas",
+          "href": "https://www.onetonline.org/link/details/47-5011.00",
+          "note": "Derrick, pumps, reported job titles and work context."
+        },
+        {
+          "label": "O*NET: rotary drill operators, oil and gas",
+          "href": "https://www.onetonline.org/link/details/47-5012.00",
+          "note": "Drill operation, record work and reported job titles."
+        },
+        {
+          "label": "Unit Drilling: Derrickhand job description",
+          "href": "https://unitcorp.com/wp-content/uploads/2022/03/Derrickhand.pdf#page=1",
+          "note": "Employer example for assigned equipment and reporting to the Driller."
+        },
+        {
+          "label": "AKITA Drilling: field positions",
+          "href": "https://www.akita-drilling.com/careers/field-positions/",
+          "note": "Employer examples of the Derrickhand, Assistant Driller, Driller and Rig Manager."
+        },
+        {
+          "label": "BLS Occupational Outlook Handbook: oil and gas workers",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/oil-and-gas-workers.htm",
+          "note": "Work environment, entry, May 2025 medians and industry outlook."
+        },
+        {
+          "label": "BSEE South Timbalier investigation",
+          "href": "https://www.bsee.gov/sites/bsee.gov/files/southtimbalier-220-panel-report9-8-2015.pdf#page=19",
+          "note": "One offshore crew reporting chain, printed pages 13–14."
+        }
+      ]
+    },
+    {
+      "id": "training",
+      "title": "Training, worksite safety and project permits",
+      "links": [
+        {
+          "label": "OSHA: drilling phase overview",
+          "href": "https://www.osha.gov/etools/oil-and-gas/drilling",
+          "note": "Task-specific training and the job safety analysis."
+        },
+        {
+          "label": "OSHA Outreach Training FAQ",
+          "href": "https://www.osha.gov/training/outreach/faq",
+          "note": "Outreach completion cards and training boundaries."
+        },
+        {
+          "label": "IADC WellSharp accreditation handbook",
+          "href": "https://iadc.org/wp-content/uploads/2023/12/WSP-01_Handbook-SecondEd_rev8.pdf#page=19",
+          "note": "Course levels, audience and assessment."
+        },
+        {
+          "label": "IADC WellSharp approved providers",
+          "href": "https://iadc.org/accreditation/wellsharp/",
+          "note": "Check the provider and exact course level."
+        },
+        {
+          "label": "Texas Railroad Commission: Form W-1 FAQ",
+          "href": "https://www.rrc.texas.gov/about-us/faqs/oil-gas-faq/drilling-permit-application-faqs/",
+          "note": "State drilling permit and permit documents."
+        },
+        {
+          "label": "Oklahoma Corporation Commission: Form 1000 guide",
+          "href": "https://oklahoma.gov/content/dam/ok/en/occ/documents/og/okies/sop-external-user.pdf#page=4",
+          "note": "State application for a well and operator account roles."
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "Pay estimates and working time",
+      "links": [
+        {
+          "label": "U.S. national wage percentiles for derrick operators",
+          "href": "https://www.onetonline.org/link/localwages/47-5011.00",
+          "note": "O*NET republishes 2025 BLS national data; read the hourly United States row."
+        },
+        {
+          "label": "U.S. national wage percentiles for rotary drill operators",
+          "href": "https://www.onetonline.org/link/localwages/47-5012.00",
+          "note": "Read the corresponding hourly United States row for 47-5012.00."
+        },
+        {
+          "label": "BLS May 2025 OEWS survey methods",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4",
+          "note": "Coverage, wage definition and exclusions."
+        },
+        {
+          "label": "U.S. Department of Labor: federal overtime",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay",
+          "note": "Read Requirements and Common Problems for coverage and the workweek."
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Drilling records and reporting tools",
+      "links": [
+        {
+          "label": "IADC Daily Drilling Report field overview",
+          "href": "https://store.iadc.org/product/iadc-daily-drilling-report-form-3t5-english",
+          "note": "Read the public field description. No purchase or download is needed."
+        },
+        {
+          "label": "Pason: Electronic Drilling Recorder",
+          "href": "https://pason.com/products/electronic-drilling-recorder-edr/",
+          "note": "Reconciled data still needs human review. Product page illustrates shared measurements and displays."
+        },
+        {
+          "label": "Pason Reporter and Tour Sheet Exporter",
+          "href": "https://pason.com/products/downloads/",
+          "note": "Public descriptions of the reporting and export functions."
+        }
+      ]
+    }
+  ]
+}

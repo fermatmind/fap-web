@@ -1,0 +1,575 @@
+{
+  "locale": "en",
+  "pairId": "reinforcing-iron-and-rebar-workers-vs-structural-iron-and-steel-workers",
+  "shortTitle": "Reinforcing Iron and Rebar Workers vs. Structural Iron and Steel Workers",
+  "title": "Reinforcing Iron and Rebar Workers vs. Structural Iron and Steel Workers: Reinforce the Concrete or Build the Steel Frame?",
+  "description": "Compare U.S. rebar and structural ironwork by jobsite responsibilities, drawing records, apprenticeship, wages and a short paper revision check.",
+  "authorName": "FermatMind Editorial",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "One crew leaves steel bars or mesh secured in concrete forms. Another joins columns, beams and girders into a steel framework. Choose reinforcing ironwork if you want to build the reinforcement inside concrete and hand it over with clear bar marks and records. Choose structural ironwork if you want to assemble the frame and track its steel members against the drawings. Some apprenticeships teach both crafts. Check what new workers do on their first crew and what the sponsor credits.",
+    "roleA": {
+      "badgeTitle": "Hand off an identifiable reinforcement scope",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Rebar Worker, Reinforcing Ironworker, Rodbuster",
+      "keywords": "Bar list, bar mark, reinforcement tag, inspection record"
+    },
+    "roleB": {
+      "badgeTitle": "Hand off identifiable steel members and scope",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Structural Ironworker, Steel Erector, Field Ironworker",
+      "keywords": "Piece mark, erection drawing, submittal, revision log"
+    },
+    "riasecBoundaryNote": "Both interest profiles rank Holland RCI. That can fit practical work and careful records. The letters do not tell you whether you prefer repetition on a concrete crew, the heights on a steel job or the exact conditions a sponsor will train you for.",
+    "interviewBoundaryTitle": "Ask which crew and drawings the opening actually gives you",
+    "interviewBoundaryQuestions": [
+      "Which work would I do during my first rotation?",
+      "Which person keeps the approved drawings current and who decides how to handle a discrepancy?",
+      "Does the program credit both reinforcing and structural time, and how do I verify which hours count?"
+    ]
+  },
+  "topology": {
+    "title": "Trace drawing approvals where concrete and steel meet",
+    "summary": "On a project that uses both, the reinforcing crew and the steel erection crew can share a work area and schedule. Their documents identify different materials and scopes. Each team needs to know which record can be used for the next authorized decision.",
+    "ariaLabel": "Reinforcement records and structural steel records connect at a concrete-to-steel handoff",
+    "leftZoneTitle": "Concrete reinforcement",
+    "leftSteps": [
+      {
+        "title": "Identify the reinforcing scope",
+        "detail": "A reinforcing drawing and bar list connect each bar mark to the scope being documented. A receiving record or tag can carry a related identifier. Mark an unclear reference before it enters the next report."
+      },
+      {
+        "title": "Keep the inspection information traceable",
+        "detail": "The reinforcement handoff cites the relevant drawing and revision plus the count or record that raised a question. That helps a reviewer understand whether the issue is an open document question or an observation of completed work."
+      },
+      {
+        "title": "Send an exception to the assigned reviewer",
+        "detail": "The worker can report a different bar mark or missing approval source. The project’s authorized reviewer decides what to do with the discrepancy. An approved revision belongs in the project’s record system."
+      }
+    ],
+    "centerZoneTitle": "Two related scopes with separate review records",
+    "upperBridge": {
+      "title": "Reinforcement record",
+      "line1": "Bar mark and approved drawing reference",
+      "line2": "Preserve the source for inspection"
+    },
+    "lowerBridge": {
+      "title": "Structural steel record",
+      "line1": "Piece mark and approved member documents",
+      "line2": "Keep review and downstream decisions traceable"
+    },
+    "rightZoneTitle": "Structural steel",
+    "rightSteps": [
+      {
+        "title": "Tie the member to its document",
+        "detail": "A structural piece mark points to a specific member in the steel documents. The corresponding erection drawing and approved submittal make the field scope identifiable to the next crew."
+      },
+      {
+        "title": "Check which revision the handoff cites",
+        "detail": "A member label can match a packing document while the drawing reference is out of date. Check the record version and report differences before calling the documentation complete."
+      },
+      {
+        "title": "Send the right information to document control",
+        "detail": "Use the project’s agreed review path for an open member or drawing question. The appropriate reviewer or engineer handles technical changes, and the assigned document owner keeps the current approved record traceable."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the crews, records and conditions side by side",
+    "summary": "Ask which project work turns up most in the role, how the crew handles documentation and which physical demands last through an ordinary shift. A broad field ironworker listing can cover more than one type of job.",
+    "roleAColumn": "Reinforcing iron and rebar worker",
+    "roleBColumn": "Structural iron and steel worker",
+    "expandButtonLabel": "Show three more dimensions: Sign-off, Entry path, Work settings",
+    "collapseButtonLabel": "Hide Sign-off, Entry path, Work settings",
+    "hybridRoleNote": {
+      "prefix": "Some sponsors teach both scopes. ",
+      "linkLabel": "Washington Local 86 work processes",
+      "href": "https://www.lni.wa.gov/licensing-permits/apprenticeship/_docs/0141.pdf#page=10",
+      "suffix": " includes reinforcing and structural experience in one program. Ask how the advertised employer assigns rotations."
+    },
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Primary work product",
+        "roleA": "The physical output is steel reinforcement, such as bars or mesh secured in concrete forms. Bar marks and work records identify the reinforcement for the next crew and the project’s inspection. Unclear tags or drawing references stay open in that handoff.",
+        "roleB": "The physical output is a steel frame made from members such as columns, girders and beams. A member mark ties each piece to the relevant drawing or field record. Assignments include building frames, industrial work and bridges. Those records support the separate acceptance decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Working tools and records",
+        "roleA": "Steel bars, mesh and tie wire are material examples. The field records include bar lists, reinforcement drawings and tags. The crew and the inspector may use the same drawing set for different purposes, so check how the team identifies the current revision.",
+        "roleB": "Columns, girders and structural bolts are material examples. Welding and alignment equipment can be part of assigned work. Erection drawings, piece mark lists and packing records help identify the members. The drawing register shows whether the referenced revision is approved or still under review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work conditions and tradeoffs",
+        "roleA": "Reinforcement work can involve repeated bending, handling heavy materials and long stretches outside. Weather and production schedules can affect work pace. Ask how the employer handles task rotation and what kind of work a new employee does during a long stage.",
+        "roleB": "Structural work can involve heights, moving among job locations, working outdoors and coordinating near other crews. If heights or working across changing sites are hard to sustain, ask about assignments in the apprenticeship before committing. Job conditions vary by site and scope.",
+        "defaultVisible": true
+      },
+      {
+        "id": "quality",
+        "dimension": "What a complete handoff establishes",
+        "roleA": "The inspection or project record can trace the reinforcement scope to its bar marks and current approved drawing basis. It shows what was observed and distinguishes an open discrepancy from one with documented disposition.",
+        "roleB": "The steel record identifies the member, drawing revision, supporting documentation and any unresolved issue that travels with it. The person reading the record can follow its provenance without guessing the version or using a freight record as evidence of approval.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Sign-off",
+        "roleA": "A craft worker reports the observed condition or document gap. The project sets who accepts the work, who can revise drawings and who files records. A reported bar mark does not itself authorize a technical change.",
+        "roleB": "The worker prepares and documents the field scope assigned to the crew. Project procedures assign drawing review, technical decision and inspection responsibilities. Employer authorization and training for a specific task can also be separate from approval of the project documents.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry path",
+        "roleA": "California lists a reinforcing program with a minimum age of 18 and high school, GED or equivalent for Local 416. Ask what its assignments and paid training look like, and check other employers rather than treating one registered program as the national rule.",
+        "roleB": "Washington Local 86 registers Ironworker under 47-2221 and includes both reinforcing and structural experience. Its minimum age is 18 and its standard does not list a separate education prerequisite. Other programs can differ, so read the actual recruiting notice.",
+        "defaultVisible": false
+      },
+      {
+        "id": "work",
+        "dimension": "Work settings",
+        "roleA": "A contractor can work on foundations, bridges or building areas where reinforcing work follows stages of concrete construction. Check how the employer handles assignments between phases or after a job ends.",
+        "roleB": "Steel contractors can take building, bridge and industrial work. Ask how often the crew moves, which assignments count for apprentice progression and whether the advertised role is field erection or a different fabrication position.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two sets of project records reach the interface review",
+    "summary": "In this paper scenario, the concrete crew brings a bar list for a completed preparation record. The steel crew brings a piece list for a different part of the same project area. One document identifies an outstanding approval and another cites a superseded revision.",
+    "triggerLabel": "Drawing basis needs review: ",
+    "triggerBody": "The reinforcement report has a bar mark with no reference to an approved update. The steel paperwork identifies a member but cites a drawing version that the revision log marks superseded. The records do not confirm any new acceptance decision.",
+    "triggerCaveat": "The project roles below belong to the example. Jobsite instructions, authority and release conditions come from the actual project.",
+    "rows": [
+      {
+        "stage": "Document the missing reinforcement reference",
+        "roleLabel": "Rebar worker",
+        "tone": "roleA",
+        "verifiedFacts": "The bar list and the record identify the same mark.",
+        "openGaps": "The approved update is absent from the packet.",
+        "actionAndApproval": "The worker logs the missing reference. The reinforcement inspector approves any document disposition and the records coordinator posts the approved note."
+      },
+      {
+        "stage": "Preserve the structural revision gap",
+        "roleLabel": "Structural ironworker",
+        "tone": "roleB",
+        "verifiedFacts": "The piece mark matches the member list and the cited drawing is older.",
+        "openGaps": "The documents do not pair the member with the current approved revision.",
+        "actionAndApproval": "The worker flags the version mismatch. The designated structural reviewer decides the drawing disposition. The steel document controller posts the approved update."
+      },
+      {
+        "stage": "Pass both open items to the correct office",
+        "roleLabel": "Structural ironworker",
+        "tone": "roleB",
+        "verifiedFacts": "The two work areas can be identified without treating the records as interchangeable.",
+        "openGaps": "Acceptance remains unconfirmed.",
+        "actionAndApproval": "Keep the approved decision for each scope with its own review record, and report which item still needs evidence."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What makes the record usable for the next review?",
+    "recoveryAcceptanceCriteria": "Each note identifies the relevant tag or member, current drawing basis, deciding authority and recorded outcome. A deficiency remains open until the relevant source supports a change in status.",
+    "defenseLayerNote": "An identifier can prove that two records refer to the same item. It does not establish current approval or completed inspection. Keep both evidentiary steps traceable."
+  },
+  "payAndCerts": {
+    "title": "Read the full wage ranges and the apprenticeship terms",
+    "summary": "National wage data show overlapping occupations and a modest difference at the median. A job’s apprentice step, location, hours and assignment can matter more to your first-year budget.",
+    "salaryHeading": "National annual wage percentiles and paid training",
+    "salaryBody": "Reinforcing iron and rebar workers’ 75th percentile is $77,320, above the structural iron and steel workers’ median of $62,780. May 2025 U.S. BLS OEWS gives separate detailed rows for reinforcing iron and rebar workers, SOC 47-2171, and structural iron and steel workers, SOC 47-2221. In P10/P25/P50/P75/P90 order, reinforcing annual USD are $43,310/$47,990/$58,970/$77,320/$104,540. Structural annual USD are $44,580/$49,880/$62,780/$82,660/$108,260. Same period, national market and annual units support a median difference of $3,810 for the published occupations. OEWS measures gross straight-time wages for covered employees and excludes overtime premiums, shift differentials and employer benefit costs. The percentiles include workers at different experience levels and cannot price a new apprentice assignment.\n\nAsk for the classification, base hourly rate, hours guaranteed by the actual assignment and any contract or agreement provisions that affect pay. For an apprenticeship, confirm starting rate and written progression, which hours count, and any unpaid time during transitions or between jobs. Ask about any applicable travel or overtime terms and whether the employer pays for training, tools or required qualifications. A completion credential does not establish a particular shift, classroom compensation, or a rate on a specific project.\n\nFor same-city openings at the same level, put the regular and lean months on paper. Include the starting hours, applicable wage steps, likely gaps, out-of-pocket travel, tools, clothing and training costs. Compare five-year cash flow with room for delays in actual work or promotion. Put any university or technical school cost alongside paid work-based learning with aid and fees accounted for. Consider benefits separately and check which requirements must be satisfied before the posted pay scale advances.",
+    "certs": [
+      {
+        "name": "Registered apprenticeship and scope of training",
+        "officialScope": "Sponsors set application and admission standards. California’s Local 416 Field Reinforcing Ironworker program lists age 18 and high school, GED or equivalent. Washington’s Local 86 program registers an Ironworker objective, also lists age 18 and includes both reinforcing and structural experience.",
+        "workplaceBoundary": "A registered program can give progressive paid training and a recognized credential. Graduation, specific site permission and actual job assignments are separate. Confirm credit for the intended work experience rather than assuming a trade label tells you which rotation comes first.",
+        "verificationTips": "Ask about the entry screen, paid hours, wage progression, work rotation and documented credit before taking a similar-sounding position.",
+        "officialLinks": [
+          {
+            "label": "California field reinforcing program",
+            "href": "https://www.dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=11087"
+          },
+          {
+            "label": "Washington registered ironworker standards",
+            "href": "https://www.lni.wa.gov/licensing-permits/apprenticeship/_docs/0141.pdf#page=3"
+          },
+          {
+            "label": "U.S. DOL registered apprenticeship",
+            "href": "https://www.apprenticeship.gov/sites/default/files/DOL_IndFactsheet_Apprenticeship101_v31125.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "name": "Task-specific employer training and authorization",
+        "officialScope": "For covered steel erection activities, OSHA training rules require training by a qualified person as part of the employer’s responsibilities. BLS also identifies voluntary trade certifications that can be valued by employers, depending on duties.",
+        "workplaceBoundary": "Course or apprenticeship completion does not make a worker responsible for drawings, inspection release or every assigned task. Jobsite authority and work responsibilities are distinct from national or local training records.",
+        "verificationTips": "Ask who verifies assignment-specific experience, who provides required training and which roles can approve changes to the site records.",
+        "officialLinks": [
+          {
+            "label": "OSHA steel erection training scope",
+            "href": "https://www.osha.gov/etools/steel-erection/training"
+          },
+          {
+            "label": "BLS ironworker training and certifications",
+            "href": "https://www.bls.gov/ooh/construction-and-extraction/structural-iron-and-steel-workers.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask for a written description of the assignment and its pay",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Apprentice rotation",
+        "question": "How does the program balance reinforcing and structural work, and which hours count toward advancement?"
+      },
+      {
+        "label": "Base pay",
+        "question": "Which wages, hours and travel or training costs belong to the opening on offer?"
+      },
+      {
+        "label": "Review authority",
+        "question": "Who can authorize a new drawing revision or record an inspection decision on this project?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a two-crew drawing register",
+    "summary": "Choose the reinforcement or structural note. Review only the invented paper record and who can update it.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Optional drawing record examples: ",
+    "publicLinks": [
+      {
+        "label": "Nevada DOT submittals and reinforcement review",
+        "href": "https://constructionkb.dot.nv.gov/knowledgebase/topics/construction_manual/contract_administration.htm",
+        "note": "See Shop Drawings for tracking revisions and approval."
+      },
+      {
+        "label": "Caltrans steel drawing authorization records",
+        "href": "https://dot.ca.gov/programs/construction/construction-manual/section-4-55-steel-structures",
+        "note": "See the shop drawing review and approval roles."
+      }
+    ],
+    "factSummaryHeading": "Practice revision register: ",
+    "factSummary": "Register F8, issue 3, 14:25 local. Seven records are due for document review. Reinforcement rows R1 and R2 match their listed approvals. R3 matches its bar tag, but its approval transmittal is missing. Structural rows S1, S2 and S3 match current approvals. S4 cites drawing version 1, but the current basis is version 2.\n\nThe causes of both gaps are unknown. Nothing in this packet establishes inspection acceptance or physical project readiness.\n\nThe rebar worker logs R3. The reinforcement inspector approves the record disposition, and the records coordinator enters it. The structural worker flags S4. The structural reviewer approves the correction, and the steel document controller enters it.",
+    "taskA": {
+      "title": "Reinforcement document exception",
+      "instruction": "Count the matching records and identify the missing approval for R3. State approval and entry roles."
+    },
+    "taskB": {
+      "title": "Structural steel revision exception",
+      "instruction": "Count the matching records and show why S4 stays open. State approval and entry roles."
+    },
+    "rubricTitle": "Check the identification and decision trail",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Use both shared checks plus both checks for your chosen role.",
+    "rubricItems": [
+      "Both: Give the F8 issue and time, and report the five records matching approvals out of seven.",
+      "Both: Keep R3 and S4 open with causes unknown and no assumption of inspection or readiness.",
+      "Track A: Log R3 as a matching bar tag with missing approval transmittal.",
+      "Track A: Give disposition approval to the reinforcement inspector and recording to the records coordinator.",
+      "Track B: Flag S4, citing version 1 in the record and version 2 as the current basis.",
+      "Track B: Give correction approval to the structural reviewer and recording to the steel document controller."
+    ],
+    "sampleAnswerALabel": "Reinforcement document note: ",
+    "sampleAnswerA": "F8 issue 3, 14:25 local. Five of the seven records match approvals. I am noting R3 because the bar tag matches but its approval transmittal is absent. S4 also remains open. Neither gap has a known cause and the packet does not show inspection acceptance or physical readiness. The reinforcement inspector decides the record disposition for R3. The records coordinator posts the approved update. Until that happens, the tag match remains an observation and R3 stays open.",
+    "sampleAnswerBLabel": "Structural revision note: ",
+    "sampleAnswerB": "At 14:25 local, F8 issue 3 shows five matching records out of seven. I am flagging S4. Its record cites drawing version 1, while version 2 is the current basis. R3 also remains open. The causes are unknown, and there is no evidence of inspection acceptance or physical readiness. The structural reviewer decides whether to approve the correction. The steel document controller makes the approved entry. My current note preserves the two versions without changing the designated status."
+  },
+  "checklist": {
+    "title": "Compare your examples and your working conditions separately",
+    "summary": "Start with skills you can point to in a paper example. Ask a real employer which physical, scheduling and supervision conditions the job actually involves.",
+    "skillsHeading": "Examples you can show",
+    "skillsOptions": [
+      {
+        "id": "bar",
+        "label": "Trace a bar mark through a record",
+        "summary": "Show how to locate one scope through the drawing index and tag record, keeping a missing approval visible.",
+        "interviewQuestions": [
+          "How would I know which reference applies to the reinforcement assignment?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "member",
+        "label": "Follow a member through a revision",
+        "summary": "Show how you would keep the member identity constant while comparing two drawing versions.",
+        "interviewQuestions": [
+          "What indicates that a steel drawing has become the approved record?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "handoff",
+        "label": "Explain a discrepancy before it travels",
+        "summary": "Give two sources, the gap, the time and the person who can decide it.",
+        "interviewQuestions": [
+          "Which project record does a foreperson use to send an open issue to the required reviewer?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to weigh",
+    "conditionsOptions": [
+      {
+        "id": "repeat",
+        "label": "Sustain repeated work in a concrete phase",
+        "summary": "Ask about the typical crew task, time on site and how the sponsor and employer rotate assignments.",
+        "interviewQuestions": [
+          "What kind of work can a first rotation involve for a full week?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "height",
+        "label": "Work at the actual elevations and sites expected",
+        "summary": "Ask which sites and duties another day would involve and how supervised training is arranged.",
+        "interviewQuestions": [
+          "Which parts of your apprenticeship involve heights and where do those assignments occur?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "travel",
+        "label": "Plan around jobsite transitions",
+        "summary": "A continuing work relationship can still move through projects and paid schedules. Ask how the employer arranges the next placement.",
+        "interviewQuestions": [
+          "What happens to pay and credited hours when one project ends?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What examples do you expect a new apprentice to be able to explain on paper?",
+      "Which office or reviewer approves a change when the field records disagree?"
+    ],
+    "crossTrackNote": "Liking the same trade tasks does not settle how you feel about a particular site, height, commute or shift pattern. Keep those decisions on a separate line.",
+    "offlinePrintHint": "Write one example plus two practical questions before contacting a sponsor."
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the difference between a rebar worker and a structural ironworker?",
+      "answer": "The main work object differs. Reinforcing workers work with steel that reinforces concrete and can be traced through bar marks and records. Structural ironworkers work with the members that make up a steel frame and use references such as piece marks and erection drawings. On a shared project both teams can be present, but their handoffs and inspection scopes are different."
+    },
+    {
+      "id": "switch",
+      "question": "Can the same apprenticeship lead to both kinds of ironwork?",
+      "answer": "Yes, some programs include both. Washington Local 86 is one example, with reinforcing and structural experience in its registered standard. Other programs specialize, such as the California Local 416 reinforcing path. Ask which rotations happen at the actual employer and whether prior hours count toward your goal."
+    },
+    {
+      "id": "pay",
+      "question": "How do you compare the pay paths before starting?",
+      "answer": "Compare base rate, apprentice step, guaranteed hours, contract terms and documented premiums or benefits. Ask which work scope, hours or verified qualifications enter the next pay decision. If the advertised work would consist mostly of handling or cleanup, check when it gives supervised time in the craft and whether that time counts. For comparable same-city offers, compare regular and lean months with actual travel and tool costs, and keep wage progression tied to the sponsor’s written plan."
+    },
+    {
+      "id": "signoff",
+      "question": "Who approves drawings or signs inspection records?",
+      "answer": "The project assigns technical review and inspection responsibility. An ironworker can name the scope and report what the documents show. The authorized reviewer or inspector makes the relevant decision. A foreperson, document controller and technical reviewer can all touch the record while holding different responsibilities. Ask who owns the particular decision and who records it."
+    },
+    {
+      "id": "automation",
+      "question": "What can digital tools or AI help with in 2026?",
+      "answer": "A document register or model can help locate member marks, compare revision metadata or collect discrepancies. AISC describes authorized uses and review of digital models in structural steel projects. An office tool can index an invented practice record. People still verify the source and what was actually approved. A file viewed for reference cannot stand in for current project authority."
+    },
+    {
+      "id": "fit",
+      "question": "What could make one kind of ironwork a poor fit after a few months?",
+      "answer": "Look at the recurring demands on that crew. Repetitive material handling and bending can dominate your experience in a reinforcing phase. Structural assignments may bring heights or a changing worksite. Ask how your sponsor rotates duties and how long a typical assignment lasts. Assess the actual commute, balance and recovery demands against the conditions you can sustain."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build a bar mark register or a structural drawing file",
+    "summary": "Use the public references to learn the record types. Use your own paper IDs and document versions. Keep measurements, equipment, installation and jobsite actions outside the project.",
+    "tracks": [
+      {
+        "id": "reinforcement",
+        "title": "Reinforcing inspection document file",
+        "badge": "Reinforcement",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the Nevada DOT shop drawing review section. Build a small register of invented bar marks with columns for drawing, revision, tag and reviewer. Leave one transmittal field blank."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a second count sheet and identify which documented tags match the register. Label observations and approval records separately so the source of a discrepancy remains visible."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a reinforcement inspection-document handoff. Cite an open paper item, the reviewer and the record needed to close it. Include no placement or installation criteria."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Give someone the paper packet and ask them to find one tag in the original register, one authorized change and one inspection document still missing."
+          }
+        ]
+      },
+      {
+        "id": "structures",
+        "title": "Structural member document comparison",
+        "badge": "Structural steel",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the Caltrans steel drawing authorization background. Make a versioned index with separate fields for a member mark, an erection drawing and the current approval record."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make three invented delivery records that reference your index. Flag one mismatch between a delivery record and an approved drawing without treating delivery as inspection."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Prepare a structural revision reconciliation. Keep superseded records traceable and state who can approve a proposed correction and who enters that decision."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Give the drawings index and your handoff to a reader. Ask them to identify the current reference and a member whose review remains open."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupations and entry",
+      "links": [
+        {
+          "label": "BLS Ironworkers",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/structural-iron-and-steel-workers.htm"
+        },
+        {
+          "label": "BLS education and training assignments",
+          "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm"
+        },
+        {
+          "label": "California registered reinforcing apprenticeship",
+          "href": "https://www.dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=11087"
+        },
+        {
+          "label": "Washington registered structural and reinforcing experience",
+          "href": "https://www.lni.wa.gov/licensing-permits/apprenticeship/_docs/0141.pdf#page=3"
+        },
+        {
+          "label": "DOL registered apprenticeship factsheet",
+          "href": "https://www.apprenticeship.gov/sites/default/files/DOL_IndFactsheet_Apprenticeship101_v31125.pdf#page=1"
+        },
+        {
+          "label": "OSHA steel erection training",
+          "href": "https://www.osha.gov/etools/steel-erection/training"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "National wage evidence",
+      "links": [
+        {
+          "label": "National reinforcing iron and rebar wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2171.00"
+        },
+        {
+          "label": "National structural iron and steel wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2221.00"
+        },
+        {
+          "label": "BLS May 2025 wage definition",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Drawing and project record examples",
+      "links": [
+        {
+          "label": "Nevada DOT submittal and approval records",
+          "href": "https://constructionkb.dot.nv.gov/knowledgebase/topics/construction_manual/contract_administration.htm"
+        },
+        {
+          "label": "Caltrans steel drawing review",
+          "href": "https://dot.ca.gov/programs/construction/construction-manual/section-4-55-steel-structures"
+        },
+        {
+          "label": "Caltrans reinforcement records",
+          "href": "https://dot.ca.gov/programs/construction/construction-manual/section-4-52-reinforcement"
+        },
+        {
+          "label": "AISC approval documents and digital model use",
+          "href": "https://www.aisc.org/globalassets/aisc/publications/standards/a303-22w.pdf#page=39"
+        }
+      ]
+    }
+  ],
+  "tools": {
+    "title": "Choose what to check next",
+    "summary": "Explore interests, compare conditions, look at a related trade or save questions for an employer or apprentice sponsor.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Explore your work interests",
+        "description": "Compare your interest pattern across work activities.",
+        "purposeHint": "Use if you are comparing several practical construction and inspection roles.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Compare your preferred work setting",
+        "description": "Explore preferences connected to work activities, style and conditions.",
+        "purposeHint": "Use to compare repeated reinforcement work with structural jobsite conditions.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two other roles",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Try a different pair",
+        "description": "Compare two occupations if a job ad uses a different title.",
+        "purposeHint": "Use when the posting describes another trade, such as welding or shop fabrication.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "tone": "neutral",
+        "title": "Keep an interview checklist",
+        "description": "Save the conditions, pay terms and approval questions you want to clarify.",
+        "purposeHint": "Use to keep the sponsor, rotation, pay and document questions together.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Reinforcing Iron and Rebar Workers",
+        "href": "/en/career/jobs/reinforcing-iron-and-rebar-workers"
+      },
+      {
+        "label": "Structural Iron and Steel Workers",
+        "href": "/en/career/jobs/structural-iron-and-steel-workers"
+      }
+    ]
+  }
+}

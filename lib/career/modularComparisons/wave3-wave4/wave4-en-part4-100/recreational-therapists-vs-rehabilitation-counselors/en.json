@@ -1,0 +1,554 @@
+{
+  "pairId": "recreational-therapists-vs-rehabilitation-counselors",
+  "locale": "en",
+  "title": "Recreational Therapists vs. Rehabilitation Counselors: Therapeutic Recreation or Employment Planning?",
+  "shortTitle": "Recreational Therapists vs. Rehabilitation Counselors",
+  "description": "Compare U.S. recreational therapy and rehabilitation counseling by duties, pay, licensure and work conditions. Review a mock intake or plan handoff.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "Someone in rehabilitation wants to return to a favorite leisure activity and explore a way back to work. A recreational therapist addresses participation through recreation as a professional service within a care team. A rehabilitation counselor may help the person choose an employment goal and coordinate the supports toward it. Both can document goals and follow-up, but their plans answer different questions. Compare what you would be responsible for during an appointment and what the next person expects to find in your notes.",
+    "roleA": {
+      "badgeTitle": "Plan and document therapeutic recreation",
+      "riasecLabel": "Holland SIR",
+      "aliases": "Recreation Therapist, Therapeutic Recreation Specialist",
+      "keywords": "Therapeutic recreation, provider referral, treatment plan, progress note"
+    },
+    "roleB": {
+      "badgeTitle": "Plan and coordinate vocational support",
+      "riasecLabel": "Holland SEI",
+      "aliases": "Vocational Rehabilitation Counselor, Rehabilitation Counselor",
+      "keywords": "Informed choice, IPE, employment goal, service referral"
+    },
+    "interviewBoundaryTitle": "Ask how the first year will be supervised",
+    "interviewBoundaryQuestions": [
+      "Who reviews my early treatment documentation, and what balance of scheduled sessions and documentation should I expect?",
+      "Which plans would I draft or sign, and how does your program divide client meetings, provider follow-up and service approval?"
+    ],
+    "riasecBoundaryNote": "Holland letters describe interests. Professional competence, licensure and employment conditions are assessed separately. A similar motivation to help people can lead to very different working days."
+  },
+  "topology": {
+    "title": "Follow a professional referral and an employment goal",
+    "summary": "The two jobs may coexist in rehabilitation settings. The recreational therapist works from an assigned service and its care documentation. The vocational rehabilitation counselor follows the person's chosen employment outcome under the program's rules.",
+    "ariaLabel": "Three recreational therapy stages and three vocational planning stages",
+    "leftZoneTitle": "Therapeutic recreation service",
+    "rightZoneTitle": "Vocational rehabilitation program",
+    "centerZoneTitle": "Person's goals and program boundaries",
+    "upperBridge": {
+      "title": "At entry",
+      "line1": "Authorized referral or accessible planning conversation",
+      "line2": "Identify purpose and decision owners"
+    },
+    "lowerBridge": {
+      "title": "At review",
+      "line1": "Progress documentation or plan evidence",
+      "line2": "Confirm what approvals remain open"
+    },
+    "leftSteps": [
+      {
+        "title": "Confirm the assigned service",
+        "detail": "Some care programs use a provider referral for a specific service. Reading a referral or checking its status is separate from deciding whether treatment is appropriate."
+      },
+      {
+        "title": "Document the professional plan",
+        "detail": "The assigned recreational therapist works within the care team's scope and records the goals and services of therapeutic recreation. Group or individual appointments can serve different purposes within that role."
+      },
+      {
+        "title": "Record progress and handoff",
+        "detail": "Progress documentation explains what the team can verify about participation in the service. The records for a referral, attendance and a care decision retain their different functions."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Elicit the person's goal",
+        "detail": "A vocational counselor works with the person to identify goals, supports and barriers. In state VR, informed choice extends to employment outcome, possible services and providers."
+      },
+      {
+        "title": "Record a plan",
+        "detail": "An Individualized Plan for Employment (IPE) records chosen outcome, services, timeline and progress criteria. The qualified vocational rehabilitation counselor employed by the designated state unit and the eligible person or appropriate representative have named signature roles."
+      },
+      {
+        "title": "Reconcile progress and approvals",
+        "detail": "A provider referral, reply and plan amendment have distinct purposes. The counselor records what is agreed and what is still pending under that program's rules."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work and the responsibility around each service",
+    "summary": "Start with settings, records and the type of follow-up you can sustain. Expand for entry, authority and workplaces.",
+    "roleAColumn": "Recreational Therapists",
+    "roleBColumn": "Rehabilitation Counselors",
+    "expandButtonLabel": "Show three more rows: entry, authority and workplaces",
+    "collapseButtonLabel": "Hide three rows: entry, authority and workplaces",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "What the work produces",
+        "roleA": "A recreational therapist can produce a treatment plan and progress documentation within a clinical or service team. The output needs to tell the next professional what belongs to the assigned service and whether its status has been reviewed. A calendar of leisure activities alone gives too little detail to stand for that work.",
+        "roleB": "A rehabilitation counselor can produce an employment-related plan, provider referral or progress review. The planning work connects what a person wants with which supports the program can arrange. A provider's acknowledgment by itself does not establish consent or prove that a referred service took place.",
+        "defaultVisible": true
+      },
+      {
+        "id": "record",
+        "dimension": "Working tools and documents",
+        "roleA": "Work can involve provider referral records, a treatment plan, progress notes and scheduling and coordination with an interdisciplinary team. How forms are recorded depends on the employer. A read-only intake audit may tell you which document is missing, but it cannot tell you the appropriate clinical action.",
+        "roleB": "Expect work with goal summaries, service referrals and case records. A state vocational rehabilitation program uses an IPE with named responsibilities and a planned timeline. The counselor may review paperwork with agencies or employers within approved scope. A public referral form is a separate object from the underlying signed plan.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "What can make the job hard to sustain",
+        "roleA": "A therapist can move between group and individual work and still need time to record progress after appointments. A hospital, residential program or community site has different schedules and access needs. Check staffing and the time allotted for documentation alongside the direct-service calendar, rather than assuming a recreation job follows public program hours.",
+        "roleB": "A counselor can manage a caseload while following participants over weeks or months. Resource delays and incomplete replies can take attention away from client meetings. The pressure can be substantial even if much of the work is in an office. Ask how time for service follow-up and documentation fits the actual appointment or case schedule.",
+        "defaultVisible": true
+      },
+      {
+        "id": "followup",
+        "dimension": "What remains unresolved",
+        "roleA": "A complete intake packet can be ready for review before a clinician's decision or a service start. The purpose of a progress note is to document what belongs to the plan and what is still open. Staff may have to follow up with different members of a care team rather than concluding that one missing note is evidence of a treatment result.",
+        "roleB": "Informed choice and program review are distinct. A participant might want another provider, but availability, consent and a required plan amendment can still be outstanding. Keep the currently effective version visible and give the next reviewer enough information to see which candidate service is still only a proposal.",
+        "defaultVisible": true
+      },
+      {
+        "id": "transfer",
+        "dimension": "What carries across the jobs",
+        "roleA": "Counseling experience can build listening, written handoffs and care coordination habits. Recreation therapy adds discipline-specific education and supervised experience, plus employer or state credential requirements. Consider observing a professional scope discussion through an approved education pathway before paying for a course that may not meet certification criteria.",
+        "roleB": "Therapeutic recreation can build useful documentation and coordination experience. Vocational counseling adds knowledge of employment services, state program requirements and decision ownership. The ability to conduct an activity session does not show preparation to organize long-term supports or advise an employment program.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and the next hiring gate",
+        "roleA": "BLS describes a bachelor's degree as typical. A VA recruitment example sets approved degree routes and normally requires the CTRS credential, with specified exceptions. A state license can be an additional requirement. Read each program's experience evidence and what gets verified before assuming a general leisure or wellness degree qualifies.",
+        "roleB": "BLS describes a master's degree as typical, with some narrower jobs open at bachelor's level. A named California vocational rehabilitation vacancy required a relevant master's and a graduate counseling theories and techniques course. Check whether the job needs clinical licensure, CRC certification, agency designation or one of several distinct education paths.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Who can approve the service",
+        "roleA": "A recreational therapist's authority is bounded by the assigned role, state rules and the care team's procedures. One person can receive referral paperwork while another role reviews the service. An administrative intake team can record status, while care decisions remain within the assigned professional scope.",
+        "roleB": "A qualified vocational rehabilitation counselor employed by a designated state unit approves and signs the state IPE with the eligible individual or appropriate representative. A service coordinator can record the program's decision or organize a referral without taking over those signatures. A private or community program can use a different workflow.",
+        "defaultVisible": false
+      },
+      {
+        "id": "workplaces",
+        "dimension": "Who employs the role",
+        "roleA": "Hospitals, residential care services or community-based rehabilitation programs can use therapeutic recreation. VA Minneapolis is one named clinical service example. A parks or adaptive recreation vacancy might call for different duties. The setting and assignment show whether the employer is hiring for treatment responsibility or general program access.",
+        "roleB": "State vocational rehabilitation agencies, community organizations and rehabilitation providers may employ counselors or related support positions. An employment planning assignment can differ from a job involving separately regulated mental health counseling. Read the program objective, supervision and expected deliverables before treating two counselor titles as equivalent.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two programs receive different requests in the same week",
+    "summary": "A participant has a referred recreation therapy intake and separately asks about an employment provider. The clinic's intake record has a date problem. The vocational record shows a proposed provider, but the program has not approved that change. Each program keeps its own record and approval process.",
+    "triggerLabel": "Pending reviews: ",
+    "triggerBody": "Both teams can identify the open field. A clinic appointment should not be inferred from a received referral, and a request to explore a provider is not a signed plan amendment.",
+    "triggerCaveat": "This is a simulated team example and has no shared IDs or quantities with the exercise. It does not describe clinical work or authorize any actual referral or disclosure.",
+    "rows": [
+      {
+        "stage": "Check the clinic intake record",
+        "roleLabel": "Recreational therapist",
+        "tone": "roleA",
+        "verifiedFacts": "A referral names the service. Its intake record is missing a required date.",
+        "openGaps": "Intake completion and any later scheduled service remain unconfirmed.",
+        "actionAndApproval": "The therapist flags the missing field for the clinic's intake lead. In this example the lead approves administrative intake status and the assigned coordinator records it. A clinical decision belongs to its own professional process."
+      },
+      {
+        "stage": "Clarify the employment provider request",
+        "roleLabel": "Vocational rehabilitation counselor",
+        "tone": "roleB",
+        "verifiedFacts": "The participant asked for a provider change; the active plan still lists the original provider.",
+        "openGaps": "A substantive change has not taken effect. Its agreement and approval are separate from a provider inquiry.",
+        "actionAndApproval": "The counselor records the request as proposed. For a state IPE provider amendment the eligible person or representative agrees and signs, and the qualified counselor employed by the designated state unit approves and signs. The assigned coordinator enters authorized follow-up after those steps."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Confirm the correct record at each handoff",
+    "recoveryAcceptanceCriteria": "Clinic intake can be recorded as complete only if its administrative approval is documented. State employment paperwork shows the currently effective provider and any fully signed amendment. A note that something was requested does not authorize a service or cross-program disclosure.",
+    "defenseLayerNote": "The staffing record, the participant's agreement and the approval record can exist on different dates. Preserve the distinction when one role asks another for an update."
+  },
+  "payAndCerts": {
+    "title": "Compare overlapping pay and different entry investments",
+    "summary": "Published national wages do not predict individual offers. Compare the cash flow while preparing for each credential and the conditions of the work when employed.",
+    "salaryHeading": "May 2025 U.S. hourly wage distributions",
+    "salaryBody": "The rehabilitation counselor 90th percentile of $37.10 per hour is above the recreational therapist median of $29.79. May 2025 U.S. OEWS hourly P10/P25/P50/P75/P90 wages were $19.71/$24.16/$29.79/$38.43/$48.28 for Recreational Therapists (29-1125) and $16.85/$18.64/$22.52/$28.49/$37.10 for Rehabilitation Counselors (21-1015). Both are detailed occupation rows in the same U.S. release and in dollars per hour. The national median difference is $7.27. The employee survey measures gross straight-time wages as defined by BLS and excludes overtime premiums, shift differentials, employer benefit costs and self-employment. A percentile does not identify a grade, region or credential premium.\n\nA hospital, public agency or community employer can post a pay band, base rate or salary and separate shift or overtime terms. Review whether documentation, employer training or presentation time is included in the paid workday. A government grade may distinguish education and experience at entry. For example, a VA vacancy can describe several grades with their own conditions. Counseling positions in public and community settings can be on different pay systems. Compare the actual required credentials rather than assuming one automatically raises pay.\n\nFor offers at the same career stage and in the same region, compare guaranteed paid weeks and hours, base pay, benefits, reimbursements, any separately eligible payments and workload. Estimate the cost of degree tuition after aid, credential fees, clinical or program placements, travel and reduced paid hours during training. Check how long each route could take to enter a suitable job. Project five years of income and costs with expected hours and alternate paths if a supervised placement or appointment takes longer than planned.",
+    "certs": [
+      {
+        "name": "CTRS and recreational therapist licensure",
+        "officialScope": "NCTRC specifies education, qualifying internship or paid experience and examination for Certified Therapeutic Recreation Specialist certification. Exam eligibility and credential award are distinct. Utah and North Carolina have state licensing rules and exceptions for their named categories.",
+        "workplaceBoundary": "The VA example lists qualifying degree routes and generally a CTRS credential. It specifies exceptions for eligible temporary hires at grades GS-7 and GS-9 and particular grandfathered employees. Those terms describe an employer's appointment, not a national exemption.",
+        "verificationTips": "Confirm the academic path, placement acceptance, credential award and state requirements before paying for a program. Check separate requirements for your target care setting.",
+        "officialLinks": [
+          {
+            "label": "NCTRC certification pathway",
+            "href": "https://nctrc.org/how-to-become-a-ctrs/path-to-professional-certification/"
+          },
+          {
+            "label": "Utah therapeutic recreation licensure application",
+            "href": "https://dopl.utah.gov/wp-content/uploads/2024/12/therapeutic-recreation-specialist.pdf#page=5"
+          },
+          {
+            "label": "North Carolina Recreational Therapy Licensure Act",
+            "href": "https://www.ncleg.gov/enactedlegislation/statutes/html/bychapter/chapter_90c.html"
+          },
+          {
+            "label": "VA example vacancy",
+            "href": "https://www.usajobs.gov/job/895092400"
+          }
+        ]
+      },
+      {
+        "name": "CRC and state vocational program assignment",
+        "officialScope": "The Commission on Rehabilitation Counselor Certification sets education and experience routes plus an exam. A state VR employer can require a degree or defined courses separately. The California vacancy example specified a relevant master's and a graduate counseling theory and techniques course.",
+        "workplaceBoundary": "An individual CRC can support hiring under a particular employer's terms. It does not make the worker a designated state-unit signatory. An IPE approval assignment comes from the program and relevant qualification.",
+        "verificationTips": "Match the job announcement to your education and certification route. Ask which employment plan decisions this posting actually includes.",
+        "officialLinks": [
+          {
+            "label": "CRCC certification eligibility",
+            "href": "https://crccertification.com/get-certified/"
+          },
+          {
+            "label": "California vocational rehabilitation job example",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=492327"
+          },
+          {
+            "label": "Federal state VR plan scope",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title34-vol2/xhtml/CFR-2025-title34-vol2-part361-subpartB-subjectgroup-id621.html"
+          }
+        ]
+      },
+      {
+        "name": "Clinical license and actual services",
+        "officialScope": "Clinical counseling licensure depends on the state and service. New York licenses mental health counseling and protects named titles unless an exemption applies.",
+        "workplaceBoundary": "A role limited to employment services or placement can require other professional and employer qualifications. A recreational therapy license and a mental health counseling credential each have their own scope.",
+        "verificationTips": "Read the work assignment and verify the relevant state rule ahead of committing to a degree or setting. Ask which duties are clinical and which belong to vocational rehabilitation.",
+        "officialLinks": [
+          {
+            "label": "New York mental health counselor requirements",
+            "href": "https://www.op.nysed.gov/professions/mental-health-counselors/license-requirements"
+          },
+          {
+            "label": "BLS rehabilitation counselor entry guide",
+            "href": "https://www.bls.gov/ooh/community-and-social-service/rehabilitation-counselors.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about supervised learning and work grades",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Therapy setting",
+        "question": "Which early appointments are supervised and when is time allotted for the progress documentation?"
+      },
+      {
+        "label": "Vocational program",
+        "question": "Which degree, certification or assigned duties move a worker to another grade and who signs an employment plan?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Check two administrative handoffs on paper",
+    "summary": "Choose one five-minute track at the 9 a.m. review. Use the supplied paper statuses only. Nothing asks you to provide a service or recommend a plan.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Public references on roles and planning: ",
+    "publicLinks": [
+      {
+        "label": "O*NET recreational therapist responsibilities",
+        "href": "https://www.onetonline.org/link/details/29-1125.00"
+      },
+      {
+        "label": "Federal state vocational rehabilitation plan rules",
+        "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title34-vol2/xhtml/CFR-2025-title34-vol2-part361-subpartB-subjectgroup-id621.html"
+      }
+    ],
+    "factSummaryHeading": "Simulated intake and referral logs: ",
+    "factSummary": "A: Clinic log RT-4 covers four referrals. Two have the required referral date and intake lead's approval. R3 has a date but no approval. R4 has a receipt record but no referral date or approval. The intake lead approves administrative acceptance. The coordinator enters the approved status. A complete referral record does not show that a session took place.\n\nB: Vocational log VR-20 lists three outgoing referral drafts tied to an existing signed IPE. P1 has the current plan version attached and permission to send. P2 has the current attachment but no permission. P3 has an earlier attachment and no permission. The vocational counselor approves the document release under the case rules and the assigned coordinator logs only that approved release. No plan amendment is requested.",
+    "taskA": {
+      "title": "Review the referral intake",
+      "instruction": "Count complete and incomplete referrals out of four. Distinguish R3 and R4 and identify who approves and who enters status."
+    },
+    "taskB": {
+      "title": "Review the outgoing referral list",
+      "instruction": "Count ready and held drafts out of three. Identify which two facts are missing across P2 and P3 and who approves and logs a release."
+    },
+    "rubricTitle": "Check your note",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Meet both shared checks and both from your chosen track. All four are needed.",
+    "rubricItems": [
+      "Both: Identify the record and 9 a.m. review time.",
+      "Both: Name the approver and the person who records an authorized decision.",
+      "Track A: Count complete and incomplete items and distinguish the missing data for R3 and R4.",
+      "Track A: Keep service delivery unknown even for complete intake.",
+      "Track B: Count release-ready and held drafts and separate the missing permissions from the stale attachment.",
+      "Track B: Keep the existing IPE active without claiming a new plan."
+    ],
+    "sampleAnswerALabel": "Therapy intake note: ",
+    "sampleAnswerA": "At 9 a.m., RT-4 has two of four referrals complete for intake and two of four incomplete. R3 has a date with no intake approval. R4 shows receipt but has no referral date or approval. The intake lead decides administrative acceptance and the coordinator records approved status. Leave both referrals incomplete. For the two complete referrals, the paperwork does not show any session start or delivery. Those outcomes remain unknown in this snapshot.",
+    "sampleAnswerBLabel": "Employment referral note: ",
+    "sampleAnswerB": "At 9 a.m., VR-20 has one of three referral drafts ready for release, P1, and two of three held. P2 has the current IPE attachment but lacks permission to send. P3 needs the current attachment and release permission. The vocational counselor approves any document release and the coordinator logs only an approved release. Neither held referral can be sent from this packet. The existing signed IPE remains active. This review does not propose or approve a plan amendment."
+  },
+  "checklist": {
+    "title": "Check your paperwork skills and preferred working conditions",
+    "summary": "Decide what kind of work you can demonstrate and which aspects of the working day you want to ask about. Keep the two judgments separate.",
+    "skillsHeading": "Documentation habits you can test",
+    "skillsOptions": [
+      {
+        "id": "intake",
+        "label": "Keep referral receipt and service status separate",
+        "summary": "Check which fields support administrative intake and which decisions belong to qualified team members.",
+        "interviewQuestions": [
+          "Which intake notes get checked before new staff document an appointment?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "plan",
+        "label": "Tie a referral to a goal",
+        "summary": "State the plan version and a concrete service follow-up without treating either as a new approval.",
+        "interviewQuestions": [
+          "How are approved plans and provider replies organized in this job?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "limits",
+        "label": "Document uncertainty before a handoff",
+        "summary": "Identify the item that lacks approval or evidence and keep its cause open.",
+        "interviewQuestions": [
+          "Who reviews work when something in a service note is incomplete?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Workplace conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "care",
+        "label": "Balance scheduled sessions and review time",
+        "summary": "Ask about appointment mix, team coordination, and when documentation happens in the schedule.",
+        "interviewQuestions": [
+          "Does a therapist have regular time for case review and progress notes?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "case",
+        "label": "Follow a vocational goal over several months",
+        "summary": "Consider whether you want to organize service options and follow up with providers when replies take time.",
+        "interviewQuestions": [
+          "Which staff share follow-up in a high-caseload week?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "training",
+        "label": "Have structured feedback before responsibility expands",
+        "summary": "Compare the time for supervised learning and who validates new assignments.",
+        "interviewQuestions": [
+          "How will my first report or plan be checked?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which records are reviewed before sharing?",
+      "What part of the first month is supervised?"
+    ],
+    "crossTrackNote": "Being ready to write a strong note does not establish readiness to provide a professional service. Use each list to guide the next career question.",
+    "offlinePrintHint": "Bring one document question and one scheduling concern to the interview."
+  },
+  "tools": {
+    "title": "Choose what to explore after this comparison",
+    "summary": "Use one tool that matches the question you still need answered.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "title": "Explore what kinds of help interest you",
+        "description": "Compare activities you find engaging.",
+        "purposeHint": "Use while choosing a family of roles.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "tone": "neutral"
+      },
+      {
+        "id": "career",
+        "badge": "Work setting",
+        "meta": "94 questions",
+        "title": "Check your preferences for a working day",
+        "description": "Explore activities, style and work conditions.",
+        "purposeHint": "Use if both professions appeal but the settings differ.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "tone": "accent"
+      },
+      {
+        "id": "compare",
+        "badge": "Two jobs",
+        "meta": "Career comparison",
+        "title": "Compare another pair of roles",
+        "description": "Explore two other occupations you have identified.",
+        "purposeHint": "Use when you have two specific names.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "tone": "neutral"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "title": "Save your education and scope questions",
+        "description": "Record the role duties, training and decisions you still need to check.",
+        "purposeHint": "Use when preparing for a conversation.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet",
+        "tone": "neutral"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Recreational Therapists",
+        "href": "/en/career/jobs/recreational-therapists"
+      },
+      {
+        "label": "Rehabilitation Counselors",
+        "href": "/en/career/jobs/rehabilitation-counselors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "purpose",
+      "question": "Are recreational therapy and rehabilitation counseling the same type of rehabilitation?",
+      "answer": "Therapeutic recreation can be part of a care plan for participation and functioning. A rehabilitation counselor can guide employment and other participation planning around barriers and resources. They can share an interest in helping someone participate, but review different goals and documents. Ask what the role is expected to plan, deliver and review."
+    },
+    {
+      "id": "pay",
+      "question": "How do I compare an employed recreational therapist offer and a counselor offer?",
+      "answer": "Start with guaranteed salary or hours and show any overtime, shift payments and benefits separately. A public or healthcare employer can use grade criteria, while a community employer can set another range based on its job scope. For advancement, ask when your role owns documentation, plan development or supported service review. A job with little chance to work under a qualified reviewer can limit your evidence of growth. Compare written offers in the same place and career stage after adding tuition, credential costs, placement hours and travel."
+    },
+    {
+      "id": "credentials",
+      "question": "Does CTRS or CRC clear every job using one of these titles?",
+      "answer": "CTRS and CRC establish two different professional credentials against different certifier requirements. State permission and the employer's job entry rules still matter. A VA recreation therapist announcement may have requirements or limited exceptions for specific grades. A state VR signature assignment depends separately on the role and program, even where a candidate holds CRC."
+    },
+    {
+      "id": "setting",
+      "question": "Which job has more client-facing time?",
+      "answer": "Recreational therapy can involve scheduled sessions, team meetings and records. Rehabilitation counseling can combine conversations about goals, coordination and referral follow-up. Compare the actual weekly schedule, caseload and time for documentation. Take the job whose mix you can sustain rather than assuming every setting uses the same split."
+    },
+    {
+      "id": "authority",
+      "question": "Does an approved referral mean a treatment or employment plan starts immediately?",
+      "answer": "A referral opens a specific process. Administrative acceptance, professional planning, program approval and scheduling can be separate. For a state IPE the participant or representative and a qualified counselor employed by the designated state unit have explicit signature functions. A clinic's intake status cannot settle a vocational plan question, or vice versa."
+    },
+    {
+      "id": "automation",
+      "question": "What can case software or AI help with in 2026?",
+      "answer": "General case software can organize record fields, queues and review status. Microsoft documents those capabilities for case management. The therapy team still checks professional requirements and documentation, and the vocational program still verifies the person's choices and signatures. A tool with a status field cannot determine appropriate care or release a plan. Real data require approved systems and sharing rules."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "Occupations and employer examples",
+      "links": [
+        {
+          "label": "O*NET recreational therapists",
+          "href": "https://www.onetonline.org/link/details/29-1125.00"
+        },
+        {
+          "label": "O*NET rehabilitation counselors",
+          "href": "https://www.onetonline.org/link/details/21-1015.00"
+        },
+        {
+          "label": "BLS Recreational Therapists",
+          "href": "https://www.bls.gov/ooh/healthcare/recreational-therapists.htm"
+        },
+        {
+          "label": "BLS Rehabilitation Counselors",
+          "href": "https://www.bls.gov/ooh/community-and-social-service/rehabilitation-counselors.htm"
+        },
+        {
+          "label": "VA Minneapolis therapeutic recreation services",
+          "href": "https://www.va.gov/minneapolis-health-care/health-services/recreation-and-creative-arts-therapy/"
+        },
+        {
+          "label": "VA recreation therapist vacancy",
+          "href": "https://www.usajobs.gov/job/895092400"
+        },
+        {
+          "label": "California state vocational counselor vacancy",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPostingPrint.aspx?jcid=492327"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "National payroll and credential sources",
+      "links": [
+        {
+          "label": "May 2025 national recreational therapist wages",
+          "href": "https://www.onetonline.org/link/localwages/29-1125.00"
+        },
+        {
+          "label": "May 2025 national rehabilitation counselor wages",
+          "href": "https://www.onetonline.org/link/localwages/21-1015.00"
+        },
+        {
+          "label": "May 2025 OEWS wage coverage",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "NCTRC certification path",
+          "href": "https://nctrc.org/how-to-become-a-ctrs/path-to-professional-certification/"
+        },
+        {
+          "label": "NCTRC certification standards",
+          "href": "https://nctrc.org/wp-content/uploads/CertificationStandards.pdf#page=11"
+        },
+        {
+          "label": "Utah therapeutic recreation specialist application",
+          "href": "https://dopl.utah.gov/wp-content/uploads/2024/12/therapeutic-recreation-specialist.pdf#page=5"
+        },
+        {
+          "label": "North Carolina recreational therapy law",
+          "href": "https://www.ncleg.gov/enactedlegislation/statutes/html/bychapter/chapter_90c.html"
+        },
+        {
+          "label": "CRCC certification",
+          "href": "https://crccertification.com/get-certified/"
+        },
+        {
+          "label": "New York mental health counselor licensure",
+          "href": "https://www.op.nysed.gov/professions/mental-health-counselors/license-requirements"
+        }
+      ]
+    },
+    {
+      "id": "workflow",
+      "title": "Plan and administrative record sources",
+      "links": [
+        {
+          "label": "Federal state vocational rehabilitation plan requirements",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title34-vol2/xhtml/CFR-2025-title34-vol2-part361-subpartB-subjectgroup-id621.html"
+        },
+        {
+          "label": "Texas VR provider referral form",
+          "href": "https://www.twc.texas.gov/sites/default/files/vr/forms/vr5000-twc.pdf#page=1"
+        },
+        {
+          "label": "Microsoft case management features",
+          "href": "https://learn.microsoft.com/en-us/dynamics365/customer-service/overview-cases"
+        }
+      ]
+    }
+  ]
+}

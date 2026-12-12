@@ -1,0 +1,623 @@
+{
+  "pairId": "plumbers-pipefitters-and-steamfitters-vs-recreational-vehicle-service-technicians",
+  "locale": "en",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "title": "Plumbers, Pipefitters, and Steamfitters vs. RV Service Technicians: Follow the System or the Vehicle?",
+  "shortTitle": "Plumbers, Pipefitters, and Steamfitters vs. RV Service Technicians",
+  "description": "Compare U.S. plumbing, pipefitting and steamfitting with RV service. See how assignments, inspection records, training and paid hours differ.",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A campground guest reports a problem with the water hookup. The campground needs someone to account for the service at the site, and the RV shop needs a separate record for the vehicle. On the plumbing and fitting side, the work follows the piping system through a building or industrial facility. As a recreational vehicle service technician, the work follows a coach or trailer and the systems on its repair order. Plumbing service, industrial pipefitting and steamfitting are distinct tracks within the first occupation. If you like hands-on work in either setting, compare whether you want to understand one fixed system in depth or follow several kinds of problems through one vehicle record.",
+    "roleA": {
+      "badgeTitle": "Take responsibility for a piping scope",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Service Plumber, Pipefitter, Steamfitter",
+      "keywords": "Approved plan, isometric, permit and inspection record"
+    },
+    "roleB": {
+      "badgeTitle": "Follow the coach through service",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Recreational Vehicle Technician, RV Technician, Service Technician",
+      "keywords": "Vehicle record, repair order, pre-delivery inspection"
+    },
+    "interviewBoundaryTitle": "Find out which record you would own",
+    "interviewBoundaryQuestions": [
+      "Is the first-year assignment building service, construction or industrial piping, and who verifies the hours and the work I can take on?",
+      "Will my first assignments be pre-delivery checks or customer repair orders, and who handles customer consent and any warranty authorization?"
+    ],
+    "riasecBoundaryNote": "The roles share a Holland RCI interest pattern in FermatMind’s vectors. Compare the actual duties you would enjoy and the training or authorization those duties require."
+  },
+  "topology": {
+    "title": "Two work records for the same complaint",
+    "summary": "A complaint spans a campground and a vehicle. The assigned trade and shop each need a clear work boundary before either can account for what was done.",
+    "ariaLabel": "Piping scope and vehicle repair order shown as separate workflows",
+    "leftZoneTitle": "Fixed property and piping",
+    "leftSteps": [
+      {
+        "title": "Find the system in scope",
+        "detail": "Match the address, system and assignment. On a permitted project where plans apply, work from the approved drawing and permit record. Industrial fitting may center on an isometric drawing and designated line."
+      },
+      {
+        "title": "Document what is open",
+        "detail": "If the location or scope differs from the issued documents, enter the observation and send it to the project role that handles changes. Keep the observation linked to the identified part of the system."
+      },
+      {
+        "title": "Leave the inspection trail",
+        "detail": "Turn over the site work record and any review, inspection or acceptance record required by the assignment. Identify the approved scope and the work still under review."
+      }
+    ],
+    "centerZoneTitle": "Campground interface",
+    "upperBridge": {
+      "title": "At intake",
+      "line1": "Site location and vehicle identifier",
+      "line2": "The symptom alone leaves the cause open"
+    },
+    "lowerBridge": {
+      "title": "At handoff",
+      "line1": "Site disposition and shop disposition",
+      "line2": "Each has its own authority"
+    },
+    "rightZoneTitle": "Coach or trailer",
+    "rightSteps": [
+      {
+        "title": "Create the repair order",
+        "detail": "Record which vehicle arrived and what the owner reported. The vehicle identification number (VIN), model information and vehicle or component documents let the shop keep its records straight."
+      },
+      {
+        "title": "Clarify the authorized work",
+        "detail": "Keep any added request or pending approval visible in the repair order. A service advisor may document consent or track a separately handled warranty claim. The technician records the technical evidence for the assigned line."
+      },
+      {
+        "title": "Share the service outcome",
+        "detail": "State what the shop completed and which lines remain open. A pre-delivery review, a warranty decision and a customer repair can use separate records or owners."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What your shift looks like in each occupation",
+    "summary": "Start with the outcomes, workplaces, documents and drawbacks. Expand for approval, entry and scheduling.",
+    "roleAColumn": "Plumbers, Pipefitters, and Steamfitters",
+    "roleBColumn": "Recreational Vehicle Service Technicians",
+    "expandButtonLabel": "Show three more rows on approval, entry and scheduling",
+    "collapseButtonLabel": "Hide approval, entry and scheduling",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "What you hand over",
+        "roleA": "Building service can end with a service ticket tied to a fixture, water line or drain. Construction or plant work can end with a documented stretch of a system ready for further review. The reader needs enough detail to identify the area and understand what counts as complete.",
+        "roleB": "The service record follows the coach. It identifies the work assigned, labor and parts recorded, and unresolved issues to explain at handback. A pre-delivery inspection presents a different handoff, with items that need review before delivery rather than a complaint already authorized for paid repair.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tracks",
+        "dimension": "Where the jobs branch",
+        "roleA": "A residential service plumber moves between occupied buildings. New construction puts you alongside other trades, working to a project schedule. Pipefitters and steamfitters may work for industrial contractors or facility teams with their own documentation and acceptance roles. Ask which of those tracks the opening serves.",
+        "roleB": "Dealer openings can focus on pre-delivery inspection, customer work or a split between them. A shop might pair a technician with a service advisor or have one position cover several functions. Ask about vehicle types, systems included in the opening and how the shop routes specialist work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and documents",
+        "roleA": "Building work may be organized around plan sheets, permits and inspections. Plant piping can rely on an isometric, line identifier and turnover record. Hand tools and measuring tools are part of trade work, but at handoff the drawing and record should tell someone which section you were assigned.",
+        "roleB": "Technicians may see the VIN or unit number, model documentation, parts catalog, repair order and pre-delivery checklist. The dealer management system can gather records by unit and work line. A prior note belongs with the right coach and job even if the same component is present on another make or model.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "What can wear you down",
+        "roleA": "Lifting, awkward building access and travel between sites can all come with plumbing jobs. Construction or process work can also involve jobsite coordination and periods of intense demand. Someone comfortable on a planned install may be less comfortable taking urgent service calls in occupied buildings.",
+        "roleB": "A coach is a compact workspace. A shop can have awkward access, interruptions from parts or approval questions and cases that move between bays. Decide whether you can keep several open records straight when the schedule changes. Ask how handback commitments are set when a part or decision is late.",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "Who approves a scope change",
+        "roleA": "The worker identifies the discrepancy and routes it. The project’s designated office handles document approval; the inspector or agency handles the required inspection decision. A trade credential, an assignment and authority to revise a project document cover different decisions.",
+        "roleB": "The customer or an authorized person may be responsible for approving changes in a covered transaction. A warranty administrator can decide a coverage question within its own process. A technician’s work note can support both decisions while leaving the approved line and service release to their designated owners.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Where entry paths diverge",
+        "roleA": "A high school diploma or equivalent and a multi-year apprenticeship are a typical starting route in BLS guidance. Supervised hours and exams matter for plumber licensing in states that require them. A fitting vacancy may require a different program or qualification, so ask which hours and credentials actually count.",
+        "roleB": "O*NET puts RV service in a preparation zone where high school or a GED is usual, with exceptions. Pre-delivery work is one route into an employer’s service department. The RV Technical Institute describes inspection as Level 1 and diagnostics as Level 2, an industry pathway separate from task-specific legal requirements.",
+        "defaultVisible": false
+      },
+      {
+        "id": "scheduling",
+        "dimension": "The schedule behind the job",
+        "roleA": "A fixed maintenance assignment, a variable construction job and a service route can pay for different kinds of time. Find out how an employer handles callouts, gaps between projects and travel. Apprentices should also know who records supervised hours and when they can progress to the next wage step.",
+        "roleB": "Scheduled shop hours can differ from payable job hours on a written flat-rate plan. Compare how an employer handles wait time, training and disputed or repeat work. Find out whether the shop has an hourly guarantee and whether pre-delivery assignments are paid differently from customer jobs.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The facilities ticket and the coach ticket stay open for different reasons",
+    "summary": "In this simulated handoff, a guest at Juniper Camp reports a water problem near Bay North. The site ticket identifies the fixed pedestal, while a shop ticket records the same guest’s concern about a coach. The report has no evidence that establishes the cause.",
+    "triggerLabel": "Two records need decisions: ",
+    "triggerBody": "A proposed site sketch moves the recorded boundary. The site lead has not issued it. The repair order identifies the coach, but a proposed additional line awaits customer consent. Neither record shows that the other team has cleared anything.",
+    "triggerCaveat": "The decision roles below apply to this paper case. A real project or shop uses its own designated approval and inspection process.",
+    "rows": [
+      {
+        "stage": "Fixed-site handoff",
+        "roleLabel": "Plumbers, Pipefitters, and Steamfitters",
+        "tone": "roleA",
+        "verifiedFacts": "The site ticket identifies the pedestal and the last issued scope record for Bay North.",
+        "openGaps": "The sketch is a proposal. The report does not show which system caused the problem.",
+        "actionAndApproval": "The site worker files the discrepancy. The designated site approver decides the revision, and the project document coordinator records it after approval. The responsible inspector handles any separately required inspection disposition."
+      },
+      {
+        "stage": "Vehicle work-order handoff",
+        "roleLabel": "Recreational Vehicle Service Technicians",
+        "tone": "roleB",
+        "verifiedFacts": "The vehicle is identified and the additional work request is recorded as pending.",
+        "openGaps": "The proposed repair line lacks customer consent and no warranty decision appears.",
+        "actionAndApproval": "The technician documents the open line. The customer decides on the additional work and the service advisor records that decision. The shop’s designated release owner verifies the record before closing the order."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What another shift needs to verify",
+    "recoveryAcceptanceCriteria": "Identify the issued site record and the owner of any revision. The repair order names the coach and distinguishes the existing authorization from the additional request. Both documents give a dated decision or a named person who still owes one. Neither attributes the report to a system without evidence.",
+    "defenseLayerNote": "A site approval covers its own scope. Customer consent covers the approved repair line. Keep the two approvals visible so a shared complaint cannot silently expand either assignment."
+  },
+  "payAndCerts": {
+    "title": "Read the wage spread, then compare the training and pay plans",
+    "summary": "The piping group has a higher national middle point. Entering the trade and getting the hours needed to reach that point are separate questions.",
+    "salaryHeading": "May 2025 U.S. hourly employee wage percentiles",
+    "salaryBody": "The U.S. piping-group median is $30.67 per hour, just below the $30.72 75th percentile for RV service. The May 2025 OEWS hourly figures at the 10th, 25th, 50th, 75th and 90th percentiles were $21.22, $24.13, $30.67, $40.92 and $52.13 for the combined Plumbers, Pipefitters, and Steamfitters occupation (47-2152), and $17.37, $21.59, $25.00, $30.72 and $37.48 for Recreational Vehicle Service Technicians (49-3092). Both are detailed U.S. occupation rows from the same release, so the $5.67 median difference is comparable nationally. The first row combines three trades and provides no separate medians for those titles. The survey covers employees’ straight-time gross wages and leaves out overtime premiums, shift differentials and employer benefit costs.\n\nA piping apprenticeship can offer paid hours at a scheduled trainee rate, with progression tied to a program or agreement. Compare tool, instruction and credential costs along that path. An RV shop may have an hourly or guaranteed plan, or count eligible jobs under a flat-rate plan. Where the plan credits labor by job, compare credited hours with clock hours and account for time spent waiting for a part, training or handling a return. The advertised job-hour rate alone is insufficient for budgeting.\n\nFor same-city, same-level offers, compare a full year of paid hours and written guarantees, with variable hours and premiums in a separate scenario. Deduct unreimbursed tools, travel, exams and tuition and list benefits separately. For the first five years, put each written wage step or offer change in the correct year. Include unpaid course time, borrowing costs if needed and the time it takes to reach paid work. Your five-year total depends on how much work you are paid for in each year, as well as your hourly rate by the fifth year.",
+    "certs": [
+      {
+        "name": "Plumber trainee certificate and state credentials",
+        "officialScope": "States and localities regulate covered plumbing work. Washington’s supervised entry path starts with a plumber trainee certificate. Its journey-level PL01 path requires at least four years and 8,000 hours as a trainee under a certified journey-level plumber. At least two years and 4,000 of those hours must be in commercial or industrial installations.",
+        "workplaceBoundary": "A trainee credential does not substitute for a journey credential or approval to alter a project. The Texas Tradesman Plumber-Limited license allows work on one- or two-family dwellings under a Responsible Master Plumber. The board requires direct supervision by a licensed Journeyman or Master Plumber for work involving other structures. Neither sample defines every pipefitting or steamfitting job.",
+        "verificationTips": "Check the regulator’s current scope and ask which category the opening requires. Confirm who supervises and records your qualifying hours and whether the employer supports moving into the next credential tier.",
+        "officialLinks": [
+          {
+            "label": "Washington plumber certification",
+            "href": "https://www.lni.wa.gov/licensing-permits/plumbing/plumber-certification/"
+          },
+          {
+            "label": "Washington plumber trainee certificate",
+            "href": "https://lni.wa.gov/licensing-permits/plumbing/plumber-certification/plumber-trainee"
+          },
+          {
+            "label": "Texas Tradesman Plumber-Limited scope",
+            "href": "https://tsbpe.texas.gov/license-types/tradesman/"
+          }
+        ]
+      },
+      {
+        "name": "RV Technical Institute industry credential",
+        "officialScope": "The RV Technical Institute labels Level 1 Inspection and Level 2 Diagnostics. Its FAQ describes the certification and testing route. Employers can use these to describe their training or hiring targets.",
+        "workplaceBoundary": "A training credential can signal preparation for a service stage. A shop still assigns the work, and particular tasks can require other qualifications. A pre-delivery job description does not represent the entire occupation.",
+        "verificationTips": "Find out which level the vacancy requests, what the shop covers and what duties are assigned after training. Review the current level and exam descriptions before paying for a course.",
+        "officialLinks": [
+          {
+            "label": "RVTI training levels",
+            "href": "https://www.rvti.org/career-path/training-levels"
+          },
+          {
+            "label": "RVTI certification questions",
+            "href": "https://www.rvti.org/faqs"
+          },
+          {
+            "label": "Pre-delivery service role sample",
+            "href": "https://recruiting.paylocity.com/recruiting/jobs/Details/3926785/RV-Value-Mart-Inc/RV-Service-Technician-Pre-Delivery-Inspection"
+          }
+        ]
+      },
+      {
+        "name": "Separate permissions for covered RV specialty work",
+        "officialScope": "Texas Railroad Commission distinguishes company licensing from individual certification for covered LP-gas activities. Its company list includes an RV installer and repairer license category. This is a state and activity example.",
+        "workplaceBoundary": "A generic RV service title does not identify what the person or company is authorized to do. Check the covered activity and company assignment before assuming a license category carries across all work or into another state.",
+        "verificationTips": "If a vacancy includes propane-related work, ask what the employer assigns, what it refers out and which credential authority it uses. Keep the industry training designation separate from the specific authorization.",
+        "officialLinks": [
+          {
+            "label": "Texas LP-gas certification and company licensing",
+            "href": "https://www.rrc.texas.gov/alternative-fuels/liquefied-petroleum-gas-propane/certification-and-company-licensing/"
+          },
+          {
+            "label": "Texas LP-gas company categories",
+            "href": "https://www.rrc.texas.gov/alternative-fuels/liquefied-petroleum-gas-propane/certification-and-company-licensing/licenses/categories/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask for the evidence behind a first-year offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Piping apprenticeship",
+        "question": "Which hours earn my current wage, who signs qualifying experience and what triggers the next wage step?"
+      },
+      {
+        "label": "RV service shop",
+        "question": "How does payroll treat waiting, repeat visits, training and work listed on the repair order? Can I compare that with a regular week on the clock?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate skills from the working day",
+    "summary": "Mark one skill you want to demonstrate and one condition you want to verify. Bring the matching questions to an interview.",
+    "skillsHeading": "Skills you can demonstrate",
+    "skillsOptions": [
+      {
+        "id": "drawing",
+        "label": "Trace an observation to the current drawing",
+        "summary": "Write a scope note that identifies a plan revision, location and decision owner.",
+        "interviewQuestions": [
+          "Can you describe an instance when you noticed a drawing or order revision problem?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "order",
+        "label": "Keep the vehicle and work line together",
+        "summary": "Make a service record whose observations remain tied to one coach and one assigned line.",
+        "interviewQuestions": [
+          "How did you identify which work order should carry the new information?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "hold",
+        "label": "Record a hold clearly",
+        "summary": "Separate what was observed, what remains unknown and what someone has approved.",
+        "interviewQuestions": [
+          "What did you leave open for the next shift and who had to decide?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "travel",
+        "label": "Site travel and project peaks",
+        "summary": "The work can move from a planned install to urgent work or between project locations.",
+        "interviewQuestions": [
+          "How much notice is given for a callout or reassignment?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "shop",
+        "label": "Multiple cases across a service day",
+        "summary": "A bay schedule can change when a part or approval is late. See how the shop redistributes the time.",
+        "interviewQuestions": [
+          "How are held vehicles, stalled work and promised pickup times managed?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "training",
+        "label": "Protected training time",
+        "summary": "Make sure you know when you can study, what time is paid and which duties change after training.",
+        "interviewQuestions": [
+          "Does the employer provide hours or reimbursement for preparation and credential renewal?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Can you show a blank work record used for a new hire’s first assignment?",
+      "When the assigned scope changes, who is the first person to contact and where does the final approval go?"
+    ],
+    "crossTrackNote": "The same documentation skill can travel across roles; tolerating the schedule or workplace needs its own evidence.",
+    "offlinePrintHint": "Put your chosen questions in the interview worksheet."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes: audit a campground handoff",
+    "summary": "Pick one track and write a brief paper handoff. The public examples show document types. The simulated packet has all facts needed to score your answer.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Public record examples: ",
+    "publicLinks": [
+      {
+        "label": "Minnesota plumbing plan review questions",
+        "href": "https://www.dli.mn.gov/business/get-licenses-and-permits/plumbing-plan-review-frequently-asked-questions",
+        "note": "See the discussion of approved plans and the report on plans."
+      },
+      {
+        "label": "California repair estimates and authorization",
+        "href": "https://www.bar.ca.gov/wir",
+        "note": "See the sections on estimate, authorization and additional authorization for covered vehicle transactions."
+      }
+    ],
+    "factSummaryHeading": "Paper handoff packet: ",
+    "factSummary": "Pine Loop packet R4, 14:40 local. It has four record lines. F1 is the campground pedestal location note on issued drawing D3 and is matched. F2 has only a draft location change on D4, with no approval. V1 is a matched service intake for coach U8. V2 requests a new line on repair order 12 for U8; customer approval is missing.\n\nOnly F1 and V1 are matched. The two remaining lines are open. A site reviewer must approve the new drawing before the permit coordinator records it. The RV customer decides whether to authorize the added line. The service advisor records consent if given; the technician can update the open question now. The site note writer can log F2 now. The reason for the reported problem and the warranty decision are unknown.",
+    "taskA": {
+      "title": "A. Site record note",
+      "instruction": "Give the count and identify the current location record. Route the draft change and keep the site and vehicle findings separate."
+    },
+    "taskB": {
+      "title": "B. RV service note",
+      "instruction": "Give the count and identify the work order and open authorization. Record what can be done now and who takes the next action."
+    },
+    "rubricTitle": "Check the handoff",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "For your chosen track, meet the two shared checks and the two checks for that track.",
+    "rubricItems": [
+      "Both: Include packet, time and the fraction of all record lines still open.",
+      "Both: Keep the underlying cause and warranty decision unknown.",
+      "Track A: Identify issued D3 and keep the F2 move on D4 unapproved.",
+      "Track A: Separate the site note writer, approval by the site reviewer and later coordinator entry.",
+      "Track B: Match coach U8 to repair order 12 and leave added line V2 awaiting consent.",
+      "Track B: Keep technician documentation, customer authorization and service-advisor entry separate."
+    ],
+    "sampleAnswerALabel": "Site record sample: ",
+    "sampleAnswerA": "At 14:40 local, R4 has two open lines out of four. The pedestal location note F1 matches issued drawing D3. I record the pending F2 request, which appears on D4 only and has no approval. The site reviewer decides on the drawing change. The permit coordinator enters the revision only after approval, and D3 remains current in the meantime. The vehicle record has its own authorization decision. This record establishes neither a cause for the reported problem nor warranty coverage.",
+    "sampleAnswerBLabel": "RV service sample: ",
+    "sampleAnswerB": "In R4 at 14:40 local, 2 of 4 record lines are open. V1 matches coach U8. I log V2 against that coach and repair order 12 as an unresolved request to add a line. The customer decides whether to grant consent. The service advisor documents any authorization before the technician treats the addition as approved. No such consent appears in the packet. The reported problem’s cause and the warranty decision are still unknown, and the separate plan change does not settle either question."
+  },
+  "tools": {
+    "title": "Pick your next step",
+    "summary": "Use the tool that fits the decision you still have to make.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Explore hands-on career families",
+        "description": "Review your interests across different kinds of work activities.",
+        "purposeHint": "Use when you are still choosing an occupational direction.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Compare daily work preferences",
+        "description": "Explore work activities, styles and conditions.",
+        "purposeHint": "Use when the duties interest you but the schedules or settings differ.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two occupations",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare a different trade pair",
+        "description": "Look up two other roles when a listing describes a different scope.",
+        "purposeHint": "Use after you identify the role on a job ad.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview preparation",
+        "meta": "Career worksheet",
+        "tone": "neutral",
+        "title": "Take questions to the employer",
+        "description": "Record the work scope, schedule and training details you need to verify.",
+        "purposeHint": "Use before an interview or job shadow.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the full occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Plumbers, Pipefitters, and Steamfitters",
+        "href": "/en/career/jobs/plumbers-pipefitters-and-steamfitters"
+      },
+      {
+        "label": "Recreational Vehicle Service Technicians",
+        "href": "/en/career/jobs/recreational-vehicle-service-technicians"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "scope",
+      "question": "Does an RV water-system job count as plumbing work experience?",
+      "answer": "An RV water-system job does not automatically earn credit toward a plumbing credential. Credit depends on documented work in the required categories and the receiving authority’s rules, including required supervision. RV work can build transferable skills in documentation, part identification and customer service. Confirm which hours the licensing body accepts before counting them."
+    },
+    {
+      "id": "role",
+      "question": "What is the difference between a plumber, a pipefitter and an RV tech?",
+      "answer": "A plumber can work with building water and drainage. Pipefitters and steamfitters can focus on facility and process systems. RV techs follow the vehicle, whose repair order can cover several installed systems. Ask a hiring manager to describe a recent assignment and the document the worker handed back. That usually makes the job’s scope clearer than its title."
+    },
+    {
+      "id": "entry",
+      "question": "Can you work in either occupation while training?",
+      "answer": "Yes, when the employer has a supervised role and the work fits its rules. An apprenticeship can pair instruction with paid site experience. An RV shop may hire for a defined pre-delivery or service assignment and support later industry training. Check which tasks you can take on at entry, who reviews the record and what experience or exam is needed to expand the role."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare an apprentice rate and an RV service offer?",
+      "answer": "Start with the guaranteed wage and a realistic workweek. A piping offer may specify a time-based wage step or separate premiums, while an RV offer may pay hourly, guarantee a base or credit completed jobs. Check whether supervised progress, credential level or diagnostic responsibility affects the rate in the actual plan. Avoid comparing a trainee who only moves material to a tech assigned full work orders. Look for opportunities to practice the core records and handoffs. Match city, level and employment status, then compare paid hours, reimbursements, idle-time terms and benefits in a sample month."
+    },
+    {
+      "id": "automation",
+      "question": "What can job software or AI help with in 2026?",
+      "answer": "Project document tools can organize drawing versions, and a dealer system can group repair orders by stage and schedule. An assistant can turn checked notes into a draft recap where the employer allows it. People still choose the approved plan, distinguish model evidence from a loosely described symptom and verify who gave consent. Software features alone give no measure of how many trade hours will change."
+    },
+    {
+      "id": "warranty",
+      "question": "Does warranty approval settle whether the vehicle can be released?",
+      "answer": "Warranty approval addresses claim coverage under the warranty’s terms. In this shop workflow, the vehicle is ready for handback only after the shop separately signs off on release. Technicians document completed work, and the shop checks that record before handback. Confirm who records the release decision at the shop."
+    },
+    {
+      "id": "fit",
+      "question": "Which role has more variety in a day?",
+      "answer": "An RV opening can offer variety across different systems on one vehicle. A building service opening can give variety across sites and customer problems. A large installation may offer depth in a smaller part of a piping system. Choose the kind of variety you prefer, then ask whether the vacancy is a specialty, a rotating assignment or a mixed service role."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Occupations, work and training",
+      "links": [
+        {
+          "label": "O*NET Plumbers, Pipefitters, and Steamfitters",
+          "href": "https://www.onetonline.org/link/summary/47-2152.00"
+        },
+        {
+          "label": "O*NET Recreational Vehicle Service Technicians",
+          "href": "https://www.onetonline.org/link/summary/49-3092.00"
+        },
+        {
+          "label": "BLS plumbing and pipe trades outlook",
+          "href": "https://www.bls.gov/OOH/construction-and-extraction/plumbers-pipefitters-and-steamfitters.htm"
+        },
+        {
+          "label": "RV pre-delivery technician example",
+          "href": "https://recruiting.paylocity.com/recruiting/jobs/Details/3926785/RV-Value-Mart-Inc/RV-Service-Technician-Pre-Delivery-Inspection"
+        },
+        {
+          "label": "RV shop technician and service-advisor example",
+          "href": "https://inlandvalleyrv.com/careers"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 national wages and methods",
+      "links": [
+        {
+          "label": "Piping trades detailed occupation wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2152.00"
+        },
+        {
+          "label": "RV service detailed occupation wages",
+          "href": "https://www.onetonline.org/link/localwages/49-3092.00"
+        },
+        {
+          "label": "BLS OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "RV dealer flat-rate pay example",
+          "href": "https://rcrv.talentnest.com/en/jobs"
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "Credential and employer boundaries",
+      "links": [
+        {
+          "label": "Washington plumber certification",
+          "href": "https://www.lni.wa.gov/licensing-permits/plumbing/plumber-certification/"
+        },
+        {
+          "label": "Washington plumber trainee registration",
+          "href": "https://lni.wa.gov/licensing-permits/plumbing/plumber-certification/plumber-trainee"
+        },
+        {
+          "label": "Texas Tradesman Plumber-Limited scope",
+          "href": "https://tsbpe.texas.gov/license-types/tradesman/"
+        },
+        {
+          "label": "RVTI training levels",
+          "href": "https://www.rvti.org/career-path/training-levels"
+        },
+        {
+          "label": "RVTI certification FAQ",
+          "href": "https://www.rvti.org/faqs"
+        },
+        {
+          "label": "Texas LP-gas certification and company licensing",
+          "href": "https://www.rrc.texas.gov/alternative-fuels/liquefied-petroleum-gas-propane/certification-and-company-licensing/"
+        },
+        {
+          "label": "Texas LP-gas company categories",
+          "href": "https://www.rrc.texas.gov/alternative-fuels/liquefied-petroleum-gas-propane/certification-and-company-licensing/licenses/categories/"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Work orders, project records and software",
+      "links": [
+        {
+          "label": "Minnesota plumbing plan review",
+          "href": "https://www.dli.mn.gov/business/get-licenses-and-permits/plumbing-plan-review-frequently-asked-questions"
+        },
+        {
+          "label": "Miami-Dade plumbing inspection guidelines",
+          "href": "https://www.miamidade.gov/resources/economy/permits/documents/plumbing-inspection.pdf"
+        },
+        {
+          "label": "Caltrans project records and approved revisions",
+          "href": "https://dot.ca.gov/programs/construction/construction-manual/section-5-1-project-records-and-reports"
+        },
+        {
+          "label": "California repair documentation and authorization guide",
+          "href": "https://www.bar.ca.gov/wir"
+        },
+        {
+          "label": "Fleetwood owner manual: dealer and warranty records",
+          "href": "https://www.fleetwoodrv.com/wp-content/uploads/2021/05/Fleetwood_MY20_DIESEL_OwnersManual.pdf#page=13"
+        },
+        {
+          "label": "Lightspeed dealer service software overview",
+          "href": "https://www.lightspeeddms.com/solutions/service/"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build four small records on one track",
+    "summary": "Create a practice packet based on read-only public materials and made-up records. Keep the work entirely on paper.",
+    "tracks": [
+      {
+        "id": "piping",
+        "title": "Piping project and service records",
+        "badge": "Site",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make a plan-review index using Minnesota’s public questions. Give a sample project a drawing register, one revision and a separate field for approved status. A reader should be able to identify the current drawing and who still owes a response."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draft an inspection handoff using the Miami-Dade guide to find the permit and inspection record types. Assign synthetic identifiers and one pending document to a small packet. Keep the local document example separate from the simulated permit decision."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Build a change history using the Caltrans project records section as a model for preserving current and retired versions. Show a before-and-after file index, date the entries and identify a reviewer. No engineering design or field decision is needed."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Compare two apprenticeship offers on paper using the Washington experience categories and BLS training descriptions. Mark which hours are paid, which count toward qualification and which costs the employer covers. Add a revision date and source for each assumption."
+          }
+        ]
+      },
+      {
+        "id": "coach",
+        "title": "Vehicle service records",
+        "badge": "Coach",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make a repair intake index based on California’s covered repair documentation examples. Assign a unit alias, an estimate and a place for the customer’s decision. Add one pending line and keep its status separate from an authorized line."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Summarize the documentation roles from the Fleetwood manual’s dealer and warranty section. Give a simulated claim a component identity and separate customer, dealer and warranty records. Verify that each record has an owner and state whether any response is pending."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draw a shop role map using the Inland Valley service listings and the RV pre-delivery example. For three generated requests, mark who talks to the customer, who records inspection findings and who handles open coverage questions. Indicate where the examples leave ownership to the employer."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a training budget from RVTI’s first two level descriptions. Compare hypothetical courses that are self-funded and employer-funded. Show clock hours, out-of-pocket costs and the pay assumption for the first month, with eligibility for future work in a separate column."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,625 @@
+{
+  "pairId": "first-line-supervisors-of-security-workers-vs-retail-loss-prevention-specialists",
+  "locale": "en",
+  "title": "First-Line Security Supervisors vs. Retail Loss Prevention Specialists: Own the Shift or Explain the Shortage?",
+  "shortTitle": "First-Line Security Supervisors vs. Retail Loss Prevention Specialists",
+  "description": "Compare shift leadership with retail shortage documentation, state guard rules, wage scope and two five-minute work samples.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At closing, one person tells the incoming crew who owns unfinished work. Across the store, someone documents a safety concern or explains why the stock count differs from the record. The first-line supervisor directs the shift. Retail loss prevention can lean toward documenting suspected loss and reporting safety concerns on the store floor, or toward audits and inventory discrepancies. Choose by the work you want to repeat: staff coaching and handoffs, customer-facing reporting under pressure, or careful review of merchandise records. A retail lead can combine these duties. Ask which reports you own and who decides what to do next.",
+    "roleA": {
+      "badgeTitle": "First-Line Security Supervisors",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Security Shift Supervisor, Security Guard Supervisor",
+      "keywords": "Shift roster, shift handoff, report review, staff coaching"
+    },
+    "roleB": {
+      "badgeTitle": "Retail Loss Prevention Specialists",
+      "riasecLabel": "Holland CER",
+      "aliases": "Store Protection Specialist, Retail Loss Prevention Specialist",
+      "keywords": "Retail assets protection, shortage review, inventory discrepancy, store audit"
+    },
+    "interviewBoundaryTitle": "Two questions that expose the real job",
+    "interviewBoundaryQuestions": [
+      "Which part of the shift roster and daily report does this supervisor sign, and who owns the issues still open at handoff?",
+      "How much of my week is store-floor reporting versus inventory review, and who owns each report after I submit it?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe work interests. They offer a starting point for comparison. Hiring, skills, credentials and delegated authority must each be checked separately."
+  },
+  "topology": {
+    "title": "How a staffing record and a shortage note reach a decision",
+    "summary": "Both lanes need a clean record and an identifiable reviewer. The records answer different questions: who has accepted the work, and what has been verified about merchandise?",
+    "ariaLabel": "Three steps for shift supervision and three for retail loss prevention",
+    "leftZoneTitle": "A · Own the handoff",
+    "leftSteps": [
+      {
+        "title": "Check commitments",
+        "detail": "Review the shift roster and significant open paperwork for the current period. Flag conflicting assignment notes for the person authorized to decide."
+      },
+      {
+        "title": "Brief people",
+        "detail": "Share the expected deliverables and verify who accepted follow-up. Coach personnel on the quality of notes and set deadlines for unfinished paperwork."
+      },
+      {
+        "title": "Transfer accountability",
+        "detail": "Record changes the supervisor may approve and obtain acknowledgment from the incoming team. Route staffing or safety decisions beyond that authority to the designated lead."
+      }
+    ],
+    "centerZoneTitle": "Shared record",
+    "upperBridge": {
+      "title": "Staffing evidence",
+      "line1": "A versioned roster plus a receiving acknowledgment",
+      "line2": "Makes the ownership of the next administrative action visible."
+    },
+    "lowerBridge": {
+      "title": "Merchandise evidence",
+      "line1": "A count, a unit and the related inventory adjustment history",
+      "line2": "Gives the store operations reviewer a basis to ask for a correction."
+    },
+    "rightZoneTitle": "B · Reconcile merchandise records",
+    "rightSteps": [
+      {
+        "title": "Read the record",
+        "detail": "Check that the inventory discrepancy uses one count basis and that the adjustment history covers the same period."
+      },
+      {
+        "title": "Describe the difference",
+        "detail": "State what the records support and separate missing documentation from information that has been confirmed. Share only with assigned recipients."
+      },
+      {
+        "title": "Refer the decision",
+        "detail": "Send the discrepancy note to the authorized store reviewer. The assigned recorder enters any approved change and retains the original reference."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "The job differences you'll feel after six months",
+    "summary": "The first four rows cover delivery, tools, authority and work conditions. Expand three more for hiring, entry and project cycles.",
+    "roleAColumn": "First-line security supervisor",
+    "roleBColumn": "Retail loss prevention specialist",
+    "expandButtonLabel": "Show 3 more rows: hiring, entry and project cycles",
+    "collapseButtonLabel": "Hide hiring, entry and project cycles",
+    "hybridRoleNote": {
+      "prefix": "A mixed job can exist. The ",
+      "linkLabel": "Target Assets Protection Team Leader posting",
+      "href": "https://corporate.target.com/jobs/w94/60/assets-protection-team-leader",
+      "suffix": " combines hourly-team leadership and support for store shortage priorities. It illustrates a retail lead assignment, with its own hiring criteria and schedule."
+    },
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "Core delivery",
+        "roleA": "Your shift handoff states which assigned work has a named owner, what was documented and which questions need a supervisor outside your shift. Review report quality and make the incoming team capable of continuing without redoing the day. The next supervisor should be able to identify the outstanding decision quickly.",
+        "roleB": "On the store floor, document suspected loss or report a safety concern to the designated lead. On audit assignments, produce a discrepancy note that lets a reviewer match counts and records by period and unit. Both outputs separate confirmed facts from unresolved causes and identify who owns follow-up.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "A shift roster, assignment sheet, daily incident log and receipt entry are practical carriers for delegated work. In organizations using Microsoft Lists, a list item can keep a request and its approval details together. The schedule and report still need human checking, especially after someone revises the underlying record.",
+        "roleB": "Work with count sheets, stock history, item and unit references, and store audit notes. Shopify's inventory adjustment history illustrates how a dated activity, the entry's author and quantity changes can be displayed together. It provides a record of what was entered. The evidence and the retailer's designated reviewer settle any proposed correction.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Decision and recording rights",
+        "roleA": "A lead may be allowed to assign routine work and approve a handoff. An employer can reserve permanent staffing, disciplinary, external reporting or broader safety decisions for other roles. Ask which permissions come with the position and who records an approved change when the shift gets busy.",
+        "roleB": "The specialist can prepare a discrepancy or approve a narrow task if the retailer delegates it. An assigned store leader may own the quantity or case disposition, and an authorized recorder may post the result. Confirm who decides, who enters the change and how later reviewers can distinguish an open item from a decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Real environment and walk-away cost",
+        "roleA": "The schedule is part of the product. Work can include shift coverage, face-to-face coaching and tense conversations about incomplete work while the public still needs assistance. If regular evenings or last-minute coverage would be a deal-breaker, ask how callouts affect the lead's own hours, who shares backup and how compensation works.",
+        "roleB": "Store-facing work can mean sustained standing and walking, interrupted notes and tense conversations with customers. A Ross posting names those physical and interpersonal demands. Audit work trades some of that pressure for count deadlines and careful reconciliation. Ask how the employer divides floor hours, report writing and audit time.",
+        "defaultVisible": true
+      },
+      {
+        "id": "hiring",
+        "dimension": "Hiring settings",
+        "roleA": "Look at campus public safety teams and contract security services with distinct assignments and reporting chains. University of Wisconsin and Minnesota class records show campus work where staff coaching, scheduling and reporting sit alongside service to a large public community. An employer with multiple contracts may define duties by site.",
+        "roleB": "Shop national retailers, regional stores and dedicated asset protection teams if you want merchandise and store operations to anchor the work. Ross's store role is a nonsupervisory example, while Target's team lead provides a progression example. A store-facing role can be far from an inventory analytics position even when both use shortage language.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and progression",
+        "roleA": "O*NET's preparation category points to high school or equivalent as a common starting baseline across its included occupations. A supervisor opening can still require specific experience leading staff, writing reports or handling shift handoffs. Prior team-lead work is most persuasive when you can show how you coached a worker and documented the outcome.",
+        "roleB": "A Ross posting requires high school or equivalent and prefers previous retail supervisory experience or similar training and prior loss prevention or security training. Someone coming from receiving or store operations can demonstrate accurate stock and process records. If the opening is mainly public-facing, ask whether it includes any audited work product you can learn to own.",
+        "defaultVisible": false
+      },
+      {
+        "id": "cycle",
+        "dimension": "Project cycles",
+        "roleA": "One shift's report becomes a recurring input to staffing reviews, onboarding and service quality discussions. A change in operating hours or a temporary assignment can create extra coordination. Check whether the role stays tied to one site or covers others and whether hours are protected when an account changes.",
+        "roleB": "An audit cadence gives the specialist a different horizon: reconcile a specific count, identify a repeat process exception, and carry a supported issue to the next store review. Peak periods can affect scheduling in public retail examples. Ask how time for reviewing counts changes during busy weeks and who handles the staff handoff.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Closing a shared report without merging two decisions",
+    "summary": "A good daily report can contain both a staffed follow-up and an unsettled stock question. Each needs its own owner and a completion criterion the other team can verify.",
+    "triggerLabel": "Simulated handoff: ",
+    "triggerBody": "A paper exercise at an unnamed store starts when the afternoon summary repeats an inventory discrepancy that appeared in the morning notes. The next crew needs someone to acknowledge the paperwork, while the merchandise issue needs a source check. The shift supervisor and specialist receive the same sanitized report extract.",
+    "triggerCaveat": "The named functions and approval steps are assigned for this exercise. Real organizations define authority through job scope, law and policy.",
+    "rows": [
+      {
+        "stage": "Staffing continuity",
+        "roleLabel": "Shift supervisor",
+        "tone": "roleA",
+        "verifiedFacts": "The morning log has a named sender and time. A staff member can prepare a summary at the next handoff.",
+        "openGaps": "The incoming owner has yet to confirm receipt. The supervisor has no basis to close the merchandise question.",
+        "actionAndApproval": "The shift supervisor approves a corrected handoff note with a named follow-up and deadline. An assigned scheduling clerk records that note and captures receipt."
+      },
+      {
+        "stage": "Inventory evidence",
+        "roleLabel": "Retail specialist",
+        "tone": "roleB",
+        "verifiedFacts": "The printed count and history refer to the same item and reporting day, but describe different kinds of records.",
+        "openGaps": "The related source note has not been verified. Neither the source of the discrepancy nor the correct inventory quantity has been determined.",
+        "actionAndApproval": "The specialist writes a limited discrepancy note. The store operations lead approves the disposition after the evidence is reviewed. The assigned inventory clerk records the decision and any authorized update."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When each line can be closed",
+    "recoveryAcceptanceCriteria": "The staffing line can close when the corrected handoff and incoming acknowledgment are attached to the dated report. The merchandise line stays open until the store reviewer approves a supported disposition and the authorized clerk logs it against the same reference. Keep a follow-up date if the evidence stays incomplete.",
+    "defenseLayerNote": "Keep the employment record and the inventory record separate from the shared routing summary. If the issue also requires safety reporting, direct it to the organization's designated lead without adding sensitive details to the shared extract."
+  },
+  "payAndCerts": {
+    "title": "Pay, entry and guard registration",
+    "summary": "Treat the national series as context. Use the schedule and written terms to compare actual offers from different employers.",
+    "salaryHeading": "May 2025 national employee wages and an offer comparison",
+    "salaryBody": "The upper quarter of the broader protective services series overlaps the supervisor series. For example, the residual group's $54,910 annual 75th percentile exceeds the supervisor series' $45,030 25th percentile. In 10th, 25th, 50th, 75th and 90th percentile order, the detailed First-Line Supervisors of Security Workers series reports $17.93, $21.65, $26.90, $34.59 and $44.35 hourly, and $37,300, $45,030, $55,940, $71,950 and $92,260 annually. O*NET displays the broader Protective Service Workers, All Other series on its retail specialist page: $15.61, $17.03, $20.45, $26.40 and $35.86 hourly, and $32,470, $35,420, $42,540, $54,910 and $74,590 annually. These U.S. BLS OEWS rows are from the same May 2025 release and use comparable units, with straight-time gross employee wages excluding self-employment, overtime, shift differentials and employer benefit costs. The residual group gives wider context; a specialty median and a national pay gap cannot be calculated from it.\n\nA shift-lead offer may price the work through a fixed grade or hourly base with a separately stated premium for a particular schedule. Test whether the grade includes coaching, staffing decisions, and responsibility for more than one assignment. Retail postings can price a store role at an hourly rate, including some team leads. For a salaried offer, check expected hours and availability. Compare guaranteed pay and written premiums separately from incentives. Responsibility for a small paperwork transition and responsibility for leading a team can both appear under assets protection titles. The written job scope can explain a grade difference even if the title cannot.\n\nFor a simulated same-market comparison, a shift role at $25 for 40 paid hours over 50 weeks gives $50,000 in base cash. A store role at $27 for 36 paid hours over the same 50 weeks gives $48,600. The second hourly rate is higher, while the first example produces $1,400 more in base cash over the period. Record paid training, holidays, health contribution, expected premiums and commute separately; add premiums only for documented qualifying hours. If one job offers fewer guaranteed hours or recurring weekend assignments, decide what income and schedule you need before treating a higher hourly rate as a better offer.",
+    "certs": [
+      {
+        "name": "State guard registration when assigned duties are covered",
+        "officialScope": "California BSIS lists age 18, criminal history checks and initial training for the individual registration. New York's covered unarmed path requires eight hours of pre-assignment training with the completion certificate submitted with the registration application, 16 hours of on-the-job training within 90 days of employment as a guard, and eight hours of annual in-service training, subject to exemptions.",
+        "workplaceBoundary": "Coverage depends on the actual duties, employer arrangements and the state rules. A supervisor title or a retailer's preference on a specific posting cannot decide whether a particular assignment is regulated.",
+        "verificationTips": "Ask the employer for the exact registration name and verify the current eligibility and training with the state's licensing office. Clarify who pays for training time and renewals.",
+        "officialLinks": [
+          {
+            "label": "California BSIS registration",
+            "href": "https://bsis.ca.gov/forms_pubs/guard_fact"
+          },
+          {
+            "label": "New York Department of State training",
+            "href": "https://dos.ny.gov/security-guard-training-requirements"
+          }
+        ]
+      },
+      {
+        "name": "ASIS Associate Protection Professional (APP)",
+        "officialScope": "ASIS International sets professional eligibility for this voluntary certification. The issuer lists at least one year of related, paid experience or six months with an approved related certification, along with its employment, conduct and examination policies.",
+        "workplaceBoundary": "A credential can document professional preparation. State registration, employer selection and permission to approve records or staffing are separate decisions.",
+        "verificationTips": "Read the ASIS eligibility page before paying for preparation. Use the employer's actual job notice to see whether the credential is valued or replaced by evidence of experience.",
+        "officialLinks": [
+          {
+            "label": "ASIS APP eligibility",
+            "href": "https://www.asisonline.org/certification/associate-protection-professional-app/"
+          }
+        ]
+      },
+      {
+        "name": "Employer appointment and retailer qualification",
+        "officialScope": "A public campus class and a retail job posting identify employer hiring requirements. The Wisconsin classification leaves specific qualifications to recruitment. One Ross store listing requires high school or equivalent and lists prior training or experience as preferences.",
+        "workplaceBoundary": "The appointment sets the employer's scope for the work. The organization designates specific report, staff or inventory permissions and those permissions may sit with multiple people.",
+        "verificationTips": "Read the actual posting and request two examples of what you would send forward and what you could approve. Use current written conditions when comparing employment offers.",
+        "officialLinks": [
+          {
+            "label": "Wisconsin university supervisor classification",
+            "href": "https://www.wisconsin.edu/ohrwd/download/policies/titles/safety_protection_enforcement/Security-Supervisor.pdf#page=1"
+          },
+          {
+            "label": "Ross Store Protection Specialist posting",
+            "href": "https://jobs.rossstores.com/search/jobdetails/store-protection-specialist/db37dfa2-bd65-4d25-813d-62fb49f5f77d"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Use the offer discussion to clarify",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Grade",
+        "question": "What new responsibility makes someone eligible for the next grade, and who evaluates that work?"
+      },
+      {
+        "label": "Hours",
+        "question": "Which hours and differentials are guaranteed in writing, and how are changes communicated?"
+      },
+      {
+        "label": "Actual output",
+        "question": "Which roster, audit or case record will I own after onboarding, and who signs it?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "A month of safe evidence across two tracks",
+    "summary": "Use unnamed teams and original mock data. Each week's deliverable is separate. The public examples explain record fields, and all work can be completed on paper.",
+    "tracks": [
+      {
+        "id": "shift",
+        "title": "Shift supervision",
+        "badge": "Shift supervision",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Draft a role scope brief using the Minnesota campus class as a role example. Summarize the distinction between staff direction, documentation and decisions reserved for another department. Completion means three duties each have one accountable role and a written limit."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the Wisconsin class description to sketch a one-week administrative coaching calendar for two anonymous trainees. Its paper fallback is the class's documented pairing of preparing schedules with training staff. Output a calendar plus an explanation of who checks completion. Verify that each event has a purpose, intended audience and delivery owner."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use Microsoft Lists public approval documentation as a format reference. Draw a state diagram for a non-sensitive memo with a pending request, revision and decision. Add a written test showing how the reviewer tells the revised item from the previously submitted one."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a printable new-team briefing for a generic customer-service site. Include two report-quality examples, an anonymized feedback script and a one-page quality checklist. Ask a peer to follow the checklist and see whether both report examples get reproducible decisions."
+          }
+        ]
+      },
+      {
+        "id": "retail",
+        "title": "Retail loss prevention",
+        "badge": "Retail loss prevention",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use Shopify's Definitions table to make a one-page guide to on-hand and available quantities. Work through two original paper examples. A reader should be able to reproduce how the named quantities differ in both examples."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Using the vendor's public history schema, create four mock adjustment records for a bookstore and a one-page glossary of actor, date, activity and changed quantity. Check that two people can sort the four entries by date and agree which entries lack a complete explanation."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the O*NET retail task list as a source for a one-page store audit vocabulary map. Give each of three sanitized record types a question, a likely organizational owner and an example of an observation that needs review. Keep customer and employee data out of it."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Build a one-page aggregate inventory learning note with two distinct findings and one proposed paperwork improvement. Include a denominator and exclusions for each finding. A peer should be able to trace both findings to your invented records without inferring why any merchandise was unaccounted for."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Try on the skill and then the schedule",
+    "summary": "Keep two lists, one for work you can perform and one for conditions you can accept. A strong interest in the task can coexist with a schedule you cannot take.",
+    "skillsHeading": "Skills to verify",
+    "skillsOptions": [
+      {
+        "id": "coach",
+        "track": "roleA",
+        "label": "Coach under a deadline",
+        "summary": "Explain an incomplete report and ask someone to correct it while preserving the facts already verified.",
+        "interviewQuestions": [
+          "Who decides a coaching note is complete, and what record would I keep?"
+        ]
+      },
+      {
+        "id": "count",
+        "track": "roleB",
+        "label": "Match comparable records",
+        "summary": "Spot when two stock records use different units or time periods and write a precise follow-up question.",
+        "interviewQuestions": [
+          "Can you show a sanitized example of the record a specialist is expected to produce?"
+        ]
+      },
+      {
+        "id": "decision",
+        "track": "roleB",
+        "label": "Write with uncertainty",
+        "summary": "Explain what was observed, what still lacks support and whether the decision has actually been made.",
+        "interviewQuestions": [
+          "Where do the specialist's report and store operations' determination get recorded?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "hours",
+        "track": "roleA",
+        "label": "Shift coverage",
+        "summary": "Evaluate how often leadership coverage changes in the hiring team's own schedule and how backup is shared.",
+        "interviewQuestions": [
+          "How far in advance were last month's schedule changes communicated?"
+        ]
+      },
+      {
+        "id": "floor",
+        "track": "roleB",
+        "label": "Standing and public contact",
+        "summary": "Make an honest estimate of how long you can stay customer-facing and still write careful notes.",
+        "interviewQuestions": [
+          "How much desk time is protected in a normal week for record review?"
+        ]
+      },
+      {
+        "id": "scope",
+        "track": "roleA",
+        "label": "Clear written authority",
+        "summary": "Choose a workplace where someone can explain approval scope even when the shift is short-staffed.",
+        "interviewQuestions": [
+          "Which supervisor closes a record that crosses from this team to another?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What is a real example of the first deliverable I would own after training?",
+      "Which work gets passed to another shift or department, and how is acceptance recorded?"
+    ],
+    "crossTrackNote": "If you like both kinds of work, check a team lead description for the balance between managing people and owning a retail record. Decide which task you would be happy to repeat when the day has run long.",
+    "offlinePrintHint": "Print or copy your two shortlists and supply an interview question for each unchecked item before sharing anything with an employer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute desk trial: handoff or discrepancy",
+    "summary": "Choose one track and set a five-minute timer. With paper only, draft a brief decision request from the simulated facts below. Treat source links as optional examples of record formats.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public examples: ",
+    "showPublicLinkNotes": false,
+    "publicLinks": [
+      {
+        "label": "Minnesota campus security supervisor classification",
+        "href": "https://mn.gov/mmb-stat/hr-toolbox/002-class-and-compensation/001-classification/class-specs/c/3457-campus-security-supervisor.pdf#page=1"
+      },
+      {
+        "label": "Shopify adjustment-history columns",
+        "href": "https://help.shopify.com/en/manual/inventory-and-locations/adjusting-inventory/adjustment-history"
+      }
+    ],
+    "factSummaryHeading": "Shared snapshot, Wednesday at 14:25 local time: ",
+    "factSummary": "Track A. Shift handoff SH8 revision 3 lists five administrative handoff entries. An item counts when its receiving team acknowledgment is signed and names revision 3. J11, J13 and J15 meet both conditions. J12 has a signed revision 2 acknowledgment. J14 names revision 3 but lacks a signature. Tomorrow's staffing request remains unanswered. The shift supervisor approves the handoff status note. The assigned scheduling clerk records the approved note.\n\nTrack B. Retail discrepancy register DR4 revision 6 lists four adjusting entries. Evidence is complete for referral when the source note is present and points to revision 6. M20 and M23 have matching notes. M21 has no source note. M22 has a note that points to revision 5. The cause of the differences is unverified. The store operations lead approves the referral note. The assigned inventory clerk records the approved referral. No quantity change is authorized by the exercise.",
+    "taskA": {
+      "title": "Track A · Write a handoff status note",
+      "instruction": "Give the snapshot and confirmed fraction. Explain the two exceptions, the unanswered staffing question and who should approve and record the handoff note."
+    },
+    "taskB": {
+      "title": "Track B · Write an inventory referral",
+      "instruction": "Give the snapshot and complete-evidence fraction. Explain the two exceptions, the unknown cause and who should approve and record the referral."
+    },
+    "rubricTitle": "Score the track you chose",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Apply the two shared checks plus the two checks for your chosen track. Pass when all four checks are present.",
+    "rubricItems": [
+      "Both: Report the snapshot time, document revision, numerator, denominator and unit.",
+      "Both: Name the approver and assigned recorder separately, and preserve the stated unknown.",
+      "Track A: Name all qualifying entries and explain why the other two do not count.",
+      "Track A: Request approval of the handoff note only and leave tomorrow's staffing decision open.",
+      "Track B: Name all qualifying entries and explain why the other two lack complete evidence.",
+      "Track B: Request approval of the referral only and leave quantities and cause unsettled."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "At Wednesday's 14:25 local snapshot, SH8 revision 3 has 3 of 5 entries with current signed acknowledgments. J11, J13 and J15 qualify. J12 acknowledges revision 2, and J14 shows the current revision without a signature. Tomorrow's staffing remains open. Please have the shift supervisor approve this status note, then have the assigned scheduling clerk record the approved version. The handoff count concerns the paperwork received, and no staffing decision is implied.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "At Wednesday's 14:25 local snapshot, DR4 revision 6 contains 2 of 4 adjustment entries with complete referral evidence. M20 and M23 have source notes for the current version. M21 lacks its note, and M22 cites revision 5. The cause remains unverified. Please have the store operations lead approve the referral and the assigned inventory clerk record the approved note. I would retain the existing quantities and refer the other entries for clarification."
+  },
+  "tools": {
+    "title": "Pick one next step",
+    "summary": "Use the tool that answers the decision you are making now. A work sample or interview can be the next evidence when your interests are already clear.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interest",
+        "meta": "60 items",
+        "tone": "roleA",
+        "title": "Holland Career Interest Test",
+        "description": "Explore whether coordination, documentation and working with people seem attractive.",
+        "purposeHint": "If you're still choosing a direction.",
+        "ctaLabel": "Explore career interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "work-style",
+        "badge": "Work conditions",
+        "meta": "94 items",
+        "tone": "roleB",
+        "title": "Career Planning and Work Style Test",
+        "description": "Review the work activities and settings that matter when considering a role with a busy shift.",
+        "purposeHint": "If you're deciding how you want your workday to feel.",
+        "ctaLabel": "Check work preferences",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Alternative",
+        "meta": "Two roles",
+        "tone": "neutral",
+        "title": "Career Comparison",
+        "description": "Substitute a different retail or team-lead occupation if both sides still feel too close.",
+        "purposeHint": "If you need another pair.",
+        "ctaLabel": "Compare another pair",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview",
+        "meta": "Action notes",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Record one work sample to request and one condition to verify before accepting an offer.",
+        "purposeHint": "If you're preparing for an interview.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "View the individual careers",
+    "profileLinks": [
+      {
+        "label": "First-Line Security Supervisors",
+        "href": "/en/career/jobs/first-line-supervisors-of-security-workers"
+      },
+      {
+        "label": "Retail Loss Prevention Specialists",
+        "href": "/en/career/jobs/retail-loss-prevention-specialists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "Which job leads the shift, and what does retail loss prevention cover?",
+      "answer": "The first-line supervisor directs staff and hands off open work. A retail specialist may spend more of the week writing incident or safety reports in a customer-facing store, or reviewing audits and stock discrepancies. A team leader can combine them. Ask what kinds of incidents the job documents and who owns each report after submission."
+    },
+    {
+      "id": "entry",
+      "question": "Do I need a guard registration or a retail certification?",
+      "answer": "Check state registration for the actual duties first. California BSIS and the New York Department of State have different registration and training rules for covered work. Employer job criteria, including an optional preference for prior training, form a second question. ASIS offers a professional credential with its own experience and exam requirements. A role that fits your goals should be able to name the exact credential and its purpose."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare a retail specialist offer and a shift supervisor offer?",
+      "answer": "Build the comparison from guaranteed hours, the base rate or salary, firm shift or holiday premiums, and separately described incentive and benefit terms. The national retail reference uses a broad protective services category, so use same-city, same-level written offers. Ask whether staff coaching, multi-shift ownership, or independent audit follow-through qualifies you for a higher grade, and ask who records that promotion decision. Check you will be assigned an actual handoff or discrepancy report, because copying logs or greeting alone offers less evidence for the next job. If one local job is $24 for 38 guaranteed hours and another pays $26 for 34, their weekly bases are $912 and $884. Add an estimated premium only as a separate line backed by its eligibility rules."
+    },
+    {
+      "id": "automation",
+      "question": "What can software handle in these jobs in 2026?",
+      "answer": "Use software to preserve status, dates and evidence references. Microsoft Lists can request approval, show the reviewer response and warn when edits reset status. Shopify's adjustment history can display inventory activity, quantities and the attributed actor. A supervisor still checks whether the receiving team took ownership, and a retailer's assigned reviewer interprets records and authorizes a correction. An automated status or updated total cannot establish the cause of a difference."
+    },
+    {
+      "id": "retail",
+      "question": "Can I move from store operations into loss prevention?",
+      "answer": "Yes, when your work can show that you follow and document store processes carefully. Start with a sanitized example of two records you matched, a discrepancy you left open for good reason, and the summary you handed off. A retailer might prefer loss prevention experience, retail supervision or equivalent training. Ask whether the opening contains audit work or mainly public-facing duties before expecting it to lead to analysis."
+    },
+    {
+      "id": "schedule",
+      "question": "Which role is easier on evenings and weekends?",
+      "answer": "Decide from the hiring team's recent roster. The shift supervisor's responsibility follows the coverage the employer assigns, and some retail jobs have variable hours, including nights, weekends or holidays. One Target lead posting explicitly asks about those shifts. Compare actual weekly hours, backup support and commute at the likely start and end times. The title alone gives you too little information."
+    },
+    {
+      "id": "crossover",
+      "question": "Is an assets protection team leader a hybrid?",
+      "answer": "It can be. A Target posting shows a lead who develops hourly team members and supports shortage priorities. A nonsupervisory Ross store example uses a related protective title and works with store leadership. Look for direct reports, formal responsibility for the roster and authority over store records. If you see both staff direction and responsibility for a merchandise work product, ask how their time is split."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "scope",
+      "title": "U.S. duties and hiring examples",
+      "links": [
+        {
+          "label": "First-Line Security Supervisors · O*NET 33-1091.00",
+          "href": "https://www.onetonline.org/link/summary/33-1091.00",
+          "note": "Role duties, titles and preparation category."
+        },
+        {
+          "label": "Retail Loss Prevention Specialists · O*NET 33-9099.02",
+          "href": "https://www.onetonline.org/link/summary/33-9099.02",
+          "note": "Store audits, documentation and establishment scope."
+        },
+        {
+          "label": "Minnesota campus security supervisor class",
+          "href": "https://mn.gov/mmb-stat/hr-toolbox/002-class-and-compensation/001-classification/class-specs/c/3457-campus-security-supervisor.pdf#page=1",
+          "note": "Public campus example of supervisory responsibility."
+        },
+        {
+          "label": "University of Wisconsin security supervisor class",
+          "href": "https://www.wisconsin.edu/ohrwd/download/policies/titles/safety_protection_enforcement/Security-Supervisor.pdf#page=1",
+          "note": "Scheduling, training and report review in a campus class."
+        },
+        {
+          "label": "Ross Store Protection Specialist",
+          "href": "https://jobs.rossstores.com/search/jobdetails/store-protection-specialist/db37dfa2-bd65-4d25-813d-62fb49f5f77d",
+          "note": "One California nonsupervisory posting. Review role scope and basic qualifications."
+        },
+        {
+          "label": "Target Assets Protection Team Leader",
+          "href": "https://corporate.target.com/jobs/w94/60/assets-protection-team-leader",
+          "note": "One employer example of retail shortage programs plus staff supervision."
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "U.S. national wage scope",
+      "links": [
+        {
+          "label": "O*NET May 2025 supervisor wages",
+          "href": "https://www.onetonline.org/link/localwages/33-1091.00",
+          "note": "Detailed U.S. OEWS series."
+        },
+        {
+          "label": "O*NET May 2025 protective service residual wages",
+          "href": "https://www.onetonline.org/link/localwages/33-9099.02",
+          "note": "Wage series for Protective Service Workers, All Other."
+        },
+        {
+          "label": "BLS May 2025 OEWS Technical Notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm",
+          "note": "Concepts, covered earnings, exclusions and annualization."
+        },
+        {
+          "label": "BLS May 2025 occupation profiles",
+          "href": "https://www.bls.gov/oes/2025/may/oes_stru.htm",
+          "note": "Occupational hierarchy and codes."
+        },
+        {
+          "label": "BLS May 2023 industry evidence for supervisors",
+          "href": "https://www.bls.gov/oes/2023/may/oes331091.htm",
+          "note": "Employer sectors only. May 2025 is the pay reference."
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "Registration, qualification and employer policy",
+      "links": [
+        {
+          "label": "California BSIS guard registration",
+          "href": "https://bsis.ca.gov/forms_pubs/guard_fact"
+        },
+        {
+          "label": "New York DOS security guard training requirements",
+          "href": "https://dos.ny.gov/security-guard-training-requirements"
+        },
+        {
+          "label": "ASIS APP eligibility",
+          "href": "https://www.asisonline.org/certification/associate-protection-professional-app/"
+        },
+        {
+          "label": "New York registration card statute",
+          "href": "https://www.nysenate.gov/legislation/laws/GBS/89-H"
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "Public administrative workflow examples",
+      "links": [
+        {
+          "label": "Microsoft Lists and libraries approvals",
+          "href": "https://support.microsoft.com/en-us/sharepoint/data-and-lists/approvals-in-lists-document-libraries"
+        },
+        {
+          "label": "Microsoft Lists permissions and list administration",
+          "href": "https://learn.microsoft.com/en-us/microsoftteams/manage-lists-app"
+        },
+        {
+          "label": "Shopify inventory adjustment history",
+          "href": "https://help.shopify.com/en/manual/inventory-and-locations/adjusting-inventory/adjustment-history"
+        },
+        {
+          "label": "Shopify inventory reporting release",
+          "href": "https://changelog.shopify.com/posts/track-inventory-changes-with-new-adjustment-history-reports-model"
+        },
+        {
+          "label": "OSHA work-related injury and illness forms",
+          "href": "https://www.osha.gov/recordkeeping/forms",
+          "note": "Separate reporting forms for covered injury and illness recordkeeping."
+        }
+      ]
+    }
+  ]
+}

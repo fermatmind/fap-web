@@ -1,0 +1,615 @@
+{
+  "pairId": "riggers-vs-structural-iron-and-steel-workers",
+  "locale": "en",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "title": "Riggers vs. Structural Iron and Steel Workers: Handle the Move or Build the Frame?",
+  "shortTitle": "Riggers vs. Structural Iron and Steel Workers",
+  "description": "Compare U.S. rigging and structural ironwork by craft output, employer, apprenticeship and wages. See how the same steel package creates separate approval records.",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A steel beam has arrived at a bridge project. The rigging crew is responsible for moving it within the assigned handling scope. Structural ironworkers are responsible for making that beam part of the frame. The trades may share a work area, and some ironworkers perform rigging when assigned and qualified for it. As a rigger, you can also work in a shipyard or industrial facility moving equipment rather than building steel frames. Decide which craft commitment you want to own: the controlled movement and placement of an item, or the erected and connected structure that stays after the move.",
+    "roleA": {
+      "badgeTitle": "Own the assigned handling work",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Heavy Lift Rigger, Hand Rigger, Ship Rigger",
+      "keywords": "Rigging gear, inspection record, gear ID"
+    },
+    "roleB": {
+      "badgeTitle": "Own the steelwork you put in place",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Field Ironworker, Steel Erector, Structural Steel Erector",
+      "keywords": "Steel beams, piece marks, erection drawings"
+    },
+    "interviewBoundaryTitle": "Ask where the assignment ends",
+    "interviewBoundaryQuestions": [
+      "Which kinds of work does this rigger opening cover, what training does the employer provide, and how does it determine I am qualified for an assignment?",
+      "On the structural crew, how does a new hire learn to read the approved drawing set, and who decides on a disputed piece mark or drawing revision?"
+    ],
+    "riasecBoundaryNote": "FermatMind’s matching Holland RCI codes describe interests. Knowledge, task qualification and site authority require separate evidence."
+  },
+  "topology": {
+    "title": "Follow two records for one member",
+    "summary": "Gear records tell a handling team which equipment and inspection evidence belong to its task. Steel records tell the erection team which member and drawing belong to its work.",
+    "ariaLabel": "Separate rigging records and structural steel documentation for one project member",
+    "leftZoneTitle": "Rigging assignment",
+    "leftSteps": [
+      {
+        "title": "Identify what the team was assigned",
+        "detail": "Match the package and designated roles to the record. Shipyard machinery movement and construction rigging may look similar from a distance and use different employers’ document sets."
+      },
+      {
+        "title": "Review the gear record",
+        "detail": "Relate the inspection record to the identified gear. If something does not match, carry the discrepancy to the person designated to review the record."
+      },
+      {
+        "title": "Hand off the record status",
+        "detail": "Leave the next team the current record and open questions. A receipt, draft or file version can be recorded without being treated as permission to work."
+      }
+    ],
+    "centerZoneTitle": "The steel package",
+    "upperBridge": {
+      "title": "Two identifiers",
+      "line1": "Handling gear and steel piece marks",
+      "line2": "Each ties to a different record"
+    },
+    "lowerBridge": {
+      "title": "Two kinds of review",
+      "line1": "Rigging document and erection drawing",
+      "line2": "One decision cannot approve both"
+    },
+    "rightZoneTitle": "Structural erection assignment",
+    "rightSteps": [
+      {
+        "title": "Identify the steel member",
+        "detail": "Use the assigned member and the current approved project record. A piece mark connects the individual member to the erection drawing."
+      },
+      {
+        "title": "Record the work and any mismatch",
+        "detail": "The craft crew documents what is in its scope and which discrepancy requires the project’s reviewer. A revised drawing only becomes current through the project’s own approval and issue process."
+      },
+      {
+        "title": "Hand over the recorded status",
+        "detail": "Show which work and drawing version the handoff covers and where inspection or design questions remain open. The next crew should be able to trace the approved decision."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the craft, workplace and responsibility",
+    "summary": "Read the outputs, workplaces, tools and costs first. Expand for authority, entry and the schedule behind the job.",
+    "roleAColumn": "Riggers",
+    "roleBColumn": "Structural Iron and Steel Workers",
+    "expandButtonLabel": "Show three more rows on authority, entry and scheduling",
+    "collapseButtonLabel": "Hide authority, entry and scheduling",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "What your crew delivers",
+        "roleA": "A rigger helps deliver an item to the assigned position and keeps records for the handling assignment. A shipyard crew may move machinery or a structural part for another trade. The handoff can show what gear was assigned, what documents are available and which questions need attention.",
+        "roleB": "Structural ironworkers erect and connect beams, columns and girders to create a frame. The handoff can include the identified member, the drawing used and unresolved inspection or document questions. A piece of steel at the right location still has its own connection and acceptance status.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Where you might do the work",
+        "roleA": "A construction rigger works within the project's lifting organization. Industrial and shipyard roles can support machinery movement and several trades. The federal occupation description includes additional industries, so a title alone says little about a particular worksite or authority.",
+        "roleB": "Building and bridge crews can erect steel for different kinds of contractors. Shop fabrication and field erection are different assignments even when an employer uses the word steelworker for both. Ask whether the crew primarily raises members, makes connections, or records work for handoff and inspection.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and documents in the workday",
+        "roleA": "Slings, shackles and gear identifiers belong to the craft. The job may also involve an inspection record and a work package reviewed by the assigned crew. These are record types. Their presence alone does not establish that a particular person is qualified for an assignment.",
+        "roleB": "Steel beams, columns and girders are joined with bolted or welded connections as specified for the job. Erection drawings, piece marks and inspection records identify what the crew worked on. An entry against one revision describes that revision’s scope.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "What can wear you down",
+        "roleA": "A shipyard or site can bring noisy conditions, awkward access, time on your feet and shifts outside a daytime schedule. Handling work may pause while jobs or approved documentation change. Ask how often your employer moves you between teams and what is paid when an assignment waits.",
+        "roleB": "Steel erection can be strenuous and may involve height, exposure to weather and travel between projects. The work depends on the schedule and several crafts. Ask whether this crew stays on a local project, rotates among sites or needs travel while construction work changes.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Who decides",
+        "roleA": "For covered construction tasks, the employer determines that the individual meets the qualified rigger requirement for the work. Signal person qualification is a separate requirement when that duty is assigned. A rigger can flag an inspection record problem without being the person who approves a revision or the person who operates the crane.",
+        "roleB": "An ironworker’s assignment can include connecting members. Craft work, approval of a changed drawing, project inspection and documented acceptance are distinct responsibilities. Ask which decision the job can make and which decisions must go to the engineer or designated inspector.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "What employers may ask for",
+        "roleA": "An Electric Boat entry-level and semi-skilled posting lists a high school diploma or equivalent or at least two years of relevant technical experience, among other conditions. Ingalls lists rigging in an apprenticeship program. The shipyard role shows one route and does not set construction qualifications.",
+        "roleB": "Registered ironworker apprenticeships provide supervised work and instruction. A Washington Local 86 sponsor example lists age 18, a driver's license and physical qualification, and states no separate education criterion. Confirm the sponsor and assignment because other programs use different thresholds.",
+        "defaultVisible": false
+      },
+      {
+        "id": "terms",
+        "dimension": "Schedule and advancement",
+        "roleA": "A shipyard can have multiple shifts and named grade levels. An industrial or construction contractor may price travel or project time differently. Compare the type of work you will actually be assigned and which qualification or title the employer links to wage progression.",
+        "roleB": "Pay can depend on the apprenticeship step, contract or classification. Ask when a regularly scheduled shift can turn into a temporary reassignment and whether travel or time between projects is paid. Verify which paid work counts toward the next sponsor milestone.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A changed piece mark and a gear-record discrepancy turn up together",
+    "summary": "In this simulated bridge package, a crew record mentions a sling set and a shop drawing references a girder. A later note brings one paperwork question from each group. The two teams must leave a dated handoff even if neither question is resolved yet.",
+    "triggerLabel": "Open package review: ",
+    "triggerBody": "The rigging attachment’s gear ID differs from the signed inspection record. Separately, a proposed drawing revision changes the recorded piece mark. No authorized disposition or superseding drawing appears in the packet.",
+    "triggerCaveat": "These simulated roles decide document status only. The case provides no field, load, equipment or fastening information.",
+    "rows": [
+      {
+        "stage": "Record the identified gear discrepancy",
+        "roleLabel": "Rigger",
+        "tone": "roleA",
+        "verifiedFacts": "The gear identifier differs across the two documents, and the signed record remains identifiable.",
+        "openGaps": "The other identifier and physical condition are unverified.",
+        "actionAndApproval": "The rigger records the discrepancy. The designated rigging supervisor reviews the paperwork correction, and the authorized records clerk enters it after approval."
+      },
+      {
+        "stage": "Record the member and drawing discrepancy",
+        "roleLabel": "Structural ironworker",
+        "tone": "roleB",
+        "verifiedFacts": "The current drawing has an identifiable version and piece mark. The proposed revision has no approval on file.",
+        "openGaps": "The proposed revision and any field or inspection outcome are still open.",
+        "actionAndApproval": "The structural worker records the discrepancy. The project engineer reviews the drawing decision, and the document controller issues only the approved revision."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What can another crew verify from the handoff?",
+    "recoveryAcceptanceCriteria": "The reader can identify the current gear record and issued erection drawing separately. An approved change names the reviewer and date. Every unresolved item remains visible. Completing this document check does not establish field readiness, lifting authority or acceptance of work.",
+    "defenseLayerNote": "A rigging document helps describe the handling assignment. A drawing helps define the steelwork. Each update needs its own approval record."
+  },
+  "payAndCerts": {
+    "title": "Compare two close medians and the terms behind your pay",
+    "summary": "The national midpoints are close. The range of wages and the path to a paid assignment can differ from one project or employer to the next.",
+    "salaryHeading": "May 2025 U.S. annual employee wage percentiles",
+    "salaryBody": "The published national annual medians are $140 apart, while the structural ironworker 90th percentile is $10,410 above the rigger 90th percentile. The May 2025 U.S. OEWS 10th, 25th, 50th, 75th and 90th percentiles were $40,680, $48,210, $62,640, $80,180 and $97,850 for Riggers (49-9096), and $44,580, $49,880, $62,780, $82,660 and $108,260 for Structural Iron and Steel Workers (47-2221). Both rows are separate detailed national occupations from the same release in dollars per year. The subtraction describes published wage cutoffs, not a local premium or effect of certification. OEWS measures employee straight-time gross wages and excludes overtime premiums, shift differentials and employer benefit costs.\n\nA shipyard rigger may compare a scheduled hourly grade, employer-paid training and shift premium. A construction ironworker may have an apprentice or journey rate tied to the sponsor, project or labor agreement. Apprenticeship can combine paid hours at work with separately treated instruction time. At either opening, a move to another grade is meaningful only once you know what requirements, duties and timing are documented.\n\nCompare same-region, same-level offers across a full year with the same employee status. Put guaranteed pay and paid hours first, then add documented premiums, travel terms and benefits as separate rows. Count required tools, travel, tuition or credential costs that you pay. Over five years note when paid training starts, which instruction hours may be unpaid and any borrowing cost. Assign only documented wage progression to the guaranteed scenario, with uncertain shifts, downtime and promotions shown separately.",
+    "certs": [
+      {
+        "name": "Task-specific qualification for construction rigging",
+        "officialScope": "OSHA defines a qualified rigger under its Cranes and Derricks in Construction standard. Covered tasks require a rigger whose knowledge and demonstrated ability meet the work’s scope. OSHA does not impose general third-party certification as the sole path to being a qualified rigger. CCO has separate Rigger Level I and Level II certifications.",
+        "workplaceBoundary": "Certification is one kind of evidence. An employer must determine whether the worker is qualified for the specific task. A crane operator’s qualification does not automatically settle the rigger requirement. Steel erection also has its own hoisting and rigging provisions.",
+        "verificationTips": "Ask which assigned work needs qualification and who verifies it. Check any program’s exact certification level, eligibility, and practical and written assessments before paying for it.",
+        "officialLinks": [
+          {
+            "label": "Federal construction qualification rules",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/xhtml/CFR-2025-title29-vol8-part1926.html"
+          },
+          {
+            "label": "OSHA qualified rigger guidance",
+            "href": "https://obis.osha.gov/Publications/cranes-qualified-rigger-factsheet.html"
+          },
+          {
+            "label": "CCO Rigger certification levels",
+            "href": "https://ccocert.org/en/certifications/rigger/"
+          }
+        ]
+      },
+      {
+        "name": "Signal person is a separate documented qualification",
+        "officialScope": "For covered construction work, OSHA requires signal persons to meet its qualification requirements before giving signals. The rule allows documented evaluation by a third-party qualified evaluator or an employer’s qualified evaluator.",
+        "workplaceBoundary": "Employer-evaluator documentation is limited to that employer. A job title or rigger certificate by itself does not establish the person’s signal qualification. The assignment should make clear which duties the employer expects and what evidence it accepts.",
+        "verificationTips": "If the opening combines duties, ask separately about rigging, signaling and equipment operation qualifications. Check which documentation must be available for the worksite.",
+        "officialLinks": [
+          {
+            "label": "OSHA signal person qualification requirements",
+            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1428"
+          },
+          {
+            "label": "Federal construction standards",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/xhtml/CFR-2025-title29-vol8-part1926.html"
+          }
+        ]
+      },
+      {
+        "name": "Registered ironworker apprenticeship and steel erection training",
+        "officialScope": "Washington's Local 86 registered standards identify a 6,000-hour work experience term with a minimum of four years. The sponsor includes structural and other ironwork. OSHA's steel erection training rules separately require covered training by a qualified person.",
+        "workplaceBoundary": "Apprenticeship participation, task training and engineering approval are distinct. A completion record or job title does not give someone authority to approve a changed design. A registered program defines paid on-the-job hours and may treat related instruction separately.",
+        "verificationTips": "Check the current sponsor requirements and site tasks. Ask how the employer verifies paid experience, which roles supervise new workers and who controls a document change.",
+        "officialLinks": [
+          {
+            "label": "Washington Local 86 registered apprenticeship",
+            "href": "https://www.lni.wa.gov/licensing-permits/apprenticeship/_docs/0141.pdf#page=3"
+          },
+          {
+            "label": "U.S. Department of Labor apprenticeship framework",
+            "href": "https://www.apprenticeship.gov/sites/default/files/DOL_IndFactsheet_Apprenticeship101_v31125.pdf#page=1"
+          },
+          {
+            "label": "OSHA steel erection training rule",
+            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.761"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask two specific questions before comparing pay",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Rigging grade and shifts",
+        "question": "Which tasks and qualification evidence affect this grade, and how are training, waiting time and shift premiums treated?"
+      },
+      {
+        "label": "Structural apprenticeship",
+        "question": "Which assigned paid hours count toward the sponsor’s next step, and how is travel or project downtime handled?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check work skills and job conditions separately",
+    "summary": "Select relevant examples for an interview. Keep the schedule and physical setting as separate questions.",
+    "skillsHeading": "What you can demonstrate",
+    "skillsOptions": [
+      {
+        "id": "gear",
+        "label": "Trace an identified piece of gear through records",
+        "summary": "Show how you caught an identifier or record mismatch without clearing it yourself.",
+        "interviewQuestions": [
+          "Can you give a simple example of matching equipment paperwork and referring a discrepancy?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "drawing",
+        "label": "Trace a piece mark to the approved drawing",
+        "summary": "Identify the reference and version and keep a proposed change separate.",
+        "interviewQuestions": [
+          "How would you describe a drawing discrepancy for the next worker?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "approve",
+        "label": "Explain the decision boundary",
+        "summary": "Separate the person who records a concern from the person who approves the change.",
+        "interviewQuestions": [
+          "What evidence would you need before marking an issue as closed?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Workday conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "access",
+        "label": "Varied workspaces and shift assignments",
+        "summary": "Shipyard or industrial work can involve uneven access and a shift schedule that changes by team.",
+        "interviewQuestions": [
+          "Where is the rigger assigned during training, and how does shift rotation work?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "height",
+        "label": "Height, travel and project timing",
+        "summary": "Field erection can bring outdoor work, height and shifts that depend on project sequence.",
+        "interviewQuestions": [
+          "Where are the next scheduled project assignments and what travel would the job involve?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "training",
+        "label": "Paid work and training commitments",
+        "summary": "A program can move you between instruction and paid work as you build supervised hours.",
+        "interviewQuestions": [
+          "Which instruction time is paid and what is the documented wage progression?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What document discrepancy would a new employee be expected to notice and refer?",
+      "What is an ordinary first-month assignment and who supervises it?"
+    ],
+    "crossTrackNote": "You can enjoy the work and still find the schedule or physical conditions difficult. Compare both.",
+    "offlinePrintHint": "Write the conditions and questions you want to check on the worksheet."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes: review two records for a steel package",
+    "summary": "Choose one track and write a short paper handoff. The public references give examples of document and approval roles. All facts needed to finish are here.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Public document references: ",
+    "publicLinks": [
+      {
+        "label": "U.S. Department of Energy rigging documentation and accountability",
+        "href": "https://www.energy.gov/sites/default/files/2026-04/doe-std-1090-2020.pdf#page=3",
+        "note": "Read the foreword for the organizational roles. Use only the invented facts on this card."
+      },
+      {
+        "label": "Caltrans steel structures document review",
+        "href": "https://dot.ca.gov/programs/construction/construction-manual/section-4-55-steel-structures",
+        "note": "See Before Work Begins for the shop drawing and approval record. Do not use the work procedures."
+      }
+    ],
+    "factSummaryHeading": "Paper package: ",
+    "factSummary": "Packet J7, revision 2, at 13:40 local. Four lines. R1 is the signed rigging inspection record for gear alias Q5. R2 proposes correcting the gear ID on an attachment; it has no approval. S1 is issued erection drawing E3 and lists piece mark B17. S2 is a proposed drawing revision E4 for B17, with no approval.\n\nR1 and S1 are complete for this document check. R2 and S2 remain open. Either worker may log their own discrepancy now. The rigging supervisor approves the R2 document correction and the rigging records clerk enters it. The project engineer approves the S2 revision and the document controller issues it. The packet gives no live field verification.",
+    "taskA": {
+      "title": "A. Rigging records handoff",
+      "instruction": "Give the open count. Identify the signed gear record and explain what to do with the unapproved change request."
+    },
+    "taskB": {
+      "title": "B. Steel erection drawing handoff",
+      "instruction": "Give the open count. Identify the issued drawing and member, then route the pending revision."
+    },
+    "rubricTitle": "Check your handoff",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "For your chosen track, meet both shared checks and both role-specific checks.",
+    "rubricItems": [
+      "Both: Give the packet, revision and time, and the open count out of all document lines.",
+      "Both: Preserve the lack of field verification and infer no clearance to work.",
+      "Track A: Identify signed record R1 for Q5 and keep the R2 correction pending.",
+      "Track A: Separate current logging, rigging supervisor approval and authorized clerk entry.",
+      "Track B: Identify issued E3 and B17 and keep E4 unapproved.",
+      "Track B: Separate current logging, project engineer approval and document controller issue."
+    ],
+    "sampleAnswerALabel": "Rigging records sample: ",
+    "sampleAnswerA": "For J7 revision 2 at 13:40 local, two of four document lines are open. R1 is the signed inspection record for gear Q5. I log the pending R2 attachment correction now and send it to the rigging supervisor for approval. The rigging records clerk enters only the approved correction. This packet contains no independent field verification or clearance, and I cannot use the attachment to change the current gear record. The proposed drawing change belongs to the other review.",
+    "sampleAnswerBLabel": "Steel erection drawing sample: ",
+    "sampleAnswerB": "At 13:40 local, J7 revision 2 has 2 of 4 document lines unresolved. The issued E3 drawing lists B17. I flag S2 as the unapproved E4 proposal and leave E3 as the issued drawing. The project engineer decides whether to approve E4, and the document controller issues a revision only after that decision. No field verification or permission to work can be inferred from these records. The gear attachment correction remains with the rigging team."
+  },
+  "tools": {
+    "title": "Choose a next step that fits your decision",
+    "summary": "Pick the one that answers the question you still have.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Explore skilled trade interests",
+        "description": "Compare your interest across different kinds of work activities.",
+        "purposeHint": "Use when you are still choosing a trade family.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Compare work styles",
+        "description": "Explore preferences for activities, settings and conditions.",
+        "purposeHint": "Use if both jobs interest you but the working days differ.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two other roles",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare related roles",
+        "description": "Look up different roles if the offer is primarily fabrication or crane operation.",
+        "purposeHint": "Use after identifying the two vacancy titles.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "tone": "neutral",
+        "title": "Keep your employer questions",
+        "description": "Write down qualification, shift and approval questions for a specific job.",
+        "purposeHint": "Use before talking to a contractor or sponsor.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Riggers",
+        "href": "/en/career/jobs/riggers"
+      },
+      {
+        "label": "Structural Iron and Steel Workers",
+        "href": "/en/career/jobs/structural-iron-and-steel-workers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "craft",
+      "question": "What’s the difference between rigging and structural ironwork?",
+      "answer": "Rigging centers on assigned material handling using gear and equipment. Structural ironwork centers on erecting and joining steel members into a structure. A construction crew may combine roles on one job. The same rigger title can also support work like moving machinery at a shipyard, where erecting a permanent building frame is outside the assignment."
+    },
+    {
+      "id": "overlap",
+      "question": "Can a structural ironworker also do rigging?",
+      "answer": "Yes, when the employer assigns the work and verifies the worker meets the relevant qualification for it. Being trained as a structural ironworker does not establish qualification for every rigging assignment. Ask how the employer handles rigging, signaling and crane operation separately, even if more than one duty appears in a single posting."
+    },
+    {
+      "id": "entry",
+      "question": "Which role has a clearer entry route?",
+      "answer": "Compare the programs you can actually reach. Some shipyards hire entry-level riggers or list their own apprenticeship. Structural ironwork has registered apprenticeship paths with named sponsors. Start with the official vacancy or sponsor’s eligibility, fees, paid hours and approved work scope. A course alone does not guarantee a placement."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare a shipyard rigger offer with structural ironwork?",
+      "answer": "Start with the base rate, training pay and the hours you expect to be paid. A shipyard may attach a shift premium or grade to its position, while an erection job may use an apprenticeship step, additional pay terms or changing job locations. Ask whether qualifications or duties change the offered grade. If you want to advance, compare a role with supervised core handling or erection responsibilities with one confined to routine support. Compare offers in the same area and at the same level using paid time, reimbursed training, travel, premiums and benefits. Keep additional pay separate unless the offer confirms it."
+    },
+    {
+      "id": "automation",
+      "question": "What can drawing tools or AI help with in 2026?",
+      "answer": "Digital drawing and document tools can show revisions and attach records to a piece mark or equipment identifier. A writing assistant may draft a handoff from checked records if the organization allows it. The people designated for rigging, engineering or inspection still verify their own evidence and decide whether a change is approved. An electronically generated summary cannot establish field clearance."
+    },
+    {
+      "id": "inspection",
+      "question": "Do a gear inspection record and a steel inspection record clear the same work?",
+      "answer": "No. One concerns identified rigging equipment or an assigned handling document. The other concerns what the inspector or project process checked in the steelwork. The crew may need both records for one project, but each must match its own identifiers and approval scope."
+    },
+    {
+      "id": "setting",
+      "question": "Does one trade mean less travel or working at height?",
+      "answer": "That depends on the employer and assignment. Some riggers work in one shipyard or facility, and a structural crew may travel among sites. Both can have assignments at height or demanding access. Ask about the actual job locations, shifts, and time or travel costs before choosing between them."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "jobs",
+      "title": "Craft work, employer and apprenticeship examples",
+      "links": [
+        {
+          "label": "O*NET Riggers",
+          "href": "https://www.onetonline.org/link/summary/49-9096.00"
+        },
+        {
+          "label": "O*NET Structural Iron and Steel Workers",
+          "href": "https://www.onetonline.org/link/summary/47-2221.00"
+        },
+        {
+          "label": "BLS ironworker work and entry overview",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/structural-iron-and-steel-workers.htm"
+        },
+        {
+          "label": "General Dynamics Electric Boat rigger entry example",
+          "href": "https://www.gd.com/careers/rigger-entry-level-semi-skilled-groton-ct-us-2026-17381-eb-opportunity/"
+        },
+        {
+          "label": "Ingalls apprenticeship trade descriptions",
+          "href": "https://www.hii.com/careers/ingalls-apprentice-school"
+        },
+        {
+          "label": "Washington Local 86 registered apprenticeship",
+          "href": "https://www.lni.wa.gov/licensing-permits/apprenticeship/_docs/0141.pdf#page=3"
+        },
+        {
+          "label": "U.S. DOL Registered Apprenticeship facts",
+          "href": "https://www.apprenticeship.gov/sites/default/files/DOL_IndFactsheet_Apprenticeship101_v31125.pdf#page=1"
+        },
+        {
+          "label": "Federal Wage System rigging classification",
+          "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/classifying-federal-wage-system-positions/standards/5200/fws5210.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "Same-release national wage rows",
+      "links": [
+        {
+          "label": "May 2025 U.S. Riggers wage table",
+          "href": "https://www.onetonline.org/link/localwages/49-9096.00"
+        },
+        {
+          "label": "May 2025 U.S. Structural Iron and Steel Workers wage table",
+          "href": "https://www.onetonline.org/link/localwages/47-2221.00"
+        },
+        {
+          "label": "BLS wage survey scope",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "Construction and credential scope",
+      "links": [
+        {
+          "label": "U.S. construction standards 29 CFR Part 1926",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/xhtml/CFR-2025-title29-vol8-part1926.html"
+        },
+        {
+          "label": "OSHA qualified rigger fact sheet",
+          "href": "https://obis.osha.gov/Publications/cranes-qualified-rigger-factsheet.html"
+        },
+        {
+          "label": "OSHA construction signal person rule",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1428"
+        },
+        {
+          "label": "OSHA hoisting and rigging in steel erection",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.753"
+        },
+        {
+          "label": "OSHA steel erection training",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.761"
+        },
+        {
+          "label": "CCO Rigger program",
+          "href": "https://ccocert.org/en/certifications/rigger/"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Public document and approval examples",
+      "links": [
+        {
+          "label": "U.S. Department of Energy planning and responsibility overview",
+          "href": "https://www.energy.gov/sites/default/files/2026-04/doe-std-1090-2020.pdf#page=3"
+        },
+        {
+          "label": "Caltrans steel structures review documents",
+          "href": "https://dot.ca.gov/programs/construction/construction-manual/section-4-55-steel-structures"
+        },
+        {
+          "label": "AISC 303-22 design and approval documents",
+          "href": "https://www.aisc.org/globalassets/aisc/publications/standards/a303-22w.pdf#page=39"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Make four small interview work samples",
+    "summary": "Use invented paperwork and the public reference titles. Leave actual job records, loads, gear, shop drawings and field materials out of the practice.",
+    "tracks": [
+      {
+        "id": "rigging",
+        "title": "Rigging qualification and records",
+        "badge": "Rigging",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Build a role comparison from the CCO descriptions and the federal construction qualified rigger and signal person provisions. Put credential, employer verification and task assignment in separate columns. Pick two simulated vacancy descriptions and mark whose verification is still needed."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a document index using the DOE accountability overview. Include an invented gear identifier, one inspection record and one superseded attachment. Label preparer, reviewer, status and date. A reviewer should be able to identify the current record without any equipment value or work instruction."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Read the Electric Boat and Ingalls examples and make a short training timeline for two hypothetical hires. Distinguish an employer requirement, an industry credential and permission for specific assignments. Mark the start date and which paid time needs confirmation."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the O*NET wage table and DOL apprenticeship overview to compare two invented paid-work schedules. Show base wage, possible premium and any instruction cost in separate lines. Explain what could change the first year’s guaranteed pay and keep the confidence limits visible."
+          }
+        ]
+      },
+      {
+        "id": "steel",
+        "title": "Structural steel drawing and work records",
+        "badge": "Steel",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make a member register using the Caltrans steel structures section for document type names. Use four invented piece marks and label the drawing version and matching record. A later reviewer should identify the issued version for each mark."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Prepare a one-page submittal history from the Caltrans public workflow. Give a simulated revision its own submission, review and issue states. Add one open question and leave the authorized document in place until an appropriate decision is documented."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the Washington sponsor’s published qualifications and work hours to compare two hypothetical apprenticeship paths. Record education and entry evidence separately from pay and qualifying hours. Leave unsourced claims as questions for the sponsor."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create an inspection handoff from the Caltrans steel structures section and mock work records. Identify the drawing, member, inspection entry and responsible reviewer. One member should lack evidence. Make the open status clear enough for another reader without including an erection or inspection procedure."
+          }
+        ]
+      }
+    ]
+  }
+}

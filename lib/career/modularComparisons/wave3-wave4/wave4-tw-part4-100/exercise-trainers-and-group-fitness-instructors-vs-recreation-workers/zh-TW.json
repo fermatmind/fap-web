@@ -1,0 +1,613 @@
+{
+  "pairId": "exercise-trainers-and-group-fitness-instructors-vs-recreation-workers",
+  "locale": "zh-TW",
+  "title": "健身訓練師與團體健身指導 vs 休閒活動從業人員：帶好一堂課，還是辦好一場活動？",
+  "description": "用臺灣健身契約與社區運動活動對照兩職的帶課、排程、給付、資格與現場交接。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "週末同一座運動中心排了團體健身課，健身訓練師與團體健身指導按服務約定帶課，交堂次及課務紀錄。休閒活動從業人員安排場地與報到，也親自帶社區趣味闖關，說明規則、看參與者反應調整分組或節奏，最後交活動成果。",
+    "roleA": {
+      "badgeTitle": "健身訓練師與團體健身指導",
+      "riasecLabel": "何倫 SRE",
+      "aliases": "私人健身教練、團體課程指導員。看雇主如何分開一對一、團體帶課、會員服務和例行館務。",
+      "keywords": "服務堂次、指派教練、團課排程、契約揭露"
+    },
+    "roleB": {
+      "badgeTitle": "休閒活動從業人員",
+      "riasecLabel": "何倫 SER",
+      "aliases": "活動執行、休閒活動帶領與社區方案協作。以社區運動活動作臺灣例，職務也可能在不同型態的休閒或康樂場域。",
+      "keywords": "主協辦、報到、場地聯繫、成果檢討"
+    },
+    "interviewBoundaryTitle": "用一堂課與一場活動問清聘用分工",
+    "interviewBoundaryQuestions": [
+      "如果一週同時排個人課、團課及館務，哪一塊算教練主要交付？備課、換課和器材交接要留什麼紀錄？",
+      "活動從接報名到核完成果，我負責哪些環節？場地變更、對外通知與緊急通報由誰同意？"
+    ],
+    "riasecBoundaryNote": "何倫興趣碼可以幫你辨認喜歡帶人練習、現場支援或協調團隊的程度。雇主仍以可觀察的工作表現和適用資格判定。"
+  },
+  "topology": {
+    "title": "同一座運動場館，同時維護課務與活動兩份清單",
+    "summary": "團體班的已排堂次、教練與服務比例屬課務，社區活動的場地、報到和主協辦分工屬活動執行。兩邊可能同用教師名單、教室與時段，分別找各自負責的契約、課表或申請表。",
+    "ariaLabel": "場館團體課和社區活動的工作流程、共用場地與核定責任",
+    "leftZoneTitle": "從排課走到交服務紀錄",
+    "centerZoneTitle": "共用場地和時段",
+    "rightZoneTitle": "從方案走到成果交接",
+    "leftSteps": [
+      {
+        "title": "核服務約定",
+        "detail": "查課表、指定教練、堂數、期限和教練與學員比例。臺灣健身教練服務定型契約也要求揭露服務資訊，換人、異動或問題回覆依約定交業者處理。"
+      },
+      {
+        "title": "依課務分工帶領及記錄",
+        "detail": "確認場地和課程安排，按受派範圍帶領團課或個人課；課堂狀態、器材疑慮和未完成服務分別留意，遇問題循館方程序通報。"
+      },
+      {
+        "title": "交付堂次及後續查證",
+        "detail": "用簽到或課務紀錄回查實際提供堂次，另記學員未到、業者取消或狀態待查。交主管處理須重新通知的課程與合約疑問。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "把活動需求變成分工表",
+        "detail": "依活動目的填方案對象、主協辦單位、活動類型和場地安排。遇協辦提供人力及空間，先核回覆日期、可用時段和責任窗口。"
+      },
+      {
+        "title": "親自帶領社區闖關",
+        "detail": "活動人員說明各關規則及輪替方式，看參加者是否聽懂與等候過久；在已核定場地和流程內調整分組或講解節奏，並留下調整原因。若疑慮牽涉動線或場地安全，循約定通報。"
+      },
+      {
+        "title": "結束後交成果資料",
+        "detail": "整理時地與參與人次，分開報名、簽到和實際結算。把帶了哪些關、參加者在哪裡卡住、現場如何調整寫進成果與檢討，並保留核定的流程與通知版次。"
+      }
+    ],
+    "upperBridge": {
+      "title": "換教室須同步",
+      "line1": "課務確認適用課表、指定教練和契約",
+      "line2": "活動執行確認主辦及場館准用"
+    },
+    "lowerBridge": {
+      "title": "散場後各自交件",
+      "line1": "授課服務按教練與堂次回核",
+      "line2": "活動交成果、人次及改善事項"
+    }
+  },
+  "matrix": {
+    "title": "從帶課和活動執行看八個差別",
+    "summary": "兩職都要與參與者說明現場安排，差別在工作成果由哪個人看，以及問題未釐清時要等哪一種回覆。",
+    "roleAColumn": "健身訓練與團體指導",
+    "roleBColumn": "休閒活動從業",
+    "expandButtonLabel": "展開其餘 3 列",
+    "collapseButtonLabel": "收合後三列",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "最後交付",
+        "roleA": "交可按服務約定查驗的課表、指派教練、服務堂次與出席紀錄，並依雇主要求留需修訂的課務或器材情況。當班狀態和契約異動分開寫。",
+        "roleB": "將場地、時程、報到與主協辦分工接好，親手帶完社區闖關。活動成果記規則、參加者反應及臨場調整，把實際完成的關卡、結算人次和待改善處交主辦核對。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tool",
+        "dimension": "一線工具",
+        "roleA": "用服務契約、排課系統及出席紀錄核期限、堂數、教練與學員比例、指定教練和異動版次。臨時換人時，以業者核准和通知原件回查。",
+        "roleB": "使用社區運動活動申請表、場地使用資訊、工作人員值班表、報名資料與成果表。參與人次上稿前，對齊時段、單位、活動紀錄和統計來源。",
+        "defaultVisible": true
+      },
+      {
+        "id": "accept",
+        "dimension": "交件驗收",
+        "roleA": "拿一份課務紀錄可回查該堂的排程、實際服務狀態和指派教練。遇資料空白，讓下一位承辦能回到報名、取消及可核的出席紀錄。",
+        "roleB": "場地、時段和主協辦應有最新確認，現場能依版本分工。成果列出參與對象、人次、經過、變更與檢討，再由主辦依計畫核對。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "誰確認改動",
+        "roleA": "資格及雇主授權約束教練的工作；消費者契約由業者負責。補課、費用或指定教練異動依契約及指派確認，健康和安全疑慮循館方通報。",
+        "roleB": "填申請表或維護時程的人能提出變更，場地啟用依場館授權，方案或補助則循專案審查流程。在活動上安排教練的人也須核適用用人條件。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "真實勸退代價",
+        "roleA": "熱門時段可能集中在下班後或週末，堂與堂之間還有備課、整理器材或服務紀錄。若聘約按堂給付，一堂取消是否連帶少領，要看約定。",
+        "roleB": "活動日期受場地、合作單位和工作人力牽動。人流最密集的時段要接住報到與變更，散場後還要整理人次和成果；可問非活動日是規劃或行政工作。",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "入門與樣本",
+        "roleA": "帶課職缺可查國民體適能指導員適用等級及雇主另訂的證明條件，也可用業者同意的課務作品呈現怎麼辨認期限和責任；教練的媒合與指派由單位安排。",
+        "roleB": "從社區活動支援或場館行政職缺了解實務。帶一套縮小的場地、報到、主協辦和成果流程，說明團隊少一人或場地有疑點該找誰。",
+        "defaultVisible": false
+      },
+      {
+        "id": "mixed",
+        "dimension": "一人兼兩角",
+        "roleA": "若教練也排活動，先釐清自己的帶課時段與另外要帶的場務。課程比例、器材疑慮與活動動線交風險窗口，保留不同交付記錄。",
+        "roleB": "帶領社區闖關本就是活動工作。若同班另接體適能課程，該課的教練資格、指派、費用與堂次另按課務核對；闖關成果與健身服務紀錄分開交。",
+        "defaultVisible": false
+      },
+      {
+        "id": "tooling",
+        "dimension": "自動整理的覆核點",
+        "roleA": "合約與場館允許下，可讓數位工具比對課表版本或提醒堂次欄疑點。人員依契約、出席、改約通知核實，避免把學員資料上傳至未授權處。",
+        "roleB": "工具可提示場地時段撞期、名單重複或成果人次欄空白。核場地許可、現場狀況和通知文字仍須對原件，發消息前確定承辦同意。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "雨天把戶外運動活動和原訂團課擠到同一個空間",
+    "summary": "主辦想啟用備用場地，健身課原本就在該場館。兩份行程先各按原件查可活動時段、核准狀態與通知範圍，再決定對外說明。",
+    "triggerLabel": "場務收到改場提案：",
+    "triggerBody": "社區活動承辦已有報名清單，備用室還在等館方回覆。團體健身課表已排定，業者尚未確認是否改室或改期，兩組都需要知道何時通知參與者。",
+    "triggerCaveat": "紙面只練流程分工、權限確認和安全通報。遇現場疑慮，按場館及主辦既有規則轉交安全窗口。",
+    "rows": [
+      {
+        "stage": "比對團課安排",
+        "roleLabel": "教練與課務",
+        "tone": "roleA",
+        "verifiedFacts": "當日團課原場地、教練及上課時段可從已發布的課表回查。",
+        "openGaps": "教練指派或課室若變更，業者還未確認適用的服務通知。",
+        "actionAndApproval": "課務主管審閱，指派排課人員查原約定與通知。由業者依契約確認後才發布異動。"
+      },
+      {
+        "stage": "等備用場地回覆",
+        "roleLabel": "活動執行與場館",
+        "tone": "roleB",
+        "verifiedFacts": "報名狀態和備用場地詢問已記在活動資料。",
+        "openGaps": "尚未有場館同意，兩個活動是否可以並行仍待確認。",
+        "actionAndApproval": "活動領班指派場務員查書面回覆和工作人員安排，由場館確認能否使用；主辦依權限安排參與者通知。"
+      },
+      {
+        "stage": "核對最後通知",
+        "roleLabel": "主辦與課務窗口",
+        "tone": "roleB",
+        "verifiedFacts": "可以找回兩邊的工作清單、原公告版本及聯絡人。",
+        "openGaps": "有變更時需追已通知哪些人、哪些還未收到。",
+        "actionAndApproval": "兩窗口各自留生效時間和核定的位置，受指派聯絡者回填通知對象與最新版本。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "什麼狀態可以正式通知",
+    "recoveryAcceptanceCriteria": "留下場地使用的有效回覆、課務異動的業者紀錄及對外通知版次。報名與實際到場分開紀錄，初步回覆和經場館或業者確認的安排要能回查。",
+    "defenseLayerNote": "出現安全疑慮先通知當班主管或場館安全窗口並登記。健康疑慮按館方通報程序轉介有權人員；兩邊只在各自責任內回報。"
+  },
+  "payAndCerts": {
+    "title": "先把月薪、按堂與按場的給付問清楚",
+    "summary": "同一場館可能同時有固定受僱、每堂給付、活動場務或短期專案。比較兩職先辨工資、契約給付與消費者付費的欄位。",
+    "salaryHeading": "同名職類的薪資怎麼用",
+    "salaryBody": "勞動部職類別薪資調查表 3 將運動、健身及休閒娛樂指導員合列。表 19 的藝術、娛樂及休閒服務業總計與運動、娛樂及休閒服務業分欄也用同一寬職類，無法拆私人教練和活動從業人員，更不能由此判定兩職待遇差。表內民國 114 年 7 月平均經常性薪資用新臺幣元，民國 113 年平均全年薪資所得用新臺幣萬元。資料是調查範圍內全時受僱，部分工時、承攬、自營需另核。\n\n健身職缺先辨固定月薪、堂次給付及績效條件，當班館務、會員服務、跨場館交通或取消如何計時。定型化契約是業者與消費者的服務安排，消費者買課的金額不可視同教練所得。活動職缺同樣要查全時、時薪或個別活動契約，將前置聯繫、場地安排、執行、撤場和成果結算納入。國民體適能推廣中心計畫同時列按課核銷與常設指導員月薪，這只說明該計畫兩種給付。\n\n帶兩個實際職缺到同一張紙上，寫出固定或保證金額、可核的排班和預估投入時數。把個人交通、保險或備課是否已有給付問成書面，把取消、活動延期、獎金門檻與月經常薪資分欄。若一份賣課抽成、另一份按月受僱，要先辨兩種約定在空班或活動取消時還會給多少，才比較自己可接受的收入波動。",
+    "certs": [
+      {
+        "name": "國民體適能指導員初級、中級、高級",
+        "officialScope": "運動部資格檢定辦法依級區分業務範圍，初級涵蓋未滿 65 歲體適能活動；中級增加健身中心指導員與 65 歲以上活動；高級另加訓練輔導與經營管理。報檢、發證另依第 3、5、7 條。",
+        "workplaceBoundary": "母法授權訂定檢定制度。遇商業場館或其他活動職缺，查 適用的方案、法令及雇主職責，國民資格、雇主接受的專業證和處理健康事件的權限各有不同。",
+        "verificationTips": "請雇主明列須持哪一級、是否限工作對象或場域，以及報檢與在職資格維持由誰負責。",
+        "officialLinks": [
+          {
+            "label": "國民體適能指導員資格檢定辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0120024",
+            "note": "第 2 條到第 7 條，查業務等級、報檢及發證。"
+          },
+          {
+            "label": "國民體育法第 10 條",
+            "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0120001&flno=10",
+            "note": "檢定制度的法律授權。"
+          }
+        ]
+      },
+      {
+        "name": "有效 CPR+AED 與雇主指定 C 級證",
+        "officialScope": "i 運動平台一則柏文健康事業私人教練公告明列有效 CPR+AED 與特定協會 C 級證；同站另一職缺沒有列相同專業證要求。",
+        "workplaceBoundary": "具名例只證個別雇主條件；證書及公司授權各有適用範圍，活動場務仍依場館安全通報辦法分工。",
+        "verificationTips": "問對方接受哪些發證單位、證明有效期限及補訓安排。",
+        "officialLinks": [
+          {
+            "label": "柏文健康事業私人教練職缺",
+            "href": "https://isports.sa.gov.tw/apps/SGM/Career/job.aspx?PKNO=E50gm7oAvvI%3D",
+            "note": "個別徵才的工作內容與專業條件。"
+          },
+          {
+            "label": "私人教練徵才第二例",
+            "href": "https://isports.sa.gov.tw/apps/SGM/Career/job.aspx?PKNO=bQ9StsjHpuQ%3D",
+            "note": "按該職缺查服務課型與條件。"
+          }
+        ]
+      },
+      {
+        "name": "社區運動俱樂部計畫的申請及場地核對",
+        "officialScope": "全民運動署計畫列申請主體、初審、核定、申請文件和活動成果。方案或場地准用以當期計畫、主管單位回覆及適用場館安排為準。",
+        "workplaceBoundary": "活動執行員負責整備資料或現場工作，場地和補助由各權責單位批准。若工作含帶課，仍要回查該班教練資格。",
+        "verificationTips": "查雇主的主辦、協辦及場館責任，問面試中看哪個文件可以辨認授權。",
+        "officialLinks": [
+          {
+            "label": "115 年推動社區運動俱樂部實施計畫",
+            "href": "https://ws.moi.gov.tw/Download.ashx?n=MTE15bm05o6o5YuV56S%2B5Y2A6YGL5YuV5L%2Bx5qiC6YOo5a%2Bm5pa96KiI55WrLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDAwL3JlbGZpbGUvMTIzNTcvMzM4MDkyL2NjMDdhNDY2LTU5ZmEtNGM0OC05NWUxLTU3OTc3MDQxZmEzNS5wZGY%3D",
+            "note": "正文伍至柒及活動申請與成果表，主協辦、場地、日期及參與人次。"
+          },
+          {
+            "label": "115 年國民體適能推廣中心計畫",
+            "href": "https://ws.sports.gov.tw/Download.ashx?n=44CM5ZyL5rCR6auU6YGp6IO95o6o5buj5Lit5b%2BD44CN6KiI55WrLnBkZg%3D%3D&u=L0ZTMDEvRmlsZVBhdGgvMi9yZWxmaWxlLzQ4LzIxMjcwLzhlNmQzNGIyLWZlNzgtNDlkMy05Nzk5LWI1MzQwMTNjODEzNi5wZGY%3D#page=20",
+            "note": "附件 2 列 3、4，及附件 10，限該計畫的核銷與擬聘用流程。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "問清三筆最容易漏算的工時與給付",
+    "interviewChecklistQuestions": [
+      {
+        "label": "健身課",
+        "question": "最低保障是多少，堂次取消、備課、會員聯絡和館務由誰記工時？"
+      },
+      {
+        "label": "活動場",
+        "question": "活動改期或少一個場次時，先前聯繫、場地工作及撤場可否另計，成果最晚何時交？"
+      },
+      {
+        "label": "兼任與續約",
+        "question": "若另派課程或場務，工作項和給付是否書面調整，保險與續約條件能否核對？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "四週紙面作品",
+    "title": "完成課務異動件或活動營運冊",
+    "summary": "用空白公開契約、課表、申請表的欄位，加上自擬內容。交給同學找出誰負責核、什麼狀態可通知、哪些疑點要留待查證。",
+    "tracks": [
+      {
+        "id": "lessons",
+        "title": "團體健身課務紀錄",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "從契約抽出堂數期限、指派教練和服務比例，與公共場館課表詞彙逐項對照。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "設計一張匿名團體課表與堂次紀錄，試寫原排、實施、取消或待核時分別要找哪份原件。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "假設教練或課室異動，列出業者與館方各須回覆的位置和通知原因。請同學按原時程核證據。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交含原版、修改版、差異單的課務包，說明臨時轉接給誰及怎麼用紙面追件，避開任何真實會員及帶課。"
+          }
+        ]
+      },
+      {
+        "id": "recreation",
+        "title": "社區闖關帶領與分工冊",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀社區活動申請表和成果表，自擬社區闖關對象、主協辦、日期及場地，寫一段開場規則和輪替說明。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用紙卡走一遍帶領順序，做匿名分工和報到表，將可容名額、報名成立、簽到分列。請同學只按開場說明排出輪替。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "用自擬的參與者回應模擬一關排隊或不懂規則，寫分組或講解如何調整。把帶領者可調的安排與待場館確認的變動分開。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交規則、帶領流程、調整緣由、回饋及成果摘要，讓同學可核哪一關完成、人次怎麼算、哪項權限仍待確認。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "先選你想做的服務與能接受的班表",
+    "summary": "光喜歡運動還不足以決定兩職。看自己最想長期帶課、處理活動排程，還是協作場地和人員，對照其中會重複出現的日常。",
+    "skillsHeading": "可拿來試做的技能",
+    "conditionsHeading": "班表及環境條件",
+    "skillsOptions": [
+      {
+        "id": "reconcile",
+        "track": "roleA",
+        "label": "按合約核對堂次",
+        "summary": "能追服務比例、指定教練和可核的出席紀錄，遇改期用可查版本另列。",
+        "interviewQuestions": [
+          "可看一份沒有學員姓名的課務記錄，說說教練和櫃檯各填什麼？"
+        ]
+      },
+      {
+        "id": "instruction",
+        "track": "roleA",
+        "label": "講清當班安排",
+        "summary": "能用簡單文字寫清該堂的服務安排、已通知內容和需要通報的場館事項。",
+        "interviewQuestions": [
+          "團課新人如何從旁協作轉為獨立帶課？"
+        ]
+      },
+      {
+        "id": "flow",
+        "track": "roleB",
+        "label": "同時追場地與人員",
+        "summary": "能拆時段、權限、主協辦與誰聯絡參與者，遇一處變更先列影響。",
+        "interviewQuestions": [
+          "如果場地不能用，誰有權替換以及怎麼還原通知時序？"
+        ]
+      },
+      {
+        "id": "count",
+        "track": "roleB",
+        "label": "把參與紀錄算對",
+        "summary": "分辨報名、報到與活動人次，讓另一人能用原件重查。",
+        "interviewQuestions": [
+          "成果件如何區分參與者、時段和重複到場？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "blocks",
+        "track": "roleA",
+        "label": "能接受非連續課時",
+        "summary": "早晚及週末高需求時段可能切割班表，問空堂、備課、館務與加課如何給付。",
+        "interviewQuestions": [
+          "固定課表和臨代各占多少班，跨地點交通是否另計？"
+        ]
+      },
+      {
+        "id": "clients",
+        "track": "roleA",
+        "label": "能處理學員服務疑問",
+        "summary": "堂數、指定教練或取消異動由原契約和業者確認，教練按指派代通知。",
+        "interviewQuestions": [
+          "如果會員問退費或換課，可先答哪些問題、哪些要轉交？"
+        ]
+      },
+      {
+        "id": "weekend",
+        "track": "roleB",
+        "label": "能接受活動日人潮",
+        "summary": "活動現場順序可能因流量與場地變更調整，文書追回及成果通常有期限。",
+        "interviewQuestions": [
+          "活動週末後的清點、場地還原及成果，怎樣算進工時？"
+        ]
+      },
+      {
+        "id": "partners",
+        "track": "roleB",
+        "label": "願意等跨組織回覆",
+        "summary": "兩個單位可能同時承辦不同環節；把聯絡時段、版本和待核風險留在表上。",
+        "interviewQuestions": [
+          "哪些窗口是固定搭檔，什麼時候可由我直接決定、什麼要請示？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "面試請對方拿日常用的版本，說明活動日、當班時段和休館時各做什麼。"
+    ],
+    "crossTrackNote": "教練轉活動可用團課說明、出席文件與現場溝通經驗，另練對接場地及預算。活動轉教練要查報檢與雇主資格，補課務、帶課與服務責任。",
+    "offlinePrintHint": "抄下可接受的工作時段、最想問的給付和一個交付樣本，面試後寫回雇主例子。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "紙上試做｜海榕課務與活動交班",
+    "summary": "任選一軌，替虛擬場館海榕交一張紙面便條。先查公共文件格式再辨卡上資料狀態，留下一位承辦能找到的欄位。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照的公開原件：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "健身教練服務定型化契約應記載及不得記載事項",
+        "href": "https://www.ey.gov.tw/File/71BE6DBD396F4F4D?A=C#page=1",
+        "note": "壹之二至五可核保險、堂數與期限、指定教練及金額。"
+      },
+      {
+        "label": "115 年推動社區運動俱樂部實施計畫",
+        "href": "https://ws.moi.gov.tw/Download.ashx?n=MTE15bm05o6o5YuV56S%2B5Y2A6YGL5YuV5L%2Bx5qiC6YOo5a%2Bm5pa96KiI55WrLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDAwL3JlbGZpbGUvMTIzNTcvMzM4MDkyL2NjMDdhNDY2LTU5ZmEtNGM0OC05NWUxLTU3OTc3MDQxZmEzNS5wZGY%3D",
+        "note": "正文伍至柒及活動申請與成果表，主協辦、場地、日期及參與人次。"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummary": "海榕 09:10 課務卡 K4 第 2 版。契約列六堂，前四堂有出席紀錄，第 5 堂有業者書面取消，第 6 堂無出席或取消紀錄。補課及退費欄空白。課務主管已審閱並派班員追查，班員回填 K4，異動由業者依契約確認。海榕 14:25 活動卡 C9 第 4 版列容額 36 人、報名成立 30 人、簽到登錄 22 人。活動領班已審閱並派場務員查簽到原表和場館回覆，回填 C9；主辦承辦人確認最終結算，結算名冊尚未確認，備用場地是否可用仍待場館回覆。",
+    "taskA": {
+      "title": "A 軌｜核課務堂次與異動權責",
+      "instruction": "留場館、卡號、時間和版次。算可證堂數占契約堂數的比例；區分第 5 堂與第 6 堂，分列服務、補課與退費的狀態。寫明審閱、已指派追件的人、回填位置及業者的確認責任。"
+    },
+    "taskB": {
+      "title": "B 軌｜核報到比例與場地狀態",
+      "instruction": "留場館、卡號、時間和版次。寫容額、成立報名、簽到與無簽到人數，用成立報名作分母。區分其餘人到場、最終結算、備用場地的狀態，寫明審閱、已指派追件的人、回填位置與各自確認者。"
+    },
+    "rubricTitle": "每軌核對四項",
+    "rubricPassRule": "共用兩項和所選軌兩項都要符合。分開保留已查、待查與有權確認的資料。",
+    "rubricItems": [
+      "共用：識別海榕、卡號、版次與時間，數字附單位和分母。",
+      "共用：說明已審閱、受派查件、原件及回填欄，列明各自確認者。",
+      "A軌：列契約堂次、已證堂次及比例，分辨兩種異動紀錄。",
+      "A軌：分開判讀服務未證，以及補課、退款尚無確認。",
+      "B軌：容額、報名、已簽到、無簽到四個數字及比率可核。",
+      "B軌：分列未簽到者是否到場、主辦結算狀態及仍待場館回覆。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerA": "海榕 K4 第 2 版，09:10。已有四堂可證，原約六堂，比例 4／6。第 5 堂查到業者書面取消。第 6 堂是否有提供服務待查，補課及退費也各待確認。課務主管已看卡並指派班員查第 6 堂簽到、取消資料及後續通知，記回 K4；補課或退費由業者按契約確認。",
+    "sampleAnswerB": "海榕 C9 第 4 版，14:25。場地可容納 36 人。報名成立者有 30 人，登錄簽到 22 人，以報名成立計 22／30，約 73.3%。那 8 人是否到場待查。主辦承辦人尚未確認結算人次，備用場地也在等場館答覆。活動領班已看卡並指派場務員調簽到原表、追場館回覆，結果記回 C9。"
+  },
+  "tools": {
+    "title": "先拿工作樣本問雇主",
+    "summary": "用職涯工具記下最想試的工作和班表疑問，帶著一個能回查的情境去面試。",
+    "cards": [
+      {
+        "id": "riasec",
+        "tone": "neutral",
+        "badge": "看工作偏好",
+        "meta": "何倫興趣測驗 60 題",
+        "title": "哪一種與人工作的方式最吸引你",
+        "description": "回看自己想專注帶領學員、照顧現場服務還是協助方案執行。",
+        "purposeHint": "把偏好與一個實際職責對照。",
+        "ctaLabel": "看何倫興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "style",
+        "tone": "accent",
+        "badge": "看安排方式",
+        "meta": "職涯規劃與工作風格測驗",
+        "title": "你偏好可預期的班表，還是活動日變動",
+        "description": "從結果找一項想問雇主的排班或交接條件。",
+        "purposeHint": "先核願意長期執行的時段。",
+        "ctaLabel": "看工作風格測驗",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "tone": "roleA",
+        "badge": "再看相近職責",
+        "meta": "職業對比",
+        "title": "比較教練、場務與活動方案工作",
+        "description": "查職缺是否涉及課程交付、行政安排、營運或三者分時。",
+        "purposeHint": "選有相同服務對象的另一組對比。",
+        "ctaLabel": "開啟職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "tone": "roleB",
+        "badge": "留面試筆記",
+        "meta": "職涯興趣工作表",
+        "title": "記下兩個班表與一個資格疑點",
+        "description": "在紙上比較給付、雇主要求、場館通報和能看到的證據。",
+        "purposeHint": "面試後可以更新每條觀察。",
+        "ctaLabel": "使用職涯興趣工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "職業檔案",
+    "profileLinks": [
+      {
+        "label": "健身訓練師與團體健身指導",
+        "href": "/zh-TW/career/jobs/exercise-trainers-and-group-fitness-instructors"
+      },
+      {
+        "label": "休閒活動從業人員",
+        "href": "/zh-TW/career/jobs/recreation-workers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "choose",
+      "question": "我更適合健身帶課還是休閒活動執行？",
+      "answer": "想在個人課或團課長期練服務安排和會員溝通，先看健身指導。喜歡搭場地、時間和協辦關係並處理活動變化，先看活動執行。用一份課務、一份分工表作比較。"
+    },
+    {
+      "id": "risk",
+      "question": "哪一種班表或工時最值得在面試時問？",
+      "answer": "健身端問週末或晚班帶課、空堂、會員聯絡及取消怎麼算。活動端問最繁忙時段、改期、場地還原及成果何時交。把未在場館的備課和聯繫也算進工時。"
+    },
+    {
+      "id": "credential",
+      "question": "私人教練和社區活動人員一定要同一張證嗎？",
+      "answer": "先核國民體適能指導員資格辦法的適用等級和約定場域，再查職缺另列的證書。活動籌辦及場務一般先由主辦分工，若兼帶課，須依實際方案和用人條件核證。"
+    },
+    {
+      "id": "pay",
+      "question": "教練和活動執行誰的薪資高？",
+      "answer": "勞動部表 3、19 以同一較廣職類合計健身及休閒指導，無法比較這兩個細職。教練問固定給付、按堂金額、取消堂與績效門檻；活動職問時薪或按場給付、事前聯繫及事後撤場和成果是否計時。請雇主寫清新人定級、獨立帶課或獨立帶活動單元的考核，以及通過後何時調薪。若工作長期只賣課、登記或撤場，問何時可接核心帶領及成果回顧。拿同城同級的書面條件，把保證收入和必要自付成本換到同期間，再除以含前後置工作的總工時，抽成和臨時加場另列。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 可以代替排課或活動調度嗎？",
+      "answer": "在合規權限內可用工具查撞期、提醒待確認和核欄位，但更新後還要由人逐一查場地回覆、課務或契約。通報、批准和向參與者說明仍由館方、業者或主辦負責。"
+    },
+    {
+      "id": "hybrid",
+      "question": "同一工作同時要求帶團課與執行活動，怎麼比職缺？",
+      "answer": "列出當班受派的堂次、活動分工和時段，以及哪段會另計給付。問教練指派、場地更改和策畫工作各由誰審閱，避免把兼任兩套交付只寫成一個籠統職稱。"
+    },
+    {
+      "id": "portfolio",
+      "question": "求職前沒有帶真課或辦真活動，能拿什麼樣本？",
+      "answer": "做一頁課務異動通知草稿或活動分工與報到表，另附案例原件與覆核範圍。請同學只用你的版本重查一個決定，查不到再補到交付件。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "lessons",
+      "title": "臺灣帶課資格與契約",
+      "links": [
+        {
+          "label": "國民體適能指導員資格檢定辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0120024",
+          "note": "第 2 條到第 7 條，查業務等級、報檢及發證。"
+        },
+        {
+          "label": "國民體育法第 10 條",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=H0120001&flno=10",
+          "note": "檢定制度的法律授權。"
+        },
+        {
+          "label": "健身教練服務定型化契約應記載及不得記載事項",
+          "href": "https://www.ey.gov.tw/File/71BE6DBD396F4F4D?A=C#page=1",
+          "note": "壹之二至五可核保險、堂數與期限、指定教練及金額。"
+        },
+        {
+          "label": "柏文健康事業私人教練職缺",
+          "href": "https://isports.sa.gov.tw/apps/SGM/Career/job.aspx?PKNO=E50gm7oAvvI%3D",
+          "note": "個別徵才的工作內容與專業條件。"
+        },
+        {
+          "label": "私人教練徵才第二例",
+          "href": "https://isports.sa.gov.tw/apps/SGM/Career/job.aspx?PKNO=bQ9StsjHpuQ%3D",
+          "note": "按該職缺查服務課型與條件。"
+        },
+        {
+          "label": "白河區社區運動俱樂部課務",
+          "href": "https://baihe.tainan.gov.tw/News_Content.aspx?n=20859&s=8828907",
+          "note": "具名場館公開課表、入場及預約條件。"
+        }
+      ]
+    },
+    {
+      "id": "recreation",
+      "title": "社區運動活動與專案",
+      "links": [
+        {
+          "label": "115 年推動社區運動俱樂部實施計畫",
+          "href": "https://ws.moi.gov.tw/Download.ashx?n=MTE15bm05o6o5YuV56S%2B5Y2A6YGL5YuV5L%2Bx5qiC6YOo5a%2Bm5pa96KiI55WrLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDAwL3JlbGZpbGUvMTIzNTcvMzM4MDkyL2NjMDdhNDY2LTU5ZmEtNGM0OC05NWUxLTU3OTc3MDQxZmEzNS5wZGY%3D",
+          "note": "正文伍至柒及活動申請與成果表，主協辦、場地、日期及參與人次。"
+        },
+        {
+          "label": "115 年國民體適能推廣中心計畫",
+          "href": "https://ws.sports.gov.tw/Download.ashx?n=44CM5ZyL5rCR6auU6YGp6IO95o6o5buj5Lit5b%2BD44CN6KiI55WrLnBkZg%3D%3D&u=L0ZTMDEvRmlsZVBhdGgvMi9yZWxmaWxlLzQ4LzIxMjcwLzhlNmQzNGIyLWZlNzgtNDlkMy05Nzk5LWI1MzQwMTNjODEzNi5wZGY%3D#page=20",
+          "note": "附件 2 列 3、4，及附件 10，限該計畫的核銷與擬聘用流程。"
+        }
+      ]
+    },
+    {
+      "id": "labor",
+      "title": "統計職類與全時受僱薪資",
+      "links": [
+        {
+          "label": "主計總處職業判定歸類",
+          "href": "https://www.stat.gov.tw/public/Attachment/8919114838A8SD8TAF.pdf#page=47",
+          "note": "PDF 第 47 頁 3422 的健身與康樂活動職類例示。"
+        },
+        {
+          "label": "勞動部職類別薪資調查",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/post",
+          "note": "表 3、19，觀察全時受僱寬職類與行業。"
+        }
+      ]
+    }
+  ]
+}

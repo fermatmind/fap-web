@@ -1,0 +1,613 @@
+{
+  "pairId": "first-line-supervisors-of-construction-trades-and-extraction-workers-vs-reinforcing-iron-and-rebar-workers",
+  "locale": "en",
+  "title": "Construction Crew Supervisors vs. Reinforcing Iron and Rebar Workers: Lead the Crew or Build the Reinforcement",
+  "shortTitle": "Construction Crew Supervisors vs. Reinforcing Iron and Rebar Workers",
+  "description": "Compare construction crew leadership and reinforcing ironwork, including working conditions, apprenticeships, U.S. wages and a paper handoff.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At a bridge project, a rebar worker sees that a bundle tag and its delivery record disagree. The crew supervisor has two teams asking whether that package will be ready for the next handoff. Choose first-line construction supervision if you want responsibility for people, schedules and unresolved problems across the day. Choose reinforcing iron and rebar work if you want the physical trade of building steel reinforcement for concrete and can spend much of a shift focused on one crew's work.\n\nThe federal supervisor occupation includes construction trades and extraction crews. The comparison here follows the construction side. Job listings can use “foreman” for a working lead who still does trade work or for someone assigned to coordinate several crews. Ask how much of the shift is spent on each and what you sign or submit when work is waiting on another team.",
+    "roleA": {
+      "badgeTitle": "Crew assignments and field coordination",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Construction foreman, construction supervisor, field supervisor, site superintendent",
+      "keywords": "Look-ahead schedule, daily report, work assignments, outstanding reviews, coordination"
+    },
+    "roleB": {
+      "badgeTitle": "Concrete reinforcement and trade handoff",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Reinforcing ironworker, rebar worker, rodbuster",
+      "keywords": "Reinforcing steel, bar list, material tag, drawing revision, inspection records"
+    },
+    "interviewBoundaryTitle": "Ask what the crew hands over",
+    "interviewBoundaryQuestions": [
+      "When one team is held up, who owns the next plan and who can approve a change to it?",
+      "Which records would a new rebar worker read or report against, and who reviews their work before it passes to the next team?"
+    ],
+    "riasecBoundaryNote": "Holland labels help describe work interests. Evaluate the required trade experience, crew responsibility and site conditions separately."
+  },
+  "topology": {
+    "title": "Follow one reinforcing work package",
+    "summary": "Crew leadership and reinforcing ironwork both depend on reliable information. A supervisor uses it to coordinate a sequence across crews. A trade worker uses it to keep work and evidence tied to the assigned package.",
+    "ariaLabel": "Construction crew planning and reinforcing ironwork documentation",
+    "leftZoneTitle": "First-line supervisor",
+    "leftSteps": [
+      {
+        "title": "Read today's commitments",
+        "detail": "Check the look-ahead schedule, the assignment list and the reviews that each crew is waiting on."
+      },
+      {
+        "title": "Resolve conflicts between crews",
+        "detail": "Bring a delivery or inspection conflict to the responsible person. Protect the next handoff from assumptions about what is ready."
+      },
+      {
+        "title": "Leave the daily report",
+        "detail": "Capture what the team completed, what remains open and who owns the next decision."
+      }
+    ],
+    "centerZoneTitle": "Shared reference",
+    "upperBridge": {
+      "title": "One work package",
+      "line1": "Both crews need the current drawing revision.",
+      "line2": "The header gives a common reference for questions and records."
+    },
+    "lowerBridge": {
+      "title": "Two records at handoff",
+      "line1": "The supervisor carries the open item into the crew plan.",
+      "line2": "The rebar worker reports the material or work record to the trade lead."
+    },
+    "rightZoneTitle": "Reinforcing iron and rebar worker",
+    "rightSteps": [
+      {
+        "title": "Read the assignment",
+        "detail": "Know which work package and reinforcing steel records belong to your crew's assigned work."
+      },
+      {
+        "title": "Report the observation",
+        "detail": "If a material tag and the paperwork disagree, keep the exact references and take the discrepancy to the lead."
+      },
+      {
+        "title": "Hand over trade evidence",
+        "detail": "State what was observed or completed and what remains unverified so that the authorized reviewer can follow it."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare a workday on each side",
+    "summary": "Start with the work you produce, the environment and who takes the next decision. Open the remaining rows for employers and cycles, entry, and career moves.",
+    "roleAColumn": "Construction Crew Supervisors",
+    "roleBColumn": "Reinforcing Iron and Rebar Workers",
+    "expandButtonLabel": "Show 3 rows on employers and cycles, entry preparation, and career moves",
+    "collapseButtonLabel": "Hide 3 rows on employers and cycles, entry preparation, and career moves",
+    "hybridRoleNote": {
+      "prefix": "Some posts combine hands-on work and crew leadership. The public works class description from ",
+      "linkLabel": "the City of Gaithersburg",
+      "href": "https://www.governmentjobs.com/careers/gaithersburgmd/classspecs/1852977",
+      "suffix": " includes both field tasks and coordination across crews. Ask how the target vacancy divides the time."
+    },
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core deliverable",
+        "roleA": "A coordinated shift with named assignments and a daily report that explains progress and delays. The supervisor links the crew's work with dependencies such as deliveries, other trades and upcoming reviews. A workable schedule includes who will follow up when a commitment cannot be met.",
+        "roleB": "The reinforcing steel work assigned to the crew, plus a clear account of what is complete or requires review. The trade worker's report is most useful when it identifies the package and material record so a lead can locate the same issue later.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "A drawing register, the look-ahead schedule, daily report and a request for information (RFI) or nonconformance report (NCR) register. These may be paper or digital. The supervisor needs a reliable record to distinguish a request for review from a confirmed decision.",
+        "roleB": "A reinforcing bar list, material tags, rebar drawings, delivery records and the tools the employer authorizes for the trade. Focus on what each object tells the worker. The tag identifies material. A drawing revision identifies a version. Read the separate review response to see whether the designated reviewer approved that version or left it pending.",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "Work environment and trade-offs",
+        "roleA": "Field walks, radio calls and short meetings can break up time for planning and records. A day may carry pressure to keep several crews moving while a decision is pending. Even a role with a field office may involve weather, travel, early starts and difficult conversations about schedule changes.",
+        "roleB": "BLS describes physically demanding ironwork. For reinforcing work, extended standing, repeated bending, material handling, outdoor exposure and travel can make the job a poor fit even if the trade itself appeals. Weather or a gap between projects can change available hours. Look for the conditions of the specific crew rather than assume all ironwork feels the same.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Decision and sign-off",
+        "roleA": "A foreman may coordinate crew assignments and report an open item. Design disposition, independent acceptance and project release can belong to separate designated people under the contract. Find out which supervisor entries document facts and which represent assigned decision authority.",
+        "roleB": "A worker can report a discrepancy with an identifiable tag, record or location, and report assigned work to the lead. Production work and trade self-checks are separate from independent acceptance. An inspector's record and the project's release authorization are separate decisions, too.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and cycles",
+        "roleA": "General and specialty contractors, heavy civil employers and some public works departments hire frontline leadership. Construction phases and the contractor's next project affect continuity. A municipal vacancy may follow a pay grade or hiring rules very different from a subcontractor's site role.",
+        "roleB": "Foundation and building-structure contractors and heavy civil firms are documented employers for reinforcing ironworkers. New concrete work or a bridge contract can bring a crew to another site. Ask a small specialty contractor what happens after a package ends and where its next crews report.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry preparation",
+        "roleA": "Relevant trade experience helps only if you can show you coordinated people, competing work and reporting. A public works vacancy can require years of prior craft and lead experience. Check what the employer accepts as leadership experience and whether the crew lead does manual work as well.",
+        "roleB": "Registered Apprenticeship combines paid work and classroom instruction with a sponsor's progression rules. BLS also identifies employer on-the-job training. Ask which assignments teach reinforcing work and which cover structural iron. Read the sponsor's entry rules and its schedule for hours and class time.",
+        "defaultVisible": false
+      },
+      {
+        "id": "moves",
+        "dimension": "Career moves",
+        "roleA": "A crew supervisor can build evidence for broader field leadership through coordination across trades, written handoffs and people development. A different title can bring budget responsibility or fewer direct reports. Ask what grade criteria apply to the next actual role.",
+        "roleB": "Journey-level trade work can deepen before any move into a working foreman position. Experienced workers who want to lead crews should be able to explain how they handled an open issue, transferred information and trained another person under the employer's rules.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A tag and a receiving record disagree",
+    "summary": "In this simulated project, a rebar worker notices that the material tag shown on a delivery photo has a different reference from the receiving log. The next crew asks the supervisor whether the package is ready for review.",
+    "triggerLabel": "Problem on the records: ",
+    "triggerBody": "The photo is identifiable, but the receiving entry has no signed reconciliation. The rebar worker has a written reference to flag. The foreman's look-ahead shows a planned handoff without confirmation.",
+    "triggerCaveat": "The roles below are assigned for this paper example. Real approval and release authority comes from the employer's delegation and the contract's quality plan.",
+    "rows": [
+      {
+        "stage": "Report the discrepancy",
+        "roleLabel": "Rebar worker",
+        "tone": "roleB",
+        "verifiedFacts": "The worker can point to the material tag photo, the receiving entry and the package heading, and tell the trade lead when each was recorded.",
+        "openGaps": "The package has no verified match on the records reviewed, so the worker leaves the disputed reference unresolved.",
+        "actionAndApproval": "The trade lead approves submission of the observation note. The designated receiving-record clerk attaches that approved note and keeps the original entry visible."
+      },
+      {
+        "stage": "Coordinate the dependency",
+        "roleLabel": "First-line supervisor",
+        "tone": "roleA",
+        "verifiedFacts": "The supervisor can identify the crew waiting for the review and the downstream item attached to the same package.",
+        "openGaps": "Crew readiness does not establish which material record is correct or whether independent acceptance has occurred.",
+        "actionAndApproval": "The supervisor sends the issue and schedule impact to the project quality reviewer. The reviewer signs the documentary disposition, and the designated project records coordinator logs that decision. The superintendent approves any revised crew notice, which the shift coordinator records and distributes."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes the paperwork loop",
+    "recoveryAcceptanceCriteria": "The project records coordinator can trace the signed disposition to the material and package references. The trade lead can see the corrected or supplemented record. The shift coordinator can point to the approved schedule notice and tell the affected crew which decision remains separate. A closed paperwork issue does not certify the work or authorize a pour.",
+    "defenseLayerNote": "Keep the observation, the planning update, and any eventual independent acceptance as distinct records. Refer safety concerns through the site's reporting channels to the designated lead."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay, apprenticeship and jobsite credentials",
+    "summary": "Compare guaranteed cash, paid time and the actual job's responsibility before valuing a move out of the trade or into crew leadership.",
+    "salaryHeading": "May 2025 national annual wage distributions",
+    "salaryBody": "The published pay distributions overlap. The reinforcing worker's 90th percentile exceeds the first-line supervisor's median, and the supervisor's 25th percentile is below the trade's 75th percentile. May 2025 U.S. BLS OEWS national annual wages at the 10th, 25th, 50th, 75th and 90th percentiles are $53,280, $63,400, $79,920, $101,460 and $128,260 for first-line supervisors of construction trades and extraction workers, and $43,310, $47,990, $58,970, $77,320 and $104,540 for reinforcing iron and rebar workers. Both are detailed national employee series. The supervisor series includes extraction as published. These are straight-time gross wage estimates for covered employees, excluding self-employment, overtime and shift premiums, and employer benefit costs. Subtracting the published medians gives a $20,950 descriptive national gap. The result is neither a construction-only supervisor benchmark nor a forecast of a promotion's value.\n\nA supervisor offer may state an annual salary or hourly rate plus separate on-call, travel or extra-time terms. For example, Pittsburgh published an annual salary for a nonexempt construction foreman vacancy. The payroll treatment comes from the actual job's terms and classification. For reinforcing work, compare the journeyperson base with the apprentice step rate, plus rush, travel or other additions only where the offer provides them. A covered public-works wage determination may list fringe amounts and overtime separately from the basic hourly rate. California's ironworker determination illustrates those separate lines. A printed total package is a different figure from spendable hourly cash.\n\nNormalize local offers over the same calendar. An illustrative $34 hourly role with 1,800 paid straight-time hours gives $61,200 before separately documented additions. An illustrative $67,000 supervisory offer with $3,400 in unreimbursed travel leaves $63,600 before tax and other costs. Deduct the rebar role's travel too if it has any, and check whether the two offers actually cover the same paid weeks. If you are just entering the trade, make a five-year table with each written apprentice step, paid work hours, classroom costs, tools, unpaid gaps and any delayed start. On a supervisor preparation route, enter your actual paid years in the craft and subtract tuition only if your chosen route requires it. Preserve unknown promotion timing and compensation as open lines.",
+    "certs": [
+      {
+        "name": "Registered Apprenticeship",
+        "officialScope": "Apprenticeship.gov describes paid work with a mentor, related instruction, progressive wages and a portable credential on completion. California's Division of Apprenticeship Standards lists a 48-month Local 229 J.A.T.C. structural and reinforcing ironworker program, minimum age 18, high school diploma or equivalent, physical entry requirements and driver's license.",
+        "workplaceBoundary": "The sponsor admits apprentices, administers the approved training and documents progression. The program is a way into the trade. Completion does not name the worker as a supervisor, inspector or authorized release signer.",
+        "verificationTips": "Read the exact sponsor listing and ask the sponsor which periods count toward step advancement. Compare the California program with Washington's Local 86 listing before assuming that education or entry rules transfer.",
+        "officialLinks": [
+          {
+            "label": "Apprenticeship.gov career seeker guidance",
+            "href": "https://www.apprenticeship.gov/career-seekers"
+          },
+          {
+            "label": "California DAS · Local 229 sponsor record",
+            "href": "https://www.dir.ca.gov/databases/das/results_aigdetail.asp?offset=0&varOccId=9044"
+          },
+          {
+            "label": "Washington Career Bridge · Local 86 program record",
+            "href": "https://careerbridge.wa.gov/learn/program/171"
+          }
+        ]
+      },
+      {
+        "name": "OSHA Outreach course completion",
+        "officialScope": "OSHA-authorized trainers deliver 10-hour worker-awareness and 30-hour courses intended for supervisors or people with some safety responsibilities. OSHA describes the cards as course completion rather than certification. The federal Outreach program is voluntary and separate from training under specific OSHA standards.",
+        "workplaceBoundary": "A jobsite, project or employer may impose its own requirement. A card is neither a trade qualification nor a named employer's assignment to decide an inspection or release.",
+        "verificationTips": "Verify the course and trainer through OSHA. Verify any site training rule separately with the employer or the relevant local authority.",
+        "officialLinks": [
+          {
+            "label": "OSHA Outreach Training FAQ",
+            "href": "https://www.osha.gov/training/outreach/faq"
+          }
+        ]
+      },
+      {
+        "name": "New York City Site Safety Training",
+        "officialScope": "On NYC construction and demolition sites that require a site safety plan and a designated Construction Superintendent, Site Safety Coordinator or Site Safety Manager, NYC Buildings describes a minimum of 40 hours for workers and 62 hours for its covered supervisors, which include designated competent persons. Department-registered providers authorized to issue SST cards deliver the required training and issue the cards.",
+        "workplaceBoundary": "This municipal training and access requirement is tied to the site and covered role. Confirm whether a foreman is covered as a worker or designated in a supervisor category. The local card does not transfer engineering or quality authority.",
+        "verificationTips": "Verify whether the project is covered, your actual role and which provider can issue the card. Confirm the assigned site's requirements before paying for training.",
+        "officialLinks": [
+          {
+            "label": "NYC Department of Buildings · training and SST rules",
+            "href": "https://www.nyc.gov/site/buildings/safety/training.page"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Get these terms on the offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Paid time",
+        "question": "What happens to base pay when a project closes, travel is required or weather shortens the week?"
+      },
+      {
+        "label": "Responsibility",
+        "question": "Which crews and records would I own, and whose signature do I need for a decision beyond my authority?"
+      },
+      {
+        "label": "Progression",
+        "question": "Which approved work, training hours or lead assignments count toward my next wage or grade review?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "30-day portfolio option",
+    "title": "Build a crew reporting or trade evidence sample",
+    "summary": "Build a short set of paper records with invented names and values. For the supervisor track, Caltrans's daily-report guidance shows separate roles, work records and interruptions. For the rebar track, the EPA archive's blank nonconformance report separates identifying an issue from disposition and closure. The public links are in the paper exercise. Keep this to documentation.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Crew reporting packet",
+        "badge": "Crew coordination",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the Caltrans report summary to make a one-page shift header. Include crew, contractor, time, work area and an empty decision field. Ask someone else to distinguish confirmed entries from open ones."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Turn a simulated one-day schedule and meeting note into a look-ahead update. Mark who owns each dependency. Show two handoffs and the time at which each was checked."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draft a daily report for a simulated interruption. Attach a dated request for an approval and identify a separate role responsible for distributing the approved update."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Bundle two daily reports and a handoff note. A reader should find each unresolved dependency and its owner without needing you to explain the sequence."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Material evidence packet",
+        "badge": "Trade reference",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Design a paper index for invented material tags, receipt numbers and package references. Give every record a unique link to the part of the simulated office packet where it belongs."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the archived form's identifier and observation fields to write a discrepancy note. Attach two simulated record excerpts. Keep the finding separate from the decision field."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Compose one clarification request about a drawing revision. Attach a dated reply written for this exercise and show where it is filed while inspection remains unverified."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Compile the index, observation and revision request with a disposition cover page. Ask a reader to locate evidence and explain which decisions remain outside the worker's authority."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check the work and the conditions",
+    "summary": "Choose habits you want to develop and demands you could sustain. Convert each priority into an interview question.",
+    "skillsHeading": "The work you want to learn",
+    "skillsOptions": [
+      {
+        "id": "planning",
+        "label": "Track which crew is waiting for what",
+        "summary": "You would like to follow open issues across several crews and leave a schedule others can act on.",
+        "interviewQuestions": [
+          "Could you show a redacted look-ahead schedule and explain what the new supervisor updates?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "identity",
+        "label": "Match materials to the right records",
+        "summary": "You prefer to work close to the material and give a lead a specific reference when something disagrees.",
+        "interviewQuestions": [
+          "Which records are a new reinforcing worker expected to use and report against?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "escalation",
+        "label": "Close a written handoff",
+        "summary": "You can record the problem, the receiving role and the exact evidence that would support a later decision.",
+        "interviewQuestions": [
+          "Who approves an exception and who enters the approved status?"
+        ]
+      }
+    ],
+    "conditionsHeading": "What you can accept on site",
+    "conditionsOptions": [
+      {
+        "id": "interruptions",
+        "label": "Handle competing questions all shift",
+        "summary": "You can revisit the plan after interruptions and keep track of the decisions you still owe.",
+        "interviewQuestions": [
+          "How much of the shift goes to crew coordination, work in the field and records?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "load",
+        "label": "Sustain physical work away from a desk",
+        "summary": "Pay attention to bending, outdoor exposure, transport between sites and how long the work conditions last.",
+        "interviewQuestions": [
+          "What demands are common on a normal shift for this crew, and what support is available to new workers?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "travel",
+        "label": "Work through changing sites and hours",
+        "summary": "A job's commute can change with the project, and a weather stoppage can affect pay.",
+        "interviewQuestions": [
+          "Where were the last two projects, which hours were paid, and what would change during a gap?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What is one core piece of work I would own during my first month?",
+      "What proof would you want before giving me a bigger package or another crew?"
+    ],
+    "crossTrackNote": "Test your tolerance for the actual schedule separately from your interest in the trade or in leading people.",
+    "offlinePrintHint": "Write down the examples you hear, with the employer, shift and conditions so you can compare answers later."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a crew note or a material exception note",
+    "summary": "Take five minutes offline. Choose one track and draft a handoff from the simulated paper records. The public references give examples of record formats. You only need the case below.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Optional public records: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Caltrans · Daily Reports",
+        "href": "https://dot.ca.gov/programs/construction/labor-compliance/labor-compliance-manual/chapter-14",
+        "note": "Introduction distinguishes work items, shifts and stoppages in an agency record."
+      },
+      {
+        "label": "EPA archive · blank Nonconformance Report",
+        "href": "https://archive.epa.gov/region09/waste/archive/web/pdf/construction-quality-assurance-plan_07-2011.pdf#page=75",
+        "note": "Page 75 separates an observation, disposition and closure fields."
+      }
+    ],
+    "factSummaryHeading": "Simulated records at 11:35: ",
+    "factSummary": "Crew board W62 rev 4 lists four handoffs. H1 rev 4 has a signed receiving acknowledgment. H2 rev 4 has one too. H3 rev 3 has a signed acknowledgment. H4 rev 4 has a signed acknowledgment. Count rev 4 rows with a signed receiving acknowledgment. The area superintendent approves the handoff note. The assigned shift clerk records it. Afternoon crew availability is unknown.\n\nMaterial log Q19 rev 6 lists five deliveries. D1 rev 6 matches its tag and has a signed receipt. D2 rev 5 matches and has a signed receipt. D3 rev 6 has a signed receipt but the tag differs. D4 rev 6 matches and has a signed receipt. D5 rev 6 matches but the receipt is unsigned. Count rev 6 rows with matching tags and signed receipts. The project quality lead approves the exception note. The assigned materials clerk records it. Independent inspection disposition is unknown.",
+    "taskA": {
+      "title": "Track A · Crew handoff note",
+      "instruction": "Report document readiness for the listed handoffs. Identify the evidence for each item and request approval for a note that distinguishes open coordination from a confirmed assignment."
+    },
+    "taskB": {
+      "title": "Track B · Material exception note",
+      "instruction": "Report the documented matches. Identify the evidence or discrepancy on each delivery and request approval for recording the exception note without implying acceptance of any delivery."
+    },
+    "rubricTitle": "Check the evidence in your note",
+    "rubricHeading": "Pass checks",
+    "rubricPassRule": "Meet both shared checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Both: Give the record ID, revision and snapshot time. State the qualifying numerator and denominator with their unit.",
+      "Both: Name the approving role and the assigned recording role separately. State the unresolved outcome.",
+      "Track A: Identify every qualifying handoff and the excluded row with its reason.",
+      "Track A: Request approval. Keep the document status separate from any afternoon crew assignment.",
+      "Track B: Identify every qualifying delivery and each excluded row with its own reason.",
+      "Track B: Request approval of the documentation only. Keep inspection acceptance separate."
+    ],
+    "sampleAnswerALabel": "Show the crew handoff sample: ",
+    "sampleAnswerA": "On W62 rev 4 at 11:35, three of four handoffs qualify on the paper record. H1, H2 and H4 each use rev 4 and have a signed acknowledgment. H3 has an acknowledgment under rev 3, which leaves that line open against the current board. Please have the area superintendent approve the note and the assigned shift clerk record it. Afternoon crew availability is unknown, so this note does not confirm an afternoon assignment.",
+    "sampleAnswerBLabel": "Show the materials sample: ",
+    "sampleAnswerB": "On Q19 rev 6 at 11:35, two of five deliveries have matching tags and signed receipts at the current revision. D1 and D4 qualify. D2 belongs to rev 5, D3 has a mismatched tag, and D5 has an unsigned receipt. Please have the project quality lead approve the exception note and the assigned materials clerk record it. Approval would cover the record only. Independent inspection disposition is still unknown."
+  },
+  "tools": {
+    "title": "Pick the next useful career tool",
+    "summary": "Choose the tool that fits where you are in the decision.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore what draws you to tangible trade work, team leadership or organizing records.",
+        "purposeHint": "Use this when you still want to map interests across occupations.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Check preferences",
+        "meta": "94 questions",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Think about your preferences for interruptions, outdoor work and the responsibility to coordinate others.",
+        "purposeHint": "Use this when everyday working conditions could decide the choice.",
+        "ctaLabel": "Explore work preferences",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare",
+        "meta": "Career tool",
+        "tone": "roleA",
+        "title": "Career Comparison",
+        "description": "Compare another construction trade or supervisory specialty when your shortlist changes.",
+        "purposeHint": "Use this when a neighboring occupation is a realistic option.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Prepare",
+        "meta": "Career tool",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Keep a question about your first package or crew, a named source and one next action.",
+        "purposeHint": "Use this before a hiring or apprenticeship conversation.",
+        "ctaLabel": "Make a worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the full occupation profiles",
+    "profileLinks": [
+      {
+        "label": "First-Line Supervisors of Construction Trades and Extraction Workers",
+        "href": "/en/career/jobs/first-line-supervisors-of-construction-trades-and-extraction-workers"
+      },
+      {
+        "label": "Reinforcing Iron and Rebar Workers",
+        "href": "/en/career/jobs/reinforcing-iron-and-rebar-workers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "Is a rebar foreman a reinforcing worker or a first-line supervisor?",
+      "answer": "Look at what the person is employed to own. A working lead may carry out trade assignments and coordinate a few people. A first-line supervisor has direct responsibility for assignments and coordination, even if some time is spent doing craft work. Compare how many workers report to the role, who owns the daily report and which resource and schedule decisions it can make. The advertised title alone can hide those differences."
+    },
+    {
+      "id": "salary",
+      "question": "Can a reinforcing ironworker make more than a construction crew supervisor?",
+      "answer": "Yes. The better offer depends on the cash rate, hours and responsibility assumed. A trade package can distinguish a base rate, project premium, overtime and benefits. A supervisor offer can have a different overtime classification, grade base, standby expectations and travel terms. Compare the apprenticeship benchmarks or journey rate and the supervisor's promotion evidence, such as documented responsibility for additional crews. Screen out jobs advertised as leadership that consist mainly of forwarding forms. In rebar, ask whether you get supervised assignments that develop trade responsibility beyond handling materials. For same-market offers of comparable grade, a $2 hourly base advantage across 1,700 paid hours gives $3,400 before costs. An added $4,000 commute would leave that offer $600 behind before benefits or taxes."
+    },
+    {
+      "id": "entry",
+      "question": "How do I become a foreman if I start in reinforcing work?",
+      "answer": "Build solid trade experience and evidence that you can lead a handoff across people or shifts. Ask for supervised chances to explain a blocked assignment, communicate work status and coach a newer employee. Keep a record of assigned lead duties and who evaluated them. Review the actual foreman vacancy for experience or education thresholds. A strong trade record helps, but managing several dependencies and giving hard feedback are different responsibilities."
+    },
+    {
+      "id": "steel-scope",
+      "question": "Is reinforcing ironwork the same as structural ironwork?",
+      "answer": "Search reinforcing ironwork for work on the steel reinforcement of concrete. Structural ironworking centers on steel members in a structural framework. Both can appear in one apprenticeship listing, and some employers handle both. Ask whether the vacancy is for a dedicated rebar crew, a mixed ironworking placement or a structural crew. The answer changes the kind of work, the setting and what counts as useful training."
+    },
+    {
+      "id": "credential",
+      "question": "Does OSHA 30 let me act as the site safety or quality decision-maker?",
+      "answer": "An Outreach card demonstrates course completion. Site assignments and authority have their own rules. Verify the employer's required training and official delegation, plus any municipal access requirement for a designated supervisor. A quality approval can also need a contractually assigned reviewer. Check who will actually review your documentation before assuming a card or title gives approval authority."
+    },
+    {
+      "id": "automation",
+      "question": "What can construction software automate in 2026?",
+      "answer": "Use software to compile records and make pending reviews visible. Procore documents Daily Log export. Autodesk documents tracking who owes a review and keeping submittal revisions and attachments together. A supervisor still has to confirm the entry reflects the crew's situation, and a rebar worker or lead still needs to verify what the material record actually refers to. A dashboard status alone cannot establish that a designated person accepted the work or that the jobsite is ready."
+    },
+    {
+      "id": "fit",
+      "question": "Which job is harder on the body or schedule?",
+      "answer": "Expect more sustained trade exertion in reinforcing work. Crew supervisors may spend substantial time in the field too, with interruptions, long work windows or extra travel depending on the employer. Ask both workplaces to describe a recent normal shift, including where it started, how work was recorded, and what happened when weather or a delivery changed the plan. Compare actual hours and jobsite conditions before choosing."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "role",
+      "title": "U.S. occupations and employer examples",
+      "links": [
+        {
+          "label": "O*NET first-line supervisors of construction trades and extraction workers",
+          "href": "https://www.onetonline.org/link/summary/47-1011.00"
+        },
+        {
+          "label": "O*NET reinforcing iron and rebar workers",
+          "href": "https://www.onetonline.org/link/details/47-2171.00"
+        },
+        {
+          "label": "BLS Occupational Outlook Handbook · ironworkers",
+          "href": "https://www.bls.gov/OOH/construction-and-extraction/structural-iron-and-steel-workers.htm"
+        },
+        {
+          "label": "Pittsburgh Public Works construction foreman bulletin",
+          "href": "https://www.governmentjobs.com/careers/pittsburgh/jobs/newprint/5303021"
+        },
+        {
+          "label": "Gaithersburg Public Works crew foreman class specification",
+          "href": "https://www.governmentjobs.com/careers/gaithersburgmd/classspecs/1852977"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "May 2025 national wage statistics and one public-works example",
+      "links": [
+        {
+          "label": "47-1011 national wage table",
+          "href": "https://www.onetonline.org/link/localwages/47-1011.00"
+        },
+        {
+          "label": "47-2171 national wage table",
+          "href": "https://www.onetonline.org/link/localwages/47-2171.00"
+        },
+        {
+          "label": "U.S. BLS OEWS · employee and wage scope",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=4"
+        },
+        {
+          "label": "U.S. BLS OEWS · annual estimates method",
+          "href": "https://www.bls.gov/oes/methods_25.pdf#page=33"
+        },
+        {
+          "label": "California DIR · ironworker prevailing wage determination",
+          "href": "https://dir.ca.gov/OPRL/2026-2/pwd/Determinations/Statewide/C-020-X-1.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "entry",
+      "title": "Apprenticeship and site credentials",
+      "links": [
+        {
+          "label": "U.S. Department of Labor Registered Apprenticeship pathway",
+          "href": "https://www.apprenticeship.gov/career-seekers"
+        },
+        {
+          "label": "California DAS Local 229 ironworker listing",
+          "href": "https://www.dir.ca.gov/databases/das/results_aigdetail.asp?offset=0&varOccId=9044"
+        },
+        {
+          "label": "Washington Local 86 ironworker program listing",
+          "href": "https://careerbridge.wa.gov/learn/program/171"
+        },
+        {
+          "label": "OSHA Outreach Training Program FAQs",
+          "href": "https://www.osha.gov/training/outreach/faq"
+        },
+        {
+          "label": "NYC Department of Buildings site safety training",
+          "href": "https://www.nyc.gov/site/buildings/safety/training.page"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Field records and software documentation",
+      "links": [
+        {
+          "label": "Caltrans daily reports guidance",
+          "href": "https://dot.ca.gov/programs/construction/labor-compliance/labor-compliance-manual/chapter-14"
+        },
+        {
+          "label": "Caltrans project records and reports, including materials records",
+          "href": "https://dot.ca.gov/programs/construction/construction-manual/section-5-1-project-records-and-reports"
+        },
+        {
+          "label": "EPA archive · sample blank nonconformance report",
+          "href": "https://archive.epa.gov/region09/waste/archive/web/pdf/construction-quality-assurance-plan_07-2011.pdf#page=75"
+        },
+        {
+          "label": "Procore Daily Log export documentation",
+          "href": "https://support.procore.com/products/online/user-guide/project-level/daily-log/tutorials/export-a-daily-log-as-pdf"
+        },
+        {
+          "label": "Autodesk Submittals review and revisions documentation",
+          "href": "https://help.autodesk.com/cloudhelp/ENG/Build-Submittals/files/work-submittals/Process_Submittal.html"
+        }
+      ]
+    }
+  ]
+}

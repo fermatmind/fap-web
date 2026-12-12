@@ -1,0 +1,606 @@
+{
+  "pairId": "painters-construction-and-maintenance-vs-plasterers-and-stucco-masons",
+  "locale": "en",
+  "title": "Painters vs. Plasterers and Stucco Masons: The Finish or the Surface?",
+  "shortTitle": "Painters vs. Plasterers and Stucco Masons",
+  "description": "Compare U.S. construction painters and plasterers or stucco masons by deliverables, tools, training, pay and a five-minute paper handoff exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A lobby wall turns out the wrong color and has a missing section of decorative relief. The finish schedule helps assign the color decision. A repair drawing or reviewed sample establishes the relief the crew needs to match. The jobs can work toward the same opening date with different evidence of completion.\n\nA construction or maintenance painter delivers the specified visible finish on buildings and related structures. A plasterer or stucco mason creates or restores a surface whose shape, texture or decorative profile may itself be the finished result. Consider painting if room-by-room scope and visible finish decisions appeal to you. Consider plaster and stucco if you want your work to be judged by a formed surface and can accept the demands of project-based trade work. A busy maintenance crew can share parts of the job, so check the responsibility in the actual opening.",
+    "roleA": {
+      "badgeTitle": "Deliver the specified finish",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Building trades painter, maintenance painter, construction painter",
+      "keywords": "finish schedule, paint chip, room reference"
+    },
+    "roleB": {
+      "badgeTitle": "Deliver the specified surface profile",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Plaster mechanic, ornamental plasterer, stucco worker",
+      "keywords": "plaster profile, stucco sample, mockup"
+    },
+    "interviewBoundaryTitle": "Find out what the crew owns",
+    "interviewBoundaryQuestions": [
+      "When a room location and finish schedule disagree, which person can settle the scope and where will that decision appear?",
+      "When a repair includes a shaped edge or ornament, who compares it with the accepted profile and who records any open discrepancy?"
+    ],
+    "riasecBoundaryNote": "A Holland interest pattern describes preferred activities. Identical letters can cover different physical conditions, types of evidence and ways work gets reviewed."
+  },
+  "topology": {
+    "title": "See how two scopes meet in the same reception room",
+    "summary": "One drawing package can show a named finish, an underlying design detail and several punch list items. References establish the work assigned to each crew and make the remaining decision visible to the person receiving it.",
+    "ariaLabel": "One building turnover with separate finish and surface review records",
+    "leftZoneTitle": "Construction and maintenance painter",
+    "leftSteps": [
+      {
+        "title": "Locate the assigned finish",
+        "detail": "Read the room reference and finish schedule together. A paint chip identifies a color for review. The reference matters when adjacent rooms with similar names have different surface requirements."
+      },
+      {
+        "title": "Check the recorded scope",
+        "detail": "Separate the condition that can be described from the question the supervisor needs to settle. A line in the punch list records an observation or an approved status. It does not supply a new color decision."
+      },
+      {
+        "title": "Hand over the finish record",
+        "detail": "Identify the area, governing reference and any decisions still awaited. A facilities supervisor may clear the note and assign its entry to a clerk while the room remains closed."
+      }
+    ],
+    "centerZoneTitle": "The building record links separate decisions",
+    "upperBridge": {
+      "title": "Identify the right reference",
+      "line1": "The finish schedule pairs a room or surface with its specified finish.",
+      "line2": "The approved drawing or mockup shows the expected surface form."
+    },
+    "lowerBridge": {
+      "title": "Keep remaining approvals visible",
+      "line1": "A checked finish record can leave use of a room undecided.",
+      "line2": "An accepted review note can leave actual surface acceptance pending."
+    },
+    "rightZoneTitle": "Plasterer or stucco mason",
+    "rightSteps": [
+      {
+        "title": "Locate the surface decision",
+        "detail": "Check whether the scope names a plaster profile, stucco texture or specific ornament. A marked drawing and stucco sample may cover different parts of a single elevation."
+      },
+      {
+        "title": "Describe the visible difference",
+        "detail": "A paper note can identify where a profile differs from the referenced design and which mockup was reviewed. The assigned reviewer decides whether more information is needed to resolve the discrepancy."
+      },
+      {
+        "title": "Hand over the surface record",
+        "detail": "Attribute the review to the responsible lead and name any surface decision still awaited. The person entering the update may be documenting progress before the owner or inspector makes a separate acceptance decision."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work before choosing a trade label",
+    "summary": "Start with deliverables, tools, employers and work conditions. Three more rows cover the entry screen, accepting authority and terms that affect cash pay.",
+    "roleAColumn": "Construction and maintenance painters",
+    "roleBColumn": "Plasterers and stucco masons",
+    "expandButtonLabel": "Show 3 rows for entry, acceptance and pay",
+    "collapseButtonLabel": "Hide entry, acceptance and pay",
+    "hybridRoleNote": {
+      "prefix": "A public historic-building drawing lists finish and plaster repair decisions on one sheet. ",
+      "linkLabel": "New London City Hall finish schedule",
+      "href": "https://www.newlondonct.gov/filestorage/7495/7518/7577/7579/New_London_City_Hall__Restoration_Bid_Documents_-_Drawings_2.pdf#page=43",
+      "suffix": " shows why an assignment can include a shared area and require separate scope entries."
+    },
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "What the crew delivers",
+        "roleA": "The visible finish identified for a surface. On a maintenance assignment you may be accountable for several rooms with different reference codes. A documented exception lets the supervisor see which color or area remains unresolved. A completed record can refer to one location while work elsewhere on the same floor remains open.",
+        "roleB": "A formed or restored surface in a specific area. Its profile, texture or ornament can be the part the client needs to recognize. A sample can show the expected result before the actual surface is reviewed. Keep the status of that sample traceable without assuming the final area received the same decision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "What you work with",
+        "roleA": "Brushes and rollers appear in painter job descriptions. The finish schedule, paint chip, drawing and punch list give those objects a specific assignment. Look for jobs that tell you whether you own room records or take assignments from a lead. A visual match is easier to discuss when the current reference is named.",
+        "roleB": "A trowel and straightedge can be part of the trade vocabulary. The plaster profile, stucco sample and mockup record make the acceptance question concrete. A public restoration project may track ornamental and flat surfaces separately. Ask which references come with the job and who maintains the record for corrections.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Where you can look for jobs",
+        "roleA": "Building maintenance departments, public employers and finishing contractors can divide their work differently. San Francisco’s Painter class covers interiors and exteriors for city assignments. Ask how much time is recurring property work and how much is dedicated to project turnover or travel between locations.",
+        "roleB": "Specialty plaster or stucco crews, restoration contractors and some multiply staffed maintenance employers take on this work. Los Angeles’s municipal Plasterer class covers skilled interior and exterior work. A firm advertising building restoration may split ornamental and broad surface work between different crew members.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Work conditions that can rule it out",
+        "roleA": "The San Francisco class describes sustained physical effort and substantial time standing or bending. A building crew can be assigned around the availability of occupied rooms. Check actual work location, travel and shift windows if rescheduling short blocks of work would make the job impractical.",
+        "roleB": "Changing job sites and repeated physical work can be decisive. Some assignments use close attention over large surfaces, while a distinctive feature may occupy much of a shift. Ask about the duration of the project, how the crew treats travel and whether the expected work can be kept steady between projects.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Typical national training and the local screen",
+        "roleA": "The exact BLS occupation lists no formal educational credential, no related work experience and moderate-term on-the-job training as typical. A city journey-level role can set a higher threshold. San Francisco lists a recognized apprenticeship and two verifiable journey-level years, with a stated experience substitution for the apprenticeship.",
+        "roleB": "BLS also lists no formal educational credential or prior related experience as typical, with long-term on-the-job training. The Los Angeles example has a journey-level screen. California’s registered plastering program lists 48 months for that program. Its standards and eligibility apply to the named program, which is one possible local path.",
+        "defaultVisible": false
+      },
+      {
+        "id": "approval",
+        "dimension": "What a review signoff covers",
+        "roleA": "A lead may settle a color or scope question that holds up a room. A worker can document the finish and route the exception. Getting the note entered is useful for the next shift. A building manager or project reviewer may still need a separate decision about reopening or contract completion.",
+        "roleB": "A person can record where an irregularity was observed and which profile reference applies. The reviewer responsible for the work decides whether to accept the surface or ask for further review. A dated signature on a sample can establish its status while the actual work has another review step.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay",
+        "dimension": "Which offer details change the result",
+        "roleA": "A building-maintenance classification, a project grade or a written schedule can lead to different rates and steady hours. Confirm which duties and hours the offer covers. Ask who pays for travel or parking between assigned buildings and how the employer handles a shift interrupted by occupancy needs.",
+        "roleB": "A specialist or journey-level opening can carry higher pay and ask for more documented experience. A quoted rate only earns money during paid hours. Compare the projected wait between assignments, expected working weeks, written wage progression if training, and the travel or dues charged to you.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The same turnover date carries two open punch list items",
+    "summary": "In an invented public lobby, the finish list names two similar colors and a returned profile sample references a section detail that has since changed. The supervisor needs separate notes on what is known and who can decide the remaining scope.",
+    "triggerLabel": "What changed: ",
+    "triggerBody": "The printed lobby wall schedule is earlier than the current architectural file. At the adjacent entry, the latest mockup comment may apply to a decorative section under the old drawing. The morning schedule still shows one opening date for both areas.",
+    "triggerCaveat": "Use the supplied record references for a paper review. The handoff cannot approve site work, evaluate the physical surface or decide public access.",
+    "rows": [
+      {
+        "stage": "Check the room record",
+        "roleLabel": "Maintenance painter",
+        "tone": "roleA",
+        "verifiedFacts": "The wall and door schedules use the same room label. The posted reference for the wall is an earlier issue.",
+        "openGaps": "The current color association for that wall is awaiting a designated review. The room opening has a separate owner.",
+        "actionAndApproval": "Ask the facilities supervisor to clear a status note identifying which reference is in dispute. The handoff clerk records the approved note and leaves reopening open."
+      },
+      {
+        "stage": "Check the surface record",
+        "roleLabel": "Plasterer",
+        "tone": "roleB",
+        "verifiedFacts": "The selected photo label identifies the entry location and a returned profile sample.",
+        "openGaps": "The sample and revised drawing still need to be reconciled by the restoration reviewer. Whether the actual area has passed review is unknown.",
+        "actionAndApproval": "Ask the restoration lead to route the reference conflict. The project clerk records the signed note, without presenting it as acceptance of the completed surface."
+      },
+      {
+        "stage": "Receive both notes",
+        "roleLabel": "Project turnover coordinator",
+        "tone": "roleB",
+        "verifiedFacts": "The punch list can show two different references, approvers and pending decisions.",
+        "openGaps": "A building user needs separate confirmation before relying on the opening schedule.",
+        "actionAndApproval": "The coordinator confirms records are attributable and forwards each open item to its decision owner. Record an opening or acceptance only when its own authorization arrives."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When the two records can be handed over",
+    "recoveryAcceptanceCriteria": "The next shift can locate the correct wall or entry detail, tell which revision was checked, see who cleared the written status and know which physical or access decision remains open. The shared deadline stays visible for planning.",
+    "defenseLayerNote": "A row can be administratively complete and the room or surface can still be unavailable. The punch list needs enough detail to show both states."
+  },
+  "payAndCerts": {
+    "title": "Compare paid hours and training terms",
+    "summary": "Use the national figures to understand the wage distribution. Then check a single market and written terms for hours, paid training and travel.",
+    "salaryHeading": "May 2025 U.S. OEWS detailed employee distributions",
+    "salaryBody": "The national employee ranges overlap. The painter 75th percentile of $29.65 per hour exceeds the plasterer and stucco mason median of $27.72. For construction and maintenance painters, the May 2025 OEWS 10th, 25th, 50th, 75th and 90th percentiles are $18.00, $21.46, $23.75, $29.65 and $37.89 hourly, and $37,440, $44,640, $49,400, $61,660 and $78,810 annually. For plasterers and stucco masons, the same percentiles are $19.02, $23.06, $27.72, $34.28 and $46.50 hourly, and $39,560, $47,970, $57,660, $71,310 and $96,710 annually. The two detailed occupations share a survey period, geography and units. Their descriptive median differences are $3.97 hourly and $8,260 annually. The survey covers employee gross straight-time wages. It excludes the self-employed, overtime, shift premiums and employer benefit costs.\n\nA facilities painter can be hired at a named civil service grade. San Francisco’s schedule for class 7346 demonstrates that local pay steps can depend on the written compensation plan. The Los Angeles plasterer specification demonstrates journey-level experience, and a California registered plastering program has its own start and timeline. Actual training pay, grade advancement, covered weeks and fringe contributions belong in a written schedule or offer. One local class scale cannot be treated as a representative pay quote for the other occupation or a different city.\n\nCompare two simulated offers in the same commuting area. The painter earns $27 for 1,760 paid hours, or $47,520. Subtract $1,080 in unreimbursed travel to leave $46,440. The plasterer earns $30 for 1,570 paid hours, or $47,100. Subtract $860 to leave $46,240. Under those assumptions the painter keeps $200 more before tax and benefits. Over five years, calculate working weeks, training step increases, reimbursement and expected gaps for each year. Put a documented premium or benefit on its own line. Repeat the comparison with a slow project year if you may have unpaid weeks.",
+    "certs": [
+      {
+        "name": "Apprenticeship routes and journey-level hiring",
+        "officialScope": "New York lists a 36-month Painter & Decorator training trade. A California listing for the Southern California Plastering Institute program shows 48 months. In San Francisco, apprenticeship and experience appear in one city’s Painter screen, with a stated substitution.",
+        "workplaceBoundary": "These are named programs and one employer classification. Entry requirements and pace of advancement depend on the sponsor and the opening.",
+        "verificationTips": "Ask the sponsor about paid work and related instruction, how prior experience is counted and the next verified progression step.",
+        "officialLinks": [
+          {
+            "label": "New York Department of Labor · Registered apprenticeship trades",
+            "href": "https://dol.ny.gov/apprenticeship/apprenticeship-trades"
+          },
+          {
+            "label": "California DIR · Plastering apprenticeship program",
+            "href": "https://dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=99"
+          },
+          {
+            "label": "San Francisco · Painter class 7346",
+            "href": "https://careers.sf.gov/classifications/?classCode=7346&setId=SFMTA"
+          }
+        ]
+      },
+      {
+        "name": "Los Angeles municipal Plasterer classification",
+        "officialScope": "The city requires either completion of a recognized apprenticeship in exterior plastering or four years of full-time paid experience performing plastering work. The class also names a California driver license requirement.",
+        "workplaceBoundary": "This supports one municipal journey-level path. A helper or apprentice may have a different entry screen and report to a different reviewer on a particular project.",
+        "verificationTips": "Verify the current examination or hiring notice and which work history can be documented for that opening.",
+        "officialLinks": [
+          {
+            "label": "Los Angeles · Plasterer class 3453",
+            "href": "https://personnel.lacity.gov/doc.cfm?get=ClassSpec3453#page=1"
+          },
+          {
+            "label": "BLS · Typical education, experience and training",
+            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+          }
+        ]
+      },
+      {
+        "name": "Project scope authority comes from the building record",
+        "officialScope": "The New London City Hall sheet distinguishes rooms, surfaces and decisions about existing plaster and color. It illustrates why a finish review and a surface review can remain open independently.",
+        "workplaceBoundary": "An approved sample or a signed review record has the scope shown on that document. Authorization for work, actual acceptance and reopening can live on other records.",
+        "verificationTips": "Ask who can decide the current finish, who accepts the actual surface, and who records each decision.",
+        "officialLinks": [
+          {
+            "label": "New London City Hall · Finish schedule, page 43",
+            "href": "https://www.newlondonct.gov/filestorage/7495/7518/7577/7579/New_London_City_Hall__Restoration_Bid_Documents_-_Drawings_2.pdf#page=43"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Get four details about the written offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Assignment",
+        "question": "Which rooms, properties or projects are normally mine to cover?"
+      },
+      {
+        "label": "Paid calendar",
+        "question": "What paid hours are regular, and which weeks depend on job assignments?"
+      },
+      {
+        "label": "Training credit",
+        "question": "Which training or documented work changes my pay step?"
+      },
+      {
+        "label": "Acceptance",
+        "question": "Who can clear a scope question or sign off the actual work?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks of paper records",
+    "title": "Build a finish or surface portfolio on paper",
+    "summary": "Use invented assignments, printed sketches or a blank page. Each week produces a separate record that a reader can review. These exercises let you test record-reading and judgement entirely at a desk.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "tone": "roleA",
+        "title": "Room finish record set",
+        "badge": "Finish track",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make a two-room finish schedule for a small imaginary reading room and store. Assign each wall and door its own entry and an obvious location. Hand over a room key that lets someone find those four entries without guessing."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a color-decision register for three paper paint-chip labels. Give each a document ID and revision, with one new request awaiting written review. Deliver the register so the current approved item and open question are clear."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Build a punch list from sketched wear marks for an invented facilities check. Make separate entries for visible condition, unresolved scope, and room access question. Offer a one-page list that another reader can allocate to the correct decision owner."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Draft a shift-turnover email with three references from the earlier work. Label each item ready for reporting or pending review. Include a receipt line that distinguishes the files sent to a clerk from the physical room status."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "tone": "roleB",
+        "title": "Surface review record set",
+        "badge": "Profile track",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Draw two cross-section reference shapes for paper records of an imagined trim repair. Give each its own detail number and source note. Create an index that lets a reader identify which decorative section appears where."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Design a mockup register with four labels for sketched profiles and stucco samples. Leave one sample in review and record a separate note for the current drawing. A reviewer should be able to recover the date and location for every item."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Make a location-based discrepancy map from an invented elevation sketch. Attach a note giving each observed difference and unresolved reference. Check that every entry identifies a portion of the elevation and the person to consult."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble a closeout register with separate columns for sample status and actual surface acceptance. Include one item with an accepted paper record and pending actual review. Deliver the log with an index so a reader can verify both states."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check a skill and a job condition independently",
+    "summary": "Ask for a recent example a supervisor can describe using public or anonymous details. The kind of record and the crew’s working conditions can matter for different reasons.",
+    "skillsHeading": "Skills to verify",
+    "skillsOptions": [
+      {
+        "id": "finish-schedule",
+        "track": "roleA",
+        "label": "Read a room finish schedule",
+        "summary": "Match the room and surface with its current finish reference before describing the discrepancy.",
+        "interviewQuestions": [
+          "Where is an approved color decision recorded if two documents give different references?"
+        ]
+      },
+      {
+        "id": "finish-handoff",
+        "track": "roleA",
+        "label": "Write a finish handoff",
+        "summary": "Distinguish a review note from the access decision for the room.",
+        "interviewQuestions": [
+          "What would you expect the crew to include in the note after a late schedule change?"
+        ]
+      },
+      {
+        "id": "profile-reference",
+        "track": "roleB",
+        "label": "Trace a profile reference",
+        "summary": "Identify the surface, drawing revision and sample status before making a comparison.",
+        "interviewQuestions": [
+          "Which person owns a mismatch between a returned mockup comment and the latest detail?"
+        ]
+      },
+      {
+        "id": "surface-status",
+        "track": "roleB",
+        "label": "Record separate states",
+        "summary": "Make sample approval and actual surface review independently visible.",
+        "interviewQuestions": [
+          "How does the person inheriting the assignment know which location still awaits a decision?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "shift-windows",
+        "track": "roleA",
+        "label": "Check access and hours",
+        "summary": "Rooms in use can require changing work windows or returning on a later shift.",
+        "interviewQuestions": [
+          "Who reschedules jobs and which shift or callback hours are paid?"
+        ]
+      },
+      {
+        "id": "travel-properties",
+        "track": "roleA",
+        "label": "Check time and travel",
+        "summary": "A maintenance assignment can move across buildings or stay with one property.",
+        "interviewQuestions": [
+          "How many locations did a person in this role cover during a recent ordinary week?"
+        ]
+      },
+      {
+        "id": "trade-continuity",
+        "track": "roleB",
+        "label": "Check workload between projects",
+        "summary": "A crew with a short restoration package can have a gap before the next assignment.",
+        "interviewQuestions": [
+          "How many weeks were paid on the most recent comparable work schedule?"
+        ]
+      },
+      {
+        "id": "profile-work",
+        "track": "roleB",
+        "label": "Check assignment mix",
+        "summary": "The openings may emphasize specific ornamental profiles, larger surfaces, or a blend.",
+        "interviewQuestions": [
+          "How much of a recent project was spent on decorative detail versus wide surface work?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "May I see a public example of the finish or surface record the team actually uses?",
+      "Which tasks determine my grade or training progression, and how is progress recorded?"
+    ],
+    "crossTrackNote": "Enjoying a trade’s output and finding its schedule workable are two separate judgments.",
+    "offlinePrintHint": "Circle one skill and one condition to ask about in the next interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Write a finish or surface review note",
+    "summary": "Choose one track. Take five minutes to write a handoff from the simulated records. The note requires its own approval. The public reference is optional.",
+    "publicLinksHeading": "Optional public finish schedule: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "New London City Hall · Finish schedule, page 43",
+        "href": "https://www.newlondonct.gov/filestorage/7495/7518/7577/7579/New_London_City_Hall__Restoration_Bid_Documents_-_Drawings_2.pdf#page=43",
+        "note": "See how the schedule locates surfaces and lists finish and repair notes on the same sheet."
+      }
+    ],
+    "factSummaryHeading": "Status at 14:35 Wednesday, local time: ",
+    "factSummary": "Track A. The reception room R8 finish schedule FS6 rev 2 is current. Of four listed record lines, L31 and L34 cite FS6 rev 2 and bear a dated finish review. L32 cites that revision but has no review date. L33 has a date on an older revision. Facilities supervisor Inez approves the count note only. Facilities clerk Avi enters the note after approval. Room reopening is unconfirmed.\n\nTrack B. The west entry mockup record WM8 rev 4 is current. Of five listed lines, M51, M54 and M55 cite WM8 rev 4 and have a dated profile review. M52 cites it but has an undated, unsigned review. M53 has a dated review of an older mockup record. Restoration lead Leena approves the count note only. Project clerk Owen enters it after approval. Physical acceptance of the west entry surface is unconfirmed.",
+    "taskA": {
+      "title": "Track A · Count finish review lines",
+      "instruction": "Report the date and time basis, room and current schedule revision. Count the lines with both a current reference and dated review out of all listed lines. Name all included and excluded IDs, explain exclusions and identify approval, entry and the pending outcome. Limit the request to the count note."
+    },
+    "taskB": {
+      "title": "Track B · Count profile review lines",
+      "instruction": "Report the date and time basis, area and current mockup revision. Count all current lines with dated profile review out of all listed lines. Name all included and excluded IDs, explain exclusions and identify approval, entry and the pending outcome. Limit the request to the count note."
+    },
+    "rubricTitle": "Check your note before handoff",
+    "rubricHeading": "Check the evidence and decision for your track",
+    "rubricPassRule": "Pass both shared checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Both: State the time, area, revision, count unit and full denominator.",
+      "Both: Name the reviewer and recorder separately. Leave the outside decision open.",
+      "Track A: Report each qualifying line and explain each skipped line.",
+      "Track A: Ask for approval of the finish count note alone.",
+      "Track B: Report each qualifying line and explain each skipped line.",
+      "Track B: Ask for approval of the profile count note alone."
+    ],
+    "collapseAnswersInitially": true,
+    "sampleAnswerALabel": "Read the finish note: ",
+    "sampleAnswerA": "Wednesday at 14:35 local, reception R8: I can count two of four finish review lines under schedule FS6, second revision. L31 and L34 meet both criteria. L32 cannot count until a date is recorded, and L33 belongs to a superseded schedule. Inez, please approve the tally alone. Avi will log it after approval. Room reopening remains open.",
+    "sampleAnswerBLabel": "Read the profile note: ",
+    "sampleAnswerB": "Wednesday at 14:35 local, west entry: the fourth revision of WM8 supports three of five listed profile review lines. Include M51, M54 and M55. Leave out M52 because its review has no date and M53 because the entry belongs to a prior version. Send Leena the tally for approval with that limited scope, then pass it to Owen to log. Acceptance of the surface remains open."
+  },
+  "tools": {
+    "title": "Take the next step on the decision you still have",
+    "summary": "Choose one card based on the evidence you are missing from your paper trial or employer check.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Explore the activities behind each role",
+        "description": "Check how material work, planning and problem solving fit the activities you want more of.",
+        "purposeHint": "Use when both output types sound interesting.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Conditions",
+        "meta": "94 questions",
+        "tone": "neutral",
+        "title": "Explore your work setting preferences",
+        "description": "Consider how team coordination, physical settings and changing schedules affect your choice.",
+        "purposeHint": "Use when the deliverable appeals but the setting remains unclear.",
+        "ctaLabel": "Open the career and work style test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Explore",
+        "meta": "Two careers",
+        "tone": "neutral",
+        "title": "Look at a nearby building trade",
+        "description": "Change one role if you want to compare recurring maintenance or a more specialized project.",
+        "purposeHint": "Use when a responsibility you want is missing from both alternatives.",
+        "ctaLabel": "Open the career comparison tool",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Capture",
+        "meta": "Interview notes",
+        "tone": "neutral",
+        "title": "Record one scope and one pay question",
+        "description": "Keep the employer’s answers on authority, paid hours and training in the same place.",
+        "purposeHint": "Use when you can name the job or training program to check.",
+        "ctaLabel": "Open the career interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the complete career profiles",
+    "profileLinks": [
+      {
+        "label": "Construction and maintenance painters",
+        "href": "/en/career/jobs/painters-construction-and-maintenance"
+      },
+      {
+        "label": "Plasterers and stucco masons",
+        "href": "/en/career/jobs/plasterers-and-stucco-masons"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "Is plaster or stucco work another name for painting?",
+      "answer": "The job you are expected to finish determines the difference. A paint project typically specifies the visible finish for a named surface. A plaster or stucco assignment may be judged by the surface form, texture or repair match. Employers can assign overlapping duties, especially in maintenance. Look for who carries each kind of result to review."
+    },
+    {
+      "id": "pay",
+      "question": "What should I compare when one trade offers a higher hourly rate?",
+      "answer": "Compare written base pay, reliably paid hours and unreimbursed costs for the same area, comparable grade and period. Ask each employer for the grade, the next pay step, what evidence earns it and who signs off. Would the painter only stock the crew or also take an assigned room finish through its handoff? Would the plasterer only supply the crew or also own an assigned surface profile through review? Confirm which output counts toward progression, and check travel and access windows for painting and gaps between assignments for plastering. A documented premium of $1.75 for twelve paid hours a week over forty weeks adds $840 before tax."
+    },
+    {
+      "id": "entry",
+      "question": "Can I apply before I have finished an apprenticeship?",
+      "answer": "An entry posting may train workers and place them with a lead. The named city journey classifications have specific documentary requirements. In San Francisco the class allows qualifying experience to substitute for painter apprenticeship on a year-for-year basis. For plastering, compare the sponsor’s admissions requirements with the working experience a future employer will recognize."
+    },
+    {
+      "id": "automation",
+      "question": "What can drawing software do for these jobs in 2026?",
+      "answer": "Autodesk Build documents comparison of sheet versions. That can help a crew or coordinator find what changed between two drawing issues. The software view depends on using the correct issued set. The scope owner still resolves conflicting records, and the person authorized for acceptance still decides whether a physical result meets the reviewed reference."
+    },
+    {
+      "id": "hybrid",
+      "question": "Can one crew own both repair and finish decisions?",
+      "answer": "A contract or maintenance assignment can bring several familiar duties to the same crew. Read which deliverables the project assigned separately. The New London schedule shows why decisions about a damaged surface and its eventual color can appear on one line while the responsible people and approvals still need to be traced."
+    },
+    {
+      "id": "demo",
+      "question": "What can I show in an interview if I have no portfolio?",
+      "answer": "Bring a brief paper example using your own invented records. Choose a room finish list with an unresolved change or a surface review note tied to a drawn profile. Give the reason for the open item and name the person who could resolve it. The sample demonstrates clear handoff records. Employers still assess actual trade readiness separately."
+    },
+    {
+      "id": "fit",
+      "question": "What might make either job a poor fit even if I like building work?",
+      "answer": "Changing access windows may be a bigger problem than the finish choices in a maintenance job. The physical and scheduling demands of project assignments may matter more than the decorative detail in plaster work. Ask for a real recent week, including movement between sites, the assigned review duties and whether any days had no paid work."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "U.S. roles, training and hiring classifications",
+      "links": [
+        {
+          "label": "O*NET · Construction and maintenance painters",
+          "href": "https://www.onetonline.org/link/summary/47-2141.00"
+        },
+        {
+          "label": "O*NET · Plasterers and stucco masons",
+          "href": "https://www.onetonline.org/link/summary/47-2161.00"
+        },
+        {
+          "label": "BLS · Typical education, experience and training",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        },
+        {
+          "label": "San Francisco · Painter class 7346",
+          "href": "https://careers.sf.gov/classifications/?classCode=7346&setId=SFMTA"
+        },
+        {
+          "label": "Los Angeles · Plasterer class 3453",
+          "href": "https://personnel.lacity.gov/doc.cfm?get=ClassSpec3453#page=1"
+        },
+        {
+          "label": "California DIR · Plastering apprenticeship program",
+          "href": "https://dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=99"
+        },
+        {
+          "label": "New York Department of Labor · Registered apprenticeship trades",
+          "href": "https://dol.ny.gov/apprenticeship/apprenticeship-trades"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 national employee wages and survey scope",
+      "links": [
+        {
+          "label": "O*NET · Construction and maintenance painter wage distribution",
+          "href": "https://www.onetonline.org/link/localwages/47-2141.00"
+        },
+        {
+          "label": "O*NET · Plasterer and stucco mason wage distribution",
+          "href": "https://www.onetonline.org/link/localwages/47-2161.00"
+        },
+        {
+          "label": "BLS · May 2025 OEWS definitions",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Public building and drawing records",
+      "links": [
+        {
+          "label": "New London City Hall · Finish schedule, page 43",
+          "href": "https://www.newlondonct.gov/filestorage/7495/7518/7577/7579/New_London_City_Hall__Restoration_Bid_Documents_-_Drawings_2.pdf#page=43"
+        },
+        {
+          "label": "Autodesk Build · Compare sheets",
+          "href": "https://help.autodesk.com/cloudhelp/ENU/Build-Sheets/files/Compare_Sheets.html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,534 @@
+{
+  "locale": "en",
+  "pairId": "rock-splitters-quarry-vs-rotary-drill-operators-oil-and-gas",
+  "shortTitle": "Quarry Rock Splitters vs. Rotary Drill Operators, Oil and Gas",
+  "title": "Quarry Rock Splitters vs. Rotary Drill Operators, Oil and Gas: Deliver Blocks or Hand Off a Wellsite Shift?",
+  "description": "Compare U.S. quarry rock splitters and oil-and-gas rotary drill operators by work product, crew structure, pay, qualifications and a paper handoff.",
+  "authorName": "FermatMind Editorial",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A stone buyer needs identifiable blocks of the material it ordered. An incoming rig crew needs a record of the last shift’s work at a specific well. Choose quarry splitting if you want your work to center on rough dimension stone, block specifications and the handoff to grading or processing. Choose oil-and-gas drilling if you want to progress into a rig crew role with a well and tour record, alongside a different chain of training and oversight.",
+    "roleA": {
+      "badgeTitle": "Make the rough stone traceable",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Quarry Worker, Rock Splitter, Stone Splitter",
+      "keywords": "Dimension stone, block ID, grade record, lot sheet"
+    },
+    "roleB": {
+      "badgeTitle": "Make the tour record useful to the next crew",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Oil-and-Gas Driller, Relief Driller, Rotary Driller",
+      "keywords": "Well identifier, tour report, report acknowledgment, rig manager"
+    },
+    "riasecBoundaryNote": "Both profiles rank Holland RCI. That fits work where practical tasks, observation and orderly records can matter. The interest codes leave open whether you prefer quarry production or rig rotations, and they do not establish training or permissions.",
+    "interviewBoundaryTitle": "Ask which record you own and how soon you qualify",
+    "interviewBoundaryQuestions": [
+      "Would my shift center on stone blocks or work at a well?",
+      "Which supervisor reviews the record I complete and what stays open for the next crew?",
+      "What experience, training and assignment approval do I need for the exact vacancy?"
+    ]
+  },
+  "topology": {
+    "title": "Compare the outputs of two unrelated field operations",
+    "summary": "A quarry records material against a customer or shop requirement. An oilfield crew documents activity against a specific well and tour. Both records need a reference, current status and responsible reviewer. Their scope and units stay separate.",
+    "ariaLabel": "Quarry block record and oilfield tour report compared as separate operations",
+    "leftZoneTitle": "Dimension-stone quarry",
+    "leftSteps": [
+      {
+        "title": "Start with the intended stone product",
+        "detail": "A block of granite or limestone may be intended for a fabricator or other buyer with size and grade expectations. The staff need to know which material and lot the paperwork covers."
+      },
+      {
+        "title": "Keep the block and specification connected",
+        "detail": "The quarry handoff can identify the rough block and the specification used to review it. Take note when the tag, lot sheet and grade record do not support the same conclusion."
+      },
+      {
+        "title": "Pass unresolved material to the right supervisor",
+        "detail": "The worker reports what the records support. A quarry supervisor or an assigned quality role decides the material disposition under local rules. An approved entry is separate from the initial report."
+      }
+    ],
+    "centerZoneTitle": "Traceable record, different work object",
+    "upperBridge": {
+      "title": "Quarry evidence",
+      "line1": "Block identity and lot information",
+      "line2": "Shows what the material record supports"
+    },
+    "lowerBridge": {
+      "title": "Drilling evidence",
+      "line1": "Well, tour and report status",
+      "line2": "Shows what the shift handoff supports"
+    },
+    "rightZoneTitle": "Oil-and-gas rig crew",
+    "rightSteps": [
+      {
+        "title": "Identify the well and reporting shift",
+        "detail": "The well identifier and tour connect a record to a crew and time window. A driller is part of an assigned crew with supervision and work responsibilities, separate from the organization that holds the well permit."
+      },
+      {
+        "title": "Preserve what the tour report shows",
+        "detail": "A tour report captures daily activity for the responsible crew and next shift. Reports from different people can have different status. A desk that receives a report has evidence of receipt, while review requires its own record."
+      },
+      {
+        "title": "Hand open items to the assigned reviewer",
+        "detail": "A rig manager or other assigned supervisor handles a question requiring review. Keep an unconfirmed approval with the person who can make it and leave the next team enough context to find the source."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the field jobs and what they expect you to leave behind",
+    "summary": "Read the crew name, final work product and schedule in a job advertisement. A posting that uses the word driller can refer to a quarry assignment or an oilfield role with a different set of requirements.",
+    "roleAColumn": "Quarry rock splitter",
+    "roleBColumn": "Oil-and-gas rotary driller",
+    "expandButtonLabel": "Show three more dimensions: Authority, Entry, Work settings",
+    "collapseButtonLabel": "Hide Authority, Entry, Work settings",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core work product",
+        "roleA": "Identifiable rough blocks or pieces of dimension stone that meet the assigned quarry specification or carry a documented exception. The record can pass to a grading, stock or manufacturing team that needs the block, the lot and any open question.",
+        "roleB": "Drilling work at an assigned well and a tour report that preserves the shift’s documented scope and outstanding items. A well record is tied to crew work and the responsible drilling organization. Stone movement in a quarry is a different assignment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and records on the job",
+        "roleA": "A quarry employer may list saws or splitting tools, plus measuring tools, block tags and grade records. The actual equipment and job depend on the quarry. Ask which inventory or specification information the crew is expected to record.",
+        "roleB": "A rig uses assigned equipment and monitoring displays, with a tour report or electronic recorder supporting the shift record. Ask who records an observation and what the report should show when review or follow-up has not occurred.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Conditions and tradeoffs",
+        "roleA": "Outdoor quarry work can include uneven terrain, weather, noise and repeated physical demands. Work can run against production and order timing. Ask how weather affects your schedule and how the site allocates work among crew members during ordinary and busy weeks.",
+        "roleB": "A drilling assignment can involve long shifts, remote locations and an extended work-and-rest rotation. Living arrangements, night work and travel affect the real week. Ask whether off-rotation time, travel or training days are paid under the posted job terms.",
+        "defaultVisible": true
+      },
+      {
+        "id": "success",
+        "dimension": "What makes a handoff complete",
+        "roleA": "The next team can identify the lot and each block, trace the specification or grade report and locate unresolved tag or quantity issues. Seeing a piece on an inventory count is separate from having documented approval for its disposition.",
+        "roleB": "The next crew can trace the report to a specific well and tour. Receipt, review and a later decision have different records. A complete note tells the reader which approval remains open and who can verify its status.",
+        "defaultVisible": true
+      },
+      {
+        "id": "scope",
+        "dimension": "Authority",
+        "roleA": "The quarry organization sets assigned tasks and the approving quality or production role. Training requirements may depend on mine category and worker status. An introductory course does not itself assign work at a mine or approve a lot for dispatch.",
+        "roleB": "The employer assigns duties within the crew and records the relevant training. Well control courses, a crew work assignment and the organization’s permit are different decisions. A driller may report an issue to the authorized supervisor instead of deciding its administrative disposition.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry",
+        "roleA": "BLS lists no formal educational credential as typical for rock splitters and classifies their training as short-term on the job. Krukowski’s quarry laborer posting asks for prior quarry work. Earthworks’ Kansas posting prefers equipment experience and lists employer screening and training. Check which path applies to the actual job.",
+        "roleB": "BLS lists no formal educational credential as typical for rotary drill operators, with related work experience and moderate-term on-the-job training. Unit Drilling names distinct crew roles, and AKITA describes assistant driller and driller work separately. Check which positions and experience the employer accepts.",
+        "defaultVisible": false
+      },
+      {
+        "id": "setting",
+        "dimension": "Work settings",
+        "roleA": "Dimension-stone quarries can produce rough granite, limestone, sandstone and other material depending on the site. Some producers also have a manufacturing shop. Find out how much time the position spends in the quarry and where its materials go.",
+        "roleB": "Onshore and offshore operations can have different employers, schedules and assignments. This page uses a drilling crew comparison, and its paper example gives no actual field details. Ask which role, territory and shift pattern the employer has actually offered.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The two incoming reports leave different questions open",
+    "summary": "In this office training example, a quarry handoff reports a batch with an old tag on one line. A separate rig desk acknowledges receipt of a tour report but has not confirmed review. The teams work at different sites. Each needs to keep the record’s evidentiary limit clear.",
+    "triggerLabel": "Receipt and review differ: ",
+    "triggerBody": "The quarry lot sheet shows a discrepancy between a block identifier and the current grade record. The rig desk has an acknowledgment for a report, without a signed disposition. Neither supplies an approval for an update.",
+    "triggerCaveat": "The examples assign roles for paperwork. Workplace procedures and site authorities determine who can make real decisions.",
+    "rows": [
+      {
+        "stage": "Keep the quarry grade issue with its lot",
+        "roleLabel": "Quarry splitter",
+        "tone": "roleA",
+        "verifiedFacts": "A block reference appears on the lot sheet and a tag cites an older entry.",
+        "openGaps": "The current grade for that block still needs confirmation.",
+        "actionAndApproval": "The worker records the discrepancy. The quarry supervisor decides its disposition and the inventory coordinator records the approved update."
+      },
+      {
+        "stage": "Carry the report to its reviewer",
+        "roleLabel": "Rotary driller",
+        "tone": "roleB",
+        "verifiedFacts": "The desk acknowledged a tour report tied to the shift.",
+        "openGaps": "Review and any correction remain unconfirmed.",
+        "actionAndApproval": "The driller logs the missing review status. The rig manager decides the report disposition, and the designated reporting clerk enters it after approval."
+      },
+      {
+        "stage": "Pass each issue in its own record",
+        "roleLabel": "Rotary driller · rig record",
+        "tone": "roleB",
+        "verifiedFacts": "Both issues have a source and a contact for follow-up.",
+        "openGaps": "No confirmed decision appears in either record.",
+        "actionAndApproval": "For the rig record, the driller routes the flagged report to the rig manager and the reporting clerk enters the approved disposition. Quarry follow-up stays with the quarry team in its own record."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What would support an updated handoff?",
+    "recoveryAcceptanceCriteria": "The quarry record shows the affected block, authorized grade disposition and entry owner. The separate tour record shows a verified review or leaves it marked pending. Each update links to the supporting record and approval.",
+    "defenseLayerNote": "A received tag and a received report each tell you one event happened. Their review and later disposition need separate evidence."
+  },
+  "payAndCerts": {
+    "title": "Compare national wages and the site terms behind the offer",
+    "summary": "U.S. occupations in different industries can show overlapping wages. Compare national distributions, then verify the actual site, pay components and amount of paid time.",
+    "salaryHeading": "National annual wage ranges and the practical value of a rotation",
+    "salaryBody": "The quarry group’s 75th percentile, $60,030, exceeds the oil-and-gas drilling group’s 25th percentile, $53,810. May 2025 U.S. BLS OEWS reports two distinct detailed occupations: Rock Splitters, Quarry, SOC 47-5051, and Rotary Drill Operators, Oil and Gas, SOC 47-5012. In P10/P25/P50/P75/P90 order, annual U.S. wages are $37,340/$42,670/$48,740/$60,030/$67,710 for quarry splitters and $47,010/$53,810/$67,890/$81,360/$101,860 for rotary drill operators. The same national geography, period and USD per year units permit a published median subtraction of $19,150. It does not price competing jobs in one city. OEWS covers gross straight-time employee wages and excludes overtime premiums, shift differentials and employer benefit costs.\n\nAt a quarry, look for base hourly pay, guaranteed hours, months of work and the site’s policy for weather delays or additional shifts. Ask whether experience or training places you on another wage band and what work that band carries. On a rig offer, check the published base, paid hours and days in a rotation and which parts of travel, training, lodging or meal allowances are actually covered. Ask which requirements and responsibilities the company uses for the next classification.\n\nFor realistic local options at comparable levels, write down hours you can count on in an ordinary and lean month. For a rotation, price the whole work-and-rest cycle using the amounts in the written offer. Track reimbursed travel and any own costs separately. A higher rate can come with days away, unpaid weeks or a different support arrangement. Put paid orientation, credential expenses and time between assignments on separate lines and keep any uncertain change of grade outside your guaranteed income.",
+    "certs": [
+      {
+        "name": "Mine training and quarry hiring",
+        "officialScope": "MSHA describes Part 46 training for specified surface mining types, including surface stone. Part 48 covers underground mines and other surface mines outside that coverage under its own rules. The actual site and work determine the framework.",
+        "workplaceBoundary": "A quarry employer can ask for relevant experience or train qualified candidates, as the Krukowski and Earthworks examples show. A training record does not establish an equipment assignment, quality approval or work authority on a different site.",
+        "verificationTips": "Ask which part governs the operation, what prior training counts and which role authorizes the actual assignment.",
+        "officialLinks": [
+          {
+            "label": "MSHA coverage guidance",
+            "href": "https://arlweb.msha.gov/S%26HINFO/minersrights/OnlineTraining/health_safety_training_part_46_or_part_48.html"
+          },
+          {
+            "label": "Federal Part 46 scope",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title30-vol1/pdf/CFR-2025-title30-vol1-sec46-1.pdf"
+          },
+          {
+            "label": "Earthworks quarry employer example",
+            "href": "https://earthworksstone.com/blog/career/quarry-laborer-sawyer/"
+          }
+        ]
+      },
+      {
+        "name": "Rig progression, site training and well project permission",
+        "officialScope": "A driller is an employer-assigned role and can follow related crew experience. IADC WellSharp has different training levels, including Driller and Supervisor. Ask which level and provider the company accepts for the actual assignment.",
+        "workplaceBoundary": "The course may establish training. The employer still assigns the job and its responsibilities. Texas and Oklahoma illustrate operator-level well permitting in their own jurisdictions. A permit belongs to the project or operator rather than the worker.",
+        "verificationTips": "Check the open role, paid training, required documented experience and who verifies that the assigned employee is ready to take responsibility for a tour.",
+        "officialLinks": [
+          {
+            "label": "AKITA crew and report roles",
+            "href": "https://www.akita-drilling.com/careers/field-positions/"
+          },
+          {
+            "label": "IADC WellSharp",
+            "href": "https://iadc.org/accreditation/wellsharp/"
+          },
+          {
+            "label": "Texas drilling permit FAQ",
+            "href": "https://www.rrc.texas.gov/about-us/faqs/oil-gas-faq/drilling-permit-application-faqs/"
+          },
+          {
+            "label": "Oklahoma operator permit documentation",
+            "href": "https://oklahoma.gov/content/dam/ok/en/occ/documents/og/okies/sop-external-user.pdf#page=4"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask what the offer pays for and what the site requires",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Actual schedule",
+        "question": "What hours are guaranteed during an ordinary month or a full work-and-rest cycle?"
+      },
+      {
+        "label": "Training",
+        "question": "Who pays for initial training and which of my prior records carry over to this site?"
+      },
+      {
+        "label": "Responsibility",
+        "question": "Who is authorized to clear a block or report discrepancy, and who enters the approved decision?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with two field record queues",
+    "summary": "Choose one queue and write its handoff. Both sites are invented, and the exercise uses only desk records.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Optional industry background: ",
+    "publicLinks": [
+      {
+        "label": "USGS rough and finished dimension stone",
+        "href": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026_ver.1.2.pdf#page=182",
+        "note": "See Stone (Dimension), Domestic Production and Use."
+      },
+      {
+        "label": "AKITA crew and tour report roles",
+        "href": "https://www.akita-drilling.com/careers/field-positions/",
+        "note": "Read the Driller and Assistant Driller descriptions for the report purpose."
+      }
+    ],
+    "factSummaryHeading": "Paper training snapshot: ",
+    "factSummary": "Desk packet D8, revision 3 at 17:15 local. Quarry lot Q7 expects four blocks. Three current block IDs are documented. The fourth line, Q4, has an old tag and no current grade confirmation. The quarry packet supplies no reason.\n\nAt a separate site, the rig desk expects five tour reports. Four are acknowledged as received. Three of the received reports show review. Report R4 is received but has no review entry. The fifth report is not received. There is no evidence of a service or field outcome.\n\nThe quarry worker logs Q4 now. The quarry supervisor approves lot disposition and the inventory coordinator records it. The driller flags the report gap now. The rig manager approves the report disposition and the reporting clerk enters the approved update.",
+    "taskA": {
+      "title": "Quarry lot discrepancy handoff",
+      "instruction": "Give each queue’s count, identify the Q4 gap and name the quarry decision and entry roles."
+    },
+    "taskB": {
+      "title": "Rig desk review handoff",
+      "instruction": "Give each queue’s count, distinguish R4 receipt from review and name the rig decision and entry roles."
+    },
+    "rubricTitle": "Check the counts and approvals",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Use both common checks and both checks for your chosen role.",
+    "rubricItems": [
+      "Both: Give the D8 revision and time, with three of four quarry identities and four of five tour reports received.",
+      "Both: Preserve unknown work outcomes and distinguish three reviewed tour reports from four received.",
+      "Track A: Log Q4 now with its older tag and missing grade confirmation.",
+      "Track A: Identify quarry supervisor disposition approval and inventory coordinator entry.",
+      "Track B: Flag R4 as received without review and distinguish it from the missing fifth report.",
+      "Track B: Identify rig manager report disposition approval and reporting clerk entry."
+    ],
+    "sampleAnswerALabel": "Quarry lot sample: ",
+    "sampleAnswerA": "D8 revision 3 at 17:15 local. Q7 has three current block IDs out of four expected. I am logging Q4 because it has an older tag and the current grade is unconfirmed. The reason is unknown. At the separate rig desk, four of five expected reports were received and three were reviewed. No field outcome follows from those numbers. The quarry supervisor decides the lot disposition and the inventory coordinator records any approved result. Q4 stays open until the appropriate entry is available.",
+    "sampleAnswerBLabel": "Rig desk sample: ",
+    "sampleAnswerB": "D8 revision 3, 17:15 local. The rig desk has four reports out of five expected and three review entries. I am flagging R4, which was received without a review entry. The fifth report has no receipt at all. The quarry queue separately shows three current identities out of four expected. These records establish no field outcome. The rig manager decides the report disposition and the reporting clerk enters it after approval. R4 was received, but its review remains unconfirmed. The fifth report is still unreceived."
+  },
+  "checklist": {
+    "title": "Compare how you work with the schedule you can sustain",
+    "summary": "Use harmless paper examples for skills and verify job conditions directly with the employer.",
+    "skillsHeading": "Show how you make a handoff traceable",
+    "skillsOptions": [
+      {
+        "id": "tag",
+        "label": "Match the block and its specification",
+        "summary": "Describe how you would identify the tag, lot, specification and open grade question on a paper record.",
+        "interviewQuestions": [
+          "Who helps a new crew member learn how grade and stock records fit together?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "tour",
+        "label": "Keep a shift report connected to its source",
+        "summary": "Explain how you tell receipt, review and approval apart in a record.",
+        "interviewQuestions": [
+          "How does the next crew find the current tour report and see an open question?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "escalate",
+        "label": "Keep uncertainty visible",
+        "summary": "Show a work example in which you passed an open issue to the assigned reviewer without guessing what had happened.",
+        "interviewQuestions": [
+          "What should a note contain before it goes to the supervisor?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Choose conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "weather",
+        "label": "Work outside in a local production schedule",
+        "summary": "Check what the quarry asks physically, and how work and pay change in poor weather or a slow period.",
+        "interviewQuestions": [
+          "What is a normal week for a new worker and who confirms any schedule changes?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "rotation",
+        "label": "Sustain nights, travel or a work rotation",
+        "summary": "A shift pattern can change the whole month. Check how many nights or travel days are paid and when the crew changes.",
+        "interviewQuestions": [
+          "What is the actual work-and-rest cycle for this vacancy?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "training",
+        "label": "Budget across supervised entry",
+        "summary": "Check when orientation and assignment begin, which training counts and what expenses you will actually pay.",
+        "interviewQuestions": [
+          "When does the first paid day start, and what happens if assignment takes longer?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which records document my job and my supervisor’s decision?",
+      "Who checks the first assignments I am given?"
+    ],
+    "crossTrackNote": "Liking field work is separate from whether the travel, repeat tasks or shift calendar fit your life. Keep the work conditions next to your skill examples.",
+    "offlinePrintHint": "Take one clear handoff example and two questions about work hours or training."
+  },
+  "faqs": [
+    {
+      "id": "title",
+      "question": "Is a quarry driller the same as an oil-and-gas rotary driller?",
+      "answer": "A title can overlap but the assignment differs. A quarry job in this comparison belongs to dimension-stone extraction and preparation. An oil-and-gas rotary driller works with a well and its crew. Ask what the work produces, which supervisor reviews the record and what field qualifications the employer verifies."
+    },
+    {
+      "id": "entry",
+      "question": "Does quarry experience qualify you to work on an oil-and-gas rig?",
+      "answer": "It can provide experience with field work and accurate reporting, while an oilfield employer still checks its own entry criteria and assignments. Ask whether it accepts your work history for a support position or requires prior crew experience for driller work. Each role has separate training and site authority."
+    },
+    {
+      "id": "pay",
+      "question": "Which route gives you a higher earning ceiling?",
+      "answer": "Compare the actual written rate, hours, rotation, bonuses or other extras and benefit eligibility. Ask which qualification and work assignment move a worker to the next grade and which hours count. If an offer gives only general labor or clerical work, ask when you would gain supervised responsibility for the job’s main output or tour record. Compare realistic same-region roles at equivalent levels using annual paid hours, travel, work gaps and mandatory expenses. A posted upper wage figure and a paid month during entry answer different questions."
+    },
+    {
+      "id": "wellsharp",
+      "question": "Does a WellSharp course give someone permission to take over a rig shift?",
+      "answer": "No. WellSharp identifies industry training with separate levels. The employer decides what the job requires and assigns trained people to the crew under the workplace’s rules. The organization’s permit for a well is a different record. Check which qualification, supervisor and site authorization apply to the vacancy before paying for training."
+    },
+    {
+      "id": "automation",
+      "question": "What can software or AI do with these records in 2026?",
+      "answer": "An electronic drilling recorder can collect and display data, and a reporting tool can organize a tour record. A quarry inventory tool can keep track of tags and dates. A text tool can prepare an invented handoff for review. People still verify source, grade and report approval with their proper authority. A software feature cannot establish a general AI adoption rate or a site decision."
+    },
+    {
+      "id": "fit",
+      "question": "What would make either route hard to keep doing?",
+      "answer": "Compare the actual assignment after the initial excitement. Quarry work can feel physically repetitive and weather-dependent. Rig work can challenge your sleep schedule or time at home over repeated rotations. Ask supervisors about a recent ordinary month, how they handle schedule changes and how the first training period differs from the established shift."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupations and employer examples",
+      "links": [
+        {
+          "label": "O*NET Rock Splitters, Quarry",
+          "href": "https://www.onetonline.org/link/summary/47-5051.00"
+        },
+        {
+          "label": "O*NET Rotary Drill Operators",
+          "href": "https://www.onetonline.org/link/summary/47-5012.00"
+        },
+        {
+          "label": "BLS Oil and Gas Workers",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/oil-and-gas-workers.htm"
+        },
+        {
+          "label": "Krukowski dimension-stone quarry work",
+          "href": "https://www.krukowskistone.com/employment-opportunities"
+        },
+        {
+          "label": "Earthworks quarry laborer or sawyer",
+          "href": "https://earthworksstone.com/blog/career/quarry-laborer-sawyer/"
+        },
+        {
+          "label": "AKITA field roles and tour records",
+          "href": "https://www.akita-drilling.com/careers/field-positions/"
+        },
+        {
+          "label": "Unit Drilling field opportunities",
+          "href": "https://unitcorp.com/careers/opportunities/udc-job-opportunities/"
+        }
+      ]
+    },
+    {
+      "id": "wage",
+      "title": "National wage and qualification sources",
+      "links": [
+        {
+          "label": "National quarry splitter wage table",
+          "href": "https://www.onetonline.org/link/localwages/47-5051.00"
+        },
+        {
+          "label": "National rotary drill operator wage table",
+          "href": "https://www.onetonline.org/link/localwages/47-5012.00"
+        },
+        {
+          "label": "BLS May 2025 wage concept",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "MSHA Part 46 and 48 coverage",
+          "href": "https://arlweb.msha.gov/S%26HINFO/minersrights/OnlineTraining/health_safety_training_part_46_or_part_48.html"
+        },
+        {
+          "label": "IADC WellSharp training framework",
+          "href": "https://iadc.org/accreditation/wellsharp/"
+        },
+        {
+          "label": "Texas drilling permits",
+          "href": "https://www.rrc.texas.gov/about-us/faqs/oil-gas-faq/drilling-permit-application-faqs/"
+        },
+        {
+          "label": "Oklahoma drilling permit example",
+          "href": "https://oklahoma.gov/content/dam/ok/en/occ/documents/og/okies/sop-external-user.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Material and report context",
+      "links": [
+        {
+          "label": "USGS Dimension Stone",
+          "href": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026_ver.1.2.pdf#page=182"
+        },
+        {
+          "label": "Pason electronic drilling records",
+          "href": "https://pason.com/products/electronic-drilling-recorder-edr/"
+        }
+      ]
+    }
+  ],
+  "tools": {
+    "title": "Choose a next question about field work",
+    "summary": "Explore the kind of work you like, compare working conditions or save the practical terms you want to check with an employer.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Explore your work interests",
+        "description": "Compare your interest pattern across work activities.",
+        "purposeHint": "Use if you are still considering several kinds of field and industrial work.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Compare your preferred work setting",
+        "description": "Explore preferences connected to work activities, style and conditions.",
+        "purposeHint": "Use if a local outdoor schedule and an extended drilling rotation would affect your choice.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two other roles",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Try a different pair",
+        "description": "Compare two occupations if a job ad uses a different title.",
+        "purposeHint": "Use to compare a quarry sawyer, another rig crew position or a stone manufacturing job.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "tone": "neutral",
+        "title": "Keep an interview checklist",
+        "description": "Save the conditions, pay terms and approval questions you want to clarify.",
+        "purposeHint": "Use to keep paid hours, travel and site training questions together.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Quarry Rock Splitters",
+        "href": "/en/career/jobs/rock-splitters-quarry"
+      },
+      {
+        "label": "Rotary Drill Operators, Oil and Gas",
+        "href": "/en/career/jobs/rotary-drill-operators-oil-and-gas"
+      }
+    ]
+  }
+}

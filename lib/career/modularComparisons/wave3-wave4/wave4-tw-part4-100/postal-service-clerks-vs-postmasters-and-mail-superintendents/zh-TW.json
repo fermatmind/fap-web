@@ -1,0 +1,647 @@
+{
+  "pairId": "postal-service-clerks-vs-postmasters-and-mail-superintendents",
+  "locale": "zh-TW",
+  "title": "郵政窗口 vs 郵局主管：你想處理單件問題，還是安排整個局的複核？",
+  "shortTitle": "郵政窗口 vs 郵局主管",
+  "description": "比較臺灣郵局櫃台業務與郵局主管的日常、升遷及薪資。用掛號服務異常看對客、分層授權、複核和資源安排的差別。",
+  "authorName": "費馬測試編輯部",
+  "regionLabel": "臺灣",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "有客人拿著掛號執據來查件，窗口先核這張單是否就是他詢問的那一件。主管如果收到多份尚未對齊的紀錄，就要釐清哪個單位掌握下一條線索，誰回查、誰審閱及何時可以回覆。臺灣中華郵政的櫃台業務可查公開職階甄試；郵局主管重在服務督導和調度協調，各等郵局、支局和科室的權限不能一概而論。喜歡當面把單件資料弄清楚的人，可先看櫃台；願意在資訊不齊時分流、複核與追蹤未結案的人，可看主管所需歷練。",
+    "roleA": {
+      "badgeTitle": "郵政櫃台業務人員",
+      "riasecLabel": "何倫 CRE",
+      "aliases": "郵務窗口、專業職二櫃台業務",
+      "keywords": "掛號執據、郵件條碼、郵務營業規章"
+    },
+    "roleB": {
+      "badgeTitle": "郵局主管",
+      "riasecLabel": "何倫 ECS",
+      "aliases": "責任中心局經理、支局或科室主管",
+      "keywords": "郵務科、郵件驗證、分層負責"
+    },
+    "interviewBoundaryTitle": "先問清楚三種責任：交件、核對與批准",
+    "interviewBoundaryQuestions": [
+      "櫃台對客要出哪些郵務憑證或口頭說明？如果查詢畫面與執據不一致，哪位窗口督導會接？",
+      "這個主管職管支局運作、中心局業務還是某科的專案？有哪些資料可以簽、哪些要請示其他單位？"
+    ],
+    "riasecBoundaryNote": "何倫興趣碼幫你看活動偏好，入行資格、工作能力與上班條件另外確認。"
+  },
+  "topology": {
+    "title": "一件申詢如何變成可分流的督導紀錄",
+    "summary": "窗口收齊這一件的可核證據，主管看同批是否集中在某類例外。從經辦到複核，中間不能跳過已授權的人。",
+    "ariaLabel": "郵局窗口對客和主管審閱各自三步",
+    "leftZoneTitle": "窗口先複核這一件",
+    "centerZoneTitle": "申詢依據與授權",
+    "rightZoneTitle": "主管整理同類案件",
+    "leftSteps": [
+      {
+        "title": "拿對原件",
+        "detail": "按掛號執據、郵件條碼和郵務規章核對資料，避免回覆到別件。"
+      },
+      {
+        "title": "分開已知和待查",
+        "detail": "把同件已確認的收寄、後段狀態和查詢者身分需要核的內容分欄。"
+      },
+      {
+        "title": "保留下一步",
+        "detail": "單件需要上報時寫上聯絡方式、查核起算及權責人，按適用規則保護資料。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "看異常分布",
+        "detail": "把同類詢問依責任站或工序統整，不用窗口件數當作全部受影響個案。"
+      },
+      {
+        "title": "劃責任與回覆期限",
+        "detail": "按組織分工將郵件驗證交合適承辦，指定何時回報，必要時會請其他權責方。"
+      },
+      {
+        "title": "複核改善與交接",
+        "detail": "核原件、回覆紀錄與處理結果，權限外的調度、對外承諾與大案結束回到有權責的人。"
+      }
+    ],
+    "upperBridge": {
+      "title": "一份證據能回答什麼",
+      "line1": "窗口的受理憑證只對同一件及指定服務",
+      "line2": "主管還要有異常所在的工序和可查文件"
+    },
+    "lowerBridge": {
+      "title": "再交下一站前",
+      "line1": "能向合適人員確認這一個狀態及疑問",
+      "line2": "主管核准權限內分流；跨局調度、資源和制度另案依權責送核"
+    }
+  },
+  "matrix": {
+    "title": "當班經辦與帶局督導，工作差在哪",
+    "summary": "先比較交件、工具、負荷和所屬組織，再問實際能簽的權限、入行及交件節奏。",
+    "roleAColumn": "郵政櫃台業務人員",
+    "roleBColumn": "郵局主管",
+    "expandButtonLabel": "展開 3 個比較維度",
+    "collapseButtonLabel": "收起 3 個比較維度",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "要交的工作結果",
+        "roleA": "交掛號執據、對客說明、受理紀錄與需回查的證據。知道來詢問的不一定是原寄件人，由規章核這一件能提供何種資訊；對客回覆保留主管尚未確認的部分。",
+        "roleB": "交可跟進的異常清單，包含據點或環節、目前證據、指定承辦、需送核事項及回覆期限。結案要能追溯證據及授權，不只做一張漂亮的周報或一個口頭通知。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "文書與工作工具",
+        "roleA": "郵件條碼、掛號執據、費率與郵務營業規章是窗口認單的材料。先看原寄局及受理資料再做紀錄，不能以非同件的畫面或未經核實的口頭說法直接結案。",
+        "roleB": "組織職掌、異常回報、郵件驗證紀錄、經辦會簽及回覆程序。責任中心局掌握所轄單位的行政督導，但單一科室須跟人事、勞安、會計或其他主管按業務分流。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "環境和勸退代價",
+        "roleA": "久坐、久站和連續回覆未預期的問題，過程要切換系統查詢、文件、付費和顧客說明。容易疲於解釋單件狀況的人，要核輪班和支援窗口。",
+        "roleB": "即使不在第一線收每一件，也要協調排班、人力和申訴回覆。電話、會議及督辦可能打斷原本安排；做的決定需能向上或向其他局說明，壓力未必來自操作量。",
+        "defaultVisible": true
+      },
+      {
+        "id": "places",
+        "dimension": "你服務的單位",
+        "roleA": "支局及受理據點可各有郵務、儲匯等分櫃。學哪一條先看招考類科、實際分發和受訓授權。小局兼項及大局分櫃都依工位安排，不能把其中一種當每局都相同。",
+        "roleB": "高雄、新竹等中心局各有經理、副理和科室分工。支局主管關心自己的現場和交班；中心局還可統整轄下窗口和郵務流程。職稱要對照管理幅度與實際層級。",
+        "defaultVisible": true
+      },
+      {
+        "id": "decision",
+        "dimension": "能決定到哪裡",
+        "roleA": "按既定規則受理可辦之事，對客承諾前查證。跨局、賠償或需更正紀錄等例外照程序交有權人核對，不得用櫃台所在位置推可改配送。",
+        "roleB": "能監督和複核服務，依職掌提出協調與人力調遣建議。涉及正式跨局動員、人事決定、費率修改、儲匯或賠償等，回到公司分層核可，不從「主管」二字猜權限。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "入行和歷練",
+        "roleA": "專業職二內勤有公開甄試；核學歷、報考類科及派職地點。工作有對客與受理例外時，先把同件資料辨認、溝通及記錄技能練熟。",
+        "roleB": "主管依職務派任和現行人事制度核資格，不將櫃台入職甄試當主管考試。可從熟悉不同職能、帶班協調及追查案例練習，升遷條件與名額以實際規則和單位為準。",
+        "defaultVisible": false
+      },
+      {
+        "id": "rhythm",
+        "dimension": "時間線和交接",
+        "roleA": "一件申詢可能當場說清，也可能要留下未確認狀態等後段資料。接班要讓其他窗口知道問到什麼、哪些回覆已由誰核可，避免同個問題反覆要顧客重述。",
+        "roleB": "同時看日常服務及數天未回覆的異常，按可解與待協調分流。處理進度、工作量和結案率不能混成單一數字，尤其在跨局或不同郵件類型時要保留分母。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "同一批申詢，窗口要能說明，主管要讓問題不再卡住",
+    "summary": "情境模擬：有兩個窗口接到掛號位置的詢問，其中一筆畫面顯示的尾號可能與客人執據不同。先確認各自能說的範圍，再讓主管安排回看原紀錄的承辦。",
+    "triggerBody": "窗口先查這張執據。主管端另外要辨認兩個窗口是不是反覆遇到同一種對位錯誤，而非直接推定同車同袋。",
+    "triggerCaveat": "本段設定用以比較職責。例外、補登、對外發布與業務變更以單位實際授權和法規為準。",
+    "recoveryAcceptanceTitle": "回覆和督導可以各自結案的條件",
+    "recoveryAcceptanceCriteria": "窗口能同時指出原執據、可回說的同件狀態與後續聯絡。主管查核同批問題時，要有可定位的原記錄、接手人及可複核的說明，完成複核並依權責確認後才對外落案。",
+    "defenseLayerNote": "投遞狀態不會因主管收案就自動更正。摘要若有顧客身分或其他郵件資料，按合法用途與可見人員處理。",
+    "triggerLabel": "發生了什麼：",
+    "rows": [
+      {
+        "stage": "窗口留下來源",
+        "roleLabel": "郵政櫃台人員",
+        "tone": "roleA",
+        "verifiedFacts": "原掛號執據能辨出寄件資訊及可回查的郵件編號。",
+        "openGaps": "搜尋結果尾號異常，處理節點未核到同一件。",
+        "actionAndApproval": "窗口督導審閱當次說明，實際經辦按指定方法查證。櫃台只能說清目前可證的範圍。"
+      },
+      {
+        "stage": "主管分流",
+        "roleLabel": "郵局督導",
+        "tone": "roleB",
+        "verifiedFacts": "可從窗口異常報告找出服務單位、事件及紀錄留存位置。",
+        "openGaps": "另一個窗口是否有同類問題、後段資訊是否正確、是否須改流程均待確認。",
+        "actionAndApproval": "照分層負責請適當郵務承辦對位和回覆查驗；未核更正前保留原資料。權限外的編制與跨區調度須依規定提交。"
+      },
+      {
+        "stage": "分別回覆",
+        "roleLabel": "案管窗口與督導",
+        "tone": "roleB",
+        "verifiedFacts": "各窗口和承辦人能按案號找到回查結果及已送核內容。",
+        "openGaps": "哪些異常屬同一原因，需要報哪一層仍須看證據。",
+        "actionAndApproval": "各人依授權核回覆，遇到要次日續查，留接手人及下一次更新時間，不拿已發回覆當跨局問題已解。"
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "怎麼比入行窗口和主管待遇",
+    "summary": "窗口可讀特定招募的起薪。主管先核實際職級、派任幅度和待遇規範，再談同口徑比較。",
+    "salaryHeading": "公開甄試是起薪，主管統計是廣類",
+    "salaryBody": "勞動部職類別薪資調查表 3 有「郵件處理及投遞人員」和不同層級的主管及監督人員。表 10 郵政業只見主管及監督人員合併群的數值，中階主管、監督人員及郵件處理及投遞欄未公布。這是臺灣全時受僱；114 年 7 月經常性薪資單位為新臺幣元，113 年全年薪資所得用新臺幣萬元。不能把全體主管的母類代表某級郵局主管，也沒有同級同城市的精確兩職薪資可相減。\n\n中華郵政 115 年第 2 次招考的專業職（二）窗口，基薪 36,250 元加職務待遇 5,405 元，月起薪合計 41,655 新臺幣元，是該案進用條件。主管收入要依公司職階、實際主管職務層次及相關待遇規範核對，派任和年度考核須分讀。不同年代的轉調與新進制度有差異；公開歷史調薪報告只說明某時制度，不能用來替今天的同級主管估薪。\n\n拿到兩份書面任用，先對比同城各自的固定薪級、可保障的職務待遇與聘任期間，再放入各自工時、值班和不保證的獎金。若主管職是暫代或跨局協調，應確認何時生效、有無職務待遇和實際責任。將延長工時及額外班表列到一週投入時間的估算，別將基層起薪和主管整年最多領到的報酬混在一起。",
+    "interviewChecklistTitle": "請人資說明待遇、生效日期及權責在哪張文件",
+    "certs": [
+      {
+        "name": "櫃台業務內勤公開甄試",
+        "officialScope": "115 年第 2 次專業職（二）櫃台類須高中職以上畢業，筆試、口試及其他條件以該批簡章為準，進用為公司職階人員。",
+        "workplaceBoundary": "入職先核分發及授權。郵務收寄、儲匯、壽險等有別，不把同場域不同工作與資格視為一套。",
+        "verificationTips": "查適用年度的公告、類科及派任資訊。進用證明不等於郵局主管任命。",
+        "officialLinks": [
+          {
+            "label": "中華郵政 115 年職階甄試公告",
+            "href": "https://www.post.gov.tw/post/internet/Group/index.jsp?ID=1501&control_type=page&group_name=post&news_cat=6&news_no=73929&news_type=latest_news",
+            "note": "專業職（二）內勤招考與同梯起薪。"
+          },
+          {
+            "label": "115 年第 2 次甄試原簡章",
+            "href": "https://svc.tabf.org.tw/_File/Download/115post02/Readme/10519Readme512582.pdf#page=27",
+            "note": "不同工作內容的甄試、體測與本批薪給，另見中華郵政公告。"
+          }
+        ]
+      },
+      {
+        "name": "主管派任與分層授權",
+        "officialScope": "郵局主管應以具體職位及公司人事制度看派任、任務和管理幅度。公開組織顯示中心局經理、副理、科室和所轄支局分工。",
+        "workplaceBoundary": "臨時代理、正式派任、某項案件的會核，各按書面授權。不能從櫃台工作年資推出已具任何管理崗資格，亦不代表可承諾改制度。",
+        "verificationTips": "應先確認是不是有正在開放的派任或管理職缺，核職務公告、人事說明與授權書。",
+        "officialLinks": [
+          {
+            "label": "中華郵政組織架構",
+            "href": "https://www.post.gov.tw/post/internet/Group/index.jsp?ID=1610604598373",
+            "note": "責任中心局和支局的行政督導關係。"
+          },
+          {
+            "label": "新竹郵局各科室職掌：郵務科",
+            "href": "https://www.post.gov.tw/post/FileCenter/post_ww2/post_docdata_att/att_content/4E9BC25B-A3E5-4C0B-83C4-E90FB282DCBF/DA428B91-71F3-4541-81FE-C5484EADAFE7.pdf#page=10",
+            "note": "提供分工範例。練習的案件及權責另由題面設置。"
+          },
+          {
+            "label": "中華郵政職階與升遷制度說明",
+            "href": "https://csr.post.gov.tw/post/index.jsp?ID=1691394571431",
+            "note": "公司化新進人員、派職和考核的制度說明。"
+          }
+        ]
+      },
+      {
+        "name": "郵務與儲匯各有管理條線",
+        "officialScope": "《郵政儲金匯兌業務內部控制及稽核制度實施辦法》要求儲匯內控包含明確授權及分層負責，各營業等單位另依規定指定督導自行查核者。",
+        "workplaceBoundary": "示例是儲匯條線。郵務窗口的掛號和異常處理依郵務規章，兩邊權責要依所辦業務查，不能從同為郵局主管推出輸入或簽核權。",
+        "verificationTips": "輪調或兼辦時向雇主確認業務類型、訓練及需要另具的資格證明。",
+        "officialLinks": [
+          {
+            "label": "郵政儲金匯兌業務內部控制及稽核制度實施辦法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0050019",
+            "note": "授權、分層負責只按指定業務適用。"
+          },
+          {
+            "label": "郵件處理規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0050021",
+            "note": "掛號收寄、執據與招領以對應種類為準。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistQuestions": [
+      {
+        "label": "窗口",
+        "question": "同一批甄試的薪給與分發是什麼？接案超過窗口時間如何算？"
+      },
+      {
+        "label": "主管",
+        "question": "是正式派任或代理？實際管理的是單一營業處、科室或轄區支局？"
+      },
+      {
+        "label": "比較",
+        "question": "哪筆待遇只在擔任該職時支付？值班、長期督辦或代班怎麼認定？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "想做服務還是想持續督辦？",
+    "summary": "一張記技能，一張記上班後要承受的條件。先拿具名的職缺或任用說明比，不以一位朋友的支局經驗推全部。",
+    "skillsHeading": "可以從現在開始練的技能",
+    "conditionsHeading": "問清楚再承接的工作條件",
+    "crossTrackNote": "會做單件的服務說明不一定想帶班，會安排排程也不代表可獨立核個案。寫清你想負責的半徑。",
+    "offlinePrintHint": "面談可帶自造範例，請對方說這件應由哪一層核實。",
+    "skillsOptions": [
+      {
+        "id": "receipt",
+        "track": "roleA",
+        "label": "找到對的郵件及憑證",
+        "summary": "把同件執據、條碼與查詢畫面對上，分清顧客可獲得的資訊範圍。",
+        "interviewQuestions": [
+          "當報案人只帶一張不是本人單據，如何走合規的確認流程？"
+        ]
+      },
+      {
+        "id": "customer",
+        "track": "roleA",
+        "label": "記下有下一步的回覆",
+        "summary": "說明目前證據、何種資料還欠以及窗口會返查什麼。",
+        "interviewQuestions": [
+          "哪種案件會轉交值班主管，誰對客回覆？"
+        ]
+      },
+      {
+        "id": "triage",
+        "track": "roleB",
+        "label": "把相近申詢分流",
+        "summary": "以工序、郵件驗證、收寄及後段異常分責任方，給承辦人明確回查時間。",
+        "interviewQuestions": [
+          "中心局、郵務科、支局哪一層督辦這種問題？"
+        ]
+      },
+      {
+        "id": "review",
+        "track": "roleB",
+        "label": "看有沒有真實複核",
+        "summary": "一份回報說結束，仍要追證據、權責和影響範圍。",
+        "interviewQuestions": [
+          "跨局案的正式回覆由誰會簽？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "busy",
+        "track": "roleA",
+        "label": "接受連續對客與重複核件",
+        "summary": "在排隊、款項、郵件與票證不同流程間維持對號能力。",
+        "interviewQuestions": [
+          "櫃台人力吃緊和顧客異常都在，誰接後續？"
+        ]
+      },
+      {
+        "id": "transfer",
+        "track": "roleA",
+        "label": "可否輪調與受訓",
+        "summary": "確認招募類科、代辦業務和支局需求會對每天做的事情有哪些影響。",
+        "interviewQuestions": [
+          "郵務和其他業務是否輪調？排班有哪些公告安排？"
+        ]
+      },
+      {
+        "id": "switch",
+        "track": "roleB",
+        "label": "能切換內外部要求",
+        "summary": "同時會有客訴同仁求援、人力或工序暫停。決定和組織授權要一起查。",
+        "interviewQuestions": [
+          "當兩個據點請支援，人力移動要走哪一層？"
+        ]
+      },
+      {
+        "id": "long",
+        "track": "roleB",
+        "label": "願追沒有立刻答案的案件",
+        "summary": "收到回覆還可能待其他站的原始證據，要能說明哪些案目前不能結束。",
+        "interviewQuestions": [
+          "單位怎麼約定下次回報，逾時由哪個職務執行追蹤？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "櫃台對客要出哪些郵務憑證或口頭說明？如果查詢畫面與執據不一致，哪位窗口督導會接？",
+      "這個主管職管支局運作、中心局業務還是某科的專案？有哪些資料可以簽、哪些要請示其他單位？"
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘紙上演練：一張對客說明和一張督導待辦",
+    "summary": "任選一軌。公開文件只供對照郵務憑證或科室職掌。假件號、假報表、權限及時間都是情境模擬；不輸入真實查詢、不聯繫郵局。",
+    "rubricTitle": "對口回覆的評分",
+    "rubricHeading": "每軌檢查四項",
+    "rubricPassRule": "共用兩個點加所選軌的兩個點都寫完整。把可以確認的比例和仍欠的權限分開。",
+    "publicLinksHeading": "公開原件：",
+    "factSummaryHeading": "離線題面：",
+    "collapseAnswersInitially": true,
+    "publicLinks": [
+      {
+        "label": "郵務營業規章：掛號交寄執據",
+        "href": "https://www.post.gov.tw/post/internet/Law/index.jsp?ID=170301&ch_class_id=32",
+        "note": "窗口和大宗清單證明的範圍。"
+      },
+      {
+        "label": "新竹郵局各科室職掌：郵務科",
+        "href": "https://www.post.gov.tw/post/FileCenter/post_ww2/post_docdata_att/att_content/4E9BC25B-A3E5-4C0B-83C4-E90FB282DCBF/DA428B91-71F3-4541-81FE-C5484EADAFE7.pdf#page=10",
+        "note": "提供分工範例。練習的案件及權責另由題面設置。"
+      }
+    ],
+    "factSummarySegments": [
+      {
+        "text": "A 軌週四 11:40，窗口單 Q-26 第 2 版。對客要核三欄：原掛號執據、同一件的查詢紀錄、核可回覆。原執據在，但查詢圖的條碼尾號不同，回覆尚未核可。只有同件紀錄且欄位有效才計入已核。窗口督導審閱，受指派的窗口經辦回查同件條碼；尚未核准回覆或結案。"
+      },
+      {
+        "text": "B 軌週四 16:05，中心局督導表 J-31 第 4 版，共四案。進初步複核之準備條件為同時有原寄局紀錄與指定承辦。甲乙齊，丙有原寄局紀錄但缺承辦，丁有承辦缺原寄局紀錄。由中心局值班主管審閱，受指派郵務科承辦回查缺欄，下一次查核截點 17:00。尚未核准更改流程或正式結案。"
+      }
+    ],
+    "taskA": {
+      "title": "A 軌｜寫同件憑證的可核與待查",
+      "instruction": "記這一張單的截點、編號、版次、已核欄數及總數。交代尾號差異、尚待核准的回覆以及誰查證。"
+    },
+    "taskB": {
+      "title": "B 軌｜寫主管分流與後續查核",
+      "instruction": "記督導表截點、編號、版次和符合複核準備條件的案數與分母。寫丙丁誰缺什麼、下次查核時間以及兩個權責角色。"
+    },
+    "rubricItems": [
+      "共用：作答有資料時點、單號、版本和各軌分母。",
+      "共用：註明審閱、實際查核人和未批准事項。",
+      "A軌：說明只有原執據能計入，同件狀態與核可回覆均未通過。",
+      "A軌：尾號不同不能拿來回報所在，不自行核准對客回覆或結案。",
+      "B軌：套雙條件，丙缺承辦、丁缺原寄局紀錄，其他兩案僅能列入待複核。",
+      "B軌：明示下一次查核十七時，仍未核准改流程或正式結案。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "週四十一時四十分，Q-26 二版，三欄只核實一欄，是原掛號執據。截圖條碼尾號不同，還無法回報本件所在；回覆也未核。由窗口督導審閱，受指派的窗口經辦回查同件條碼。目前未批准回覆或結案，先保留草記。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "週四十六時零五分，J-31 四版，四案只有甲乙兩案符合準備條件，可列待複核。丙需補指定承辦，丁待核原寄局紀錄。由中心局值班主管審閱，受指派郵務科承辦查缺欄，十七時再核進度。改流程及正式結案均未批准。"
+  },
+  "tools": {
+    "title": "選一個能幫你核對下一步的工具",
+    "summary": "依目前最難判斷的工作問題選一個入口。",
+    "cards": [
+      {
+        "id": "interest",
+        "badge": "想知道更願做什麼",
+        "meta": "興趣探索",
+        "title": "我重視即時助人還是協調團隊",
+        "description": "用何倫興趣測驗觀察這兩種偏好。",
+        "purposeHint": "適合先找自己的活動方向。",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec",
+        "ctaLabel": "做何倫興趣測驗",
+        "tone": "neutral"
+      },
+      {
+        "id": "style",
+        "badge": "要確定能否承擔",
+        "meta": "工作方式",
+        "title": "我能接受連續對客還是跨站督辦",
+        "description": "用職業測驗整理對顧客、時間切換和責任的偏好。",
+        "purposeHint": "適合在一線及管理之間比較。",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test",
+        "ctaLabel": "查看職業測驗",
+        "tone": "accent"
+      },
+      {
+        "id": "compare",
+        "badge": "已有其他候選",
+        "meta": "職業對比",
+        "title": "再比郵件客服、分揀或營運督導",
+        "description": "把兩個固定職業的交付及門檻放到一起看。",
+        "purposeHint": "適合有多份職務說明時。",
+        "href": "/zh-TW/career/compare",
+        "ctaLabel": "前往職業對比",
+        "tone": "roleA"
+      },
+      {
+        "id": "worksheet",
+        "badge": "近期要應徵",
+        "meta": "探索工作表",
+        "title": "把當場說明和主管複核的題目寫下",
+        "description": "整理窗口和帶班各一個場景，記雇主回覆及待遇核法。",
+        "purposeHint": "適合面談前想知道權限和新人培訓的人。",
+        "href": "/zh-TW/career/interest-worksheet",
+        "ctaLabel": "開啟探索工作表",
+        "tone": "roleB"
+      }
+    ],
+    "profileLinksLabel": "兩個固定職業的資料",
+    "profileLinks": [
+      {
+        "label": "郵政櫃台業務人員",
+        "href": "/zh-TW/career/jobs/postal-service-clerks"
+      },
+      {
+        "label": "郵局主管",
+        "href": "/zh-TW/career/jobs/postmasters-and-mail-superintendents"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "next",
+      "question": "做郵政櫃台多久就能當主管？",
+      "answer": "公開甄試可以說明窗口如何進用，不能由此推固定升遷年限。要查具體職務公告、考核、必要歷練、職等與有無派任。如果目前只在櫃台經辦，可先問輪調和何種協調、督辦紀錄可作為工作經驗。"
+    },
+    {
+      "id": "pay",
+      "question": "郵局主管的薪資一定比櫃台高嗎？",
+      "answer": "現有公開資料不能支撐精確薪差。櫃台可看指定梯次基薪、職務待遇、加班與分發；主管看實際職階、派任生效、管理幅度及是否另有補貼。定級參考能否獨立經辦、跨站查核或帶班，不從職名直接猜。若只照抄回覆或做例行登記，問能否跟到郵務驗證、督導複核與新人回訓。把同地、可比較職級的書面待遇拆成年保證收入、付薪工時與變動薪項。"
+    },
+    {
+      "id": "escalate",
+      "question": "窗口可不可以直接答應顧客改狀態？",
+      "answer": "先查該件依規章可確認的內容。執據或對客查詢看到的資料並不給更改其他環節紀錄的權力。需補登、更正或賠償時交對應權責人，讓顧客知道哪部分待查及下一次可問的時間。"
+    },
+    {
+      "id": "org",
+      "question": "郵局經理、支局主管和郵務科督導一樣嗎？",
+      "answer": "先看職掌和管理範圍。中心局經理協調全局，科室依各自事權辦理，支局主管處理本局現場並向對應單位回報。工作名稱都可以有督導，但跨局調人、改革程序或定人事仍按分層授權。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年電子紀錄或 AI 能替窗口及主管做什麼？",
+      "answer": "窗口可用表單和查詢工具核欄位及同件資訊，主管可讓系統依日期、待辦或據點整理報表。尾號是否同件、資料能否對外、誰可補登和哪個流程應變更，都依原件與人員授權。不可把外部工具當適用保密規則的捷徑。"
+    },
+    {
+      "id": "team",
+      "question": "櫃台候選人怎麼知道某局會不會兼辦多種業務？",
+      "answer": "先看分發局及服務窗口，再查當地的職掌和公司甄試說明，勿把多種郵局服務視為自己都要做或都能辦。面談先問午班、請假時如何代班，儲匯或代辦要另受什麼訓與手續。"
+    },
+    {
+      "id": "resume",
+      "question": "準備管理方向，可以拿什麼證明我做過督導？",
+      "answer": "用可公開或自造資料示範如何把需求、證據、責任人和未完成事項排清，別放真實客訴人或任何郵件單號。面談說明你親自處理的部分、需請示的事項以及如何回查；正式派任或所需職級仍依公司程序。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "固定職種",
+      "links": [
+        {
+          "label": "O*NET 郵政服務文員",
+          "href": "https://www.onetonline.org/link/summary/43-5051.00",
+          "note": "固定工種，不移用美國制度。"
+        },
+        {
+          "label": "O*NET 郵局主管",
+          "href": "https://www.onetonline.org/link/summary/11-9131.00"
+        }
+      ]
+    },
+    {
+      "id": "counter",
+      "title": "臺灣郵政收寄與保密",
+      "links": [
+        {
+          "label": "郵件處理規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0050021",
+          "note": "掛號收寄、執據與招領以對應種類為準。"
+        },
+        {
+          "label": "郵務營業規章：掛號交寄執據",
+          "href": "https://www.post.gov.tw/post/internet/Law/index.jsp?ID=170301&ch_class_id=32",
+          "note": "窗口和大宗清單證明的範圍。"
+        },
+        {
+          "label": "郵政法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0050001"
+        }
+      ]
+    },
+    {
+      "id": "manage",
+      "title": "臺灣郵局組織、職責與分層",
+      "links": [
+        {
+          "label": "中華郵政組織架構",
+          "href": "https://www.post.gov.tw/post/internet/Group/index.jsp?ID=1610604598373",
+          "note": "責任中心局和支局的行政督導關係。"
+        },
+        {
+          "label": "新竹郵局各科室職掌：郵務科",
+          "href": "https://www.post.gov.tw/post/FileCenter/post_ww2/post_docdata_att/att_content/4E9BC25B-A3E5-4C0B-83C4-E90FB282DCBF/DA428B91-71F3-4541-81FE-C5484EADAFE7.pdf#page=10",
+          "note": "提供分工範例。練習的案件及權責另由題面設置。"
+        },
+        {
+          "label": "高雄郵局組織與服務網絡",
+          "href": "https://subservices.post.gov.tw/post/internet/Q_localpost/index.jsp?ID=12050302",
+          "note": "中心局經理、副理與各科室的一個具名例。"
+        },
+        {
+          "label": "郵政儲金匯兌業務內部控制及稽核制度實施辦法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0050019",
+          "note": "授權、分層負責只按指定業務適用。"
+        },
+        {
+          "label": "中華郵政公開報表格式與編製說明",
+          "href": "https://www.post.gov.tw/post/internet/Message/index.jsp?ID=1749786375740",
+          "note": "可作報表欄位參照，非內部績效資料。"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "任用與可核薪資資料",
+      "links": [
+        {
+          "label": "中華郵政 115 年職階甄試公告",
+          "href": "https://www.post.gov.tw/post/internet/Group/index.jsp?ID=1501&control_type=page&group_name=post&news_cat=6&news_no=73929&news_type=latest_news",
+          "note": "專業職（二）內勤招考與同梯起薪。"
+        },
+        {
+          "label": "115 年第 2 次甄試原簡章",
+          "href": "https://svc.tabf.org.tw/_File/Download/115post02/Readme/10519Readme512582.pdf#page=27",
+          "note": "不同工作內容的甄試、體測與本批薪給，另見中華郵政公告。"
+        },
+        {
+          "label": "中華郵政職階與升遷制度說明",
+          "href": "https://csr.post.gov.tw/post/index.jsp?ID=1691394571431",
+          "note": "公司化新進人員、派職和考核的制度說明。"
+        },
+        {
+          "label": "PSDN 表 3 全體職類",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods"
+        },
+        {
+          "label": "PSDN 表 10 運輸及倉儲業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435010.ods"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "紙上作品",
+    "title": "四週練習窗口說明或主管督辦",
+    "summary": "使用公共服務資料、自製欄名與假案件。全程不接觸郵局客服、郵件或可識別資料。",
+    "tracks": [
+      {
+        "id": "a",
+        "tone": "roleA",
+        "title": "郵政櫃台業務人員",
+        "badge": "紙上作品",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "從正式掛號規章挑幾種交寄方式，寫一張窗口答客導覽，標清執據由誰留存及不同申詢要看什麼文件。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "用自造資料做一頁交班重點，分別示範已對號、資料互斥與授權未到。請另一人只看表頭及編號找出哪件要查。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "從公開報表挑兩個收寄件種做紙上摘要，給出件數的期間、來源和不確定性，再做可供複核的口頭說明稿。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "寫兩則郵件例外的回覆草稿，各列原證、回查方、下一步及不可揭露欄位。讓同學核對能否不看個人資料仍保留核心資訊。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "tone": "roleB",
+        "title": "郵局主管",
+        "badge": "紙上作品",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "依兩份公開郵局組織資料做一張責任圖，分局、科與窗口，拿一個假案件示範在哪一層只是提議，哪一層依法核准。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "從紙上窗口與中心局的時序重組督辦排程，列兩次可確認的截點與一個沒有收到證明的案，示範如何保留待查而非關閉。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "用自製處理人數和案件量做兩種資源安排建議，只寫影響、擬調人手、需呈核與回溯條件，請同學指出資料缺口。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "挑一張自行製作的督辦簿做獨立複核，刻意放三種狀態，請同學找出少時點、少授權與少處理人員的欄位。"
+          }
+        ]
+      }
+    ]
+  }
+}

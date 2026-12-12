@@ -1,0 +1,655 @@
+{
+  "pairId": "roofers-vs-sheet-metal-workers",
+  "locale": "zh-TW",
+  "title": "屋面工 vs 鈑金工：屋頂交界修好了，誰查防水、誰交成形件？",
+  "description": "防水層接到金屬泛水時，屋面工看哪一段能查驗，鈑金工看哪一件對到展開圖。比較臺灣任用、工地安全、薪資及兩軌紙面試做。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "屋頂女兒牆補修後，現場問泛水收頭能不能跟著交件。一班手上是屋頂防水層、自主檢查表和漏水回報；另一班手上是金屬板件、展開圖、尺寸及圖版。屋面工追屋面覆蓋、排水及交界的查驗。鈑金工追金屬部件成形和交貨，有時還須配合現地安裝。",
+    "roleA": {
+      "badgeTitle": "屋面工",
+      "riasecLabel": "何倫 RCE",
+      "aliases": "遇到屋頂防水、抓漏或屋面修繕職缺，查工作涵蓋整段屋面、局部交界還是其他建物部位。臺灣以下用屋頂防水班舉例，屋面工也有其他鋪蓋及維修任務。",
+      "keywords": "屋頂防水層、女兒牆、落水頭、泛水收頭"
+    },
+    "roleB": {
+      "badgeTitle": "鈑金工",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "可查板金技術員、鈑金加工或折床職缺。先分廠內金屬成形、交屋面部件或現地安裝；車體鈑金與鋼構職務各有工作範圍。",
+      "keywords": "展開圖、折彎成形、圖版、板件查驗"
+    },
+    "interviewBoundaryTitle": "請各用一張交件單說明",
+    "interviewBoundaryQuestions": [
+      "工地如何按區段交自主檢查和完工紀錄？有哪一位負責屋頂監督，有哪一位能簽品質？",
+      "泛水或覆板是工廠交件，還是同班到屋頂配合？完成品號、圖版和量測結果給誰？"
+    ],
+    "riasecBoundaryNote": "屋面工何倫前三碼為 RCE，鈑金工為 RCI。兩崗都可涉及實物、圖面與資料，但喜好不足以判斷高處作業、技能檢定或雇主指派。"
+  },
+  "topology": {
+    "title": "同一個屋頂交界，看兩張不同的交付單",
+    "summary": "屋面的完成要按區段與排水介面追，鈑件的完成要按件號和圖版追。兩端相接時用同一位置對清楚，再各自交檢查資料。",
+    "ariaLabel": "屋面工作和薄板成形的交界分工圖",
+    "leftZoneTitle": "屋面覆蓋與防水",
+    "centerZoneTitle": "泛水及落水口位置",
+    "rightZoneTitle": "鈑件及加工資料",
+    "leftSteps": [
+      {
+        "title": "先分屋面範圍和原有交界",
+        "detail": "收到修繕回報，辨哪個區段、女兒牆或落水頭受影響。保留位置、版次及照片，讓其他人能回到同一處。"
+      },
+      {
+        "title": "把缺件交工程覆核",
+        "detail": "金屬泛水與防水層會碰到同一界面。缺圖或現場和圖不一樣時，把區段與要釐清的欄位交權責者，不先代他核改。"
+      },
+      {
+        "title": "查驗前留工程與安全狀態",
+        "detail": "依工程要求交自主檢查、試水或完工查驗的文件。品質覆核以及現場安全督導各有責任，紙上完成不代替現場確認。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "用展開圖核品號和版次",
+        "detail": "想做屋面部件或別的機箱薄板，先看交的是哪個品號、指定材料及尺寸。成品即使看起來相同，也得確認圖版。"
+      },
+      {
+        "title": "板料成形後交查驗",
+        "detail": "折彎成形與量測由工廠依指派安排。若牽涉修訂或工地安裝界面，先把品號、值或標記的差異回報。"
+      },
+      {
+        "title": "按件交貨並留備查",
+        "detail": "把外觀、尺寸記錄及零件或批次標籤交給品管和下一手。到工地後若要配合屋面安裝，核誰分派和督導。"
+      }
+    ],
+    "upperBridge": {
+      "title": "屋面端給鈑金端",
+      "line1": "交位置、對應圖版及待查界面。",
+      "line2": "鈑金端再認哪個品號和附件。"
+    },
+    "lowerBridge": {
+      "title": "鈑金端給屋面端",
+      "line1": "交件號及加工查驗狀態。",
+      "line2": "屋頂端另核自主檢查和安全。"
+    }
+  },
+  "matrix": {
+    "title": "七個差異看屋頂工作與薄板工位",
+    "summary": "先對交付、工具、權責和工作代價。再可展開用人地點、工期及入行條件。",
+    "roleAColumn": "屋面工",
+    "roleBColumn": "鈑金工",
+    "expandButtonLabel": "展開 3 列",
+    "collapseButtonLabel": "收起 3 列",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "當班交付",
+        "roleA": "交屋面區段、覆蓋或防水的施工與自主檢查紀錄。屋頂防水案例還留落水頭、女兒牆交界、泛水收頭和涉及完工檢查的位置。",
+        "roleB": "交按圖版加工的泛水、折件或其他薄板成品。工作資料對品號、板料、尺寸與外觀後再交品管；若需安裝還要有場地或部件的交接。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具及文件",
+        "roleA": "使用屋面圖、照片、材料標記、自主檢查表及試水或完工查驗資料。照片能定位，但不能取代各案明定的檢查與簽認。",
+        "roleB": "工作可能用到展開圖、板材標記、折床工位、量具和出貨標籤。讀圖用來辨產品版本、驗收範圍及變更，不由現地人員自行改規格。",
+        "defaultVisible": true
+      },
+      {
+        "id": "ownership",
+        "dimension": "誰可核對或簽認",
+        "roleA": "屋頂工作依雇主指派專人督導；易踏穿材料構築的屋頂另有屋頂作業主管。品質則按工程約定由指定工程或監造角色核對。",
+        "roleB": "工場首件尺寸及外觀送品管依正式分工核驗。若工作延伸到屋面現場，還要按該屋頂作業的督導條件，不能拿製件證明代替施工授權。",
+        "defaultVisible": true
+      },
+      {
+        "id": "friction",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "屋頂工作會遇到外露天候、搬料和高處風險。遇到雨天或工程等待，排程是否改到別案、工時如何計，由班組事前說明。",
+        "roleB": "工廠成形可能久站、接觸噪音與搬材料，也要反覆核尺寸。若需跟成品去工地，問清室內工作、搬運、安裝及跨場各占多少。",
+        "defaultVisible": true
+      },
+      {
+        "id": "places",
+        "dimension": "用人場域",
+        "roleA": "可在屋面覆蓋、防水修繕或建物維護班。防水公司職缺也可能包含外牆、浴室等其他工作，不能只看到防水二字就當成固定屋頂工。",
+        "roleB": "金屬成形可在鈑件或空調設備製造廠，也有廠內製作後到案場安裝的職務。車體修護與鋼構梁柱各另核主要交付。",
+        "defaultVisible": false
+      },
+      {
+        "id": "rhythm",
+        "dimension": "工期節點",
+        "roleA": "跟案場進料、屋面條件、前後工班和驗收窗口走。遇到回訪漏水或交界圖不明，能留追查紀錄有助於接續處理。",
+        "roleB": "廠內依訂單、工位及料件批次推進。遇到圖面變更、換線或首件待品管，留好舊料與新版區隔，工地往返另核。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "學習和輪調",
+        "roleA": "想進階可以從認區段、材料或紀錄練起，問新人可否逐步接自主檢查及對客回報。個人營建防水檢定區分施工項別。",
+        "roleB": "想進階可以從三視圖、品號及量測資料練起，問是否能跟首件和變更核圖；操作機台依用人單位的安全程序與指派。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "一張漏水回報牽出兩份待查紀錄",
+    "summary": "以下是屋面整修的情境。工班提報一處女兒牆交界待查，鋼板部件亦剛到場；圖版可能有更新，兩邊都需要留紀錄。",
+    "triggerLabel": "交接事件：",
+    "triggerBody": "屋面端說照片能找得到區段，但缺防水查驗附件。鈑金端已交部分零件資料，仍有一個原箱標籤需和新版安裝圖比對。",
+    "triggerCaveat": "此情境只處理文書與待辦。屋頂作業督導、品管和現場權責按各案件的實際規定，不用這張單做安全批准。",
+    "rows": [
+      {
+        "stage": "將屋面區段列出",
+        "roleLabel": "屋面工",
+        "tone": "roleA",
+        "verifiedFacts": "回報的屋面區段與照片可對照。",
+        "openGaps": "缺相關自主檢查及工程查驗資料。",
+        "actionAndApproval": "受指派工班補紀錄，指定的工程或監造人員核閱。安全督導照法定及當案指派。"
+      },
+      {
+        "stage": "將製作資料附回成品",
+        "roleLabel": "鈑金工",
+        "tone": "roleB",
+        "verifiedFacts": "有批次以及部分品號和圖版。",
+        "openGaps": "現場標記與新版安裝圖還未核對，尚不能說此件已准用。",
+        "actionAndApproval": "受指派的製造紀錄員補標與索引，由品管核件；介面仍待工程權責人確認。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "兩份交接哪時能一起往下走",
+    "recoveryAcceptanceCriteria": "用同一屋面位置對到屋面區段、部件品號與有效圖版。屋面存工程查驗，鈑金存品管資料，待核和已簽欄各有角色與時間。下一工序另外得到適用的工程和安全確認。",
+    "defenseLayerNote": "一張交貨單只代表部件交接。能回查泛水和落水位置、屋頂防水層檢查，以及鈑件品號和版次，兩邊才看得懂待查的是什麼。"
+  },
+  "payAndCerts": {
+    "title": "談屋面與鈑金薪資，先認工作場域和給付",
+    "summary": "屋頂工作的統計合併了其他工種，板金也涵蓋不同製作及安裝職務。工程報價和個人給付各自核。",
+    "salaryHeading": "三張臺灣全時受僱原表能比到哪裡",
+    "salaryBody": "勞動部表 3 的「屋頂工作、地面牆面鋪設、泥作工作人員」為新臺幣 38,983 元與 50.3 萬元；「板金人員」為 38,274 元與 53.9 萬元。表 8 的營建工程業屋頂工作等合併群為 38,967 元與 50.3 萬元。表 5 的製造業板金人員為 38,128 元與 52.5 萬元。每組第一欄是民國 114 年 7 月平均經常性月薪，第二欄是 113 年全年平均薪資所得，都是臺灣全時受僱且涵蓋者不同；表 8 和表 5 也跨行業，不能推出屋面與鈑金同城同級薪差。\n\n屋面班要分計月、到工日、案場津貼或延時等書面條件。若是整包承攬，應扣材料、機具、人力與返工。鈑金廠內缺可拆本薪、班別、加班及按考核給付；如兼現場安裝，另確認外勤及轉場時間如何計。公開職缺可看計薪與工作型態，不能用一家雇主當市場均值。\n\n把同城同等責任的錄取條件換成相同期間，先列保證給付、保證工時或日數，再分固定津貼、延時和有條件獎金。把待料、天候取消、跨地點通勤及自費工具列出；有工期空檔或淡旺季，至少按兩種到工日數分別試算。承攬報價另做收支表，避免把營收當實領。",
+    "certs": [
+      {
+        "name": "營建防水技術士與防水工程業者登記",
+        "officialScope": "營建防水丙級有不同施工項別，例如薄片和塗膜。營造業法的防水工程另列在專業營造業登記範圍，業者的人員及資本條件按法規核。",
+        "workplaceBoundary": "個人技術士是特定技能的證明；企業登記及實際工程權責要分開查。原屋面防水重施作的個案解釋，不可當成其他屋頂變更免走工程程序的通則。",
+        "verificationTips": "在技檢中心查當期項別，若公司承攬屬該登記範圍的工程，再核企業資格與現場指派。",
+        "officialLinks": [
+          {
+            "label": "技能檢定中心營建防水職類資訊",
+            "href": "https://ws.wda.gov.tw/Download.ashx?n=MTE15bm05oqA6KGT5aOr5oqA6IO95qqi5a6a54K65rCR5pyN5YuZ5omL5YaKLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTA2NTYvNDQ4MS8wMTg3NWFjNi00MjllLTQzOGUtYjQwMS04ZWM4MmRmNmZiNGQucGRm#page=39",
+            "note": "民國 115 年手冊，查丙級各施工項別，後續梯次另核。"
+          },
+          {
+            "label": "營造業法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070110",
+            "note": "核防水工程專業營造業登記及相應人員或資本條件。"
+          },
+          {
+            "label": "國土署原屋面防水修繕解釋",
+            "href": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/14029",
+            "note": "特定原屋面防水重施作案的建造認定，勿泛用。"
+          }
+        ]
+      },
+      {
+        "name": "金屬成形技術士與鈑件查驗",
+        "officialScope": "金屬成形技能檢定內容可查板材、三視圖與工作圖、成形和量測。持證可說明相應技能，不等於取得屋頂現地或工程設計的核定。",
+        "workplaceBoundary": "個人技能、工廠設備的工作指派、品管或工程簽認，乃至是否需要赴現場安裝，都應各有文件。車體鈑金或其他工種資格不可代入。",
+        "verificationTips": "拿到職缺先核要讀板件圖、做廠內成形還是現地安裝，再對照官方規範與班組責任。",
+        "officialLinks": [
+          {
+            "label": "技檢中心金屬成形職類規範",
+            "href": "https://www.wdasec.gov.tw/News_Link.aspx?PageSize=20&n=51954D6AB42BECBF&page=7&sms=4C9F24535BA50B1F",
+            "note": "看板材工作圖、成形和尺寸的技能範圍。"
+          },
+          {
+            "label": "金屬成形丙級職類規範原文",
+            "href": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvMTAyMzkvOTkxMDMvMjAxOTA1MzAxNTE2MzMwLnBkZg%3d%3d&n=MjE0MDDph5HlsazmiJDlvaIucGRm#page=1",
+            "note": "看三視圖、板材工作圖及公差欄。"
+          }
+        ]
+      },
+      {
+        "name": "屋頂作業的專人督導與屋頂作業主管",
+        "officialScope": "雇主使勞工在屋頂作業時，須指派專人督導。易踏穿材料構築的屋頂作業，另須指派屋頂作業主管到場執行法定職責。擔任屋頂作業主管者，須事前接受營造作業主管的安全衛生教育訓練。",
+        "workplaceBoundary": "廠內製件與實際屋頂施工的適用情形不同。鈑金人員若到屋頂工作，亦要符合適用的督導及指派；工程品質查驗和安全督導各按權責單獨確認。",
+        "verificationTips": "核實際屋頂材料、場地及當班指派。易踏穿屋面某些防墜措施例外依官方條文，不能據此省略應有的主管。",
+        "officialLinks": [
+          {
+            "label": "營造安全衛生設施標準屋頂作業條文",
+            "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060014&flno=18",
+            "note": "分開屋頂作業專人督導及易踏穿屋頂的作業主管。"
+          },
+          {
+            "label": "職業安全衛生教育訓練規則作業主管條文",
+            "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060010&flno=10",
+            "note": "核屋頂作業主管事前接受營造作業主管教育訓練。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面談帶三個工位問題",
+    "interviewChecklistQuestions": [
+      {
+        "label": "屋面工日",
+        "question": "雨天改期、不同案場移動與完工回訪的時間，是否有書面工時計法？"
+      },
+      {
+        "label": "鈑金班別",
+        "question": "要兼現地安裝嗎？讀圖、首件或返工時間由哪個工位記錄？"
+      },
+      {
+        "label": "資格與查驗",
+        "question": "取得職類證明後會增加哪種工作責任？屋頂指派、品管審閱和送驗各由誰決定？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "選交付前，也核工位和體力條件",
+    "summary": "工作能力和長期可承受的環境分開選，可各保留多個答案。",
+    "skillsHeading": "想練的交付",
+    "conditionsHeading": "要問清的工作條件",
+    "skillsOptions": [
+      {
+        "id": "roof-zone",
+        "track": "roleA",
+        "label": "保留能重找的屋面區段",
+        "summary": "把相同區段的照片、自主檢查表和用途對起來，能說明哪處要補資料，及下一步交給誰。",
+        "interviewQuestions": [
+          "能先學怎麼在照片和圖說上回查落水頭或收邊嗎？"
+        ]
+      },
+      {
+        "id": "seam",
+        "track": "roleA",
+        "label": "標出還沒釐清的交界",
+        "summary": "同一女兒牆旁可能有屋面和金屬件。用位置、變更來源和版次描述跨工種問題，讓工程覆核可定位。",
+        "interviewQuestions": [
+          "漏水重訪時，是按整片屋面交還是按區段？"
+        ]
+      },
+      {
+        "id": "part",
+        "track": "roleB",
+        "label": "按展開圖核對部件識別",
+        "summary": "能從圖版、品號、材質和外觀或尺寸紀錄指出哪一件可送審，哪一件要留給品管。",
+        "interviewQuestions": [
+          "新進工位會有跟首件的機會嗎？"
+        ]
+      },
+      {
+        "id": "batch",
+        "track": "roleB",
+        "label": "讓下一手知道部件批次",
+        "summary": "把待補、已交貨及已核狀態分開，品管或現場拿到文件後能直接用版次找回對應件。",
+        "interviewQuestions": [
+          "廠內舊版品和現場追加件由誰區分並通知？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "weather",
+        "track": "roleA",
+        "label": "能配合作業面的天候與高度",
+        "summary": "屋面工作若要跑案場，作息不只按固定班。先問雨天等候、停工後如何換班，以及有哪些安全督導及進場條件。",
+        "interviewQuestions": [
+          "大雨後改期時，誰通知出工，工時怎麼算？"
+        ]
+      },
+      {
+        "id": "sites",
+        "track": "roleA",
+        "label": "會不會在施工後回訪",
+        "summary": "修繕工作可能需要留前後照片、查電話回報和再次到場。請問施工、回訪會不會分班。",
+        "interviewQuestions": [
+          "一週中有沒有固定的回訪或驗收時段？"
+        ]
+      },
+      {
+        "id": "workshop",
+        "track": "roleB",
+        "label": "長時間站立及接近機具",
+        "summary": "工位可能有搬板料、站立與噪音，還要留量測資料。確認班別、搬運協作及一整天工位輪調。",
+        "interviewQuestions": [
+          "鈑金人員如何分到識圖、量測及機台工位？"
+        ]
+      },
+      {
+        "id": "field",
+        "track": "roleB",
+        "label": "公司是否同時做安裝",
+        "summary": "工廠按品號和批次交件，現地要跟其他工種及進場安排。別把「先在工廠」當成日後都在室內。",
+        "interviewQuestions": [
+          "目前這個職缺有沒有固定外勤或屋面安裝？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "請舉一個跨工種交界，說明各工班的文件、實際核准人及待補狀態。",
+      "有兩個案場或多個班別時，調班、等待和交通分別怎麼算？"
+    ],
+    "crossTrackNote": "若喜歡讀圖也想留在固定工位，可先比較不同鈑金成形或屋面部件預製。要走屋面施工，再問實際出工範圍與責任。",
+    "offlinePrintHint": "各記一件想學的交付、可接受的班表和不願承擔的環境，面談後補上雇主提供的工位與查驗資訊。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘紙上核屋面檢查與板件交貨",
+    "summary": "任選一軌，約五分鐘。日期、份數與代碼都是紙面情境，只核文書與權責，不登高、不碰機具。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可查的公開資料：",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "桃園市屋頂防水層工程檢查程序及標準",
+        "href": "https://ws.tycg.gov.tw/001/Upload/69/relfile/9946/1052/e8c68b0d-6f26-4e17-b49b-9bfcc688e4a8.pdf#page=7",
+        "note": "p.7 的泛水收頭及自主檢查紀錄只作欄位參考。"
+      },
+      {
+        "label": "金屬成形丙級職類規範原文",
+        "href": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvMTAyMzkvOTkxMDMvMjAxOTA1MzAxNTE2MzMwLnBkZg%3d%3d&n=MjE0MDDph5HlsazmiJDlvaIucGRm#page=1",
+        "note": "只用板材工作圖、版次或量測記錄概念。"
+      }
+    ],
+    "factSummaryHeading": "離線交班卡：",
+    "factSummary": "A 軌。10:15 的屋面紀錄 U8 版次 R3，要查四區。A1、A2 附現版自主檢查；A3 僅有 R2 紀錄；A4 沒有附件。指定工程監造人只核准受指派屋面紀錄員登記前兩區的附件已齊，未核准工程驗收。\n\nB 軌。10:45 的鈑件交貨表 M5 版次 V4，品號 F3 應交八件。已收六件，其中五件的標記為 F3、V4，一件為 F3、V3；另兩件尚未到。品管負責人未核可交安裝班，受指派鈑金點交員可登記批次和缺件。",
+    "taskA": {
+      "title": "交指定工程監造人的區段待查單",
+      "instruction": "寫表號、版次及時間，算當版附件齊備的區數和分母。分開舊版、未附及已准登記的範圍，留何人可登記、何事尚未核准。"
+    },
+    "taskB": {
+      "title": "交品管負責人的收件摘要",
+      "instruction": "寫表號、版次及時間，算已收件數與有效標記件數，各以應交總數為分母。列舊版件、未到件與人員權責，不把已收寫成可安裝。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricPassRule": "符合兩項共用及所選軌的兩項才通過。只按題卡核資料，文件狀態不等於施工或安裝獲准。",
+    "rubricItems": [
+      "共用：寫表號、版次、時刻與分母單位。",
+      "共用：寫明權責角色、受派人及尚未核准的工作。",
+      "A軌：核當版附件齊備的區數，區分舊版和缺件。",
+      "A軌：分清可登記的範圍及工程尚未驗收。",
+      "B軌：分列已收及標記符合的兩個分數，標出舊版與未到。",
+      "B軌：將點交登記與能否交安裝班分開。"
+    ],
+    "sampleAnswerALabel": "屋面區段樣答：",
+    "sampleAnswerA": "時點 10:15，核對 U8／R3 的四個區段。當版附件對上的有 A1、A2，目前 2／4 區。A3 的 R2 紀錄留待補現版，A4 先寫檔案未收到。前兩區附件已齊可由受指派屋面紀錄員填入，這是指定工程監造人的核可範圍。工程驗收仍未准，交班保留兩個待補原因。 下一班依區號核回附件。",
+    "sampleAnswerBLabel": "鈑件收件樣答：",
+    "sampleAnswerB": "核對時點 10:45，M5／V4 的 F3 應交八件，實到 6／8 件，可對回當版的有 5／8 件。舊版 V3 一件已收，還有兩件未到。受指派鈑金點交員可留批次及缺件，品管負責人尚未同意送安裝班。兩種狀態各用原版本和總件數回查。 交下一班時，仍把舊版件與待到件另行標記。"
+  },
+  "tools": {
+    "title": "對照感興趣的任務和真實工位",
+    "summary": "依目前缺的資料，選一個下一步。",
+    "cards": [
+      {
+        "id": "interest",
+        "tone": "neutral",
+        "badge": "探索方向",
+        "meta": "何倫興趣測驗 60 題",
+        "title": "辨認想練的活動",
+        "description": "比較想長時間查屋頂問題、辨板材成品或做工程交接。",
+        "purposeHint": "先找可能有同類活動的職業。",
+        "ctaLabel": "開始興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "style",
+        "tone": "accent",
+        "badge": "核工作方式",
+        "meta": "職業測試 94 題",
+        "title": "看案場或固定工位的節奏",
+        "description": "帶著天候改班、久站及量測確認來思考能否長期適應。",
+        "purposeHint": "回到實際班表和工位核對。",
+        "ctaLabel": "查看職業測試",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "tone": "roleA",
+        "badge": "換一對職務",
+        "meta": "職業對比",
+        "title": "看相近的製作或維修工位",
+        "description": "還在比較外牆修繕、屋面或鈑件製造時，換一個職位核交付。",
+        "purposeHint": "把責任、作息和接觸工具並排查。",
+        "ctaLabel": "選兩個職業",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "tone": "roleB",
+        "badge": "準備面談",
+        "meta": "職業探索工作表",
+        "title": "留下工日、責任及證照問題",
+        "description": "整理出工地點、班表、工位和正式可交的文件。",
+        "purposeHint": "面談後記下例子及仍待核事項。",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看完整職業檔案",
+    "profileLinks": [
+      {
+        "label": "屋面工",
+        "href": "/zh-TW/career/jobs/roofers"
+      },
+      {
+        "label": "鈑金工",
+        "href": "/zh-TW/career/jobs/sheet-metal-workers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "scope",
+      "question": "屋面工與鈑金工的交件怎麼分？",
+      "answer": "先確定是交一段屋面還是一個金屬成品。屋面端要回交屋頂區段、排水或泛水交界及完工查驗；鈑金工逐件交產品、圖版和量測。公司兼做製件與安裝時，要再問實際班組各負責哪些文件。"
+    },
+    {
+      "id": "pay",
+      "question": "屋面工和鈑金工的薪資怎麼比職等與成長？",
+      "answer": "先列月薪或日薪、明定外勤或班別津貼及加班。再看雇主是否把獨立量測、屋面區段查驗、帶班及客戶回訪納入職等和考核。若長期只搬料或抄表，確認何時能接讀圖、現地追查或首件。用同城同級的書面年保底、工日、實際工時、交通及自付工具折算，返工與變動給付另外算。"
+    },
+    {
+      "id": "license",
+      "question": "個人有營建防水或金屬成形證書，就能以公司名義承接屋面嗎？",
+      "answer": "個人技術士可說明該項技能。公司是否承接須登記的專業營造業工程、能否派工和誰簽品質，各適用不同依據。先查工程性質及業者登記，再核班組及工程權責，不能拿個人證書直接當作公司資格。"
+    },
+    {
+      "id": "roof-authority",
+      "question": "只負責把金屬片裝上屋頂，也要有督導嗎？",
+      "answer": "實際在屋頂作業時，雇主須指派專人督導。遇到易踏穿材料構築的屋頂，另有須指派屋頂作業主管到場的法定要求。職名叫屋面或鈑金都要看工作地點和屋面條件；只在工廠製件的工作按實際工位判定。"
+    },
+    {
+      "id": "automation",
+      "question": "2026 年的電子圖說與 AI 工具能替工班確認什麼？",
+      "answer": "可以在電子圖檔整理版本、對品號、找缺頁或彙整量測記錄，也可先整理去識別文字。金屬板件是否合於圖、屋面實際狀態及現地能否施工，都需要人員依原始資料和正式授權確認。"
+    },
+    {
+      "id": "job-route",
+      "question": "想做屋頂防水先看抓漏職缺可以嗎？",
+      "answer": "可以看有屋頂修繕交付的職缺；抓漏名稱也可能涵蓋內牆、浴室或其他工程。請閱職務說明，確認是跟著做屋面覆蓋、處理交界或從事修補，以及能否接到自主檢查及完成紀錄。"
+    },
+    {
+      "id": "shop",
+      "question": "想做室內製件，如何避免應徵到屋面安裝？",
+      "answer": "先看是否明寫廠內折床、成形與品管，再明問現場安裝出勤。讀圖、治具、量測與交貨會同時出現在板件職缺；若內容有屋面介面，也可核安裝是否由另外一班負責。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "固定工種及臺灣職缺",
+      "links": [
+        {
+          "label": "O*NET 屋面工固定工種",
+          "href": "https://www.onetonline.org/link/details/47-2181.00",
+          "note": "核屋面覆蓋、修補及防水工種，不代臺灣准入。"
+        },
+        {
+          "label": "O*NET 鈑金工固定工種",
+          "href": "https://www.onetonline.org/link/details/47-2211.00",
+          "note": "核薄板製作和屋面等鈑金部件安裝。"
+        },
+        {
+          "label": "台灣就業通防水修繕職缺",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/index/jobDetail.aspx?EMPLOYER_ID=2641471&HIRE_ID=14797607&R2=",
+          "note": "雇主個案涵蓋材料、修繕範圍與工前後資料。"
+        },
+        {
+          "label": "台灣就業通空調設備折床職缺",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=74661&HIRE_ID=14428871&R2=11",
+          "note": "單一設備製造部門的工廠工位。"
+        },
+        {
+          "label": "台灣就業通鈑金加工成形職缺",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=2530347&HIRE_ID=14765985&R2=11",
+          "note": "可查鈑件成形和製造交付的用人範例。"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "屋面及鈑件文件",
+      "links": [
+        {
+          "label": "國土署建築施工規範索引",
+          "href": "https://www.nlma.gov.tw/ch/titlelist/areaah/4740",
+          "note": "核屋頂防水層、填縫材及機關工程適用範圍。"
+        },
+        {
+          "label": "國土署屋頂防水層規範第 1 版",
+          "href": "https://www.nlma.gov.tw/uploads/files/3f20edef3f709c845816b78109e31b4c.pdf",
+          "note": "查屋面交界、排水和施工品質文書，實際工程按契約。"
+        },
+        {
+          "label": "桃園市屋頂防水層工程檢查程序及標準",
+          "href": "https://ws.tycg.gov.tw/001/Upload/69/relfile/9946/1052/e8c68b0d-6f26-4e17-b49b-9bfcc688e4a8.pdf#page=7",
+          "note": "p.7 的泛水收頭及自主檢查紀錄只作欄位參考。"
+        },
+        {
+          "label": "公共工程委員會施工查核作業參考基準",
+          "href": "https://www.pcc.gov.tw/content/index?eid=2518&type=C",
+          "note": "查屋頂平台與陽台的工程品質欄。"
+        },
+        {
+          "label": "技檢中心金屬成形職類規範",
+          "href": "https://www.wdasec.gov.tw/News_Link.aspx?PageSize=20&n=51954D6AB42BECBF&page=7&sms=4C9F24535BA50B1F",
+          "note": "看板材工作圖、成形和尺寸的技能範圍。"
+        },
+        {
+          "label": "金屬成形丙級職類規範原文",
+          "href": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvMTAyMzkvOTkxMDMvMjAxOTA1MzAxNTE2MzMwLnBkZg%3d%3d&n=MjE0MDDph5HlsazmiJDlvaIucGRm#page=1",
+          "note": "看三視圖、板材工作圖及公差欄。"
+        }
+      ]
+    },
+    {
+      "id": "qualifications",
+      "title": "個人技能、業者及現地督導",
+      "links": [
+        {
+          "label": "技能檢定中心營建防水職類資訊",
+          "href": "https://ws.wda.gov.tw/Download.ashx?n=MTE15bm05oqA6KGT5aOr5oqA6IO95qqi5a6a54K65rCR5pyN5YuZ5omL5YaKLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTA2NTYvNDQ4MS8wMTg3NWFjNi00MjllLTQzOGUtYjQwMS04ZWM4MmRmNmZiNGQucGRm#page=39",
+          "note": "民國 115 年手冊，查丙級各施工項別，後續梯次另核。"
+        },
+        {
+          "label": "營造業法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070110",
+          "note": "核防水工程專業營造業登記及相應人員或資本條件。"
+        },
+        {
+          "label": "國土署原屋面防水修繕解釋",
+          "href": "https://www.nlma.gov.tw/ch/titlelist/interpcomp/14029",
+          "note": "特定原屋面防水重施作案的建造認定，勿泛用。"
+        },
+        {
+          "label": "營造安全衛生設施標準屋頂作業條文",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060014&flno=18",
+          "note": "分開屋頂作業專人督導及易踏穿屋頂的作業主管。"
+        },
+        {
+          "label": "職業安全衛生教育訓練規則作業主管條文",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060010&flno=10",
+          "note": "核屋頂作業主管事前接受營造作業主管教育訓練。"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "全時受僱薪資原表",
+      "links": [
+        {
+          "label": "勞動部職類別薪資調查表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "工業及服務業全體職群的原表。"
+        },
+        {
+          "label": "勞動部職類別薪資調查表 5",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435005.ods",
+          "note": "製造業的板金寬職類資料。"
+        },
+        {
+          "label": "勞動部職類別薪資調查表 8",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435008.ods",
+          "note": "營建工程業屋頂工作等寬職類。"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "四週紙面作品",
+    "title": "把屋面文件與鈑件紀錄做得可回查",
+    "summary": "依公部門檢查表、屋面規範及金屬成形欄位自製例子，連結無法開啟時按各週欄位離線整理。全程不登高、不通電、不接觸設備及工件。",
+    "tracks": [
+      {
+        "id": "roof-doc",
+        "title": "屋面區段與查驗",
+        "badge": "屋面軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "仿公開自主檢查表，自畫屋面四區及落水頭，標每區編號、圖版及照片索引。驗收是每區沿編號找得到原圖。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "為三處不同屋面交界做一頁待查索引，寫女兒牆或排水位置、工班與要補文件。驗收可由另一人指出工程審閱和安全督導為不同責任。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "做一頁兩次回訪的版本比較，註區段、圖版、日期及未查紀錄。不將未附資料寫成沒有問題。用一張舊版查是否能有序回查。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "整理屋面交工清單，分附件齊、品質待審、已回覆和仍未收到資料。任取三筆都可對回自己的證據及職務。"
+          }
+        ]
+      },
+      {
+        "id": "metal-doc",
+        "title": "板件版次與品管",
+        "badge": "鈑金軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "借金屬成形規範的識圖欄位，紙上畫一件泛水外形的三視圖，只標品號、圖版和位置，不給加工參數。驗收為三種圖可對應同物。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "做一張兩版展開圖的差異索引，留原版、新版、生效及工班待核。驗收可依品號找到當下應用哪一版及誰確認。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "做一份批次交貨備忘，用自訂份數列已到、版次不合及未到。讓同學重新計數，並保留兩種分母與未核欄。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "整理首件資料如何到品管與現場，留版次、原始記錄、補件及接收人。驗收為不把出貨、品管與現場核可寫成一個狀態。"
+          }
+        ]
+      }
+    ]
+  }
+}

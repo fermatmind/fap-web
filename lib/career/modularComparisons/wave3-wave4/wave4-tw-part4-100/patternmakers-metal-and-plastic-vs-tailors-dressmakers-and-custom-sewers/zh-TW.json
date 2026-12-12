@@ -1,0 +1,595 @@
+{
+  "pairId": "patternmakers-metal-and-plastic-vs-tailors-dressmakers-and-custom-sewers",
+  "locale": "zh-TW",
+  "title": "模樣製作工 vs 裁縫：選擇做能重複造模的樣件，還是做合身的衣服？",
+  "shortTitle": "模樣製作工 vs 裁縫",
+  "description": "鑄造木模、塑膠模樣與西服訂製、衣服修改都要看尺寸。從臺灣的工位、交件方式、薪資口徑、技術士和五分鐘紙上練習分清差別。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "機械外殼送回來時，外觀一樣卻裝不上裝配座。西裝拿去試穿時，量身數字對了，抬手卻拉住肩膀。做模樣的人要追前後版本、基準與砂模成型的限制，交下一站可用的鑄造模樣。裁縫在量身、紙型和毛胚試穿之間修正布料落點，交能穿出去的衣服。臺灣求職看到「機械木模」可先看是否做造模用模型；看到「西服訂製」則要確認是接單量身、打版裁剪、縫製還是修改分工。選 A 要能接受一處基準未確認便牽動整批的壓力，選 B 要能把不舒服的位置翻成可以試穿核對的修改。",
+    "roleA": {
+      "badgeTitle": "金屬與塑膠模樣製作工",
+      "riasecLabel": "何倫 RCA",
+      "aliases": "機械木模、鑄造模型",
+      "keywords": "鑄造模樣、分模線、游標卡尺、造模交接"
+    },
+    "roleB": {
+      "badgeTitle": "裁縫、訂製縫紉工",
+      "riasecLabel": "何倫 RAC",
+      "aliases": "西服訂製、衣服修改",
+      "keywords": "量身表、紙型、縫份、毛胚試穿"
+    },
+    "interviewBoundaryTitle": "先問你會看到哪個驗收點",
+    "interviewBoundaryQuestions": [
+      "新製或修模怎麼分工？新人會收到哪種圖說，也能看到製程試件的檢查結果嗎？",
+      "這個缺會跟客人做毛胚試穿並改版，還是只收成衣修改單？加做誰報價？"
+    ],
+    "riasecBoundaryNote": "何倫興趣碼提示你偏好接觸的事物、活動或問題。實際技能、資格與工作條件還要分開核對。"
+  },
+  "topology": {
+    "title": "兩種樣件各自靠誰確認",
+    "summary": "左側依產品版次交鑄造模樣，右側依約定的穿著需求交服裝。中間都要先把修改理由留在下一站找得到的位置。",
+    "ariaLabel": "模樣製作與裁縫各三步的工作流程",
+    "leftZoneTitle": "模樣工交造模端",
+    "centerZoneTitle": "修正移交",
+    "rightZoneTitle": "裁縫交試穿者",
+    "leftSteps": [
+      {
+        "title": "讀取圖說",
+        "detail": "核對生效版次、尺寸基準及下游製程，將未決變更與返修範圍列在工單。"
+      },
+      {
+        "title": "製作與檢查",
+        "detail": "依已核圖說製作或修整模樣，比對分模位置、量測基準與實物標識。"
+      },
+      {
+        "title": "移交造模",
+        "detail": "量測紀錄能追溯到同一副模樣。製程權責人確認可送下一站及後續試件檢查。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "量身留記錄",
+        "detail": "記量身位置、穿著場合、布料與需求，分開客人身體尺寸與成衣目標。"
+      },
+      {
+        "title": "紙型到毛胚",
+        "detail": "依已談妥要求排版、記縫份，試穿觀察靜態合身與活動時的拉扯。"
+      },
+      {
+        "title": "確認後交衣",
+        "detail": "追記修正位置、費用與再試穿安排，整燙後依承諾的合身條件交衣。"
+      }
+    ],
+    "upperBridge": {
+      "title": "基準來自哪裡",
+      "line1": "模樣依生效圖及製程核定資料",
+      "line2": "紙型依量身表、版型與穿著需求"
+    },
+    "lowerBridge": {
+      "title": "版本錯了怎麼辦",
+      "line1": "保留舊版及實際量測，回工程與製程",
+      "line2": "保留原修改單及試穿觀察，回裁剪與門市"
+    }
+  },
+  "matrix": {
+    "title": "七個可以在應徵時對照的維度",
+    "summary": "先看交付物、工具、體感及用人場域。後三欄比較權責、改行門檻及交期。先認清你每週實際花時間做的是加工、對版、量身，還是整批趕件。",
+    "roleAColumn": "金屬與塑膠模樣製作工",
+    "roleBColumn": "裁縫、訂製縫紉工",
+    "expandButtonLabel": "展開 3 個比較維度",
+    "collapseButtonLabel": "收起 3 個比較維度",
+    "rows": [
+      {
+        "id": "deliver",
+        "dimension": "交件的東西",
+        "roleA": "交一副可辨認版次的模樣或芯盒及測點資料。試造後若有問題，要能說清楚是當初基準未對齊、模樣磨損，或需由下游回查成型。模型交件與最後鑄件驗收各有關卡。",
+        "roleB": "全訂製交一件依個人尺寸調正的衣服與試穿記錄；改衣交做好的袖長、褲長或局部修整。套量制服還要把尺碼對照及改動留給製作端，批次件數不能抵掉個別合身確認。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具與材料",
+        "roleA": "看圖說、模樣標記、卡尺讀值、加工工單及樣件。金屬、塑膠或其他模樣材料的例子須跟實際案型走；模樣要服務造模及取模，量測抄錯基準會讓下一站用錯件。",
+        "roleB": "量身表上分記人體尺寸和成衣尺寸，靠皮尺、方尺、紙型、疏縫和試穿調整。縫份與可釋放的布量要看布邊及縫線，格紋、裡布和毛向也會改變裁剪與返工判斷。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "環境與勸退代價",
+        "roleA": "加工與查驗可能在不同工位，工作現場可能有噪音、粉塵、搬移及久站。問清楚何時用吊具及有沒有獨立檢查區。如果很介意反覆停下來查圖、追版或返工，修模工位的回饋會比做出外型慢。",
+        "roleB": "長時間低頭看針腳或熨燙，站著量身和整理試衣。工作室有時要在約定交件前配合顧客再試穿；若不願釐清抽象的「卡卡」或拆掉看似已完成的袖子，接改衣的壓力可能很難消化。",
+        "defaultVisible": true
+      },
+      {
+        "id": "shop",
+        "dimension": "你在哪種地方上班",
+        "roleA": "臺灣可找到做機械木模、保麗龍模與加工的供應商，也有鑄造廠內外分工。看公司是否自做模型、只買模型，或把模型、造模及鑄造綁在一個職缺，決定你看到哪段工序。",
+        "roleB": "西服工作室有量身到剪裁由同團隊接手的模式，也有門市套量後交工廠製作。衣服修改另有取件、標記與返修工作；制服採購可能以樣衣和尺碼表交接大批量需求。",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "誰核改動",
+        "roleA": "工位能回報模樣不符或磨損，工程核變更、負責製程或品管的人核下游接受條件。不能把肉眼看起來一樣、模樣量得過，直接換寫成鑄件合格或允許出貨。",
+        "roleB": "修改師講清楚部位及布量，客人確認穿著取捨與追加費用，門市或裁剪負責人安排再試及交件。縫紉員可以完成工序，但沒有約定就承諾整件改完仍能如期交會加大爭議。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "新人怎麼開始",
+        "roleA": "帶一頁圖說判讀、版次及測點對應比只拿一張漂亮的模型照片有用。從登錄量測、讀基準到和工程對改版逐步增加交件範圍。鑄造技能評量可辨認製程知識，實際授權看工位。",
+        "roleB": "先區分願意做對客需求、試衣和修版，還是偏好固定車縫站。熟悉基本製圖、量身及改衣的記錄，再辨識是否要走衣胚、布料判斷與立體合身，作品集中要能呈現前後理由。",
+        "defaultVisible": false
+      },
+      {
+        "id": "timing",
+        "dimension": "交付期限怎麼卡住",
+        "roleA": "新產品排程可能要等生效圖說或下游試製回饋；返修看備模、缺陷定位和批准方案。確認晚班究竟在趕加工還是查驗，工時與多做的份量別混在一起算。",
+        "roleB": "婚禮訂製、活動制服和日常改衣有不同截止點。問延遲如何調整試衣與交件、改單會不會移動隊列，以及店裡怎麼處理布料等貨及追加工序。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "看起來都做好了，為什麼先不交？",
+    "summary": "情境模擬：展場訂了新樣機外殼和接待制服。兩張退件單都寫「尺寸不對」，卻來自不同的驗收基準。各自先辨認案號，避免退回所有材料造成更多返工。",
+    "triggerBody": "造模組收到的外殼模樣掛舊版標籤，衣服訂製端則接到顧客毛胚試穿後的袖口拉扯回報。",
+    "triggerCaveat": "模樣與制服各自留存退件，問題不必發生在同一家公司。各職缺實際核准人按交付約定及內部分工確認。",
+    "recoveryAcceptanceTitle": "交回下游的條件",
+    "recoveryAcceptanceCriteria": "A 交回版本一致、測量點有基準且記錄完整的模樣，由造模端按核可條件接收，試件另驗。B 交回已確認的試穿筆記及變更範圍，再依約完成修改並試穿。兩邊都要保留改前、改後能追到原單。",
+    "defenseLayerNote": "外殼和衣服都要標出目前走到哪個驗收節點。只補文件、實物未重測或未試身，下一站仍拿不到足以交接的證據。",
+    "triggerLabel": "狀況：",
+    "rows": [
+      {
+        "stage": "看模樣",
+        "roleLabel": "模樣製作工",
+        "tone": "roleA",
+        "verifiedFacts": "版次標籤和用來量的工單不同，現有資料只確認文件衝突。",
+        "openGaps": "是貼錯標籤或真的使用了舊模樣，現場尚未回覆。",
+        "actionAndApproval": "交模樣領班核對工單，請受指派的量測員回查基準並留下測點結果，工程確認生效版次後再辦移交。"
+      },
+      {
+        "stage": "看試衣",
+        "roleLabel": "裁縫",
+        "tone": "roleB",
+        "verifiedFacts": "試穿者反映抬手時袖口拉扯，靜止長度紀錄可以對上約定。",
+        "openGaps": "袖窿、布料垂墜和裡布張力都尚未分辨，無法先承諾只放長袖子。",
+        "actionAndApproval": "裁剪師判讀試穿記錄，門市依核可範圍再與客人確認，受指派裁縫按變更記錄重修，留好再試日期。"
+      },
+      {
+        "stage": "回交",
+        "roleLabel": "各軌交付負責人",
+        "tone": "roleA",
+        "verifiedFacts": "受影響的是兩張各自有記錄的工單，下游要知道哪筆已關閉。",
+        "openGaps": "模樣試件結果和衣服活動驗收都不在退件通知裡。",
+        "actionAndApproval": "造模端和門市各接受其負責人已確認的資料；遇到不完整的測點或試穿觀察，按各自工單退回，不擅代另一軌簽放。"
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "臺灣薪資資料、技能檢定和接案成本",
+    "summary": "兩個職名都與手作相關，受僱薪資、店家接單價和獨立接案扣成本後的收入，要用三種帳來看。",
+    "salaryHeading": "先比計薪口徑，再比工作量",
+    "salaryBody": "勞動部職類別薪資調查表 3 有「工具製造人員（含模具工、鉗工）」和把生產機械操作、剪裁及裁縫合併發表的職類。表 5 可讀製造業與成衣服飾、金屬相關行業，表 9 可看批發零售的相近工作。全是臺灣全時受僱資料，114 年 7 月經常性薪資以新臺幣元計，113 年全年薪資所得以新臺幣萬元計。年薪與月薪期間不同，且這些廣類沒有分出兩個精確職名的同期同城差額，不能直接相減。\n\n受僱做模樣，固定月薪先對工時、夜班及加班，再核稿件或模樣返修是否列工作時間、交接查驗是否另有技能或職等考量。裁縫受僱可按固定薪資與件數條件讀，問是單一工序、全件交付，還是要承擔試穿及對客修改。獨立模樣接案要從報價扣料件、加工、量測、運送及返修；服裝接案還有布襯耗損、試穿、車縫外包和改期成本。報價是營收，保留成本及不可收回的工時後才看得出餘額。\n\n同城同級先用書面合約把固定月薪、固定月數、明列班別及變動金額分開，列可保證年收入及另外計算的金額。用一週實際工作時數估交接、試裝、改衣和等料歸誰負擔，受僱比較保證報酬對應的工時，接案比較收款後的收入扣成本再除自己的總工時。碰到只有最高件數的廣告，先列一個保守的件數與退件情境，勿直接與保證月薪並排。",
+    "interviewChecklistTitle": "看職等外也要核工序",
+    "certs": [
+      {
+        "name": "鑄造技術士",
+        "officialScope": "依鑄造技能檢定規範按級別驗證知識與技術。模型相關知識可看規範的工作範圍與模型製造欄。",
+        "workplaceBoundary": "適合用來說明理解鑄造及模型方法。實際操作、變更工藝及送驗仍走雇主訓練與工位授權，證書不自動給交付放行權。",
+        "verificationTips": "查當年辦理級別與所投職缺的案型，問是否把認證列職等，及其他專業工作需何種訓練。",
+        "officialLinks": [
+          {
+            "label": "勞動力發展署鑄造技術士技能檢定規範",
+            "href": "https://ws.wda.gov.tw/Download.ashx?n=MDExMDDpkYTpgKAo54Sh6Kqq5piOKS5wZGY%3D&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvMTAyMzkvOTkwNjAvMjAxOTA1MzAxNDAxMTUwLnBkZg%3D%3D#page=7",
+            "note": "可查模型製造方法與鑄造知識。題面的尺寸及門檻由練習另設。"
+          }
+        ]
+      },
+      {
+        "name": "女裝技術士",
+        "officialScope": "規範分級涵蓋女裝裁製，含不同層次的量身、素材、打版和縫製，本業技能證明。",
+        "workplaceBoundary": "考過可用來展示對應技能，但訂製男裝、制服套量和服裝修改仍各有不同客群、料件與驗收條件。",
+        "verificationTips": "查檢定規範後把作品對到量身、紙型或縫製，問店裡新人能負責哪個環節。",
+        "officialLinks": [
+          {
+            "label": "勞動力發展署女裝技術士技能檢定規範",
+            "href": "https://ws.wda.gov.tw/Download.ashx?n=MDQ4MDDlpbPoo50ucGRm&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvMTAyMzkvOTkxMDAvMjAxOTA1MzAxNDEyNTAwLnBkZg%3D%3D#page=9",
+            "note": "可查工具與量身欄，採公分。題面的縫份及衣料條件由練習另設。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistQuestions": [
+      {
+        "label": "模樣驗收",
+        "question": "模型廠新人是自量自填，還有專責品管抽驗？換班時哪些測點最先交接？"
+      },
+      {
+        "label": "訂製改衣",
+        "question": "口頭追加改衣要誰記錄和報價？單件退回、毛胚再試的工時怎麼登記？"
+      },
+      {
+        "label": "薪資條件",
+        "question": "合約上的計薪件是完成加工或驗過的交貨件？加班與未安排客人的時段怎麼算？"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "紙上作品",
+    "title": "四週累積兩種交件作品",
+    "summary": "每週使用公開規範或自訂樣例完成一項紙面作品。圖上加工或衣料變更均屬練習，不拿真實工作物、不操作機具，材料不需付費。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "金屬與塑膠模樣製作工",
+        "badge": "A 軌",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "選鑄造規範裡一種模型做法，交一張流程圖，用不同形狀標出模樣、砂模與鑄件，附二個各自的交接責任。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "讀業者公開的木模流程，交一頁委託清單，列模型材料、版次、兩個測量基準和一個須先向委託方確認的條件，請同學按清單指出漏項。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "將兩張自行畫的小零件圖做成改版對照，列三個前後差異，另外寫出仍需下游確認的材料或製程條件，讓第三人找出每個變更對到的位置。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "用兩種不同的紙面工單比較新製和返修，交一頁估工作時清單及交件流程，能把量測、備料和下游試件分成獨立工作。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "裁縫、訂製縫紉工",
+        "badge": "B 軌",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "照女裝規範畫一張沒有真人資訊的量身表，清楚標記三個部位與量測單位，再標人體尺寸及假設的成衣尺寸欄。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "從公開訂製流程選毛胚試穿階段，用自畫的人台示意稿交試穿回饋頁，寫三種動作，區隔看得見的皺摺和可能原因。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "做一份改衣前的紙面報價和驗收說明，用自訂布料圖例列出兩項可改及一項待確認的內容，分開基本費、追加條件與交件日期。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "以公開制服採購的尺碼概念和自製編號建立交件簿，列四件衣物及不同試穿結果，請同學抽一件核對是否可回查全部修整記錄。"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "兩張清單，分清想學和想過的日子",
+    "summary": "技能看你是否願意反覆練，工作條件看能否接受長期節奏。兩欄分開勾，再把遇到的真職缺拿來核對。",
+    "skillsHeading": "可練習的技能",
+    "conditionsHeading": "要先確定的工作條件",
+    "crossTrackNote": "會用卡尺不表示能接受久站與待料，能與客人溝通也不表示喜歡一直拆針。每欄寫下最希望保留的一項。",
+    "offlinePrintHint": "保留兩條面談記錄，一條寫日常要交的東西，一條列實際工時和自己的拒絕線。",
+    "skillsOptions": [
+      {
+        "id": "datum",
+        "track": "roleA",
+        "label": "從圖說找對量測基準",
+        "summary": "同一尺寸出現在模樣與鑄件圖上時，先看看公差與基準是否能共用。",
+        "interviewQuestions": [
+          "你們如何在量測表區分模樣值和試製鑄件值？"
+        ]
+      },
+      {
+        "id": "handover",
+        "track": "roleA",
+        "label": "留住修模版次",
+        "summary": "修正完能在工單找回原版、原因及待補測點。",
+        "interviewQuestions": [
+          "可以看一種去識別的修模交接格式嗎？"
+        ]
+      },
+      {
+        "id": "fit",
+        "track": "roleB",
+        "label": "把試衣感受改成可核記錄",
+        "summary": "把「袖子卡」分成動作、受力位置與重試方式。",
+        "interviewQuestions": [
+          "試衣意見是裁縫直接記，還是門市先轉述？"
+        ]
+      },
+      {
+        "id": "fabric",
+        "track": "roleB",
+        "label": "辨認能否退回原樣",
+        "summary": "看布邊、紋路與裡布，先寫可放量和未知，再決定修改範圍。",
+        "interviewQuestions": [
+          "哪三種改衣要先請資深裁剪師判斷？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "noise",
+        "track": "roleA",
+        "label": "接受加工區的環境",
+        "summary": "先了解久站、粉塵及量測區的配置，再決定是否要加工與品檢混做。",
+        "interviewQuestions": [
+          "一班在加工區和點檢區大概各有哪些任務？"
+        ]
+      },
+      {
+        "id": "deadlines",
+        "track": "roleA",
+        "label": "接受試製後重查",
+        "summary": "初件被退時要回圖說而非只憑手感修到像。",
+        "interviewQuestions": [
+          "領班如何給試製回饋及安排返修？"
+        ]
+      },
+      {
+        "id": "appointments",
+        "track": "roleB",
+        "label": "能和客人的時間配合",
+        "summary": "約試穿和臨時改單可能把工作切碎，核對加單與試衣排程。",
+        "interviewQuestions": [
+          "快交件時，誰排序、誰處理客人的改期要求？"
+        ]
+      },
+      {
+        "id": "repetition",
+        "track": "roleB",
+        "label": "能承受反覆車縫或拆針",
+        "summary": "先決定想看整件版型還是願意以細小工序練整個月。",
+        "interviewQuestions": [
+          "如果我先做整燙或鎖邊，什麼時候可觀摩試穿？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "新製或修模怎麼分工？新人會收到哪種圖說，也能看到製程試件的檢查結果嗎？",
+      "這個缺會跟客人做毛胚試穿並改版，還是只收成衣修改單？加做誰報價？"
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘試做：兩張交還單選一張",
+    "summary": "任選一軌，花五分鐘用紙筆寫待確認與移交紀錄。公開規範供辨識欄位，以下工單、門檻及數字全為情境模擬。可以全程離線，不接觸機具、布料、客戶或實際工單。",
+    "rubricTitle": "紙上交接的評分",
+    "rubricHeading": "每軌檢查四項",
+    "rubricPassRule": "兩項共用及所選軌的兩項有寫清楚就完成。無法確認的結果保留未知，不當成已辦。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開原件：",
+    "publicLinks": [
+      {
+        "label": "勞動力發展署鑄造技術士技能檢定規範",
+        "href": "https://ws.wda.gov.tw/Download.ashx?n=MDExMDDpkYTpgKAo54Sh6Kqq5piOKS5wZGY%3D&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvMTAyMzkvOTkwNjAvMjAxOTA1MzAxNDAxMTUwLnBkZg%3D%3D#page=7",
+        "note": "可查模型製造方法與鑄造知識。題面的尺寸及門檻由練習另設。"
+      },
+      {
+        "label": "勞動力發展署女裝技術士技能檢定規範",
+        "href": "https://ws.wda.gov.tw/Download.ashx?n=MDQ4MDDlpbPoo50ucGRm&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvMTAyMzkvOTkxMDAvMjAxOTA1MzAxNDEyNTAwLnBkZg%3D%3D#page=9",
+        "note": "可查工具與量身欄，採公分。題面的縫份及衣料條件由練習另設。"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummarySegments": [
+      {
+        "text": "A 軌十時，模樣卡甲二版要核三個測點，每點目標分別是 40、25、15 毫米，各容許正負 1 毫米。量測單依序寫 40、23、15 毫米，標籤同樣是甲二版。待核第二點的量測基準有無用對。模樣領班審閱，受指派的量測員回查。"
+      },
+      {
+        "text": "B 軌十四時，成衣修改單乙三版要確認三處。肩線已試穿、下襬已試穿，右袖待辦。顧客要把成衣右袖縮短 2 公分。帳上只見可用縫份 1 公分，裡布可修改範圍尚無紀錄；兩個長度欄意義不同。裁剪師核修改範圍，受指派的門市人員回約試衣。"
+      }
+    ],
+    "taskA": {
+      "title": "A 軌｜核模樣測點",
+      "instruction": "圈出超出條件的一格，寫出已符合的點數及分母、時間及版次，再把證據缺口交給題面指定的人。"
+    },
+    "taskB": {
+      "title": "B 軌｜留試衣待辦",
+      "instruction": "寫出已確認的人體試穿部位數、分母和右袖需求，拆開縮短量和縫份欄，交回核可與約試穿責任。"
+    },
+    "rubricItems": [
+      "共用：寫明工單版本、記錄時間和已確認數／全部數，保留單位。",
+      "共用：標出待查內容，將審閱人和獲指派的回查人分開。",
+      "A軌：按各點個別允差核表並點名不符的測點。",
+      "A軌：重查基準前保持待交接，不據此填試件或造模已合格。",
+      "B軌：分開預計縮短量、縫份以及裡布資訊。",
+      "B軌：修改與交件尚未確認，先循指定人員重約試衣。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "甲二版十時快照，三點已有兩點符合，第一點與第三點都在要求內；第二點是二十三毫米，比容許下緣少一毫米。這是本版的量測對照，基準是否選錯仍待釐清。把異常交模樣領班審閱，指派的量測員回看基準。先把模樣留在待交狀態，試件與造模都無可放行的紀錄。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "乙三版十四時，按試穿記錄三處已核兩處，肩線和下襬完成，右袖留待。顧客希望成衣右袖縮短兩公分，一公分是帳上可用縫份，不能用來下裡布結論。裡布能改多少仍待裁剪師審閱，由受指派的門市人員再約試衣。先標修改及交還待確認。"
+  },
+  "tools": {
+    "title": "依目前的求職問題選工具",
+    "summary": "已有特定職缺時，先看最相關的工作條件或把面談問題記下來。",
+    "cards": [
+      {
+        "id": "interest",
+        "badge": "還未選方向",
+        "meta": "興趣探索",
+        "title": "我想弄清喜歡加工還是替人做衣服",
+        "description": "用何倫興趣測驗整理偏好的活動形式。",
+        "purposeHint": "適合想比較物件工序與對客服務的人。",
+        "ctaLabel": "做何倫興趣測驗",
+        "tone": "neutral",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "style",
+        "badge": "正在核條件",
+        "meta": "工作方式",
+        "title": "我能接受哪種返工節奏",
+        "description": "用職業測驗梳理對重複、協作與環境的需求。",
+        "purposeHint": "適合已知道基本工作但還在想未來上班的人。",
+        "ctaLabel": "查看職業測驗",
+        "tone": "accent",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "已有備選",
+        "meta": "職業對比",
+        "title": "再比模具工或服裝打版職缺",
+        "description": "挑另一個固定職業檢查交付、工具與門檻。",
+        "purposeHint": "適合職缺名稱相近、要縮小清單時。",
+        "ctaLabel": "前往職業對比",
+        "tone": "roleA",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "準備面談",
+        "meta": "探索工作表",
+        "title": "寫下三條交件核對問題",
+        "description": "記錄試件返修、確認合身和加班怎麼算。",
+        "purposeHint": "適合預約面談後整理各家回覆。",
+        "ctaLabel": "開啟探索工作表",
+        "tone": "roleB",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個固定職業的完整資料",
+    "profileLinks": [
+      {
+        "label": "金屬與塑膠模樣製作工",
+        "href": "/zh-TW/career/jobs/patternmakers-metal-and-plastic"
+      },
+      {
+        "label": "裁縫、訂製縫紉工",
+        "href": "/zh-TW/career/jobs/tailors-dressmakers-and-custom-sewers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "which",
+      "question": "喜歡做模型，該找模具加工還是鑄造模樣？",
+      "answer": "若你最在意前端的規格怎麼變成能讓造模端使用的對象，找有模型加工、修模與試造回饋的職缺。若你想做長期生產的金屬模具組裝或把鑄件加工到成品尺寸，先看雇主實際交付和工位，別只搜「模具」就視為同一工作。"
+    },
+    {
+      "id": "alter",
+      "question": "衣服修改能直接轉西裝全訂製嗎？",
+      "answer": "局部改衣可練縫口、布性與顧客需求，全訂製另要讓整件版型跟著身形走。轉職可帶同一件衣服改前後的記錄，再補量身表、毛胚試穿和版型修正證據；面談先釐清店裡是否有從入門工序走到打版的安排。"
+    },
+    {
+      "id": "money",
+      "question": "模樣工與裁縫的收入要看哪些薪資項？",
+      "answer": "模樣廠開月薪時，核班別、固定及變動金額和返修工時；裁縫按件或定薪的差異，要連量身、試穿和重做是否計費一起看。問定級是否認圖說判讀、獨立量測，或讀體型、試穿後改版；若職務內容只是搬件抄工單、車縫單一固定線，求成長就問可否跟到首次試模或合身驗收。把同城兩份書面聘用換成年度保證與合理工時，再另列非保證獎金和加班。接案則扣布料或模料、外包、往返及保固後再談收入。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年有哪些工具能分擔製圖與打版工作？",
+      "answer": "模型軟體可存不同版次及預先比對尺寸，排版工具可算用料、存紙型或整理改版欄位；使用與否看工位。砂模的取模風險、修完後與實物的吻合，以及試穿時布料如何牽動肩背，仍要看實物、穿著回饋及交接。把工具輸出當作可查資料，改版與交付依各自核可流程。"
+    },
+    {
+      "id": "course",
+      "question": "要先考鑄造或女裝證照嗎？",
+      "answer": "雇主明列級別時先查報檢資格；純入門可先問主管怎樣辨識基本能力。鑄造技術士證可對照材料、模型與製程，女裝技術士可對照量身、縫製和製圖，兩張證各自對應工作，取得其一不會同時解決另一職缺的試作或授權。"
+    },
+    {
+      "id": "hours",
+      "question": "喜歡手作但怕趕件，怎麼看工作節奏？",
+      "answer": "先核每天是否以製程換版或客人試穿為主要變動。模樣工位可問待圖、待料或重新量測各算什麼班別；訂製端可問返工是否另排時段、量身和試穿由誰承接。這比依一個職名推論忙不忙更貼近上班感受。"
+    },
+    {
+      "id": "reviews",
+      "question": "面試能帶什麼作品，怎麼保護舊案？",
+      "answer": "帶自己的紙面模擬或明確有公開授權的材料。做模樣可交一頁版次與測點的對照，做服裝可交一張用編碼和紙型記錄的試穿修改。去掉真實客戶、未公開圖說與公司成本，請面試官從作品問你的判斷。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "identity",
+      "title": "固定職種定義",
+      "links": [
+        {
+          "label": "O*NET 模樣製作工",
+          "href": "https://www.onetonline.org/link/summary/51-4062.00",
+          "note": "工單、樣件、模樣與芯盒，只取職務定義。"
+        },
+        {
+          "label": "O*NET 裁縫與訂製縫紉",
+          "href": "https://www.onetonline.org/link/summary/51-6052.00",
+          "note": "量身、試穿、剪裁與修改，只取職務定義。"
+        }
+      ]
+    },
+    {
+      "id": "process",
+      "title": "臺灣造模、訂製與制服交付",
+      "links": [
+        {
+          "label": "欣泰機械模具的鑄造木模流程",
+          "href": "https://www.stmolding.com/service/molding/",
+          "note": "業者實例，模型與成品鑄件分工。"
+        },
+        {
+          "label": "臺灣訂製西服工作室的製作流程",
+          "href": "https://www.goldentailor.com.tw/bespoke%E5%85%A8%E5%AE%9A%E8%A3%BD%E6%B5%81%E7%A8%8B/",
+          "note": "量身、打版、毛胚試穿及修正。"
+        },
+        {
+          "label": "臺灣證券交易所制服採購規格",
+          "href": "https://wwwc.twse.com.tw/staticFiles/vendor/vendorPost/931/ff8080818d397607018e9c9bf726049e.pdf#page=2",
+          "note": "一件制服標案的樣衣、布料與成品驗收。"
+        }
+      ]
+    },
+    {
+      "id": "cert",
+      "title": "技能檢定和受僱工作條件",
+      "links": [
+        {
+          "label": "勞動力發展署鑄造技術士技能檢定規範",
+          "href": "https://ws.wda.gov.tw/Download.ashx?n=MDExMDDpkYTpgKAo54Sh6Kqq5piOKS5wZGY%3D&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvMTAyMzkvOTkwNjAvMjAxOTA1MzAxNDAxMTUwLnBkZg%3D%3D#page=7",
+          "note": "可查模型製造方法與鑄造知識。題面的尺寸及門檻由練習另設。"
+        },
+        {
+          "label": "勞動力發展署女裝技術士技能檢定規範",
+          "href": "https://ws.wda.gov.tw/Download.ashx?n=MDQ4MDDlpbPoo50ucGRm&u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvMTAyMzkvOTkxMDAvMjAxOTA1MzAxNDEyNTAwLnBkZg%3D%3D#page=9",
+          "note": "可查工具與量身欄，採公分。題面的縫份及衣料條件由練習另設。"
+        },
+        {
+          "label": "勞動基準法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001",
+          "note": "受僱工資、明細及加班依適用法令。"
+        }
+      ]
+    },
+    {
+      "id": "salary",
+      "title": "臺灣全時薪資的表與欄",
+      "links": [
+        {
+          "label": "PSDN 表 3 全體",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods"
+        },
+        {
+          "label": "PSDN 表 5 製造業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435005.ods"
+        },
+        {
+          "label": "PSDN 表 9 批發及零售",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435009.ods"
+        }
+      ]
+    }
+  ]
+}

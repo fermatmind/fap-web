@@ -1,0 +1,635 @@
+{
+  "pairId": "sheet-metal-workers-vs-structural-iron-and-steel-workers",
+  "locale": "zh-TW",
+  "title": "鈑金工 vs 鋼結構鐵工：做薄板成品，還是交承載鋼構？",
+  "shortTitle": "鈑金工 vs 鋼結構鐵工",
+  "description": "比較臺灣鈑金加工與鋼結構組配，從展開圖、成品尺寸、構件識別到施工圖、接合紀錄、任用及計薪。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "鈑金工看一片板如何按圖變成風管或外罩，交成品尺寸、外觀和可追溯的加工紀錄。鋼結構鐵工看鋼梁、柱等構件如何組進承載系統，依施工圖交構件、接合紀錄及自主檢查表。兩邊都得識圖、核版次，有些工作在工廠，有些在工地。分野在工件要完成的功能和誰能依工程要求核准。若你喜歡核實一批成形件，先看鈑金；若願意配合大型構件的團隊交接和案場查驗，就看鋼構。",
+    "roleA": {
+      "badgeTitle": "鈑金工",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "Sheet Metal Workers、板金技術員、折床技術員。不同雇主可能還含安裝。",
+      "keywords": "展開圖、折床、風管、成品尺寸"
+    },
+    "roleB": {
+      "badgeTitle": "鋼結構鐵工",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "Structural Iron and Steel Workers、鋼構組配技術員、鋼骨安裝人員。",
+      "keywords": "鋼梁柱、構件編號、施工圖、接合紀錄"
+    },
+    "interviewBoundaryTitle": "面試先問交件責任",
+    "interviewBoundaryQuestions": [
+      "鈑件成形後新人能核尺寸及外觀嗎？遇舊版圖或不符件由誰決定處置？",
+      "鋼構工位在廠內製作還是工地組配？誰查自主檢查紀錄，誰核准下一階段？"
+    ],
+    "riasecBoundaryNote": "兩職同為何倫 RCI，對實務、程序和查核都有需求。偏好相似不代表使用同種圖、承擔相同責任或能共用技能證明。"
+  },
+  "topology": {
+    "title": "工件從圖面到成品，要交不同證明",
+    "summary": "廠內鈑件按成品圖核尺寸，承載鋼構要連到構件與工程查驗。交班時以正確圖號、版本和件號找到依據。",
+    "ariaLabel": "鈑金成品交付與鋼構構件組配的文件配對",
+    "leftZoneTitle": "鈑金｜薄板成形和尺寸",
+    "leftSteps": [
+      {
+        "title": "比對展開圖",
+        "detail": "查板料、工件代號、圖號與現行版次。清楚哪些資料供放樣、哪些供成品核對。"
+      },
+      {
+        "title": "回看實測欄",
+        "detail": "用成品尺寸和外觀紀錄對照圖面。遇到成品和展開圖不同，找該欄用途，不自行套用樣板數字。"
+      },
+      {
+        "title": "交下一站",
+        "detail": "符合當批要求的工件附檢驗紀錄交接，待核件標出少了哪個證據與負責窗口。"
+      }
+    ],
+    "centerZoneTitle": "對好工件用途和圖號",
+    "upperBridge": {
+      "title": "可對齊的工作欄位",
+      "line1": "圖號、版次、批次、材料、結果及交件時間。",
+      "line2": "有異動時，先核對是否為具權者的核定。"
+    },
+    "lowerBridge": {
+      "title": "接合與加工目的須分清",
+      "line1": "風管法蘭或外罩接縫屬該工件的組合功能。",
+      "line2": "與承載梁柱接頭應使用的工程文件分開核。"
+    },
+    "rightZoneTitle": "鋼構｜構件識別和接合",
+    "rightSteps": [
+      {
+        "title": "確認構件用途與位置",
+        "detail": "用施工圖與構件編號對回製作和預定安裝位置，確認版本足夠交工作。"
+      },
+      {
+        "title": "核接合與品管文件",
+        "detail": "由適用工位完成職責內記錄，依工程分工交自主檢查與後續品管查驗。紙上只核欄位和權責。"
+      },
+      {
+        "title": "交到核定角色",
+        "detail": "整理施工狀態及待確認事項。若改接頭、圖說或驗收結論，依契約和專業權責核定。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "鈑件和結構工位的八個差異",
+    "summary": "兩邊要核材料和讀圖，但圖面、產出、工作環境與核准層次不同。從有沒有承載、誰能改圖和怎樣交件開始比。",
+    "roleAColumn": "A｜鈑金工",
+    "roleBColumn": "B｜鋼結構鐵工",
+    "expandButtonLabel": "展開三行",
+    "collapseButtonLabel": "收起三行",
+    "hybridRoleNote": {
+      "prefix": "有的工廠同時加工外罩、冷作構材和鋼構零件。",
+      "linkLabel": "查看鋼結構鐵工職業檔案",
+      "href": "/zh-TW/career/jobs/structural-iron-and-steel-workers",
+      "suffix": "。看實際圖說和承載功能，不只看板料厚度或雇主行業。"
+    },
+    "rows": [
+      {
+        "id": "deliver",
+        "dimension": "主要交付物",
+        "roleA": "交按圖成形的風管、法蘭或設備外罩，附工件編號、成品尺寸及外觀檢查，如有不符件要記回原版次。",
+        "roleB": "交可核的承載構件與組配進度，對施工圖、構件編號和接合紀錄，再附自主檢查及需覆核的文件。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具與圖說",
+        "roleA": "用展開圖、折床、尺寸量具及成品表，區分下料尺寸和成形後要核的尺寸。要看公司指定用途和安全訓練。",
+        "roleB": "用施工圖、構件清冊、識別標記、自主檢查表與接合紀錄。現場組配另有按工程分工使用的設備，工班、機具操作及品管責任不同。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "誰能確認更動",
+        "roleA": "依有權人員批准的加工單交符合批次的成品。板料、折件或孔位有疑義，保留原件與待改資料，請主管和品管處理。",
+        "roleB": "依有效圖說及指派組配，遇構件不符或接合文件缺漏就走待查程序。工班自行記錄不能替代工程驗收或設計簽證。",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "雇主與工期",
+        "roleA": "可在鈑金加工廠、設備廠與風管承作單位。若同一職缺兼出廠及安裝，先問工件在哪裡製作、何時到場及怎麼驗收。",
+        "roleB": "鋼構廠可做預製、預裝，工地則有安裝及座落接合。若職務依案場調派，需問交通、工期和協作工種怎麼安排。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工作環境與勸退代價",
+        "roleA": "在折床或工件整理工位可能須久站、反覆核尺寸、注意邊角與工作防護。若不能接受文書反覆改版或同批大量核對，先問工作負荷及是否輪站。",
+        "roleB": "若派到工地，要接受天候、協作安排和工程時程影響；若是廠內預製，則可能有重件和噪音。一個職名無法判斷是否高處作業，問清崗位和防護分工。",
+        "defaultVisible": true
+      },
+      {
+        "id": "quality",
+        "dimension": "如何判斷可以交接",
+        "roleA": "圖號、材料、成品尺寸與缺失能逐一對回。先交出在核定範圍內的工件和報告，單據不完整的部分保留。",
+        "roleB": "核構件編號、接合紀錄和查驗狀態，分不要再用的舊版和未補文件。自主檢查交接之後，還要由契約適用的品管或監造覆核。",
+        "defaultVisible": false
+      },
+      {
+        "id": "credentials",
+        "dimension": "轉入背景與任用條件",
+        "roleA": "可用金屬成形技能檢定或有能辨識板料、讀圖及檢查成品的經驗作能力證明。雇主還可能看值班、特定設備訓練、工件品類。",
+        "roleB": "鋼構廠和案場各需識讀施工圖、構件表和責任。若兼作業主管、銲接、吊掛或操作設備，另按實務工作核准入、訓練和工地指派。",
+        "defaultVisible": false
+      },
+      {
+        "id": "partners",
+        "dimension": "和哪些工位協作",
+        "roleA": "畫圖、備料、加工與品管互相核版本。若是風管，另有現場承作、使用需求或其他機電工項要先對位。",
+        "roleB": "工班和起重、品管、工地管理及監造等依適用文件分工。有位置或接合疑義時留現行狀態，由合約責任人提報及處理。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "成品件上架前，施工圖也有一張舊版",
+    "summary": "到貨同時遇見尺寸資料不完整和施工圖有歧異。先把兩種文件退回不同窗口，避免兩條工作共用同一張通過標記。",
+    "triggerLabel": "點收同時發生兩種例外：",
+    "triggerBody": "鈑件有一份成品紀錄未填所用版本，鋼構交班包也混入一張舊版施工圖。班內只准交經核定的文件，兩種異常仍要由各軌權責人查明。",
+    "triggerCaveat": "舊版施工圖不能替代現行圖，尺寸表缺一欄也不能證明工件不符。關於是否重製、重驗或可以進場，等具權者確認。",
+    "rows": [
+      {
+        "stage": "鈑金端核實成品",
+        "roleLabel": "鈑金工",
+        "tone": "roleA",
+        "verifiedFacts": "可看成品表及現行圖說，分當批和他批工件，標出缺尺寸、缺版次或未核外觀。",
+        "openGaps": "缺欄不能確定成品需修改、報廢或直接使用。主管尚未給更動同意。",
+        "actionAndApproval": "按原核准交可驗文件及擬補件清單給下一站。例外工件須由品管主管核定，再由指定工位更新記錄。"
+      },
+      {
+        "stage": "鋼構端核對構件資料",
+        "roleLabel": "鋼結構鐵工",
+        "tone": "roleB",
+        "verifiedFacts": "施工圖、構件編號、接合及自主檢查單要對得上。可先記哪些資料能對號、哪些版本不合。",
+        "openGaps": "資料齊備不等於實際構件已完成驗收，也不能拿舊圖或未經核可記錄當放行依據。",
+        "actionAndApproval": "依工地主管授權交文件給指定品管窗口。圖說疑義或工程放行須經契約及設計、監造適用權責處理，再由指派人員更新。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "讓接班者能分辨是缺件還是待驗收",
+    "recoveryAcceptanceCriteria": "各件長度、版本或接合資料可追到其正式來源。未核文件有承辦、核准人和回看時間，已交文件亦記清楚適用範圍。",
+    "defenseLayerNote": "工作者可用匿名文件複核表呈現自己的交班能力。工程圖、品管資料及實際工作方法依專案可分享範圍處理。"
+  },
+  "payAndCerts": {
+    "title": "薪資、技能檢定和工程指派",
+    "summary": "按鈑金加工、鋼構廠內或工地分開問工作與待遇。證書的用途要和實際站點、工程規模及雇用條件對上。",
+    "salaryHeading": "兩種金屬工作薪資如何比較？",
+    "salaryBody": "勞動部表 3 的板金人員、金屬結構預備及組合人員涵蓋不只本頁兩個工位。表 5 在製造及金屬製品業能看到相應職群；表 8 有營建金屬構造組合寬類，沒有本頁鈑金成形各用途的獨立數。114 年 7 月經常性薪資按全時受僱、新臺幣元，113 年全年所得以萬元列。統計期間、行業和職類範圍不同，不能據此相減出個人薪差。\n\n勤眾興業桃園折床技術員樣本列全職日班、依學經歷和證照核薪，公告經常性月薪達四萬元以上，證照欄無指定。艾普力科技的鋼構組配樣本在多區案場，月薪 40,000 至 55,000 元依資歷條件，另列外派津貼與跨區宿舍。兩個是雇主實例，不是同級或固定行情。\n\n先核地址與工位責任，同城同級才按書面固定月薪或有效時薪、保障工時及聘期換算。工地候工、到外地交通、食宿供應與扣款，加上實際排班或加班給付，都另列所附條件。廠內按班或按件的變動收入，先問是否保證及怎麼計件。",
+    "certs": [
+      {
+        "name": "金屬成形技術士｜看加工能力",
+        "officialScope": "技檢中心將板金、機械板金整併為金屬成形。此技能職類包括板料、圖樣、成形和組立等基本能力，115 年檢定列乙、丙級。",
+        "workplaceBoundary": "技能證書可作應徵材料，實際工位及機具訓練仍依雇主和工作。一般外罩及風管製造不因板料相似即可改承載結構或取得相關簽核權。",
+        "verificationTips": "問廠內判斷是否採認金屬成形技能及實務經驗，也確認版次、量測與工位的訓練方式。",
+        "officialLinks": [
+          {
+            "label": "技能檢定中心｜金屬成形職類規範",
+            "href": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvMTAyMzkvOTkxMDMvMjAxOTA1MzAxNTE2MzMwLnBkZg%3d%3d&n=MjE0MDDph5HlsazmiJDlvaIucGRm#page=1",
+            "note": "板料、識圖及成形能力。"
+          },
+          {
+            "label": "技能檢定中心｜115 年為民服務手冊",
+            "href": "https://ws.wda.gov.tw/Download.ashx?n=MTE15bm05oqA6KGT5aOr5oqA6IO95qqi5a6a54K65rCR5pyN5YuZ5omL5YaKLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTA2NTYvNDQ4MS8wMTg3NWFjNi00MjllLTQzOGUtYjQwMS04ZWM4MmRmNmZiNGQucGRm#page=42",
+            "note": "金屬成形乙、丙級。"
+          },
+          {
+            "label": "台灣就業通｜勤眾興業折床技術員",
+            "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=364946&HIRE_ID=14776191&R2=11",
+            "note": "工作代碼 14776191，桃園廠內鈑金成形案例。"
+          }
+        ]
+      },
+      {
+        "name": "鋼構組配作業主管｜按雇主指派",
+        "officialScope": "職業安全衛生教育訓練規則列鋼構組配作業主管教育訓練。營造安全衛生設施標準第一百四十九條為法定列舉的鋼構組配作業，雇主指派作業主管。",
+        "workplaceBoundary": "作業主管有安全監督責任，並有適用的工作計畫要求。工班組配、吊掛人員、設備操作者與品管驗收依各自條件、訓練及指派。",
+        "verificationTips": "請雇主明確說明你實際會承擔何種工作、是否接安全主管，並核案場適用規定及工作計畫。",
+        "officialLinks": [
+          {
+            "label": "法規資料庫｜營造安全衛生設施標準",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060014",
+            "note": "第一百四十九及之一條，主管指派及工作計畫。"
+          },
+          {
+            "label": "法規資料庫｜職業安全衛生教育訓練規則",
+            "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060010&flno=10",
+            "note": "第十條，鋼構組配作業主管教育訓練。"
+          }
+        ]
+      },
+      {
+        "name": "鋼構專業工程技術士配置｜限工程類別及規模",
+        "officialScope": "國土署標準表列鋼構構件吊裝及組裝，在所定規模下設置適用技術士。列舉包含不同銲接職類、測量及建築塗裝。",
+        "workplaceBoundary": "這是特定工程的技術士配置，不等於所有鋼構鐵工的單一證書。實際銲接資格、施工圖變更、工程驗收等仍按各自專業與專案規定。",
+        "verificationTips": "查此案需要哪類個人技能、哪類適用的訓練、誰被指派及誰能核工程結果。",
+        "officialLinks": [
+          {
+            "label": "國土署｜專業工程應置技術士標準表",
+            "href": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/1142",
+            "note": "依工程規模的鋼構吊裝及組裝配置。"
+          },
+          {
+            "label": "國土署｜鋼結構施工規範",
+            "href": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/157",
+            "note": "構件、接合、預裝、安裝和品質管理。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "面試問三個工位問題",
+    "interviewChecklistQuestions": [
+      {
+        "label": "圖說",
+        "question": "現行工件圖由誰提供、修改後誰通知準備接班的人？"
+      },
+      {
+        "label": "任用",
+        "question": "有沒有兼設備操作、銲接或安全主管？各有何實務訓練與責任？"
+      },
+      {
+        "label": "工作地點",
+        "question": "會在廠內、固定駐工地還是分區調派？怎麼計出勤、交通及夜間或假日工時？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "用你願意留的查核文件比兩個職務",
+    "summary": "先看識圖和量測能力能用到哪裡，再選工廠成形、構件製作或工地組配的工作環境。",
+    "skillsHeading": "比圖說及交付能力",
+    "conditionsHeading": "比上工環境及負荷",
+    "skillsOptions": [
+      {
+        "id": "part",
+        "track": "roleA",
+        "label": "會看展開圖與成品圖的差異",
+        "summary": "可找相符現行圖號、材料欄與成品量測欄，能說明什麼結果要列待核。",
+        "interviewQuestions": [
+          "新人可否接成品尺寸覆核，會有誰帶著做？"
+        ]
+      },
+      {
+        "id": "frame",
+        "track": "roleB",
+        "label": "知道構件紀錄往哪裡交",
+        "summary": "能依施工圖找構件編號、交接資料及待查版本，分自主檢查以及正式驗收。",
+        "interviewQuestions": [
+          "哪個角色會把接合與檢測文件交給監造？"
+        ]
+      },
+      {
+        "id": "revision",
+        "label": "做成能回頭查的版本紀錄",
+        "summary": "會指出某次工件變更在哪裡、哪個條件仍有效、誰批准、何人執行。",
+        "interviewQuestions": [
+          "已核舊版紀錄如何留存，遇到現行版本未回要怎樣交班？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "shift",
+        "track": "roleA",
+        "label": "能接受反覆量測和設備周邊工作",
+        "summary": "先核所在廠區、班表、一批件數與工位分配。若工作也有現場安裝，問清楚交通時間和個人防護。",
+        "interviewQuestions": [
+          "板料搬運、成形和檢查分幾個工作站？"
+        ]
+      },
+      {
+        "id": "site",
+        "track": "roleB",
+        "label": "能配合案場時程及調派",
+        "summary": "現場職務要問天候、不同工種協作、可能工地距離及工作安全訓練。若廠內工位，先查是否兼到現場。",
+        "interviewQuestions": [
+          "不同階段會調動地點嗎？出勤、候工和食宿怎麼計？"
+        ]
+      },
+      {
+        "id": "hours",
+        "label": "能適應聘期與交件壓力",
+        "summary": "施工延誤和產線換版是不同壓力，先問工作段落與加班給付、有多少時間用在覆核。",
+        "interviewQuestions": [
+          "有哪些班外時間會被要求投在交班與查驗？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "能看一張去識別後的成品尺寸表或鋼構自主檢查表嗎？",
+      "我可以跟哪位同事一起核一次版本更動和接班交件？"
+    ],
+    "crossTrackNote": "若先在加工廠工作，可以累積識圖、材料及差異回報。之後轉案場工作時，另查必須接受的訓練與實際指派，不能只靠金屬加工經驗推定。",
+    "offlinePrintHint": "印一份成品記錄和一張構件清冊，使用自編案號練習，不需要進工廠或工地。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "離線試做｜成品表和構件文件待查",
+    "summary": "任選一軌，約五分鐘。各算兩套完成比，交可核文件與未准事項。題面數字均為紙面演練。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "原證參考：",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "離線交件卡：",
+    "publicLinks": [
+      {
+        "label": "技能檢定中心｜金屬成形職類規範",
+        "href": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvMTAyMzkvOTkxMDMvMjAxOTA1MzAxNTE2MzMwLnBkZg%3d%3d&n=MjE0MDDph5HlsazmiJDlvaIucGRm#page=1",
+        "note": "板料、識圖及成形能力。"
+      },
+      {
+        "label": "海委會｜115 年工程施工查核計畫 V3",
+        "href": "https://www.oac.gov.tw/filedownload?file=downlod/202605151542110.pdf&filedisplay=115%E5%B9%B4%E6%9F%A5%E6%A0%B8%E8%A8%88%E7%95%AB-V3%E5%85%A8-1150511-%E5%89%AF%E4%B8%BB%E5%A7%94%E6%89%B9%E7%A4%BA.pdf&flag=doc#page=38",
+        "note": "鋼構構件、接合與查驗記錄欄。"
+      }
+    ],
+    "factSummary": "交件合卷 SF-33 第二版，十二月十二日十六時。本批有七個鈑金工件應核成品紀錄；五個資料齊且按題內標記合格，一個缺尺寸、一個沿用舊展開圖。當班加工主管已准鈑金承辦交五件的紀錄給收料員，缺尺寸及舊圖件的更正未准，由品管主管核定，再由指定鈑金人員更新。\n\n本批五個鋼構構件應交接合資料，三個資料齊且完成覆核，一個缺接合紀錄，一個構件編號不符。工地主管已准鋼構承辦把三個齊備的文件交指定品管員，目前沒有核准安裝放行。文件例外由工程主管核准處理方式，再由指定紀錄人員更新。",
+    "taskA": {
+      "title": "交鈑金成品資料",
+      "instruction": "列版次、時點、單號及兩個完成比例。分缺尺寸與舊圖，寫當班已准交的文件、接手人及更正角色。"
+    },
+    "taskB": {
+      "title": "交鋼構接合文件",
+      "instruction": "寫相同識別及時點，分清兩批完成比、缺接合及編號不符。說明誰核准現行文件移交、安裝狀態及例外處理。"
+    },
+    "rubricTitle": "核對是否可交下一班",
+    "rubricHeading": "任一軌的四點：",
+    "rubricPassRule": "共用兩點與所選軌兩點須同時符合。",
+    "rubricItems": [
+      "共用一：寫對單號、版次、時點及兩個比例與單位。",
+      "共用二：缺件或不符不能算完成，文件完成不授權施工。",
+      "A軌一：缺尺寸一件及用舊展開圖一件。",
+      "A軌二：加工主管准鈑金承辦交收料員，更正待品管主管核後由指定鈑金人員更新。",
+      "B軌一：缺接合和編號不符各一個。",
+      "B軌二：工地主管准鋼構承辦交三份給品管員，安裝未放行；例外須工程主管核後由指定紀錄人員更新。"
+    ],
+    "sampleAnswerALabel": "鈑金軌樣答：",
+    "sampleAnswerA": "SF-33 第二版，十二月十二日十六時。鈑金五／七件合格，缺尺寸一件、舊展開圖一件；鋼構 3/5 個構件的文件齊備且完成覆核。缺件或不符不算完成，完整也不代表准施工。加工主管准鈑金承辦交五件紀錄給收料員。更正未准，品管主管核後由指定鈑金人員更新。",
+    "sampleAnswerBLabel": "鋼構軌樣答：",
+    "sampleAnswerB": "SF-33 第二版，十二月十二日十六時。鋼構 3/5 個構件的文件齊備且完成覆核，缺接合紀錄及編號不符各一。鈑金合格五／七件，缺件或不符都不計完成。工地主管准鋼構承辦交三份給指定品管員，安裝未放行。例外須工程主管核定，才由指定紀錄人員更新。"
+  },
+  "tools": {
+    "title": "用工作紀錄看自己想走的工位",
+    "summary": "選一個更想核對的工作場景，準備面談。",
+    "profileLinksLabel": "完整職業檔案",
+    "cards": [
+      {
+        "id": "riasec",
+        "badge": "先辨興趣",
+        "meta": "何倫職業興趣測驗 60 題",
+        "tone": "neutral",
+        "title": "比較精細加工與現場組配",
+        "description": "從兩職相同的興趣碼，找你更想接的交付物。",
+        "purposeHint": "留一組想核對的圖面。",
+        "ctaLabel": "看何倫興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "style",
+        "badge": "核工作方式",
+        "meta": "職涯規劃與工作風格測驗 94 題",
+        "tone": "accent",
+        "title": "看環境能否配合",
+        "description": "把長時間站立、工地調派、品管及協作放在一週裡看。",
+        "purposeHint": "問一項最難接受的工作條件。",
+        "ctaLabel": "看職涯與工作風格",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組",
+        "meta": "職業對比工具",
+        "tone": "roleB",
+        "title": "從配管或索具看同場分工",
+        "description": "比較同一案場哪些工作靠成品件、哪些工作要核構件責任。",
+        "purposeHint": "選兩份同市場工作。",
+        "ctaLabel": "換一組職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "準備面試",
+        "meta": "職涯興趣工作表",
+        "tone": "roleA",
+        "title": "把職缺的證明材料列好",
+        "description": "記下機具訓練、證書、品管覆核及工時問題。",
+        "purposeHint": "找到一項可回查的證據。",
+        "ctaLabel": "開啟職涯興趣工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinks": [
+      {
+        "label": "鈑金工",
+        "href": "/zh-TW/career/jobs/sheet-metal-workers"
+      },
+      {
+        "label": "鋼結構鐵工",
+        "href": "/zh-TW/career/jobs/structural-iron-and-steel-workers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "thin",
+      "question": "都是金屬板，怎樣知道是不是鋼結構工作？",
+      "answer": "看設計與施工圖。板材能做風管、外罩，也有冷作成形薄料是設計中的承載構材。厚度和是否在工廠都無法獨立決定職責。"
+    },
+    {
+      "id": "entry",
+      "question": "鈑金工有技能證書就能當鋼構組配作業主管嗎？",
+      "answer": "須依鋼構組配實際工作及雇主指派，並有適用的作業主管教育訓練。金屬成形證書屬加工等技能，不直接承接該管理責任。"
+    },
+    {
+      "id": "drawing",
+      "question": "遇到兩份施工圖版本不一致怎麼交？",
+      "answer": "留下原圖與核對結果，給該工程有權處理者。等明確核定後才把現行版記進交班資料；當批成品的正確尺寸也由自己的有效圖說比對。"
+    },
+    {
+      "id": "hire",
+      "question": "去哪種公司能做鈑金或鋼構？",
+      "answer": "有鈑件或設備外罩加工、風管承作，以及鋼構製作或現場組配。看職缺是否整天在某一廠內、兼現場或跟案調派，按雇主的工作內容核對。"
+    },
+    {
+      "id": "pay",
+      "question": "鈑金與鋼構的薪資該怎麼問？",
+      "answer": "廠內先問固定月薪、工時與計件獎勵，案場則問薪制、外派津貼與候工計時。問完整首件尺寸覆核、構件接合文件或證照是否納入職級。若新人的工作只寫抄表或搬料，確認有沒有輪到核成品或完成構件交件的安排，工位以雇主說明為準。比較同城同級書面保障工時和聘期，將加班、食宿與差旅另列，再依同一期間折算。"
+    },
+    {
+      "id": "tools",
+      "question": "2026 年 AI 或圖檔工具可以幫到哪裡？",
+      "answer": "數位圖檔可做版次管理、尺寸清單與缺欄檢核。成品符合、構件接合是否合格和改圖權責，均按現場量測、核定圖及查驗。不能用圖檔工具的作用推兩職自動化比例。"
+    },
+    {
+      "id": "portfolio",
+      "question": "能帶什麼來面試？",
+      "answer": "可用匿名紙面資料做成品尺寸、版次對照或構件與接合文件索引。具備技術士或受訓證明另外附，避免提交現職不能公開的工程圖。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "types",
+      "title": "固定職種",
+      "links": [
+        {
+          "label": "O*NET｜鈑金工",
+          "href": "https://www.onetonline.org/link/summary/47-2211.00",
+          "note": "固定職種。"
+        },
+        {
+          "label": "O*NET｜鋼結構鐵工",
+          "href": "https://www.onetonline.org/link/details/47-2221.00",
+          "note": "固定職種。"
+        }
+      ]
+    },
+    {
+      "id": "sheet",
+      "title": "鈑金技能、工件與雇主",
+      "links": [
+        {
+          "label": "技能檢定中心｜金屬成形職類規範",
+          "href": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzE1L1JlbEZpbGUvMTAyMzkvOTkxMDMvMjAxOTA1MzAxNTE2MzMwLnBkZg%3d%3d&n=MjE0MDDph5HlsazmiJDlvaIucGRm#page=1",
+          "note": "板料、識圖及成形能力。"
+        },
+        {
+          "label": "技能檢定中心｜115 年為民服務手冊",
+          "href": "https://ws.wda.gov.tw/Download.ashx?n=MTE15bm05oqA6KGT5aOr5oqA6IO95qqi5a6a54K65rCR5pyN5YuZ5omL5YaKLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMTA2NTYvNDQ4MS8wMTg3NWFjNi00MjllLTQzOGUtYjQwMS04ZWM4MmRmNmZiNGQucGRm#page=42",
+          "note": "金屬成形乙、丙級。"
+        },
+        {
+          "label": "經濟部｜機水電施工與檢驗基準",
+          "href": "https://www.moea.gov.tw/Mns/CNC/content/wHandMenuFile.ashx?file_id=34094#page=106",
+          "note": "參考風管、法蘭與相關工件圖說。"
+        },
+        {
+          "label": "台灣就業通｜勤眾興業折床技術員",
+          "href": "https://job.taiwanjobs.gov.tw/Internet/index/JobDetail.aspx?EMPLOYER_ID=364946&HIRE_ID=14776191&R2=11",
+          "note": "工作代碼 14776191，桃園廠內鈑金成形案例。"
+        }
+      ]
+    },
+    {
+      "id": "structural",
+      "title": "鋼構圖說及責任",
+      "links": [
+        {
+          "label": "國土署｜鋼結構施工規範",
+          "href": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/157",
+          "note": "構件、接合、預裝、安裝和品質管理。"
+        },
+        {
+          "label": "國土署｜第 02391 章鋼構造",
+          "href": "https://www.nlma.gov.tw/uploads/files/8dc1d0c9e5a93824db5fd3c826b0db65.pdf#page=1",
+          "note": "構造可納入冷作成形之薄鋼材，按規範及圖說。"
+        },
+        {
+          "label": "海委會｜115 年工程施工查核計畫 V3",
+          "href": "https://www.oac.gov.tw/filedownload?file=downlod/202605151542110.pdf&filedisplay=115%E5%B9%B4%E6%9F%A5%E6%A0%B8%E8%A8%88%E7%95%AB-V3%E5%85%A8-1150511-%E5%89%AF%E4%B8%BB%E5%A7%94%E6%89%B9%E7%A4%BA.pdf&flag=doc#page=38",
+          "note": "鋼構構件、接合與查驗記錄欄。"
+        },
+        {
+          "label": "法規資料庫｜營造安全衛生設施標準",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=N0060014",
+          "note": "第一百四十九及之一條，主管指派及工作計畫。"
+        },
+        {
+          "label": "法規資料庫｜職業安全衛生教育訓練規則",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0060010&flno=10",
+          "note": "第十條，鋼構組配作業主管教育訓練。"
+        },
+        {
+          "label": "國土署｜專業工程應置技術士標準表",
+          "href": "https://www.nlma.gov.tw/ch/legislation/law%26regusw/1142",
+          "note": "依工程規模的鋼構吊裝及組裝配置。"
+        },
+        {
+          "label": "台灣就業通｜艾普力鋼構組配技術員",
+          "href": "https://job.taiwanjobs.gov.tw/internet/index/JobDetail.aspx?EMPLOYER_ID=2432177&HIRE_ID=14751125&R2=5",
+          "note": "工作代碼 14751125，案場安裝及外派條件樣本。"
+        }
+      ]
+    },
+    {
+      "id": "statistics",
+      "title": "勞動部職類薪資原表",
+      "links": [
+        {
+          "label": "勞動部｜表 3 全體業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "板金及金屬結構預備組合寬組。"
+        },
+        {
+          "label": "勞動部｜表 5 製造業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435005.ods",
+          "note": "製造及金屬製品子業。"
+        },
+        {
+          "label": "勞動部｜表 8 營造業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435008.ods",
+          "note": "營造金屬結構預備與組合寬類。"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 天雙軌紙上作品",
+    "title": "四週寫出可追溯的臺灣工件交班",
+    "summary": "依公開職能及工程表單核對版次、數字、文件責任。所有圖號、結果與角色自編，不做加工、銲接、吊裝或任何設備實作。",
+    "tracks": [
+      {
+        "id": "forming",
+        "title": "鈑金尺寸交件",
+        "badge": "鈑金尺寸交件",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "做一份匿名外罩或風管的材料與成品檢查表。自訂批次、圖號、責任人，請同伴指出哪些欄位能識別工件。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "做三張不同版次的紙面紀錄。每份寫同一工件需核的成品尺寸與結論，只用題設結果不訂施工標準。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "寫一張待核異動單，分理由已證、需補照片摘要或報告、未核處置。讓另一人找該由何角色審。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "整合成品交班包，附報表前後版和已准送件名單。請同伴按圖號、版次及批次核能交的範圍。"
+          }
+        ]
+      },
+      {
+        "id": "structure",
+        "title": "鋼構文件交接",
+        "badge": "鋼構文件交接",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "把六件自編構件的編號和現行圖號做成對照表，附哪一件等待正式文件或有舊版。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "做一份接合紀錄索引，只收文件狀態、資料來源和覆核人。核檢驗尚未核准與紀錄尚缺差在哪。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "用模擬工地紀錄寫待查報告，區分先交品管和仍待圖說核定。列責任人及何時續辦。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "做一份匿名交接摘要，把已完整文件及待補項次各自計數，並按原紀錄寫下執行人和核准範圍。"
+          }
+        ]
+      }
+    ]
+  }
+}

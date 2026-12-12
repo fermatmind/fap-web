@@ -1,0 +1,569 @@
+{
+  "locale": "en",
+  "pairId": "postal-service-clerks-vs-postal-service-mail-carriers",
+  "shortTitle": "Postal Service Clerks vs. Postal Service Mail Carriers",
+  "title": "Postal Service Clerks vs. Postal Service Mail Carriers: Work the Counter or Work a Route?",
+  "description": "Compare U.S. Postal Service clerk and mail carrier work, including customer and route responsibilities, qualifications, pay and a short paper handoff.",
+  "authorName": "FermatMind Editorial",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "You hand a parcel to a clerk at the post office and later ask a different person what happened on the route. The clerk’s record can explain what the counter accepted. The carrier can explain what the route record supports. Choose clerk work if you prefer counter service, transactions and distribution inside a postal unit. Choose carrier work if you prefer preparing and covering a route and keeping its delivery record straight. For a specific opening, check whether you are applying for a retail clerk or processing job, and whether the carrier appointment is city, rural or temporary.",
+    "roleA": {
+      "badgeTitle": "Make the counter record clear",
+      "riasecLabel": "Holland CRE",
+      "aliases": "Postal Clerk, Window Clerk, Sales and Services Associate",
+      "keywords": "Point-of-sale terminal, counter receipt, acceptance record, distribution case"
+    },
+    "roleB": {
+      "badgeTitle": "Make the route record clear",
+      "riasecLabel": "Holland CRE",
+      "aliases": "Letter Carrier, City Carrier, Rural Carrier",
+      "keywords": "Route manifest, handheld scanner, delivery event, end-of-shift handoff"
+    },
+    "riasecBoundaryNote": "Both interest vectors rank Holland CRE first. Orderly records and practical tasks matter to each role. Ask whether the chance to help customers at a counter or keep a route moving feels more rewarding to you. The interest letters do not establish hiring eligibility or ability to sustain the work.",
+    "interviewBoundaryTitle": "Pin down the appointment and the actual work",
+    "interviewBoundaryQuestions": [
+      "What share of this clerk opening is retail service versus work away from the window?",
+      "What does a new carrier’s first assignment look like, and how is route and schedule coverage shared?",
+      "Who handles a disputed record, and what does a complete handoff look like?"
+    ]
+  },
+  "topology": {
+    "title": "Follow a mailpiece from the counter to the route record",
+    "summary": "The counter, distribution and route teams may each create a record. A receipt, an internal arrival note and a delivery event answer related questions. Work through which record a person would need to consult before making a claim to a customer.",
+    "ariaLabel": "Postal acceptance and route handoffs linked by an item reference and separate events",
+    "leftZoneTitle": "Counter and postal unit",
+    "leftSteps": [
+      {
+        "title": "Identify the service request",
+        "detail": "A customer may buy postage, ask a service question or present a package. The clerk can explain the posted service options and prepare the transaction according to the assignment. Separate ordinary help from a question that needs a supervisor."
+      },
+      {
+        "title": "Capture what was accepted",
+        "detail": "A point-of-sale terminal can create a transaction record, and a customer can use a counter receipt as evidence of that transaction. Check which event the record actually documents before using it to answer another question."
+      },
+      {
+        "title": "Pass on the remaining issue",
+        "detail": "If a clerk must refer a disputed transaction, preserve the receipt reference and the question still open. If the next unit needs distribution information, keep that entry separate from the retail work."
+      }
+    ],
+    "centerZoneTitle": "One piece, different dated events",
+    "upperBridge": {
+      "title": "Counter side",
+      "line1": "Receipt and acceptance record",
+      "line2": "Preserve the source of the first event"
+    },
+    "lowerBridge": {
+      "title": "Route side",
+      "line1": "Delivery status and unresolved items",
+      "line2": "Preserve the source of the later event"
+    },
+    "rightZoneTitle": "Route and delivery unit",
+    "rightSteps": [
+      {
+        "title": "Prepare the assigned delivery work",
+        "detail": "A carrier organizes the items for an assigned route and checks what belongs with the day’s delivery work. The exact routine depends on the assignment and facility."
+      },
+      {
+        "title": "Record the event supported by the evidence",
+        "detail": "A handheld scanner can record an assigned mail event. Carriers also need to tell the end-of-shift team which records stand and which are unresolved. A missing event does not establish what happened to the item."
+      },
+      {
+        "title": "Turn unresolved entries over to delivery supervision",
+        "detail": "Use the reference, timing and known status to make an exception traceable. Record the decision if authorized after the review owner has made it. The customer’s earlier receipt addresses a different point in the mailpiece’s history."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the shift, from tools to authority",
+    "summary": "Titles near a postal facility can hide differences in the appointment, daily pace and work conditions. Ask about an ordinary day and a busy day. Use the documents in the table to understand which activities belong to the vacancy you are evaluating.",
+    "roleAColumn": "Postal service clerk",
+    "roleBColumn": "Postal service mail carrier",
+    "expandButtonLabel": "Show three more dimensions: Decision authority, Entry assessment, Career setting",
+    "collapseButtonLabel": "Hide Decision authority, Entry assessment, Career setting",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Core handoff",
+        "roleA": "A correct counter transaction, an acceptance record, distributed mail or a documented referral. Retail and distribution can share one shift. If a customer asks what happens next, the clerk explains the service or routes the issue to the responsible person.",
+        "roleB": "An assigned delivery route, a dated record of documented delivery events and an explanation of exceptions that remain open. A useful handoff gives the next person enough context to understand which part of the route needs attention.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and records",
+        "roleA": "A retail clerk can use a point-of-sale terminal, counter receipts and service references. A distribution assignment can use a distribution case and route-related sorting references. Ask which tool handles the start of the transaction and which record survives after the counter closes.",
+        "roleB": "A carrier can use sorting cases and route papers before departure and a handheld scanner for recorded events on the route. Assignment and site determine the walking and driving mix. Ask how the unit reviews discrepancies at the end of a shift.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Working conditions and frustrations",
+        "roleA": "Clerks work indoors and retail positions can involve long stretches of standing, repeated small transactions and customer interruptions. If handling a queue and tracking the details of the current transaction at the same time sounds tiring, observe the pace at an ordinary and busy time.",
+        "roleB": "Carriers can walk or drive in changing weather and may handle repeated lifts or a long day outside. The demands differ with the route and volume. If outdoor exposure and the assignment’s physical pace are hard to sustain, ask about the actual walking, driving and schedule coverage.",
+        "defaultVisible": true
+      },
+      {
+        "id": "success",
+        "dimension": "What a good shift leaves behind",
+        "roleA": "The next clerk or supervisor can trace the receipt to the correct counter record. The part of the customer’s question that requires additional review is clear. Individual transaction accuracy matters even when the line is moving quickly.",
+        "roleB": "The next worker can tell which event was actually recorded and which package or route issue still needs review. Route completion and evidence of an individual item’s status are different questions, especially near a shift change.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Decision authority",
+        "roleA": "A clerk handles the assigned counter work and keeps its transaction record accurate. Ask which supervisor handles any disputed correction, service exception or customer escalation. An acceptance receipt alone cannot answer a delivery dispute.",
+        "roleB": "A carrier documents assigned delivery events and routes unclear status to delivery supervision. Ask who can authorize a correction to a disputed record. A route note and a review decision each have their own role.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry assessment",
+        "roleA": "USPS lists Virtual Entry Assessment 477 for Sales and Services Associate and the PSE Sales and Services Distribution Associate group. Its separate mail-processing clerk category uses assessment 476. Confirm the job title and link in the official announcement.",
+        "roleB": "USPS lists Virtual Entry Assessment 474 for city and rural carrier roles and the specified city and rural assistant or associate roles. Verify the opening’s appointment, any driving requirements and whether your work starts on a regular or relief schedule.",
+        "defaultVisible": false
+      },
+      {
+        "id": "setting",
+        "dimension": "Career setting",
+        "roleA": "Check whether the clerk opening is retail, distribution at a unit, or a different mail processing position. The balance of customer service, handling and posted appointment status can shift your day and your pay scale.",
+        "roleB": "Compare City Carrier, City Carrier Assistant or Rural Carrier Associate listings by route responsibilities, appointment status and relief coverage. Check whether you expect fixed work or variable coverage before you judge the title by a single schedule.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The counter receipt and the route note answer different questions",
+    "summary": "In this separate training scenario, a customer reports that item P16 has no visible delivery event. The counter has a receipt and the route team has an incomplete handoff entry for the same practice identifier. Both workers can respond if they make the source and limits of their records clear.",
+    "triggerLabel": "Open delivery inquiry: ",
+    "triggerBody": "A receipt confirms that the counter took the item in this example. The route handoff records an unresolved entry and has no final delivery event attached. There is no approved correction or disposition in the packet.",
+    "triggerCaveat": "The approvals and record owners below belong to the training scenario. A real unit follows its assigned postal procedures and supervisors.",
+    "rows": [
+      {
+        "stage": "Identify what the counter record establishes",
+        "roleLabel": "Postal clerk",
+        "tone": "roleA",
+        "verifiedFacts": "The counter receipt carries P16 and the recorded acceptance time.",
+        "openGaps": "Whether a later delivery event exists remains open.",
+        "actionAndApproval": "The clerk logs the inquiry and refers it to the retail supervisor for the counter-side record. An assigned clerk records any authorized counter response."
+      },
+      {
+        "stage": "Document the unresolved route entry",
+        "roleLabel": "Mail carrier",
+        "tone": "roleB",
+        "verifiedFacts": "The shift handoff shows that P16 still needs review.",
+        "openGaps": "The final route disposition remains unknown.",
+        "actionAndApproval": "The carrier writes the exception note. The delivery supervisor decides the route disposition and the designated delivery records clerk records the approved update."
+      },
+      {
+        "stage": "Keep the response tied to its evidence",
+        "roleLabel": "Postal clerk",
+        "tone": "roleA",
+        "verifiedFacts": "The receipt and the route note can be matched to the same practice item.",
+        "openGaps": "The customer’s delivery question remains open until the separate review supports an answer.",
+        "actionAndApproval": "Keep the recorded acceptance and later route status separate. Share the authorized response through the assigned customer service channel."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What would make the inquiry ready to close?",
+    "recoveryAcceptanceCriteria": "The counter record remains traceable to its receipt and the route update cites the deciding record. Each decision has an identified owner and the authorized recorder has entered it. Any remaining uncertainty is visible to the next shift.",
+    "defenseLayerNote": "A receipt documents its transaction. The route events describe another part of the item’s history. Keeping both sources clear makes the handoff easier to resolve."
+  },
+  "payAndCerts": {
+    "title": "Compare postal pay and the job announcement’s entry rules",
+    "summary": "The national wage rows describe workers already in the occupation. The offer gives the employment category, actual compensation terms and scheduled work. Confirm those terms before comparing a clerk and carrier opening.",
+    "salaryHeading": "National annual wages and the appointment you are offered",
+    "salaryBody": "The clerk median is $1,580 higher, but the carrier 75th percentile is $10,110 above the clerk 75th percentile. BLS May 2025 OEWS reports two separate detailed U.S. occupation rows, 43-5051 and 43-5052. In 10th, 25th, 50th, 75th and 90th percentile order, annual USD for Postal Service Clerks are $42,600/$56,740/$62,130/$70,890/$75,030. Postal Service Mail Carriers are $42,390/$48,940/$60,550/$81,000/$81,040. These share the release, geography and annual units, so the published medians can be subtracted. The rows cover gross straight-time wages for covered employees and exclude overtime premiums, shift differentials and employer benefit costs. They do not separate a retail PSE from a career clerk or a city carrier from a rural carrier.\n\nCheck the appointment, the represented craft and the written rate before comparing a job. Postal Support Employee and career clerk pay can follow different scales. Carrier postings span different appointment and route categories, so a city carrier schedule cannot price a rural vacancy. Ask about pay step, eligible overtime or premiums, guaranteed hours, benefits and which parts of the assignment are temporary. Pay eligibility can depend on employee category and the governing agreement. Ask separately how your start date and orientation fit into the pay period.\n\nFor two local offers at comparable levels, map the written rate and guaranteed hours onto a normal month and a lean month. Keep extra shifts, any paid weekend premium and time the employer has confirmed in separate lines. Add the difference in travel and any expenses you actually pay for the assignment. Compare benefits eligibility and what the posting or applicable agreement says about future classifications. Until an employer confirms a timeline or a placement, budget from the employment category it has actually offered.",
+    "certs": [
+      {
+        "name": "Postal application and retail assessment",
+        "officialScope": "USPS posts employment requirements, including age at appointment of 18, or 16 with a high school diploma. The hiring page lists which application system an opening uses. USPS describes the application and examination as free.",
+        "workplaceBoundary": "USPS lists VEA 477 for Sales and Services Associate and the Postal Support Employee counterpart, and VEA 476 for the listed mail-processing clerk roles. The exam is a screening step. Selection and assigned counter duties are separate decisions.",
+        "verificationTips": "Read the exact announcement for appointment and education conditions, and use the official invitation to verify which assessment applies.",
+        "officialLinks": [
+          {
+            "label": "USPS employment requirements",
+            "href": "https://about.usps.com/careers/how-to-apply/welcome.htm"
+          },
+          {
+            "label": "USPS Virtual Entry Assessments",
+            "href": "https://about.usps.com/careers/how-to-apply/exams.htm"
+          }
+        ]
+      },
+      {
+        "name": "Carrier assessment and assignment",
+        "officialScope": "USPS lists VEA 474 for City Carrier, Rural Carrier, City Carrier Assistant and Rural Carrier Associate. The vacancy can have driving requirements depending on the position.",
+        "workplaceBoundary": "A passed assessment does not assign a route, confirm hours or establish a career appointment. Read the category and any additional conditions in the announced hiring process.",
+        "verificationTips": "Ask which employment category, route coverage and driving duties apply at the start. Check the job announcement for where to apply and any screening needed before appointment.",
+        "officialLinks": [
+          {
+            "label": "USPS career opportunities",
+            "href": "https://about.usps.com/careers/career-opportunities/"
+          },
+          {
+            "label": "USPS carrier exam table",
+            "href": "https://about.usps.com/careers/how-to-apply/exams.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the conditions attached to the advertised rate",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Appointment",
+        "question": "What appointment category and base rate will appear on the offer?"
+      },
+      {
+        "label": "Workweek",
+        "question": "What is the expected range of paid hours and which hours, if any, are guaranteed?"
+      },
+      {
+        "label": "Position",
+        "question": "Which shift, location, route duties or retail responsibilities come with this vacancy?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a counter and route record",
+    "summary": "Choose a clerk or carrier handoff. Use these dummy records only. You can complete the comparison on paper.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Optional document background: ",
+    "publicLinks": [
+      {
+        "label": "USPS OIG on retail work and records",
+        "href": "https://www.uspsoig.gov/sites/default/files/reports/2025-02/24-111-r25.pdf#page=5",
+        "note": "Read the report background for counter sales and distribution roles."
+      },
+      {
+        "label": "USPS OIG on delivery record accuracy",
+        "href": "https://www.uspsoig.gov/sites/default/files/reports/2026-11/26-057-r27.pdf?cb=59a8d3c3#page=14",
+        "note": "See the audit’s overview of why accurate recorded events matter."
+      }
+    ],
+    "factSummaryHeading": "Training snapshot: ",
+    "factSummary": "Training bundle M7, version 2, 15:10 local. The counter record shows acceptance receipts for three training items: P1, P2 and P3. The route sheet has documented delivery entries for P1 and P3, and P2 has no route entry.\n\nP2’s paper receipt R4 records counter acceptance at 10:05 local. Nothing in the packet establishes P2’s location or why its route entry is absent. No correction has been authorized.\n\nThe clerk records the inquiry now. The retail supervisor approves the counter-side response and the assigned counter clerk enters it. The carrier records the open route exception now. The delivery supervisor decides any route correction and the designated delivery records clerk posts the approved decision.",
+    "taskA": {
+      "title": "Counter inquiry handoff",
+      "instruction": "Show what receipt R4 establishes and where the inquiry goes. Identify who approves and enters the counter response."
+    },
+    "taskB": {
+      "title": "Delivery exception handoff",
+      "instruction": "Show the route gap and preserve the unresolved item status. Identify who approves and posts any route change."
+    },
+    "rubricTitle": "Check your paper handoff",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Choose one track and meet both shared checks plus both checks for that track.",
+    "rubricItems": [
+      "Both: Identify M7, version 2 and the snapshot time, then report documented deliveries as a fraction of accepted items.",
+      "Both: Keep P2 pending, distinguishing counter acceptance from delivery and leaving its current location and the reason for the missing entry unknown.",
+      "Track A: Log the inquiry and cite the P2 receipt identifier and time.",
+      "Track A: Name the retail supervisor for approval and the assigned counter clerk for entry.",
+      "Track B: Name the two documented delivery entries and now record the P2 exception without inventing an event.",
+      "Track B: Name the delivery supervisor for correction approval and the designated delivery records clerk for posting."
+    ],
+    "sampleAnswerALabel": "Counter handoff sample: ",
+    "sampleAnswerA": "M7 version 2 at 15:10 local shows two documented deliveries out of three accepted items. I am recording an inquiry for P2. Receipt R4 records counter acceptance at 10:05 local and gives no delivery confirmation. P2 stays pending. Its location and the reason for the missing route entry are unknown. No correction is approved. The retail supervisor decides the counter response. The assigned counter clerk enters the approved response. The current handoff records the question and the evidence available now.",
+    "sampleAnswerBLabel": "Route handoff sample: ",
+    "sampleAnswerB": "At the 15:10 local review of M7 version 2, P1 and P3 have delivery entries. That is two documented deliveries among the three accepted items. I am logging the open route exception on P2. Its earlier counter acceptance does not provide a route event. P2 remains pending, with its location and the cause of the missing entry unknown. The delivery supervisor decides whether a route correction is justified. The designated delivery records clerk posts any approved decision. The current note records the open exception only."
+  },
+  "checklist": {
+    "title": "Check the skills and working conditions you can sustain",
+    "summary": "Compare a single skill sample and a real workday description. Keep the things you enjoy separate from the things you can show a hiring team.",
+    "skillsHeading": "Evidence of skill",
+    "skillsOptions": [
+      {
+        "id": "receipt",
+        "label": "Explain an ordinary counter transaction",
+        "summary": "Use a sample receipt to show which information you can verify for a customer and what needs a referral.",
+        "interviewQuestions": [
+          "What kind of question would a new retail clerk refer?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "log",
+        "label": "Document one open route issue",
+        "summary": "Use an invented route note to show which item status appears in a record and why another status stays open.",
+        "interviewQuestions": [
+          "What does a useful end-of-shift route handoff show?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "service",
+        "label": "Write clearly when the facts are incomplete",
+        "summary": "Give a concise account of what you checked, where the record came from and which person can decide the next step.",
+        "interviewQuestions": [
+          "Which unclear records are usually reviewed by a supervisor?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to try out",
+    "conditionsOptions": [
+      {
+        "id": "queue",
+        "label": "Return to a transaction after an interruption",
+        "summary": "Think about how you keep your place while customers ask different questions. Ask how the counter handles breaks and overflow.",
+        "interviewQuestions": [
+          "What happens to the queue when a clerk needs time to resolve a record?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "route",
+        "label": "Work in the weather you actually get",
+        "summary": "Estimate how your local weather and the assigned route affect time on your feet. Ask what the opening actually requires.",
+        "interviewQuestions": [
+          "How much of the usual route is walking, driving or relief on another assignment?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "hours",
+        "label": "Budget around your appointment",
+        "summary": "A posted hourly rate is only one part of the schedule. Find out what recurring hours and notice come with a new assignment.",
+        "interviewQuestions": [
+          "How far ahead will I know the schedule during the first two months?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which duties will I learn first, and who reviews my work?",
+      "How will the appointment and its expected hours be explained to me?"
+    ],
+    "crossTrackNote": "You may like helping a customer and still prefer outdoor route work. Your paperwork skills and preferred environment can point to different roles.",
+    "offlinePrintHint": "Save a brief work example and the most important schedule question for the interview."
+  },
+  "faqs": [
+    {
+      "id": "boundary",
+      "question": "What is the biggest difference between a postal clerk and a mail carrier?",
+      "answer": "The clerk is generally assigned to a postal unit, and retail work can focus on transactions and customer service. The carrier prepares and works a delivery route and preserves a record of delivery events or exceptions. They can handle the same item at different stages. Ask which records the actual position owns, because some clerk work takes place away from a retail window."
+    },
+    {
+      "id": "entry",
+      "question": "Can I use the same USPS exam for both jobs?",
+      "answer": "The official exam table lists separate job groups. For the listed carrier roles it gives VEA 474. For listed retail sales and services roles it gives VEA 477, and for listed mail processing roles it gives 476. Follow the instructions for the exact vacancy. USPS says it does not charge for its application and assessment."
+    },
+    {
+      "id": "pay",
+      "question": "Which postal job has the better pay path?",
+      "answer": "Compare the basic rate, guaranteed hours, pay table and appointment. Then check which premiums, allowances or benefits apply in writing. Ask whether grade, step, position or a change in appointment can alter earnings and what evidence confirms it. When a posting is vague about routine coverage or extra hours, ask how new clerks gain supervised transaction experience or how new carriers learn and cover assigned routes. For comparable local offers, price ordinary and lean months, account for commute and equipment costs you actually pay, and keep future conversion or extra hours outside guaranteed income until confirmed."
+    },
+    {
+      "id": "physical",
+      "question": "Which role is more physically demanding?",
+      "answer": "Start with the specific setting. Carrier roles can involve sustained walking, driving, repeated handling and outdoor weather. A clerk job can involve prolonged standing, handling pieces and busy queues indoors. Ask for the regular route or counter assignment, the added peak tasks and any resources available when volume is higher than usual."
+    },
+    {
+      "id": "automation",
+      "question": "What can postal software or AI help with in 2026?",
+      "answer": "A point-of-sale system can store a counter transaction, and a handheld scanner can associate an event with an item record. An aid can organize a practice list for discussion. The actual clerk or carrier still verifies the observations that support a customer or route update and escalates anything unresolved. OIG audits document record accuracy and oversight issues, without establishing an adoption rate for AI or a prediction for these jobs."
+    },
+    {
+      "id": "fit",
+      "question": "What should I watch for during my first six months?",
+      "answer": "Pay attention to repeat friction after training. At the counter it can be the split between service and accurate processing during a queue. On a route it may be the weather, workload or variable assignment. Ask whether the problem reflects an individual site or schedule before you decide. If a career appointment is important to you, confirm how the offer or agreement describes the actual employment path."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build a counter evidence file or a route handoff log",
+    "summary": "Study the two public reports for types of documents and responsibilities. Use invented IDs and ordinary training examples. Keep real mail, addresses, appointments, system screens and customer data out of the project.",
+    "tracks": [
+      {
+        "id": "retail",
+        "title": "Counter and customer records",
+        "badge": "Clerk",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the OIG description of retail and distribution functions. Draw a one-page map giving separate places to an ordinary sale, a receipt inquiry and a distribution task."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Write a ledger of six invented counter transactions. Include both paid transactions and requests with no transaction amount. Record what was observed and who would review an open question."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Make a paper customer inquiry register. Include a case that has a counter record and a separate case that needs another unit’s response. Keep the two sources visible."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Produce a short handoff that someone else can read. Ask them to find which transaction has evidence of acceptance and identify the correct owner for each open query."
+          }
+        ]
+      },
+      {
+        "id": "route",
+        "title": "Recorded route events and exception review",
+        "badge": "Carrier",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "From the OIG record accuracy discussion, design a daily event sheet with invented IDs, time and event source. Give each entry a record owner and one status."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make two end-of-shift snapshots with different counts. Write a comparison noting which items have dated records and which require review, leaving absent evidence visible."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Build an exception register used by two practice shifts. Identify the review owner and the authorized record role for each item. Leave any case without a decision marked pending."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble a single-page turnover and give it to someone who has never seen your register. Ask them to explain the status and source of one item at each stage and identify an unresolved question."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupations and entry",
+      "links": [
+        {
+          "label": "O*NET Postal Service Clerks",
+          "href": "https://www.onetonline.org/link/summary/43-5051.00"
+        },
+        {
+          "label": "O*NET Postal Service Mail Carriers",
+          "href": "https://www.onetonline.org/link/summary/43-5052.00"
+        },
+        {
+          "label": "BLS Postal Service Workers",
+          "href": "https://www.bls.gov/ooh/office-and-administrative-support/postal-service-workers.htm"
+        },
+        {
+          "label": "USPS career opportunities",
+          "href": "https://about.usps.com/careers/career-opportunities/"
+        },
+        {
+          "label": "USPS applications",
+          "href": "https://about.usps.com/careers/how-to-apply/welcome.htm"
+        },
+        {
+          "label": "USPS postal exams",
+          "href": "https://about.usps.com/careers/how-to-apply/exams.htm"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "Wages and appointment terms",
+      "links": [
+        {
+          "label": "Postal Service Clerks national wage row",
+          "href": "https://www.onetonline.org/link/localwages/43-5051.00"
+        },
+        {
+          "label": "Postal Service Mail Carriers national wage row",
+          "href": "https://www.onetonline.org/link/localwages/43-5052.00"
+        },
+        {
+          "label": "BLS May 2025 wage definition",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "USPS Employee and Labor Relations Manual premium rules",
+          "href": "https://about.usps.com/manuals/elm/html/elmc4_015.htm"
+        },
+        {
+          "label": "APWU Postal Support Employee pay scale",
+          "href": "https://apwu.org/pay-scales/postal-support-employees/"
+        },
+        {
+          "label": "NALC city carrier pay and benefits",
+          "href": "https://nalc.org/news/research-and-economics/research"
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Public records and audits",
+      "links": [
+        {
+          "label": "USPS OIG retail and customer service operations",
+          "href": "https://www.uspsoig.gov/sites/default/files/reports/2025-02/24-111-r25.pdf#page=5"
+        },
+        {
+          "label": "USPS OIG scanning accuracy",
+          "href": "https://www.uspsoig.gov/sites/default/files/reports/2026-11/26-057-r27.pdf?cb=59a8d3c3#page=14"
+        }
+      ]
+    }
+  ],
+  "tools": {
+    "title": "Choose your next career step",
+    "summary": "Explore interests, compare work conditions, look up another role or save the questions you want to ask about a postal opening.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Explore your work interests",
+        "description": "Compare your interest pattern across work activities.",
+        "purposeHint": "Use when you are still considering work beyond postal service.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Compare your preferred work setting",
+        "description": "Explore preferences connected to work activities, style and conditions.",
+        "purposeHint": "Use to compare customer interruptions, route work and schedule preferences.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two other roles",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Try a different pair",
+        "description": "Compare two occupations if a job ad uses a different title.",
+        "purposeHint": "Use if a posting names a sorting or processing role instead of the retail job.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "tone": "neutral",
+        "title": "Keep an interview checklist",
+        "description": "Save the conditions, pay terms and approval questions you want to clarify.",
+        "purposeHint": "Use to record questions about retail duties, route coverage or the appointment.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Postal Service Clerks",
+        "href": "/en/career/jobs/postal-service-clerks"
+      },
+      {
+        "label": "Postal Service Mail Carriers",
+        "href": "/en/career/jobs/postal-service-mail-carriers"
+      }
+    ]
+  }
+}

@@ -1,0 +1,588 @@
+{
+  "pairId": "first-line-supervisors-of-construction-trades-and-extraction-workers-vs-structural-iron-and-steel-workers",
+  "locale": "en",
+  "title": "First-Line Supervisors of Construction Trades and Extraction Workers vs. Structural Iron and Steel Workers: Coordinate the Crew or Build the Frame",
+  "shortTitle": "First-Line Supervisors of Construction Trades and Extraction Workers vs. Structural Iron and Steel Workers",
+  "description": "See who coordinates a construction crew, who delivers structural steelwork, what each career pays in the United States, and how to test the fit on paper.",
+  "authorName": "FermatMind Editorial",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "The envelope crew asks the construction foreman if next week's steel handoff is still on the calendar. A structural ironworker is looking at a column's member mark and trying to match it to the right field record. If you want to settle who is doing what, defend a realistic date and make sure teams hear about changes, construction supervision puts that work at the center of your day. If you want to build the structural frame and have your handoff refer to identifiable beams, columns and connections, consider structural ironwork.\n\nAn ironworker can move into supervision and keep some craft duties. Ask how many workers the role directs and which records it is expected to sign. This page uses construction settings for the supervisor, whose U.S. occupational category also includes extraction workers.",
+    "roleA": {
+      "badgeTitle": "Crew direction and project handoffs",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Construction foreman, field supervisor, construction supervisor",
+      "keywords": "Two-week lookahead, timecard, dependency, daily progress report"
+    },
+    "roleB": {
+      "badgeTitle": "Structural steel and member records",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Field ironworker, steel erector, structural steel erector",
+      "keywords": "Member mark, shop drawing, steel column, connection inspection record"
+    },
+    "interviewBoundaryTitle": "Which questions should the job answer?",
+    "interviewBoundaryQuestions": [
+      "When a steel handoff affects another crew’s time, do I have authority to revise the crew plan or am I expected to escalate it?",
+      "Which part of the frame would I work on under supervision, and how would a coworker use my observation when reviewing that area?"
+    ],
+    "riasecBoundaryNote": "Holland interest codes summarize activities a person may like. They cannot show whether someone is ready for the trade, qualified for a vacancy or approved to make a project decision."
+  },
+  "topology": {
+    "title": "How a frame handoff reaches the next contractor",
+    "summary": "One record is about labor and dependencies. The other tracks a specific piece of work. They reinforce each other when a crew update cites the source and clearly marks the decisions still pending.",
+    "ariaLabel": "Crew control and steel craft paths, connected by field observations and authorized dispositions.",
+    "leftZoneTitle": "Construction foreman",
+    "centerZoneTitle": "Steel work package",
+    "rightZoneTitle": "Structural ironworker",
+    "leftSteps": [
+      {
+        "title": "Review the lookahead",
+        "detail": "Identify which trades expect a handoff and what conditions the schedule assumes."
+      },
+      {
+        "title": "Log the actual shift",
+        "detail": "Reconcile crew assignments, reported time and unresolved work in the daily log."
+      },
+      {
+        "title": "Update the dependency",
+        "detail": "Share the documented decision and identify the owner of anything still open."
+      }
+    ],
+    "upperBridge": {
+      "title": "Member issue travels upstream",
+      "line1": "The craft worker reports the named member and drawing version.",
+      "line2": "The foreman links the issue to its effect on the other work packages."
+    },
+    "lowerBridge": {
+      "title": "Authority follows the project plan",
+      "line1": "A designated reviewer sends a written disposition.",
+      "line2": "The records show who entered it and which package it covers."
+    },
+    "rightSteps": [
+      {
+        "title": "Identify the member",
+        "detail": "Confirm the mark and the drawing version in the assigned package."
+      },
+      {
+        "title": "Report the field observation",
+        "detail": "Give reviewers an exact reference and distinguish what was observed from what is inferred."
+      },
+      {
+        "title": "Carry forward the new record",
+        "detail": "Hand off the dated status and keep open issues visible."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "A day of crew decisions versus a day on the frame",
+    "summary": "Start with four dimensions that shape a typical decision. Open the other three for sign-offs, training and project types.",
+    "roleAColumn": "Construction foreman",
+    "roleBColumn": "Structural ironworker",
+    "expandButtonLabel": "Show 3 rows on sign-offs, training, and project types",
+    "collapseButtonLabel": "Hide 3 rows on sign-offs, training, and project types",
+    "hybridRoleNote": "The Illinois State Universities Civil Service System lists Ironworker and Ironworker Foreman on the same promotional line. Its foreman profile combines trade duties with supervision, timecard checks, requisition approvals and record keeping. Use it as an example of how a working foreman might combine both kinds of work. A private contractor may organize them differently.",
+    "rows": [
+      {
+        "id": "work",
+        "dimension": "Daily responsibility",
+        "roleA": "A foreman can divide the crew between work packages, check reported progress and coordinate trade dependencies. The role includes making a plan that people in different trades can act on without leaving them to guess which work is awaiting another person's decision.",
+        "roleB": "Structural ironwork is an on-site trade concerned with building the frame from structural members. Its work product may be one group of beams or columns in a much larger package. The direct work also produces information a separate inspection role may need.",
+        "defaultVisible": true
+      },
+      {
+        "id": "artifact",
+        "dimension": "What changes hands",
+        "roleA": "A dated daily report and crew board record which labor belongs to each work area and what affected the plan. A two-week lookahead shows which downstream trade is counting on a future handoff and brings ownership into the schedule conversation.",
+        "roleB": "An assigned steel work area and associated member references are the main focus. A quality handoff may identify the member mark, connection inspection record, drawing revision and observed issue. An observation and the authorized acceptance should have clearly separate authorship.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and records",
+        "roleA": "Use the names and versions in the timecard, crew schedule, drawing transmittal and submittal register. A person can be counted in the crew log and still be awaiting an assignment. A submittal can be distributed while its current revision remains under review.",
+        "roleB": "O*NET names drawings and alignment instruments such as a level among the trade's tools. In a paper exercise, the useful tools are a member list and a revision-marked drawing extract. They let a worker explain what an inspection query refers to without attempting a real site task.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Working conditions and deal-breakers",
+        "roleA": "A foreman may spend part of the day on site and part of it asking for reliable information from other people. The difficult part can be keeping two crews informed when a delivery, inspection or other dependency fails. Ask what after-hours calls to the foreman are open to escalation.",
+        "roleB": "BLS describes physical demands for ironworkers, including outdoor conditions, sustained movement and work at height for some jobs. Visit only through the employer’s normal recruiting arrangements and ask about travel, weather interruptions and the time actually spent at height.",
+        "defaultVisible": true
+      },
+      {
+        "id": "signoff",
+        "dimension": "Sign-offs",
+        "roleA": "The supervisor may approve an internal timecard or crew update under assigned authority. Technical disposition, inspection acceptance and a return to work when a safety restriction applies are decisions governed by the project’s specific assignments. Ask who signs and who is authorized to enter each decision.",
+        "roleB": "If the member or revision in the paperwork is unclear, the ironworker can supply what was observed and report the discrepancy. A trade assignment by itself grants no authority to alter a drawing or close an inspector’s finding. Confirm where workplace escalation starts and who owns the response.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Training",
+        "roleA": "Trade experience can make the foreman's decisions more credible. Compare employer criteria for advancement with what you can document: leading a group of workers, reporting daily labor or supervising a package across a week. The Illinois public classification has separate Ironworker and Ironworker Foreman minimums.",
+        "roleB": "BLS describes a high school diploma or equivalent as a general apprenticeship entry requirement. Some direct on-the-job training routes do not require it. Washington Career Bridge lists a four-year Local 86 apprenticeship that includes structural ironwork among several work processes. Confirm the sponsor’s current terms and rotation through the structural work before applying.",
+        "defaultVisible": false
+      },
+      {
+        "id": "projects",
+        "dimension": "Project types",
+        "roleA": "At a campus facilities employer, several small assignments may compete for the same staff. At a large construction contractor, a foreman may report within one trade package with another person responsible for the full project. A job title alone cannot tell you the span.",
+        "roleB": "BLS’s 2025 employment breakdown puts structural ironworkers with foundation, structure and building exterior contractors, nonresidential builders and heavy civil contractors. For field erection, look for assignments on buildings or bridges. Shop fabrication is a separate kind of vacancy. Ask who provides field guidance and how far crews travel.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The inspection note belongs to a superseded drawing",
+    "summary": "In this simulated case an envelope contractor is waiting for a progress update on the east frame. The date matters to two trades. A quality packet pairs the latest transmittal with an inspection note carrying an older drawing revision.",
+    "triggerLabel": "What the packet shows: ",
+    "triggerBody": "A dated delivery entry and an old-revision connection note are available. The current drawing register exists separately. A site restriction requiring separate safety review is still listed in the project log.",
+    "triggerCaveat": "The case concerns document routing, schedule communication and safety escalation. The permit names and roles in a real job come from its project and employer.",
+    "rows": [
+      {
+        "stage": "Identify the affected record",
+        "roleLabel": "Structural ironworker",
+        "tone": "roleB",
+        "verifiedFacts": "The member mark is readable on the old inspection note and present in the current register. The inspection note itself references the earlier drawing.",
+        "openGaps": "The correct member identifier alone cannot establish that the note covers the current work or that the restriction has been removed.",
+        "actionAndApproval": "The ironworker writes a discrepancy note with both document references and reports it to the foreman. Any technical question stays with the designated quality reviewer."
+      },
+      {
+        "stage": "Route the decision and update the dependency",
+        "roleLabel": "Construction foreman",
+        "tone": "roleA",
+        "verifiedFacts": "The crew report shows when the file reached the site team and what dependent crew is waiting.",
+        "openGaps": "The latest inspection acceptance and safety disposition are still missing. A new date cannot be put forward as confirmed.",
+        "actionAndApproval": "The foreman gives the dependent crew an awaiting-review schedule status and escalates the document mismatch to the quality manager and the restriction to the site safety lead."
+      },
+      {
+        "stage": "File the two authorized dispositions",
+        "roleLabel": "Project review and records",
+        "tone": "roleA",
+        "verifiedFacts": "The project has a designated quality manager for the inspection packet and a separate site safety lead for the restriction.",
+        "openGaps": "Either decision may stay open after the other is issued, and the dependent team needs to know which one remains pending.",
+        "actionAndApproval": "The quality manager signs the current documentation disposition. The site safety lead approves any change to the restriction under the simulated plan. The authorized project document controller links both decisions and the foreman communicates the recorded status."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Close the record when both requirements are traceable",
+    "recoveryAcceptanceCriteria": "The quality manager’s written disposition cites the correct member and revision. The site safety lead’s written decision states the restriction status. The controller files the pair of records against the same scope and the affected trade acknowledges the foreman’s updated status.",
+    "defenseLayerNote": "A delivery, an old inspection note and a schedule entry each prove different things. None independently answers whether a particular work area has current quality and safety clearance."
+  },
+  "payAndCerts": {
+    "title": "Compare the U.S. wage series and the route into each role",
+    "summary": "An experienced steelworker can earn more than some crew supervisors. Hours, benefits and local pay steps change the practical comparison.",
+    "salaryHeading": "May 2025 U.S. national wage percentiles",
+    "salaryBody": "The structural steel 75th percentile of $39.74 per hour exceeds the $38.42 supervisor median, and the $52.05 steel 90th percentile exceeds the $48.78 supervisor 75th. May 2025 national OEWS at the 10th/25th/50th/75th/90th percentiles: first-line construction and extraction supervisors (47-1011) $25.62/$30.48/$38.42/$48.78/$61.66 per hour and $53,280/$63,400/$79,920/$101,460/$128,260 per year. Structural iron and steel workers (47-2221) $21.43/$23.98/$30.18/$39.74/$52.05 per hour and $44,580/$49,880/$62,780/$82,660/$108,260 per year. These are separate U.S. occupation series from one national release. The $8.24 hourly difference between medians describes the distributions. The survey covers straight-time gross employee wages and excludes self-employed work, overtime and shift premiums, and employer-paid benefits. The supervisor title also includes extraction, so these figures cannot price a specific steel promotion.\n\nAn ironworker’s compensation may progress through a sponsor’s apprentice schedule to a journey rate, or follow an employer's written craft scale. An hourly rate will amount to less annual cash when there are weeks without paid assignments. Foreman compensation can come as an hourly classification, a trade rate with a documented foreman premium, or a salary. Count only the allowances supported by the offer. Ask whether crew responsibility or responsibility for a specific package changes the pay level and at what point it takes effect.\n\nPut the offers on the same time base. Suppose a steel job at $34 per hour offers 1,880 expected paid hours: that is $63,920 in regular pay. A $73,500 foreman job at 2,250 expected work hours works out to about $32.67 for each of those hours. Before comparing the totals, enter separate rows for overtime eligibility, benefits, commuting and tool or training allowances. Over five years, set out each offer’s cash by year and add the documented training, time and travel costs separately. Include apprentice step increases only on the terms you actually have and show any unpaid time between jobs or training commitments.",
+    "certs": [
+      {
+        "name": "Registered ironworker apprenticeship",
+        "officialScope": "Paid supervised work and related instruction are part of the U.S. Registered Apprenticeship model. Washington Career Bridge lists a four-year, 8,000-clock-hour Pacific Northwest Ironworkers and Employers Local 86 program with a journey-level completion certificate. Structural work is among several scopes in the listing.",
+        "workplaceBoundary": "The Local 86 committee sets the listed evidence: age 18 or older, physical ability confirmed through its screening or verified related work, ability to read, write and speak English, dependable transportation, a valid driver’s license and U.S. work authorization documentation. These are program requirements.",
+        "verificationTips": "Check the named award and sponsor intake, how structural work is assigned and the exact hours or skills required for each increase.",
+        "officialLinks": [
+          {
+            "label": "Washington Career Bridge: Local 86",
+            "href": "https://careerbridge.wa.gov/learn/program/171"
+          }
+        ]
+      },
+      {
+        "name": "Ironworker Foreman employer classification",
+        "officialScope": "The Illinois State Universities Civil Service System lists an Ironworker Foreman classification. It requires completion of a registered Ironworker apprenticeship or journey-level qualifications based on at least four years of actual trade work, plus four additional years of actual trade work that may include related supervisory experience.",
+        "workplaceBoundary": "A placement officer verifies these qualifications for the civil service role. The class serves as an employer threshold in this system. Crew approvals and contract sign-offs are defined when the person is assigned to a project.",
+        "verificationTips": "Ask the target employer how it credits overlapping training and work and which signed deliverables distinguish its foreman classification.",
+        "officialLinks": [
+          {
+            "label": "Illinois university civil service: Ironworker series",
+            "href": "https://sucss.illinois.gov/pages/ClassSpec/ViewSeries.aspx?tblCS_SeriesID=360"
+          }
+        ]
+      },
+      {
+        "name": "AISC Certified Erector (CSE)",
+        "officialScope": "The American Institute of Steel Construction’s application process calls for company documents and fees. Erector submissions include a certificate of liability insurance and a reciprocal indemnity agreement. Full certification involves documentation and site audits. Conditional certification can follow review of the quality system without direct observation of field operations.",
+        "workplaceBoundary": "A contract can require an erector with the relevant certification or endorsement. The company credential does not confer individual journey-level status or appoint a worker to an acceptance role.",
+        "verificationTips": "Ask who holds the certificate, whether its scope fits the project and what separate evidence the employer uses when assigning individuals.",
+        "officialLinks": [
+          {
+            "label": "AISC: Certified Erector requirements",
+            "href": "https://www.aisc.org/certification/certified-erectors/"
+          },
+          {
+            "label": "AISC: applicant process and erector documents",
+            "href": "https://www.aisc.org/certification/applicants/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Before comparing two vacancies",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Role scope",
+        "question": "Is the pay grade linked to an assigned crew, a trade classification or both?"
+      },
+      {
+        "label": "Progression",
+        "question": "Can I see the current apprentice raise schedule or the foreman's classification criteria?"
+      },
+      {
+        "label": "Time basis",
+        "question": "Which weather delays, travel hours or related instruction hours count as paid time?"
+      },
+      {
+        "label": "Field records",
+        "question": "Who can sign a current quality or safety disposition, and who is assigned to distribute or enter it?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper exercise: review a steel package",
+    "summary": "Choose one track. Spend exactly five minutes writing a status entry from the simulated snapshot. The public examples are optional.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public paperwork examples: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "USACE: QA and QC daily records",
+        "href": "https://rms.usace.army.mil/datafiles/rms_manuals/cm_quick_reference_guide-April_2026.pdf#page=80",
+        "note": "The guide distinguishes contractor records from government review."
+      },
+      {
+        "label": "Procore: submittal revision history",
+        "href": "https://support.procore.com/products/online/user-guide/project-level/submittals/tutorials/view-a-submittal",
+        "note": "The public help page shows that multiple revisions may coexist in the record."
+      }
+    ],
+    "factSummaryHeading": "Simulated Monday file at 09:40: ",
+    "factSummary": "Lookahead K10 rev 7 lists five proposed trade windows. A confirmed entry needs a dated acknowledgment from the receiving trade. C7, C8 and C11 each have dated acknowledgments. C9 has only a sender’s timestamp. C10 has a receiving trade name but an unsigned, undated acknowledgment. Operations lead approves status and the shift administrator records it.\n\nSteel member register N4 rev 5 covers G61, G62 and G63 at drawing revision J. G61 has a signed connection review at rev J. G62 has a signed review at rev H only. G63 has a blank signature on rev J. Count only current signed reviews. The appointed inspection lead approves paperwork disposition and the records coordinator files it. An open site safety question goes to the site safety lead. None of these records establishes site clearance.",
+    "taskA": {
+      "title": "Track A · Report downstream schedule confidence",
+      "instruction": "Give the confirmed count out of proposed trade windows. Identify the two open windows and their evidence gaps. Write the schedule status and name the approver and person who enters the decision."
+    },
+    "taskB": {
+      "title": "Track B · Reconcile the member register",
+      "instruction": "Give the count of current signed reviews out of the full register and identify the outstanding member records. Name the disposition approver and the assigned recorder. Include the route for the separate safety question."
+    },
+    "rubricTitle": "Read back what a reviewer can verify",
+    "rubricHeading": "Shared checks and one track",
+    "rubricPassRule": "Meet both shared checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Both: Give the snapshot time and the register or lookahead version.",
+      "Both: State who approves a decision and who records it.",
+      "Track A: Give the confirmed count over planned and name both acknowledgment gaps.",
+      "Track A: Keep the unsupported windows unconfirmed in the schedule report.",
+      "Track B: Give the current signed count over total and explain both distinct gaps.",
+      "Track B: Route the safety question separately without asserting site clearance."
+    ],
+    "sampleAnswerALabel": "Sample foreman note: ",
+    "sampleAnswerA": "At 09:40 Monday, lookahead K10 rev 7 shows three of five windows confirmed. C7, C8 and C11 have dated acknowledgments from the receiving trade. C9 has evidence of sending only. C10 names the trade, but nobody dated or signed its acknowledgment. I would record both as unconfirmed and make clear to the receiving crews that the tentative times may change. The operations lead approves this report; the shift administrator enters the decision.",
+    "sampleAnswerBLabel": "Sample ironworker note: ",
+    "sampleAnswerB": "At 09:40 Monday the N4 rev 5 register has one current signed review for three listed members. G61 has a signed J record. G62’s signed H record is for a different revision, and G63 lacks a signature on its J record. Keep those two open for the inspection lead’s decision. After approval, the assigned records coordinator files the disposition. I would raise the remaining safety question with the site safety lead. This note establishes paperwork status only."
+  },
+  "checklist": {
+    "title": "Separate a skill you can learn from a condition you would face",
+    "summary": "A foreman and a structural ironworker can both be technically strong. Decide which actions you would like to repeat and which conditions you can handle for six months.",
+    "skillsHeading": "Skills to practice",
+    "skillsOptions": [
+      {
+        "id": "dependent-work",
+        "label": "Explain a dependency",
+        "summary": "You can tell two teams what their schedule assumes and keep an unresolved decision visible.",
+        "interviewQuestions": [
+          "Can you describe a crew handoff where the incoming trade needed a written change?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "read-back",
+        "label": "Trace a member across records",
+        "summary": "You like searching a register until you can name a member, its drawing revision and the limits of what you observed.",
+        "interviewQuestions": [
+          "Which records would a new worker see at the start and end of an assignment?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "status-language",
+        "label": "Give a qualified answer",
+        "summary": "You can communicate a pending status clearly to someone who expects a yes or no.",
+        "interviewQuestions": [
+          "What do you tell the next crew when an inspection record has not arrived?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check in person or on the phone",
+    "conditionsOptions": [
+      {
+        "id": "pushback",
+        "label": "Carry responsibility when the calendar slips",
+        "summary": "You can stick with an evidence-based answer when a trade or manager wants a faster commitment.",
+        "interviewQuestions": [
+          "Who helps a new foreman manage conflict when two groups need the same time?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "outdoor-work",
+        "label": "Sustain physical work in changing conditions",
+        "summary": "Ask about outdoor time, height exposure and local travel before judging the role by a single attractive project.",
+        "interviewQuestions": [
+          "What projects and shifts would be offered to a new worker in the next season?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "between-projects",
+        "label": "Budget for changing jobsites",
+        "summary": "An acceptable regular rate may still vary in practice when reporting locations or paid weeks change.",
+        "interviewQuestions": [
+          "How early is the next reporting site confirmed, and how is travel treated?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "May I see an example of the record I would own and who reads it next?",
+      "What is a real decision a new hire must refer upward?"
+    ],
+    "crossTrackNote": "Use the skills list to identify one practice goal. Use the conditions list to ask what you need to know before accepting an offer.",
+    "offlinePrintHint": "Print a sheet or write down one work sample, one six-month condition and one question the employer can resolve."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Offline portfolio",
+    "title": "Build evidence of coordination or steel reporting in four weeks",
+    "summary": "Use public contract and submittal documentation to make your own specimens. Keep names, sites and package identifiers simulated. Each week produces something another reader can check on paper.",
+    "tracks": [
+      {
+        "id": "roleA",
+        "title": "Crew coordination",
+        "badge": "Foreman track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Draw an authority map based on the Illinois Ironworker Foreman description. Identify who assigns labor, verifies timecards and handles work records. Add two approvals outside the posted class’s demonstrated authority."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Draft a daily-report page. In the USACE example the contractor records quality control and the government reviews quality assurance. Label a contractor report, a separate review and a discussion still open. Give each an author and time."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a two-week lookahead for a simulated warehouse with three dependent trades. Give each future trade the evidence it needs for a commitment. Identify one dependency where a progress date is still provisional."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Produce a one-page next-trade briefing and a record-distribution list. Check a peer can identify the latest version, affected parties and the review owner for each open decision."
+          }
+        ]
+      },
+      {
+        "id": "roleB",
+        "title": "Member-level traceability",
+        "badge": "Steel trade track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Draft a blank member-mark register under a simulated package name and name the drawing source for each of six paper observations. Each observation should be traceable to exactly one fabricated member reference."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the public Procore revision-history example to make a pair of transmittal indexes. Record which one supersedes the other and keep the date and original author visible on both entries."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write three concise observation notes for simulated members. Cite a record source for each fact and separate any question you would send to a quality reviewer. One note should remain explicitly incomplete."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble a mock quality handoff with a register, correspondence and an exceptions summary. Ask a reader to trace two closed document questions back to their authorized written replies and locate the remaining open item."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Continue from the question you still have",
+    "summary": "Choose one next action based on what you learned from the job descriptions or the exercise.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 items",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore whether your interest comes from coordinating people, working with materials or another activity.",
+        "purposeHint": "Use it when you want a clearer starting direction.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Working preferences",
+        "meta": "94 items",
+        "tone": "neutral",
+        "title": "Career Planning and Work Style Test",
+        "description": "Consider the work style and conditions you can sustain, such as interruptions and outdoor assignments.",
+        "purposeHint": "Use it when you want to check how a role's conditions fit your life.",
+        "ctaLabel": "Check work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two occupations",
+        "meta": "Career tool",
+        "tone": "roleA",
+        "title": "Career comparison tool",
+        "description": "Put a different occupation such as an inspection role alongside either current choice.",
+        "purposeHint": "Use it when another vacancy has a task and conditions you want to compare.",
+        "ctaLabel": "Open a second comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview notes",
+        "meta": "Printable",
+        "tone": "roleB",
+        "title": "Career Interest Worksheet",
+        "description": "Save a note about one employer record you would like to see and one aspect of progression you still need to verify.",
+        "purposeHint": "Use it when you are ready to prepare for a conversation with an employer.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read each U.S. occupation separately",
+    "profileLinks": [
+      {
+        "label": "First-Line Supervisors of Construction Trades and Extraction Workers",
+        "href": "/en/career/jobs/first-line-supervisors-of-construction-trades-and-extraction-workers"
+      },
+      {
+        "label": "Structural Iron and Steel Workers",
+        "href": "/en/career/jobs/structural-iron-and-steel-workers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "foreman-role",
+      "question": "Is an ironworker foreman still an ironworker?",
+      "answer": "A working foreman can spend time on craft work and still be principally accountable for the people assigned to the job. The Illinois universities’ civil service series pairs a skilled Ironworker class with a foreman class that supervises workers, checks timecards and maintains records. If the role is advertised as lead ironworker, ask whether it can assign workers and approve records, and compare those duties with the crew's trade output."
+    },
+    {
+      "id": "pay",
+      "question": "What should I compare before taking foreman pay?",
+      "answer": "Separate the steel trade rate, documented premium or supervisor base, and any per diem or travel arrangement. A trade progression step can depend on credited hours and assessed competencies. A foreman’s grade may depend on documented supervision or responsibility for a particular package. Ask for one example of the work each role owns every shift. A higher classification gains little if it regularly leaves you relaying decisions while someone else handles crew plans, or if a craft assignment offers no exposure to core steel work. For two local offers with equal benefits and hours, a $3 premium on 600 eligible hours adds $1,800. Adjust this for when the premium applies and for the expenses of the more distant site."
+    },
+    {
+      "id": "career",
+      "question": "Can structural ironwork lead to first-line construction supervision?",
+      "answer": "It can if you get supervised opportunities to seat crew decisions in the project schedule and learn the employer’s reporting and approval roles. Start by finding out who is allowed to run an assigned work area and where the records are reviewed. The Illinois campus description shows one path requiring additional actual trade work, which may include supervision. It supplies no promise of promotion on a set national schedule."
+    },
+    {
+      "id": "entry",
+      "question": "Does a company certificate qualify a worker for the job?",
+      "answer": "A company certificate can meet a contract specification for the erector. AISC’s Certified Erector program examines the business and its documentation and site performance. A worker brings different evidence, which can include verified apprenticeship completion or accepted trade experience. Ask separately what the employer wants to see, what the project requires of the participating company and who supplies the individual’s project assignment."
+    },
+    {
+      "id": "jobs",
+      "question": "What makes structural ironwork different from rebar work?",
+      "answer": "Look at what the crew’s work will become. Structural ironworkers build parts of the steel framework, while reinforcing iron and rebar workers handle reinforcement for concrete. Sponsoring programs can prepare workers across several kinds of ironwork, so ask where an apprentice’s actual time will go. The BLS Ironworkers handbook describes both roles and reports their occupation pay separately."
+    },
+    {
+      "id": "software-2026",
+      "question": "What can construction submittal software automate in 2026?",
+      "answer": "A project system can present a revision trail, attach responses from assigned reviewers and produce a submittal summary. Procore’s public help describes viewing revision number, status and response attachments. Those features help a crew find the current document, but a software status cannot inspect a physical connection or settle a site safety question. The employer’s authorized project roles still own those decisions."
+    },
+    {
+      "id": "field",
+      "question": "What would make a steel assignment or foreman job a poor fit?",
+      "answer": "Steelwork can be a poor fit if you need predictable indoor work, dislike jobsite travel or cannot sustain the field schedule. The foreman side can be a poor fit if you dislike repeated changes or conversations about other people's delays. Before choosing, ask the actual employer which locations, field hours and on-call expectations apply and who has backup authority if the supervisor is elsewhere."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "U.S. task and working-condition evidence",
+      "links": [
+        {
+          "label": "O*NET construction and extraction supervision",
+          "href": "https://www.onetonline.org/link/summary/47-1011.00"
+        },
+        {
+          "label": "O*NET structural iron and steel work",
+          "href": "https://www.onetonline.org/link/details/47-2221.00"
+        },
+        {
+          "label": "BLS Ironworkers Occupational Outlook Handbook",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/structural-iron-and-steel-workers.htm"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 U.S. national wage evidence",
+      "links": [
+        {
+          "label": "O*NET 47-1011 national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-1011.00"
+        },
+        {
+          "label": "O*NET 47-2221 national wages",
+          "href": "https://www.onetonline.org/link/localwages/47-2221.00"
+        },
+        {
+          "label": "BLS OEWS Technical Notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "Registered apprenticeship, employer thresholds and company qualification",
+      "links": [
+        {
+          "label": "U.S. Department of Labor Registered Apprenticeship",
+          "href": "https://www.apprenticeship.gov/employers/registered-apprenticeship-program"
+        },
+        {
+          "label": "Washington Career Bridge’s Local 86 listing",
+          "href": "https://careerbridge.wa.gov/learn/program/171"
+        },
+        {
+          "label": "Illinois university civil service Ironworker and Foreman",
+          "href": "https://sucss.illinois.gov/pages/ClassSpec/ViewSeries.aspx?tblCS_SeriesID=360"
+        },
+        {
+          "label": "AISC Certified Erectors: governing and supplemental requirements",
+          "href": "https://www.aisc.org/certification/certified-erectors/"
+        },
+        {
+          "label": "AISC Applicants: process and erector documents",
+          "href": "https://www.aisc.org/certification/applicants/"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Project records and evidence trails",
+      "links": [
+        {
+          "label": "USACE Construction Mode Quick Reference Guide, QA/QC",
+          "href": "https://rms.usace.army.mil/datafiles/rms_manuals/cm_quick_reference_guide-April_2026.pdf#page=80"
+        },
+        {
+          "label": "Procore revision and submittal workflow documentation",
+          "href": "https://support.procore.com/products/online/user-guide/project-level/submittals/tutorials/view-a-submittal"
+        }
+      ]
+    }
+  ]
+}

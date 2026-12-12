@@ -1,0 +1,593 @@
+{
+  "pairId": "postal-service-mail-carriers-vs-postal-service-mail-sorters-processors-and-processing-machine-operators",
+  "locale": "en",
+  "title": "Postal Service Mail Carriers vs. Mail Sorters and Processors: Route or Plant?",
+  "shortTitle": "Postal Service Mail Carriers vs. Mail Sorters and Processors",
+  "description": "Compare carrying mail on a route with processing mail at a plant. See U.S. wage distributions, USPS entry exams and two paper handoffs.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A carrier returns from a route and reports what could not be delivered. A processing worker ends a shift with a group of mail ready for the next step and flags a batch that still needs review. Both handle and sort mail, but the carrier's unit of work is a route and its delivery results. The plant worker's unit is a processing assignment and its handoff. Think about whether you prefer movement and changing conditions on a route or repeatable work with a crew inside a facility.",
+    "roleA": {
+      "badgeTitle": "Account for the delivery route",
+      "riasecLabel": "Holland CRE",
+      "aliases": "City Letter Carrier, City Carrier Assistant, Rural Carrier Associate",
+      "keywords": "Route assignment, handheld scanner, delivery event, attempted delivery"
+    },
+    "roleB": {
+      "badgeTitle": "Account for processing output",
+      "riasecLabel": "Holland CRS",
+      "aliases": "Mail Processing Clerk, Automation Clerk, Mail Processor",
+      "keywords": "Plant sortation, barcode, container tally, exception log"
+    },
+    "interviewBoundaryTitle": "Ask which day you would be starting",
+    "interviewBoundaryQuestions": [
+      "Which posted appointment and route mix apply, and what work follows the last delivery stop?",
+      "Which hours are assigned to plant work, and will a new hire see manual sortation, machine-assisted processing or both?"
+    ],
+    "riasecBoundaryNote": "The Holland profiles show similar interests but different third letters. They do not assess driving eligibility, physical tolerance, schedule fit or authority to review a disputed record."
+  },
+  "topology": {
+    "title": "Follow the handoff from processed mail to a route result",
+    "summary": "Upstream preparation gives another team a batch it can account for. Downstream delivery gives a separate record for the individual stop or route event. A status must keep its stage attached to it.",
+    "ariaLabel": "Three carrier stages and three plant stages with separate handoff records",
+    "leftZoneTitle": "Carrier delivery day",
+    "rightZoneTitle": "Processing shift",
+    "centerZoneTitle": "Mail moves forward with a record for each stage",
+    "upperBridge": {
+      "title": "Different starting work",
+      "line1": "Route assignment or plant batch",
+      "line2": "One does not establish the other's count"
+    },
+    "lowerBridge": {
+      "title": "Different shift reports",
+      "line1": "Delivery outcome or plant exception",
+      "line2": "Keep unresolved entries with their owner"
+    },
+    "leftSteps": [
+      {
+        "title": "Prepare the assigned route",
+        "detail": "Carriers may arrange incoming mail in delivery sequence before leaving. They work from the route and its assignments. The sequence organizes delivery work and is separate from a plant's processing batch."
+      },
+      {
+        "title": "Record the actual outcome",
+        "detail": "A handheld device can support a dated event. Delivery, attempted delivery and a missing outcome belong in different buckets when reviewing a shift."
+      },
+      {
+        "title": "Return unresolved observations",
+        "detail": "Use the work record to explain what was confirmed and what lacks evidence. A supervisor can review questions that cannot be settled from the shift record alone."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Identify the processing task",
+        "detail": "Read the assignment and the batch or container reference. A facility can use both manual and machine-assisted sorting. Its record describes the group and stage actually worked."
+      },
+      {
+        "title": "Check the group record",
+        "detail": "Compare the observed count, reported tally and any open exceptions. A barcode read describes the event it captured. It does not prove a later event along a route."
+      },
+      {
+        "title": "Pass the result to the next group",
+        "detail": "Report the usable evidence, unresolved counts and control of any needed review. Leave the actual delivery result to its own downstream record."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare a route calendar with a plant calendar",
+    "summary": "Read the first five rows for output, tools, conditions and how errors get handled. Expand for entry, responsibilities and workplace choices.",
+    "roleAColumn": "Postal Service Mail Carriers",
+    "roleBColumn": "Postal Service Mail Sorters, Processors, and Processing Machine Operators",
+    "expandButtonLabel": "Show three more rows: entry, responsibility and work settings",
+    "collapseButtonLabel": "Hide three rows: entry, responsibility and work settings",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "What the next person gets",
+        "roleA": "A carrier provides mail delivery and collection for the assigned route and carries back unresolved outcomes. A customer may be waiting on an individual item, so the carrier's evidence ties to what happened on that workday. An attempted delivery and a delivered item lead to different follow-up questions, even when both have recorded times.",
+        "roleB": "A plant or distribution worker hands over processed mail that can be accounted for in a group, plus an exception record for unresolved work. The next operation needs to know the processing stage and the scope of the count. A complete container tally does not establish which customer has received anything.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and working records",
+        "roleA": "A route assignment, satchel or vehicle where assigned, and handheld scanner can be part of the job. Preparing mail for delivery sequence can take place before the carrier goes out. Training should also clarify the distinction between using a work record and requesting review of an inaccurate event.",
+        "roleB": "Look for trays, containers, processing equipment, scan records and batch tallies. Manual work and machine-assisted work can sit in the same facility. The operator reads evidence from the assigned station and passes the discrepancy to a supervisor. Repair and maintenance of equipment may be other jobs with different qualifications.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "What a difficult shift feels like",
+        "roleA": "A route can mean walking or driving through weather, repeatedly handling mail and meeting a planned day's commitments. You may need to retrieve or hand back items for a supervisor to review, even after the last stop. A route that changes during coverage can require more attention than a familiar assignment.",
+        "roleB": "Processing work stays indoors and can involve machinery, sustained movement and repetitive checks. A particular facility can schedule work outside typical retail hours. Ask which shift is offered, what parts of the job are manual and whether different duty assignments bring different physical demands.",
+        "defaultVisible": true
+      },
+      {
+        "id": "error",
+        "dimension": "Where a process error stays visible",
+        "roleA": "A carrier may return with record evidence of an attempted delivery but no delivery confirmation. If another source disputes an event, preserve the verified observation. Missing information calls for review and does not justify claiming that a package was delivered, misdelivered or lost.",
+        "roleB": "A plant worker may find a tally mismatch or a missing observed value before the batch changes hands. Retain the original report and observed count. Call out the date, work group and units on a paper exception note so that an incoming supervisor can see what remains to reconcile.",
+        "defaultVisible": true
+      },
+      {
+        "id": "transfer",
+        "dimension": "Skills you can carry across",
+        "roleA": "Processing experience builds tracking and handling habits. Delivery adds route preparation, working away from the facility and reporting what happened at particular stops. A vacancy can require a suitable driving record. A strong plant tally does not show how you will manage the demands of a route shift.",
+        "roleB": "Carriers bring disciplined reporting and an understanding of what is useful downstream. Processing adds attention to batch boundaries, equipment assignments and how work moves between crews. If you like reviewing larger groups of records more than attending to individual stops, ask what station training includes count accuracy.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Use the exact vacancy to choose the exam",
+        "roleA": "USPS lists City Carrier, Rural Carrier, City Carrier Assistant and Rural Carrier Associate for VEA 474. General USPS eligibility includes at least age 18 at appointment or 16 with a high school diploma, with other screening and a safe driving record when applicable. Verify any driving requirements on the posting.",
+        "roleB": "Mail Processing Clerk and PSE Mail Processing Clerk use VEA 476 on the USPS table. Mail Handler and Mail Handler Assistant use 475; retail Sales and Services or PSE Sales and Services Distribution Associate use 477. The broader O*NET processing occupation can describe duties across several titles, so match the actual vacancy.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "What the record owner can decide",
+        "roleA": "A carrier records events within the assigned work and routes disputed cases to a delivery supervisor. A held or missing result needs its own evidence. The person writing a paper handoff cannot infer authority to change records, access a location or treat an attempt as delivery.",
+        "roleB": "A processing worker reports the batch conditions and apparent discrepancies. A designated supervisor can review an exception within their remit. The person making the tally has no automatic authority to alter assignments, redo another team's work or make a downstream delivery decision.",
+        "defaultVisible": false
+      },
+      {
+        "id": "settings",
+        "dimension": "Compare the employer's appointment labels",
+        "roleA": "City, rural and assistant or associate assignments can differ by coverage, schedule and appointment. Ask whether you will see a variety of routes or be assigned to a predictable area. O*NET also includes carriers who work for USPS contractors. This occupation covers USPS mail delivery. A general private courier role is a separate comparison.",
+        "roleB": "Compare the facility, posted shift, PSE or other status and work type. PSE Mail Processing Clerk illustrates one specific USPS appointment. Facilities can also recruit Mail Handler Assistants with different entry categories and duties. A single processing occupation wage table cannot resolve these job differences. O*NET also includes sorters and processors employed by USPS contractors. The VEA and USPS pay examples here apply to named USPS jobs. For contractor roles, check the employer's own hiring and pay terms.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The shift report needs one more check in each work area",
+    "summary": "During a simulated end-of-day review, a route report shows an outcome that still needs evidence. A plant report shows a count requiring separate reconciliation. Both appear in the same discussion, but each can close only with the record that verifies its own work.",
+    "triggerLabel": "Two follow-ups: ",
+    "triggerBody": "The delivery record has no verified final outcome for the questioned entry. The processing record says a group was counted but has no accepted comparison record. Neither example provides an address, a real route or a machine setting.",
+    "triggerCaveat": "This exercise scene assigns separate supervisor roles for illustration. It does not use the figures or IDs from the five-minute exercise.",
+    "rows": [
+      {
+        "stage": "Confirm the outcome on the route",
+        "roleLabel": "Carrier",
+        "tone": "roleA",
+        "verifiedFacts": "The shift report identifies a case to review and leaves the final result open.",
+        "openGaps": "A verified final delivery event has not been supplied.",
+        "actionAndApproval": "The carrier flags the unresolved case for the delivery supervisor. The supervisor approves what can be confirmed. The assigned recorder logs only the approved result, including when it has to stay unknown."
+      },
+      {
+        "stage": "Reconcile work completed at the plant",
+        "roleLabel": "Processing worker",
+        "tone": "roleB",
+        "verifiedFacts": "A count and a reported status exist for this group's work.",
+        "openGaps": "No review record establishes whether the count and status refer to the same scope.",
+        "actionAndApproval": "The worker refers the exception to the processing supervisor. The supervisor confirms whether the evidence supports a disposition. The processing recorder enters the approved decision and keeps the incoming crew informed of remaining questions."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What lets the supervisors close each follow-up?",
+    "recoveryAcceptanceCriteria": "The route outcome ties to a verified event or remains explicitly unresolved. The processing count and status refer to the same group and are reviewed separately. Each reviewed record shows the approval owner, otherwise it stays open.",
+    "defenseLayerNote": "An upstream plant event cannot substitute for a delivery event, and a delivery record cannot reconcile the plant's aggregate count."
+  },
+  "payAndCerts": {
+    "title": "Compare actual paid hours along with national wages",
+    "summary": "The two distributions overlap. A national difference can coexist with very different cash flow between a route offer and a plant vacancy.",
+    "salaryHeading": "May 2025 U.S. hourly employee distribution",
+    "salaryBody": "The processing 10th percentile, $21.89 per hour, is above the carrier 10th percentile, $20.38, while the carrier median is higher. May 2025 national OEWS P10/P25/P50/P75/P90 was $20.38/$23.53/$29.11/$38.94/$38.96 for Postal Service Mail Carriers (43-5052) and $21.89/$23.50/$28.11/$36.07/$36.19 for Postal Service Mail Sorters, Processors, and Processing Machine Operators (43-5053). Both are detailed national occupation rows from the same release and in U.S. dollars per hour, with a median gap of $1.00. They cover employee gross straight-time pay as defined by BLS and exclude overtime premiums, shift differentials, employer benefit costs and self-employment. Neither row isolates a starting rate or an appointment subtype.\n\nRead the offer's base schedule and appointment first. City letter carrier and assistant charts and APWU's regular and Postal Support Employee charts illustrate distinct grades or status. A pay term in a city schedule cannot be applied to rural carriers by analogy. Ask what shifts and overtime are actually eligible before counting those amounts. A named night or relief assignment can differ from what an applicant expected to work during training.\n\nFor offers at comparable levels in the same local market, tally guaranteed hours, hourly rate or salary terms, paid training and predictable paid weeks. Show overtime, shift pay and any different benefit eligibility separately. Add travel to the assigned facility or delivery office and account for the expected actual schedule during both short and long weeks. Keep any change of status as conditional until the applicable rules and designation are known.",
+    "certs": [
+      {
+        "name": "Carrier screening is tied to a named position",
+        "officialScope": "The official USPS assessment table lists 474 for City Carrier, Rural Carrier, City Carrier Assistant and Rural Carrier Associate. The general employment requirements include screening and a safe driving record if applicable.",
+        "workplaceBoundary": "Career and assistant or associate vacancies can differ in terms and assignments. Passing a virtual assessment is a hiring step. It gives no route or system permissions before employer training and appointment.",
+        "verificationTips": "Read the exact vacancy requirements, confirm the driving and schedule conditions, then follow the official emailed instructions. Applying and testing through USPS are free.",
+        "officialLinks": [
+          {
+            "label": "USPS exams by job type",
+            "href": "https://about.usps.com/careers/how-to-apply/exams.htm"
+          },
+          {
+            "label": "USPS general employment requirements",
+            "href": "https://about.usps.com/careers/how-to-apply/welcome.htm"
+          },
+          {
+            "label": "Florida job family examples",
+            "href": "https://about.usps.com/newsroom/local-releases/fl/2026/0604-variety-is-the-spice-of-life-at-the-postal-service.htm"
+          }
+        ]
+      },
+      {
+        "name": "Processing and retail exams are separate",
+        "officialScope": "USPS lists 476 for Mail Processing Clerk and PSE Mail Processing Clerk. Mail Handlers and Mail Handler Assistants use 475. Retail Sales and Services Associate or PSE Sales and Services Distribution Associate uses 477.",
+        "workplaceBoundary": "The O*NET occupation covers broader processing services. An exam does not grant maintenance clearance or authority to resolve a plant discrepancy. Use the actual appointment and employer training process.",
+        "verificationTips": "Confirm the named screening route, whether work is manual or automated, and how the employer introduces the first role’s workload.",
+        "officialLinks": [
+          {
+            "label": "USPS role descriptions",
+            "href": "https://about.usps.com/careers/career-opportunities/"
+          },
+          {
+            "label": "USPS Postal Exams",
+            "href": "https://about.usps.com/careers/how-to-apply/exams.htm"
+          },
+          {
+            "label": "California processing position examples",
+            "href": "https://about.usps.com/newsroom/local-releases/ca/2026/0428-delivering-more-than-mail-building-careers-that-matter.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask for the calendar and the pay schedule",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Carrier offer",
+        "question": "Which appointment and route coverage are guaranteed, and how do shift or route changes alter my paid week?"
+      },
+      {
+        "label": "Processing offer",
+        "question": "What are the training schedule and pay grade, and how are additional hours or premiums triggered?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Write a route or plant shift note in five minutes",
+    "summary": "Choose one track. Read the 4:30 p.m. training sheet and write a short note. Keep all unknowns visible. The packet is entirely on paper.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Read-only postal audit references: ",
+    "publicLinks": [
+      {
+        "label": "OIG delivery event and scanning review",
+        "href": "https://www.uspsoig.gov/sites/default/files/reports/2026-11/26-057-r27.pdf?cb=59a8d3c3#page=14"
+      },
+      {
+        "label": "OIG processing records review",
+        "href": "https://www.uspsoig.gov/sites/default/files/reports/2025-09/25-067-r25.pdf#page=8"
+      }
+    ],
+    "factSummaryHeading": "Simulated summary sheets: ",
+    "factSummary": "A: Sheet DR-7 holds 12 item records. Seven have a verified delivered status. Three have a verified attempt instead. Two have no verified delivery outcome. There is no signature evidence. A delivery supervisor authorizes any confirmed update after review, and the assigned shift recorder enters only that update.\n\nB: Sheet MP-8 covers four containers labeled C1 through C4. C1 shows 18 pieces observed and 18 reported. C2 shows 16 observed and 16 reported. C3 shows 13 observed and 17 reported. C4 shows 10 reported with no observed count. The processing supervisor approves any correction after review and the assigned tally recorder enters it.",
+    "taskA": {
+      "title": "Delivery outcome summary",
+      "instruction": "Give all three counts out of 12, the delivered fraction and the open evidence. Identify who authorizes an update and who records it."
+    },
+    "taskB": {
+      "title": "Container count handoff",
+      "instruction": "Give matching and unresolved container counts out of four. Give the sum of the observed pieces in the three counted containers and the observed gap for C3. Explain what cannot be totaled and name the approval roles."
+    },
+    "rubricTitle": "Check the handoff",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Meet both shared checks and both from the chosen track. All four are needed.",
+    "rubricItems": [
+      "Both: Name the sheet and 4:30 p.m. review time.",
+      "Both: Give separate authorization and recording roles.",
+      "Track A: Give delivered, attempted and unknown counts and the delivered fraction of 12.",
+      "Track A: Avoid treating an attempt or missing record as delivery or signature evidence.",
+      "Track B: State matching and unresolved containers, observed pieces in counted containers and C3 discrepancy.",
+      "Track B: Leave C4 observed count and the full physical total unknown."
+    ],
+    "sampleAnswerALabel": "Route handoff: ",
+    "sampleAnswerA": "At 4:30 p.m., DR-7 shows seven of twelve records with verified delivery, or 7/12. Three show an attempt. Two have an unknown outcome. No record supplies a signature. I would keep the attempted entries and unknown outcomes distinct rather than adding them to delivery or calling them all failed. The delivery supervisor reviews any new evidence and authorizes a confirmed update. The assigned shift recorder enters only that approved update. Until then, seven is the verified delivery count.",
+    "sampleAnswerBLabel": "Processing handoff: ",
+    "sampleAnswerB": "At 4:30 p.m., sheet MP-8 has two of four containers matching and two of four unresolved. Three containers have observed values: 18 plus 16 plus 13 is 47 pieces. C3 is four pieces lower than reported, with 13 observed versus 17 reported. C4's observed count is unknown, so the physical total across four containers cannot be calculated. The processing supervisor reviews and approves any correction, and the assigned tally recorder records the approved change. The reported 10 for C4 is not an observed quantity."
+  },
+  "thirtyDayPlugin": {
+    "title": "Build evidence notes across four weeks",
+    "badge": "Portfolio",
+    "summary": "Each track uses public records and invented paper entries. Skip any real item, address, route, facility or tracking lookup.",
+    "tracks": [
+      {
+        "id": "route",
+        "title": "Carrier route evidence",
+        "badge": "Carrier",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Outcome glossary. Use the USPS Tracking status page or these terms: prepared for delivery, attempted and delivered. Write a plain-language distinction for each, with one question you cannot answer from the label alone."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Shift report design. From O*NET's carrier task list, plan a form that separates route preparation, recorded delivery and pickup. Write three sample task notes and show which observations still need a source."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Inspection-style review. Use the public OIG scanning report to distinguish an observation, a documentation gap and a supervisor response. Write a short finding about invented records, naming the missing evidence and leaving the cause open."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Eligibility notebook. Compare the employer's current exam and application pages. Make a sheet for two carrier vacancy types with the proper assessment, applicable driving requirement and status. Add one question about paid hours that a current announcement must answer."
+          }
+        ]
+      },
+      {
+        "id": "processing",
+        "title": "Plant shift evidence",
+        "badge": "Processing",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Scope map. Use the public OIG processing report to draw stages for plant handling, reporting and handoff. Keep each stage connected to its own evidence type. Do not add facilities, paths or routes."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Quantity review. Make a mock worksheet with two time windows, observed counts, reported counts and unknowns. Match units first and attach the source to each row. A reader should be able to calculate a difference without counting an unknown as zero."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Workstation assignment brief. Read O*NET processing tasks and USPS careers. Make a question list with manual sorting, equipment-assisted work and separately assigned review. Mark which real facts can only come from a hiring supervisor."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Appointment and pay note. Compare APWU regular and PSE charts plus USPS 475 and 476 employer entries. Produce a one-page map of title, screening type, status and posted work. Keep starting wage and regular shift unspecified where no actual vacancy has been selected."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate reliable work habits from a sustainable schedule",
+    "summary": "Pick one example from the skill list. Then decide which working conditions could affect your choice.",
+    "skillsHeading": "Practical skills to test",
+    "skillsOptions": [
+      {
+        "id": "stop",
+        "label": "Explain an uncertain delivery outcome",
+        "summary": "Use the observed record and name the evidence that is still missing.",
+        "interviewQuestions": [
+          "Which supervisor reviews a disputed event after the route?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "tally",
+        "label": "Review observed and reported work",
+        "summary": "Match the scope, units and time and keep a count out of the confirmed total while evidence is missing.",
+        "interviewQuestions": [
+          "Which work record is most important at the shift handoff?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "status",
+        "label": "Make a handoff another person can read",
+        "summary": "Name the scope and owner of each open issue before moving to the next assignment.",
+        "interviewQuestions": [
+          "What record-related mistake do you review with new staff early?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Daily conditions to compare",
+    "conditionsOptions": [
+      {
+        "id": "outside",
+        "label": "Work an assigned route in changing conditions",
+        "summary": "Consider movement, weather, driving where required and time to close the route.",
+        "interviewQuestions": [
+          "How are training and route coverage handled on a busy day?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "inside",
+        "label": "Work regular or changing indoor shifts",
+        "summary": "Consider repetition near equipment and how often you move to another assignment.",
+        "interviewQuestions": [
+          "What tasks and hours are designated during the first month?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "calendar",
+        "label": "Keep paid work predictable enough",
+        "summary": "Compare when the next schedule is available, what hours are guaranteed and what changes with coverage.",
+        "interviewQuestions": [
+          "Which pay terms hold when the week is shorter than expected?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What are the first three training assignments?",
+      "What is a typical unresolved issue, and who helps close it?"
+    ],
+    "crossTrackNote": "An interest in sorting or movement can fit both jobs. The work environment and responsibility you want can still differ.",
+    "offlinePrintHint": "Take one skill example and a calendar question to your next discussion."
+  },
+  "tools": {
+    "title": "Plan one follow-up after comparing the shifts",
+    "summary": "Choose a tool based on which decision you are facing.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "title": "Explore work activities you enjoy",
+        "description": "Review the types of work that hold your interest.",
+        "purposeHint": "Use when you are still comparing work families.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "tone": "neutral"
+      },
+      {
+        "id": "career",
+        "badge": "Work setting",
+        "meta": "94 questions",
+        "title": "Compare your day-to-day preferences",
+        "description": "Explore activities, style and work conditions.",
+        "purposeHint": "Use when route work and a plant shift both sound plausible.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "tone": "accent"
+      },
+      {
+        "id": "compare",
+        "badge": "Two roles",
+        "meta": "Career comparison",
+        "title": "Compare another postal role",
+        "description": "Explore two specific occupations or vacancies that use similar names.",
+        "purposeHint": "Use once you have two titles.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "tone": "neutral"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "title": "Save questions about the assignment",
+        "description": "Record shift hours, scope and how the employer verifies completed work.",
+        "purposeHint": "Use before talking to a recruiter or supervisor.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet",
+        "tone": "neutral"
+      }
+    ],
+    "profileLinksLabel": "Read the detailed occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Postal Service Mail Carriers",
+        "href": "/en/career/jobs/postal-service-mail-carriers"
+      },
+      {
+        "label": "Postal Service Mail Sorters, Processors, and Processing Machine Operators",
+        "href": "/en/career/jobs/postal-service-mail-sorters-processors-and-processing-machine-operators"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "sort",
+      "question": "Do mail carriers sort mail too?",
+      "answer": "Carriers can sort mail into delivery sequence before serving an assigned route. Plant sortation prepares groups of mail for another authorized stage. A carrier and a processing worker can perform sorting without having the same output. Ask whether the vacancy focuses on a route outcome, operates a processing assignment or explicitly combines another function."
+    },
+    {
+      "id": "pay",
+      "question": "How do I compare a carrier offer and a plant offer?",
+      "answer": "Start with guaranteed base, appointment terms and paid hours. An overtime provision or differential depends on eligibility and schedule. Ask which work brings a different grade or assignment, such as route responsibility or independent quality checks. Staying in one repetitive support task with no training may limit how much role experience you can demonstrate. For like-level offers in the same area, compare paid weeks, advancement conditions, schedule predictability, commute and benefits. Keep later changes in appointment or a future premium conditional until verified."
+    },
+    {
+      "id": "hiring",
+      "question": "Are VEA 474 and 476 interchangeable?",
+      "answer": "USPS lists 474 for the named city and rural carrier roles and their assistant or associate counterparts. It lists 476 for Mail Processing Clerk and PSE Mail Processing Clerk. Mail Handler or Mail Handler Assistant uses 475, and the listed retail clerk roles use 477. Apply to the named vacancy and follow the employer's screening notice. A broader occupation title or a previous score is not enough to choose the required test."
+    },
+    {
+      "id": "conditions",
+      "question": "Which role has more walking, driving or lifting?",
+      "answer": "Carrier jobs can combine time on foot or in a vehicle with route preparation and repeated handling. Processing can mean moving work inside a facility, standing near equipment or doing manual assignments. Ask about the physical requirements and duty mix in the specific posting. A job title alone cannot tell you which route you will cover or which processing equipment, if any, you will be assigned."
+    },
+    {
+      "id": "evidence",
+      "question": "Does a plant scan prove the mail was delivered?",
+      "answer": "A processing scan records an upstream event. Delivery and an attempt need their own evidence, and an outcome may remain unknown. A downstream question cannot be settled by changing the meaning of the upstream event. Keep the individual result visible as unresolved if the available record only covers earlier stages."
+    },
+    {
+      "id": "automation",
+      "question": "Can automation handle the route or processing handoff in 2026?",
+      "answer": "Processing equipment can recognize mail information and support sorting. A handheld device can record a carrier's event. Neither capability turns missing evidence into a verified outcome. People still review exceptions, validate what happened and distinguish any approved correction from the original record. The published capabilities do not tell you how staffing will change in a specific facility."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "scope",
+      "title": "Occupations and USPS entry",
+      "links": [
+        {
+          "label": "O*NET Postal Service Mail Carriers",
+          "href": "https://www.onetonline.org/link/summary/43-5052.00"
+        },
+        {
+          "label": "O*NET Postal Service Mail Sorters and Processors",
+          "href": "https://www.onetonline.org/link/details/43-5053.00"
+        },
+        {
+          "label": "BLS postal worker occupation guide",
+          "href": "https://www.bls.gov/ooh/office-and-administrative-support/postal-service-workers.htm"
+        },
+        {
+          "label": "USPS careers by category",
+          "href": "https://about.usps.com/careers/career-opportunities/"
+        },
+        {
+          "label": "USPS Postal Exams by job type",
+          "href": "https://about.usps.com/careers/how-to-apply/exams.htm"
+        },
+        {
+          "label": "USPS general employment eligibility",
+          "href": "https://about.usps.com/careers/how-to-apply/welcome.htm"
+        },
+        {
+          "label": "Florida postal recruiting example",
+          "href": "https://about.usps.com/newsroom/local-releases/fl/2026/0604-variety-is-the-spice-of-life-at-the-postal-service.htm"
+        },
+        {
+          "label": "California processing recruiting example",
+          "href": "https://about.usps.com/newsroom/local-releases/ca/2026/0428-delivering-more-than-mail-building-careers-that-matter.htm"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "National wage rows and employer terms",
+      "links": [
+        {
+          "label": "May 2025 national mail carrier wage table",
+          "href": "https://www.onetonline.org/link/localwages/43-5052.00"
+        },
+        {
+          "label": "May 2025 national processing wage table",
+          "href": "https://www.onetonline.org/link/localwages/43-5053.00"
+        },
+        {
+          "label": "BLS May 2025 OEWS wage definition",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "USPS Overtime and Premium Pay",
+          "href": "https://about.usps.com/manuals/elm/html/elmc4_015.htm"
+        },
+        {
+          "label": "NALC example city carrier schedule",
+          "href": "https://assets.cms.nalc.org/news/the-postal-record/2026/body/March-2026-Postal-Record.pdf#page=15"
+        },
+        {
+          "label": "APWU PSE pay schedules",
+          "href": "https://apwu.org/pay-scales/postal-support-employees/"
+        },
+        {
+          "label": "APWU regular pay schedules",
+          "href": "https://apwu.org/pay-scales/regular-employee-pay-scales/"
+        }
+      ]
+    },
+    {
+      "id": "workflow",
+      "title": "Processing and delivery record references",
+      "links": [
+        {
+          "label": "OIG delivery event scanning assessment",
+          "href": "https://www.uspsoig.gov/sites/default/files/reports/2026-11/26-057-r27.pdf?cb=59a8d3c3#page=14"
+        },
+        {
+          "label": "OIG processing and logistics review",
+          "href": "https://www.uspsoig.gov/sites/default/files/reports/2025-09/25-067-r25.pdf#page=8"
+        },
+        {
+          "label": "USPS tracking status definitions",
+          "href": "https://faq.usps.com/articles/FAQ/Where-is-my-package"
+        },
+        {
+          "label": "USPS tracking basics",
+          "href": "https://faq.usps.com/articles/FAQ/USPS-Tracking-The-Basics"
+        },
+        {
+          "label": "USPS processing equipment categories",
+          "href": "https://about.usps.com/what/business-services/suppliers/what-we-buy/equipment.htm"
+        }
+      ]
+    }
+  ]
+}

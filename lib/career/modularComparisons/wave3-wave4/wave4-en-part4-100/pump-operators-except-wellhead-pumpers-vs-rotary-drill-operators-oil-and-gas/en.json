@@ -1,0 +1,562 @@
+{
+  "pairId": "pump-operators-except-wellhead-pumpers-vs-rotary-drill-operators-oil-and-gas",
+  "locale": "en",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "title": "Pump Operators vs. Oil and Gas Rotary Drill Operators: Own the Transfer or the Rig Tour?",
+  "shortTitle": "Pump Operators vs. Oil and Gas Rotary Drill Operators",
+  "description": "Compare U.S. pump station and industrial transfer jobs with oil and gas rotary drilling. Learn what each shift hands over, what training counts and how to compare pay.",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "At shift change, a pump station needs someone to explain the material transfer and its open work order. A drilling crew needs someone to explain what happened on the rig and what the next crew has inherited. Pump operators follow equipment and transfers through a station, terminal or other facility. Rotary drill operators follow drilling work, crew and well records through a tour, the crew’s scheduled shift. In this comparison the pump occupation excludes wellhead pumpers. Knowing pumps can be useful in either setting, but a pump record belongs to a specific transfer or station, and an oil and gas driller is responsible for a different work object.",
+    "roleA": {
+      "badgeTitle": "Account for the station or transfer",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Pump Station Operator, Pump Operator, Tank Farm Operator",
+      "keywords": "Station logbook, flowmeter, material transfer"
+    },
+    "roleB": {
+      "badgeTitle": "Account for the well and crew tour",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Driller, Relief Driller, Rotary Driller",
+      "keywords": "Driller’s console, tour sheet, rig manager"
+    },
+    "interviewBoundaryTitle": "Ask what you will hand to the next shift",
+    "interviewBoundaryQuestions": [
+      "Will I own the transfer log for one facility or cover several stations, and who handles a maintenance question I report?",
+      "Which crew position would I start in, and what experience or training does the contractor accept before assigning a drilling tour?"
+    ],
+    "riasecBoundaryNote": "Both occupations have Holland RCI in FermatMind’s interest vectors. Similar interests leave site assignment, readiness and credentials to be checked separately."
+  },
+  "topology": {
+    "title": "Follow two different shift records",
+    "summary": "A station record traces a transfer or equipment observation. A drilling record relates the crew’s work to a well and tour. The place where the equipment sits can differ from the office that approves changes.",
+    "ariaLabel": "Pump station log and drilling tour record shown as two workflows",
+    "leftZoneTitle": "Fixed station or transfer facility",
+    "leftSteps": [
+      {
+        "title": "Identify the assigned facility and transfer",
+        "detail": "Read the current record, station identifier and previous shift’s exceptions. A utility facility and an industrial terminal may use different records for the same kind of handoff."
+      },
+      {
+        "title": "Keep documentary evidence together",
+        "detail": "Record the observation and its time against the assigned equipment or transfer. If a work order was acknowledged, carry that status forward as written."
+      },
+      {
+        "title": "Hand off the outstanding question",
+        "detail": "State which part the next operator can verify from the logbook and what remains with the supervisor or maintenance team."
+      }
+    ],
+    "centerZoneTitle": "Shared report deadline",
+    "upperBridge": {
+      "title": "What belongs in each report",
+      "line1": "Station and transfer, or well and tour",
+      "line2": "Each observation needs its own reference"
+    },
+    "lowerBridge": {
+      "title": "What the next shift receives",
+      "line1": "Confirmed, open or approved",
+      "line2": "Each status has its own evidence"
+    },
+    "rightZoneTitle": "Oil and gas drilling crew",
+    "rightSteps": [
+      {
+        "title": "Identify the well and tour",
+        "detail": "Match the tour sheet to the well identifier and the correct crew shift. Keep incoming records associated with their own time and source."
+      },
+      {
+        "title": "Reconcile the record before handoff",
+        "detail": "Crew notes and a stream from the Electronic Drilling Recorder can document different things. The driller or designated crew member uses the tour report to communicate what happened and what needs review."
+      },
+      {
+        "title": "Keep approval separate",
+        "detail": "Show unresolved report changes and their owner. The new crew needs the current issued record and a clear note on what is still outstanding."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the real work across a shift",
+    "summary": "Start with your output, employer settings, working documents and demands. Open the rest for decision authority, entry routes and scheduling costs.",
+    "roleAColumn": "Pump Operators, Except Wellhead Pumpers",
+    "roleBColumn": "Rotary Drill Operators, Oil and Gas",
+    "expandButtonLabel": "Show three more rows on authority, entry and scheduling",
+    "collapseButtonLabel": "Hide authority, entry and scheduling",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "What you hand over",
+        "roleA": "The transfer or station record ties work and observations to an assigned facility and shift. It can say which material or equipment the entry concerns and what maintenance question is still open. In site work, a useful record answers which station the next operator is being told about.",
+        "roleB": "A tour sheet follows the well and the activities of the crew assigned to the rig. The next driller needs to know which entries belong on this tour and whether any crew note or proposed correction is unresolved. A report’s status matters as much as the fact that it was received.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Sites and employers",
+        "roleA": "A water utility can have a pump operator who covers stations in a distribution system. An Energy Transfer terminal posting gives an industrial example with transfers among receiving, storage and loading activities. O*NET also lists tank farm and pipeline titles. Ask whether the work is site rounds, a single location or coordination across facilities.",
+        "roleB": "A land drilling contractor can assign drillers to a rig and use separate assistant driller and rig manager positions. O*NET’s occupation also includes drilling for exploration core samples. Identify the employer and actual assignment before you assume every driller has the same schedule or authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "People, tools and records",
+        "roleA": "A flowmeter, operations display, station logbook and work order can all appear in the job. They supply different information. The record should make clear which observation came from a person, which status came from another document and which question is awaiting the assigned reviewer.",
+        "roleB": "A driller’s console, Electronic Drilling Recorder, crew communication and tour sheet are tied to drilling work. Reporting software can bring several records together. The worker still has to verify the well and tour and give unresolved entries a named owner.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "What can wear you down",
+        "roleA": "A municipal position can require travel among stations and rotating shift work. An industrial assignment can bring noise, extended vigilance and time spent checking details that look similar on successive shifts. Ask how much of the shift is spent away from other workers and what support is on call.",
+        "roleB": "A drilling job can bring remote work, weather exposure, noise and long shifts. A person who likes machinery may still find the crew coordination and time away from home difficult. Ask for one actual rotation pattern, travel arrangement and handoff example for the advertised job.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "What you can decide",
+        "roleA": "The worker records observed status and any exception that belongs to the transfer. Site rules specify whether the operator records a correction, passes it to a supervisor or refers it to maintenance. A received work order does not show the work is complete or the exception approved.",
+        "roleB": "A drilling contractor can give the driller a crew assignment and designate a rig manager above that role. The crew’s reporting authority and an oil and gas operator’s state well permit are separate. Verify who owns tour changes and project decisions at the actual rig.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "A real entry threshold",
+        "roleA": "One Philadelphia municipal pumping-station class asks for twelfth-grade-equivalent education paired with one of the listed two-year experience routes, or an equivalent combination accepted by Human Resources. Its driving credential is a separate appointment condition. An Energy Transfer terminal example lists a high school diploma or GED. Compare the whole set of requirements for the specific opening.",
+        "roleB": "BLS describes related oil and gas work as a route into drilling jobs, with some workers gaining experience in less senior rig roles. One contractor separates assistant driller duties from the full driller assignment. IADC’s Driller-level training has its own enrollment and assessment rules.",
+        "defaultVisible": false
+      },
+      {
+        "id": "schedule",
+        "dimension": "When and where you are paid to work",
+        "roleA": "Ask about fixed or rotating hours, station travel and any paid coverage or callout arrangement. Check whether orientation is paid and when a new employee can take on the station record or broader rounds. A stable daytime shift and relief coverage may offer very different weeks at similar base rates.",
+        "roleB": "Compare the actual rotation and paid days for the vacancy. Travel, days between hitches and training may be treated differently from a working tour. Ask who pays for required training and whether the offer covers a lower crew position first or a current driller assignment.",
+        "defaultVisible": false
+      }
+    ],
+    "hybridRoleNote": {
+      "prefix": "Some pump titles cover work away from a single console. The ",
+      "linkLabel": "Philadelphia pumping-station class specification",
+      "href": "https://www.phila.gov/departments/office-of-human-resources/job-specs/7E51.htm",
+      "suffix": " includes inspection, distribution equipment and travel among stations. It is a municipal example and does not define every transfer job."
+    }
+  },
+  "incident": {
+    "title": "A late packet leaves two paperwork decisions open",
+    "summary": "In this simulated shift exchange, a project coordinator receives a station log and a rig tour report together. Both are dated. The station log adds a maintenance acknowledgment, and the rig report includes a proposed correction from the previous crew. Both papers need their own review.",
+    "triggerLabel": "Missing review evidence: ",
+    "triggerBody": "The station acknowledgment provides a receipt time, but gives no final disposition. The proposed correction names the well and tour but carries no approving entry. The two original shift records are retained as received.",
+    "triggerCaveat": "The case assigns documentary authority only. It gives no evidence about actual equipment condition or authority to operate.",
+    "rows": [
+      {
+        "stage": "Prepare the station handoff",
+        "roleLabel": "Pump station operator",
+        "tone": "roleA",
+        "verifiedFacts": "The station and shift match the log, and a work-order acknowledgment is attached.",
+        "openGaps": "The packet lacks a completed disposition and says nothing about repair status.",
+        "actionAndApproval": "The operator records the document gap. The assigned station supervisor approves the disposition, and the station records clerk enters it when approved."
+      },
+      {
+        "stage": "Prepare the drilling-tour handoff",
+        "roleLabel": "Driller",
+        "tone": "roleB",
+        "verifiedFacts": "The current report identifies the well and tour, and an unsigned correction is attached.",
+        "openGaps": "The proposed correction is pending. No approval or operational change can be inferred.",
+        "actionAndApproval": "The driller records that the correction was received. The rig manager reviews the proposed change and the assigned driller enters it only after approval."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When the records are ready for the next team",
+    "recoveryAcceptanceCriteria": "Each handoff names the actual record, shift, open action and responsible reviewer. Once a disposition is approved, the record has a dated entry by the authorized recorder. A still-open line remains visible. Being able to use the paperwork does not settle equipment condition.",
+    "defenseLayerNote": "Receiving a document, approving its contents and entering the approved change are three decisions. Keep the original record alongside the current disposition so the next crew can trace the change."
+  },
+  "payAndCerts": {
+    "title": "Compare the wage rows and the real requirements behind an opening",
+    "summary": "The occupations have different national medians and overlapping middle pay ranges. Training, site and schedule can matter more for your first year than a comparison of national averages.",
+    "salaryHeading": "May 2025 U.S. annual employee wage percentiles",
+    "salaryBody": "The pump-operator 75th percentile exceeds the drilling median, even though the drilling midpoint is higher. The May 2025 U.S. OEWS annual figures at the 10th, 25th, 50th, 75th and 90th percentiles were $39,420, $47,560, $61,770, $77,210 and $91,820 for Pump Operators, Except Wellhead Pumpers (53-7072), and $47,010, $53,810, $67,890, $81,360 and $101,860 for Rotary Drill Operators, Oil and Gas (47-5012). The rows are separate detailed occupations for the same national market, release and unit. The $6,120 median difference is a national comparison, not a matched local offer difference. OEWS measures straight-time gross pay for covered employees and excludes overtime premiums, shift differentials and employer benefit costs.\n\nA station or terminal offer can combine base pay, scheduled shifts and separate terms for relief or callouts. For a rig offer, compare the base rate with the number of paid hours or days in the actual rotation. The written plan governs whether time away from the rig, travel, standby or paid training enters the paycheck. Verify overtime eligibility and the workweek used for payroll. If a contractor hires into a supporting crew role, budget using the pay for that role until there is a documented reassignment.\n\nCompare same-area, same-level offers across a year with the same employment status. Start with guaranteed paid days or hours and base rates, add written premiums in a separate scenario, and track housing, benefits, travel costs, required training and time without pay. In a five-year comparison put each trainee period and documented pay step in the year it begins. Keep a possible promotion or future qualification out of guaranteed earnings until you have an agreed date and rate.",
+    "certs": [
+      {
+        "name": "Pump station requirements are tied to the position",
+        "officialScope": "The Philadelphia pumping-station class is a municipal employer example. It calls for secondary-school-equivalent education and qualifying experience or an accepted equivalent combination. It also requires the proper-class Pennsylvania driver’s license before appointment and during employment.",
+        "workplaceBoundary": "This is hiring and assignment evidence for one city class, distinct from a general pump operator license. For a job that mixes water distribution and treatment responsibilities, verify which credential, if any, the issuing authority requires for those particular duties.",
+        "verificationTips": "Confirm the employer’s experience alternatives, driving condition and paid site-specific training. A job’s title alone is insufficient to judge the scope.",
+        "officialLinks": [
+          {
+            "label": "Philadelphia pumping-station qualifications",
+            "href": "https://www.phila.gov/departments/office-of-human-resources/job-specs/7E51.htm"
+          },
+          {
+            "label": "O*NET pump occupation and preparation",
+            "href": "https://www.onetonline.org/link/summary/53-7072.00"
+          }
+        ]
+      },
+      {
+        "name": "WellSharp Driller training and employer assignment",
+        "officialScope": "The IADC WellSharp program sets training and assessment requirements for its named levels. Its Driller course is distinct from the Introductory and Supervisor levels. First-time Driller-level enrollees must show that they passed the Introductory knowledge assessment. The program recommends completing the Introductory course itself for those contractor trainees.",
+        "workplaceBoundary": "Successful training demonstrates completion under that program. The drilling contractor still evaluates experience and assigns the crew position. Generic outreach familiarization and a site’s required training can serve other purposes.",
+        "verificationTips": "Ask which course and level the employer accepts, when it sponsors training, and what prior crew experience it needs before assigning a driller.",
+        "officialLinks": [
+          {
+            "label": "IADC WellSharp program",
+            "href": "https://iadc.org/accreditation/wellsharp/"
+          },
+          {
+            "label": "IADC handbook and Driller course scope",
+            "href": "https://iadc.org/wp-content/uploads/2023/12/WSP-01_Handbook-SecondEd_rev8.pdf#page=19"
+          },
+          {
+            "label": "Drilling contractor field role descriptions",
+            "href": "https://www.akita-drilling.com/careers/field-positions/"
+          }
+        ]
+      },
+      {
+        "name": "Well project permits are separate from personal training",
+        "officialScope": "The Texas Railroad Commission’s W-1 materials and Oklahoma’s Form 1000 guide describe operator paperwork for well drilling approval in their jurisdictions.",
+        "workplaceBoundary": "A well permit addresses the project and its operator. It does not assign a particular crew member or prove that the person can work independently in the job. A transfer facility’s employer approval is another matter.",
+        "verificationTips": "Read the role assignment independently from operator paperwork, and ask who authorizes the worker’s actual duties. Check whether a driving or other credential is specific to an additional duty.",
+        "officialLinks": [
+          {
+            "label": "Texas Railroad Commission drilling permit overview",
+            "href": "https://www.rrc.texas.gov/about-us/faqs/oil-gas-faq/drilling-permit-application-faqs/"
+          },
+          {
+            "label": "Oklahoma well application documentation",
+            "href": "https://oklahoma.gov/content/dam/ok/en/occ/documents/og/okies/sop-external-user.pdf#page=4"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask for a schedule and a training path",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Pump station or terminal",
+        "question": "What is included in paid hours for rounds, site travel, training and relief coverage?"
+      },
+      {
+        "label": "Drilling crew",
+        "question": "Which crew position is the offer for, who pays for role training and what conditions govern reassignment and pay changes?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check your skills and working conditions separately",
+    "summary": "Choose the skill you can demonstrate and the working condition you still need to verify. Treat each as its own decision.",
+    "skillsHeading": "Skills you can show",
+    "skillsOptions": [
+      {
+        "id": "station",
+        "label": "Keep a transfer record tied to the right facility",
+        "summary": "Name the station, report time and evidence that the next operator needs.",
+        "interviewQuestions": [
+          "Can you give an example of finding a record attached to the wrong location or shift?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "tour",
+        "label": "Track a well record across a crew shift",
+        "summary": "Identify which note belongs in the issued record and which remains pending.",
+        "interviewQuestions": [
+          "What is an example of a correction you routed without treating it as approved?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "approval",
+        "label": "Describe who has the next decision",
+        "summary": "Write an open issue that distinguishes the person who reports it from the approver and recorder.",
+        "interviewQuestions": [
+          "How would the next reader know they are looking at an approved decision?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you can sustain",
+    "conditionsOptions": [
+      {
+        "id": "station-rounds",
+        "label": "Time at dispersed or quiet sites",
+        "summary": "A station job can involve travel and long stretches of attention with fewer colleagues nearby.",
+        "interviewQuestions": [
+          "How many locations are assigned to one shift, and how is lone coverage supported?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "rig-away",
+        "label": "Rig schedule and crew concentration",
+        "summary": "The vacancy may involve remote work and repeated handoffs on a rotation.",
+        "interviewQuestions": [
+          "How much time would I spend away in a normal hitch, including travel and training?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "time",
+        "label": "Variable scheduling",
+        "summary": "Two jobs with similar rates can produce different time commitments and pay if their coverage calendar differs.",
+        "interviewQuestions": [
+          "What is the lowest schedule I should budget around during the first year?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What part of the first month is formal training and who signs the first independent assignment?",
+      "Can you describe one correction or exception on a shift record and who takes it next?"
+    ],
+    "crossTrackNote": "Document accuracy can transfer across settings. Training recognition and the working day still need their own evidence.",
+    "offlinePrintHint": "Put your questions about pay, scope and training on your worksheet."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes: check two shift records",
+    "summary": "Pick the pump station or drilling track. Use the simulated packet to write a short paper handoff. The public references give examples of the record types.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Public record references: ",
+    "publicLinks": [
+      {
+        "label": "Philadelphia Water daily station records",
+        "href": "https://water.phila.gov/wp-content/uploads/files/Appendix-I-Implementation-of-the-Nine-Minimum-Controls-September-27-1995.pdf#page=49",
+        "note": "See Central Schuylkill Pump Station Daily Station Record for the record and review roles."
+      },
+      {
+        "label": "Drilling crew Tour Report role descriptions",
+        "href": "https://www.akita-drilling.com/careers/field-positions/",
+        "note": "See Assistant Driller and Driller for examples of crew report responsibilities."
+      }
+    ],
+    "factSummaryHeading": "Read-only paper packet: ",
+    "factSummary": "Packet M8, revision 4, at 18:05 local. There are four document lines. P1 is the signed current shift log for station S8. P2 is its work-order acknowledgment; it records receipt only. D1 is the signed current tour sheet for well alias W3, Tour B. D2 is an unsigned proposed addendum for the same tour.\n\nP1 and D1 are complete for this document check. P2 and D2 are open. Both writers can log their open question now. For this case, the station supervisor approves the P2 disposition and the station records clerk enters that disposition. The rig manager approves the D2 addendum and the assigned driller enters it after approval. No entry in this packet says an equipment issue was resolved.",
+    "taskA": {
+      "title": "A. Station log handoff",
+      "instruction": "Give the open count and the current station document. Separate the work-order acknowledgment from approval and route the next record."
+    },
+    "taskB": {
+      "title": "B. Drilling tour handoff",
+      "instruction": "Give the open count and the signed current tour record. Explain how you would route the proposed addition without treating it as approved."
+    },
+    "rubricTitle": "Check the handoff",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Each track requires both shared checks and both checks for that track.",
+    "rubricItems": [
+      "Both: Give the packet, revision and time, and show the open fraction out of all document lines.",
+      "Both: Preserve the uncertainty about resolution of the equipment issue.",
+      "Track A: Identify the current station log and keep receipt separate from approved disposition.",
+      "Track A: State the current record action, station supervisor approval and subsequent clerk entry.",
+      "Track B: Identify the signed tour sheet and preserve the unsigned addendum as pending.",
+      "Track B: State the current record action, rig manager approval and subsequent assigned driller entry."
+    ],
+    "sampleAnswerALabel": "Station handoff sample: ",
+    "sampleAnswerA": "For M8 revision 4 at 18:05 local, two of four document lines are open. P1 is the signed current log for S8. P2 shows that the work order was received, with no disposition for it. I flag that gap now and send it to the station supervisor for a decision. The station records clerk enters the approved disposition afterward. None of this paperwork establishes resolution of the equipment issue, and the tour addendum belongs to the other handoff.",
+    "sampleAnswerBLabel": "Tour handoff sample: ",
+    "sampleAnswerB": "M8 revision 4 at 18:05 local has 2 of 4 lines unresolved. D1 is the signed current sheet for well W3 on Tour B. I log the unsigned D2 as a proposed addition and leave D1 as the current entry. The rig manager reviews D2 for approval, after which the assigned driller can enter the approved addendum. The packet gives no evidence that anyone resolved an equipment issue. The station acknowledgment stays with its own record owner."
+  },
+  "tools": {
+    "title": "Choose one tool for the decision in front of you",
+    "summary": "Pick the step that matches how far you are in exploring the work.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Explore hands-on occupations",
+        "description": "Compare which kinds of work activities interest you.",
+        "purposeHint": "Use when you are still choosing a broad direction.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Working conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Compare work settings",
+        "description": "Review preferences for activities, working style and conditions.",
+        "purposeHint": "Use when the job content appeals to you but the settings differ.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two other occupations",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare a neighboring role",
+        "description": "Pick another pair if a vacancy is mainly maintenance, treatment or a supporting rig assignment.",
+        "purposeHint": "Use once you know what titles you need to compare.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "tone": "neutral",
+        "title": "Collect exact questions for a hiring manager",
+        "description": "Keep notes on paid hours, work sites, training and approval ownership.",
+        "purposeHint": "Use with an actual employer or job posting.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read each occupation profile",
+    "profileLinks": [
+      {
+        "label": "Pump Operators, Except Wellhead Pumpers",
+        "href": "/en/career/jobs/pump-operators-except-wellhead-pumpers"
+      },
+      {
+        "label": "Rotary Drill Operators, Oil and Gas",
+        "href": "/en/career/jobs/rotary-drill-operators-oil-and-gas"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "objects",
+      "question": "Is a pump operator on the same career track as an oil and gas driller?",
+      "answer": "They are different assignments. A pump operator’s work centers on transferring material through assigned equipment or a station. An oil and gas driller’s work follows the rig, the well and the crew’s tour. A transfer-related title at a utility or terminal does not identify oilfield crew experience. Compare the actual work that appears on a handoff to see what carries over."
+    },
+    {
+      "id": "pump-title",
+      "question": "Does every pump station job include water treatment?",
+      "answer": "No. Some positions focus on water conveyance, storage or distribution, and industrial pump operators can work with other materials. A municipal employer can also combine several responsibilities under one title. Check what the station handles and whether the vacancy adds treatment or maintenance duties before looking for a training program."
+    },
+    {
+      "id": "entry",
+      "question": "What prepares someone for the driller role?",
+      "answer": "Look for a path that builds rig crew experience and matches the contractor’s requirements. BLS describes a route from support work and on-the-job instruction. A contractor can define a separate assistant driller role and assign a full tour later. WellSharp has levels of training. An employer decides what level and prior experience qualify you for its actual opening."
+    },
+    {
+      "id": "pay",
+      "question": "How can I compare pay when one job rotates on and off the rig?",
+      "answer": "Compare the written base pay and paid time over a whole rotation or a comparable month. A station plan can include hourly or scheduled pay and separate on-call terms. A drilling offer can add rotation-dependent hours, paid travel or allowances, if stated. Ask whether more responsibility for independent rounds or running a crew tour changes the assigned pay level. Look for a role that includes the core handoff, rather than a support-only opening whose wage is advertised beside a full operator rate. For similar locations and responsibility, compare guaranteed and uncertain earnings, credential costs, overtime eligibility and any unpaid time across a year."
+    },
+    {
+      "id": "automation",
+      "question": "What can record software or AI handle in 2026?",
+      "answer": "A pump station’s maintenance software can organize work orders. A drilling recorder and reporting tool can collect data and group it into a tour record. A text assistant could draft a recap from reviewed entries in an approved environment. People still have to check the asset, well or shift and establish who approved the record. A summary of activity does not settle safety, completion or what the crew may do next."
+    },
+    {
+      "id": "license",
+      "question": "Does a well permit or training card qualify me to run a rig?",
+      "answer": "A well permit concerns the project. A training card describes training under its own rules. A rig assignment depends on the employer’s qualifications and the scope of the job. Get the required course, credential if applicable and role assignment in writing before paying for training or assuming a promotion."
+    },
+    {
+      "id": "fit",
+      "question": "Which job is a better starting point if I want to stay close to home?",
+      "answer": "A position at a local station or terminal is a sensible place to look first. Some pump jobs cover several sites or rotate shifts, and some drilling jobs are nearer home than others. Compare the named sites, travel time, schedule and off-shift obligations. Where the company says you report matters more than where its headquarters is."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "jobs",
+      "title": "U.S. occupation and employer evidence",
+      "links": [
+        {
+          "label": "O*NET pump operators",
+          "href": "https://www.onetonline.org/link/summary/53-7072.00"
+        },
+        {
+          "label": "O*NET oil and gas rotary drill operators",
+          "href": "https://www.onetonline.org/link/summary/47-5012.00"
+        },
+        {
+          "label": "Philadelphia pump station class specification",
+          "href": "https://www.phila.gov/departments/office-of-human-resources/job-specs/7E51.htm"
+        },
+        {
+          "label": "Energy Transfer terminal job specimen",
+          "href": "https://energytransfer.referrals.selectminds.com/ETP/jobs/terminal-operator-19937"
+        },
+        {
+          "label": "BLS oil and gas workers: duties and entry",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/oil-and-gas-workers.htm"
+        },
+        {
+          "label": "AKITA drilling contractor crew roles",
+          "href": "https://www.akita-drilling.com/careers/field-positions/"
+        },
+        {
+          "label": "Unit Drilling entry and field positions",
+          "href": "https://unitcorp.com/careers/opportunities/udc-job-opportunities/"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 national wages and pay methods",
+      "links": [
+        {
+          "label": "National pump operator wage table",
+          "href": "https://www.onetonline.org/link/localwages/53-7072.00"
+        },
+        {
+          "label": "National rotary drill operator wage table",
+          "href": "https://www.onetonline.org/link/localwages/47-5012.00"
+        },
+        {
+          "label": "BLS OEWS pay definition",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "U.S. Department of Labor overtime terms",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay"
+        }
+      ]
+    },
+    {
+      "id": "credentials",
+      "title": "Training and project authority",
+      "links": [
+        {
+          "label": "IADC WellSharp program",
+          "href": "https://iadc.org/accreditation/wellsharp/"
+        },
+        {
+          "label": "IADC accreditation handbook",
+          "href": "https://iadc.org/wp-content/uploads/2023/12/WSP-01_Handbook-SecondEd_rev8.pdf#page=19"
+        },
+        {
+          "label": "OSHA drilling work and training scope",
+          "href": "https://www.osha.gov/etools/oil-and-gas/drilling"
+        },
+        {
+          "label": "Texas well drilling permit overview",
+          "href": "https://www.rrc.texas.gov/about-us/faqs/oil-gas-faq/drilling-permit-application-faqs/"
+        },
+        {
+          "label": "Oklahoma well application documentation",
+          "href": "https://oklahoma.gov/content/dam/ok/en/occ/documents/og/okies/sop-external-user.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Public station and tour record examples",
+      "links": [
+        {
+          "label": "Philadelphia Water daily station records",
+          "href": "https://water.phila.gov/wp-content/uploads/files/Appendix-I-Implementation-of-the-Nine-Minimum-Controls-September-27-1995.pdf#page=49"
+        },
+        {
+          "label": "Chattanooga pump station logbooks and work orders",
+          "href": "https://chattanooga.gov/sites/default/files/resources/Pump_Station_Operations_Program_11-18-14_EPA_Review_Submittal.pdf#page=27"
+        },
+        {
+          "label": "Pason electronic drilling recorder overview",
+          "href": "https://pason.com/products/electronic-drilling-recorder-edr/"
+        },
+        {
+          "label": "Pason public Reporter description",
+          "href": "https://pason.com/products/downloads/"
+        }
+      ]
+    }
+  ]
+}

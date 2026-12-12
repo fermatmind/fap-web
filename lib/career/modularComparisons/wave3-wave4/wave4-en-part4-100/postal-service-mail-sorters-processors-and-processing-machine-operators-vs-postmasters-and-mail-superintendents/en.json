@@ -1,0 +1,577 @@
+{
+  "locale": "en",
+  "pairId": "postal-service-mail-sorters-processors-and-processing-machine-operators-vs-postmasters-and-mail-superintendents",
+  "shortTitle": "Postal Service Mail Sorters, Processors, and Processing Machine Operators vs. Postmasters and Mail Superintendents",
+  "title": "Postal Service Mail Sorters, Processors, and Processing Machine Operators vs. Postmasters and Mail Superintendents: Process a Batch or Manage the Service?",
+  "description": "Compare postal sorting and processing jobs with postmaster and superintendent roles, including work conditions, hiring, wage data and a paper dispatch handoff.",
+  "authorName": "FermatMind Editorial",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A processing crew finishes a batch, but the receiving office still needs to know what it can count on. The processing worker identifies what is ready and flags the discrepancies in the handoff. A postmaster or superintendent weighs those reports with staffing and service commitments. Choose postal processing if you want to work close to the flow of mail and its equipment or records. Look at management if you want to coordinate teams, decide how to handle uncertainties and explain what the unit can verify.",
+    "roleA": {
+      "badgeTitle": "Report what the batch record supports",
+      "riasecLabel": "Holland CRS",
+      "aliases": "Mail Sorter, Mail Processor, Processing Clerk, Processing Machine Operator",
+      "keywords": "Sorting equipment, batch sheet, container count, outbound dispatch"
+    },
+    "roleB": {
+      "badgeTitle": "Coordinate service and assign follow-up",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Postmaster, Mail Superintendent, Postal Operations Supervisor",
+      "keywords": "Operations report, shift handoff, service exception, staffing plan"
+    },
+    "riasecBoundaryNote": "The interest rankings differ even though both jobs involve process records and coordination. Use them to ask whether you prefer handling a defined batch or managing the people and service consequences around it. They do not measure hiring eligibility, technical authorization or leadership ability.",
+    "interviewBoundaryTitle": "Find out where processing ends and responsibility changes",
+    "interviewBoundaryQuestions": [
+      "Will I be assigned to processing equipment, manual sortation, mail handling or a combination?",
+      "Which staff and service decisions belong to the posted management role, and which ones stay with the processing facility?",
+      "What record changes hands when a dispatch discrepancy affects work downstream?"
+    ]
+  },
+  "topology": {
+    "title": "Trace a batch discrepancy from the plant to the receiving office",
+    "summary": "The processing team owns what its batch record can verify. A receiving team uses that record to decide which service expectations need review. The same reported discrepancy can appear in both places while its cause and actual dispatch status remain open.",
+    "ariaLabel": "A processing batch discrepancy informs receiving office service review without converting one record into the other",
+    "leftZoneTitle": "Processing and sortation",
+    "leftSteps": [
+      {
+        "title": "Identify the batch list",
+        "detail": "An assigned processor works with the current batch record, the operation label and the relevant count. Some jobs use automated equipment, while others involve manual preparation and classification. Ask which kinds of work the employer assigns to the posting."
+      },
+      {
+        "title": "Record the supported result",
+        "detail": "Give the next shift the expected and recorded totals with the units and time. A missing record, a count gap and a confirmed dispatch are different observations. Keep the record specific enough that a supervisor can compare its source."
+      },
+      {
+        "title": "Refer the discrepancy to processing supervision",
+        "detail": "A supervisor can decide how an exception should be recorded within the facility’s authority. A processor’s assignment to report a discrepancy does not authorize a new operating decision or a correction to the service status."
+      }
+    ],
+    "centerZoneTitle": "The shared handoff record",
+    "upperBridge": {
+      "title": "Plant report",
+      "line1": "Batch reference, count and discrepancy",
+      "line2": "Show what the record currently establishes"
+    },
+    "lowerBridge": {
+      "title": "Office review",
+      "line1": "Service consequence and next owner",
+      "line2": "Keep downstream decisions conditional until confirmed"
+    },
+    "rightZoneTitle": "Postal operations management",
+    "rightSteps": [
+      {
+        "title": "Review the effect on a service commitment",
+        "detail": "The receiving office can compare the plant handoff with its operations report and staffing coverage. It needs a separate record to tell whether work is delayed, still unconfirmed or has already reached the next stage."
+      },
+      {
+        "title": "Assign follow-up within the office’s scope",
+        "detail": "A postmaster can coordinate local service and staff within the office’s authority. A distribution supervisor or another designated official may own processing decisions. Check the reporting line in the actual vacancy."
+      },
+      {
+        "title": "Give the next team a reviewable decision",
+        "detail": "Identify which statement can be communicated, which status awaits the plant and who will update the next shift. Let the proper office keep its own decision record."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the workstation with the unit you would manage",
+    "summary": "The two roles respond to different kinds of errors. Look at what would interrupt your day, what records you can alter within your role and who confirms your work before it travels to another team.",
+    "roleAColumn": "Postal mail sorter, processor or operator",
+    "roleBColumn": "Postmaster or mail superintendent",
+    "expandButtonLabel": "Show three more dimensions: Approval, Entry route, Workplaces",
+    "collapseButtonLabel": "Hide Approval, Entry route, Workplaces",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core work product",
+        "roleA": "Prepared or classified mail and an accurate report of what the batch record supports. During a shift change, the next person needs the batch reference and scope. Records should preserve whether a discrepancy is open rather than absorb it into a completed total.",
+        "roleB": "A service plan, a staffing or issue decision within assigned authority, and a report that explains what the team still needs to verify. A larger manager assignment may span multiple functions. Read the posting to see which ones.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tool",
+        "dimension": "Working tools and documents",
+        "roleA": "Expect different mixes of manual sorting material, processing equipment and work logs across posted jobs. A batch sheet or count report helps another worker identify the affected work. Ask what records operators maintain and what maintenance owns.",
+        "roleB": "An operations report, staffing plan, service exception log and review notes can all be involved in deciding what another group should handle. Ask which metrics can be traced back to source records and where missing data are recorded.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Working conditions and points of friction",
+        "roleA": "Indoor processing can involve long periods of standing, repeat motions, equipment noise and work at hours when a facility needs staffing. The physical and scheduling demands differ by assignment. Ask about task rotation and how workload is shared on a busy shift.",
+        "roleB": "Management can involve interrupted schedules, staff or labor questions and pressures from different service functions. A day organized around several incomplete reports may feel less predictable than a defined processing assignment. Ask which offices and shifts the posting actually covers.",
+        "defaultVisible": true
+      },
+      {
+        "id": "record",
+        "dimension": "How you know the handoff is usable",
+        "roleA": "A reader can reconcile the figures, see the source and find the affected batch. A discrepancy stays open when the only observation is an incomplete or conflicting count, even if the team has finished another part of its assignment.",
+        "roleB": "The decision says what can proceed, who has to confirm an open record and whether any downstream communication has authorization. People can tell which issues require an update from another facility rather than a new assumption.",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "Approval",
+        "roleA": "Work within the posted and trained sorting or processing duties. Report a machine or record issue to the designated supervisor, and let the assigned authority decide any correction or change outside your permissions.",
+        "roleB": "Direct local work under assigned restrictions and escalate plant issues to the responsible office. Authority to arrange staffing or respond about service is separate from control over a machine, dispatch operation or formal posting decision.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry route",
+        "roleA": "Look for the vacancy itself. USPS lists test 476 for Mail Processing Clerk and its Postal Support Employee counterpart. It lists 475 for Mail Handler and Mail Handler Assistant. The occupational label covers multiple kinds of work and does not choose the hiring exam for you.",
+        "roleB": "Check whether the management posting falls under the nonbargaining appointment process. The area of consideration and vacancy qualifications govern entry. Under the applicable process the selecting official or committee evaluates the stated requirements and selection moves through higher-level approval.",
+        "defaultVisible": false
+      },
+      {
+        "id": "site",
+        "dimension": "Workplaces",
+        "roleA": "Assignments can include plants, distribution facilities or mail preparation within another postal unit. This group also includes sorters and processors working for USPS contractors. The 475 and 476 exams and appointment pay schedules cited here apply to the named USPS jobs. Ask how much of the assignment is manual sortation, recordkeeping or equipment-based work and which hours are posted.",
+        "roleB": "A postmaster can coordinate a local office and customer service. A mail superintendent or operations supervisor may have oversight of a particular operation. Ask about the worksite, shifts and scope before assuming the position covers a specific facility.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "An outstanding batch question reaches the next office",
+    "summary": "In this practice incident, a processing report shows a batch marked ready on the preparation sheet. The receiving office’s planned workload includes that batch, but the receipt field stays empty. The two teams need to tell each other which stage still lacks evidence.",
+    "triggerLabel": "Receipt status unresolved: ",
+    "triggerBody": "The preparation sheet names practice batch V6, with a ready status. The receiving office has a planning entry under the same name. There is no verified dispatch or receipt record on either side.",
+    "triggerCaveat": "This paper case assigns example record owners. An actual postal facility uses the applicable organization, local assignment and approval procedures.",
+    "rows": [
+      {
+        "stage": "Keep preparation and dispatch evidence separate",
+        "roleLabel": "Mail processor",
+        "tone": "roleA",
+        "verifiedFacts": "The V6 preparation sheet has a ready entry.",
+        "openGaps": "Dispatch has no verified record and receipt remains unconfirmed.",
+        "actionAndApproval": "The processor records the open status. The processing shift supervisor approves any correction to the processing record and the processing records clerk enters it."
+      },
+      {
+        "stage": "Preserve the downstream dependency",
+        "roleLabel": "Postal manager",
+        "tone": "roleB",
+        "verifiedFacts": "V6 appears on the office’s plan.",
+        "openGaps": "Timing and receipt of the batch are still unknown.",
+        "actionAndApproval": "The assigned postal manager determines whether to authorize a local service update. The office coordinator posts the approved update."
+      },
+      {
+        "stage": "Keep the report readable for both shifts",
+        "roleLabel": "Postal manager",
+        "tone": "roleB",
+        "verifiedFacts": "Both documents identify V6, with separate preparation and planning entries.",
+        "openGaps": "A verified dispatch or receipt may still need to come from its responsible unit.",
+        "actionAndApproval": "Leave an owner and a source for each open question. Record any approval in its own system of record only when the responsible office confirms it."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What makes the issue ready for review or closure?",
+    "recoveryAcceptanceCriteria": "The processing and receipt entries identify the batch, their source and the date of confirmation. Service communication reflects the decision the office actually approved. Any stage that still lacks evidence remains open with a named owner.",
+    "defenseLayerNote": "Preparation, dispatch and receipt are different milestones. A planning record can rely on an expectation while an actual service update needs evidence appropriate to the claim."
+  },
+  "payAndCerts": {
+    "title": "Compare rates, appointment categories and entry requirements",
+    "summary": "A much larger occupation median can reflect a different role, not the terms of a move between jobs. Read the management classification and the processing craft terms before assuming how your own pay, hours or benefits would change.",
+    "salaryHeading": "What the annual national wage distributions cover",
+    "salaryBody": "The management group’s 10th percentile, $85,090 a year, exceeds the processing group’s 90th percentile by $9,810. BLS May 2025 national OEWS publishes separate detailed rows, SOC 43-5053 for postal mail sorting, processing and machine operation, and SOC 11-9131 for postmasters and mail superintendents. Annual wages at P10/P25/P50/P75/P90 are $45,530/$48,880/$58,470/$75,030/$75,280 for processing and $85,090/$90,650/$96,660/$102,960/$111,740 for management. The same period, U.S. scope and annual units support a $38,190 difference between the published medians. OEWS measures gross straight-time pay for covered employees, excluding overtime premiums, shift differentials and employer benefit costs. Its rows do not isolate a PSE clerk, a machine assignment or an individual postmaster grade.\n\nProcessing pay depends on the posted appointment and pay schedule. Ask for the regular rate, guarantee of hours, applicable night or overtime terms and whether the vacancy follows a Postal Support Employee or career scale. For management, check the posted nonbargaining grade, salary or hourly range, workweek and actual offer. USPS salary rules include grades and pay ranges as well as hourly examples for certain part-time postmasters. Verify any pay adjustments and benefits by the actual appointment and governing terms.\n\nCompare same-market openings with a budget for ordinary and lean months. Write down the base rate or pay period amount, paid hours, predictable additions, extra duties and any commute costs or training time. Ask which responsibilities are within the role on day one and which could change only after a selection, classification or pay decision. Compare benefits separately and keep uncertain upgrades or premiums out of guaranteed income. For a cross-level move, compare the scope and hours as well as the gross amount.",
+    "certs": [
+      {
+        "name": "Processing clerk or mail handler assessment",
+        "officialScope": "USPS puts Mail Processing Clerk and PSE Mail Processing Clerk in Virtual Entry Assessment 476. Mail Handler and Mail Handler Assistant are in assessment 475. A broad occupational profile can list both kinds of title, so start with the employer’s announcement.",
+        "workplaceBoundary": "A successful assessment does not determine your equipment assignment, permanent status or pay grade. Employment, training and assigned responsibilities have their own steps.",
+        "verificationTips": "Read the job title and posted position, confirm the official assessment invitation and ask which work and shift you would actually start with.",
+        "officialLinks": [
+          {
+            "label": "USPS processing and handling careers",
+            "href": "https://about.usps.com/careers/career-opportunities/"
+          },
+          {
+            "label": "USPS official exam table",
+            "href": "https://about.usps.com/careers/how-to-apply/exams.htm"
+          }
+        ]
+      },
+      {
+        "name": "Postal management eligibility and selection",
+        "officialScope": "The April 2026 USPS employment handbook describes nonbargaining selection for most postmaster and other covered positions. Each announcement defines its area of consideration and qualifications, including job-relevant knowledge, skills and abilities.",
+        "workplaceBoundary": "Some vacancies can expand to career bargaining employees, a larger area or an external announcement under the stated rules. Temporary experience and eligibility for a particular opening are separate. Higher-level review and approval apply under the covered process before a selection is announced.",
+        "verificationTips": "Check applicant eligibility, appointment, grade and position scope. Take work examples against the individual criteria and confirm if a supervisor-specific process applies to the posted title.",
+        "officialLinks": [
+          {
+            "label": "USPS April 2026 handbook",
+            "href": "https://about.usps.com/handbooks/el312/el312tlr.htm"
+          },
+          {
+            "label": "USPS scope of nonbargaining positions",
+            "href": "https://about.usps.com/handbooks/el312/el312c7_018.htm"
+          },
+          {
+            "label": "USPS eligibility and selection",
+            "href": "https://about.usps.com/handbooks/el312/el312c7_020.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask what sets the terms of the next assignment",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Assigned work",
+        "question": "What does the job put me in charge of during a seasonal or short-staffed shift?"
+      },
+      {
+        "label": "Pay terms",
+        "question": "What pay table, grade, work hours and eligible premiums will be confirmed on the offer?"
+      },
+      {
+        "label": "Eligibility",
+        "question": "What proof shows that my current employment status and experience qualify for this vacancy?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a dispatch handoff worksheet",
+    "summary": "Complete either a processing variance note or an office handoff. Use only the figures and decision roles on this paper.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Optional report examples: ",
+    "publicLinks": [
+      {
+        "label": "USPS OIG processing and logistics records",
+        "href": "https://www.uspsoig.gov/sites/default/files/reports/2025-09/25-067-r25.pdf#page=9",
+        "note": "See the purpose of comparing processing and transport records."
+      },
+      {
+        "label": "USPS OIG historical processing variance review",
+        "href": "https://www.uspsoig.gov/sites/default/files/reports/2023-01/NO-AR-17-010.pdf#page=2",
+        "note": "See the distinction between a reported measure and a management conclusion."
+      }
+    ],
+    "factSummaryHeading": "Shift worksheet: ",
+    "factSummary": "Training worksheet T6, revision 3 at 18:35 local. The plan lists 20 containers for group Q, 24 for R and 20 for S. The preparation counts are Q 20, R 24 and S 16. These are counts of containers prepared. No dispatch or receipt record is attached.\n\nThe reason for the S gap and the eventual arrival time are unknown. The packet has no approved action or service message.\n\nThe processor logs the count gap now. The processing shift supervisor approves any count correction, and the processing records clerk enters it. The superintendent approves a receiving-office service update, and the office coordinator enters it. The superintendent can log a pending service dependency now.",
+    "taskA": {
+      "title": "Processing count variance note",
+      "instruction": "Give expected and observed totals, locate the discrepancy, and identify the count decision and approved-record roles."
+    },
+    "taskB": {
+      "title": "Receiving-office service dependency note",
+      "instruction": "State the totals and what the office still cannot establish. Identify the decision and posting roles for any service update."
+    },
+    "rubricTitle": "Check that your figures and decision match the source",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "For your chosen track, meet both common checks and both checks for your role.",
+    "rubricItems": [
+      "Both: Give T6, revision 3 and local time. Report 60 prepared containers out of 64 planned.",
+      "Both: Preserve the four-container gap and treat dispatch, receipt, the cause and arrival time as unknown.",
+      "Track A: Log the processing variance now, with S at 16 against 20 and the matching groups unchanged.",
+      "Track A: Identify processing shift supervisor approval and posting by the processing records clerk.",
+      "Track B: Log a pending service dependency and keep any service update unauthorized at snapshot time.",
+      "Track B: Identify superintendent approval and subsequent entry by the office coordinator."
+    ],
+    "sampleAnswerALabel": "Processing note sample: ",
+    "sampleAnswerA": "T6 revision 3 at 18:35 local. We recorded 60 prepared containers against a plan for 64. Q and R match their planned counts. S is 16 against 20, leaving a gap of four. I am documenting that preparation variance. The reason for the gap is unknown. There is no dispatch or receipt evidence and no arrival time. The processing shift supervisor decides any count correction, and the processing records clerk enters the approved change. This note carries the observed counts to the next shift.",
+    "sampleAnswerBLabel": "Office note sample: ",
+    "sampleAnswerB": "I am entering a pending service dependency for T6 revision 3, 18:35 local. The worksheet supports 60 prepared of 64 planned containers, four short. It supplies no reason for the gap and no evidence of dispatch, receipt or arrival time. I cannot give a confirmed service update from these figures. The superintendent approves the receiving-office update. The office coordinator enters it after that approval. The current entry keeps any service message pending and tells the next shift what evidence is still missing."
+  },
+  "checklist": {
+    "title": "Check whether the responsibility feels like a fit",
+    "summary": "Choose an example that demonstrates how you handle records and choose the work conditions you still need to check. A similar job title can have a different daily routine at another site.",
+    "skillsHeading": "Show a skill with one specific example",
+    "skillsOptions": [
+      {
+        "id": "variance",
+        "label": "Tie a count discrepancy to its source",
+        "summary": "Write one note that shows the expected unit, actual count, time and source.",
+        "interviewQuestions": [
+          "Which processing report supports a discrepancy the next shift can verify?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "downstream",
+        "label": "Carry an unresolved fact into a service decision",
+        "summary": "Explain what a separate team needs to know about a gap without treating it as confirmed.",
+        "interviewQuestions": [
+          "Who checks which information can go in a service update?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "records",
+        "label": "Keep a review decision separate from the original observation",
+        "summary": "Use a simple record with an observation, the person with approval authority and a later entry.",
+        "interviewQuestions": [
+          "How do you keep a pending observation separate from an approved correction?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Check the site and the workload",
+    "conditionsOptions": [
+      {
+        "id": "physical",
+        "label": "Work a processing shift on your feet",
+        "summary": "Ask about task rotation, assignment hours and the balance of handling, standing and record work.",
+        "interviewQuestions": [
+          "What repetitive activity takes up the most time in this assignment?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "decisions",
+        "label": "Handle questions from several teams",
+        "summary": "Consider how you feel when staff, service and facility concerns all need replies on the same day.",
+        "interviewQuestions": [
+          "Which decisions stay with the unit and which are referred to a different facility?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "reporting",
+        "label": "Make time for complete records during a shift change",
+        "summary": "Ask how handoffs fit in the schedule and who reviews an incomplete report.",
+        "interviewQuestions": [
+          "When and where would I learn how the next shift reads a report?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Can I see a practice example of the work document I would own?",
+      "What change in responsibilities is expected after training or appointment?"
+    ],
+    "crossTrackNote": "A strong count or handoff example can help on either path. Your preference for a repeated processing rhythm or several unresolved management decisions requires a separate check.",
+    "offlinePrintHint": "Keep one paper example and one question about workload for the interview."
+  },
+  "faqs": [
+    {
+      "id": "operations",
+      "question": "Does a postmaster run the postal sorting equipment?",
+      "answer": "The roles cover different work. A processor may work with sorting equipment or manual assignments. A postmaster typically coordinates an office or service function, and a superintendent or other manager may have oversight duties in a processing or distribution operation. Check the actual posting for staff, equipment and facility ownership before assuming that a title confers a learning or operating assignment."
+    },
+    {
+      "id": "exams",
+      "question": "Is the mail handler test the same as the processing clerk test?",
+      "answer": "No. USPS lists assessment 475 for the named Mail Handler positions and 476 for the named Mail Processing Clerk positions. The broad occupation can include reported examples from both. A job title and the official exam invitation determine which assessment applies. Management eligibility comes from the specific vacancy and relevant selection process."
+    },
+    {
+      "id": "pay",
+      "question": "How should I compare pay if I want to move into postal management?",
+      "answer": "List your actual straight-time rate, guaranteed hours, step or grade, eligible premiums and benefits, then write the offered management pay terms alongside them. Ask which duties and appointment changes determine eligibility for adjustments. If an opening is mostly routine count entry or short relief assignments, find out when you would gain supervised exposure to core processing or documented responsibility for a service decision. Compare same-city terms at similar levels where possible, and show the effect of commute, schedule and variable pay separately. A posted range and actual starting pay can differ."
+    },
+    {
+      "id": "entry",
+      "question": "Can processing experience qualify me for a postmaster or superintendent role?",
+      "answer": "It can give you evidence of knowing the operation and communicating under pressure. Eligibility depends on the area of consideration and the qualifications stated by the vacancy, including whether your employment category is covered. Show evidence of any management duties you actually held. The selection record and required approvals are separate from the experience you present."
+    },
+    {
+      "id": "automation",
+      "question": "Can software or AI tell a manager whether mail was dispatched in 2026?",
+      "answer": "Equipment and reporting systems can record processing counts and logistics events. A comparison tool can flag a difference between records. Its output needs someone to check the scope, time and source, particularly when dispatch or receipt evidence is absent. USPS OIG audits document distinct reporting and oversight issues. Their observations give no defensible adoption or replacement rate for AI."
+    },
+    {
+      "id": "fit",
+      "question": "What can make these jobs feel wrong after a few months?",
+      "answer": "For processing, pay attention to how your body responds to repetitive work and irregular shift hours. For management, notice whether unclear status and cross-team escalation routinely interrupt time you expected to spend with your own staff. Ask where the pace or authority problem comes from, and compare the conditions of the individual site before deciding about the whole occupation."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build a processing evidence log or a receiving-office brief",
+    "summary": "Read a public audit for the kinds of records people review. Make your own safe paper set with invented mail groups and a reader who can check it.",
+    "tracks": [
+      {
+        "id": "processor",
+        "title": "Verify the processing record",
+        "badge": "Processing",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the processing logistics report to define separate paper columns for planned, prepared and documented transfer status. Create a batch register with invented identifiers and no destinations."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create two dated count reports. Change one expected total and show why the two versions cannot simply be combined. Make every quantity traceable to a paper source."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Design an exception note with a different evidence gap in each of three rows. Ask another reader to mark which entries require a supervisor’s decision."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Submit a corrected copy and a change record for one approved paper decision. Preserve one unresolved issue and identify who is expected to review it."
+          }
+        ]
+      },
+      {
+        "id": "superintendent",
+        "title": "Coordinate a downstream service review",
+        "badge": "Management",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the variance review for the difference between a total and a performance comparison. Draft a receiving-office report that labels the period, units and limits of its data."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a decision brief with one known preparation count and one unknown receipt state. Include the owner for each issue and leave the unresolved report explicitly pending."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Build a follow-up register with two office decisions and one request back to the processing facility. Give each its own source and approving office."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Have a reader explain what can be included in a service update from your binder. Improve any statement that confuses a count with an actual outcome."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupations and actual USPS hiring categories",
+      "links": [
+        {
+          "label": "O*NET Postal Service processing occupations",
+          "href": "https://www.onetonline.org/link/details/43-5053.00"
+        },
+        {
+          "label": "O*NET Postmasters and Mail Superintendents",
+          "href": "https://www.onetonline.org/link/details/11-9131.00"
+        },
+        {
+          "label": "BLS Postal Service Workers",
+          "href": "https://www.bls.gov/ooh/office-and-administrative-support/postal-service-workers.htm"
+        },
+        {
+          "label": "USPS career opportunities",
+          "href": "https://about.usps.com/careers/career-opportunities/"
+        },
+        {
+          "label": "USPS VEA job groups",
+          "href": "https://about.usps.com/careers/how-to-apply/exams.htm"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "Wages and selection",
+      "links": [
+        {
+          "label": "National postal processing wages",
+          "href": "https://www.onetonline.org/link/localwages/43-5053.00"
+        },
+        {
+          "label": "National postmaster and superintendent wages",
+          "href": "https://www.onetonline.org/link/localwages/11-9131.00"
+        },
+        {
+          "label": "BLS May 2025 technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "USPS bargaining pay administration",
+          "href": "https://about.usps.com/manuals/elm/html/elmc4_010.htm"
+        },
+        {
+          "label": "USPS nonbargaining salary rules",
+          "href": "https://about.usps.com/manuals/elm/html/elmc4_001.htm"
+        },
+        {
+          "label": "APWU Postal Support Employee pay scales",
+          "href": "https://apwu.org/pay-scales/postal-support-employees/"
+        },
+        {
+          "label": "USPS April 2026 selection handbook",
+          "href": "https://about.usps.com/handbooks/el312/el312tlr.htm"
+        },
+        {
+          "label": "USPS nonbargaining selection rules",
+          "href": "https://about.usps.com/handbooks/el312/el312c7_020.htm"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Processing and report examples",
+      "links": [
+        {
+          "label": "USPS OIG processing and logistics review",
+          "href": "https://www.uspsoig.gov/sites/default/files/reports/2025-09/25-067-r25.pdf#page=9"
+        },
+        {
+          "label": "USPS OIG processing variance review",
+          "href": "https://www.uspsoig.gov/sites/default/files/reports/2023-01/NO-AR-17-010.pdf#page=2"
+        }
+      ]
+    }
+  ],
+  "tools": {
+    "title": "Pick a next step for the job you are considering",
+    "summary": "Explore interests or work settings, compare a related job or keep an interview question about pay and assignments.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Explore your work interests",
+        "description": "Compare your interest pattern across work activities.",
+        "purposeHint": "Use if processing and management are only two of several work options.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Compare your preferred work setting",
+        "description": "Explore preferences connected to work activities, style and conditions.",
+        "purposeHint": "Use if a predictable station or a more varied management day matters to you.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two other roles",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Try a different pair",
+        "description": "Compare two occupations if a job ad uses a different title.",
+        "purposeHint": "Use to compare an actual mail handler, clerk or delivery job named in the vacancy.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "tone": "neutral",
+        "title": "Keep an interview checklist",
+        "description": "Save the conditions, pay terms and approval questions you want to clarify.",
+        "purposeHint": "Use to record the appointment, facility and scope details you want to confirm.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Postal Service Mail Sorters, Processors, and Processing Machine Operators",
+        "href": "/en/career/jobs/postal-service-mail-sorters-processors-and-processing-machine-operators"
+      },
+      {
+        "label": "Postmasters and Mail Superintendents",
+        "href": "/en/career/jobs/postmasters-and-mail-superintendents"
+      }
+    ]
+  }
+}

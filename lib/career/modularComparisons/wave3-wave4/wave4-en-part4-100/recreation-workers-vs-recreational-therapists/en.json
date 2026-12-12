@@ -1,0 +1,534 @@
+{
+  "locale": "en",
+  "pairId": "recreation-workers-vs-recreational-therapists",
+  "shortTitle": "Recreation Workers vs. Recreational Therapists",
+  "title": "Recreation Workers vs. Recreational Therapists: Run a Program or Join a Care Team?",
+  "description": "Compare U.S. recreation workers and recreational therapists by daily work, credentials, pay and a paper exercise about program and referral records.",
+  "authorName": "FermatMind Editorial",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "One employee gets a community class ready and helps participants find their place in it. Another works on a care team, where there is a professional reason for each referral and a record of the service. Choose recreation work if you want to help deliver group programs in parks, camps or other settings. Choose recreational therapy if you want to take on professional responsibilities related to assessment, care plans and follow-up. The same building or activity name can appear on both sides. Ask whose goals, documents and decisions the vacancy gives you.",
+    "roleA": {
+      "badgeTitle": "Make the program ready for its participants",
+      "riasecLabel": "Holland SER",
+      "aliases": "Recreation Worker, Recreation Aide, Recreation Leader",
+      "keywords": "Activity roster, session calendar, inclusion request, program supervisor"
+    },
+    "roleB": {
+      "badgeTitle": "Document a goal-based service within a care team",
+      "riasecLabel": "Holland SIR",
+      "aliases": "Recreational Therapist, Recreation Therapist, Therapeutic Recreation Specialist",
+      "keywords": "Referral, assessment, care plan, progress note"
+    },
+    "riasecBoundaryNote": "The interests in both profiles begin with S. The supporting letters give you questions about leading activities, working with a team and interpreting records. Interest is separate from competence, clinical authorization and the conditions of the job.",
+    "interviewBoundaryTitle": "Ask what you are being hired to own",
+    "interviewBoundaryQuestions": [
+      "Is this opening responsible for an activity roster, a professional service record or both under separate assignments?",
+      "Who reviews an inclusion request or referral, and who can change the documented status?",
+      "Which education, credentials and duties have to be in place before any independent work?"
+    ]
+  },
+  "topology": {
+    "title": "Follow two kinds of intake when programs share a location",
+    "summary": "A schedule can contain both general activities and professional services. That makes the request type and record owner important. Enrollment is evidence for an activity record, while a referral belongs to the relevant service team.",
+    "ariaLabel": "Community program registration compared with a recreational therapy referral at their respective handoffs",
+    "leftZoneTitle": "Community program",
+    "leftSteps": [
+      {
+        "title": "Read the program request",
+        "detail": "Identify the class or session and the record that confirms enrollment. Check the times and spaces assigned by the site. When another office handles inclusion requests, document the routing rather than guessing what it approved."
+      },
+      {
+        "title": "Prepare the assigned activity",
+        "detail": "Use the activity roster, session calendar and supplies list to coordinate the class. A recreation worker can explain program logistics within the assignment and help the supervisor see which confirmation is pending."
+      },
+      {
+        "title": "Hand off changes and attendance",
+        "detail": "Record the outcome of the program and its open administrative items. If a change needs permission, find the designated reviewer and wait to record it as approved."
+      }
+    ],
+    "centerZoneTitle": "One schedule, two record purposes",
+    "upperBridge": {
+      "title": "Community program",
+      "line1": "Activity roster, space and inclusion routing",
+      "line2": "Keep the program decision with its designated owner"
+    },
+    "lowerBridge": {
+      "title": "Professional service",
+      "line1": "Referral and review status",
+      "line2": "Keep clinical decisions with the responsible team"
+    },
+    "rightZoneTitle": "Recreational therapy service",
+    "rightSteps": [
+      {
+        "title": "Check the referral record",
+        "detail": "A clinic or facility can have a designated referral path. Verify which paperwork shows the assigned service and whether an administrative review still remains open. A community enrollment record does not establish a professional referral."
+      },
+      {
+        "title": "Keep professional documentation with the team",
+        "detail": "The therapist’s assigned duties can include assessment, care planning and documentation. The treatment plan and progress notes serve a different purpose from an attendance sheet. Access and sign-off follow the facility’s rules."
+      },
+      {
+        "title": "Return a clear review status",
+        "detail": "Refer missing administrative information to the designated clinician or intake team. A scheduling acknowledgment and the professional decision need their own records. Ask the employer who can mark each step complete."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you deliver and the people who review it",
+    "summary": "Both jobs can involve planning and leading groups. Their daily tools, sense of responsibility and entry costs become clearer when you look at what the worker actually gives the next person.",
+    "roleAColumn": "Recreation worker",
+    "roleBColumn": "Recreational therapist",
+    "expandButtonLabel": "Show three more dimensions: Approval, Entry path, Work settings",
+    "collapseButtonLabel": "Hide Approval, Entry path, Work settings",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Main work product",
+        "roleA": "A usable program running at the agreed time and place, with activity materials, an attendance record and an explanation of unresolved participation or schedule issues. The scope varies across recreation aide, leader and program assignments.",
+        "roleB": "A professional service tied to a referral or assigned caseload, with a documented plan and review under the applicable workplace and credential rules. The record needs to be understandable to the care team. Simply confirming presence does not capture its professional purpose.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and records",
+        "roleA": "A session calendar, registration or check-in tool, activity roster, equipment list and contact point for inclusion requests. A municipal program can split intake, customer service and delivery across more than one employee.",
+        "roleB": "A referral and scheduling status, the site’s clinical documentation and authorized team records. A therapist may have care-planning and progress documentation duties. Ask which materials are separate from the general program records and who can see them.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Working conditions and tradeoffs",
+        "roleA": "Leading a group can mean standing, setup and repeated interruptions. Camps and community programs can have seasonal, evening or weekend hours. If you rely on stable weekly hours, ask what changes outside the busiest season.",
+        "roleB": "Depending on the setting, the day can mix group contact, individual appointments, staff coordination and documentation. Some roles have standing and physical activity; the emotional demands can include communicating about progress and balancing a caseload. Ask what time is built in for writing records.",
+        "defaultVisible": true
+      },
+      {
+        "id": "review",
+        "dimension": "What a solid handoff shows",
+        "roleA": "The next person can see which session ran, what the roster says, who owns an inclusion or schedule question and whether any changes were approved. Keep a participant request with the proper office and free of unnecessary details.",
+        "roleB": "The next member of the authorized team can trace the referral, documented professional decision and any follow-up to its appropriate record. A schedule entry cannot stand in for a completed review. An open file should make the next official action identifiable.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Approval",
+        "roleA": "A worker leads the assigned program and routes out-of-scope requests. The program manager or designated inclusion team handles approvals under local procedures. Leading a group or supporting accessibility does not give independent clinical authority.",
+        "roleB": "Professional judgment sits within the therapist’s assigned scope. State requirements, national certification and facility work permissions are distinct. Where a site requires provider or team review, the therapist follows that process before indicating a decision is complete.",
+        "defaultVisible": false
+      },
+      {
+        "id": "education",
+        "dimension": "Entry path",
+        "roleA": "A city aide can be an entry role. San Diego lists a Recreation Aide option with no prior experience and age 15½ or older. Its leader role uses its own experience or education requirements. Read the current listing and confirm any age, safety training or screening conditions.",
+        "roleB": "BLS describes a bachelor’s degree as typical. National certification requires specified education, professional experience and passing the exam. Depending on the setting, check state permission and employer grade. A supervised placement can affect both eligibility and finances.",
+        "defaultVisible": false
+      },
+      {
+        "id": "sites",
+        "dimension": "Work settings",
+        "roleA": "Outdoor programs, camps, recreation centers, after-school assignments and facilities serving older adults can organize the work differently. Check who attends, whether the work is seasonal and how the agency handles program support.",
+        "roleB": "The assignment can sit in a hospital, rehabilitation program, residential facility or community setting. A named local program can use a CTRS for inclusion work, as San Francisco illustrates. Read the actual purpose and scope before relying on the building or title.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A revised room calendar creates two follow-ups",
+    "summary": "In this practice incident, a community workshop and a therapist-led service both appear on a shared building calendar. The latest calendar moves the shared room out of service for that afternoon. The recreation office can plan a location change, while the service team has a separate administrative referral question.",
+    "triggerLabel": "New calendar version: ",
+    "triggerBody": "The new calendar has the room unavailable. A site administrator has proposed another room, with no approval yet. A separate referral record appears in the service team’s queue but has no readiness decision.",
+    "triggerCaveat": "The approvals are assigned here for document practice. A real site uses the rules and official responsibilities for the applicable work.",
+    "rows": [
+      {
+        "stage": "Preserve the program change request",
+        "roleLabel": "Recreation worker",
+        "tone": "roleA",
+        "verifiedFacts": "The latest calendar identifies the unavailable room. A possible alternate is on the planning note.",
+        "openGaps": "Room approval and any participant message are pending.",
+        "actionAndApproval": "The worker logs the issue. The program supervisor approves a schedule change, and the program coordinator enters and communicates it once approved."
+      },
+      {
+        "stage": "Keep service review in its own record",
+        "roleLabel": "Recreational therapist",
+        "tone": "roleB",
+        "verifiedFacts": "The service team has a referral in its queue.",
+        "openGaps": "Administrative review status is open. The shared calendar does not resolve that status.",
+        "actionAndApproval": "The therapist documents the missing review status and sends it to the designated service lead, who decides administrative readiness. The intake coordinator records the approved status."
+      },
+      {
+        "stage": "Give each team only the relevant update",
+        "roleLabel": "Recreation worker",
+        "tone": "roleA",
+        "verifiedFacts": "The room decision is relevant to site logistics, and the referral update has a different owner.",
+        "openGaps": "No completed approval appears in either record.",
+        "actionAndApproval": "Route the schedule update through the approved program channel and keep the service record with the authorized team."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What would let the desks mark their records ready?",
+    "recoveryAcceptanceCriteria": "The changed location has a dated approval and an authorized communication. The separate service record identifies its disposition and approving role. Attendance and completed services still require their own records when they occur.",
+    "defenseLayerNote": "A room reservation, an administrative review and delivery of a service describe different stages. Keep the support for each stage in its own record."
+  },
+  "payAndCerts": {
+    "title": "Compare wages, training costs and professional entry",
+    "summary": "A seasonal recreation job and a professional therapy vacancy use different hiring thresholds and schedules. Read the national data, then price the paid time, training and credentialing needed to reach the job you want.",
+    "salaryHeading": "Annual U.S. wages and the income you can actually plan around",
+    "salaryBody": "Recreation workers’ 90th percentile is $50,410 a year, just above the $50,240 25th percentile for recreational therapists. BLS May 2025 U.S. OEWS reports separate detailed SOCs, 39-9032 and 29-1125. In 10th, 25th, 50th, 75th and 90th percentile order, annual data are $27,600/$31,780/$36,560/$43,470/$50,410 for recreation workers and $40,990/$50,240/$61,960/$79,930/$100,420 for recreational therapists. The same national release and USD per year units support a $25,400 difference between the published medians. These are covered employees’ gross straight-time wages. They omit overtime premiums, shift differentials and employer benefit costs, and do not establish a salary difference for particular local roles.\n\nFor general recreation, ask whether the rate is hourly or salaried and how many weeks and hours the employer guarantees. Check whether setup, documentation and required training are paid. For a therapist offer, check salary or hours, full-time or part-time status, benefits, any confirmed premiums and what the employer requires during credentialing. A formal grade can depend on the vacancy’s education and experience rules. Ask whether a supervised period is paid, when you can start and which additional expenses the employer covers.\n\nFor two realistic local paths, total guaranteed pay, optional extras and costs separately. For a therapy degree, include tuition net of grants, borrowing costs, placement time, exam fees and any unpaid period before eligibility. For a recreation job, include seasonal gaps, changing weekly hours and any required training. Compare the first five years using written dates and plausible lean and ordinary cases, leaving future rates for unconfirmed roles open. Keep actual cash and benefit eligibility in separate lines.",
+    "certs": [
+      {
+        "name": "Recreation program hiring and workplace training",
+        "officialScope": "Employers set requirements for the actual recreation job. San Diego lists a recreation aide position for applicants at least 15½ years old with no experience needed, while the recreation leader roles have separate thresholds.",
+        "workplaceBoundary": "First aid or other required training can matter for the assignment, depending on the employer. A workplace training record or inclusion assignment has a different purpose from a health profession credential.",
+        "verificationTips": "Check minimum age, education or experience, and safety training in the current posting. Ask which paperwork the employer needs before your first paid shift.",
+        "officialLinks": [
+          {
+            "label": "City of San Diego recreation job examples",
+            "href": "https://www.sandiego.gov/parks-and-recreation-employment/jobs"
+          },
+          {
+            "label": "BLS recreation worker entry information",
+            "href": "https://www.bls.gov/OOH/personal-care-and-service/recreation-workers.htm"
+          }
+        ]
+      },
+      {
+        "name": "Certified Therapeutic Recreation Specialist",
+        "officialScope": "The National Council for Therapeutic Recreation Certification requires specified academic preparation, qualifying professional experience and a passed examination. Experience can follow an accepted academic internship or a qualifying paid professional route.",
+        "workplaceBoundary": "NCTRC confirms professional eligibility before an applicant registers for its exam. Award of the credential and professional employment are additional decisions. A VA therapist posting, for example, states its usual degree and CTRS requirements and describes limited exceptions for certain temporary entry appointments.",
+        "verificationTips": "Before enrolling, have the program explain how transcripts and experience verification will match NCTRC standards and ask when the employer expects certification.",
+        "officialLinks": [
+          {
+            "label": "NCTRC professional certification path",
+            "href": "https://nctrc.org/how-to-become-a-ctrs/path-to-professional-certification/"
+          },
+          {
+            "label": "VA recreational therapist vacancy requirements",
+            "href": "https://www.usajobs.gov/job/895092400"
+          }
+        ]
+      },
+      {
+        "name": "State practice permission",
+        "officialScope": "Check the state scope that applies to the work. Utah’s division lists separate requirements for its therapeutic recreation specialist license, with transcripts, practicum and certification in the application route. North Carolina uses a state license and defines qualifying education, credentials and experience.",
+        "workplaceBoundary": "National certification is distinct from state permission, and state exceptions or different pathways can apply. The employer also has to confirm the scope of the assignment and who may sign the professional record.",
+        "verificationTips": "Check the state board information for the exact title, applicable exception and status before accepting an assignment or assuming a credential transfers.",
+        "officialLinks": [
+          {
+            "label": "Utah DOPL therapeutic recreation specialist",
+            "href": "https://dopl.utah.gov/wp-content/uploads/2024/12/therapeutic-recreation-specialist.pdf#page=5"
+          },
+          {
+            "label": "North Carolina board rules and laws",
+            "href": "https://www.ncbrtl.org/rtpages/rules_and_laws.html"
+          },
+          {
+            "label": "North Carolina Recreational Therapy Licensure Act",
+            "href": "https://www.ncleg.gov/enactedlegislation/statutes/html/bychapter/chapter_90c.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask who pays for training and what you are cleared to do",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Paid time",
+        "question": "Which scheduled hours, preparation time or orientation will be paid, and how long is the appointment?"
+      },
+      {
+        "label": "Credential",
+        "question": "What exact credential and evidence must be verified before this job begins?"
+      },
+      {
+        "label": "Decision scope",
+        "question": "Who approves a program change, a referral review or an update to a professional record?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a program intake and referral sheet",
+    "summary": "Choose a program or service handoff. Use only the paper and write your record without proposing clinical actions.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Optional record examples: ",
+    "publicLinks": [
+      {
+        "label": "Raleigh Parks inclusion request overview",
+        "href": "https://raleighnc.gov/parks-and-recreation/services/specialized-recreation-and-inclusion-services/inclusion-and-medical",
+        "note": "Read for the difference between activity registration and inclusion follow-up."
+      },
+      {
+        "label": "VA Minneapolis recreational therapy referrals",
+        "href": "https://www.va.gov/minneapolis-health-care/health-services/recreation-and-creative-arts-therapy/",
+        "note": "Read for who can refer and where the service sits."
+      }
+    ],
+    "factSummaryHeading": "Training intake sheet: ",
+    "factSummary": "Intake sheet H3, revision 2 at 11:30 local. Of four entries, G1 and G2 have the program desk as their assigned destination. T1 has the therapy intake team. X4 has no destination or reason recorded. No decision is recorded for X4.\n\nG2 has a proposed room change with no approval. T1 has a referral reference but no documented administrative readiness decision. The sheet provides no clinical information.\n\nThe recreation worker logs G2 and the program supervisor approves any change. The program coordinator enters the approved change. The therapist flags T1 for review. The service lead approves readiness status and the intake coordinator enters it.",
+    "taskA": {
+      "title": "Program desk handoff",
+      "instruction": "Identify the missing destination and log the G2 schedule question. Give the program approval and entry roles."
+    },
+    "taskB": {
+      "title": "Service team handoff",
+      "instruction": "Identify the missing destination and flag the T1 administrative review. Give the service approval and entry roles."
+    },
+    "rubricTitle": "Check the sources and approvals in your handoff",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "For one track, meet both common checks and both checks for that track.",
+    "rubricItems": [
+      "Both: Give the H3 revision and time, and report how many of the four entries have destinations.",
+      "Both: Leave the X4 destination and reason unresolved and keep program and service records separate.",
+      "Track A: Record the G2 change request while retaining the room decision as open.",
+      "Track A: Assign approval to the program supervisor and approved entry to the program coordinator.",
+      "Track B: Flag T1 for administrative review without establishing readiness from the referral reference.",
+      "Track B: Assign readiness approval to the service lead and approved posting to the intake coordinator."
+    ],
+    "sampleAnswerALabel": "Program handoff sample: ",
+    "sampleAnswerA": "H3 revision 2, 11:30 local. Three of four entries have destinations. X4 has no destination and the reason for the gap remains unknown. G2 is a program desk item. I am logging its proposed room change, which has no approval. The program supervisor makes the schedule decision. The program coordinator then enters it if approved. This report keeps the program record separate from T1, which belongs with therapy intake. I would leave the existing G2 schedule status in place while the decision remains open.",
+    "sampleAnswerBLabel": "Service handoff sample: ",
+    "sampleAnswerB": "H3 revision 2 at 11:30 local gives destinations for three of four entries. X4 remains unassigned with no reason documented. T1 has a referral reference for the service team. I am flagging its administrative readiness for review because no decision is recorded. The service lead approves that status and the intake coordinator enters an approved result. The G2 room change belongs with the program desk. This handoff leaves T1’s status pending without making a service or clinical decision."
+  },
+  "checklist": {
+    "title": "Check the skills and working conditions separately",
+    "summary": "Gather examples that show how you handle a program or referral request. Then ask about the actual workday, including the quiet paperwork between group activities.",
+    "skillsHeading": "Skills to demonstrate",
+    "skillsOptions": [
+      {
+        "id": "program",
+        "label": "Prepare an event handoff",
+        "summary": "Show a room, time, roster and approval status in one short note.",
+        "interviewQuestions": [
+          "Which program changes can I prepare and which need the supervisor to decide?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "scope",
+        "label": "Identify the responsible service team",
+        "summary": "Explain whether a request needs administrative follow-up, a supervisor or a qualified professional.",
+        "interviewQuestions": [
+          "Who can record administrative readiness, and which decisions stay with the service lead?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "missing",
+        "label": "Keep missing details visible",
+        "summary": "Give the source of a statement and leave an uncertain field open.",
+        "interviewQuestions": [
+          "Can you show which fields an employee checks before passing an open issue to the next team?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you need to sustain",
+    "conditionsOptions": [
+      {
+        "id": "season",
+        "label": "Manage uneven time and public contact",
+        "summary": "Ask which weeks have extra sessions, and how evenings or school holidays change the schedule.",
+        "interviewQuestions": [
+          "How reliable are weekly hours through the full season?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "writing",
+        "label": "Reserve time for professional records",
+        "summary": "Ask how much the caseload and contact schedule leave for required documentation and coordination.",
+        "interviewQuestions": [
+          "What time is set aside for the team’s written work on an ordinary shift?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "supervision",
+        "label": "Balance training and supervision",
+        "summary": "Compare the amount of mentoring with the work the employer expects you to own.",
+        "interviewQuestions": [
+          "Who checks my initial work and what happens when the approval owner is unavailable?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What work product would I hand off in a regular week?",
+      "What can I do with supervision before I am cleared for independent responsibilities?"
+    ],
+    "crossTrackNote": "You can enjoy facilitating a group and still prefer a job with less paperwork or a different kind of accountability. Ask the employer what the actual work involves.",
+    "offlinePrintHint": "Write one example and two questions about responsibilities or working hours."
+  },
+  "faqs": [
+    {
+      "id": "same",
+      "question": "Is a recreation worker the same as a recreational therapist?",
+      "answer": "The purpose and accountability differ. Recreation workers lead and support programs, often for leisure or community participation. Recreational therapists participate in goal-based services, with professional assessment, planning and documentation where assigned. A city or health facility can have both roles. Compare what each vacancy expects you to record and who carries professional responsibility."
+    },
+    {
+      "id": "adaptive",
+      "question": "Is every adaptive recreation program a clinical service?",
+      "answer": "Check what the program promises and how it is staffed. A community program can offer accommodations and involve an inclusion specialist or CTRS. In San Francisco, for example, the parks department uses a CTRS in its inclusion process. That fact alone cannot establish the purpose or practice authority of every activity. Ask who owns enrollment, accessibility decisions and clinical questions separately."
+    },
+    {
+      "id": "money",
+      "question": "Which job gives you the better pay path?",
+      "answer": "Start with base pay, the term of the job, guaranteed hours and separately stated premiums or benefits. Ask which duties and credentials the employer recognizes when setting the next rate or grade. If an entry opening largely assigns setup or transcription, ask when it gives supervised access to its core work and whether that experience is recognized. Compare same-city offers at similar levels using ordinary and lean months. For a degree-based route, include tuition, placement time and exam costs, along with the time it takes before job eligibility."
+    },
+    {
+      "id": "license",
+      "question": "Do you need a license to work in recreational therapy?",
+      "answer": "Check the state and setting. Some states, including Utah and North Carolina, regulate recreational therapy with specific qualifications and exceptions. National CTRS certification can be part of an application or employment requirement, but certification, licensure and a particular workplace assignment have separate requirements. An employer can set additional credential or supervision rules."
+    },
+    {
+      "id": "software",
+      "question": "What can scheduling software or AI assist with in 2026?",
+      "answer": "A registration tool can track a class, an attendance record or an open request. San Francisco’s parks department gives a real example of online program registration. Tools can organize a paper intake exercise or prepare a schedule for review. An assigned employee still has to verify which office owns the decision and what the official record shows. Reachable software examples do not establish an adoption rate or replace the professional judgment of a service team."
+    },
+    {
+      "id": "fit",
+      "question": "What can make one of the roles a poor fit after a few months?",
+      "answer": "Watch recurring demands rather than one awkward shift. In general recreation, that may be noise, weekend hours, repeated setup or interrupted group work. In therapy, it may be caseload pressure and the time needed for professional documentation. Ask how the actual employer supports staff, which tasks rotate and how much of the week is reserved for work away from group sessions."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "scope",
+      "title": "Occupation and employer examples",
+      "links": [
+        {
+          "label": "BLS Recreation Workers",
+          "href": "https://www.bls.gov/OOH/personal-care-and-service/recreation-workers.htm"
+        },
+        {
+          "label": "BLS Recreational Therapists",
+          "href": "https://www.bls.gov/ooh/healthcare/recreational-therapists.htm"
+        },
+        {
+          "label": "San Diego recreation job openings",
+          "href": "https://www.sandiego.gov/parks-and-recreation-employment/jobs"
+        },
+        {
+          "label": "VA recreation therapist qualifications",
+          "href": "https://www.usajobs.gov/job/895092400"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "National wages and credential authorities",
+      "links": [
+        {
+          "label": "National recreation worker wages",
+          "href": "https://www.onetonline.org/link/localwages/39-9032.00"
+        },
+        {
+          "label": "National recreational therapist wages",
+          "href": "https://www.onetonline.org/link/localwages/29-1125.00"
+        },
+        {
+          "label": "BLS May 2025 wage methodology",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "NCTRC professional certification",
+          "href": "https://nctrc.org/how-to-become-a-ctrs/path-to-professional-certification/"
+        },
+        {
+          "label": "Utah specialist license application",
+          "href": "https://dopl.utah.gov/wp-content/uploads/2024/12/therapeutic-recreation-specialist.pdf#page=5"
+        },
+        {
+          "label": "North Carolina board rules and laws",
+          "href": "https://www.ncbrtl.org/rtpages/rules_and_laws.html"
+        },
+        {
+          "label": "North Carolina licensure act",
+          "href": "https://www.ncleg.gov/enactedlegislation/statutes/html/bychapter/chapter_90c.html"
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Program and service documentation examples",
+      "links": [
+        {
+          "label": "Raleigh Parks inclusion and intake",
+          "href": "https://raleighnc.gov/parks-and-recreation/services/specialized-recreation-and-inclusion-services/inclusion-and-medical"
+        },
+        {
+          "label": "VA Minneapolis recreational therapy",
+          "href": "https://www.va.gov/minneapolis-health-care/health-services/recreation-and-creative-arts-therapy/"
+        },
+        {
+          "label": "San Francisco program registration and inclusion",
+          "href": "https://recpark.sf.gov/1762/Registration-for-Individuals-with-Disabi"
+        }
+      ]
+    }
+  ],
+  "tools": {
+    "title": "Choose your next question",
+    "summary": "Explore interests, compare work settings, look up related roles or save the requirements you want to confirm.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Explore your work interests",
+        "description": "Compare your interest pattern across work activities.",
+        "purposeHint": "Use if you are considering several careers that involve leading or supporting groups.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Compare your preferred work setting",
+        "description": "Explore preferences connected to work activities, style and conditions.",
+        "purposeHint": "Use if program seasons and professional caseloads offer different working conditions.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two other roles",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Try a different pair",
+        "description": "Compare two occupations if a job ad uses a different title.",
+        "purposeHint": "Use to compare another activity, inclusion, allied health or administrative role if that is the actual opening.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "tone": "neutral",
+        "title": "Keep an interview checklist",
+        "description": "Save the conditions, pay terms and approval questions you want to clarify.",
+        "purposeHint": "Use to record questions about paid hours, professional credentials and approval boundaries.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Recreation Workers",
+        "href": "/en/career/jobs/recreation-workers"
+      },
+      {
+        "label": "Recreational Therapists",
+        "href": "/en/career/jobs/recreational-therapists"
+      }
+    ]
+  }
+}

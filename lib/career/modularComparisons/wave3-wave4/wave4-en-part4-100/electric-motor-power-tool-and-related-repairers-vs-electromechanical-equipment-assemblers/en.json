@@ -1,0 +1,648 @@
+{
+  "pairId": "electric-motor-power-tool-and-related-repairers-vs-electromechanical-equipment-assemblers",
+  "locale": "en",
+  "title": "Motor and Power Tool Repairer vs. Electromechanical Assembler: Service Bench or Build Line?",
+  "shortTitle": "Motor Repairer vs. Electromechanical Assembler",
+  "description": "Compare U.S. motor repair and electromechanical assembly by work records, entry and pay. Try a five-minute paper handoff for both tracks.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A conveyor actuator comes back to the service shop with a fault report. Across the aisle, a new actuator module waits for its build record to clear. The repairer accounts for what came in, what changed and what evidence supports the return. The assembler accounts for what went into the new build and whether its record matches the released design. Choose repair if you want to piece together evidence for individual faults, from industrial motor bearings and windings to power-tool warranty returns. Choose assembly if you want to turn drawings, bills of materials and staged components into consistent builds. Look at the record you would hand off at the end of a shift.",
+    "roleA": {
+      "badgeTitle": "Return a traceable serviced unit",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Electric motor mechanic, electric motor winder and power tool repair technician appear as reported U.S. titles.",
+      "keywords": "nameplate, service order, windings, bearings"
+    },
+    "roleB": {
+      "badgeTitle": "Deliver a build to a released revision",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Electromechanical assembler, electrical assembler and wiring technician appear as reported U.S. titles.",
+      "keywords": "production traveler, BOM, wire harness, first-article inspection"
+    },
+    "interviewBoundaryTitle": "Two questions that reveal the actual work",
+    "interviewBoundaryQuestions": [
+      "When I submit a motor repair report, which fields will I own and who approves return to the customer?",
+      "If a kit arrives with a revision mismatch, who decides what may be used and what production record would I update?"
+    ],
+    "riasecBoundaryNote": "The same top-three interest letters describe preferences shared by these occupations. They do not establish an ability to work around electricity, qualify a person for a particular task, or predict an employment decision."
+  },
+  "topology": {
+    "title": "Follow the record from intake to handoff",
+    "summary": "Both jobs can leave a motor, linkage or actuator ready for the next station. A repair report follows an individual return. A production traveler follows a build and the version of the work it was supposed to complete.",
+    "ariaLabel": "Three record steps for each occupation, joined by documented handoffs for an actuator order",
+    "leftZoneTitle": "Repair bench",
+    "centerZoneTitle": "The actuator order",
+    "rightZoneTitle": "Assembly station",
+    "leftSteps": [
+      {
+        "title": "Identify the returned unit",
+        "detail": "Read the service order, nameplate identification and fault report together. Record what arrived and which customer issue needs investigation. A look-alike unit with a different serial number changes the evidence you can use."
+      },
+      {
+        "title": "Keep findings with the serial",
+        "detail": "Link the repair work and reviewer evidence to the same unit. A sensor report, bearing observation or account of substituted parts needs provenance before it can explain the condition of that return."
+      },
+      {
+        "title": "Submit the service packet",
+        "detail": "Pass on the work performed, the verification record and outstanding limits. The designated service reviewer decides whether the repair record meets the agreed return requirement."
+      }
+    ],
+    "upperBridge": {
+      "title": "Repair evidence for a specific serial",
+      "line1": "Identity and completed review follow the serviced unit.",
+      "line2": "The plant still owns any later installation or acceptance decision."
+    },
+    "lowerBridge": {
+      "title": "Build evidence for a specific revision",
+      "line1": "The traveler joins material, design revision and station records.",
+      "line2": "The assembler reports a discrepancy to the designated owner."
+    },
+    "rightSteps": [
+      {
+        "title": "Read the released build packet",
+        "detail": "The bill of materials, or BOM, tells you what belongs in the build. The production traveler or digital work order ties the build to its required revision and the records each station must leave."
+      },
+      {
+        "title": "Preserve parts and revision trace",
+        "detail": "Attach the recorded lot or serial identifiers to the build record. Spot whether an apparent replacement really belongs on the released design, and route a mismatch to the authorized decision owner."
+      },
+      {
+        "title": "Submit for designated review",
+        "detail": "A station completion can show your assigned work is recorded. A first-article inspection, if required by the employer or contract, documents whether an initial build meets its criteria. The reviewer owns the disposition."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What changes from the service bench to the build line?",
+    "summary": "The four first rows cover what you hand off, where the work happens, the records around the tools and who owns decisions. Expand the table to compare working conditions, entry routes and pay structure.",
+    "roleAColumn": "Motor and power tool repairer",
+    "roleBColumn": "Electromechanical assembler",
+    "expandButtonLabel": "Show 3 more rows: working conditions, entry and pay",
+    "collapseButtonLabel": "Hide 3 rows: working conditions, entry and pay",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Main work product",
+        "roleA": "A serviced unit with a serial-linked record of the reported symptom, work and verification. Nameplate details identify the motor, and its parts record traces the work. Observations and verification tied to that unit support the assessment of its condition. On a tool return, the service order helps the customer track the case.",
+        "roleB": "A new device or subassembly with a production record tied to its order, revision and checks. A recorded harness lot helps quality staff trace which units share a component. A physically complete build can still be waiting for documentation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Employers and work flow",
+        "roleA": "Motor service centers, tool-manufacturer channels and shops supporting plant equipment handle returns. The queue can mix scheduled overhaul work, warranty inspection and urgent cases. Pricing, service and review may belong to different people.",
+        "roleB": "OEMs and contract manufacturers build equipment such as actuators, appliances and controls. Work comes in repeat runs or small batches. Pace depends on the schedule, kit availability and the handling of changes after staging.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools, materials and records",
+        "roleA": "Start with the nameplate and service order. Equipment may include hand tools and measurement instruments. Some motor work deals with windings and bearings. Small tool service adds the manufacturer parts diagram.",
+        "roleB": "The drawing, BOM and production traveler anchor the build. Jigs and fixtures define positions. A wire harness assignment can come with controlled work instructions. The Balluff sample includes labels and quality notifications.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Approval and release",
+        "roleA": "Technicians report work and results within their assignments. A service reviewer may clear the shop record. Return to the customer and acceptance at the site are separate decisions with their own evidence.",
+        "roleB": "Assemblers document completion and flag part or revision discrepancies. Engineering changes and final release follow the employer’s decision assignments. A first-article inspection, if required, provides initial-build evidence and has its own review flow.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Working conditions and trade-offs",
+        "roleA": "Noise, awkward handling and bench time can shape the day. Industrial service can include large equipment and incomplete histories, while warranty tool service can repeat the same cases. Ask how much of the schedule includes travel or callouts.",
+        "roleB": "A station can mean sustained standing or sitting, close visual attention and repeated motions. Small-batch work can add drawing changes and new kits. Check where people rotate and who covers a stalled station.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry and experience",
+        "roleA": "O*NET describes this detailed occupation in a medium-preparation group. One route is supervised shop work and progressively more complete service records, with technical-school coursework as another source of preparation. A tool-service entry role may have a narrower scope than industrial motor work, so read the job duties before comparing training costs.",
+        "roleB": "BLS describes a high school diploma or equivalent as a common entry route for the broader assembly group. The Balluff example prefers it and prefers a year of electromechanical assembly experience. A new employee can look for instruction reading, trace records and supervised verification in the training plan before paying for an external course.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay",
+        "dimension": "What can change pay inside the same title",
+        "roleA": "A repair offer can pay for bench time and callout coverage differently. Confirm how quote support, returns and documentation count as paid time.",
+        "roleB": "An assembly offer can layer incentives or shift premiums over a base hourly rate. Compare guarantees first, then paid training and wage grades.",
+        "defaultVisible": false
+      }
+    ],
+    "hybridRoleNote": {
+      "prefix": "Some postings bundle steps beyond the title. The ",
+      "linkLabel": "Balluff electronic assembler example",
+      "href": "https://www.balluff.com/assets/company/careers/us-jobs/Electronic-Assembler-2022-01.pdf#page=1",
+      "suffix": " includes order confirmation, inventory handling and quality notifications along with assembly and testing. Use the duty list to see how much of the week the role is likely to spend on each kind of work."
+    }
+  },
+  "incident": {
+    "title": "An actuator order includes both a return and a new build",
+    "summary": "A desk packet for Order J17 includes a service list and a build list. The parts look alike and the order number is shared, so attaching one record to the wrong item would be easy. Each list has its own reviewer. Work from the serial and revision fields before you pass anything on.",
+    "triggerLabel": "Desk handoff issue: ",
+    "triggerBody": "One repaired motor lacks its own reviewer entry and one assembly record points to an older drawing. Each exception stays with the item it describes.",
+    "triggerCaveat": "This is a simulated records exercise. The approvers here are the roles assigned in the example. Real shops use their own written authorization and safety procedures.",
+    "rows": [
+      {
+        "stage": "Return the service record",
+        "roleLabel": "Repairer",
+        "tone": "roleA",
+        "verifiedFacts": "The affected serial appears on the intake and service list. The packet includes some completed reviews.",
+        "openGaps": "The reviewer record for this particular serial is missing. A note on a neighboring serial does not fill the gap.",
+        "actionAndApproval": "Flag the serial to the service lead. The lead can approve disposition, and the assigned service coordinator can record that decision."
+      },
+      {
+        "stage": "Pass on the build exception",
+        "roleLabel": "Assembler",
+        "tone": "roleB",
+        "verifiedFacts": "The build sheet states the released drawing version and includes recorded lot identifiers.",
+        "openGaps": "One traveler shows an older drawing revision. A recorded lot does not resolve a revision conflict.",
+        "actionAndApproval": "Send the conflict to the assigned quality reviewer. In this scenario that reviewer approves disposition, and the production clerk records the approved result."
+      },
+      {
+        "stage": "Keep the boundaries visible",
+        "roleLabel": "Both records",
+        "tone": "roleA",
+        "verifiedFacts": "The service list and production list point to different items within one order.",
+        "openGaps": "Drawing revision and serial identity are different checks. Neither record establishes physical operating readiness.",
+        "actionAndApproval": "Preserve the underlying record, the reason for the hold and the decision owner for each line. Only the assigned recorder changes the documented status after approval."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What the next shift needs to see",
+    "recoveryAcceptanceCriteria": "The open record still points to the exact unit or build, with its reason, owner and timestamp intact. An approved update names the supporting evidence and the person who entered it. The next reader can see which item changed status and which is still pending.",
+    "defenseLayerNote": "The equipment release, the engineering change and the customer acceptance can still be separate gates after this paper record is complete."
+  },
+  "payAndCerts": {
+    "title": "Wages and qualifications by actual work",
+    "summary": "Separate national wage statistics from paid hours and separate an employer’s training requirements from legal permission to perform a different activity.",
+    "salaryHeading": "Two national wage distributions, one period",
+    "salaryBody": "The pooled U.S. assembly group reaches $62,950 at its 90th percentile, $6,740 above the $56,210 repair median. In May 2025 OEWS, annual U.S. percentiles from 10th to 90th were $37,100, $45,190, $56,210, $69,090 and $85,200 for the detailed repair occupation (49-2092). The wage link for Electromechanical Equipment Assemblers shows $35,350, $38,380, $45,850, $51,670 and $62,950 for the combined group (51-2028), which covers electrical and electronic equipment assemblers (51-2022) and electromechanical equipment assemblers (51-2023). The repair median exceeds that pooled median by $10,360. The two series use the same period, geography and annual U.S. dollars. Neither a separate wage distribution for 51-2023 nor an exact repair-to-electromechanical wage gap is available from these tables. OEWS captures employee straight-time gross wages and excludes overtime premiums, shift differentials and employer benefits.\n\nA wage offer pays for a schedule as well as a skill. A repair shop may quote work to customers while paying the technician an hourly wage. Separate base hours from callout or callback terms, approved overtime and paid training. A production job can add a shift differential or a production incentive under a written plan. Confirm whether hours in training and movement between stations are paid at the same base. Federal overtime for covered nonexempt workers is generally at least one and a half times the regular rate after 40 hours in the workweek. Straight-time comparisons should leave uncertain extra hours out of the guaranteed column.\n\nFor the same commute and time period, multiply the offered base rate by guaranteed paid hours and add only documented fixed pay. List variable extras separately. Take off tools you must buy, tuition net of grants, and expenses of getting to the site. Compare a paid trainee shift with a certificate program by laying out the first year month by month: net tuition, fees, possible borrowing, weeks without earnings and when paid duties start. Extend the same assumptions through year five and mark where a raise depends on a written wage step. That makes entry routes comparable even when a job ad gives a rate without a schedule.",
+    "certs": [
+      {
+        "name": "Rotating apparatus repair standard and accreditation",
+        "officialScope": "ANSI/EASA AR100 sets out recommended practices for rotating electrical equipment repair, including documentation. EASA accreditation evaluates service centers against program criteria.",
+        "workplaceBoundary": "A service center credential can matter to a customer or contract, but an employee’s assignment still comes from the employer. AR100 does not cover every small power-tool job.",
+        "verificationTips": "Look for the type of apparatus covered, the report format and the person allowed to review the finished service packet.",
+        "officialLinks": [
+          {
+            "label": "ANSI/EASA AR100-2025 overview",
+            "href": "https://test.easa.com/ansi/ansieasa-standard-ar100-2025-recommended-practice-for-the-repair-of-rotating-electrical-apparatus"
+          },
+          {
+            "label": "EASA service center accreditation",
+            "href": "https://test.easa.com/Accreditation"
+          }
+        ]
+      },
+      {
+        "name": "Wire harness workmanship and training",
+        "officialScope": "IPC and WHMA publish A-620 for requirements and acceptance of cable and wire harness assemblies and make operator training available.",
+        "workplaceBoundary": "Ask whether the customer, employer or drawing specifies A-620, and which criteria belong to your station. Completing training does not transfer the employer’s design or final release responsibilities.",
+        "verificationTips": "Ask which version the work instruction names, how vendor training is paid and what the station qualification actually authorizes.",
+        "officialLinks": [
+          {
+            "label": "IPC/WHMA-A-620 operator training overview",
+            "href": "https://www.ipc.org/media/6707/download#page=2"
+          }
+        ]
+      },
+      {
+        "name": "Premises electrical work and shop assignment",
+        "officialScope": "A shop title and a workmanship credential describe different things from authorizing premises electrical work. Texas TDLR describes the scope and exemptions of state electrical licensing. California CSLB classifies installation and connection work under C-10 electrical contracting.",
+        "workplaceBoundary": "Repair at a service bench, following a factory traveler and later connection to a building or plant can involve different employers, regulator rules and authorization. The paperwork example concerns shop records only.",
+        "verificationTips": "Read the actual duties if travel or installation appears. Verify the activity and local regulator scope separately, and ask the employer which tasks are reserved for authorized staff.",
+        "officialLinks": [
+          {
+            "label": "Texas TDLR electrical licensing FAQ",
+            "href": "https://www.tdlr.texas.gov/electricians/elecfaq.htm"
+          },
+          {
+            "label": "California CSLB C-10 scope",
+            "href": "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C10"
+          },
+          {
+            "label": "OSHA hazardous energy standard",
+            "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Compare the written offer in two columns",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Schedule",
+        "question": "How many hours are guaranteed at this rate, and do shift, travel and training hours use different rates?"
+      },
+      {
+        "label": "Attribution",
+        "question": "Which credential or station qualification attaches to this job assignment and whose approval appears on the finished record?"
+      },
+      {
+        "label": "Costs",
+        "question": "What tools, uniform, classes or travel costs are mine and when would my first paid week begin?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks of desk work",
+    "title": "Build a record portfolio without touching equipment",
+    "summary": "Use free manufacturer, association and software pages to make four different documents for one track. Bring the completed page to an informational interview and ask where the employer’s real records would differ.",
+    "tracks": [
+      {
+        "id": "service",
+        "title": "Motor service evidence",
+        "badge": "Repair track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the AR100 overview to make a blank intake index for three invented assets. Include serial or nameplate ID, reason for return, missing-document field, owner and receipt date. Have another reader find the identity of every return without guessing."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read Bosch’s service and spare parts entries. Create a one-page routing map with an industrial service queue and a manufacturer tool-service queue. Label what stays with the customer, what becomes a service record and when a human must confirm warranty."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Compare two EASA technical role examples. Draw a responsibility chart for intake, diagnosis notes, technical review and customer handoff. Mark which assignments each profile explicitly supports and which approval decisions are assumptions."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make a service review cover sheet from the AR100 overview, with a place for incoming condition, work-history evidence, reviewed result and unresolved exception. Swap it with a reader who must tell you whether each field names a record, an accountable role or a missing fact."
+          }
+        ]
+      },
+      {
+        "id": "build",
+        "title": "Build trace evidence",
+        "badge": "Assembly track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the Balluff and Transonic role descriptions. Build a skills evidence sheet with five requirements and one document a beginner could show for each. Keep observed employer phrases separate from your own proposed examples."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the Siemens traceability summary to create a four-build spreadsheet with a synthetic component lot. Mark which build records share that lot and ask a reader to recover the entire affected set from the spreadsheet alone."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the IPC operator training overview to make a training map that separates proposed course topics, site qualification and quality review. Identify three assignments that would need the employer to specify a particular standard or customer rule."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the BLS assembly entry overview and named employer examples to compare two plausible entry paths. Create a plan showing paid training weeks, up-front costs, the kinds of records you would see and a question about each evidence gap."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check the skills and the conditions separately",
+    "summary": "An interest in machines can fit both jobs. Compare which record work you would like to get better at and which conditions you can accept throughout a week.",
+    "skillsHeading": "Skills you can show on paper",
+    "skillsOptions": [
+      {
+        "id": "trace",
+        "track": "roleA",
+        "label": "Reconstruct a return from imperfect notes",
+        "summary": "Separate what the customer reported from the asset ID and the evidence needed to close a record.",
+        "interviewQuestions": [
+          "Would a trainee get to read the incoming failure report and compare it to the service record?"
+        ]
+      },
+      {
+        "id": "revision",
+        "track": "roleB",
+        "label": "Follow a revision through an assembly record",
+        "summary": "Connect a drawing ID and BOM version to the assigned build. Point to the record establishing the released revision.",
+        "interviewQuestions": [
+          "What record shows that my work instruction is the released one for this order?"
+        ]
+      },
+      {
+        "id": "writing",
+        "track": "roleA",
+        "label": "Write an exception another person can act on",
+        "summary": "Write the item ID, missing evidence and decision owner. Check whether a second reader can identify the held item.",
+        "interviewQuestions": [
+          "How do your technicians communicate a return that cannot be cleared the same day?"
+        ]
+      },
+      {
+        "id": "trace-lot",
+        "track": "roleB",
+        "label": "Trace one material lot to affected builds",
+        "summary": "Create a table of build IDs and material lots. Start with a lot and find the affected builds.",
+        "interviewQuestions": [
+          "Which parts are traceable by lot and which are captured another way?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions worth checking with an employer",
+    "conditionsOptions": [
+      {
+        "id": "bench",
+        "track": "roleA",
+        "label": "Variable repair flow",
+        "summary": "See whether you enjoy a queue that changes as returns and customer questions arrive.",
+        "interviewQuestions": [
+          "Which jobs get interrupted, and who controls the priority list?"
+        ]
+      },
+      {
+        "id": "station",
+        "track": "roleB",
+        "label": "Station repetition and team pace",
+        "summary": "Decide how much rotation between build, records and inspection you need to stay engaged.",
+        "interviewQuestions": [
+          "Which stations would I rotate through in my first three months?"
+        ]
+      },
+      {
+        "id": "setting",
+        "track": "roleA",
+        "label": "Shop versus site work",
+        "summary": "Field assignments can change commute, schedule and responsibilities under the same title.",
+        "interviewQuestions": [
+          "What percentage of the posted assignment is scheduled off-site, and how is that time paid?"
+        ]
+      },
+      {
+        "id": "change",
+        "track": "roleB",
+        "label": "Small batch versus long production run",
+        "summary": "Compare changing kits and drawings against the repeated process of a stable line.",
+        "interviewQuestions": [
+          "What happens to new staff when a kit is incomplete or a drawing has changed?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What is a strong example of the paperwork I will be expected to finish alone after training?"
+    ],
+    "crossTrackNote": "Consider whether you want to follow the life of one used unit or reliably build a range of new items from a shared plan. How you answer can be more informative than a job title.",
+    "offlinePrintHint": "Print or copy the options you choose, then add the employer’s actual answer next to each one."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute actuator handoff",
+    "summary": "Choose one role and do a simulated record check for Order J17. Work on paper with the entries below.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public examples: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "EASA rotating equipment repair overview",
+        "href": "https://test.easa.com/ansi/ansieasa-standard-ar100-2025-recommended-practice-for-the-repair-of-rotating-electrical-apparatus",
+        "note": "Shows the purpose of the service record."
+      },
+      {
+        "label": "Balluff assembler role description",
+        "href": "https://www.balluff.com/assets/company/careers/us-jobs/Electronic-Assembler-2022-01.pdf#page=1",
+        "note": "Names production orders and quality notifications."
+      }
+    ],
+    "factSummaryHeading": "Desk packet: ",
+    "factSummary": "Order J17, packet rev. 3, 09:20 local. Active build drawing revision D. Every record below is a paper entry.\n\nService list: S12 review recorded, S14 review blank, S19 review recorded. A service row counts as documented only if its own reviewer entry is recorded. The service lead approves disposition. The assigned service coordinator records an approved decision.\n\nBuild list: B21 revision D, lot L8. B23 revision C, lot L8. B26 revision D, lot L9. B30 revision D, lot L9. A build row counts as matched only if it shows revision D and a recorded lot. The quality reviewer approves disposition. The production clerk records an approved decision.\n\nAll entries are for this snapshot. Neither list contains a later disposition and the paperwork check gives no judgment of actual equipment condition.",
+    "taskA": {
+      "title": "Write the service handoff",
+      "instruction": "Address the service lead. State how many service records meet the reviewer-entry rule, name the serial still open and give the person allowed to record an approved decision."
+    },
+    "taskB": {
+      "title": "Write the build handoff",
+      "instruction": "Address the quality reviewer. Count matched build rows, name the line with the revision conflict and explain why its recorded lot does not settle it. State who can record the approved result."
+    },
+    "rubricTitle": "Check your handoff",
+    "rubricHeading": "Role-by-role scoring",
+    "rubricPassRule": "Choose one track. Pass all shared checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Both: Name the packet, revision, local time, count, denominator and unit.",
+      "Both: Keep the exception open and name the decision owner and designated recorder.",
+      "Track A: Identify the serial with the blank reviewer field.",
+      "Track A: Count only rows whose own reviewer is recorded.",
+      "Track B: Identify the build ID, shown revision and required revision.",
+      "Track B: Explain why a listed lot does not cure the drawing mismatch."
+    ],
+    "sampleAnswerALabel": "Service handoff example: ",
+    "sampleAnswerA": "To the service lead: I checked J17 packet rev. 3 as of 09:20 local. Two of three service rows have their own reviewer entry, S12 and S19. S14 still has a blank reviewer entry and stays open. I cannot fill it from the other units or infer the condition of the motor. Please decide the disposition when you have evidence for S14. The assigned service coordinator can record an approved decision. Until then my note is an exception handoff.",
+    "sampleAnswerBLabel": "Build handoff example: ",
+    "sampleAnswerB": "To the quality reviewer: J17 packet rev. 3 at 09:20 local shows three matched build rows out of four, B21, B26 and B30. B23 records revision C, while the released drawing is revision D. Lot L8 is documented on B23, but the rule requires the correct revision as well as a lot. B23 stays open. Please decide the disposition with the correct documentation. The production clerk can enter only the approved result. This review establishes record status only."
+  },
+  "tools": {
+    "title": "Choose your next way to compare",
+    "summary": "Pick the action that fits the question you still have after reading or doing the desk exercise.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Explore your work interests",
+        "description": "See how your preferences map across six interest areas before narrowing down a bench, shop or factory setting.",
+        "purposeHint": "Use if you are still exploring kinds of work you might enjoy.",
+        "ctaLabel": "Take the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "work-style",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Compare work activities and conditions",
+        "description": "Use the career assessment to think about work pace, environment and the kinds of activities you want in your week.",
+        "purposeHint": "Use if the job tasks sound interesting and the work environment is the harder choice.",
+        "ctaLabel": "Take the career assessment",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two roles",
+        "meta": "Comparison tool",
+        "tone": "neutral",
+        "title": "Try another pair",
+        "description": "Put a related occupation alongside one of these roles. Compare the duties that make each attractive to you.",
+        "purposeHint": "Use if one side fits but you want another option to test.",
+        "ctaLabel": "Open career compare",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview notes",
+        "meta": "Career worksheet",
+        "tone": "accent",
+        "title": "Write down what to verify",
+        "description": "Turn your preferred duties and practical limits into a discussion sheet for a service shop or assembly employer.",
+        "purposeHint": "Use to bring concrete questions to a meeting or job shadow.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read each career profile",
+    "profileLinks": [
+      {
+        "label": "Motor and Power Tool Repairers",
+        "href": "/en/career/jobs/electric-motor-power-tool-and-related-repairers"
+      },
+      {
+        "label": "Electromechanical Equipment Assemblers",
+        "href": "/en/career/jobs/electromechanical-equipment-assemblers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "choice",
+      "question": "Which job is a better fit if I like troubleshooting?",
+      "answer": "Look for service work if you want to investigate individual failures using a customer symptom and evidence tied to the return. Assembly involves troubleshooting too, especially when a kit or result conflicts with the build plan. See whether the daily record follows a returned unit or an authorized design revision."
+    },
+    {
+      "id": "school",
+      "question": "Can I get started with a high school diploma?",
+      "answer": "Some assembly employers provide entry through a high school diploma or equivalent and workplace training. Motor service can also offer paid trainee work. Industrial equipment and tool service have different job expectations. Compare the point at which a trainee gets to interpret prints, update service records and work under review."
+    },
+    {
+      "id": "pay",
+      "question": "How do I compare real pay when both postings give an hourly range?",
+      "answer": "Price the schedules: the repair shop might quote customer jobs by service category and pay you by the hour. The assembly offer might combine a base and a shift premium or production bonus. Find out which parts are guaranteed, and what happens during waiting, training and callbacks. For promotion, look for a written pay grade tied to owning a more complete repair case, running a wider set of stations or recording higher-level quality work. Avoid a job whose extra responsibility is just carrying more unfinished cases without more training or review access. Compare paid hours, premium eligibility, commute and personal tool costs in one local offer worksheet."
+    },
+    {
+      "id": "cert",
+      "question": "Can one certificate let me do both jobs?",
+      "answer": "A workmanship course can help with a particular task such as wire harness inspection. It does not turn a bench or production assignment into a general authorization for electrical work at a site. EASA accreditation applies to a service facility, and the person who signs a completed job still needs the appropriate work assignment. If a posting mentions installation or a customer site, verify the listed activity against the state or local rules. Texas and California illustrate different regulatory paths that sit outside the shared skill of reading an equipment record."
+    },
+    {
+      "id": "automation",
+      "question": "What can shop software assist with in 2026?",
+      "answer": "Work-order and production systems can arrange records, link parts to a build and surface a missing field. Siemens Opcenter describes forward and backward material traceability, and its Electronics 2604 notes describe AI-assisted features in a specific PCB and box-build product. Keep the employer’s decision owner in the loop. A software display cannot establish that a service measurement belongs to a particular serial unless the evidence is linked, and a useful document suggestion is not a released design or a disposition decision."
+    },
+    {
+      "id": "shift",
+      "question": "Is a build line always more repetitive than a repair bench?",
+      "answer": "A fixed line station or a warranty bench can both involve repeated tasks. Small batches add new kits and drawing changes. Industrial service can alternate scheduled work and urgent returns. Confirm how the job rotates tasks and carries unfinished cases to the next shift."
+    },
+    {
+      "id": "transfer",
+      "question": "How can an assembler move toward motor repair?",
+      "answer": "Build on drawing reading, equipment identification and documentation. Seek supervisor-led work where you can follow a return from intake to reviewed outcome. Learn to distinguish the reported fault, the work performed and evidence tied to that serial. Ask how a lead records your readiness for new assignments."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupational scope and employer examples",
+      "links": [
+        {
+          "label": "O*NET repair occupation and reported titles",
+          "href": "https://www.onetonline.org/link/summary/49-2092.00"
+        },
+        {
+          "label": "EASA technical service occupations",
+          "href": "https://easa.com/careers/technical"
+        },
+        {
+          "label": "Bosch U.S. service and parts",
+          "href": "https://www.boschtools.com/us/en/service/"
+        },
+        {
+          "label": "O*NET electromechanical assembler tasks",
+          "href": "https://www.onetonline.org/link/summary/51-2023.00"
+        },
+        {
+          "label": "Balluff production assembler role, page 1",
+          "href": "https://www.balluff.com/assets/company/careers/us-jobs/Electronic-Assembler-2022-01.pdf#page=1"
+        },
+        {
+          "label": "Transonic manufacturing associate role, page 1",
+          "href": "https://www.transonic.com/hubfs/Job%20Descriptions%20for%20Careers%20Page/Manuf%20Assoc%20-%20General.pdf#page=1"
+        },
+        {
+          "label": "BLS assembler entry and work environment",
+          "href": "https://www.bls.gov/ooh/production/assemblers-and-fabricators.htm"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "Wage coverage and pay rules",
+      "links": [
+        {
+          "label": "Repair occupation national wage table",
+          "href": "https://www.onetonline.org/link/localwages/49-2092.00"
+        },
+        {
+          "label": "Pooled 51-2028 national wage table",
+          "href": "https://www.onetonline.org/link/localwages/51-2023.00"
+        },
+        {
+          "label": "BLS May 2025 OEWS wage definitions",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "U.S. DOL overtime baseline",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay"
+        },
+        {
+          "label": "BLS national wage occupation structure",
+          "href": "https://www.bls.gov/oes/2025/may/oes_stru.htm"
+        },
+        {
+          "label": "BLS pooled 51-2028 definition",
+          "href": "https://www.bls.gov/oes/2023/may/oes512028.htm"
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "title": "Documentation, workmanship and approval boundaries",
+      "links": [
+        {
+          "label": "ANSI/EASA AR100-2025 overview",
+          "href": "https://test.easa.com/ansi/ansieasa-standard-ar100-2025-recommended-practice-for-the-repair-of-rotating-electrical-apparatus"
+        },
+        {
+          "label": "EASA service center accreditation",
+          "href": "https://test.easa.com/Accreditation"
+        },
+        {
+          "label": "IPC/WHMA-A-620 operator training overview",
+          "href": "https://www.ipc.org/media/6707/download#page=2"
+        },
+        {
+          "label": "OSHA hazardous energy standard",
+          "href": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147"
+        },
+        {
+          "label": "Texas TDLR electrical licensing FAQ",
+          "href": "https://www.tdlr.texas.gov/electricians/elecfaq.htm"
+        },
+        {
+          "label": "California CSLB C-10 scope",
+          "href": "https://www.cslb.ca.gov/About_Us/Library/Licensing_Classifications/Licensing_Classifications_Detail.aspx?Class=C10"
+        }
+      ]
+    },
+    {
+      "id": "digital",
+      "title": "Production documentation and software examples",
+      "links": [
+        {
+          "label": "Siemens Opcenter execution and traceability",
+          "href": "https://www.siemens.com/en-us/products/opcenter/execution/"
+        },
+        {
+          "label": "Opcenter Electronics 2604 feature notes",
+          "href": "https://blogs.sw.siemens.com/opcenter/whats-new-in-opcenter-execution-electronics-2604/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,581 @@
+{
+  "locale": "en",
+  "pairId": "stonemasons-vs-tile-and-stone-setters",
+  "shortTitle": "Stonemasons vs. Tile and Stone Setters",
+  "title": "Stonemasons vs. Tile and Stone Setters: Build the Stonework or Finish the Surface?",
+  "description": "Compare U.S. stonemasonry and tile and stone setting by finished work, site conditions, training paths and pay. Try a five-minute document handoff.",
+  "authorName": "FermatMind Editorial",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A chipped stone at the corner of a courtyard wall belongs to a masonry repair. The floor beside it needs a new tile layout that meets an existing threshold. Choose stonemasonry if you want to build or repair stonework such as walls, piers or exteriors. Choose tile and stone setting if you want to lay out and finish a floor or wall surface. For an opening that says stone setter, ask which of those jobs you would be hired to do.",
+    "roleA": {
+      "badgeTitle": "Build or restore a stone assembly",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Stonemason, Stone Mason, Stone Installer",
+      "keywords": "Wall elevation, masonry joint, stone course, chisel"
+    },
+    "roleB": {
+      "badgeTitle": "Lay out and finish a tiled area",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Tile Setter, Tile Installer, Tile and Marble Installer",
+      "keywords": "Substrate, tile pattern, grout sample, threshold"
+    },
+    "riasecBoundaryNote": "Both six-axis vectors rank Realistic, Conventional and Artistic first. Both trades can reward handwork, orderly checking and attention to appearance. Compare the actual product and physical working conditions. The interests describe the occupation and leave your skill, hiring eligibility and work authority to be verified.",
+    "interviewBoundaryTitle": "Find out what falls inside the assignment",
+    "interviewBoundaryQuestions": [
+      "Is the opening for building or repairing stonework, setting finished surfaces, or a documented mix?",
+      "What drawing and sample record does a worker use for the first assigned section?",
+      "Who supervises the work and who signs the change or acceptance record?"
+    ]
+  },
+  "topology": {
+    "title": "Read the courtyard by scope and finish",
+    "summary": "A wall elevation identifies the masonry extent. An area plan can identify the neighboring paving or tile finish. A representative sample can be useful on either side, and its scope belongs in the correct record.",
+    "ariaLabel": "A wall elevation and a tile area schedule meet at the boundary between masonry repair and a finished surface",
+    "leftZoneTitle": "Masonry section",
+    "leftSteps": [
+      {
+        "title": "Define the wall or repair section",
+        "detail": "A masonry scope might concern a pier, face of a wall or specific stone courses under repair. Start with the drawing or repair schedule and identify which part of the work belongs to the crew."
+      },
+      {
+        "title": "Tie stone and finish references to a location",
+        "detail": "A project can record relevant stone type, appearance, joint and an approved sample. For a restoration, appearance can be checked against existing work and the project’s approved record. Scope changes go to the appointed reviewer."
+      },
+      {
+        "title": "Document the completed section and gaps",
+        "detail": "The worker describes what was addressed and any observation that needs review. A field or design reviewer can be assigned different decisions. Keep the location code with the issue so another person can retrieve the source."
+      }
+    ],
+    "centerZoneTitle": "Boundary between work areas",
+    "upperBridge": {
+      "title": "Wall record",
+      "line1": "Elevation reference, section, reported review",
+      "line2": "Show the limits of the masonry issue"
+    },
+    "lowerBridge": {
+      "title": "Surface record",
+      "line1": "Room or area reference, sample, disposition",
+      "line2": "Show the area covered by the sample decision"
+    },
+    "rightZoneTitle": "Tiled floor or wall area",
+    "rightSteps": [
+      {
+        "title": "Read the finish plan for the area",
+        "detail": "A setter identifies the floor or wall surface, substrate information and type of tile or stone specified for the area. A public building and a residential renovation can have very different work schedules and records."
+      },
+      {
+        "title": "Connect the pattern and sample",
+        "detail": "The layout gives the placement reference for the area. A sample can document a color range, pattern or joint appearance. Product data can identify the material separately from either of those records."
+      },
+      {
+        "title": "Report the item requiring a change",
+        "detail": "The setter logs a sample or layout question with the affected area. The project’s appointed reviewer decides a proposed change and the coordinator enters the response. The record provides a traceable decision for the next person."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare stone assembly work and surface setting",
+    "summary": "Both crews can work with natural stone and appearance requirements. Compare which part of the building your work covers, which tools you would use and how the working day changes.",
+    "roleAColumn": "Stonemason",
+    "roleBColumn": "Tile and stone setter",
+    "expandButtonLabel": "Show three more dimensions: Sign-off, Entry, Work setting",
+    "collapseButtonLabel": "Hide Sign-off, Entry, Work setting",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "Main deliverable",
+        "roleA": "A masonry element built or repaired on site, such as a stone wall, pier, exterior face or section of an existing structure. Its record identifies a location, the intended stonework and any required review. On a restoration, matching earlier work can be part of the assignment.",
+        "roleB": "A floor, wall or other tiled or stone surface installed to its finish and layout requirements. The assigned area can include patterns, edges and adjoining areas. A project can use separate product, appearance and inspection paperwork for the same room.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and working records",
+        "roleA": "A mason can work with a chisel, hammer, trowel, level and wall elevation. Natural or manufactured stone, masonry joints and finish samples can be relevant to the job. Ask whether the assigned work involves building a section or preparing and reviewing a repair.",
+        "roleB": "A setter can work with tile cutters, levels, straightedges, trowels and tile layout drawings. Ceramic, porcelain, glass and natural stone can appear in different work, alongside product data and grout samples. Ask which aim dominates the actual job.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Working conditions and tradeoffs",
+        "roleA": "Heavy lifting, outdoor weather and work at changing project locations can define the day. Conditions on an exterior repair can differ from interior decorative work. Consider how you would manage cold or hot weather, recovery and periods between jobs.",
+        "roleB": "Kneeling, bending and heavy materials can make floor work tiring. Site setting may be indoors and still have shared access and uneven schedules among crews. Ask whether the assignment involves occupied rooms, several sites, or extended time at a large project.",
+        "defaultVisible": true
+      },
+      {
+        "id": "success",
+        "dimension": "What the next worker can verify",
+        "roleA": "The repair or construction area appears on the correct elevation or schedule. The record connects the stone and finish reference with an identified section. An appearance match can be reviewed separately from other project criteria.",
+        "roleB": "The checked area has a traceable layout and material or sample references. A reader can see which zone has been reviewed and which location is awaiting a decision. Acceptance of a sample gives evidence about appearance within its assigned scope.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Sign-off",
+        "roleA": "The masonry worker reports observations and the foreperson checks the assigned work. A designated project reviewer approves a proposed revision, and the responsible coordinator enters it. Engineering and permit decisions can belong to separate parties.",
+        "roleB": "The setter can flag a material or layout question. Site review roles are defined by the contract and workplace. An appointed reviewer signs a change to the relevant scope, and a coordinator records that decision with the area to which it applies.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry",
+        "roleA": "BLS assigns high school or equivalent and apprenticeship as typical preparation. One California stone mason sponsor lists a 42-month program, age 17, an English literacy expectation and no listed education minimum. Those are named program terms.",
+        "roleB": "BLS assigns no formal educational credential and long-term on-the-job training for the detailed occupation. One California tile program instead lists high school or equivalent, age 18 and 48 months. This is a formal program option.",
+        "defaultVisible": false
+      },
+      {
+        "id": "setting",
+        "dimension": "Work setting",
+        "roleA": "Masonry contractors can work in building construction, stone exteriors or preservation. Stonemasons can specialize in marble setting as well. Use the scope, tools and expected handoff to clarify what a job title means.",
+        "roleB": "A flooring or tile contractor can serve residential renovation, commercial buildings, wall features or specialized stone finishes. A title such as tile and marble installer can cover very different materials and settings.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Simulated review of a stone wall record and a tiled area",
+    "summary": "A masonry foreperson receives a record identifying part of a planned wall repair. The tile crew receives a sample record for nearby work. A confirmed area of one scope leaves any unverified portion of the other open.",
+    "triggerLabel": "Two decisions remain open: ",
+    "triggerBody": "The elevation covers only part of the wall length. The tiled-area list shows a submitted sample that has not been accepted for its listed zone.",
+    "triggerCaveat": "The records represent a simulated job and contain their own decision owners and limits.",
+    "rows": [
+      {
+        "stage": "Mark the uncovered masonry scope",
+        "roleLabel": "Stonemason",
+        "tone": "roleA",
+        "verifiedFacts": "The elevation records a defined length against a scheduled section.",
+        "openGaps": "The full scheduled length is not represented.",
+        "actionAndApproval": "The worker logs the difference, the designated masonry reviewer decides the revision and the masonry records coordinator updates the list."
+      },
+      {
+        "stage": "Flag the tile sample without a decision",
+        "roleLabel": "Tile and stone setter",
+        "tone": "roleB",
+        "verifiedFacts": "The zone list names a sample for the remaining area.",
+        "openGaps": "A decision on the sample is absent.",
+        "actionAndApproval": "The setter logs the open item for the finish reviewer. The finish records clerk records the approved result."
+      },
+      {
+        "stage": "Keep the two work limits retrievable",
+        "roleLabel": "Tile and stone setter",
+        "tone": "roleB",
+        "verifiedFacts": "The packages use a common courtyard name and different area identifiers.",
+        "openGaps": "Neither paper entry shows an inspection of the completed work.",
+        "actionAndApproval": "Send the open items to the specified reviewer with each scope’s own identifier."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What the two records must let a reviewer see",
+    "recoveryAcceptanceCriteria": "The masonry record accounts for mapped and outstanding length. The tile record identifies accepted and pending sample decisions. Both retain the name of the decision owner and location of the document.",
+    "defenseLayerNote": "Matching location names makes records easier to find. Each review applies to the work and document it names."
+  },
+  "payAndCerts": {
+    "title": "Compare real wages and the path to steadier work",
+    "summary": "The two May 2025 distributions come from detailed occupations. Use overlap to ask what ordinary hours, pay steps and travel would look like in your local market.",
+    "salaryHeading": "May 2025 national annual wages",
+    "salaryBody": "The tile setter 75th percentile exceeds the stonemason median by $12,830, while the stonemason median is $1,700 higher than the tile setter median. Both detailed May 2025 BLS OEWS national annual rows overlap. In P10/P25/P50/P75/P90 order, Stonemasons (47-2022) earned $39,300/$45,450/$57,390/$71,630/$86,180. Tile and Stone Setters (47-2044) earned $37,140/$45,200/$55,690/$70,220/$86,110. The survey represents covered employee gross straight-time wages and excludes overtime premiums, shift differentials and employer benefit costs.\n\nStonemasonry earnings depend on what the employer offers for a construction or repair assignment, including how much time is available between weather delays and projects. A site setting offer may list a fixed hourly rate and hours tied to room access or project phases. Where an agreement includes apprenticeship steps, use the written scale and ask how credited hours are recorded. Spending time outside paid work can change take-home income in either role.\n\nCompare equivalent offers from the same labor market with one month of usual hours and a second with fewer paid hours. Include commuting, required training and any costs for tools. Give separate lines to regular hours, additional hours and any reimbursement. Use the actual assignment to assess progress. Time in a support-only job may give workplace exposure while leaving the rate and learning path for skilled assignments to be established.",
+    "certs": [
+      {
+        "name": "Masonry apprenticeship and contractor scope",
+        "officialScope": "BLS identifies high school or equivalent and apprenticeship as typical. A California Stone Mason program gives one route with age 17, a 42-month term and an English literacy expectation with no required screening, and no educational minimum listed.",
+        "workplaceBoundary": "California’s C-29 contractor class covers specified masonry and stone construction. It describes what a licensed business can undertake. Apprentice admission, supervision at work and authority to approve drawings or scheduled repairs are separate.",
+        "verificationTips": "Ask the sponsor which assignments count toward training. Verify who supervises the worker and who approves any work outside the original scope.",
+        "officialLinks": [
+          {
+            "label": "California stone mason program",
+            "href": "https://dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=9490"
+          },
+          {
+            "label": "California C-29 contractor scope",
+            "href": "https://www.cslb.ca.gov/about_us/library/licensing_classifications/Licensing_Classifications_Detail.aspx?Class=C29"
+          }
+        ]
+      },
+      {
+        "name": "Tile setting entry and project responsibility",
+        "officialScope": "BLS lists long-term on-the-job training and no formal education credential as typical. The La Verne tile setter apprenticeship example lists 48 months, age 18 and high school or recognized equivalent.",
+        "workplaceBoundary": "California’s C-54 class covers listed tile and certain slab work and excludes structural partition tile. Washington’s public works classifications serve a different purpose, defining which work fits a prevailing wage category. These are separate from a worker’s authorization on a particular job.",
+        "verificationTips": "Ask whether the job covers ceramic tile, stone or both and which drawings or finish records you would be responsible for under supervision.",
+        "officialLinks": [
+          {
+            "label": "California tile setter program",
+            "href": "https://www.dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=115"
+          },
+          {
+            "label": "California C-54 contractor scope",
+            "href": "https://www.cslb.ca.gov/about_us/library/licensing_classifications/Licensing_Classifications_Detail.aspx?Class=C54"
+          },
+          {
+            "label": "Washington public works classifications",
+            "href": "https://lni.wa.gov/licensing-permits/public-works-projects/scopes-of-work"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Check how work, training and review are assigned",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Hours",
+        "question": "What hours stay paid when work pauses or room access changes?"
+      },
+      {
+        "label": "Scope",
+        "question": "Which product and site conditions would I see during supervised work?"
+      },
+      {
+        "label": "Progression",
+        "question": "Who records my supervised work and what evidence matters for the next pay step?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Simulated five-minute courtyard review",
+    "summary": "Choose the masonry scope note or the tile sample note. Use the case facts as written. Your handoff is a dated paper record. The links help identify what the documents are for, and the case has the fields needed to work offline.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Optional references for samples and scope: ",
+    "publicLinks": [
+      {
+        "label": "GSA stone location and appearance samples",
+        "href": "https://www.gsa.gov/orphaned/gsa-home-page/real-estate/preservation-specifications/installation-of-new-limestone-to-match-existing",
+        "note": "Read Samples for how references connect stone type and appearance with a location."
+      },
+      {
+        "label": "UFGS tile sample and product data",
+        "href": "https://nibs-s3-wbdg3-production.s3.us-east-1.amazonaws.com/FFC/DOD/UFGS/UFGS%2009%2030%2010.pdf#page=12",
+        "note": "Read physical page 12 for distinct sample and product data purposes."
+      }
+    ],
+    "factSummaryHeading": "Simulated records for the courtyard: ",
+    "factSummary": "Packet CY-16, version 5, 11:35 local. Wall record W-4 schedules 30 linear feet for review. The elevation map identifies 24 linear feet, leaving 6 linear feet without a mapped reference. The mason flags the discrepancy. The masonry reviewer approves any accepted revision and the masonry records coordinator enters it.\n\nTile record T-2 lists four numbered zones. Three zones have accepted sample records. Zone 2D has a listed sample with no acceptance noted. The setter marks the zone open. The finish reviewer approves the sample and the finish records clerk records each decision.\n\nThe reasons for the missing records, future approval dates and actual condition of the work are unknown. Keep the wall footage separate from the count of tiled zones.",
+    "taskA": {
+      "title": "Wall scope note",
+      "instruction": "Give the scheduled, mapped and outstanding footage. Flag W-4 and name the approval and entry owners."
+    },
+    "taskB": {
+      "title": "Tile sample note",
+      "instruction": "Give the number of accepted sample zones and the zone with an open decision. Name the approval and entry owners."
+    },
+    "rubricTitle": "Keep the quantities and review owners straight",
+    "rubricHeading": "Four checks for each role",
+    "rubricPassRule": "Meet both common checks and both checks for the selected role.",
+    "rubricItems": [
+      "Both: Give CY-16 version 5 at 11:35 local, wall coverage of 24 of 30 linear feet with 6 linear feet unmapped, and accepted samples for three of four zones.",
+      "Both: Keep missing-record reasons, future approval dates and field condition unknown.",
+      "Track A: Report the unmapped reference in W-4 and identify the mason’s status entry.",
+      "Track A: Name the masonry reviewer for approval and masonry records coordinator for entry.",
+      "Track B: Flag T-2 zone 2D and distinguish the listed sample from acceptance.",
+      "Track B: Name the finish reviewer for approval and finish records clerk for entry."
+    ],
+    "sampleAnswerALabel": "Masonry scope handoff: ",
+    "sampleAnswerA": "CY-16 version 5 at 11:35 local. W-4 schedules 30 linear feet. The map accounts for 24 linear feet, so I am logging the missing reference for 6 linear feet. The masonry reviewer signs any revision, which the masonry records coordinator then enters. The tile list separately shows accepted samples in three of four zones. The cause of each missing record, future approval dates and the condition of the actual work remain unknown.",
+    "sampleAnswerBLabel": "Tile sample handoff: ",
+    "sampleAnswerB": "For CY-16 version 5 at 11:35 local, I marked zone 2D in T-2 as open. There is a sample listed without acceptance. Three of the four zones have accepted sample entries. Approval goes to the finish reviewer and the finish records clerk posts the result. W-4 separately maps 24 of 30 linear feet, with 6 linear feet still unmapped. The causes and future approval dates are unknown. These are documentary checks and leave field condition unresolved."
+  },
+  "checklist": {
+    "title": "Bring an example and verify a week on the job",
+    "summary": "Use a past classroom or employment assignment to illustrate a paper skill. Discuss the specific offer in terms of the material, setting, working time and supervision.",
+    "skillsHeading": "Skills to demonstrate",
+    "skillsOptions": [
+      {
+        "id": "elevation",
+        "label": "Locate a masonry section on paper",
+        "summary": "Explain which wall elevation or section would identify the stone work. Give one example of a reference gap and describe who could verify the correct scope.",
+        "interviewQuestions": [
+          "How would a beginning worker learn to read a wall elevation and repair schedule?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "sample",
+        "label": "Connect a sample to a surface area",
+        "summary": "Show how an area register ties product and sample information to a location. Distinguish an approval date from a record of receipt.",
+        "interviewQuestions": [
+          "What details in the room layout or sample list are you responsible for checking?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "handoff",
+        "label": "Write a handoff someone can verify",
+        "summary": "Make a short note that names the source version, open decision, responsible reviewer and record owner. Let another reader trace it to the correct entry.",
+        "interviewQuestions": [
+          "Who owns the decision when a layout or scope document needs updating?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions worth checking",
+    "conditionsOptions": [
+      {
+        "id": "exterior",
+        "label": "Check exterior and heavy-work demands",
+        "summary": "Ask about regular work locations, moving between assignments and the way weather affects guaranteed hours. Find out whether the employer predominantly serves repairs or new construction.",
+        "interviewQuestions": [
+          "What is the mix of exterior repair, lifting and indoor work in the current assignment?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "interior",
+        "label": "Check how a room or floor job is scheduled",
+        "summary": "Ask how long workers can spend on one floor and how the crew gets time in shared spaces. Account for recurring kneeling, lifting and travel.",
+        "interviewQuestions": [
+          "How does room access or other trade work affect the shift?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "progress",
+        "label": "Learn how the employer tracks paid training",
+        "summary": "Check whether the employer has defined supervision and assessment, and how the resulting hours are recorded for the program.",
+        "interviewQuestions": [
+          "Where can I see the wage and work requirements for the next training step?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What is the expected finished scope and which surfaces or stonework are part of it?",
+      "What conditions affect the amount of paid work in a month?"
+    ],
+    "crossTrackNote": "Both roles involve stone or tile, and the working week can feel different because of the scope and site. Use the job’s normal assignments to judge what you can sustain.",
+    "offlinePrintHint": "Take a paper work example and a short question about paid training to the employer."
+  },
+  "faqs": [
+    {
+      "id": "boundary",
+      "question": "Does the job title stone setter identify the exact trade?",
+      "answer": "The title can refer to more than one assignment. Stonemasonry can include stone wall or exterior construction, repairs and some marble setting. Tile and stone setters focus on installed surfaces such as floors or walls. Read the job’s actual work scope and whether it covers one or both kinds of output."
+    },
+    {
+      "id": "entry",
+      "question": "Is apprenticeship the usual way into both?",
+      "answer": "BLS assigns apprenticeship as typical for stonemasonry and long-term on-the-job training for the detailed tile setter role. Registered tile-setting programs also exist. Check the sponsor’s own entry conditions and training assignments. Both employers and programs can require evidence the national table does not describe."
+    },
+    {
+      "id": "pay",
+      "question": "What should someone compare with the two national medians?",
+      "answer": "Separate the guaranteed wage and hours from overtime, travel terms or other variable additions. Ask what recognized responsibility, experience or training counts for progressing to a different rate. Check whether a helper title includes supervised masonry or setting assignments, or mostly material and cleanup support. Then estimate local ordinary and lean month income from the written terms using the same costs and hours assumptions. The national five-point distributions overlap and leave the offer-specific calculation to you."
+    },
+    {
+      "id": "sample",
+      "question": "Does an approved tile or masonry sample show that a section is finished?",
+      "answer": "Approval can establish appearance or another item identified in the sample record. Modern tile specifications can also ask separately for product data and detail drawings. The finished section requires the checks and authority assigned in its project."
+    },
+    {
+      "id": "automation",
+      "question": "How can software or AI assist either job in 2026?",
+      "answer": "Autodesk Takeoff offers separate counts, lengths and areas on digital sheets. Those records can help a team organize quantities and locate areas with open questions. A text tool can help collate a submittal index. A person still verifies which drawing and scope supplied the quantity, and the authorized reviewer owns the actual approval."
+    },
+    {
+      "id": "switch",
+      "question": "What might transfer if I change between masonry and tile setting?",
+      "answer": "Reading drawings and checking location, joint or appearance records can help in either trade. An exterior masonry crew works with different materials and responsibilities from an interior tile crew. Ask a new employer or sponsor to identify which past tasks it recognizes and which ones still need supervised development."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build a masonry scope file or a tile finish register",
+    "summary": "Use only public example categories and invented work references. The outputs are paper evidence for job exploration, with all actual work and approvals outside the project.",
+    "tracks": [
+      {
+        "id": "wall",
+        "title": "Stone repair scope document set",
+        "badge": "Stonemasonry",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read GSA’s sample purpose language. Draw a paper index for three invented elevation sections and label the scope and appearance fields. Give each section a unique reference and reviewer."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a sample crosswalk for three stone appearance references, including one that belongs to a different section. Add a note that lets another reader find the discrepancy."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Make a transmittal with drawing and sample records separate. Name which question goes to scope review and which goes to appearance review. Leave date and approval fields for the authorized response."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble a two-page brief and ask a reader to locate one unmatched sample and one pending scope question. Add a specific training question about how a real crew documents a repair."
+          }
+        ]
+      },
+      {
+        "id": "tile",
+        "title": "Area finish and sample workbook",
+        "badge": "Tile and stone setting",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the UFGS sample and product data descriptions. Make a paper legend that shows the different jobs of the product sheet, sample and assigned area record."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Build three invented room cards and cross-reference their finish entries to the legend. Give a single finish two different area assignments and ask a reader to identify the records that apply."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a change request about an omitted sample disposition and add a line for the approval owner. Make a dated receipt history with the decision status in a separate column."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Make a handoff checklist that a reader can use to find the missing approval and trace the area’s material reference. Bring an interview question about how apprentices see the completed record."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "duties",
+      "title": "Occupation descriptions and training",
+      "links": [
+        {
+          "label": "O*NET Stonemasons",
+          "href": "https://www.onetonline.org/link/details/47-2022.00"
+        },
+        {
+          "label": "O*NET Tile and Stone Setters",
+          "href": "https://www.onetonline.org/link/details/47-2044.00"
+        },
+        {
+          "label": "BLS Masonry Workers",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/brickmasons-blockmasons-and-stonemasons.htm"
+        },
+        {
+          "label": "BLS tile and flooring roles",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/tile-and-marble-setters.htm"
+        },
+        {
+          "label": "BLS detailed training classifications",
+          "href": "https://www.bls.gov/emp/tables/education-and-training-by-occupation.htm"
+        },
+        {
+          "label": "California stone mason sponsor",
+          "href": "https://dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=9490"
+        },
+        {
+          "label": "California tile setter sponsor",
+          "href": "https://www.dir.ca.gov/databases/das/results_aigdetail.asp?varOccId=115"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "May 2025 national wages",
+      "links": [
+        {
+          "label": "Stonemason wage table",
+          "href": "https://www.onetonline.org/link/localwages/47-2022.00"
+        },
+        {
+          "label": "Tile and stone setter wage table",
+          "href": "https://www.onetonline.org/link/localwages/47-2044.00"
+        },
+        {
+          "label": "BLS wage definitions",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Trade scope and job documents",
+      "links": [
+        {
+          "label": "California masonry contractor scope",
+          "href": "https://www.cslb.ca.gov/about_us/library/licensing_classifications/Licensing_Classifications_Detail.aspx?Class=C29"
+        },
+        {
+          "label": "California tile contractor scope",
+          "href": "https://www.cslb.ca.gov/about_us/library/licensing_classifications/Licensing_Classifications_Detail.aspx?Class=C54"
+        },
+        {
+          "label": "Washington public work classifications",
+          "href": "https://lni.wa.gov/licensing-permits/public-works-projects/scopes-of-work"
+        },
+        {
+          "label": "GSA stone location and samples",
+          "href": "https://www.gsa.gov/orphaned/gsa-home-page/real-estate/preservation-specifications/installation-of-new-limestone-to-match-existing"
+        },
+        {
+          "label": "UFGS tile samples and product data",
+          "href": "https://nibs-s3-wbdg3-production.s3.us-east-1.amazonaws.com/FFC/DOD/UFGS/UFGS%2009%2030%2010.pdf#page=12"
+        },
+        {
+          "label": "Autodesk drawing quantity tools",
+          "href": "https://help.autodesk.com/cloudhelp/ENU/Takeoff-Takeoff/files/Takeoff_2D_Sheets.html"
+        }
+      ]
+    }
+  ],
+  "tools": {
+    "title": "Choose one way to test the direction",
+    "summary": "Explore what you like doing, check the work setting, compare another craft or prepare questions for a sponsor.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Explore your work interests",
+        "description": "Compare your interest pattern across work activities.",
+        "purposeHint": "Use if you still want to explore material and construction work more broadly.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Compare your preferred work setting",
+        "description": "Explore preferences connected to work activities, style and conditions.",
+        "purposeHint": "Use to compare the working conditions of masonry projects and floor or wall jobs.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two other roles",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Try a different pair",
+        "description": "Compare two occupations if a job ad uses a different title.",
+        "purposeHint": "Use to compare niche roles such as stone fabrication or terrazzo work.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "tone": "neutral",
+        "title": "Keep an interview checklist",
+        "description": "Save the conditions, pay terms and approval questions you want to clarify.",
+        "purposeHint": "Use to save specific questions about the assignment, training and pay steps.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Stonemasons",
+        "href": "/en/career/jobs/stonemasons"
+      },
+      {
+        "label": "Tile and Stone Setters",
+        "href": "/en/career/jobs/tile-and-stone-setters"
+      }
+    ]
+  }
+}

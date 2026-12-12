@@ -1,0 +1,643 @@
+{
+  "pairId": "timing-device-assemblers-and-adjusters-vs-watch-and-clock-repairers",
+  "locale": "zh-TW",
+  "title": "計時裝置裝配與調校工 vs 鐘錶維修工：交合規的製程批次，還是修好顧客的一件鐘錶？",
+  "shortTitle": "計時裝置裝配與調校工 vs 鐘錶維修工",
+  "description": "比較臺灣計時裝置裝配與調校、鐘錶維修的批次與顧客工單、實際雇用、技能訓練和薪資，附五分鐘紙面試做。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "同款時計在兩個工位有不同的責任。製造端接的是一批新製計時裝置，按裝配工單核料號和版本，交批次、走時及功能檢驗紀錄，異常件先留待品管處理。售後接的是顧客送回的一件鐘錶，鐘錶維修工從收件狀況查故障，在顧客同意的範圍維修，完成後交該件的檢測與服務紀錄。兩邊都可能讀機芯和測走時。想核一致的製程、零件與批號，先看裝配調校；想依單件損況與服務範圍做判斷，先看維修工位。",
+    "roleA": {
+      "badgeTitle": "計時裝置裝配與調校工",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "計時器裝配、所屬工位調校、鐘錶製造組裝",
+      "keywords": "機芯、料號、製造批號、裝配工單"
+    },
+    "roleB": {
+      "badgeTitle": "鐘錶維修工",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "腕錶維修技師、鐘錶維修與售後工位",
+      "keywords": "收件現況、顧客工單、估價同意、交件紀錄"
+    },
+    "interviewBoundaryTitle": "先問工位、圖說和交件責任",
+    "interviewBoundaryQuestions": [
+      "這個職缺負責哪類計時器及機芯？該工位交的是裝配完成、自檢、完整批次放行，還是異常記錄？",
+      "門市會自己收件估價、實際維修，還是轉交中心？誰核實顧客同意的範圍，以及完修與領回條件？",
+      "用人條件寫哪一種訓練與資格？如果要接獨立判斷、批件審查或保固爭議，待遇及責任有何書面差別？"
+    ],
+    "riasecBoundaryNote": "何倫興趣碼僅提示工作活動偏好。任用資格及現地責任依實際工作、適用法規和契約。"
+  },
+  "topology": {
+    "title": "同款時計在製程與售後的交接",
+    "summary": "製程記錄要能追到一批產品。售後工單要能追到顧客託付的一件時計及核准的工作。兩個工位雖都核走時和功能，最後交件不同。",
+    "ariaLabel": "計時裝置裝配與調校工和鐘錶維修工各三步的現地工作圖",
+    "leftZoneTitle": "計時裝置裝配與調校工",
+    "rightZoneTitle": "鐘錶維修工",
+    "centerZoneTitle": "產品批次與單件委託",
+    "leftSteps": [
+      {
+        "title": "核當版裝配工單",
+        "detail": "按受派工位查機芯和料號、圖件或規格版次、製造批號。若相似料號不可通用，先把不符資料標明。"
+      },
+      {
+        "title": "留銜接與測試資料",
+        "detail": "紀錄本批完成件、有效的走時或功能結果和待查異常，使用相關品質文件的適用版次。"
+      },
+      {
+        "title": "交製程品管",
+        "detail": "把可追的批次及不符證據交品管或主管。誰可改規格、同意返工或核放行由工廠權責決定。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "收同一件客品",
+        "detail": "核識別、收件現況、顧客陳述和是否有保固資料；接待記錄和實際技術判斷分開。"
+      },
+      {
+        "title": "確認估價和同意",
+        "detail": "按實物及單位分工形成適用估價。有改服務範圍時，向有權責的人確認顧客同意哪一個版本。"
+      },
+      {
+        "title": "交維修結果及領回資料",
+        "detail": "將實做服務、哪些測試有紀錄、尚不能承諾什麼填回工單。交件、保固及日後聯繫照單位權責。"
+      }
+    ],
+    "upperBridge": {
+      "title": "先追對的材料或物件",
+      "line1": "製程按料號、批號及規格版次對到實際工單。",
+      "line2": "維修核顧客工單、物件身份、收件狀態和保固／估價。"
+    },
+    "lowerBridge": {
+      "title": "各有權責才可續做",
+      "line1": "批次檢查完成後，放行與返工由製程或品管依分工決定。",
+      "line2": "顧客未同意的加作先留待同意，另查誰有權交還物件。"
+    }
+  },
+  "matrix": {
+    "title": "七個面向比較裝配調校和鐘錶維修",
+    "summary": "先看交付、工具、實際工作負擔和場域。展開再比較要向誰拿批准、如何入行及工位節奏。",
+    "roleAColumn": "計時裝置裝配與調校工",
+    "roleBColumn": "鐘錶維修工",
+    "expandButtonLabel": "展開 3 個比較維度",
+    "collapseButtonLabel": "收起 3 個比較維度",
+    "rows": [
+      {
+        "id": "result",
+        "dimension": "做完要交什麼",
+        "roleA": "本班交對得上裝配工單的時計批次、料號及檢測結果。要能分為符合規格、已停留待查和未有有效記錄；如果涉及同批返工，再交屬於該批及該規格版次的資料。",
+        "roleB": "回交這一件時計的現況、顧客同意的服務、已完成內容、測試和交件紀錄。若某項沒做或尚不能證明性能，工單標待查或未核，避免交件時對功能與保固多承諾。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "工具與日常文件",
+        "roleA": "精細裝配工位可接觸零件盤、放大鏡或檢測設備。採用哪種工具與機芯由實際工位、專用夾治具和訓練決定。追資料用裝配工單、物料表、製造批號與走時測試紀錄。",
+        "roleB": "有座鐘、腕錶、鐘錶機械及石英等不同物件。依實際送修和受訓可見放大鏡、走時或功能檢測設備，文書是收件現況照、顧客維修工單、估價或修改同意與交件紀錄。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "哪種工作負擔較難接受",
+        "roleA": "細部操作會考驗手眼穩定、長時間專注與反覆檢驗；同一料號走不同版，需留心辨識和批次留置。若討厭做一致的小步工作、寫紀錄或等主管排除異常，先問工作是否固定於同一工位。",
+        "roleB": "同一天接觸不同年份、款式和顧客情境，配件來源或發現其他現況可能延後交件。須維持精細注意、保管客品並回覆他人進度；若不願處理疑慮、換件同意或保固界線，先問是否兼做門市。",
+        "defaultVisible": true
+      },
+      {
+        "id": "setting",
+        "dimension": "會在哪種單位",
+        "roleA": "臺灣有鐘錶、計時器及其零配件製造的公開工廠例，也有本地企業把製造設在其他地區。辨實際工廠、產品及職責，不從企業登記或觀光組裝體驗推出現行技術招募。",
+        "roleB": "品牌售後中心、實際提供檢修的門市或獨立維修業者工作不同。台灣品牌與門市公開資料可分接待、估價、技術維修及領回；受聘可能只接其中一段，面試要查是否能實作診斷。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "誰核批次或顧客加作",
+        "roleA": "哪一批可採合格資料、能否返工、隔離品能否重新進入作業，按公司品管責任分派。如果只是上工位填寫檢驗資料，不能因本班都登錄完成而自判全批可放行。",
+        "roleB": "技師有權依分派檢查與記錄，估價或服務要讓顧客按使用的工單版本確認。更換範圍、額外費用、恢復某項功能承諾或交件批准，需循品牌或工坊書面流程。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "任用先問哪種能力",
+        "roleA": "招募時問是否能從標準工序、打樣或品質異常判讀開始，會不會接裝配、走時調校或單純記錄。示範課程及參觀體驗不等於招募或正式操作授權。",
+        "roleB": "可有門市培訓、品牌技師條件或工會課。所查 115 年全國及即測簡章未見鐘錶修護列項，別因課程帶「專業」便當成國家檢定。請雇主說明培訓、技師及服務任務的實際要求。",
+        "defaultVisible": false
+      },
+      {
+        "id": "pace",
+        "dimension": "什麼時候算交完",
+        "roleA": "檢查同批多件時，要核是否採相同規格、使用當班的有效紀錄，並寫下不符件待查狀態。批次先留置，下一班只沿品管可追的決定續看。",
+        "roleB": "每件時計按顧客同意、配件、測試或保固處理時間推進。某看似相同的症狀也可能須等單件另做判斷；完成測試後，仍需核客品身份、是否已通知及能否交件。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "同一款時計的兩張工作單，各有一筆舊資料",
+    "summary": "假設製造端核一批還在廠內的時計，售後收到另一件同款已使用的時計。兩組各發現手上的憑據看來像是舊版，先確認能交給誰。",
+    "triggerLabel": "發生了什麼：",
+    "triggerBody": "製造端收到批次檢驗表，某筆標了上一版規格。售後端手上有新版估價，但顧客同意記錄寫舊版。外觀看似相同，適用範圍仍須核原件。",
+    "triggerCaveat": "全用自訂案號和紙面結果。不拿客品、開錶、測防水或走時、操作任何儀器，也不接觸顧客資料。",
+    "recoveryAcceptanceTitle": "什麼條件下可以交卷，什麼還要等批准",
+    "recoveryAcceptanceCriteria": "製造端把批次、適用版次、已核和待查件分開，交品管或主管按書面權限核對。售後端列同意的服務內容、待補和可交給顧客的資料，若費用或內容改變須回覆確認新版，再按工單續辦。",
+    "defenseLayerNote": "同款時計可處於不同階段。製造記錄不承擔顧客同意，售後估價也不能替代檢驗結果或批次放行。",
+    "rows": [
+      {
+        "stage": "本版批件",
+        "roleLabel": "計時裝置裝配與調校工",
+        "tone": "roleA",
+        "verifiedFacts": "有同批的製程檢驗表和指定版本。",
+        "openGaps": "一筆測試憑據的版次和適用件號需回查。",
+        "actionAndApproval": "由指定工位查原始結果，品管依現有權責處理暫留。"
+      },
+      {
+        "stage": "現行估價與同意",
+        "roleLabel": "鐘錶維修工",
+        "tone": "roleB",
+        "verifiedFacts": "收到顧客來件及保管紀錄，看到兩版估價。",
+        "openGaps": "顧客對新版是否同意未明。",
+        "actionAndApproval": "先依分派追新版同意，維修主管確認現有可交文件。"
+      },
+      {
+        "stage": "完成測試後回交",
+        "roleLabel": "鐘錶維修工",
+        "tone": "roleB",
+        "verifiedFacts": "能分開保存兩版估價和目前已做的工作。",
+        "openGaps": "追加服務或交件是否已批准還待查。",
+        "actionAndApproval": "依原工單留下未准狀態，待權責者處理。"
+      }
+    ]
+  },
+  "payAndCerts": {
+    "title": "計時裝置裝配和鐘錶維修薪資如何核實",
+    "summary": "先分製造全時受僱、售後工位、門市接待與獨立維修承作。實際領多少要看雇主和所負責的技術及交件範圍。",
+    "salaryHeading": "公開統計、個別計薪與可比書面條件",
+    "salaryBody": "勞動部職類別薪資調查表 3「精密儀器製造及修理人員」涵蓋多種精密設備。表 5 有製造業及其光學電子等產業欄，表 9 有批零近類、部分零售欄缺值，表 20 有個人及家庭用品維修業的操作母類。皆不能拆出這兩個窄職。調查用臺灣部分行業全時受僱、排除政府機關；114 年 7 月經常性薪資以新臺幣元、113 年全年薪資所得用萬元，屬不同期間。\n\n裝配確認月薪、時薪、工位或班別津貼和績效，打樣、調校、首件核對或品管帶班的職級另查。維修問門市或中心受僱方式、培訓期固定薪與是否有績效，詢問單件試診、估價、返修、保固及跨店支援如何算。若獨立承作，顧客付的維修報價還含零件、設備和服務成本，不能當技師拿的工資。\n\n比較同城、同級與同類任用的兩份書面條件，用同一期間核固定給付、保障工時、加班及班別津貼，再分開門市排班、跨店支援、件數獎金或不保障給付。問獨立負責批次調校或單件檢修、覆核是否算職級與調薪，只有抄表或收件不該按同一責任比較。",
+    "certs": [
+      {
+        "name": "115 年核對的國家技能檢定範圍",
+        "officialScope": "所核技檢中心職類規範索引、115 年全國簡章 115.08 版及 115 年即測即評 115-3A 版，未見鐘錶維修、鐘錶修護或計時裝置的獨立報檢列項。",
+        "workplaceBoundary": "核定課程、雇主內訓、國外認證和臺灣當期國家技術士檢定各須另查。特定公司可按工位設定訓練和授權，不依某份課程名推全臺統一資格。",
+        "verificationTips": "查最新技檢中心規範索引與當年簡章、職類代碼、梯次及增修公告，並問任用單位要看的實際證明。",
+        "officialLinks": [
+          {
+            "label": "勞發署技檢中心技能檢定規範索引",
+            "href": "https://www.wdasec.gov.tw/News.aspx?Create=1&n=51954D6AB42BECBF&sms=4C9F24535BA50B1F"
+          },
+          {
+            "label": "115 年全國技術士技能檢定簡章 115.08 版",
+            "href": "https://ws.wda.gov.tw/001/Upload/315/relfile/2019_1.pdf"
+          },
+          {
+            "label": "115 年即測即評及發證 115-3A 版",
+            "href": "https://ws.wda.gov.tw/Download.ashx?n=MDYyMy0xMTUtM0HnsKHnq6AucGRm&u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMC80NTE4L2MzODdiYjhiLTUzOTktNGQ1OC04Njc4LWE0MGUyYWRjZTQzYS5wZGY%3D"
+          }
+        ]
+      },
+      {
+        "name": "鐘錶售後訓練與公司工位授權",
+        "officialScope": "勞發署北基宜花金馬分署 115 年上半年核定鐘錶維修技術專業班，是工會的訓練個案。品牌另可安排內部訓練、受派時計及服務範圍，依公開任用公告與售後條款。",
+        "workplaceBoundary": "課程屬學習機會，是否可收件、做機芯維修、確認費用或交還，依實際工位與顧客同意。裝配端對製造放行的授權另由用人方查核。",
+        "verificationTips": "問能否從學徒或技術員起步、需要何種作品和年資、何時能受派獨立工作，請雇主出示書面工位與批准流程。",
+        "officialLinks": [
+          {
+            "label": "勞發署 115 年上半年自主學習核定清冊",
+            "href": "https://ws.wda.gov.tw/Download.ashx?n=MTE15bm05bqm5LiK5Y2K5bm05o%2BQ5Y2H5Yue5bel6Ieq5Li75a2457%2BS6KiI55Wr5qC45a6a6Kqy56iL5piO57Sw6KGoLeWMl%2BWIhue9si5wZGY%3D&u=LzAwMS9VcGxvYWQvMzA4L3JlbGZpbGUvMTAwOTEvMTg2NDQ0LzVlM2NlMWM5LWYwOTEtNDc2Ni1hYjY0LWU1NmYwYmIyMzJkZi5wZGY%3D#page=4"
+          },
+          {
+            "label": "Swatch 集團台灣分公司公開職缺",
+            "href": "https://www.104.com.tw/company/dbbbju0?jobsource=joblist_r_cust"
+          },
+          {
+            "label": "台灣愛彼錶公司顧客服務一般條款",
+            "href": "https://www.audemarspiguet.com/content/dam/ap/com/services/terms-and-conditions/AP_COND_GENERALES_TAIWAN_CNT_2021.pdf#page=1"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "請雇主指出書面條件",
+    "interviewChecklistQuestions": [
+      {
+        "label": "工位",
+        "question": "這個缺是貼標組裝、走時調校、品質異常、收件估價或獨立維修？當班要交什麼？"
+      },
+      {
+        "label": "薪資",
+        "question": "固定工資、工時、班別與跨店各怎麼算？有無獎金、保證工時及培訓期給付？"
+      },
+      {
+        "label": "權責",
+        "question": "一批可否放行、單件能否加作、交件與保固由哪些人核，這些責任是否納入職級？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "看你想追同批結果或顧客的一件時計",
+    "summary": "寫下自己願意對哪一種成果負責。若有志於視情況修護，問實際會接到什麼工單；想投入製程，問是否能核到批次和品質。",
+    "skillsHeading": "想練的工作技能",
+    "conditionsHeading": "願意接受的工地條件",
+    "crossTrackNote": "兩邊的細部精密能力都重要。不同的是，裝配回工單所載批次與版本；維修回顧客單件現況及同意。",
+    "offlinePrintHint": "勾選各一項，寫下目前看過和仍需核實的任用條件。",
+    "defaultInterviewQuestions": [
+      "這個職缺負責哪類計時器及機芯？該工位交的是裝配完成、自檢、完整批次放行，還是異常記錄？",
+      "門市會自己收件估價、實際維修，還是轉交中心？誰核實顧客同意的範圍，以及完修與領回條件？",
+      "用人條件寫哪一種訓練與資格？如果要接獨立判斷、批件審查或保固爭議，待遇及責任有何書面差別？"
+    ],
+    "skillsOptions": [
+      {
+        "id": "lot",
+        "track": "roleA",
+        "label": "核製程批號及工單",
+        "summary": "從當班資料追回料號、規格版次和走時測試，辨識同批不同版或不合規記錄。",
+        "interviewQuestions": [
+          "如果工單改版，誰通知當班及留群組紀錄？"
+        ]
+      },
+      {
+        "id": "quality",
+        "track": "roleA",
+        "label": "用記錄交品質異常",
+        "summary": "每件的可用和留置資料應對回特定批號，不把異常與整批已准混寫。",
+        "interviewQuestions": [
+          "品管核放行前，哪些異常須由自己交回查？"
+        ]
+      },
+      {
+        "id": "intake",
+        "track": "roleB",
+        "label": "核收件、現況和估價",
+        "summary": "顧客的實體物件要對回工單、現況及哪一版報價，才知道實際可做什麼。",
+        "interviewQuestions": [
+          "收件估價後若需換零件，向誰取得何種同意？"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleB",
+        "label": "把完修與交件證據分開",
+        "summary": "工單寫得清楚已做範圍、測試及可否領回，不讓單件物品身份混在一起。",
+        "interviewQuestions": [
+          "完修由誰檢查，交件資料由門市或維修人員準備？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "bench",
+        "track": "roleA",
+        "label": "能長時間注意同類細項",
+        "summary": "工作可能長時間盯細部，並操作相似規格的多件裝置。耐性與查版都屬實際條件。",
+        "interviewQuestions": [
+          "工時休息、設備防護及工位輪替怎麼安排？"
+        ]
+      },
+      {
+        "id": "workflow",
+        "track": "roleA",
+        "label": "接受因品質異常等追查",
+        "summary": "有不合件需留置而不是硬完成，本日產出和可交批次因此要分開。",
+        "interviewQuestions": [
+          "留置與待料時的計薪、換工位及追蹤怎麼辦？"
+        ]
+      },
+      {
+        "id": "client",
+        "track": "roleB",
+        "label": "能處理顧客對費用與時間的疑問",
+        "summary": "單件進度取決於何時確認報價及材料，上門取回前要確認工單允許的資訊。",
+        "interviewQuestions": [
+          "這個缺要不要直接接待、追蹤客戶及解釋保固？"
+        ]
+      },
+      {
+        "id": "responsibility",
+        "track": "roleB",
+        "label": "願意保護客品及遵循保固",
+        "summary": "形貌、零件與委託可能是對方重要的紀錄，碰未獲准的更換先回到工單和權責人。",
+        "interviewQuestions": [
+          "品牌只准修哪類產品，對第三方或已改裝品怎麼分派？"
+        ]
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "任選一軌，五分鐘核製造批件或顧客工單",
+    "summary": "任選一軌，約五分鐘。只看自訂批號、結果紀錄及零件同意文件。無需碰觸鐘錶或設備，不做真的測試、拆錶或維修。",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "公開原件：",
+    "publicLinks": [
+      {
+        "label": "主計總處精密儀器製造及修理人員",
+        "href": "https://www.stat.gov.tw/StandardOccupationalClassificationContent.aspx?Level=4&PID=NzMxMQ%3D%3D&RID=6&n=3145&sms=11196"
+      },
+      {
+        "label": "台灣愛彼客戶服務一般條款",
+        "href": "https://www.audemarspiguet.com/content/dam/ap/com/services/terms-and-conditions/AP_COND_GENERALES_TAIWAN_CNT_2021.pdf#page=1"
+      }
+    ],
+    "factSummaryHeading": "離線題面：",
+    "factSummarySegments": [
+      {
+        "text": "A 軌週一 10:35，製造批號 M9，檢驗表 A-18 第 4 版。五件 J1 至 J5 的結果都到，但 J5 只有第 3 版的走時結果；J1 至 J4 均為本批本版。品管主管只准移交差異表，未准全批放行。品質工程師審閱，受指派的製程紀錄員查 J5 本版結果。"
+      },
+      {
+        "text": "B 軌週一 15:20，顧客工單 S-42 第 2 版。應核三份：收件紀錄、現況照、顧客對本版更換零件的估價同意。前兩份齊；顧客只同意第 1 版的保養，未同意第 2 版換件。維修主管審閱且只准交新版估價，未准換件或交還。受指派的售後承辦向顧客查本版同意。"
+      }
+    ],
+    "taskA": {
+      "title": "A 軌｜交製程檢驗差異",
+      "instruction": "列時點、批號、表號與版次、有效結果份數或件數占比。指出舊版件及由誰查證，寫明審閱與批准範圍。"
+    },
+    "taskB": {
+      "title": "B 軌｜交顧客工單缺件",
+      "instruction": "列時點、單號與版次、已核文件占比。保留顧客目前的同意及未同意，寫誰審、誰查、可交什麼及未准。"
+    },
+    "rubricHeading": "每軌檢查四項",
+    "rubricTitle": "紙面交接自檢",
+    "rubricPassRule": "只選一軌；兩項共用加兩項本軌全明白。批准的是文件交接，現場及物件處置按題面仍未核准。",
+    "rubricItems": [
+      "共用：寫對時點、單號、版次、核計單位與分母。",
+      "共用：指明批准人、審閱人、實際受指派回查人，可交及未准的範圍均寫。",
+      "A軌：套本批本版條件，列 J1 至 J4 可核，寫出結果比例。",
+      "A軌：排除 J5 第三版走時結果，列回查本版而非視作不良或合格。",
+      "B軌：認收件紀錄與現況照為本工單齊備兩份，列實際份數和分母。",
+      "B軌：顧客僅同意第一版保養，查第二版換件估價同意，未准換件或交還。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerA": "週一十時三十五分，批號 M9、A-18 第四版。五件都有結果，但 J1 到 J4 才是本批本版，五件之中四件可核。J5 只有第三版的走時結果，留待查，由品質工程師審閱，受指派的製程紀錄員回查本版結果。品管主管目前只准移交差異表，全批還沒有准放行。",
+    "sampleAnswerB": "週一十五時二十分，S-42 第二版。三份應核文件中，收件紀錄及現況照兩份齊全。顧客只同意第一版的保養，尚未同意第二版的換件。由維修主管審閱，受指派的售後承辦向顧客查本版同意。主管已准交新版估價，沒有核准換件或交還這件鐘錶。"
+  },
+  "tools": {
+    "title": "依這次選職找工具",
+    "summary": "選一項和你現在最相關的工作問題。",
+    "cards": [
+      {
+        "id": "interest",
+        "badge": "探索方向",
+        "meta": "興趣偏好",
+        "title": "比較相鄰的工作活動",
+        "description": "用何倫興趣測驗整理偏好，再對照每天的工作活動。",
+        "purposeHint": "適合剛縮到相近兩三個工種。",
+        "tone": "neutral",
+        "ctaLabel": "做何倫興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "style",
+        "badge": "核對條件",
+        "meta": "工作方式",
+        "title": "我願意做到哪一段交付",
+        "description": "檢查自己對班組、查驗與現地環境的工作風格。",
+        "purposeHint": "適合已在比較實際職缺。",
+        "tone": "accent",
+        "ctaLabel": "查看職業測驗",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "比較鄰近工種",
+        "meta": "職業對比",
+        "title": "並排比較現地與製造工作",
+        "description": "找相鄰工種核用人條件、交付物和職務範圍。",
+        "purposeHint": "適合還在找哪種工地或加工工位。",
+        "tone": "roleA",
+        "ctaLabel": "前往職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "準備面試",
+        "meta": "探索工作表",
+        "title": "記下想問的工位與計薪條件",
+        "description": "將給付、保證工時、施工地點及另需的資格列成問題。",
+        "purposeHint": "適合已可聯繫用人單位。",
+        "tone": "roleB",
+        "ctaLabel": "開啟探索工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個固定職業",
+    "profileLinks": [
+      {
+        "label": "計時裝置裝配與調校工",
+        "href": "/zh-TW/career/jobs/timing-device-assemblers-and-adjusters"
+      },
+      {
+        "label": "鐘錶維修工",
+        "href": "/zh-TW/career/jobs/watch-and-clock-repairers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "裝配調校工和鐘錶維修工的工作都要查走時嗎？",
+      "answer": "兩邊都可能查走時或功能。裝配按製令、料號及批號驗證新製裝置；維修要看已使用的客品狀況、同意範圍與實際做過的服務。看使用工具不能代替看交付。"
+    },
+    {
+      "id": "salary",
+      "question": "計時裝置裝配與鐘錶維修的薪資怎麼比？",
+      "answer": "先問製造底薪、輪班和工位津貼，維修端是否是正職、學徒訓練、門市支援或自己承作，查固定薪與件數獎金。問能否獨立調校、診斷、交批次或完修資料，是否計職級及調薪以辨只抄表或收件。用同城同級、等時數的書面保障給付，另算外勤、加班與不保障獎金。廣職類無兩職精確薪差。"
+    },
+    {
+      "id": "tests",
+      "question": "115 年可報考鐘錶修護技術士嗎？",
+      "answer": "所查的 115 年全國與即測即評官方簡章沒有鐘錶修護或計時裝置等獨立職類的報名列項。勞發署核定的工會課及雇主內訓屬不同管道。報名前查正式技檢公告、年份及職類代碼。"
+    },
+    {
+      "id": "authorized",
+      "question": "有品牌訓練就能接所有鐘錶工單嗎？",
+      "answer": "看訓練或品牌授權適用的工位與產品。接待、檢查、技術維修、估價、保固判斷及交件可由不同角色分開，顧客加作同意也按實際條款處理。"
+    },
+    {
+      "id": "factory",
+      "question": "在臺灣看到鐘錶品牌就表示製造工位在臺灣嗎？",
+      "answer": "先查公司登記、實際工廠與現在招募。企業可能同時有臺灣售後服務據點、國外製造、生產代工或觀光等業務，不能從品牌據點推某個組裝職缺位置。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 工具能做批次品檢或核顧客同意嗎？",
+      "answer": "經單位授權可在紙面資料上檢查是否缺批號、版本、工單或收件證明。合格判定要回實際量測與規格，顧客是否同意要查原資訊，工具提示不能替代品管批准或送修者的授權。"
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "紙上作品",
+    "title": "四週做新製批次和單件送修的紙上作品",
+    "summary": "以公開職種說明及售後條款作欄位參考，全部料號、照片索引與工單皆自訂。無客品、工具操作、個人資訊或真實價格。",
+    "tracks": [
+      {
+        "id": "a",
+        "title": "計時裝置裝配與調校工",
+        "badge": "工作文書",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "畫裝配工單到出貨的文件流程，分工位、規格、品質異常與批准。標哪份文書只是交資料，哪件才需要品管放行。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "做一份模擬批次清冊，寫料號、機芯版次、完成數及待核。插入一筆相似料號讓同學指出需查原件。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "做走時或功能測試資料索引，數值只用自訂的合格／欠缺標籤，不練任何測試方法。註明誰須查有效版及原紀錄。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "寫一張批次異常報告，將可移交資料、隔離與暫未放行區分。請同學查出出貨需向誰取得可追批准。"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "title": "鐘錶維修工",
+        "badge": "工作文書",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "用品牌公開條款列收件工單、外觀及估價欄位，改成完全自訂的匿名物件，避免填真的顧客資料。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "做兩版報價與顧客同意的紙面對照，標出增加的服務是否有新版允許；請同學指出哪一項仍未核准。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "做接待、技師與品管各一張分工單，標誰檢查、誰回信及誰可核交件。留一筆只有檢測、沒有換件批准的例外。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "寫售後交件和保固議題的紙面摘要，分實際完成、原本同意及仍待查的性能或費用。"
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "identity",
+      "title": "固定職種及臺灣行職業分類",
+      "links": [
+        {
+          "label": "O*NET 計時裝置裝配與調校工",
+          "href": "https://www.onetonline.org/link/summary/51-2061.00"
+        },
+        {
+          "label": "O*NET 鐘錶維修工",
+          "href": "https://www.onetonline.org/link/summary/49-9064.00"
+        },
+        {
+          "label": "主計總處精密儀器製造及修理人員",
+          "href": "https://www.stat.gov.tw/StandardOccupationalClassificationContent.aspx?Level=4&PID=NzMxMQ%3D%3D&RID=6&n=3145&sms=11196",
+          "note": "7311，涵蓋多種設備。"
+        },
+        {
+          "label": "主計總處鐘錶製造業",
+          "href": "https://www.stat.gov.tw/StandardIndustrialClassificationContent.aspx?Level=4&PID=Mjc1Mg%3D%3D&RID=12&n=3144&sms=11195",
+          "note": "2752。"
+        },
+        {
+          "label": "主計總處未分類其他個人及家庭用品維修業",
+          "href": "https://www.stat.gov.tw/StandardIndustrialClassificationContent.aspx?Level=4&PID=OTU5OQ%3D%3D&RID=8&n=3144&sms=11195",
+          "note": "9599 例含鐘錶。"
+        }
+      ]
+    },
+    {
+      "id": "production",
+      "title": "臺灣製造與用人原證",
+      "links": [
+        {
+          "label": "經濟部王鼎精密商工登記",
+          "href": "https://findbiz.nat.gov.tw/fts/company/34597318"
+        },
+        {
+          "label": "經濟部新北市製造資料",
+          "href": "https://www.moea.gov.tw/MNS/DOS/content/wHandMenuFile.ashx?file_id=40350#page=32",
+          "note": "第 32 頁工廠產品。"
+        },
+        {
+          "label": "台灣區鐘錶工業同業公會名錄",
+          "href": "https://twciatwn.org.tw/public/p9.html",
+          "note": "不同產品類別與零件。"
+        }
+      ]
+    },
+    {
+      "id": "service",
+      "title": "臺灣售後、工單與培訓",
+      "links": [
+        {
+          "label": "Swatch 集團台灣分公司公開職務",
+          "href": "https://www.104.com.tw/company/dbbbju0?jobsource=joblist_r_cust"
+        },
+        {
+          "label": "台灣愛彼錶客戶服務一般條款",
+          "href": "https://www.audemarspiguet.com/content/dam/ap/com/services/terms-and-conditions/AP_COND_GENERALES_TAIWAN_CNT_2021.pdf#page=1",
+          "note": "估價、改版及顧客同意。"
+        },
+        {
+          "label": "台灣精工服務中心",
+          "href": "https://www.seikowatches.com/tw-zh/customerservice/contact/servicecenter"
+        },
+        {
+          "label": "技檢中心規範索引",
+          "href": "https://www.wdasec.gov.tw/News.aspx?Create=1&n=51954D6AB42BECBF&sms=4C9F24535BA50B1F"
+        },
+        {
+          "label": "115 年全國檢定簡章 115.08 版",
+          "href": "https://ws.wda.gov.tw/001/Upload/315/relfile/2019_1.pdf"
+        },
+        {
+          "label": "115 年即測即評及發證簡章 115-3A",
+          "href": "https://ws.wda.gov.tw/Download.ashx?n=MDYyMy0xMTUtM0HnsKHnq6AucGRm&u=LzAwMS9VcGxvYWQvMzMxL3JlbGZpbGUvMC80NTE4L2MzODdiYjhiLTUzOTktNGQ1OC04Njc4LWE0MGUyYWRjZTQzYS5wZGY%3D"
+        },
+        {
+          "label": "勞發署 115 年上半年自主學習核定課程",
+          "href": "https://ws.wda.gov.tw/Download.ashx?n=MTE15bm05bqm5LiK5Y2K5bm05o%2BQ5Y2H5Yue5bel6Ieq5Li75a2457%2BS6KiI55Wr5qC45a6a6Kqy56iL5piO57Sw6KGoLeWMl%2BWIhue9si5wZGY%3D&u=LzAwMS9VcGxvYWQvMzA4L3JlbGZpbGUvMTAwOTEvMTg2NDQ0LzVlM2NlMWM5LWYwOTEtNDc2Ni1hYjY0LWU1NmYwYmIyMzJkZi5wZGY%3D#page=4"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "勞動部臺灣職類別薪資調查",
+      "links": [
+        {
+          "label": "114 年職類別薪資調查口徑",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/"
+        },
+        {
+          "label": "原表 3",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "精密儀器製造與修理廣類。"
+        },
+        {
+          "label": "原表 5",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435005.ods",
+          "note": "製造業及相關產業。"
+        },
+        {
+          "label": "原表 9",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435009.ods",
+          "note": "批發及零售業相鄰類別。"
+        },
+        {
+          "label": "原表 20",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435020.ods",
+          "note": "其他服務業相鄰業別。"
+        }
+      ]
+    }
+  ]
+}

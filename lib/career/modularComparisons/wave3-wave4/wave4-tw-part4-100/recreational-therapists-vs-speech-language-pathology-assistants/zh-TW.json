@@ -1,0 +1,580 @@
+{
+  "pairId": "recreational-therapists-vs-speech-language-pathology-assistants",
+  "locale": "zh-TW",
+  "title": "娛樂治療師 vs 言語病理學助理：同一套圖卡，誰能改計畫？",
+  "shortTitle": "娛樂治療師 vs 言語病理學助理",
+  "description": "比較臺灣職能復健科的娛樂治療，以及語言治療所可查的教材與行政支援。分辨執業資格、海外助理、記錄、排班及計薪方式。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "臺灣職能復健科可能以桌遊或其他休閒活動做專業介入，職能治療團隊按目標進行並留下治療紀錄。語言治療所公開的行政支援工作會整理既有教材、處理約診和文件。有些臺灣職缺雖叫研究助理，實際要求語言治療師證書，工作含評估與治療。若你在比較這兩個固定職種，先分清台面上的圖卡由誰整理、活動由誰納進專業計畫，以及修改計畫前到底要找誰。",
+    "roleA": {
+      "badgeTitle": "娛樂治療師",
+      "riasecLabel": "何倫 SIR｜社會型・研究型・實作型",
+      "aliases": "Recreational Therapists。本文臺灣醫療場景以具名職能治療團隊為對照。",
+      "keywords": "職能復健科、活動觀察、娛樂治療、治療紀錄"
+    },
+    "roleB": {
+      "badgeTitle": "言語病理學助理",
+      "riasecLabel": "何倫 SCI｜社會型・事務型・研究型",
+      "aliases": "Speech-Language Pathology Assistants。臺灣相鄰職務的樣本使用治療所行政支援。",
+      "keywords": "既有教材、圖卡、文件建檔、約診"
+    },
+    "interviewBoundaryTitle": "先問工作做進哪一本紀錄",
+    "interviewBoundaryQuestions": [
+      "這份工作要交臨床觀察、完成資格規定的紀錄，還是清點供團隊使用的材料？",
+      "遇到教材版本不符時誰決定重新發放，臨床計畫要往哪個責任人確認？"
+    ],
+    "riasecBoundaryNote": "何倫向量反映職業活動中的興趣類型，無法證明可受僱或執業。臺灣和海外助理制度各核。"
+  },
+  "topology": {
+    "title": "從觀察文件到素材登記，有兩個核對點",
+    "summary": "同一個紙本媒材可出現在治療與行政流程。工作差在要交什麼、能確認到哪裡，以及有權更動的範圍。",
+    "ariaLabel": "職能復健團隊活動文件和治療所教材管理的流程圖",
+    "leftZoneTitle": "職能復健科的活動與觀察",
+    "leftSteps": [
+      {
+        "title": "依團隊安排",
+        "detail": "查這節活動對應的目標、醫師照會或其他適用文件。使用現行版本及專業人員指定的觀察欄。"
+      },
+      {
+        "title": "辨識有效資訊",
+        "detail": "寫觀察是何時何地做的，把已看見的反應、未填資料和無法查證的部分分開，不用零補空白。"
+      },
+      {
+        "title": "交進正式紀錄",
+        "detail": "把已核實的事交給具資格且受指派的專業人員。是否作後續臨床調整要回到執業規定與團隊分工。"
+      }
+    ],
+    "centerZoneTitle": "哪份文件可以被改動",
+    "upperBridge": {
+      "title": "教材或清單的更正",
+      "line1": "編錯頁碼、缺件、舊版留在現場，先回清單查明。",
+      "line2": "更正物料資訊有行政責任人與適用的發放版本。"
+    },
+    "lowerBridge": {
+      "title": "計畫與臨床紀錄的更動",
+      "line1": "若請求牽涉介入目標、評估或訓練內容，送該專業責任人。",
+      "line2": "文件方便使用只是支援，不能據此簽正式紀錄。"
+    },
+    "rightZoneTitle": "語言治療所行政支援",
+    "rightSteps": [
+      {
+        "title": "讀取既有版本",
+        "detail": "依確定的圖卡清單、檔案名稱與場次，準備既有教材及報表，確定誰提供版次。"
+      },
+      {
+        "title": "維護預約和檔案",
+        "detail": "核對是行政上收到資料、資料可讀，還是專業人員已判讀。三種狀態進不同紀錄。"
+      },
+      {
+        "title": "把例外交回窗口",
+        "detail": "缺件交行政主管處理。有人問如何調整活動或解讀臨床情況，將問題送專業人員，不以自己的推斷回答。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "同一份材料如何分工",
+    "summary": "比較臺灣可查的娛樂治療與治療所支援樣本，另說明國外助理的監督制度。看職缺時也比對工作內容，不只讀職稱。",
+    "roleAColumn": "A｜治療團隊的娛樂治療",
+    "roleBColumn": "B｜言語病理學助理與臺灣相鄰支援",
+    "expandButtonLabel": "展開三行",
+    "collapseButtonLabel": "收起三行",
+    "hybridRoleNote": {
+      "prefix": "有些雇主把研究、行政與專業治療放在一份合約，例如馬偕早療中心的助理職務。",
+      "linkLabel": "查看言語病理學助理的職業檔案",
+      "href": "/zh-TW/career/jobs/speech-language-pathology-assistants",
+      "suffix": "。投履歷之前先核公告是否要求語言治療師證書及臨床任務。"
+    },
+    "rows": [
+      {
+        "id": "out",
+        "dimension": "最後要交什麼",
+        "roleA": "院內職能復健團隊可使用休閒活動來執行自己的治療計畫。活動後留下執行時間、狀況及與團隊目標相關的紀錄，供後續專業覆核。",
+        "roleB": "臺灣已核康語案例交既有教材、報表和活動資料，心星案例另有約診與文件歸檔。海外助理則在合適的機構與專業監督下，另可協助執行既定治療計畫。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "日常工具和交接",
+        "roleA": "用活動安排、治療紀錄和醫師照會等文件，核對各項工作適用的場次、版本與完成情形。團隊若安排不同活動，仍須守住紀錄的時點和責任。",
+        "roleB": "用現有圖卡、教材版次清單、約診簿與歸檔欄核件。一張圖卡缺了是資料例外，改治療材料的用法或改計畫要走專業管道。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "資格能授權到哪",
+        "roleA": "臺灣職能治療師可依法評估並做娛樂治療。以疾病治療為目的須依醫師開具的診斷、照會或醫囑，非以疾病治療為目的有例外。職能治療生列舉有娛樂治療、未列職能治療評估，須依醫師開具的診斷及書面指示，或在職能治療師監督指導下工作。",
+        "roleB": "已核治療所的行政支援只以具名事例呈現。臺灣溝通、語言、吞嚥等評估與治療業務另有規範；執行業務的語言治療師依醫師診斷後照會或醫囑，並親自製作紀錄。美國 ASHA 框架的助理也不能自行建立或修改照護計畫。",
+        "defaultVisible": true
+      },
+      {
+        "id": "coordination",
+        "dimension": "和誰合作",
+        "roleA": "醫師、職能治療團隊及其他院內人員各自提供資料。遇到醫師開具的照會或醫囑有疑義，須由職能治療師詢明後再辦。",
+        "roleB": "行政端可能面對治療師、預約者與主管。要說明一般排程時查正式資料，問到某人的評估或臨床表現，請相關專業人員在合適的管道回覆。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工作代價",
+        "roleA": "有團體活動也有活動後紀錄。若只想做設計或熱鬧互動，不想花相當時間查通知、修紀錄或接受督導，容易低估這份工作的負荷。",
+        "roleB": "教材和預約更新有常規與例外，臨時取消、檔名相似、晚間班及週六排班都可能打斷原本節奏。若希望工作從一開始就能獨立調整臨床內容，行政支援的責任無法滿足這個期待。",
+        "defaultVisible": true
+      },
+      {
+        "id": "quality",
+        "dimension": "哪些數字有用",
+        "roleA": "核對觀察欄是否完整，以實際觀察工作為分母。推論活動有效需合適的比較和專業判讀，不能用出席、記錄比例或外觀看起來有興趣代替。",
+        "roleB": "看預計收齊哪些圖卡、實際有幾份符合現行版，或檢查哪筆預約仍待確認。這些數字可以呈現行政交班是否成功，和個案療效分開。",
+        "defaultVisible": false
+      },
+      {
+        "id": "arrangements",
+        "dimension": "能在哪裡找工作",
+        "roleA": "從院所復健、精神復健團隊及公開具名的職能治療職缺看條件。問團體帶領和其他專業業務各占多少，需不需要夜間、假日或外勤支援。",
+        "roleB": "臺灣案例有全時行政以及長期兼職，場域多半與單一雇主實際需求相關。若鎖定海外助理，要核所在地制度、督導與僱用資格。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "入行的分岔",
+        "roleA": "國外 CTRS 屬另一套專業認證。臺灣團隊的職能治療職缺查證書、執業登記與實際業務；同樣用休閒活動不代表所有職稱適用同一條路。",
+        "roleB": "行政樣本的學歷和工時按雇主公告。若想在臺灣做語言治療師法規定的工作，循相關學歷、實習及格、考試、領證和執業登記。助理字樣不替代這些條件。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "班前看到圖卡新版，舊表還在資料夾",
+    "summary": "教材更換提出來得及處理，先確定哪件事已經批准。整理者可以做的是點收和登記，臨床紀錄或計畫沿專業管道回查。",
+    "triggerLabel": "接班發現兩處版本不一致：",
+    "triggerBody": "活動紀錄夾有漏欄頁及待覆核的資料，新印圖卡中也夾著舊版。另一位同事希望先把新版放入所有資料夾，並順便改下一次的活動指示。",
+    "triggerCaveat": "主管准更正庫存或補領資料，未必同時核准治療計畫調整。請按文件類型確認權責和更新方式。",
+    "rows": [
+      {
+        "stage": "治療紀錄的覆核",
+        "roleLabel": "娛樂治療師",
+        "tone": "roleA",
+        "verifiedFacts": "能確認哪個檔案掛在已核定的活動場次、何時有觀察、哪些欄位缺資料。有人提出調整，但新內容尚待確認。",
+        "openGaps": "不能從圖卡新舊或少一欄觀察判定療效、目標是否已完成，或決定新的治療安排。",
+        "actionAndApproval": "請該團隊有權人員核對知悉範圍、版本及漏欄。專業更動依資格與機構程序核定後，才由被指定的人更新計畫和紀錄。"
+      },
+      {
+        "stage": "教材和約診資料管理",
+        "roleLabel": "言語病理學助理",
+        "tone": "roleB",
+        "verifiedFacts": "按圖卡清單及版次點收。已核新版與舊版分開，缺頁和重印的原因查行政紀錄。約診狀態只依正式登記。",
+        "openGaps": "收到一份圖卡或有人來過，不等於這位使用者已完成哪種治療。整理者也無法核定臨床用途。",
+        "actionAndApproval": "行政人員依已核清單登錄現有材料與差異。補件、重印或替換由行政主管核定，再由指定材料管理人辦理。若涉及治療目標或用法的更動，交負責的專業人員處理。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "可交給下一班的兩份資料",
+    "recoveryAcceptanceCriteria": "活動檔能追到現行版、觀察欄及覆核人；圖卡登記能追到正確版本、缺件和批准狀態。每份交件只寫跟下一班任務有關的資訊。",
+    "defenseLayerNote": "臺灣《語言治療師法》第十五條的保密範圍也包括執業機構人員。職能治療師、職能治療生以及職能治療所人員另依《職能治療師法》。醫療個資的必要範圍及限制應和一般教具資訊分開處理。"
+  },
+  "payAndCerts": {
+    "title": "臺灣能核的待遇與資格",
+    "summary": "不同資格會接到不同工作和契約。現有原件能比較治療師、行政支援和海外助理的制度，精確同城薪差仍沒有。",
+    "salaryHeading": "同是助理字樣，聘用薪資口徑也可能不同",
+    "salaryBody": "職類別薪資調查表 3 列聽力及語言治療師、職能治療師、其他醫療保健助理專業人員，以及櫃台與事務等各自職群。表 18 有醫療保健的職能治療師、聽力及語言治療師及醫療保健助理寬欄；櫃台是另一群。表 19 的休閒指導沒有這兩個固定職種的醫療業務口徑。調查全時經常性月薪是 114 年 7 月新臺幣元，全年薪資所得是 113 年、以萬元計。\n\n臺中市衛生局 115 年 10 月的職能治療師計畫職月薪 45,752 元含風險工作補助 700 元、任期到 115 年底。康語語言治療所 115 年 11 月案例另列行政助理老師月薪 32,000–34,000 元與長期工讀行政助理時薪 200 元，排班包括部分晚間及週六。這些是不同身分、日期及條件的公告，不能互算為娛樂治療師對言語病理學助理的精確薪差。\n\n比待遇前先問主責是活動治療、受監督的服務支援，還是治療所行政。到場、排班、教材準備或紀錄時間怎麼列，月薪與時薪是否另有加班及假日規則。若職稱有助理但須專業證書，如馬偕早療中心曾公告的專案研究助理，先讀證書及臨床工作那幾行，再比較同種類的聘用。",
+    "certs": [
+      {
+        "name": "臺灣職能治療師與職能治療生｜各有業務範圍",
+        "officialScope": "職能治療師須考試及格、依法領證且辦理執業登記。職能治療生業務依法列舉，包含娛樂治療。",
+        "workplaceBoundary": "職能治療師依醫師開具診斷、照會或醫囑執行，非以疾病治療為目的另有例外。職能治療生未列職能治療評估，執行列舉業務須依醫師開具的診斷及書面指示，或受職能治療師監督指導。",
+        "verificationTips": "確認雇主需要的證書、機構登記及團隊工作說明。國外 CTRS 認證另外查資格及雇主採認。",
+        "officialLinks": [
+          {
+            "label": "法規資料庫｜職能治療師法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020039",
+            "note": "第 12、15、17、18、31 條。"
+          },
+          {
+            "label": "NCTRC｜CTRS 認證路徑",
+            "href": "https://nctrc.org/how-to-become-a-ctrs/path-to-professional-certification/",
+            "note": "為海外專業認證。"
+          }
+        ]
+      },
+      {
+        "name": "臺灣語言治療師｜法定專業執業",
+        "officialScope": "相關大專學歷符合要件，完成至少六個月或至少三百七十五小時實習且及格、考試及格並領語言治療師證書；執業另須辦登記等。第十二條列評估及治療業務，第十三條規定治療師親自製作紀錄並簽章及註日。",
+        "workplaceBoundary": "第二十九、三十一條規範未具資格者擅行業務。第三十一條例外包括醫師、相關系所在學生或符合第二條學歷且取得學位五年內的畢業生在認可機構接受醫師或語言治療師指導實習，以及特殊教育教師從事學生教學所涉的情形。一般治療所行政招聘所列約診、教材整理或建檔沒有這些臨床資格。",
+        "verificationTips": "若招聘列評估、治療、溝通輔具評估或正式紀錄，先核職務要求的證書、執業和機構分工。",
+        "officialLinks": [
+          {
+            "label": "法規資料庫｜語言治療師法",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020135",
+            "note": "第 1、2、7、12、13、15、29、31 條。"
+          },
+          {
+            "label": "馬偕兒童醫院｜專案研究助理（語言治療師）",
+            "href": "https://www.mmh.org.tw/child/news_view.php?id=10707",
+            "note": "115-07-02 具名樣本要求語言治療師證書。"
+          }
+        ]
+      },
+      {
+        "name": "ASHA C-SLPA｜海外助理認證及監督",
+        "officialScope": "認證路徑涉及學業背景、受監督實務及考試，所在地許可或其他規範另行確認。",
+        "workplaceBoundary": "海外助理在合適監督下協助執行由語言治療專業人員訂定的部分計畫；建立或更改照護計畫、臨床解釋與診斷屬另一專業責任。",
+        "verificationTips": "海外雇主問州別、督導人與記錄規則。臺灣行政職以雇主條件、分工和病人資料邊界查證。",
+        "officialLinks": [
+          {
+            "label": "ASHA｜言語病理學助理業務範圍",
+            "href": "https://www.asha.org/policy/slpa-scope-of-practice/",
+            "note": "從 Service Delivery 與禁止事項確認海外監督及計畫分工。"
+          },
+          {
+            "label": "ASHA｜C-SLPA 教育與認證路徑",
+            "href": "https://www.asha.org/certification/education-pathways-to-speech-language-pathology-assistants-certification/",
+            "note": "地區要求另核，不用於臺灣執業。"
+          },
+          {
+            "label": "康語語言治療所｜行政支援職務樣本",
+            "href": "https://www.104.com.tw/company/1a2x6bndl4?jobsource=apply_analyze",
+            "note": "以 115 年 11 月雇主刊載案例核對既有教材、檔案與排班。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "把證書與工時一起問清楚",
+    "interviewChecklistQuestions": [
+      {
+        "label": "任用",
+        "question": "正確職名和證書要求是什麼？範例的一天有多少時間用在各類工作？"
+      },
+      {
+        "label": "支援",
+        "question": "哪些文件由我整理，誰對專業處置或紀錄負責？哪些問題不在我的值班權限內？"
+      },
+      {
+        "label": "計薪",
+        "question": "週六、晚班和備教材或寫紀錄的時間怎麼給付？若是按時或定期合約，怎麼查可預期工時？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "先挑一份實際職缺，對三個工作情境",
+    "summary": "找你想去的機構，看看材料、療程和行政誰管理。若工作剛好跨兩種責任，確認每一段的資格以及發生改動時誰會核對。",
+    "skillsHeading": "自己做得起來的事情",
+    "conditionsHeading": "可能要長期接受的安排",
+    "skillsOptions": [
+      {
+        "id": "observation",
+        "label": "能說出證據從哪裡來",
+        "summary": "以當次觀察和資料版本說明原狀況，碰到缺證會請該次有權的人核。需能按相應規定區分活動筆記與正式紀錄。",
+        "interviewQuestions": [
+          "能給我看不含個人資料的臨床交班空白表嗎？"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "inventory",
+        "label": "會清點教材與維護版本",
+        "summary": "可用紙本表格追哪張圖卡是最新版、哪張被移除，誰能批准重印。也能把已約定與轉請聯繫的狀態分開。",
+        "interviewQuestions": [
+          "舊教材和重新發放的圖卡誰負責核章？"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "privacy",
+        "label": "只處理自己有權的欄位",
+        "summary": "若接到含有臨床或個資的文件，先查允許存取的範圍、用途及透過什麼管道交接。給外部的答覆按機構規定。",
+        "interviewQuestions": [
+          "新進會以什麼方式說明檔案及保密權限？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "planning",
+        "label": "可以承擔專業文件的時間",
+        "summary": "活動準備之外還有醫療團隊覆核、紀錄及跨專業工作。確認哪次活動需要一起檢討，以及是否常在晚間或假期支援。",
+        "interviewQuestions": [
+          "哪些治療活動的紀錄需留到會議檢查？"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "schedule",
+        "label": "接受預約改期與晚間班",
+        "summary": "加入治療所後，想像半天都在回約、清點和維護文件。若包含週六或晚班，問交接人員能否協助處理臨時變動。",
+        "interviewQuestions": [
+          "晚間收班只有一人時，未完成文件交給誰？"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "workload",
+        "label": "從職缺分辨預期負荷",
+        "summary": "對照實際工作表，按每一種責任想像待辦時間。如果行政與治療同在職缺中，請雇主確認時間配比和相應的僱用資格。",
+        "interviewQuestions": [
+          "事前準備、會議和班後紀錄時間會如何列工時？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "教材修正需走哪個窗口？什麼情況一定要把問題送回治療師？",
+      "工作有臨床交班時，文件核對做到何時、紀錄怎麼保存？"
+    ],
+    "crossTrackNote": "有助人興趣可以從清楚的行政協力或符合資格的專業工作著手。把想花時間的活動與能承擔的責任分開記。",
+    "offlinePrintHint": "可印一張空白物料表和一張空白交接表練習，不填個人資料、實際預約或臨床內容。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "離線試做｜活動資料夾和圖卡袋",
+    "summary": "任選一軌，約五分鐘。按紙上樣表、空白觀察頁與圖卡清單交班，不使用真實資料，也不進行評估或治療。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "場域公開資料：",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "離線材料卡：",
+    "publicLinks": [
+      {
+        "label": "凱旋醫院｜職能復健科",
+        "href": "https://ksph.kcg.gov.tw/unit-3.htm",
+        "note": "科室工作與職能治療目標。"
+      },
+      {
+        "label": "康語語言治療所｜行政支援職務樣本",
+        "href": "https://www.104.com.tw/company/1a2x6bndl4?jobsource=apply_analyze",
+        "note": "以 115 年 11 月雇主刊載案例核對既有教材、檔案與排班。"
+      }
+    ],
+    "factSummary": "點收單 CG-24 第二版，十二月十二日十四時。活動資料夾原放五張空白整理頁，只有四張屬這次第二版，其中三張已核對必備欄位，一張有空白欄待查。以四張當版頁為分母，舊版頁另收。院內主管已准值班記錄人員把核對完成的三張交具資格的覆核人員。更改臨床目標未批准。\n\n另一袋有八套原定圖卡，六套是完整現行版，一套欠卡、一套是舊版。六套以原定八套為分母。行政人員獲主管授權按現行清單記點收，重印及替換目前未批，須由行政主管核定，再由指定材料管理人補件。圖卡在袋中無法證明有人使用或已完成治療。",
+    "taskA": {
+      "title": "交當次觀察文件",
+      "instruction": "寫單號、版次、點收截點、兩個完成比例及分母。說明舊頁和待核欄怎麼列，誰可交出已核頁，以及臨床計畫的狀態。"
+    },
+    "taskB": {
+      "title": "交圖卡清單給下班",
+      "instruction": "寫相同的單號、版次、時點及分母。按現行核可清點，列欠卡、錯版、重印核可及材料管理人的動作，保留尚未核定的事項。"
+    },
+    "rubricTitle": "交件要能回查",
+    "rubricHeading": "逐一核對：",
+    "rubricPassRule": "共用兩點與本軌兩點都符合，這份交件才通過。",
+    "rubricItems": [
+      "共用一：列單號、版次和點收時間，分別寫當版頁和原訂套數的完成比。",
+      "共用二：點收狀態不能推治療、使用反應或臨床效果。",
+      "A軌一：待核一張在當版分母內，舊版頁在外。",
+      "A軌二：指派記錄人交三張給具資格者，臨床更動尚未核。",
+      "B軌一：欠卡及舊版各一套分列，當班可登錄六套。",
+      "B軌二：補件或重印待行政主管核定，再由指定材料人員處理。"
+    ],
+    "sampleAnswerALabel": "紀錄樣答：",
+    "sampleAnswerA": "CG-24 第二版，十二月十二日十四時。當版頁三／四張已核對，一張漏欄，另有一張舊頁不計。圖卡六／八套合現行版。主管已准值班記錄人送三張給具資格的覆核者。臨床目標還未准更動，點收資料沒有治療或使用成效。",
+    "sampleAnswerBLabel": "材料樣答：",
+    "sampleAnswerB": "十二月十二日十四時，CG-24 第二版。按原定數有六／八套正確，由獲授權的行政人員登錄；缺卡、舊版各一套。當版頁已查三／四張。補件、重印及替換尚未獲行政主管核定，核定後由指定材料管理人辦理。點收不能證明治療、使用反應或成效。"
+  },
+  "tools": {
+    "title": "把職缺兩個關鍵欄位列出來",
+    "summary": "先提你需要查的工作內容和授權，從下列一項開始。",
+    "profileLinksLabel": "完整職業檔案",
+    "cards": [
+      {
+        "id": "riasec",
+        "badge": "辨助人興趣",
+        "meta": "何倫職業興趣測驗 60 題",
+        "tone": "neutral",
+        "title": "找你更想做的助人工作",
+        "description": "比較從事活動、查核資料及陪團隊處理例外的興趣。",
+        "purposeHint": "找兩份公開工作描述核對。",
+        "ctaLabel": "看何倫興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "style",
+        "badge": "核工作方式",
+        "meta": "職涯規劃與工作風格測驗 94 題",
+        "tone": "accent",
+        "title": "用一週實際工時想像職務",
+        "description": "將團隊、個別紀錄和行政協作放進工作方式。",
+        "purposeHint": "把最容易被忽略的一段時間寫下來。",
+        "ctaLabel": "看職涯與工作風格",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組看",
+        "meta": "職業對比工具",
+        "tone": "roleB",
+        "title": "看其他專業及支援工作",
+        "description": "換成另一組醫療支援或活動相關工作，查看交件和責任怎樣分。",
+        "purposeHint": "挑你想釐清的工作環境。",
+        "ctaLabel": "換一組職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "準備面試",
+        "meta": "職涯興趣工作表",
+        "tone": "roleA",
+        "title": "列在面試要問的任用條件",
+        "description": "寫下證書、值班工時、放行教材及改版責任。",
+        "purposeHint": "保留一項沒有看懂的職缺要求。",
+        "ctaLabel": "開啟職涯興趣工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinks": [
+      {
+        "label": "娛樂治療師",
+        "href": "/zh-TW/career/jobs/recreational-therapists"
+      },
+      {
+        "label": "言語病理學助理",
+        "href": "/zh-TW/career/jobs/speech-language-pathology-assistants"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "fit",
+      "question": "想做圖卡和活動素材，先找哪種臺灣工作？",
+      "answer": "目前可找到雇主公開的既有教材整理、文件建檔及行政支援。若公告含治療或評估，就要查需要哪種資格。平時的活動材料或畫卡經驗不能自動轉成臨床授權。"
+    },
+    {
+      "id": "role",
+      "question": "臺灣的言語病理學助理和語言治療師是一樣的職稱嗎？",
+      "answer": "臺灣法定職名是語言治療師，評估、治療及紀錄依各條文。固定助理職種的任務有 O*NET 和 ASHA 等海外資料，臺灣此次只核到相鄰雇主行政或教材支援。"
+    },
+    {
+      "id": "modify",
+      "question": "拿到新版圖卡可以一起改照護計畫嗎？",
+      "answer": "教材在行政流程內可依既核清單登記。涉及介入的目標、做法、臨床解釋及紀錄，回到具資格的負責人和機構程序。"
+    },
+    {
+      "id": "abroad",
+      "question": "海外認證能直接用在臺灣嗎？",
+      "answer": "海外 C-SLPA 和 CTRS 有各自要求，臺灣的職能治療師、職能治療生及語言治療師按臺灣法規。應徵時請雇主說明採認哪些資格及准做哪些工作。"
+    },
+    {
+      "id": "pay",
+      "question": "可以用語言治療師的統計當助理月薪嗎？",
+      "answer": "治療所行政職看月薪或時薪約定。康語的月薪行政職與計時工讀是兩份工作，馬偕另有要求語言治療師證書的定期專案，薪資與年終各列。問雇主把排版、版本覆核、完整交件或須證書的臨床責任，哪些納入職級和加給。若行政只做建檔和排版，確認是否有機會從清點做到版本管理、異常通報及整批交接。比較同城同級的書面聘用條件，月薪按保障月數計，時薪按保障工時算，晚班和週六的給付分列，再比同一聘期的固定及有條件收入。"
+    },
+    {
+      "id": "tools",
+      "question": "2026 年可以用 AI 整理活動文件或圖卡嗎？",
+      "answer": "檔案清單及版次可用一般數位工具整理，再由指定人核對。治療資料有個資和保密規定。兩職的生成式 AI 實際成效沒有同任務資料可比，治療或紀錄責任仍依適用規範執行。"
+    },
+    {
+      "id": "portfolio",
+      "question": "初次應徵，能帶什麼作品？",
+      "answer": "可以帶用自訂編號做的教材點收表和改版紀錄。職務需要專業資格時再依公告備證書、執業或相關經驗。不使用曾接觸的真實個案、預約或治療資料。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "固定職種與海外條件",
+      "links": [
+        {
+          "label": "O*NET｜娛樂治療師",
+          "href": "https://www.onetonline.org/link/summary/29-1125.00",
+          "note": "職種工作範圍。"
+        },
+        {
+          "label": "O*NET｜言語病理學助理",
+          "href": "https://www.onetonline.org/link/summary/31-9099.01",
+          "note": "固定助理工作範圍。"
+        },
+        {
+          "label": "ASHA｜言語病理學助理業務範圍",
+          "href": "https://www.asha.org/policy/slpa-scope-of-practice/",
+          "note": "從 Service Delivery 與禁止事項確認海外監督及計畫分工。"
+        },
+        {
+          "label": "ASHA｜C-SLPA 教育與認證路徑",
+          "href": "https://www.asha.org/certification/education-pathways-to-speech-language-pathology-assistants-certification/",
+          "note": "地區要求另核，不用於臺灣執業。"
+        },
+        {
+          "label": "NCTRC｜CTRS 認證路徑",
+          "href": "https://nctrc.org/how-to-become-a-ctrs/path-to-professional-certification/",
+          "note": "為海外專業認證。"
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "臺灣業務和機構",
+      "links": [
+        {
+          "label": "法規資料庫｜職能治療師法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020039",
+          "note": "第 12、15、17、18、31 條。"
+        },
+        {
+          "label": "法規資料庫｜語言治療師法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020135",
+          "note": "第 1、2、7、12、13、15、29、31 條。"
+        },
+        {
+          "label": "凱旋醫院｜職能復健科",
+          "href": "https://ksph.kcg.gov.tw/unit-3.htm",
+          "note": "科室工作與職能治療目標。"
+        },
+        {
+          "label": "法規資料庫｜個人資料保護法",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021",
+          "note": "第五、六條，目的、必要性與醫療資料。"
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "具名雇主分工與薪資案例",
+      "links": [
+        {
+          "label": "臺中市衛生局｜職能治療師招聘案例",
+          "href": "https://www.health.taichung.gov.tw/3381688/post",
+          "note": "115 年 10 月公告的計畫職務及待遇。"
+        },
+        {
+          "label": "康語語言治療所｜行政支援職務樣本",
+          "href": "https://www.104.com.tw/company/1a2x6bndl4?jobsource=apply_analyze",
+          "note": "以 115 年 11 月雇主刊載案例核對既有教材、檔案與排班。"
+        },
+        {
+          "label": "心星職能暨語言治療所｜行政助理工作案例",
+          "href": "https://www.chickpt.com.tw/job-dqQ0MQYY30oJ",
+          "note": "歷史招募的約診和檔案建置。"
+        },
+        {
+          "label": "馬偕兒童醫院｜專案研究助理（語言治療師）",
+          "href": "https://www.mmh.org.tw/child/news_view.php?id=10707",
+          "note": "115-07-02 具名樣本要求語言治療師證書。"
+        }
+      ]
+    },
+    {
+      "id": "statistics",
+      "title": "職類別薪資統計原表",
+      "links": [
+        {
+          "label": "勞動部｜表 3 全體業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "第 71、72、155、211、218 列。"
+        },
+        {
+          "label": "勞動部｜表 18 醫療保健及社會工作",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435018.ods",
+          "note": "第 22、23、48、86 列。"
+        },
+        {
+          "label": "勞動部｜表 19 藝術娛樂及休閒",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435019.ods",
+          "note": "一般休閒產業群，不作醫療職精確薪資。"
+        }
+      ]
+    }
+  ]
+}

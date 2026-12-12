@@ -1,0 +1,601 @@
+{
+  "pairId": "machine-feeders-and-offbearers-vs-team-assemblers",
+  "locale": "en",
+  "shortTitle": "Machine Feeders and Offbearers vs. Team Assemblers",
+  "title": "Machine Feeders and Offbearers vs. Team Assemblers: Track Materials or Own a Build?",
+  "description": "Compare line-side material handoffs with rotating assembly work, including real job settings, U.S. wages, training and two scored paper trials.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A morning crew has enough labeled stock beside its line, but the team’s production report is one component short. The feeder or offbearer accounts for the materials moving through an assigned point. The team assembler shares responsibility for the component the group builds and checks against the current drawing.\n\nChoose the feeder route if you want a clear work area and quick handoffs with the people around it. Choose team assembly if you want to learn several stations, keep track of work passed from one person to another, and see the completed product. A title such as material handler or production worker may include both kinds of work. Ask what your shift is expected to account for when the numbers disagree.",
+    "roleA": {
+      "badgeTitle": "Machine feeder or offbearer",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Machine feeder, offbearer, feeder material handler",
+      "keywords": "Work order, lot label, transfer tally"
+    },
+    "roleB": {
+      "badgeTitle": "Team assembler",
+      "riasecLabel": "Holland RCE",
+      "aliases": "Production assembler, team assembly worker",
+      "keywords": "Assembly drawing, station sign-off, production report"
+    },
+    "interviewBoundaryTitle": "Ask about the last handoff of the shift",
+    "interviewBoundaryQuestions": [
+      "Which item or count record is mine, and who reviews a disagreement with the receiving copy?",
+      "Which stations would I learn, and who owns the inspection entry when I rotate midway through an order?"
+    ],
+    "riasecBoundaryNote": "Interest letters describe work activities you may enjoy. They do not establish proficiency, training completion or eligibility for a particular assignment."
+  },
+  "topology": {
+    "title": "One order, two ways to account for work",
+    "summary": "The feeder follows stock into or out of a work area. Assembly follows the work done to a product or component as the team rotates. A shared order number connects the records.",
+    "ariaLabel": "Material handoff and assembly accountability, from evidence intake to reviewer and recipient",
+    "leftZoneTitle": "Feeder or offbearer: follow the material",
+    "leftSteps": [
+      {
+        "title": "Locate the assigned item",
+        "detail": "Read the work order and the identity on the lot label. A stock name identifies a kind of item, while a lot or case reference identifies the entry to reconcile."
+      },
+      {
+        "title": "Account for the transfer",
+        "detail": "Keep the outgoing tally and the receiving acknowledgment distinct. One can exist while the other is still missing. The next person needs to know which side supplied a number."
+      },
+      {
+        "title": "Report the outstanding line",
+        "detail": "Send the receiving record and the mismatch to the designated materials lead. Leave the report separate from any decision on physical movement or equipment."
+      }
+    ],
+    "centerZoneTitle": "The shift lead needs two different records",
+    "upperBridge": {
+      "title": "Material evidence",
+      "line1": "Work order and transfer tally",
+      "line2": "Received, or a named evidence gap"
+    },
+    "lowerBridge": {
+      "title": "Build evidence",
+      "line1": "Assembly drawing and station sign-off",
+      "line2": "Documented check, or an open review"
+    },
+    "rightZoneTitle": "Team assembler: follow the build",
+    "rightSteps": [
+      {
+        "title": "Locate the product and station",
+        "detail": "The order and assembly drawing identify the version for the assigned work. Rotation changes who is at the station, while the open work stays tied to the same order."
+      },
+      {
+        "title": "Account for completed work",
+        "detail": "The station sign-off and inspection record show the evidence available at the time of the handoff. Documented progress can be useful even if a later quality decision is still open."
+      },
+      {
+        "title": "Continue the production record",
+        "detail": "Pass the checked and open entries to the lead. The next team member can see which drawing and sign-off the group relied on."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work, training and shift pressure",
+    "summary": "The threshold is ownership. One job can account for material passing through one point while the other shares responsibility for the component and its checks.",
+    "roleAColumn": "Machine Feeders and Offbearers",
+    "roleBColumn": "Team Assemblers",
+    "expandButtonLabel": "Show 4 more rows: entry, sign-off, pay and career paths",
+    "collapseButtonLabel": "Hide 4 rows: entry, sign-off, pay and career paths",
+    "hybridRoleNote": {
+      "prefix": "The title “material handler” can describe line-side production work. ",
+      "linkLabel": "An RRD feeder posting",
+      "href": "https://jobs.smartrecruiters.com/rrdonnelley/744000166321259",
+      "suffix": " covers material supply and supporting production records. A warehouse-only posting can have a different handoff, so read the actual assignment."
+    },
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Core output",
+        "roleA": "Materials brought to an assigned point or removed after processing, with identity and quantity visible enough for the next team. A receipt or tally records what can be accounted for, even when the recipient has not decided how to handle a disputed line.",
+        "roleB": "An assembled product or component and evidence the team can follow. Rotating between stations changes the portion of work you own during a shift. A sign-off or production report keeps the completed work and open checks intelligible.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Frontline tools and material",
+        "roleA": "Work orders, lot labels, receiving tallies, material containers and tools such as a pallet jack in the cited feeder role. A label identifies a load. A receiving acknowledgment provides a separate entry about the handoff.",
+        "roleB": "Assembly drawings, a station job sheet, production fixtures, inspection records and a group production report. The drawing conveys the design revision. The sign-off records a check or task under that revision.",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "Work environment and trade-offs",
+        "roleA": "A print feeder listing describes standing, reaching, repeated lifting, noise and a pace that varies with the equipment. A job that repeats shorter transfers can suit someone who likes a steady rhythm. Ask whether the posted start remains fixed when work volume varies.",
+        "roleB": "Assembly may mean successive stations, repeated hand motion and long stretches standing. One employer advertises four ten-hour shifts and station rotation. A longer shift and a different task after rotation can each add fatigue. Find out which stations account for most of a normal month.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Where employers hire",
+        "roleA": "Print and packaging companies can hire specifically for a feeder assignment, as can plants with dedicated incoming or outgoing material points. RRD illustrates a feeder housed inside production. Compare a press feeder listing with a distribution material handler before applying.",
+        "roleB": "Appliance factories and other manufacturers build products with teams. GE Appliances recruits across shifts in several plant markets. An Amerex posting describes component work, drawings and department rotation. Its terms apply to its own posting.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and employer training",
+        "roleA": "O*NET lists this in a very-little-to-some-preparation job zone. RRD lists a diploma or GED and up to one year of related experience as preferences. Role-specific training and the named assignment still matter before work begins.",
+        "roleB": "BLS describes a high school diploma or equivalent as typical across the broader assembly and fabrication family, with employer learning afterward. The cited Amerex posting names willingness to train and rotate across departmental stations. A specialized role can ask for a distinct qualification.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Approval and exception ownership",
+        "roleA": "A feeder can document an order or count mismatch in the assigned record. The materials lead decides whether the evidence supports a correction or further review. Equipment decisions remain with the authorized role.",
+        "roleB": "An assembler records work and checks within the given assignment. A lead or designated reviewer separately approves decisions about unresolved evidence. Moving stations does not automatically change approval authority.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay",
+        "dimension": "Pay terms to check",
+        "roleA": "Start with the base rate for the feeder assignment and any stated shift or attendance premium. RRD lists geography, shift, experience and performance among offer factors. Confirm when paid time begins and whether hours are guaranteed.",
+        "roleB": "Compare the starting production grade to whatever grade the employer uses for additional qualified stations or lead work. Rotation matters to pay only if the written policy recognizes it. A broader published wage series establishes neither a station rate nor a promotion.",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "Career direction and job continuity",
+        "roleA": "A feeder can pursue materials coordination, inventory documentation or a separately trained line job. Seek an actual next vacancy and a record the first job would teach you to own before assuming that repeated transfers lead to broader production work.",
+        "roleB": "An assembler may move toward a wider station qualification, quality work or lead assignments where the employer trains and selects for them. A fixed temporary assignment and a permanent rotating job offer different opportunities to demonstrate that experience.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "When the material tally balances but a build entry is open",
+    "summary": "In a simulated production office, a team receives its expected component boxes. The physical count agrees with the dispatch copy, but the transfer tally lacks a receiving confirmation and one station record belongs to an older drawing.",
+    "triggerLabel": "What the incoming crew can see: ",
+    "triggerBody": "The work order matches on both sides. A case label is legible and the tally is complete on the outgoing copy. Separately, the assembly team has a station sign-off with a drawing revision that differs from the one on the current order.",
+    "triggerCaveat": "The scenario tests record ownership. No one in this exercise decides material suitability, equipment use or product release.",
+    "rows": [
+      {
+        "stage": "Receiving evidence gap",
+        "roleLabel": "Feeder or offbearer",
+        "tone": "roleA",
+        "verifiedFacts": "Compare the material tally to the current work order and identify the missing receiving entry.",
+        "openGaps": "The outgoing line cannot establish who received that exact case or that the next area accepted it.",
+        "actionAndApproval": "Send the matching source and the missing confirmation to the materials lead for a note decision. The assigned inventory clerk records the approved note."
+      },
+      {
+        "stage": "Assembly evidence gap",
+        "roleLabel": "Team assembler",
+        "tone": "roleB",
+        "verifiedFacts": "Identify the drawing on the order and the different revision on the station sign-off.",
+        "openGaps": "The older sign-off can establish what was documented under that version. It cannot establish that the current-version check is complete.",
+        "actionAndApproval": "Send the two references to the assembly lead for a status-note decision. The assigned production clerk records the approved note."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What a completed paper handoff lets the next person see",
+    "recoveryAcceptanceCriteria": "A reader can locate the two copies of the material record and the two drawing references, distinguish evidence from approval, and identify an owner for each outstanding question. Each clerk records only the decision approved by the corresponding lead.",
+    "defenseLayerNote": "A documentary decision can close a note or keep it open. Equipment decisions and acceptance of physical output remain with their respective authorized people."
+  },
+  "payAndCerts": {
+    "title": "U.S. wages and qualifications for production work",
+    "summary": "The feeder data represent a detailed occupation. The displayed assembly figures describe a broader employee group.",
+    "salaryHeading": "May 2025 OEWS: detailed feeder pay and broader assembly context",
+    "salaryBody": "The published 10th-to-90th percentile spans overlap. The feeder 75th percentile of $23.31 an hour is above the broader group’s $21.47 median. Both are from May 2025 U.S. OEWS. At the 10th, 25th, 50th, 75th and 90th percentiles, Machine Feeders and Offbearers report $15.49, $17.51, $19.82, $23.31 and $27.96 hourly and $32,220, $36,420, $41,220, $48,480 and $58,160 annually. Miscellaneous Assemblers and Fabricators report $16.00, $17.97, $21.47, $24.61 and $31.19 hourly and $33,280, $37,380, $44,650, $51,200 and $64,880 annually. The second series combines Team Assemblers and Assemblers and Fabricators, All Other. Its figures cannot establish a national team-assembler wage or a difference between the two named jobs. OEWS covers employees and measures gross straight-time wages, excluding self-employment, overtime, shift premiums and employer benefit costs.\n\nA feeder offer can set a base rate for the assignment and list shift premiums or incentives separately. The published RRD feeder range is $17.40–$22.60 hourly for that company's role, with individual offers varying. An assembler offer can use a production grade with separate terms for shifts, hours and documented progression. More stations can build experience even when a contract does not pay more for rotation. Check the written condition for any higher rate.\n\nSuppose two employers in one travel market offer the same annual weeks. At $20.25 for 1,920 guaranteed paid hours and $1,050 of unreimbursed travel, the feeder offer leaves $37,830 before tax. At $21.60 for 1,790 paid hours and $1,300 of such travel, the assembly offer leaves $37,364. The feeder offer is $466 ahead in this simulation. Add only written premiums for hours you can reasonably expect to work. For a five-year comparison, list each year’s paid hours, rate and expenses before adding the five totals. Compare benefits separately.",
+    "certs": [
+      {
+        "name": "Employer training and assigned station scope",
+        "officialScope": "OSHA identifies workplace safety training in a language workers understand and the right to raise concerns. The specific production, material-handling and approval assignments come from the employer.",
+        "workplaceBoundary": "A general course addresses knowledge. The employer decides which station a worker may cover and who has authority to resolve a discrepancy.",
+        "verificationTips": "Read orientation, supervised training and assigned-work terms in the specific posting or offer.",
+        "officialLinks": [
+          {
+            "label": "OSHA Worker Rights and Protections",
+            "href": "https://www.osha.gov/workers"
+          },
+          {
+            "label": "Example feeder duties and qualifications",
+            "href": "https://jobs.smartrecruiters.com/rrdonnelley/744000166321259"
+          }
+        ]
+      },
+      {
+        "name": "Station qualification in a rotation",
+        "officialScope": "O*NET covers paper and physical tasks such as checking work orders, rotating and reporting output. BLS describes employer-provided training in the broader assembler and fabricator family.",
+        "workplaceBoundary": "Experience at one station is useful evidence of that assignment. Check whether it transfers to the next role, and whether the hiring team uses a station-specific review.",
+        "verificationTips": "Ask which stations come first and what record shows completion of training.",
+        "officialLinks": [
+          {
+            "label": "O*NET Team Assemblers tasks",
+            "href": "https://www.onetonline.org/link/summary/51-2092.00"
+          },
+          {
+            "label": "BLS education and training",
+            "href": "https://www.bls.gov/ooh/production/assemblers-and-fabricators.htm"
+          }
+        ]
+      },
+      {
+        "name": "Certified Production Technician 4.0",
+        "officialScope": "MSSC awards full CPT 4.0 after the four required assessments in safety, quality, manufacturing production and maintenance awareness. The additional Green Production certificate is optional for the full designation.",
+        "workplaceBoundary": "It is a voluntary certification of foundational knowledge. It does not appoint a worker to a station or give approval rights.",
+        "verificationTips": "Compare which modules you need and whether an employer values the credential before committing to training.",
+        "officialLinks": [
+          {
+            "label": "MSSC candidate handbook, eligibility section",
+            "href": "https://www.msscusa.org/wp-content/uploads/2024/08/CPT-4.0-Candidate-Handbook-v-18-Online.pdf#page=4"
+          }
+        ]
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks on paper",
+    "title": "Build a material-handoff or assembly-documentation portfolio",
+    "summary": "Make your own simulated inputs. The linked examples explain how production and material records are organized. Each assignment gives a checkable result and can be done on paper.",
+    "tracks": [
+      {
+        "id": "material",
+        "title": "Material coordination",
+        "badge": "Feeder or offbearer",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Using the item-versus-lot distinction in the GS1 example, invent labels for three cases under one order. Give two cases the same item type and different lots. Produce an index where another reader can retrieve each case without merging the two identities."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Invent an outgoing and an incoming tally for two orders with identical headers. Give one order a count disagreement. Produce a reconciliation sheet with the two counts, their arithmetic difference and the named reader who must review the open line."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Make an offer worksheet for two simulated schedules. Assign each an hourly rate, annual paid hours and an unreimbursed travel cost. Show both annual base amounts and both net-of-travel amounts, then identify which offer pays more at equal tax and benefit assumptions."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a one-page shift receipt from your two tallies. Attach a reference map from each line to the originating record and one correction note that names the approver and recorder. A reader must find the unresolved tally in one lookup."
+          }
+        ]
+      },
+      {
+        "id": "team",
+        "title": "Assembly documentation",
+        "badge": "Team assembler",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Using the O*NET descriptions of drawings and work orders, invent one component order, two drawing revisions and three station names. Make a check digest whose rows let a reviewer reconstruct which drawing belongs to each completed station."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create a two-week paper training roster with four named stations. Give each a trainee, trainer and a reported completion status, including one missing confirmation. Write a briefing distinguishing an assigned lesson, supervised experience and documented readiness."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the Microsoft versioning distinction to create two dated copies of a check sheet, one with an added sign-off. Make a change comparison with field, old value, new value and date. Identify which approval is still missing."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Create a small production report for one simulated order with three completed components and two awaiting review. Cite your station records, give both counts and name the person who reviews open items. A reader must be able to trace each number back to a named paper record."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Decide whether the assignment and shift work for you",
+    "summary": "First check what you can demonstrate, then which working conditions you can sustain. Use the questions for an offer or interview instead of combining the two lists into a score.",
+    "skillsHeading": "Skills to demonstrate",
+    "skillsOptions": [
+      {
+        "id": "identifier",
+        "track": "roleA",
+        "label": "Match identities across paper records",
+        "summary": "Keep a stock identifier distinct from the specific case or lot when two records refer to the same order.",
+        "interviewQuestions": [
+          "What identifier should I quote when a receipt does not match a tag?"
+        ]
+      },
+      {
+        "id": "tally",
+        "track": "roleA",
+        "label": "Account for both sides of a transfer",
+        "summary": "Write a usable tally with separately labeled outgoing and incoming information.",
+        "interviewQuestions": [
+          "Who supplies receiving confirmation and who owns the tally?"
+        ]
+      },
+      {
+        "id": "drawing",
+        "track": "roleB",
+        "label": "Keep the drawing reference current",
+        "summary": "Connect each sign-off to the version it actually documents.",
+        "interviewQuestions": [
+          "Which record shows the drawing used when my team completes a station?"
+        ]
+      },
+      {
+        "id": "report",
+        "track": "roleB",
+        "label": "Write a production handoff",
+        "summary": "Separate checked work from the lines a lead still needs to review.",
+        "interviewQuestions": [
+          "Do new workers see the team production report and help complete it?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you need to accept",
+    "conditionsOptions": [
+      {
+        "id": "pace",
+        "track": "roleA",
+        "label": "Repetition at a fixed point",
+        "summary": "A portion of the shift can repeat the same handling and observation. Consider whether you like a clear rhythm combined with short, occasional exceptions.",
+        "interviewQuestions": [
+          "How long do workers stay at one material point before rotating or taking relief?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "track": "roleA",
+        "label": "A commute shaped by production time",
+        "summary": "An early shift can change what transport and care arrangements are available.",
+        "interviewQuestions": [
+          "Which starts are fixed, and how does shift notice work during slower weeks?"
+        ]
+      },
+      {
+        "id": "rotation",
+        "track": "roleB",
+        "label": "Learning across stations",
+        "summary": "Rotation can provide variety and a steeper learning load. Check how a trainer supports the first few changes.",
+        "interviewQuestions": [
+          "Which stations will I learn first and where will I spend most of a typical week?"
+        ]
+      },
+      {
+        "id": "standing",
+        "track": "roleB",
+        "label": "Long periods of standing",
+        "summary": "An extended shift with repeated work can be harder to sustain than its hourly rate suggests.",
+        "interviewQuestions": [
+          "How are shifts, relief and changes in physical demands arranged?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who owns the handoff at the end of my shift?",
+      "Which training allows a new worker to cover the next assignment?"
+    ],
+    "crossTrackNote": "The skill list tells you what to bring as evidence. The conditions list tells you what to verify about the actual schedule.",
+    "offlinePrintHint": "On paper, pair one skill example with the working condition you most need to verify."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper trial: a receiving tally or a station record?",
+    "summary": "Choose one track. Spend five minutes writing the note you would leave for a lead. Use the simulated entries below. The public examples provide optional context.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public examples of identity and versions: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "GS1 US product and lot fields",
+        "href": "https://www.gs1us.org/upcs-barcodes-prefixes/gs1-128",
+        "note": "A case label can carry separate item and lot fields."
+      },
+      {
+        "label": "Microsoft list versioning",
+        "href": "https://support.microsoft.com/en-us/sharepoint/lists/documents-and-library/how-versioning-works-in-lists-and-libraries",
+        "note": "Saved versions and approval states can differ."
+      }
+    ],
+    "factSummaryHeading": "Simulated shift snapshot: ",
+    "factSummary": "Thursday, 09:50 local time. Count all listed rows for the chosen record.\n\nA. Receiving tally RT3, revision 4. Count order-matched lines with dated receiving initials. K14 and K18 meet both tests. K15 matches but its receiving initials lack a date. K16 is dated for a different order. K17 matches and has a dispatch date but no receiving initials. The materials lead approves the note. The assigned inventory clerk enters an approved note. Whether the next area received the disputed items is unknown.\n\nB. Station register SP8, revision 6. Count rows with a signed check against drawing revision 6. E21, E23 and E24 record signed revision 6 checks. E22 records a signed check against revision 5. The assembly lead approves the note. The assigned production clerk enters an approved note. Component acceptance remains unknown.",
+    "taskA": {
+      "title": "A. Summarize the receiving tally",
+      "instruction": "Include the snapshot, record and version, qualifying count over listed rows, and why the other lines do not qualify. Name the note approver, who enters the approved note and what remains unknown."
+    },
+    "taskB": {
+      "title": "B. Summarize the station register",
+      "instruction": "Include the snapshot, record and version, qualifying count over listed rows, and why the other row does not qualify. Name the note approver, who enters the approved note and what remains unknown."
+    },
+    "rubricTitle": "Check the note before you view the samples",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Meet both shared checks and both checks for your track.",
+    "rubricItems": [
+      "Both: State the snapshot, current record and revision, and qualifying count over all listed rows.",
+      "Both: Name the separate approver and assigned recorder and preserve the stated unknown.",
+      "Track A: Identify qualifying lines and explain each exclusion using order and receiving evidence.",
+      "Track A: Seek approval of the tally note only.",
+      "Track B: Identify eligible rows and distinguish the signed obsolete drawing reference.",
+      "Track B: Seek approval of the register note only."
+    ],
+    "sampleAnswerALabel": "Sample receiving note: ",
+    "sampleAnswerA": "At 09:50 local time Thursday, RT3 revision 4 shows two of five listed lines with a matched order and dated receiving initials, K14 and K18. K15 has undated receiving initials. K16 names another order. K17 has a dispatch date but no receiving initials. Please have the materials lead approve only this tally note. The assigned inventory clerk enters the approved note. Whether the next area received the disputed items is still unknown from this record.",
+    "sampleAnswerBLabel": "Sample assembly note: ",
+    "sampleAnswerB": "At 09:50 local time Thursday, SP8 revision 6 shows three of four listed rows with a signed current-drawing check. E21, E23 and E24 carry signed checks for drawing revision 6. E22 is signed against revision 5, so it stays outside the qualifying count. I would ask the assembly lead to approve the station register note only. The assigned production clerk enters it after approval. Component acceptance remains unknown even with three signed rows."
+  },
+  "tools": {
+    "title": "Choose one useful next step",
+    "summary": "Select a tool for your current decision. A role shortlist and a written offer call for different questions.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "Explore",
+        "tone": "roleA",
+        "title": "Explore practical and organized interests",
+        "description": "Find the kinds of work that hold your attention.",
+        "purposeHint": "Use when your shortlist is still open.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "work-style",
+        "badge": "Conditions",
+        "meta": "Compare routines",
+        "tone": "roleB",
+        "title": "Compare preferred work environments",
+        "description": "Consider fixed work areas, group coordination and shift change.",
+        "purposeHint": "Use when workplace fit is your open question.",
+        "ctaLabel": "Open the career work-style test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Compare again",
+        "meta": "Two roles",
+        "tone": "neutral",
+        "title": "Put another plant job beside your shortlist",
+        "description": "Compare the duties and context of one new role with one from this page.",
+        "purposeHint": "Use when another title appears in your job listings.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview",
+        "meta": "Plan",
+        "tone": "accent",
+        "title": "Bring your open questions to the interview",
+        "description": "Record schedule, training and record-ownership questions together.",
+        "purposeHint": "Use when you have a posting worth following up on.",
+        "ctaLabel": "Open the career worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read each occupational profile",
+    "profileLinks": [
+      {
+        "label": "Machine Feeders and Offbearers",
+        "href": "/en/career/jobs/machine-feeders-and-offbearers"
+      },
+      {
+        "label": "Team Assemblers",
+        "href": "/en/career/jobs/team-assemblers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "Is a feeder part of the assembly team?",
+      "answer": "Sometimes the jobs share a line, but they answer different questions. A feeder can account for material crossing a point. A team assembler can identify work completed on a component and where a check is open. A posting that assigns both duties should explain how a shift divides them and what training covers each."
+    },
+    {
+      "id": "entry",
+      "question": "Which is easier to enter with no manufacturing experience?",
+      "answer": "A feeder listing that treats prior experience as a preference may be a practical first application. A team assembly listing with supervised rotation can also be accessible if you are comfortable reading instructions and learning a new station. Either route starts with the employer’s hiring requirements. A production certificate is optional unless the particular employer names it."
+    },
+    {
+      "id": "pay",
+      "question": "What makes one hourly production offer better?",
+      "answer": "A lower advertised rate can be worth more when it comes with guaranteed shifts. Look for base hourly pay, eligible differential hours and documented paid training. For the next grade, check whether reconciling line records or completing documented rotation matters under the employer’s pay rules. If a role only repeats one motion without access to the handoff or quality record, it may teach little of your next target job. For the same market and level, a $1.40 premium on six eligible hours weekly for 46 weeks adds $386.40 before tax. Compare that with travel, paid days and schedule changes."
+    },
+    {
+      "id": "conditions",
+      "question": "Which one has a more predictable week?",
+      "answer": "The better bet is the offer with the clearer hours and relief arrangements. The cited feeder job is first shift. A posted assembler example gives four ten-hour weekdays. Some plants recruit for several shifts. Ask how often your shift moves and whether the job is permanent before arranging a commute around an advertised start time."
+    },
+    {
+      "id": "progression",
+      "question": "Can feeder work lead to team assembly?",
+      "answer": "It can help when the feeder learns work orders, item tracking and how quality questions travel between stations. Team assembly also needs product-specific instruction and whatever station training the employer requires. Ask for a realistic internal transfer example. You can practice explaining an unresolved handoff on paper before discussing additional training."
+    },
+    {
+      "id": "automation",
+      "question": "What can production record software help with in 2026?",
+      "answer": "A configured list can expose earlier versions and make a changed field easier to compare. Microsoft documents versioning and a separate pending approval state when content approval is enabled. Saving every edit does not guarantee a separate version. A reviewer still needs the right order, label or drawing, and a person with the assigned authority must decide what the record can support."
+    },
+    {
+      "id": "scope",
+      "question": "Does a sign-off show that the whole order is complete?",
+      "answer": "A sign-off covers the work and revision specified on that record. The incoming tally may support receipt of material without showing a complete build. Likewise, an assembly entry can support one completed check while the team still owes evidence at another station. Confirm which status the next reader needs and who can approve it."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "U.S. role and employer examples",
+      "links": [
+        {
+          "label": "O*NET feeder and offbearer work",
+          "href": "https://www.onetonline.org/link/summary/53-7063.00"
+        },
+        {
+          "label": "O*NET team assembler work",
+          "href": "https://www.onetonline.org/link/summary/51-2092.00"
+        },
+        {
+          "label": "BLS assemblers and fabricators work and training",
+          "href": "https://www.bls.gov/ooh/production/assemblers-and-fabricators.htm"
+        },
+        {
+          "label": "RRD feeder role",
+          "href": "https://jobs.smartrecruiters.com/rrdonnelley/744000166321259"
+        },
+        {
+          "label": "Amerex production assembler posting",
+          "href": "https://jobs.smartrecruiters.com/McWaneInc/3743990017059826-amerex-06-01-production-assembler"
+        },
+        {
+          "label": "GE Appliances production opportunities",
+          "href": "https://careers.geappliances.com/pages/manufacturing-jobs"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 wage evidence and populations",
+      "links": [
+        {
+          "label": "Feeder and offbearer national estimates",
+          "href": "https://www.onetonline.org/link/localwages/53-7063.00"
+        },
+        {
+          "label": "Broader assembly wage estimates",
+          "href": "https://www.onetonline.org/link/localwages/51-2092.00"
+        },
+        {
+          "label": "BLS grouping definition for 51-2090",
+          "href": "https://www.bls.gov/oes/oes_ques.htm"
+        },
+        {
+          "label": "BLS OEWS pay definitions",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "qualifications",
+      "title": "Training, assignment and credential sources",
+      "links": [
+        {
+          "label": "OSHA worker rights",
+          "href": "https://www.osha.gov/workers"
+        },
+        {
+          "label": "MSSC candidate handbook",
+          "href": "https://www.msscusa.org/wp-content/uploads/2024/08/CPT-4.0-Candidate-Handbook-v-18-Online.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Optional paper reference material",
+      "links": [
+        {
+          "label": "GS1 US identity example",
+          "href": "https://www.gs1us.org/upcs-barcodes-prefixes/gs1-128"
+        },
+        {
+          "label": "Microsoft versioning in lists and libraries",
+          "href": "https://support.microsoft.com/en-us/sharepoint/lists/documents-and-library/how-versioning-works-in-lists-and-libraries"
+        }
+      ]
+    }
+  ]
+}

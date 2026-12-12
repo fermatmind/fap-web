@@ -1,0 +1,573 @@
+{
+  "locale": "en",
+  "pairId": "postal-service-mail-carriers-vs-postmasters-and-mail-superintendents",
+  "shortTitle": "Postal Service Mail Carriers vs. Postmasters and Mail Superintendents",
+  "title": "Postal Service Mail Carriers vs. Postmasters and Mail Superintendents: Deliver the Mail or Coordinate the Service?",
+  "description": "Compare U.S. Postal Service carrier and postmaster or mail superintendent work, including staffing, entry, wage data and a paper coverage review.",
+  "authorName": "FermatMind Editorial",
+  "regionLabel": "United States",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Someone needs to finish an afternoon’s deliveries. Someone also needs to know whether the unit has enough people to cover the work. A mail carrier takes responsibility for assigned delivery work and the records that follow it. A postmaster or mail superintendent coordinates people, service and unresolved issues across a unit or function. Choose the carrier path if you want the day to revolve around your assigned route. Look at postal management if you want to decide how work is covered and explain the results.",
+    "roleA": {
+      "badgeTitle": "Deliver and document assigned work",
+      "riasecLabel": "Holland CRE",
+      "aliases": "Letter Carrier, City Carrier, Rural Carrier",
+      "keywords": "Route assignment, carrier handoff, handheld scanner, delivery event"
+    },
+    "roleB": {
+      "badgeTitle": "Plan and account for unit service",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Postmaster, Postal Supervisor, Mail Superintendent",
+      "keywords": "Staffing roster, coverage block, service report, complaint log"
+    },
+    "riasecBoundaryNote": "The carrier profile highlights orderly work and practical activity. The management profile brings leadership and coordination to the foreground. That gives you better questions to ask about a job, while the official requirements still determine hiring and assignment.",
+    "interviewBoundaryTitle": "Ask who owns the day’s results",
+    "interviewBoundaryQuestions": [
+      "Which tasks would I document myself, and who decides what to do if a delivery assignment is still open?",
+      "How do you tell planned staffing, acknowledged coverage and completed service apart?",
+      "What appointment, schedule and selection requirements are on the actual posting?"
+    ]
+  },
+  "topology": {
+    "title": "Follow a coverage question as it moves from one worker to the unit",
+    "summary": "A route assignment is the carrier’s starting point. A unit service report needs more than one person’s record. It draws on carrier handoffs, staffing and the review of unresolved work.",
+    "ariaLabel": "Carrier handoff and postal unit coverage review connected by dated service records",
+    "leftZoneTitle": "Carrier assignment",
+    "leftSteps": [
+      {
+        "title": "Start with the assigned work",
+        "detail": "Check which delivery work the unit assigned for the day. A carrier preparing for a relief assignment needs to know which records belong to their own shift and which questions go back to supervision."
+      },
+      {
+        "title": "Preserve what happened",
+        "detail": "Capture the assigned events and report any remaining issue. A handheld scanner provides an event record. A carrier handoff can add the context needed to distinguish a completed activity from an unresolved assignment."
+      },
+      {
+        "title": "Report the open issue",
+        "detail": "Use a time and reference so the next person can find the same record. If coverage or service changes require a decision, send the issue to the appropriate delivery supervisor."
+      }
+    ],
+    "centerZoneTitle": "The point where staffing meets delivery evidence",
+    "upperBridge": {
+      "title": "Report from the route",
+      "line1": "Current assignment and open status",
+      "line2": "Show what the worker can verify"
+    },
+    "lowerBridge": {
+      "title": "Decision from the unit",
+      "line1": "Approved coverage and assigned follow-up",
+      "line2": "Retain a separate record of service outcomes"
+    },
+    "rightZoneTitle": "Management across a postal unit",
+    "rightSteps": [
+      {
+        "title": "Compare staffing with assigned work",
+        "detail": "Read the staffing roster with scheduled commitments and actual availability in view. The same shift can contain confirmed coverage, an unacknowledged assignment and a service issue already sent for review."
+      },
+      {
+        "title": "Identify a decision and its owner",
+        "detail": "After receiving a gap report, a manager determines which role can approve coverage changes and which labor and operational rules govern the assignment. A separate owner may handle the complaint response or formal escalation."
+      },
+      {
+        "title": "Give the next shift a traceable plan",
+        "detail": "Record who owns each follow-up and how the unit will check that the decision was carried out. Keep uncertain service information visible until it has a source that supports closure."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the two workdays",
+    "summary": "Both jobs affect one unit’s service. The differences show up in the tools you pick up first, the kind of pressure you handle and the decisions that follow you into the next shift.",
+    "roleAColumn": "Postal service mail carrier",
+    "roleBColumn": "Postmaster or mail superintendent",
+    "expandButtonLabel": "Show three more dimensions: Responsibility, Entry, Work context",
+    "collapseButtonLabel": "Hide Responsibility, Entry, Work context",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "What you deliver",
+        "roleA": "Assigned delivery work and an accountable handoff for incomplete items or questions. The carrier should be able to identify which observation belongs to which shift, and direct questions that require a review to the assigned supervisor.",
+        "roleB": "A staffed service plan, responses or assignments for unresolved customer issues, and a record of what the unit can account for. A postmaster may coordinate several functions. A superintendent or supervisor’s focus depends on the posted management scope.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Working tools and records",
+        "roleA": "Assigned route information, sorting references, a handheld scanner where assigned and an exception record. Ask which details go in the ordinary end-of-shift handoff and which go to a delivery supervisor.",
+        "roleB": "A staffing roster, schedule and service reports can sit beside a workhour or attendance record and a complaint log. Ask which source determines a coverage decision and how a follow-up is tracked when a different shift owns it.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work conditions and tradeoffs",
+        "roleA": "A route can be physically repetitive and include long stretches outside, transport between stops and variable finishing times. Weather and walking or driving vary with the appointment. Ask what a busy week does to start times and relief work.",
+        "roleB": "A schedule has to work with absences, deadlines and customer concerns, while decisions can need coordination with other supervisors or labor relations. If switching between complaints and staffing all day wears you out, see how this office supports escalation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "success",
+        "dimension": "What the next shift needs",
+        "roleA": "A record that distinguishes a known delivery event from an open question. If some work moves to another shift, the person receiving the handoff can see the work reference and what evidence is still missing.",
+        "roleB": "A unit-level decision that tells the next manager what is confirmed, who gave approval, who will carry it out and which service issue still needs evidence. A planned assignment can be important even before anyone has accepted it.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Responsibility",
+        "roleA": "The carrier documents assignments within the delivery role. An authorized supervisor handles a coverage change or disputed disposition. Ask how the unit distinguishes who reports the issue from who changes the approved assignment.",
+        "roleB": "Managers coordinate people and service within the authority and rules of the unit. Some decisions can require a higher authority or different office. Ask what you would approve and when you would document or escalate a decision instead.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry",
+        "roleA": "USPS identifies assessment 474 for named carrier postings, including City Carrier Assistant and Rural Carrier Associate. Check the announcement for the actual appointment and any driving requirement. Getting through assessment is an early step in the hiring sequence.",
+        "roleB": "Read the vacancy’s area of consideration, classification and stated knowledge, skills and abilities. Under the applicable nonbargaining selection rules, a qualifying application and a formal selection decision are separate stages. An informal detail does not establish eligibility for a permanent appointment.",
+        "defaultVisible": false
+      },
+      {
+        "id": "site",
+        "dimension": "Work context",
+        "roleA": "Compare career and relief appointments by available hours, schedule changes and the physical demands of the actual area. City and rural titles do not establish an identical daily routine or compensation schedule.",
+        "roleB": "A postmaster may cover customer service, staffing and local operations. Another management title can focus on one operation. Compare the offices, hours, personnel responsibility and who approves decisions before treating two management postings as the same job.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A handoff arrives after the afternoon staffing plan goes out",
+    "summary": "At an invented unit, the staffing sheet still shows planned coverage for assignment C. The carrier’s afternoon handoff says some assigned work is still unresolved. The next shift asks whether to carry the entry into its own report.",
+    "triggerLabel": "Coverage needs confirmation: ",
+    "triggerBody": "The carrier record shows an open service issue. The roster shows a planned assignment for the next shift but has no acknowledgment from its assignee. Neither record identifies whether the original customer issue is resolved.",
+    "triggerCaveat": "Use the roles in this paper scenario. A real site follows its own decision authority and personnel rules.",
+    "rows": [
+      {
+        "stage": "Retain the carrier record",
+        "roleLabel": "Mail carrier",
+        "tone": "roleA",
+        "verifiedFacts": "The shift record shows one open issue and the reference for assignment C.",
+        "openGaps": "The next assignment and final service outcome need confirmation.",
+        "actionAndApproval": "The carrier logs the handoff. The delivery supervisor approves any correction to that record, and the authorized records clerk posts it."
+      },
+      {
+        "stage": "Review whether coverage is confirmed",
+        "roleLabel": "Postal manager",
+        "tone": "roleB",
+        "verifiedFacts": "The roster shows the coverage plan and no acknowledgment for assignment C.",
+        "openGaps": "Availability and any change in the coverage plan are unresolved.",
+        "actionAndApproval": "The postmaster asks for confirmation and determines any permitted coverage change. The designated scheduling clerk records the approved decision."
+      },
+      {
+        "stage": "Leave a clear explanation for the next shift",
+        "roleLabel": "Postal manager",
+        "tone": "roleB",
+        "verifiedFacts": "The original carrier observation and coverage plan are both available and answer different questions.",
+        "openGaps": "Closing the service issue needs its own supporting record.",
+        "actionAndApproval": "Record the approved staffing disposition when available and identify who will check the still-open service item. Do not count the plan as completion."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What can the next shift close?",
+    "recoveryAcceptanceCriteria": "The handoff points to the approved coverage entry or leaves it pending. The separate service record identifies the current outcome and its source. Each open decision has an owner and the next shift knows where to verify it.",
+    "defenseLayerNote": "Confirmation that somebody will cover an assignment can resolve a staffing question. The completed service record, when it exists, resolves a different question."
+  },
+  "payAndCerts": {
+    "title": "Compare the pay distributions and entry paths",
+    "summary": "These are different occupations and levels of responsibility. Use the national comparisons to understand the market data, then price the terms of an individual carrier or management offer.",
+    "salaryHeading": "National annual wages and the appointment that determines your pay",
+    "salaryBody": "The management group’s 10th percentile, $85,090 a year, is $4,050 above the carrier group’s 90th percentile. May 2025 U.S. BLS OEWS publishes separate detailed annual wage estimates for Postal Service Mail Carriers, SOC 43-5052, and Postmasters and Mail Superintendents, SOC 11-9131. In P10/P25/P50/P75/P90 order, carrier wages are $42,390/$48,940/$60,550/$81,000/$81,040. Management wages are $85,090/$90,650/$96,660/$102,960/$111,740. The $36,110 median gap is a valid subtraction for the same national release and annual units. It does not predict an individual promotion or price a specific management title. OEWS covers employee gross straight-time wages and excludes overtime premiums, shift differentials and employer benefit costs.\n\nFor carrier work, check base rate, appointment, guaranteed hours, any premiums and the governing schedule. A city carrier pay table cannot price a rural opening. For management, ask for the posted grade or classification, pay range, employment status and regular hours. USPS uses the Executive and Administrative Schedule for many nonbargaining appointments, and some part-time postmaster categories use hourly pay. Ask which pay adjustments or extra compensation can actually apply to the offer.\n\nIf comparing two offers in the same market, price a normal and lean month using confirmed terms. Include the regular hours, anticipated shift changes, optional overtime only where it applies and any extra travel or expenses you actually pay. If moving into management, compare compensation with the schedule and responsibilities in the posting. Record benefits separately and ask what happens to existing eligibility when taking a different appointment. A management salary range does not establish the actual starting rate.",
+    "certs": [
+      {
+        "name": "USPS carrier hiring and assessment",
+        "officialScope": "USPS lists VEA 474 for City Carrier, Rural Carrier, City Carrier Assistant and Rural Carrier Associate. The general appointment age is 18, or 16 with a high school diploma. The announced role may list driving and other conditions.",
+        "workplaceBoundary": "An exam score and eligibility do not assign a particular route or appointment. Read the posting to understand whether the position is career, assistant or associate and when the employer verifies further requirements.",
+        "verificationTips": "Follow the official hiring site and invitation. Confirm appointment type, anticipated hours and whether you will rotate among assignments.",
+        "officialLinks": [
+          {
+            "label": "USPS appointment requirements",
+            "href": "https://about.usps.com/careers/how-to-apply/welcome.htm"
+          },
+          {
+            "label": "USPS assessment table",
+            "href": "https://about.usps.com/careers/how-to-apply/exams.htm"
+          }
+        ]
+      },
+      {
+        "name": "USPS nonbargaining postmaster and management selection",
+        "officialScope": "The April 2026 employment handbook covers most field nonbargaining postmaster and managerial vacancies. The posted area of consideration determines who can apply. For internal field vacancies it normally starts with local career nonbargaining employees, with separate rules and possible expansion under the handbook.",
+        "workplaceBoundary": "The vacancy announcement specifies the relevant knowledge, skills and abilities. A higher-level detail is a temporary assignment while USPS fills a permanent vacancy. Postmaster Relief is a separate status with limited eligibility for particular vacancies. Each has its own scope and does not confer permanent selection.",
+        "verificationTips": "Check the announcement’s eligibility and position requirements. Ask the hiring office how it evaluates evidence of scheduling, service oversight or staff responsibility before assuming prior carrier service meets the threshold.",
+        "officialLinks": [
+          {
+            "label": "April 2026 USPS employment handbook",
+            "href": "https://about.usps.com/handbooks/el312/el312tlr.htm"
+          },
+          {
+            "label": "USPS nonbargaining positions",
+            "href": "https://about.usps.com/handbooks/el312/el312c7_018.htm"
+          },
+          {
+            "label": "USPS nonbargaining selection process",
+            "href": "https://about.usps.com/handbooks/el312/el312c7_020.htm"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Make the job description concrete",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Compensation",
+        "question": "Which pay schedule, rate or grade and guaranteed hours would be written into the offer?"
+      },
+      {
+        "label": "Work coverage",
+        "question": "Who handles a coverage gap and who posts the resulting decision?"
+      },
+      {
+        "label": "Appointment",
+        "question": "What does this vacancy require that my current position does not already establish?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes with a draft coverage sheet",
+    "summary": "Choose a carrier handoff or a management coverage note. Use only the invented paper records described below.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Optional document background: ",
+    "publicLinks": [
+      {
+        "label": "USPS OIG delivery-unit records background",
+        "href": "https://www.uspsoig.gov/sites/default/files/reports/2025-08/25-066-r25.pdf#page=5",
+        "note": "Read the introduction for the difference between unit-level and carrier work."
+      },
+      {
+        "label": "USPS OIG workforce records background",
+        "href": "https://www.uspsoig.gov/sites/default/files/reports/2026-09/26-055-r26.pdf#page=5",
+        "note": "Read the background for categories used in aggregate staffing review."
+      }
+    ],
+    "factSummaryHeading": "Paper snapshot: ",
+    "factSummary": "Practice coverage sheet K5, version 2 at 13:45 local. Three equal coverage blocks of 30 minutes are planned. Blocks A and B are acknowledged. Block C is listed from 15:00 to 15:30, with no acknowledgment. No alternate has been confirmed.\n\nThe carrier note only confirms an open follow-up tracked as F8. It supplies no location, closure or service outcome. The coverage sheet does not resolve F8.\n\nThe carrier logs F8 now. The delivery supervisor approves any record disposition, which the authorized records clerk posts. The postmaster approves a coverage decision and the scheduling clerk posts it after approval. No approval appears in the snapshot.",
+    "taskA": {
+      "title": "Write the carrier’s open follow-up note",
+      "instruction": "State the confirmed coverage count, identify the F8 evidence gap and name the delivery decision and entry roles."
+    },
+    "taskB": {
+      "title": "Write the manager’s coverage note",
+      "instruction": "State the planned and confirmed minutes, identify the open block and name the coverage decision and entry roles."
+    },
+    "rubricTitle": "Check the coverage and decision trail",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "For your track, meet both common checks and both checks for your role.",
+    "rubricItems": [
+      "Both: Give the K5 version and local time, and report two acknowledged blocks among three planned.",
+      "Both: Keep F8 unresolved and distinguish acknowledged coverage from verified service.",
+      "Track A: Record F8 now without claiming a location or outcome.",
+      "Track A: Assign decision approval to the delivery supervisor and posting to the authorized records clerk.",
+      "Track B: Compare confirmed and planned minutes, give the time of block C and keep alternate coverage unknown.",
+      "Track B: Assign coverage approval to the postmaster and approved entry to the scheduling clerk."
+    ],
+    "sampleAnswerALabel": "Carrier handoff sample: ",
+    "sampleAnswerA": "K5 version 2, 13:45 local. Two of three planned blocks have acknowledgment. I am entering open follow-up F8. Its location, outcome and closure have no supporting record in this packet. A and B have staffing acknowledgment, which gives no service result for F8. No decision has been approved. The delivery supervisor reviews the record and authorizes any disposition. The authorized records clerk posts the approved update. Until then my entry remains an open follow-up with a reference for the next shift.",
+    "sampleAnswerBLabel": "Management coverage sample: ",
+    "sampleAnswerB": "K5 version 2 at 13:45 local shows two of three planned blocks acknowledged. That gives 60 confirmed minutes out of 90 planned. The gap is block C from 15:00 to 15:30, 30 minutes. No alternate has been confirmed. The postmaster approves any coverage decision and the scheduling clerk enters the approved result. I would keep C marked open until documented. The carrier’s F8 entry remains unresolved. Even confirmed coverage would tell the next shift who will be available, with no confirmation of the service outcome."
+  },
+  "checklist": {
+    "title": "Check your examples and your workday preferences separately",
+    "summary": "Use a past example to make your skill claims concrete and a posting to check the actual working week.",
+    "skillsHeading": "Examples you can show",
+    "skillsOptions": [
+      {
+        "id": "handoff",
+        "label": "Give a clear record to the next carrier",
+        "summary": "Describe what was confirmed and what open question went with the handoff.",
+        "interviewQuestions": [
+          "Which information does the unit expect you to carry into a delivery exception note?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "coverage",
+        "label": "Make a staffing gap visible",
+        "summary": "Show what you compared before deciding which part of a schedule needed attention.",
+        "interviewQuestions": [
+          "Which source confirms whether someone has acknowledged coverage?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "escalation",
+        "label": "Write without guessing the outcome",
+        "summary": "Keep a reference, source, time and recipient together. Explain which parts of the record stayed open.",
+        "interviewQuestions": [
+          "Can you give an example of a question that needs a supervisor’s decision?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to ask about",
+    "conditionsOptions": [
+      {
+        "id": "weather",
+        "label": "Work outside throughout the year",
+        "summary": "Ask which physical tasks, locations and time windows characterize the actual vacancy.",
+        "interviewQuestions": [
+          "How does this appointment divide time among walking, driving and preparation?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "staff",
+        "label": "Manage an ongoing queue of staff and service issues",
+        "summary": "Think about how you handle several colleagues or customers waiting for different decisions.",
+        "interviewQuestions": [
+          "Who provides backup when staffing, a complaint and a deadline all need decisions?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "hours",
+        "label": "Plan around changes in coverage",
+        "summary": "Ask how often the posted workday changes, who tells you and how far in advance.",
+        "interviewQuestions": [
+          "Can I see a non-sensitive example of the workweek attached to this grade or appointment?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which record tells the next shift what it still owns?",
+      "What training can I expect before independently handling the usual workload?"
+    ],
+    "crossTrackNote": "The ability to solve a scheduling problem does not settle whether you want a management schedule. Test each choice against your week.",
+    "offlinePrintHint": "Take one example and two conditions questions to the interview."
+  },
+  "faqs": [
+    {
+      "id": "shared",
+      "question": "Can a carrier and a postmaster handle the same service issue?",
+      "answer": "Yes. A carrier supplies direct evidence from the assigned delivery work. The unit manager may coordinate staffing, follow-up or escalation. Ask whether this office uses a delivery supervisor, a postmaster or another designated manager for the decision. The staff plan and the service outcome are both important records with different owners."
+    },
+    {
+      "id": "promotion",
+      "question": "Do you have to be a carrier before applying to be a postmaster?",
+      "answer": "No. Prior carrier service is not a blanket requirement. For an ordinary field nonbargaining vacancy, the minimum pool is local career nonbargaining employees. Career bargaining employees can apply when the vacancy includes them. The separate supervisor selection process opens to local career employees, including bargaining staff. USPS recruits externally after it has exhausted internal selection, with or without an expanded internal pool. Check the actual posting for eligibility and the skills it requires."
+    },
+    {
+      "id": "pay",
+      "question": "Which postal job has the better pay path?",
+      "answer": "Compare a firm carrier rate and hours with the management grade, offered rate and expected hours. Add separately written premiums, eligible benefits and pay progression. Ask how the employer values increasingly responsible service or staff decisions, and whether temporary assignments independently count for pay or qualification. If a job would only repeat relief or routine report entry, ask how it builds evidence of your own core responsibilities. For same-city openings at comparable levels, convert to monthly gross income and compare shifts, commute and expenses. Use the written appointment for any fixed or variable terms."
+    },
+    {
+      "id": "appointment",
+      "question": "Does an acting or relief postmaster hold the same appointment?",
+      "answer": "No. A higher-level detail is a temporary assignment while a permanent position is filled. Postmaster Relief has separate eligibility rules. For example, specified relief employees can compete for an internally posted six-hour career postmaster vacancy in their district when the applicant pool expands to include career bargaining employees. An eligible application still goes through selection for the permanent appointment."
+    },
+    {
+      "id": "automation",
+      "question": "Where can digital tools or AI help in 2026?",
+      "answer": "A handheld scanner can record a delivery event, while a roster or reporting system can make unconfirmed coverage easier to spot. The OIG’s review of scanning records shows why human confirmation still matters. An assistant could organize an invented handoff for practice. No tool can turn a staffing plan into confirmed service without the appropriate evidence and decision."
+    },
+    {
+      "id": "fit",
+      "question": "What can make either assignment hard to sustain after training?",
+      "answer": "For a carrier, look at the cumulative effect of weather, repeated handling and schedule changes. For management, look at the demands of customer escalation, staffing and recurring service reporting. Ask which demand comes from the actual office rather than the occupation. Compare the next several months of likely hours and responsibilities with what you can realistically sustain."
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build a carrier handoff file or a unit coverage review",
+    "summary": "Read the public examples and create one portfolio with invented data. Have someone else trace the source of each decision, using only the records you give them.",
+    "tracks": [
+      {
+        "id": "carrier",
+        "title": "Carrier handoff",
+        "badge": "Delivery",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the delivery-unit audit background, then design a simple shift record with a time, a practice job reference and a space for an unresolved question."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make two dated handoffs. Give one item a documented outcome, another a review request, and a third a missing note that leaves its status open."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a source index showing which facts came from your handoffs and which require another person’s confirmation. Keep the original and updated entries distinct."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Give a reader three records and ask them to identify which item requires follow-up and who owns it. Rewrite the note if they have to guess."
+          }
+        ]
+      },
+      {
+        "id": "management",
+        "title": "Unit service and coverage review",
+        "badge": "Management",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the workforce audit background, then draw an invented staffing roster with people represented only by letters and availability kept separate from appointment category."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a coverage decision sheet with scheduled, acknowledged and pending blocks. Compare timings using one unit and retain the source of each confirmation."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Build a one-page service review with one staffing decision and one separate customer question. Give each decision its own approval and posting role."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Ask a reader to trace one planned assignment, one approved coverage change and one still-open outcome. Add the time and evidence needed to identify the version they reviewed."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupation and application",
+      "links": [
+        {
+          "label": "O*NET Postal Service Mail Carriers",
+          "href": "https://www.onetonline.org/link/summary/43-5052.00"
+        },
+        {
+          "label": "O*NET Postmasters and Mail Superintendents",
+          "href": "https://www.onetonline.org/link/details/11-9131.00"
+        },
+        {
+          "label": "BLS Postal Service Workers",
+          "href": "https://www.bls.gov/ooh/office-and-administrative-support/postal-service-workers.htm"
+        },
+        {
+          "label": "USPS carrier assessment and application",
+          "href": "https://about.usps.com/careers/how-to-apply/exams.htm"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "Wages, pay rules and management selection",
+      "links": [
+        {
+          "label": "National carrier wage table",
+          "href": "https://www.onetonline.org/link/localwages/43-5052.00"
+        },
+        {
+          "label": "National postmaster and superintendent wage table",
+          "href": "https://www.onetonline.org/link/localwages/11-9131.00"
+        },
+        {
+          "label": "BLS May 2025 wage methodology",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "NALC carrier pay schedules",
+          "href": "https://nalc.org/news/research-and-economics/research"
+        },
+        {
+          "label": "USPS nonbargaining pay administration",
+          "href": "https://about.usps.com/manuals/elm/html/elmc4_001.htm"
+        },
+        {
+          "label": "USPS April 2026 employment handbook",
+          "href": "https://about.usps.com/handbooks/el312/el312tlr.htm"
+        },
+        {
+          "label": "USPS nonbargaining selection",
+          "href": "https://about.usps.com/handbooks/el312/el312c7_020.htm"
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Public delivery and staffing records",
+      "links": [
+        {
+          "label": "USPS OIG delivery unit audit",
+          "href": "https://www.uspsoig.gov/sites/default/files/reports/2025-08/25-066-r25.pdf#page=5"
+        },
+        {
+          "label": "USPS OIG workforce audit",
+          "href": "https://www.uspsoig.gov/sites/default/files/reports/2026-09/26-055-r26.pdf#page=5"
+        },
+        {
+          "label": "USPS OIG scanning compliance audit",
+          "href": "https://www.uspsoig.gov/sites/default/files/reports/2026-11/26-057-r27.pdf?cb=59a8d3c3#page=14"
+        }
+      ]
+    }
+  ],
+  "tools": {
+    "title": "Choose the next career question",
+    "summary": "Look at work interests and conditions, compare a different job or collect your questions about a confirmed vacancy.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Explore your work interests",
+        "description": "Compare your interest pattern across work activities.",
+        "purposeHint": "Use if you are still comparing several service and operations jobs.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Compare your preferred work setting",
+        "description": "Explore preferences connected to work activities, style and conditions.",
+        "purposeHint": "Use if you are choosing between independent delivery work and coordinating a team.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two other roles",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Try a different pair",
+        "description": "Compare two occupations if a job ad uses a different title.",
+        "purposeHint": "Use to compare a clerk, processor or other supervisor if that is the opening.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "tone": "neutral",
+        "title": "Keep an interview checklist",
+        "description": "Save the conditions, pay terms and approval questions you want to clarify.",
+        "purposeHint": "Use to keep track of questions about the area of consideration and expected hours.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Postal Service Mail Carriers",
+        "href": "/en/career/jobs/postal-service-mail-carriers"
+      },
+      {
+        "label": "Postmasters and Mail Superintendents",
+        "href": "/en/career/jobs/postmasters-and-mail-superintendents"
+      }
+    ]
+  }
+}

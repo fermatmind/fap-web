@@ -1,0 +1,575 @@
+{
+  "pairId": "occupational-therapy-aides-vs-personal-care-aides",
+  "locale": "en",
+  "title": "Occupational Therapy Aide vs. Personal Care Aide: Prepare a Clinic or Support Daily Life?",
+  "shortTitle": "Occupational Therapy Aide vs. Personal Care Aide",
+  "description": "Compare occupational therapy aides and personal care aides in the United States. Review clinic versus home support, supervision, wage scope and a five-minute paper handoff.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "A clinic appointment moves, and the occupational therapy aide needs to make sure the new room, supplies and appointment roster agree. Across town, a personal care aide has a home assignment to cover and needs to tell the agency what happened during the visit. The OT aide keeps a therapy service ready to run under its supervising practitioner. The personal care aide provides assigned hands-on support with daily life and reports what was delivered or needs follow-up. Choose clinic support if you like a shared workspace, short turnarounds and several appointments in a day. Look at personal care if you want sustained contact with a person in their own routines and can live with the travel, physical demands and scheduling terms of the actual job.",
+    "roleA": {
+      "badgeTitle": "Occupational Therapy Aides",
+      "riasecLabel": "Holland SRC",
+      "aliases": "OT aide, occupational therapy aide, occupational therapy rehabilitation aide",
+      "keywords": "Therapy room, supply inventory, appointment roster, supervised support"
+    },
+    "roleB": {
+      "badgeTitle": "Personal Care Aides",
+      "riasecLabel": "Holland SCR",
+      "aliases": "Personal care aide, personal care assistant, personal care attendant",
+      "keywords": "Activities of daily living, service plan, visit log, agency supervision"
+    },
+    "interviewBoundaryTitle": "Two questions that show how the work is assigned",
+    "interviewBoundaryQuestions": [
+      "Can you show me a blank room-readiness record and explain who checks delegated work when a therapist is seeing someone elsewhere?",
+      "Can you show me a blank visit log and explain who answers when a household request falls outside the service plan?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe occupational interests. They do not measure readiness for someone else's care, confer a credential or tell you whether a particular shift fits your life."
+  },
+  "topology": {
+    "title": "A room handoff and a visit handoff do different jobs",
+    "summary": "The clinic aide hands a usable space and records to a therapy team. The personal care aide reports support in a household or community setting, where the next worker may see the person hours later.",
+    "ariaLabel": "Two work paths comparing therapy room readiness with assigned daily-life support",
+    "leftZoneTitle": "Occupational therapy aide",
+    "leftSteps": [
+      {
+        "title": "Start from the appointment roster",
+        "detail": "See which clinician and room are assigned and which administrative changes the team has made."
+      },
+      {
+        "title": "Maintain the room and its supplies",
+        "detail": "Track materials and routine readiness, handle permitted scheduling or clerical work and pass questions back through the supervising occupational therapy practitioner."
+      },
+      {
+        "title": "Hand off what remains open",
+        "detail": "Identify a missing supply, unconfirmed room assignment or unsigned record. The receiving practitioner decides whether the session can proceed under the organization's rules."
+      }
+    ],
+    "centerZoneTitle": "The record supplies evidence for the next decision",
+    "upperBridge": {
+      "title": "Clinic record",
+      "line1": "A room and a roster point to the assigned appointment.",
+      "line2": "A supervising practitioner makes therapy decisions."
+    },
+    "lowerBridge": {
+      "title": "Visit record",
+      "line1": "A visit note records what the aide can substantiate.",
+      "line2": "A supervisor handles requests outside the plan."
+    },
+    "rightZoneTitle": "Personal care aide",
+    "rightSteps": [
+      {
+        "title": "Start from an assigned service plan",
+        "detail": "The plan and the day's schedule define the service and place. The title alone cannot tell you whether work means one long assignment or travel between homes."
+      },
+      {
+        "title": "Provide assigned daily-life support",
+        "detail": "The work can include personal assistance, companionship, meal support and light housekeeping within the assignment. The aide communicates changes without changing the service plan."
+      },
+      {
+        "title": "Pass open questions to the named supervisor",
+        "detail": "The visit log and any required electronic visit verification record support follow-up. A service concern stays open until the agency's designated person addresses it."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What changes when your workplace moves from a clinic to a home?",
+    "summary": "Compare the work product, the setting, the people who authorize changes and the costs you would feel on a real roster. The remaining three rows detail entry, pay and progression.",
+    "roleAColumn": "Occupational therapy aide",
+    "roleBColumn": "Personal care aide",
+    "expandButtonLabel": "Show 3 more rows for entry, pay and progression",
+    "collapseButtonLabel": "Hide entry, pay and progression",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "What you hand to the next person",
+        "roleA": "Deliver a prepared therapy room, updated supply inventory or a clerical record that the occupational therapy team can use. An outstanding appointment detail goes to the clinician for review.",
+        "roleB": "Deliver the assigned support and an accurate visit log. In a home, the person's preferred routine and the service plan are central to the work. Record what you know about the assignment and pass a changed request or concern to the agency's designated person.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and working materials",
+        "roleA": "Work with an appointment roster, the clinic's scheduling or record system, room supplies and an inventory list. Some departments use common calendars and spreadsheets alongside the electronic health record.",
+        "roleB": "Work with a service plan, the visit log, scheduling messages and an agency contact for questions. Electronic visit verification, or EVV, records specified visit details for covered programs. It helps account for service visits; the aide still needs to make a clear report when an assignment changes.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "What gets tiring",
+        "roleA": "A therapy department can involve standing, moving between rooms, resetting work areas and moving supplies. In a hospital job, requests from several staff can compete for your time. Decide whether switching quickly between clerical work and physical preparation gives you variety or leaves you drained.",
+        "roleB": "In-home support can mean standing, bending, client travel and close personal contact, plus the emotional cost of holding a boundary when someone asks for help outside the assignment. Ask whether your actual schedule has enough time between homes.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Where you might be hired",
+        "roleA": "Hospitals, offices of other health practitioners and nursing care facilities are named occupational settings. Lahey's Burlington, Massachusetts example is an inpatient occupational therapy rehab aide role that combines room and stock readiness with clerical work. A rehab title can also serve other therapy disciplines, so read the department and assigned work.",
+        "roleB": "Home care agencies and community service providers are named work settings. People Care describes a home PCA working under its New York agency supervision structure. Prime Choice's Twin Cities example seeks a Personal Care Assistant for home and community support with part-time or full-time work.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Learning and the first assignment",
+        "roleA": "BLS describes a high school diploma or equivalent and on-the-job training as the typical aide path. The Lahey example asks for that education and lists no required experience or credential. An occupational therapy assistant is a separate pathway with formal education and typically a state licensure process. An aide offer does not shorten either of those steps by itself.",
+        "roleB": "Written job duties and the state or program pathway decide what preparation counts. New York's approved basic PCA course is at least 40 hours, with a distinct Alternative Competency Demonstration route. California's Home Care Aide Registry is a different mechanism. Confirm whether the provider pays for required preparation and when you can begin assignments.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay",
+        "dimension": "What to compare on paper",
+        "roleA": "A hospital sample lists a day role at 40 hours a week, publishes a base hourly range and describes additional pay separately. Read which hours are actually written into the offer before converting a quoted rate to annual cash.",
+        "roleB": "A home care hourly rate tells you the price of eligible paid time. Weekly assignment volume, gaps between visits, travel and canceled hours shape the actual check. Clarify which time the organization pays and which expenses it reimburses. Use a local offer to resolve these questions because the national wage reference combines two occupations.",
+        "defaultVisible": false
+      },
+      {
+        "id": "progression",
+        "dimension": "What broader responsibility really means",
+        "roleA": "Ask whether experienced aides train new support staff, own supply records or coordinate more than one therapy room, and whether those expanded responsibilities affect the employer's grade. If the next role you want is occupational therapy assistant, use the education and licensing criteria for that role rather than treating expanded clerical duties as professional training credit.",
+        "roleB": "Look for an assignment mix that lets you learn different household routines while retaining predictable supervision. Some employers also advertise home health aide roles. Compare their actual credentials and service scope with the PCA posting. Leading documentation or training at one agency is a potential workplace responsibility that still depends on how that employer grades jobs.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One change in the schedule leaves two open records",
+    "summary": "In this simulated transition, a rehab appointment is moved and an agency has to reassign a home visit. The coordinator sees a clinic scheduling entry and a home visit entry in the administrative file.",
+    "triggerLabel": "What the coordinator receives: ",
+    "triggerBody": "The clinic's appointment roster shows the new time while the room readiness acknowledgment still refers to the old slot. The agency's visit log shows a scheduled replacement and a service plan reference, but there is no verified visit completion on that entry.",
+    "triggerCaveat": "This is administrative evidence only. The scenario grants no authority to update a service plan, perform care or declare anyone ready for treatment.",
+    "rows": [
+      {
+        "stage": "Clinic time changed",
+        "roleLabel": "Occupational therapy aide",
+        "tone": "roleA",
+        "verifiedFacts": "The new appointment time can be read on the current roster. The room acknowledgment does not establish readiness for the new slot.",
+        "openGaps": "The aide cannot conclude that the room or the next appointment is ready simply because the time was changed.",
+        "actionAndApproval": "Send the mismatch to the supervising occupational therapy practitioner for a decision on the clinic status note. After approval, the assigned clinic clerk logs the decision and keeps the missing room confirmation visible."
+      },
+      {
+        "stage": "Home visit still unconfirmed",
+        "roleLabel": "Personal care aide",
+        "tone": "roleB",
+        "verifiedFacts": "The agency record identifies a replacement assignment and its service plan reference.",
+        "openGaps": "The schedule does not establish that anyone arrived, delivered support or resolved a new request.",
+        "actionAndApproval": "Send the date and assignment reference to the designated agency supervisor for review of the status note. The assigned agency records clerk enters the approved note; a later verified outcome stays separate."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What the next person must be able to tell",
+    "recoveryAcceptanceCriteria": "Show the source, current version, owner and status of each item. Close a room-readiness or visit item only when the corresponding authorized team obtains its confirmation. A completed administrative note can be filed while a clinical or service question remains open.",
+    "defenseLayerNote": "A timetable, timestamp or inventory tick never creates permission to change care."
+  },
+  "payAndCerts": {
+    "title": "Compare straight-time wages, then compare your paid week",
+    "summary": "The national tables answer different questions. A hospital base rate and an agency visit rate become comparable only after you check the hours, expenses and timing of the specific offer.",
+    "salaryHeading": "May 2025 U.S. OEWS: one occupation and one published combined group",
+    "salaryBody": "The wage ranges overlap: the combined home health and personal care group’s $18.98 hourly 75th percentile is above the occupational therapy aide median of $18.83. May 2025 U.S. OEWS gives occupational therapy aides, 31-2012, hourly wages of $14.15, $17.27, $18.83, $22.49 and $33.75 at the 10th, 25th, 50th, 75th and 90th percentiles, and annual wages of $29,430, $35,920, $39,160, $46,780 and $70,200. In the same percentile order, the broader Home Health and Personal Care Aides group, 31-1120, gives $13.00, $15.35, $17.21, $18.98 and $21.65 hourly, and $27,040, $31,920, $35,800, $39,470 and $45,040 annually. O*NET shows this combined series on the Personal Care Aides detail page. Same national period and units, different coverage: subtracting the medians would not estimate a personal-care-only wage gap. OEWS reports gross straight-time employee wages and excludes self-employment, overtime, shift differentials and employer-paid benefit costs.\n\nFor the clinic role, an inpatient occupational therapy rehab aide posting in Massachusetts advertises $20.00–$26.92 base hourly and a 40-hour day position. Its advertised signing incentive has separate eligibility and tenure terms; leave it out of base wages. A New York home care agency advertises $19.65–$19.86 hourly for its personal care aide opening and says it will train candidates who still need the state PCA qualification. Those rates belong to each posting's own location and circumstances. An agency offer can differ in weekly hours, paid travel, assignment gaps or whether a training period is paid. Clinic hours may turn on how a particular employer classifies and schedules the aide. Use the offer and commute for each employer rather than reading the postings as a two-city pay test.\n\nFor a simulated same-area comparison, a clinic offer at $21 for 1,880 paid hours would yield $39,480 in annual base cash. Subtract $1,100 in unreimbursed transport for $38,380. A home care offer at $22 for 1,760 paid hours yields $38,720, or $36,720 after $2,000 in unreimbursed transport. The second title's higher hourly quote yields less in this scenario. In your own calculation, use the written start week, guaranteed paid hours, training time, separately paid travel and expenses you actually bear. If comparing an aide offer with a paid or unpaid study period for an assistant credential, subtract tuition and fees net of grants, separate loans from earnings, and include each year's actual paid weeks before comparing five-year cash.",
+    "certs": [
+      {
+        "name": "Occupational therapy aide delegation and assistant licensure",
+        "officialScope": "Aides and occupational therapy assistants are different roles. The California Board explains that the occupational therapy practitioner determines aide training and documents it for delegation of non-client-related tasks. Selected routine client-related tasks are subject to separate conditions and supervision. Occupational therapy assistants have a separate education path and usually need state licensure.",
+        "workplaceBoundary": "A rehab aide job offer describes what an employer expects you to do. A qualified practitioner and the applicable role rules control delegation. Neither a title nor an onboarding checklist grants independent authority to evaluate someone or change therapy.",
+        "verificationTips": "Read the responsible state board's aide and assistant rules separately. Confirm how the department assigns supervision and how the employer records training for its aide duties.",
+        "officialLinks": [
+          {
+            "label": "California occupational therapy regulations",
+            "href": "https://bot.ca.gov/board_activity/laws_regs/cc_regulations.shtml"
+          },
+          {
+            "label": "California Board supervision FAQ",
+            "href": "https://bot.ca.gov/forms_pubs/supervision_faqs.shtml"
+          },
+          {
+            "label": "BLS aide and assistant paths",
+            "href": "https://www.bls.gov/ooh/healthcare/occupational-therapy-assistants-and-aides.htm"
+          }
+        ]
+      },
+      {
+        "name": "California Home Care Aide Registry",
+        "officialScope": "California's Department of Social Services administers the Home Care Aide Registry under its Home Care Services framework. The program includes a registry for aides who have been background checked and a separate licensing process for home care organizations.",
+        "workplaceBoundary": "Registry status and employment assignment are different facts. A California employer must still establish what the worker is assigned, how it handles changes and who supervises the service. The registry is not an occupational therapy license.",
+        "verificationTips": "Verify the program that covers the job and the correct entry or renewal process on the state site rather than relying on a training provider to characterize its own certificate.",
+        "officialLinks": [
+          {
+            "label": "California Home Care Services",
+            "href": "https://www.cdss.ca.gov/inforesources/community-care/home-care-services/home-care-aide-registry"
+          }
+        ]
+      },
+      {
+        "name": "New York approved Personal Care Aide training",
+        "officialScope": "New York State Department of Health describes approved basic PCA training of at least 40 hours and a separate Alternative Competency Demonstration route. It lists approved programs and a home care registry for verified training information.",
+        "workplaceBoundary": "An agency may recruit someone who already qualifies or arrange training for a candidate. People Care describes both possibilities in its New York employer example. Completion of an entry route does not permit independent changes to the person's service plan.",
+        "verificationTips": "Confirm that the provider or training organization is in the applicable state program. Find out which steps must be complete before the date you can accept a paid assignment.",
+        "officialLinks": [
+          {
+            "label": "New York Department of Health PCA training",
+            "href": "https://healthweb-back.health.ny.gov/facilities/home_care/professional.htm"
+          },
+          {
+            "label": "People Care New York hiring example",
+            "href": "https://peoplecare.com/careers/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Copy four offer details into your notes",
+    "interviewChecklistQuestions": [
+      {
+        "label": "A paid week",
+        "question": "What hours are guaranteed, and which are paid when an appointment or a visit is canceled?"
+      },
+      {
+        "label": "Travel costs",
+        "question": "Which travel is paid or reimbursed, and which costs do I bear between assignments?"
+      },
+      {
+        "label": "Classification",
+        "question": "What is the starting grade, and which documented responsibilities qualify for a different grade?"
+      },
+      {
+        "label": "Paid start date",
+        "question": "Which onboarding or training steps are paid, and what approval must be complete before I can accept an assignment?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Decide separately whether the tasks and the schedule suit you",
+    "summary": "Choose a concrete concern to discuss with an employer. The task choices identify what you want to learn. The work conditions help you decide which assignments you can sustain.",
+    "skillsHeading": "Skills you can explore or discuss",
+    "skillsOptions": [
+      {
+        "id": "room",
+        "track": "roleA",
+        "label": "Keep a room record usable",
+        "summary": "A room update helps only if the next person can tell which appointment and time it supports. Look for clinic work that gives you recurring ownership of records and supplies.",
+        "interviewQuestions": [
+          "Who checks that the room update reached the staff member responsible for the appointment?"
+        ]
+      },
+      {
+        "id": "stock",
+        "track": "roleA",
+        "label": "Track demand across a department",
+        "summary": "Inventory work can reveal what one department uses across a week. It lets you see how the clinic balances preparation, appointments and stock.",
+        "interviewQuestions": [
+          "Which records do new aides maintain and which does a therapist review?"
+        ]
+      },
+      {
+        "id": "report",
+        "track": "roleB",
+        "label": "Report a change without filling gaps",
+        "summary": "A good visit note separates the assignment, the observed change and the request the agency must resolve. The purpose is continuity for the next worker, even if you never meet that colleague.",
+        "interviewQuestions": [
+          "Who sees an open item when the next aide is assigned?"
+        ]
+      },
+      {
+        "id": "authority",
+        "track": "roleB",
+        "label": "Explain a service-plan boundary",
+        "summary": "In someone's home you are a guest as well as a worker. The job can require clarity with both the client and the household when a request falls outside the assigned plan.",
+        "interviewQuestions": [
+          "Who responds to a household question that exceeds the written assignment?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work conditions you want to verify",
+    "conditionsOptions": [
+      {
+        "id": "clinic-flow",
+        "track": "roleA",
+        "label": "Handle several short demands in one place",
+        "summary": "If repeated transitions between patients, supplies and the front desk are stressful, ask the employer how many teams feed requests into the aide role and who decides which request takes priority.",
+        "interviewQuestions": [
+          "What happens to the aide's room preparation work when an appointment is moved?"
+        ]
+      },
+      {
+        "id": "clinic-mix",
+        "track": "roleA",
+        "label": "Separate observation from standing and carrying",
+        "summary": "One aide job may be mostly clinic support while another combines scheduling, inventory and work across treatment areas. Ask for a description of recent duties, because a single tour can understate the regular physical load.",
+        "interviewQuestions": [
+          "What does the longest block of standing or materials work look like in a typical assigned shift?"
+        ]
+      },
+      {
+        "id": "travel",
+        "track": "roleB",
+        "label": "Make a visit route workable",
+        "summary": "Two assignments can fit on paper but leave little usable time between homes. Examine the written route, transport arrangements and geography before relying on the weekly hours advertised.",
+        "interviewQuestions": [
+          "What travel time and expenses are counted when there are two different households on one day?"
+        ]
+      },
+      {
+        "id": "supervisor",
+        "track": "roleB",
+        "label": "Get help while working away from colleagues",
+        "summary": "One-to-one contact can be satisfying and emotionally demanding. The role's supervision matters most on a day when the plan no longer matches what is reported. Ask who is available rather than assuming every agency organizes support the same way.",
+        "interviewQuestions": [
+          "Who covers supervision on evenings and weekends when a concern falls outside the service plan?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What part of the baseline job do new aides learn first, and how is that learning verified?"
+    ],
+    "crossTrackNote": "Keep the tasks you want to learn distinct from the conditions you need to sustain them. A job can fit one list while missing the other.",
+    "offlinePrintHint": "Write one task and one work condition for each role, then take the relevant questions to interviews."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes on paper: can the next person trust this handoff?",
+    "summary": "Choose one track and spend five minutes writing a handoff. The simulated paper case supplies all the evidence.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Optional public references: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Microsoft version history",
+        "href": "https://support.microsoft.com/en-us/sharepoint/data-and-lists/view-the-version-history-of-an-item-or-file-in-a-list-or-library",
+        "note": "Illustrates reviewing record versions."
+      },
+      {
+        "label": "California visit verification overview",
+        "href": "https://www.dhcs.ca.gov/providers-partners/california-electronic-visit-verification/",
+        "note": "Illustrates visit record fields."
+      }
+    ],
+    "factSummaryHeading": "Shared exercise snapshot: ",
+    "factSummary": "Tuesday, 15:20 local time. Room-readiness register RD4 revision 3 lists five appointment support rows. A row qualifies only if it names the correct room and carries a dated revision 3 acknowledgment. A17 and A20 have both. A18 names the room with a dated revision 2 acknowledgment. A19 names the room with an undated revision 3 acknowledgment. A21 has a dated revision 3 acknowledgment for another room. OT supervisor Elena approves the routing note and assigned clinic clerk Drew records it after approval. Actual appointment readiness is unconfirmed.\n\nAt the same snapshot, visit exception log VL8 revision 5 lists four visit rows. A row qualifies only if it names the current assignment and shows both visit times. B31 and B34 meet both conditions. B32 names the current assignment but lacks the end time. B33 has both times for a different assignment. Agency supervisor Noor approves the exception note and assigned scheduling clerk Casey records it after approval. Whether support was delivered is unconfirmed.",
+    "taskA": {
+      "title": "Track A · Clinic room register",
+      "instruction": "Write a note on the register status. Explain which rows qualify and why the other rows remain exceptions. Request routing-note approval only."
+    },
+    "taskB": {
+      "title": "Track B · Home visit log",
+      "instruction": "Write a note on the visit exception log. Explain which rows qualify and why the other rows remain exceptions. Request exception-note approval only."
+    },
+    "rubricTitle": "Check your note",
+    "rubricHeading": "Score the track you chose",
+    "rubricPassRule": "To pass, satisfy both shared checks and the two checks for your chosen track.",
+    "rubricItems": [
+      "Both: Give the snapshot time, record, revision and qualifying count out of all listed rows.",
+      "Both: Distinguish the named approver from the assigned person who records the approved note. State the unknown outcome.",
+      "Track A: Name both qualifying rows and explain each exception using room, date or revision.",
+      "Track A: Ask for approval of the routing note without confirming actual appointment readiness.",
+      "Track B: Name both qualifying rows and explain each exception using assignment or missing time.",
+      "Track B: Ask for approval of the exception note without confirming that support was delivered."
+    ],
+    "sampleAnswerALabel": "Sample clinic routing note: ",
+    "sampleAnswerA": "At 15:20 local time Tuesday, RD4 revision 3 has two qualifying room-readiness rows out of five listed rows. A17 and A20 name the correct room and have dated revision 3 acknowledgments. A18 has the correct room but an acknowledgment for revision 2, A19 lacks a date, and A21 names another room. Please have OT supervisor Elena approve this routing note only. Assigned clinic clerk Drew records it after approval. Actual appointment readiness remains unconfirmed and needs separate evidence.",
+    "sampleAnswerBLabel": "Sample home visit exception note: ",
+    "sampleAnswerB": "At 15:20 local time Tuesday, VL8 revision 5 has two qualifying visit rows out of four. B31 and B34 name the current assignment and show start and end times. B32 lacks an end time, and B33 has both times for another assignment. Please have agency supervisor Noor approve the exception note only. Assigned scheduling clerk Casey records it after approval. The evidence leaves actual delivery of support unconfirmed."
+  },
+  "tools": {
+    "title": "Take one next step based on what is still unclear",
+    "summary": "Pick the tool that addresses your next question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "Career exploration",
+        "tone": "neutral",
+        "title": "Explore the work activities you favor",
+        "description": "Use the Holland career interest test if you are still comparing broad interests. Notice whether sustained personal support or preparing the working environment was the most engaging part of this page.",
+        "purposeHint": "Start here when you have several possible career families.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-planning",
+        "badge": "Working conditions",
+        "meta": "Career exploration",
+        "tone": "roleA",
+        "title": "Test your work-style assumptions",
+        "description": "Use the career planning and work style test if what you need to resolve is a daily condition such as interruptions, one-to-one contact or a variable schedule.",
+        "purposeHint": "Use this when the task appeals to you but the setting is still uncertain.",
+        "ctaLabel": "Explore work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Another pair",
+        "meta": "Career exploration",
+        "tone": "roleB",
+        "title": "Compare the exact titles in your shortlist",
+        "description": "If a posting changes the title from aide to assistant or from personal care to home health, compare the exact titles before making assumptions about training and scope.",
+        "purposeHint": "Use this when a title changes the credential question.",
+        "ctaLabel": "Compare careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview notes",
+        "meta": "Career exploration",
+        "tone": "accent",
+        "title": "Take your evidence into the next conversation",
+        "description": "Keep a record of the written hours, paid travel, named supervisor and first task you can learn. Use the worksheet to carry the same questions from one employer to the next.",
+        "purposeHint": "Use this when you have an offer to verify.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the full career profiles",
+    "profileLinks": [
+      {
+        "label": "Occupational Therapy Aides",
+        "href": "/en/career/jobs/occupational-therapy-aides"
+      },
+      {
+        "label": "Personal Care Aides",
+        "href": "/en/career/jobs/personal-care-aides"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "How do I tell which aide job a posting actually describes?",
+      "answer": "Look for the workplace and the deliverable. A posting tied to a therapy department may emphasize room readiness, the supply inventory and appointments. A personal care posting describes daily living support in homes or community settings, continuity of visits and who supervises those services. The words aide and PCA can appear across employers. Identify the service setting and read the duty list before comparing wages or buying a course."
+    },
+    {
+      "id": "entry",
+      "question": "Do I have to qualify as an occupational therapy assistant to work as an aide?",
+      "answer": "Aide and assistant are separate occupations. BLS lists high school or equivalent with on-the-job training as the typical aide path, while the assistant has formal education and a licensure path.  Ask the employer to name the role on the offer and explain which work the supervising practitioner may delegate. Check assistant program requirements separately if that is your eventual goal."
+    },
+    {
+      "id": "pay",
+      "question": "What makes one aide offer worth more than another?",
+      "answer": "Compare the base rate and any written shift or assignment premium, then check how the employer grades duties such as ownership of clinic stock records or the coordination of a more complex service schedule. Check whether a post allows you to learn the expected work. A clinic job that consists entirely of errands or a visiting role with sparse assignments could miss the experience you want. At the same hourly rate in the same area, 70 extra paid hours at $23 would add $1,610 before tax. Check reimbursed travel, reliable hours and incentive eligibility to see whether you would keep that gain."
+    },
+    {
+      "id": "conditions",
+      "question": "Which schedule is easier to plan around?",
+      "answer": "A clinic role with written fixed start and end times is easier to model than a visit schedule with frequent changes. An agency can also offer one recurring assignment with known hours, while a hospital can ask staff to cover other areas. Ask for an example actual week, including who covers absence or walking time between buildings, and whether gaps or cancellations change your paycheck. Use the specific offer to decide whether the hours are workable for you."
+    },
+    {
+      "id": "automation",
+      "question": "What can scheduling or record software check in 2026?",
+      "answer": "Software can show stored versions of a roster when version history is enabled. An EVV system for a covered Medicaid visit can capture specified fields such as the service and visit times. Neither capability establishes why an entry changed or grants an aide permission to alter an assignment. A designated person still evaluates exceptions and confirms decisions against the source record. Check who receives an alert and who is authorized to act on it before treating the software as a supervisor."
+    },
+    {
+      "id": "notes",
+      "question": "Why does this work involve writing when both jobs are hands-on?",
+      "answer": "Someone else may need to act on what you saw. In a clinic, a supply or room note can identify what the next staff member still needs before a session. In personal care, the visit note can pass on an open question or change that the agency should address. A good note distinguishes a reported fact from a decision the author is not authorized to make."
+    },
+    {
+      "id": "next",
+      "question": "Can one role help me prepare for the other?",
+      "answer": "Both roles can develop careful communication and attention to handoffs. Therapy department experience can show how a clinic divides work, while personal care can show what matters in a household and how supervision operates at a distance. Treat that experience as evidence at an interview. Check the target employer's credential and training requirements separately, because time in one role does not grant a different title or an independent scope of practice."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "U.S. duties and employer examples",
+      "links": [
+        {
+          "label": "O*NET Occupational Therapy Aides tasks",
+          "href": "https://www.onetonline.org/link/details/31-2012.00"
+        },
+        {
+          "label": "O*NET Personal Care Aides tasks",
+          "href": "https://www.onetonline.org/link/details/31-1122.00"
+        },
+        {
+          "label": "BLS occupational therapy aides and assistants",
+          "href": "https://www.bls.gov/ooh/healthcare/occupational-therapy-assistants-and-aides.htm"
+        },
+        {
+          "label": "BLS home health and personal care aides",
+          "href": "https://www.bls.gov/ooh/healthcare/home-health-aides-and-personal-care-aides.htm"
+        },
+        {
+          "label": "Lahey Massachusetts occupational therapy rehabilitation aide",
+          "href": "https://jobs.bilh.org/jobs/occupational-therapy-rehabilitation-aide-burlington-ma-jr104944/"
+        },
+        {
+          "label": "People Care New York Personal Care Aide section",
+          "href": "https://peoplecare.com/careers/"
+        },
+        {
+          "label": "Prime Choice Minnesota PCA role",
+          "href": "https://primechc.com/careers/"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "May 2025 wage table definitions and rows",
+      "links": [
+        {
+          "label": "U.S. Occupational Therapy Aides five wage percentiles",
+          "href": "https://www.onetonline.org/link/localwages/31-2012.00"
+        },
+        {
+          "label": "Home Health and Personal Care Aides combined wage percentiles",
+          "href": "https://www.onetonline.org/link/localwages/31-1122.00"
+        },
+        {
+          "label": "BLS May 2025 occupational structure",
+          "href": "https://www.bls.gov/oes/2025/may/oes_stru.htm"
+        },
+        {
+          "label": "BLS OEWS wage definitions",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "entry",
+      "title": "Delegation and state entry examples",
+      "links": [
+        {
+          "label": "California Board of Occupational Therapy regulation",
+          "href": "https://bot.ca.gov/board_activity/laws_regs/cc_regulations.shtml"
+        },
+        {
+          "label": "California Board supervision FAQ",
+          "href": "https://bot.ca.gov/forms_pubs/supervision_faqs.shtml"
+        },
+        {
+          "label": "AOTA state supervision overview",
+          "href": "https://www.aota.org/career/state-licensure/supervision-requirements"
+        },
+        {
+          "label": "California Home Care Aide Registry",
+          "href": "https://www.cdss.ca.gov/inforesources/community-care/home-care-services/home-care-aide-registry"
+        },
+        {
+          "label": "New York Department of Health approved training and registry",
+          "href": "https://healthweb-back.health.ny.gov/facilities/home_care/professional.htm"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Administrative record examples",
+      "links": [
+        {
+          "label": "CMS Electronic Visit Verification scope",
+          "href": "https://www.medicaid.gov/medicaid/home-community-based-services/home-community-based-services-guidance-additional-resources/electronic-visit-verification"
+        },
+        {
+          "label": "California DHCS visit record fields",
+          "href": "https://www.dhcs.ca.gov/providers-partners/california-electronic-visit-verification/"
+        },
+        {
+          "label": "Microsoft documentation for version history",
+          "href": "https://support.microsoft.com/en-us/sharepoint/data-and-lists/view-the-version-history-of-an-item-or-file-in-a-list-or-library"
+        }
+      ]
+    }
+  ]
+}

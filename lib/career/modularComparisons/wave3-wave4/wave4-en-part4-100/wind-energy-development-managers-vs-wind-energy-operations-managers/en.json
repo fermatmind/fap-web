@@ -1,0 +1,587 @@
+{
+  "pairId": "wind-energy-development-managers-vs-wind-energy-operations-managers",
+  "locale": "en",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "title": "Wind Energy Development Manager vs. Operations Manager: Get a Project Ready or Run an Operating Site?",
+  "shortTitle": "Wind Energy Development Manager vs. Operations Manager",
+  "description": "Compare U.S. wind development and wind operations management by land and permits, maintenance planning, employer requirements and the handoff between teams.",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At a proposed wind farm, the development manager has a meeting to explain whether the company has the land rights, permit path and budget to move the project forward. At a wind farm already in service, the operations manager has a meeting to review availability, pending maintenance work and contractor commitments. Choose development if you want to bring a proposed project to a decision and prepare it for construction. Choose operations if you want to manage an existing facility, its workforce and the costs of keeping it available.",
+    "roleA": {
+      "badgeTitle": "Make the case for a proposed project",
+      "riasecLabel": "Holland ECI",
+      "aliases": "Development Manager, Development Director, Project Development Leader",
+      "keywords": "Land control agreement, siting permit, milestone schedule"
+    },
+    "roleB": {
+      "badgeTitle": "Manage the operating wind site",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Wind Site Manager, Wind Plant Manager, Service Site Manager",
+      "keywords": "Maintenance work order, availability report, O&M budget"
+    },
+    "interviewBoundaryTitle": "Ask which part of the project you would own",
+    "interviewBoundaryQuestions": [
+      "Which decisions would I prepare for the investment team, and how far would I stay involved after construction starts?",
+      "Who owns the operating budget and work priorities here, and which responsibilities stay with the asset owner or service contractor?"
+    ],
+    "riasecBoundaryNote": "These Holland patterns indicate interests. Each employer verifies experience, job qualifications and scope of authority separately."
+  },
+  "topology": {
+    "title": "Follow project decisions into operating responsibilities",
+    "summary": "Development prepares the conditions for a project to move forward. Operations receives the obligations and records it needs for the working site.",
+    "ariaLabel": "Three steps for development and three steps for operations management",
+    "leftZoneTitle": "Wind project development",
+    "leftSteps": [
+      {
+        "title": "Assess the project opportunity",
+        "detail": "Bring together wind resource assessment, land rights and environmental work. Identify questions that require legal, technical or permitting specialists."
+      },
+      {
+        "title": "Prepare the decision package",
+        "detail": "Show budgets and dependencies. Distinguish the status of a land control agreement, external permitting and interconnection agreement from approvals that leadership can make internally."
+      },
+      {
+        "title": "Hand over the commitments",
+        "detail": "Transfer current approvals, conditions and unresolved items through the project’s construction and turnover process. Each open item should have an owner and a date for review."
+      }
+    ],
+    "centerZoneTitle": "What changes hands",
+    "upperBridge": {
+      "title": "Project evidence",
+      "line1": "Issued documents and commitments",
+      "line2": "Environmental conditions and contract terms"
+    },
+    "lowerBridge": {
+      "title": "Responsibilities",
+      "line1": "Name the person accountable after turnover",
+      "line2": "Keep open items visible until accepted"
+    },
+    "rightZoneTitle": "Wind site operations",
+    "rightSteps": [
+      {
+        "title": "Take ownership of operating records",
+        "detail": "Confirm the scope and owner of continuing obligations, service agreements and warranties. Use the handover to identify gaps before promising a schedule."
+      },
+      {
+        "title": "Plan work and track the asset",
+        "detail": "Coordinate the site team, contractors and maintenance priorities. Track spending, work order status and availability and hold people to the agreed review process."
+      },
+      {
+        "title": "Report gaps and decisions",
+        "detail": "Report what the working records establish, what needs follow-up and what is waiting on an owner, service provider or another authority."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the project package with the operating plan",
+    "summary": "Start with work products, employers, tools and practical demands. Expand for authority, preparation and advancement.",
+    "roleAColumn": "Wind Energy Development Managers",
+    "roleBColumn": "Wind Energy Operations Managers",
+    "expandButtonLabel": "Show three more rows on authority, preparation and advancement",
+    "collapseButtonLabel": "Hide authority, preparation and advancement",
+    "rows": [
+      {
+        "id": "outputs",
+        "dimension": "What the manager delivers",
+        "roleA": "A development case that brings together a site, commercial assumptions and project milestones. The manager explains what the company can commit to and what is still waiting on land rights, environmental work or other approvals.",
+        "roleB": "An operating plan with maintenance priorities, budget status and an availability report. The manager aligns site employees and contractors, tracks warranty claims, and records the issues the asset owner needs to decide.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Who employs you and where the work sits",
+        "roleA": "A utility-scale renewable developer or integrated power company can manage several prospective sites. The job can span site evaluation through readiness for construction, with some employers retaining development involvement through a later handoff.",
+        "roleB": "An asset owner or turbine service provider can employ an operations manager. A site or regional position may own staff and a budget, or manage work under a service agreement. Employer title alone does not establish final contract or budget authority.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and records you work with",
+        "roleA": "Land control agreements, environmental studies, permit trackers, an interconnection agreement and a project milestone schedule all answer different questions. A workbook or project scheduling tool brings dependencies together for a management decision.",
+        "roleB": "Operations and maintenance records include work orders, parts records, an O&M budget and availability reports. A computerized maintenance management system can track work status. The manager uses service agreements to identify who owes an action.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "What can make the job hard to sustain",
+        "roleA": "Land and permitting work can involve local meetings, trips to proposed project areas, changing dates and unresolved dependencies. The cited RWE posting lists up to 50 percent travel for its vacancy. Verify what geography and number of projects are attached to the offer.",
+        "roleB": "An operations assignment may be site-based and include after-hours response. The cited Clearway example expects 24/7 availability to respond to outages and lists the ability to climb towers unassisted among its hiring conditions. Ask who shares coverage, what the job requires at the site and how often multiple site obligations overlap.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Who can approve what",
+        "roleA": "A developer can coordinate the company submission and recommend project decisions. The relevant public authority decides a siting permit. A land agreement also has its own authorized parties. A filing receipt leaves the permit decision open.",
+        "roleB": "The employing owner or service contractor defines responsibility for contracts, budgets and maintenance schedules. An owner can delegate an internal decision. A manager’s scheduling responsibility does not substitute for any separate fieldwork authorization or equipment qualification.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and experience at hire",
+        "roleA": "RWE’s utility-scale development posting asks for a bachelor’s in STEM, business, economics or a related field, with five years of work experience, three applicable to renewable energy infrastructure. DOE’s career map shows supporting roles in land acquisition, resource assessment and engineering.",
+        "roleB": "Clearway’s plant manager example requires a high school diploma, seven years in wind or power generation and three years managing people, contractors and projects. It prefers a four-year degree. DOE describes site management experience and a degree as a preference for some employers.",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "What stronger experience looks like",
+        "roleA": "Useful examples include delivering a documented permitting milestone, coordinating a negotiation across functions or explaining how a change in land rights affects a project decision. Record what you actually owned through the decision.",
+        "roleB": "Useful examples include managing a maintenance budget, clarifying a service provider’s accountability, improving the quality of work order records or taking on responsibility for more sites. Check how verified responsibilities affect the grade and incentive plan.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Simulated turnover: a permit condition and a warranty item remain open",
+    "summary": "A renewable energy company is turning a wind project over to operations. The development team’s handover contains an issued permit, a conditions register and notes on work carried out during construction. The incoming site manager also receives a warranty tracker from the construction team. Both want to begin their first monthly review with records that distinguish who owes the next update, which decisions already exist and which items still need evidence.",
+    "triggerLabel": "The acceptance meeting finds two gaps: ",
+    "triggerBody": "A condition in the issued permit has a future reporting requirement, but the draft register has no designated post-turnover owner. Meanwhile, a construction warranty item appears in a service provider’s email as acknowledged. The service provider has given no disposition or finish date. A draft slide calls both items closed. The teams compare the slide with the source records before accepting the handoff.",
+    "triggerCaveat": "The simulation covers records and responsibility only. It supplies no measurements, technical conditions or fieldwork authorization.",
+    "rows": [
+      {
+        "stage": "Resolve the conditions register ownership",
+        "roleLabel": "Wind development manager",
+        "tone": "roleA",
+        "verifiedFacts": "The permit is issued and the reporting condition can be traced to the current document. Its requirement survives the construction handoff in this example.",
+        "openGaps": "The register has no recorded person responsible for the next report. A draft slide cannot confirm compliance or change the permit condition.",
+        "actionAndApproval": "The development manager links the condition to the issued document and flags the missing owner. The project director approves the internal transfer of responsibility after the receiving team accepts it. The records coordinator enters that decision and retains the reference."
+      },
+      {
+        "stage": "Preserve the warranty issue in the operating review",
+        "roleLabel": "Wind operations manager",
+        "tone": "roleB",
+        "verifiedFacts": "The tracker contains an item and the provider acknowledged receiving it. The operations manager can identify which contract governs the follow-up.",
+        "openGaps": "The acknowledgement provides no acceptance of the claim or promise of completion. The actual status remains open until supported by the service provider’s response and the owner’s review.",
+        "actionAndApproval": "The operations manager brings the item to the asset owner’s designated contract representative. The planner updates the tracking status on the representative’s documented decision. The next report keeps the issue open if that evidence is missing."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What would make the handoff ready to accept?",
+    "recoveryAcceptanceCriteria": "The issued permit and relevant contract are easy to trace. The receiving team owns the assigned follow-up explicitly, and each open item has an owner, a review date and a record of the decision when it arrives.",
+    "defenseLayerNote": "A public approval, an internal assignment and a service provider’s reply each carry a different kind of responsibility."
+  },
+  "payAndCerts": {
+    "title": "Compare the two offers behind one wage series",
+    "summary": "The national tables group both occupations under Managers, All Other. The figures give broad context for management wages. Actual wind roles have different assignments and offers.",
+    "salaryHeading": "One May 2025 U.S. annual wage series for Managers, All Other",
+    "salaryBody": "Both O*NET occupation pages display the same May 2025 national OEWS series for Managers, All Other. The 10th, 25th, 50th, 75th and 90th percentiles were $74,300, $102,880, $141,900, $186,300 and $238,270. The figures are annual straight-time gross wages for employees in the broader BLS group. Premium pay, such as overtime, and employer benefits are excluded. There is one set of estimates for this comparison. It cannot establish a wage gap or show what either wind management role pays on its own.\n\nA development offer may combine a base salary with eligibility for an annual or short-term incentive. RWE lists short-term incentives for eligible employees in its development posting. Clearway’s site management example offers eligibility for an annual cash bonus based on personal and company performance goals. Separate guaranteed compensation from incentive targets. On either side, check the written terms for travel, relocation or additional coverage before treating those terms as part of the package.\n\nFor equivalent levels in the same hiring market, record the base salary, cash incentives and benefits, then price the travel or relocation the role requires. Compare the number of development projects or operating sites in scope. If you are moving from an analyst, planner or site supervisor role, include the pay you can actually earn during that transition and the cost of training or a degree. Model year five using documented promotion criteria and a second scenario where you stay at the starting level.",
+    "certs": [
+      {
+        "name": "Siting permits for land-based wind projects",
+        "officialScope": "The applicant prepares a project submission and the public authority decides. Minnesota’s Public Utilities Commission handles large wind siting, with a local option under state law for eligible projects below 25 megawatts. New York’s Office of Renewable Energy Siting and Electric Transmission decides applications for covered large-scale renewable projects under Article VIII.",
+        "workplaceBoundary": "A developer may coordinate the application and track correspondence. The state or local permit decision belongs to the responsible agency. The asset owner’s teams may be responsible for ongoing permit obligations after construction.",
+        "verificationTips": "Check which rules govern the actual project. Identify the authorized company representative, issuing body, approved terms and any conditions that need an operating owner.",
+        "officialLinks": [
+          {
+            "label": "Minnesota PUC wind energy permitting",
+            "href": "https://puc.eip.mn.gov/wind-farms"
+          },
+          {
+            "label": "Minnesota local review option",
+            "href": "https://www.revisor.mn.gov/statutes/cite/216I.08"
+          },
+          {
+            "label": "New York ORES permitting FAQ",
+            "href": "https://dps.ny.gov/node/29636"
+          }
+        ]
+      },
+      {
+        "name": "Employer-led wind operations qualifications",
+        "officialScope": "Hiring requirements differ by site and service model. An owner’s site manager can be responsible for staffing, maintenance planning, reporting and budgets. Industry training standards from the Global Wind Organisation describe training for assigned wind construction, installation or maintenance work.",
+        "workplaceBoundary": "Documented training and field responsibilities are specific to the role and employer. A development or operations manager title in itself does not establish any equipment authorization. A service provider manages its contracted responsibilities and may need the owner’s decision on other items.",
+        "verificationTips": "Ask which employer holds the maintenance contract, what management decisions you can make and what site training applies to the work actually assigned.",
+        "officialLinks": [
+          {
+            "label": "DOE wind site/plant manager role",
+            "href": "https://www.energy.gov/cmei/systems/career-map-siteplant-manager"
+          },
+          {
+            "label": "GWO wind training standards",
+            "href": "https://www.globalwindsafety.org/trainingstandards/wind"
+          },
+          {
+            "label": "Clearway plant manager vacancy example",
+            "href": "https://job-boards.greenhouse.io/clearwayjobs/jobs/5259115007"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask what authority the compensation covers",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Development milestones",
+        "question": "Which approvals and milestones am I responsible for preparing, and what performance criteria are written into the incentive plan?"
+      },
+      {
+        "label": "Operating coverage",
+        "question": "Am I accountable for one site or several, and who shares after-hours coverage, budget decisions and owner approval?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check your experience and working conditions",
+    "summary": "Choose work samples that show what you actually owned and questions that help you assess the hours, geography and assignments.",
+    "skillsHeading": "Examples you can talk through",
+    "skillsOptions": [
+      {
+        "id": "development",
+        "label": "Explain a development dependency",
+        "summary": "Describe how a land commitment, a permit status or an external decision affects a project recommendation.",
+        "interviewQuestions": [
+          "Which dependencies would I own, and which owners would I coordinate with?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "operations",
+        "label": "Explain why a work order remains open",
+        "summary": "Describe how you connected a work order to an agreement, revised evidence or an approval.",
+        "interviewQuestions": [
+          "What do you expect an operations manager to report about open work each month?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "financial",
+        "label": "Separate budget commitments and scenarios",
+        "summary": "Show how you identify a known cost, an estimate and the person who authorizes a change.",
+        "interviewQuestions": [
+          "What spending decisions would I make, and what still goes to a director or asset owner?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "travel",
+        "label": "Travel and public meetings",
+        "summary": "Development work may include travel to project areas, public hearings or meetings with landowners.",
+        "interviewQuestions": [
+          "What portion of the role is spent away from the home office, and how much notice is usual?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "coverage",
+        "label": "After-hours coverage and geography",
+        "summary": "An operations role may have assigned site hours, a shared on-call rotation or responsibility for more than one site.",
+        "interviewQuestions": [
+          "Can you describe the actual coverage schedule and who has final responsibility when I am away?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "scope",
+        "label": "Where the assignment ends",
+        "summary": "Development, construction and operations can overlap. Confirm the point at which another team becomes responsible.",
+        "interviewQuestions": [
+          "What would still be mine to own a month after turnover?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Can you describe one decision someone in this role could make and one they would refer upward?",
+      "Which person reviews the first site or project plan with a new manager?"
+    ],
+    "crossTrackNote": "Compare your interest in stakeholder and project work, your appetite for responsibility for a site, and the schedule you can sustain.",
+    "offlinePrintHint": "Take one question about project authority and one about weekly coverage to the interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Simulated five-minute exercise: review a wind project handoff",
+    "summary": "Choose one track. Write a short paper handoff using the records below. The public references explain the two kinds of documents. The card contains everything needed for the check.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Public document references: ",
+    "publicLinks": [
+      {
+        "label": "New York ORES renewable energy permit application form",
+        "href": "https://dps.ny.gov/system/files/documents/2026/01/2026.01.07-article-viii-new-application-form.pdf"
+      },
+      {
+        "label": "U.S. Department of Energy wind site manager responsibilities",
+        "href": "https://www.energy.gov/cmei/systems/career-map-siteplant-manager"
+      }
+    ],
+    "factSummaryHeading": "Paper handoff packet: ",
+    "factSummary": "Packet Y4, revision 3, as of 9:20 a.m. local time. Four document lines. D1 is the agency receipt for the application under matter Q7. D2 is an unsigned draft reply to an agency question. O1 is the issued maintenance planning calendar M4. O2 proposes changing the date of the contractor review meeting on M4.\n\nD1 and O1 are current. D2 and O2 remain open. The development director approves the draft reply for release and the permit analyst records it after approval. The asset owner’s delegate approves the proposed meeting date and the operations planner updates the calendar after approval. This packet supplies no agency decision or authorization to do fieldwork.",
+    "taskA": {
+      "title": "A. Prepare the development handoff",
+      "instruction": "Report the packet time, revision and open count. Retain the application receipt, identify the draft correspondence and say who approves and records it."
+    },
+    "taskB": {
+      "title": "B. Prepare the operations handoff",
+      "instruction": "Report the packet time, revision and open count. Retain the issued calendar, identify the proposed meeting change and say who approves and records it."
+    },
+    "rubricTitle": "Check the paper handoff",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Meet the two shared checks and the two for your chosen role.",
+    "rubricItems": [
+      "Both: Report Y4 revision 3 at 9:20 a.m. local, with two open document lines out of four.",
+      "Both: State that an agency decision and fieldwork authorization are unverified.",
+      "Track A: Keep the D1 application receipt for Q7 and mark the D2 reply as pending.",
+      "Track A: Refer D2 to the development director and assign approved entry to the permit analyst.",
+      "Track B: Keep the O1 issued M4 calendar and mark the O2 contractor meeting date as pending.",
+      "Track B: Refer O2 to the asset owner’s delegate and assign the approved update to the operations planner."
+    ],
+    "sampleAnswerALabel": "Development handoff sample: ",
+    "sampleAnswerA": "At 9:20 a.m. local time, two of the four document lines in Y4 revision 3 remain open. D1 records receipt of the Q7 application. D2 contains a reply awaiting approval. I keep D1 as the current receipt and refer the reply to the development director for a release decision. The permit analyst records the reply following approval. Receipt establishes neither a permitting decision nor permission for any fieldwork. I would leave those statuses unverified.",
+    "sampleAnswerBLabel": "Operations handoff sample: ",
+    "sampleAnswerB": "Y4, revision 3, at 9:20 a.m. local time has two open document lines out of four. M4 is the issued calendar in O1. I mark the contractor review meeting’s proposed new date in O2 as pending and refer it to the asset owner’s delegate. Once approved, the operations planner can update the calendar. Until then M4 stays in effect for scheduling the meeting. The papers establish no agency decision and grant no permission to carry out fieldwork."
+  },
+  "tools": {
+    "title": "Choose one next step",
+    "summary": "Use the resource that matches the decision ahead of you.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Explore management interests",
+        "description": "Compare your interest in leading initiatives, organizing information and working with systems.",
+        "purposeHint": "Use if you are still weighing careers outside wind energy.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work preferences",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Compare how you like to work",
+        "description": "Explore which activities and work settings fit your preferences.",
+        "purposeHint": "Use if both wind roles interest you but the assignments differ.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Related occupations",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare another project role",
+        "description": "Look for another pair if the position is primarily construction management, engineering or maintenance.",
+        "purposeHint": "Use when the vacancy covers a different project stage.",
+        "ctaLabel": "Open career comparisons",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview preparation",
+        "meta": "Career worksheet",
+        "tone": "neutral",
+        "title": "Save your employer questions",
+        "description": "Keep the questions you want to ask about experience, authority, coverage and pay.",
+        "purposeHint": "Use before speaking with a hiring manager.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Wind Energy Development Managers",
+        "href": "/en/career/jobs/wind-energy-development-managers"
+      },
+      {
+        "label": "Wind Energy Operations Managers",
+        "href": "/en/career/jobs/wind-energy-operations-managers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the main difference between wind development and operations management?",
+      "answer": "Development makes a proposed project ready for decisions about investment and construction. It coordinates land rights, environmental studies, permits and commercial agreements. Operations manages the working site and its people, service providers, budget and maintenance. A company may use a combined role through turnover, so look at which budget, schedule and decisions the vacancy assigns to you."
+    },
+    {
+      "id": "entry",
+      "question": "Can a new graduate go straight into either management role?",
+      "answer": "The employer examples require related experience. Early development work could include land acquisition support, resource analysis or project engineering. On the operations side, planning, field service leadership or maintenance coordination can build evidence for a site management job. Compare what each employer accepts as related work and what actual decisions an earlier role would let you support."
+    },
+    {
+      "id": "authority",
+      "question": "Does the development manager issue the wind project’s permit?",
+      "answer": "The manager coordinates the company’s submission and follows the agency’s review. A public authority issues or denies the permit. A company decision to fund development, landowners’ agreement to lease property and an agency siting permit answer separate questions. Track each approval against the decision it supports."
+    },
+    {
+      "id": "pay",
+      "question": "What makes two wind management offers comparable?",
+      "answer": "Use the written base, incentive eligibility and target, benefits and any documented travel or coverage terms. Find out whether level changes depend on responsibility for investment decisions, a maintenance budget, people or additional sites. Check that the job owns a meaningful deliverable instead of only assembling meeting slides or entering work orders. Compare offers in the same market and at the same level using annual guaranteed pay, actual travel, coverage, and the cost of relocation or training."
+    },
+    {
+      "id": "software",
+      "question": "What can workflow software or AI help with in 2026?",
+      "answer": "Versioned lists can preserve change history for a permit tracker, and maintenance software can organize work order status, exceptions and costs. Oracle Fusion Cloud Maintenance documents these record functions. An approved drafting tool may format a status memo from checked entries. Staff still verify what the agency correspondence says and what the work record proves, and the designated leaders make their own decisions."
+    },
+    {
+      "id": "ownership",
+      "question": "Is a service site manager also the owner’s asset manager?",
+      "answer": "It depends on the arrangement. A turbine service provider may manage its crew and contractual responsibilities. The owner’s operations or asset manager may separately retain decisions about budget, permits, warranties or contract amendments. Ask who employs the team and whose approval the service agreement requires before assuming that a site manager has authority across the whole asset."
+    },
+    {
+      "id": "transfer",
+      "question": "How can someone in operations make a case for moving into development?",
+      "answer": "Use examples that show commercial and organizational decisions, such as reviewing a contractor scope, explaining an operating cost or clarifying how an obligation continues after turnover. Development employers also value work on land, permitting or project economics. An assignment in one of those areas can help you test the move and fill a gap in your experience."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "U.S. occupations and employer examples",
+      "links": [
+        {
+          "label": "O*NET wind development managers",
+          "href": "https://www.onetonline.org/link/summary/11-9199.10"
+        },
+        {
+          "label": "O*NET wind operations managers",
+          "href": "https://www.onetonline.org/link/summary/11-9199.09"
+        },
+        {
+          "label": "RWE utility-scale development manager",
+          "href": "https://jobs.rwe.com/RWE/job/Austin-Manager,-Utility-scale-Development-TX-78701/1442558533/"
+        },
+        {
+          "label": "Clearway wind plant manager",
+          "href": "https://job-boards.greenhouse.io/clearwayjobs/jobs/5259115007"
+        },
+        {
+          "label": "DOE wind career map",
+          "href": "https://www.energy.gov/cmei/systems/wind-career-map-text-version"
+        },
+        {
+          "label": "DOE wind site and plant manager",
+          "href": "https://www.energy.gov/cmei/systems/career-map-siteplant-manager"
+        },
+        {
+          "label": "DOE wind land acquisition specialist",
+          "href": "https://www.energy.gov/cmei/systems/career-map-land-acquisition-specialist"
+        },
+        {
+          "label": "DOE wind project engineer",
+          "href": "https://www.energy.gov/cmei/systems/career-map-project-engineer"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "Permitting, training and documentation",
+      "links": [
+        {
+          "label": "Minnesota PUC wind energy permitting",
+          "href": "https://puc.eip.mn.gov/wind-farms"
+        },
+        {
+          "label": "Minnesota wind siting statute",
+          "href": "https://www.revisor.mn.gov/statutes/2026/cite/216I.05"
+        },
+        {
+          "label": "Minnesota local review statute",
+          "href": "https://www.revisor.mn.gov/statutes/cite/216I.08"
+        },
+        {
+          "label": "New York Office of Renewable Energy Siting FAQ",
+          "href": "https://dps.ny.gov/node/29636"
+        },
+        {
+          "label": "New York Article VIII permit application form",
+          "href": "https://dps.ny.gov/system/files/documents/2026/01/2026.01.07-article-viii-new-application-form.pdf"
+        },
+        {
+          "label": "Global Wind Organisation training standards",
+          "href": "https://www.globalwindsafety.org/trainingstandards/wind"
+        },
+        {
+          "label": "Microsoft list versioning",
+          "href": "https://support.microsoft.com/en-us/sharepoint/lists/documents-and-library/how-versioning-works-in-lists-and-libraries"
+        },
+        {
+          "label": "Oracle 26D work order reporting",
+          "href": "https://docs.oracle.com/en/cloud/saas/supply-chain-and-manufacturing/26d/faumm/overview-of-maintenance-work-execution.html"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 pooled annual wage series",
+      "links": [
+        {
+          "label": "O*NET development listing with parent wage group",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.10"
+        },
+        {
+          "label": "O*NET operations listing with the same parent group",
+          "href": "https://www.onetonline.org/link/localwages/11-9199.09"
+        },
+        {
+          "label": "U.S. OEWS survey and coverage notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build four small work samples in a month",
+    "summary": "Choose a track and use invented records for each week. The public sources provide document names and role responsibilities. Keep all exercises independent of real projects, submissions and operations.",
+    "tracks": [
+      {
+        "id": "development",
+        "title": "Wind project development",
+        "badge": "Development",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make a half-page decision authority table from the Minnesota and New York siting guidance. Use two hypothetical large wind developments that fit their named frameworks. Identify the applicant, review authority, decision and evidence of issuance for each. A reader can locate your evidence for the two different authority assignments."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the General Facility Information section on page 1 of New York’s Article VIII form to build a three-row intake log. Use invented examples for the applicant’s legal entity, facility type and application type. Give each field a source and an internal owner. Mark one as awaiting confirmation and leave the permit decision open."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Draw a milestone chart with the DOE project engineering duties and RWE vacancy as context. Use four invented deliverables and assign a responsible specialty to each. Add one dependency and show which internal meeting would move if its source were late. Label a permit decision as external."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a one-page development recommendation for an invented project. Use the RWE role description for the budget, timeline and approval categories. Compare proceeding with staff review against waiting for a missing land agreement. The memo names two assumptions, one request and the evidence needed before the company commits."
+          }
+        ]
+      },
+      {
+        "id": "operations",
+        "title": "Wind site operations",
+        "badge": "Operations",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make a presentation page for an imaginary monthly O&M review using the DOE site manager responsibilities. Include three performance categories with separately labeled periods, and one category missing evidence. Your reader should find the time window and source status for all four items."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create an invented maintenance budget sheet based on the DOE budget, parts and warranty categories. Use one planning month and three invented costs. Show the budget amount and the difference for each category. Mark one cost as contingent on warranty coverage and assign an owner to confirm it."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Design a work order status report from Oracle’s public maintenance documentation with blank location fields and four made-up record IDs. Distinguish recorded status, approval and evidence for closure, and put an exception on one line. Another person can identify which items need review without equipment information."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Write a short owner and contractor responsibility brief based on the named owner’s site manager description and the DOE role. Use a made-up service agreement with three administrative responsibilities. For each, name the party that tracks it, the decision owner and the receipt that would make an internal review complete."
+          }
+        ]
+      }
+    ]
+  }
+}

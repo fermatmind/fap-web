@@ -1,0 +1,631 @@
+{
+  "pairId": "electromechanical-equipment-assemblers-vs-engine-and-other-machine-assemblers",
+  "locale": "en",
+  "title": "Electromechanical Equipment Assembler vs. Engine and Other Machine Assembler: From Drive Module to Finished Machine",
+  "shortTitle": "Electromechanical Equipment Assembler vs. Engine and Other Machine Assembler",
+  "description": "Compare drive and machine assembly through inspection records, physical demands, entry routes, U.S. wage data and a five-minute paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Picture a packaging machine getting ready to leave assembly. The drive module has its own review record. The completed machine has a separate serial number, fit requirements and inspection history.\n\nElectromechanical equipment assemblers build or modify units such as actuators, drives and control devices. The work centers on how components fit, connect and move together, with findings tied to the unit and drawing revision. Engine and other machine assemblers build or rebuild engines, turbines and other industrial machines. Their assignments can span mechanical fit, clearance or alignment checks and the records a completed machine needs before handoff. Compare the first item you would own and the record you would leave for the next station.",
+    "roleA": {
+      "badgeTitle": "Electromechanical Equipment Assembler",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Electromechanical assembler, electromechanical equipment assembler, production associate",
+      "keywords": "Actuators, harnesses, BOM, production traveler"
+    },
+    "roleB": {
+      "badgeTitle": "Engine and Other Machine Assembler",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Engine builder, engine assembler, machine assembler, mechanical assembler",
+      "keywords": "Assembly drawings, machine serials, fit checks, inspection reports"
+    },
+    "interviewBoundaryTitle": "Two questions that get past the job title",
+    "interviewBoundaryQuestions": [
+      "Electromechanical: Which drawing, harness and work-order records would I own before the module moves on, and who can approve an exception?",
+      "Machine: Which assembly and inspection entries would I make for a finished serial, and who decides whether a missing report changes its status?"
+    ],
+    "riasecBoundaryNote": "Both Holland labels summarize the same three leading interest dimensions here. They can help you explore work that suits your interests. Demonstrated skills, safe-work training and hiring criteria determine readiness for a particular job."
+  },
+  "topology": {
+    "title": "How a module becomes part of a machine",
+    "summary": "A packaging-line project gives the two roles a shared object. The electromechanical side supplies an identified drive module with assembly and review evidence. The machine side connects that evidence to a particular build and documents fit and inspection at the machine level. Employers assign the exact stations and approval roles.",
+    "ariaLabel": "Drive module records and machine assembly records converge at a controlled quality handoff",
+    "leftZoneTitle": "Electromechanical equipment assembly",
+    "leftSteps": [
+      {
+        "title": "Identify the drive build",
+        "detail": "Read the current assembly drawing, bill of materials and work order. A production traveler carries the unit identity and work history as the drive moves through its assigned stations."
+      },
+      {
+        "title": "Build and record the unit",
+        "detail": "The job may cover an actuator, harness or connected control assembly. Its own identifiers help the next shift trace a reported issue to the right unit or component."
+      },
+      {
+        "title": "Send the record for review",
+        "detail": "A reviewer can compare the drive record with the revision used on that build. In the paper example, the cell quality lead decides how to handle a gap and the assigned recorder files the decision."
+      }
+    ],
+    "centerZoneTitle": "Shared build handoff",
+    "upperBridge": {
+      "title": "Drive evidence joins the build record",
+      "line1": "The traveler identifies the module and revision.",
+      "line2": "Machine fit still needs evidence tied to the finished unit."
+    },
+    "lowerBridge": {
+      "title": "A missing report goes back to its owner",
+      "line1": "Keep the module issue and machine issue on their own records.",
+      "line2": "The assigned reviewer approves each disposition; the assigned recorder files it."
+    },
+    "rightZoneTitle": "Engine and other machine assembly",
+    "rightSteps": [
+      {
+        "title": "Identify the machine build",
+        "detail": "Read the assembly drawing and stock list for the serial in front of you. An engine, turbine or conveyor assembly can include multiple types of subassemblies."
+      },
+      {
+        "title": "Document fit and inspection",
+        "detail": "Fit and clearance are part of the machine record. A caliper or gauge can be part of authorized station work. For today’s paper comparison, the relevant artifact is the inspection report tied to the correct serial."
+      },
+      {
+        "title": "Hand off the serial’s evidence",
+        "detail": "The next group needs the findings and unresolved items tied to that machine. The paper case assigns the machine quality supervisor the decision and the build recorder the approved entry."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would actually own",
+    "summary": "Start with output, tools, conditions and approvals. Open the other three rows to compare employers, entry requirements and transfer paths. Use the named examples to learn what a listing may include.",
+    "roleAColumn": "Electromechanical Equipment Assembler",
+    "roleBColumn": "Engine and Other Machine Assembler",
+    "expandButtonLabel": "Show 3 rows on employers, entry paths, and transfer options",
+    "collapseButtonLabel": "Hide 3 rows on employers, entry paths, and transfer options",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Output and daily evidence",
+        "roleA": "A drive, actuator, instrument or control unit with its own part identities and documented checks. A useful handoff says which revision the unit reflects and where any open finding lives. Precision electromechanical instrument assembly can include entering inspection results against the device record.",
+        "roleB": "An assembled or rebuilt engine, turbine or industrial machine with its serial and inspection record. The work can extend from checking fit between components to reporting whether a complete unit meets an assigned requirement. A related module’s record travels with the build as supporting evidence.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Drawings, schematics, the BOM and a production traveler help identify which components belong in the unit. A precision assembly employer can use microscopes, small hand tools and electronic data entry. Ask which checks the station owns.",
+        "roleB": "Assembly drawings, stock lists, gauges and calipers help identify parts and record dimensions. Machine jobs can involve lift aids and test areas. Check whether trainees measure, document or hand off a separate inspection.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Physical work and schedule",
+        "roleA": "Bench and production-floor work can involve close viewing, a fixed posture, repeated hand motions and attention to small identifiers through an entire shift. Ask how long stations run before rotation and how the employer handles sustained visual work. A small product can still mean a demanding shift.",
+        "roleB": "Larger parts can mean more standing, reaching around a build, noise and repeated movement near equipment. Assembly aids and teamwork can change the physical load. If the position includes field service, check how often travel and recovery work are on the schedule and which tasks you would do before qualifying for them.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Approval and review responsibilities",
+        "roleA": "The assembler can document what the work order, component labels and unit record show. The assigned quality process governs disposition of a mismatch. A training card can support readiness for a task; verify who is permitted to apply a deviation and who enters that decision.",
+        "roleB": "The assembler can record fit observations against the serial and point to a related report. The plant assigns responsibility for product release and decisions about incomplete evidence. Check which approval signatures need a qualified reviewer and which document fields your own role can complete.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and product settings",
+        "roleA": "Look at actuator and drive assembly, instrument manufacturing, control-linkage work and OEM or contract production. Transonic’s precision medical-product description pairs assembly with testing and recorded results.",
+        "roleB": "Look at engine and turbine builders, packaging and conveyor manufacturers, and machine-tool shops. CBF Bakery Systems illustrates conveyor assembly. Weldon illustrates a machine-tool job description with both shop and field obligations. ",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and entry paths",
+        "roleA": "O*NET places the occupation in Job Zone 1–2, a range whose roles often use high school or GED preparation and allow for exceptions. Transonic’s documented role asks for a diploma or equivalent and one year assembling equipment in manufacturing. Its named IPC inspection credential is preferred. ",
+        "roleB": "O*NET places this occupation in Job Zone 1–2 as well. CBF’s documented machine assembly role lists high school or GED; prior related assembly is a plus. Weldon’s sample adds technical training and three years of specified work experience. Read the actual listing if you are converting from a bench role or applying to a machine builder with field work.",
+        "defaultVisible": false
+      },
+      {
+        "id": "transfer",
+        "dimension": "Transfer between workstations and roles",
+        "roleA": "Revision control, part identification, careful documentation and defect escalation transfer well. A new role may add more work at the scale of a machine or a larger lift and team handoff. Look for a supervised assignment in which you can see how the component carries through to integration and inspection.",
+        "roleB": "Drawing interpretation, fit documentation and working around different configurations can transfer to module or instrument assembly. A bench role may add fine component handling, harness inspection or a more detailed revision trail. ",
+        "defaultVisible": false
+      }
+    ],
+    "hybridRoleNote": {
+      "prefix": "The ",
+      "linkLabel": "Transonic Manufacturing Associate description",
+      "href": "https://www.transonic.com/hubfs/Job%20Descriptions%20for%20Careers%20Page/Manuf%20Assoc%20-%20General.pdf#page=1",
+      "suffix": " combines electro-mechanical assembly, mechanical bench work and entering inspection results. Use it as one employer example when reading mixed job ads."
+    }
+  },
+  "incident": {
+    "title": "Who gets the drive discrepancy and the machine gap?",
+    "summary": "In an illustrative packaging-machine build, one drive report refers to an earlier drawing, while a machine inspection report belongs to another unit. Preserve both records and route each question to its reviewer.",
+    "triggerLabel": "Paper shift-change trigger: ",
+    "triggerBody": "The cell’s traveler contains a reviewed drive report, and the machine folder contains a completed inspection sheet. Compare each report’s identifiers with the record it is meant to support before summarizing what is ready for review.",
+    "triggerCaveat": "The packaging example assigns simulated roles for a paper exercise. Follow your employer’s actual procedures and authority at work.",
+    "rows": [
+      {
+        "stage": "Electromechanical handoff",
+        "roleLabel": "Drive assembly",
+        "tone": "roleA",
+        "verifiedFacts": "The unit ID appears on the traveler and a review is attached.",
+        "openGaps": "The attached review belongs to a previous drawing revision; a current review is missing for that part of the record.",
+        "actionAndApproval": "The assembler flags the mismatch. The designated cell quality lead decides the documentation disposition, then the assigned recorder enters the approved decision."
+      },
+      {
+        "stage": "Machine handoff",
+        "roleLabel": "Machine assembly",
+        "tone": "roleB",
+        "verifiedFacts": "An inspection sheet records a completed review for a machine serial.",
+        "openGaps": "The serial on the sheet is different from the current build. The inspection status of the current build is unresolved.",
+        "actionAndApproval": "The assembler routes the discrepancy to the designated machine quality supervisor. The build recorder files only the approved decision for that machine."
+      },
+      {
+        "stage": "Receiving shift check",
+        "roleLabel": "Receiving shift",
+        "tone": "roleB",
+        "verifiedFacts": "The handoff can retain the identity and provenance of both reports.",
+        "openGaps": "A document may be complete on its own while leaving the intended record unsupported.",
+        "actionAndApproval": "The receiving shift applies the two record checks below and carries unsupported entries forward as open."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes a documentation gap?",
+    "recoveryAcceptanceCriteria": "For a drive review, confirm the unit and drawing revision match the required record. For a machine review, confirm the complete report belongs to that exact machine serial. Leave unsupported rows open. The assigned recorder files the approved disposition. Product release requires its own decision.",
+    "defenseLayerNote": "A module review can support the module entry. A machine inspection report must carry its own serial and scope. The shift can document both without inferring authority to release the product."
+  },
+  "payAndCerts": {
+    "title": "Pay and qualifications that matter on an offer",
+    "summary": "Compare the written terms for training, scheduled hours and station progression alongside the published wage distributions.",
+    "salaryHeading": "U.S. annual employee wage distributions, May 2025",
+    "salaryBody": "The pooled assembly group’s 90th percentile was $62,950, above the $53,710 median for Engine and Other Machine Assemblers. BLS May 2025 national OEWS figures in annual U.S. dollars, from the 10th, 25th, 50th, 75th and 90th percentiles, are $35,350, $38,380, $45,850, $51,670 and $62,950 for pooled Electrical, Electronic, and Electromechanical Assemblers (51-2028). That group combines 51-2022 and 51-2023. Detailed 51-2031 shows $38,500, $45,230, $53,710, $74,920 and $77,750. The difference between the published medians is $7,860. No separate distribution for electromechanical equipment assemblers can be isolated here, so there is no exact job-to-job gap. These are gross straight-time employee wages. Overtime pay, shift differentials and employer benefit costs are outside the wage measure.\n\nCompare the base hourly rate, paid training hours, station-grade progression, written shift premiums and any production bonus as separate lines. On a module offer, look for a grade change tied to being qualified on additional stations. On a machine offer, ask how fit documentation, broader machine-family work or field assignments enter the pay grade. For covered nonexempt U.S. employees, federal overtime is generally at least one and one-half times the regular rate after 40 hours in a workweek. A job posting showing a second shift or field service does not establish your scheduled hours or additional pay.\n\nA written offer is the source for starting pay. To compare direct hire, training at your expense and a paid apprenticeship, record the actual wages, paid hours, course and exam costs, unreimbursed tools and commuting for each of five years. Add all five annual net cash rows. Compare paying tuition directly with actual financed cash outflows under their own scenarios. Record any balance left after year five separately so borrowed tuition and repaid principal are counted only once. Keep wages from the alternative job on a separate baseline, and use the same local prices and overtime assumptions for both offers. Mark projected raises as estimates.",
+    "certs": [
+      {
+        "name": "IPC scope and workplace sign-off",
+        "officialScope": "Industry standards and training cover defined assemblies and criteria. Austin Community College lists an IPC J-STD-001 training course. IPC-A-610J addresses electronic assembly acceptance under its own scope.",
+        "workplaceBoundary": "A course can build standards vocabulary. Ask which standard the employer uses and which quality role can approve the disposition at the station.",
+        "verificationTips": "Read the course title, assessment and standard revision. Compare them with the employer’s actual training and approval plan.",
+        "officialLinks": [
+          {
+            "label": "IPC-A-610J scope",
+            "href": "https://www.electronics.org/TOC/IPC-A-610J_TOC.pdf#page=15"
+          },
+          {
+            "label": "Austin Community College training",
+            "href": "https://continue.austincc.edu/upskill"
+          }
+        ]
+      },
+      {
+        "name": "Registered apprenticeship and paid floor training",
+        "officialScope": "Registered Apprenticeship combines a paid job and related instruction. Pennsylvania College of Technology describes an Industrial Manufacturing Technician apprenticeship in its workforce program.",
+        "workplaceBoundary": "Participation and completion are distinct from an individual plant’s tool, inspection and sign-off assignments. Read the sponsor’s role and progression terms.",
+        "verificationTips": "Compare the scheduled instruction, paid job hours, eligibility and completion milestones against your offer.",
+        "officialLinks": [
+          {
+            "label": "U.S. Registered Apprenticeship",
+            "href": "https://www.apprenticeship.gov/career-seekers"
+          },
+          {
+            "label": "Penn College IMT pathway",
+            "href": "https://www.pct.edu/business-industry/workforce-development/apprenticeships/IMT"
+          }
+        ]
+      },
+      {
+        "name": "First-article records and who signs them",
+        "officialScope": "First-article reporting can tie inspected evidence to an identified part and drawing revision. Shop systems can also associate records with individual work orders and tracked units.",
+        "workplaceBoundary": "A form helps assign evidence to the right item. The workplace identifies who can make a disposition and release decision.",
+        "verificationTips": "Find the required record and reviewer title in the target shop. Look for instructions that distinguish your observation from the final disposition.",
+        "officialLinks": [
+          {
+            "label": "Siemens work-order and traceability example",
+            "href": "https://static.sw.cdn.siemens.com/siemens-disw-assets/public/RfzqxJDwGeF98G2Nc2th7/en-US/Siemens-SW-Opcenter-Execution-Discrete-2307-FS-85507-D3.pdf#page=2"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Document questions for the hiring conversation",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Training pay",
+        "question": "Which hours are paid while I learn the first station, and what changes after I qualify on a second one?"
+      },
+      {
+        "label": "Scope of release",
+        "question": "Which findings can I enter myself, and what is the job title of the person who reviews an exception or authorizes release?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Optional paper portfolio",
+    "title": "Build a four-week record portfolio",
+    "summary": "Choose the role you want to explore. Work from public materials or paper examples. Keep your artifacts focused on evidence and decisions so you can discuss them in an interview.",
+    "tracks": [
+      {
+        "id": "drive",
+        "title": "Module and drive portfolio",
+        "badge": "Electromechanical",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the O*NET electromechanical Tasks section and Transonic’s job description to make a one-page station map. Mark four responsibilities and place each under build, inspection record or quality handoff. Put employer-specific duties in a separately labeled column."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the public IPC scope and Siemens Opcenter Discrete overview to sketch a unit document index. Show artifact, owner, item identifier, drawing revision and a place to record a missing attachment. Include five fields and identify two fields whose meanings would need confirmation before working at a real station."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "From the Austin Community College listing and the IPC harness operator training outline, build a training comparison sheet. Name the scope and provider of each example, list one objective evidence item from each, and add two questions about how a local workplace qualifies someone for assigned tasks."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the Transonic posting and U.S. Registered Apprenticeship overview to prepare an interview brief comparing direct hire and paid training. Include a starting-cost line and two conditions to verify in writing. Read it aloud in under a minute without implying that either route gives release authority."
+          }
+        ]
+      },
+      {
+        "id": "machine",
+        "title": "Machine build portfolio",
+        "badge": "Machine assembly",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the CBF and Weldon job descriptions to write a two-column comparison of four shop duties. Mark which items are documented in each employer example and pull out two questions about field obligations or inspection responsibility."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use pages 2 and 4 of the Siemens Discrete fact sheet to draft a paper index for a generic machine folder. Include a serial or item reference, drawing revision, evidence type and reviewer field. Test whether a reader can find the attachment and intended unit from every row."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the Engine and Other Machine Assemblers task list and Siemens Discrete overview to make a five-box map from work order to review. Write a separate owner for submitting an observation and approving its disposition. The map passes if each accepted record names its unit and missing evidence stays visibly open."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the Pennsylvania College of Technology IMT overview and CBF’s published requirements to sketch an entry-route budget. Identify actual expenses that could arise, distinguish paid work from instructional time, and write three requests for verified local terms. Present the budget as your comparison method without inventing an employer rate."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check what you want to learn and what you can sustain",
+    "summary": "Treat skill interests and working conditions as separate decisions. You can want to learn records and inspection while needing a different shift, pace or physical setup.",
+    "skillsHeading": "Skills worth practicing",
+    "skillsOptions": [
+      {
+        "id": "drive-revision",
+        "track": "roleA",
+        "label": "Connect a revision to the right module",
+        "summary": "I want to learn how a traveler, drawing and BOM give a technician the same picture of a unit.",
+        "interviewQuestions": [
+          "Which identifier tells me I have the latest approved documentation for this drive?"
+        ]
+      },
+      {
+        "id": "drive-handoff",
+        "track": "roleA",
+        "label": "Explain a small discrepancy clearly",
+        "summary": "I can name what I observed and leave a decision for the assigned reviewer.",
+        "interviewQuestions": [
+          "Who checks a component or revision mismatch, and which fields should I enter before escalating it?"
+        ]
+      },
+      {
+        "id": "machine-fit",
+        "track": "roleB",
+        "label": "Follow fit evidence by serial",
+        "summary": "I want to understand how measurements and reports stay attributable to a large assembly.",
+        "interviewQuestions": [
+          "Which inspections would I document in the first month and who reviews them?"
+        ]
+      },
+      {
+        "id": "machine-variants",
+        "track": "roleB",
+        "label": "Switch between configurations",
+        "summary": "I like tracking what changes between machine variants and what the work order keeps consistent.",
+        "interviewQuestions": [
+          "How do trainees learn a second machine family without losing track of the drawing and related reports?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions I can work with",
+    "conditionsOptions": [
+      {
+        "id": "close-focus",
+        "track": "roleA",
+        "label": "Close viewing and repeated small motions",
+        "summary": "I can evaluate bench lighting, posture, station pace and rotation rather than guessing from the product size.",
+        "interviewQuestions": [
+          "Can I see the actual bench and how often tasks rotate?"
+        ]
+      },
+      {
+        "id": "machine-floor",
+        "track": "roleB",
+        "label": "Standing, reach and large assemblies",
+        "summary": "I want to see the lift aids, actual work height and how the team handles a large build before deciding.",
+        "interviewQuestions": [
+          "Which tasks require two people or approved material-handling equipment?"
+        ]
+      },
+      {
+        "id": "shift-fit",
+        "track": "roleA",
+        "label": "Posted schedule versus actual hours",
+        "summary": "I can compare commute and recovery time with the written shift, expected overtime and time on station.",
+        "interviewQuestions": [
+          "How often do new workers move to another shift after training?"
+        ]
+      },
+      {
+        "id": "travel-fit",
+        "track": "roleB",
+        "label": "Shop-only or customer-site scope",
+        "summary": "I can choose deliberately between a steady floor assignment and a job that also includes field work.",
+        "interviewQuestions": [
+          "Which travel assignments would I take after training, and how are travel hours paid?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would a strong first-month handoff look like in this job?",
+      "Which station document would I be expected to read by the end of training?"
+    ],
+    "crossTrackNote": "Use the two sets independently. Save the conditions you want to verify.",
+    "offlinePrintHint": "Print the paper task with your two most important work-condition questions."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes at a packaging-line handoff",
+    "summary": "Choose a track and write a shift note using the simulated card.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "IPC-A-610J scope for electronic assemblies",
+        "href": "https://www.electronics.org/TOC/IPC-A-610J_TOC.pdf#page=15",
+        "note": "Scope on PDF page 15. The example concerns assemblies."
+      },
+      {
+        "label": "Siemens work-order and traceability example",
+        "href": "https://static.sw.cdn.siemens.com/siemens-disw-assets/public/RfzqxJDwGeF98G2Nc2th7/en-US/Siemens-SW-Opcenter-Execution-Discrete-2307-FS-85507-D3.pdf#page=2",
+        "note": "PDF pages 2 and 4 show records for individual work orders and tracked units."
+      }
+    ],
+    "factSummaryHeading": "Offline record card: ",
+    "factSummary": "Order VQ16, revision 3, snapshot 14:05 local. Count each track separately using its row rule. No later disposition or release appears.\n\nDrive package rule: the row needs its own review for drive D77 at assembly drawing revision K. D1 has a D77/K review, D2 has a D77/J review, and D3 has a D77/K review. The cell quality lead approves a documentation disposition; the assigned cell recorder files only the approved decision.\n\nMachine rule: the row needs its own complete report for serial F42. M1 has a complete F42 report, M2 has a complete F24 report, M3 has an incomplete F42 report, and M4 has a complete F42 report. The machine quality supervisor approves a documentation disposition; the assigned build recorder files only the approved decision.",
+    "taskA": {
+      "title": "Track A: Write the drive handoff",
+      "instruction": "Write the cell shift note with revision, time, numerator, denominator, evidence and both authority roles."
+    },
+    "taskB": {
+      "title": "Track B: Write the machine handoff",
+      "instruction": "Write the build shift note with revision, time, numerator, denominator, distinct gaps and both authority roles."
+    },
+    "rubricTitle": "Check the handoff before you pass it on",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Choose one track. Meet both shared checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Both: State the order revision, local time and number of qualifying rows out of all rows on that track.",
+      "Both: Keep unsupported rows open and identify who approves the disposition and who files it.",
+      "Track A: Name the qualifying drive rows and distinguish drawing revision J from required K on the unqualified row.",
+      "Track A: Leave the drive finding open where the required revision lacks its own review.",
+      "Track B: Name the qualifying machine reports and distinguish serial F24 from the incomplete F42 report.",
+      "Track B: Keep the two gaps distinct and leave the eventual disposition and release unknown."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "To the next cell shift: At 14:05 local, order VQ16 rev. 3 supports 2 of 3 drive rows. D1 and D3 each have a review for D77 against drawing K. D2 refers to D77, but its review uses drawing J. D2 stays open because we have no review for that row against drawing K. The cell quality lead approves the documentation disposition, and the assigned cell recorder files the approved decision. The snapshot leaves the later disposition and release unknown.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "To the next build shift: At 14:05 local, order VQ16 rev. 3 supports 2 of 4 machine rows. M1 and M4 each have a complete report for F42. M2’s complete report belongs to F24, and M3’s report for F42 is incomplete. Both remain open as separate gaps. The machine quality supervisor approves the documentation disposition, and the assigned build recorder files the approved decision. We still lack the required evidence for those rows and know of no later disposition or release."
+  },
+  "tools": {
+    "title": "Choose the next question to work on",
+    "summary": "Start with one tool that fits your decision. Each supports a different stage of career exploration.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Explore what draws you to this work",
+        "description": "See which kinds of activities and work environments interest you.",
+        "purposeHint": "Use when you are still narrowing your direction.",
+        "ctaLabel": "Take the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Check how you prefer to work",
+        "description": "Reflect on work activities, working style and the conditions you want to compare.",
+        "purposeHint": "Use when the two settings appeal to you but feel different.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Two roles",
+        "meta": "Career tool",
+        "tone": "neutral",
+        "title": "Compare another pair",
+        "description": "Put two other occupations side by side and reuse the questions you learned here.",
+        "purposeHint": "Use when you have a third role or a nearby specialty in mind.",
+        "ctaLabel": "Open the comparison tool",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career tool",
+        "tone": "accent",
+        "title": "Turn your findings into questions",
+        "description": "Collect your job ad evidence, open decisions and interview questions in one place.",
+        "purposeHint": "Use before a plant tour or call with a recruiter.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the individual career profiles",
+    "profileLinks": [
+      {
+        "label": "Electromechanical Equipment Assembler",
+        "href": "/en/career/jobs/electromechanical-equipment-assemblers"
+      },
+      {
+        "label": "Engine and Other Machine Assembler",
+        "href": "/en/career/jobs/engine-and-other-machine-assemblers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "jobs",
+      "question": "What is the biggest difference in the workday?",
+      "answer": "Start with the size and scope of what you hand off. Electromechanical assignments may center on a drive, actuator, instrument or control unit, with findings keyed to that unit and revision. Machine assembly work can put you on the larger build and the inspection record for its serial. Both can involve mechanical and electrical parts. Read the posted output and the example checklist to see whether the role stays with a module or follows the larger machine through integration."
+    },
+    {
+      "id": "pay",
+      "question": "What can make one offer more valuable than the other?",
+      "answer": "Guaranteed hours and a clear station-grade path can matter more than a posted upper rate. Separate the base wage from shift, production and travel terms or other allowances. To compare advancement, ask which responsibilities qualify for the next grade: owning an additional cell in module assembly, documenting a more complex build, or moving into work that requires broader supervised qualification. Avoid judging a posting by its title when it never explains how entry workers move past parts staging or a narrow repeated task. Compare local straight-time rates at the same grade and calculate cash after the same commute, required equipment and unpaid-training assumptions."
+    },
+    {
+      "id": "entry",
+      "question": "Do I need an engineering degree to apply?",
+      "answer": "Several documented assembler routes begin with high school or equivalent and job training. CBF’s conveyor role lists prior experience as a plus; Transonic’s documented precision-product role specifies one year of manufacturing assembly experience; Weldon’s machine-tool example asks for training and named prior work. Read these as examples of how jobs differ. If you are choosing education, check whether a paid apprenticeship is available and whether a short course covers the task the listing actually asks for."
+    },
+    {
+      "id": "quality",
+      "question": "Can a module’s approval carry the whole machine through inspection?",
+      "answer": "A module record supports its own scope. The finished machine still needs the evidence required for its serial, such as an assigned fit or inspection report. A document attached to the correct project can still refer to a different unit. Compare the identifiers before you flag the report complete. The employer’s quality process determines who can decide what to do with a gap."
+    },
+    {
+      "id": "software",
+      "question": "What can digital production software help me do in 2026?",
+      "answer": "A manufacturing execution system can retrieve a released instruction and link it to a work order, associate evidence with a batch or serial, and make an exception visible to the next station. Siemens Opcenter Discrete describes revision and traceability workflows. The person doing or reviewing the work still needs physical evidence and the correct identity before recording a finding. A screen status can show how a record was entered while leaving the assigned reviewer responsible for disposition."
+    },
+    {
+      "id": "transfer",
+      "question": "Can I move from electromechanical equipment assembly to machine work?",
+      "answer": "Yes, if your skills meet the new station’s requirements and the employer can train you for the additional work. Keep examples that show you can read drawings, keep a revision trail and escalate a mismatch clearly. A machine role may also call for larger assemblies, fit checks, lift-assist equipment or field assignments. Ask what tasks count as prior experience and which ones you would learn alongside an experienced worker."
+    },
+    {
+      "id": "conditions",
+      "question": "Which role suits someone who wants a less repetitive shift?",
+      "answer": "Ask how the actual team assigns and rotates work. A high-mix module station may involve several part configurations and close work; a machine assembly team may work through changing build stages yet spend long periods on the same subassembly. Each setup can involve recurring checks. Ask to see the work area and find out how assignments are distributed, when the team rotates and what happens when output is behind."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "U.S. occupation scope and employer examples",
+      "links": [
+        {
+          "label": "O*NET electromechanical equipment assemblers",
+          "href": "https://www.onetonline.org/link/details/51-2023.00"
+        },
+        {
+          "label": "O*NET engine and other machine assemblers",
+          "href": "https://www.onetonline.org/link/details/51-2031.00"
+        },
+        {
+          "label": "BLS assemblers and fabricators overview",
+          "href": "https://www.bls.gov/ooh/production/assemblers-and-fabricators.htm"
+        },
+        {
+          "label": "Transonic Manufacturing Associate description",
+          "href": "https://www.transonic.com/hubfs/Job%20Descriptions%20for%20Careers%20Page/Manuf%20Assoc%20-%20General.pdf#page=1"
+        },
+        {
+          "label": "CBF Mechanical Assembler description",
+          "href": "https://cbfbakerysystems.com/wp-content/uploads/2024/07/Mechanical-Assembler.pdf#page=1"
+        },
+        {
+          "label": "Weldon Mechanical Assembler description",
+          "href": "https://www.weldonsolutions.com/wp-content/uploads/2024/05/Weldon_Job-Description-Mechanical-Assembler_5.15.24.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 pay series and federal wage scope",
+      "links": [
+        {
+          "label": "Pooled 51-2028 percentiles on the O*NET occupation page",
+          "href": "https://www.onetonline.org/link/localwages/51-2023.00"
+        },
+        {
+          "label": "Detailed 51-2031 national percentiles",
+          "href": "https://www.onetonline.org/link/localwages/51-2031.00"
+        },
+        {
+          "label": "BLS national occupation profiles",
+          "href": "https://www.bls.gov/oes/2025/may/oes_stru.htm"
+        },
+        {
+          "label": "BLS pooled group definition",
+          "href": "https://www.bls.gov/oes/2023/may/oes512028.htm"
+        },
+        {
+          "label": "BLS 2025 wage definitions",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "Federal regular-rate overtime rule",
+          "href": "https://www.govinfo.gov/link/uscode/29/207"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Assembly evidence, training and workplace context",
+      "links": [
+        {
+          "label": "IPC-A-610J public scope",
+          "href": "https://www.electronics.org/TOC/IPC-A-610J_TOC.pdf#page=15"
+        },
+        {
+          "label": "IPC harness operator training outline",
+          "href": "https://www.electronics.org/media/6707/download#page=2"
+        },
+        {
+          "label": "Siemens work-order and traceability example",
+          "href": "https://static.sw.cdn.siemens.com/siemens-disw-assets/public/RfzqxJDwGeF98G2Nc2th7/en-US/Siemens-SW-Opcenter-Execution-Discrete-2307-FS-85507-D3.pdf#page=2"
+        },
+        {
+          "label": "Austin Community College applied training",
+          "href": "https://continue.austincc.edu/upskill"
+        },
+        {
+          "label": "Penn College apprenticeship program",
+          "href": "https://www.pct.edu/business-industry/workforce-development/apprenticeships/IMT"
+        },
+        {
+          "label": "U.S. Department of Labor registered apprenticeship",
+          "href": "https://www.apprenticeship.gov/career-seekers"
+        },
+        {
+          "label": "Siemens Opcenter Discrete",
+          "href": "https://www.siemens.com/en-us/products/opcenter/execution/discrete/"
+        },
+        {
+          "label": "OSHA worksite ergonomics guidance",
+          "href": "https://www.osha.gov/otm/section-7-ergonomics/chapter-1"
+        }
+      ]
+    }
+  ]
+}

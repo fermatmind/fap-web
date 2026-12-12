@@ -61,11 +61,8 @@ describe("Released fixed comparison boundary", () => {
   const wave4Pairs = new Set(manifest.map(({ id }) => id).filter(id =>
     !wave3Pairs.has(id) && !legacyModularComparisonSpecs.some(({ pairId }) => pairId === id)
   ));
-  const bilingualPairs = new Set(listModularComparisonSpecs().filter(({ locale, pairId }) =>
-    locale === "en" && wave4Pairs.has(pairId)
-  ).map(({ pairId }) => pairId));
 
-  it("preserves 252 original readers and releases each expected language cohort", () => {
+  it("preserves 252 original readers and releases all three languages for each Wave 4 pair", () => {
     const specs = listModularComparisonSpecs();
     expect(wave3ComparisonSpecs).toHaveLength(251);
     expect(wave3Pairs.size).toBe(251);
@@ -76,9 +73,12 @@ describe("Released fixed comparison boundary", () => {
       locale === "zh" && desktopExercise.collapseAnswersInitially === true
     )).toBe(true);
     const existing = specs.filter(({ pairId }) => !wave3Pairs.has(pairId) && !wave4Pairs.has(pairId));
-    expect(specs).toHaveLength(1705);
+    expect(specs).toHaveLength(2205);
     expect(wave4Pairs.size).toBe(400);
-    expect(bilingualPairs.size).toBe(300);
+    for (const pairId of wave4Pairs) {
+      expect(specs.filter(spec => spec.pairId === pairId).map(spec => spec.locale).sort())
+        .toEqual([...locales].sort());
+    }
     expect(existing).toHaveLength(252);
     expect(new Set(existing.map(({ pairId }) => pairId)).size).toBe(84);
     expect(existing.every(({ pairId }) =>
@@ -96,14 +96,12 @@ describe("Released fixed comparison boundary", () => {
     const url = (language: typeof locales[number]) => `https://fermatmind.com/${language}/career-compare/${pairId}`;
     expect(metadata.alternates).toEqual({
       canonical: url(locale),
-      ...(wave4Pairs.has(pairId) && !bilingualPairs.has(pairId) ? {} : {
-        languages: {
-          "zh-CN": url("zh"),
-          en: url("en"),
-          ...(!wave4Pairs.has(pairId) ? { "zh-TW": url("zh-TW") } : {}),
-          "x-default": url("en"),
-        },
-      }),
+      languages: {
+        "zh-CN": url("zh"),
+        en: url("en"),
+        "zh-TW": url("zh-TW"),
+        "x-default": url("en"),
+      },
     });
 
     const response = await proxy(new NextRequest(`https://fermatmind.com${path}`));
@@ -124,41 +122,16 @@ describe("Released fixed comparison boundary", () => {
     expect(disabled.status).toBe(404);
   });
 
-  it("keeps exactly the 500 unreleased Wave 4 translations on the noindex reader", async () => {
-    vi.stubEnv("FERMATMIND_FIXED_COMPARE_ENABLED", "1");
-
-    let translations = 0;
-    for (const { id: pair } of manifest) {
-      const missing = locales.filter(locale => !getModularComparisonSpec(locale, pair));
-      const expected = !wave4Pairs.has(pair) ? [] : bilingualPairs.has(pair) ? ["zh-TW"] : ["en", "zh-TW"];
-      expect(missing).toEqual(expected);
-      translations += missing.length;
-      for (const locale of missing) {
-        const canonical = `https://fermatmind.com/${locale}/career-compare/${pair}`;
-        const metadata = await generateMetadata({ params: Promise.resolve({ locale, pair }) });
-        expect(metadata).toMatchObject({
-          title: "Markdown title",
-          robots: { index: false, follow: true },
-        });
-        expect(metadata.alternates).toEqual({ canonical });
-        const response = await proxy(new NextRequest(canonical));
-        expect(response.status).toBe(200);
-        expect(response.headers.get("x-robots-tag")).toBe("noindex, follow");
-      }
-    }
-    expect(translations).toBe(500);
-  });
-
-  it.each(["en", "zh-TW"] as const)("serves %s with noindex and preserves canonical reverse redirects", async locale => {
-    const { id, slugs } = manifest.find(({ id }) => wave4Pairs.has(id) && !bilingualPairs.has(id))!;
+  it.each(["en", "zh-TW"] as const)("serves the index with noindex and preserves %s canonical reverse redirects", async locale => {
+    const { id, slugs } = manifest.find(({ id }) => wave4Pairs.has(id))!;
     vi.stubEnv("FERMATMIND_FIXED_COMPARE_ENABLED", undefined);
     const metadata = await generateMetadata({ params: Promise.resolve({ locale, pair: id }) });
-    expect(metadata.robots).toEqual({ index: false, follow: true });
+    expect(metadata.robots).toEqual({ index: true, follow: true });
     const index = await proxy(new NextRequest(`https://fermatmind.com/${locale}/career-compare`));
     expect(index.headers.get("x-robots-tag")).toBe("noindex, follow");
     const response = await proxy(new NextRequest(`https://fermatmind.com/${locale}/career-compare/${id}`));
     expect(response.status).toBe(200);
-    expect(response.headers.get("x-robots-tag")).toBe("noindex, follow");
+    expect(response.headers.get("x-robots-tag")).toBeNull();
     const reverse = await proxy(new NextRequest(`https://fermatmind.com/${locale}/career-compare/${[...slugs].reverse().join("-vs-")}`));
     expect(reverse.status).toBe(301);
     expect(reverse.headers.get("x-robots-tag")).toBe("noindex, follow");

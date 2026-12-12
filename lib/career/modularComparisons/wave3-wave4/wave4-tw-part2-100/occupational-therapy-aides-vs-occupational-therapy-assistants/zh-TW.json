@@ -1,0 +1,529 @@
+{
+  "pairId": "occupational-therapy-aides-vs-occupational-therapy-assistants",
+  "locale": "zh-TW",
+  "title": "職能治療行政場務支援 vs 職能治療技術支援：想把工位備好，還是追蹤既定活動的進度？",
+  "description": "治療室的下一個時段要交接，前一場服務的進展也待送回。比較美國 Aide 與 OTA 的任務，並從臺灣實際用人和薪資口徑核起。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "上一場服務剛結束，下一場工位還要確認，治療師同時在等前一場活動的進展回報。美國 Occupational Therapy Aide 偏向場地和用品準備、預約及行政交接。美國 Occupational Therapy Assistant（OTA）則在職能治療師的計畫與督導下配合既定的服務活動，記錄當事人的實際參與和進展，向治療師回報。臺灣的行政場務與技術支援在這頁只是功能用語，兩個美國名稱都不能換成臺灣法定資格。選職可以先看你希望協助下一場能接班，還是受專業督導追蹤上一場服務。",
+    "roleA": {
+      "badgeTitle": "職能治療行政場務支援",
+      "riasecLabel": "何倫 SRC",
+      "aliases": "場務、預約與非臨床行政（參照美國 Aide）",
+      "keywords": "工位、用品清冊、預約、行政交接"
+    },
+    "roleB": {
+      "badgeTitle": "職能治療技術支援",
+      "riasecLabel": "何倫 SCR",
+      "aliases": "專業團隊的技術支援（參照美國 OTA）",
+      "keywords": "既定活動、治療師督導、客觀紀錄、進展"
+    },
+    "interviewBoundaryTitle": "看職缺說得清楚嗎",
+    "interviewBoundaryQuestions": [
+      "臨時要用另一個空間時，誰能更改排程，是場務彙整還是本人直接確認？",
+      "如果職缺涉及參與服務活動，誰核定計畫、分派實際任務及覆核交班？"
+    ],
+    "riasecBoundaryNote": "何倫前三碼協助區分喜歡和服務對象互動，還是喜歡先把現場備妥、流程整理好。興趣不能代替職務任用及專業資格。"
+  },
+  "topology": {
+    "title": "把工位安排和上一場進展帶到同一次交班",
+    "summary": "行政端交場地與時段狀態，技術端交依指派完成的活動與進度摘要。共用清冊可以呈現待辦，各類內容仍各有覆核角色。",
+    "ariaLabel": "職能治療團隊行政場務與專業技術支援的分工",
+    "leftZoneTitle": "預約與場務",
+    "rightZoneTitle": "活動進展及督導",
+    "centerZoneTitle": "交班清冊",
+    "leftSteps": [
+      {
+        "title": "按分派整理場地資料",
+        "detail": "核對時段、工位位置、原預約與有人可接的安排，實際準備依機構工作分工。"
+      },
+      {
+        "title": "分清可用和已預約",
+        "detail": "有空不表示可更改原定服務，候選工位與預約核定需分別保留，在沒有回覆前避免佔用未許可的空間。"
+      },
+      {
+        "title": "通知交件及未決事項",
+        "detail": "把用品清冊、準備完成與場地待核分開交給負責預約或場務的人，把確認時點和承接人留下。"
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "取得既有計畫與分工",
+        "detail": "美國 OTA 先按當地工作與督導的要求取得治療師所定的計畫，理解獲委派內容。臺灣職缺要依實際資格及授權另查。"
+      },
+      {
+        "title": "在許可範圍協助既定服務",
+        "detail": "按治療師核定的分工支援，留下實際觀察與活動進度。發生疑問時保留資訊，由有權人員覆核。"
+      },
+      {
+        "title": "回報進展與待確認資料",
+        "detail": "整理可以支持治療師回看計畫的記錄。專業判斷與治療計畫的變更由原權責人決定。"
+      }
+    ],
+    "upperBridge": {
+      "title": "行政場務回報",
+      "line1": "欄位記材料與場地狀態、是否已有預約核可。",
+      "line2": "不從準備完畢推論對方已接受服務。"
+    },
+    "lowerBridge": {
+      "title": "團隊技術回報",
+      "line1": "在授權範圍寫實際協助的活動及客觀進展。",
+      "line2": "核閱者可看到已完成的事項及仍待確認的部分。"
+    }
+  },
+  "matrix": {
+    "title": "同一個團隊，八種可看見的差別",
+    "summary": "先比工作與身體負荷，再展開查日常受聘、入行與轉向。",
+    "roleAColumn": "職能治療行政場務支援",
+    "roleBColumn": "職能治療技術支援",
+    "expandButtonLabel": "展開其餘三列",
+    "collapseButtonLabel": "收合進階對照",
+    "rows": [
+      {
+        "id": "scope",
+        "dimension": "主要在服務哪一層",
+        "roleA": "把工位、用品、預約與行政資料維持在可以交接的狀況。支援服務人員按團隊分配進出工位、整理場務與通知。",
+        "roleB": "按職能治療師核定的安排，在督導範圍內參與既定的服務活動。專注服務對象在活動中的客觀表現與進度，給治療團隊作為回顧依據。",
+        "defaultVisible": true
+      },
+      {
+        "id": "deliverable",
+        "dimension": "直接可以看的成品",
+        "roleA": "場地準備表、用品清冊、預約變更及缺件或未回覆事項。接手者能點回哪個時段、誰確認、有哪些工作仍需補件。",
+        "roleB": "既定活動的執行記錄、客觀表現、改動疑問或團隊交班摘要。記錄須能對回治療師原先的分工及承接人。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "第一線用什麼資料",
+        "roleA": "場務檢核表記治療區、器材與用品的準備、清潔歸位及異常回報，預約和交接記錄則用來確認下一場誰接手。正式場地安排仍依指派。",
+        "roleB": "治療師核定的計畫、活動分工單與督導紀錄，支援 OTA 參與受督導的日常功能活動，將可觀察的表現與進展交回治療師。實務範圍依所在地資格及機構督導。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "能報告與能改計畫分開",
+        "roleA": "回報哪些已備妥，預約要改先送有權窗口。不因收到文件或在場便可判斷治療適用、改服務內容或指導當事人。",
+        "roleB": "可在法域及實際指派內協助既定計畫、回報專業人員需要的觀察。治療計畫修改、臨床評估或正式結論由職能治療師等有權者辦理。",
+        "defaultVisible": true
+      },
+      {
+        "id": "stress",
+        "dimension": "工作體感和時間",
+        "roleA": "相鄰服務時段要巡看工位、核器材是否清潔歸位，並回報異常及處理預約。面談要看場次間隔、站立走動與缺人時的補位。",
+        "roleB": "OTA 要在受督導的日常功能活動中留意參與表現，服務後仍須留下客觀進展及送督導覆核。排班密集時，先問是否有時間寫紀錄與和同事確認，避免交班只能留一句已完成。",
+        "defaultVisible": true
+      },
+      {
+        "id": "location",
+        "dimension": "同樣在機構，職缺可能不同",
+        "roleA": "醫療、復健及其他服務單位可能把場務與行政合在一份職務，也可能另設文書。實際職掌分清接待、清冊與排程。",
+        "roleB": "美國 OTA 是具體職務；臺灣應聘可能接觸職能治療團隊的技術或一般支援，按職缺、機構與依法應具資格的工作查。",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "新人如何準備",
+        "roleA": "可用合成預約和工位清冊說明會辨認時段衝突、回覆待核與做交接。正式工作以機構的訓練與任用文件為準。",
+        "roleB": "先核目標法域、角色教育、職務資格以及正式督導。可用合成進展表展示分清已做、待核和誰簽認，不能用它證明可做臨床操作。",
+        "defaultVisible": false
+      },
+      {
+        "id": "transfer",
+        "dimension": "換成另一類支援，還要補什麼",
+        "roleA": "若從場務想走技術支援，可帶接班、預約管理及工作結構的經驗。專業要求與培訓另查，不把原任用直接改成 OTA。",
+        "roleB": "有受督導的紀錄能力可帶去場務支援；要補預約和工作站管理。新的聘用身分會決定可接任務，不由過去頭銜自動擴展。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "公共活動說明改版，場務告示與行政摘要怎麼交",
+    "summary": "合成情境中，一份下一場活動的公開說明換版，入口告示還用舊名稱，上一場的內部行政摘要也需讓接手者看得出活動是哪一場。場務端核公開告示，技術支援端按權限註記內部摘要。",
+    "triggerLabel": "場務候選與活動紀錄尚待核：",
+    "triggerBody": "一份單位共用的活動說明改了名稱。場地與預約整理仍依各自既有資料，入口牌要核公開用語，內部摘要則要保留當時使用的名稱並註明對應的新版說明。",
+    "triggerCaveat": "這次是合成行政交接。沒有實際活動引導、病人移位、設備處理、臨床測量或專業評估。",
+    "rows": [
+      {
+        "stage": "填場務欄",
+        "roleLabel": "職能治療行政場務支援",
+        "tone": "roleA",
+        "verifiedFacts": "作者列預約限制、可用候選與場地確認狀態。",
+        "openGaps": "可用時間仍須符合其他預約，沒有核定不能寫已改。",
+        "actionAndApproval": "依單位已發布的文字核入口告示及來訪指引，把舊稱仍出現的位置交單位聯絡人。是否換發告示依場地管理權限確認，既有預約照原登記處理。"
+      },
+      {
+        "stage": "填技術支援欄",
+        "roleLabel": "職能治療技術支援",
+        "tone": "roleB",
+        "verifiedFacts": "作者列原本已有的受督導服務記錄及交件狀態。",
+        "openGaps": "內部摘要若只留舊稱，接手者可能無法確認它對應哪一份新版公開說明。",
+        "actionAndApproval": "技術支援端在允許的行政摘要範圍註明新舊名稱及適用的說明版本，保留原始文書。若發現名稱仍對不上，向單位承辦通報，專業內容交原權責人處理。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "如何才算這次行政交班已核",
+    "recoveryAcceptanceCriteria": "公開告示和指引可回查到單位已發布的用語，內部行政摘要可查新舊名稱和版本來源。若資料仍對不上，把差異列給接手者，不自行變更預約或專業記錄。",
+    "defenseLayerNote": "只有必要的交接資訊在共用表流轉。服務對象資料、完整臨床紀錄及其他受限內容放在原授權環境。"
+  },
+  "payAndCerts": {
+    "title": "兩種行政與技術支援不能各借一個薪資",
+    "summary": "先確認受聘對象、是否需督導及實際工時。薪資統計有相關職類，沒有本頁兩個精確的臺灣職名。",
+    "salaryHeading": "以臺灣薪資表和聘用條件對帳",
+    "salaryBody": "勞動部表 3 工業及服務業「物理、職能（復健）治療技術員」是全時受僱合併職類，表 18 總計的同一寬類也發布新臺幣 39,005 元、54.2 萬元，醫療保健業細欄 39,192 元、54.3 萬元，社會工作服務業細欄遮蔽，不可倒推。數字依序是民國 114 年 7 月月底在職者平均經常性薪資（新臺幣元）及 113 年全年在職者平均薪資所得（新臺幣萬元）。「其他醫療保健助理專業人員」是另一寬類，表 3 為 35,269 元及 45.5 萬元，表 18 總計 35,271 元及 45.5 萬元，醫療保健業 35,192 元及 45.5 萬元，社會工作服務業也遮蔽。以上均無證據確認這兩職各自分類。職能治療師另列，不能代 Aide 或 OTA。調查不含公共行政、自營、無酬工作及金門、連江，沒有兩職的同城同級薪差。\n\n行政場務受聘可核固定本薪、是否按排班或時薪、輪值、候場和整理納入計薪的方式。技術支援職則看固定給付、督導、到職訓練和交班時數，夜間、跨點及臨時支援按約定。若以方案聘任或部分工時，另核年資、續約和服務取消後如何計。\n\n比職缺時選同城同職等、聘用類型相近的書面條件。把固定保證工資、津貼與計薪月數換算成年固定額，再算實際服務、準備、督導和交通工時。臨時給付或非保證獎金另記，跨期的統計均值不替個人的待遇。",
+    "certs": [
+      {
+        "name": "美國 Aide 職務",
+        "officialScope": "用美國 Occupational Therapy Aides 對照場務、預約及非臨床支援。這個分法不是臺灣的執業資格。",
+        "workplaceBoundary": "臺灣類似職缺可能僅做行政場務，實際工作勿從美國任務和名稱推出同一身分。",
+        "verificationTips": "看聘用主體、當期資格與機構實際分工，確認場務和專業工作由誰帶。",
+        "officialLinks": [
+          {
+            "label": "O*NET 美國 Occupational Therapy Aides",
+            "href": "https://www.onetonline.org/link/details/31-2012.00"
+          }
+        ]
+      },
+      {
+        "name": "美國 OTA 的教育、認證與州許可",
+        "officialScope": "美國 OTA 路徑要分查 ACOTE 認可的 OTA 課程和實習、NBCOT 的 COTA 專業認證及考試資格，以及目標州主管委員會的執照規則。教育、認證及州級許可是各自的核查環節。",
+        "workplaceBoundary": "美國 Aide 的場務工作和 OTA 的專業分工不同，也不沿用同一條資格路徑。取得美國 OTA 的州許可後，實際工作仍依機構授權及職能治療師督導。臺灣任用按當期本地法規與正式職缺，不直接對映美國身分。",
+        "verificationTips": "先定位 ACOTE 課程、NBCOT 申請條件及目標州的官方執照文件，再核雇主實際分工。在臺灣另核資格及執業規定。",
+        "officialLinks": [
+          {
+            "label": "ACOTE 課程認可資訊",
+            "href": "https://acoteonline.org/about/"
+          },
+          {
+            "label": "NBCOT COTA 認證資格",
+            "href": "https://www.nbcot.org/get-certified/eligibility"
+          },
+          {
+            "label": "AOTA 美國 OTA 職涯與州許可入口",
+            "href": "https://www.aota.org/career/become-an-ot-ota/"
+          },
+          {
+            "label": "臺灣《職能治療師法》",
+            "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020039"
+          }
+        ]
+      },
+      {
+        "name": "職場帶訓與資料處理",
+        "officialScope": "到職訓練說明流程和分工，不是一體適用的執業證照。拿到正式指派再接資料及業務。",
+        "workplaceBoundary": "合成文書與行政交接能力可展示；臨床資料和操作進到獲允許的機構環境，另按職務權責。",
+        "verificationTips": "看工作分工清冊，核會經過誰督導，第一週做哪份記錄。"
+      }
+    ],
+    "interviewChecklistTitle": "看職缺時逐條找欄位",
+    "interviewChecklistQuestions": [
+      {
+        "label": "薪級",
+        "question": "工作需要哪些資格或督導，是否會列入薪級或職等？"
+      },
+      {
+        "label": "計薪",
+        "question": "整理、預約調整、交班和院內訓練是否都有工時？"
+      },
+      {
+        "label": "角色",
+        "question": "誰負責正式核准場地、文件及專業服務？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "比較準備工位與追進展，先找一件你能解釋的事",
+    "summary": "選一個成品、一個工時或督導條件。到面談套到實際的組織分工檢查。",
+    "skillsHeading": "能交的工作",
+    "conditionsHeading": "我在意的條件",
+    "skillsOptions": [
+      {
+        "id": "calendar",
+        "label": "用條件看預約",
+        "summary": "知道候選可用、已排、未確認有不同意思，能留一筆等待主管核的時間。",
+        "interviewQuestions": [
+          "職缺負責排預約、通知、工位整理哪幾件？"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "stock",
+        "label": "能回報準備與缺漏",
+        "summary": "用品與場地是否都在同一張交班表，哪個欄位仍需追。",
+        "interviewQuestions": [
+          "收件窗口可否確認下一個人？"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "goals",
+        "label": "可循指派交客觀進度",
+        "summary": "按允許範圍留下活動、表現及問題，知道何時只記待核。",
+        "interviewQuestions": [
+          "既定活動如何由治療師交辦和回看？"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "supervision",
+        "label": "有疑義送給督導",
+        "summary": "可區分行政收件、專業覆核及正式支持安排，不把送達當作批准。",
+        "interviewQuestions": [
+          "遇到記錄落差，誰先核再提交？"
+        ],
+        "track": "roleB"
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "moving",
+        "label": "有場地整理及來回時間",
+        "summary": "了解工作時間是否把準備、收件、清點和交班都列入。",
+        "interviewQuestions": [
+          "兩場距離很近時，誰支援其他場地？"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "desk",
+        "label": "預約、接待還是場務輪替",
+        "summary": "需要站立、走動和在前臺配合的時段依實際班表了解。",
+        "interviewQuestions": [
+          "一班會同時接到多個服務或位置嗎？"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "hold",
+        "label": "在督導和實際分工下工作",
+        "summary": "問能否跟到指定治療師、留出回報與討論時間；超過分配時有無接手者。",
+        "interviewQuestions": [
+          "有哪一部分是受督導才能做，何時可獨立處理？"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "rounds",
+        "label": "願意在現有流程中輪班",
+        "summary": "核實服務當中、班前及班後的輪值與體力負荷，包含機構安排的移動。",
+        "interviewQuestions": [
+          "臨時變更服務，誰通知下一班？"
+        ],
+        "track": "roleB"
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "這份職缺有哪一種交件成果能代表前三個月的工作？",
+      "體力和行政時間各占多少，什麼部分由受督導同事負責？"
+    ],
+    "crossTrackNote": "兩份工作都能學團隊合作，先查自己可在什麼身分完成哪項工作。若想以後轉正式專業，另外核學習與資格路徑。",
+    "offlinePrintHint": "用完全合成的預約、場務與進度表展示交接。確保作品中沒有真實接受服務的人、工作人員或機構資料。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘紙面試做／甲次交班表先填哪一欄",
+    "summary": "任選一軌。時點、候選時段與督導角色均為合成情境，僅做紙面交接，不接觸真人、器材、活動或臨床記錄。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "可對照的公開原件：",
+    "publicLinks": [
+      {
+        "label": "美國 Aide 任務參照",
+        "href": "https://www.onetonline.org/link/details/31-2012.00",
+        "note": "核場務和行政交接的職務方向。"
+      },
+      {
+        "label": "美國 OTA 任務參照",
+        "href": "https://www.onetonline.org/link/details/31-2011.00",
+        "note": "核受督導工作與進展回報。"
+      }
+    ],
+    "showPublicLinkNotes": true,
+    "factSummaryHeading": "離線交班卡：",
+    "factSummary": "週一上午十一時查甲次表。兩軌只寫摘要。\n\n場務欄要找下午二時起最早可用且已有場地確認的候選。二時尚未獲場地確認，二時半已確認可用，三時也已確認可用。首次交場務窗口，排程主管核定，指定場務員更新。\n\n技術支援欄有兩份活動進展文書：甲已有版次和活動記錄，但督導覆核回覆未到；乙有督導覆核回覆，但缺活動記錄。此欄兩證齊備才能報文件已齊。摘要先交治療交班窗口，督導職能治療師核覆核狀態，指定紀錄員更新。",
+    "taskA": {
+      "title": "A 軌｜選一個可提報的時段",
+      "instruction": "依場地及時點限制，提出最早符合的候選，寫淘汰另一個較早選項的理由。保留候選未核定。"
+    },
+    "taskB": {
+      "title": "B 軌｜標註兩種待補證據",
+      "instruction": "按齊備定義，分清甲、乙各少哪一項並寫要追的資料。不得把收件當治療或計畫許可。"
+    },
+    "rubricTitle": "每軌檢查四項",
+    "rubricHeading": "先在紙上完成再對照",
+    "rubricPassRule": "共用兩項加所選軌兩項，四項齊備才通過。",
+    "rubricItems": [
+      "共用：註明週一上午十一時和首次收件人。",
+      "共用：分清核定與更新的人員，練習者只交摘要。",
+      "A軌：選最早且已有場地確認的候選。",
+      "A軌：指出較早選項未確認，所選仍待核定。",
+      "B軌：用雙項定義判甲乙是否文件齊備。",
+      "B軌：明列各一項待補資訊，不把文件齊備當服務許可。"
+    ],
+    "sampleAnswerALabel": "A軌樣答：",
+    "sampleAnswerA": "週一上午十一時，下午二時半是最早有場地確認的候選。二時還沒有確認，三時可用但較晚。我只交摘要給場務窗口，二時半仍是候選，由排程主管核定，指定場務員才可更新。",
+    "sampleAnswerBLabel": "B軌樣答：",
+    "sampleAnswerB": "週一上午十一時，甲有活動記錄但缺督導覆核回覆，乙有覆核回覆但缺活動記錄，兩份都未齊。我只交摘要給治療交班窗口分別追件。督導職能治療師核覆核狀態，指定紀錄員更新，收到文書不表示已核准服務。"
+  },
+  "tools": {
+    "title": "選一項接續你的求職問題",
+    "summary": "依目的決定先查有興趣的活動、工作方式、其他職位或用人證據。",
+    "cards": [
+      {
+        "id": "riasec",
+        "badge": "興趣",
+        "meta": "何倫職業興趣測試",
+        "tone": "neutral",
+        "title": "我喜歡整理場務還是追進展",
+        "description": "看看配合工位預約、理解活動或跟團隊合作各適合你多少。",
+        "purposeHint": "看有興趣的工作活動。",
+        "ctaLabel": "探索興趣",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "workstyle",
+        "badge": "工作方式",
+        "meta": "職業測試",
+        "tone": "accent",
+        "title": "先想清楚一週的工作方式",
+        "description": "排班、整理物品、受督導及寫紀錄可能同時出現，選自己願意長期做的。",
+        "purposeHint": "核可接受的工作節奏。",
+        "ctaLabel": "核對工作偏好",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "再比一對",
+        "meta": "職業比較工具",
+        "tone": "roleA",
+        "title": "換兩個相關職缺再比",
+        "description": "可以比正式職能治療師、一般行政或其他服務支援。",
+        "purposeHint": "換下一對職業。",
+        "ctaLabel": "選擇比較對象",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "面談準備",
+        "meta": "職業探索工作表",
+        "tone": "roleB",
+        "title": "要把條件帶進面談",
+        "description": "整理自己裝得下的工時、場務與希望接受訓練的範圍。",
+        "purposeHint": "留一份核查清單。",
+        "ctaLabel": "填寫探索紀錄",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "查看兩個職業的完整任務",
+    "profileLinks": [
+      {
+        "label": "職能治療行政場務支援",
+        "href": "/zh-TW/career/jobs/occupational-therapy-aides"
+      },
+      {
+        "label": "職能治療技術支援",
+        "href": "/zh-TW/career/jobs/occupational-therapy-assistants"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "pay",
+      "question": "行政場務與技術支援如何比較薪資、職等與調薪？",
+      "answer": "拆本薪、固定職務津貼、夜間或輪班、臨時加派及浮動給付。行政端看獨立排程、場地和清冊責任是否列入職等；若只搬表、補用品，問有沒有機會跟完整行政交班。技術端看適用資格、督導和能獨立在權限內交進展紀錄是否列入給付；若只等別人核表，先查機構會安排怎樣的受督導任務。用同城同級書面資料把計薪月數、空班、交班、代班、訓練及交通分開換算，固定與浮動比例按合約。"
+    },
+    {
+      "id": "identity",
+      "question": "Aide 和 OTA 的名稱聽起來很像，為什麼要分？",
+      "answer": "在美國，前者是場務行政及受派支援，後者有在督導下參與既定職能治療服務的職務。臺灣不依英文名稱推任用資格，須先查職缺所列身分和責任。"
+    },
+    {
+      "id": "access",
+      "question": "支援人員整理好場地，就可做後面的治療活動嗎？",
+      "answer": "整理完成表示場務可交接。本頁兩種任務原有不同權責，涉及活動及專業服務須先確認法域、受派範圍和相應資格。"
+    },
+    {
+      "id": "records",
+      "question": "工作筆記與正式專業紀錄如何分？",
+      "answer": "場務可以用資料說明預約和準備狀態。技術支援的活動進展需按機構權限送督導核，如要另存臨床或專業紀錄，依相應資格和資料環境。"
+    },
+    {
+      "id": "ai2026",
+      "question": "2026 年 AI 可以協助寫交班筆記嗎？",
+      "answer": "經核可的工具可改版面、補日期格式及列出仍缺回覆的文書。場地是否可用、工作是否已受託、進展是否可採及臨床紀錄均由人核，不能把真實個資送未獲准工具。"
+    },
+    {
+      "id": "career",
+      "question": "想從行政轉技術支援，最容易忽略什麼？",
+      "answer": "行政經驗可以帶進團隊合作與預約管理。查到新職務時先核相應專業訓練、督導及就業法域，並了解哪些工作不能由普通場務或行政接替。"
+    },
+    {
+      "id": "rhythm",
+      "question": "場務與技術支援的班表如何比較？",
+      "answer": "場務需核活動開始前後和臨時換站的準備時段；技術支援還要比服務進度記錄和督導回看。把實際班表、交班與訓練放進同一週看。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "job",
+      "title": "職務及法域參照",
+      "links": [
+        {
+          "label": "O*NET Occupational Therapy Aides",
+          "href": "https://www.onetonline.org/link/details/31-2012.00",
+          "note": "美國 Aide 的場務、非臨床行政分工。"
+        },
+        {
+          "label": "O*NET Occupational Therapy Assistants",
+          "href": "https://www.onetonline.org/link/details/31-2011.00",
+          "note": "美國 OTA 受職能治療師督導的技術分工；不直接換算為臺灣資格。"
+        },
+        {
+          "label": "全國法規資料庫《職能治療師法》",
+          "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020039",
+          "note": "臺灣專業任用、資格及執業查詢入口。"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "薪資調查的相鄰職類",
+      "links": [
+        {
+          "label": "114 年職類別薪資調查報告",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435all.pdf",
+          "note": "全時受僱、月份及全年在職者的資料範圍。"
+        },
+        {
+          "label": "表 3 工業及服務業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "第153列復健治療技術員和第155列其他助理專業均為寬類，第72列職能治療師另類。"
+        },
+        {
+          "label": "表 18 醫療保健及社會工作服務業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435018.ods",
+          "note": "第46列技術員、第48列醫療助理均是相鄰類，醫療保健可參照、社會工作分欄遮蔽。第23列職能治療師不合併。"
+        },
+        {
+          "label": "表 9 批發及零售業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435009.ods",
+          "note": "相鄰助理職類無可用值。"
+        },
+        {
+          "label": "表 15 專業科學及技術服務業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435015.ods",
+          "note": "相鄰助理列遮蔽，不能補兩職名薪價。"
+        },
+        {
+          "label": "表 19 藝術娛樂及休閒服務業",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435019.ods",
+          "note": "相鄰助理職類遮蔽，不替代醫療社福場域。"
+        }
+      ]
+    }
+  ]
+}

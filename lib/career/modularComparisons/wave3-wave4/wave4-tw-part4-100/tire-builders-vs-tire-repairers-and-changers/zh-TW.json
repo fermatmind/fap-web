@@ -1,0 +1,609 @@
+{
+  "pairId": "tire-builders-vs-tire-repairers-and-changers",
+  "locale": "zh-TW",
+  "title": "輪胎製造工 vs 輪胎修理與更換工：在工場交合格批次，還是到門市交車？",
+  "shortTitle": "輪胎製造工 vs 輪胎修理與更換工",
+  "description": "比較臺灣輪胎製造工與輪胎修理與更換工的工作、資格、班表、成型工單和維修工單。",
+  "regionLabel": "臺灣",
+  "authorName": "費馬測試編輯部",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "同一條新輪胎從工廠交到車輛上，輪胎製造工按成型工單核現行規格，交一批輪胎及可回查的製程和外觀檢驗資料。輪胎修理與更換工接到車主的維修工單，先核車輛需求、輪胎規格及顧客報價同意，再依資格和分派完成換修及完工核對。喜歡按製程處理一批尺寸和標示，可先看製造。喜歡逐張釐清車主需求並把工作交代清楚，可先看輪胎服務。",
+    "roleA": {
+      "badgeTitle": "輪胎製造工",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "輪胎成型人員",
+      "keywords": "成型工單、製造批次、外觀檢驗"
+    },
+    "roleB": {
+      "badgeTitle": "輪胎修理與更換工",
+      "riasecLabel": "何倫 RCI",
+      "aliases": "輪胎維修員、換胎技術人員",
+      "keywords": "輪胎規格、顧客報價、完工核對"
+    },
+    "interviewBoundaryTitle": "面試先查工作交接",
+    "interviewBoundaryQuestions": [
+      "新人從備料、作業紀錄還是接單開始？誰能核准進入下一工位？",
+      "製程發現異常或車主臨時加項時，由誰確認、記錄和對外交接？"
+    ],
+    "riasecBoundaryNote": "兩職在本頁都是何倫 RCI。區別可以從想追一批製品，或願意核一張車主工單開始。"
+  },
+  "topology": {
+    "title": "輪胎從製造工單到維修交件",
+    "summary": "前端以批次追溯規格及檢驗，服務端以個別車輛的工單追溯報價、工作和完工紀錄。",
+    "ariaLabel": "輪胎製造與汽車輪胎服務的交接",
+    "leftZoneTitle": "製造端核批次",
+    "leftSteps": [
+      {
+        "title": "確認當批工作要求",
+        "detail": "讀成型工單上的產品型別、規格欄、製造批次和版本。若與現行製造資料不同，回報工段督導查證。"
+      },
+      {
+        "title": "留下製程與品質紀錄",
+        "detail": "按分工記錄批次及外觀檢驗資料。把規格相符、欠欄與需要品管判定的異常分列。"
+      },
+      {
+        "title": "交回能追溯的批次資料",
+        "detail": "按工場權責交資料給指定品管或下一工位。產品屬依法檢驗範圍時，另由報驗義務人辦監視查驗或驗證登錄。"
+      }
+    ],
+    "centerZoneTitle": "從批號轉入車輛工單",
+    "upperBridge": {
+      "title": "供輪胎及規格識別",
+      "line1": "讓下游核對型號、規格欄與來源。",
+      "line2": "廠內交件權限及商品檢驗程序各依正式安排。"
+    },
+    "lowerBridge": {
+      "title": "回對這一輛車的需求",
+      "line1": "服務人員另看交車約定和客戶同意的工作。",
+      "line2": "如有加項，對報價、工單與技術權責再確認。"
+    },
+    "rightZoneTitle": "服務端核個別工單",
+    "rightSteps": [
+      {
+        "title": "問清本次要解決什麼",
+        "detail": "收下車主描述與已有檢查資訊。依店家程序建維修工單，核與車輛相配的輪胎規格並明載欠缺資料。"
+      },
+      {
+        "title": "把金額和工作範圍說清",
+        "detail": "區分已核顧客報價、仍待同意和需要有資格人員判定的項次。變更或追加先回到原工單。"
+      },
+      {
+        "title": "把完工核對交回",
+        "detail": "記已完成工作、零件或規格和終檢狀態，將有疑義或待確認項留清楚。服務或門市支援不得代辦法定檢驗。"
+      }
+    ]
+  },
+  "matrix": {
+    "title": "輪胎工廠與輪胎門市的八項分工",
+    "summary": "拿成型工單及維修工單並讀，對照誰對規格、缺欄、品質及下游交件負責。",
+    "roleAColumn": "輪胎製造工",
+    "roleBColumn": "輪胎修理與更換工",
+    "expandButtonLabel": "展開三行",
+    "collapseButtonLabel": "收起三行",
+    "hybridRoleNote": {
+      "prefix": "輪胎行的「技師」和工廠的「技術員」要回看工作任務及任用條件。",
+      "linkLabel": "查看輪胎修理與更換工的職業檔案",
+      "href": "/zh-TW/career/jobs/tire-repairers-and-changers",
+      "suffix": "。一份職缺同時有庫存、接單及車輛修護時，要求雇主明列實際分派。"
+    },
+    "rows": [
+      {
+        "id": "deliver",
+        "dimension": "主要交付物",
+        "roleA": "按工單交成型或相關工位的製品及製造批次，並留下可追溯品質紀錄。適用的商品檢驗申報依法定報驗義務人及適用程序。",
+        "roleB": "按車輛交本次同意的換修工作、顧客報價紀錄與完工核對。收費前應能交代已做、未做或還需確認的服務。",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "一線工具",
+        "roleA": "查成型工單、當版規格、批次標籤、外觀檢驗表及品管異常通知欄。需要回查資料時能找到同一批的來源。",
+        "roleB": "查車輛資訊、輪胎規格、維修工單、報價同意與完工欄。定位及平衡的結果可按任務記錄，技術判定依工位資格。",
+        "defaultVisible": true
+      },
+      {
+        "id": "object",
+        "dimension": "服務範圍",
+        "roleA": "主計總處輪胎製造業含內外胎製造或翻新。原料、成型、新胎或翻新胎工位要問雇主實際配置。",
+        "roleB": "汽車輪胎裝修或換胎屬汽車維修業的活動。門市也可分接待、庫務、實際車輛修護和終檢。",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "誰決定例外",
+        "roleA": "工位員工依核定工單做紀錄，再由指定的品管或製程主管處置不符。商品報驗則由報驗義務人等依規定辦理。",
+        "roleB": "車主同意修理範圍與費用，符合法定資格人員處理適用的汽車修護。前台可依授權回填已確認項，不自行批准追加。",
+        "defaultVisible": true
+      },
+      {
+        "id": "training",
+        "dimension": "應徵與資格",
+        "roleA": "問現場訓練、設備工位的委派與製程異常覆核。雇主職稱可能同時包含備料、成型、檢查等不同工作。",
+        "roleB": "汽車輪胎職能基準可幫你讀接單、換修和報價工作。汽車修護技能檢定與公路法上的汽車修護資格，依受聘工作分開核。",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "工作代價",
+        "roleA": "有輪班工位須配合作息，按批重複檢核與等上游補資料。問廠內站立、搬運、帶工和換班如何安排。",
+        "roleB": "服務時間受車輛到店及客人確認影響。工作可能還有站立、門市忙季、車輛交件糾紛及外出支援等條件，依職缺問。",
+        "defaultVisible": false
+      },
+      {
+        "id": "transfer",
+        "dimension": "換軌要補什麼",
+        "roleA": "追批次、讀規格和記異常可移到服務端。轉店內要學車輛工單、報價和顧客回覆，也要核法定修護資格。",
+        "roleB": "對輪胎規格和完工責任的要求能帶到製造端。轉工廠要補製程批次、品管紀錄及指定工位訓練。",
+        "defaultVisible": false
+      },
+      {
+        "id": "proof",
+        "dimension": "面試核對",
+        "roleA": "問班別、站點、作業經驗是入職門檻還是公司訓練，如何分臨時支援和獨立責任。",
+        "roleB": "問接單與實際修護誰負責、證照條件如何列、半技師何時可負責終檢或客戶交件、各級待遇。",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "批次或工單隨資料更動時怎麼交班",
+    "summary": "製造端和輪胎行都可能遇到規格表版本不同。追查有誰有權判定、是否需要補欄，再整理這次能交的資料。",
+    "triggerLabel": "交接異常：",
+    "triggerBody": "交班前看到一筆來源版本不清的外觀紀錄。門市同時有一張改規格的工單還在等費用確認。",
+    "triggerCaveat": "這是紙上交班案例，全部用模擬工作資料。",
+    "rows": [
+      {
+        "stage": "廠方核批次",
+        "roleLabel": "輪胎製造工",
+        "tone": "roleA",
+        "verifiedFacts": "可按成型工單將同一批已核紀錄和可查看的規格版本對到正確產品。",
+        "openGaps": "外觀紀錄用了哪一版、能否算本次已核仍欠確認。",
+        "actionAndApproval": "依工段督導授權交已核資料給指定品管人員。保留舊版及待核註記，等主管查明後由承辦補登。"
+      },
+      {
+        "stage": "門市核服務",
+        "roleLabel": "輪胎修理與更換工",
+        "tone": "roleB",
+        "verifiedFacts": "已同意的費用、輪胎規格和完工狀態可對照原工單，變更須另留記錄。",
+        "openGaps": "追加費用未獲顧客同意，工單也沒有該項完工核對。",
+        "actionAndApproval": "按門市權限交本次已核文件，向顧客與服務主管追查追加項。等顧客同意及適當人員確認後依分派補記。"
+      }
+    ],
+    "recoveryAcceptanceTitle": "可結案的條件",
+    "recoveryAcceptanceCriteria": "成型批次和維修工單都能查回編號、版次、已核資料與有權處理例外的對象。換班的人能辨未核的交件狀態。",
+    "defenseLayerNote": "遇產品檢驗、法定修護及正式車輛檢驗，各看適用規定。內部記錄可以用於說明，但不能替代法定流程。"
+  },
+  "payAndCerts": {
+    "title": "先分製造班表和維修職級，再談計薪",
+    "summary": "看工廠與門市各自的合約、工作時間和責任範圍，核查薪資的計算基準及資格會影響哪一項給付。",
+    "salaryHeading": "比較臺灣待遇",
+    "salaryBody": "勞動部職類別薪資調查把生產機械設備操作等與車輛維修列為較廣職群。橡膠製品製造業與個人及家庭用品維修業有可查近類。調查是涵蓋行業全時受僱者的114年7月經常性薪資（新臺幣元）和113年全年薪資所得（新臺幣萬元），未獨立顯示兩個輪胎窄職的精確薪差。\n\n雲林縣113年就業博覽會的建大雲林廠現場技術員列待遇35,000至40,000元與輪班，做備料、成型、檢查等。臺南榮誠輪胎行的輪胎技師／半技師案例列月薪35,000至60,000元，依經驗與績效核薪。兩個公開數字的地點、聘任條件和時間不同。工廠再問輪班、加班及產量或品質獎金，門市再問底薪、服務績效及完工責任。\n\n同城同級請索取書面薪資與班表。把保障底薪、實付時數、輪班津貼、外勤、有條件績效分開，再把可保障收入換到同一期間或時數。問訓練、品管責任及依法承接汽車修護的資格能否影響定級、底薪及績效條件。",
+    "certs": [
+      {
+        "name": "輪胎製造的工位及產品檢驗",
+        "officialScope": "工位資格和訓練依實際工段。標準檢驗局應施檢驗輪胎規定另管輸入及內銷出廠的適用汽機車產品，賽車用除外。",
+        "workplaceBoundary": "商品監視查驗與驗證登錄各有規定。輪胎製造工按權限交批次及品質記錄，產品的報驗與正式檢驗另依義務人和適用機構辦理。",
+        "verificationTips": "應徵時確認備料、成型及檢驗在同一工位或不同分站，誰核工位訓練及異常。",
+        "officialLinks": [
+          {
+            "label": "標準檢驗局｜應施檢驗輪胎商品檢驗作業規定",
+            "href": "https://www.bsmi.gov.tw/SafetyGIP/wSite/laws/review.jsp?ctNode=1923&lawId=52c50c902da7188b012dbbb382830179",
+            "note": "適用產品、法定檢驗方式及申報。"
+          },
+          {
+            "label": "雲林縣政府｜113 年就業博覽會職缺手冊",
+            "href": "https://work.yunlin.gov.tw/warehouse/92AE7268-0580-4B53-8B2F-569A31A0A288/113%E5%B9%B4%E8%81%B7%E7%BC%BA%E6%89%8B%E5%86%8A%E5%85%A8%28607%2916K-OK0621.pdf#page=108",
+            "note": "建大工業雲林廠現場技術員歷史案例。"
+          }
+        ]
+      },
+      {
+        "name": "輪胎職能與汽車修護證照",
+        "officialScope": "勞發署職能基準列接單、報價、換修、定位和完工查核。汽車修護另有02000技能檢定，可作技能參考。",
+        "workplaceBoundary": "依公路法第61條之1第3項，修護汽車應由領有汽車修護技工執照或乙級以上汽車修護技術士證的人員為之。汽車修護丙級不符合該項資格。接單、報價、庫務先看實際工作是否涉及法定修護。",
+        "verificationTips": "看誰實際做車輛修護、誰能核技術決定或教新人、何者是服務支援。車輛法定檢驗另有資格。",
+        "officialLinks": [
+          {
+            "label": "勞發署 iCAP｜汽車輪胎技術人員",
+            "href": "https://icap.wda.gov.tw/File/datum/111034001v2.pdf#page=1",
+            "note": "接單、報價、輪胎換修及完工檢核職能。"
+          },
+          {
+            "label": "技能檢定中心｜汽車修護職類規範",
+            "href": "https://www.wdasec.gov.tw/News.aspx?Create=1&n=51954D6AB42BECBF&sms=4C9F24535BA50B1F",
+            "note": "查 02000 汽車修護技能檢定。"
+          },
+          {
+            "label": "公路法｜第 61 條之 1",
+            "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040001&flno=61-1",
+            "note": "第3項的汽車修護人員資格。"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "核對職缺",
+    "interviewChecklistQuestions": [
+      {
+        "label": "工位",
+        "question": "新人的班表及前三個月的分派有哪些？"
+      },
+      {
+        "label": "權責",
+        "question": "車主報價確認、技術處置與終檢由誰記錄，誰覆核？"
+      },
+      {
+        "label": "給付",
+        "question": "保障時數、輪班、績效和跨店支援如何算？"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "從一份能核對的工單準備面試",
+    "summary": "比對工場與門市各要留的技術及文書責任，把做過的相似經驗與仍需學習的工作分開。",
+    "skillsHeading": "先查具備的技能",
+    "conditionsHeading": "再查能配合的工作條件",
+    "skillsOptions": [
+      {
+        "id": "batch",
+        "track": "roleA",
+        "label": "能追到同一製造批次",
+        "summary": "記清產品規格、現行版次、工作站與異常件，碰到混批知道找哪份成型工單。",
+        "interviewQuestions": [
+          "可看一張空白批次單，說明哪些欄由新人開始填？"
+        ]
+      },
+      {
+        "id": "qa",
+        "track": "roleA",
+        "label": "能解釋何時請品管確認",
+        "summary": "辨識缺欄和檢驗不符，寫成不同狀態並保留版次。",
+        "interviewQuestions": [
+          "成型站有不符時，是誰覆核和回填判定？"
+        ]
+      },
+      {
+        "id": "order",
+        "track": "roleB",
+        "label": "能問清楚車輛與服務需求",
+        "summary": "把工單、規格、報價與是否須追查排成一份紀錄。",
+        "interviewQuestions": [
+          "工單交車前由誰確認需求與費用？"
+        ]
+      },
+      {
+        "id": "end",
+        "track": "roleB",
+        "label": "能把完工內容交代清楚",
+        "summary": "知道怎麼讓車主看懂本次核准工作與待同意加項。",
+        "interviewQuestions": [
+          "工作到哪一步需要有證人員、何時才准新人對外交件？"
+        ]
+      }
+    ],
+    "conditionsOptions": [
+      {
+        "id": "shift",
+        "track": "roleA",
+        "label": "願意配合工廠班表",
+        "summary": "先核實際輪替、交班及訓練在哪些時段，估交通和休息時間。",
+        "interviewQuestions": [
+          "輪班及加班怎麼列在書面條件？"
+        ]
+      },
+      {
+        "id": "client",
+        "track": "roleB",
+        "label": "能接待繁忙時段及處理等候",
+        "summary": "有門市時段或外勤時，問預約和臨時案件怎麼排、等車主同意如何回報。",
+        "interviewQuestions": [
+          "休假及忙季班表由誰排，哪些服務有額外給付？"
+        ]
+      },
+      {
+        "id": "train",
+        "label": "保留升至獨立工位的時間",
+        "summary": "釐清公司內部的分派、訓練，以及需要法定資格的作業。",
+        "interviewQuestions": [
+          "誰帶新人，如何核訓練完成？"
+        ]
+      },
+      {
+        "id": "finish",
+        "label": "願意記下未完成事項",
+        "summary": "試列一種缺資料或規格異常，問實際如何留記錄、給哪位權責人。",
+        "interviewQuestions": [
+          "品管或完工表有疑義由誰同意修改？"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "哪類情況只許記錄，還需要誰同意才能進下一步？",
+      "有沒有可核日期和工位範圍的書面職缺說明？"
+    ],
+    "crossTrackNote": "讀規格和追來源是兩邊共用的技能。實際查驗、法定修護與工場工位另查任用條件。",
+    "offlinePrintHint": "可把題卡列印，用自編假資料做一頁交接。"
+  },
+  "desktopExercise": {
+    "sectionTitle": "五分鐘核輪胎交件紀錄",
+    "summary": "任選一軌，約五分鐘。只用離線卡練工單，答出目前可交的範圍與仍待同意的事項。紙上不需碰車、輪胎或機具。",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "公開背景資料：",
+    "showPublicLinkNotes": false,
+    "factSummaryHeading": "離線事實卡：",
+    "publicLinks": [
+      {
+        "label": "標準檢驗局｜應施檢驗輪胎商品檢驗作業規定",
+        "href": "https://www.bsmi.gov.tw/SafetyGIP/wSite/laws/review.jsp?ctNode=1923&lawId=52c50c902da7188b012dbbb382830179",
+        "note": "適用產品、法定檢驗方式及申報。"
+      },
+      {
+        "label": "勞發署 iCAP｜汽車輪胎技術人員",
+        "href": "https://icap.wda.gov.tw/File/datum/111034001v2.pdf#page=1",
+        "note": "接單、報價、輪胎換修及完工檢核職能。"
+      }
+    ],
+    "factSummary": "TR-82 第二版，十二月十二日十五時十分。A 卷有八條當班胎。五條規格和外觀欄齊，品管標記符合。兩條欠外觀，一條沿舊規格。工段主任已准製造承辦把可交文件給廠內品管員。缺欄重登及異常改判仍待品管主管核准，再由指定製造承辦更新。\n\nB 卷現有七張維修工單。四張有顧客報價同意及完整完工核對。兩張缺完工簽註，一張追加報價還沒得到車主同意。門市主管准服務承辦把四張可交紀錄給指定交車員。補簽要由原有資格的修護人員查核後簽註，追加案要車主先同意，由服務承辦更新欄位。未准追加作業。",
+    "taskA": {
+      "title": "A 軌交製造紀錄",
+      "instruction": "寫兩卷比例與單位，列 A 卷兩類缺漏。寫明工段主任准誰交給誰，以及更正尚待誰核、核後誰更新。"
+    },
+    "taskB": {
+      "title": "B 軌交門市紀錄",
+      "instruction": "寫兩卷比例與單位，列 B 卷各類缺漏。寫明門市主管准誰交給誰，補簽與新增報價需哪個人同意或辦理。"
+    },
+    "rubricTitle": "依所選工作自評",
+    "rubricHeading": "評分條件：",
+    "rubricPassRule": "共用兩點與所選工作軌的兩點都符合才通過。",
+    "rubricItems": [
+      "共用一：含單號、版次、時間及兩卷比例和單位。",
+      "共用二：規格和外觀齊且符合才算合格，服務需報價已同意且完工核對齊才算可交，沒有准追加作業。",
+      "A軌一：欠外觀兩條及舊規格一條分開。",
+      "A軌二：工段主任准製造承辦交品管員，補登或改判待品管主管核，再由指定製造承辦更新。",
+      "B軌一：兩張缺完工簽註，一張未同意報價。",
+      "B軌二：門市主管准服務承辦交指定交車員。缺簽由原有資格修護人員查核簽註，車主先同意追加，服務承辦再更新。"
+    ],
+    "sampleAnswerALabel": "A 軌樣答：",
+    "sampleAnswerA": "TR-82 第二版，十二月十二日十五時十分。製造五／八條規格和外觀齊且符合，維修四／七張已同意報價且完工資料齊。兩條欠外觀，一條用舊規格。工段主任准製造承辦交五條的可交文件給廠內品管員。更正或改判未准，待品管主管核後由指定製造承辦更新。未准追加。",
+    "sampleAnswerBLabel": "B 軌樣答：",
+    "sampleAnswerB": "TR-82 第二版，十二月十二日十五時十分。製造五／八條規格和外觀齊且符合，維修四／七張報價同意且完工資料齊。兩張欠完工簽註，一張待車主同意。門市主管准服務承辦交四張給指定交車員。原有資格修護人員查核後補簽，追加仍須車主同意，再由服務承辦更新。未准追加作業。"
+  },
+  "tools": {
+    "title": "從個人工作方式回到工位",
+    "summary": "挑一項工作內容，再拿書面班表和資格條件核對。",
+    "profileLinksLabel": "完整職業檔案",
+    "cards": [
+      {
+        "id": "riasec",
+        "badge": "辨實作興趣",
+        "meta": "何倫職業興趣測驗 60 題",
+        "tone": "neutral",
+        "title": "你想追一批產品還是一張服務單",
+        "description": "比較工廠批次檢驗和門市交件的興趣。",
+        "purposeHint": "保留一件想固定做的事。",
+        "ctaLabel": "看何倫興趣測驗",
+        "href": "/zh-TW/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "style",
+        "badge": "看工作節奏",
+        "meta": "職涯規劃與工作風格測驗 94 題",
+        "tone": "accent",
+        "title": "比較班別及臨時服務",
+        "description": "算工廠交班和門市排單一週可能占用的工時。",
+        "purposeHint": "選一項要問雇主的條件。",
+        "ctaLabel": "看職涯與工作風格",
+        "href": "/zh-TW/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "換一組比較",
+        "meta": "職業對比工具",
+        "tone": "roleB",
+        "title": "再核製造或汽車維修",
+        "description": "比較產品品質和服務完成的不同責任。",
+        "purposeHint": "對照相似工位的上手條件。",
+        "ctaLabel": "換一組職業對比",
+        "href": "/zh-TW/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "整理筆記",
+        "meta": "職涯興趣工作表",
+        "tone": "roleA",
+        "title": "核對訓練、資格及待遇",
+        "description": "記下職缺報價、具資格才可做的事、保底待遇和費用。",
+        "purposeHint": "確認有何空白單據可看。",
+        "ctaLabel": "開啟職涯興趣工作表",
+        "href": "/zh-TW/career/interest-worksheet"
+      }
+    ],
+    "profileLinks": [
+      {
+        "label": "輪胎製造工",
+        "href": "/zh-TW/career/jobs/tire-builders"
+      },
+      {
+        "label": "輪胎修理與更換工",
+        "href": "/zh-TW/career/jobs/tire-repairers-and-changers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "retread",
+      "question": "翻新輪胎和門市補胎是同一份工作嗎？",
+      "answer": "行業分類將內外胎製造與翻新歸輪胎製造業，汽車輪胎裝修或更換歸汽車維修業。面試時看自己交的是可追溯製品，還是就某輛車受理及記錄本次服務。"
+    },
+    {
+      "id": "license",
+      "question": "門市輪胎技師或半技師有什麼證照要求？",
+      "answer": "看實際工作。公路法第61條之1第3項規定修護汽車由領有汽車修護技工執照或乙級以上汽車修護技術士證的人員為之。丙級技能證明不符合該項資格，單純接單或庫務則依實際職責判斷。"
+    },
+    {
+      "id": "test",
+      "question": "工廠查外觀是不是等同產品檢驗？",
+      "answer": "工場可按圖料和指派檢查並留內部紀錄。應施檢驗輪胎還依產品種類與報驗方式確認合規，報驗義務人和檢驗服務各按規定辦理。"
+    },
+    {
+      "id": "move",
+      "question": "從輪胎工廠轉門市會用到原本的經驗嗎？",
+      "answer": "熟悉輪胎規格、批次識別及異常交接有幫助。到門市再補車輛工單、報價、客戶溝通與終檢責任，也應查是否安排汽車修護或須考證。"
+    },
+    {
+      "id": "pay",
+      "question": "工廠和門市的薪資怎麼比？",
+      "answer": "拆出底薪、計時、班別津貼、產量或服務績效。問工位訓練、汽車修護資格與品管或終檢責任是否改定級及給付。若只做備料或接單，問培訓後能否接整批表或依資格獨立接修護與完工核對。用同城同級的書面條件，把保證收入按同一期間與實付工時換算。"
+    },
+    {
+      "id": "ai",
+      "question": "2026 年 AI 能怎麼協助輪胎工單？",
+      "answer": "工具獲准時可以找自編工作表上的規格缺欄或不一致，人工須比對原始規格及正式紀錄。商品檢驗、實際車輛修護及交車判定仍按適用資格和權責。"
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "types",
+      "title": "職業與行業分類",
+      "links": [
+        {
+          "label": "O*NET｜輪胎製造工",
+          "href": "https://www.onetonline.org/link/summary/51-9197.00",
+          "note": "固定工種。"
+        },
+        {
+          "label": "O*NET｜輪胎修理與更換工",
+          "href": "https://www.onetonline.org/link/summary/49-3093.00",
+          "note": "固定工種。"
+        },
+        {
+          "label": "主計總處｜輪胎製造業",
+          "href": "https://www.stat.gov.tw/StandardIndustrialClassificationContent.aspx?Level=4&PID=MjEwMQ%3D%3D&RID=11&n=3144&sms=11195",
+          "note": "製造與翻新屬此業，汽車裝修更換另列。"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "用人、法規和工作證據",
+      "links": [
+        {
+          "label": "雲林縣政府｜113 年就業博覽會職缺手冊",
+          "href": "https://work.yunlin.gov.tw/warehouse/92AE7268-0580-4B53-8B2F-569A31A0A288/113%E5%B9%B4%E8%81%B7%E7%BC%BA%E6%89%8B%E5%86%8A%E5%85%A8%28607%2916K-OK0621.pdf#page=108",
+          "note": "建大工業雲林廠現場技術員歷史案例。"
+        },
+        {
+          "label": "榮誠輪胎行｜輪胎技師與半技師",
+          "href": "https://www.518.com.tw/job-ydvQWv.html",
+          "note": "臺南仁德公開招募案例，待遇依經驗及績效。"
+        },
+        {
+          "label": "標準檢驗局｜應施檢驗輪胎商品檢驗作業規定",
+          "href": "https://www.bsmi.gov.tw/SafetyGIP/wSite/laws/review.jsp?ctNode=1923&lawId=52c50c902da7188b012dbbb382830179",
+          "note": "適用產品、法定檢驗方式及申報。"
+        },
+        {
+          "label": "勞發署 iCAP｜汽車輪胎技術人員",
+          "href": "https://icap.wda.gov.tw/File/datum/111034001v2.pdf#page=1",
+          "note": "接單、報價、輪胎換修及完工檢核職能。"
+        },
+        {
+          "label": "公路法｜第 61 條之 1",
+          "href": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=K0040001&flno=61-1",
+          "note": "第3項的汽車修護人員資格。"
+        },
+        {
+          "label": "技能檢定中心｜汽車修護職類規範",
+          "href": "https://www.wdasec.gov.tw/News.aspx?Create=1&n=51954D6AB42BECBF&sms=4C9F24535BA50B1F",
+          "note": "查 02000 汽車修護技能檢定。"
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "title": "勞動部薪資調查",
+      "links": [
+        {
+          "label": "勞動部｜114 年職類別薪資調查",
+          "href": "https://www.mol.gov.tw/1607/1632/1633/90814/",
+          "note": "年度、調查期間及全時受僱口徑。"
+        },
+        {
+          "label": "勞動部｜各職類薪資",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435003.ods",
+          "note": "製造操作、車輛維修皆為合併職類。"
+        },
+        {
+          "label": "勞動部｜製造業薪資",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435005.ods",
+          "note": "橡膠製品製造業相關職群。"
+        },
+        {
+          "label": "勞動部｜其他服務業薪資",
+          "href": "https://statdb.mol.gov.tw/html/s3/svy14/1435020.ods",
+          "note": "個人及家庭用品維修業的車輛維修近類。"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "30 天紙上作品",
+    "title": "讀完規格後，交出一份輪胎紀錄",
+    "summary": "用自編文件做四週作品，只練文書版本、查驗狀態和交接。",
+    "tracks": [
+      {
+        "id": "production",
+        "title": "製造批次索引",
+        "badge": "製造批次索引",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "看雲林縣就業手冊的建大工段與標準檢驗局輪胎規定第2至4點，做一份按工位分工的批次欄位表。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "仿照規格、外觀、標示三類公開檢查名稱，做匿名批次索引及版本記錄。不重製產品檢驗方法。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "用規定的製造端報驗角色，畫文件流向圖。標第一位留下什麼、誰才可提交，以及缺件交給誰查。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "做一份批次與記錄索引，請人只按工單號回查一筆外觀、版次和權責。"
+          }
+        ]
+      },
+      {
+        "id": "service",
+        "title": "維修接單與交車紀錄",
+        "badge": "維修接單與交車紀錄",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "第 1 週",
+            "deliverable": "讀 iCAP 汽車輪胎技術人員的接單、規格和報價任務，做只有自編工作代號的接待欄位表。"
+          },
+          {
+            "weekLabel": "第 2 週",
+            "deliverable": "為兩張匿名案例建報價版本簿，區分顧客已同意和待確認，用假金額及假車種。"
+          },
+          {
+            "weekLabel": "第 3 週",
+            "deliverable": "按 iCAP 完工檢核欄位做交車摘要，配公路法資格提示，說明哪些事需要有資格人員。"
+          },
+          {
+            "weekLabel": "第 4 週",
+            "deliverable": "交工單索引、顧客同意狀態與回交紀錄。讓同伴以匿名單號找到待核項及指定聯繫角色。"
+          }
+        ]
+      }
+    ]
+  }
+}

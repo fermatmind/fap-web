@@ -1,0 +1,597 @@
+{
+  "pairId": "painters-construction-and-maintenance-vs-roofers",
+  "locale": "en",
+  "title": "Construction and Maintenance Painters vs. Roofers: Follow the Room Finish or the Roof Area?",
+  "shortTitle": "Construction and Maintenance Painters vs. Roofers",
+  "description": "Compare room finishes and roof-area work, U.S. wages, entry requirements and two five-minute paper handoffs for choosing between the trades.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A library needs its reading room back after a repaint, while the facilities manager is still waiting for an answer about the roof above a different wing. The painter can explain which wall finish was assigned and which item still needs review. The roofer can say which area the crew worked on and what roof review evidence remains outstanding.\n\nChoose painting if you want to work across finished surfaces and can see yourself tracing a work order down to a room or other assigned surface. Choose roofing if you want to concentrate on the weather-facing part of a building and can accept the physical and scheduling demands of roof work. In a mixed maintenance role, find out which trade takes most of your time.",
+    "roleA": {
+      "badgeTitle": "Construction and Maintenance Painters",
+      "riasecLabel": "Holland RCA",
+      "aliases": "Building Trades Painter, Maintenance Painter, Painter",
+      "keywords": "Work order, color reference, room finish schedule, punch list"
+    },
+    "roleB": {
+      "badgeTitle": "Roofers",
+      "riasecLabel": "Holland RCE",
+      "aliases": "Commercial Roofer, Roof Mechanic, Roofing Technician",
+      "keywords": "Roof area, roof membrane, roof replacement affidavit, permit closure"
+    },
+    "interviewBoundaryTitle": "Two questions that reveal the real assignment",
+    "interviewBoundaryQuestions": [
+      "Which surfaces would be in my own work orders, and who reviews a finish discrepancy before it is removed from the punch list?",
+      "Would I cover recurring service visits or larger replacements, and what would I be responsible for documenting before the next reviewer takes over?"
+    ],
+    "riasecBoundaryNote": "Practical and organized work interests can make both titles appealing. Compare your response to the different settings and tasks. An interest label does not establish training, job eligibility or readiness for either assignment."
+  },
+  "topology": {
+    "title": "Same building, different objects and signers",
+    "summary": "A punch list organized around a room and a roof record organized by work area can reach the same facilities desk. The address alone does not connect their approval decisions.",
+    "ariaLabel": "Painter room finish and roofer roof area workflow with separate review authority",
+    "leftZoneTitle": "Painter: keep the finish tied to the room",
+    "leftSteps": [
+      {
+        "title": "Read the assignment",
+        "detail": "Start with the work order and room finish schedule. A room identifier keeps a hallway item from being filed under the room next door."
+      },
+      {
+        "title": "Record the finish exception",
+        "detail": "Name the color reference or scheduled finish and make unresolved changes visible to the reviewer."
+      },
+      {
+        "title": "Deliver the status for review",
+        "detail": "A punch list can show that a correction was reported or ready for review. Send the room reference and the latest status. The designated project role handles acceptance where the contract calls for it."
+      }
+    ],
+    "centerZoneTitle": "A common site record can report two separate decisions",
+    "upperBridge": {
+      "title": "Finish-side handoff",
+      "line1": "Room, work order and current finish reference",
+      "line2": "Room correction status goes to its assigned reviewer"
+    },
+    "lowerBridge": {
+      "title": "Roof-side handoff",
+      "line1": "Roof area and scope connected to a crew or permit record",
+      "line2": "Roof status goes to its reviewer with permit closure listed separately"
+    },
+    "rightZoneTitle": "Roofer: keep the reported work tied to the roof area",
+    "rightSteps": [
+      {
+        "title": "Identify the part of the building",
+        "detail": "The area reference distinguishes the section in question from a neighboring section addressed on an earlier visit."
+      },
+      {
+        "title": "Describe the evidence",
+        "detail": "A roof membrane reference identifies the system under discussion. A crew or reviewer report describes work status. The work order ties both to the correct area."
+      },
+      {
+        "title": "Separate project review from public status",
+        "detail": "Send the relevant item to the responsible reviewer. Where a local process calls for a roof replacement affidavit, the requested permit status belongs in its own field. The local example illustrates a separate record rather than a rule for every roof."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "What the two jobs demand on an ordinary workweek",
+    "summary": "Read the first four rows for daily fit. Expand to compare entry paths, written pay and who can approve the relevant records.",
+    "roleAColumn": "Painters",
+    "roleBColumn": "Roofers",
+    "expandButtonLabel": "Show 3 more rows: approval, entry and compensation",
+    "collapseButtonLabel": "Hide 3 rows: approval, entry and compensation",
+    "rows": [
+      {
+        "id": "delivery",
+        "dimension": "Assigned work and deliverable",
+        "roleA": "Painted or coated building surfaces and an intelligible handoff. The facilities team needs to know which finish and room were on the work order, what was reported as finished and which exceptions require a decision. In maintenance, the same site may issue new work orders for other surfaces.",
+        "roleB": "Installation, maintenance or repair tied to specific areas. A service call and a planned replacement can create different reports. The owner needs the area, crew’s report and evidence of any independent review.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Materials, tools and documents",
+        "roleA": "A color reference, room finish schedule and punch list when the project uses them. O*NET names brushes and rollers among the trade’s tools. A painter may work with a range of finish materials depending on the assignment. The paper record links the specified surface and finish to the question that remains open.",
+        "roleB": "A work order or service record linked to the roof area. Materials can include shingles, metal and roof membranes. BLS identifies roofing shovels and framing squares as trade tools. A municipal affidavit is a separate carrier, with address and permit fields in the Seattle example.",
+        "defaultVisible": true
+      },
+      {
+        "id": "environment",
+        "dimension": "Work environment and life fit",
+        "roleA": "Bending, kneeling, sustained reaching and climbing are part of the work described by BLS. Public facilities maintenance can keep a worker attached to one employer’s buildings, yet even a single-campus job can mix interior and exterior work. A bridge or tall-building painting role can also involve height. Choose by the actual surfaces and locations on the posting.",
+        "roleB": "BLS describes outdoor work involving heavy lifting, bending, kneeling and climbing. Inclement weather can interrupt jobs, and additional hours can be used to finish a project. If you need predictable hours, distinguish a fixed-site facilities role from a crew that changes sites or takes out-of-town jobs when the schedule requires it.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Where the work is offered",
+        "roleA": "Painting and wall-covering contractors, residential builders and government facilities teams appear in BLS employer categories. The California Highway Patrol duty statement shows a permanent full-time academy maintenance assignment that includes estimates, material requests and reports alongside finish work.",
+        "roleB": "Roofing contractors and building construction are distinct settings in the BLS profile. A commercial contractor in Albany advertises a foreman-led crew role, and San Diego separately describes its public Roofer class. Ask how much of the assignment is replacement versus emergency service.",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "Review and acceptance",
+        "roleA": "Reporting a listed correction as ready for review is a different action from approving a change in the specified finish. The project documentation determines who can give the latter response. If the work order lacks a room or approved reference, keep that gap visible when handing over the record.",
+        "roleB": "A contractor’s work record and a permit record answer different questions. The crew may report a completed assignment and hand off a specific roof area for another check. Look for the responsible project review and, where the local process requires it, the authority’s separately recorded outcome.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry routes and mobility",
+        "roleA": "BLS lists no formal education requirement as the occupation’s typical entry baseline, with on-the-job training and apprenticeships available. California’s first journey-level Painter I exam has its own requirement for recognized training or specified experience, with a defined education substitution. A helper position is a different starting point from that exam.",
+        "roleB": "BLS lists no formal educational credential as the typical entry baseline, with moderate-term training on the job. A named Oregon and Southwest Washington apprenticeship has program-specific admission terms. The Albany entry-level crew lists commercial roofing experience as preferred. San Diego separately provides qualification alternatives for its municipal Roofer class.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay",
+        "dimension": "What changes the offer",
+        "roleA": "Compare an hourly contractor offer and a public monthly classification on the same paid-work calendar. Check the written class, raise criteria and pay between projects.",
+        "roleB": "Compare written base pay, paid hours, travel and progression. The effect of weather delays or weekends depends on the offer.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "The manager asks one question and needs two answers",
+    "summary": "In this simulated library closeout, the reopening desk receives a finish note and a record for another part of the building. Both use the library address. The manager asks whether the library file is ready to close.",
+    "triggerLabel": "What the desk can see: ",
+    "triggerBody": "The reading-room entry points to the current finish schedule and includes a painter’s status statement, with reviewer acceptance still open. The roof file contains a request linked to an adjacent wing, with neither a dated response nor a permit disposition. The records cover separate locations and questions.",
+    "triggerCaveat": "The example is only a paper handoff. It does not direct physical work, a safety intervention or a public permit decision.",
+    "rows": [
+      {
+        "stage": "Reading-room finish status",
+        "roleLabel": "Construction or maintenance painter",
+        "tone": "roleA",
+        "verifiedFacts": "The room label on the current finish reference matches the work order. A dated crew statement says the item was reported ready for review.",
+        "openGaps": "The fact that the reference matches does not show that the correction was accepted. The record still needs the designated reviewer’s decision.",
+        "actionAndApproval": "The finish coordinator approves how the desk describes the open item. The assigned clerk files that approved status. Only documented review changes the separate punch-list acceptance field."
+      },
+      {
+        "stage": "Roof section status",
+        "roleLabel": "Roofer",
+        "tone": "roleB",
+        "verifiedFacts": "The roof area in the request matches the work-order area. The file shows a request and no recorded decision.",
+        "openGaps": "A request does not establish a scheduled visit, its completion or an authority’s disposition.",
+        "actionAndApproval": "The roofing lead approves the wording of the status note, and the assigned clerk records it after approval. The relevant reviewer or permitting authority owns its own decision."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What a useful handoff lets the manager verify",
+    "recoveryAcceptanceCriteria": "Use separate references for the reading room and roof section. The next reader can match each status to a source and identify its still-open approval and signer.",
+    "defenseLayerNote": "A date on a contractor’s report indicates when the statement was recorded. A date on the separate review decision shows when the responsible reviewer acted."
+  },
+  "payAndCerts": {
+    "title": "Compare wage ranges and the terms you would actually be paid under",
+    "summary": "Read the two national distributions first, then distinguish pay schedules from credentials, project conditions and the money you would retain after ordinary work costs.",
+    "salaryHeading": "May 2025 U.S. OEWS: five percentiles per occupation",
+    "salaryBody": "The reported wage ranges overlap. Roofers’ estimates are higher at every matched percentile, yet the painter 75th percentile of $29.65 an hour is above the roofer median of $26.65. At the 10th, 25th, 50th, 75th and 90th percentiles, painters are at $18.00, $21.46, $23.75, $29.65 and $37.89 an hour and $37,440, $44,640, $49,400, $61,660 and $78,810 annually. Roofers are at $18.01, $22.24, $26.65, $31.44 and $39.29 an hour and $37,460, $46,260, $55,440, $65,390 and $81,720 annually. These are separate detailed U.S. employee series with a common survey period and common units. The $2.90 hourly and $6,040 annual median differences describe the national estimates. OEWS uses straight-time gross wages and excludes self-employment, overtime, shift differentials and employer-paid benefit costs.\n\nA public painting classification can state pay by the month. The California Painter I examination bulletin lists $4,786 to $6,045 per month for its class. It is a classification range. An Albany commercial roofer opening uses an hourly wage, with a posted minimum of $20 per hour at the time checked, and identifies travel, occasional weekends and possible overtime separately. The Oregon and Southwest Washington sponsor publishes apprentice pay steps based on hours completed. Count only premiums earned under written terms.\n\nFor two simulated hourly offers in one commuting market, painting at $29 for 1,800 paid straight-time hours gives $52,200. Subtract $1,800 in unreimbursed work costs and the amount is $50,400 before taxes and benefits. Roofing at $32 for 1,630 paid straight-time hours gives $52,160. Subtract $2,600 in unreimbursed work costs and the amount is $49,560, or $840 less in this exercise. Use written paid hours, travel reimbursements and cancellation terms. For later years, record apprentice raises and net training costs.",
+    "certs": [
+      {
+        "name": "Painter entry training and public-class eligibility",
+        "officialScope": "Painting has on-the-job and apprenticeship entry routes. California’s Painter I exam accepts a recognized apprenticeship or four years of defined varied experience. An approved community-college credential can substitute for two years on the experience route under the named bulletin.",
+        "workplaceBoundary": "The California exam is a civil-service eligibility process for one class. Commercial or residential employers may hire on different terms and set their own progression. A public class title does not establish that there is a vacancy.",
+        "verificationTips": "Confirm the classification and exact accepted experience before scheduling an exam. For an apprentice or helper offer, ask what is paid in the first training period and which core work the trainee will get to see.",
+        "officialLinks": [
+          {
+            "label": "California Painter I exam and minimum qualifications",
+            "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=2916"
+          },
+          {
+            "label": "BLS Painter training",
+            "href": "https://www.bls.gov/ooh/construction-and-extraction/painters-construction-and-maintenance.htm"
+          },
+          {
+            "label": "California public facilities duty statement",
+            "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=34116511&name=388-093-6526-001.pdf#page=1"
+          }
+        ]
+      },
+      {
+        "name": "Roofing apprenticeship and employer qualification",
+        "officialScope": "Registered apprenticeship is a training route. The Oregon and Southwest Washington sponsor lists a 4,000-hour term and requires age 18 or older plus a diploma, GED or qualifying WorkKeys credential. San Diego’s published Roofer class gives a three-year state-accredited apprenticeship or three years of journey-level experience as alternative guides.",
+        "workplaceBoundary": "The sponsor decides access to its program and a public employer decides eligibility for its opening. Where a project involves a permit, the permitting authority’s decision remains separate from either the individual’s training or the employer’s offer.",
+        "verificationTips": "Read the actual sponsor and employer documents for dates, accepted education and experience, and first paid assignment. A helper role with foreman direction can have a different threshold from a municipal journey assignment.",
+        "officialLinks": [
+          {
+            "label": "Oregon and Southwest Washington sponsor standards",
+            "href": "https://www.oregon.gov/boli/apprenticeship/Standards/1050_0480.0.pdf#page=21"
+          },
+          {
+            "label": "San Diego Roofer class",
+            "href": "https://www.sandiego.gov/sites/default/files/legacy/empopp/pdf/classspecs/Roofer.pdf#page=1"
+          },
+          {
+            "label": "BLS Roofer training",
+            "href": "https://www.bls.gov/ooh/construction-and-extraction/roofers.htm"
+          }
+        ]
+      },
+      {
+        "name": "Project safety training and federal lead-renovation scope",
+        "officialScope": "OSHA describes Outreach as a voluntary education program separate from hazard-specific training required by applicable standards. EPA’s Renovation, Repair and Painting rule addresses covered work that disturbs painted surfaces in pre-1978 housing and child-occupied facilities, distinguishing certified firms and certified renovators.",
+        "workplaceBoundary": "A course card, a renovator’s training and the employer’s or firm’s authorization cover different questions. The project facts and governing program determine where a requirement applies. These facts do not confer authority to clear a site or close a permit.",
+        "verificationTips": "Ask who checks project coverage, verifies the employer or firm’s credential, and handles a safety question about the assigned surface. Raise any ambiguity with the designated supervisor.",
+        "officialLinks": [
+          {
+            "label": "OSHA Outreach overview",
+            "href": "https://www.osha.gov/training/outreach/overview"
+          },
+          {
+            "label": "EPA RRP rule and program scope",
+            "href": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program-rules"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Separate the tasks you want to learn from the schedule you can accept",
+    "summary": "Pick a skill to learn and a work condition to confirm.",
+    "skillsHeading": "Skills to look for in a training assignment",
+    "skillsOptions": [
+      {
+        "id": "room",
+        "label": "Trace a finish to the right surface",
+        "summary": "Check whether you get to connect the work order and color reference to a named room or feature and carry the resulting issue into review.",
+        "interviewQuestions": [
+          "Would I maintain a room-based record or only receive a list of tasks for the day?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "roof-area",
+        "label": "Trace each roof note to its work area",
+        "summary": "A service note becomes useful when the next reader can identify the section it describes and what prior evidence it uses.",
+        "interviewQuestions": [
+          "How does the foreman show me the difference between a crew update and a separate reviewer response?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "status",
+        "label": "Give a clear status handoff",
+        "summary": "Practice explaining what evidence is present, who owns the pending decision and what happens to the record after approval.",
+        "interviewQuestions": [
+          "Can I see an example of an anonymized work-order handoff that reached the next role?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Work settings to compare before you accept",
+    "conditionsOptions": [
+      {
+        "id": "site",
+        "label": "A defined set of buildings or changes of site",
+        "summary": "A fixed facilities assignment may still include both interior and exterior work. A contract crew may move when a project or phase ends.",
+        "interviewQuestions": [
+          "Which places count as my normal base, and how much time in the role is at each?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "weather",
+        "label": "Weather days, travel and weekends",
+        "summary": "Published commercial assignments can carry travel or weekend work and the handbook describes weather interruptions. Ask what that means for your calendar and paycheck at this employer.",
+        "interviewQuestions": [
+          "When work is moved, am I reassigned, offered paid time, or left with fewer hours?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "physical",
+        "label": "Physical demands on the actual projects",
+        "summary": "Compare the duration of reaching, kneeling, climbing and lifting in a representative assignment. Names alone do not tell you which demands you experience most.",
+        "interviewQuestions": [
+          "What is a realistic first month for someone on this crew, and who supervises the tasks I have not done before?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What paperwork can I see at an entry assignment, and who returns it with feedback?",
+      "Who approves an open item and what authorization is required before the official status changes?",
+      "What are the written base pay, paid hours, premiums, travel costs and change-of-site terms?"
+    ],
+    "crossTrackNote": "Compare the continuity of a given maintenance assignment with the changing sites of a service route.",
+    "offlinePrintHint": "On paper, mark one task you want to learn and one condition you need to confirm. Bring one question from each column to the next employer conversation."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute paper trial: what can the next reviewer act on?",
+    "summary": "Spend five minutes on one simulated status note. Use the desk card. The public records are optional examples.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Optional examples of real records: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Santa Clara room closeout exhibit",
+        "href": "https://santaclara.courts.ca.gov/system/files/general/rfp-31524c-2023205-department-26-type-2.pdf#page=2",
+        "note": "Page 2 identifies issues by room or space and by major item."
+      },
+      {
+        "label": "Seattle roof replacement affidavit",
+        "href": "https://www.seattle.gov/documents/Departments/SDCI/Forms/RoofReplacementAffidavit.pdf#page=1",
+        "note": "Page 1 identifies a project address and permit reference."
+      }
+    ],
+    "factSummaryHeading": "Tuesday at 14:45 local time, paper records only: ",
+    "factSummary": "A. Finish exception register FX9, revision 4. Count entries that match room K and include a dated color-reference response for revision 4. Entries list room, revision and Tuesday response time. C11: K, 4, 10:10. C12: M, 4, 10:20. C13: K, 3, 10:30. C14: K, 4, undated. C15: K, 4, 11:05. Finish lead Omar approves the status note. Assigned records clerk Nelle files it after approval. Owner acceptance is unknown.\n\nB. Roof review index RV6, revision 2. Count entries for roof area East with a dated reviewer response. Entries list area and Tuesday response time. H21: East, 09:15. H22: East, request only. H23: West, 10:40. H24: East, undated. Roof lead Vera approves the status note. After approval, the assigned project clerk Ivo enters it in the record. Whether the permit will close is unknown.",
+    "taskA": {
+      "title": "A. Route the room-finish exceptions",
+      "instruction": "Report qualifying finish entries out of all listed entries and explain exclusions. Ask for approval of the note only and identify the recorder and unknown outcome."
+    },
+    "taskB": {
+      "title": "B. Route the roof review record",
+      "instruction": "Report qualifying roof entries out of all listed entries and explain exclusions. Ask for approval of the note only and identify the recorder and unknown outcome."
+    },
+    "rubricTitle": "Check the note before comparing it with the sample",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Pass by meeting both shared checks and both checks for the one track you chose.",
+    "rubricItems": [
+      "Common: State time, register and revision, qualifying count, full count and unit.",
+      "Common: Distinguish approver, recorder after approval and open decision.",
+      "Track A: Identify qualifying entries and explain each exclusion.",
+      "Track A: Limit the approval request to the finish status note.",
+      "Track B: Identify qualifying entries and explain each exclusion.",
+      "Track B: Limit the approval request to the roof status note."
+    ],
+    "sampleAnswerALabel": "Sample room-finish note: ",
+    "sampleAnswerA": "At 14:45 local time Tuesday, FX9 revision 4 has two qualifying entries out of five listed. The dated answers at C11 and C15 refer to both room K and the current revision. C12 refers to room M, C13 to revision 3, and C14 omits the response date. Please ask finish lead Omar to approve only this status note. Once Omar signs off on the note, Nelle is the assigned records clerk who files it. There is no evidence of owner acceptance.",
+    "sampleAnswerBLabel": "Sample roof status note: ",
+    "sampleAnswerB": "At 14:45 local time Tuesday, RV6 revision 2 has one qualifying entry out of four listed. H21 is for East and has a dated reviewer response. H22 contains only a request, H23 has a response for West, and H24 lacks a response date. Please ask roof lead Vera to approve this status note alone. Assigned project clerk Ivo records it after approval. Permit closure remains unknown."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks at a desk",
+    "title": "Build a facilities finish or roof records portfolio",
+    "summary": "Use simulated building records. The named public documents provide examples of the record format, and the following prompts give each paper task its inputs. Take no action at a building or on a permit.",
+    "tracks": [
+      {
+        "id": "painting",
+        "title": "Room-finish records",
+        "badge": "Painter track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the Santa Clara closeout exhibit’s room-by-room organization. Invent two rooms, one finish reference per room and three work-order entries. Create a room finish schedule and mark the one entry you deliberately leave without a room match. A reviewer should be able to resolve the other two to distinct scheduled items."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Invent an initial color reference and a later proposed replacement for one room. Produce a one-page change history with two dates and a recipient. Keep the proposed entry open until there is a signed response. A reader should be able to tell which reference can be used in the current work order."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the Procore public workflow as terminology context. Make a paper punch list with two reported corrections and one approved status. Show each work-order ID, reported date and reviewer. The final list should identify one item ready for review without either assigning the reviewer’s conclusion or changing the reported date."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Invent two final room records from different dates, a reviewer statement for one room and an open owner question for the other. Write an end-of-job handoff with all three references and one line saying who acts next. Check that the handoff’s open question is traceable to one room and can’t be confused with the first reviewer statement."
+          }
+        ]
+      },
+      {
+        "id": "roofing",
+        "title": "Roof area and review records",
+        "badge": "Roofer track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the Seattle roof replacement affidavit for document fields only. Invent a building address, two roof area labels and one permit reference. Draw a simple two-area index on paper and place one work order beside each area. A reader should be able to match each work order to one area by its label."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create three dated notes for simulated roof items in two areas: a crew report, a reviewer response and a request with no recorded answer. Build an evidence table with date, area and issuing role. Verify that the unanswered request remains open without any fabricated visit date."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Invent two screenshots as handwritten mock records, one showing a request received and the other showing a separate reviewer response recorded. Write a one-page permit evidence index and identify exactly what each record can establish. Include the source role for each and identify one missing closure record."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Produce a paper customer handoff for two imaginary service visits at a facility. Start with one service note per area, one unresolved scope question and a separately documented review result. Add an accountable recipient for the unresolved question. All four pieces must be locatable by reference, and neither service note should read as a regulatory approval."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Choose the next step",
+    "summary": "Use the tool that answers your current question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "Explore",
+        "tone": "roleA",
+        "title": "See which working activities appeal to you",
+        "description": "Compare activity preferences before narrowing your list of building trades.",
+        "purposeHint": "Start here if you still have several broad occupations in mind.",
+        "ctaLabel": "Open the Holland test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "work-style",
+        "badge": "Conditions",
+        "meta": "Compare",
+        "tone": "roleB",
+        "title": "Check whether the working week fits",
+        "description": "Compare your preferences for a fixed workplace, changing sites and coordination with a crew.",
+        "purposeHint": "Use when both trades appeal but their settings differ.",
+        "ctaLabel": "Open the work-style test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Shortlist",
+        "meta": "Two roles",
+        "tone": "neutral",
+        "title": "Compare another trade with the one you favor",
+        "description": "Put a facilities role or a different specialty trade beside one of these.",
+        "purposeHint": "Use if your shortlist now includes a different title.",
+        "ctaLabel": "Compare two careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview",
+        "meta": "Record",
+        "tone": "accent",
+        "title": "Keep the evidence you want from a posting",
+        "description": "Record the expected work areas, review responsibility, paid hours and training grade in one place.",
+        "purposeHint": "Use before speaking to a contractor or training sponsor.",
+        "ctaLabel": "Open the career worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the full occupational profiles",
+    "profileLinks": [
+      {
+        "label": "Construction and Maintenance Painters",
+        "href": "/en/career/jobs/painters-construction-and-maintenance"
+      },
+      {
+        "label": "Roofers",
+        "href": "/en/career/jobs/roofers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the difference between a construction painter and a roofer?",
+      "answer": "A construction painter delivers work on specified painted or coated surfaces. A roofer installs, maintains or repairs a defined part of a building’s roof. Both may work at the same site and both can have exterior assignments, so ask what surface, crew and output are named in the work order. A roofing class that includes some roof coatings still has a roof-centered scope, while a facilities painter may work on many types of surfaces."
+    },
+    {
+      "id": "entry",
+      "question": "Can I start in either trade before completing a full apprenticeship?",
+      "answer": "Some employers hire into on-the-job roles while others recruit for registered apprenticeships or journey classifications. One commercial roofer example describes experience as preferred and includes foreman direction. A government painting exam can have a separate experience threshold. Before paying for a course, compare a paid helper’s actual assignments with the eligibility conditions of the future job you want."
+    },
+    {
+      "id": "pay",
+      "question": "Which terms make painting and roofing offers comparable?",
+      "answer": "Compare base rate, premium rules, guaranteed paid hours and work costs on the same calendar. Check whether responsibility for facility work orders or progression to a roofing apprentice step is reflected in the actual classification or raise policy. A role that only moves supplies might pay you while giving little exposure to finish closeout or roof-area service records. In the same labor market, a written $2.25 premium for one eligible eight-hour assignment each week for 40 weeks adds $720 gross. Count eligible assignments only and verify how changes in travel and schedule affect the paid calendar."
+    },
+    {
+      "id": "conditions",
+      "question": "Is painting always indoors and roofing always harder to schedule?",
+      "answer": "Painting can be indoors, outdoors or a mix, and roofing work is exposed to weather. A painting job on bridges or tall buildings can also involve height. Your actual schedule depends on the employer’s site mix, travel calendar and how it handles interruptions. Ask for the reporting locations on a recent ordinary week and how your pay would change if a workday were moved."
+    },
+    {
+      "id": "acceptance",
+      "question": "Does a contractor’s ready-for-review status mean the job is accepted?",
+      "answer": "Ready for review means that a correction was presented for review. In a configured punch list, review and closure can belong to different roles. A roof permit can have its own record. Check whose decision is actually recorded."
+    },
+    {
+      "id": "automation",
+      "question": "What can punch-list software track in 2026?",
+      "answer": "Current punch-list software can assign items, show who marked them ready for review and retain a history of changes. Procore documents separate review, resolution and closure statuses, with closure rights tied to assigned roles in its configured workflow. A reviewer still has to decide whether the supporting evidence matches the actual work. An automatically routed task or status badge supplies no independent evidence about the surface or the permit."
+    },
+    {
+      "id": "path",
+      "question": "Can facilities maintenance help me find the trade I prefer?",
+      "answer": "Facilities maintenance can help if you get recurring assignments with feedback. In painting, look for experience with reference finishes and work orders. In roofing, look for supervised assignments tied to a defined area. Ask what the crew lead reviews with a new worker."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "U.S. occupation definitions and settings",
+      "links": [
+        {
+          "label": "O*NET construction and maintenance painters",
+          "href": "https://www.onetonline.org/link/summary/47-2141.00"
+        },
+        {
+          "label": "O*NET roofers",
+          "href": "https://www.onetonline.org/link/summary/47-2181.00"
+        },
+        {
+          "label": "BLS outlook for painters",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/painters-construction-and-maintenance.htm"
+        },
+        {
+          "label": "BLS outlook for roofers",
+          "href": "https://www.bls.gov/ooh/construction-and-extraction/roofers.htm"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "May 2025 employee wage tables",
+      "links": [
+        {
+          "label": "Painters national percentiles",
+          "href": "https://www.onetonline.org/link/localwages/47-2141.00"
+        },
+        {
+          "label": "Roofers national percentiles",
+          "href": "https://www.onetonline.org/link/localwages/47-2181.00"
+        },
+        {
+          "label": "BLS employment coverage and wage definitions",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "entry",
+      "title": "Hiring, credentials and training examples",
+      "links": [
+        {
+          "label": "California CHP Painter I duties",
+          "href": "https://calcareers.ca.gov/CalHrPublic/FileDownload.aspx?aid=34116511&name=388-093-6526-001.pdf#page=1"
+        },
+        {
+          "label": "California Painter I exam",
+          "href": "https://calcareers.ca.gov/CalHrPublic/Exams/ExamBulletin.aspx?ExamControlId=2916"
+        },
+        {
+          "label": "Albany commercial roofer example",
+          "href": "https://centimark.applytojob.com/apply/UEUy14WANa/Roofer-Laborer"
+        },
+        {
+          "label": "Oregon and Southwest Washington roofer apprenticeship",
+          "href": "https://www.oregon.gov/boli/apprenticeship/Standards/1050_0480.0.pdf#page=21"
+        },
+        {
+          "label": "San Diego Roofer class",
+          "href": "https://www.sandiego.gov/sites/default/files/legacy/empopp/pdf/classspecs/Roofer.pdf#page=1"
+        },
+        {
+          "label": "EPA lead-renovation rule",
+          "href": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program-rules"
+        },
+        {
+          "label": "OSHA Outreach overview",
+          "href": "https://www.osha.gov/training/outreach/overview"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Contract and municipal document examples",
+      "links": [
+        {
+          "label": "Santa Clara room closeout exhibit",
+          "href": "https://santaclara.courts.ca.gov/system/files/general/rfp-31524c-2023205-department-26-type-2.pdf#page=2"
+        },
+        {
+          "label": "TxDOT substantial completion record",
+          "href": "https://ftp.txdot.gov/plans/Facilities/2022/08%20August/RFC%20011859-22-02%20Renovation%2C%20Sherman%20AEM/011859-22-02-specs.pdf#page=77"
+        },
+        {
+          "label": "Seattle roof replacement affidavit",
+          "href": "https://www.seattle.gov/documents/Departments/SDCI/Forms/RoofReplacementAffidavit.pdf#page=1"
+        },
+        {
+          "label": "Procore Punch List workflow and role states",
+          "href": "https://support.procore.com/faq/what-is-the-punch-list-work-flow"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,544 @@
+{
+  "pairId": "special-education-teachers-kindergarten-vs-teaching-assistants-special-education",
+  "locale": "en",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "title": "Kindergarten Special Education Teacher vs. Teaching Assistant: Who Plans the Lesson and Who Supports It?",
+  "shortTitle": "Kindergarten Special Education Teacher vs. Teaching Assistant",
+  "description": "Compare U.S. kindergarten special education teachers and special education teaching assistants by classroom work, credentials, school pay and responsibility for records.",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": false
+  },
+  "hero": {
+    "directAnswer": "At the kindergarten reading table, the special education teacher plans how to make the lesson accessible. The teaching assistant helps a small group use the materials and tells the teacher what they observed. Choose teaching if you want to design instruction, review evidence over time and work with families and the individualized education program (IEP) team. Choose an assistant role if you prefer direct support during activities, using the teacher’s assigned approach and handing off clear notes. Special education teaching assistants can also work beyond kindergarten.",
+    "roleA": {
+      "badgeTitle": "Design and teach adapted lessons",
+      "riasecLabel": "Holland SIC",
+      "aliases": "Kindergarten SPED Teacher, Special Education Kindergarten Teacher, Special Education Inclusion Teacher",
+      "keywords": "Adapted lesson plan, IEP team, progress summary"
+    },
+    "roleB": {
+      "badgeTitle": "Support instruction and log observations",
+      "riasecLabel": "Holland SCA",
+      "aliases": "Paraeducator, Special Education Paraprofessional, Special Education Aide",
+      "keywords": "Visual schedule, materials, observation log"
+    },
+    "interviewBoundaryTitle": "Ask how the school divides a lesson and its follow-up",
+    "interviewBoundaryQuestions": [
+      "How is the teacher’s time divided between direct instruction, co-planning, progress reports and work with the IEP team?",
+      "What small-group or classroom routines would I support, what would I record, and when would I review the notes with my supervising teacher?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe which work activities may interest you. Qualification, classroom skill and responsibility for school decisions need separate evidence."
+  },
+  "topology": {
+    "title": "Follow a lesson from planning to classroom feedback",
+    "summary": "The teacher prepares instruction and evaluates the evidence. The assistant’s observations help the teacher see how assigned activities went.",
+    "ariaLabel": "Three steps for planning kindergarten special education and three steps for supporting instruction",
+    "leftZoneTitle": "Kindergarten special education teacher",
+    "leftSteps": [
+      {
+        "title": "Plan for a lesson and routine",
+        "detail": "Choose an instructional approach and prepare accessible materials that fit the current program. Coordinate with the kindergarten teacher when the lesson occurs in a shared classroom."
+      },
+      {
+        "title": "Teach and collect evidence",
+        "detail": "Provide specially designed instruction. Maintain progress records and compare observations across opportunities as part of reviewing what the lesson accomplished."
+      },
+      {
+        "title": "Communicate and review",
+        "detail": "Prepare progress information and raise issues that need discussion with the family or team. An IEP change follows the school’s formal process."
+      }
+    ],
+    "centerZoneTitle": "One classroom activity",
+    "upperBridge": {
+      "title": "What the assistant receives",
+      "line1": "An assigned activity and current materials",
+      "line2": "The observation the teacher wants recorded"
+    },
+    "lowerBridge": {
+      "title": "What the teacher receives",
+      "line1": "An observation log with its context",
+      "line2": "An open question if evidence is missing"
+    },
+    "rightZoneTitle": "Special education teaching assistant",
+    "rightSteps": [
+      {
+        "title": "Prepare the materials",
+        "detail": "Check what the teacher assigned and which materials and visual schedule belong to the activity. Ask for direction if two copies differ."
+      },
+      {
+        "title": "Help students participate",
+        "detail": "Reinforce the teacher’s instruction in the assigned group, or work one-on-one as directed. Make the kind of observation the teacher asked you to capture."
+      },
+      {
+        "title": "Report what you observed",
+        "detail": "Label the activity and time so the teacher can use the observation. Refer gaps to the supervising teacher and use the records process for any correction."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work inside the classroom and after it",
+    "summary": "Start with the work products, work settings, materials and demands. Expand for decision authority, entry and growth.",
+    "roleAColumn": "Kindergarten Special Education Teachers",
+    "roleBColumn": "Special Education Teaching Assistants",
+    "expandButtonLabel": "Show three more rows on decision authority, entry and growth",
+    "collapseButtonLabel": "Hide decision authority, entry and growth",
+    "rows": [
+      {
+        "id": "outputs",
+        "dimension": "What your work produces",
+        "roleA": "An adapted lesson, direct instruction and a progress summary the teacher can explain to colleagues and families. The kindergarten teacher may plan with other staff and contribute curriculum and progress evidence to the IEP team.",
+        "roleB": "Materials ready for an assigned activity, supervised reinforcement with an individual or small group, and an observation log the teacher can follow. The assistant may also support everyday classroom routines and participation.",
+        "defaultVisible": true
+      },
+      {
+        "id": "where",
+        "dimension": "Where the assignment sits",
+        "roleA": "The role focuses on kindergarten. Public school districts may assign special education teachers to a classroom, resource service or a setting where they share instruction with a general education teacher. Check the grade range and assignment in the vacancy.",
+        "roleB": "Special education assistant roles span preschool through secondary school. A vacancy may specify one classroom or support across groups. Ask who sets the schedule, which activities are instructional and when the supervising teacher is available.",
+        "defaultVisible": true
+      },
+      {
+        "id": "materials",
+        "dimension": "Tools and materials",
+        "roleA": "Adapted lesson plans, visual schedules, hands-on learning materials, progress monitoring records and the school’s authorized IEP record help the teacher connect instruction to the current plan.",
+        "roleB": "The assistant may use the teacher’s visual schedule, prepared learning materials and an observation sheet or approved log. Use labels and dates that let the teacher connect the observation with what was assigned.",
+        "defaultVisible": true
+      },
+      {
+        "id": "demands",
+        "dimension": "What can wear you down",
+        "roleA": "Planning, progress records and meetings with families or specialists can extend beyond teaching hours. The demands of direct instruction and coordinating case work can fall on the same day. Ask how much planning and meeting time the schedule allows.",
+        "roleB": "Assignments can involve frequent transitions and hands-on support. Some include help with daily routines, with duties and training defined by the school. A part-time or school-year appointment matters if you need steady year-round paid hours.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Who decides on instruction and records",
+        "roleA": "The teacher decides day-to-day instruction within the assignment and contributes to the IEP team. The team includes family and school participants under the federal framework. An individual educator cannot unilaterally clear a formal change.",
+        "roleB": "The assistant provides assigned support with supervision, passes on observations and asks the teacher to review discrepancies. A log entry can record a student’s response to an activity. It does not itself revise a goal, service or placement.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and preparation",
+        "roleA": "BLS describes a bachelor’s degree or higher and state licensure or certification for public school special education teachers. Teacher preparation commonly includes supervised student teaching. California’s Preliminary Education Specialist route requires a degree and an approved preparation program, among other criteria.",
+        "roleB": "BLS describes at least two years of college coursework as typical for the broad teacher assistant group. New York’s Initial certificate accepts a high school diploma or equivalent as the education threshold and separately requires an accepted assessment and workshops; the district may screen for additional qualifications.",
+        "defaultVisible": false
+      },
+      {
+        "id": "growth",
+        "dimension": "How the work can change over time",
+        "roleA": "A school may assign a new special education teacher a mentor, a different mix of instructional settings or additional coordination duties. Check whether approved coursework, experience or added responsibilities count in the employer’s salary or work assignment system.",
+        "roleB": "An experienced assistant may take on more complex assigned instructional support or seek a further credential. Moving to a licensed teaching role requires a separate teacher preparation and certification path. Ask which work counts toward advancement under the district’s rules.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Simulated handoff: an old observation form reaches the classroom",
+    "summary": "A public kindergarten classroom is finishing a small-group activity. The special education teacher is preparing a progress discussion and expects to receive observations from the classroom team. The teaching assistant notices that the papers gathered after the activity include two versions of an observation form. The older form used a different activity label. Keeping the labels straight matters because the teacher needs to know which classroom activity the notes actually describe.",
+    "triggerLabel": "Two forms appear in the same folder: ",
+    "triggerBody": "The teacher has the current instructions for the small-group activity. The assistant has a set of notes labeled with the current activity and a second sheet that lacks a session date. The school folder shows when the current form was released, but the second sheet has no identifying source. The teacher has a progress summary in draft. A colleague asks whether both sheets are ready to use.",
+    "triggerCaveat": "This is a simulated records review. The papers contain no student information, findings, or change to an individualized education program.",
+    "rows": [
+      {
+        "stage": "Document the limits of the progress summary",
+        "roleLabel": "Kindergarten special education teacher",
+        "tone": "roleA",
+        "verifiedFacts": "The current activity instructions are available. The labeled notes provide a source the teacher can review. The second sheet does not have enough context to carry the same weight.",
+        "openGaps": "The teacher cannot establish what the second sheet describes or whether any portion belongs in the draft summary. The handoff gives no evidence about outcomes that the teacher can report.",
+        "actionAndApproval": "The teacher keeps the summary in draft, flags the unidentified sheet, and asks for its original context. The designated records staff file the reviewed summary after approval under the school’s local process. Any question about changing a program goes through the school’s IEP process."
+      },
+      {
+        "stage": "Submit observations with their source",
+        "roleLabel": "Special education teaching assistant",
+        "tone": "roleB",
+        "verifiedFacts": "There are two different sheets. The assistant can identify the current activity and the notes tied to it, and can identify which form is missing the session date.",
+        "openGaps": "The assistant cannot confirm when the incomplete sheet was created or attribute it to the activity. Its content remains unresolved.",
+        "actionAndApproval": "The assistant labels the notes they can trace and reports the missing date to the supervising teacher. If that teacher confirms the source and approves a correction, the assistant makes the authorized log update and retains the original entry according to the school’s process."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When is the record ready for use?",
+    "recoveryAcceptanceCriteria": "Each observation used in the reviewed summary has a traceable activity and source. The summary is filed only after the designated review, and any remaining uncertainty is visible. The classroom team continues from the current program unless a separately authorized change is communicated.",
+    "defenseLayerNote": "The assistant’s note is a record of observation. The teacher reviews what it supports before it becomes evidence in a progress summary."
+  },
+  "payAndCerts": {
+    "title": "Read the annual wage data with the school calendar in view",
+    "summary": "The national figures describe broader employee groups. For a school job, the pay schedule and number of paid days help explain what you would actually earn.",
+    "salaryHeading": "May 2025 U.S. annual wage estimates for two broader groups",
+    "salaryBody": "The upper end of the broad teaching assistant wage series reaches the lower end of the teacher series. These are May 2025 national OEWS straight-time gross annual employee wage estimates, shown at the 10th, 25th, 50th, 75th and 90th percentiles. Special Education Teachers, Kindergarten and Elementary School: $49,350, $59,710, $65,120, $80,280 and $103,010. Teaching Assistants, Except Postsecondary: $27,150, $31,060, $36,780, $45,360 and $50,040. The release, market and units match. Each group includes more than the role on this page, so there is no exact job-to-job gap. The published rows are annual only, and exclude overtime premiums and benefits.\n\nA public school teacher’s annual contract can place them on a salary step with credit for qualifying experience or education. A teaching assistant may be paid under a separate schedule according to the job title, appointment, credited service and, in some districts, college credits. New York City’s published union schedules illustrate differentials and longevity provisions. Check where your district lists compensation for work outside the regular appointment, such as a separate summer or extended-day position.\n\nIn the same district, put the actual base pay for each written appointment alongside paid days and scheduled weekly hours. Separate extra assignments, benefits and commute or childcare costs. Use the actual first-year offer for the assistant and subtract teacher preparation costs, such as net tuition, exam fees, borrowing and any earnings forgone during student teaching, when modeling the teaching route. For year five use the next step or classification you can document, and price a second version in which the expected advancement takes longer.",
+    "certs": [
+      {
+        "name": "Public school teaching credential and assignment",
+        "officialScope": "BLS describes a bachelor’s degree or higher and a state credential for public school special education teachers. California’s preliminary Education Specialist Instruction Credential route for teachers prepared in California includes a degree and a Commission-approved program. The state’s listed mild to moderate and extensive support authorizations can include kindergarten.",
+        "workplaceBoundary": "The district matches the credential’s grade and specialty scope to the assignment. California publishes separate requirements for educators prepared outside the United States. Being hired and serving in an authorized teaching assignment are separate from the IEP team’s responsibilities.",
+        "verificationTips": "Ask the district to confirm the credential and specialty for its vacancy and ask the preparation sponsor to explain how degree, supervised experience and other requirements would be met.",
+        "officialLinks": [
+          {
+            "label": "California credential for teachers prepared in California",
+            "href": "https://www.ctc.ca.gov/credentials/leaflets/cl-808ca/"
+          },
+          {
+            "label": "California credential for educators prepared outside the United States",
+            "href": "https://www.ctc.ca.gov/credentials/leaflets/cl-872/"
+          },
+          {
+            "label": "BLS special education teacher preparation",
+            "href": "https://www.bls.gov/ooh/education-training-and-library/special-education-teachers.htm"
+          }
+        ]
+      },
+      {
+        "name": "New York Initial Teaching Assistant certificate",
+        "officialScope": "New York’s Initial Teaching Assistant certificate is the entry credential for new applicants. NYSED lists a high school diploma or equivalent, a passing score on an accepted exam, required workshops and an application. The state also accepts qualifying college degree documentation for the education requirement.",
+        "workplaceBoundary": "The certificate is valid for five years and permits direct instructional services under a certified or licensed teacher’s general supervision. NYC Public Schools distinguishes this route from the previous Level I entry route. The role, school assignment and any additional hiring conditions still depend on the vacancy.",
+        "verificationTips": "Check NYSED for the exam options accepted at application and the workshop rules. Ask the district which certificate and any additional assignment requirements it checks for its special education assistant openings.",
+        "officialLinks": [
+          {
+            "label": "NYSED requirements for Initial TA",
+            "href": "https://www.nysed.gov/teaching-initiatives/initial-ta-certificate"
+          },
+          {
+            "label": "NYC Public Schools teaching assistant certificates",
+            "href": "https://www.schools.nyc.gov/careers/other-jobs-in-schools/paraprofessionals-and-substitute-paraprofessionals/paraprofessional-certification"
+          }
+        ]
+      },
+      {
+        "name": "Federal IEP team and paraprofessional supervision",
+        "officialScope": "Under IDEA’s federal regulations, the public agency ensures that the IEP team includes parents and required school participants, including the child’s special education teacher or, where appropriate, the child’s special education provider. The rules allow appropriately trained and supervised paraprofessionals to assist in accordance with state requirements.",
+        "workplaceBoundary": "An assistant can submit observations and deliver assigned support. A teacher can explain instructional evidence and participate in review. A formal change follows the applicable IEP process, including the defined written amendment route if the parent and public agency agree to use it.",
+        "verificationTips": "Ask the district how it assigns supervision, routes corrections and communicates an approved change to the people who deliver services.",
+        "officialLinks": [
+          {
+            "label": "IDEA IEP team members",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title34-vol2/xhtml/CFR-2025-title34-vol2-sec300-321.html"
+          },
+          {
+            "label": "IDEA development, review and revision",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title34-vol2/xhtml/CFR-2025-title34-vol2-sec300-324.html"
+          },
+          {
+            "label": "IDEA staffing and supervision",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title34-vol2/xhtml/CFR-2025-title34-vol2-sec300-156.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask two questions about the job behind the pay",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Kindergarten teacher schedule",
+        "question": "Which experience and graduate credits count at hire, and when is case coordination or family meeting time scheduled?"
+      },
+      {
+        "label": "Assistant appointment",
+        "question": "Which title and salary schedule apply, how many days are paid, and what time is set aside to meet with the supervising teacher?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check your classroom skills and the schedule separately",
+    "summary": "Pick specific examples for an interview. Use the working conditions questions to find out which offer you could sustain.",
+    "skillsHeading": "Skills you can discuss",
+    "skillsOptions": [
+      {
+        "id": "teacher",
+        "label": "Explain what informed a lesson",
+        "summary": "Describe how you would connect an adapted lesson to its purpose and choose evidence to review. Use a nonstudent example.",
+        "interviewQuestions": [
+          "How does the special education teacher plan with the kindergarten classroom teacher?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "assistant",
+        "label": "Write an observation someone else can use",
+        "summary": "Describe what happened in a practice activity with a clear time and context. Keep any interpretation separate from the observation itself.",
+        "interviewQuestions": [
+          "Which observation fields should a new assistant make sure to complete?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "team",
+        "label": "Refer a record issue to the right reviewer",
+        "summary": "Explain the difference between correcting a note, reviewing progress and taking a question to the IEP team.",
+        "interviewQuestions": [
+          "Where would I take a disagreement about what the record shows?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify in the vacancy",
+    "conditionsOptions": [
+      {
+        "id": "caseload",
+        "label": "Planning, family communication and meetings",
+        "summary": "A teaching job can combine direct lessons and paperwork on the same schedule. Confirm the time and support built into the week.",
+        "interviewQuestions": [
+          "Which time is protected for planning, progress reporting and contact with families?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "group",
+        "label": "Assignments and day-to-day supervision",
+        "summary": "An assistant may support one group or move among rooms. Compare how assignments are communicated and where supervised help is available.",
+        "interviewQuestions": [
+          "Who sets my daily assignment and checks my observations?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "calendar",
+        "label": "Paid days and schedule changes",
+        "summary": "Check the length of the school-year appointment, hours, benefits eligibility and separate summer options.",
+        "interviewQuestions": [
+          "Can I see the calendar and paid days for this job classification?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What is a first-month assignment, and who reviews it with the new employee?",
+      "What does the school provide for supervised training and planning time?"
+    ],
+    "crossTrackNote": "Direct work with children can be appealing in both roles. Compare the specific prep or observation work you would own and the schedule that comes with it.",
+    "offlinePrintHint": "Keep one training question and one paid-calendar question for the interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Simulated five-minute exercise: prepare a classroom records handoff",
+    "summary": "Choose one track and write three or four lines on paper. The public references explain the school records and supervision context. All the information needed for this check is below.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Public document references: ",
+    "publicLinks": [
+      {
+        "label": "New York State directions for the IEP form and progress reporting",
+        "href": "https://www.nysed.gov/special-education/general-directions-use-states-mandatory-individualized-education-program-iep-form"
+      },
+      {
+        "label": "NYC Public Schools guidance on supervised teaching assistant work",
+        "href": "https://www.schools.nyc.gov/careers/other-jobs-in-schools/paraprofessionals-and-substitute-paraprofessionals/paraprofessional-certification"
+      }
+    ],
+    "factSummaryHeading": "Paper packet: ",
+    "factSummary": "Paper packet H6, revision 2, at 2:40 p.m. local time. Four document lines. T1 is the released summary for the fall reporting window. T2 is a proposed replacement for T1 with no teacher approval. P1 is the reviewed small-group observation log for Monday. P2 is a draft correction to P1 that omits the activity window.\n\nT1 and P1 are current for this check. T2 and P2 remain open. In this simulation, the lead teacher reviews T2 and the designated records clerk files it only after approval. The supervising teacher reviews P2, and the assistant updates the observation log only after approval. The packet contains no evidence about student progress or changes to an IEP.",
+    "taskA": {
+      "title": "A. Review the progress summary packet",
+      "instruction": "Report the open count and current fall summary. Identify and route the replacement, leaving a clear line between approval and filing."
+    },
+    "taskB": {
+      "title": "B. Hand off the observation log",
+      "instruction": "Report the open count and current Monday log. Identify the missing field, who reviews the correction and who updates the record."
+    },
+    "rubricTitle": "Check your paper handoff",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Meet both common checks and both checks for your selected track.",
+    "rubricItems": [
+      "Both: Identify H6 revision 2 at 2:40 p.m. local time and two open document lines out of four.",
+      "Both: Leave student progress and IEP status unknown.",
+      "Track A: Keep T1 as the released fall summary and flag T2 as the pending replacement.",
+      "Track A: Route T2 to the lead teacher for approval and the records clerk for filing after approval.",
+      "Track B: Keep P1 as the reviewed Monday small-group log and flag the missing activity window on P2.",
+      "Track B: Refer the correction to the supervising teacher and identify the assistant as the updater after approval."
+    ],
+    "sampleAnswerALabel": "Progress summary sample: ",
+    "sampleAnswerA": "At 2:40 p.m. local time, H6 revision 2 has two open document lines out of four. The released fall summary remains T1. I mark the replacement named T2 as pending and refer it for the lead teacher’s decision. The designated records clerk files T2 after approval. I can pass along the document status. Any interpretation of student progress or information about a changed IEP remains unknown from the papers.",
+    "sampleAnswerBLabel": "Observation log sample: ",
+    "sampleAnswerB": "H6 revision 2 at 2:40 p.m. local time has two open document lines out of four. I retain P1, the reviewed Monday log from the small group. The correction marked P2 omits the activity window. I flag the omission for the supervising teacher and keep P1 in place. The assistant updates the log only after approval. These records describe paperwork status. They do not establish student progress or any change to the current IEP."
+  },
+  "tools": {
+    "title": "Choose a next step for your school career decision",
+    "summary": "Use the tool that answers your next question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Explore what interests you",
+        "description": "Compare your interest in teaching, guiding and organizing work with other kinds of activity.",
+        "purposeHint": "Use if you are still choosing among career fields.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work preferences",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Explore the workday you want",
+        "description": "Compare your preference for planning, direct support, collaboration and the setting.",
+        "purposeHint": "Use if education appeals to you and the two daily roles feel different.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Related occupations",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare a different school role",
+        "description": "Look up another pair if the actual vacancy is in general education or covers a different grade range.",
+        "purposeHint": "Use after checking the title and assigned age group.",
+        "ctaLabel": "Open career comparisons",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview preparation",
+        "meta": "Career worksheet",
+        "tone": "neutral",
+        "title": "Keep your school questions",
+        "description": "Save the credential, supervision and calendar questions you want to ask.",
+        "purposeHint": "Use before a call with a district or a preparation program.",
+        "ctaLabel": "Open the worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Kindergarten Special Education Teachers",
+        "href": "/en/career/jobs/special-education-teachers-kindergarten"
+      },
+      {
+        "label": "Special Education Teaching Assistants",
+        "href": "/en/career/jobs/teaching-assistants-special-education"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "difference",
+      "question": "What is the difference during a kindergarten lesson?",
+      "answer": "The special education teacher is responsible for the assigned adapted instruction and its instructional purpose. The teaching assistant may reinforce the lesson, support participation and keep objective notes under the teacher’s supervision. Look for direct teaching and progress review in the teacher description and assigned small-group or individual support in the assistant description."
+    },
+    {
+      "id": "where",
+      "question": "Does special education teaching assistant always mean working in kindergarten?",
+      "answer": "No. The occupation includes assistants working in preschool, elementary, middle and secondary settings. Ask whether the posted role follows a grade, a classroom or an assigned group. A kindergarten focus matters if you specifically want early classroom routines, close collaboration with a kindergarten teacher and young children’s learning activities."
+    },
+    {
+      "id": "change",
+      "question": "Can a teacher or assistant change an IEP on their own?",
+      "answer": "Both can bring useful evidence to a review. A teacher contributes as an educator, and an assistant can document assigned observations. The formal process can involve the IEP team or, after the annual meeting, a written amendment when the parent and public agency agree to that route. The classroom continues with the current plan until a change is authorized through the proper school process."
+    },
+    {
+      "id": "entry",
+      "question": "Can working as an assistant lead to a teacher job?",
+      "answer": "Classroom work can help you decide whether teaching is the next step. You still need the teacher education, preparation and state credential for a public school teaching appointment. Ask a preparation program whether previous experience can affect its fieldwork requirements and ask the district whether you can use a tuition or supervised employment pathway."
+    },
+    {
+      "id": "pay",
+      "question": "How can I compare a teacher and assistant offer in one district?",
+      "answer": "Start with guaranteed annual base pay or the written rate for the assistant’s paid days, then add approved differentials and separately paid assignments. Check the teacher’s step credit and whether coursework or length of service changes the assistant’s classification. Ask whether early duties include real lesson planning or supervised instructional support, even on a busy day of copying materials or organizing folders. Compare same-district appointments at a comparable career stage using paid days, weekly hours, benefits and commute cost."
+    },
+    {
+      "id": "software",
+      "question": "What can school software or AI help with in 2026?",
+      "answer": "Frontline’s service tracking software describes integrated progress tracking and reporting. An authorized school workflow can use software to organize dated entries and assemble a draft report from verified records. A teacher checks context and evidence before interpreting progress. An assistant follows the approved record process, and people with the designated responsibility make educational decisions. Keep student information in the school’s approved system."
+    },
+    {
+      "id": "privacy",
+      "question": "Can I use a student progress record as an interview work sample?",
+      "answer": "Use a simulated sample that shows the workflow without any student information. A teacher applicant can show how they would organize lesson and progress evidence, and an assistant applicant can show a clean observation handoff. This lets interviewers ask about the work without reviewing anyone’s private records."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "work",
+      "title": "U.S. occupations and preparation",
+      "links": [
+        {
+          "label": "O*NET Special Education Teachers, Kindergarten",
+          "href": "https://www.onetonline.org/link/summary/25-2055.00"
+        },
+        {
+          "label": "O*NET Teaching Assistants, Special Education",
+          "href": "https://www.onetonline.org/link/summary/25-9043.00"
+        },
+        {
+          "label": "BLS Special Education Teachers",
+          "href": "https://www.bls.gov/ooh/education-training-and-library/special-education-teachers.htm"
+        },
+        {
+          "label": "BLS Teacher Assistants",
+          "href": "https://www.bls.gov/ooh/education-training-and-library/teacher-assistants.htm"
+        },
+        {
+          "label": "California credential for teachers prepared in California",
+          "href": "https://www.ctc.ca.gov/credentials/leaflets/cl-808ca/"
+        },
+        {
+          "label": "California credential for educators prepared outside the U.S.",
+          "href": "https://www.ctc.ca.gov/credentials/leaflets/cl-872/"
+        },
+        {
+          "label": "New York State Initial Teaching Assistant certificate",
+          "href": "https://www.nysed.gov/teaching-initiatives/initial-ta-certificate"
+        },
+        {
+          "label": "NYC Public Schools certification",
+          "href": "https://www.schools.nyc.gov/careers/other-jobs-in-schools/paraprofessionals-and-substitute-paraprofessionals/paraprofessional-certification"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "National wage estimates and local pay examples",
+      "links": [
+        {
+          "label": "Special Education Teachers, Kindergarten and Elementary School wage data",
+          "href": "https://www.onetonline.org/link/localwages/25-2055.00"
+        },
+        {
+          "label": "Teaching Assistants, Except Postsecondary wage data",
+          "href": "https://www.onetonline.org/link/localwages/25-9043.00"
+        },
+        {
+          "label": "OEWS wage scope and technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "New York City union teacher salary step terms",
+          "href": "https://www.uft.org/new-york-teacher/you-should-know/know-your-rights/salary-steps-and-longevity"
+        },
+        {
+          "label": "New York City union paraprofessional salary schedule",
+          "href": "https://www.uft.org/your-rights/salary/doe-and-city-salary-schedules/para-salary-schedule"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "IEP review, supervision and documented practice",
+      "links": [
+        {
+          "label": "Federal IDEA IEP team rule",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title34-vol2/xhtml/CFR-2025-title34-vol2-sec300-321.html"
+        },
+        {
+          "label": "Federal IDEA development, review and revision rule",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title34-vol2/xhtml/CFR-2025-title34-vol2-sec300-324.html"
+        },
+        {
+          "label": "Federal IDEA paraprofessional qualifications",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title34-vol2/xhtml/CFR-2025-title34-vol2-sec300-156.html"
+        },
+        {
+          "label": "NYSED directions on IEP documentation and progress reporting",
+          "href": "https://www.nysed.gov/special-education/general-directions-use-states-mandatory-individualized-education-program-iep-form"
+        },
+        {
+          "label": "Frontline Education service tracking",
+          "href": "https://www.frontlineeducation.com/special-programs/special-ed-software/medicaid-reimbursement/service-tracking/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,573 @@
+{
+  "pairId": "timing-device-assemblers-and-adjusters-vs-watch-and-clock-repairers",
+  "locale": "en",
+  "title": "Timing Device Assemblers and Adjusters vs. Watch and Clock Repairers: Release New Units or Return a Repaired Item?",
+  "shortTitle": "Timing Device Assemblers and Adjusters vs. Watch and Clock Repairers",
+  "description": "Compare precision timing device production and watch or clock repair through U.S. training, wage ranges and bench records.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A production worker can hand over a batch of digital clock assemblies or new watch heads whose fit and timing checks are recorded. The work may involve small hand tools and test instruments. A repairer can hand back an individual customer's watch or clock, with a condition note, agreed service and a check of how the item performs. The repair bench might use a loupe and a watch timing instrument. Choose assembly if you want to meet a defined product standard repeatedly. Choose repair if you want to diagnose the history and condition of a particular item, then work within an agreed scope.",
+    "roleA": {
+      "badgeTitle": "Release verified new units",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Watch Assembler, Time Stamp Assembler",
+      "keywords": "Digital clock, quartz movement, assembly traveler, batch ID"
+    },
+    "roleB": {
+      "badgeTitle": "Diagnose and return an individual item",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Watch Technician, Watchmaker, Clock Repairer",
+      "keywords": "Bench loupe, timing instrument, service intake, revised estimate"
+    },
+    "interviewBoundaryTitle": "Ask what reaches your bench and what leaves it",
+    "interviewBoundaryQuestions": [
+      "Which products do I assemble or adjust, which checks do I record and who clears units for release?",
+      "Which items and repairs are in scope, and who confirms customer approval and final quality?"
+    ],
+    "riasecBoundaryNote": "Matching Holland letters describe shared practical and detailed interests. They cannot establish dexterity, equipment readiness or permission to accept an item or release production."
+  },
+  "topology": {
+    "title": "Follow the production lot and the customer's item",
+    "summary": "A production bench checks a documented specification across new units. A service bench uses evidence about one item, plus the work a customer agrees to pay for.",
+    "ariaLabel": "Three production handoff stages and three repair and return stages.",
+    "leftZoneTitle": "Production traveler and batch",
+    "rightZoneTitle": "Service file and customer approval",
+    "centerZoneTitle": "Item, observation and decision",
+    "upperBridge": {
+      "title": "At intake",
+      "line1": "Identify the unit and version",
+      "line2": "Record the actual item and request"
+    },
+    "lowerBridge": {
+      "title": "At release",
+      "line1": "State what passed the assigned check",
+      "line2": "Keep the authorization and return record traceable"
+    },
+    "leftSteps": [
+      {
+        "title": "Identify the new assembly",
+        "detail": "Match the unit or batch ID to the work order and production revision. The assembly traveler records which checks are expected for that specific product."
+      },
+      {
+        "title": "Record the checked values and exceptions",
+        "detail": "Timekeeping, fit or other checks depend on the product. A failed or absent entry needs a clear status and an assigned quality review. Keep each reading with its unit identifier."
+      },
+      {
+        "title": "Submit the lot disposition",
+        "detail": "Give the designated quality lead the confirmed amount and the exceptions. Release is recorded through the company's process, and an observation by itself does not authorize a shipment."
+      }
+    ],
+    "rightSteps": [
+      {
+        "title": "Identify the individual item and complaint",
+        "detail": "A service intake can include a model, condition and the customer's description of what is happening. It gives the repairer a starting question and preserves what was received."
+      },
+      {
+        "title": "Separate diagnosis from approved work",
+        "detail": "Identify the offered scope and note any revised estimate if the initial assessment changes. The customer or other authorized party may need to approve the updated scope."
+      },
+      {
+        "title": "Prepare the return record",
+        "detail": "Show the work actually performed, results of the assigned checks and any limits still communicated to the owner. Keep the job's authorization and return decision traceable to the same item."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare what the work requires and who owns release",
+    "summary": "The first five rows cover deliverables, tools, daily conditions, exceptions and skills. Expand for training, authority and settings.",
+    "roleAColumn": "Timing Device Assemblers and Adjusters",
+    "roleBColumn": "Watch and Clock Repairers",
+    "expandButtonLabel": "Show three more rows: preparation, authority and workplaces",
+    "collapseButtonLabel": "Hide three rows: preparation, authority and workplaces",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "What you hand off",
+        "roleA": "An assembler or adjuster can deliver named new clock, time-stamp or other timing components with checks attached by unit or batch. An employer may focus on watch heads, electronic clocks or another timing product. The next department needs clear quantities and a documented status for any unit on hold.",
+        "roleB": "A repairer can return an individual wristwatch, clock or movement with the agreed work completed and post-service checks documented. The record follows that item through intake, diagnosis and return. In a shop with multiple jobs, notes help the next person see which questions are open.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Instruments, parts and records",
+        "roleA": "Production work may involve small hand tools, magnification, component fixtures and an instrument specified to check a device. A traveler identifies the intended checks for a particular model. A quartz movement or electronic timing assembly can be one of the parts on the order.",
+        "roleB": "A repair bench may use hand tools, a bench loupe and a timing instrument for applicable watches. A machine such as the Watch Expert displays values such as rate, amplitude and beat error for mechanical watches. Pair any observed reading with the item and the existing service record.",
+        "defaultVisible": true
+      },
+      {
+        "id": "conditions",
+        "dimension": "Conditions that can make the job a poor fit",
+        "roleA": "A production job can require steady close vision, repeated fine movements and long seated periods. Some employers use a clean room and expect the same level of attention through a series of similar units. Ask how often the model, instrument or work station changes during the day.",
+        "roleB": "A service bench can require long periods of concentration and fine work, plus time for estimates or parts questions. A vintage clock assignment can involve different components and project times from a high-volume watch service shop. Ask about deadlines, type of intake and non-bench tasks.",
+        "defaultVisible": true
+      },
+      {
+        "id": "uncertainty",
+        "dimension": "How the work handles incomplete evidence",
+        "roleA": "A new unit can appear on the traveler with no reading. An assembler can record the absence and route it to the assigned lead. Another unit with a recorded out-of-tolerance observation has different evidence and may need a different review.",
+        "roleB": "The repairer may find that the initial service quote does not cover the work now proposed. Keep a revised estimate separate from the customer's earlier approval. If the shop lacks a decision or access to an appropriate part, those constraints belong in the service status.",
+        "defaultVisible": true
+      },
+      {
+        "id": "transfer",
+        "dimension": "Skills that transfer and those you still need",
+        "roleA": "Repair work can develop dexterity, inspection habits and familiarity with movements. A production worker also needs to follow a repeatable acceptance plan and trace individual exceptions within a batch. Ask whether the opening includes checks and adjustments or centers on one assembly operation.",
+        "roleB": "Production experience can develop patience with small parts and disciplined checks. Repair adds a changing mix of prior wear, customer choices and item-specific diagnoses. Confirm which supervised bench or school experience is suitable for the kinds of watches or clocks you want to service.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and practical preparation",
+        "roleA": "BLS lists high school or equivalent and moderate-term on-the-job training as typical for the exact occupation. Shinola's Detroit watch assembly posting requires high school or equivalent for the named position, with standardized work and familiarity with small components and tools.",
+        "roleB": "BLS lists high school or equivalent and long-term on-the-job training as typical. O*NET survey responses also include postsecondary certificate or two-year study in some jobs. The Rolex Watchmaking Training Center publishes an 18-month full-time watch service route with U.S. citizenship or permanent residency and no prior watchmaking experience required.",
+        "defaultVisible": false
+      },
+      {
+        "id": "authority",
+        "dimension": "Who can approve the next step",
+        "roleA": "The assembler records facts within an assigned job. The employer defines who can authorize release, choose a disposition for a nonconforming unit or revise the test specification. A correct bench observation informs those decisions without making them.",
+        "roleB": "The repairer may identify options and make a recommendation. The shop's service policy determines how the customer approves work and who releases the item after checks. Brand network appointment is a separate question from an individual's general repair training.",
+        "defaultVisible": false
+      },
+      {
+        "id": "settings",
+        "dimension": "Where the job may sit",
+        "roleA": "A timepiece maker can have production benches for wristwatches and clockmakers can have different assembly assignments. The national occupation also includes timing devices with electrical or electronic parts. Look at the specific product and whether production is repetitive or varies by order.",
+        "roleB": "Repair jobs can sit in an independent workshop, a jewelry store, a watch manufacturer's service network or a clock specialty shop. Ask which products the job accepts, how much work involves diagnostics and what happens when a project needs a capability outside the shop.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Simulated handoff: A new clock's record and an old watch's return need different reviews",
+    "summary": "A production bench finds an entry attached to the wrong unit. In a separate service case, a customer's watch has a complete authorization but its post-service record lacks a final check. Each team has enough information to write a useful handoff.",
+    "triggerLabel": "Two records remain open: ",
+    "triggerBody": "The production test record has a mismatched identifier. The watch service record shows the authorized scope, with one required return check still unrecorded.",
+    "triggerCaveat": "The cases use invented document facts separate from the exercise. They do not prescribe actual work.",
+    "rows": [
+      {
+        "stage": "Flag the unmatched unit record",
+        "roleLabel": "Timing device assembler or adjuster",
+        "tone": "roleA",
+        "verifiedFacts": "The traveler identifies one assembly and the attached result names another.",
+        "openGaps": "The assigned assembly's checked result is not established.",
+        "actionAndApproval": "The assembler flags the mismatch. The production quality lead approves any revised disposition and the records clerk enters the decision for the correct unit."
+      },
+      {
+        "stage": "Report the missing return evidence",
+        "roleLabel": "Watch or clock repairer",
+        "tone": "roleB",
+        "verifiedFacts": "The customer approved the repair scope shown on the intake record.",
+        "openGaps": "One return record is missing.",
+        "actionAndApproval": "The repairer submits the case with its missing field visible. The service supervisor decides return readiness and the service coordinator records the authorized result."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Check each item against its own release requirements",
+    "recoveryAcceptanceCriteria": "The production record needs a checked result attached to the right unit and an approved disposition. The service file needs the authorized scope, results needed for return and the assigned approval. An assembly record and a customer file cannot settle one another.",
+    "defenseLayerNote": "An item identifier ties evidence to the unit. A separate decision documents what may happen next."
+  },
+  "payAndCerts": {
+    "title": "Read both exact wage tables and compare paid training separately",
+    "summary": "The national median for repairers is higher in this release, with overlap between the two distributions.",
+    "salaryHeading": "May 2025 U.S. hourly wages",
+    "salaryBody": "The assembly P75 of $34.97 exceeds the repair median of $32.32 by $2.65. The repair median is $2.21 above the assembly median. In May 2025 U.S. national OEWS, hourly P10/P25/P50/P75/P90 for Timing Device Assemblers and Adjusters (51-2061) is $13.41/$13.96/$30.11/$34.97/$37.63. Watch and Clock Repairers (49-9064) shows $16.46/$22.91/$32.32/$43.99/$52.88. These are two exact occupations in the same national release and USD hourly units. The estimates reflect gross straight-time pay of covered employees and exclude overtime premiums, shift differentials, employer benefit costs and self-employment.\n\nProduction offers may give a base hourly rate and separate terms for shifts or assigned grades. A repair bench position may pay by time with compensation terms set by the employer. An independent shop's service quote can cover consumables, tools, insurance, unbilled assessment time and other costs. The Rolex training program advertises tuition-free study, supplied tools and a stipend. The stipend is separate from employee wages, and full-time study changes how much time is available for paid work.\n\nFor same-city offers at a similar level, compare guaranteed paid hours, paid training, approved premium hours and benefits. If a program is full time, include housing, travel and wages you would give up while attending. Estimate year one under the starting schedule and a fifth year if the written employer or training route supports broader duties or a new grade. Do not turn a customer quote or scholarship into equivalent hourly wages.",
+    "certs": [
+      {
+        "name": "Timing device assembly: employer preparation and assignment",
+        "officialScope": "BLS lists moderate-term on-the-job training as typical. The named Shinola posting requires high school or equivalent and identifies work with mechanical and quartz movements at its production bench.",
+        "workplaceBoundary": "A job within an assigned assembly workflow does not confer a service credential or authority to approve every result. Product training, quality release and service appointments are separate.",
+        "verificationTips": "Check the position's exact product, supervised instruction and what evidence the employer uses to broaden an assembly assignment.",
+        "officialLinks": [
+          {
+            "label": "BLS occupation table",
+            "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+          },
+          {
+            "label": "Shinola assembly requisition",
+            "href": "https://job-boards.greenhouse.io/shinola/jobs/8453391002"
+          },
+          {
+            "label": "O*NET assembly scope",
+            "href": "https://www.onetonline.org/link/details/51-2061.00"
+          }
+        ]
+      },
+      {
+        "name": "Watch and clock repair: separate technical certifications",
+        "officialScope": "The American Watchmakers-Clockmakers Institute publishes separate professional credentials. CW21 has required watchmaking examination components, while CC21 evaluates clockmaking. A manufacturer may also train and certify workers for its own service network.",
+        "workplaceBoundary": "An industry credential demonstrates tested skills. It does not substitute for a specific manufacturer's appointment, the shop's customer approval process or the assigned authority for return.",
+        "verificationTips": "Verify the current exam and continuing requirements with AWCI. Check which repairs a particular shop assigns to a candidate and what additional brand training applies.",
+        "officialLinks": [
+          {
+            "label": "AWCI watchmaker certification",
+            "href": "https://www.awci.com/become-a-certified-watchmaker/"
+          },
+          {
+            "label": "AWCI clockmaker certification",
+            "href": "https://www.awci.com/certification-standards/cc21/"
+          },
+          {
+            "label": "Rolex training center",
+            "href": "https://www.rolexwatchmakingtrainingcenter.com/page/about-us.html"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Find out which work you would own in the first year",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Production employer",
+        "question": "Which products and checks will I handle first, and what qualifies me to work on more than one production station?"
+      },
+      {
+        "label": "Service employer",
+        "question": "Which repairs can I do with supervision, and who handles quotes, approval and return checks?"
+      }
+    ]
+  },
+  "desktopExercise": {
+    "sectionTitle": "Simulated review: Check a timing batch or a service estimate in five minutes",
+    "summary": "Choose one paper track for the 2 p.m. handoff and write a brief status note from the supplied records. The linked documents show a timing product specification and a clock service estimate policy. The exercise supplies its own batch readings, prices and approval roles. The exercise uses no equipment, customer details or real approvals.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Optional public specification and service policy: ",
+    "publicLinks": [
+      {
+        "label": "BRG HP425 specification, Time Base on page 2",
+        "href": "https://www.brgprecision.com/pdffiles/duratimehp/HP425%20Spec%20Sheet.pdf#page=2"
+      },
+      {
+        "label": "Shinola Clock Service Outside Warranty",
+        "href": "https://www.shinola.com/pages/shinola-warranties"
+      }
+    ],
+    "factSummaryHeading": "Simulated production and service records: ",
+    "factSummary": "A. Batch BC-62 has four digital clock units. Its paper check requires a recorded difference from the reference no greater than 3 seconds in either direction over the stated 24-hour interval. Unit A is +2 seconds, B is −4 seconds, C is +1 second and D is blank. No batch release is authorized. The quality lead approves release and the production clerk records the authorized result.\n\nB. Service order WO-14 is for an individual clock. The customer signed an estimate for $180 covering only the agreed original repair. A second version adds a separate component and increases the estimate to $220 total. The file shows the second version was sent and has no signed customer response. Only the customer may approve the revised estimate. The service coordinator enters the result after approval.",
+    "taskA": {
+      "title": "Give the batch's supported status",
+      "instruction": "Count qualifying units out of four. Distinguish the result outside the limit from missing evidence. Keep release pending and identify the approver and recorder."
+    },
+    "taskB": {
+      "title": "Record the estimate status",
+      "instruction": "Give the approved amount, revised amount and increase in dollars. Keep the added component pending and identify the approver and recorder."
+    },
+    "rubricTitle": "Check the paper handoff",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Meet both shared checks and both checks for your chosen track. Keep what is known separate from the decision that remains pending.",
+    "rubricItems": [
+      "Both: Name the record and 2 p.m. snapshot.",
+      "Both: Identify who can approve, who records and what approval is pending.",
+      "Track A: Give the number of qualifying units out of four.",
+      "Track A: Distinguish the outside-limit value in seconds over 24 hours from the missing reading.",
+      "Track B: Give both totals and the increase in dollars.",
+      "Track B: Keep the original scope approved and the added component awaiting separate approval."
+    ],
+    "sampleAnswerALabel": "Assembly quality note: ",
+    "sampleAnswerA": "At 2 p.m., BC-62 has two qualifying units out of four. A and C are inside the allowed range. B is four seconds behind over the 24-hour interval and falls outside the paper limit. Unit D remains unverified because the record is blank. No batch release is approved. That decision belongs to the quality lead. The production clerk enters any approved result, with the distinct status of each unit kept visible.",
+    "sampleAnswerBLabel": "Service authorization note: ",
+    "sampleAnswerB": "At 2 p.m., WO-14 shows customer approval for the original repair at $180. The second version totals $220, an increase of $40, and adds a separately listed component. Sending that version did not change the approved scope. The addition and its cost remain pending. Only the customer can authorize the revision. If they do so, the service coordinator records that approval against the second version rather than replacing the original record."
+  },
+  "thirtyDayPlugin": {
+    "title": "Build four weeks of production or service documents",
+    "badge": "Portfolio",
+    "summary": "Use invented timing records, item IDs and prices. Work only on records and authorization. Learning the craft itself requires the relevant supervised preparation.",
+    "tracks": [
+      {
+        "id": "production",
+        "title": "Production records and quality review",
+        "badge": "Timing device assembly",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Product-to-record map. Use O*NET to distinguish digital clocks from watch assemblies. Give each simulated product a work order, batch field and the questions an assigned review would answer."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Make a specification crosswalk. Read BRG HP425 page 2 and map its time-base and display fields to two mock production record labels. Document the source and units for each. Add a third field marked outside the manufacturer specification."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Produce a controlled traveler revision for an invented product ID. Compare two paper versions against the crosswalk. Mark one column renamed and another assigned the wrong unit. Write a dated change log and list which version is in use in your simulation."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Compile a reconciliation sheet after one invented correction has been approved. Compare the old and revised records for two units. Link each correction to its approval note and mark one unresolved discrepancy. A reader should be able to reproduce the record changes without using a device."
+          }
+        ]
+      },
+      {
+        "id": "service",
+        "title": "Customer scope and service return",
+        "badge": "Watch or clock repair",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Intake card. Use the published manufacturer intake and estimate descriptions to draft an invented model, condition report and owner question without any personal or device data."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Versioned estimate. Create two mock proposals with different approved scopes. Keep one response recorded and another pending, with no actual customer or payment."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Status summary. Write a mock service file with three documentation events and one missing return note. Attach each event to the same invented item using a consistent identifier."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Return handoff. Use your paper intake and approvals to state what was authorized, what is reported complete and which decision the shop reviewer still owns. Keep customer contact outside the exercise."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check whether the production or service routine suits you",
+    "summary": "Pick a skill you can show on paper and a condition you need to understand before pursuing a program or job.",
+    "skillsHeading": "Skills to demonstrate from records",
+    "skillsOptions": [
+      {
+        "id": "lot",
+        "label": "Track consistent results across a batch",
+        "summary": "Keep readings and status connected to the right unit.",
+        "interviewQuestions": [
+          "What types of output does a new assembler learn to check?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "service",
+        "label": "Follow one item's scope and condition",
+        "summary": "Identify the approved estimate, open change and return information.",
+        "interviewQuestions": [
+          "How does the shop document changes to a quote?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "review",
+        "label": "Distinguish a recorded fact from approval",
+        "summary": "Make the reviewer and unresolved item easy to identify.",
+        "interviewQuestions": [
+          "Which decisions stay with the quality lead or service supervisor?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to verify",
+    "conditionsOptions": [
+      {
+        "id": "repetition",
+        "label": "Sustain close work through a production run",
+        "summary": "Check seated time, repetition and assignment changes.",
+        "interviewQuestions": [
+          "How often do operators rotate among products or checking tasks?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "variety",
+        "label": "Handle variable repairs and communication",
+        "summary": "Clarify whether a job includes estimates and parts or only work at the bench.",
+        "interviewQuestions": [
+          "What kinds of service requests make up most of my workload?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "training",
+        "label": "Build skills without assuming unpaid time is covered",
+        "summary": "Compare supervision, paid hours and the cost of education.",
+        "interviewQuestions": [
+          "Which learning time is paid and how is progress assessed?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What should I be able to document after the first training period?",
+      "Which role signs the final release?"
+    ],
+    "crossTrackNote": "Compare how you handle repetition, uncertainty and customer communication separately from your interest in small mechanisms.",
+    "offlinePrintHint": "Bring one paper handoff and one training or schedule question."
+  },
+  "tools": {
+    "title": "Explore the fit and work conditions",
+    "summary": "Choose one tool to narrow an interest, setting, job pair or interview question.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "title": "Explore practical and structured work",
+        "description": "Check which work activities you want to do more often.",
+        "purposeHint": "Use to shortlist paths worth researching.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec",
+        "tone": "neutral"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "title": "Compare job conditions and pace",
+        "description": "Explore work activities, work style and setting.",
+        "purposeHint": "Use if both kinds of bench work seem interesting.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test",
+        "tone": "accent"
+      },
+      {
+        "id": "compare",
+        "badge": "Two occupations",
+        "meta": "Career comparison",
+        "title": "Compare another pair of technical jobs",
+        "description": "Use exact job names to compare preparation and duties.",
+        "purposeHint": "Use after identifying another direction.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare",
+        "tone": "neutral"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview prep",
+        "meta": "Career worksheet",
+        "title": "Record your bench and training questions",
+        "description": "Keep notes on work assignments, shift demands and preparation.",
+        "purposeHint": "Use before speaking to a program or employer.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet",
+        "tone": "neutral"
+      }
+    ],
+    "profileLinksLabel": "Read the full occupational profiles",
+    "profileLinks": [
+      {
+        "label": "Timing Device Assemblers and Adjusters",
+        "href": "/en/career/jobs/timing-device-assemblers-and-adjusters"
+      },
+      {
+        "label": "Watch and Clock Repairers",
+        "href": "/en/career/jobs/watch-and-clock-repairers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "scope",
+      "question": "Is timing device assembly always watch assembly?",
+      "answer": "No. A watch-head production bench is one example. O*NET also includes digital clocks and timing devices with electrical or electronic components. Read the named employer's product and the worker's assigned assembly, adjustment and checking duties."
+    },
+    {
+      "id": "salary",
+      "question": "How should I compare production and repair pay?",
+      "answer": "Compare base wage, guarantees and any confirmed shift premiums or service incentives. New grades may depend on the complexity of independent work, assigned quality duties or recognized credentials. Ask if a repetitive bench post lets you learn diagnosis or broader product checks. For like-level offers in one area, compare paid hours, benefits, tool costs and the time and wages you may give up in training."
+    },
+    {
+      "id": "entry",
+      "question": "Do I need watchmaking school to become a repairer?",
+      "answer": "Training can come through a shop or a formal program. BLS assigns long-term on-the-job training as typical. Some employers may look for a postsecondary certificate, degree or brand-specific preparation. Verify which route applies to the products and service work you want."
+    },
+    {
+      "id": "credential",
+      "question": "Does watchmaker certification also cover clock repair?",
+      "answer": "AWCI describes separate routes for watches and clocks. Confirm which credential a vacancy recognizes and which products it expects you to handle. Manufacturer network training and credentials are another separate check."
+    },
+    {
+      "id": "threshold",
+      "question": "Does identifying an issue authorize a repair or release?",
+      "answer": "A recorded observation can justify escalation and further review. A factory needs its own authorized lot disposition, and a service shop may need customer approval of a revised estimate. A checked result and authorization serve different purposes."
+    },
+    {
+      "id": "automation",
+      "question": "What can tools measure or organize in 2026?",
+      "answer": "A watch timing instrument such as the Witschi Watch Expert can display rate, amplitude and beat error for mechanical watches. A record system can organize readings and estimates. A person still identifies the correct unit, judges the evidence and obtains approval. The stated features alone do not establish AI use or a particular employer's deployment."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Work profiles and preparation",
+      "links": [
+        {
+          "label": "O*NET timing device assemblers and adjusters",
+          "href": "https://www.onetonline.org/link/details/51-2061.00"
+        },
+        {
+          "label": "O*NET watch and clock repairers",
+          "href": "https://www.onetonline.org/link/details/49-9064.00"
+        },
+        {
+          "label": "BLS detailed occupation preparation",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        },
+        {
+          "label": "Shinola Detroit assembly vacancy",
+          "href": "https://job-boards.greenhouse.io/shinola/jobs/8453391002"
+        },
+        {
+          "label": "Rolex training entry",
+          "href": "https://www.rolexwatchmakingtrainingcenter.com/page/about-us.html"
+        },
+        {
+          "label": "Rolex training terms",
+          "href": "https://www.rolexwatchmakingtrainingcenter.com/page/faq.html"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "National wage distributions",
+      "links": [
+        {
+          "label": "Timing device assemblers hourly pay",
+          "href": "https://www.onetonline.org/link/localwages/51-2061.00"
+        },
+        {
+          "label": "Watch and clock repairers hourly pay",
+          "href": "https://www.onetonline.org/link/localwages/49-9064.00"
+        },
+        {
+          "label": "May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "title": "Certification, service and tool sources",
+      "links": [
+        {
+          "label": "AWCI watchmaker certification",
+          "href": "https://www.awci.com/become-a-certified-watchmaker/"
+        },
+        {
+          "label": "AWCI clockmaker certification",
+          "href": "https://www.awci.com/certification-standards/cc21/"
+        },
+        {
+          "label": "Rolex service estimate FAQ",
+          "href": "https://www.rolex.com/watch-care-and-service/faq"
+        },
+        {
+          "label": "Shinola warranty and service",
+          "href": "https://www.shinola.com/pages/shinola-warranties"
+        },
+        {
+          "label": "Witschi Watch Expert measurement",
+          "href": "https://www.witschi.com/wp-content/uploads/20220207_witschi_watch-expert_data-sheet.pdf#page=2"
+        },
+        {
+          "label": "BRG HP425 specification, page 2",
+          "href": "https://www.brgprecision.com/pdffiles/duratimehp/HP425%20Spec%20Sheet.pdf#page=2"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,625 @@
+{
+  "pairId": "recycling-coordinators-vs-refuse-and-recyclable-material-collectors",
+  "locale": "en",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "title": "Recycling Coordinators vs. Refuse and Recyclable Material Collectors: Own the Program or the Pickup?",
+  "shortTitle": "Recycling Coordinators vs. Refuse and Recyclable Material Collectors",
+  "description": "Compare U.S. recycling program work and refuse collection, including hiring requirements, pay data, reporting and who handles a missed pickup.",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "A resident says a recycling bin was left outside after collection. The collector can explain what the crew recorded at that stop. The recycling coordinator checks whether the case points to a service problem, confusing guidance or a question for the collection provider. In this pair, the coordinator works across a curbside recycling program or drop-off center, while refuse and recyclable material collectors do the assigned collection work. A coordinator may deal with staff and haulers, and a collection job may include driving or work on a crew. Ask whether you would be accountable for an individual service result or the program that sets and measures the service.",
+    "roleA": {
+      "badgeTitle": "Make a recycling program work",
+      "riasecLabel": "Holland ECR",
+      "aliases": "Recycling Coordinator, Recycling Specialist, Recycling Program Manager",
+      "keywords": "Material stream, program reporting, hauler liaison"
+    },
+    "roleB": {
+      "badgeTitle": "Complete assigned collection work",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Refuse Collector, Sanitation Laborer, Recycle Driver",
+      "keywords": "Route sheet, missed pickup, dispatch"
+    },
+    "interviewBoundaryTitle": "Ask what this job owns",
+    "interviewBoundaryQuestions": [
+      "Will I be responsible for public guidance, diversion reports or hauler contract reviews, and who approves a change I recommend?",
+      "Is this a crew assignment or a designated driver position, and who reviews a stop that I could not record as completed?"
+    ],
+    "riasecBoundaryNote": "Holland codes describe the interest patterns underlying this comparison. What you can do safely or are authorized to do depends on the particular job."
+  },
+  "topology": {
+    "title": "Follow a missed-pickup report from the crew to the program",
+    "summary": "A route sheet describes an assigned stop. A program report can combine several service requests or look at what guidance was issued. They answer different questions.",
+    "ariaLabel": "Recycling program and collection roles exchanging an exception record",
+    "leftZoneTitle": "Recycling program coordination",
+    "leftSteps": [
+      {
+        "title": "Identify the program in scope",
+        "detail": "Check the current material stream and guidance for the service. A citywide curbside program, a campus or a drop-off center can have different records and responsibilities."
+      },
+      {
+        "title": "Check the available evidence",
+        "detail": "Compare the service request with information from dispatch, the collection provider or the facility. In periodic reporting, keep reported quantities, the covered period and their source together."
+      },
+      {
+        "title": "Send an evidenced recommendation",
+        "detail": "Propose a communication, service or program follow-up. Give the actual decision owner the record, unresolved question and reason for the recommendation."
+      }
+    ],
+    "centerZoneTitle": "One incident, two records",
+    "upperBridge": {
+      "title": "Incoming service evidence",
+      "line1": "Material stream, stop and reported outcome",
+      "line2": "Match before counting"
+    },
+    "lowerBridge": {
+      "title": "Approved follow-up",
+      "line1": "Service assignment or program notice",
+      "line2": "Record the authority for each"
+    },
+    "rightZoneTitle": "Refuse and recycling collection",
+    "rightSteps": [
+      {
+        "title": "Check the assigned service",
+        "detail": "Use the authorized route or crew assignment to see which stops and material streams belong to your work. A service request can point to a stop without being a new work assignment."
+      },
+      {
+        "title": "Record the observed result",
+        "detail": "A collection record can distinguish a completed pickup from an unresolved exception. Preserve the identifier and time so dispatch can match a report to the right work."
+      },
+      {
+        "title": "Hand off any unresolved stop",
+        "detail": "Report the issue to the person responsible for a return decision or another disposition. The next shift should be able to distinguish the original observation from the approved follow-up."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work across a day or week",
+    "summary": "Start with what you deliver, where you work, your records and physical demands. Expand for decision authority, entry and assignment terms.",
+    "roleAColumn": "Recycling Coordinators",
+    "roleBColumn": "Refuse and Recyclable Material Collectors",
+    "expandButtonLabel": "Show three more rows on authority, entry and assignment terms",
+    "collapseButtonLabel": "Hide authority, entry and assignment terms",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "What you hand over",
+        "roleA": "A coordinator may deliver a diversion report, a resident notice, a contractor performance review or an issue list for a program lead. The report needs a material stream, time period and source for the numbers. It should identify what data or contract question is still open.",
+        "roleB": "The collection crew hands over completed work and a dated list of stops needing follow-up. The evidence should let dispatch match that work to the right service. A service request from a customer is one input and a crew result is another.",
+        "defaultVisible": true
+      },
+      {
+        "id": "settings",
+        "dimension": "Where these jobs branch",
+        "roleA": "A city can run curbside education and contract monitoring, while a county or institution can operate or coordinate a drop-off center or campus service. Some coordinators supervise staff and some spend more time on outreach or reports. Compare the program and the facility named in the vacancy.",
+        "roleB": "Municipal or contracted collection can cover refuse and different recyclable streams. The occupation includes collector and driver roles. Dispatch, plant processing and program management are separate responsibilities even where one employer offers them in the same department.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and records you work from",
+        "roleA": "A spreadsheet, route or program summary, contract requirements and public materials guidance all help tell a program story. Weight records or receiving summaries can inform an aggregate report. Those quantities still need a reporting period and defined material category.",
+        "roleB": "A worker may use collection equipment, work orders and a route sheet or dispatch record. Different employers use different ways of capturing a missed or incomplete stop. Whatever the device, the handoff needs a clear observation, a service identifier and the person responsible for follow-up.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "What can wear you down",
+        "roleA": "A coordinator can be caught between residents, haulers and deadlines while working with incomplete records. A public-facing role may include outreach and visits to facilities. Ask how much time the job spends on program improvement versus responding to complaints or refreshing reports.",
+        "roleB": "A collection shift can bring repetitive physical work, outdoor weather exposure and traffic around equipment. A driver and a crew member can have distinct duties, and the physical work may change by assignment. Ask what the new hire actually does on an ordinary shift and on relief coverage.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Who can approve a change",
+        "roleA": "Tracking a program, explaining its rules and recommending a change are different from amending a contract or sign-off authority. Dallas, for example, assigns contract and program oversight to one coordinator class. Check who signs a new material guide, approves work by a hauler or publishes the report.",
+        "roleB": "A collection worker can document what occurred within the assigned service. In the simulated case, a supervisor decides on a return and dispatch records the assignment. The collection crew does not use an exception to change what the program accepts or to change another worker’s schedule.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Real entry examples",
+        "roleA": "Portland Community College lists a related bachelor’s degree or year-for-year experience substitution plus one year of relevant professional experience that includes program coordination or development. That campus specimen illustrates a program threshold. Other employers can ask for different experience or qualifications.",
+        "roleB": "Philadelphia’s Sanitation Worker class lists six months in a specified sanitation laborer assignment. Its driving-license condition depends on the assignment. New York City’s Sanitation Worker title instead lists a high school diploma or GED and a specified New York Class A or B CDL among its requirements.",
+        "defaultVisible": false
+      },
+      {
+        "id": "terms",
+        "dimension": "Check how the vacancy is classified",
+        "roleA": "Compare civil-service or employer grade, full-time or term status and whether the work covers contract, budget or supervisory responsibilities. A program held by a small office can give different opportunities from a role dedicated mainly to entering and checking reports.",
+        "roleB": "Check whether you are being hired for collection, driver training, or a designated driving assignment. Compare hours and overtime or shift eligibility in writing. If a license is needed later, confirm the deadline and who pays for training before you price the offer.",
+        "defaultVisible": false
+      }
+    ],
+    "hybridRoleNote": {
+      "prefix": "A coordinator can take on frontline support in a smaller program. The ",
+      "linkLabel": "Portland Community College role specification",
+      "href": "https://www.pcc.edu/hr/recycling-program-coordinator/",
+      "suffix": " combines program reporting and outreach with coverage for absent staff and coordination with service providers. It is one employer’s role and leaves the scope of any collection duties to that employer."
+    }
+  },
+  "incident": {
+    "title": "A resident complaint and a draft program change arrive together",
+    "summary": "In a simulated town program, a resident asks why the recycling was not collected. Dispatch has an open service request. A separately circulated draft notice introduces an additional material category but has no approval.",
+    "triggerLabel": "At the program and collection handoff: ",
+    "triggerBody": "The collector finds a dated exception for the request, with no completed return on the work record. The coordinator sees that the current public guide and draft have different wording. Nobody has confirmed that the proposed material belongs in the issued guide.",
+    "triggerCaveat": "This case gives the roles for a paper exercise. Actual authority to change a program or assign work comes from the employer and local policy.",
+    "rows": [
+      {
+        "stage": "Verify the program guidance",
+        "roleLabel": "Recycling Coordinators",
+        "tone": "roleA",
+        "verifiedFacts": "The issued material guide is identifiable. The more recent text is marked as a draft.",
+        "openGaps": "Its change is pending, and the program cannot infer a cause for the missed service from the draft.",
+        "actionAndApproval": "The coordinator records the conflict. The program manager approves any revision, and the program editor enters and publishes only authorized wording."
+      },
+      {
+        "stage": "Keep the stop exception open",
+        "roleLabel": "Refuse and Recyclable Material Collectors",
+        "tone": "roleB",
+        "verifiedFacts": "The service request and field exception refer to the same assigned stop.",
+        "openGaps": "The record does not establish a completed return or corrected outcome.",
+        "actionAndApproval": "The collector records the observation. The collection supervisor decides on any return and dispatch records the approved assignment for the designated crew."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What closes each record",
+    "recoveryAcceptanceCriteria": "The program references the issued version and the disposition of the draft. The collection record shows the approved follow-up, if any, and the observed result. If either is pending, the handoff names its owner. A notice and a dispatch decision do not replace evidence of completed service.",
+    "defenseLayerNote": "Keep a report of missed service separate from the service result. Keep draft program guidance separate from what has been approved."
+  },
+  "payAndCerts": {
+    "title": "Compare pay structures before comparing the job titles",
+    "summary": "The national data give an exact collector benchmark and a broader supervisor reference. Use the actual position and pay plan to compare offers.",
+    "salaryHeading": "May 2025 U.S. hourly employee wage percentiles",
+    "salaryBody": "These wage tables use two different job scopes even though both show May 2025 national dollars per hour. At the 10th, 25th, 50th, 75th and 90th percentiles the exact Refuse and Recyclable Material Collectors row (53-7081) was $16.15, $18.79, $23.89, $29.82 and $36.49. O*NET shows the broader 53-1042 row for First-Line Supervisors of Transportation and Material Moving Workers, Except Aircraft Cargo Handling Supervisors on its Recycling Coordinators profile (53-1042.01). The parent row is $20.85, $24.07, $30.23, $37.58 and $46.23. It covers more jobs than recycling coordinators. Neither the two rows nor their difference establish a national coordinator wage or an exact occupational pay gap. OEWS is covered employee straight-time gross pay, excluding overtime premiums, differentials and employer benefit costs.\n\nA coordinator offer can have a salary grade or a range based on appointment and scope of duties. Check whether a change in grade depends on responsibilities such as overseeing contracts or staff. A collector offer can have hourly pay, a salary schedule or step increases, with separate eligibility for overtime or shift premiums. A helper, a trainee and a designated driver can have different rates. Read the offered classification and pay for the job you will start in.\n\nCompare similar local jobs at the same level and employment status across a full year. Normalize base pay to the actual paid hours, then add confirmed premiums separately and list benefits, paid training and unreimbursed costs. For five years, track any required study or licensing costs and the timing of paid work and confirmed grade changes. A degree requirement with time or tuition costs and a paid trainee path create different early cash flows. Include borrowing costs if relevant and keep uncertain promotion pay outside guaranteed totals.",
+    "certs": [
+      {
+        "name": "Coordinator entry and industry certification",
+        "officialScope": "Portland Community College’s appointment has education, allowable substitution and experience requirements. The Solid Waste Association of North America lists Managing Recycling Systems as a certification discipline, with separate education, experience and examination criteria.",
+        "workplaceBoundary": "A certification describes preparation within its scope. It does not independently assign authority to approve a vendor contract or change program guidance. Check the actual employer requirements before paying for a course.",
+        "verificationTips": "Confirm which experience can substitute for education, which of the duties are truly part of the offer and whether the employer recognizes a named certification.",
+        "officialLinks": [
+          {
+            "label": "Portland Community College coordinator requirements",
+            "href": "https://www.pcc.edu/hr/recycling-program-coordinator/"
+          },
+          {
+            "label": "SWANA certification disciplines",
+            "href": "https://swana.org/training-certification/swana-certifications"
+          }
+        ]
+      },
+      {
+        "name": "Commercial driver’s license for the assigned vehicle",
+        "officialScope": "States issue commercial driver’s licenses under federal vehicle-class standards. A covered single vehicle meeting the federal Group B threshold can require a Class B CDL. Vehicle configuration and restrictions matter. First-time Class A or B applicants subject to federal entry-level rules need the required training before the skills test.",
+        "workplaceBoundary": "A non-driving helper and a designated driver do not necessarily have the same requirements. The employer can require a license for the vacancy or offer a trainee route, but classroom training alone gives no independent driving authority.",
+        "verificationTips": "Ask what vehicle class and license conditions apply to the particular assignment, what must be in place at hire and whether approved training is paid.",
+        "officialLinks": [
+          {
+            "label": "Federal commercial vehicle group standards",
+            "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-sec383-91.pdf#page=1"
+          },
+          {
+            "label": "FMCSA entry-level training requirements",
+            "href": "https://tpr.fmcsa.dot.gov/content/Resources/ELDT-Applicability-Factsheet-bw_rev_508.pdf?new=#page=1"
+          },
+          {
+            "label": "Texas driver license classifications",
+            "href": "https://www.dps.texas.gov/section/driver-license/classes-driver-licenses"
+          }
+        ]
+      },
+      {
+        "name": "Named city entry checks",
+        "officialScope": "New York City’s Sanitation Worker hiring page lists a high school diploma or GED, a New York Class A or B CDL with specified conditions, and other appointment requirements. Philadelphia’s class names a particular six-month laborer path and a Pennsylvania license when the assignment requires it.",
+        "workplaceBoundary": "These are two city classifications with distinct conditions. The collector title alone cannot identify the credentials needed at another employer.",
+        "verificationTips": "Review the current announcement and ask whether the position ever switches into driver coverage, how that is authorized and when a required license must be in place.",
+        "officialLinks": [
+          {
+            "label": "New York City Sanitation Worker requirements",
+            "href": "https://www.nyc.gov/site/dsny/careers/sanitation-workers/become-a-sanitation-worker.page"
+          },
+          {
+            "label": "Philadelphia Sanitation Worker class",
+            "href": "https://www.phila.gov/departments/office-of-human-resources/job-specs/7A02.htm"
+          },
+          {
+            "label": "Dallas Sanitation Truck Driver Trainee example",
+            "href": "https://dallascityhall.com/departments/humanresources/DCH%20Documents/ClassSpec/72001.pdf#page=1"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask about what changes after hire",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Program scope",
+        "question": "What work and experience count for a higher program grade, and who owns public or contract approvals?"
+      },
+      {
+        "label": "Collection assignment",
+        "question": "Which part of training is paid, and which work, license or schedule change moves me to a different pay classification?"
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills apart from the work conditions",
+    "summary": "Identify a skill you can show and a working condition you still need to verify. Use your answers to choose interview questions.",
+    "skillsHeading": "Evidence you can show",
+    "skillsOptions": [
+      {
+        "id": "report",
+        "label": "Explain what a program total counts",
+        "summary": "Write a report that labels the material, reporting period and source.",
+        "interviewQuestions": [
+          "Have you found a total that two teams defined differently, and how did you document it?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "exception",
+        "label": "Record an unresolved stop cleanly",
+        "summary": "Separate a customer report from an observed service result.",
+        "interviewQuestions": [
+          "What would you put in a short note so dispatch can verify a stop status?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "approval",
+        "label": "Route a decision to the right owner",
+        "summary": "Name who approves a change and who records the decision after approval.",
+        "interviewQuestions": [
+          "When should a reported issue remain open even if someone has acknowledged it?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check",
+    "conditionsOptions": [
+      {
+        "id": "outreach",
+        "label": "Public questions and deadlines",
+        "summary": "A program can involve residents’ complaints and competing reporting deadlines.",
+        "interviewQuestions": [
+          "Who handles the first response to a service complaint while you are preparing a program report?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "physical",
+        "label": "Outdoor collection and assigned equipment",
+        "summary": "Actual physical demands depend on the crew and vehicle assignment.",
+        "interviewQuestions": [
+          "What lifting, weather exposure and work schedule should a new hire expect in this position?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "schedule",
+        "label": "Predictable hours and training costs",
+        "summary": "A change of assignment can change the workday or what you spend to qualify.",
+        "interviewQuestions": [
+          "Can you show me a typical paid week during training and after assignment?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would I be expected to hand over on a difficult service day?",
+      "What gets checked before a recorded exception is considered resolved?"
+    ],
+    "crossTrackNote": "Choose your job using duties and conditions as well as the wage. The same employer can offer quite different working days.",
+    "offlinePrintHint": "Keep your chosen questions in the interview worksheet."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five minutes: check a program notice and a missed pickup",
+    "summary": "Choose one track and write a paper handoff. The public links illustrate the two kinds of work. Everything you need to solve the simulated case is below.",
+    "collapseAnswersInitially": true,
+    "showPublicLinkNotes": false,
+    "publicLinksHeading": "Public record references: ",
+    "publicLinks": [
+      {
+        "label": "Dallas solid waste program planning",
+        "href": "https://dallascityhall.com/departments/sanitation/lswmp/Pages/default.aspx",
+        "note": "Read the program and materials reporting context as an example, without taking any action."
+      },
+      {
+        "label": "NYC311 missed collection record types",
+        "href": "https://portal.311.nyc.gov/article/?kanumber=KA-01788",
+        "note": "Read the distinctions among trash, recycling and compost reports. Use the paper rules for the exercise."
+      }
+    ],
+    "factSummaryHeading": "Paper exception packet: ",
+    "factSummary": "Packet F6, revision 2, at 15:10 local. Four lines. C1 is the issued guide for the paper stream. C2 proposes a new accepted-material entry, with no approval. R1 has a completed recycling pickup entry at stop alias Z4. R2 is a complaint about Z9 with no matching pickup result.\n\nC1 and R1 are complete. C2 and R2 are open. Either writer may flag the open record now. The program manager approves any C2 change and the program editor enters the approved text. The collection supervisor approves a return assignment for R2, if warranted. Dispatch records an approved assignment, and an assigned crew would carry it out. Neither approval appears in this packet.",
+    "taskA": {
+      "title": "A. Recycling program note",
+      "instruction": "Identify the issued material guide and the draft change. Give the count and explain what to refer for approval."
+    },
+    "taskB": {
+      "title": "B. Collection handoff",
+      "instruction": "Identify the completed pickup and preserve the open complaint. Give the count and explain who can authorize and record a return assignment."
+    },
+    "rubricTitle": "Check your paper handoff",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Meet both shared checks plus the two for your chosen track.",
+    "rubricItems": [
+      "Both: Name the packet, revision and time and give open lines out of all record lines.",
+      "Both: Treat the Z9 pickup result as unknown and C2 as unapproved.",
+      "Track A: Identify C1 as the current paper guide and flag C2 as a proposed addition.",
+      "Track A: Name the program manager as approver and the program editor as the authorized recorder.",
+      "Track B: Identify R1 at Z4 as completed and flag R2 at Z9 as a complaint.",
+      "Track B: Name the collection supervisor, dispatch and the assigned crew in their distinct roles."
+    ],
+    "sampleAnswerALabel": "Program note sample: ",
+    "sampleAnswerA": "At 15:10 local, F6 revision 2 has two open lines out of four. The C1 guide governs the paper stream. I flag C2 as a proposed extra entry and leave the guide as issued. The program manager has to approve the wording before the program editor enters a change. The Z9 complaint has no matching pickup result, so I cannot draw any conclusion about service there. Keep both lines open until the people responsible for them can review the evidence.",
+    "sampleAnswerBLabel": "Collection note sample: ",
+    "sampleAnswerB": "In F6 revision 2 at 15:10 local, two of four record lines remain unresolved. R1 shows completed recycling collection at Z4. I flag the Z9 complaint on R2 now. No pickup result is available for that stop. The collection supervisor decides if a return assignment is warranted; dispatch records it after approval and the assigned crew would carry it out. The draft C2 change still has no approval. The complaint does not establish either a completed pickup or revised program guidance."
+  },
+  "tools": {
+    "title": "Choose your next check",
+    "summary": "Pick the tool that fits the question you still have about this work.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Explore broad work interests",
+        "description": "Compare your interests in different kinds of work activities.",
+        "purposeHint": "Use before choosing an occupation or training path.",
+        "ctaLabel": "Open the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work conditions",
+        "meta": "94 questions",
+        "tone": "accent",
+        "title": "Explore your working preferences",
+        "description": "Review how work activities and conditions fit your preferences.",
+        "purposeHint": "Use when the purpose of both jobs appeals to you.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Another job pair",
+        "meta": "Career comparison",
+        "tone": "neutral",
+        "title": "Compare two related roles",
+        "description": "Choose another pair if a posting is mainly dispatch or facility processing.",
+        "purposeHint": "Use after identifying the actual job titles.",
+        "ctaLabel": "Open career comparison",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview notes",
+        "meta": "Career worksheet",
+        "tone": "neutral",
+        "title": "Record your questions",
+        "description": "Keep notes on work scope, pay, supervision and hours.",
+        "purposeHint": "Use when preparing to contact or interview with an employer.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the two occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Recycling Coordinators",
+        "href": "/en/career/jobs/recycling-coordinators"
+      },
+      {
+        "label": "Refuse and Recyclable Material Collectors",
+        "href": "/en/career/jobs/refuse-and-recyclable-material-collectors"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "scope",
+      "question": "What’s the difference between a recycling coordinator and a recycling collector?",
+      "answer": "The coordinator works on the program, including the service, participants and records that show how it is working. A collector is responsible for the assigned pickup or a clear report of what could not be completed. A coordinator may work with haulers and crews, but its role in a particular exception depends on the employer."
+    },
+    {
+      "id": "degree",
+      "question": "Do you need a degree to coordinate recycling?",
+      "answer": "Check the specific opening. One campus position accepts additional experience in place of its degree requirement while separately asking for a year of professional work that includes coordination. A city role may emphasize public programs, data or contracts. Ask whether your experience qualifies and what you would be responsible for in your first months."
+    },
+    {
+      "id": "driving",
+      "question": "Do all refuse and recycling collection jobs require a CDL?",
+      "answer": "No. Collection can include both crew and driving work. A position can require a particular CDL class, endorsement or absence of certain restrictions based on assignment and employer terms. New York City’s named Sanitation Worker role has its own conditions. Verify what you would be hired to do and whether you must qualify before starting."
+    },
+    {
+      "id": "pay",
+      "question": "Can moving from collection into program coordination increase pay?",
+      "answer": "It can change how you’re paid, and the national table does not settle what you would earn. Compare a coordinator’s grade, base salary and any applicable allowances with collector pay steps, actual hours and overtime or shift terms. Check whether authority to oversee vendors, reporting or staff changes the coordinator grade, and whether a driving assignment changes the collector classification. If you want experience that transfers, look for responsibility for an actual program report or a documented field handoff. Compare same-area, similar-level written terms, paid training, credential expenses and benefits across the same period."
+    },
+    {
+      "id": "automation",
+      "question": "What can reporting software or AI do in 2026?",
+      "answer": "A service request system can store an exception and its status; a reporting system can organize counts by period or category. A writing tool may draft a summary from approved records where the employer permits its use. A person still confirms whether an individual stop was served, whether a load belongs to the published material category, and who can authorize a change. A software feature leaves those responsibilities with their designated owners."
+    },
+    {
+      "id": "report",
+      "question": "Does an open missed-service request show what went wrong?",
+      "answer": "It shows that someone reported a problem. Check the date, service type and available field result before deciding whether the crew missed the stop. A delayed schedule, a documented exception and an unverified complaint represent different record states. Keep the report pending when the evidence is missing."
+    },
+    {
+      "id": "move",
+      "question": "Which skills transfer from collection to program work?",
+      "answer": "Experience recognizing a service exception, communicating clearly with dispatch and preserving evidence can help with program work. The coordinator may also need to explain reporting definitions, work with service providers and communicate changes to the public. Compare actual hiring requirements and select a record or training example that proves the experience requested."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "Occupation and employer examples",
+      "links": [
+        {
+          "label": "O*NET Recycling Coordinators",
+          "href": "https://www.onetonline.org/link/summary/53-1042.01"
+        },
+        {
+          "label": "O*NET Refuse and Recyclable Material Collectors",
+          "href": "https://www.onetonline.org/link/summary/53-7081.00"
+        },
+        {
+          "label": "Dallas Recycling Coordinator class",
+          "href": "https://dallascityhall.com/departments/humanresources/DCH%20Documents/ClassSpec/72041.pdf#page=1"
+        },
+        {
+          "label": "Portland Community College recycling program role",
+          "href": "https://www.pcc.edu/hr/recycling-program-coordinator/"
+        },
+        {
+          "label": "Philadelphia Sanitation Worker class",
+          "href": "https://www.phila.gov/departments/office-of-human-resources/job-specs/7A02.htm"
+        },
+        {
+          "label": "New York City Sanitation Worker entry",
+          "href": "https://www.nyc.gov/site/dsny/careers/sanitation-workers/become-a-sanitation-worker.page"
+        },
+        {
+          "label": "Dallas sanitation driver trainee",
+          "href": "https://dallascityhall.com/departments/humanresources/DCH%20Documents/ClassSpec/72001.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "National wage tables and a city compensation example",
+      "links": [
+        {
+          "label": "O*NET broader supervisory wage row on the coordinator profile",
+          "href": "https://www.onetonline.org/link/localwages/53-1042.01"
+        },
+        {
+          "label": "O*NET detailed collector national wage row",
+          "href": "https://www.onetonline.org/link/localwages/53-7081.00"
+        },
+        {
+          "label": "BLS May 2025 pay definitions",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "New York City Sanitation Worker pay and benefits",
+          "href": "https://www.nyc.gov/site/dsny/careers/sanitation-workers/salary-benefits.page"
+        }
+      ]
+    },
+    {
+      "id": "credential",
+      "title": "Vehicle licenses and industry training",
+      "links": [
+        {
+          "label": "Federal commercial motor vehicle groups",
+          "href": "https://www.govinfo.gov/content/pkg/CFR-2025-title49-vol5/pdf/CFR-2025-title49-vol5-sec383-91.pdf#page=1"
+        },
+        {
+          "label": "Entry-Level Driver Training applicability",
+          "href": "https://tpr.fmcsa.dot.gov/content/Resources/ELDT-Applicability-Factsheet-bw_rev_508.pdf?new=#page=1"
+        },
+        {
+          "label": "Texas license classifications",
+          "href": "https://www.dps.texas.gov/section/driver-license/classes-driver-licenses"
+        },
+        {
+          "label": "SWANA certification disciplines",
+          "href": "https://swana.org/training-certification/swana-certifications"
+        },
+        {
+          "label": "SWANA recycling systems course",
+          "href": "https://swana.org/training-certification/find-a-course/training-course/managing-recycling-systems"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Collection requests and program reporting",
+      "links": [
+        {
+          "label": "NYC311 missed trash, recycling or compost collection",
+          "href": "https://portal.311.nyc.gov/article/?kanumber=KA-01788"
+        },
+        {
+          "label": "Dallas solid waste plan",
+          "href": "https://dallascityhall.com/departments/sanitation/lswmp/Pages/default.aspx"
+        },
+        {
+          "label": "Philadelphia recycling tonnage report guides",
+          "href": "https://www.phila.gov/documents/act-101-recycling-tonnage-report-guides/"
+        },
+        {
+          "label": "Dallas sanitation performance measures",
+          "href": "https://dallascityhall.com/departments/budget/financialtransparency/AnnualBudget/6.%20Strategic%20Overview.pdf#page=43"
+        },
+        {
+          "label": "CalRecycle annual reporting context",
+          "href": "https://calrecycle.ca.gov/lgcentral/annualreport/"
+        }
+      ]
+    }
+  ],
+  "thirtyDayPlugin": {
+    "badge": "Paper portfolio",
+    "title": "Build four small work samples on one track",
+    "summary": "Work with made-up reports and read-only public references. Leave all actual collection, service requests and field records outside the work.",
+    "tracks": [
+      {
+        "id": "program",
+        "title": "Recycling program coordination",
+        "badge": "Program",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make a responsibility chart using the Dallas coordinator specification and solid waste plan. Include one vendor report, one public notice and one budget question. Label who may prepare, review and make a decision. Mark any unknown assignment clearly."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the Philadelphia tonnage report guides to draft a two-stream reporting worksheet from made-up receipt summaries. Give each total a unit and a period. Keep the draft number and one unresolved classification apart from the verified inputs."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use Portland Community College’s outreach duties and the SWANA recycling systems course description to draft a short public notice with a review box. Pick a simulated program and make the audience, current version and approval owner clear. Leave all actual material rules to the local program."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the Dallas sanitation budget performance table to write a one-page review of two synthetic program measures. Identify which number is a target and which is observed, and show where each denominator comes from. End with one decision for review."
+          }
+        ]
+      },
+      {
+        "id": "crew",
+        "title": "Refuse and recycling collection",
+        "badge": "Collection",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Using NYC311’s public missed-collection categories, build an exception index of five made-up service requests. Label the material and record state for each line. A partner should be able to separate an unverified complaint from an assigned follow-up."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the Dallas trainee work-report list to build a handoff index for a simulated shift. Keep a daily work report, equipment-related paperwork reference and service notes distinct. Date each record and give it a responsible role without any equipment task or route detail."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Compare the Philadelphia and New York City job specifications on one sheet. Separate manual collection, any assigned driving and the credentials named by each employer. Label which requirements are verified and which a hypothetical applicant still needs to check."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the New York City public salary and benefits description to make a first-month pay worksheet for two hypothetical collection offers. Separate paid hours, a stated pay step and a training cost. Label the written or assumed input for each number and leave any premium unknown."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,577 @@
+{
+  "pairId": "parts-salespersons-vs-stockers-and-order-fillers",
+  "locale": "en",
+  "title": "Parts Salespersons vs. Stockers and Order Fillers: Quote the Part or Confirm the Order?",
+  "shortTitle": "Parts Salespersons vs. Stockers and Order Fillers",
+  "description": "Compare catalog lookup with order fulfillment, U.S. wages, employer training, and two ways to practice with simulated records.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At a parts counter, someone is waiting for a price and needs you to check which catalog application their request describes. At the order desk, the price can already be settled while a line remains open because the recorded item and location disagree. Choose parts sales if you enjoy asking a customer to clarify what they need and explaining a quote they can act on. Choose stocking and order filling if you like matching an order to the right item, checking quantities and tracing the cause of a shortage. The same store can blend those duties. Ask which job you would do most often and how much of it takes place in front of customers.",
+    "roleA": {
+      "badgeTitle": "Parts Salespersons",
+      "riasecLabel": "Holland RCE",
+      "aliases": "Parts Counterperson, Parts Specialist",
+      "keywords": "Electronic parts catalog, application qualifier, parts quote, POS"
+    },
+    "roleB": {
+      "badgeTitle": "Stockers and Order Fillers",
+      "riasecLabel": "Holland CRE",
+      "aliases": "Order Filler, Stock Clerk",
+      "keywords": "SKU, bin location, pick list, inventory discrepancy log"
+    },
+    "interviewBoundaryTitle": "Find out who owns the exception",
+    "interviewBoundaryQuestions": [
+      "When a catalog entry has an unresolved qualifier, who checks the application and who can send the quote?",
+      "If a pick list and bin record disagree, who resolves the quantity and who can release the order?"
+    ],
+    "riasecBoundaryNote": "The Holland ordering suggests different proportions of practical, organized and persuasive work. Compare the real routine and employer expectations before drawing a conclusion about fit."
+  },
+  "topology": {
+    "title": "Follow the request from a catalog inquiry to an order line",
+    "summary": "A parts desk prepares a quote for a particular application. An order desk reports whether an item and quantity are accounted for against an actual order.",
+    "ariaLabel": "Comparison of parts quotation and order fulfillment work",
+    "leftZoneTitle": "Parts salesperson: clarify the application and explain the quote",
+    "leftSteps": [
+      {
+        "title": "Translate a request into a catalog question",
+        "detail": "A customer or service desk can give a description that matches several electronic catalog entries. A parts salesperson identifies the missing qualifier and records where it came from. The Auto Care Association distinguishes application data in ACES from the product information exchanged through PIES."
+      },
+      {
+        "title": "Keep the quote tied to the lookup",
+        "detail": "A quote can reference the catalog entry and revision, quantity, quoted price and when it was prepared. A counter system may connect the electronic catalog to the point of sale. O’Reilly describes such a link in its fiscal 2025 filing. Local availability and unresolved qualifiers still need their own status."
+      },
+      {
+        "title": "Explain the next decision",
+        "detail": "If the application is unresolved, say which detail is missing and which person can review it. The customer should be able to tell whether they are looking at a price, a confirmed application or an expected availability date. The receiving desk needs the same references if it takes the next call."
+      }
+    ],
+    "centerZoneTitle": "One item can appear in two records with different questions",
+    "upperBridge": {
+      "title": "Catalog to customer",
+      "line1": "Application reference and quoted product",
+      "line2": "Price and unresolved questions the requester can understand"
+    },
+    "lowerBridge": {
+      "title": "Order to inventory desk",
+      "line1": "Order line, item identifier and recorded bin",
+      "line2": "Quantity and location evidence for the assigned reviewer"
+    },
+    "rightZoneTitle": "Stocker or order filler: give the order line a verified status",
+    "rightSteps": [
+      {
+        "title": "Start with the requested line",
+        "detail": "The pick list establishes which order and quantity the record concerns. A stock keeping unit, or SKU, can point to the item in the employer’s system. GS1 US separately describes trade item identifiers and logistics unit identifiers. Ask what the identifier in your employer’s system actually represents."
+      },
+      {
+        "title": "Reconcile order and location information",
+        "detail": "An item can have a valid code and still lack a confirmed bin status. Check what the recorded line actually says about quantity and location. A discrepancy log can preserve the conflicting entries and their timestamps so another person can investigate without repeating the whole order review."
+      },
+      {
+        "title": "Report the difference and route it",
+        "detail": "Log reconciled and open lines. Employers can delegate routine substitutions to associates within policy, as Walmart’s Perrysburg posting illustrates. Route exceptions, corrections and release to designated staff."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the working day, including why you might leave",
+    "summary": "A counter can be demanding because a customer is waiting through several rounds of clarification. An order shift can be demanding because the same accuracy check is repeated many times under a deadline.",
+    "roleAColumn": "Parts Salespersons",
+    "roleBColumn": "Stockers and Order Fillers",
+    "expandButtonLabel": "Show 4 more rows: approval, training, pay and progression",
+    "collapseButtonLabel": "Hide 4 rows: approval, training, pay and progression",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Usual claimant and work product",
+        "roleA": "A customer or professional service provider needs a price and a reliable description of which request is being priced. A catalog-backed quote or escalation note should let the next salesperson pick up the case without guessing which application was considered.",
+        "roleB": "The order desk or customer pickup team needs to know which lines can be accounted for and which are unresolved. A location-backed status or inventory discrepancy note lets the team follow an individual line even if other items in the order are ready.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "What is in front of you",
+        "roleA": "An electronic parts catalog, application qualifiers, a parts quote and POS records carry different pieces of the request. At O’Reilly the point-of-sale system integrates with an electronic catalog. Read the current catalog entry and keep the quote reference visible when the customer asks a follow-up question.",
+        "roleB": "A pick list, SKU, assigned bin and discrepancy log help connect an order with a particular item and location. Employers may use a scanner and inventory software. A valid barcode symbol can identify the item or logistics unit while leaving the quantity and location still to be checked.",
+        "defaultVisible": true
+      },
+      {
+        "id": "cost",
+        "dimension": "Hard parts of a shift",
+        "roleA": "A counter job can involve standing, repeated questions, impatient customers and returns related to earlier promises. When an employer attaches incentives to performance, ask how targets interact with time spent clarifying requests. If ambiguity and repeated explanations wear you down, a catalog interest alone may be too little.",
+        "roleB": "A stock or order shift can involve prolonged movement, repetitive tasks and pace pressure. Some workplaces include early, evening or weekend hours. A store fulfillment team can also dispense orders to waiting customers. If you need a fixed weekly schedule or long uninterrupted desk work, verify these costs in the named vacancy.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employer",
+        "dimension": "Where the duties overlap",
+        "roleA": "Retail auto parts stores, dealerships and wholesale suppliers can have distinct customer desks. A municipal fleet parts job can mix procurement and stock, so a familiar parts title may conceal much less retail conversation. Ask who receives the written output for most of the working week.",
+        "roleB": "Stock and order work can appear in stores, municipal stockrooms and warehouses. Typical mixes can range from putting merchandise into stock to filling specific customer requests. Walmart’s Perrysburg store example combines order fulfillment with customer-facing duties. San Diego’s class example mixes stock records with issuing parts.",
+        "defaultVisible": true
+      },
+      {
+        "id": "approval",
+        "dimension": "Approvals after a mismatch",
+        "roleA": "A salesperson can identify conflicting application information and explain why the quote is pending. A qualified catalog or parts lead may resolve the application question under employer policy. Return approvals and changes to the price may have a different delegated owner.",
+        "roleB": "Report any item, bin or quantity discrepancy. Associates may make delegated routine substitutions within policy. Ask who reviews exceptions, who records the approved response, and who can correct inventory or release orders.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Typical entry and extra conditions",
+        "roleA": "BLS lists no formal educational credential and moderate-term on-the-job training as typical. O’Reilly describes a first year with product training and an exam after finishing the internal requirements. ASE Parts Specialist certification uses a separate examination and evidence of experience.",
+        "roleB": "BLS lists no formal educational credential and short-term on-the-job training as typical. A public employer can ask for more. San Diego’s Auto Parts Stock Clerk classification lists alternative experience requirements and a California Class C license at hire. Confirm whether the specific opening applies them.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay",
+        "dimension": "Compare pay where the hours are comparable",
+        "roleA": "A national median describes employees at the middle of this wage distribution. The O’Reilly filing describes incentive opportunities for its store workers. A new hire still needs the written base rate, ordinary paid hours and how the particular store calculates any variable pay.",
+        "roleB": "A warehouse, store or civil-service stockroom can have very different terms. For example, the Perrysburg posting separates an hourly range from conditional extras, while San Diego lists an annual class range. Confirm the schedule, base rate and likelihood of a pay supplement in the actual offer.",
+        "defaultVisible": false
+      },
+      {
+        "id": "path",
+        "dimension": "Experience to build if you want to move",
+        "roleA": "A clean quote audit and evidence that you handle repeat professional customers can support an application for commercial accounts, purchasing support or a lead counter role. Look for assignments that let you follow an exception through review and explain it to the customer afterwards.",
+        "roleB": "A record of accurate counts and useful discrepancy notes can support applications to inventory control or fulfillment supervision. Seek work that includes investigating differences in source records and learning who approves corrections. An employer may use different job titles for that progression.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A customer asks whether a backordered line can go today",
+    "summary": "In this simulated shift, the parts counter has a quote for a cataloged item. An inventory screen shows a similarly described item in another bin. The customer wants a single yes or no.",
+    "triggerLabel": "What the two records say: ",
+    "triggerBody": "The quote refers to an application whose qualifier is still open. The inventory line refers to a different SKU and its own location record. There is no accepted substitution or release decision in the file.",
+    "triggerCaveat": "Work only with the paper records. The case is about who can approve each status note and who reviews the open exception.",
+    "rows": [
+      {
+        "stage": "Preserve the quote and outstanding question",
+        "roleLabel": "Parts desk",
+        "tone": "roleA",
+        "verifiedFacts": "The quote identifies the requested catalog reference. The application qualifier is unresolved.",
+        "openGaps": "The quote alone leaves the requested application open. A recorded price does not settle the pending fitment review.",
+        "actionAndApproval": "The parts lead reviews the quote status note. The assigned sales clerk records the approved note and leaves any application or substitution decision with the designated owner."
+      },
+      {
+        "stage": "Keep the other identifier visible",
+        "roleLabel": "Order desk",
+        "tone": "roleB",
+        "verifiedFacts": "The bin entry is for the other SKU and identifies that entry separately from the requested order line.",
+        "openGaps": "Evidence for the recorded item does not establish that the desired SKU is available. The order still has an open release decision.",
+        "actionAndApproval": "The inventory lead approves the discrepancy note. The assigned order clerk records it after approval and leaves correction or release pending with the designated authority."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What both desks should be able to see later",
+    "recoveryAcceptanceCriteria": "Someone picking up the issue can retrieve the exact quote and order line. Both status notes retain the applicable IDs, their owner and the open decision. The customer receives a dated update that distinguishes what was quoted from what is confirmed for the order.",
+    "defenseLayerNote": "Similar descriptions can show up in both systems. Retaining both item identifiers and the origin of each one gives the reviewer enough context to reconstruct the disagreement."
+  },
+  "payAndCerts": {
+    "title": "Compare the complete offer and check what the credential covers",
+    "summary": "National wages overlap. The order filler figures lead at two lower percentiles, while parts sales leads at the median and the two upper points.",
+    "salaryHeading": "May 2025 U.S. employee wages and examples from named employers",
+    "salaryBody": "In May 2025 national OEWS gross straight-time employee wages, stockers and order fillers led at the 10th and 25th percentiles. Parts salespersons led at the 50th, 75th and 90th. From lowest to highest of those five percentiles, parts sales wages are $13.58, $15.92, $18.57, $23.97 and $30.24 an hour, or $28,240, $33,110, $38,630, $49,850 and $62,890 a year. For stockers and order fillers the same points are $14.48, $16.56, $17.95, $21.47 and $23.68 an hour, or $30,110, $34,450, $37,330, $44,650 and $49,260 a year. At the median the difference is $0.62 an hour or $1,300 a year in favor of parts sales. The wage definition can include commissions and some incentive pay and excludes overtime and shift premiums, employer benefit costs and self-employment.\n\nO’Reilly’s fiscal 2025 filing describes store incentive opportunities on top of an hourly base. It provides no individual payout amount. Walmart’s Perrysburg, Ohio online order filling bulletin gives a $14 to $27 hourly range for full- or part-time work, with possible performance pay and separate conditional hourly premiums of $0.35 to $3.00. San Diego’s Auto Parts Stock Clerk class lists an annual range of $43,846.40 to $52,977.60. This public class combines stockroom and parts duties. Read each example in its own schedule and employer context.\n\nConsider two simulated offers in one labor market. A counter job paying $19 an hour for 1,850 paid hours produces $35,150 in annual base pay. Subtract $900 in commuting costs and the comparison figure is $34,250. A stock job at $18.50 for 1,920 paid hours produces $35,520. After $1,200 in commuting costs the figure is $34,320. The difference is $70 a year before taxes and benefits. An agreed $0.75 evening premium covering 500 eligible hours would add $375 to that stock offer. Check the exact eligible hours rather than extending the premium to the whole year. For a five-year view, enter each year’s reliably scheduled hours, confirmed raises and one-time training expenses in their own columns. Keep expected incentives separate from guaranteed amounts.",
+    "certs": [
+      {
+        "name": "ASE Parts Specialist P1 or P2",
+        "officialScope": "ASE offers P1 for medium or heavy truck parts and P2 for automobile parts. Certification requires the pertinent exam and documentation of relevant experience, ordinarily two years in parts work. The study guide describes credit for qualifying training.",
+        "workplaceBoundary": "The ASE credential covers parts specialist knowledge and experience. An employer separately decides who can issue quotes and review exceptions. Repair experience alone does not fulfill the parts experience requirement.",
+        "verificationTips": "Check the current ASE issuer page for the exam you need and confirm how your work or training documents count. Ask your employer whether the credential matters for the opening or a later step.",
+        "officialLinks": [
+          {
+            "label": "ASE Parts Specialist issuer page",
+            "href": "https://ase.com/tests/p1-p2/"
+          },
+          {
+            "label": "ASE study guide, page 4",
+            "href": "https://www.ase.com/uploads/Parts-Specialist-Guide-2025.pdf#page=4"
+          }
+        ]
+      },
+      {
+        "name": "Employer training and public stockroom requirements",
+        "officialScope": "O’Reilly describes an internal Certified Parts Professional test after its training requirements. San Diego’s Auto Parts Stock Clerk classification lists experience alternatives and a valid California Class C license at hire. These are named employer or local conditions.",
+        "workplaceBoundary": "An internal exam or civil-service qualification serves that employer’s hiring or training process. System permissions and approval of inventory changes depend on local assignment. Ask for the permission scope that applies to the vacancy.",
+        "verificationTips": "Read the current employer requirements. San Diego lists six months full-time receiving, storing or issuing automotive parts from a stockroom, or one year full-time in full-service automotive parts sales at a facility such as a wholesale automotive parts warehouse, retail auto parts store or dealership parts department. Check the current recruitment bulletin for requirements.",
+        "officialLinks": [
+          {
+            "label": "O’Reilly FY2025 annual filing",
+            "href": "https://www.sec.gov/Archives/edgar/data/898173/000089817326000009/orly-20251231x10k.htm"
+          },
+          {
+            "label": "San Diego class 1294",
+            "href": "https://www.governmentjobs.com/careers/sandiego/classspecs/1481440"
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Before applying, test one skill and one work condition",
+    "summary": "Use a brief paper example to show how you manage an incomplete record. In the interview, find out how often that kind of exception actually comes up.",
+    "skillsHeading": "Skills you can demonstrate",
+    "skillsOptions": [
+      {
+        "id": "clarify",
+        "track": "roleA",
+        "label": "Translate a vague request",
+        "summary": "Write two clarifying questions for an invented request, link the resulting quote to its catalog revision and show one qualifier that remains unresolved.",
+        "interviewQuestions": [
+          "Which application questions should a new counter hire pass to a lead?"
+        ]
+      },
+      {
+        "id": "quote",
+        "track": "roleA",
+        "label": "Explain price and availability separately",
+        "summary": "Write a reply to a simulated customer stating which price is quoted, whether availability was verified and when the next status update is expected.",
+        "interviewQuestions": [
+          "Who gives a customer an update when the availability shown at the counter changes?"
+        ]
+      },
+      {
+        "id": "reconcile",
+        "track": "roleB",
+        "label": "Trace a single discrepancy",
+        "summary": "Show a mock pick list and bin record with one mismatch. Point to both records in the note and give the order desk enough context to check it later.",
+        "interviewQuestions": [
+          "What record would I be expected to reference when the quantity in the system and at the location differs?"
+        ]
+      },
+      {
+        "id": "handoff",
+        "track": "roleB",
+        "label": "Summarize an incomplete order",
+        "summary": "Make a status list which names the ready lines and the lines still pending. Keep a named reviewer responsible for the unresolved record.",
+        "interviewQuestions": [
+          "Who reviews a list of held lines, and who is authorized to update the order?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions to check with the employer",
+    "conditionsOptions": [
+      {
+        "id": "counter",
+        "track": "roleA",
+        "label": "Handle interruptions and returns",
+        "summary": "A brief inquiry can interrupt the follow-up on a complicated quote. Ask how the counter keeps ownership clear for both customers.",
+        "interviewQuestions": [
+          "What portion of a normal shift is spent answering phones, checking quotes and handling return requests?"
+        ]
+      },
+      {
+        "id": "incentive",
+        "track": "roleA",
+        "label": "Work with a pay target",
+        "summary": "Conditional pay can depend on individual or store performance. Compare the base rate first and ask how the written terms handle returns and training periods.",
+        "interviewQuestions": [
+          "Which metrics affect variable pay, and when do new staff become eligible?"
+        ]
+      },
+      {
+        "id": "schedule",
+        "track": "roleB",
+        "label": "Accept the required shift pattern",
+        "summary": "An opening can list more than one starting window, with part-time and full-time terms. The days and hours in your offer determine what you can budget.",
+        "interviewQuestions": [
+          "What paid hours are guaranteed, and how far in advance does the start time change?"
+        ]
+      },
+      {
+        "id": "routine",
+        "track": "roleB",
+        "label": "Keep accuracy through repetitive work",
+        "summary": "Order volume and repetition can make concentration matter late in a shift. Ask what happens when a line needs review and other orders are still coming in.",
+        "interviewQuestions": [
+          "How are accuracy and speed assessed, and who is available when a discrepancy stops a line?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Which document or system status would I own on a normal shift?",
+      "What happens to my paid hours and duties when the store is less busy?"
+    ],
+    "crossTrackNote": "Keep track of whether you prefer the end product or simply the particular conditions at one employer. A different site can change the workload substantially.",
+    "offlinePrintHint": "Circle the task you can show on paper. Underline the question you want to ask in an interview."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute trial: which rows can you report?",
+    "summary": "Choose one desk and write a short status note using the simulated records below. Everything needed is on the page.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Optional references for the record types: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "Auto Care Association catalog data comparison",
+        "href": "https://www.autocare.org/docs/default-source/data-standards/awda-aces-pies-one-pager-%281%29.pdf#page=1",
+        "note": "See the application and product information distinction."
+      },
+      {
+        "label": "GS1 US guide to item and logistics identifiers",
+        "href": "https://www.help.gs1us.org/barcodes-available-in-gs1-us-data-hub",
+        "note": "See why an order line and a product identifier answer different questions."
+      }
+    ],
+    "factSummaryHeading": "Wednesday at 09:45 local time: ",
+    "factSummary": "A. Quote register CQ8 rev 4 contains five listed requests. Include rows whose catalog copy is rev 4 and whose application reference reads AP9. Q31 and Q34 meet both conditions. Q32 shows AP9 with catalog copy rev 3. Q33 has rev 4 with a blank application reference. Q35 has rev 4 and AP8. Parts lead Jan approves the status note. Allocated sales clerk Elin records the approved note. Whether any item fits remains unknown.\n\nB. Order list OL3 rev 2 contains four listed lines. Include rows with order reference OR7 and a verified match between the recorded item and bin. O41 and O44 meet both conditions. O42 has OR7 but an unverified bin. O43 has a verified item and bin but order reference OR8. Inventory lead Max approves the status note. Assigned order clerk Sam records the approved note. Release of the order is unknown.",
+    "taskA": {
+      "title": "A. Write the quote register note",
+      "instruction": "Give the time, record and revision, qualifying request count over all listed requests, and each ID with its reason for inclusion or exclusion. Ask for approval of this note only. Name the designated recorder and state the open decision."
+    },
+    "taskB": {
+      "title": "B. Write the order list note",
+      "instruction": "Give the time, record and revision, qualifying line count over all listed lines, and each ID with its reason for inclusion or exclusion. Ask for approval of this note only. Name the designated recorder and state the open decision."
+    },
+    "rubricTitle": "Score your note before opening a sample",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "Meet both shared checks and both checks for your chosen track.",
+    "rubricItems": [
+      "Both: State time, record ID and revision, unit and count over the full denominator.",
+      "Both: Distinguish the named approver from the person who records after approval.",
+      "Track A: Explain why every ID qualifies or fails.",
+      "Track A: Request note approval only and keep fitment unresolved.",
+      "Track B: Explain why every ID qualifies or fails.",
+      "Track B: Request note approval only and leave release unresolved."
+    ],
+    "sampleAnswerALabel": "Sample quote register note: ",
+    "sampleAnswerA": "At 09:45 local time Wednesday, CQ8 rev 4 has two qualifying requests among five listed. Q31 and Q34 carry the required revision and AP9. Q32 uses revision 3, Q33 omits an application and Q35 cites AP8. Please route this status note to parts lead Jan for approval, then to Elin at the sales desk for recording. The review screened records for completeness and the requested application reference. Actual fitment is still open.",
+    "sampleAnswerBLabel": "Sample order list note: ",
+    "sampleAnswerB": "At 09:45 local time Wednesday, two of four listed lines in OL3 rev 2 qualify. O41 and O44 are OR7 lines with confirmed item and bin matches. O42 lacks bin confirmation. O43 belongs to OR8 despite a verified location and item. I am asking inventory lead Max to approve only the written status. Sam at the order desk should record it after that approval. The record check leaves release unresolved."
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four paper deliverables",
+    "title": "Make a counter portfolio or a stockroom portfolio",
+    "summary": "Use invented item IDs, prices, bin names and customer references. The source links give examples of the kinds of records. Each exercise can use plain paper.",
+    "tracks": [
+      {
+        "id": "quotes",
+        "title": "Quote and catalog packet",
+        "badge": "Parts sales track",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Take three simulated requests and invent five catalog lines with different application references. Make a mapping sheet that points each request to a supported line or identifies the one missing qualifier."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Select two rows from the mapping sheet and make a separate quote for each with line ID, price, date and revision. Put the unresolved condition on the face of the quote so another reader can find it immediately."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write two versions of a short follow-up on one quote, one for the customer and one for the parts lead. Both must state the same status and use the same quote reference, while the lead sees the unresolved application detail."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble a packet containing your original quote, a simulated later revision and an exception index. Ask a reader to trace the current version from the index and identify which decision still belongs to the parts lead."
+          }
+        ]
+      },
+      {
+        "id": "orders",
+        "title": "Order status and discrepancy packet",
+        "badge": "Stock and order track",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Make a simulated four-line order register and a separate sheet listing four item and bin status records. Link each order line to its matching entry or mark it unresolved with the basis."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the register to draft a discrepancy report for two lines, one with a quantity disagreement and one with a missing location verification. Reference the two source records and mark the respective problem distinctly."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Create an invented order status page in which ready, under review and released are separate fields. Trace the items still under review back to the discrepancy report. Leave release unapproved until the recorded owner provides approval."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Build an indexed handoff with the original order list, your status page and a simulated supervisor response on one note. Have a reader locate which review took place and which release decision is still open."
+          }
+        ]
+      }
+    ]
+  },
+  "tools": {
+    "title": "Work on the question that still matters",
+    "summary": "Choose a comparison, an interest exercise or an interview worksheet.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "Explore",
+        "tone": "roleA",
+        "title": "Check which tasks you seek out",
+        "description": "Look at the activities that hold your interest beyond the job title.",
+        "purposeHint": "Use after trying both paper exercises.",
+        "ctaLabel": "Open the Holland test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "work-style",
+        "badge": "Work style",
+        "meta": "Reflect",
+        "tone": "roleB",
+        "title": "Compare your working preferences",
+        "description": "Think about interruptions, setting and repeatable tasks.",
+        "purposeHint": "Use when both work products appeal to you.",
+        "ctaLabel": "Open the career test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Shortlist",
+        "meta": "Explore",
+        "tone": "neutral",
+        "title": "Compare another vacancy title",
+        "description": "Look at alternatives you are seeing in local job notices.",
+        "purposeHint": "Use when a posting combines duties.",
+        "ctaLabel": "Open the career comparison tool",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Interview",
+        "meta": "Prepare",
+        "tone": "accent",
+        "title": "Write questions about pay and approval",
+        "description": "Capture the missing details you need from each employer.",
+        "purposeHint": "Use before the first interview.",
+        "ctaLabel": "Open the career worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read each occupation",
+    "profileLinks": [
+      {
+        "label": "Parts Salespersons",
+        "href": "/en/career/jobs/parts-salespersons"
+      },
+      {
+        "label": "Stockers and Order Fillers",
+        "href": "/en/career/jobs/stockers-and-order-fillers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "overlap",
+      "question": "What if the job posting lists both selling and stocking parts?",
+      "answer": "That can be a genuine combination. A counter or fleet parts desk can also keep stock records or issue items. Ask to see a typical shift split between external customer requests, inventory reconciliation, internal requisitions and order handoff. Use the average working week and the main written deliverable to judge which role dominates."
+    },
+    {
+      "id": "entry",
+      "question": "Which role has the quicker typical entry route?",
+      "answer": "BLS identifies short-term training on the job for stockers and order fillers and moderate-term training for parts salespersons, with no formal educational credential typical for either. A particular vacancy can have qualifications beyond those norms. For example, San Diego’s municipal parts stock class also describes prior experience and a driving license."
+    },
+    {
+      "id": "pay",
+      "question": "Is the parts counter likely to pay more than order filling?",
+      "answer": "Either offer can pay more over a year. Guaranteed stock hours or shift premiums can outweigh a higher counter rate. Ask how counter incentives are earned. A 50-cent premium on 400 eligible hours adds $200. Compare paid hours and commuting costs locally. Check whether counter staff handle catalog qualifiers and quote exceptions beyond checkout and whether stock staff investigate discrepancies beyond restocking. Ask who approves a higher grade or raise and what duties qualify."
+    },
+    {
+      "id": "qualifier",
+      "question": "Does a price quote confirm that I have identified the right item?",
+      "answer": "A quote records a price associated with the product and application details used in the lookup. If a qualifier is missing, give the reader the current status and who will review it. The order team separately checks the item and location in its own records. A revised quote still requires that separate check if the order is outstanding."
+    },
+    {
+      "id": "stock",
+      "question": "Does a barcode tell me whether the item is available at the recorded location?",
+      "answer": "A barcode can express an item identifier or a logistics unit identifier. Recorded availability is an inventory claim requiring its own evidence. If the code identifies the correct product but the bin status is uncertain, preserve both details and route the open issue through the inventory team’s process."
+    },
+    {
+      "id": "automation",
+      "question": "What can software help with in these jobs in 2026?",
+      "answer": "An electronic catalog integrated with the point of sale can bring an item lookup and a quote record closer together, as O’Reilly describes. In a versioned Microsoft SharePoint list, staff can inspect earlier versions when version tracking is available. A history view can support an audit of how the recorded status changed. Actual fitment, quantity verification and the authority to release an order still depend on the underlying evidence and responsible staff."
+    },
+    {
+      "id": "progression",
+      "question": "Can stock work help me move into parts sales?",
+      "answer": "Yes, a stock role can teach how to identify an item and communicate a shortage. To demonstrate readiness for a counter opening, add evidence that you can clarify an application question and explain a quote to a customer. Verify whether the employer values ASE for further progression. Experience credit follows the credential issuer’s rules, so ask whether your actual duties qualify."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "U.S. occupations and named employers",
+      "links": [
+        {
+          "label": "O*NET Parts Salespersons",
+          "href": "https://www.onetonline.org/link/summary/41-2022.00"
+        },
+        {
+          "label": "O*NET Stockers and Order Fillers",
+          "href": "https://www.onetonline.org/link/summary/53-7065.00"
+        },
+        {
+          "label": "O’Reilly FY2025 annual filing",
+          "href": "https://www.sec.gov/Archives/edgar/data/898173/000089817326000009/orly-20251231x10k.htm"
+        },
+        {
+          "label": "Walmart online order filling in Perrysburg, Ohio",
+          "href": "https://careers.walmart.com/us/en/jobs/CP-4479-9038"
+        },
+        {
+          "label": "San Diego Auto Parts Stock Clerk class 1294",
+          "href": "https://www.governmentjobs.com/careers/sandiego/classspecs/1481440"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "May 2025 wages and BLS entry classifications",
+      "links": [
+        {
+          "label": "U.S. Parts Salespersons wages",
+          "href": "https://www.onetonline.org/link/localwages/41-2022.00"
+        },
+        {
+          "label": "U.S. Stockers and Order Fillers wages",
+          "href": "https://www.onetonline.org/link/localwages/53-7065.00"
+        },
+        {
+          "label": "BLS OEWS wage definitions",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS occupational education and training",
+          "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Credentials, record standards and software",
+      "links": [
+        {
+          "label": "ASE Parts Specialist issuer page",
+          "href": "https://ase.com/tests/p1-p2/"
+        },
+        {
+          "label": "ASE study guide, page 4",
+          "href": "https://www.ase.com/uploads/Parts-Specialist-Guide-2025.pdf#page=4"
+        },
+        {
+          "label": "Auto Care Association on ACES and PIES",
+          "href": "https://www.autocare.org/docs/default-source/data-standards/awda-aces-pies-one-pager-%281%29.pdf#page=1"
+        },
+        {
+          "label": "GS1 US trade item and logistics identifiers",
+          "href": "https://www.help.gs1us.org/barcodes-available-in-gs1-us-data-hub"
+        },
+        {
+          "label": "Microsoft SharePoint version history",
+          "href": "https://support.microsoft.com/en-us/sharepoint/data-and-lists/view-the-version-history-of-an-item-or-file-in-a-list-or-library"
+        }
+      ]
+    }
+  ]
+}

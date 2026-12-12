@@ -1,0 +1,618 @@
+{
+  "pairId": "electrical-and-electronic-equipment-assemblers-vs-timing-device-assemblers-and-adjusters",
+  "locale": "en",
+  "title": "Electrical and Electronic Equipment Assemblers vs. Timing Device Assemblers and Adjusters: Which Bench Fits?",
+  "shortTitle": "Electronics Assemblers vs. Timing Device Assemblers and Adjusters",
+  "description": "Compare electronics builds with timepiece assembly, adjustment and repair. See U.S. wage coverage, entry paths and a five-minute paper exercise.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "Two benches have trays of small parts. One worker checks that the tray belongs to an electronics build. The other examines a watch head and needs a timing report for that exact item.\n\nElectrical and electronic equipment assemblers build products such as wired equipment, control assemblies and electronic subassemblies. Their work can include inspecting and correcting defects within an assigned process. Timing device assemblers and adjusters build and inspect timepieces and can adjust or replace specified parts in repair work. Detroit watch-head assembly at Shinola is one example of new production. The repair and adjustment tasks in the national occupation also reach beyond a new-watch line.\n\nWhen work pauses, the electronics bench may need an order, a bill of materials and a component lot. The timepiece bench may need the individual item, its work scope and a finding tied to it.",
+    "roleA": {
+      "badgeTitle": "Build the specified electronic assembly",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Electronic assembler, electronics assembler, electrical assembler",
+      "keywords": "Work order, bill of materials, lot traceability, IPC-A-610, ESD"
+    },
+    "roleB": {
+      "badgeTitle": "Assemble or adjust the identified timepiece",
+      "riasecLabel": "Holland RCI",
+      "aliases": "Timing device assembler and adjuster, watch assembler",
+      "keywords": "Watch head, loupe, timing report, movement, repair scope"
+    },
+    "interviewBoundaryTitle": "Two questions that reveal the job",
+    "interviewBoundaryQuestions": [
+      "In this electronics role, which part of the work order does the assembler record and who decides what to do with a component mismatch?",
+      "At this timepiece bench, will I build new watch heads, document adjustment findings, or support repair work on individual items?"
+    ],
+    "riasecBoundaryNote": "Holland RCI describes an interest pattern derived from the six scores for these occupations. It can help you choose what to try first. It does not establish your skill, eyesight, work authorization or hiring eligibility."
+  },
+  "topology": {
+    "title": "Follow the evidence through each bench",
+    "summary": "The left side follows a production order through electronics assembly. The right side follows an individual timepiece through assembly or bench review. These are illustrative handoffs with separate review roles. The employer examples support the work settings while the paper packets define the specific records used here.",
+    "ariaLabel": "Two three-step work paths for electronic assemblies and timepiece records",
+    "leftZoneTitle": "Electronics build",
+    "leftSteps": [
+      {
+        "title": "Identify the build",
+        "detail": "Match the order and product version to the bill of materials and part labels. A similar part description can appear on more than one job. Traceability helps a second worker reconstruct which lot was recorded for this build."
+      },
+      {
+        "title": "Record what was observed",
+        "detail": "Keep the assembly record and any evidence of a mismatch linked to the product. Write down whether the issue is a component identity gap, a missing check or a documented result. Each can call for a different reviewer."
+      },
+      {
+        "title": "Hand it to quality",
+        "detail": "Report the affected order or lot, leave an unresolved line visible and route it to the assigned decision owner. A later disposition belongs beside the observation and its source, with the assembly or release decision made under the shop's assignments."
+      }
+    ],
+    "centerZoneTitle": "What crosses the handoff",
+    "upperBridge": {
+      "title": "Identity stays with the evidence",
+      "line1": "Electronics ties component and lot to the build.",
+      "line2": "Timepieces tie findings to the individual item and work scope."
+    },
+    "lowerBridge": {
+      "title": "A decision needs its own record",
+      "line1": "A scanned component shows what was identified.",
+      "line2": "A saved reading shows what was recorded."
+    },
+    "rightZoneTitle": "Timepiece build or bench review",
+    "rightSteps": [
+      {
+        "title": "Identify the item",
+        "detail": "Find the device and the assigned work scope. A new watch head may have a production assignment. A timepiece already in service may come with an adjustment or a repair question, with separate evidence about the condition of that item."
+      },
+      {
+        "title": "Keep the result with the item",
+        "detail": "A loupe can support close visual inspection. A timing report can carry a recorded rate or other observation. Keep source identity visible so a second reader can tell whether the finding belongs to the device described."
+      },
+      {
+        "title": "Hand off the open question",
+        "detail": "Keep a discrepancy open when a finding lacks a link to the item or its scope. The reviewer approves the disposition, then the assigned record owner files it."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work you would actually take home in your head",
+    "summary": "The first four rows show the work, tools, handoff and responsibility. Expand for employers and demand, education and transition, and working conditions.",
+    "roleAColumn": "Electrical and electronic equipment",
+    "roleBColumn": "Timing devices and adjustment",
+    "expandButtonLabel": "Show 3 rows on employers and demand, education and transition, and working conditions",
+    "collapseButtonLabel": "Hide employers and demand, education and transition, and working conditions",
+    "rows": [
+      {
+        "id": "output",
+        "dimension": "Output and daily task",
+        "roleA": "A completed electronic assembly travels with records tied to the order. The work may include reading specifications, handling components, labeling and inspecting an assembly or reporting a discrepancy. A finished board or control assembly still needs its own record when it moves downstream.",
+        "roleB": "Output may be a newly assembled watch head, an adjustment result or a timepiece with a documented repair decision. The occupation also includes clocks and chronometers. The range matters when a listing promises precision work but gives little detail about the bench assignment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools and materials",
+        "roleA": "Electrical assemblies may use labeled components, fixtures, magnification, a bill of materials and ESD-controlled workstations where the product calls for them. IPC-A-610 is an example of an acceptance reference used in electronics work. The actual order identifies which requirements are in force.",
+        "roleB": "A precision bench can use a loupe, small parts fixtures and a timepiece-specific instrument or result display. A mechanical watch analyzer can show rate, beat error and amplitude. A recorded measurement only becomes useful for handoff when the item and context are identifiable.",
+        "defaultVisible": true
+      },
+      {
+        "id": "handoff",
+        "dimension": "A discrepancy worth reporting",
+        "roleA": "A bin label that differs from the part listed on the order is a component or traceability question. A note about that lot helps materials and quality staff find the issue. Copying a result from a nearby unit makes the next review harder.",
+        "roleB": "A timing record filed with a similar device may show a result for the wrong watch. Report the device shown, intended record and unresolved identity. A result with a convincing number still belongs to the unit named on its source.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Assigned authority",
+        "roleA": "An assembler can document and escalate evidence under the site process. Work to a customer acceptance requirement is different from authority to approve a substitution, change a requirement or release a lot. Find out how those roles are assigned before comparing job titles.",
+        "roleB": "A bench worker may be assigned assembly, adjustment or a repair task. An exception to the scope or acceptance decision still has an owner. A manufacturer and a repair employer can assign review differently. Ask who signs off a new build or records a changed service scope.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employers and demand",
+        "roleA": "Look at electronics manufacturers and component or equipment producers. A repeat production order can give you depth on one product, while a smaller custom build can give you more changes to track. Ask whether orders move by stable product families or change with client programs. One posting reveals its own work mix.",
+        "roleB": "Watch manufacturers, precision assembly groups and timepiece service benches represent different candidates for your search. A production line may organize around models and batches. A bench with adjustment work may organize around individual items and what arrives for review. Ask where new orders and repeat service enter that employer's schedule.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Education and transition",
+        "roleA": "O*NET assigns this occupation to Job Zone 1–2, whose education description points to high school or GED with exceptions. An employer may add its own experience requirements. O*NET lists Electrical and Electronic Equipment Assembler as an example Registered Apprenticeship title. Compare sponsor offers for paid hours and who reviews each competency.",
+        "roleB": "O*NET also places this occupation in Job Zone 1–2. Shinola's Detroit new-watch assembly example listed high school or equivalent and preferred relevant experience. North Seattle College and Paris Junior College document separate, longer watch technology paths. Classroom training can support a move toward broader bench work if the employer uses those skills.",
+        "defaultVisible": false
+      },
+      {
+        "id": "conditions",
+        "dimension": "Working conditions and trade-offs",
+        "roleA": "Ask how fixtures, magnification and seating vary. Repeated handling, standing or sitting, and maintaining output through schedule changes can be demanding in different ways. The harder psychological moment may be speaking up about an identity issue while the next station needs the build.",
+        "roleB": "The close-view work can mean maintaining steady attention on delicate pieces during extended seated tasks, as one named assembly posting describes. Adjustment or repair assignments can add uncertainty about the condition of a particular item. Ask how bench staffing, rechecks and inspection time fit the shift before assuming the work will feel quiet.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "Two similar labels create two different review queues",
+    "summary": "In this paper-only example, a work-order packet and an individual timepiece record arrive for the same simulated handoff. Each has evidence that looks like it could complete a line. The next worker needs a legible account of where the documents actually belong.",
+    "triggerLabel": "What triggered the review: ",
+    "triggerBody": "A replacement label on an electronics record points to a different lot. Separately, a timing report header identifies a different timepiece. Keep the product and device identities visible while the two discrepancies are reviewed.",
+    "triggerCaveat": "The simulated authority assignments apply to this paper exercise. They do not specify any employer's internal approval scheme.",
+    "rows": [
+      {
+        "stage": "Build order exception",
+        "roleLabel": "Electrical and Electronic Equipment Assemblers",
+        "tone": "roleA",
+        "verifiedFacts": "The order gives the required component identity and shows a different lot on an attachment.",
+        "openGaps": "The attachment does not establish the required lot or permission to substitute a component.",
+        "actionAndApproval": "The assembler describes the mismatch. The production quality reviewer approves any document disposition and the assigned production recorder files the decision."
+      },
+      {
+        "stage": "Bench record exception",
+        "roleLabel": "Timing Device Assemblers and Adjusters",
+        "tone": "roleB",
+        "verifiedFacts": "The timing report header names a device and the bench packet names a different device.",
+        "openGaps": "A timing finding for the intended item is still unknown. A different item's report cannot fill that field.",
+        "actionAndApproval": "The bench worker reports the discrepancy. The bench lead approves a documentation disposition and the bench coordinator enters it."
+      },
+      {
+        "stage": "Next-shift check",
+        "roleLabel": "Assigned recorder",
+        "tone": "roleA",
+        "verifiedFacts": "The original records remain identifiable, and the unresolved lines are separate.",
+        "openGaps": "No decision on physical release, adjustment, work completion or an alternate result has been established.",
+        "actionAndApproval": "Keep the line open until a matching record and authorized disposition are documented."
+      }
+    ],
+    "recoveryAcceptanceTitle": "When the record can close",
+    "recoveryAcceptanceCriteria": "A second reader can identify the item, see why the evidence was questioned and find the authorized disposition next to its source. Count the assembly and timing lines separately. A resolved documentation issue should remain distinguishable from any separate decision about physical release or further work.",
+    "defenseLayerNote": "A component label identifies a lot. A condition judgment needs its own evidence. A timing report is a finding for the device it identifies. These records belong with their source identities through every handoff."
+  },
+  "payAndCerts": {
+    "title": "Pay, training and permission to sign",
+    "summary": "Compare national wage data and local written offers separately. Then verify what the credential demonstrates, which employer asks for it and who assigns work at that bench.",
+    "salaryHeading": "U.S. hourly wage distributions, May 2025",
+    "salaryBody": "At the low end, the timing-device 25th percentile of $13.96 is below the pooled electronics 10th percentile of $17.00, even while the timing-device median of $30.11 exceeds the pooled median of $22.04. The U.S. May 2025 OEWS exact timing-device row, 51-2061, has hourly percentiles at 10, 25, 50, 75 and 90 of $13.41, $13.96, $30.11, $34.97 and $37.63. The electronics occupation's wage link displays the combined 51-2028 group, including 51-2022 and 51-2023. Its corresponding hourly percentiles are $17.00, $18.45, $22.04, $24.84 and $30.27. The $8.07 difference compares the exact timing row median with the pooled median, and the electronics occupation's separate distribution is unknown from these tables. They describe covered U.S. employee straight-time gross wages, excluding overtime premiums, shift differentials and employer benefits.\n\nAn employee offer can specify base pay, shift differentials or overtime by assignment. For electronics work, ask when a trainee begins the production rate and whether an inspection or records qualification changes the grade. In a timing role, an hourly production job and a bench job with an incentive plan can have different guarantees. Ask what counts as a payable unit, whether review and rework time are paid and who decides when an incentive applies. Neither national series gives an entrant rate or self-employed take-home pay.\n\nFor two same-city offers, write down actual planned paid hours and the guaranteed rate for each year. Add premiums only when the offer describes how to earn them. A paid trainee job starts generating wages during training. A campus watch program can have tuition, tools and unpaid lab hours before full-time earnings begin. Compare five annual net cash flows through the end of Year 5. Use either direct tuition costs or the financed down payment, fees and repayments for the same tuition, counting that cost once. Report any remaining loan balance and foregone alternative earnings separately.",
+    "certs": [
+      {
+        "name": "Electronics assembly acceptance and IPC training",
+        "officialScope": "IPC-A-610 gives visual acceptability requirements for electronic assemblies. The Global Electronics Association distinguishes operator training from a Certified IPC Specialist credential used to demonstrate understanding of the standard.",
+        "workplaceBoundary": "A customer's job may cite an IPC document and revision. Training can demonstrate familiarity with that material. Your employer still assigns who documents findings, who dispositions exceptions and who releases an assembly.",
+        "verificationTips": "Confirm the standard, revision and modules named by the employer. Ask whether certification is funded and what supervised work follows.",
+        "officialLinks": [
+          {
+            "label": "IPC-A-610J public scope",
+            "href": "https://www.ipc.org/TOC/IPC-A-610J_TOC.pdf#page=15"
+          },
+          {
+            "label": "Electronics Assembly for Operators FAQ",
+            "href": "https://www.electronics.org/electronics-assembly-operators-faqs"
+          }
+        ]
+      },
+      {
+        "name": "Watch technology education",
+        "officialScope": "North Seattle College describes a certificate and AAS pathway. The Texas Paris Junior College catalog describes a four-semester horology program with selective entry and courses covering watch technology.",
+        "workplaceBoundary": "These show training routes for wider timepiece skills. The named new-watch employer example has its own hiring criteria. Completing a course or earning a credential does not define who approves work changes or release.",
+        "verificationTips": "Compare each school's program schedule and net tool fees with an actual trainee offer. Ask the target shop which bench tasks graduates can begin during supervised training.",
+        "officialLinks": [
+          {
+            "label": "North Seattle College program",
+            "href": "https://northseattle.edu/programs/watch-technology-institute/watch-technology-certificate"
+          },
+          {
+            "label": "Paris Junior College catalog",
+            "href": "https://www.parisjc.edu/academics/catalog/docs/PJC-DegreeCatalog26-27.pdf#page=107"
+          },
+          {
+            "label": "Detroit employer entry example",
+            "href": "https://job-boards.greenhouse.io/shinola/jobs/8453391002"
+          }
+        ]
+      },
+      {
+        "name": "Product or site qualification",
+        "officialScope": "NASA workmanship materials describe standards for covered program work, including electronic assemblies, cable and harness workmanship and ESD controls.",
+        "workplaceBoundary": "A program document can define the product requirements and which jobs need a particular qualification. It does not supply a universal license for electronics assembly or any qualification for timepiece work.",
+        "verificationTips": "Check whether the listing names a customer program and an authorization that the current employer will teach and evaluate.",
+        "officialLinks": [
+          {
+            "label": "NASA workmanship discipline",
+            "href": "https://sma.nasa.gov/sma-disciplines/workmanship"
+          }
+        ]
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four paper projects per track",
+    "title": "Build a small records portfolio",
+    "summary": "Each week ends with a different simulated document you can explain in an interview.",
+    "tracks": [
+      {
+        "id": "electronics",
+        "title": "Electronics build records",
+        "badge": "Build evidence",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the O*NET task list and Balluff's public employer sheet to build a four-row map of records, recipients and approvals. Include one product identity, one material identity, one review entry and one subsequent decision, each supported by a source or marked as a simulation."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the IPC-A-610J public scope and NASA's workmanship index to make a one-page scope ledger. List three categories of product requirement, then label the separate question of which employer can approve a deviation. A reader should be able to point to the boundary for all four entries."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use Tulip's digital work instructions use case to sketch a two-version document index for an invented order. Show where a worker sees the active version, how to preserve an older record and what missing information gets referred for review. Give a classmate three short entries to classify."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use O*NET's apprenticeship titles and the Balluff sheet to write a training-stage comparison between two invented roles. Include four skills, the evidence a supervisor can observe and two questions about the paid training period. Separate skills the applicant can already demonstrate from tasks requiring assignment."
+          }
+        ]
+      },
+      {
+        "id": "timing",
+        "title": "Timing device bench records",
+        "badge": "Timepiece evidence",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the O*NET task list and Shinola's posting to outline three assignments: new watch-head assembly, adjustment, and a specified repair. Label which assignments are supported by the employer sample and which by the national occupation. Add two questions about how a trainee receives their first assignment."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Use the Witschi datasheet to draft a simulated result header and glossary. Include item identity, observation time and three display-field names. Add a brief explanation of why the display does not itself state a decision for a different device."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the WA and Texas program documents to make a calendar of entry paths. List start requirements, scheduled study time, published course categories and two costs that you would verify in an official price schedule. Keep prospective employer duties in a separate column."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use the O*NET task descriptions and Shinola's documented production role to make two one-paragraph handoffs for a new assembly and an item under repair. Give each an owner, a supporting record and one open question. Check the two notes can be distinguished without the job title."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Check skills and working conditions separately",
+    "summary": "Use the first list for evidence you could show an interviewer. Use the second to identify conditions that would make a real job sustainable for you.",
+    "skillsHeading": "Skills you can demonstrate",
+    "skillsOptions": [
+      {
+        "id": "version",
+        "label": "Read a document revision",
+        "summary": "Label the active document on an invented electronics build and preserve the source for a review.",
+        "interviewQuestions": [
+          "Can I practice on a sample order before taking responsibility for live records?"
+        ]
+      },
+      {
+        "id": "trace",
+        "label": "Keep identity and result linked",
+        "summary": "Explain why an apparently valid result for another lot or another device cannot close the line.",
+        "interviewQuestions": [
+          "How do you handle duplicate models with different unit identities?"
+        ]
+      },
+      {
+        "id": "escalation",
+        "label": "Write a clear bench handoff",
+        "summary": "Name the checked evidence, unknown question and assigned decision owner in a small note.",
+        "interviewQuestions": [
+          "What kind of exception does a new employee document independently?"
+        ]
+      },
+      {
+        "id": "classification",
+        "label": "Separate a build task and a repair decision",
+        "summary": "Classify an example vacancy from its timepiece duties.",
+        "interviewQuestions": [
+          "Which assignments are routinely taught in this role and which require further qualifications?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you should verify",
+    "conditionsOptions": [
+      {
+        "id": "attention",
+        "label": "Close-view work for a long block",
+        "summary": "Ask whether employees rotate stations, change tasks or stay at a small-part bench for an extended period.",
+        "interviewQuestions": [
+          "How much of the day is seated at the same precision task?"
+        ]
+      },
+      {
+        "id": "throughput",
+        "label": "Output pressure versus review time",
+        "summary": "Some listings emphasize meeting output schedules and maintaining quality. Workload details depend on the order mix and employer.",
+        "interviewQuestions": [
+          "How is time spent documenting an exception counted in the day's work?"
+        ]
+      },
+      {
+        "id": "workplace",
+        "label": "Different shop environments",
+        "summary": "Electronic production may use ESD work areas. A named watch employer uses a clean room. Verify the real site setup for the job you want.",
+        "interviewQuestions": [
+          "Which environment and physical work position would I have for the first three months?"
+        ]
+      },
+      {
+        "id": "training",
+        "label": "Time and money to ramp up",
+        "summary": "Compare employer-funded training and a campus program as separate offers with paid hours, costs and entry dates.",
+        "interviewQuestions": [
+          "Can you show when the paid trainee rate changes and what has to be assessed first?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Who makes the next decision when a record conflicts with what the worker expected?",
+      "What work can I observe during the first month?"
+    ],
+    "crossTrackNote": "A strong result on the skills list can coexist with an uncomfortable schedule or bench setup. Keep both observations for your next visit.",
+    "offlinePrintHint": "Copy the evidence and questions you want to keep before leaving the worksheet."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute bench packet check",
+    "summary": "Choose one track. Use only the simulated records below. The links give industry context.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public source context: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "IPC-A-610J scope",
+        "href": "https://www.ipc.org/TOC/IPC-A-610J_TOC.pdf#page=15",
+        "note": "Shows the public scope of electronic assembly acceptance criteria."
+      },
+      {
+        "label": "Watch Expert display sheet",
+        "href": "https://www.witschi.com/wp-content/uploads/20220207_witschi_watch-expert_data-sheet.pdf#page=2",
+        "note": "Shows the fields that can appear in a mechanical-watch timing result."
+      }
+    ],
+    "factSummaryHeading": "Offline case card: ",
+    "factSummarySegments": [
+      {
+        "text": "Snapshot at 11:15 local. Electronics packet E6 rev. 4 lists three build rows. A line is supported when its component lot matches the expected lot and it has a source-linked check. H1 expects L8, recorded L8 with check. H2 expects L9, recorded L4 with check. H3 expects L7, recorded L7 with check. The production quality reviewer approves a documented disposition and the assigned production recorder files it."
+      },
+      {
+        "text": "Timepiece packet W8 rev. 2 expects a report for the exact device on each of four lines. T1 C20 has report C20. T2 C21 has report C12. T3 C23 has report C23. T4 C31 has no report. The bench lead approves a documentation disposition and the bench coordinator files it."
+      },
+      {
+        "text": "No corrected attachment, new report or later decision is supplied. Entries establish matching support only for the rows that meet the stated acceptance rule."
+      }
+    ],
+    "taskA": {
+      "title": "Track A · report the lot conflict",
+      "instruction": "Write a short note for the receiving production recorder. Include the line count, the source gaps and who approves and records a disposition."
+    },
+    "taskB": {
+      "title": "Track B · report the timepiece evidence gaps",
+      "instruction": "Write a short note for the receiving bench coordinator. Identify each open line separately and explain what remains unknown."
+    },
+    "rubricTitle": "Four checks for either track",
+    "rubricHeading": "Common and track-specific criteria",
+    "rubricPassRule": "Pass the two common checks and the two checks for your chosen track.",
+    "rubricItems": [
+      "Both: Use the packet name, revision, local timestamp and supported-row numerator and denominator.",
+      "Both: Keep unresolved items open and distinguish disposition approval from filing the approved decision.",
+      "Track A: Give the expected and recorded H2 lots and identify the supported H1 and H3.",
+      "Track A: Do not count a recorded check for the wrong lot and do not assume corrected material has been supplied.",
+      "Track B: Identify T2's wrong-device report and T4's absent report, and identify supported T1 and T3.",
+      "Track B: Keep both findings unknown in the intended records and do not infer a new report or decision."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "E6 rev. 4 at 11:15 local has two supported build rows out of three, H1 and H3. H2 expects L9 and its check is attached to L4, so the check cannot support the expected lot. H2 remains open without a corrected attachment or any evidence of corrected material. I would send that source gap to the production quality reviewer for approval of a documented disposition. The assigned production recorder can file that decision after approval and retain the original mismatch for the next reader.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "W8 rev. 2 at 11:15 local has two supported device rows out of four, T1 and T3. The T2 line for C21 carries a report for C12, and the T4 line for C31 has no report. Keep both open. Their intended findings remain unknown because there is no replacement evidence or later decision in the packet. The bench lead approves the documentation disposition and the bench coordinator files the approval against the affected lines. A report for one device cannot supply the missing finding for another."
+  },
+  "tools": {
+    "title": "Choose a next step",
+    "summary": "Use the one tool that answers the question you have today.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Explore",
+        "meta": "60 questions",
+        "tone": "neutral",
+        "title": "Holland Career Interest Test",
+        "description": "Explore which activities appeal to you across six interest areas.",
+        "purposeHint": "Use it when you want to identify directions before applying.",
+        "ctaLabel": "Explore interests",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Compare work style",
+        "meta": "94 questions",
+        "tone": "roleA",
+        "title": "Career Planning and Work Style Test",
+        "description": "Reflect on how work activities, conditions and work styles fit your preferences.",
+        "purposeHint": "Use it when the difference is about how you like to work.",
+        "ctaLabel": "Check work style",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Try a different pair",
+        "meta": "Career tool",
+        "tone": "roleB",
+        "title": "Compare two occupations",
+        "description": "Choose two nearby jobs and see whether their work separates in a way that matters to you.",
+        "purposeHint": "Use it when you already have two alternatives in mind.",
+        "ctaLabel": "Compare jobs",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Plan an interview",
+        "meta": "Private draft",
+        "tone": "accent",
+        "title": "Career Interest Worksheet",
+        "description": "Keep the observations and questions you want to ask a supervisor or recruiter.",
+        "purposeHint": "Use it once you have a next action to plan.",
+        "ctaLabel": "Open worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Explore each profile",
+    "profileLinks": [
+      {
+        "label": "Electrical and Electronic Equipment Assemblers",
+        "href": "/en/career/jobs/electrical-and-electronic-equipment-assemblers"
+      },
+      {
+        "label": "Timing Device Assemblers and Adjusters",
+        "href": "/en/career/jobs/timing-device-assemblers-and-adjusters"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "day",
+      "question": "What work could I see in the first week?",
+      "answer": "An entry electronics assignment can involve learning which order and component labels travel together. A new-watch entry role may involve following documented procedures on watch heads, as Shinola's Detroit example illustrates. The national timepiece occupation also lists adjustment and specified repair activities. Ask early which assignment you are being trained for and whether you will observe the work behind a hold or see only the finished output."
+    },
+    {
+      "id": "transfer",
+      "question": "Can electronics assembly lead to timepiece work?",
+      "answer": "The clean transfer is your ability to follow instructions and keep a result tied to a physical item. The gap is the ability to observe small timepiece parts, recognize the scope of a bench assignment and communicate what a finding supports. An employer may train someone with electronics experience, or a different job may require broader watch technology preparation. Ask what a supervisor can assess on the first week without relying on your old job title."
+    },
+    {
+      "id": "qualification",
+      "question": "Does an IPC credential qualify me to approve an electronics repair?",
+      "answer": "The shop assigns repair approval. An IPC credential can demonstrate knowledge of a standard named by the program or employer. Use job descriptions that distinguish entering a defect, assessing it and approving what happens next. On a timepiece bench, a school certificate shows training. The shop assigns bench responsibility separately."
+    },
+    {
+      "id": "pay",
+      "question": "How do I identify a useful offer before looking at the top wage percentile?",
+      "answer": "Compare guaranteed pay for paid study and production time, then separate any incentives, premiums or overtime from that base. Find out whether the next grade recognizes a new ability to inspect, document and hand off exceptions, and who signs off that progression. A role that limits you to preparing trays or marking labels can teach one workflow. Confirm whether it gives you a chance to learn the rest of the job you want. Compare the offers for the same local schedule after course and tool costs, and keep any variable plan in a separate scenario."
+    },
+    {
+      "id": "automation",
+      "question": "What can manufacturing or timing software help with in 2026?",
+      "answer": "Digital work instructions can help control which revision is visible and route a documented nonconformance, as Tulip describes. A watch timing instrument can display rate, beat error and amplitude on the same screen, as the Witschi sheet shows. A worker still has to tie the evidence to the correct work and send an uncertain result to the assigned reviewer. These are described tool features, so use actual employer practice to see which tools you would use."
+    },
+    {
+      "id": "environment",
+      "question": "Will either job feel quiet and predictable?",
+      "answer": "A quiet bench may still demand sustained close focus and an alert handoff when something goes wrong. Electronics shifts can be shaped by an order schedule and how often the production line changes. A watch line can involve repeated detailed work, while an assignment covering adjustment and repair can involve more case-by-case reading. Ask the employer for a walk through a shift and note what happens when a worker raises an issue."
+    },
+    {
+      "id": "decision",
+      "question": "Which bench should I try first?",
+      "answer": "Try electronics first if you enjoy organizing components and review records across a build. Try timing device work first if you enjoy close-view tasks tied to individual items. Notice whether you wanted to trace the lot, identify the device or clarify the approval."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupation",
+      "title": "Role tasks and employer examples",
+      "links": [
+        {
+          "label": "O*NET electrical and electronic equipment assemblers",
+          "href": "https://www.onetonline.org/link/details/51-2022.00"
+        },
+        {
+          "label": "O*NET timing device assemblers and adjusters",
+          "href": "https://www.onetonline.org/link/details/51-2061.00"
+        },
+        {
+          "label": "Balluff electronic assembler description",
+          "href": "https://www.balluff.com/assets/company/careers/us-jobs/Electronic-Assembler-2022-01.pdf#page=1"
+        },
+        {
+          "label": "Shinola Detroit watch assembler posting",
+          "href": "https://job-boards.greenhouse.io/shinola/jobs/8453391002"
+        }
+      ]
+    },
+    {
+      "id": "training",
+      "title": "Standards and training routes",
+      "links": [
+        {
+          "label": "IPC-A-610J public scope",
+          "href": "https://www.ipc.org/TOC/IPC-A-610J_TOC.pdf#page=15"
+        },
+        {
+          "label": "Operator training and CIS",
+          "href": "https://www.electronics.org/electronics-assembly-operators-faqs"
+        },
+        {
+          "label": "NASA workmanship discipline",
+          "href": "https://sma.nasa.gov/sma-disciplines/workmanship"
+        },
+        {
+          "label": "North Seattle certificate and AAS context",
+          "href": "https://northseattle.edu/programs/watch-technology-institute/watch-technology-certificate"
+        },
+        {
+          "label": "Paris Junior College 2026–27 catalog",
+          "href": "https://www.parisjc.edu/academics/catalog/docs/PJC-DegreeCatalog26-27.pdf#page=107"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "May 2025 pay data and coverage",
+      "links": [
+        {
+          "label": "O*NET pooled 51-2028 wage display",
+          "href": "https://www.onetonline.org/link/localwages/51-2022.00"
+        },
+        {
+          "label": "O*NET exact timing-device wage display",
+          "href": "https://www.onetonline.org/link/localwages/51-2061.00"
+        },
+        {
+          "label": "BLS wage occupation structure and labels",
+          "href": "https://www.bls.gov/oes/2025/may/oes_stru.htm"
+        },
+        {
+          "label": "BLS scope of the combined assembly series",
+          "href": "https://www.bls.gov/oes/2023/may/oes512028.htm"
+        },
+        {
+          "label": "BLS May 2025 methods and wage definition",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "Federal overtime guidance",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay"
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "Public examples of record and display capabilities",
+      "links": [
+        {
+          "label": "Tulip digital work instructions",
+          "href": "https://support.tulip.co/r230/docs/digital-work-instructions-use-case"
+        },
+        {
+          "label": "Tulip nonconformance records",
+          "href": "https://tulip.co/quality/non-conformance-management/"
+        },
+        {
+          "label": "Witschi Watch Expert fields",
+          "href": "https://www.witschi.com/wp-content/uploads/20220207_witschi_watch-expert_data-sheet.pdf#page=2"
+        }
+      ]
+    }
+  ]
+}

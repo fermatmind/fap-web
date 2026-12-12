@@ -1,0 +1,636 @@
+{
+  "pairId": "environmental-compliance-inspectors-vs-environmental-economists",
+  "locale": "en",
+  "title": "Environmental Compliance Inspector vs. Environmental Economist: Case Evidence or Policy Analysis?",
+  "shortTitle": "Compliance Inspector vs. Environmental Economist",
+  "description": "Compare U.S. environmental inspection and environmental economics by their work products, entry routes, working conditions, and the scope of published wage data.",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "An inspector receives a revised permit record the morning a regional team meets to compare two conservation policies. The inspector has to decide what the new record supports before sending a report for program review. The environmental economist has to show what each policy would change relative to the existing program, then hand over a workbook and memo a reviewer can reproduce. Choose inspection if you want to own a specific case record and the evidence behind a referral. Choose economics if you want to own the assumptions and estimates behind a policy comparison.",
+    "roleA": {
+      "badgeTitle": "Own the evidence behind a case report",
+      "riasecLabel": "Holland CIR",
+      "aliases": "Compliance Investigator and Environmental Compliance Inspector appear in O*NET. An employer using Environmental Compliance Specialist can assign a broader job.",
+      "keywords": "Inspection report, permit condition, evidence index, enforcement referral, ECHO"
+    },
+    "roleB": {
+      "badgeTitle": "Own the assumptions behind an estimate",
+      "riasecLabel": "Holland IEC",
+      "aliases": "O*NET lists Environmental Economist and Natural Resource Economist. Federal economist roles can also carry a program-specific title.",
+      "keywords": "Policy baseline, benefit-cost analysis, dollar year, distributional impacts, sensitivity analysis"
+    },
+    "interviewBoundaryTitle": "Ask who accepts the work",
+    "interviewBoundaryQuestions": [
+      "Which parts of an inspection report would I draft, and which official reviews the finding or acts on a referral?",
+      "Who independently checks the economic assumptions, and who decides what policy option to pursue?"
+    ],
+    "riasecBoundaryNote": "The Holland labels describe occupational interests. Use your own experience with documentation, uncertainty, and review to compare the jobs."
+  },
+  "topology": {
+    "title": "How the work reaches a decision",
+    "summary": "Case evidence travels with a dated record. Economic evidence travels with assumptions and a comparison that survives review.",
+    "ariaLabel": "Inspection evidence and economic analysis work paths",
+    "leftZoneTitle": "Environmental compliance inspection",
+    "centerZoneTitle": "Where the evidence goes",
+    "rightZoneTitle": "Environmental economics",
+    "leftSteps": [
+      {
+        "title": "Assemble the inspection record",
+        "detail": "Start from the assigned program and the documents already in its record. Identify the permit condition or review question, applicable version, and owner. An open question about a record stays visible even under a reporting deadline."
+      },
+      {
+        "title": "Write what the available evidence supports",
+        "detail": "Draft the dated inspection report. Distinguish documented evidence, interpretation, and missing material. Keep the source identifier beside a finding so someone outside the immediate team can reconstruct what the report relied on."
+      },
+      {
+        "title": "Route unresolved matters to program review",
+        "detail": "Submit the report and any recommended follow-up to the reviewing official. Where an enforcement referral is warranted, the program’s delegation governs review and action. The case report must retain links to the underlying record through that handoff."
+      }
+    ],
+    "upperBridge": {
+      "title": "A case finding is anchored to a record",
+      "line1": "A reviewer can trace each statement back to its version and date.",
+      "line2": "An approved referral advances the case through the designated channel."
+    },
+    "lowerBridge": {
+      "title": "A policy estimate is anchored to a baseline",
+      "line1": "A reviewer can trace each estimate to its assumptions and scenario.",
+      "line2": "An accepted analysis becomes one input to the official’s policy decision."
+    },
+    "rightSteps": [
+      {
+        "title": "Frame the policy baseline",
+        "detail": "Specify what would plausibly happen absent the proposed change and the decision years affected. An analyst studying conservation costs may need to separate an existing program from enrollment attributable to a new option."
+      },
+      {
+        "title": "Build a comparison others can inspect",
+        "detail": "Use comparable assumptions, units, and years. Record source age and limitations. Show how different defensible inputs affect the estimate instead of reducing the work to a single spreadsheet cell."
+      },
+      {
+        "title": "Hand off findings and uncertainty",
+        "detail": "Provide the technical reviewer a workbook or statistical output plus a concise memo. Describe who could experience the effects, which outcomes are absent from the estimates, and what would change the ranking of options."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Compare the work side by side",
+    "summary": "Use the visible rows to choose an interview direction. Open three more dimensions to compare authority, workload, and pay.",
+    "roleAColumn": "Environmental Compliance Inspector",
+    "roleBColumn": "Environmental Economist",
+    "expandButtonLabel": "Show 3 more dimensions: Decision authority, Costs and working conditions, and Pay and offer structure",
+    "collapseButtonLabel": "Hide 3 dimensions: Decision authority, Costs and working conditions, and Pay and offer structure",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "Deliverable and evidence",
+        "roleA": "A dated inspection report, supporting evidence index, and, when applicable, an enforcement referral. A useful index ties every material statement to a particular record and keeps an incomplete document open. Ask to see a redacted report where an apparent issue was clarified by reviewing the correct version.",
+        "roleB": "A benefit-cost analysis, research memo, or workbook whose conclusions can be independently checked. It should explain the policy baseline, competing options, sensitivity analysis, and what is missing. A workbook can retain a range while a brief explains which choices drive it.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools at the desk",
+        "roleA": "A case file or agency records system, the relevant permit record, and public tools such as EPA’s Enforcement and Compliance History Online, or ECHO, where applicable. ECHO describes categories of reported compliance and enforcement data. Use agency source records and the program’s review process before characterizing the status of any case.",
+        "roleB": "A workbook or statistical software, a file of assumptions and references, and a record of what changed since the previous run. EPA’s economic analysis guidelines provide framing for agency policy analysis. A useful internal review asks whether a second analyst can reproduce the same comparison from the documented inputs.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Where the jobs sit",
+        "roleA": "Local utilities or cities may assign a specific program; environmental regulators can have their own classifications. Los Angeles publishes an inspector classification. Austin’s Environmental Compliance Specialist is a related, broader class with experienced appointments and assignment-specific conditions.",
+        "roleB": "Public agencies, research teams, and consulting practices can use the same analytical skills for different deliverables. USDA’s Natural Resources Conservation Service describes an economist working with other specialists on conservation program estimates. At the University of Virginia, environmental economic research can focus on policy, inequality, and data.",
+        "defaultVisible": true
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry routes",
+        "roleA": "Read each employer’s classification. South San Francisco’s Inspector I classification requires CWEA Grade I by the end of probation. Ask which courses can satisfy the hiring requirement and whether the employer supports credential preparation once hired.",
+        "roleB": "Econometrics, applied statistics, and the ability to explain a comparison can matter as much as a course title. BLS describes graduate education as typical for the broader economist occupation, alongside selected bachelor’s routes. Federal Economist Series 0110 applies its own qualification standard.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Decision authority",
+        "roleA": "The fact that someone drafts a report or recommends action tells you only part of the assignment. Ask which official reviews evidence, who authorizes a referral, whose signature carries the decision, and who records the outcome. A credential establishes a qualification under its issuer’s scope.",
+        "roleB": "The model owner prepares and explains the analysis. Technical reviewers may require corrections or different sensitivity assumptions before accepting it. An authorized official can weigh other evidence and priorities in the decision. Ask who accepts the model for use and who owns the policy brief.",
+        "defaultVisible": false
+      },
+      {
+        "id": "workload",
+        "dimension": "Costs and working conditions",
+        "roleA": "Expect documentation deadlines to compete with travel, schedule changes, and questions from regulated parties in field-facing jobs. Missing records can spread a single case over several days. If you need a predictable calendar, ask which share of assignments runs on a field schedule and who covers late reviews.",
+        "roleB": "Plan for sustained analysis, datasets that arrive at different times, and several rounds of criticism before a finding appears in a brief. Quantitative training can delay earnings if it involves additional school. If you need frequent closure, ask how long the median project stays in revision and what you publish along the way.",
+        "defaultVisible": false
+      },
+      {
+        "id": "pay",
+        "dimension": "Pay and offer structure",
+        "roleA": "Compare annual base, typical hours, travel requirements, and paid time or reimbursement policy. Confirm the grade and step, the route to the next classification, and who pays for any role-specific credential. A national Compliance Officers figure gives a benchmark for the parent group.",
+        "roleB": "Compare annual base or funded months, employer type, and progression. A consulting offer, federal position, and academic contract can give the same headline figure with different workload or funding terms. The national Economists series blends multiple specialties.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "One delayed briefing, two separate reviews",
+    "summary": "A regional program schedules an internal review of a case summary and a conservation-policy memo on the same afternoon.",
+    "triggerLabel": "What changed: ",
+    "triggerBody": "A newly filed amendment appears in the case index on the day an economist receives updated cost data for the companion policy memo. The program manager wants one slide to describe the status of both items.",
+    "triggerCaveat": "This is a simulated office scenario. It stays within paper records and internal review roles. Each work stream follows its own review authority.",
+    "rows": [
+      {
+        "stage": "Review the case record",
+        "roleLabel": "Environmental Compliance Inspector",
+        "tone": "roleA",
+        "verifiedFacts": "The packet contains an identifiable original record and a separately dated amendment reference.",
+        "openGaps": "The team has yet to confirm which attachment belongs to the revised record, so the draft finding cannot rely on it.",
+        "actionAndApproval": "The inspector documents the uncertainty and routes it to the program supervisor. The designated case officer records the supervisor’s approved status."
+      },
+      {
+        "stage": "Review the policy model",
+        "roleLabel": "Environmental Economist",
+        "tone": "roleB",
+        "verifiedFacts": "The cost table clearly names its publication year and the program’s existing policy baseline is documented.",
+        "openGaps": "The model memo does not say which cost series would enter the sensitivity table or whether years align.",
+        "actionAndApproval": "The economist describes the revision needed. The technical lead accepts the rerun when supported and the assigned analyst updates the version register."
+      },
+      {
+        "stage": "Prepare the decision briefing",
+        "roleLabel": "Program and policy leads",
+        "tone": "roleA",
+        "verifiedFacts": "The work products have separate owners and are tracked in different registers.",
+        "openGaps": "Neither reviewer has finished. A single slide could make both items look approved.",
+        "actionAndApproval": "The briefing owner labels both as under review, with a named follow-up owner for each. Final authority follows the applicable program or policy assignment."
+      }
+    ],
+    "recoveryAcceptanceTitle": "What a reviewer can accept",
+    "recoveryAcceptanceCriteria": "Inspection review can trace the amended statement to the proper document and retain open issues in the case record. Economics review can reproduce the comparison and see what changed, including its implications for uncertainty. The next briefing identifies each reviewer’s decision and who updated each record.",
+    "defenseLayerNote": "Record the evidence issue where it originated. Later summaries carry the review status and a link to the approved artifact."
+  },
+  "payAndCerts": {
+    "title": "U.S. wages, credentials, and offers",
+    "summary": "The public wage displays cover two parent occupations. Hiring authority and evidence responsibilities must be checked against the actual job.",
+    "salaryHeading": "May 2025 U.S. wages for the parent groups",
+    "salaryBody": "The U.S. Compliance Officers 90th percentile exceeded the Economists median by $9,000 in May 2025. The two specialties are reported under those broader groups in O*NET’s displays of BLS Occupational Employment and Wage Statistics. For Compliance Officers (13-1041), the 10th, 25th, 50th, 75th, and 90th percentile annual wages were $48,220, $61,280, $80,730, $109,010, and $133,720. For Economists (19-3011), they were $67,360, $89,330, $124,720, $174,720, and $238,060. The two group medians differ by $43,990. OEWS reports gross pay at straight-time rates and excludes overtime premiums and employer-paid benefit costs. The comparison describes the parent occupations and cannot establish the wage gap for these two specialties.\n\nBuild a separate compensation line for each offer. For the inspector, ask for the base or grade step and confirm typical schedule, eligibility for additional paid time, travel reimbursement, and employer payment for training or certifications. Reimbursements usually offset expenses, so keep them out of base-pay comparisons. For the economist, confirm base, funded appointment length, any variable pay, outside work rules where applicable, and whether extra travel or graduate training is reimbursed. Public salary schedules, employer offer terms, and actual job responsibilities resolve more than an occupation-wide median.\n\nSuppose two offers in the same city list $76,000 and $88,000 in annual base. If the inspection route has $400 in out-of-pocket training and the economics route has $2,400 in remaining courses during year one, the cash-before-tax comparison after those outlays is $75,600 and $85,600, a $10,000 difference. These are assumed terms. For year five, ask whether the grade or role actually changes. If the original offers hold for all five years and those costs occur once, the simplified totals are $379,600 and $437,600. Replace those assumptions with written estimates of eligibility dates, time out of paid employment, employer funding, and changes to base or hours.",
+    "certs": [
+      {
+        "name": "CWEA Environmental Compliance Inspector certification",
+        "officialScope": "CWEA describes four grades of certification. South San Francisco’s Inspector I class description requires Grade I by the end of probation.",
+        "workplaceBoundary": "Employer assignment, agency rules, and the appointment define the duties and authority of the employee.",
+        "verificationTips": "Find the grade named in the class specification and check when the employer requires it. Ask who covers preparation and fees.",
+        "officialLinks": [
+          {
+            "label": "CWEA · Environmental Compliance Inspector certification",
+            "href": "https://www.cwea.org/certification/environmental-compliance-inspector-certification/"
+          },
+          {
+            "label": "South San Francisco · Inspector I classification, page 3",
+            "href": "https://www.ssfca.gov/files/assets/public/v/1/human-resources/documents/job-descriptions/environmental-compliance-inspector-i.pdf#page=3"
+          }
+        ]
+      },
+      {
+        "name": "OPM Economist Series 0110",
+        "officialScope": "The basic federal degree route calls for an economics degree that includes at least 21 semester hours of economics and 3 of statistics, accounting, or calculus. The combination route pairs coursework equivalent to an economics major under that standard with relevant experience or further education.",
+        "workplaceBoundary": "This is a federal hiring qualification. Specific grades and job announcements can add conditions. Federal analytical roles and private or university positions use different hiring paths.",
+        "verificationTips": "Check the series and grade in the vacancy. Ask which transcripts are required and which evidence demonstrates specialized experience.",
+        "officialLinks": [
+          {
+            "label": "U.S. OPM · Economist Series 0110 qualification standard",
+            "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/0100/economist-series-0110/"
+          },
+          {
+            "label": "USDA NRCS · Economist role sheet, page 2",
+            "href": "https://www.nrcs.usda.gov/sites/default/files/2024-05/Economist.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "name": "Municipal experience and assignment requirements",
+        "officialScope": "Los Angeles publishes requirements under class 4292. The related Austin class calls for a relevant bachelor’s degree and four years of relevant experience as its standard route, with specified substitutions and separate conditions for certain Austin Water assignments.",
+        "workplaceBoundary": "Requirements vary by municipal class and assignment. Read eligibility and program delegation in their separate documents.",
+        "verificationTips": "Have HR identify the qualifying route and the unit name before assuming that a title in another city is equivalent.",
+        "officialLinks": [
+          {
+            "label": "Los Angeles Personnel · class 4292",
+            "href": "https://personnel.lacity.gov/jobs/position-information/index.cfm?job_id=4292"
+          },
+          {
+            "label": "City of Austin · Environmental Compliance Specialist",
+            "href": "https://services.austintexas.gov/hr/jobdesc/jobrptdesc.cfm?codeid=1563"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Ask before accepting an offer",
+    "interviewChecklistQuestions": [
+      {
+        "label": "First work product",
+        "question": "What would I prepare during my first three months, and can I see a redacted example?"
+      },
+      {
+        "label": "Time and salary",
+        "question": "How many days last quarter required travel, later work, or an unexpected review round? How were those hours treated?"
+      },
+      {
+        "label": "Review ownership",
+        "question": "Who signs off on the product and who records the resulting status?"
+      },
+      {
+        "label": "Qualification costs",
+        "question": "Which training or credential costs are reimbursable, and is study time available?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Four weeks",
+    "title": "Build a work sample around public guidance",
+    "summary": "Choose one track. Build it from invented inputs and public materials, with a one-page reviewer note at the end.",
+    "tracks": [
+      {
+        "id": "records",
+        "title": "Inspection documentation",
+        "badge": "Case record",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read the data categories on EPA ECHO. Draft a field dictionary for imaginary case records and mark where a reported event date and a database update date can differ."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read EPA’s Clean Water Act compliance monitoring overview. Use it to describe types of documents a reviewer may encounter. Sketch the difference between a source record and a statement from a briefing."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Use the South San Francisco job specification and CWEA’s certification page to separate report preparation, local hiring, and credential milestones in a brief. Write two questions about delegated authority."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble a short invented case history from your previous artifacts. Ask a reader to trace two statements to the source you gave, flag one uncertainty, and name the supervisor’s decision."
+          }
+        ]
+      },
+      {
+        "id": "economics",
+        "title": "Environmental policy analysis",
+        "badge": "Policy workbook",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Read chapter 5 of EPA’s economic guidelines. Pick an imaginary habitat policy and define a concrete baseline, a proposal, the assumed period, and a factor held constant."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Read the chapter on discounting and time. Draft a timing table and mark the distinction between measurement year and dollar year. Leave discount assumptions clearly labeled for review."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Review the distributional analysis chapter. Map two affected groups and record one impact the mock workbook can quantify and one it can only discuss."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Use EPA’s drinking-water economics page to study how evidence reaches a reader. Add a sensitivity tab and policy memo to your example, then ask a second reader which assumption would most change the ranking."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Compare what you would actually do each week",
+    "summary": "Select the tasks you want to be responsible for and the work conditions that support them. Convert your selections into questions about the job you are considering.",
+    "skillsHeading": "Work you would like to own",
+    "skillsOptions": [
+      {
+        "id": "evidence-index",
+        "track": "roleA",
+        "label": "Maintain an evidence index",
+        "summary": "Find a record, compare dates, and keep a missing item visible in a brief other people will read.",
+        "interviewQuestions": [
+          "Which kinds of record changes are hardest for new staff to keep straight?"
+        ]
+      },
+      {
+        "id": "scope-notes",
+        "track": "roleA",
+        "label": "Write within a delegated scope",
+        "summary": "Explain the difference between an evidence statement, a recommendation, and a program decision.",
+        "interviewQuestions": [
+          "What part of the written report may a new inspector complete without first asking for review?"
+        ]
+      },
+      {
+        "id": "baseline-scope",
+        "track": "roleB",
+        "label": "Define a useful baseline",
+        "summary": "Explain how an existing policy, prior commitment, or background trend changes the comparison.",
+        "interviewQuestions": [
+          "How does the team settle disagreement about what belongs in the baseline?"
+        ]
+      },
+      {
+        "id": "sensitivity",
+        "track": "roleB",
+        "label": "Explain sensitivity to a general reader",
+        "summary": "Pick a meaningful input and show when it affects a conclusion enough to change a recommendation.",
+        "interviewQuestions": [
+          "How does the reviewer decide which assumptions the public memo should discuss?"
+        ]
+      }
+    ],
+    "conditionsHeading": "Conditions you can sustain",
+    "conditionsOptions": [
+      {
+        "id": "site-calendar",
+        "track": "roleA",
+        "label": "Manage a shifting field and desk calendar",
+        "summary": "A field-facing program can change appointments after a report deadline is set.",
+        "interviewQuestions": [
+          "How are report deadlines managed when the field calendar changes?"
+        ]
+      },
+      {
+        "id": "case-contact",
+        "track": "roleA",
+        "label": "Discuss a disputed record",
+        "summary": "A regulated party may dispute a summary. Consider whether you can stay precise under pressure.",
+        "interviewQuestions": [
+          "Who handles disagreements from outside the agency after a report is drafted?"
+        ]
+      },
+      {
+        "id": "deep-review",
+        "track": "roleB",
+        "label": "Protect focused analytical time",
+        "summary": "Repeated reviews can require a new file, several reruns, and an explanation of each changed input.",
+        "interviewQuestions": [
+          "How much time do staff get to reproduce a run before a briefing?"
+        ]
+      },
+      {
+        "id": "training-window",
+        "track": "roleB",
+        "label": "Make room for quantitative training",
+        "summary": "Compare where additional study would fit alongside paid work and how you would test the return on that time.",
+        "interviewQuestions": [
+          "How many analyst hires have built the needed skills through work rather than an additional degree?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "Could I see how a supervisor responded to an incomplete case record or an uncertain model input?",
+      "What gets sent back for revision most often in the first year?"
+    ],
+    "crossTrackNote": "Interest in environmental outcomes fits both paths. Choose a preferred work product and a tolerable week, then see whether the employer offers both.",
+    "offlinePrintHint": "Record one item to verify, the employer document where you expect to find it, and a question for the potential reviewer."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Try a case evidence note or a model note",
+    "summary": "Pick one track. Spend five minutes writing a note on paper or in your own editor before opening its answer. Use only the supplied training records.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public work references: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "EPA ECHO · About the data",
+        "href": "https://echo.epa.gov/resources/echo-data/about-the-data",
+        "note": "Illustrates what a reported record can contain."
+      },
+      {
+        "label": "EPA · Economic analysis guidelines, third edition",
+        "href": "https://www.epa.gov/environmental-economics/guidelines-preparing-economic-analyses-3rd-edition",
+        "note": "Use the baseline and time chapter headings for context."
+      }
+    ],
+    "factSummaryHeading": "Training packet at the cutoff: ",
+    "factSummary": "Both tracks use Cedar packet C7, 2:10 p.m. Eastern. Track A: A record counts if it belongs to C7 and has a signature. J14 lists C7 and bears a signature. J15 is signed for C6. J16 lists C7 and bears a signature. J17 belongs to C7 and has a blank signature box. Program Supervisor Priya approves the review outcome. Case Registrar Luis files it after approval.\n\nTrack B compares two options over 2028–2030. Count rows with the same horizon, a named source, and 2025 dollars. K21: 2028–2030, program budget, 2025 dollars. K22: 2028–2030, regional price series, 2025 dollars. K23 has the required horizon and dollar year and lacks a named source. K24 lists all three years and a source but is labeled 2030 dollars. Technical Lead Dana approves the review outcome. Model Custodian Lee updates the register after approval.",
+    "taskA": {
+      "title": "Write the inspection evidence note",
+      "instruction": "Show your cutoff and reviewed count. State why each excluded record stays open and name the approver and registrar."
+    },
+    "taskB": {
+      "title": "Write the analyst’s model note",
+      "instruction": "Show your cutoff and checked count. Explain why each excluded input remains open and name the approver and register owner."
+    },
+    "rubricTitle": "Check your evidence note",
+    "rubricHeading": "Four checks per track",
+    "rubricPassRule": "To pass, meet both shared checks and the two additional checks under the track you chose.",
+    "rubricItems": [
+      "Both: State the packet version, time, and count over all four records for the chosen track.",
+      "Both: Name the approver separately from the person who records the approved outcome.",
+      "Track A: Count the records supported by the packet and preserve the unresolved entries.",
+      "Track A: Identify separately what each open inspection entry needs.",
+      "Track B: Count the comparable inputs and hold the remaining inputs open.",
+      "Track B: Describe the specific evidence gaps of each open input."
+    ],
+    "sampleAnswerALabel": "Sample answer A: ",
+    "sampleAnswerA": "For Cedar C7 at 2:10 p.m. Eastern, two of four entries can support this records review. J14 and J16 belong to the specified packet and bear signatures. The signature on J15 refers to C6, so evidence for the current packet is still required. J17 identifies the current packet and still needs a valid signature. Priya, the program supervisor, approves the review outcome. Luis, the case registrar, files the approved result. These counts describe documentation status.",
+    "sampleAnswerBLabel": "Sample answer B: ",
+    "sampleAnswerB": "For Cedar C7 at 2:10 p.m. Eastern, two of four model inputs are comparable. K21 and K22 match the 2028–2030 horizon, cite a source, and use 2025 dollars. Leave K23 open because its source is unlisted. K24 stays unresolved because its 2030 dollar label is incompatible with the declared basis. The cost inputs remain under review. Dana, the technical lead, approves the outcome. Lee, the model custodian, then updates the register."
+  },
+  "tools": {
+    "title": "Next steps for comparing work",
+    "summary": "Take the question you still have into a job posting, an interview, or another occupational comparison.",
+    "cards": [
+      {
+        "id": "holland",
+        "badge": "Interests",
+        "meta": "60 questions",
+        "tone": "roleA",
+        "title": "Explore interests across the two jobs",
+        "description": "Consider whether reviewing records or investigating policy evidence holds your attention over several sessions.",
+        "purposeHint": "Use alongside a paper work sample.",
+        "ctaLabel": "Take the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career",
+        "badge": "Work style",
+        "meta": "94 questions",
+        "tone": "roleB",
+        "title": "Compare the conditions you need",
+        "description": "Separate the field calendar, documentation deadlines, and blocks of analytical time when considering the style of work.",
+        "purposeHint": "Use to prepare conditions questions for a hiring manager.",
+        "ctaLabel": "Take the career planning and work style test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "More roles",
+        "meta": "Two roles",
+        "tone": "roleA",
+        "title": "Compare an adjacent environmental job",
+        "description": "Pair one of these roles with another occupation to see how much responsibility for evidence or analysis you want.",
+        "purposeHint": "Useful after trying one review track.",
+        "ctaLabel": "Compare other careers",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Job research",
+        "meta": "Worksheet",
+        "tone": "roleB",
+        "title": "Track a hiring requirement and a review boundary",
+        "description": "Bring the qualification source and the responsible reviewer into a short interview plan.",
+        "purposeHint": "Useful when one question about the offer remains.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Explore the U.S. occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Environmental Compliance Inspectors",
+        "href": "/en/career/jobs/environmental-compliance-inspectors"
+      },
+      {
+        "label": "Environmental Economists",
+        "href": "/en/career/jobs/environmental-economists"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "same-policy",
+      "question": "Can both work on the same environmental policy?",
+      "answer": "Yes. A public program may hold records from past compliance work and also evaluate an upcoming policy. The inspector can document what a particular record supports. The economist estimates what options would change relative to a baseline. A program official may review both products while assigning them to different approval channels."
+    },
+    {
+      "id": "degree",
+      "question": "Can I enter either job with a bachelor’s degree?",
+      "answer": "Some positions allow it. Verify employer-specific routes: the Austin specialist example lists a relevant bachelor’s degree plus experience as its standard pathway, with substitutions; the federal Economist Series has defined coursework and combination pathways. Research economics posts can require graduate training. Check the grade, official posting, and any employer support before committing to a new degree."
+    },
+    {
+      "id": "pay-gap",
+      "question": "How can I compare two offers at the same level?",
+      "answer": "For the inspector, check grade and step, paid hours, and travel reimbursement. For the economist, verify base pay, funded months, and any variable pay in writing. Ask what documented criteria advance you to the next grade or let you review more complex work. Request a redacted first-year assignment: evidence review and an actual referral draft show a different path from transcribing case records, just as defending a baseline and rerunning sensitivity cases differ from entering numbers in a workbook. In the same city and at the same level, total guaranteed cash over 12 months, subtract required costs you would pay yourself, and divide by the expected hours committed. Keep reimbursements visible as cost offsets."
+    },
+    {
+      "id": "tools",
+      "question": "What can software automate in these jobs in 2026?",
+      "answer": "EPA ECHO refreshes reported records from source systems and offers downloadable tables. That helps retrieve and organize data. An inspector still verifies the record date, coverage, and supporting document before making an evidence statement. On the economics side, a workbook can repeat calculations under documented scenarios. EPA’s economic analysis guidelines call for explicit baselines, timing, and uncertainty. An economist and reviewer decide which assumptions the calculation can support. The designated official still makes the enforcement or policy decision."
+    },
+    {
+      "id": "review-authority",
+      "question": "Does an inspector’s report start enforcement on its own?",
+      "answer": "The report can become evidence for further action under the program’s rules. Ask who approves a referral and who takes the resulting official action. The same distinction matters in economics: a technically accepted estimate can inform a policy discussion while the designated official still owns the decision."
+    },
+    {
+      "id": "check-fit",
+      "question": "Which career is a better match if I like fieldwork but want predictable hours?",
+      "answer": "Read the specific inspector unit’s field and on-call expectations. A mostly records-based posting may have a different schedule from a field-heavy one. For economics, ask whether briefings and model revisions arrive in concentrated cycles. Use recent examples rather than assuming a sector or general job title sets the calendar."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "roles",
+      "title": "U.S. roles and employer examples",
+      "links": [
+        {
+          "label": "O*NET · Environmental Compliance Inspectors",
+          "href": "https://www.onetonline.org/link/details/13-1041.01"
+        },
+        {
+          "label": "O*NET · Environmental Economists",
+          "href": "https://www.onetonline.org/link/summary/19-3011.01"
+        },
+        {
+          "label": "Los Angeles Personnel · class 4292",
+          "href": "https://personnel.lacity.gov/jobs/position-information/index.cfm?job_id=4292"
+        },
+        {
+          "label": "South San Francisco · Inspector I classification, page 3",
+          "href": "https://www.ssfca.gov/files/assets/public/v/1/human-resources/documents/job-descriptions/environmental-compliance-inspector-i.pdf#page=3"
+        },
+        {
+          "label": "City of Austin · Environmental Compliance Specialist",
+          "href": "https://services.austintexas.gov/hr/jobdesc/jobrptdesc.cfm?codeid=1563"
+        },
+        {
+          "label": "USDA NRCS · Economist role sheet, page 2",
+          "href": "https://www.nrcs.usda.gov/sites/default/files/2024-05/Economist.pdf#page=2"
+        },
+        {
+          "label": "University of Virginia · environmental economics faculty profile",
+          "href": "https://batten.virginia.edu/people/jonathan-colmer/"
+        },
+        {
+          "label": "BLS · Economists occupational outlook",
+          "href": "https://www.bls.gov/ooh/life-physical-and-social-science/economists.htm"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "Qualifications and analytical scope",
+      "links": [
+        {
+          "label": "CWEA · Environmental Compliance Inspector certification",
+          "href": "https://www.cwea.org/certification/environmental-compliance-inspector-certification/"
+        },
+        {
+          "label": "U.S. OPM · Economist Series 0110 qualification standard",
+          "href": "https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/0100/economist-series-0110/"
+        },
+        {
+          "label": "EPA · Clean Water Act compliance monitoring",
+          "href": "https://www.epa.gov/compliance/clean-water-act-cwa-compliance-monitoring"
+        },
+        {
+          "label": "EPA ECHO · About the data",
+          "href": "https://echo.epa.gov/resources/echo-data/about-the-data"
+        },
+        {
+          "label": "EPA ECHO · Published data downloads",
+          "href": "https://echo.epa.gov/tools/data-downloads"
+        },
+        {
+          "label": "EPA ECHO · Frequently asked questions",
+          "href": "https://echo.epa.gov/resources/general-info/echo-faq"
+        },
+        {
+          "label": "EPA · Economic analysis guidelines, third edition",
+          "href": "https://www.epa.gov/environmental-economics/guidelines-preparing-economic-analyses-3rd-edition"
+        },
+        {
+          "label": "EPA · Guidelines PDF, introduction",
+          "href": "https://www.epa.gov/system/files/documents/2024-12/guidelines-for-preparing-economic-analyses_final_508-compliant_compressed.pdf#page=11"
+        },
+        {
+          "label": "EPA · Safe Drinking Water Act economic analysis",
+          "href": "https://www.epa.gov/sdwa/sdwa-economic-analysis"
+        }
+      ]
+    },
+    {
+      "id": "wages",
+      "title": "National wages and occupation group definitions",
+      "links": [
+        {
+          "label": "O*NET · Compliance Officers parent wages",
+          "href": "https://www.onetonline.org/link/localwages/13-1041.01"
+        },
+        {
+          "label": "O*NET · Economists parent wages",
+          "href": "https://www.onetonline.org/link/localwages/19-3011.01"
+        },
+        {
+          "label": "BLS · May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        },
+        {
+          "label": "BLS · May 2025 occupational structure",
+          "href": "https://www.bls.gov/oes/2025/may/oes_stru.htm"
+        }
+      ]
+    }
+  ]
+}

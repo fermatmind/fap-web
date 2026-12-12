@@ -1,0 +1,577 @@
+{
+  "pairId": "entertainment-and-recreation-managers-except-gambling-vs-recreation-workers",
+  "locale": "en",
+  "regionLabel": "United States",
+  "authorName": "FermatMind Editorial",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "title": "Entertainment and Recreation Manager vs. Recreation Worker: Who Owns the Program?",
+  "shortTitle": "Entertainment and Recreation Manager vs. Recreation Worker",
+  "description": "Compare managing a U.S. recreation program with leading activities, including pay, hiring requirements, and a five-minute paper exercise.",
+  "defaultPlugins": {
+    "ai": false,
+    "thirtyDay": true
+  },
+  "hero": {
+    "directAnswer": "At a community center with a full Saturday schedule, the recreation manager has to decide which sessions the center can support with its rooms, staffing and budget. The recreation worker has to make the assigned activity work for the people who arrive. Choose management if you want to own the tradeoffs across programs. Choose recreation work if you want to spend more of your shift leading a group and adapting the activity to the people in front of you.\n\nBoth can design and lead activities. Some workers also handle registrations or daily facility records, and some managers fill in on the floor. The boundary is what each person is accountable for when a room booking conflicts with a staffing assignment or when families want a place in a full class. The management occupation used here excludes gambling managers.",
+    "roleA": {
+      "badgeTitle": "Program and site operations",
+      "riasecLabel": "Holland ECS",
+      "aliases": "Recreation director, camp director, events manager",
+      "keywords": "Program budget, facility reservation, staffing assignments, registration policy"
+    },
+    "roleB": {
+      "badgeTitle": "Group activities and participant service",
+      "riasecLabel": "Holland SER",
+      "aliases": "Recreation assistant, recreation leader, activities aide",
+      "keywords": "Session plan, sign-in roster, class capacity, waitlist, equipment inventory"
+    },
+    "interviewBoundaryTitle": "Ask what you would own on a busy Saturday",
+    "interviewBoundaryQuestions": [
+      "Who can approve a room or staffing change when two programs overlap, and which record would I update?",
+      "How much of the shift is spent leading activities, and who handles a registration or accessibility exception?"
+    ],
+    "riasecBoundaryNote": "The Holland codes summarize occupational interests. Compare actual duties and entry requirements before using either code to narrow your choices."
+  },
+  "topology": {
+    "title": "One program schedule, two records to keep current",
+    "summary": "A city parks department might run classes across several sites. The manager pulls together the commitments that support those classes. The worker brings the participant experience back into the record so the department can see who was served and what needs attention.",
+    "ariaLabel": "Management coverage and activity delivery meet at the published schedule and the participant record.",
+    "leftZoneTitle": "Program commitments",
+    "centerZoneTitle": "The agreed schedule",
+    "rightZoneTitle": "Activity delivery",
+    "leftSteps": [
+      {
+        "title": "Allocate rooms and time",
+        "detail": "Check which facility reservations have been confirmed, then compare the calendar with demand and the stated capacity for each space."
+      },
+      {
+        "title": "Assign coverage",
+        "detail": "Check staff availability and delegated assignments across programs. Surface any coverage gap alongside the effect on labor cost or the published calendar."
+      },
+      {
+        "title": "Report changes and costs",
+        "detail": "Record approved exceptions and bring unresolved commitments to the relevant department owner. Review attendance trends and expense variances before the next program cycle."
+      }
+    ],
+    "upperBridge": {
+      "title": "Before the session",
+      "line1": "Management makes the approved slot and responsibilities visible.",
+      "line2": "Workers use the current schedule and flag missing information before it reaches participants."
+    },
+    "lowerBridge": {
+      "title": "After the session",
+      "line1": "Workers return attendance and participant feedback.",
+      "line2": "Management combines the group-level observations with cost and facility records."
+    },
+    "rightSteps": [
+      {
+        "title": "Prepare the activity",
+        "detail": "Review the current group roster and space assignment. Adapt the session plan to the expected group and available supplies within the agreed program."
+      },
+      {
+        "title": "Lead the group",
+        "detail": "Explain the activity, facilitate participation and handle routine questions. Route enrollment and accommodation questions through the center's assigned contact."
+      },
+      {
+        "title": "Record the session",
+        "detail": "Check the attendance record against the current roster. Record participation and open issues so the program coordinator can address them or plan the next session."
+      }
+    ]
+  },
+  "matrix": {
+    "title": "Seven differences to check in the posting",
+    "summary": "Use the work product and the approval chain to interpret a title. The same department may hire both jobs, and a small employer can include some of both in one posting.",
+    "roleAColumn": "Entertainment and Recreation Manager",
+    "roleBColumn": "Recreation Worker",
+    "expandButtonLabel": "Show 3 rows on employer settings, entry routes, and work conditions",
+    "collapseButtonLabel": "Hide 3 rows on employer settings, entry routes, and work conditions",
+    "rows": [
+      {
+        "id": "deliverable",
+        "dimension": "End-of-shift record",
+        "roleA": "A program schedule with room bookings, confirmed staffing, budget exceptions and owners for open decisions. Someone else should be able to explain which commitments are still outstanding.",
+        "roleB": "A session attendance record and short activity summary. The next worker should be able to see what ran, where participants needed support and which questions still belong with the coordinator.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tools",
+        "dimension": "Tools used on the job",
+        "roleA": "Uses a cost tracker, staffing schedule and facility reservation records alongside registration reports. For example, DC DPR publishes activity registration rules for RecTrac; management can use enrollment information to review schedules and capacity.",
+        "roleB": "Uses the current sign-in roster, activity plan and supplies list. In an agency using RecTrac, the registration record can distinguish a booked place from a waitlist entry. Seguin's WebTrac waitlist instructions illustrates why those statuses need separate treatment.",
+        "defaultVisible": true
+      },
+      {
+        "id": "authority",
+        "dimension": "Who can change a commitment?",
+        "roleA": "May recommend or approve changes within delegated limits. A department leader, facilities office or budget owner can retain the final say over lease terms, extra expenses and allocation of a shared space.",
+        "roleB": "Can adapt how an assigned group activity is delivered within role scope. Confirm who can change enrollment, issue a fee decision or authorize a different room before communicating a promise to participants.",
+        "defaultVisible": true
+      },
+      {
+        "id": "tradeoff",
+        "dimension": "What might make you walk away?",
+        "roleA": "The schedule can absorb an evening when coverage falls through, and the budget conversation continues after the activity ends. Expect interruptions from staffing, facility users and supervisors whose priorities do not always align.",
+        "roleB": "A position can require evenings, weekends or a season of variable hours. Repeated instructions and group facilitation can take more energy than the activity itself. Ask whether preparation, setup and cleanup are paid.",
+        "defaultVisible": true
+      },
+      {
+        "id": "employers",
+        "dimension": "Employer settings",
+        "roleA": "Parks departments, camps and recreation venues can employ managers. San Leandro's supervisor class includes recreation program administration, facility use and staff supervision. Read the scope and reporting line.",
+        "roleB": "Recreation centers, camps and park programs can employ workers. San Diego's Recreation Leader I class illustrates supervised program work. A residential setting or specialist activity may have a different hiring profile.",
+        "defaultVisible": false
+      },
+      {
+        "id": "entry",
+        "dimension": "Entry routes",
+        "roleA": "Look for evidence of staff supervision, facility scheduling and program evaluation. Northglenn's supervisor profile lists progressively responsible experience, including time in administration, budgeting and evaluation.",
+        "roleB": "BLS describes a high school diploma or equivalent and short-term on-the-job training as typical. The employer sets actual hiring screens and the time it takes to work independently.",
+        "defaultVisible": false
+      },
+      {
+        "id": "conditions",
+        "dimension": "Work conditions",
+        "roleA": "Check how many sites or programs share the same manager, how often the manager covers an open shift, and where the agency puts after-hours responsibility.",
+        "roleB": "Check the group size, expected public contact, season dates, indoor or outdoor assignment, and how many hours can disappear if a program loses enrollment.",
+        "defaultVisible": false
+      }
+    ]
+  },
+  "incident": {
+    "title": "A full class appears to have room on an old list",
+    "summary": "A front desk printout looks different from the current registration view. Families are expecting a decision before the next session. The status of the class and the status of any individual registration have separate owners.",
+    "triggerLabel": "Reported discrepancy: ",
+    "triggerBody": "A room calendar and a registration printout disagree with the current schedule. An employee also has a family question about taking part.",
+    "triggerCaveat": "In this example, the venue has assigned separate approvers and staff to update the records. An actual provider's rules and delegation determine who acts.",
+    "rows": [
+      {
+        "stage": "Check the class commitment",
+        "roleLabel": "Entertainment and Recreation Manager",
+        "tone": "roleA",
+        "verifiedFacts": "The program calendar and published enrollment limit identify the affected class.",
+        "openGaps": "Whether the room change was approved and which team owns the current capacity.",
+        "actionAndApproval": "The facility scheduler confirms the current room reservation. The program director approves any change to the class cap. After signoff, the recreation manager records the decision in the program schedule and the designated registration clerk updates the enrollment limit and notice."
+      },
+      {
+        "stage": "Check participant status",
+        "roleLabel": "Recreation Worker",
+        "tone": "roleB",
+        "verifiedFacts": "The worker can see the assigned group and the date on the roster.",
+        "openGaps": "Whether the family has a confirmed place and which staff member should receive the participation question.",
+        "actionAndApproval": "The recreation worker records the two questions separately. The registration supervisor decides enrollment status and the registration clerk enters it in the roster. The designated accessibility coordinator decides the modification request for the center. The worker relays the approved responses to the family without changing either decision."
+      }
+    ],
+    "recoveryAcceptanceTitle": "Agree on the record before updating families",
+    "recoveryAcceptanceCriteria": "Close the handoff when the manager's schedule shows the confirmed room and director-approved cap, and the clerk's registration record matches it. The worker's follow-up note shows separately what the registration supervisor decided about enrollment and what the accessibility coordinator decided about participation, and what was shared with the family. Unanswered questions keep a named owner.",
+    "defenseLayerNote": "Keep the timestamp and source of each change. A new class location and a participant's registration status are separate fields to verify."
+  },
+  "payAndCerts": {
+    "title": "U.S. pay and qualifications",
+    "summary": "Bring the actual offer and the employer's class specification to the same comparison. Pay, credential eligibility and authority to approve a program describe different things.",
+    "salaryHeading": "May 2025 national annual wages",
+    "salaryBody": "The worker's 90th percentile is $4,140 above the manager's 10th percentile, even though the manager median is $42,960 higher. In May 2025 national OEWS annual wages, the 10th, 25th, 50th, 75th and 90th percentiles were $46,270, $61,060, $79,520, $104,770 and $139,110 for Entertainment and Recreation Managers, Except Gambling (11-9072), and $27,600, $31,780, $36,560, $43,470 and $50,410 for Recreation Workers (39-9032). Both are detailed occupation estimates from the same survey, market and period. OEWS reports straight-time gross wages for wage and salary employees and excludes self-employment, overtime premiums and employer benefit costs. The comparison describes the two national groups.\n\nA management offer can start from a salary range or an hourly grade, as the San Leandro and Northglenn supervisor examples show. A recreation worker offer can start from an hourly range, as in San Diego's Recreation Leader I class. Pay for a seasonal worker depends on scheduled and payable hours over the term. Read the written terms for setup, cleanup, shift differentials and overtime. The federal seasonal amusement or recreation exemption depends on the qualifying establishment and its operating months or receipts. Check applicable state rules and actual coverage before estimating premiums.\n\nCompare offers from the same market over the same period. For a year-round manager, use guaranteed salary and price any written additions separately. For an hourly worker, multiply the base rate by payable hours per week and by guaranteed weeks, then add confirmed premiums. At $21 per hour for 24 paid hours over each of 20 weeks, base earnings are $10,080. Compare qualifying benefits separately and budget for any unpaid weeks. For either job, divide the comparable cash total by the hours you expect to commit, including regular after-hours responsibilities.",
+    "certs": [
+      {
+        "name": "Certified Park and Recreation Professional (CPRP)",
+        "officialScope": "NRPA offers the professional certification and publishes combinations of education and professional experience that can qualify applicants for the examination.",
+        "workplaceBoundary": "The credential can document preparation for a parks and recreation role. A city sets its own hiring criteria and determines who can sign for a program or spending change.",
+        "verificationTips": "Verify the current NRPA eligibility route and ask whether the specific employer requires CPRP, lists it as desirable or uses a different qualification.",
+        "officialLinks": [
+          {
+            "label": "NRPA CPRP eligibility and examination",
+            "href": "https://www.nrpa.org/certification/CPRP/become-a-cprp/"
+          }
+        ]
+      },
+      {
+        "name": "Municipal hiring criteria",
+        "officialScope": "The City of San Diego's Recreation Leader I class sets a minimum age of 16 and provides qualifying education or experience options. Northglenn's Recreation Programs Supervisor class describes a bachelor's degree and five years of progressively responsible experience, including two years in program administration, budgeting and evaluation, as desirable. It separately lists assignment-dependent qualifications and a Colorado driver's license.",
+        "workplaceBoundary": "These apply to the named class examples. Compare the exact vacancy and program assignment. Ask whether qualifications must be met at hire or under a stated timeframe.",
+        "verificationTips": "Request the current class specification, minimum requirements, any listed equivalencies and the department's onboarding expectations.",
+        "officialLinks": [
+          {
+            "label": "City of San Diego Recreation Leader I",
+            "href": "https://www.governmentjobs.com/careers/sandiego/classspecs/770398"
+          },
+          {
+            "label": "City of Northglenn Recreation Programs Supervisor",
+            "href": "https://www.governmentjobs.com/careers/northglenn/classspecs/newprint/821000"
+          }
+        ]
+      },
+      {
+        "name": "Public-program access under ADA Title II",
+        "officialScope": "Under 28 CFR §35.130(b)(7), state and local public entities must make reasonable modifications in policies, practices or procedures when necessary to avoid disability discrimination unless the modification would fundamentally alter the service, program or activity.",
+        "workplaceBoundary": "This is an obligation of a public entity. A worker or manager needs to know their assigned intake and referral duties and who can make the department's determination.",
+        "verificationTips": "Ask which office handles modification requests, what the posting assigns to this job and how frontline staff learn the program's process.",
+        "officialLinks": [
+          {
+            "label": "DOJ Title II regulations",
+            "href": "https://www.ada.gov/law-and-regs/regulations/title-ii-2010-regulations/"
+          }
+        ]
+      }
+    ],
+    "interviewChecklistTitle": "Terms to confirm before accepting",
+    "interviewChecklistQuestions": [
+      {
+        "label": "Hours",
+        "question": "Which preparation, weekend coverage and after-hours calls fall within the paid assignment?"
+      },
+      {
+        "label": "Decision scope",
+        "question": "Who approves spending, room changes and enrollment exceptions, and how are approvals recorded?"
+      }
+    ]
+  },
+  "thirtyDayPlugin": {
+    "badge": "Optional portfolio",
+    "title": "Build evidence for the job you want",
+    "summary": "Use public class specifications and anonymized paper records. By the end, show how you make decisions and communicate boundaries without contacting participants or using an actual account.",
+    "tracks": [
+      {
+        "id": "manager",
+        "title": "Recreation program manager",
+        "badge": "Program record",
+        "tone": "roleA",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Mark up the San Leandro class specification. List the records a supervisor owns and three handoffs that depend on another department."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Design a paper staffing and room grid for a community center with two simultaneous programs. Explain one tradeoff using clearly labeled invented costs."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Compare a room allocation, enrollment limit and fee decision against DC DPR's public policy headings. Add an owner and version field for each decision in your own grid."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Present a one-page scheduling and budget brief plus the questions you would ask a supervisor about delegated approvals. Keep the initial brief and changed version for comparison."
+          }
+        ]
+      },
+      {
+        "id": "worker",
+        "title": "Recreation worker",
+        "badge": "Activity record",
+        "tone": "roleB",
+        "weeks": [
+          {
+            "weekLabel": "Week 1",
+            "deliverable": "Use the city aide specification to write an activity plan for a paper-based community art session, including clear instructions and supplies."
+          },
+          {
+            "weekLabel": "Week 2",
+            "deliverable": "Create an anonymized sign-in sheet and a separate follow-up note. Use Seguin's public waitlist explanation to explain why the waitlist belongs in a separate field."
+          },
+          {
+            "weekLabel": "Week 3",
+            "deliverable": "Write a short past-session summary that records participation, one supply issue and an accessibility question routed to the program contact."
+          },
+          {
+            "weekLabel": "Week 4",
+            "deliverable": "Assemble the plan, attendance note and sample follow-up into a handover that someone on another shift can read in two minutes. Annotate one revision that made the handover clearer."
+          }
+        ]
+      }
+    ]
+  },
+  "checklist": {
+    "title": "Which work could you do all season?",
+    "summary": "Choose the conditions that matter to you, then use the suggested questions to check a real vacancy. You can keep both options open until you know who owns the work.",
+    "skillsHeading": "Work you want more of",
+    "skillsOptions": [
+      {
+        "id": "allocate",
+        "label": "Allocate rooms and staff",
+        "summary": "You like balancing several programs even when the schedule has few open slots.",
+        "interviewQuestions": [
+          "Who prepares the first facility plan, and which changes could I approve?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "expenses",
+        "label": "Explain cost and participation changes",
+        "summary": "You are comfortable defending a tradeoff after attendance, expenses and feedback point in different directions.",
+        "interviewQuestions": [
+          "How do you compare enrollment, attendance and cost at the end of a season?"
+        ],
+        "track": "roleA"
+      },
+      {
+        "id": "lead",
+        "label": "Lead a recurring group",
+        "summary": "You can repeat an instruction, observe the room and adjust the activity for people working at different paces.",
+        "interviewQuestions": [
+          "How many people are usually in the group, and how often would I lead it alone?"
+        ],
+        "track": "roleB"
+      },
+      {
+        "id": "records",
+        "label": "Maintain clear participant records",
+        "summary": "You like leaving a record the next shift can use without having to ask what happened.",
+        "interviewQuestions": [
+          "What do you use for check-in, waitlists and follow-up after a class?"
+        ],
+        "track": "roleB"
+      }
+    ],
+    "conditionsHeading": "Offer terms that matter",
+    "conditionsOptions": [
+      {
+        "id": "shifts",
+        "label": "Predictable shifts",
+        "summary": "The actual times and number of hours count as much as the title.",
+        "interviewQuestions": [
+          "When are schedules posted, and how often are shifts added or canceled?"
+        ]
+      },
+      {
+        "id": "outside",
+        "label": "Comfort with evening or outdoor work",
+        "summary": "Activities or facility bookings can put work outside a standard office schedule.",
+        "interviewQuestions": [
+          "How much of this job takes place outdoors, evenings or weekends?"
+        ]
+      },
+      {
+        "id": "boundary",
+        "label": "Clear exception ownership",
+        "summary": "You want to resolve the questions assigned to you and know where the rest belong.",
+        "interviewQuestions": [
+          "Could you walk me through a recent enrollment or room change and show which roles signed off?"
+        ]
+      }
+    ],
+    "defaultInterviewQuestions": [
+      "What would a good first month look like in this job?",
+      "Which program or participant record would I own by the end of training?"
+    ],
+    "crossTrackNote": "If a job includes both tracks, ask how much of the week is set aside for program administration and what changes during the busiest season.",
+    "offlinePrintHint": "Mark your deal-breakers and take the resulting questions into interviews. Leave personal participant details out of your notes."
+  },
+  "desktopExercise": {
+    "sectionTitle": "Five-minute trial: Can you reconcile a recreation record?",
+    "summary": "Pick a track and submit a paper note for a simulated community-center review. Use only the case card.",
+    "collapseAnswersInitially": true,
+    "publicLinksHeading": "Public references: ",
+    "showPublicLinkNotes": true,
+    "publicLinks": [
+      {
+        "label": "DC DPR transaction regulations",
+        "href": "https://dpr.dc.gov/page/programs-and-membership-transaction-regulations",
+        "note": "See enrollment and waitlist rules."
+      },
+      {
+        "label": "City of Seguin program waitlist",
+        "href": "https://www.seguintexas.gov/1383/Join-Program-Waitlist",
+        "note": "See the activity waitlist question."
+      }
+    ],
+    "factSummaryHeading": "Case card: ",
+    "factSummary": "Snapshot: 16:20 local. Include every listed row in the denominator. Open questions stay open. The recorder enters the status note after approval.\n\nManager sheet J32, revision 2. Coverage requires a current room confirmation plus an approved staff assignment for that slot. R1 and R3 have both. R2 has a confirmed room and an unsigned assignment. R4 has a room waitlist request and approved staffing. Approver: program director. Recorder: scheduling clerk.\n\nWorker sheet P08, revision 3. Count attendance only with current enrollment and verified check-in for this session. A1, A3 and A5 have both. A2 has a roster entry and blank check-in. A4 has a waitlist entry and an unsigned annotation. Approver: session coordinator. Recorder: program aide.",
+    "taskA": {
+      "title": "Track A: Coverage note",
+      "instruction": "Give the qualifying slot IDs, fraction and outstanding proof. Name the approver then recorder. Leave staffing, room and schedule changes outside the note."
+    },
+    "taskB": {
+      "title": "Track B: Attendance note",
+      "instruction": "Give the qualifying participant IDs, fraction and outstanding proof. Name the approver then recorder. Leave corrections with the assigned record owner."
+    },
+    "rubricTitle": "Score the note",
+    "rubricHeading": "Two shared checks plus two for the chosen track",
+    "rubricPassRule": "Pass if your note meets both shared checks and both checks for your track. Compare your note with its sample only after scoring.",
+    "rubricItems": [
+      "Both: Cite the correct sheet and revision, the review time, and a fraction that includes all rows on the chosen sheet.",
+      "Both: Identify the correct approver and separate recorder, in order. Leave actual changes outside the note.",
+      "Track A: List exactly the slots meeting both evidence conditions.",
+      "Track A: Explain the distinct missing proof in each other slot.",
+      "Track B: List exactly the people meeting both evidence conditions.",
+      "Track B: Explain the missing attendance or eligibility evidence for each other person."
+    ],
+    "sampleAnswerALabel": "Track A sample: ",
+    "sampleAnswerA": "At 16:20 local time I reviewed manager sheet J32, revision 2. Coverage is 2 of 4 slots: R1 and R3 have matching current room confirmations and approved staff assignments. R2 has its room, but staff approval is still unsigned. R4 has approved staffing, but the facility waitlist entry doesn't confirm a room. I recommend leaving both rows open. The program director approves this status note and the scheduling clerk enters it after approval. This review authorizes no changes to staffing, room bookings or the public schedule.",
+    "sampleAnswerBLabel": "Track B sample: ",
+    "sampleAnswerB": "At 16:20 local time I reviewed worker sheet P08, revision 3. Verified attendance is 3 of 5 listed people: A1, A3 and A5 are on the current roster with check-in for the session. A2 has a roster entry but still lacks a check-in. A4 is waitlisted and the unsigned note verifies neither current enrollment nor attendance. Both remain open. The session coordinator approves the status note before the program aide records it. Any actual enrollment or attendance correction stays with the assigned record owner."
+  },
+  "tools": {
+    "title": "Compare your interests with the work you would inherit",
+    "summary": "Use the test results to decide what to investigate. Bring the work samples, scheduling preferences and job requirements to your interviews.",
+    "cards": [
+      {
+        "id": "riasec",
+        "badge": "Interest test",
+        "meta": "Holland interests",
+        "tone": "roleA",
+        "title": "Explore your Holland interests",
+        "description": "Compare enterprising, conventional and social interests with the role's daily tasks.",
+        "purposeHint": "Use your result to identify duties you want to test in another job listing.",
+        "ctaLabel": "Take the Holland interest test",
+        "href": "/en/tests/holland-career-interest-test-riasec"
+      },
+      {
+        "id": "career-planning",
+        "badge": "Work preferences",
+        "meta": "Career planning",
+        "tone": "roleB",
+        "title": "Check your preferred working conditions",
+        "description": "Consider whether you want direct contact with the same group or responsibility across several programs.",
+        "purposeHint": "Write down what would make variable shifts sustainable for you.",
+        "ctaLabel": "Take the career planning test",
+        "href": "/en/tests/career-planning-and-work-style-test"
+      },
+      {
+        "id": "compare",
+        "badge": "Career comparisons",
+        "meta": "Role comparison",
+        "tone": "neutral",
+        "title": "Compare one more role",
+        "description": "Look at an adjacent occupation if your favorite tasks cut across program management and group facilitation.",
+        "purposeHint": "Check the normal shift and entry route before adding it to your list.",
+        "ctaLabel": "Browse career comparisons",
+        "href": "/en/career/compare"
+      },
+      {
+        "id": "worksheet",
+        "badge": "Decision worksheet",
+        "meta": "Personal notes",
+        "tone": "neutral",
+        "title": "Record your deal-breakers",
+        "description": "Keep a short record of paid hours, decision authority and the tasks that made you want to try the job.",
+        "purposeHint": "Use one row per vacancy so job titles don't overwrite the actual offer.",
+        "ctaLabel": "Open the interest worksheet",
+        "href": "/en/career/interest-worksheet#my-worksheet"
+      }
+    ],
+    "profileLinksLabel": "Read the occupation profiles",
+    "profileLinks": [
+      {
+        "label": "Entertainment and recreation managers",
+        "href": "/en/career/jobs/entertainment-and-recreation-managers-except-gambling"
+      },
+      {
+        "label": "Recreation workers",
+        "href": "/en/career/jobs/recreation-workers"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "id": "main-difference",
+      "question": "What is the main difference between a recreation manager and a recreation worker?",
+      "answer": "A manager coordinates the resources and commitments that let multiple activities happen: space, staffing, money and program policy. A worker prepares and leads assigned activities and records what happened with participants. Titles can overlap, so check where the posting places budget authority, direct facilitation and follow-up."
+    },
+    {
+      "id": "path",
+      "question": "Can recreation workers become recreation managers?",
+      "answer": "Activity leadership can supply evidence of facilitation, attendance recordkeeping and program knowledge. For a manager application, show growing responsibility such as coordinating an approved calendar, helping track expenses or supervising shifts. Check how the hiring body counts this experience. The Northglenn example gives weight to specific administrative experience."
+    },
+    {
+      "id": "education",
+      "question": "Do I need a degree or CPRP to work in recreation?",
+      "answer": "BLS describes a high school diploma or equivalent as typical for workers. A management vacancy may require or prefer education, experience or a credential. San Diego's aide class and Northglenn's supervisor class illustrate different class-level hiring choices. Confirm details in the actual announcement and check the issuer if you plan to pursue CPRP."
+    },
+    {
+      "id": "offer",
+      "question": "What would move me to the next pay step in either role?",
+      "answer": "For a manager, check whether adding staff supervision, a second site or budget responsibility changes the classification or only adds work at the same salary. Ask which documented steps or reviews control raises. For an hourly recreation worker, look for a separate lead class and whether demonstrated session leadership, training or seniority qualifies for it. A manager posting limited to copying schedules or a worker posting limited to desk sign-ins gives you little evidence of the core duties. For two local offers at the same level, compare the same month's net work cash after required out-of-pocket costs. A $2 hourly step adds $128 over 64 payable hours before deductions. Keep that gain separate from a change in hours or benefits."
+    },
+    {
+      "id": "accommodation",
+      "question": "Who handles an accessibility request from a participant?",
+      "answer": "A worker can receive the question and share it through the assigned intake route. The public entity is responsible for the Title II decision, and its procedures determine who can speak for it. Ask who handles requests for the program you would join and where the response is recorded."
+    },
+    {
+      "id": "automation",
+      "question": "Will registration systems or AI change recreation jobs?",
+      "answer": "Public-facing RecTrac systems already let people enroll and join waitlists in DC. Seguin publishes its own WebTrac waitlist and pending enrollment process. A venue may also allow drafting tools for notices. Before a draft is sent, ask who checks the approved room, time, fee and enrollment language against current records. Managers still have tradeoffs to resolve and workers still have groups to support. Ask what software is actually in use and who reviews any automated communication."
+    },
+    {
+      "id": "hybrid",
+      "question": "What if the posting wants me to supervise staff and lead sessions?",
+      "answer": "Ask for last month's division between group time and administrative work, who covers your group when a manager is needed, and which decisions have been delegated to you. Then compare preparation time, the busiest weeks and the pay for both sets of duties."
+    }
+  ],
+  "sourceGroups": [
+    {
+      "id": "occupations",
+      "title": "Occupations and wages",
+      "links": [
+        {
+          "label": "O*NET: Entertainment and Recreation Managers, Except Gambling",
+          "href": "https://www.onetonline.org/link/summary/11-9072.00"
+        },
+        {
+          "label": "O*NET: Recreation Workers",
+          "href": "https://www.onetonline.org/link/summary/39-9032.00"
+        },
+        {
+          "label": "BLS Occupational Outlook Handbook: Recreation Workers",
+          "href": "https://www.bls.gov/ooh/personal-care-and-service/recreation-workers.htm"
+        },
+        {
+          "label": "May 2025 national manager wages via O*NET",
+          "href": "https://www.onetonline.org/link/localwages/11-9072.00"
+        },
+        {
+          "label": "May 2025 national recreation worker wages via O*NET",
+          "href": "https://www.onetonline.org/link/localwages/39-9032.00"
+        },
+        {
+          "label": "BLS May 2025 OEWS technical notes",
+          "href": "https://www.bls.gov/oes/2025/may/oes_tec.htm"
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Public employer and program examples",
+      "links": [
+        {
+          "label": "San Leandro Recreation Supervisor",
+          "href": "https://www.governmentjobs.com/careers/cityofsanleandro/classspecs/newprint/756650"
+        },
+        {
+          "label": "San Diego Recreation Leader I",
+          "href": "https://www.governmentjobs.com/careers/sandiego/classspecs/770398"
+        },
+        {
+          "label": "Northglenn Recreation Programs Supervisor",
+          "href": "https://www.governmentjobs.com/careers/northglenn/classspecs/newprint/821000"
+        },
+        {
+          "label": "DC DPR transaction regulations",
+          "href": "https://dpr.dc.gov/page/programs-and-membership-transaction-regulations"
+        },
+        {
+          "label": "City of Seguin waitlist and enrollment",
+          "href": "https://www.seguintexas.gov/1383/Join-Program-Waitlist"
+        }
+      ]
+    },
+    {
+      "id": "requirements",
+      "title": "Credential, access and pay rules",
+      "links": [
+        {
+          "label": "National Recreation and Park Association CPRP",
+          "href": "https://www.nrpa.org/certification/CPRP/become-a-cprp/"
+        },
+        {
+          "label": "DOJ Title II regulation",
+          "href": "https://www.ada.gov/law-and-regs/regulations/title-ii-2010-regulations/"
+        },
+        {
+          "label": "U.S. DOL seasonal amusement and recreational establishments",
+          "href": "https://www.dol.gov/agencies/whd/fact-sheets/18-flsa-seasonal-amusement"
+        }
+      ]
+    }
+  ]
+}
