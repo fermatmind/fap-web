@@ -117,3 +117,15 @@
   .main:has(:global([data-seven-sins-board])) { padding-block-start: 24px; }
   .engine :global(#take-test):has(> :global([data-seven-sins-board])) { width: 100%; }
 }
+
+/* Keep the heading in place as the engine or the friendship catalog arrives. */
+.main[data-stable-take] { align-items: start; grid-template-columns: minmax(0, 1fr); }
+.main[data-stable-take="quiz"] :global([data-archive-90-hint]) + .preparing { min-height: max(200px, 100svh - 180px); }
+.main[data-stable-take="creator"] .engine :global(.fq-app[aria-busy="true"]) > :global(p[role="status"]:only-child) {
+  min-height: 55svh;
+}
+@media (max-width: 640px) {
+  .main[data-stable-take="quiz"]:not(:has(:global([data-stage="result"]))) { padding-block-start: 8px; }
+  .main[data-stable-take="quiz"] .engine :global([data-stage="answer"]) > h2 { margin-block: 10px; min-height: 64px; font-size: clamp(20px, 5.5vw, 24px); }
+  .main[data-stable-take="quiz"] .progress { margin-block: 8px; }
+}

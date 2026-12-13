@@ -41,6 +41,37 @@ describe("entertainment AdSense rendering", () => {
     }
   });
 
+  it.each(["en", "zh", "zh-TW"])("reserves space on %s auto-start takes without an early ad request", async locale => {
+    const html = await request(locale, "tsundere-dere-type", ["take"]);
+    expect(html).toContain('aria-hidden="true"');
+    expect(html).toContain("width:300px;height:250px");
+    expect(html).not.toContain("<ins");
+    expect(html).not.toContain("data-entertainment-ad-slot");
+    expect(await request(locale, "seven-sins-virtues-test", ["take"])).not.toContain("<aside");
+    mocks.mode = "preview";
+    expect(await request(locale, "tsundere-dere-type", ["take"])).not.toContain("<aside");
+  });
+
+  it("activates the same reserved box without remounting the question", async () => {
+    const stage = (value: string) => (
+      <EntertainmentAnswerAd slot="6369574909" label="Advertisement" reserve>
+        <section data-stage={value} />
+      </EntertainmentAnswerAd>
+    );
+    const view = render(stage("welcome"));
+    const box = view.container.querySelector("aside");
+    const question = view.container.querySelector("section");
+    expect(box).toHaveAttribute("aria-hidden", "true");
+    expect(box?.querySelector("ins")).toBeNull();
+    view.rerender(stage("answer"));
+    await waitFor(() => expect(box).toHaveAttribute("data-entertainment-ad-slot", "answer"));
+    expect(box).not.toHaveAttribute("aria-hidden");
+    expect(view.container.querySelector("section")).toBe(question);
+    view.rerender(stage("result"));
+    await waitFor(() => expect(view.container.querySelector("aside")).toBeNull());
+    view.unmount();
+  });
+
   it("unmounts the answer unit on the inline result and does not refresh it when reviewing answers", async () => {
     const renderStage = (stage: string) => (
       <EntertainmentAnswerAd slot="6369574909" resultSlot="9278857003" label="Advertisement">

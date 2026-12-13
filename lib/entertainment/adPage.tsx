@@ -3,6 +3,7 @@ import { headers } from "next/headers";
 import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
 import { EntertainmentAnswerAd, EntertainmentAutoAds, EntertainmentDisplayAd } from "@/components/entertainment/EntertainmentDisplayAd";
+import { stableTakeSlugs } from "./stableTake";
 import { AD_PLACEMENT_HEADER } from "./adPlacement";
 import { GLOBAL_HISTORY_SLUG } from "./global-history/config";
 
@@ -49,6 +50,7 @@ export function createEntertainmentAdPage(options: {
     if (!page) notFound();
 
     return {
+      reserveAnswer: stableTakeSlugs.has(slug),
       answerSlot: take && slug !== GLOBAL_HISTORY_SLUG && mode === "enabled" ? answerDisplaySlot : undefined,
       resultSlot: mode === "enabled" && (outcome ? slug === GLOBAL_HISTORY_SLUG : take && slug !== GLOBAL_HISTORY_SLUG) ? resultDisplaySlot : undefined,
       label: adLabel[locale],
@@ -72,7 +74,7 @@ export function createEntertainmentAdPage(options: {
         <>
           <EntertainmentAutoAds nonce={nonce} />
           {answerSlot ? (
-            <EntertainmentAnswerAd slot={answerSlot} resultSlot={resultSlot} label={label}>
+            <EntertainmentAnswerAd reserve={selected.reserveAnswer} slot={answerSlot} resultSlot={resultSlot} label={label}>
               {content}
             </EntertainmentAnswerAd>
           ) : (
