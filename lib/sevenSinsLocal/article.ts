@@ -32,7 +32,7 @@ export function approvedVersion(
     createHash("sha256").update(body).digest("hex") === reviewedBodies[lang]
   );
 }
-async function loadArticle(lang: Lang) {
+async function fetchSingle(lang: Lang) {
   const responses = await Promise.all(
     ["", "/seo"].map((suffix, i) =>
       fetch(
@@ -57,6 +57,12 @@ async function loadArticle(lang: Lang) {
   const [{ article: a }, { meta: m }] = await Promise.all(
     responses.map((r) => r.json()),
   );
+  return { article: a, meta: m };
+}
+
+function validate(lang: Lang, row: Awaited<ReturnType<typeof fetchSingle>>) {
+  if (!row) return null;
+  const { article: a, meta: m } = row;
   const staging = isConfiguredStagingSiteUrl();
   const cmsOrigin = staging ? "https://staging.fermatmind.com" : origin;
   const url = cmsOrigin + "/" + lang + article;
@@ -123,9 +129,49 @@ async function loadArticle(lang: Lang) {
   };
 }
 // Coalesce overlapping public requests, never reuse a completed or failed snapshot.
-const readOne = (lang: Lang) => loadArticle(lang).catch(() => null);
+const readOne = (lang: Lang) =>
+  fetchSingle(lang)
+    .then((row) => validate(lang, row))
+    .catch(() => null);
 async function loadGroup() {
   const langs = active();
+  if (
+    receipts.ja ||
+    receipts.ko ||
+    receipts.th ||
+    receipts.vi ||
+    receipts.ru ||
+    receipts.ar
+  ) {
+    const result = new Map<Lang, ReturnType<typeof validate>>();
+    try {
+      const response = await fetch(
+        buildApiUrl(
+          "/v0.5" +
+            article +
+            "?locale=zh-CN&org_id=0&seven_sins=translations-v1",
+        ),
+        {
+          signal: AbortSignal.timeout(12000),
+          cache: "no-store",
+          headers: { "X-FAP-Locale": "zh-CN" },
+        },
+      );
+      if (!response.ok) return result;
+      const rows = (await response.json())?.seven_sins_v1;
+      for (const lang of langs) {
+        try {
+          result.set(lang, validate(lang, rows?.[lang]));
+        } catch {
+          result.set(lang, null);
+        }
+      }
+    } catch {
+      // No completed or stale snapshot is eligible after a transport failure.
+      return result;
+    }
+    return result;
+  }
   const rows = await Promise.all(langs.map(readOne));
   return new Map(langs.map((lang, i) => [lang, rows[i]] as const));
 }
