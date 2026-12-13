@@ -4,10 +4,12 @@ import { test } from "@/lib/sevenSinsLocal/registry";
 import { Schema } from "./Shell";
 import s from "./local.module.css";
 export function Article({
+  editor,
   post,
   lang,
   u,
 }: {
+  editor: string;
   post: NonNullable<Awaited<ReturnType<typeof readArticle>>>;
   lang: string;
   u: string[];
@@ -16,7 +18,7 @@ export function Article({
     <main className={s.read}>
       <article>
         <h1>{post.title}</h1>
-        <p>FermatMind Editorial</p>
+        <p>{editor}</p>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={post.image} width={1600} height={900} alt={post.alt} />
         {renderSimpleMarkdown(post.body, { minimumHeadingLevel: 2 })}

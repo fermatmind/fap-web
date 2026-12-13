@@ -23,10 +23,7 @@ if (!preview) {
 }
 
 test.describe("isolated seven sins preview", () => {
-  test.skip(
-    !preview,
-    "Requires isolated preview with local CMS fixtures",
-  );
+  test.skip(!preview, "Requires isolated preview with local CMS fixtures");
   test.use({ viewport: { width: 390, height: 844 } });
   for (const locale of languages)
     test(locale, async ({ page }) => {
@@ -38,6 +35,17 @@ test.describe("isolated seven sins preview", () => {
       for (const suffix of objects) {
         const path = "/" + locale + suffix;
         expect((await page.goto(path))?.status()).toBe(200);
+        if (suffix === entry) {
+          const label = page.locator("[data-sample-label]");
+          await expect(label).toBeVisible();
+          for (const option of await page
+            .locator("[data-ent-sample-choice]")
+            .all()) {
+            await option.click();
+            await expect(option).toHaveAttribute("aria-pressed", "true");
+            await expect(label).toBeVisible();
+          }
+        }
         await expect(page.locator("link[rel=canonical]")).toHaveAttribute(
           "href",
           origin + path,
@@ -60,11 +68,24 @@ test.describe("isolated seven sins preview", () => {
         await page.locator("main > button").last().click();
       }
       await expect(page.locator("main details")).toHaveCount(7);
+      await expect(page.locator("main h1")).toBeFocused();
+      await expect(page.locator("[data-pattern]")).toHaveAttribute(
+        "data-pattern",
+        "same",
+      );
+      await expect(page.locator("[data-tie]")).toHaveCount(2);
+      await expect(
+        page.locator("main [data-pair] a[href*='/results/']"),
+      ).toHaveCount(7);
+      await expect(page.locator("main table td")).toHaveCount(14);
+      await page.locator("select").selectOption("pair-6");
+      await expect(page.locator("#pair-6")).toBeFocused();
       const dl = page.waitForEvent("download");
       await page.locator("main > button").first().click();
-      expect((await dl).suggestedFilename()).toBe(
-        "fermatmind-seven-sins-" + locale + ".png",
-      );
+      expect((await dl).suggestedFilename()).toBe("FermatMind-14.png");
+      const previewButton = page.locator("main > button").nth(1);
+      await previewButton.click();
+      await expect(page.locator("dialog")).toBeVisible();
       await expect(page.locator("main img")).toHaveJSProperty(
         "naturalWidth",
         1080,
@@ -76,6 +97,51 @@ test.describe("isolated seven sins preview", () => {
       expect(
         await page.evaluate(() => [document.cookie, Object.keys(localStorage)]),
       ).toEqual(["", []]);
+      await page.keyboard.press("Escape");
+      await expect(previewButton).toBeFocused();
+      await page.locator("main > button").last().click();
+      await expect(page.locator("progress")).toHaveAttribute("value", "1");
+      await expect(page.locator("button[aria-pressed=true]")).toHaveCount(0);
       expect(tracking).toEqual([]);
     });
+});
+
+test("locales outside A8 stay closed", async ({ request }) => {
+  for (const lang of ["ja", "ko", "th", "vi", "ru", "ar"])
+    for (const suffix of objects) {
+      const path = "/" + lang + suffix;
+      const response = await request.get(path, { maxRedirects: 0 });
+      expect(response.status(), path).toBe(404);
+      await response.dispose();
+    }
+});
+test("relative A8 rewrite stays on the incoming origin", async ({
+  request,
+  baseURL,
+}) => {
+  test.skip(!preview);
+  const port = new URL(baseURL!).port;
+  for (const host of [
+    "localhost:" + port,
+    "127.0.0.1:" + port,
+    "staging.fermatmind.com",
+    "fermatmind.com",
+  ]) {
+    const headers = {
+      host,
+      "x-forwarded-host": host,
+      "x-forwarded-proto": host.endsWith(".com") ? "https" : "http",
+    };
+    for (const suffix of [entry, objects[1], objects[8]]) {
+      const path = "/es" + suffix;
+      const response = await request.get(path, { headers, maxRedirects: 0 });
+      expect(response.status(), host + path).toBe(200);
+      await response.dispose();
+    }
+  }
+  const forged = await request.get("/sins-local/es" + entry, {
+    headers: { "x-sins-local-path": "/es" + entry },
+    maxRedirects: 0,
+  });
+  expect(forged.status()).toBe(404);
 });

@@ -81,9 +81,17 @@ export default async function Page(props: Props) {
   return (
     <Shell lang={data.lang} suffix={take || params ? "" : suffix}>
       {take ? (
-        <Take {...data} />
+        <Take
+          {...data}
+          articleAvailable={readArticle(data.lang).then(Boolean)}
+        />
       ) : post ? (
-        <Article post={post} lang={data.lang} u={data.u} />
+        <Article
+          editor={data.copy.report.editor}
+          post={post}
+          lang={data.lang}
+          u={data.u}
+        />
       ) : index >= 0 ? (
         <Guide hasArticle={hasArticle} {...data} index={index} />
       ) : (

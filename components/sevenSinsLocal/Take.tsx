@@ -9,7 +9,9 @@ import { scoreMiniVirtuesQuestionnaire } from "@/lib/questionnaires/miniVirtues"
 import type { PageProps } from "@/lib/sevenSinsLocal/content";
 import { Result } from "./Result";
 import s from "./local.module.css";
-export function Take(props: PageProps) {
+export function Take(
+  props: PageProps & { articleAvailable: Promise<boolean> },
+) {
   const { u, copy } = props;
   const [position, set] = useState(0),
     [answers, save] = useState<Record<string, string>>({});

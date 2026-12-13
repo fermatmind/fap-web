@@ -554,6 +554,17 @@ const nextConfig = {
   async rewrites() {
     return {
       beforeFiles: [
+        // Same-origin path rewrites avoid NextURL normalizing a loopback origin.
+        ...[
+          "/tests/explore/seven-sins-virtues-test",
+          "/tests/explore/seven-sins-virtues-test/take",
+          "/tests/explore/seven-sins-virtues-test/results/:guide(recognition-reading|resources-reading|desire-boundaries-reading|comparison-reading|rewards-reading|anger-reading|starting-rest-reading)",
+          "/articles/seven-deadly-sins-and-seven-virtues",
+        ].map(suffix => ({
+          source: `/:lang(es|pt|de|fr|it|id|tr|pl)${suffix}`,
+          destination: `/sins-local/:lang${suffix.split("(", 1)[0]}`,
+          has: [{ type: "header", key: "x-sins-local-path", value: "/.+" }],
+        })),
         ...["", "/take"].map(suffix => ({
           source: `/:locale(en|zh|zh-TW)/tests/explore/${entertainmentPlaySlug}${suffix}`,
           destination: `/:locale/ad-placement${suffix ? "/answer" : ""}/play/:slug${suffix}`,

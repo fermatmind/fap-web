@@ -290,3 +290,32 @@ it("rejects malformed signed article receipts before any invalidation", async ()
   expect(revalidatePath).not.toHaveBeenCalled();
   expect(revalidateTag).not.toHaveBeenCalled();
 });
+it.each(languages)(
+  "ships the complete localized result dictionary for %s",
+  async (locale) => {
+    const { copy } = await content(locale);
+    const { report: r } = copy;
+    expect(
+      new Set([r.same, r.tied, r.cross, r.light, r.shadow, r.even]).size,
+    ).toBe(6);
+    expect(new Set([r.both, r.lightLabel, r.shadowLabel]).size).toBe(3);
+    expect(new Set([r.bothEx, r.lightEx, r.shadowEx]).size).toBe(3);
+    expect(Object.values(r).every((value) => value.trim())).toBe(true);
+    expect(JSON.stringify(copy)).not.toMatch(
+      /FermatMind Editorial|\bSeven (Deadly )?Sins\b|\bYour Results\b/i,
+    );
+    for (const pair of copy.pairs) {
+      expect(pair.sections).toHaveLength(8);
+      expect(
+        pair.sections.every(
+          (s) => s.title.trim() && s.paragraphs.every((t) => t.trim()),
+        ),
+      ).toBe(true);
+      expect(
+        [pair.sin, pair.virtue, pair.scene, pair.hook, pair.title].every((v) =>
+          v.trim(),
+        ),
+      ).toBe(true);
+    }
+  },
+);
