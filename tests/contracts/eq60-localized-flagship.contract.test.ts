@@ -1,4 +1,3 @@
-import { compareFlagshipFields as compare, expectFlagshipFaq, expectScoreExample } from "./helpers/flagship";
 import { describe, expect, it, vi } from "vitest";
 import { eqEditions } from "@/content/tests/flagship/eq60";
 import { eqUi } from "@/content/tests/flagship/eq60/ui";
@@ -7,6 +6,60 @@ import * as tw from "@/content/tests/flagship/eq60/sample.zh-TW";
 import * as zh from "@/content/tests/flagship/eq60/sample";
 import { validateEqLanding } from "@/lib/tests/flagshipValidation";
 
+
+const immutable = /\.(type|id|personId|evidenceId|code|number|tone|variant|kind|role|style|placement|subtitlePlacement)$|\.aliases\.\d+$/;
+function compareFlagshipFields(source: unknown, target: unknown, lang: "zh" | "en" | "zh-TW", key = "landing") {
+  if (source && typeof source === "object") {
+    if (!target || typeof target !== "object" || Array.isArray(source) !== Array.isArray(target)) throw Error(key);
+    expect(Object.keys(target).sort(), key).toEqual(Object.keys(source).sort());
+    for (const [k, value] of Object.entries(source)) compareFlagshipFields(value, Reflect.get(target, k), lang, key + "." + k);
+    return;
+  }
+  if (typeof source !== "string" || immutable.test(key) || !source || /^https:|^[#/]/.test(source)) {
+    const expected = typeof source === "string" && lang !== "zh" ?
+      (source === "/" ? "/" + lang : source.replace(/^\/zh\//, "/" + lang + "/")) : source;
+    expect(target, key).toEqual(expected);
+    return;
+  }
+  if (typeof target !== "string" || !target.trim() || /TODO|FIXME|lorem ipsum/i.test(target)) throw Error(key);
+  if (lang === "en" && /\p{Script=Han}/u.test(target)) throw Error(key);
+  if (lang === "zh-TW" && /测|调|评|绪|题|说|觉|样|导|标|维|应|发|练|问|择|反馈|樣張|默認|質量|視頻|軟件|鏈接/.test(target)) throw Error(key);
+  const numbers = (text: string) => text.match(/\d+(?:\.\d+)?%?/g)?.sort() ?? [];
+  expect(numbers(target), key).toEqual(numbers(source));
+  for (const symbol of ["÷", "×", "−", "≈", "=", "SMD", "MSCEIT", "TEIQue"])
+    expect(target.split(symbol).length, key).toBe(source.split(symbol).length);
+}
+
+function expectFlagshipFaq(
+  doc: Document,
+  faq: readonly { question: string; answer: string }[],
+  openCount: number,
+  allowed = true,
+) {
+  const visible = Array.from(doc.querySelectorAll("#faq details"), (node,i) => {
+    expect(node.hasAttribute("open")).toBe(i < openCount);
+    return { question: node.querySelector("summary")?.textContent, answer: node.querySelector("p")?.textContent };
+  });
+  expect(visible).toEqual(faq);
+  const ld = Array.from(doc.querySelectorAll('script[type="application/ld+json"]'), n => JSON.parse(n.textContent!))
+    .flatMap(x => Array.isArray(x) ? x : [x])
+    .flatMap(x => [x, ...(x["@graph"] ?? [])])
+    .filter(x => x["@type"] === "FAQPage");
+  expect(ld).toHaveLength(allowed ? 1 : 0);
+  if (!allowed) return;
+  expect(ld[0].mainEntity.map((q: { name: string; acceptedAnswer: { text: string } }) =>
+    ({ question: q.name, answer: q.acceptedAnswer.text }))).toEqual(visible);
+}
+
+function expectScoreExample(copy: string, question: string, option: string, points: number) {
+  const quotes = Array.from(copy.matchAll(/“([^”]+)”|「([^」]+)」/g));
+  expect(quotes.map(match => match[1] ?? match[2])).toEqual([question, option]);
+  const choice = quotes[1];
+  const after = copy.slice(choice.index! + choice[0].length);
+  const score = after.match(/^\s*(?:scores\s+|[记記]\s*)(\d+)(?=\s*分|[.。]$|$)/);
+  expect(score?.[1]).toBe(String(points));
+}
+
 const samples = { zh, en, "zh-TW": tw };
 type Lang = keyof typeof samples;
 const content = (l: Lang) => ({ ...eqEditions[l], ...samples[l] });
@@ -14,7 +67,7 @@ describe("EQ60 localized content", () => {
   for (const l of ["zh", "en", "zh-TW"] as const) it(l, () => {
     const { chapters, faq } = eqEditions[l];
     validateEqLanding(chapters, faq, l);
-    compare(content("zh"), content(l), l);
+    compareFlagshipFields(content("zh"), content(l), l);
     expect(Object.keys(eqUi[l])).toEqual(Object.keys(eqUi.zh));
     const terms = { zh: ["免费", "质量反馈", "付费", "无需订阅"], en: ["free", "quality feedback", "Paying cannot", "No subscription"], "zh-TW": ["免費", "品質回饋", "付費", "無須訂閱"] };
     for (const term of terms[l]) expect(faq[1].answer).toContain(term);
@@ -35,7 +88,7 @@ describe("EQ60 localized content", () => {
     const parent = parts.reduce<object>((obj,k) => Reflect.get(obj,k), changed[top]);
     expect(Reflect.has(parent,field)).toBe(true);
     Reflect.set(parent,field,value);
-    expect(() => compare(content("zh"),changed,"en")).toThrow();
+    expect(() => compareFlagshipFields(content("zh"),changed,"en")).toThrow();
   });
 });
 
@@ -102,4 +155,38 @@ it.each(["zh", "zh-TW", "en"] as const)("binds %s labels to their estimates and 
   for (const axis of samples[locale].axes) {
     expect(100 + 15 * ((axis.raw - 53.5) / 7.5)).toBe(axis.score);
   }
+});
+
+it.each([
+  "“Wrong Item” “Agree” scores 4.",
+  "“Item” “Agree” is option 4, scores 3.",
+  "“Another item” “Agree” scores 4.",
+  "“Item” “Disagree” scores 4.",
+  "“Item” “Agree” scores 14.",
+  "“Item” “Agree” scores 3. The next option scores 4.",
+])("rejects a mismatched scoring example %s", copy => {
+  expect(() => expectScoreExample(copy, "Item", "Agree", 4)).toThrow();
+});
+
+it("keeps the estimate with its comparison, even if the page totals match", () => {
+  const source = { control: "SMD 0.47", before: "SMD 0.44" };
+  expect(() => compareFlagshipFields(source, { control: source.before, before: source.control }, "en")).toThrow();
+  expect(() => compareFlagshipFields(source, { ...source, control: "SMD 0.47%" }, "en")).toThrow();
+});
+
+it("checks visible answers, schema eligibility and graph duplicates", () => {
+  const faq = [{ question: "Q", answer: "A" }];
+  const node = { "@type": "FAQPage", mainEntity: [{ name: "Q", acceptedAnswer: { text: "A" } }] };
+  const doc = new DOMParser().parseFromString(
+    '<section id="faq"><details open><summary>Q</summary><p>A</p></details></section>', "text/html");
+  expectFlagshipFaq(doc, faq, 1, false);
+  const script = doc.createElement("script");
+  script.type = "application/ld+json";
+  doc.body.append(script);
+  script.textContent = JSON.stringify({ "@graph": [node] });
+  expectFlagshipFaq(doc, faq, 1);
+  expect(() => expectFlagshipFaq(doc, faq, 1, false)).toThrow();
+  expect(() => expectFlagshipFaq(doc, [{ question: "Q", answer: "B" }], 1)).toThrow();
+  script.textContent = JSON.stringify([node, { "@graph": [node] }]);
+  expect(() => expectFlagshipFaq(doc, faq, 1)).toThrow();
 });
