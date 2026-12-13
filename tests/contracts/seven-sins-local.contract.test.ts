@@ -35,8 +35,8 @@ it("binds reviewed article IDs and revisions to an exact site and API pair", () 
   expect(environmentPins(site, productionApi)).toEqual({});
   expect(environmentPins(origin, api)).toEqual({});
   expect(environmentPins(undefined, api)).toEqual({});
-  expect(environmentPins(origin, productionApi)).toEqual({});
   languages.forEach((l, i) => {
+    expect(environmentPins(origin, productionApi)[l]).toEqual([890 + i, 2674 + i]);
     expect(environmentPins(site, api)[l]).toEqual([417 + i, 974 + i]);
   });
 });

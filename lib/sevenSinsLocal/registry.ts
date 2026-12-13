@@ -60,7 +60,16 @@ const staging: Pins = {
   tr: [423, 980],
   pl: [424, 981],
 };
-const production: Pins = {};
+const production: Pins = {
+  es: [890, 2674],
+  pt: [891, 2675],
+  de: [892, 2676],
+  fr: [893, 2677],
+  it: [894, 2678],
+  id: [895, 2679],
+  tr: [896, 2680],
+  pl: [897, 2681],
+};
 export function environmentPins(site?: string, api?: string): Pins {
   if (
     site === "https://staging.fermatmind.com" &&
