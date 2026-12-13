@@ -1,4 +1,9 @@
 "use client";
+import volume from "../rounds/reaction.json";
+import fast from "../rounds/clicks.json";
+import { speedScore } from "../rounds/story";
+import { Report } from "../rounds/Report";
+import { clicks, reflex } from "../rounds/match";
 import { flushSync } from "react-dom";
 import { useEffectEvent, useEffect, useRef, useState } from "react";
 import { language, copy, type L } from "./copy";
@@ -496,7 +501,8 @@ export function Speed({ l, tool }: { l: L; tool: 0 | 1 }) {
             label={avg + " / 0.5" + c.s}
           />
           <small>
-            {avg} {rate.toFixed(2)} · 0.5{c.s} {recent[recent.length - 1]?.toFixed(2)}
+            {avg} {rate.toFixed(2)} · 0.5{c.s}{" "}
+            {recent[recent.length - 1]?.toFixed(2)}
           </small>
         </>
       )}
@@ -506,6 +512,25 @@ export function Speed({ l, tool }: { l: L; tool: 0 | 1 }) {
             <button onClick={reset}>{c.again}</button>
           </div>
           <h2>{lines[1]}</h2>
+          <Report
+            book={cps ? fast : volume}
+            l={l}
+            m={cps ? clicks(values, seconds) : reflex(values, falseStarts)}
+            score={speedScore(l, r?.median ?? null, seconds, info.rate)}
+            evidence={
+              cps
+                ? [lines[0], lines[2], lines[3]].filter(Boolean).join(" · ")
+                : [lines[0], lines[2], lines[3], lines[4]].join(" · ")
+            }
+            again={
+              cps && seconds === 1
+                ? () => {
+                    reset();
+                    setSeconds(5);
+                  }
+                : undefined
+            }
+          />
           {lines.slice(2).map((v) => (
             <p key={v}>{v}</p>
           ))}

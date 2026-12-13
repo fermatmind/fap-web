@@ -1,3 +1,4 @@
+import { Reading } from "../rounds/Guide";
 import { GuideAd } from "@/components/quickplay/GuideAd";
 import model from "./model.json";
 import { notFound } from "next/navigation";
@@ -213,6 +214,7 @@ export function ToolPage({ locale, adSlot }: { locale: string; adSlot?: string }
           </p>
         </article>
       </div>
+      <Reading l={l} product={slug} />
     </main>
   );
 }

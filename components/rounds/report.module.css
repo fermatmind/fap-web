@@ -1,0 +1,77 @@
+article.report {
+  margin: 2rem auto;
+  padding: clamp(12px, 3vw, 32px);
+  max-width: 820px;
+  border: 1px solid #84a4ad;
+  border-radius: 24px;
+  background: #fffdf6;
+  color: #16263d;
+  text-align: left;
+  overflow-wrap: anywhere;
+  font-size: 17px;
+}
+.report .top {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 20px;
+  align-items: center;
+}
+.report .top img {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  user-select: auto;
+  touch-action: auto;
+}
+.report .top h3,
+.report h4 {
+  display: block;
+  color: #142545;
+  font-size: 1.45em;
+  font-weight: 750;
+  margin: 12px 0;
+}
+article.report p,
+article.report small {
+  color: #243858;
+  line-height: 1.8;
+  margin: 1em 0;
+  font-size: 1em;
+  text-align: left;
+}
+.report .top a,
+.report button {
+  display: inline-block;
+  background: #143e47;
+  color: white;
+  padding: 12px 16px;
+  border-radius: 16px;
+  font-weight: bold;
+}
+.report .top textarea {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  color: #123442;
+  border: 1px solid #83a1ac;
+  padding: 8px;
+  font-size: 16px;
+  border-radius: 10px;
+}
+.report .note {
+  padding: 14px;
+  background: #e4f1ef;
+  border-radius: 14px;
+}
+.report details summary,
+.report .guideLink {
+  display: list-item;
+  color: #115e59;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0.65rem 0;
+}
+.report .guideLink {
+  display: inline-block;
+  text-decoration: underline;
+}

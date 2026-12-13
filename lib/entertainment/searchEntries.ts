@@ -1,3 +1,4 @@
+import { paths as guidePaths } from "@/lib/entertainment/roundGuides";
 import quickTools from "@/lib/entertainment/quickTools.json";
 import { DISC_LANDING_PATH } from "@/lib/questionnaires/discRoutes";
 import catalog from "./catalog.json";
@@ -10,6 +11,7 @@ import { isArchivedEntertainmentPath } from "../seo/discoverabilityExposurePolic
 
 export function entertainmentSearchEntries(): { path: string; lastmod: string }[] {
   const entries = new Map<string, string>();
+  for (const path of guidePaths) entries.set(path, "2026-12-13T00:00:00.000Z");
   for (const slug of quickTools) entries.set(`/tests/explore/${slug}`, "2026-12-13T00:00:00.000Z");
   for (const quiz of catalog) {
     if (questionnaires.some(native => native.slug === quiz.slug)) continue;

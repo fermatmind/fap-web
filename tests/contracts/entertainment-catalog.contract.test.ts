@@ -1,3 +1,4 @@
+import { paths as guidePaths } from "@/lib/entertainment/roundGuides";
 import { GLOBAL_HISTORY_PORTRAITS_UPDATED, GLOBAL_HISTORY_UPDATED, globalHistoryAtlasPath, globalHistoryPath, globalHistoryResultPath } from "@/lib/entertainment/global-history/config";
 import { historyPeople } from "@/lib/entertainment/global-history/people";
 import { TRADITIONAL_PUBLIC_PATHS } from "@/lib/i18n/traditionalRoutes";
@@ -228,6 +229,7 @@ describe("original entertainment catalog", () => {
     }
     expectedEntries.push(...gta6Entries);
     for (const locale of ["en", "zh"] as const) {
+      for (const path of guidePaths) expectedEntries.push({ loc: `https://fermatmind.com/${locale}${path}`, lastmod: "2026-12-13T00:00:00.000Z" });
       for (const slug of ["reaction-time-test", "cps-test", "would-you-rather", "autobattler-playstyle-quiz"]) {
         expectedEntries.push({ loc: `https://fermatmind.com/${locale}/tests/explore/${slug}`, lastmod: "2026-12-13T00:00:00.000Z" });
       }
