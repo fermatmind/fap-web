@@ -216,6 +216,7 @@ import { ExploreLandingSchema } from "./ExploreLandingSchema";
 import { TestExploreTemplate } from "./TestExploreTemplate";
 import { displayNavigationPath } from "@/lib/i18n/traditionalRoutes";
 import type { DisplayLocale, Locale } from "@/lib/i18n/locales";
+import { QuizCrossLinks } from "./QuizCrossLinks";
 import { questionnaireGuidePath, questionnairePath } from "@/lib/questionnaires/paths";
 import type { Questionnaire, QuestionnaireAnswers } from "@/lib/questionnaires/types";
 import philosopher from "@/lib/entertainment/flagship/philosopher-personality-test.json";
@@ -593,7 +594,8 @@ export function PortfolioFlagshipLanding({ quiz, locale }: { quiz: Questionnaire
     ? <CharacterLandingSamples tone="night" label={text.sample} profiles={config.sampleIds.map(id => {
       const profile = profiles.find(item => item.id === id);
       if (!profile?.image) throw new Error(`Missing sample visual ${id} for ${quiz.slug}`);
-      return { ...profile, image: profile.image };
+      const range = quiz.slug === "aura-color" && locale === "en" ? profile.range.split(":")[0] : profile.range;
+      return { ...profile, range, image: profile.image };
     })} />
     : config.slot === "B" && "paired" in config && config.paired === "love-type" ? <PortfolioAxisBarSamples label={text.sample} legend={config.presentation[locale].legend}
       samples={loveTypeSamples.map(({ id, answers, labels }) => {
@@ -790,7 +792,7 @@ export function PortfolioFlagshipLanding({ quiz, locale }: { quiz: Questionnaire
             : <Link key={language} href={questionnairePath(language, quiz.slug)} lang={lang}>{label}</Link>,
         )}
       </nav></>}
-      relatedSupplement={<p className="mt-4">{text.guideFree}</p>}
+      relatedSupplement={<><p className="mt-4">{text.guideFree}</p><QuizCrossLinks slug={quiz.slug} locale={locale} /></>}
       rules={<><details data-ent-boundary><summary>{text.boundary}</summary><p>{edit.boundary}</p>
         {guideSections.filter(section => !config.visibleGuideIds?.includes(section.id)).map(guideSection)}
         {references.some(publicReference) && <ul>{references.map((reference, index) =>
