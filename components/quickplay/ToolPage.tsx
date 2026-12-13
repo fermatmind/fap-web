@@ -116,6 +116,7 @@ export function ToolPage({ locale, tool: i, adSlot }: { locale: string; tool: To
   ][i];
   const deck =
     i === 2 ? cards.map((x) => ({ id: x.id, group: x.group, pair: x[l] })) : [];
+  const questions = i === 2 && <List l={l} deck={deck} />;
   return (
     <main className={styles.page}>
       <a href={"/" + l + "/tests"}>FermatMind / {c.home}</a>
@@ -126,6 +127,7 @@ export function ToolPage({ locale, tool: i, adSlot }: { locale: string; tool: To
       ) : (
         <Speed l={l} tool={i} />
       )}
+      {!adSlot && questions}
       <section>
         <h2>{t("Common questions", "常见问题", "常見問題")}</h2>
         {faq.map(([q, a], index) => (
@@ -138,7 +140,7 @@ export function ToolPage({ locale, tool: i, adSlot }: { locale: string; tool: To
           </Fragment>
         ))}
       </section>
-      {i === 2 && <List l={l} deck={deck} />}
+      {adSlot && questions}
       <Transfer
         tool={i}
         href={
