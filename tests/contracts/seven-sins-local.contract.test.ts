@@ -1,0 +1,292 @@
+import { expect, it, vi } from "vitest";
+import {
+  languages,
+  locations,
+  objects,
+  test,
+  article,
+  match,
+  origin,
+  slug,
+} from "@/lib/sevenSinsLocal/registry";
+import { peers } from "@/lib/sevenSinsLocal/alternates";
+import { content } from "@/lib/sevenSinsLocal/content";
+import { NextRequest } from "next/server";
+import { revalidatePath, revalidateTag } from "next/cache";
+vi.mock("next/cache", async (original) => ({
+  ...(await original<typeof import("next/cache")>()),
+  revalidatePath: vi.fn(),
+  revalidateTag: vi.fn(),
+}));
+vi.mock("@/lib/security/contentReleaseRevalidationAuth", () => ({
+  authenticateContentReleaseRevalidation: vi.fn(async () => ({ ok: true })),
+}));
+import {
+  POST,
+  collectPathDecisions,
+} from "@/lib/contentRelease/revalidateRoute";
+it("exposes only released, equivalent public objects", () => {
+  expect(locations([])).toEqual([]);
+  expect(new Set(locations(languages)).size).toBe(72);
+  for (const suffix of objects) {
+    const map = peers(suffix, languages)!;
+    expect(Object.keys(map)).toHaveLength(12);
+    expect(map["x-default"]).toBe(origin + "/en" + suffix);
+    expect(map["zh-CN"]).toBe(origin + "/zh" + suffix);
+    for (const l of languages) {
+      const path = "/" + l + suffix;
+      expect(map[l]).toBe(origin + path);
+      expect(match(path, languages)).toEqual({ lang: l, suffix });
+      expect(match(path, [])).toBeNull();
+    }
+  }
+  for (const path of [
+    "/es",
+    "/es/tests",
+    "/es/articles",
+    "/ES" + test,
+    "/es" + test + "/results/private",
+    "/es" + article + "-2",
+    "/ar" + test,
+  ])
+    expect(match(path, languages)).toBeNull();
+  expect(peers(test + "/take", languages)).toBeUndefined();
+});
+it.each(languages)(
+  "validates %s copy and publication scope",
+  async (locale) => {
+    const { copy } = await content(locale);
+    const segmenter = new Intl.Segmenter(locale);
+    const max = {
+      es: 12,
+      pt: 12,
+      de: 14,
+      fr: 13,
+      it: 13,
+      id: 14,
+      tr: 13,
+      pl: 14,
+    };
+    expect(new Set(copy.questions).size).toBe(28);
+    expect(copy.faq.every((f) => f.q && f.a)).toBe(true);
+    for (const pair of copy.pairs) {
+      for (const label of [pair.shortSin, pair.shortVirtue]) {
+        expect(label.trim()).toBeTruthy();
+        expect([...segmenter.segment(label)].length).toBeLessThanOrEqual(
+          max[locale],
+        );
+      }
+      expect(pair.sections.every((s) => s.title && s.paragraphs.length)).toBe(
+        true,
+      );
+    }
+    const path = "/" + locale + article;
+    const payload = {
+      content: {
+        type: "article",
+        slug,
+        locale,
+        source_article_id: 298,
+        org_id: 0,
+        translation_group_id: slug,
+        published_revision_id: 1,
+      },
+      cache_signal: { paths: [path, "/sitemap.xml"] },
+    };
+    expect(collectPathDecisions(payload).accepted).toEqual(
+      payload.cache_signal.paths,
+    );
+    for (const patch of [
+      { source_article_id: 299 },
+      { locale: "es-MX" },
+      { locale: "ES" },
+      { locale: "ar" },
+      { locale: "" },
+      { slug: "unrelated" },
+      { org_id: 1 },
+      { published_revision_id: 0 },
+      { translation_group_id: "other" },
+    ]) {
+      expect(
+        collectPathDecisions({
+          ...payload,
+          content: { ...payload.content, ...patch },
+        }).accepted,
+      ).toEqual([]);
+    }
+    payload.cache_signal.paths.push("/en" + article);
+    expect(collectPathDecisions(payload).accepted).toEqual([]);
+  },
+);
+
+it("checks the published revision and both copies of the approved digest", async () => {
+  const { approvedVersion } = await import("@/lib/sevenSinsLocal/article");
+  const { reviewedBodies, releasedRevisions } = await import(
+    "@/lib/sevenSinsLocal/registry"
+  );
+  const { createHash } = await import("node:crypto");
+  const hash = reviewedBodies.es;
+  const before = releasedRevisions.es;
+  try {
+    const marker = {
+      revision_id: 27,
+      body_sha256: createHash("sha256").update("approved").digest("hex"),
+    };
+    reviewedBodies.es = marker.body_sha256;
+    releasedRevisions.es = 27;
+    expect(approvedVersion("es", 27, "approved", marker)).toBe(true);
+    expect(approvedVersion("es", 28, "approved", marker)).toBe(false);
+    expect(approvedVersion("es", 27, "stale", marker)).toBe(false);
+    expect(
+      approvedVersion("es", 27, "approved", {
+        ...marker,
+        body_sha256: "stale",
+      }),
+    ).toBe(false);
+    expect(
+      approvedVersion("es", 27, "approved", { ...marker, revision_id: 26 }),
+    ).toBe(false);
+  } finally {
+    reviewedBodies.es = hash;
+    if (before === undefined) delete releasedRevisions.es;
+    else releasedRevisions.es = before;
+  }
+});
+
+it("removes stale article locations and inbound XML links and restores only live versions", async () => {
+  const {
+    buildPublicSitemapEntries,
+    buildCompletePublicSitemapEntries,
+    fetchBackendPublicSitemapSource,
+  } = await import("@/lib/seo/publicSitemap");
+  const posts = await import("@/lib/sevenSinsLocal/article");
+  const live = vi.spyOn(posts, "liveArticles");
+  const url = (l: string) => origin + "/" + l + article;
+  const items = [
+    ...["en", "zh", "zh-TW", "es", "pt"].map((l) => ({ loc: url(l) })),
+    { loc: "" },
+    { loc: null },
+    { loc: "https://example.com/es" + article },
+    { loc: url("es") + "?draft=1" },
+    { loc: url("pt") + "#fragment" },
+    {},
+  ];
+  vi.stubEnv("NODE_ENV", "development");
+  vi.stubEnv("SINS_LOCAL_PREVIEW", "1");
+  vi.stubGlobal("fetch", async () => Response.json({ items }));
+  try {
+    for (const valid of [false, true, false]) {
+      live.mockResolvedValue(valid ? ["pt", "es"] : ["pt"]);
+      const all = buildCompletePublicSitemapEntries(
+        buildPublicSitemapEntries(await fetchBackendPublicSitemapSource()),
+      );
+      const same = all.filter((e) => e.loc.endsWith(article));
+      expect(same.some((e) => e.loc === url("es"))).toBe(valid);
+      expect(same.some((e) => e.loc === url("pt"))).toBe(true);
+      for (const row of same) {
+        expect(row.alternates?.pt).toBe(url("pt"));
+        expect(row.alternates?.es).toBe(valid ? url("es") : undefined);
+      }
+    }
+  } finally {
+    live.mockRestore();
+    vi.unstubAllGlobals();
+    vi.unstubAllEnvs();
+  }
+});
+
+it("never promotes raw backend quiz paths or internal rewrite URLs", async () => {
+  const { buildPublicSitemapEntries } = await import("@/lib/seo/publicSitemap");
+  const invalid = [
+    "/es" + test,
+    "/es" + test + "/take",
+    "/es" + test + "/results/not-valid",
+    "/ar" + test,
+    "/es-MX" + test,
+    "/es" + test.replace("/explore/", "/play/"),
+    "/es" + test + "?result=1",
+    "/sins-local/es" + test,
+    "/ar" + article,
+    "/es" + article + "/private",
+  ];
+  const items = invalid.map((path) => ({ loc: origin + path }));
+  expect(
+    buildPublicSitemapEntries({
+      items: [...items, { loc: origin + "/es" + article }],
+    }),
+  ).toEqual([]);
+  vi.stubEnv("NODE_ENV", "development");
+  vi.stubEnv("SINS_LOCAL_PREVIEW", "1");
+  try {
+    expect(buildPublicSitemapEntries({ items })).toEqual([]);
+  } finally {
+    vi.unstubAllEnvs();
+  }
+});
+
+it("rejects malformed signed article receipts before any invalidation", async () => {
+  const content = {
+    slug,
+    type: "article",
+    locale: "es",
+    org_id: 0,
+    source_article_id: 298,
+    translation_group_id: slug,
+    published_revision_id: 42,
+  };
+  for (const signal of [
+    { ...content, type: "article ", locale: "es-MX" },
+    { slug: slug.toUpperCase(), type: "article", locale: "es-MX" },
+    { ...content, locale: "es-MX" },
+    { ...content, locale: "en" },
+    { ...content, org_id: 2 },
+    { ...content, translation_group_id: "unrelated" },
+  ]) {
+    const request = new NextRequest(origin + "/api/internal/revalidate", {
+      method: "POST",
+      body: JSON.stringify({
+        content: signal,
+        cache_signal: { paths: ["/es" + article] },
+      }),
+    });
+    const response = await POST(request);
+    expect(response.status).toBe(400);
+    expect(await response.json()).toMatchObject({
+      revalidated_paths: [],
+      invalidated_tags: [],
+    });
+  }
+  for (const path of [
+    "/es" + article + "/",
+    "/es" + article + "?q=1",
+    "/en" + article,
+    "/sitemap.xml",
+    "/es-MX" + article,
+  ]) {
+    const response = await POST(
+      new NextRequest(origin + "/api/internal/revalidate", {
+        method: "POST",
+        body: JSON.stringify({
+          content: { ...content, locale: "en" },
+          cache_signal: { paths: [path] },
+        }),
+      }),
+    );
+    expect(response.status).toBe(400);
+    expect(await response.json()).toMatchObject({
+      revalidated_paths: [],
+      invalidated_tags: [],
+    });
+  }
+  for (const locale of ["en", "zh-CN", "zh-TW"]) {
+    const segment = locale === "zh-CN" ? "zh" : locale;
+    const detail = "/" + segment + article;
+    const result = collectPathDecisions({
+      content: { slug, locale, type: "article" },
+      cache_signal: { paths: [detail, "/sitemap.xml"] },
+    });
+    expect(result.accepted).toContain(detail);
+  }
+  expect(revalidatePath).not.toHaveBeenCalled();
+  expect(revalidateTag).not.toHaveBeenCalled();
+});

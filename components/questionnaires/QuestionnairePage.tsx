@@ -1,3 +1,5 @@
+import { languageLinks, withPeers } from "@/lib/sevenSinsLocal/alternates";
+import { test as sinsTest } from "@/lib/sevenSinsLocal/registry";
 import { modeABatchFourLandingTitle } from "@/lib/entertainment/modeABatchFour";
 import { PatronusPage } from "./PatronusPage";
 import { isPatronusConfigurationValid } from "@/lib/questionnaires/patronus";
@@ -501,7 +503,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const sevenSins = slug === "seven-sins-virtues-test" ? sevenSinsLandingSeo[locale] : null;
   const alignmentTitle = slug === "moral-alignment" ? (locale === "en" ? "Moral Alignment Test: 3×3 D&D Alignment Grid (24 Questions)" : "道德阵营测试：测出你的九宫格位置（24题）") : undefined;
   const metadata = buildPageMetadata({ locale, pathname: questionnairePath(locale, slug), title: sevenSins?.title ?? mentalAgeLanding?.metaTitle ?? alignmentTitle ?? modeABatchFourLandingTitle(slug, locale) ?? quiz.seoTitle[locale], description: sevenSins?.description ?? mentalAgeLanding?.description ?? (slug === "stress-check-in-test" ? monthlyStressLandingDescription[locale] : slug === "four-axes-test" ? fourAxesLandingDescription[locale] : quiz.description[locale]), imagePath: `/og/fun/${slug}?locale=${locale}&v=${quiz.version}${slug === "space-marine-chapter" ? "-studio" : slug === "moon-phase" ? "-phases" : slug === "bleach" ? "-portraits" : slug === "adult-age-preferences" ? "-art" : slug === "philosopher-personality-test" ? "-portraits2" : ""}`, alternatesByLocale: { en: questionnairePath("en", slug), zh: questionnairePath("zh", slug), xDefault: questionnairePath("en", slug) } });
-  if (sevenSins) return { ...metadata, title: { absolute: sevenSins.title }, openGraph: { ...metadata.openGraph, description: sevenSins.ogDescription } };
+  if (sevenSins) return withPeers({ ...metadata, title: { absolute: sevenSins.title }, openGraph: { ...metadata.openGraph, description: sevenSins.ogDescription } },sinsTest);
   return mentalAgeLanding ? { ...metadata, title: { absolute: mentalAgeLanding.metaTitle } } : metadata;
 }
 
@@ -844,7 +846,7 @@ return <QuestionnaireClient quiz={Object.keys(resultReadingProps).length ? quiz 
 })();
   if (take) return engine;
   if (hasCharacterLanding(slug)) return <CharacterQuizLanding quiz={quiz} locale={locale} slug={slug} />;
-  if (quiz.slug === "seven-sins-virtues-test") return <SevenSinsLanding quiz={quiz} locale={locale} />;
+  if (quiz.slug === "seven-sins-virtues-test") return <>{!take && languageLinks(locale,sinsTest)}<SevenSinsLanding quiz={quiz} locale={locale} /></>;
   const gapEditorial = completionGapEditorial[slug];
   const resultGuide = quiz.slug === "delulu-test" ? prepareQuestionnaireResultReadings(quiz).guide : quiz.guide;
   const path = questionnairePath(locale, slug);

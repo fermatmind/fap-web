@@ -1,3 +1,6 @@
+import { liveArticles } from "@/lib/sevenSinsLocal/article";
+import { languageLinks, peers } from "@/lib/sevenSinsLocal/alternates";
+import { article as sinsArticle, slug as sinsSlug } from "@/lib/sevenSinsLocal/registry";
 import { AttributedCmsLinkHydrator } from "@/components/content/AttributedCmsLinkHydrator";
 import { Career94EntryLink } from "@/components/cta/SeoTrackedCtaLink";
 import { career94PublicEntryHref, cleanCareer94AnchorsInSanitizedHtml } from "@/lib/career/entryAttribution";
@@ -69,7 +72,7 @@ export async function generateMetadata({ params }: RouteProps): Promise<Metadata
   return {
     title: seo?.meta.title || article.title,
     description: seo?.meta.description || article.excerpt,
-    alternates: { canonical, ...(languages ? { languages } : {}) },
+    alternates: { canonical, ...(languages ? { languages: (slug===sinsSlug ? peers(sinsArticle, await liveArticles()):undefined) ?? languages } : {}) },
     robots: {
       index,
       follow: !staging && !directives.has("nofollow") && !directives.has("none"),
@@ -162,7 +165,7 @@ export default async function TraditionalArticlePage({ params }: RouteProps) {
         ? <JsonLd id={`article-faq-${slug}`} data={buildFAQPageJsonLd(faqItems)} /> : null}
       </>}
       navigation={<>
-      {article.readerLanguageSlugs ? <ArticleLanguageNavigation article={article} /> : languages ? <nav aria-label="頁面語言" className="flex flex-wrap gap-5 text-sm">
+      {slug===sinsSlug && peers(sinsArticle, await liveArticles()) ? languageLinks(locale,sinsArticle, await liveArticles()) : article.readerLanguageSlugs ? <ArticleLanguageNavigation article={article} /> : languages ? <nav aria-label="頁面語言" className="flex flex-wrap gap-5 text-sm">
         {languages["zh-CN"] ? <Link href={new URL(languages["zh-CN"]).pathname} lang="zh-CN" className="min-h-11 py-2 underline">简体中文</Link> : null}
         {languages.en ? <Link href={new URL(languages.en).pathname} lang="en" className="min-h-11 py-2 underline">English</Link> : null}
       </nav> : null}

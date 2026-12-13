@@ -1,0 +1,548 @@
+{
+  "title": "Test 7 grzechów głównych i 7 cnót",
+  "description": "Odpowiedz na 28 pytań bez rejestracji. Porównaj 14 wyników na wykresie i bezpłatnie zapisz kartę wyników.",
+  "h1": "Test 7 grzechów głównych i 7 cnót",
+  "intro": "Przypomnij sobie ostatnie cztery tygodnie. Czy mimo złości zdarzało ci się cierpliwie słuchać? Każda z tych reakcji ma osobny wynik.",
+  "summary": "Test FermatMind wykorzystuje siedem grzechów głównych i siedem cnót jako obrazy codziennych reakcji. Zawiera 28 pytań dotyczących ostatnich czterech tygodni. Każdy z 14 niezależnych wyników powstaje na podstawie dwóch odpowiedzi. Bezpłatne podsumowanie obejmuje wykres radarowy, siedem przewodników z przykładami z życia oraz kartę wyników do zapisania. Test służy rozrywce i refleksji nad własnym zachowaniem w różnych sytuacjach i nie stanowi diagnozy.",
+  "faq": [
+    {
+      "q": "Ile trwa test?",
+      "a": "Około 4–5 minut przy szybkim odpowiadaniu."
+    },
+    {
+      "q": "Czy potrzebuję konta?",
+      "a": "Nie. Możesz odpowiedzieć, przeczytać wynik i zapisać obraz bezpłatnie, bez rejestracji."
+    },
+    {
+      "q": "Jak oblicza się wynik?",
+      "a": "Od średniej dwóch odpowiedzi odejmuje się 1, a wynik mnoży przez 25."
+    },
+    {
+      "q": "Co oznacza remis?",
+      "a": "Kilka pozycji w danej grupie osiągnęło taki sam najwyższy wynik. Wszystkie pozostają widoczne."
+    },
+    {
+      "q": "Jak odczytać wykres?",
+      "a": "Sprawdź wartość każdej osi od 0 do 100. Porównaj obie strony pary bez ich sumowania."
+    },
+    {
+      "q": "Jak zapisać kartę?",
+      "a": "Na ekranie wyników wybierz zapis karty jako obrazu PNG o wymiarach 1080 × 1440 pikseli."
+    }
+  ],
+  "questions": [
+    "Gdy dobrze znam temat, zwykle zakładam, że moja opinia jest bardziej wiarygodna niż opinie innych.",
+    "Kiedy ktoś wskazuje mi rzeczywisty błąd, mogę przyznać, że się mylę.",
+    "Gdy wspólnie coś kończymy, chcę, by przypisano mi większą część zasług.",
+    "Mówiąc o wspólnym sukcesie, wymieniam wkład innych osób.",
+    "Nawet gdy mam już wystarczająco dużo, chcę zatrzymać dla siebie dodatkową część zasobów, jeśli nadarzy się okazja.",
+    "Gdy mam w nadmiarze coś, czego potrzebuje inna osoba, proponuję, że się tym podzielę.",
+    "Przy podziale dodatkowej korzyści chcę dostać więcej, nawet gdy inni mają do niej takie samo prawo.",
+    "Jeśli ktoś potrzebuje pomocy, a ja mam wolny czas, chętnie poświęcę tej osobie część tego czasu.",
+    "Gdy ktoś bardzo mnie pociąga, odczuwam silną chęć szybkiego przejścia do większej bliskości intymnej.",
+    "Zanim zrobię kolejny krok w stronę intymności, upewniam się, że druga osoba też tego chce.",
+    "Gdy ktoś bardzo mnie pociąga, łatwo daję się ponieść impulsowi chwili.",
+    "Nawet przy wzajemnym zainteresowaniu zbliżam się w tempie, które mi odpowiada.",
+    "Gdy ktoś w podobnej sytuacji dostaje szansę, na której mi zależało, trudno mi nie czuć do tej osoby żalu.",
+    "Nawet gdy zależało mi na tej samej szansie, jestem gotów szczerze pogratulować osobie, która ją dostała.",
+    "Gdy komuś w podobnej sytuacji wydaje się powodzić lepiej niż mnie, ciągle myślę o tym, czego mi brakuje.",
+    "Kiedy widzę, że ktoś z mojego otoczenia ma trudności, chcę najpierw dowiedzieć się, czego potrzebuje.",
+    "Gdy jem przekąski, oglądam filmy lub gram, często przekraczam zaplanowaną ilość lub czas.",
+    "Zanim zacznę przyjemne zajęcie, które może się przeciągnąć, ustalam godzinę zakończenia.",
+    "Nawet gdy czuję już satysfakcję, łatwo sięgam po więcej, jeśli to, co sprawia mi przyjemność, jest nadal dostępne.",
+    "Gdy czuję, że już mi wystarczy, potrafię zatrzymać się na wyznaczonej przez siebie granicy.",
+    "Kiedy coś mnie obraża, zwykle od razu odpowiadam ostrym tonem.",
+    "Kiedy podczas sporu czuję narastającą złość, daję sobie chwilę przed odpowiedzią.",
+    "Po kłótni wciąż myślę, jak można by się odgryźć słowami.",
+    "Gdy czegoś nie da się rozwiązać od razu, daję drugiej osobie czas na zajęcie się sprawą.",
+    "Nawet gdy znam pierwszy krok, często odkładam rozpoczęcie zadania, które muszę wykonać.",
+    "Gdy zadanie wydaje mi się wymagające, zaczynam od małego kroku, który jest w moim zasięgu.",
+    "Nawet po wystarczającym odpoczynku często odkładam powrót do zaplanowanego zajęcia.",
+    "Gdy ważne zadanie zajmuje kilka dni, rezerwuję czas, by stopniowo posuwać się naprzód."
+  ],
+  "options": [
+    "Zupełnie do mnie nie pasuje",
+    "Raczej do mnie nie pasuje",
+    "Trudno powiedzieć lub zależy od sytuacji",
+    "Raczej do mnie pasuje",
+    "Bardzo dobrze do mnie pasuje"
+  ],
+  "pairs": [
+    {
+      "sin": "Pycha",
+      "virtue": "Pokora",
+      "shortSin": "Pycha",
+      "shortVirtue": "Pokora",
+      "title": "Uznanie za pracę",
+      "hook": "Chcesz uznania i jednocześnie przyjmujesz krytykę?",
+      "scene": "Nikt nie wspomniał o twoich notatkach na spotkanie.",
+      "sections": [
+        {
+          "title": "Czego dotyczy ta para",
+          "paragraphs": [
+            "Troska o własną pozycję pozwala przyjrzeć się zaufaniu do własnego osądu i podziałowi zasług.",
+            "Tradycyjne nazwy są tu metaforami. Dwie grupy pytań to Pycha (1, 3) i Pokora (2, 4).",
+            "1. Gdy dobrze znam temat, zwykle zakładam, że moja opinia jest bardziej wiarygodna niż opinie innych.",
+            "3. Gdy wspólnie coś kończymy, chcę, by przypisano mi większą część zasług.",
+            "2. Kiedy ktoś wskazuje mi rzeczywisty błąd, mogę przyznać, że się mylę.",
+            "4. Mówiąc o wspólnym sukcesie, wymieniam wkład innych osób."
+          ]
+        },
+        {
+          "title": "Jak odczytać liczby",
+          "paragraphs": [
+            "Od średniej obu odpowiedzi odejmij 1 i pomnóż wynik przez 25. Zarówno 2 i 4, jak i 1 i 5 dają 50. Warto przyjrzeć się każdej odpowiedzi z osobna. Ta liczba nie jest centylem."
+          ]
+        },
+        {
+          "title": "Sytuacja z życia",
+          "paragraphs": [
+            "Na jaki odzew czekasz? Po czym można poznać, że praca była przydatna, nawet bez odpowiedzi?",
+            "Koleżanka mówi później, że skorzystała z notatek i nie wiedziała, że czekasz na opinię. Wykonanie, wykorzystanie i docenienie pracy to osobne fakty. Milczenie nie zdradza intencji."
+          ]
+        },
+        {
+          "title": "Dwa oddzielne wyniki",
+          "paragraphs": [
+            "Każda wartość podsumowuje dwie różne odpowiedzi z tej próby. Obie mogą być wysokie lub niskie. Nie znoszą się wzajemnie i nie określają twojej wartości moralnej."
+          ]
+        },
+        {
+          "title": "Pytanie do przemyślenia",
+          "paragraphs": [
+            "Możesz ustalić własne kryteria albo zapytać, co się przydało i co warto zmienić. Nie musisz zabiegać o pochwały.",
+            "Co ukończono, jak wykorzystano materiał i jakiej opinii jeszcze brakuje?",
+            "Możesz pomyśleć samodzielnie lub omówić fikcyjną scenę. Oddziel fakty od interpretacji i niewiadomych. Nie musisz ujawniać odpowiedzi ani zasobów, uzasadniać granic czy dochodzić do porozumienia."
+          ]
+        },
+        {
+          "title": "Granice interpretacji",
+          "paragraphs": [
+            "Wynik nie mierzy próżności, arogancji, narcyzmu, samooceny, pokory ani wartości człowieka."
+          ]
+        },
+        {
+          "title": "Inna możliwość",
+          "paragraphs": [
+            "Potrzeba uznania jest naturalna. Można przy tym przyznać się do błędu i docenić innych."
+          ]
+        },
+        {
+          "title": "O tej wersji",
+          "paragraphs": [
+            "To ćwiczenie służy rozrywce i refleksji. Zawiera 28 stwierdzeń, siedem tematów i 14 wyników. Nie potwierdzono jego rzetelności, trafności ani bezstronności. Brakuje norm populacyjnych.",
+            "Dodatkowe sceny opracowała redakcja FermatMind. Jeśli chcesz, wybierz jedno zachowanie i przyjrzyj się okolicznościom, w których występuje."
+          ]
+        }
+      ]
+    },
+    {
+      "sin": "Chciwość",
+      "virtue": "Hojność",
+      "shortSin": "Chciwość",
+      "shortVirtue": "Hojność",
+      "title": "Zapas dla siebie",
+      "hook": "Czym możesz się podzielić bez zaniedbywania swoich potrzeb?",
+      "scene": "Znajomy prosi o pożyczenie aparatu tuż przed twoim projektem.",
+      "sections": [
+        {
+          "title": "Czego dotyczy ta para",
+          "paragraphs": [
+            "Przywiązanie do rzeczy zachęca do przyjrzenia się zapasom oraz dzieleniu się przedmiotami i czasem.",
+            "Tradycyjne nazwy są tu metaforami. Dwie grupy pytań to Chciwość (5, 7) i Hojność (6, 8).",
+            "5. Nawet gdy mam już wystarczająco dużo, chcę zatrzymać dla siebie dodatkową część zasobów, jeśli nadarzy się okazja.",
+            "7. Przy podziale dodatkowej korzyści chcę dostać więcej, nawet gdy inni mają do niej takie samo prawo.",
+            "6. Gdy mam w nadmiarze coś, czego potrzebuje inna osoba, proponuję, że się tym podzielę.",
+            "8. Jeśli ktoś potrzebuje pomocy, a ja mam wolny czas, chętnie poświęcę tej osobie część tego czasu."
+          ]
+        },
+        {
+          "title": "Jak odczytać liczby",
+          "paragraphs": [
+            "Od średniej obu odpowiedzi odejmij 1 i pomnóż wynik przez 25. Zarówno 2 i 4, jak i 1 i 5 dają 50. Warto przyjrzeć się każdej odpowiedzi z osobna. Ta liczba nie jest centylem."
+          ]
+        },
+        {
+          "title": "Sytuacja z życia",
+          "paragraphs": [
+            "Sprawdź termin zwrotu i dostępność sprzętu zastępczego. Czy obawa dotyczy konkretnego ryzyka, czy powraca z przyzwyczajenia?",
+            "Pytanie o termin nie dowodzi skąpstwa. Zgoda nie gwarantuje zabezpieczenia własnych potrzeb ani swobody wyboru."
+          ]
+        },
+        {
+          "title": "Dwa oddzielne wyniki",
+          "paragraphs": [
+            "Każda wartość podsumowuje dwie różne odpowiedzi z tej próby. Obie mogą być wysokie lub niskie. Nie znoszą się wzajemnie i nie określają twojej wartości moralnej."
+          ]
+        },
+        {
+          "title": "Pytanie do przemyślenia",
+          "paragraphs": [
+            "Możesz powiedzieć „Pożyczę ci do czwartku. Jeśli projekt ruszy wcześniej, aparat będzie mi potrzebny szybciej”. Możesz też odmówić lub zmienić ustalenia.",
+            "Kto czego potrzebuje, na jak długo i co pozostaje do ustalenia?",
+            "Możesz pomyśleć samodzielnie lub omówić fikcyjną scenę. Oddziel fakty od interpretacji i niewiadomych. Nie musisz ujawniać odpowiedzi ani zasobów, uzasadniać granic czy dochodzić do porozumienia."
+          ]
+        },
+        {
+          "title": "Granice interpretacji",
+          "paragraphs": [
+            "Wynik nie określa majątku, egoizmu, hojności, charakteru ani ogólnej gotowości do pomocy."
+          ]
+        },
+        {
+          "title": "Inna możliwość",
+          "paragraphs": [
+            "Można zachować to, co niezbędne, i podzielić się nadwyżką. Nie trzeba zawsze mówić tak."
+          ]
+        },
+        {
+          "title": "O tej wersji",
+          "paragraphs": [
+            "To ćwiczenie służy rozrywce i refleksji. Zawiera 28 stwierdzeń, siedem tematów i 14 wyników. Nie potwierdzono jego rzetelności, trafności ani bezstronności. Brakuje norm populacyjnych.",
+            "Dodatkowe sceny opracowała redakcja FermatMind. Jeśli chcesz, wybierz jedno zachowanie i przyjrzyj się okolicznościom, w których występuje."
+          ]
+        }
+      ]
+    },
+    {
+      "sin": "Nieczystość",
+      "virtue": "Czystość",
+      "shortSin": "Nieczystość",
+      "shortVirtue": "Czystość",
+      "title": "Własne tempo",
+      "hook": "Kiedy upewniasz się, że obie strony chcą kontynuować?",
+      "scene": "Propozycja współpracy cię kusi, ale publikacja szkiców pozostaje otwarta.",
+      "sections": [
+        {
+          "title": "Czego dotyczy ta para",
+          "paragraphs": [
+            "Silne pragnienie skłania do obserwacji impulsów, wzajemnej chęci i własnego tempa.",
+            "Tradycyjne nazwy są tu metaforami. Dwie grupy pytań to Nieczystość (9, 11) i Czystość (10, 12).",
+            "9. Gdy ktoś bardzo mnie pociąga, odczuwam silną chęć szybkiego przejścia do większej bliskości intymnej.",
+            "11. Gdy ktoś bardzo mnie pociąga, łatwo daję się ponieść impulsowi chwili.",
+            "10. Zanim zrobię kolejny krok w stronę intymności, upewniam się, że druga osoba też tego chce.",
+            "12. Nawet przy wzajemnym zainteresowaniu zbliżam się w tempie, które mi odpowiada."
+          ]
+        },
+        {
+          "title": "Jak odczytać liczby",
+          "paragraphs": [
+            "Od średniej obu odpowiedzi odejmij 1 i pomnóż wynik przez 25. Zarówno 2 i 4, jak i 1 i 5 dają 50. Warto przyjrzeć się każdej odpowiedzi z osobna. Ta liczba nie jest centylem."
+          ]
+        },
+        {
+          "title": "Sytuacja z życia",
+          "paragraphs": [
+            "Co sprawdzasz przed kolejnym krokiem, kiedy ktoś cię pociąga? Samo zainteresowanie nie zobowiązuje do działania.",
+            "Zainteresowanie, przyjęcie harmonogramu i zgoda na publikację to różne decyzje. Zmiana propozycji wymaga ponownej zgody."
+          ]
+        },
+        {
+          "title": "Dwa oddzielne wyniki",
+          "paragraphs": [
+            "Każda wartość podsumowuje dwie różne odpowiedzi z tej próby. Obie mogą być wysokie lub niskie. Nie znoszą się wzajemnie i nie określają twojej wartości moralnej."
+          ]
+        },
+        {
+          "title": "Pytanie do przemyślenia",
+          "paragraphs": [
+            "Możesz zapytać „Na co się zgadzamy i co możemy później zmienić?”. Zgoda musi być wyraźna, dobrowolna i możliwa do wycofania. Możesz się zatrzymać lub odmówić.",
+            "Co świadczy o zainteresowaniu, na co jest zgoda, a co wymaga potwierdzenia?",
+            "Możesz pomyśleć samodzielnie lub omówić fikcyjną scenę. Oddziel fakty od interpretacji i niewiadomych. Nie musisz ujawniać odpowiedzi ani zasobów, uzasadniać granic czy dochodzić do porozumienia."
+          ]
+        },
+        {
+          "title": "Granice interpretacji",
+          "paragraphs": [
+            "Liczby nie określają libido, historii, orientacji lub preferencji seksualnych, wierności, samokontroli ani przyszłego zachowania. Nie zastępują niczyjej zgody."
+          ]
+        },
+        {
+          "title": "Inna możliwość",
+          "paragraphs": [
+            "Pociąg i poszanowanie granic mogą współistnieć. Wybór własnego tempa nie oznacza tłumienia pragnień."
+          ]
+        },
+        {
+          "title": "O tej wersji",
+          "paragraphs": [
+            "To ćwiczenie służy rozrywce i refleksji. Zawiera 28 stwierdzeń, siedem tematów i 14 wyników. Nie potwierdzono jego rzetelności, trafności ani bezstronności. Brakuje norm populacyjnych.",
+            "Dodatkowe sceny opracowała redakcja FermatMind. Jeśli chcesz, wybierz jedno zachowanie i przyjrzyj się okolicznościom, w których występuje."
+          ]
+        }
+      ]
+    },
+    {
+      "sin": "Zazdrość",
+      "virtue": "Życzliwość",
+      "shortSin": "Zazdrość",
+      "shortVirtue": "Życzliwość",
+      "title": "Cudzy sukces",
+      "hook": "Czy mimo rozczarowania możesz szczerze pogratulować?",
+      "scene": "Projekt koleżanki dostał szansę, na której ci zależało.",
+      "sections": [
+        {
+          "title": "Czego dotyczy ta para",
+          "paragraphs": [
+            "Dyskomfort wobec cudzego szczęścia pozwala obserwować porównania i reakcje na potrzeby innych.",
+            "Tradycyjne nazwy są tu metaforami. Dwie grupy pytań to Zazdrość (13, 15) i Życzliwość (14, 16).",
+            "13. Gdy ktoś w podobnej sytuacji dostaje szansę, na której mi zależało, trudno mi nie czuć do tej osoby żalu.",
+            "15. Gdy komuś w podobnej sytuacji wydaje się powodzić lepiej niż mnie, ciągle myślę o tym, czego mi brakuje.",
+            "14. Nawet gdy zależało mi na tej samej szansie, jestem gotów szczerze pogratulować osobie, która ją dostała.",
+            "16. Kiedy widzę, że ktoś z mojego otoczenia ma trudności, chcę najpierw dowiedzieć się, czego potrzebuje."
+          ]
+        },
+        {
+          "title": "Jak odczytać liczby",
+          "paragraphs": [
+            "Od średniej obu odpowiedzi odejmij 1 i pomnóż wynik przez 25. Zarówno 2 i 4, jak i 1 i 5 dają 50. Warto przyjrzeć się każdej odpowiedzi z osobna. Ta liczba nie jest centylem."
+          ]
+        },
+        {
+          "title": "Sytuacja z życia",
+          "paragraphs": [
+            "Czy chodzi o utraconą okazję, czy o różnicę pozycji? Czego możesz się nauczyć?",
+            "Możesz doceniać pracę i żałować decyzji. Kryteria wyboru i odbiór twoich słów mogą pozostać niejasne."
+          ]
+        },
+        {
+          "title": "Dwa oddzielne wyniki",
+          "paragraphs": [
+            "Każda wartość podsumowuje dwie różne odpowiedzi z tej próby. Obie mogą być wysokie lub niskie. Nie znoszą się wzajemnie i nie określają twojej wartości moralnej."
+          ]
+        },
+        {
+          "title": "Pytanie do przemyślenia",
+          "paragraphs": [
+            "Jeśli chcesz, znajdź coś wartego nauki albo zapytaj, jakie wsparcie byłoby pomocne. Nie musisz ukrywać rozczarowania.",
+            "Co cenisz, jaka szansa jest ważna i które kryteria znasz?",
+            "Możesz pomyśleć samodzielnie lub omówić fikcyjną scenę. Oddziel fakty od interpretacji i niewiadomych. Nie musisz ujawniać odpowiedzi ani zasobów, uzasadniać granic czy dochodzić do porozumienia."
+          ]
+        },
+        {
+          "title": "Granice interpretacji",
+          "paragraphs": [
+            "Wynik nie dowodzi złośliwości, szczerości, wdzięczności, skłonności do rywalizacji ani sprawiedliwości decyzji."
+          ]
+        },
+        {
+          "title": "Inna możliwość",
+          "paragraphs": [
+            "Porównywanie się nie oznacza chęci zaszkodzenia. Można szczerze gratulować i czuć smutek."
+          ]
+        },
+        {
+          "title": "O tej wersji",
+          "paragraphs": [
+            "To ćwiczenie służy rozrywce i refleksji. Zawiera 28 stwierdzeń, siedem tematów i 14 wyników. Nie potwierdzono jego rzetelności, trafności ani bezstronności. Brakuje norm populacyjnych.",
+            "Dodatkowe sceny opracowała redakcja FermatMind. Jeśli chcesz, wybierz jedno zachowanie i przyjrzyj się okolicznościom, w których występuje."
+          ]
+        }
+      ]
+    },
+    {
+      "sin": "Nieumiarkowanie w jedzeniu i piciu",
+      "virtue": "Umiarkowanie",
+      "shortSin": "Brak umiaru",
+      "shortVirtue": "Umiarkowanie",
+      "title": "Jeszcze jeden film",
+      "hook": "Po czym poznajesz, że przerwa spełniła swoje zadanie?",
+      "scene": "Po wymagającym zajęciu włączasz krótki film dla odpoczynku.",
+      "sections": [
+        {
+          "title": "Czego dotyczy ta para",
+          "paragraphs": [
+            "Metafora nadmiaru obejmuje natychmiastowe przyjemności, od przekąsek po rozrywkę. Liczy się plan i chwila zakończenia.",
+            "Tradycyjne nazwy są tu metaforami. Dwie grupy pytań to Nieumiarkowanie w jedzeniu i piciu (17, 19) i Umiarkowanie (18, 20).",
+            "17. Gdy jem przekąski, oglądam filmy lub gram, często przekraczam zaplanowaną ilość lub czas.",
+            "19. Nawet gdy czuję już satysfakcję, łatwo sięgam po więcej, jeśli to, co sprawia mi przyjemność, jest nadal dostępne.",
+            "18. Zanim zacznę przyjemne zajęcie, które może się przeciągnąć, ustalam godzinę zakończenia.",
+            "20. Gdy czuję, że już mi wystarczy, potrafię zatrzymać się na wyznaczonej przez siebie granicy."
+          ]
+        },
+        {
+          "title": "Jak odczytać liczby",
+          "paragraphs": [
+            "Od średniej obu odpowiedzi odejmij 1 i pomnóż wynik przez 25. Zarówno 2 i 4, jak i 1 i 5 dają 50. Warto przyjrzeć się każdej odpowiedzi z osobna. Ta liczba nie jest centylem."
+          ]
+        },
+        {
+          "title": "Sytuacja z życia",
+          "paragraphs": [
+            "Co miała dać przerwa? Weź pod uwagę zmęczenie, nudę, dostępny czas i odczucia podczas czekania.",
+            "Film może przynieść ulgę, a ty możesz chcieć się zatrzymać. Dalszy odpoczynek też jest możliwy. Decyzja nie mierzy siły woli."
+          ]
+        },
+        {
+          "title": "Dwa oddzielne wyniki",
+          "paragraphs": [
+            "Każda wartość podsumowuje dwie różne odpowiedzi z tej próby. Obie mogą być wysokie lub niskie. Nie znoszą się wzajemnie i nie określają twojej wartości moralnej."
+          ]
+        },
+        {
+          "title": "Pytanie do przemyślenia",
+          "paragraphs": [
+            "Jeśli chcesz, zapisz dla siebie swoją potrzebę. Możesz kontynuować, przerwać albo zmienić zajęcie bez treningu czy mierzenia czasu.",
+            "Jaką potrzebę miała zaspokoić przerwa i jakie masz teraz możliwości?",
+            "Możesz pomyśleć samodzielnie lub omówić fikcyjną scenę. Oddziel fakty od interpretacji i niewiadomych. Nie musisz ujawniać odpowiedzi ani zasobów, uzasadniać granic czy dochodzić do porozumienia."
+          ]
+        },
+        {
+          "title": "Granice interpretacji",
+          "paragraphs": [
+            "Test nie udziela porad medycznych ani dietetycznych i nie ocenia dyscypliny, uzależnienia czy kontroli impulsów. Przykład nie dotyczy alkoholu, narkotyków, hazardu, samookaleczeń, zaburzeń odżywiania, ryzykownych zachowań ani objawów odstawienia."
+          ]
+        },
+        {
+          "title": "Inna możliwość",
+          "paragraphs": [
+            "Można cieszyć się chwilą i wybrać moment zakończenia. Odroczenie przyjemności nie zawsze jest lepsze."
+          ]
+        },
+        {
+          "title": "O tej wersji",
+          "paragraphs": [
+            "To ćwiczenie służy rozrywce i refleksji. Zawiera 28 stwierdzeń, siedem tematów i 14 wyników. Nie potwierdzono jego rzetelności, trafności ani bezstronności. Brakuje norm populacyjnych.",
+            "Dodatkowe sceny opracowała redakcja FermatMind. Jeśli chcesz, wybierz jedno zachowanie i przyjrzyj się okolicznościom, w których występuje."
+          ]
+        }
+      ]
+    },
+    {
+      "sin": "Gniew",
+      "virtue": "Cierpliwość",
+      "shortSin": "Gniew",
+      "shortVirtue": "Cierpliwość",
+      "title": "Przerwane zdanie",
+      "hook": "Jak reagujesz, gdy narasta złość?",
+      "scene": "Ktoś przerywa ci wyjaśnianie planu i wracasz myślami do niedokończonego zdania.",
+      "sections": [
+        {
+          "title": "Czego dotyczy ta para",
+          "paragraphs": [
+            "Temat obejmuje oznaki złości, chęć odwetu i czas przed odpowiedzią.",
+            "Tradycyjne nazwy są tu metaforami. Dwie grupy pytań to Gniew (21, 23) i Cierpliwość (22, 24).",
+            "21. Kiedy coś mnie obraża, zwykle od razu odpowiadam ostrym tonem.",
+            "23. Po kłótni wciąż myślę, jak można by się odgryźć słowami.",
+            "22. Kiedy podczas sporu czuję narastającą złość, daję sobie chwilę przed odpowiedzią.",
+            "24. Gdy czegoś nie da się rozwiązać od razu, daję drugiej osobie czas na zajęcie się sprawą."
+          ]
+        },
+        {
+          "title": "Jak odczytać liczby",
+          "paragraphs": [
+            "Od średniej obu odpowiedzi odejmij 1 i pomnóż wynik przez 25. Zarówno 2 i 4, jak i 1 i 5 dają 50. Warto przyjrzeć się każdej odpowiedzi z osobna. Ta liczba nie jest centylem."
+          ]
+        },
+        {
+          "title": "Sytuacja z życia",
+          "paragraphs": [
+            "Czy ktoś naruszył granicę, czy zabrakło ci uwagi? Napięcie nie ujawnia, czy przerwano ci celowo.",
+            "W tej scenie osoba woli porozmawiać później. Sytuacja, sygnał z ciała i reakcja to różne rzeczy. Przerwa nie zobowiązuje do powrotu."
+          ]
+        },
+        {
+          "title": "Dwa oddzielne wyniki",
+          "paragraphs": [
+            "Każda wartość podsumowuje dwie różne odpowiedzi z tej próby. Obie mogą być wysokie lub niskie. Nie znoszą się wzajemnie i nie określają twojej wartości moralnej."
+          ]
+        },
+        {
+          "title": "Pytanie do przemyślenia",
+          "paragraphs": [
+            "Jeśli jest bezpiecznie, możesz powiedzieć „Chcę dokończyć, ale najpierw potrzebuję przerwy”. Możesz odejść. W razie zagrożenia najważniejsze jest bezpieczeństwo.",
+            "Co się stało, jaki sygnał dało ciało i czy możesz swobodnie wybrać przerwę albo dalszą rozmowę?",
+            "Możesz pomyśleć samodzielnie lub omówić fikcyjną scenę. Oddziel fakty od interpretacji i niewiadomych. Nie musisz ujawniać odpowiedzi ani zasobów, uzasadniać granic czy dochodzić do porozumienia."
+          ]
+        },
+        {
+          "title": "Granice interpretacji",
+          "paragraphs": [
+            "Wynik nie ocenia agresji, zagrożenia, zaburzeń emocjonalnych ani ryzyka przemocy. Nie wymaga konfrontacji ani pojednania."
+          ]
+        },
+        {
+          "title": "Inna możliwość",
+          "paragraphs": [
+            "Gniew, myśl o odwecie i działanie to różne rzeczy. Cierpliwość nie wymaga znoszenia krzywdy."
+          ]
+        },
+        {
+          "title": "O tej wersji",
+          "paragraphs": [
+            "To ćwiczenie służy rozrywce i refleksji. Zawiera 28 stwierdzeń, siedem tematów i 14 wyników. Nie potwierdzono jego rzetelności, trafności ani bezstronności. Brakuje norm populacyjnych.",
+            "Dodatkowe sceny opracowała redakcja FermatMind. Jeśli chcesz, wybierz jedno zachowanie i przyjrzyj się okolicznościom, w których występuje."
+          ]
+        }
+      ]
+    },
+    {
+      "sin": "Lenistwo",
+      "virtue": "Pracowitość",
+      "shortSin": "Lenistwo",
+      "shortVirtue": "Pracowitość",
+      "title": "Pierwszy możliwy krok",
+      "hook": "Co zmienia się, gdy wiesz, od czego zacząć?",
+      "scene": "Po męczącym tygodniu planujesz uporządkować wszystkie pliki.",
+      "sections": [
+        {
+          "title": "Czego dotyczy ta para",
+          "paragraphs": [
+            "Zwlekanie z rozpoczęciem zestawiamy z regeneracją, małymi krokami i postępem przez kilka dni.",
+            "Tradycyjne nazwy są tu metaforami. Dwie grupy pytań to Lenistwo (25, 27) i Pracowitość (26, 28).",
+            "25. Nawet gdy znam pierwszy krok, często odkładam rozpoczęcie zadania, które muszę wykonać.",
+            "27. Nawet po wystarczającym odpoczynku często odkładam powrót do zaplanowanego zajęcia.",
+            "26. Gdy zadanie wydaje mi się wymagające, zaczynam od małego kroku, który jest w moim zasięgu.",
+            "28. Gdy ważne zadanie zajmuje kilka dni, rezerwuję czas, by stopniowo posuwać się naprzód."
+          ]
+        },
+        {
+          "title": "Jak odczytać liczby",
+          "paragraphs": [
+            "Od średniej obu odpowiedzi odejmij 1 i pomnóż wynik przez 25. Zarówno 2 i 4, jak i 1 i 5 dają 50. Warto przyjrzeć się każdej odpowiedzi z osobna. Ta liczba nie jest centylem."
+          ]
+        },
+        {
+          "title": "Sytuacja z życia",
+          "paragraphs": [
+            "Co oznacza „uporządkować wszystko”? Znaczenie mogą mieć zmęczenie, uwaga, otoczenie i niejasność zadania.",
+            "Ktoś ustala cel folderu i otwiera jeden dokument. Może też odpocząć. Liczba nie wyjaśnia przyczyny zwłoki ani potrzebnego czasu na regenerację."
+          ]
+        },
+        {
+          "title": "Dwa oddzielne wyniki",
+          "paragraphs": [
+            "Każda wartość podsumowuje dwie różne odpowiedzi z tej próby. Obie mogą być wysokie lub niskie. Nie znoszą się wzajemnie i nie określają twojej wartości moralnej."
+          ]
+        },
+        {
+          "title": "Pytanie do przemyślenia",
+          "paragraphs": [
+            "Możesz pomyśleć „Na razie znajdę pierwszy dokument. O reszcie zdecyduję później”. W razie potrzeby odpocznij i wróć w dogodnej chwili.",
+            "Czy cel i pierwszy krok są jasne? Co można zmienić? Czy potrzeba jeszcze odpoczynku?",
+            "Możesz pomyśleć samodzielnie lub omówić fikcyjną scenę. Oddziel fakty od interpretacji i niewiadomych. Nie musisz ujawniać odpowiedzi ani zasobów, uzasadniać granic czy dochodzić do porozumienia."
+          ]
+        },
+        {
+          "title": "Granice interpretacji",
+          "paragraphs": [
+            "Test nie ocenia lenistwa, wydajności zawodowej, zdrowia, funkcji wykonawczych, ADHD ani depresji."
+          ]
+        },
+        {
+          "title": "Inna możliwość",
+          "paragraphs": [
+            "Nawet po późnym starcie możesz robić małe postępy. Potrzeba odpoczynku nie oznacza unikania pracy."
+          ]
+        },
+        {
+          "title": "O tej wersji",
+          "paragraphs": [
+            "To ćwiczenie służy rozrywce i refleksji. Zawiera 28 stwierdzeń, siedem tematów i 14 wyników. Nie potwierdzono jego rzetelności, trafności ani bezstronności. Brakuje norm populacyjnych.",
+            "Dodatkowe sceny opracowała redakcja FermatMind. Jeśli chcesz, wybierz jedno zachowanie i przyjrzyj się okolicznościom, w których występuje."
+          ]
+        }
+      ]
+    }
+  ]
+}

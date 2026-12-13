@@ -1,3 +1,4 @@
+
 import { indexableCareerInterestPilots, isCareerPilotOnIndexHold } from "@/lib/career/explorationPilot";
 import { hasExactCareerPaths } from "../../scripts/ops/career-current-inventory.mjs";
 import { after, NextResponse } from "next/server";
@@ -30,7 +31,7 @@ import {
   listBackendSitemapMbtiPersonalityPaths,
 } from "@/lib/seo/backendSitemapSource";
 import { listBackendDiscoverabilityTestEntries } from "@/lib/seo/backendTestDiscoverabilitySource";
-import { listNativeTestLlmsEntries } from "@/lib/seo/nativeTestLlmsSource";
+import { listNativeTestLlmsEntries, sinsTestUrls } from "@/lib/seo/nativeTestLlmsSource";
 import { listDailyGivingDiscoverabilityEntries } from "@/lib/foundation/dailyGivingSeo";
 import { listEnneagramLlmsFullEntries } from "@/lib/seo/enneagramLlmsSource";
 import {
@@ -652,7 +653,9 @@ function renderFeaturedCareerEntries(
 }
 
 function createLlmsFullResponse(text: string, mode: LlmsFullResponseMode, source: LlmsFullResponseSource): NextResponse {
-  return new NextResponse(text, {
+  const urls=sinsTestUrls();
+  const body=urls.length ? [text,...urls.map(url=>"- "+url)].join("\n") : text;
+  return new NextResponse(body, {
     headers: {
       "Content-Type": "text/plain; charset=utf-8",
       "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=86400",

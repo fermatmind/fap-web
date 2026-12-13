@@ -1,3 +1,4 @@
+import { match as sinsMatch } from "@/lib/sevenSinsLocal/registry";
 import { encyclopediaEntry, jungLegacyRedirect } from "@/lib/encyclopedia/registry";
 import { hasReleasedCareerInterestCode } from "@/lib/career/interestReleaseCodes";
 import { CAREER_ASSESSMENT_LANDING_PATH } from "@/lib/career/assessmentEntry";
@@ -416,6 +417,8 @@ function isResultPageSnapshotPrintRequest(pathname: string, surface: string | nu
 
 function runProxy(request: NextRequest, checkPrestreamAuthority: boolean, careerRequestId?: string): NextResponse | Promise<NextResponse> {
   const pathname = request.nextUrl.pathname;
+  const localSins = sinsMatch(pathname);
+  if (/^\/sins-local(?:\/|$)/i.test(pathname) || (localSins && !isPublicReadMethod(request.method))) return createPublicAbsenceResponse(404);
   if (isPublicReadMethod(request.method)) {
     const legacy = jungLegacyRedirect(pathname);
     if (legacy) {
@@ -658,7 +661,21 @@ function runProxy(request: NextRequest, checkPrestreamAuthority: boolean, career
     : null;
   requestHeaders.delete(AD_PLACEMENT_HEADER);
   if (placement) requestHeaders.set(AD_PLACEMENT_HEADER, placement.consentPreview ? "preview" : "enabled");
-  const response = NextResponse.next({ request: { headers: requestHeaders } });
+  let response:NextResponse;
+  if(localSins){
+    const internal=request.nextUrl.clone();
+    internal.pathname="/sins-local"+pathname;
+    requestHeaders.set("x-sins-local-path",pathname);
+    requestHeaders.set("x-sins-local-params",pageQuery.size?"1":"0");
+    response=NextResponse.rewrite(internal,{request:{headers:requestHeaders}});
+    if(pageQuery.size||pathname.endsWith("/take")){
+      response.headers.set("X-Robots-Tag",PRIVATE_NOINDEX_VALUE);
+      response.headers.set("Cache-Control",PRIVATE_CACHE_CONTROL_VALUE);
+      response.headers.set("Referrer-Policy","no-referrer");
+    }
+  }else{
+    response=NextResponse.next({ request: { headers: requestHeaders } });
+  }
   applyNonceCspHeaders(response.headers, cspNonce, strippedPath === "/account");
 
   const isDiscLanding = getLocaleFromPathname(pathname) !== null && strippedPath.replace(/\/$/u, "") === DISC_LANDING_PATH;

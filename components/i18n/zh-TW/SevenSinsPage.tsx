@@ -1,3 +1,4 @@
+import { languageLinks, peers } from "@/lib/sevenSinsLocal/alternates";
 import { SevenSinsExploreLink } from "@/components/questionnaires/SevenSinsExploreLink";
 import { sevenSinsLandingSeo } from "@/lib/questionnaires/sevenSinsLandingCopy";
 import { SevenSinsLanding } from "@/components/questionnaires/SevenSinsLanding";
@@ -20,7 +21,7 @@ export function sevenSinsTraditionalMetadata(path: string): Metadata {
   const landing = path === entry ? sevenSinsLandingSeo["zh-TW"] : undefined;
   const title = landing?.title ?? (display ? sevenSinsDisplay(display.seo!.title.zh, "zh-TW") : quiz.seoTitle["zh-TW"]);
   const description = landing?.description ?? (display ? sevenSinsDisplay(display.seo!.description.zh, "zh-TW") : quiz.description["zh-TW"]);
-  return { title: landing ? { absolute: title } : title, description, alternates: { canonical: `${SITE_URL}${canonical}`, languages: take ? undefined : {
+  return { title: landing ? { absolute: title } : title, description, alternates: { canonical: `${SITE_URL}${canonical}`, languages: take ? undefined : peers(path.slice(6)) ?? {
     "zh-TW": `${SITE_URL}${path}`, "zh-CN": `${SITE_URL}${path.replace("/zh-TW", "/zh")}`, en: `${SITE_URL}${path.replace("/zh-TW", "/en")}`, "x-default": `${SITE_URL}${path.replace("/zh-TW", "/en")}`,
   } }, robots: take ? { index: false, follow: false, noarchive: true } : undefined,
   openGraph: { title, description: landing?.ogDescription ?? description, locale: "zh_TW", type: "website", url: `${SITE_URL}${canonical}`, images: [`${SITE_URL}/images/test-covers/seven-sins-virtues-test.webp`] } };
@@ -32,7 +33,7 @@ function Languages({ path }: { path: string }) {
 export function SevenSinsTraditionalPage({ path }: { path: string }) {
   if (path === `${entry}/take`) return <SevenSinsTake />;
   const profile = quiz.profiles.find(profile => path === `${entry}/results/${profile.id}`);
-  if (profile) return <Container as="main" className="space-y-6 py-10"><Languages path={path} /><p>公開閱讀指南，不含任何人的作答或分數。</p><SevenSinsReading profile={profile} level={1} afterIntro={<SevenSinsExploreLink locale="zh-TW" />} /><SevenSinsExploreLink locale="zh-TW" /><div className="flex flex-wrap gap-5"><Link href={entry} className="min-h-11 py-2 underline">返回測試介紹</Link><Link href={`${entry}#questionnaire-results`} className="min-h-11 py-2 underline">比較全部七組</Link><Link href={`${entry}/take`} className="min-h-11 py-2 underline">開始免費測試</Link></div></Container>;
+  if (profile) return <Container as="main" className="space-y-6 py-10">{languageLinks("zh-TW",path.slice(6))??<Languages path={path} />}<p>公開閱讀指南，不含任何人的作答或分數。</p><SevenSinsReading profile={profile} level={1} afterIntro={<SevenSinsExploreLink locale="zh-TW" />} /><SevenSinsExploreLink locale="zh-TW" /><div className="flex flex-wrap gap-5"><Link href={entry} className="min-h-11 py-2 underline">返回測試介紹</Link><Link href={`${entry}#questionnaire-results`} className="min-h-11 py-2 underline">比較全部七組</Link><Link href={`${entry}/take`} className="min-h-11 py-2 underline">開始免費測試</Link></div></Container>;
   if (path !== entry) notFound();
-  return <SevenSinsLanding quiz={quiz} locale="zh-TW" />;
+  return <>{languageLinks("zh-TW",path.slice(6))}<SevenSinsLanding quiz={quiz} locale="zh-TW" /></>;
 }

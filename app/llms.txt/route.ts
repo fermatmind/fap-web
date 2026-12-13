@@ -1,3 +1,4 @@
+
 import { NextResponse } from "next/server";
 import { listCmsArticlesForLlmsWithLastKnownGood } from "@/lib/cms/articles";
 import { listCareerGuidesFromCms } from "@/lib/cms/career-guides";
@@ -23,7 +24,7 @@ import {
   listBackendSitemapMbtiPersonalityPaths,
 } from "@/lib/seo/backendSitemapSource";
 import { listBackendDiscoverabilityTestEntries } from "@/lib/seo/backendTestDiscoverabilitySource";
-import { listNativeTestLlmsEntries } from "@/lib/seo/nativeTestLlmsSource";
+import { listNativeTestLlmsEntries, sinsTestUrls } from "@/lib/seo/nativeTestLlmsSource";
 import { listDailyGivingDiscoverabilityEntries } from "@/lib/foundation/dailyGivingSeo";
 import { listEnneagramLlmsPaths } from "@/lib/seo/enneagramLlmsSource";
 import {
@@ -409,6 +410,7 @@ export async function GET() {
     "",
     "## Seven Deadly Sins & Seven Heavenly Virtues",
     "28 items, each rated 1–5. Fourteen scores are calculated separately as (mean of two items − 1) × 25. The seven pair guides explain Pride/Humility, Greed/Generosity, Lust/Chastity, Envy/Kindness, Gluttony/Temperance, Wrath/Patience, and Sloth/Diligence.",
+    ...sinsTestUrls().map(url=>"- "+url),
     ...sevenSinsEntries.map((path) => `- ${toCanonical(siteUrl, path)}`),
     "",
     "Native Tests and Public Result Guides:",
