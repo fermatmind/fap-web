@@ -55,6 +55,7 @@ import {
 import { IQ_CANONICAL_SCALE_CODE, IQ_MERGED_40_BANK_ID, IQ_MIXED_52_BANK_ID, isIqCurrentQuestionForm, isIqScaleCode } from "@/lib/iq/constants";
 import { buildIqSubmitAnswers, type IqTakeQuestion, normalizeIqQuestionsForTake } from "@/lib/iq/take";
 import { normalizeQuizQuestions } from "@/lib/quiz/normalizeQuestions";
+import { consumeJungAnswer, jungForm } from "@/lib/quiz/jungFirst";
 import { QuizStoreProvider, useQuizStore } from "@/lib/quiz/store";
 import { useConstrainQuizUrlTokens } from "@/lib/quiz/urlTokenGuard";
 import { isImmersiveSingleFlowEnabled } from "@/lib/quiz/uxFlags";
@@ -1274,7 +1275,7 @@ function QuizTakeInner({
     return null;
   }, [estimatedMinutes, fallbackQuestionCount]);
   const traditionalHolland60 = displayLocale === "zh-TW" && isRiasecScale && formCode === DEFAULT_RIASEC_FORM_CODE;
-  const progressText = traditionalHolland60
+  const progressText = traditionalHolland60 || (displayLocale === "zh-TW" && scaleCode === "JUNG_ARCHETYPES")
     ? `第 ${currentIndex + 1} 題 / 共 ${Math.max(total, 1)} 題`
     : locale === "zh"
       ? `第 ${currentIndex + 1} 题 / 共 ${Math.max(total, 1)} 题`
@@ -1357,6 +1358,17 @@ function QuizTakeInner({
       void ensureAttempt();
     }
   }, [attemptId, ensureAttempt, matchesSavedAttempt, setAnswer]);
+
+  // Use the normal first-selection path only after checking the delivered bank and draft.
+  useEffect(() => {
+    if (scaleCode !== "JUNG_ARCHETYPES" || slug !== "jung-archetypes"
+      || formCode !== jungForm || !draftReady || questionsLoading || loadError || !questions.length) return;
+    const code = consumeJungAnswer(anonId, questions, Boolean(attemptId || currentIndex || answeredCount || forceNewAttemptRequested), displayLocale);
+    if (!code) return;
+    handleAnswerSelection(questions[0].id, code);
+    jump(1, questions.length);
+  }, [anonId, answeredCount, attemptId, currentIndex, displayLocale, draftReady, forceNewAttemptRequested,
+    formCode, handleAnswerSelection, jump, loadError, questions, questionsLoading, scaleCode, slug]);
 
   const submitAttemptWithId = useCallback(async (
     activeAttemptId: string,
@@ -1713,7 +1725,8 @@ function QuizTakeInner({
             <div className="h-3 w-24 animate-pulse rounded-full bg-[var(--fm-surface-muted)]" />
             <div className="h-7 w-2/3 animate-pulse rounded-full bg-[var(--fm-surface-muted)]" />
             <p className="m-0 text-sm leading-6 text-[var(--fm-text-muted)]">
-              {traditionalHollandTake ? "正在載入題目…" : resolveTakeLoadingCopy(locale, isIqScale)}
+              {traditionalHollandTake || (displayLocale === "zh-TW" && slug === "jung-archetypes")
+                ? "正在載入題目…" : resolveTakeLoadingCopy(locale, isIqScale)}
             </p>
           </div>
           <div className="aspect-square w-full animate-pulse rounded-xl border border-[var(--fm-border)] bg-[var(--fm-surface-muted)]" />

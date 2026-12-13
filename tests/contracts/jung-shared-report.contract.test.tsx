@@ -63,13 +63,13 @@ describe("shared Chinese Jung report and fixed public sample", () => {
       ),
     );
 
-    expect(sample.querySelector("h1")?.textContent).toBe("榮格十二原型測評報告");
-    expect(sample.querySelector("#jung-scores")?.textContent).toBe("本次維度分佈");
-    expect(Array.from(sample.querySelectorAll("h2"), (node) => node.textContent))
-      .toContain("主導與輔助原型");
-    expect(sample.querySelectorAll("meter")).toHaveLength(12);
-    expect(sample.querySelector('meter[aria-label="探索者"]')).not.toBeNull();
-    expect(sample.querySelector('meter[aria-label="統治者"]')).not.toBeNull();
+    expect(sample.querySelector("h1")?.textContent).toBe("榮格十二原型報告");
+    expect(sample.querySelector("#dimension-title")?.textContent).toBe("你的十二原型分布");
+    const scores = sample.querySelectorAll("#dimensions button[aria-pressed]");
+    expect(scores).toHaveLength(12);
+    expect(scores[1]?.textContent).toBe("探索者75");
+    expect(scores[3]?.textContent).toBe("統治者56.25");
+    expect(sample.querySelectorAll("[data-report-mode='sample'] section").length).toBeGreaterThanOrEqual(9);
     expect(sample.textContent).not.toContain("荣格十二原型测评报告");
   });
 

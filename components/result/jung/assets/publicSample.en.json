@@ -1,0 +1,426 @@
+{
+  "profile": {
+    "primaryId": "sage",
+    "name": "Sage",
+    "tagline": "Understand first, then decide",
+    "headline": "Sometimes an answer is just the beginning",
+    "introduction": "When someone offers an explanation, you may wonder how they reached it. Would it still hold under different conditions? Understanding the reasoning can hold your attention long after a quick answer would have sufficed.",
+    "motivation": [
+      "You might have little interest in most of the material yet keep thinking about one question. Why do two accounts differ? Why does a method work? Which claim in a review still needs evidence? Those details can feel worth your time.",
+      "Understanding can be rewarding even if nobody else agrees. A point that once seemed vague finally makes sense. You can leave it at “That’s how it looks for now” and stay open to new evidence."
+    ],
+    "traits": [
+      "You want to know why a step works as well as how to do it.",
+      "When accounts differ, you compare the evidence behind them.",
+      "Even a thorough explanation may prompt you to check one detail.",
+      "Looking back, you notice which conclusions remain uncertain."
+    ],
+    "signature": {
+      "title": "Find something you can check when people disagree",
+      "body": "When people give different accounts of an event, you might look at the material each person used, identify assumptions and spot a missing record. That can help everyone distinguish what they know from how they currently interpret it.",
+      "nextStep": "You can share what you understand before every question is settled. Explaining when a conclusion holds is part of making a sound judgment."
+    },
+    "growth": {
+      "label": "Room to grow",
+      "title": "Stay curious while moving forward",
+      "body": "If you’ve spent a long time checking, ask whether one more fact would change the decision. A question worth researching may outlast a choice you have to make today. Decide what you can now and save the rest for later.",
+      "practice": "Pick a question you’re still investigating. What do you believe so far, and what would change your mind?"
+    }
+  },
+  "dimensions": [
+    {
+      "question": "What am I still trying to understand?",
+      "reading": "For the Sage, much of the appeal lies in understanding. Sometimes you look something up to finish a task quickly. Other times you want to know why a claim holds. Comparing those moments can reveal how curiosity shapes your day.",
+      "practice": "A single detail can keep you thinking. What did you follow up on lately? Once it made sense, did you want to act or did another question arise?",
+      "id": "sage",
+      "name": "Sage",
+      "scoreContext": "This was your highest score. You can start here."
+    },
+    {
+      "question": "Do I want to try this path myself?",
+      "reading": "The Explorer is drawn to freedom of choice and unfamiliar experiences. You might travel far or simply try a new approach to a familiar task. Which matters most to you — novelty, choice or what you learn firsthand?",
+      "practice": "Think of the last time you wanted to try something. Was it the activity itself or the chance to do it your own way?",
+      "id": "explorer",
+      "name": "Explorer",
+      "scoreContext": "12.5 points below the highest score."
+    },
+    {
+      "question": "How close is this to what I imagined?",
+      "reading": "The Creator cares about bringing an idea to life and choosing the form it takes. Admiring an original piece of work and experimenting with your own design call for different kinds of involvement. Which part draws you in?",
+      "practice": "When did you last think “There’s another way to do this”? Before judging the idea, identify exactly what you would change.",
+      "id": "creator",
+      "name": "Creator",
+      "scoreContext": "25 points below the highest score."
+    },
+    {
+      "question": "Who makes the decision, and who takes it from here?",
+      "reading": "The Ruler focuses on responsibility, how resources are shared and how things keep running. You might organize an event or plan a shared budget. You can enjoy this work whether or not you hold a management position.",
+      "practice": "Where have you thought “We’ll miss this again next time”? Who would benefit from the arrangement you have in mind?",
+      "id": "ruler",
+      "name": "Ruler",
+      "scoreContext": "31.25 points below the highest score."
+    },
+    {
+      "question": "What kind of help do you need right now?",
+      "reading": "The Caregiver responds to needs, perhaps by offering help or adjusting plans for different circumstances. Notice both what you want to offer and what the other person wants to receive.",
+      "practice": "The last time you helped, was the part you most wanted to do the one they needed most?",
+      "id": "caregiver",
+      "name": "Caregiver",
+      "scoreContext": "37.5 points below the highest score."
+    },
+    {
+      "question": "Would a different arrangement change the outcome?",
+      "reading": "The Magician looks for ways to recombine familiar elements and bring about change. Faced with a recurring problem, you could improve one step or change how the steps fit together. Which would you try?",
+      "practice": "When did changing the goal or sequence change an experience without adding resources? What else might have contributed?",
+      "id": "magician",
+      "name": "Magician",
+      "scoreContext": "43.75 points below the highest score."
+    },
+    {
+      "question": "What makes our time together special to me?",
+      "reading": "The Lover can find meaning in companionship, shared memories or a passion. This role values a distinctive bond and the feelings small details evoke, in romantic and other relationships. When do you want to stay even if there’s nothing to solve?",
+      "practice": "What small detail recently made you feel “Only we understand this”? What did it help you appreciate?",
+      "id": "lover",
+      "name": "Lover",
+      "scoreContext": "50 points below the highest score."
+    },
+    {
+      "question": "Is everyone having fun or just playing along?",
+      "reading": "The Jester values play, humor and shared enjoyment. Even a quiet person can invite others in with a small game or a witty turn. What matters is whether everyone enjoys it.",
+      "practice": "Recall a moment when you both laughed easily. What put you at ease? When would it have been better to listen quietly?",
+      "id": "jester",
+      "name": "Jester",
+      "scoreContext": "56.25 points below the highest score."
+    },
+    {
+      "question": "Can I be myself here?",
+      "reading": "The Everyperson values belonging and taking part alongside others while keeping a sense of individuality. You might enjoy doing ordinary things together, talking easily or blending in. How much does each matter to you?",
+      "practice": "When did you last feel you belonged without having to impress anyone? How did the group create that feeling together?",
+      "id": "everyperson",
+      "name": "Everyperson",
+      "scoreContext": "62.5 points below the highest score."
+    },
+    {
+      "question": "What simple thing makes me want to start again?",
+      "reading": "These items concern familiar routines, reassuring plans and small things to look forward to. The score reflects their appeal. It can’t establish how trusting or optimistic someone is or how well they judge risk.",
+      "practice": "Think of an ordinary habit, however small. Which one recently made you feel good about your day?",
+      "id": "innocent",
+      "name": "Innocent",
+      "scoreContext": "68.75 points below the highest score."
+    },
+    {
+      "question": "Do we really need this requirement?",
+      "reading": "The Rebel questions rules, challenges barriers and tries alternatives. A focused question can express a wish for change without inviting conflict. The circumstances matter when deciding whether an objection is justified.",
+      "practice": "When did you doubt someone who said there was only one way? Did you most want to understand the reason, the consequences or who had a say?",
+      "id": "rebel",
+      "name": "Rebel",
+      "scoreContext": "75 points below the highest score."
+    },
+    {
+      "question": "Which challenge do I want to overcome?",
+      "reading": "The Hero can be drawn to a difficult goal, a skill that has stalled or a small chance to improve. Consider the process separately from the outcome. Is it the challenge itself or the recognition afterward that appeals? Both can matter.",
+      "practice": "What recently felt difficult yet made you want to try again? Before asking whether you can persist, listen to what makes you want to continue.",
+      "id": "hero",
+      "name": "Hero",
+      "scoreContext": "81.25 points below the highest score."
+    }
+  ],
+  "deepReadings": [
+    {
+      "id": "sage",
+      "role": "Understanding something can be more satisfying than memorizing an answer",
+      "definition": "The Sage asks where a claim came from, why a method works and what each explanation reveals. What draws you in is the moment something unclear makes sense. You might find it by reading, observing, talking or reflecting on experience.",
+      "narrative": "",
+      "pursuit": "Knowing why you believe something and staying open to a new explanation",
+      "traits": [
+        "You want to hear the evidence behind different accounts.",
+        "Once you know how to do something, you still wonder why it works.",
+        "Even when something works, you check whether its explanation holds up.",
+        "Looking back, you want to know which conclusions are still uncertain."
+      ],
+      "sceneTitle": "Two people are equally sure about the same event",
+      "scene": "Before taking sides, you ask what each person saw. One describes the situation at the time and the other describes what changed later. Discovering that difference can be more rewarding than deciding who was right.",
+      "balanced": "You can pause your search. Separate what you know from what remains uncertain and act on a judgment you’re willing to revise.",
+      "growth": [
+        "Before asking more questions, decide which one matters most.",
+        "Listen closely to someone who disagrees. What did they notice that you missed?",
+        "When explaining your view, listen for the question the other person actually has.",
+        "If the evidence is incomplete, state your tentative conclusion and reservations."
+      ]
+    },
+    {
+      "id": "explorer",
+      "role": "Sometimes you need to explore a place before you know whether you want to stay",
+      "definition": "The Explorer values discovery and autonomy. An unfamiliar place, an untried approach or a chance to choose the route can all appeal. You don’t have to travel far. Cooking differently, getting to know another way of life or trying a new approach at work can make a choice feel like your own.",
+      "narrative": "",
+      "pursuit": "Discovering through experience which path you want to follow",
+      "traits": [
+        "You look forward to wandering freely in unfamiliar places.",
+        "When learning, you like to try an unfamiliar technique yourself.",
+        "Long-term projects matter more when you can choose how to proceed.",
+        "Even after a busy stretch, you look forward to something outside your routine."
+      ],
+      "sceneTitle": "A free weekend makes you curious about somewhere new",
+      "scene": "It could be a street across town. You might leave time to wander instead of checking off every stop. Once there, you discover what interests you and what differs from your expectations. You may even rediscover a familiar place.",
+      "balanced": "Exploring needn’t mean changing course. You can choose to stay after a trial or move on if it doesn’t suit you.",
+      "growth": [
+        "Set out with a question and leave room in the itinerary.",
+        "Try something that still interests you a few more times before deciding.",
+        "Check with anyone affected before changing a shared plan.",
+        "Record a discovery and see how it affects your daily habits."
+      ]
+    },
+    {
+      "id": "creator",
+      "role": "An idea worth bringing to life",
+      "definition": "The Creator cares about the form an idea takes. It could be a painting, a meal, a document or a new way of doing something. Choosing, experimenting and revising bring it closer to your intention. You can enjoy this in your spare time without an audience or a sale.",
+      "narrative": "",
+      "pursuit": "Giving an idea a form that feels right",
+      "traits": [
+        "You’re drawn to projects where you can express an idea of your own.",
+        "After learning a tool, you keep imagining what you could make.",
+        "Even when the material is usable, you look for a better way to present it.",
+        "Making something appeals even if nobody sees it."
+      ],
+      "sceneTitle": "You want an invitation to feel like yours",
+      "scene": "The wording is ready, yet you experiment with colors, layout or a small drawing. Some choices simply capture the mood you want. Seeing it come together gives you a satisfaction that describing it never could.",
+      "balanced": "Others may see something different when they read or use it. Their feedback can guide your choices while leaving room for your intentions.",
+      "growth": [
+        "Choose one idea to give this version a focus.",
+        "Make a rough draft early to see what needs changing.",
+        "Ask for specific feedback before deciding what to revise.",
+        "Finish one version and save other ideas for next time."
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "work",
+      "number": "05",
+      "label": "Work and daily life",
+      "title": "Turn what you learn into a decision others can use",
+      "intro": "Solving a problem may draw you in. Working together adds a step. Tell others what you’ve learned and what they can do with it now.",
+      "paragraphs": [
+        {
+          "heading": "At work · Working together",
+          "body": "Before researching, ask who will use the material and what they need to decide. Comparing options and teaching newcomers may require different levels of detail."
+        },
+        {
+          "heading": "At work · Communication and handovers",
+          "body": "Lead with the option you currently favor and give two or three reasons. Mention what remains unclear so colleagues know where to contribute."
+        },
+        {
+          "heading": "Under pressure · Notice what changes",
+          "body": "If you keep collecting material without knowing what it changes, revisit your question. You might be missing crucial evidence, or some uncertainty may be unavoidable."
+        },
+        {
+          "heading": "Under pressure · Adjust your pace",
+          "body": "Share a tentative conclusion with someone close to the situation. If you need more information, agree on who will find it and when to talk again. If you can make a small decision now, try it."
+        },
+        {
+          "heading": "Money · What a purchase is for",
+          "body": "Books, courses and research tools can be worth buying, but “I’ll use it someday” can fill your shelves. Check whether what you already own answers your question."
+        },
+        {
+          "heading": "Money · Time and limits",
+          "body": "When comparing courses, consider content, price, time to learn and how you’ll use it. A trial lesson or free materials can help you decide whether to pay."
+        }
+      ],
+      "strengths": [
+        "Stay curious about the reasons behind conclusions.",
+        "Break complex problems into manageable questions.",
+        "Pay attention to what remains unexplained."
+      ],
+      "growth": [
+        "Clarify how the material will be used before starting.",
+        "Share early findings while the discussion is still open.",
+        "Distinguish missing evidence from lingering unease.",
+        "Choose something to learn that answers a real question."
+      ]
+    },
+    {
+      "id": "relationships",
+      "number": "06",
+      "label": "Relationships",
+      "title": "Understand others and let them hear how you feel",
+      "intro": "Taking someone’s experience seriously can be an act of care. Sometimes people need to feel heard before they’re ready to explore what happened.",
+      "paragraphs": [
+        {
+          "heading": "Showing care",
+          "body": "Give someone time to finish describing a problem. If you want to offer an explanation, ask “Would you like to hear what I think?” That leaves them free to choose."
+        },
+        {
+          "heading": "Disagreements",
+          "body": "You may remember the facts differently or simply feel differently. You can revisit the facts together. Feelings don’t have to be settled by debate. Try “Here’s how I saw it. What was it like for you?”"
+        },
+        {
+          "heading": "Closeness and personal space",
+          "body": "If you need time alone to think, say when you can return to the conversation. Give yourself permission to say “I feel sad” or “I’d like some company” without explaining everything first."
+        }
+      ],
+      "strengths": [
+        "Take time to understand the other person’s experience.",
+        "Stay curious about different interpretations.",
+        "Value relationships that allow thoughtful conversations."
+      ],
+      "growth": [
+        "Listen first, then ask whether advice would help.",
+        "Let the other person correct your understanding.",
+        "Try stating a feeling directly.",
+        "Leave room for a conversation to end without an answer."
+      ]
+    }
+  ],
+  "careers": [
+    {
+      "slug": "technical-writers",
+      "name": "Technical writers",
+      "task": "Turn technical or product information into instructions, verify steps with specialists and maintain terminology and versions.",
+      "connection": "Sage connection — Checking technical information and explaining it clearly can appeal to someone who likes to understand how things work.",
+      "check": "Would you enjoy explaining a process repeatedly and revising it after feedback? Write instructions for someone who has never done a familiar task.",
+      "focus": "Sage"
+    },
+    {
+      "slug": "survey-researchers",
+      "name": "Survey researchers",
+      "task": "Turn questions into sampling plans and surveys, organize data collection and explain findings and methodological limits.",
+      "connection": "Sage connection — Following a question through the evidence to a qualified conclusion offers opportunities for sustained inquiry.",
+      "check": "Would you also enjoy testing questionnaires, cleaning data and documenting methods? Try designing a small survey.",
+      "focus": "Sage"
+    },
+    {
+      "slug": "historians",
+      "name": "Historians",
+      "task": "Frame historical questions, compare archives and documents, explain context and uncertainty and produce research or curated records.",
+      "connection": "Sage connection — Comparing how sources support an explanation can satisfy a desire to understand the evidence.",
+      "check": "An interest in history can involve long hours searching, checking and writing. Compare a few public sources on one small question.",
+      "focus": "Sage"
+    },
+    {
+      "slug": "librarians-and-media-collections-specialists",
+      "name": "Librarians and media collections specialists",
+      "task": "Organize and maintain books, digital materials and media, help people find and use them and, in some jobs, select resources or guide readers.",
+      "connection": "Sage connection — Explore what it takes to organize knowledge and help people find usable information.",
+      "check": "Would you rather organize information, guide readers or maintain resources? Look into the actual duties as well as the appeal of a quiet library.",
+      "focus": "Sage"
+    },
+    {
+      "slug": "training-and-development-specialists",
+      "name": "Training and development specialists",
+      "task": "Identify learning needs, design or select materials, organize training and practice, and observe what employees learn.",
+      "connection": "Sage connection — Finding out where learners struggle and presenting information clearly can draw on curiosity.",
+      "check": "Do you like explaining things repeatedly, organizing activities and revising them after feedback? Teach a short lesson and ask how it felt to learn it.",
+      "focus": "Sage"
+    }
+  ],
+  "actions": [
+    [
+      "This week · Look back",
+      "Recall a moment when something clicked",
+      "Choose something you recently understood. Write down your earlier view and what changed it. You may discover your view stayed the same."
+    ],
+    [
+      "Next week · Try it",
+      "Put a judgment to use",
+      "Make a small, reversible decision with the information you have. Afterward, identify what actually helped."
+    ],
+    [
+      "Weeks 3–4 · Change perspective",
+      "Listen to an opposing explanation",
+      "Ask a willing partner which reason matters most to them. Check that you’ve understood before comparing your differences."
+    ],
+    [
+      "Month 2 · Complete a cycle",
+      "Explain something clearly to one person",
+      "Write a short guide to something familiar for a person who needs it. Ask what helped and what was still confusing, then revise one part."
+    ],
+    [
+      "Every quarter · Revisit",
+      "What do you still believe?",
+      "Revisit an earlier conclusion. What still holds and what has changed? Carry one open question into the next stage."
+    ]
+  ],
+  "prompt": "I’m reading FermatMind’s twelve archetypes report. The following scores are from a shared fictional sample, not my personal results.\nSage 87.5, Explorer 75, Creator 62.5, Ruler 56.25, Caregiver 50, Magician 43.75, Lover 37.5, Jester 31.25, Everyperson 25, Innocent 18.75, Rebel 12.5, Hero 6.25\nOne clear lead.\n\nFirst check whether I’ve provided my actual results and ask whether I want to discuss work, relationships or daily choices. Ask one question at a time. Once I describe an experience from the last three months, separate facts, my interpretation and missing information. Suggest two possible motives and look for evidence that goes against the descriptions. Don’t infer ability or assign me a fixed identity. Help me choose a small experiment, define how to do it and how much to invest, and agree on how to review it.",
+  "chapters": [
+    [
+      "profile",
+      "Overview"
+    ],
+    [
+      "dimensions",
+      "All scores"
+    ],
+    [
+      "reading",
+      "Archetype readings"
+    ],
+    [
+      "careers",
+      "Career connections"
+    ],
+    [
+      "work",
+      "Work and daily life"
+    ],
+    [
+      "relationships",
+      "Relationships"
+    ],
+    [
+      "actions",
+      "Action plan"
+    ],
+    [
+      "method",
+      "Research and evidence"
+    ],
+    [
+      "ai",
+      "Explore with AI"
+    ]
+  ],
+  "actionIntro": "Choose a question you genuinely want to understand and can put to use. As you gather information, notice whether your understanding becomes clearer and helps you choose.",
+  "state": {
+    "label": "One clear lead",
+    "title": "One motive stands out in these answers",
+    "body": "Start with the leading motive, then consider the other high scores. What draws you into something may differ from what keeps you going."
+  },
+  "lead": "These scores reflect your answers about different situations. Look at which motives appeal to you and when. Read similar scores together. A lower score doesn’t mean a motive is absent.",
+  "science": [
+    {
+      "title": "Archetype theory and the twelve-role framework",
+      "body": "Jung used archetypes to discuss recurring patterns in myths, symbols and psychological experience. Carol S. Pearson developed a twelve-archetype framework drawing on these ideas. Jung did not define twelve fixed personality types. Names vary across publications. This report follows the labels in this questionnaire."
+    },
+    {
+      "title": "What the questionnaire asks",
+      "body": "FermatMind’s 48 self-report items use five response options. Four items per role ask how appealing certain motives are in different situations. Each score is converted separately to 0–100. These are neither population percentiles nor parts of a total of 100%. Compare interpretations with the items and your experience."
+    },
+    {
+      "title": "How scores shape this report",
+      "body": "Ties at the top remain ties. Scores within 6.25 points of the highest are marked as close to the lead. If the entire range is at most 6.25 points, no primary archetype is named. These are display rules for this questionnaire. They do not establish psychological stages or clinical thresholds."
+    },
+    {
+      "title": "Theory, instruments and evidence",
+      "body": "The Pearson-Marr Archetype Indicator® (PMAI®) has its own items, scoring and studies. Its reliability and validity findings do not carry over to FermatMind’s independently written questionnaire. This form has no population norms or validation evidence supporting predictions about ability, job performance, relationship compatibility or risk tolerance."
+    },
+    {
+      "title": "Check the descriptions against your experience",
+      "body": "Look for examples and counterexamples. Compare roles, circumstances and changes over time. The work, relationship and action sections offer optional reflection exercises. Career examples come from our directory. Editors linked tasks to motives. You still need to consider skills, training and hands-on experience."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pearson’s twelve archetypes",
+      "url": "https://carolspearson.com/about/the-pearson-12-archetype-system-human-development-and-evolution"
+    },
+    {
+      "title": "PMAI research and validation",
+      "url": "https://www.storywell.com/about-the-pmai/Why-is-Scientific-Validity-Important.htm"
+    }
+  ],
+  "ai": {
+    "title": "Explore an experience with AI",
+    "intro": "Copy the prompt to discuss a motive from this report. Choose a current question and add an experience from your own life.",
+    "illustration": "/images/jung/archetypes/shared-reflection.webp"
+  }
+}

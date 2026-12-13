@@ -1,0 +1,8 @@
+.plot {width:min(100%,21rem);aspect-ratio:1}
+.plot button {--dim:#164838;--dim-bg:#fff;border-radius:50%;border-color:#96b7a7}
+.plot button[data-wing=true] {--dim:#774300;--dim-bg:#ffedcd;border-color:#bd7b20}
+.plot button[aria-pressed=true] {color:white;background:#164838}
+.plot button:focus-visible {outline:3px solid #9d530c;outline-offset:3px}
+@media(max-width:480px){
+  .plot button {width:min(44px,18%);height:auto;aspect-ratio:1}
+}

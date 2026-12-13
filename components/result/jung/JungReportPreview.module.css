@@ -1778,3 +1778,8 @@
   line-height: 1.8;
   margin-top: 10px;
 }
+
+.page[data-sample-language="en"] .scoreRow {grid-template-columns: 6.8em minmax(0, 1fr) 48px}
+.page[data-sample-language="en"] .heroHeader, .page[data-sample-language="en"] .sectionHeading, .page[data-sample-language="en"] .previewBar {flex-wrap:wrap}
+.page[data-sample-language="en"] :is(h1,h2,h3,h4,span,a,p,pre) {overflow-wrap:anywhere;white-space:normal}
+.page[data-sample-language="en"] .visiblePrompt {white-space:pre-wrap}
