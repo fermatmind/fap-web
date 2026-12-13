@@ -1,3 +1,4 @@
+import { QuizArticleLink } from "@/components/tests/QuizArticleLink";
 import { getArchiveExperience } from "@/lib/entertainment/archiveExperience";
 import { ArchiveReadingSnapshot } from "@/components/questionnaires/ArchiveQuestionnaireExperience";
 import { isModeABatchFour } from "@/lib/entertainment/modeABatchFour";
@@ -156,6 +157,7 @@ export async function ArchetypeQuestionnairePage({ slug, profile, take }: Stage)
     <Link href={`${entry}/take`} className="inline-block min-h-11 py-2 font-semibold underline">開始免費測驗</Link>
     {slug === "aura-color" && <Link href={`${entry}#questionnaire-results`} className="inline-block min-h-11 py-2 underline">對照七種光環顏色</Link>}
     <QuestionnaireResultReading quizSlug={slug} profile={result} locale="zh" traditional headingLevel={2} mode="guide" showSummary={false} />
+    <QuizArticleLink slug={slug} locale="zh-TW" guide={result.id} />
     <details>
       <summary className="min-h-11 cursor-pointer py-2 font-semibold">本指南的適用範圍與讀法</summary>
       <p className="leading-8">{quiz.description.zh}</p>
@@ -172,7 +174,13 @@ export async function ArchetypeQuestionnairePage({ slug, profile, take }: Stage)
       <h2 className="text-2xl font-semibold">計分方法與閱讀指引</h2>
       {quiz.guide.map(section => <section key={section.id} className="space-y-3">
         <h3 className="text-xl font-semibold">{section.title.zh}</h3>
-        {section.paragraphs.map((paragraph, index) => <p key={index} className="leading-8">{paragraph.zh}</p>)}
+        {section.paragraphs.map((paragraph, index) => <p key={index} className="leading-8">
+          {slug === "aura-color" ? paragraph.zh.split(/(\[[12]\])/).map((part, i) => {
+            const citation = part === "[1]" ? 0 : part === "[2]" ? 1 : -1;
+            const ref = quiz.references?.[citation];
+            return ref ? <a className="underline" key={i} href={ref.url}>{part} {ref.title.zh}</a> : part;
+          }) : paragraph.zh}
+        </p>)}
       </section>)}
     </section>
     <Link href={entry} className="inline-block min-h-11 py-2 font-semibold underline">返回測驗介紹</Link>

@@ -36,7 +36,7 @@ export const friendshipLandingCopy = {
       ["Finish and compare", "The friendboard sorts visible finished entries by matches. A tied rank is shared, so two first places are followed by third place."],
     ],
     profiles: ["What the game titles mean", "The title follows the displayed percentage for that round. A friend can get a different title on a fresh set of questions.", "Read the score and radar guide"],
-    bandNotes: ["You matched nearly all of this round’s choices.", "You matched roughly three quarters or more of the choices.", "You matched at least half of the choices.", "You matched about a quarter to under half of the choices.", "You matched fewer than about a quarter of the choices."],
+    bandNotes: ["You matched nearly all of this round’s choices.", "You matched roughly three quarters or more of the choices.", "You matched at least half of the choices.", "You matched about a quarter to under half of the choices.", "You matched 0–26% of the choices."],
     interpretation: ["Who knows me best? Read the round together", [
       ["Same score, different strengths", "Friends A and B both guessed 22 of 30, yet A scored higher in food and B in connection. Compare one category at a time."],
       ["No other friend has finished yet", "The radar still shows your own category rates. The dashed comparison appears when other visible scores from this round are available."],
@@ -74,7 +74,7 @@ export const friendshipLandingCopy = {
       ["答完看榜单", "榜单按猜中数排序，同分共享名次。两位好友并列第一时，下一位排第三。"],
     ],
     profiles: ["分数对应的游戏称号", "称号按本轮显示的百分比给出。换一组题，朋友可能拿到另一个称号。", "查看分数、雷达图和榜单的读法"],
-    bandNotes: ["这一轮的选择，你几乎都猜中了。", "你猜中了约四分之三或更多的选择。", "你猜中了至少一半的选择。", "你猜中了大约四分之一到不足一半的选择。", "你猜中的选择不到约四分之一。"],
+    bandNotes: ["这一轮的选择，你几乎都猜中了。", "你猜中了约四分之三或更多的选择。", "你猜中了至少一半的选择。", "你猜中了大约四分之一到不足一半的选择。", "你猜中了 0–26% 的选择。"],
     interpretation: ["谁更了解我？一起读读本轮分数", [
       ["总分相同，各有擅长", "好友 A 和 B 都猜中 22 道，但 A 的美食题猜中更多，B 的相处题猜中更多。可以分开读这两条轴。"],
       ["暂时只有一位好友答完", "雷达照样显示本人的各类正确率。同一份邀请有其他可见完成记录后，才会显示灰色平均线。"],
@@ -112,7 +112,7 @@ export const friendshipLandingCopy = {
       ["答完看排行榜", "榜單按猜中題數排序，同分並列。兩位好友並列第一時，下一位排第三。"],
     ],
     profiles: ["分數會換成哪個遊戲稱號？", "稱號依本輪顯示的百分比而定。換一組題，朋友可能會拿到另一個稱號。", "看看怎麼讀分數、雷達圖與排行"],
-    bandNotes: ["這一輪的選項，你幾乎全猜對了。", "你猜對了約四分之三或更多的選項。", "你猜對了至少一半的選項。", "你猜對了大約四分之一到不到一半的選項。", "你猜對的選項不到約四分之一。"],
+    bandNotes: ["這一輪的選項，你幾乎全猜對了。", "你猜對了約四分之三或更多的選項。", "你猜對了至少一半的選項。", "你猜對了大約四分之一到不到一半的選項。", "你猜中了 0–26% 的選項。"],
     interpretation: ["誰更瞭解我？一起看看本輪結果", [
       ["同分，猜得準的地方不同", "好友 A 和 B 都猜中 22 題，但 A 在美食類答對更多，B 在相處類答對更多。可以一類一類看。"],
       ["暫時只有一位好友答完", "雷達圖會先顯示自己的答對率。同一份挑戰有其他可見的完成紀錄後，才會出現灰色平均線。"],
