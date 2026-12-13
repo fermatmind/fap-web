@@ -400,7 +400,9 @@ it("removes only the mismatched language from all public objects and take", asyn
   const { readArticle, liveArticles } = await import(
     "@/lib/sevenSinsLocal/article"
   );
-  const { reviewedBodies } = await import("@/lib/sevenSinsLocal/registry");
+  const { reviewedBodies, receipts: pinned } = await import(
+    "@/lib/sevenSinsLocal/registry"
+  );
   const { createHash } = await import("node:crypto");
   const saved = { ...reviewedBodies };
   const base = isConfiguredStagingSiteUrl()
@@ -412,10 +414,8 @@ it("removes only the mismatched language from all public objects and take", asyn
   let bad = "";
   vi.stubEnv("NODE_ENV", "development");
   vi.stubEnv("SINS_LOCAL_PREVIEW", "1");
-  vi.stubGlobal("fetch", async (input: string) => {
-    const lang = new URL(input, origin).searchParams.get("locale")!;
-    if (!["es", "pt"].includes(lang))
-      return new Response(null, { status: 404 });
+  const savedPins = { ...pinned };
+  const fixture = (lang: string) => {
     const url = base + "/" + lang + article;
     const author = { "@type": "Organization", name: "FermatMind Editorial" };
     const eligible = {
@@ -428,7 +428,7 @@ it("removes only the mismatched language from all public objects and take", asyn
       if (bad === "membership") eligible.eligible_locales = ["pt"];
       if (bad === "self") eligible.alternates.es = eligible.alternates.pt;
     }
-    return Response.json({
+    return {
       article: {
         slug,
         locale: lang,
@@ -457,10 +457,26 @@ it("removes only the mismatched language from all public objects and take", asyn
           structured_data_fragments: { article: { url, author } },
         },
       },
+    };
+  };
+  pinned.ja = [1, 1];
+  const read = vi.fn(async (input: string) => {
+    expect(new URL(input, origin).searchParams.get("seven_sins")).toBe(
+      "translations-v1",
+    );
+    if (bad === "network") throw Error("offline");
+    return Response.json({
+      seven_sins_v1: { es: fixture("es"), pt: fixture("pt"), ja: {} },
     });
   });
+  vi.stubGlobal("fetch", read);
   try {
     reviewedBodies.es = reviewedBodies.pt = hash;
+    await Promise.all(Array.from({ length: 50 }, () => liveArticles()));
+    expect(read).toHaveBeenCalledTimes(1);
+    bad = "network";
+    expect(await liveArticles()).toEqual([]);
+    bad = "";
     expect(await liveArticles()).toEqual(["es", "pt"]);
     for (bad of ["locale", "membership", "self"]) {
       expect(await readArticle("es")).toBeNull();
@@ -472,6 +488,8 @@ it("removes only the mismatched language from all public objects and take", asyn
       }
     }
   } finally {
+    if (!savedPins.ja) delete pinned.ja;
+    Object.assign(pinned, savedPins);
     Object.assign(reviewedBodies, saved);
     vi.unstubAllGlobals();
     vi.unstubAllEnvs();
