@@ -452,6 +452,13 @@ describe("SEO core test detail availability", () => {
         expect(root.querySelector(`a[href="/${locale}/reports/samples/iq52"]`)).toBeTruthy();
         expect(root.textContent).not.toMatch(/另有 40 题|30 题 · 约 20 分钟/u);
         expect(details).toBeNull();
+      } else if (slug === SCALE_CANONICAL_SLUG_MAP.ENNEAGRAM) {
+        expect(root.querySelectorAll("[data-assessment-slot-nav] a")).toHaveLength(13);
+        expect(root.querySelector("#enneagram-model")).toBeTruthy();
+        expect(root.querySelectorAll("#faq details")).toHaveLength(8);
+        expect(root.querySelector(`a[href="/${locale}/tests/${slug}/take?form=enneagram_likert_105"]`)).toBeTruthy();
+        expect(root.querySelector(`a[href="/${locale}/reports/samples/enneagram"]`)).toBeTruthy();
+        expect(details).toBeNull();
       } else if (slug === SCALE_CANONICAL_SLUG_MAP.BIG5_OCEAN) {
         expect(root.querySelectorAll("[data-assessment-slot-nav] a")).toHaveLength(13);
         expect(root.querySelectorAll("#big5-model [data-measurement-hierarchy] li")).toHaveLength(3);
@@ -484,6 +491,10 @@ describe("SEO core test detail availability", () => {
       const details = root.querySelector('[data-testid="assessment-published-details"]');
       if (slug === SCALE_CANONICAL_SLUG_MAP.BIG5_OCEAN) {
         expect(root.querySelector("#how-it-works h2")).toHaveTextContent("大五人格测试能告诉你什么？");
+        expect(root.textContent).not.toContain("Reviewed introduction");
+        expect(details).toBeNull();
+      } else if (slug === SCALE_CANONICAL_SLUG_MAP.ENNEAGRAM) {
+        expect(root.querySelector("#trio-results h2")).toHaveTextContent("九型人格测试能告诉你什么？");
         expect(root.textContent).not.toContain("Reviewed introduction");
         expect(details).toBeNull();
       } else {
