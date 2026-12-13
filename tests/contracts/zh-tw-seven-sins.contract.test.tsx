@@ -2,7 +2,7 @@ import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { renderToStaticMarkup } from "react-dom/server";
 import { NextRequest } from "next/server";
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import source from "@/lib/questionnaires/data/seven-sins-virtues-test.json";
 import { virtuesResultProfile } from "@/lib/questionnaires/result-content/seven-sins-virtues-test";
 import { traditionalSevenSins as quiz, traditionalSevenSinsEditorial } from "@/lib/i18n/zh-TW/sevenSins";
@@ -62,9 +62,11 @@ describe("complete Taiwan seven-sins display release", () => {
     const listed = appendFunSitemapEntries([]).filter(item => new URL(item.loc).pathname.startsWith(entry)).map(item => new URL(item.loc).pathname).sort();
     expect(listed).toEqual(paths.sort());
     for (const path of paths) {
-      const metadata = sevenSinsTraditionalMetadata(path);
+      const metadata = await sevenSinsTraditionalMetadata(path);
+      expect(Object.keys(metadata.alternates?.languages ?? {})).toHaveLength(12);
+      expect(metadata.alternates?.languages?.es).toBe(`https://fermatmind.com${path.replace("/zh-TW", "/es")}`);
       expect(metadata.alternates?.canonical).toBe(`${SITE_URL}${path}`);
-      expect(metadata.alternates?.languages?.en).toBe(`${SITE_URL}${path.replace("/zh-TW", "/en")}`);
+      expect(metadata.alternates?.languages?.en).toBe(`https://fermatmind.com${path.replace("/zh-TW", "/en")}`);
       for (const locale of ["en", "zh"] as const) {
         const localPath = path.replace("/zh-TW", `/${locale}`);
         expect(traditionalEquivalent(localPath)).toBe(path);
@@ -77,15 +79,19 @@ describe("complete Taiwan seven-sins display release", () => {
     const unknown = await proxy(new NextRequest(`https://fermatmind.com${entry}/results/unknown`));
     expect(unknown.status).toBe(404);
   });
-  it("keeps the method notes in a closed panel and complete public readings available", () => {
-    const entryHtml = renderToStaticMarkup(<SevenSinsTraditionalPage path={entry} />);
+  it("keeps the method notes in a closed panel and complete public readings available", async () => {
+    const entryHtml = renderToStaticMarkup(await SevenSinsTraditionalPage({ path: entry }));
     for (const profile of quiz.profiles) expect(entryHtml).toContain(`${entry}/results/${profile.id}`);
     expect(entryHtml).not.toContain(traditionalSevenSinsEditorial.virtuesLandingSections[1].title["zh-TW"]);
     expect(entryHtml).toMatch(/<details id="questionnaire-reading-scope"[^>]*><summary/);
     expect(entryHtml).toContain(quiz.guide.at(-1)!.title["zh-TW"]);
     expect((entryHtml.match(/data-seven-sins-axis=/g) ?? [])).toHaveLength(14);
-    const reading = renderToStaticMarkup(<SevenSinsTraditionalPage path={`${entry}/results/anger-reading`} />);
+    const reading = renderToStaticMarkup(await SevenSinsTraditionalPage({ path: `${entry}/results/anger-reading` }));
     expect(reading).toContain("比較全部七組");
     expect(reading).not.toContain("data-seven-sins-axis");
   });
 });
+
+vi.mock("@/lib/sevenSinsLocal/article", () => ({
+  liveArticles: async () => ["es", "pt", "de", "fr", "it", "id", "tr", "pl"],
+}));

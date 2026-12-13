@@ -48,8 +48,37 @@ export const reviewedBodies: Record<Lang, string> = {
   tr: "4cbb52506183a70dae42c600751a8e3b2d29ab4a67edac8764eb4c909f0042e3",
   pl: "77a1d964abc4c380943b6db03340120873d18594a86739b628c6c0dc47a8aace",
 };
-// Fill only with verified native publication receipts in the activation PR.
-export const releasedRevisions: Partial<Record<Lang, number>> = {};
+// Compile-time site identity, never a request header.
+type Pins = Partial<Record<Lang, readonly [number, number]>>;
+const staging: Pins = {
+  es: [417, 974],
+  pt: [418, 975],
+  de: [419, 976],
+  fr: [420, 977],
+  it: [421, 978],
+  id: [422, 979],
+  tr: [423, 980],
+  pl: [424, 981],
+};
+const production: Pins = {};
+export function environmentPins(site?: string, api?: string): Pins {
+  if (
+    site === "https://staging.fermatmind.com" &&
+    api === "https://staging-api.fermatmind.com"
+  )
+    return staging;
+  if (site === origin && api === "https://api.fermatmind.com")
+    return production;
+  return {};
+}
+export const receipts = environmentPins(
+  process.env.NEXT_PUBLIC_SITE_URL,
+  process.env.NEXT_PUBLIC_API_URL,
+);
+export const releasedRevisions: Partial<Record<Lang, number>> =
+  Object.fromEntries(
+    Object.entries(receipts).map(([lang, pair]) => [lang, pair[1]]),
+  );
 const released = languages.filter((l) => Number(releasedRevisions[l]) > 0);
 export function active(): readonly Lang[] {
   return process.env.NODE_ENV === "development" &&

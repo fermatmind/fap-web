@@ -1,3 +1,4 @@
+import { liveArticles } from "@/lib/sevenSinsLocal/article";
 import { languageLinks, withPeers } from "@/lib/sevenSinsLocal/alternates";
 import { test as sinsTest } from "@/lib/sevenSinsLocal/registry";
 import { QuizArticleLink } from "@/components/tests/QuizArticleLink";
@@ -287,7 +288,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!quiz || !profile || (quiz.slug === "dark-tetrad-sd4" && !isSd4ConfigurationValid(quiz)) || (quiz.kind === "tipi10" && !isTipi10ConfigurationValid(quiz)) || (quiz.kind === "saps" && !isSapsConfigurationValid(quiz)) || (quiz.kind === "scs26" && !isScs26ConfigurationValid(quiz)) || (quiz.kind === "cbi" && !isCbiConfigurationValid(quiz)) || (quiz.kind === "rosenberg" && !isRosenbergConfigurationValid(quiz)) || (quiz.kind === "political-coordinates" && !isPoliticalCoordinatesConfigurationValid(quiz)) || (quiz.kind === "data-entry" && !isDataEntryConfigurationValid(quiz)) || (quiz.kind === "secs" && !isSecsConfigurationValid(quiz)) || (quiz.kind === "paired-dimensions" && !isPairedDimensionsConfigurationValid(quiz)) || (quiz.kind === "typing" && !isTypingConfigurationValid(quiz)) || (quiz.kind === "ten-key" && !isTenKeyConfigurationValid(quiz))) return { title: "Result guide unavailable", robots: { index: false, follow: false } };
   const publicProfile = quiz.kind === "nakshatra27" ? prepareResultProfile(quiz.slug, profile) : entertainmentGuideProfile(slug, locale, sevenSinsGuideProfile(slug, locale, profile));
   const metadata = buildPageMetadata({ locale, pathname: questionnaireGuidePath(locale, slug, id), title: publicProfile.seo?.title[locale] ?? `${publicProfile.title[locale]} · ${quiz.title[locale]}`, description: publicProfile.seo?.description[locale] ?? publicProfile.summary[locale], imagePath: `/og/fun/${slug}?locale=${locale}&portrait=${id}&v=${quiz.version}${slug === "moon-phase" ? "-phases" : slug === "bleach" ? "-portraits" : slug === "space-marine-chapter" ? "-studio" : slug === "philosopher-personality-test" ? "-portraits2" : (slug === "chiikawa" || slug === "aura-color" || slug === "adult-age-preferences") ? "-art" : ""}`, alternatesByLocale: { en: questionnaireGuidePath("en", slug, id), zh: questionnaireGuidePath("zh", slug, id), xDefault: questionnaireGuidePath("en", slug, id) } });
-  return slug==="seven-sins-virtues-test"?withPeers(metadata,sinsTest+"/results/"+id):metadata;
+  return slug==="seven-sins-virtues-test"?withPeers(metadata,sinsTest+"/results/"+id, await liveArticles()):metadata;
 }
 export default async function QuestionnaireResultGuide({ params }: Props) {
   const { locale: input, slug, profile: id } = await params, locale = resolveLocale(input), zh = locale === "zh";
@@ -653,7 +654,7 @@ export default async function QuestionnaireResultGuide({ params }: Props) {
     : undefined;
   const publicProfile = entertainmentGuideProfile(slug, locale, sevenSinsGuideProfile(slug, locale, profile));
   return <main className="bg-slate-50 py-10 text-slate-950"><Container className="max-w-3xl">
-    {slug==="seven-sins-virtues-test" && languageLinks(locale,sinsTest+"/results/"+id)}
+    {slug==="seven-sins-virtues-test" && languageLinks(locale,sinsTest+"/results/"+id, await liveArticles())}
     <JsonLd id="questionnaire-guide-breadcrumb" data={buildBreadcrumbJsonLd([{ name: "FermatMind", path: `/${locale}` }, { name: zh ? "全部测试" : "All tests", path: `/${locale}/tests` }, { name: quiz.title[locale], path: entry }, { name: publicProfile.title[locale], path }])} />
     <JsonLd id="questionnaire-guide-page" data={buildWebPageJsonLd({ path, title: publicProfile.title[locale], description: publicProfile.summary[locale], locale })} />
     <nav aria-label={zh ? "面包屑" : "Breadcrumb"} className="mb-6 text-sm"><Link prefetch={false} className="underline" href={entry}>{quiz.title[locale]}</Link></nav>

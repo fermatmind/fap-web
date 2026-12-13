@@ -11,7 +11,11 @@ import {
   guides,
 } from "@/lib/sevenSinsLocal/registry";
 import { content } from "@/lib/sevenSinsLocal/content";
-import { readArticle, liveArticles } from "@/lib/sevenSinsLocal/article";
+import {
+  readArticle,
+  readTakeArticle,
+  liveArticles,
+} from "@/lib/sevenSinsLocal/article";
 import { peers } from "@/lib/sevenSinsLocal/alternates";
 import { Shell } from "@/components/sevenSinsLocal/Shell";
 import { Landing } from "@/components/sevenSinsLocal/Landing";
@@ -25,14 +29,16 @@ const get = cache(async (path: string) => {
   const route = match(path);
   if (!route || h.get("x-sins-local-path") !== path) notFound();
   const { lang, suffix } = route;
-  const post = suffix === article ? await readArticle(lang) : null;
-  if (suffix === article && !post) notFound();
+  const take = suffix === test + "/take";
+  const verified = await (take ? readTakeArticle(lang) : readArticle(lang));
+  if (!verified) notFound();
+  const post = suffix === article ? verified : null;
   return {
     data: await content(lang),
     suffix,
     post,
     index: guides.indexOf(suffix),
-    take: suffix === test + "/take",
+    take,
     params: h.get("x-sins-local-params") === "1",
   };
 });
@@ -60,9 +66,8 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     description: post?.description ?? pair?.hook ?? copy.description,
     alternates: {
       canonical,
-      languages: hidden
-        ? undefined
-        : peers(suffix, post ? await liveArticles() : undefined),
+      languages:
+        take || params ? undefined : peers(suffix, await liveArticles()),
     },
     robots: { index: !hidden, follow: !take },
     openGraph: {
@@ -83,7 +88,7 @@ export default async function Page(props: Props) {
       {take ? (
         <Take
           {...data}
-          articleAvailable={readArticle(data.lang).then(Boolean)}
+          articleAvailable={readTakeArticle(data.lang).then(Boolean)}
         />
       ) : post ? (
         <Article

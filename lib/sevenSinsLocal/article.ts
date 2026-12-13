@@ -1,6 +1,11 @@
 import { isConfiguredStagingSiteUrl } from "@/lib/site";
 import { createHash } from "node:crypto";
-import { active, reviewedBodies, releasedRevisions } from "./registry";
+import {
+  active,
+  receipts,
+  reviewedBodies,
+  releasedRevisions,
+} from "./registry";
 import { cache } from "react";
 import { buildApiUrl } from "@/lib/api-base";
 import { article, origin, slug, type Lang } from "./registry";
@@ -35,7 +40,7 @@ async function loadArticle(lang: Lang) {
           "/v0.5" + article + suffix + "?locale=" + lang + "&org_id=0",
         ),
         {
-          signal: AbortSignal.timeout(6000),
+          signal: AbortSignal.timeout(12000),
           headers: { "X-FAP-Locale": lang },
           next: {
             tags: [
@@ -52,9 +57,15 @@ async function loadArticle(lang: Lang) {
   const [{ article: a }, { meta: m }] = await Promise.all(
     responses.map((r) => r.json()),
   );
-  const url = origin + "/" + lang + article;
+  const staging = isConfiguredStagingSiteUrl();
+  const cmsOrigin = staging ? "https://staging.fermatmind.com" : origin;
+  const url = cmsOrigin + "/" + lang + article;
+  const preview =
+    process.env.NODE_ENV === "development" &&
+    process.env.SINS_LOCAL_PREVIEW === "1";
   if (
     !a?.published_revision_id ||
+    (!preview && a.id !== receipts[lang]?.[0]) ||
     !approvedVersion(
       lang,
       a.published_revision_id,
@@ -64,7 +75,7 @@ async function loadArticle(lang: Lang) {
     a.org_id !== 0 ||
     a.slug !== slug ||
     a.translation_group_id !== slug ||
-    a.source_article_id !== (isConfiguredStagingSiteUrl() ? 293 : 298) ||
+    a.source_article_id !== (staging ? 293 : 298) ||
     a.locale !== lang ||
     !a.is_public ||
     !a.is_indexable ||
@@ -73,8 +84,15 @@ async function loadArticle(lang: Lang) {
     !a.cover_image_url?.startsWith("https://assets.fermatmind.com/") ||
     m?.canonical !== url ||
     !m.article_authority_v1?.published_revision_backed ||
+    m.article_authority_v1?.alternate_eligibility?.current_locale !== lang ||
+    !Array.isArray(
+      m.article_authority_v1.alternate_eligibility.eligible_locales,
+    ) ||
+    !m.article_authority_v1.alternate_eligibility.eligible_locales.includes(
+      lang,
+    ) ||
     m.article_authority_v1?.alternate_eligibility?.alternates?.[lang] !== url ||
-    /noindex|none/i.test(m.robots)
+    !/^index,\s*follow$/i.test(m.robots)
   )
     return null;
   const authority = m.article_authority_v1;
@@ -93,7 +111,7 @@ async function loadArticle(lang: Lang) {
   )
     return null;
   return {
-    schema: { ...schema, inLanguage: lang },
+    schema: { ...schema, url: origin + "/" + lang + article, inLanguage: lang },
     title: String(a.title),
     seo: String(m.title),
     description: String(m.description),
@@ -104,11 +122,26 @@ async function loadArticle(lang: Lang) {
     date: String(a.published_at),
   };
 }
-export const readArticle = cache(async (lang: Lang) =>
-  loadArticle(lang).catch(() => null),
+// Coalesce overlapping public requests, never reuse a completed or failed snapshot.
+const readOne = (lang: Lang) => loadArticle(lang).catch(() => null);
+async function loadGroup() {
+  const langs = active();
+  const rows = await Promise.all(langs.map(readOne));
+  return new Map(langs.map((lang, i) => [lang, rows[i]] as const));
+}
+let pending: ReturnType<typeof loadGroup> | undefined;
+const group = cache(() => {
+  pending ??= loadGroup().finally(() => {
+    pending = undefined;
+  });
+  return pending;
+});
+export const readArticle = cache(
+  async (lang: Lang) => (await group()).get(lang) ?? null,
 );
 export const liveArticles = cache(async () => {
-  const langs = active();
-  const rows = await Promise.all(langs.map(readArticle));
-  return langs.filter((_, i) => !!rows[i]);
+  const rows = await group();
+  return active().filter((lang) => !!rows.get(lang));
 });
+// A private answer session needs its own locale only.
+export const readTakeArticle = cache(readOne);

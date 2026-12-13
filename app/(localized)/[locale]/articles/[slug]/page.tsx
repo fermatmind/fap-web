@@ -266,7 +266,9 @@ export async function generateMetadata({
     && localeAuthority?.currentLocale === toApiLocale(locale)
     ? localeAuthority.alternates["zh-TW"]
     : undefined;
-  const alternates = !articleHreflangGate.canRenderHreflang
+  const cluster = slug === sinsSlug && !noindex && seoResult.source === "fresh" && localeAuthority?.currentLocale === toApiLocale(locale)
+    ? peers(sinsArticle, await liveArticles()) : undefined;
+  const alternates = cluster ? { canonical: passport.canonical, languages: cluster } : !articleHreflangGate.canRenderHreflang
     ? {
         canonical: passport.canonical,
       }
@@ -275,7 +277,6 @@ export async function generateMetadata({
         canonical: passport.canonical,
         languages: {
           ...passport.languages,
-          ...(slug===sinsSlug && traditionalAlternate ? peers(sinsArticle, await liveArticles()):undefined),
           ...(traditionalAlternate ? { "zh-TW": traditionalAlternate } : {}),
         },
       };

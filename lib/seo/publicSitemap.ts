@@ -360,7 +360,7 @@ export function buildCompletePublicSitemapEntries(entries: PublicSitemapEntry[])
   }
   for (const entry of encyclopediaSitemapEntries()) byLocation.set(entry.loc, { ...byLocation.get(entry.loc), ...entry });
   for (const suffix of sinsObjects) {
-    const languages = active().filter(l=>suffix!==sinsArticle || byLocation.has(sinsOrigin+"/"+l+suffix));
+    const languages = active().filter(l=>byLocation.has(sinsOrigin+"/"+l+sinsArticle));
     const alternates=peers(suffix,languages);
     if(!alternates) continue;
     for(const loc of new Set(Object.values(alternates))){
