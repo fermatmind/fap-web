@@ -84,6 +84,13 @@ async function loadArticle(lang: Lang) {
     !a.cover_image_url?.startsWith("https://assets.fermatmind.com/") ||
     m?.canonical !== url ||
     !m.article_authority_v1?.published_revision_backed ||
+    m.article_authority_v1?.alternate_eligibility?.current_locale !== lang ||
+    !Array.isArray(
+      m.article_authority_v1.alternate_eligibility.eligible_locales,
+    ) ||
+    !m.article_authority_v1.alternate_eligibility.eligible_locales.includes(
+      lang,
+    ) ||
     m.article_authority_v1?.alternate_eligibility?.alternates?.[lang] !== url ||
     !/^index,\s*follow$/i.test(m.robots)
   )

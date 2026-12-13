@@ -374,3 +374,97 @@ it.each([
     }
   },
 );
+
+it("only returns Gone for tests and articles child maps on the staging host", async () => {
+  const { proxy } = await import("@/proxy");
+  for (const path of ["/sitemaps/tests.xml", "/sitemaps/articles.xml"]) {
+    for (const host of ["staging.fermatmind.com", "fermatmind.com"]) {
+      const response = await proxy(
+        new NextRequest("https://" + host + path, { headers: { host } }),
+      );
+      expect(response.status === 410).toBe(host === "staging.fermatmind.com");
+    }
+  }
+});
+
+it("removes only the mismatched language from all public objects and take", async () => {
+  const { readArticle, liveArticles } = await import(
+    "@/lib/sevenSinsLocal/article"
+  );
+  const { reviewedBodies } = await import("@/lib/sevenSinsLocal/registry");
+  const { createHash } = await import("node:crypto");
+  const saved = { ...reviewedBodies };
+  const base = isConfiguredStagingSiteUrl()
+    ? "https://staging.fermatmind.com"
+    : origin;
+  const source = isConfiguredStagingSiteUrl() ? 293 : 298;
+  const body = "contenido";
+  const hash = createHash("sha256").update(body).digest("hex");
+  let bad = "";
+  vi.stubEnv("NODE_ENV", "development");
+  vi.stubEnv("SINS_LOCAL_PREVIEW", "1");
+  vi.stubGlobal("fetch", async (input: string) => {
+    const lang = new URL(input, origin).searchParams.get("locale")!;
+    if (!["es", "pt"].includes(lang))
+      return new Response(null, { status: 404 });
+    const url = base + "/" + lang + article;
+    const author = { "@type": "Organization", name: "FermatMind Editorial" };
+    const eligible = {
+      current_locale: lang,
+      eligible_locales: ["es", "pt"],
+      alternates: { es: base + "/es" + article, pt: base + "/pt" + article },
+    };
+    if (lang === "es") {
+      if (bad === "locale") eligible.current_locale = "pt";
+      if (bad === "membership") eligible.eligible_locales = ["pt"];
+      if (bad === "self") eligible.alternates.es = eligible.alternates.pt;
+    }
+    return Response.json({
+      article: {
+        slug,
+        locale: lang,
+        org_id: 0,
+        translation_group_id: slug,
+        source_article_id: source,
+        published_revision_id: 1,
+        content_md: body,
+        is_public: true,
+        is_indexable: true,
+        cover_image_alt: "foto",
+        cover_image_url: "https://assets.fermatmind.com/image",
+        author_name: author.name,
+        seo_meta: { locale: lang, seo_title: lang, seo_description: lang },
+      },
+      meta: {
+        title: lang,
+        description: lang,
+        canonical: url,
+        robots: "index,follow",
+        sins_publication: { revision_id: 1, body_sha256: hash },
+        article_authority_v1: {
+          published_revision_backed: true,
+          alternate_eligibility: eligible,
+          structured_data_eligibility: { article: { enabled: true } },
+          structured_data_fragments: { article: { url, author } },
+        },
+      },
+    });
+  });
+  try {
+    reviewedBodies.es = reviewedBodies.pt = hash;
+    expect(await liveArticles()).toEqual(["es", "pt"]);
+    for (bad of ["locale", "membership", "self"]) {
+      expect(await readArticle("es")).toBeNull();
+      const live = await liveArticles();
+      expect(live).toEqual(["pt"]);
+      for (const suffix of [...objects, test + "/take"]) {
+        expect(match("/es" + suffix, live)).toBeNull();
+        expect(match("/pt" + suffix, live)?.lang).toBe("pt");
+      }
+    }
+  } finally {
+    Object.assign(reviewedBodies, saved);
+    vi.unstubAllGlobals();
+    vi.unstubAllEnvs();
+  }
+});
