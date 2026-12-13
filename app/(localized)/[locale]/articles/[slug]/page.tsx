@@ -268,7 +268,7 @@ export async function generateMetadata({
     : undefined;
   const cluster = slug === sinsSlug && !noindex && seoResult.source === "fresh" && localeAuthority?.currentLocale === toApiLocale(locale)
     ? peers(sinsArticle, await liveArticles()) : undefined;
-  const alternates = cluster ? { canonical: passport.canonical, languages: cluster } : !articleHreflangGate.canRenderHreflang
+  const alternates = !articleHreflangGate.canRenderHreflang
     ? {
         canonical: passport.canonical,
       }
@@ -278,6 +278,7 @@ export async function generateMetadata({
         languages: {
           ...passport.languages,
           ...(traditionalAlternate ? { "zh-TW": traditionalAlternate } : {}),
+          ...(cluster ?? {}),
         },
       };
 
