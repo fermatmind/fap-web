@@ -60,14 +60,15 @@ export function RadarOutline({ points, compact }: { points: readonly Point[]; co
       const [x, y] = xy(index, value / 100);
       return <Dot key={axis} x={x} y={y} tone={tone} radius={tone === "mist" ? 3.5 : 4.5} />;
     })}
-    {!compact && [25, 50, 75, 100].map(value => <text key={value} x="149" y={xy(0, value / 100)[1] + 3} textAnchor="start" className={s.tick}>{value}</text>)}
+    {!compact && [25, 50, 75, 100].map(value => <text key={value} x={points.length > 6 ? 234 : 149} y={xy(0, value / 100)[1] + 3} textAnchor={points.length > 6 ? "middle" : "start"} className={s.tick}>{value}</text>)}
   </Plot>;
 }
 
-export function ScoreStroke({ value, tone, showScale, inverse }: { value: number; tone?: Tone; showScale?: boolean; inverse?: boolean }) {
+export function ScoreStroke({ value, tone, showScale, inverse, midpoint }: { value: number; tone?: Tone; showScale?: boolean; inverse?: boolean; midpoint?: boolean }) {
   const track = <>
     <rect x="4" y="5" width="112" height="3" rx="1.5" className={s.rail} />
     <rect x="4" y="5" width={112 * value / 100} height="3" rx="1.5" className={s.fill} data-ink={tone} />
+    {midpoint && <path data-midpoint="50" d="M60 0V13" stroke="#64746e" strokeWidth=".8" strokeDasharray="2 1.5" />}
     <Dot x={4 + 112 * value / 100} y={6.5} tone={tone} radius={3} />
   </>;
   if (!showScale) return <Plot width={120} height={13}>{track}</Plot>;
@@ -107,12 +108,14 @@ export function SegmentedMeter({ value, ticks = true }: { value?: number | null;
   </Plot>;
 }
 
-export function AllocationChart({ counts, groups }: {
+export function AllocationChart({ counts, groups, unit = "题" }: {
+  unit?: string;
   counts: readonly number[]; groups: readonly { size: number; label: string; patterned?: boolean }[];
 }) {
   const hatch = useId();
   const total = counts.reduce((sum, count) => sum + count, 0);
-  const gap = 3, blockGap = 9;
+  const dense = counts.length > 4;
+  const gap = dense ? 2 : 3, blockGap = dense ? 0 : 9;
   const px = (244 - (counts.length - 1) * gap - (groups.length - 1) * blockGap) / total;
   const totalWidth = (count: number) => count * px + gap;
   const layout = groups.map(({ size, label, patterned }, index) => {
@@ -127,32 +130,37 @@ export function AllocationChart({ counts, groups }: {
     return { label, patterned, start, end: last.x + last.width, segments };
   });
   return <div className={s.allocation}>
-    <div className={s.allocationLabels}>{groups.map(group => <span key={group.label}>{group.label}</span>)}</div>
+    {!dense && <div className={s.allocationLabels}>{groups.map(group => <span key={group.label}>{group.label}</span>)}</div>}
     <Plot height={26} stretch>
       <defs><pattern id={hatch} width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
         <rect width="5" height="5" fill="#fdf6e7" /><path d="M0 0V5" stroke="#c28522" strokeOpacity=".6" />
       </pattern></defs>
-      {layout.map(({ label, patterned, start, end, segments }) => <g key={label}>
+      {layout.map(({ label, patterned, start, end, segments }, groupIndex) => <g key={label}>
         {segments.map(({ x, width }, index) => patterned
           ? <rect key={x} x={x} y="8" width={width} height="14" rx="2" fill={`url(#${hatch})`} className={s.patternEdge} />
-          : <rect key={x} x={x} y="8" width={width} height="14" rx="2" data-ink={index === 0 ? "forest" : index === 1 ? "teal" : "slate"} className={s.fill} />)}
-        <path d={`M${start} 6V3H${end}v3`} className={s.base} />
+          : <rect key={x} x={x} y="8" width={width} height="14" rx="2" data-ink={dense ? (groupIndex % 2 ? "mist" : "forest") : index === 0 ? "forest" : index === 1 ? "teal" : "slate"} className={s.fill} />)}
+        {!dense && <path d={`M${start} 6V3H${end}v3`} className={s.base} />}
       </g>)}
     </Plot>
+    {dense && <ol>{groups.map(({label},i)=><li key={label}>{label}<b>{counts[i]} {unit}</b></li>)}</ol>}
   </div>;
 }
 
-export function ProfileColumns({ points, tie, flat, baseline }: {
+export function ProfileColumns({ points, tie, flat, baseline, decimals, labeledAxes }: {
   baseline?: { label: string; value: number };
+  labeledAxes?: readonly string[];
+  decimals?: 2;
   points: readonly Point[]; tie?: { axes: readonly [string, string]; label: string }; flat?: string;
 }) {
-  const x = (i: number) => baseline ? 29 + (i + .5) * 216 / points.length : 47 + i * 36;
+  const dense = points.length > 6;
+  const step = 216 / points.length;
+  const x = (i: number) => baseline || dense ? 29 + (i + .5) * step : 47 + i * 36;
   const y = (value: number) => 101 - value * .68;
   const values = points.map(p => p.value);
   const low = Math.min(...values), high = Math.max(...values);
   const a = tie ? points.findIndex(p => p.axis === tie.axes[0]) : -1;
   const b = tie ? points.findIndex(p => p.axis === tie.axes[1]) : -1;
-  return <Plot height={132}>
+  return <Plot height={132} label={labeledAxes ? points.map(p => p.axis + "号 " + p.value).join("，") : undefined}>
     {[0, 50, 100].map(tick => <g key={tick}>
       <path d={`M29 ${y(tick)}H245`} className={tick === 0 ? s.base : s.grid} />
       <text textAnchor="end" x="25" y={y(tick) + 4} className={s.tick}>{tick}</text>
@@ -163,15 +171,17 @@ export function ProfileColumns({ points, tie, flat, baseline }: {
       <path d={`M29 ${y(baseline.value)}H245`} className={s.tie} strokeWidth="2" />
     </g>}
     {points.map(({ axis, value, tone }, i) => <g key={axis}>
-      <rect x={x(i) - 8} y={y(value)} height={101 - y(value)} width="16" rx="2" className={s.fill} data-ink={tone ?? "mist"} />
-      <text x={x(i)} y={y(value) - 6} textAnchor="middle" style={baseline ? { stroke: "white", strokeWidth: 3, paintOrder: "stroke" } : undefined} className={s.em}>{value}</text>
+      <rect x={x(i) - (dense ? step*.30 : 8)} y={y(value)} height={101 - y(value)} width={dense ? step*.60 : 16} rx="2" className={s.fill} data-ink={tone ?? "mist"} />
+      {(labeledAxes ? labeledAxes.includes(axis) : !dense || value === high) && <text x={x(i)} y={y(value) - 6} textAnchor="middle" style={baseline ? { stroke: "white", strokeWidth: 3, paintOrder: "stroke" } : undefined} className={s.em}>{decimals ? value.toFixed(decimals) : value}</text>}
       <text x={x(i)} y="122" textAnchor="middle" className={s.tick}>{axis}</text>
     </g>)}
+    {labeledAxes && <path data-midpoint="50" d={`M29 ${y(50)}H245`} stroke="#64746e" strokeDasharray="3 3" opacity=".72" />}
     {tie && a >= 0 && b >= 0 && <g>
       <path d={`M${x(a)} ${y(points[a].value) + 4}H${x(b)}`} className={s.tie} />
       <Pill x={182} y={23} width={76}>{tie.label}</Pill>
     </g>}
-    {flat && <Pill x={186} y={24} width={100}>{flat}</Pill>}
+    {flat && dense && <path d={`M29 ${y(high)}H245 M29 ${y(low)}H245`} className={s.tie} />}
+    {flat && !dense && <Pill x={186} y={24} width={100}>{flat}</Pill>}
   </Plot>;
 }
 

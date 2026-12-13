@@ -1,8 +1,6 @@
 import { fireEvent, render, screen, within } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
 import { FreeAssessmentLanding, freeAssessmentMetadata } from "@/components/tests/FreeAssessmentLanding";
-import { isValidElement, type ReactElement } from "react";
-import type { Entry } from "@/components/tests/trio/TrioLandingInteractions";
 import { trackEvent } from "@/lib/analytics";
 
 vi.mock("@/lib/analytics", () => ({ trackEvent: vi.fn() }));
@@ -179,11 +177,11 @@ describe("Career94 landing page", () => {
     if (locale === "zh-TW") expect(career.getByTestId("free-assessment-start")).toHaveTextContent("簡體中文");
     career.unmount();
 
-    const jung = FreeAssessmentLanding({ assessment: "jung", locale });
-    const child: unknown = jung.props.children;
-    expect(isValidElement(child)).toBe(true);
-    const { entries, entryNote } = (child as ReactElement<{ entries: Entry[]; entryNote?: string }>).props;
-    expect(entries.map(entry => entry.href)).toEqual([`/${takeLocale}/tests/jung-archetypes/take`]);
-    if (locale === "zh-TW") expect(entryNote).toContain("簡體中文");
+    const jung = render(<FreeAssessmentLanding assessment="jung" locale={locale} />);
+    const targets = [...jung.container.querySelectorAll('main a[href*="/take"]')].map(a => a.getAttribute("href"));
+    expect(targets.length).toBeGreaterThanOrEqual(3);
+    expect([...new Set(targets)]).toEqual([`/${locale}/tests/jung-archetypes/take`]);
+    expect(jung.container.querySelector("#jung-first")).toHaveTextContent(locale === "en" ? "the challenge itself" : "有挑戰的任務");
+    jung.unmount();
   });
 });

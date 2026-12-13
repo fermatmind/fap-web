@@ -41,7 +41,7 @@ export function FlagshipHero({ copy, brand, primaryCta, preview, headerAttribute
           {copy.subtitlePlacement === "outside" && subtitle}
           <p className={iq.heroIntro}>{copy.intro}</p>
           <div className={styles.actions}>
-            <FlagshipPrimaryLink cta={primaryCta} />
+            <FlagshipPrimaryLink cta={copy.primaryLabel ? { ...primaryCta, label: copy.primaryLabel } : primaryCta} />
             <Link className={styles.heroLink} href={copy.secondaryCta.href} prefetch={false}>{copy.secondaryCta.label}<ArrowUpRight size={16} aria-hidden /></Link>
           </div>
           <div className={iq.trust}>{copy.trustBadges.map(item => <span key={item}><Check size={15} aria-hidden />{item}</span>)}</div>

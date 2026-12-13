@@ -21,9 +21,10 @@ export function validPortraitEvidence(evidence: PortraitEvidence, hasEstimate: b
     : evidence.mode === "documentedActivity" && /^e[1-9]\d*$/.test(evidence.evidenceId);
 }
 
-export function validatePortraits(stories: readonly FlagshipPortrait[]) {
+export function validatePortraits(stories: readonly FlagshipPortrait[], layout?: "archetypeCases") {
   check(stories.length === 8 && distinct(stories.map(s => s.personId)), "eight unique portraits");
   for (const story of stories) {
+    if (layout) check(filled(story.alternatives) && filled(story.prompt), "archetype comparison");
     check(findHistoryPerson(story.personId), "unknown person");
     check(filled(story.interest) && filled(story.activity) &&
       validPortraitEvidence({ mode: "documentedActivity", evidenceId: story.evidenceId }, false), "portrait evidence");

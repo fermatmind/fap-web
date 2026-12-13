@@ -1,7 +1,7 @@
 import type { DisplayLocale } from "@/lib/i18n/locales";
 
 export type FlagshipLink = { label: string; href: string; purpose?: "editorial" | "careerSample" | "careerStart" };
-type Field = { label: string; text: string };
+type Field = { label: string; text: string; tag?: string };
 export type InterestAxis = "R" | "I" | "A" | "S" | "E" | "C";
 export type ChartInterval = readonly [number, number];
 type InterestCode = readonly [InterestAxis, InterestAxis] | Three<InterestAxis>;
@@ -18,14 +18,14 @@ type ScoredCondition = { axis: ConditionAxis; label: string };
 export type PortraitEvidence =
   | { mode: "documentedActivity"; evidenceId: `e${number}` }
   | { mode: "historicalEstimate"; evidenceId: "cox-1926" };
-export type FlagshipPortrait = { displayName?: string; reflection?: string; personId: string; evidenceId: `e${number}`; activity: string; interest: string };
+export type FlagshipPortrait = { personId: string; displayName?: string; reflection?: string; alternatives?: string; prompt?: string; evidenceId: `e${number}`; activity: string; interest: string };
 export type FlagshipMeter = { label: string; shortLabel?: string; value: number; tone?: "warm" | "green"; display?: string; ci?: ChartInterval };
 export type FlagshipVisual =
   | { kind: "bars"; label: string; maximum: number; values: readonly FlagshipMeter[] }
   | { kind: "profile"; label: string; points: readonly { axis: InterestAxis; value: number }[]; tie?: { axes: readonly [InterestAxis, InterestAxis]; label: string }; flat?: string }
   | { kind: "status"; label: string; items: readonly { text: string; tone: "preference" | "constraint" }[]; diagram?: { rows: readonly [string, string, string]; states: readonly [string, string] } };
 type Cell = string | FlagshipLink;
-type Group = "activities" | "standard" | "jobs" | "tradeoffs" | "compare" | "evidence" | "days" | "workshop" | "darkAccent";
+type Group = "activities" | "standard" | "jobs" | "tradeoffs" | "compare" | "evidence" | "days" | "workshop" | "darkAccent" | "scoreReadings";
 type StepCards =
   | { type: "cards"; variant: "steps"; layout?: "takingFlow"; title?: string; caption?: string; columns: 3; items: readonly [FlagshipCard, FlagshipCard, FlagshipCard] }
   | { type: "cards"; variant: "steps"; title?: string; caption?: string; columns: 4; items: readonly [FlagshipCard, FlagshipCard, FlagshipCard, FlagshipCard] };
@@ -36,14 +36,14 @@ export type FlagshipBlock =
   | { type: "modules"; items: readonly (FlagshipCard & { count: number; countLabel: string })[]; label: string; groups?: readonly { size: number; label: string; patterned?: boolean }[] }
   | { type: "spectra"; items: readonly (FlagshipCard & { axis: StyleAxis; ends: readonly [string, string] })[]; scale: string }
   | { type: "funnel"; items: Three<FlagshipCard>; sources: readonly FlagshipCard[] }
-  | { type: "portraits"; items: readonly FlagshipPortrait[] }
+  | { type: "portraits"; layout?: "archetypeCases"; items: readonly FlagshipPortrait[] }
   | { type: "conditions"; title: string; caption: string; items: readonly (ScoredCondition & { text: string })[] }
   | { type: "trend"; researchTitle: string; scenarioTitle: string; title: string; caption: string; source: FlagshipLink; points: readonly { label: string; axisLabel?: string; value: number; ci?: ChartInterval }[]; range?: ChartInterval; ticks?: readonly number[]; highlight?: { index: number; label: string }; scenario: readonly { label: string; detail: string }[] }
   | { type: "scoreBands"; title: string; caption: string; marker: number; markerLabel: string; breakLabel?: string; bands: readonly { end: number; label: string; text: string }[] }
   | { type: "featureLink"; item: FlagshipLink; description: string }
   | { type: "formula"; title: string; formula: string; reverse: string; direct: string; mean: string; unit: string; graphics?: { reversal: string; profileTitle: string; profileLabels: readonly [string, string]; profileNote: string; compareSlug: "industrial-engineers" } }
   | { type: "coverage"; scaleLabel: string; items: Three<{ count: number; title: string; text: string }> }
-  | { type: "table"; title: string; columns: readonly string[]; rows: readonly (readonly Cell[])[] }
+  | { type: "table"; title: string; collapsible?: boolean; columns: readonly string[]; rows: readonly (readonly Cell[])[] }
   | { type: "note"; title: string; text: string }
   | { type: "links"; items: readonly FlagshipLink[] }
   | { type: "sample"; free: FlagshipCard & { text: string }; trials: { title: string; items: readonly FlagshipCard[] }; deep: {
@@ -52,11 +52,11 @@ export type FlagshipBlock =
     conditions: { title: string; axes: readonly [ScoredCondition, ScoredCondition, ScoredCondition, ScoredCondition, ScoredCondition, ScoredCondition]; constraint: string };
     plan: Field;
   } }
-  | { type: "start" };
+  | { type: "start"; reassurance?: string };
 
 export type Thirteen<T> = readonly [T, T, T, T, T, T, T, T, T, T, T, T, T];
 export type Three<T> = readonly [T, T, T];
-export type ChapterHeading = { id: string; title: string; question: string; number: string; tone?: "dark" | "warm" };
+export type ChapterHeading = { group?: string; id: string; title: string; question: string; number: string; tone?: "dark" | "warm" };
 type StandardBlocks = "cards" | "note" | "links";
 type ChapterData<V extends ChapterVariant | "faq", B extends FlagshipBlock["type"] = never> =
   Omit<ChapterHeading, "question" | "number"> & {
@@ -87,6 +87,7 @@ export type FlagshipClosingCopy = { title: string; subtitle: string; trustBadges
 export type FlagshipHeroCopy<Badges extends readonly string[] = Three<string>> = {
   breadcrumb: { home: FlagshipLink; tests: FlagshipLink; label: string };
   eyebrow: string | null;
+  primaryLabel?: string;
   title: string;
   titleSuffix?: { prefix: string; text: string };
   subtitle: string;
@@ -244,4 +245,75 @@ export type SelfReportChapter = ChapterHeading & {
   lead: string;
   aliases?: readonly string[];
   blocks: readonly SelfReportBlock[];
+};
+
+// Only registered variants can be rendered. Reserved keys have no content or UI yet.
+export type ProfileInterfaces = {
+  enneagram: { axes: 9; framework: "relationshipMap"; transform: "signedWeights"; ruler: "rawGapBands" };
+  archetypes: { axes: 12; framework: "classificationMatrix"; transform: "fourItemRange"; ruler: "discreteSteps" };
+};
+type Nine<T> = readonly [...Three<T>, ...Three<T>, ...Three<T>];
+export type AxisValues<N extends 9 | 12> = N extends 9 ? Nine<number> : readonly [...Nine<number>, ...Three<number>];
+export type ProfileExample = { title: string; source: string; scores: AxisValues<9>; reading: string; action: string };
+type Pair<T> = readonly [T, T];
+type Ennea = ProfileInterfaces["enneagram"];
+type TimelineEvent = { year: string; title: string; text: string; source: FlagshipLink };
+export type FlagshipHistory = {
+  id: string; title: string; paragraphs: Pair<{ before: string; link: FlagshipLink; after: string }>;
+  events: readonly [...Three<TimelineEvent>, ...Three<TimelineEvent>];
+  caption: string;
+  comparison: {
+    title: string; lead: string; statements: Pair<string>; caption: string;
+    note: string; explanation: string; meaning: string;
+  };
+  scoring: FlagshipLink;
+};
+
+export type ProfileBlock =
+  | { type: "profilePreview"; scores: AxisValues<Ennea["axes"]>; names: Nine<string>; caption: string }
+  | { type: "allocation"; counts: Nine<number>; labels: Nine<string>; history?: FlagshipHistory; }
+  | { type: "categoryGrid"; items: Nine<Required<Pick<FlagshipCard,"title"|"text"|"link">> & {center?: string; drive?: string; distinction?: string; question?: string}>; counts: Nine<number> }
+  | { type: Ennea["framework"]; notes: Three<Field> }
+  | { type: "profileCases"; cases: Three<ProfileExample> }
+  | { type: Ennea["transform"]; steps: Three<Field & {formula?: string}>; examples: Pair<Field> }
+  | { type: "contextComparison"; states: Pair<string>; rows: readonly [Three<string>,Three<string>,Three<string>,Three<string>] }
+  | { type: Ennea["ruler"]; marker: number; questions?: Three<Field>; bands: Three<Field & {equivalent?: string}> }
+  | { type: "evidenceScope"; studies: Pair<{ citation: FlagshipLink; scope: string; journal?: string; mixed?: string; nodes: Three<string>; finding: string; limit: string }> };
+type CommonProfileBlock = Extract<FlagshipBlock, {type: "cards"|"note"|"links"|"table"|"start"|"portraits"}>;
+type ProfileSlot<K extends ProfileBlock["type"] | "portraits" | "table" | "start" | "faq"> = {
+  id: string; title: string; label: string; lead: string; aliases?: readonly string[]; tone?: "warm";
+  variant: K; blocks: K extends "faq" ? readonly [] : K extends "start" ? readonly [StepCards, {type:"start"; reassurance?: string}] : K extends "table" ? readonly [Extract<CommonProfileBlock, {type:"cards"}>, Extract<CommonProfileBlock, {type:"table"}>, ...CommonProfileBlock[]] | readonly [Extract<CommonProfileBlock, {type:"table"}>, ...CommonProfileBlock[]] : readonly [Extract<ProfileBlock | CommonProfileBlock, {type: K}>, ...CommonProfileBlock[]];
+};
+export type ProfileChapters = readonly [
+  ProfileSlot<"profilePreview">, ProfileSlot<"allocation">, ProfileSlot<"categoryGrid">,
+  ProfileSlot<"relationshipMap">, ProfileSlot<"profileCases">, ProfileSlot<"portraits">,
+  ProfileSlot<"signedWeights">, ProfileSlot<"contextComparison">, ProfileSlot<"table">,
+  ProfileSlot<"start">, ProfileSlot<"rawGapBands">, ProfileSlot<"evidenceScope">, ProfileSlot<"faq">
+];
+export type ProfileLandingContent = {
+  locale: DisplayLocale; swipe: string; hero: FlagshipHeroCopy; chapters: ProfileChapters;
+  faq: readonly [...Three<FlagshipFaq[number]>, ...Three<FlagshipFaq[number]>, ...Pair<FlagshipFaq[number]>];
+  closing: FlagshipClosingCopy;
+};
+
+type Archetype = ProfileInterfaces["archetypes"];
+export type ArchetypeExample = Omit<ProfileExample, "scores"> & {
+  scores: AxisValues<Archetype["axes"]>;
+};
+export type ArchetypePlot = {
+  type: "archetypePlot";
+  view: "rolePreview" | "origins" | Archetype["framework"] | "caseComparison"
+    | Archetype["transform"] | "roleShift" | "roleApplications" | "toolChoice" | "careerPractice" | Archetype["ruler"] | "sourceScope";
+};
+export type ArchetypeChapter = ChapterHeading & {
+  lead: string;
+  aliases?: readonly string[];
+  blocks: readonly (CommonProfileBlock | ArchetypePlot)[];
+};
+export type ArchetypeLandingContent = {
+  locale: DisplayLocale; swipe: string; hero: FlagshipHeroCopy;
+  chapters: Thirteen<ArchetypeChapter>;
+  examples: Three<ArchetypeExample>;
+  faq: ProfileLandingContent["faq"];
+  closing: FlagshipClosingCopy;
 };

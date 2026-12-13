@@ -38,6 +38,9 @@ describe("cookie banner gate contract", () => {
     "/en/share/friendship/example/manage",
     "/zh/tests/explore/disc/take",
     "/zh/tests/disc-behavioral-style-test",
+    "/zh/tests/enneagram-personality-test-nine-types",
+    "/en/tests/enneagram-personality-test-nine-types",
+    "/zh-TW/tests/enneagram-personality-test-nine-types",
     "/zh/tests/big-five-personality-test-ocean-model",
     "/zh/tests/big-five-personality-test-ocean-model/",
     "/en/tests/big-five-personality-test-ocean-model",
@@ -69,7 +72,7 @@ describe("cookie banner gate contract", () => {
 
   const firstVisitPaths = ["zh", "en", "zh-TW"].flatMap(locale => [
     `/${locale}/tests`,
-    ...(["MBTI", "BIG5_OCEAN", "ENNEAGRAM", "RIASEC", "IQ_RAVEN", "EQ_60"] as const).map(
+    ...(["MBTI", "BIG5_OCEAN", "RIASEC", "IQ_RAVEN", "EQ_60"] as const).map(
       scale => `/${locale}/tests/${SCALE_CANONICAL_SLUG_MAP[scale]}`,
     ),
   ]).filter(path => !path.endsWith("/big-five-personality-test-ocean-model"));
