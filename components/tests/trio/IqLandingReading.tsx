@@ -1,3 +1,4 @@
+import { iqAnText } from "@/lib/iq/landingAnPreview";
 import Image from "next/image";
 import type { ReactNode } from "react";
 import Link from "next/link";
@@ -10,6 +11,7 @@ import { findHistoryPerson } from "@/lib/entertainment/global-history/people";
 import { getCoxEstimate } from "@/lib/entertainment/global-history/result-v2";
 import type { DisplayLocale } from "@/lib/i18n/locales";
 import { iqGuideSources } from "@/lib/tests/iqLandingGuide";
+import { IqScoreExplorer } from "./IqScoreExplorer";
 import styles from "./trio-landing.module.css";
 
 export const iqResultHeading = {
@@ -63,6 +65,11 @@ const scoreNotes = {
   },
 } as const;
 
+// Continuous normal model. Cut points 80, 90, 110, 120, 130. Round only after subtracting CDFs.
+// 03 分数区间与结果解读（旗舰落地页 Skill → chapters.md）。
+// 02 已解释量尺。先给读图条件，再查分，最后用 110 分区分模型百分位与同龄人排名。
+// 答案、限制、样张和计分入口常显，只有复算与来源折叠。各段按连续边界独立舍入。
+// 此处与 ranges 同为降序，先配对再整体反转，避免卡片和曲线的升序索引错位。
 const scoreShares = ["2.3%", "6.8%", "16.1%", "49.5%", "16.1%", "9.1%"] as const;
 
 const historyNotes = {
@@ -100,36 +107,65 @@ const figures = [
   { id: "rene-descartes", traditionalName: "勒內·笛卡兒" },
 ] as const;
 
-export function IqLandingReading({ locale, scoreIntro, scoreExplanations, historyIntro, historyNarrative }: {
+export function IqLandingReading({ part, locale, scoreIntro, scoreExplanations, historyIntro, historyNarrative, historyNavigation }: {
   locale: DisplayLocale;
+  part?: "score" | "history";
   scoreIntro?: ReactNode;
   scoreExplanations?: Readonly<Record<string, string>>;
   historyIntro?: ReactNode;
   historyNarrative?: ReactNode;
+  historyNavigation?: ReactNode;
 }) {
+  const t = iqAnText(locale);
   const score = scoreNotes[locale];
+  const showGuide = Boolean(scoreExplanations);
   const history = historyNotes[locale];
 
   return <>
-    <section className={styles.insight} id="iq-score-ranges" aria-labelledby="iq-score-ranges-heading">
+    {part !== "history" && <section className={styles.insight} id="iq-score-ranges" aria-labelledby="iq-score-ranges-heading">
       <div className={`${styles.wrap} ${styles.section}`}>
         {scoreIntro}
         <h2 id="iq-score-ranges-heading">{score.title}</h2>
-        <p className={styles.lead}>{score.intro}</p>
-        <p className={styles.lead}>{score.limit}</p>
-        <dl className={styles.iqScoreBands}>
+        {showGuide ? (
+          <>
+            <p className={styles.lead}>{t("以平均分 100、标准差 15 的正态模型为例，约 68% 的 IQ 分数在 85–115 之间，约 95% 在 70–130 之间。图中显示有多少分数低于所选分数，卡片列出每个区间的占比。两者都按理论分布计算，不能当作费马用户的实际排名。", "On a normal scale with mean 100 and standard deviation 15, about 68% of scores fall between 85 and 115 and 95% between 70 and 130. The chart shows the share below a score. Cards show the share within each range. Both are theoretical estimates, independent of FermatMind user results.", "以平均分 100、標準差 15 的常態模型為例，約 68% 的 IQ 分數在 85–115 之間，約 95% 在 70–130 之間。圖中顯示有多少分數低於所選分數，卡片列出每個區間的佔比。兩者都按理論分布計算，不能當作費馬使用者的實際排名。")}</p>
+            <IqScoreExplorer locale={locale} bands={score.ranges.map(([label, fallback], index) => ({
+              label, share: scoreShares[index], meaning: scoreExplanations?.[label] ?? fallback,
+            })).reverse()} />
+          </>
+        ) : (
+          <>
+            <p className={styles.lead}>{score.intro}</p>
+            <p className={styles.lead}>{score.limit}</p>
+          </>
+        )}
+        {!showGuide && <dl className={styles.iqScoreBands}>
           {score.ranges.map(([range, meaning], index) => <div key={range} data-central-band={index === 3 || undefined}>
             <dt>{range}</dt>
-            <dd className={styles.iqBandShare}>{scoreShares[index]}</dd>
+            <dd className={styles.iqBandShare}>
+              {scoreShares[index]}
+            </dd>
             <dd className={styles.iqBandMeaning}>{scoreExplanations?.[range] ?? meaning}</dd>
           </div>)}
-        </dl>
-        <a className={styles.detailLink} href={iqGuideSources.scale}>{score.source}</a>
+        </dl>}
+        {showGuide ? (
+          <div data-score-reading="">
+            <h3>{t("IQ 110 分，代表超过了 75% 的同龄人吗？", "Does an IQ of 110 put me ahead of 75% of people my age?", "IQ 110 就代表贏過 75% 的同齡者嗎？")}</h3>
+            <p><strong>{t("单看 110 分，还不能确定同龄人排名。", "A score of 110 alone can’t establish your age rank. ", "單看 110 分，還不能確定同齡排名。")}</strong>{t("在平均分为 100、标准差为 15 的正态模型中，IQ 110 分约在第 75 百分位。想知道自己与同龄人相比表现如何，可以在正式测验报告中查找对应年龄组的「百分位」（PR）。", "On a normal scale with mean 100 and SD 15, 110 is near the 75th percentile. Look for an age-specific percentile rank (PR) in a standardized report.", "在平均分為 100、標準差為 15 的常態模型中，IQ 110 分約在百分等級 75。想知道自己與同齡者相比表現如何，可以在正式測驗報告中查詢對應年齡組的「百分等級」（PR）。")}</p>
+            <p><Link href={`/${locale}/reports/samples/iq52`}>{t("费马报告样张", "The sample report", "費馬報告範例")}</Link>{t("中的 110 分来自", " shows 110 based on our ", "中的 110 分來自")}<a href="#iq52-scoring-formulas">{t("52 题计分模型", "52-item model", "52 題計分模型")}</a>{t("。费马目前没有公开的同龄人常模。读这份报告时，可以对照各题型的答对题数和总题数，看看自己在哪类任务上表现更好。", ". FermatMind has no published age norms. Check how many questions you got right out of the total for each task type.", "。費馬目前沒有公開的同齡常模。讀這份報告時，可以對照各題型的答對題數和總題數，看看自己在哪類任務上表現更好。")}</p>
+            <details>
+              <summary>{t("百分位和区间占比怎么算？查看计算方法与来源", "How percentiles and band shares are calculated", "百分等級和區間佔比怎麼算？查看計算方法與來源")}</summary>
+              <p>{t("以 110 分为例，曲线下方 110 分左侧的面积约占 74.8%，而从 110 分到不足 120 分的面积约占 16.1%。前者告诉你有多少分数低于 110，后者告诉你有多少分数落在 110–119 这一段。", "About 74.8% of the area under the curve lies below 110. About 16.1% lies from 110 up to 120. One is cumulative, the other covers just the 110–119 band.", "以 110 分為例，曲線下方 110 分左側的面積約佔 74.8%，而從 110 分到不足 120 分的面積約佔 16.1%。前者告訴你有多少分數低於 110，後者告訴你有多少分數落在 110–119 這一段。")}</p>
+              <p>{t("图中按整数标注区间，按连续分布计算面积。两端的占比也包含图外的分数。各段分别四舍五入，合计可能略高于或低于 100%。", "Labels use whole scores. Areas use the continuous distribution and include both tails beyond the plot. Rounding can make the total differ slightly from 100%.", "圖中按整數標註區間，按連續分布計算面積。兩端的佔比也包含圖外的分數。各段分別四捨五入，合計可能略高於或低於 100%。")}</p>
+              <p>{t("年龄常模、百分位与置信区间见", "For age norms, percentile ranks and confidence intervals see ", "年齡常模、百分等級與信賴區間見")}<a href="https://www.pearsonassessments.com/content/dam/school/global/clinical/us/assets/wisc-v/wisc-v-interpretive-report.pdf#page=3">{t("培生 WISC-V 报告示例（第 3 页）", "Pearson’s WISC-V sample report (p. 3)", "培生 WISC-V 報告範例（第 3 頁）")}</a>{t("。区间占比由费马按", ". FermatMind calculates band shares using ", "。區間佔比由費馬按")}<a href="https://www.itl.nist.gov/div898/handbook/eda/section3/eda3671.htm">{t("美国国家标准与技术研究院（NIST）的正态分布计算方法", "NIST’s normal distribution method", "美國國家標準與技術研究院（NIST）的常態分布計算方法")}</a>{t("推算。", ".", "推算。")}</p>
+            </details>
+          </div>
+        ) : <a className={styles.detailLink} href={iqGuideSources.scale}>{score.source}</a>}
       </div>
-    </section>
-    <section className={`${styles.wrap} ${styles.section}`} id="iq-historical-estimates" aria-labelledby="iq-historical-estimates-heading" data-paired-estimates={Boolean(historyNarrative) || undefined}>
+    </section>}
+    {part !== "score" && <section className={`${styles.wrap} ${styles.section}`} id="iq-historical-estimates" aria-labelledby="iq-historical-estimates-heading" data-paired-estimates={Boolean(historyNarrative) || undefined}>
       {historyIntro}
-      <h2 id="iq-historical-estimates-heading">{history.title}</h2>
+      <h2 id="iq-historical-estimates-heading">{historyNarrative ? t("历史名人的智商有多高？", "What were the estimated IQs of famous people?", "歷史名人的智商有多高？") : history.title}</h2>
       {historyNarrative ?? <p className={styles.lead}>{history.intro}</p>}
       <div className={styles.iqFigureGrid}>
         {figures.map(({ id, traditionalName }) => {
@@ -144,9 +180,9 @@ export function IqLandingReading({ locale, scoreIntro, scoreExplanations, histor
                 <Image src={globalHistoryPortraitPath(id)} alt="" width={96} height={96} sizes="(max-width: 740px) 72px, 96px" />
               </div>
               <h3 id={headingId}>{name}</h3>
-              {historyNarrative ? <p id={`${headingId}-estimate`} data-estimate-pair>
-                <strong>{estimate.childhood_corrected}～{estimate.youth_corrected}</strong>
-                <span>{locale === "en" ? "Cox’s two corrected estimates" : locale === "zh-TW" ? "考克斯兩階段修正估值" : "考克斯两阶段修正估值"}</span>
+              {historyNarrative ? <p id={`${headingId}-estimate`} data-cox-estimate>
+                <strong>IQ {estimate.youth_corrected}</strong>
+                <span>{t("历史估值", "Historical estimate", "歷史估值")}</span>
               </p> : <dl className={styles.iqEstimateRows}>
                 <div><dt>{history.early}</dt><dd>{estimate.childhood_corrected}</dd></div>
                 <div><dt>{history.later}</dt><dd>{estimate.youth_corrected}</dd></div>
@@ -155,7 +191,7 @@ export function IqLandingReading({ locale, scoreIntro, scoreExplanations, histor
           </article>;
         })}
       </div>
-      <Link className={styles.detailLink} href={globalHistoryAtlasPath(locale, "cox-1926")} prefetch={false}>{history.atlas}</Link>
-    </section>
+      {historyNavigation ?? <Link className={styles.detailLink} href={globalHistoryAtlasPath(locale, "cox-1926")} prefetch={false}>{history.atlas}</Link>}
+    </section>}
   </>;
 }

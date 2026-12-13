@@ -2,6 +2,13 @@ import type { EvidenceTimeline, MeasurementHierarchy } from "@/content/tests/fla
 import { ArchitectureIcon } from "./EditorialSvg";
 import styles from "./measurement-sections.module.css";
 
+/**
+ * 02 定义章（旗舰落地页 Skill → chapters.md「02 定义章的编排与选图」）。
+ * 定义先说明任务和参照。历史起点交代需求，第二段解释方法的变化，再用带出处的节点定位证据。
+ * 对照图紧接旧方法的局限，让读者看到比较对象如何改变。术语配问题，图后给单位和可核示例。
+ * 易混的量尺条件放在例子后，最后说明测量边界和本站适用范围，再进入结果解读。
+ * IQ 专页用两组独立示例，不能暗示换算。其他测评依各自的数据关系选图，不强制时间轴或正态分布。
+ */
 export function EvidenceTimelineFigure({ data }: { data: EvidenceTimeline }) {
   const comparison = data.reading?.comparison;
   return <>

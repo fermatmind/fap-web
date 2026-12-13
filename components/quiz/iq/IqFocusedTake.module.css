@@ -357,3 +357,109 @@
   background:#f8f1eb;
 }
 .loadingHintSpace { min-height:1.4rem; }
+
+/* Keep the same card and footer while each IQ52 item loads. */
+.shell[data-stable] {
+  --iq-line:#dce2eb;
+  --iq-accent:#245aff;
+  --iq-ink:#171c2b;
+  --iq-muted:#586376;
+  --iq-paper:#f5f7fc;
+  --card-height:clamp(37rem, 81svh, 41rem);
+}
+.shell[data-stable][data-inline],
+.shell[data-stable]:not([data-inline]) {
+  min-height:0;
+  box-sizing:border-box;
+  width:min(100%,52rem);
+  height:var(--card-height);
+  margin:0 auto;
+  padding:clamp(1rem,2.3vw,2rem);
+  border:1px solid var(--iq-line);
+  border-radius:1.35rem;
+  background:white;
+  box-shadow:0 12px 40px #293a5910;
+}
+.shell[data-stable]:not([data-inline]) { margin:1rem auto; }
+.shell[data-stable] .frame {
+  width:100%;
+  height:100%;
+  display:flex;
+  flex-direction:column;
+}
+.shell[data-stable] .header { margin:0 0 1rem; }
+.shell[data-stable] .header h1 { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+.shell[data-stable] .progressLine {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin:0;
+  font-size:.94rem;
+  font-variant-numeric:tabular-nums;
+  font-weight:600;
+}
+.shell[data-stable] .progressLine strong { color:inherit; font-weight:500; }
+.shell[data-stable] .progress { height:5px; margin-top:.7rem; }
+.shell[data-stable] .frame .question {
+  flex:1;
+  min-height:0;
+  grid-template-columns:minmax(0,1fr);
+  align-content:safe center;
+  gap:1rem;
+  overflow:auto;
+  animation:none;
+}
+.shell[data-stable] .question:has(> .textBoard) {
+  grid-template-rows:minmax(min-content,1fr) minmax(min-content, 19rem);
+}
+.shell[data-stable] .question:has(> .textBoard) h2 { align-self:center; }
+.shell[data-stable] .textBoard { align-content:start; }
+.shell[data-stable] .question:has(.stem) {
+  grid-template-rows:auto minmax(8rem,1fr) auto;
+}
+.shell[data-stable] .question .stem {
+  width:min(100%, 27.5rem);
+  height:100%;
+  min-height:0;
+  place-items:center;
+  grid-template-rows:minmax(0,1fr);
+  margin:0 auto;
+  background:transparent;
+  border:none;
+}
+.shell[data-stable] .stem :is(img,svg) { width:100%; height:100%; max-height:100%; object-fit:contain; }
+.shell[data-stable] .question .visualBoard {
+  display:grid;
+  grid-template-columns:repeat(6,minmax(0,1fr));
+  gap:.6rem;
+  width:min(100%,43rem);
+  margin:auto;
+}
+.shell[data-stable] .visualChoice:first-child:nth-last-child(4) { grid-column:2; }
+.shell[data-stable] .question .visualChoice {
+  aspect-ratio:1;
+  grid-template:minmax(0,1fr) / minmax(0,1fr);
+  background:#f6f8fc;
+  border-radius:.85rem;
+  overflow:hidden;
+}
+.shell[data-stable] .visualContent { min-height:0; padding:1rem .08rem .2rem; height:100%; }
+.shell[data-stable] .visualContent :is(img,svg) { width:100%; height:100%; max-height:100%; object-fit:contain; }
+.shell[data-stable] .visualShortcut { color:#43536c; border:0; background:transparent; min-width:1rem; height:1rem; }
+.shell[data-stable] .question .visualChoice:is(:hover,[data-selected=true]),
+.shell[data-stable] .textChoice:is(:hover:enabled,[aria-checked=true]) { background:#edf3ff; border-color:var(--iq-accent); }
+.shell[data-stable] .visualChoice[data-selected=true]::after { background:var(--iq-accent); }
+.shell[data-stable] .inlineHint { font-size:.94rem; line-height:1.55; }
+.shell[data-stable] .actions { margin-top:1rem; }
+.shell[data-stable] .textBoard { width:min(100%,39rem); margin-inline:auto; }
+@media (max-width:690px) {
+  .shell[data-stable] { --card-height:clamp(35rem, 78svh, 39rem); }
+  .shell[data-stable] .question .visualBoard { grid-template-columns:repeat(3,minmax(0,1fr)); width:min(100%,21.5rem); gap:.5rem; }
+  .shell[data-stable] .question:has(.stem) { grid-template-rows:auto minmax(5.5rem,1fr) auto; }
+  .shell[data-stable] .question .visualChoice { max-height:15svh; width:100%; }
+  .shell[data-stable] .visualChoice:first-child:nth-last-child(4) { grid-column:auto; }
+  .shell[data-stable] .visualBoard:has(:first-child:nth-last-child(4)) .visualChoice { aspect-ratio:1.16; max-height:13svh; }
+  .shell[data-stable] .question .visualBoard:has(:first-child:nth-last-child(4)) { grid-template-columns:repeat(2,minmax(0,1fr)); width:min(66%,14.15rem); }
+  .shell[data-stable] .frame .question { gap:.7rem; }
+  .shell[data-stable] .inlineHint,.shell[data-stable] .progressLine { font-size:.85rem; }
+}

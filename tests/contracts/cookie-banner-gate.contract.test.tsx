@@ -77,10 +77,11 @@ describe("cookie banner gate contract", () => {
     ),
   ]).filter(path => !path.endsWith("/big-five-personality-test-ocean-model"));
 
-  it.each(firstVisitPaths)("offers analytics consent on the first visit to %s", async pathname => {
+  it.each(firstVisitPaths)("keeps the consent prompt off %s", async pathname => {
     route.pathname = pathname;
     render(<LocaleProvider locale="zh"><CookieBanner /></LocaleProvider>);
-    expect(await screen.findByTestId("cookie-banner-decline")).toBeVisible();
+    expect(screen.queryByTestId("cookie-banner-decline")).toBeNull();
+    expect(window.localStorage.getItem(CONSENT_KEY)).toBeNull();
   });
 
   it.each(["granted", "denied"])("keeps a stored %s choice across eligible locales", async analytics => {

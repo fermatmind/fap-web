@@ -734,7 +734,7 @@ export async function generateMetadata({
     hasCtaBundle: false,
   });
 
-  const title = iqFiveMetadataPreview ? "免费在线智商测试（IQ）52 题｜费马测试" : iqCopy ? `${iqCopy.title}｜${iqCopy.brand}` :
+  const title = iqFiveMetadataPreview ? "免费在线智商测试（IQ）52 题｜费马测试" : iqCopy ? iqCopy.title :
     localProfile?.seoTitle
     || trioDetailCopy?.seoTitle
     || assessmentLandingUi?.seoTitle

@@ -17,13 +17,15 @@ export function IqFocusedTake({ locale, total, current, answered, prompt, artwor
   const text = (zh: string, tw: string, en: string) => locale === "en" ? en : locale === "zh-TW" ? tw : zh;
   const saveNote = text("进度保存在此设备", "進度儲存在此裝置", "Progress is saved on this device");
   const simple = inline && editorial;
+  const stable = locale === "zh" && (editorial || !inline);
   const Title = inline ? "h3" : "h1";
-  return <section className={styles.shell} data-inline={inline || undefined} data-editorial={editorial || undefined} aria-labelledby={simple ? "iq-take-prompt" : "iq-take-title"}>
+  return <section className={styles.shell} data-stable={stable || undefined} data-inline={inline || undefined} data-editorial={editorial || undefined} aria-labelledby={simple ? "iq-take-prompt" : "iq-take-title"}>
     <div className={styles.frame}>
-      {!simple && <header className={styles.header}>
-        <Title id="iq-take-title">{text("智商测试", "智商測驗", "IQ Test")}</Title>
+      {(!simple || stable) && <header className={styles.header}>
+        {!simple && <Title id="iq-take-title">{text("智商测试", "智商測驗", "IQ Test")}</Title>}
         <div className={styles.progressLine}>
-          <strong aria-live="polite">{text(`第 ${current} 题 / 共 ${total} 题`, `第 ${current} 題 / 共 ${total} 題`, `Question ${current} / ${total}`)}</strong>
+          <strong aria-live="polite">{stable ? `第 ${current} 题，共 ${total} 题` : text(`第 ${current} 题 / 共 ${total} 题`, `第 ${current} 題 / 共 ${total} 題`, `Question ${current} / ${total}`)}</strong>
+          {stable && <span>{Math.round(answered * 100 / total)}%</span>}
         </div>
         <progress className={styles.progress} value={answered} max={total}
           aria-label={text("已答题进度", "已答題進度", "Answered questions")} />
@@ -32,7 +34,7 @@ export function IqFocusedTake({ locale, total, current, answered, prompt, artwor
         <h2 id="iq-take-prompt">{prompt}</h2>
         {artwork}
         {children}
-        {simple && <p className={styles.inlineHint}>{text("选一个答案继续", "選一個答案繼續", "Choose an answer to continue")}</p>}
+        {simple && <p className={styles.inlineHint}>{text("观察图形的变化规律，选出能补全图案的一项。", "選一個答案繼續", "Choose an answer to continue")}</p>}
       </article>
       {actions && <div className={styles.actions}>
         {actions}
@@ -42,9 +44,9 @@ export function IqFocusedTake({ locale, total, current, answered, prompt, artwor
   </section>;
 }
 
-export function IqInlineQuestionLoading({ locale = "zh" }: { locale?: DisplayLocale } = {}) {
-  return <div className={styles.shell} data-inline data-editorial role="status"
-    data-testid="iq-inline-question-loading">
+export function IqInlineQuestionLoading({ locale = "zh", inline = true, editorial = true }: { locale?: DisplayLocale; inline?: boolean; editorial?: boolean } = {}) {
+  return <div className={styles.shell} data-stable={locale === "zh" || undefined} data-inline={inline || undefined} data-editorial={editorial || undefined} role="status"
+    data-testid={inline ? "iq-inline-question-loading" : "iq-take-loading-state"}>
     <div className={styles.frame}>
       <div className={styles.question}>
         <p className={styles.loadingLabel}>{locale === "en" ? "Loading the question…" : locale === "zh-TW" ? "正在載入題目…" : "正在加载题目…"}</p>

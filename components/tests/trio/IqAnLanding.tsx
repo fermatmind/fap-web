@@ -1,13 +1,23 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { ArrowDown, ArrowRight, BookOpenText, Check, ChartNoAxesColumnIncreasing, Puzzle } from "lucide-react";
-import { iqAnMetadataCopy, iqAnNavigation, localizedIqAnScoreExplanations, iqAnTechnicalCopy, iqAnText, localizedIqAnFaq, type IqAnLocale, type IqAnText } from "@/lib/iq/landingAnPreview";
-import { iqFiveReferenceRows, iqFivePreviewLinks } from "@/lib/iq/landingFivePreview";
-import { iqGuideSources, iqSocieties } from "@/lib/tests/iqLandingGuide";
+import { globalHistoryAtlasPath } from "@/lib/entertainment/global-history/config";
+import { LibraryBig, Shapes, ChartSpline, Timer, Award, Microscope, ArrowRight, BadgeCheck, ClipboardList, BookOpenText, Check, ChartNoAxesColumnIncreasing, Puzzle } from "lucide-react";
+import { iqAnNavigation, localizedIqAnScoreExplanations, iqAnText, localizedIqAnFaq, type IqAnLocale, type IqAnText } from "@/lib/iq/landingAnPreview";
+import { iqFiveReferenceRows } from "@/lib/iq/landingFivePreview";
+import { iqGuideSources } from "@/lib/tests/iqLandingGuide";
 import { buildIqMixed52Example } from "@/lib/iq/resultPreviewSamples";
 import { buildIqResultPresentation } from "@/lib/iq/presentation";
+import { IqDistribution } from "./IqReadingCharts";
+import { IqClassicTests } from "./IqClassicTests";
+import { IqReportPairs } from "./IqReportPairs";
+import { IqCareerChart } from "./IqCareerChart";
+import { IqAbilityMap } from "./IqAbilityMap";
+import { IqTaskProfile } from "./IqTaskProfile";
+import { IqAccuracyExample } from "./IqAccuracyExample";
+import { IqPracticePattern } from "./IqPracticePattern";
 import { IqInlineStart } from "./IqInlineStart";
 import { IqLandingReading } from "./IqLandingReading";
+import { IqSampleFigure } from "../flagship/sections/IqSampleFigure";
 import styles from "./iq-an-landing.module.css";
 
 const scoreShares = (t: IqAnText) => [
@@ -25,38 +35,11 @@ const historyTimeline = (t: IqAnText) => [
   ["1939", t("大卫·韦克斯勒", "David Wechsler", "大衛・魏克斯勒"), t("发布韦克斯勒—贝尔维尤成人智力量表。", "Published the Wechsler–Bellevue Intelligence Scale for adults.", "發表供成人使用的魏氏－貝爾維尤智力量表。")],
   [t("当代", "Today", "現今"), t("多维认知评估", "Multidomain assessment", "多面向認知評估"), t("综合测验可同时报告总分和不同能力分项。", "Broad batteries can report an overall score and separate domain scores.", "綜合量表可同時提供總分與各能力分項。")],
 ] as const;
-const sample = buildIqResultPresentation({ locale: "zh", reportData: buildIqMixed52Example(), resultData: null, locked: false });
-const sampleAccuracy = sample.percentCorrect?.toFixed(1);
+const getSample = (locale: IqAnLocale) => buildIqResultPresentation({ locale: locale === "en" ? "en" : "zh", reportData: buildIqMixed52Example(), resultData: null, locked: false });
+
 // Matches the published v1.1 report sample in the scoring release.
 const scoringSample = { version: "iq52-irt-v1.1", score: 110, interval: "100–119" } as const;
-const chartPoints = Array.from({ length: 97 }, (_, i) => {
-  const z = (i - 48) / 16;
-  return [26 + i * 5, 169 - 135 * Math.exp(-(z * z) / 2)];
-});
-const curve = chartPoints.map(([x,y], i) => `${i ? "L" : "M"}${x.toFixed(1)} ${y.toFixed(1)}`).join(" ");
 const diagramSource = "https://www.personality-project.org/revelle/publications/condon.icar.14.pdf";
-const revisedValidity = "https://pubmed.ncbi.nlm.nih.gov/34968080/";
-const originalValidity = "https://doi.org/10.1037/0033-2909.124.2.262";
-
-function Bell({ t, compact = false, tails = false }: { t: IqAnText; compact?: boolean; tails?: boolean }) {
-  const labels = tails ? [[429,"98"],[454,"99"],[510,"99.9"]] as const : [];
-  return <figure className={styles.bell}>
-    {compact && <p className={styles.bellScale} aria-hidden="true">{t("均值 100 · 标准差 15", "Mean 100 · SD 15", "平均數 100・標準差 15")}</p>}
-    <svg viewBox="0 0 532 215" role="img" aria-label={tails ? t("理论正态分布与三个协会的百分位位置示意", "Theoretical normal curve with percentile markers for three societies", "理論常態分佈與三個高智商組織的百分等級門檻") : t("均值 100、标准差 15 的理论正态分布", "Theoretical normal distribution with mean 100 and standard deviation 15", "平均數 100、標準差 15 的理論常態分佈")}>
-      {[26,106,186,266,346,426,506].map((x,i) => <g key={x}>
-        <line x1={x} y1="24" x2={x} y2="169" className={styles.gridline} />
-        <text x={x} y="195" textAnchor="middle">{55+i*15}</text>
-      </g>)}
-      <path d={curve + " L506 170 L26 170 Z"} className={styles.area} />
-      <path d={curve} className={styles.curve} />
-      <path d="M26 169H506" className={styles.axis} />
-      {tails ? labels.map(([x,p],i) => <g key={p}><line x1={x} x2={x} y1={25+i*27} y2="168" className={styles.marker}/><text x={x-5} y={20+i*27} textAnchor="end">{p} {t("百分位", " percentile", " 百分等級")}</text></g>)
-        : <g className={compact ? styles.cursor : undefined}><circle cx="266" cy="34" r="9" className={styles.dot} /><line x1="266" x2="266" y1="44" y2="166" className={styles.marker} /></g>}
-    </svg>
-    {!compact && <figcaption>{tails ? t("十分靠近的尾部区域，对应不同百分位门槛。", "These percentile thresholds are close together in the upper tail.", "三個百分等級門檻都位於分佈的高分尾端。") : t("理论量尺 · 均值 100 · 标准差 15", "Theoretical scale · mean 100 · SD 15", "理論量尺・平均數 100・標準差 15")}</figcaption>}
-  </figure>;
-}
-
 function Section({ id, question, title, lead, tone, children }: {
   id: string; question: string; title: string; lead?: string; tone?: "warm" | "dark"; children: ReactNode;
 }) {
@@ -68,94 +51,95 @@ function Section({ id, question, title, lead, tone, children }: {
   </section>;
 }
 
-const comparisonRows = (t: IqAnText) => [
-  [t("主要用途", "Purpose", "主要用途"), t("练习、复盘本次推理", "Practise and review this attempt", "練習推理、回顧本次作答"), t("判断是否符合入会条件", "Check eligibility for membership", "確認是否符合入會資格"), t("回答具体评估问题", "Answer a specific assessment question", "釐清具體的評估問題")],
-  [t("施测方式", "Administration", "施測方式"), t("在浏览器自行作答", "Take it in your browser", "自行在瀏覽器作答"), t("参加认可且受监督的测验", "Take an accepted, supervised test", "參加認可且受監督的測驗"), t("合资格人员个别施测", "Individual assessment by a qualified practitioner", "由合格專業人員個別施測")],
-  [t("时长安排", "Time", "所需時間"), t("约 30 分钟，全卷不限时", "Allow about 30 minutes, with no overall time limit", "建議預留約 30 分鐘，全卷不限時"), t("按当地分会规定", "Set by the local chapter", "依當地分會規定"), t("按选用量表及评估范围", "Depends on the instruments and scope", "依量表與評估範圍而定")],
-  [t("免费可见", "What is free", "免費可看內容"), t("答对题数和正确率", "Number correct and accuracy", "答對題數與答對率"), t("由当地分会说明", "Ask the local chapter", "請洽當地分會"), t("由评估机构说明", "Ask the assessment provider", "請洽評估機構")],
-  [t("成绩解释", "How to read the score", "如何解讀成績"), t("读取本次答题及各题型表现", "Review performance by question type", "回顧本次作答與各題型表現"), t("按认可量尺核对资格", "Check qualifying scores for the accepted scale", "依認可量尺核對門檻"), t("结合常模、误差与观察", "Consider norms, measurement error and observations", "綜合常模、測量誤差與觀察結果")],
-  [t("入会用途", "Membership use", "入會用途"), t("仅作线上练习", "Online practice", "線上推理練習"), t("可用于门萨资格判定", "Can establish Mensa eligibility", "可用於判定門薩入會資格"), t("仅在成绩获分会认可时适用", "Applies if the chapter accepts the result", "須由分會認可該成績")],
-  [t("临床用途", "Clinical use", "臨床用途"), t("用于推理练习与复盘", "Reasoning practice and review", "推理練習與作答回顧"), t("服务于入会评估", "Membership assessment", "入會評估"), t("可按具体问题进行专业评估", "Can address specific professional assessment needs", "可依具體需求進行專業評估")],
-  [t("如何开始", "How to start", "如何開始"), t("免注册直接作答", "Start without an account", "免註冊即可開始作答"), t("查当地分会的报名方式", "Check how to apply with the local chapter", "向當地分會查詢報名方式"), t("预约并说明评估问题", "Book an appointment and explain the concern", "預約並說明希望釐清的問題")],
-];
+function AgeRatioChart({ locale }: { locale: IqAnLocale }) {
+  const t = iqAnText(locale);
+  return (
+    <svg className={styles.ageRatio} viewBox="0 0 600 238" role="img" aria-label={t("心理年龄 12 岁，实际年龄 10 岁，二者之比为 12 除以 10", "A mental age of 12 divided by an actual age of 10 gives a ratio of 1.2", "心理年齡 12 歲，實際年齡 10 歲，二者之比為 12 除以 10")}>
+      <defs>
+        <linearGradient id="iq-age-bar">
+          <stop stopColor="#245aff" /><stop offset="1" stopColor="#8252eb" />
+        </linearGradient>
+      </defs>
+      {[t("实际年龄", "Actual age", "實際年齡"), t("心理年龄", "Mental age", "心理年齡")].map((label, i) => (
+        <g key={label} transform={`translate(24 ${50 + i * 110})`}>
+          <text fill="#465573">{label}</text>
+          <text x={440 + i * 88} textAnchor="end" fill={i ? "#244de1" : "#465573"} fontWeight="650">{i ? 12 : 10} {t("岁", "years", "歲")}</text>
+          <rect y="19" width="528" height="16" rx="8" fill="#e8edfa" />
+          <rect y="19" width={440 + i * 88} height="16" rx="8" fill={i ? "url(#iq-age-bar)" : "#8da9fa"} />
+        </g>
+      ))}
+    </svg>
+  );
+}
 
 export function IqAnLanding({ takeHref, locale }: { takeHref: string | null; locale: IqAnLocale }) {
   const t = iqAnText(locale);
   const samplePath = `/${locale}/reports/samples/iq52`;
   const navigation = iqAnNavigation(locale);
   const headings = Object.fromEntries(navigation.map(({ id, question }) => [id, question]));
-  const technical = iqAnTechnicalCopy(locale);
-  const metadata = iqAnMetadataCopy(locale);
   const privacyPath = `/${locale}/privacy`;
   const score = scoringSample.score;
-  const scoreZ = (score - 100) / 15;
-  const markerX = 26 + (score - 55) * 480 / 90;
-  const markerY = 169 - 135 * Math.exp(-(scoreZ ** 2) / 2);
   const destination = takeHref ? `${takeHref}${takeHref.includes("?") ? "&" : "?"}skin=iq-an` : null;
-  const start = destination ? <a className={styles.cta} href="#take-the-test">{t("免费开始 52 题", "Start the free 52-question test", "免費開始 52 題")} <ArrowDown size={18} aria-hidden /></a> : null;
+  const renderStart = (label = t("免费开始测试", "Start the free 52-question test", "免費開始 52 題")) => destination ? <a className={styles.cta} href="#take-the-test">{label} {<ArrowRight size={19} strokeWidth={2.2} aria-hidden />}</a> : null;
+  const history = <IqLandingReading part="history" locale={locale}
+      historyNavigation=<IqTopics locale={locale} />
+      historyIntro={<p className={styles.sectionQuestion}>{headings["iq-historical-estimates"]}</p>}
+      historyNarrative={<>
+        <p>{t("牛顿和达·芬奇没有参加过现代智商测试。根据凯瑟琳·考克斯 1926 年对传记资料的研究，", "Newton and Leonardo da Vinci never took modern IQ tests. In her 1926 study of biographical records, Catharine Cox ", "牛頓和達文西沒有參加過現代智力測驗。根據凱瑟琳·考克斯 1926 年對傳記資料的研究，")}<strong>{t("牛顿的智商估值为 190，达·芬奇为 180。", "estimated Newton’s IQ at 190 and Leonardo’s at 180.", "牛頓的智商估值為 190，達文西為 180。")}</strong></p>
+        <p>{t("下列 8 位人物均采用考克斯纳入 17 至 26 岁经历后的修正估值。这些数字无法与现代 IQ 测验成绩直接比较。点击人物可查看两阶段估值和史料出处。", "These eight estimates include evidence from ages 17–26. They cannot be compared directly with modern scores. Select a portrait to see both estimates and the historical sources.", "下列 8 位人物均採用考克斯納入 17 至 26 歲經歷後的修正估值。這些數字無法與現代 IQ 測驗成績直接比較。點選人物可查看兩階段估值和史料出處。")}</p>
+      </>} />;
+  const start = renderStart();
   return <div className={styles.page} data-iq-an-preview={locale}>
     <header className={styles.hero} id="choose-version">
       <div className={styles.wrap}>
-        <nav aria-label={t("面包屑", "Breadcrumb", "目前位置")}><Link href={`/${locale}`}>{t("首页", "Home", "首頁")}</Link><span>/</span><Link href={`/${locale}/tests`}>{t("测试", "Tests", "測驗")}</Link><span>/</span><span aria-current="page">{t("智商测试", "IQ Test", "智力測驗")}</span></nav>
+        <nav aria-label={t("面包屑", "Breadcrumb", "目前位置")}><Link href={`/${locale}`}>{t("首页", "Home", "首頁")}</Link><span>/</span><Link href={`/${locale}/tests`}>{t("测试", "Tests", "測驗")} </Link><span>/</span><span aria-current="page">{t("智商测试", "IQ Test", "智力測驗")}</span></nav>
         <div className={styles.heroGrid}>
           <div>
-            <h1>{t("免费在线", "Free Online", "免費線上")}<span>{t("智商测试（IQ）", "IQ Test", "智力測驗（IQ）")}</span></h1>
-            <p className={styles.heroIntro}>{metadata.summary}</p>
-            {start}
-            <div className={styles.trust}><span><Check size={15} />{t("免注册", "No account required", "免註冊")}</span><span><Check size={15} />{t("全卷不限时", "No overall time limit", "全卷不限時")}</span><span><Check size={15} />{t("免费基础结果", "Free basic results", "免費查看基本結果")}</span></div>
+              <h1 className={styles.iqHeadline}>{t("免费在线智商测试", "Free Online IQ Test", "免費線上智力測驗")}<span>{t("你的", "What’s your ", "你的 ")} <em>IQ</em> {t("分数是多少？", " score?", " 分數是多少？")}</span></h1>
+              <p className={styles.heroIntro}>{t("通过 52 道原创题目，探索你在图形规律、空间想象、逻辑推理、工作记忆等", "Explore visual patterns, spatial reasoning, logic and working memory across 52 original questions covering ", "透過 52 道原創試題，了解自己在圖形規律、空間想像、邏輯推理、工作記憶等 ")} <strong>{t("8 类认知任务", "eight cognitive skills", "8 類認知任務")}</strong>{t("中的表现。交卷后免费查看答对题数和正确率，完整报告按次选购。", ". See how many you got right and your percentage score for free. The full report is available as a one-time purchase.", "的表現。交卷後免費查看答對題數與答對率，完整報告可另行單次購買。")}</p>
+              <div className={styles.iqActions}>{renderStart(t("免费开始 52 题测试", "Start the free 52-question test", "免費開始作答（52 題）"))}<Link href={samplePath}>{t("查看报告样张", "View sample report", "查看報告範例")} <ArrowRight size={17} aria-hidden /></Link></div>
+            <div className={styles.trust}>
+              <span><Check size={15} aria-hidden />{t("免费基础报告", "Free basic report", "免費基本報告")}</span>
+              <span><Check size={15} aria-hidden />{t("约 30 分钟", "About 30 minutes", "約 30 分鐘")}</span>
+              <span><Check size={15} aria-hidden />{t("免注册", "No sign-up", "免註冊")}</span>
+            </div>
           </div>
           <aside className={styles.reportReference} id="scored-report-example" aria-label={t("结果报告预览", "Sample report preview", "測驗報告預覽")}>
-            <Link href={samplePath}>
-              <div className={styles.heroReportCard}>
-                <header><strong>{t("你的 IQ 分数", "Your IQ Score", "你的 IQ 分數")}</strong></header>
-                <strong className={styles.heroReportScore}>{score}</strong>
-                <svg viewBox="0 20 532 175" aria-hidden="true" focusable="false">
-                  <path d={curve + " L506 169 L26 169 Z"} className={styles.area} />
-                  <path d={curve} className={styles.curve} />
-                  <path d="M26 169H506" className={styles.axis} />
-                  <line x1={markerX} x2={markerX} y1={markerY} y2="169" className={styles.heroScoreMarker} />
-                  <circle cx={markerX} cy={markerY} r="6" className={styles.dot} />
-                  {[70, 85, 100, 115, 130].map(value => (
-                    <text key={value} x={26 + (value - 55) * 480 / 90} y="191" textAnchor="middle">{value}</text>
-                  ))}
-                </svg>
-              </div>
-              <span>{t("查看 52 题报告样张", "View the 52-question sample report", "查看 52 題報告範例")} <ArrowRight size={16} aria-hidden /></span>
-            </Link>
+            <IqSampleFigure locale={locale} score={score} />
           </aside>
         </div>
       </div>
     </header>
 
     <section className={styles.starter} id="take-the-test" aria-label={t("首页作答区", "Questions on this page", "網頁作答區")}>
-      {destination ? <>
+      {destination ? (
         <IqInlineStart takeHref={destination} locale={locale} editorial />
-        <a className={styles.starterFallback} href={destination}>{t("打开专注答题页", "Open the dedicated test page", "開啟專心作答頁")}</a>
-      </> : <p role="status">{t("作答入口暂不可用。", "The test is temporarily unavailable.", "目前無法開始作答。")}</p>}
+      ) : <p role="status">{t("作答入口暂不可用。", "The test is temporarily unavailable.", "目前無法開始作答。")}</p>}
     </section>
 
     <nav className={styles.toc} aria-label={t("本页导览", "On this page", "本頁導覽")}>
-      <strong>{t("本页导览", "On this page", "本頁導覽")} <span>{t("14 个章节", "14 sections", "14 個章節")}</span></strong>
+      <strong>{t("本页导览", "On this page", "本頁導覽")} <span>{t(`${navigation.length} 个章节`, `${navigation.length} sections`, `${navigation.length} 個章節`)}</span></strong>
       <ol>{navigation.map(({id,label}) => <li key={id}><a href={`#${id}`}>{label}</a></li>)}</ol>
     </nav>
 
     <Section id="why-take" question={headings["why-take"]} title={t("智商测试能告诉你什么？", "What can an IQ test tell you?", "智力測驗能告訴你什麼？")}>
       <div className={styles.split}>
         <div className={styles.whyCopy}>
-          <p className={styles.whyLead}>{t("线上推理任务能帮助你回看一次作答。标准化智力测验则会把表现与适用常模比较，两种结果各有自己的读法。", "Online reasoning tasks help you review one attempt. A standardized intelligence test compares performance against applicable norms. Each result calls for its own interpretation.", "線上推理題能幫你回顧這次作答。標準化智力測驗則會把表現和適用的常模比較，兩種結果有各自的解讀方式。")}</p>
-          <p>{t("费马 52 题包含五组核心推理题与三组补充任务。交卷后先看答对题数和正确率。比如样张答对 34 题，正确率约为 65.4%，这个百分比表示做对的题目占比。", "FermatMind’s 52 questions include five core reasoning groups and three supplementary task groups. Start with the number correct and accuracy. In the sample, 34 correct answers give about 65.4% accuracy. That is the share of questions answered correctly. ", "費馬 52 題包含五組核心推理題與三組補充作業。交卷後可先看答對題數與答對率。範例答對 34 題，答對率約為 65.4%，也就是答對題目所占的比例。")}<a href="#how-iq-is-scaled">{t("百分位", "A percentile rank", "百分等級")}</a>{t("则需要指定参照分布，表示分数在其中的位置。", " requires a reference distribution and describes where the score falls within it.", "則需要指定參照分佈，才能說明分數在其中的位置。")}</p>
-          <p>{t("分题型回看时，先把正确率和题量放在一起读。比如 4 题中答对 2 题和 8 题中答对 4 题都是 50%，但前者多答对一题，比例就会变化 25 个百分点。", "Read accuracy alongside the number of questions. Two correct out of four and four out of eight both give 50%, but one extra correct answer in the first group changes its accuracy by 25 percentage points.", "分題型回顧時，請把答對率和題數一起看。答對 2／4 題和 4／8 題都是 50%，但在四題的那一組，多答對一題就會增加 25 個百分點。")}</p>
-          <ul className={styles.checks}>
-            <li><Check size={16} aria-hidden /><span><strong>{t("先读总成绩。", "Start with your overall result. ", "先看整體結果。")}</strong>{t("用答对题数和正确率回顾这一次作答。", "Use number correct and accuracy to review this attempt.", "用答對題數和答對率回顧這次表現。")}</span></li>
-            <li><Check size={16} aria-hidden /><span><strong>{t("再看具体题型。", "Then look at individual question types. ", "再看各題型。")}</strong>{t("把答对题数和题量一起读，找出想复盘的题组。", "Read the number correct alongside the total to choose what to review.", "一起看答對題數與總題數，再挑出想回顧的題型。")}</span></li>
-            <li><Check size={16} aria-hidden /><span><strong>{t("尝试一种解题策略。", "Try a specific strategy. ", "試試一種具體的解題方法。")}</strong>{t("例如复盘图形题时，先验证旋转，再检查是否存在镜像。", "For a visual task, test rotation first and then check for reflection.", "例如回顧圖形題時，先試旋轉，再檢查是否有鏡射。")}</span></li>
-            <li><Check size={16} aria-hidden /><span><a href={samplePath}>{t("查看 52 题报告样张", "View the 52-question sample report", "查看 52 題報告範例")}</a>{t("，了解分项结果与设计参考分怎么读。", " to see how to read the breakdown and the reference score.", "，看看如何解讀分項結果及參考分數。")}</span></li>
-          </ul>
+          {<>
+            <p>{t("智商测试用一个", "An", "智力測驗用一個")} <strong>{t("IQ 分数", "IQ score", "IQ 分數")}</strong>{t("概括你在多项认知任务中的整体表现。费马根据你在 52 道题上的作答估算这个分数。图中的曲线展示了 IQ 分数的理论分布，可以帮你看出自己的分数离平均值 100 有多远。", " summarizes performance across several cognitive tasks. FermatMind estimates yours from your answers to 52 questions. The curve shows how far a score lies from the theoretical mean of 100.", "概括你在多項認知任務中的整體表現。費馬根據你在 52 道題上的作答估算這個分數。圖中的曲線展示了 IQ 分數的理論分布，能看出你的分數與平均數 100 相差多少。")}</p>
+            <p>{t("即使 IQ 分数相同，两个人解决问题的方式也可能很不同。一个人擅长在脑海中旋转图形，另一个人更容易从一串数字中发现规律。把", "Two people with the same score may solve problems differently. One might rotate shapes with ease while the other spots number patterns. Compare ", "即使 IQ 分數相同，兩個人解決問題的方式也可能很不同。一個人擅長在腦海中旋轉圖形，另一個人更容易從一串數字中發現規律。把")}<strong>{t("八类任务的表现", "all eight task types", "八類任務的表現")}</strong>{t("放在一起看，你就能找出这次测试中自己最拿手的题型。", " to see where you did best on this test.", "放在一起看，你就能找出這次測驗中自己最拿手的題型。")}</p>
+            <ul className={styles.checks}>
+              <li><Check size={17} aria-hidden /><span><strong>{t("免费查看本次成绩。", "Get your basic results free. ", "免費查看本次成績。")}</strong>{t("无需注册，完成 52 道题后即可免费查看答对题数和整卷正确率。", "Complete all 52 questions without an account to see how many you got right and your overall accuracy. ", "無需註冊，完成 52 道題後即可免費查看答對題數和整卷答對率。")}<a href="#how-it-works">{t("查看测试流程", "How it works", "查看測驗流程")}</a></span></li>
+              <li><Check size={17} aria-hidden /><span><strong>{t("了解自己的 IQ 处在哪个分数段。", "Find your IQ range. ", "了解自己的 IQ 處在哪個分數區間。")}</strong>{t("完整报告提供 IQ 分数和估算区间。对照", "The full report includes an estimated score and interval. Use the ", "完整報告提供 IQ 分數和估計區間。對照")}<a href="#iq-score-ranges">{t("分数区间表", "IQ range chart", "分數區間表")}</a>{t("，你可以看到自己的得分与平均水平相差多少。", " to see how far your score is from the mean.", "，你可以看到自己的得分與平均水準相差多少。")}</span></li>
+              <li><Check size={17} aria-hidden /><span><strong>{t("发现自己的推理强项。", "Spot your reasoning strengths. ", "發現自己的推理強項。")}</strong>{t("完整报告按题型列出答对题数和正确率。对比", "The full report breaks down correct answers and accuracy by task. Compare ", "完整報告按題型列出答對題數和答對率。對比")}<a href="#why-us">{t("八类任务的分项结果", "your eight results", "八類任務的分項結果")}</a>{t("，看看你在图形、数字和语言推理中哪一项表现更突出。", " to see whether visual, numerical or verbal problems came more naturally.", "，看看你在圖形、數字和語文推理中哪一項表現更突出。")}</span></li>
+              <li><Check size={17} aria-hidden /><span><strong>{t("找到下一步的练习方向。", "Choose what to practice. ", "找到下一步的練習方向。")}</strong>{t("如果图形规律题答得好，空间题却常出错，下次可以专门练习在脑海中旋转或翻转图形。", "If you spot patterns easily but miss spatial items, try rotating or reflecting shapes in your head. ", "如果圖形規律題答得好，空間題卻常出錯，下次可以專門練習在腦海中旋轉或翻轉圖形。")}<a href={samplePath}>{t("查看完整报告样张", "Explore the sample report", "查看完整報告範例")} </a></span></li>
+            </ul>
+          </>}
         </div>
         <div className={`${styles.instrument} ${styles.whyInstrument}`}>
           <h3 className={styles.instrumentHeading}>{t("IQ 分数通常落在哪个区间？", "Where do IQ scores usually fall?", "IQ 分數通常落在哪裡？")}</h3>
-          <Bell t={t} compact />
-          <dl className={styles.bands} aria-label={t("各分数区间的理论占比", "Theoretical share in each score band", "各分數帶在理論分佈中所占的比例")}>
+          <IqDistribution locale={locale} mode="bands" />
+          <dl className={styles.bands} aria-label={t("各分数区间的理论占比", "Theoretical share in each score band", "各分數帶在理論分布中所占的比例")}>
             {scoreShares(t).map(([label, share]) => <div className={styles.band} data-middle={share === 68.3 || undefined} key={label}>
               <dt>{label}</dt>
               <dd>
@@ -168,12 +152,13 @@ export function IqAnLanding({ takeHref, locale }: { takeHref: string | null; loc
       </div>
     </Section>
 
+    {/* 02 · 旗舰 Skill chapters.md。先定义任务与参照，交代历史需求和智商名称的由来，再用时间轴定位出处。 */}
     <Section id="what-is-an-iq-test" question={headings["what-is-an-iq-test"]} title={t("什么是 IQ 测试？", "What is an IQ test?", "什麼是 IQ 智力測驗？")}
-      lead={t("IQ 是智力商数。标准化 IQ 测验按照统一的指示和计分规则施测，再用适用常模解释成绩。常模提供一个参照，例如同龄人在同一量表上的分数分布。综合量表会用不同任务观察不同能力，比如解释两个词的共同点、根据图形推断缺失的一格，或把听到的数字倒序复述。总分概括这些任务上的整体表现，分项得分则帮助区分具体表现。", "IQ stands for intelligence quotient. A standardized test uses consistent instructions and scoring rules, then interprets performance against appropriate norms, such as scores from the same age group on that instrument. A battery can ask you to explain how two words are alike, complete a visual pattern or repeat digits in reverse. The overall score summarizes performance, while subtest scores give a more detailed view.", "IQ 是智力商數。標準化智力測驗依統一指示與計分規則施測，再以適用的常模解讀表現，例如與同齡者在同一量表上的成績比較。綜合量表可能請你說出兩個詞的共通點、補出圖形缺少的一格，或把聽到的數字倒著唸。總分概括整體表現，分項分數則提供較細的線索。")}>
+      lead={t("IQ 是 Intelligence Quotient 的缩写，中文称为智商。标准化智力测验通过找出图形规律、解释词语之间的联系、倒序复述数字等任务，评估推理和工作记忆等能力。把你的表现与同龄人的常模比较，就能看出你在这些任务上的整体表现处于什么水平。", "IQ stands for intelligence quotient. A standardized test uses consistent instructions and scoring rules, then interprets performance against appropriate norms, such as scores from the same age group on that instrument. A battery can ask you to explain how two words are alike, complete a visual pattern or repeat digits in reverse. The overall score summarizes performance, while subtest scores give a more detailed view.", "IQ 是智力商數。標準化智力測驗依統一指示與計分規則施測，再以適用的常模解讀表現，例如與同齡者在同一量表上的成績比較。綜合量表可能請你說出兩個詞的共通點、補出圖形缺少的一格，或把聽到的數字倒著唸。總分概括整體表現，分項分數則提供較細的線索。")}>
       <div className={styles.iqBasics}>
-        <h3 id="iq-history-title">{t("智力测验是怎么发展起来的？", "How did intelligence testing develop?", "智力測驗是如何發展的？")}</h3>
-        <p>{t("1905 年，比奈与西蒙发表早期量表，是为了帮助识别哪些儿童需要额外的教学支持。量表把难度不同的短任务排在一起，包括判断两条线哪条更长、复述刚听到的数字，以及用自己的话解释熟悉物品。这些任务让评估者可以在相近的条件下观察儿童完成了什么、在哪一步遇到困难。", "In 1905, Binet and Simon published an early scale to help identify children who needed extra educational support. Tasks of varying difficulty included comparing line lengths, repeating digits and describing familiar objects. The set gave examiners a consistent way to observe what a child could do and where they struggled.", "1905 年，比奈與西蒙發表早期量表，協助找出可能需要額外教學支持的兒童。題目難度各異，包括比較線段長短、複誦數字，以及描述熟悉的物品。評估者因而能在相近條件下，觀察孩子做得了哪些事、又在哪一步卡住。")}</p>
-        <p>{t("早期量表后来用某一年龄组的典型表现来描述儿童的作答水平。1912 年，施特恩提出将这个表现对应的年龄与儿童实际年龄相比。1916 年，推孟在斯坦福—比奈修订版中采用了这一思路。也有测验选择用图形考查推理，例如瑞文渐进矩阵要求从不完整的图案中推断缺失部分。", "Later scales described a child’s performance using the typical performance of an age group. In 1912, Stern proposed comparing the age associated with performance with the child’s actual age. Terman adopted the approach in his 1916 Stanford–Binet revision. Other instruments used figures to assess reasoning, as when Raven’s Progressive Matrices ask which piece completes a pattern.", "後來的量表用某個年齡層的典型表現來描述兒童的作答水準。1912 年，史登提出把表現所對應的年齡和實足年齡相比。1916 年，特曼把這個概念納入史丹佛－比奈量表的修訂。另一些工具採用圖形推理，例如瑞文氏圖形推理測驗請受測者找出能補齊圖案的選項。")}</p>
+        <h3 id="iq-history-title">{t("智力测验简史：从 1905 年的比奈–西蒙量表到现代智力测验", "A brief history of IQ tests, from Binet and Simon in 1905 to today", "智力測驗簡史，從 1905 年的比奈與西蒙談起")}</h3>
+        <p>{t("20 世纪初，法国教育工作者面临一个实际问题：怎样找出在课堂上需要额外帮助的孩子？1905 年，阿尔弗雷德·比奈和西奥多·西蒙发表了一套由易到难的任务。孩子们要比较两条线的长短、复述听到的数字，还要解释熟悉的词语。通过观察孩子在哪一步遇到困难，教师可以更有针对性地提供帮助。", "In 1905, Binet and Simon published an early scale to help identify children who needed extra educational support. Tasks of varying difficulty included comparing line lengths, repeating digits and describing familiar objects. The set gave examiners a consistent way to observe what a child could do and where they struggled.", "1905 年，比奈與西蒙發表早期量表，協助找出可能需要額外教學支持的兒童。題目難度各異，包括比較線段長短、複誦數字，以及描述熟悉的物品。評估者因而能在相近條件下，觀察孩子做得了哪些事、又在哪一步卡住。")}</p>
+        <p>{t("后来的修订版把任务按年龄分组。一个 10 岁的孩子如果表现得像典型的 12 岁儿童，当时就会说他的“心理年龄”是 12 岁。1912 年，威廉·施特恩提出用心理年龄除以实际年龄，“智商”中的“商”由此而来。1916 年，刘易斯·推孟在斯坦福–比奈量表中采用了这一思路，将比值乘以 100，例子里的孩子便得到 120 分。", "Later versions grouped tasks by age. A 10-year-old who performed like a typical 12-year-old was said to have a mental age of 12. In 1912, William Stern proposed dividing mental age by chronological age. In 1916, Lewis Terman used this ratio in the Stanford–Binet scale and multiplied it by 100. For this child, the IQ would be (12 ÷ 10) × 100 = 120.", "後來的修訂版依年齡將題目分組。假設一名 10 歲孩子的表現相當於一般 12 歲兒童，當時就稱他的「心理年齡」為 12 歲。1912 年，史登提出用心理年齡除以實足年齡。1916 年，特曼在史丹佛－比奈量表中將這個比值乘以 100。以上例來說，孩子的智商就是（12 ÷ 10）× 100＝120。")}</p>
         <figure className={styles.historyFigure} aria-labelledby="iq-history-title">
           <ol className={styles.timeline}>
             {historyTimeline(t).map(([year, title, detail]) => (
@@ -190,31 +175,45 @@ export function IqAnLanding({ takeHref, locale }: { takeHref: string | null; loc
           </figcaption>
         </figure>
 
-        <h3 id="iq-score-methods-title">{t("为什么很多 IQ 量尺的平均分是 100？", "Why do many IQ scales have an average of 100?", "為什麼許多 IQ 量尺把平均數定在 100？")}</h3>
-        <p>{t("比率智商用心理年龄除以实际年龄。这个方法在儿童发育阶段有直观含义，但用来评估成人会遇到问题：实际年龄每年增加，各项认知任务的表现却不会按同一速度变化。如果两位年龄不同的成人完成了同样的任务，直接把年龄放进分母，就可能仅因年龄不同而得到不同的比值。", "Ratio IQ divides mental age by chronological age. That makes intuitive sense for childhood development but causes problems for adults. Chronological age keeps rising, while performance across cognitive tasks does not increase at the same rate. Two adults could perform alike and still receive different ratios simply because of their ages.", "比率智商把心理年齡除以實足年齡，用在兒童發展上容易理解，用在成人評估卻會遇到限制。實足年齡會逐年增加，各種認知作業的表現卻不會同步變化。兩位成人即使作答表現相同，也可能因為年齡不同，算出不同的比值。")}</p>
-        <p>{t("韦克斯勒在 1939 年推出面向成人的韦克斯勒—贝尔维尤量表。现代常用的离差计分先看受测者在适用常模中的位置，再把这个位置换算成标准分。以均值 100、标准差 15 的量尺为例，100 是设定的参照中心，115 表示高出均值一个标准差。阅读报告时，应结合所用常模和置信区间理解分数。", "In 1939, Wechsler introduced the adult Wechsler–Bellevue scale. Modern deviation scoring places performance within appropriate norms and converts that position to a standard score. On a scale with mean 100 and SD 15, 100 is the reference centre and 115 is one standard deviation above it. Read formal scores with their norms and confidence intervals.", "1939 年，魏克斯勒推出面向成人的魏氏－貝爾維尤量表，後續發展為魏氏成人智力量表。現今常用的離差計分，先依適用常模找出表現的相對位置，再換算為標準分數。平均數為 100、標準差為 15 時，115 代表高於平均一個標準差。讀正式報告時，請連同常模與信賴區間一起看。")}</p>
+        {/* 从成人计分难题引出同龄参照。年龄条说明比值，分布图说明位置，图后再辨析量尺和本站边界。 */}
+        <h3 id="iq-score-methods-title">{t("韦氏智力量表为什么把平均分定为 100？", "Why is the average IQ score 100 on Wechsler tests?", "為什麼魏氏智力測驗的平均分數是 100？")}</h3>
+        <p>{t("把这套算法用在成人身上，问题就出现了。一个人从 20 岁到 40 岁，实际年龄翻了一倍，推理能力却不会随之翻倍。要让比率智商保持不变，他的“心理年龄”也得翻倍。", "The ratio breaks down in adulthood. Between ages 20 and 40, your age doubles. To keep the same IQ under the old formula, your mental age would have to double too, even though reasoning skills don’t grow at that rate.", "這套算法用在成人身上會遇到問題。從 20 歲到 40 歲，實足年齡增加一倍。要維持相同的比率智商，心理年齡也得跟著加倍，但推理能力並不會隨年齡等比例成長。")}</p>
+        <p>{t("1939 年，大卫·韦克斯勒推出了面向成人的韦克斯勒–贝尔维尤量表。今天的韦氏智力测验采用离差智商，先看你的表现与同龄人平均水平相差多远，再把差距换算成分数。把平均分设为 100，各年龄组就有了共同的参照点。无论 20 岁还是 40 岁，得到 100 分都表示表现处于相应年龄组的平均水平。", "In 1939, David Wechsler introduced the Wechsler–Bellevue scale for adults. Modern Wechsler tests compare your performance with that of people your age and convert the difference into a standard score. Setting the mean at 100 gives each age group the same reference point. At both 20 and 40, a score of 100 means you performed at the average for your age.", "1939 年，魏克斯勒推出供成人使用的魏氏－貝爾維尤量表。現今的魏氏智力測驗採用離差智商，先比較你和同齡者平均表現的差距，再換算成標準分數。把平均分數訂為 100，各年齡層就有共同的比較基準。無論是 20 歲或 40 歲，得到 100 分都代表表現落在同齡者的平均水準。")}</p>
         <figure className={styles.scoreMethods} aria-labelledby="iq-score-methods-title">
           <div className={styles.methodGrid}>
             <article className={styles.ratioMethod}>
-              <h4>{t("比率智商", "Ratio IQ", "比率智商")}</h4>
-              <div className={styles.ratioEquation}>
-                <span>IQ =</span>
-                <div className={styles.fraction}><span>{t("心理年龄", "Mental age", "心理年齡")}</span><span>{t("实际年龄", "Chronological age", "實足年齡")}</span></div>
-                <span>× 100</span>
-              </div>
-              <p>{t("早期常用于儿童评估。例如心理年龄为 12 岁、实际年龄为 10 岁，按该公式得 120。", "An early approach to child assessment. A mental age of 12 and chronological age of 10 give 120 under this formula.", "早期常用於兒童評估。若心理年齡為 12 歲、實足年齡為 10 歲，依公式可得 120。")}</p>
+              <h4>
+                {(
+                  <><span>{t("比率智商", "Ratio IQ", "比率智商")}</span>{t("相当于几岁孩子的表现？", "What age does this performance resemble?", "相當於幾歲孩子的表現？")}</>
+                )}
+              </h4>
+              {(
+                <>
+                  <p>{t("一个 10 岁的孩子，测验表现相当于典型的 12 岁儿童。", "A 10-year-old performs like a typical 12-year-old.", "一個 10 歲的孩子，測驗表現相當於典型的 12 歲兒童。")}</p>
+                  <AgeRatioChart locale={locale} />
+                  <div className={styles.calculation}>
+                    <div>{t("IQ = 心理年龄 ÷ 实际年龄 × 100", "IQ = mental age ÷ actual age × 100", "IQ = 心理年齡 ÷ 實際年齡 × 100")}<span>12 ÷ 10 × 100</span></div>
+                    <strong>120</strong>
+                  </div>
+                </>
+              )}
             </article>
             <article className={styles.deviationMethod}>
-              <h4>{t("离差智商", "Deviation IQ", "離差智商")}</h4>
-              <p className={styles.deviationEquation}>IQ = 100 + 15 × z</p>
-              <svg viewBox="0 15 532 180" aria-hidden="true" focusable="false">
-                <path d={curve + " L506 169 L26 169 Z"} className={styles.area} />
-                <path d={curve} className={styles.curve} />
-                <path d="M26 169H506" className={styles.axis} />
-                <path d="M266 35V169" className={styles.marker} />
-                <text x="266" y="190" textAnchor="middle">100</text>
-              </svg>
-              <p>{t("以标准差 15 的量尺为例。z 是与常模均值相差的标准差数，z = +1 对应 IQ 115。", "On an SD-15 scale, z is the distance from the mean in standard deviations. A z score of +1 corresponds to IQ 115.", "以標準差 15 的量尺為例，z 是分數距平均數的標準差個數，z = +1 對應 IQ 115。")}</p>
+              <h4>
+                {(
+                  <><span>{t("离差智商", "Deviation IQ", "離差智商")}</span>{t("和同龄人相比表现如何？", "How does the score compare with peers?", "和同齡者相比表現如何？")}</>
+                )}
+              </h4>
+              {(
+                <>
+                  <p>{t("另一位受测者的成绩比同龄人平均分高出一个标准差。", "A different person scores one standard deviation above the mean for their age.", "另一位受測者的成績比同齡者平均分高出一個標準差。")}</p>
+                  <IqDistribution locale={locale} mode="deviation" />
+                  <div className={styles.calculation}>
+                    <div>{t("IQ = 平均分 + 标准差 × z", "IQ = mean + standard deviation × z", "IQ = 平均分 + 標準差 × z")}<span>100 + 15 × 1</span></div>
+                    <strong>115</strong>
+                  </div>
+                </>
+              )}
             </article>
           </div>
           <figcaption>
@@ -222,148 +221,608 @@ export function IqAnLanding({ takeHref, locale }: { takeHref: string | null; loc
             <a href="https://dictionary.apa.org/deviation-iq">{t("美国心理学会词典 · 离差智商", "APA Dictionary · Deviation IQ", "美國心理學會詞典・離差智商")}</a>
           </figcaption>
         </figure>
+        {(
+          <>
+            {/* Explain the scale before interpreting a score. Keep age norms separate from the IQ52 estimate. */}
+            <aside className={styles.scaleNote} aria-labelledby="iq-scale-note">
+              <h4 id="iq-scale-note">{t("不同智力测验的标准差都一样吗？", "Do all IQ tests use the same standard deviation?", "不同智力測驗的標準差都一樣嗎？")}</h4>
+              <p>{t("韦氏智力量表的总分标准差为 15，另一些量尺采用 16。假设平均分都是 100，同样高出平均值两个标准差，在前一种量尺上是", "Wechsler full-scale scores use a standard deviation of 15. Some scales use 16. At a mean of 100, a score of ", "魏氏智力量表的總分標準差為 15，另一些量尺採用 16。假設平均分都是 100，同樣高出平均數兩個標準差，在前一種量尺上是")} <strong>{t("130 分", "130", "130 分")}</strong>{t("，在后一种量尺上就是", " on the first corresponds to ", "，在後一種量尺上就是")} <strong>{t("132 分", "132", "132 分")}</strong>{t("。比较两份报告时，先核对测验版本、量尺和常模。", " on the second. Check the test edition, scale and norm group before comparing reports.", "。比較兩份報告時，先核對測驗版本、量尺和常模。")}<a href="https://www.mensa.org/getting-your-iq-tested-faqs/">{t("查看门萨对不同量尺的说明", "How Mensa compares scales", "查看門薩對不同量尺的說明")}</a></p>
+            </aside>
+            <h3>{t("智商（IQ）这个数字究竟代表什么？", "What does an IQ score actually mean?", "智商（IQ）這個數字究竟代表什麼？")}</h3>
+            <p>{t("IQ 120 分，意味着比 100 分的人聪明 20% 吗？不能这样算。标准化测验的分数反映你在参照群体中的相对位置。每次测量都有误差，报告中的置信区间能帮助你判断分数估计有多精确。想知道这个分数涵盖哪些能力，还要看测验用了哪些任务。例如，", "Does an IQ of 120 mean someone is 20% smarter than someone scoring 100? No. IQ indicates relative standing in a norm group. A confidence interval helps you judge precision. What the score covers depends on the tasks used. For example, ", "IQ 120 分，意味著比 100 分的人聰明 20% 嗎？不能這樣算。標準化測驗的分數反映你在參照群體中的相對位置。每次測量都有誤差，報告中的信賴區間能幫助你判斷分數估計有多精確。想知道這個分數涵蓋哪些能力，還要看測驗用了哪些任務。例如，")}<a href="#classic-iq-tests">{t("韦氏智力测验和瑞文推理测验", "Wechsler tests and Raven’s matrices", "魏氏智力測驗和瑞文氏圖形推理測驗")}</a>{t("都包含图形推理，但韦氏量表还会考查语言理解、工作记忆等能力。", " both involve visual reasoning. Wechsler tests also cover skills such as verbal comprehension and working memory.", "都包含圖形推理，但魏氏量表還會考查語文理解、工作記憶等能力。")}</p>
+            <p>{t("费马根据这 52 道题的作答情况", "FermatMind uses your responses to all 52 questions to ", "費馬根據這 52 道題的作答情況")}<a href="#iq52-scoring-formulas">{t("估算 IQ 参考分", "estimate your IQ score", "估算 IQ 參考分")}</a>{t("，目前尚无公开的同龄人常模。这个分数概括了你在本次测试中的表现，不能用来推算你超过了多少同龄人。", ". Without published age norms, this score describes your performance here and cannot establish your rank among peers.", "，目前尚無公開的同齡常模。這個分數概括了你在本次測驗中的表現，不能用來推算你超過了多少同齡者。")}</p>
+          </>
+        )}
       </div>
     </Section>
 
     <IqLandingReading locale={locale} scoreExplanations={localizedIqAnScoreExplanations(locale)}
       scoreIntro={<p className={styles.sectionQuestion}>{headings["iq-score-ranges"]}</p>}
-      historyIntro={<p className={styles.sectionQuestion}>{headings["iq-historical-estimates"]}</p>}
-      historyNarrative={<>
-        <p>{t("名人 IQ 数字先要查出处。这里的八张卡片来自凯瑟琳·考克斯 1926 年出版的历史研究，当中有 301 位人物获得了估值。她和其他评定者把传记中的求学经历、早期著作和成就按年龄整理，判断这些记载表现出怎样的认知发展水平，再按当时的比率智商概念折算。考克斯还评估了记载的可靠程度，并在原表中并列发表评定者的估值和她修正后的数值。", "The source matters when you see an IQ attributed to a famous person. These eight cards come from Catharine Cox’s 1926 study, which gave estimates for 301 historical figures. The raters put schooling, early writings and accomplishments into age order, judged the level of development they suggested and applied the period’s ratio-IQ concept. Cox evaluated the reliability of the records and published both the original ratings and her adjustments.", "看到歷史名人的 IQ 數字，先看它從哪裡來。這八張卡片取自凱瑟琳・考克斯 1926 年出版的研究，共有 301 位歷史人物獲得估值。評定者把求學經歷、早年作品和成就按年齡整理，推估這些記錄所反映的發展水準，再依當時的比率智商概念換算。考克斯也評估史料的可信程度，並在原表並列初始估值及修正後的數字。")}</p>
-        <p>{t("以牛顿的", "For Newton’s ", "以牛頓的")} <strong>150～190</strong> {t("为例，左边的 150 对应截至 17 岁的资料，右边的 190 对应 17 至 26 岁阶段的资料。两项都是原表的修正估值。这里的波浪线用来连接两个阶段的数字，和现代测验报告里的置信区间含义不同。传记保存下来的材料有厚有薄，研究者也只能根据留下的证据作判断。点击人物可查各阶段数字，图鉴里可以进一步核对原表与资料出处。", ", 150 uses records through age 17 and 190 refers to ages 17 to 26. Both are corrected estimates from the original tables. The wave dash joins two stages of evidence. A modern test’s confidence interval has a different meaning. Records vary in detail, and the raters worked with what survived. Open a person’s profile or the atlas for the original table and references.", "為例，左邊的 150 對應截至 17 歲的資料，右邊的 190 對應 17 至 26 歲階段。兩個數字都是原表的修正估值，波浪號用來連接兩個資料階段。現代測驗的信賴區間有不同含義。傳記記錄詳略不同，研究者只能依現存資料判斷。可點進人物頁，再到圖鑑查閱原表與資料來源。")}</p>
-      </>} />
+      part="score" />
+    {(
+      <Section id="classic-iq-tests" question={headings["classic-iq-tests"]} title={t("韦氏智力测试和瑞文推理测验有什么区别？", "Wechsler vs. Raven’s matrices: What’s the difference?", "魏氏智力測驗和瑞文氏圖形推理測驗有什麼不同？")}
+        lead={t("瑞文推理测验主要看你能否从图形中找出规律。韦氏智力量表还会分别评估言语理解、工作记忆和加工速度等能力。如果想比较同一种能力在言语和非言语任务中的表现，还可以了解斯坦福－比奈智力量表。", "Raven’s matrices focus on finding patterns in images. Wechsler tests also assess verbal comprehension, working memory and processing speed. Stanford–Binet pairs verbal and nonverbal tasks within the same areas of ability.", "瑞文氏圖形推理測驗主要看你能否從圖形中找出規律。魏氏智力量表還會分別評估語文理解、工作記憶和處理速度等能力。如果想比較同一種能力在言語和非言語任務中的表現，還可以了解史丹佛－比奈智力量表。")}>
+        <IqClassicTests locale={locale} start={destination && <a href="#take-the-test">{t("免费开始费马 52 题测试", "Start FermatMind’s 52 questions free", "免費開始費馬 52 題測驗")} <ArrowRight size={17} aria-hidden /></a>} />
+      </Section>
+    )}
 
-    <Section id="how-iq-is-scaled" question={headings["how-iq-is-scaled"]} title={t("IQ 分数如何计算？", "How are IQ scores calculated?", "IQ 分數怎麼算？")} lead={t("正式量表先按手册计原始分，再用相应常模换算。费马的设计参考分采用自己的题本模型。", "Formal tests score the raw responses according to the manual, then use the appropriate norms. FermatMind’s designed reference score uses its own form model.", "正式量表會先依手冊計算原始分數，再用適用的常模換算。費馬的設計參考分數採用本題本的模型。")} tone="warm">
+    <Section id="how-iq-is-scaled" question={headings["how-iq-is-scaled"]} title={t("IQ 分数如何计算？", "How are IQ scores calculated?", "IQ 分數怎麼算？")} lead={t("正式量表先按手册计原始分，再用相应常模换算。费马的设计参考分采用自己的题本模型。", "Formal tests score the raw responses according to the manual, then use the appropriate norms. FermatMind estimates IQ from responses to its own 52 items.", "正式量表會先依手冊計算原始分數，再用適用的常模換算。費馬則依這 52 題的作答情形估算 IQ 分數。")} tone="warm">
       <article className={styles.scoringMethod} id="iq52-scoring-formulas" aria-labelledby="iq52-scoring-title">
         <h3 id="iq52-scoring-title">{t("费马 52 题参考分是怎么算的？", "How does FermatMind score the 52-question IQ test?", "費馬 52 題參考分數怎麼算？")}</h3>
-        <p>{t("免费结果按答对题数统计正确率。完整报告用逐题三参数项目反应理论（3PL-IRT）估算参考分。两人都答对 34 题时，答对的是哪些题，仍会影响参考分。", "The free result counts correct answers and reports accuracy. The full report estimates a reference score using item-level three-parameter item response theory (3PL IRT). Two people who get 34 answers right can receive different reference scores depending on which items they answer correctly.", "免費結果會統計答對題數及答對率。完整報告以逐題三參數試題反應理論（3PL-IRT）估計參考分數。兩人同樣答對 34 題，答對的題目不同，參考分數也可能不同。")}</p>
+        <p>{t("免费结果按答对题数统计正确率。完整报告用逐题三参数项目反应理论（3PL-IRT）估算参考分。两人都答对 34 题时，答对的是哪些题，仍会影响参考分。", "The free result counts correct answers and reports accuracy. The full report uses a three-parameter item response model (3PL IRT) to estimate IQ. The sample report calls this estimate the reference score. Two people who get 34 answers right can receive different reference scores depending on which items they answer correctly.", "免費結果會統計答對題數及答對率。完整報告以逐題三參數試題反應理論（3PL-IRT）估計參考分數。兩人同樣答對 34 題，答對的題目不同，參考分數也可能不同。")}</p>
         <dl>
           <div><dt>{t("单题答对概率", "Chance of a correct answer on one item", "單題答對機率")}</dt><dd><code>Pⱼ(θ) = cⱼ + (1 − cⱼ) / [1 + exp(−aⱼ × (θ − bⱼ))]</code></dd></div>
-          <div><dt>{t("参考分", "Reference score", "參考分數")}</dt><dd><code>100 + 15 × θ̂</code></dd></div>
-          <div><dt>{t("95% 模型估算区间", "95% model interval", "95% 模型估算區間")}</dt><dd><code>(100 + 15 × θ̂) ± 1.96 × 15 × SE</code></dd></div>
+          <div><dt>{t("参考分", "Reference score", "參考分數")} </dt><dd><code>100 + 15 × θ̂</code></dd></div>
+          <div><dt>{t("95% 模型估算区间", "95% model interval", "95% 模型估計區間")}</dt><dd><code>(100 + 15 × θ̂) ± 1.96 × 15 × SE</code></dd></div>
         </dl>
         <p>{t("a 是区分度，b 是五档预设难度，c 是 1 ÷ 该题选项数。模型用 81 个格点的贝叶斯 EAP 估计 θ̂（能力估计值），SE 是后验标准差，区间两端各自取整。作答耗时仅用于作答有效性判断。", "Here a is item discrimination, b is preset difficulty on five levels, and c is 1 divided by the item’s number of options. Bayesian EAP estimates ability (θ̂) over 81 grid points. SE is the posterior standard deviation. Each interval endpoint is rounded. Timing is used only to assess response validity.", "a 是試題區辨度，b 是五級預設難度，c 是 1 ÷ 該題選項數。模型以 81 個格點進行貝氏 EAP，得到能力估計值 θ̂。SE 是後驗標準差，區間兩端各自取整。作答時間僅用於判斷作答有效性。")}</p>
-        <p><strong>{scoringSample.version}</strong> · {t("目前使用预设参数，尚无人群常模。", "The model uses preset parameters and has no population norms.", "目前採用預設參數，尚無人群常模。")} <Link href={samplePath}>{t("查看完整报告样张", "View the full sample report", "查看完整報告範例")}</Link></p>
+        <p><strong>{scoringSample.version}</strong> · {t("目前使用预设参数，尚无人群常模。", "The model uses preset parameters and has no population norms.", "目前採用預設參數，尚無母群體常模。")} <Link href={samplePath}>{t("查看完整报告样张", "View the full sample report", "查看完整報告範例")} </Link></p>
       </article>
-      <div className={styles.instrument}><Bell t={t} /><p>{t("正态模型里，约 68%、95%、99.7% 的分数分别在均值两侧 1、2、3 个标准差内。", "In a normal model, about 68%, 95% and 99.7% lie within one, two and three standard deviations of the mean.", "在常態模型中，約 68%、95% 與 99.7% 的分數分別落在平均數上下 1、2、3 個標準差內。")}</p></div>
-      <ol className={styles.steps}>
-        <li><span>1</span><div><strong>{t("定位参照样本", "Identify the reference sample", "確認參照樣本")}</strong><p>{t("正规施测先查与受测者和测验匹配的常模。", "Use norms appropriate to the person and the instrument.", "正式施測須選用符合受測者與測驗工具的常模。")}</p></div></li>
-        <li><span>2</span><div><strong>{t("转换为标准分", "Express the result as a z score", "換算 z 分數")}</strong><p>{t("在常见模型中，z 表示距离均值多少个标准差。", "In this model, z gives the distance from the mean in standard deviations.", "在這個模型中，z 表示分數距平均數幾個標準差。")}</p></div></li>
-        <li><span>3</span><div><strong>{t("换到指定量尺", "Convert to the chosen scale", "換算到所用量尺")}</strong><p>{t("IQ = 100 + 15 × z。例如 z = +1.00 时，对应 115。", "IQ = 100 + 15 × z. A z score of +1.00 gives 115.", "IQ = 100 + 15 × z。例如 z = +1.00 時，換算為 115。")}</p></div></li>
-      </ol>
-      <table className={styles.reference}>
-        <caption>{t("均值 100、标准差 15 的理论正态量尺", "Theoretical normal scale · mean 100, SD 15", "理論常態量尺・平均數 100、標準差 15")}</caption>
-        <thead><tr><th scope="col">{t("IQ 分数", "IQ score", "IQ 分數")}</th><th scope="col">{t("约第几百分位", "Approximate percentile", "約略百分等級")}</th><th scope="col">{t("达到该值及以上", "At or above", "達到該分數及以上")}</th></tr></thead>
-        <tbody>{iqFiveReferenceRows.map(([score,p,tail])=><tr key={score}><th scope="row">{score}</th><td data-label={t("约第几百分位", "Approximate percentile", "約略百分等級")}>{p}</td><td data-label={t("达到该值及以上", "At or above", "達到該分數及以上")}>{tail}%</td></tr>)}</tbody>
-      </table>
+      <div className={styles.instrument}><IqDistribution locale={locale} mode="scale" /><p>{t("正态模型里，约 68%、95%、99.7% 的分数分别在均值两侧 1、2、3 个标准差内。", "In a normal model, about 68%, 95% and 99.7% lie within one, two and three standard deviations of the mean.", "在常態模型中，約 68%、95% 與 99.7% 的分數分別落在平均數上下 1、2、3 個標準差內。")}</p></div>
+      <IqScaleExample locale={locale} />
     </Section>
 
-    <Section id="average-iq-by-age" question={headings["average-iq-by-age"]} title={t("各年龄段的平均 IQ 是多少？", "What is the average IQ at different ages?", "不同年齡層的平均 IQ 是多少？")} lead={t("对采用同龄常模并把均值设为 100 的标准化量尺，每组参照均值是 100。不同年龄在具体任务上的原始表现仍然可能不同。", "For a standardized scale with age norms and a mean set to 100, each reference age group has a mean of 100. Raw task performance may still differ across ages.", "採用同齡常模且平均數設為 100 的標準化量尺，每個年齡組的參照平均數都是 100。不同年齡在具體作業的原始表現仍可能有差異。")}>
-      <p className={styles.callout}>{t("一张按年龄排列的数字表，只有交代施测工具、样本、量尺和换算方式，才有明确的读法。费马的年龄选填信息不参与 52 题计分。", "Read an age table with the instrument, sample, scale and conversion in view. Optional age information is not used to score the FermatMind 52-question test.", "閱讀按年齡排列的數字時，要一起看工具、樣本、量尺及換算方式。費馬 52 題的年齡欄位可略過，填答內容不影響計分。")}</p>
-      <div className={styles.split}>
-        <div className={styles.stack}><article><h3>{t("流体智力 Gf", "Fluid intelligence (Gf)", "流體智力 Gf")}</h3><p>{t("用于理解新问题、推断关系和检验规律。", "Understanding new problems, inferring relationships and testing patterns.", "理解新問題、推論關係及檢驗規律。")}</p></article><article><h3>{t("晶体智力 Gc", "Crystallized intelligence (Gc)", "晶體智力 Gc")}</h3><p>{t("与通过经验、学习和语言习得的知识有关。", "Knowledge acquired through experience, learning and language.", "由經驗、學習與語言累積的知識。")}</p></article></div>
-        <figure className={styles.ageFigure}>
-          <svg viewBox="0 0 440 160" role="img" aria-label={t("两种认知任务的发展轨迹可能不同的定性示意图", "Illustrative age trajectories for two kinds of cognitive tasks", "兩類認知作業可能隨年齡呈現不同變化的示意")}>
-            <path d="M25 13V126H417" fill="none" stroke="currentColor" />
-            <path d="M25 99Q107 28 151 45T410 111" fill="none" stroke="#ac5e41" strokeWidth="5" />
-            <path d="M25 109Q196 57 282 50T410 66" fill="none" stroke="#577e6b" strokeWidth="5" />
-            <text x="282" y="37">{t("知识类任务", "Knowledge tasks", "知識類作業")}</text><text x="182" y="100">{t("部分新颖推理任务", "Some novel reasoning tasks", "部分新穎推理作業")}</text><text x="25" y="151">{t("成年早期", "Early adulthood", "成年早期")}</text><text x="417" y="151" textAnchor="end">{t("成年后期", "Later adulthood", "成年後期")}</text>
-          </svg>
-          <figcaption>{t("示意图。不同任务没有一条共同的峰值曲线。", "Illustration. Different tasks can peak at different ages.", "示意圖。不同作業可能在不同年齡達到高峰。")}</figcaption>
-        </figure>
-      </div>
-      <p>{t("年长用户可选择字体清楚的设备，预留不受打扰的时间，并在疲劳时休息。若有明确的健康或认知担忧，请选择适用的专业评估。", "Older adults can use a clear display, set aside uninterrupted time and rest if tired. If you have a specific health or cognitive concern, seek an appropriate professional assessment. ", "年長者可選用字體清楚的裝置，預留不受打擾的時間，累了就休息。如對健康或認知有具體疑慮，請尋求適當的專業評估。")} <a href={iqGuideSources.aging}>{t("阅读 Hartshorne 与 Germine 的研究", "Read Hartshorne and Germine’s study", "閱讀 Hartshorne 與 Germine 的研究")}</a></p>
+    {history}
+
+    <Section id="average-iq-by-age" question={headings["average-iq-by-age"]} title={t("各年龄段的平均 IQ 是多少？", "What is the average IQ at different ages?", "不同年齡層的平均 IQ 是多少？")} lead={t("在采用同龄常模、平均分设为 100 的智力测验中，儿童、成年人和老年人的常模平均分都是 100。不同年龄的人，成绩分别与各自的同龄人比较。", "For a standardized scale with age norms and a mean set to 100, each reference age group has a mean of 100. Raw task performance may still differ across ages.", "採用同齡常模且平均數設為 100 的標準化量尺，每個年齡組的參照平均數都是 100。不同年齡在具體作業的原始表現仍可能有差異。")}>
+      <IqAgeGuide locale={locale} />
     </Section>
 
-    <Section id="mensa" question={headings["mensa"]} title={t("加入门萨需要多少 IQ？", "What IQ do you need to join Mensa?", "加入門薩需要多少 IQ？")} lead={t("Mensa 的门槛是认可且适当监督的测验中达到前 2%。不同量尺的数字可能不同，申请前请查分会认可的测验与证明。", "Mensa requires a top 2% score on an accepted, properly supervised test. The score can vary by scale. Check which tests and documents your local chapter accepts.", "門薩要求在認可且受適當監督的測驗中達前 2%。不同量尺所對應的分數可能不同，申請前請確認當地分會接受哪些測驗及證明。")}>
-      <div className={styles.societies}>{iqSocieties.map(([name,p,link])=><a href={name === "Intertel" ? "https://www.intertel-iq.org/" : link} key={name}><b>{p}<small> {t("百分位门槛", " percentile cutoff", " 百分等級門檻")}</small></b><strong>{name}</strong></a>)}</div>
-      <div className={styles.instrument}><Bell t={t} tails /></div>
-      <table className={`${styles.reference} ${styles.compare}`}>
-        <caption>{t("费马在线推理、门萨入会测验与专业韦氏评估", "FermatMind, Mensa admission and professional Wechsler assessment", "費馬線上測驗、門薩入會測驗與專業魏氏智力評估")}</caption>
-        <thead><tr>{[t("项目", "Feature", "項目"),t("费马在线测试", "FermatMind online test", "費馬線上測驗"),t("门萨入会测验", "Mensa admission test", "門薩入會測驗"),t("专业评估", "Professional assessment", "專業評估")].map(x=><th scope="col" key={x}>{x}</th>)}</tr></thead>
-        <tbody>{comparisonRows(t).map(([row,...cells])=><tr key={row}><th scope="row">{row}</th>{cells.map((cell,i)=><td data-label={[t("费马在线测试", "FermatMind online test", "費馬線上測驗"),t("门萨入会测验", "Mensa admission test", "門薩入會測驗"),t("专业评估", "Professional assessment", "專業評估")][i]} key={i}>{cell}</td>)}</tr>)}</tbody>
-      </table>
-      <p className={styles.callout}>{t("费马结果适合熟悉推理任务、复盘作答。申请门萨或其他协会时，成绩证明须符合相应组织的规则。", "Use the FermatMind result to practise and review reasoning. For admission to Mensa or another society, follow that body’s requirements for score documentation. ", "費馬結果可用來熟悉推理題及回顧作答。申請門薩或其他組織時，請依該組織規定檢附成績證明。")} <a href={iqFivePreviewLinks.mensa}>{t("查看国际门萨官方说明", "See Mensa International’s guidance", "查看國際門薩官方說明")}</a></p>
+    <Section id="mensa" question={headings["mensa"]} title={t("门萨智商测试的入会标准是什么？", "What IQ do you need to join Mensa?", "加入門薩需要多少 IQ？")} lead={t("加入门萨（Mensa），需要在门萨认可、按规定施测并受监督的智力测验中达到第 98 百分位或以上，也就是人群前 2%。以美国门萨为例，韦氏成人智力量表第四版（WAIS-IV）的全量表智商达到 130 分就满足这项分数要求。换一种测验，合格分数可能不同。", "Mensa requires the 98th percentile or higher (top 2%) on an approved, supervised test. American Mensa accepts a WAIS-IV full-scale IQ of 130. Cutoffs vary by test.", "加入門薩（Mensa）需在認可且受監督的智力測驗中達到百分等級 98 以上，也就是前 2%。以美國門薩為例，魏氏成人智力量表第四版（WAIS-IV）的全量表智商須達 130。不同測驗的門檻可能不同。")}>
+      <MensaGuide locale={locale} />
     </Section>
 
-    <Section id="how-it-works" question={headings["how-it-works"]} title={t("从第一题到结果页", "From the first question to your result", "從第一題到成績頁")} lead={t("首页前三题使用正式题本。选完第三题后，原有答案会随同一次作答进入专注答题页。", "The first three questions on this page count toward the test. After question three, you’ll continue in the dedicated test view with your answers saved.", "首頁前三題屬於正式題本。完成第三題後會進入專心作答畫面，原有答案會隨同這次測驗保留。")} tone="dark">
-      <ol className={styles.flow}>
-        {[[t("完成 52 道题", "Complete all 52 questions", "完成 52 題"),t("预计约 30 分钟。全卷不限时，记忆材料会短暂出现。", "Allow about 30 minutes. There is no overall time limit, and memory items show the material briefly.", "建議預留約 30 分鐘，全卷不限時。記憶題材料會短暫顯示。")],[t("交卷后按题计分", "Submit to score your answers", "交卷後逐題計分"),t("每题答对计 1 分。年龄、性别和当前状态均可跳过。", "Each correct answer is worth one point. Age, gender and current state are optional.", "每答對一題得 1 分。年齡、性別與目前狀況皆可略過。")],[t("查看成绩", "View your result", "查看成績"),t("交卷后免费查看答对题数和正确率，完整报告可按次购买。", "See number correct and accuracy free after submission. Buy the full report as a one-time purchase if you need it.", "交卷即可免費查看答對題數與答對率，需要完整報告時可單次購買。")]].map(([title,body],i)=><li key={title}><span>{i+1}</span><h3>{title}</h3><p>{body}</p></li>)}
-      </ol>
-      <div className={styles.center}>{start}</div>
-      <aside className={styles.technical} aria-labelledby="iq-tech-title">
-        <h3 id="iq-tech-title">{technical.title}</h3>
-        <dl>{technical.rows.map(([label, detail]) => <div key={label}><dt>{label}</dt><dd>{detail}</dd></div>)}</dl>
-        <a href="#iq52-scoring-formulas">{t("查看计分公式", "Read the scoring formulas", "查看計分公式")}</a>
-      </aside>
+    <Section id="how-it-works" question={headings["how-it-works"]} title={t("智商测试怎么做？需要多长时间？", "How does the IQ test work and how long does it take?", "線上智力測驗怎麼做？需要多久？")} lead={t("费马智商测试共 52 题，涵盖图形规律、空间想象、逻辑推理和工作记忆等。无需注册，建议预留约 30 分钟，全卷不限时。", "Allow about 30 minutes for 52 questions on visual patterns, spatial reasoning, logic, working memory and more. No sign-up or overall time limit.", "52 題涵蓋圖形規律、空間想像、邏輯推理與工作記憶等。免註冊，建議預留約 30 分鐘，整份測驗不限時。")} tone="dark">
+      <IqJourney locale={locale} samplePath={samplePath} start={renderStart(t("免费开始智商测试", "Start the free IQ test", "免費開始智力測驗"))} />
     </Section>
 
-    <Section id="online-accuracy" question={headings["online-accuracy"]} title={t("在线 IQ 测试准吗？", "How accurate are online IQ tests?", "線上智力測驗準嗎？")} lead={t("部分线上认知任务在特定研究条件下得到与实验室相近的表现。具体网站与用途仍需要各自的证据，设备、环境和语言熟悉度都会影响作答。", "Some online tasks perform similarly to lab tasks under specific study conditions. Each tool and intended use needs its own evidence. Devices, surroundings and language familiarity can all affect performance.", "部分線上認知作業在特定研究條件下，結果與實驗室作業相近。每個工具及用途仍須有各自的證據，裝置、環境和對語言的熟悉程度都可能影響作答。")}>
-      <ul className={styles.checks}><li><Check size={16} />{t("内部一致性关注同一工具中的题目是否测量相近构念。", "Internal consistency concerns how coherently items measure related constructs.", "內部一致性關注同一工具的題目是否測量相近的構念。")}</li><li><Check size={16} />{t("重测信度关注相同条件下分数的一致性，熟悉旧题会影响比较。", "Test–retest reliability concerns consistency under comparable conditions. Familiarity with items can affect comparisons.", "重測信度關注條件相近時分數是否一致，熟悉舊題會影響比較。")}</li><li><Check size={16} />{t("效度看证据能否支持某种解释或用途，例如测后练习或正式选拔。", "Validity concerns whether evidence supports a given interpretation or use, such as practice or formal selection.", "效度關注證據能否支持特定解讀與用途，例如練習回饋或正式甄選。")}</li></ul>
-      <figure className={styles.interval}>
-        <svg viewBox="0 0 570 118" role="img" aria-label={t("假设点估计为 118，示意区间为 113 到 123", "Illustrative point estimate of 118 with a range of 113 to 123", "示意點估計為 118，區間為 113 至 123")}>
-          <path d="M32 69H538" stroke="currentColor" opacity=".4" />
-          <rect x="199" y="55" width="172" height="28" rx="14" fill="#eec2a5" />
-          <circle cx="285" cy="69" r="9" fill="#a14f37" />
-          <text x="285" y="39" textAnchor="middle">118</text><text x="199" y="106" textAnchor="middle">113</text><text x="371" y="106" textAnchor="middle">123</text>
-        </svg>
-        <figcaption>{t("假设区间示例。实际区间需要该测验的测量误差、置信水平与适用规则。", "Hypothetical interval. A real interval depends on the test’s measurement error, confidence level and applicable rules.", "假設的區間示例。實際信賴區間取決於量表的測量誤差、信賴水準及適用規則。")}</figcaption>
-      </figure>
-      <p>{t("重复测量可能因为记住题目而得分更高。很高或很低的测量也可能在复测中更靠近平均水平。", "Remembering items can raise a retest score. Unusually high or low scores may also move closer to the mean when measured again. ", "記得題目可能讓重測成績提高，原本偏高或偏低的成績，也可能在重測時更接近平均數。")}<a href="https://www.ocf.berkeley.edu/~knakayama/wp-content/uploads/2019/03/171GermineWeb2012.pdf">{t("线上与实验室任务研究", "Study of online and laboratory tasks", "線上與實驗室作業研究")}</a> · <a href={iqGuideSources.standards}>{t("教育和心理测验标准", "Standards for Educational and Psychological Testing", "教育與心理測驗標準")}</a></p>
-      <p className={styles.callout}>{t("费马报告用于回顾本次作答。医学诊断、教育安置和职业选拔需要选择经过相应用途验证的工具。", "FermatMind reports help you review this attempt. Diagnosis, educational placement and employment selection require instruments validated for those uses.", "費馬報告供本次作答回顧。診斷、教育安置與職務甄選，須採用經相關用途驗證的工具。")}</p>
-    </Section>
+    {<>
+      <IqAccuracy locale={locale} samplePath={samplePath} question={headings["online-accuracy"]} start={start} />
+      <IqReasons locale={locale} samplePath={samplePath} question={headings["why-us"]} />
+    </>}
 
-    <Section id="why-us" question={headings["why-us"]} title={t("把总分放回答题记录里", "Put the total score in context", "把總分放回作答脈絡")} lead={t("题型、分母和反馈解释放在一起，才能从这次作答找到下一次练习的方向。", "Use question types, counts and feedback together to decide what to practise next.", "把題型、題數和回饋放在一起看，才知道下次想練什麼。")}>
-      <div className={styles.trioCards}>
-        {[[Puzzle,t("多类推理任务", "Several kinds of reasoning", "多種類型的推理作業"),t("五组核心推理，加上记忆、规划与注意辨别。", "Five core reasoning groups, plus memory, planning and attention tasks.", "五組核心推理題，另有記憶、規劃及注意力作業。")],[ChartNoAxesColumnIncreasing,t("两个容易核对的指标", "Two straightforward metrics", "兩個容易核對的指標"),t("答对题数和正确率免费可见。", "Number correct and accuracy are free to view.", "可免費查看答對題數與答對率。")],[BookOpenText,t("公开样张", "Public sample report", "公開報告範例"),t("先读报告结构，再决定是否需要完整解读。", "See the report structure before deciding whether you want the complete interpretation.", "先看報告怎麼呈現，再決定是否需要完整解讀。")]].map(([Icon,title,body])=>{
-          const CardIcon=Icon as typeof Puzzle;
-          return <article key={String(title)}><CardIcon size={28} aria-hidden /><h3>{String(title)}</h3><p>{String(body)}</p></article>;
-        })}
-      </div>
-    </Section>
+    <IqScience locale={locale} question={headings["science-frameworks"]} />
 
-    <Section id="science-frameworks" question={headings["science-frameworks"]} title={t("智力测验建立在哪些理论与方法上？", "What theories and methods inform intelligence tests?", "智力測驗有哪些理論與方法基礎？")} lead={t("图形矩阵、开放认知题库和分层智力模型提供了不同的研究视角。费马题本的范围和结果仍以自己的产品说明为准。", "Visual matrices, open cognitive item banks and hierarchical intelligence models offer different research perspectives. FermatMind’s own documentation defines the scope of its form and results.", "圖形矩陣、開放認知題庫與階層式智力模型，各自提供不同研究觀點。費馬題本涵蓋的範圍及結果解讀，請以產品說明為準。")} tone="warm">
-      <div className={styles.stack}>
-        <article><h3>{t("瑞文矩阵", "Raven’s Progressive Matrices", "瑞文氏圖形推理")}</h3><p>{t("让受测者从图形关系推断缺失部分。图形题也受任务熟悉度、施测和设备影响。", "Infer a missing piece from visual relationships. Familiarity, administration and device can affect visual tasks as well.", "依圖形之間的關係推論缺少的部分。作業熟悉度、施測方式與裝置也會影響圖形題的表現。")}</p></article>
-        <article><h3>{t("开放认知资源 ICAR", "International Cognitive Ability Resource (ICAR)", "國際認知能力資源 ICAR")}</h3><p>{t("Condon 和 Revelle 的初始验证涵盖字母与数字序列、语言推理、矩阵推理和三维旋转。", "Condon and Revelle’s initial validation covered letter and number series, verbal reasoning, matrix reasoning and three-dimensional rotation. ", "Condon 與 Revelle 的初步驗證涵蓋字母及數字序列、語文推理、矩陣推理與三維旋轉。")} <a href={diagramSource}>{t("查看原论文", "Read the original paper", "閱讀原始論文")}</a></p></article>
-        <article><h3>{t("CHC 分层框架", "CHC hierarchical model", "CHC 階層模型")}</h3><p>{t("通常从窄能力、广域能力到更一般的认知因素描述测验结构。", "It describes test structure at the levels of narrow abilities, broad abilities and a general factor.", "以狹義能力、廣泛能力與一般因素來描述測驗的結構。")}</p><div className={styles.layers} aria-label={t("由一般因素到窄能力", "From general factor to narrow abilities", "由一般因素到狹義能力")}><b>{t("一般因素", "General factor", "一般因素")}</b><b>{t("广域能力（流体推理 · 知识等）", "Broad abilities (fluid reasoning, knowledge and others)", "廣泛能力（流體推理、知識等）")}</b><b>{t("窄能力（可操作化的更具体任务）", "Narrow abilities (specific tasks that can be measured)", "狹義能力（可進一步衡量的具體作業）")}</b></div></article>
-      </div>
-      <table className={styles.reference}>
-        <caption>{t("CHC 常见三层表述", "Three commonly described CHC levels", "CHC 常見的三個層次")}</caption>
-        <thead><tr><th scope="col">{t("层级", "Level", "層次")}</th><th scope="col">{t("示例", "Example", "例子")}</th></tr></thead>
-        <tbody><tr><th scope="row">{t("III · 一般因素", "III · General factor", "III・一般因素")}</th><td data-label={t("示例", "Example", "例子")}>{t("不同认知测验间的共同变化", "Shared variation across cognitive tests", "不同認知測驗之間的共同變異")}</td></tr><tr><th scope="row">{t("II · 广域能力", "II · Broad abilities", "II・廣泛能力")}</th><td data-label={t("示例", "Example", "例子")}>{t("流体推理、知识理解等", "Fluid reasoning, knowledge and related abilities", "流體推理、知識理解等")}</td></tr><tr><th scope="row">{t("I · 窄能力", "I · Narrow abilities", "I・狹義能力")}</th><td data-label={t("示例", "Example", "例子")}>{t("更具体的能力，例如词义知识", "Specific abilities such as word knowledge", "較具體的能力，例如詞義知識")}</td></tr></tbody>
-      </table>
-      <div className={styles.equations}>
-        <article><h3>{t("认知测验与学业成绩", "Cognitive tests and academic attainment", "認知測驗與學業成績")}</h3><p>ρ ≈ .54</p><small>{t("Roth 等人的元分析校正估计。结果会随学科、学段和工具而变。", "Roth and colleagues’ corrected meta-analytic estimate. Results vary by subject, educational stage and instrument. ", "Roth 等人的後設分析修正估計，結果會隨學科、教育階段與工具而異。")}<a href="https://orbilu.uni.lu/handle/10993/38494">{t("查看研究", "Read the study", "閱讀研究")}</a></small></article>
-        <article><h3>{t("旧常模与年代差异", "Older norms and cohort differences", "舊常模與年代差異")}</h3><p>{t("约 2.93 分／十年", "About 2.93 points per decade", "每十年約 2.93 分")}</p><small>{t("Trahan 等人在特定版本的斯坦福—比奈和韦氏测验中汇总出的历史估计。", "Trahan and colleagues’ historical estimate from specific Stanford–Binet and Wechsler versions. ", "Trahan 等人彙整史丹佛－比奈與魏氏測驗特定版本所得到的歷史估計。")}<a href="https://pubmed.ncbi.nlm.nih.gov/24979188/">{t("查看研究", "Read the study", "閱讀研究")}</a></small></article>
-      </div>
-      <p className={styles.callout}>{t("即使在专业测验中，换用不同常模或不同年代的样本也可能改变分数解释。费马题型统计应结合本次答对题数和分母阅读。", "Different norms or sample years may change interpretation even in professional testing. Read FermatMind’s breakdown with the numbers correct and attempted.", "即使是專業測驗，換用其他常模或不同年代的樣本也可能改變解讀。請把費馬各題型的答對題數與總題數一起看。")}</p>
-    </Section>
+    {<>
+      <IqCareer locale={locale} question={headings["career-success"]} />
+      <IqExperience locale={locale} question={headings.testimonials} samplePath={samplePath} />
+    </>}
 
-    <Section id="career-success" question={headings["career-success"]} title={t("智商能预测工作表现吗？", "Can IQ predict job performance?", "智商能預測工作表現嗎？")} lead={t("正式认知测验在某些研究中与工作表现有关，估计会随岗位、样本和统计校正而变。单次在线作答不适合评定个人的工作潜力。", "Some studies find links between formal cognitive tests and job performance. Estimates vary by role, sample and statistical correction. One online attempt is a narrow source of evidence about an individual’s working potential.", "部分研究發現正式認知測驗與工作表現有關，估計結果因職務、樣本及統計校正而異。單次線上作答能提供的個人工作能力資訊有限。")}>
-      <div className={styles.equations}><article><h3>{t("早期元分析", "Early meta-analysis", "早期後設分析")}</h3><p>{t("约 r = .51", "About r = .51", "約 r = .51")}</p><small><a href={originalValidity}>{t("Schmidt 与 Hunter，1998", "Schmidt and Hunter, 1998", "Schmidt 與 Hunter，1998")}</a></small></article><article><h3>{t("修订估计", "Revised estimate", "修訂後的估計")}</h3><p>{t("约 r = .31", "About r = .31", "約 r = .31")}</p><small><a href={revisedValidity}>{t("Sackett 等，2022", "Sackett and colleagues, 2022", "Sackett 等人，2022")}</a></small></article></div>
-      <p>{t("职业探索时，把解题偏好连回具体任务。比如尝试分析一份表格、复述一段规则或画出操作流程，结合工作兴趣与实际反馈再判断。", "For career exploration, connect your reasoning preferences to actual tasks. Try analysing a spreadsheet, summarizing rules or drawing a workflow, and consider your interests and the feedback you receive.", "探索職涯時，可以把偏好的解題方式連回實際工作。試著分析一份試算表、口頭整理規則，或畫出工作流程，再結合職業興趣及實際回饋作判斷。")}</p>
-    </Section>
-
-    <Section id="testimonials" question={headings["testimonials"]} title={t("打开样张，先看这五处", "Five things to look for in the sample report", "打開報告範例，先看這五處")} lead={t("以下条目来自费马公开报告可查阅的版块。样张中的分数用于演示报告读法。", "These sections appear in the public report sample. The example scores demonstrate how to read the report.", "以下內容可在公開報告範例查看。示例分數用來說明報告的讀法。")} tone="warm">
-      <div className={styles.evidence}>{[[t("答对题数", "Number correct", "答對題數"),t(`示例中答对 ${sample.correct} / ${sample.total} 题。`, `The sample has ${sample.correct} out of ${sample.total} correct.`, `範例在 ${sample.total} 題中答對 ${sample.correct} 題。`)],[t("答题正确率", "Accuracy", "答對率"),t(`示例为 ${sampleAccuracy}%，由答对题数与题量计算。`, `The sample has ${sampleAccuracy}% accuracy, calculated from the number correct and total questions.`, `範例答對率為 ${sampleAccuracy}%，由答對題數除以總題數得出。`)],[t("题型表现", "Performance by question type", "各題型表現"),t("结合各题型答对题数与分母阅读。", "Read the number correct alongside the total in each group.", "將每組答對題數與總題數一起看。")],[t("模型参考分与区间", "Reference score and model interval", "參考分數與模型估算區間"),t(`样张参考分为 ${scoringSample.score}，95% 模型估算区间为 ${scoringSample.interval}。`, `The sample score is ${scoringSample.score}, with a 95% model interval of ${scoringSample.interval}.`, `範例參考分數為 ${scoringSample.score}，95% 模型估算區間為 ${scoringSample.interval}。`)],[t("计分方法", "Scoring method", "計分方式"),t("打开报告查看本次得分的计算与解读边界。", "Open the report to check how the scores were calculated and what they can tell you.", "打開報告可查看本次成績的計算方式及解讀範圍。")]].map(([title,body])=><article key={title}><h3>{title}</h3><p>{body}</p></article>)}</div>
-      <Link href={samplePath}>{t("查看 52 题完整样张", "View the complete 52-question sample", "查看 52 題完整報告範例")} <ArrowRight size={16} aria-hidden /></Link>
-    </Section>
-
-    <Section id="faq" question={headings["faq"]} title={t("费马智商测试常见问题", "Frequently asked questions", "費馬智力測驗常見問題")}>
-      <div className={styles.faqGroup}>
-        {localizedIqAnFaq(locale).map(({ q, a }, index) => (
-          <details key={q} open={index < 3}>
+    <Section id="faq" question={headings["faq"]} title={t("费马智商测试常见问题", "FermatMind IQ test FAQ", "費馬智力測驗常見問題")}>
+      <div className={styles.iqQuestions}>
+        {localizedIqAnFaq(locale).map(({ id, q, a, related_links }, index) => (
+          <details key={q} id={`iq-faq-${id}`} open={index < 2}>
             <summary>{q}</summary>
             <p>{a}</p>
-            {index === 6 && <div className={styles.faqPrivacy}><Link href={privacyPath}>{t("查看隐私政策", "Read the Privacy Policy", "閱讀隱私政策")}</Link></div>}
+            {related_links?.map(link =>
+              <Link key={link.href} href={link.href}>{link.label}<ArrowRight size={16} aria-hidden /></Link>
+            )}
+            {id === "privacy" && <div className={styles.faqPrivacy}><Link href={privacyPath}>{t("查看隐私政策", "Read the Privacy Policy", "閱讀隱私政策")}</Link></div>}
           </details>
         ))}
       </div>
-      {start && <div className={styles["final-card"]}>
-        <h3>{t("准备好了？从第一题开始", "Ready? Start with question one", "準備好了嗎？從第一題開始")}</h3>
-        {start}
-      </div>}
+      {start && ((
+        <div className={styles.iqFinish}>
+          <svg aria-hidden="true" viewBox="0 0 1200 420" preserveAspectRatio="none" fill="none">
+            {Array.from({ length: 22 }, (_, i) => (
+              <path key={i} d={`M-20 ${130+i*12} C210 ${130-i*6} 205 ${440+i*5} 560 450 S960 ${80+i*17} 1220 ${135+i*12}`}
+                stroke="currentColor" strokeOpacity={0.42-i*.011} />
+            ))}
+          </svg>
+          <h3>{t("你的 IQ 处在哪个分数段？", "Where does your IQ score fall?", "你的 IQ 落在哪個區間？")}</h3>
+          <p>{t("通过 52 道原创题，探索你的空间想象、逻辑推理和工作记忆。选购完整报告，可查看 IQ 分数、估算区间和各项表现。", "Explore spatial reasoning, logic and working memory with 52 original questions. The optional paid report includes your IQ score, estimated range and performance by task.", "透過 52 道原創題，探索你的空間想像、邏輯推理和工作記憶。選購完整報告，可查看 IQ 分數、估計區間和各項表現。")}</p>
+          {renderStart(t("免费开始智商测试", "Start the free IQ test", "免費開始智力測驗"))}
+          <ul>{[t("免注册", "No sign-up", "免註冊"), t("约 30 分钟", "About 30 minutes", "約 30 分鐘"), t("免费基础报告", "Free basic report", "免費基礎報告")].map(item =>
+            <li key={item}><Check size={16} aria-hidden />{item}</li>)}</ul>
+        </div>
+      ))}
     </Section>
   </div>;
+}
+
+
+// Keep the worked example beside the matching row. Shares describe the theoretical
+// scale only. The IQ52 attempt and its scoring model never enter this illustration.
+function IqScaleExample({ locale }: { locale: IqAnLocale }) {
+  const t = iqAnText(locale);
+  return <div className={styles.scaleExample}>
+    <div className={styles.scaleWalk}>
+      <h3>{t("IQ 115 分是怎么算出来的？", "How do you get an IQ of 115?", "IQ 115 分是怎麼算出來的？")}</h3>
+      <ol>
+        <li><strong>{t("先确定和谁比较", "Identify the comparison group", "先確定和誰比較")}</strong><p>{t("以同龄人常模为例，先查这份测验中同年龄组的成绩分布。", "For age-based norms, look up how people your age performed on the same test.", "以同齡常模為例，先查這份測驗中同年齡組的成績分布。")}</p></li>
+        <li><strong>{t("看成绩离平均值有多远", "Measure the distance from average", "與平均數相差多少？")}</strong><p>{t("假设成绩高出平均值一个标准差，标准分就是", "One standard deviation above the mean gives ", "高於平均數一個標準差時，標準分數為")} <b>z = +1</b>{t("。", ".", "。")}</p></li>
+        <li><strong>{t("换算成 IQ 分数", "Convert to IQ", "換算成 IQ 分數")}</strong><p>{t("在均值为 100、标准差为 15 的量尺上，", "With a mean of 100 and a standard deviation of 15, ", "在平均數為 100、標準差為 15 的量尺上，")}<b>IQ = 100 + 15 × z</b>{t("。", ".", "。")}</p></li>
+      </ol>
+      <div className={styles.scaleEquation}>100 + 15 × 1 = <strong>115</strong></div>
+    </div>
+    <div className={styles.scaleRead}>
+      <table>
+        <caption>{t("IQ 分数与百分位对照", "IQ scores and percentiles", "IQ 分數與百分等級對照")}</caption>
+        <thead><tr><th scope="col">IQ</th><th scope="col">{t("百分位", "Percentile", "百分等級")}</th><th scope="col">{t("低于该分数", "Below", "低於該分數")}</th><th scope="col">{t("达到或更高", "At or above", "達到或更高")}</th></tr></thead>
+        <tbody>{iqFiveReferenceRows.map(([score, p, tail]) =>
+          <tr key={score} data-example={score === 115 || undefined}>
+            <th scope="row">{score}</th>
+            <td>{p}</td>
+            <td><span className={styles.scaleTrack} aria-hidden="true"><span style={{width:p+"%"}} /></span><span className={styles.scaleValue}>{p}%</span></td>
+            <td>{tail}%</td>
+          </tr>
+        )}</tbody>
+      </table>
+      <p>{t("按理论正态分布计算，约", "In a normal distribution, about ", "按理論常態分布計算，約")} <strong>84.1%</strong> {t("的分数低于 115，约", " of scores fall below 115 and ", "的分數低於 115，約")} <strong>15.9%</strong> {t("达到或超过 115。", " reach 115 or higher.", "達到或超過 115。")}</p>
+    </div>
+  </div>;
+}
+
+// These are group comparisons for specific tasks. Do not join them into an
+// individual IQ trajectory or treat the ages as scoring cutoffs for IQ52.
+function IqAgeGuide({ locale }: { locale: IqAnLocale }) {
+  const t = iqAnText(locale);
+  return <div className={styles.ageGuide}>
+    <figure className={styles.ageMeans}>
+      <figcaption>{t("各年龄的平均 IQ", "Average IQ by age", "各年齡的平均 IQ")} <span>{t("同龄常模示意", "Age norms illustrated", "同齡常模示意")}</span></figcaption>
+      <dl>
+        {[10, 15, 25, 45, 60, 75].map(age => (
+          <div key={age}><dt>{age} {t("岁", "years", "歲")}</dt><dd>100</dd></div>
+        ))}
+      </dl>
+      <p>{t("10 岁和 60 岁的人都得 100 分，说明两人都处在各自同龄人的平均水平，答对的题数却可能不同。图中六个年龄仅用于说明计分规则，未使用费马用户或人口调查数据。费马 IQ 测试中的年龄为选填信息，不参与参考分计算。", "A 10-year-old and a 60-year-old scoring 100 are each average for their age, even if their raw scores differ. The six ages illustrate the scoring rule. No survey or user data are plotted. Age is optional and does not affect your FermatMind score.", "10 歲和 60 歲的人都得 100 分，說明兩人都處在各自同齡者的平均水準，答對的題數卻可能不同。圖中六個年齡僅用於說明計分規則，未使用費馬使用者或人口調查資料。費馬 IQ 測驗中的年齡為選填資料，不參與參考分計算。")}</p>
+      <footer>
+        <a href="https://www.pearsonassessments.com/content/dam/school/global/clinical/us/assets/wisc-v/wisc-v-interpretive-report.pdf#page=3">{t("儿童 · WISC-V 报告示例（第 3 页）", "Children · WISC-V sample report (p. 3)", "兒童 · WISC-V 報告範例（第 3 頁）")}</a>
+        <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13303744/">{t("成人 · WAIS-IV 年龄校正方法", "Adults · WAIS-IV age adjustment", "成人 · WAIS-IV 年齡校正方法")}</a>
+      </footer>
+    </figure>
+    <div className={styles.ageCases}>
+      <article>
+        <h3>{t("孩子进步了，为什么 IQ 没变？", "Why hasn’t my child’s IQ changed as their skills improve?", "孩子進步了，為什麼 IQ 沒變？")}</h3>
+        <p>{t("假设一个孩子 8 岁时能记住一串数字，10 岁时能记住更长的一串。如果同龄孩子也有相近的进步，他在同龄人中的位置就可能保持稳定。读儿童智力报告时，可以把原始成绩和同龄标准分分开看。", "A child might remember longer strings of digits at 10 than at 8. If peers improve at a similar rate, the child’s relative standing can stay steady. Check both raw and age-adjusted scores.", "假設一個孩子 8 歲時能記住一串數字，10 歲時能記住更長的一串。如果同齡孩子也有相近的進步，他在同齡者中的位置就可能保持穩定。讀兒童智力報告時，可以把原始成績和同齡標準分分開看。")}</p>
+      </article>
+      <article>
+        <h3>{t("年龄越大，智商就越低吗？", "Does IQ decline with age?", "年齡越大，智商就越低嗎？")}</h3>
+        <p>{t("不能从年龄直接推算 IQ。比如，60 岁的人在限时任务上可能比 25 岁的人慢，却能更准确地解释生僻词。即使两人总分相同，处理信息的速度和积累的知识也可能很不一样。", "Age alone can’t tell you someone’s IQ. A 60-year-old might take longer than a 25-year-old on timed tasks yet define words more precisely. Equal overall scores can reflect different mixes of speed and knowledge.", "不能從年齡直接推算 IQ。比如，60 歲的人在限時任務上可能比 25 歲的人慢，卻能更準確地解釋生僻詞。即使兩人總分相同，處理資訊的速度和積累的知識也可能很不一樣。")}</p>
+      </article>
+    </div>
+    <div id="iq-age-peaks" className={styles.ageResearch}>
+      <div>
+        <h3>{t("人的智力在几岁达到巅峰？", "At what age does intelligence peak?", "人的智力在幾歲達到巔峰？")}</h3>
+        <p><strong>{t("不同认知能力达到高峰的时间并不一致。", "Different skills peak at different ages. ", "不同認知能力達到高峰的時間並不一致。")}</strong>{t("在 ", "In a ", "在 ")}<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4441622/">{t("2015 年发表的研究", "2015 study", "2015 年發表的研究")}</a>{t("中，Hartshorne 和 Germine 分析了 48,537 名在线参与者的数据，并结合标准化智力与记忆测验的常模，比较了不同年龄的人在各项任务中的表现。仅看词汇知识，两组数据中表现最好的年龄就相差约 20 岁。", ", Hartshorne and Germine examined 48,537 online participants alongside norms for intelligence and memory tests. Even vocabulary peaks differed by about 20 years between datasets.", "中，Hartshorne 和 Germine 分析了 48,537 名線上參與者的資料，並結合標準化智力與記憶測驗的常模，比較了不同年齡的人在各項任務中的表現。光是詞彙知識，兩組資料中表現最佳的年齡就相差約 20 歲。")}</p>
+        <p>{t("从陌生的图形中推断变化规律，主要用到流体智力（Gf）。解释一个成语的含义，则更多依靠长期积累的知识，也就是晶体智力（Gc）。", "Inferring a rule from unfamiliar shapes draws on fluid intelligence (Gf). Explaining an idiom draws more on accumulated knowledge, or crystallized intelligence (Gc).", "從陌生的圖形中推斷變化規律，主要用到流體智力（Gf）。解釋一個成語的含義，則更多依靠長期積累的知識，也就是晶體智力（Gc）。")}</p>
+      </div>
+      <figure>
+        <figcaption>{t("不同任务在什么年龄表现较好？", "When did each skill peak in the study?", "不同任務在什麼年齡表現較好？")}</figcaption>
+        <dl>
+          <div><dt>{t("信息加工速度", "Processing speed", "訊息處理速度")}</dt><dd>{t("约 18–19 岁达到高峰", "Around 18–19", "約 18–19 歲達到高峰")}</dd></div>
+          <div><dt>{t("短时记忆", "Short-term memory", "短時記憶")}</dt><dd>{t("约 25–35 岁相对稳定", "Stable around 25–35", "約 25–35 歲相對穩定")}</dd></div>
+          <div><dt>{t("词汇知识 · 韦氏常模", "Vocabulary · Wechsler norms", "詞彙知識 · 魏氏常模")}</dt><dd>{t("接近 50 岁达到高峰", "Near 50", "接近 50 歲達到高峰")}</dd></div>
+          <div><dt>{t("词汇知识 · 在线样本", "Vocabulary · online sample", "詞彙知識 · 線上樣本")}</dt><dd>{t("约 70 岁达到高峰", "Around 70", "約 70 歲達到高峰")}</dd></div>
+        </dl>
+        <p>{t("这些年龄描述研究样本的群体趋势，不能预测个人的 IQ 会在几岁达到最高点。", "These group trends cannot predict when your own IQ will peak.", "這些年齡描述研究樣本的群體趨勢，不能預測個人的 IQ 會在幾歲達到最高點。")}</p>
+        <p><a href="https://news.mit.edu/2015/brain-peaks-at-different-ages-0306">{t("麻省理工学院（MIT）研究解读", "MIT’s summary of the research", "麻省理工學院（MIT）研究解讀")}</a></p>
+      </figure>
+    </div>
+  </div>;
+}
+
+function MensaGuide({ locale }: { locale: IqAnLocale }) {
+  const t = iqAnText(locale);
+const membershipExamples = [
+  { name: "Mensa International", short: "Mensa", percentile: 98, share: "2%", score: "130.8", detail: t("门萨的门槛相当于每 50 人中约有 1 人。各地分会按测验版本审核成绩。", "About 1 in 50 people meet this threshold. Chapters check which test and edition you took.", "門薩的門檻相當於每 50 人中約有 1 人。各地分會按測驗版本審查成績。"), href: "https://www.mensa.org/getting-your-iq-tested-faqs/" },
+  { name: "Intertel", short: "Intertel", percentile: 99, share: "1%", score: "134.9", detail: t("每 100 人中约有 1 人达到这个位置。达到门槛的人数约为门萨的一半。", "About 1 in 100 reach this level, half as many as at Mensa’s threshold.", "每 100 人中約有 1 人達到這個位置。達到門檻的人數約為門薩的一半。"), href: "https://www.intertel-iq.org/join-us" },
+  { name: "Triple Nine Society", short: "Triple Nine", percentile: 99.9, share: "0.1%", score: "146.4", detail: t("每 1,000 人中约有 1 人达到这个位置。申请人须成年，并提供合格的成绩证明。", "About 1 in 1,000 reach this level. Applicants must be adults and provide accepted test results.", "每 1,000 人中約有 1 人達到這個位置。申請人須成年，並提供合格的成績證明。"), href: "https://www.triplenine.org/WhatisTNS/Constitution.aspx" },
+];
+
+const testRoutes = [
+  { name: t("费马在线智商测试", "FermatMind online IQ test", "費馬線上智力測驗"), label: t("费马自测", "Self-test", "費馬自測"), goal: t("了解推理表现", "Explore your reasoning", "了解推理表現"), icon: Puzzle },
+  { name: t("美国门萨入会测验", "American Mensa admission test", "美國門薩入會測驗"), label: t("美国门萨", "US Mensa", "美國門薩"), goal: t("申请门萨会员", "Join Mensa", "申請門薩會員"), icon: BadgeCheck },
+  { name: t("心理师专业评估", "Assessment by a psychologist", "心理師專業評估"), label: t("专业评估", "Assessment", "專業評估"), goal: t("获取正式评估报告", "Get a formal report", "取得正式評估報告"), icon: ClipboardList },
+];
+const routeDetails = [
+  [t("能拿到 IQ 分数吗？", "Will I get an IQ score?", "能拿到 IQ 分數嗎？"), t("完整报告提供 IQ 参考分和估算区间，可按次选购", "The optional one-time purchase includes an estimated IQ and interval", "完整報告提供 IQ 參考分和估計區間，可單次購買"), t("只通知是否达到入会标准，不提供 IQ 分数或百分位", "You learn whether you qualify, without an IQ score or percentile", "只通知是否達到入會標準，不提供 IQ 分數或百分等級"), t("若做完整智力测验，可请心理师解释总分和分项成绩", "Ask the psychologist to explain overall and individual scores after a full assessment", "若做完整智力測驗，可請心理師解釋總分和分項分數")],
+  [t("能看出强弱项吗？", "Will I see strengths and weaknesses?", "能看出強弱項嗎？"), t("完整报告可对照图形规律、空间想象等题型的表现", "Compare patterns, mental rotation and other tasks in the full report", "完整報告可對照圖形規律、空間想像等題型的表現"), t("不提供个人能力分析", "No individual skills analysis", "不提供個人能力分析"), t("可结合常模和测量误差，解释各项能力的差异", "Interpret differences using norms and measurement error", "可結合常模和測量誤差，解釋各項能力的差異")],
+  [t("结果怎么用？", "What can I use it for?", "結果怎麼用？"), t("找出值得复盘的题型，不能用作入会证明", "Choose tasks to review. Not accepted for admission", "找出值得回顧的題型，不能用作入會證明"), t("达到标准后可申请入会", "Apply for membership if you qualify", "達到標準後可申請入會"), t("按评估目的讨论学习支持或其他建议", "Discuss learning support or other recommendations", "按評估目的討論學習支援或其他建議")],
+  [t("谁可以参加？", "Who can take it?", "誰可以參加？"), t("主要供成人自测", "Designed for adult self-assessment", "主要供成人自測"), t("通常须满 14 岁，需出示带照片和出生日期的身份证明", "Generally age 14+ with photo ID showing date of birth", "通常須滿 14 歲，需出示帶照片和出生日期的身分證明"), t("儿童和成人可按年龄选择适用量表", "Age-appropriate tests for children and adults", "兒童和成人可按年齡選擇適用量表")],
+  [t("怎么开始？", "How do I start?", "怎麼開始？"), t("免注册，直接在本页作答", "Begin here without signing up", "免註冊，直接在本頁作答"), t("预约当地分会场次或指定考试中心", "Book a local session or testing center", "預約當地分會場次或指定考試中心"), t("先向接收报告的机构确认要求，再预约心理师", "Check the recipient’s requirements before booking", "先向接收報告的機構確認要求，再預約心理師")],
+  [t("需要多久？", "How long does it take?", "需要多久？"), t("52 题，建议预留 30 分钟，全卷不限时", "52 questions, about 30 minutes, no overall time limit", "52 題，建議預留 30 分鐘，整份測驗不限時"), t("约 1–2 小时", "About 1–2 hours", "約 1–2 小時"), t("视访谈和测验项目而定，可能分次完成", "Interviews and testing may take several visits", "視訪談和測驗專案而定，可能分次完成")],
+  [t("何时出结果？", "When do I get results?", "何時出結果？"), t("交卷后免费查看答对题数和正确率", "After submission, see your total correct and percentage score for free", "交卷後免費查看答對題數和答對率"), t("选择单独预约的考场，通常几天内收到通知", "Usually within days for private testing", "選擇單獨預約的考場，通常幾天內收到通知"), t("预约时确认反馈时间和书面报告出具日期", "Confirm feedback and written report dates when booking", "預約時確認回饋時間和書面報告出具日期")],
+  [t("可以重测吗？", "Can I retake it?", "可以重測嗎？"), t("可以，熟悉题目可能影响成绩", "Yes, but familiarity can affect scores", "可以，熟悉題目可能影響成績"), t("至少间隔 8 周，且须有可用的测验版本", "At least eight weeks apart, subject to available test versions", "至少間隔 8 周，且須有可用的測驗版本"), t("由心理师根据量表和上次测验时间判断", "Depends on the test and time since your last assessment", "由心理師根據量表和上次測驗時間判斷")],
+];
+
+
+  return <div className={styles.mensaGuide}>
+    <div className={styles.thresholdGrid}>
+      {membershipExamples.map(({ name, percentile, score, detail, href }) => (
+        <article key={name}>
+          <strong>{locale === "zh-TW" && <small>百分等級 </small>}{percentile}{locale !== "zh-TW" && <small>{locale === "en" ? "th percentile" : " 百分位"}</small>}</strong>
+          <h3><a href={href}>{name} ↗</a></h3>
+          <p>{detail}</p>
+          <span>{t("标准差 15 ≈", "SD 15 ≈ ", "標準差 15 ≈ ")} {score} {t("分", "", "分")} {percentile === 98 && t(" · 标准差 16 ≈ 132.9 分", " · SD 16 ≈ 132.9", " · 標準差 16 ≈ 132.9 分")}</span>
+        </article>
+      ))}
+    </div>
+    <p>{t("1946 年，罗兰·贝里尔和兰斯洛特·韦尔在", "In 1946, Roland Berrill and Lancelot Ware ", "1946 年，羅蘭·貝里爾和蘭斯洛特·韋爾在")}<a href="https://www.us.mensa.org/learn/about/mensas-history/">{t("英国牛津创立门萨", "founded Mensa in Oxford, England", "英國牛津創立門薩")}</a>{t("。加入门萨没有学历或职业门槛。不同智力测验给同一水平标出的分数可能不同，所以门萨用成绩在参照人群中的位置来界定资格。", ". Membership has no education or occupation requirement. Different tests assign different scores to the same relative standing, so Mensa uses percentiles.", "。加入門薩沒有學歷或職業門檻。不同智力測驗給相同水準標出的分數可能不同，所以門薩用成績在參照人群中的位置來界定資格。")}</p>
+    <div>
+      <h3>{t("门萨要求的第 98 百分位，换算成 IQ 是多少？", "What IQ score is the 98th percentile for Mensa?", "門薩要求的百分等級 98，換算成 IQ 是多少？")}</h3>
+      <p>{t("第 98 百分位意味着约 98% 的参照人群得分更低，和答对 98% 的题是两回事。在均值为 100 的正态模型中，这个位置比均值高约 2.054 个标准差。标准差为 15 时约为", "At the 98th percentile, roughly 98% of the reference group score lower. That differs from getting 98% of questions right. On a normal scale centered at 100, this is about 2.054 standard deviations above average. With an SD of 15 that gives ", "百分等級 98意味著約 98% 的參照人群得分更低，和答對 98% 的題是兩回事。在平均數為 100 的常態模型中，這個位置比平均數高約 2.054 個標準差。標準差為 15 時約為")} <b>{t("130.8 分", "130.8", "130.8 分")}</b>{t("，换成 16 时约为", ", or with an SD of 16, ", "，換成 16 時約為")} <b>{t("132.9 分", "132.9", "132.9 分")}</b>{t("。", ".", "。")}</p>
+      <p>{t("为什么", "Why does ", "為什麼")}<a href="https://www.us.mensa.org/join/testscores/qualifying-test-scores/">{t("美国门萨的成绩表", "American Mensa’s score table", "美國門薩的成績表")}</a>{t("写的是 130 分？上面的数字是理论换算，申请时要查具体量表的合格线。WAIS-IV 看全量表智商（FSIQ），即使工作记忆指数达到 135 分，全量表智商只有 125 分，也未达到 130 分的要求。", " list 130? The calculations above are theoretical. Applications follow the published cutoff for each test. For WAIS-IV, a working memory index of 135 with a full-scale IQ of 125 falls short of the required FSIQ of 130.", "寫的是 130 分？上面的數字是理論換算，申請時要查具體量表的合格線。WAIS-IV 看全量表智商（FSIQ），即使工作記憶指數達到 135 分，全量表智商只有 125 分，也未達到 130 分的要求。")}</p>
+    </div>
+    <figure className={styles.mensaPeople}>
+      <figcaption>{t("每 1,000 人中，有多少人达标？", "How many people in 1,000 reach each cutoff?", "每 1,000 人中，有多少人達標？")}</figcaption>
+      <dl>
+        {membershipExamples.map(({ short, percentile, share, score }) => {
+          const count = Math.round((100 - percentile) * 10);
+          return <div key={short}>
+            <dt>{short}<small>{t("第 ", "P", "百分等級 ")} {percentile} {t("百分位 · 前", " · top ", " · 前")} {share}</small></dt>
+            <dd>
+              <svg aria-hidden="true" viewBox="0 0 476 32" fill="currentColor">
+                {Array.from({ length: 20 }, (_, index) => (
+                  <path key={index} data-lit={index < count} transform={`translate(${index * 24} 0)`}
+                    d="M10 0a5 5 0 1 1 0 10 5 5 0 1 1 0-10ZM1 21v-3q0-6 6-6h6q6 0 6 6v3a2 2 0 0 1-4 0v-3h-.5v12a2 2 0 0 1-4 0v-7h-1v7a2 2 0 0 1-4 0V18H5v3a2 2 0 0 1-4 0Z" />
+                ))}
+              </svg>
+              <span><b>{count}</b> {t("人", count === 1 ? " person" : " people", "人")}<small>IQ ≈ {score}</small></span>
+            </dd>
+          </div>;
+        })}
+      </dl>
+      <p>{t("每个彩色人形代表 1 人。图中只展示分数最高的 20 人，三行按同一组人比较，人数不能相加。IQ 按均值 100、标准差 15 的正态模型估算。", "Each colored icon represents one person. Only the top 20 are shown. The rows describe the same group, so counts overlap. IQ estimates assume a normal distribution with mean 100 and SD 15.", "每個彩色人形代表 1 人。圖中只展示分數最高的 20 人，三行按同一組人比較，人數不能相加。IQ 按平均數 100、標準差 15 的常態模型估算。")}</p>
+    </figure>
+    <p>{t("想知道自己的分数落在哪里？在", "Move the marker on the ", "想知道自己的分數落在哪裡？在")}<a href="#iq-score-ranges">{t("IQ 分数分布图", "IQ distribution chart", "IQ 分數分布圖")}</a>{t("上移动标记，查看理论百分位和区间占比。比较不同报告前，先核对", " to compare theoretical percentiles and range shares. Before comparing reports, check the ", "上移動標記，查看理論百分等級和區間佔比。比較不同報告前，先核對")}<a href="#iq-scale-note">{t("量表的标准差", "standard deviation", "量表的標準差")}</a>{t("。费马的", ". FermatMind’s ", "。費馬的")}<a href="#iq52-scoring-formulas">{t("参考分", "estimated score", "參考分")} </a>{t("也用 100 和 15 换算，但尚无公开人群常模，不能据此推断实际排名。还可以了解", " also uses 100 and 15. Without published population norms it cannot establish your rank. Learn ", "也用 100 和 15 換算，但尚無公開母群體常模，不能據此推斷實際排名。還可以了解")}<a href="#online-accuracy">{t("测量误差如何影响结果", "how measurement error affects results", "測量誤差如何影響結果")}</a>{t("。", ".", "。")}</p>
+    <div id="iq-test-comparison" className={styles.routeChoice}>
+      <h3 id="iq-test-comparison-title">{t("在线智商测试、门萨入会测验和心理师评估，怎么选？", "Online IQ test, Mensa test or professional assessment?", "線上智力測驗、門薩入會測驗和心理師評估，該怎麼選？")}</h3>
+      <p>{t("先看你打算把结果用在哪里。想了解自己的推理表现，可以在线自测。", "Choose based on what you need. Try a self-test to explore reasoning skills. ", "先看你打算把結果用在哪裡。想了解自己的推理表現，可以線上自測。")}<b>{t("美国门萨的入会测验只告诉你是否达标。", "American Mensa’s test tells you whether you qualify. ", "美國門薩的入會測驗只告訴你是否達標。")}</b>{t("如果学校要求提交智力评估报告，预约前先问清楚学校接受哪些", "If a school requires a formal report, first ask which ", "如果學校要求提交智力評估報告，預約前先問清楚學校接受哪些")}<a href="#classic-iq-tests">{t("智力量表和版本", "tests and editions it accepts", "智力量表和版本")}</a>{t("。", ".", "。")}</p>
+      <table className={styles.routeTable} aria-labelledby="iq-test-comparison-title">
+        <thead><tr><th scope="col">{t("你的目标", "Your goal", "你的目標")}</th>{testRoutes.map(({ name, goal, icon: Icon }) =>
+          <th scope="col" key={name}><Icon size={23} strokeWidth={1.7} aria-hidden /><strong>{goal}</strong><span>{name}</span></th>
+        )}</tr></thead>
+        <tbody>{routeDetails.map(([label, ...cells]) => <tr key={label}>
+          <th scope="row">{label}</th>
+          {cells.map((cell, i) => <td key={testRoutes[i].name} data-label={testRoutes[i].label}>{cell}</td>)}
+        </tr>)}</tbody>
+      </table>
+      <p className={styles.routeNote}>{t("美国门萨的", "For US examples see ", "美國門薩的")}<a href="https://www.us.mensa.org/join/testing/">{t("测验安排", "testing arrangements", "測驗安排")}</a>{t("与", " and ", "與")}<a href="https://www.rochester.us.mensa.org/join-mensa.php/">{t("罗切斯特分会的年龄要求", "Rochester Mensa’s age requirements", "羅切斯特分會的年齡要求")}</a>{t("仅供参考。其他地区请查当地分会规定。", ". Check local rules elsewhere.", "僅供參考。其他地區請查當地分會規定。")}</p>
+    </div>
+    <div className={styles.mensaDecision}>
+      <h3>{t("网上测出 IQ 130 分，能用来申请门萨吗？", "Can I join Mensa with an online IQ score of 130?", "線上測出 IQ 130，可以申請加入門薩嗎？")}</h3>
+      <p><b>{t("费马的在线自测成绩不能作为入会证明。", "FermatMind results cannot serve as proof for admission. ", "費馬的線上自測成績不能作為入會證明。")}</b>{t("即使分数相同，自行答题也缺少正式测验的身份核验和监考环节。", "Self-testing lacks identity checks and supervision, even if the score matches. ", "即使分數相同，自行作答也缺少正式測驗的身分核驗和監考環節。")}<a href="https://www.mensa.org/getting-your-iq-tested-faqs/">{t("国际门萨", "Mensa International", "國際門薩")}</a>{t("也明确说明，官网的 IQ Challenge 仅供练习。", " also describes its online IQ Challenge as practice only.", "也明確說明，官網的 IQ Challenge 僅供練習。")}</p>
+      <p>{t("如果已有受监督的正式测验报告，可先向当地分会确认是否接受该版本，再按要求", "If you already have a supervised test report, check that your chapter accepts the edition before you ", "如果已有受監督的正式測驗報告，可先向當地分會確認是否接受該版本，再按要求")}<a href="https://www.us.mensa.org/join/testscores/qualifyingscorefaq/">{t("提交成绩证明", "submit evidence", "提交成績證明")}</a>{t("。没有符合要求的报告，可以直接预约分会的入会测验。", ". Otherwise, book an admission test with your chapter.", "。沒有符合要求的報告，可以直接預約分會的入會測驗。")}</p>
+    </div>
+  </div>;
+}
+
+function IqTopics({ locale }: { locale: IqAnLocale }) {
+  const t = iqAnText(locale);
+  const atlas = globalHistoryAtlasPath(locale, "cox-1926");
+  const byField = (field: string) => `${atlas}?field=${encodeURIComponent(field)}#atlas-rows`;
+  const topics = [
+    [LibraryBig, t("历史名人智商图鉴", "Historical IQ estimates", "歷史名人智商圖鑑"), t("查阅 301 位历史人物的两阶段估值，了解考克斯如何根据传记资料估算智商。", "Explore both estimates for 301 historical figures and learn how Cox used biographical evidence.", "查閱 301 位歷史人物的兩階段估值，了解考克斯如何根據傳記資料估算智商。"), [
+      [t("全部 301 人", "All 301 profiles", "全部 301 人"), atlas], [t("研究方法", "Research methods", "研究方法"), atlas + "#atlas-method"],
+    ]],
+    [Shapes, t("按领域查找名人", "Browse by field", "按領域查詢名人"), t("想找牛顿以外的科学家，或看看哪些作家和艺术家也收录在这项研究里？", "Explore scientists beyond Newton or look up writers and artists in Cox’s study.", "想找牛頓以外的科學家，或看看哪些作家和藝術家也收錄在這項研究裡？"), [
+      [t("科学技术", "Science and technology", "科學技術"), byField(t("科学技术", "Science & technology", "科學技術"))], [t("文学", "Literature", "文學"), byField(t("文学", "Literature", "文學"))], [t("艺术设计", "Art and design", "藝術設計"), byField(t("艺术设计", "Arts & design", "藝術設計"))],
+    ]],
+    [ChartSpline, t("IQ 分数与百分位", "IQ scores and percentiles", "IQ 分數與百分等級"), t("在分布图上选一个分数，查看理论百分位，再比较不同量表的分数差异。", "Pick a score to see its theoretical percentile and compare scales.", "在分布圖上選一個分數，查看理論百分等級，再比較不同量表的分數差異。"), [
+      [t("IQ 分布图", "IQ distribution", "IQ 分布圖"), "#iq-score-ranges"], [t("标准差与换算", "Score conversion", "標準差與換算"), "#iq-scale-note"],
+    ]],
+    [Timer, t("智商与年龄", "IQ and age", "智商與年齡"), t("为什么各年龄组的平均 IQ 都能是 100？记忆力和词汇能力会同时达到高峰吗？", "Why can every age group average 100? Do memory and vocabulary peak together?", "為什麼各年齡組的平均 IQ 都能是 100？記憶力和詞彙能力會同時達到高峰嗎？"), [
+      [t("各年龄段平均 IQ", "Average IQ by age", "各年齡段平均 IQ"), "#average-iq-by-age"], [t("认知高峰", "Cognitive peaks", "認知高峰"), "#iq-age-peaks"],
+    ]],
+    [Award, t("高智商与门萨", "High IQ and Mensa", "高智商與門薩"), t("了解门萨所说的前 2% 意味着什么，以及申请入会时哪些成绩可以作为证明。", "Explore what the top 2% means and which scores count for admission.", "了解門薩所說的前 2% 意味著什麼，以及申請入會時哪些成績可以作為證明。"), [
+      [t("门萨入会标准", "Mensa requirements", "門薩入會標準"), "#mensa"], [t("测验对比", "Compare tests", "測驗對比"), "#iq-test-comparison"],
+    ]],
+    [Microscope, t("智商测试的科学依据", "The science behind IQ tests", "智力測驗的科學依據"), t("比较韦氏和瑞文测验考察的能力，了解怎样判断在线智商测试的可靠性。", "Compare Wechsler and Raven’s tasks and learn how to evaluate online results.", "比較魏氏和瑞文氏測驗考察的能力，了解怎樣判斷線上智力測驗的可靠性。"), [
+      [t("经典智力量表", "Classic tests", "經典智力量表"), "#classic-iq-tests"], [t("在线测试准吗", "Test accuracy", "線上測驗準嗎"), "#online-accuracy"],
+    ]],
+  ] as const;
+  return <nav className={styles.iqTopics} id="iq-topics" aria-labelledby="iq-topics-title">
+    <h3 id="iq-topics-title">{t("名人智商图鉴与 IQ 专题", "Famous people’s IQs and related topics", "名人智商圖鑑與 IQ 專題")}</h3>
+    <ul>{topics.map(([Icon, title, description, links]) => <li key={title}>
+      <h4><Icon size={21} aria-hidden />{title}</h4>
+      <p>{description}</p>
+      <div>{links.map(([label, href]) => href.startsWith("#")
+        ? <a key={href} href={href}>{label}</a>
+        : <Link key={href} href={href} prefetch={false}>{label}</Link>)}</div>
+    </li>)}</ul>
+  </nav>;
+}
+
+function IqJourney({ locale, samplePath, start }: { locale: IqAnLocale; samplePath: string; start: ReactNode }) {
+  const t = iqAnText(locale);
+  const sample = getSample(locale);
+  const sampleAccuracy = sample.percentCorrect?.toFixed(1);
+  return <>
+    <ol className={styles.iqJourney}>
+      <li>
+        <h3><span>1</span>{t("观察规律，选择答案", "Find the rule and choose an answer", "觀察規律，選擇答案")}</h3>
+        <p>{t("做图形题时，先看哪些地方变了，再看每一步是否遵循同一条规律。遇到记忆题，请留意短暂显示的材料。", "Notice what changes between shapes. Does the same rule explain every step? On memory items, watch for prompts that appear only briefly.", "做圖形題時，先看哪些地方變了，再看每一步是否遵循同一條規律。遇到記憶題，請留意短暫顯示的材料。")}</p>
+        <IqPracticePattern locale={locale} />
+        <small>{t("本页开答区的前 3 题计入成绩，答完后保留答案，从第 4 题继续。", "The first three questions in the test area count toward your result. Your answers carry over when you continue at question four.", "本頁最上方的前 3 題計入成績，答完後保留答案，從第 4 題繼續。")}</small>
+      </li>
+      <li>
+        <h3><span>2</span>{t("了解 IQ 参考分怎么算", "How your IQ score is estimated", "了解 IQ 參考分怎麼算")}</h3>
+        <p>{t("正确率只看答对了多少题。模型还会考虑你答对了哪些题，以及每道题的预设难度等因素。因此，答对题数相同，参考分也可能不同。", "Your percentage score gives each question equal weight. The IQ estimate also factors in each item’s preset difficulty, so two people with the same total can get different estimates.", "答對率只看答對了多少題。模型還會考慮你答對了哪些題，以及每道題的預設難度等因素。因此，答對題數相同，參考分也可能不同。")}</p>
+        <div className={styles.scoreExample}>
+          <strong>{t("同一份答卷，两种读法", "One response set, two perspectives", "同一份答卷，兩種讀法")}</strong>
+          <div>{t("答对", "Correct answers: ", "答對")} {sample.correct} / {sample.total} {t("题", " questions", "題")} <ArrowRight aria-hidden size={16}/><b>{sampleAccuracy}%</b></div>
+          <div>{t("逐题作答记录", "Item responses", "逐題作答紀錄")} <ArrowRight aria-hidden size={16}/><b>IQ {scoringSample.score}</b></div>
+          <small>{t("交卷后免费查看答对题数和正确率。IQ 参考分由模型单独估算。", "See how many you got right and your percentage score for free. The model uses individual responses to estimate IQ.", "交卷後免費查看答對題數和答對率。IQ 參考分由模型單獨估算。")}</small>
+        </div>
+        <a href="#iq52-scoring-formulas">{t("查看 IQ 计分原理", "See the scoring method", "查看 IQ 計分原理")} <ArrowRight aria-hidden size={16}/></a>
+      </li>
+      <li>
+        <h3><span>3</span>{t("对照报告，看看各题型表现", "Compare results by task", "對照報告，看看各題型表現")}</h3>
+        <p>{t("先看 IQ 参考分和估算区间，再对照每类题的题量。样张里，视觉空间题答对得更少，但在这类题里答对的比例反而更高。", "Read the estimate and interval together, then check the item counts. In the sample, fewer correct spatial answers still yield higher accuracy than visual patterns.", "先看 IQ 參考分和估計區間，再對照每類題的題量。範例裡，視覺空間題答對得更少，但在這類題裡答對的比例反而更高。")}</p>
+        <div className={styles.reportExample}>
+          <strong>{t("报告样张 · IQ 参考分", "Sample report · Estimated IQ", "報告範例 · IQ 參考分")} {scoringSample.score}</strong>
+          <small>{t("95% 模型估算区间为", "95% model interval: ", "95% 模型估計區間為")} {scoringSample.interval}</small>
+          {sample.dimensions.filter(d => d.code === "VSPR" || d.code === "VSI").map(d =>
+            <div key={d.code}>{d.code === "VSPR" ? t("图形规律", "Visual patterns", "圖形規律") : t("视觉空间", "Spatial reasoning", "視覺空間")}
+              <i aria-hidden><i style={{width:`${d.percentCorrect}%`}} /></i>
+              <b>{d.correct}/{d.total}</b></div>)}
+          <small>{t("含 IQ 参考分和题型明细的完整报告可按次选购。", "The full report with estimated IQ and task details is an optional one-time purchase.", "含 IQ 參考分和題型明細的完整報告可單次購買。")}</small>
+        </div>
+        <Link href={samplePath}>{t("查看完整报告样张", "Explore the sample report", "查看完整報告範例")} <ArrowRight aria-hidden size={16}/></Link>
+      </li>
+    </ol>
+    {start && <div className={styles.journeyEnd}>{start}
+      <div>{[t("52 道原创题", "52 original questions", "52 道原創題"),t("约 30 分钟", "About 30 minutes", "約 30 分鐘"),t("无需注册", "No account needed", "無需註冊")].map(item => <span key={item}><Check size={15} aria-hidden/>{item}</span>)}</div>
+    </div>}
+  </>;
+}
+
+function IqAccuracy({ locale, question, start, samplePath }: { locale: IqAnLocale; question: string; start: ReactNode; samplePath: string }) {
+  const t = iqAnText(locale);
+  const sample = getSample(locale);
+  const interval = sample.irt?.interval;
+  const score = Number(sample.irt?.label);
+  const x = (value: number) => 24 + (value - 90) * 9;
+  const rows = sample.dimensions.flatMap(({code, correct, total}) =>
+    (code === "VSPR" || code === "WMR") && correct !== null && total && correct < total
+      ? [{name: code === "VSPR" ? t("图形规律", "Visual patterns", "圖形規律") : t("工作记忆", "Working memory", "工作記憶"), correct, total}] : []);
+  return <Section id="online-accuracy" question={question} title={t("在线 IQ 测试准吗？", "Are online IQ tests accurate?", "線上 IQ 測驗準嗎？")}
+    lead={t("在线智商测试能反映你这次做推理题的表现。要判断一个分数有多准，还要看题目如何校准、用谁作比较，以及测量误差有多大。费马 52 题使用预设参数估算 IQ 参考分，目前没有公开的同龄人常模，不能据此判断你超过了多少同龄人。", "An online test can show how you handled specific reasoning tasks. Precision depends on item calibration, the comparison group and measurement error. FermatMind uses preset parameters for its 52 items and has no published age norms, so it cannot tell you how many peers you outscored.", "線上智力測驗能反映你這次做推理題的表現。要判斷一個分數有多準，還要看題目如何校準、用誰作比較，以及測量誤差有多大。費馬 52 題使用預設參數估算 IQ 參考分，目前沒有公開的同齡常模，不能據此判斷你超過了多少同齡者。")}>
+    <div className={styles.accuracyGuide}>
+      {interval && Number.isFinite(score) && <div className={styles.accuracyPair}>
+        <div>
+          <h3>{t("网上测出 IQ", "How precise is an online IQ score of ", "網路上測出 IQ")} {score}{t("，误差有多大？", "?", "，誤差有多大？")}</h3>
+          <p>{t("以", "In the ", "以")} <a href={samplePath}>{t("费马公开报告样张", "FermatMind sample report", "費馬公開報告範例")}</a>{t("为例，", ", ", "為例，")}{score} {t("是这份答卷的参考分，", " is the estimated score and the ", "是這份答卷的參考分，")}<strong>{t("95% 模型估算区间为", "95% model interval is ", "95% 模型估計區間為")} {interval.join("–")}{t(" 分", "", " 分")}</strong>{t("。模型根据每道题的作答情况估算分数和区间，换一份答卷，区间也可能变宽或变窄。", ". The model uses individual responses, so a different response pattern can produce a wider or narrower interval.", "。模型根據每道題的作答情況估算分數和區間，換一份答卷，區間也可能變寬或變窄。")}</p>
+          <p>{t("这里的 95% 描述模型估算的不确定性。它既不代表测试有 95% 的准确率，也不保证下次得分落在这段范围内。", "The 95% describes uncertainty in the model estimate. It neither means the test is 95% accurate nor guarantees your next score will fall inside the interval.", "這裡的 95% 描述模型估算的不確定性。它既不代表測驗有 95% 的準確率，也不保證下次得分落在這段範圍內。")}</p>
+          <a href="#iq52-scoring-formulas">{t("查看参考分和区间的计算方法", "How the estimate and interval are calculated", "查看參考分和區間的計算方法")}</a>
+        </div>
+        <figure className={styles.precisionBand}>
+          <strong>{t("费马 52 题报告样张", "FermatMind · 52-question sample", "費馬 52 題報告範例")}</strong>
+          <svg viewBox="0 0 408 166" role="img" aria-label={t(`参考分 ${score}，95% 模型估算区间 ${interval[0]} 至 ${interval[1]} 分`, `Estimated IQ ${score}, 95% model interval ${interval[0]} to ${interval[1]}`, `參考分 ${score}，95% 模型估算區間 ${interval[0]} 至 ${interval[1]} 分`)}>
+            <defs><linearGradient id="iqPrecision"><stop stopColor="#245aff"/><stop offset="1" stopColor="#7546e6"/></linearGradient></defs>
+            <rect x="24" y="83" width="360" height="10" rx="5" fill="#e0e6fa"/>
+            <rect x={x(interval[0])} y="83" width={x(interval[1])-x(interval[0])} height="10" fill="url(#iqPrecision)"/>
+            {[90,...interval,130].map(v=><g key={v}>
+              <path d={`M${x(v)} 77v22`} stroke={interval.includes(v) ? "#364ee0" : "#a8b3cf"} strokeWidth="2"/>
+              <text x={x(v)} y="125" fill={interval.includes(v) ? "#243aa7" : "#63708e"}>{v}</text>
+            </g>)}
+            <text x={x(score)} y="48" fontSize="42" fontWeight="750" fill="#1d44d7">{score}</text>
+            <path d={`M${x(score)} 58V88`} stroke="#2649de" strokeWidth="2"/>
+            <circle cx={x(score)} cy="88" r="12" fill="#2957ff" opacity=".18"/>
+            <circle cx={x(score)} cy="88" r="7" fill="#2957ff" stroke="white" strokeWidth="3"/>
+            <text x="204" y="158" fill="#414e71">{t("95% 模型估算区间", "95% model interval", "95% 模型估計區間")}</text>
+          </svg>
+          <figcaption>{t("圆点标出参考分，蓝紫色带标出这份答卷的估算区间。两端分别取整。", "The dot marks the estimate. The shaded band shows the interval for this response set. Its ends are estimates too.", "圓點標出參考分，藍紫色帶標出這份答卷的估計區間。兩端分別取整。")}</figcaption>
+        </figure>
+      </div>}
+      <div className={styles.accuracyPair}>
+        <div>
+          <h3>{t("正确率更高，代表这项能力更强吗？", "Does higher accuracy mean a stronger skill?", "答對率更高，代表這項能力更強嗎？")}</h3>
+          <p>{t("样张里，图形规律答对 10/14 题，正确率约 71.4%。工作记忆答对 3/4 题，正确率为 75%。只看比例，工作记忆略高。", "The sample shows 10/14 on patterns (71.4%) and 3/4 on working memory (75%). Memory looks slightly higher.", "範例裡，圖形規律答對 10/14 題，答對率約 71.4%。工作記憶答對 3/4 題，答對率為 75%。只看比例，工作記憶略高。")}</p>
+          <p><strong>{t("一道题就能让这两项的顺序互换。", "One answer can reverse the order. ", "一道題就能讓這兩項的順序互換。")}</strong> {t("如果只多答对一道图形规律题，正确率就会升到 78.6%。工作记忆只有 4 题，多答对一道就增加 25 个百分点。", "One more correct pattern would raise accuracy to 78.6%. With just four memory questions, one answer changes accuracy by 25 percentage points.", "如果只多答對一道圖形規律題，答對率就會升到 78.6%。工作記憶只有 4 題，多答對一道就增加 25 個百分點。")}</p>
+          <p>{t("各组题量和难度不同。读分项时，先看答对几题、总共几题，再回想卡在哪一步。单凭这次的比例差，无法确定哪项能力更强。", "Task groups differ in size and difficulty. Check the numerator and denominator before drawing conclusions about strengths.", "各組題量和難度不同。讀分項時，先看答對幾題、總共幾題，再回想卡在哪一步。單憑這次的比例差，無法確定哪項能力更強。")}</p>
+        </div>
+        {rows.length === 2 && <IqAccuracyExample locale={locale} rows={rows} />}
+      </div>
+      <div className={styles.accuracyEvidence}>
+        <h3>{t("怎么判断一套在线智商测试是否可靠？", "How do you know if an IQ test is trustworthy?", "怎麼判斷一套線上智力測驗是否可靠？")}</h3>
+        <p><a href={iqGuideSources.online}>{t("Germine 等人（2012）", "Germine et al. (2012)", "Germine 等人（2012）")}</a>{t("比较了多项认知和知觉任务，发现网络样本与传统招募或实验室样本在平均表现、分数离散程度和内部信度上没有系统性差异。这项研究说明线上测量有可行性，具体到费马 52 题，仍要单独检验。", " found no systematic differences in average scores, score variability or internal reliability between online and conventional samples on the cognitive and perceptual tasks they studied. FermatMind’s 52 questions still need separate validation.", "比較了多項認知和知覺任務，發現網路樣本與傳統招募或實驗室樣本在平均表現、分數離散程度和內部信度上沒有系統性差異。這項研究說明線上測量有可行性，具體到費馬 52 題，仍要單獨檢驗。")}</p>
+        <dl>
+          <div><dt>{t("信度", "Reliability", "信度")}</dt><dd><strong>{t("换个时间测，结果还稳定吗？", "Would scores hold up over time?", "換個時間測，結果還穩定嗎？")}</strong>{t("内部一致性看同组题的表现是否相关。重测信度看同一批人隔一段时间再测，两次得分有多一致。用相同答案算出相同分数，只能说明计分规则一致。", "Internal consistency measures how closely related items are. Test–retest reliability asks how consistent people’s scores are on repeated administrations under similar conditions.", "內部一致性看同組題的表現是否相關。重測信度看同一批人隔一段時間再測，兩次得分有多一致。用相同答案算出相同分數，只能說明計分規則一致。")}</dd></div>
+          <div><dt>{t("效度", "Validity", "效度")}</dt><dd><strong>{t("分数能支持什么判断？", "What conclusions does the evidence support?", "分數能支援什麼判斷？")}</strong>{t("要判断图形题能否反映推理能力，可以看它与其他推理测验的关系。若要用来预测工作表现，还需要岗位和实际绩效方面的证据。", "To evaluate a pattern task, check how it relates to established reasoning tests. Using it for selection would require evidence about performance in that setting.", "要判斷圖形題能否反映推理能力，可以看它與其他推理測驗的關係。若要用來預測工作表現，還需要崗位和實際績效方面的證據。")}</dd></div>
+          <div><dt>{t("常模", "Norms", "常模")}</dt><dd><strong>{t("报告里和你比较的是谁？", "Who are you compared with?", "報告裡和你比較的是誰？")}</strong>{t("先查参照人群的年龄、样本来源和测验版本。把量尺均值设为 100，并不能说明有代表性的人群实际测出了这个平均分。", "Check the reference group’s age, recruitment and test edition. Choosing a mean of 100 does not establish representative norms.", "先查參照人群的年齡、樣本來源和測驗版本。把量尺平均數設為 100，並不能說明有代表性的人群實際測出了這個平均分。")}</dd></div>
+        </dl>
+        <p>{t("费马公开了", "FermatMind publishes its ", "費馬公開了")}<a href="#iq52-scoring-formulas">{t("计分方法", "scoring method", "計分方法")}</a>{t("和", " and a ", "和")}<a href={samplePath}>{t("报告样张", "sample report", "報告範例")}</a>{t("。仅凭这两项资料，无法给出本题本的重测信度，也无法判断它与韦氏量表的分数有多接近。可参阅", ". These materials alone cannot establish test–retest reliability or show how closely scores agree with Wechsler results. See the ", "。僅憑這兩項資料，無法給出本題本的重測信度，也無法判斷它與魏氏量表的分數有多接近。可參閱")}<a href={iqGuideSources.standards}>{t("《教育和心理测验标准》", "Standards for Educational and Psychological Testing", "《教育和心理測驗標準》")}</a>{t("。", ".", "。")}</p>
+      </div>
+      <div className={styles.accuracyRepeat}>
+        <h3>{t("第二次 IQ 测试高了 5 分，说明智商提高了吗？", "Does a five-point gain mean my IQ improved?", "第二次 IQ 測驗高了 5 分，說明智商提高了嗎？")}</h3>
+        <p><strong>{t("只凭 5 分的差距无法判断。", "Five points alone can’t tell you. ", "只憑 5 分的差距無法判斷。")}</strong> {t("比如第一次测出 110，第二次测出 115，第一次报告里的估算区间只描述那次作答。要判断两次变化有多可靠，还需要了解该测验的重测误差。", "If you scored 110 and then 115, the first interval describes only the first attempt. You would need evidence on retest error to judge the change.", "比如第一次測出 110，第二次測出 115，第一次報告裡的估計區間只描述那次作答。要判斷兩次變化有多可靠，還需要了解該測驗的重測誤差。")}</p>
+        <div>
+          <div><h4>{t("两次都做了相同的题？", "Did you repeat the same items?", "兩次都做了相同的題？")}</h4><p><a href="https://pubmed.ncbi.nlm.nih.gov/17371085/">{t("Hausknecht 等人汇总了 50 项研究", "Hausknecht and colleagues reviewed 50 studies", "Hausknecht 等人彙整了 50 項研究")}</a>{t("，发现重复使用同一套题时，练习效应更明显。试着换一道陌生题，看自己能否独立找出规律。", " and found larger practice effects when items were reused. Try applying the rule to an unfamiliar question.", "，發現重複使用同一套題時，練習效應更明顯。試著換一道陌生題，看自己能否獨立找出規律。")}</p></div>
+          <div><h4>{t("两次作答条件一样吗？", "Were conditions similar?", "兩次作答條件一樣嗎？")}</h4><p>{t("全卷不限时，但记忆材料只短暂显示。如果第一次被通知打断，第二次在安静环境中完成，分数差异可能与干扰有关。比较前先核对设备、休息状态和作答环境。", "There’s no overall timer, but memory prompts disappear quickly. A notification during the first attempt may have interrupted recall. Compare your surroundings as well as your scores.", "整份測驗不限時，但記憶材料只短暫顯示。如果第一次被通知打斷，第二次在安靜環境中完成，分數差異可能與干擾有關。比較前先核對裝置、休息狀態和作答環境。")}</p></div>
+        </div>
+      </div>
+      <aside><div><strong>{t("什么时候需要正式智力评估？", "When should I get a formal assessment?", "什麼時候需要正式智力評估？")}</strong>
+        <p>{t("想了解解题表现，可以先在线自测。需要向学校或机构提交报告时，先确认对方认可的量表和施测方式。专业人员还能观察解题过程、结合个人情况解释结果。费马自测不能用于临床诊断、教育安置或招聘筛选。", "Use self-testing to explore reasoning. If a school or agency requires documentation, ask which assessment and provider it accepts before booking.", "想了解解題表現，可以先線上自測。需要向學校或機構提交報告時，先確認對方認可的量表和施測方式。專業人員還能觀察解題過程、結合個人情況解釋結果。費馬自測不能用於臨床診斷、教育安置或招聘篩選。")}</p>
+        <a href="#iq-test-comparison">{t("比较在线自测、门萨测验和专业评估", "Compare online tests, Mensa and professional assessment", "比較線上自測、門薩測驗和專業評估")}</a></div>{start}</aside>
+    </div>
+  </Section>;
+}
+
+function IqScience({ locale, question }: { locale: IqAnLocale; question: string }) {
+  const t = iqAnText(locale);
+  return <Section id="science-frameworks" question={question} title={t("智力测验建立在哪些理论与方法上？", "What is the science behind IQ tests?", "智力測驗有哪些理論依據？如何評估認知能力？")} tone="warm"
+    lead={t("智力测验通过多种任务观察一个人怎样推理、处理空间信息和运用知识。研究者用因素分析比较大量受测者的成绩，找出哪些任务的得分经常一起变化。CHC 理论把这些联系分成几个层次，解释了为什么两个人的 IQ 总分相同，擅长的任务却可能不同。", "IQ tests sample reasoning, spatial processing and knowledge. Researchers use factor analysis to identify tasks whose scores tend to vary together. The CHC framework organizes these relationships and helps explain why equal total scores can conceal different strengths.", "智力測驗透過多種任務觀察一個人怎樣推理、處理空間資訊和運用知識。研究者用因素分析比較大量受測者的成績，找出哪些任務的得分經常一起變化。CHC 理論把這些聯絡分成幾個層次，解釋了為什麼兩個人的 IQ 總分相同，擅長的任務卻可能不同。")}>
+    <div className={styles.scienceGuide}>
+      <div className={styles.scienceIntro}>
+        <div>
+          <h3>{t("同样是看图，为什么有人擅长找规律，却不擅长转图形？", "Why can I spot patterns but struggle to rotate shapes?", "同樣是看圖，為什麼有人擅長找規律，卻不擅長轉圖形？")}</h3>
+          <p>{t("找出一组图形按什么规则变化，主要用到", "Discovering how a pattern changes draws heavily on ", "找出一組圖形按什麼規則變化，主要用到")}<strong>{t("流体推理", "fluid reasoning", "流體推理")}</strong>{t("。判断一个物体旋转后是什么样子，更多依靠", ". Picturing an object after a rotation draws more on ", "。判斷一個物體旋轉後是什麼樣子，更多依靠")}<strong>{t("视觉加工", "visual processing", "視覺處理")}</strong>{t("。两道题的材料很像，解题时要做的事却不同。", ". Similar pictures can demand different mental operations.", "。兩道題的材料很像，解題時要做的事卻不同。")}</p>
+          <p>{t("在卡特尔–霍恩–卡罗尔（CHC）理论常见的三层模型中，归纳推理等具体能力叫作窄能力。相关的窄能力可以归为一类广域能力。不同广域能力之间的共同成分，可以用一般因素", "In a common three-level Cattell–Horn–Carroll (CHC) model, narrow abilities such as induction cluster into broad abilities. What those share is summarized by a general factor, ", "在卡特爾–霍恩–卡羅爾（CHC）理論常見的三層模型中，歸納推理等具體能力叫作窄能力。相關的窄能力可以歸為一類廣域能力。不同廣域能力之間的共同成分，可以用一般因素")} <i>g</i>{t(" 概括。", ".", "概括。")}</p>
+          <p>{t("一道矩阵题可能同时用到观察、记忆和推理。要了解某项能力，需要综合多道题的表现。", "One matrix may require observation, memory and reasoning together. Assessing a skill takes evidence across multiple items.", "一道矩陣題可能同時用到觀察、記憶和推理。要了解某項能力，需要綜合多道題的表現。")}</p>
+          <a href="https://www.rch.org.au/uploadedFiles/Main/Content/ccch/CCCH-PDP-2015-Sewell-Poulakis-Symeonidis.pdf#page=35">{t("查看 CHC 层级图（第 35–36 页）", "Explore the CHC hierarchy (pp. 35–36)", "查看 CHC 層級圖（第 35–36 頁）")}</a>
+        </div>
+        <IqAbilityMap locale={locale} />
+      </div>
+      <div className={styles.sciencePair}>
+        <article>
+          <h3>{t("瑞文矩阵为什么用图形测推理？", "Why do Raven’s matrices use pictures?", "瑞文氏矩陣測驗為什麼用圖形測推理？")}</h3>
+          <p>{t("瑞文渐进矩阵测验让你从备选图形中补上缺失的一格。比如，横向看数量，纵向看方向，能同时满足两个条件的图形才合适。", "You choose the missing part of a visual grid. Check how each feature changes across rows and columns, then see which option fits both rules.", "瑞文氏圖形推理測驗讓你從備選圖形中補上缺失的一格。比如，橫向看數量，縱向看方向，能同時滿足兩個條件的圖形才合適。")}</p>
+          <p>{t("用图形作答可以减少对词汇的依赖。即使不需要读长句，是否熟悉矩阵的排列方式也可能影响表现。", "Pictures reduce vocabulary demands. Familiarity with the format and understanding the instructions can still matter.", "用圖形作答可以減少對詞彙的依賴。即使不需要讀長句，是否熟悉矩陣的排列方式也可能影響表現。")}</p>
+          <a href="#classic-iq-tests">{t("比较瑞文与韦氏智力测验", "Compare Raven’s and Wechsler tests", "比較瑞文氏與魏氏智力測驗")}</a>
+        </article>
+        <article>
+          <h3>{t("开放认知题库 ICAR 怎样检验题目？", "How did ICAR researchers validate their open item bank?", "開放認知題庫 ICAR 怎樣檢驗題目？")}</h3>
+          <p>{t("Condon 和 Revelle 在 2014 年的研究中考察了四类任务，包括字母与数字序列、语言推理、矩阵推理和三维旋转。", "In 2014, Condon and Revelle studied letter and number series, verbal reasoning, matrices and three-dimensional rotation.", "Condon 和 Revelle 在 2014 年的研究中考察了四類任務，包括字母與數字序列、語文推理、矩陣推理和三維旋轉。")}</p>
+          <p>{t("研究者把参与者在这些任务上的成绩与其他能力测验的结果作比较。公开题目和方法，方便其他团队用新样本复核这些关系。", "They compared results with other ability measures. Publishing the items and methods lets other teams check those relationships in new samples.", "研究者把參與者在這些任務上的成績與其他能力測驗的結果作比較。公開題目和方法，方便其他團隊用新樣本複核這些關係。")}</p>
+          <a href={diagramSource}>{t("阅读 ICAR 初始验证研究（PDF）", "Read the initial ICAR study (PDF)", "閱讀 ICAR 初始驗證研究（PDF）")}</a>
+        </article>
+      </div>
+      <div>
+        <h3>{t("智商测试的分数能说明什么？", "What can IQ test results tell us?", "智力測驗的分數能說明什麼？")}</h3>
+        <div className={styles.scienceStudies}>
+          <article>
+            <h4>{t("智力测验与学校成绩有多大关联？", "How closely is intelligence related to grades?", "智力測驗與學校成績有多大關聯？")}</h4>
+            <strong>ρ = 0.54</strong><span>{t("校正后的相关系数", "Corrected correlation", "校正後的相關係數")}</span>
+            <p>{t("Roth 等人汇总了 240 个独立样本，共 105,185 人。总体上，智力测验得分较高的学生，学校成绩也倾向于较高。关联强度随学科和年级而变，不能用这个系数预测某个学生能考几分。", "Roth and colleagues combined 240 independent samples with 105,185 participants. Higher test scores tended to accompany higher grades. The association varied by subject and grade level and cannot predict one student’s exam mark.", "Roth 等人彙整了 240 個獨立樣本，共 105,185 人。總體上，智力測驗得分較高的學生，學校成績也傾向於較高。關聯強度隨學科和年級而變，不能用這個係數預測某個學生能考幾分。")}</p>
+            <a href="https://orbilu.uni.lu/handle/10993/38494">{t("Roth 等（2015）· 学校成绩元分析", "Roth et al. (2015) · School grades meta-analysis", "Roth 等（2015）· 學校成績後設分析")}</a>
+          </article>
+          <article>
+            <h4>{t("为什么读 IQ 报告要看常模年份？", "Why check the date of the norms?", "為什麼讀 IQ 報告要看常模年份？")}</h4>
+            <strong>{t("2.93 分", "2.93 points", "2.93 分")}</strong><span>{t("常模相隔十年时的平均分差", "Average difference per decade between norm sets", "常模相隔十年時的平均分差")}</span>
+            <p>{t("Trahan 等人分析了斯坦福–比奈和韦氏测验的 53 组比较，共 3,951 人。用较早的常模换算，分数平均偏高。这种群体差异称为弗林效应，不能据此给个人成绩每十年加减固定分数。", "Trahan and colleagues examined 53 comparisons involving 3,951 people on Stanford–Binet and Wechsler measures. Older norms yielded higher scores on average. This group pattern, the Flynn effect, cannot be applied as a fixed adjustment to an individual.", "Trahan 等人分析了史丹佛–比奈和魏氏測驗的 53 組比較，共 3,951 人。用較早的常模換算，分數平均偏高。這種群體差異稱為弗林效應，不能據此給個人成績每十年加減固定分數。")}</p>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/24979188/">{t("Trahan 等（2014）· 弗林效应元分析", "Trahan et al. (2014) · Flynn effect meta-analysis", "Trahan 等（2014）· 弗林效應後設分析")}</a>
+          </article>
+        </div>
+      </div>
+      <aside>
+        <h3>{t("费马的八类题型和 CHC 能力一一对应吗？", "Do FermatMind’s tasks map directly to CHC abilities?", "費馬的八類題型和 CHC 能力一一對應嗎？")}</h3>
+        <p>{t("不能直接对应。费马按 52 道原创题的任务类型汇总", "No. The report groups the 52 original questions by ", "不能直接對應。費馬按 52 道原創題的任務型別彙整")}<a href="#why-us">{t("八类题型表现", "eight task types", "八類題型表現")}</a>{t("，再用", " and uses an ", "，再用")}<a href="#iq52-scoring-formulas">{t("逐题计分模型", "item response model", "逐題計分模型")}</a>{t("估算 IQ 参考分。例如，公开样张中 8 道视觉空间题答对了 6 道，正确率是 75%，无法据此判断视觉加工能力在同龄人中排第几。", " to estimate IQ. In the sample, 6 of 8 spatial items were correct (75%). That tells you how the person did on those items without ranking their visual processing among peers.", "估算 IQ 參考分。例如，公開範例中 8 道視覺空間題答對了 6 道，答對率是 75%，無法據此判斷視覺處理能力在同齡者中排第幾。")}</p>
+      </aside>
+    </div>
+  </Section>;
+}
+
+function IqReasons({ locale, question, samplePath }: { locale: IqAnLocale; question: string; samplePath: string }) {
+  const t = iqAnText(locale);
+  const sample = getSample(locale);
+  const sampleAccuracy = sample.percentCorrect?.toFixed(1);
+  return <Section id="why-us" question={question} title={t("为什么选择费马智商测试？", "Why choose the FermatMind IQ test?", "為什麼選擇費馬智力測驗？")} tone="warm"
+    lead={t("费马智商测试用 52 道原创题，帮你了解自己在八类任务中的表现。免注册开答，交卷后免费查看答对题数和正确率。按次选购的完整报告还提供 IQ 参考分、估算区间和题型明细。", "Take 52 original questions across eight task types without signing up. See how many you got right and your percentage score for free. Preview the full report before making a one-time purchase to see your IQ estimate, its estimated range and a breakdown by task type.", "費馬智力測驗用 52 道原創題，幫你了解自己在八類任務中的表現。免註冊即可開始作答，交卷後免費查看答對題數和答對率。單次購買的完整報告還提供 IQ 參考分、估計區間和題型明細。")}>
+    <div className={styles.reasonLayout}>
+      <div>
+        <article>
+          <Puzzle size={23} aria-hidden/>
+          <div><h3>{t("除了找图形规律，还测什么？", "What else is tested besides patterns?", "除了找圖形規律，還測什麼？")}</h3>
+            <p>{t("42 道核心题涵盖图形规律、视觉空间、数字规律、逻辑推理和语言推理。另有 10 道题考察工作记忆、规划和注意力。", "42 core questions cover visual patterns, spatial reasoning, number series, logic and verbal reasoning. Ten more explore working memory, planning and attention.", "42 道核心題涵蓋圖形規律、視覺空間、數字規律、邏輯推理和語文推理。另有 10 道題考察工作記憶、規劃和注意力。")}</p>
+            <p>{t("同样是看图，你可能很快就能发现图案的变化规律，却需要多花一点时间想象物体旋转后的样子。报告会分开列出这两类题的表现。", "You may see a pattern immediately yet need time to imagine a rotated shape. The report lets you review these tasks separately.", "同樣是看圖，你可能很快就能發現圖案的變化規律，卻需要多花一點時間想像物體旋轉後的樣子。報告會分開列出這兩類題的表現。")}</p>
+            <a href="#science-frameworks">{t("了解这些任务背后的测量方法", "Explore the science behind these tasks", "了解這些任務背後的測量方法")}</a>
+          </div>
+        </article>
+        <article>
+          <ChartNoAxesColumnIncreasing size={23} aria-hidden/>
+          <div><h3>{t("IQ 参考分是怎么得出的？", "How is my IQ estimated?", "IQ 參考分是怎麼得出的？")}</h3>
+            <p>{t("公开样张答对", "The sample shows ", "公開範例答對")} {sample.correct}/{sample.total} {t("题，正确率为", " correct, or ", "題，答對率為")} {sampleAccuracy}{t("%。费马用逐题作答记录和预设题目参数估算出 IQ 参考分", "%. Using the response pattern and preset item parameters, the model estimates an IQ of ", "%。費馬用逐題作答紀錄和預設題目參數估算出 IQ 參考分")} {sample.irt?.label}{t("，95% 模型估算区间为", " with a 95% model interval of ", "，95% 模型估計區間為")} {sample.irt?.interval?.join("–")}{t("。", ".", "。")}</p>
+            <p>{t("你可以对照报告核查计算方法。费马目前没有公开的人群常模，不能把参考分换算成实际同龄人排名。", "Check the calculation against the report. FermatMind has no published population norms, so you can’t infer your actual rank.", "你可以對照報告確認計算方法。費馬目前沒有公開的母群體常模，不能把參考分換算成實際同齡排名。")}</p>
+            <a href="#iq52-scoring-formulas">{t("查看计分公式和参数说明", "See formulas and parameters", "查看計分公式和參數說明")}</a>
+          </div>
+        </article>
+        <article>
+          <BookOpenText size={23} aria-hidden/>
+          <div><h3>{t("看完分数，下一步怎么练？", "What should I practice next?", "看完分數，下一步怎麼練？")}</h3>
+            <p>{t("样张中，视觉空间的正确率是 75%，数字规律是 62.5%。看起来差了 12.5 个百分点，但两组各有 8 题，实际只差一道。", "Spatial accuracy was 75% and number series accuracy was 62.5%. Both groups had eight questions, so the 12.5 percentage point gap comes down to one answer.", "範例中，視覺空間的答對率是 75%，數字規律是 62.5%。看起來差了 12.5 個百分點，但兩組各有 8 題，實際只差一道。")}</p>
+            <p>{t("先回想解题时卡在哪一步。比如，能看出数列在递增，却猜不到下一项，可以试着比较每一步增加了多少。", "Recall where you got stuck. If you saw a series increasing but couldn’t predict the next number, write out the gaps between neighboring terms.", "先回想解題時卡在哪一步。比如，能看出數列在遞增，卻猜不到下一項，可以試著比較每一步增加了多少。")}</p>
+            <a href="#online-accuracy">{t("怎么看题量和分差？", "How much difference can one item make?", "怎麼看題量和分差？")}</a>
+          </div>
+        </article>
+      </div>
+      <IqTaskProfile locale={locale} rows={sample.dimensions} />
+    </div>
+    <div className={styles.reasonFoot}>
+      <p><strong>{t("想先看看完整报告？", "Want to see the full report first?", "想先看看完整報告？")}</strong> {t("样张展示同一份答卷的参考分、估算区间和八类题型表现，免费查看。", "Follow one response set through the estimated score, interval and eight task breakdowns.", "範例展示同一份答卷的參考分、估計區間和八類題型表現，免費查看。")}</p>
+      <Link href={samplePath}>{t("查看 52 题报告样张", "View the 52-question sample report", "查看 52 題報告範例")} <ArrowRight size={18} aria-hidden/></Link>
+    </div>
+  </Section>;
+}
+
+function IqCareer({ locale, question }: { locale: IqAnLocale; question: string }) {
+  const t = iqAnText(locale);
+  return <Section id="career-success" question={question} title={t("智商能预测工作表现和职业成功吗？", "Does IQ predict job performance and career success?", "智商能預測工作表現和職涯發展嗎？")}
+    lead={t("有一定的预测作用。研究发现，认知能力测验得分较高的人，平均工作表现也较好。但要判断一个人能否胜任某个岗位、将来能挣多少钱，单看 IQ 分数远远不够。", "To some extent. People with higher cognitive test scores tend to perform better at work on average. An individual score alone can’t tell you whether someone will excel in a particular role or what they will earn.", "有一定的預測作用。研究發現，認知能力測驗得分較高的人，平均工作表現也較好。但要判斷一個人能否勝任某個崗位、將來能掙多少錢，單看 IQ 分數遠遠不夠。")}>
+    <div className={styles.careerGuide}>
+      <div>
+        <h3>{t("为什么 IQ 和工作表现的相关系数从 0.51 变成了 0.22？", "Why did the correlation with job performance change from 0.51 to 0.22?", "為什麼 IQ 和工作表現的相關係數從 0.51 變成了 0.22？")}</h3>
+        <p>{t("研究者换了样本，也调整了统计方法。比如，公司只录用笔试成绩靠前的人，入职后能追踪到的就只有这部分人的绩效。怎样估计筛选对结果的影响，会改变算出的相关系数。三个年份代表论文发表时间，不能据此判断智力在工作中越来越不重要。", "Researchers changed both samples and statistical adjustments. If an employer hires only high scorers, the narrower range among employees may weaken the observed relationship. How researchers correct for selection affects the estimate.", "研究者換了樣本，也調整了統計方法。比如，公司只錄用筆試成績靠前的人，入職後能追蹤到的就只有這部分人的績效。怎樣估計篩選對結果的影響，會改變算出的相關係數。三個年份代表論文發表時間，不能據此判斷智力在工作中越來越不重要。")}</p>
+        <p className={styles.careerHint}>{t("选择图中的年份或结果，查看研究如何得出这个数字。", "Choose a year or outcome to explore the evidence.", "選擇圖中的年份或結果，查看研究如何得出這個數字。")}</p>
+        <div className={styles.careerGrid}>
+          <IqCareerChart locale={locale} kind="performance" />
+          <IqCareerChart locale={locale} kind="outcomes" />
+        </div>
+        <p className={styles.careerNote}>{t("相关系数的范围是 −1 到 1。两图只展示 0 到 0.60 的正相关区间。0.22 不代表有 22% 的成功机会。两图的样本和衡量标准不同，不能因为 0.23 略高于 0.22，就断定收入比绩效更容易预测。", "Correlations range from −1 to 1. Both charts zoom in on positive values from 0 to 0.60. A correlation of 0.22 does not mean a 22% chance of success. The studies used different samples and outcomes, so comparing 0.23 with 0.22 cannot tell you whether income is easier to predict than job performance.", "相關係數的範圍是 −1 到 1。兩圖只展示 0 到 0.60 的正相關區間。0.22 不代表有 22% 的成功機會。兩圖的樣本和衡量標準不同，不能因為 0.23 略高於 0.22，就斷定收入比績效更容易預測。")}</p>
+      </div>
+      <div className={styles.careerGrid}>
+        <article>
+          <h3>{t("智商高，收入就一定高吗？", "Does a high IQ guarantee a high income?", "智商高，收入就一定高嗎？")}</h3>
+          <p>{t("不一定。图中采用了 Strenze 综述里的一组长期追踪数据。参与者接受智力测验时平均不到 19 岁，研究者记录职业和收入时，他们平均已超过 29 岁。早期智力与教育程度的相关系数为 0.56，与收入的相关系数只有 0.23。", "No. In one set of longitudinal results reviewed by Strenze, participants averaged under 19 at testing and over 29 when careers and income were recorded. Intelligence correlated 0.56 with education and 0.23 with income.", "不一定。圖中採用了 Strenze 綜述裡的一組長期追蹤資料。參與者接受智力測驗時平均不到 19 歲，研究者記錄職業和收入時，他們平均已超過 29 歲。早期智力與教育程度的相關係數為 0.56，與收入的相關係數只有 0.23。")}</p>
+          <p>{t("例如，两位销售都能看懂报表，收入还会受客户资源和提成规则影响。如果你更看重晋升机会或工作满意度，这三个数字都不能直接回答你的问题。", "Two salespeople might read reports equally well yet earn different commissions because of their accounts or pay plans. These figures also say little about promotions or satisfaction.", "例如，兩位銷售都能看懂報表，收入還會受客戶資源和提成規則影響。如果你更看重晉升機會或工作滿意度，這三個數字都不能直接回答你的問題。")}</p>
+        </article>
+        <article>
+          <h3>{t("招聘能力测验和在线 IQ 测试有什么区别？", "How do hiring assessments differ from online IQ tests?", "招聘能力測驗和線上 IQ 測驗有什麼區別？")}</h3>
+          <p>{t("以", "On", "以")} <a href="https://www.criteriacorp.com/candidates/ccat-prep">{t("Criteria 的 CCAT", "Criteria’s CCAT", "Criteria 的 CCAT")}</a>{t(" 为例，考生要在 15 分钟内尽量完成 50 道题。准备这类考试时，除了会解题，还要练习判断何时跳过难题。", ", for example, candidates try to complete 50 questions in 15 minutes. Practicing when to skip a difficult item can help with pacing.", "為例，考生要在 15 分鐘內儘量完成 50 道題。準備這類考試時，除了會解題，還要練習判斷何時跳過難題。")}</p>
+          <p>{t("费马智商测试共 52 题，全卷不限时。你可以对照", "FermatMind’s 52 questions have no overall time limit. Review your ", "費馬智力測驗共 52 題，整份測驗不限時。你可以對照")}<a href="#why-us">{t("八类题型表现", "eight task types", "八類題型表現")}</a>{t("挑选练习方向。费马参考分无法换算为招聘测验分数，上述研究也没有验证费马对个人绩效的预测能力。", " to choose what to practice. You cannot convert your estimate to a hiring score. These studies did not test FermatMind’s ability to predict job performance.", "挑選練習方向。費馬參考分無法換算為招聘測驗分數，上述研究也沒有驗證費馬對個人工作表現的預測能力。")}</p>
+        </article>
+      </div>
+      <div className={styles.careerAction}>
+        <div>
+          <h3>{t("用 10 分钟试做一项工作任务", "Try a 10-minute work sample", "用 10 分鐘試做一項工作任務")}</h3>
+          <p>{t("假设你要向店长解释，为什么进店的人多了，订单反而少了。上周有 100 人进店，20 人下单。本周有 150 人进店，18 人下单。", "Explain to a store manager why more visitors placed fewer orders. Last week 20 of 100 visitors bought something. This week 18 of 150 did.", "假設你要向店長解釋，為什麼來店的人多了，訂單反而少了。上週有 100 人來店，20 人下單。本週有 150 人來店，18 人下單。")}</p>
+          <ol>
+            <li><strong>{t("算一算", "Calculate", "算一算")}</strong>{t("比较两周下单人数占进店人数的比例。", "Compare the share of visitors who bought something each week.", "比較兩週下單人數佔來店人數的比例。")}</li>
+            <li><strong>{t("写两句话", "Write two sentences", "寫兩句話")}</strong>{t("第一句说清变化，第二句提出一个值得核查的原因。", "State what changed, then suggest one possible cause to check.", "第一句說清變化，第二句提出一個值得確認的原因。")}</li>
+            <li><strong>{t("请人复述", "Ask someone to summarize", "請人複述")}</strong>{t("让同事读一遍，看他能否分清已知事实和你的猜测。", "Can a colleague tell the facts apart from your hypothesis?", "讓同事讀一遍，看他能否分清已知事實和你的猜測。")}</li>
+          </ol>
+          <details>
+            <summary>{t("查看示范回答和复核方法", "See a sample answer and check your reasoning", "查看示範回答和檢查方法")}</summary>
+            <p>{t("“本周进店人数多了 50 人，下单率却从 20% 降到 12%，下单人数少了 2 人。可以先查热门商品有没有缺货，再对照两周的库存记录。”", "“We had 50 more visitors, but conversion fell from 20% to 12%, leaving us with two fewer buyers. Let’s compare inventory records for both weeks to see if popular products sold out.”", "“本週來店人數多了 50 人，購買率卻從 20% 降到 12%，下單人數少了 2 人。可以先查熱門商品有沒有缺貨，再對照兩週的庫存記錄。”")}</p>
+            <p>{t("下单率下降了 8 个百分点。仅凭客流和订单数量还无法确认缺货。复盘时，看看自己卡在计算比例、提出假设，还是向别人解释结果。", "Conversion fell by eight percentage points. Traffic and orders alone cannot confirm a stockout. Did you find it harder to calculate the change, form a hypothesis or explain it?", "購買率下降了 8 個百分點。僅憑客流和訂單數量還無法確認缺貨。回顧時，看看自己卡在計算比例、提出假設，還是向別人解釋結果。")}</p>
+          </details>
+        </div>
+        <aside>
+          <h3>{t("按求职目标选择练习", "Practice for your target role", "依求職目標選擇練習")}</h3>
+          <p>{t("以下为费马原创练习，时长为估计值。备考指定测验时，请以官方样题和时限为准。", "These original FermatMind exercises have estimated durations. For a specific hiring test, also check its official format and timing.", "以下為費馬原創練習，時間為預估值。準備特定測驗時，請以官方範例題和時間限制為準。")}</p>
+        <ul className={styles.iqPracticeLinks}>
+          {[
+            ["aptitude-test",t("综合能力倾向", "General aptitude", "綜合能力傾向"),t("30 题 · 约 15 分钟", "30 questions · ~15 min", "30 題 · 約 15 分鐘")],
+            ["abstract-reasoning",t("抽象推理", "Abstract reasoning", "抽象推理"),t("24 题 · 约 16 分钟", "24 questions · ~16 min", "24 題 · 約 16 分鐘")],
+            ["logical-reasoning",t("逻辑与演绎推理", "Logical and deductive reasoning", "邏輯與演繹推理"),t("24 题 · 约 12 分钟", "24 questions · ~12 min", "24 題 · 約 12 分鐘")],
+            ["problem-solving-critical-thinking",t("问题解决与批判性思维", "Problem solving and critical thinking", "問題解決與批判性思維"),t("30 题 · 约 15 分钟", "30 questions · ~15 min", "30 題 · 約 15 分鐘")],
+            ["situational-judgement",t("情境判断", "Situational judgment", "情境判斷"),t("25 题 · 约 15 分钟", "25 questions · ~15 min", "25 題 · 約 15 分鐘")],
+          ].map(([slug,label,time]) => <li key={slug}><Link prefetch={false} href={`/${locale}/tests/explore/${slug}`}>{label}</Link><span>{time}</span></li>)}
+        </ul>
+        <p>{t("想判断自己是否喜欢一类工作，可以做", "To explore what kinds of work you might enjoy, try the ", "想判斷自己是否喜歡一類工作，可以做")}<Link href={`/${locale}/tests/holland-career-interest-test-riasec`}>{t("霍兰德职业兴趣测试", "Holland career interest test", "何倫職業興趣測驗（RIASEC）")}</Link>{t("，再找一项实际任务试做。", " and then sample a real task.", "，再找一項實際任務試做。")}</p>
+        </aside>
+      </div>
+    </div>
+  </Section>;
+}
+
+function IqExperience({ locale, question, samplePath }: { locale: IqAnLocale; question: string; samplePath: string }) {
+  const t = iqAnText(locale);
+  const sample = getSample(locale);
+  const sampleAccuracy = sample.percentCorrect?.toFixed(1);
+  return <Section id="testimonials" question={question} title={t("做完费马智商测试，能从报告里看出什么？", "What does your FermatMind IQ test report show?", "做完費馬智力測驗，報告可以看出什麼？")} tone="warm"
+    lead={t("交卷后，你可以免费查看答对题数和正确率。按次选购完整报告，还能看到模型估算的 IQ 分数、估算区间和八类题型的表现。下面用同一份公开样张，看看这些数字分别能告诉你什么。", "Your free results show how many answers were correct and your overall accuracy. The optional paid report adds an IQ estimate, interval and eight task breakdowns. Here’s how to read the same sample response set.", "交卷後，你可以免費查看答對題數和答對率。單次購買完整報告，還能看到模型估算的 IQ 分數、估計區間和八類題型的表現。下面用同一份公開範例，看看這些數字分別能告訴你什麼。")}>
+    <div className={styles.reportGuide}>
+      <div className={styles.reportSummary}>
+        <article>
+          <h3>{t("免费结果", "Free results", "免費結果")}<span>{t("这次答得怎么样？", "How did I do?", "這次答得怎麼樣？")}</span></h3>
+          <div><strong>{sample.correct}<small> / {sample.total} {t("题", " questions", "題")} </small></strong><strong>{sampleAccuracy}%</strong></div>
+          <p>{t("每答对一道题计 1 分。样张中答对", "Each correct answer earns one point. Divide ", "每答對一道題計 1 分。範例中答對")} {sample.correct} {t("道，除以总题数", " correct by ", "道，除以總題數")} {sample.total}{t("，得到整卷正确率。这个百分比表示答对了多少题，不能用来判断超过了多少人。", " questions for overall accuracy. This percentage tells you how many questions you solved, without ranking you against others.", "，得到整卷答對率。這個百分比表示答對了多少題，不能用來判斷超過了多少人。")}</p>
+        </article>
+        <article>
+          <h3>{t("完整报告", "Full report", "完整報告")}<span>{t("IQ 分数怎么看？", "How do I read my IQ score?", "IQ 分數怎麼看？")}</span></h3>
+          <div><strong>IQ {sample.irt?.label}</strong><strong>{sample.irt?.interval?.join("–")}<small> {t("估算区间", " estimated range", "估計區間")}</small></strong></div>
+          <p>{t("模型根据每道题的作答情况估算出", "The response pattern gives an estimated IQ of ", "模型根據每道題的作答情況估算出")} {sample.irt?.label}{t(" 分，旁边的 95% 模型估算区间反映估计的不确定性。即使两个人都答对", ". The 95% model interval shows uncertainty. Two people with ", "分，旁邊的 95% 模型估計區間反映估計的不確定性。即使兩個人都答對")} {sample.correct} {t("道题，答对的题目不同，", " correct may solve different items and receive ", "道題，答對的題目不同，")}<a href="#iq52-scoring-formulas">{t("估算分数也可能不同", "different estimated scores", "估算分數也可能不同")}</a>{t("。", ".", "。")}</p>
+        </article>
+      </div>
+      <IqReportPairs locale={locale} rows={sample.dimensions} />
+      <div className={styles.reportEnd}>
+        <div><h3>{t("下次再测，怎样比较两份报告？", "How should I compare two reports?", "下次再測，怎樣比較兩份報告？")}</h3>
+          <p>{t("先核对题本和计分版本，再看", "Check the test and scoring versions first. Then compare the ", "先核對題本和計分版本，再看")}<a href="#why-us">{t("八类题型明细", "eight task breakdowns", "八類題型明細")}</a>{t("。如果提高的恰好是记得答案的那几题，可以换一道陌生题，试试还能不能说出解题规律。", ". If the gains came from remembering answers, try applying the same rule to an unfamiliar item.", "。如果提高的恰好是記得答案的那幾題，可以換一道陌生題，試試還能不能說出解題規律。")}<a href="#online-accuracy">{t("了解复测分数为什么会变化", "Why retest scores change", "了解重測分數為什麼會變化")}</a></p>
+        </div>
+        <Link href={samplePath}>{t("查看 52 题完整报告样张", "Open the full 52-question sample report", "查看 52 題完整報告範例")} <ArrowRight size={17} aria-hidden/></Link>
+      </div>
+    </div>
+  </Section>;
 }
