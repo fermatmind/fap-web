@@ -11,7 +11,11 @@ import {
   guides,
 } from "@/lib/sevenSinsLocal/registry";
 import { content } from "@/lib/sevenSinsLocal/content";
-import { readArticle, liveArticles } from "@/lib/sevenSinsLocal/article";
+import {
+  readArticle,
+  readTakeArticle,
+  liveArticles,
+} from "@/lib/sevenSinsLocal/article";
 import { peers } from "@/lib/sevenSinsLocal/alternates";
 import { Shell } from "@/components/sevenSinsLocal/Shell";
 import { Landing } from "@/components/sevenSinsLocal/Landing";
@@ -25,7 +29,8 @@ const get = cache(async (path: string) => {
   const route = match(path);
   if (!route || h.get("x-sins-local-path") !== path) notFound();
   const { lang, suffix } = route;
-  const verified = await readArticle(lang);
+  const take = suffix === test + "/take";
+  const verified = await (take ? readTakeArticle(lang) : readArticle(lang));
   if (!verified) notFound();
   const post = suffix === article ? verified : null;
   return {
@@ -33,7 +38,7 @@ const get = cache(async (path: string) => {
     suffix,
     post,
     index: guides.indexOf(suffix),
-    take: suffix === test + "/take",
+    take,
     params: h.get("x-sins-local-params") === "1",
   };
 });
@@ -83,7 +88,7 @@ export default async function Page(props: Props) {
       {take ? (
         <Take
           {...data}
-          articleAvailable={readArticle(data.lang).then(Boolean)}
+          articleAvailable={readTakeArticle(data.lang).then(Boolean)}
         />
       ) : post ? (
         <Article

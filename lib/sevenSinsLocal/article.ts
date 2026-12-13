@@ -40,7 +40,7 @@ async function loadArticle(lang: Lang) {
           "/v0.5" + article + suffix + "?locale=" + lang + "&org_id=0",
         ),
         {
-          signal: AbortSignal.timeout(6000),
+          signal: AbortSignal.timeout(12000),
           headers: { "X-FAP-Locale": lang },
           next: {
             tags: [
@@ -122,20 +122,26 @@ async function loadArticle(lang: Lang) {
     date: String(a.published_at),
   };
 }
-// Share concurrent public reads only. Never serve a previous successful response on failure.
-const pending = new Map<Lang, ReturnType<typeof loadArticle>>();
-export const readArticle = cache(async (lang: Lang) => {
-  let request = pending.get(lang);
-  if (!request) {
-    request = loadArticle(lang)
-      .catch(() => null)
-      .finally(() => pending.delete(lang));
-    pending.set(lang, request);
-  }
-  return request;
-});
-export const liveArticles = cache(async () => {
+// Coalesce overlapping public requests, never reuse a completed or failed snapshot.
+const readOne = (lang: Lang) => loadArticle(lang).catch(() => null);
+async function loadGroup() {
   const langs = active();
-  const rows = await Promise.all(langs.map(readArticle));
-  return langs.filter((_, i) => !!rows[i]);
+  const rows = await Promise.all(langs.map(readOne));
+  return new Map(langs.map((lang, i) => [lang, rows[i]] as const));
+}
+let pending: ReturnType<typeof loadGroup> | undefined;
+const group = cache(() => {
+  pending ??= loadGroup().finally(() => {
+    pending = undefined;
+  });
+  return pending;
 });
+export const readArticle = cache(
+  async (lang: Lang) => (await group()).get(lang) ?? null,
+);
+export const liveArticles = cache(async () => {
+  const rows = await group();
+  return active().filter((lang) => !!rows.get(lang));
+});
+// A private answer session needs its own locale only.
+export const readTakeArticle = cache(readOne);
