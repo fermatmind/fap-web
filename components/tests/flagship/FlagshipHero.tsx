@@ -21,7 +21,7 @@ export function FlagshipPrimaryLink({ cta }: { cta: FlagshipPrimaryCta }) {
 
 export function FlagshipHero({ copy, brand, primaryCta, preview, headerAttributes, prefetchBreadcrumb }: {
   copy: FlagshipHeroCopy<readonly string[]>; brand: string; primaryCta: FlagshipPrimaryCta; preview: ReactNode;
-  headerAttributes?: Record<`data-${string}`, true | string>;
+  headerAttributes?: Record<`data-${string}`, true | string> & { id?: string };
   prefetchBreadcrumb?: boolean;
 }) {
   const Subtitle = copy.subtitlePlacement === "inside" ? "span" : "p";

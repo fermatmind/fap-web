@@ -1,3 +1,7 @@
+import type {SelfReportBlock,SelfReportChapter} from "@/content/tests/flagship/schema";
+import { SelfReportBlocks } from "./SelfReportBlocks";
+import { EvidenceTimelineFigure } from "./MeasurementSections";
+type ReportCopy = Pick<DiscFlagshipContent,"locale"|"hero"|"swipe">;
 import { DiscBlocks } from "./DiscBlocks";
 import { Career94Blocks } from "./Career94Blocks";
 import { ArrowRight, ClipboardList, FileChartColumn, GitCompareArrows, ListChecks, Workflow } from "lucide-react";
@@ -6,6 +10,7 @@ import { FlagshipCardVisual, FlagshipScoreBands, FlagshipTrend } from "./Flagshi
 import { AllocationChart, ArchitectureIcon, CountScale, FlowConnector } from "./EditorialSvg";
 import { HistoryPortraitGrid } from "./HistoryPortraitGrid";
 import { FlagshipTextLink as TextLink, FlagshipPrimaryLink } from "../FlagshipHero";
+import flow from "@/components/tests/holland-flagship.module.css";
 import local from "@/components/tests/career94-rebuild.module.css";
 
 type CardsBlock = Extract<FlagshipBlock, { type: "cards" }>;
@@ -33,9 +38,23 @@ const taskIcons = [Workflow, GitCompareArrows, ListChecks, FileChartColumn, Clip
 
 function Cards({ block }: { block: CardsBlock }) {
   const { variant = "standard", columns, items } = block;
+  if (block.variant === "steps" && block.columns === 3 && block.layout === "takingFlow") {
+    return <ol className={flow.zhFlowSteps}>
+      {block.items.map((item, index) => (
+        <li key={item.title}>
+          <span className={flow.zhFlowStepNumber} aria-hidden="true">{index + 1}</span>
+          <h3>{item.title}</h3>
+          <p>{item.text}</p>
+          {item.fields?.map(({ label, text }) => (
+            <div key={label} className={flow.zhFlowExample}><span>{label}</span><p>{text}</p></div>
+          ))}
+        </li>
+      ))}
+    </ol>;
+  }
   const columnCount = variant === "steps" ? items.length : columns;
   const List = variant === "steps" || variant === "days" ? "ol" : "ul";
-  return <div id={variant === "jobs" ? "career-trial-jobs" : undefined} className={local.cardGroup} data-career-group={variant} tabIndex={variant === "jobs" ? 0 : undefined} role={variant === "jobs" ? "region" : undefined} aria-label={variant === "jobs" ? block.title : undefined}>
+  return <div id={variant === "jobs" ? "career-trial-jobs" : "anchor" in block ? block.anchor : undefined} className={local.cardGroup} data-career-group={variant} tabIndex={variant === "jobs" ? 0 : undefined} role={variant === "jobs" ? "region" : undefined} aria-label={variant === "jobs" ? block.title : undefined}>
     {block.title && <h3 className={local.groupHeading}>{block.title}</h3>}
     {block.caption && <p className={local.caption}>{block.caption}</p>}
     <List className={local.grid} data-columns={columnCount} data-variant={variant}
@@ -57,9 +76,13 @@ function Cards({ block }: { block: CardsBlock }) {
 }
 
 function ChapterBlock({ block, copy, id, primaryCta }: {
-  block: FlagshipBlock | DiscBlock; copy: Career94FlagshipContent | DiscFlagshipContent; id: string; primaryCta: FlagshipPrimaryCta;
+  block: FlagshipBlock | DiscBlock | SelfReportBlock; copy: Career94FlagshipContent | ReportCopy; id: string; primaryCta: FlagshipPrimaryCta;
 }) {
   switch (block.type) {
+    case "timeline": return <EvidenceTimelineFigure data={block}/>;
+    case "reportLayers": case "keyBalance": case "pairedReading": case "referenceScale":
+    case "evidenceIntervals": case "scorePaths": case "guidance": case "trust":
+      return <SelfReportBlocks block={block} locale={copy.locale}/>;
     case "sample":
     case "spectra":
     case "conditions":
@@ -73,7 +96,13 @@ function ChapterBlock({ block, copy, id, primaryCta }: {
     case "transformScore":
     case "readingList":
     case "evidenceScope": return <DiscBlocks block={block} locale={copy.locale} sample={copy.hero.secondaryCta} />;
-    case "cards": return <Cards block={block} />;
+    case "cards":
+      return "disclosure" in block && block.disclosure ? (
+        <details className={local.cardDisclosure}>
+          <summary>{block.disclosure}</summary>
+          <Cards block={block} />
+        </details>
+      ) : <Cards block={block} />;
     case "modules": return <figure className={local.modules} data-career-modules>
       <figcaption className={local.groupHeading}>{block.label}</figcaption>
       <AllocationChart counts={block.items.map(item => item.count)} groups={block.groups ?? [{ size: block.items.length, label: block.label }]} />
@@ -126,7 +155,7 @@ function ChapterBlock({ block, copy, id, primaryCta }: {
 }
 
 export function StructuredChapter({ chapter, copy, primaryCta }: {
-  chapter: Chapter | DiscChapter; copy: Career94FlagshipContent | DiscFlagshipContent; primaryCta: FlagshipPrimaryCta;
+  chapter: Chapter | DiscChapter | SelfReportChapter; copy: Career94FlagshipContent | ReportCopy; primaryCta: FlagshipPrimaryCta;
 }) {
   return <div className={local.chapter}>
     <p className={local.lead}>{chapter.lead}</p>

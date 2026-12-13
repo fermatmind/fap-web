@@ -14,18 +14,19 @@ export function HistoryPortraitGrid({ locale, stories, holland = false }: {
 }) {
   validatePortraits(stories);
   return <ul className={styles.zhRoleGrid}>
-    {stories.map(({ personId, evidenceId, activity, interest }) => {
+    {stories.map(({ personId, evidenceId, activity, interest, displayName, reflection }) => {
       const person = findHistoryPerson(personId);
       if (!person) throw new Error(`Unknown history person: ${personId}`);
       return <li key={personId} data-holland-role-person={holland ? personId : undefined} data-flagship-portrait={holland ? undefined : personId}>
         <Link href={`${globalHistoryResultPath(locale, personId)}#${evidenceId}`} prefetch={false}>
           <div className={styles.zhRolePortrait}>
             <Image src={globalHistoryPortraitPath(personId)} alt="" width={108} height={108} />
-            <h3>{locale === "zh-TW" ? person.name["zh-TW"] ?? person.name.zh : person.name[locale]}</h3>
+            <h3>{displayName ?? (locale === "zh-TW" ? person.name["zh-TW"] ?? person.name.zh : person.name[locale])}</h3>
           </div>
           <div className={styles.zhRoleCardCopy}>
             <strong>{interest}</strong>
             <p>{activity}</p>
+            {reflection && <p>{reflection}</p>}
           </div>
         </Link>
       </li>;

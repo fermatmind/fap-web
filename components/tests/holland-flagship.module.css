@@ -1,4 +1,4 @@
-.page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship]) {
+.page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship], [data-eq-flagship]) {
   --paper: #fafbf8;
   --canvas: #edf2e9;
   --cream: #fff;
@@ -19,7 +19,7 @@
 }
 .page [data-tone="dark"] a { color: #ffe2b9; }
 .page :is(button, a):focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
-.page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship]) .hero {
+.page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship], [data-eq-flagship]) .hero {
   min-height: 0;
   padding-bottom: clamp(2.1rem, 5vw, 4.5rem);
   background: radial-gradient(ellipse at 79% 47%, #2d604e 0, transparent 52%), linear-gradient(124deg, #0c2925, #173f35);
@@ -583,7 +583,7 @@
   .page .timeline li { grid-template-rows: auto; }
 }
 @media (max-width: 560px) {
-  .page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship]) .hero { padding-top: 1rem; }
+  .page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship], [data-eq-flagship]) .hero { padding-top: 1rem; }
   .hero .heroCopy h1 { font-size: clamp(1.95rem, 9vw, 2.65rem); }
   .hero .heroCopy > p { margin-bottom: .65rem; }
   .heroLink, .primary { padding-inline: .72rem; font-size: .9rem; }
@@ -835,20 +835,20 @@
 }
 
 /* Match SiteHeader's inner row on the simplified Chinese Holland page. */
-body:has(.page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship])) {
+body:has(.page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship], [data-eq-flagship])) {
   --holland-nav-gutter: var(--fm-space-6);
   --holland-content-width: calc(min(100%, 1320px) - 2 * var(--holland-nav-gutter));
 }
 
 @media (min-width: 48rem) {
-  body:has(.page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship])) { --holland-nav-gutter: var(--fm-space-10); }
+  body:has(.page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship], [data-eq-flagship])) { --holland-nav-gutter: var(--fm-space-10); }
 }
 
 @media (min-width: 80rem) {
-  body:has(.page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship])) { --holland-nav-gutter: var(--fm-space-12); }
+  body:has(.page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship], [data-eq-flagship])) { --holland-nav-gutter: var(--fm-space-12); }
 }
 
-.page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship]) :is(
+.page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship], [data-eq-flagship]) :is(
   .hero > div,
   [data-assessment-slot-nav],
   [data-assessment-slot] > div,
@@ -857,33 +857,33 @@ body:has(.page:is([data-holland-flagship], [data-career94-landing], [data-big5-f
   width: var(--holland-content-width);
 }
 
-.page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship]) [data-assessment-slot-nav] {
+.page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship], [data-eq-flagship]) [data-assessment-slot-nav] {
   padding: clamp(.95rem, 2.4vw, 1.75rem);
   border: 1px solid #d4e3d7;
   border-radius: 1.15rem;
   background: #fcfdfa;
   box-shadow: 0 12px 30px -20px #173d3280;
 }
-.page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship]) [data-assessment-slot-nav] > strong {
+.page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship], [data-eq-flagship]) [data-assessment-slot-nav] > strong {
   margin-bottom: .7rem;
   color: #2d614c;
   font-size: .92rem;
   letter-spacing: .06em;
 }
-.page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship]) [data-assessment-slot-nav] > strong span {
+.page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship], [data-eq-flagship]) [data-assessment-slot-nav] > strong span {
   color: inherit;
   font-weight: 600;
   letter-spacing: normal;
 }
-.page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship]) [data-assessment-slot-nav] > strong span::before {
+.page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship], [data-eq-flagship]) [data-assessment-slot-nav] > strong span::before {
   content: "·";
   margin-inline-end: .42rem;
 }
-.page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship]) [data-assessment-slot-nav] ol {
+.page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship], [data-eq-flagship]) [data-assessment-slot-nav] ol {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0 clamp(.9rem, 2.4vw, 1.8rem);
 }
-.page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship]) [data-assessment-slot-nav] a {
+.page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship], [data-eq-flagship]) [data-assessment-slot-nav] a {
   height: 100%;
   min-height: 44px;
   flex-wrap: nowrap;
@@ -897,28 +897,28 @@ body:has(.page:is([data-holland-flagship], [data-career94-landing], [data-big5-f
   line-height: 1.45;
   text-decoration: none;
 }
-.page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship]) [data-assessment-slot-nav] a::before {
+.page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship], [data-eq-flagship]) [data-assessment-slot-nav] a::before {
   min-width: 1.25em;
   color: #8a613a;
   font: 700 .78rem/1.3 var(--serif);
   content: counter(chapters, decimal-leading-zero);
 }
-.page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship]) [data-assessment-slot-nav] a:hover {
+.page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship], [data-eq-flagship]) [data-assessment-slot-nav] a:hover {
   color: #143f30;
   text-decoration: underline;
   text-underline-offset: .18em;
 }
 @media (max-width: 760px) {
-  .page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship]) [data-assessment-slot-nav] ol {
+  .page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship], [data-eq-flagship]) [data-assessment-slot-nav] ol {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship]) [data-assessment-slot-nav] a {
+  .page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship], [data-eq-flagship]) [data-assessment-slot-nav] a {
     font-size: .88rem;
     gap: .42rem;
   }
 }
 
-.page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship]) .practice {
+.page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship], [data-eq-flagship]) .practice {
   width: min(var(--holland-content-width), 52rem);
   padding: clamp(1rem, 2.6vw, 2rem);
 }
@@ -950,7 +950,7 @@ body:has(.page:is([data-holland-flagship], [data-career94-landing], [data-big5-f
   max-width: none;
 }
 
-body:has(.page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship])) :global([data-site-footer] > .fm-footer-container) {
+body:has(.page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship], [data-eq-flagship])) :global([data-site-footer] > .fm-footer-container) {
   width: var(--holland-content-width);
   max-width: none;
   padding-inline: 0;
@@ -1348,12 +1348,12 @@ body:has(.page:is([data-holland-flagship], [data-career94-landing], [data-big5-f
 
 /* Keep the long-form reading order on phones and use the full content width for text-heavy modules. */
 @media (max-width: 600px) {
-  .page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship]) {
+  .page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship], [data-eq-flagship]) {
     --holland-mobile-section-space: 2.55rem;
     --holland-mobile-card-radius: .85rem;
   }
 
-  .page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship]) .hero { padding-block: .8rem 1.45rem; }
+  .page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship], [data-eq-flagship]) .hero { padding-block: .8rem 1.45rem; }
   .hero nav { gap: .22rem .45rem; font-size: .75rem; }
   .hero nav a { display: inline-flex; align-items: center; min-height: 44px; }
   .hero nav + div { gap: 1.12rem; padding-top: .7rem; }
@@ -1377,7 +1377,7 @@ body:has(.page:is([data-holland-flagship], [data-career94-landing], [data-big5-f
   .hero [data-holland-hero-report] button { min-height: 44px; min-width: 0; white-space: normal; overflow-wrap: break-word; }
   .sticky .primary { min-height: 44px; }
 
-  .page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship]) .practice { padding: .9rem .8rem 1rem; margin-block: 1rem .85rem; border-radius: 1rem; }
+  .page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship], [data-eq-flagship]) .practice { padding: .9rem .8rem 1rem; margin-block: 1rem .85rem; border-radius: 1rem; }
   .practice[data-simplified-inline] h3 { margin-block: .8rem; font-size: 1.08rem; line-height: 1.48; }
   .practice[data-simplified-inline] [role="radiogroup"] {
     grid-template-columns: repeat(6, minmax(0, 1fr));
@@ -1398,24 +1398,24 @@ body:has(.page:is([data-holland-flagship], [data-career94-landing], [data-big5-f
   .practice[data-simplified-inline] [role="radio"] > span { font-size: .82rem; line-height: 1.18; text-align: center; text-wrap: balance; }
   .practice[data-simplified-inline] [data-holland-inline-instruction] { margin-top: .7rem; font-size: .81rem; }
 
-  .page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship]) [data-assessment-slot-nav] { margin-block: 1rem 1.6rem; padding: .75rem .8rem .55rem; border-radius: 1rem; }
-  .page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship]) [data-assessment-slot-nav] ol { grid-template-columns: minmax(0, 1fr); }
-  .page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship]) [data-assessment-slot-nav] > strong { margin-bottom: .25rem; }
-  .page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship]) [data-assessment-slot-nav] a {
+  .page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship], [data-eq-flagship]) [data-assessment-slot-nav] { margin-block: 1rem 1.6rem; padding: .75rem .8rem .55rem; border-radius: 1rem; }
+  .page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship], [data-eq-flagship]) [data-assessment-slot-nav] ol { grid-template-columns: minmax(0, 1fr); }
+  .page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship], [data-eq-flagship]) [data-assessment-slot-nav] > strong { margin-bottom: .25rem; }
+  .page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship], [data-eq-flagship]) [data-assessment-slot-nav] a {
     align-items: center;
     gap: .55rem;
     padding-block: .38rem;
     font-size: .875rem;
     line-height: 1.36;
   }
-  .page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship]) [data-assessment-slot] { padding-block: var(--holland-mobile-section-space); }
-  .page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship]) [data-assessment-slot] h2 {
+  .page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship], [data-eq-flagship]) [data-assessment-slot] { padding-block: var(--holland-mobile-section-space); }
+  .page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship], [data-eq-flagship]) [data-assessment-slot] h2 {
     font-size: clamp(1.6rem, 7vw, 1.875rem);
     line-height: 1.18;
     text-wrap: pretty;
     overflow-wrap: break-word;
   }
-  .page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship]) [data-assessment-slot] > div > div:first-child { margin-bottom: 1rem; }
+  .page:is([data-holland-flagship], [data-career94-landing], [data-big5-flagship], [data-eq-flagship]) [data-assessment-slot] > div > div:first-child { margin-bottom: 1rem; }
   .page [id^="holland-reference-"] { scroll-margin-top: 8.5rem; }
   .page :is(.zhCodeComparison,.zhHistory,.zhEditorialBody,.zhScoringMethod,.zhRoleStories) { font-size: 1rem; line-height: 1.65; }
 

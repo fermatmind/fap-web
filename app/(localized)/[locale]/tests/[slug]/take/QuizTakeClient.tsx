@@ -1274,7 +1274,8 @@ function QuizTakeInner({
     return null;
   }, [estimatedMinutes, fallbackQuestionCount]);
   const traditionalHolland60 = displayLocale === "zh-TW" && isRiasecScale && formCode === DEFAULT_RIASEC_FORM_CODE;
-  const progressText = traditionalHolland60
+  const traditionalEq = displayLocale === "zh-TW" && scaleCode?.trim().toUpperCase() === "EQ_60";
+  const progressText = traditionalHolland60 || traditionalEq
     ? `第 ${currentIndex + 1} 題 / 共 ${Math.max(total, 1)} 題`
     : locale === "zh"
       ? `第 ${currentIndex + 1} 题 / 共 ${Math.max(total, 1)} 题`
@@ -1879,7 +1880,7 @@ function QuizTakeInner({
     </>;
   }
 
-  const takeHeaderTitle = traditionalHolland60 ? "霍蘭德職業興趣測驗（免費 60 題）" : takeUi?.title ?? quizHeaderBrand;
+  const takeHeaderTitle = traditionalEq ? "免費情商測驗（EQ）｜60 題四向度自評" : traditionalHolland60 ? "霍蘭德職業興趣測驗（免費 60 題）" : takeUi?.title ?? quizHeaderBrand;
 
   if (immersiveEnabled) {
     return (

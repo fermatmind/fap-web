@@ -8,6 +8,8 @@ import { loadMbtiLandingPublicSample } from "@/lib/mbti/landingReportSample";
 import { AssessmentEditorialLanding } from "@/components/tests/AssessmentEditorialLanding";
 import { mbtiLandingFaq, mbtiLandingTitle } from "@/lib/tests/assessmentLandingEditorial";
 import { HollandFlagshipLanding } from "@/components/tests/flagship/HollandFlagshipLanding";
+import { eqEditions } from "@/content/tests/flagship/eq60";
+import { EqFlagshipLanding } from "@/components/tests/flagship/EqFlagshipLanding";
 import { Big5FlagshipLanding, big5Localized } from "@/components/tests/flagship/Big5FlagshipLanding";
 import { FlagshipFaqSchema } from "@/components/tests/flagship/FlagshipFaqSection";
 import { hollandLandingContent } from "@/content/tests/flagship/holland";
@@ -1590,6 +1592,23 @@ export default async function TestLandingPage({
       : localizedKind === "mbti" && mbtiEntryVariantChoices.length ? mbtiEntryVariantChoices
       : flagshipVariantChoices;
     const entries = testDisabled || !canRenderStartCta ? [] : displayChoices([...choices]);
+    if (localizedKind === "eq" && (displayLocale === "en" || displayLocale === "zh-TW")) {
+      const start = entries[0];
+      const faq = eqEditions[displayLocale].faq;
+      const indexable = test.is_public !== false && test.is_active !== false && lookup?.is_indexable !== false
+        && !testDetailAuthority.shouldNoindexMissingMetadataAuthority;
+      return <main data-test-landing-read-source={landingData.source} data-test-landing-cms-source={landingData.cmsSource}>
+        {indexable && <LocalizedAssessmentSchema kind="eq" locale={displayLocale}
+          profile={{ ...profile, faq: faq.map(({ question, answer }) => [question, answer] as const) }}
+          hasEntry={Boolean(start?.href)} />}
+        <AnalyticsPageViewTracker eventName="landing_view" properties={landingTrackingProps} />
+        <EqFlagshipLanding locale={displayLocale} faqAllowed={false} primaryCta={{
+          href: start?.href ?? null, label: displayLocale === "en" ? "Start free EQ test" : "免費開始 60 題測驗",
+          testId: start?.testId, eventProperties: start?.eventProperties ?? {},
+          unavailableLabel: displayLocale === "en" ? "Temporarily unavailable" : "暫時無法開始",
+        }} />
+      </main>;
+    }
     if (findTrioKind(test.slug) === "big5" && (displayLocale === "en" || displayLocale === "zh-TW")) {
       const LocalBig5 = big5Localized[displayLocale];
       const start = entries.find(choice => choice.key === DEFAULT_BIG5_FORM_CODE);
@@ -1659,7 +1678,11 @@ export default async function TestLandingPage({
       ) : null}
       <AnalyticsPageViewTracker eventName="landing_view" properties={landingTrackingProps} />
 
-      {trioKind === "big5" ? <Big5FlagshipLanding faqAllowed={Boolean(trioFaqJsonLd)} primaryCta={{
+      {trioKind === "eq" ? <EqFlagshipLanding faqAllowed={Boolean(trioFaqJsonLd)} primaryCta={{
+        href: !testDisabled && canRenderStartCta ? eqVariantChoices[0]?.href ?? null : null,
+        label: "免费开始 60 题测试", unavailableLabel: "暂时无法开始",
+        testId: eqVariantChoices[0]?.testId, eventProperties: eqVariantChoices[0]?.eventProperties ?? {},
+      }}/> : trioKind === "big5" ? <Big5FlagshipLanding faqAllowed={Boolean(trioFaqJsonLd)} primaryCta={{
         href: big5Start?.href ?? null, label: "免费开始 90 题测试",
         testId: big5Start?.testId, eventProperties: big5Start?.eventProperties ?? {}, unavailableLabel: "暂时无法开始",
       }}/> : trioKind ? <>
@@ -1672,7 +1695,7 @@ export default async function TestLandingPage({
         <TrioLanding
           kind={trioKind}
           title={iqFivePreview ? "免费在线智商测试（IQ）52 题" : trioDetailCopy?.h1 ?? heroHeadingTitle}
-          entries={testDisabled || !canRenderStartCta ? [] : displayChoices([...(trioKind === "iq" ? iqBankChoices : trioKind === "eq" ? eqVariantChoices : flagshipVariantChoices)])}
+          entries={testDisabled || !canRenderStartCta ? [] : displayChoices([...(trioKind === "iq" ? iqBankChoices : flagshipVariantChoices)])}
           faq={trioFaq ?? []}
           iqFivePreview={iqFivePreview}
           additional={publishedDetails}
