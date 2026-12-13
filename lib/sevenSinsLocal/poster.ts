@@ -20,12 +20,32 @@ export async function poster({
   canvas.height = 1440;
   const ctx = canvas.getContext("2d");
   if (!ctx) throw Error("Canvas");
-  const font = '700 32px "Sins Local"';
-  const faces = await document.fonts.load(
-    font,
-    copy.h1 + copy.pairs.map((p) => p.shortSin + p.shortVirtue).join(""),
-  );
-  if (!faces.length || !document.fonts.check(font)) throw Error("Font");
+  const rtl = lang === "ar";
+  const direction = rtl ? -1 : 1;
+  const family = ["ja", "ko", "th", "vi", "ru", "ar"].includes(lang)
+    ? "Sins " + lang
+    : "Sins Local";
+  const font = '700 32px "' + family + '"';
+  const sample =
+    copy.h1 + copy.pairs.map((p) => p.shortSin + p.shortVirtue).join("");
+  let drawFamily = family;
+  try {
+    const faces = await document.fonts.load(font, sample);
+    if (!faces.length || !document.fonts.check(font)) throw Error("Font");
+  } catch (error) {
+    if (family === "Sins Local") throw error;
+    // An errored CSS FontFace cannot be loaded again. Use a new face on recovery.
+    drawFamily = family + " Poster";
+    const retry = new FontFace(
+      drawFamily,
+      'url("/fonts/seven-sins-local/' + lang + '.woff2")',
+      { weight: "700" },
+    );
+    await retry.load();
+    document.fonts.add(retry);
+    if (!document.fonts.check('700 32px "' + drawFamily + '"', sample))
+      throw Error("Font");
+  }
   const ink = "#fff6e4",
     wine = "#271822",
     colors = ["#ff97a2", "#f8d58a"];
@@ -35,6 +55,8 @@ export async function poster({
   grad.addColorStop(1, "#18171d");
   ctx.fillStyle = grad;
   ctx.fillRect(0, 0, 1080, 1440);
+  const bounds: { left: number; right: number; top: number; bottom: number }[] =
+    [];
   function line(
     value: string,
     x: number,
@@ -45,8 +67,13 @@ export async function poster({
     align: CanvasTextAlign = "center",
   ) {
     if (!ctx) throw Error("Canvas");
+    if (rtl) {
+      ctx.direction = /[\u0600-\u06ff]/u.test(value) ? "rtl" : "ltr";
+      x = 1080 - x;
+      align = align === "left" ? "right" : align === "right" ? "left" : align;
+    }
     ctx.textAlign = align;
-    ctx.font = "700 " + size + 'px "Sins Local"';
+    ctx.font = "700 " + size + 'px "' + drawFamily + '"';
     let m = ctx.measureText(value);
     while (
       Math.max(m.width, m.actualBoundingBoxLeft + m.actualBoundingBoxRight) >
@@ -54,15 +81,37 @@ export async function poster({
       size > 21
     ) {
       size--;
-      ctx.font = "700 " + size + 'px "Sins Local"';
+      ctx.font = "700 " + size + 'px "' + drawFamily + '"';
       m = ctx.measureText(value);
     }
     if (
       Math.max(m.width, m.actualBoundingBoxLeft + m.actualBoundingBoxRight) >
         max ||
-      m.actualBoundingBoxAscent + m.actualBoundingBoxDescent > size * 1.35
+      (!rtl &&
+        m.actualBoundingBoxAscent + m.actualBoundingBoxDescent > size * 1.35)
     )
       throw Error("Overflow: " + value);
+    if (rtl) {
+      const left = x - m.actualBoundingBoxLeft,
+        right = x + m.actualBoundingBoxRight,
+        top = y - m.actualBoundingBoxAscent,
+        bottom = y + m.actualBoundingBoxDescent;
+      if (
+        left < 0 ||
+        top < 0 ||
+        right > canvas.width ||
+        bottom > canvas.height ||
+        bounds.some(
+          (b) =>
+            left < b.right &&
+            right > b.left &&
+            top < b.bottom &&
+            bottom > b.top,
+        )
+      )
+        throw Error("Text bounds");
+      bounds.push({ left, right, top, bottom });
+    }
     ctx.fillStyle = color;
     ctx.fillText(value, x, y);
   }
@@ -78,7 +127,7 @@ export async function poster({
       ctx.moveTo(540, 502);
       rows.forEach((row, i) => {
         const [dx, dy] = ray(axis, i, value ?? row[axis]);
-        ctx.lineTo(540 + dx * 2.2, 502 + dy * 2.2);
+        ctx.lineTo(540 + direction * dx * 2.2, 502 + dy * 2.2);
       });
       ctx.closePath();
       ctx.strokeStyle = value ? "#876976" : color;
@@ -94,7 +143,7 @@ export async function poster({
       const [dx, dy] = ray(axis, i, 100);
       ctx.beginPath();
       ctx.moveTo(540, 502);
-      ctx.lineTo(540 + dx * 2.2, 502 + dy * 2.2);
+      ctx.lineTo(540 + direction * dx * 2.2, 502 + dy * 2.2);
       ctx.stroke();
       line(
         copy.pairs[i][j ? "shortVirtue" : "shortSin"],
@@ -149,7 +198,7 @@ export async function poster({
       line(String(Math.round(value)), x + 432, y, 75, 30, shade, "right");
     });
   });
-  ctx.drawImage(qr, 70, 1215);
+  ctx.drawImage(qr, rtl ? 822 : 70, 1215);
   line(u[38], 299, 1270, 727, 30, ink, "left");
   line(u[1], 299, 1327, 730, 23, ink, "left");
   line("fermatmind.com · " + lang, 299, 1380, 727, 26, colors[1], "left");

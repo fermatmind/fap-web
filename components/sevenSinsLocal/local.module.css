@@ -318,3 +318,101 @@
   margin: 0 12px 12px;
   color: #ffdb94;
 }
+@font-face {
+  font-family: "Sins ja";
+  src: url("/fonts/seven-sins-local/ja.woff2") format("woff2");
+  font-weight: 400 800;
+  font-display: swap;
+}
+.page:lang(ja) {
+  --sins-script: "Sins ja";
+}
+@font-face {
+  font-family: "Sins ko";
+  src: url("/fonts/seven-sins-local/ko.woff2") format("woff2");
+  font-weight: 400 800;
+  font-display: swap;
+}
+.page:lang(ko) {
+  --sins-script: "Sins ko";
+}
+@font-face {
+  font-family: "Sins th";
+  src: url("/fonts/seven-sins-local/th.woff2") format("woff2");
+  font-weight: 400 800;
+  font-display: swap;
+}
+.page:lang(th) {
+  --sins-script: "Sins th";
+}
+@font-face {
+  font-family: "Sins vi";
+  src: url("/fonts/seven-sins-local/vi.woff2") format("woff2");
+  font-weight: 400 800;
+  font-display: swap;
+}
+.page:lang(vi) {
+  --sins-script: "Sins vi";
+}
+@font-face {
+  font-family: "Sins ru";
+  src: url("/fonts/seven-sins-local/ru.woff2") format("woff2");
+  font-weight: 400 800;
+  font-display: swap;
+}
+.page:lang(ru) {
+  --sins-script: "Sins ru";
+}
+@font-face {
+  font-family: "Sins ar";
+  src: url("/fonts/seven-sins-local/ar.woff2") format("woff2");
+  font-weight: 400 800;
+  font-display: swap;
+}
+.page:lang(ar) {
+  --sins-script: "Sins ar";
+}
+
+.page:is(:lang(ja), :lang(ko), :lang(th), :lang(vi), :lang(ru), :lang(ar)),
+.page:is(:lang(ja), :lang(ko), :lang(th), :lang(vi), :lang(ru), :lang(ar))
+  .shell
+  :is(
+    h1,
+    h2,
+    h3,
+    button,
+    a,
+    input,
+    summary,
+    legend,
+    th,
+    td,
+    select,
+    .question
+  ) {
+  font-family: var(--sins-script), "Sins Arrows", "Sins Local", sans-serif;
+  letter-spacing: normal;
+  line-height: 1.55;
+}
+.page:lang(ja) {
+  line-break: strict;
+}
+.page:lang(ko) {
+  word-break: keep-all;
+}
+.page:lang(th) .shell :is(h1, h2, h3, button, p, summary) {
+  line-height: 1.8;
+}
+.page:lang(ar) .shell :is(header a, footer, b) {
+  unicode-bidi: isolate;
+}
+.page:lang(ar) .shell :is(header a, footer) {
+  direction: ltr;
+}
+
+@font-face {
+  font-family: "Sins Arrows";
+  src: url("/fonts/seven-sins-local/arrows.woff2") format("woff2");
+  unicode-range: U+2190-2193, U+2196-2197;
+  font-display: swap;
+}

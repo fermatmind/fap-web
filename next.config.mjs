@@ -561,7 +561,7 @@ const nextConfig = {
           "/tests/explore/seven-sins-virtues-test/results/:guide(recognition-reading|resources-reading|desire-boundaries-reading|comparison-reading|rewards-reading|anger-reading|starting-rest-reading)",
           "/articles/seven-deadly-sins-and-seven-virtues",
         ].map(suffix => ({
-          source: `/:lang(es|pt|de|fr|it|id|tr|pl)${suffix}`,
+          source: `/:lang(es|pt|de|fr|it|id|tr|pl|ja|ko|th|vi|ru|ar)${suffix}`,
           destination: `/sins-local/:lang${suffix.split("(", 1)[0]}`,
           has: [{ type: "header", key: "x-sins-local-path", value: "/.+" }],
         })),

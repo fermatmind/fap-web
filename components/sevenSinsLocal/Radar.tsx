@@ -7,15 +7,18 @@ import s from "./local.module.css";
 export type Scores = { sin: number; virtue: number }[];
 export const tracks = ["sin", "virtue"] as const;
 export function Radar({
+  rtl,
   copy,
   u,
   rows,
 }: {
+  rtl: boolean;
   copy: PageProps["copy"];
   u: string[];
   rows: Scores;
 }) {
   const r = copy.report;
+  const direction = rtl ? -1 : 1;
   return (
     <div className={s.chart} data-ent-chart>
       <div data-ent-chart-legend>
@@ -48,7 +51,11 @@ export function Radar({
           const path = (v?: number) =>
             "0,0 " +
             rows
-              .map((row, i) => ray(track, i, v ?? row[track]).join(","))
+              .map((row, i) =>
+                ray(track, i, v ?? row[track])
+                  .map((n, k) => (k ? n : direction * n))
+                  .join(","),
+              )
               .join(" ");
           return (
             <g key={track}>
@@ -65,12 +72,25 @@ export function Radar({
                 const label = copy.pairs[i][j ? "shortVirtue" : "shortSin"];
                 return (
                   <g key={i}>
-                    <line x1={0} y1={0} x2={x} y2={y} stroke="#80656f" />
+                    <line
+                      x1={0}
+                      y1={0}
+                      x2={direction * x}
+                      y2={y}
+                      stroke="#80656f"
+                    />
                     <text
-                      x={j ? 110 : -110}
+                      x={direction * (j ? 110 : -110)}
                       y={(i - 3) * 33}
                       dominantBaseline="middle"
-                      fontSize={Math.min(17, 190 / label.length)}
+                      fontSize={Math.min(
+                        17,
+                        190 /
+                          (/[ก-๛]/u.test(label)
+                            ? [...new Intl.Segmenter("th").segment(label)]
+                                .length
+                            : label.length),
+                      )}
                       fill={color}
                       textAnchor={j ? "start" : "end"}
                     >
@@ -91,7 +111,9 @@ export function Radar({
         })}
       </svg>
       <table>
-        <caption>{r.all} · 0–100</caption>
+        <caption>
+          {r.all} · {rtl ? <bdi dir="ltr">0–100</bdi> : "0–100"}
+        </caption>
         <thead>
           <tr>
             <th scope="col">{u[3]}</th>
@@ -115,10 +137,12 @@ export function Radar({
   );
 }
 export function Samples({
+  rtl,
   copy,
   u,
   samples,
 }: {
+  rtl: boolean;
   copy: PageProps["copy"];
   u: string[];
   samples: Scores[];
@@ -155,7 +179,7 @@ export function Samples({
         </b>
         <p>{[r.bothEx, r.lightEx, r.shadowEx][index]}</p>
       </div>
-      <Radar rows={samples[index]} copy={copy} u={u} />
+      <Radar rtl={rtl} rows={samples[index]} copy={copy} u={u} />
     </div>
   );
 }

@@ -43,7 +43,9 @@ export function Result({
   const root = "/" + lang;
   return (
     <main className={s.read}>
-      <a href={root + test}>← {u[31]}</a>
+      <a href={root + test}>
+        {lang === "ar" ? "→" : "←"} {u[31]}
+      </a>
       <h1 tabIndex={-1} ref={heading}>
         {u[34]} · {copy.h1}
       </h1>
@@ -72,7 +74,7 @@ export function Result({
       <p data-pattern={pattern}>
         <strong>{r[pattern]}</strong>
       </p>
-      <Radar rows={rows} copy={copy} u={u} />
+      <Radar rtl={lang === "ar"} rows={rows} copy={copy} u={u} />
       <SaveCard {...props} rows={rows} />
       <section>
         <h2 id="readings" tabIndex={-1}>

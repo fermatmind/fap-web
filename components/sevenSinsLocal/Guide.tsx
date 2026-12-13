@@ -12,7 +12,9 @@ export function Guide({
   const p = copy.pairs[index];
   return (
     <main className={s.read}>
-      <a href={"/" + lang + test}>← {copy.h1}</a>
+      <a href={"/" + lang + test}>
+        {lang === "ar" ? "→" : "←"} {copy.h1}
+      </a>
       <p>
         {p.sin} · {p.virtue}
       </p>
@@ -61,7 +63,7 @@ export function Guide({
       </div>
       <p>
         <a className={s.start} href={"/" + lang + test + "/take"}>
-          {u[0]} →
+          {u[0]} {lang === "ar" ? "←" : "→"}
         </a>
       </p>
       {hasArticle && <a href={"/" + lang + article}>{u[41]}</a>}
