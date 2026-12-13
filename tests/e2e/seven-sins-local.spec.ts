@@ -4,10 +4,27 @@ import {
   test as entry,
   objects,
   origin,
-} from "../lib/sevenSinsLocal/registry";
+} from "../../lib/sevenSinsLocal/registry";
+const preview =
+  process.env.SINS_LOCAL_PREVIEW === "1" &&
+  process.env.PLAYWRIGHT_SERVER_MODE !== "production";
+if (!preview) {
+  for (const locale of languages)
+    test(`unreleased seven sins routes stay closed for ${locale}`, async ({
+      request,
+    }) => {
+      for (const suffix of [...objects, entry + "/take"]) {
+        const path = "/" + locale + suffix;
+        const response = await request.get(path, { maxRedirects: 0 });
+        expect(response.status(), path).toBe(404);
+        await response.dispose();
+      }
+    });
+}
+
 test.describe("isolated seven sins preview", () => {
   test.skip(
-    process.env.SINS_LOCAL_PREVIEW !== "1",
+    !preview,
     "Requires isolated preview with local CMS fixtures",
   );
   test.use({ viewport: { width: 390, height: 844 } });
