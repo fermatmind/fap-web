@@ -66,12 +66,12 @@ it("names every Chinese guide consistently in search, its H1 and sibling links w
   expect(scoreMiniVirtuesQuestionnaire(quiz, neutral)).toEqual(scores);
 });
 
-it("uses the existing Traditional conversion for the same seven public headings and metadata", () => {
+it("uses the existing Traditional conversion for the same seven public headings and metadata", async () => {
   const entryPath = "/zh-TW/tests/explore/seven-sins-virtues-test";
   for (const axis of miniVirtuesDefinitions) {
     const path = `${entryPath}/results/${axis.profileId}`;
-    const dom = parse(renderToStaticMarkup(<SevenSinsTraditionalPage path={path} />));
-    const metadata = sevenSinsTraditionalMetadata(path);
+    const dom = parse(renderToStaticMarkup(await SevenSinsTraditionalPage({ path: path })));
+    const metadata = await sevenSinsTraditionalMetadata(path);
     const pair = `${sevenSinsDisplay(axis.sin.zh, "zh-TW")}與${sevenSinsDisplay(axis.virtue.zh, "zh-TW")}`;
     expect(dom.querySelector("h1")?.textContent).toContain(pair);
     expect(String(metadata.title)).toContain(pair);
@@ -79,3 +79,7 @@ it("uses the existing Traditional conversion for the same seven public headings 
     expect(new URL(String(metadata.alternates?.canonical)).pathname).toBe(path);
   }
 });
+
+vi.mock("@/lib/sevenSinsLocal/article", () => ({
+  liveArticles: async () => ["es", "pt", "de", "fr", "it", "id", "tr", "pl"],
+}));

@@ -1,4 +1,3 @@
-import { peers as sinsPeers } from "@/lib/sevenSinsLocal/alternates";
 import { test as sinsTest, guides as sinsGuides } from "@/lib/sevenSinsLocal/registry";
 import { CAREER_ASSESSMENT_LANDING_PATH } from "@/lib/career/assessmentEntry";
 import { isTraditionalCombinationInterestPath } from "@/lib/career/interestDirectoryRoutes";
@@ -46,7 +45,7 @@ export function traditionalSearchMetadata(path: string, metadata: Metadata): Met
     robots: { index: true, follow: true },
     alternates: {
       canonical: CANONICAL_SITE_URL + path,
-      languages: (suffix === sinsTest || sinsGuides.includes(suffix) ? sinsPeers(suffix) : undefined) ?? {
+      languages: (suffix === sinsTest || sinsGuides.includes(suffix) ? metadata.alternates?.languages : undefined) ?? {
         "zh-TW": CANONICAL_SITE_URL + path,
         "zh-CN": `${CANONICAL_SITE_URL}/zh${suffix}`,
         en: `${CANONICAL_SITE_URL}/en${suffix}`,

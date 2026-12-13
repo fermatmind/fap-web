@@ -25,8 +25,9 @@ const get = cache(async (path: string) => {
   const route = match(path);
   if (!route || h.get("x-sins-local-path") !== path) notFound();
   const { lang, suffix } = route;
-  const post = suffix === article ? await readArticle(lang) : null;
-  if (suffix === article && !post) notFound();
+  const verified = await readArticle(lang);
+  if (!verified) notFound();
+  const post = suffix === article ? verified : null;
   return {
     data: await content(lang),
     suffix,
@@ -60,9 +61,8 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     description: post?.description ?? pair?.hook ?? copy.description,
     alternates: {
       canonical,
-      languages: hidden
-        ? undefined
-        : peers(suffix, post ? await liveArticles() : undefined),
+      languages:
+        take || params ? undefined : peers(suffix, await liveArticles()),
     },
     robots: { index: !hidden, follow: !take },
     openGraph: {

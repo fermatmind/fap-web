@@ -9,8 +9,12 @@ export function peers(suffix: string, enabled = active()) {
   links["x-default"] = links.en;
   return links;
 }
-export function withPeers(metadata: Metadata, suffix: string): Metadata {
-  const languages = peers(suffix);
+export function withPeers(
+  metadata: Metadata,
+  suffix: string,
+  enabled = active(),
+): Metadata {
+  const languages = peers(suffix, enabled);
   return languages
     ? { ...metadata, alternates: { ...metadata.alternates, languages } }
     : metadata;

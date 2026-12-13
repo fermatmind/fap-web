@@ -56,12 +56,14 @@ const loadSeo = cache(async (slug: string) => {
   const alternates = authority?.alternateEligibility.alternates;
   const gate = resolveArticleHreflangGate({ noindex: !index, article, projectedAuthority: authority });
   const englishAlternate = alternates?.en?.trim() || "";
-  const languages = gate.canRenderHreflang && authority?.alternateEligibility.currentLocale === locale
+  const cluster = slug === sinsSlug && article.isIndexable && !directives.has("noindex") && !directives.has("none") && authority?.alternateEligibility.currentLocale === locale
+    ? peers(sinsArticle, await liveArticles()) : undefined;
+  const languages = cluster ?? (gate.canRenderHreflang && authority?.alternateEligibility.currentLocale === locale
     && alternates?.[locale] === canonical ? {
       [locale]: canonical,
       ...(englishAlternate ? { en: englishAlternate, "x-default": englishAlternate } : {}),
       ...(alternates["zh-CN"] ? { "zh-CN": alternates["zh-CN"] } : {}),
-    } : null;
+    } : null);
 
   return { article, seo, canonical, directives, staging, index, languages };
 });
@@ -72,7 +74,7 @@ export async function generateMetadata({ params }: RouteProps): Promise<Metadata
   return {
     title: seo?.meta.title || article.title,
     description: seo?.meta.description || article.excerpt,
-    alternates: { canonical, ...(languages ? { languages: (slug===sinsSlug ? peers(sinsArticle, await liveArticles()):undefined) ?? languages } : {}) },
+    alternates: { canonical, ...(languages ? { languages } : {}) },
     robots: {
       index,
       follow: !staging && !directives.has("nofollow") && !directives.has("none"),

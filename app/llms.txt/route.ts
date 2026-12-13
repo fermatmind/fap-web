@@ -410,7 +410,7 @@ export async function GET() {
     "",
     "## Seven Deadly Sins & Seven Heavenly Virtues",
     "28 items, each rated 1–5. Fourteen scores are calculated separately as (mean of two items − 1) × 25. The seven pair guides explain Pride/Humility, Greed/Generosity, Lust/Chastity, Envy/Kindness, Gluttony/Temperance, Wrath/Patience, and Sloth/Diligence.",
-    ...sinsTestUrls().map(url=>"- "+url),
+    ...(await sinsTestUrls()).map(url=>"- "+url),
     ...sevenSinsEntries.map((path) => `- ${toCanonical(siteUrl, path)}`),
     "",
     "Native Tests and Public Result Guides:",

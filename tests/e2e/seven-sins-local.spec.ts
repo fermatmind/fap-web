@@ -1,6 +1,7 @@
 import { test, expect } from "@playwright/test";
 import {
   languages,
+  active,
   test as entry,
   objects,
   origin,
@@ -10,13 +11,13 @@ const preview =
   process.env.PLAYWRIGHT_SERVER_MODE !== "production";
 if (!preview) {
   for (const locale of languages)
-    test(`unreleased seven sins routes stay closed for ${locale}`, async ({
-      request,
-    }) => {
+    test(`seven sins release boundary for ${locale}`, async ({ request }) => {
       for (const suffix of [...objects, entry + "/take"]) {
         const path = "/" + locale + suffix;
         const response = await request.get(path, { maxRedirects: 0 });
-        expect(response.status(), path).toBe(404);
+        expect(response.status(), path).toBe(
+          active().some((l) => l === locale) ? 200 : 404,
+        );
         await response.dispose();
       }
     });

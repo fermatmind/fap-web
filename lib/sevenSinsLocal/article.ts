@@ -1,6 +1,11 @@
 import { isConfiguredStagingSiteUrl } from "@/lib/site";
 import { createHash } from "node:crypto";
-import { active, reviewedBodies, releasedRevisions } from "./registry";
+import {
+  active,
+  receipts,
+  reviewedBodies,
+  releasedRevisions,
+} from "./registry";
 import { cache } from "react";
 import { buildApiUrl } from "@/lib/api-base";
 import { article, origin, slug, type Lang } from "./registry";
@@ -52,9 +57,15 @@ async function loadArticle(lang: Lang) {
   const [{ article: a }, { meta: m }] = await Promise.all(
     responses.map((r) => r.json()),
   );
-  const url = origin + "/" + lang + article;
+  const staging = isConfiguredStagingSiteUrl();
+  const cmsOrigin = staging ? "https://staging.fermatmind.com" : origin;
+  const url = cmsOrigin + "/" + lang + article;
+  const preview =
+    process.env.NODE_ENV === "development" &&
+    process.env.SINS_LOCAL_PREVIEW === "1";
   if (
     !a?.published_revision_id ||
+    (!preview && a.id !== receipts[lang]?.[0]) ||
     !approvedVersion(
       lang,
       a.published_revision_id,
@@ -64,7 +75,7 @@ async function loadArticle(lang: Lang) {
     a.org_id !== 0 ||
     a.slug !== slug ||
     a.translation_group_id !== slug ||
-    a.source_article_id !== (isConfiguredStagingSiteUrl() ? 293 : 298) ||
+    a.source_article_id !== (staging ? 293 : 298) ||
     a.locale !== lang ||
     !a.is_public ||
     !a.is_indexable ||
@@ -74,7 +85,7 @@ async function loadArticle(lang: Lang) {
     m?.canonical !== url ||
     !m.article_authority_v1?.published_revision_backed ||
     m.article_authority_v1?.alternate_eligibility?.alternates?.[lang] !== url ||
-    /noindex|none/i.test(m.robots)
+    !/^index,\s*follow$/i.test(m.robots)
   )
     return null;
   const authority = m.article_authority_v1;
@@ -93,7 +104,7 @@ async function loadArticle(lang: Lang) {
   )
     return null;
   return {
-    schema: { ...schema, inLanguage: lang },
+    schema: { ...schema, url: origin + "/" + lang + article, inLanguage: lang },
     title: String(a.title),
     seo: String(m.title),
     description: String(m.description),
@@ -104,9 +115,18 @@ async function loadArticle(lang: Lang) {
     date: String(a.published_at),
   };
 }
-export const readArticle = cache(async (lang: Lang) =>
-  loadArticle(lang).catch(() => null),
-);
+// Share concurrent public reads only. Never serve a previous successful response on failure.
+const pending = new Map<Lang, ReturnType<typeof loadArticle>>();
+export const readArticle = cache(async (lang: Lang) => {
+  let request = pending.get(lang);
+  if (!request) {
+    request = loadArticle(lang)
+      .catch(() => null)
+      .finally(() => pending.delete(lang));
+    pending.set(lang, request);
+  }
+  return request;
+});
 export const liveArticles = cache(async () => {
   const langs = active();
   const rows = await Promise.all(langs.map(readArticle));

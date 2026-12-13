@@ -1,4 +1,4 @@
-import { article,locations,origin } from "@/lib/sevenSinsLocal/registry";
+import { active,locations,origin } from "@/lib/sevenSinsLocal/registry";
 import { discEntrySummary } from "@/lib/questionnaires/discPublicEntry";
 import { historyAtlasCopy } from "@/lib/entertainment/global-history/atlas";
 import {
@@ -54,8 +54,10 @@ function listTraditionalModeAEntries() {
 
 // These code-owned products use this same public catalog for their routes and
 // sitemap. They are a separate source, never a fallback for backend/CMS tests.
-export function sinsTestUrls(){
-  return locations().filter(p=>!p.endsWith(article)).map(p=>origin+p);
+export async function sinsTestUrls(){
+  if (!active().length) return [];
+  const { liveArticles } = await import("@/lib/sevenSinsLocal/article");
+  return locations(await liveArticles()).map(p=>origin+p);
 }
 
 export function listNativeTestLlmsEntries() {

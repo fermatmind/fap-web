@@ -1,4 +1,3 @@
-import { article } from "@/lib/sevenSinsLocal/registry";
 import { liveArticles } from "@/lib/sevenSinsLocal/article";
 import Link from "next/link";
 import { languageLinks } from "@/lib/sevenSinsLocal/alternates";
@@ -21,11 +20,7 @@ export async function Shell({
         <span>VII / VII</span>
       </header>
       {children}
-      {languageLinks(
-        lang,
-        suffix,
-        suffix === article ? await liveArticles() : undefined,
-      )}
+      {languageLinks(lang, suffix, suffix ? await liveArticles() : [])}
       <footer data-site-footer>© FermatMind</footer>
     </div>
   );

@@ -1,5 +1,7 @@
 import { expect, it, vi } from "vitest";
 import {
+  active,
+  environmentPins,
   languages,
   locations,
   objects,
@@ -26,6 +28,18 @@ import {
   POST,
   collectPathDecisions,
 } from "@/lib/contentRelease/revalidateRoute";
+it("binds reviewed article IDs and revisions to an exact site and API pair", () => {
+  const site = "https://staging.fermatmind.com";
+  const api = "https://staging-api.fermatmind.com";
+  const productionApi = "https://api.fermatmind.com";
+  expect(environmentPins(site, productionApi)).toEqual({});
+  expect(environmentPins(origin, api)).toEqual({});
+  expect(environmentPins(undefined, api)).toEqual({});
+  expect(environmentPins(origin, productionApi)).toEqual({});
+  languages.forEach((l, i) => {
+    expect(environmentPins(site, api)[l]).toEqual([417 + i, 974 + i]);
+  });
+});
 it("exposes only released, equivalent public objects", () => {
   expect(locations([])).toEqual([]);
   expect(new Set(locations(languages)).size).toBe(72);
@@ -214,8 +228,8 @@ it("never promotes raw backend quiz paths or internal rewrite URLs", async () =>
   expect(
     buildPublicSitemapEntries({
       items: [...items, { loc: origin + "/es" + article }],
-    }),
-  ).toEqual([]);
+    }).map((entry) => entry.loc),
+  ).toEqual(active().includes("es") ? [origin + "/es" + article] : []);
   vi.stubEnv("NODE_ENV", "development");
   vi.stubEnv("SINS_LOCAL_PREVIEW", "1");
   try {

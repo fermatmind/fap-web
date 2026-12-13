@@ -652,8 +652,8 @@ function renderFeaturedCareerEntries(
   return { lines, isInMainDirectory: (entry: LlmsFullEntry<DisplayLocale>) => !emitted.has(entry.path) };
 }
 
-function createLlmsFullResponse(text: string, mode: LlmsFullResponseMode, source: LlmsFullResponseSource): NextResponse {
-  const urls=sinsTestUrls();
+async function createLlmsFullResponse(text: string, mode: LlmsFullResponseMode, source: LlmsFullResponseSource): Promise<NextResponse> {
+  const urls=await sinsTestUrls();
   const body=urls.length ? [text,...urls.map(url=>"- "+url)].join("\n") : text;
   return new NextResponse(body, {
     headers: {
