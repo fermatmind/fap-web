@@ -14,6 +14,7 @@ import directoryCopy from "@/lib/entertainment/directory-copy.json";
 import { canonicalUrl } from "@/lib/site";
 import { isArchivedEntertainmentPath } from "@/lib/seo/discoverabilityExposurePolicy";
 import { appendFunSitemapEntries } from "@/lib/entertainment/sitemap";
+import quickTools from "@/lib/entertainment/quickTools.json";
 import coverSlugs from "@/components/tests/directory-cover-slugs.json";
 
 describe("387 distinct products with separate test and story directories", () => {
@@ -33,7 +34,7 @@ describe("387 distinct products with separate test and story directories", () =>
   });
   it("packages one distinct WebP asset per catalog identity", () => {
     const directory = join(process.cwd(), "public/images/test-covers");
-    const files = coverSlugs.map(slug => `${slug}.webp`).sort();
+    const files = [...coverSlugs, ...quickTools].map(slug => `${slug}.webp`).sort();
     expect(readdirSync(directory).sort()).toEqual(files);
     const hashes = files.map(file => {
       const image = readFileSync(join(directory, file));

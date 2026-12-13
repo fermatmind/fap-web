@@ -228,6 +228,9 @@ describe("original entertainment catalog", () => {
     }
     expectedEntries.push(...gta6Entries);
     for (const locale of ["en", "zh"] as const) {
+      for (const slug of ["reaction-time-test", "cps-test", "would-you-rather"]) {
+        expectedEntries.push({ loc: `https://fermatmind.com/${locale}/tests/explore/${slug}`, lastmod: "2026-12-13T00:00:00.000Z" });
+      }
       expectedEntries.push({ loc: `https://fermatmind.com${globalHistoryPath(locale)}`, lastmod: GLOBAL_HISTORY_UPDATED });
       for (const atlas of ["cox-1926", "personality-atlas"] as const) {
         expectedEntries.push({ loc: `https://fermatmind.com${globalHistoryAtlasPath(locale, atlas)}`, lastmod: GLOBAL_HISTORY_PORTRAITS_UPDATED });
