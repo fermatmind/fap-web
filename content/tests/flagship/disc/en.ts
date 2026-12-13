@@ -1,3 +1,4 @@
+import { discHistory, historyLink } from "./history";
 import type { DiscFlagshipContent } from "../schema";
 
 export const discEn: DiscFlagshipContent = {
@@ -17,11 +18,11 @@ export const discEn: DiscFlagshipContent = {
       },
       label: "Breadcrumbs"
     },
-    eyebrow: "60 questions · Self-assessment",
+    eyebrow: null,
     title: "Free DISC Assessment",
-    subtitle: "What do you do when a team gets stuck?",
-    subtitlePlacement: "outside",
-    intro: "Think back over three months of working with others. Do you set a deadline, invite ideas, check on a teammate or verify a detail? See which habits tend to show up together.",
+    subtitle: "How do you work with others?",
+    subtitlePlacement: "inside",
+    intro: "When a decision stalls, do you propose a plan, ask for ideas, coordinate the handoff or check the details? Answer 60 questions about the past three months to see how your four DISC scores fit together.",
     secondaryCta: {
       href: "/en/reports/samples/disc?version=2",
       label: "Explore a sample report"
@@ -48,177 +49,331 @@ export const discEn: DiscFlagshipContent = {
     {
       id: "questionnaire-results",
       variant: "resultShowcase",
-      label: "Your results",
-      title: "What will your DISC report show?",
-      lead: "Your free results show four scores and a brief reading of your most frequent behaviors. Try the sample to see how a close pair can lead to a useful question about your last meeting.",
-      blocks: [
+      "label": "Why take a DISC assessment?",
+      "title": "What does a DISC assessment tell you?",
+      "lead": "DISC describes how often you make decisions, draw people into a discussion, support teammates and check details. Answer 60 questions to see all four scores and a basic interpretation for free.",
+      "blocks": [
         {
-          type: "profilePreview",
-          title: "Fictional report · D and I",
-          checklist: [
-            "Each scale runs from 0 to 100. All four scores can be high or low together.",
-            "Read the top score and the gap. The last time you proposed a plan, how much room did you leave for a reply?",
-            "A one-time purchase adds more examples, communication exercises and a PDF."
+          "type": "profilePreview",
+          "title": "Behavioral profile",
+          "context": "The first person to speak might say “Let’s decide today” or ask “Who sees this differently?” A profile helps you see when you tend to do both.",
+          "checklist": [
+            {
+              "label": "How you move decisions forward",
+              "text": "Do you propose a plan or ask for more ideas first? In this example, both D and I stand out."
+            },
+            {
+              "label": "How you support a team",
+              "text": "When a teammate falls behind, S points to sharing the workload and C to checking what’s due."
+            },
+            {
+              "label": "What a gap means",
+              "text": "Each scale runs from 0 to 100. D and I are five points apart. A lower S score alone tells you little about someone’s reliability."
+            },
+            {
+              "label": "A question to try",
+              "text": "After proposing a plan, ask what evidence would change the decision. Notice whether the discussion changes your plan."
+            }
           ],
-          caption: "D scores 83.3 and I scores 78.3. Read them together because they are five points apart. D still leads."
+          "caption": "D and I are only five points apart. The report reads them together as a tendency to propose a plan and invite a response."
         }
       ]
     },
     {
       id: "questionnaire-purpose",
       variant: "structure",
-      label: "Scope",
-      title: "What does DISC measure here?",
-      lead: "FermatMind uses four scales to describe how often you report a behavior. Each item asks about one action, from almost never to almost always. Each of the five settings covers all four scales.",
-      blocks: [
+      "label": "Origins and measurement",
+      "title": "What is a DISC behavioral style test?",
+      "lead": "A DISC test is a self-report questionnaire about how you work with others. Think back over the past three months and rate how often you took action (D), drew others into a discussion (I), supported teammates (S) or checked requirements (C). You can do all four often.",
+      "blocks": [
         {
-          type: "modules",
-          label: "60 items · 3 per setting for each style",
-          items: [
-            {
-              title: "D · Drive",
-              text: "How do you turn a decision into action?",
-              count: 15,
-              countLabel: "15 items"
+          "type": "timeline",
+          "counts": [
+            15,
+            15,
+            15,
+            15
+          ],
+          "question": "How did a theory of behavior become a questionnaire?",
+          "context": [
+            "In his 1928 book Emotions of Normal People, psychologist William Moulton Marston described four ways people respond to their surroundings. He never wrote a test to measure them.",
+            "In the mid-20th century, Walter Clarke asked people to choose adjectives that described them. He used Marston’s ideas to interpret the results. Later reports compared colleagues’ styles and explored how people lead teams and handle conflict. The timeline follows one commercial product line. "
+          ],
+          "nodes": discHistory([
+            "Four ways of responding",
+            "An adjective checklist",
+            "A revised item set",
+            "Side-by-side profiles",
+            "Leadership behaviors",
+            "Responding to conflict"
+          ]),
+          "scrollHint": "Swipe to explore all six milestones →",
+          "caption": "From theory to commercial assessments, 1928–2017. Follow each link for the source. FermatMind scores its 60 items independently.",
+          "reading": {
+            "historyLink": historyLink("Explore DiSC history (PDF) ↗"),
+            "interpretation": {
+              "title": "Why does a D score of 83.3 lead to two different readings?",
+              "text": "Two people often suggest a next step when a discussion stalls. One says, “Let’s try it for a week.” The other adds, “What risks have I missed?” They may propose action equally often but differ in how often they invite others in. Compare their I scores."
             },
-            {
-              title: "I · Influence",
-              text: "How do you bring ideas into a discussion?",
-              count: 15,
-              countLabel: "15 items"
+            "comparison": {
+              "labels": [
+                "Example 1 · One leading score",
+                "Example 2 · Two close scores"
+              ],
+              "example": "D 83.3　I 63.3",
+              "point": {
+                "label": "I and D",
+                "value": 83.3
+              },
+              "peer": 78.3,
+              "peerJoiner": " and ",
+              "unit": "scores",
+              "caption": "Only I changes in these examples. Both have S at 46.7 and C at 60.0. The 0–100 scale describes reported frequency and gives no population rank."
             },
-            {
-              title: "S · Steadiness",
-              text: "How do you keep a pace others can sustain?",
-              count: 15,
-              countLabel: "15 items"
+            "takeaway": {
+              "title": "Does a lower score mean less skill?",
+              "text": "Someone who rarely speaks up at meetings may check everyone’s responsibilities afterwards. To assess how clearly they communicated, ask whether teammates knew what to do next. Frequency alone cannot establish skill or support hiring decisions or clinical diagnoses."
             },
-            {
-              title: "C · Careful checking",
-              text: "How do you check that the work meets the brief?",
-              count: 15,
-              countLabel: "15 items"
+            "glossary": {
+              "label": "Compare four responses to one situation →",
+              "href": "#disc-directions"
             }
-          ]
-        },
-        {
-          type: "cards",
-          columns: 2,
-          items: [
-            {
-              title: "Choose a recent example",
-              text: "Think of a kickoff, discussion, handoff, change of plan or final check. Which one can you recall in detail?"
-            },
-            {
-              title: "Keep the result in context",
-              text: "These self-ratings cannot diagnose a condition, screen applicants or rank ability.",
-              link: {
-                href: "#questionnaire-method",
-                label: "See the scoring steps"
-              }
-            }
-          ]
+          },
+          "measures": {
+            "title": "D stands alone",
+            "text": "The gap is 20 points. This person reports proposing action more often than drawing others into a discussion."
+          },
+          "limits": {
+            "title": "Read D and I together",
+            "text": "A five-point gap falls within the 6.25-point window. Both proposing action and inviting feedback deserve attention."
+          },
+          "design": {
+            "title": "Does every DISC test have 60 questions?",
+            "text": "Versions vary in length and format. FermatMind uses five responses from almost never to almost always. Each dimension has 15 items, three each on starting tasks, sharing ideas, sustaining cooperation, adapting to change and checking work before delivery."
+          },
+          "scoring": {
+            "label": "See how an answer is scored →",
+            "href": "#questionnaire-method"
+          }
         }
       ]
     },
     {
       id: "disc-directions",
       variant: "dimensionSpectrum",
-      label: "Four styles",
-      title: "How do the four styles show up in one meeting?",
-      lead: "Your event opens for registration on Friday and a volunteer drops out. One person could ask all four questions. Which did you ask last time, and which did you miss?",
-      blocks: [
+      "label": "Is a higher score better?",
+      "title": "What do the four DISC scores mean?",
+      "lead": "Each DISC dimension has its own 0–100 scale. A higher score means you reported doing something more often over the past three months. All four can be high or low. No score is inherently better. Imagine registration opens on Friday and your check-in volunteer just cancelled. What would you do first?",
+      "blocks": [
         {
-          type: "cards",
-          columns: 4,
-          items: [
+          "type": "discDimensions",
+          "items": [
             {
-              title: "What can we decide today?",
-              text: "Set the opening time. Check who can change the registration cap.",
-              badge: "D · Drive",
-              link: {
-                href: "/en/tests/explore/disc/results/single-d",
-                label: "Guide to D"
-              }
+              "axis": "D",
+              "name": "Drive",
+              "question": "Should registration still open on Friday?",
+              "text": "With a higher D, you might keep Friday and set a deadline to find cover. With a lower D, you might hear from each team before setting a date.",
+              "prompt": "How long would you wait before making a call if nobody else did?",
+              "href": "/en/tests/explore/disc/results/single-d"
             },
             {
-              title: "What else could work?",
-              text: "Offer one alternative and invite someone who has yet to speak.",
-              badge: "I · Influence",
-              link: {
-                href: "/en/tests/explore/disc/results/single-i",
-                label: "Guide to I"
-              }
+              "axis": "I",
+              "name": "Influence",
+              "question": "How do you get ideas flowing?",
+              "text": "With a higher I, you might float a suggestion in the group chat and invite alternatives. With a lower I, you might listen first and reply privately later.",
+              "prompt": "What would you say if nobody replied?",
+              "href": "/en/tests/explore/disc/results/single-i"
             },
             {
-              title: "Who can cover the shift?",
-              text: "Ask when people are free and allow time for a handoff.",
-              badge: "S · Steadiness",
-              link: {
-                href: "/en/tests/explore/disc/results/single-s",
-                label: "Guide to S"
-              }
+              "axis": "S",
+              "name": "Steadiness",
+              "question": "Who can cover the shift?",
+              "text": "With a higher S, you might ask when a teammate is free and walk them through check-in. With a lower S, you might reassign shifts and leave each person to organize their work.",
+              "prompt": "When would you next check in with the replacement?",
+              "href": "/en/tests/explore/disc/results/single-s"
             },
             {
-              title: "How do we verify the list?",
-              text: "Submit a trial entry. Check the limit against the announcement.",
-              badge: "C · Checks",
-              link: {
-                href: "/en/tests/explore/disc/results/single-c",
-                label: "Guide to C"
-              }
+              "axis": "C",
+              "name": "Checking",
+              "question": "Is the new roster ready to share?",
+              "text": "With a higher C, you might compare each entry with the registration page. With a lower C, you might share confirmed shifts now and check the full list later.",
+              "prompt": "If you had time for one last check, what would you verify?",
+              "href": "/en/tests/explore/disc/results/single-c"
+            }
+          ],
+          "examples": [
+            {
+              "question": "Why ask a question after making a decision?",
+              "text": "This person often suggests a next step and invites a response. “Let’s keep Friday. Which shifts still need cover?” is one way the two habits can work together.",
+              "prompt": "Whose response last changed your plan?"
+            },
+            {
+              "question": "Why rehearse a handover together?",
+              "text": "This person often supports teammates and checks details. A trial check-in helps a new volunteer learn the steps and can reveal a missing name.",
+              "prompt": "What did you check, and how much time did you leave for questions?"
+            }
+          ],
+          "summary": "Compare 20 pairs of behaviors across five situations",
+          "hint": "Follow each dimension from the start of a task to the final check.",
+          "description": "These everyday examples illustrate each dimension in context. The situations have no separate scores.",
+          "legacy": "The four dimension links lead to legacy 24-item guides. Use the four independent scores and their gaps for the 60-item version.",
+          "contexts": [
+            {
+              "title": "Starting a task",
+              "pairs": [
+                [
+                  "Suggest a trial today.",
+                  "Wait for a group decision."
+                ],
+                [
+                  "Invite a newcomer to share ideas.",
+                  "Read the brief before joining in."
+                ],
+                [
+                  "Ask a partner how they like to work.",
+                  "Start separately and coordinate as needed."
+                ],
+                [
+                  "List deliverables from the brief.",
+                  "Draft from experience."
+                ]
+              ]
+            },
+            {
+              "title": "Sharing opinions",
+              "pairs": [
+                [
+                  "State your preference during a disagreement.",
+                  "Hear every case first."
+                ],
+                [
+                  "Share a story and invite reactions.",
+                  "Send a written view privately."
+                ],
+                [
+                  "Wait when a speaker pauses.",
+                  "Use the pause to move on."
+                ],
+                [
+                  "Ask for an example to clarify a term.",
+                  "Proceed with your interpretation."
+                ]
+              ]
+            },
+            {
+              "title": "Working together",
+              "pairs": [
+                [
+                  "Propose names when roles are unclear.",
+                  "Let people volunteer."
+                ],
+                [
+                  "Praise a contribution in the group.",
+                  "Thank the person privately."
+                ],
+                [
+                  "Schedule a weekly check-in.",
+                  "Connect when an issue arises."
+                ],
+                [
+                  "Record changes to assignments.",
+                  "Work from verbal agreements."
+                ]
+              ]
+            },
+            {
+              "title": "Adapting to change",
+              "pairs": [
+                [
+                  "Pick an alternative on the spot.",
+                  "Wait for clearer options."
+                ],
+                [
+                  "Gather the group to brainstorm.",
+                  "Test an idea alone before sharing."
+                ],
+                [
+                  "Allow time to adjust.",
+                  "Switch routines immediately."
+                ],
+                [
+                  "Check the latest written guidance.",
+                  "Act on a colleague’s summary."
+                ]
+              ]
+            },
+            {
+              "title": "Checking work",
+              "pairs": [
+                [
+                  "Prioritize revisions immediately.",
+                  "Wait for others to set priorities."
+                ],
+                [
+                  "Demo the update and ask for feedback.",
+                  "Send notes and wait for questions."
+                ],
+                [
+                  "Arrange a follow-up after delivery.",
+                  "Leave follow-up to the recipient."
+                ],
+                [
+                  "Retest the step that failed.",
+                  "Send the revision immediately."
+                ]
+              ]
             }
           ]
-        },
-        {
-          type: "note",
-          title: "A note on earlier guides",
-          text: "The four guides here and the combination guides below retain examples of counts from the 24-item edition. Use the separate scores and score gaps for this 60-item edition."
         }
       ]
     },
     {
       id: "disc-framework",
       variant: "framework",
-      label: "How it works",
-      title: "How do 60 answers lead to 15 possible readings?",
-      lead: "We keep all four scores and use the distance from the highest score to select a reading. Two people with the same combination can have very different scores and habits.",
-      blocks: [
+      "label": "Four scores and 15 combinations",
+      "title": "What model does the DISC test use?",
+      "lead": "DISC describes four dimensions of behavior at work with others. FermatMind asks how often you move a decision forward, draw people into a discussion, support teammates and check details. Your report keeps all four scores and interprets the ones near the top together.",
+      "blocks": [
         {
-          type: "funnel",
-          items: [
+          "type": "funnel",
+          "items": [
             {
-              title: "60 actions",
-              text: "Rate each action over the past three months."
+              "title": "Can a quick decision-maker also check every detail?",
+              "text": "A venue cancels. You pick a new location on the spot, then open a map to check the entrance. The first action tells everyone where to go. The second keeps people from arriving at the wrong door. The questionnaire asks about drive (D) and checking (C) separately so both habits can show up."
             },
             {
-              title: "4 separate scores",
-              text: "Each set of 15 items has its own 0–100 scale."
+              "title": "The four scores do not have to add up to 100",
+              "text": "If you often make decisions and check details, both scores can be high. Suppose D is 83.3, C is 78.3 and both remaining scores are more than 6.25 points below D. Your report will discuss D and C together."
             },
             {
-              title: "15 combinations",
-              text: "Four singles, six pairs, four trios and one group of four."
+              "title": "How do 60 answers lead to 15 combinations?",
+              "text": "Each dimension has 15 items. After aligning the scoring direction, we convert each total to a 0–100 scale. We keep the highest score and every dimension within 6.25 points of it. At least one dimension qualifies. That gives four possible singles, six pairs, four trios and one group of four."
             }
           ],
-          sources: [
+          "sources": [
             {
-              title: "The framework",
-              text: "DISC gives you terms for discussing how people organize work and share ideas."
+              "title": "The DISC framework",
+              "text": "The letters give people a shared vocabulary for discussing behavior. Questionnaires differ in wording, response format and reporting. Evidence for another instrument cannot establish the validity of this one."
             },
             {
-              title: "This edition",
-              text: "FermatMind developed these items and grouping rules. Research on the separate Everything DiSC® assessment cannot validate this version."
+              "title": "FermatMind’s 60-item questionnaire",
+              "text": "Each dimension has 11 forward-scored and four reverse-scored items. The 6.25-point window determines what the report discusses. It does not establish statistical significance."
             }
           ]
+        },
+        {
+          "type": "note",
+          "title": "Does D / I always mean the same frequency?",
+          "text": "Imagine two people who both score 35 on S and C. One scores 85 on D and 80 on I. The other scores 55 and 50. Both have a five-point gap and receive a D / I reading, yet their scores on each of those dimensions differ by 30 points."
         }
       ]
     },
     {
       id: "disc-examples",
       variant: "comparisonCards",
-      label: "Fictional reports · 0–100",
-      title: "What if several scores are close?",
-      lead: "These examples use the same scale. Compare every score directly with the highest. A chain of small gaps between neighbors can hide a much larger gap from the top.",
+      label: "Same top score, different readings",
+      title: "How do you read your DISC results?",
+      lead: "Your highest score identifies the behavior you reported most often. Compare each remaining score with that one. Then recall a recent collaboration. What did you actually do first?",
       blocks: [
         {
           type: "profileCases",
@@ -299,130 +454,169 @@ export const discEn: DiscFlagshipContent = {
     {
       id: "disc-stories",
       variant: "showcaseGrid",
-      label: "From the archives",
-      title: "Can one action reveal a person’s style?",
-      lead: "Open a portrait to check the historical record. A documented action tells us what happened on one occasion. It cannot supply a person's DISC answers or type.",
-      blocks: [
+      "label": "Can one action reveal a pattern?",
+      "title": "What can eight historical records teach us about DISC?",
+      "lead": "In the previous examples, two profiles scored 83.3 on D but differed by 15 points on I. A similar distinction matters in the archives. Franklin proposed signing a draft. Wilson read the speech aloud. If you notice only who spoke, you miss who proposed the next step.",
+      "blocks": [
         {
-          type: "portraits",
-          items: [
+          "type": "portraits",
+          "items": [
             {
-              personId: "benjamin-franklin",
-              evidenceId: "e1",
-              interest: "Voicing reservations",
-              activity: "In 1787, Franklin expressed doubts in a speech and urged delegates to sign the shared text."
+              "personId": "benjamin-franklin",
+              "evidenceId": "e1",
+              "displayName": "Franklin",
+              "interest": "Recommend a decision",
+              "activity": "Franklin’s speech acknowledged doubts and urged delegates to sign. James Wilson read it aloud for him.",
+              "prompt": "When details remain unsettled, what step would you suggest first?"
             },
             {
-              personId: "florence-nightingale",
-              evidenceId: "e1",
-              interest: "Making comparisons visible",
-              activity: "Nightingale used two diagrams to distinguish causes of death across successive years."
+              "personId": "florence-nightingale",
+              "evidenceId": "e1",
+              "displayName": "Nightingale",
+              "interest": "Make a contrast visible",
+              "activity": "Nightingale used colors to distinguish causes of death in two charts covering consecutive years.",
+              "prompt": "To draw attention to a change, do you lead with the conclusion or show the figures side by side?"
             },
             {
-              personId: "ada-lovelace",
-              evidenceId: "e2",
-              interest: "Learning by correspondence",
-              activity: "Lovelace studied mathematics by correspondence with De Morgan, covering geometry and calculus."
+              "personId": "ada-lovelace",
+              "evidenceId": "e2",
+              "displayName": "Lovelace",
+              "interest": "Discuss a problem in writing",
+              "activity": "Letters between Lovelace and De Morgan document her studies from geometry to calculus.",
+              "prompt": "When asking for help, how do you explain where you got stuck?"
             },
             {
-              personId: "marie-curie",
-              evidenceId: "e1",
-              interest: "Checking an anomaly",
-              activity: "When ore proved more radioactive than expected, the Curies separated and measured its components."
+              "personId": "marie-curie",
+              "evidenceId": "e1",
+              "displayName": "Marie Curie",
+              "interest": "Investigate a discrepancy",
+              "activity": "An ore was more radioactive than expected. The Curies separated the material and measured its parts.",
+              "prompt": "When a result surprises you, what do you check first?"
             },
             {
-              personId: "leonardo-da-vinci",
-              evidenceId: "e2",
-              interest: "An unfinished commission",
-              activity: "Leonardo left Florence with the commissioned panel unfinished. Lippi later painted for the same altar."
+              "personId": "leonardo-da-vinci",
+              "evidenceId": "e2",
+              "displayName": "Leonardo",
+              "interest": "Identify unfinished work",
+              "activity": "Leonardo left Florence with his altarpiece unfinished. Lippi later painted for the same altar.",
+              "prompt": "If you leave a project early, how do you tell the next person what remains?"
             },
             {
-              personId: "charles-darwin",
-              evidenceId: "e2",
-              interest: "Sharing the record",
-              activity: "In 1858, work by Darwin and Wallace was presented at the same meeting."
+              "personId": "charles-darwin",
+              "evidenceId": "e2",
+              "displayName": "Darwin",
+              "interest": "Present independent work",
+              "activity": "Lyell and Hooker arranged for separate work by Darwin and Wallace to be read at the same meeting.",
+              "prompt": "When two people reach similar ideas independently, how do you credit each contribution?"
             },
             {
-              personId: "cai-lun",
-              evidenceId: "e1",
-              interest: "Reporting a trial",
-              activity: "The Book of the Later Han records that Cai Lun made paper from several materials and reported it to court."
+              "personId": "cai-lun",
+              "evidenceId": "e1",
+              "displayName": "Cai Lun",
+              "interest": "Present a result",
+              "activity": "The Book of the Later Han describes Cai making paper from bark, hemp scraps, cloth and fishing nets and presenting it to the court.",
+              "prompt": "Do you show a prototype first or explain the process?"
             },
             {
-              personId: "james-watt",
-              evidenceId: "e1",
-              interest: "Separating conflicting requirements",
-              activity: "Watt used a separate condenser so steam could condense while the cylinder stayed hot."
+              "personId": "james-watt",
+              "evidenceId": "e1",
+              "displayName": "James Watt",
+              "interest": "Separate competing demands",
+              "activity": "Watt’s separate condenser let steam condense while the cylinder stayed hot.",
+              "prompt": "When two requirements conflict, do you prioritize one or try to separate them?"
             }
           ]
         },
         {
-          type: "note",
-          title: "Try it on your own work",
-          text: "Write down one thing you said in a meeting and what happened next. Can you find both in the minutes?"
+          "type": "cards",
+          "title": "How can you compare an episode with your DISC results?",
+          "columns": 3,
+          "items": [
+            {
+              "title": "Name the action",
+              "text": "What did you say when the discussion stalled? Perhaps, “Let’s try it for a day and check tomorrow.”"
+            },
+            {
+              "title": "Find an exception",
+              "text": "When did you wait for a teammate to finish before suggesting a way forward?"
+            },
+            {
+              "title": "Compare conditions",
+              "text": "What changed in the deadline, roles or authority to decide? Which response was more common over the last three months?"
+            }
+          ]
         }
       ]
     },
     {
       id: "questionnaire-method",
       variant: "scoring",
-      label: "Scoring",
-      title: "How do 15 responses become one score?",
-      lead: "Each style has 11 direct and four reverse-scored items. Align their scoring directions before adding. Follow the sample D total of 65 through the calculation.",
-      blocks: [
+      "label": "From raw totals to a 0–100 scale",
+      "title": "How are DISC scores calculated?",
+      "lead": "After all 60 questions are answered, D, I, S and C are scored separately. Each dimension has 15 items, 11 scored directly and four in reverse.",
+      "blocks": [
         {
-          type: "transformScore",
-          steps: [
+          "type": "transformScore",
+          "steps": [
             {
-              label: "01 · Reverse",
-              text: "Keep direct ratings from 1 to 5. For reverse items, subtract the rating from 6. A 2 becomes 4."
+              "label": "Align the scoring direction",
+              "text": "The five frequency options run from 1 to 5. A direct item keeps the value you choose. A reverse item subtracts it from 6. Choosing “Rarely” (2) gives 2 points on a direct item and 4 on a reverse item. Respond to each statement as written."
             },
             {
-              label: "02 · Add",
-              text: "Add the 15 ratings for one style. The total runs from 15 to 75."
+              "label": "Add the 15 items for one dimension",
+              "text": "Each scored response is worth 1 to 5 points. In this example, ten D items contribute 4 points each and five contribute 5 each. That gives a raw total of 65."
             },
             {
-              label: "03 · Rescale",
-              text: "Subtract 15, divide by 60 and multiply by 100. Display one decimal place."
+              "label": "Rescale the total to 0–100",
+              "text": "The lowest possible total is 15 and the highest is 75. Subtract 15, divide by the span of 60 and multiply by 100. A raw total of 65 becomes approximately 83.3."
             }
           ],
-          result: "D = (65 − 15) ÷ 60 × 100 ≈ 83.3"
-        },
-        {
-          type: "note",
-          title: "Check for blanks",
-          text: "All 60 responses are required. If you chose the same option repeatedly, check whether the wording changed direction."
+          "result": "10 × 4 + 5 × 5 = 65"
         }
       ]
     },
     {
       id: "disc-context",
       variant: "stageComparison",
-      label: "Context matters",
-      title: "What changes when the assignment changes?",
-      lead: "Compare two fictional reports on the same scale. Imagine organizing an event and later reviewing it for release. Which actions would each role let you practice? These are illustrative cases, not tracking data.",
-      blocks: [
+      "label": "A new role, a different result?",
+      "title": "Can DISC behavior change with your work environment?",
+      "lead": "While planning an event, you might set dates and assign tasks. During final checks, you might compare the guest list with registration forms line by line. Which job took more of your time in the past three months? That can shape the examples you recall when rating frequency.",
+      "blocks": [
         {
-          type: "contextComparison",
-          items: [
+          "type": "contextComparison",
+          "items": [
             {
-              sample: "single-d",
-              title: "Planning · Assign the work",
-              text: "D is 83.3. With a deadline approaching, how often do you name an owner?"
+              "sample": "single-d",
+              "title": "Planning",
+              "text": "Set dates and assign tasks"
             },
             {
-              sample: "single-c",
-              title: "Review · Check the details",
-              text: "C is 83.3. Before release, how often do you get to check versions and names?"
+              "sample": "single-c",
+              "title": "Final review",
+              "text": "Check names and versions"
             }
           ]
         },
         {
-          type: "links",
-          items: [
+          "type": "links",
+          "items": [
             {
-              href: "/en/articles/disc-behavior-under-work-pressure",
-              label: "DISC under pressure"
+              "href": "/en/articles/disc-behavior-under-work-pressure",
+              "label": "Behavior under pressure"
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Check the version and units",
+              "text": "The older 24-item form counted choices between pairs. The 60-item form gives four frequency scores. Subtracting one kind of score from the other has no useful interpretation."
+            },
+            {
+              "title": "Check opportunities to act",
+              "text": "You chaired six meetings last month but only attended one this month. Compare two meetings you chaired and ask when you first suggested a plan."
             }
           ]
         }
@@ -433,31 +627,53 @@ export const discEn: DiscFlagshipContent = {
       variant: "toolsCompare",
       label: "Teamwork",
       title: "How can you use DISC in a team conversation?",
-      lead: "Pick a stalled task and ask what information the other person needs next. Even with similar scores, you may prefer different ways of working together.",
+      lead: " If D stands out and you tend to open meetings with a proposal, pause for a minute to ask about concerns. Afterwards, look for a suggestion that changed your plan.",
       blocks: [
         {
           type: "table",
-          title: "Three checks before registration opens",
+          title: "Six assessments compared by length, focus and use",
           columns: [
-            "Sticking point",
-            "Ask this",
-            "Record"
+            "Assessment and items",
+            "Your question",
+            "What to look at",
+            "Practical use"
           ],
           rows: [
             [
-              "Waiting for a decision",
-              "When is the latest we can decide?",
-              "Decision owner and time"
+              "DISC · 60",
+              "How do I usually work with others?",
+              "Self-rated frequency of four kinds of behaviour",
+              "Adjust how you ask for input or assign work"
             ],
             [
-              "Missing feedback",
-              "What haven’t you had a chance to comment on?",
-              "One suggested change"
+              "Big Five · 90",
+              "What tendencies carry across settings?",
+              "Five continuous traits and their facets",
+              "Compare planning habits at home and at work"
             ],
             [
-              "Risk of an omission",
-              "Who can take over the final list check?",
-              "Handoff time and version"
+              "MBTI · 93 / 144",
+              "How do I take in information and decide?",
+              "Four preference pairs and type descriptions",
+              "Discuss whether to start with details or the big picture"
+            ],
+            [
+              "Enneagram · 105",
+              "Why does the same issue keep bothering me?",
+              "Possible motives and candidate types",
+              "Reflect on what drives repeated checking"
+            ],
+            [
+              "Holland · 60",
+              "What activities appeal to me?",
+              "Six vocational interests",
+              "Choose a project task to try"
+            ],
+            [
+              "Career planning · 94",
+              "Which paths merit a closer look?",
+              "Interests and practical constraints",
+              "Shortlist options and questions to investigate"
             ]
           ]
         },
@@ -483,31 +699,48 @@ export const discEn: DiscFlagshipContent = {
     {
       id: "disc-steps",
       variant: "steps",
-      label: "Taking the test",
-      title: "How do I take the test in about 5–8 minutes?",
-      lead: "Timing is an estimate. There are 10 groups of six questions. Think of the last three months and leave a moment to review uncertain answers.",
-      blocks: [
+      "label": "From your answers to your DISC report",
+      "title": "How do I take the 60-question DISC test?",
+      "lead": "Set aside 5–8 minutes and think about working with others over the past three months. The 60 questions appear one at a time. Each selection takes you to the next question. No account is needed. Your D, I, S and C scores and a basic interpretation are free.",
+      "blocks": [
         {
-          type: "cards",
-          columns: 3,
-          items: [
+          "type": "cards",
+          "columns": 3,
+          "items": [
             {
-              title: "Choose a setting",
-              text: "Picture the people and the work you shared."
+              "title": "Choose how often you do it",
+              "text": "Choose one of five options from “Almost never” to “Almost always”. If you act differently at home and at work, pick one familiar setting and keep it in mind throughout.",
+              "fields": [
+                {
+                  "label": "Try the first question",
+                  "text": "“When no one has picked up a new task, I suggest a first step.” Think back to the last few tasks. If you spoke up once last week but usually wait for others, “Rarely” might fit."
+                }
+              ]
             },
             {
-              title: "Rate frequency",
-              text: "Choose one rating per item. Go back to edit and fill any gaps."
+              "title": "Review and submit",
+              "text": "Use “Previous” to change your answer. After question 60, select any question number to edit your response before submitting. The system reverses the relevant items, then converts each set of 15 responses to a score from 0 to 100.",
+              "link": {
+                "href": "#questionnaire-method",
+                "label": "See how scoring works"
+              }
             },
             {
-              title: "Read your results",
-              text: "Submit for four free scores and choose a situation to practice in."
+              "title": "Compare your top scores",
+              "text": "Look for behaviours you report about as often as your most frequent one. At your last meeting, did you invite feedback after proposing a plan? An optional one-time purchase adds more scenarios and communication exercises.",
+              "fields": [
+                {
+                  "label": "Sample report",
+                  "text": "D scores 83.3 and I scores 78.3 in the public example. With just five points between them, the report reads taking action and inviting input together."
+                }
+              ]
             }
           ],
-          variant: "steps"
+          "variant": "steps"
         },
         {
-          type: "start"
+          "type": "start",
+          "reassurance": "5–8 minutes · No account needed · Four scores free"
         }
       ],
       tone: "dark"
@@ -515,62 +748,67 @@ export const discEn: DiscFlagshipContent = {
     {
       id: "questionnaire-reading-scope",
       variant: "evidenceBoundary",
-      label: "Score gaps",
-      title: "How close do two scores have to be?",
-      lead: "FermatMind groups scores within 6.25 points of the highest. Only equal raw totals are ties. Grouping uses the original totals before rounding.",
+      label: "Score gaps and interpretation",
+      title: "How close do DISC scores need to be to appear together?",
+      lead: "FermatMind reads any dimension within 6.25 points of the highest score alongside it. With D at 80 and I at 75, the five-point gap puts both in the interpretation. D still leads.",
       blocks: [
         {
           type: "stepRuler",
           title: "Gap from the top · Detail from 0 to 10 points",
           inside: "Grouped · 0–3 raw points",
           outside: "Outside · 4 or more raw points",
-          caption: "One raw point is about 1.6667 scale points. Three give a gap of 5. Four give about 6.67, past the 6.25 cutoff. Tick labels round to two decimal places."
+          caption: "Circles mark scores read together. Squares fall outside the group. A gap of three raw points converts to 5, while four gives about 6.67 and crosses the gold line."
         },
         {
           type: "note",
-          title: "A small shift can change the group",
-          text: "The cutoff selects reading material. It does not measure error or statistical significance. Near the boundary, compare scores and examples of what you did."
-        }
+          title: "Does a new combination mean your behaviour changed?",
+          text: "Moving one answer by one step can shift I across the cutoff. The rule selects report text. It cannot tell you whether a difference exceeds measurement error or reflects a meaningful change."
+        },
+        {
+          type: "note",
+          title: "Does 80 put you ahead of 80% of people?",
+          text: "An 80 marks a position on the scale. FermatMind DISC60 has no published representative norms for population rankings. Scores cannot tell you who would lead a team best."
+        },
       ]
     },
     {
       id: "disc-evidence",
       variant: "actionPlan",
       label: "Evidence and practice",
-      title: "What should I check before acting on a score?",
-      lead: "Two studies illustrate why format and wording matter. They studied other questionnaires and cannot establish reliability, validity or population norms for FermatMind DISC60.",
-      blocks: [
+      "title": "How accurate is an online DISC test? Can it predict job performance?",
+      "lead": "Your answers describe how often you recall working in particular ways over the past three months. Four self-ratings cannot tell you whether you’ll meet a deadline or lead a team well. FermatMind has no published representative norms, reliability coefficients or job performance prediction data for DISC60.",
+      "blocks": [
         {
-          type: "evidenceScope",
-          items: [
+          "type": "evidenceScope",
+          "items": [
             {
-              title: "Response formats matter",
-              sample: "103 undergraduates · DISCUS",
-              contrast: "Ipsative and normative versions",
-              finding: "Results were not equivalent",
-              limit: "Read older counts separately from frequency scores. Their difference cannot measure progress.",
-              source: {
-                href: "https://doi.org/10.1111/1467-9450.00253",
-                label: "Martinussen et al. (2001)"
+              "title": "Can you compare different formats directly?",
+              "sample": "103 students",
+              "contrast": "The same undergraduates completed both DISCUS versions",
+              "finding": "The ipsative version compares tendencies within a person. The normative version rates each separately. The two versions did not yield equivalent results.",
+              "limit": "If you took the earlier paired-choice test, keep those counts separate from today’s frequency scores. Subtracting one from the other cannot measure progress.",
+              "source": {
+                "href": "https://doi.org/10.1111/1467-9450.00253",
+                "label": "Martinussen et al. (2001)"
               }
             },
             {
-              title: "Read reversed wording carefully",
-              sample: "700 respondents · MFI-20 fatigue scale",
-              contrast: "Same-direction and mixed wording",
-              finding: "No evidence of bias prevention",
-              limit: "Read the full item before rating it. Reverse scoring cannot guarantee accuracy.",
-              source: {
-                href: "https://doi.org/10.1371/journal.pone.0068967",
-                label: "van Sonderen et al. (2013)"
+              "title": "Does reversing an item prevent bias?",
+              "sample": "700 respondents",
+              "contrast": "Two kinds of items in the MFI-20 fatigue questionnaire",
+              "finding": "Comparing sets with consistent and mixed wording, the authors found no evidence that reversed wording prevented response bias.",
+              "limit": "For “When plans change suddenly, I wait for someone to tell me what to do next”, rate how often you wait. The system handles the scoring direction.",
+              "source": {
+                "href": "https://doi.org/10.1371/journal.pone.0068967",
+                "label": "van Sonderen et al. (2013)"
               }
             }
           ]
         },
         {
-          type: "note",
-          title: "Keep a handoff note",
-          text: "After your next meeting, write who will do what by when. Ask the owner to say it back. Compare the note with actual progress two days later and revise one unclear line."
+          "type": "note",
+          "title": "What makes a handoff clear?",
+          "text": "If you often propose the plan but leave people wondering who owns the task, agree on these four points before the meeting ends. Ask the person taking over to recap the next day and compare notes."
         },
         {
           type: "readingList",
@@ -595,41 +833,45 @@ export const discEn: DiscFlagshipContent = {
     {
       id: "disc-questions",
       variant: "faq",
-      label: "FAQ",
+      label: "Before you start",
       title: "Questions about the test and report",
-      lead: "Check how progress is saved, what is free and where the scores can help.",
+      lead: "Eight common questions about free results, reading your scores and retaking DISC after a job change.",
       blocks: []
     }
   ],
   faq: [
     {
-      question: "Is the DISC test free?",
-      answer: "No sign-up or email is required. All four scores, your combination and a brief explanation are free. You can buy a detailed report for this attempt."
+      question: "Is the DISC test free? What results do I get?",
+      answer: "You can take all 60 questions without registering or giving an email address. Your four scores, style combination and basic interpretation are free. An optional one-time purchase adds a detailed report with workplace scenarios and communication exercises.",
     },
     {
-      question: "Can I refresh and continue?",
-      answer: "If browser storage is available, unfinished responses can be restored in this tab for up to 24 hours. Closing it or switching devices can interrupt recovery."
+      question: "How long does DISC take, and can I finish later?",
+      answer: "Allow 5–8 minutes for 60 questions. If browser storage is available, unfinished answers stay in the same tab for up to 24 hours after the last save. Refreshing usually works, but closing the tab, switching accounts or changing devices may lose your progress.",
     },
     {
-      question: "Does 75 mean the 75th percentile?",
-      answer: "No. A 75 means the average scored response was 4 on that scale. Each score is calculated separately, so the four need not add up to 100."
+      question: "Does a DISC score of 75 put me in the 75th percentile?",
+      answer: "No. On FermatMind DISC, 75 means your average across the 15 items for that dimension was 4 after adjusting for scoring direction. Each dimension has its own 0–100 scale. The scores can add up to more than 100 and don’t give a population rank.",
     },
     {
-      question: "Are close scores ties?",
-      answer: "Only identical raw totals tie. You can read close scores together while keeping the exact order visible."
+      question: "If my report shows D and I, which is higher?",
+      answer: "D / I means the report discusses taking action and inviting participation together. FermatMind groups dimensions within 6.25 points of the highest score. With D at 80 and I at 75, D still leads. Only equal raw totals count as a tie.",
     },
     {
-      question: "What if all four scores are close?",
-      answer: "The answers show little separation. Look at the roles you took on. A narrow range alone cannot establish versatility or skill."
+      question: "Do four similar scores mean I’m equally skilled in every area?",
+      answer: "You rated the four behaviours as similarly frequent. That alone tells you little about your range of skills. Check whether the scores cluster high, low or in the middle. Then recall a meeting with no assigned roles. Did you propose a plan, invite input or volunteer to help?",
     },
     {
-      question: "Can I use this to hire someone?",
-      answer: "No. Use it to discuss communication and handoffs. It cannot establish job suitability or provide a clinical diagnosis."
+      question: "Should I use DISC scores to make hiring decisions?",
+      answer: "Avoid using DISC scores as a hiring cutoff. A high D score means someone reports often moving decisions forward. To assess leadership, ask how the candidate divided work when a project fell behind, then examine work samples and outcomes.",
     },
     {
-      question: "Is this Everything DiSC®?",
-      answer: "This is FermatMind’s own 60-item self-assessment of behavior frequency. Everything DiSC® is a separate product."
-    }
+      question: "Does FermatMind use the same questions as Everything DiSC®?",
+      answer: "FermatMind DISC is a separate product with 60 original behaviour-frequency questions, its own scoring rules and its own report. Shared letters don’t make the scores interchangeable. If a training course requires a particular assessment, check the version with the organiser.",
+    },
+    {
+      question: "When should I retake DISC after changing jobs?",
+      answer: "Your scores can shift as responsibilities and teammates change. There’s no required retest schedule. To explore your new role, consider waiting until you have about three months of examples. Before comparing reports, check that you took the same version and note what changed at work.",
+    },
   ],
   closing: {
     title: "Start with a real collaboration",

@@ -1,3 +1,4 @@
+import { discEntrySummary } from "@/lib/questionnaires/discPublicEntry";
 import { historyAtlasCopy } from "@/lib/entertainment/global-history/atlas";
 import {
   GLOBAL_HISTORY_ATLAS_SLUGS,
@@ -35,7 +36,7 @@ function listTraditionalModeAEntries() {
     const base = `/tests/explore/${test.slug}`;
     const copy = taiwanDirectoryEntry({ slug: test.slug, title: test.title.zh, description: test.description.zh, href: `/zh${base}` });
     const entry = { locale: "zh-TW" as const, path: test.slug === "disc" ? `/zh-TW${DISC_LANDING_PATH}` : copy.href, title: copy.title, type: "native_test",
-      summary: copy.description, updatedAt: test.updated };
+      summary: test.slug === "disc" ? discEntrySummary("zh-TW") : copy.description, updatedAt: test.updated };
     return [entry, ...test.resultSlugs.map((id) => ({ ...entry, path: `${copy.href}/results/${id}`,
       title: `${copy.title} — 公開結果指南`, type: "native_test_guide", summary: "" }))];
   });
@@ -60,7 +61,7 @@ export function listNativeTestLlmsEntries() {
       path: test.slug === "disc" ? `/${locale}${DISC_LANDING_PATH}` : path,
       title: test.title[locale],
       type: "native_test",
-      summary: test.description[locale],
+      summary: test.slug === "disc" ? discEntrySummary(locale) : test.description[locale],
       updatedAt: test.updated,
     };
     return [entry, ...test.resultSlugs.map((slug) => ({

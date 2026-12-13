@@ -1,0 +1,14 @@
+/* Match chapter 05: let the column or card determine paragraph width. */
+.landing :is(
+  [data-assessment-slot="06"],
+  [data-assessment-slot="07"],
+  [data-assessment-slot="08"],
+  [data-assessment-slot="09"],
+  [data-assessment-slot="10"],
+  [data-assessment-slot="11"],
+  [data-assessment-slot="12"]
+) p,
+.landing [data-assessment-slot="13"] .intro {
+  max-width: none;
+  text-wrap: pretty;
+}

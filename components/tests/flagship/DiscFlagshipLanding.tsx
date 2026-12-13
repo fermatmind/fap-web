@@ -1,3 +1,12 @@
+import { DiscEvidence } from "./sections/DiscEvidence";
+import { DiscGaps } from "./sections/DiscGaps";
+import { DiscTakingFlow } from "./sections/DiscTakingFlow";
+import { DiscApplication } from "./sections/DiscApplication";
+import { DiscRetest } from "./sections/DiscRetest";
+import { DiscScoring } from "./sections/DiscScoring";
+import { DiscStories } from "./sections/DiscStories";
+import { DiscProfileCases } from "./sections/DiscProfileCases";
+import { DiscMeasurement } from "./sections/DiscMeasurement";
 import { defineFlagshipLanding } from "./FlagshipLandingShell";
 import { DiscFirstQuestion } from "@/components/disc60/DiscTake";
 import { DiscPreview } from "./sections/DiscPreview";
@@ -10,9 +19,10 @@ import { buildBreadcrumbJsonLd } from "@/lib/seo/generateSchema";
 import { canonicalUrl } from "@/lib/site";
 import iq from "../trio/iq-an-landing.module.css";
 import local from "../career94-rebuild.module.css";
+import disc from "./disc-landing.module.css";
 
 const requiredBlocks = [
-  "profilePreview", "modules", "cards", "funnel", "profileCases", "portraits", "transformScore",
+  "profilePreview", "timeline", "discDimensions", "funnel", "profileCases", "portraits", "transformScore",
   "contextComparison", "table", "start", "stepRuler", "evidenceScope",
 ] as const;
 
@@ -25,7 +35,9 @@ export function validateDiscLanding({ chapters, faq, locale, hero }: DiscFlagshi
     const b = chapter.blocks.find(item => item.type === type);
     if (!b || chapter.variant === "faq" || !chapter.title.trim() || !chapter.lead.trim() ||
       ("items" in b && !b.items.length) ||
-      (b.type === "modules" && (b.items.length !== 4 || b.items.some(item => item.count !== 15))) ||
+      (b.type === "discDimensions" && (b.items.map(item => item.axis).join("") !== "DISC" ||
+        b.examples.length !== 2 || b.contexts.length !== 5 || b.contexts.some(row => row.pairs.length !== 4))) ||
+      (b.type === "timeline" && (b.counts.length !== 4 || b.counts.some(count => count !== 15) || b.nodes.length !== 6 || !b.reading)) ||
       (b.type === "evidenceScope" && (b.items.length !== 2 || new Set(b.items.map(item => item.source.href)).size !== 2)) ||
       (b.type === "contextComparison" && new Set(b.items.map(item => item.sample)).size !== 2) ||
       (b.type === "profileCases" && b.items.map(item => item.sample).join() !== "single-d,tied-d-i,tied-d-i-s-c")) {
@@ -48,7 +60,7 @@ export const DiscFlagshipLanding = defineFlagshipLanding(function configure({ co
     id, title, question: label, tone, number: String(index + 1).padStart(2, "0"),
   })) as unknown as Thirteen<ChapterHeading>;
   return {
-    locale, brand, toc, sections, hero, primaryCta, className: local.landing, attributes: { "data-disc-landing": "2" },
+    locale, brand, toc, sections, hero, primaryCta, className: `${local.landing} ${disc.landing}`, attributes: { "data-disc-landing": "2", "data-profile-landing": "disc" },
     headContent: <>
       <JsonLd id="questionnaire-page" data={{
         "@context": "https://schema.org", "@type": "WebPage", url: canonicalUrl(path),
@@ -64,7 +76,16 @@ export const DiscFlagshipLanding = defineFlagshipLanding(function configure({ co
     firstQuestion: <div id="take-test" className={iq.wrap}><DiscFirstQuestion locale={locale} /></div>,
     chapters: slots,
     renderChapters: footer => Object.fromEntries(chapters.map(chapter => [chapter.id, chapter.variant === "faq"
-      ? <div className={local.chapter}><p className={local.lead}>{chapter.lead}</p>{footer}</div>
+      ? <><div className={local.chapter}><p className={`${local.lead} ${disc.intro}`}>{chapter.lead}</p></div>{footer}</>
+      : chapter.id === "disc-framework" ? <DiscMeasurement chapter={chapter} locale={locale}/>
+      : chapter.id === "disc-examples" ? <DiscProfileCases chapter={chapter} copy={copy}/>
+      : chapter.id === "disc-stories" ? <DiscStories chapter={chapter} locale={locale}/>
+      : chapter.id === "questionnaire-method" ? <DiscScoring chapter={chapter} locale={locale}/>
+      : chapter.id === "disc-context" ? <DiscRetest chapter={chapter} locale={locale}/>
+      : chapter.id === "disc-cooperation" ? <DiscApplication chapter={chapter} locale={locale}/>
+      : chapter.id === "disc-steps" ? <DiscTakingFlow chapter={chapter} sample={hero.secondaryCta} cta={primaryCta}/>
+      : chapter.id === "questionnaire-reading-scope" ? <DiscGaps chapter={chapter} locale={locale}/>
+      : chapter.id === "disc-evidence" ? <DiscEvidence chapter={chapter} copy={copy}/>
       : <StructuredChapter chapter={chapter} copy={copy} primaryCta={primaryCta}/>])),
     faq, faqAnchorPrefix: "disc-faq", closing, closingCtaTestId: "disc-entry-closing",
   };

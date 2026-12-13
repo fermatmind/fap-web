@@ -165,8 +165,19 @@ type EvidenceScope = {
   title: string; source: FlagshipLink;
   sample: string; contrast: string; finding: string; limit: string;
 };
+type DiscSituation = { question: string; text: string; prompt: string };
+type DiscFour<T> = readonly [T, T, T, T];
+type DiscContext = { title: string; pairs: DiscFour<readonly [string, string]> };
 export type DiscBlock =
-  | { type: "profilePreview"; title: string; checklist: Three<string>; caption: string }
+  | {
+      type: "discDimensions";
+      items: DiscFour<DiscSituation & { axis: "D" | "I" | "S" | "C"; name: string; href: string }>;
+      examples: readonly [DiscSituation, DiscSituation];
+      summary: string; hint: string; description: string; legacy: string;
+      contexts: readonly [DiscContext, DiscContext, DiscContext, DiscContext, DiscContext];
+    }
+  | (import("./editorial").EvidenceTimeline & { counts: readonly [15, 15, 15, 15] })
+  | { type: "profilePreview"; title: string; context: string; checklist: readonly [Field, Field, Field, Field]; caption: string }
   | { type: "profileCases"; items: Three<DiscExample> }
   | { type: "contextComparison"; items: readonly [DiscExample, DiscExample] }
   | { type: "transformScore"; steps: Three<Field>; result: string }

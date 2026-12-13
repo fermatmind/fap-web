@@ -45,17 +45,19 @@ it.each(["zh", "zh-TW", "en"] as const)("hands off one answer once, restores pro
   expect(push).toHaveBeenCalledWith(`/${locale}/tests/explore/disc/take`);
   cleanup();
   render(<DiscTake locale={locale} />);
-  const radios = await screen.findAllByRole("radio");
-  expect(radios).toHaveLength(30);
-  expect(radios[3]).toBeChecked();
-  await waitFor(() => expect(radios[5]).toHaveFocus());
-  fireEvent.keyDown(radios[5], {key: "2"});
-  expect(radios[6]).toBeChecked();
-  fireEvent.click(screen.getByTestId("disc60-next"));
-  await waitFor(() => expect(radios[10]).toHaveFocus());
+  expect(await screen.findAllByRole("radio")).toHaveLength(5);
+  expect(screen.getByRole("heading", {level:2})).toHaveTextContent(items[1].text[locale]);
+  fireEvent.click(screen.getByRole("button", {name:/Previous|上一题|上一題/}));
+  expect(screen.getAllByRole("radio")[3]).toHaveAttribute("aria-checked", "true");
+  fireEvent.click(screen.getAllByRole("radio")[3]);
+  await screen.findByText(items[1].text[locale]);
+  fireEvent.keyDown(screen.getAllByRole("radio")[0], {key: "2"});
+  await screen.findByText(items[2].text[locale]);
   cleanup();
   render(<DiscTake locale={locale} />);
-  expect((await screen.findAllByRole("radio"))[6]).toBeChecked();
+  await screen.findByText(items[2].text[locale]);
+  fireEvent.click(screen.getByRole("button", {name:/Previous|上一题|上一題/}));
+  expect(screen.getAllByRole("radio")[1]).toHaveAttribute("aria-checked", "true");
   cleanup();
   render(<DiscFirstQuestion locale={locale} />);
   expect(await screen.findByTestId("disc60-resume")).toHaveTextContent("2/60");
@@ -65,18 +67,22 @@ it.each(["zh", "zh-TW", "en"] as const)("hands off one answer once, restores pro
   expect(sessionStorage.getItem(key(locale))).toBeNull();
 });
 
-it("checks six answers per group and retries a failed submission with the same reference after reload", async () => {
+it("reviews all answers and retries a failed submission with the same reference after reload", async () => {
   render(<DiscTake locale="en" />);
-  await screen.findByTestId("disc60-next");
-  for (let group = 0; group < 10; group++) {
-    const radios = screen.getAllByRole("radio");
-    for (let i = 0; i < 6; i++) fireEvent.click(radios[5*i + i%5]);
-    fireEvent.click(screen.getByTestId("disc60-next"));
+  for (const [i, item] of items.entries()) {
+    await screen.findByText(item.text.en);
+    fireEvent.click(screen.getAllByRole("radio")[i%5]);
   }
+  await screen.findByTestId("disc60-submit");
+  expect(submit).not.toHaveBeenCalled();
+  fireEvent.click(screen.getByRole("button", {name:/^13[.]/}));
+  fireEvent.click(screen.getAllByRole("radio")[4]);
+  await screen.findByTestId("disc60-submit");
   submit.mockRejectedValueOnce(new Error("offline")).mockResolvedValueOnce({attempt_id: "local-test"});
   fireEvent.click(screen.getByTestId("disc60-submit"));
   await screen.findByTestId("disc60-retry");
   expect(Object.keys(submit.mock.calls[0][0])).toHaveLength(60);
+  expect(submit.mock.calls[0][0][items[12].id]).toBe("5");
   cleanup();
   render(<DiscTake locale="en" />);
   const retry = await screen.findByTestId("disc60-retry");
@@ -86,11 +92,11 @@ it("checks six answers per group and retries a failed submission with the same r
   expect(submit).toHaveBeenCalledTimes(2);
   expect(submit.mock.calls[1][2]).toEqual(submit.mock.calls[0][2]);
   expect(sessionStorage.getItem(key("en"))).toBeNull();
-});
+}, 30000);
 
 it("discards a pending replay if the private guest key rotates independently", async () => {
   render(<DiscTake locale="en" />);
-  await screen.findByTestId("disc60-next");
+  await screen.findByText(items[0].text.en);
   fireEvent.click(screen.getAllByRole("radio")[0]);
   const pending = JSON.parse(sessionStorage.getItem(key("en"))!);
   pending.answers = Object.fromEntries(items.map(item=>[item.id,"3"]));
