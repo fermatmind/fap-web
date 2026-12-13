@@ -13,7 +13,7 @@ export function List({ l, deck }: Props) {
   const c = copy(l),
     t = language(l);
   return (
-    <section id="questions">
+    <section id="questions" className="google-anno-skip">
       <h2>
         120 {t("Would You Rather questions", "道二选一问题", "道二選一問題")}
       </h2>
@@ -129,7 +129,7 @@ export function Game({ l, deck }: Props) {
     ? [...same.slice(0, 3), ...diff.slice(0, 3)]
     : answers.map((_, i) => i);
   return (
-    <section className={s.box} ref={box}>
+    <section className={`${s.box} google-anno-skip`} ref={box}>
       {step === "ask" && !answers.length && !first.length && (
         <div className={s.row}>
           <select

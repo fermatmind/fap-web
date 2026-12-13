@@ -1,3 +1,4 @@
+import { GuideAd } from "@/components/quickplay/GuideAd";
 import model from "./model.json";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
@@ -41,7 +42,7 @@ export function toolMetadata(locale: string): Metadata {
     },
   };
 }
-export function ToolPage({ locale }: { locale: string }) {
+export function ToolPage({ locale, adSlot }: { locale: string; adSlot?: string }) {
   const l = valid(locale),
     t = language(l),
     c = packs[l],
@@ -128,6 +129,7 @@ export function ToolPage({ locale }: { locale: string }) {
               </p>
             </div>
           </div>
+          {adSlot && <GuideAd slot={adSlot} locale={l} />}
           <h3>
             {t(
               "What if two players contest your carry?",

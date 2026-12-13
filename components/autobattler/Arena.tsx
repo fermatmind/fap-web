@@ -71,7 +71,7 @@ export function Arena({ locale: initial }: { locale: L }) {
     <>
       <div
         lang={locale === "zh" ? "zh-CN" : locale}
-        className={s.arena}
+        className={`${s.arena} google-anno-skip`}
         ref={area}
         tabIndex={-1}
       >
@@ -255,7 +255,7 @@ export function Arena({ locale: initial }: { locale: L }) {
       </div>
       <section
         lang={locale === "zh" ? "zh-CN" : locale}
-        className={s.duo}
+        className={`${s.duo} google-anno-skip`}
         id="duo"
       >
         <h2>

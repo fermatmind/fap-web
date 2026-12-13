@@ -3,6 +3,7 @@ import { getRewrittenUrl, unstable_getResponseFromNextConfig } from "next/experi
 import { NextRequest } from "next/server";
 import nextConfig from "../../next.config.mjs";
 import { describe, expect, it, vi } from "vitest";
+import tools from "@/lib/entertainment/quickTools.json";
 import { proxy } from "@/proxy";
 
 const origin = "https://fermatmind.com";
@@ -25,6 +26,22 @@ function request(path: string, host = "fermatmind.com", headers: Record<string, 
 }
 
 describe("public entertainment AdSense routes", () => {
+  it.each(["en", "zh", "zh-TW"])("routes only the public %s inline tools through the isolated ad document", async locale => {
+    for (const slug of tools) {
+      const path = `/${locale}/tests/explore/${slug}`;
+      const response = await request(path);
+      expect(response.headers.get("location")).toBeNull();
+      expect(new URL((await rewritten(path, response))!).pathname).toBe(`/${locale}/ad-placement/play/${slug}`);
+      expect(response.headers.get(`x-middleware-request-${adHeader}`)).toBe("enabled");
+      const preview = await request(path + "?fc=alwaysshow&fctype=gdpr");
+      expect(preview.headers.get(`x-middleware-request-${adHeader}`)).toBe("preview");
+      for (const suffix of ["/take", "/results/a", "?challenge=private", "?utm_source=test&name=private"]) {
+        expect((await request(path + suffix)).headers.get(`x-middleware-request-${adHeader}`)).toBeNull();
+      }
+      expect((await request(path, "staging.fermatmind.com")).headers.get(`x-middleware-request-${adHeader}`)).toBeNull();
+    }
+  });
+
   it.each([
     [history, "/zh/ad-placement/play/global-history-quiz"],
     ["/en/tests/explore/tsundere-dere-type?utm_source=campaign&utm_medium=social", "/en/ad-placement/explore/tsundere-dere-type"],
