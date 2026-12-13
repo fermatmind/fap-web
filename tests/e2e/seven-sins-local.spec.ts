@@ -51,7 +51,7 @@ test.describe("isolated seven sins preview", () => {
           "href",
           origin + path,
         );
-        await expect(page.locator("link[hreflang]")).toHaveCount(12);
+        await expect(page.locator("link[hreflang]")).toHaveCount(18);
         expect(
           await page.evaluate(
             () => document.documentElement.scrollWidth <= innerWidth,
@@ -107,8 +107,8 @@ test.describe("isolated seven sins preview", () => {
     });
 });
 
-test("locales outside A8 stay closed", async ({ request }) => {
-  for (const lang of ["ja", "ko", "th", "vi", "ru", "ar"])
+test("locales outside the cluster stay closed", async ({ request }) => {
+  for (const lang of ["ja-JP", "ko-KR", "th-TH", "vi-VN", "ru-RU", "ar-SA"])
     for (const suffix of objects) {
       const path = "/" + lang + suffix;
       const response = await request.get(path, { maxRedirects: 0 });
@@ -116,7 +116,7 @@ test("locales outside A8 stay closed", async ({ request }) => {
       await response.dispose();
     }
 });
-test("relative A8 rewrite stays on the incoming origin", async ({
+test("relative cluster rewrite stays on the incoming origin", async ({
   request,
   baseURL,
 }) => {
@@ -133,12 +133,13 @@ test("relative A8 rewrite stays on the incoming origin", async ({
       "x-forwarded-host": host,
       "x-forwarded-proto": host.endsWith(".com") ? "https" : "http",
     };
-    for (const suffix of [entry, objects[1], objects[8]]) {
-      const path = "/es" + suffix;
-      const response = await request.get(path, { headers, maxRedirects: 0 });
-      expect(response.status(), host + path).toBe(200);
-      await response.dispose();
-    }
+    for (const lang of ["es", ...languages.slice(8)])
+      for (const suffix of [entry, objects[1], objects[8], entry + "/take"]) {
+        const path = "/" + lang + suffix;
+        const response = await request.get(path, { headers, maxRedirects: 0 });
+        expect(response.status(), host + path).toBe(200);
+        await response.dispose();
+      }
   }
   const forged = await request.get("/sins-local/es" + entry, {
     headers: { "x-sins-local-path": "/es" + entry },

@@ -23,7 +23,7 @@ export function Article({
         <img src={post.image} width={1600} height={900} alt={post.alt} />
         {renderSimpleMarkdown(post.body, { minimumHeadingLevel: 2 })}
         <a className={s.start} href={"/" + lang + test}>
-          {u[0]} →
+          {u[0]} {lang === "ar" ? "←" : "→"}
         </a>
       </article>
       <Schema value={post.schema} />

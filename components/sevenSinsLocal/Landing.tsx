@@ -28,7 +28,7 @@ export function Landing({
   const url = origin + path;
   const cta = (
     <a className={s.start} data-ent-start href={path + "/take"}>
-      {u[0]} →
+      {u[0]} {lang === "ar" ? "←" : "→"}
     </a>
   );
   return (
@@ -41,7 +41,7 @@ export function Landing({
           {cta}
           <small>{u[29]}</small>
         </div>
-        <Samples copy={copy} u={u} samples={examples} />
+        <Samples rtl={lang === "ar"} copy={copy} u={u} samples={examples} />
       </section>
       <section data-ent-module="summary">
         <p data-ent-summary>{copy.summary}</p>
@@ -61,7 +61,9 @@ export function Landing({
         <blockquote>
           {u[2]} · {copy.questions[0]}
         </blockquote>
-        <p data-ent-formula>(A + B − 2) × 12.5 = 0–100</p>
+        <p data-ent-formula dir={lang === "ar" ? "ltr" : undefined}>
+          (A + B − 2) × 12.5 = 0–100
+        </p>
       </section>
       <section data-ent-module="profiles" id="guides">
         <h2>{u[7]}</h2>
@@ -72,7 +74,7 @@ export function Landing({
               <p data-ent-hook>{p.hook}</p>
               <p data-ent-scene>{p.scene}</p>
               <a data-ent-guide href={"/" + lang + guides[i]}>
-                {p.sin} · {p.virtue} →
+                {p.sin} · {p.virtue} {lang === "ar" ? "←" : "→"}
               </a>
             </article>
           ))}
@@ -91,7 +93,9 @@ export function Landing({
       <section data-ent-module="related">
         <h2>{u[12]}</h2>
         {hasArticle ? (
-          <a href={"/" + lang + article}>{u[41]} →</a>
+          <a href={"/" + lang + article}>
+            {u[41]} {lang === "ar" ? "←" : "→"}
+          </a>
         ) : (
           <a href="#guides">{u[7]}</a>
         )}
@@ -123,7 +127,19 @@ export function Landing({
         {copy.faq.map(({ q, a }, i) => (
           <details data-ent-faq key={i} open={i < 3}>
             <summary>{q}</summary>
-            <p data-ent-faq-answer>{a}</p>
+            <p data-ent-faq-answer>
+              {lang === "ar"
+                ? a.split(/(1080 × 1440)/).map((part, k) =>
+                    k % 2 ? (
+                      <bdi key={k} dir="ltr">
+                        {part}
+                      </bdi>
+                    ) : (
+                      part
+                    ),
+                  )
+                : a}
+            </p>
           </details>
         ))}
         <details data-ent-boundary>

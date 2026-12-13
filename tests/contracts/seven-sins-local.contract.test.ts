@@ -35,17 +35,20 @@ it("binds reviewed article IDs and revisions to an exact site and API pair", () 
   expect(environmentPins(site, productionApi)).toEqual({});
   expect(environmentPins(origin, api)).toEqual({});
   expect(environmentPins(undefined, api)).toEqual({});
-  languages.forEach((l, i) => {
-    expect(environmentPins(origin, productionApi)[l]).toEqual([890 + i, 2674 + i]);
+  languages.slice(0, 8).forEach((l, i) => {
+    expect(environmentPins(origin, productionApi)[l]).toEqual([
+      890 + i,
+      2674 + i,
+    ]);
     expect(environmentPins(site, api)[l]).toEqual([417 + i, 974 + i]);
   });
 });
 it("exposes only released, equivalent public objects", () => {
   expect(locations([])).toEqual([]);
-  expect(new Set(locations(languages)).size).toBe(72);
+  expect(new Set(locations(languages)).size).toBe(126);
   for (const suffix of objects) {
     const map = peers(suffix, languages)!;
-    expect(Object.keys(map)).toHaveLength(12);
+    expect(Object.keys(map)).toHaveLength(18);
     expect(map["x-default"]).toBe(origin + "/en" + suffix);
     expect(map["zh-CN"]).toBe(origin + "/zh" + suffix);
     for (const l of languages) {
@@ -62,7 +65,7 @@ it("exposes only released, equivalent public objects", () => {
     "/ES" + test,
     "/es" + test + "/results/private",
     "/es" + article + "-2",
-    "/ar" + test,
+    "/ar-SA" + test,
   ])
     expect(match(path, languages)).toBeNull();
   expect(peers(test + "/take", languages)).toBeUndefined();
@@ -81,6 +84,12 @@ it.each(languages)(
       id: 14,
       tr: 13,
       pl: 14,
+      ja: 6,
+      ko: 7,
+      th: 10,
+      vi: 12,
+      ru: 14,
+      ar: 12,
     };
     expect(new Set(copy.questions).size).toBe(28);
     expect(copy.faq.every((f) => f.q && f.a)).toBe(true);
@@ -115,7 +124,7 @@ it.each(languages)(
       { source_article_id: 299 },
       { locale: "es-MX" },
       { locale: "ES" },
-      { locale: "ar" },
+      { locale: "ar-SA" },
       { locale: "" },
       { slug: "unrelated" },
       { org_id: 1 },
@@ -216,12 +225,12 @@ it("never promotes raw backend quiz paths or internal rewrite URLs", async () =>
     "/es" + test,
     "/es" + test + "/take",
     "/es" + test + "/results/not-valid",
-    "/ar" + test,
+    "/ar-SA" + test,
     "/es-MX" + test,
     "/es" + test.replace("/explore/", "/play/"),
     "/es" + test + "?result=1",
     "/sins-local/es" + test,
-    "/ar" + article,
+    "/ar-SA" + article,
     "/es" + article + "/private",
   ];
   const items = invalid.map((path) => ({ loc: origin + path }));
@@ -466,5 +475,15 @@ it("removes only the mismatched language from all public objects and take", asyn
     Object.assign(reviewedBodies, saved);
     vi.unstubAllGlobals();
     vi.unstubAllEnvs();
+  }
+});
+
+it("isolates unpublished language routes and never exposes private states", () => {
+  for (const locale of languages.slice(8)) {
+    for (const suffix of [...objects, test + "/take"]) {
+      expect(match("/" + locale + suffix, languages.slice(0, 8))).toBeNull();
+      expect(match("/" + locale + suffix, languages)?.lang).toBe(locale);
+    }
+    expect(locations(languages)).not.toContain("/" + locale + test + "/take");
   }
 });

@@ -13,7 +13,7 @@ export default async function Layout({
   if (match((await headers()).get("x-sins-local-path") ?? "")?.lang !== lang)
     notFound();
   return (
-    <html lang={lang} dir="ltr">
+    <html lang={lang} dir={lang==="ar"?"rtl":"ltr"}>
       <body className={styles.page}>{children}</body>
     </html>
   );
