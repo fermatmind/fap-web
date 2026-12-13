@@ -12,6 +12,7 @@ export function copy(l: L) {
       t("Reaction Time Test", "反应速度测试", "反應速度測驗"),
       t("CPS Test", "手速测试", "手速測驗"),
       t("Would You Rather", "趣味二选一", "趣味二選一"),
+      t("Autobattler Playstyle Quiz", "自走棋打法人格测试", "自走棋打法人格測驗"),
     ],
     description: [
       t(
