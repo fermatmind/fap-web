@@ -117,6 +117,9 @@ it("offers consent on a Taiwan test landing after an entertainment visit and rec
 
   hoisted.pathname = "/zh-TW/tests/mbti-personality-test-16-personality-types";
   view.rerender(wrap());
+  expect(screen.queryByRole("button", { name: "同意分析 Cookie" })).toBeNull();
+  hoisted.pathname = "/zh-TW";
+  view.rerender(wrap());
   const accept = await screen.findByRole("button", { name: "同意分析 Cookie" });
   expect(hoisted.trackLandingPageView).not.toHaveBeenCalled();
   fireEvent.click(accept);

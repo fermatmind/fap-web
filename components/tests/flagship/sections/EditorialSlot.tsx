@@ -112,6 +112,10 @@ function Body({ block: b, toolLinks, secondExperiment, percentile, lead }: { blo
         <h3>{card.title}</h3><ul>{card.items.map(item => <li key={item}>{item}</li>)}</ul>
       </article>)}</div><a href={b.next.href}>{b.next.label}</a>
     </>;
+    // 公共 03 以同一情境下的两端行为解释分项，分组保留层级。
+    // IQ 简中预览另走 IqLandingReading → IqScoreExplorer。复用先读参照、再看例子、
+    // 最后核对报告的顺序。分布和百分位仅适用于有相应依据的量尺。
+    // 详见旗舰落地页 Skill → chapters.md「03 分数区间与结果解读」。
     case "groupedDimensions": return <>{b.groups.map(g => <section key={g.title}>
       <h3>{g.href ? <a href={g.href}>{g.title} ↗</a> : g.title}</h3>
       {g.overview && <p>{g.overview}</p>}
@@ -128,6 +132,9 @@ function Body({ block: b, toolLinks, secondExperiment, percentile, lead }: { blo
         </figcaption></figure>
       <p>{c.misconception}</p><p><strong>{c.truth}</strong></p><p>{c.scene}</p><p>{c.question}</p>
     </article>)}</div>;
+    // 同类测评对比与选择（旗舰 Skill → chapters.md / visual-system.md）。
+    // 公共 09 保留场景与工具表。按同一读者任务核对问题、差异和用途，
+    // 仅借鉴 IQ 专页的选型逻辑，不照搬目录第 04 项、四卡或年龄字段。
     case "behaviorComparison": {
       const columns = ["tool", "question", "difference", "use"] as const;
       return <><div className={styles.grid}>{b.scenes.map(s => <article key={s.dilemma}>

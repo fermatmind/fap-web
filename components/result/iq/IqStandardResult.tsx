@@ -90,8 +90,8 @@ export function IqStandardResult({ locale, presentation, sample = false, notice,
         <h1 id="iq-title">{title}</h1>
         <div className="reference-copy">
           <ul className="report-meta">
-            <li>{t("出品 · ", "出品 · ", "Created by ")}<a href={displayNavigationPath("/about", locale)}><strong>{t("费马测试团队", "費馬測驗團隊", "FermatMind team")}</strong></a></li>
-            <li>{t("研究与方法", "研究與方法", "Research and methods")} · <strong>{t("费马测试研究院", "費馬測驗研究院", "FermatMind Research Institute")}</strong></li>
+            <li>{t("出品 · ", "出品 · ", "Created by ")}<a href={displayNavigationPath("/about", locale)}><strong>{t("费马测试团队", "費馬測試團隊", "FermatMind team")}</strong></a></li>
+            <li>{t("研究与方法", "研究與方法", "Research and methods")} · <strong>{t("费马测试研究院", "費馬測試研究院", "FermatMind Research Institute")}</strong></li>
             {sample && total !== 52 && <li>{t("结果页样张", "結果頁範例", "Sample result preview")}</li>}
           </ul>
           <p className="reference-form">{form}</p>
@@ -102,13 +102,13 @@ export function IqStandardResult({ locale, presentation, sample = false, notice,
         {rawOnly ? <div className="distribution raw-result">
           <IqAccuracyChart correct={correct} total={52} correctCount={correctCount}
             accuracy={accuracy} correctLabel={correctLabel} accuracyLabel={creditLabel} />
-        </div> : <div className="distribution" data-testid="iq-standard-score-module" lang={total === 52 ? "en" : undefined}>
-          <ScoreDistribution score={standardScore} scoreLabel={irt?.label} locale={total === 52 || locale === "en" ? "en" : "zh"} displayLocale={locale} showCaption={false} />
+        </div> : <div className="distribution" data-testid="iq-standard-score-module" lang={locale}>
+          <ScoreDistribution score={standardScore} scoreLabel={irt?.label} locale={locale === "en" ? "en" : "zh"} displayLocale={locale} showCaption={false} />
           {total === 52 ? <div className="chart-caption">
-            <p>IQ score · mean 100, SD 15</p>
+            <p>{t("IQ 分数 · 均值 100，标准差 15", "IQ 分數 · 平均值 100，標準差 15", "IQ score · mean 100, SD 15")}</p>
             {irt && <p lang={locale}>{t("参考分基于 3PL-IRT 预设参数，尚无人群常模。", "參考分基於 3PL-IRT 預設參數，尚無人群常模。", "The reference score uses preset 3PL-IRT parameters without population norms.")}</p>}
             {irt?.interval && <p lang={locale} data-testid="iq-irt-interval">{t("95% 模型估算区间", "95% 模型估算區間", "95% model interval")} · {irt.interval.join("–")}</p>}
-            {mixed52Beta && <p>The curve shows the designed reference model for this form. The score of {standardScore} comes from the answers in this {sample ? "sample report" : "report"}.</p>}
+            {mixed52Beta && <p>{t(`曲线展示这套题的参考模型。图中的 ${standardScore} 分来自本${sample ? "样张" : "报告"}的作答记录。`, `曲線呈現這份測驗的參照模型。圖中的 ${standardScore} 分來自本${sample ? "範例" : "報告"}的作答紀錄。`, `The curve shows the reference model for this test. The score of ${standardScore} comes from the answers in this ${sample ? "sample report" : "report"}.`)}</p>}
           </div> : <div className="chart-caption">
             <p>{t("IQ 分数 · 均值 100，标准差 15", "IQ 分數 · 平均值 100，標準差 15", "IQ score · mean 100, SD 15")}</p>
             <p>{blocked ? t("本次结果未完成有效评分。", "本次結果未完成有效評分。", "This attempt could not be scored.")

@@ -1709,9 +1709,13 @@ function QuizTakeInner({
       : <p role="status">{displayLocale === "en" ? "Opening question four…" : assessmentChineseCopy(displayLocale, "正在打开第 4 题…", "正在開啟第 4 題…")}</p>;
   }
 
+  if (inlineHandoff && inlineEditorial && displayLocale === "zh") return <IqInlineQuestionLoading />;
   if (inlineHandoff) return <p className="p-5" role="status">{displayLocale === "en" ? "Opening the dedicated test view…" : assessmentChineseCopy(displayLocale, "正在进入专注答题页…", "正在開啟專心作答畫面…")}</p>;
 
   if (questionsLoading || (isOwnerOriginalIq && !question && !loadError)) {
+    if (isMixed52Iq && !inlineContinueHref && displayLocale === "zh") {
+      return <IqInlineQuestionLoading inline={false} editorial={editorialTake} />;
+    }
     if (inlineEditorial && inlineContinueHref) return <IqInlineQuestionLoading locale={displayLocale} />;
     if (hollandInline) return <p role="status">{resolveTakeLoadingCopy(locale, false)}</p>;
     return (

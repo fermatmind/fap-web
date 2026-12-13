@@ -427,7 +427,121 @@ describe("SEO core test detail availability", () => {
       if (locale === "zh" && slug === SCALE_CANONICAL_SLUG_MAP.RIASEC) {
         expect(headings[0]).toHaveTextContent("霍兰德职业兴趣测试（60题免费版）");
       }
-      expect(root.querySelector(`a[href^="/${locale}/tests/${slug}/take"]`)).toBeTruthy();
+      const inlineIq = locale === "zh" && slug === SCALE_CANONICAL_SLUG_MAP.IQ_RAVEN;
+      if (inlineIq) {
+        expect(root.querySelector("#take-the-test [role=status]")).toBeTruthy();
+        expect(root.querySelector("#take-the-test a")).toBeNull();
+        const links = Array.from(root.querySelectorAll('nav[aria-label="本页导览"] a'), a => a.getAttribute("href")!);
+        expect(links).toHaveLength(15);
+        const bands = root.querySelector("#iq-score-ranges")!;
+        const shares = Array.from(bands.querySelectorAll("dl dd:first-of-type"), node => node.textContent?.trim());
+        expect(shares).toEqual(["9.1%", "16.1%", "49.5%", "16.1%", "6.8%", "2.3%"]);
+        expect(bands.querySelector("[data-score-example]")).toHaveTextContent("84.1% 的分数低于 115 分");
+        expect(bands.querySelector('input[type="range"]')).toHaveAttribute("value", "115");
+        expect(bands.querySelector('button[aria-pressed="true"]')).toHaveTextContent("110–119");
+        expect(bands.querySelector("[data-score-reading]")).toHaveTextContent("费马目前没有公开的同龄人常模");
+        expect(bands.querySelector('a[href*="itl.nist.gov/"]')).toBeTruthy();
+        expect(bands.querySelector('a[href*="pearsonassessments.com/"]')).toBeTruthy();
+        expect(links[3]).toBe("#classic-iq-tests");
+        expect(links.slice(4, 7)).toEqual(["#how-iq-is-scaled", "#iq-historical-estimates", "#average-iq-by-age"]);
+        expect(Array.from(root.querySelectorAll("#how-iq-is-scaled, #iq-historical-estimates, #average-iq-by-age"), el => "#" + el.id)).toEqual(links.slice(4, 7));
+        for (const hash of links) expect(root.querySelectorAll(hash)).toHaveLength(1);
+        const mensa = root.querySelector("#mensa")!;
+        expect(mensa.querySelectorAll("article")).toHaveLength(3);
+        expect(Array.from(mensa.querySelectorAll("figure, table, a[href='#take-the-test'], aside"), el => el.tagName))
+          .toEqual(["FIGURE", "TABLE"]);
+        expect(mensa.querySelector('a[href="#testimonials"]')).toBeNull();
+        const accuracy = root.querySelector("#online-accuracy")!;
+        expect(accuracy.querySelectorAll("h3")).toHaveLength(4);
+        expect(accuracy.querySelector("figure svg")?.getAttribute("aria-label")).toContain("100 至 119");
+        expect(accuracy.querySelectorAll("figure")).toHaveLength(2);
+        expect(accuracy.querySelectorAll("button[aria-pressed]")).toHaveLength(3);
+        expect(accuracy.querySelectorAll("dt")).toHaveLength(3);
+        expect(accuracy.querySelectorAll("[data-fill=correct]")).toHaveLength(13);
+        expect(accuracy.querySelector('a[href="/zh/reports/samples/iq52"]')).toBeTruthy();
+        expect(accuracy.querySelector('a[href="#iq-test-comparison"]')).toBeTruthy();
+        expect(accuracy).toHaveTextContent("没有公开的同龄人常模");
+        expect(root.querySelectorAll("#why-us article")).toHaveLength(3);
+        expect(root.querySelector("#why-us")).toHaveTextContent("没有公开的人群常模");
+        const taskChart = root.querySelector("#why-us figure")!;
+        expect(taskChart.querySelectorAll("button[aria-pressed]")).toHaveLength(8);
+        expect(taskChart.querySelector('button[aria-pressed="true"]')).toHaveTextContent("视觉空间");
+        expect(Array.from(taskChart.querySelectorAll("button b"), el => el.textContent)).toEqual([
+          "71.4%", "75%", "62.5%", "57.1%", "60%", "75%", "66.7%", "33.3%",
+        ]);
+        expect(taskChart.querySelector("#iq-task-tip")).toHaveTextContent("在脑中转动图形");
+        const science = root.querySelector("#science-frameworks")!;
+        expect(science.querySelectorAll('button[aria-controls="chc-example"]')).toHaveLength(3);
+        expect(science.querySelector('button[aria-pressed="true"]')).toHaveTextContent("流体推理");
+        expect(science.querySelector("#chc-example")).toHaveTextContent("归纳出规则");
+        expect(science.querySelectorAll('a[href^="https://"]')).toHaveLength(4);
+        expect(science.querySelector("aside")).toHaveTextContent("不能直接对应");
+        expect(root.querySelectorAll('#career-success a[href^="/zh/tests/explore/"]')).toHaveLength(5);
+        expect(root.querySelector("#career-success")).toHaveTextContent("40,740");
+        const careerCharts = root.querySelectorAll("#career-success figure");
+        expect(careerCharts).toHaveLength(2);
+        expect(Array.from(root.querySelectorAll("#career-success button b"), el => el.textContent))
+          .toEqual(["0.51", "0.31", "0.22", "0.56", "0.45", "0.23"]);
+        expect(careerCharts[0].querySelector('[aria-pressed="true"]')).toHaveTextContent("2024 年");
+        expect(careerCharts[1].querySelector('[aria-pressed="true"]')).toHaveTextContent("收入");
+        expect(root.querySelector("#career-success details")).toHaveTextContent("8 个百分点");
+        expect(root.querySelectorAll("#testimonials article")).toHaveLength(5);
+        const reportGuide = root.querySelector("#testimonials")!;
+        expect(reportGuide).toHaveTextContent("65.4%");
+        expect(reportGuide).toHaveTextContent("100–119");
+        expect(reportGuide.querySelectorAll('button[aria-controls="iq-pair-chart"]')).toHaveLength(3);
+        expect(reportGuide.querySelector('button[aria-pressed="true"]')).toHaveTextContent("同样是 75%");
+        expect(reportGuide.querySelectorAll("figure [data-filled]")).toHaveLength(12);
+        expect(reportGuide.querySelectorAll('figure [data-filled="true"]')).toHaveLength(9);
+        expect(root.querySelector("#faq")).toHaveTextContent("选购完整报告，可查看 IQ 分数、估算区间和各项表现");
+        expect(root.querySelectorAll("#faq details[open]")).toHaveLength(2);
+        expect(root.querySelector("#iq-faq-cost p")).toHaveTextContent("需要按次购买完整报告");
+        expect(root.querySelector("#iq-faq-duration p")).toHaveTextContent("同一个浏览器");
+        expect(root.querySelector("#iq-faq-accuracy p")).toHaveTextContent("没有公开的同龄人常模");
+        expect(root.querySelector("#iq-faq-children summary")).toHaveTextContent("孩子");
+        expect(root.querySelector("#iq-faq-privacy p")).toHaveTextContent("不会删除平台");
+        expect(root.querySelectorAll("#faq details a")).toHaveLength(5);
+        expect(root.querySelector('#testimonials a[href="/zh/reports/samples/iq52"]')).toBeTruthy();
+        const journey = root.querySelector("#how-it-works")!;
+        expect(journey.querySelector('a[href="#take-the-test"]')).toBeTruthy();
+        expect(journey.querySelectorAll("ol li")).toHaveLength(3);
+        expect(journey).toHaveTextContent("从第 4 题继续");
+        expect(journey.querySelector("details")).toBeNull();
+        expect(journey.querySelectorAll("button[aria-pressed]")).toHaveLength(3);
+        expect(journey.querySelector('a[href="#iq52-scoring-formulas"]')).toBeTruthy();
+        expect(journey.querySelector('a[href="/zh/reports/samples/iq52"]')).toBeTruthy();
+        for (const value of ["65.4%", "100–119", "10/14", "6/8", "IQ 参考分 110"]) {
+          expect(journey).toHaveTextContent(value);
+        }
+        const people = root.querySelector("#iq-historical-estimates")!;
+        const topics = people.querySelector("#iq-topics")!;
+        expect(topics.querySelectorAll("li")).toHaveLength(6);
+        const topicLinks = Array.from(topics.querySelectorAll("a"), a => a.getAttribute("href")!);
+        expect(new Set(topicLinks).size).toBe(13);
+        for (const hash of topicLinks.filter(link => link.startsWith("#"))) {
+          expect(root.querySelectorAll(hash)).toHaveLength(1);
+        }
+        expect(topicLinks.filter(link => link.startsWith("/zh/tests/explore/global-history-quiz/cox-1926"))).toHaveLength(5);
+        expect(people.querySelector("h2")).toHaveTextContent("历史名人的智商有多高");
+        expect(people).toHaveTextContent("纳入 17 至 26 岁经历后的修正估值");
+        expect(people.querySelectorAll("article a [data-cox-estimate]")).toHaveLength(8);
+        expect(Array.from(people.querySelectorAll("[data-cox-estimate]"), el => el.textContent))
+          .toEqual([190, 180, 165, 185, 165, 160, 165, 180].map(score => `IQ ${score}历史估值`));
+        expect(mensa.querySelectorAll("tbody tr")).toHaveLength(8);
+        expect(mensa.querySelector("figure")).toHaveTextContent("第 99.9 百分位");
+        expect(Array.from(mensa.querySelectorAll("figure svg"), row =>
+          row.querySelectorAll('[data-lit="true"]').length)).toEqual([20, 10, 1]);
+        expect(mensa).toHaveTextContent("费马的在线自测成绩不能作为入会证明");
+        const classic = root.querySelector("#classic-iq-tests")!;
+        expect(classic.querySelector("#wais")).toHaveTextContent("美版 WAIS-5 · 16 岁至 90 岁 11 个月");
+        expect(classic.querySelector("#wisc")).toHaveTextContent("美版 WISC-V · 6 岁至 16 岁 11 个月");
+        expect(classic.querySelector('#wechsler-online a[href="https://www.health.columbia.edu/content/guidelines-documentation-learning-disabilities"]')).toBeTruthy();
+        expect(classic.querySelector("#wechsler-online")).toHaveTextContent("不能获得正式的韦氏智力测验报告");
+        expect(root.querySelectorAll("#classic-iq-tests article a[href^='https://']")).toHaveLength(4);
+        expect(root.querySelector('#wechsler-online a[href="#take-the-test"]')).toBeTruthy();
+      } else if (slug !== SCALE_CANONICAL_SLUG_MAP.IQ_RAVEN) {
+        expect(root.querySelector(`a[href^="/${locale}/tests/${slug}/take"]`)).toBeTruthy();
+      }
       const details = root.querySelector('[data-testid="assessment-published-details"]');
       if (slug === SCALE_CANONICAL_SLUG_MAP.IQ_RAVEN) {
         expect(metadata.title).toMatch(locale === "zh" ? /免费在线智商测试/u : /Free Online IQ Test.*52 Questions/u);
@@ -440,7 +554,12 @@ describe("SEO core test detail availability", () => {
         expect(root.querySelector("#faq summary")).toHaveTextContent(
           locale === "zh" ? "费马智商测试免费吗" : "Is the FermatMind IQ test free?",
         );
-        expect(root.querySelectorAll("#faq details")).toHaveLength(7);
+        expect(root.querySelectorAll("#faq details")).toHaveLength(5);
+        expect(root.querySelectorAll("#faq details[open]")).toHaveLength(2);
+        expect(root.querySelectorAll("#classic-iq-tests article")).toHaveLength(4);
+        expect(root.querySelectorAll("#why-us button[aria-pressed]")).toHaveLength(8);
+        expect(root.querySelectorAll("#career-success figure")).toHaveLength(2);
+        expect(root.querySelector(`#faq details a[href="/${locale}/privacy"]`)).toBeTruthy();
         const quiz = root.querySelector("script#iq-an-quiz");
         expect(JSON.parse(quiz?.textContent ?? "null")).toMatchObject({
           "@type": "Quiz",
@@ -448,7 +567,9 @@ describe("SEO core test detail availability", () => {
           inLanguage: locale === "zh" ? "zh-CN" : "en",
           url: expectedCanonical,
         });
-        expect(root.querySelector(`a[href="/${locale}/tests/${slug}/take?form=IQ_MIXED_52&skin=iq-an"]`)).toBeTruthy();
+        expect(root.querySelector("#take-the-test a")).toBeNull();
+        expect(root.querySelector("#take-the-test [role=status]")).toBeTruthy();
+        expect(root.querySelectorAll("#take-the-test + nav ol a")).toHaveLength(15);
         expect(root.querySelector(`a[href="/${locale}/reports/samples/iq52"]`)).toBeTruthy();
         expect(root.textContent).not.toMatch(/另有 40 题|30 题 · 约 20 分钟/u);
         expect(details).toBeNull();
