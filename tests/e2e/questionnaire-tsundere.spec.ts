@@ -99,3 +99,31 @@ test("@release Dere expression tropes all8public full guides, bilingual images a
   }
   for (const path of ["/en/tests/explore/tsundere-dere-type/results/unknown", "/zh/tests/explore/tsundere-dere-type/results/DERE_01", "/en/tests/play/tsundere-dere-type"]) expect((await request.get(path)).status()).toBe(404);
 });
+
+test("English Dere cards export the displayed PNG with counts by opt-in only", async ({ page }) => {
+  await page.goto("/en/tests/explore/tsundere-dere-type");
+  const sample = page.locator("#dere-result-preview");
+  await expect(sample.locator("dd:not([aria-hidden])")).toHaveText(["6 / 16", "6 / 16", "3 / 16", "1 / 16"]);
+  await page.getByRole("button", { name: "Start test", exact: true }).click();
+  await finish(page, "en", "tie");
+  const card = page.locator("[data-archetype-honor-group]");
+  const simple = card.getByRole("button", { name: "Simple Card" });
+  await expect(simple).toHaveAttribute("aria-pressed", "true");
+  const images: Buffer[] = [];
+  for (const detailed of [false, true]) {
+    if (detailed) await card.getByRole("button", { name: "Full Breakdown" }).click();
+    const preview = card.locator("img");
+    await expect(preview).toHaveAttribute("alt", detailed ? /with all four counts/ : /without counts/);
+    const save = card.getByRole("link", { name: "Save PNG Card" });
+    await expect(save).toHaveAttribute("href", (await preview.getAttribute("src"))!);
+    const [download] = await Promise.all([page.waitForEvent("download"), save.click()]);
+    const bytes = readFileSync(await download.path());
+    expect(bytes.subarray(1, 4).toString()).toBe("PNG");
+    expect([bytes.readUInt32BE(16), bytes.readUInt32BE(20)]).toEqual([1080, 1440]);
+    images.push(bytes);
+  }
+  expect(images[0].equals(images[1])).toBe(false);
+  await card.getByRole("button", { name: "Retake" }).click();
+  await finish(page, "en", "tsundere");
+  await expect(simple).toHaveAttribute("aria-pressed", "true");
+});

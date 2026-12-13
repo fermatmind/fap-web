@@ -1,3 +1,4 @@
+import { DereCard } from "./DereCard";
 import { archetypeCardVariant, wave3bArchetypeVariant } from "@/lib/questionnaires/archetypeResultCard";
 import { archetypeResultCopy } from "@/lib/questionnaires/archetypeResultShare";
 import { UnifiedQuizResult, unifiedResultEnabled } from "./UnifiedQuizResult";
@@ -82,7 +83,7 @@ export function QuestionnaireArchetypeReport({ quiz, result, locale, answers, on
       </section>}
     </details>;
   return <div className={styles.profileReadings} data-profile-category={quiz.category} data-choice-chart-placement={placement}>
-    {honor && (chiikawa && unifiedResultEnabled
+    {displayLocale === "en" && quiz.slug === "tsundere-dere-type" && onRetake ? <DereCard result={result} onRetake={onRetake} /> : honor && (chiikawa && unifiedResultEnabled
       ? <UnifiedQuizResult card={chiikawaCard(quiz,result,matched,displayLocale,locale,portraitCopy)} onRetake={onRetake}
           onShare={method => recordEntertainmentActivity(quiz.slug, quiz.version, displayLocale, "share", "single", method)} />
       : <HonorCard quiz={quiz} result={result} profiles={matched} locale={displayLocale} copy={portraitCopy} onRetake={onRetake} />)}

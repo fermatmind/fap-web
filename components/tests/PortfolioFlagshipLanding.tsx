@@ -1,3 +1,4 @@
+import { DereExample } from "./DereExample";
 import Link from "next/link";
 import { SevenSinsContextLink } from "@/components/questionnaires/SevenSinsExploreLink";
 import temperament from "@/lib/entertainment/flagship/temperament.json";
@@ -736,7 +737,7 @@ export function PortfolioFlagshipLanding({ quiz, locale }: { quiz: Questionnaire
         ? <p>For a second perspective on daily behavior, <SevenSinsContextLink label="compare everyday virtues and impulses in a separate quiz" />.</p>
         : undefined}
       exploreLinks={exploreLinks} compareLinks={[null, ...exploreLinks]}
-      sample={englishDere ? <div id="dere-result-preview" className="min-w-0 scroll-mt-24">{sample}</div> : sample}
+      sample={englishDere ? <DereExample quiz={quiz} /> : sample}
       insight={<><div><h2 id="questionnaire-insight-method">{text.method}</h2><p>{quiz.instructions?.[localeKey]}</p></div>
         {config.visibleGuideIds && <div className="mt-4 space-y-4" aria-labelledby="questionnaire-insight-method">
           {guideSections.filter(section => config.visibleGuideIds?.includes(section.id)).map(guideSection)}
