@@ -411,7 +411,7 @@ export function Speed({ l, tool }: { l: L; tool: 0 | 1 }) {
     return (j * 1000) / end;
   });
   return (
-    <section className={s.box}>
+    <section className={`${s.box} google-anno-skip`}>
       {cps ? (
         <div className={s.row}>
           {[1, 5, 10, 15, 30, 60].map((v) => (

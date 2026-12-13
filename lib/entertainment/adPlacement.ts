@@ -1,3 +1,4 @@
+import { inlineAdTool } from "./quickToolAds";
 import { entertainmentReaderPath } from "./playRoutes.mjs";
 import legacy from "./catalog.json";
 import native from "@/lib/questionnaires/catalog.json";
@@ -40,7 +41,9 @@ export function entertainmentAdPlacement(pathname: string, query: URLSearchParam
   const result = suffix?.startsWith("/results/");
   if (suffix && !take && !result && !publicResources[slug]?.includes(suffix.slice(1))) return null;
   if (slug === "friendship-quiz" && result) return null;
-  const isEntertainment = questionnairePaths.has(testPath)
+  const inline = inlineAdTool(slug) !== undefined;
+  if (inline && (suffix || collection !== "play" || !pathname.includes("/tests/explore/"))) return null;
+  const isEntertainment = inline || questionnairePaths.has(testPath)
     || (collection === "play" && storySlugs.has(slug))
     || testPath === "/tests/explore/gta-6-character-quiz";
   if (!isEntertainment || slug === "disc" || privatePaths.has(testPath) || (take && privateTakeSlugs.has(slug))) return null;

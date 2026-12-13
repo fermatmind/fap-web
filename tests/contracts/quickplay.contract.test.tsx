@@ -87,7 +87,7 @@ describe("quick games", () => {
       }
     });
     for (const i of [0, 1, 2] as const)
-      it(l + tools[i] + " has one public ad-free entry", () => {
+      it(l + tools[i] + " has one public guide placement and no private or take placement", () => {
         const path = "/" + l + "/tests/explore/" + tools[i];
         expect(registeredReleasePath(path)).toBe(
           path.replace("/explore/", "/play/"),
@@ -97,7 +97,9 @@ describe("quick games", () => {
         for (const q of ["", "utm_source=demo", "fc=alwaysshow&fctype=gdpr"])
           expect(
             entertainmentAdPlacement(path, new URLSearchParams(q)),
-          ).toBeNull();
+          ).toEqual({ take: false, consentPreview: q.includes("fctype") });
+        for (const suffix of ["/take", "/results/test", "?session=private", "?start=1"])
+          expect(entertainmentAdPlacement(path + suffix.split("?")[0], new URLSearchParams(suffix.split("?")[1]))).toBeNull();
         expect(
           map.filter((x) => x.loc === "https://fermatmind.com" + path),
         ).toHaveLength(1);

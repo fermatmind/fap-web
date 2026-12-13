@@ -3,6 +3,7 @@ import { headers } from "next/headers";
 import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
 import { EntertainmentAnswerAd, EntertainmentAutoAds, EntertainmentDisplayAd } from "@/components/entertainment/EntertainmentDisplayAd";
+import { inlineAdTool } from "./quickToolAds";
 import { stableTakeSlugs } from "./stableTake";
 import { AD_PLACEMENT_HEADER } from "./adPlacement";
 import { GLOBAL_HISTORY_SLUG } from "./global-history/config";
@@ -21,6 +22,15 @@ type QuizPage = {
   render: (props: QuizPageProps) => ReactNode | Promise<ReactNode>;
   metadata: (props: QuizPageProps) => Metadata | Promise<Metadata>;
 };
+
+async function inlinePage(tool: NonNullable<ReturnType<typeof inlineAdTool>>, locale: string, slot?: string): Promise<QuizPage> {
+  if (tool === "autobattler") {
+    const { ToolPage, toolMetadata } = await import("@/components/autobattler/Page");
+    return { render: () => <ToolPage locale={locale} adSlot={slot} />, metadata: () => toolMetadata(locale) };
+  }
+  const { ToolPage, toolMetadata } = await import("@/components/quickplay/ToolPage");
+  return { render: () => <ToolPage locale={locale} tool={tool} adSlot={slot} />, metadata: () => toolMetadata(locale, tool) };
+}
 
 // Keep each family in its own route module so the browser downloads only that
 // family's quiz code when the shared display ad is enabled.
@@ -44,7 +54,11 @@ export function createEntertainmentAdPage(options: {
     if (!locale || !slug) notFound();
     const take = stage.length === 1 && stage[0] === "take";
     const outcome = stage.length === 2 && stage[0] === "results" ? stage[1] : "";
-    const page = take ? options.take : outcome ? options.result : stage.length === 0
+    const tool = inlineAdTool(slug);
+    if (tool !== undefined && stage.length) notFound();
+    const page = tool !== undefined
+      ? await inlinePage(tool, locale, mode === "enabled" && request.get("x-nonce") ? answerDisplaySlot : undefined)
+      : take ? options.take : outcome ? options.result : stage.length === 0
       ? options.intro
       : stage.length === 1 ? options.resources?.[stage[0]] : undefined;
     if (!page) notFound();

@@ -1,3 +1,5 @@
+import { Fragment } from "react";
+import { GuideAd } from "./GuideAd";
 import { Transfer } from "./Share";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
@@ -44,7 +46,7 @@ export function toolMetadata(locale: string, i: Tool): Metadata {
     twitter: { card: "summary_large_image", title, description, images },
   };
 }
-export function ToolPage({ locale, tool: i }: { locale: string; tool: Tool }) {
+export function ToolPage({ locale, tool: i, adSlot }: { locale: string; tool: Tool; adSlot?: string }) {
   const l = valid(locale),
     c = copy(l),
     t = language(l);
@@ -120,22 +122,23 @@ export function ToolPage({ locale, tool: i }: { locale: string; tool: Tool }) {
       <h1>{c.title[i]}</h1>
       <p>{c.description[i]}</p>
       {i === 2 ? (
-        <>
-          <Game l={l} deck={deck} />
-          <List l={l} deck={deck} />
-        </>
+        <Game l={l} deck={deck} />
       ) : (
         <Speed l={l} tool={i} />
       )}
       <section>
         <h2>{t("Common questions", "常见问题", "常見問題")}</h2>
-        {faq.map(([q, a]) => (
-          <article key={q}>
-            <h3>{q}</h3>
-            <p>{a}</p>
-          </article>
+        {faq.map(([q, a], index) => (
+          <Fragment key={q}>
+            <article style={adSlot ? { minHeight: i === 2 ? 150 : 200 } : undefined}>
+              <h3>{q}</h3>
+              <p>{a}</p>
+            </article>
+            {index === 0 && adSlot && <GuideAd slot={adSlot} locale={l} />}
+          </Fragment>
         ))}
       </section>
+      {i === 2 && <List l={l} deck={deck} />}
       <Transfer
         tool={i}
         href={

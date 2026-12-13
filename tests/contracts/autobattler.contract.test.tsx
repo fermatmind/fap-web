@@ -76,14 +76,17 @@ describe("autobattler", () => {
         }
       },
     );
-    it(l + " exposes one ad-free SSR entry and no result routes", () => {
+    it(l + " exposes one ad-eligible SSR entry and no result routes", () => {
       const path = "/" + l + "/tests/explore/" + slug;
       expect(
         map.filter((x) => x.loc === "https://fermatmind.com" + path),
       ).toHaveLength(1);
       expect(isMissingFunRoute(path)).toBe(false);
       expect(isMissingFunRoute(path + "/results/A")).toBe(true);
-      expect(entertainmentAdPlacement(path, new URLSearchParams())).toBeNull();
+      expect(entertainmentAdPlacement(path, new URLSearchParams())).toEqual({ take: false, consentPreview: false });
+      expect(entertainmentAdPlacement(path + "/take", new URLSearchParams())).toBeNull();
+      expect(entertainmentAdPlacement(path + "/results/a", new URLSearchParams())).toBeNull();
+      expect(entertainmentAdPlacement(path, new URLSearchParams("duo=private"))).toBeNull();
       expect(toolMetadata(l).alternates?.canonical).toBe(
         "https://fermatmind.com" + path,
       );

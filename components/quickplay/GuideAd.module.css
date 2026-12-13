@@ -1,0 +1,14 @@
+/* The viewport can fit the fixed unit even when the article has inline padding. */
+.frame {
+  display: grid;
+  grid-template-columns: 300px;
+  justify-content: center;
+  margin-block: 16px;
+  color: inherit;
+  font-size: 12px;
+  line-height: 18px;
+  text-align: center;
+}
+@media (max-width: 299px) {
+  .frame { display: none; }
+}

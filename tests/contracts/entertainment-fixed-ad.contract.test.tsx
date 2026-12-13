@@ -2,11 +2,12 @@ import { render, waitFor } from "@testing-library/react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { EntertainmentAnswerAd } from "@/components/entertainment/EntertainmentDisplayAd";
+import tools from "@/lib/entertainment/quickTools.json";
 import { createEntertainmentAdPage } from "@/lib/entertainment/adPage";
 
-const mocks = vi.hoisted(() => ({ mode: "enabled" }));
+const mocks = vi.hoisted(() => ({ mode: "enabled", nonce: "test-nonce" }));
 vi.mock("next/headers", () => ({
-  headers: async () => new Headers({ "x-nonce": "test-nonce", "x-fermat-entertainment-ad": mocks.mode }),
+  headers: async () => new Headers({ "x-nonce": mocks.nonce, "x-fermat-entertainment-ad": mocks.mode }),
 }));
 vi.mock("next/script", () => ({ default: ({ src }: { src: string }) => <i data-ad-script={src} /> }));
 
@@ -23,9 +24,34 @@ async function renderPage(route: { locale: string; slug: string; stage: string[]
 
 afterEach(() => {
   mocks.mode = "enabled";
+  mocks.nonce = "test-nonce";
 });
 
 describe("entertainment AdSense rendering", () => {
+  it.each(["en", "zh", "zh-TW"])("renders each %s inline tool with one reserved guide unit and the shared loader", async locale => {
+    for (const slug of tools) {
+      mocks.mode = "enabled";
+      mocks.nonce = "test-nonce";
+      const html = await request(locale, slug);
+      expect(html.match(/data-ad-script=/g)).toHaveLength(1);
+      expect(html.match(/data-quick-guide-ad=/g)).toHaveLength(1);
+      expect(html.match(/data-entertainment-ad-slot="answer"/g)).toHaveLength(1);
+      expect(html).toContain("width:300px;height:250px");
+      expect(html).not.toContain("<ins");
+      expect(html).not.toContain("data-entertainment-answer-ad");
+      expect(html).not.toContain("Quiz entry");
+      mocks.mode = "preview";
+      const preview = await request(locale, slug);
+      expect(preview).toContain("data-ad-script");
+      expect(preview).not.toContain("data-quick-guide-ad");
+      mocks.mode = "enabled";
+      mocks.nonce = "";
+      const bare = await request(locale, slug);
+      expect(bare).not.toContain("data-ad-script");
+      expect(bare).not.toContain("data-quick-guide-ad");
+    }
+  });
+
   it.each(["en", "zh", "zh-TW"])("uses the original Auto ads loader for %s quiz introductions", async locale => {
     for (const slug of ["seven-sins-virtues-test", "mental-age", "gta-6-character-quiz", "moral-alignment", "global-history-quiz", "chiikawa"]) {
       const html = await request(locale, slug);
