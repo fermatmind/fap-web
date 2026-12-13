@@ -284,8 +284,8 @@ export function Speed({ l, tool }: { l: L; tool: 0 | 1 }) {
     done = state === "done",
     running = state === "run",
     locked = state === "lock";
-  const last = values.at(-1) || 0,
-    delta = last - (values.at(-2) ?? last),
+  const last = values[values.length - 1] || 0,
+    delta = last - (values[values.length - 2] ?? last),
     unit = cps ? "CPS" : c.ms;
   const n = hits.current.length,
     rate = elapsed ? (n * 1000) / elapsed : 0;
@@ -496,7 +496,7 @@ export function Speed({ l, tool }: { l: L; tool: 0 | 1 }) {
             label={avg + " / 0.5" + c.s}
           />
           <small>
-            {avg} {rate.toFixed(2)} · 0.5{c.s} {recent.at(-1)?.toFixed(2)}
+            {avg} {rate.toFixed(2)} · 0.5{c.s} {recent[recent.length - 1]?.toFixed(2)}
           </small>
         </>
       )}

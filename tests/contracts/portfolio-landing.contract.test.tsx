@@ -17,7 +17,14 @@ function checkFlagshipLanding(markup: string, slug: string, where: string) {
     "hero", "summary", "method", "profiles", "interpretation", "related", "comparison", "reference",
   ]);
   expect(landing!.querySelectorAll("h1"), where).toHaveLength(1);
-  expect(landing!.querySelectorAll("[data-ent-faq]"), where).toHaveLength(6);
+  const englishDere = where === "/en/tests/explore/tsundere-dere-type";
+  expect(landing!.querySelectorAll("[data-ent-faq]"), where).toHaveLength(englishDere ? 9 : 6);
+  if (englishDere) {
+    const preview = landing!.querySelector("#dere-result-preview");
+    expect(preview?.textContent).toContain("Example result");
+    expect(Array.from(preview!.querySelectorAll("dd:not([aria-hidden])"), item => item.textContent))
+      .toEqual(["6 / 16", "6 / 16", "3 / 16", "1 / 16"]);
+  }
   expect(landing!.querySelector("[data-ent-boundary]")?.hasAttribute("open"), where).toBe(false);
   expect(markup, where).not.toMatch(retiredDraftCopy);
 }

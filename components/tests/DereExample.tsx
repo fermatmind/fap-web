@@ -27,7 +27,7 @@ export function DereExample({ quiz }: { quiz: Questionnaire }) {
               <div key={id} className="grid grid-cols-[1fr_auto] gap-1">
                 <dt className="capitalize">{id}</dt>
                 <dd className="font-semibold">{example.counts[id]} / 16</dd>
-                <dd aria-hidden="true" className="col-span-2 flex gap-0.5">
+                <dd aria-hidden="true" className="col-span-2 flex gap-1">
                   {Array.from({ length: 16 }, (_, j) => (
                     <span
                       key={j}
