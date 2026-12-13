@@ -111,9 +111,13 @@ export function Radar({
         })}
       </svg>
       <table>
-        <caption>
-          {r.all} · {rtl ? <bdi dir="ltr">0–100</bdi> : "0–100"}
-        </caption>
+        {rtl ? (
+          <caption>
+            {r.all} · <bdi dir="ltr">0–100</bdi>
+          </caption>
+        ) : (
+          <caption>{r.all} · 0–100</caption>
+        )}
         <thead>
           <tr>
             <th scope="col">{u[3]}</th>
