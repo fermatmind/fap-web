@@ -1,4 +1,5 @@
 import { DiscBlocks } from "./DiscBlocks";
+import type { ArchetypeChapter, ArchetypeLandingContent, ArchetypePlot, ProfileBlock, ProfileChapters, ProfileLandingContent } from "@/content/tests/flagship/schema";
 import { Career94Blocks } from "./Career94Blocks";
 import { ArrowRight, ClipboardList, FileChartColumn, GitCompareArrows, ListChecks, Workflow } from "lucide-react";
 import type { FlagshipBlock, DiscBlock, DiscChapter, DiscFlagshipContent, Career94FlagshipContent, FlagshipPrimaryCta, Chapter } from "@/content/tests/flagship/schema";
@@ -8,10 +9,12 @@ import { HistoryPortraitGrid } from "./HistoryPortraitGrid";
 import { FlagshipTextLink as TextLink, FlagshipPrimaryLink } from "../FlagshipHero";
 import local from "@/components/tests/career94-rebuild.module.css";
 
+type ProfileRenderer = (block: ProfileBlock) => React.ReactNode;
+
 type CardsBlock = Extract<FlagshipBlock, { type: "cards" }>;
 type Card = CardsBlock["items"][number];
 function Fields({ fields }: { fields: NonNullable<Card["fields"]> }) {
-  return <dl className={local.fields}>{fields.map(({ label, text }) => <div key={label}><dt>{label}</dt><dd>{text}</dd></div>)}</dl>;
+  return <dl className={local.fields}>{fields.map(({ label, text, tag }) => <div key={label}><dt>{label}</dt><dd>{text}{tag && <small data-observation>{tag}</small>}</dd></div>)}</dl>;
 }
 
 function CardContent({ item, activity = false }: { item: Card; activity?: boolean }) {
@@ -49,15 +52,21 @@ function Cards({ block }: { block: CardsBlock }) {
             {item.interestCode && <span className={local.interestBadge} data-career-interest-code title="RIASEC">{item.interestCode.join("·")}</span>}
           </div>}
           {variant === "steps" && <span className={local.stepNumber} aria-hidden="true">{index + 1}</span>}
-          <CardContent item={item} activity={variant === "activities"} />
+          {variant === "scoreReadings" ? (
+            <>
+              <h3><b>{item.badge}</b>{item.title}</h3>
+              <p>{item.text}</p>
+            </>
+          ) : <CardContent item={item} activity={variant === "activities"} />}
         </li>;
       })}
     </List>
   </div>;
 }
 
-function ChapterBlock({ block, copy, id, primaryCta }: {
-  block: FlagshipBlock | DiscBlock; copy: Career94FlagshipContent | DiscFlagshipContent; id: string; primaryCta: FlagshipPrimaryCta;
+function ChapterBlock({ block, copy, id, primaryCta, renderProfile }: {
+  renderProfile?: ProfileRenderer;
+  block: FlagshipBlock | DiscBlock | ProfileBlock; copy: Career94FlagshipContent | DiscFlagshipContent | ProfileLandingContent | ArchetypeLandingContent; id: string; primaryCta: FlagshipPrimaryCta;
 }) {
   switch (block.type) {
     case "sample":
@@ -72,8 +81,17 @@ function ChapterBlock({ block, copy, id, primaryCta }: {
     case "stepRuler":
     case "transformScore":
     case "readingList":
-    case "evidenceScope": return <DiscBlocks block={block} locale={copy.locale} sample={copy.hero.secondaryCta} />;
-    case "cards": return <Cards block={block} />;
+    case "evidenceScope":
+      if ("scores" in block || "cases" in block || "states" in block || "studies" in block) {
+        if (!renderProfile) throw new Error("Missing renderer for " + block.type);
+        return renderProfile(block);
+      }
+      return <DiscBlocks block={block} locale={copy.locale} sample={copy.hero.secondaryCta} />;
+    case "cards":
+      if (id.startsWith("jung-evidence-") && block.variant === "days") {
+        return <details data-jung-journal><summary>{copy.locale === "en" ? "View the seven-day journal · Fictional example" : copy.locale === "zh-TW" ? "查看七天觀察紀錄 · 虛構練習範例" : "查看七天观察记录 · 虚构练习示范"}</summary><Cards block={block} /></details>;
+      }
+      return <Cards block={block} />;
     case "modules": return <figure className={local.modules} data-career-modules>
       <figcaption className={local.groupHeading}>{block.label}</figcaption>
       <AllocationChart counts={block.items.map(item => item.count)} groups={block.groups ?? [{ size: block.items.length, label: block.label }]} />
@@ -100,37 +118,56 @@ function ChapterBlock({ block, copy, id, primaryCta }: {
         </li>)}</ul>
       </div>;
     }
-    case "portraits": return <HistoryPortraitGrid locale={copy.locale} stories={block.items} />;
+    case "portraits": return <HistoryPortraitGrid locale={copy.locale} stories={block.items} layout={block.layout} />;
     case "trend": return <FlagshipTrend block={block} />;
     case "scoreBands": return <FlagshipScoreBands block={block} />;
     case "featureLink": return <aside className={local.featureLink}>
       <div><TextLink item={block.item} /><p>{block.description}</p></div><ArrowRight aria-hidden="true" size={22} />
     </aside>;
-    case "table": return <div className={local.tableFrame}>
+    case "table": {
+      const table = <div className={local.tableFrame}>
       <div className={local.scroll} tabIndex={0} role="region" aria-labelledby={id} aria-describedby={`${id}-hint`} data-career-scroll>
         <table>
           <caption id={id}>{block.title}</caption>
           <thead><tr>{block.columns.map(col => <th key={col} scope="col">{col}</th>)}</tr></thead>
           <tbody>{block.rows.map((row, index) => <tr key={index}>{row.map((cell, col) => {
             const Tag = col === 0 ? "th" : "td";
-            return <Tag key={col} scope={col === 0 ? "row" : undefined}>{typeof cell === "string" ? cell : <TextLink item={cell} />}</Tag>;
+            return <Tag key={col} data-heading={"examples" in copy && col > 0 ? block.columns[col] : undefined} scope={col === 0 ? "row" : undefined}>{typeof cell === "string" ? cell : <TextLink item={cell} />}</Tag>;
           })}</tr>)}</tbody>
         </table>
       </div>
       <p className={local.swipe} id={`${id}-hint`}>{copy.swipe}<span aria-hidden="true">↔</span></p>
     </div>;
+      return block.collapsible ? <details data-scenario-table><summary>{block.title}</summary>{table}</details> : table;
+    }
     case "note": return <aside className={local.note}><strong>{block.title}</strong><p>{block.text}</p></aside>;
     case "links": return <ul className={local.links}>{block.items.map(item => <li key={item.href}><TextLink item={item} /></li>)}</ul>;
-    case "start": return <div className={local.startRow}><FlagshipPrimaryLink cta={{ ...primaryCta, testId: primaryCta.testId === "disc-entry" ? "disc-entry-mid" : "free-assessment-start-mid" }} /></div>;
+    case "start": return <div className={local.startRow}><FlagshipPrimaryLink cta={{ ...primaryCta, testId: primaryCta.testId === "disc-entry" ? "disc-entry-mid" : "free-assessment-start-mid" }} />{block.reassurance && primaryCta.href && <small data-start-note>{block.reassurance}</small>}</div>;
+    default:
+      if (!renderProfile) throw new Error("Missing renderer for " + block.type);
+      return renderProfile(block);
   }
 }
 
-export function StructuredChapter({ chapter, copy, primaryCta }: {
-  chapter: Chapter | DiscChapter; copy: Career94FlagshipContent | DiscFlagshipContent; primaryCta: FlagshipPrimaryCta;
-}) {
+type ChapterProps = { primaryCta: FlagshipPrimaryCta } & (
+  | { chapter: ArchetypeChapter; copy: ArchetypeLandingContent; renderPlot: (plot: ArchetypePlot) => React.ReactNode; renderProfile?: never }
+  | { chapter: DiscChapter; copy: DiscFlagshipContent; renderProfile?: never }
+  | { chapter: Chapter; copy: Career94FlagshipContent; renderProfile?: never }
+  | { chapter: ProfileChapters[number]; copy: ProfileLandingContent; renderProfile: ProfileRenderer }
+);
+
+export function StructuredChapter(props: ChapterProps) {
+  const { chapter, copy, primaryCta, renderProfile } = props;
   return <div className={local.chapter}>
+    {"aliases" in chapter && chapter.aliases?.map(id=><span key={id} id={id} className="absolute" />)}
     <p className={local.lead}>{chapter.lead}</p>
-    {chapter.blocks.map((block, index) => <ChapterBlock key={index} block={block} copy={copy}
-      id={`${chapter.id}-${index}`} primaryCta={primaryCta} />)}
+    {chapter.blocks.map((block, index) => {
+      if (block.type === "archetypePlot") {
+        if (!("renderPlot" in props)) throw new Error("Missing archetype plot renderer");
+        return <div key={block.view} data-flagship-chart={block.view}>{props.renderPlot(block)}</div>;
+      }
+      return <ChapterBlock key={index} renderProfile={renderProfile} block={block} copy={copy}
+        id={`${chapter.id}-${index}`} primaryCta={primaryCta} />;
+    })}
   </div>;
 }

@@ -1,3 +1,6 @@
+// Resolve the editorial base before any page-specific flagship overrides.
+import "@/components/tests/career94-rebuild.module.css";
+import "@/components/tests/trio/iq-an-landing.module.css";
 import { IqAnLanding } from "@/components/tests/trio/IqAnLanding";
 import { iqAnMetadataCopy, localizedIqAnFaq } from "@/lib/iq/landingAnPreview";
 import { getSiteUrlOrThrow } from "@/lib/site";
@@ -14,6 +17,8 @@ import { hollandLandingContent } from "@/content/tests/flagship/holland";
 import { hollandEditorialFaq } from "@/lib/tests/hollandFlagshipEditorial";
 import { LocalizedAssessmentSchema } from "@/components/tests/LocalizedAssessmentSchema";
 import { CoreAssessmentSchema } from "@/components/tests/CoreAssessmentHub";
+import { EnneagramFlagshipLanding } from "@/components/tests/flagship/EnneagramFlagshipLanding";
+import { enneagramLanding } from "@/content/tests/flagship/enneagram-personality-test-nine-types";
 import { TrioLanding } from "@/components/tests/trio/TrioLanding";
 import { reviseTrioPublishedDetails, spaceTrioChineseCopy } from "@/lib/tests/trioPublishedDetails";
 import { findTrioKind, trioProfiles } from "@/lib/tests/trioLanding";
@@ -1438,7 +1443,8 @@ export default async function TestLandingPage({
     numberOfQuestions: 52,
   } : null;
   const trioFaq: LandingFaq[] | null = useIqAnLanding ? localizedIqAnFaq(displayLocale) : iqFivePreview ? iqFivePreviewFaq : trioKind && (testDetailAuthority.faq.allowed || faqItems.length > 0)
-    ? trioProfiles[trioKind].faq.map(([q, a]) => ({ q, a }))
+    ? trioKind === "enneagram" ? enneagramLanding.zh.faq.map(({question:q,answer:a})=>({q,a}))
+    : trioProfiles[trioKind].faq.map(([q, a]) => ({ q, a }))
     : null;
   const trioFaqJsonLd = trioFaq?.length ? buildFAQPageJsonLd(trioFaq.map(({ q, a }) => ({ question: q, answer: a }))) : null;
   const faqJsonLd =
@@ -1508,6 +1514,9 @@ export default async function TestLandingPage({
       rows: mbtiEditorial.comparison.rows.map((row) => row.map(displayText)),
     } : undefined,
   } : mbtiEditorial;
+
+  const enneagramEntry = trioKind === "enneagram" && !testDisabled && canRenderStartCta
+    ? flagshipVariantChoices.find(choice=>choice.key===DEFAULT_ENNEAGRAM_FORM_CODE) : undefined;
 
   const displayChoices = <T extends { key: string; label: string; href: string | null }>(choices: T[]): T[] => {
     const labelled = withEntryLabels(choices);
@@ -1602,6 +1611,26 @@ export default async function TestLandingPage({
         }}/>
       </main>;
     }
+    if (localizedKind === "enneagram") {
+      const entry = entries.find(choice => choice.key === DEFAULT_ENNEAGRAM_FORM_CODE);
+      const faq = enneagramLanding[displayLocale].faq;
+      const indexable = test.is_public !== false && test.is_active !== false && lookup?.is_indexable !== false
+        && !testDetailAuthority.shouldNoindexMissingMetadataAuthority;
+      return <main data-test-landing-read-source={landingData.source} data-test-landing-cms-source={landingData.cmsSource}>
+        <AnalyticsPageViewTracker eventName="landing_view" properties={landingTrackingProps} />
+        {indexable && <LocalizedAssessmentSchema kind="enneagram" locale={displayLocale}
+          profile={{ ...profile, faq: faq.map(({ question, answer }) => [question, answer] as const) }}
+          hasEntry={Boolean(entry?.href)} />}
+        <EnneagramFlagshipLanding locale={displayLocale} primaryCta={{
+          href: entry?.href ?? null,
+          label: profile.startLabel ?? (traditional ? "免費開始測驗" : "Start the free test"),
+          unavailableLabel: traditional ? "目前暫時無法作答" : "Currently unavailable",
+          testId: entry?.testId,
+          eventProperties: entry?.eventProperties ?? {},
+          prefetch: false,
+        }} />
+      </main>;
+    }
     const mbtiFullReportNote = displayLocale === "en"
       ? " The complete four-chapter web report is free to read in the browser where you take the test."
       : "完整四章網頁報告可在作答的瀏覽器免費查看。";
@@ -1669,14 +1698,18 @@ export default async function TestLandingPage({
           inLanguage: "zh-CN", numberOfQuestions: 52, description: iqFiveHeroDescription + iqFiveHeroResult,
           url: "https://fermatmind.com/zh/tests/iq-test-intelligence-quotient-assessment",
         }} />}
-        <TrioLanding
+        {trioKind === "enneagram" ? <EnneagramFlagshipLanding primaryCta={{
+          href: enneagramEntry?.href ?? null, label: trioProfiles.enneagram.startLabel ?? "免费开始 105 题九型人格测试",
+          unavailableLabel: "当前暂不可开答", testId: enneagramEntry?.testId,
+          eventProperties: enneagramEntry?.eventProperties ?? {}, prefetch:false,
+        }}/> : <TrioLanding
           kind={trioKind}
           title={iqFivePreview ? "免费在线智商测试（IQ）52 题" : trioDetailCopy?.h1 ?? heroHeadingTitle}
           entries={testDisabled || !canRenderStartCta ? [] : displayChoices([...(trioKind === "iq" ? iqBankChoices : trioKind === "eq" ? eqVariantChoices : flagshipVariantChoices)])}
           faq={trioFaq ?? []}
           iqFivePreview={iqFivePreview}
           additional={publishedDetails}
-        />
+        />}
       </> : <>
       {!traditional && faqJsonLd ? <JsonLd id={`test-faq-${test.slug}`} data={faqJsonLd} /> : null}
       {usesIllustratedLanding ? (

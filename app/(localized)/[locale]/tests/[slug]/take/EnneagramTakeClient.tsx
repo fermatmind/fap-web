@@ -16,6 +16,7 @@ import {
 import { QuizShell } from "@/components/quiz/QuizShell";
 import { StaleDraftResetPrompt } from "@/components/quiz/StaleDraftResetPrompt";
 import { Button } from "@/components/ui/button";
+import { consumeFirstAnswer } from "@/lib/enneagram/firstAnswer";
 import { getOrCreateAnonId } from "@/lib/anon";
 import { ensureFmTokenReady } from "@/lib/auth/authRetry";
 import { isGuestTokenEndpointMissingError } from "@/lib/auth/fmToken";
@@ -539,6 +540,17 @@ function EnneagramTakeInner({
     }
     setAnswer(questionId, code);
   }, [attemptId, ensureAttempt, matchesSavedAttempt, setAnswer]);
+
+  useEffect(() => {
+    if (questionsLoading || !questions.length || loadError) return;
+    const code = consumeFirstAnswer(questions, slug, resolvedFormCode, anonId,
+      Boolean(attemptId || answeredCount || currentIndex || forceNewAttemptRequested || shouldBlockStaleDraft), displayLocale);
+    if (code !== undefined) {
+      handleAnswerSelection(questions[0].question_id, code);
+      jump(1, questions.length);
+    }
+  }, [anonId, answeredCount, attemptId, currentIndex, displayLocale, forceNewAttemptRequested,
+    handleAnswerSelection, jump, loadError, questions, questionsLoading, resolvedFormCode, shouldBlockStaleDraft, slug]);
 
   const submitAttemptWithId = useCallback(async (
     activeAttemptId: string,

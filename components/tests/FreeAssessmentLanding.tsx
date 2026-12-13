@@ -2,7 +2,8 @@ import { career94Delivery } from "@/lib/tests/flagshipLinks";
 import { career94SyntheticFirstQuestion as first } from "@/lib/career/career94SyntheticSample";
 import { LocalizedAssessmentLanding } from "@/components/tests/LocalizedAssessmentLanding";
 import { getLocalizedLanding } from "@/lib/tests/localized-landings";
-import { TrioLanding } from "@/components/tests/trio/TrioLanding";
+import { ArchetypeFlagshipLanding } from "./flagship/ArchetypeFlagshipLanding";
+import { archetypeContent } from "@/content/tests/flagship/jung-test";
 import { trioProfiles } from "@/lib/tests/trioLanding";
 import { Career94FlagshipLanding } from "./flagship/Career94FlagshipLanding";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -10,15 +11,28 @@ import type { DisplayLocale } from "@/lib/i18n/locales";
 import { buildPageMetadata } from "@/lib/seo/metadata";
 import { traditionalSearchMetadata } from "@/lib/seo/traditionalSearchMetadata";
 import { buildBreadcrumbJsonLd, buildFAQPageJsonLd } from "@/lib/seo/generateSchema";
-import { JUNG_FORMS, freeAssessmentCopy, jungLandingCopy } from "@/lib/tests/freeAssessmentLanding";
+import { freeAssessmentCopy, jungLandingCopy } from "@/lib/tests/freeAssessmentLanding";
 import { canonicalUrl } from "@/lib/site";
 import { career94FlagshipContent } from "@/lib/tests/career94Flagship";
 
 type Landing = "career" | "jung";
 
+const jungSearch = {
+  zh: trioProfiles.jung,
+  "zh-TW": {
+    h1: "榮格十二原型免費測驗（48 題）",
+    seoTitle: "榮格十二原型免費測驗（48 題）｜查看十二原型分布",
+    seoDescription: "約 10 分鐘完成 48 題自評，免費查看十二項原型分數。可依需要購買角色與動機的完整解讀。",
+  },
+  en: {
+    h1: "Free Jungian 12 Archetypes Test (48 Questions)",
+    seoTitle: "Free Jungian 12 Archetypes Test (48 Questions) | See Your Profile",
+    seoDescription: "Complete 48 self-report items in about 10 minutes and see all twelve archetype scores free. A full interpretation of your roles and motives is available for purchase.",
+  },
+};
 export function freeAssessmentMetadata(assessment: Landing, locale: DisplayLocale, indexable = true) {
   const copy = assessment === "jung" ? jungLandingCopy(locale) : freeAssessmentCopy("career", locale);
-  const profile = locale === "zh" ? (assessment === "jung" ? trioProfiles.jung : null) : getLocalizedLanding(locale, assessment);
+  const profile = assessment === "jung" ? jungSearch[locale] : locale === "zh" ? null : getLocalizedLanding(locale, assessment);
   const primary = locale === "zh-TW" ? "zh" : locale;
   const pathname = `/${locale}${copy.path}`;
   const flagship = assessment === "career" ? career94FlagshipContent[locale] : undefined;
@@ -51,41 +65,32 @@ export function FreeAssessmentLanding({ assessment, locale }: {
     const question = { id: first.id, text: first.text[formLocale], anchors: flagship.first.anchors ?? first.anchors[formLocale], skip: first.skip[formLocale] };
     return <Career94FlagshipLanding copy={flagship} question={question} />;
   }
-  const takeLocale = locale === "zh-TW" ? "zh" : locale;
-  if (locale !== "zh") {
+  if (assessment === "career" && locale !== "zh") {
     const english = locale === "en";
-    const career = assessment === "career";
-    const takeHref = career ? delivery.start : `/${takeLocale}${freeAssessmentCopy("archetypes", locale).path}/take`;
-    const label = career
-      ? (english ? "Start the free career test" : "免費開始職涯測驗")
-      : (english ? "Start the 48-question test" : "開始 48 題原型測驗");
-    const entryNote = locale === "zh-TW" ? (career
-      ? delivery.notice
-      : "目前作答頁使用簡體中文，本站提供繁體中文報告範例。") : undefined;
+    const takeHref = delivery.start;
+    const label = english ? "Start the free career test" : "免費開始職涯測驗";
+    const entryNote = locale === "zh-TW" ? delivery.notice : undefined;
     return <main><LocalizedAssessmentLanding kind={assessment} locale={locale} entryNote={entryNote}
-      entries={[{href: takeHref, label, testId: career ? "free-assessment-start" : "free-assessment-start-archetypes"}]}/>
+      entries={[{href: takeHref, label, testId: "free-assessment-start"}]}/>
     </main>;
   }
 
   const copy = jungLandingCopy(locale);
-  const choices = JUNG_FORMS.map(key => ({
-    label: "开始十二原型测试 · 48 题",
-    href: `/${locale}${freeAssessmentCopy(key, locale).path}/take`,
-    testId: `free-assessment-start-${key}`,
-  }));
+  const { jung } = archetypeContent[locale];
+  const seo = jungSearch[locale];
   const breadcrumb = [
-    { name: "首页", path: "/" },
-    { name: "测试", path: "/zh/tests" },
-    { name: copy.title, path: `/zh${copy.path}` },
+    { name: jung.hero.breadcrumb.home.label, path: locale === "zh" ? "/" : "/"+locale },
+    { name: jung.hero.breadcrumb.tests.label, path: `/${locale}/tests` },
+    { name: copy.title, path: `/${locale}${copy.path}` },
   ];
-  const jungFaq = trioProfiles.jung.faq.map(([q,a]) => ({q,a}));
+
   return <main>
     <JsonLd id="free-assessment-page" data={{
-      "@context":"https://schema.org", "@type":"WebPage", url:canonicalUrl(`/zh${copy.path}`),
-      name:trioProfiles.jung.h1 ?? copy.title, description:trioProfiles.jung.seoDescription ?? copy.intro, inLanguage:"zh-CN", isAccessibleForFree:true,
+      "@context":"https://schema.org", "@type":"WebPage", url:canonicalUrl(`/${locale}${copy.path}`),
+      name:seo.h1 ?? copy.title, description:seo.seoDescription ?? copy.intro, inLanguage:locale === "zh" ? "zh-CN" : locale, isAccessibleForFree:true,
     }} />
     <JsonLd id="free-assessment-breadcrumb" data={buildBreadcrumbJsonLd(breadcrumb)} />
-    <JsonLd id="free-assessment-faq" data={buildFAQPageJsonLd(jungFaq.map(({q,a})=>({question:q,answer:a})))} />
-    <TrioLanding kind="jung" title="荣格十二原型测试" entries={choices} faq={jungFaq} />
+    <JsonLd id="free-assessment-faq" data={buildFAQPageJsonLd([...jung.faq])} />
+    <ArchetypeFlagshipLanding locale={locale} />
   </main>;
 }

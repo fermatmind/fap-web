@@ -6,17 +6,22 @@ import { EQResultPage } from "@/components/result/eq/EQResultPage";
 import { notFound } from "next/navigation";
 import { MainstreamSampleReport } from "@/components/commerce/MainstreamSampleReport";
 import { loadFixedSample, loadFixedMbtiSampleContent } from "@/lib/reports/fixedSamples";
-import { JungReportView } from "@/components/result/jung/JungReportView";
+import { LocalizedJungSample } from "@/components/result/jung/JungReportPreview";
 import { loadTraditionalAssessmentText, projectTraditionalResultDisplay } from "@/lib/tests/traditionalAssessmentDisplay";
 import { findDiscPreviewProfile } from "@/components/result/disc/discPreviewProfiles";
 import { DiscResultDesignPreview } from "@/components/result/disc/DiscResultDesignPreview";
 import { Career94PublicSample, career94SampleMetadata } from "@/components/tests/Career94PublicSample";
+
+import { EnneagramPublicSample } from "@/components/tests/flagship/EnneagramPublicSample";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string; test: string }> }) {
  const { locale, test } = await params;
  if (test === "career94") {
   return career94SampleMetadata(locale === "en" || locale === "zh-TW" ? locale : "zh");
  }
+ if (locale === "en" && test === "enneagram") return { title: "Enneagram Sample Report (105 Questions)", description: "Compare all nine motivation scores and explore Types 5, 1 and 9 in a seven-chapter sample report.", robots: { index: false, follow: false } };
+ if (locale === "zh-TW" && test === "enneagram") return { title: "九型人格測驗報告範例（105 題）", description: "透過七章報告範例，對照九種動機的分數，探索第五型、第一型與第九型在生活中的差異。", robots: { index: false, follow: false } };
+ if (locale === "zh" && test === "enneagram") return { title: "九型人格测试报告样张（105 题）", description: "用一份固定样张对照九项动机分数，阅读五号、一号与九号候选的证据、反例和行动建议。", robots: { index: false, follow: false } };
  return { robots: { index: false, follow: false } };
 }
 export default async function Sample({params,searchParams}:{params:Promise<{locale:string,test:string}>,searchParams?:Promise<{lang?:string,result?:string,sample?:string,focus?:string,version?:string}>}) {
@@ -36,6 +41,18 @@ export default async function Sample({params,searchParams}:{params:Promise<{loca
    </div>}
    <div data-local-a4-report>{report}</div>
  </> : report;
+ if (test === "archetypes" && (display === "en" || display === "zh-TW")) {
+   const copy = display === "en"
+     ? (await import("@/components/result/jung/assets/publicSample.en.json")).default
+     : (await import("@/components/result/jung/assets/publicSample.zh-TW.json")).default;
+   // The local PDF renderer takes Traditional Chinese via its language parameter.
+   const samplePdf = display === "zh-TW" ? localCoreA4Href("zh", test, { ...query, lang: display }) : pdfHref;
+   return wrap(<LocalizedJungSample locale={display} copy={copy} pdfHref={samplePdf} />, true);
+ }
+ if (test === "enneagram") {
+   const translate = display === "zh-TW" ? await loadTraditionalAssessmentText() : undefined;
+   return wrap(<EnneagramPublicSample locale={display} translate={translate} />);
+ }
  if (test === "big5" && pdfHref && display === "zh") {
   const { LocalBigFiveSample } = await import("./LocalBigFiveSample");
   return wrap(<LocalBigFiveSample focus={query?.focus} />);
@@ -65,10 +82,6 @@ export default async function Sample({params,searchParams}:{params:Promise<{loca
   return wrap(<DiscResultDesignPreview key={profile.id} profileId={profile.id} counts={profile.scores} locale={display} mode={process.env.NODE_ENV === "development" ? "preview" : "sample"} pdfHref={pdfHref} />, true);
  }
  const displayData = await projectTraditionalResultDisplay(data, display);
- const jungSample = locale === "zh-TW" && test === "archetypes" ? (
-   <JungReportView scale="JUNG_ARCHETYPES" locale="zh" displayLocale="zh-TW"
-     payload={displayData.report?.jung} translate={await loadTraditionalAssessmentText()} />
- ) : undefined;
  return wrap(<MainstreamSampleReport mbtiContent={test === "mbti" ? await loadFixedMbtiSampleContent(display) : null}
-   data={displayData} locale={display} jungSample={jungSample} />);
+   data={displayData} locale={display} />);
 }
