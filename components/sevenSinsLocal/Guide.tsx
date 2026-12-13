@@ -1,5 +1,5 @@
 import type { PageProps } from "@/lib/sevenSinsLocal/content";
-import { article, test } from "@/lib/sevenSinsLocal/registry";
+import { article, test, guides } from "@/lib/sevenSinsLocal/registry";
 import s from "./local.module.css";
 export function Guide({
   hasArticle,
@@ -8,6 +8,7 @@ export function Guide({
   index,
   u,
 }: PageProps & { hasArticle: boolean; index: number }) {
+  const r = copy.report;
   const p = copy.pairs[index];
   return (
     <main className={s.read}>
@@ -16,17 +17,48 @@ export function Guide({
         {p.sin} · {p.virtue}
       </p>
       <h1>{p.title}</h1>
+      <p>{r.public}</p>
       <p>{p.hook}</p>
+      <nav aria-label={r.choose}>
+        <ol>
+          {p.sections.map((section, i) => (
+            <li key={i}>
+              <a href={"#part-" + i}>{section.title}</a>
+            </li>
+          ))}
+        </ol>
+      </nav>
       <p>{p.scene}</p>
       {p.sections.map((part, i) => (
         <section key={i}>
-          <h2>{part.title}</h2>
+          <h2 id={"part-" + i}>{part.title}</h2>
           {part.paragraphs.map((text, j) => (
             <p key={j}>{text}</p>
           ))}
         </section>
       ))}
-      <p>{u[29]}</p>
+      <h2>{u[28]}</h2>
+      <p>
+        {r.scope} {u[29]}
+      </p>
+      <h2>{u[27]}</h2>
+      {[copy.faq[3], copy.faq[4], { q: r.mid, a: r.middle }].map((f) => (
+        <details key={f.q}>
+          <summary>{f.q}</summary>
+          <p>{f.a}</p>
+        </details>
+      ))}
+      <h2>{u[13]}</h2>
+      <div className={s.grid}>
+        {copy.pairs.map(
+          (pair, i) =>
+            i !== index && (
+              <a key={i} href={"/" + lang + guides[i]}>
+                {pair.sin} · {pair.virtue}
+              </a>
+            ),
+        )}
+      </div>
       <p>
         <a className={s.start} href={"/" + lang + test + "/take"}>
           {u[0]} →

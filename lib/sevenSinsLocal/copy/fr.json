@@ -3,7 +3,7 @@
   "description": "Répondez à 28 questions sans inscription. Découvrez vos 14 scores sur un graphique et enregistrez votre carte gratuitement.",
   "h1": "Test des 7 péchés capitaux et des 7 vertus",
   "intro": "Repensez aux quatre dernières semaines. Vous avez pu ressentir de la colère et faire preuve de patience. Les deux scores restent distincts.",
-  "summary": "Le test de FermatMind s’inspire des sept péchés capitaux et des sept vertus pour explorer les réactions du quotidien. Les 28 questions portent sur les quatre dernières semaines. Deux réponses entrent dans le calcul de chaque score. Le résultat gratuit comprend un graphique radar à 14 axes, sept guides illustrés d’exemples et une carte à enregistrer. Cet exercice de réflexion ne pose aucun diagnostic.",
+  "summary": "Le test de FermatMind s’inspire des sept péchés capitaux et des sept vertus pour explorer les réactions du quotidien. Les 28 questions portent sur les quatre dernières semaines. Deux réponses entrent dans le calcul de chaque score. Le résultat gratuit comprend un graphique radar présentant 14 scores, sept guides illustrés d’exemples et une carte à enregistrer. Cet exercice de réflexion ne pose aucun diagnostic.",
   "faq": [
     {
       "q": "Combien de temps prévoir ?",
@@ -437,7 +437,7 @@
         {
           "title": "Une scène du quotidien",
           "paragraphs": [
-            "Une limite a-t-elle été franchie ou avez-vous manqué d’écoute ? La tension ne révèle pas si l’interruption était volontaire.",
+            "Une limite a-t-elle été franchie ou avez-vous eu l’impression de ne pas être entendu ? La tension ne révèle pas si l’interruption était volontaire.",
             "Dans cette scène, la personne préfère parler plus tard. L’interruption, la tension et la réponse sont distinctes. Une pause n’oblige pas à reprendre."
           ]
         },
@@ -544,5 +544,42 @@
         }
       ]
     }
-  ]
+  ],
+  "report": {
+    "example": "Exemple fictif · Ce n’est pas votre résultat",
+    "editor": "Rédaction de FermatMind",
+    "peak": "Maximum",
+    "tie": "Égalité",
+    "red": "Rouge",
+    "gold": "Or",
+    "all": "Les 14 scores",
+    "choose": "Choisissez une paire",
+    "more": "Autres exemples et limites",
+    "guide": "Lire le guide de cette paire",
+    "back": "Retour au sommaire",
+    "next": "Pour aller plus loin",
+    "method": "Calcul et version",
+    "privacy": "Les réponses et les résultats restent sur cette page. Si vous la quittez ou la rechargez, ils disparaissent.",
+    "public": "Ce guide public ne contient aucune réponse personnelle.",
+    "preview": "Ouvrir l’image",
+    "close": "Fermer",
+    "hold": "Appuyez longuement sur l’image pour l’enregistrer ou utilisez le bouton de téléchargement.",
+    "failed": "Impossible de créer l’image.",
+    "mid": "Le 3 compte-t-il ?",
+    "middle": "Oui. Le 3 est une réponse valide et entre dans la moyenne.",
+    "both": "Deux scores élevés",
+    "lightLabel": "Vertu dominante",
+    "shadowLabel": "Péché dominant",
+    "bothEx": "On peut défendre une idée puis changer d’avis à la lumière d’un fait nouveau.",
+    "lightEx": "Même si on vous interrompt, vous pouvez faire une pause avant de répondre.",
+    "shadowEx": "Une difficulté à démarrer ces dernières semaines ne vous définit pas.",
+    "same": "Les deux côtés de la même paire ressortent. Quand chacun se manifeste-t-il ?",
+    "cross": "Les maxima concernent deux paires différentes. Trouvez un exemple pour chacun.",
+    "tied": "Plusieurs scores arrivent en tête à égalité. Aucun ne prime sur les autres.",
+    "light": "Le score le plus haut est du côté des vertus. Qu’est-ce qui vous a aidé à agir ainsi ?",
+    "shadow": "Le score le plus haut est du côté des péchés. Que s’est-il passé juste avant votre réaction ?",
+    "even": "Les deux maxima sont proches. Comparez deux situations récentes.",
+    "scope": "Chaque score va de 0 à 100 et porte sur les quatre dernières semaines. Les deux côtés sont calculés séparément.",
+    "saveNote": "Vérifiez ce qui figure sur l’image avant de la partager."
+  }
 }

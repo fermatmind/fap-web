@@ -661,20 +661,20 @@ function runProxy(request: NextRequest, checkPrestreamAuthority: boolean, career
     : null;
   requestHeaders.delete(AD_PLACEMENT_HEADER);
   if (placement) requestHeaders.set(AD_PLACEMENT_HEADER, placement.consentPreview ? "preview" : "enabled");
-  let response:NextResponse;
-  if(localSins){
-    const internal=request.nextUrl.clone();
-    internal.pathname="/sins-local"+pathname;
+  // Only the proxy can opt a request into the relative A8 rewrite.
+  requestHeaders.delete("x-sins-local-path");
+  requestHeaders.delete("x-sins-local-params");
+  if (localSins) {
     requestHeaders.set("x-sins-local-path",pathname);
     requestHeaders.set("x-sins-local-params",pageQuery.size?"1":"0");
-    response=NextResponse.rewrite(internal,{request:{headers:requestHeaders}});
+  }
+  const response = NextResponse.next({ request: { headers: requestHeaders } });
+  if (localSins) {
     if(pageQuery.size||pathname.endsWith("/take")){
       response.headers.set("X-Robots-Tag",PRIVATE_NOINDEX_VALUE);
       response.headers.set("Cache-Control",PRIVATE_CACHE_CONTROL_VALUE);
       response.headers.set("Referrer-Policy","no-referrer");
     }
-  }else{
-    response=NextResponse.next({ request: { headers: requestHeaders } });
   }
   applyNonceCspHeaders(response.headers, cspNonce, strippedPath === "/account");
 

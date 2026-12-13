@@ -1,4 +1,5 @@
 "use client";
+import { ray } from "@/lib/sevenSinsLocal/plot";
 import { useState } from "react";
 import type { PageProps } from "@/lib/sevenSinsLocal/content";
 import s from "./local.module.css";
@@ -14,90 +15,102 @@ export function Radar({
   u: string[];
   rows: Scores;
 }) {
-  const points = (values: number[]) =>
-    values
-      .map((v, i) => {
-        const angle = (i / 7 - 0.25) * Math.PI * 2;
-        return [
-          150 + v * 1.22 * Math.cos(angle),
-          150 + v * 1.22 * Math.sin(angle),
-        ]
-          .map((n) => n.toFixed(2))
-          .join(",");
-      })
-      .join(" ");
+  const r = copy.report;
   return (
     <div className={s.chart} data-ent-chart>
       <div data-ent-chart-legend>
-        <strong>{u[3]}</strong>
-        <strong>{u[4]}</strong>
+        <strong>
+          {r.red} · {u[3]}
+        </strong>
+        <strong>
+          {r.gold} · {u[4]}
+        </strong>
       </div>
-      <svg viewBox="0 0 300 300" data-ent-chart-plot aria-hidden="true">
-        {[25, 50, 75, 100].map((n) => (
-          <polygon
-            key={n}
-            points={points(rows.map(() => n))}
-            fill="none"
-            stroke="#65535b"
-          />
-        ))}
-        {rows.map((_, i) => (
-          <line
-            key={i}
-            x1="150"
-            y1="150"
-            x2={
-              points(rows.map(() => 100))
-                .split(" ")
-                [i].split(",")[0]
-            }
-            y2={
-              points(rows.map(() => 100))
-                .split(" ")
-                [i].split(",")[1]
-            }
-            stroke="#65535b"
-          />
-        ))}
-        {tracks.map((track, i) => (
-          <polygon
-            key={track}
-            fillOpacity=".18"
-            strokeWidth="3"
-            fill={i ? "#ffe19c" : "#ff8693"}
-            stroke={i ? "#ffe19c" : "#ff8693"}
-            points={points(rows.map((r) => r[track]))}
-          />
-        ))}
-        {rows.map((_, i) => {
-          const [x, y] = points(rows.map(() => 114))
-            .split(" ")
-            [i].split(",");
+      <svg
+        viewBox="-250 -120 500 240"
+        data-ent-chart-plot
+        role="img"
+        aria-label={[
+          r.all,
+          ...rows.map((row, i) =>
+            [
+              i + 1,
+              copy.pairs[i].sin,
+              Math.round(row.sin),
+              copy.pairs[i].virtue,
+              Math.round(row.virtue),
+            ].join(" "),
+          ),
+        ].join(". ")}
+      >
+        {tracks.map((track, j) => {
+          const color = j ? "#ffe19c" : "#ff8693";
+          const path = (v?: number) =>
+            "0,0 " +
+            rows
+              .map((row, i) => ray(track, i, v ?? row[track]).join(","))
+              .join(" ");
           return (
-            <text
-              key={i}
-              x={x}
-              y={y}
-              fontSize="13"
-              textAnchor="middle"
-              dominantBaseline="middle"
-              fill="white"
-            >
-              {i + 1}
-            </text>
+            <g key={track}>
+              {[25, 50, 75, 100].map((v) => (
+                <polygon
+                  key={v}
+                  points={path(v)}
+                  fill="none"
+                  stroke="#80656f"
+                />
+              ))}
+              {rows.map((_, i) => {
+                const [x, y] = ray(track, i, 100);
+                const label = copy.pairs[i][j ? "shortVirtue" : "shortSin"];
+                return (
+                  <g key={i}>
+                    <line x1={0} y1={0} x2={x} y2={y} stroke="#80656f" />
+                    <text
+                      x={j ? 110 : -110}
+                      y={(i - 3) * 33}
+                      dominantBaseline="middle"
+                      fontSize={Math.min(17, 190 / label.length)}
+                      fill={color}
+                      textAnchor={j ? "start" : "end"}
+                    >
+                      {label}
+                    </text>
+                  </g>
+                );
+              })}
+              <polygon
+                fillOpacity=".22"
+                strokeWidth="3"
+                fill={color}
+                stroke={color}
+                points={path()}
+              />
+            </g>
           );
         })}
       </svg>
-      {rows.map((row, i) => (
-        <div key={i}>
-          {tracks.map((track, j) => (
-            <span key={track} data-ent-chart-label>
-              {!j && <b>{i + 1}. </b>}
-              {copy.pairs[i][track]} <b>{Math.round(row[track])}</b>
-            </span>
+      <table>
+        <caption>{r.all} · 0–100</caption>
+        <thead>
+          <tr>
+            <th scope="col">{u[3]}</th>
+            <th scope="col">{u[4]}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((row, i) => (
+            <tr key={i}>
+              {tracks.map((track) => (
+                <td key={track} data-ent-chart-label>
+                  {track === "sin" && <b>{i + 1}. </b>}
+                  {copy.pairs[i][track]} <b>{Math.round(row[track])}</b>
+                </td>
+              ))}
+            </tr>
           ))}
-        </div>
-      ))}
+        </tbody>
+      </table>
     </div>
   );
 }
@@ -111,11 +124,18 @@ export function Samples({
   samples: Scores[];
 }) {
   const [index, set] = useState(0);
+  const r = copy.report,
+    group = [0, 5, 6][index],
+    pair = copy.pairs[group],
+    row = samples[index][group];
   return (
     <div
       className={s.samples}
       data-ent-sample-id={["recognition", "anger", "starting-rest"][index]}
     >
+      <strong className={s.example} data-sample-label>
+        {r.example}
+      </strong>
       <div>
         {samples.map((_, i) => (
           <button
@@ -124,9 +144,16 @@ export function Samples({
             aria-pressed={index === i}
             onClick={() => set(i)}
           >
-            {u[2]} {i + 1}
+            {[r.both, r.lightLabel, r.shadowLabel][i]}
           </button>
         ))}
+      </div>
+      <div aria-live="polite" className={s.sampleNote}>
+        <b>
+          {pair.sin} {Math.round(row.sin)} · {pair.virtue}{" "}
+          {Math.round(row.virtue)}
+        </b>
+        <p>{[r.bothEx, r.lightEx, r.shadowEx][index]}</p>
       </div>
       <Radar rows={samples[index]} copy={copy} u={u} />
     </div>

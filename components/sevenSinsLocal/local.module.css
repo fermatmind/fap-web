@@ -115,7 +115,7 @@
 .samples {
   padding: 14px 0 0;
 }
-.samples > div:first-child {
+.samples > div:first-of-type {
   display: flex;
   justify-content: space-evenly;
 }
@@ -131,7 +131,7 @@
 }
 .chart svg {
   display: block;
-  max-width: 310px;
+  max-width: 600px;
   width: 100%;
   margin: 4px auto 12px;
 }
@@ -225,4 +225,96 @@
   .shell blockquote {
     margin-inline: 0;
   }
+}
+.chooser {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+  padding: 12px;
+  background: white;
+  border: 1px solid #925666;
+  border-radius: 12px;
+  font: inherit;
+}
+.prompt {
+  padding: 18px;
+  background: #f7ecde;
+  border-inline-start: 4px solid #953144;
+  border-radius: 6px;
+}
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 0;
+}
+.preview {
+  margin: auto;
+  max-width: min(540px, 94vw);
+  max-height: 94dvh;
+  padding: 20px;
+  background: #fffaf1;
+  color: #281d24;
+  border: 0;
+  border-radius: 18px;
+}
+.preview::backdrop {
+  background: #140c12b8;
+}
+.preview img {
+  display: block;
+  margin: 12px auto;
+  max-height: 60dvh;
+  object-fit: contain;
+}
+.samples > div:first-of-type {
+  flex-wrap: wrap;
+}
+.sampleNote {
+  padding: 16px 22px 0;
+}
+.sampleNote p {
+  margin-bottom: 0;
+}
+.chart table td,
+.chart table th {
+  border-color: #69505b;
+}
+.chart table tr > *:first-child {
+  color: #ff9aa6;
+}
+.chart table tr > *:last-child {
+  color: #ffdb94;
+  text-align: end;
+}
+.chart caption {
+  font-weight: 700;
+}
+.read h2,
+.read h1 {
+  scroll-margin-block-start: 20px;
+}
+.read details h3 {
+  margin-top: 1em;
+}
+.read a:focus-visible,
+.read :focus-visible {
+  outline: 3px solid #aa6742;
+  outline-offset: 3px;
+}
+
+.shell .privacy {
+  display: block;
+  border: 0;
+}
+.read .prompt + h3 {
+  margin-top: 1em;
+}
+
+.example {
+  display: block;
+  text-align: center;
+  margin: 0 12px 12px;
+  color: #ffdb94;
 }
