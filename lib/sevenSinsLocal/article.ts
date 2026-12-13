@@ -1,3 +1,4 @@
+import { isConfiguredStagingSiteUrl } from "@/lib/site";
 import { createHash } from "node:crypto";
 import { active, reviewedBodies, releasedRevisions } from "./registry";
 import { cache } from "react";
@@ -63,7 +64,7 @@ async function loadArticle(lang: Lang) {
     a.org_id !== 0 ||
     a.slug !== slug ||
     a.translation_group_id !== slug ||
-    a.source_article_id !== 298 ||
+    a.source_article_id !== (isConfiguredStagingSiteUrl() ? 293 : 298) ||
     a.locale !== lang ||
     !a.is_public ||
     !a.is_indexable ||

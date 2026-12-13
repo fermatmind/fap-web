@@ -11,6 +11,7 @@ import {
 } from "@/lib/sevenSinsLocal/registry";
 import { peers } from "@/lib/sevenSinsLocal/alternates";
 import { content } from "@/lib/sevenSinsLocal/content";
+import { isConfiguredStagingSiteUrl } from "@/lib/site";
 import { NextRequest } from "next/server";
 import { revalidatePath, revalidateTag } from "next/cache";
 vi.mock("next/cache", async (original) => ({
@@ -86,7 +87,7 @@ it.each(languages)(
         type: "article",
         slug,
         locale,
-        source_article_id: 298,
+        source_article_id: isConfiguredStagingSiteUrl() ? 293 : 298,
         org_id: 0,
         translation_group_id: slug,
         published_revision_id: 1,
@@ -230,7 +231,7 @@ it("rejects malformed signed article receipts before any invalidation", async ()
     type: "article",
     locale: "es",
     org_id: 0,
-    source_article_id: 298,
+    source_article_id: isConfiguredStagingSiteUrl() ? 293 : 298,
     translation_group_id: slug,
     published_revision_id: 42,
   };
@@ -316,6 +317,46 @@ it.each(languages)(
           v.trim(),
         ),
       ).toBe(true);
+    }
+  },
+);
+
+it.each([
+  ["https://staging.fermatmind.com", 293, 298],
+  ["https://fermatmind.com", 298, 293],
+] as const)(
+  "binds the group to the configured site %s, independently of the incoming host",
+  (site, allowed, denied) => {
+    vi.stubEnv("NEXT_PUBLIC_SITE_URL", site);
+    try {
+      for (const locale of languages) {
+        const path = "/" + locale + article;
+        const signal = (source_article_id: number) => ({
+          content: {
+            type: "article",
+            slug,
+            locale,
+            org_id: 0,
+            source_article_id,
+            translation_group_id: slug,
+            published_revision_id: 1,
+          },
+          cache_signal: { paths: [path] },
+        });
+        for (const requestOrigin of [
+          origin,
+          "https://staging.fermatmind.com",
+        ]) {
+          expect(
+            collectPathDecisions(signal(allowed), requestOrigin).accepted,
+          ).toEqual([path]);
+          expect(
+            collectPathDecisions(signal(denied), requestOrigin).accepted,
+          ).toEqual([]);
+        }
+      }
+    } finally {
+      vi.unstubAllEnvs();
     }
   },
 );
