@@ -15,8 +15,8 @@
     "lib/questionnaires/data/four-axes-test.json": "68c8dfc77407f1b273b307bf5f572cefee98d2377cf3573e5ec55d1a9228d88a",
     "lib/questionnaires/result-content/four-axes-test.json": "77ef5a89692a79681cefa3bb37059ac9291368bf22e6440e483c0ef2a6b058e0",
     "components/questionnaires/FourAxesLandingEditorial.ts": "9942dce0bce0d631352c2d0574f01e68974993661d56247d81c1eac6cb074e0b",
-    "lib/questionnaires/data/moral-alignment.json": "9a8eaf33bb98c3bd2a74fbb4fb85c36796485e2717f62f9ba14c51e3606e1676",
-    "lib/questionnaires/result-content/moral-alignment.json": "0cf3c6d21e0d3b9d2aba4ab39f02f064e305e39fedb899b4bd1b97b2fcff27f2",
+    "lib/questionnaires/data/moral-alignment.json": "c67f17313dc7686d09ed49154f16414b67afbf0d56f6ff78f063bebccde175ca",
+    "lib/questionnaires/result-content/moral-alignment.json": "b68ac98f0a4ad35aba2254a0fcfeabbd0a9d7d371c8e91db5e43e741d30a60c3",
     "components/questionnaires/MoralAlignmentLandingEditorial.ts": "db4bd177d0cdc20adfbdad0d80d0914ba270793e15a559a3934053fb4e3ed11b",
     "lib/questionnaires/data/arabic-personality-compass.json": "1f292a0ddc3eccff1f4b9d405b81479670cbb013e37642bf507a74829f645757",
     "lib/questionnaires/result-content/compass.json": "cf806aeade202dcc0cfaecddb2cef1a1b8f547a1fb123c78caa6c15a9270a94b",
@@ -7928,8 +7928,8 @@
       "text": "守序善良在九陣營框架中怎樣結合原則與關心他人？閱讀具體情境、與中立善良及守序中立的比較、本版兩軸計數的邊界；完整道德陣營說明免費。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/0/scoreReading": {
-      "sourceHash": "6e33813b913ea78373b735097fd7f5c4d173404ad3a1ef95aa8b276497c3c266",
-      "text": "本版分別看守序端與善良端的原始次數，每軸12題。各軸0—3次為低端，4次同時保留低端與中立，5—7次為中立，8次同時保留中立與高階，9—12次為高階；秩序軸低／高為混亂／守序，另一軸低／高為邪惡／善良。交叉後顯示1—4份報告。本規則為原創顯示分割槽，不是官方D&D計分、心理閾值、置信區間或人群排名。"
+      "sourceHash": "a325fac102fa25531fcbaade9d4091c1544e002d5044a2f49663a18d17024086",
+      "text": "本版分別看守序端與善良端的原始次數，每軸12題。各軸0—3次為低端，4次同時保留低端與中立，5—7次為中立，8次同時保留中立與高端，9—12次為高端；秩序軸低／高為混亂／守序，另一軸低／高為邪惡／善良。交叉後顯示1、2或4份報告。本規則為原創顯示區間，不是官方D&D計分、心理閾值、置信區間或人群排名。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/0/sections/0/title": {
       "sourceHash": "795d0c41744490ea93d969ea55fdf932edaa4886c366b2c3f9cd55576d6e953b",
@@ -7969,7 +7969,7 @@
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/0/sections/4/paragraphs/0": {
       "sourceHash": "e3a38cd84543cc41f84548d56ab5d16c78a444fe1ffc818f4f745b1153bd6030",
-      "text": "共同活動原來按先報名先得分配材料，後來有人因資訊較晚才錯過機會。你可以先核對發生了什麼，再和參與者討論以後怎樣讓規則更容易被所有人知道。無需在不清楚事即時替誰定性，也不必把維持舊流程當成唯一負責任的做法。"
+      "text": "共同活動原來按先報名先得分配材料，後來有人因資訊較晚才錯過機會。你可以先核對發生了什麼，再和參與者討論以後怎樣讓規則更容易被所有人知道。無需在不清楚事實時替誰定性，也不必把維持舊流程當成唯一負責任的做法。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/0/sections/5/title": {
       "sourceHash": "97234d2aca60a9e56df32da9148258763c71d675e34486439d77e33a8878bd74",
@@ -7981,7 +7981,7 @@
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/0/sections/6/title": {
       "sourceHash": "9606efb2c60d637206e8d634a6152ed1c510f280808b2e547fbef5c6d691e569",
-      "text": "一次小嚐試"
+      "text": "一次小嘗試"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/0/sections/6/paragraphs/0": {
       "sourceHash": "1870c9cce0f0685ddb2210bc6718771bd4df97821575b031e07b8f4cd78d95ed",
@@ -8001,7 +8001,7 @@
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/0/sections/8/paragraphs/0": {
       "sourceHash": "7e4768015c5d67fa3219b1a5d86e672b99d7a7c8f12d9ddc27aac20152cb6718",
-      "text": "本頁以SRD 5.2.1的兩因素九陣營角色框架為參考，題目、計分分割槽與解釋為費馬原創改寫，非官方工具，尚無信度、效度或人群常模。它不測真實道德價值、心理健康、暴力風險、能力或職業適配；不把合理自我照顧、拒絕或界限視為邪惡，也不以名稱免除具體行為的影響。"
+      "text": "本頁以SRD 5.2.1的兩因素九陣營角色框架為參考，題目、計分分區與解釋為費馬原創改寫，非官方工具，尚無信度、效度或人群常模。它不測真實道德價值、心理健康、暴力風險、能力或職業適配；不把合理自我照顧、拒絕或界限視為邪惡，也不以名稱免除具體行為的影響。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/0/sections/8/paragraphs/1": {
       "sourceHash": "be6402a3fe5fbbd2b744117c0d06f1c1d67a02dca89583173a4c30172ff0bce1",
@@ -8028,8 +8028,8 @@
       "text": "中立善良不等於沒有原則。檢視角色框架含義、顧及他人與具體辦法的取捨，以及與守序善良和混亂善良的比較；完整道德陣營測試說明免費。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/1/scoreReading": {
-      "sourceHash": "b68f89fc64540cf45b70a0c94aeeda67ba5df9acc1bc22bbaa0b74eca1c4215c",
-      "text": "本版分別看守序端與善良端的原始次數，每軸12題。各軸0—3次為低端，4次同時保留低端與中立，5—7次為中立，8次同時保留中立與高階，9—12次為高階；秩序軸低／高為混亂／守序，另一軸低／高為邪惡／善良。交叉後顯示1—4份報告。本規則為原創顯示分割槽，不是官方D&D計分、心理閾值、置信區間或人群排名。"
+      "sourceHash": "75abfaff2ab35bed15ecdaf00068227fdb816023e47a7eb1bf2282234a36798b",
+      "text": "本版分別看守序端與善良端的原始次數，每軸12題。各軸0—3次為低端，4次同時保留低端與中立，5—7次為中立，8次同時保留中立與高端，9—12次為高端；秩序軸低／高為混亂／守序，另一軸低／高為邪惡／善良。交叉後顯示1、2或4份報告。本規則為原創顯示區間，不是官方D&D計分、心理閾值、置信區間或人群排名。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/1/sections/0/title": {
       "sourceHash": "4218d934a0a0a8640d5f673a4a555bcdc6ba71e88fee8eafa04e1cc74c59cc22",
@@ -8037,7 +8037,7 @@
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/1/sections/0/paragraphs/0": {
       "sourceHash": "6521d83d8692d32b7a2c053c7843c0c12a2551a52354d3d0b130fa1af04437eb",
-      "text": "中立善良通常把他人的需要與決定的影響放在前面，對具體規則則保留情境判斷。它並不表示任何手段都可以，也不要求每次都幫助所有人。是否得到同意、是否把代價推給別人，仍值得認真考慮，而不是隻看自己是否有好意。"
+      "text": "中立善良通常把他人的需要與決定的影響放在前面，對具體規則則保留情境判斷。它並不表示任何手段都可以，也不要求每次都幫助所有人。是否得到同意、是否把代價推給別人，仍值得認真考慮，而不是只看自己是否有好意。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/1/sections/1/title": {
       "sourceHash": "3d143a7bd18674f321bbee8da602a4291cfeb83df4af2780aaa78cafaa1cf7f7",
@@ -8081,7 +8081,7 @@
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/1/sections/6/title": {
       "sourceHash": "1dba4d72048201d32848cd0f6ccddc214ea2af85f305d560fba369f7721a8d38",
-      "text": "一次小嚐試"
+      "text": "一次小嘗試"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/1/sections/6/paragraphs/0": {
       "sourceHash": "8fce5a4c08aff690130d13051d86586987c2d8d03f9779441e8b9f8c5cb43e2c",
@@ -8101,7 +8101,7 @@
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/1/sections/8/paragraphs/0": {
       "sourceHash": "3c3a248cdf6f41df9783e2eceff7291b63f9d7ab68370f03baabe6c0a401f342",
-      "text": "本頁以SRD 5.2.1的兩因素九陣營角色框架為參考，題目、計分分割槽與解釋為費馬原創改寫，非官方工具，尚無信度、效度或人群常模。它不測真實道德價值、心理健康、暴力風險、能力或職業適配；不把合理自我照顧、拒絕或界限視為邪惡，也不以名稱免除具體行為的影響。"
+      "text": "本頁以SRD 5.2.1的兩因素九陣營角色框架為參考，題目、計分分區與解釋為費馬原創改寫，非官方工具，尚無信度、效度或人群常模。它不測真實道德價值、心理健康、暴力風險、能力或職業適配；不把合理自我照顧、拒絕或界限視為邪惡，也不以名稱免除具體行為的影響。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/1/sections/8/paragraphs/1": {
       "sourceHash": "8dff3fe09927fd2586997ac94b4f32993aee13a306cd1df3d3520ae8aaae2e66",
@@ -8128,8 +8128,8 @@
       "text": "混亂善良怎樣同時理解自主與對他人的影響？閱讀普通情境、相鄰陣營比較和小嚐試，區分官方角色框架與本版計數；完整說明免費。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/2/scoreReading": {
-      "sourceHash": "610120cf04856dfc0ca73a51349ce571a2874b578b4e33d2b3e9734e9f328b88",
-      "text": "本版分別看守序端與善良端的原始次數，每軸12題。各軸0—3次為低端，4次同時保留低端與中立，5—7次為中立，8次同時保留中立與高階，9—12次為高階；秩序軸低／高為混亂／守序，另一軸低／高為邪惡／善良。交叉後顯示1—4份報告。本規則為原創顯示分割槽，不是官方D&D計分、心理閾值、置信區間或人群排名。"
+      "sourceHash": "5a6e7ec481f904338cd951e5388d6c0a38c2ec48e2f3c628503d8381424a201e",
+      "text": "本版分別看守序端與善良端的原始次數，每軸12題。各軸0—3次為低端，4次同時保留低端與中立，5—7次為中立，8次同時保留中立與高端，9—12次為高端；秩序軸低／高為混亂／守序，另一軸低／高為邪惡／善良。交叉後顯示1、2或4份報告。本規則為原創顯示區間，不是官方D&D計分、心理閾值、置信區間或人群排名。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/2/sections/0/title": {
       "sourceHash": "7c0f2e15198a5a67006c92d7f839baeb6d81b1fac095b976437935f3ff218369",
@@ -8153,7 +8153,7 @@
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/2/sections/2/paragraphs/0": {
       "sourceHash": "49d07362777cc5186b8b2a77f31fc04416e3b5d8adde0d91226a671df17124e3",
-      "text": "你想換一種辦法時，怎樣知道改變確實減輕了別人的負擔？可以先詢問受影響的人，並把他們的反饋與自己的期待分開。一個想法很有新意，不代表它已經合適；別人不想採用，也不自動錶示他們缺乏勇氣。"
+      "text": "你想換一種辦法時，怎樣知道改變確實減輕了別人的負擔？可以先詢問受影響的人，並把他們的反饋與自己的期待分開。一個想法很有新意，不代表它已經合適；別人不想採用，也不自動表示他們缺乏勇氣。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/2/sections/3/title": {
       "sourceHash": "233f269134235b56d1a3e44e61615eb813d4bb372ef66fa03f8a3dd69c6e9e09",
@@ -8181,7 +8181,7 @@
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/2/sections/6/title": {
       "sourceHash": "a89ffc717bc8152182366df944ba5f7bd65b844ff372ef77df96b242d447f6e8",
-      "text": "一次小嚐試"
+      "text": "一次小嘗試"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/2/sections/6/paragraphs/0": {
       "sourceHash": "916f9764ab3146c01b18ab1d63307ac7efd0292a95f50ccdde03c71f55ae0ca6",
@@ -8201,7 +8201,7 @@
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/2/sections/8/paragraphs/0": {
       "sourceHash": "3ebdd777443029f251e3dedb56dc18466284a3d61ee8bc05aa7e1c2241d4d772",
-      "text": "本頁以SRD 5.2.1的兩因素九陣營角色框架為參考，題目、計分分割槽與解釋為費馬原創改寫，非官方工具，尚無信度、效度或人群常模。它不測真實道德價值、心理健康、暴力風險、能力或職業適配；不把合理自我照顧、拒絕或界限視為邪惡，也不以名稱免除具體行為的影響。"
+      "text": "本頁以SRD 5.2.1的兩因素九陣營角色框架為參考，題目、計分分區與解釋為費馬原創改寫，非官方工具，尚無信度、效度或人群常模。它不測真實道德價值、心理健康、暴力風險、能力或職業適配；不把合理自我照顧、拒絕或界限視為邪惡，也不以名稱免除具體行為的影響。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/2/sections/8/paragraphs/1": {
       "sourceHash": "062673038029c7e4ee70052429cbf36a19bc0849d433a0e474ca18b79722a874",
@@ -8228,8 +8228,8 @@
       "text": "守序中立關注一致準則，不證明公正或缺乏同情。閱讀規則與實際影響的例子、相近陣營和計分邊界；本版完整道德陣營說明免費可讀。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/3/scoreReading": {
-      "sourceHash": "87f02abaacd8bbc4a1bc5f7cfd72a6c99bd2e1bdfeb188ce7a8ef5d435047c54",
-      "text": "本版分別看守序端與善良端的原始次數，每軸12題。各軸0—3次為低端，4次同時保留低端與中立，5—7次為中立，8次同時保留中立與高階，9—12次為高階；秩序軸低／高為混亂／守序，另一軸低／高為邪惡／善良。交叉後顯示1—4份報告。本規則為原創顯示分割槽，不是官方D&D計分、心理閾值、置信區間或人群排名。"
+      "sourceHash": "3318a48c35ff47b581a516632151940a44afb8eb637040d87a185ebfca749782",
+      "text": "本版分別看守序端與善良端的原始次數，每軸12題。各軸0—3次為低端，4次同時保留低端與中立，5—7次為中立，8次同時保留中立與高端，9—12次為高端；秩序軸低／高為混亂／守序，另一軸低／高為邪惡／善良。交叉後顯示1、2或4份報告。本規則為原創顯示區間，不是官方D&D計分、心理閾值、置信區間或人群排名。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/3/sections/0/title": {
       "sourceHash": "a4611937b21aeb719196ee4c055529c3b5c49d7126f51ca85bddc0496b8d937e",
@@ -8261,7 +8261,7 @@
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/3/sections/3/paragraphs/0": {
       "sourceHash": "1279d5de9182a23bc108e17101e048e8af797dbd182803392e998d827271222e",
-      "text": "只說“規定如此”，可能沒有回答受影響的人正在承擔什麼。可以先聽實際後果，再區分自己能調整的部分與需要共同確認的部分。程式與影響都值得看，不必用一箇中立標籤結束討論，也不應因按程式做過就忽略修正的必要。"
+      "text": "只說“規定如此”，可能沒有回答受影響的人正在承擔什麼。可以先聽實際後果，再區分自己能調整的部分與需要共同確認的部分。流程與影響都值得看，不必用一個中立標籤結束討論，也不應因照程序辦理就忽略修正的必要。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/3/sections/4/title": {
       "sourceHash": "ff9d270a29bd64f21aad75ec1a2d89a290a65ae89d10b836c2c50807692570f8",
@@ -8276,12 +8276,12 @@
       "text": "與相鄰陣營怎樣比較"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/3/sections/5/paragraphs/0": {
-      "sourceHash": "8e91afaac6060ea84977bc6723060f2922bc1248b3c3e55605c4d7a02453b991",
-      "text": "守序善良在本版另一軸更偏向顧及他人；守序邪惡更偏向容許別人承擔未獲同意的代價；守序中立在兩者計數之間。絕對中立則在秩序軸也居中。這些是計分位置的差別，不能拿來給真實的人貼公正、冷漠或危險標籤。"
+      "sourceHash": "8bdcce9574bc511c0cddb37406a64b80607d168c44a815176d8c64041c6e1999",
+      "text": "守序善良在本版另一軸更偏向顧及他人；守序邪惡更偏向容許別人承擔未獲同意的代價；守序中立在兩者計數之間。絕對中立則在秩序軸也居中。這些是計分位置的差別，不能拿來給真實的人貼公正、冷漠或危險標籤。 例如，守序固定 9 次，善良 4 次時會列出守序邪惡和守序中立，善良 8 次時則列出守序中立和守序善良。這三格不會一起出現。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/3/sections/6/title": {
       "sourceHash": "5c3609538558580e330c8a89125c0bb13aea6d9a0007152c12d10987331786bb",
-      "text": "一次小嚐試"
+      "text": "一次小嘗試"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/3/sections/6/paragraphs/0": {
       "sourceHash": "5aefd12985449604695e6ecbb4979d0f3905e8c1cc1acb9a0b9edaf0624f07fb",
@@ -8293,7 +8293,7 @@
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/3/sections/7/paragraphs/0": {
       "sourceHash": "f6f4f4bee4a8b9f5810c7867e08aa45ab4c1fa55f805e924409e2471eb9f83df",
-      "text": "沒有這樣的結論。問卷沒有測共情、感情深度或實際道德表現；一箇中間次數也不能說明你在任何情境裡都會站在中間。若某次行為讓人受影響，應討論事實與責任，而不是用陣營解釋或免除需要作出的回應。"
+      "text": "沒有這樣的結論。問卷沒有測共情、感情深度或實際道德表現；一個中間次數也不能說明你在任何情境裡都會站在中間。若某次行為讓人受影響，應討論事實與責任，而不是用陣營解釋或免除需要作出的回應。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/3/sections/8/title": {
       "sourceHash": "e8cc02b7ed8ae8409489480cb7f979c069d7cf7e5b06de90232fc0bdf8cae0b9",
@@ -8301,7 +8301,7 @@
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/3/sections/8/paragraphs/0": {
       "sourceHash": "857e0efe5b232ba1044b7073992eec0b5994cb7c513d752a602e07e22ed7362b",
-      "text": "本頁以SRD 5.2.1的兩因素九陣營角色框架為參考，題目、計分分割槽與解釋為費馬原創改寫，非官方工具，尚無信度、效度或人群常模。它不測真實道德價值、心理健康、暴力風險、能力或職業適配；不把合理自我照顧、拒絕或界限視為邪惡，也不以名稱免除具體行為的影響。"
+      "text": "本頁以SRD 5.2.1的兩因素九陣營角色框架為參考，題目、計分分區與解釋為費馬原創改寫，非官方工具，尚無信度、效度或人群常模。它不測真實道德價值、心理健康、暴力風險、能力或職業適配；不把合理自我照顧、拒絕或界限視為邪惡，也不以名稱免除具體行為的影響。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/3/sections/8/paragraphs/1": {
       "sourceHash": "70f4250db2a9d597813d702ebde94cc6214ed4a3348eb18be4861b3c77866b5d",
@@ -8328,8 +8328,8 @@
       "text": "絕對中立在本版表示兩軸計數居中，不證明客觀或沒有原則。閱讀具體情境、四個相鄰方向與計分邊界；完整道德陣營說明免費。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/4/scoreReading": {
-      "sourceHash": "3451b51642fed9e3a19223ad334ad08a198b87fe11de545578d560b29472802e",
-      "text": "本版分別看守序端與善良端的原始次數，每軸12題。各軸0—3次為低端，4次同時保留低端與中立，5—7次為中立，8次同時保留中立與高階，9—12次為高階；秩序軸低／高為混亂／守序，另一軸低／高為邪惡／善良。交叉後顯示1—4份報告。本規則為原創顯示分割槽，不是官方D&D計分、心理閾值、置信區間或人群排名。"
+      "sourceHash": "ab8c4bbc8658bb8b9c519c1d30b0e8caa6ce9a38b690004645b6fc9b7293c900",
+      "text": "本版分別看守序端與善良端的原始次數，每軸12題。各軸0—3次為低端，4次同時保留低端與中立，5—7次為中立，8次同時保留中立與高端，9—12次為高端；秩序軸低／高為混亂／守序，另一軸低／高為邪惡／善良。交叉後顯示1、2或4份報告。本規則為原創顯示區間，不是官方D&D計分、心理閾值、置信區間或人群排名。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/4/sections/0/title": {
       "sourceHash": "94401051313ce59228786aed499b1800994e1f4e7031ef255972c268c177a7c3",
@@ -8376,12 +8376,12 @@
       "text": "與相鄰陣營怎樣比較"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/4/sections/5/paragraphs/0": {
-      "sourceHash": "c8386c7b1c60376eb00110a15f798be7df3d39aa1e406b6c811a748b93ab53c6",
-      "text": "守序中立與混亂中立主要在本版秩序計數上不同，中立善良與中立邪惡主要在另一軸不同。相鄰不表示誰更成熟、更理性或更適合你。四個方向的次數與題目都可以公開核對，理解時請回到實際選擇。"
+      "sourceHash": "fc9c22a014a1c35750f5de2c12eba8948f97d2474c0d3ca6941bd6f645a472f0",
+      "text": "守序中立與混亂中立主要在本版秩序計數上不同，中立善良與中立邪惡主要在另一軸不同。相鄰不表示誰更成熟、更理性或更適合你。這裡公開的是計分方式與範例。完成 24 題後，你可以在自己的結果中查看四個方向各選了幾次，理解時請回到實際選擇。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/4/sections/6/title": {
       "sourceHash": "260e0ff6edb96e6b5cd694b2d8c0cedf69a74a3f82be680ec1295f6782bd8a0e",
-      "text": "一次小嚐試"
+      "text": "一次小嘗試"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/4/sections/6/paragraphs/0": {
       "sourceHash": "6ccf08840644e5b17f5866878b5f883e332bb473e2e156be7a9904404a8956a4",
@@ -8401,7 +8401,7 @@
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/4/sections/8/paragraphs/0": {
       "sourceHash": "1dcfb02c3534050c62f67463ff7db643825d8afe99107ce3d07bfa7fd0067a72",
-      "text": "本頁以SRD 5.2.1的兩因素九陣營角色框架為參考，題目、計分分割槽與解釋為費馬原創改寫，非官方工具，尚無信度、效度或人群常模。它不測真實道德價值、心理健康、暴力風險、能力或職業適配；不把合理自我照顧、拒絕或界限視為邪惡，也不以名稱免除具體行為的影響。"
+      "text": "本頁以SRD 5.2.1的兩因素九陣營角色框架為參考，題目、計分分區與解釋為費馬原創改寫，非官方工具，尚無信度、效度或人群常模。它不測真實道德價值、心理健康、暴力風險、能力或職業適配；不把合理自我照顧、拒絕或界限視為邪惡，也不以名稱免除具體行為的影響。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/4/sections/8/paragraphs/1": {
       "sourceHash": "77e4ef36a6cc2196ed9c529171e3feaa9707a08defe26387dfede3922df468b7",
@@ -8428,8 +8428,8 @@
       "text": "混亂中立是角色框架術語，不是心理診斷。閱讀自主判斷、參與條件與具體界限的例子，比較絕對中立和混亂善良；完整說明免費。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/5/scoreReading": {
-      "sourceHash": "de7ee424c9075969ca4fed3124bcba05db0f9b79b4abf53f86bcb6c8471033bd",
-      "text": "本版分別看守序端與善良端的原始次數，每軸12題。各軸0—3次為低端，4次同時保留低端與中立，5—7次為中立，8次同時保留中立與高階，9—12次為高階；秩序軸低／高為混亂／守序，另一軸低／高為邪惡／善良。交叉後顯示1—4份報告。本規則為原創顯示分割槽，不是官方D&D計分、心理閾值、置信區間或人群排名。"
+      "sourceHash": "b6260c1d016598f6ebe7b104f19f5c4a259a9532ad065e0c4cbb2c93259d081f",
+      "text": "本版分別看守序端與善良端的原始次數，每軸12題。各軸0—3次為低端，4次同時保留低端與中立，5—7次為中立，8次同時保留中立與高端，9—12次為高端；秩序軸低／高為混亂／守序，另一軸低／高為邪惡／善良。交叉後顯示1、2或4份報告。本規則為原創顯示區間，不是官方D&D計分、心理閾值、置信區間或人群排名。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/5/sections/0/title": {
       "sourceHash": "e27ef69558b3f162eee4d9c149040a4b6ac56a2ebb56ddb30db79aa587a56b2f",
@@ -8481,7 +8481,7 @@
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/5/sections/6/title": {
       "sourceHash": "bd0356dce523c7f5b2c5173ec3c343fc666a841b8f1a996407e6783a2e58c6f8",
-      "text": "一次小嚐試"
+      "text": "一次小嘗試"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/5/sections/6/paragraphs/0": {
       "sourceHash": "1396bcaea6d36bef9600869e9b5318fd99fd94274a28977804c94b979525fea5",
@@ -8501,7 +8501,7 @@
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/5/sections/8/paragraphs/0": {
       "sourceHash": "7221a56a68cfbd07d4a9f1aab760b30335f5e0c9bd6d8fa80a0f397a2a68dd09",
-      "text": "本頁以SRD 5.2.1的兩因素九陣營角色框架為參考，題目、計分分割槽與解釋為費馬原創改寫，非官方工具，尚無信度、效度或人群常模。它不測真實道德價值、心理健康、暴力風險、能力或職業適配；不把合理自我照顧、拒絕或界限視為邪惡，也不以名稱免除具體行為的影響。"
+      "text": "本頁以SRD 5.2.1的兩因素九陣營角色框架為參考，題目、計分分區與解釋為費馬原創改寫，非官方工具，尚無信度、效度或人群常模。它不測真實道德價值、心理健康、暴力風險、能力或職業適配；不把合理自我照顧、拒絕或界限視為邪惡，也不以名稱免除具體行為的影響。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/5/sections/8/paragraphs/1": {
       "sourceHash": "064445e440d69f5c516cb7b0a24071c752d61ed47991b867e0c1821fae2193d0",
@@ -8528,8 +8528,8 @@
       "text": "守序邪惡怎樣理解規則與他人承擔的代價？閱讀框架原義、具體情境、本版計數侷限與相鄰陣營比較；不把結果當作品格、能力或職業結論。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/6/scoreReading": {
-      "sourceHash": "421706c0cc66564675f122aff80b72307da877ae38e9430bdd7997d3579fd7c8",
-      "text": "本版分別看守序端與善良端的原始次數，每軸12題。各軸0—3次為低端，4次同時保留低端與中立，5—7次為中立，8次同時保留中立與高階，9—12次為高階；秩序軸低／高為混亂／守序，另一軸低／高為邪惡／善良。交叉後顯示1—4份報告。本規則為原創顯示分割槽，不是官方D&D計分、心理閾值、置信區間或人群排名。"
+      "sourceHash": "7f3c7f4944b334f090dfe91299f6d07c55c5c1861ec502abb310192032f83778",
+      "text": "本版分別看守序端與善良端的原始次數，每軸12題。各軸0—3次為低端，4次同時保留低端與中立，5—7次為中立，8次同時保留中立與高端，9—12次為高端；秩序軸低／高為混亂／守序，另一軸低／高為邪惡／善良。交叉後顯示1、2或4份報告。本規則為原創顯示區間，不是官方D&D計分、心理閾值、置信區間或人群排名。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/6/sections/0/title": {
       "sourceHash": "9e85ac7d874a6aedf64b37a1503e311b45d0cfbaceb1a8f6f3f4f3e1651a0e4b",
@@ -8561,7 +8561,7 @@
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/6/sections/3/paragraphs/0": {
       "sourceHash": "61f58335a53e457382a21162c7dc808a6b7bb95be7dcec674ccc9f80cbec30e9",
-      "text": "程式可以提供預期，也可能被用來結束本應繼續的討論。如果自己從安排中獲益，值得額外聽聽受影響者是否真正同意。這裡不是在判斷任何具體事務是否合法，而是在提醒：符合某個流程與充分顧及他人，是需要分別檢查的問題。"
+      "text": "流程可以提供預期，也可能被用來結束本應繼續的討論。如果自己從安排中獲益，值得額外聽聽受影響者是否真正同意。這裡不是在判斷任何具體事務是否合法，而是在提醒：符合某個流程與充分顧及他人，是需要分別檢查的問題。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/6/sections/4/title": {
       "sourceHash": "cdc0b95bc899f39865438ea32ab85666bf57829b1a309bc4b48255ba08fd53b0",
@@ -8581,7 +8581,7 @@
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/6/sections/6/title": {
       "sourceHash": "4af3e0e86a33ca20ab94cb960800aac94e2a5b01014f1f7a38e876832a776947",
-      "text": "一次小嚐試"
+      "text": "一次小嘗試"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/6/sections/6/paragraphs/0": {
       "sourceHash": "92f09451736051ae03581b448dbf7b93e0afc822d523e1e68507409f43735f60",
@@ -8601,7 +8601,7 @@
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/6/sections/8/paragraphs/0": {
       "sourceHash": "e4e5ca3a4dadd821942534fad37ad5d39a2c122b535137214c802d5bdd781219",
-      "text": "本頁以SRD 5.2.1的兩因素九陣營角色框架為參考，題目、計分分割槽與解釋為費馬原創改寫，非官方工具，尚無信度、效度或人群常模。它不測真實道德價值、心理健康、暴力風險、能力或職業適配；不把合理自我照顧、拒絕或界限視為邪惡，也不以名稱免除具體行為的影響。"
+      "text": "本頁以SRD 5.2.1的兩因素九陣營角色框架為參考，題目、計分分區與解釋為費馬原創改寫，非官方工具，尚無信度、效度或人群常模。它不測真實道德價值、心理健康、暴力風險、能力或職業適配；不把合理自我照顧、拒絕或界限視為邪惡，也不以名稱免除具體行為的影響。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/6/sections/8/paragraphs/1": {
       "sourceHash": "d9d3beadd99a8b19b8c945aa23ea2fd91bd135e18b34f07ba7edbec14c467c21",
@@ -8628,8 +8628,8 @@
       "text": "中立邪惡不等於正常自利。本頁區分未經同意的代價與合理界限，說明角色原義、計分侷限和相近結果；完整道德陣營指南免費。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/7/scoreReading": {
-      "sourceHash": "db67cabefc93b73978cb1ec358d70ad3b3d602e767973b6a59049db84afea0e5",
-      "text": "本版分別看守序端與善良端的原始次數，每軸12題。各軸0—3次為低端，4次同時保留低端與中立，5—7次為中立，8次同時保留中立與高階，9—12次為高階；秩序軸低／高為混亂／守序，另一軸低／高為邪惡／善良。交叉後顯示1—4份報告。本規則為原創顯示分割槽，不是官方D&D計分、心理閾值、置信區間或人群排名。"
+      "sourceHash": "896fde58fa0d73a5b8c2a6660e90a17396d35f4d55561d79b58d530c5435ef63",
+      "text": "本版分別看守序端與善良端的原始次數，每軸12題。各軸0—3次為低端，4次同時保留低端與中立，5—7次為中立，8次同時保留中立與高端，9—12次為高端；秩序軸低／高為混亂／守序，另一軸低／高為邪惡／善良。交叉後顯示1、2或4份報告。本規則為原創顯示區間，不是官方D&D計分、心理閾值、置信區間或人群排名。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/7/sections/0/title": {
       "sourceHash": "c3cbf064e56bf230cd22e25f31e19cb4c428d221be2e75a0489fca4647b621ec",
@@ -8644,8 +8644,8 @@
       "text": "本版計分怎樣對應"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/7/sections/1/paragraphs/0": {
-      "sourceHash": "349247f344769d204ba8951144694a470c08cdf0d9f46edafa1e4e05f795ab55",
-      "text": "秩序軸計數處於中間區，另一軸較多選中了把未獲同意的代價留給別人的回應。這是原始次數經過本版顯示規則後的名稱，不是實際人格、動機、危險性或違法行為的認定。邊界結果會完整保留，也沒有壞人百分比。"
+      "sourceHash": "36856da156fc4036eef8f750ba1c3b53091436ea610e14164f6dc57f4d0f54c6",
+      "text": "秩序軸計數處於中間區，另一軸較多選中了把未獲同意的代價留給別人的回應。這是原始次數經過本版顯示規則後的名稱，不是實際人格、動機、危險性或違法行為的認定。邊界結果會完整保留，也沒有品格分數。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/7/sections/2/title": {
       "sourceHash": "145f08726c0a387472b986ddafd9b1dc32f11de0785995a28312efd59a128f4d",
@@ -8677,11 +8677,11 @@
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/7/sections/5/paragraphs/0": {
       "sourceHash": "922a100b98dcc7e4a54e6b8b37d5956740ef858921dc000d37b600021e2de9f5",
-      "text": "守序邪惡與混亂邪惡在本版秩序計數上更靠兩端，絕對中立在另一軸更居中。這裡不是從較輕到較重的傷害排名。現實影響取決於具體行動與處境，不由兩個數字、一箇中間位置或一個令人不舒服的名稱決定。"
+      "text": "守序邪惡與混亂邪惡在本版秩序計數上更靠兩端，絕對中立在另一軸更居中。這裡不是從較輕到較重的傷害排名。現實影響取決於具體行動與處境，不由兩個數字、一個中間位置或一個令人不舒服的名稱決定。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/7/sections/6/title": {
       "sourceHash": "712aa20773e134a53b3cbc821e6eaf7cfc165cf570f4ed7e8b5291e8ea7d8b63",
-      "text": "一次小嚐試"
+      "text": "一次小嘗試"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/7/sections/6/paragraphs/0": {
       "sourceHash": "80e0ef8087d754042562d43e9662822e79c82cae970083ff8c05abda89f3737d",
@@ -8701,7 +8701,7 @@
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/7/sections/8/paragraphs/0": {
       "sourceHash": "4ed9e13b692158ce8f6ded2dc767cdd39d1c378a0cd3fa31860ff1a12266eeda",
-      "text": "本頁以SRD 5.2.1的兩因素九陣營角色框架為參考，題目、計分分割槽與解釋為費馬原創改寫，非官方工具，尚無信度、效度或人群常模。它不測真實道德價值、心理健康、暴力風險、能力或職業適配；不把合理自我照顧、拒絕或界限視為邪惡，也不以名稱免除具體行為的影響。"
+      "text": "本頁以SRD 5.2.1的兩因素九陣營角色框架為參考，題目、計分分區與解釋為費馬原創改寫，非官方工具，尚無信度、效度或人群常模。它不測真實道德價值、心理健康、暴力風險、能力或職業適配；不把合理自我照顧、拒絕或界限視為邪惡，也不以名稱免除具體行為的影響。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/7/sections/8/paragraphs/1": {
       "sourceHash": "eb3a1c288e75565b23af12b800b61be19d46bf96ed1d23faae1fe75ec6b20e8b",
@@ -8728,8 +8728,8 @@
       "text": "混亂邪惡是遊戲中的極端陣營，本測試不評估暴力或危險。閱讀角色定義、本版計數能與不能說明什麼，以及相鄰結果；完整解釋免費。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/8/scoreReading": {
-      "sourceHash": "6dff5058173aea78466a9e9aed4a6f9a66a904ac71231c494988f4ba356ea51e",
-      "text": "本版分別看守序端與善良端的原始次數，每軸12題。各軸0—3次為低端，4次同時保留低端與中立，5—7次為中立，8次同時保留中立與高階，9—12次為高階；秩序軸低／高為混亂／守序，另一軸低／高為邪惡／善良。交叉後顯示1—4份報告。本規則為原創顯示分割槽，不是官方D&D計分、心理閾值、置信區間或人群排名。"
+      "sourceHash": "18198b8011a5c9d92f669572a8428bf9a5fe658afed340cdb78d67b1b7a4b76a",
+      "text": "本版分別看守序端與善良端的原始次數，每軸12題。各軸0—3次為低端，4次同時保留低端與中立，5—7次為中立，8次同時保留中立與高端，9—12次為高端；秩序軸低／高為混亂／守序，另一軸低／高為邪惡／善良。交叉後顯示1、2或4份報告。本規則為原創顯示區間，不是官方D&D計分、心理閾值、置信區間或人群排名。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/8/sections/0/title": {
       "sourceHash": "eed46ffbf66de26fd76cb47883cf285e00c2825fcdb0d39d6d979bd8a4a9bb21",
@@ -8781,7 +8781,7 @@
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/8/sections/6/title": {
       "sourceHash": "59ce8103c5a2daa84752eb74d6acd6c08df7fc91b1008ce9351c4ce88b5f4097",
-      "text": "一次小嚐試"
+      "text": "一次小嘗試"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/8/sections/6/paragraphs/0": {
       "sourceHash": "06324b7a14ad2586692d305fce72b1e74926d78f07466d1e3cd98eedb41a21a1",
@@ -8801,7 +8801,7 @@
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/8/sections/8/paragraphs/0": {
       "sourceHash": "77fe6ab36c12a5f40e4ace543b81a729e6ad9f4b1afe1c3d9a384dcc06e03797",
-      "text": "本頁以SRD 5.2.1的兩因素九陣營角色框架為參考，題目、計分分割槽與解釋為費馬原創改寫，非官方工具，尚無信度、效度或人群常模。它不測真實道德價值、心理健康、暴力風險、能力或職業適配；不把合理自我照顧、拒絕或界限視為邪惡，也不以名稱免除具體行為的影響。"
+      "text": "本頁以SRD 5.2.1的兩因素九陣營角色框架為參考，題目、計分分區與解釋為費馬原創改寫，非官方工具，尚無信度、效度或人群常模。它不測真實道德價值、心理健康、暴力風險、能力或職業適配；不把合理自我照顧、拒絕或界限視為邪惡，也不以名稱免除具體行為的影響。"
     },
     "lib/questionnaires/data/moral-alignment.json/profiles/8/sections/8/paragraphs/1": {
       "sourceHash": "5d82cae87724c6ad4f30c735d01e7506edfb5d3cc1202ca642f7cc126d49a7e9",
@@ -8825,7 +8825,7 @@
     },
     "lib/questionnaires/data/moral-alignment.json/guide/0/paragraphs/0": {
       "sourceHash": "d43242b7fe6cc9aab1a1c301b5b1fdc7a889c2677fc0c202613b3a5099a80f31",
-      "text": "秩序軸有12題，每題在守序（Lawful）與混亂（Chaotic）之間選擇；另一軸有12題，每題在善良（Good）與邪惡（Evil）之間選擇。選中一端即為該端加1次，另一端不加分。四個端點各在12題中出現，A、B位置各6次。每題隻影響所屬一軸，不同時給兩軸加分。"
+      "text": "秩序軸有12題，每題在守序（Lawful）與混亂（Chaotic）之間選擇；另一軸有12題，每題在善良（Good）與邪惡（Evil）之間選擇。選中一端即為該端加1次，另一端不加分。四個端點各在12題中出現，A、B位置各6次。每題只影響所屬一軸，不同時給兩軸加分。"
     },
     "lib/questionnaires/data/moral-alignment.json/guide/0/paragraphs/1": {
       "sourceHash": "dde1ac2eb2f97ef7164b03924e439e118150fb2ee21e8ad504d01cf3cb931df1",
@@ -8833,15 +8833,15 @@
     },
     "lib/questionnaires/data/moral-alignment.json/guide/1/title": {
       "sourceHash": "a332108cc9a6c5c0a47e6192bef72ac2e350c37740e7aef74f1b7db8d2ae4d35",
-      "text": "九宮格分割槽與4／8次邊界"
+      "text": "九宮格分區與4／8次邊界"
     },
     "lib/questionnaires/data/moral-alignment.json/guide/1/paragraphs/0": {
       "sourceHash": "0980e94d06a088573767ef7af93bdbda087d40076892dfcfb80b4b03af997457",
-      "text": "每軸以守序端或善良端的次數定位：0—3次為低端，4次同時保留低端與中立，5—7次為中立，8次同時保留中立與高階，9—12次為高階。秩序軸的低／高階分別為混亂／守序，另一軸為邪惡／善良。兩個軸的分割槽交叉，顯示1、2或4份完整報告。"
+      "text": "每軸以守序端或善良端的次數定位：0—3次為低端，4次同時保留低端與中立，5—7次為中立，8次同時保留中立與高階，9—12次為高階。秩序軸的低／高階分別為混亂／守序，另一軸為邪惡／善良。兩個軸的分區交叉，顯示1、2或4份完整報告。"
     },
     "lib/questionnaires/data/moral-alignment.json/guide/1/paragraphs/1": {
       "sourceHash": "e9c1fbaf90585f0825d5a9e4840f2cb5449c0b5ceaac690606ea77c3f0f9843b",
-      "text": "分割槽與相鄰保留規則是本版編輯約定，不來自D&D官方測試，也不是心理測量閾值、置信區間或人群常模。4次與8次保留相鄰結果，是為了明示分類邊界；不表示系統估計你有某個機率屬於該陣營。沒有隨機抽取、按結果名單破同分或付費解鎖唯一答案。"
+      "text": "分區與相鄰保留規則是本版編輯約定，不來自D&D官方測試，也不是心理測量閾值、置信區間或人群常模。4次與8次保留相鄰結果，是為了明示分類邊界；不表示系統估計你有某個機率屬於該陣營。沒有隨機抽取、按結果名單破同分或付費解鎖唯一答案。"
     },
     "lib/questionnaires/data/moral-alignment.json/guide/2/title": {
       "sourceHash": "b4dae7a92f2b0ab49a52bc3ba93511fceef45c0f9c9607805442fd22e69c0cc9",
@@ -8852,8 +8852,8 @@
       "text": "例一：守序6、混亂6，善良6、邪惡6。兩軸都落在5—7次的中立區，得到絕對中立（True Neutral）。這表示本次計數的位置，不是“道德水平一般”、各方面完美平衡或對一切沒有立場。兩個人可能因選擇了不同題目而得到相同計數。"
     },
     "lib/questionnaires/data/moral-alignment.json/guide/2/paragraphs/1": {
-      "sourceHash": "76f82a292f5cca07a2fff101e99c29af86ebd7c857da875033aa4e9a599286e4",
-      "text": "例二：守序8、混亂4，善良4、邪惡8。秩序軸保留中立與守序，另一軸保留邪惡與中立，交叉得到絕對中立、守序中立、中立邪惡和守序邪惡四份報告。請同時閱讀，並回到具體題目核對；不需要再作答來消除這些邊界匹配。"
+      "sourceHash": "4d084212807586d35c0379c0cf45a92eb332deb8d3682fe04e61ec91219dd11b",
+      "text": "例二：守序8、混亂4，善良4、邪惡8。秩序軸保留中立與守序，另一軸保留邪惡與中立，交叉得到絕對中立、守序中立、中立邪惡和守序邪惡四份報告。請同時閱讀，並回到具體題目核對；不需要再作答來消除這些邊界匹配。 守序固定 8 次，善良從 3 次變成 4 次，再到 5 次，結果從兩格變成四格，再回到兩格。起初是守序邪惡與中立邪惡，最後是守序中立與絕對中立。"
     },
     "lib/questionnaires/data/moral-alignment.json/guide/3/title": {
       "sourceHash": "4c328b5e508e670c3feb46b93fccc806cc01c2318a5a2857781c990bda72e2fa",
@@ -8861,7 +8861,7 @@
     },
     "lib/questionnaires/data/moral-alignment.json/guide/3/paragraphs/0": {
       "sourceHash": "30e2bd0d1c54f46a27910df31864dc43b707a93fdce6658ec5cbe7ae6a805258",
-      "text": "守序關注一致準則，混亂關注自主判斷；這不等於“聽話的人”與“失控的人”。善良與邪惡是沿用的角色術語，本版相關選項比較顧及他人與容許他人承擔未獲同意的代價。兩軸分別閱讀：遵守程式不能自動證明顧及他人，自主改變辦法也不能自動證明會傷害別人。"
+      "text": "守序關注一致準則，混亂關注自主判斷；這不等於“聽話的人”與“失控的人”。善良與邪惡是沿用的角色術語，本版相關選項比較顧及他人與容許他人承擔未獲同意的代價。兩軸分別閱讀：遵守流程不能自動證明顧及他人，自主改變辦法也不能自動證明會傷害別人。"
     },
     "lib/questionnaires/data/moral-alignment.json/guide/3/paragraphs/1": {
       "sourceHash": "d72900c5cf68d8afb0a595332a416da99781170b2eeab42aae236e8caf64ca47",
@@ -8897,7 +8897,7 @@
     },
     "lib/questionnaires/data/moral-alignment.json/guide/6/paragraphs/0": {
       "sourceHash": "50508a23ab103c71ec4934476b077fa010c61f94fbcacb8756376330d67d3e59",
-      "text": "角色框架的出版來源回答“九宮格是什麼意思”，計分程式碼回答“選擇怎樣對映到格子”；它們都不能單獨回答“能否測出真實道德品質”。本版24題尚未建立信度、效度與常模，也沒有行為預測或跨語言測量等值的研究。中英文使用相同題目結構與計數規則，不代表已經證明兩種語言的心理測量等值。"
+      "text": "角色框架的出版來源回答“九宮格是什麼意思”，計分流程碼回答“選擇怎樣對映到格子”；它們都不能單獨回答“能否測出真實道德品質”。本版24題尚未建立信度、效度與常模，也沒有行為預測或跨語言測量等值的研究。中英文使用相同題目結構與計數規則，不代表已經證明兩種語言的心理測量等值。"
     },
     "lib/questionnaires/data/moral-alignment.json/guide/6/paragraphs/1": {
       "sourceHash": "c9cea8bd53d74f81d24ff2a3c0a60dc643baee8c6a7c682df4e6da31fb6eae50",
@@ -8921,7 +8921,7 @@
     },
     "lib/questionnaires/data/moral-alignment.json/guide/8/paragraphs/0": {
       "sourceHash": "70a6729fe29fe9c9f1f29e5a1a41bedfc1c788ec1c522cd33ae48489e747fb1e",
-      "text": "框架依據SRD 5.2.1，九種陣營按兩因素組合；本版24題、顯示分割槽和解釋是費馬原創改寫，不是官方D&D人格工具，不復制競品題庫或以名人配型證明結果。許可與版本來源見文末。[1][2][3]"
+      "text": "框架依據SRD 5.2.1，九種陣營按兩因素組合；本版24題、顯示分區和解釋是費馬原創改寫，不是官方D&D人格工具，不復制競品題庫或以名人配型證明結果。許可與版本來源見文末。[1][2][3]"
     },
     "lib/questionnaires/data/moral-alignment.json/guide/8/paragraphs/1": {
       "sourceHash": "60e97741866c41c8c853118cf1e5dfb67ed28a9a17526155f86e3f46b55b08d5",
@@ -8933,7 +8933,7 @@
     },
     "lib/questionnaires/data/moral-alignment.json/guide/9/paragraphs/0": {
       "sourceHash": "8246d1d5cff881050ed010f53bec98ebe912149d784d0fead4b76ce5e3452a4b",
-      "text": "題目、演算法分割槽與解釋為費馬原創改寫，非官方問卷；授權宣告按原文保留：This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode."
+      "text": "題目、演算法分區與解釋為費馬原創改寫，非官方問卷；授權宣告按原文保留：This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode."
     },
     "lib/questionnaires/data/moral-alignment.json/faq/0/question": {
       "sourceHash": "0c6ef8c6882b8259ecaec1727aec2ca0859bd3794d7753827f07f1d8523d8c7c",
@@ -8957,7 +8957,7 @@
     },
     "lib/questionnaires/data/moral-alignment.json/faq/2/answer": {
       "sourceHash": "d4ba1bdc2aad9ecd257a8debbe7bc72971072f87d5e528fdb4834a80870703f8",
-      "text": "兩組各12題，每題只給所屬一軸中選中的一端加1次。守序＋混亂＝12，善良＋邪惡＝12；分別按公開分割槽定位，再交叉顯示陣營。不計算道德總分、百分位、稀有度或超過多少人。"
+      "text": "兩組各12題，每題只給所屬一軸中選中的一端加1次。守序＋混亂＝12，善良＋邪惡＝12；分別按公開分區定位，再交叉顯示陣營。不計算道德總分、百分位、稀有度或超過多少人。"
     },
     "lib/questionnaires/data/moral-alignment.json/faq/3/question": {
       "sourceHash": "016864602c374c05978deee50c853bca7a16ae49eb42baf88e2a2699ed89195e",
@@ -8973,7 +8973,7 @@
     },
     "lib/questionnaires/data/moral-alignment.json/faq/4/answer": {
       "sourceHash": "dd969490ed8d3dad1d4d24d15ee667d088f408ad4ed9221af5afe7d4c49cf643",
-      "text": "不能這樣推斷。本版兩軸處於中間分割槽時顯示絕對中立；例如兩軸都6比6。中間計數可能由許多不同選擇形成，不等於沒有立場、完美平衡或人群平均水平。SRD把中央陣營稱Neutral，True Neutral是常見別稱。[1]"
+      "text": "不能這樣推斷。本版兩軸處於中間分區時顯示絕對中立；例如兩軸都6比6。中間計數可能由許多不同選擇形成，不等於沒有立場、完美平衡或人群平均水平。SRD把中央陣營稱Neutral，True Neutral是常見別稱。[1]"
     },
     "lib/questionnaires/data/moral-alignment.json/faq/5/question": {
       "sourceHash": "cfba15b49cb6919fa33f457ab0c2a543d7f4dbc614b3bd9fcddc62442b6bd875",
@@ -8989,7 +8989,7 @@
     },
     "lib/questionnaires/data/moral-alignment.json/faq/6/answer": {
       "sourceHash": "ba32bd5bc089c39364232093ebddc6e96155b24f5bcd70d7c8db0d307d2f6481",
-      "text": "這是依據SRD 5.2.1改寫的非官方娛樂問卷。24題、分割槽與報告尚無對應信度、效度或常模研究。公式透明、來源可查與許可合規各有作用，但都不能代替本題本的心理測量研究。"
+      "text": "這是依據SRD 5.2.1改寫的非官方娛樂問卷。24題、分區與報告尚無對應信度、效度或常模研究。公式透明、來源可查與許可合規各有作用，但都不能代替本題本的心理測量研究。"
     },
     "lib/questionnaires/data/moral-alignment.json/faq/7/question": {
       "sourceHash": "0a69c7188a107bdf77869c8e1f2e2e6cab4437bcd0dcc4e0bc400b03bfbb4250",
@@ -9005,7 +9005,7 @@
     },
     "lib/questionnaires/data/moral-alignment.json/faq/8/answer": {
       "sourceHash": "b5346edddb4d62bb011b6d137545237549a8a8ad9681c70ae291f28685abb2e9",
-      "text": "按近期相似情境，選更可能首先採取的一項，不選“為了得到某個陣營”的答案。若確實無法比較，可以停止；未答完24題不會生成陣營。問卷沒有中立選項，但中立結果由兩軸計數分割槽產生，不需要刻意找折中答案。"
+      "text": "按近期相似情境，選更可能首先採取的一項，不選“為了得到某個陣營”的答案。若確實無法比較，可以停止；未答完24題不會生成陣營。問卷沒有中立選項，但中立結果由兩軸計數分區產生，不需要刻意找折中答案。"
     },
     "lib/questionnaires/data/moral-alignment.json/faq/9/question": {
       "sourceHash": "d481f745f4cc9748d4b5e0b5a20acd450c7b751373487f1d961e2ae45dbd26f0",
@@ -9116,8 +9116,8 @@
       "text": "與相鄰報告一起顯示時怎樣讀"
     },
     "lib/questionnaires/result-content/moral-alignment.json/lawful-neutral/1/paragraphs/0": {
-      "sourceHash": "902a3c482fc0e8834ff08a044c35fd9b264ef82c862264403286bdcfd6f3dd20",
-      "text": "若與守序善良或守序邪惡同時顯示，差別來自另一軸進入顯示邊界，不能把三份解釋排成可靠程度。若與絕對中立同時顯示，回看秩序軸的具體題目。中立區不是人群平均，也不表示沒有感情或永遠會採取折中方案。"
+      "sourceHash": "28bfb87e1f20118ff3e6feb0ea5576acc3cea20bcd9f46f65c438a0ec72a3fd6",
+      "text": "若與守序善良或守序邪惡同時顯示，差別來自另一軸進入顯示邊界，不能據此判斷哪一種解釋更可靠。若與絕對中立同時顯示，回看秩序軸的具體題目。中立區不是人群平均，也不表示沒有感情或永遠會採取折中方案。"
     },
     "lib/questionnaires/result-content/moral-alignment.json/lawful-neutral/2/title": {
       "sourceHash": "6615122360004babd29906803150a48c0c7ccb1ffb67a3c90336442821ba3389",

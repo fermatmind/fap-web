@@ -1685,7 +1685,7 @@ if (slug === "my-hero-academia-character-quiz") return (zh ? "我的英雄学院
 if (slug === "hazbin-hotel-character-quiz") return (zh ? "地狱客栈测试结果：六位角色的七节完整指南" : "Hazbin Hotel quiz results: six complete seven-section character guides");
 if (slug === "ginny-and-georgia-character-quiz") return (zh ? "金妮与乔治娅测试结果：五位角色的八节完整指南" : "Ginny & Georgia quiz results: five full eight-section character guides");
 if (slug === "next-life") return (zh ? "来世之路测试结果：六条路径与完整指南" : "Next Life Quiz results: six imagined paths and full guides");
-if (slug === "dark-triad") return (zh ? "黑暗三角测试结果：三份完整九节指南" : "Dark Triad Test results: three complete nine-section guides");
+if (slug === "dark-triad") return (zh ? "黑暗三角测试结果：三份完整指南" : "Dark Triad Test results: three complete guides");
 if (slug === "moral-dilemma-test") return (zh ? "道德困境测试结果：五份完整伦理提问指南" : "Moral Dilemma Test results: five complete ethical-inquiry guides");
 if (slug === "egogram") return (zh ? "自我状态图结果：五份完整九节指南" : "Egogram results: five complete nine-section guides");
 if (slug === "social-intelligence-test") return (zh ? "社交智能测试结果：完整连续读法与九节指南" : "Social Intelligence Test results — Read the full continuum in the nine-section guide");

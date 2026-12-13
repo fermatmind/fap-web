@@ -69,8 +69,8 @@ export const darkTriadLandingSections: QuestionnaireSection[] = [
         "en": "All eighteen items are directly keyed without reversal. Recognition ratings of 1, 2, 2, 2 and two unscored responses give a sum of 7 across four ratings: 7÷4=1.75. Impact-distance ratings of 1, 1, 1, 2, 2, 3 give 10÷6≈1.67. Reports divide by the actual rated-item count and display two decimals rather than reconstructing a one-decimal approximation."
       },
       {
-        "zh": "信息与影响组若只有4、4、4三条数值，另三条不愿回答，虽然数值相加为12，仍不足四条，因此不显示个人均分；另外两组不受影响。四条有效时原始和范围4—20，五条为5—25，六条为6—30。缺答不补零，不把不同分母的总和直接比较；三份九节完整指南始终可读，包括全部不愿回答的情况。",
-        "en": "If the influence group has only three numerical ratings of 4 and three unscored responses, their sum is 12 but the four-rating minimum is unmet, so no personal mean is displayed. The other groups are unaffected. Possible sums are 4–20 for four ratings, 5–25 for five and 6–30 for six. Missing answers are not filled with zero, and sums with different denominators are not directly comparable. All three nine-section guides remain available, including after an entirely unscored attempt."
+        "zh": "信息与影响组若只有4、4、4三条数值，另三条不愿回答，虽然数值相加为12，仍不足四条，因此不显示个人均分；另外两组不受影响。四条有效时原始和范围4—20，五条为5—25，六条为6—30。缺答不补零，不把不同分母的总和直接比较；三份完整指南始终可读，包括全部不愿回答的情况。",
+        "en": "If the influence group has only three numerical ratings of 4 and three unscored responses, their sum is 12 but the four-rating minimum is unmet, so no personal mean is displayed. The other groups are unaffected. Possible sums are 4–20 for four ratings, 5–25 for five and 6–30 for six. Missing answers are not filled with zero, and sums with different denominators are not directly comparable. All three guides remain available, including after an entirely unscored attempt."
       }
     ]
   },
@@ -164,8 +164,8 @@ export const darkTriadLandingFaq: Questionnaire["faq"] = [
       "en": "Does rating only three items in one group affect the others?"
     },
     "answer": {
-      "zh": "该组保留资料不足，不显示个人均分；达到至少四条的其他组各自显示，三份九节完整指南全部保留。",
-      "en": "That group retains insufficient information without a personal mean. Other groups with at least four ratings still display, and all three nine-section guides remain available."
+      "zh": "该组保留资料不足，不显示个人均分；达到至少四条的其他组各自显示，三份完整指南全部保留。",
+      "en": "That group retains insufficient information without a personal mean. Other groups with at least four ratings still display, and all three guides remain available."
     }
   },
   {

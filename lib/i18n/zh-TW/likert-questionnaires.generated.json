@@ -40,9 +40,9 @@
     "lib/questionnaires/jung56Content.json": "067da9df17fd1cb3a741765bdfbfff5e090fd23959b209d33e3015b5b802a2c2",
     "lib/questionnaires/result-content/jung56-readings.json": "5b04336a097c75403a345a01c2b0e2970a710577a850fdd66df6a55d454e895e",
     "components/questionnaires/CognitiveFunctionsLandingEditorial.ts": "245f73e80fcc995837b82b76bfb46c353cf8bbc2024776b9cb4563631c22bab3",
-    "lib/questionnaires/data/dark-triad.json": "b894d69ab8a6b8f40a3a99162f253ce4e4ff5403c05a431dd80f7b382779a9b3",
+    "lib/questionnaires/data/dark-triad.json": "3801754d03cede2d0f946c9539546f715387bce53c4af36d72d2462a7bbe8d6a",
     "lib/questionnaires/result-content/dark-triad.json": "25c26bc32261e4e9a95bab517f36aced3ae3782362538103d822050c26568e57",
-    "components/questionnaires/DarkTriadLandingEditorial.ts": "c78a1dc56e63ba65a51f3a71714359618937618bcca20a1b3a00db5ab6aeaff7",
+    "components/questionnaires/DarkTriadLandingEditorial.ts": "2daaf82ee6bf279b95f8bf0350a333131c205210fcd9d513f254c51052052f9e",
     "lib/questionnaires/data/dark-tetrad-sd4.json": "a1e1db7f491f0d87bdf9e9909f9284bcc848bdb0cc8f98d3f5817a32f04ba04f",
     "lib/questionnaires/result-content/dark-tetrad-sd4.json": "da06310ec91c98f37d8c474376991ae34793f56bc38b18cd35da217f99f91d8c",
     "components/questionnaires/Sd4LandingEditorial.ts": "c70c5fb7bf01f4df855db469a56451c8d26fe909c0f44d296ddd94dc81cfd756",
@@ -92,9 +92,9 @@
     "components/questionnaires/LearningLandingEditorial.ts": "9f2e25ba96927b06c48cb1f139c4138c2a64e127497e72ad7e24e37e0259dde5",
     "lib/questionnaires/data/multiple-intelligences.json": "708eb612602a50222b3d1c78d2750f69d4d131719bc7a10a390e232e291ee619",
     "lib/questionnaires/result-content/multiple-intelligences.json": "29859a68990be38d7bf03576fca2213bdda941d1e7f625bb90c55439360aeea2",
-    "lib/questionnaires/data/hsp-sensitivity-quiz.json": "fb99e0867a828f7a1cdba61347d8e28c097b5425c5eb2312f0e22febd81bb8b1",
-    "lib/questionnaires/result-content/hsp-sensitivity-quiz.json": "a9b46474e2e5b7441575f287e2de94f8444da5c8df13847667af321cb36994e6",
-    "components/questionnaires/HspLandingEditorial.ts": "3e7c6107575a99c1a8b577c285849e7b8c8157ecada3980e2043e565408dca37",
+    "lib/questionnaires/data/hsp-sensitivity-quiz.json": "cff871d4802c662beec1cc9dd270812a8fba09d100cac7ade72fb072b1575951",
+    "lib/questionnaires/result-content/hsp-sensitivity-quiz.json": "aabd29a38f7d7903e353a21c3aeb4fe2ce5c571019864dda0aa1c402b84ca337",
+    "components/questionnaires/HspLandingEditorial.ts": "4a4db0ab87958c672b5f4d74ea3a87a3393eabaf27bc873e0a890511ddd4474e",
     "lib/questionnaires/data/people-pleaser.json": "5da23583d4c13015838ffcd061db50e345acc5601754ebf0ee14e3d8617134f9",
     "lib/questionnaires/result-content/people-pleaser.json": "3aa941cd64aa04bb3f82bb6128cbf4d714e8822d0484de15f688b5c389ed3342",
     "components/questionnaires/PeoplePleaserLandingEditorial.ts": "2f83a1d7183b0bd1a04f83668f1bc7de03b9d37114d0a8bbc903887a2e580a6a",
@@ -21837,7 +21837,7 @@
       "text": "黑暗三角測試：18題原創主題自評、三組分數與完整解讀"
     },
     "lib/questionnaires/data/dark-triad.json/introduction": {
-      "sourceHash": "de683a4cac2664537ac04124de6dbcd335306c16eac26decc9fbedf9ea57c8d8",
+      "sourceHash": "157eec7bcff7782a765ae485b2e117bc3c4f29ae7cdc319485f4e38817906b02",
       "text": "面對質疑、提出請求或處理行為影響時，你怎樣回應？這份黑暗三角測試以18條原創陳述，回顧近三個月對地位、認可和形象的注意，達成目標時的資訊與影響方式，以及面對他人感受和行為影響時的距離。三組分別顯示原始和、有效條數及符合度均分，三份完整指南均可閱讀。本版提供主題自我觀察，不把三組直接命名為研究量表的自戀、馬基雅維利主義和精神病態分數。"
     },
     "lib/questionnaires/data/dark-triad.json/instructions": {
@@ -22397,7 +22397,7 @@
       "text": "六條至少四條有效，三組不排名"
     },
     "lib/questionnaires/data/dark-triad.json/profiles/0/sections/1/paragraphs/0": {
-      "sourceHash": "a405d7f22bafa2377b9ee79459269124bb5815dcccc0dbfa633144db121e4a5f",
+      "sourceHash": "08ad8faf2dc221f6e999556a3e93a1574cf4e76333f5a77b1ace467572dfbc86",
       "text": "本版18條，三組各六條，全部同向，0反向。每條先選擇1—5符合度或“我不想回答這題”，全18次選擇才結束。每組至少四條數值有效，才顯示實際有效數、原始和及未舍入總和除有效數的兩位小數均分；四條、五條、六條的原始和範圍分別4—20、5—25、6—30，不用六作統一分母，也不比較不同條數的總和。3表示不確定或視情況，數值有效但不是穩定中立頻率；不願回答排除，不補0或3。少於四條只讓該組不足，其他組獨立保留，三份完整說明始終可讀。不加總、不派最高型、不設高低閾值或風險等級；均分不證明類別等距、組間可比或可靠變化。"
     },
     "lib/questionnaires/data/dark-triad.json/profiles/0/sections/2/title": {
@@ -22413,8 +22413,8 @@
       "text": "展示、認可需要與實際能力不能互推"
     },
     "lib/questionnaires/data/dark-triad.json/profiles/0/sections/3/paragraphs/0": {
-      "sourceHash": "8e6c902ba4831f44dc8eeb8f6dc0fb750e4b1a9e700af730eb02ca62e82ed6b4",
-      "text": "願意展示成果、爭取合理署名或說明被誤解的情況，不自動符合每一條。關鍵在原句所說的比較、話題轉回、隱藏不確定或優先順序，不能把合理說明刪成缺點。反過來，認可某條也不認證領導力、魅力、雄心或承受批評的能力。本站沒有觀察任務表現，也不依據研究名稱把成績解釋為臨床自戀、穩定特質或人格障礙。它更不能判斷你是好人或壞人，或作為他人應否信任你的依據。"
+      "sourceHash": "9fabd5324b3db1aa92eb08aa4770ec517f5364c16a19af1d5bf324194bd18e59",
+      "text": "願意展示成果、爭取合理署名或說明被誤解的情況，不自動符合每一條。關鍵在原句所說的比較、話題轉回、隱藏不確定或優先順序，不能把合理說明誤解為缺點。反過來，認可某條也不認證領導力、魅力、雄心或承受批評的能力。本站沒有觀察任務表現，也不依據研究名稱把成績解釋為臨床自戀、穩定特質或人格障礙。它更不能判斷你是好人或壞人，或作為他人應否信任你的依據。"
     },
     "lib/questionnaires/data/dark-triad.json/profiles/0/sections/4/title": {
       "sourceHash": "f2722b6e58a0e893c4ed8415078422f5406dbdd0fb9385d9ce2fbda4cbfd6fc9",
@@ -22429,8 +22429,8 @@
       "text": "反例：在意認可仍可完整說明事實"
     },
     "lib/questionnaires/data/dark-triad.json/profiles/0/sections/5/paragraphs/0": {
-      "sourceHash": "747f2cc609a62aa413f0ed83e5bc7247a7a4024455bcb8c386ad9854261aea86",
-      "text": "一個人很希望努力被看見，仍可以完整列出他人貢獻、說明未知並做好不顯眼的後續。另一個人很少公開展示，也可能在某次互動中忽略事實。外向、安靜、喜歡被誇或不喜歡聚光燈，都不直接決定這六條怎樣回答。這個反例幫助區分需要認可與具體做法，不是在要求你壓低分數以顯得謙遜。頁面不通過與影響方式、情感距離兩組的高低比較來給你定主型，也不把三組當人格的拼圖份額。"
+      "sourceHash": "ab5c0efd2b298de2e13ba9ab1726b46f306eedfffeea624c987558e68e09cbf3",
+      "text": "一個人很希望努力被看見，仍可以完整列出他人貢獻、說明未知並做好不顯眼的後續。另一個人很少公開展示，也可能在某次互動中忽略事實。外向、安靜、喜歡被誇或不喜歡聚光燈，都不直接決定這六條怎樣回答。這個反例幫助區分需要認可與具體做法，不是在要求你壓低分數以顯得謙遜。頁面不通過與影響方式、影響距離兩組的高低比較來給你定主型，也不把三組當人格的拼圖份額。"
     },
     "lib/questionnaires/data/dark-triad.json/profiles/0/sections/6/title": {
       "sourceHash": "07d10060752e001361e84eee3e5955778adaf358118045ab6dba61d957c7caef",
@@ -22453,8 +22453,8 @@
       "text": "只留當前頁面記憶體，全文免費"
     },
     "lib/questionnaires/data/dark-triad.json/profiles/0/sections/8/paragraphs/0": {
-      "sourceHash": "510c9a738edda43c86a281b7106a01f63322c0febae9c56c9cadef0b9d235def",
-      "text": "本測試按敏感主題保護作答隱私。答案與個人結果只在當前頁面記憶體，不寫瀏覽器儲存、不上傳答卷或傳送測試流程統計，不提供個人結果分享。重新整理、切換語言或離開後不能恢復；作答中可回上題修改，退出或重測清除。公開全文與私人作答無關，三份完整說明免費，不需郵箱、付費或另一測評解鎖，也不要求把真實衝突、姓名或他人情況輸入網站。僅回答本人過去三個月，不代伴侶、同事或任何人作答。你可以讀完結束；這些說明不能作招聘、關係篩選、醫療、司法、安保或學校評價，不從低均分證明安全，也不從高均分預測傷害。"
+      "sourceHash": "fed7a243e62f3f77a1c627cfd8643ca29e4e4625c3efa1124d621871997a4d45",
+      "text": "本測試按敏感主題保護作答隱私。答案與個人結果只在當前頁面記憶體，不寫瀏覽器儲存、不上傳作答內容，也不提供個人結果分享。匿名動作統計預設關閉。只有在這一頁勾選同意、允許全站分析且統計服務可用時，才可能記錄開始或完成等動作，不含答案或結果內容。重新整理、切換語言或離開後不能恢復；作答中可回上題修改，退出或重測清除。公開全文與私人作答無關，三份完整說明免費，不需郵箱、付費或另一測評解鎖，也不要求把真實衝突、姓名或他人情況輸入網站。僅回答本人過去三個月，不代伴侶、同事或任何人作答。你可以讀完結束；這些說明不能作招聘、關係篩選、醫療、司法、安保或學校評價，不從低均分證明安全，也不從高均分預測傷害。"
     },
     "lib/questionnaires/data/dark-triad.json/profiles/1/title": {
       "sourceHash": "152421a81dee545d05baa529f4011dfb85e3fce8711f0a2be0cda77609f3044e",
@@ -22493,7 +22493,7 @@
       "text": "六條至少四條有效，三組不排名"
     },
     "lib/questionnaires/data/dark-triad.json/profiles/1/sections/1/paragraphs/0": {
-      "sourceHash": "d077cd74c4016e17ae6990d3edbb70b9acb24b5b74319cc2cb7e0415c3a2c7da",
+      "sourceHash": "205eb83e39d0cb531792e2c7b5b27fb85ffaf9ce93e498b7c52541dc4446afb5",
       "text": "本版18條，三組各六條，全部同向，0反向。每條先選擇1—5符合度或“我不想回答這題”，全18次選擇才結束。每組至少四條數值有效，才顯示實際有效數、原始和及未舍入總和除有效數的兩位小數均分；四條、五條、六條的原始和範圍分別4—20、5—25、6—30，不用六作統一分母，也不比較不同條數的總和。3表示不確定或視情況，數值有效但不是穩定中立頻率；不願回答排除，不補0或3。少於四條只讓該組不足，其他組獨立保留，三份完整說明始終可讀。不加總、不派最高型、不設高低閾值或風險等級；均分不證明類別等距、組間可比或可靠變化。"
     },
     "lib/questionnaires/data/dark-triad.json/profiles/1/sections/2/title": {
@@ -22501,8 +22501,8 @@
       "text": "符合度提示回顧什麼"
     },
     "lib/questionnaires/data/dark-triad.json/profiles/1/sections/2/paragraphs/0": {
-      "sourceHash": "7a4934b32bbec587884d18a480567fb07aa3f70168f3870103f15b2acc310c1b",
-      "text": "較多符合時，可以逐條看資訊、說明時點、時間壓力和拒絕空間，而不是把均分叫作操控程度。題目本身有較明顯的社會讚許影響，自報低也不證明每次溝通都充分知情。較少符合不能認證誠實或他人絕對自願，較多符合也不證明策略有效或取得成功。3保留不確定或視情況，不把它解釋為中等馬基雅維利主義。若只有四條有效，均分只描述那四條，不能當其餘兩條已知，更不能從另外兩組補推。"
+      "sourceHash": "4198516e20d1b3557b7cb3da40d1b65c8e8862384ffc498d724e1111f380b469",
+      "text": "較多符合時，可以逐條看資訊、說明時點、時間壓力和拒絕空間，而不是把均分叫作操控程度。填答時可能傾向選擇較受認同的說法，自報低也不證明每次溝通都充分知情。較少符合不能認證誠實或他人絕對自願，較多符合也不證明策略有效或取得成功。3保留不確定或視情況，不把它解釋為中等馬基雅維利主義。若只有四條有效，均分只描述那四條，不能當其餘兩條已知，更不能從另外兩組補推。"
     },
     "lib/questionnaires/data/dark-triad.json/profiles/1/sections/3/title": {
       "sourceHash": "6c60a53e61b5843d4f55be59ec8ca00027fb5908907433545ac04e1c16401624",
@@ -22549,8 +22549,8 @@
       "text": "只留當前頁面記憶體，全文免費"
     },
     "lib/questionnaires/data/dark-triad.json/profiles/1/sections/8/paragraphs/0": {
-      "sourceHash": "886f52c89dec4d8aa310420c81f9a8cfa1f49e08c026a35b3341b2b203ba7a47",
-      "text": "本測試按敏感主題保護作答隱私。答案與個人結果只在當前頁面記憶體，不寫瀏覽器儲存、不上傳答卷或傳送測試流程統計，不提供個人結果分享。重新整理、切換語言或離開後不能恢復；作答中可回上題修改，退出或重測清除。公開全文與私人作答無關，三份完整說明免費，不需郵箱、付費或另一測評解鎖，也不要求把真實衝突、姓名或他人情況輸入網站。僅回答本人過去三個月，不代伴侶、同事或任何人作答。你可以讀完結束；這些說明不能作招聘、關係篩選、醫療、司法、安保或學校評價，不從低均分證明安全，也不從高均分預測傷害。"
+      "sourceHash": "82d18542c4ddf628d417a56d94b60e1bab3eb45fa29dbf57e0215c7730ca9446",
+      "text": "本測試按敏感主題保護作答隱私。答案與個人結果只在當前頁面記憶體，不寫瀏覽器儲存、不上傳作答內容，也不提供個人結果分享。匿名動作統計預設關閉。只有在這一頁勾選同意、允許全站分析且統計服務可用時，才可能記錄開始或完成等動作，不含答案或結果內容。重新整理、切換語言或離開後不能恢復；作答中可回上題修改，退出或重測清除。公開全文與私人作答無關，三份完整說明免費，不需郵箱、付費或另一測評解鎖，也不要求把真實衝突、姓名或他人情況輸入網站。僅回答本人過去三個月，不代伴侶、同事或任何人作答。你可以讀完結束；這些說明不能作招聘、關係篩選、醫療、司法、安保或學校評價，不從低均分證明安全，也不從高均分預測傷害。"
     },
     "lib/questionnaires/data/dark-triad.json/profiles/2/title": {
       "sourceHash": "a6073962a1c90440d8bc7aa3d3f1c910aaa9ee74172256292af08da570307701",
@@ -22589,7 +22589,7 @@
       "text": "六條至少四條有效，三組不排名"
     },
     "lib/questionnaires/data/dark-triad.json/profiles/2/sections/1/paragraphs/0": {
-      "sourceHash": "8d08b4ca36b5e57c56b29d3ef2ab03a3181d11f2efefe2ecb1921b69bd5147a1",
+      "sourceHash": "5322d843bd5720b7dad89ce551f187938e75fe78cceddcc8dbb576d708d2524b",
       "text": "本版18條，三組各六條，全部同向，0反向。每條先選擇1—5符合度或“我不想回答這題”，全18次選擇才結束。每組至少四條數值有效，才顯示實際有效數、原始和及未舍入總和除有效數的兩位小數均分；四條、五條、六條的原始和範圍分別4—20、5—25、6—30，不用六作統一分母，也不比較不同條數的總和。3表示不確定或視情況，數值有效但不是穩定中立頻率；不願回答排除，不補0或3。少於四條只讓該組不足，其他組獨立保留，三份完整說明始終可讀。不加總、不派最高型、不設高低閾值或風險等級；均分不證明類別等距、組間可比或可靠變化。"
     },
     "lib/questionnaires/data/dark-triad.json/profiles/2/sections/2/title": {
@@ -22645,15 +22645,15 @@
       "text": "只留當前頁面記憶體，全文免費"
     },
     "lib/questionnaires/data/dark-triad.json/profiles/2/sections/8/paragraphs/0": {
-      "sourceHash": "352e37994297669e089d86df469d8272e0d8e930ba54bc5b32395c11f45c7c91",
-      "text": "本測試按敏感主題保護作答隱私。答案與個人結果只在當前頁面記憶體，不寫瀏覽器儲存、不上傳答卷或傳送測試流程統計，不提供個人結果分享。重新整理、切換語言或離開後不能恢復；作答中可回上題修改，退出或重測清除。公開全文與私人作答無關，三份完整說明免費，不需郵箱、付費或另一測評解鎖，也不要求把真實衝突、姓名或他人情況輸入網站。僅回答本人過去三個月，不代伴侶、同事或任何人作答。你可以讀完結束；這些說明不能作招聘、關係篩選、醫療、司法、安保或學校評價，不從低均分證明安全，也不從高均分預測傷害。"
+      "sourceHash": "42ff96f5babf9dd717b7936340e9ae77156f85486a85c79bc5775310b4ae5c0c",
+      "text": "本測試按敏感主題保護作答隱私。答案與個人結果只在當前頁面記憶體，不寫瀏覽器儲存、不上傳作答內容，也不提供個人結果分享。匿名動作統計預設關閉。只有在這一頁勾選同意、允許全站分析且統計服務可用時，才可能記錄開始或完成等動作，不含答案或結果內容。重新整理、切換語言或離開後不能恢復；作答中可回上題修改，退出或重測清除。公開全文與私人作答無關，三份完整說明免費，不需郵箱、付費或另一測評解鎖，也不要求把真實衝突、姓名或他人情況輸入網站。僅回答本人過去三個月，不代伴侶、同事或任何人作答。你可以讀完結束；這些說明不能作招聘、關係篩選、醫療、司法、安保或學校評價，不從低均分證明安全，也不從高均分預測傷害。"
     },
     "lib/questionnaires/data/dark-triad.json/guide/0/title": {
       "sourceHash": "d9662e6082542bdaac4038f9a1fb8e16441adc89ca2a98ab109bb58d7f87f813",
       "text": "六條至少四條有效，三組不排名"
     },
     "lib/questionnaires/data/dark-triad.json/guide/0/paragraphs/0": {
-      "sourceHash": "9d04877f880c63982b070f8a518c02f60f56cf71586489fc7d382e00af4d3380",
+      "sourceHash": "847569cdb92ae01f13e1a837076fabb86f207d1804352f4c14cf246ad7a77c21",
       "text": "本版18條，三組各六條，全部同向，0反向。每條先選擇1—5符合度或“我不想回答這題”，全18次選擇才結束。每組至少四條數值有效，才顯示實際有效數、原始和及未舍入總和除有效數的兩位小數均分；四條、五條、六條的原始和範圍分別4—20、5—25、6—30，不用六作統一分母，也不比較不同條數的總和。3表示不確定或視情況，數值有效但不是穩定中立頻率；不願回答排除，不補0或3。少於四條只讓該組不足，其他組獨立保留，三份完整說明始終可讀。不加總、不派最高型、不設高低閾值或風險等級；均分不證明類別等距、組間可比或可靠變化。"
     },
     "lib/questionnaires/data/dark-triad.json/guide/1/title": {
@@ -22685,8 +22685,8 @@
       "text": "只留當前頁面記憶體，全文免費"
     },
     "lib/questionnaires/data/dark-triad.json/guide/4/paragraphs/0": {
-      "sourceHash": "7fc51c08f0de7ef911de950933d0d6119b672dfe0492acd97cf933454db3cd9e",
-      "text": "這份觀察採用敏感主題隱私設定。答案與個人結果只在當前頁面記憶體，不寫瀏覽器儲存、不上傳答卷或傳送測試流程統計，不提供個人結果分享。重新整理、切換語言或離開後不能恢復；作答中可回上題修改，退出或重測清除。公開全文與私人作答無關，三份完整說明免費，不需郵箱、付費或另一測評解鎖，也不要求把真實衝突、姓名或他人情況輸入網站。僅回答本人過去三個月，不代伴侶、同事或任何人作答。你可以讀完結束；這些說明不能作招聘、關係篩選、醫療、司法、安保或學校評價，不從低均分證明安全，也不從高均分預測傷害。"
+      "sourceHash": "4ccea72c187c587fd8904c6adc658df695a37fd3e14c30183474c8980769b042",
+      "text": "這份觀察採用敏感主題隱私設定。答案與個人結果只在當前頁面記憶體，不寫瀏覽器儲存、不上傳作答內容，也不提供個人結果分享。匿名動作統計預設關閉。只有在這一頁勾選同意、允許全站分析且統計服務可用時，才可能記錄開始或完成等動作，不含答案或結果內容。重新整理、切換語言或離開後不能恢復；作答中可回上題修改，退出或重測清除。公開全文與私人作答無關，三份完整說明免費，不需郵箱、付費或另一測評解鎖，也不要求把真實衝突、姓名或他人情況輸入網站。僅回答本人過去三個月，不代伴侶、同事或任何人作答。你可以讀完結束；這些說明不能作招聘、關係篩選、醫療、司法、安保或學校評價，不從低均分證明安全，也不從高均分預測傷害。"
     },
     "lib/questionnaires/data/dark-triad.json/faq/0/question": {
       "sourceHash": "6871644b06f74b491dce3511a74e83ea62b3bb1f0f5e9fed60cfeb610f7da27d",
@@ -22701,7 +22701,7 @@
       "text": "三組怎樣計分，不願回答會怎樣？"
     },
     "lib/questionnaires/data/dark-triad.json/faq/1/answer": {
-      "sourceHash": "8c25d2dada34fa96c25bb99156679132913499a92e799ded79c8c444f99a62af",
+      "sourceHash": "b51d319408c4fdf8938b3eaf8b819863a5f46dcae5e70b10db8de9c1c3ea032c",
       "text": "本版18條，三組各六條，全部同向，0反向。每條先選擇1—5符合度或“我不想回答這題”，全18次選擇才結束。每組至少四條數值有效，才顯示實際有效數、原始和及未舍入總和除有效數的兩位小數均分；四條、五條、六條的原始和範圍分別4—20、5—25、6—30，不用六作統一分母，也不比較不同條數的總和。3表示不確定或視情況，數值有效但不是穩定中立頻率；不願回答排除，不補0或3。少於四條只讓該組不足，其他組獨立保留，三份完整說明始終可讀。不加總、不派最高型、不設高低閾值或風險等級；均分不證明類別等距、組間可比或可靠變化。"
     },
     "lib/questionnaires/data/dark-triad.json/faq/2/question": {
@@ -22725,8 +22725,8 @@
       "text": "重新整理、切換語言和分享有什麼限制？"
     },
     "lib/questionnaires/data/dark-triad.json/faq/4/answer": {
-      "sourceHash": "a9f4b35b7e3496c8f8191b44f2ce972fa6f9999264f3a70bdd2e98f995b31f38",
-      "text": "這份觀察採用敏感主題隱私設定。答案與個人結果只在當前頁面記憶體，不寫瀏覽器儲存、不上傳答卷或傳送測試流程統計，不提供個人結果分享。重新整理、切換語言或離開後不能恢復；作答中可回上題修改，退出或重測清除。公開全文與私人作答無關，三份完整說明免費，不需郵箱、付費或另一測評解鎖，也不要求把真實衝突、姓名或他人情況輸入網站。僅回答本人過去三個月，不代伴侶、同事或任何人作答。你可以讀完結束；這些說明不能作招聘、關係篩選、醫療、司法、安保或學校評價，不從低均分證明安全，也不從高均分預測傷害。"
+      "sourceHash": "3fab2db2eadf5f1d65a4317c881f5a59eaaf08bb6d70e079563121351f3c4037",
+      "text": "這份觀察採用敏感主題隱私設定。答案與個人結果只在當前頁面記憶體，不寫瀏覽器儲存、不上傳作答內容，也不提供個人結果分享。匿名動作統計預設關閉。只有在這一頁勾選同意、允許全站分析且統計服務可用時，才可能記錄開始或完成等動作，不含答案或結果內容。重新整理、切換語言或離開後不能恢復；作答中可回上題修改，退出或重測清除。公開全文與私人作答無關，三份完整說明免費，不需郵箱、付費或另一測評解鎖，也不要求把真實衝突、姓名或他人情況輸入網站。僅回答本人過去三個月，不代伴侶、同事或任何人作答。你可以讀完結束；這些說明不能作招聘、關係篩選、醫療、司法、安保或學校評價，不從低均分證明安全，也不從高均分預測傷害。"
     },
     "lib/questionnaires/data/dark-triad.json/faq/5/question": {
       "sourceHash": "4b212e4cdf388a12e10d6387934dec05b89ffa0f9cb7b7fe2051b8482cf8d284",
@@ -22829,8 +22829,8 @@
       "text": "某組六條只願答三條，會影響其他組嗎？"
     },
     "components/questionnaires/DarkTriadLandingEditorial.ts/darkTriadLandingFaq/3/answer": {
-      "sourceHash": "7a37587b817c1e428b2504f70bd90a008e5b4c2b1e29f42a7d88725c0ac66620",
-      "text": "該組保留資料不足，不顯示個人均分；達到至少四條的其他組各自顯示，三份九節完整指南全部保留。"
+      "sourceHash": "801f5cc1fd1efdf6684ca8438ca5acb1ff2946a0fc59996a8d39c4143666d50c",
+      "text": "該組保留資料不足，不顯示個人均分；達到至少四條的其他組各自顯示，三份完整指南全部保留。"
     },
     "components/questionnaires/DarkTriadLandingEditorial.ts/darkTriadLandingFaq/4/question": {
       "sourceHash": "5fce53c4630be60facf4f3514086ac47e3257dfbc975676c21f64e9fac1ddec8",
@@ -22913,8 +22913,8 @@
       "text": "本卷18條均直接計分，沒有反向題。認可組如果為1、2、2、2、不願回答、不願回答，原始和為7，有效條數4，7÷4＝1.75。影響距離組六條為1、1、1、2、2、3時，總和10，10÷6≈1.67。報告按實際有效條數計算並顯示兩位小數，不用一位小數的近似均分倒推。"
     },
     "components/questionnaires/DarkTriadLandingEditorial.ts/darkTriadLandingSections/3/paragraphs/1": {
-      "sourceHash": "594de5a111358681308167879c880b1bf077215158d3d070074011a15ff6a596",
-      "text": "資訊與影響組若只有4、4、4三條數值，另三條不願回答，雖然數值相加為12，仍不足四條，因此不顯示個人均分；另外兩組不受影響。四條有效時原始和範圍4—20，五條為5—25，六條為6—30。缺答不補零，不把不同分母的總和直接比較；三份九節完整指南始終可讀，包括全部不願回答的情況。"
+      "sourceHash": "a188ca26e28be60a7da8f5de09c78ce3a3a86b3b93fbd5776a020bf34680f484",
+      "text": "資訊與影響組若只有4、4、4三條數值，另三條不願回答，雖然數值相加為12，仍不足四條，因此不顯示個人均分；另外兩組不受影響。四條有效時原始和範圍4—20，五條為5—25，六條為6—30。缺答不補零，不把不同分母的總和直接比較；三份完整指南始終可讀，包括全部不願回答的情況。"
     },
     "components/questionnaires/DarkTriadLandingEditorial.ts/darkTriadLandingSections/4/title": {
       "sourceHash": "18e6b5e3cf23c3c6a6db18efe25f3b3964fff5c065a226ef9c605e0e99cff831",
@@ -51206,7 +51206,7 @@
     },
     "lib/questionnaires/data/hsp-sensitivity-quiz.json/profiles/0/sections/3/paragraphs/0": {
       "sourceHash": "d1ec5895ab88bbcb807c54d15611a41f069eca49f0efe6a611ac28df7d163d49",
-      "text": "讀到有興趣的內容後，可以記下一個問題，以及觸發它的一條觀察。自行留一小段時間想想，再決定以後要不要回來。問題可以暫時開放，不必成為必須完成的任務。比較一下，這樣做讓閱讀更有意思，還是隻是多了一項負擔；得到的是這一次情境的私人反饋。"
+      "text": "讀到有興趣的內容後，可以記下一個問題，以及觸發它的一條觀察。自行留一小段時間想想，再決定以後要不要回來。問題可以暫時開放，不必成為必須完成的任務。比較一下，這樣做讓閱讀更有意思，還是只是多了一項負擔；得到的是這一次情境的私人反饋。"
     },
     "lib/questionnaires/data/hsp-sensitivity-quiz.json/profiles/0/sections/4/title": {
       "sourceHash": "691ba7e433245d3dd42ae3800e4ab2a349c93c7c64027ed5607fd7755e816ad6",
@@ -51293,8 +51293,8 @@
       "text": "不靠判定線使用結果"
     },
     "lib/questionnaires/data/hsp-sensitivity-quiz.json/profiles/1/sections/5/paragraphs/0": {
-      "sourceHash": "52365d5cc41d2ee3cc06fa2352162863b3cfc4fecec8ed46b7c0f801825ac821",
-      "text": "較低均分可能只是競爭要求較少，不表示神經系統不同。不計分可能意味著相關情境沒有發生，不能當作沒有困難。全部不計分時，本次作答會結束，但沒有數值解釋。持續的不適或對活動的影響，可以按實際情況尋求理解和支援，不取決於這裡的均分，也不取決於是否使用HSP標籤。"
+      "sourceHash": "dada9dbbbbea9fe89bc35968468837b0a79198209f22865f172703e1566edbd4",
+      "text": "平均分數較低，表示依你的回覆，碰到這些情況時較少出現這類反應。分數無法說明當時有多少任務，也不能據此推斷神經系統的差異。不計分可能意味著相關情境沒有發生，不能當作沒有困難。全部不計分時，本次作答會結束，但沒有數值解釋。持續的不適或對活動的影響，可以按實際情況尋求理解和支援，不取決於這裡的均分，也不取決於是否使用HSP標籤。"
     },
     "lib/questionnaires/data/hsp-sensitivity-quiz.json/profiles/2/title": {
       "sourceHash": "43f2a840b449b02db7d12763b03f80c07b7adf65d8adf2caa1faf072b32785f3",
@@ -51349,8 +51349,8 @@
       "text": "留意自己的反應，不替別人讀心"
     },
     "lib/questionnaires/data/hsp-sensitivity-quiz.json/profiles/2/sections/3/paragraphs/0": {
-      "sourceHash": "271d2d9b2052f33117f5946a6860dbaae3b6443c99158d57a1b1dd1d5a28e2a8",
-      "text": "一次讓你久久有感的談話之後，可以私下分別記下：對方說了什麼、自己感到什麼、還有什麼不知道。把三者分開。情境合適時，詢問自己是否理解到位，而不是告訴對方他們必然是什麼感受。對善意帶來的愉快反應，也可以只是留意，不必再承擔解釋或留住這種感受的任務。"
+      "sourceHash": "57a30367b14f692bde23671daa0176cb34afbe1c914903a7c83dcd0707e11078",
+      "text": "一次讓你久久有感的談話之後，可以私下分別記下：對方說了什麼、自己感到什麼、還有什麼不知道。把三者分開。如果對方願意聊，可以問對方「我這樣理解對嗎？」對方可以不回答，你也可以暫時保留疑問。對善意帶來的愉快反應，也可以只是留意，不必再承擔解釋或留住這種感受的任務。"
     },
     "lib/questionnaires/data/hsp-sensitivity-quiz.json/profiles/2/sections/4/title": {
       "sourceHash": "b46c2f110dbd8125f8a53d533dd731ada0c516aa1c68f2ae4278c8cdba430d6a",
@@ -51517,7 +51517,7 @@
       "text": "答題進度會儲存嗎？可以重測或分享嗎？"
     },
     "lib/questionnaires/data/hsp-sensitivity-quiz.json/faq/6/answer": {
-      "sourceHash": "7014537f2ba814ae54c63642d95113a565b264db0a8d86277653b255e1cfaf81",
+      "sourceHash": "037a154d271b9c3d2ff941964e0e52efbb4bc972907449357e288b9687691a8c",
       "text": "這份測驗不儲存答題進度。重新整理、切換語言或離開後，需要重新開始。公開復制提供標題和公開連結，不包含逐題回答、均分或私人成績網址。"
     },
     "lib/questionnaires/data/hsp-sensitivity-quiz.json/references/0/title": {
@@ -51549,7 +51549,7 @@
       "text": "怎樣讀較少發生和資料不足"
     },
     "lib/questionnaires/result-content/hsp-sensitivity-quiz.json/reflective-meaning-reading/2/paragraphs/0": {
-      "sourceHash": "a1a7f8431783b0412c49023df01b32812ffb573b87aa8ac13f9d1aa9a2545b2d",
+      "sourceHash": "a12a3fb851df089742721fc60c99df6c4fabe1c3e4518adbe2c7c7ad269c752a",
       "text": "補充情境與討論提示由費馬測試編輯部原創。二十四題是費馬獨立雙語題本，DOES僅作概念背景，不施測、翻譯或縮減原作者HSP Scale或HSP-R；作者資料不驗證本頁四主題，也不授權將腦研究或作者自測結論套給個人。回想過去四週，有相關機會時的頻率：1從不、2很少、3有時、4經常、5幾乎總是；3不是中立符合程度，數值也不是情緒強度、事件次數或機會百分比。四個連續六題組均為正向，無反向、綜合總分、主導或高低判定。網頁二十四項都選數字或明確不計分才完成；沒有機會、無法判斷或不願答可選不計分，尚未選擇與明確跳過不同。每組六項數值齊全，才把和除以六、顯示一位小數；4、2、3、5、2、4得20÷6顯示3.3。1、1、1、5、5、5與六個3都顯示3.0，卻有不同逐題經歷。一項不計分只使所屬均分暫缺，其他完整部分保留，全部不計分仍能完成並讀四篇全文。不補零、中點、縮小分母或推斷缺經歷。四週的回顧期間、頻率選項和有效作答規則是編輯約定；原創題本尚未建立信效度、因子結構、常模、語言等價或具意義的變化門檻。均分不判斷HSP身份、診斷、感官閾值、感知準確性、腦機制、職業或關係適配。可以只讀或討論虛構人物，不需披露私事、個人數值或嘗試任何感官刺激；不願討論可結束。這份測驗不儲存答題進度。重新整理、切換語言或離開後，需要重新開始。複製僅公開標題與入口，不增加最終結果快取或逐題上傳。"
     },
     "lib/questionnaires/result-content/hsp-sensitivity-quiz.json/busy-input-reading/0/title": {
@@ -51557,8 +51557,8 @@
       "text": "只調整熟悉任務的一部分"
     },
     "lib/questionnaires/result-content/hsp-sensitivity-quiz.json/busy-input-reading/0/paragraphs/0": {
-      "sourceHash": "0ca749cd2cfb79a3e1a667d616e272fecc12338df5ae67ac33729f2ae17f3148",
-      "text": "補充原創情境：虛構讀者跟著一項熟悉任務操作時，幾條可關閉的通知同時出現，後來不確定做到哪一步。通知、指示與實際中斷可以分別記錄；一次環境調整不能驗證敏感體質，也不證明通知造成所有困難。只考慮自己能決定的安全調整，不必嘗試更強刺激或要求別人接受標籤。"
+      "sourceHash": "d85538cddda61c6769d6e04f6dcaec125df443523146a73ac8b5d4428d5ec894",
+      "text": "補充原創情境：虛構讀者跟著一項熟悉任務操作時，幾條可關閉的通知同時出現，後來不確定做到哪一步。低均分無法說明有多少次被打斷的機會。可以比較兩次類似任務，一次開通知，一次靜音，分開記下收到幾條訊息、有幾次因此忘了進度。一次環境調整不能驗證敏感體質，也不證明通知造成所有困難。只考慮自己能決定的安全調整，不必嘗試更強刺激或要求別人接受標籤。"
     },
     "lib/questionnaires/result-content/hsp-sensitivity-quiz.json/busy-input-reading/1/title": {
       "sourceHash": "cf91a0d11348723df79794a5158f9b84fb6143ea24548ce2b06327d4ebeedd6c",
@@ -51573,7 +51573,7 @@
       "text": "不靠判定線使用結果"
     },
     "lib/questionnaires/result-content/hsp-sensitivity-quiz.json/busy-input-reading/2/paragraphs/0": {
-      "sourceHash": "f4169e223d052705e0377586c68a6462d813d7fe0a42f2bc19673863162b2d5c",
+      "sourceHash": "3a9a676c1aa1c9d31fa4273e8d1fe797b1861269aaf2fe7960068b499a1effce",
       "text": "補充情境與討論提示由費馬測試編輯部原創。二十四題是費馬獨立雙語題本，DOES僅作概念背景，不施測、翻譯或縮減原作者HSP Scale或HSP-R；作者資料不驗證本頁四主題，也不授權將腦研究或作者自測結論套給個人。回想過去四週，有相關機會時的頻率：1從不、2很少、3有時、4經常、5幾乎總是；3不是中立符合程度，數值也不是情緒強度、事件次數或機會百分比。四個連續六題組均為正向，無反向、綜合總分、主導或高低判定。網頁二十四項都選數字或明確不計分才完成；沒有機會、無法判斷或不願答可選不計分，尚未選擇與明確跳過不同。每組六項數值齊全，才把和除以六、顯示一位小數；4、2、3、5、2、4得20÷6顯示3.3。1、1、1、5、5、5與六個3都顯示3.0，卻有不同逐題經歷。一項不計分只使所屬均分暫缺，其他完整部分保留，全部不計分仍能完成並讀四篇全文。不補零、中點、縮小分母或推斷缺經歷。四週的回顧期間、頻率選項和有效作答規則是編輯約定；原創題本尚未建立信效度、因子結構、常模、語言等價或具意義的變化門檻。均分不判斷HSP身份、診斷、感官閾值、感知準確性、腦機制、職業或關係適配。可以只讀或討論虛構人物，不需披露私事、個人數值或嘗試任何感官刺激；不願討論可結束。這份測驗不儲存答題進度。重新整理、切換語言或離開後，需要重新開始。複製僅公開標題與入口，不增加最終結果快取或逐題上傳。"
     },
     "lib/questionnaires/result-content/hsp-sensitivity-quiz.json/emotional-response-reading/0/title": {
@@ -51581,8 +51581,8 @@
       "text": "留意自己的反應，不替別人讀心"
     },
     "lib/questionnaires/result-content/hsp-sensitivity-quiz.json/emotional-response-reading/0/paragraphs/0": {
-      "sourceHash": "aa873d2b46d4005d19ef3846a01c23f060e9230ff504b65a7156729b5313b098",
-      "text": "補充原創情境：虛構讀者聽到朋友得到好訊息，自己也很高興，但還不知道朋友想慶祝還是安靜休息。自己的情緒、對方說過的話和對方希望怎樣回應可以分開；共鳴不等於讀心。可自願問一句想要什麼支援，也可只表示祝賀，不以均分比較誰更關心或要求回報。"
+      "sourceHash": "a960cd44d4c52436ced30520345632138d487b8660f61d6344efc9eae5547147",
+      "text": "補充原創情境：虛構讀者聽到朋友得到好消息，自己也很高興，但還不知道朋友想慶祝還是安靜休息。自己的情緒、對方說過的話和對方希望怎樣回應可以分開；共鳴不等於讀心。如果對方願意聊，可以問「我這樣理解對嗎？你希望我怎麼做？」也可只表示祝賀，不以均分比較誰更關心或要求回報。"
     },
     "lib/questionnaires/result-content/hsp-sensitivity-quiz.json/emotional-response-reading/1/title": {
       "sourceHash": "5c9f9925f8fbac0b85bc674e553dd7402be499d097578c48df4dc2dfb15398df",
@@ -51597,7 +51597,7 @@
       "text": "怎樣理解較少發生與不計分"
     },
     "lib/questionnaires/result-content/hsp-sensitivity-quiz.json/emotional-response-reading/2/paragraphs/0": {
-      "sourceHash": "7ce935368f62073afcdcd3b812a593a843b20b0669997bc409c79502c67512d9",
+      "sourceHash": "8d6f5ec78d366f98bcd41f8abc677e81975cb36e4ff6c2bde8874a0a6e1ce54d",
       "text": "補充情境與討論提示由費馬測試編輯部原創。二十四題是費馬獨立雙語題本，DOES僅作概念背景，不施測、翻譯或縮減原作者HSP Scale或HSP-R；作者資料不驗證本頁四主題，也不授權將腦研究或作者自測結論套給個人。回想過去四週，有相關機會時的頻率：1從不、2很少、3有時、4經常、5幾乎總是；3不是中立符合程度，數值也不是情緒強度、事件次數或機會百分比。四個連續六題組均為正向，無反向、綜合總分、主導或高低判定。網頁二十四項都選數字或明確不計分才完成；沒有機會、無法判斷或不願答可選不計分，尚未選擇與明確跳過不同。每組六項數值齊全，才把和除以六、顯示一位小數；4、2、3、5、2、4得20÷6顯示3.3。1、1、1、5、5、5與六個3都顯示3.0，卻有不同逐題經歷。一項不計分只使所屬均分暫缺，其他完整部分保留，全部不計分仍能完成並讀四篇全文。不補零、中點、縮小分母或推斷缺經歷。四週的回顧期間、頻率選項和有效作答規則是編輯約定；原創題本尚未建立信效度、因子結構、常模、語言等價或具意義的變化門檻。均分不判斷HSP身份、診斷、感官閾值、感知準確性、腦機制、職業或關係適配。可以只讀或討論虛構人物，不需披露私事、個人數值或嘗試任何感官刺激；不願討論可結束。這份測驗不儲存答題進度。重新整理、切換語言或離開後，需要重新開始。複製僅公開標題與入口，不增加最終結果快取或逐題上傳。"
     },
     "lib/questionnaires/result-content/hsp-sensitivity-quiz.json/small-changes-reading/0/title": {
@@ -51605,8 +51605,8 @@
       "text": "一次小型創作比較"
     },
     "lib/questionnaires/result-content/hsp-sensitivity-quiz.json/small-changes-reading/0/paragraphs/0": {
-      "sourceHash": "6052db05340a58e2a3fd0dc114aac7f2262ff4e4fa0dbb78284f2446e61c166a",
-      "text": "補充原創情境：虛構讀者注意到活動海報上一行措辭變了，卻還不知道時間或安排是否改變。觀察到的文字、可能含義與可核對的安排需要分開。留意到差別不證明判斷更準，也不授權追問他人意圖；只在實際需要時核對公開資訊，不必把每處變化變成待解決任務。"
+      "sourceHash": "2ed980aa1415f7b62cb78075dd56df325c9158404ed072eaa9414ff52dd0a671",
+      "text": "假設你注意到活動海報有一行字改了。可以確定的是文字有變，活動時間未必有變。先對照主辦單位的公告，再決定要不要改行程。"
     },
     "lib/questionnaires/result-content/hsp-sensitivity-quiz.json/small-changes-reading/1/title": {
       "sourceHash": "7cf647620a401c0ee85cdd02e5ea9120506a59b40bd7bd241478d7d52a14334d",
@@ -51621,7 +51621,7 @@
       "text": "每次比較都受情境限制"
     },
     "lib/questionnaires/result-content/hsp-sensitivity-quiz.json/small-changes-reading/2/paragraphs/0": {
-      "sourceHash": "9a078d64529cee9523d316b59286f30d260a1069c32ed1c942c4c0988c2352c7",
+      "sourceHash": "2cc625ef101e5f67ce6296e287bc400f52839197edb8ebcc0345abda1b94afc2",
       "text": "補充情境與討論提示由費馬測試編輯部原創。二十四題是費馬獨立雙語題本，DOES僅作概念背景，不施測、翻譯或縮減原作者HSP Scale或HSP-R；作者資料不驗證本頁四主題，也不授權將腦研究或作者自測結論套給個人。回想過去四週，有相關機會時的頻率：1從不、2很少、3有時、4經常、5幾乎總是；3不是中立符合程度，數值也不是情緒強度、事件次數或機會百分比。四個連續六題組均為正向，無反向、綜合總分、主導或高低判定。網頁二十四項都選數字或明確不計分才完成；沒有機會、無法判斷或不願答可選不計分，尚未選擇與明確跳過不同。每組六項數值齊全，才把和除以六、顯示一位小數；4、2、3、5、2、4得20÷6顯示3.3。1、1、1、5、5、5與六個3都顯示3.0，卻有不同逐題經歷。一項不計分只使所屬均分暫缺，其他完整部分保留，全部不計分仍能完成並讀四篇全文。不補零、中點、縮小分母或推斷缺經歷。四週的回顧期間、頻率選項和有效作答規則是編輯約定；原創題本尚未建立信效度、因子結構、常模、語言等價或具意義的變化門檻。均分不判斷HSP身份、診斷、感官閾值、感知準確性、腦機制、職業或關係適配。可以只讀或討論虛構人物，不需披露私事、個人數值或嘗試任何感官刺激；不願討論可結束。這份測驗不儲存答題進度。重新整理、切換語言或離開後，需要重新開始。複製僅公開標題與入口，不增加最終結果快取或逐題上傳。"
     },
     "components/questionnaires/HspLandingEditorial.ts/hspLandingFaq/0/question": {
@@ -51685,8 +51685,8 @@
       "text": "點選開始還需要再次同意嗎？"
     },
     "components/questionnaires/HspLandingEditorial.ts/hspLandingFaq/7/answer": {
-      "sourceHash": "75f3f06d33d69103c375c6a0b60ca84ccf65196e90fe1fe8a6c6e8d08852143c",
-      "text": "不需要。點選後直接進入第一題，無須再次同意、註冊或付款。"
+      "sourceHash": "59b50470f287a7ee66623a66ded906882979acaf3af2c53eed32ea99f7229378",
+      "text": "不需要。點選後直接進入第一題，無需再次同意、註冊或付款；請一次答完。"
     },
     "components/questionnaires/HspLandingEditorial.ts/hspLandingReferences/0/title": {
       "sourceHash": "1444e72d756ab6092dae5940484321c9214ce0cba7bbfc5ef2f48c8a5fa8023e",

@@ -1,3 +1,4 @@
+import { QuizArticleLink } from "@/components/tests/QuizArticleLink";
 import { DISC_LANDING_PATH } from "@/lib/questionnaires/discRoutes";
 import { isModeABatchFour } from "@/lib/entertainment/modeABatchFour";
 import { isModeABatchThree } from "@/lib/entertainment/modeABatchThree";
@@ -284,7 +285,17 @@ export async function LikertQuestionnairePage({ slug, take, profile }: Stage) {
     {(isModeABatchThree(slug) || isModeABatchFour(slug)) && <PublicGuideShare url={CANONICAL_SITE_URL + questionnaireGuidePath("zh-TW", slug, result.id)} locale="zh-TW" />}
     <p className="leading-8">{result.summary.zh}</p>
     {slug === "character-strengths" && <PublicGuideShare url={CANONICAL_SITE_URL + questionnaireGuidePath("zh-TW", slug, result.id)} locale="zh-TW" />}
-    <QuestionnaireResultReading quizSlug={slug} profile={result} locale="zh" traditional headingLevel={2} mode="guide" showSummary={false} />
+    <QuestionnaireResultReading quizSlug={slug} profile={result} locale="zh" traditional headingLevel={2} mode="guide" showSummary={false}
+      sectionSupplement={slug === "moral-alignment" ? {
+        sectionId: "comparison",
+        content: <p>對照相鄰位置的解讀：
+          {quiz.profiles.filter(other => other.id !== result.id && result.sections.some(section =>
+            section.id === "comparison" && section.paragraphs.some(line => line.zh.includes(other.title.zh))
+          )).map(other => <Link key={other.id} className="inline-block min-h-11 px-2 py-2 underline"
+            href={questionnaireGuidePath("zh-TW", slug, other.id)}>{other.title.zh}</Link>)}
+        </p>,
+      } : undefined} />
+    <QuizArticleLink slug={slug} locale="zh-TW" guide={result.id} />
     {LoveTypeComparison && <TraditionalQuestionnaireCopy><LoveTypeComparison quiz={quiz} id={result.id} locale="zh" /></TraditionalQuestionnaireCopy>}
     {slug === "character-strengths" && <QuestionnaireCharacterSource locale="zh" traditional />}
     {slug === "work-traits-reflection" && <WorkTraitsContext locale="zh" traditional />}

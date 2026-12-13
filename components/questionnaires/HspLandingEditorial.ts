@@ -216,8 +216,8 @@ export const hspLandingFaq: Questionnaire["faq"] = [
       "zh": "点击开始还需要再次同意吗？"
     },
     "answer": {
-      "en": "No. Start opens question one directly without another agreement, registration or payment. Saving progress is optional.",
-      "zh": "不需要。点击后直接进入第一题，无需再次同意、注册或付款；保存进度自选。"
+      "en": "No. Start opens question one directly without another agreement, registration or payment. Please finish in one sitting.",
+      "zh": "不需要。点击后直接进入第一题，无需再次同意、注册或付款；请一次答完。"
     }
   }
 ];

@@ -23,7 +23,7 @@
     "lib/questionnaires/data/relationship-values.json": "aa15dbb9065afaecedc8403c09dbba54f9b301c4c66ec9a07d37ee45cc74b378",
     "lib/questionnaires/result-content/relationship-values.json": "9f38c62af90973adf1dd0fa1d96971c947febd3aac7feaa89e6126f23ef4a512",
     "components/questionnaires/RelationshipValuesLandingEditorial.ts": "40b5c72fe42ece9c02c08c51c386660d9fdd0eae9629e2b7bddd7eae91932cc8",
-    "lib/questionnaires/data/response-color.json": "694bd49d9fa1a105943fa969962272fbeabdaef8df72e72f62bb428ae3b1de01",
+    "lib/questionnaires/data/response-color.json": "22a6331226dc70d40398db5b2c0734ec7bf16db9c27174de8dda55e1581c4d81",
     "lib/questionnaires/result-content/response-color.json": "78beea284a283b13c47c6293c32b8467acfe22768a6f93d82c5596fe97643ee5",
     "components/questionnaires/ResponseColorLandingEditorial.ts": "48b577e1abe9276a05fae5ff95a7c63f5867a405ae9500617c17f933b8bc015e"
   },
@@ -24377,8 +24377,8 @@
       "text": "較低次數、零次與四項均衡"
     },
     "lib/questionnaires/data/response-color.json/guide/4/paragraphs/0": {
-      "sourceHash": "bb4dd5e4f11bd61f95972baa80fbefcdf9a6e28564932aab299be4bc5aab36dd",
-      "text": "某項計數低，表示在它參與的配對中更常選了另一種做法，不代表沒有相應行為。紅為0次不證明缺乏行動力，藍較少不證明不細心；同樣，四項各6次也不證明能力全面或人格更加平衡。請回到題目與行為例子閱讀。"
+      "sourceHash": "50062cc99b3ad8a0acb26c9f2acfd4ba80fe1ee2232e80b9e3e90f20e6573c17",
+      "text": "每種顏色都會出現 12 次。假設四項分別是 8、7、5、4 次，選了 7 次的顏色雖然排第二，在自己的 12 組配對裡，仍有 7 次被你選中，另 5 次才選了另一邊。選 6 次剛好各半，少於 6 次才表示你比較常選另一邊。無法從次數判斷能力高低。"
     },
     "lib/questionnaires/data/response-color.json/guide/5/title": {
       "sourceHash": "ac737ab92f4649291fb766c5480ad7936a48116616aa3ffedf67a21281f93da4",
@@ -24430,7 +24430,7 @@
     },
     "lib/questionnaires/data/response-color.json/guide/8/paragraphs/0": {
       "sourceHash": "a88d4e981c5576a6d4a0bbb9ee5e5e427babfd248dc42d2585367d783cdaacf3",
-      "text": "選擇一次近期的小安排。例如想馬上行動時，先核對一項關鍵條件；想繼續擴充套件想法時，約定一個收束點；想把條件全部理清時，區分必須確認與可以稍後補充的資訊；想維持原有節奏時，問清這次是否確實需要調整。"
+      "text": "選擇一次近期的小安排。例如想馬上行動時，先核對一項關鍵條件；想再多想幾個點子時，約定一個收束點；想把條件全部理清時，區分必須確認與可以稍後補充的資訊；想維持原有節奏時，問清這次是否確實需要調整。"
     },
     "lib/questionnaires/data/response-color.json/guide/8/paragraphs/1": {
       "sourceHash": "289b9a3634e4923334b8218d9babb743d8c99c463786f7d62ec9193b56df19bb",
@@ -24610,7 +24610,7 @@
     },
     "lib/questionnaires/result-content/response-color.json/red/sections/4/title": {
       "sourceHash": "8477ed6e87c5e3122a2f13c1f68591c81d450692e05f9aa095374187b2f1d5d6",
-      "text": "做一次可撤回的小嚐試"
+      "text": "做一次可撤回的小嘗試"
     },
     "lib/questionnaires/result-content/response-color.json/red/sections/4/paragraphs/0": {
       "sourceHash": "fb51597c77c3df7b3432479e51d7ad27236dda52a6132c01d19adf10f5d44520",
@@ -24666,7 +24666,7 @@
     },
     "lib/questionnaires/result-content/response-color.json/yellow/sections/4/title": {
       "sourceHash": "cae8aebc1017e1407aa4a885379e81f7b1caf4c808af39ae9a84a89b11309dda",
-      "text": "做一次可撤回的小嚐試"
+      "text": "做一次可撤回的小嘗試"
     },
     "lib/questionnaires/result-content/response-color.json/yellow/sections/4/paragraphs/0": {
       "sourceHash": "410c251845c42b4fff4649dff4edfeae4210f986a60fc70722301ce34b38bd48",
@@ -24722,7 +24722,7 @@
     },
     "lib/questionnaires/result-content/response-color.json/blue/sections/4/title": {
       "sourceHash": "41d736914db4a7e10e58221b7c4d069a32b02c4116bfa8f1e44a79aa7973fcaa",
-      "text": "做一次可撤回的小嚐試"
+      "text": "做一次可撤回的小嘗試"
     },
     "lib/questionnaires/result-content/response-color.json/blue/sections/4/paragraphs/0": {
       "sourceHash": "3f90e180a8a3a407977713bc654a9d94c0825df4d5c4a5aa940396b6a94ffa94",
@@ -24778,7 +24778,7 @@
     },
     "lib/questionnaires/result-content/response-color.json/green/sections/4/title": {
       "sourceHash": "141253c79ae9691dc1da67fd2e7fc5a9addc6ffc20abe8e573057d98fbb8371d",
-      "text": "做一次可撤回的小嚐試"
+      "text": "做一次可撤回的小嘗試"
     },
     "lib/questionnaires/result-content/response-color.json/green/sections/4/paragraphs/0": {
       "sourceHash": "947dfc8aa74c57509d03a0681a5b41a38e8e876efd40f16070a9910afedfc4e2",
@@ -24818,7 +24818,7 @@
     },
     "lib/questionnaires/result-content/response-color.json/tied-red-yellow/sections/2/title": {
       "sourceHash": "d3e349ae83ebb463e375b74c83d7dc04a5423f3851ed0dc0871fdecc9e7c377a",
-      "text": "一句話與一次小嚐試"
+      "text": "一句話與一次小嘗試"
     },
     "lib/questionnaires/result-content/response-color.json/tied-red-yellow/sections/2/paragraphs/0": {
       "sourceHash": "68bfc4c9abd70c9e3470b2d9602bd3478f48bceda3c416d078cca9e976fcaff8",
@@ -24850,7 +24850,7 @@
     },
     "lib/questionnaires/result-content/response-color.json/tied-red-blue/sections/2/title": {
       "sourceHash": "4b9897c6c7242899d877103a3e9dcf48f32391e7d791d8c621ee798ff4e882ab",
-      "text": "一句話與一次小嚐試"
+      "text": "一句話與一次小嘗試"
     },
     "lib/questionnaires/result-content/response-color.json/tied-red-blue/sections/2/paragraphs/0": {
       "sourceHash": "c24cdc63791aeb723d88371a7c90a4a803c3402627d7dd4cf37c81183064b115",
@@ -24882,7 +24882,7 @@
     },
     "lib/questionnaires/result-content/response-color.json/tied-red-green/sections/2/title": {
       "sourceHash": "9ed40e1a7e6193a3e586c82cdf09d317d784ef441f1d826f07971afda81bd95b",
-      "text": "一句話與一次小嚐試"
+      "text": "一句話與一次小嘗試"
     },
     "lib/questionnaires/result-content/response-color.json/tied-red-green/sections/2/paragraphs/0": {
       "sourceHash": "6174b9156e0758c50c848b62bf39281960b79cc6ded80617df219e8d796c167c",
@@ -24914,7 +24914,7 @@
     },
     "lib/questionnaires/result-content/response-color.json/tied-yellow-blue/sections/2/title": {
       "sourceHash": "ab110e6308b437a88516c389d7cf8b82000c3089865155aeddda569f60e52bc5",
-      "text": "一句話與一次小嚐試"
+      "text": "一句話與一次小嘗試"
     },
     "lib/questionnaires/result-content/response-color.json/tied-yellow-blue/sections/2/paragraphs/0": {
       "sourceHash": "e7eb3b75411be6654afa2a30f6bd66f9bb20d9f90c9a7348a78b636d0592ac66",
@@ -24946,7 +24946,7 @@
     },
     "lib/questionnaires/result-content/response-color.json/tied-yellow-green/sections/2/title": {
       "sourceHash": "8ee568a022d370f9779ec527e1532a158f4f05bb4cbbd6a92da96e16c54bcf45",
-      "text": "一句話與一次小嚐試"
+      "text": "一句話與一次小嘗試"
     },
     "lib/questionnaires/result-content/response-color.json/tied-yellow-green/sections/2/paragraphs/0": {
       "sourceHash": "41eae4fa4fe51cfa8dd4db1ecb4cd9834bd02922d2e0dc0544ab967ddb1c5ab1",
@@ -24978,7 +24978,7 @@
     },
     "lib/questionnaires/result-content/response-color.json/tied-blue-green/sections/2/title": {
       "sourceHash": "65e9f5a3d7b194fb640c40d541841229a6ce9bfda43d19a064304c91d82285a7",
-      "text": "一句話與一次小嚐試"
+      "text": "一句話與一次小嘗試"
     },
     "lib/questionnaires/result-content/response-color.json/tied-blue-green/sections/2/paragraphs/0": {
       "sourceHash": "69ddeb9133a99d2ca0fef19ae6de0a47a4f3163ecb5a4bcc426e536bd18a4c04",
@@ -25010,7 +25010,7 @@
     },
     "lib/questionnaires/result-content/response-color.json/tied-red-yellow-blue/sections/2/title": {
       "sourceHash": "bd274d8233664a83c72eb12ebb2c5d5e9a6484ea8c1c371ba6d3862e9fab87df",
-      "text": "一句話與一次小嚐試"
+      "text": "一句話與一次小嘗試"
     },
     "lib/questionnaires/result-content/response-color.json/tied-red-yellow-blue/sections/2/paragraphs/0": {
       "sourceHash": "899b97009e076986837e622f41e0dc7fda2f1ba38fd7767856e1ab9a4c7490b3",
@@ -25042,7 +25042,7 @@
     },
     "lib/questionnaires/result-content/response-color.json/tied-red-yellow-green/sections/2/title": {
       "sourceHash": "59ce291d4396327ec10d2cf6a76665460f24bdbde4830029405502d1320f7317",
-      "text": "一句話與一次小嚐試"
+      "text": "一句話與一次小嘗試"
     },
     "lib/questionnaires/result-content/response-color.json/tied-red-yellow-green/sections/2/paragraphs/0": {
       "sourceHash": "e114207067a679f4f0e91e15c09ff772f51859d2dd079062fc62d132cbf1160d",
@@ -25074,7 +25074,7 @@
     },
     "lib/questionnaires/result-content/response-color.json/tied-red-blue-green/sections/2/title": {
       "sourceHash": "f751a54bcebd75f140a0ace2b0c2607e6bfb6e84519b4bf4d899a78ef795ff33",
-      "text": "一句話與一次小嚐試"
+      "text": "一句話與一次小嘗試"
     },
     "lib/questionnaires/result-content/response-color.json/tied-red-blue-green/sections/2/paragraphs/0": {
       "sourceHash": "cafa5e1739a888bd5f70587cc560d5dbff0200f12094cb898b854c1f09820841",
@@ -25106,7 +25106,7 @@
     },
     "lib/questionnaires/result-content/response-color.json/tied-yellow-blue-green/sections/2/title": {
       "sourceHash": "c3ac1f9541776fbbe097ae1f0b6484bcbb62186c6825e0a0c69bb3e6011dbf60",
-      "text": "一句話與一次小嚐試"
+      "text": "一句話與一次小嘗試"
     },
     "lib/questionnaires/result-content/response-color.json/tied-yellow-blue-green/sections/2/paragraphs/0": {
       "sourceHash": "336fc996c6df096487f45a0ae3b8ac24d66ac9b1bdc50ed049398b795c4302fd",
@@ -25138,7 +25138,7 @@
     },
     "lib/questionnaires/result-content/response-color.json/tied-red-yellow-blue-green/sections/2/title": {
       "sourceHash": "5d60e4fc746f142dad848e3a73659ef3ddf5c9c5004db319a6734d54e6c21486",
-      "text": "一句話與一次小嚐試"
+      "text": "一句話與一次小嘗試"
     },
     "lib/questionnaires/result-content/response-color.json/tied-red-yellow-blue-green/sections/2/paragraphs/0": {
       "sourceHash": "a4eddec953afdc0133a1fb5da0af2bae27c83d343a7fe4b026f5e0dbe064201b",

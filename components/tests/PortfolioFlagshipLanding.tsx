@@ -1,3 +1,4 @@
+import { QuizArticleLink } from "@/components/tests/QuizArticleLink";
 import { DereExample } from "./DereExample";
 import Link from "next/link";
 import { SevenSinsContextLink } from "@/components/questionnaires/SevenSinsExploreLink";
@@ -792,8 +793,8 @@ export function PortfolioFlagshipLanding({ quiz, locale }: { quiz: Questionnaire
             : <Link key={language} href={questionnairePath(language, quiz.slug)} lang={lang}>{label}</Link>,
         )}
       </nav></>}
-      relatedSupplement={<><p className="mt-4">{text.guideFree}</p><QuizCrossLinks slug={quiz.slug} locale={locale} /></>}
-      rules={<><details data-ent-boundary><summary>{text.boundary}</summary><p>{edit.boundary}</p>
+      relatedSupplement={<><p className="mt-4">{text.guideFree}</p><QuizCrossLinks slug={quiz.slug} locale={locale} /><QuizArticleLink slug={quiz.slug} locale={locale} /></>}
+      rules={<><details data-ent-boundary className={quiz.slug === "moral-alignment" ? "[overflow-wrap:anywhere]" : undefined}><summary>{text.boundary}</summary><p>{edit.boundary}</p>
         {guideSections.filter(section => !config.visibleGuideIds?.includes(section.id)).map(guideSection)}
         {references.some(publicReference) && <ul>{references.map((reference, index) =>
           !publicReference(reference) ? null : <li key={reference.url} id={`${referencePrefix}-reference-${index + 1}`}><a href={reference.url}>{reference.title[localeKey]}</a></li>,
