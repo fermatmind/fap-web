@@ -13,7 +13,7 @@ import {
 import { rebuildLlmsFullResponseCache, scheduleLlmsFullResponseCacheRebuild } from "@/lib/seo/llmsFullRoute";
 import { invalidateLlmsFullResponseCache, synchronizeLlmsFullAuthority } from "@/lib/seo/llmsFullResponseCache";
 import { authenticateContentReleaseRevalidation } from "@/lib/security/contentReleaseRevalidationAuth";
-import { getSiteUrlOrThrow } from "@/lib/site";
+import { getSiteUrlOrThrow, isConfiguredStagingSiteUrl } from "@/lib/site";
 import { IQ_PUBLIC_ENTRY_PATHS, IQ_PUBLIC_ENTRY_SLUG, invalidateIqEntryLkgGenerations, EQ_EXISTING_PUBLIC_PATHS, invalidateEqEntryLkgGenerations } from "@/lib/tests/iqEntryLastKnownGoodGeneration";
 
 type ContentReleasePayload = {
@@ -235,7 +235,8 @@ export function collectPathDecisions(payload: ContentReleasePayload, requestOrig
     const path = normalizePath(p, requestOrigin)?.toLowerCase();
     return path && isLang(path.split("/")[1]) && path.includes(sinsArticle);
   });
-  const marked = normalizeSlug(c?.translation_group_id) === sinsSlug || Number(c?.source_article_id) === 298;
+  const sinsSourceId = isConfiguredStagingSiteUrl() ? 293 : 298;
+  const marked = normalizeSlug(c?.translation_group_id) === sinsSlug || Number(c?.source_article_id) === sinsSourceId;
   if (normalizeSlug(c?.slug) === sinsSlug || marked || localPath) {
     const invalid = {accepted: [] as string[], rejected: [{path: sinsArticle, reason: "sins_article_identity_invalid"}]};
     if (!raw || c?.type !== "article" || c.slug !== sinsSlug || payload.operation !== undefined ||
@@ -244,7 +245,7 @@ export function collectPathDecisions(payload: ContentReleasePayload, requestOrig
     const normalized = [...new Set(raw.map(p => normalizePath(p, requestOrigin)))];
     if (marked || localPath || isLang(c.locale ?? "")) {
       const expected = "/" + c.locale + sinsArticle;
-      if (!isLang(c.locale ?? "") || c.org_id !== 0 || c.source_article_id !== 298 || c.translation_group_id !== sinsSlug ||
+      if (!isLang(c.locale ?? "") || c.org_id !== 0 || c.source_article_id !== sinsSourceId || c.translation_group_id !== sinsSlug ||
           !Number.isSafeInteger(c.published_revision_id) || Number(c.published_revision_id) <= 0 ||
           !normalized.includes(expected) || normalized.some(p => p !== expected && p !== "/sitemap.xml")) return invalid;
       return {accepted: normalized.filter((p):p is string => p !== null), rejected: [] as PathDecision[]};
