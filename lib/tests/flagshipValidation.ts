@@ -332,3 +332,129 @@ export function validateFlagshipVariants(chapters: readonly ChapterInput[], plan
   const errors = inspectFlagshipVariants(chapters, plan);
   check(!errors.length, errors.join("\n"));
 }
+
+export function validateEqLanding(
+  chapters: readonly import("@/content/tests/flagship/schema").SelfReportChapter[],
+  faq: import("@/content/tests/flagship/schema").FlagshipFaq,
+  locale: "zh" | "zh-TW" | "en" = "zh",
+) {
+  const modes = [
+    "reportLayers",
+    "timeline",
+    "cards",
+    "keyBalance",
+    "pairedReading",
+    "portraits",
+    "scorePaths",
+    "evidenceIntervals",
+    "table",
+    "start",
+    "referenceScale",
+    "evidenceIntervals",
+  ];
+  check(
+    chapters.length === 13 &&
+      distinct(chapters.flatMap((c) => [c.id, ...(c.aliases ?? [])])) &&
+      chapters[12].id === "faq",
+    "EQ chapters",
+  );
+  check(
+    faq.length === 8 && distinct(faq.map((f) => f.question)) && faq.every((f) => filled(f.answer)),
+    "EQ FAQ",
+  );
+  chapters.forEach((ch, i) => {
+    check(
+      ch.number === String(i + 1).padStart(2, "0") &&
+        [ch.title, ch.question, ch.lead].every(filled) &&
+        (!modes[i] || ch.blocks.some((b) => b.type === modes[i])),
+      "EQ slot " + ch.number,
+    );
+    if (i === 4)
+      check(
+        ch.blocks.some((b) => b.type === "guidance"),
+        "EQ checks",
+      );
+    if (i === 5) {
+      const [wall, prompts] = ch.blocks;
+      check(ch.blocks.length === 2 && wall?.type === "portraits" &&
+        wall.items.every((item, index) => filled(item.reflection) && filled(item.displayName) &&
+          item.interest === (locale === "en" ? ["Emotional awareness", "Emotion regulation", "Understanding others", "Relationship communication"] : locale === "zh-TW" ? ["情緒覺察", "情緒調節", "理解他人", "關係溝通"] : ["情绪觉察", "情绪调节", "理解他人", "关系沟通"])[Math.floor(index / 2)]) &&
+        prompts?.type === "cards" && prompts.items.length === 4 && filled(prompts.caption) &&
+        prompts.items.every(item => filled(item.link?.href)), "EQ story pairs and prompts");
+    }
+    if (i === 9)
+      check(
+        ch.blocks.some((b) => b.type === "trust"),
+        "EQ trust",
+      );
+    if (i === 8) check(ch.blocks.filter((b) => b.type === "table").length === 4, "EQ application");
+    for (const b of ch.blocks) {
+      if ("axes" in b)
+        check(
+          b.axes.map((a) => [a.code, a.raw, a.score, a.reverse].join("/")).join(",") ===
+            "SA/58/109/4,ER/47/87/6,EM/54/101/3,RM/48/89/3",
+          "EQ sample",
+        );
+      switch (b.type) {
+        case "timeline":
+          check(
+            b.nodes.length === 6 &&
+              b.nodes.every(
+                (n, j) =>
+                  n.source.href.startsWith("https://") &&
+                  filled(n.text) &&
+                  (!j || n.year > b.nodes[j - 1].year),
+              ),
+            "EQ timeline",
+          );
+          break;
+        case "portraits":
+          validatePortraits(b.items);
+          break;
+        case "guidance":
+          check(b.items.length === 3 && b.items.every(filled) && filled(b.title), "EQ guidance");
+          break;
+        case "trust":
+          check(filled(b.text), "EQ trust");
+          break;
+        case "keyBalance":
+          check(filled(b.caption) && filled(b.source.href), "EQ design");
+          break;
+        case "reportLayers":
+          check(b.items.length === 4 && filled(b.free) && filled(b.optional), "EQ layers");
+          break;
+        case "pairedReading":
+          check(
+            b.pairs.length === 3 &&
+              distinct(b.pairs.map((p) => p.axes.join())) &&
+              b.pairs.every(
+                (p) =>
+                  p.axes[0] !== p.axes[1] &&
+                  p.axes.every((n) => b.axes[n]) &&
+                  [p.explanation, p.example, p.check, p.assumption].every(filled),
+              ),
+            "EQ pairs",
+          );
+          break;
+        case "referenceScale":
+          check(b.bands.map((v) => v.min).join() === "55,85,93,108,116", "EQ bands");
+          break;
+        case "evidenceIntervals":
+          check(
+            b.data.length === 2 &&
+              b.data.every((d) => validInterval([d.low, d.high], d.value, 0, 1.6)) &&
+              filled(b.caption) &&
+              b.source.href.startsWith("https://"),
+            "EQ study",
+          );
+          break;
+        case "scorePaths":
+          check(b.raw === 58 && b.paths.length === 3 && b.paths.every((p) => filled(p.text)), "EQ scoring");
+          break;
+        case "table":
+          check(b.rows.length && b.rows.every((r) => r.length === b.columns.length), "EQ columns");
+          break;
+      }
+    }
+  });
+}

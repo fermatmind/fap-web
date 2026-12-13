@@ -18,7 +18,7 @@ type ScoredCondition = { axis: ConditionAxis; label: string };
 export type PortraitEvidence =
   | { mode: "documentedActivity"; evidenceId: `e${number}` }
   | { mode: "historicalEstimate"; evidenceId: "cox-1926" };
-export type FlagshipPortrait = { personId: string; displayName?: string; alternatives?: string; prompt?: string; evidenceId: `e${number}`; activity: string; interest: string };
+export type FlagshipPortrait = { personId: string; displayName?: string; reflection?: string; alternatives?: string; prompt?: string; evidenceId: `e${number}`; activity: string; interest: string };
 export type FlagshipMeter = { label: string; shortLabel?: string; value: number; tone?: "warm" | "green"; display?: string; ci?: ChartInterval };
 export type FlagshipVisual =
   | { kind: "bars"; label: string; maximum: number; values: readonly FlagshipMeter[] }
@@ -27,12 +27,12 @@ export type FlagshipVisual =
 type Cell = string | FlagshipLink;
 type Group = "activities" | "standard" | "jobs" | "tradeoffs" | "compare" | "evidence" | "days" | "workshop" | "darkAccent" | "scoreReadings";
 type StepCards =
-  | { type: "cards"; variant: "steps"; title?: string; caption?: string; columns: 3; items: readonly [FlagshipCard, FlagshipCard, FlagshipCard] }
+  | { type: "cards"; variant: "steps"; layout?: "takingFlow"; title?: string; caption?: string; columns: 3; items: readonly [FlagshipCard, FlagshipCard, FlagshipCard] }
   | { type: "cards"; variant: "steps"; title?: string; caption?: string; columns: 4; items: readonly [FlagshipCard, FlagshipCard, FlagshipCard, FlagshipCard] };
 
 export type FlagshipBlock =
   | StepCards
-  | { type: "cards"; items: readonly FlagshipCard[]; columns: 1 | 2 | 3 | 4; variant?: Group; title?: string; caption?: string }
+  | { type: "cards"; items: readonly FlagshipCard[]; columns: 1 | 2 | 3 | 4; anchor?: string; disclosure?: string; variant?: Group; title?: string; caption?: string }
   | { type: "modules"; items: readonly (FlagshipCard & { count: number; countLabel: string })[]; label: string; groups?: readonly { size: number; label: string; patterned?: boolean }[] }
   | { type: "spectra"; items: readonly (FlagshipCard & { axis: StyleAxis; ends: readonly [string, string] })[]; scale: string }
   | { type: "funnel"; items: Three<FlagshipCard>; sources: readonly FlagshipCard[] }
@@ -182,6 +182,69 @@ export type DiscFlagshipContent = {
   hero: FlagshipHeroCopy; start: string; toc: string; sections: string; swipe: string;
   preview: { title: string; tabs: Three<string> };
   chapters: Thirteen<DiscChapter>; faq: FlagshipFaq; closing: FlagshipClosingCopy;
+};
+
+export type SelfReportAxis = {
+  code: string;
+  name: string;
+  raw: number;
+  score: number;
+  reverse: number;
+  band: string;
+  prompt: string;
+  contrast: string;
+  check: string;
+};
+export type ProfilePair = {
+  tab: string;
+  axes: readonly [number, number];
+  title: string;
+  assumption: string;
+  explanation: string;
+  example: string;
+  check: string;
+};
+export type StudyInterval = { label: string; value: number; low: number; high: number };
+export type SelfReportBlock =
+  | SharedBlock
+  | import("./editorial").EvidenceTimeline
+  | {
+      type: "reportLayers";
+      items: readonly FlagshipCard[];
+      axes: readonly SelfReportAxis[];
+      title: string;
+      free: string;
+      optional: string;
+    }
+  | {
+      type: "keyBalance";
+      axes: readonly SelfReportAxis[];
+      title: string;
+      caption: string;
+      source: FlagshipLink;
+    }
+  | { type: "pairedReading"; axes: readonly SelfReportAxis[]; pairs: Three<ProfilePair & { readings: readonly [Field, Field, Field, Field] }>; caption: string }
+  | {
+      type: "referenceScale";
+      axes: readonly SelfReportAxis[];
+      bands: readonly { min: number; label: string }[];
+      title: string;
+      caption: string;
+    }
+  | {
+      type: "evidenceIntervals";
+      title: string;
+      caption: string;
+      source: FlagshipLink;
+      data: readonly StudyInterval[];
+    }
+  | { type: "scorePaths"; raw: number; title: string; paths: Three<FlagshipCard> }
+  | { type: "guidance"; title: string; items: Three<string> }
+  | { type: "trust"; text: string };
+export type SelfReportChapter = ChapterHeading & {
+  lead: string;
+  aliases?: readonly string[];
+  blocks: readonly SelfReportBlock[];
 };
 
 // Only registered variants can be rendered. Reserved keys have no content or UI yet.

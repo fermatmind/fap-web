@@ -17,7 +17,7 @@ export function HistoryPortraitGrid({ locale, stories, layout, holland = false }
   const t = wording(locale);
   validatePortraits(stories, layout);
   return <ul className={styles.zhRoleGrid}>
-    {stories.map(({ personId, evidenceId, activity, interest, displayName, alternatives, prompt }) => {
+    {stories.map(({ personId, evidenceId, activity, interest, displayName, reflection, alternatives, prompt }) => {
       const person = findHistoryPerson(personId);
       if (!person) throw new Error(`Unknown history person: ${personId}`);
       if (layout === "archetypeCases") return (
@@ -47,6 +47,7 @@ export function HistoryPortraitGrid({ locale, stories, layout, holland = false }
           <div className={styles.zhRoleCardCopy}>
             <strong>{interest}</strong>
             <p>{activity}</p>
+            {reflection && <p>{reflection}</p>}
             {alternatives && <p><b>{t("换成今天的你　", "換成是你　", "In your life · ")}</b>{alternatives}</p>}
             {prompt && <p><b>{t("问自己　", "問自己　", "Ask yourself · ")}</b>{prompt}</p>}
           </div>
