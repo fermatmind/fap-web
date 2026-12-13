@@ -10,9 +10,10 @@ export function EntertainmentAutoAds({ nonce }: { nonce: string }) {
   return <Script src={scriptSrc} strategy="afterInteractive" crossOrigin="anonymous" nonce={nonce} />;
 }
 
-export function EntertainmentDisplayAd({ slot, label, placement = "answer" }: {
+export function EntertainmentDisplayAd({ slot, label, placement = "answer", pending = false }: {
   slot: string;
   label?: string;
+  pending?: boolean;
   placement?: "answer" | "result";
 }) {
   const responsive = placement === "result";
@@ -21,7 +22,7 @@ export function EntertainmentDisplayAd({ slot, label, placement = "answer" }: {
   const [requested, setRequested] = useState(false);
 
   useEffect(() => {
-    if (requested) return;
+    if (pending || requested) return;
     const node = container.current;
     if (!node || !("IntersectionObserver" in window)) return;
     const observer = new IntersectionObserver(([entry]) => {
@@ -29,7 +30,7 @@ export function EntertainmentDisplayAd({ slot, label, placement = "answer" }: {
     }, { rootMargin: "240px 0px" });
     observer.observe(node);
     return () => observer.disconnect();
-  }, [requested, responsive]);
+  }, [pending, requested, responsive]);
 
   useEffect(() => {
     if (!requested || pushed.current) return;
@@ -43,7 +44,8 @@ export function EntertainmentDisplayAd({ slot, label, placement = "answer" }: {
   }, [requested]);
 
   return (
-    <aside ref={container} data-entertainment-ad-slot={placement} aria-label={label}
+    <aside ref={container} data-entertainment-ad-slot={pending ? undefined : placement}
+      aria-hidden={pending || undefined} aria-label={pending ? undefined : label}
       className="mx-auto mt-4 mb-8 max-w-full"
       style={responsive ? { width: "min(92%, 720px)", minHeight: 100 } : { width: 300, height: 250 }}>
       {requested && <>
@@ -59,8 +61,9 @@ export function EntertainmentDisplayAd({ slot, label, placement = "answer" }: {
 
 // The result can replace the quiz in the same document. Switch manual units
 // once, while leaving Google's Auto ads loader active for both stages.
-export function EntertainmentAnswerAd({ slot, resultSlot, label, children }: {
+export function EntertainmentAnswerAd({ slot, resultSlot, label, reserve = false, children }: {
   slot: string;
+  reserve?: boolean;
   resultSlot?: string;
   label: string;
   children: ReactNode;
@@ -89,7 +92,9 @@ export function EntertainmentAnswerAd({ slot, resultSlot, label, children }: {
 
   return (
     <>
-      {stage === "answer" && <EntertainmentDisplayAd slot={slot} label={label} />}
+      {(stage === "answer" || (reserve && stage === "waiting")) && (
+        <EntertainmentDisplayAd pending={stage === "waiting"} slot={slot} label={label} />
+      )}
       {stage === "result" && resultSlot &&
         <EntertainmentDisplayAd key={resultSlot} slot={resultSlot} label={label} placement="result" />}
       <div ref={content} data-entertainment-answer-ad>{children}</div>

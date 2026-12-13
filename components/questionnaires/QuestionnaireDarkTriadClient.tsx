@@ -23,7 +23,14 @@ export function QuestionnaireDarkTriadClient({ quiz, locale }: { quiz: Questionn
   const [answers, setAnswers] = useState<QuestionnaireAnswers>({}), [position, setPosition] = useState(0);
   const [stage, setStage] = useState<"welcome" | "answer" | "result">("welcome"), [message, setMessage] = useState("");
   const heading = useRef<HTMLHeadingElement>(null), result = scoreLikertQuestionnaire(quiz, answers), question = quiz.questions[position];
-  useEffect(() => { if (stage !== "welcome") heading.current?.focus(); }, [stage, position]);
+  const entered = useRef(false);
+  useEffect(() => {
+    if (stage === "welcome") return;
+    // Auto-start must not scroll past the introductory hint and opt-in.
+    const firstEntry = standalone && !entered.current && stage === "answer" && position === 0;
+    heading.current?.focus({ preventScroll: firstEntry });
+    entered.current = true;
+  }, [stage, position, standalone]);
   function reset(next: "welcome" | "answer") { setAnswers({}); setPosition(0); setMessage(""); setStage(next); if (next === "answer") recordStart(); }
   function advance() {
     if (!question || !answers[question.id]) { setMessage(zh ? displayText("请选择一个选项再继续。") : "Choose an option before continuing."); return; }
