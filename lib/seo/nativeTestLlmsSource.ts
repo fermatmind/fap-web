@@ -1,3 +1,4 @@
+import { article,locations,origin } from "@/lib/sevenSinsLocal/registry";
 import { discEntrySummary } from "@/lib/questionnaires/discPublicEntry";
 import { historyAtlasCopy } from "@/lib/entertainment/global-history/atlas";
 import {
@@ -53,6 +54,10 @@ function listTraditionalModeAEntries() {
 
 // These code-owned products use this same public catalog for their routes and
 // sitemap. They are a separate source, never a fallback for backend/CMS tests.
+export function sinsTestUrls(){
+  return locations().filter(p=>!p.endsWith(article)).map(p=>origin+p);
+}
+
 export function listNativeTestLlmsEntries() {
   const questionnaires = catalog.filter(test => test.slug !== "career-match").flatMap((test) => (["en", "zh"] as const).flatMap((locale: Locale) => {
     const path = `/${locale}/tests/explore/${test.slug}`;

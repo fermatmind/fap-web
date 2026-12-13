@@ -1,3 +1,4 @@
+import { isLang,slug as sinsSlug,article as sinsArticle } from "@/lib/sevenSinsLocal/registry";
 import { registeredReleasePath, isProtectedReleasePath } from "@/lib/contentRelease/registeredReleasePaths";
 import { careerDetailCacheTag } from "@/lib/career/api/fetchCareerJobBundle";
 import { normalizeDisplayLocale, type DisplayLocale } from "@/lib/i18n/locales";
@@ -21,6 +22,9 @@ type ContentReleasePayload = {
   content?: {
     type?: string;
     slug?: string;
+    org_id?:number;
+    translation_group_id?:string;
+    source_article_id?:number;
     locale?: string;
     path_scope?: string;
     published_revision_id?: number;
@@ -223,6 +227,36 @@ function rejectionReason(path: string | null): string | null {
 }
 
 export function collectPathDecisions(payload: ContentReleasePayload, requestOrigin = "https://fermatmind.com") {
+  const c = payload.content;
+  const paths = payload.cache_signal?.paths ?? [];
+  const urls = payload.cache_signal?.urls ?? [];
+  const raw = Array.isArray(paths) && Array.isArray(urls) ? [...paths,...urls] : null;
+  const localPath = raw?.some(p => {
+    const path = normalizePath(p, requestOrigin)?.toLowerCase();
+    return path && isLang(path.split("/")[1]) && path.includes(sinsArticle);
+  });
+  const marked = normalizeSlug(c?.translation_group_id) === sinsSlug || Number(c?.source_article_id) === 298;
+  if (normalizeSlug(c?.slug) === sinsSlug || marked || localPath) {
+    const invalid = {accepted: [] as string[], rejected: [{path: sinsArticle, reason: "sins_article_identity_invalid"}]};
+    if (!raw || c?.type !== "article" || c.slug !== sinsSlug || payload.operation !== undefined ||
+        raw.some(p => typeof p !== "string" || /[?#%\\]/.test(p) || p.trim() !== p || /\/\.{1,2}(?:\/|$)/.test(p))) return invalid;
+
+    const normalized = [...new Set(raw.map(p => normalizePath(p, requestOrigin)))];
+    if (marked || localPath || isLang(c.locale ?? "")) {
+      const expected = "/" + c.locale + sinsArticle;
+      if (!isLang(c.locale ?? "") || c.org_id !== 0 || c.source_article_id !== 298 || c.translation_group_id !== sinsSlug ||
+          !Number.isSafeInteger(c.published_revision_id) || Number(c.published_revision_id) <= 0 ||
+          !normalized.includes(expected) || normalized.some(p => p !== expected && p !== "/sitemap.xml")) return invalid;
+      return {accepted: normalized.filter((p):p is string => p !== null), rejected: [] as PathDecision[]};
+    }
+
+    // Only the native unmarked legacy envelope can enter the original branch.
+    const legacy = c.locale === "zh-CN" ? "zh" : c.locale;
+    if (!legacy || !["en", "zh", "zh-TW"].includes(legacy) ||
+        !normalized.includes("/" + legacy + sinsArticle) ||
+        normalized.some(p => !p || (!EXPLICIT_LOCALE_PREFIX.test(p) &&
+          !["/", "/llms.txt", "/llms-full.txt", "/sitemap.xml"].includes(p)))) return invalid;
+  }
   const { segment: locale } = releaseLocale(payload.content?.locale);
   const directPaths = [...(payload.cache_signal?.paths ?? []), ...(payload.cache_signal?.urls ?? [])]
     .map((path) => normalizePath(path, requestOrigin));
@@ -378,6 +412,9 @@ export async function POST(request: NextRequest) {
   const payload = (() => {
     try { return JSON.parse(rawBody) as ContentReleasePayload; } catch { return null; }
   })();
+  if (payload?.operation === "refresh_llms_full" && payload.content && collectPathDecisions(payload,request.nextUrl.origin).rejected.some(p=>p.reason==="sins_article_identity_invalid")) {
+    return NextResponse.json({ok:false,revalidated_paths:[],rejected_paths:[],invalidated_tags:[]},{status:400});
+  }
   if (payload?.operation === "refresh_llms_full") {
     // A scheduled refresh validates a replacement before writing it. Unlike a
     // publication/withdrawal notification, it must not invalidate the valid copy.
@@ -399,6 +436,9 @@ export async function POST(request: NextRequest) {
     }
   }
   const { accepted, rejected } = collectPathDecisions(payload ?? {}, request.nextUrl.origin);
+  if(rejected.some(p=>p.reason==="sins_article_identity_invalid")){
+    return NextResponse.json({ok:false,revalidated_paths:[],rejected_paths:rejected,invalidated_tags:[]},{status:400});
+  }
   const articleDetailOnlyIssue = validateArticleDetailOnlyScope(
     payload ?? {},
     { accepted, rejected },
@@ -447,7 +487,8 @@ export async function POST(request: NextRequest) {
 
   const contentType = String(payload?.content?.type ?? "").trim();
   const contentSlug = normalizeSlug(payload?.content?.slug);
-  const { tag: contentLocale } = releaseLocale(payload?.content?.locale);
+  const candidate=payload?.content?.locale??"";
+  const contentLocale = contentType==="article" && contentSlug===sinsSlug && isLang(candidate)? candidate:releaseLocale(candidate).tag;
   const invalidatedTags: string[] = [];
   if (CAREER_JOB_CONTENT_TYPES.has(contentType) && contentSlug) {
     const tag = careerDetailCacheTag(contentLocale, contentSlug);

@@ -1,0 +1,172 @@
+import { scoreMiniVirtuesQuestionnaire } from "@/lib/questionnaires/miniVirtues";
+import source from "@/lib/questionnaires/data/seven-sins-virtues-test.json";
+import { guides, article, origin } from "@/lib/sevenSinsLocal/registry";
+import type { PageProps } from "@/lib/sevenSinsLocal/content";
+import { Samples } from "./Radar";
+import { Schema } from "./Shell";
+import s from "./local.module.css";
+
+const examples = ["5444", "2525", "5243"].map((values, k) => {
+  const answers = Object.fromEntries(
+    source.questions.map((q, i) => [
+      q.id,
+      Math.floor(i / 4) === [0, 5, 6][k] ? values[i % 4] : "22332322"[i % 8],
+    ]),
+  );
+  const result = scoreMiniVirtuesQuestionnaire(source, answers);
+  if (result.status !== "complete" || result.model !== "dual")
+    throw Error("Invalid sample");
+  return result.miniVirtues;
+});
+export function Landing({
+  hasArticle,
+  copy,
+  u,
+  lang,
+  path,
+}: PageProps & { hasArticle: boolean; path: string }) {
+  const url = origin + path;
+  const cta = (
+    <a className={s.start} data-ent-start href={path + "/take"}>
+      {u[0]} →
+    </a>
+  );
+  return (
+    <main data-ent-landing data-ent-slot="B">
+      <section data-ent-module="hero" className={s.hero}>
+        <div>
+          <p className={s.facts}>{u[1]}</p>
+          <h1>{copy.h1}</h1>
+          <p>{copy.intro}</p>
+          {cta}
+          <small>{u[29]}</small>
+        </div>
+        <Samples copy={copy} u={u} samples={examples} />
+      </section>
+      <section data-ent-module="summary">
+        <p data-ent-summary>{copy.summary}</p>
+        <div className={s.grid}>
+          {["14 · " + u[40], "7 · " + u[7], u[39] + " · PNG"].map((t) => (
+            <strong key={t} data-ent-deliverable>
+              {t}
+            </strong>
+          ))}
+        </div>
+      </section>
+      <section data-ent-module="method">
+        <h2>{u[5]}</h2>
+        <p>
+          {u[30]} {u[6]}
+        </p>
+        <blockquote>
+          {u[2]} · {copy.questions[0]}
+        </blockquote>
+        <p data-ent-formula>(A + B − 2) × 12.5 = 0–100</p>
+      </section>
+      <section data-ent-module="profiles" id="guides">
+        <h2>{u[7]}</h2>
+        <div className={s.grid}>
+          {copy.pairs.map((p, i) => (
+            <article key={i} data-ent-result-id={guides[i].split("/").pop()}>
+              <h3 data-ent-title>{p.title}</h3>
+              <p data-ent-hook>{p.hook}</p>
+              <p data-ent-scene>{p.scene}</p>
+              <a data-ent-guide href={"/" + lang + guides[i]}>
+                {p.sin} · {p.virtue} →
+              </a>
+            </article>
+          ))}
+        </div>
+      </section>
+      <section data-ent-module="interpretation">
+        <h2>{u[8]}</h2>
+        <div className={s.grid}>
+          {u.slice(9, 12).map((t) => (
+            <p data-ent-interpretation key={t}>
+              {t}
+            </p>
+          ))}
+        </div>
+      </section>
+      <section data-ent-module="related">
+        <h2>{u[12]}</h2>
+        {hasArticle ? (
+          <a href={"/" + lang + article}>{u[41]} →</a>
+        ) : (
+          <a href="#guides">{u[7]}</a>
+        )}
+      </section>
+      <section data-ent-module="comparison">
+        <h2>{u[13]}</h2>
+        <table>
+          <thead>
+            <tr>
+              {u.slice(14, 18).map((t) => (
+                <th key={t}>{t}</th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {[18, 21, 24].map((n, i) => (
+              <tr key={n}>
+                <td>{u[n]}</td>
+                <td>{u[n + 1]}</td>
+                <td>{["28 × 1–5", "7 × 2", "7 + 7"][i]}</td>
+                <td>{u[n + 2]}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </section>
+      <section data-ent-module="reference">
+        <h2>{u[27]}</h2>
+        {copy.faq.map(({ q, a }, i) => (
+          <details data-ent-faq key={i} open={i < 3}>
+            <summary>{q}</summary>
+            <p data-ent-faq-answer>{a}</p>
+          </details>
+        ))}
+        <details data-ent-boundary>
+          <summary>{u[28]}</summary>
+          <p>{u[29]}</p>
+        </details>
+        {cta}
+      </section>
+      <Schema
+        value={{
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "WebApplication",
+              url,
+              name: copy.h1,
+              inLanguage: lang,
+              isAccessibleForFree: true,
+              offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+            },
+            {
+              "@type": "FAQPage",
+              mainEntity: copy.faq.map(({ q, a }) => ({
+                "@type": "Question",
+                name: q,
+                acceptedAnswer: { "@type": "Answer", text: a },
+              })),
+            },
+            {
+              "@type": "BreadcrumbList",
+              itemListElement: [
+                {
+                  "@type": "ListItem",
+                  position: 1,
+                  name: "FermatMind",
+                  item: origin + "/en",
+                },
+                { "@type": "ListItem", position: 2, name: copy.h1, item: url },
+              ],
+            },
+          ],
+        }}
+      />
+    </main>
+  );
+}

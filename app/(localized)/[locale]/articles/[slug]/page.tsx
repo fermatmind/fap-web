@@ -1,3 +1,6 @@
+import { liveArticles } from "@/lib/sevenSinsLocal/article";
+import { languageLinks, peers } from "@/lib/sevenSinsLocal/alternates";
+import { article as sinsArticle, slug as sinsSlug } from "@/lib/sevenSinsLocal/registry";
 import { ArticleEditorialLayout } from "@/components/articles/ArticleEditorialLayout";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -272,6 +275,7 @@ export async function generateMetadata({
         canonical: passport.canonical,
         languages: {
           ...passport.languages,
+          ...(slug===sinsSlug && traditionalAlternate ? peers(sinsArticle, await liveArticles()):undefined),
           ...(traditionalAlternate ? { "zh-TW": traditionalAlternate } : {}),
         },
       };
@@ -411,7 +415,7 @@ export default async function ArticleDetailPage({
       {shouldRenderStandaloneFaqJsonLd ? <JsonLd id={`article-faq-${slug}`} data={buildFAQPageJsonLd(faqItems)} /> : null}
       </>}
       navigation={<>
-        <ArticleLanguageNavigation article={article} />
+        {(slug===sinsSlug ? languageLinks(locale,sinsArticle, await liveArticles()):null) ?? <ArticleLanguageNavigation article={article} />}
         {introJumps.length > 0 ? (
           <nav aria-label="Quick jumps" className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
             {introJumps.map(({ href, label }) => (

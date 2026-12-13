@@ -1,3 +1,5 @@
+import { active,article as sinsArticle,test as sinsTest,match as sinsMatch,objects as sinsObjects,origin as sinsOrigin } from "@/lib/sevenSinsLocal/registry";
+import { peers } from "@/lib/sevenSinsLocal/alternates";
 import { encyclopediaSitemapEntries, enneagramEncyclopediaSitemapAlternates, learnSitemapEntries } from "@/lib/encyclopedia/sitemap";
 import { traditionalCombinationCodes } from "@/lib/career/interestDirectoryRoutes";
 import { supportDetailPath } from "@/lib/support/publicPaths";
@@ -161,6 +163,16 @@ export function buildPublicSitemapEntries(
       continue;
     }
 
+    // The backend owns article membership only. The local registry supplies
+    // public quiz objects, never /take, unknown IDs or internal rewrite URLs.
+    const prefix = path.split("/")[1];
+    const suffix = path.slice(prefix.length + 1).toLowerCase();
+    if (prefix.toLowerCase() === "sins-local") continue;
+    if (!["zh", "zh-TW", "en"].includes(prefix)) {
+      const normalizedTest = suffix.replace(/^\/tests\/play\//u, "/tests/explore/");
+      if (normalizedTest === sinsTest || normalizedTest.startsWith(sinsTest + "/")) continue;
+      if ((suffix === sinsArticle || suffix.startsWith(sinsArticle + "/")) && sinsMatch(path)?.suffix !== sinsArticle) continue;
+    }
     const loc = buildCanonicalLoc(path, siteUrl);
     const lastmod = normalizeLastmod(item?.lastmod);
     const existing = entriesByLoc.get(loc);
@@ -215,6 +227,8 @@ export function buildPublicSitemapXml(entries: PublicSitemapEntry[]): string {
 export function classifyPublicSitemapEntry(entry: PublicSitemapEntry): PublicSitemapFamily {
   const pathname = new URL(entry.loc).pathname;
 
+  const local = sinsMatch(pathname);
+  if (local) return local.suffix===sinsArticle?"articles":"tests";
   for (const { family, pattern } of FAMILY_PATH_PATTERNS) {
     if (pattern.test(pathname)) {
       return family;
@@ -295,7 +309,15 @@ export async function fetchBackendPublicSitemapSource(signal?: AbortSignal): Pro
       throw new Error(`Failed to fetch backend sitemap source: ${response.status}`);
     }
 
-    return (await response.json()) as BackendPublicSitemapPayload;
+    const payload = (await response.json()) as BackendPublicSitemapPayload;
+    if (!active().length || !Array.isArray(payload.items)) return payload;
+    const { liveArticles } = await import("@/lib/sevenSinsLocal/article");
+    const live = await liveArticles();
+    return { ...payload, items: payload.items.filter(item => {
+      const path = toOwnedPublicPath(item?.loc);
+      const local = sinsMatch(path);
+      return local?.suffix !== sinsArticle || live.includes(local.lang);
+    }) };
   } finally {
     timeoutSignal.cleanup();
   }
@@ -337,6 +359,14 @@ export function buildCompletePublicSitemapEntries(entries: PublicSitemapEntry[])
     for (const loc of locations) byLocation.set(loc, { ...byLocation.get(loc), loc, alternates });
   }
   for (const entry of encyclopediaSitemapEntries()) byLocation.set(entry.loc, { ...byLocation.get(entry.loc), ...entry });
+  for (const suffix of sinsObjects) {
+    const languages = active().filter(l=>suffix!==sinsArticle || byLocation.has(sinsOrigin+"/"+l+suffix));
+    const alternates=peers(suffix,languages);
+    if(!alternates) continue;
+    for(const loc of new Set(Object.values(alternates))){
+      if(byLocation.has(loc)||sinsMatch(new URL(loc).pathname))byLocation.set(loc,{...byLocation.get(loc),loc,alternates});
+    }
+  }
   const completed = [...byLocation.values()].sort((left, right) => left.loc.localeCompare(right.loc));
   if (!isFixedComparisonPreviewEnabled()) return completed;
 

@@ -1,0 +1,94 @@
+import { headers } from "next/headers";
+import { notFound } from "next/navigation";
+import { cache } from "react";
+import type { Metadata } from "next";
+import { isConfiguredStagingSiteUrl } from "@/lib/site";
+import {
+  match,
+  test,
+  article,
+  origin,
+  guides,
+} from "@/lib/sevenSinsLocal/registry";
+import { content } from "@/lib/sevenSinsLocal/content";
+import { readArticle, liveArticles } from "@/lib/sevenSinsLocal/article";
+import { peers } from "@/lib/sevenSinsLocal/alternates";
+import { Shell } from "@/components/sevenSinsLocal/Shell";
+import { Landing } from "@/components/sevenSinsLocal/Landing";
+import { Guide } from "@/components/sevenSinsLocal/Guide";
+import { Take } from "@/components/sevenSinsLocal/Take";
+import { Article } from "@/components/sevenSinsLocal/Article";
+
+type Props = { params: Promise<{ lang: string; parts: string[] }> };
+const get = cache(async (path: string) => {
+  const h = await headers();
+  const route = match(path);
+  if (!route || h.get("x-sins-local-path") !== path) notFound();
+  const { lang, suffix } = route;
+  const post = suffix === article ? await readArticle(lang) : null;
+  if (suffix === article && !post) notFound();
+  return {
+    data: await content(lang),
+    suffix,
+    post,
+    index: guides.indexOf(suffix),
+    take: suffix === test + "/take",
+    params: h.get("x-sins-local-params") === "1",
+  };
+});
+async function resolve(props: Props) {
+  const { lang, parts } = await props.params;
+  return get("/" + lang + "/" + parts.join("/"));
+}
+export async function generateMetadata(props: Props): Promise<Metadata> {
+  const {
+    data: { copy, lang },
+    suffix,
+    index,
+    take,
+    params,
+    post,
+  } = await resolve(props);
+  const pair = copy.pairs[index];
+  const canonical = origin + "/" + lang + (take ? test : suffix);
+  const title =
+    post?.seo ??
+    (pair ? pair.sin + " · " + pair.virtue + " — " + pair.title : copy.title);
+  const hidden = take || params || isConfiguredStagingSiteUrl();
+  return {
+    title,
+    description: post?.description ?? pair?.hook ?? copy.description,
+    alternates: {
+      canonical,
+      languages: hidden
+        ? undefined
+        : peers(suffix, post ? await liveArticles() : undefined),
+    },
+    robots: { index: !hidden, follow: !take },
+    openGraph: {
+      title,
+      url: canonical,
+      images: [
+        post?.og ?? origin + "/images/test-covers/seven-sins-virtues-test.webp",
+      ],
+    },
+  };
+}
+export default async function Page(props: Props) {
+  const { data, suffix, index, take, post, params } = await resolve(props);
+  const path = "/" + data.lang + test;
+  const hasArticle = take ? false : !!(post ?? (await readArticle(data.lang)));
+  return (
+    <Shell lang={data.lang} suffix={take || params ? "" : suffix}>
+      {take ? (
+        <Take {...data} />
+      ) : post ? (
+        <Article post={post} lang={data.lang} u={data.u} />
+      ) : index >= 0 ? (
+        <Guide hasArticle={hasArticle} {...data} index={index} />
+      ) : (
+        <Landing hasArticle={hasArticle} {...data} path={path} />
+      )}
+    </Shell>
+  );
+}
