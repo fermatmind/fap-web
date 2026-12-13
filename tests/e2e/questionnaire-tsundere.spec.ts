@@ -110,8 +110,9 @@ test("English Dere cards export the displayed PNG with counts by opt-in only", a
   const simple = card.getByRole("button", { name: "Simple Card" });
   await expect(simple).toHaveAttribute("aria-pressed", "true");
   const images: Buffer[] = [];
-  for (const detailed of [false, true]) {
-    if (detailed) await card.getByRole("button", { name: "Full Breakdown" }).click();
+  for (const mode of ["Simple Card", "Full Breakdown", "Story"]) {
+    const detailed = mode === "Full Breakdown";
+    await card.getByRole("button", { name: mode, exact: true }).click();
     const preview = card.locator("img");
     await expect(preview).toHaveAttribute("alt", detailed ? /with all four counts/ : /without counts/);
     const save = card.getByRole("link", { name: "Save PNG Card" });
@@ -119,10 +120,11 @@ test("English Dere cards export the displayed PNG with counts by opt-in only", a
     const [download] = await Promise.all([page.waitForEvent("download"), save.click()]);
     const bytes = readFileSync(await download.path());
     expect(bytes.subarray(1, 4).toString()).toBe("PNG");
-    expect([bytes.readUInt32BE(16), bytes.readUInt32BE(20)]).toEqual([1080, 1440]);
+    expect([bytes.readUInt32BE(16), bytes.readUInt32BE(20)]).toEqual([1080, mode === "Story" ? 1920 : 1440]);
     images.push(bytes);
   }
   expect(images[0].equals(images[1])).toBe(false);
+  expect(images[0].equals(images[2])).toBe(false);
   await card.getByRole("button", { name: "Retake" }).click();
   await finish(page, "en", "tsundere");
   await expect(simple).toHaveAttribute("aria-pressed", "true");

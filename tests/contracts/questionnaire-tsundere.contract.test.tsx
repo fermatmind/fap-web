@@ -1,3 +1,4 @@
+import { dereProfile, ids } from "@/lib/questionnaires/dereProfiles";
 import { prepareQuestionnaireResultReadings } from "@/lib/questionnaires/result-content/readings";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
@@ -79,6 +80,10 @@ describe("T031 original four-cultural-expression reflection", () => {
       states = next;
     }
     expect(states.size).toBe(969);
+    const keys = new Set<string>(), scenes = new Set<string>();
+    const locales = ["en", "zh", "zh-TW"] as const;
+    const titles = locales.map(() => new Set<string>());
+    const quotes = locales.map(() => new Set<string>());
     const matchSets = new Set<string>();
     for (const { counts, answers } of states.values()) {
       const expected = oracle(answers), actual = scoreArchetypeQuestionnaire(quiz, answers);
@@ -87,8 +92,22 @@ describe("T031 original four-cultural-expression reflection", () => {
       expect([...actual.profileIds].sort()).toEqual(expected.winners);
       expect(Object.values(actual.counts).reduce((sum, count) => sum + count, 0)).toBe(16);
       expect(actual).not.toHaveProperty("secondary"); expect(actual).not.toHaveProperty("matchPercentage");
+      const [first, second, third] = Object.values(counts).sort((a,b) => b-a);
+      locales.forEach((locale, i) => {
+        const persona = dereProfile(actual, locale);
+        expect(persona.top.map(j => ids[j]).sort()).toEqual(expected.winners);
+        expect(persona.close).toBe(first > second && first-second <= 2 && second >= 4 && second > third);
+        if (persona.close) expect(persona.cast.map(j => counts[ids[j]])).toEqual([first, second]);
+        expect(persona.title && persona.quote).toBeTruthy();
+        titles[i].add(persona.title);
+        quotes[i].add(persona.quote);
+        keys.add(persona.key);
+        scenes.add(persona.scene);
+      });
       matchSets.add([...actual.profileIds].sort().join("|"));
     }
+    for (const group of [keys, ...titles, ...quotes]) expect(group.size).toBe(27);
+    expect(scenes.size).toBe(15);
     expect(matchSets.size).toBe(15);
     console.info("Dere expression tropes: all969reachable four-count states and15highest-match sets; not4^16individual answer executions or psychometric validation.");
   });
