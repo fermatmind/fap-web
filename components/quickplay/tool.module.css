@@ -1,0 +1,257 @@
+.page {
+  max-width: 920px;
+  margin: auto;
+  padding: 32px clamp(12px, 4vw, 40px) 80px;
+  color: #133d34;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.page h1,
+.page h2,
+.page h3 {
+  font-family: Georgia, serif;
+  font-weight: 700;
+  line-height: 1.18;
+  text-wrap: balance;
+}
+.page h1 {
+  font-size: clamp(32px, 6vw, 58px);
+  margin: 16px 0 10px;
+  letter-spacing: -0.025em;
+}
+.page h2 {
+  font-size: clamp(23px, 3vw, 34px);
+  margin: 26px 0 12px;
+}
+.page h3 {
+  font-size: 21px;
+  margin: 14px 0;
+}
+.page a,
+.page summary {
+  color: #145848;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  cursor: pointer;
+}
+.page p {
+  margin: 8px 0;
+}
+.page article {
+  border-top: 1px solid #cdd9d3;
+  padding: 12px 0 20px;
+}
+.page button,
+.page select,
+.page textarea {
+  background: white;
+  color: #124336;
+  max-width: 100%;
+  min-height: 44px;
+  border: 1px solid #b7c9be;
+  border-radius: 12px;
+  padding: 8px 14px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.page button:hover {
+  border-color: #377562;
+}
+.page button[aria-pressed="true"] {
+  background: #145848;
+  color: white;
+}
+.page button:disabled {
+  opacity: 0.7;
+  cursor: default;
+}
+.page :focus-visible {
+  outline: 3px solid #ae6813;
+  outline-offset: 3px;
+}
+.page input {
+  accent-color: #145848;
+  margin-right: 10px;
+  width: 18px;
+  height: 18px;
+  vertical-align: middle;
+}
+.page label {
+  display: block;
+  padding: 8px 0;
+}
+.box {
+  margin: 22px 0 32px;
+  background: #faf7ef;
+  padding: clamp(12px, 2.5vw, 26px);
+  border-radius: 24px;
+  border: 1px solid #e2dece;
+  box-shadow: 0 14px 40px #153d340a;
+}
+.row,
+.page li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+.page li {
+  justify-content: space-between;
+  border-bottom: 1px solid #e0e6e2;
+  padding-bottom: 10px;
+}
+.page li span {
+  flex: 1;
+  min-width: 140px;
+}
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 14px 0;
+  font-size: clamp(12px, 2vw, 15px);
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.stats strong {
+  display: block;
+  font-size: clamp(15px, 3vw, 25px);
+}
+.page .pad,
+.choices button,
+.note {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  text-align: center;
+  border-radius: 18px;
+  line-height: 1.25;
+}
+.page .pad,
+.choices button {
+  background: #103e35;
+  color: #fff9eb;
+  border: none;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+  width: 100%;
+  font-size: clamp(25px, 4vw, 40px);
+  height: clamp(240px, 38svh, 390px);
+}
+.page .pad {
+  background-image: repeating-radial-gradient(
+    circle at 50% 50%,
+    transparent 0 64px,
+    #ffffff0c 65px 66px
+  );
+}
+.page .pad[data-state="wait"] {
+  background: #813b2c;
+}
+.page .pad[data-state="go"] {
+  background: #52eb99;
+  color: #083129;
+}
+.page .pad[data-state="run"] {
+  background-color: #155d4f;
+  font-size: 64px;
+}
+.page .pad[data-state="lock"] {
+  background: #435354;
+}
+.pad small,
+.choices small {
+  font-size: 16px;
+  letter-spacing: 0.04em;
+}
+.box details {
+  margin-top: 16px;
+}
+.box summary {
+  padding: 8px 0;
+}
+.choices {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.choices button {
+  height: auto;
+  min-height: 260px;
+  padding: 24px;
+  font-size: clamp(22px, 3vw, 32px);
+}
+.choices button:last-child {
+  background: #f7c574;
+  color: #163d33;
+}
+.choices button:hover {
+  box-shadow: inset 0 0 0 4px #317260;
+}
+.note {
+  min-height: 300px;
+}
+.preview {
+  width: min(100%, 450px);
+  margin: 18px 0;
+  border-radius: 14px;
+}
+.graph {
+  width: 100%;
+  margin-top: 16px;
+}
+@media (max-width: 580px) {
+  .page {
+    padding-top: 18px;
+  }
+  .page button:not(.pad),
+  .page select {
+    padding: 7px 10px;
+  }
+  .choices {
+    grid-template-columns: 1fr;
+  }
+  .choices button {
+    min-height: 138px;
+    gap: 10px;
+  }
+  .row {
+    gap: 6px;
+  }
+  .stats {
+    height: 53px;
+  }
+  .box {
+    margin-top: 12px;
+  }
+}
+@media (max-height: 500px) {
+  .page .pad {
+    height: 160px;
+  }
+}
+
+@media (max-width: 580px) {
+  .row select {
+    width: 100%;
+  }
+  .row:has(select) button {
+    flex: 1;
+    white-space: nowrap;
+  }
+  .page .row:has(select) button {
+    padding-inline: 4px;
+  }
+}
+
+/* Keep the hit target stable when a counter replaces the prompt in WebKit. */
+.pad > * {
+  pointer-events: none;
+}

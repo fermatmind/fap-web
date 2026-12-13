@@ -1,8 +1,8 @@
 # 费马第二批互动工具｜方案复核与单工作树工单
 
-2026-12-13 · 仅立项与准备 · fap-web 基线 `f42ce1fdca05a98738534b759290b4701f78aeac` · 本地分支 `feat/interactive-tools-batch2`
+2026-12-13 · 三语开发范围 · 同一个前端工作树、同一 PR 联合交付。验收证据以实际构建、测试、合并与线上读回为准。
 
-**三款保留。产品优先级沿用反应速度 → 朋友二选一 → CPS。工程先搭三款共用入口，反应速度跑通计时与出图后直接接 CPS，同时准备二选一题库。** 三款公开工具和同机盲选可以在一个前端工作树内闭环。异步邀请属于完整目标，列为独立依赖，不能以同机模式冒充。三款共 21 项，另有 6 项共用工作。全部待开发。
+三个产品各有 en、zh、zh-TW 入口，以下英文路径替换语言前缀即可。公开路径使用 /tests/explore/，由 Next 内部重写到 /tests/play/。首发无广告。W6–W8 异步邀请不在本期，好友猜答案使用现有朋友默契入口。
 
 ## 一、原扫描能支持什么
 
@@ -10,21 +10,21 @@
 
 |市场|词族|需求依据|搜索意图|竞品承接|本站主责与资产|具体差距与状态|优先级与最小动作|
 |---|---|---|---|---|---|---|---|
-|EN-US|reaction time test / reflex test|[90,500](https://www.semrush.com/website/humanbenchmark.com/overview/)|立刻测视觉反应，判断单次是否可靠|[TestReaction](https://testreaction.com/) 明示等绿、五次、均值与键盘操作|/en/tests/play/reaction-time-test · 参考现有独立游戏入口|真缺页候选，缺同输入五轮复盘|1 · 五轮中位数、误触重试、同机记录|
-|EN-US|would you rather questions / game for friends|[165,000](https://www.semrush.com/website/deepthoughtshed.com/overview/)|找可读题单或直接玩，朋友间对答案|[NerdSip](https://nerdsip.com/free-games/would-you-rather-questions/) 已有 240 题和投票，[WYR](https://www.would-you-rather-game.com/) 有分类与社区票数|/en/tests/play/would-you-rather · friendship-quiz 保留猜好友答案职责|真缺页候选，题单加游戏已有同类，验证分歧复盘价值|2 · 单人、可复制题单、双人盲选|
-|EN-US|cps test / click speed test / 5s / 10s|[135,000](https://www.semrush.com/website/cpstest.org/overview/)|比较短时爆发与持续速度|[CPSTest.org](https://cpstest.org/) 多档、默认 5 秒，[CPSTest.app](https://cpstest.app/) 主打实时图|/en/tests/play/cps-test · 打字速度独立保留|真缺页候选，缺分输入记录和逐秒复盘|3 · 首击计入、六档、结束隔离|
+|EN-US|reaction time test / reflex test|[90,500](https://www.semrush.com/website/humanbenchmark.com/overview/)|立刻测视觉反应，判断单次是否可靠|[TestReaction](https://testreaction.com/) 明示等绿、五次、均值与键盘操作|/en/tests/explore/reaction-time-test · 参考现有独立游戏入口|真缺页候选，缺同输入五轮复盘|1 · 五轮中位数、误触重试、同机记录|
+|EN-US|would you rather questions / game for friends|[165,000](https://www.semrush.com/website/deepthoughtshed.com/overview/)|找可读题单或直接玩，朋友间对答案|[NerdSip](https://nerdsip.com/free-games/would-you-rather-questions/) 已有 240 题和投票，[WYR](https://www.would-you-rather-game.com/) 有分类与社区票数|/en/tests/explore/would-you-rather · friendship-quiz 保留猜好友答案职责|真缺页候选，题单加游戏已有同类，验证分歧复盘价值|2 · 单人、可复制题单、双人盲选|
+|EN-US|cps test / click speed test / 5s / 10s|[135,000](https://www.semrush.com/website/cpstest.org/overview/)|比较短时爆发与持续速度|[CPSTest.org](https://cpstest.org/) 多档、默认 5 秒，[CPSTest.app](https://cpstest.app/) 主打实时图|/en/tests/explore/cps-test · 打字速度独立保留|真缺页候选，缺分输入记录和逐秒复盘|3 · 首击计入、六档、结束隔离|
 
-本轮核对可读页面，未重跑美国固定设备前十，也未完成竞品全程实玩。删除“前十必有”“用户各半”“5 秒转化最高”“零风险、高 RPM”承诺。90% 桌面来自 Human Benchmark 域名美国访问估值，不能推算单词设备分布。英、加、澳、德英文需求另验，德国英文页单列。三款均先用英文，简繁仅预留文案结构。原首页第七位已有气场颜色候选，本批不动首页。
+本轮核对可读页面，未重跑美国固定设备前十，也未完成竞品全程实玩。删除“前十必有”“用户各半”“5 秒转化最高”“零风险、高 RPM”承诺。90% 桌面来自 Human Benchmark 域名美国访问估值，不能推算单词设备分布。英、加、澳、德英文需求另验，德国英文页单列。三语同步。原首页第七位已有气场颜色候选，本批不动首页。
 
 ## 二、共用工作与依赖
 
 |编号|交付任务|完成判据|
 |---|---|---|
-|S1|三款使用 app/(localized)/[locale]/tests/play/ 下独立页。核 lib/entertainment/routing.ts 的 isMissingFunRoute、playRoutes.mjs、lib/contentRelease/registeredReleasePaths.ts 和入口调用方|仅三个英文主址 200。防止专页被旧目录判 404。未发布语种、未知子路径与重复 explore 入口不产生第二份可索引页面|
-|S2|英文目录提供可抓取链接。核 searchEntries.ts、sitemap.ts 和公开 sitemap 生成器。每页一个 H1、自指 canonical、可见说明与同源 FAQ，核结构化数据|原生成器会遍历 en/zh，改用限定英文的条目。新增恰好三条公开 URL，无假 hreflang、时长页、分享页或参数页。速度两页互链，二选一自然引向朋友默契|
+|S1|三款使用 app/(localized)/[locale]/tests/play/ 下独立页。核 lib/entertainment/routing.ts 的 isMissingFunRoute、playRoutes.mjs、lib/contentRelease/registeredReleasePaths.ts 和入口调用方|九个三语主址 200。防止专页被旧目录判 404。未发布语种、未知子路径与重复 explore 入口不产生第二份可索引页面|
+|S2|三语目录提供可抓取链接。核 searchEntries.ts、sitemap.ts 和公开 sitemap 生成器。每页一个 H1、自指 canonical、可见说明与同源 FAQ，核结构化数据|现有生成器处理 en/zh，繁中通过等价路径接入。新增九条公开 URL，三语 hreflang 互返，无多余语种、时长页、分享页或参数页。速度两页互链，二选一自然引向朋友默契|
 |S3|局部品牌样式、等高操作区、焦点与非颜色提示。共用本机历史、清除记录、SVG 曲线与本地 PNG 导出|320/390/768/1440 宽度验证首个动作可见、键盘可达、无裁切。拒绝存储仍能玩，导出失败能复制文本。状态切换测操作区坐标和布局偏移|
 |S4|先无广告验玩法。核 lib/entertainment/adPlacement.ts、广告布局、全局加载与账号 Auto ads 排除。单测验证三个路径不会误入问卷广告链|实看网络、DOM、锚定和插页。私有页始终无广告。以后开放正文位按下节复验，未验证不启用|
-|S5|沿 lib/analytics.ts 同意机制区分首次有效操作、完成、重试、导出成功、题单复制、双人完成、邀请创建和好友完成|每局完成只记一次。禁止记录逐击、答案、昵称、邀请凭证和私有链接。下载仅能确认导出或触发时按实际事件命名|
+|S5|沿 lib/analytics.ts 同意机制区分首次有效操作、完成、重试、导出成功、题单复制、双人完成和转测点击|每局完成只记一次。禁止记录逐击、答案、昵称、邀请凭证和私有链接。下载仅能确认导出或触发时按实际事件命名|
 |S6|汇总三款聚焦测试、类型、lint、变更范围与路由差异。公共目录和共享代码由单一集成窗处理|原 friendship-quiz 不变，九核心、首页、Cookie 和七宗罪冻结结果及高清图无改动。回退可逐款撤入口、页面及 sitemap，其他两款可用|
 
 **广告裁定。** [Google 游戏页说明](https://support.google.com/adsense/answer/2768340?hl=en)强烈建议至少 150px 或移除广告。[位置政策](https://support.google.com/adsense/answer/1346295?hl=en)同时要求避免与操作混淆。内部沿用速度两款 ≥200 CSS px、二选一 ≥150 CSS px，覆盖结果、重测、下载、单题和整组复制等全部控件，推翻原稿结算区统一 150px 的冲突。仅在远端静态正文考虑固定预留槽，标明 Advertisements，操作区上方无延迟插入。四档宽度加横屏、滚动、广告迟到及无填充都要测。局部位置稳定和整页 CLS 分记，不能靠 min-height 或冷却推定零误点。当前 adPlacement.ts 是路径筛选函数，新增档位名称不能控制广告后台。
@@ -44,16 +44,12 @@
 
 建议 H1 为 Would You Rather Questions & Game。首屏同时给一题、Play with a Friend 和 Jump to Questions。只展示已实现的模式。
 
-- **W1** 原创英文 6 组 × 20 题，共 120 题。Funny、Deep、Friends、Couples、Work Icebreakers、Money & Superpowers 共用稳定 ID、版本、两个选项及一句取舍说明。All Mix 是过滤器。每组够开 20 题，审核重复、偏置、隐私、冒犯和成人内容。
+- **W1** 原创 6 组 × 20 题，120 个 ID，三语共 360 条。Funny、Deep、Friends、Couples、Work Icebreakers、Money & Superpowers 共用稳定 ID、版本、两个选项及一句取舍说明。All Mix 是过滤器。每组够开 20 题，审核重复、偏置、隐私、冒犯和成人内容。
 - **W2** 同源 SSR 输出所有题及分类锚点，支持复制单题和整组、失败后手选。禁用 JS 仍可读 120 题。附聚会、旅行、会议、约会玩法与 FAQ。
-- **W3** 默认单人十题，无重复，A/B 后显示取舍和下一题，支持续玩。结算只复述本局选择，可沿用这十题发起双人局。无假票数和人格诊断。
+- **W3** 默认单人十题，无重复，A/B 后显示取舍和下一题，支持续玩。结算只复述本局选择，可沿用这十题开启同机对比。无假票数和人格诊断。
 - **W4** 同机传递模式。首人选择 10/20 题后遮屏交接，第二人同题同序独立作答，后退不露首人答案。只承诺同机体验，刷新前说明进度处理。
 - **W5** 一致率为相同选择数除以共同完成题数。按题序最多列三处分歧、三处一致，允许自选分享题。全同、全异、仅一处分歧和 7/10＝70% 均验。默认匿名 PNG，导出前预览，不推断“最意外”。
-- **W6** 异步方案先定数据边界。若坚持单前端工作树，可用两次传递，邀请仅带题组、版本及首人选择的加盐承诺，首人本机保留原答案和随机盐。好友锁定选择后回传，首人本机核对并自愿分享结果。明确回传内容、丢失本机记录及篡改失败行为，不能承诺双方即时查看。此方案仅作备选，未选定。
-- **W7** 原版一条链接、好友交卷后双方可回看，推荐独立服务端挑战契约。创建时绑定版本、题序、10/20 题和首人答案；受邀读题不返原答；交卷幂等，授权双方取回结果。处理关闭、过期、限流、断网和旧版本。单前端工作树内先做接口设计与模拟，真实持久化需可用服务。禁止篡改旧好友题库或把明文答案塞入链接。
-- **W8** 双浏览器真链验收创建、受邀、提交、发起人回看、重复提交和失效。私有页 noindex、no-store、无广告、不进站点地图、不泄露给第三方。未联通前隐藏异步按钮，不计为异步完成。
-
-**关键依赖证据。** fap-web 的 lib/friendship/api.ts:26–30 经 /friendship-browser 和 /v0.3/friendship 调用服务。只读核对本地 fap-api 的 ddaf39e08，backend/app/Http/Controllers/API/V0_3/FriendshipController.php:72–74 最少 30 题，backend/app/Services/Friendship/FriendshipQuiz.php:13–32 校验专用版本、题 ID、六类均衡与 30/60/90/120/150 档。可借鉴分享交互及权限分离，不能直接接 10/20 题。此为代码证据，未验证生产接口。W6 和 W7 为替代路径，按原需求优先 W7，W8 验原版。
+- **W6–W8 已替代** 只做同机盲选与匿名分享。转测朋友默契时开启独立新局，不传递答案、不承诺原题邀请、不新建服务端挑战。
 
 ## 五、手速挑战 · 7 项
 
@@ -69,8 +65,4 @@
 
 ## 六、执行顺序及验效
 
-同一工作树内依次完成 S1–S5 基础 → R1–R6 → C1–C7 → W1–W5 → W6/W7 选定路线与 W8 → S6。W1 提前准备，W7 依赖先核，避免拖住独立功能。每款单独保留可回退的提交。授权执行前重新 fetch 核基线，合并共享变更时遵守全局保护。本轮仅准备工作树与文档，未改业务代码、开 PR、发布、配置广告、调用付费 API、提交 GSC 或创建自动任务。
-
-- D+7 核三页发现、搜索词相关性、操作失败和误触迹象。D+14 比较设备与时长差异。D+28 对照前后两个完整 14 天，样本不足保留待判。按实际公开日分别起算。
-- GSC final、PT、英文精确页，USA/GBR/CAN/AUS/DEU 按设备拆分，页总量与查询子集分列。新页无行不填零。业务看完成局/开局、导出成功局/完成局、题单复制会话/题单浏览会话、产生好友完成的邀请/有效创建邀请。异步未上线时该指标不适用。
-- 广告开放后再看市场、设备、版位的实际 RPM、异常 CTR 和政策提示。异常先停对应版位。支持文章先看查询缺口，工具页已回答的内容不重复开页。首页候选以有效新增使用和收益另评。
+同一工作树按共用基础、反应速度、CPS、趣味二选一联调，联合验收后统一提交推送，单 PR。三语逐页核查目录、规范地址、语言互返、站点地图、无广告、操作与出图。按 D+7、14、28 建议观察各语种页面、国家与设备下的 GSC final 表现和有效开局、完成、导出触发、题单复制、同机对比与转测，缺行不补零。无广告时不评估 RPM，不安排自动任务。
