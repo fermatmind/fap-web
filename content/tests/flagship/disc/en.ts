@@ -846,7 +846,7 @@ export const discEn: DiscFlagshipContent = {
     },
     {
       question: "How long does DISC take, and can I finish later?",
-      answer: "Allow 5–8 minutes for 60 questions. If browser storage is available, unfinished answers stay in the same tab for up to 24 hours after the last save. Refreshing usually works, but closing the tab, switching accounts or changing devices may lose your progress.",
+      answer: "Allow 5–8 minutes for 60 questions. If browser storage is available, unfinished answers stay in this tab for up to 24 hours after the last save. Refreshing usually works, but closing the tab, switching accounts or changing devices may lose your progress.",
     },
     {
       question: "Does a DISC score of 75 put me in the 75th percentile?",
