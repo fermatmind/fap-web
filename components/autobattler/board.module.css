@@ -1,0 +1,317 @@
+.page {
+  background: #0a1121;
+  color: #eaf4ff;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+  padding: 24px 16px 80px;
+  --mint: #72f1cb;
+  --gold: #ffd083;
+}
+.wrap {
+  max-width: 1110px;
+  margin: auto;
+}
+.page a {
+  color: var(--mint);
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  display: block;
+  margin: 16px 0;
+}
+.crumb {
+  font-size: 14px;
+  color: #bbcbde;
+  padding: 0 0 18px;
+}
+.crumb a {
+  display: inline;
+}
+.arena,
+.duo,
+.guide {
+  border: 1px solid #395270;
+  border-radius: 24px;
+  padding: clamp(18px, 4vw, 54px);
+  margin-bottom: 24px;
+  scroll-margin-top: 95px;
+  background: #101d34;
+}
+.arena {
+  background:
+    linear-gradient(110deg, #0c1830 2%, #0b172ad9 47%, #10182daf),
+    url("/images/test-covers/autobattler-playstyle-quiz.webp") center/cover;
+}
+.arena:focus {
+  outline: none;
+}
+.page h1,
+.page h2,
+.page h3 {
+  color: white;
+  font-weight: 800;
+  line-height: 1.22;
+  text-wrap: balance;
+}
+.page h1 {
+  font-size: clamp(31px, 5vw, 62px);
+  max-width: 19em;
+  margin-bottom: 26px;
+  letter-spacing: -0.028em;
+}
+.page h2 {
+  font-size: clamp(24px, 3vw, 36px);
+  margin-bottom: 16px;
+}
+.page h3 {
+  font-size: 22px;
+  margin: 16px 0;
+}
+.page p {
+  margin: 14px 0;
+  color: #dae7f6;
+}
+.page small {
+  font-size: 14px;
+  color: #c8dcf1;
+  display: block;
+  margin: 12px 0;
+}
+.hero,
+.grid,
+.radar {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 20px;
+}
+.hero > div:first-child > p:first-child {
+  font-size: clamp(18px, 2.1vw, 25px);
+  margin-bottom: 30px;
+}
+.console,
+.grid > div,
+.preview {
+  background: #0b1428ed;
+  border: 1px solid #395270;
+  border-radius: 18px;
+  padding: 20px;
+  scroll-margin-top: 100px;
+}
+.console h3,
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.console h3 {
+  color: var(--gold);
+}
+.row small,
+.row b {
+  margin-right: auto;
+}
+.page button,
+.page select {
+  background: #1a3051;
+  color: #fff;
+  border: 1px solid #536b89;
+  border-radius: 12px;
+  font-weight: 650;
+  padding: 10px 16px;
+  min-height: 46px;
+  cursor: pointer;
+  margin: 4px 6px 4px 0;
+}
+.page button:hover,
+.page button[aria-pressed="true"],
+.page .primary {
+  background: var(--mint);
+  color: #0b1826;
+  border-color: var(--mint);
+}
+.page .primary:hover {
+  background: #acfbe5;
+}
+.page :focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 4px;
+}
+.badge {
+  display: grid;
+  place-items: center;
+  background: var(--gold);
+  color: #10182d;
+  width: 45px;
+  height: 48px;
+  clip-path: polygon(50% 0, 98% 25%, 98% 75%, 50% 100%, 2% 75%, 2% 25%);
+}
+.radar svg {
+  width: 100%;
+}
+.radar ol {
+  list-style: decimal inside;
+  color: #bdd0e3;
+  font-size: 14px;
+}
+.radar li {
+  border-bottom: 1px solid #294360;
+  padding: 4px 0;
+}
+.radar b,
+.page code,
+.question span {
+  color: var(--gold);
+}
+.radar b {
+  float: right;
+}
+.question {
+  max-width: 650px;
+  margin: auto;
+  min-height: 450px;
+}
+.question progress {
+  width: 100%;
+  accent-color: var(--mint);
+  height: 10px;
+  margin: 15px 0 30px;
+}
+.question > button {
+  display: block;
+  text-align: left;
+  width: 100%;
+  padding: 15px;
+  margin: 12px 0;
+  font-size: 18px;
+}
+.question span {
+  margin-right: 16px;
+}
+.question button:hover span,
+.question button[aria-pressed="true"] span {
+  color: inherit;
+}
+.page select,
+.page textarea,
+.preview img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+.grid label,
+.grid > div,
+.hero > div {
+  min-width: 0;
+}
+.page textarea {
+  color: #111;
+  background: white;
+  min-height: 150px;
+}
+.preview {
+  max-width: 400px;
+  margin: 16px 0;
+}
+.guide h2:not(:first-child) {
+  margin-top: 46px;
+}
+.guide code {
+  letter-spacing: 4px;
+  display: block;
+}
+.guide .grid {
+  align-items: stretch;
+}
+.guide details {
+  border-bottom: 1px solid #35506b;
+  padding: 16px 0;
+}
+.guide summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--mint);
+}
+.guide table {
+  table-layout: fixed;
+  width: 100%;
+}
+.guide td,
+.guide th {
+  text-align: left;
+  border-bottom: 1px solid #395270;
+  padding: 10px 5px;
+}
+@media (max-width: 830px) {
+  .hero,
+  .grid {
+    grid-template-columns: 100%;
+  }
+  .page {
+    padding-inline: 10px;
+  }
+  .console {
+    padding: 14px;
+  }
+  .radar {
+    gap: 6px;
+  }
+  .guide table {
+    font-size: 13px;
+  }
+  .page h1 {
+    margin-bottom: 12px;
+  }
+}
+@media (max-width: 450px) {
+  .radar {
+    grid-template-columns: 100%;
+  }
+  .radar svg {
+    max-width: 200px;
+    margin: auto;
+  }
+  .row {
+    gap: 2px;
+  }
+  .page button {
+    padding: 10px 13px;
+  }
+  .question > button {
+    font-size: 16px;
+  }
+}
+.page .question select {
+  max-width: 165px;
+  font-size: 14px;
+}
+.arena:lang(zh) h1 {
+  font-size: clamp(22px, 4.6vw, 54px);
+  text-wrap: wrap;
+  word-break: keep-all;
+}
+.insights {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+}
+.insights > div {
+  border-top: 2px solid var(--mint);
+  padding: 18px;
+  background: #182941;
+}
+.guide .row a {
+  margin: 0 8px 12px 0;
+}
+
+.badge {
+  position: relative;
+}
+.badge::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  background: #0b1428;
+  clip-path: polygon(31% 0, 69% 0, 50% 19%);
+}
