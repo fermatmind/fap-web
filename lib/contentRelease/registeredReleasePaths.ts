@@ -1,3 +1,4 @@
+import { roundGuide } from "@/lib/entertainment/roundGuides";
 import { isFixedComparisonPreviewEnabled } from "@/lib/career/fixedComparisonPreview";
 import { getModularComparisonIndexEntry } from "@/lib/career/modularComparisons/discoverability";
 import { legacyModularComparisonSpecs } from "@/lib/career/modularComparisons/legacy";
@@ -48,6 +49,7 @@ export function registeredReleasePath(path: string): string | null {
     || (/^\/tests(?:\/[a-z0-9-]+)?$/.test(suffix) && traditionalPath(path))
   )) return path;
 
+  if (roundGuide(suffix)) return entertainmentReaderPath(path);
   const entry = /^\/tests\/(explore|play)\/([a-z0-9][a-z0-9-]*)$/.exec(suffix);
   if (!entry) return null;
   const [, collection, slug] = entry;

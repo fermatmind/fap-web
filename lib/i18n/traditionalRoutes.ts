@@ -1,3 +1,4 @@
+import { roundGuide } from "@/lib/entertainment/roundGuides";
 import quickTools from "@/lib/entertainment/quickTools.json";
 import { isSavedCareerAssessmentPath } from "@/lib/career/privateAssessmentResultPath";
 import { supportDetailPath } from "@/lib/support/publicPaths";
@@ -66,7 +67,7 @@ export function traditionalPath(pathname: string): string | null {
   if (path === "/pricing") return "/zh-TW/pricing";
   if (isCoreSharePath(path)) return `/zh-TW${path}`;
   if (isGta6PublicPath(`/zh-TW${path}`)) return `/zh-TW${path}`;
-  if (quickTools.some(slug => path === `/tests/explore/${slug}`)) return `/zh-TW${path}`;
+  if (roundGuide(path) || quickTools.some(slug => path === `/tests/explore/${slug}`)) return `/zh-TW${path}`;
   if (isFriendshipDisplayPath(path)) return `/zh-TW${path}`;
   if (traditionalLegacyStoryPath(path)) return `/zh-TW${path}`;
   if (relationshipQuestionnaireRoute(path) || traditionalArchetypeRoute(path) || traditionalPracticeRoute(path) || traditionalLikertRoute(path) || traditionalDirectionalRoute(path) || traditionalObservationRoute(path)) return `/zh-TW${path}`;

@@ -1,4 +1,7 @@
 "use client";
+import volume from "../rounds/picks.json";
+import { gameScore } from "../rounds/story";
+import { PickReport } from "../rounds/Report";
 import { useState, useEffect, useRef } from "react";
 import { copy, language, type L } from "./copy";
 import { compare } from "./math";
@@ -105,6 +108,7 @@ export function Game({ l, deck }: Props) {
         setAnswers([]);
         setStep("pass");
       } else {
+        setHidden(a.map((_, i) => i));
         setStep("result");
         event(2, "pair_complete");
       }
@@ -116,9 +120,7 @@ export function Game({ l, deck }: Props) {
     "請交給第二位玩家",
   );
   const { same, diff, percent } = compare(first, answers);
-  const score = mode
-    ? c.same + " · " + same.length + "/" + total + " (" + percent + "%)"
-    : c.you;
+  const score = gameScore(l, mode, same.length, percent);
   const line = (i: number) =>
     i +
     1 +
@@ -184,6 +186,7 @@ export function Game({ l, deck }: Props) {
           <button
             onClick={() => {
               if (answers.length === total) {
+                setHidden(answers.map((_, i) => i));
                 setStep("result");
                 event(2, "complete");
               } else setStep("ask");
@@ -204,6 +207,15 @@ export function Game({ l, deck }: Props) {
       {step === "result" && (
         <>
           <h2 tabIndex={-1}>{score}</h2>
+          <PickReport
+            book={volume}
+            l={l}
+            pool={pool}
+            first={first}
+            answers={answers}
+            score={score}
+            again={() => reset(-1, 0)}
+          />
           <p>
             {t(
               "Check the picks to include on your card.",
@@ -231,6 +243,7 @@ export function Game({ l, deck }: Props) {
             </div>
           ))}
           <Share
+            key={hide.join(",")}
             l={l}
             tool={2}
             lines={[score, ...shown.filter((i) => !hide.includes(i)).map(line)]}

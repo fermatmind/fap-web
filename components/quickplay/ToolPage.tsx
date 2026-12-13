@@ -1,3 +1,4 @@
+import { Reading } from "../rounds/Guide";
 import { Fragment } from "react";
 import { GuideAd } from "./GuideAd";
 import { Transfer } from "./Share";
@@ -159,6 +160,7 @@ export function ToolPage({ locale, tool: i, adSlot }: { locale: string; tool: To
           : c.title[1 - i]}{" "}
         →
       </Transfer>
+      <Reading l={l} product={tools[i]} />
     </main>
   );
 }

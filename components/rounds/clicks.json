@@ -1,0 +1,1184 @@
+{
+  "C7-0": {
+    "basic": true,
+    "zh": {
+      "name": "一秒萤火",
+      "line": "点亮一格就收工",
+      "body": [
+        "这只萤火虫只亮了一秒。第一下既启动计时也算一次，截止前收到的有效点击都放在同一格。总次数和每秒次数数值相同，因为这局恰好只有一秒。",
+        "单格看不出前后变化。想知道第二秒以后会怎样，可以另开五秒局，照旧用同一只手和同一种输入方式，再看看第一格之后的四格。新一局会单独计分。"
+      ]
+    },
+    "zh-TW": {
+      "name": "一秒螢火",
+      "line": "點亮一格就收工",
+      "body": [
+        "這隻螢火蟲只亮了一秒。第一下既啟動計時也算一次，截止前收到的有效點選都放在同一格。總次數和每秒次數數值相同，因為這局恰好只有一秒。",
+        "單格看不出前後變化。想知道第二秒以後會怎樣，可以另開五秒局，照舊用同一隻手和同一種輸入方式，再看看第一格之後的四格。新一局會單獨計分。"
+      ]
+    },
+    "en": {
+      "name": "One Second Firefly",
+      "line": "One bright second",
+      "body": [
+        "This firefly shines for one second. The starting click counts, along with every valid hit before the cutoff. The total equals the rate because the round lasts exactly one second.",
+        "One bar gives no before and after. Start a separate five-second run with the same hand and input to see what follows the first bar."
+      ]
+    }
+  },
+  "C0-0": {
+    "basic": false,
+    "zh": {
+      "name": "掌心 · 收帆鲸",
+      "line": "第五格空着，看看第三格留下了什么",
+      "body": [
+        "五秒钟的海面上，收帆鲸留下了一道没碰到岸边的水纹。计时走到最后一秒时，页面没收到新的点击。前面哪怕有一秒特别热闹，这个结尾也会先被看见。短局有个方便之处，你还记得最后一次抬手时自己在看哪里。先留住那个画面，想想是觉得时间已经到了，还是本来就只想点够一个数。两种玩法会在岸边留下很像的空白。",
+        "五格里最后一格空白，先看第三格能不能接住第四格。假如第三格也没点到，问题就不只在终点。下次五秒局在心里把第三秒读作还有两秒，再看第五格能否留下至少一次有效点击。",
+        "最容易看走眼的情形，是第四格比前面每一格都高。听起来那串急促的声音像是冲过了终点，可它们全记在终点前一格。反过来，前四格每格只点一下，第五格依然会空着，根本不需要有一次冲刺才能得到这只鲸。你可以放心拿前四格相加，看看在这段很短的时间里确实收到了多少次输入。把这个数除以四得到的是局部速度，记成绩时仍得把空着的一秒算进去。",
+        "给自己出道听觉小题。再开五秒，眼睛留在点击区，照平常的方式开始，听见自己心里预定的最后一声时，先别把手挪走，让下一声自然接上，计时结束就停。揭晓前先猜这声落进了哪一格。若第五格亮了，回头检查第四格少了几下，就能分清是原来的收尾挪晚了一点，还是确实多接了一拍。若猜错了，留意下次松手时倒计时还剩多少。把猜中的那一声当作下一次五秒挑战的收尾提示。"
+      ]
+    },
+    "zh-TW": {
+      "name": "掌心 · 收帆鯨",
+      "line": "第五格空著，看看第三格留下了什麼",
+      "body": [
+        "五秒鐘的海面上，收帆鯨留下了一道沒碰到岸邊的水紋。計時走到最後一秒時，頁面沒收到新的點選。前面哪怕有一秒特別熱鬧，這個結尾也會先被看見。短局有個方便之處，你還記得最後一次抬手時自己在看哪裡。先留住那個畫面，想想是覺得時間已經到了，還是本來就只想點夠一個數。兩種玩法會在岸邊留下很像的空白。",
+        "五格里最後一格空白，先看第三格能不能接住第四格。假如第三格也沒點到，問題就不只在終點。下次五秒局在心裡把第三秒讀作還有兩秒，再看第五格能否留下至少一次有效點選。",
+        "最容易看走眼的情形，是第四格比前面每一格都高。聽起來那串急促的聲音像是衝過了終點，可它們全記在終點前一格。反過來，前四格每格只點一下，第五格依然會空著，根本不需要有一次衝刺才能得到這只鯨。你可以放心拿前四格相加，看看在這段很短的時間裡確實收到了多少次輸入。把這個數除以四得到的是局部速度，記成績時仍得把空著的一秒算進去。",
+        "給自己出道聽覺小題。再開五秒，眼睛留在點選區，照平常的方式開始，聽見自己心裡預定的最後一聲時，先別把手挪走，讓下一聲自然接上，計時結束就停。揭曉前先猜這聲落進了哪一格。若第五格亮了，回頭檢查第四格少了幾下，就能分清是原來的收尾挪晚了一點，還是確實多接了一拍。若猜錯了，留意下次鬆手時倒計時還剩多少。把猜中的那一聲當作下一次五秒挑戰的收尾提示。"
+      ]
+    },
+    "en": {
+      "name": "Pocket Sailfolder",
+      "line": "An empty fifth puts the third in focus",
+      "body": [
+        "Your five-second wake stops short of shore. No click registered in the last second, and that takes precedence over even a spectacular earlier burst. One nice thing about a short round is that you may still remember where you were looking when you lifted your finger. Did the round feel over, or had you reached a number you had in mind? Both can leave the same empty space.",
+        "The empty fifth puts a spotlight on the third. A blank there means the gap extends beyond the finish. Say two to go at second three and check the fifth for a hit.",
+        "A tall fourth bar can fool the ear. A rush that sounded like a finish could have landed a second early. A single click in each of the first four seconds followed by silence earns the whale too. Add the first four counts to see exactly what registered there. Dividing by four gives a local pace. Your score includes the empty second as well.",
+        "Try a listening game. Stay over the target and let one more beat follow what feels like your final click, stopping when time runs out. Guess where it landed before looking. If the fifth bar lights up, check what the fourth gave up. Did you move the finish or add a beat? If you guessed wrong, notice the time left when you let go next time. Use a correct guess as your finishing cue for the next sprint."
+      ]
+    }
+  },
+  "C1-0": {
+    "basic": false,
+    "zh": {
+      "name": "掌心 · 跳岛蛙",
+      "line": "五块踏板中间，留了一步跨跳",
+      "body": [
+        "跳岛蛙落在第五块踏板上时，身后至少有一块没踩亮。五秒这么短，一次转头看数字的工夫就可能跨过整格。值得高兴的是终点有你留下的声音，哪怕前面空了几步，你依然赶上了最后一秒。想看清这一跳有多远，先把五格当成五个脚印，从右往左找到第一个空位，再看看空位左边有没有起跳的地方。若声音从空白之后才开始，这一跳其实是登场。",
+        "第一格和第五格之间只隔三个位置，空一格就足以把这座小桥拆开。找找空格前后的数字是否比其他地方更密。下一局给桥中间留一次有意的点击，别为补桥反而把岸边也掏空了。",
+        "假设两只小蛙都点了八次，一只在第二格和第四格各歇了一次，另一只只在正中央歇了一次。记分牌上两只并排站，手上玩的却是两种游戏。前一只每次都要重新找到起点，后一只可以把左右各自连成一段。还有一种容易忽视的情况，连续两下落在某一秒的开头和结尾，整格虽然亮着，听起来照样隔得很远。图能让你数出缺了几块木板，却没有把每一次抬手的时间都写出来。",
+        "玩一局小小的修桥游戏。先挑离终点最近的那块空板，记住它前后各响了几声。重新开始后只做一件事，让那几声听起来更均匀，到第五秒照旧落地。再看刚才选的地方和它身旁的两格。如果三处一起亮了，就算总数少一下，也成功把一次大跨步拆成了小步。若原来的空位跑到了旁边，试着把脚步放慢到能一声声数清，再看看空板是不是还跟着你走。"
+      ]
+    },
+    "zh-TW": {
+      "name": "掌心 · 跳島蛙",
+      "line": "五塊踏板中間，留了一步跨跳",
+      "body": [
+        "跳島蛙落在第五塊踏板上時，身後至少有一塊沒踩亮。五秒這麼短，一次轉頭看數字的工夫就可能跨過整格。值得高興的是終點有你留下的聲音，哪怕前面空了幾步，你依然趕上了最後一秒。想看清這一跳有多遠，先把五格當成五個腳印，從右往左找到第一個空位，再看看空位左邊有沒有起跳的地方。若聲音從空白之後才開始，這一跳其實是登場。",
+        "第一格和第五格之間只隔三個位置，空一格就足以把這座小橋拆開。找找空格前後的數字是否比其他地方更密。下一局給橋中間留一次有意的點選，別為補橋反而把岸邊也掏空了。",
+        "假設兩只小蛙都點了八次，一隻在第二格和第四格各歇了一次，另一隻只在正中央歇了一次。記分牌上兩只並排站，手上玩的卻是兩種遊戲。前一隻每次都要重新找到起點，後一隻可以把左右各自連成一段。還有一種容易忽視的情況，連續兩下落在某一秒的開頭和結尾，整格雖然亮著，聽起來照樣隔得很遠。圖能讓你數出缺了幾塊木板，卻沒有把每一次抬手的時間都寫出來。",
+        "玩一局小小的修橋遊戲。先挑離終點最近的那塊空板，記住它前後各響了幾聲。重新開始後只做一件事，讓那幾聲聽起來更均勻，到第五秒照舊落地。再看剛才選的地方和它身旁的兩格。如果三處一起亮了，就算總數少一下，也成功把一次大跨步拆成了小步。若原來的空位跑到了旁邊，試著把腳步放慢到能一聲聲數清，再看看空板是不是還跟著你走。"
+      ]
+    },
+    "en": {
+      "name": "Pocket Island Hopper",
+      "line": "A leap between five stepping stones",
+      "body": [
+        "The frog landed on step five with at least one dark step behind it. In a five-second game a glance at the count could span a whole step. You still caught the finish. Read back from the right to the first gap and look for a takeoff print to its left. If the sounds only begin after the gap, that leap was an entrance.",
+        "Only three steps connect the first and fifth. Look for busy banks around the gap. Place one deliberate tap on the bridge without emptying either shore.",
+        "Picture two frogs with eight clicks each. One skips steps two and four. The other skips only the middle. They tie on the scoreboard, yet one keeps starting again while the other gets a run on each bank. Even a lit step can hold two clicks almost a second apart. You can count missing boards here without knowing the timing of every release.",
+        "Try repairing the gap nearest the finish. Remember the sounds on either side and space them a little more evenly on your next run. Keep your fifth-step landing. If all three positions light up, you traded a leap for small steps even if the total fell by one. If the gap moved next door, slow to a countable beat and see if it follows."
+      ]
+    }
+  },
+  "C2-0": {
+    "basic": false,
+    "zh": {
+      "name": "掌心 · 扬帆鹭",
+      "line": "中间一格，藏着起飞的提示",
+      "body": [
+        "五秒里，扬帆鹭把最值得回看的镜头留给了最后两秒。每一格都有点击，第四和第五格加起来又比第一和第二格多出一截。于是中间那一秒成了特别有趣的旁观者，既没有替开头凑数，也没有帮结尾加分。把它想成白鹭从浅水里抬脚的瞬间，你可以从这里向两边张望，看看翅膀还没打开之前，水面上是不是已经有了越来越密的波纹。",
+        "末两秒多出来的次数，可能在第三秒就已经露头。拿第三格乘二，只用来猜尾巴的总数。猜得接近，就试着把第三秒那套动作搬到第二秒；若差很远，先找到第四格开始时做的改变。",
+        "末尾占了上风，有两种很不一样的声音值得仔细听。假如第四秒和第五秒各有五下，你可能听见一串从中间顺滑过渡来的连点。换成第四秒八下、第五秒两下，尾段合计丝毫没变，最后一下却可能隔了好久才落下。两种结尾都能让开头合计六下的那局飞起来。可见最末一格就算比第一格矮，白鹭照样能离开水面。学会辨认哪一种更接近刚才的手感，就知道下次该保留哪一小段。",
+        "想把这次起飞玩得更清楚，开局前先用声音模仿最后两格，听听自己能不能把那几下分成一样长的两组。再玩时头两秒照旧，第三秒给自己一个抬脚的提示，余下两秒照刚才的声音去点。结束先核对尾段合计，再看两格之间的距离。能把相近的次数铺得更均匀，就多了一种起飞方式。若合计反而少了，原来那一下短促的发力也许正是你想保留的乐趣。"
+      ]
+    },
+    "zh-TW": {
+      "name": "掌心 · 揚帆鷺",
+      "line": "中間一格，藏著起飛的提示",
+      "body": [
+        "五秒裡，揚帆鷺把最值得回看的鏡頭留給了最後兩秒。每一格都有點選，第四和第五格加起來又比第一和第二格多出一截。於是中間那一秒成了特別有趣的旁觀者，既沒有替開頭湊數，也沒有幫結尾加分。把它想成白鷺從淺水裡抬腳的瞬間，你可以從這裡向兩邊張望，看看翅膀還沒打開之前，水面上是不是已經有了越來越密的波紋。",
+        "末兩秒多出來的次數，可能在第三秒就已經露頭。拿第三格乘二，只用來猜尾巴的總數。猜得接近，就試著把第三秒那套動作搬到第二秒；若差很遠，先找到第四格開始時做的改變。",
+        "末尾佔了上風，有兩種很不一樣的聲音值得仔細聽。假如第四秒和第五秒各有五下，你可能聽見一串從中間順滑過渡來的連點。換成第四秒八下、第五秒兩下，尾段合計絲毫沒變，最後一下卻可能隔了好久才落下。兩種結尾都能讓開頭合計六下的那局飛起來。可見最末一格就算比第一格矮，白鷺照樣能離開水面。學會辨認哪一種更接近剛才的手感，就知道下次該保留哪一小段。",
+        "想把這次起飛玩得更清楚，開局前先用聲音模仿最後兩格，聽聽自己能不能把那幾下分成一樣長的兩組。再玩時頭兩秒照舊，第三秒給自己一個抬腳的提示，餘下兩秒照剛才的聲音去點。結束先核對尾段合計，再看兩格之間的距離。能把相近的次數鋪得更均勻，就多了一種起飛方式。若合計反而少了，原來那一下短促的發力也許正是你想保留的樂趣。"
+      ]
+    },
+    "en": {
+      "name": "Pocket Rising Heron",
+      "line": "One middle bar marks the runway",
+      "body": [
+        "Your heron saved a revealing shot for the last two seconds. Every second has clicks, and four plus five comfortably beats one plus two. The middle second has a lovely view without contributing to either side. Stand there as the bird lifts a foot from the shallows. Were the ripples already drawing closer before the wings opened?",
+        "Double the third bar to predict the final pair. A close guess invites moving the third rhythm to second two. A miss sends you back to the transition into four.",
+        "Five and five can sound like one smooth run. Eight and two gives the same ten with room for a long wait before the last click. Both lift off against an opening pair totaling six. The last bar can even fall short of the first. Which sound felt more like yours? That’s the passage to keep.",
+        "Before another go, sound out the last pair in two equal-length groups. Start as usual, cue the lift in second three and tap out the ending you rehearsed. Check its total and the gap between the bars. Similar volume spread more evenly gives you a second takeoff. A lower total might remind you how much you liked the original burst."
+      ]
+    }
+  },
+  "C3-0": {
+    "basic": false,
+    "zh": {
+      "name": "掌心 · 流星豹",
+      "line": "短跑第一拍，给后面留多少光",
+      "body": [
+        "流星豹在五秒里留下一道很短的亮线，最先照亮水面的是开头那两格。第一和第二秒加起来明显多于第四和第五秒，五格却都有声音。也就是说，你完全可以一边保留最后那一下，一边让开场成为这次短跑里更抢眼的一端。把这五秒念成一句只有五个字的话，前两个字读得比末两个字响一些，正中间那个字怎么念，就成了你给这一局安排转折的自由。",
+        "这条流星的尾巴只有两格，少点一次也会显得很明显。先看开头两格相加需要少几次才会和末尾打平。若差别只有一两下，下次五秒先把这几下平均分到第三和第四格，看看整局有没有变。",
+        "假如开头是四下接六下，末尾是三下接五下，最后一秒其实比第一秒还多一下。单独挑两端的数字看，很容易讲成越点越快。把第二秒和第四秒放回来，才会听出原来那次抢拍有多响。还有一种可能，第三秒比前后都密，流星最亮的位置恰好落在没人拿来比较的地方。所以值得带走的线索是开头这两步怎样配合，特别是那一下稍重的声音究竟落在起步还是紧随其后。",
+        "换个玩法，下一次把五个字在心里念一遍，故意把原来开头最响的那个字读轻一点，在第四个字上找回相同的重音。玩完先问自己有没有听见那一下，再把第二格和第四格对着看。若第四格真的抬起来了，别急着看画像有没有换，先数整局一共留下了几次点击。总数相近就意味着你给同一句话换了个读法，原先一闪而过的开场也有机会在靠近终点时再亮一次。"
+      ]
+    },
+    "zh-TW": {
+      "name": "掌心 · 流星豹",
+      "line": "短跑第一拍，給後面留多少光",
+      "body": [
+        "流星豹在五秒裡留下一道很短的亮線，最先照亮水面的是開頭那兩格。第一和第二秒加起來明顯多於第四和第五秒，五格卻都有聲音。也就是說，你完全可以一邊保留最後那一下，一邊讓開場成為這次短跑裡更搶眼的一端。把這五秒念成一句只有五個字的話，前兩個字讀得比末兩個字響一些，正中間那個字怎麼念，就成了你給這一局安排轉折的自由。",
+        "這條流星的尾巴只有兩格，少點一次也會顯得很明顯。先看開頭兩格相加需要少幾次才會和末尾打平。若差別只有一兩下，下次五秒先把這幾下平均分到第三和第四格，看看整局有沒有變。",
+        "假如開頭是四下接六下，末尾是三下接五下，最後一秒其實比第一秒還多一下。單獨挑兩端的數字看，很容易講成越點越快。把第二秒和第四秒放回來，才會聽出原來那次搶拍有多響。還有一種可能，第三秒比前後都密，流星最亮的位置恰好落在沒人拿來比較的地方。所以值得帶走的線索是開頭這兩步怎樣配合，特別是那一下稍重的聲音究竟落在起步還是緊隨其後。",
+        "換個玩法，下一次把五個字在心裡念一遍，故意把原來開頭最響的那個字讀輕一點，在第四個字上找回相同的重音。玩完先問自己有沒有聽見那一下，再把第二格和第四格對著看。若第四格真的抬起來了，別急著看畫像有沒有換，先數整局一共留下了幾次點選。總數相近就意味著你給同一句話換了個讀法，原先一閃而過的開場也有機會在靠近終點時再亮一次。"
+      ]
+    },
+    "en": {
+      "name": "Pocket Meteor Cat",
+      "line": "How much light survives a five-second sprint?",
+      "body": [
+        "Your five-second streak lights up at the start. One and two together clearly outscore four and five, yet every bar sounds. You kept a final note while giving the opening the stronger accent. Imagine a five-word line with the first two words louder than the last two. How you deliver the middle word can turn the whole line around.",
+        "One hit can matter on a two-cell tail. Calculate the opening surplus. If it’s only a tap or two, try moving those taps into the third and fourth seconds and compare the total.",
+        "Open with four then six and close with three then five. The final second beats the first, which alone might sound like a speedup. Bring seconds two and four back and you hear the opening accent. Second three could even outshine them all. Where in the opening pair did you put the weight, on the first step or the one right behind it?",
+        "Try softening the loudest opening word and giving word four that accent. Did you hear it? Compare bars two and four. If the fourth rose, count the whole round before checking the character. A similar total means you found another reading of the same line, with a little opening light close to the finish."
+      ]
+    }
+  },
+  "C4-0": {
+    "basic": false,
+    "zh": {
+      "name": "掌心 · 喷泉鲸",
+      "line": "五秒里有一格，像喷泉一样冒头",
+      "body": [
+        "喷泉鲸只用了五秒就把一束水花送到了整局平均高度的一倍半或更高。五格都有水，开头两格和末尾两格各自加起来又没有拉开太大的距离，轮到单独看每一格时，那一束特别密的点击才有机会站到前面来。短局的好玩之处就在这里，明明只多出几下，放到五根短短的水柱中间却十分显眼。先找出最高处有几根水柱，若有并排站的，就一起给它们留个位置。",
+        "五秒里突起的一格若在正中央，两端怎么比都看不到它。若在两边，另一格很可能让它显得没那么突出。把最高格单独遮住，猜猜它在哪一侧留下了最大的空洞，再试一次把点击铺开。",
+        "假设五秒里先后点了三下、三下、六下、三下、三下，两端加起来一样多，中间那格却独自占了全场三分之一。若把六下拆开，分两下给左边，分一下给右边，整局仍然是十八下，眼前的水面已经换了模样。由此也能看出，最高那格能告诉你在这样一秒里接住过多少次点击，要猜另外四秒的声音，还得一根一根去听。尤其当两格并列时，别把其中一格当成唯一的惊喜。",
+        "想再看一眼这束水花，下一局先记下它离开头有几拍。等快走到那个位置时照自己喜欢的方式连点，随后让节拍自然落回原处。回来先看最高点有没有在约好的地方出现，再把它同左右能找到的邻居合起来数。若水花矮了些，附近合计却没少，可能只是那几下跨过了整秒的分界。试着听听两边连起来的声音，或许刚才那次起跳已经完整地回来了。"
+      ]
+    },
+    "zh-TW": {
+      "name": "掌心 · 噴泉鯨",
+      "line": "五秒裡有一格，像噴泉一樣冒頭",
+      "body": [
+        "噴泉鯨只用了五秒就把一束水花送到了整局平均高度的一倍半或更高。五格都有水，開頭兩格和末尾兩格各自加起來又沒有拉開太大的距離，輪到單獨看每一格時，那一束特別密的點選才有機會站到前面來。短局的好玩之處就在這裡，明明只多出幾下，放到五根短短的水柱中間卻十分顯眼。先找出最高處有幾根水柱，若有並排站的，就一起給它們留個位置。",
+        "五秒裡突起的一格若在正中央，兩端怎麼比都看不到它。若在兩邊，另一格很可能讓它顯得沒那麼突出。把最高格單獨遮住，猜猜它在哪一側留下了最大的空洞，再試一次把點選鋪開。",
+        "假設五秒裡先後點了三下、三下、六下、三下、三下，兩端加起來一樣多，中間那格卻獨自佔了全場三分之一。若把六下拆開，分兩下給左邊，分一下給右邊，整局仍然是十八下，眼前的水面已經換了模樣。由此也能看出，最高那格能告訴你在這樣一秒裡接住過多少次點選，要猜另外四秒的聲音，還得一根一根去聽。尤其當兩格並列時，別把其中一格當成唯一的驚喜。",
+        "想再看一眼這束水花，下一局先記下它離開頭有幾拍。等快走到那個位置時照自己喜歡的方式連點，隨後讓節拍自然落回原處。回來先看最高點有沒有在約好的地方出現，再把它同左右能找到的鄰居合起來數。若水花矮了些，附近合計卻沒少，可能只是那幾下跨過了整秒的分界。試著聽聽兩邊連起來的聲音，或許剛才那次起跳已經完整地回來了。"
+      ]
+    },
+    "en": {
+      "name": "Pocket Geyser",
+      "line": "A geyser in a pocket-sized pool",
+      "body": [
+        "In just five seconds your whale sent spray to at least one and a half times the round average. All five bars have clicks and the outer pairs stay fairly close in total. Looking at individual bars reveals the splash. Just a few extra clicks can stand out in such a short row. Find the tallest jets and keep every tie.",
+        "A central spout escapes both endpoint pairs. An outer one can hide beside a smaller bar. Cover the highest cell and look for the hole it leaves before spreading the burst.",
+        "Three, three, six, three, three gives identical ends and one third of all clicks in the middle. Move two clicks left and one right from that six. You still have eighteen with a different skyline. The tallest bar tells you what landed in one second. Listen to the others individually and credit both if two share the top.",
+        "Remember how far the jet was from the start and replay the burst there. Settle back naturally. Did the peak arrive on cue? Sum it with available neighbors. A lower jet with the same local total may have spilled across a second boundary. Listen across the line. Your whole jump could be back."
+      ]
+    }
+  },
+  "C5-0": {
+    "basic": false,
+    "zh": {
+      "name": "掌心 · 织布蜂",
+      "line": "五针织成一条齐边",
+      "body": [
+        "织布蜂用五秒织出一条小小的布边。把五个数字排好，最高和最低之间至多差一次，每格都接到了点击。要是闭上眼睛重听刚才那几声，你会不会也觉得每一下都隔得一样远？这正是五秒短局里很值得试的一件事。眼睛能比出五针的高度，耳朵却能听见一针里面藏了几次轻重变化。两种感觉刚好相合的时候，记住当时手指松开又落下的方式，给下次留一个好用的开头。",
+        "在五个几乎等高的针脚里，给第三针做一个记号。若它已经是较高的一针，下次只让第四针跟它齐平；若它较低，就让它向相邻的高处靠。整排完全一样时，试试在第三针多接一下。",
+        "比如每秒都点四下，既可以是一声接一声地数到四，也可以是先连点两下，稍等一下，再连点两下。只要每组都落在自己的那一秒里，织出来的布边就一样齐。还有一种有趣的图案，较高的针脚恰好落在第一和第五格，听起来很像一句话的头尾各多了个重音。两端加起来依然打平，中间却有一排整齐的小台阶。看懂这点，就能在漂亮的平边里挑出最喜欢的花样。",
+        "下一次试着给这块布配两种声音。先在心里把五个位置念一遍，第一遍让每一声各自分开，第二遍让它们成对出现，选其中一种真正点完五秒。回来先猜哪格会高一点，再看五个数字里有没有和刚才不同的排列。若五针仍然齐整，听起来却换了首曲子，你就找到了第二种织法。倘若某一针突然高了很多，留意一对声音是不是被你提前放到了上一秒里。"
+      ]
+    },
+    "zh-TW": {
+      "name": "掌心 · 織布蜂",
+      "line": "五針織成一條齊邊",
+      "body": [
+        "織布蜂用五秒織出一條小小的布邊。把五個數字排好，最高和最低之間至多差一次，每格都接到了點選。要是閉上眼睛重聽剛才那幾聲，你會不會也覺得每一下都隔得一樣遠？這正是五秒短局裡很值得試的一件事。眼睛能比出五針的高度，耳朵卻能聽見一針裡面藏了幾次輕重變化。兩種感覺剛好相合的時候，記住當時手指鬆開又落下的方式，給下次留一個好用的開頭。",
+        "在五個幾乎等高的針腳裡，給第三針做一個記號。若它已經是較高的一針，下次只讓第四針跟它齊平；若它較低，就讓它向相鄰的高處靠。整排完全一樣時，試試在第三針多接一下。",
+        "比如每秒都點四下，既可以是一聲接一聲地數到四，也可以是先連點兩下，稍等一下，再連點兩下。只要每組都落在自己的那一秒裡，織出來的布邊就一樣齊。還有一種有趣的圖案，較高的針腳恰好落在第一和第五格，聽起來很像一句話的頭尾各多了個重音。兩端加起來依然打平，中間卻有一排整齊的小臺階。看懂這點，就能在漂亮的平邊裡挑出最喜歡的花樣。",
+        "下一次試著給這塊布配兩種聲音。先在心裡把五個位置念一遍，第一遍讓每一聲各自分開，第二遍讓它們成對出現，選其中一種真正點完五秒。回來先猜哪格會高一點，再看五個數字裡有沒有和剛才不同的排列。若五針仍然齊整，聽起來卻換了首曲子，你就找到了第二種織法。倘若某一針突然高了很多，留意一對聲音是不是被你提前放到了上一秒裡。"
+      ]
+    },
+    "en": {
+      "name": "Pocket Loom Bee",
+      "line": "Five stitches make a tidy edge",
+      "body": [
+        "The bee has woven five little stitches. Every second holds clicks and the highest and lowest counts differ by at most one. Close your eyes and replay the sound. Were the individual taps evenly spaced too? Your eyes compare stitch heights and your ears catch accents inside a stitch. When the two agree, remember how you released and landed for a useful opening next time.",
+        "Mark stitch three. Bring four up to it if it’s high or draw it up to a neighbour if low. On a perfectly even row, add one hit in the middle.",
+        "Four clicks a second could be a steady count to four or two quick pairs with a wait. Keep each group inside its second and the edges match. Taller stitches at one and five can accent both ends around a lower middle row. The outer pairs still tie. Pick a favorite pattern within the neat edge.",
+        "Rehearse the five places twice, once with separate sounds and once in pairs. Choose one to play. Guess the taller stitch before reading the numbers. A neat row with a new tune gives you a second weave. If a stitch suddenly rises, listen for a pair that slipped into the previous second."
+      ]
+    }
+  },
+  "C6-0": {
+    "basic": false,
+    "zh": {
+      "name": "掌心 · 踏浪獭",
+      "line": "两端相近，中间一格也别漏掉",
+      "body": [
+        "五秒的踏浪獭踩到了一排看得出高低的小浪。每秒都有点击，最高和最低至少相差两下，浪尖又没高到整局每秒平均次数的一倍半。开头两格合起来同最后两格相差不大，给正中间那一格留出了很大的表现空间。把这五个数字当成五个音，顺着读一遍，再从右往左读一遍，听听重音是不是落在相同的地方。只用五秒就能玩一次这样的回声游戏。",
+        "五秒浪头不高，两端总量又靠近，秘密常藏在一对里的一高一低。先看第一和第二秒的差，再看第四和第五秒的差。下一轮挑差距较大的那对，把其中一拍移到旁边，观察小浪有没有变平。",
+        "假如五格依次是三下、五下、四下、五下、三下，从两边听都会先遇到轻轻的一声，随后浪头升高。把最后两格交换一下，开头和结尾依旧各有八下，最高最低也完全没动，倒过来听却变成重音先落地。这样的区别很适合拿来决定自己喜欢怎样收尾。若你实际的浪尖恰好在第三秒，记得单独听听它两边的声音，看看那一下是从前面慢慢攒起来的，还是临时跳上去又落了下来。",
+        "再玩一局，把自己最喜欢的那组三拍放在心里，第一秒和第五秒只负责给它开门和关门。中间三秒试着照着刚才记住的顺序，把高低变化再走一遍。结束先看正中间那格在三格里排第几，再看两边的门有没有一起关好。只要最想留下的那个重音还在熟悉的位置，就算两端这一次没有打平，你也把自己选中的一小段浪花带了回来。下一回试试倒着走这三拍。"
+      ]
+    },
+    "zh-TW": {
+      "name": "掌心 · 踏浪獺",
+      "line": "兩端相近，中間一格也別漏掉",
+      "body": [
+        "五秒的踏浪獺踩到了一排看得出高低的小浪。每秒都有點選，最高和最低至少相差兩下，浪尖又沒高到整局每秒平均次數的一倍半。開頭兩格合起來同最後兩格相差不大，給正中間那一格留出了很大的表現空間。把這五個數字當成五個音，順著讀一遍，再從右往左讀一遍，聽聽重音是不是落在相同的地方。只用五秒就能玩一次這樣的回聲遊戲。",
+        "五秒浪頭不高，兩端總量又靠近，秘密常藏在一對裡的一高一低。先看第一和第二秒的差，再看第四和第五秒的差。下一輪挑差距較大的那對，把其中一拍移到旁邊，觀察小浪有沒有變平。",
+        "假如五格依次是三下、五下、四下、五下、三下，從兩邊聽都會先遇到輕輕的一聲，隨後浪頭升高。把最後兩格交換一下，開頭和結尾依舊各有八下，最高最低也完全沒動，倒過來聽卻變成重音先落地。這樣的區別很適合拿來決定自己喜歡怎樣收尾。若你實際的浪尖恰好在第三秒，記得單獨聽聽它兩邊的聲音，看看那一下是從前面慢慢攢起來的，還是臨時跳上去又落了下來。",
+        "再玩一局，把自己最喜歡的那組三拍放在心裡，第一秒和第五秒只負責給它開門和關門。中間三秒試著照著剛才記住的順序，把高低變化再走一遍。結束先看正中間那格在三格裡排第幾，再看兩邊的門有沒有一起關好。只要最想留下的那個重音還在熟悉的位置，就算兩端這一次沒有打平，你也把自己選中的一小段浪花帶了回來。下一回試試倒著走這三拍。"
+      ]
+    },
+    "en": {
+      "name": "Pocket Wave Rider",
+      "line": "Similar shores with a wave between",
+      "body": [
+        "The otter found five little waves. Every second registered, the extremes differ by at least two clicks and the crest stays below one and a half times the average. Similar opening and closing pairs leave room for the middle note. Read the five notes forward and backward. Do the accents fall in the same places?",
+        "Compare the gap inside the first pair with the gap inside the last. Move a beat across the wider pair and watch whether the small wave flattens.",
+        "Try three, five, four, five, three. Either way you hear a soft sound and a lift. Swap the last two and the outer totals stay at eight with the same extremes, yet the reverse now opens on an accent. Which ending do you like? For a crest in second three, listen on either side for a gradual climb or a quick leap and landing.",
+        "Put a favorite three-beat phrase between an opening and closing tap sequence. Replay its accents in the middle three seconds. Where does the center rank among them? Check the two gates as well. A favorite accent back in place is a little wave recovered even if the ends no longer tie. Try reversing the phrase next."
+      ]
+    }
+  },
+  "C0-1": {
+    "basic": false,
+    "zh": {
+      "name": "双桨 · 收帆鲸",
+      "line": "后半桨没划满，先找停桨的位置",
+      "body": [
+        "十秒这一趟，船头可能早就转过了弯，船尾却没在最后一秒划出水花。拿到收帆鲸，能确定的是整条水路最后那一格没有有效点击。把十秒从中间分开还有个好处，两岸各有五个位置，你可以找出前半程最晚一次划水的位置，再去后半程找同样的位置。这样一眼就能看出，那次提前结束的感觉在半程时有没有出现过。",
+        "把第五秒和第十秒叠在一起，前者有数而后者空白，就把第五秒那次松手当作划桨的换边点。如果两处都空着，下一次从第四秒开始听节奏，先让换边时的声音不断，再挑战最后一格。",
+        "有一种十秒局很像连续玩了两次短局。每次先点几下，听到想要的节奏就停，等下一段再开。另一种玩法是沿途一直点，到第九秒正好完成目标。两张图都可能在最右边留下空位，前一种还会在中央留下停靠的地方。前五秒如果全都没有数字，连换边的说法也得先放一放，从真正开始有声音的那一格算起，才看得清你实际玩了多长一段。",
+        "想把两段连成一趟，可以借一句刚好能念两遍的短句，在心里念到第一遍句尾时继续点，第二遍也别抢在计时前收手。句子只给你提示，实际落点要回到图上找。先看中央两格有没有一起亮，再看最右侧，最后把后五格加起来。假如末格终于有数，后半段合计却和上次一样，恭喜你已经试出了另一种分配时间的方法，接下来再决定喜欢哪一种手感。两次玩的时候尽量用同一句话，方便听出换边时的区别。"
+      ]
+    },
+    "zh-TW": {
+      "name": "雙槳 · 收帆鯨",
+      "line": "後半槳沒劃滿，先找停槳的位置",
+      "body": [
+        "十秒這一趟，船頭可能早就轉過了彎，船尾卻沒在最後一秒划出水花。拿到收帆鯨，能確定的是整條水路最後那一格沒有有效點選。把十秒從中間分開還有個好處，兩岸各有五個位置，你可以找出前半程最晚一次划水的位置，再去後半程找同樣的位置。這樣一眼就能看出，那次提前結束的感覺在半程時有沒有出現過。",
+        "把第五秒和第十秒疊在一起，前者有數而後者空白，就把第五秒那次鬆手當作划槳的換邊點。如果兩處都空著，下一次從第四秒開始聽節奏，先讓換邊時的聲音不斷，再挑戰最後一格。",
+        "有一種十秒局很像連續玩了兩次短局。每次先點幾下，聽到想要的節奏就停，等下一段再開。另一種玩法是沿途一直點，到第九秒正好完成目標。兩張圖都可能在最右邊留下空位，前一種還會在中央留下停靠的地方。前五秒如果全都沒有數字，連換邊的說法也得先放一放，從真正開始有聲音的那一格算起，才看得清你實際玩了多長一段。",
+        "想把兩段連成一趟，可以借一句剛好能念兩遍的短句，在心裡念到第一遍句尾時繼續點，第二遍也別搶在計時前收手。句子只給你提示，實際落點要回到圖上找。先看中央兩格有沒有一起亮，再看最右側，最後把後五格加起來。假如末格終於有數，後半段合計卻和上次一樣，恭喜你已經試出了另一種分配時間的方法，接下來再決定喜歡哪一種手感。兩次玩的時候盡量用同一句話，方便聽出換邊時的區別。"
+      ]
+    },
+    "en": {
+      "name": "Twin Oars Sailfolder",
+      "line": "Where did the second oar stop?",
+      "body": [
+        "Your ten-second boat left no splash in the final second. Split the trip in half and you get five places on each bank. Find the last stroke in the first half, if there was one, and look at its partner five seconds later. Did that sense of finishing early also show up at halfway?",
+        "Overlay seconds five and ten. A live fifth gives you a handoff to repeat. If both are blank, start listening at four. Keep the halfway sound going before tackling the finish.",
+        "Two little rounds can fit inside ten seconds. Click a few times, stop once the rhythm sounds right, then start again. Or you might play straight through and reach a goal in second nine. Both can leave the right edge blank, but the first may leave a berth in the middle too. With a blank first half, start your reading at the first sound. There may have been no handoff at all.",
+        "To join the halves, say a short phrase twice in your head. Keep clicking through the first ending and let the clock call the second. Check the two middle bars, the far right, then the sum of the last five. If the end fills in with no change in that sum, you’ve found another way to space the same strokes. Pick the one that feels better. Use the same phrase twice so you can hear the difference at the turn."
+      ]
+    }
+  },
+  "C1-1": {
+    "basic": false,
+    "zh": {
+      "name": "双桨 · 跳岛蛙",
+      "line": "把前后两段的空格对起来看",
+      "body": [
+        "十秒水面上，跳岛蛙最漂亮的一步在上岸之前。第十秒收到了点击，前面却有一处或几处水面没有脚印。顺着图把连在一起有数的格子圈出来，一圈就是一座岛。你可能在一座大岛上走了很久，也可能频繁从一小块石头跳到另一块。岛有多少座，最后一座有多长，比起单独报出最快那一秒，更容易让人听懂你这一趟到底怎么走。",
+        "沿着第五秒对折，给每个空格找另一半的搭档。如果同一个位置两面都空，先检查自己有没有固定的停顿。如果另一面恰好很密，就试着在下一轮让两边都留下声音。",
+        "拿一张纸把两段各画成五个小方块，有数的涂实，空的留白。这次先不要写次数。你会发现隔着第五秒和第六秒的两个实心方块其实紧挨着，折过去看时却很容易把它们当成各自独立的开头。反过来，两排都在正中央留白，看起来很对称，也可能一次是刻意等了一拍，一次只是移动了手指。能确认的是空白的位置相似，是否出于同一个习惯还得再玩一次才知道。",
+        "把最短的那座岛当成下一趟的出发提示。若它就在终点，提前一秒开始准备落脚。若它夹在两处空白之间，挑其中较短的一侧接过去。重玩时保留前半程原来的速度，等到选好的地方再刻意接一下。回来重新涂十个方块，先看小岛有没有长大，再看两座岛之间还隔多少水。哪怕这次只把十秒分成了更好记的两段，也找到了适合自己再试的节奏。两排方块留着，下一次直接对齐就好。"
+      ]
+    },
+    "zh-TW": {
+      "name": "雙槳 · 跳島蛙",
+      "line": "把前後兩段的空格對起來看",
+      "body": [
+        "十秒水面上，跳島蛙最漂亮的一步在上岸之前。第十秒收到了點選，前面卻有一處或幾處水面沒有腳印。順著圖把連在一起有數的格子圈出來，一圈就是一座島。你可能在一座大島上走了很久，也可能頻繁從一小塊石頭跳到另一塊。島有多少座，最後一座有多長，比起單獨報出最快那一秒，更容易讓人聽懂你這一趟到底怎麼走。",
+        "沿著第五秒對摺，給每個空格找另一半的搭檔。如果同一個位置兩面都空，先檢查自己有沒有固定的停頓。如果另一面恰好很密，就試著在下一輪讓兩邊都留下聲音。",
+        "拿一張紙把兩段各畫成五個小方塊，有數的塗實，空的留白。這次先不要寫次數。你會發現隔著第五秒和第六秒的兩個實心方塊其實緊挨著，折過去看時卻很容易把它們當成各自獨立的開頭。反過來，兩排都在正中央留白，看起來很對稱，也可能一次是刻意等了一拍，一次只是移動了手指。能確認的是空白的位置相似，是否出於同一個習慣還得再玩一次才知道。",
+        "把最短的那座島當成下一趟的出發提示。若它就在終點，提前一秒開始準備落腳。若它夾在兩處空白之間，挑其中較短的一側接過去。重玩時保留前半程原來的速度，等到選好的地方再刻意接一下。回來重新塗十個方塊，先看小島有沒有長大，再看兩座島之間還隔多少水。哪怕這次只把十秒分成了更好記的兩段，也找到了適合自己再試的節奏。兩排方塊留著，下一次直接對齊就好。"
+      ]
+    },
+    "en": {
+      "name": "Twin Oars Island Hopper",
+      "line": "Pair the gaps across both halves",
+      "body": [
+        "Your frog made it ashore in second ten despite empty water earlier on. Circle each stretch of occupied seconds to make an island. Did you travel a long way on one island or hop between little stones? The island count and length of the final island tell a story that your fastest second misses.",
+        "Fold at five and pair every gap. Matching blanks suggest checking for a recurring pause. If the partner is busy, try leaving a sound on both sides next run.",
+        "Draw two rows of five squares. Shade active seconds and leave the numbers off. Five and six touch in time even though folding the page can make them look separate. Matching holes in the middle could come from waiting a beat once and moving a finger the other time. The positions match. A repeat will tell you more about the habit.",
+        "Use the shortest island as your cue. At the finish, prepare a second earlier. Between two gaps, reach toward the shorter one. Keep your usual pace until that point and add a connecting click. Shade ten new squares. Did the little island grow? How much water remains? Even two easier-to-remember passages give you a rhythm to try again. Keep the two rows to line up next time."
+      ]
+    }
+  },
+  "C2-1": {
+    "basic": false,
+    "zh": {
+      "name": "双桨 · 扬帆鹭",
+      "line": "第二支桨，最后两下特别有力",
+      "body": [
+        "这只扬帆鹭飞过十秒水道，两边翅膀从头到尾都有落点，临近上岸的两秒尤其抢眼。开场两秒和收尾两秒各自加起来，后者明显更多。中间足足六秒都没参加这场对决，它们却决定了这一趟听起来像是慢慢提速，还是先玩了一段熟悉的节拍，快到终点才突然热闹起来。把第八秒当成岸边的一块路牌，站在那里猜一猜，自己当时有没有料到后面会出现这样的结尾。",
+        "第九和第十秒合起来占了上风，第二支桨却未必赢下整段。把第六到第八秒先和第一到第三秒配对，再揭开余下四格。若前面落后，下一次把发力的提示设在换桨之后。",
+        "把第四秒和第五秒也圈起来，这两格在前半程里的位置，恰好对应最后两格在后半程里的位置。假如两边都比各自开头更密，可能是你喜欢在五秒快满的时候加上一小串。若第一段结尾本来就比全局结尾更响，也不用怀疑为什么还会拿到白鹭。它看的是你从哪里出发，并没有要求最后两格胜过沿途每一对。这样的比较能帮你找回一次被结尾抢走风头的精彩换桨。",
+        "再划一次时，把注意力放在第六秒刚开始的那一刻。想象你要给前五秒配一段回声，试着按刚才的轻重顺序把它再演一遍，直到时间走完。然后将两组各五个数字上下排齐，先找最像的一对，再找差得最远的一对。若最大差距总落在最后两个位置，收尾确实有一段值得单独再玩的动作。若差距早早就出现了，可以把下一次的提示提前到刚换边时。"
+      ]
+    },
+    "zh-TW": {
+      "name": "雙槳 · 揚帆鷺",
+      "line": "第二支槳，最後兩下特別有力",
+      "body": [
+        "這只揚帆鷺飛過十秒水道，兩邊翅膀從頭到尾都有落點，臨近上岸的兩秒尤其搶眼。開場兩秒和收尾兩秒各自加起來，後者明顯更多。中間足足六秒都沒參加這場對決，它們卻決定了這一趟聽起來像是慢慢提速，還是先玩了一段熟悉的節拍，快到終點才突然熱鬧起來。把第八秒當成岸邊的一塊路牌，站在那裡猜一猜，自己當時有沒有料到後面會出現這樣的結尾。",
+        "第九和第十秒合起來佔了上風，第二支槳卻未必贏下整段。把第六到第八秒先和第一到第三秒配對，再揭開餘下四格。若前面落後，下一次把發力的提示設在換槳之後。",
+        "把第四秒和第五秒也圈起來，這兩格在前半程裡的位置，恰好對應最後兩格在後半程裡的位置。假如兩邊都比各自開頭更密，可能是你喜歡在五秒快滿的時候加上一小串。若第一段結尾本來就比全局結尾更響，也不用懷疑為什麼還會拿到白鷺。它看的是你從哪裡出發，並沒有要求最後兩格勝過沿途每一對。這樣的比較能幫你找回一次被結尾搶走風頭的精彩換槳。",
+        "再劃一次時，把注意力放在第六秒剛開始的那一刻。想象你要給前五秒配一段回聲，試著按剛才的輕重順序把它再演一遍，直到時間走完。然後將兩組各五個數字上下排齊，先找最像的一對，再找差得最遠的一對。若最大差距總落在最後兩個位置，收尾確實有一段值得單獨再玩的動作。若差距早早就出現了，可以把下一次的提示提前到剛換邊時。"
+      ]
+    },
+    "en": {
+      "name": "Twin Oars Rising Heron",
+      "line": "A strong final pull on the second oar",
+      "body": [
+        "The heron leaves a mark every second of this ten-second crossing. The closing pair clearly outnumbers the opening pair. Six seconds sit outside that contest, yet they make the difference between a gradual lift and a lively surprise. Stand beside the sign for second eight. Could you have predicted the finish from there?",
+        "A stronger final pair can still belong to a weaker half. Compare six through eight with one through three before revealing the rest. Cue the lift just after halfway if the second oar trails.",
+        "Four and five finish their half just as nine and ten finish theirs. If each half ends above its own opening pair, you may enjoy closing five seconds with a flourish. The first flourish can even be louder. The bird compares your finish with your departure. An earlier pair can beat both. Give that first turn a little credit.",
+        "On the next crossing, echo the first five seconds from the start of second six, accents and all. Line the halves up and find the closest and widest matches. If the biggest differences keep landing in the final two positions, replay that flourish on its own. If they start early, cue the change right at the turn."
+      ]
+    }
+  },
+  "C3-1": {
+    "basic": false,
+    "zh": {
+      "name": "双桨 · 流星豹",
+      "line": "前桨抢先，后桨换个速度",
+      "body": [
+        "十秒起跑，流星豹先划出两道清楚的爪印。每一秒都有点击，最初两秒攒下的次数让最后两秒相形之下显得安静。你可能还记得手指刚开始那种连在一起的轻快感，却说不准什么时候换了速度。十秒正好可以拿来做一次听力小游戏，先在脑海里重放开头，再跳过中间六秒直接听结尾，猜猜差别来自两下之间的间隔，还是某一小串特别响的连点。",
+        "把开场两秒跟第六、第七秒对照。若换桨时还能划出开场的速度，值得观察的是第八秒之后那段水路。若换桨时已经不同，就把下次的节拍提醒放在第四秒，别等最后才调整。",
+        "把前五秒和后五秒各自加起来，结果也许和直觉相反。举个例子，开头两秒合计十下，末尾合计八下，后半程只要在第六到第八秒比第三到第五秒多出三下，就能在整段比较中领先一次。这样一来，虽然最后一步显得从容，你在换边之后其实还多走了一点路。若两段也确实前多后少，再看看前段领先的次数有多少是最初两秒贡献的，就能给开场那一下写个更贴切的注脚。",
+        "下一趟给自己安排一次重播。若最喜欢开场那两声，就在第八秒快结束时想起它们，最后两秒照着原来的轻重再来一遍。前面八秒不用为了这场重播刻意压低速度。回来先核对两对数字各自是前高还是后高，再把后半程的总数同上次比较。若声音像了但整段反而少了几下，可能准备重播时留的空隙太宽，下一次把提示缩成一个字试试。"
+      ]
+    },
+    "zh-TW": {
+      "name": "雙槳 · 流星豹",
+      "line": "前槳搶先，後槳換個速度",
+      "body": [
+        "十秒起跑，流星豹先劃出兩道清楚的爪印。每一秒都有點選，最初兩秒攢下的次數讓最後兩秒相形之下顯得安靜。你可能還記得手指剛開始那種連在一起的輕快感，卻說不準什麼時候換了速度。十秒正好可以拿來做一次聽力小遊戲，先在腦海裡重放開頭，再跳過中間六秒直接聽結尾，猜猜差別來自兩下之間的間隔，還是某一小串特別響的連點。",
+        "把開場兩秒跟第六、第七秒對照。若換槳時還能劃出開場的速度，值得觀察的是第八秒之後那段水路。若換槳時已經不同，就把下次的節拍提醒放在第四秒，別等最後才調整。",
+        "把前五秒和後五秒各自加起來，結果也許和直覺相反。舉個例子，開頭兩秒合計十下，末尾合計八下，後半程只要在第六到第八秒比第三到第五秒多出三下，就能在整段比較中領先一次。這樣一來，雖然最後一步顯得從容，你在換邊之後其實還多走了一點路。若兩段也確實前多後少，再看看前段領先的次數有多少是最初兩秒貢獻的，就能給開場那一下寫個更貼切的注腳。",
+        "下一趟給自己安排一次重播。若最喜歡開場那兩聲，就在第八秒快結束時想起它們，最後兩秒照著原來的輕重再來一遍。前面八秒不用為了這場重播刻意壓低速度。回來先核對兩對數字各自是前高還是後高，再把後半程的總數同上次比較。若聲音像了但整段反而少了幾下，可能準備重播時留的空隙太寬，下一次把提示縮成一個字試試。"
+      ]
+    },
+    "en": {
+      "name": "Twin Oars Meteor Cat",
+      "line": "The first oar sets a demanding pace",
+      "body": [
+        "The cat leaves two bold prints at the start of ten seconds. Every second registered clicks, with a quieter final pair than opening pair. You may remember the easy patter without knowing when it changed. Replay the start in your head, skip six seconds and hear the end. Did the spacing change or does one little flourish stand out?",
+        "Compare the opener with six and seven. A matching handoff points you past eight. If the gap is already visible, set a reminder near four instead of waiting for the finish.",
+        "Sum the halves. With ten clicks to open and eight to close, seconds six through eight need just three more clicks than seconds three through five to win the second half by one. A quieter finish could still cap a busier half. If the first half wins too, check how much of its margin comes from the opening pair.",
+        "Cue a replay near the end of second eight. Echo your opening accents in the last pair without holding back earlier. Check which bar leads in each pair and compare the second-half total with your previous one. If the accents match but the half lost clicks, the lead-in might be long. Try a one-word cue."
+      ]
+    }
+  },
+  "C4-1": {
+    "basic": false,
+    "zh": {
+      "name": "双桨 · 喷泉鲸",
+      "line": "把喷泉和另一半的同一格比一比",
+      "body": [
+        "十秒水道里，喷泉鲸最显眼的招牌是一秒之内涌上来的水花。它至少有全程每秒平均次数的一倍半高，身边的九格也都记录到了点击。若只听出发和靠岸那两对声音，可能会觉得两边差不太多。把最响的一声从中挑出来，才发现这一趟有个特别热闹的瞬间。想一想那时是刚换到另一只手指，还是恰好找到了一小段很顺的连点，给自己留个待会儿能重演的提示。",
+        "把最高的一格往另一半平移五秒，看看对应位置差几次。若另一半也冒出了水花，可以尝试复现两座喷泉的间距。若另一半很安静，下一次只给它加两次点击，别动原来的高点。",
+        "有时左右两段各有一座喷泉，偏偏一座立在第五秒，一座立在第六秒。把十秒对折，它们离各自的起点很远，顺着时间展开却挨在一起，很可能听起来就是一串跨过半程的连点。反过来，若第一秒和第十秒并列最高，两座喷泉会在折起来的纸上挨得很近，实际上隔着中间八格。给每座水花写上原来的秒数，比较它们的间隔，才能选对下一局要重演的是一串长音，还是两声呼应。",
+        "再玩时试着用心里数到五的声音做一次交接。如果原来只有一座高峰，就把它留在熟悉的位置，另一半安排一声轻一点的回应。若两座已经紧挨着，就沿着那条分界把连点走完。结束先听自己能不能说出第二声出现的地方，再看它附近三格一共点了多少次。附近一起抬起来，说明这次回应有了自己的分量。只有一格变高也很有趣，看看它是从哪一侧借来的水。"
+      ]
+    },
+    "zh-TW": {
+      "name": "雙槳 · 噴泉鯨",
+      "line": "把噴泉和另一半的同一格比一比",
+      "body": [
+        "十秒水道裡，噴泉鯨最顯眼的招牌是一秒之內湧上來的水花。它至少有全程每秒平均次數的一倍半高，身邊的九格也都記錄到了點選。若只聽出發和靠岸那兩對聲音，可能會覺得兩邊差不太多。把最響的一聲從中挑出來，才發現這一趟有個特別熱鬧的瞬間。想一想那時是剛換到另一隻手指，還是恰好找到了一小段很順的連點，給自己留個待會兒能重演的提示。",
+        "把最高的一格往另一半平移五秒，看看對應位置差幾次。若另一半也冒出了水花，可以嘗試復現兩座噴泉的間距。若另一半很安靜，下一次只給它加兩次點選，別動原來的高點。",
+        "有時左右兩段各有一座噴泉，偏偏一座立在第五秒，一座立在第六秒。把十秒對折，它們離各自的起點很遠，順著時間展開卻挨在一起，很可能聽起來就是一串跨過半程的連點。反過來，若第一秒和第十秒並列最高，兩座噴泉會在折起來的紙上挨得很近，實際上隔著中間八格。給每座水花寫上原來的秒數，比較它們的間隔，才能選對下一局要重演的是一串長音，還是兩聲呼應。",
+        "再玩時試著用心裡數到五的聲音做一次交接。如果原來只有一座高峰，就把它留在熟悉的位置，另一半安排一聲輕一點的回應。若兩座已經緊挨著，就沿著那條分界把連點走完。結束先聽自己能不能說出第二聲出現的地方，再看它附近三格一共點了多少次。附近一起抬起來，說明這次回應有了自己的分量。只有一格變高也很有趣，看看它是從哪一側借來的水。"
+      ]
+    },
+    "en": {
+      "name": "Twin Oars Geyser",
+      "line": "Match the spout against its twin bar",
+      "body": [
+        "The whale’s calling card is a second with at least one and a half times your ten-second average. The other nine seconds registered too. The departure and landing pairs might sound much alike until you single out the loudest moment. Were you changing fingers or finding a run that felt easy? Save a cue you can replay.",
+        "Shift the tallest bar five seconds across. A second spout invites repeating the spacing. For a quiet partner, try adding two hits there while keeping the original peak.",
+        "Jets in seconds five and six sit at opposite ends of their respective halves but touch in time. They may sound like one long burst. Peaks in one and ten meet on a folded sheet with eight seconds between them in play. Label the jets with their original seconds to choose between a sustained note and a call and response.",
+        "Count to five for the handoff. Keep a lone peak in place and give it a quieter answer in the other half. For adjoining peaks, play right through the turn. Guess where the answer landed and check a three-second neighborhood. Did the whole area rise or did one jet borrow water from a neighbor?"
+      ]
+    }
+  },
+  "C5-1": {
+    "basic": false,
+    "zh": {
+      "name": "双桨 · 织布蜂",
+      "line": "两支桨，按着几乎相同的拍子",
+      "body": [
+        "十秒的织布蜂拿来两条各有五针的布边，摊平之后，任意两针的高度至多差一次点击，十个位置也都没有漏针。第一眼看上去像是同一排数字重复了两次，仔细看却可能有一两个位置悄悄换了颜色。给较高的针脚涂上喜欢的颜色，其余留白。要是整排一样高，那就把这张干净的底布留下，下一次想在哪个地方添第一朵花，完全可以自己选。",
+        "十针布料对折之后，两边的高度最多只差一次，但高针可能全挤在一边。给每一对里较高的一侧各画一颗星，平手就留白。下次试着让星星交替出现，看看总数不变时布面还能怎么织。",
+        "试想前五秒每格五下，后五秒每格六下，单看每一对只多一次，走完一排却能攒出五次差距。这样排还会让末两格恰好比最初两格多出两成，先碰到另一种起飞的节奏。若把前排改成每格六下，后排改成每格七下，同样多出五次，首尾的相对差距却小了，织布蜂就有机会登场。花样看着相近，起点不同也会改变最后遇到的角色。你手里的整齐程度仍然可以直接用两排数字来比。",
+        "想玩一次接花，可以先挑前五秒里最顺手的一小串，例如轻轻两下再接一声重拍。过了中点，试着让这串声音落在相隔五秒的位置。结束把两排对齐，看看当初选中的两针是否一样高，再检查它们各自的下一针。两处都能对上，说明这小串声音有了相近的落点。若第一针对上了，下一针却一高一低，把下一回的注意力放在重拍结束后那一小段等待上。"
+      ]
+    },
+    "zh-TW": {
+      "name": "雙槳 · 織布蜂",
+      "line": "兩支槳，按著幾乎相同的拍子",
+      "body": [
+        "十秒的織布蜂拿來兩條各有五針的布邊，攤平之後，任意兩針的高度至多差一次點選，十個位置也都沒有漏針。第一眼看上去像是同一排數字重複了兩次，仔細看卻可能有一兩個位置悄悄換了顏色。給較高的針腳塗上喜歡的顏色，其餘留白。要是整排一樣高，那就把這張乾淨的底布留下，下一次想在哪個地方添第一朵花，完全可以自己選。",
+        "十針布料對摺之後，兩邊的高度最多隻差一次，但高針可能全擠在一邊。給每一對裡較高的一側各畫一顆星，平手就留白。下次試著讓星星交替出現，看看總數不變時布面還能怎麼織。",
+        "試想前五秒每格五下，後五秒每格六下，單看每一對只多一次，走完一排卻能攢出五次差距。這樣排還會讓末兩格恰好比最初兩格多出兩成，先碰到另一種起飛的節奏。若把前排改成每格六下，後排改成每格七下，同樣多出五次，首尾的相對差距卻小了，織布蜂就有機會登場。花樣看著相近，起點不同也會改變最後遇到的角色。你手裡的整齊程度仍然可以直接用兩排數字來比。",
+        "想玩一次接花，可以先挑前五秒裡最順手的一小串，例如輕輕兩下再接一聲重拍。過了中點，試著讓這串聲音落在相隔五秒的位置。結束把兩排對齊，看看當初選中的兩針是否一樣高，再檢查它們各自的下一針。兩處都能對上，說明這小串聲音有了相近的落點。若第一針對上了，下一針卻一高一低，把下一回的注意力放在重拍結束後那一小段等待上。"
+      ]
+    },
+    "en": {
+      "name": "Twin Oars Loom Bee",
+      "line": "Two oars almost in step",
+      "body": [
+        "The bee brings two rows of five stitches. All ten are filled and any two counts differ by at most one. What looks like a repeated row might hide a few changes of color. Shade the taller stitches. If the whole row is level, keep that plain cloth and pick a place for the first flower next time.",
+        "Fold ten stitches in half. Star the higher side of each pair and leave ties blank. Try alternating the stars on a replay without changing the total.",
+        "Five per second followed by six gives each pair a difference of one and the halves a difference of five. It also lifts the closing pair by exactly twenty percent, so the heron takes off first. Six followed by seven gives the same five-click lead with a smaller relative rise and room for the bee. Similar cloth can earn different characters depending on the starting count.",
+        "Pick a phrase from the first half, perhaps two light taps and an accent. Echo it five seconds later. Line up the rows and check those two stitches and their successors. Two matches give you similar landings. If the first matches and the next doesn’t, listen to the little wait after the accent."
+      ]
+    }
+  },
+  "C6-1": {
+    "basic": false,
+    "zh": {
+      "name": "双桨 · 踏浪獭",
+      "line": "对折十秒，听听两边的重拍",
+      "body": [
+        "十秒的踏浪獭在两趟短短的水路之间找到了几道起伏。头两秒和尾两秒的点击合计相近，十个位置全都有数，最高处比最低处至少多两下，离均速的一倍半又还有一点距离。这样一张图最适合玩找搭档。把开头五个数字当成领唱，后面五个数字当成回应，先听听哪一声明显提高了音量，再让领唱和回应轮流出声，看看接上来的那一声有没有跟着抬高。",
+        "让第一秒和第六秒轮流报数，一直排到第五对。若高低刚好互换，两支桨的总路程可能相似，节奏却完全错开。下一次试着让最明显的两个重拍隔五秒出现，看看对折后能不能碰到一起。",
+        "比较时可以给自己出一道有点狡猾的题。若前排五个位置从三下慢慢升到五下，又退回三下，后排完全照着它走，两排的合计当然相同。若把后排最高的一格搬到最前面，再把原来的第一格放到中央，合计还是没变，换边时听见的第一声却突然响了。要想知道自己在半程时是顺着原来的拍子走，还是重新起了一句，别忘了把第五秒和第六秒从两排里取出来并肩放一次。",
+        "下一次开局前先选好一声想得到回应的重拍。让它在前五秒自然出现，后五秒一开始就照原来的顺序默数，到了约定的地方再给它一声回应。回来比较两排里各自最响的位置，如果恰巧对上，就看它们身后跟着的声音能不能也对齐。倘若每次回应都落在晚一格的地方，下一回不妨顺着这点迟到去玩，把后面那一排当作晚一步进场的合唱，听听是不是更顺耳。"
+      ]
+    },
+    "zh-TW": {
+      "name": "雙槳 · 踏浪獺",
+      "line": "對摺十秒，聽聽兩邊的重拍",
+      "body": [
+        "十秒的踏浪獺在兩趟短短的水路之間找到了幾道起伏。頭兩秒和尾兩秒的點選合計相近，十個位置全都有數，最高處比最低處至少多兩下，離均速的一倍半又還有一點距離。這樣一張圖最適合玩找搭檔。把開頭五個數字當成領唱，後面五個數字當成回應，先聽聽哪一聲明顯提高了音量，再讓領唱和回應輪流出聲，看看接上來的那一聲有沒有跟著抬高。",
+        "讓第一秒和第六秒輪流報數，一直排到第五對。若高低剛好互換，兩支槳的總路程可能相似，節奏卻完全錯開。下一次試著讓最明顯的兩個重拍隔五秒出現，看看對摺後能不能碰到一起。",
+        "比較時可以給自己出一道有點狡猾的題。若前排五個位置從三下慢慢升到五下，又退回三下，後排完全照著它走，兩排的合計當然相同。若把後排最高的一格搬到最前面，再把原來的第一格放到中央，合計還是沒變，換邊時聽見的第一聲卻突然響了。要想知道自己在半程時是順著原來的拍子走，還是重新起了一句，別忘了把第五秒和第六秒從兩排裡取出來並肩放一次。",
+        "下一次開局前先選好一聲想得到回應的重拍。讓它在前五秒自然出現，後五秒一開始就照原來的順序默數，到了約定的地方再給它一聲回應。回來比較兩排裡各自最響的位置，如果恰巧對上，就看它們身後跟著的聲音能不能也對齊。倘若每次回應都落在晚一格的地方，下一回不妨順著這點遲到去玩，把後面那一排當作晚一步進場的合唱，聽聽是不是更順耳。"
+      ]
+    },
+    "en": {
+      "name": "Twin Oars Wave Rider",
+      "line": "Fold ten seconds and compare accents",
+      "body": [
+        "The otter found ripples across two short crossings. The outer pairs have similar totals, all ten places are filled and the highest count sits at least two above the lowest but below one and a half times the average. Play call and response. Let the first five lead and the next five answer. Which accents get an answering lift?",
+        "Read the two halves in pairs. Swapped highs and lows can hide behind similar sums. Place two accents five seconds apart next time and see if they meet on the fold.",
+        "Imagine a line rising from three to five and returning to three, echoed exactly. Swap the middle high point of the echo with its first bar. The totals still match but the turn opens louder. To hear whether you carried the beat or started a new phrase, bring seconds five and six out of their rows and put them side by side.",
+        "Choose one accent for an answer. Let it come naturally in the first half, count the same sequence in the second and answer on cue. If the loudest positions match, check what follows. If the answer keeps landing one place late, give the second voice a delayed entrance on purpose. How does that harmony sound?"
+      ]
+    }
+  },
+  "C0-2": {
+    "basic": false,
+    "zh": {
+      "name": "三幕 · 收帆鲸",
+      "line": "谢幕早了一点，第二幕还能再看",
+      "body": [
+        "十五秒的小剧场里，收帆鲸在最后一秒没有出声。把灯重新打到台上，最值得找的是最后一次谢幕之前还有多少戏。五秒一幕，哪怕开头两幕唱得满满当当，第三幕也可能只唱了一句。这个结果把最后一格单独提出来，给你一个很具体的线索，去辨认自己是在某一幕结束时就离开了，还是差一点点才没赶上最后一拍。",
+        "这一幕最有用的道具是一只倒着走的钟。从十五秒往回找到最后一声点击，它落在第三幕还是更早？若第二幕已经收工，下次先试着跨过第十秒那条线，再把谢幕的位置往后推。",
+        "试着给三幕各写一个数字，只记有声音的秒数。假设前两幕各有五秒，末幕有四秒，你就已经把十四个位置都用上了。若前两幕各只有一秒，末幕同样有四秒，故事会完全不同，最接近连续演出的部分反而在最后。这正是只盯着末格容易错过的地方。末幕即使少了最后一格，合计仍可能是全场最高，尤其值得把那几次衔接顺畅的动作记下来。",
+        "再演一遍时，把想要保留的那句台词放在第三幕开头。例如原来喜欢两下轻快的连点，就在转幕时用它给自己打个招呼，接着用能听清每一下的速度走到计时结束。回来数第三幕有声的格子，再找最晚一次点击。若末格补上了，前面却又空出两个位置，就把这次当成试演，下一回从空出来的第一个位置接戏，不必从头改变整套动作。一旦三幕都能顺利连上，就把那句开场白留给你最喜欢的一幕。"
+      ]
+    },
+    "zh-TW": {
+      "name": "三幕 · 收帆鯨",
+      "line": "謝幕早了一點，第二幕還能再看",
+      "body": [
+        "十五秒的小劇場裡，收帆鯨在最後一秒沒有出聲。把燈重新打到臺上，最值得找的是最後一次謝幕之前還有多少戲。五秒一幕，哪怕開頭兩幕唱得滿滿當當，第三幕也可能只唱了一句。這個結果把最後一格單獨提出來，給你一個很具體的線索，去辨認自己是在某一幕結束時就離開了，還是差一點點才沒趕上最後一拍。",
+        "這一幕最有用的道具是一隻倒著走的鐘。從十五秒往回找到最後一聲點選，它落在第三幕還是更早？若第二幕已經收工，下次先試著跨過第十秒那條線，再把謝幕的位置往後推。",
+        "試著給三幕各寫一個數字，只記有聲音的秒數。假設前兩幕各有五秒，末幕有四秒，你就已經把十四個位置都用上了。若前兩幕各只有一秒，末幕同樣有四秒，故事會完全不同，最接近連續演出的部分反而在最後。這正是只盯著末格容易錯過的地方。末幕即使少了最後一格，合計仍可能是全場最高，尤其值得把那幾次銜接順暢的動作記下來。",
+        "再演一遍時，把想要保留的那句臺詞放在第三幕開頭。例如原來喜歡兩下輕快的連點，就在轉幕時用它給自己打個招呼，接著用能聽清每一下的速度走到計時結束。回來數第三幕有聲的格子，再找最晚一次點選。若末格補上了，前面卻又空出兩個位置，就把這次當成試演，下一回從空出來的第一個位置接戲，不必從頭改變整套動作。一旦三幕都能順利連上，就把那句開場白留給你最喜歡的一幕。"
+      ]
+    },
+    "en": {
+      "name": "Three Acts Sailfolder",
+      "line": "An early curtain leaves act two to study",
+      "body": [
+        "In this fifteen-second show, the whale goes quiet for the final second. Roll the lights back up. With five seconds per act, two full acts can still lead to a finale of just one line. The empty last bar gives you a place to look. Did you leave at an act break or come within a beat of the curtain?",
+        "Rewind from fifteen to the final hit. Did you reach act three? If the action ended in act two, cross second ten before moving the curtain farther back.",
+        "Give each act a number for the seconds with any activity. Five, five, four means you filled fourteen places. One, one, four puts the longest stretch of activity near the end instead. Even with a silent last second, the closing act can win on total clicks. Remember what made those transitions feel easy.",
+        "For the encore, bring a favorite phrase into act three. A quick double tap might mark the entrance. Then keep a pace where you can hear each click until time runs out. Count active seconds in the act and find your last click. If you filled the end but lost two earlier seconds, rehearse from the first new gap. Keep the rest of your routine. Once all three connect, save that entrance for your favorite act."
+      ]
+    }
+  },
+  "C1-2": {
+    "basic": false,
+    "zh": {
+      "name": "三幕 · 跳岛蛙",
+      "line": "有一幕静音，片尾又响了",
+      "body": [
+        "十五秒有足够的篇幅容得下一场停顿和一次返场。跳岛蛙赶在最后一秒落了脚，往前翻却能找到至少一秒完全没有点击。最有趣的线索在声音回来之后。重新响起来的第一秒，可能只有轻轻一下试探，接下来才慢慢连成一串，也可能开头就很响，马上又停。从最后一个空位往右读，你能找到这局最接近片尾的一次登场，看看这一段是怎么开头的。",
+        "这场十五秒短片在某处突然静音，又赶在字幕前恢复。先截出空白最长的一幕，数一数它跟下一幕之间还剩几次点击。再玩时把那一幕当成单独的五秒挑战，专心守住跨幕的第一拍。",
+        "有时候最抢眼的是中间整排没有声音的五秒，容易让人以为开头积累的节奏就此消失了。把停顿两侧能找到的两秒各取出来，若左边是两下接三下，右边又是两下接三下，至少在整秒的尺度上，你成功把一句熟悉的短句带回来了。也有可能开场就是一片空白，左边没有材料可比，这时候把注意力放在第一声之后有多少秒相连，会比猜测自己为什么停下更贴近这一局。",
+        "给返场设计一个容易认出的暗号，例如先轻点一下，再接两下。下一局到了原来空白快结束的位置，就用这个暗号接回平常的动作，别急着赶回少掉的次数。结束后把暗号出现的地方和第十五秒连起来读，沿途每碰到一个空位就重新起一行。若最后一行比上次长，说明你把一段完整的声音带得更远了。若行数变多，就听听暗号后面是不是又多等了一拍。"
+      ]
+    },
+    "zh-TW": {
+      "name": "三幕 · 跳島蛙",
+      "line": "有一幕靜音，片尾又響了",
+      "body": [
+        "十五秒有足夠的篇幅容得下一場停頓和一次返場。跳島蛙趕在最後一秒落了腳，往前翻卻能找到至少一秒完全沒有點選。最有趣的線索在聲音回來之後。重新響起來的第一秒，可能只有輕輕一下試探，接下來才慢慢連成一串，也可能開頭就很響，馬上又停。從最後一個空位往右讀，你能找到這局最接近片尾的一次登場，看看這一段是怎麼開頭的。",
+        "這場十五秒短片在某處突然靜音，又趕在字幕前恢復。先截出空白最長的一幕，數一數它跟下一幕之間還剩幾次點選。再玩時把那一幕當成單獨的五秒挑戰，專心守住跨幕的第一拍。",
+        "有時候最搶眼的是中間整排沒有聲音的五秒，容易讓人以為開頭積累的節奏就此消失了。把停頓兩側能找到的兩秒各取出來，若左邊是兩下接三下，右邊又是兩下接三下，至少在整秒的尺度上，你成功把一句熟悉的短句帶回來了。也有可能開場就是一片空白，左邊沒有材料可比，這時候把注意力放在第一聲之後有多少秒相連，會比猜測自己為什麼停下更貼近這一局。",
+        "給返場設計一個容易認出的暗號，例如先輕點一下，再接兩下。下一局到了原來空白快結束的位置，就用這個暗號接回平常的動作，別急著趕回少掉的次數。結束後把暗號出現的地方和第十五秒連起來讀，沿途每碰到一個空位就重新起一行。若最後一行比上次長，說明你把一段完整的聲音帶得更遠了。若行數變多，就聽聽暗號後面是不是又多等了一拍。"
+      ]
+    },
+    "en": {
+      "name": "Three Acts Island Hopper",
+      "line": "A silent beat before the credits",
+      "body": [
+        "Fifteen seconds leaves room for silence and an encore. Your frog landed in the last second after at least one empty second earlier. Listen for the entrance after the last gap. It could start with one tentative click and build into a run, or open loudly and stop almost at once. Read right from that gap to hear the entrance closest to the credits.",
+        "Find the act with the longest silence. Count the hits between that gap and the next cut. Treat that act as its own five-second challenge and protect the beat across the cut.",
+        "A whole silent middle act can make the opening feel lost. Where possible, take two seconds on either side. Two clicks then three on both sides brings a familiar phrase back at the scale you can see. If the silence comes first, there’s no earlier phrase to compare. Follow the run after your first click instead of trying to explain a stop.",
+        "Pick a recognizable entrance, perhaps one tap followed by two. Play it near the end of the old silence, then go back to your usual pace without chasing lost clicks. Read from there to second fifteen, starting a new line at each gap. A longer final line means the phrase carried farther. More lines? Listen for an extra wait after the cue."
+      ]
+    }
+  },
+  "C2-2": {
+    "basic": false,
+    "zh": {
+      "name": "三幕 · 扬帆鹭",
+      "line": "第三幕末尾，白鹭离开水面",
+      "body": [
+        "十五秒的舞台上，扬帆鹭有一段压轴的双拍。开场和谢幕各取两秒，最后这对的点击合计高出一截，而且整场每一秒都有人在台上。这里最耐人寻味的是中间十一秒，观众听到的起承转合全靠它们串起来。先别急着把整场叫作一路加速，回想一下自己在哪一幕最想跟着声音打拍子。那个片段很可能比谢幕更适合拿来做下次登场的开头。",
+        "想知道加速是不是只发生在谢幕时，就把第十四和十五秒剪掉，再看看第十一到十三秒能不能接住第二幕的平均节奏。若前三秒已经很密，下次把第二幕最后一格也纳入起飞准备。",
+        "想象有两场演出，头两秒都点了六次，最后两秒都点了九次。第一场从第三秒起就开始密集地连点，到了结尾反而稍微放慢。第二场一直保持开头的步子，最后才加进三下。两只白鹭会同时出现在结果里，前一只早已飞过了自己的最高处，后一只才刚刚展开翅膀。要分清自己更像哪一只，可以把第二幕里相邻两秒的次数依次相加，看看有没有一对已经超过了最后的双拍。",
+        "如果在第二幕找到了喜欢的一对，就把它当作接下来要重复的短句。下一次让这句短句先在中场响一次，然后在谢幕时原样再来一次。若中场本来就很安静，也可以反过来，提前把谢幕那句带到中间。回来比较两处各自先后两格的高低顺序，再比合计。顺序相同而次数略有不同，也算听到了回声。只有最后一格忽然抬高时，就留给它一次独唱的机会。"
+      ]
+    },
+    "zh-TW": {
+      "name": "三幕 · 揚帆鷺",
+      "line": "第三幕末尾，白鷺離開水面",
+      "body": [
+        "十五秒的舞臺上，揚帆鷺有一段壓軸的雙拍。開場和謝幕各取兩秒，最後這對的點選合計高出一截，而且整場每一秒都有人在臺上。這裡最耐人尋味的是中間十一秒，觀眾聽到的起承轉合全靠它們串起來。先別急著把整場叫作一路加速，回想一下自己在哪一幕最想跟著聲音打拍子。那個片段很可能比謝幕更適合拿來做下次登場的開頭。",
+        "想知道加速是不是隻發生在謝幕時，就把第十四和十五秒剪掉，再看看第十一到十三秒能不能接住第二幕的平均節奏。若前三秒已經很密，下次把第二幕最後一格也納入起飛準備。",
+        "想象有兩場演出，頭兩秒都點了六次，最後兩秒都點了九次。第一場從第三秒起就開始密集地連點，到了結尾反而稍微放慢。第二場一直保持開頭的步子，最後才加進三下。兩只白鷺會同時出現在結果裡，前一隻早已飛過了自己的最高處，後一隻才剛剛展開翅膀。要分清自己更像哪一隻，可以把第二幕裡相鄰兩秒的次數依次相加，看看有沒有一對已經超過了最後的雙拍。",
+        "如果在第二幕找到了喜歡的一對，就把它當作接下來要重複的短句。下一次讓這句短句先在中場響一次，然後在謝幕時原樣再來一次。若中場本來就很安靜，也可以反過來，提前把謝幕那句帶到中間。回來比較兩處各自先後兩格的高低順序，再比合計。順序相同而次數略有不同，也算聽到了回聲。只有最後一格忽然抬高時，就留給它一次獨唱的機會。"
+      ]
+    },
+    "en": {
+      "name": "Three Acts Rising Heron",
+      "line": "Liftoff in the closing scene",
+      "body": [
+        "The heron closes a fifteen-second show with a strong double beat. The last two seconds outscore the first two, with activity throughout. Eleven seconds in between supply the plot. Before calling it one long acceleration, recall which act had you tapping along. That passage might make a better entrance for your next show than the finale.",
+        "Trim seconds fourteen and fifteen. Compare the first three beats of act three with the middle act’s average. If they’re already busy, prepare liftoff at the end of act two.",
+        "Imagine two shows opening with six clicks and closing with nine across the respective pairs. One takes off in second three and eases back at the end. The other saves three extra taps for the curtain. Both earn the bird. Add neighboring pairs within act two. Does any pair already surpass your finale?",
+        "Pick a favorite pair in act two. Play it once there and again at the curtain. For a quiet middle, borrow the closing phrase early instead. Compare which bar leads in each pair before checking totals. The same accents at slightly different volumes still make an echo. If only the last second rises, enjoy its solo."
+      ]
+    }
+  },
+  "C3-2": {
+    "basic": false,
+    "zh": {
+      "name": "三幕 · 流星豹",
+      "line": "开场很亮，中间五秒也有戏",
+      "body": [
+        "如果把十五秒画成三幅连环画，流星豹最先伸出画框的会是开头两秒的爪子。它们合起来比结尾两秒多出明显一截，中途每格都有点击，故事一直画到了最后。第一幅还剩下三秒，第三幅也有三秒没参加这场比较。把这两组三秒先找出来，再把正中间的五秒放回去，你会得到一条足够长的线索，去寻找开场那一笔后来还有没有被描得同样明亮。",
+        "开头的亮度很容易把中间那幕盖掉。算一算第二幕里有几秒达到开场两秒的平均次数，别只找最亮的一格。下次给第二幕定个重复两次的节拍，看最后两秒能不能接住它。",
+        "最容易误读的一种画法，是把第一幅的亮色一路往下涂淡，直到最后只剩一条细线。实际上，假如第二幕有几次连点比开场还要响，第三幕开头又接得很顺，只有临近结束的两个位置少点了一些，照样会看到这只豹。也可能开场之后立刻换成了另一种很整齐的步子，往后十几秒都没有太大变化。前一种适合回看谢幕之前做了什么，后一种倒很适合挑一段出来当作自己的日常节拍。",
+        "给三幅画各添一个小标记，放在每幕里相邻两格合计最高的地方。并列就都留下，看看它们是在每次开场露面，还是喜欢等到快转幕才出现。下一局选一个想再见到的标记，提前一拍在心里喊一声，照那个位置的节奏去点。若第三幕的标记往后挪了一格，听听末尾是不是多了点熟悉的声音。倘若它留在原地，也可以把那段最亮的两秒当作这场演出的彩蛋。"
+      ]
+    },
+    "zh-TW": {
+      "name": "三幕 · 流星豹",
+      "line": "開場很亮，中間五秒也有戲",
+      "body": [
+        "如果把十五秒畫成三幅連環畫，流星豹最先伸出畫框的會是開頭兩秒的爪子。它們合起來比結尾兩秒多出明顯一截，中途每格都有點選，故事一直畫到了最後。第一幅還剩下三秒，第三幅也有三秒沒參加這場比較。把這兩組三秒先找出來，再把正中間的五秒放回去，你會得到一條足夠長的線索，去尋找開場那一筆後來還有沒有被描得同樣明亮。",
+        "開頭的亮度很容易把中間那幕蓋掉。算一算第二幕裡有幾秒達到開場兩秒的平均次數，別隻找最亮的一格。下次給第二幕定個重複兩次的節拍，看最後兩秒能不能接住它。",
+        "最容易誤讀的一種畫法，是把第一幅的亮色一路往下塗淡，直到最後只剩一條細線。實際上，假如第二幕有幾次連點比開場還要響，第三幕開頭又接得很順，只有臨近結束的兩個位置少點了一些，照樣會看到這只豹。也可能開場之後立刻換成了另一種很整齊的步子，往後十幾秒都沒有太大變化。前一種適合回看謝幕之前做了什麼，後一種倒很適合挑一段出來當作自己的日常節拍。",
+        "給三幅畫各添一個小標記，放在每幕裡相鄰兩格合計最高的地方。並列就都留下，看看它們是在每次開場露面，還是喜歡等到快轉幕才出現。下一局選一個想再見到的標記，提前一拍在心裡喊一聲，照那個位置的節奏去點。若第三幕的標記往後挪了一格，聽聽末尾是不是多了點熟悉的聲音。倘若它留在原地，也可以把那段最亮的兩秒當作這場演出的彩蛋。"
+      ]
+    },
+    "en": {
+      "name": "Three Acts Meteor Cat",
+      "line": "Bright opening, watch the second act",
+      "body": [
+        "In a fifteen-second comic strip the cat’s first two paw prints reach out of the frame. Together they clearly beat the last two, with clicks in every second. Three seconds in each outside panel sit out that contest. Add the five in the middle and you have a long trail where the bright opening stroke could appear again.",
+        "Count how many middle seconds reached the opening pair’s average. One bright bar can distract from the rest. Repeat a beat twice in act two and try carrying it into the ending.",
+        "It’s tempting to fade the ink steadily. You could earn this cat with an even louder middle and a strong entrance into act three, easing only at the curtain. Or you might have settled into a remarkably even step just after the start. One story invites a look at the curtain call. The other offers a good everyday beat.",
+        "Mark the strongest adjacent pair in each panel, keeping ties. Do they appear at entrances or near scene changes? Pick one to replay, cue it a beat early and echo its rhythm. If the final mark moves back a place, listen for a familiar closing sound. If it stays, enjoy those two bright seconds as a hidden extra."
+      ]
+    }
+  },
+  "C4-2": {
+    "basic": false,
+    "zh": {
+      "name": "三幕 · 喷泉鲸",
+      "line": "找找水花抢走了哪一幕的镜头",
+      "body": [
+        "把十五秒分成三幕，喷泉鲸给其中至少一幕安排了足够抢眼的特写。最高一秒的次数达到全场平均每秒的一倍半或以上，每一格又都有人接戏。开头两秒和谢幕两秒的合计比较接近，主角于是落到了那束突然升高的水花身上。它可以只露一次脸，也可能在几幕里反复登场。沿着十五格先找齐同样高的水柱，再决定哪一幕最值得倒回去看。",
+        "选出最高秒所在的五秒幕，把它和另外两幕各自的最大值排在一起。若三幕都有高点，试着找出共同的起手动作；若水花只在一幕出现，下次把那一秒的前一拍也一起复刻。",
+        "假如第一幕里有一秒点了九下，其余四秒各点两下，这一幕加起来是十七下。另一幕每秒四下，看起来没有一次很夸张的起跳，五秒却能攒到二十下。谁拿到特写和谁让整场声音更饱满，答案完全可以分给两幕。再把最高秒前后各一格带进镜头，若前一格特别低而后一格回到了熟悉的高度，那一声听起来也许更像短暂停顿之后的补拍，实际怎么发生还得靠你的回忆。",
+        "请这束水花换一次出场顺序。若它原来在一幕的开头，下局试着把同样的连点放到这一幕快结束时，若它靠近幕尾，就提前一点登场。其余两幕照常演完。然后把改过的这一幕五个数字写下来，对照原来最高点的位置和全幕合计。水花跟着提示移动，全幕合计也接近，说明你已经能用两种方式安排这一幕。若它还喜欢在老地方冒出来，听听前面那一拍有什么特别。"
+      ]
+    },
+    "zh-TW": {
+      "name": "三幕 · 噴泉鯨",
+      "line": "找找水花搶走了哪一幕的鏡頭",
+      "body": [
+        "把十五秒分成三幕，噴泉鯨給其中至少一幕安排了足夠搶眼的特寫。最高一秒的次數達到全場平均每秒的一倍半或以上，每一格又都有人接戲。開頭兩秒和謝幕兩秒的合計比較接近，主角於是落到了那束突然升高的水花身上。它可以只露一次臉，也可能在幾幕裡反覆登場。沿著十五格先找齊同樣高的水柱，再決定哪一幕最值得倒回去看。",
+        "選出最高秒所在的五秒幕，把它和另外兩幕各自的最大值排在一起。若三幕都有高點，試著找出共同的起手動作；若水花只在一幕出現，下次把那一秒的前一拍也一起復刻。",
+        "假如第一幕裡有一秒點了九下，其餘四秒各點兩下，這一幕加起來是十七下。另一幕每秒四下，看起來沒有一次很誇張的起跳，五秒卻能攢到二十下。誰拿到特寫和誰讓整場聲音更飽滿，答案完全可以分給兩幕。再把最高秒前後各一格帶進鏡頭，若前一格特別低而後一格回到了熟悉的高度，那一聲聽起來也許更像短暫停頓之後的補拍，實際怎麼發生還得靠你的回憶。",
+        "請這束水花換一次出場順序。若它原來在一幕的開頭，下局試著把同樣的連點放到這一幕快結束時，若它靠近幕尾，就提前一點登場。其餘兩幕照常演完。然後把改過的這一幕五個數字寫下來，對照原來最高點的位置和全幕合計。水花跟著提示移動，全幕合計也接近，說明你已經能用兩種方式安排這一幕。若它還喜歡在老地方冒出來，聽聽前面那一拍有什麼特別。"
+      ]
+    },
+    "en": {
+      "name": "Three Acts Geyser",
+      "line": "Which act got the splash?",
+      "body": [
+        "At least one act of your fifteen-second show gets a close-up. The highest second reaches at least one and a half times the average, with clicks throughout and fairly close totals for the first and last pairs. The star jet can make a single appearance or return across acts. Find all the tallest columns before choosing a scene to rewind.",
+        "Compare the maxima of the three acts. Look for a common opening motion if all three stand out. For a lone geyser, repeat the beat just before it as well.",
+        "Nine clicks surrounded by four seconds of two makes seventeen in one act. Four per second makes twenty in another without a dramatic leap. The star shot and fullest soundtrack can belong to different acts. A low bar before the peak and a familiar one after could sound like a pickup after a pause. Your memory supplies the context.",
+        "Move the entrance. Send an early jet toward the end of its act or bring a late one forward, playing the other acts as usual. Compare those five counts with the original peak position and act total. A moving jet at similar volume gives you two arrangements. If it stays put, listen to the beat that leads into it."
+      ]
+    }
+  },
+  "C5-2": {
+    "basic": false,
+    "zh": {
+      "name": "三幕 · 织布蜂",
+      "line": "三幕之间，每秒最多只差一针",
+      "body": [
+        "十五个位置排开，织布蜂带来了一条能折成三层的花边。整条布上每秒都有点击，最高的一针比最低的一针至多多出一下。把它按五秒一层折起来，你可以透过第一层去找另外两层的花纹。比如每次到了第三针就稍微高一点，三层叠在一起，正中央就会出现一个很容易认出来的记号。若所有针脚都一样高，试着回忆有没有哪一层听起来特别轻快，给它选一种颜色。",
+        "三幕都没有明显突刺，也能演出不同的排列。给每幕数一数相邻两秒换了几次高度。找出换得最少的那一幕，试着将它的节拍再织五秒。若一格都没换，就挑战只在转幕时多点一下。",
+        "这里有个小小的猜谜游戏。假如一幕里较高的针脚出现两次，它们可以紧挨在开头，也可以分别守在两端，还可以落在第二和第四格。三种排法用掉同样多的线，听起来却像是开头多走一步、两头各打一结，或者一路轻重交替。把三幕合计写在一起，就算发现三个数字完全相同，也先别急着收起这块布。顺着每幕最先出现高针的地方往下读，有时还能看到花纹正悄悄往右移动。",
+        "给下一次演出安排一条想保留的竖线。在第一幕中间找一句自己喜欢的短拍，第二幕和第三幕走到相同位置时都轻轻重复它。玩完把三个位置圈在一起，先看圈内各自有几次点击，再看圈外紧跟着的一格有没有一起变化。若声音听起来相同，数字却轮流高一下低一下，试着把后面那一格也算进来。两格合计更接近时，你可能已经把同一句短拍织在了分界线两边。"
+      ]
+    },
+    "zh-TW": {
+      "name": "三幕 · 織布蜂",
+      "line": "三幕之間，每秒最多隻差一針",
+      "body": [
+        "十五個位置排開，織布蜂帶來了一條能折成三層的花邊。整條布上每秒都有點選，最高的一針比最低的一針至多多出一下。把它按五秒一層折起來，你可以透過第一層去找另外兩層的花紋。比如每次到了第三針就稍微高一點，三層疊在一起，正中央就會出現一個很容易認出來的記號。若所有針腳都一樣高，試著回憶有沒有哪一層聽起來特別輕快，給它選一種顏色。",
+        "三幕都沒有明顯突刺，也能演出不同的排列。給每幕數一數相鄰兩秒換了幾次高度。找出換得最少的那一幕，試著將它的節拍再織五秒。若一格都沒換，就挑戰只在轉幕時多點一下。",
+        "這裡有個小小的猜謎遊戲。假如一幕裡較高的針腳出現兩次，它們可以緊挨在開頭，也可以分別守在兩端，還可以落在第二和第四格。三種排法用掉同樣多的線，聽起來卻像是開頭多走一步、兩頭各打一結，或者一路輕重交替。把三幕合計寫在一起，就算發現三個數字完全相同，也先別急著收起這塊布。順著每幕最先出現高針的地方往下讀，有時還能看到花紋正悄悄往右移動。",
+        "給下一次演出安排一條想保留的豎線。在第一幕中間找一句自己喜歡的短拍，第二幕和第三幕走到相同位置時都輕輕重複它。玩完把三個位置圈在一起，先看圈內各自有幾次點選，再看圈外緊跟著的一格有沒有一起變化。若聲音聽起來相同，數字卻輪流高一下低一下，試著把後面那一格也算進來。兩格合計更接近時，你可能已經把同一句短拍織在了分界線兩邊。"
+      ]
+    },
+    "en": {
+      "name": "Three Acts Loom Bee",
+      "line": "Three acts within a stitch",
+      "body": [
+        "The bee’s fifteen stitches fold into three layers. Every second registered and the highest count beats the lowest by at most one. Look through the layers of five for a pattern. A taller third stitch each time would leave a clear mark down the middle. If all heights match, give a color to any layer that sounded especially lively.",
+        "Count height changes within each act. Extend the quietest pattern by five seconds. With no changes at all, try adding a hit only at the cuts.",
+        "Two tall stitches in an act might huddle at the start, guard opposite ends or fall in places two and four. The same amount of thread can make a push, a frame or alternating accents. Even with three equal totals, follow the first taller stitch down the layers. The pattern might be moving quietly to the right.",
+        "Choose a vertical line for the next show. Echo a favorite phrase from the middle of act one at the same place in acts two and three. Circle those counts and inspect the places just after them. Similar sounds with alternating heights? Include the next stitch. Closer two-second totals could mean you wove the phrase across a dividing line."
+      ]
+    }
+  },
+  "C6-2": {
+    "basic": false,
+    "zh": {
+      "name": "三幕 · 踏浪獭",
+      "line": "三幕各有小浪，首尾靠得近",
+      "body": [
+        "十五秒里，踏浪獭从第一幕一直游到第三幕，每一秒都留下了水纹。最高处和最低处至少相差两次点击，浪尖低于全场每秒平均次数的一倍半，开场与谢幕各自两秒的合计也靠得比较近。三幕之间于是留下了不少想象空间。你可以先猜一猜，哪一幕里最容易听到忽轻忽重的声音，哪一幕里又能找到自己最愿意一直跟着走的节拍，然后再把每幕的五个数字摊开来验证。",
+        "三幕浪花中，挑出最高和最低相距最远的一幕。假如整局的两个极值分属不同幕，先比较这两幕交接时的两格，看看浪是突然立起来的，还是早就在慢慢换高度。复测时只去照顾这处交接。",
+        "一幕里有多种声音，未必就比另外两幕走得远。比如三下、四下、六下、四下、三下，正中央鼓起一个很像样的小浪，合起来正好二十下。旁边一幕每秒都保持四下，走到幕尾时两只水獭还是并排的。若把六下挪到这一幕的最末尾，接下来那一幕的第一声就有了不同的听感。想看清浪花的形状，可以在每一幕下方画个小箭头，从第一声指向最后一声，高低相同时就平着画。",
+        "重游这段水路时，挑出一支你想保留下来的箭头，试着在第二幕照着它的方向游一遍。若箭头向上，中间几拍让声音慢慢靠近，若箭头向下，就给后面的声音留一点空间。平箭头也可以在中间偷偷藏一座小浪。最后比较第二幕两端的数字，再将它们旁边的三格一起读出来。箭头方向相同，途中却走出不同的路，也是一种很有意思的改编。"
+      ]
+    },
+    "zh-TW": {
+      "name": "三幕 · 踏浪獺",
+      "line": "三幕各有小浪，首尾靠得近",
+      "body": [
+        "十五秒裡，踏浪獺從第一幕一直游到第三幕，每一秒都留下了水紋。最高處和最低處至少相差兩次點選，浪尖低於全場每秒平均次數的一倍半，開場與謝幕各自兩秒的合計也靠得比較近。三幕之間於是留下了不少想象空間。你可以先猜一猜，哪一幕裡最容易聽到忽輕忽重的聲音，哪一幕裡又能找到自己最願意一直跟著走的節拍，然後再把每幕的五個數字攤開來驗證。",
+        "三幕浪花中，挑出最高和最低相距最遠的一幕。假如整局的兩個極值分屬不同幕，先比較這兩幕交接時的兩格，看看浪是突然立起來的，還是早就在慢慢換高度。複測時只去照顧這處交接。",
+        "一幕裡有多種聲音，未必就比另外兩幕走得遠。比如三下、四下、六下、四下、三下，正中央鼓起一個很像樣的小浪，合起來正好二十下。旁邊一幕每秒都保持四下，走到幕尾時兩只水獺還是並排的。若把六下挪到這一幕的最末尾，接下來那一幕的第一聲就有了不同的聽感。想看清浪花的形狀，可以在每一幕下方畫個小箭頭，從第一聲指向最後一聲，高低相同時就平著畫。",
+        "重游這段水路時，挑出一支你想保留下來的箭頭，試著在第二幕照著它的方向游一遍。若箭頭向上，中間幾拍讓聲音慢慢靠近，若箭頭向下，就給後面的聲音留一點空間。平箭頭也可以在中間偷偷藏一座小浪。最後比較第二幕兩端的數字，再將它們旁邊的三格一起讀出來。箭頭方向相同，途中卻走出不同的路，也是一種很有意思的改編。"
+      ]
+    },
+    "en": {
+      "name": "Three Acts Wave Rider",
+      "line": "Three acts of ripples, similar ends",
+      "body": [
+        "The otter leaves a ripple in every second of three acts. The extremes are at least two clicks apart, the crest stays below one and a half times the average and the opening and closing pairs are fairly close. Guess which act changes accents most and which has a beat you’d happily follow. Then unfold the three rows of five.",
+        "Find the act with the widest range. If the overall extremes live in different acts, check the bars at the transition for a sudden step. Give just that transition attention next run.",
+        "Three, four, six, four, three makes a pretty central wave and twenty clicks. Five fours keep pace with it. Move the six to the end and the entrance to the next act sounds different. Draw an arrow from the first sound to the last in each act, level for a tie. The direction adds a clue the total misses.",
+        "Choose an arrow to replay in act two. Bring the sounds closer for a rise or give them more space for a fall. A level arrow can hide a little swell. Compare the endpoints and read the three inside bars too. Following the same arrow by a different route makes a fine variation."
+      ]
+    }
+  },
+  "C0-3": {
+    "basic": false,
+    "zh": {
+      "name": "沙漏 · 收帆鲸",
+      "line": "半分钟还在走，最后一拍先下班",
+      "body": [
+        "半分钟给收帆鲸留出了好几次靠岸的机会。最后一秒没有点击落下，能直接找到的只有这一次空白，至于船什么时候开始往岸边靠，要看它之前那串数字。想象你在一条三十米的泳道旁，每走一米就往水里看一眼。快到岸时连续几米都看不见水花，和只在最后一步看不见，站在终点拍一张照片很难分清，沿途留下的每一格却能帮你回答。",
+        "三段各十秒，把每段末尾都圈起来。如果只有第三段的圈里没有数字，可以把第二段结尾那套动作再用一遍。三处都空着时，先检查自己是不是每次数到整十就习惯停一下。",
+        "把第二十一到二十九秒抽出来，看看这九秒里有没有一段是你愿意原样再来一次的。即使第二十九秒恰巧很高，也只能说明那一小段收到了很多点击。有人喜欢在接近整十时停下来核对总数，也有人在中途把手移出区域，回来时只赶上几下。图上没有写下当时的打算。能从这九格捡回来的宝贝，是找到最后一次顺手的连续动作离终点到底还有多远。",
+        "下局不妨安排一次交接。先照常玩到二十秒，把看总数这件事留到结束，余下时间只管把刚才选中的那小串节奏接下去。结束后给最后十秒做两个记号，一个放在最长连续点击段的末端，一个放在最后有数的格子。两个记号一起往右走，说明收尾那串声音真的跟着你走远了。若只移动了后一个记号，也有收获，你找到了单独补上一声的位置。也试试听听两声之间隔了多久。"
+      ]
+    },
+    "zh-TW": {
+      "name": "沙漏 · 收帆鯨",
+      "line": "半分鐘還在走，最後一拍先下班",
+      "body": [
+        "半分鐘給收帆鯨留出了好幾次靠岸的機會。最後一秒沒有點選落下，能直接找到的只有這一次空白，至於船什麼時候開始往岸邊靠，要看它之前那串數字。想象你在一條三十米的泳道旁，每走一米就往水裡看一眼。快到岸時連續幾米都看不見水花，和只在最後一步看不見，站在終點拍一張照片很難分清，沿途留下的每一格卻能幫你回答。",
+        "三段各十秒，把每段末尾都圈起來。如果只有第三段的圈裡沒有數字，可以把第二段結尾那套動作再用一遍。三處都空著時，先檢查自己是不是每次數到整十就習慣停一下。",
+        "把第二十一到二十九秒抽出來，看看這九秒裡有沒有一段是你願意原樣再來一次的。即使第二十九秒恰巧很高，也只能說明那一小段收到了很多點選。有人喜歡在接近整十時停下來核對總數，也有人在中途把手移出區域，回來時只趕上幾下。圖上沒有寫下當時的打算。能從這九格撿回來的寶貝，是找到最後一次順手的連續動作離終點到底還有多遠。",
+        "下局不妨安排一次交接。先照常玩到二十秒，把看總數這件事留到結束，餘下時間只管把剛才選中的那小串節奏接下去。結束後給最後十秒做兩個記號，一個放在最長連續點選段的末端，一個放在最後有數的格子。兩個記號一起往右走，說明收尾那串聲音真的跟著你走遠了。若只移動了後一個記號，也有收穫，你找到了單獨補上一聲的位置。也試試聽聽兩聲之間隔了多久。"
+      ]
+    },
+    "en": {
+      "name": "Hourglass Sailfolder",
+      "line": "The last beat clocked out early",
+      "body": [
+        "Half a minute gives the whale several chances to dock. The last second is empty. When did the approach begin? Imagine walking along a thirty-meter pool and checking for splashes at every meter. A photo at the wall can’t tell several quiet meters from one quiet step. Your row of counts can.",
+        "Circle the ends of the three ten-second sections. Borrow the second ending if only the third is blank. Three empty circles invite a check for a pause whenever you count to ten.",
+        "Scan seconds 21 through 29 for a passage worth playing again. A tall 29 tells you plenty landed there. It can’t tell you whether you paused to check the total at a round number or moved off target and came back just in time. What you can recover is the distance from your last comfortable run of clicks to the finish.",
+        "Try a handoff at twenty seconds. Save the score check for the end and carry your chosen phrase forward. In the final ten, mark the end of the longest active stretch and the last occupied bar. Both moving right means the run itself reached farther. Only the second moving? You found a place for a separate closing note. Listen for the space between those notes too."
+      ]
+    }
+  },
+  "C1-3": {
+    "basic": false,
+    "zh": {
+      "name": "沙漏 · 跳岛蛙",
+      "line": "三段水路，哪一段最需要桥",
+      "body": [
+        "半分钟里，跳岛蛙已经在终点站稳，中途还有没踏上的石头。最后一秒有数，前面至少留了一整秒空白。三十格一起看，眼睛很容易先追着最高的数字走。试着把它们都换成同样大小的小圆点，只要这一秒有点击就画一个。这样画完，最显眼的地方会变成圆点之间露出的纸面，你可以决定下一趟是想连通两座相邻的小岛，还是想把自己最喜欢的那段路走得更长。",
+        "在半分钟的三座岛上，先给没有空格的那一段插旗。若找不到完整十秒，就从最长一串连续有数的格子开始，下一次只把旗子向前移一格。这样即使总点击没增加，也看得出哪处接上了。",
+        "找桥的时候有个小窍门，把第十秒和第十一秒放在一块儿，再把第二十秒和第二十一秒放在一块儿。若两处都能顺利走过去，空白更可能藏在各段内部。反过来，假设每段都有九个圆点，第一段缺在结尾，第二段缺在开头，两段拼起来就有一条足足两秒宽的水道。分段数目一样，实际要接的距离却可能差很多。你能把最后那一步踩亮，本身就给第三段留了一个固定的落脚点。",
+        "下次只修一座桥。选一处左右都有圆点的窄缝，记住它离最近的整十秒还有几步，到了附近就把左右两串声音当成一句话念完。若所有空白都在开头，就把第一声提前一点。玩完沿着纸上的图再画一行，让两行的终点对齐。桥接通之后，顺便看看原来最远能走到哪里的那串圆点有没有保住，两边都能留下来，才算把这一段路真的拓宽了。"
+      ]
+    },
+    "zh-TW": {
+      "name": "沙漏 · 跳島蛙",
+      "line": "三段水路，哪一段最需要橋",
+      "body": [
+        "半分鐘裡，跳島蛙已經在終點站穩，中途還有沒踏上的石頭。最後一秒有數，前面至少留了一整秒空白。三十格一起看，眼睛很容易先追著最高的數字走。試著把它們都換成同樣大小的小圓點，只要這一秒有點選就畫一個。這樣畫完，最顯眼的地方會變成圓點之間露出的紙面，你可以決定下一趟是想連通兩座相鄰的小島，還是想把自己最喜歡的那段路走得更長。",
+        "在半分鐘的三座島上，先給沒有空格的那一段插旗。若找不到完整十秒，就從最長一串連續有數的格子開始，下一次只把旗子向前移一格。這樣即使總點選沒增加，也看得出哪處接上了。",
+        "找橋的時候有個小竅門，把第十秒和第十一秒放在一塊兒，再把第二十秒和第二十一秒放在一塊兒。若兩處都能順利走過去，空白更可能藏在各段內部。反過來，假設每段都有九個圓點，第一段缺在結尾，第二段缺在開頭，兩段拼起來就有一條足足兩秒寬的水道。分段數目一樣，實際要接的距離卻可能差很多。你能把最後那一步踩亮，本身就給第三段留了一個固定的落腳點。",
+        "下次只修一座橋。選一處左右都有圓點的窄縫，記住它離最近的整十秒還有幾步，到了附近就把左右兩串聲音當成一句話念完。若所有空白都在開頭，就把第一聲提前一點。玩完沿著紙上的圖再畫一行，讓兩行的終點對齊。橋接通之後，順便看看原來最遠能走到哪裡的那串圓點有沒有保住，兩邊都能留下來，才算把這一段路真的拓寬了。"
+      ]
+    },
+    "en": {
+      "name": "Hourglass Island Hopper",
+      "line": "Which ten-second stretch needs a bridge?",
+      "body": [
+        "Your frog reached the last second of a half-minute crossing with at least one stone untouched. Tall numbers draw the eye. Replace every active second with a dot of the same size. The paper between dots comes into focus. Would you like to join two nearby islands or travel farther along a favorite stretch?",
+        "Flag a ten-second island without gaps. If none qualifies, start with the longest occupied stretch. Move the flag one cell farther next time even if the total stays level.",
+        "Check 10 beside 11 and 20 beside 21. If both crossings are intact, look inside the sections. Imagine nine dots in each stretch, with one missing at the end of the first and one at the start of the second. That leaves a two-second channel despite identical counts. Your lit final step gives the last stretch a firm landing.",
+        "Repair one crossing. Choose a narrow gap with dots on both sides and count its distance from the nearest ten-second mark. Play through it as one phrase. For an empty opening, start a little earlier. Draw a new line ending under the old one. Did the bridge hold without breaking up your previous longest stretch? That’s a bigger island."
+      ]
+    }
+  },
+  "C2-3": {
+    "basic": false,
+    "zh": {
+      "name": "沙漏 · 扬帆鹭",
+      "line": "沙漏见底，最后两秒反而更密",
+      "body": [
+        "半分钟过去，扬帆鹭离开水面时带起了一串比出发时更密的水珠。三十秒都记录到了点击，决定这个起飞镜头的是第二十九和第三十秒的合计，相比最初两秒有了明显的增加。留给中间的二十六秒很宽，足够容下好几次起落。你可以把最初那两格看作刚刚试水的一步，把最后两格看作临走前的签名，再去找签名里的笔画在途中出现过几次。",
+        "半分钟里只有最后两秒参加了尾段比较。把最后十秒拆成五对，看看最后一对前面有没有另一对也达到同样的密度。若有，试着从那里接一段长一点的冲刺；若没有，就给最后两秒单独记功。",
+        "有个简单的办法能看出这次收尾对整局的影响。暂时把最后一对换成开头那一对，算算总数会少多少。假如差了三次，摊回三十秒，整局每秒只差零点一次。你手上听到的那串声音可能很鲜明，记分时却只添了一小笔。相反，倘若中间连续十秒都比开头的平均节拍多一下，哪怕那段没有一次特别突出的高峰，也足以给总数带来更大的变化。喜欢冲线和喜欢攒总数，可以选不同的练法。",
+        "给下次的最后六秒取三个容易记的词，每个词占两秒。第一个词照平常的步子走，第二个词试着带入一点收尾的轻快感，最后一个词再自然地落地。回来看三个词下面各自有多少次点击。若中间那个词已经能接近最后一个，试着把这两个词连读，看看能不能保住原来漂亮的尾音。要是为了提前起飞反倒丢了尾音，就让白鹭继续等到最后一刻再展开翅膀。"
+      ]
+    },
+    "zh-TW": {
+      "name": "沙漏 · 揚帆鷺",
+      "line": "沙漏見底，最後兩秒反而更密",
+      "body": [
+        "半分鐘過去，揚帆鷺離開水面時帶起了一串比出發時更密的水珠。三十秒都記錄到了點選，決定這個起飛鏡頭的是第二十九和第三十秒的合計，相比最初兩秒有了明顯的增加。留給中間的二十六秒很寬，足夠容下好幾次起落。你可以把最初那兩格看作剛剛試水的一步，把最後兩格看作臨走前的簽名，再去找簽名裡的筆畫在途中出現過幾次。",
+        "半分鐘裡只有最後兩秒參加了尾段比較。把最後十秒拆成五對，看看最後一對前面有沒有另一對也達到同樣的密度。若有，試著從那裡接一段長一點的衝刺；若沒有，就給最後兩秒單獨記功。",
+        "有個簡單的辦法能看出這次收尾對整局的影響。暫時把最後一對換成開頭那一對，算算總數會少多少。假如差了三次，攤回三十秒，整局每秒只差零點一次。你手上聽到的那串聲音可能很鮮明，記分時卻只添了一小筆。相反，倘若中間連續十秒都比開頭的平均節拍多一下，哪怕那段沒有一次特別突出的高峰，也足以給總數帶來更大的變化。喜歡衝線和喜歡攢總數，可以選不同的練法。",
+        "給下次的最後六秒取三個容易記的詞，每個詞佔兩秒。第一個詞照平常的步子走，第二個詞試著帶入一點收尾的輕快感，最後一個詞再自然地落地。回來看三個詞下面各自有多少次點選。若中間那個詞已經能接近最後一個，試著把這兩個詞連讀，看看能不能保住原來漂亮的尾音。要是為了提前起飛反倒丟了尾音，就讓白鷺繼續等到最後一刻再展開翅膀。"
+      ]
+    },
+    "en": {
+      "name": "Hourglass Rising Heron",
+      "line": "A busy beat as the sand runs out",
+      "body": [
+        "The heron throws up a denser spray on takeoff than it did at departure. All thirty seconds registered clicks. Seconds 29 and 30 together clearly beat the opening two. The other 26 leave room for several rises and falls. Think of the first pair as testing the water and the last as a signature. Where else did you make that mark?",
+        "Split the last ten into pairs. Did another pair match the finish? Try linking a longer burst from there. Otherwise give the closing two their own credit.",
+        "Replace the closing pair with the opening pair on paper. Three fewer clicks changes a thirty-second average by just 0.1 CPS. A vivid flourish can make a small mark on the score. Ten middle seconds each one click above the opening pace would add more without a spectacular peak. A memorable finish and a bigger total invite different experiments.",
+        "Give the last six seconds three words, two seconds each. Walk through the first, bring a little lift to the second, then land naturally. Count the clicks under each word. If word two approaches word three, join them and listen for your old ending. If the early lift costs that final accent, keep the wings folded until the last moment."
+      ]
+    }
+  },
+  "C3-3": {
+    "basic": false,
+    "zh": {
+      "name": "沙漏 · 流星豹",
+      "line": "开局的光，能照到哪一个十秒段",
+      "body": [
+        "这只流星豹跑了半分钟，起跑那两步和冲线那两步之间隔着长长一段有声音的路。三十个整秒都接住了点击，开头两格的合计明显领先末尾两格。值得拿出来细看的是开场给这一局留下了多少余地。有人喜欢一开始就把最痛快的一串点完，再用自己的步子往下走。也有人一开始只是在试节奏，中途碰到了更快的拍子，临近终点才把脚步收回来。",
+        "从第二十秒往前后各看两格。如果这里的变化比首末两秒还大，光把开头放慢就可能错过真正想练的转折。下局把第二十秒当作重新起步的路标，记录它后面的第一对数字。",
+        "选出每个十秒段的前两格和后两格，像看三次短跑那样逐段念出来。要是三次开头都响，三次结尾都轻，原来那道亮光可能每隔十秒就会回来。若中间一段恰好反着走，整条路就有了一次挺漂亮的回升。还要留意一件事，第二十八秒之后才出现的落差，和第三秒起就一直延续的差距，会给这张卡片留下同样的首尾关系。把这几处转折点圈起来，就不容易把一次收尾写成整段的走势。",
+        "想再玩一趟的话，挑一个曾经回升的位置作为提示。若找不到，就用第十一秒试试。在那一刻让开场熟悉的两步回来，随后照原来的舒服节奏跑完。回头把提示前后各两秒写下来，再看最后十秒的合计。若那两步回来了，后面的声音也没被挤走，你就多了一个随时能用的小招。若后面空出了很长的间隔，下次只借开场的第一步，看看能不能接得更自然。"
+      ]
+    },
+    "zh-TW": {
+      "name": "沙漏 · 流星豹",
+      "line": "開局的光，能照到哪一個十秒段",
+      "body": [
+        "這只流星豹跑了半分鐘，起跑那兩步和衝線那兩步之間隔著長長一段有聲音的路。三十個整秒都接住了點選，開頭兩格的合計明顯領先末尾兩格。值得拿出來細看的是開場給這一局留下了多少餘地。有人喜歡一開始就把最痛快的一串點完，再用自己的步子往下走。也有人一開始只是在試節奏，中途碰到了更快的拍子，臨近終點才把腳步收回來。",
+        "從第二十秒往前後各看兩格。如果這裡的變化比首末兩秒還大，光把開頭放慢就可能錯過真正想練的轉折。下局把第二十秒當作重新起步的路標，記錄它後面的第一對數字。",
+        "選出每個十秒段的前兩格和後兩格，像看三次短跑那樣逐段念出來。要是三次開頭都響，三次結尾都輕，原來那道亮光可能每隔十秒就會回來。若中間一段恰好反著走，整條路就有了一次挺漂亮的回升。還要留意一件事，第二十八秒之後才出現的落差，和第三秒起就一直延續的差距，會給這張卡片留下同樣的首尾關係。把這幾處轉折點圈起來，就不容易把一次收尾寫成整段的走勢。",
+        "想再玩一趟的話，挑一個曾經回升的位置作為提示。若找不到，就用第十一秒試試。在那一刻讓開場熟悉的兩步回來，隨後照原來的舒服節奏跑完。回頭把提示前後各兩秒寫下來，再看最後十秒的合計。若那兩步回來了，後面的聲音也沒被擠走，你就多了一個隨時能用的小招。若後面空出了很長的間隔，下次只借開場的第一步，看看能不能接得更自然。"
+      ]
+    },
+    "en": {
+      "name": "Hourglass Meteor Cat",
+      "line": "How far does the opening glow reach?",
+      "body": [
+        "Twenty-six active seconds separate the cat’s first and last pairs on this half-minute run. Every second has clicks and the opening pair leads clearly. How much room did that start leave? You might have enjoyed your favorite burst immediately and settled in, or tried a beat, found a faster one midway and eased up only near the line.",
+        "Inspect two cells on either side of twenty. A bigger change here could make slowing the opening a distraction. Restart the beat at twenty next time and note the following pair.",
+        "Read the first and last pair of each ten-second stretch as three sprints. Three loud starts and quiet finishes could mean the light returns every ten seconds. A reversed middle gives you a rebound. A drop after second 28 and a gap lasting from second three can leave the same bookends. Circle the turns before describing the whole run.",
+        "Bring the opening two steps back at a rebound, or try second eleven if none stands out. Finish comfortably. Note two seconds on either side of the cue and the final ten-second total. If the steps return without crowding out what follows, keep the trick. A long wait afterward? Borrow just the first step next time."
+      ]
+    }
+  },
+  "C4-3": {
+    "basic": false,
+    "zh": {
+      "name": "沙漏 · 喷泉鲸",
+      "line": "单秒喷得高，十秒合计谁领跑",
+      "body": [
+        "三十格水面上，喷泉鲸把一秒钟抬到了很醒目的高度。拿全程点击次数除以三十，得到这趟每秒的平均数，最高那格至少有它的一倍半。每一秒都接住了点击，起点和终点各两格的差距又没有大到先把目光抢走。于是你可以沿着这条长长的水道找一个具体的瞬间，看看那束水花是从一段已经很密的节拍里继续往上冲，还是在四周都很安静的时候独自站了出来。",
+        "给最高整秒找一个十秒的容器。若这段合计反而排在最后，那束水花可能刚好从一片低地里冒出来。下一局先看同一段最低的两格，试着把其中一格往上托一下，再来数喷泉。",
+        "要给这一秒找个合适的搭档，可以在同一段十秒里暂时拿掉它，剩下九格加起来除以九。若这个数和另外两段的均速相近，那束水花就像给原来的节拍加了一记重音。若余下九秒都显得稀疏，最高点可能只是在很低的背景里格外醒目。还有一种情形，同一段里站着两根一样高的水柱，拿掉其中一根，另一根仍会抬高平均值。遇到这种场面，记得把这对搭档一起写进回忆。",
+        "下次给自己留一个十秒的小舞台，选在刚才出现最高点的那段。前几秒照常点，等听见顺手的节奏再加一串短音，别急着复制最高那个数。结束后把这一段最高的两格圈起来，看看它们之间隔了几步，再把整段合计和原来放在一起。若两束水花离得更近，总数却没怎么变，你把同样一段节奏演得更集中了。想把声音延长，就从两束之间最轻的那一拍试起。"
+      ]
+    },
+    "zh-TW": {
+      "name": "沙漏 · 噴泉鯨",
+      "line": "單秒噴得高，十秒合計誰領跑",
+      "body": [
+        "三十格水面上，噴泉鯨把一秒鐘抬到了很醒目的高度。拿全程點選次數除以三十，得到這趟每秒的平均數，最高那格至少有它的一倍半。每一秒都接住了點選，起點和終點各兩格的差距又沒有大到先把目光搶走。於是你可以沿著這條長長的水道找一個具體的瞬間，看看那束水花是從一段已經很密的節拍裡繼續往上衝，還是在四周都很安靜的時候獨自站了出來。",
+        "給最高整秒找一個十秒的容器。若這段合計反而排在最後，那束水花可能剛好從一片低地裡冒出來。下一局先看同一段最低的兩格，試著把其中一格往上托一下，再來數噴泉。",
+        "要給這一秒找個合適的搭檔，可以在同一段十秒裡暫時拿掉它，剩下九格加起來除以九。若這個數和另外兩段的均速相近，那束水花就像給原來的節拍加了一記重音。若餘下九秒都顯得稀疏，最高點可能只是在很低的背景裡格外醒目。還有一種情形，同一段裡站著兩根一樣高的水柱，拿掉其中一根，另一根仍會抬高平均值。遇到這種場面，記得把這對搭檔一起寫進回憶。",
+        "下次給自己留一個十秒的小舞臺，選在剛才出現最高點的那段。前幾秒照常點，等聽見順手的節奏再加一串短音，別急著複製最高那個數。結束後把這一段最高的兩格圈起來，看看它們之間隔了幾步，再把整段合計和原來放在一起。若兩束水花離得更近，總數卻沒怎麼變，你把同樣一段節奏演得更集中了。想把聲音延長，就從兩束之間最輕的那一拍試起。"
+      ]
+    },
+    "en": {
+      "name": "Hourglass Geyser",
+      "line": "A tall spout meets the ten-second total",
+      "body": [
+        "One second rises high across thirty places. Divide your total by thirty and the tallest bar reaches at least one and a half times that value. Every second has clicks and the two end pairs stay close enough to let the jet take the spotlight. Did it rise from busy water or stand alone in a quiet patch?",
+        "Put the spout in its ten-second container. If the container ranks last, the peak may rise from a low patch. Lift one of its two lowest cells before chasing the spout.",
+        "Remove one peak from its ten-second section and divide the remaining sum by nine. A pace like the other two sections suggests an accent over familiar backing. Sparse neighbors make a different backdrop. With twin jets, removing one still leaves the other lifting the average. Remember the pair together.",
+        "Use that ten-second section as a stage. Wait for an easy rhythm, then add a little flourish without chasing the peak number. Circle the two highest bars, count their distance and compare section totals. Closer jets at the same volume concentrate the sound. To stretch it, start with the softest beat between them."
+      ]
+    }
+  },
+  "C5-3": {
+    "basic": false,
+    "zh": {
+      "name": "沙漏 · 织布蜂",
+      "line": "半分钟织下来，布边依旧很齐",
+      "body": [
+        "半分钟的织布蜂有一条特别长的齐边。三十个整秒都有点击，最高和最低放在一起也只差一下或完全相同。要把这么长的一排数字念给朋友听，或许只需要说出一两个数，再告诉对方它们怎么排列。真正好玩的地方就在这个排列里。短短几针轮流交换高低，和同一个数字一口气排到很远，隔着屏幕看都像一条平整的线，听在耳朵里可能有完全不同的韵律。",
+        "三段布边都整齐时，换个角度看看连续相同数字最长能排几格。把这串数字的起点和十秒分界线对齐，看看节拍有没有跨过去。下一次在分界前后都保持同样的松手幅度，试着再接长一格。",
+        "挑一处你觉得最整齐的地方，看看它左右有没有另一种高度。若有，数一数从这一针变到下一针要隔多远。有的图把高针全留在中间十秒，首尾两段因此几乎像从同一块布上剪下来。也有的图每隔几秒就往上添一下，分开看三段都能找到相似的花样。前者能在半分钟里悄悄换过一次速度，后者更像反复给同一段音乐加重音。光报最高和最低两个数，谁也猜不出你织的是哪一种。",
+        "想知道自己更喜欢哪种花样，下一次先让开头十秒自由地走，中间十秒试着重复其中最容易记住的几声，最后十秒再回到自然的步子。等到成绩出来，把中间那段同两边分别比一次，看看哪边有更多相同位置的针脚对得上。若三段全部一样齐，下一回就把注意力放到每秒里面，试试能不能在次数不变的情况下，把原来成双出现的声音改成一声一声均匀地落下。"
+      ]
+    },
+    "zh-TW": {
+      "name": "沙漏 · 織布蜂",
+      "line": "半分鐘織下來，布邊依舊很齊",
+      "body": [
+        "半分鐘的織布蜂有一條特別長的齊邊。三十個整秒都有點選，最高和最低放在一起也只差一下或完全相同。要把這麼長的一排數字念給朋友聽，或許只需要說出一兩個數，再告訴對方它們怎麼排列。真正好玩的地方就在這個排列裡。短短幾針輪流交換高低，和同一個數字一口氣排到很遠，隔著螢幕看都像一條平整的線，聽在耳朵裡可能有完全不同的韻律。",
+        "三段布邊都整齊時，換個角度看看連續相同數字最長能排幾格。把這串數字的起點和十秒分界線對齊，看看節拍有沒有跨過去。下一次在分界前後都保持同樣的鬆手幅度，試著再接長一格。",
+        "挑一處你覺得最整齊的地方，看看它左右有沒有另一種高度。若有，數一數從這一針變到下一針要隔多遠。有的圖把高針全留在中間十秒，首尾兩段因此幾乎像從同一塊布上剪下來。也有的圖每隔幾秒就往上添一下，分開看三段都能找到相似的花樣。前者能在半分鐘裡悄悄換過一次速度，後者更像反覆給同一段音樂加重音。光報最高和最低兩個數，誰也猜不出你織的是哪一種。",
+        "想知道自己更喜歡哪種花樣，下一次先讓開頭十秒自由地走，中間十秒試著重複其中最容易記住的幾聲，最後十秒再回到自然的步子。等到成績出來，把中間那段同兩邊分別比一次，看看哪邊有更多相同位置的針腳對得上。若三段全部一樣齊，下一回就把注意力放到每秒裡面，試試能不能在次數不變的情況下，把原來成雙出現的聲音改成一聲一聲均勻地落下。"
+      ]
+    },
+    "en": {
+      "name": "Hourglass Loom Bee",
+      "line": "Half a minute of tidy seams",
+      "body": [
+        "The bee has a long neat edge. All thirty seconds hold clicks, with a gap of one or zero between the extremes. You could describe the whole thing with just one or two numbers and their arrangement. That arrangement is the fun part. Alternating heights and long runs of one number can look equally tidy and sound quite different.",
+        "Find the longest string of equal counts. Does it cross a ten-second seam? Keep your release height steady on either side of that seam and extend the string one cell.",
+        "Pick a particularly even spot and look for a change on either side. How far away is it? Taller stitches could fill just the middle ten, leaving matching ends. Or one might appear every few seconds in all three sections. One arrangement changes pace in the middle and the other keeps adding accents. The two extreme values alone can’t tell the story.",
+        "Play freely for ten seconds, echo the easiest sounds for ten and finish naturally. Compare the middle with each side for matching positions. If everything lines up, move inside the second next time. Can you turn paired clicks into separate evenly spaced sounds while keeping the count?"
+      ]
+    }
+  },
+  "C6-3": {
+    "basic": false,
+    "zh": {
+      "name": "沙漏 · 踏浪獭",
+      "line": "三段浪花，哪段藏着最大的落差",
+      "body": [
+        "三十秒的踏浪獭喜欢把线索留在浪与浪之间。整段每秒都收到了点击，最高和最低隔着至少两下，最突出的那一秒也还没到平均每秒次数的一倍半。最初和最后各两秒合起来比较接近，往中间看却有足足二十六个位置可以改变步子。挑一段听起来最像刚才手感的水路，顺着数字从左往右慢慢读，看看声音是在同一个高度停留了好几步，还是一会儿抬高一会儿放轻。",
+        "用十秒作一把尺子，量量每段里有几次从均速上方走到下方。频繁换边的地方可能比最高的那一格更有意思。下一局挑那一段试着延长一个重拍，观察换边次数少了还是只是换了位置。",
+        "有时候图上最容易被忽略的是一段平台。假如连续五秒都比整局平均多一次，随后又有五秒各少一次，合计刚好抵消，耳朵却可能听见两段分得很清楚的声音。把同样的五个高点和五个低点穿插着放，走过的路一样长，听起来就像连着过了几道小浪。遇到刚好等于平均数的位置，先留一块空白，继续读到下一处有高低的地方，再判断刚才那股浪有没有真正换到另一侧。",
+        "给下次半分钟选一个有趣的玩法。在哪一段最常换边，就在那里试一次把相邻的两声轻拍放在一起，再让后面的两声重拍接上。其余地方按熟悉的方式走完。结束时在那十秒里找出最长一串高于平均的数字，同时也看看最长的一串低点。若两串都变长，原来的小碎浪就被你接成了长一点的波纹。若只多出一个尖尖的浪头，听听下一声是不是太快赶了上来。"
+      ]
+    },
+    "zh-TW": {
+      "name": "沙漏 · 踏浪獺",
+      "line": "三段浪花，哪段藏著最大的落差",
+      "body": [
+        "三十秒的踏浪獺喜歡把線索留在浪與浪之間。整段每秒都收到了點選，最高和最低隔著至少兩下，最突出的那一秒也還沒到平均每秒次數的一倍半。最初和最後各兩秒合起來比較接近，往中間看卻有足足二十六個位置可以改變步子。挑一段聽起來最像剛才手感的水路，順著數字從左往右慢慢讀，看看聲音是在同一個高度停留了好幾步，還是一會兒抬高一會兒放輕。",
+        "用十秒作一把尺子，量量每段裡有幾次從均速上方走到下方。頻繁換邊的地方可能比最高的那一格更有意思。下一局挑那一段試著延長一個重拍，觀察換邊次數少了還是隻是換了位置。",
+        "有時候圖上最容易被忽略的是一段平台。假如連續五秒都比整局平均多一次，隨後又有五秒各少一次，合計剛好抵消，耳朵卻可能聽見兩段分得很清楚的聲音。把同樣的五個高點和五個低點穿插著放，走過的路一樣長，聽起來就像連著過了幾道小浪。遇到剛好等於平均數的位置，先留一塊空白，繼續讀到下一處有高低的地方，再判斷剛才那股浪有沒有真正換到另一側。",
+        "給下次半分鐘選一個有趣的玩法。在哪一段最常換邊，就在那裡試一次把相鄰的兩聲輕拍放在一起，再讓後面的兩聲重拍接上。其餘地方按熟悉的方式走完。結束時在那十秒裡找出最長一串高於平均的數字，同時也看看最長的一串低點。若兩串都變長，原來的小碎浪就被你接成了長一點的波紋。若只多出一個尖尖的浪頭，聽聽下一聲是不是太快趕了上來。"
+      ]
+    },
+    "en": {
+      "name": "Hourglass Wave Rider",
+      "line": "Which stretch hides the biggest swell?",
+      "body": [
+        "The otter leaves clues between the waves. All thirty seconds registered. The extremes differ by at least two and even the tallest bar stays below one and a half times the average. Similar opening and closing pairs leave 26 places for changes. Read a familiar stretch slowly. Did it linger at one level or keep shifting accents?",
+        "Count downward crossings of the mean in each ten-second strip. Frequent crossings can reveal more than the maximum. Hold one accent longer and see whether the crossings move or disappear.",
+        "A shelf can hide in plain sight. Five seconds one above average and five one below cancel out but can sound like two distinct passages. Interleave the same highs and lows for a string of ripples. At an exact match with the average, wait for the next higher or lower bar before deciding whether the wave crossed over.",
+        "In the busiest crossing section, play two soft beats together followed by two heavier ones. Finish as usual. Find the longest runs above and below average there. If both grow, you’ve joined the ripples into longer waves. If just one point shoots up, listen for the next beat rushing in."
+      ]
+    }
+  },
+  "C0-4": {
+    "basic": false,
+    "zh": {
+      "name": "钟楼 · 收帆鲸",
+      "line": "一分钟的船，提前收起最后一面帆",
+      "body": [
+        "整整一分钟，收帆鲸给你留的是一道时间题。第六十秒没收到点击，整轮成绩仍然把这秒算在里面。尤其是原本只想玩一小会儿，顺手选了长局的时候，成绩里会同时装着两段很不同的时间，一段你在认真地连点，另一段可能已经坐在旁边等数字停下来。要读懂这一分钟，先找出你还能回想起动作的最后一个片段，再把它放回钟面上。",
+        "用最后一个非空格给钟面画一根指针。如果它还没走过四十五秒，直接拿全程均速描述前半分钟会漏掉很大的空白。下局先把指针送进最后一个象限，再来考虑怎么把它送回十二点。",
+        "从最后十五格里挑一处细看。如果五十九秒还在响，漏掉的这一格放在整圈里其实很小。假如从三十秒起就再也没有声音，哪怕前面点得很快，摊到一分钟也会显得稀疏。这两个极端都符合收帆鲸的模样。前者适合琢磨最后一次松手，后者更值得先问当初打算玩多久。把确实玩过的片段留下做参照，以后就能在相近长度里比较自己喜欢的速度。",
+        "给下次挑战留两种选择。若只是想重温开头那段痛快的连点，就选和它接近的短局，把新成绩和这段的次数放在相同时长下看。若想把一分钟走完，可以每隔十五秒默念一个方向，回到起点前保持自己舒服的节奏。最后沿钟面倒着数连续的空位，少一个就说明最后一声往后走了一秒。中间是否还有没点到的地方，再顺着钟面走一遍就知道。这一圈里最想再玩的那一段，由你自己选。"
+      ]
+    },
+    "zh-TW": {
+      "name": "鐘樓 · 收帆鯨",
+      "line": "一分鐘的船，提前收起最後一面帆",
+      "body": [
+        "整整一分鐘，收帆鯨給你留的是一道時間題。第六十秒沒收到點選，整輪成績仍然把這秒算在裡面。尤其是原本只想玩一小會兒，順手選了長局的時候，成績裡會同時裝著兩段很不同的時間，一段你在認真地連點，另一段可能已經坐在旁邊等數字停下來。要讀懂這一分鐘，先找出你還能回想起動作的最後一個片段，再把它放回鐘面上。",
+        "用最後一個非空格給鐘面畫一根指標。如果它還沒走過四十五秒，直接拿全程均速描述前半分鐘會漏掉很大的空白。下局先把指標送進最後一個象限，再來考慮怎麼把它送回十二點。",
+        "從最後十五格裡挑一處細看。如果五十九秒還在響，漏掉的這一格放在整圈裡其實很小。假如從三十秒起就再也沒有聲音，哪怕前面點得很快，攤到一分鐘也會顯得稀疏。這兩個極端都符合收帆鯨的模樣。前者適合琢磨最後一次鬆手，後者更值得先問當初打算玩多久。把確實玩過的片段留下做參照，以後就能在相近長度裡比較自己喜歡的速度。",
+        "給下次挑戰留兩種選擇。若只是想重溫開頭那段痛快的連點，就選和它接近的短局，把新成績和這段的次數放在相同時長下看。若想把一分鐘走完，可以每隔十五秒默念一個方向，回到起點前保持自己舒服的節奏。最後沿鐘面倒著數連續的空位，少一個就說明最後一聲往後走了一秒。中間是否還有沒點到的地方，再順著鐘面走一遍就知道。這一圈裡最想再玩的那一段，由你自己選。"
+      ]
+    },
+    "en": {
+      "name": "Clocktower Sailfolder",
+      "line": "Sails folded before the minute turned",
+      "body": [
+        "Your minute ends with a question about time. Second 60 registered no clicks and still counts toward your score. If you picked a long round for a quick go, the same score may contain both lively clicking and a wait for the clock to stop. Find the last passage you remember playing and place it on the dial.",
+        "Draw the hand at the last active second. A stop before forty-five leaves a long silence in the average. Reach the final quarter next run before aiming for twelve.",
+        "Zoom in on the final quarter. If second 59 was active, the missing second is a tiny part of the circle. Silence from halfway on can spread even a brisk start thin across a minute. Both earn the whale. One invites a closer look at your final release. The other raises a better question about how long you meant to play. Keep a passage you actually played as a reference for similar lengths.",
+        "To replay a favorite burst, pick a short round and compare equal spans. To take the full minute around the dial, name a compass point every fifteen seconds and keep a comfortable beat. Count empty places backward from the end. One fewer means your last click reached a second farther. Trace the circle forward to check for any gaps along the way. You get to pick which part of the lap deserves another go."
+      ]
+    }
+  },
+  "C1-4": {
+    "basic": false,
+    "zh": {
+      "name": "钟楼 · 跳岛蛙",
+      "line": "钟面有缺口，最后一格亮了",
+      "body": [
+        "一分钟的钟面绕回原点时，跳岛蛙在最后一格留下了脚印。此前有些地方整秒没有点击，给这张钟面添了几道断口。长局里一个很容易被忽略的本事，是停过之后还能找到自己想接的那一拍。试着回想最近一次把目光移回点击区时，你是先看剩余时间，还是听着原来的节奏直接往下点。再沿末尾那串有数的格子往回走，就能看到最后一次接上的位置。",
+        "把每个空白秒画成钟面上的缺口。若它们挤在同一小段，一次中断就可能解释好几格；若散在四周，光看最长停顿会漏掉很多次重新起步。下一局改数重新接上的次数，看看缺口有没有合并。",
+        "给这张图配两个读数，一个是所有空白加起来有多少秒，另一个是空白分成了几段。比如连续空六秒，和每隔一阵就空一秒、一共空六次，留给点击的格子一样多，重拾节奏的机会却相差很大。若空白全在开头，第一声响起之前也谈不上重新开始。把那段单独标出来，余下的部分才适合拿来讨论中途发生了几次停顿。光看平均速度，这些花样会被折进同一个数里。",
+        "下一分钟给自己一个很小的约定。每次发现刚才停了，就用两下从容的点击重新出发，不赶着把整段空白补回来。回头找每个断口右边的前三格，数数有几处能连走三步。太靠近终点、根本放不下三步的地方另记，免得把已经顺利上岸的一跳漏掉。下次想挑战更长的连续段，就从最容易接满这三步的那段开始，试着再往前走一步。"
+      ]
+    },
+    "zh-TW": {
+      "name": "鐘樓 · 跳島蛙",
+      "line": "鐘面有缺口，最後一格亮了",
+      "body": [
+        "一分鐘的鐘面繞回原點時，跳島蛙在最後一格留下了腳印。此前有些地方整秒沒有點選，給這張鐘面添了幾道斷口。長局裡一個很容易被忽略的本事，是停過之後還能找到自己想接的那一拍。試著回想最近一次把目光移回點選區時，你是先看剩餘時間，還是聽著原來的節奏直接往下點。再沿末尾那串有數的格子往回走，就能看到最後一次接上的位置。",
+        "把每個空白秒畫成鐘面上的缺口。若它們擠在同一小段，一次中斷就可能解釋好幾格；若散在四周，光看最長停頓會漏掉很多次重新起步。下一局改數重新接上的次數，看看缺口有沒有合併。",
+        "給這張圖配兩個讀數，一個是所有空白加起來有多少秒，另一個是空白分成了幾段。比如連續空六秒，和每隔一陣就空一秒、一共空六次，留給點選的格子一樣多，重拾節奏的機會卻相差很大。若空白全在開頭，第一聲響起之前也談不上重新開始。把那段單獨標出來，餘下的部分才適合拿來討論中途發生了幾次停頓。光看平均速度，這些花樣會被折進同一個數裡。",
+        "下一分鐘給自己一個很小的約定。每次發現剛才停了，就用兩下從容的點選重新出發，不趕著把整段空白補回來。回頭找每個斷口右邊的前三格，數數有幾處能連走三步。太靠近終點、根本放不下三步的地方另記，免得把已經順利上岸的一跳漏掉。下次想挑戰更長的連續段，就從最容易接滿這三步的那段開始，試著再往前走一步。"
+      ]
+    },
+    "en": {
+      "name": "Clocktower Island Hopper",
+      "line": "A gap on the dial and a bright last tick",
+      "body": [
+        "Your frog left a print in second sixty after one or more empty seconds. An easy pleasure to overlook in a long round is finding a familiar beat again. When your eyes came back to the target, did you check the clock or pick up the sound straight away? Trace the final run of active seconds backward to find that last entrance.",
+        "Draw gaps around the dial. A cluster might be one interruption. Scattered gaps make restarts more revealing than the longest pause. Count restarts next minute.",
+        "Count both empty seconds and groups of empty seconds. Six in a row and six isolated blanks leave the same number of occupied places but very different chances to restart. Set any opening silence aside. The first click is an entrance of its own. One average can hide all of these arrangements.",
+        "Next minute, come back from each pause with two easy clicks. Check the first three places after each break. How many gave you three steps in a row? Keep late returns with less than three seconds available separate so a good landing still gets credit. Extend the easiest three-step run by one next time."
+      ]
+    }
+  },
+  "C2-4": {
+    "basic": false,
+    "zh": {
+      "name": "钟楼 · 扬帆鹭",
+      "line": "最后两格加速，整分钟另看",
+      "body": [
+        "一分钟的最后两秒，扬帆鹭给自己留了一次漂亮的转身。整圈每一秒都收到了点击，最末两格加起来比最初两格明显更密。要是把六十格排成钟面，这次比较的两对数字刚好隔着十二点方向互相望着，看上去挨得很近，实际中间走过了五十六秒。你可以先享受终点那一下反超的乐趣，再回头看看，沿途有多少地方也能听到同样响亮的声音。",
+        "给最后两秒加上前面的十三格，重新看整个末象限。若它的合计并不突出，这次起飞可能很短。下局在四十五秒处先试两拍，然后照常完成，比较两次起飞之间的空隙有没有缩短。",
+        "有时候开局只是在找一个顺手的位置，前两秒点得特别轻，等手指安顿下来，接下来大半圈都能轻松超过这个起点。也有时候开局已经很密，直到倒数才出现能胜过它的第二段。两种经历放在首尾对照里都说得通。想知道起点这个参照有多特别，试着从每个十五秒段的开头各取两格，把四对数字放到一起排序。若第一对远低于另外三对，别忘了把找到节奏那一刻也写进这次的故事。",
+        "下一圈可以把起点挪到心里去。开局前先想好一个能数清的拍子，一开始就用它，经过十五秒和三十秒时各默念一遍，尽量让三个地方听起来相像。结束后先对齐这三个开头，最后才揭开第五十九和第六十秒。若起点比上次热闹了，末尾仍然能拉开距离，就找到了值得再演的收尾。若两端变得接近，也看看整分钟的合计，原来的亮点也许已经铺到了更长的一段里。"
+      ]
+    },
+    "zh-TW": {
+      "name": "鐘樓 · 揚帆鷺",
+      "line": "最後兩格加速，整分鐘另看",
+      "body": [
+        "一分鐘的最後兩秒，揚帆鷺給自己留了一次漂亮的轉身。整圈每一秒都收到了點選，最末兩格加起來比最初兩格明顯更密。要是把六十格排成鐘面，這次比較的兩對數字剛好隔著十二點方向互相望著，看上去挨得很近，實際中間走過了五十六秒。你可以先享受終點那一下反超的樂趣，再回頭看看，沿途有多少地方也能聽到同樣響亮的聲音。",
+        "給最後兩秒加上前面的十三格，重新看整個末象限。若它的合計並不突出，這次起飛可能很短。下局在四十五秒處先試兩拍，然後照常完成，比較兩次起飛之間的空隙有沒有縮短。",
+        "有時候開局只是在找一個順手的位置，前兩秒點得特別輕，等手指安頓下來，接下來大半圈都能輕鬆超過這個起點。也有時候開局已經很密，直到倒數才出現能勝過它的第二段。兩種經歷放在首尾對照裡都說得通。想知道起點這個參照有多特別，試著從每個十五秒段的開頭各取兩格，把四對數字放到一起排序。若第一對遠低於另外三對，別忘了把找到節奏那一刻也寫進這次的故事。",
+        "下一圈可以把起點挪到心裡去。開局前先想好一個能數清的拍子，一開始就用它，經過十五秒和三十秒時各默念一遍，盡量讓三個地方聽起來相像。結束後先對齊這三個開頭，最後才揭開第五十九和第六十秒。若起點比上次熱鬧了，末尾仍然能拉開距離，就找到了值得再演的收尾。若兩端變得接近，也看看整分鐘的合計，原來的亮點也許已經鋪到了更長的一段裡。"
+      ]
+    },
+    "en": {
+      "name": "Clocktower Rising Heron",
+      "line": "A late lift on a much longer clock",
+      "body": [
+        "The heron turns neatly at the end of a full minute. Every second registered clicks, and the last pair clearly beats the first. On a clock face these pairs look at each other across twelve, yet 56 seconds lie between them. Enjoy that closing flourish, then listen for equally strong passages along the way.",
+        "Restore the thirteen seconds before the closing pair. An ordinary final quarter suggests a short lift. Try two quick beats at forty-five next time and compare the distance between lifts.",
+        "A quiet start while you settle in could leave most of the lap above the opening pace. Or a brisk opening might meet its match only at the countdown. Rank the first two seconds of each fifteen-second quarter by their totals. If the first pair sits far below the other three, give the moment you found your rhythm a place in the story too.",
+        "Choose a countable beat before the next lap. Start with it and recall it at fifteen and thirty seconds. Compare those three starts before revealing 59 and 60. A strong finish against a livelier start is worth an encore. If the ends draw close, check the minute total. You may have spread the highlight across a longer stretch."
+      ]
+    }
+  },
+  "C3-4": {
+    "basic": false,
+    "zh": {
+      "name": "钟楼 · 流星豹",
+      "line": "开头两秒很亮，钟面还长",
+      "body": [
+        "一分钟这么长，流星豹的开场仍然值得拥有一个特写。前两秒比最后两秒合计点得更多，差距足以让这两声成为主角。再把镜头拉远一点，你会发现整圈六十个位置都留下了点击。对于这次长局，能在每一秒都留下记号，和在开头抢到几步，是两件各自值得记住的事。先给这趟完整的路画一个圈，再把起点那段很短的亮光单独圈起来。",
+        "用整分钟的第一段和最后一段各挑出最密的连续两秒。若最后一段里也有一次接近开场，说明光看终点会漏掉一束亮光。下一次试着把那束光延后一小段，留给最后几格。",
+        "想知道开场的光有多特别，可以先把最初两秒从第一段十五秒里拿走，最后两秒也从第四段拿走，剩下的两边各有十三秒。若后面这十三秒反而更密，就算冲线时声音轻了，你也在接近终点的地方找回了一段好节奏。若开头这边一直领先，也别急着把原因归给时间长短。中途看了一眼计数、临时换了点法，甚至有意把最后几下拉开，都可能留下类似的图形。",
+        "再绕一圈时，把最初的连点当成只播放一次的片头，随后给自己找一个能边点边默数的拍子。过了半分钟，再听这个拍子是不是还在。最后十五秒只挑一处想让片头重新响起的地方，留出两秒试一试。结束后把这一对同它紧挨着的两格比较，看看亮光有没有出现，又有没有让下一小段忽然安静。两边都接得顺，就把这个位置留作下一次一分钟挑战的返场。记下当时还剩多少秒，下次就能循着倒计时找到它。"
+      ]
+    },
+    "zh-TW": {
+      "name": "鐘樓 · 流星豹",
+      "line": "開頭兩秒很亮，鐘面還長",
+      "body": [
+        "一分鐘這麼長，流星豹的開場仍然值得擁有一個特寫。前兩秒比最後兩秒合計點得更多，差距足以讓這兩聲成為主角。再把鏡頭拉遠一點，你會發現整圈六十個位置都留下了點選。對於這次長局，能在每一秒都留下記號，和在開頭搶到幾步，是兩件各自值得記住的事。先給這趟完整的路畫一個圈，再把起點那段很短的亮光單獨圈起來。",
+        "用整分鐘的第一段和最後一段各挑出最密的連續兩秒。若最後一段裡也有一次接近開場，說明光看終點會漏掉一束亮光。下一次試著把那束光延後一小段，留給最後幾格。",
+        "想知道開場的光有多特別，可以先把最初兩秒從第一段十五秒裡拿走，最後兩秒也從第四段拿走，剩下的兩邊各有十三秒。若後面這十三秒反而更密，就算衝線時聲音輕了，你也在接近終點的地方找回了一段好節奏。若開頭這邊一直領先，也別急著把原因歸給時間長短。中途看了一眼計數、臨時換了點法，甚至有意把最後幾下拉開，都可能留下類似的圖形。",
+        "再繞一圈時，把最初的連點當成只播放一次的片頭，隨後給自己找一個能邊點邊默數的拍子。過了半分鐘，再聽這個拍子是不是還在。最後十五秒只挑一處想讓片頭重新響起的地方，留出兩秒試一試。結束後把這一對同它緊挨著的兩格比較，看看亮光有沒有出現，又有沒有讓下一小段忽然安靜。兩邊都接得順，就把這個位置留作下一次一分鐘挑戰的返場。記下當時還剩幾秒，下次就能循著倒數計時找到它。"
+      ]
+    },
+    "en": {
+      "name": "Clocktower Meteor Cat",
+      "line": "A quick flare on a full dial",
+      "body": [
+        "The first two seconds deserve a close-up after a whole minute. They clearly outnumber the last two. Pull back and you’ll find clicks in all sixty places. Filling the dial and getting a jump at the start are separate pleasures. Draw a circle for the full trip and a small one for that flash at departure.",
+        "Find the busiest adjacent pair in the first and last quarters. A late pair near the opening density would be invisible at the finish. Try moving that burst a little later.",
+        "Set aside the opening pair from the first quarter and the closing pair from the last. Thirteen seconds remain on each side. A busier later thirteen reveals a good stretch near home despite the soft finish. Even a lasting early lead leaves room for a glance at the count, a change of technique or a deliberately spaced ending.",
+        "Play the quick opening once, then settle on a beat you can count silently. Check for it at halfway. In the last quarter choose a two-second slot for a reprise. Compare it with its neighbors. Did it shine? Did the next passage go quiet? A smooth transition on both sides makes a lovely encore spot for another minute. Mark the place by the number of seconds left so you can find it again."
+      ]
+    }
+  },
+  "C4-4": {
+    "basic": false,
+    "zh": {
+      "name": "钟楼 · 喷泉鲸",
+      "line": "一分钟的水花，落在哪个象限",
+      "body": [
+        "一分钟的喷泉表演里，有一秒特别适合截成照片。它接住的点击至少是全程每秒平均次数的一倍半，另外五十九格也都有数字。开头和末尾各两秒的合计没有明显分出高下，整圈最引人注意的就成了这束高高跃起的水花。记得给照片旁边留点空白，写上水花出现时大概走到了哪里。刚开始时冒出来的惊喜，和绕过大半圈才出现的亮点，重演起来会有很不同的乐趣。",
+        "把最高点旁边的四秒连成一小段，靠近边界就往有空间的一边取。再从另一个象限挑五秒对照。若两段总数接近，喷泉的优势主要在聚集方式。重玩时试一次让同样的次数落得更分散。",
+        "想给照片配个故事，可以先找出整圈第二高的位置，并列就任选另一处。若两处挨在一起，试着回忆那时是不是一口气点完了一长串。若它们隔了半圈，可能有两次很相像的起手动作。还要给安静的地方一点关注，假设一分钟里有好长一段都只轻点一下，平常的一串连点也能在这张图上显得很高。峰值和自己的平均数相比较才有了这次水花，换一局水面，照片里的比例也会跟着改变。",
+        "下一分钟玩个猜位置的游戏。动手前挑一个想看见喷泉的十五秒段，在那一段里等到熟悉的节拍出现，再加上一小串你喜欢的连点。结束先遮住最高值，凭记忆说出自己觉得最热闹的地方，随后揭晓。若猜中了，看看这一段有几秒也接近那个高度。若猜偏了，比较两处各自的五秒合计，可能一处赢在单秒特别突出，另一处赢在整串声音听起来更饱满。"
+      ]
+    },
+    "zh-TW": {
+      "name": "鐘樓 · 噴泉鯨",
+      "line": "一分鐘的水花，落在哪個象限",
+      "body": [
+        "一分鐘的噴泉表演裡，有一秒特別適合截成照片。它接住的點選至少是全程每秒平均次數的一倍半，另外五十九格也都有數字。開頭和末尾各兩秒的合計沒有明顯分出高下，整圈最引人注意的就成了這束高高躍起的水花。記得給照片旁邊留點空白，寫上水花出現時大概走到了哪裡。剛開始時冒出來的驚喜，和繞過大半圈才出現的亮點，重演起來會有很不同的樂趣。",
+        "把最高點旁邊的四秒連成一小段，靠近邊界就往有空間的一邊取。再從另一個象限挑五秒對照。若兩段總數接近，噴泉的優勢主要在聚集方式。重玩時試一次讓同樣的次數落得更分散。",
+        "想給照片配個故事，可以先找出整圈第二高的位置，並列就任選另一處。若兩處挨在一起，試著回憶那時是不是一口氣點完了一長串。若它們隔了半圈，可能有兩次很相像的起手動作。還要給安靜的地方一點關注，假設一分鐘裡有好長一段都只輕點一下，平常的一串連點也能在這張圖上顯得很高。峰值和自己的平均數相比較才有了這次水花，換一局水面，照片裡的比例也會跟著改變。",
+        "下一分鐘玩個猜位置的遊戲。動手前挑一個想看見噴泉的十五秒段，在那一段裡等到熟悉的節拍出現，再加上一小串你喜歡的連點。結束先遮住最高值，憑記憶說出自己覺得最熱鬧的地方，隨後揭曉。若猜中了，看看這一段有幾秒也接近那個高度。若猜偏了，比較兩處各自的五秒合計，可能一處贏在單秒特別突出，另一處贏在整串聲音聽起來更飽滿。"
+      ]
+    },
+    "en": {
+      "name": "Clocktower Geyser",
+      "line": "One splash in which quarter?",
+      "body": [
+        "One second of this minute is ready for a photograph. It holds at least one and a half times the average clicks per second, with activity in the other 59 and fairly close totals at the two ends. Leave room in the margin for where the spray appeared. An opening surprise and a late highlight make different encores.",
+        "Build a five-second strip around the high, shifting inward at an edge. Match it to five seconds in another quarter. Similar totals point to concentration. Try a wider spray next time.",
+        "Find the runner-up, choosing another tied peak if needed. Neighbors may recall one run. Half a lap apart, you might remember two similar starts. Notice the quiet water too. A long stretch of single taps can make an ordinary burst stand tall. The scale comes from your own average and can change with the next lap.",
+        "Pick a quarter for a jet next minute. Add a flourish there when the beat feels familiar. Guess the busiest spot before looking at the peak. A hit? Count the seconds nearby that approach its height. A miss? Compare five-second totals at both locations. One might win for a single splash and the other for a fuller sound."
+      ]
+    }
+  },
+  "C5-4": {
+    "basic": false,
+    "zh": {
+      "name": "钟楼 · 织布蜂",
+      "line": "六十格排开，最高最低只差一针以内",
+      "body": [
+        "六十个整秒，每格都有点击，整圈最高和最低的次数相差不超过一下。织布蜂把这一分钟织成了一圈很匀的花边。顺着它走一圈，最先让你认出自己节奏的也许不是某个醒目的数字，而是一段再熟悉不过的声音。比如数到四的时候轻轻抬一下手，或者总在一串短拍之后留出一点空隙。图上看得见每秒收到了几下，那些细小的轻重还得靠你自己来给这圈花边配音。",
+        "六十格高度接近，别急着宣布每个象限都完全一样。给四个十五秒段各找一次最常见的数字，看看是哪一个数字贯穿整圈。下一次在换象限时数一次手上的节拍，再和图上的常见值核对。",
+        "还有个不容易从布边看出来的细节。假如前十五秒里有十针比其他针高一次，最后十五秒里却只出现两针这样的高针，单看任意两格都很接近，两段合计仍然可以差八次。相反，两个象限也可能用了一样多的高针，只是一个集中在开头，另一个全留在末尾。想给一分钟挑一段最有代表性的声音，既要听有多少次轻轻加拍，也值得听它们习惯挤在一起还是散落在沿途。",
+        "下一圈试试在心里留四个书签。每走完十五秒就记住刚结束的那串声音，到了下一段开头让它再响一次。结束后把三处交接前后的两格分别配成一对，看看有多少对能把同一个高度带过分界。若本来就没有任何高低之分，换个问题问自己，哪一次交接最不用想就能顺着点下去？把那一句当作下次的起拍，就能把这次长局里最顺手的片段带进短局去玩。"
+      ]
+    },
+    "zh-TW": {
+      "name": "鐘樓 · 織布蜂",
+      "line": "六十格排開，最高最低只差一針以內",
+      "body": [
+        "六十個整秒，每格都有點選，整圈最高和最低的次數相差不超過一下。織布蜂把這一分鐘織成了一圈很勻的花邊。順著它走一圈，最先讓你認出自己節奏的也許不是某個醒目的數字，而是一段再熟悉不過的聲音。比如數到四的時候輕輕抬一下手，或者總在一串短拍之後留出一點空隙。圖上看得見每秒收到了幾下，那些細小的輕重還得靠你自己來給這圈花邊配音。",
+        "六十格高度接近，別急著宣佈每個象限都完全一樣。給四個十五秒段各找一次最常見的數字，看看是哪一個數字貫穿整圈。下一次在換象限時數一次手上的節拍，再和圖上的常見值核對。",
+        "還有個不容易從布邊看出來的細節。假如前十五秒裡有十針比其他針高一次，最後十五秒裡卻只出現兩針這樣的高針，單看任意兩格都很接近，兩段合計仍然可以差八次。相反，兩個象限也可能用了一樣多的高針，只是一個集中在開頭，另一個全留在末尾。想給一分鐘挑一段最有代表性的聲音，既要聽有多少次輕輕加拍，也值得聽它們習慣擠在一起還是散落在沿途。",
+        "下一圈試試在心裡留四個書簽。每走完十五秒就記住剛結束的那串聲音，到了下一段開頭讓它再響一次。結束後把三處交接前後的兩格分別配成一對，看看有多少對能把同一個高度帶過分界。若本來就沒有任何高低之分，換個問題問自己，哪一次交接最不用想就能順著點下去？把那一句當作下次的起拍，就能把這次長局裡最順手的片段帶進短局去玩。"
+      ]
+    },
+    "en": {
+      "name": "Clocktower Loom Bee",
+      "line": "Sixty seconds within one stitch",
+      "body": [
+        "Sixty occupied seconds, with at most one click between the highest and lowest counts. The bee has woven a remarkably even circle. You might recognize your rhythm by sound, perhaps a light lift on four or a tiny space after a phrase. The chart gives the count each second. You supply the accents.",
+        "Find the most frequent count in each quarter. Which appears around the dial? Count the beat by hand at each quarter change next run and compare with that common value.",
+        "Ten taller stitches in the first quarter and two in the last can put the totals eight apart despite nearly identical individual bars. Equal numbers of taller stitches could also cluster at opposite ends. To choose a representative passage, listen both for how often the extra beat appears and whether the extras travel together.",
+        "Keep four mental bookmarks. Remember the closing phrase of each quarter and echo it as the next begins. Pair the bars across the three joins. How many carry a height across? If every height matches, which join felt effortless? Start with that phrase next time to bring a favorite part of the minute into a shorter game."
+      ]
+    }
+  },
+  "C6-4": {
+    "basic": false,
+    "zh": {
+      "name": "钟楼 · 踏浪獭",
+      "line": "钟面绕一圈，浪花没有盖过整片海",
+      "body": [
+        "踏浪獭绕着钟面走了一整分钟，六十个位置全有水纹。开头两秒和末尾两秒留下的次数相近，最高一格比最低一格至少多两下，浪尖却没有达到全程平均每秒次数的一倍半。这种长局很适合慢慢找回那些差点被平均数藏起来的声音。挑一个你还记得当时在做什么的时刻，沿着钟面往前后各走几步，看看附近有没有一小串数字，让你一眼就想起刚才手上那段熟悉的轻重。",
+        "想象钟面上的高点都在发光，先找两颗离得最远的亮点。它们之间有没有一段持续低于均速的水面？如果有，下局把一次重拍放到那段中间。若亮点一直交错，就选一个象限专门练平浪花。",
+        "若把这一圈分成四段，每段都可能有自己的走法。比如第一段和第四段都让较高的声音落在开头，中间两段却把它们留到最后，整圈听起来就会有一处两股浪碰到一起的地方。反过来，哪怕四段合计恰好相等，某一段里面也可能有很长一串低点，靠另外几处较密的连点把它补了回来。想给自己的钟面选一段当作代表，先看看它的邻居，免得把一次短短的交接当成整圈的样子。",
+        "下一分钟试着在自己选中的水路上放一只小浮标。到了那里先默数五秒，按最舒服的节奏点完，再用后面五秒模仿一次。若位置太靠近终点，就把浮标往前挪到还剩十秒的地方。回来对照两段的合计和最高点各自出现的位置。若总数很近，浪头却隔了好几步，说明你已经试出了同样长的路可以怎样换着走。选择更喜欢的那一种，给下一圈做开场就好。"
+      ]
+    },
+    "zh-TW": {
+      "name": "鐘樓 · 踏浪獺",
+      "line": "鐘面繞一圈，浪花沒有蓋過整片海",
+      "body": [
+        "踏浪獺繞著鐘面走了一整分鐘，六十個位置全有水紋。開頭兩秒和末尾兩秒留下的次數相近，最高一格比最低一格至少多兩下，浪尖卻沒有達到全程平均每秒次數的一倍半。這種長局很適合慢慢找回那些差點被平均數藏起來的聲音。挑一個你還記得當時在做什麼的時刻，沿著鐘面往前後各走幾步，看看附近有沒有一小串數字，讓你一眼就想起剛才手上那段熟悉的輕重。",
+        "想像鐘面上的高點都在發光，先找兩顆離得最遠的亮點。它們之間有沒有一段持續低於均速的水面？如果有，下局把一次重拍放到那段中間。若亮點一直交錯，就選一個象限專門練平浪花。",
+        "若把這一圈分成四段，每段都可能有自己的走法。比如第一段和第四段都讓較高的聲音落在開頭，中間兩段卻把它們留到最後，整圈聽起來就會有一處兩股浪碰到一起的地方。反過來，哪怕四段合計恰好相等，某一段裡面也可能有很長一串低點，靠另外幾處較密的連點把它補了回來。想給自己的鐘面選一段當作代表，先看看它的鄰居，免得把一次短短的交接當成整圈的樣子。",
+        "下一分鐘試著在自己選中的水路上放一隻小浮標。到了那裡先默數五秒，按最舒服的節奏點完，再用後面五秒模仿一次。若位置太靠近終點，就把浮標往前挪到還剩十秒的地方。回來對照兩段的合計和最高點各自出現的位置。若總數很近，浪頭卻隔了好幾步，說明你已經試出了同樣長的路可以怎樣換著走。選擇更喜歡的那一種，給下一圈做開場就好。"
+      ]
+    },
+    "en": {
+      "name": "Clocktower Wave Rider",
+      "line": "Small swells all around the clock",
+      "body": [
+        "The otter has rippled all sixty places on the dial. Opening and closing pairs are fairly close. The extremes differ by at least two clicks and the crest stays below one and a half times the average. Choose a moment you remember and travel a few steps on either side. Which little run brings back the accents hidden in the average?",
+        "Light the highs on the clock and find two far apart. Place an accent inside a low stretch between them. If lights alternate all the way, choose a single quarter to smooth.",
+        "Suppose quarters one and four put their louder notes first, while two and three save them for last. Two waves meet at a join. Even four identical totals could hide a long quiet passage balanced by denser clicks elsewhere. Check the neighbors before choosing a representative stretch. A brief handoff can sound very different from the full circle.",
+        "Set a buoy at your chosen stretch next minute. Count five comfortable seconds there and echo them for five more. Move the buoy back if you need ten seconds of room. Compare totals and peak positions. Similar totals with crests several places apart give you two ways to travel the same distance. Open the next lap with your favorite."
+      ]
+    }
+  }
+}

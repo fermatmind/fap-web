@@ -1,4 +1,8 @@
 "use client";
+import volume from "../rounds/board.json";
+import { titleScore } from "../rounds/story";
+import { Report } from "../rounds/Report";
+import { board } from "../rounds/match";
 import { useRef, useState } from "react";
 import { language, type L } from "@/components/quickplay/copy";
 import { trackEvent } from "@/lib/analytics";
@@ -227,6 +231,25 @@ export function Arena({ locale: initial }: { locale: L }) {
         )}
         {result && (
           <>
+            <Report book={volume}
+              key={locale}
+              l={locale}
+              m={board(result)}
+              score={titleScore(locale, p?.name, isMixed)}
+              evidence={
+                p
+                  ? c.axes[board(result).col] +
+                    " · " +
+                    result.values[board(result).col] +
+                    "/6 · " +
+                    t(
+                      "Largest distance from 3. Ties follow radar order.",
+                      "按距中点 3 最远的轴细分，同距取雷达顺序靠前者。",
+                      "依離中點 3 最遠的軸細分，同距取雷達順序較前者。",
+                    )
+                  : c.axes.join(" / ") + " · 3/6"
+              }
+            />
             {result.examples.map((i) => (
               <p key={i}>
                 <b>
