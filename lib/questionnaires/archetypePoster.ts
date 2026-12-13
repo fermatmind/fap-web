@@ -226,7 +226,9 @@ export async function renderArchetypePoster(data: Poster) {
   let tagTop = artBottom + (data.age ? 104 : data.runnerUp ? 213 : 177);
   if (tied || (data.metrics && data.names.length > 1)) {
     center(data.metrics ? (tied ? tieLabel ?? metricCopy.ties : metricCopy.axes) : data.storyMode ? storyHonorLabels[data.locale].tied : copy.tieLine, artBottom + 62, 32, color.light);
-    const columns = data.metrics && data.names.length > 12 ? 3 : data.names.length > 5 ? 2 : 1;
+    // Only the alignment grid can tie across four cells. Keep the verdict clear of the QR footer.
+    const fourCells = data.grid?.length === 9 && data.names.length === 4;
+    const columns = data.metrics && data.names.length > 12 ? 3 : fourCells || data.names.length > 5 ? 2 : 1;
     const size = data.names.length <= 3 ? 64 : 38;
     const step = columns === 3 ? 37 : many ? 47 : data.reading ? 53 : 70;
     data.names.forEach((name, i) => {
