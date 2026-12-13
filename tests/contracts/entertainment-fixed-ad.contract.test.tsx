@@ -28,6 +28,19 @@ afterEach(() => {
 });
 
 describe("entertainment AdSense rendering", () => {
+  it.each(["en", "zh", "zh-TW"])("preserves the %s question list order when manual ads are excluded", async locale => {
+    const faq = { en: "Common questions", zh: "常见问题", "zh-TW": "常見問題" }[locale]!;
+    for (const [mode, nonce] of [["enabled", "test-nonce"], ["preview", "test-nonce"], ["enabled", ""]]) {
+      mocks.mode = mode;
+      mocks.nonce = nonce;
+      const html = await request(locale, "would-you-rather");
+      expect(html.match(/id="questions"/g)).toHaveLength(1);
+      expect(html.match(/<li>/g)).toHaveLength(120);
+      expect(html).toContain(faq);
+      expect(html.indexOf(faq) < html.indexOf('id="questions"')).toBe(mode === "enabled" && !!nonce);
+    }
+  });
+
   it.each(["en", "zh", "zh-TW"])("renders each %s inline tool with one reserved guide unit and the shared loader", async locale => {
     for (const slug of tools) {
       mocks.mode = "enabled";
