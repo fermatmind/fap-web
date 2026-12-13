@@ -21,7 +21,7 @@ describe.each([discZh, discEn, discTw])("DISC60 flagship $locale", copy => {
     root.innerHTML = renderToStaticMarkup(await Page(props));
     expect(root.querySelectorAll("h1")).toHaveLength(1);
     expect(root.querySelector("[data-item=DISC_L60_001]")?.textContent).toContain(items[0].text[locale]);
-    expect(root.querySelectorAll("#take-test input[type=radio]")).toHaveLength(5);
+    expect(root.querySelectorAll("#take-test [role=radio]")).toHaveLength(5);
     const anchors = root.querySelectorAll("[data-assessment-slot-nav] a");
     expect(anchors).toHaveLength(13);
     anchors.forEach(a => expect(root.querySelector(a.getAttribute("href") + " h2")?.textContent).toBe(a.textContent));

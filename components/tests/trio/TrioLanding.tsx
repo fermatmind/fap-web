@@ -1,3 +1,4 @@
+import { discPublicEntry } from "@/lib/questionnaires/discPublicEntry";
 import { IqFiveComparison, IqFiveInlineQuestion, IqFiveMethod, IqFiveReferenceScale, IqHeroReportReference } from "./IqFiveLandingSections";
 import { iqFiveHeroDescription, iqFiveHeroResult } from "@/lib/iq/landingFivePreview";
 import Image from "next/image";
@@ -31,7 +32,7 @@ const selectorRows = [
 ] as const;
 const extendedRows = [
   ["jung","荣格十二原型","探索近期角色与动机","48 题 · 约 10 分钟","想比较在不同场合采用的角色"],
-  ["disc","DISC 行为风格","回顾推进与协作方式","24 题 · 约 5 分钟","想观察沟通和协作时的先手"],
+  ["disc","DISC 行为风格","回顾推进与协作方式",`${discPublicEntry.zh.questionsLabel} · ${discPublicEntry.zh.durationLabel}`,"想观察沟通和协作时的先手"],
   ["eq","情商测试","反思情绪与关系","60 题 · 约 10 分钟","想练习觉察、调节和沟通"],
 ] as const;
 const comparisonAudience: Record<TrioKind, readonly [string, string]> = {
@@ -72,7 +73,7 @@ export async function TrioLanding(props: (LegacyProps | LocalizedProps) & {
     : primaryEntry;
   const stickyLabel = !optimized ? undefined
     : locale === "en" ? "Start free test"
-    : locale === "zh-TW" && kind === "disc" ? "免費做 24 題"
+    : locale === "zh-TW" && kind === "disc" ? `免費做 ${discPublicEntry["zh-TW"].questionsLabel}`
     : locale === "zh-TW" && kind === "jung" ? "免費做 48 題"
     : undefined;
   const iqSamples = kind === "iq" ? [
@@ -88,6 +89,10 @@ export async function TrioLanding(props: (LegacyProps | LocalizedProps) & {
     ? ["mbti", "holland", "career"] as const
     : comparison.map(([id]) => id);
   const localizedComparison = locale ? relatedKinds.map(id => {
+    if (id === "disc") {
+      const entry = discPublicEntry[locale];
+      return [id, entry.title, entry.description, `${entry.questionsLabel} · ${entry.durationLabel}`, comparisonAudience.disc[locale === "en" ? 0 : 1]] as const;
+    }
     const option = getLocalizedLanding(locale, id);
     const time = option.facts.slice(0, 2).map(([, value]) => value).join(" · ");
     const audience = id in comparisonAudience ? comparisonAudience[id as TrioKind][locale === "en" ? 0 : 1] : option.scenarios[0][1];

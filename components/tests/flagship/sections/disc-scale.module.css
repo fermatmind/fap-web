@@ -1,0 +1,14 @@
+.scale { font-variant-numeric:tabular-nums; }
+.controls {
+  display:grid; align-items:center; gap:1rem; margin:.35rem auto .8rem;
+  grid-template-columns:auto minmax(0,1fr) auto; max-width:53rem; font-size:1rem;
+}
+.controls input { width:100%; min-width:0; height:44px; accent-color:#ffe0af; cursor:pointer; }
+.controls button { color:#ffe0af; border:1px solid #ffe0af80; min-height:44px; padding:.25rem .85rem; border-radius:.6rem; cursor:pointer; }
+.controls button:hover { background:#ffffff10; }
+.controls :focus-visible { outline:2px solid #ffe0af; outline-offset:3px; }
+@media(max-width:600px) {
+  .controls { grid-template-columns:1fr auto; gap:0 .5rem; font-size:.9rem; }
+  .controls input { grid-row:2; grid-column:1/-1; }
+  .scale svg text { font-size:20px; }
+}

@@ -1,0 +1,14 @@
+.stories > p { text-wrap:pretty; }
+.stories li[data-flagship-portrait] { transition:box-shadow .2s ease; }
+.stories li[data-flagship-portrait]:is(:hover,:focus-within) { box-shadow:0 8px 24px #14423524; }
+.stories li p.prompt { margin-top:auto; padding-top:.75rem; color:#1c5142; }
+.stories .record { max-height:85dvh; overflow:auto; box-shadow:0 24px 72px #062d2640; line-height:1.65; }
+.stories .record h3 { margin:0 0 .5rem; font-size:1.42rem; }
+.record > strong { display:block; color:#875019; font-size:.98rem; }
+.record > p { margin:1rem 0; font-size:1rem; }
+.record > div { display:flex; align-items:center; justify-content:space-between; gap:1rem; border-top:1px solid #d3dcd7; padding-top:.75rem; }
+.record a { text-underline-offset:.24em; text-decoration:underline; font-size:1rem; font-weight:650; }
+.stories .record button { margin:0; padding:.5rem 1rem; min-height:44px; background:#e9f3eb; border-radius:.6rem; font-size:1rem; cursor:pointer; }
+.stories ol { font-size:1rem; line-height:1.75; }
+.record small { display:block; color:#526960; margin-bottom:.75rem; font-size:.88rem; overflow-wrap:anywhere; }
+.stories > p a { white-space:nowrap; }

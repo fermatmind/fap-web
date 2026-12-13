@@ -88,7 +88,10 @@ function ChapterBlock({ block, copy, id, primaryCta, renderProfile }: {
   block: FlagshipBlock | DiscBlock | ProfileBlock | SelfReportBlock; copy: Career94FlagshipContent | DiscFlagshipContent | ProfileLandingContent | ArchetypeLandingContent | ReportCopy; id: string; primaryCta: FlagshipPrimaryCta;
 }) {
   switch (block.type) {
-    case "timeline": return <EvidenceTimelineFigure data={block}/>;
+    case "timeline":
+      return "counts" in block
+        ? <DiscBlocks block={block} locale={copy.locale} sample={copy.hero.secondaryCta} />
+        : <EvidenceTimelineFigure data={block}/>;
     case "reportLayers": case "keyBalance": case "pairedReading": case "referenceScale":
     case "evidenceIntervals": case "scorePaths": case "guidance": case "trust":
       return <SelfReportBlocks block={block} locale={copy.locale}/>;
@@ -98,6 +101,7 @@ function ChapterBlock({ block, copy, id, primaryCta, renderProfile }: {
     case "formula":
       if (!("heroSample" in copy)) throw new Error("Unexpected Career94 chapter");
       return <Career94Blocks block={block} copy={copy} />;
+    case "discDimensions":
     case "profilePreview":
     case "profileCases":
     case "contextComparison":

@@ -1,3 +1,4 @@
+import { discPublicEntry } from "@/lib/questionnaires/discPublicEntry";
 import { DISC_LANDING_PATH } from "@/lib/questionnaires/discRoutes";
 import { getBig5PublicCardLabels, isBig5Slug } from "@/lib/big5/forms";
 import { careerAssessmentEntry } from "@/lib/career/assessmentEntry";
@@ -708,6 +709,7 @@ function getAdditionalAssessmentCards(locale: DisplayLocale) {
   const english = locale === "en";
   const traditional = locale === "zh-TW";
   const career = careerAssessmentEntry(locale);
+  const disc = discPublicEntry[locale];
   const cards = [
     {
       key: "career",
@@ -729,12 +731,10 @@ function getAdditionalAssessmentCards(locale: DisplayLocale) {
     },
     {
       key: "disc",
-      duration: english ? "About 5 min" : traditional ? "約 5 分鐘" : "约 5 分钟",
-      title: english ? "DISC Behavioral Assessment" : traditional ? "DISC 行為測驗" : "DISC 行为测试",
-      description: english
-        ? "Compare four behavioral tendencies through paired choices in work situations."
-        : traditional ? "透過工作情境二選一，比較四類行為傾向。" : "通过工作情境二选一，比较四类行为倾向。",
-      meta: english ? "24 paired choices" : traditional ? "24 組選擇" : "24 组选择",
+      duration: disc.durationLabel,
+      title: disc.title,
+      description: disc.description,
+      meta: disc.questionsLabel,
       links: [{ href: withLocale(locale, DISC_LANDING_PATH), label: english ? "View DISC" : "查看 DISC" }],
     },
   ];

@@ -1,0 +1,15 @@
+.studies article { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; }
+.studies article figure { width: 100%; margin: 1rem 0; font-size: .9rem; line-height: 1.6; }
+.studies figure svg { max-width: 25rem; margin-inline: auto; }
+.studies figcaption { margin-top: .65rem; color: var(--muted); text-align: center; }
+.studies article a { margin-top: auto; padding-top: .5rem; font-size: .9rem; }
+.checks { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: .6rem; margin-top: 1rem; }
+.checks span { display: grid; place-items: center; padding: .65rem .25rem; border-radius: .5rem; text-align: center; font-weight: 650; color: #183d34; background: #e0ece4; }
+.checks span:nth-child(2) { background: #c7e1d6; }
+.checks span:nth-child(3) { background: #ffe4bc; }
+.checks span:nth-child(4) { background: #f3c18b; }
+.trials article blockquote { margin: .75rem 0; padding-inline-start: .8rem; border-inline-start: 3px solid #a67643; }
+.trials article p + p { margin-top: .65rem; }
+@media(max-width:700px) {
+  .checks { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
