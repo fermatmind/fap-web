@@ -487,3 +487,18 @@ it("isolates unpublished language routes and never exposes private states", () =
     expect(locations(languages)).not.toContain("/" + locale + test + "/take");
   }
 });
+
+it("binds staging six-language receipts", () => {
+  const pins = environmentPins(
+    "https://staging.fermatmind.com",
+    "https://staging-api.fermatmind.com",
+  );
+  expect(pins).toMatchObject({
+    ja: [425, 982],
+    ko: [426, 983],
+    th: [427, 984],
+    vi: [428, 985],
+    ru: [429, 986],
+    ar: [430, 987],
+  });
+});
