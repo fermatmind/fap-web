@@ -1,3 +1,4 @@
+import { ToolLinks } from "@/components/quickplay/ToolLinks";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { cache } from "react";
@@ -58,7 +59,7 @@ export default async function TraditionalTestsDirectory() {
       </Link>)}
     </div>
   </section>;
-  if (!content) return <Container as="main" className="py-10"><TraditionalPilotTests />{practiceSection}</Container>;
+  if (!content) return <Container as="main" className="py-10"><TraditionalPilotTests /><ToolLinks locale="zh-TW" />{practiceSection}</Container>;
 
 
   return <main>
@@ -84,5 +85,6 @@ export default async function TraditionalTestsDirectory() {
         </div>
       </section>
     </Container>
+    <ToolLinks locale="zh-TW" />
   </main>;
 }

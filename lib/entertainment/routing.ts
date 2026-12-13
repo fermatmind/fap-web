@@ -1,3 +1,4 @@
+import quickTools from "@/lib/entertainment/quickTools.json";
 import { entertainmentReaderPath } from "./playRoutes.mjs";
 import catalog from "./catalog.json";
 import questionnaires from "../questionnaires/catalog.json";
@@ -12,6 +13,8 @@ const identities = new Map(catalog.map(quiz => [quiz.slug, quiz.resultSlugs]));
 const questionnaireIds = new Map(questionnaires.map(quiz => [`${quiz.collection}/${quiz.slug}`, quiz.resultSlugs]));
 export function isMissingFunRoute(publicPath: string): boolean {
   const pathname = entertainmentReaderPath(publicPath);
+  const tool = pathname.match(/^\/(?:en|zh|zh-TW)\/tests\/play\/([a-z-]+)(\/.*)?$/);
+  if (tool && quickTools.includes(tool[1])) return Boolean(tool[2] && tool[2] !== "/");
   const historyAtlas = pathname.match(/^\/(?:en|zh|zh-TW)\/tests\/play\/global-history-quiz\/([^/]+)\/?$/u);
   if (historyAtlas && GLOBAL_HISTORY_ATLAS_SLUGS.some(atlas => atlas === historyAtlas[1])) return false;
   const take = parseQuestionnaireTakePath(pathname);

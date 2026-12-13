@@ -1,3 +1,4 @@
+import quickTools from "@/lib/entertainment/quickTools.json";
 import { DISC_LANDING_PATH } from "@/lib/questionnaires/discRoutes";
 import catalog from "./catalog.json";
 import { GLOBAL_HISTORY_ATLAS_SLUGS, GLOBAL_HISTORY_PATH, GLOBAL_HISTORY_PORTRAITS_UPDATED, GLOBAL_HISTORY_UPDATED } from "./global-history/config";
@@ -9,6 +10,7 @@ import { isArchivedEntertainmentPath } from "../seo/discoverabilityExposurePolic
 
 export function entertainmentSearchEntries(): { path: string; lastmod: string }[] {
   const entries = new Map<string, string>();
+  for (const slug of quickTools) entries.set(`/tests/explore/${slug}`, "2026-12-13T00:00:00.000Z");
   for (const quiz of catalog) {
     if (questionnaires.some(native => native.slug === quiz.slug)) continue;
     const path = `/tests/explore/${quiz.slug}`;
