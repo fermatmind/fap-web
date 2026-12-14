@@ -15,8 +15,13 @@ async function entry(params: Props["params"]) {
   if (!quiz) notFound();
   return { locale, quiz, landing: questionnairePath(locale, slug) };
 }
-export async function generateMetadata({ params }: Props) { const { locale, quiz, landing } = await entry(params); return questionnaireTakeMetadata(quiz.title[locale], landing); }
+export async function generateMetadata({ params }: Props) {
+  const pc = await params;
+  if (pc.slug === "political-coordinates") return (await import("@/components/questionnaires/coordinates/Page")).coordinateMetadata(pc.locale, "take");
+  const { locale, quiz, landing } = await entry(params); return questionnaireTakeMetadata(quiz.title[locale], landing); }
 export default async function Page({ params }: Props) {
+  const pc = await params;
+  if (pc.slug === "political-coordinates") return (await import("@/components/questionnaires/coordinates/Page")).coordinatePage(pc.locale, "take");
   const { locale, quiz, landing } = await entry(params);
   return <QuestionnaireTakeDocument quiz={quiz} locale={locale} landing={landing} autoStart={!["typing", "ten-key", "data-entry", "written-coordination", "rice100"].includes(quiz.kind)}>{await QuestionnairePage({ params, take: true })}</QuestionnaireTakeDocument>;
 }

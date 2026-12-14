@@ -69,8 +69,7 @@ import moralitySix from "@/lib/entertainment/flagship/morality-6.json";
 import { moralitySixConfig } from "@/lib/entertainment/flagship/morality-six-config";
 import { frictionCurrentEntryCopy } from "@/components/questionnaires/FrictionLandingEditorial";
 import { musicCurrentEntryCopy } from "@/components/questionnaires/MusicLandingEditorial";
-import politicalCoordinates from "@/lib/entertainment/flagship/political-coordinates.json";
-import { politicalCoordinatesPresentation, politicalCoordinateSamples, politicalChoiceNote, politicalCoordinatesCurrentGuideCopy, conservatismPresentation, conservatismSamples, conservatismChoiceNote } from "@/lib/entertainment/flagship/policy-samples";
+import { conservatismPresentation, conservatismSamples, conservatismChoiceNote } from "@/lib/entertainment/flagship/policy-samples";
 import musicTaste from "@/lib/entertainment/flagship/music-taste-test.json";
 import { musicTasteConfig } from "@/lib/entertainment/flagship/music-taste-config";
 import difficultPerson from "@/lib/entertainment/flagship/difficult-person-test.json";
@@ -335,9 +334,6 @@ const catalog: Record<string, FlagshipConfig> = {
     imagePath: id => `/images/quiz-portraits/stranger-things-symbols/${id}.webp`, presentation: strangerThingsPresentation },
   "morality-6": { slot: "B", copy: moralitySix, ...moralitySixConfig, facets: { ...moralitySixConfig.facets, decimals: 2 }, Attribution: QuestionnaireMfq2Attribution,
     visibleGuideIds: ["facet-scoring", "facet-reading", "facet-comparison"] },
-  "political-coordinates": { slot: "B", copy: politicalCoordinates, presentation: politicalCoordinatesPresentation,
-    visibleGuideIds: ["two-axes", "display-bands", "meaning-limits"], guideCopy: politicalCoordinatesCurrentGuideCopy,
-    charts: politicalCoordinateSamples, note: (quiz, _question, option, locale, key) => politicalChoiceNote(quiz, option.directionId, locale, key) },
   "music-taste-test": { slot: "B", copy: musicTaste, ...musicTasteConfig },
   "difficult-person-test": { slot: "B", copy: difficultPerson, ...difficultPersonConfig },
   "wholesome-partner": { slot: "B", copy: wholesomePartner, ...wholesomePartnerConfig },
@@ -793,7 +789,7 @@ export function PortfolioFlagshipLanding({ quiz, locale }: { quiz: Questionnaire
             : <Link key={language} href={questionnairePath(language, quiz.slug)} lang={lang}>{label}</Link>,
         )}
       </nav></>}
-      relatedSupplement={<><p className="mt-4">{text.guideFree}</p><QuizCrossLinks slug={quiz.slug} locale={locale} /><QuizArticleLink slug={quiz.slug} locale={locale} /></>}
+      relatedSupplement={<>{quiz.slug === "8-values-political" && <p><a className="underline" href={`/${locale}/tests/explore/political-coordinates`}>{locale==="en"?"Prefer a two-axis chart? Take the 36-question Political Coordinates Test.":locale==="zh-TW"?"想看兩軸四象限？試試 36 題政治座標測試。":"想看两轴四象限？试试 36 题政治坐标测试。"}</a></p>}<p className="mt-4">{text.guideFree}</p><QuizCrossLinks slug={quiz.slug} locale={locale} /><QuizArticleLink slug={quiz.slug} locale={locale} /></>}
       rules={<><details data-ent-boundary className={quiz.slug === "moral-alignment" ? "[overflow-wrap:anywhere]" : undefined}><summary>{text.boundary}</summary><p>{edit.boundary}</p>
         {guideSections.filter(section => !config.visibleGuideIds?.includes(section.id)).map(guideSection)}
         {references.some(publicReference) && <ul>{references.map((reference, index) =>

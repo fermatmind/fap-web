@@ -36,6 +36,9 @@ async function route(props: Props) {
 }
 async function readMetadata(props: Props): Promise<Metadata> {
   const path = await route(props);
+  const coordinates = /^\/zh-TW\/tests\/explore\/political-coordinates(?:\/(take)|\/results\/([a-z-]+))?$/.exec(path);
+  if (coordinates?.[2] === "take") notFound();
+  if (coordinates) return (await import("@/components/questionnaires/coordinates/Page")).coordinateMetadata("zh-TW", coordinates[1] ?? coordinates[2] ?? "");
   const mixed = traditionalMixedQuestionnaireRoute(path.slice("/zh-TW".length));
   if (mixed) {
     const { traditionalMixedQuestionnaireMetadata } = await import("@/components/i18n/zh-TW/TraditionalMixedQuestionnairePage");
@@ -89,6 +92,9 @@ function Languages({ path }: { path: string }) {
 }
 export default async function TraditionalPage(props: Props) {
   const path = await route(props);
+  const coordinates = /^\/zh-TW\/tests\/explore\/political-coordinates(?:\/(take)|\/results\/([a-z-]+))?$/.exec(path);
+  if (coordinates?.[2] === "take") notFound();
+  if (coordinates) return (await import("@/components/questionnaires/coordinates/Page")).coordinatePage("zh-TW", coordinates[1] ?? coordinates[2] ?? "");
   const landingSlug = /^\/zh-TW\/tests\/explore\/([^/]+)$/u.exec(path)?.[1];
   const category = catalog.find((quiz) => quiz.slug === landingSlug)?.category;
   const guide = /^\/zh-TW\/tests\/explore\/([^/]+)\/results\/([^/]+)$/u.exec(path);

@@ -14,6 +14,8 @@ type Props = { params: Promise<{ locale: string; slug: string }> };
 const isExplore = (slug: string) =>
   catalog.some((quiz) => quiz.slug === slug && quiz.collection === "explore");
 export async function generateMetadata(props: Props) {
+  const pc = await props.params;
+  if (pc.slug === "political-coordinates") return (await import("@/components/questionnaires/coordinates/Page")).coordinateMetadata(pc.locale, "");
   const { locale, slug } = await props.params;
   if (!isExplore(slug)) return { robots: { index: false, follow: false } };
   const metadata = await buildMetadata(props);
@@ -25,6 +27,8 @@ export async function generateMetadata(props: Props) {
   };
 }
 export default async function ExplorePage(props: Props) {
+  const pc = await props.params;
+  if (pc.slug === "political-coordinates") return (await import("@/components/questionnaires/coordinates/Page")).coordinatePage(pc.locale, "");
   if (!isExplore((await props.params).slug)) notFound();
   const { slug, locale } = await props.params;
   if (slug === "seven-sins-virtues-test") return Page(props);

@@ -13,6 +13,15 @@ function checkFlagshipLanding(markup: string, slug: string, where: string) {
   container.innerHTML = markup;
   const landing = container.querySelector(`[data-flagship-entry="${slug}"]`);
   expect(landing, where).not.toBeNull();
+  if (slug === "political-coordinates") {
+    expect(landing!.querySelectorAll("h1"), where).toHaveLength(1);
+    expect(landing!.querySelectorAll(".chapter"), where).toHaveLength(9);
+    expect(landing!.querySelectorAll("#faq details"), where).toHaveLength(5);
+    expect(landing!.querySelectorAll("#map a[href*='/results/']"), where).toHaveLength(4);
+    expect(landing!.querySelectorAll("#pcInline [role=radio]"), where).toHaveLength(5);
+    expect(markup, where).not.toMatch(retiredDraftCopy);
+    return;
+  }
   expect(Array.from(landing!.querySelectorAll("[data-ent-module]"), section => section.getAttribute("data-ent-module")), where).toEqual([
     "hero", "summary", "method", "profiles", "interpretation", "related", "comparison", "reference",
   ]);
@@ -37,7 +46,8 @@ describe("Mode A portfolio flagship landings", () => {
       expect(hasPortfolioFlagship(slug)).toBe(false);
     }
     for (const slug of Object.keys(entries)) {
-      expect(hasPortfolioFlagship(slug), slug).toBe(true);
+      // The nine-chapter reader has its own SSR route and retains the portfolio entry.
+      expect(hasPortfolioFlagship(slug), slug).toBe(slug !== "political-coordinates");
       const quiz = await loadQuestionnaire(slug);
       expect(quiz?.slug, slug).toBe(slug);
       if (!quiz) continue;
