@@ -445,8 +445,14 @@ it("projects only published bilingual core assessment paths and opens supported 
     expect(new URL(String(metadata.alternates?.languages?.["zh-TW"])).pathname).toBe("/zh-TW" + core);
   }
   const source = { robots: { index: false, follow: true } };
-  const path = "/zh-TW/tests/explore/sbti-test/results/self-critic";
+  const path = "/zh-TW/tests/explore/sbti-test/results/atmosphere-seeker";
+  const removed = "/zh-TW/tests/explore/sbti-test/results/self-critic";
   const fun = buildCompletePublicSitemapEntries([]);
+  expect(fun.some(entry => entry.loc === base + removed)).toBe(false);
+  const excluded = traditionalSearchMetadata(removed, source);
+  expect(excluded.robots).toMatchObject({ index: false, follow: true });
+  expect(excluded.alternates?.canonical).toBe(base + removed);
+  expect(excluded.alternates?.languages).toBeUndefined();
   expect(fun.find(entry => entry.loc === base + path)).toBeDefined();
   expect(traditionalSearchMetadata(path, source)).toMatchObject({
     robots: { index: true },

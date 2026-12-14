@@ -1,3 +1,5 @@
+import { expectGuideLanguages } from "./guideLanguageAssertions";
+import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
@@ -69,8 +71,8 @@ describe("original two-dimensional relationship arrangements, without a combined
   try{for(const locale of["en","zh"]as const){const path=questionnairePath(locale,quiz.slug),props={params:Promise.resolve({locale,slug:quiz.slug})},html=renderToStaticMarkup(await entry.default(props)),meta=await entry.generateMetadata(props),dom=document.createElement("div");dom.innerHTML=html;expect(meta.title).toBe(quiz.seoTitle[locale]);expect(meta.description).toBe(quiz.description[locale]);expect(meta.alternates?.canonical).toBe("https://fermatmind.com"+path);expect(html).toContain("application/ld+json");expect(renderToStaticMarkup(<MoreTests locale={locale}/>)).toContain(`href="${path}"`);for(const id of["low-direction-explanation","raw-wins-explanation","ties-explanation"]){const s=quiz.guide.find(s=>s.id===id)!;expect(dom.textContent).toContain(s.paragraphs[0][locale]);expect([...dom.querySelectorAll("details p")].some(p=>p.textContent===s.paragraphs[0][locale])).toBe(false);}
    for(const p of quiz.profiles){const path=questionnaireGuidePath(locale,quiz.slug,p.id),props={params:Promise.resolve({locale,slug:quiz.slug,profile:p.id})},html=renderToStaticMarkup(await guide.default(props)),meta=await guide.generateMetadata(props),dom=document.createElement("div");dom.innerHTML=html;expect(dom.querySelector("h1")?.textContent).toBe(p.title[locale]);for(const s of p.sections)for(const t of s.paragraphs)expect(dom.textContent).toContain(t[locale]);expect(meta.title).toBe(p.seo!.title[locale]);expect(meta.description).toBe(p.seo!.description[locale]);expect(meta.alternates?.canonical).toBe("https://fermatmind.com"+path);const combination = p.id.endsWith("-tie");
           if (combination) expect(meta.alternates?.languages).toBeUndefined();
-          else expect(meta.alternates?.languages).toMatchObject({en:"https://fermatmind.com"+questionnaireGuidePath("en",quiz.slug,p.id),"zh-CN":"https://fermatmind.com"+questionnaireGuidePath("zh",quiz.slug,p.id)});
-          expect(maps.some(v=>v.loc==="https://fermatmind.com"+path)).toBe(!combination);expect(dom.querySelectorAll("[data-paired-dimension]")).toHaveLength(0);if(locale==="en")expect(dom.textContent).not.toMatch(/\p{Script=Han}/u);}
+          else expectGuideLanguages(meta, {en:"https://fermatmind.com"+questionnaireGuidePath("en",quiz.slug,p.id),"zh-CN":"https://fermatmind.com"+questionnaireGuidePath("zh",quiz.slug,p.id)});
+          expect(maps.some(v=>v.loc==="https://fermatmind.com"+path)).toBe((!combination) && !isExcludedResult(path));expect(dom.querySelectorAll("[data-paired-dimension]")).toHaveLength(0);if(locale==="en")expect(dom.textContent).not.toMatch(/\p{Script=Han}/u);}
    for(const code of["CONNECTION_PRIORITY","LOVE_TYPE","unknown"])expect(isMissingFunRoute(`${path}/results/${code}`)).toBe(true);
   }}finally{vi.unstubAllEnvs();vi.resetModules();}
  });

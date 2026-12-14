@@ -1,3 +1,5 @@
+import { expectGuideLanguages } from "./guideLanguageAssertions";
+import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import { isArchivedEntertainmentPath } from "@/lib/seo/discoverabilityExposurePolicy";
 import { readFileSync } from "node:fs";
 import { describe, expect, it, vi } from "vitest";
@@ -60,8 +62,8 @@ describe("complete public entertainment result assets", () => {
           const path = (language: string) => `https://fermatmind.com/${language}/tests/explore/${quiz.slug}/results/${id}`;
           const metadata = await generateMetadata({ params: Promise.resolve({ locale, slug: quiz.slug, portrait: id }) });
           expect(metadata.alternates?.canonical).toBe(path(locale));
-          const index = !isArchivedEntertainmentPath(new URL(String(metadata.alternates?.canonical)).pathname);
-          if (index) expect(metadata.alternates?.languages).toMatchObject({ en: path("en"), "zh-CN": path("zh"), "x-default": path("en") });
+          const index = !isExcludedResult(new URL(path(locale)).pathname) && !isArchivedEntertainmentPath(new URL(path(locale)).pathname);
+          if (index) expectGuideLanguages(metadata, { en: path("en"), "zh-CN": path("zh"), "x-default": path("en") });
           else expect(metadata.alternates?.languages).toBeUndefined();
           expect(metadata.title).toBe(`${portrait.title[locale]} · ${quiz.seo.topic[locale]}`);
           expect(metadata.openGraph?.images).toEqual([`https://fermatmind.com/og/fun/${quiz.slug}?locale=${locale}&portrait=${id}&v=${quiz.version}`]);
@@ -86,8 +88,8 @@ describe("complete public entertainment result assets", () => {
           const canonical = `https://fermatmind.com${resultPath(locale, quiz.slug, result.id)}`;
           expect(seen.has(canonical)).toBe(false); seen.add(canonical);
           expect(metadata.alternates?.canonical).toBe(canonical);
-          const index = !isArchivedEntertainmentPath(new URL(String(metadata.alternates?.canonical)).pathname);
-          if (index) expect(metadata.alternates?.languages).toMatchObject({ en: `https://fermatmind.com${resultPath("en", quiz.slug, result.id)}`, "zh-CN": `https://fermatmind.com${resultPath("zh", quiz.slug, result.id)}`, "x-default": `https://fermatmind.com${resultPath("en", quiz.slug, result.id)}` });
+          const index = !isExcludedResult(new URL(canonical).pathname) && !isArchivedEntertainmentPath(new URL(String(metadata.alternates?.canonical)).pathname);
+          if (index) expectGuideLanguages(metadata, { en: `https://fermatmind.com${resultPath("en", quiz.slug, result.id)}`, "zh-CN": `https://fermatmind.com${resultPath("zh", quiz.slug, result.id)}`, "x-default": `https://fermatmind.com${resultPath("en", quiz.slug, result.id)}` });
           else expect(metadata.alternates?.languages).toBeUndefined();
           expect(metadata.robots).toMatchObject({ index, follow: true });
           expect(metadata.description).toBeTruthy();

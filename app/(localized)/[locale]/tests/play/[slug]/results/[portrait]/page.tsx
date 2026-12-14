@@ -1,3 +1,4 @@
+import { resultSearchMetadata } from "@/lib/seo/resultSearchPolicy";
 import { ArchiveGuideShare } from "@/components/questionnaires/ArchiveQuestionnaireExperience";
 import styles from "./StoryResultGuide.module.css";
 import { ExploreTestShell } from "@/components/tests/ExploreTestShell";
@@ -54,9 +55,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: "Guide unavailable",
       robots: { index: false, follow: false },
     };
-  return buildPageMetadata({
+  const pathname = resultPath(locale, slug, result.id);
+  const metadata = buildPageMetadata({
     locale,
-    pathname: resultPath(locale, slug, result.id),
+    pathname,
     title: `${result.title[locale]} · ${quiz.seo.topic[locale]}`,
     description: portraitDescription(result, locale),
     imagePath: contentImagePath(quiz, locale, result.id),
@@ -66,6 +68,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       xDefault: resultPath("en", slug, result.id),
     },
   });
+  return resultSearchMetadata(pathname, metadata);
 }
 
 async function FunResultGuideContent({ params }: Props) {

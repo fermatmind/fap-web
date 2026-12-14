@@ -1,3 +1,5 @@
+import { expectGuideLanguages } from "./guideLanguageAssertions";
+import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import { prepareQuestionnaireResultReadings } from "@/lib/questionnaires/result-content/readings";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
@@ -114,8 +116,8 @@ describe("T016 independent two-role meaningfulness reflection", () => {
           expect(dom.querySelector("h1")?.textContent).toBe(publicProfile.title[locale]);
           for (const section of profile.sections) for (const paragraph of section.paragraphs) expect(dom.textContent).toContain(paragraph[locale]);
           expect(meta.title).toBe(publicProfile.seo!.title[locale]); expect(meta.description).toBe(publicProfile.seo!.description[locale]);
-          expect(meta.alternates?.canonical).toBe(`https://fermatmind.com${publicPath}`); expect(meta.alternates?.languages).toMatchObject({ en: `https://fermatmind.com/en/tests/explore/love-languages/results/${profile.id}`, "zh-CN": `https://fermatmind.com/zh/tests/explore/love-languages/results/${profile.id}` });
-          expect(maps.some(e => e.loc === `https://fermatmind.com${publicPath}`)).toBe(true); expect(isMissingFunRoute(publicPath)).toBe(false);
+          expect(meta.alternates?.canonical).toBe(`https://fermatmind.com${publicPath}`); expectGuideLanguages(meta, { en: `https://fermatmind.com/en/tests/explore/love-languages/results/${profile.id}`, "zh-CN": `https://fermatmind.com/zh/tests/explore/love-languages/results/${profile.id}` });
+          expect(maps.some(e => e.loc === `https://fermatmind.com${publicPath}`)).toBe(!isExcludedResult(publicPath)); expect(isMissingFunRoute(publicPath)).toBe(false);
           expect(rendered).not.toContain("data-affection-facet"); if (locale === "en") expect(dom.textContent).not.toMatch(/\p{Script=Han}/u);
         }
       }

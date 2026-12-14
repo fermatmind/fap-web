@@ -1,3 +1,5 @@
+import { expectGuideLanguages } from "./guideLanguageAssertions";
+import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import { readFileSync } from "node:fs";
 import { describe, expect, it, vi } from "vitest";
 import { renderToStaticMarkup } from "react-dom/server";
@@ -53,9 +55,9 @@ describe("Result-specific bilingual search assets for the four early complete qu
           expect(metadata.alternates?.canonical).toBe(`https://fermatmind.com${path}`);
           const combination = profile.id.startsWith("tied-");
           if (combination) expect(metadata.alternates?.languages).toBeUndefined();
-          else expect(metadata.alternates?.languages).toMatchObject({ en: `https://fermatmind.com${questionnaireGuidePath("en", slug, profile.id)}`, "zh-CN": `https://fermatmind.com${questionnaireGuidePath("zh", slug, profile.id)}` });
+          else expectGuideLanguages(metadata, { en: `https://fermatmind.com${questionnaireGuidePath("en", slug, profile.id)}`, "zh-CN": `https://fermatmind.com${questionnaireGuidePath("zh", slug, profile.id)}` });
 
-          expect(maps.some(e => e.loc === `https://fermatmind.com${path}`)).toBe(!combination);
+          expect(maps.some(e => e.loc === `https://fermatmind.com${path}`)).toBe((!combination) && !isExcludedResult(path));
           const title = dom.querySelector("h1")!;
           expect(title.textContent).toBe(profile.title[locale]);
           const lead = title.nextElementSibling;

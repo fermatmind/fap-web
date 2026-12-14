@@ -1,3 +1,5 @@
+import { expectGuideLanguages } from "./guideLanguageAssertions";
+import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { describe, expect, it, vi } from "vitest";
@@ -117,9 +119,9 @@ describe("Original parenting responses: two means and four complete framework gu
         for (const profile of quiz.profiles) {
           const publicPath = `${path}/results/${profile.id}`, args = { params: Promise.resolve({ locale, slug: quiz.slug, profile: profile.id }) }, m = await guide.generateMetadata(args);
           dom.innerHTML = renderToStaticMarkup(await guide.default(args)); expect(dom.querySelector("h1")?.textContent).toBe(profile.title[locale]); expect(m.title).toBe(profile.seo!.title[locale]); expect(m.description).toBe(profile.seo!.description[locale]); expect(m.alternates?.canonical).toBe(`https://fermatmind.com${publicPath}`);
-          expect(m.alternates?.languages).toMatchObject({ en: `https://fermatmind.com/en/tests/explore/parenting-style/results/${profile.id}`, "zh-CN": `https://fermatmind.com/zh/tests/explore/parenting-style/results/${profile.id}` });
+          expectGuideLanguages(m, { en: `https://fermatmind.com/en/tests/explore/parenting-style/results/${profile.id}`, "zh-CN": `https://fermatmind.com/zh/tests/explore/parenting-style/results/${profile.id}` });
           for (const section of profile.sections) expect(dom.textContent).toContain(section.paragraphs[0][locale]);
-          expect(maps.some(e => e.loc === `https://fermatmind.com${publicPath}`)).toBe(true); expect(dom.querySelector("[data-parenting-practices-mean]")).toBeNull(); if (locale === "en") expect(dom.textContent).not.toMatch(/\p{Script=Han}/u);
+          expect(maps.some(e => e.loc === `https://fermatmind.com${publicPath}`)).toBe(!isExcludedResult(publicPath)); expect(dom.querySelector("[data-parenting-practices-mean]")).toBeNull(); if (locale === "en") expect(dom.textContent).not.toMatch(/\p{Script=Han}/u);
         }
       }
     } finally { vi.unstubAllEnvs(); vi.resetModules(); }

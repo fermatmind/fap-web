@@ -1,3 +1,4 @@
+import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
@@ -83,7 +84,7 @@ describe("T094 closed source projection and full public readings", () => {
         expect(metadata.title).toBe(quiz.seoTitle[locale]); expect(metadata.description).toBe(quiz.description[locale]); expect(metadata.alternates?.canonical).toBe(`https://fermatmind.com${path}`); expect(dom.textContent).toContain(quiz.instructions![locale]); expect(renderToStaticMarkup(<MoreTests locale={locale} />)).toContain(`href="${path}"`);
         const method = dom.querySelector('[aria-labelledby="questionnaire-method"]'); expect(method?.querySelectorAll("p")).toHaveLength(3); expect(method?.querySelectorAll("h3")).toHaveLength(3); for (const s of quiz.guide.filter(s => methodIds.includes(s.id))) for (const t of s.paragraphs) expect(method?.textContent).toContain(t[locale]);
         for (const p of quiz.profiles) { const native = `${path}/results/${p.id}`, gp = { params: Promise.resolve({ locale, slug: quiz.slug, profile: p.id }) }, own = document.createElement("div"); own.innerHTML = renderToStaticMarkup(await guide.default(gp)); const gm = await guide.generateMetadata(gp);
-          expect(own.querySelector("h1")?.textContent).toBe(p.title[locale]); for (const s of p.sections) for (const t of s.paragraphs) expect(own.textContent).toContain(t[locale]); expect(gm.title).toBe(p.seo!.title[locale]); expect(gm.description).toBe(p.seo!.description[locale]); expect(gm.alternates?.canonical).toBe(`https://fermatmind.com${native}`); expect(maps.some(e => e.loc === `https://fermatmind.com${native}`)).toBe(true); expect(own.querySelector("[data-mini-friction-score]")).toBeNull();
+          expect(own.querySelector("h1")?.textContent).toBe(p.title[locale]); for (const s of p.sections) for (const t of s.paragraphs) expect(own.textContent).toContain(t[locale]); expect(gm.title).toBe(p.seo!.title[locale]); expect(gm.description).toBe(p.seo!.description[locale]); expect(gm.alternates?.canonical).toBe(`https://fermatmind.com${native}`); expect(maps.some(e => e.loc === `https://fermatmind.com${native}`)).toBe(!isExcludedResult(native)); expect(own.querySelector("[data-mini-friction-score]")).toBeNull();
         }
       }
     } finally { vi.unstubAllEnvs(); vi.resetModules(); }

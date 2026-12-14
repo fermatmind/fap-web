@@ -1,3 +1,5 @@
+import { expectGuideLanguages } from "./guideLanguageAssertions";
+import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
@@ -115,8 +117,8 @@ describe("original mini-program Love Personality complete web edition", () => {
         expect(dom.querySelector("h1")?.textContent).toBe(profile.title[locale]);for(const section of profile.sections)for(const text of section.paragraphs)expect(dom.textContent).toContain(text[locale]);
         expect(metadata.title).toBe(profile.seo!.title[locale]);expect(metadata.description).toBe(profile.seo!.description[locale]);expect(metadata.alternates?.canonical).toBe("https://fermatmind.com"+nativeGuide);const combination = /-(tie|tied)$/.test(profile.id);
           if (combination) expect(metadata.alternates?.languages).toBeUndefined();
-          else expect(metadata.alternates?.languages).toMatchObject({en:"https://fermatmind.com"+questionnaireGuidePath("en",quiz.slug,profile.id),"zh-CN":"https://fermatmind.com"+questionnaireGuidePath("zh",quiz.slug,profile.id)});
-          expect(rendered).toContain("application/ld+json");expect(maps.some(v=>v.loc==="https://fermatmind.com"+nativeGuide)).toBe(!combination || (locale === "en" && profile.id === "expression-response-space-tie"));expect(rendered).not.toContain("Raw choice counts for this attempt");if(locale==="en")expect(dom.textContent).not.toMatch(/\p{Script=Han}/u);
+          else expectGuideLanguages(metadata, {en:"https://fermatmind.com"+questionnaireGuidePath("en",quiz.slug,profile.id),"zh-CN":"https://fermatmind.com"+questionnaireGuidePath("zh",quiz.slug,profile.id)});
+          expect(rendered).toContain("application/ld+json");expect(maps.some(v=>v.loc==="https://fermatmind.com"+nativeGuide)).toBe((!combination || (locale === "en" && profile.id === "expression-response-space-tie")) && !isExcludedResult(nativeGuide));expect(rendered).not.toContain("Raw choice counts for this attempt");if(locale==="en")expect(dom.textContent).not.toMatch(/\p{Script=Han}/u);
       }
     }}finally{vi.unstubAllEnvs();vi.resetModules();}
   });

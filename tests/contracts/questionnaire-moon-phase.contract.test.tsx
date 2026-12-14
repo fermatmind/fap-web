@@ -1,3 +1,5 @@
+import { expectGuideLanguages } from "./guideLanguageAssertions";
+import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import { entertainmentGuideProfile } from "@/lib/questionnaires/entertainmentGuideSeo";
 import { prepareQuestionnaireResultReadings } from "@/lib/questionnaires/result-content/readings";
 import { createHash } from "node:crypto";
@@ -144,8 +146,8 @@ describe("T038 original eight-phase ordinary pace preference quiz", () => {
           expect(meta.title).toBe(entertainmentGuideProfile(quiz.slug, locale, profile).seo!.title[locale]);
           expect(meta.description).toBe(entertainmentGuideProfile(quiz.slug, locale, profile).seo!.description[locale]);
           expect(meta.alternates?.canonical).toBe(`https://fermatmind.com${publicPath}`);
-          expect(meta.alternates?.languages).toMatchObject({ en: `https://fermatmind.com/en/tests/explore/moon-phase/results/${profile.id}`, "zh-CN": `https://fermatmind.com/zh/tests/explore/moon-phase/results/${profile.id}` });
-          expect(maps.some(e => e.loc === `https://fermatmind.com${publicPath}`)).toBe(true); expect(isMissingFunRoute(publicPath)).toBe(false);
+          expectGuideLanguages(meta, { en: `https://fermatmind.com/en/tests/explore/moon-phase/results/${profile.id}`, "zh-CN": `https://fermatmind.com/zh/tests/explore/moon-phase/results/${profile.id}` });
+          expect(maps.some(e => e.loc === `https://fermatmind.com${publicPath}`)).toBe(!isExcludedResult(publicPath)); expect(isMissingFunRoute(publicPath)).toBe(false);
           expect(rendered).not.toContain("data-archetype-count"); if (locale === "en") expect(dom.textContent).not.toMatch(/\p{Script=Han}/u);
         }
       }

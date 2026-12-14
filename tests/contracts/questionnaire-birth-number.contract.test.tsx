@@ -1,3 +1,5 @@
+import { expectGuideLanguages } from "./guideLanguageAssertions";
+import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { act, fireEvent, render, screen } from "@testing-library/react";
@@ -228,12 +230,12 @@ describe("one birthday calculator, two rules and twelve shared original guides",
           for (const section of profile.sections) expect(dom.textContent).toContain(section.paragraphs[0][locale]);
           expect(metadata.title).toBe(profile.seo.title[locale]); expect(metadata.description).toBe(profile.seo.description[locale]);
           expect(metadata.alternates?.canonical).toBe(`https://fermatmind.com${path}/results/${profile.id}`);
-          expect(metadata.alternates?.languages).toMatchObject({ en: `https://fermatmind.com/en/tests/explore/${quiz.slug}/results/${profile.id}`, "zh-CN": `https://fermatmind.com/zh/tests/explore/${quiz.slug}/results/${profile.id}` });
-          expect(maps.some(item => item.loc === `https://fermatmind.com${path}/results/${profile.id}`)).toBe(true);
+          expectGuideLanguages(metadata, { en: `https://fermatmind.com/en/tests/explore/${quiz.slug}/results/${profile.id}`, "zh-CN": `https://fermatmind.com/zh/tests/explore/${quiz.slug}/results/${profile.id}` });
+          expect(maps.some(item => item.loc === `https://fermatmind.com${path}/results/${profile.id}`)).toBe(!isExcludedResult(`${path}/results/${profile.id}`));
           expect(dom.querySelectorAll("input,textarea,[data-birth-number-trace]")).toHaveLength(0);
         }
       }
-      expect(maps.filter(item => item.loc.includes("/life-path-number"))).toHaveLength(26);
+      expect(maps.filter(item => item.loc.includes("/life-path-number"))).toHaveLength(14);
       expect(maps.some(item => item.loc.includes("/soul-number"))).toBe(false);
     } finally { vi.unstubAllEnvs(); vi.resetModules(); }
   }, 30_000);

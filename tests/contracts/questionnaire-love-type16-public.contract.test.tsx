@@ -1,3 +1,5 @@
+import { expectGuideLanguages } from "./guideLanguageAssertions";
+import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import { readFileSync } from "node:fs";
 import { describe, expect, it, vi } from "vitest";
 import { renderToStaticMarkup } from "react-dom/server";
@@ -26,13 +28,13 @@ describe("T015 original32 four-axis reflection real public/native/SEO callers", 
           const m = await guide.generateMetadata(props); dom.innerHTML = renderToStaticMarkup(await guide.default(props));
           expect(dom.querySelector("h1")?.textContent).toBe(profile.title[locale]); expect(m.title).toBe(profile.seo!.title[locale]); expect(m.description).toBe(profile.seo!.description[locale]);
           expect(m.alternates?.canonical).toBe(`https://fermatmind.com${publicPath}`);
-          expect(m.alternates?.languages).toMatchObject({ en: `https://fermatmind.com/en/tests/explore/love-type-16/results/${profile.id}`, "zh-CN": `https://fermatmind.com/zh/tests/explore/love-type-16/results/${profile.id}`, "x-default": `https://fermatmind.com/en/tests/explore/love-type-16/results/${profile.id}` });
+          expectGuideLanguages(m, { en: `https://fermatmind.com/en/tests/explore/love-type-16/results/${profile.id}`, "zh-CN": `https://fermatmind.com/zh/tests/explore/love-type-16/results/${profile.id}`, "x-default": `https://fermatmind.com/en/tests/explore/love-type-16/results/${profile.id}` });
           for (const s of profile.sections) for (const p of s.paragraphs) expect(dom.querySelector(`#report-${s.id}`)?.textContent).toContain(p[locale]);
           expect(dom.querySelector("[data-love-axis]")).toBeNull(); expect(dom.querySelector(`a[href='${path}#take-test']`)).not.toBeNull();
-          expect(maps.filter(e => e.loc === `https://fermatmind.com${publicPath}`)).toHaveLength(1); if (locale === "en") expect(dom.textContent).not.toMatch(/\p{Script=Han}/u); pages++;
+          expect(maps.filter(e => e.loc === `https://fermatmind.com${publicPath}`)).toHaveLength(!isExcludedResult(publicPath) ? 1 : 0); if (locale === "en") expect(dom.textContent).not.toMatch(/\p{Script=Han}/u); pages++;
         }
       }
-      expect(pages).toBe(34); expect(maps.filter(e => e.loc.includes("/tests/explore/love-type-16"))).toHaveLength(34);
+      expect(pages).toBe(34); expect(maps.filter(e => e.loc.includes("/tests/explore/love-type-16"))).toHaveLength(15);
     } finally { vi.unstubAllEnvs(); vi.resetModules(); }
   });
   it("rejects unknown public result identities instead of projecting an arbitrary private type", async () => {

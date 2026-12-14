@@ -1,3 +1,5 @@
+import { expectGuideLanguages } from "./guideLanguageAssertions";
+import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { describe, expect, it, vi } from "vitest";
@@ -80,7 +82,7 @@ describe("original12 everyday mix-up choices and six complete guides", () => {
           const props = { params: Promise.resolve({ locale: l, slug: quiz.slug, profile: p.id }) }, path2 = `${path}/results/${p.id}`, html = renderToStaticMarkup(await guide.default(props)), meta = await guide.generateMetadata(props), dom = document.createElement("div"); dom.innerHTML = html;
           expect(dom.querySelector("h1")?.textContent).toBe(p.title[l]); expect(meta.title).toBe(p.seo!.title[l]); expect(meta.description).toBe(p.seo!.description[l]);
           for (const s of p.sections) { expect(dom.querySelector(`#report-${s.id} h2`)?.textContent).toBe(s.title[l]); for (const t of s.paragraphs) expect(dom.textContent).toContain(t[l]); }
-          expect(meta.alternates?.canonical).toBe(`https://fermatmind.com${path2}`); expect(meta.alternates?.languages).toMatchObject({ en: `https://fermatmind.com/en/tests/explore/${quiz.slug}/results/${p.id}`, "zh-CN": `https://fermatmind.com/zh/tests/explore/${quiz.slug}/results/${p.id}` }); expect(maps.some(e => e.loc === `https://fermatmind.com${path2}`)).toBe(true); expect(html).not.toContain("data-archetype-count");
+          expect(meta.alternates?.canonical).toBe(`https://fermatmind.com${path2}`); expectGuideLanguages(meta, { en: `https://fermatmind.com/en/tests/explore/${quiz.slug}/results/${p.id}`, "zh-CN": `https://fermatmind.com/zh/tests/explore/${quiz.slug}/results/${p.id}` }); expect(maps.some(e => e.loc === `https://fermatmind.com${path2}`)).toBe(!isExcludedResult(path2)); expect(html).not.toContain("data-archetype-count");
         }
       }
     } finally { vi.unstubAllEnvs(); }

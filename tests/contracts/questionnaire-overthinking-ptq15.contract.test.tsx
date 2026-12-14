@@ -1,3 +1,5 @@
+import { expectGuideLanguages } from "./guideLanguageAssertions";
+import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
@@ -138,8 +140,8 @@ describe("T195 original PTQ15: original key, continuous sums and disclosed worki
         expect(renderToStaticMarkup(<MoreTests locale={locale} />)).toContain(`href="${path}"`);
         for (const p of quiz.profiles) {
           const native = `${path}/results/${p.id}`, gp = { params: Promise.resolve({ locale, slug: quiz.slug, profile: p.id }) }, gm = await guide.generateMetadata(gp), body = document.createElement("div"); body.innerHTML = renderToStaticMarkup(await guide.default(gp));
-          expect(gm.title).toBe(p.seo!.title[locale]); expect(gm.description).toBe(p.seo!.description[locale]); expect(gm.alternates?.canonical).toBe(`https://fermatmind.com${native}`); expect(gm.alternates?.languages?.en).toBe(`https://fermatmind.com/en/tests/explore/${quiz.slug}/results/${p.id}`);
-          expect(maps.some(e => e.loc === `https://fermatmind.com${native}`)).toBe(true); expect(body.querySelector("h1")?.textContent).toBe(p.title[locale]); for (const s of p.sections) for (const t of s.paragraphs) expect(body.textContent).toContain(t[locale]); expect(body.querySelector("[data-ptq15-result]")).toBeNull(); const credit = body.querySelector("[data-ptq15-source]")!; expect(credit).not.toBeNull(); for (const t of quiz.guide.find(section => section.id === "source")!.paragraphs) expect(credit.textContent).toContain(t[locale]);
+          expect(gm.title).toBe(p.seo!.title[locale]); expect(gm.description).toBe(p.seo!.description[locale]); expect(gm.alternates?.canonical).toBe(`https://fermatmind.com${native}`); expectGuideLanguages(gm, { en: `https://fermatmind.com/en/tests/explore/${quiz.slug}/results/${p.id}`, "zh-CN": `https://fermatmind.com/zh/tests/explore/${quiz.slug}/results/${p.id}` });
+          expect(maps.some(e => e.loc === `https://fermatmind.com${native}`)).toBe(!isExcludedResult(native)); expect(body.querySelector("h1")?.textContent).toBe(p.title[locale]); for (const s of p.sections) for (const t of s.paragraphs) expect(body.textContent).toContain(t[locale]); expect(body.querySelector("[data-ptq15-result]")).toBeNull(); const credit = body.querySelector("[data-ptq15-source]")!; expect(credit).not.toBeNull(); for (const t of quiz.guide.find(section => section.id === "source")!.paragraphs) expect(credit.textContent).toContain(t[locale]);
         }
       }
     } finally { vi.unstubAllEnvs(); vi.resetModules(); }

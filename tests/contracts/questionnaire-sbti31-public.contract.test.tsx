@@ -1,3 +1,4 @@
+import { expectGuideLanguages } from "./guideLanguageAssertions";
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it, vi } from "vitest";
 import data from "@/lib/questionnaires/data/sbti-test.json";
@@ -29,14 +30,14 @@ describe("SBTI31 complete bilingual public pages", () => {
           dom.innerHTML = renderToStaticMarkup(await guide.default(gargs));
           expect(gm.title).toBe(profile.seo.title[locale]);
           expect(gm.alternates?.canonical).toBe(`https://fermatmind.com${path}/results/${profile.id}`);
-          expect(gm.alternates?.languages).toMatchObject({ en: `https://fermatmind.com/en/tests/explore/sbti-test/results/${profile.id}`, "zh-CN": `https://fermatmind.com/zh/tests/explore/sbti-test/results/${profile.id}` });
+          expectGuideLanguages(gm, { en: `https://fermatmind.com/en/tests/explore/sbti-test/results/${profile.id}`, "zh-CN": `https://fermatmind.com/zh/tests/explore/sbti-test/results/${profile.id}` });
           for (const section of profile.sections) for (const p of section.paragraphs) expect(dom.textContent).toContain(p[locale]);
           expect(dom.querySelector('[data-sbti31-result]')).toBeNull();
           expect(dom.querySelector(`a[href='${path}#take-test']`)).not.toBeNull();
           if (locale === "en") expect(dom.textContent).not.toMatch(/\p{Script=Han}/u);
         }
       }
-      expect(maps.filter(row => row.loc.includes('/tests/explore/sbti-test'))).toHaveLength(52);
+      expect(maps.filter(row => row.loc.includes('/tests/explore/sbti-test'))).toHaveLength(22);
     } finally { vi.unstubAllEnvs(); }
   });
 });

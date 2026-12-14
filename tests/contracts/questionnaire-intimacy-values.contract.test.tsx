@@ -1,3 +1,5 @@
+import { expectGuideLanguages } from "./guideLanguageAssertions";
+import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { renderToStaticMarkup } from "react-dom/server";
@@ -123,10 +125,10 @@ describe("Original intimacy priorities: importance without a type or partner ass
           dom.innerHTML = renderToStaticMarkup(await guide.default(args)); const metadata = await guide.generateMetadata(args);
           expect(metadata.title).toBe(p.seo!.title[locale]);
           expect(metadata.alternates?.canonical).toBe(`https://fermatmind.com${url}`);
-          expect(metadata.alternates?.languages).toMatchObject({ en: `https://fermatmind.com/en/tests/explore/${quiz.slug}/results/${p.id}`, "zh-CN": `https://fermatmind.com/zh/tests/explore/${quiz.slug}/results/${p.id}` });
+          expectGuideLanguages(metadata, { en: `https://fermatmind.com/en/tests/explore/${quiz.slug}/results/${p.id}`, "zh-CN": `https://fermatmind.com/zh/tests/explore/${quiz.slug}/results/${p.id}` });
           for (const s of p.sections) for (const text of s.paragraphs) expect(dom.textContent).toContain(text[locale]);
           expect(dom.querySelector("[data-intimacy-values-mean]")).toBeNull();
-          expect(maps.filter(x => x.loc === `https://fermatmind.com${url}`)).toHaveLength(1);
+          expect(maps.filter(x => x.loc === `https://fermatmind.com${url}`)).toHaveLength(isExcludedResult(url) ? 0 : 1);
         }
         expect(maps.filter(x => x.loc === `https://fermatmind.com${path}`)).toHaveLength(1);
       }
