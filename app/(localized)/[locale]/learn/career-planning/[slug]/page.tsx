@@ -1,3 +1,4 @@
+import { careerGuideLayout } from "@/components/encyclopedia/CareerGuideLayout";
 import { EncyclopediaPage, encyclopediaMetadata } from "@/components/encyclopedia/EncyclopediaPage";
 import { publishedCareerPlanningGuides } from "@/lib/encyclopedia/registry";
 
@@ -16,5 +17,5 @@ export async function generateMetadata({ params }: Props) {
 
 export default async function Page({ params }: Props) {
   const { locale, slug } = await params;
-  return <EncyclopediaPage locale={locale} suffix={"/learn/career-planning/" + slug} />;
+  return <EncyclopediaPage careerLayout={careerGuideLayout} locale={locale} suffix={"/learn/career-planning/" + slug} />;
 }

@@ -1,4 +1,6 @@
 import { resultSearchMetadata } from "@/lib/seo/resultSearchPolicy";
+import { ResourceGuide } from "@/components/questionnaires/ResourceGuide";
+import { usesEditorialGuide } from "@/lib/questionnaires/editorialGuides";
 import { ArchiveGuideShare } from "@/components/questionnaires/ArchiveQuestionnaireExperience";
 import styles from "./StoryResultGuide.module.css";
 import { ExploreTestShell } from "@/components/tests/ExploreTestShell";
@@ -88,9 +90,8 @@ async function FunResultGuideContent({ params }: Props) {
   const narrative = quiz.slug === "story-ending";
   const others = quiz.results.filter((other) => other.id !== result.id);
   const examples = portraitRuleExample(quiz, result.id);
-  return (
-    <main className={styles.page} data-story-guide={quiz.mechanism}>
-      <Container className={styles.container}>
+  const weekend = slug === "weekend-pace";
+  const navigation = <>
         <JsonLd
           id="fun-guide-breadcrumb"
           data={buildBreadcrumbJsonLd([
@@ -125,46 +126,9 @@ async function FunResultGuideContent({ params }: Props) {
             {quiz.seo.topic[locale]}
           </Link>
         </nav>
-        <header className={styles.hero}>
-        <p className={styles.eyebrow}>
-          {zh
-            ? (quiz.mechanism === "branch" ? "故事结局 · 完整公开指南" : "原创画像 · 完整公开指南")
-            : (quiz.mechanism === "branch" ? "Story ending · Complete public guide" : "Original portrait · Complete public guide")}
-        </p>
-        <h1 className={styles.title}>
-          {result.title[locale]}
-        </h1>
-        {changan && <Image className="mx-auto mb-5 w-full max-w-64 rounded-lg" src={changanPortraitPath(result.id)} width={720} height={720} unoptimized alt={zh ? `${result.title.zh}的原创动漫画像` : `Original illustrated portrait of ${result.title.en}`} />}
-        <p id="meaning" className={styles.meaning}>{result.summary[locale]}</p>
-        <p className={styles.context}>
-          {zh ? "公开结果解读，不含任何人的私人答卷。" : "A public result guide, without anyone’s private answers."}
-        </p>
-        <Link
-          prefetch={false}
-          className={styles.entry}
-          href={`${entry}#play`}
-        >
-          {zh ? "免费体验本测试" : "Try this quiz for free"}
-        </Link>
-        </header>
-        <nav
-          aria-label={zh ? "本页内容" : "On this page"}
-          className={styles.navigation}
-        >
-          {[
-            ["meaning", zh ? "画像含义" : "Meaning"],
-            ["strength", zh ? "优势与取舍" : "Strength & tradeoff"],
-            ["experiment", zh ? "小行动" : "Try it"],
-            ["comparison", zh ? "与其他画像比较" : "Compare portraits"],
-            ["rules", zh ? "产生规则" : "Choice rules"],
-            ["faq", zh ? "常见问题" : "FAQ"],
-          ].map(([id, label]) => (
-            <a key={id} className="min-h-11 py-2 underline" href={`#${id}`}>
-              {label}
-            </a>
-          ))}
-        </nav>
-        <article className={styles.reading}>
+  </>;
+  const body = <>
+        <article className={weekend ? undefined : styles.reading}>
           {changan && result.history && <section>
             <h2 className="mb-3 text-2xl font-semibold">{zh ? "史料与作品" : "Historical source"}</h2>
             <p>{result.history.note[locale]} <a className="underline" href={result.history.url}>{result.history.label[locale]} ↗</a></p>
@@ -340,6 +304,74 @@ async function FunResultGuideContent({ params }: Props) {
           {zh ? "内容与规则版本" : "Content and rules version"} {quiz.version} ·{" "}
           <time dateTime={quiz.updated}>{quiz.updated}</time>
         </p>
+  </>;
+  if (weekend) return (
+    <ResourceGuide locale={locale} title={result.title[locale]} name={quiz.seo.topic[locale]} entry={entry}
+      navigation={navigation}
+      category={quiz.mechanism === "branch"
+        ? (zh ? "故事结局 · 完整公开指南" : "Story ending · Complete public guide")
+        : (zh ? "原创画像 · 完整公开指南" : "Original portrait · Complete public guide")}
+      sections={[
+        ["meaning", zh ? "画像含义" : "Meaning"],
+        ["example", zh ? "一个具体情境" : "A concrete example"],
+        ["strength", zh ? "这种选择带来的好处" : "What this choice can bring"],
+        ["tradeoff", zh ? "也要留意的取舍" : "The tradeoff to notice"],
+        ["experiment", zh ? "一次可选的小尝试" : "One optional small experiment"],
+        ["comparison", zh ? "与其他画像比较" : "Compare portraits"],
+        ["rules", zh ? "产生规则" : "Choice rules"],
+        ["faq", zh ? "常见问题" : "FAQ"],
+      ]}
+      related={others.map(other => ({ href: resultPath(locale, slug, other.id), title: other.title[locale] }))}>
+      <p id="meaning" className="scroll-mt-24">{result.summary[locale]}</p>
+      <p>{zh ? "公开结果解读，不含任何人的私人答卷。" : "A public result guide, without anyone’s private answers."}</p>
+      <Link prefetch={false} className="guide-action" href={`${entry}#play`}>{zh ? "免费体验本测试" : "Try this quiz for free"}</Link>
+      <div data-story-guide={quiz.mechanism}>{body}</div>
+    </ResourceGuide>
+  );
+  return (
+    <main className={styles.page} data-story-guide={quiz.mechanism}>
+      <Container className={styles.container}>
+        {navigation}
+        <header className={styles.hero}>
+        <p className={styles.eyebrow}>
+          {zh
+            ? (quiz.mechanism === "branch" ? "故事结局 · 完整公开指南" : "原创画像 · 完整公开指南")
+            : (quiz.mechanism === "branch" ? "Story ending · Complete public guide" : "Original portrait · Complete public guide")}
+        </p>
+        <h1 className={styles.title}>
+          {result.title[locale]}
+        </h1>
+        {changan && <Image className="mx-auto mb-5 w-full max-w-64 rounded-lg" src={changanPortraitPath(result.id)} width={720} height={720} unoptimized alt={zh ? `${result.title.zh}的原创动漫画像` : `Original illustrated portrait of ${result.title.en}`} />}
+        <p id="meaning" className={styles.meaning}>{result.summary[locale]}</p>
+        <p className={styles.context}>
+          {zh ? "公开结果解读，不含任何人的私人答卷。" : "A public result guide, without anyone’s private answers."}
+        </p>
+        <Link
+          prefetch={false}
+          className={styles.entry}
+          href={`${entry}#play`}
+        >
+          {zh ? "免费体验本测试" : "Try this quiz for free"}
+        </Link>
+        </header>
+        <nav
+          aria-label={zh ? "本页内容" : "On this page"}
+          className={styles.navigation}
+        >
+          {[
+            ["meaning", zh ? "画像含义" : "Meaning"],
+            ["strength", zh ? "优势与取舍" : "Strength & tradeoff"],
+            ["experiment", zh ? "小行动" : "Try it"],
+            ["comparison", zh ? "与其他画像比较" : "Compare portraits"],
+            ["rules", zh ? "产生规则" : "Choice rules"],
+            ["faq", zh ? "常见问题" : "FAQ"],
+          ].map(([id, label]) => (
+            <a key={id} className="min-h-11 py-2 underline" href={`#${id}`}>
+              {label}
+            </a>
+          ))}
+        </nav>
+        {body}
       </Container>
     </main>
   );
@@ -347,10 +379,7 @@ async function FunResultGuideContent({ params }: Props) {
 
 export default async function FunResultGuide(props: Props) {
   const { slug, portrait, locale } = await props.params;
-  return (
-    <ExploreTestShell guide>
-      {await FunResultGuideContent(props)}
-      <ArchiveGuideShare slug={slug} id={portrait} locale={resolveLocale(locale)} story />
-    </ExploreTestShell>
-  );
+  const content = <>{await FunResultGuideContent(props)}
+      <ArchiveGuideShare slug={slug} id={portrait} locale={resolveLocale(locale)} story /></>;
+  return slug === "weekend-pace" || usesEditorialGuide(locale, slug, portrait) ? content : <ExploreTestShell guide>{content}</ExploreTestShell>;
 }

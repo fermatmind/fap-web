@@ -1,6 +1,6 @@
 import { liveArticles } from "@/lib/sevenSinsLocal/article";
 import { LanguageButton } from "./Languages";
-import type { Lang } from "@/lib/sevenSinsLocal/registry";
+import { guides, type Lang } from "@/lib/sevenSinsLocal/registry";
 import Link from "next/link";
 import { languageLinks } from "@/lib/sevenSinsLocal/alternates";
 import s from "./local.module.css";
@@ -13,19 +13,22 @@ export async function Shell({
   suffix: string;
   children: React.ReactNode;
 }) {
-  return (
-    <div className={s.shell}>
-      <header>
+  const header = <header>
         <Link prefetch={false} href="/en" lang="en">
           FermatMind
         </Link>
         {suffix ? <LanguageButton lang={lang} /> : <span>VII / VII</span>}
-      </header>
-      {children}
-      {languageLinks(lang, suffix, suffix ? await liveArticles() : [])}
-      <footer data-site-footer>© FermatMind</footer>
-    </div>
-  );
+      </header>;
+  const footer = <>
+    {languageLinks(lang, suffix, suffix ? await liveArticles() : [])}
+    <footer data-site-footer>© FermatMind</footer>
+  </>;
+  if (guides.includes(suffix)) return <>
+    <div className={s.shell}>{header}</div>
+    {children}
+    <div className={s.shell}>{footer}</div>
+  </>;
+  return <div className={s.shell}>{header}{children}{footer}</div>;
 }
 export function Schema({ value }: { value: unknown }) {
   return (

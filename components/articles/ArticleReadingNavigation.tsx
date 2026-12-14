@@ -6,11 +6,11 @@ import { articleEditorialCopy } from "./articleEditorialCopy";
 
 export type ArticleHeading = { id: string; level: number; text: string };
 
-export function ArticleReadingNavigation({ headings, locale }: { headings: ArticleHeading[]; locale: DisplayLocale }) {
+export function ArticleReadingNavigation({ headings, locale, tocLabel }: { headings: ArticleHeading[]; locale: DisplayLocale; tocLabel?: string }) {
   const nav = useRef<HTMLElement>(null);
   const progress = useRef<HTMLDivElement>(null);
   const sections = headings.filter(({ level }) => level === 2);
-  const label = articleEditorialCopy[locale].toc;
+  const label = tocLabel ?? articleEditorialCopy[locale].toc;
 
   useEffect(() => {
     const body = document.querySelector("[data-testid='article-detail-content']");

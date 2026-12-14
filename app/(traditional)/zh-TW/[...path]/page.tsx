@@ -1,3 +1,4 @@
+import { ResourceGuide } from "@/components/questionnaires/ResourceGuide";
 import { PortfolioFlagshipLanding, hasPortfolioFlagship } from "@/components/tests/PortfolioFlagshipLanding";
 import { preparePortfolioLanding } from "@/components/tests/PortfolioLandingPreview";
 import { hasPortfolioLanding } from "@/lib/entertainment/portfolioLanding";
@@ -155,7 +156,22 @@ export default async function TraditionalPage(props: Props) {
   const { traditionalQuiz: quiz, traditionalUi: ui } = await import("@/lib/i18n/zh-TW/chiikawa");
   if (path.endsWith("/take")) return <ChiikawaTake />;
   const profile = quiz.profiles.find(profile => path === `${entry}/results/${profile.id}`);
-  if (profile) return <Container as="main" className="space-y-6 py-10"><Languages path={path} /><p>{ui.public["zh-TW"]}</p><ChiikawaReading profile={profile} level={1} /><PublicGuideShare url={canonicalUrl(path)} locale="zh-TW" /><Link href={entry} className="inline-block min-h-11 py-2 underline">{ui.return["zh-TW"]}</Link><Link href={`${entry}/take`} className="ml-5 inline-block min-h-11 py-2 underline">{ui.start["zh-TW"]}</Link></Container>;
+  if (profile) {
+    const guideTitle = (item: typeof profile) =>
+      ui.chiikawaGuideSeo[item.id as keyof typeof ui.chiikawaGuideSeo]?.title["zh-TW"] ?? item.title["zh-TW"];
+    return <ResourceGuide locale="zh-TW" title={guideTitle(profile)} entry={entry} name={quiz.title["zh-TW"]}
+      navigation={<Languages path={path} />} category="完整公開指南"
+      sections={profile.sections.map(section => ["character-" + section.id, section.title["zh-TW"]])}
+      related={quiz.profiles.filter(item => item.id !== profile.id).map(item => ({
+        href: `${entry}/results/${item.id}`, title: guideTitle(item),
+      }))}>
+      <p>{ui.public["zh-TW"]}</p>
+      <ChiikawaReading profile={profile} level={1} />
+      <PublicGuideShare url={canonicalUrl(path)} locale="zh-TW" />
+      <Link href={entry} className="inline-block min-h-11 py-2 underline">{ui.return["zh-TW"]}</Link>
+      <Link href={`${entry}/take`} className="ml-5 inline-block min-h-11 py-2 underline">{ui.start["zh-TW"]}</Link>
+    </ResourceGuide>;
+  }
   if (path !== entry) return <Container as="main" className="py-10"><TraditionalPilotTests /></Container>;
   return landing(<CharacterQuizLanding quiz={quiz} slug="chiikawa" locale="zh-TW" />);
 }

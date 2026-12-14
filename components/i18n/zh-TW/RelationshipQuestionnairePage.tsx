@@ -1,3 +1,4 @@
+import { EditorialGuide, GuideLinks } from "@/components/questionnaires/EditorialGuide";
 import { PublicGuideShare } from "@/components/questionnaires/PublicGuideShare";
 import { isModeABatchThree } from "@/lib/entertainment/modeABatchThree";
 import { ExploreTestIntro } from "@/components/tests/ExploreTestIntro";
@@ -55,16 +56,18 @@ export async function RelationshipQuestionnairePage({ path }: { path: string }) 
   </nav>;
   const start = <Link href={`${entry}/take`} className="inline-block min-h-11 rounded-full bg-slate-900 px-7 py-3 font-semibold text-white">開始免費測驗</Link>;
 
-  if (profile) return <Container as="main" className="space-y-6 py-10">
-    {languages}
-    <h1 className="text-3xl font-bold sm:text-4xl">{profile.title.zh}</h1>
+  if (profile) return <EditorialGuide locale="zh-TW" title={profile.title.zh} entry={entry}
+    quizTitle={quiz.title.zh} guideLabel="公開閱讀指南" navigation={languages} sections={profile.sections}
+    related={<GuideLinks heading="其他公開結果指南" items={quiz.profiles.filter(p => p.id !== profile.id).map(p => ({
+      href: questionnaireGuidePath("zh-TW", quiz.slug, p.id), title: p.title.zh,
+    }))} />}>
     {isModeABatchThree(quiz.slug) && <PublicGuideShare url={CANONICAL_SITE_URL + questionnaireGuidePath("zh-TW", quiz.slug, profile.id)} locale="zh-TW" />}
     <p>公開閱讀指南，個人作答與分數只會顯示在本次測驗結果。</p>
-    <QuestionnaireResultReading quizSlug={quiz.slug} profile={profile} locale="zh" traditional headingLevel={2} />
+    <QuestionnaireResultReading navigation={false} quizSlug={quiz.slug} profile={profile} locale="zh" traditional headingLevel={2} />
     <div className="flex flex-wrap gap-5">
       <Link href={entry} className="min-h-11 py-2 underline">返回測驗介紹</Link>{start}
     </div>
-  </Container>;
+  </EditorialGuide>;
 
   return <main className="bg-slate-50 text-slate-950 [overflow-wrap:anywhere]"><Container className="max-w-3xl space-y-8">
     {languages}

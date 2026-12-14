@@ -1,3 +1,4 @@
+import { withSinsArt } from "@/components/articles/SinsArticle";
 import {
   Children,
   isValidElement,
@@ -58,7 +59,7 @@ export function Article({
             {u[0]} {lang === "ar" ? "←" : "→"}
           </a>
         </aside>
-        {body}
+        {withSinsArt(body, "seven-deadly-sins-and-seven-virtues", lang)}
         <a className={s.start} href={"/" + lang + test}>
           {u[0]} {lang === "ar" ? "←" : "→"}
         </a>

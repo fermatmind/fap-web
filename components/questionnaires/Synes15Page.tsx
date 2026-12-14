@@ -1,3 +1,4 @@
+import { EditorialGuide, GuideLinks } from "./EditorialGuide";
 import { QuestionnaireTakeEntry } from "./QuestionnaireTakeEntry";
 import { ExploreTestIntro } from "@/components/tests/ExploreTestIntro";
 import Link from "next/link";
@@ -41,16 +42,21 @@ export function Synes15Page({ quiz, locale , take = false }: { quiz: Synes15Ques
 }
 export function Synes15GuidePage({ quiz, profile, locale }: { quiz: Synes15Questionnaire; profile: QuestionnaireProfile; locale: Locale }) {
   const zh = locale === "zh", entry = questionnairePath(locale, quiz.slug), path = questionnaireGuidePath(locale, quiz.slug, profile.id);
-  return <main className="bg-slate-50 py-10 text-slate-950 [overflow-wrap:anywhere]"><Container className="max-w-3xl">
+  const reading = prepareResultProfile(quiz.slug, profile);
+  return <EditorialGuide
+    locale={locale} title={profile.title[locale]} entry={entry} quizTitle={quiz.title[locale]}
+    guideLabel={zh ? "原创完整公开读法 · 无诊断切点" : "Original full public reading · No diagnostic cutoff"} sections={reading.sections} prefix={`public-${profile.id}`}
+    schema={<>
     <JsonLd id="synes15-guide-breadcrumb" data={buildBreadcrumbJsonLd([{ name: "FermatMind", path: `/${locale}` }, { name: zh ? "全部测试" : "All tests", path: `/${locale}/tests` }, { name: quiz.title[locale], path: entry }, { name: profile.title[locale], path }])} />
     <JsonLd id="synes15-guide-page" data={buildWebPageJsonLd({ path, title: profile.title[locale], description: profile.summary[locale], locale })} />
-    <nav aria-label={zh ? "面包屑" : "Breadcrumb"} className="mb-6 text-sm"><Link prefetch={false} className="underline" href={entry}>{quiz.title[locale]}</Link></nav>
-    <p className="text-sm font-semibold text-violet-800">{zh ? "原创完整公开读法 · 无诊断切点" : "Original full public reading · No diagnostic cutoff"}</p>
-    <h1 className="mt-3 text-4xl font-semibold leading-tight">{profile.title[locale]}</h1>
+    </>}
+    related={<GuideLinks heading={zh ? "阅读其他部分" : "Read the other parts"} items={quiz.profiles.filter(item => item.id !== profile.id).map(item => ({
+      href: questionnaireGuidePath(locale, quiz.slug, item.id), title: item.title[locale],
+    }))} />}
+  >
     <p className="my-5 leading-8">{zh ? "此指南对所有人相同，不含个人答案或分数，不是个人诊断或临床反馈。" : "This guide is identical for everyone, without personal answers or scores. It is not a personal diagnosis or clinical feedback."}</p>
     <Link prefetch={false} className="mb-6 inline-block min-h-11 py-2 font-semibold underline" href={`${entry}#take-test`}>{zh ? "免费尝试15条体验描述" : "Try the free 15 experience prompts"}</Link>
-    <div className="rounded-xl border border-slate-200 bg-white p-5 sm:p-8"><QuestionnaireResultReading quizSlug={quiz.slug} profile={prepareResultProfile(quiz.slug, profile)} locale={locale} headingLevel={2} idPrefix={`public-${profile.id}`} /></div>
+    <QuestionnaireResultReading navigation={false} quizSlug={quiz.slug} profile={reading} locale={locale} headingLevel={2} idPrefix={`public-${profile.id}`} />
     <Source quiz={quiz} locale={locale} />
-    <section className="my-8"><h2 className="text-xl font-semibold">{zh ? "阅读其他部分" : "Read the other parts"}</h2><ul>{quiz.profiles.filter(p => p.id !== profile.id).map(p => <li key={p.id}><Link prefetch={false} className="inline-block min-h-11 py-2 underline" href={questionnaireGuidePath(locale, quiz.slug, p.id)}>{p.title[locale]}</Link></li>)}</ul></section>
-  </Container></main>;
+  </EditorialGuide>;
 }

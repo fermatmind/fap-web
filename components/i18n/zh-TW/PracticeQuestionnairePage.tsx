@@ -1,3 +1,5 @@
+import { TraditionalGuide } from "./TraditionalGuide";
+import { usesEditorialGuide } from "@/lib/questionnaires/editorialGuides";
 import { isModeABatchFour } from "@/lib/entertainment/modeABatchFour";
 import { CANONICAL_SITE_URL } from "@/lib/site";
 import { PublicGuideShare } from "@/components/questionnaires/PublicGuideShare";
@@ -79,17 +81,19 @@ export async function PracticeQuestionnairePage({ slug, take, profile }: Practic
     </ul>
   </section>;
 
-  if (result) return <article className="mx-auto w-full max-w-3xl space-y-6 px-[var(--fm-container-gutter)] py-10">
-    {languages}
+  const editorial = result && usesEditorialGuide("zh-TW", slug, result.id);
+  if (result) return <TraditionalGuide slug={slug} entry={entry} quizTitle={quiz.title.zh}
+    profile={result} profiles={quiz.profiles} languages={languages}
+    originalIntro={<>
     <Link href={entry} className="inline-block min-h-11 py-2 underline">{quiz.title.zh}</Link>
-    <h1 className="text-3xl font-bold">{result.title.zh}</h1>
+    <h1 className="text-3xl font-bold">{result.title.zh}</h1></>}>
     {(isModeABatchThree(slug) || isModeABatchFour(slug)) && <PublicGuideShare url={CANONICAL_SITE_URL + questionnaireGuidePath("zh-TW", slug, result.id)} locale="zh-TW" />}
-    <p className="leading-8">{result.summary.zh}</p>
-    <QuestionnaireResultReading quizSlug={slug} profile={result} locale="zh" traditional headingLevel={2} mode="guide" showSummary={false} />
+    {!editorial && <p className="leading-8">{result.summary.zh}</p>}
+    <QuestionnaireResultReading navigation={editorial ? false : undefined} quizSlug={slug} profile={result} locale="zh" traditional headingLevel={2} mode="guide" showSummary={false} />
     <Link href={`${entry}/take`} className="inline-block min-h-11 py-2 underline">開始免費練習</Link>
     {guides}
     <PracticeSections sections={quiz.guide} />
-  </article>;
+  </TraditionalGuide>;
 
   return <div className="mx-auto w-full max-w-[1160px] space-y-8 px-[var(--fm-container-gutter)] py-10">
     {languages}
