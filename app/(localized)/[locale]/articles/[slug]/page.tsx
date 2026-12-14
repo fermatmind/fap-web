@@ -407,8 +407,8 @@ export default async function ArticleDetailPage({
     ? getSimpleMarkdownIntroJumps(article.contentMd, headings, BIG_FIVE_FACET_JUMP_TARGETS)
     : [];
 
-  return (
-    <><ArticleEditorialLayout locale={locale} article={article} categoryLabel={categoryLabel} related={related} headings={headings}
+  const layout = (
+    <ArticleEditorialLayout locale={locale} article={article} categoryLabel={categoryLabel} related={related} headings={headings}
       editorial={editorial.enabled} sourceChecked={editorial.sources && article.publicReview?.reviewState === "approved"}
       schema={<>
       {articleJsonLd ? <JsonLd id={`article-jsonld-${slug}`} data={articleJsonLd} /> : null}
@@ -499,6 +499,7 @@ export default async function ArticleDetailPage({
         ? <PublicReviewStatus review={article.publicReview} locale={locale} testId="article-public-review" /> : null}
       {!editorial.enabled && <BlogFeedLink locale={locale} />}
     </ArticleEditorialLayout>
-    {slug === sinsSlug && languageLinks(locale, sinsArticle, await liveArticles())}</>
   );
+  if (slug !== sinsSlug) return layout;
+  return <>{layout}{languageLinks(locale, sinsArticle, await liveArticles())}</>;
 }

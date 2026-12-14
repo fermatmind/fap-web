@@ -25,6 +25,6 @@ export function languageLinks(
   suffix: string,
   enabled = active(),
 ) {
-  if (!objects.includes(suffix) || !(lang in labels)) return null;
+  if (!enabled.length || !objects.includes(suffix) || !(lang in labels)) return null;
   return h(Languages, { lang: lang as keyof typeof labels, suffix, enabled });
 }
