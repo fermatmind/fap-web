@@ -80,6 +80,13 @@ for (const locale of ["en", "zh", "zh-TW"] as const) {
     await page.setViewportSize({ width: locale === "en" ? 1440 : 390, height: 960 });
     await page.goto(entry);
     await expect(page.locator("#gallery [data-name]")).toHaveCount(32);
+    expect(await page.evaluate(() => {
+      const hero = document.querySelector<HTMLCanvasElement>("#heroPoster")!;
+      const example = document.querySelector<HTMLCanvasElement>("#example")!;
+      return hero.toDataURL() === example.toDataURL() && hero.toDataURL().length > 50000;
+    })).toBe(true);
+    const table = page.locator("#compare .table");
+    expect(await table.evaluate((node) => node.getBoundingClientRect().width === node.parentElement?.getBoundingClientRect().width)).toBe(true);
     await page.locator("#slideY").fill("3");
     await expect(page.locator("#region")).toContainText(profiles[locale].names[4][0]);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy();

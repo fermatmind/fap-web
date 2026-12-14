@@ -293,7 +293,9 @@ export function coordinateGraphics(locale) {
     ]);
     const choices = () => bank.questions[0].options.map((o) => o.label[locale]);
     poster($("invite"), 2, 4, true);
-    poster($("example"), 2, 4);
+    const example = $("example");
+    poster(example, 2, 4);
+    $("heroPoster").getContext("2d").drawImage(example, 0, 0);
     function opts(i) {
       let r = Q[i],
         j = 1;

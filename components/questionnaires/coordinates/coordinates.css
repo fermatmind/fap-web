@@ -183,6 +183,28 @@
     padding: 48px 0 76px;
     min-height: 657px;
   }
+  .pcHeroPoster {
+    position: relative;
+    justify-self: center;
+    width: min(100%, 400px);
+    aspect-ratio: 3 / 4;
+    display: grid;
+    place-items: center;
+    background: #092f37;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 16px 40px #031b1b52, 0 0 0 1px #ffda9240;
+  }
+  .pcHeroPoster span {
+    padding: 8%;
+    line-height: 1.8;
+  }
+  .pcHeroPoster canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
   .herogrid > * {
     min-width: 0;
   }
@@ -665,6 +687,10 @@
     width: 46px;
     height: 46px;
     flex: none;
+  }
+  #compare .table {
+    display: block;
+    width: 100%;
   }
   .table {
     border: 1px solid #d6e2da;
