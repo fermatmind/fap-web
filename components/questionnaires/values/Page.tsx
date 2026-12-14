@@ -502,7 +502,6 @@ export async function valuesPage(locale: string, take: boolean) {
           </nav>
           <div className="vLead">
             <div>
-              <small>8 VALUES　 /　4 AXES</small>
               <h1>
                 {name}
                 <em>{t("你的四轴偏向哪一端？", "你的四軸偏向哪一端？", "Where do you lean?")}</em>

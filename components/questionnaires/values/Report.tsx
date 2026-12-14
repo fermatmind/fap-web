@@ -8,7 +8,7 @@ import {
   copy,
   entry,
   focus,
-  headline,
+  cardCopy,
   questions,
   signed,
   type FormText,
@@ -85,7 +85,7 @@ export function Report({
           <div>
             <small>8values　 /　70 / 70</small>
             <h1 tabIndex={-1} ref={title}>
-              {headline(text, scores)}
+              {cardCopy(text.lang, scores).name}
             </h1>
             <p>
               {main < 0
@@ -119,9 +119,9 @@ export function Report({
             </p>
             <p>
               {t(
-                "结果只概括本次答卷，不认定政治身份。",
-                "結果只概括這次作答，無法判定政治身分。",
-                "These scores describe your responses, not your political identity.",
+                "昵称只概括本次答卷，不认定政治身份。",
+                "暱稱只概括這次作答，無法判定政治身分。",
+                "This nickname describes your responses, not your political identity.",
               )}
             </p>
             <button

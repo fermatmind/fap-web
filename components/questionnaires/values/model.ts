@@ -44,16 +44,64 @@ export function focus(scores: Scores) {
   const maximum = Math.max(...distances);
   return maximum === 0 ? -1 : distances.filter((d) => d === maximum).length > 1 ? -2 : distances.indexOf(maximum);
 }
-export function headline(text: FormText, scores: Scores) {
-  const t = copy(text.lang),
+// A nickname belongs to this chart only. Use the same rounded distances as the report.
+export function cardCopy(lang: Language, scores: Scores) {
+  const t = copy(lang),
     i = focus(scores);
-  if (i === -1) return t("四轴都在中点", "四軸都在中點", "Four midpoints");
-  if (i === -2) return t("多轴并列", "多軸並列", "Shared lead");
-  return t(
-    ["经济轴", "外交轴", "公民轴", "社会轴"][i] + "最鲜明",
-    ["經濟軸", "外交軸", "公民軸", "社會軸"][i] + "最鮮明",
-    ["Economy", "Diplomacy", "Civil life", "Society"][i] + " stands out",
-  );
+  if (i === -1)
+    return {
+      name: t("中心点玩家", "中心點玩家", "Dead Center"),
+      line: t("四个五五开，你能复制吗？", "四個五五波，你能複製嗎？", "Can you match four 50s?"),
+    };
+  if (i === -2)
+    return {
+      name: t("多面手", "多面手", "All-Rounder"),
+      line: t("我的第一名，要坐好几位。", "我的第一名，要坐好幾位。", "More than one takes the lead."),
+    };
+  const score = scores[axes[i].axis];
+  const pole = score.percentage > 50 ? axes[i].positive : axes[i].negative;
+  switch (pole) {
+    case "equality":
+      return {
+        name: t("分饼师", "分餅師", "Pie Divider"),
+        line: t("切蛋糕时，我会先数人头。", "切蛋糕時，我會先數人頭。", "I count heads before I slice."),
+      };
+    case "markets":
+      return {
+        name: t("自由摊主", "自由攤主", "Market Maker"),
+        line: t("摊位摆开，让大家自己挑。", "攤位擺開，讓大家自己挑。", "Set up shop. Let people pick."),
+      };
+    case "globe":
+      return {
+        name: t("跨海搭桥人", "跨海搭橋人", "Bridge Builder"),
+        line: t("地图上，我先找能连的线。", "地圖上，我先找能連的線。", "I look for links on the map."),
+      };
+    case "nation":
+      return {
+        name: t("主场队长", "主場隊長", "Home Captain"),
+        line: t("我的主场，我来拍板。", "我的主場，我來拍板。", "Home turf, home rules."),
+      };
+    case "liberty":
+      return {
+        name: t("自由领航员", "自由領航員", "Free Navigator"),
+        line: t("方向盘，还是握在自己手里。", "方向盤，還是握在自己手裡。", "Let me take the wheel."),
+      };
+    case "authority":
+      return {
+        name: t("节拍指挥家", "節拍指揮家", "Conductor"),
+        line: t("一起上场，先对好节拍。", "一起上場，先對好節拍。", "One band, one beat."),
+      };
+    case "progress":
+      return {
+        name: t("明日试飞员", "明日試飛員", "Test Pilot"),
+        line: t("新点子？让我先试一圈。", "新點子？讓我先試一圈。", "New idea? Let me try it."),
+      };
+    case "tradition":
+      return {
+        name: t("时光典藏家", "時光典藏家", "Time Keeper"),
+        line: t("有些老配方，我舍不得换。", "有些老配方，我捨不得換。", "Some recipes are keepers."),
+      };
+  }
 }
 export function axisNotes(lang: Language) {
   const t = copy(lang);

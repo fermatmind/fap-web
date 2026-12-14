@@ -1,5 +1,13 @@
 import { expect, it } from "vitest";
-import { axes, compute, contributions, entry, focus, sampleChoices } from "@/components/questionnaires/values/model";
+import {
+  axes,
+  cardCopy,
+  compute,
+  contributions,
+  entry,
+  focus,
+  sampleChoices,
+} from "@/components/questionnaires/values/model";
 import { entertainmentAdPlacement } from "@/lib/entertainment/adPlacement";
 import { shouldSuppressAnalyticsForUrl } from "@/lib/tracking/privacy";
 
@@ -33,4 +41,22 @@ it("reconciles every example contribution with the live four-axis score", () => 
   expect(
     focus({ ...neutral, econ: { ...neutral.econ, percentage: 55 }, dipl: { ...neutral.dipl, percentage: 45 } }),
   ).toBe(-2);
+});
+
+it("shares one localized nickname per direction and handles ties without picking a winner", () => {
+  const neutral = compute(Array(70).fill("3"))!;
+  const tie = { ...neutral, econ: { ...neutral.econ, percentage: 55 }, dipl: { ...neutral.dipl, percentage: 45 } };
+  for (const lang of ["zh", "zh-TW", "en"] as const) {
+    const cards = [cardCopy(lang, neutral), cardCopy(lang, tie)];
+    for (const { axis } of axes) {
+      for (const percentage of [40, 60]) {
+        cards.push(
+          cardCopy(lang, { ...neutral, [axis]: { ...neutral[axis], percentage, complement: 100 - percentage } }),
+        );
+      }
+    }
+    expect(new Set(cards.map((c) => c.name)).size).toBe(10);
+    expect(new Set(cards.map((c) => c.line)).size).toBe(10);
+  }
+  expect(cardCopy("zh", compute(sampleChoices())!)).toEqual({ name: "主场队长", line: "我的主场，我来拍板。" });
 });

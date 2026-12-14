@@ -1,6 +1,6 @@
 import { useId } from "react";
 import QRCode from "qrcode";
-import { axes, colors, copy, entry, focus, headline, type FormText, type Scores } from "./model";
+import { axes, colors, copy, entry, focus, cardCopy, type FormText, type Scores } from "./model";
 
 function qr(url: string) {
   const m = QRCode.create(url, { errorCorrectionLevel: "M" }).modules;
@@ -37,7 +37,12 @@ export function Poster({
     t = copy(text.lang),
     en = text.lang === "en",
     i = scores ? focus(scores) : -1;
-  const name = scores ? headline(text, scores) : t("换你来选", "換你來選", "Your turn");
+  const { name, line } = scores
+    ? cardCopy(text.lang, scores)
+    : {
+        name: t("换你来选", "換你來選", "Your turn"),
+        line: t("邀请你回答 70 道题", "邀請你回答 70 道題", "Try all 70 questions"),
+      };
   const h = tall ? 1066.6667 : 800,
     dy = h - 800;
   const title = t("8values 政治价值观测试", "8values 政治價值觀測驗", "8values Political Test");
@@ -59,7 +64,9 @@ export function Poster({
   return (
     <svg
       role="img"
-      aria-label={(demo ? t("模拟答卷", "模擬作答", "Example") + " · " : "") + title + " · " + desc}
+      aria-label={
+        (demo ? t("模拟答卷", "模擬作答", "Example") + " · " : "") + title + " · " + name + " · " + line + " · " + desc
+      }
       xmlns="http://www.w3.org/2000/svg"
       viewBox={"0 0 600 " + h}
       width="1080"
@@ -99,22 +106,15 @@ export function Poster({
           8
         </text>
       </g>
-      <text x="34" y="48" fontSize="25">
-        FermatMind
-      </text>
-      <text x="34" y="91" fontSize="20" fill={gold}>
-        {title}
-      </text>
-      <g transform={"translate(0 " + dy * 0.27 + ")"}>
-        <text x="32" y="166" fontSize={en ? 32 : 45} fontWeight="800">
+      <g transform={"translate(0 " + dy * 0.2 + ")"}>
+        <text x="34" y="71" fontSize="21" fill={gold}>
+          {title}
+        </text>
+        <text x="32" y="151" fontSize={en ? 39 : 54} fontWeight="800">
           {name}
         </text>
-        <text x="35" y="209" fontSize={en ? 18 : 21} fill="#c2d3ea">
-          {demo
-            ? t("模拟答卷 · 70 题", "模擬作答 · 70 題", "Sample · 70 items")
-            : scores
-              ? t("本次选择 · 仅供自我探索", "本次選擇 · 僅供自我探索", "This run · For reflection")
-              : t("邀请你回答 70 道题", "邀請你回答 70 道題", "Try all 70 questions")}
+        <text x="35" y="208" fontSize={en ? 20 : 23} fill="#dce9fa">
+          {line}
         </text>
       </g>
       {scores ? (
