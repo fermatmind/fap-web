@@ -145,7 +145,7 @@ jobs:
             git ls-files -z -- '*.js' '*.jsx' '*.mjs' '*.cjs' '*.ts' '*.tsx' '*.mts' '*.cts' ':!:next-env.d.ts'
           else
             git diff --name-only --diff-filter=ACMRT -z '${{ needs.classify.outputs.base_sha }}' '${{ github.sha }}' -- '*.js' '*.jsx' '*.mjs' '*.cjs' '*.ts' '*.tsx' '*.mts' '*.cts' ':!:next-env.d.ts'
-          fi | xargs -0 -r -n 40 pnpm exec eslint --max-warnings=0 --
+          fi | xargs -0 -r -n 500 pnpm exec eslint --max-warnings=0 --
       - name: Typecheck changed application boundary
         if: needs.classify.outputs.application == 'true' || needs.classify.outputs.content == 'true'
         run: pnpm typecheck
