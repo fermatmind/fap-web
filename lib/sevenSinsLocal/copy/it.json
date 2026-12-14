@@ -6,8 +6,8 @@
   "summary": "Il test di FermatMind prende spunto dai sette vizi capitali e dalle sette virtù per esplorare le reazioni quotidiane delle ultime quattro settimane. Le 28 domande producono 14 punteggi indipendenti, ciascuno basato su due risposte. Il risultato gratuito comprende un grafico radar, sette guide con esempi concreti e una scheda da salvare. È un gioco di riflessione personale senza finalità diagnostiche.",
   "faq": [
     {
-      "q": "Quanto dura?",
-      "a": "Circa 4–5 minuti rispondendo a ritmo sostenuto."
+      "q": "Quanto dura il test? Posso rifarlo?",
+      "a": "Circa 4–5 minuti. Se vuoi conservare il risultato, salva prima l’immagine. Quando ricominci, le risposte precedenti vengono cancellate."
     },
     {
       "q": "Serve un account?",
@@ -28,37 +28,15 @@
     {
       "q": "Posso salvare la scheda?",
       "a": "Sì, dai risultati puoi salvare una scheda PNG di 1080 × 1440 pixel."
+    },
+    {
+      "q": "Che differenza c’è rispetto alle versioni da 35 o 70 domande e ai rapporti a pagamento?",
+      "a": "Le 28 domande di FermatMind danno 14 punteggi, ciascuno basato su due risposte. Consultare il risultato e salvare l’immagine è gratuito. Domande e metodi di calcolo possono cambiare da un test all’altro, quindi i punteggi non sono direttamente confrontabili."
+    },
+    {
+      "q": "Quanto è preciso il test? Permette di fare una diagnosi?",
+      "a": "Il risultato ti aiuta a riflettere sulle ultime quattro settimane. L’affidabilità e la validità del test non sono state verificate. Il test non permette di fare diagnosi né di giudicare la tua personalità o il tuo valore morale."
     }
-  ],
-  "questions": [
-    "Su un argomento che conosco bene, tendo a dare per scontato che il mio giudizio sia più affidabile di quello degli altri.",
-    "Quando qualcuno mi fa notare un errore che ho davvero commesso, sono disposto ad ammettere di aver sbagliato.",
-    "Quando portiamo a termine qualcosa insieme, vorrei che mi fosse riconosciuta una parte maggiore del merito.",
-    "Quando parlo di un risultato comune, preciso il contributo degli altri.",
-    "Anche quando ho già abbastanza risorse, se ne ho la possibilità voglio tenerne una quota extra per me.",
-    "Quando ho qualcosa in più che serve a un’altra persona, mi offro di condividerlo.",
-    "Quando si divide un beneficio aggiuntivo, ne voglio una parte maggiore anche se gli altri ne hanno altrettanto diritto.",
-    "Se qualcuno ha bisogno di aiuto e mi avanza del tempo, sono disposto a dedicargliene una parte.",
-    "Quando provo una forte attrazione per qualcuno, sento l’impulso di passare rapidamente a una maggiore intimità.",
-    "Prima di fare un passo in più nell’intimità, verifico che lo desideri anche l’altra persona.",
-    "Quando qualcuno mi attrae molto, mi lascio facilmente trascinare dall’impulso del momento.",
-    "Anche se l’attrazione è reciproca, procedo a un ritmo che mi fa sentire a mio agio.",
-    "Quando una persona in una situazione simile alla mia ottiene un’opportunità che desideravo, mi è difficile non provare risentimento.",
-    "Anche se desideravo la stessa opportunità, sono disposto a congratularmi sinceramente con chi l’ha ottenuta.",
-    "Quando una persona nella mia stessa situazione sembra cavarsela meglio di me, continuo a pensare a ciò che mi manca.",
-    "Quando vedo una persona nella mia stessa situazione in difficoltà, sono disposto a cercare prima di tutto di capire di cosa abbia bisogno.",
-    "Quando faccio uno spuntino, guardo video o gioco, supero spesso la quantità o il tempo che avevo previsto.",
-    "Prima di iniziare un’attività piacevole che può andare per le lunghe, decido a che ora fermarmi.",
-    "Anche quando mi sento già soddisfatto, se ho ancora a disposizione qualcosa che mi piace mi viene facile prenderne ancora un po’.",
-    "Quando sento di averne avuto abbastanza, riesco a fermarmi al limite che mi sono dato.",
-    "Quando mi sento offeso, tendo a rispondere subito con tono aspro.",
-    "Quando sento salire la rabbia durante un disaccordo, mi prendo un momento prima di rispondere.",
-    "Dopo una discussione continuo a pensare a come potrei rendere la pariglia a parole.",
-    "Quando qualcosa non si può risolvere subito, lascio all’altra persona il tempo di occuparsene.",
-    "Anche quando so qual è il primo passo, rimando spesso l’inizio di un compito che devo svolgere.",
-    "Quando un compito mi sembra impegnativo, inizio con un piccolo passo alla mia portata.",
-    "Anche dopo aver riposato abbastanza, spesso rimando il momento di riprendere ciò che avevo programmato.",
-    "Quando un compito importante richiede più giorni, ritaglio del tempo per continuare a fare piccoli progressi."
   ],
   "options": [
     "Non mi descrive affatto",
@@ -581,5 +559,91 @@
     "even": "I massimi sono vicini. Confronta due situazioni recenti.",
     "scope": "Ogni punteggio va da 0 a 100 e riguarda le ultime quattro settimane. I due lati si calcolano separatamente.",
     "saveNote": "Controlla cosa si vede nell’immagine prima di condividerla."
+  },
+  "items": {
+    "VIRTUES_DUAL_001": "Su un argomento che conosco bene, tendo a dare per scontato che il mio giudizio sia più affidabile di quello degli altri.",
+    "VIRTUES_DUAL_002": "Quando qualcuno mi fa notare un errore che ho davvero commesso, sono disposto ad ammettere di aver sbagliato.",
+    "VIRTUES_DUAL_003": "Quando portiamo a termine qualcosa insieme, vorrei che mi fosse riconosciuta una parte maggiore del merito.",
+    "VIRTUES_DUAL_004": "Quando parlo di un risultato comune, preciso il contributo degli altri.",
+    "VIRTUES_DUAL_005": "Anche quando ho già abbastanza risorse, se ne ho la possibilità voglio tenerne una quota extra per me.",
+    "VIRTUES_DUAL_006": "Quando ho qualcosa in più che serve a un’altra persona, mi offro di condividerlo.",
+    "VIRTUES_DUAL_007": "Quando si divide un beneficio aggiuntivo, ne voglio una parte maggiore anche se gli altri ne hanno altrettanto diritto.",
+    "VIRTUES_DUAL_008": "Se qualcuno ha bisogno di aiuto e mi avanza del tempo, sono disposto a dedicargliene una parte.",
+    "VIRTUES_DUAL_009": "Quando provo una forte attrazione per qualcuno, sento l’impulso di passare rapidamente a una maggiore intimità.",
+    "VIRTUES_DUAL_010": "Prima di fare un passo in più nell’intimità, verifico che lo desideri anche l’altra persona.",
+    "VIRTUES_DUAL_011": "Quando qualcuno mi attrae molto, mi lascio facilmente trascinare dall’impulso del momento.",
+    "VIRTUES_DUAL_012": "Anche se l’attrazione è reciproca, procedo a un ritmo che mi fa sentire a mio agio.",
+    "VIRTUES_DUAL_013": "Quando una persona in una situazione simile alla mia ottiene un’opportunità che desideravo, mi è difficile non provare risentimento.",
+    "VIRTUES_DUAL_014": "Anche se desideravo la stessa opportunità, sono disposto a congratularmi sinceramente con chi l’ha ottenuta.",
+    "VIRTUES_DUAL_015": "Quando una persona nella mia stessa situazione sembra cavarsela meglio di me, continuo a pensare a ciò che mi manca.",
+    "VIRTUES_DUAL_016": "Quando vedo una persona nella mia stessa situazione in difficoltà, sono disposto a cercare prima di tutto di capire di cosa abbia bisogno.",
+    "VIRTUES_DUAL_017": "Quando faccio uno spuntino, guardo video o gioco, supero spesso la quantità o il tempo che avevo previsto.",
+    "VIRTUES_DUAL_018": "Prima di iniziare un’attività piacevole che può andare per le lunghe, decido a che ora fermarmi.",
+    "VIRTUES_DUAL_019": "Anche quando mi sento già soddisfatto, se ho ancora a disposizione qualcosa che mi piace mi viene facile prenderne ancora un po’.",
+    "VIRTUES_DUAL_020": "Quando sento di averne avuto abbastanza, riesco a fermarmi al limite che mi sono dato.",
+    "VIRTUES_DUAL_021": "Quando mi sento offeso, tendo a rispondere subito con tono aspro.",
+    "VIRTUES_DUAL_022": "Quando sento salire la rabbia durante un disaccordo, mi prendo un momento prima di rispondere.",
+    "VIRTUES_DUAL_023": "Dopo una discussione continuo a pensare a come potrei rendere la pariglia a parole.",
+    "VIRTUES_DUAL_024": "Quando qualcosa non si può risolvere subito, lascio all’altra persona il tempo di occuparsene.",
+    "VIRTUES_DUAL_025": "Anche quando so qual è il primo passo, rimando spesso l’inizio di un compito che devo svolgere.",
+    "VIRTUES_DUAL_026": "Quando un compito mi sembra impegnativo, inizio con un piccolo passo alla mia portata.",
+    "VIRTUES_DUAL_027": "Anche dopo aver riposato abbastanza, spesso rimando il momento di riprendere ciò che avevo programmato.",
+    "VIRTUES_DUAL_028": "Quando un compito importante richiede più giorni, ritaglio del tempo per continuare a fare piccoli progressi."
+  },
+  "feature": {
+    "intro": "28 domande sulle ultime 4 settimane. Confronta 14 punteggi nel grafico radar e salva l’immagine gratis.",
+    "jump": "Vedi le 7 coppie",
+    "signals": "7 coppie di reazioni quotidiane",
+    "first": "Primo impulso",
+    "other": "Altra reazione",
+    "toc": "Indice",
+    "back": "Torna alla descrizione del test",
+    "answered": "Risposte",
+    "reading": "Più un punto è lontano dal centro, più ti riconosci nelle affermazioni di quell’asse. I due lati possono avere punteggi alti perché si basano su domande diverse. Il grafico non ti mette in classifica e non giudica il tuo carattere.",
+    "method": "Per ogni asse si sottrae 1 dalla media delle due risposte e si moltiplica il risultato per 25. Le parità si determinano prima di arrotondare. L’elenco dei vizi si ispira al Catechismo della Chiesa Cattolica (§ 1866). Il calcolo è di FermatMind e non ha valore diagnostico.",
+    "roles": [
+      [
+        "Fidarti del tuo giudizio",
+        "Ammettere un errore",
+        "Sicurezza e ascolto",
+        "Difendi la tua idea con convinzione e cambi opinione se emergono argomenti migliori."
+      ],
+      [
+        "Tenere qualcosa in più",
+        "Condividere il superfluo",
+        "La scorta solidale",
+        "Vuoi tenere qualcosa da parte per gli imprevisti, ma condividi quello che ti avanza con chi ne ha bisogno."
+      ],
+      [
+        "Cercare subito intimità",
+        "Verificare il desiderio reciproco",
+        "La passione che sa aspettare",
+        "Hai voglia di avvicinarti subito e ti fermi a chiedere se anche l’altra persona lo desidera."
+      ],
+      [
+        "Fare confronti",
+        "Gioire per gli altri",
+        "Il rivale che applaude",
+        "Ti dispiace che un’amica abbia ottenuto il posto che volevi e allo stesso tempo sei felice per lei."
+      ],
+      [
+        "Goderti ancora un po’ il momento",
+        "Fermarti in tempo",
+        "La prossima puntata può aspettare",
+        "Vuoi sapere come continua la serie, ma spegni lo schermo per riposare."
+      ],
+      [
+        "Ribattere subito",
+        "Fare una pausa",
+        "Il vulcano silenzioso",
+        "Scrivi una risposta in preda alla rabbia e la rileggi prima di inviarla."
+      ],
+      [
+        "Rimandare l’inizio",
+        "Avanzare a piccoli passi",
+        "Partenza lenta, passo costante",
+        "Fai fatica a iniziare, ma una volta in moto trovi ogni giorno un momento per andare avanti."
+      ]
+    ]
   }
 }

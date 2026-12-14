@@ -6,8 +6,8 @@
   "summary": "Test FermatMind wykorzystuje siedem grzechów głównych i siedem cnót jako obrazy codziennych reakcji. Zawiera 28 pytań dotyczących ostatnich czterech tygodni. Każdy z 14 niezależnych wyników powstaje na podstawie dwóch odpowiedzi. Bezpłatne podsumowanie obejmuje wykres radarowy, siedem przewodników z przykładami z życia oraz kartę wyników do zapisania. Test służy rozrywce i refleksji nad własnym zachowaniem w różnych sytuacjach i nie stanowi diagnozy.",
   "faq": [
     {
-      "q": "Ile trwa test?",
-      "a": "Około 4–5 minut przy szybkim odpowiadaniu."
+      "q": "Ile trwa test i czy można go powtórzyć?",
+      "a": "Około 4–5 minut. Przed powtórzeniem testu zapisz obraz z wynikiem, bo po rozpoczęciu nowej próby poprzednie odpowiedzi zostaną usunięte."
     },
     {
       "q": "Czy potrzebuję konta?",
@@ -28,37 +28,15 @@
     {
       "q": "Jak zapisać kartę?",
       "a": "Na ekranie wyników wybierz zapis karty jako obrazu PNG o wymiarach 1080 × 1440 pikseli."
+    },
+    {
+      "q": "Czym ten test różni się od wersji z 35 lub 70 pytaniami i płatnych raportów?",
+      "a": "Test FermatMind zawiera 28 pytań, po dwa na każdy wynik. Odczytanie wyników i zapisanie obrazu są bezpłatne. Inne testy mogą mieć inne pytania i zasady punktacji, dlatego wyników nie można porównywać wprost."
+    },
+    {
+      "q": "Jak dokładny jest ten test? Czy pozwala postawić diagnozę?",
+      "a": "Wyniki pomagają przyjrzeć się reakcjom z ostatnich 4 tygodni. Nie potwierdzono rzetelności ani trafności testu. Nie służy on do diagnozowania ani do oceny charakteru czy moralności."
     }
-  ],
-  "questions": [
-    "Gdy dobrze znam temat, zwykle zakładam, że moja opinia jest bardziej wiarygodna niż opinie innych.",
-    "Kiedy ktoś wskazuje mi rzeczywisty błąd, mogę przyznać, że się mylę.",
-    "Gdy wspólnie coś kończymy, chcę, by przypisano mi większą część zasług.",
-    "Mówiąc o wspólnym sukcesie, wymieniam wkład innych osób.",
-    "Nawet gdy mam już wystarczająco dużo, chcę zatrzymać dla siebie dodatkową część zasobów, jeśli nadarzy się okazja.",
-    "Gdy mam w nadmiarze coś, czego potrzebuje inna osoba, proponuję, że się tym podzielę.",
-    "Przy podziale dodatkowej korzyści chcę dostać więcej, nawet gdy inni mają do niej takie samo prawo.",
-    "Jeśli ktoś potrzebuje pomocy, a ja mam wolny czas, chętnie poświęcę tej osobie część tego czasu.",
-    "Gdy ktoś bardzo mnie pociąga, odczuwam silną chęć szybkiego przejścia do większej bliskości intymnej.",
-    "Zanim zrobię kolejny krok w stronę intymności, upewniam się, że druga osoba też tego chce.",
-    "Gdy ktoś bardzo mnie pociąga, łatwo daję się ponieść impulsowi chwili.",
-    "Nawet przy wzajemnym zainteresowaniu zbliżam się w tempie, które mi odpowiada.",
-    "Gdy ktoś w podobnej sytuacji dostaje szansę, na której mi zależało, trudno mi nie czuć do tej osoby żalu.",
-    "Nawet gdy zależało mi na tej samej szansie, jestem gotów szczerze pogratulować osobie, która ją dostała.",
-    "Gdy komuś w podobnej sytuacji wydaje się powodzić lepiej niż mnie, ciągle myślę o tym, czego mi brakuje.",
-    "Kiedy widzę, że ktoś z mojego otoczenia ma trudności, chcę najpierw dowiedzieć się, czego potrzebuje.",
-    "Gdy jem przekąski, oglądam filmy lub gram, często przekraczam zaplanowaną ilość lub czas.",
-    "Zanim zacznę przyjemne zajęcie, które może się przeciągnąć, ustalam godzinę zakończenia.",
-    "Nawet gdy czuję już satysfakcję, łatwo sięgam po więcej, jeśli to, co sprawia mi przyjemność, jest nadal dostępne.",
-    "Gdy czuję, że już mi wystarczy, potrafię zatrzymać się na wyznaczonej przez siebie granicy.",
-    "Kiedy coś mnie obraża, zwykle od razu odpowiadam ostrym tonem.",
-    "Kiedy podczas sporu czuję narastającą złość, daję sobie chwilę przed odpowiedzią.",
-    "Po kłótni wciąż myślę, jak można by się odgryźć słowami.",
-    "Gdy czegoś nie da się rozwiązać od razu, daję drugiej osobie czas na zajęcie się sprawą.",
-    "Nawet gdy znam pierwszy krok, często odkładam rozpoczęcie zadania, które muszę wykonać.",
-    "Gdy zadanie wydaje mi się wymagające, zaczynam od małego kroku, który jest w moim zasięgu.",
-    "Nawet po wystarczającym odpoczynku często odkładam powrót do zaplanowanego zajęcia.",
-    "Gdy ważne zadanie zajmuje kilka dni, rezerwuję czas, by stopniowo posuwać się naprzód."
   ],
   "options": [
     "Zupełnie do mnie nie pasuje",
@@ -84,7 +62,7 @@
             "Tradycyjne nazwy są tu metaforami. Dwie grupy pytań to Pycha (1, 3) i Pokora (2, 4).",
             "1. Gdy dobrze znam temat, zwykle zakładam, że moja opinia jest bardziej wiarygodna niż opinie innych.",
             "3. Gdy wspólnie coś kończymy, chcę, by przypisano mi większą część zasług.",
-            "2. Kiedy ktoś wskazuje mi rzeczywisty błąd, mogę przyznać, że się mylę.",
+            "2. Kiedy ktoś wskazuje mi błąd, który rzeczywiście popełniam, chcę przyznać się do pomyłki.",
             "4. Mówiąc o wspólnym sukcesie, wymieniam wkład innych osób."
           ]
         },
@@ -581,5 +559,91 @@
     "even": "Najwyższe wyniki są zbliżone. Porównaj dwie niedawne sytuacje.",
     "scope": "Każdy wynik mieści się w przedziale od 0 do 100 i dotyczy ostatnich czterech tygodni. Obie strony są obliczane oddzielnie.",
     "saveNote": "Przed udostępnieniem sprawdź, co widać na obrazie."
+  },
+  "items": {
+    "VIRTUES_DUAL_001": "Gdy dobrze znam temat, zwykle zakładam, że moja opinia jest bardziej wiarygodna niż opinie innych.",
+    "VIRTUES_DUAL_002": "Kiedy ktoś wskazuje mi błąd, który rzeczywiście popełniam, chcę przyznać się do pomyłki.",
+    "VIRTUES_DUAL_003": "Gdy wspólnie coś kończymy, chcę, by przypisano mi większą część zasług.",
+    "VIRTUES_DUAL_004": "Mówiąc o wspólnym sukcesie, wymieniam wkład innych osób.",
+    "VIRTUES_DUAL_005": "Nawet gdy mam już wystarczająco dużo, chcę zatrzymać dla siebie dodatkową część zasobów, jeśli nadarzy się okazja.",
+    "VIRTUES_DUAL_006": "Gdy mam w nadmiarze coś, czego potrzebuje inna osoba, proponuję, że się tym podzielę.",
+    "VIRTUES_DUAL_007": "Przy podziale dodatkowej korzyści chcę dostać więcej, nawet gdy inni mają do niej takie samo prawo.",
+    "VIRTUES_DUAL_008": "Jeśli ktoś potrzebuje pomocy, a ja mam wolny czas, chętnie poświęcę tej osobie część tego czasu.",
+    "VIRTUES_DUAL_009": "Gdy ktoś bardzo mnie pociąga, odczuwam silną chęć szybkiego przejścia do większej bliskości intymnej.",
+    "VIRTUES_DUAL_010": "Zanim zrobię kolejny krok w stronę intymności, upewniam się, że druga osoba też tego chce.",
+    "VIRTUES_DUAL_011": "Gdy ktoś bardzo mnie pociąga, łatwo daję się ponieść impulsowi chwili.",
+    "VIRTUES_DUAL_012": "Nawet przy wzajemnym zainteresowaniu zbliżam się w tempie, które mi odpowiada.",
+    "VIRTUES_DUAL_013": "Gdy ktoś w podobnej sytuacji dostaje szansę, na której mi zależało, trudno mi nie czuć do tej osoby żalu.",
+    "VIRTUES_DUAL_014": "Nawet gdy zależało mi na tej samej szansie, jestem gotów szczerze pogratulować osobie, która ją dostała.",
+    "VIRTUES_DUAL_015": "Gdy komuś w podobnej sytuacji wydaje się powodzić lepiej niż mnie, ciągle myślę o tym, czego mi brakuje.",
+    "VIRTUES_DUAL_016": "Kiedy widzę, że ktoś z mojego otoczenia ma trudności, chcę najpierw dowiedzieć się, czego potrzebuje.",
+    "VIRTUES_DUAL_017": "Gdy jem przekąski, oglądam filmy lub gram, często przekraczam zaplanowaną ilość lub czas.",
+    "VIRTUES_DUAL_018": "Zanim zacznę przyjemne zajęcie, które może się przeciągnąć, ustalam godzinę zakończenia.",
+    "VIRTUES_DUAL_019": "Nawet gdy czuję już satysfakcję, łatwo sięgam po więcej, jeśli to, co sprawia mi przyjemność, jest nadal dostępne.",
+    "VIRTUES_DUAL_020": "Gdy czuję, że już mi wystarczy, potrafię zatrzymać się na wyznaczonej przez siebie granicy.",
+    "VIRTUES_DUAL_021": "Kiedy coś mnie obraża, zwykle od razu odpowiadam ostrym tonem.",
+    "VIRTUES_DUAL_022": "Kiedy podczas sporu czuję narastającą złość, daję sobie chwilę przed odpowiedzią.",
+    "VIRTUES_DUAL_023": "Po kłótni wciąż myślę, jak można by się odgryźć słowami.",
+    "VIRTUES_DUAL_024": "Gdy czegoś nie da się rozwiązać od razu, daję drugiej osobie czas na zajęcie się sprawą.",
+    "VIRTUES_DUAL_025": "Nawet gdy znam pierwszy krok, często odkładam rozpoczęcie zadania, które muszę wykonać.",
+    "VIRTUES_DUAL_026": "Gdy zadanie wydaje mi się wymagające, zaczynam od małego kroku, który jest w moim zasięgu.",
+    "VIRTUES_DUAL_027": "Nawet po wystarczającym odpoczynku często odkładam powrót do zaplanowanego zajęcia.",
+    "VIRTUES_DUAL_028": "Gdy ważne zadanie zajmuje kilka dni, rezerwuję czas, by stopniowo posuwać się naprzód."
+  },
+  "feature": {
+    "roles": [
+      [
+        "Ufasz własnej ocenie",
+        "Przyznajesz się do błędu",
+        "Pewność siebie i otwartość",
+        "Wierzysz w swój pomysł, ale potrafisz zmienić zdanie pod wpływem mocniejszych argumentów."
+      ],
+      [
+        "Odkładasz więcej dla siebie",
+        "Dzielisz się nadwyżką",
+        "Przezorny pomocnik",
+        "Chcesz zachować coś na zapas, a jednocześnie masz ochotę pomóc komuś w potrzebie."
+      ],
+      [
+        "Chcesz szybko się zbliżyć",
+        "Upewniasz się, że oboje tego chcecie",
+        "Entuzjasta z wyczuciem",
+        "Choć zależy ci na bliskości, najpierw sprawdzasz, czy druga osoba też tego chce."
+      ],
+      [
+        "Porównujesz się z innymi",
+        "Cieszysz się z czyjegoś sukcesu",
+        "Rywal, który bije brawo",
+        "Gdy ktoś znajomy dostaje szansę, o której marzysz, czujesz zawód i jednocześnie chcesz tej osobie pogratulować."
+      ],
+      [
+        "Masz ochotę na więcej",
+        "Kończysz zgodnie z planem",
+        "Widz, który zna umiar",
+        "Ciekawi cię kolejny odcinek, ale na dziś kończysz oglądanie, żeby jutro mieć więcej sił."
+      ],
+      [
+        "Chcesz od razu się odciąć",
+        "Czekasz z odpowiedzią",
+        "Cichy wulkan",
+        "W złości zaczynasz pisać odpowiedź, ale przed wysłaniem czytasz ją jeszcze raz."
+      ],
+      [
+        "Odkładasz początek",
+        "Robisz małe kroki",
+        "Spóźniony maratończyk",
+        "Trudno ci zacząć, ale gdy już ruszysz, każdego dnia posuwasz się trochę do przodu."
+      ]
+    ],
+    "intro": "Odpowiedz na 28 pytań o ostatnie 4 tygodnie. Porównaj 14 wyników na wykresie radarowym i zapisz obraz bezpłatnie.",
+    "jump": "Zobacz 7 par",
+    "signals": "7 par reakcji w codziennym życiu",
+    "first": "Pierwsza reakcja",
+    "other": "Inna reakcja",
+    "toc": "Spis treści",
+    "back": "Wróć do opisu testu",
+    "answered": "Udzielone odpowiedzi",
+    "reading": "Im dalej punkt leży od środka, tym lepiej dane stwierdzenia do ciebie pasują. Każda strona pary ma własne pytania, więc oba wyniki mogą być wysokie. Nie wskazują miejsca w rankingu ani nie oceniają twojego charakteru.",
+    "method": "Od średniej z dwóch odpowiedzi odejmujemy 1 i mnożymy wynik przez 25. Najwyższe wyniki i remisy ustalamy przed zaokrągleniem. Nazwy siedmiu grzechów pochodzą z Katechizmu Kościoła Katolickiego (§1866). Pytania i pary dobrano na potrzeby tego testu. Wynik nie jest diagnozą."
   }
 }

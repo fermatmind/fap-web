@@ -1,4 +1,3 @@
-import { ray } from "./plot";
 import { test, origin } from "./registry";
 import type { PageProps } from "./content";
 import type { Scores } from "@/components/sevenSinsLocal/Radar";
@@ -21,7 +20,7 @@ export async function poster({
   const ctx = canvas.getContext("2d");
   if (!ctx) throw Error("Canvas");
   const rtl = lang === "ar";
-  const direction = rtl ? -1 : 1;
+
   const family = ["ja", "ko", "th", "vi", "ru", "ar"].includes(lang)
     ? "Sins " + lang
     : "Sins Local";
@@ -46,15 +45,7 @@ export async function poster({
     if (!document.fonts.check('700 32px "' + drawFamily + '"', sample))
       throw Error("Font");
   }
-  const ink = "#fff6e4",
-    wine = "#271822",
-    colors = ["#ff97a2", "#f8d58a"];
-  const grad = ctx.createLinearGradient(0, 0, 1080, 1440);
-  grad.addColorStop(0, "#552333");
-  grad.addColorStop(0.55, wine);
-  grad.addColorStop(1, "#18171d");
-  ctx.fillStyle = grad;
-  ctx.fillRect(0, 0, 1080, 1440);
+  const ink = "#fff6e4";
   const bounds: { left: number; right: number; top: number; bottom: number }[] =
     [];
   function line(
@@ -87,11 +78,12 @@ export async function poster({
     if (
       Math.max(m.width, m.actualBoundingBoxLeft + m.actualBoundingBoxRight) >
         max ||
-      (!rtl &&
+      (lang !== "th" &&
+        !rtl &&
         m.actualBoundingBoxAscent + m.actualBoundingBoxDescent > size * 1.35)
     )
       throw Error("Overflow: " + value);
-    if (rtl) {
+    {
       const left = x - m.actualBoundingBoxLeft,
         right = x + m.actualBoundingBoxRight,
         top = y - m.actualBoundingBoxAscent,
@@ -109,99 +101,14 @@ export async function poster({
             bottom > b.top,
         )
       )
-        throw Error("Text bounds");
+        throw Error("Text bounds: " + value);
       bounds.push({ left, right, top, bottom });
     }
     ctx.fillStyle = color;
     ctx.fillText(value, x, y);
   }
-  const r = copy.report;
-  line("FermatMind    /    " + u[34], 540, 58, 960, 30, colors[1]);
-  line(copy.h1, 540, 120, 980, 34);
-  const axes = ["sin", "virtue"] as const;
-  axes.forEach((axis, j) => {
-    const color = colors[j],
-      x = 70 + j * 505;
-    const shape = (value?: number) => {
-      ctx.beginPath();
-      ctx.moveTo(540, 502);
-      rows.forEach((row, i) => {
-        const [dx, dy] = ray(axis, i, value ?? row[axis]);
-        ctx.lineTo(540 + direction * dx * 2.2, 502 + dy * 2.2);
-      });
-      ctx.closePath();
-      ctx.strokeStyle = value ? "#876976" : color;
-      ctx.lineWidth = value ? 2 : 5;
-      if (!value) {
-        ctx.fillStyle = color + "38";
-        ctx.fill();
-      }
-      ctx.stroke();
-    };
-    for (const v of [25, 50, 75, 100]) shape(v);
-    rows.forEach((_, i) => {
-      const [dx, dy] = ray(axis, i, 100);
-      ctx.beginPath();
-      ctx.moveTo(540, 502);
-      ctx.lineTo(540 + direction * dx * 2.2, 502 + dy * 2.2);
-      ctx.stroke();
-      line(
-        copy.pairs[i][j ? "shortVirtue" : "shortSin"],
-        j ? 785 : 295,
-        510 + (i - 3) * 66,
-        270,
-        24,
-        color,
-        j ? "left" : "right",
-      );
-    });
-    shape();
-    line([r.red, r.gold][j] + " · " + u[3 + j], x, 793, 440, 30, color, "left");
-    const highest = Math.max(...rows.map((r) => r[axis]));
-    const leaders = rows.filter((row) => row[axis] === highest).length;
-    line(
-      u[3 + j] + " · " + r.peak + " " + Math.round(highest),
-      x,
-      195,
-      440,
-      28,
-      color,
-      "left",
-    );
-    line(
-      leaders > 1
-        ? r.tie + " × " + leaders
-        : copy.pairs[rows.findIndex((row) => row[axis] === highest)][
-            j ? "shortVirtue" : "shortSin"
-          ],
-      x,
-      239,
-      440,
-      27,
-      ink,
-      "left",
-    );
-    rows.forEach((row, i) => {
-      const value = row[axis],
-        y = 865 + i * 51;
-      const shade = value === highest ? color : ink;
-      line(String(i + 1), x, y, 31, 22, shade, "left");
-      line(
-        copy.pairs[i][j ? "shortVirtue" : "shortSin"],
-        x + 43,
-        y,
-        298,
-        26,
-        shade,
-        "left",
-      );
-      line(String(Math.round(value)), x + 432, y, 75, 30, shade, "right");
-    });
-  });
-  ctx.drawImage(qr, rtl ? 822 : 70, 1215);
-  line(u[38], 299, 1270, 727, 30, ink, "left");
-  line(u[1], 299, 1327, 730, 23, ink, "left");
-  line("fermatmind.com · " + lang, 299, 1380, 727, 26, colors[1], "left");
+  const { roundPoster } = await import("./roundPoster");
+  roundPoster(ctx, qr, copy, u, rows, line, lang, drawFamily);
   return new Promise<Blob>((resolve, reject) =>
     canvas.toBlob((b) => (b ? resolve(b) : reject(Error("PNG"))), "image/png"),
   );

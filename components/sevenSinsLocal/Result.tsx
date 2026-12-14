@@ -2,7 +2,8 @@ import { useRef, useEffect, use, Suspense } from "react";
 import type { PageProps } from "@/lib/sevenSinsLocal/content";
 import type { sevenSinsCardPeaks } from "@/lib/questionnaires/sevenSinsCard";
 import { guides, test, article } from "@/lib/sevenSinsLocal/registry";
-import { Radar, tracks, type Scores } from "./Radar";
+import { tracks, type Scores } from "./Radar";
+import { Round } from "./Round";
 import { SaveCard } from "./SaveCard";
 import s from "./local.module.css";
 
@@ -42,12 +43,12 @@ export function Result({
   }, []);
   const root = "/" + lang;
   return (
-    <main className={s.read}>
+    <main className={s.read} data-round-result>
       <a href={root + test}>
         {lang === "ar" ? "→" : "←"} {u[31]}
       </a>
       <h1 tabIndex={-1} ref={heading}>
-        {u[34]} · {copy.h1}
+        {lang === "ja" ? "七つの大罪と美徳の診断結果" : u[34] + " · " + copy.h1}
       </h1>
       <p>{r.scope}</p>
       <div className={s.grid}>
@@ -59,11 +60,12 @@ export function Result({
           return (
             <div key={track} data-peak={track}>
               <strong>
-                {u[3 + i]} · {r.peak} {Math.round(peak)}/100
+                {u[3 + i]} · {r.peak}{" "}
+                <bdi dir="ltr">{Math.round(peak)}/100</bdi>
               </strong>
               {names.length > 1 && (
                 <div data-tie>
-                  {r.tie} × {names.length}
+                  {r.tie} <bdi dir="ltr">× {names.length}</bdi>
                 </div>
               )}
               <p>{names.join(" · ")}</p>
@@ -72,10 +74,45 @@ export function Result({
         })}
       </div>
       <p data-pattern={pattern}>
-        <strong>{r[pattern]}</strong>
+        <strong>
+          {rows.every(
+            (row) => row.sin === rows[0].sin && row.virtue === rows[0].virtue,
+          )
+            ? lang === "ja"
+              ? "両側とも7項目が同点です。点数だけで一つに絞らず、最近の行動を一つ思い出してみましょう。"
+              : r.tied
+            : r[pattern]}
+        </strong>
       </p>
-      <Radar rtl={lang === "ar"} rows={rows} copy={copy} u={u} />
-      <SaveCard {...props} rows={rows} />
+      <>
+        <Round rtl={lang === "ar"} rows={rows} copy={copy} u={u} />
+        <SaveCard {...props} rows={rows} />
+        <p>{copy.feature.reading}</p>
+        <table>
+          <caption>{r.all} · 0–100</caption>
+          <thead>
+            <tr>
+              <th>{u[3]}</th>
+              <th>{u[4]}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map((row, i) => (
+              <tr key={i}>
+                {tracks.map((t) => (
+                  <td key={t} data-ent-chart-label>
+                    {copy.pairs[i][t]}{" "}
+                    {row[t] === Math.max(...rows.map((a) => a[t])) && (
+                      <small>{r.peak} </small>
+                    )}
+                    <b>{Math.round(row[t])}</b>
+                  </td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </>
       <section>
         <h2 id="readings" tabIndex={-1}>
           {u[7]}
@@ -113,15 +150,16 @@ export function Result({
       {copy.pairs.map((p, i) => (
         <section key={i} data-pair={i}>
           <h2 id={"pair-" + i} tabIndex={-1}>
-            {i + 1}. {p.title}
+            {lang === "ar" ? <bdi dir="ltr">{i + 1}</bdi> : `${i + 1}.`}{" "}
+            {p.title}
           </h2>
           <p>
             <strong>
-              {p.sin} {Math.round(rows[i].sin)}/100 · {p.virtue}{" "}
-              {Math.round(rows[i].virtue)}/100
+              {p.sin} <bdi dir="ltr">{Math.round(rows[i].sin)}/100</bdi> ·{" "}
+              {p.virtue} <bdi dir="ltr">{Math.round(rows[i].virtue)}/100</bdi>
             </strong>
           </p>
-          <p>{p.hook}</p>
+          <p>{p.sections[0].paragraphs[0]}</p>
           <h3>{p.sections[2].title}</h3>
           <p>{p.scene}</p>
           <p>{p.sections[2].paragraphs[0]}</p>
@@ -134,7 +172,10 @@ export function Result({
           <details>
             <summary>{r.more}</summary>
             {p.sections.map((part, j) => {
-              const rest = part.paragraphs.slice([2, 4, 5].includes(j) ? 1 : 0);
+              const rest = part.paragraphs.slice(
+                [2, 4, 5].includes(j) || j === 0 ? 1 : 0,
+                j === 4 ? 2 : undefined,
+              );
               return (
                 rest.length > 0 && (
                   <div key={j}>

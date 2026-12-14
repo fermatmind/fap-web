@@ -6,8 +6,8 @@
   "summary": "FermatMind testi, Hristiyanlık geleneğindeki yedi ölümcül günahı ve yedi erdemi günlük tepkiler üzerine düşünmek için birer benzetme olarak kullanır. Son dört haftayı ele alan 28 soru, ikişer yanıtla hesaplanan 14 ayrı puan verir. Ücretsiz sonuç ekranında bir radar grafiği, günlük yaşamdan örnekler içeren yedi açıklama ve kaydedilebilen bir sonuç kartı yer alır. Eğlence ve kendini gözlemleme amacı taşıyan bu çalışma tanı koymaz.",
   "faq": [
     {
-      "q": "Test ne kadar sürer?",
-      "a": "Hızlı yanıt verirseniz yaklaşık 4–5 dakika sürer."
+      "q": "Test ne kadar sürer? Tekrar çözebilir miyim?",
+      "a": "Yaklaşık 4–5 dakika sürer. Tekrar başladığınızda yanıtlarınız silineceği için önce sonuç görselini kaydedin."
     },
     {
       "q": "Üyelik gerekir mi?",
@@ -28,37 +28,15 @@
     {
       "q": "Kartı nasıl kaydederim?",
       "a": "Sonuç ekranında kartı 1080 × 1440 piksel boyutunda PNG olarak kaydetme seçeneğini kullanın."
+    },
+    {
+      "q": "35 veya 70 soruluk testlerden ve ücretli raporlardan farkı nedir?",
+      "a": "FermatMind’ın 28 soruluk testinde her puan iki soruya dayanır. Sonuçları görmek ve görseli kaydetmek ücretsizdir. Diğer testlerin soruları ve hesaplama yöntemleri farklı olabileceğinden puanlar doğrudan karşılaştırılamaz."
+    },
+    {
+      "q": "Sonuçlar ne kadar güvenilir? Test tanı koyar mı?",
+      "a": "Son 4 haftadaki tepkilerinizi gözden geçirmenize yardımcı olur. Testin güvenirliği ve geçerliği henüz doğrulanmamıştır. Tanı koymaz, kişiliğiniz ya da ahlakınız hakkında hüküm vermez."
     }
-  ],
-  "questions": [
-    "İyi bildiğim bir konuda kendi görüşümün başkalarınınkinden daha güvenilir olduğunu varsayma eğilimindeyim.",
-    "Biri gerçekten yaptığım bir hatayı gösterdiğinde yanıldığımı kabul etmeye hazırım.",
-    "Bir işi birlikte bitirdiğimizde başarıdan bana daha büyük bir pay verilmesini isterim.",
-    "Ortak bir başarıdan söz ederken başkalarının katkılarını da belirtirim.",
-    "Elimde yeterince kaynak olsa bile fırsat bulduğumda kendime fazladan pay ayırmak isterim.",
-    "Elimde başka birinin ihtiyaç duyduğu bir şeyden fazladan varsa paylaşmayı teklif ederim.",
-    "Ek bir kazanç paylaşılırken başkaları da aynı hakka sahip olsa bile daha büyük bir pay isterim.",
-    "Birinin yardıma ihtiyacı olduğunda ve boş vaktim varsa vaktimin bir kısmını ona ayırmaya gönüllüyüm.",
-    "Birine karşı güçlü bir çekim hissettiğimde aramızdaki yakınlığı hızla artırma isteği duyarım.",
-    "Yakınlaşmada bir adım daha atmadan önce karşımdaki kişinin de bunu istediğinden emin olurum.",
-    "Birine karşı güçlü bir çekim hissettiğimde o anki dürtüye kolayca kapılırım.",
-    "Çekim karşılıklı olsa bile kendimi rahat hissettiğim bir hızda ilerlerim.",
-    "Benimle benzer durumda olan biri istediğim bir fırsatı yakaladığında ona içerlememek bana zor gelir.",
-    "Aynı fırsatı ben de istemiş olsam bile fırsatı yakalayan kişiyi içtenlikle kutlamaya hazırım.",
-    "Benimle benzer durumda olan birinin işleri benden daha iyi gidiyor gibi göründüğünde bende eksik olan şeyleri düşünüp dururum.",
-    "Bir arkadaşımın zorlandığını gördüğümde önce neye ihtiyacı olduğunu öğrenmeye gönüllüyüm.",
-    "Atıştırırken, video izlerken veya oyun oynarken çoğu zaman planladığım miktarı ya da süreyi aşarım.",
-    "Uzayabilecek keyifli bir etkinliğe başlamadan önce ne zaman duracağımı belirlerim.",
-    "Yeterince tatmin olmuş olsam bile keyif aldığım şey hâlâ elimin altındaysa bir tane daha almak bana kolay gelir.",
-    "Yeterli olduğunu hissettiğimde kendime koyduğum sınırda durabilirim.",
-    "Kırıldığımda genellikle hemen sert bir ses tonuyla karşılık veririm.",
-    "Bir anlaşmazlık sırasında öfkemin arttığını fark ettiğimde yanıt vermeden önce kendime biraz zaman tanırım.",
-    "Bir tartışmadan sonra karşımdakine lafla nasıl misilleme yapabileceğimi düşünüp dururum.",
-    "Bir sorun hemen çözülemiyorsa karşımdaki kişiye konuyla ilgilenmesi için zaman tanırım.",
-    "İlk adımı bilsem bile yapmam gereken bir işe başlamayı sık sık ertelerim.",
-    "Bir iş bana zor geldiğinde üstesinden gelebileceğim küçük bir adımla başlarım.",
-    "Yeterince dinlenmiş olsam bile planladığım işe dönmeyi sık sık ertelerim.",
-    "Önemli bir iş birkaç gün sürdüğünde her seferinde biraz daha ilerlemek için zaman ayırırım."
   ],
   "options": [
     "Beni hiç anlatmıyor",
@@ -581,5 +559,91 @@
     "even": "En yüksek puanlar birbirine yakın. Son haftalardan iki durumu karşılaştırın.",
     "scope": "Her puan 0 ile 100 arasındadır ve son dört haftayı yansıtır. İki yön ayrı ayrı hesaplanır.",
     "saveNote": "Paylaşmadan önce görselde nelerin göründüğünü kontrol edin."
+  },
+  "items": {
+    "VIRTUES_DUAL_001": "İyi bildiğim bir konuda kendi görüşümün başkalarınınkinden daha güvenilir olduğunu varsayma eğilimindeyim.",
+    "VIRTUES_DUAL_002": "Biri gerçekten yaptığım bir hatayı gösterdiğinde yanıldığımı kabul etmeye hazırım.",
+    "VIRTUES_DUAL_003": "Bir işi birlikte bitirdiğimizde başarıdan bana daha büyük bir pay verilmesini isterim.",
+    "VIRTUES_DUAL_004": "Ortak bir başarıdan söz ederken başkalarının katkılarını da belirtirim.",
+    "VIRTUES_DUAL_005": "Elimde yeterince kaynak olsa bile fırsat bulduğumda kendime fazladan pay ayırmak isterim.",
+    "VIRTUES_DUAL_006": "Elimde başka birinin ihtiyaç duyduğu bir şeyden fazladan varsa paylaşmayı teklif ederim.",
+    "VIRTUES_DUAL_007": "Ek bir kazanç paylaşılırken başkaları da aynı hakka sahip olsa bile daha büyük bir pay isterim.",
+    "VIRTUES_DUAL_008": "Birinin yardıma ihtiyacı olduğunda ve boş vaktim varsa vaktimin bir kısmını ona ayırmaya gönüllüyüm.",
+    "VIRTUES_DUAL_009": "Birine karşı güçlü bir çekim hissettiğimde aramızdaki yakınlığı hızla artırma isteği duyarım.",
+    "VIRTUES_DUAL_010": "Yakınlaşmada bir adım daha atmadan önce karşımdaki kişinin de bunu istediğinden emin olurum.",
+    "VIRTUES_DUAL_011": "Birine karşı güçlü bir çekim hissettiğimde o anki dürtüye kolayca kapılırım.",
+    "VIRTUES_DUAL_012": "Çekim karşılıklı olsa bile kendimi rahat hissettiğim bir hızda ilerlerim.",
+    "VIRTUES_DUAL_013": "Benimle benzer durumda olan biri istediğim bir fırsatı yakaladığında ona içerlememek bana zor gelir.",
+    "VIRTUES_DUAL_014": "Aynı fırsatı ben de istemiş olsam bile fırsatı yakalayan kişiyi içtenlikle kutlamaya hazırım.",
+    "VIRTUES_DUAL_015": "Benimle benzer durumda olan birinin işleri benden daha iyi gidiyor gibi göründüğünde bende eksik olan şeyleri düşünüp dururum.",
+    "VIRTUES_DUAL_016": "Bir arkadaşımın zorlandığını gördüğümde önce neye ihtiyacı olduğunu öğrenmeye gönüllüyüm.",
+    "VIRTUES_DUAL_017": "Atıştırırken, video izlerken veya oyun oynarken çoğu zaman planladığım miktarı ya da süreyi aşarım.",
+    "VIRTUES_DUAL_018": "Uzayabilecek keyifli bir etkinliğe başlamadan önce ne zaman duracağımı belirlerim.",
+    "VIRTUES_DUAL_019": "Yeterince tatmin olmuş olsam bile keyif aldığım şey hâlâ elimin altındaysa bir tane daha almak bana kolay gelir.",
+    "VIRTUES_DUAL_020": "Yeterli olduğunu hissettiğimde kendime koyduğum sınırda durabilirim.",
+    "VIRTUES_DUAL_021": "Kırıldığımda genellikle hemen sert bir ses tonuyla karşılık veririm.",
+    "VIRTUES_DUAL_022": "Bir anlaşmazlık sırasında öfkemin arttığını fark ettiğimde yanıt vermeden önce kendime biraz zaman tanırım.",
+    "VIRTUES_DUAL_023": "Bir tartışmadan sonra karşımdakine lafla nasıl misilleme yapabileceğimi düşünüp dururum.",
+    "VIRTUES_DUAL_024": "Bir sorun hemen çözülemiyorsa karşımdaki kişiye konuyla ilgilenmesi için zaman tanırım.",
+    "VIRTUES_DUAL_025": "İlk adımı bilsem bile yapmam gereken bir işe başlamayı sık sık ertelerim.",
+    "VIRTUES_DUAL_026": "Bir iş bana zor geldiğinde üstesinden gelebileceğim küçük bir adımla başlarım.",
+    "VIRTUES_DUAL_027": "Yeterince dinlenmiş olsam bile planladığım işe dönmeyi sık sık ertelerim.",
+    "VIRTUES_DUAL_028": "Önemli bir iş birkaç gün sürdüğünde her seferinde biraz daha ilerlemek için zaman ayırırım."
+  },
+  "feature": {
+    "roles": [
+      [
+        "Kendi yargına güvenmek",
+        "Hatayı kabul etmek",
+        "Dinlemeyi bilen özgüvenli kişi",
+        "Fikrinize güvenseniz de daha güçlü kanıtlar gördüğünüzde görüşünüzü değiştirebilirsiniz."
+      ],
+      [
+        "Fazladan pay ayırmak",
+        "Fazlasını paylaşmak",
+        "Tedbirli yardımsever",
+        "Kendiniz için bir miktar yedek tutmak isterken zor durumda olan birine de el uzatmak istersiniz."
+      ],
+      [
+        "Hemen yakınlaşmak istemek",
+        "İki tarafın da isteğini gözetmek",
+        "Sınırları gözeten tutkulu kişi",
+        "Bir an önce yakınlaşmak isteseniz de karşınızdaki kişinin de bunu istediğinden emin olursunuz."
+      ],
+      [
+        "Kendini başkalarıyla kıyaslamak",
+        "Başkasının sevincini paylaşmak",
+        "Alkışlayan rakip",
+        "İstediğiniz fırsatı arkadaşınız yakaladığında hem hayal kırıklığı yaşar hem de onu kutlamak istersiniz."
+      ],
+      [
+        "Biraz daha devam etmek istemek",
+        "Zamanında bırakmak",
+        "Tadında bırakmayı bilen izleyici",
+        "Sonraki bölümü merak etseniz de yarın dinç kalkmak için bugünlük izlemeyi bırakırsınız."
+      ],
+      [
+        "Hemen karşılık vermek istemek",
+        "Yanıt vermeden önce beklemek",
+        "Sessiz yanardağ",
+        "Öfkeyle bir yanıt yazmaya başlasanız da göndermeden önce bir kez daha okursunuz."
+      ],
+      [
+        "Başlamayı ertelemek",
+        "Adım adım ilerlemek",
+        "Geç başlayıp bitiren koşucu",
+        "İşe koyulmanız zaman alır ama bir kez başladıktan sonra her gün biraz daha ilerlersiniz."
+      ]
+    ],
+    "intro": "Son 4 haftayı düşünerek 28 soruyu yanıtlayın. Radar grafiğinde 14 puanı karşılaştırın ve görseli ücretsiz kaydedin.",
+    "jump": "7 çifti görün",
+    "signals": "Günlük hayattan 7 tepki çifti",
+    "first": "İlk tepki",
+    "other": "Diğer tepki",
+    "toc": "İçindekiler",
+    "back": "Test tanıtımına dön",
+    "answered": "Yanıtlanan",
+    "reading": "Nokta merkezden uzaklaştıkça ilgili ifadeler sizi daha iyi anlatıyor demektir. İki taraf farklı sorularla hesaplandığından her iki puan da yüksek olabilir. Puanlar bir sıralama ya da kişiliğiniz hakkında bir hüküm değildir.",
+    "method": "Her puan için iki yanıtın ortalamasından 1 çıkarılır ve sonuç 25 ile çarpılır. En yüksek puanlar ve eşitlikler yuvarlamadan önce belirlenir. Yedi günahın adları Katolik Kilisesi Din ve Ahlak İlkeleri’ne (§1866) dayanır. Sorular ve eşleştirmeler bu teste özgüdür. Test tanı koymaz."
   }
 }
