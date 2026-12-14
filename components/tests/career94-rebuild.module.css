@@ -756,3 +756,15 @@
     & .chapter :is(.lead,.caption) { font-size: 1rem; }
   }
 }
+
+/* Keep the shared landing shell, sample and questionnaire on one Traditional Chinese typeface. */
+.landing[data-landing-locale="zh-TW"] {
+  --career-tw-font: "PingFang TC", "Noto Sans TC", "Noto Sans CJK TC", "Microsoft JhengHei", system-ui, sans-serif;
+  --serif: var(--career-tw-font);
+  font-family: var(--career-tw-font);
+}
+
+.landing[data-landing-locale="zh-TW"] *,
+.landing[data-landing-locale="zh-TW"] [data-career-hero] p {
+  font-family: var(--career-tw-font);
+}
