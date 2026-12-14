@@ -119,8 +119,11 @@ describe("T076 original gender-neutral Egen-Teto first-move edition", () => {
           expect(dom.querySelector("h1")?.textContent).toBe(profile.title[locale]);
           for (const section of profile.sections) { expect(dom.querySelector(`#report-${section.id} h2`)?.textContent).toBe(section.title[locale]); for (const paragraph of section.paragraphs) expect(dom.textContent).toContain(paragraph[locale]); }
           expect(meta.title).toBe(profile.seo!.title[locale]); expect(meta.description).toBe(profile.seo!.description[locale]); expect(meta.alternates?.canonical).toBe(`https://fermatmind.com${publicPath}`);
-          expect(meta.alternates?.languages).toMatchObject({ en: `https://fermatmind.com/en/tests/explore/egen-teto/results/${profile.id}`, "zh-CN": `https://fermatmind.com/zh/tests/explore/egen-teto/results/${profile.id}` });
-          expect(maps.some(e => e.loc === `https://fermatmind.com${publicPath}`)).toBe(true); expect(isMissingFunRoute(publicPath)).toBe(false);
+          const combination = profile.id === "tie";
+          if (combination) expect(meta.alternates?.languages).toBeUndefined();
+          else expect(meta.alternates?.languages).toMatchObject({ en: `https://fermatmind.com/en/tests/explore/egen-teto/results/${profile.id}`, "zh-CN": `https://fermatmind.com/zh/tests/explore/egen-teto/results/${profile.id}` });
+
+          expect(maps.some(e => e.loc === `https://fermatmind.com${publicPath}`)).toBe(!combination); expect(isMissingFunRoute(publicPath)).toBe(false);
           expect(dom.querySelector('[aria-label="Raw choice counts for this attempt"]')).toBeNull();
           if (locale === "en") expect(dom.textContent).not.toMatch(/\p{Script=Han}/u);
         }

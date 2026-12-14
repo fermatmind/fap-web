@@ -147,7 +147,8 @@ describe("original adult age-context choices and all seven complete readings", (
         expect(dom.querySelector("h1")?.textContent).toBe(entertainmentGuideProfile(quiz.slug, locale, p).title[locale]);
         for (const section of p.sections) for (const text of section.paragraphs) expect(dom.textContent).toContain(text[locale]);
         const meta = await guide.generateMetadata(props); expect(meta.title).toBe(entertainmentGuideProfile(quiz.slug, locale, p).seo!.title[locale]); expect(meta.description).toBe(entertainmentGuideProfile(quiz.slug, locale, p).seo!.description[locale]);
-        expect(meta.alternates?.canonical).toBe("https://fermatmind.com" + path); expect(maps.filter(v => v.loc === "https://fermatmind.com" + path)).toHaveLength(1);
+        expect(meta.alternates?.canonical).toBe("https://fermatmind.com" + path); const combination = /-(tie|tied)$/.test(p.id);
+        expect(maps.filter(v => v.loc === "https://fermatmind.com" + path)).toHaveLength((!combination || (locale === "zh" && p.id === "older-younger-tie")) ? 1 : 0);
       }
     }
     for (const id of ["SINGLE_OLDER", "OLDER_PARTNER_CONTEXT", "unknown"]) await expect(guide.default({ params: Promise.resolve({ locale: "en", slug: quiz.slug, profile: id }) })).rejects.toThrow();

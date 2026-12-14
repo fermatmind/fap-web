@@ -51,8 +51,11 @@ describe("Result-specific bilingual search assets for the four early complete qu
           expect(metadata.title).toBe(profile.seo!.title[locale]); expect(metadata.description).toBe(profile.seo!.description[locale]);
           expect(metadata.openGraph?.title).toBe(profile.seo!.title[locale]); expect(metadata.openGraph?.description).toBe(profile.seo!.description[locale]);
           expect(metadata.alternates?.canonical).toBe(`https://fermatmind.com${path}`);
-          expect(metadata.alternates?.languages).toMatchObject({ en: `https://fermatmind.com${questionnaireGuidePath("en", slug, profile.id)}`, "zh-CN": `https://fermatmind.com${questionnaireGuidePath("zh", slug, profile.id)}` });
-          expect(maps.some(e => e.loc === `https://fermatmind.com${path}`)).toBe(true);
+          const combination = profile.id.startsWith("tied-");
+          if (combination) expect(metadata.alternates?.languages).toBeUndefined();
+          else expect(metadata.alternates?.languages).toMatchObject({ en: `https://fermatmind.com${questionnaireGuidePath("en", slug, profile.id)}`, "zh-CN": `https://fermatmind.com${questionnaireGuidePath("zh", slug, profile.id)}` });
+
+          expect(maps.some(e => e.loc === `https://fermatmind.com${path}`)).toBe(!combination);
           const title = dom.querySelector("h1")!;
           expect(title.textContent).toBe(profile.title[locale]);
           const lead = title.nextElementSibling;

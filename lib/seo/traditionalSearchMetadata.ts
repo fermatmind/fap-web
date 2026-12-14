@@ -1,3 +1,4 @@
+import { resultSearchMetadata } from "@/lib/seo/resultSearchPolicy";
 import { test as sinsTest, guides as sinsGuides } from "@/lib/sevenSinsLocal/registry";
 import { CAREER_ASSESSMENT_LANDING_PATH } from "@/lib/career/assessmentEntry";
 import { isTraditionalCombinationInterestPath } from "@/lib/career/interestDirectoryRoutes";
@@ -40,7 +41,7 @@ export function traditionalSearchEquivalent(pathname: string): string | null {
 export function traditionalSearchMetadata(path: string, metadata: Metadata): Metadata {
   if (isConfiguredStagingSiteUrl() || traditionalSearchEquivalent(path) !== path) return metadata;
   const suffix = path.slice("/zh-TW".length);
-  return {
+  return resultSearchMetadata(path, {
     ...metadata,
     robots: { index: true, follow: true },
     alternates: {
@@ -52,5 +53,5 @@ export function traditionalSearchMetadata(path: string, metadata: Metadata): Met
         "x-default": `${CANONICAL_SITE_URL}/en${suffix}`,
       },
     },
-  };
+  });
 }
