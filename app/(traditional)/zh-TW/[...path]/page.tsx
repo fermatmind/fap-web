@@ -39,6 +39,8 @@ async function readMetadata(props: Props): Promise<Metadata> {
   const coordinates = /^\/zh-TW\/tests\/explore\/political-coordinates(?:\/(take)|\/results\/([a-z-]+))?$/.exec(path);
   if (coordinates?.[2] === "take") notFound();
   if (coordinates) return (await import("@/components/questionnaires/coordinates/Page")).coordinateMetadata("zh-TW", coordinates[1] ?? coordinates[2] ?? "");
+  if (path === "/zh-TW/tests/explore/8-values-political" || path === "/zh-TW/tests/explore/8-values-political/take")
+    return (await import("@/components/questionnaires/values/Page")).valuesMetadata("zh-TW", path.endsWith("/take"));
   const mixed = traditionalMixedQuestionnaireRoute(path.slice("/zh-TW".length));
   if (mixed) {
     const { traditionalMixedQuestionnaireMetadata } = await import("@/components/i18n/zh-TW/TraditionalMixedQuestionnairePage");
@@ -95,10 +97,16 @@ export default async function TraditionalPage(props: Props) {
   const coordinates = /^\/zh-TW\/tests\/explore\/political-coordinates(?:\/(take)|\/results\/([a-z-]+))?$/.exec(path);
   if (coordinates?.[2] === "take") notFound();
   if (coordinates) return (await import("@/components/questionnaires/coordinates/Page")).coordinatePage("zh-TW", coordinates[1] ?? coordinates[2] ?? "");
+  if (path === "/zh-TW/tests/explore/8-values-political" || path === "/zh-TW/tests/explore/8-values-political/take")
+    return (await import("@/components/questionnaires/values/Page")).valuesPage("zh-TW", path.endsWith("/take"));
   const landingSlug = /^\/zh-TW\/tests\/explore\/([^/]+)$/u.exec(path)?.[1];
   const category = catalog.find((quiz) => quiz.slug === landingSlug)?.category;
   const guide = /^\/zh-TW\/tests\/explore\/([^/]+)\/results\/([^/]+)$/u.exec(path);
   const landing = async (content: ReactNode, getQuiz?: () => Promise<import("@/lib/questionnaires/types").Questionnaire | null | undefined>) => {
+    if (guide?.[1] === "8-values-political") {
+      const { traditionalGuideSchema } = await import("@/components/questionnaires/values/Page");
+      return <>{await traditionalGuideSchema(guide[2])}{content}<ArchiveGuideShare slug={guide[1]} id={guide[2]} locale="zh-TW" /></>;
+    }
     if (!landingSlug) return guide ? <>{content}<ArchiveGuideShare slug={guide[1]} id={guide[2]} locale="zh-TW" /></> : content;
     const quiz = hasPortfolioLanding(landingSlug) ? await getQuiz?.() : null;
     if (quiz && hasPortfolioFlagship(landingSlug)) return <PortfolioFlagshipLanding quiz={quiz} locale="zh-TW" />;

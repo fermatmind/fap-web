@@ -16,6 +16,7 @@ const isExplore = (slug: string) =>
 export async function generateMetadata(props: Props) {
   const pc = await props.params;
   if (pc.slug === "political-coordinates") return (await import("@/components/questionnaires/coordinates/Page")).coordinateMetadata(pc.locale, "");
+  if (pc.slug === "8-values-political") return (await import("@/components/questionnaires/values/Page")).valuesMetadata(pc.locale, false);
   const { locale, slug } = await props.params;
   if (!isExplore(slug)) return { robots: { index: false, follow: false } };
   const metadata = await buildMetadata(props);
@@ -29,6 +30,7 @@ export async function generateMetadata(props: Props) {
 export default async function ExplorePage(props: Props) {
   const pc = await props.params;
   if (pc.slug === "political-coordinates") return (await import("@/components/questionnaires/coordinates/Page")).coordinatePage(pc.locale, "");
+  if (pc.slug === "8-values-political") return (await import("@/components/questionnaires/values/Page")).valuesPage(pc.locale, false);
   if (!isExplore((await props.params).slug)) notFound();
   const { slug, locale } = await props.params;
   if (slug === "seven-sins-virtues-test") return Page(props);

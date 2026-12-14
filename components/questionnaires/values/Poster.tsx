@@ -1,0 +1,182 @@
+import { useId } from "react";
+import QRCode from "qrcode";
+import { axes, colors, copy, entry, focus, headline, type FormText, type Scores } from "./model";
+
+function qr(url: string) {
+  const m = QRCode.create(url, { errorCorrectionLevel: "M" }).modules;
+  let d = "";
+  for (let i = 0; i < m.size; i++)
+    for (let j = 0; j < m.size; j++) if (m.get(i, j)) d += "M" + j + " " + i + "h1v1h-1z";
+  return (
+    <svg
+      x="39"
+      y="682"
+      width="90"
+      height="90"
+      viewBox={[-4, -4, m.size + 8, m.size + 8].join(" ")}
+      shapeRendering="crispEdges"
+    >
+      <rect x="-4" y="-4" width={m.size + 8} height={m.size + 8} fill="white" />
+      <path fill="#081932" d={d} />
+    </svg>
+  );
+}
+const gold = "#ffdb9a";
+export function Poster({
+  text,
+  scores,
+  tall = false,
+  demo = false,
+}: {
+  text: FormText;
+  scores?: Scores;
+  tall?: boolean;
+  demo?: boolean;
+}) {
+  const key = "v" + useId().replace(/[^a-zA-Z0-9]/g, ""),
+    t = copy(text.lang),
+    en = text.lang === "en",
+    i = scores ? focus(scores) : -1;
+  const name = scores ? headline(text, scores) : t("换你来选", "換你來選", "Your turn");
+  const h = tall ? 1066.6667 : 800,
+    dy = h - 800;
+  const title = t("8values 政治价值观测试", "8values 政治價值觀測驗", "8values Political Test");
+  const desc = scores
+    ? axes
+        .map(
+          ({ axis }, k) =>
+            text.poles[k][0] +
+            " " +
+            scores[axis].percentage +
+            "%, " +
+            text.poles[k][1] +
+            " " +
+            scores[axis].complement +
+            "%",
+        )
+        .join(" · ")
+    : t("邀请图，不含分数", "邀請圖，不含分數", "Invitation without scores");
+  return (
+    <svg
+      role="img"
+      aria-label={(demo ? t("模拟答卷", "模擬作答", "Example") + " · " : "") + title + " · " + desc}
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox={"0 0 600 " + h}
+      width="1080"
+      height={tall ? 1920 : 1440}
+      fontFamily="Arial, PingFang SC, Microsoft YaHei, sans-serif"
+      fontWeight="600"
+      fill="#f6f8ff"
+    >
+      <defs>
+        <radialGradient id={key} cx=".83" cy=".08" r=".95">
+          <stop stopColor="#294971" />
+          <stop offset=".57" stopColor="#132946" />
+          <stop offset="1" stopColor="#08172b" />
+        </radialGradient>
+      </defs>
+      <rect width="600" height={h} fill={"url(#" + key + ")"} />
+      <g transform={"translate(468 " + (145 + dy * 0.16) + ")"} stroke={gold} fill="none">
+        {Array.from({ length: 26 }, (_, j) => (
+          <ellipse key={j} rx="205" ry="117" transform={"rotate(" + j * 7 + ")"} opacity=".13" strokeWidth=".8" />
+        ))}
+        <circle r="103" fill="#0e213b" strokeWidth="2" />
+        <circle r="94" strokeWidth="7" strokeDasharray="1 4" />
+        <circle r="84" strokeWidth="1" />
+        <path
+          strokeWidth="3"
+          strokeLinejoin="round"
+          d="M0 -68L42 -42L68 0L42 42L0 68L-42 42L-68 0L-42 -42ZM0 -68L0 68M-68 0H68M-42 -42L42 42M42 -42L-42 42"
+        />
+        {colors.map((c, j) => (
+          <g key={c} transform={"rotate(" + 45 * j + ")"} fill={c} stroke="none">
+            <circle cy="-68" r="6" />
+            <circle cy="68" r="6" />
+          </g>
+        ))}
+        <circle r="25" fill="#122641" />
+        <text y="12" fontSize="36" fill={gold} stroke="none" textAnchor="middle">
+          8
+        </text>
+      </g>
+      <text x="34" y="48" fontSize="25">
+        FermatMind
+      </text>
+      <text x="34" y="91" fontSize="20" fill={gold}>
+        {title}
+      </text>
+      <g transform={"translate(0 " + dy * 0.27 + ")"}>
+        <text x="32" y="166" fontSize={en ? 32 : 45} fontWeight="800">
+          {name}
+        </text>
+        <text x="35" y="209" fontSize={en ? 18 : 21} fill="#c2d3ea">
+          {demo
+            ? t("模拟答卷 · 70 题", "模擬作答 · 70 題", "Sample · 70 items")
+            : scores
+              ? t("本次选择 · 仅供自我探索", "本次選擇 · 僅供自我探索", "This run · For reflection")
+              : t("邀请你回答 70 道题", "邀請你回答 70 道題", "Try all 70 questions")}
+        </text>
+      </g>
+      {scores ? (
+        axes.map(({ axis }, j) => {
+          const s = scores[axis],
+            color = colors[j],
+            x = 40 + s.percentage * 5.2;
+          return (
+            <g key={axis} transform={"translate(0 " + (264 + dy * 0.42 + j * (94 + dy * 0.13)) + ")"}>
+              <rect x="21" width="558" height="87" rx="14" fill="#050e21" opacity=".46" />
+              <text x="40" y="34" fontSize="21">
+                {text.poles[j][0]}
+              </text>
+              <text x="244" y="34" fontSize="23" fill={color} textAnchor="end">
+                {s.percentage.toFixed(1)}%
+              </text>
+              <text x="356" y="34" fontSize="23" fill={color}>
+                {s.complement.toFixed(1)}%
+              </text>
+              <text x="560" y="34" textAnchor="end" fontSize="21">
+                {text.poles[j][1]}
+              </text>
+              <path d="M40 61H560" stroke="#42516a" strokeWidth="7" strokeLinecap="round" />
+              <path d={"M300 61H" + x} stroke={color} strokeWidth="7" />
+              <path d="M300 49V73" stroke="white" strokeWidth="2" />
+              <circle cx={x} cy="61" r="8" fill={color} stroke="#0c1c35" strokeWidth="3" />
+            </g>
+          );
+        })
+      ) : (
+        <g transform={"translate(0 " + dy * 0.55 + ")"}>
+          <rect x="28" y="265" width="544" height="345" rx="20" fill="#07172f" />
+          {(en
+            ? ["Who should fund research?", "Should public funds or markets", "play the larger role?"]
+            : text.lang === "zh"
+              ? ["研究经费该由谁来出？", "你更看好公共资金，", "还是市场投入？"]
+              : ["研究經費該由誰來出？", "你更看好公共資金，", "還是市場投入？"]
+          ).map((s, j) => (
+            <text key={j} x="55" y={348 + j * 56} fontSize={j ? 27 : 31} fill={j ? "#e0ecff" : gold}>
+              {s}
+            </text>
+          ))}
+          <text x="55" y="552" fontSize="21">
+            {t("答完再比，哪一轴最接近？", "答完再比，哪一軸最接近？", "Which of our four axes will be closest?")}
+          </text>
+        </g>
+      )}
+      <g transform={"translate(0 " + dy + ")"}>
+        <path d="M35 658H565" stroke="#52627c" />
+        {qr("https://fermatmind.com" + entry(text.lang))}
+        <text x="150" y="716" fill={gold} fontSize="22">
+          {scores && i >= 0
+            ? t("你的四轴会是什么样？", "你的四軸會是什麼樣？", "What will your chart look like?")
+            : t("扫码一起测", "掃碼一起測", "Scan to try it")}
+        </text>
+        <text x="150" y="753" fontSize="19" fill="#ccdbee">
+          fermatmind.com
+        </text>
+        <text x="562" y="753" fontSize="16" fill="#ccdbee" textAnchor="end">
+          {t("仅供娱乐", "僅供娛樂", "For fun")}
+        </text>
+      </g>
+    </svg>
+  );
+}
