@@ -1,5 +1,6 @@
 "use client";
 
+import { projectTraditionalResultDisplay } from "@/lib/tests/traditionalAssessmentDisplay";
 import { abortAfter } from "@/lib/browser/compat";
 import dynamic from "next/dynamic";
 import Link from "next/link";
@@ -60,13 +61,16 @@ export function Career94SavedResult({ locale, attemptId, reading = false }: { lo
         if (result.attempt_id.toLowerCase() !== attemptId.toLowerCase()) throw new Error("RESULT_UNAVAILABLE");
         const { buildSavedCareer94Report } = await import("@/components/career/result-v2/savedReportData");
         const report = await buildSavedCareer94Report(result);
-        if (!abort.signal.aborted) setSaved({ result, report });
+        const visible = !report && reading && locale === "zh-TW"
+          ? { ...result, result: await projectTraditionalResultDisplay(result.result, locale) }
+          : result;
+        if (!abort.signal.aborted) setSaved({ result: visible, report });
       })
       .catch(err => {
         if (!abort.signal.aborted) setError(err instanceof Error && err.message === "ACCOUNT_REQUIRED" ? "login" : "unavailable");
       });
     return () => abort.abort();
-  }, [attemptId, retry]);
+  }, [attemptId, retry, locale, reading]);
 
   if (!saved) {
     if (!error) return <p className="mx-auto max-w-xl p-8" role="status">{t.loading}</p>;
@@ -112,8 +116,8 @@ export function Career94SavedResult({ locale, attemptId, reading = false }: { lo
   </div>;
 
   const model = assembleRiasecResultViewModel(result.result, baseLocale);
-  if (reading && locale !== "zh-TW") {
-    return <Career94ReportView model={model} locale={locale} backHref={`/${locale}${resultPath}`} />;
+  if (reading) {
+    return <Career94ReportView model={model} locale={baseLocale} displayLocale={locale} backHref={`/${locale}${resultPath}`} />;
   }
   const pending = ["created", "pending"].includes(result.payment_state ?? "");
   return <>

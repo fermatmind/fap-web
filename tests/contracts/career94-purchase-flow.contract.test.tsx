@@ -58,6 +58,15 @@ describe("Career94 single-click purchase", () => {
     expect(mocks.checkout).not.toHaveBeenCalled();
   });
 
+  it("returns a Taiwan reader to the same locale without changing the offer market", async () => {
+    const save = vi.fn().mockResolvedValue({ ...saved, unlocked: true });
+    render(<Career94SaveResult locale="zh-TW" offers={[offer]} onSave={save} />);
+    fireEvent.click(screen.getByRole("button", { name: "微信支付 · ¥2.99" }));
+    await waitFor(() => expect(mocks.push).toHaveBeenCalledWith(`/zh-TW/career/assessment/result/${id}`));
+    expect(save).toHaveBeenCalledWith("CN_MAINLAND");
+    expect(mocks.checkout).not.toHaveBeenCalled();
+  });
+
   it("opens an existing report without creating another checkout", async () => {
     const save = vi.fn().mockResolvedValue({ ...saved, unlocked: true });
     render(<Career94SaveResult locale="zh" offers={[offer]} onSave={save} />);

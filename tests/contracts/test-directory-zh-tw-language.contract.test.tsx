@@ -84,7 +84,7 @@ describe("TestDirectory /zh-TW/tests card language presentation contract", () =>
     });
     expect(resolveTaiwanCoreCardLanguage("/zh-TW/tests/career-planning-and-work-style-test")).toEqual({
       hrefLang: "zh-TW",
-      state: "zh-TW-landing-zh-CN-take",
+      state: "zh-TW",
     });
     // Jung production route: zh-TW landing -> /zh/tests/jung-archetypes/take
     expect(resolveTaiwanCoreCardLanguage("/zh-TW/tests/jung-archetypes")).toEqual({
@@ -199,8 +199,8 @@ describe("TestDirectory /zh-TW/tests card language presentation contract", () =>
     // Career Assessment: zh-TW landing page -> zh-CN taking flow
     const careerLink = coreLinks.find((el) => el.getAttribute("href") === "/zh-TW/tests/career-planning-and-work-style-test");
     expect(careerLink?.getAttribute("hreflang")).toBe("zh-TW");
-    expect(careerLink?.textContent?.trim()).toBe("查看費馬職業測驗（作答為簡體中文）");
-    expect(careerLink?.getAttribute("aria-label")).toBe("查看費馬職業測驗（作答為簡體中文）");
+    expect(careerLink?.textContent?.trim()).toBe("查看費馬職業測驗");
+    expect(careerLink?.getAttribute("aria-label")).toBe("查看費馬職業測驗");
 
     // Counterexample 1: Jung production route (zh-TW landing -> /zh/tests/jung-archetypes/take)
     const jungLink = coreLinks.find((el) => el.getAttribute("href") === "/zh-TW/tests/jung-archetypes");

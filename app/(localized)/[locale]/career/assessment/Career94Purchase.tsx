@@ -38,9 +38,9 @@ function WaffoReceiptNotice({ offers, locale }: { offers: Career94Offer[]; local
   return <p>{copy[locale]}</p>;
 }
 
-function offerLabel(offer: Career94Offer, zh: boolean): string {
-  const channel = offer.provider === "alipay" ? (zh ? "支付宝" : "Alipay")
-    : offer.currency === "CNY" ? (zh ? "微信支付" : "WeChat Pay") : (zh ? "海外银行卡" : "International card");
+function offerLabel(offer: Career94Offer, zh: boolean, tw = false): string {
+  const channel = offer.provider === "alipay" ? (tw ? "支付寶" : zh ? "支付宝" : "Alipay")
+    : offer.currency === "CNY" ? (zh ? "微信支付" : "WeChat Pay") : (tw ? "海外銀行卡" : zh ? "海外银行卡" : "International card");
   return `${channel} · ${offer.currency === "CNY" ? "¥" : "US$"}${(offer.amount_cents / 100).toFixed(2)}`;
 }
 
@@ -75,12 +75,13 @@ async function launchCheckout(offer: Career94Offer, attemptId: string, locale: D
 }
 
 export function Career94SaveResult({ locale, offers, onSave, complimentary = false }: {
-  locale: Locale;
+  locale: DisplayLocale;
   offers: Career94Offer[];
   complimentary?: boolean;
   onSave: (market: Career94Market) => Promise<Career94Result>;
 }) {
-  const zh = locale === "zh";
+  const zh = locale !== "en";
+  const tw = locale === "zh-TW";
   const router = useRouter();
   const [state, setState] = useState<"idle" | "busy" | "failed">("idle");
   const displayedOffers = useDisplayedOffers(offers, locale);
@@ -110,21 +111,21 @@ export function Career94SaveResult({ locale, offers, onSave, complimentary = fal
 
   if (complimentary) return <div className={styles.purchase}>
     <button type="button" className={styles.cta} onClick={() => void openReport()} disabled={state === "busy"}>
-      {state === "busy" ? (zh ? "正在生成完整报告…" : "Preparing your full report…") : (zh ? "查看完整报告" : "View full report")}
+      {state === "busy" ? (tw ? "正在產生完整報告…" : zh ? "正在生成完整报告…" : "Preparing your full report…") : (tw ? "查看完整報告" : zh ? "查看完整报告" : "View full report")}
     </button>
-    {state === "failed" && <p role="alert">{zh ? "暂时无法打开完整报告，请重试。" : "The full report is unavailable. Try again."}</p>}
+    {state === "failed" && <p role="alert">{tw ? "暫時無法開啟完整報告，請重試。" : zh ? "暂时无法打开完整报告，请重试。" : "The full report is unavailable. Try again."}</p>}
   </div>;
 
   return <div className={styles.purchase}>
     {displayedOffers.map(offer => <button key={`${offer.sku}:${offer.provider}`} type="button" className={styles.cta}
       onClick={() => void openReport(offer)} disabled={state === "busy"}>
-      {state === "busy" ? (zh ? "正在打开收银台…" : "Opening checkout…") : offerLabel(offer, zh)}
+      {state === "busy" ? (tw ? "正在開啟收銀台…" : zh ? "正在打开收银台…" : "Opening checkout…") : offerLabel(offer, zh, tw)}
     </button>)}
-    <p>{zh ? "一次付款，解锁本次完整报告。" : "One payment unlocks this full report."}{" "}
-      <Link href={`/${locale}/refund`}>{zh ? "退款政策" : "Refund policy"}</Link>
+    <p>{tw ? "一次付款，解鎖本次完整報告。" : zh ? "一次付款，解锁本次完整报告。" : "One payment unlocks this full report."}{" "}
+      <Link href={tw ? "/zh-TW/support/payment-refund" : `/${locale}/refund`}>{zh ? "退款政策" : "Refund policy"}</Link>
     </p>
     <WaffoReceiptNotice offers={offers} locale={locale} />
-    {state === "failed" && <p role="alert">{zh ? "暂时无法打开支付，请重试。" : "Checkout is unavailable. Please try again."}</p>}
+    {state === "failed" && <p role="alert">{tw ? "暫時無法開啟付款頁面，請重試。" : zh ? "暂时无法打开支付，请重试。" : "Checkout is unavailable. Please try again."}</p>}
   </div>;
 }
 
@@ -157,7 +158,7 @@ export function Career94Checkout({ locale, attemptId, offers, displayLocale = lo
   return <div className={styles.purchase}>
     {displayedOffers.map(offer => {
       return <button key={`${offer.provider}:${offer.sku}`} type="button" className={styles.cta} onClick={() => { onPaymentClick?.(); void checkout(offer); }} disabled={busy}>
-        {busy ? (zh ? copy("正在打开收银台…", "正在開啟收銀台…") : "Opening checkout…") : (displayLocale === "zh-TW" ? offerLabel(offer, zh).replace("支付宝", "支付寶").replace("海外银行卡", "海外銀行卡") : offerLabel(offer, zh))}
+        {busy ? (zh ? copy("正在打开收银台…", "正在開啟收銀台…") : "Opening checkout…") : offerLabel(offer, zh, displayLocale === "zh-TW")}
       </button>;
     })}
     <p>{zh ? copy("一次付款，解锁本次报告。请在付款前查看", "一次付款，解鎖本次報告。請在付款前查看") : "One payment unlocks this report. Before paying, review the"}{" "}

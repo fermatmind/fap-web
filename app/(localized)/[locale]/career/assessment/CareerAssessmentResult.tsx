@@ -18,6 +18,22 @@ import {
 import type { Career94Premium } from "./career94-api";
 import styles from "./CareerAssessmentResult.module.css";
 
+const careerTaiwanCopy: Record<string, string> = {
+  "费马职业测试 · 94 题": "費馬職涯測驗 · 94 題",
+  "本次霍兰德兴趣代码": "本次何倫碼",
+  "你的霍兰德兴趣代码": "你的何倫碼",
+  "职业深度报告": "職涯深度報告",
+  "职业候选与岗位对比": "職涯方向與職缺比較",
+  "职业行动计划与 PDF": "職涯行動計畫與 PDF",
+  "查看示例报告": "查看報告範例",
+  "回看答卷": "回顧作答",
+  "深度报告预览 · 暂未开放购买": "深度報告預覽 · 目前未開放購買",
+  "职业候选": "可探索的職業",
+  "AI 职业探索提示词": "AI 職涯探索提示詞",
+  "你的职业兴趣轮廓": "你的職業興趣輪廓",
+  "把职业兴趣变成可以验证的方向。": "從職業興趣出發，找出值得實際嘗試的工作方向。",
+};
+
 const portraits: Record<string, string> = {
   R: "realistic", I: "ias-researcher", A: "artistic",
   S: "social", E: "enterprising", C: "conventional",
@@ -49,7 +65,12 @@ export function CareerAssessmentResult({ model, locale, displayLocale = locale, 
       .catch(() => { if (active) setTraditional("failed"); });
     return () => { active = false; };
   }, [displayLocale]);
-  const t = (zh: string, en: string) => locale === "en" ? en : typeof traditional === "function" ? traditional(zh) : zh;
+  const display = (text: string) => {
+    if (displayLocale !== "zh-TW" || typeof traditional !== "function") return text;
+    if (assessment === "riasec60") return traditional(text);
+    return careerTaiwanCopy[text] ?? traditional(text).replaceAll("現實型", "實作型");
+  };
+  const t = (zh: string, en: string) => locale === "en" ? en : display(zh);
   const holland = assessment === "riasec60";
   const reportTitle = holland ? t("霍兰德职业兴趣深度报告", "Holland career interest deep report") : t("职业深度报告", "Career deep report");
   const modules = holland ? reportModules.map(row => row[0] === BarChart3
@@ -57,7 +78,7 @@ export function CareerAssessmentResult({ model, locale, displayLocale = locale, 
   const [selected, setSelected] = useState(model.primaryType);
   const dimensionDetailId = useId();
   const canReadDimensions = getRiasecModuleVisibility(model, "six_dimension_map") !== "hidden";
-  const dimensions = canReadDimensions ? model.dimensions : [];
+  const dimensions = canReadDimensions ? model.dimensions.map(row => ({ ...row, label: display(row.label) })) : [];
   const isTied = (model.interpretationState?.tieDisplay?.dimensions ?? []).includes(model.primaryType);
   const leading = dimensions.find(dimension => dimension.code === model.primaryType && dimension.scoreAvailable);
   const title = leading && !isTied
@@ -79,7 +100,7 @@ export function CareerAssessmentResult({ model, locale, displayLocale = locale, 
   const jobs = rankedJobs.slice(0, 3);
   const art = leading && !isTied && portraits[leading.code] ? portraits[leading.code] : "ai-career-interests";
 
-  if (displayLocale === "zh-TW" && !traditional) return <p role="status">正在載入繁體預覽…</p>;
+  if (displayLocale === "zh-TW" && !traditional) return <p role="status">正在載入繁體結果…</p>;
   if (displayLocale === "zh-TW" && traditional === "failed") return <p role="alert">繁體顯示暫時無法載入，請重新整理。</p>;
 
   return <>
@@ -89,7 +110,7 @@ export function CareerAssessmentResult({ model, locale, displayLocale = locale, 
           <p className={styles.eyebrow}>{holland ? t("霍兰德职业兴趣测试 · 60 题", "Holland Career Interest Test · 60 questions") : t("费马职业测试 · 94 题", "FermatMind Career Assessment · 94 questions")}</p>
           <h1>{title}</h1>
           <Image src={`/images/riasec/${art}.webp`} width={340} height={340} sizes="(max-width: 600px) 65vw, 340px" alt="" className={styles.portrait} />
-          <p>{tiedLabels.length > 1 ? `${tiedLabels.join(" / ")} · ` : ""}{model.resultSummary?.tieNote || model.interpretationState?.tieDisplay?.note ||
+          <p>{tiedLabels.length > 1 ? `${tiedLabels.join(" / ")} · ` : ""}{display(model.resultSummary?.tieNote || model.interpretationState?.tieDisplay?.note || "") ||
             t("从本次答卷看，你更愿意尝试哪些工作活动？", "Which work activities did this assessment suggest you might want to try?")}</p>
           {model.topCode && canReadDimensions && <section className={styles.topCode} aria-label={t("本次霍兰德兴趣代码", "Your Holland interest code")}>
             <p>{t("你的霍兰德兴趣代码", "Your Holland interest code")}</p>
@@ -113,7 +134,7 @@ export function CareerAssessmentResult({ model, locale, displayLocale = locale, 
             </div>
           </div>
           <p id={dimensionDetailId} aria-live="polite">{active && explanation
-            ? `${active.label} · ${explanation}`
+            ? `${active.label} · ${display(String(explanation))}`
             : t("分数表示你在本次作答中对这类活动的兴趣程度。", "Scores describe how much interest you reported in each activity group.")}</p>
         </section> : null}
 
@@ -142,16 +163,16 @@ export function CareerAssessmentResult({ model, locale, displayLocale = locale, 
             </li>)}</ol>
           </>}
           <h3>{t("六维兴趣解读", "Interest breakdown")}</h3>
-          <dl>{premium.dimensions.map(row => <div key={row.label}><dt>{row.label} · {Math.round(row.score)}</dt><dd>{row.detail}</dd></div>)}</dl>
+          <dl>{premium.dimensions.map(row => <div key={row.label}><dt>{display(row.label)} · {Math.round(row.score)}</dt><dd>{display(row.detail)}</dd></div>)}</dl>
           {premium.preferences.length > 0 && <>
             <h3>{t("工作方式与条件", "Work preferences and conditions")}</h3>
-            <dl>{premium.preferences.map(row => <div key={row.label}><dt>{row.label} · {Math.round(row.score)}</dt><dd>{row.detail}</dd></div>)}</dl>
+            <dl>{premium.preferences.map(row => <div key={row.label}><dt>{display(row.label)} · {Math.round(row.score)}</dt><dd>{display(row.detail)}</dd></div>)}</dl>
           </>}
-          <p>{premium.condition_note}</p>
+          <p>{display(premium.condition_note)}</p>
           <h3>{holland ? t("职业探索行动计划", "Career exploration action plan") : t("七天职业行动计划", "Seven-day career action plan")}</h3>
-          <ol className={styles.actions}>{premium.actions.map(action => <li key={action}>{action}</li>)}</ol>
+          <ol className={styles.actions}>{premium.actions.map(action => <li key={action}>{display(action)}</li>)}</ol>
           <h3>{t("AI 职业探索提示词", "AI career exploration prompt")}</h3>
-          <p>{premium.ai_prompt}</p>
+          <p>{display(premium.ai_prompt)}</p>
           {pdfAction ?? <button type="button" className={styles.cta} onClick={() => window.print()}>{t("打印或保存为 PDF", "Print or save as PDF")}</button>}
         </section> : <>
         <section id={holland ? "riasec60-paywall" : "career94-paywall"} className={styles.offer} aria-label={reportTitle}>
@@ -159,7 +180,7 @@ export function CareerAssessmentResult({ model, locale, displayLocale = locale, 
           <p>{t("把职业兴趣变成可以验证的方向。", "Turn your interests into career directions you can test.")}</p>
           <ul>{modules.map(([Icon, cn, en]) => <li key={en}><Icon aria-hidden="true" size={23} /><span>{t(cn, en)}</span></li>)}</ul>
           {purchase || <p className={styles.status}>{t("深度报告预览 · 暂未开放购买", "Deep report preview · Purchase unavailable")}</p>}
-          <Link className={styles.sampleLink} href={sampleHref ?? `/${locale}/reports/samples/career94`} target="_blank" rel="noopener">{t("查看示例报告", "View sample report")} <ArrowUpRight size={14} aria-hidden /></Link>
+          <Link className={styles.sampleLink} href={sampleHref ?? `/${displayLocale}/reports/samples/career94`} target="_blank" rel="noopener">{t("查看示例报告", "View sample report")} <ArrowUpRight size={14} aria-hidden /></Link>
         </section>
 
         </>}

@@ -42,6 +42,18 @@ describe("Career94 result and separate reading routes", () => {
     expect(screen.queryByRole("link", { name: "查看本次免费兴趣报告" })).not.toBeInTheDocument();
   });
 
+  it("keeps the Taiwan result, scores, and report links in the same language", async () => {
+    const vm = model();
+    render(<CareerAssessmentResult model={vm} locale="zh" displayLocale="zh-TW" />);
+    const result = await screen.findByTestId("career-assessment-result");
+    expect(result).toHaveTextContent("費馬職涯測驗");
+    expect(result).toHaveTextContent("IRA");
+    expect(result).toHaveTextContent("實作型");
+    expect(result).toHaveTextContent("常規型");
+    expect(within(result).getByRole("link", { name: "查看報告範例" })).toHaveAttribute("href", "/zh-TW/reports/samples/career94");
+    expect(vm.dimensions[1]).toMatchObject({ label: "现实型", score: 75 });
+  });
+
   it("rejects malformed or expired browser reports", () => {
     const vm = model();
     expect(saveCareer94FreeReport(vm, "zh")).toBe(true);

@@ -1,5 +1,6 @@
 "use client";
 
+import type { DisplayLocale } from "@/lib/i18n/locales";
 import { trackHistoryCoreStart } from "@/lib/tracking/publicResultCta";
 import { abortAfter, randomUuid } from "@/lib/browser/compat";
 import { career94DraftKey, consumeCareer94FirstAnswer, saveCareer94Draft } from "@/lib/career/career94Draft";
@@ -18,14 +19,14 @@ import { Career94SaveResult } from "./Career94Purchase";
 import { careerAssessmentEndpoint as endpoint, hasComplimentaryCareer94Report, requestCareer94Result, type Career94Market, Career94Offer } from "./career94-api";
 
 const sectionNames = {
-  interest: ["职业兴趣", "Career interests"],
-  style: ["工作方式", "Work style"],
-  value: ["工作条件", "Work values"],
-  context: ["当前情况", "Current circumstances"],
+  interest: ["职业兴趣", "Career interests", "職業興趣"],
+  style: ["工作方式", "Work style", "工作方式"],
+  value: ["工作条件", "Work values", "工作條件"],
+  context: ["当前情况", "Current circumstances", "目前狀況"],
 } as const;
 
 export type Locale = "zh" | "en";
-type ItemLocale = "zh-CN" | "en";
+type ItemLocale = "zh-CN" | "zh-TW" | "en";
 type Localized<T> = Record<ItemLocale, T>;
 type Section = keyof typeof sectionNames;
 type RatedSection = Exclude<Section, "context">;
@@ -80,10 +81,10 @@ function readDraft(form: Questionnaire): { answers: Answers; index: number } {
   }
 }
 
-export function CareerAssessmentForm({ locale }: { locale: Locale }) {
-  const zh = locale === "zh";
-  const language = zh ? "zh-CN" : "en";
-  const t = (cn: string, en: string) => zh ? cn : en;
+export function CareerAssessmentForm({ locale }: { locale: DisplayLocale }) {
+  const baseLocale = locale === "en" ? "en" : "zh";
+  const language = locale === "zh" ? "zh-CN" : locale;
+  const t = (cn: string, en: string, tw: string) => locale === "zh-TW" ? tw : locale === "zh" ? cn : en;
   const [form, setForm] = useState<Questionnaire>();
   const [loadFailed, setLoadFailed] = useState(false);
   const [loadAttempt, setLoadAttempt] = useState(0);
@@ -93,7 +94,7 @@ export function CareerAssessmentForm({ locale }: { locale: Locale }) {
   const [submitError, setSubmitError] = useState<"retry" | "rate">();
   const [busy, setBusy] = useState(false);
   const [report, setReport] = useState<Parameters<typeof assembleRiasecResultViewModel>[0]>();
-  const viewModel = useMemo(() => report ? assembleRiasecResultViewModel(report, locale) : undefined, [report, locale]);
+  const viewModel = useMemo(() => report ? assembleRiasecResultViewModel(report, baseLocale) : undefined, [report, baseLocale]);
   const [offers, setOffers] = useState<Career94Offer[]>([]);
   const [complimentaryReport, setComplimentaryReport] = useState(false);
   const submissionIds = useRef<Partial<Record<Career94Market, string>>>({});
@@ -111,6 +112,13 @@ export function CareerAssessmentForm({ locale }: { locale: Locale }) {
         if (!response.ok) throw new Error("Questionnaire unavailable");
         const next: Questionnaire = await response.json();
         if (next.form_version !== "career_v1" || next.items.length !== 94) throw new Error("Unexpected questionnaire");
+        if (language === "zh-TW" && (!next.unknown_option[language] || next.items.some(item => {
+          if (!item.text[language] || !next.instructions[item.section][language]) return true;
+          const labels = item.section === "context"
+            ? Object.values(item.options ?? {}).map(option => option[language])
+            : next.anchors[item.section][language];
+          return !labels?.length || labels.some(label => !label?.trim());
+        }))) throw new Error("Incomplete Traditional Chinese questionnaire");
         if (controller.signal.aborted) return;
         const draft = readDraft(next);
         const entryAnswer = consumeCareer94FirstAnswer();
@@ -139,10 +147,10 @@ export function CareerAssessmentForm({ locale }: { locale: Locale }) {
   if (!form) {
     return loadFailed ? (
       <div role="alert" className="space-y-3">
-        <p>{zh ? "题目暂时无法加载。" : "The questions could not be loaded."}</p>
-        <Button onClick={() => { setLoadFailed(false); setLoadAttempt(loadAttempt + 1); }}>{zh ? "重试" : "Try again"}</Button>
+        <p>{t("题目暂时无法加载。", "The questions could not be loaded.", "題目暫時無法載入。")}</p>
+        <Button onClick={() => { setLoadFailed(false); setLoadAttempt(loadAttempt + 1); }}>{t("重试", "Try again", "重試")}</Button>
       </div>
-    ) : <p role="status">{zh ? "正在加载题目…" : "Loading questions…"}</p>;
+    ) : <p role="status">{t("正在加载题目…", "Loading questions…", "正在載入題目…")}</p>;
   }
 
   const item = form.items[index];
@@ -218,7 +226,7 @@ export function CareerAssessmentForm({ locale }: { locale: Locale }) {
           submission_id: submissionIds.current[market], market, form_version: form.form_version, answers, locale,
         });
         return saved;
-      }} />} model={viewModel} locale={locale} onReview={() => {
+      }} />} model={viewModel} locale={baseLocale} displayLocale={locale} onReview={() => {
         setReport(undefined);
         requestAnimationFrame(() => heading.current?.focus());
       }} />
@@ -236,46 +244,46 @@ export function CareerAssessmentForm({ locale }: { locale: Locale }) {
     <ImmersiveTakeLayout
       appearance="focused"
       backHref={`/${locale}${CAREER_ASSESSMENT_LANDING_PATH}`}
-      backLabel={t("返回职业测试详情", "Back to the career test details")}
+      backLabel={t("返回职业测试详情", "Back to the career test details", "返回職涯測驗介紹")}
       current={index + 1}
       total={form.items.length}
       answered={completed}
-      previousLabel={t("上一题", "Previous question")}
+      previousLabel={t("上一题", "Previous question", "上一題")}
       previousDisabled={index === 0 || busy}
       onPrevious={() => moveTo(index - 1)}
       transitionKey={item.id}
       transitionDirection="none"
-      headerSlot={<QuizTakeHeaderV2 appearance="focused" brand={t("费马职业测试（94 题）", "FermatMind Career Assessment (94 questions)")}
+      headerSlot={<QuizTakeHeaderV2 appearance="focused" brand={t("费马职业测试（94 题）", "FermatMind Career Assessment (94 questions)", "費馬職涯測驗（94 題）")}
         showCompletedCount={false} completedPrefix="" completedSuffix=""
-        estimatedTimeLabel={t("预计用时", "Estimated time")} minutesUnit={t("分钟", "min")} estimatedMinutes={15}
-        progressText={t(`第 ${index + 1} 题 / 共 ${form.items.length} 题`, `Question ${index + 1} / ${form.items.length}`)}
+        estimatedTimeLabel={t("预计用时", "Estimated time", "預計時間")} minutesUnit={t("分钟", "min", "分鐘")} estimatedMinutes={15}
+        progressText={t(`第 ${index + 1} 题 / 共 ${form.items.length} 题`, `Question ${index + 1} / ${form.items.length}`, `第 ${index + 1} 題 / 共 ${form.items.length} 題`)}
         current={index + 1} total={form.items.length} answered={completed} />}
       footerSlot={last ? <Button disabled={busy} onClick={() => void submit()}>
-        {busy ? t("正在计分…", "Scoring…") : t("提交并查看报告", "Submit and view report")}
+        {busy ? t("正在计分…", "Scoring…", "正在計分…") : t("提交并查看报告", "Submit and view report", "交卷並查看報告")}
       </Button> : Object.prototype.hasOwnProperty.call(answers, item.id) ? <Button variant="outline" onClick={() => moveTo(index + 1)}>
-        {t("下一题", "Next question")}
+        {t("下一题", "Next question", "下一題")}
       </Button> : null}
     >
       <article className={takeStyles.question}>
         <h2 ref={heading} id={questionId} tabIndex={-1} className={takeStyles.questionTitle}>{item.text[language]}</h2>
-        {missing && <p role="alert" className="text-sm text-red-700">{t("请为这一题选一个答案，或选择跳过。", "Choose an answer for this question, or skip it.")}</p>}
+        {missing && <p role="alert" className="text-sm text-red-700">{t("请为这一题选一个答案，或选择跳过。", "Choose an answer for this question, or skip it.", "請選擇一個答案，或選擇跳過。")}</p>}
         {item.section === "context" ? (
           <AdaptiveOptionGroup questionId={item.id} options={options} value={selected == null ? undefined : String(selected)}
-            disabled={busy} onChange={chooseOption} noOptionsLabel={t("暂无选项", "No options available")} />
+            disabled={busy} onChange={chooseOption} noOptionsLabel={t("暂无选项", "No options available", "目前沒有選項")} />
         ) : (
           <V2LikertScale appearance="cards" positiveEnd="last" labelledBy={questionId} questionId={item.id}
             options={options} value={selected == null ? undefined : String(selected)} disabled={busy} onChange={chooseOption} />
         )}
         <div className={takeStyles.feedback}>
-          <p className="m-0">{sectionNames[item.section][zh ? 0 : 1]} · {form.instructions[item.section][language]}</p>
+          <p className="m-0">{sectionNames[item.section][locale === "zh-TW" ? 2 : locale === "en" ? 1 : 0]} · {form.instructions[item.section][language]}</p>
           <button type="button" className="rounded-full px-3 py-1 text-xs text-[var(--quiz-muted)] underline underline-offset-2 focus-visible:outline-2"
             aria-pressed={selected === null} disabled={busy} onClick={() => selectAnswer(null)}>{form.unknown_option[language]}</button>
         </div>
         {submitError && (
           <p role="alert" className="text-sm text-red-700">
             {submitError === "rate"
-              ? t("提交太频繁，请稍后重试。", "Too many submissions. Please try again in a moment.")
-              : t("暂时无法计分。答卷已保留，请重试。", "Scoring is temporarily unavailable. Your answers are still here. Please try again.")}
+              ? t("提交太频繁，请稍后重试。", "Too many submissions. Please try again in a moment.", "送出次數過多，請稍後再試。")
+              : t("暂时无法计分。答卷已保留，请重试。", "Scoring is temporarily unavailable. Your answers are still here. Please try again.", "暫時無法計分。已保留你的作答，請再試一次。")}
           </p>
         )}
       </article>

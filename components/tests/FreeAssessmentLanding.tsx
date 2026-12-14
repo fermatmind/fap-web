@@ -69,8 +69,7 @@ export function FreeAssessmentLanding({ assessment, locale }: {
     const english = locale === "en";
     const takeHref = delivery.start;
     const label = english ? "Start the free career test" : "免費開始職涯測驗";
-    const entryNote = locale === "zh-TW" ? delivery.notice : undefined;
-    return <main><LocalizedAssessmentLanding kind={assessment} locale={locale} entryNote={entryNote}
+    return <main><LocalizedAssessmentLanding kind={assessment} locale={locale}
       entries={[{href: takeHref, label, testId: "free-assessment-start"}]}/>
     </main>;
   }

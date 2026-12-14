@@ -28,7 +28,7 @@ export function Career94FirstAnswer({ question, href, progress, hint, resume, qu
   }, []);
 
   function choose(answer: number) {
-    if (!hasCareer94Draft()) handoffCareer94FirstAnswer(question.id, answer, questionLanguage === "zh-CN");
+    if (!hasCareer94Draft()) handoffCareer94FirstAnswer(question.id, answer, questionLanguage === "zh-TW");
     trackEvent("start_click", {});
     router.push(href);
   }
