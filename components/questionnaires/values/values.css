@@ -198,6 +198,26 @@
   scroll-margin-top: 60px;
   border-top: 1px solid #dbe4ec;
 }
+.vChapterLead {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: #234fcf;
+  font-size: 0.8rem;
+  font-weight: 750;
+  line-height: 1.72;
+  letter-spacing: 0.12em;
+  text-wrap: balance;
+}
+.vChapterLead:lang(en) {
+  letter-spacing: 0.035em;
+}
+.vChapterLead::before {
+  content: "";
+  flex: 0 0 1.45rem;
+  height: 2px;
+  background: currentColor;
+}
 .vChapter:nth-of-type(even) {
   background: #ecf2f7;
 }
@@ -579,20 +599,762 @@
   padding: 5px 12px;
   border-radius: 10px;
 }
+.vSpectrumSheet {
+  margin-top: 26px;
+  background: white;
+  border: 1px solid #d5e2ed;
+  border-radius: 22px;
+  overflow: hidden;
+}
+.vScorePair {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.vScorePair :is(th, td) {
+  padding: 18px clamp(12px, 2vw, 32px);
+  border-bottom: 1px solid #dae5ef;
+  text-align: left;
+}
+.vScorePair thead {
+  background: #f7fafc;
+  color: #334963;
+}
+.vScorePair th:first-child {
+  width: 16%;
+}
+.vScorePair tr > :last-child {
+  width: 19%;
+  text-align: right;
+}
+.vScorePair tbody tr > :last-child {
+  color: var(--axis-color);
+  font-weight: 700;
+}
+.vScorePair td div {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-weight: 650;
+}
+.vScorePair td span {
+  position: relative;
+  flex: 1;
+  background: #e9eff5;
+  border-radius: 4px;
+}
+.vScorePair td span::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: -3px;
+  height: 14px;
+  border-left: 1px solid #72849a;
+}
+.vScorePair td i {
+  display: block;
+  background: var(--axis-color);
+  height: 8px;
+  border-radius: inherit;
+}
 .vConcept {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
+  padding: 30px 0;
+}
+.vPage .vConcept article {
+  padding: 0 clamp(18px, 2vw, 32px);
+  margin: 0;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+.vPage .vConcept article + article {
+  border-left: 1px solid #d5e2ed;
+}
+.vPage .vConcept h3 {
+  font-size: clamp(19px, 1.35vw, 22px);
+  margin: 0 0 10px;
+}
+.vPage .vConcept p {
+  margin: 0;
+  font-size: 16px;
+}
+@media (max-width: 900px) {
+  .vScorePair :is(th, td) {
+    padding: 14px 6px;
+    font-size: 14px;
+    text-align: center;
+    text-wrap: balance;
+  }
+  .vScorePair th:first-child, .vScorePair tr > :last-child {
+    width: 22%;
+    text-align: center;
+  }
+  .vScorePair td div {
+    flex-direction: column;
+    gap: 7px;
+  }
+  .vScorePair td span {
+    width: 100%;
+    flex: none;
+  }
+  .vConcept {
+    grid-template-columns: 1fr;
+    padding: 0 20px;
+  }
+  .vPage .vConcept article {
+    padding: 20px 0;
+  }
+  .vPage .vConcept article + article {
+    border-left: none;
+    border-top: 1px solid #d5e2ed;
+  }
 }
 .vPage .vChart:has(th:nth-child(2):last-child) th:first-child {
   width: 50%;
 }
-@media (max-width: 790px) {
-  .vConcept {
-    grid-template-columns: 1fr;
+.vPage #compare.vChapter {
+  background: #f8f9f9;
+}
+.vAtlas {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  background: radial-gradient(ellipse at 82% 42%, #194052, transparent 53%), linear-gradient(120deg, #0a162b, #10273e);
+  color: #fffaf0;
+  border-radius: 22px;
+  --gold: #ffd49a;
+}
+.vAtlas figure {
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: span 5;
+  margin: 0;
+  padding: clamp(24px, 3.1vw, 48px);
+}
+.vAtlas figure + figure {
+  border-left: 1px solid #ffffff2b;
+}
+.vPage .vAtlas h3 {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px 12px;
+  margin: 0;
+  font-size: clamp(28px, 2.45vw, 38px);
+}
+.vAtlas h3 small {
+  color: var(--gold);
+  font: 600 14px/1.5 system-ui;
+  letter-spacing: 0;
+}
+.vPage .vAtlas p {
+  color: #dce8f3;
+  font-size: 16px;
+  line-height: 1.7;
+  margin: 14px 0 24px;
+}
+.vAtlas figcaption {
+  color: #c1d6e6;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 18px 0 24px;
+}
+.vPage .vAtlas a:not(.vBtn) {
+  justify-self: start;
+  align-self: end;
+  color: #10223a;
+  background: var(--gold);
+  padding: 11px 20px;
+  text-decoration: none;
+  border: 1px solid var(--gold);
+  border-radius: 9px;
+  font-size: 16px;
+  font-weight: 700;
+}
+.vPage .vAtlas figure + figure a:not(.vBtn) {
+  background: transparent;
+  color: var(--gold);
+}
+.vAtlas .vTraces,
+.vAtlas .vMapPrint {
+  align-self: center;
+}
+.vTraces {
+  display: grid;
+  gap: 12px;
+}
+.vTraces > div {
+  color: #ffbc73;
+}
+.vTraces > div:nth-child(2) {
+  color: #5fe6d7;
+}
+.vTraces > div:nth-child(3) {
+  color: #c4b5ff;
+}
+.vTraces > div:nth-child(4) {
+  color: #ff94a5;
+}
+.vTraces > div > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 16px;
+  line-height: 1.5;
+}
+.vTraces b {
+  font-size: clamp(18px, 1.6vw, 24px);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.03em;
+}
+.vTraces svg {
+  display: block;
+  width: 100%;
+  overflow: visible;
+}
+.vMapPrint {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 64% minmax(0, 1fr);
+  gap: 8px;
+  align-items: center;
+  text-align: center;
+  font-size: 15px;
+  line-height: 1.4;
+}
+.vMapPrint span:first-child,
+.vMapPrint span:last-child {
+  grid-column: 1/-1;
+}
+.vMapPrint svg {
+  width: 100%;
+}
+
+.vPage #compare .vDecision {
+  margin: -6px 0 28px;
+  line-height: 1.85;
+  text-wrap: pretty;
+}
+.vDecision strong {
+  color: #076663;
+}
+.vDecisionFoot {
+  margin: 24px 0 46px;
+  color: #344d64;
+}
+.vPage .vDecisionFoot p {
+  margin: 6px 0;
+}
+.vDecisionFoot a {
+  color: #135f68;
+  font-weight: 650;
+}
+.vPage .vReferenceTitle {
+  margin-bottom: 20px;
+  font-size: clamp(24px, 2.1vw, 34px);
+}
+.vGuideMap {
+  width: 100%;
+  border-spacing: 0;
+  text-align: left;
+  table-layout: fixed;
+  background: white;
+  border: 1px solid #d4e1e8;
+  border-radius: 16px;
+  overflow: hidden;
+  font-size: 16px;
+  line-height: 1.65;
+}
+.vGuideMap thead {
+  background: #122d46;
+  color: white;
+}
+.vGuideMap :is(th, td) {
+  padding: 16px 20px;
+}
+.vGuideMap th:first-child {
+  width: 23%;
+}
+.vGuideMap th:nth-child(2) {
+  width: 22%;
+}
+.vGuideMap th:nth-child(3) {
+  width: 15%;
+  text-align: center;
+}
+.vGuideMap tbody :is(th, td) {
+  border-top: 1px solid #dce6eb;
+}
+.vGuideMap tbody th {
+  color: #153658;
+  background: #f0f6f8;
+}
+.vGuideMap td:nth-child(2) {
+  font-weight: 650;
+  overflow-wrap: normal;
+}
+.vGuideMap td:last-child {
+  color: #395166;
+}
+.vGuideMap svg {
+  display: block;
+  margin: auto;
+  width: 100%;
+  max-width: 100px;
+  color: #087977;
+}
+.vGuideMap tr:is(:nth-child(2), :nth-child(6)) svg {
+  color: #435ab3;
+}
+.vGuideMap tr:nth-child(7) svg {
+  color: #ad6018;
+}
+@media (max-width: 900px) {
+  .vGuideMap,
+  .vGuideMap tbody {
+    display: block;
+  }
+  .vGuideMap thead {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  .vGuideMap tbody tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 24%;
+    align-items: center;
+    padding: 18px;
+    gap: 4px 10px;
+  }
+  .vGuideMap tbody tr + tr {
+    border-top: 1px solid #d4e1e8;
+  }
+  .vGuideMap tbody tr :is(td, th:first-child) {
+    width: auto;
+    background: none;
+    padding: 0;
+    border: none;
+  }
+  .vGuideMap tbody tr th:first-child {
+    font-size: 14px;
+    color: #136b69;
+  }
+  .vGuideMap td:nth-child(2) {
+    font-size: 18px;
+    line-height: 1.35;
+  }
+  .vGuideMap td:nth-child(3) {
+    grid-area: 1/2/3/3;
+  }
+  .vGuideMap td:last-child {
+    grid-column: 1/-1;
+    margin-top: 6px;
+    font-size: 15px;
+  }
+}
+@media (max-width: 1050px) {
+  .vMapPrint {
+    grid-template-columns: 1fr 56% 1fr;
+    font-size: 13px;
     gap: 4px;
   }
-  .vConcept article {
-    margin: 4px 0;
+  .vTraces > div > div {
+    font-size: 14px;
+  }
+}
+@media (max-width: 840px) {
+  .vAtlas {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .vAtlas figure {
+    grid-template-rows: auto;
+    grid-row: auto;
+    padding: clamp(18px, 5vw, 40px);
+  }
+  .vAtlas figure + figure {
+    border-left: 0;
+    border-top: 1px solid #ffffff38;
+  }
+  .vAtlas .vMapPrint,
+  .vAtlas .vTraces {
+    width: 100%;
+    max-width: 480px;
+    justify-self: center;
+  }
+}
+@media (max-width: 600px) {
+  .vPage .vAtlas h3 {
+    font-size: 26px;
+  }
+  .vPage .vAtlas p {
+    font-size: 15px;
+    margin: 10px 0 18px;
+  }
+  .vAtlas figcaption {
+    margin: 14px 0 16px;
+    font-size: 13px;
+  }
+  .vTraces > div > div {
+    font-size: 13px;
+  }
+  .vTraces b {
+    font-size: 16px;
+  }
+  .vTraces {
+    gap: 8px;
+  }
+  .vMapPrint {
+    font-size: 12px;
+    overflow-wrap: normal;
+    grid-template-columns: 1fr 53% 1fr;
+  }
+  .vPage .vAtlas a:not(.vBtn) {
+    font-size: 15px;
+    padding: 10px 14px;
+  }
+}
+.vPage .vFaqList {
+  background: white;
+  border: 1px solid #d5e1ed;
+  border-radius: 22px;
+  padding: 0 clamp(16px, 3vw, 36px);
+  counter-reset: values-question;
+  box-shadow: 0 8px 30px #112d4606;
+}
+.vPage .vFaqList details {
+  counter-increment: values-question;
+  padding: 0;
+  --inset: clamp(34px, 4vw, 56px);
+}
+.vPage .vFaqList details:last-child {
+  border-bottom: 0;
+}
+.vPage .vFaqList summary {
+  display: grid;
+  grid-template-columns: var(--inset) 1fr 34px;
+  gap: 0;
+  align-items: center;
+  font-size: clamp(17px, 1.25vw, 20px);
+  line-height: 1.55;
+  padding: 20px 0;
+}
+.vFaqList summary:before {
+  content: counter(values-question, decimal-leading-zero);
+  color: #246184;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+.vPage .vFaqList summary:after {
+  display: grid;
+  place-items: center;
+  background: #eaf2fa;
+  color: #17446a;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  justify-self: end;
+  font: 500 23px/1 system-ui;
+}
+.vPage .vFaqList details[open] summary:after {
+  color: white;
+  background: #164469;
+}
+.vPage .vFaqList details p {
+  margin: 0 42px 0 var(--inset);
+  max-width: 54em;
+  line-height: 1.9;
+  color: #394f69;
+}
+.vFaqList details[open] {
+  padding-bottom: 23px;
+}
+.vPage .vFaqList details[open] summary {
+  padding-bottom: 8px;
+}
+.vFaqList a {
+  display: inline-block;
+  margin: 12px 0 0 var(--inset);
+  font-size: 15px;
+  color: #115d72;
+  font-weight: 650;
+}
+@media (max-width: 600px) {
+  .vPage .vFaqList summary {
+    font-size: 16px;
+    grid-template-columns: 30px 1fr 32px;
+    padding: 17px 0;
+  }
+  .vPage .vFaqList summary:after {
+    width: 26px;
+    height: 26px;
+    font-size: 19px;
+  }
+  .vPage .vFaqList details p,
+  .vPage .vFaqList a {
+    margin-inline: 0;
+    font-size: 15px;
+  }
+}
+
+.vPage #axes {
+  background: #fff;
+}
+.vAxisReader > p {
+  font-size: clamp(16px, 1.4vw, 19px);
+  color: #334963;
+}
+.vAxisRow {
+  display: grid;
+  grid-template-columns: minmax(0, 42fr) minmax(0, 51fr);
+  gap: 7%;
+  align-items: center;
+  padding: 30px 0;
+  border-top: 1px solid #cfdeeb;
+}
+.vAxisRow:first-of-type {
+  margin-top: 28px;
+}
+.vAxisRow:last-child {
+  border-bottom: 1px solid #cfdeeb;
+}
+:is(.vAxisReader, .vScorePair) [data-scale="econ"] {
+  --axis-color: #aa550a;
+}
+:is(.vAxisReader, .vScorePair) [data-scale="dipl"] {
+  --axis-color: #067a74;
+}
+:is(.vAxisReader, .vScorePair) [data-scale="govt"] {
+  --axis-color: #6951b0;
+}
+:is(.vAxisReader, .vScorePair) [data-scale="scty"] {
+  --axis-color: #b54361;
+}
+.vPage .vAxisRow h3 {
+  margin: 0 0 12px;
+  font-size: 23px;
+}
+.vAxisLabels {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+.vAxisLabels > div {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
+  line-height: 1.45;
+}
+.vAxisLabels > div + div {
+  justify-content: flex-end;
+  text-align: right;
+}
+.vAxisLabels a {
+  font-size: 16px;
+  font-weight: 650;
+}
+.vAxisLabels b {
+  font-size: 21px;
+  font-variant-numeric: tabular-nums;
+  color: var(--axis-color);
+}
+.vShareTrack {
+  height: 12px;
+  background: color-mix(in srgb, var(--axis-color) 21%, white);
+  border-radius: 4px;
+  overflow: hidden;
+  margin: 12px 0 0;
+}
+.vShareTrack i {
+  display: block;
+  height: 100%;
+  background: var(--axis-color);
+  border-right: 3px solid white;
+}
+.vPage .vAxisRow p {
+  margin: 0;
+  color: #354d64;
+  font-size: 16px;
+  line-height: 1.75;
+  text-wrap: pretty;
+}
+.vPage .vAxisRow .vAxisItem {
+  margin-top: 12px;
+  padding-left: 13px;
+  border-left: 3px solid var(--axis-color);
+  font-size: 15px;
+}
+.vAxisItem b {
+  color: var(--axis-color);
+  margin-right: 6px;
+}
+.vRuler {
+  padding: clamp(24px, 3.2vw, 46px);
+  margin: 26px 0 18px;
+  border-radius: 22px;
+  color: white;
+  background: radial-gradient(ellipse at 90% 5%, #1e435d, transparent 70%), #0c2039;
+  font-variant-numeric: tabular-nums;
+}
+.vRuler figcaption {
+  font-size: clamp(19px, 1.6vw, 24px);
+  font-weight: 700;
+}
+.vRulerPlot {
+  --label: 15%;
+  --score: 10%;
+  --band: 17%;
+  position: relative;
+  padding-top: 48px;
+  margin: 16px 0 28px;
+}
+.vGraduations {
+  position: absolute;
+  inset: 0 calc(var(--score) + var(--band)) 0 var(--label);
+  background: linear-gradient(to right, #ffffff05 20%, #ffffff0d 20% 50%, #ffffff16 50% 80%, #ffffff20 80%) 0 32px /
+    100% calc(100% - 32px) no-repeat;
+}
+.vGraduations span {
+  white-space: nowrap;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  font-size: 14px;
+  color: #d6e6f4;
+  transform: translateX(-50%);
+}
+.vGraduations span:after {
+  content: "";
+  position: absolute;
+  inset: 32px 50% 0;
+  border-left: 1px dashed #ffffff50;
+}
+.vRulerRow {
+  display: grid;
+  grid-template-columns: var(--label) 1fr var(--score) var(--band);
+  align-items: center;
+  min-height: 58px;
+  position: relative;
+}
+.vRulerRow[data-scale="econ"] {
+  --marker: #ffbd74;
+}
+.vRulerRow[data-scale="dipl"] {
+  --marker: #58dfd0;
+}
+.vRulerRow[data-scale="govt"] {
+  --marker: #bcafff;
+}
+.vRulerRow[data-scale="scty"] {
+  --marker: #ff94a5;
+}
+.vRulerRow b {
+  text-align: right;
+  color: var(--marker);
+  font-size: 20px;
+}
+.vRulerRow span:last-child {
+  text-align: right;
+  font-size: 15px;
+  color: #e4effb;
+}
+.vRulerLine {
+  background: #ffffff29;
+  height: 2px;
+  display: flex;
+  align-items: center;
+}
+.vRulerLine i {
+  display: block;
+  position: relative;
+  height: 5px;
+  background: var(--marker);
+}
+.vRulerLine i:after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translate(50%, -50%);
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--marker);
+  border: 2px solid #14283e;
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--marker) 22%, transparent);
+}
+.vRangeKey {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  border-top: 1px solid #ffffff33;
+  padding-top: 22px;
+  font-size: 15px;
+  color: #c5d9ed;
+}
+.vRangeKey b {
+  display: block;
+  font-size: 19px;
+  color: white;
+}
+.vPage .vRuler + p {
+  font-size: 15px;
+}
+@media (max-width: 1100px) {
+  .vAxisLabels > div {
+    flex-direction: column;
+    gap: 4px;
+  }
+  .vAxisLabels > div + div {
+    align-items: flex-end;
+  }
+}
+@media (max-width: 820px) {
+  .vAxisRow {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 24px 0;
+  }
+  .vRuler {
+    padding: 22px 16px;
+  }
+  .vRulerPlot {
+    --label: 0%;
+    --score: 0%;
+    --band: 0%;
+    margin: 18px 14px;
+    padding-top: 32px;
+  }
+  .vRulerRow {
+    grid-template-columns: auto 1fr auto;
+    gap: 6px;
+    padding: 12px 0 17px;
+    font-size: 15px;
+  }
+  .vRulerRow b {
+    font-size: 16px;
+    text-align: left;
+  }
+  .vRulerRow span:last-child {
+    font-size: 13px;
+  }
+  .vRulerLine {
+    grid-row: 2;
+    grid-column: 1/-1;
+    margin-top: 7px;
+  }
+  .vRangeKey {
+    grid-template-columns: 1fr 1fr;
+    font-size: 14px;
+  }
+  .vRangeKey b {
+    font-size: 16px;
+  }
+  .vGraduations span {
+    font-size: 12px;
   }
 }
