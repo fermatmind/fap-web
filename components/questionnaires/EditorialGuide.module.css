@@ -1,0 +1,20 @@
+.guide :global(.fm-article-sidebar) nav { margin-bottom: 12px; }
+.guide :global(.fm-article-sidebar) :is(nav, p) { color: #526074; font-size: 14px; line-height: 1.6; }
+.guide :global(.fm-article-sidebar) h2 { font-size: 18px; line-height: 1.4; }
+.guide :global(.fm-article-sidebar) ul { margin-top: 10px; }
+.guide :global(.fm-article-sidebar) li { border-top: 1px solid var(--fm-editorial-rule); }
+.guide :global(.fm-article-sidebar) li a { display: block; padding: 12px 0; font-size: 14px; line-height: 1.5; text-decoration: none; }
+.guide :global(.fm-article-sidebar) li a:hover { text-decoration: underline; }
+.guide [data-seven-sins-explore-link] { background: #fafaf8; border-color: var(--fm-editorial-rule); font-size: 16px; line-height: 1.6; }
+.guide [data-seven-sins-explore-link] a { background: #111827; color: white; text-decoration: none; padding: 10px 18px; border-radius: 24px; font-size: 14px; }
+.guide [data-reading-mode="guide"] { line-height: 1.75; color: var(--fm-editorial-ink); }
+.guide [data-reading-mode="guide"] > header > p:first-child { color: var(--fm-editorial-ink); line-height: 1.4; }
+.guide [data-reading-mode="guide"] > section { scroll-margin-top: 100px; }
+.guide [data-reading-mode="guide"] > section > h2 { line-height: 1.35; }
+.guide :global(.fm-article-prose) > :first-child { margin-top: 0; }
+.guide :global(.fm-article-prose) > a[href$="#take-test"] { margin-block: 0 16px; color: #163a60; }
+.guide [data-seven-sins-explore-link] a:hover { background: #283346; }
+.guide :global(.fm-article-sidebar) { overflow-wrap: anywhere; }
+@media (max-width: 1279px) {
+  .guide :global(.fm-article-sidebar) { margin-top: 28px; border-top: 1px solid var(--fm-editorial-rule); padding-top: 22px; }
+}

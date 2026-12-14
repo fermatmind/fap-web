@@ -1,3 +1,4 @@
+import { usesEditorialGuide } from "@/lib/questionnaires/editorialGuides";
 import { ArchiveGuideShare } from "@/components/questionnaires/ArchiveQuestionnaireExperience";
 import styles from "./StoryResultGuide.module.css";
 import { ExploreTestShell } from "@/components/tests/ExploreTestShell";
@@ -344,10 +345,7 @@ async function FunResultGuideContent({ params }: Props) {
 
 export default async function FunResultGuide(props: Props) {
   const { slug, portrait, locale } = await props.params;
-  return (
-    <ExploreTestShell guide>
-      {await FunResultGuideContent(props)}
-      <ArchiveGuideShare slug={slug} id={portrait} locale={resolveLocale(locale)} story />
-    </ExploreTestShell>
-  );
+  const content = <>{await FunResultGuideContent(props)}
+      <ArchiveGuideShare slug={slug} id={portrait} locale={resolveLocale(locale)} story /></>;
+  return usesEditorialGuide(locale, slug, portrait) ? content : <ExploreTestShell guide>{content}</ExploreTestShell>;
 }
