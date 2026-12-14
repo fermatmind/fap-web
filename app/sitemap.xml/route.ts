@@ -10,7 +10,7 @@ export const dynamic = "force-dynamic";
 
 const CACHE_CONTROL = "private, no-store, max-age=0, must-revalidate";
 
-export async function GET(request?: Request): Promise<Response> {
+export async function GET(request: Request): Promise<Response> {
   try {
     const payload = await fetchBackendPublicSitemapSource();
     const entries = buildPublicSitemapEntries(payload);

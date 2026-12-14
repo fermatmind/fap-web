@@ -1,3 +1,4 @@
+import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import { active,article as sinsArticle,test as sinsTest,match as sinsMatch,objects as sinsObjects,origin as sinsOrigin } from "@/lib/sevenSinsLocal/registry";
 import { peers } from "@/lib/sevenSinsLocal/alternates";
 import { encyclopediaSitemapEntries, enneagramEncyclopediaSitemapAlternates, learnSitemapEntries } from "@/lib/encyclopedia/sitemap";
@@ -156,6 +157,7 @@ export function buildPublicSitemapEntries(
     ).replace(/^\/(en|zh|zh-TW)\/tests\/explore\/disc$/u, `/$1${DISC_LANDING_PATH}`);
     if (
       !path ||
+      isExcludedResult(path) ||
       /^\/(?:[^/]+\/)?career-compare(?:\/|$)/i.test(path) ||
       isCareerPilotOnIndexHold(path) ||
       !shouldIncludeInSitemap(path, { indexEligible: true, indexState: "indexed" })

@@ -95,7 +95,7 @@ describe("public sitemap route", () => {
       params: Promise.resolve({ family: `${name}.xml` }),
     });
 
-    for (const response of [await getRootSitemap(), await family("career")]) {
+    for (const response of [await getRootSitemap(new Request("https://fermatmind.com/sitemap.xml")), await family("career")]) {
       expect(response.status).toBe(200);
       const xml = await response.text();
       const comparisons = [...xml.matchAll(/<loc>https:\/\/fermatmind\.com\/([^<]*\/career-compare\/[^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g)];
@@ -106,7 +106,7 @@ describe("public sitemap route", () => {
       expect(await (await family(name)).text()).not.toContain("/career-compare");
     }
     vi.stubEnv("FERMATMIND_FIXED_COMPARE_ENABLED", "0");
-    expect(await (await getRootSitemap()).text()).not.toContain("/career-compare");
+    expect(await (await getRootSitemap(new Request("https://fermatmind.com/sitemap.xml"))).text()).not.toContain("/career-compare");
     expect(await (await family("career")).text()).not.toContain("/career-compare");
   });
 
@@ -116,7 +116,7 @@ describe("public sitemap route", () => {
       items: ["en", "zh"].map((locale) => ({ loc: `https://fermatmind.com/${locale}/career/assessment` })),
     };
     vi.stubGlobal("fetch", vi.fn(async () => new Response(JSON.stringify(payload))));
-    const root = await (await getRootSitemap()).text();
+    const root = await (await getRootSitemap(new Request("https://fermatmind.com/sitemap.xml"))).text();
     const family = await (await getFamilySitemap(new Request("https://fermatmind.com/sitemaps/tests.xml"), {
       params: Promise.resolve({ family: "tests.xml" }),
     })).text();
@@ -139,7 +139,7 @@ describe("public sitemap route", () => {
     const payload = backendSitemapPayload();
     payload.items.push(...archived.map((path) => ({ loc: `https://fermatmind.com${path}` })));
     vi.stubGlobal("fetch", vi.fn(async () => new Response(JSON.stringify(payload))));
-    const xml = await (await getRootSitemap()).text();
+    const xml = await (await getRootSitemap(new Request("https://fermatmind.com/sitemap.xml"))).text();
     expect(xml).not.toContain(entry);
     expect(xml).toContain(retained);
     expect(archived.every(isSharedDiscoverabilityDeniedPath)).toBe(true);
@@ -270,7 +270,7 @@ describe("public sitemap route", () => {
     });
     vi.stubGlobal("fetch", fetchMock);
 
-    const response = await getRootSitemap();
+    const response = await getRootSitemap(new Request("https://fermatmind.com/sitemap.xml"));
     const xml = await response.text();
 
     expect(response.status).toBe(200);
@@ -287,7 +287,7 @@ describe("public sitemap route", () => {
     vi.stubGlobal("fetch", vi.fn(async () => new Response(JSON.stringify(backendSitemapPayload()), {
       status: 200, headers: { "Content-Type": "application/json" },
     })));
-    const root = await (await getRootSitemap()).text();
+    const root = await (await getRootSitemap(new Request("https://fermatmind.com/sitemap.xml"))).text();
     const family = await (await getFamilySitemap(new Request("https://fermatmind.com/sitemaps/tests.xml"), {
       params: Promise.resolve({ family: "tests.xml" }),
     })).text();
@@ -331,7 +331,7 @@ describe("public sitemap route", () => {
       return response.text();
     };
     const [root, career, other] = await Promise.all([
-      getRootSitemap().then((response) => response.text()),
+      getRootSitemap(new Request("https://fermatmind.com/sitemap.xml")).then((response) => response.text()),
       readFamily("career"),
       readFamily("other"),
     ]);
@@ -411,7 +411,7 @@ describe("public sitemap route", () => {
       vi.fn(async () => new Response(JSON.stringify({ ok: false }), { status: 503 }))
     );
 
-    const response = await getRootSitemap();
+    const response = await getRootSitemap(new Request("https://fermatmind.com/sitemap.xml"));
     const body = await response.text();
 
     expect(response.status).toBe(503);

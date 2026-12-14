@@ -1,3 +1,4 @@
+import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import { traditionalSearchEquivalent } from "@/lib/seo/traditionalSearchMetadata";
 import { TRADITIONAL_PUBLIC_PATHS } from "@/lib/i18n/traditionalRoutes";
 import { entertainmentSearchEntries, traditionalEntertainmentSearchCandidates } from "./searchEntries";
@@ -8,6 +9,7 @@ export function appendFunSitemapEntries(entries: PublicSitemapEntry[]): PublicSi
   const result = new Map(entries.map(entry => [entry.loc, entry]));
   for (const { path, lastmod } of entertainmentSearchEntries()) {
     for (const locale of ["en", "zh"]) {
+      if (isExcludedResult(`/${locale}${path}`)) continue;
       const loc = `${CANONICAL_SITE_URL}/${locale}${path}`;
       result.set(loc, { loc, lastmod });
     }
@@ -24,7 +26,7 @@ export function appendTraditionalEntertainmentSitemapEntries(entries: PublicSite
   const result = new Map(entries.map(entry => [entry.loc, entry]));
   for (const { path, lastmod } of traditionalEntertainmentSearchCandidates) {
     const traditionalPath = traditionalSearchEquivalent(`/zh-TW${path}`);
-    if (traditionalPath) {
+    if (traditionalPath && !isExcludedResult(traditionalPath)) {
       const loc = `${CANONICAL_SITE_URL}${traditionalPath}`;
       result.set(loc, { loc, lastmod });
     }
