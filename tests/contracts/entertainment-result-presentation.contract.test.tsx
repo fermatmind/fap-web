@@ -84,11 +84,22 @@ describe("entertainment result consumer coverage and presentation boundaries", (
         const guide = root.querySelector("[data-story-guide]")!;
         expect(guide, `${quiz.slug}/${portrait.id}`).not.toBeNull();
         expect(guide.getAttribute("data-story-guide")).toBe(quiz.mechanism);
-        for (const field of ["summary", "example", "strength", "tradeoff", "experiment"] as const) expect(guide.textContent, `${quiz.slug}/${portrait.id}/${field}`).toContain(portrait[field][locale]);
+        const weekend = quiz.slug === "weekend-pace";
+        const container = weekend ? root.querySelector("main.fm-article-page")! : guide;
+        expect(container.contains(guide)).toBe(true);
+        expect(container.querySelector("#meaning")?.textContent).toContain(portrait.summary[locale]);
+        for (const field of ["example", "strength", "tradeoff", "experiment"] as const) expect(guide.textContent, `${quiz.slug}/${portrait.id}/${field}`).toContain(portrait[field][locale]);
+        if (weekend) {
+          for (const layout of ["details", ".fm-article-desktop-toc"]) {
+            const links = container.querySelectorAll(".fm-article-reading-toc " + layout + " a");
+            expect(links).toHaveLength(8);
+            for (const link of links) expect(container.querySelector(link.getAttribute("href")!)).not.toBeNull();
+          }
+        }
         const ids = [...root.querySelectorAll("[id]")].map(element => element.id);
         expect(new Set(ids).size, `${quiz.slug}/${portrait.id}`).toBe(ids.length);
         for (const link of guide.querySelectorAll('nav a[href^="#"]')) expect(ids).toContain(link.getAttribute("href")!.slice(1));
-        expect(guide.querySelector("input, textarea, form")).toBeNull();
+        expect(container.querySelector("input, textarea, form")).toBeNull();
       }
     }
   }, 60_000);
