@@ -27,6 +27,7 @@ export async function generateMetadata(props: Props) {
 export default async function ExplorePage(props: Props) {
   if (!isExplore((await props.params).slug)) notFound();
   const { slug, locale } = await props.params;
+  if (slug === "mental-age") return Page(props);
   if (slug === "seven-sins-virtues-test") return Page(props);
   if (hasPortfolioFlagship(slug)) {
     const quiz = await loadQuestionnaire(slug);

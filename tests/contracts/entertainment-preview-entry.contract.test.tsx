@@ -78,7 +78,7 @@ describe("entertainment preview entry", () => {
     const entry = (await import("@/components/questionnaires/QuestionnairePage")).default;
     const { sevenSinsLandingCopy } = await import("@/lib/questionnaires/sevenSinsLandingCopy");
     const { standaloneStoryLandingCopy } = await import("@/lib/questionnaires/storyRoleLandingCopy");
-    const { mentalAgeLandingCopy } = await import("@/lib/questionnaires/mentalAgeLandingCopy");
+
     const omitted: string[] = [];
     for (const item of catalog) {
       const quiz = (await loadQuestionnaire(item.slug))!;
@@ -87,9 +87,14 @@ describe("entertainment preview entry", () => {
         dom.innerHTML = renderToStaticMarkup(await entry({ params: Promise.resolve({ slug: item.slug, locale }) }));
         expect(dom.querySelectorAll("h1"), `${item.slug}:${locale}`).toHaveLength(1);
         const heading = item.slug === "seven-sins-virtues-test" ? sevenSinsLandingCopy[locale].title
-          : item.slug === "mental-age" ? mentalAgeLandingCopy[locale].title : quiz.title[locale];
+          : item.slug === "mental-age" ? (locale === "zh" ? "免费心理年龄测试" : "Free Mental Age Test") : quiz.title[locale];
         expect(dom.querySelector("h1")?.textContent, item.slug).toBe(heading);
-        if (item.slug === "mental-age" || item.slug === "seven-sins-virtues-test") {
+        if (item.slug === "mental-age") {
+          expect(dom.querySelector("main[data-mental-age-classic-public] .face canvas")).not.toBeNull();
+          expect(dom.querySelectorAll(".questions details:not([open])")).toHaveLength(5);
+          continue;
+        }
+        if (item.slug === "seven-sins-virtues-test") {
           expect(dom.querySelector('main[data-test-explore-template]')).not.toBeNull();
           expect(dom.querySelector('[data-test-explore-reference] details:not([open])')).not.toBeNull();
           continue;
