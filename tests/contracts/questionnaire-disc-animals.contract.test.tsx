@@ -53,11 +53,11 @@ describe("T066 transparently reuses T001 DISC; animal names add no measurement",
         for (const p of quiz.profiles) {
           const path = `/${locale}/tests/explore/disc/results/${p.id}`, args = { params: Promise.resolve({ locale, slug: "disc", profile: p.id }) }; dom.innerHTML = renderToStaticMarkup(await guide.default(args));
           for (const text of p.sections.at(-1)!.paragraphs) expect(dom.querySelector("#report-thai-four-animals-labels")?.textContent).toContain(text[locale]);
-          expect((await guide.generateMetadata(args)).alternates?.canonical).toBe("https://fermatmind.com" + path); expect(map.filter(x => x.loc === "https://fermatmind.com" + path)).toHaveLength(1);
+          expect((await guide.generateMetadata(args)).alternates?.canonical).toBe("https://fermatmind.com" + path); expect(map.filter(x => x.loc === "https://fermatmind.com" + path)).toHaveLength(p.id.startsWith("tied-") ? 0 : 1);
           if (locale === "en") expect(dom.textContent).not.toMatch(/\p{Script=Han}/u);
         }
       }
-      expect(map.filter(x => /\/tests\/(?:explore\/disc\/results\/|disc-behavioral-style-test$)/.test(x.loc))).toHaveLength(32); expect(map.some(x => x.loc.includes("thai-four-animals"))).toBe(false);
+      expect(map.filter(x => /\/tests\/(?:explore\/disc\/results\/|disc-behavioral-style-test$)/.test(x.loc))).toHaveLength(2 * (1 + 4)); expect(map.some(x => x.loc.includes("thai-four-animals"))).toBe(false);
     } finally { vi.unstubAllEnvs(); vi.resetModules(); }
   });
 });
