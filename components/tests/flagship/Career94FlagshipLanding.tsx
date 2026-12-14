@@ -1,5 +1,4 @@
 import { defineFlagshipLanding } from "./FlagshipLandingShell";
-import iq from "../trio/iq-an-landing.module.css";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { CAREER_ASSESSMENT_LANDING_PATH } from "@/lib/career/assessmentEntry";
 import type { Career94FirstQuestion } from "@/lib/career/career94FirstQuestion";
@@ -14,7 +13,6 @@ import { FlagshipFaqSchema } from "./FlagshipFaqSection";
 import { StructuredChapter } from "./sections/StructuredChapter";
 import legacySample from "../career94-landing.module.css";
 import local from "../career94-rebuild.module.css";
-import { career94Delivery } from "@/lib/tests/flagshipLinks";
 import { validateCareer94 } from "@/lib/tests/flagshipValidation";
 
 function CareerSchema({ copy }: { copy: Career94FlagshipContent }) {
@@ -53,7 +51,6 @@ export const Career94FlagshipLanding = defineFlagshipLanding(function configure(
     id: chapter.id, title: chapter.title, question: chapter.label, tone: chapter.tone, number: String(index + 1).padStart(2, "0"),
   });
   const [result, structure, dimensions, framework, reading, jobs, scoring, scenarios, tools, steps, evidence, action, faq] = copy.chapters;
-  const notice = career94Delivery(copy.locale).notice;
   return {
     locale: copy.locale, brand: copy.brand, className: local.landing,
     attributes: { "data-career94-landing": true },
@@ -64,10 +61,9 @@ export const Career94FlagshipLanding = defineFlagshipLanding(function configure(
     </div>,
     heroOptions: { headerAttributes: { "data-career-hero": true } },
     primaryCta,
-    afterHero: notice ? <p className={iq.wrap}>{notice}</p> : undefined,
     firstQuestion: question ? <FlagshipFirstQuestionCard interaction={Career94FirstAnswer} handoff={{
       question, href: copy.start.href, resume: copy.resume, progress: copy.first.progress, hint: copy.first.hint,
-      questionLanguage: copy.locale === "zh-TW" ? "zh-CN" : undefined,
+      questionLanguage: copy.locale === "zh-TW" ? "zh-TW" : undefined,
     }} /> : undefined,
     toc: copy.toc, sections: copy.sections,
     chapters: [

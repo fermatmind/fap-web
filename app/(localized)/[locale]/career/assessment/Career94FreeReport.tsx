@@ -1,5 +1,6 @@
 "use client";
 
+import type { DisplayLocale } from "@/lib/i18n/locales";
 import { abortAfter } from "@/lib/browser/compat";
 import { CAREER_ASSESSMENT_LANDING_PATH } from "@/lib/career/assessmentEntry";
 import Link from "next/link";
@@ -16,20 +17,20 @@ import { UnlockReportExperience } from "@/components/career/UnlockReportExperien
 import { careerAssessmentEndpoint, type Career94Offer } from "./career94-api";
 import styles from "./CareerAssessmentResult.module.css";
 
-export function Career94ReportView({ model, locale, sample = false, framedSample = false, backHref }: {
-  model: RiasecResultViewModel; locale: "zh" | "en"; sample?: boolean; framedSample?: boolean; backHref: string;
+export function Career94ReportView({ model, locale, displayLocale = locale, sample = false, framedSample = false, backHref }: {
+  model: RiasecResultViewModel; displayLocale?: DisplayLocale; locale: "zh" | "en"; sample?: boolean; framedSample?: boolean; backHref: string;
 }) {
-  const t = (zh: string, en: string) => locale === "zh" ? zh : en;
+  const t = (zh: string, en: string, tw: string) => displayLocale === "zh-TW" ? tw : locale === "zh" ? zh : en;
   return <div className={styles.readingPage}>
     {!framedSample && <header className={styles.readingHeader}>
-      <Link href={backHref}>← {sample ? t("返回职业测试", "Back to the career test") : t("返回结果概览", "Back to your overview")}</Link>
-      <p className={styles.readingEyebrow}>{sample ? t("虚构作答 · 报告格式预览", "FICTIONAL RESPONSES · REPORT PREVIEW") : t("你的免费报告", "YOUR FREE REPORT")}</p>
-      <p>{sample ? t("以下使用虚构作答展示兴趣报告的结构。它不是你的测试结果，也不代表已购买报告。", "This fictional response profile demonstrates the interest report. It is not your assessment result or a purchased report.")
-        : t("查看本次六维兴趣、职业候选与探索建议。", "Explore your six interest dimensions, career options and next steps.")}</p>
-      {sample && <Link className={styles.readingCta} href={`/${locale}/career/assessment/take`}>{t("开始我的免费职业测试", "Take my free career test")} →</Link>}
+      <Link href={backHref}>← {sample ? t("返回职业测试", "Back to the career test", "返回職涯測驗") : t("返回结果概览", "Back to your overview", "返回結果總覽")}</Link>
+      <p className={styles.readingEyebrow}>{sample ? t("虚构作答 · 报告格式预览", "FICTIONAL RESPONSES · REPORT PREVIEW", "虛構作答 · 報告格式預覽") : t("你的免费报告", "YOUR FREE REPORT", "你的免費報告")}</p>
+      <p>{sample ? t("以下使用虚构作答展示兴趣报告的结构。它不是你的测试结果，也不代表已购买报告。", "This fictional response profile demonstrates the interest report. It is not your assessment result or a purchased report.", "以下以虛構作答展示興趣報告的結構，與你的個人結果及購買紀錄無關。")
+        : t("查看本次六维兴趣、职业候选与探索建议。", "Explore your six interest dimensions, career options and next steps.", "查看本次六類興趣、職涯方向與探索建議。")}</p>
+      {sample && <Link className={styles.readingCta} href={`/${displayLocale}/career/assessment/take`}>{t("开始我的免费职业测试", "Take my free career test", "開始免費職涯測驗")} →</Link>}
     </header>}
-    <RiasecReadingReport viewModel={model} locale={locale} actions={null} reportTitle={sample ? t("职业兴趣报告示例", "Sample career interest report") : undefined} />
-    {!sample && <ResultExportPanel projection={buildRiasecResultExportFromViewModel(model, locale)} locale={locale} />}
+    <RiasecReadingReport viewModel={model} locale={locale} displayLocale={displayLocale} actions={null} reportTitle={sample ? t("职业兴趣报告示例", "Sample career interest report", "職業興趣報告範例") : undefined} />
+    {!sample && <ResultExportPanel projection={buildRiasecResultExportFromViewModel(model, locale)} locale={displayLocale} />}
   </div>;
 }
 

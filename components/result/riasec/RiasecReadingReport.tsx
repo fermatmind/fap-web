@@ -18,7 +18,8 @@ import Link from "next/link";
 import { careerAssessmentEntry } from "@/lib/career/assessmentEntry";
 import { buildRiasecTakeHref } from "@/lib/riasec/forms";
 import { SCALE_CANONICAL_SLUG_MAP } from "@/lib/assessmentSlugMap";
-import { assessmentDisplayPath, loadTraditionalAssessmentText } from "@/lib/tests/traditionalAssessmentDisplay";
+import { useResultCopyLoader } from "@/components/result/TaiwanResultMessages";
+import { assessmentDisplayPath } from "@/lib/tests/traditionalAssessmentDisplay";
 import type { DisplayLocale, Locale } from "@/lib/i18n/locales";
 import {
   getRenderableRiasecDeepContentSlots,
@@ -80,7 +81,7 @@ const ANCHORS = {
   contextual: "riasec-contextual-clues",
 };
 
-type TraditionalCopy = Awaited<ReturnType<typeof loadTraditionalAssessmentText>>;
+type TraditionalCopy = (text: string) => string;
 const ReportCopyContext = createContext<{ locale: DisplayLocale; traditional?: TraditionalCopy }>({ locale: "en" });
 
 function useReportCopy() {
@@ -92,16 +93,17 @@ export function RiasecReadingReport(props: Props) {
   const displayLocale = props.displayLocale ?? props.locale;
   const [traditional, setTraditional] = useState<TraditionalCopy | "error" | null>(null);
 
+  const loadCopy = useResultCopyLoader();
   useEffect(() => {
     if (displayLocale !== "zh-TW") return;
     let active = true;
-    void loadTraditionalAssessmentText().then(convert => {
+    void loadCopy().then(convert => {
       if (active) setTraditional(() => convert);
     }).catch(() => {
       if (active) setTraditional("error");
     });
     return () => { active = false; };
-  }, [displayLocale]);
+  }, [loadCopy, displayLocale]);
 
   if (displayLocale === "zh-TW" && !traditional) {
     return <p role="status">正在載入職業興趣報告…</p>;

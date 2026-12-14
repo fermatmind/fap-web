@@ -6,7 +6,7 @@ import type { Big5ReadingCopy } from "@/lib/big5/readingCopyProjection";
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { projectBig5ReportSection } from "@/lib/big5/reportDisplayCopy";
-import { loadTraditionalAssessmentText } from "@/lib/tests/traditionalAssessmentDisplay";
+import { useResultCopyLoader } from "@/components/result/TaiwanResultMessages";
 import type { Big5AssembledSection } from "@/lib/big5/resultAssembler";
 import { buildBig5LiveReport } from "@/lib/big5/liveReportLayout";
 import { BigFiveReportPreview } from "./BigFiveReportPreview";
@@ -101,15 +101,16 @@ export function Big5ResultShell({
 }) {
   const [traditionalText, setTraditionalText] = useState<((source: string) => string) | null>(null);
   const [traditionalUnavailable, setTraditionalUnavailable] = useState(false);
+  const loadCopy = useResultCopyLoader();
   useEffect(() => {
     if (displayLocale !== "zh-TW") return;
     let active = true;
-    void loadTraditionalAssessmentText().then(
+    void loadCopy().then(
       translate => { if (active) setTraditionalText(() => translate); },
       () => { if (active) setTraditionalUnavailable(true); },
     );
     return () => { active = false; };
-  }, [displayLocale]);
+  }, [loadCopy, displayLocale]);
   const translate = displayLocale === "zh-TW" ? traditionalText : null;
   const shownSections = useMemo(() => translate
     ? visibleSections.map(section => projectBig5ReportSection(section, translate))

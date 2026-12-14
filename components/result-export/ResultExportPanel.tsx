@@ -6,7 +6,8 @@ import type { DisplayLocale } from "@/lib/i18n/locales";
 import { copyWorksheet } from "@/lib/marketing/riasecWorksheetRecord";
 import { defaultResultExportDraft, serializeResultExport, type ResultExportProjection } from "@/lib/result-export/contract";
 import { RESULT_EXPORT_PROMPTS } from "@/lib/result-export/prompts";
-import { loadTraditionalAssessmentText } from "@/lib/tests/traditionalAssessmentDisplay";
+import { unavailableCopy } from "@/lib/tests/taiwanResultMessages";
+import { useResultCopyLoader } from "@/components/result/TaiwanResultMessages";
 
 type Props = {
   projection: ResultExportProjection;
@@ -25,15 +26,16 @@ export function ResultExportPanel(props: Props) {
   const [traditionalText, setTraditionalText] = useState<((value: string) => string) | null>(null);
   const [unavailable, setUnavailable] = useState(false);
   const traditional = props.locale === "zh-TW";
+  const loadCopy = useResultCopyLoader();
   useEffect(() => {
     if (!traditional) return;
     let current = true;
-    void loadTraditionalAssessmentText().then(
+    void loadCopy().then(
       (translate) => { if (current) setTraditionalText(() => translate); },
       () => { if (current) setUnavailable(true); },
     );
     return () => { current = false; };
-  }, [traditional]);
+  }, [loadCopy, traditional]);
   if (traditional && unavailable) return <p role="status">文字匯出暫時無法載入。</p>;
   const displayText = traditional ? traditionalText : originalText;
   if (!displayText) return null;
@@ -74,6 +76,8 @@ function ResultPromptCard({ product, locale, displayText, typeCode, unlockHref, 
       ? `/images/mbti/ai-conversation/${baseType}.webp`
       : "/images/mbti/ai-result-conversation.webp";
   const buttonClass = "inline-flex min-h-11 min-w-0 max-w-full items-center rounded-full px-5 py-3 text-sm font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-800";
+
+  if (prompt.includes(unavailableCopy)) return <p role="alert">{unavailableCopy}</p>;
 
   async function copyPrompt() {
     setStatus("copying");
@@ -165,7 +169,7 @@ function ResultExportContent({ projection, locale, onDownloadPdf, pdfState = "un
   const preview = useRef<HTMLTextAreaElement>(null);
   useEffect(() => setHydrated(true), []);
   const output = serializeResultExport(projection, draft, locale, "text", displayText);
-  const disabled = !hydrated || busy || draft.selectedSections.length === 0;
+  const disabled = output.includes(unavailableCopy) || !hydrated || busy || draft.selectedSections.length === 0;
   const inputClass = "w-full min-w-0 rounded-xl border border-slate-300 bg-white p-3 text-base text-slate-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-700";
   async function copyOutput() {
     setBusy(true); setStatus("");
@@ -180,6 +184,7 @@ function ResultExportContent({ projection, locale, onDownloadPdf, pdfState = "un
   function download(format: "text" | "markdown") {
     try {
       const text = serializeResultExport(projection, draft, locale, format, displayText);
+      if (text.includes(unavailableCopy)) throw new Error("REPORT_COPY_UNAVAILABLE");
       const url = URL.createObjectURL(new Blob([text], { type: `${format === "text" ? "text/plain" : "text/markdown"};charset=utf-8` }));
       const link = document.createElement("a");
       link.href = url; link.download = `FermatMind-${projection.product}-${locale}-selected-results.${format === "text" ? "txt" : "md"}`;

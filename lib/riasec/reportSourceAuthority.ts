@@ -31,7 +31,7 @@ type Container = {
 type RecordValue = Record<string, unknown>;
 const CONTRACT = "riasec.en13.report_sources.v1";
 const EN_REPORT = "FERMATMIND_RIASEC_PRIVATE_RESULT_EN_REPORT";
-const VERSIONS = new Set(Array.from({ length: 10 }, (_, minor) => `1.${minor}.0`));
+const VERSIONS = new Set(Array.from({ length: 11 }, (_, minor) => `1.${minor}.0`));
 const DIMENSIONS = ["R", "I", "A", "S", "E", "C"];
 const record = (v: unknown): RecordValue | null => v !== null && typeof v === "object" && !Array.isArray(v) ? v as RecordValue : null;
 const text = (v: unknown): string => typeof v === "string" ? v.trim() : "";

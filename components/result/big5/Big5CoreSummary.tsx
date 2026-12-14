@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { loadTraditionalAssessmentText } from "@/lib/tests/traditionalAssessmentDisplay";
+import { useResultCopyLoader } from "@/components/result/TaiwanResultMessages";
 import { SelfUnderstandingDomainBadge } from "@/components/domains/SelfUnderstandingDomainBadge";
 import type { Big5PublicProjection } from "@/lib/api/v0_3";
 import type { Big5ResultPageV2CoreDomain } from "@/lib/big5/resultPageV2";
@@ -114,15 +114,16 @@ export function Big5CoreSummary({
   const taiwan = displayLocale === "zh-TW";
   const [translate, setTranslate] = useState<((source: string) => string) | null>(null);
   const [unavailable, setUnavailable] = useState(false);
+  const loadCopy = useResultCopyLoader();
   useEffect(() => {
     if (!taiwan || !available) return;
     let active = true;
-    void loadTraditionalAssessmentText().then(
+    void loadCopy().then(
       convert => { if (active) setTranslate(() => convert); },
       () => { if (active) setUnavailable(true); },
     );
     return () => { active = false; };
-  }, [taiwan, available]);
+  }, [loadCopy, taiwan, available]);
   if (taiwan && available && !translate) {
     return <p role="status">{unavailable ? "結果摘要暫時無法載入。" : "正在載入繁體結果摘要…"}</p>;
   }

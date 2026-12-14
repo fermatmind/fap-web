@@ -200,11 +200,8 @@ export function resolveTaiwanCoreCardLanguage(href: string): {
   }
 
   const relativePath = pathname.slice("/zh-TW".length);
-  if (relativePath === DISC_LANDING_PATH) {
+  if (relativePath === DISC_LANDING_PATH || relativePath === CAREER_ASSESSMENT_LANDING_PATH) {
     return { hrefLang: "zh-TW", state: "zh-TW" };
-  }
-  if (relativePath === CAREER_ASSESSMENT_LANDING_PATH) {
-    return { hrefLang: "zh-TW", state: "zh-TW-landing-zh-CN-take" };
   }
   const testMatch = /^\/tests\/([a-z0-9_-]+)(?:\/take)?$/iu.exec(relativePath);
   if (testMatch) {

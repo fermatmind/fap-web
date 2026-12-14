@@ -2,14 +2,13 @@ import type { DisplayLocale } from "@/lib/i18n/locales";
 
 // Approved public routes only. A translated page does not imply a translated form.
 export function career94Delivery(page: DisplayLocale) {
-  const form = page === "en" ? "en" : "zh";
+  const form = page;
   const report = page;
   return {
     page, form, report,
-    formLocale: form === "en" ? "en" as const : "zh-CN" as const,
+    formLocale: form === "zh" ? "zh-CN" as const : form,
     start: `/${form}/career/assessment/take`,
     sample: `/${report}/reports/samples/career94`,
-    notice: page === "zh-TW" ? "目前正式作答與個人結果使用簡體中文。" : undefined,
   };
 }
 

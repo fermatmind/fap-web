@@ -10,7 +10,7 @@ export function handoffCareer94FirstAnswer(id: string, answer: Career94Answer, a
   firstAnswer = { id, answer };
   if (acrossDocument) {
     try {
-      // Taiwan moves to the Simplified Chinese questionnaire in a new document.
+      // Keep the first answer across a full document navigation.
       sessionStorage.setItem(firstAnswerKey, JSON.stringify(firstAnswer));
     } catch {
       // Storage may be unavailable. The normal questionnaire still opens.
