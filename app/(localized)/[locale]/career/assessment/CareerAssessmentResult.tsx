@@ -19,6 +19,20 @@ import type { Career94Premium } from "./career94-api";
 import styles from "./CareerAssessmentResult.module.css";
 
 const careerTaiwanCopy: Record<string, string> = {
+  "从本次答卷看，你更愿意尝试哪些工作活动？": "從這次作答來看，你比較想嘗試哪些工作？",
+  "六维兴趣": "六類職業興趣",
+  "兴趣地图": "興趣地圖",
+  "你更愿意投入哪些工作活动？": "你比較願意投入哪些工作？",
+  "分数表示你在本次作答中对这类活动的兴趣程度。": "分數反映你這次作答時對這類活動的興趣程度。",
+  "值得探索的方向": "值得探索的方向",
+  "从兴趣走向真实的工作": "哪些工作能讓你發揮興趣？",
+  "根据六维兴趣分布，从美国 O*NET 职业资料中选出。": "依照你的六類興趣分數，從美國 O*NET 職業資料中選出以下方向。",
+  "已解锁的职业深度报告": "已解鎖的職涯深度報告",
+  "六维兴趣解读": "六類興趣解讀",
+  "工作方式与条件": "工作方式與條件",
+  "七天职业行动计划": "七天職涯行動計畫",
+  "打印或保存为 PDF": "列印或儲存為 PDF",
+  "六维兴趣与工作偏好解读": "六類興趣與工作偏好解讀",
   "费马职业测试 · 94 题": "費馬職涯測驗 · 94 題",
   "本次霍兰德兴趣代码": "本次何倫碼",
   "你的霍兰德兴趣代码": "你的何倫碼",
@@ -46,10 +60,11 @@ const reportModules = [
   [FileText, "职业行动计划与 PDF", "Career action plan and PDF"],
 ] as const;
 
-export function CareerAssessmentResult({ model, locale, displayLocale = locale, assessment = "career94", sampleHref, onReview, purchase, premium, pdfAction }: {
+export function CareerAssessmentResult({ model, locale, displayLocale = locale, nativeTaiwan = false, assessment = "career94", sampleHref, onReview, purchase, premium, pdfAction }: {
   model: RiasecResultViewModel;
   locale: "zh" | "en";
   displayLocale?: DisplayLocale;
+  nativeTaiwan?: boolean;
   assessment?: "career94" | "riasec60";
   sampleHref?: string;
   onReview?: () => void;
@@ -57,20 +72,22 @@ export function CareerAssessmentResult({ model, locale, displayLocale = locale, 
   premium?: Career94Premium;
   pdfAction?: ReactNode;
 }) {
+  const native = nativeTaiwan && assessment === "career94" && displayLocale === "zh-TW";
   const [traditional, setTraditional] = useState<((source: string) => string) | "failed" | null>(null);
   useEffect(() => {
-    if (displayLocale !== "zh-TW") return;
+    if (native || displayLocale !== "zh-TW") return;
     let active = true;
     void loadTraditionalAssessmentText().then(convert => { if (active) setTraditional(() => convert); })
       .catch(() => { if (active) setTraditional("failed"); });
     return () => { active = false; };
-  }, [displayLocale]);
+  }, [displayLocale, native]);
   const display = (text: string) => {
+    if (native) return text;
     if (displayLocale !== "zh-TW" || typeof traditional !== "function") return text;
     if (assessment === "riasec60") return traditional(text);
     return careerTaiwanCopy[text] ?? traditional(text).replaceAll("現實型", "實作型");
   };
-  const t = (zh: string, en: string) => locale === "en" ? en : display(zh);
+  const t = (zh: string, en: string) => native ? careerTaiwanCopy[zh] : locale === "en" ? en : display(zh);
   const holland = assessment === "riasec60";
   const reportTitle = holland ? t("霍兰德职业兴趣深度报告", "Holland career interest deep report") : t("职业深度报告", "Career deep report");
   const modules = holland ? reportModules.map(row => row[0] === BarChart3
@@ -89,7 +106,10 @@ export function CareerAssessmentResult({ model, locale, displayLocale = locale, 
   const explanations = getRenderableRiasecDeepContentSlots(model).filter(slot =>
     slot.slotKey === "dimension_deep_copy" && slot.selection?.dimensionCode === active?.code &&
     getRiasecModuleVisibility(model, slot.moduleKey) !== "hidden");
-  const explanation = explanations[0]?.content.summary;
+  const selectedSlot = explanations[0];
+  const explanation = native && selectedSlot?.selection
+    ? selectedSlot.content[selectedSlot.selection.selectedDetailKey]
+    : selectedSlot?.content.summary;
   const canRecommend = canReadDimensions && model.scoreKind === "dimension_scores_0_100";
   const useCuratedCareers = displayLocale === "zh" && canRecommend
     && (!model.trustedResultCard || model.trustedResultCard.qualityState === "normal")
@@ -100,8 +120,8 @@ export function CareerAssessmentResult({ model, locale, displayLocale = locale, 
   const jobs = rankedJobs.slice(0, 3);
   const art = leading && !isTied && portraits[leading.code] ? portraits[leading.code] : "ai-career-interests";
 
-  if (displayLocale === "zh-TW" && !traditional) return <p role="status">正在載入繁體結果…</p>;
-  if (displayLocale === "zh-TW" && traditional === "failed") return <p role="alert">繁體顯示暫時無法載入，請重新整理。</p>;
+  if (!native && displayLocale === "zh-TW" && !traditional) return <p role="status">正在載入繁體結果…</p>;
+  if (!native && displayLocale === "zh-TW" && traditional === "failed") return <p role="alert">繁體顯示暫時無法載入，請重新整理。</p>;
 
   return <>
     <div className={styles.result} data-testid="career-assessment-result">

@@ -16,7 +16,7 @@ import { CareerAssessmentResult } from "./CareerAssessmentResult";
 import { assembleRiasecResultViewModel } from "@/lib/riasec/resultAssembler";
 import { Button } from "@/components/ui/button";
 import { Career94SaveResult } from "./Career94Purchase";
-import { careerAssessmentEndpoint as endpoint, hasComplimentaryCareer94Report, requestCareer94Result, type Career94Market, Career94Offer } from "./career94-api";
+import { careerAssessmentEndpoint as endpoint, hasTaiwanCareerReading, hasComplimentaryCareer94Report, requestCareer94Result, type Career94Market, Career94Offer } from "./career94-api";
 
 const sectionNames = {
   interest: ["职业兴趣", "Career interests", "職業興趣"],
@@ -220,7 +220,7 @@ export function CareerAssessmentForm({ locale }: { locale: DisplayLocale }) {
 
   if (viewModel) {
     return <div ref={reportRegion} tabIndex={-1}>
-      <CareerAssessmentResult purchase={(offers.length > 0 || complimentaryReport) && <Career94SaveResult locale={locale} offers={offers} complimentary={complimentaryReport} onSave={async market => {
+      <CareerAssessmentResult nativeTaiwan={!!report && hasTaiwanCareerReading(report)} purchase={(offers.length > 0 || complimentaryReport) && <Career94SaveResult locale={locale} offers={offers} complimentary={complimentaryReport} onSave={async market => {
         submissionIds.current[market] ??= randomUuid();
         const saved = await requestCareer94Result("", {
           submission_id: submissionIds.current[market], market, form_version: form.form_version, answers, locale,

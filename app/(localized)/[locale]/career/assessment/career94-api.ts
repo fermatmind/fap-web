@@ -1,3 +1,4 @@
+import type { DisplayLocale } from "@/lib/i18n/locales";
 import { abortAfter } from "@/lib/browser/compat";
 import { readResultAccessTokenForAttempt } from "@/lib/result/resultAccessTokenHandoff";
 import { careerGuestHeaders } from "@/lib/commerce/guestOwnership";
@@ -46,14 +47,20 @@ export async function hasComplimentaryCareer94Report(): Promise<boolean> {
   return response.ok && (await response.json()).available === true;
 }
 
-export async function requestCareer94Result(path: string, body?: object, signal?: AbortSignal): Promise<Career94Result> {
+export function hasTaiwanCareerReading(result: Career94Result["result"]) {
+  const projection = result.riasec_public_projection_v2;
+  return !!projection && typeof projection === "object" && "content_locale" in projection && projection.content_locale === "zh-TW";
+}
+
+export async function requestCareer94Result(path: string, body?: object, signal?: AbortSignal, locale?: DisplayLocale): Promise<Career94Result> {
+  const language = !body && locale ? `?locale=${encodeURIComponent(locale)}` : "";
   const resultToken = !body ? readResultAccessTokenForAttempt(path.slice(1)) : null;
   await ensureFmTokenReady({ locale: typeof document !== "undefined" ? document.documentElement.lang : "en" });
   return runWithGuestTokenRetry({ runner: async () => {
     const token = getFmToken();
     if (!token) throw new Error("ACCOUNT_REQUIRED");
 
-    const response = await fetch(`${careerAssessmentEndpoint}/results${path}`, {
+    const response = await fetch(`${careerAssessmentEndpoint}/results${path}${language}`, {
       cache: "no-store",
       credentials: "omit",
       method: body ? "POST" : "GET",

@@ -14,7 +14,7 @@ import { assembleRiasecResultViewModel } from "@/lib/riasec/resultAssembler";
 import { CareerAssessmentResult } from "./CareerAssessmentResult";
 import { Career94ReportView } from "./Career94FreeReport";
 import { Career94Checkout } from "./Career94Purchase";
-import { requestCareer94Result, type Career94Result } from "./career94-api";
+import { hasTaiwanCareerReading, requestCareer94Result, type Career94Result } from "./career94-api";
 
 const DeepReport = dynamic(() => import("@/components/career/result-v2/DeepReport").then(module => module.DeepReport));
 const ProtectedReportContents = dynamic(() => import("@/components/career/result-v2/ProtectedPreview").then(module => module.ProtectedReportContents));
@@ -56,12 +56,12 @@ export function Career94SavedResult({ locale, attemptId, reading = false }: { lo
   useEffect(() => {
     const abort = new AbortController();
     const signal = abortAfter(15000, abort.signal);
-    void requestCareer94Result(`/${attemptId}`, undefined, signal)
+    void requestCareer94Result(`/${attemptId}`, undefined, signal, locale)
       .then(async result => {
         if (result.attempt_id.toLowerCase() !== attemptId.toLowerCase()) throw new Error("RESULT_UNAVAILABLE");
         const { buildSavedCareer94Report } = await import("@/components/career/result-v2/savedReportData");
         const report = await buildSavedCareer94Report(result);
-        const visible = !report && reading && locale === "zh-TW"
+        const visible = !report && reading && locale === "zh-TW" && !hasTaiwanCareerReading(result.result)
           ? { ...result, result: await projectTraditionalResultDisplay(result.result, locale) }
           : result;
         if (!abort.signal.aborted) setSaved({ result: visible, report });
@@ -85,7 +85,7 @@ export function Career94SavedResult({ locale, attemptId, reading = false }: { lo
   const { result, report } = saved;
   async function authorizeDownload(current: DeepReportData) {
     try {
-      const fresh = await requestCareer94Result(`/${attemptId}`);
+      const fresh = await requestCareer94Result(`/${attemptId}`, undefined, undefined, locale);
       if (fresh.unlocked !== true || fresh.attempt_id.toLowerCase() !== current.id.toLowerCase() || fresh.market !== result.market) return false;
       const { isCareer94ProfilePayload } = await import("@/components/career/result-v2/savedReportData");
       if (!isCareer94ProfilePayload(fresh.result)) return false;
@@ -122,10 +122,10 @@ export function Career94SavedResult({ locale, attemptId, reading = false }: { lo
   const pending = ["created", "pending"].includes(result.payment_state ?? "");
   return <>
     {result.unlocked && <SavePaidReport attemptId={attemptId} locale={locale} />}
-    <CareerAssessmentResult model={model} locale={baseLocale} displayLocale={locale}
+    <CareerAssessmentResult nativeTaiwan={hasTaiwanCareerReading(result.result)} model={model} locale={baseLocale} displayLocale={locale}
       premium={result.unlocked ? result.premium : undefined}
       pdfAction={result.unlocked && result.premium ? <SavedReportPdfButton locale={locale} scope="[data-career94-premium-report]" authorize={async () => {
-        const fresh = await requestCareer94Result(`/${attemptId}`);
+        const fresh = await requestCareer94Result(`/${attemptId}`, undefined, undefined, locale);
         return fresh.unlocked === true && fresh.attempt_id.toLowerCase() === attemptId.toLowerCase()
           && fresh.market === result.market && JSON.stringify(fresh.premium) === JSON.stringify(result.premium);
       }} /> : undefined}
