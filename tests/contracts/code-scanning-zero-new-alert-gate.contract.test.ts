@@ -31,7 +31,7 @@ describe("code scanning zero-new-alert gate", () => {
     const nightly = read(".github/workflows/nightly.yml");
 
     expect(ci).toContain("git ls-files -z --");
-    expect(ci).toContain("xargs -0 -r -n 40 pnpm exec eslint --max-warnings=0");
+    expect(ci).toContain("xargs -0 -r -n 500 pnpm exec eslint --max-warnings=0");
     expect(ci).toContain("set -euo pipefail");
     expect(ci).toContain("git diff --check");
     expect(nightly).toContain("CodeQL security scan");
