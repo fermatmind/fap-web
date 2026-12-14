@@ -36,6 +36,13 @@ async function route(props: Props) {
 }
 async function readMetadata(props: Props): Promise<Metadata> {
   const path = await route(props);
+  const coordinates = /^\/zh-TW\/tests\/explore\/political-coordinates(?:\/(take)|\/results\/([a-z-]+))?$/.exec(path);
+  if (coordinates?.[2] === "take") notFound();
+  if (coordinates) return (await import("@/components/questionnaires/coordinates/Page")).coordinateMetadata("zh-TW", coordinates[1] ?? coordinates[2] ?? "");
+  const valuesGuide = /^\/zh-TW\/tests\/explore\/8-values-political\/results\/([a-z-]+)$/.exec(path);
+  if (valuesGuide) return (await import("@/components/questionnaires/values/Guides")).guideMeta("zh-TW", valuesGuide[1]);
+  if (path === "/zh-TW/tests/explore/8-values-political" || path === "/zh-TW/tests/explore/8-values-political/take")
+    return (await import("@/components/questionnaires/values/Page")).valuesMetadata("zh-TW", path.endsWith("/take"));
   const mixed = traditionalMixedQuestionnaireRoute(path.slice("/zh-TW".length));
   if (mixed) {
     const { traditionalMixedQuestionnaireMetadata } = await import("@/components/i18n/zh-TW/TraditionalMixedQuestionnairePage");
@@ -89,6 +96,13 @@ function Languages({ path }: { path: string }) {
 }
 export default async function TraditionalPage(props: Props) {
   const path = await route(props);
+  const coordinates = /^\/zh-TW\/tests\/explore\/political-coordinates(?:\/(take)|\/results\/([a-z-]+))?$/.exec(path);
+  if (coordinates?.[2] === "take") notFound();
+  if (coordinates) return (await import("@/components/questionnaires/coordinates/Page")).coordinatePage("zh-TW", coordinates[1] ?? coordinates[2] ?? "");
+  const valuesGuide = /^\/zh-TW\/tests\/explore\/8-values-political\/results\/([a-z-]+)$/.exec(path);
+  if (valuesGuide) return (await import("@/components/questionnaires/values/Guides")).Guide({locale:"zh-TW",id:valuesGuide[1]});
+  if (path === "/zh-TW/tests/explore/8-values-political" || path === "/zh-TW/tests/explore/8-values-political/take")
+    return (await import("@/components/questionnaires/values/Page")).valuesPage("zh-TW", path.endsWith("/take"));
   const landingSlug = /^\/zh-TW\/tests\/explore\/([^/]+)$/u.exec(path)?.[1];
   const category = catalog.find((quiz) => quiz.slug === landingSlug)?.category;
   const guide = /^\/zh-TW\/tests\/explore\/([^/]+)\/results\/([^/]+)$/u.exec(path);

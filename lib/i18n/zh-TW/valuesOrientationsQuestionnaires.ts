@@ -61,6 +61,19 @@ export async function loadTraditionalValuesOrientations(slug: string) {
   ]);
   if (!source || source.kind !== reader.kind) return null;
 
+  // The new form ships native Traditional Chinese alongside the two base locales.
+  if (slug === "political-coordinates") {
+    const localize = (node: unknown): unknown => {
+      if (Array.isArray(node)) return node.map(localize);
+      if (!node || typeof node !== "object") return node;
+      if ("zh-TW" in node) return { ...node, zh: node["zh-TW"] };
+      return Object.fromEntries(Object.entries(node).map(([key, value]) => [key, localize(value)]));
+    };
+    const quiz=localize(source) as Questionnaire;
+    const additions=localize(readings) as Record<string, QuestionnaireSection[]>;
+    const profiles=quiz.profiles.map(profile=>prepareSelectedResultProfile(slug, profile,{attribute:reader.attribute,select:item=>mergeResultReadingParagraphs(item,additions)}));
+    return {quiz:{...quiz,profiles},takeQuiz:quiz,summaries:{} as Record<string, Text>,sections:quiz.guide,faq:quiz.faq,extraReferences:quiz.references??[]};
+  }
   const current = reader.kind === "alignment" ? currentAlignmentCopy(source) as Questionnaire : source;
   const quiz = projectStoryCopy(current, `lib/questionnaires/data/${slug}.json`, units);
   const additions: Record<string, QuestionnaireSection[]> = projectStoryCopy(

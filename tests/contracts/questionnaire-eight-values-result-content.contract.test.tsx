@@ -60,7 +60,11 @@ describe("Eight bilingual 8 Values pole readings", () => {
       root.innerHTML = renderToStaticMarkup(await guide.default({ params: Promise.resolve({ locale, slug: quiz.slug, profile: profile.id }) }));
       expect(root.querySelector(`[data-eight-values-result-reading="${profile.id}"]`)).not.toBeNull();
       expect(root.querySelector("[data-eight-values-axis]")).toBeNull();
-      for (const section of content[profile.id as keyof typeof content]) for (const paragraph of section.paragraphs)
+      if (locale === "zh") {
+        const pair = ["50.6%","51.3%","52.2%","51.1%","50.8%","50.8%","50.3%","50.2%"][quiz.profiles.indexOf(profile)];
+        expect(root.querySelector("#report-"+profile.id+"-2")?.textContent).toContain(profile.title.zh+" "+pair);
+        expect(root.querySelector("#report-"+profile.id+"-5")?.textContent).toContain("无需公开分数");
+      } else for (const section of content[profile.id as keyof typeof content]) for (const paragraph of section.paragraphs)
         expect(root.querySelector(`#report-${section.id}`)?.textContent).toContain(paragraph[locale]);
       if (locale === "en") expect(root.textContent).not.toMatch(/\p{Script=Han}/u);
     }

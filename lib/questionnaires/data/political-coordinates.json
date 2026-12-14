@@ -1,75 +1,85 @@
 {
   "slug": "political-coordinates",
   "code": "FM_ORIGINAL_POLICY_COORDINATES",
-  "version": "1.0.0",
-  "updated": "2026-10-27",
+  "version": "2.0.0",
+  "updated": "2026-12-14",
   "category": "framework",
   "kind": "political-coordinates",
   "title": {
-    "en": "Political Coordinates Test: Original Policy-Choice Edition",
-    "zh": "政治坐标测试：原创公共政策取舍版"
+    "zh": "政治坐标测试",
+    "zh-TW": "政治座標測試",
+    "en": "Political Coordinates Test"
   },
   "seoTitle": {
-    "en": "Political Coordinates Test: Original Policy Choices",
-    "zh": "政治坐标测试：原创公共政策取舍与完整读法"
+    "zh": "政治坐标测试｜36 题免费测政治倾向与四象限位置 - 费马测试",
+    "zh-TW": "免費政治羅盤測驗｜費馬政治座標測試・36 題看懂你的政治傾向",
+    "en": "Free Political Compass Test (Coordinates Quiz) | FermatMind"
   },
   "description": {
-    "zh": "用36项原创公共政策比较，分别观察经济左—右与共同体—个人自由取舍。约8分钟，免费查看原始次数、两轴差值、零值与NA说明及四份完整指南；无需注册。",
-    "en": "Compare 36 original policy proposals on economic and civic axes. About 8 minutes; raw counts, ties, NA and four full guides, free without signup."
+    "zh": "用 36 道公共事务情境题，看看你在资源分配和共同参与上更倾向哪种安排。免注册，免费查看经济轴与社会轴得分、四象限坐标图和逐题明细。了解政治坐标与 8values 的区别。",
+    "zh-TW": "經濟議題上，你偏左還是偏右？費馬政治座標測試用 36 道生活情境題，帶你看懂政治羅盤的四個象限。免註冊，免費查看經濟軸與社會軸分數、座標圖和每一題的得分。",
+    "en": "Take a free political compass test with 36 everyday scenarios. See your economic and social coordinates and how each answer shaped your score. No sign-up required."
   },
   "minutes": 8,
   "resultHeading": {
-    "en": "Your two policy trade-off axes",
-    "zh": "你的两条政策取舍轴"
+    "zh": "政治坐标测试",
+    "zh-TW": "政治座標測試",
+    "en": "Political Coordinates Test"
   },
   "introduction": {
-    "zh": "本版用两条明确定义的轴整理假设公共政策选择：经济轴各方案涉及供给、筹资、产权与议价，社会轴涉及共同公民目的、自愿参与与个人自由。每轴18项，等权计数；零值保留并列，NA保留所属轴资料不足。两轴都完整才显示组合点，四份完整指南始终可读。",
-    "en": "Two explicitly defined axes organise hypothetical public-policy choices: economic proposals concern provision, finance, ownership and bargaining; social proposals concern shared civic purposes, voluntary participation and individual freedom. Each axis has eighteen equally counted items. Zero retains ties, and NA withholds only its own axis. Both axes must be complete for a point; all four full guides remain readable."
+    "zh": "36 题各选五档之一。奇数题计经济轴 X，偶数题计社会轴 Y。按方向和程度计 −2、−1、0、+1 或 +2，每轴 18 题相加，范围为 −36 到 +36。",
+    "zh-TW": "36 題各選五級之一。奇數題計經濟軸 X，偶數題計社會軸 Y。依方向和程度計 −2、−1、0、+1 或 +2，每軸 18 題相加，範圍為 −36 到 +36。",
+    "en": "Choose one of five options on each of 36 questions. Odd items count toward economic X, even items toward social Y. Each adds −2, −1, 0, +1 or +2. Summing 18 items per axis gives −36 to +36."
   },
   "instructions": {
-    "en": "Treat each item as a hypothetical policy discussion. Choose the proposal you would prefer under the stated conditions, without assuming it describes current law or guarantees an outcome. The two alternatives are deliberately limited. If neither represents your position, the context is unclear or you prefer not to answer, select NA. All thirty-six items require a selection. Each axis needs all eighteen valid choices for its own counts and coordinate; any NA withholds only that axis. A combined point needs both axes complete. Optional progress stays in this browser tab. Do not enter personal identifiers.",
-    "zh": "把每题当作假设政策讨论，只在给定条件下选择更偏好的方案，不假定题目描述现行法律或保证结果。两个方案的范围有限；两项都不能代表观点、背景不清或不愿回答时选NA。三十六题都需选择，每轴十八项全部有效才显示所属次数和坐标，任一NA只使该轴不足；组合点需两轴完整。可以自愿保存本标签页进度，不填写身份资料。"
+    "zh": "比较 A 和 B，选择最接近你想法的一档。",
+    "zh-TW": "比較 A 和 B，選擇最接近你想法的一項。",
+    "en": "Compare A and B and choose the closest preference."
   },
   "source": {
-    "kind": "FermatMindEditorialoriginal36bilingualhypotheticalpublicpolicychoices. Generalpoliticalconceptreferencesonly;noIDR/PoliticalCompass/SECS/8Valuesbank/key/normadopted. Notpsychometricallyorcrossculturallyvalidated.",
-    "formCode": "fm_original_policy_coordinates_36_v1",
-    "itemBankVersion": "1.0.0",
-    "scoringVersion": "1.0.0",
-    "resultContentVersion": "1.0.0",
-    "itemBankSha256": "e169a6090feef7460aab705abc0a5ca3b22892487d7d272cdf2a8eea8b7d7a75",
-    "resultContentSha256": "a30f2c1a4adc93717870eff4b973913bf68cf2788358bbed1ce2a62e0895b3f4",
+    "kind": "FermatMind original public choices, 36 items, five response levels. No psychometric validation.",
+    "formCode": "fm_original_policy_coordinates_36_v2",
+    "itemBankVersion": "2.0.0",
+    "scoringVersion": "2.0.0",
+    "resultContentVersion": "2.0.0",
+    "itemBankSha256": "5f3f3caa1d4c64b592009f4f3a7cca523f90d20efcea11909b806aec1b9beb1e",
+    "resultContentSha256": "83b6924b88beb8f47cadfc436ce77d5b6e1491fa3ab499b9cb132c626ba700fc",
     "psychometricValidationCompleted": false
   },
   "directions": [
     {
       "id": "left",
       "title": {
-        "en": "Economic-left proposals",
-        "zh": "经济左向方案"
+        "zh": "公共供给",
+        "zh-TW": "公共供給",
+        "en": "Public provision"
       },
       "itemCount": 18
     },
     {
       "id": "right",
       "title": {
-        "en": "Economic-right proposals",
-        "zh": "经济右向方案"
+        "zh": "私人安排",
+        "zh-TW": "私人安排",
+        "en": "Private provision"
       },
       "itemCount": 18
     },
     {
       "id": "communitarian",
       "title": {
-        "en": "Communitarian proposals",
-        "zh": "共同体优先方案"
+        "zh": "共同体",
+        "zh-TW": "共同體",
+        "en": "Community"
       },
       "itemCount": 18
     },
     {
       "id": "liberal",
       "title": {
-        "en": "Liberal proposals",
-        "zh": "个人自由优先方案"
+        "zh": "个人自主",
+        "zh-TW": "個人自主",
+        "en": "Autonomy"
       },
       "itemCount": 18
     }
@@ -78,1296 +88,2592 @@
     {
       "id": "POL_001",
       "prompt": {
-        "en": "A government can change how it funds a basic income floor. Which proposal would you choose?",
-        "zh": "政府可以调整基本生活保障的筹资方式，你更倾向哪项方案？"
+        "zh": "镇上想让收入较低的家庭在淡季也有一笔生活费，新增资金主要从哪里来？",
+        "zh-TW": "鎮上想讓收入較低的家庭在淡季也有一筆生活費，新增資金主要從哪裡來？",
+        "en": "How should a town help lower-income households cover living costs in the off-season?"
       },
       "options": [
         {
-          "id": "left",
-          "label": {
-            "en": "Increase progressive taxes to fund a larger guaranteed income floor.",
-            "zh": "提高累进税筹资，扩大有保障的基本生活补助。"
-          },
-          "directionId": "left",
-          "score": 1
-        },
-        {
-          "id": "right",
-          "label": {
-            "en": "Keep taxes lower and leave more income support to private saving and voluntary provision.",
-            "zh": "保持较低税负，让个人储蓄与自愿互助承担更多保障。"
-          },
+          "id": "a2",
+          "score": 2,
           "directionId": "right",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "na",
+          "id": "a1",
+          "score": 1,
+          "directionId": "right",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "economic",
-          "score": null
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": -1,
+          "directionId": "left",
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
+        },
+        {
+          "id": "b2",
+          "score": -2,
+          "directionId": "left",
+          "label": {
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "每户在旺季存一笔钱，淡季自己支取",
+          "zh-TW": "每戶在旺季存一筆錢，淡季再自行提領",
+          "en": "Households save part of their peak-season income for their own use"
+        },
+        {
+          "zh": "从镇上的公共预算拨款，按家庭需要发放",
+          "zh-TW": "從鎮上的公共預算撥款，按家庭需要發放",
+          "en": "The town pays benefits from its budget according to household need"
         }
       ]
     },
     {
       "id": "POL_002",
       "prompt": {
-        "en": "A public school is redesigning its civic opening ceremony. Which policy would you prefer?",
-        "zh": "一所公立学校准备调整公民主题开学仪式，你更倾向哪项政策？"
+        "zh": "学校每周留出一节课做校园服务，学生怎样参加？",
+        "zh-TW": "學校每週留出一節課做校園服務，學生怎樣參加？",
+        "en": "How should students use a weekly school service period?"
       },
       "options": [
         {
-          "id": "communitarian",
-          "label": {
-            "en": "Set a common civic ceremony as the normal expectation, with carefully defined exemptions.",
-            "zh": "把共同的公民仪式设为通常要求，同时明确有限的豁免。"
-          },
+          "id": "a2",
+          "score": -2,
           "directionId": "communitarian",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "liberal",
+          "id": "a1",
+          "score": -1,
+          "directionId": "communitarian",
           "label": {
-            "en": "Make participation optional and provide an equal-status alternative without requiring a reason.",
-            "zh": "参与完全自愿，无需说明理由即可选择地位相等的替代活动。"
-          },
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": 1,
           "directionId": "liberal",
-          "score": 1
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
         },
         {
-          "id": "na",
+          "id": "b2",
+          "score": 2,
+          "directionId": "liberal",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "social",
-          "score": null
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "所有人轮流承担校园公共任务",
+          "zh-TW": "所有人輪流承擔校園公共任務",
+          "en": "Everyone takes a turn doing shared tasks"
+        },
+        {
+          "zh": "学生自愿报名，也可以把时间用于自习",
+          "zh-TW": "學生自願報名，也可以把時間用於自習",
+          "en": "Students can volunteer or use the period for independent study"
         }
       ]
     },
     {
       "id": "POL_003",
       "prompt": {
-        "en": "For a new district’s water network, which ownership arrangement would you favor?",
-        "zh": "一个新区准备建设供水网络，你更倾向哪种产权安排？"
+        "zh": "新区要建供水管网。水质和收费标准相同，管网由谁持有？",
+        "zh-TW": "新區要建供水管線。水質和收費標準相同，管線由誰持有？",
+        "en": "Who should own a new water network if water quality and pricing rules are the same?"
       },
       "options": [
         {
-          "id": "right",
-          "label": {
-            "en": "Private ownership under service contracts, with firms financing and operating the network.",
-            "zh": "采用私人所有，在服务合同下由企业筹资和经营。"
-          },
-          "directionId": "right",
-          "score": 1
-        },
-        {
-          "id": "left",
-          "label": {
-            "en": "Public ownership, with prices and investment decided through accountable public bodies.",
-            "zh": "采用公共所有，由可问责的公共机构决定价格与投资。"
-          },
+          "id": "a2",
+          "score": -2,
           "directionId": "left",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "na",
+          "id": "a1",
+          "score": -1,
+          "directionId": "left",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "economic",
-          "score": null
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": 1,
+          "directionId": "right",
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
+        },
+        {
+          "id": "b2",
+          "score": 2,
+          "directionId": "right",
+          "label": {
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "由公共机构持有",
+          "zh-TW": "由公共機構持有",
+          "en": "A public utility"
+        },
+        {
+          "zh": "由签约供水企业持有",
+          "zh-TW": "由簽約供水企業持有",
+          "en": "A private provider under contract"
         }
       ]
     },
     {
       "id": "POL_004",
       "prompt": {
-        "en": "A municipality is allocating cultural grants. Which criterion would you prioritize?",
-        "zh": "市政机构分配文化资助时，你更倾向优先考虑哪项标准？"
+        "zh": "社区有一个周末展厅，展览主题怎么选？",
+        "zh-TW": "社區有一個週末展廳，展覽主題怎麼選？",
+        "en": "How should a neighborhood gallery choose themes for weekend shows?"
       },
       "options": [
         {
-          "id": "liberal",
-          "label": {
-            "en": "A neutral process open to diverse projects chosen by individuals and associations.",
-            "zh": "采用中立程序，向个人和社团自行选择的多样项目开放。"
-          },
+          "id": "a2",
+          "score": 2,
           "directionId": "liberal",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "communitarian",
+          "id": "a1",
+          "score": 1,
+          "directionId": "liberal",
           "label": {
-            "en": "Projects that sustain a shared local cultural inheritance and common civic story.",
-            "zh": "维系共同地方文化传承和公民叙事的项目。"
-          },
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": -1,
           "directionId": "communitarian",
-          "score": 1
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
         },
         {
-          "id": "na",
+          "id": "b2",
+          "score": -2,
+          "directionId": "communitarian",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "social",
-          "score": null
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "每位参展者自行选题",
+          "zh-TW": "每位參展者自行選題",
+          "en": "Each exhibitor chooses a subject"
+        },
+        {
+          "zh": "所有参展者围绕社区年度主题创作",
+          "zh-TW": "所有參展者圍繞社區年度主題創作",
+          "en": "All exhibitors work on the neighborhood’s annual theme"
         }
       ]
     },
     {
       "id": "POL_005",
       "prompt": {
-        "en": "Lawmakers are reviewing how workers negotiate pay in a large industry. Which rule would you prefer?",
-        "zh": "立法机构正在讨论一个大型行业的工资协商规则，你更倾向哪种？"
+        "zh": "几家同类工厂要确定同一工种的基础工资，主要怎么谈？",
+        "zh-TW": "幾家同類工廠要確定相同職務的基本薪資，主要怎麼談？",
+        "en": "How should factories set base pay for the same trade?"
       },
       "options": [
         {
-          "id": "left",
-          "label": {
-            "en": "Give sector-wide collective bargaining greater legal reach.",
-            "zh": "扩大行业集体协商在法律上的适用范围。"
-          },
-          "directionId": "left",
-          "score": 1
-        },
-        {
-          "id": "right",
-          "label": {
-            "en": "Give individual employers and workers more room to negotiate separate contracts.",
-            "zh": "让每家雇主与劳动者有更多空间单独协商合同。"
-          },
+          "id": "a2",
+          "score": 2,
           "directionId": "right",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "na",
+          "id": "a1",
+          "score": 1,
+          "directionId": "right",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "economic",
-          "score": null
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": -1,
+          "directionId": "left",
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
+        },
+        {
+          "id": "b2",
+          "score": -2,
+          "directionId": "left",
+          "label": {
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "各家企业分别与本厂员工协商",
+          "zh-TW": "各家企業分別與本廠員工協商",
+          "en": "Each firm negotiates separately with its own workers"
+        },
+        {
+          "zh": "多家企业与员工代表共同协商一套行业标准",
+          "zh-TW": "多家企業與員工代表共同協商一套行業標準",
+          "en": "Several firms and worker representatives negotiate a common industry rate"
         }
       ]
     },
     {
       "id": "POL_006",
       "prompt": {
-        "en": "A historic town festival requires limited street closures. Which decision rule would you favor?",
-        "zh": "一项历史悠久的城镇节庆需要有限封路，你更倾向哪种决定规则？"
+        "zh": "街区节庆需要临时使用沿街店铺的橱窗，怎样安排？",
+        "zh-TW": "街區節慶需要臨時使用沿街店鋪的櫥窗，怎樣安排？",
+        "en": "How should shops take part in a neighborhood festival window display?"
       },
       "options": [
         {
-          "id": "communitarian",
-          "label": {
-            "en": "Give the established community celebration special standing within published limits.",
-            "zh": "在公开限制内，给予既有共同体庆典特别地位。"
-          },
-          "directionId": "communitarian",
-          "score": 1
-        },
-        {
-          "id": "liberal",
-          "label": {
-            "en": "Apply the same neutral access rules as other events, without a heritage preference.",
-            "zh": "适用与其他活动相同的中立通行规则，不因传统而优先。"
-          },
+          "id": "a2",
+          "score": 2,
           "directionId": "liberal",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "na",
+          "id": "a1",
+          "score": 1,
+          "directionId": "liberal",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "social",
-          "score": null
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": -1,
+          "directionId": "communitarian",
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
+        },
+        {
+          "id": "b2",
+          "score": -2,
+          "directionId": "communitarian",
+          "label": {
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "各家店自己决定是否参加",
+          "zh-TW": "各家店自己決定是否參加",
+          "en": "Each shop decides whether to take part"
+        },
+        {
+          "zh": "所有店铺按街区约定共同参加",
+          "zh-TW": "所有店鋪按街區約定共同參加",
+          "en": "All shops participate under a shared neighborhood agreement"
         }
       ]
     },
     {
       "id": "POL_007",
       "prompt": {
-        "en": "A city wants more affordable rental housing. Which main instrument would you choose?",
-        "zh": "城市希望增加可负担的租赁住房，你更倾向采用哪项主要工具？"
+        "zh": "为增加平价出租房，城市优先采用哪种办法？",
+        "zh-TW": "為增加平價出租住宅，城市優先採用哪種辦法？",
+        "en": "How should a city expand affordable rentals?"
       },
       "options": [
         {
-          "id": "right",
-          "label": {
-            "en": "Reduce constraints on private rental construction and rely more on competing private supply.",
-            "zh": "减少私人租赁住房建设的限制，更多依靠竞争性私人供给。"
-          },
-          "directionId": "right",
-          "score": 1
-        },
-        {
-          "id": "left",
-          "label": {
-            "en": "Raise public revenue to build and retain a larger stock of public rental homes.",
-            "zh": "增加公共筹资，建设并长期持有更多公共租赁住房。"
-          },
+          "id": "a2",
+          "score": -2,
           "directionId": "left",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "na",
+          "id": "a1",
+          "score": -1,
+          "directionId": "left",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "economic",
-          "score": null
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": 1,
+          "directionId": "right",
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
+        },
+        {
+          "id": "b2",
+          "score": 2,
+          "directionId": "right",
+          "label": {
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "用公共资金建房，按约定租金出租",
+          "zh-TW": "用公共資金建房，按約定租金出租",
+          "en": "Build with public funds and charge agreed rents"
+        },
+        {
+          "zh": "由私人投资者出资建房，按约定租金出租",
+          "zh-TW": "由私人投資者出資建房，按約定租金出租",
+          "en": "Have private investors build homes and rent them at agreed rates"
         }
       ]
     },
     {
       "id": "POL_008",
       "prompt": {
-        "en": "For required civic education in public schools, which emphasis would you choose?",
-        "zh": "公立学校的必修公民教育，你更倾向哪个重点？"
+        "zh": "学校开设本地历史课，学生读哪些材料？",
+        "zh-TW": "學校開設本地歷史課，學生讀哪些材料？",
+        "en": "Which materials should students read in a local history course?"
       },
       "options": [
         {
-          "id": "liberal",
-          "label": {
-            "en": "Develop students’ capacity to question public commitments and choose among diverse civic outlooks.",
-            "zh": "培养学生审视公共承诺、在多元公民观点间自主选择的能力。"
-          },
-          "directionId": "liberal",
-          "score": 1
-        },
-        {
-          "id": "communitarian",
-          "label": {
-            "en": "Build a shared account of civic duties, institutions and belonging.",
-            "zh": "建立关于公民责任、制度和共同归属的共享叙事。"
-          },
+          "id": "a2",
+          "score": -2,
           "directionId": "communitarian",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "na",
+          "id": "a1",
+          "score": -1,
+          "directionId": "communitarian",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "social",
-          "score": null
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": 1,
+          "directionId": "liberal",
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
+        },
+        {
+          "id": "b2",
+          "score": 2,
+          "directionId": "liberal",
+          "label": {
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "全班共读一组本地故事",
+          "zh-TW": "全班共讀一組本地故事",
+          "en": "The class reads a common set of local stories"
+        },
+        {
+          "zh": "每个人从同一书库中自由选读",
+          "zh-TW": "每個人從同一書庫中自由選讀",
+          "en": "Each student chooses from the same library"
         }
       ]
     },
     {
       "id": "POL_009",
       "prompt": {
-        "en": "For funding post-secondary education, which direction would you favor?",
-        "zh": "对于高等及中等后教育的筹资，你更倾向哪个方向？"
+        "zh": "成人职业培训班的学费主要怎么付？",
+        "zh-TW": "成人職業訓練班的學費主要怎麼付？",
+        "en": "Who should pay most of the tuition for adult job training?"
       },
       "options": [
         {
-          "id": "left",
-          "label": {
-            "en": "Expand tax-funded tuition support so household income matters less for access.",
-            "zh": "扩大税收支持的学费补助，降低家庭收入对入学机会的影响。"
-          },
+          "id": "a2",
+          "score": -2,
           "directionId": "left",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "right",
+          "id": "a1",
+          "score": -1,
+          "directionId": "left",
           "label": {
-            "en": "Keep public tuition subsidies smaller and rely more on household payments and private finance.",
-            "zh": "保持较少的公共学费补贴，更多依靠家庭支付和私人融资。"
-          },
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": 1,
           "directionId": "right",
-          "score": 1
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
         },
         {
-          "id": "na",
+          "id": "b2",
+          "score": 2,
+          "directionId": "right",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "economic",
-          "score": null
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "公共预算承担大部分学费",
+          "zh-TW": "公共預算承擔大部分學費",
+          "en": "The public training fund"
+        },
+        {
+          "zh": "参加者自己承担大部分学费",
+          "zh-TW": "參加者自己承擔大部分學費",
+          "en": "The people attending the course"
         }
       ]
     },
     {
       "id": "POL_010",
       "prompt": {
-        "en": "A new public square will display civic symbols. Which policy would you favor?",
-        "zh": "一个新公共广场准备设置公民象征，你更倾向哪项政策？"
+        "zh": "公共广场有一面拼贴墙，每个居民可以设计一个格子。图案怎么定？",
+        "zh-TW": "公共廣場有一面拼貼牆，每個居民可以設計一個格子。圖案怎麼定？",
+        "en": "How should residents design their tiles for a public mosaic?"
       },
       "options": [
         {
-          "id": "communitarian",
-          "label": {
-            "en": "Choose lasting symbols of the community’s shared history through a public process.",
-            "zh": "通过公共程序选择长期展示的共同历史象征。"
-          },
-          "directionId": "communitarian",
-          "score": 1
-        },
-        {
-          "id": "liberal",
-          "label": {
-            "en": "Keep the permanent space symbolically neutral and allow rotating individual or group expression.",
-            "zh": "长期空间保持象征上的中立，允许个人或团体轮换表达。"
-          },
+          "id": "a2",
+          "score": 2,
           "directionId": "liberal",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "na",
+          "id": "a1",
+          "score": 1,
+          "directionId": "liberal",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "social",
-          "score": null
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": -1,
+          "directionId": "communitarian",
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
+        },
+        {
+          "id": "b2",
+          "score": -2,
+          "directionId": "communitarian",
+          "label": {
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "每个人自由创作自己的图案",
+          "zh-TW": "每個人自由創作自己的圖案",
+          "en": "Each person creates an individual design"
+        },
+        {
+          "zh": "按共同草图分工，拼成一幅完整画面",
+          "zh-TW": "按共同草圖分工，拼成一幅完整畫面",
+          "en": "Everyone follows a shared sketch to form one picture"
         }
       ]
     },
     {
       "id": "POL_011",
       "prompt": {
-        "en": "A proposed inheritance-tax reform must choose a direction. Which would you select?",
-        "zh": "一项遗产税改革需要确定方向，你更倾向哪种？"
+        "zh": "当地产业发展带来一笔额外收入，有两种分配方案。你倾向哪种？",
+        "zh-TW": "當地產業發展帶來一筆額外收入，有兩種分配方案。你傾向哪種？",
+        "en": "How should extra income from a local development project be divided?"
       },
       "options": [
         {
-          "id": "right",
-          "label": {
-            "en": "Tax inheritances less so owners can pass on more of their property.",
-            "zh": "降低遗产税负，让所有者能传承更多财产。"
-          },
+          "id": "a2",
+          "score": 2,
           "directionId": "right",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "left",
+          "id": "a1",
+          "score": 1,
+          "directionId": "right",
           "label": {
-            "en": "Tax large inheritances more and direct the revenue toward broad access to assets.",
-            "zh": "提高大额遗产的税负，将收入用于扩大公众获得资产的机会。"
-          },
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": -1,
           "directionId": "left",
-          "score": 1
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
         },
         {
-          "id": "na",
+          "id": "b2",
+          "score": -2,
+          "directionId": "left",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "economic",
-          "score": null
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "让出资企业保留更多收益",
+          "zh-TW": "讓出資企業保留更多收益",
+          "en": "Let investing firms retain a larger share"
+        },
+        {
+          "zh": "将更多收益转入面向全体居民的基金",
+          "zh-TW": "將更多收益轉入面向全體居民的基金",
+          "en": "Put a larger share into a fund for all residents"
         }
       ]
     },
     {
       "id": "POL_012",
       "prompt": {
-        "en": "A public broadcaster is reviewing cultural programming requirements. Which approach would you prefer?",
-        "zh": "公共广播机构正在修订文化节目要求，你更倾向哪种？"
+        "zh": "社区广播站有一段固定的晚间节目，内容如何安排？",
+        "zh-TW": "社區廣播站有一段固定的晚間節目，內容如何安排？",
+        "en": "How should a neighborhood radio station plan its evening shows?"
       },
       "options": [
         {
-          "id": "liberal",
-          "label": {
-            "en": "Give editors and audiences more choice without a quota for a shared cultural tradition.",
-            "zh": "不为共同传统设置配额，给予编辑和受众更多选择。"
-          },
-          "directionId": "liberal",
-          "score": 1
-        },
-        {
-          "id": "communitarian",
-          "label": {
-            "en": "Require a substantial share of programming that maintains common local cultural traditions.",
-            "zh": "要求相当一部分节目用于维系共同的地方文化传统。"
-          },
+          "id": "a2",
+          "score": -2,
           "directionId": "communitarian",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "na",
+          "id": "a1",
+          "score": -1,
+          "directionId": "communitarian",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "social",
-          "score": null
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": 1,
+          "directionId": "liberal",
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
+        },
+        {
+          "id": "b2",
+          "score": 2,
+          "directionId": "liberal",
+          "label": {
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "各栏目都留出时间讲本地传统",
+          "zh-TW": "各欄目都留出時間講本地傳統",
+          "en": "Every show sets aside time for local traditions"
+        },
+        {
+          "zh": "各栏目自行决定是否介绍本地传统",
+          "zh-TW": "各欄目自行決定是否介紹本地傳統",
+          "en": "Each show decides whether to cover local traditions"
         }
       ]
     },
     {
       "id": "POL_013",
       "prompt": {
-        "en": "For routine non-emergency health coverage, which financing model would you prefer?",
-        "zh": "对于常规、非急诊医疗保障的筹资模式，你更倾向哪种？"
+        "zh": "常规体检费用主要通过哪种方式支付？",
+        "zh-TW": "例行健檢費用主要由誰支付？",
+        "en": "How should routine checkups be paid for?"
       },
       "options": [
         {
-          "id": "left",
-          "label": {
-            "en": "A larger tax-financed public pool that spreads costs across the population.",
-            "zh": "采用规模更大的税收公共资金池，在人群之间分担费用。"
-          },
+          "id": "a2",
+          "score": -2,
           "directionId": "left",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "right",
+          "id": "a1",
+          "score": -1,
+          "directionId": "left",
           "label": {
-            "en": "A larger role for separately purchased private plans and individual spending choices.",
-            "zh": "让自行购买的私人计划和个人支出选择发挥更大作用。"
-          },
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": 1,
           "directionId": "right",
-          "score": 1
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
         },
         {
-          "id": "na",
+          "id": "b2",
+          "score": 2,
+          "directionId": "right",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "economic",
-          "score": null
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "由公共健康基金统一支付",
+          "zh-TW": "由公共健康基金統一支付",
+          "en": "Through a pooled public health fund"
+        },
+        {
+          "zh": "由个人账户支付",
+          "zh-TW": "由個人帳戶支付",
+          "en": "Through individual accounts"
         }
       ]
     },
     {
       "id": "POL_014",
       "prompt": {
-        "en": "A publicly funded community center sets expectations for use of its rooms. Which rule would you favor?",
-        "zh": "一个公共资助的社区中心制定场地使用要求，你更倾向哪种？"
+        "zh": "社区中心给社团提供免费场地。是否要承担开放日活动？",
+        "zh-TW": "社區中心給社團提供免費場地。是否要承擔開放日活動？",
+        "en": "Should clubs using free community rooms help host open days?"
       },
       "options": [
         {
-          "id": "communitarian",
-          "label": {
-            "en": "Ask groups to endorse a shared civic-purpose charter as a condition of regular use.",
-            "zh": "把认可共同公民目的章程作为团体长期使用的条件。"
-          },
-          "directionId": "communitarian",
-          "score": 1
-        },
-        {
-          "id": "liberal",
-          "label": {
-            "en": "Allow any eligible group that meets neutral conduct rules, without endorsing a common purpose.",
-            "zh": "符合中立行为规则的团体即可使用，无需认可共同目的。"
-          },
+          "id": "a2",
+          "score": 2,
           "directionId": "liberal",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "na",
+          "id": "a1",
+          "score": 1,
+          "directionId": "liberal",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "social",
-          "score": null
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": -1,
+          "directionId": "communitarian",
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
+        },
+        {
+          "id": "b2",
+          "score": -2,
+          "directionId": "communitarian",
+          "label": {
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "各社团自愿报名承办",
+          "zh-TW": "各社團自願報名承辦",
+          "en": "Each club decides whether to volunteer"
+        },
+        {
+          "zh": "使用场地的社团轮流承办",
+          "zh-TW": "使用場地的社團輪流承辦",
+          "en": "All clubs using the rooms take turns hosting"
         }
       ]
     },
     {
       "id": "POL_015",
       "prompt": {
-        "en": "A government is redesigning retirement provision. Which main direction would you choose?",
-        "zh": "政府准备调整退休保障，你更倾向哪个主要方向？"
+        "zh": "如果每月能多存一笔养老费，主要放在哪里？",
+        "zh-TW": "如果每月能多存一筆退休金，主要放在哪裡？",
+        "en": "Where should additional monthly retirement contributions go?"
       },
       "options": [
         {
-          "id": "right",
-          "label": {
-            "en": "Increase the role of individually owned retirement accounts and private investment.",
-            "zh": "提高个人所有的退休账户和私人投资所占比重。"
-          },
+          "id": "a2",
+          "score": 2,
           "directionId": "right",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "left",
+          "id": "a1",
+          "score": 1,
+          "directionId": "right",
           "label": {
-            "en": "Increase the role of collectively financed public retirement benefits.",
-            "zh": "提高集体筹资的公共退休待遇所占比重。"
-          },
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": -1,
           "directionId": "left",
-          "score": 1
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
         },
         {
-          "id": "na",
+          "id": "b2",
+          "score": -2,
+          "directionId": "left",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "economic",
-          "score": null
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "存入各自名下的退休账户",
+          "zh-TW": "存入各自名下的退休帳戶",
+          "en": "Into each contributor’s own retirement account"
+        },
+        {
+          "zh": "汇入统一基金，按共同规则发放",
+          "zh-TW": "匯入統一基金，按共同規則發放",
+          "en": "Into a pooled fund that pays benefits under shared rules"
         }
       ]
     },
     {
       "id": "POL_016",
       "prompt": {
-        "en": "For an official civic commemoration, which participation rule would you prefer?",
-        "zh": "对于一项正式公民纪念活动，你更倾向哪种参与规则？"
+        "zh": "图书馆读书周有一场集体朗读，读书会成员如何参加？",
+        "zh-TW": "圖書館閱讀週有一場集體朗讀，讀書會成員如何參加？",
+        "en": "How should book club members join a public reading?"
       },
       "options": [
         {
-          "id": "liberal",
-          "label": {
-            "en": "Let each participant choose their form of expression within general safety rules.",
-            "zh": "在一般安全规则内，让每位参加者自行选择表达方式。"
-          },
-          "directionId": "liberal",
-          "score": 1
-        },
-        {
-          "id": "communitarian",
-          "label": {
-            "en": "Preserve common ceremonial forms for participants, with specified accommodations.",
-            "zh": "参加者遵循共同仪式形式，同时设置明确的便利安排。"
-          },
+          "id": "a2",
+          "score": -2,
           "directionId": "communitarian",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "na",
+          "id": "a1",
+          "score": -1,
+          "directionId": "communitarian",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "social",
-          "score": null
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": 1,
+          "directionId": "liberal",
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
+        },
+        {
+          "id": "b2",
+          "score": 2,
+          "directionId": "liberal",
+          "label": {
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "每人负责朗读一小段",
+          "zh-TW": "每人負責朗讀一小段",
+          "en": "Each member reads a short passage"
+        },
+        {
+          "zh": "愿意的人朗读，其他人可以旁听",
+          "zh-TW": "願意的人朗讀，其他人可以旁聽",
+          "en": "Members can choose to read or just listen"
         }
       ]
     },
     {
       "id": "POL_017",
       "prompt": {
-        "en": "When setting wages for low-paid work, which legal approach would you favor?",
-        "zh": "制定低工资工作的报酬规则时，你更倾向哪种法律安排？"
+        "zh": "同一区域内的商店要调整周末加班补贴，金额怎么定？",
+        "zh-TW": "同一區域內的商店要調整週末加班補貼，金額怎麼定？",
+        "en": "How should shops set weekend pay supplements?"
       },
       "options": [
         {
-          "id": "left",
-          "label": {
-            "en": "A stronger statutory wage floor even when it constrains private wage bargains.",
-            "zh": "加强法定工资底线，即使这会约束私人之间的工资议价。"
-          },
-          "directionId": "left",
-          "score": 1
-        },
-        {
-          "id": "right",
-          "label": {
-            "en": "More freedom for private wage bargains, with a more limited statutory floor.",
-            "zh": "给予私人之间的工资议价更多空间，维持较有限的法定底线。"
-          },
+          "id": "a2",
+          "score": 2,
           "directionId": "right",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "na",
+          "id": "a1",
+          "score": 1,
+          "directionId": "right",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "economic",
-          "score": null
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": -1,
+          "directionId": "left",
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
+        },
+        {
+          "id": "b2",
+          "score": -2,
+          "directionId": "left",
+          "label": {
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "由各店与员工分别商定",
+          "zh-TW": "由各店與員工分別商定",
+          "en": "Each shop negotiates its own rate with staff"
+        },
+        {
+          "zh": "由行业双方共同谈定统一的补贴标准",
+          "zh-TW": "由行業雙方共同談定統一的補貼標準",
+          "en": "Employers and worker representatives agree on a shared rate across the sector"
         }
       ]
     },
     {
       "id": "POL_018",
       "prompt": {
-        "en": "A local government designs a welcome course for new residents. Which focus would you favor?",
-        "zh": "地方政府为新居民设计入门课程，你更倾向哪个重点？"
+        "zh": "给新住户的社区导览有两小时，路线怎么定？",
+        "zh-TW": "給新住戶的社區導覽有兩小時，路線怎麼定？",
+        "en": "How should new residents spend a two-hour neighborhood tour?"
       },
       "options": [
         {
-          "id": "communitarian",
-          "label": {
-            "en": "Shared obligations, local memory and participation in a common civic life.",
-            "zh": "共同义务、地方记忆以及对共同公民生活的参与。"
-          },
-          "directionId": "communitarian",
-          "score": 1
-        },
-        {
-          "id": "liberal",
-          "label": {
-            "en": "Individual rights, freedom to dissent and the choice of whether to join local traditions.",
-            "zh": "个人权利、表达异议的自由以及是否加入地方传统的自主选择。"
-          },
+          "id": "a2",
+          "score": 2,
           "directionId": "liberal",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "na",
+          "id": "a1",
+          "score": 1,
+          "directionId": "liberal",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "social",
-          "score": null
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": -1,
+          "directionId": "communitarian",
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
+        },
+        {
+          "id": "b2",
+          "score": -2,
+          "directionId": "communitarian",
+          "label": {
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "每个人按自己的兴趣选路线",
+          "zh-TW": "每個人按自己的興趣選路線",
+          "en": "Each resident picks a route based on their interests"
+        },
+        {
+          "zh": "大家走同一条路线，了解共同生活的街区",
+          "zh-TW": "大家走同一條路線，瞭解共同生活的街區",
+          "en": "Everyone follows the same route to get to know the area together"
         }
       ]
     },
     {
       "id": "POL_019",
       "prompt": {
-        "en": "A profitable utility has surplus revenue. Which distribution rule would you favor?",
-        "zh": "一家盈利的公用事业机构有了结余，你更倾向哪种分配规则？"
+        "zh": "一座公私合建的停车场有了结余，优先用在哪里？",
+        "zh-TW": "一座公私合建的停車場有了結餘，優先用在哪裡？",
+        "en": "What should happen to surplus revenue from a jointly funded parking garage?"
       },
       "options": [
         {
-          "id": "right",
-          "label": {
-            "en": "Return more of the surplus to the owners who supplied the capital.",
-            "zh": "将更多结余返还给提供资本的所有者。"
-          },
-          "directionId": "right",
-          "score": 1
-        },
-        {
-          "id": "left",
-          "label": {
-            "en": "Use more of the surplus to lower essential-service costs across households.",
-            "zh": "将更多结余用于降低各类家庭的基本服务费用。"
-          },
+          "id": "a2",
+          "score": -2,
           "directionId": "left",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "na",
+          "id": "a1",
+          "score": -1,
+          "directionId": "left",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "economic",
-          "score": null
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": 1,
+          "directionId": "right",
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
+        },
+        {
+          "id": "b2",
+          "score": 2,
+          "directionId": "right",
+          "label": {
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "转入公共交通基金",
+          "zh-TW": "轉入公共交通基金",
+          "en": "Put it into the public transit fund"
+        },
+        {
+          "zh": "按出资比例分给投资者",
+          "zh-TW": "按出資比例分給投資者",
+          "en": "Distribute it to investors in proportion to their contributions"
         }
       ]
     },
     {
       "id": "POL_020",
       "prompt": {
-        "en": "A council is setting rules for public meetings where speech is lawful but sharply divisive. Which approach would you prefer?",
-        "zh": "议会讨论公共会议规则，其中某些言论合法但容易加剧分歧，你更倾向哪种？"
+        "zh": "社区要确定公共花园的种植方式，哪种规则更合适？",
+        "zh-TW": "社區要確定公共花園的種植方式，哪種規則更合適？",
+        "en": "How should a community garden be planted?"
       },
       "options": [
         {
-          "id": "liberal",
-          "label": {
-            "en": "Keep content restrictions minimal and apply neutral rules on time, threats and disruption.",
-            "zh": "尽量少限制内容，仅中立约束发言时间、威胁和扰乱秩序。"
-          },
-          "directionId": "liberal",
-          "score": 1
-        },
-        {
-          "id": "communitarian",
-          "label": {
-            "en": "Allow a publicly agreed civic-respect code to limit some divisive expression.",
-            "zh": "允许公开协商的公民相互尊重准则限制一部分分裂性表达。"
-          },
+          "id": "a2",
+          "score": -2,
           "directionId": "communitarian",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "na",
+          "id": "a1",
+          "score": -1,
+          "directionId": "communitarian",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "social",
-          "score": null
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": 1,
+          "directionId": "liberal",
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
+        },
+        {
+          "id": "b2",
+          "score": 2,
+          "directionId": "liberal",
+          "label": {
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "按整座花园的统一种植计划安排",
+          "zh-TW": "按整座花園的統一種植計畫安排",
+          "en": "Follow one planting plan for the whole garden"
+        },
+        {
+          "zh": "每位认领人自己决定在分到的地块种什么",
+          "zh-TW": "每位認領人自己決定在分到的地塊種什麼",
+          "en": "Let each gardener choose what to grow on their plot"
         }
       ]
     },
     {
       "id": "POL_021",
       "prompt": {
-        "en": "For childcare provision, which funding direction would you prefer?",
-        "zh": "对于儿童照护服务的筹资，你更倾向哪个方向？"
+        "zh": "社区需要更多托育名额，新增名额主要怎么筹资？",
+        "zh-TW": "社區需要更多托育名額，新增名額主要怎麼籌資？",
+        "en": "How should additional childcare places be funded?"
       },
       "options": [
         {
-          "id": "left",
-          "label": {
-            "en": "Expand publicly financed places, paid for through general taxation.",
-            "zh": "通过一般税收扩大公共资金支持的照护名额。"
-          },
+          "id": "a2",
+          "score": -2,
           "directionId": "left",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "right",
+          "id": "a1",
+          "score": -1,
+          "directionId": "left",
           "label": {
-            "en": "Rely more on household purchasing choices and competing privately financed providers.",
-            "zh": "更多依靠家庭购买选择与竞争性私人筹资机构。"
-          },
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": 1,
           "directionId": "right",
-          "score": 1
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
         },
         {
-          "id": "na",
+          "id": "b2",
+          "score": 2,
+          "directionId": "right",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "economic",
-          "score": null
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "由公共预算出资增设",
+          "zh-TW": "由公共預算出資增設",
+          "en": "Expand capacity through the public budget"
+        },
+        {
+          "zh": "由托育机构自行投资，靠服务费收回成本",
+          "zh-TW": "由托育機構自行投資，靠服務費收回成本",
+          "en": "Have providers invest and recover costs through fees"
         }
       ]
     },
     {
       "id": "POL_022",
       "prompt": {
-        "en": "A government proposes a short civic-service scheme for adults who can participate. Which design would you favor?",
-        "zh": "政府提出一项面向有能力参与的成年人的短期公民服务计划，你更倾向哪种？"
+        "zh": "社区花园每周都需要维护，有能力参加的成员怎样分工？",
+        "zh-TW": "社區花園每週都需要維護，有能力參加的成員怎樣分工？",
+        "en": "How should able members share weekly garden maintenance?"
       },
       "options": [
         {
-          "id": "communitarian",
-          "label": {
-            "en": "A common service obligation, with accessible roles and explicit exemptions.",
-            "zh": "设立共同服务义务，提供可参与的岗位并明确豁免。"
-          },
-          "directionId": "communitarian",
-          "score": 1
-        },
-        {
-          "id": "liberal",
-          "label": {
-            "en": "A voluntary service program that leaves each person free to decline.",
-            "zh": "采用志愿服务计划，每个人都可自由拒绝。"
-          },
+          "id": "a2",
+          "score": 2,
           "directionId": "liberal",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "na",
+          "id": "a1",
+          "score": 1,
+          "directionId": "liberal",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "social",
-          "score": null
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": -1,
+          "directionId": "communitarian",
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
+        },
+        {
+          "id": "b2",
+          "score": -2,
+          "directionId": "communitarian",
+          "label": {
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "大家自愿认领任务",
+          "zh-TW": "大家自願認領任務",
+          "en": "Members sign up for tasks voluntarily"
+        },
+        {
+          "zh": "按成员名单轮流值班",
+          "zh-TW": "按成員名單輪流值班",
+          "en": "Members take turns on a roster"
         }
       ]
     },
     {
       "id": "POL_023",
       "prompt": {
-        "en": "A legislature is deciding how strongly to insure unemployment risk. Which proposal would you choose?",
-        "zh": "立法机构正在决定失业风险保障的力度，你更倾向哪项提案？"
+        "zh": "渔港需要一批冷藏设备，主要怎样配置？",
+        "zh-TW": "漁港需要一批冷藏設備，主要怎樣配置？",
+        "en": "How should a fishing port equip its traders with cold storage?"
       },
       "options": [
         {
-          "id": "right",
-          "label": {
-            "en": "Smaller public benefits with greater reliance on individual saving and private insurance.",
-            "zh": "缩小公共待遇，更多依靠个人储蓄和私人保险。"
-          },
+          "id": "a2",
+          "score": 2,
           "directionId": "right",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "left",
+          "id": "a1",
+          "score": 1,
+          "directionId": "right",
           "label": {
-            "en": "Broader publicly financed benefits with contributions shared across the workforce.",
-            "zh": "扩大公共资金支持的待遇，让劳动群体共同分担筹资。"
-          },
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": -1,
           "directionId": "left",
-          "score": 1
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
         },
         {
-          "id": "na",
+          "id": "b2",
+          "score": -2,
+          "directionId": "left",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "economic",
-          "score": null
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "由各家商户单独购买，自己使用",
+          "zh-TW": "由各家商家單獨購買，自己使用",
+          "en": "Traders buy their own units for individual use"
+        },
+        {
+          "zh": "由港口合作社统一购买，成员共享",
+          "zh-TW": "由港口合作社統一購買，成員共享",
+          "en": "A port cooperative buys shared units for its members"
         }
       ]
     },
     {
       "id": "POL_024",
       "prompt": {
-        "en": "A city is reviewing exemptions from its usual quiet-hours rule for shared civic events. Which policy would you prefer?",
-        "zh": "城市讨论共同公民活动能否获准例外于通常的安静时段规则，你更倾向哪项？"
+        "zh": "社区运动会的筹备时间有限，志愿者如何接受培训？",
+        "zh-TW": "社區運動會的籌備時間有限，志工如何接受培訓？",
+        "en": "How should volunteers train for a neighborhood sports day?"
       },
       "options": [
         {
-          "id": "liberal",
-          "label": {
-            "en": "Apply the ordinary quiet-hours protections equally, without special civic-event exceptions.",
-            "zh": "平等适用通常的安静时段保护，不为公民活动设特别例外。"
-          },
-          "directionId": "liberal",
-          "score": 1
-        },
-        {
-          "id": "communitarian",
-          "label": {
-            "en": "Permit bounded exceptions for publicly recognized community celebrations.",
-            "zh": "为公共认可的共同体庆典设置有界限的例外。"
-          },
+          "id": "a2",
+          "score": -2,
           "directionId": "communitarian",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "na",
+          "id": "a1",
+          "score": -1,
+          "directionId": "communitarian",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "social",
-          "score": null
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": 1,
+          "directionId": "liberal",
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
+        },
+        {
+          "id": "b2",
+          "score": 2,
+          "directionId": "liberal",
+          "label": {
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "所有人参加同一场集体培训",
+          "zh-TW": "所有人參加同一場集體培訓",
+          "en": "Everyone attends the same group session"
+        },
+        {
+          "zh": "每人自己选择完成培训的时间",
+          "zh-TW": "每人自己選擇完成培訓的時間",
+          "en": "Each person chooses when to complete the training"
         }
       ]
     },
     {
       "id": "POL_025",
       "prompt": {
-        "en": "For a large public infrastructure project, which long-term arrangement would you favor?",
-        "zh": "对于一项大型公共基础设施工程，你更倾向哪种长期安排？"
+        "zh": "新建一座跨河大桥。通行费和维护标准相同，建设资金从哪里来？",
+        "zh-TW": "新建一座跨河大橋。通行費和維護標準相同，建設資金從哪裡來？",
+        "en": "With identical tolls and maintenance rules, how should a new bridge be financed?"
       },
       "options": [
         {
-          "id": "left",
-          "label": {
-            "en": "Keep financing and ownership mainly public, with public control over operating terms.",
-            "zh": "以公共筹资和公共所有为主，由公共部门控制运营条件。"
-          },
+          "id": "a2",
+          "score": -2,
           "directionId": "left",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "right",
+          "id": "a1",
+          "score": -1,
+          "directionId": "left",
           "label": {
-            "en": "Use more private financing and ownership, with investors earning returns under contracts.",
-            "zh": "更多采用私人筹资和私人所有，让投资者依合同获得回报。"
-          },
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": 1,
           "directionId": "right",
-          "score": 1
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
         },
         {
-          "id": "na",
+          "id": "b2",
+          "score": 2,
+          "directionId": "right",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "economic",
-          "score": null
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "公共机构发行债券筹资",
+          "zh-TW": "公共機構發行債券籌資",
+          "en": "A public agency issues bonds"
+        },
+        {
+          "zh": "由获得经营合同的企业自行筹资",
+          "zh-TW": "由獲得經營合同的企業自行籌資",
+          "en": "The private operator raises the capital"
         }
       ]
     },
     {
       "id": "POL_026",
       "prompt": {
-        "en": "Organizations applying for long-term public civic funding must meet a policy. Which would you choose?",
-        "zh": "组织申请长期公民活动公共资助时需满足一项政策，你更倾向哪种？"
+        "zh": "社区艺术节给每个小组一段演出时间，节目如何衔接？",
+        "zh-TW": "社區藝術節給每個小組一段演出時間，節目如何銜接？",
+        "en": "How should groups present their acts at a neighborhood arts festival?"
       },
       "options": [
         {
-          "id": "communitarian",
-          "label": {
-            "en": "Show how their activities contribute to a publicly discussed common civic good.",
-            "zh": "说明活动怎样促进经过公共讨论的共同公民利益。"
-          },
-          "directionId": "communitarian",
-          "score": 1
-        },
-        {
-          "id": "liberal",
-          "label": {
-            "en": "Meet transparent eligibility rules while defining their own purposes independently.",
-            "zh": "满足透明的资格规则，同时独立决定自身活动目的。"
-          },
+          "id": "a2",
+          "score": 2,
           "directionId": "liberal",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "na",
+          "id": "a1",
+          "score": 1,
+          "directionId": "liberal",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "social",
-          "score": null
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": -1,
+          "directionId": "communitarian",
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
+        },
+        {
+          "id": "b2",
+          "score": -2,
+          "directionId": "communitarian",
+          "label": {
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "各组自行决定演出形式",
+          "zh-TW": "各組自行決定演出形式",
+          "en": "Each group chooses its own format"
+        },
+        {
+          "zh": "各组遵循一起商定的演出形式",
+          "zh-TW": "各組遵循一起商定的演出形式",
+          "en": "All groups follow a format agreed on together"
         }
       ]
     },
     {
       "id": "POL_027",
       "prompt": {
-        "en": "Rules for employee participation in major company decisions are being reviewed. Which direction would you prefer?",
-        "zh": "雇员参与公司重大决策的规则正在修订，你更倾向哪个方向？"
+        "zh": "一家企业要决定年度利润怎样用于再投资，谁有表决权？",
+        "zh-TW": "一家企業要決定年度利潤怎樣用於再投資，誰有表決權？",
+        "en": "Who should vote on how a company reinvests annual profits?"
       },
       "options": [
         {
-          "id": "right",
-          "label": {
-            "en": "Leave governance control more fully with owners and arrangements they negotiate voluntarily.",
-            "zh": "更多由所有者控制治理，并依靠自愿协商的安排。"
-          },
+          "id": "a2",
+          "score": 2,
           "directionId": "right",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "left",
+          "id": "a1",
+          "score": 1,
+          "directionId": "right",
           "label": {
-            "en": "Require stronger employee representation in company governance.",
-            "zh": "依法加强雇员在公司治理中的代表权。"
-          },
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": -1,
           "directionId": "left",
-          "score": 1
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
         },
         {
-          "id": "na",
+          "id": "b2",
+          "score": -2,
+          "directionId": "left",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "economic",
-          "score": null
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "由出资人表决",
+          "zh-TW": "由出資人表決",
+          "en": "The owners"
+        },
+        {
+          "zh": "员工代表和出资人共同表决",
+          "zh-TW": "員工代表和出資人共同表決",
+          "en": "Employee representatives and owners together"
         }
       ]
     },
     {
       "id": "POL_028",
       "prompt": {
-        "en": "A town is reviewing the name of a public building with longstanding civic significance. Which presumption would you prefer?",
-        "zh": "城镇讨论一座长期具有公民象征意义的公共建筑的名称，你更倾向哪项默认原则？"
+        "zh": "老社区翻新门牌，如何使用街区传统纹样？",
+        "zh-TW": "老社區翻新門牌，如何使用街區傳統紋樣？",
+        "en": "How should a neighborhood use traditional patterns on new house signs?"
       },
       "options": [
         {
-          "id": "liberal",
-          "label": {
-            "en": "Treat renaming proposals under neutral present-day criteria without special weight for continuity.",
-            "zh": "按当下的中立标准处理改名提案，不特别优待延续性。"
-          },
-          "directionId": "liberal",
-          "score": 1
-        },
-        {
-          "id": "communitarian",
-          "label": {
-            "en": "Keep the inherited name unless a shared deliberation finds a substantial reason to change it.",
-            "zh": "除非共同审议提出充分理由，否则保留沿用的名称。"
-          },
+          "id": "a2",
+          "score": -2,
           "directionId": "communitarian",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "na",
+          "id": "a1",
+          "score": -1,
+          "directionId": "communitarian",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "social",
-          "score": null
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": 1,
+          "directionId": "liberal",
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
+        },
+        {
+          "id": "b2",
+          "score": 2,
+          "directionId": "liberal",
+          "label": {
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "全街沿用同一套传统纹样",
+          "zh-TW": "全街沿用同一套傳統紋樣",
+          "en": "Use the same traditional design across the street"
+        },
+        {
+          "zh": "每户自行决定是否使用传统纹样",
+          "zh-TW": "每戶自行決定是否使用傳統紋樣",
+          "en": "Let each household decide whether to use the pattern"
         }
       ]
     },
     {
       "id": "POL_029",
       "prompt": {
-        "en": "A government can tax investment income differently. Which direction would you favor?",
-        "zh": "政府可以调整投资收益的税收方式，你更倾向哪个方向？"
+        "zh": "职业培训基金需要新增资金，哪种方式更合适？",
+        "zh-TW": "職業訓練基金需要新增資金，哪種方式更合適？",
+        "en": "How should a training fund raise additional money?"
       },
       "options": [
         {
-          "id": "left",
-          "label": {
-            "en": "Raise taxes on high investment incomes to finance broader public services.",
-            "zh": "提高高额投资收益的税负，用于扩大公共服务。"
-          },
+          "id": "a2",
+          "score": -2,
           "directionId": "left",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "right",
+          "id": "a1",
+          "score": -1,
+          "directionId": "left",
           "label": {
-            "en": "Lower taxes on investment incomes so more returns remain with investors.",
-            "zh": "降低投资收益的税负，让投资者保留更多回报。"
-          },
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": 1,
           "directionId": "right",
-          "score": 1
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
         },
         {
-          "id": "na",
+          "id": "b2",
+          "score": 2,
+          "directionId": "right",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "economic",
-          "score": null
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "从投资收益中统一提取一定比例",
+          "zh-TW": "從投資收益中統一提取一定比例",
+          "en": "Collect a fixed percentage of investment gains"
+        },
+        {
+          "zh": "投资者保留收益，自行决定捐助金额",
+          "zh-TW": "投資者保留收益，自行決定捐助金額",
+          "en": "Let investors retain gains and decide what to donate"
         }
       ]
     },
     {
       "id": "POL_030",
       "prompt": {
-        "en": "A public institution has limited scope to choose closure days for cultural observances. Which arrangement would you favor?",
-        "zh": "一个公共机构只能安排有限的文化纪念休假日，你更倾向哪种？"
+        "zh": "一年有两天文化活动假，日期怎么定？",
+        "zh-TW": "一年有兩天文化活動假，日期怎麼定？",
+        "en": "How should two annual days of cultural leave be scheduled?"
       },
       "options": [
         {
-          "id": "communitarian",
-          "label": {
-            "en": "Maintain a shared calendar that helps the community mark common occasions together.",
-            "zh": "维持共享日历，便于共同体一起纪念共同节日。"
-          },
-          "directionId": "communitarian",
-          "score": 1
-        },
-        {
-          "id": "liberal",
-          "label": {
-            "en": "Use more individually chosen observance days rather than a common cultural calendar.",
-            "zh": "更多采用个人自选纪念日，而不依赖统一文化日历。"
-          },
+          "id": "a2",
+          "score": 2,
           "directionId": "liberal",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "na",
+          "id": "a1",
+          "score": 1,
+          "directionId": "liberal",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "social",
-          "score": null
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": -1,
+          "directionId": "communitarian",
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
+        },
+        {
+          "id": "b2",
+          "score": -2,
+          "directionId": "communitarian",
+          "label": {
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "每个人自己选两天",
+          "zh-TW": "每個人自己選兩天",
+          "en": "Each person chooses two dates"
+        },
+        {
+          "zh": "大家在当地节庆的同两天休假",
+          "zh-TW": "大家在當地節慶的同兩天休假",
+          "en": "Everyone takes the same two local festival days"
         }
       ]
     },
     {
       "id": "POL_031",
       "prompt": {
-        "en": "For access to essential household energy, which primary mechanism would you choose?",
-        "zh": "保障家庭获得基本能源时，你更倾向哪项主要机制？"
+        "zh": "社区准备给屋顶加装太阳能设备，产权怎么安排？",
+        "zh-TW": "社區準備給屋頂加裝太陽能裝置，產權怎麼安排？",
+        "en": "Who should own rooftop solar equipment in a housing development?"
       },
       "options": [
         {
-          "id": "right",
-          "label": {
-            "en": "Prices set mainly through supplier competition, with less tax-funded support.",
-            "zh": "主要通过供应商竞争确定价格，减少税收支持。"
-          },
+          "id": "a2",
+          "score": 2,
           "directionId": "right",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "left",
+          "id": "a1",
+          "score": 1,
+          "directionId": "right",
           "label": {
-            "en": "A tax-supported basic allowance that reduces costs most for lower-income households.",
-            "zh": "提供税收支持的基本额度，更多降低低收入家庭的成本。"
-          },
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": -1,
           "directionId": "left",
-          "score": 1
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
         },
         {
-          "id": "na",
+          "id": "b2",
+          "score": -2,
+          "directionId": "left",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "economic",
-          "score": null
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "各户拥有自己购买的设备",
+          "zh-TW": "各戶擁有自己購買的裝置",
+          "en": "Households own the units they purchase"
+        },
+        {
+          "zh": "由社区合作社共同持有",
+          "zh-TW": "由社區合作社共同持有",
+          "en": "A resident cooperative owns the units collectively"
         }
       ]
     },
     {
       "id": "POL_032",
       "prompt": {
-        "en": "A municipality is setting conditions for large, lawful assemblies in a residential square. Which approach would you prefer?",
-        "zh": "市政机构为居民广场上的大型合法集会制定条件，你更倾向哪种？"
+        "zh": "周末社区工坊有多种维修项目，参与者怎样选择任务？",
+        "zh-TW": "週末社區工坊有多種維修專案，參與者怎樣選擇任務？",
+        "en": "How should people pick tasks at a weekend repair workshop?"
       },
       "options": [
         {
-          "id": "liberal",
-          "label": {
-            "en": "Require neutral notice and safety compliance while protecting the organizers’ independent purpose.",
-            "zh": "要求中立的通知及安全合规，同时保护组织者自主的活动目的。"
-          },
+          "id": "a2",
+          "score": 2,
           "directionId": "liberal",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "communitarian",
+          "id": "a1",
+          "score": 1,
+          "directionId": "liberal",
           "label": {
-            "en": "Require a deliberative local agreement on how the event fits shared community life.",
-            "zh": "要求经过地方审议，就活动如何融入共同生活达成约定。"
-          },
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": -1,
           "directionId": "communitarian",
-          "score": 1
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
         },
         {
-          "id": "na",
+          "id": "b2",
+          "score": -2,
+          "directionId": "communitarian",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "social",
-          "score": null
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "每人自己选感兴趣的项目",
+          "zh-TW": "每人自己選感興趣的專案",
+          "en": "Everyone chooses a project that interests them"
+        },
+        {
+          "zh": "按大家商定的分工表安排",
+          "zh-TW": "按大家商定的分工表安排",
+          "en": "Participants follow a jointly agreed task list"
         }
       ]
     },
     {
       "id": "POL_033",
       "prompt": {
-        "en": "A city is deciding who should finance a major public-transport expansion. Which proposal would you prefer?",
-        "zh": "城市准备扩建公共交通，你更倾向哪项筹资方案？"
+        "zh": "城市要加开夜间公交。增加的运营成本主要谁来承担？",
+        "zh-TW": "城市要加開夜間公車。增加的營運成本主要誰來承擔？",
+        "en": "Who should pay most of the extra cost of night buses?"
       },
       "options": [
         {
-          "id": "left",
-          "label": {
-            "en": "Use more general taxation to keep fares broadly affordable.",
-            "zh": "更多采用一般税收筹资，让票价保持普遍可负担。"
-          },
+          "id": "a2",
+          "score": -2,
           "directionId": "left",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "right",
+          "id": "a1",
+          "score": -1,
+          "directionId": "left",
           "label": {
-            "en": "Use more user charges and private investment to limit the tax burden.",
-            "zh": "更多采用使用者付费和私人投资，限制整体税负。"
-          },
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": 1,
           "directionId": "right",
-          "score": 1
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
         },
         {
-          "id": "na",
+          "id": "b2",
+          "score": 2,
+          "directionId": "right",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "economic",
-          "score": null
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "由城市公共预算承担",
+          "zh-TW": "由城市公共預算承擔",
+          "en": "The city’s public budget"
+        },
+        {
+          "zh": "由夜间乘客通过票价承担",
+          "zh-TW": "由夜間乘客透過票價承擔",
+          "en": "Night riders through fares"
         }
       ]
     },
     {
       "id": "POL_034",
       "prompt": {
-        "en": "A government is redesigning the language policy for civic participation materials. Which priority would you choose?",
-        "zh": "政府准备调整公民参与材料的语言政策，你更倾向优先考虑哪项？"
+        "zh": "社区举办年度聚餐，大家如何准备食物？",
+        "zh-TW": "社區舉辦年度聚餐，大家如何準備食物？",
+        "en": "How should residents prepare for an annual neighborhood dinner?"
       },
       "options": [
         {
-          "id": "communitarian",
-          "label": {
-            "en": "Strengthen a common civic language while providing essential access assistance.",
-            "zh": "加强共同公民语言，同时提供必要的参与辅助。"
-          },
+          "id": "a2",
+          "score": -2,
           "directionId": "communitarian",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "liberal",
+          "id": "a1",
+          "score": -1,
+          "directionId": "communitarian",
           "label": {
-            "en": "Give stronger standing to each person’s chosen language, even if shared-language use grows less uniform.",
-            "zh": "加强个人所选语言的地位，即使共同语言的使用因此不那么统一。"
-          },
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": 1,
           "directionId": "liberal",
-          "score": 1
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
         },
         {
-          "id": "na",
+          "id": "b2",
+          "score": 2,
+          "directionId": "liberal",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "social",
-          "score": null
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "按商定好的菜单分工准备",
+          "zh-TW": "按商定好的選單分工準備",
+          "en": "Divide up dishes from an agreed menu"
+        },
+        {
+          "zh": "各人自行挑选想带的菜",
+          "zh-TW": "各人自行挑選想帶的菜",
+          "en": "Each person chooses a dish to bring"
         }
       ]
     },
     {
       "id": "POL_035",
       "prompt": {
-        "en": "A government is setting the balance between redistribution and private disposable income. Which rule would you favor?",
-        "zh": "政府正在权衡再分配和私人可支配收入，你更倾向哪种原则？"
+        "zh": "镇上有一笔可以返还的公共预算结余。你倾向怎么分配？",
+        "zh-TW": "鎮上有一筆可以返還的公共預算結餘。你傾向怎麼分配？",
+        "en": "How should a town return a budget surplus to households?"
       },
       "options": [
         {
-          "id": "right",
-          "label": {
-            "en": "Keep a larger share of earnings with their recipients, accepting wider after-tax gaps.",
-            "zh": "让收入获得者保留更多所得，并接受较大的税后差距。"
-          },
+          "id": "a2",
+          "score": 2,
           "directionId": "right",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "left",
+          "id": "a1",
+          "score": 1,
+          "directionId": "right",
           "label": {
-            "en": "Collect more from high incomes to narrow after-tax resource gaps.",
-            "zh": "向高收入群体多筹资，以缩小税后资源差距。"
-          },
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": -1,
           "directionId": "left",
-          "score": 1
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
         },
         {
-          "id": "na",
+          "id": "b2",
+          "score": -2,
+          "directionId": "left",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "economic",
-          "score": null
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "按每户原来缴纳的金额比例退还",
+          "zh-TW": "按每戶原來繳納的金額比例退還",
+          "en": "Refund households in proportion to what they paid"
+        },
+        {
+          "zh": "按每户的生活需要重新分配",
+          "zh-TW": "按每戶的生活需要重新分配",
+          "en": "Distribute the money according to household need"
         }
       ]
     },
     {
       "id": "POL_036",
       "prompt": {
-        "en": "A council is revising the way it justifies decisions on shared cultural policy. Which standard would you favor?",
-        "zh": "议会修订共同文化政策的决策说明方式，你更倾向哪项标准？"
+        "zh": "社区计划整理街区记忆，居民怎样参与口述资料收集？",
+        "zh-TW": "社區計畫整理街區記憶，居民怎樣參與口述資料收集？",
+        "en": "How should residents help collect oral histories of their neighborhood?"
       },
       "options": [
         {
-          "id": "liberal",
-          "label": {
-            "en": "Begin with equal individual freedom and require a specific justification for each restriction.",
-            "zh": "首先保障平等的个人自由，每一项限制都需单独说明理由。"
-          },
-          "directionId": "liberal",
-          "score": 1
-        },
-        {
-          "id": "communitarian",
-          "label": {
-            "en": "Begin with a publicly reasoned account of the community’s shared purposes and obligations.",
-            "zh": "首先公开论证共同体的共同目的和义务。"
-          },
+          "id": "a2",
+          "score": -2,
           "directionId": "communitarian",
-          "score": 1
+          "label": {
+            "zh": "完全倾向 A",
+            "zh-TW": "完全傾向 A",
+            "en": "Strongly prefer A"
+          }
         },
         {
-          "id": "na",
+          "id": "a1",
+          "score": -1,
+          "directionId": "communitarian",
           "label": {
-            "en": "I cannot choose between these proposals / not enough information",
-            "zh": "无法在这两项方案间选择／信息不足"
-          },
-          "directionId": "social",
-          "score": null
+            "zh": "比较倾向 A",
+            "zh-TW": "比較傾向 A",
+            "en": "Lean toward A"
+          }
+        },
+        {
+          "id": "neutral",
+          "score": 0,
+          "directionId": "neutral",
+          "label": {
+            "zh": "两者均可",
+            "zh-TW": "兩者皆可",
+            "en": "Either works"
+          }
+        },
+        {
+          "id": "b1",
+          "score": 1,
+          "directionId": "liberal",
+          "label": {
+            "zh": "比较倾向 B",
+            "zh-TW": "比較傾向 B",
+            "en": "Lean toward B"
+          }
+        },
+        {
+          "id": "b2",
+          "score": 2,
+          "directionId": "liberal",
+          "label": {
+            "zh": "完全倾向 B",
+            "zh-TW": "完全傾向 B",
+            "en": "Strongly prefer B"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "zh": "每户轮流负责一次采访",
+          "zh-TW": "每戶輪流負責一次採訪",
+          "en": "Each household takes a turn interviewing someone"
+        },
+        {
+          "zh": "由感兴趣的住户自愿报名采访",
+          "zh-TW": "由感興趣的住戶自願報名採訪",
+          "en": "Interested households volunteer to conduct interviews"
         }
       ]
     }
@@ -1380,135 +2686,97 @@
         "communitarian"
       ],
       "title": {
-        "en": "Economic-left × communitarian: reading these choices",
-        "zh": "经济左向×共同体优先：本题本读法"
+        "zh": "左下象限",
+        "zh-TW": "左下象限",
+        "en": "Lower left quadrant"
       },
       "headline": {
-        "en": "Compare support for shared provision with support for a common civic life.",
-        "zh": "分别看公共供给取舍，以及对共同公民生活的重视。"
+        "zh": "公共供给 × 共同体",
+        "zh-TW": "公共供給 × 共同體",
+        "en": "Public provision × community"
       },
       "summary": {
-        "en": "This reading describes a count pattern in two sets of hypothetical policy proposals: more economic-left choices and more communitarian choices. It does not identify a party, a moral character or a position in a real population.",
-        "zh": "这份读法说明两组假设政策方案中的次数组合：经济左向方案较多，共同体优先方案也较多。它不指定政党、道德品质或真实人群中的位置。"
+        "zh": "公共资金建房，成员轮流值班",
+        "zh-TW": "公共資金建房，成員輪流值班",
+        "en": "Publicly funded housing and rotating duties"
       },
       "scoreReading": {
-        "en": "Economic difference = right count minus left count. Social difference = liberal count minus communitarian count. Both differences are negative in this comparison. Each axis needs all eighteen valid choices; any NA leaves that axis unscored.",
-        "zh": "经济差值＝右向次数减左向次数；社会差值＝个人自由优先次数减共同体优先次数。本组合的两项差值都为负。每轴十八项全部有效才显示；任一NA使该轴保留不足。"
+        "zh": "36 题各选五档之一。奇数题计经济轴 X，偶数题计社会轴 Y。按方向和程度计 −2、−1、0、+1 或 +2，每轴 18 题相加，范围为 −36 到 +36。",
+        "zh-TW": "36 題各選五級之一。奇數題計經濟軸 X，偶數題計社會軸 Y。依方向和程度計 −2、−1、0、+1 或 +2，每軸 18 題相加，範圍為 −36 到 +36。",
+        "en": "Choose one of five options on each of 36 questions. Odd items count toward economic X, even items toward social Y. Each adds −2, −1, 0, +1 or +2. Summing 18 items per axis gives −36 to +36."
       },
       "sections": [
         {
-          "id": "two-separate-axes",
+          "id": "example",
           "title": {
-            "en": "Two commitments, not one political identity",
-            "zh": "两种取舍分别看，不合成政治身份"
+            "zh": "同一象限，不同昵称",
+            "zh-TW": "同一象限，不同暱稱",
+            "en": "Same quadrant, different nicknames"
           },
           "paragraphs": [
             {
-              "en": "A negative economic count difference means that more of your eighteen economic selections favored the proposals this edition calls economic-left. These emphasize public provision, redistribution or a stronger collective role in economic decisions. A negative social difference means more selections favored common civic purposes, inherited public practices or shared obligations. Keeping these dimensions separate matters: a shared service can be organized in several ways, and support for cultural continuity does not determine a tax preference. Neither coordinate measures kindness, obedience or intelligence.",
-              "zh": "经济差值为负，表示十八项经济取舍中，本版称作经济左向的方案被选得更多，涉及公共供给、再分配或经济决策中的集体作用。社会差值为负，则表示共同公民目的、公共传统或共同义务一侧的选择更多。两者需要分开理解：同一种公共服务可以采用不同组织方式，重视文化延续也不能自动推出税收偏好。坐标不测善良、服从程度或智力。"
+              "zh": "(-2, -4) 和 (-2, -3) 都在左下。前者的社会轴刚好是经济轴的两倍，昵称为“团队派”。后者两轴更接近，昵称为“搭把手”。",
+              "zh-TW": "(-2, -4) 和 (-2, -3) 都在左下。前者的社會軸剛好是經濟軸的兩倍，暱稱為「團隊派」。後者兩軸較接近，暱稱為「搭把手」。",
+              "en": "Both (-2, -4) and (-2, -3) are in the lower left. At the first point the social score is twice as large in magnitude, giving Team Player. At the second, the two magnitudes are closer, giving Helping Hand."
             }
           ]
         },
         {
-          "id": "policy-instruments",
+          "id": "two-axes",
           "title": {
-            "en": "Read the policy instruments behind the counts",
-            "zh": "回到次数背后的政策工具"
+            "zh": "如何计分",
+            "zh-TW": "如何計分",
+            "en": "Scoring"
           },
           "paragraphs": [
             {
-              "en": "Look back at which instruments you actually preferred. Public rental housing, progressive taxation and employee representation are different interventions, with different intended beneficiaries and implementation problems. Similarly, a shared civic calendar and a service obligation place different demands on individuals. Selecting them in the same direction does not establish one underlying motive. You may favor one proposal because of access, another because of local continuity, and a third because of distrust of a particular alternative. The summary cannot recover those reasons from a two-option choice.",
-              "zh": "公共租赁住房、累进税和雇员治理代表权是不同工具，受益对象与执行难题也不同；共享公民日历和公民服务义务对个人提出的要求同样不同。选项方向相同，不能证明动机相同。一次选择可能为了扩大可及性，另一次为了延续地方记忆，也可能只是因为不信任给出的另一方案。二选一的汇总无法还原这些理由，需要你自己补充。"
+              "zh": "36 题各选五档之一。奇数题计经济轴 X，偶数题计社会轴 Y。按方向和程度计 −2、−1、0、+1 或 +2，每轴 18 题相加，范围为 −36 到 +36。",
+              "zh-TW": "36 題各選五級之一。奇數題計經濟軸 X，偶數題計社會軸 Y。依方向和程度計 −2、−1、0、+1 或 +2，每軸 18 題相加，範圍為 −36 到 +36。",
+              "en": "Choose one of five options on each of 36 questions. Odd items count toward economic X, even items toward social Y. Each adds −2, −1, 0, +1 or +2. Summing 18 items per axis gives −36 to +36."
             }
           ]
         },
         {
-          "id": "worked-example",
+          "id": "display-bands",
           "title": {
-            "en": "Work through a complete example",
-            "zh": "用完整算例复算"
+            "zh": "32 种昵称",
+            "zh-TW": "32 種暱稱",
+            "en": "32 nicknames"
           },
           "paragraphs": [
             {
-              "en": "Consider a fictional attempt with twelve left and six right selections, plus eleven communitarian and seven liberal selections. The economic difference is six minus twelve, or −6; the social difference is seven minus eleven, or −4. Every axis has eighteen valid choices, so the point is (−6, −4). Changing one economic selection from left to right changes both counts: eleven left and seven right give −4. The social value stays −4. These arithmetic changes describe the bank, not a measured amount of ideological change.",
-              "zh": "假设一份答卷选了十二次经济左向、六次右向，以及十一次共同体优先、七次个人自由优先。经济差值为6−12＝−6，社会差值为7−11＝−4；两轴均有十八项有效选择，坐标就是（−6，−4）。把一项经济选择从左向改为右向后，次数变为十一与七，经济差值变为−4，社会差值仍是−4。这是题本计数的变化，不是意识形态变化幅度的测量。"
+              "zh": "除原点外，若一轴的绝对值达到另一轴的两倍或以上，就按这一轴的方向归类，否则看两轴组合。取较大的绝对值分四档，分别为 1–3、4–8、9–16、17–36。",
+              "zh-TW": "除原點外，若一軸的絕對值達到另一軸的兩倍以上（含兩倍），就依該軸的方向分類，否則看兩軸組合。取較大的絕對值分四級，分別為 1–3、4–8、9–16、17–36。",
+              "en": "Outside the origin, use the direction of one axis if its absolute score is at least twice the other. Otherwise combine both directions. The larger absolute score sets the band (1–3, 4–8, 9–16 or 17–36)."
             }
           ]
         },
         {
-          "id": "boundary-and-na",
+          "id": "meaning-limits",
           "title": {
-            "en": "Keep a tie and missing information distinct",
-            "zh": "分清边界与资料不足"
+            "zh": "坐标的边界",
+            "zh-TW": "座標的界線",
+            "en": "Limits"
           },
           "paragraphs": [
             {
-              "en": "Ten left choices and eight right choices give −2, a narrow count difference rather than a strong identity. If the social choices divide nine to nine, that axis is exactly zero and both left-side comparison guides remain relevant. If one social response is NA, however, there is no social coordinate or combined point. An unanswered question also differs from NA: the questionnaire cannot finish until every question has a selection. Do not replace uncertainty with a middle response merely to obtain a dot on the chart.",
-              "zh": "经济左向十次、右向八次得到−2，只表示次数差较小。社会轴若为九比九，差值为零，左侧的两份组合说明都应保留；若其中一题选择NA，则没有社会坐标，也没有组合点。尚未作答又与NA不同：全部题目都作出选择，问卷才可结束。无需为了得到图上的点，把不确定强行改成某一方案。"
-            }
-          ]
-        },
-        {
-          "id": "counterexample",
-          "title": {
-            "en": "A similar economic choice can lead elsewhere",
-            "zh": "相近经济选择也能形成另一组合"
-          },
-          "paragraphs": [
-            {
-              "en": "Someone may support broadly financed housing and education while opposing an expected civic ceremony and a common cultural quota. Their economic selections could resemble this pattern while their social selections point toward individual freedom. Conversely, a person may value a common civic ritual but prefer private financing of services. Neither is an inconsistent version of this comparison. The two axes deliberately allow these combinations. A real person can also accept public provision for one service and reject it for another without the summary exposing the difference.",
-              "zh": "一个人可能支持公共筹资的住房与教育，却反对把公民仪式设为通常要求，也不赞成共同文化配额；经济选择相近，社会方向仍可能不同。另一个人可能重视共同仪式，同时偏好服务的私人筹资。这些都不是本组合的“不一致版本”，两轴本来就允许不同搭配。某人也可能只支持一项服务的公共供给，汇总不能替代逐题差异。"
-            }
-          ]
-        },
-        {
-          "id": "tradeoffs",
-          "title": {
-            "en": "Keep costs and minority interests in view",
-            "zh": "同时看成本、异议和少数者处境"
-          },
-          "paragraphs": [
-            {
-              "en": "The proposals describe priorities rather than guaranteed outcomes. A public provider still faces budget limits and accountability questions. A community process may build belonging while making it harder for dissenters to participate on equal terms. Private alternatives can also fail people who lack resources or bargaining power. This guide cannot settle those empirical questions by adding up selections. Ask what safeguards, funding assumptions and opportunities to challenge a decision would be needed under each proposal. That inquiry remains relevant whichever side has the larger count.",
-              "zh": "方案表达优先顺序，不保证实际效果。公共供给仍受预算和问责条件约束；共同体程序可能增加归属，也可能让异议者难以平等参与。私人替代方案同样可能无法照顾缺乏资源或议价能力的人。计数不能解决这些经验问题。可以分别检查每项方案需要怎样的保障、筹资假设和异议渠道，而不因为某侧次数较多就跳过这些条件。"
-            }
-          ]
-        },
-        {
-          "id": "reflection",
-          "title": {
-            "en": "Use one disagreement for closer reading",
-            "zh": "选择一个分歧，补全自己的理由"
-          },
-          "paragraphs": [
-            {
-              "en": "Choose one economic item and one social item you found difficult. Write what the missing third proposal would look like, whose interests it would protect and what evidence could change your answer. Then compare those notes with the actual two options. This makes the limitation of forced comparisons visible without requiring another test or a political recommendation. You can read all four guides, leave uncertainty in place or end here. Nothing in the result tells you which party, candidate, campaign or community to support.",
-              "zh": "挑出一项难选的经济题和一项难选的社会题，写出你希望增加的第三方案：它保护谁，需要什么证据，你又会在什么条件下改变选择。再把笔记与题中两个方案比较，便能看清有限选项的边界。可以阅读全部四份指南、保留不确定，或直接结束；无须继续测试。结果不推荐政党、候选人、政治活动或特定共同体。"
-            }
-          ]
-        },
-        {
-          "id": "source-and-scope",
-          "title": {
-            "en": "Original edition and privacy limits",
-            "zh": "原创版本与私人作答边界"
-          },
-          "paragraphs": [
-            {
-              "en": "FermatMind Editorial wrote these thirty-six bilingual policy comparisons and the equal-count rule. Background discussions of distributive justice and the liberal–communitarian debate explain the vocabulary; they do not validate this instrument. This is not the IDRlabs bank, Political Compass, SECS or an 8values conversion. There are no population norms, party predictions or established language equivalence. The public guide contains no personal answers. Copying its link does not publish your point; optional saved progress remains in the current browser tab and is cleared on completion or retake.",
-              "zh": "费马测试编辑部编写了本版三十六道双语政策取舍和等权计数规则。分配正义及自由主义与共同体主义讨论只提供词汇背景，不验证本题本。本版不是IDRlabs题库、Political Compass、SECS或8values换算，没有人口常模、政党预测或已确立的跨语言等价证据。公开指南不含个人答案，复制链接不会发布坐标；主动保存的进度仅留在本浏览器标签页，完成或重测会清除。"
+              "zh": "坐标只概括这次选择，不判定政治身份。任一轴为 0 时，点落在轴线上。两轴均为 0 时单列为“双轴持平”。",
+              "zh-TW": "座標只概括這次選擇，不判定政治身分。任一軸為 0 時，點落在軸線上。兩軸均為 0 時單列為「雙軸持平」。",
+              "en": "Coordinates describe these choices only and do not determine political identity. A zero on either axis puts the point on a line between quadrants. Two zeros give Both Axes Tied."
             }
           ]
         }
       ],
       "seo": {
         "title": {
-          "en": "Economic Left & Communitarian: Political Coordinates",
-          "zh": "经济左向×共同体优先：本题本读法｜原创政治坐标"
+          "zh": "左下象限 · 公共供给 × 共同体 | 政治坐标测试",
+          "zh-TW": "左下象限 · 公共供給 × 共同體 | 政治座標測試",
+          "en": "Lower left quadrant · Public provision × community | Political Coordinates Test"
         },
         "description": {
-          "en": "Read economic-left and communitarian policy choices. Follow a two-axis scoring example, distinguish ties from NA and explore the trade-offs in this guide.",
-          "zh": "这份读法说明两组假设政策方案中的次数组合：经济左向方案较多，共同体优先方案也较多。它不指定政党、道德品质或真实人群中的位置。"
+          "zh": "左下象限 (X < 0, Y < 0) · 公共供给 × 共同体. 公共资金建房，成员轮流值班. 36 题各选五档之一。奇数题计经济轴 X，偶数题计社会轴 Y。按方向和程度计 −2、−1、0、+1 或 +2，每轴 18 题相加，范围为 −36 到 +36。",
+          "zh-TW": "左下象限 (X < 0, Y < 0) · 公共供給 × 共同體. 公共資金建房，成員輪流值班. 36 題各選五級之一。奇數題計經濟軸 X，偶數題計社會軸 Y。依方向和程度計 −2、−1、0、+1 或 +2，每軸 18 題相加，範圍為 −36 到 +36。",
+          "en": "Lower left quadrant (X < 0, Y < 0) · Public provision × community. Publicly funded housing and rotating duties. Choose one of five options on each of 36 questions. Odd items count toward economic X, even items toward social Y. Each adds −2, −1, 0, +1 or +2. Summing 18 items per axis gives −36 to +36."
         }
       }
     },
@@ -1519,135 +2787,97 @@
         "liberal"
       ],
       "title": {
-        "en": "Economic-left × liberal: reading these choices",
-        "zh": "经济左向×个人自由优先：本题本读法"
+        "zh": "左上象限",
+        "zh-TW": "左上象限",
+        "en": "Upper left quadrant"
       },
       "headline": {
-        "en": "A preference for shared economic provision can coexist with room for individual civic choice.",
-        "zh": "支持更多公共经济供给，也可以同时重视个人的公民选择空间。"
+        "zh": "公共供给 × 个人自主",
+        "zh-TW": "公共供給 × 個人自主",
+        "en": "Public provision × autonomy"
       },
       "summary": {
-        "en": "This comparison links more economic-left selections with more liberal selections on the separate social axis. Read it as a description of the offered proposals, without converting it into a party label or a claim about all your beliefs.",
-        "zh": "本组合对应经济左向方案较多、社会轴个人自由优先方案也较多。它描述的是所给方案的选择，不换算成政党标签，也不概括你的全部信念。"
+        "zh": "公共资金建房，活动自愿报名",
+        "zh-TW": "公共資金建房，活動自願報名",
+        "en": "Publicly funded housing and voluntary participation"
       },
       "scoreReading": {
-        "en": "A negative right-minus-left difference and a positive liberal-minus-communitarian difference locate this comparison. All eighteen choices must be valid on each axis; zero retains adjacent readings and NA prevents an affected-axis coordinate.",
-        "zh": "经济的右减左差值为负，社会的个人自由优先减共同体优先差值为正。每轴十八题全部有效才定位；零值保留相邻读法，NA使所属轴不生成坐标。"
+        "zh": "36 题各选五档之一。奇数题计经济轴 X，偶数题计社会轴 Y。按方向和程度计 −2、−1、0、+1 或 +2，每轴 18 题相加，范围为 −36 到 +36。",
+        "zh-TW": "36 題各選五級之一。奇數題計經濟軸 X，偶數題計社會軸 Y。依方向和程度計 −2、−1、0、+1 或 +2，每軸 18 題相加，範圍為 −36 到 +36。",
+        "en": "Choose one of five options on each of 36 questions. Odd items count toward economic X, even items toward social Y. Each adds −2, −1, 0, +1 or +2. Summing 18 items per axis gives −36 to +36."
       },
       "sections": [
         {
-          "id": "two-separate-axes",
+          "id": "example",
           "title": {
-            "en": "Separate economic access from civic autonomy",
-            "zh": "区分经济资源与公民自主"
+            "zh": "同一象限，不同昵称",
+            "zh-TW": "同一象限，不同暱稱",
+            "en": "Same quadrant, different nicknames"
           },
           "paragraphs": [
             {
-              "en": "This combination allows economic and social choices to differ in direction. More economic-left selections can express support for public financing, redistribution or collective influence over economic institutions. More liberal social selections can express a preference for neutral rules, voluntary participation and room to question common civic purposes. Those are definitions for this bank’s offered alternatives. The two counts do not show whether you support every public program or reject every tradition. They also say nothing about how successfully a policy would expand either material access or personal freedom.",
-              "zh": "这个组合允许经济与社会取舍朝不同方向展开。经济左向选择较多，可能对应公共筹资、再分配或集体参与经济制度；社会轴个人自由优先选择较多，则对应中立规则、自愿参与以及审视共同公民目的的空间。这些是本题本对给定方案的定义，不说明你赞成所有公共项目或反对所有传统，也不能证明政策实际扩大了资源可及性或个人自由。"
+              "zh": "(-2, +4) 和 (-2, +3) 都在左上。前者的社会轴刚好是经济轴的两倍，昵称为“自由灵魂”。后者两轴更接近，昵称为“开放中间派”。",
+              "zh-TW": "(-2, +4) 和 (-2, +3) 都在左上。前者的社會軸剛好是經濟軸的兩倍，暱稱為「自由靈魂」。後者兩軸較接近，暱稱為「開放中間派」。",
+              "en": "Both (-2, +4) and (-2, +3) are in the upper left. At the first point the social score is twice as large in magnitude, giving Free Spirit. At the second, the two magnitudes are closer, giving Open-Door Centrist."
             }
           ]
         },
         {
-          "id": "policy-instruments",
+          "id": "two-axes",
           "title": {
-            "en": "Different reasons can sit behind the same side",
-            "zh": "同一侧方案也可能出于不同理由"
+            "zh": "如何计分",
+            "zh-TW": "如何計分",
+            "en": "Scoring"
           },
           "paragraphs": [
             {
-              "en": "You might prefer tax-financed education because you want access less dependent on household resources. You might choose an optional civic ceremony because you want participation to be voluntary. Those reasons can coexist, but the selections alone do not prove them. Another respondent could choose the same education proposal for administrative convenience and the same ceremony proposal because the event seems unimportant. Record your reasons separately if they matter to you. The questionnaire counts the chosen alternatives equally and does not infer motives, personal virtue or an undisclosed hierarchy among issues.",
-              "zh": "你可能为了减少家庭资源对机会的影响而支持公共教育筹资，也可能因为重视自愿性而选择可自由退出的公民仪式。两种理由可以并存，但选项本身不能证明它们。别人可能只是为了行政便利选择相同的教育方案，又因为觉得仪式不重要而选择相同选项。如需保留理由，应另外记录。本题本等权计数，不推断动机、品德，也不擅自替你排列议题的重要性。"
+              "zh": "36 题各选五档之一。奇数题计经济轴 X，偶数题计社会轴 Y。按方向和程度计 −2、−1、0、+1 或 +2，每轴 18 题相加，范围为 −36 到 +36。",
+              "zh-TW": "36 題各選五級之一。奇數題計經濟軸 X，偶數題計社會軸 Y。依方向和程度計 −2、−1、0、+1 或 +2，每軸 18 題相加，範圍為 −36 到 +36。",
+              "en": "Choose one of five options on each of 36 questions. Odd items count toward economic X, even items toward social Y. Each adds −2, −1, 0, +1 or +2. Summing 18 items per axis gives −36 to +36."
             }
           ]
         },
         {
-          "id": "worked-example",
+          "id": "display-bands",
           "title": {
-            "en": "Calculate a point without percentages",
-            "zh": "用原始次数计算，不变成百分比"
+            "zh": "32 种昵称",
+            "zh-TW": "32 種暱稱",
+            "en": "32 nicknames"
           },
           "paragraphs": [
             {
-              "en": "Imagine fourteen economic-left choices and four economic-right choices, alongside six communitarian and twelve liberal choices. The economic calculation is four minus fourteen, giving −10. The social calculation is twelve minus six, giving +6. With eighteen valid choices on each axis the chart shows (−10, +6). That is not ten units left of an average citizen, nor sixty percent liberal. Moving one social response from liberal to communitarian produces eleven and seven, reducing the social difference to +4 while leaving the economic count unchanged.",
-              "zh": "假设经济左向十四次、右向四次，社会轴共同体优先六次、个人自由优先十二次。经济差值为4−14＝−10，社会差值为12−6＝+6。每轴十八项有效，因此可显示（−10，+6）。这不是比平均公民“左十个单位”，也不是“自由程度百分之六十”。将一项社会回答从个人自由优先改为共同体优先后，次数为十一与七，社会差值变为+4，经济次数不变。"
+              "zh": "除原点外，若一轴的绝对值达到另一轴的两倍或以上，就按这一轴的方向归类，否则看两轴组合。取较大的绝对值分四档，分别为 1–3、4–8、9–16、17–36。",
+              "zh-TW": "除原點外，若一軸的絕對值達到另一軸的兩倍以上（含兩倍），就依該軸的方向分類，否則看兩軸組合。取較大的絕對值分四級，分別為 1–3、4–8、9–16、17–36。",
+              "en": "Outside the origin, use the direction of one axis if its absolute score is at least twice the other. Otherwise combine both directions. The larger absolute score sets the band (1–3, 4–8, 9–16 or 17–36)."
             }
           ]
         },
         {
-          "id": "boundary-and-na",
+          "id": "meaning-limits",
           "title": {
-            "en": "A narrow difference does not settle the debate",
-            "zh": "小差值不等于议题已经定论"
+            "zh": "坐标的边界",
+            "zh-TW": "座標的界線",
+            "en": "Limits"
           },
           "paragraphs": [
             {
-              "en": "At eight left and ten right selections the economic value is +2, even if the proposals you care about most were among the eight left selections. This illustrates why count size cannot substitute for personal importance. Nine to nine is a valid economic tie and retains both liberal-side readings. One NA instead means the eighteen-item axis is not complete, so no economic count summary or combined point is shown. All four guides remain available in either case. A missing coordinate is a legitimate outcome, not a reason to guess an answer.",
-              "zh": "若经济左向八次、右向十次，差值为+2，即使你最看重的议题恰好都在八项左向选择里。次数多少不能替代重要程度。九比九是有效并列，个人自由优先一侧的两份读法都保留；一项NA则使十八题轴不完整，不显示该轴个人次数汇总或组合点。无论哪种情况，四份指南都可阅读。没有坐标是可以保留的结果，不必猜答。"
-            }
-          ]
-        },
-        {
-          "id": "counterexample",
-          "title": {
-            "en": "Voluntary participation need not imply private financing",
-            "zh": "自愿参与不必然要求私人筹资"
-          },
-          "paragraphs": [
-            {
-              "en": "A person can favor individually chosen cultural observances while supporting tax-funded transport. They may see public infrastructure as enabling people to pursue different goals. Another person can favor the same cultural choice but prefer user charges and private investment; that leads toward the economic-right and liberal comparison. The social response does not decide the economic one. Equally, support for a public broadcaster does not settle whether its programming should sustain a common tradition or offer plural choices. Read the particular instrument before treating two familiar political words as a single package.",
-              "zh": "有人支持个人自选文化纪念日，同时支持税收筹资的公共交通，认为公共基础设施能帮助人们追求不同目标。另一个人赞成同样的文化安排，却偏好使用者付费和私人投资，经济方向便可能不同。社会回答并不决定经济回答。支持公共广播，也不能自动决定节目应维护共同传统还是扩大多元选择。需要先看具体工具，不能把两个熟悉政治词汇直接捆成一套立场。"
-            }
-          ]
-        },
-        {
-          "id": "tradeoffs",
-          "title": {
-            "en": "Test whether the means support the stated goal",
-            "zh": "检查手段能否支持目标"
-          },
-          "paragraphs": [
-            {
-              "en": "Public funding can broaden access while creating decisions about taxation, eligibility and accountability. Neutral civic rules can protect different choices while leaving some communities worried about continuity. These are questions to investigate, not outcomes established by the score. Ask who decides the funding terms, how a person can challenge an exclusion, and whether an apparently neutral rule works similarly for people with different resources. Answers require information about institutions and circumstances that the questionnaire does not collect. A larger count in either direction does not remove the need for that information.",
-              "zh": "公共筹资可能扩大可及性，同时带来税负、资格和问责的选择；中立公民规则可能保护多样选择，也可能让某些共同体担忧延续。这些需要调查，不能由分数证明。可以检查谁决定筹资条件、被排除者怎样申诉，以及中立规则对不同资源条件的人是否同样可用。答案依赖本问卷没有收集的制度和情境信息，某侧次数较多也不能免去这些核查。"
-            }
-          ]
-        },
-        {
-          "id": "reflection",
-          "title": {
-            "en": "Describe a condition that would change one answer",
-            "zh": "写出改变一项选择的条件"
-          },
-          "paragraphs": [
-            {
-              "en": "Select one proposal you supported only reluctantly. What additional safeguard, cost estimate or access provision would make the other proposal more acceptable? Describe that condition without naming a person you want to persuade. Then read a neighboring guide and check whether it identifies a concern you left out. This is a way to examine your own reasoning, not a program for changing someone else’s politics. You can stop after the comparison. The result supplies no candidate, party, campaign, donation or voting recommendation and makes no prediction about political behavior.",
-              "zh": "选出一项勉强支持的方案，写下另一方案需要补上什么保障、成本估算或参与条件，才会更能被你接受。围绕自己的理由描述即可，无须指定要说服谁。再读一份相邻指南，看看是否遗漏了某种顾虑。这用于检查自己的推理，不用于改变别人的政治倾向；比较后可以结束。结果不提供候选人、政党、政治活动、捐款或投票建议，也不预测政治行为。"
-            }
-          ]
-        },
-        {
-          "id": "source-and-scope",
-          "title": {
-            "en": "Read an original policy-choice edition",
-            "zh": "按原创政策取舍版本理解"
-          },
-          "paragraphs": [
-            {
-              "en": "The thirty-six prompts, bilingual proposals, equal weights and boundary rules are authored for this FermatMind edition. General political theory supplies vocabulary, not a validated scoring key. We have not established test–retest reliability, population norms or Chinese–English measurement equivalence. Scores from another political quiz cannot be substituted into this chart. Public guide links carry no personal answer vector or coordinate. Saving is optional, limited to this browser tab and cleared when an attempt is completed or restarted. Reading the other full guides does not alter the arithmetic of your choices.",
-              "zh": "三十六道题、双语方案、等权规则和边界规则均为费马本版原创。一般政治理论提供词汇背景，不提供经过验证的计分键。本版没有建立重测信度、人口常模或中英文测量等价证据，其他政治问卷的分数不能代入本图。公开指南链接不携带个人答案向量或坐标；进度自愿保存于本标签页，完成或重测时清除。阅读其他完整指南不会改变本次选择的算术结果。"
+              "zh": "坐标只概括这次选择，不判定政治身份。任一轴为 0 时，点落在轴线上。两轴均为 0 时单列为“双轴持平”。",
+              "zh-TW": "座標只概括這次選擇，不判定政治身分。任一軸為 0 時，點落在軸線上。兩軸均為 0 時單列為「雙軸持平」。",
+              "en": "Coordinates describe these choices only and do not determine political identity. A zero on either axis puts the point on a line between quadrants. Two zeros give Both Axes Tied."
             }
           ]
         }
       ],
       "seo": {
         "title": {
-          "en": "Economic Left & Liberal: Political Coordinates",
-          "zh": "经济左向×个人自由优先：本题本读法｜原创政治坐标"
+          "zh": "左上象限 · 公共供给 × 个人自主 | 政治坐标测试",
+          "zh-TW": "左上象限 · 公共供給 × 個人自主 | 政治座標測試",
+          "en": "Upper left quadrant · Public provision × autonomy | Political Coordinates Test"
         },
         "description": {
-          "en": "Read economic-left and socially liberal choices, from public financing to voluntary civic participation. Follow the coordinate example, ties and NA rules.",
-          "zh": "本组合对应经济左向方案较多、社会轴个人自由优先方案也较多。它描述的是所给方案的选择，不换算成政党标签，也不概括你的全部信念。"
+          "zh": "左上象限 (X < 0, Y > 0) · 公共供给 × 个人自主. 公共资金建房，活动自愿报名. 36 题各选五档之一。奇数题计经济轴 X，偶数题计社会轴 Y。按方向和程度计 −2、−1、0、+1 或 +2，每轴 18 题相加，范围为 −36 到 +36。",
+          "zh-TW": "左上象限 (X < 0, Y > 0) · 公共供給 × 個人自主. 公共資金建房，活動自願報名. 36 題各選五級之一。奇數題計經濟軸 X，偶數題計社會軸 Y。依方向和程度計 −2、−1、0、+1 或 +2，每軸 18 題相加，範圍為 −36 到 +36。",
+          "en": "Upper left quadrant (X < 0, Y > 0) · Public provision × autonomy. Publicly funded housing and voluntary participation. Choose one of five options on each of 36 questions. Odd items count toward economic X, even items toward social Y. Each adds −2, −1, 0, +1 or +2. Summing 18 items per axis gives −36 to +36."
         }
       }
     },
@@ -1658,135 +2888,97 @@
         "communitarian"
       ],
       "title": {
-        "en": "Economic-right × communitarian: reading these choices",
-        "zh": "经济右向×共同体优先：本题本读法"
+        "zh": "右下象限",
+        "zh-TW": "右下象限",
+        "en": "Lower right quadrant"
       },
       "headline": {
-        "en": "Compare more private economic choice with stronger shared civic expectations.",
-        "zh": "分别看更多私人经济选择，以及更强的共同公民要求。"
+        "zh": "私人安排 × 共同体",
+        "zh-TW": "私人安排 × 共同體",
+        "en": "Private provision × community"
       },
       "summary": {
-        "en": "More private financing or owner discretion on the economic items can occur alongside more shared obligations and cultural continuity on the social items. This is one comparison of this bank’s choices, with no automatic party, national or moral identity.",
-        "zh": "经济题中更多私人筹资或所有者自主，可以与社会题中更多共同义务、文化延续并存。这只是本题本的一个选择组合，不自动指定政党、国家或道德身份。"
+        "zh": "私人出资建房，成员轮流值班",
+        "zh-TW": "私人出資建房，成員輪流值班",
+        "en": "Privately funded housing and rotating duties"
       },
       "scoreReading": {
-        "en": "Here the right-minus-left economic difference is positive and the liberal-minus-communitarian social difference is negative. Each axis is counted separately out of eighteen valid selections. Missing information is never scored as a tie.",
-        "zh": "这里经济的右减左差值为正，社会的个人自由优先减共同体优先差值为负。每轴以十八项有效选择分别计数；资料不足不算并列。"
+        "zh": "36 题各选五档之一。奇数题计经济轴 X，偶数题计社会轴 Y。按方向和程度计 −2、−1、0、+1 或 +2，每轴 18 题相加，范围为 −36 到 +36。",
+        "zh-TW": "36 題各選五級之一。奇數題計經濟軸 X，偶數題計社會軸 Y。依方向和程度計 −2、−1、0、+1 或 +2，每軸 18 題相加，範圍為 −36 到 +36。",
+        "en": "Choose one of five options on each of 36 questions. Odd items count toward economic X, even items toward social Y. Each adds −2, −1, 0, +1 or +2. Summing 18 items per axis gives −36 to +36."
       },
       "sections": [
         {
-          "id": "two-separate-axes",
+          "id": "example",
           "title": {
-            "en": "Economic discretion and shared civic purposes",
-            "zh": "经济自主与共同公民目的"
+            "zh": "同一象限，不同昵称",
+            "zh-TW": "同一象限，不同暱稱",
+            "en": "Same quadrant, different nicknames"
           },
           "paragraphs": [
             {
-              "en": "On the economic axis, the proposals called right in this edition give more room to private financing, owner control, individual contracts or retention of earnings. On the social axis, communitarian proposals place more weight on common civic obligations and the continuity of shared public practices. These dimensions ask different questions. A preference for less public financing does not establish a wish for fewer civic expectations, and valuing community does not establish support for public ownership. The comparison describes selections between specified alternatives, not a complete theory of government or a fixed human type.",
-              "zh": "本版经济右向方案给予私人筹资、所有者控制、个人合同或所得保留更多空间；社会轴共同体优先方案则更重视共同公民义务与共享公共实践的延续。两轴问的不是同一个问题。偏好较少公共筹资，不等于偏好较少公民要求；重视共同体，也不能推出赞成公共所有。这个组合只描述给定方案之间的选择，不是一套完整的政府理论，更不是固定的人格类型。"
+              "zh": "(+2, -4) 和 (+2, -3) 都在右下。前者的社会轴刚好是经济轴的两倍，昵称为“团队派”。后者两轴更接近，昵称为“街坊派”。",
+              "zh-TW": "(+2, -4) 和 (+2, -3) 都在右下。前者的社會軸剛好是經濟軸的兩倍，暱稱為「團隊派」。後者兩軸較接近，暱稱為「街坊派」。",
+              "en": "Both (+2, -4) and (+2, -3) are in the lower right. At the first point the social score is twice as large in magnitude, giving Team Player. At the second, the two magnitudes are closer, giving Main Street Moderate."
             }
           ]
         },
         {
-          "id": "policy-instruments",
+          "id": "two-axes",
           "title": {
-            "en": "Check who holds economic and civic authority",
-            "zh": "分别检查经济与公民决策由谁作出"
+            "zh": "如何计分",
+            "zh-TW": "如何計分",
+            "en": "Scoring"
           },
           "paragraphs": [
             {
-              "en": "An answer favoring private ownership assigns one kind of authority to owners and contracts. An answer favoring a common civic charter assigns another kind of authority to a public account of shared purposes. The coexistence of these preferences can be deliberate, but it can also hide unresolved questions about accountability. Would a privately run service still need to meet a community obligation? Who decides what counts as a shared purpose? The item counts cannot answer either question. Use them to locate the particular choices that deserve closer explanation rather than assuming the package already resolves every institutional tension.",
-              "zh": "选择私人所有，是把某种决定权交给所有者和合同；选择共同公民章程，则把另一种决定权交给公开形成的共同目的。这种搭配可能经过考虑，也可能留下尚未解决的问责问题：私人经营的服务要承担哪些共同义务？谁有权确定共同目的？次数不能回答这些问题。可以借汇总定位需要补充理由的具体题目，而不是认为一个组合已经解决了所有制度张力。"
+              "zh": "36 题各选五档之一。奇数题计经济轴 X，偶数题计社会轴 Y。按方向和程度计 −2、−1、0、+1 或 +2，每轴 18 题相加，范围为 −36 到 +36。",
+              "zh-TW": "36 題各選五級之一。奇數題計經濟軸 X，偶數題計社會軸 Y。依方向和程度計 −2、−1、0、+1 或 +2，每軸 18 題相加，範圍為 −36 到 +36。",
+              "en": "Choose one of five options on each of 36 questions. Odd items count toward economic X, even items toward social Y. Each adds −2, −1, 0, +1 or +2. Summing 18 items per axis gives −36 to +36."
             }
           ]
         },
         {
-          "id": "worked-example",
+          "id": "display-bands",
           "title": {
-            "en": "Recompute a mixed-direction coordinate",
-            "zh": "复算一正一负的坐标"
+            "zh": "32 种昵称",
+            "zh-TW": "32 種暱稱",
+            "en": "32 nicknames"
           },
           "paragraphs": [
             {
-              "en": "A fictional respondent chooses five economic-left proposals and thirteen economic-right proposals. On the social axis they choose twelve communitarian and six liberal proposals. The economic difference is thirteen minus five, or +8. The social difference is six minus twelve, or −6. All thirty-six selections are valid, so a point at (+8, −6) can be shown. If one economic-right response changes to left, the counts become twelve and six and the economic difference becomes +6. That two-count movement results from changing both sides of one comparison, not from a hidden weight.",
-              "zh": "假设经济左向五次、右向十三次，社会轴共同体优先十二次、个人自由优先六次。经济差值为13−5＝+8，社会差值为6−12＝−6。三十六项全部有效，因此显示（+8，−6）。若一项经济右向回答改为左向，次数变为十二与六，经济差值变为+6。这一次选择让两侧各变化一次，所以差值变化二；并没有隐藏权重。"
+              "zh": "除原点外，若一轴的绝对值达到另一轴的两倍或以上，就按这一轴的方向归类，否则看两轴组合。取较大的绝对值分四档，分别为 1–3、4–8、9–16、17–36。",
+              "zh-TW": "除原點外，若一軸的絕對值達到另一軸的兩倍以上（含兩倍），就依該軸的方向分類，否則看兩軸組合。取較大的絕對值分四級，分別為 1–3、4–8、9–16、17–36。",
+              "en": "Outside the origin, use the direction of one axis if its absolute score is at least twice the other. Otherwise combine both directions. The larger absolute score sets the band (1–3, 4–8, 9–16 or 17–36)."
             }
           ]
         },
         {
-          "id": "boundary-and-na",
+          "id": "meaning-limits",
           "title": {
-            "en": "A zero axis keeps comparisons open",
-            "zh": "零轴让比较保持开放"
+            "zh": "坐标的边界",
+            "zh-TW": "座標的界線",
+            "en": "Limits"
           },
           "paragraphs": [
             {
-              "en": "If the economic count is nine to nine, the point lies on the social axis and both communitarian-side economic readings remain available as boundary comparisons. If the social count is nine to nine, both right-side social readings remain relevant. Two zero differences retain all four comparisons rather than awarding a special neutral personality. By contrast, a single NA on an axis means that axis lacks eighteen valid selections, so its counts and difference are withheld. Even an extreme-looking set of the other seventeen answers cannot fill in the missing response.",
-              "zh": "经济次数九比九时，点落在社会轴上，共同体优先一侧的两种经济组合都保留；社会次数九比九时，经济右向一侧的两种社会组合都保留。双零意味着四份比较均保留，不产生特殊的“中立人格”。一项NA则使所属轴缺少十八项有效选择，不显示该轴次数和差值。即使另外十七项看起来方向非常集中，也不能替缺失回答作推断。"
-            }
-          ]
-        },
-        {
-          "id": "counterexample",
-          "title": {
-            "en": "The same public tradition can accompany another economy",
-            "zh": "同一种公共传统也能搭配不同经济安排"
-          },
-          "paragraphs": [
-            {
-              "en": "Two people may both support a shared civic calendar and a public ceremony. One may prefer lower investment taxes and private retirement accounts, while the other prefers a larger public pension and more redistribution. Their social selections could match while their economic counts diverge. Likewise, choosing private retirement finance does not imply a wish to require participation in a ceremony. These contrasts show why a single label would lose information. The bank also leaves many relevant policies unasked, so even identical pairs of counts can conceal markedly different priorities and reasons.",
-              "zh": "两个人都可能支持共享公民日历与公共仪式，一个偏好较低投资税和私人退休账户，另一个偏好更大的公共退休保障与更多再分配。社会选择相近，经济次数仍会分开。选择私人退休筹资，也不表示想要求别人参加仪式。单一标签会丢失这些区别，而且题本没有询问所有相关政策；即使两轴次数完全一样，优先顺序与理由也可能明显不同。"
-            }
-          ]
-        },
-        {
-          "id": "tradeoffs",
-          "title": {
-            "en": "Consider voluntary cooperation and enforceable duties",
-            "zh": "同时考虑自愿合作与可执行的义务"
-          },
-          "paragraphs": [
-            {
-              "en": "A privately financed arrangement may offer discretion while creating access or bargaining problems. A shared civic expectation may support continuity while restricting people who dissent or belong to a different tradition. Whether those concerns arise depends on details the quiz does not test. Ask how service users can challenge terms, how minority views enter a community decision, and which obligations are voluntary or enforceable. Neither market choice nor a statement of common purpose automatically supplies those safeguards. The result cannot certify the fairness, efficiency or legitimacy of an actual institution.",
-              "zh": "私人筹资可能增加自主，也可能带来可及性或议价难题；共同公民要求可能支持延续，也可能限制持异议或不同传统的人。实际是否出现这些问题，取决于本问卷没有检验的细节。可以检查服务使用者怎样质疑条款、少数意见怎样进入共同决定，以及哪些义务自愿、哪些具有强制性。市场选择和共同目的声明都不能自动提供保障，结果也不认证真实制度的公平、效率或正当性。"
-            }
-          ]
-        },
-        {
-          "id": "reflection",
-          "title": {
-            "en": "Name the condition behind one difficult choice",
-            "zh": "说明一道难题背后的条件"
-          },
-          "paragraphs": [
-            {
-              "en": "Take a civic obligation you selected and write down the exemption or appeal process you would consider essential. Then take a private-financing proposal and specify the access protection you would require before supporting it in practice. These notes make qualifications visible that a count cannot carry. You may discover that the two offered alternatives were too narrow; keeping NA or reading the adjacent full guide is reasonable. There is no requirement to resolve the tension today. This page does not direct you toward a political organization or suggest how to persuade anyone based on a score.",
-              "zh": "挑出一项你选择的公民义务，写出你认为不可缺少的豁免或申诉程序；再挑出一项私人筹资方案，说明实际支持之前需要哪些可及性保障。这能保留次数没有表达的条件。也可能发现题中两个方案过于有限，此时保留NA或阅读相邻完整指南都可以，不必今天就消除张力。本页不引导加入政治组织，也不依据分数设计说服他人的方式。"
-            }
-          ]
-        },
-        {
-          "id": "source-and-scope",
-          "title": {
-            "en": "Keep the edition and its limits explicit",
-            "zh": "明确版本及其解释边界"
-          },
-          "paragraphs": [
-            {
-              "en": "This is an original FermatMind bilingual policy-choice bank with equal item counts, not a licensed reproduction of a proprietary political questionnaire. Political-theory references explain general concepts and do not supply evidence of this edition’s reliability, validity or cultural equivalence. A positive coordinate is simply the direction chosen for drawing the chart, not a better result. No percentage, population rank, leader comparison or party assignment is calculated. Public explanations omit personal counts and answers; copying a guide shares only that explanation. Optional tab progress expires and is cleared on completion or retake.",
-              "zh": "本版为费马原创双语政策取舍题本，采用等权次数，不是专有政治问卷的许可复制。政治理论参考只解释一般概念，不证明本版信度、效度或文化等价。正坐标只是画图时规定的方向，不表示更好的结果。程序不计算百分比、人口排名、领导者对照或政党归属。公开说明没有个人次数和答案，复制指南只分享说明；自愿保存的标签页进度会到期，完成或重测也会清除。"
+              "zh": "坐标只概括这次选择，不判定政治身份。任一轴为 0 时，点落在轴线上。两轴均为 0 时单列为“双轴持平”。",
+              "zh-TW": "座標只概括這次選擇，不判定政治身分。任一軸為 0 時，點落在軸線上。兩軸均為 0 時單列為「雙軸持平」。",
+              "en": "Coordinates describe these choices only and do not determine political identity. A zero on either axis puts the point on a line between quadrants. Two zeros give Both Axes Tied."
             }
           ]
         }
       ],
       "seo": {
         "title": {
-          "en": "Economic Right & Communitarian: Political Coordinates",
-          "zh": "经济右向×共同体优先：本题本读法｜原创政治坐标"
+          "zh": "右下象限 · 私人安排 × 共同体 | 政治坐标测试",
+          "zh-TW": "右下象限 · 私人安排 × 共同體 | 政治座標測試",
+          "en": "Lower right quadrant · Private provision × community | Political Coordinates Test"
         },
         "description": {
-          "en": "Read economic-right and communitarian choices: private financing alongside shared civic duties. Explore a worked point, boundary ties, NA and trade-offs.",
-          "zh": "经济题中更多私人筹资或所有者自主，可以与社会题中更多共同义务、文化延续并存。这只是本题本的一个选择组合，不自动指定政党、国家或道德身份。"
+          "zh": "右下象限 (X > 0, Y < 0) · 私人安排 × 共同体. 私人出资建房，成员轮流值班. 36 题各选五档之一。奇数题计经济轴 X，偶数题计社会轴 Y。按方向和程度计 −2、−1、0、+1 或 +2，每轴 18 题相加，范围为 −36 到 +36。",
+          "zh-TW": "右下象限 (X > 0, Y < 0) · 私人安排 × 共同體. 私人出資建房，成員輪流值班. 36 題各選五級之一。奇數題計經濟軸 X，偶數題計社會軸 Y。依方向和程度計 −2、−1、0、+1 或 +2，每軸 18 題相加，範圍為 −36 到 +36。",
+          "en": "Lower right quadrant (X > 0, Y < 0) · Private provision × community. Privately funded housing and rotating duties. Choose one of five options on each of 36 questions. Odd items count toward economic X, even items toward social Y. Each adds −2, −1, 0, +1 or +2. Summing 18 items per axis gives −36 to +36."
         }
       }
     },
@@ -1797,135 +2989,97 @@
         "liberal"
       ],
       "title": {
-        "en": "Economic-right × liberal: reading these choices",
-        "zh": "经济右向×个人自由优先：本题本读法"
+        "zh": "右上象限",
+        "zh-TW": "右上象限",
+        "en": "Upper right quadrant"
       },
       "headline": {
-        "en": "Read private economic discretion alongside voluntary civic participation.",
-        "zh": "分别理解私人经济自主与自愿的公民参与。"
+        "zh": "私人安排 × 个人自主",
+        "zh-TW": "私人安排 × 個人自主",
+        "en": "Private provision × autonomy"
       },
       "summary": {
-        "en": "This comparison brings together more economic-right proposals and more liberal proposals on the separate social axis. It reports the pattern of these selections without measuring ideological purity, political knowledge or a real-world group identity.",
-        "zh": "本组合对应经济右向方案较多、独立社会轴上个人自由优先方案也较多。它汇报本题选择的方向，不测意识形态纯度、政治知识或真实群体身份。"
+        "zh": "私人出资建房，活动自愿报名",
+        "zh-TW": "私人出資建房，活動自願報名",
+        "en": "Privately funded housing and voluntary participation"
       },
       "scoreReading": {
-        "en": "Both differences are positive: economic right minus left and social liberal minus communitarian. A zero difference preserves adjacent comparisons. An axis with any NA has no personal counts or coordinate, even when the other axis is complete.",
-        "zh": "经济右减左、社会个人自由优先减共同体优先，两项差值均为正。零差值保留相邻比较；某轴只要有NA，就不显示该轴个人次数或坐标，即使另一轴完整。"
+        "zh": "36 题各选五档之一。奇数题计经济轴 X，偶数题计社会轴 Y。按方向和程度计 −2、−1、0、+1 或 +2，每轴 18 题相加，范围为 −36 到 +36。",
+        "zh-TW": "36 題各選五級之一。奇數題計經濟軸 X，偶數題計社會軸 Y。依方向和程度計 −2、−1、0、+1 或 +2，每軸 18 題相加，範圍為 −36 到 +36。",
+        "en": "Choose one of five options on each of 36 questions. Odd items count toward economic X, even items toward social Y. Each adds −2, −1, 0, +1 or +2. Summing 18 items per axis gives −36 to +36."
       },
       "sections": [
         {
-          "id": "two-separate-axes",
+          "id": "example",
           "title": {
-            "en": "Two kinds of discretion, separately counted",
-            "zh": "两种自主空间分别计数"
+            "zh": "同一象限，不同昵称",
+            "zh-TW": "同一象限，不同暱稱",
+            "en": "Same quadrant, different nicknames"
           },
           "paragraphs": [
             {
-              "en": "The economic proposals on this side favor more private financing, individual contracting, owner discretion or retention of income. The social proposals on this side favor more voluntary civic participation, neutral eligibility rules or individual freedom to revise common commitments. Similar language about choice appears in both domains, but the mechanisms differ. A market contract concerns resources and bargaining conditions; a civic rule concerns the standing of different people and purposes in public life. Combining their counts does not demonstrate that one principle explains every selection or that the same policy works in every setting.",
-              "zh": "这一侧经济方案更偏向私人筹资、个别合同、所有者自主或保留所得；社会方案更偏向自愿公民参与、中立资格规则或个人审视共同承诺的自由。两边都可能出现“选择”的语言，但机制不同：市场合同涉及资源与议价条件，公民规则涉及不同个人和目的在公共生活中的地位。把次数放在一张图上，不能证明每道选择都出于同一原则，也不能证明同一政策适用于所有情境。"
+              "zh": "(+2, +4) 和 (+2, +3) 都在右上。前者的社会轴刚好是经济轴的两倍，昵称为“自由灵魂”。后者两轴更接近，昵称为“自由中间派”。",
+              "zh-TW": "(+2, +4) 和 (+2, +3) 都在右上。前者的社會軸剛好是經濟軸的兩倍，暱稱為「自由靈魂」。後者兩軸較接近，暱稱為「自由中間派」。",
+              "en": "Both (+2, +4) and (+2, +3) are in the upper right. At the first point the social score is twice as large in magnitude, giving Free Spirit. At the second, the two magnitudes are closer, giving Liberal Centrist."
             }
           ]
         },
         {
-          "id": "policy-instruments",
+          "id": "two-axes",
           "title": {
-            "en": "Examine the meaning of choice in each proposal",
-            "zh": "逐题检查“选择”究竟意味着什么"
+            "zh": "如何计分",
+            "zh-TW": "如何計分",
+            "en": "Scoring"
           },
           "paragraphs": [
             {
-              "en": "Choosing user charges for transport is not the same decision as allowing optional participation in a ceremony. The first changes how a service is financed; the second changes whether a shared public practice is expected of an individual. You may support each for different reasons and attach different conditions. The questionnaire does not ask your income, background or personal exposure to a policy and cannot infer those conditions. Check whether your preferred option supplies meaningful alternatives, who can use them and which constraints remain, rather than reading the repeated word freedom as a complete explanation.",
-              "zh": "选择公共交通由使用者多付费，与选择公民仪式自愿参加，并不是同一件事：前者改变服务筹资方式，后者改变个人是否被期待遵循共同公共实践。你可能出于不同理由支持它们，也可能附带不同条件。本问卷没有收集收入、背景或政策影响经历，不能推断这些条件。可以检查方案是否提供实际可用的替代选择、谁能使用、还有哪些约束，而不是把反复出现的“自由”当作完整解释。"
+              "zh": "36 题各选五档之一。奇数题计经济轴 X，偶数题计社会轴 Y。按方向和程度计 −2、−1、0、+1 或 +2，每轴 18 题相加，范围为 −36 到 +36。",
+              "zh-TW": "36 題各選五級之一。奇數題計經濟軸 X，偶數題計社會軸 Y。依方向和程度計 −2、−1、0、+1 或 +2，每軸 18 題相加，範圍為 −36 到 +36。",
+              "en": "Choose one of five options on each of 36 questions. Odd items count toward economic X, even items toward social Y. Each adds −2, −1, 0, +1 or +2. Summing 18 items per axis gives −36 to +36."
             }
           ]
         },
         {
-          "id": "worked-example",
+          "id": "display-bands",
           "title": {
-            "en": "Follow an example through one answer change",
-            "zh": "跟着算例检查一次改答"
+            "zh": "32 种昵称",
+            "zh-TW": "32 種暱稱",
+            "en": "32 nicknames"
           },
           "paragraphs": [
             {
-              "en": "Suppose an attempt contains seven left and eleven right economic choices, with five communitarian and thirteen liberal social choices. Economic right minus left is eleven minus seven, or +4. Social liberal minus communitarian is thirteen minus five, or +8. The complete point is (+4, +8). Changing one economic-right answer to left makes ten right and eight left, so the economic difference becomes +2. None of this establishes that the original social preference was twice as important as the economic preference; the axes count different sets of proposals.",
-              "zh": "假设经济左向七次、右向十一次，社会轴共同体优先五次、个人自由优先十三次。经济差值为11−7＝+4，社会差值为13−5＝+8，完整坐标为（+4，+8）。把一项经济右向回答改成左向后，次数为十与八，经济差值变成+2。这不说明社会取舍比经济取舍重要两倍；两轴计算的是两组不同方案，不能比较心理重要程度。"
+              "zh": "除原点外，若一轴的绝对值达到另一轴的两倍或以上，就按这一轴的方向归类，否则看两轴组合。取较大的绝对值分四档，分别为 1–3、4–8、9–16、17–36。",
+              "zh-TW": "除原點外，若一軸的絕對值達到另一軸的兩倍以上（含兩倍），就依該軸的方向分類，否則看兩軸組合。取較大的絕對值分四級，分別為 1–3、4–8、9–16、17–36。",
+              "en": "Outside the origin, use the direction of one axis if its absolute score is at least twice the other. Otherwise combine both directions. The larger absolute score sets the band (1–3, 4–8, 9–16 or 17–36)."
             }
           ]
         },
         {
-          "id": "boundary-and-na",
+          "id": "meaning-limits",
           "title": {
-            "en": "Leave both balance and uncertainty visible",
-            "zh": "让均衡与不确定都保持可见"
+            "zh": "坐标的边界",
+            "zh-TW": "座標的界線",
+            "en": "Limits"
           },
           "paragraphs": [
             {
-              "en": "Nine right and nine left selections produce a valid zero, even if the choices were strongly felt. Nine liberal and nine communitarian selections also produce zero, even if the person has clear views on every item. A centered dot therefore does not prove indifference or political moderation. Any NA has a different meaning: the relevant eighteen-choice count is not complete and no point is drawn until both axes are complete. The report still provides all four full guides. You do not need to turn uncertainty into a side choice to unlock an explanation.",
-              "zh": "右向与左向九比九得到有效零值，即使每一题的态度都很明确；个人自由优先与共同体优先九比九也一样。图中心不证明冷漠或政治温和。NA的含义不同：所属十八题轴不完整，两轴都完整前不画组合点。报告依然提供四份完整指南，不必把不确定改成某一侧，才能获得说明。"
-            }
-          ]
-        },
-        {
-          "id": "counterexample",
-          "title": {
-            "en": "Private choice can coexist with public provision",
-            "zh": "个人自由也可以与公共供给并存"
-          },
-          "paragraphs": [
-            {
-              "en": "An individual can reject a compulsory civic-service scheme yet favor a larger publicly financed retirement benefit. That combines a liberal social choice with an economic-left choice rather than contradicting a principle the test has diagnosed. Another individual can favor privately owned infrastructure but also favor an expected common civic ceremony. The bank permits those combinations because neither axis is a proxy for the other. Even within one axis, a person may prefer different arrangements for water, childcare and education. The total cannot show those differences without returning to the selected proposals.",
-              "zh": "一个人可以反对强制公民服务，同时支持更大的公共退休待遇，这形成个人自由优先与经济左向的搭配，并不是违背了测试“诊断”的原则。另一个人可以支持私人持有基础设施，同时赞成共同公民仪式。两轴互不代理，因此允许不同组合。同一轴内，供水、照护和教育也可能各自采用不同安排；只看汇总无法看出这些区别，仍需回到具体方案。"
-            }
-          ]
-        },
-        {
-          "id": "tradeoffs",
-          "title": {
-            "en": "Look beyond formal permission",
-            "zh": "检查形式上的许可是否足够"
-          },
-          "paragraphs": [
-            {
-              "en": "A policy can permit individual choice while practical constraints make some options difficult to use. Private financing can bring flexibility and also raise questions about affordability and bargaining power. Neutral civic access rules can protect dissent while leaving unresolved how to support a shared cultural practice. These are matters for evidence and institutional design, not automatic deductions from a coordinate. Ask what information, appeal process and access conditions would be necessary for the offered choice to be meaningful. The questionnaire provides no factual estimate of costs, benefits or the effects of adopting either proposal.",
-              "zh": "政策可以在形式上允许个人选择，但现实约束仍使某些选项难以使用。私人筹资可能带来灵活性，也带来可负担性和议价能力的问题；中立公民参与规则可以保护异议，也仍需考虑共同文化实践怎样维系。这些依赖证据和制度设计，不能从坐标自动推出。可以检查有意义的选择需要哪些信息、申诉渠道和参与条件。本问卷不估算采用任一方案的成本、收益或实际效果。"
-            }
-          ]
-        },
-        {
-          "id": "reflection",
-          "title": {
-            "en": "Compare an alternative without recruiting a viewpoint",
-            "zh": "比较替代方案，不把读法变成动员"
-          },
-          "paragraphs": [
-            {
-              "en": "Pick a proposal where neither option felt adequate and draft a third option in one or two sentences. Explain what it retains from each side, what it sacrifices and what information you would need before accepting it. Then compare your note with the neighboring guide or leave the item as NA on a new attempt. This exercise concerns your own understanding of the offered choices. It is not an instruction to recruit people with similar scores, tailor political messages or select an organization. All four guides are equally available, and ending the exercise is a complete next step.",
-              "zh": "选一道两个选项都不满意的题，用一两句话写出第三方案：各保留什么、牺牲什么，以及接受之前还需要哪些信息。可以与相邻边界指南比较，也可以在重测时保留NA。这只是理解自己的方案取舍，不要求招募分数相近的人、定制政治信息或选择组织。四份指南同样开放，直接结束也是完整的下一步。"
-            }
-          ]
-        },
-        {
-          "id": "source-and-scope",
-          "title": {
-            "en": "No purity score or cross-quiz conversion",
-            "zh": "不生成纯度，也不跨题本换算"
-          },
-          "paragraphs": [
-            {
-              "en": "FermatMind Editorial authored this equal-count, thirty-six-item bilingual edition. References on political concepts provide context without establishing psychometric validity, population norms or equivalence across languages and cultures. This report is not the Libertarian Purity Test or another instrument, and it does not convert political quiz scores into one another. A positive sign is a drawing convention, not approval. Public links omit private counts, coordinates and answers. Optional progress is saved only in the current tab for up to twenty-four hours and clears when an attempt finishes, is cleared or is restarted.",
-              "zh": "本等权三十六题双语版本由费马测试编辑部原创。政治概念参考提供背景，不建立心理测量效度、人口常模或跨语言文化等价。本报告不是自由意志主义纯度测试或其他量表，不在政治问卷之间换算分数；正号只是画图约定，不代表赞许。公开链接不包含私人次数、坐标和答案。自愿保存的进度仅存在当前标签页，最长二十四小时，完成、清除或重测时删除。"
+              "zh": "坐标只概括这次选择，不判定政治身份。任一轴为 0 时，点落在轴线上。两轴均为 0 时单列为“双轴持平”。",
+              "zh-TW": "座標只概括這次選擇，不判定政治身分。任一軸為 0 時，點落在軸線上。兩軸均為 0 時單列為「雙軸持平」。",
+              "en": "Coordinates describe these choices only and do not determine political identity. A zero on either axis puts the point on a line between quadrants. Two zeros give Both Axes Tied."
             }
           ]
         }
       ],
       "seo": {
         "title": {
-          "en": "Economic Right & Liberal: Political Coordinates",
-          "zh": "经济右向×个人自由优先：本题本读法｜原创政治坐标"
+          "zh": "右上象限 · 私人安排 × 个人自主 | 政治坐标测试",
+          "zh-TW": "右上象限 · 私人安排 × 個人自主 | 政治座標測試",
+          "en": "Upper right quadrant · Private provision × autonomy | Political Coordinates Test"
         },
         "description": {
-          "en": "Explore economic-right and socially liberal choices, including private financing and voluntary civic participation. Read a worked point, ties and NA.",
-          "zh": "本组合对应经济右向方案较多、独立社会轴上个人自由优先方案也较多。它汇报本题选择的方向，不测意识形态纯度、政治知识或真实群体身份。"
+          "zh": "右上象限 (X > 0, Y > 0) · 私人安排 × 个人自主. 私人出资建房，活动自愿报名. 36 题各选五档之一。奇数题计经济轴 X，偶数题计社会轴 Y。按方向和程度计 −2、−1、0、+1 或 +2，每轴 18 题相加，范围为 −36 到 +36。",
+          "zh-TW": "右上象限 (X > 0, Y > 0) · 私人安排 × 個人自主. 私人出資建房，活動自願報名. 36 題各選五級之一。奇數題計經濟軸 X，偶數題計社會軸 Y。依方向和程度計 −2、−1、0、+1 或 +2，每軸 18 題相加，範圍為 −36 到 +36。",
+          "en": "Upper right quadrant (X > 0, Y > 0) · Private provision × autonomy. Privately funded housing and voluntary participation. Choose one of five options on each of 36 questions. Odd items count toward economic X, even items toward social Y. Each adds −2, −1, 0, +1 or +2. Summing 18 items per axis gives −36 to +36."
         }
       }
     }
@@ -1934,39 +3088,45 @@
     {
       "id": "two-axes",
       "title": {
-        "en": "Name the two axes explicitly",
-        "zh": "明确两条轴的含义"
+        "zh": "如何计分",
+        "zh-TW": "如何計分",
+        "en": "Scoring"
       },
       "paragraphs": [
         {
-          "en": "Economic left–right here compares greater public provision, redistribution or collective economic influence with greater private financing, owner discretion or retention of earnings. The separate social communitarian–liberal axis compares common civic purposes, obligations and continuity with voluntary participation, neutral rules and individual civic freedom. These are this edition’s definitions for the offered proposals, not personal lifestyle, moral worth, authoritarianism, a political party or a universal map of societies. The policy choices and equal-count rule are our original materials; theory references do not validate the instrument.",
-          "zh": "本版经济左—右比较更多公共供给、再分配或集体经济参与，与更多私人筹资、所有者自主或保留所得。独立的社会共同体—个人自由轴，比较共同公民目的、义务与延续，及自愿参与、中立规则与个人公民自由。这些是本版对给定方案的定义，不是生活习惯、道德优劣、威权程度、政党或社会通用地图。方案与等权规则为本站原创，理论参考不验证本题本。"
+          "zh": "36 题各选五档之一。奇数题计经济轴 X，偶数题计社会轴 Y。按方向和程度计 −2、−1、0、+1 或 +2，每轴 18 题相加，范围为 −36 到 +36。",
+          "zh-TW": "36 題各選五級之一。奇數題計經濟軸 X，偶數題計社會軸 Y。依方向和程度計 −2、−1、0、+1 或 +2，每軸 18 題相加，範圍為 −36 到 +36。",
+          "en": "Choose one of five options on each of 36 questions. Odd items count toward economic X, even items toward social Y. Each adds −2, −1, 0, +1 or +2. Summing 18 items per axis gives −36 to +36."
         }
       ]
     },
     {
       "id": "display-bands",
       "title": {
-        "en": "Recompute the coordinates and zero boundaries",
-        "zh": "复算原始坐标与零值边界"
+        "zh": "32 种昵称",
+        "zh-TW": "32 種暱稱",
+        "en": "32 nicknames"
       },
       "paragraphs": [
         {
-          "en": "All thirty-six items need a selection. With eighteen valid choices on an axis, count both endpoints: economic x = right minus left, social y = liberal minus communitarian. Each coordinate runs from −18 to +18 in steps of two, without normalization, weights or percentages. Twelve left and six right give x = −6; seven communitarian and eleven liberal give y = +4. Zero is a valid nine-to-nine tie, retaining both adjacent comparisons; two zero axes retain all four. A positive sign is a drawing convention, not approval. All four full guides always remain available.",
-          "zh": "三十六题都需选择。某轴十八项都有效时，分别数两端：经济x＝右向减左向，社会y＝个人自由优先减共同体优先。各坐标为−18至+18、步长二，不归一化、不加权、不变成百分比。左十二、右六得到x＝−6；共同体七、个人自由十一得到y＝+4。零是有效九比九，保留两个相邻比较；双零保留四个。正号只是画图约定，不代表赞许，四份完整指南始终可读。"
+          "zh": "除原点外，若一轴的绝对值达到另一轴的两倍或以上，就按这一轴的方向归类，否则看两轴组合。取较大的绝对值分四档，分别为 1–3、4–8、9–16、17–36。",
+          "zh-TW": "除原點外，若一軸的絕對值達到另一軸的兩倍以上（含兩倍），就依該軸的方向分類，否則看兩軸組合。取較大的絕對值分四級，分別為 1–3、4–8、9–16、17–36。",
+          "en": "Outside the origin, use the direction of one axis if its absolute score is at least twice the other. Otherwise combine both directions. The larger absolute score sets the band (1–3, 4–8, 9–16 or 17–36)."
         }
       ]
     },
     {
       "id": "meaning-limits",
       "title": {
-        "en": "Keep uncertainty, privacy and method limits",
-        "zh": "保留不确定、隐私与方法边界"
+        "zh": "坐标的边界",
+        "zh-TW": "座標的界線",
+        "en": "Limits"
       },
       "paragraphs": [
         {
-          "en": "Any NA withholds its own axis’s personal endpoint counts and coordinate while preserving the valid count; the other complete axis can still be read. No combined point or quadrant comparison is assigned until both axes are complete. Unanswered items remain incomplete rather than becoming NA or zero. The new prompts, bilingual wording and counting rule have no established psychometric or cultural-equivalence validation. No population ranks, purity levels, leader or party comparisons, political predictions or personalized political persuasion are generated. Optional tab drafts expire after twenty-four hours and clear on completion or retake; share text contains public titles and links only.",
-          "zh": "任一NA只使所属轴的个人两端次数和坐标保留不足，仍说明有效题数，另一完整轴可单独阅读。两轴都完整前，不给组合点或象限比较；未回答仍是未完成，不变成NA或零。本新题、双语表述与计数规则没有确立心理测量或文化等价验证，不生成人口排名、纯度、人物或政党对照、政治预测或个性化政治说服。主动保存的标签页草稿二十四小时后失效，完成或重测清除；分享只有公开标题和链接。"
+          "zh": "坐标只概括这次选择，不判定政治身份。任一轴为 0 时，点落在轴线上。两轴均为 0 时单列为“双轴持平”。",
+          "zh-TW": "座標只概括這次選擇，不判定政治身分。任一軸為 0 時，點落在軸線上。兩軸均為 0 時單列為「雙軸持平」。",
+          "en": "Coordinates describe these choices only and do not determine political identity. A zero on either axis puts the point on a line between quadrants. Two zeros give Both Axes Tied."
         }
       ]
     }
@@ -1997,62 +3157,62 @@
   "faq": [
     {
       "question": {
-        "en": "Which political coordinates test is this?",
-        "zh": "这是哪一种政治坐标测试？"
+        "zh": "政治坐标测试免费吗？邀请朋友时会公开我的分数吗？",
+        "zh-TW": "政治座標測試免費嗎？邀請朋友時會公開我的分數嗎？",
+        "en": "Is this political compass test free? Can I invite friends without sharing my scores?"
       },
       "answer": {
-        "en": "An original FermatMind bilingual edition with thirty-six hypothetical policy comparisons, eighteen on each of two explicitly defined axes. It does not reproduce a competitor’s questionnaire or import another quiz’s scoring key.",
-        "zh": "这是费马原创双语版本：三十六道假设公共政策比较，两条明确定义的轴各十八题，不复制竞品问卷或采用其他测试的计分键。"
+        "zh": "免注册。答完 36 题，可免费查看坐标图、两轴得分、昵称和逐题明细，也可免费保存图片。默认「只发问题」。选「晒结果」才会显示昵称和坐标，两种图片都不含逐题答案。",
+        "zh-TW": "免註冊。答完 36 題，可免費查看座標圖、兩軸得分、暱稱和逐題明細，也可免費儲存圖片。預設「只發問題」。選「分享結果」才會顯示暱稱和座標，兩種圖片都不含逐題答案。",
+        "en": "Yes. No sign-up is required. After 36 questions, you can see your chart, both scores, your profile name and the score for each answer. Saving a card is free, too. The invitation shows a question only. Choose “My result” to include your profile name and coordinates. Neither card lists your answers."
       }
     },
     {
       "question": {
-        "en": "What do the two axes mean?",
-        "zh": "两条轴各表示什么？"
+        "zh": "两个方案都不理想，怎么选？选错了能改吗？",
+        "zh-TW": "兩個方案都不理想，怎麼選？選錯了能改嗎？",
+        "en": "What if neither option feels right? Can I change an answer?"
       },
       "answer": {
-        "en": "The economic axis compares the offered public or collective economic proposals with private-discretion proposals. The social axis compares shared civic purposes and obligations with individual civic freedom and voluntary participation. It does not equate a preference for community with authoritarianism.",
-        "zh": "经济轴比较题中公共或集体经济方案与私人自主方案；社会轴比较共同公民目的、义务，与个人公民自由及自愿参与。不把重视共同体等同于威权主义。"
+        "zh": "如果一个方案相对更能接受，选「比较倾向」那一边。两种方案都能接受、没有明显偏好时，选「两者均可」，这题记 0 分。选完会自动进入下一题。点「上一题」可以改选，答完也能从逐题明细回看原题，改选后会重新计分。刷新页面会清空进度。",
+        "zh-TW": "如果一個方案相對更能接受，選「比較傾向」那一邊。兩種方案都能接受、沒有明顯偏好時，選「兩者皆可」，這題記 0 分。選完會自動進入下一題。點選「上一題」可以改選，答完也能從逐題明細回看原題，改選後會重新計分。重新整理頁面會清除作答進度。",
+        "en": "If one option comes closer to your view, choose “Lean toward A” or “Lean toward B”. If you have no preference, “Either works” adds zero points. The quiz advances automatically. Use Back to revise an answer, or edit it in your results to recalculate your scores. Refreshing clears your progress."
       }
     },
     {
       "question": {
-        "en": "How do I recalculate the result?",
-        "zh": "怎样复算结果？"
+        "zh": "政治坐标有一轴是 0 分，就算中间派吗？",
+        "zh-TW": "政治座標有一軸是 0 分，就算中間派嗎？",
+        "en": "Does a zero on one axis make me a centrist?"
       },
       "answer": {
-        "en": "With eighteen valid choices, count each endpoint. Economic x is right minus left; social y is liberal minus communitarian. Both use raw differences from −18 to +18 in steps of two. No percentage, weight, hidden centering or population comparison is used.",
-        "zh": "每轴十八项有效后，分别数两端次数。经济x为右向减左向，社会y为个人自由优先减共同体优先；都是−18至+18、步长二的原始差值，不使用百分比、权重、隐藏居中或人口比较。"
+        "zh": "单轴 0 分只说明这条轴的正负分相抵，或每题都选了中间项。例如，经济轴 18 题全选「两者均可」，和 9 题得 +2、9 题得 −2，净分都是 0。如果社会轴得 +6，坐标就落在纵轴上方。只有两轴都为 0 才显示「双轴持平」。这两种情况都不能用来认定政治身份。",
+        "zh-TW": "單軸 0 分只說明這條軸的正負分相抵，或每題都選了中間項。例如，經濟軸 18 題全選「兩者皆可」，和 9 題得 +2、9 題得 −2，淨分都是 0。如果社會軸得 +6，座標就落在縱軸上方。只有兩軸都為 0 才顯示「雙軸持平」。這兩種情況都不能用來認定政治身分。",
+        "en": "A zero describes the total on that axis. Choosing the middle option on all 18 economic questions gives the same total as scoring +2 on nine and −2 on nine. With a social score of +6, your point sits above the origin on the vertical axis. Only (0, 0) is a tie on both axes. Neither outcome establishes your political identity."
       }
     },
     {
       "question": {
-        "en": "What happens to ties and NA?",
-        "zh": "并列与NA怎样处理？"
+        "zh": "和朋友测出相同的政治坐标，说明我们看法一样吗？",
+        "zh-TW": "和朋友測出相同的政治座標，代表我們的看法相同嗎？",
+        "en": "Can two people have the same political coordinates but disagree?"
       },
       "answer": {
-        "en": "Nine to nine is a valid zero and keeps both neighboring comparisons. Two zero axes keep all four. Any NA instead withholds only its own axis’s personal counts and coordinate; the combined point waits for both complete axes. Every full guide stays available.",
-        "zh": "九比九是有效零，保留两份相邻比较，双零保留四份。任一NA则只使所属轴个人次数和坐标不足，组合点需两轴完整；全部完整指南仍可读。"
+        "zh": "不一定。假设其他题的得分相同，你在供水管网题得 −2、在大桥筹资题得 +2，朋友在这两题的得分正好相反。两人的经济轴总分相同，对两项安排的选择却完全不同。可以先对比「资产与筹资」里的逐题明细，看看你们对谁出钱、谁持有设施的看法有何不同。",
+        "zh-TW": "不一定。假設其他題的得分相同，你在供水管線題得 −2、在大橋籌資題得 +2，朋友在這兩題的得分正好相反。兩人的經濟軸總分相同，對兩項安排的選擇卻完全不同。可以先比較「資產與籌資」裡的逐題明細，看看你們對誰出錢、誰持有設施的看法有何不同。",
+        "en": "Yes. Suppose you score −2 on water network ownership and +2 on bridge funding. A friend scores +2 and −2 respectively. If all other answers match, your coordinates are identical even though you disagree on both projects. Compare individual answers under “Assets and funding” to see where you differ on who pays and who owns the infrastructure."
       }
     },
     {
       "question": {
-        "en": "Does the point identify my party or political purity?",
-        "zh": "坐标会指定政党或政治纯度吗？"
+        "zh": "重测只差 1 分，为什么结果昵称变了？",
+        "zh-TW": "重測只差 1 分，為什麼結果暱稱變了？",
+        "en": "Why did my profile name change after a one-point shift?"
       },
       "answer": {
-        "en": "No. It describes choices between these limited hypothetical proposals. There are no population norms, party or politician placements, purity scores, voting predictions or established cross-language validity. The chart’s positive directions are drawing conventions rather than approval.",
-        "zh": "不会。它只描述有限假设方案之间的选择，没有人口常模、政党或政治人物位置、纯度分数、投票预测或已确立的跨语言效度；正方向只是画图约定。"
-      }
-    },
-    {
-      "question": {
-        "en": "Are all four guides free and are private scores shared?",
-        "zh": "四份指南都免费吗？会分享私人分数吗？"
-      },
-      "answer": {
-        "en": "All questions and all four complete bilingual guides are free without signup. Optional progress is limited to this tab for up to twenty-four hours and clears on completion or retake. Copying shares a public title and link without personal answers or coordinates.",
-        "zh": "全部题目和四份完整双语指南免费、无需注册。自愿保存的进度仅留在本标签页，最长二十四小时，完成或重测清除。复制只分享公开名称和链接，不含个人答案或坐标。"
+        "zh": "昵称取决于两轴的相对大小和分数区间。经济轴 +2、社会轴 +3 时，昵称按右上方向归类。社会轴增加到 +4，刚好是经济轴的两倍，昵称就按向上方向归类。两个点都在右上象限，只相差四分之一格。比较两次结果时，先看哪道题改了，再看坐标移动了多少。",
+        "zh-TW": "暱稱取決於兩軸的相對大小和分數區間。經濟軸 +2、社會軸 +3 時，暱稱按右上方向歸類。社會軸增加到 +4，剛好是經濟軸的兩倍，暱稱就按向上方向歸類。兩個點都在右上象限，只相差四分之一格。比較兩次結果時，先看哪道題改了，再看座標移動了多少。",
+        "en": "Profile names depend on the relative size of the two scores and the score band. At (+2, +3), your profile falls in the upper-right group. At (+2, +4), the social score is exactly twice the economic score, so the profile moves to the upward group. Both points are still in the upper-right quadrant, just a quarter of a grid square apart. When you retake the quiz, check which answers changed and how far the point moved."
       }
     }
   ]

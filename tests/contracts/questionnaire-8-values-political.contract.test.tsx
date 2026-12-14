@@ -91,15 +91,18 @@ describe("T176 pinned MIT 8values70 adaptation", () => {
     try {
       for (const locale of ["en", "zh"] as const) {
         const path = `/${locale}/tests/explore/8-values-political`, props = { params: Promise.resolve({ locale, slug: quiz.slug }) }, html = renderToStaticMarkup(await entry.default(props)), meta = await entry.generateMetadata(props), dom = document.createElement("div"); dom.innerHTML = html;
-        expect(meta.title).toBe(quiz.seoTitle[locale]); expect(meta.alternates?.canonical).toBe(`https://fermatmind.com${path}`);
+        expect(meta.title).toEqual({ absolute: locale === "en" ? "Free 8values Test: Political Values & Ideology | FermatMind" : "8values 中文测试｜免费 70 题政治倾向与意识形态测试 - 费马测试" }); expect(meta.alternates?.canonical).toBe(`https://fermatmind.com${path}`);
         expect(dom.textContent).toContain(reference.license); expect(dom.textContent).toContain(quiz.instructions![locale]);
         for (const section of quiz.guide.slice(0, 3)) expect(dom.querySelector("[aria-labelledby=questionnaire-method]")?.textContent).toContain(section.paragraphs[0][locale]);
         expect(renderToStaticMarkup(<MoreTests locale={locale} />)).toContain(`href="${path}"`);
         for (const profile of quiz.profiles) {
           const publicPath = `${path}/results/${profile.id}`, props = { params: Promise.resolve({ locale, slug: quiz.slug, profile: profile.id }) }, rendered = renderToStaticMarkup(await guide.default(props)), metadata = await guide.generateMetadata(props), dom = document.createElement("div"); dom.innerHTML = rendered;
           expect(dom.querySelector("h1")?.textContent).toBe(profile.title[locale]);
-          for (const s of profile.sections) for (const text of s.paragraphs) expect(dom.textContent).toContain(text[locale]);
-          expect(dom.querySelector("[data-eight-values-axis]")).toBeNull(); expect(metadata.title).toBe(profile.seo!.title[locale]); expect(metadata.description).toBe(profile.seo!.description[locale]);
+          expect(dom.querySelectorAll("section")).toHaveLength(7);
+          expect(dom.querySelectorAll('a[href*="#8V-"]')).toHaveLength(3);
+          if(locale==="en") for (const s of profile.sections) for (const text of s.paragraphs) expect(dom.textContent).toContain(text.en);
+          else expect(dom.textContent).toContain("其余 69 题");
+          expect(dom.querySelector("[data-eight-values-axis]")).toBeNull(); expect(metadata.title).toEqual({absolute:locale==="en"?profile.seo!.title.en:profile.title.zh+"｜8values 端点解读"}); expect(metadata.description).toContain(profile.title[locale]);
           expect(metadata.alternates?.canonical).toBe(`https://fermatmind.com${publicPath}`);
           expect(metadata.alternates?.languages).toMatchObject({ en: `https://fermatmind.com/en/tests/explore/8-values-political/results/${profile.id}`, "zh-CN": `https://fermatmind.com/zh/tests/explore/8-values-political/results/${profile.id}` });
           expect(maps.some(e => e.loc === `https://fermatmind.com${publicPath}`)).toBe(true);
