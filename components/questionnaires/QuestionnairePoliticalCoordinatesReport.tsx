@@ -2,7 +2,7 @@
 import { useRef, useState, useEffect } from "react";
 import type { PoliticalCoordinatesResult } from "@/lib/questionnaires/politicalCoordinates";
 import type { Questionnaire } from "@/lib/questionnaires/types";
-import profiles from "@/lib/questionnaires/data/coordinateProfiles.json";
+import profiles from "@/lib/questionnaires/coordinateProfiles.json";
 import form from "@/lib/questionnaires/data/political-coordinates.json";
 import styles from "./QuestionnaireTake.module.css";
 import { Report as English } from "./coordinates/en.jsx";

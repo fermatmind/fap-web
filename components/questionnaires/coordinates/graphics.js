@@ -1,6 +1,6 @@
 import { nicknameIndex as idx } from "@/lib/questionnaires/politicalCoordinates";
 import bank from "@/lib/questionnaires/data/political-coordinates.json";
-import profiles from "@/lib/questionnaires/data/coordinateProfiles.json";
+import profiles from "@/lib/questionnaires/coordinateProfiles.json";
 const palettes = ["#105e67", "#234d71", "#433974", "#743c47", "#793e29", "#375543", "#214773", "#145552", "#344254"];
 const paths = [
   "M-52 22Q-21 -46 0 0T52 -22M-52 45Q-21 -23 0 23T52 1",

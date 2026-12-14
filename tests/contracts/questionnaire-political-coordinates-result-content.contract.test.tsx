@@ -1,7 +1,7 @@
 import { it, expect } from "vitest";
 import { createHash } from "node:crypto";
 import bank from "@/lib/questionnaires/data/political-coordinates.json";
-import profiles from "@/lib/questionnaires/data/coordinateProfiles.json";
+import profiles from "@/lib/questionnaires/coordinateProfiles.json";
 import { politicalCoordinatesResultProfile } from "@/lib/questionnaires/result-content/political-coordinates";
 const hash = (object: unknown) => createHash("sha256").update(JSON.stringify(object)).digest("hex");
 it("binds signed questions and three-language profiles to the published form", () => {
