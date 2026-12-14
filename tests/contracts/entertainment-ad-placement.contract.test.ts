@@ -26,6 +26,16 @@ function request(path: string, host = "fermatmind.com", headers: Record<string, 
 }
 
 describe("public entertainment AdSense routes", () => {
+  it.each(["en", "zh", "zh-TW"])("isolates mental age answers and personal results in %s", async locale => {
+    const path = "/" + locale + "/tests/explore/mental-age";
+    const response = await request(path);
+    expect(new URL((await rewritten(path, response))!).pathname).toBe("/"+locale+"/ad-placement/explore/mental-age");
+    expect(response.headers.get("x-middleware-request-"+adHeader)).toBe("enabled");
+    for (const suffix of ["/take","/take?start=1","?answer=private"]) {
+      expect((await request(path+suffix)).headers.get("x-middleware-request-"+adHeader)).toBeNull();
+    }
+    expect((await request(path,"127.0.0.1:3492")).headers.get("x-middleware-request-"+adHeader)).toBeNull();
+  });
   it.each(["en", "zh", "zh-TW"])("routes only the public %s inline tools through the isolated ad document", async locale => {
     for (const slug of tools) {
       const path = `/${locale}/tests/explore/${slug}`;

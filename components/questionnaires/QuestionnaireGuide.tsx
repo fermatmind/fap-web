@@ -141,6 +141,7 @@ import { MostLeastGuidePage } from "./MostLeastPage";
 import { isLoveType16ConfigurationValid } from "@/lib/questionnaires/loveType16";
 import { isFds32ConfigurationValid } from "@/lib/questionnaires/fds32";
 import { QuestionnaireFds32Attribution } from "./QuestionnaireFds32Attribution";
+import { mentalGuideDescription } from "./mental122/metadata";
 import { isMentalAgeConfigurationValid } from "@/lib/questionnaires/mentalAge";
 import { isMiniOrientationConfigurationValid } from "@/lib/questionnaires/miniOrientation";
 import { isStressReflection4ConfigurationValid } from "@/lib/questionnaires/stressReflection4";
@@ -287,7 +288,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const profile = quiz && ((quiz.kind === "mini-friction" && !isMiniFrictionConfigurationValid(quiz)) || (quiz.kind === "ctl41" && !isCtl41ConfigurationValid(quiz)) || (quiz.kind === "interaction-pairs" && !isInteractionPairsConfigurationValid(quiz)) || (quiz.kind === "work-role12" && !isWorkRole12ConfigurationValid(quiz)) || (quiz.kind === "skills-evidence" && !isSkillsEvidenceConfigurationValid(quiz))) ? undefined : quiz?.profiles.find(p => p.id === id);
   if (!quiz || !profile || (quiz.slug === "dark-tetrad-sd4" && !isSd4ConfigurationValid(quiz)) || (quiz.kind === "tipi10" && !isTipi10ConfigurationValid(quiz)) || (quiz.kind === "saps" && !isSapsConfigurationValid(quiz)) || (quiz.kind === "scs26" && !isScs26ConfigurationValid(quiz)) || (quiz.kind === "cbi" && !isCbiConfigurationValid(quiz)) || (quiz.kind === "rosenberg" && !isRosenbergConfigurationValid(quiz)) || (quiz.kind === "political-coordinates" && !isPoliticalCoordinatesConfigurationValid(quiz)) || (quiz.kind === "data-entry" && !isDataEntryConfigurationValid(quiz)) || (quiz.kind === "secs" && !isSecsConfigurationValid(quiz)) || (quiz.kind === "paired-dimensions" && !isPairedDimensionsConfigurationValid(quiz)) || (quiz.kind === "typing" && !isTypingConfigurationValid(quiz)) || (quiz.kind === "ten-key" && !isTenKeyConfigurationValid(quiz))) return { title: "Result guide unavailable", robots: { index: false, follow: false } };
   const publicProfile = quiz.kind === "nakshatra27" ? prepareResultProfile(quiz.slug, profile) : entertainmentGuideProfile(slug, locale, sevenSinsGuideProfile(slug, locale, profile));
-  const metadata = buildPageMetadata({ locale, pathname: questionnaireGuidePath(locale, slug, id), title: publicProfile.seo?.title[locale] ?? `${publicProfile.title[locale]} · ${quiz.title[locale]}`, description: publicProfile.seo?.description[locale] ?? publicProfile.summary[locale], imagePath: `/og/fun/${slug}?locale=${locale}&portrait=${id}&v=${quiz.version}${slug === "moon-phase" ? "-phases" : slug === "bleach" ? "-portraits" : slug === "space-marine-chapter" ? "-studio" : slug === "philosopher-personality-test" ? "-portraits2" : (slug === "chiikawa" || slug === "aura-color" || slug === "adult-age-preferences") ? "-art" : ""}`, alternatesByLocale: { en: questionnaireGuidePath("en", slug, id), zh: questionnaireGuidePath("zh", slug, id), xDefault: questionnaireGuidePath("en", slug, id) } });
+  const metadata = buildPageMetadata({ locale, pathname: questionnaireGuidePath(locale, slug, id), title: publicProfile.seo?.title[locale] ?? `${publicProfile.title[locale]} · ${quiz.title[locale]}`, description: quiz.kind === "mental-age" ? mentalGuideDescription[locale] : publicProfile.seo?.description[locale] ?? publicProfile.summary[locale], imagePath: `/og/fun/${slug}?locale=${locale}&portrait=${id}&v=${quiz.version}${slug === "moon-phase" ? "-phases" : slug === "bleach" ? "-portraits" : slug === "space-marine-chapter" ? "-studio" : slug === "philosopher-personality-test" ? "-portraits2" : (slug === "chiikawa" || slug === "aura-color" || slug === "adult-age-preferences") ? "-art" : ""}`, alternatesByLocale: { en: questionnaireGuidePath("en", slug, id), zh: questionnaireGuidePath("zh", slug, id), xDefault: questionnaireGuidePath("en", slug, id) } });
   return slug==="seven-sins-virtues-test"?withPeers(metadata,sinsTest+"/results/"+id, await liveArticles()):metadata;
 }
 export default async function QuestionnaireResultGuide({ params }: Props) {
@@ -653,8 +654,7 @@ export default async function QuestionnaireResultGuide({ params }: Props) {
           : undefined
     : undefined;
   const publicProfile = entertainmentGuideProfile(slug, locale, sevenSinsGuideProfile(slug, locale, profile));
-  return <main className="bg-slate-50 py-10 text-slate-950"><Container className="max-w-3xl">
-    {slug==="seven-sins-virtues-test" && languageLinks(locale,sinsTest+"/results/"+id, await liveArticles())}
+  return <><main className="bg-slate-50 py-10 text-slate-950"><Container className="max-w-3xl">
     <JsonLd id="questionnaire-guide-breadcrumb" data={buildBreadcrumbJsonLd([{ name: "FermatMind", path: `/${locale}` }, { name: zh ? "全部测试" : "All tests", path: `/${locale}/tests` }, { name: quiz.title[locale], path: entry }, { name: publicProfile.title[locale], path }])} />
     <JsonLd id="questionnaire-guide-page" data={buildWebPageJsonLd({ path, title: publicProfile.title[locale], description: publicProfile.summary[locale], locale })} />
     <nav aria-label={zh ? "面包屑" : "Breadcrumb"} className="mb-6 text-sm"><Link prefetch={false} className="underline" href={entry}>{quiz.title[locale]}</Link></nav>
@@ -745,5 +745,7 @@ export default async function QuestionnaireResultGuide({ params }: Props) {
     </section>)}</section>
     {slug === "seven-sins-virtues-test" && <SevenSinsExploreLink locale={locale} />}
     <Link prefetch={false} className="inline-block min-h-11 py-2 font-semibold underline" href={`${entry}#take-test`}>{(quiz.kind === "data-entry" || quiz.kind === "ten-key" || quiz.kind === "typing") ? (zh ? "返回练习，选择输入模式" : "Return to practice and choose an entry mode") : (zh ? "返回测试，作出自己的选择" : "Return to the test and make your own choices")}</Link>
-  </Container></main>;
+  </Container></main>
+    {slug==="seven-sins-virtues-test" && languageLinks(locale,sinsTest+"/results/"+id, await liveArticles())}
+  </>;
 }

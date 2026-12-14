@@ -1,6 +1,6 @@
 import { guides, type Lang } from "./registry";
 import type reference from "./copy/es.json";
-export type Copy = typeof reference;
+export type Copy = Omit<typeof reference, "items"> & { questions: string[] };
 export type PageProps = { lang: Lang; copy: Copy; u: string[] };
 const titles = {
   ar: "ما هي الخطايا السبع المميتة في التراث المسيحي؟ أمثلة على الفضائل المقابلة لها",
@@ -623,14 +623,29 @@ const ui: Record<Lang, string[]> = {
   ],
 };
 export async function content(lang: Lang): Promise<PageProps> {
-  const copy: Copy = (await import(`./copy/${lang}.json`)).default;
+  const raw = (await import(`./copy/${lang}.json`)).default;
+
+  const { questions } = (
+    await import("@/lib/questionnaires/data/seven-sins-virtues-test.json")
+  ).default;
+  const items: Record<string, string> = raw.items;
+  if (
+    Object.keys(items).length !== questions.length ||
+    questions.some((q) => !items[q.id]?.trim())
+  )
+    throw Error("Item ID mismatch: " + lang);
+  const copy: Copy = { ...raw, questions: questions.map((q) => items[q.id]) };
   if (
     copy.questions.length !== 28 ||
     copy.options.length !== 5 ||
     copy.pairs.length !== guides.length ||
-    copy.faq.length !== 6 ||
+    copy.faq.length !== 8 ||
     copy.pairs.some((p) => p.sections.length !== 8)
   )
     throw Error("Incomplete translation: " + lang);
-  return { copy, lang, u: [...ui[lang], titles[lang]] };
+  return {
+    copy,
+    lang,
+    u: [...ui[lang], titles[lang], copy.feature.toc, copy.h1],
+  };
 }

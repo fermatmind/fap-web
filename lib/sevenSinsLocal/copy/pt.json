@@ -6,8 +6,8 @@
   "summary": "O teste dos sete pecados capitais e das sete virtudes da FermatMind reúne 28 perguntas sobre as últimas quatro semanas. Cada pontuação considera duas respostas. Ao final, a pessoa pode comparar 14 valores num gráfico de radar, consultar sete guias com exemplos do dia a dia e salvar um cartão com o resultado. A atividade é gratuita, dispensa cadastro e convida à reflexão sem fazer diagnósticos.",
   "faq": [
     {
-      "q": "Quanto tempo leva?",
-      "a": "Cerca de 4 a 5 minutos em ritmo rápido."
+      "q": "Quanto tempo leva? Posso refazer o teste?",
+      "a": "Cerca de 4 a 5 minutos. Se quiser guardar o resultado, salve a imagem antes de refazer o teste. Ao recomeçar, suas respostas anteriores serão apagadas."
     },
     {
       "q": "Preciso de conta?",
@@ -28,37 +28,15 @@
     {
       "q": "Como guardar a imagem?",
       "a": "Na tela de resultado, escolha a opção de salvar o cartão em PNG de 1080 × 1440 pixels."
+    },
+    {
+      "q": "Qual é a diferença entre este teste, as versões de 35 ou 70 perguntas e os relatórios pagos?",
+      "a": "As 28 perguntas da FermatMind geram 14 pontuações, cada uma baseada em duas respostas. Ver o resultado e salvar a imagem é grátis. Outros testes podem usar perguntas e cálculos diferentes, o que impede a comparação direta dos valores."
+    },
+    {
+      "q": "Qual é a precisão do teste? Ele permite um diagnóstico?",
+      "a": "O resultado ajuda a refletir sobre as últimas quatro semanas. A confiabilidade e a validade do teste ainda não foram verificadas. Ele não diagnostica condições de saúde nem determina sua personalidade ou seu valor moral."
     }
-  ],
-  "questions": [
-    "Quando conheço bem um assunto, costumo presumir que minha opinião é mais confiável do que a dos outros.",
-    "Quando alguém aponta um erro que de fato cometi, aceito admitir que errei.",
-    "Quando concluímos algo em conjunto, quero receber uma parcela maior do mérito.",
-    "Ao falar de uma conquista coletiva, menciono o que os outros fizeram.",
-    "Mesmo quando já tenho o suficiente, quero guardar uma parte extra dos recursos para mim se tiver a chance.",
-    "Quando tenho de sobra algo de que outra pessoa precisa, ofereço-me para compartilhar.",
-    "Na divisão de um benefício extra, quero uma parte maior mesmo quando os outros têm o mesmo direito.",
-    "Quando alguém precisa de ajuda e tenho tempo de sobra, estou disposto a dedicar parte desse tempo à pessoa.",
-    "Quando sinto muita atração por alguém, tenho vontade de avançar rapidamente para uma relação mais íntima.",
-    "Antes de dar mais um passo na intimidade, verifico se a outra pessoa também quer.",
-    "Quando sinto muita atração por alguém, é fácil me deixar levar pelo impulso do momento.",
-    "Mesmo quando a atração é mútua, avanço num ritmo que considero confortável.",
-    "Quando alguém em situação parecida com a minha consegue uma oportunidade que eu queria, é difícil não sentir ressentimento por isso.",
-    "Mesmo que eu quisesse a mesma oportunidade, estou disposto a dar os parabéns de coração a quem a conseguiu.",
-    "Quando parece que alguém em situação semelhante à minha está se saindo melhor, não paro de pensar no que me falta.",
-    "Quando vejo um colega em dificuldade, estou disposto a descobrir primeiro do que ele precisa.",
-    "Ao saborear um lanche, ver vídeos ou jogar, muitas vezes ultrapasso a quantidade ou o tempo que planejei.",
-    "Antes de começar uma atividade prazerosa que pode se prolongar, defino um horário para parar.",
-    "Mesmo depois de me dar por satisfeito, se ainda tenho algo de que gosto à disposição, é fácil querer mais um pouco.",
-    "Quando sinto que já foi suficiente, consigo parar no limite que defini.",
-    "Quando me sinto ofendido, costumo responder na hora em tom ríspido.",
-    "Quando percebo que a raiva está aumentando durante uma discussão, paro um instante antes de responder.",
-    "Depois de uma discussão, continuo pensando em como revidar com palavras.",
-    "Quando algo não pode ser resolvido de imediato, dou tempo à outra pessoa para lidar com a questão.",
-    "Mesmo sabendo qual é o primeiro passo, muitas vezes adio o início de algo que preciso fazer.",
-    "Quando uma tarefa parece exigir muito de mim, começo com um passo pequeno que consigo dar.",
-    "Mesmo depois de descansar o suficiente, muitas vezes demoro para retomar o que planejei.",
-    "Quando uma tarefa importante leva vários dias, reservo tempo para continuar avançando um pouco de cada vez."
   ],
   "options": [
     "Não me descreve de modo algum",
@@ -355,7 +333,7 @@
             "A imagem do excesso inclui prazeres imediatos como lanches e diversão. O foco é o plano inicial e a decisão de parar.",
             "Os termos tradicionais servem como metáforas. As perguntas se dividem entre Gula (17, 19) e Temperança (18, 20).",
             "17. Ao saborear um lanche, ver vídeos ou jogar, muitas vezes ultrapasso a quantidade ou o tempo que planejei.",
-            "19. Mesmo depois de me dar por satisfeito, se ainda tenho algo de que gosto à disposição, é fácil querer mais um pouco.",
+            "19. Mesmo quando já estou satisfeito, se ainda tenho algo de que gosto à disposição, acabo pegando mais um pouco com facilidade.",
             "18. Antes de começar uma atividade prazerosa que pode se prolongar, defino um horário para parar.",
             "20. Quando sinto que já foi suficiente, consigo parar no limite que defini."
           ]
@@ -581,5 +559,91 @@
     "even": "Os maiores valores estão próximos. Compare duas situações recentes.",
     "scope": "Cada valor vai de 0 a 100 e descreve as últimas quatro semanas. Os dois lados são calculados separadamente.",
     "saveNote": "Confira o que aparece na imagem antes de compartilhar."
+  },
+  "items": {
+    "VIRTUES_DUAL_001": "Quando conheço bem um assunto, costumo presumir que minha opinião é mais confiável do que a dos outros.",
+    "VIRTUES_DUAL_002": "Quando alguém aponta um erro que de fato cometi, aceito admitir que errei.",
+    "VIRTUES_DUAL_003": "Quando concluímos algo em conjunto, quero receber uma parcela maior do mérito.",
+    "VIRTUES_DUAL_004": "Ao falar de uma conquista coletiva, menciono o que os outros fizeram.",
+    "VIRTUES_DUAL_005": "Mesmo quando já tenho o suficiente, quero guardar uma parte extra dos recursos para mim se tiver a chance.",
+    "VIRTUES_DUAL_006": "Quando tenho de sobra algo de que outra pessoa precisa, ofereço-me para compartilhar.",
+    "VIRTUES_DUAL_007": "Na divisão de um benefício extra, quero uma parte maior mesmo quando os outros têm o mesmo direito.",
+    "VIRTUES_DUAL_008": "Quando alguém precisa de ajuda e tenho tempo de sobra, estou disposto a dedicar parte desse tempo à pessoa.",
+    "VIRTUES_DUAL_009": "Quando sinto muita atração por alguém, tenho vontade de avançar rapidamente para uma relação mais íntima.",
+    "VIRTUES_DUAL_010": "Antes de dar mais um passo na intimidade, verifico se a outra pessoa também quer.",
+    "VIRTUES_DUAL_011": "Quando sinto muita atração por alguém, é fácil me deixar levar pelo impulso do momento.",
+    "VIRTUES_DUAL_012": "Mesmo quando a atração é mútua, avanço num ritmo que considero confortável.",
+    "VIRTUES_DUAL_013": "Quando alguém em situação parecida com a minha consegue uma oportunidade que eu queria, é difícil não sentir ressentimento por isso.",
+    "VIRTUES_DUAL_014": "Mesmo que eu quisesse a mesma oportunidade, estou disposto a dar os parabéns de coração a quem a conseguiu.",
+    "VIRTUES_DUAL_015": "Quando parece que alguém em situação semelhante à minha está se saindo melhor, não paro de pensar no que me falta.",
+    "VIRTUES_DUAL_016": "Quando vejo um colega em dificuldade, estou disposto a descobrir primeiro do que ele precisa.",
+    "VIRTUES_DUAL_017": "Ao saborear um lanche, ver vídeos ou jogar, muitas vezes ultrapasso a quantidade ou o tempo que planejei.",
+    "VIRTUES_DUAL_018": "Antes de começar uma atividade prazerosa que pode se prolongar, defino um horário para parar.",
+    "VIRTUES_DUAL_019": "Mesmo quando já estou satisfeito, se ainda tenho algo de que gosto à disposição, acabo pegando mais um pouco com facilidade.",
+    "VIRTUES_DUAL_020": "Quando sinto que já foi suficiente, consigo parar no limite que defini.",
+    "VIRTUES_DUAL_021": "Quando me sinto ofendido, costumo responder na hora em tom ríspido.",
+    "VIRTUES_DUAL_022": "Quando percebo que a raiva está aumentando durante uma discussão, paro um instante antes de responder.",
+    "VIRTUES_DUAL_023": "Depois de uma discussão, continuo pensando em como revidar com palavras.",
+    "VIRTUES_DUAL_024": "Quando algo não pode ser resolvido de imediato, dou tempo à outra pessoa para lidar com a questão.",
+    "VIRTUES_DUAL_025": "Mesmo sabendo qual é o primeiro passo, muitas vezes adio o início de algo que preciso fazer.",
+    "VIRTUES_DUAL_026": "Quando uma tarefa parece exigir muito de mim, começo com um passo pequeno que consigo dar.",
+    "VIRTUES_DUAL_027": "Mesmo depois de descansar o suficiente, muitas vezes demoro para retomar o que planejei.",
+    "VIRTUES_DUAL_028": "Quando uma tarefa importante leva vários dias, reservo tempo para continuar avançando um pouco de cada vez."
+  },
+  "feature": {
+    "intro": "28 perguntas sobre suas últimas 4 semanas. Compare 14 pontuações no gráfico de radar e salve a imagem de graça.",
+    "jump": "Ver os 7 pares",
+    "signals": "7 pares de reações do dia a dia",
+    "first": "Primeiro impulso",
+    "other": "Outra reação",
+    "toc": "Sumário",
+    "back": "Voltar à descrição do teste",
+    "answered": "Respostas",
+    "reading": "Quanto mais longe do centro, mais você se identificou com as afirmações daquele eixo. Os dois lados podem ter pontuações altas porque usam perguntas diferentes. O gráfico não compara você com outras pessoas nem julga seu caráter.",
+    "method": "Subtraia 1 da média das duas respostas de cada eixo e multiplique o resultado por 25. Os empates são definidos antes do arredondamento. A lista de pecados se inspira no Catecismo da Igreja Católica (§1866). A pontuação é da FermatMind e não serve para diagnóstico.",
+    "roles": [
+      [
+        "Confiar no próprio julgamento",
+        "Admitir um erro",
+        "Convicção com escuta",
+        "Você defende sua ideia com firmeza e muda de opinião quando surgem argumentos melhores."
+      ],
+      [
+        "Guardar um pouco a mais",
+        "Dividir o que sobra",
+        "Reserva solidária",
+        "Você quer guardar uma reserva para imprevistos, mas divide o que sobra com quem precisa."
+      ],
+      [
+        "Buscar intimidade",
+        "Confirmar a vontade de ambos",
+        "Paixão com calma",
+        "Dá vontade de se aproximar logo, mas você para e pergunta se a outra pessoa também quer."
+      ],
+      [
+        "Fazer comparações",
+        "Comemorar a conquista",
+        "Rival que aplaude",
+        "Você sente uma pontada de inveja quando uma amiga consegue a vaga que queria e, ao mesmo tempo, torce por ela de verdade."
+      ],
+      [
+        "Aproveitar um pouco mais",
+        "Parar na hora combinada",
+        "Só mais um episódio?",
+        "A curiosidade pelo próximo episódio é grande, mas você desliga a tela para descansar."
+      ],
+      [
+        "Responder no impulso",
+        "Esperar antes de responder",
+        "Vulcão silencioso",
+        "Você escreve uma resposta no calor do momento e relê a mensagem antes de enviar."
+      ],
+      [
+        "Adiar o início",
+        "Avançar aos poucos",
+        "Começo lento, passo firme",
+        "Você demora a começar, mas depois reserva um tempo todos os dias para avançar."
+      ]
+    ]
   }
 }

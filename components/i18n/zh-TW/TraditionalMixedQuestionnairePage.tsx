@@ -5,7 +5,7 @@ import { cache } from "react";
 import { Bpi21Client } from "@/components/questionnaires/Bpi21Client";
 import { Bpi21Page } from "@/components/questionnaires/Bpi21Page";
 import { FantasyPortrait } from "@/components/questionnaires/FantasyRoster";
-import { MentalAgeClassicClient } from "@/components/questionnaires/MentalAgeClassicClient";
+
 import { MentalAgeClassicPage } from "@/components/questionnaires/MentalAgeClassicPage";
 import { PatronusClient } from "@/components/questionnaires/PatronusClient";
 import { PatronusPage } from "@/components/questionnaires/PatronusPage";
@@ -19,7 +19,7 @@ import { Sbti31GuidePage, Sbti31Page } from "@/components/questionnaires/Sbti31P
 import { TraditionalQuestionnaireCopy } from "@/components/questionnaires/TraditionalQuestionnaireCopy";
 import { loadTraditionalMixedQuestionnaire } from "@/lib/i18n/zh-TW/mixedQuestionnaires";
 import { questionnaireGuidePath, questionnairePath } from "@/lib/questionnaires/paths";
-import { mentalAgeLandingCopy } from "@/lib/questionnaires/mentalAgeLandingCopy";
+import { mentalMeta, mentalGuideDescription } from "@/components/questionnaires/mental122/metadata";
 import { isSbti31ConfigurationValid, type Sbti31Questionnaire } from "@/lib/questionnaires/sbti31";
 import type { Questionnaire } from "@/lib/questionnaires/types";
 import { loadTraditionalAssessmentText } from "@/lib/tests/traditionalAssessmentDisplay";
@@ -34,7 +34,7 @@ const requireMixedQuestionnaire = cache(async (slug: string) => {
 
 function NativeTake({ quiz, takeQuiz }: { quiz: Questionnaire; takeQuiz: Questionnaire }) {
   switch (quiz.kind) {
-    case "mental-age": return <MentalAgeClassicClient quiz={quiz} sourceQuiz={takeQuiz} locale="zh" />;
+
     case "patronus20": return <PatronusClient quiz={quiz} locale="zh" />;
     case "bpi21": return <Bpi21Client quiz={quiz} locale="zh" />;
     case "rice100": return <RicePurityClient quiz={quiz} locale="zh" />;
@@ -50,10 +50,10 @@ export async function traditionalMixedQuestionnaireMetadata({ slug, take, profil
   const result = profile ? quiz.profiles.find(item => item.id === profile) : undefined;
   if (profile && !result) notFound();
   const path = result ? questionnaireGuidePath("zh-TW", slug, result.id) : entry;
-  const mentalAgeLanding = !result && quiz.kind === "mental-age" ? mentalAgeLandingCopy["zh-TW"] : null;
+  const mentalAgeLanding = !result && quiz.kind === "mental-age" ? mentalMeta("zh-TW") : null;
   return {
     title: mentalAgeLanding ? { absolute: mentalAgeLanding.metaTitle } : (result?.seo?.title?.zh ?? result?.title.zh ?? quiz.seoTitle.zh),
-    description: mentalAgeLanding?.description ?? result?.seo?.description?.zh ?? result?.summary.zh ?? quiz.description.zh,
+    description: result && quiz.kind === "mental-age" ? mentalGuideDescription["zh-TW"] : mentalAgeLanding?.description ?? result?.seo?.description?.zh ?? result?.summary.zh ?? quiz.description.zh,
     alternates: { canonical: path },
     robots: { index: false, follow: true },
     openGraph: { locale: "zh_TW", url: path, images: [
@@ -66,6 +66,7 @@ export async function TraditionalMixedQuestionnairePage({ slug, take, profile }:
   const [item, traditionalCopy] = await Promise.all([requireMixedQuestionnaire(slug), loadTraditionalAssessmentText()]);
   const { quiz, takeQuiz } = item;
   const entry = questionnairePath("zh-TW", slug);
+  if (!profile && quiz.kind === "mental-age") return <MentalAgeClassicPage quiz={takeQuiz} locale="zh" traditionalCopy={traditionalCopy} take={take} />;
   if (take) return <TraditionalQuestionnaireCopy>
     <QuestionnaireTakeDocument quiz={quiz} locale="zh" landing={entry}>
       <NativeTake quiz={quiz} takeQuiz={takeQuiz} />

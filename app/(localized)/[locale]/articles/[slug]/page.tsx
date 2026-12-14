@@ -275,10 +275,9 @@ export async function generateMetadata({
     : {
         ...metadata.alternates,
         canonical: passport.canonical,
-        languages: {
+        languages: cluster ?? {
           ...passport.languages,
           ...(traditionalAlternate ? { "zh-TW": traditionalAlternate } : {}),
-          ...(cluster ?? {}),
         },
       };
 
@@ -408,7 +407,7 @@ export default async function ArticleDetailPage({
     ? getSimpleMarkdownIntroJumps(article.contentMd, headings, BIG_FIVE_FACET_JUMP_TARGETS)
     : [];
 
-  return (
+  const layout = (
     <ArticleEditorialLayout locale={locale} article={article} categoryLabel={categoryLabel} related={related} headings={headings}
       editorial={editorial.enabled} sourceChecked={editorial.sources && article.publicReview?.reviewState === "approved"}
       schema={<>
@@ -417,7 +416,7 @@ export default async function ArticleDetailPage({
       {shouldRenderStandaloneFaqJsonLd ? <JsonLd id={`article-faq-${slug}`} data={buildFAQPageJsonLd(faqItems)} /> : null}
       </>}
       navigation={<>
-        {(slug===sinsSlug ? languageLinks(locale,sinsArticle, await liveArticles()):null) ?? <ArticleLanguageNavigation article={article} />}
+        {slug !== sinsSlug && <ArticleLanguageNavigation article={article} />}
         {introJumps.length > 0 ? (
           <nav aria-label="Quick jumps" className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
             {introJumps.map(({ href, label }) => (
@@ -501,4 +500,6 @@ export default async function ArticleDetailPage({
       {!editorial.enabled && <BlogFeedLink locale={locale} />}
     </ArticleEditorialLayout>
   );
+  if (slug !== sinsSlug) return layout;
+  return <>{layout}{languageLinks(locale, sinsArticle, await liveArticles())}</>;
 }

@@ -17,6 +17,7 @@ import {
   liveArticles,
 } from "@/lib/sevenSinsLocal/article";
 import { peers } from "@/lib/sevenSinsLocal/alternates";
+import { EntertainmentAutoAds } from "@/components/entertainment/EntertainmentDisplayAd";
 import { Shell } from "@/components/sevenSinsLocal/Shell";
 import { Landing } from "@/components/sevenSinsLocal/Landing";
 import { Guide } from "@/components/sevenSinsLocal/Guide";
@@ -33,13 +34,22 @@ const get = cache(async (path: string) => {
   const verified = await (take ? readTakeArticle(lang) : readArticle(lang));
   if (!verified) notFound();
   const post = suffix === article ? verified : null;
+  const params = h.get("x-sins-local-params") === "1";
+  // Localized public documents bypass the three-language ad-placement rewrite.
+  // /take is a separate document containing both the quiz and private results.
+  const adNonce =
+    !take && !params && process.env.NEXT_PUBLIC_SITE_URL === origin &&
+    h.get("host") === new URL(origin).host
+      ? h.get("x-nonce")
+      : null;
   return {
     data: await content(lang),
     suffix,
     post,
     index: guides.indexOf(suffix),
     take,
-    params: h.get("x-sins-local-params") === "1",
+    params,
+    adNonce,
   };
 });
 async function resolve(props: Props) {
@@ -80,11 +90,12 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
   };
 }
 export default async function Page(props: Props) {
-  const { data, suffix, index, take, post, params } = await resolve(props);
+  const { data, suffix, index, take, post, params, adNonce } = await resolve(props);
   const path = "/" + data.lang + test;
   const hasArticle = take ? false : !!(post ?? (await readArticle(data.lang)));
   return (
     <Shell lang={data.lang} suffix={take || params ? "" : suffix}>
+      {adNonce && <EntertainmentAutoAds nonce={adNonce} />}
       {take ? (
         <Take
           {...data}

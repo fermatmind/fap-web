@@ -25,5 +25,6 @@ export default async function Page({ params }: Props) {
   if (pc.slug === "political-coordinates") return (await import("@/components/questionnaires/coordinates/Page")).coordinatePage(pc.locale, "take");
   if (pc.slug === "8-values-political") return (await import("@/components/questionnaires/values/Page")).valuesPage(pc.locale, true);
   const { locale, quiz, landing } = await entry(params);
+  if (quiz.kind === "mental-age") return QuestionnairePage({ params, take: true });
   return <QuestionnaireTakeDocument quiz={quiz} locale={locale} landing={landing} autoStart={!["typing", "ten-key", "data-entry", "written-coordination", "rice100"].includes(quiz.kind)}>{await QuestionnairePage({ params, take: true })}</QuestionnaireTakeDocument>;
 }

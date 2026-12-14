@@ -6,6 +6,7 @@ import dynamic from "next/dynamic";
 import { usePathname } from "next/navigation";
 import { Suspense, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { useLocale } from "@/components/i18n/LocaleContext";
+import { LanguageButton, publicSinsPage } from "@/components/sevenSinsLocal/Languages";
 import { LocaleSwitcher } from "@/components/i18n/LocaleSwitcher";
 import { useLocaleSwitchHref, useTraditionalSwitchHref } from "@/components/i18n/useLocaleSwitchHref";
 import { buttonVariants } from "@/components/ui/button";
@@ -64,6 +65,18 @@ export function SiteHeader({
   const locale = displayLocale ?? contextLocale;
   const dict = getDictSync(locale);
   const withLocale = (path: string) => displayNavigationPath(path, locale);
+  const sinsPage = publicSinsPage(pathname);
+  // If no localized CMS editions qualify, keep the standard language switcher.
+  const hasSinsMenu = useSyncExternalStore(
+    (notify) => {
+      if (!sinsPage) return () => {};
+      const observer = new MutationObserver(notify);
+      observer.observe(document.body, { childList: true, subtree: true });
+      return () => observer.disconnect();
+    },
+    () => sinsPage && !!document.getElementById("sins-language-menu"),
+    () => sinsPage,
+  );
   const isHomeRoute = pathname === "/zh-TW" || pathname === "/zh" || pathname === "/en" || pathname === "/";
   const localeHrefs = {
     zh: useLocaleSwitchHref(pathname, "zh"),
@@ -258,6 +271,7 @@ export function SiteHeader({
             </PublicNavigationLink>
           </div>
 
+          {hasSinsMenu && <div className="ms-auto lg:hidden"><LanguageButton lang={locale} /></div>}
           <button
             type="button"
             disabled={!ready}
@@ -353,7 +367,7 @@ export function SiteHeader({
             </nav>
 
             <div className="flex shrink-0 items-center gap-2">
-              <LocaleSwitcher locale={locale} />
+              {hasSinsMenu ? <LanguageButton lang={locale} /> : <LocaleSwitcher locale={locale} />}
 
               {/* A new document gives private account metadata its own lifecycle. */}
               <a
@@ -459,7 +473,7 @@ export function SiteHeader({
                   );
                 })}
 
-                {!disableLocaleSwitchLinks && LANGUAGE_MENU_ORDER.map((language) => {
+                {!hasSinsMenu && !disableLocaleSwitchLinks && LANGUAGE_MENU_ORDER.map((language) => {
                   const lang = language === "zh" ? "zh-CN" : language;
                   const label = LANGUAGE_MENU_LABELS[language];
                   const className = "flex min-h-11 items-center rounded-lg border border-[var(--fm-border-soft)] px-3 py-2 text-sm font-semibold";

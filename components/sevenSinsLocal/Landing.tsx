@@ -2,6 +2,7 @@ import { scoreMiniVirtuesQuestionnaire } from "@/lib/questionnaires/miniVirtues"
 import source from "@/lib/questionnaires/data/seven-sins-virtues-test.json";
 import { guides, article, origin } from "@/lib/sevenSinsLocal/registry";
 import type { PageProps } from "@/lib/sevenSinsLocal/content";
+import { Sticky } from "./Take";
 import { Samples } from "./Radar";
 import { Schema } from "./Shell";
 import s from "./local.module.css";
@@ -25,6 +26,7 @@ export function Landing({
   lang,
   path,
 }: PageProps & { hasArticle: boolean; path: string }) {
+  const { roles } = copy.feature;
   const url = origin + path;
   const cta = (
     <a className={s.start} data-ent-start href={path + "/take"}>
@@ -37,9 +39,13 @@ export function Landing({
         <div>
           <p className={s.facts}>{u[1]}</p>
           <h1>{copy.h1}</h1>
-          <p>{copy.intro}</p>
+          <p>{copy.feature.intro}</p>
           {cta}
-          <small>{u[29]}</small>
+          {
+            <a className={s.jump} href="#guides">
+              {copy.feature.jump} ↓
+            </a>
+          }
         </div>
         <Samples rtl={lang === "ar"} copy={copy} u={u} samples={examples} />
       </section>
@@ -65,14 +71,43 @@ export function Landing({
           (A + B − 2) × 12.5 = 0–100
         </p>
       </section>
+      {
+        <section id="signals">
+          <h2>{copy.feature.signals}</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>
+                  {u[3]} · {u[4]}
+                </th>
+                <th>{copy.feature.first}</th>
+                <th>{copy.feature.other}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {copy.pairs.map((p, i) => (
+                <tr key={i}>
+                  <td>
+                    <a href={"/" + lang + guides[i]}>
+                      {p.sin} · {p.virtue}
+                    </a>
+                  </td>
+                  <td>{roles[i][0]}</td>
+                  <td>{roles[i][1]}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </section>
+      }
       <section data-ent-module="profiles" id="guides">
         <h2>{u[7]}</h2>
         <div className={s.grid}>
           {copy.pairs.map((p, i) => (
             <article key={i} data-ent-result-id={guides[i].split("/").pop()}>
-              <h3 data-ent-title>{p.title}</h3>
-              <p data-ent-hook>{p.hook}</p>
-              <p data-ent-scene>{p.scene}</p>
+              <h3 data-ent-title>{roles[i][2]}</h3>
+              <p data-ent-hook>{roles[i][3]}</p>
+
               <a data-ent-guide href={"/" + lang + guides[i]}>
                 {p.sin} · {p.virtue} {lang === "ar" ? "←" : "→"}
               </a>
@@ -145,13 +180,37 @@ export function Landing({
         <details data-ent-boundary>
           <summary>{u[28]}</summary>
           <p>{u[29]}</p>
+          {
+            <p>
+              {copy.feature.method}{" "}
+              <a href={source.references[0].url} lang="en">
+                Catechism §1866
+              </a>
+            </p>
+          }
         </details>
         {cta}
       </section>
+      {
+        <Sticky
+          title={lang === "ja" ? "七つの大罪診断" : copy.h1}
+          rtl={lang === "ar"}
+          path={path}
+          label={u[0]}
+        />
+      }
       <Schema
         value={{
           "@context": "https://schema.org",
           "@graph": [
+            {
+              "@type": "WebPage",
+              url,
+              name: copy.h1,
+              inLanguage: lang,
+              description: copy.description,
+            },
+
             {
               "@type": "WebApplication",
               url,

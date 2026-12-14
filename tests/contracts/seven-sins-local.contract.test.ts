@@ -11,7 +11,8 @@ import {
   origin,
   slug,
 } from "@/lib/sevenSinsLocal/registry";
-import { peers } from "@/lib/sevenSinsLocal/alternates";
+import { renderToStaticMarkup } from "react-dom/server";
+import { languageLinks, peers } from "@/lib/sevenSinsLocal/alternates";
 import { content } from "@/lib/sevenSinsLocal/content";
 import { isConfiguredStagingSiteUrl } from "@/lib/site";
 import { NextRequest } from "next/server";
@@ -50,7 +51,8 @@ it("exposes only released, equivalent public objects", () => {
     const map = peers(suffix, languages)!;
     expect(Object.keys(map)).toHaveLength(18);
     expect(map["x-default"]).toBe(origin + "/en" + suffix);
-    expect(map["zh-CN"]).toBe(origin + "/zh" + suffix);
+    expect(map["zh-Hans"]).toBe(origin + "/zh" + suffix);
+    expect(map["zh-Hant"]).toBe(origin + "/zh-TW" + suffix);
     for (const l of languages) {
       const path = "/" + l + suffix;
       expect(map[l]).toBe(origin + path);
@@ -534,4 +536,20 @@ it("binds production six-language receipts", () => {
     ru: [902, 2686],
     ar: [903, 2687],
   });
+});
+
+it("server-renders a single native language menu on each equivalent page", () => {
+  for (const suffix of objects) {
+    expect(languageLinks("en", suffix, [])).toBeNull();
+    const html = renderToStaticMarkup(languageLinks("th", suffix, languages));
+    expect(html.match(/<nav /g)).toHaveLength(1);
+    expect(html).toContain('id="sins-language-menu"');
+    expect(html).toContain('popover="auto"');
+    expect(html.match(/<a /g)).toHaveLength(17);
+    expect(html.match(/aria-current="page"/g)).toHaveLength(1);
+    for (const lang of ["en", "zh", "zh-TW", ...languages]) {
+      expect(html).toContain('href="/' + lang + suffix + '"');
+    }
+  }
+  expect(languageLinks("th", test + "/take", languages)).toBeNull();
 });

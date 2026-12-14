@@ -115,6 +115,7 @@ export default async function TraditionalPage(props: Props) {
   const mixed = traditionalMixedQuestionnaireRoute(path.slice("/zh-TW".length));
   if (mixed) {
     const { TraditionalMixedQuestionnairePage } = await import("@/components/i18n/zh-TW/TraditionalMixedQuestionnairePage");
+    if (landingSlug === "mental-age") return <TraditionalMixedQuestionnairePage {...mixed} />;
     return landing(<TraditionalMixedQuestionnairePage {...mixed} />, async () => (await (await import("@/lib/i18n/zh-TW/mixedQuestionnaires")).loadTraditionalMixedQuestionnaire(mixed.slug))?.quiz);
   }
   const culturalSymbol = traditionalCulturalSymbolRoute(path.slice("/zh-TW".length));
