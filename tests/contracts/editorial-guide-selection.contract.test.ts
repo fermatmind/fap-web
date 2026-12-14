@@ -18,14 +18,14 @@ describe("public guide editorial layout", () => {
         expect(usesEditorialGuide("zh-TW", slug, id)).toBe(false);
       }
     }
-    expect(Object.keys(profiles)).toHaveLength(110);
-    expect(pages.size).toBe(1466);
+    expect(Object.keys(profiles)).toHaveLength(118);
+    expect(pages.size).toBe(1574);
   });
 
   it("keeps new profiles, other locales and special layouts outside the selection", () => {
     expect(usesEditorialGuide("en", "disc", "future-profile")).toBe(false);
     expect(usesEditorialGuide("ar", "seven-sins-virtues-test", "recognition-reading")).toBe(false);
-    expect(usesEditorialGuide("zh", "moon-phase", "first-quarter")).toBe(false);
+    expect(usesEditorialGuide("zh-TW", "moon-phase", "first-quarter")).toBe(false);
     expect(usesEditorialGuide("en", "global-history-quiz", "ada-lovelace")).toBe(false);
   });
 });
