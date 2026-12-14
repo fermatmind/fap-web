@@ -22,15 +22,15 @@ describe("public guide editorial layout", () => {
       }
     }
     expect(Object.keys(profiles)).toHaveLength(123);
-    expect(pages.size).toBe(2585);
-    expect([...pages].filter(path => path.startsWith("/zh-TW/"))).toHaveLength(793);
+    expect(pages.size).toBe(2639);
+    expect([...pages].filter(path => path.startsWith("/zh-TW/"))).toHaveLength(847);
     expect([...pages].filter(path => path.includes("/seven-sins-virtues-test/"))).toHaveLength(119);
   });
 
   it("keeps new profiles, other locales and special layouts outside the selection", () => {
     expect(usesEditorialGuide("en", "disc", "future-profile")).toBe(false);
     expect(usesEditorialGuide("xx", "seven-sins-virtues-test", "recognition-reading")).toBe(false);
-    expect(usesEditorialGuide("zh-TW", "moon-phase", "first-quarter")).toBe(false);
+    expect(usesEditorialGuide("zh-TW", "moon-phase", "first-quarter")).toBe(true);
     expect(usesEditorialGuide("en", "global-history-quiz", "ada-lovelace")).toBe(false);
   });
 });

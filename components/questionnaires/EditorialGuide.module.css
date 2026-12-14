@@ -15,3 +15,24 @@
 /* The blog navigation already lists these same chapter anchors on both breakpoints. */
 .guide [data-birth-number-guide] > details:first-child:has(nav),
 .guide [data-reading-mode="guide"] > nav:has(a[href^="#natal-public-"]) { display: none; }
+.guide :global(.fm-article-prose) a:global(.guide-action) {
+  display: inline-block;
+  border-radius: 999px;
+  background: var(--fm-editorial-ink);
+  color: white;
+  font-weight: 600;
+  padding: 10px 20px;
+  text-decoration: none;
+}
+.guide :global(.fm-article-prose) a:global(.guide-action):hover { background: #273952; }
+.guide [data-encyclopedia] [data-citeable-block] {
+  border: 0;
+  padding: 0;
+  scroll-margin-top: 96px;
+}
+.guide [data-encyclopedia] :is([id="seed-faq-title"], [id="seed-sources-title"]) { scroll-margin-top: 96px; }
+.guide [data-encyclopedia] li { overflow-wrap: anywhere; }
+.guide [data-encyclopedia] ul:global(.flex) { padding-inline-start: 0; list-style: none; }
+.guide [data-encyclopedia] ul:global(.flex) > li { margin: 0; list-style: none; }
+.guide [data-encyclopedia] [id="evidence"] table { overflow-wrap: normal; }
+.guide [data-story-guide] section[id] { scroll-margin-top: 100px; }

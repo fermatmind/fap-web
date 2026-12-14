@@ -174,3 +174,14 @@
   .fq-result .fq-radar, .fq-result .fq-result-score, .fq-result .fq-answer-list li { break-inside:avoid; }
   .fq-result .fq-answer-list { max-width:100%; padding-left:20px; }
 }
+
+/* Only public guides embed the activity sheet in an article. */
+.fm-article-prose .fq-resource { padding: 0; background: white; color: inherit; }
+.fm-article-prose .fq-resource h2 { font-size: 1.45rem; }
+.fm-article-prose .fq-resource [id] { scroll-margin-top: 96px; }
+.fm-article-prose .fq-resource a.fq-primary { color: white; text-decoration: none; }
+.fm-article-page:has(.fq-resource) .fq-subnav { padding: 4px 0 0; justify-content: center; }
+@media print {
+  .fm-article-page:has(.fq-resource) > .fm-article-page-header { display: block !important; }
+  .fm-article-page:has(.fq-resource) .fm-article-inline-meta { display: none !important; }
+}

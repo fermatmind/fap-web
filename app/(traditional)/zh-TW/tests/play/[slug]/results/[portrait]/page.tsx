@@ -1,3 +1,4 @@
+import { ResourceGuide } from "@/components/questionnaires/ResourceGuide";
 import { ArchiveGuideShare } from "@/components/questionnaires/ArchiveQuestionnaireExperience";
 import { traditionalSearchMetadata } from "@/lib/seo/traditionalSearchMetadata";
 import { Container } from "@/components/layout/Container";
@@ -54,21 +55,14 @@ export default async function TraditionalStoryPortraitPage({ params }: Props) {
   const path = quizPath("zh-TW", quiz.slug);
   const branch = quiz.mechanism === "branch";
   const changan = quiz.slug === CHANGAN_SLUG;
-  return <Container as="main" className="max-w-3xl space-y-7 py-10" data-story-guide={quiz.mechanism}>
+  const navigation = (
     <nav aria-label="指南語言" className="flex flex-wrap gap-4 text-sm">
       <Link href={path} className="min-h-11 py-2 underline">{quiz.seo.topic.zh}</Link>
       <Link href={resultPath("zh", quiz.slug, result.id)} lang="zh-CN" className="min-h-11 py-2 underline">简体中文</Link>
       <Link href={resultPath("en", quiz.slug, result.id)} lang="en" className="min-h-11 py-2 underline">English</Link>
     </nav>
-    <header className="space-y-3">
-      <p className="font-semibold">{branch ? "故事結局 · 完整公開指南" : "原創人物側寫 · 完整公開指南"}</p>
-      <h1 className="text-3xl font-bold sm:text-4xl">{result.title.zh}</h1>
-      {changan ? <Image src={changanPortraitPath(result.id)} width={720} height={720} className="w-full max-w-64 rounded-lg" unoptimized alt={`${result.title.zh}的原創插畫`} /> : null}
-      <p className="text-lg leading-8">{result.summary.zh}</p>
-      <p>這份公開指南供所有讀者閱讀，個人答卷只留在本次測驗。</p>
-      <Link href={`${path}/take?start=1`} className="inline-block min-h-11 py-2 underline">免費體驗本測驗</Link>
-      {changan ? <a href={`${contentImagePath(quiz, "zh-TW", result.id)}&download=1`} className="inline-block min-h-11 px-4 py-2 underline">下載人物卡 PNG</a> : null}
-    </header>
+  );
+  const body = <>
     <article className="space-y-6">
       {changan && result.history ? <section className="space-y-2">
         <h2 className="text-xl font-semibold">史料與作品</h2>
@@ -114,6 +108,32 @@ export default async function TraditionalStoryPortraitPage({ params }: Props) {
     </article>
     <Link href={path} className="inline-block min-h-11 py-2 underline">返回測驗介紹</Link>
     <ArchiveGuideShare slug={quiz.slug} id={resultSlug(result.id)} locale="zh-TW" story />
+  </>;
+  if (quiz.slug === "weekend-pace") return (
+    <ResourceGuide locale="zh-TW" title={result.title.zh} summary={result.summary.zh}
+      entry={path} name={quiz.seo.topic.zh} navigation={navigation}
+      category={branch ? "故事結局 · 完整公開指南" : "原創人物側寫 · 完整公開指南"}
+      sections={[...sections, ["comparison", "比較其他人物側寫"], ["rules", "結果如何產生"], ["faq", "常見問題"]]}
+      related={quiz.results.filter(other => other.id !== result.id).map(other => ({
+        href: resultPath("zh-TW", quiz.slug, other.id), title: other.title.zh,
+      }))}>
+      <p>這份公開指南供所有讀者閱讀，個人答卷只留在本次測驗。</p>
+      <Link href={`${path}/take?start=1`} className="guide-action">免費體驗本測驗</Link>
+      <div data-story-guide={quiz.mechanism}>{body}</div>
+    </ResourceGuide>
+  );
+  return <Container as="main" className="max-w-3xl space-y-7 py-10" data-story-guide={quiz.mechanism}>
+    {navigation}
+    <header className="space-y-3">
+      <p className="font-semibold">{branch ? "故事結局 · 完整公開指南" : "原創人物側寫 · 完整公開指南"}</p>
+      <h1 className="text-3xl font-bold sm:text-4xl">{result.title.zh}</h1>
+      {changan ? <Image src={changanPortraitPath(result.id)} width={720} height={720} className="w-full max-w-64 rounded-lg" unoptimized alt={`${result.title.zh}的原創插畫`} /> : null}
+      <p className="text-lg leading-8">{result.summary.zh}</p>
+      <p>這份公開指南供所有讀者閱讀，個人答卷只留在本次測驗。</p>
+      <Link href={`${path}/take?start=1`} className="inline-block min-h-11 py-2 underline">免費體驗本測驗</Link>
+      {changan ? <a href={`${contentImagePath(quiz, "zh-TW", result.id)}&download=1`} className="inline-block min-h-11 px-4 py-2 underline">下載人物卡 PNG</a> : null}
+    </header>
+    {body}
   </Container>;
 }
 

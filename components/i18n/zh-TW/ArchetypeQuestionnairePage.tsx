@@ -166,14 +166,14 @@ export async function ArchetypeQuestionnairePage({ slug, profile, take }: Stage)
       <summary className="min-h-11 cursor-pointer py-2 font-semibold">本指南的適用範圍與讀法</summary>
       <p className="leading-8">{quiz.description.zh}</p>
     </details>
-    {!editorial && (bleach ? <BleachCharacterDirectory quiz={quiz} locale="zh" displayLocale="zh-TW" copy={portraitCopy} publicGuide /> : <section className="space-y-4">
+    {bleach ? <BleachCharacterDirectory quiz={quiz} locale="zh" displayLocale="zh-TW" copy={portraitCopy} publicGuide /> : !editorial && <section className="space-y-4">
       <h2 className="text-2xl font-semibold">其他公開結果指南</h2>
       <ul className="grid gap-3 sm:grid-cols-2">
         {quiz.profiles.filter(item => item.id !== profile).map(item => <li key={item.id}>
           <Link href={questionnaireGuidePath("zh-TW", slug, item.id)} className="inline-block min-h-11 py-2 underline">{item.title.zh}</Link>
         </li>)}
       </ul>
-    </section>)}
+    </section>}
     <section className="space-y-4">
       <h2 className="text-2xl font-semibold">計分方法與閱讀指引</h2>
       {quiz.guide.map(section => <section key={section.id} className="space-y-3">
