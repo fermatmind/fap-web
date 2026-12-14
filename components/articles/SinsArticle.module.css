@@ -1,5 +1,5 @@
 .middle, .end { text-align: center; margin-block: 1.75rem; }
-.middle > a, .end > p > a:only-child {
+.middle[data-sins-cta] > a, .end[data-sins-cta] > p > a[href$="/seven-sins-virtues-test"] {
   display: inline-block;
   padding: .75rem 1.25rem;
   border-radius: 1.5rem;
@@ -8,6 +8,8 @@
   text-decoration: none;
   font-weight: 600;
 }
-.middle > a { color: #fff; background: #111827; }
-.end > p > a:only-child { color: #111827; border: 1px solid #aeb7bf; }
-.middle > a:hover, .end > p > a:only-child:hover { color: white; background: #283a50; }
+.middle[data-sins-cta] > a { color: #fff; background: #111827; }
+.end[data-sins-cta] > p > a[href$="/seven-sins-virtues-test"] { color: #111827; border: 1px solid #aeb7bf; }
+.middle[data-sins-cta] > a:hover, .end[data-sins-cta] > p > a[href$="/seven-sins-virtues-test"]:hover { color: white; background: #283a50; }
+
+.end[data-sins-cta] > p > a + span { display: block; margin-top: .75rem; }

@@ -45,3 +45,21 @@ it("keeps the existing personality layout even if a career layout is supplied", 
   expect(renderToStaticMarkup(<EncyclopediaPage {...props} careerLayout={careerGuideLayout} />))
     .toBe(renderToStaticMarkup(<EncyclopediaPage {...props} />));
 });
+
+it("checks the dedicated political reading routes rather than the generic questionnaire fallback", async () => {
+  const { Guide: ValuesGuide } = await import("@/components/questionnaires/values/Guides");
+  const { coordinatePage } = await import("@/components/questionnaires/coordinates/Page");
+  const { default: values } = await import("@/lib/questionnaires/data/8-values-political.json");
+  const { default: coordinates } = await import("@/lib/questionnaires/data/political-coordinates.json");
+  for (const locale of ["en", "zh", "zh-TW"]) {
+    for (const { id } of values.profiles) {
+      const doc = checkLayout(renderToStaticMarkup(ValuesGuide({ locale, id })));
+      expect(doc.querySelectorAll("[data-eight-values-result-reading]")).toHaveLength(1);
+      expect(doc.querySelectorAll(".fm-article-related a")).toHaveLength(values.profiles.length - 1);
+    }
+    for (const { id } of coordinates.profiles) {
+      const doc = checkLayout(renderToStaticMarkup(coordinatePage(locale, id)));
+      expect(doc.querySelectorAll(".fm-article-related a")).toHaveLength(coordinates.profiles.length - 1);
+    }
+  }
+});

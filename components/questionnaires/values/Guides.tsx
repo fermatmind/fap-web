@@ -1,3 +1,4 @@
+import { ResourceGuide } from "../ResourceGuide";
 import { ArchiveGuideShare } from "../ArchiveQuestionnaireExperience";
 import { notFound } from "next/navigation";
 import { CANONICAL_SITE_URL as origin } from "@/lib/site";
@@ -239,28 +240,30 @@ export function Guide({ locale, id }: { locale: string; id: string }) {
     ],
   };
   const related = roles.filter((r) => r.key === id || r.key.startsWith(id + "-"));
+  const sections = guideSections(lang, id);
+  const examplesTitle = name + " · " + t("58 种结果昵称", "58 種結果暱稱", "58 profiles");
   return (
-    <main className="vPage" data-eight-values-result-reading={id}>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(graph).replace(/</g, "\\u003c") }}
-      />
-      <div className="vWrap" style={{ maxWidth: 880, paddingBlock: 48 }}>
-        <a href={path}>← 8values</a>
-        <h1>{name}</h1>
-        <p>{summary}</p>
-        {guideSections(lang, id).map(({ title, body }, i) => (
-          <section id={"report-" + id + "-" + (i + 1)} key={i} style={{ marginBlock: 36 }}>
-            <h2 style={{ fontSize: 26 }}>{title}</h2>
+    <ResourceGuide locale={lang} entry={path} name="8values" title={name} summary={summary}
+      sections={[...sections.map(({ title }, i) => ["report-" + id + "-" + (i + 1), title] as const),
+        ["profiles", examplesTitle]]}
+      related={form.profiles.filter(p => p.id !== id).map(p => ({
+        href: path + "/results/" + p.id, title: info(lang, p.id).name,
+      }))}>
+      <div data-eight-values-result-reading={id}>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(graph).replace(/</g, "\\u003c") }}
+        />
+        {sections.map(({ title, body }, i) => (
+          <section id={"report-" + id + "-" + (i + 1)} key={i} className="my-8 scroll-mt-24">
+            <h2>{title}</h2>
             {body.map((para, k) => (
               <p key={k}>{para}</p>
             ))}
           </section>
         ))}
-        <article>
-          <h2 style={{ fontSize: 26 }}>
-            {name} · {t("58 种结果昵称", "58 種結果暱稱", "58 profiles")}
-          </h2>
+        <section id="profiles" className="scroll-mt-24">
+          <h2>{examplesTitle}</h2>
           <p>
             {t(
               "当这一端超过 50%，且所在轴离中点最远、没有并列时，它决定主方向。次方向必须独占第二，且离中点至少 5 个百分点。点开三个例子，比较同一主方向的不同组合。",
@@ -268,16 +271,16 @@ export function Guide({ locale, id }: { locale: string; id: string }) {
               "This side leads when its axis is uniquely farthest from 50% and this side has the larger share. A unique runner-up at least five points from center adds a second direction. Compare these three examples.",
             )}
           </p>
-          <div className="vOptions">
+          <div className="my-5 flex flex-wrap items-center gap-4">
             {[related[6], related[2], related[4]].map((r) => (
               <a key={r.code} href={path + "#" + r.code}>
                 {r[lang][0]} →
               </a>
             ))}
           </div>
-        </article>
-        <div className="vOptions">
-          <a href={path + "/take"} className="vBtn">
+        </section>
+        <div className="my-5 flex flex-wrap items-center gap-4">
+          <a href={path + "/take"} className="guide-action">
             {t("免费开始 70 题", "免費開始 70 題", "Start all 70 questions")} →
           </a>
           <a href={path + "#axes"}>{t("查看全部端点", "查看所有端點", "All eight guides")}</a>
@@ -285,6 +288,6 @@ export function Guide({ locale, id }: { locale: string; id: string }) {
         </div>
       </div>
       <ArchiveGuideShare slug={form.slug} id={id} locale={lang} />
-    </main>
+    </ResourceGuide>
   );
 }

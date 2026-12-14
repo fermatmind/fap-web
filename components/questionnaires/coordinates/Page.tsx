@@ -1,3 +1,4 @@
+import { ResourceGuide } from "../ResourceGuide";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import bank from "@/lib/questionnaires/data/political-coordinates.json";
@@ -98,24 +99,21 @@ export function coordinatePage(language: string, stage: string) {
         </li>
       );
     });
+    const examplesTitle = l === "en"
+      ? "Which choices move the point this way?"
+      : l === "zh" ? "哪些选择会把点推向这里？" : "哪些選擇會讓座標往這裡移動？";
     return (
-      <article className="pcGuide" lang={lang}>
+      <ResourceGuide locale={l} entry={entry} name={bank.title[l]}
+        title={profile.title[l] + " · " + profile.headline[l]} summary={profile.summary[l]}
+        sections={[["examples", examplesTitle], ...sections.map(s => [s.id, (s.title as typeof bank.title)[l]] as const)]}
+        related={bank.profiles.filter(p => p.id !== profile.id).map(p => ({
+          href: entry + "/results/" + p.id, title: p.title[l],
+        }))}>
         {ld}
-        <a href={entry}>{bank.title[l]}</a>
-        <h1>
-          {profile.title[l]} · {profile.headline[l]}
-        </h1>
-        <p>
+        <p lang={lang}>
           X {profile.id.startsWith("left") ? "−" : "+"} · Y {profile.id.endsWith("liberal") ? "+" : "−"}
         </p>
-        <p>{profile.summary[l]}</p>
-        <h2>
-          {l === "en"
-            ? "Which choices move the point this way?"
-            : l === "zh"
-              ? "哪些选择会把点推向这里？"
-              : "哪些選擇會讓座標往這裡移動？"}
-        </h2>
+        <h2 id="examples" className="scroll-mt-24">{examplesTitle}</h2>
         <ul>{examples}</ul>
         <p>
           {l === "en"
@@ -126,7 +124,7 @@ export function coordinatePage(language: string, stage: string) {
         </p>
         <aside hidden className="pcReadingSlot" />
         {sections.map((s) => (
-          <section key={s.id}>
+          <section id={s.id} key={s.id} className="scroll-mt-24">
             <h2>{(s.title as typeof bank.title)[l]}</h2>
             {s.paragraphs.map((p, i) => (
               <p key={i}>{(p as typeof bank.title)[l]}</p>
@@ -136,7 +134,7 @@ export function coordinatePage(language: string, stage: string) {
         <a href={entry + "#map"}>
           {l === "en" ? "Compare all four quadrants" : l === "zh" ? "对照四象限坐标图" : "對照四象限座標圖"} →
         </a>
-      </article>
+      </ResourceGuide>
     );
   }
   return (
