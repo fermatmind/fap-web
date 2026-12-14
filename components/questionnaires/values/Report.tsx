@@ -2,7 +2,9 @@
 import { useEffect, useRef, useState } from "react";
 import {
   axes,
-  axisNotes,
+  axisSummary,
+  band,
+  explain,
   colors,
   contributions,
   copy,
@@ -33,8 +35,8 @@ export function Report({
 }) {
   const t = copy(text.lang),
     base = entry(text.lang),
-    role = cardCopy(text.lang, scores),
-    notes = axisNotes(text.lang);
+    role = cardCopy(text.lang, scores);
+  const [invite, setInvite] = useState(43);
   const [publicScores, show] = useState(false),
     [tall, resize] = useState(false),
     [failed, fail] = useState(false);
@@ -116,6 +118,7 @@ export function Report({
               className="vBtn"
               onClick={() => {
                 show(false);
+                setInvite(43);
                 resize(false);
                 fail(false);
                 modal.current?.showModal();
@@ -139,12 +142,8 @@ export function Report({
             {axes.map(({ axis, positive, negative }, k) => {
               const s = scores[axis],
                 affected = rows.filter((r) => r.parts[k].weight),
-                ordered = affected
-                  .filter((r) => r.parts[k].points)
-                  .sort((a, b) => Math.abs(b.parts[k].points) - Math.abs(a.parts[k].points)),
-                lead = ordered[0],
-                other = ordered.find((r) => r.parts[k].points * lead.parts[k].points < 0);
-              const pos = affected.reduce((sum, r) => sum + Math.max(0, r.parts[k].points), 0);
+                { pos, neg, net, indices } = axisSummary(affected.map((r) => r.parts[k].points)),
+                high = Math.max(s.percentage, s.complement);
               return (
                 <article key={axis} data-eight-values-axis={axis}>
                   <small>
@@ -161,37 +160,40 @@ export function Report({
                     <div style={{ width: s.percentage + "%", background: colors[k] }} />
                   </div>
                   <div style={{ textAlign: "center", fontSize: 14 }}>50% · {t("中点", "中點", "Midpoint")}</div>
-                  <p>{notes[k]}</p>
+                  <strong className="vSignal">
+                    {net === 0 ? t("两端持平", "兩端持平", "Even") : text.poles[k][net > 0 ? 0 : 1]} {high.toFixed(1)}%
+                    · {band(text.lang, high)}
+                  </strong>
+                  <p>{explain(text.lang, text.poles[k], pos, neg)}</p>
                   <b>
                     {t("净分", "淨分", "Net")}　{pos} − {pos - s.sum} = {signed(s.sum)}　·　M = {s.maximum}
                   </b>
-                  {lead ? (
-                    [lead, other].map(
-                      (r, n) =>
-                        r && (
-                          <div className="vWitness" key={r.i}>
-                            <small>
-                              {n
-                                ? t("反向贡献", "反向貢獻", "Counterweight")
-                                : t("绝对贡献最大的一题", "絕對貢獻最大的一題", "One of the largest effects")}{" "}
-                              · #{r.i + 1}
-                            </small>
-                            <p>{r.prompt}</p>
-                            <button onClick={() => edit(r.i)}>
-                              {r.choice}　{signed(r.parts[k].points)}　{t("改答", "修改", "Edit")} →
-                            </button>
-                          </div>
-                        ),
-                    )
-                  ) : (
-                    <p>
-                      {t(
-                        "这一轴的题全部选了中间项。",
-                        "這一軸的題目都選了中間選項。",
-                        "All contributing answers were neutral.",
-                      )}
-                    </p>
-                  )}
+                  {indices.map((idx, n) => {
+                    const r = affected[idx],
+                      end = text.poles[k][r.parts[k].points > 0 ? 0 : 1];
+                    return (
+                      <div className="vWitness" key={r.i}>
+                        <small>
+                          {net !== 0 && n === 1
+                            ? t(
+                                "反向拉向" + end + "较多的一题",
+                                "反向拉往" + end + "較多的一題",
+                                "Strongest counterweight toward " + end,
+                              )
+                            : t(
+                                "推向" + end + "最多的一题",
+                                "推向" + end + "最多的一題",
+                                "Largest push toward " + end,
+                              )}{" "}
+                          · #{r.i + 1}
+                        </small>
+                        <p>{r.prompt}</p>
+                        <button onClick={() => edit(r.i)}>
+                          {r.choice}　{signed(r.parts[k].points)}　{t("改答", "修改", "Edit")} →
+                        </button>
+                      </div>
+                    );
+                  })}
                 </article>
               );
             })}
@@ -233,7 +235,26 @@ export function Report({
             </details>
           ))}
         </section>
-        {guides}
+        <section id="vRead">
+          <h2>{t("八个端点的完整解读", "八個端點的完整解讀", "All eight reading guides")}</h2>
+          {axes.flatMap(({ axis, positive, negative }, k) =>
+            [positive, negative].map((pole, j) => {
+              const value = scores[axis][j ? "complement" : "percentage"];
+              return (
+                <details key={pole}>
+                  <summary>
+                    {text.poles[k][j]}　{value.toFixed(1)}%{" "}
+                    {value > 50 && <span className="vSignal">{t("本轴较高端", "本軸較高端", "Higher share")}</span>}
+                  </summary>
+                  {Array.isArray(guides) && guides[k * 2 + j]}
+                </details>
+              );
+            }),
+          )}
+        </section>
+        <a href={base + "#roles"} target="_blank" rel="noopener noreferrer">
+          {t("浏览全部 58 种结果昵称", "瀏覽全部 58 種結果暱稱", "Explore all 58 profiles")} →
+        </a>
         <div className="vFoot">
           <button className="vBtn" onClick={restart}>
             {t("清空并重测", "清除並重測", "Clear and retake")}
@@ -242,7 +263,7 @@ export function Report({
             {t("返回测试介绍", "回到測驗介紹", "Back to overview")}
           </a>
           <a href={base.replace("8-values-political", "political-coordinates")}>
-            {t("试试政治坐标测试", "試試政治座標測試", "Try Political Coordinates")} →
+            {t("试试政治坐标测试", "試試政治羅盤測驗", "Try Political Coordinates")} →
           </a>
         </div>
       </div>
@@ -254,7 +275,7 @@ export function Report({
           </button>
         </div>
         <div className="vGrid">
-          <Poster text={text} tall={tall} scores={publicScores ? scores : undefined} />
+          <Poster text={text} tall={tall} invite={invite} scores={publicScores ? scores : undefined} />
           <div>
             <div className="vOptions">
               <button aria-pressed={!publicScores} onClick={() => show(false)}>
@@ -271,6 +292,22 @@ export function Report({
                 </button>
               ))}
             </div>
+            {!publicScores && (
+              <div className="vOptions">
+                {[43, 34, 0].map((i, j) => (
+                  <button key={i} aria-pressed={i === invite} onClick={() => setInvite(i)}>
+                    #{i + 1}{" "}
+                    {
+                      [
+                        t("科技", "科技", "Technology"),
+                        t("监控", "監控", "Surveillance"),
+                        t("企业与政府", "企業與政府", "Business and government"),
+                      ][j]
+                    }
+                  </button>
+                ))}
+              </div>
+            )}
             <p>
               {publicScores
                 ? t(

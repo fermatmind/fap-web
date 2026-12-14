@@ -91,7 +91,7 @@ describe("T176 pinned MIT 8values70 adaptation", () => {
     try {
       for (const locale of ["en", "zh"] as const) {
         const path = `/${locale}/tests/explore/8-values-political`, props = { params: Promise.resolve({ locale, slug: quiz.slug }) }, html = renderToStaticMarkup(await entry.default(props)), meta = await entry.generateMetadata(props), dom = document.createElement("div"); dom.innerHTML = html;
-        expect(meta.title).toEqual({ absolute: locale === "en" ? "Free 8values Test | Political Values Quiz – FermatMind" : "8values 中文测试｜免费 70 题政治倾向与价值观测试 - 费马测试" }); expect(meta.alternates?.canonical).toBe(`https://fermatmind.com${path}`);
+        expect(meta.title).toEqual({ absolute: locale === "en" ? "Free 8values Test: Political Values & Ideology | FermatMind" : "8values 中文测试｜免费 70 题政治倾向与意识形态测试 - 费马测试" }); expect(meta.alternates?.canonical).toBe(`https://fermatmind.com${path}`);
         expect(dom.textContent).toContain(reference.license); expect(dom.textContent).toContain(quiz.instructions![locale]);
         for (const section of quiz.guide.slice(0, 3)) expect(dom.querySelector("[aria-labelledby=questionnaire-method]")?.textContent).toContain(section.paragraphs[0][locale]);
         expect(renderToStaticMarkup(<MoreTests locale={locale} />)).toContain(`href="${path}"`);

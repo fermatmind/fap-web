@@ -30,11 +30,13 @@ export function Poster({
   scores,
   tall = false,
   demo = false,
+  invite = 43,
 }: {
   text: FormText;
   scores?: Scores;
   tall?: boolean;
   demo?: boolean;
+  invite?: number;
 }) {
   const key = "v" + useId().replace(/[^a-zA-Z0-9]/g, ""),
     t = copy(text.lang),
@@ -45,6 +47,33 @@ export function Poster({
     name: t("换你来选", "換你來選", "Your turn"),
     line: t("邀请你回答 70 道题", "邀請你回答 70 道題", "Try all 70 questions"),
   };
+  const label =
+    role && scores
+      ? role.leaders.length > 2
+        ? t("多轴并列", "多軸並列", "Tied axes")
+        : role.leaders
+            .map(
+              ({ index, side }) =>
+                text.poles[index][side] +
+                " " +
+                scores[axes[index].axis][side ? "complement" : "percentage"].toFixed(1) +
+                "%",
+            )
+            .join(" · ") || "4 × 50.0%"
+      : "";
+  const lines: string[] = [];
+  if (!scores) {
+    const prompt = text.prompts[invite];
+    let row = "";
+    for (const word of en ? prompt.split(" ") : Array.from(prompt)) {
+      const next = row + (row && en ? " " : "") + word;
+      if (next.length > (en ? 27 : 14)) {
+        lines.push(row);
+        row = word;
+      } else row = next;
+    }
+    lines.push(row);
+  }
   const h = tall ? 1066.6667 : 800,
     dy = h - 800;
   const title = t("8values 政治价值观测试", "8values 政治價值觀測驗", "8values Political Test");
@@ -130,15 +159,23 @@ export function Poster({
         )}
       </g>
       <g transform={"translate(0 " + dy * 0.2 + ")"}>
-        <text x="34" y="71" fontSize="21" fill={gold}>
+        <text x="34" y="51" fontSize="21" fill={gold}>
           {title}
         </text>
-        <text x="32" y="151" fontSize={en ? Math.min(39, Math.floor(510 / name.length)) : 54} fontWeight="800">
+        <text x="32" y="116" fontSize={en ? Math.min(39, Math.floor(510 / name.length)) : 54} fontWeight="800">
           {name}
         </text>
+        {label && (
+          <g>
+            <rect x="32" y="140" width="305" height="42" rx="13" fill="#0b203b" />
+            <text x="44" y="168" fill={gold} fontSize={en ? 17 : 19}>
+              {label}
+            </text>
+          </g>
+        )}
         <text
           x="35"
-          y="208"
+          y="222"
           fontSize={en ? Math.min(20, Math.floor(575 / line.length)) : Math.min(23, Math.floor(320 / line.length))}
           fill="#dce9fa"
         >
@@ -175,18 +212,16 @@ export function Poster({
       ) : (
         <g transform={"translate(0 " + dy * 0.55 + ")"}>
           <rect x="28" y="265" width="544" height="345" rx="20" fill="#07172f" />
-          {(en
-            ? ["Who should fund research?", "Should public funds or markets", "play the larger role?"]
-            : text.lang === "zh"
-              ? ["研究经费该由谁来出？", "你更看好公共资金，", "还是市场投入？"]
-              : ["研究經費該由誰來出？", "你更看好公共資金，", "還是市場投入？"]
-          ).map((s, j) => (
-            <text key={j} x="55" y={348 + j * 56} fontSize={j ? 27 : 31} fill={j ? "#e0ecff" : gold}>
+          <text x="55" y="322" fontSize="22" fill={gold}>
+            #{invite + 1} · {t("你同意吗？", "你同意嗎？", "Do you agree?")}
+          </text>
+          {lines.map((s, j) => (
+            <text key={j} x="55" y={380 + j * 43} fontSize={en ? 26 : 30}>
               {s}
             </text>
           ))}
-          <text x="55" y="552" fontSize="21">
-            {t("答完再比，哪一轴最接近？", "答完再比，哪一軸最接近？", "Which of our four axes will be closest?")}
+          <text x="55" y="572" fontSize="21">
+            {t("猜猜看，咱俩哪一轴差得最多？", "猜猜看，我們哪一軸差最多？", "Which axis will we differ on most?")}
           </text>
         </g>
       )}
@@ -202,7 +237,7 @@ export function Poster({
           fermatmind.com
         </text>
         <text x="562" y="753" fontSize="16" fill="#ccdbee" textAnchor="end">
-          {t("仅供娱乐", "僅供娛樂", "For fun")}
+          {t("70 题四轴图鉴", "70 題四軸圖鑑", "70-item profile")}
         </text>
       </g>
     </svg>

@@ -571,3 +571,28 @@
     width: 25%;
   }
 }
+.vPage .vSignal {
+  display: inline-block;
+  background: #e2f4f2;
+  color: #105451;
+  font-size: 15px;
+  padding: 5px 12px;
+  border-radius: 10px;
+}
+.vConcept {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.vPage .vChart:has(th:nth-child(2):last-child) th:first-child {
+  width: 50%;
+}
+@media (max-width: 790px) {
+  .vConcept {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+  .vConcept article {
+    margin: 4px 0;
+  }
+}

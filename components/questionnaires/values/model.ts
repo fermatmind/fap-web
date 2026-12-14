@@ -72,7 +72,7 @@ export function cardCopy(lang: Language, scores: Scores) {
 }
 export function nicknameRule(lang: Language) {
   return copy(lang)(
-    "昵称只看本次答卷。按图上各轴离 50% 的距离排序，取领先的一端。第二名唯一且离中点至少 5 个百分点时，再加入第二个方向。第一名并列为「多线程玩家」，四轴都是 50% 为「宇宙平衡师」。",
+    "昵称只看本次答卷。按图上各轴离 50% 的距离排序，取领先的一端。第二名唯一且离中点至少 5 个百分点时，再加入第二个方向。第一名并列为“多线程玩家”，四轴都是 50% 为“宇宙平衡师”。",
     "暱稱只看這次作答。依圖上各軸與 50% 的距離排序，取領先的一端。第二名只有一軸且離中點至少 5 個百分點時，再加入第二個方向。第一名並列為「多工玩家」，四軸都是 50% 為「宇宙平衡師」。",
     "Each nickname reflects this run. Rank the four displayed scores by distance from 50%. Use the leading side of the first axis. Add the runner-up only if it is unique and at least five percentage points from 50%. A tie for first gives Multitasker. Four midpoints give Cosmic Balance.",
   );
@@ -101,4 +101,84 @@ export function axisNotes(lang: Language) {
       "Which changes are worth trying, and which customs matter to you? Welcoming technology and valuing family traditions can offset each other in the total.",
     ),
   ];
+}
+
+export function axisSummary(values: number[]) {
+  const pos = values.reduce((s, v) => s + Math.max(v, 0), 0);
+  const neg = values.reduce((s, v) => s + Math.max(-v, 0), 0);
+  const net = pos - neg;
+  const strongest = (dir: number) =>
+    values.reduce((best, v, i) => (dir * v > (best < 0 ? 0 : dir * values[best]) ? i : best), -1);
+  const dir = net < 0 ? -1 : 1;
+  return { pos, neg, net, indices: [strongest(dir), strongest(-dir)].filter((i) => i >= 0) };
+}
+export function band(lang: Language, high: number) {
+  const t = copy(lang);
+  return high <= 60
+    ? t("接近中点", "接近中點", "Near the midpoint")
+    : high <= 75
+      ? t("偏向一端", "偏向一端", "A lean")
+      : high <= 90
+        ? t("偏向较明显", "偏向較明顯", "A clear lean")
+        : t("接近端点", "接近端點", "Near an endpoint");
+}
+export function explain(lang: Language, [left, right]: string[], pos: number, neg: number) {
+  const t = copy(lang);
+  if (!pos && !neg)
+    return t(
+      "这一轴的相关题都选了中间项，没有加减分。",
+      "這一軸的相關題目都選了中間選項，沒有加減分。",
+      "Every relevant answer was neutral. No points moved this axis.",
+    );
+  if (pos === neg)
+    return t(
+      "两端各有 " + pos + " 分，恰好抵消。可以对照下面两题，看看你在哪些情境下做了不同取舍。",
+      "兩端各有 " + pos + " 分，剛好抵銷。對照下方兩題，看看你在哪些情境下做了不同選擇。",
+      "Each side gained " + pos + " points. The answers below show how opposing choices can balance out.",
+    );
+  const first = pos > neg ? left : right,
+    second = pos > neg ? right : left,
+    a = Math.max(pos, neg),
+    b = Math.min(pos, neg);
+  return !b
+    ? t(
+        "所有非零分都推向" + first + "，共 " + a + " 分。没有题目把分数拉向" + second + "。",
+        "所有非零分數都偏向" + first + "，共 " + a + " 分。沒有題目將分數拉向" + second + "。",
+        "All " + a + " points went toward " + first + ". No answer added points toward " + second + ".",
+      )
+    : t(
+        "推向" +
+          first +
+          "的 " +
+          a +
+          " 分中，有 " +
+          b +
+          " 分被偏向" +
+          second +
+          "的回答抵消。两边相差 " +
+          (a - b) +
+          " 分。",
+        "偏向" +
+          first +
+          "的 " +
+          a +
+          " 分中，有 " +
+          b +
+          " 分被偏向" +
+          second +
+          "的答案抵銷。兩端相差 " +
+          (a - b) +
+          " 分。",
+        "Your answers added " +
+          a +
+          " points toward " +
+          first +
+          " and " +
+          b +
+          " toward " +
+          second +
+          ". That leaves a difference of " +
+          (a - b) +
+          " points.",
+      );
 }

@@ -1,5 +1,5 @@
 import { Gallery } from "./Gallery";
-import { Spectrum, Bands, Compare } from "./Sections";
+import { Chart, Pair, Spectrum, Bands, Compare } from "./Sections";
 import { guideSections } from "./Guides";
 import { notFound } from "next/navigation";
 import { CANONICAL_SITE_URL as origin } from "@/lib/site";
@@ -29,15 +29,15 @@ function prepare(locale: string) {
     path = entry(lang),
     url = origin + path;
   const title = t(
-    "8values 中文测试｜免费 70 题政治倾向与价值观测试 - 费马测试",
-    "8values 繁體中文測驗｜免費 70 題政治傾向與價值觀測試 - 費馬測試",
-    "Free 8values Test | Political Values Quiz – FermatMind",
+    "8values 中文测试｜免费 70 题政治倾向与意识形态测试 - 费马测试",
+    "8values 繁體中文測驗｜免費 70 題政治傾向與意識形態測試 - 費馬測試",
+    "Free 8values Test: Political Values & Ideology | FermatMind",
   );
   const name = t("8values 中文测试", "8values 繁體中文測驗", "8values Political Test");
   const description = t(
-    "免注册完成 8values 中文版 70 道政治倾向测试题，免费查看经济、外交、公民、社会四轴百分比、58 种结果昵称和逐题得分。了解政治光谱与意识形态的区别。",
-    "免註冊完成 8values 中文版政治傾向測驗。回答 70 題，免費查看經濟、外交、公民與社會四軸百分比、58 種結果暱稱及逐題分析，認識政治光譜與意識形態的差異。",
-    "Take the free 70-question 8values quiz in about 15 minutes. Explore your political values across four axes, discover one of 58 profiles and see how each answer affects your scores.",
+    "免注册体验 8values 中文版政治倾向测试。回答 70 题，免费查看四轴百分比、结果昵称与逐题计分，了解政治光谱与意识形态的区别。",
+    "免註冊完成 8values 繁體中文版政治傾向測驗。回答 70 題，免費查看四軸百分比、結果暱稱與逐題計分，認識政治光譜與意識形態的差異。",
+    "Take the free 70-question 8values quiz. Explore your political beliefs across four axes, discover one of 58 profiles and see how each answer shapes your scores.",
   );
   return { lang, t, path, url, title, name, description } as const;
 }
@@ -69,7 +69,22 @@ export async function valuesPage(locale: string, take: boolean) {
   if (!bank) notFound();
   const text: FormText = {
     lang,
-    prompts: bank.questions.map((q) => q.prompt[l]),
+    prompts: bank.questions.map((q, i) =>
+      lang === "zh-TW"
+        ? ((
+            {
+              5: "研究由公共資金資助，比交由市場決定更有益於大眾。",
+              8: "最好取消社會福利計畫，改由民間慈善機構承擔。",
+              12: "政府干預會對經濟造成威脅。",
+              18: "我支持歐盟這樣的區域聯盟。",
+              26: "研究應透過跨國合作進行。",
+              42: "民主不只是一種決策程序。",
+              55: "使用毒品應當合法化或除罪化。",
+              62: "我支持單一支付者的全民醫療制度。",
+            } as Record<number, string>
+          )[i + 1] ?? q.prompt.zh)
+        : q.prompt[l],
+    ),
     labels: bank.questions[0].options.map((o) => o.label[l]),
     titles: axes.map((a) => bank.directions.find((d) => d.id === a.axis)!.title[l]),
     poles: axes.map((a) => [a.positive, a.negative].map((id) => bank.profiles.find((p) => p.id === id)!.title[l])),
@@ -77,25 +92,20 @@ export async function valuesPage(locale: string, take: boolean) {
   if (take)
     return (
       <Quiz text={text}>
-        <section id="vRead">
-          <h2>{t("八个端点的完整解读", "八個端點的完整解讀", "All eight reading guides")}</h2>
-          {bank.profiles.map((profile) => {
-            const reader = guideSections(lang, profile.id);
-            return (
-              <details key={profile.id}>
-                <summary>{profile.title[l]}</summary>
-                {reader.map((s) => (
-                  <div key={s.title}>
-                    <h3>{s.title}</h3>
-                    {s.body.map((p, i) => (
-                      <p key={i}>{p}</p>
-                    ))}
-                  </div>
-                ))}
-              </details>
-            );
-          })}
-        </section>
+        {axes
+          .flatMap((a) => [a.positive, a.negative])
+          .map((id) => (
+            <div key={id}>
+              {guideSections(lang, id).map((s) => (
+                <div key={s.title}>
+                  <h3>{s.title}</h3>
+                  {s.body.map((p, i) => (
+                    <p key={i}>{p}</p>
+                  ))}
+                </div>
+              ))}
+            </div>
+          ))}
       </Quiz>
     );
   const faq = [
@@ -187,16 +197,20 @@ export async function valuesPage(locale: string, take: boolean) {
       "What does the 8values Political Values Test measure?",
     ),
     t(
-      "政治意识形态、政治光谱和政治立场有什么区别？",
-      "政治意識形態、政治光譜與政治立場有何不同？",
+      "政治意识形态测试和政治光谱测试能说明我的立场吗？",
+      "政治意識形態測驗和政治光譜測驗能看出我的立場嗎？",
       "How does a political ideology test differ from a political spectrum test?",
     ),
     t("四条轴、八个端点怎么看？", "四條軸、八個端點怎麼看？", "How do I read the eight values?"),
-    t("60%、75%、90% 分别表示什么？", "60%、75%、90% 各代表什麼？", "What do 60%, 75% and 90% mean?"),
     t(
-      "为什么一道关税题会改变两条轴？",
-      "為什麼一題關稅問題會改變兩條軸？",
-      "Why does one tariff question move two scores?",
+      "60%、75%、90% 分别表示什么？",
+      "60%、75%、90% 各代表什麼？",
+      "How do I read 8values results at 60%, 75% and 90%?",
+    ),
+    t(
+      "为什么一道题会同时改变多条轴？",
+      "為什麼一道題會同時改變多條軸？",
+      "Why can one question move multiple axes?",
     ),
     t("70 道题怎样换算成百分比？", "70 題如何換算成百分比？", "How are 70 answers converted to percentages?"),
     t("58 种结果昵称，你是哪一种？", "58 種結果暱稱，你是哪一種？", "Which of the 58 profiles fits your answers?"),
@@ -275,8 +289,8 @@ export async function valuesPage(locale: string, take: boolean) {
           "The 70 questions yield four axes, eight endpoints and one of 58 profiles. ",
         )}
         {t(
-          "8values（也写作 8 Values）把政治倾向拆成四个问题。公共资源如何分配？跨国议题由谁协商？个人选择和公共规则怎么平衡？社会改变时该保留什么？每条轴用两个互补百分比表示。",
-          "8values（也寫作 8 Values）把政治傾向拆成四個問題。公共資源如何分配？跨國議題由誰協商？個人選擇和公共規則如何平衡？社會改變時該保留什麼？每一軸用兩個互補百分比呈現。",
+          "8values 中文版（8 Values）把政治倾向拆成四个问题。公共资源如何分配？跨国议题由谁协商？个人选择和公共规则怎么平衡？社会改变时该保留什么？每条轴用两个互补百分比表示。",
+          "這份 8values 政治傾向測試把政治傾向拆成四個問題。公共資源如何分配？跨國議題由誰協商？個人選擇和公共規則如何平衡？社會改變時該保留什麼？每一軸用兩個互補百分比呈現。",
           "8values, also written as 8 Values, asks four questions about your political views. Who distributes resources? How should countries cooperate? When should collective rules limit individual choices? Which traditions should endure? Each axis divides 100% between two ends.",
         )}
       </p>
@@ -292,9 +306,9 @@ export async function valuesPage(locale: string, take: boolean) {
           {t(
             "计入一、二、三、四条轴的题数依次为",
             "計入一、二、三、四軸的題數依序為",
-            "Items scoring on one, two, three or four axes respectively",
+            "Questions affecting one, two, three or four axes, in that order",
           )}{" "}
-          34 / 29 / 4 / 3
+          · 34 / 29 / 4 / 3
         </p>
         <b>34 × 1 + 29 × 2 + 4 × 3 + 3 × 4 = 116</b>
         {axes.map(({ axis }, j) => (
@@ -317,7 +331,7 @@ export async function valuesPage(locale: string, take: boolean) {
         </p>
       </div>
     </>,
-    <Spectrum key="spectrum" lang={lang} />,
+    <Spectrum poles={text.poles} key="spectrum" lang={lang} />,
     <div key="axes" className="vGrid">
       {axes.map((a, k) => (
         <article key={a.axis}>
@@ -325,7 +339,21 @@ export async function valuesPage(locale: string, take: boolean) {
             0{k + 1}　/　{text.titles[k]}
           </small>
           <h3>{text.poles[k].join("　↔　")}</h3>
-          <p>{notes[k]}</p>
+          <p>
+            {notes[k]}{" "}
+            {
+              [
+                t("分数不能推断收入。", "分數無法推斷收入。", "This score cannot predict income."),
+                t("分数不衡量忠诚度。", "分數不衡量忠誠度。", "This score does not measure loyalty."),
+                t(
+                  "分数不代表性格是否顺从。",
+                  "分數不代表個性是否順從。",
+                  "This score cannot establish an obedient personality.",
+                ),
+                t("两端没有优劣之分。", "兩端沒有優劣之分。", "Neither side is a measure of merit."),
+              ][k]
+            }
+          </p>
           <p>
             <b>#{[8, 26, 35, 44][k]}</b>　{text.prompts[[7, 25, 34, 43][k]]}
           </p>
@@ -441,6 +469,7 @@ export async function valuesPage(locale: string, take: boolean) {
           "World Wanderer and Backpacker both lean toward Globe and Liberty. Globe leads for World Wanderer, while Liberty leads for Backpacker.",
         )}
       </p>
+      <Pair lang={lang} poles={text.poles} codes={["8V-15", "8V-27"]} order={[1, 2]} />
       <div className="vGrid vSamples">
         {[false, true].map((show) => (
           <div key={String(show)}>
@@ -507,6 +536,19 @@ export async function valuesPage(locale: string, take: boolean) {
           )}
         </p>
       </article>
+      <Chart
+        rows={[
+          [t("能看清", "可核對", "What you can check"), t("不能推断", "無法推斷", "What you cannot infer")],
+          [
+            t("本次四轴取舍", "這次的四軸偏好", "Preferences on these four axes"),
+            t("现实政治身份或投票选择", "政治身分或投票選擇", "Political identity or voting choices"),
+          ],
+          [
+            t("每题的权重和净分", "每題的權重與淨分", "Item weights and net points"),
+            t("人群排名或长期稳定性", "群體排名或長期穩定性", "Population rank or long-term stability"),
+          ],
+        ]}
+      />
       <details data-ent-boundary>
         <summary>{t("作答说明与计分细则", "作答說明與計分細節", "Instructions and scoring notes")}</summary>
         <p>{bank.instructions?.[l]}</p>
@@ -524,7 +566,7 @@ export async function valuesPage(locale: string, take: boolean) {
     </>,
     <>
       {faq.map(([q, a], i) => (
-        <details data-ent-faq key={q} open={i < 2}>
+        <details data-ent-faq key={q} open={i < 4}>
           <summary>{q}</summary>
           <p>{a}</p>
         </details>
@@ -569,9 +611,9 @@ export async function valuesPage(locale: string, take: boolean) {
               </em>
               <p>
                 {t(
-                  "研究经费靠公共资金还是市场投入？用 70 道题，看看你在资源分配、国际合作、公民自由和社会传统上的取舍。免费查看四对百分比，逐题核对每一分。",
-                  "研究經費靠公共資金還是市場投入？回答 70 題，看看你在資源分配、國際合作、公民自由與社會傳統上的取捨。免費查看四組百分比，逐題核對分數。",
-                  "Who should fund research? Explore your views on the economy, international cooperation, civil liberties and tradition in 70 questions. Get four pairs of scores and see how each answer contributed.",
+                  "科研经费靠公共资金还是市场投入？在这份 8values 中文版政治倾向测试中，用 70 道题探索你在资源分配、国际合作、公民自由和社会传统上的取舍，免费查看四组百分比与逐题计分。",
+                  "研究經費靠公共資金還是市場投入？透過這份 8values 中文版政治傾向測驗，回答 70 題，看看你在資源分配、國際合作、公民自由與社會傳統上的取捨。免費查看四組百分比，逐題核對分數。",
+                  "Where do you stand on public funding, global cooperation, civil liberties and social change? Explore your political beliefs in 70 questions and see how each answer shapes your four scores.",
                 )}
               </p>
               <div className="vOptions">

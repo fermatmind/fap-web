@@ -35,6 +35,13 @@ export function Gallery({ text }: { text: FormText }) {
         )}{" "}
         {nicknameRule(text.lang)}
       </p>
+      <p>
+        {t(
+          "世界漫游者的四轴距中点分别为全球 27.8、公民自由 19.1、进步 8.4、平等 7.7 个百分点。全球领先，公民自由单独排第二且超过 5 个百分点，因此取这两个方向。",
+          "世界漫遊者的四軸距中點依序為全球 27.8、公民自由 19.1、進步 8.4、平等 7.7 個百分點。全球領先，公民自由單獨排第二且超過 5 個百分點，因此取這兩個方向。",
+          "World Wanderer is 27.8 points from center on Globe, 19.1 on Liberty, 8.4 on Progress and 7.7 on Equality. Globe leads. Liberty finishes second without a tie and clears the five-point threshold.",
+        )}
+      </p>
       <div className="vGallery">
         <div>
           <h3>{t("主方向", "主要方向", "Leading side")}</h3>
@@ -57,6 +64,9 @@ export function Gallery({ text }: { text: FormText }) {
                   {title(r.key.split("-")[1]) ?? t("仅主方向", "僅主要方向", "Single")}
                 </button>
               ))}
+          </div>
+          <h3>{t("特殊结果", "特殊結果", "Special cases")}</h3>
+          <div className="vSwitch">
             {roles.slice(-2).map((r) => (
               <button key={r.code} aria-pressed={code === r.code} onClick={() => select(r.code)}>
                 {r.key === "tie" ? t("并列", "並列", "Tie") : t("全持平", "全部持平", "All even")}
@@ -85,6 +95,41 @@ export function Gallery({ text }: { text: FormText }) {
           <Poster demo text={text} scores={compute(examples[code as keyof typeof examples].split(""))!} />
         </div>
       </div>
+      <table className="vChart">
+        <thead>
+          <tr>
+            <th>{t("比较", "比較", "Feature")}</th>
+            <th>8values · 3971ed8</th>
+            <th>FermatMind</th>
+          </tr>
+        </thead>
+        <tbody>
+          {[
+            [t("输入", "輸入", "Input"), "70", "70"],
+            [
+              t("计分", "計分", "Scoring"),
+              t("四轴加权", "四軸加權", "Four weighted axes"),
+              t("沿用同一组权重", "沿用相同權重", "Same weights"),
+            ],
+            [
+              t("匹配方式", "配對方式", "Matching"),
+              t("寻找最接近的预设组合", "找出最接近的預設組合", "Closest preset"),
+              t("按距中点的差值排序", "依與中點的差距排序", "Rank distances from 50%"),
+            ],
+            [
+              t("输出", "結果", "Output"),
+              t("52 个意识形态标签", "52 個意識形態標籤", "52 ideology labels"),
+              t("58 种答卷昵称", "58 種作答暱稱", "58 answer profiles"),
+            ],
+          ].map(([h, a, b]) => (
+            <tr key={h}>
+              <th scope="row">{h}</th>
+              <td>{a}</td>
+              <td>{b}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
     </>
   );
 }

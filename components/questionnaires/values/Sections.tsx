@@ -1,41 +1,82 @@
-import { copy, entry, type Language } from "./model";
-export function Spectrum({ lang }: { lang: Language }) {
+import roles from "./roles.json";
+import examples from "./examples.json";
+import { axes, compute, copy, entry, type Language } from "./model";
+export function Pair({
+  lang,
+  poles,
+  codes,
+  order,
+}: {
+  lang: Language;
+  poles: string[][];
+  codes: (keyof typeof examples)[];
+  order: number[];
+}) {
+  const scores = codes.map((c) => compute(examples[c].split(""))!);
+  return (
+    <Chart
+      rows={[
+        [
+          copy(lang)("左端占比", "左端占比", "Left share"),
+          ...codes.map((c) => roles.find((r) => r.code === c)![lang][0]),
+        ],
+        ...order.map((i) => [poles[i][0], ...scores.map((s) => s[axes[i].axis].percentage.toFixed(1) + "%")]),
+      ]}
+    />
+  );
+}
+export function Spectrum({ lang, poles }: { lang: Language; poles: string[][] }) {
   const t = copy(lang);
   return (
     <>
+      <div className="vConcept">
+        {[
+          [
+            t("政治立场", "政治立場", "Political position"),
+            t(
+              "你对一项具体提议怎么看？例如，是否应由公共资金资助研究？",
+              "你對一項提議有什麼看法？例如，研究應由公共資金資助嗎？",
+              "Your view on a proposal. Would you favor public funding for research?",
+            ),
+          ],
+          [
+            t("政治光谱", "政治光譜", "Political spectrum"),
+            t(
+              "按同一标准排列不同立场。单看经济左右，会漏掉外交、公民自由与社会传统上的差异。",
+              "依同一標準排列不同立場。只看經濟左右，容易忽略外交、公民自由與社會傳統上的差異。",
+              "A scale places different views in relation to each other. An economic left–right line leaves out views on cooperation, civil liberties and tradition.",
+            ),
+          ],
+          [
+            t("政治意识形态", "政治意識形態", "Political ideology"),
+            t(
+              "把多个主张联系起来的一套原则。即使两人都赞成公共资助，一人可能重视机会平等，另一人看重长期回报。",
+              "串起多項主張的一套原則。兩人都贊成公共資助，可能一人重視機會平等，另一人看重長期效益。",
+              "A set of principles connecting several views. Two people might favor public funding for different reasons, such as equal access or long-term benefits.",
+            ),
+          ],
+        ].map(([h, p]) => (
+          <article key={h}>
+            <h3>{h}</h3>
+            <p>{p}</p>
+          </article>
+        ))}
+      </div>
+      <h3>
+        {t("经济得分相同，其他立场也一样吗？", "經濟分數相同，其他立場也一樣嗎？", "Where do I stand politically?")}
+      </h3>
       <p>
         {t(
-          "政治立场是你对具体议题的看法。政治光谱把这些看法按某个维度排列。政治意识形态则是一套彼此关联的主张，往往还涉及你为什么这样选择。",
-          "政治立場是你對個別議題的看法。政治光譜依特定面向排列不同主張。政治意識形態則是一套彼此關聯的觀點，還牽涉你做選擇的理由。",
-          "Your political views include positions on specific issues. A political spectrum arranges positions along a dimension. A political ideology connects views through broader principles and reasons.",
+          "这两份示例答卷的平等端都是 44.2%，另外三轴却分别落在中点两侧。只看经济上偏左还是偏右，无法判断一个人在其他议题上偏向自由派还是保守派。",
+          "這兩份範例的平等端同為 44.2%，另外三軸卻分別落在中點兩側。光看經濟立場偏左或偏右，無法判斷一個人在其他議題上偏向自由派還是保守派。",
+          "Both sample ballots score 44.2% on Equality. Their other three scores fall on opposite sides of 50%. Economic alignment alone cannot tell you whether someone is liberal or conservative on other issues.",
         )}
       </p>
-      <div className="vGrid">
-        <article>
-          <h3>{t("经济上偏左还是偏右？", "經濟上偏左還是偏右？", "Economically left or right?")}</h3>
-          <p>
-            {t(
-              "在这套题里，经济左侧偏向公共供给与再分配，右侧偏向市场配置。两个人都支持公共教育，也可能在税收问题上意见相反。",
-              "在這套題目中，經濟左側較重視公共服務與重分配，右側較重視市場機制。兩個人都支持公共教育，對稅制卻可能有不同看法。",
-              "The economic left here favors public provision and redistribution. The right favors market allocation. Two people can support public education but disagree over taxes.",
-            )}
-          </p>
-        </article>
-        <article>
-          <h3>{t("能分出自由派和保守派吗？", "能分出自由派和保守派嗎？", "Liberal or conservative?")}</h3>
-          <p>
-            {t(
-              "即使经济轴同为平等 60%，一人可能赞成跨国联合研究，另一人更愿意各自安排。把 8values 当作政治意识形态测试时，先看四轴组合，别拿一个数字给自己定性。",
-              "即使經濟軸都是平等 60%，一人可能贊成跨國合作研究，另一人偏好各自規劃。想用政治意識形態測驗認識自己，可以先看四軸組合，單一分數無法判定政治身分。",
-              "Two people at 60% Equality may disagree about international research. An ideology quiz might suggest a label. These four scores let you see where your views diverge without assigning a political identity.",
-            )}
-          </p>
-        </article>
-      </div>
+      <Pair lang={lang} poles={poles} codes={["8V-41", "8V-48"]} order={[0, 1, 2, 3]} />
     </>
   );
 }
-function Chart({ rows }: { rows: string[][] }) {
+export function Chart({ rows }: { rows: string[][] }) {
   const [head, ...rest] = rows;
   return (
     <table className="vChart">
@@ -93,7 +134,7 @@ export function Bands({ lang }: { lang: Language }) {
         <a href="https://github.com/8values/8values.github.io/blob/3971ed8bc0c3dda18f9b001013327f382343b74f/results.html">
           {t("原版分界", "原版分界", "Original cutoffs")} ↗
         </a>{" "}
-        · 10 / 25 / 40 / 60 / 75 / 90%。
+        · 10 / 25 / 40 / 60 / 75 / 90%{lang === "en" ? ". " : "。"}
         {t(
           "这里把左右对称的区间合并。60%、75%、90% 都归入更靠近中点的一档。这是读图提示，昵称另按距中点的百分点计算。",
           "這裡合併左右對稱的區間。60%、75%、90% 都歸入較靠近中點的一級。這是讀圖提示，暱稱另按離中點的百分點計算。",
@@ -174,6 +215,33 @@ export function Compare({ lang }: { lang: Language }) {
               "原版提供四轴和最接近的意识形态标签。费马保留固定版本的权重，另提供逐题核对与昵称。",
               "原版提供四軸及最接近的意識形態標籤。費馬保留固定版本的權重，另提供逐題核對與暱稱。",
               "The original gives four axes and a closest ideology. Here you can review each contribution and explore a nickname.",
+            ),
+          ],
+          [
+            "The Political Compass",
+            "https://www.politicalcompass.org/analysis2",
+            t(
+              "经济左右与社会自由或权威构成两轴。想单独看跨国合作与社会传统，可对照 8values 的外交轴和社会轴。",
+              "經濟左右與社會自由或權威構成兩軸。想分開看跨國合作與社會傳統，可對照 8values 的外交軸和社會軸。",
+              "This compass plots economic and social views on two axes. As an alternative, 8values gives international cooperation and cultural change separate scores.",
+            ),
+          ],
+          [
+            "IDRlabs Political Spectrum Test",
+            "https://www.idrlabs.com/political-spectrum/test.php",
+            t(
+              "用 26 条陈述呈现经济、国家与全球取向、自由与权威三轴。",
+              "用 26 道陳述呈現經濟、國家與全球取向、自由與權威三軸。",
+              "Its 26 statements cover economics, nationalism versus globalism and liberty versus authority.",
+            ),
+          ],
+          [
+            "PolitiScales",
+            "https://politiscales.party/",
+            t(
+              "用多组相对立的政治主张描述观点。比较前先看每组主张的定义，分数无法直接换算。",
+              "透過多組相對的政治主張描述觀點。比較前先看各組定義，分數無法直接換算。",
+              "Compares opposing political positions across multiple scales. Check each scale’s definitions before comparing results.",
             ),
           ],
           [

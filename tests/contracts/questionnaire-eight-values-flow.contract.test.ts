@@ -110,3 +110,27 @@ it("reproduces all gallery roles from complete sample ballots", () => {
     for (const lang of ["zh", "zh-TW", "en"] as const) expect(cardCopy(lang, scores).code).toBe(code);
   }
 });
+import { axisSummary, band } from "@/components/questionnaires/values/model";
+it("selects the largest contribution on the net side first and distinguishes cancellation from neutrality", () => {
+  expect(axisSummary([-10, 6, 6]).indices).toEqual([1, 0]);
+  expect(axisSummary([10, -6, -6]).indices).toEqual([1, 0]);
+  expect(axisSummary([-10, 10]).indices).toEqual([1, 0]);
+  expect(axisSummary([0, 0]).indices).toEqual([]);
+  expect(axisSummary([0, -5, -10]).indices).toEqual([2]);
+  const vectors = sampleChoices().map((choice, i) => contributions(i, choice));
+  for (const [j, expected] of [
+    [2, [18, 6]],
+    [3, [56, 54]],
+  ] as const)
+    expect(axisSummary(vectors.map((row) => row[j].points)).indices.map((i) => i + 1)).toEqual(expected);
+  expect([50, 60, 60.1, 75, 75.1, 90, 90.1, 100].map((n) => band("zh", n))).toEqual([
+    "接近中点",
+    "接近中点",
+    "偏向一端",
+    "偏向一端",
+    "偏向较明显",
+    "偏向较明显",
+    "接近端点",
+    "接近端点",
+  ]);
+});
