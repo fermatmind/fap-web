@@ -520,3 +520,18 @@ it("binds staging six-language receipts", () => {
     ar: [430, 987],
   });
 });
+
+it("binds production six-language receipts", () => {
+  const pins = environmentPins(
+    "https://fermatmind.com",
+    "https://api.fermatmind.com",
+  );
+  expect(pins).toMatchObject({
+    ja: [898, 2682],
+    ko: [899, 2683],
+    th: [900, 2684],
+    vi: [901, 2685],
+    ru: [902, 2686],
+    ar: [903, 2687],
+  });
+});
