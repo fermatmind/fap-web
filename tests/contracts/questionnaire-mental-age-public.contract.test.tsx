@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it, vi } from "vitest";
 import { renderToStaticMarkup } from "react-dom/server";
-import { mentalAgeLandingCopy } from "@/lib/questionnaires/mentalAgeLandingCopy";
+import { mentalMeta } from "@/components/questionnaires/mental122/metadata";
 import type { Questionnaire } from "@/lib/questionnaires/types";
 import { appendFunSitemapEntries } from "@/lib/entertainment/sitemap";
 import { MoreTests } from "@/components/entertainment/MoreTests";
@@ -17,22 +17,27 @@ describe("T010 playful mental age real public/native/SEO callers", () => {
       for (const locale of ["en", "zh"] as const) {
         const path = `/${locale}/tests/explore/mental-age`, args = { params: Promise.resolve({ locale, slug: quiz.slug }) };
         const meta = await entry.generateMetadata(args), dom = document.createElement("div"); dom.innerHTML = renderToStaticMarkup(await entry.default(args));
-        const landing = mentalAgeLandingCopy[locale];
-        expect(dom.querySelector("h1")?.textContent).toBe(landing.title); expect(meta.title).toEqual({ absolute: landing.metaTitle }); expect(meta.description).toBe(landing.description);
-        expect(meta.alternates?.canonical).toBe(`https://fermatmind.com${path}`); expect(dom.textContent).toContain(quiz.instructions![locale]);
-        for (const section of quiz.guide) for (const text of section.paragraphs) {
-          expect(dom.textContent).toContain(text[locale]);
-          expect(dom.textContent?.split(text[locale])).toHaveLength(2);
-        }
+        const landing = mentalMeta(locale);
+        expect(dom.querySelector("h1")?.textContent).toBe(locale === "en" ? "Free Mental Age Test" : "免费心理年龄测试"); expect(meta.title).toEqual({ absolute: landing.metaTitle }); expect(meta.description).toBe(landing.description);
+        expect(meta.alternates?.canonical).toBe(`https://fermatmind.com${path}`);
+        expect(dom.querySelector(".lead .go")?.getAttribute("href")).toBe(path + "/take");
+        expect(dom.querySelectorAll(".switch button")).toHaveLength(4);
+        expect(dom.querySelectorAll(".choices button")).toHaveLength(5);
+        expect(dom.querySelector(".atlas")?.getAttribute("href")).toBe("#cards1");
+        expect(dom.querySelectorAll(".bands tbody tr")).toHaveLength(5);
+        expect(dom.querySelectorAll(".alternatives tbody tr")).toHaveLength(5);
         expect(renderToStaticMarkup(<MoreTests locale={locale} />)).toContain(`href="${path}"`);
         expect(maps.filter(e => e.loc === `https://fermatmind.com${path}`)).toHaveLength(1); pages++;
         for (const profile of quiz.profiles) {
           const publicPath = `${path}/results/${profile.id}`, props = { params: Promise.resolve({ locale, slug: quiz.slug, profile: profile.id }) };
           const m = await guide.generateMetadata(props); dom.innerHTML = renderToStaticMarkup(await guide.default(props));
-          expect(dom.querySelector("h1")?.textContent).toBe(profile.title[locale]); expect(m.title).toBe(profile.seo!.title[locale]); expect(m.description).toBe(profile.seo!.description[locale]);
+          expect(dom.querySelector("h1")?.textContent).toBe(profile.title[locale]); expect(m.title).toBe(profile.seo!.title[locale]); expect(m.description).toMatch(/0–120.*1–122/);
           expect(m.alternates?.canonical).toBe(`https://fermatmind.com${publicPath}`);
           expect(m.alternates?.languages).toMatchObject({ en: `https://fermatmind.com/en/tests/explore/mental-age/results/${profile.id}`, "zh-CN": `https://fermatmind.com/zh/tests/explore/mental-age/results/${profile.id}`, "x-default": `https://fermatmind.com/en/tests/explore/mental-age/results/${profile.id}` });
-          for (const s of profile.sections) for (const p of s.paragraphs) expect(dom.querySelector(`#report-${s.id}`)?.textContent).toContain(p[locale]);
+          for (const s of profile.sections) expect(dom.querySelector(`#report-${s.id} p`)?.textContent?.length).toBeGreaterThan(25);
+          expect(dom.querySelector("#report-examples")?.textContent).toContain("(24 × 33 + 36 × 28) ÷ 30 = 60");
+          expect(dom.querySelectorAll("#calculation dt")).toHaveLength(9);
+          expect(dom.textContent).not.toMatch(/七种风格|10＋30|seven styles|10 ＋ 30|10 × 1/i);
           expect(dom.querySelector("[data-mental-age-value]")).toBeNull(); expect(dom.querySelector(`a[href='${path}#take-test']`)).not.toBeNull();
           expect(maps.filter(e => e.loc === `https://fermatmind.com${publicPath}`)).toHaveLength(1); if (locale === "en") expect(dom.textContent).not.toMatch(/\p{Script=Han}/u); pages++;
         }
