@@ -1,3 +1,5 @@
+import { expectGuideLanguages } from "./guideLanguageAssertions";
+import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { describe, expect, it, vi } from "vitest";
@@ -121,9 +123,9 @@ describe("T076 original gender-neutral Egen-Teto first-move edition", () => {
           expect(meta.title).toBe(profile.seo!.title[locale]); expect(meta.description).toBe(profile.seo!.description[locale]); expect(meta.alternates?.canonical).toBe(`https://fermatmind.com${publicPath}`);
           const combination = profile.id === "tie";
           if (combination) expect(meta.alternates?.languages).toBeUndefined();
-          else expect(meta.alternates?.languages).toMatchObject({ en: `https://fermatmind.com/en/tests/explore/egen-teto/results/${profile.id}`, "zh-CN": `https://fermatmind.com/zh/tests/explore/egen-teto/results/${profile.id}` });
+          else expectGuideLanguages(meta, { en: `https://fermatmind.com/en/tests/explore/egen-teto/results/${profile.id}`, "zh-CN": `https://fermatmind.com/zh/tests/explore/egen-teto/results/${profile.id}` });
 
-          expect(maps.some(e => e.loc === `https://fermatmind.com${publicPath}`)).toBe(!combination); expect(isMissingFunRoute(publicPath)).toBe(false);
+          expect(maps.some(e => e.loc === `https://fermatmind.com${publicPath}`)).toBe((!combination) && !isExcludedResult(publicPath)); expect(isMissingFunRoute(publicPath)).toBe(false);
           expect(dom.querySelector('[aria-label="Raw choice counts for this attempt"]')).toBeNull();
           if (locale === "en") expect(dom.textContent).not.toMatch(/\p{Script=Han}/u);
         }

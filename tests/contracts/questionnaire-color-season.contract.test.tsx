@@ -1,3 +1,5 @@
+import { expectGuideLanguages } from "./guideLanguageAssertions";
+import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { describe, expect, it, vi } from "vitest";
@@ -123,8 +125,8 @@ describe("T084 original visible seasonal-palette preferences", () => {
           expect(dom.querySelector("h1")?.textContent).toBe(profile.title[locale]); expect(dom.querySelectorAll("[data-palette-colour]")).toHaveLength(6); for (const c of profile.paletteSwatches!) { expect(dom.textContent).toContain(c.name[locale]); expect(dom.textContent).toContain(c.hex); }
           for (const section of profile.sections) { expect(dom.querySelector(`#report-${section.id} h2`)?.textContent).toBe(section.title[locale]); for (const paragraph of section.paragraphs) expect(dom.textContent).toContain(paragraph[locale]); }
           expect(meta.title).toBe(profile.seo!.title[locale]); expect(meta.description).toBe(profile.seo!.description[locale]); expect(meta.alternates?.canonical).toBe(`https://fermatmind.com${publicPath}`);
-          expect(meta.alternates?.languages).toMatchObject({ en: `https://fermatmind.com/en/tests/explore/color-season/results/${profile.id}`, "zh-CN": `https://fermatmind.com/zh/tests/explore/color-season/results/${profile.id}` });
-          expect(maps.some(e => e.loc === `https://fermatmind.com${publicPath}`)).toBe(true); expect(isMissingFunRoute(publicPath)).toBe(false);
+          expectGuideLanguages(meta, { en: `https://fermatmind.com/en/tests/explore/color-season/results/${profile.id}`, "zh-CN": `https://fermatmind.com/zh/tests/explore/color-season/results/${profile.id}` });
+          expect(maps.some(e => e.loc === `https://fermatmind.com${publicPath}`)).toBe(!isExcludedResult(publicPath)); expect(isMissingFunRoute(publicPath)).toBe(false);
           expect(rendered).not.toContain("data-archetype-count"); if (locale === "en") expect(dom.textContent).not.toMatch(/\p{Script=Han}/u);
         }
       }

@@ -1,3 +1,4 @@
+import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
@@ -132,7 +133,7 @@ describe("T088 original partner-behavior reflection", () => {
         const native = `/${locale}/tests/explore/${quiz.slug}/results/${profile.id}`, props = { params:Promise.resolve({ locale,slug:quiz.slug,profile:profile.id }) }, dom = document.createElement("div");
         dom.innerHTML = renderToStaticMarkup(await guide.default(props)); expect(dom.querySelector("h1")?.textContent).toBe(profile.title[locale]);
         for (const section of profile.sections) for (const text of section.paragraphs) expect(dom.querySelector(`#report-${section.id}`)?.textContent).toContain(text[locale]);
-        const metadata = await guide.generateMetadata(props); expect(metadata.title).toBe(profile.seo!.title[locale]); expect(metadata.description).toBe(profile.seo!.description[locale]); expect(metadata.alternates?.canonical).toBe("https://fermatmind.com"+native); expect(maps.filter(row => row.loc === "https://fermatmind.com"+native)).toHaveLength(1);
+        const metadata = await guide.generateMetadata(props); expect(metadata.title).toBe(profile.seo!.title[locale]); expect(metadata.description).toBe(profile.seo!.description[locale]); expect(metadata.alternates?.canonical).toBe("https://fermatmind.com"+native); expect(maps.filter(row => row.loc === "https://fermatmind.com"+native)).toHaveLength(!isExcludedResult(native) ? 1 : 0);
       }
     }
     for (const profile of ["fixed-type","total-trust","WHOLESOME_01","unknown"]) await expect(guide.default({params:Promise.resolve({locale:"en",slug:quiz.slug,profile})})).rejects.toThrow();

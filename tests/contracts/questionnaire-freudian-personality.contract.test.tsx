@@ -1,3 +1,5 @@
+import { expectGuideLanguages } from "./guideLanguageAssertions";
+import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import { currentStandaloneGuidePrivacy } from "@/lib/entertainment/flagship/standalone-guide-privacy";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
@@ -88,8 +90,8 @@ describe("T180 original historical-vocabulary reflection, without clinical or de
       const method = dom.querySelector('[aria-labelledby="questionnaire-insight-method"]')!; expect(method.querySelectorAll("p")).toHaveLength(3); expect(method.closest("details")).toBeNull(); for (const section of quiz.guide) expect(method.textContent).toContain(currentStandaloneGuidePrivacy(section.paragraphs[0][locale], locale));
       for (const p of quiz.profiles) {
         const publicPath = `${path}/results/${p.id}`, props = { params: Promise.resolve({ locale, slug: quiz.slug, profile: p.id }) }, html = renderToStaticMarkup(await guide.default(props)), meta = await guide.generateMetadata(props), dom = document.createElement("div"); dom.innerHTML = html;
-        expect(dom.querySelector("h1")?.textContent).toBe(p.title[locale]); for (const section of p.sections) for (const paragraph of section.paragraphs) expect(dom.textContent).toContain(paragraph[locale]); expect(meta.title).toBe(p.seo!.title[locale]); expect(meta.alternates?.canonical).toBe(`https://fermatmind.com${publicPath}`); expect(meta.alternates?.languages).toMatchObject({ en: `https://fermatmind.com/en/tests/explore/freudian-personality/results/${p.id}`, "zh-CN": `https://fermatmind.com/zh/tests/explore/freudian-personality/results/${p.id}` });
-        expect(maps.some(e => e.loc === `https://fermatmind.com${publicPath}`)).toBe(true); expect(dom.querySelector("[data-freudian-mean]")).toBeNull(); if (locale === "en") expect(dom.textContent).not.toMatch(/\p{Script=Han}/u);
+        expect(dom.querySelector("h1")?.textContent).toBe(p.title[locale]); for (const section of p.sections) for (const paragraph of section.paragraphs) expect(dom.textContent).toContain(paragraph[locale]); expect(meta.title).toBe(p.seo!.title[locale]); expect(meta.alternates?.canonical).toBe(`https://fermatmind.com${publicPath}`); expectGuideLanguages(meta, { en: `https://fermatmind.com/en/tests/explore/freudian-personality/results/${p.id}`, "zh-CN": `https://fermatmind.com/zh/tests/explore/freudian-personality/results/${p.id}` });
+        expect(maps.some(e => e.loc === `https://fermatmind.com${publicPath}`)).toBe(!isExcludedResult(publicPath)); expect(dom.querySelector("[data-freudian-mean]")).toBeNull(); if (locale === "en") expect(dom.textContent).not.toMatch(/\p{Script=Han}/u);
       }
     } } finally { vi.unstubAllEnvs(); vi.resetModules(); }
   });

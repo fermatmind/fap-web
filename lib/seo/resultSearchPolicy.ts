@@ -1,3 +1,4 @@
+import lowExposureResults from "./lowExposureResults.json";
 import type { Metadata } from "next";
 
 // Reviewed result IDs only. A new profile or locale must not inherit this decision.
@@ -111,16 +112,46 @@ for (const [slug, ids] of Object.entries(profiles)) {
   }
 }
 
+// Frozen 2026-12-14 review. Never infer exclusions from missing data or slug patterns.
+const excluded = new Set([...resultPaths].filter(path => !retained.has(path)));
+const affectedGroups = new Set<string>();
+for (const [slug, locales] of Object.entries(lowExposureResults)) {
+  for (const [locale, ids] of Object.entries(locales)) {
+    for (const id of ids) {
+      const suffix = `/tests/explore/${slug}/results/${id}`;
+      excluded.add(`/${locale}${suffix}`);
+      affectedGroups.add(suffix);
+    }
+  }
+}
+
 export function isExcludedResult(path: string): boolean {
-  return resultPaths.has(path) && !retained.has(path);
+  return excluded.has(path);
 }
 
 export function resultSearchMetadata(path: string, metadata: Metadata): Metadata {
-  if (!resultPaths.has(path)) return metadata;
-  // The three retained pages have no other indexed language peer.
+  if (excluded.has(path) || retained.has(path)) {
+    return {
+      ...metadata,
+      ...(excluded.has(path) ? { robots: { index: false, follow: true } } : {}),
+      alternates: { ...metadata.alternates, languages: undefined },
+    };
+  }
+
+  const suffix = path.replace(/^\/(en|zh|zh-TW)(?=\/)/, "");
+  if (!affectedGroups.has(suffix) || path === suffix) return metadata;
+  // Retain reciprocal links only between surviving translations. Never
+  // advertise an excluded English page as the x-default destination.
+  const languages = { ...metadata.alternates?.languages };
+  if (excluded.has(`/en${suffix}`)) {
+    delete languages.en;
+    delete languages["x-default"];
+  }
+  if (excluded.has(`/zh${suffix}`)) delete languages["zh-CN"];
+  if (excluded.has(`/zh-TW${suffix}`)) delete languages["zh-TW"];
+  const multilingual = Object.keys(languages).filter(key => key !== "x-default").length > 1;
   return {
     ...metadata,
-    ...(isExcludedResult(path) ? { robots: { index: false, follow: true } } : {}),
-    alternates: { ...metadata.alternates, languages: undefined },
+    alternates: { ...metadata.alternates, languages: multilingual ? languages : undefined },
   };
 }

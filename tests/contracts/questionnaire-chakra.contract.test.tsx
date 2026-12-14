@@ -1,3 +1,5 @@
+import { expectGuideLanguages } from "./guideLanguageAssertions";
+import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import { prepareQuestionnaireResultReadings } from "@/lib/questionnaires/result-content/readings";
 import { createHash } from "node:crypto";
 import { readFileSync, readdirSync } from "node:fs";
@@ -118,8 +120,8 @@ describe("T175 original seven-theme chakra symbolic self-reflection", () => {
       for (const profile of quiz.profiles) {
         const publicPath = `${path}/results/${profile.id}`, guideProps = { params: Promise.resolve({ locale, slug: quiz.slug, profile: profile.id }) }, rendered = renderToStaticMarkup(await guide.default(guideProps)), meta = await guide.generateMetadata(guideProps), dom = document.createElement("div"); dom.innerHTML = rendered;
         expect(dom.querySelector("h1")?.textContent).toBe(profile.title[locale]); for (const section of profile.sections) for (const paragraph of section.paragraphs) expect(dom.textContent).toContain(paragraph[locale]);
-        expect(meta.title).toBe(profile.seo!.title[locale]); expect(meta.description).toBe(profile.seo!.description[locale]); expect(meta.alternates?.canonical).toBe(`https://fermatmind.com${publicPath}`); expect(meta.alternates?.languages).toMatchObject({ en: `https://fermatmind.com/en/tests/explore/chakra/results/${profile.id}`, "zh-CN": `https://fermatmind.com/zh/tests/explore/chakra/results/${profile.id}` });
-        expect(maps.some(e => e.loc === `https://fermatmind.com${publicPath}`)).toBe(true); expect(dom.querySelector("[data-chakra-mean]")).toBeNull(); if (locale === "en") expect(dom.textContent).not.toMatch(/\p{Script=Han}/u);
+        expect(meta.title).toBe(profile.seo!.title[locale]); expect(meta.description).toBe(profile.seo!.description[locale]); expect(meta.alternates?.canonical).toBe(`https://fermatmind.com${publicPath}`); expectGuideLanguages(meta, { en: `https://fermatmind.com/en/tests/explore/chakra/results/${profile.id}`, "zh-CN": `https://fermatmind.com/zh/tests/explore/chakra/results/${profile.id}` });
+        expect(maps.some(e => e.loc === `https://fermatmind.com${publicPath}`)).toBe(!isExcludedResult(publicPath)); expect(dom.querySelector("[data-chakra-mean]")).toBeNull(); if (locale === "en") expect(dom.textContent).not.toMatch(/\p{Script=Han}/u);
       }
     } } finally { vi.unstubAllEnvs(); vi.resetModules(); }
   });

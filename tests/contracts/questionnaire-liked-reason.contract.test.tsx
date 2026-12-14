@@ -1,3 +1,4 @@
+import { expectGuideLanguages } from "./guideLanguageAssertions";
 import { describe, expect, it, vi } from "vitest";
 import { readFileSync } from "node:fs";
 import { createRequire } from "node:module";
@@ -132,7 +133,7 @@ describe("T026 LIKED_REASON complete source questionnaire", () => {
           expect(String(metadata.alternates?.canonical)).toBe(`https://fermatmind.com${path}`);
           const combination = profile.directionIds.length > 1;
           if (combination) expect(metadata.alternates?.languages).toBeUndefined();
-          else expect(metadata.alternates?.languages).toMatchObject({ en: `https://fermatmind.com${questionnaireGuidePath("en", "likable-person-test", profile.id)}`, "zh-CN": `https://fermatmind.com${questionnaireGuidePath("zh", "likable-person-test", profile.id)}` });
+          else expectGuideLanguages(metadata, { en: `https://fermatmind.com${questionnaireGuidePath("en", "likable-person-test", profile.id)}`, "zh-CN": `https://fermatmind.com${questionnaireGuidePath("zh", "likable-person-test", profile.id)}` });
 
           expect(rendered).toContain("application/ld+json");
           expect(rendered).toContain(`href="${questionnairePath(locale, "likable-person-test")}#take-test"`);

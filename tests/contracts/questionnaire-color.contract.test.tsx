@@ -1,3 +1,4 @@
+import { expectGuideLanguages } from "./guideLanguageAssertions";
 import { responseColorResultProfile } from "@/lib/questionnaires/result-content/response-color";
 import { describe, expect, it, vi } from "vitest";
 import { readFileSync } from "node:fs";
@@ -134,7 +135,7 @@ describe("T002 Color complete source questionnaire", () => {
             expect(metadata.alternates?.languages).toBeUndefined();
             expect(metadata.robots).toMatchObject({ index: false, follow: true });
           } else {
-            expect(metadata.alternates?.languages).toMatchObject({ en: `https://fermatmind.com${questionnaireGuidePath("en", "response-color", profile.id)}`, "zh-CN": `https://fermatmind.com${questionnaireGuidePath("zh", "response-color", profile.id)}` });
+            expectGuideLanguages(metadata, { en: `https://fermatmind.com${questionnaireGuidePath("en", "response-color", profile.id)}`, "zh-CN": `https://fermatmind.com${questionnaireGuidePath("zh", "response-color", profile.id)}` });
           }
           expect(rendered).toContain("application/ld+json");
           expect(rendered).toContain(`href="${questionnairePath(locale, "response-color")}#take-test"`);

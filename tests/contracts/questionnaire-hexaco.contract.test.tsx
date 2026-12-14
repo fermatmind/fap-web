@@ -1,3 +1,5 @@
+import { expectGuideLanguages } from "./guideLanguageAssertions";
+import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import { currentStandaloneGuidePrivacy } from "@/lib/entertainment/flagship/standalone-guide-privacy";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
@@ -115,8 +117,8 @@ describe("T177 full preliminary public-domain IPIP HEXACO-like 240-item edition"
         const publicPath = `${path}/results/${profile.id}`, props = { params: Promise.resolve({ locale, slug: quiz.slug, profile: profile.id }) }, html = renderToStaticMarkup(await guide.default(props)), meta = await guide.generateMetadata(props), dom = document.createElement("div"); dom.innerHTML = html;
         expect(dom.querySelector("h1")?.textContent).toBe(profile.title[locale]); for (const s of profile.sections) for (const p of s.paragraphs) expect(dom.textContent).toContain(p[locale]);
         expect(meta.title).toBe(profile.seo!.title[locale]); expect(meta.description).toBe(profile.seo!.description[locale]); expect(meta.alternates?.canonical).toBe(`https://fermatmind.com${publicPath}`);
-        expect(meta.alternates?.languages).toMatchObject({ en: `https://fermatmind.com/en/tests/explore/hexaco/results/${profile.id}`, "zh-CN": `https://fermatmind.com/zh/tests/explore/hexaco/results/${profile.id}` });
-        expect(maps.some(e => e.loc === `https://fermatmind.com${publicPath}`)).toBe(true); expect(dom.querySelector("[data-hexaco-mean]")).toBeNull(); if (locale === "en") expect(dom.textContent).not.toMatch(/\p{Script=Han}/u);
+        expectGuideLanguages(meta, { en: `https://fermatmind.com/en/tests/explore/hexaco/results/${profile.id}`, "zh-CN": `https://fermatmind.com/zh/tests/explore/hexaco/results/${profile.id}` });
+        expect(maps.some(e => e.loc === `https://fermatmind.com${publicPath}`)).toBe(!isExcludedResult(publicPath)); expect(dom.querySelector("[data-hexaco-mean]")).toBeNull(); if (locale === "en") expect(dom.textContent).not.toMatch(/\p{Script=Han}/u);
       }
     } } finally { vi.unstubAllEnvs(); vi.resetModules(); }
   });
