@@ -540,6 +540,7 @@ it("binds production six-language receipts", () => {
 
 it("server-renders a single native language menu on each equivalent page", () => {
   for (const suffix of objects) {
+    expect(languageLinks("en", suffix, [])).toBeNull();
     const html = renderToStaticMarkup(languageLinks("th", suffix, languages));
     expect(html.match(/<nav /g)).toHaveLength(1);
     expect(html).toContain('id="sins-language-menu"');
