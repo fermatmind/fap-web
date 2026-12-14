@@ -156,7 +156,7 @@ export default async function TraditionalArticlePage({ params }: RouteProps) {
   });
 
   return (
-    <ArticleEditorialLayout locale={locale} article={article} related={related} headings={headings}
+    <><ArticleEditorialLayout locale={locale} article={article} related={related} headings={headings}
       editorial={editorial.enabled} sourceChecked={editorial.sources && article.publicReview?.reviewState === "approved"}
       schema={<>
       {schemaGate.canRenderArticleJsonLd && fragments?.article
@@ -167,7 +167,7 @@ export default async function TraditionalArticlePage({ params }: RouteProps) {
         ? <JsonLd id={`article-faq-${slug}`} data={buildFAQPageJsonLd(faqItems)} /> : null}
       </>}
       navigation={<>
-      {slug===sinsSlug && peers(sinsArticle, await liveArticles()) ? languageLinks(locale,sinsArticle, await liveArticles()) : article.readerLanguageSlugs ? <ArticleLanguageNavigation article={article} /> : languages ? <nav aria-label="頁面語言" className="flex flex-wrap gap-5 text-sm">
+      {slug === sinsSlug ? null : article.readerLanguageSlugs ? <ArticleLanguageNavigation article={article} /> : languages ? <nav aria-label="頁面語言" className="flex flex-wrap gap-5 text-sm">
         {languages["zh-CN"] ? <Link href={new URL(languages["zh-CN"]).pathname} lang="zh-CN" className="min-h-11 py-2 underline">简体中文</Link> : null}
         {languages.en ? <Link href={new URL(languages.en).pathname} lang="en" className="min-h-11 py-2 underline">English</Link> : null}
       </nav> : null}
@@ -241,5 +241,6 @@ export default async function TraditionalArticlePage({ params }: RouteProps) {
         locale={locale} slug={slug} sources={editorial.enabled ? renderSimpleMarkdown(article.contentMd, { ...options, editorial: { locale, part: "academic" } }) : null} />
       <ArticleClosing key={canonical} locale={locale} url={canonical} />
     </ArticleEditorialLayout>
+    {slug === sinsSlug && languageLinks(locale, sinsArticle, await liveArticles())}</>
   );
 }

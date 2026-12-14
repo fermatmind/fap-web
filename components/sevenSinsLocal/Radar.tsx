@@ -30,7 +30,7 @@ export function Radar({
         </strong>
       </div>
       <svg
-        viewBox="-250 -120 500 240"
+        viewBox={rtl ? "-250 -142 500 284" : "-250 -120 500 240"}
         data-ent-chart-plot
         role="img"
         aria-label={[
@@ -81,7 +81,7 @@ export function Radar({
                     />
                     <text
                       x={direction * (j ? 110 : -110)}
-                      y={(i - 3) * 33}
+                      y={(i - 3) * (rtl ? 40 : 33)}
                       dominantBaseline="middle"
                       fontSize={Math.min(
                         17,
@@ -129,7 +129,14 @@ export function Radar({
             <tr key={i}>
               {tracks.map((track) => (
                 <td key={track} data-ent-chart-label>
-                  {track === "sin" && <b>{i + 1}. </b>}
+                  {track === "sin" &&
+                    (rtl ? (
+                      <b>
+                        <bdi dir="ltr">{i + 1}</bdi>{" "}
+                      </b>
+                    ) : (
+                      <b>{i + 1}. </b>
+                    ))}
                   {copy.pairs[i][track]} <b>{Math.round(row[track])}</b>
                 </td>
               ))}

@@ -654,8 +654,7 @@ export default async function QuestionnaireResultGuide({ params }: Props) {
           : undefined
     : undefined;
   const publicProfile = entertainmentGuideProfile(slug, locale, sevenSinsGuideProfile(slug, locale, profile));
-  return <main className="bg-slate-50 py-10 text-slate-950"><Container className="max-w-3xl">
-    {slug==="seven-sins-virtues-test" && languageLinks(locale,sinsTest+"/results/"+id, await liveArticles())}
+  return <><main className="bg-slate-50 py-10 text-slate-950"><Container className="max-w-3xl">
     <JsonLd id="questionnaire-guide-breadcrumb" data={buildBreadcrumbJsonLd([{ name: "FermatMind", path: `/${locale}` }, { name: zh ? "全部测试" : "All tests", path: `/${locale}/tests` }, { name: quiz.title[locale], path: entry }, { name: publicProfile.title[locale], path }])} />
     <JsonLd id="questionnaire-guide-page" data={buildWebPageJsonLd({ path, title: publicProfile.title[locale], description: publicProfile.summary[locale], locale })} />
     <nav aria-label={zh ? "面包屑" : "Breadcrumb"} className="mb-6 text-sm"><Link prefetch={false} className="underline" href={entry}>{quiz.title[locale]}</Link></nav>
@@ -746,5 +745,7 @@ export default async function QuestionnaireResultGuide({ params }: Props) {
     </section>)}</section>
     {slug === "seven-sins-virtues-test" && <SevenSinsExploreLink locale={locale} />}
     <Link prefetch={false} className="inline-block min-h-11 py-2 font-semibold underline" href={`${entry}#take-test`}>{(quiz.kind === "data-entry" || quiz.kind === "ten-key" || quiz.kind === "typing") ? (zh ? "返回练习，选择输入模式" : "Return to practice and choose an entry mode") : (zh ? "返回测试，作出自己的选择" : "Return to the test and make your own choices")}</Link>
-  </Container></main>;
+  </Container></main>
+    {slug==="seven-sins-virtues-test" && languageLinks(locale,sinsTest+"/results/"+id, await liveArticles())}
+  </>;
 }
