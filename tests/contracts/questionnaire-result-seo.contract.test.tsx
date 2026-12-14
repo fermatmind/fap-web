@@ -1,4 +1,4 @@
-import { expectGuideLanguages } from "./guideLanguageAssertions";
+import { expectGuideLanguages } from "../fixtures/questionnaires/guideLanguages";
 import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import { readFileSync } from "node:fs";
 import { describe, expect, it, vi } from "vitest";

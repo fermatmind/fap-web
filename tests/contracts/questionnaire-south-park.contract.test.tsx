@@ -1,4 +1,4 @@
-import { expectGuideLanguages } from "./guideLanguageAssertions";
+import { expectGuideLanguages } from "../fixtures/questionnaires/guideLanguages";
 import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import { standaloneStoryLandingCopy } from "@/lib/questionnaires/storyRoleLandingCopy";
 import { prepareQuestionnaireResultReadings } from "@/lib/questionnaires/result-content/readings";
