@@ -98,7 +98,13 @@ describe("T176 pinned MIT 8values70 adaptation", () => {
         for (const profile of quiz.profiles) {
           const publicPath = `${path}/results/${profile.id}`, props = { params: Promise.resolve({ locale, slug: quiz.slug, profile: profile.id }) }, rendered = renderToStaticMarkup(await guide.default(props)), metadata = await guide.generateMetadata(props), dom = document.createElement("div"); dom.innerHTML = rendered;
           expect(dom.querySelector("h1")?.textContent).toBe(profile.title[locale]);
-          expect(dom.querySelectorAll("section")).toHaveLength(7);
+          const reading = dom.querySelector("[data-eight-values-result-reading]")!;
+          const sections = reading.querySelectorAll('section[id^="report-"]');
+          expect([...sections].map(section => section.id)).toEqual(
+            Array.from({ length: 7 }, (_, i) => `report-${profile.id}-${i + 1}`),
+          );
+          expect(reading.querySelector("#profiles")).not.toBeNull();
+          expect(dom.querySelectorAll(".fm-article-related a")).toHaveLength(7);
           expect(dom.querySelectorAll('a[href*="#8V-"]')).toHaveLength(3);
           if(locale==="en") for (const s of profile.sections) for (const text of s.paragraphs) expect(dom.textContent).toContain(text.en);
           else expect(dom.textContent).toContain("其余 69 题");
