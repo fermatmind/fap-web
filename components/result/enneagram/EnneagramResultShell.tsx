@@ -25,11 +25,20 @@ import type {
   EnneagramPairComparison,
   EnneagramResultViewModel,
 } from "@/lib/enneagram/resultAssembler";
-import { assessmentDisplayPath, loadTraditionalAssessmentText } from "@/lib/tests/traditionalAssessmentDisplay";
+import { useResultCopyLoader } from "@/components/result/TaiwanResultMessages";
+import { assessmentDisplayPath } from "@/lib/tests/traditionalAssessmentDisplay";
 import type { DisplayLocale, Locale } from "@/lib/i18n/locales";
 import { buildEnneagramPublicContentPath, resolveEnneagramPublicRouteEntry } from "@/lib/personality/enneagramPublicRoutes";
 import styles from "./enneagramResult.module.css";
 import { EnneagramE105Applications } from "./EnneagramE105Applications";
+
+function confidenceLabel(level: string) {
+  const labels: Record<string, string> = {
+    clear: "候選類型較明確", close_call: "候選類型的分數接近", diffuse: "分數分散",
+    low_quality: "作答品質受限", high: "高", medium: "中", moderate: "中", low: "低",
+  };
+  return labels[level] ?? "未提供";
+}
 
 const originalText = (source: string) => source;
 const EnneagramDisplay = createContext<{ locale: DisplayLocale; text: (source: string) => string }>({
@@ -396,7 +405,7 @@ function ObservationPanel({
             {state.day7_resonance_feedback ? (
               <p data-testid="enneagram-observation-user-confirmed">
                 {isZh
-                  ? displayText(`已记录；自我观察确认 ${state.user_confirmed_type ?? "未定"}，系统结果保持不变。`)
+                  ? copy(`已记录；自我观察确认 ${state.user_confirmed_type ?? "未定"}，系统结果保持不变。`, `已記錄。自我觀察確認的類型為 ${state.user_confirmed_type ?? "未定"}，原測驗結果維持不變。`)
                   : `Recorded; self-observation ${state.user_confirmed_type ?? "uncertain"}, measured result unchanged.`}
               </p>
             ) : (
@@ -476,15 +485,16 @@ export function EnneagramResultShell(props: EnneagramResultProps) {
   const displayLocale = props.displayLocale ?? props.locale;
   const [translate, setTranslate] = useState<((source: string) => string) | null>(null);
   const [failed, setFailed] = useState(false);
+  const loadCopy = useResultCopyLoader();
   useEffect(() => {
     if (displayLocale !== "zh-TW") return;
     let active = true;
-    void loadTraditionalAssessmentText().then(
+    void loadCopy().then(
       (convert) => { if (active) setTranslate(() => convert); },
       () => { if (active) setFailed(true); },
     );
     return () => { active = false; };
-  }, [displayLocale]);
+  }, [loadCopy, displayLocale]);
 
   if (displayLocale !== "zh-TW") return <EnneagramResultContent {...props} />;
   if (failed) return <p role="status">繁體報告暫時無法載入，請稍後再試。</p>;
@@ -619,7 +629,11 @@ function EnneagramResultContent({
             </span>
             <span>
               <CalendarDays size={20} aria-hidden="true" />
-              {displayText(viewModel.formSummaryLabel ?? "")}
+              {displayLocale === "zh-TW" && viewModel.formCode === "enneagram_likert_105"
+                ? "九型人格 · 105 題量表版"
+                : displayLocale === "zh-TW" && viewModel.formCode === "enneagram_forced_choice_144"
+                  ? "九型人格 · 144 題強迫選擇版"
+                  : displayText(viewModel.formSummaryLabel ?? "")}
             </span>
           </div>
         </div>
@@ -678,7 +692,7 @@ function EnneagramResultContent({
                   <div className={styles.aboutTitle}>
                     <h3>
                       {isZh
-                        ? displayText(`当前阅读候选：${candidate.typeName}`)
+                        ? `${copy("当前阅读候选：", "目前閱讀的候選類型：")}${displayText(candidate.typeName)}`
                         : `Current reading candidate: ${candidate.typeName}`}
                     </h3>
                   </div>
@@ -709,7 +723,7 @@ function EnneagramResultContent({
                       prefetch={false}
                     >
                       {isZh
-                        ? displayText(`阅读${candidate.typeName}的公开解释`)
+                        ? `${copy("阅读", "閱讀")}${displayText(candidate.typeName)}${copy("的公开解释", "的公開解釋")}`
                         : `Read the public guide to ${candidate.typeName}`}
                     </Link>
                   ) : null}
@@ -757,7 +771,7 @@ function EnneagramResultContent({
             </div>
             <div className={styles.resultMethodNote} role="note">
               <p>{isZh ? copy("候选与近分状态来自本次报告。切换只改变阅读视角，不改变计分或确定唯一人格。第二高分不自动是翼型；翼型只讨论相邻类型，未测的健康层级、本能与临床结论不属于本次成绩。", "候選與近分狀態來自本次報告。切換只改變閱讀視角，不改變計分或確定唯一人格。第二高分不自動是翼型；翼型只討論相鄰類型，未測的健康層級、本能與臨床結論不屬於本次成績。") : "Candidates and close-score status come from this report. Switching changes the reading perspective, not scores or a fixed identity. The second-highest score is not automatically a wing; wings concern adjacent types. Unmeasured health levels, instincts and clinical conclusions are not test results."}</p>
-              <p>{isZh ? displayText(`本次解释状态：${({ clear: copy("候选较清晰", "候選較清晰"), close_call: copy("候选接近", "候選接近"), diffuse: copy("分布分散", "分布分散"), low_quality: copy("作答质量受限", "作答品質受限"), unavailable: "不可用", unknown: "未提供" })[viewModel.interpretationScope]}；信心说明：${report.classification.confidenceLevel || "未提供"}。`) : `Interpretation status: ${viewModel.interpretationScope}; confidence note: ${report.classification.confidenceLevel || "not provided"}.`}</p>
+              <p>{isZh ? `${copy("本次解释状态：", "本次解讀狀態：")}${({ clear: copy("候选较清晰", "候選較清晰"), close_call: copy("候选接近", "候選接近"), diffuse: copy("分布分散", "分布分散"), low_quality: copy("作答质量受限", "作答品質受限"), unavailable: "不可用", unknown: "未提供" })[viewModel.interpretationScope]}。${copy("信心说明：", "判讀信心：")}${displayLocale === "zh-TW" ? confidenceLabel(report.classification.confidenceLevel) : report.classification.confidenceLevel || "未提供"}。` : `Interpretation status: ${viewModel.interpretationScope}; confidence note: ${report.classification.confidenceLevel || "not provided"}.`}</p>
               <label className="block">{isZh ? copy("一次近期冲突：发生了什么、想保护什么、担心失去什么？再记一个不符合候选动机的经历。（本人自述）", "一次近期衝突：發生了什麼、想保護什麼、擔心失去什麼？再記一個不符合候選動機的經歷。（本人自述）") : "A recent conflict: what happened, what did you want to protect and what did you fear losing? Add one experience that does not fit a candidate motivation. (Your account)"}<textarea rows={4} className="mt-2 block w-full rounded-lg border p-3" /></label>
               <p>{isZh ? copy("同一行为可能有不同动机；对照候选正文与反例再选一个回应练习。自述只在本页，刷新会清空，不自动发送。", "同一行為可能有不同動機；對照候選正文與反例再選一個回應練習。自述只在本頁，重新整理會清空，不自動傳送。") : "The same behavior can have different motivations. Compare candidate descriptions and counterexamples, then choose one response practice. Notes stay on this page, clear on refresh and are not sent automatically."}</p>
             </div>

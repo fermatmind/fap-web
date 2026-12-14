@@ -1,3 +1,4 @@
+import { loadResultMessages, resultMessages } from "./taiwanResultMessages";
 import type { DisplayLocale, Locale } from "@/lib/i18n/locales";
 import { getLocaleFromPathname, localizedPath } from "@/lib/i18n/locales";
 
@@ -214,7 +215,8 @@ const shareTextLists = new Set(["public_tags", "publicTags"]);
 /** Translate visible fields in the backend's public share response. */
 export async function projectTraditionalShareDisplay<T>(payload: T, displayLocale: DisplayLocale): Promise<T> {
   if (displayLocale !== "zh-TW" || !record(payload)) return payload;
-  const translate = await loadTraditionalAssessmentText();
+  const messages = resultMessages(payload);
+  const translate = await (messages ? loadResultMessages(messages) : loadTraditionalAssessmentText());
   const project = (value: unknown, key: string): unknown => {
     if (reportProtectedBranches.has(key)) return value;
     if (typeof value === "string") {
@@ -250,7 +252,8 @@ export async function projectTraditionalResultDisplay<T>(payload: T, displayLoca
     || [payload, payload.report].some(candidate => record(candidate)
       && candidate.eq_report_mode === "self_report"
       && candidate.measurement_type === "self_report_trait_mixed_ei")) return payload;
-  const translate = await loadTraditionalAssessmentText();
+  const messages = resultMessages(payload);
+  const translate = await (messages ? loadResultMessages(messages) : loadTraditionalAssessmentText());
   const result: TextRecord = { ...payload };
   for (const key of coreReportDisplayRoots) {
     if (Object.prototype.hasOwnProperty.call(payload, key)) result[key] = reportDisplayValue(payload[key], key, translate, false, key === "mbti_pdf_content");

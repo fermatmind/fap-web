@@ -1506,7 +1506,7 @@ export function RichResultReport({
 
   if (scaleCode === "BIG5_OCEAN") {
     if (withBig5ReadingCopy(reportData, locale === "zh" ? "zh-CN" : "en") === null) {
-      return <p role="status">{locale === "zh" ? "这份报告的解释内容暂不可用，请稍后重试。" : "The interpretation for this report is temporarily unavailable. Please retry later."}</p>;
+      return <p role="status">{displayLocale === "zh-TW" ? "這份報告的解讀暫時無法載入，請稍後再試。" : locale === "zh" ? "这份报告的解释内容暂不可用，请稍后重试。" : "The interpretation for this report is temporarily unavailable. Please retry later."}</p>;
     }
     const authority = resolveBig5PrivateResultAuthority(reportData);
     if (!authority) return null;

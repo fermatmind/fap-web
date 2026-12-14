@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { loadTraditionalAssessmentText } from "@/lib/tests/traditionalAssessmentDisplay";
+import { useResultCopyLoader } from "@/components/result/TaiwanResultMessages";
 import type { DisplayLocale, Locale } from "@/lib/i18n/locales";
 import { BIG5_DOMAIN_LABELS, BIG5_FACETS } from "@/lib/big5/taxonomy";
 import { BIG5_READING_SCENARIOS, type Big5ReadingContext, type Big5ReadingScore } from "@/lib/big5/reportReading";
@@ -48,15 +48,16 @@ export function Big5ReadingGuide({
   const taiwan = displayLocale === "zh-TW";
   const needsTraditional = taiwan && Boolean(context.quality.notice || context.norm.status || context.norm.sample || context.norm.explanation);
   const [traditionalText, setTraditionalText] = useState<((source: string) => string) | null>(null);
+  const loadCopy = useResultCopyLoader();
   useEffect(() => {
     if (!needsTraditional) return;
     let active = true;
-    void loadTraditionalAssessmentText().then(
+    void loadCopy().then(
       translate => { if (active) setTraditionalText(() => (source: string) => translate(source).replaceAll("作答質量", "作答品質")); },
       () => { if (active) setTraditionalText(() => () => "繁體說明暫時無法載入。"); },
     );
     return () => { active = false; };
-  }, [needsTraditional]);
+  }, [loadCopy, needsTraditional]);
   const referenceText = (source: string) => !taiwan || !source
     ? source
     : traditionalText?.(source) ?? "正在載入繁體說明…";
