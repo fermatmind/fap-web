@@ -476,3 +476,14 @@
     display: none !important;
   }
 }
+.vResultTop details {
+  border-color: #ffffff40;
+  padding: 10px 0;
+}
+.vResultTop details p {
+  color: #dce9fa;
+}
+.vResultTop summary:after,
+.vResultTop strong {
+  color: #ffcf8c;
+}

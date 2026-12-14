@@ -13,6 +13,7 @@ import {
   copy,
   entry,
   questions,
+  nicknameRule,
   sampleChoices,
   type FormText,
 } from "./model";
@@ -392,6 +393,10 @@ export async function valuesPage(locale: string, take: boolean) {
           "Answer independently, then compare one axis. You might both value research but prefer different ways of paying for it. Talk through the reasoning before comparing the totals.",
         )}
       </p>
+      <details>
+        <summary>{t("58 种结果昵称怎么算？", "58 種結果暱稱怎麼算？", "How do the 58 nicknames work?")}</summary>
+        <p>{nicknameRule(lang)}</p>
+      </details>
       <div className="vGrid vSamples">
         {[false, true].map((show) => (
           <div key={String(show)}>

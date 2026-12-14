@@ -1,3 +1,4 @@
+import roles from "./roles.json";
 import form from "@/lib/questionnaires/data/8-values-political.json";
 import {
   eightValuesPairs,
@@ -23,7 +24,7 @@ export function compute(choices: string[]) {
 }
 export function sampleChoices() {
   // Fixed example. The sample, preview and review all use the live scorer.
-  return "5442543231244512435124254433542154142152423554425354352214425453441354".split("");
+  return "3535254451234422353442331353311152352313323324432443312551422434225551".split("");
 }
 export function contributions(index: number, choice: string) {
   const question = questions[index],
@@ -39,69 +40,42 @@ export function contributions(index: number, choice: string) {
 export function signed(n: number) {
   return n > 0 ? "+" + n : String(n);
 }
-export function focus(scores: Scores) {
-  const distances = axes.map(({ axis }) => Math.abs(Math.round(scores[axis].percentage * 10) - 500));
-  const maximum = Math.max(...distances);
-  return maximum === 0 ? -1 : distances.filter((d) => d === maximum).length > 1 ? -2 : distances.indexOf(maximum);
+// Work in tenths of a percentage point so ties agree with the visible chart.
+function rank(scores: Scores) {
+  return axes
+    .map(({ axis, positive, negative }, index) => {
+      const delta = Math.round(scores[axis].percentage * 10) - 500;
+      return { index, distance: Math.abs(delta), pole: delta > 0 ? positive : negative, side: delta > 0 ? 0 : 1 };
+    })
+    .sort((a, b) => b.distance - a.distance);
 }
-// A nickname belongs to this chart only. Use the same rounded distances as the report.
+function classify(scores: Scores) {
+  const ranked = rank(scores);
+  const [first, second, third] = ranked;
+  if (!first.distance) return { key: "even", leaders: [], main: -1 };
+  if (first.distance === second.distance)
+    return { key: "tie", leaders: ranked.filter((r) => r.distance === first.distance), main: -2 };
+  // The five-point cutoff is for nicknames only. It never changes the four scores.
+  const leaders = second.distance >= 50 && second.distance > third.distance ? [first, second] : [first];
+  return { key: leaders.map((r) => r.pole).join("-"), leaders, main: first.index };
+}
+export function focus(scores: Scores) {
+  return classify(scores).main;
+}
+const byKey = new Map(roles.map((r) => [r.key, r]));
 export function cardCopy(lang: Language, scores: Scores) {
-  const t = copy(lang),
-    i = focus(scores);
-  if (i === -1)
-    return {
-      name: t("中心点玩家", "中心點玩家", "Dead Center"),
-      line: t("四个五五开，你能复制吗？", "四個五五波，你能複製嗎？", "Can you match four 50s?"),
-    };
-  if (i === -2)
-    return {
-      name: t("多面手", "多面手", "All-Rounder"),
-      line: t("我的第一名，要坐好几位。", "我的第一名，要坐好幾位。", "More than one takes the lead."),
-    };
-  const score = scores[axes[i].axis];
-  const pole = score.percentage > 50 ? axes[i].positive : axes[i].negative;
-  switch (pole) {
-    case "equality":
-      return {
-        name: t("分饼师", "分餅師", "Pie Divider"),
-        line: t("切蛋糕时，我会先数人头。", "切蛋糕時，我會先數人頭。", "I count heads before I slice."),
-      };
-    case "markets":
-      return {
-        name: t("自由摊主", "自由攤主", "Market Maker"),
-        line: t("摊位摆开，让大家自己挑。", "攤位擺開，讓大家自己挑。", "Set up shop. Let people pick."),
-      };
-    case "globe":
-      return {
-        name: t("跨海搭桥人", "跨海搭橋人", "Bridge Builder"),
-        line: t("地图上，我先找能连的线。", "地圖上，我先找能連的線。", "I look for links on the map."),
-      };
-    case "nation":
-      return {
-        name: t("主场队长", "主場隊長", "Home Captain"),
-        line: t("我的主场，我来拍板。", "我的主場，我來拍板。", "Home turf, home rules."),
-      };
-    case "liberty":
-      return {
-        name: t("自由领航员", "自由領航員", "Free Navigator"),
-        line: t("方向盘，还是握在自己手里。", "方向盤，還是握在自己手裡。", "Let me take the wheel."),
-      };
-    case "authority":
-      return {
-        name: t("节拍指挥家", "節拍指揮家", "Conductor"),
-        line: t("一起上场，先对好节拍。", "一起上場，先對好節拍。", "One band, one beat."),
-      };
-    case "progress":
-      return {
-        name: t("明日试飞员", "明日試飛員", "Test Pilot"),
-        line: t("新点子？让我先试一圈。", "新點子？讓我先試一圈。", "New idea? Let me try it."),
-      };
-    case "tradition":
-      return {
-        name: t("时光典藏家", "時光典藏家", "Time Keeper"),
-        line: t("有些老配方，我舍不得换。", "有些老配方，我捨不得換。", "Some recipes are keepers."),
-      };
-  }
+  const { key, leaders } = classify(scores);
+  const role = byKey.get(key);
+  if (!role) throw new Error("Missing 8values role");
+  const [name, line, reading] = role[lang];
+  return { code: role.code, name, line, reading, leaders };
+}
+export function nicknameRule(lang: Language) {
+  return copy(lang)(
+    "昵称只看本次答卷。按图上各轴离 50% 的距离排序，取领先的一端。第二名唯一且离中点至少 5 个百分点时，再加入第二个方向。第一名并列为「多线程玩家」，四轴都是 50% 为「宇宙平衡师」。",
+    "暱稱只看這次作答。依圖上各軸與 50% 的距離排序，取領先的一端。第二名只有一軸且離中點至少 5 個百分點時，再加入第二個方向。第一名並列為「多工玩家」，四軸都是 50% 為「宇宙平衡師」。",
+    "Each nickname reflects this run. Rank the four displayed scores by distance from 50%. Use the leading side of the first axis. Add the runner-up only if it is unique and at least five percentage points from 50%. A tie for first gives Multitasker. Four midpoints give Cosmic Balance.",
+  );
 }
 export function axisNotes(lang: Language) {
   const t = copy(lang);

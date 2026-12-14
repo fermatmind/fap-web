@@ -1,6 +1,7 @@
+import { badges } from "./badges";
 import { useId } from "react";
 import QRCode from "qrcode";
-import { axes, colors, copy, entry, focus, cardCopy, type FormText, type Scores } from "./model";
+import { axes, colors, copy, entry, cardCopy, type FormText, type Scores } from "./model";
 
 function qr(url: string) {
   const m = QRCode.create(url, { errorCorrectionLevel: "M" }).modules;
@@ -36,13 +37,12 @@ export function Poster({
   const key = "v" + useId().replace(/[^a-zA-Z0-9]/g, ""),
     t = copy(text.lang),
     en = text.lang === "en",
-    i = scores ? focus(scores) : -1;
-  const { name, line } = scores
-    ? cardCopy(text.lang, scores)
-    : {
-        name: t("换你来选", "換你來選", "Your turn"),
-        line: t("邀请你回答 70 道题", "邀請你回答 70 道題", "Try all 70 questions"),
-      };
+    role = scores ? cardCopy(text.lang, scores) : null,
+    Icon = role ? badges[role.code] : null;
+  const { name, line } = role ?? {
+    name: t("换你来选", "換你來選", "Your turn"),
+    line: t("邀请你回答 70 道题", "邀請你回答 70 道題", "Try all 70 questions"),
+  };
   const h = tall ? 1066.6667 : 800,
     dy = h - 800;
   const title = t("8values 政治价值观测试", "8values 政治價值觀測驗", "8values Political Test");
@@ -90,30 +90,56 @@ export function Poster({
         <circle r="103" fill="#0e213b" strokeWidth="2" />
         <circle r="94" strokeWidth="7" strokeDasharray="1 4" />
         <circle r="84" strokeWidth="1" />
-        <path
-          strokeWidth="3"
-          strokeLinejoin="round"
-          d="M0 -68L42 -42L68 0L42 42L0 68L-42 42L-68 0L-42 -42ZM0 -68L0 68M-68 0H68M-42 -42L42 42M42 -42L-42 42"
-        />
-        {colors.map((c, j) => (
-          <g key={c} transform={"rotate(" + 45 * j + ")"} fill={c} stroke="none">
-            <circle cy="-68" r="6" />
-            <circle cy="68" r="6" />
+        {Icon && role ? (
+          <g data-badge={role.code}>
+            <circle r="75" fill="#142e4c" stroke={colors[role.leaders[0]?.index] ?? gold} strokeWidth="2" />
+            {Array.from({ length: 8 }, (_, i) => (
+              <path
+                key={i}
+                transform={"rotate(" + i * 45 + ")"}
+                d="M-4 -75L0 -81L4 -75L0 -69Z"
+                stroke="none"
+                fill={colors[role.leaders[1]?.index] ?? gold}
+              />
+            ))}
+            <Icon x={-44} y={-56} size={88} color={gold} strokeWidth={1.45} />
+            <text y="52" textAnchor="middle" fontSize="17" letterSpacing="1.5" fill={gold} stroke="none">
+              {role.code}
+            </text>
           </g>
-        ))}
-        <circle r="25" fill="#122641" />
-        <text y="12" fontSize="36" fill={gold} stroke="none" textAnchor="middle">
-          8
-        </text>
+        ) : (
+          <>
+            <path
+              strokeWidth="3"
+              strokeLinejoin="round"
+              d="M0 -68L42 -42L68 0L42 42L0 68L-42 42L-68 0L-42 -42ZM0 -68L0 68M-68 0H68M-42 -42L42 42M42 -42L-42 42"
+            />
+            {colors.map((c, j) => (
+              <g key={c} transform={"rotate(" + 45 * j + ")"} fill={c} stroke="none">
+                <circle cy="-68" r="6" />
+                <circle cy="68" r="6" />
+              </g>
+            ))}
+            <circle r="25" fill="#122641" />
+            <text y="12" fontSize="36" fill={gold} stroke="none" textAnchor="middle">
+              8
+            </text>
+          </>
+        )}
       </g>
       <g transform={"translate(0 " + dy * 0.2 + ")"}>
         <text x="34" y="71" fontSize="21" fill={gold}>
           {title}
         </text>
-        <text x="32" y="151" fontSize={en ? 39 : 54} fontWeight="800">
+        <text x="32" y="151" fontSize={en ? Math.min(39, Math.floor(510 / name.length)) : 54} fontWeight="800">
           {name}
         </text>
-        <text x="35" y="208" fontSize={en ? 20 : 23} fill="#dce9fa">
+        <text
+          x="35"
+          y="208"
+          fontSize={en ? Math.min(20, Math.floor(575 / line.length)) : Math.min(23, Math.floor(320 / line.length))}
+          fill="#dce9fa"
+        >
           {line}
         </text>
       </g>
@@ -166,7 +192,7 @@ export function Poster({
         <path d="M35 658H565" stroke="#52627c" />
         {qr("https://fermatmind.com" + entry(text.lang))}
         <text x="150" y="716" fill={gold} fontSize="22">
-          {scores && i >= 0
+          {scores
             ? t("你的四轴会是什么样？", "你的四軸會是什麼樣？", "What will your chart look like?")
             : t("扫码一起测", "掃碼一起測", "Scan to try it")}
         </text>

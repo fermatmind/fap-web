@@ -7,7 +7,7 @@ import {
   contributions,
   copy,
   entry,
-  focus,
+  nicknameRule,
   cardCopy,
   questions,
   signed,
@@ -33,7 +33,7 @@ export function Report({
 }) {
   const t = copy(text.lang),
     base = entry(text.lang),
-    main = focus(scores),
+    role = cardCopy(text.lang, scores),
     notes = axisNotes(text.lang);
   const [publicScores, show] = useState(false),
     [tall, resize] = useState(false),
@@ -83,40 +83,28 @@ export function Report({
             <Poster text={text} scores={scores} />
           </div>
           <div>
-            <small>8values　 /　70 / 70</small>
+            <small>8values　 /　{role.code}</small>
             <h1 tabIndex={-1} ref={title}>
-              {cardCopy(text.lang, scores).name}
+              {role.name}
             </h1>
-            <p>
-              {main < 0
-                ? main === -1
-                  ? t(
-                      "四对百分比都相等。展开明细，看看哪些题没有选边，哪些贡献刚好抵消。",
-                      "四組百分比都相等。展開明細，看看哪些題目保持中立，哪些貢獻剛好抵銷。",
-                      "All four pairs are even. Look for neutral answers and contributions that cancel out.",
+            <strong>
+              {role.leaders.length
+                ? role.leaders
+                    .map(
+                      ({ index, side }) =>
+                        text.poles[index][side] +
+                        " " +
+                        scores[axes[index].axis][side ? "complement" : "percentage"].toFixed(1) +
+                        "%",
                     )
-                  : t(
-                      "有多条轴离中点同样远，适合放在一起看。",
-                      "有多條軸離中點一樣遠，適合放在一起看。",
-                      "Several axes are equally far from the midpoint. Compare them side by side.",
-                    )
-                : t(
-                    "按显示值，离中点最远的是",
-                    "依顯示值，離中點最遠的是",
-                    "Furthest from the midpoint by displayed score — ",
-                  ) +
-                  text.titles[main] +
-                  " · " +
-                  text.poles[main][scores[axes[main].axis].percentage > 50 ? 0 : 1] +
-                  " " +
-                  Math.max(scores[axes[main].axis].percentage, scores[axes[main].axis].complement).toFixed(1) +
-                  "%" +
-                  t(
-                    "。只比较位置，不代表你最看重这项价值。",
-                    "。只比較位置，不代表你最重視這項價值。",
-                    ". This describes position, not which value matters most to you.",
-                  )}
-            </p>
+                    .join(" × ")
+                : "4 × 50.0%"}
+            </strong>
+            <p>{role.reading}</p>
+            <details>
+              <summary>{t("为什么是这个昵称？", "為什麼是這個暱稱？", "Why this nickname?")}</summary>
+              <p>{nicknameRule(text.lang)}</p>
+            </details>
             <p>
               {t(
                 "昵称只概括本次答卷，不认定政治身份。",

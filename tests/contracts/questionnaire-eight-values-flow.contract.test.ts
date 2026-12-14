@@ -1,3 +1,4 @@
+import { badges } from "@/components/questionnaires/values/badges";
 import { expect, it } from "vitest";
 import {
   axes,
@@ -43,20 +44,48 @@ it("reconciles every example contribution with the live four-axis score", () => 
   ).toBe(-2);
 });
 
-it("shares one localized nickname per direction and handles ties without picking a winner", () => {
-  const neutral = compute(Array(70).fill("3"))!;
-  const tie = { ...neutral, econ: { ...neutral.econ, percentage: 55 }, dipl: { ...neutral.dipl, percentage: 45 } };
-  for (const lang of ["zh", "zh-TW", "en"] as const) {
-    const cards = [cardCopy(lang, neutral), cardCopy(lang, tie)];
-    for (const { axis } of axes) {
-      for (const percentage of [40, 60]) {
-        cards.push(
-          cardCopy(lang, { ...neutral, [axis]: { ...neutral[axis], percentage, complement: 100 - percentage } }),
-        );
-      }
+it("maps all 48 ordered pairs, eight single poles and two ties to distinct localized cards", () => {
+  const point = (...values: number[]) => {
+    const chart = compute(Array(70).fill("3"))!;
+    axes.forEach(({ axis }, i) => {
+      chart[axis].percentage = values[i] ?? 50;
+      chart[axis].complement = 100 - chart[axis].percentage;
+    });
+    return chart;
+  };
+  const cards = [];
+  for (let first = 0; first < 8; first++) {
+    const values = Array(4).fill(50);
+    values[first >> 1] = first % 2 ? 30 : 70;
+    for (let second = 0; second < 8; second++) {
+      if (second >> 1 === first >> 1) continue;
+      const pair = values.slice();
+      pair[second >> 1] = second % 2 ? 45 : 55;
+      cards.push(point(...pair));
     }
-    expect(new Set(cards.map((c) => c.name)).size).toBe(10);
-    expect(new Set(cards.map((c) => c.line)).size).toBe(10);
   }
-  expect(cardCopy("zh", compute(sampleChoices())!)).toEqual({ name: "主场队长", line: "我的主场，我来拍板。" });
+  for (let first = 0; first < 8; first++) {
+    const single = Array(4).fill(50);
+    single[first >> 1] = first % 2 ? 30 : 70;
+    cards.push(point(...single));
+  }
+  cards.push(point(70, 30), point());
+  for (const lang of ["zh", "zh-TW", "en"] as const) {
+    const rows = cards.map((c, i) => {
+      const role = cardCopy(lang, c);
+      expect(role.code).toBe("8V-" + String(i + 1).padStart(2, "0"));
+      expect(badges[role.code]).toBeDefined();
+      return role;
+    });
+    for (const field of ["name", "line", "reading"] as const) expect(new Set(rows.map((r) => r[field])).size).toBe(58);
+    expect(new Set(rows.map((r) => badges[r.code])).size).toBe(58);
+  }
+  expect(cardCopy("zh", point(70, 54.9)).code).toBe("8V-49");
+  expect(cardCopy("zh", point(70, 60, 40)).code).toBe("8V-49");
+  expect(cardCopy("zh", point(50, 50, 50, 49.9)).code).toBe("8V-56");
+  expect(cardCopy("zh", compute(sampleChoices())!)).toMatchObject({
+    code: "8V-15",
+    name: "世界漫游者",
+    line: "地图上有边界，好奇心没有。",
+  });
 });
