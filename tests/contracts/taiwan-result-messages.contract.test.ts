@@ -34,6 +34,25 @@ describe("independent Taiwan result messages", () => {
     expect(await projectTraditionalResultDisplay(source, "zh")).toBe(source);
   });
 
+  it.each([null, [], false, "invalid"])("keeps new results strict with a malformed catalog (%j)", async value => {
+    const result = await projectTraditionalResultDisplay({
+      report: { title: "简体未知标题丙", score: 82 },
+      result_copy_zh_tw_v1: value,
+    }, "zh-TW");
+    expect(result.report).toEqual({ title: unavailableCopy, score: 82 });
+  });
+
+  it("keeps every Taiwan UI message nonempty and preserves its named slots", async () => {
+    const catalog = (await import("@/lib/tests/result-ui.zh-TW.json")).default;
+    const slots = (text: string) => (text.match(/\{\{?[a-zA-Z0-9_.]+\}\}?/g) ?? []).sort();
+    const entries = Object.entries(catalog);
+    expect(entries.length).toBeGreaterThan(0);
+    for (const [source, target] of entries) {
+      expect(target.trim(), source).not.toBe("");
+      expect(slots(target), source).toEqual(slots(source));
+    }
+  });
+
   it("uses the share's own dictionary without retaining another result's translations", async () => {
     const share = { title: "测试标题甲", type_code: "RIA", result_copy_zh_tw_v1: { "测试标题甲": "公開分享標題" } };
     expect(await projectTraditionalShareDisplay(share, "zh-TW")).toMatchObject({ title: "公開分享標題", type_code: "RIA" });
