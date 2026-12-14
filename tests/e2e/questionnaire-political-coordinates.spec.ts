@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test";
 import form from "../../lib/questionnaires/data/political-coordinates.json";
-import profiles from "../../lib/questionnaires/data/coordinateProfiles.json";
+import profiles from "../../lib/questionnaires/coordinateProfiles.json";
 
 for (const locale of ["en", "zh", "zh-TW"] as const) {
   const base = "/" + locale + "/tests/explore/",
