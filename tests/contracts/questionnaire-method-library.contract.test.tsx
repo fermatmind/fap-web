@@ -1,6 +1,7 @@
 import { readFileSync } from "node:fs";
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it, vi } from "vitest";
+import { mentalMethod } from "@/components/questionnaires/mental122/metadata";
 import QuestionnairePage from "@/components/questionnaires/QuestionnairePage";
 import type { Questionnaire } from "@/lib/questionnaires/types";
 
@@ -34,7 +35,13 @@ describe("Existing questionnaire method and public-guide explanations", () => {
       it(`${slug}/${locale}: shows the full existing method once outside collapsed scope`, async () => {
         const quiz = read(slug), section = quiz.guide.find(s => s.id === sectionId)!;
         expect(section.paragraphs).toHaveLength(1);
-        const text = section.paragraphs[0][locale], dom = await render(slug, locale);
+        // The archived three-choice questionnaire is still used to read older results.
+        const text = slug === "mental-age" ? mentalMethod[locale] : section.paragraphs[0][locale];
+        const dom = await render(slug, locale);
+        if (slug === "mental-age") {
+          expect(text).toMatch(/0–4.*12.*33.*18.*28.*30.*0–120.*1–122/);
+          expect(dom.textContent).not.toContain(section.paragraphs[0][locale]);
+        }
         const method = dom.querySelector('section[aria-labelledby="questionnaire-method"]');
         expect([...method!.querySelectorAll("p")].some(p => p.textContent === text)).toBe(true);
         expect(method?.closest("details")).toBeNull();

@@ -16,7 +16,7 @@ import { questionnaireTrackingPayload } from "@/lib/questionnaires/tracking";
 import { draw, ui } from "./draw";
 import { score } from "./score";
 import catalog from "./catalog.json";
-import { meta, languages as langs } from "./metadata";
+import { meta, mentalMethod, languages as langs } from "./metadata";
 import iq from "@/components/tests/trio/iq-an-landing.module.css";
 import "./mental122.css";
 const { qs, art, rows } = catalog;
@@ -114,16 +114,16 @@ function JumpLinks({ t }) {
 
 function ScoringExample({ l, t }) {
   const { t: pace, u: other, age } = score(Array(30).fill("2"));
-  return <section className="width demoScore" id="scoring">
+  return <section className="width demoScore" id="scoring" aria-labelledby="questionnaire-method">
     <div>
-      <h2>{t("心理年龄怎么算？从 60 分到 40 岁|心理年齡怎麼算？從 60 分到 40 歲|How does a score of 60 become age 40?")}</h2>
+      <h2 id="questionnaire-method">{t("心理年龄怎么算？从 60 分到 40 岁|心理年齡怎麼算？從 60 分到 40 歲|How does a score of 60 become age 40?")}</h2>
       <p>{t("假设 30 题全选中立，每题得 2 分。12 道节奏题合计 24 分，另外 18 题合计 36 分。|假設 30 題都選中立，每題得 2 分。12 道節奏題合計 24 分，另外 18 題合計 36 分。|Pick neutral on all 30 questions and you get 2 points each. That’s 24 for the 12 pace questions and 36 for the other 18.")}</p>
       <div className="weighted">
         <strong>({pace} × 33 + {other} × 28) ÷ 30 = 60</strong>
         <div aria-hidden="true" className="scoreLine" />
         <div className="scoreLabels"><span>0</span><b>60 → {age}{t(" 岁| 歲| years")}</b><span>120</span></div>
       </div>
-      <p>{t("加权总分为 0–120 分，再分段换算成 1–122 岁。偏爱临时起意，数字会往下走；习惯提前规划，数字会往上走。单独一道题定不了年龄。|加權總分為 0–120 分，再分段換算成 1–122 歲。喜歡說走就走，數字會往下走；習慣事先規劃，數字會往上走。單看一題猜不出年齡。|Your weighted score ranges from 0–120 points. A sliding scale maps it to ages 1–122. Spontaneous choices can lower your number and planning ahead can raise it. No single answer decides your result.")}</p>
+      <p>{mentalMethod[langs[l]]}</p>
       <a className="readMore" href={entry(l).replace("https://fermatmind.com","") + "/results/understanding-your-playful-age"}>{t("查看完整计分与读分指南|查看完整計分與結果說明|See the scoring and results guide")} →</a>
     </div>
     <figure><Picture age={age} l={l} /><figcaption>{t("全选中立|全選中立|All neutral")} · {info(age,l)[0]}</figcaption></figure>
