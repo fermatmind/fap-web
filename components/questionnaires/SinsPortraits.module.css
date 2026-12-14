@@ -1,0 +1,38 @@
+.pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  position: relative;
+  max-width: 36rem;
+  margin: 1.5rem auto;
+  background: #000;
+  border-radius: 1rem;
+  text-align: center;
+  overflow: hidden;
+  box-shadow: 0 2px 5px #10182b1a;
+}
+.pair > figure { margin: 0; padding: .5rem 0 1.1rem; }
+.pair > figure > img { display: block; width: 100%; max-width: 16rem; height: auto; margin: 0 auto; }
+.pair > figure > figcaption {
+  margin: .4rem .4rem 0;
+  color: #dfc2ff;
+  font: 500 clamp(1rem, 3.8vw, 1.45rem)/1.35 var(--font-serif, serif);
+  overflow-wrap: anywhere;
+}
+.pair > figure:nth-child(2) > figcaption { color: #efd6a7; }
+.pair > span {
+  position: absolute;
+  inset: 10% auto 10% 50%;
+  transform: translateX(-50%);
+  color: #c7b799;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: .5rem;
+}
+.pair > span::before, .pair > span::after {
+  content: "";
+  width: 1px;
+  flex: 1;
+  background: linear-gradient(transparent, currentColor);
+}
+.pair > span::after { transform: rotate(180deg); }

@@ -1,3 +1,4 @@
+import { withSinsArt } from "@/components/articles/SinsArticle";
 import { liveArticles } from "@/lib/sevenSinsLocal/article";
 import { languageLinks, peers } from "@/lib/sevenSinsLocal/alternates";
 import { article as sinsArticle, slug as sinsSlug } from "@/lib/sevenSinsLocal/registry";
@@ -152,7 +153,7 @@ function renderArticleBody(article: CmsArticle, locale: Locale, canonicalPath: s
         sourcePath={canonicalPath}
         contentId={article.id}
       >
-        {renderSimpleMarkdown(article.contentMd, {
+        {withSinsArt(renderSimpleMarkdown(article.contentMd, {
           locale,
           minimumHeadingLevel: 2,
           headingIdPrefix: "article-body",
@@ -165,7 +166,7 @@ function renderArticleBody(article: CmsArticle, locale: Locale, canonicalPath: s
           compactMatrixHeaders: locale === "en" && article.slug === "iq-test-tool-guide"
             ? ["Row", "First cell", "Second cell", "Third cell"]
             : undefined,
-        }) ?? <div className="whitespace-pre-wrap">{article.contentMd}</div>}
+        }), article.slug, locale) ?? <div className="whitespace-pre-wrap">{article.contentMd}</div>}
       </AttributedCmsLinkHydrator>
     );
   }

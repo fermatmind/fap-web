@@ -1,3 +1,4 @@
+import { EditorialGuide, GuideLinks } from "./EditorialGuide";
 import type { Questionnaire } from "@/lib/questionnaires/types";
 import { TraditionalQuestionnaireCopy } from "./TraditionalQuestionnaireCopy";
 import type { CulturalEditorial } from "@/lib/i18n/zh-TW/culturalSymbolQuestionnaires";
@@ -56,16 +57,21 @@ export function NatalChartGuidePage({ quiz, profile, locale, traditionalCopy }: 
   const displayLocale = traditionalCopy ? "zh-TW" : locale;
   const displayText = (text: string) => traditionalCopy?.(text) ?? text;
   const zh = locale === "zh", entry = questionnairePath(displayLocale, quiz.slug), path = questionnaireGuidePath(displayLocale, quiz.slug, profile.id);
-  return <main className="bg-slate-50 py-10 text-slate-950 [overflow-wrap:anywhere]"><Container className="max-w-3xl">
+  const reading = prepareResultProfile(quiz.slug, profile);
+  return <EditorialGuide
+    locale={displayLocale} title={profile.title[locale]} entry={entry} quizTitle={quiz.title[locale]}
+    guideLabel={zh ? displayText("星盘符号完整解释 · 不含个人出生资料") : "Complete chart-symbol reading · No personal birth data"} sections={reading.sections} prefix={`natal-public-${profile.id}`}
+    schema={<>
     <JsonLd id="questionnaire-guide-breadcrumb" data={buildBreadcrumbJsonLd([{ name: "FermatMind", path: `/${displayLocale}` }, { name: quiz.title[locale], path: entry }, { name: profile.title[locale], path }])} />
     <JsonLd id="questionnaire-guide-page" data={buildWebPageJsonLd({ path, title: profile.title[locale], description: profile.seo.description[locale], locale })} />
-    <nav aria-label={zh ? displayText("面包屑") : "Breadcrumb"} className="mb-6 text-sm"><Link prefetch={false} className="underline" href={entry}>{quiz.title[locale]}</Link></nav>
-    <p className="text-sm font-semibold text-violet-800">{zh ? displayText("星盘符号完整解释 · 不含个人出生资料") : "Complete chart-symbol reading · No personal birth data"}</p>
-    <h1 className="my-5 text-4xl font-semibold leading-tight">{profile.title[locale]}</h1>
-    <NatalSignGuideBody profile={{ ...profile, ...prepareResultProfile(quiz.slug, profile), id: profile.id }} locale={locale} idPrefix={`natal-public-${profile.id}`} displayCopy={traditionalCopy} />
+    </>}
+    related={<GuideLinks heading={zh ? displayText("其他星座解释") : "Other sign readings"} items={quiz.profiles.filter(item => item.id !== profile.id).map(item => ({
+      href: questionnaireGuidePath(displayLocale, quiz.slug, item.id), title: item.title[locale],
+    }))} />}
+  >
+    <NatalSignGuideBody profile={{ ...profile, ...reading, id: profile.id }} locale={locale} idPrefix={`natal-public-${profile.id}`} displayCopy={traditionalCopy} />
     <section className="my-8 space-y-4 leading-8" aria-labelledby="natal-guide-method"><h2 id="natal-guide-method" className="text-2xl font-semibold">{zh ? displayText("把符号与计算分开") : "Keep symbols separate from computation"}</h2><p>{quiz.natalChart.boundaries.calculationVsMeaning[locale]}</p><p>{quiz.natalChart.boundaries.rounding[locale]}</p><p>{quiz.natalChart.boundaries.timezone[locale]}</p><p>{quiz.natalChart.privacy[locale]}</p></section>
     <NatalChartAttribution quiz={quiz} locale={locale} displayCopy={traditionalCopy} />
     <Link prefetch={false} className="my-5 inline-block min-h-11 py-2 font-semibold underline" href={entry}>{zh ? displayText("返回计算器与全部解释") : "Return to the calculator and all readings"}</Link>
-    <nav aria-label={zh ? displayText("其他星座解释") : "Other sign readings"}><ul className="space-y-3">{quiz.profiles.filter(item => item.id !== profile.id).map(item => <li key={item.id}><Link prefetch={false} className="inline-block min-h-11 py-2 underline" href={questionnaireGuidePath(displayLocale, quiz.slug, item.id)}>{item.title[locale]}</Link></li>)}</ul></nav>
-  </Container></main>;
+  </EditorialGuide>;
 }

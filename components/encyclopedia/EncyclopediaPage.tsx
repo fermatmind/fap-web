@@ -164,10 +164,11 @@ function referenceLinks(seed: Seed, locale: EncyclopediaLocale) {
   ];
 }
 
-export function EncyclopediaPage({ locale: language, suffix, beforeFaq, asset }: {
+export function EncyclopediaPage({ locale: language, suffix, beforeFaq, asset, careerLayout }: {
   locale: string;
   suffix: string;
   beforeFaq?: ReactNode;
+  careerLayout?: (props: { locale: EncyclopediaLocale; page: SeedPage; navigation: ReactNode; children: ReactNode }) => ReactNode;
   asset?: PersonalityPublicContentAsset;
 }) {
   const { data, locale } = loadSeed(language, suffix);
@@ -217,18 +218,14 @@ export function EncyclopediaPage({ locale: language, suffix, beforeFaq, asset }:
     .filter((item, index, items) => items.findIndex(candidate =>
       candidate.question.trim().toLowerCase() === item.question.trim().toLowerCase()) === index);
 
-  return (
-    <>
-      <JsonLd id="core-encyclopedia-graph" data={seedGraph(data, locale, crumbs, faq, asset)} />
-      <main className="mx-auto max-w-3xl px-4 pb-16 text-slate-800 sm:px-7" data-encyclopedia={seed.id}
-        data-evidence-bytes={jobs.length ? Buffer.byteLength(JSON.stringify(evidenceProps)) : 0}>
-        <header className="flex flex-col gap-4 pb-5 pt-5 sm:gap-5 sm:pb-8 sm:pt-10">
+  const navigation = (
           <nav aria-label={locale === "en" ? "Breadcrumb" : locale === "zh-TW" ? "麵包屑導覽" : "面包屑导航"} className="flex flex-wrap gap-x-2 text-xs text-slate-600">
             {crumbs.map((crumb, index) => index === crumbs.length - 1
               ? <span key={crumb.path} aria-current="page" className="min-w-0 truncate">{crumb.text}</span>
               : <span key={crumb.path} className="flex gap-2"><a className="underline underline-offset-2" href={crumb.path}>{crumb.text}</a><span aria-hidden="true">/</span></span>)}
           </nav>
-          <h1 className="m-0 text-[30px] font-bold leading-[1.16] tracking-tight text-slate-950 sm:text-[44px]">{asset?.title ?? page.title}</h1>
+  );
+  const intro = <>
           <div data-direct-answer className="rounded-2xl border border-sky-200 bg-sky-50 px-4 py-3 sm:p-5">
             <p className="text-xs font-bold text-sky-800">{labels.direct}</p>
             <p className="mt-1 text-[15px] leading-[1.53] text-slate-900 sm:text-base">{page.intro}</p>
@@ -239,7 +236,8 @@ export function EncyclopediaPage({ locale: language, suffix, beforeFaq, asset }:
           <a data-first-cta href="#evidence" className="flex min-h-11 items-center gap-2 self-start rounded-xl border border-sky-700 px-4 py-2 text-sm font-semibold text-sky-900 hover:bg-sky-50 sm:mt-1">
             <span aria-hidden="true">↓</span>{labels.table}
           </a>
-        </header>
+  </>;
+  const content = (
         <div className="space-y-7">
           <section id="evidence" className="scroll-mt-20 space-y-4">
             {page.tables.map((table, index) => seed.id === "riasec-overview" && index === 0
@@ -298,7 +296,28 @@ export function EncyclopediaPage({ locale: language, suffix, beforeFaq, asset }:
             <a className="inline-flex min-h-11 items-center underline" href={data.alternates.en} hrefLang="en">English</a>
           </nav>
         </div>
+  );
+  return (
+    <>
+      <JsonLd id="core-encyclopedia-graph" data={seedGraph(data, locale, crumbs, faq, asset)} />
+      {careerLayout && seed.family === "career-planning" ? careerLayout({
+        locale, page, navigation,
+        children: <div data-encyclopedia={seed.id} className="space-y-6"
+          data-evidence-bytes={jobs.length ? Buffer.byteLength(JSON.stringify(evidenceProps)) : 0}>
+          <div className="flex flex-col gap-4">{intro}</div>
+          {content}
+        </div>,
+      }) : (
+      <main className="mx-auto max-w-3xl px-4 pb-16 text-slate-800 sm:px-7" data-encyclopedia={seed.id}
+        data-evidence-bytes={jobs.length ? Buffer.byteLength(JSON.stringify(evidenceProps)) : 0}>
+        <header className="flex flex-col gap-4 pb-5 pt-5 sm:gap-5 sm:pb-8 sm:pt-10">
+          {navigation}
+          <h1 className="m-0 text-[30px] font-bold leading-[1.16] tracking-tight text-slate-950 sm:text-[44px]">{asset?.title ?? page.title}</h1>
+          {intro}
+        </header>
+        {content}
       </main>
+      )}
       {locale === "zh-TW" && <DeferredCookieBanner locale="zh" traditional />}
     </>
   );

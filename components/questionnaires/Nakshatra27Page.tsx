@@ -1,3 +1,4 @@
+import { EditorialGuide, GuideLinks } from "./EditorialGuide";
 import { TraditionalQuestionnaireCopy } from "./TraditionalQuestionnaireCopy";
 import type { CulturalEditorial } from "@/lib/i18n/zh-TW/culturalSymbolQuestionnaires";
 import { Fragment } from "react";
@@ -50,14 +51,20 @@ export function Nakshatra27GuidePage({ quiz, profile, locale, traditionalCopy }:
   const displayText = (text: string) => traditionalCopy?.(text) ?? text;
   profile = prepareResultProfile(quiz.slug, profile);
   const zh = locale === "zh", entry = questionnairePath(displayLocale, quiz.slug), path = questionnaireGuidePath(displayLocale, quiz.slug, profile.id);
-  return <main className="bg-slate-50 py-10 text-slate-950 [overflow-wrap:anywhere]"><Container className="max-w-3xl">
+  const reading = prepareResultProfile(quiz.slug, profile);
+  return <EditorialGuide
+    locale={displayLocale} title={profile.title[locale]} entry={entry} quizTitle={quiz.title[locale]}
+    guideLabel={zh ? displayText("完整文化指南 · 不含个人出生资料") : "Complete cultural guide · No personal birth details"} sections={reading.sections} prefix={`nakshatra-public-${profile.id}`}
+    schema={<>
     <JsonLd id="questionnaire-guide-breadcrumb" data={buildBreadcrumbJsonLd([{ name: "FermatMind", path: `/${displayLocale}` }, { name: quiz.title[locale], path: entry }, { name: profile.title[locale], path }])} />
     <JsonLd id="questionnaire-guide-page" data={buildWebPageJsonLd({ path, title: profile.title[locale], description: profile.seo!.description[locale], locale })} />
-    <nav aria-label={zh ? displayText("面包屑") : "Breadcrumb"} className="mb-6 text-sm"><Link prefetch={false} href={entry} className="inline-block min-h-11 py-2 underline">{quiz.title[locale]}</Link></nav>
-    <p className="text-sm font-semibold text-violet-800">{zh ? displayText("完整文化指南 · 不含个人出生资料") : "Complete cultural guide · No personal birth details"}</p><h1 className="my-5 text-4xl font-semibold leading-tight">{profile.title[locale]}</h1>
-    <QuestionnaireResultReading quizSlug={quiz.slug} profile={prepareResultProfile(quiz.slug, profile)} locale={locale} headingLevel={2} idPrefix={`nakshatra-public-${profile.id}`} />
+    </>}
+    related={<GuideLinks heading={zh ? displayText("其他出生宿指南") : "Other birth-star guides"} items={quiz.profiles.filter(item => item.id !== profile.id).map(item => ({
+      href: questionnaireGuidePath(displayLocale, quiz.slug, item.id), title: item.title[locale],
+    }))} />}
+  >
+    <QuestionnaireResultReading navigation={false} quizSlug={quiz.slug} profile={reading} locale={locale} headingLevel={2} idPrefix={`nakshatra-public-${profile.id}`} />
     <section aria-labelledby="nakshatra-public-method" className="my-8 space-y-5 leading-8"><h2 id="nakshatra-public-method" className="text-2xl font-semibold">{zh ? displayText("本工具的计算与输入边界") : "This calculator’s convention and input limits"}</h2>{quiz.guide.slice(0, 4).map(s => <section key={s.id}><h3 className="font-semibold">{s.title[locale]}</h3>{s.paragraphs.map((p, i) => <p className="mt-2" key={i}>{p[locale]}</p>)}</section>)}</section>
     <Sources quiz={quiz} locale={locale} /><Link prefetch={false} href={entry} className="my-5 inline-block min-h-11 py-2 font-semibold underline">{zh ? displayText("返回计算器与全部27篇指南") : "Return to the calculator and all 27 guides"}</Link>
-    <nav aria-label={zh ? displayText("其他出生宿指南") : "Other birth-star guides"}><ul className="space-y-3">{quiz.profiles.filter(p => p.id !== profile.id).map(p => <li key={p.id}><Link prefetch={false} href={questionnaireGuidePath(displayLocale, quiz.slug, p.id)} className="inline-block min-h-11 py-2 underline">{p.title[locale]}</Link></li>)}</ul></nav>
-  </Container></main>;
+  </EditorialGuide>;
 }

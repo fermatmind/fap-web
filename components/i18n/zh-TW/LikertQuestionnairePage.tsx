@@ -1,3 +1,5 @@
+import { TraditionalGuide } from "./TraditionalGuide";
+import { usesEditorialGuide } from "@/lib/questionnaires/editorialGuides";
 import { QuizArticleLink } from "@/components/tests/QuizArticleLink";
 import { DISC_LANDING_PATH } from "@/lib/questionnaires/discRoutes";
 import { isModeABatchFour } from "@/lib/entertainment/modeABatchFour";
@@ -278,14 +280,16 @@ export async function LikertQuestionnairePage({ slug, take, profile }: Stage) {
       <a href={reference.url} target="_blank" rel="noopener noreferrer" className="inline-block min-h-11 py-2 underline">{index + 1}. {reference.title.zh}</a>
     </li>)}</ol>
   </section> : null;
-  if (result) return <article className="mx-auto w-full max-w-3xl space-y-6 px-[var(--fm-container-gutter)] py-10">
-    {languages}
+  const editorial = result && usesEditorialGuide("zh-TW", slug, result.id);
+  if (result) return <TraditionalGuide slug={slug} entry={slug === "disc" ? `/zh-TW${DISC_LANDING_PATH}` : entry} quizTitle={quiz.title.zh}
+    profile={result} profiles={quiz.profiles} languages={languages}
+    originalIntro={<>
     <Link href={slug === "disc" ? `/zh-TW${DISC_LANDING_PATH}` : entry} className="inline-block min-h-11 py-2 underline">{quiz.title.zh}</Link>
-    <h1 className="text-3xl font-bold">{result.title.zh}</h1>
+    <h1 className="text-3xl font-bold">{result.title.zh}</h1></>}>
     {(isModeABatchThree(slug) || isModeABatchFour(slug)) && <PublicGuideShare url={CANONICAL_SITE_URL + questionnaireGuidePath("zh-TW", slug, result.id)} locale="zh-TW" />}
-    <p className="leading-8">{result.summary.zh}</p>
+    {!editorial && <p className="leading-8">{result.summary.zh}</p>}
     {slug === "character-strengths" && <PublicGuideShare url={CANONICAL_SITE_URL + questionnaireGuidePath("zh-TW", slug, result.id)} locale="zh-TW" />}
-    <QuestionnaireResultReading quizSlug={slug} profile={result} locale="zh" traditional headingLevel={2} mode="guide" showSummary={false}
+    <QuestionnaireResultReading navigation={editorial ? false : undefined} quizSlug={slug} profile={result} locale="zh" traditional headingLevel={2} mode="guide" showSummary={false}
       sectionSupplement={slug === "moral-alignment" ? {
         sectionId: "comparison",
         content: <p>對照相鄰位置的解讀：
@@ -312,7 +316,7 @@ export async function LikertQuestionnairePage({ slug, take, profile }: Stage) {
     {traitsAttribution}
     {references}
     <Link href={`${entry}/take`} className="inline-block min-h-11 py-2 font-semibold underline">開始免費測驗</Link>
-  </article>;
+  </TraditionalGuide>;
 
   if (Disc || FoodChoice) {
     const displayText = await loadTraditionalAssessmentText();

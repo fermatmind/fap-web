@@ -1,3 +1,4 @@
+import { withSinsArt } from "@/components/articles/SinsArticle";
 import { liveArticles } from "@/lib/sevenSinsLocal/article";
 import { languageLinks, peers } from "@/lib/sevenSinsLocal/alternates";
 import { article as sinsArticle, slug as sinsSlug } from "@/lib/sevenSinsLocal/registry";
@@ -149,7 +150,7 @@ export default async function TraditionalArticlePage({ params }: RouteProps) {
   const body = preparedHtml
     ? <div dangerouslySetInnerHTML={{ __html: career94InBody ? cleanCareer94AnchorsInSanitizedHtml(preparedHtml.html, locale) : preparedHtml.html }}
         className="fm-article-body-flow" />
-    : renderSimpleMarkdown(article.contentMd, options);
+    : withSinsArt(renderSimpleMarkdown(article.contentMd, options), slug, locale);
   const assessmentLinks = (article.landingSurface?.ctaBundle ?? []).flatMap((item) => {
     const href = item.kind === "start_test" ? relatedAssessmentHref(item.href) : null;
     return href ? [{ ...item, href }] : [];
