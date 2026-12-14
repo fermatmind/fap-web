@@ -6,8 +6,8 @@
   "summary": "Der Test von FermatMind greift die sieben Todsünden und die sieben Tugenden als kulturelle Bilder auf. In 28 Fragen geht es um den Alltag der letzten vier Wochen. Je zwei Antworten ergeben einen eigenen Wert. Ein Netzdiagramm zeigt alle 14 Werte. Sieben Erläuterungen und eine speicherbare Ergebniskarte ergänzen den kostenlosen Test. Er regt zum Nachdenken an und stellt keine Diagnose.",
   "faq": [
     {
-      "q": "Wie lange dauert der Test?",
-      "a": "Bei zügigem Antworten etwa 4–5 Minuten."
+      "q": "Wie lange dauert der Test? Kann ich ihn wiederholen?",
+      "a": "Etwa 4–5 Minuten. Speichere dein Ergebnis vorher als Bild, wenn du es behalten möchtest. Beim Neustart werden deine bisherigen Antworten gelöscht."
     },
     {
       "q": "Ist er kostenlos?",
@@ -28,37 +28,15 @@
     {
       "q": "Was steht auf der Karte?",
       "a": "Das Diagramm und deine Werte lassen sich als PNG mit 1080 × 1440 Pixeln speichern."
+    },
+    {
+      "q": "Was unterscheidet diesen Test von Varianten mit 35 oder 70 Fragen und kostenpflichtigen Berichten?",
+      "a": "Die 28 Fragen von FermatMind ergeben 14 Werte aus je zwei Antworten. Ergebnis und Bild sind kostenlos. Andere Tests können andere Fragen und Rechenwege verwenden. Ihre Werte sind deshalb nicht direkt vergleichbar."
+    },
+    {
+      "q": "Wie genau ist der Test? Eignet er sich für eine Diagnose?",
+      "a": "Die Werte helfen dir, über die letzten vier Wochen nachzudenken. Zuverlässigkeit und Gültigkeit des Tests sind nicht belegt. Er erlaubt weder eine Diagnose noch ein Urteil über deine Persönlichkeit oder deinen moralischen Wert."
     }
-  ],
-  "questions": [
-    "Wenn ich mich mit einem Thema gut auskenne, gehe ich meist davon aus, dass mein Urteil verlässlicher ist als das anderer.",
-    "Wenn mich jemand auf einen tatsächlichen Fehler hinweist, bin ich bereit zuzugeben, dass ich falschlag.",
-    "Wenn wir gemeinsam etwas abschließen, möchte ich mehr Anerkennung dafür bekommen als die anderen.",
-    "Wenn ich über einen gemeinsamen Erfolg spreche, benenne ich den Beitrag der anderen.",
-    "Selbst wenn ich genug habe, möchte ich bei Gelegenheit einen zusätzlichen Anteil der verfügbaren Mittel für mich behalten.",
-    "Habe ich etwas übrig, das jemand anderes braucht, biete ich an, es zu teilen.",
-    "Wird ein zusätzlicher Vorteil verteilt, möchte ich einen größeren Anteil, auch wenn die anderen denselben Anspruch haben.",
-    "Wenn jemand Hilfe braucht und ich Zeit übrig habe, bin ich bereit, einen Teil davon zu schenken.",
-    "Wenn ich mich stark zu jemandem hingezogen fühle, verspüre ich den Drang, rasch mehr intime Nähe aufzubauen.",
-    "Bevor ich bei intimer Nähe einen Schritt weitergehe, vergewissere ich mich, dass die andere Person das auch möchte.",
-    "Bei starker Anziehung lasse ich mich leicht vom Impuls des Augenblicks mitreißen.",
-    "Auch bei gegenseitiger Anziehung gehe ich in einem Tempo vor, mit dem ich mich wohlfühle.",
-    "Bekommt jemand in ähnlicher Lage eine Chance, die ich mir gewünscht habe, fällt es mir schwer, sie der Person zu gönnen.",
-    "Auch wenn ich dieselbe Chance wollte, bin ich bereit, der Person, die sie bekommen hat, aufrichtig zu gratulieren.",
-    "Wenn es bei jemandem in vergleichbarer Lage besser zu laufen scheint, denke ich immer wieder daran, was mir fehlt.",
-    "Wenn ich merke, dass jemand in meinem Umfeld Schwierigkeiten hat, bin ich bereit, zuerst herauszufinden, was die Person braucht.",
-    "Beim Naschen, Videoschauen oder Spielen überschreite ich oft die geplante Menge oder Dauer.",
-    "Bevor ich mit etwas anfange, das mir Spaß macht und länger dauern kann, lege ich fest, wann ich aufhöre.",
-    "Selbst wenn ich schon zufrieden bin, greife ich leicht noch einmal zu, solange die Belohnung verfügbar ist.",
-    "Wenn ich merke, dass ich genug habe, kann ich an der selbst gesetzten Grenze aufhören.",
-    "Wenn ich mich gekränkt fühle, antworte ich meist sofort in scharfem Ton.",
-    "Wenn bei einer Meinungsverschiedenheit Ärger in mir aufsteigt, nehme ich mir vor der Antwort einen Moment Zeit.",
-    "Nach einem Streit denke ich immer wieder darüber nach, wie ich mit Worten zurückschlagen könnte.",
-    "Wenn sich etwas nicht sofort klären lässt, gebe ich der anderen Person Zeit, sich darum zu kümmern.",
-    "Auch wenn ich den ersten Schritt kenne, schiebe ich den Beginn einer nötigen Aufgabe oft auf.",
-    "Wenn mir eine Aufgabe anspruchsvoll erscheint, beginne ich mit einem kleinen Schritt, den ich bewältigen kann.",
-    "Auch nach ausreichend Erholung warte ich oft noch, bevor ich wieder aufnehme, was ich mir vorgenommen habe.",
-    "Wenn eine wichtige Aufgabe mehrere Tage dauert, nehme ich mir Zeit, um immer wieder ein kleines Stück voranzukommen."
   ],
   "options": [
     "Trifft gar nicht auf mich zu",
@@ -581,5 +559,91 @@
     "even": "Die Spitzenwerte liegen nah beieinander. Vergleiche zwei Situationen aus den letzten Wochen.",
     "scope": "Jeder Wert reicht von 0 bis 100 und bezieht sich auf die letzten vier Wochen. Beide Seiten werden getrennt berechnet.",
     "saveNote": "Prüfe vor dem Teilen, was auf dem Bild zu sehen ist."
+  },
+  "items": {
+    "VIRTUES_DUAL_001": "Wenn ich mich mit einem Thema gut auskenne, gehe ich meist davon aus, dass mein Urteil verlässlicher ist als das anderer.",
+    "VIRTUES_DUAL_002": "Wenn mich jemand auf einen tatsächlichen Fehler hinweist, bin ich bereit zuzugeben, dass ich falschlag.",
+    "VIRTUES_DUAL_003": "Wenn wir gemeinsam etwas abschließen, möchte ich mehr Anerkennung dafür bekommen als die anderen.",
+    "VIRTUES_DUAL_004": "Wenn ich über einen gemeinsamen Erfolg spreche, benenne ich den Beitrag der anderen.",
+    "VIRTUES_DUAL_005": "Selbst wenn ich genug habe, möchte ich bei Gelegenheit einen zusätzlichen Anteil der verfügbaren Mittel für mich behalten.",
+    "VIRTUES_DUAL_006": "Habe ich etwas übrig, das jemand anderes braucht, biete ich an, es zu teilen.",
+    "VIRTUES_DUAL_007": "Wird ein zusätzlicher Vorteil verteilt, möchte ich einen größeren Anteil, auch wenn die anderen denselben Anspruch haben.",
+    "VIRTUES_DUAL_008": "Wenn jemand Hilfe braucht und ich Zeit übrig habe, bin ich bereit, einen Teil davon zu schenken.",
+    "VIRTUES_DUAL_009": "Wenn ich mich stark zu jemandem hingezogen fühle, verspüre ich den Drang, rasch mehr intime Nähe aufzubauen.",
+    "VIRTUES_DUAL_010": "Bevor ich bei intimer Nähe einen Schritt weitergehe, vergewissere ich mich, dass die andere Person das auch möchte.",
+    "VIRTUES_DUAL_011": "Bei starker Anziehung lasse ich mich leicht vom Impuls des Augenblicks mitreißen.",
+    "VIRTUES_DUAL_012": "Auch bei gegenseitiger Anziehung gehe ich in einem Tempo vor, mit dem ich mich wohlfühle.",
+    "VIRTUES_DUAL_013": "Bekommt jemand in ähnlicher Lage eine Chance, die ich mir gewünscht habe, fällt es mir schwer, sie der Person zu gönnen.",
+    "VIRTUES_DUAL_014": "Auch wenn ich dieselbe Chance wollte, bin ich bereit, der Person, die sie bekommen hat, aufrichtig zu gratulieren.",
+    "VIRTUES_DUAL_015": "Wenn es bei jemandem in vergleichbarer Lage besser zu laufen scheint, denke ich immer wieder daran, was mir fehlt.",
+    "VIRTUES_DUAL_016": "Wenn ich merke, dass jemand in meinem Umfeld Schwierigkeiten hat, bin ich bereit, zuerst herauszufinden, was die Person braucht.",
+    "VIRTUES_DUAL_017": "Beim Naschen, Videoschauen oder Spielen überschreite ich oft die geplante Menge oder Dauer.",
+    "VIRTUES_DUAL_018": "Bevor ich mit etwas anfange, das mir Spaß macht und länger dauern kann, lege ich fest, wann ich aufhöre.",
+    "VIRTUES_DUAL_019": "Selbst wenn ich schon zufrieden bin, greife ich leicht noch einmal zu, solange die Belohnung verfügbar ist.",
+    "VIRTUES_DUAL_020": "Wenn ich merke, dass ich genug habe, kann ich an der selbst gesetzten Grenze aufhören.",
+    "VIRTUES_DUAL_021": "Wenn ich mich gekränkt fühle, antworte ich meist sofort in scharfem Ton.",
+    "VIRTUES_DUAL_022": "Wenn bei einer Meinungsverschiedenheit Ärger in mir aufsteigt, nehme ich mir vor der Antwort einen Moment Zeit.",
+    "VIRTUES_DUAL_023": "Nach einem Streit denke ich immer wieder darüber nach, wie ich mit Worten zurückschlagen könnte.",
+    "VIRTUES_DUAL_024": "Wenn sich etwas nicht sofort klären lässt, gebe ich der anderen Person Zeit, sich darum zu kümmern.",
+    "VIRTUES_DUAL_025": "Auch wenn ich den ersten Schritt kenne, schiebe ich den Beginn einer nötigen Aufgabe oft auf.",
+    "VIRTUES_DUAL_026": "Wenn mir eine Aufgabe anspruchsvoll erscheint, beginne ich mit einem kleinen Schritt, den ich bewältigen kann.",
+    "VIRTUES_DUAL_027": "Auch nach ausreichend Erholung warte ich oft noch, bevor ich wieder aufnehme, was ich mir vorgenommen habe.",
+    "VIRTUES_DUAL_028": "Wenn eine wichtige Aufgabe mehrere Tage dauert, nehme ich mir Zeit, um immer wieder ein kleines Stück voranzukommen."
+  },
+  "feature": {
+    "intro": "28 Fragen zu deinen letzten 4 Wochen. Vergleiche 14 Werte im Netzdiagramm und speichere es kostenlos als Bild.",
+    "jump": "7 Paare ansehen",
+    "signals": "7 Reaktionspaare aus dem Alltag",
+    "first": "Erster Impuls",
+    "other": "Andere Reaktion",
+    "toc": "Inhalt",
+    "back": "Zurück zur Testbeschreibung",
+    "answered": "Beantwortet",
+    "reading": "Je weiter ein Punkt vom Zentrum entfernt ist, desto stärker hast du den Aussagen dazu zugestimmt. Die beiden Seiten beruhen auf unterschiedlichen Fragen und können beide hohe Werte zeigen. Die Grafik zeigt weder deinen Rang noch ein Urteil über deinen Charakter.",
+    "method": "Ziehe vom Mittelwert der beiden Antworten je Achse 1 ab und multipliziere das Ergebnis mit 25. Gleichstände werden vor dem Runden ermittelt. Die Namen der Todsünden gehen auf den Katechismus der Katholischen Kirche (§ 1866) zurück. Die Auswertung stammt von FermatMind und erlaubt keine Diagnose.",
+    "roles": [
+      [
+        "Dem eigenen Urteil trauen",
+        "Einen Fehler zugeben",
+        "Überzeugt mit offenem Ohr",
+        "Du vertrittst deine Idee mit Nachdruck und änderst deine Meinung, wenn bessere Argumente auftauchen."
+      ],
+      [
+        "Mehr zurücklegen",
+        "Übriges teilen",
+        "Vorsorge mit Herz",
+        "Du willst etwas für dich zurücklegen und teilst trotzdem, was du entbehren kannst."
+      ],
+      [
+        "Schnell Nähe suchen",
+        "Nachfragen, ob beide das wollen",
+        "Leidenschaft mit Feingefühl",
+        "Du möchtest der anderen Person sofort näherkommen und fragst erst, ob sie das auch möchte."
+      ],
+      [
+        "Dich vergleichen",
+        "Dich mitfreuen",
+        "Rivalität mit Applaus",
+        "Es tut weh, dass deine Freundin die erhoffte Chance bekommt, und gleichzeitig freust du dich für sie."
+      ],
+      [
+        "Noch etwas länger genießen",
+        "Rechtzeitig aufhören",
+        "Feierabend trotz Spannung",
+        "Du willst wissen, wie die Serie weitergeht, und schaltest trotzdem aus, um genug Schlaf zu bekommen."
+      ],
+      [
+        "Sofort kontern",
+        "Erst innehalten",
+        "Stiller Vulkan",
+        "Du tippst im Ärger eine Antwort und liest sie vor dem Abschicken noch einmal durch."
+      ],
+      [
+        "Den Anfang aufschieben",
+        "Schrittweise vorankommen",
+        "Später Start, langer Atem",
+        "Der Anfang fällt dir schwer, aber sobald du loslegst, nimmst du dir jeden Tag Zeit für den nächsten Schritt."
+      ]
+    ]
   }
 }

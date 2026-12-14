@@ -65,8 +65,10 @@ test.describe("isolated seven sins preview", () => {
       );
       await expect(page.locator("link[hreflang]")).toHaveCount(0);
       for (let i = 0; i < 28; i++) {
+        await expect(page.locator("progress")).toHaveAttribute("value", String(i));
+        // Exercise distinct taps outside the accidental double-click window.
+        if (i) await page.waitForTimeout(300);
         await page.locator("button[aria-pressed]").nth(4).click();
-        await page.locator("main > button").last().click();
       }
       await expect(page.locator("main details")).toHaveCount(7);
       await expect(page.locator("main h1")).toBeFocused();
@@ -83,7 +85,7 @@ test.describe("isolated seven sins preview", () => {
       await expect(page.locator("#pair-6")).toBeFocused();
       const dl = page.waitForEvent("download");
       await page.locator("main > button").first().click();
-      expect((await dl).suggestedFilename()).toBe("FermatMind-14.png");
+      expect((await dl).suggestedFilename()).toBe(`fermatmind-seven-sins-result-${locale}.png`);
       const previewButton = page.locator("main > button").nth(1);
       await previewButton.click();
       await expect(page.locator("dialog")).toBeVisible();
@@ -101,7 +103,7 @@ test.describe("isolated seven sins preview", () => {
       await page.keyboard.press("Escape");
       await expect(previewButton).toBeFocused();
       await page.locator("main > button").last().click();
-      await expect(page.locator("progress")).toHaveAttribute("value", "1");
+      await expect(page.locator("progress")).toHaveAttribute("value", "0");
       await expect(page.locator("button[aria-pressed=true]")).toHaveCount(0);
       expect(tracking).toEqual([]);
     });

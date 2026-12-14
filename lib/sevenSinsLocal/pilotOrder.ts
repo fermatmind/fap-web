@@ -1,0 +1,1 @@
+export const order = [2, 4, 1, 6, 3, 5, 0];

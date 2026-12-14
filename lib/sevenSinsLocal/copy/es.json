@@ -6,8 +6,8 @@
   "summary": "El test de los siete pecados capitales y las siete virtudes de FermatMind reúne 28 preguntas sobre las últimas cuatro semanas. Cada par de respuestas da lugar a una puntuación independiente. El resultado gratuito incluye un gráfico de radar con 14 valores, siete guías con ejemplos cotidianos y una tarjeta para guardar. La prueba sirve para reflexionar sobre las propias reacciones y no ofrece un diagnóstico.",
   "faq": [
     {
-      "q": "¿Cuánto tarda?",
-      "a": "Unos 4–5 minutos si respondes sin detenerte mucho."
+      "q": "¿Cuánto tarda el test y puedo repetirlo?",
+      "a": "Unos 4–5 minutos. Guarda primero la imagen si quieres conservar el resultado. Al repetir el test se borran tus respuestas anteriores."
     },
     {
       "q": "¿Es gratis?",
@@ -28,37 +28,15 @@
     {
       "q": "¿Qué incluye la tarjeta?",
       "a": "Incluye el gráfico y las puntuaciones en una imagen PNG de 1080 × 1440 píxeles."
+    },
+    {
+      "q": "¿En qué se diferencia de las versiones de 35 o 70 preguntas y de los informes de pago?",
+      "a": "Las 28 preguntas de FermatMind dan 14 puntuaciones, con dos respuestas por puntuación. Ver el resultado y guardar la imagen es gratis. Otras versiones pueden usar preguntas y cálculos distintos, así que las cifras no son directamente comparables."
+    },
+    {
+      "q": "¿Qué precisión tiene? ¿Sirve para diagnosticar?",
+      "a": "Estos valores reflejan cómo describiste tus últimas cuatro semanas. No se han verificado la fiabilidad ni la validez del test. No permite diagnosticar ni juzgar tu personalidad o tu valor moral."
     }
-  ],
-  "questions": [
-    "Cuando conozco bien un tema, suelo dar por hecho que mi opinión es más fiable que la de los demás.",
-    "Cuando alguien me señala un error que de verdad cometí, estoy dispuesto a reconocer que me equivoqué.",
-    "Cuando terminamos algo en equipo, quiero que se me atribuya a mí una mayor parte del mérito.",
-    "Al hablar de un logro compartido, menciono lo que aportaron los demás.",
-    "Aunque ya tenga suficiente, si se presenta la oportunidad quiero reservarme una parte extra de los recursos.",
-    "Cuando me sobra algo que otra persona necesita, me ofrezco a compartirlo.",
-    "Al repartir un beneficio adicional, quiero recibir una parte mayor aunque los demás tengan el mismo derecho.",
-    "Cuando alguien necesita ayuda y me sobra tiempo, estoy dispuesto a dedicarle parte de ese tiempo.",
-    "Cuando alguien me atrae mucho, siento el impulso de pasar rápidamente a una relación más íntima.",
-    "Antes de dar un paso más en la intimidad, compruebo que la otra persona también lo desea.",
-    "Cuando siento mucha atracción por alguien, me resulta fácil dejarme llevar por el impulso del momento.",
-    "Aunque la atracción sea mutua, avanzo a un ritmo que me resulta cómodo.",
-    "Cuando alguien en una situación similar a la mía consigue una oportunidad que yo quería, me cuesta no sentir resentimiento por ello.",
-    "Aunque quisiera la misma oportunidad, estoy dispuesto a felicitar sinceramente a quien la consiguió.",
-    "Cuando parece que a alguien en circunstancias parecidas le va mejor que a mí, no dejo de pensar en lo que me falta.",
-    "Cuando veo que alguien de mi entorno atraviesa una dificultad, estoy dispuesto a averiguar primero qué necesita.",
-    "Al disfrutar de algo de comer, de videos o de juegos, a menudo supero la cantidad o el tiempo que había previsto.",
-    "Antes de empezar una actividad que disfruto y que puede alargarse, decido a qué hora pararé.",
-    "Aunque ya me sienta satisfecho, si todavía tengo a mano algo que me gusta, me resulta fácil tomar un poco más.",
-    "Cuando siento que ya he tenido suficiente, puedo parar en el límite que me fijé.",
-    "Cuando me siento ofendido, suelo responder enseguida con dureza.",
-    "Si noto que aumenta mi enojo durante un desacuerdo, me doy un momento antes de responder.",
-    "Después de una discusión, sigo pensando en cómo podría devolver el golpe con palabras.",
-    "Cuando algo no puede resolverse de inmediato, le doy tiempo a la otra persona para que se ocupe de ello.",
-    "Aunque sepa cuál es el primer paso, a menudo pospongo el inicio de una tarea que necesito hacer.",
-    "Cuando una tarea me parece exigente, empiezo por un paso pequeño que puedo dar.",
-    "Incluso después de descansar lo suficiente, a menudo tardo en retomar lo que tenía planeado.",
-    "Cuando una tarea importante requiere varios días, reservo tiempo para seguir avanzando poco a poco."
   ],
   "options": [
     "No me describe en absoluto",
@@ -581,5 +559,91 @@
     "even": "Los máximos están cerca. Compara dos situaciones de estas semanas.",
     "scope": "Cada valor va de 0 a 100 y describe tus últimas cuatro semanas. Los dos lados se calculan por separado.",
     "saveNote": "Revisa los datos que aparecen en la imagen antes de compartirla."
+  },
+  "items": {
+    "VIRTUES_DUAL_001": "Cuando conozco bien un tema, suelo dar por hecho que mi opinión es más fiable que la de los demás.",
+    "VIRTUES_DUAL_002": "Cuando alguien me señala un error que de verdad cometí, estoy dispuesto a reconocer que me equivoqué.",
+    "VIRTUES_DUAL_003": "Cuando terminamos algo en equipo, quiero que se me atribuya a mí una mayor parte del mérito.",
+    "VIRTUES_DUAL_004": "Al hablar de un logro compartido, menciono lo que aportaron los demás.",
+    "VIRTUES_DUAL_005": "Aunque ya tenga suficiente, si se presenta la oportunidad quiero reservarme una parte extra de los recursos.",
+    "VIRTUES_DUAL_006": "Cuando me sobra algo que otra persona necesita, me ofrezco a compartirlo.",
+    "VIRTUES_DUAL_007": "Al repartir un beneficio adicional, quiero recibir una parte mayor aunque los demás tengan el mismo derecho.",
+    "VIRTUES_DUAL_008": "Cuando alguien necesita ayuda y me sobra tiempo, estoy dispuesto a dedicarle parte de ese tiempo.",
+    "VIRTUES_DUAL_009": "Cuando alguien me atrae mucho, siento el impulso de pasar rápidamente a una relación más íntima.",
+    "VIRTUES_DUAL_010": "Antes de dar un paso más en la intimidad, compruebo que la otra persona también lo desea.",
+    "VIRTUES_DUAL_011": "Cuando siento mucha atracción por alguien, me resulta fácil dejarme llevar por el impulso del momento.",
+    "VIRTUES_DUAL_012": "Aunque la atracción sea mutua, avanzo a un ritmo que me resulta cómodo.",
+    "VIRTUES_DUAL_013": "Cuando alguien en una situación similar a la mía consigue una oportunidad que yo quería, me cuesta no sentir resentimiento por ello.",
+    "VIRTUES_DUAL_014": "Aunque quisiera la misma oportunidad, estoy dispuesto a felicitar sinceramente a quien la consiguió.",
+    "VIRTUES_DUAL_015": "Cuando parece que a alguien en circunstancias parecidas le va mejor que a mí, no dejo de pensar en lo que me falta.",
+    "VIRTUES_DUAL_016": "Cuando veo que alguien de mi entorno atraviesa una dificultad, estoy dispuesto a averiguar primero qué necesita.",
+    "VIRTUES_DUAL_017": "Al disfrutar de algo de comer, de videos o de juegos, a menudo supero la cantidad o el tiempo que había previsto.",
+    "VIRTUES_DUAL_018": "Antes de empezar una actividad que disfruto y que puede alargarse, decido a qué hora pararé.",
+    "VIRTUES_DUAL_019": "Aunque ya me sienta satisfecho, si todavía tengo a mano algo que me gusta, me resulta fácil tomar un poco más.",
+    "VIRTUES_DUAL_020": "Cuando siento que ya he tenido suficiente, puedo parar en el límite que me fijé.",
+    "VIRTUES_DUAL_021": "Cuando me siento ofendido, suelo responder enseguida con dureza.",
+    "VIRTUES_DUAL_022": "Si noto que aumenta mi enojo durante un desacuerdo, me doy un momento antes de responder.",
+    "VIRTUES_DUAL_023": "Después de una discusión, sigo pensando en cómo podría devolver el golpe con palabras.",
+    "VIRTUES_DUAL_024": "Cuando algo no puede resolverse de inmediato, le doy tiempo a la otra persona para que se ocupe de ello.",
+    "VIRTUES_DUAL_025": "Aunque sepa cuál es el primer paso, a menudo pospongo el inicio de una tarea que necesito hacer.",
+    "VIRTUES_DUAL_026": "Cuando una tarea me parece exigente, empiezo por un paso pequeño que puedo dar.",
+    "VIRTUES_DUAL_027": "Incluso después de descansar lo suficiente, a menudo tardo en retomar lo que tenía planeado.",
+    "VIRTUES_DUAL_028": "Cuando una tarea importante requiere varios días, reservo tiempo para seguir avanzando poco a poco."
+  },
+  "feature": {
+    "intro": "28 preguntas sobre tus últimas 4 semanas. Compara 14 puntuaciones en un gráfico de radar y guarda la imagen gratis.",
+    "jump": "Ver los 7 pares",
+    "signals": "7 pares de reacciones cotidianas",
+    "first": "Primer impulso",
+    "other": "Otra reacción",
+    "toc": "Índice",
+    "back": "Volver a la descripción del test",
+    "answered": "Respuestas",
+    "reading": "Cuanto más lejos del centro, más te describes así en tus respuestas. Cada lado usa preguntas distintas, así que ambos pueden puntuar alto. El gráfico no te compara con otras personas ni juzga tu carácter.",
+    "method": "A la media de cada dos respuestas se le resta 1 y el resultado se multiplica por 25. Los empates se determinan antes de redondear. La lista de pecados se inspira en el Catecismo de la Iglesia Católica (§1866). La puntuación es propia de FermatMind y no ofrece un diagnóstico.",
+    "roles": [
+      [
+        "Confiar en tu criterio",
+        "Admitir un error",
+        "Convicción y oído atento",
+        "Defiendes tu propuesta con firmeza y, si aparecen mejores argumentos, cambias de opinión."
+      ],
+      [
+        "Guardar algo más",
+        "Compartir lo que sobra",
+        "La reserva solidaria",
+        "Quieres guardar algo por si acaso, pero compartes lo que te sobra con quien lo necesita."
+      ],
+      [
+        "Buscar más intimidad",
+        "Confirmar el deseo mutuo",
+        "Pasión con pausa",
+        "Sientes ganas de acercarte enseguida y te detienes a preguntar si la otra persona también quiere."
+      ],
+      [
+        "Compararte con alguien",
+        "Celebrar su éxito",
+        "Rival en primera fila",
+        "Te duele que una amiga consiga la oportunidad que querías y aun así te alegras por ella de corazón."
+      ],
+      [
+        "Seguir un poco más",
+        "Parar a tiempo",
+        "Un episodio y a dormir",
+        "Quieres saber qué pasa en el próximo episodio, pero apagas la pantalla para descansar."
+      ],
+      [
+        "Contestar de golpe",
+        "Pensar antes de responder",
+        "Volcán silencioso",
+        "Escribes una respuesta en caliente y la relees antes de enviarla."
+      ],
+      [
+        "Aplazar el inicio",
+        "Avanzar paso a paso",
+        "Arranque lento, paso firme",
+        "Te cuesta empezar, pero una vez en marcha encuentras un rato cada día para avanzar."
+      ]
+    ]
   }
 }

@@ -1,3 +1,4 @@
+import { DocumentSchema } from "./DocumentSchema";
 import type { PageProps } from "@/lib/sevenSinsLocal/content";
 import { article, test, guides } from "@/lib/sevenSinsLocal/registry";
 import s from "./local.module.css";
@@ -10,17 +11,31 @@ export function Guide({
 }: PageProps & { hasArticle: boolean; index: number }) {
   const r = copy.report;
   const p = copy.pairs[index];
+  const title =
+    p.sin +
+    (lang === "ja" ? "と" : " · ") +
+    p.virtue +
+    (lang === "ja" ? "｜" : " — ") +
+    p.title;
   return (
     <main className={s.read}>
       <a href={"/" + lang + test}>
         {lang === "ar" ? "→" : "←"} {copy.h1}
       </a>
-      <p>
-        {p.sin} · {p.virtue}
-      </p>
-      <h1>{p.title}</h1>
+      <DocumentSchema
+        lang={lang}
+        suffix={guides[index]}
+        name={title}
+        parent={copy.h1}
+      />
+      <h1>{title}</h1>
       <p>{r.public}</p>
       <p>{p.hook}</p>
+      {
+        <a className={s.start} href={"/" + lang + test + "/take"}>
+          {u[0]} {lang === "ar" ? "←" : "→"}
+        </a>
+      }
       <nav aria-label={r.choose}>
         <ol>
           {p.sections.map((section, i) => (
@@ -34,7 +49,7 @@ export function Guide({
       {p.sections.map((part, i) => (
         <section key={i}>
           <h2 id={"part-" + i}>{part.title}</h2>
-          {part.paragraphs.map((text, j) => (
+          {part.paragraphs.slice(0, i === 4 ? 2 : undefined).map((text, j) => (
             <p key={j}>{text}</p>
           ))}
         </section>

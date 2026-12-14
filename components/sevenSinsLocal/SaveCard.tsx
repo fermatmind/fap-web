@@ -22,7 +22,7 @@ export function SaveCard(props: PageProps & { rows: Scores }) {
       if (blob.current) URL.revokeObjectURL(blob.current);
     };
   }, []);
-  const filename = "FermatMind-14.png";
+  const filename = "fermatmind-seven-sins-result-" + props.lang + ".png";
   async function save(open: boolean) {
     if (pending.current) return;
     pending.current = true;
