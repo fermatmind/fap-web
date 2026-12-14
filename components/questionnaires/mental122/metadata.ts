@@ -25,3 +25,9 @@ export const mentalGuideDescription = {
   "zh-TW": "看懂 30 題心理年齡測驗的五級計分、0–120 分與 1–122 歲的換算，了解動物圖卡風格、實際年齡差和好友互猜玩法。",
   en: "See how 30 five-choice answers become a score of 0–120 and an animal card for ages 1–122. Learn how to read your age gap and share a mystery card.",
 };
+
+export const mentalMethod = {
+  "en": "Each of the five choices scores 0–4 points, with the direction set by the question. Multiply the 12 pace items’ subtotal by 33 and the other 18 items’ subtotal by 28. Add the two products and divide by 30. The conversion table maps the resulting 0–120 points to ages 1–122. Your real age plays no part.",
+  "zh": "每题五档，按题目方向计 0–4 分。12 道节奏题的小计乘 33，另外 18 道的小计乘 28，相加后除以 30，得到 0–120 分。再按分段表换算成 1–122 岁，实际年龄不参与计分。",
+  "zh-TW": "每題五個選項，依題目方向計 0–4 分。12 道步調題的小計乘以 33，另外 18 道的小計乘以 28，兩者相加後除以 30，得到 0–120 分。再依分段表換算成 1–122 歲，實際年齡不影響計分。"
+} as const;
