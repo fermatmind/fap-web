@@ -133,7 +133,12 @@ describe("T001 DISC complete source questionnaire", () => {
         for (const section of discResultProfile(profile).sections) for (const paragraph of section.paragraphs) expect(root.textContent).toContain(paragraph[locale]);
         if (locale === "en") expect(root.textContent).not.toMatch(/\p{Script=Han}/u);
         expect(String(metadata.alternates?.canonical)).toBe(`https://fermatmind.com${path}`);
-        expect(metadata.alternates?.languages).toMatchObject({ en: `https://fermatmind.com${questionnaireGuidePath("en", "disc", profile.id)}`, "zh-CN": `https://fermatmind.com${questionnaireGuidePath("zh", "disc", profile.id)}` });
+        if (profile.id.startsWith("tied-")) {
+          expect(metadata.alternates?.languages).toBeUndefined();
+          expect(metadata.robots).toMatchObject({ index: false, follow: true });
+        } else {
+          expect(metadata.alternates?.languages).toMatchObject({ en: `https://fermatmind.com${questionnaireGuidePath("en", "disc", profile.id)}`, "zh-CN": `https://fermatmind.com${questionnaireGuidePath("zh", "disc", profile.id)}` });
+        }
         expect(rendered).toContain("application/ld+json");
         expect(rendered).toContain(`href="/${locale}/tests/disc-behavioral-style-test#take-test"`);
       }

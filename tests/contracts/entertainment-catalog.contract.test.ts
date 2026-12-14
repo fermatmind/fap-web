@@ -1,3 +1,4 @@
+import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import { paths as guidePaths } from "@/lib/entertainment/roundGuides";
 import { GLOBAL_HISTORY_PORTRAITS_UPDATED, GLOBAL_HISTORY_UPDATED, globalHistoryAtlasPath, globalHistoryPath, globalHistoryResultPath } from "@/lib/entertainment/global-history/config";
 import { historyPeople } from "@/lib/entertainment/global-history/people";
@@ -242,7 +243,7 @@ describe("original entertainment catalog", () => {
       }
     }
     expectedEntries.push(...TRADITIONAL_PUBLIC_PATHS.map(path => ({ loc: `https://fermatmind.com/zh-TW${path}` } as typeof expectedEntries[number])));
-    const eligibleEntries = expectedEntries.filter(({ loc }) => !isArchivedEntertainmentPath(new URL(loc).pathname));
+    const eligibleEntries = expectedEntries.filter(({ loc }) => !isArchivedEntertainmentPath(new URL(loc).pathname) && !isExcludedResult(new URL(loc).pathname));
     deepStrictEqual(entries, eligibleEntries.sort((a, b) => a.loc.localeCompare(b.loc)));
     const expectedTestCount = eligibleEntries.filter(({ loc }) =>
       /^\/(?:en|zh|zh-TW)\/tests(?:\/|$)/.test(new URL(loc).pathname),
