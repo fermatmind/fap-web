@@ -6,7 +6,7 @@ import { SevenSinsLanding } from "@/components/questionnaires/SevenSinsLanding";
 import { sevenSinsChineseGuideProfile } from "@/lib/questionnaires/sevenSinsChineseSeo";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Container } from "@/components/layout/Container";
+import { EditorialGuide, GuideLinks } from "@/components/questionnaires/EditorialGuide";
 import { notFound } from "next/navigation";
 import { traditionalSevenSins as quiz } from "@/lib/i18n/zh-TW/sevenSins";
 import { sevenSinsDisplay } from "@/lib/i18n/zh-TW/sevenSinsUi";
@@ -34,7 +34,23 @@ function Languages({ path }: { path: string }) {
 export async function SevenSinsTraditionalPage({ path }: { path: string }) {
   if (path === `${entry}/take`) return <SevenSinsTake />;
   const profile = quiz.profiles.find(profile => path === `${entry}/results/${profile.id}`);
-  if (profile) return <><Container as="main" className="space-y-6 py-10"><p>公開閱讀指南，不含任何人的作答或分數。</p><SevenSinsReading profile={profile} level={1} afterIntro={<SevenSinsExploreLink locale="zh-TW" />} /><SevenSinsExploreLink locale="zh-TW" /><div className="flex flex-wrap gap-5"><Link href={entry} className="min-h-11 py-2 underline">返回測試介紹</Link><Link href={`${entry}#questionnaire-results`} className="min-h-11 py-2 underline">比較全部七組</Link><Link href={`${entry}/take`} className="min-h-11 py-2 underline">開始免費測試</Link></div></Container>{languageLinks("zh-TW",path.slice(6), await liveArticles())??<Languages path={path} />}</>;
+  if (profile) {
+    const display = sevenSinsChineseGuideProfile(quiz.slug, "zh", profile);
+    const sections = profile.sections.map(section => ({
+      id: section.id, title: { ...section.title, zh: section.title["zh-TW"] },
+      paragraphs: section.paragraphs.map(p => ({ ...p, zh: p["zh-TW"] })),
+    }));
+    return <>
+      <EditorialGuide locale="zh-TW" entry={entry} quizTitle={quiz.title["zh-TW"]} guideLabel="公開閱讀指南"
+        title={sevenSinsDisplay(display.title.zh, "zh-TW")} summary={sevenSinsDisplay(display.summary.zh, "zh-TW")}
+        sections={sections} related={<GuideLinks heading="比較其他結果" items={quiz.profiles.filter(p => p.id !== profile.id).map(p => ({
+          href: `${entry}/results/${p.id}`, title: p.title["zh-TW"],
+        }))} />}>
+        <p>公開閱讀指南，不含任何人的作答或分數。</p><SevenSinsReading profile={profile} level={1} afterIntro={<SevenSinsExploreLink locale="zh-TW" />} /><SevenSinsExploreLink locale="zh-TW" /><div className="flex flex-wrap gap-5"><Link href={entry} className="min-h-11 py-2 underline">返回測試介紹</Link><Link href={`${entry}#questionnaire-results`} className="min-h-11 py-2 underline">比較全部七組</Link><Link href={`${entry}/take`} className="min-h-11 py-2 underline">開始免費測試</Link></div>
+      </EditorialGuide>
+      {languageLinks("zh-TW",path.slice(6), await liveArticles()) ?? <Languages path={path} />}
+    </>;
+  }
   if (path !== entry) notFound();
   return <><SevenSinsLanding quiz={quiz} locale="zh-TW" />{languageLinks("zh-TW",path.slice(6), await liveArticles())}</>;
 }

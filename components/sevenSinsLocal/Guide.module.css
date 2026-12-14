@@ -1,0 +1,31 @@
+/* The separate international document does not load the site-wide reset. */
+:global(body):has(.start) {
+  margin: 0;
+  background: white;
+  color: #111827;
+}
+:global(main.fm-article-page):has(.start) {
+  --fm-text: #111827;
+  --fm-border: #e5e7eb;
+  --fm-accent: #163a60;
+  --fm-space-3: 12px;
+  --fm-space-4: 16px;
+  --font-sans: "Sins Local";
+}
+:global(main.fm-article-page):has(.start) * { box-sizing: border-box; }
+:global(main.fm-article-page):has(.start) :is(dl, dd) { margin: 0; }
+:global(main.fm-article-page):has(.start) summary { cursor: pointer; }
+:global(main.fm-article-page):has(.start) h2 { scroll-margin-top: 90px; }
+:global(main.fm-article-page):has(.start) :is(:global(.fm-article-meta), :global(.fm-article-inline-meta)) a { color: inherit; }
+:global(main.fm-article-page):has(.start) :global(.fm-article-reading-progress) { transform-origin: left; }
+:global([dir=rtl]) :global(main.fm-article-page):has(.start) :global(.fm-article-reading-progress) { transform-origin: right; }
+:global(.fm-article-prose) a.start {
+  display: inline-block;
+  background: #111827;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+}
+:global(main.fm-article-page):has(.start) :global(.fm-article-related) ul { list-style: none; padding: 0; margin: 0; }

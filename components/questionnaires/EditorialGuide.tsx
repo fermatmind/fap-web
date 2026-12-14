@@ -3,60 +3,95 @@ import { ArticleReadingNavigation } from "@/components/articles/ArticleReadingNa
 import Link from "next/link";
 import { editorialReadingMinutes } from "@/lib/content/articleEditorial";
 import type { QuestionnaireSection } from "@/lib/questionnaires/types";
-import type { Locale } from "@/lib/i18n/locales";
+import type { DisplayLocale } from "@/lib/i18n/locales";
 import "@/app/article-editorial.css";
 import styles from "./EditorialGuide.module.css";
 
 type Props = {
-  locale: Locale;
+  locale: DisplayLocale;
   title: string;
-  summary: string;
+  summary?: string;
+  prefix?: string;
+  navigation?: ReactNode;
   sections: QuestionnaireSection[];
   entry: string;
   quizTitle: string;
   guideLabel: string;
-  related: ReactNode;
-  schema: ReactNode;
+  related?: ReactNode;
+  schema?: ReactNode;
   children: ReactNode;
 };
 
-export function EditorialGuide({ locale, title, summary, sections, entry, quizTitle, guideLabel, related, schema, children }: Props) {
-  const zh = locale === "zh";
-  const text = sections.flatMap(section => section.paragraphs.map(p => p[locale])).join(" ");
+export function EditorialGuide({ locale, title, summary, sections, prefix = "report", ...rest }: Props) {
+  const zh = locale !== "en";
+  const key = zh ? "zh" : "en";
+  const text = sections.flatMap(section => section.paragraphs.map(p => p[key])).join(" ");
   const minutes = editorialReadingMinutes(text, locale);
-  const duration = zh ? `约 ${minutes} 分钟` : `${minutes} min read`;
-  const testLink = <Link prefetch={false} href={entry}>{quizTitle}</Link>;
+  const duration = locale === "zh-TW" ? `約 ${minutes} 分鐘` : zh ? `约 ${minutes} 分钟` : `${minutes} min read`;
+
   const headings = sections.map(({ id, title }) => ({
-    id: "report-" + id,
+    id: prefix + "-" + id,
     level: 2,
-    text: title[locale],
+    text: title[key],
   }));
 
+  const labels = locale === "zh-TW" ? ["解讀資訊", "測驗", "閱讀", "章節", "說明"]
+    : zh ? ["解读信息", "测评", "阅读", "章节", "说明"]
+    : ["Guide details", "Test", "Reading time", "Sections", "Scope"];
+  return <GuideLayout {...rest} locale={locale} title={title} summary={summary} headings={headings} labels={labels} duration={duration} />;
+}
+
+type LayoutProps = Omit<Props, "sections" | "prefix" | "guideLabel"> & {
+  headings: { id: string; text: string; level: number }[];
+  labels: string[];
+  duration?: string;
+  guideLabel?: string;
+  language?: string;
+  tocLabel?: string;
+};
+
+export function GuideLayout({ locale, language = locale, title, summary, entry, quizTitle, headings, labels,
+  guideLabel, duration, tocLabel, navigation, related, schema, children }: LayoutProps) {
+  const testLink = <Link prefetch={false} href={entry}>{quizTitle}</Link>;
   return (
-    <main className={`fm-article-page ${styles.guide}`} data-language={locale} data-public-guide="editorial">
+    <main className={`fm-article-page ${styles.guide}`} data-language={language} data-public-guide="editorial">
       {schema}
       <header className="fm-article-page-header">
         <h1>{title}</h1>
-        <p className="fm-article-deck">{summary}</p>
-        <div className="fm-article-inline-meta">{testLink}<span>{duration}</span><span>{guideLabel}</span></div>
+        {summary && <p className="fm-article-deck">{summary}</p>}
+        <div className="fm-article-inline-meta">{testLink}{duration && <span>{duration}</span>}{guideLabel && <span>{guideLabel}</span>}</div>
+        {navigation && <div className="fm-article-extra-nav">{navigation}</div>}
       </header>
       <div className="fm-article-layout" data-contents={headings.length > 0 || undefined}>
-        <ArticleReadingNavigation locale={locale} headings={headings} />
+        <ArticleReadingNavigation locale={locale} tocLabel={tocLabel} headings={headings} />
         <div className="fm-article-main">
           <article className="fm-article-prose" data-testid="article-detail-content">
             {children}
           </article>
         </div>
-        <aside className="fm-article-sidebar" aria-label={locale === "zh" ? "解读信息" : "Guide details"}>
+        <aside className="fm-article-sidebar" aria-label={labels[0]}>
           <dl className="fm-article-meta">
-            <div><dt>{zh ? "测评" : "Test"}</dt><dd>{testLink}</dd></div>
-            <div><dt>{zh ? "阅读" : "Reading time"}</dt><dd>{duration}</dd></div>
-            <div><dt>{zh ? "章节" : "Sections"}</dt><dd>{sections.length}</dd></div>
-            <div><dt>{zh ? "说明" : "Scope"}</dt><dd><p>{guideLabel}</p></dd></div>
+            <div><dt>{labels[1]}</dt><dd>{testLink}</dd></div>
+            {duration && <div><dt>{labels[2]}</dt><dd>{duration}</dd></div>}
+            <div><dt>{labels[3]}</dt><dd>{headings.length}</dd></div>
+            {guideLabel && <div><dt>{labels[4]}</dt><dd><p>{guideLabel}</p></dd></div>}
           </dl>
           {related}
         </aside>
       </div>
     </main>
   );
+}
+
+export function GuideLinks({ heading, items }: {
+  heading: string;
+  items: { href: string; title: string }[];
+}) {
+  if (!items.length) return null;
+  return <section className="fm-article-related" aria-label={heading}>
+    <h2>{heading}</h2>
+    <ul>{items.map(({ href, title }) => <li key={href}><Link prefetch={false} href={href}>
+      <span className="fm-article-related-title">{title}</span>
+    </Link></li>)}</ul>
+  </section>;
 }

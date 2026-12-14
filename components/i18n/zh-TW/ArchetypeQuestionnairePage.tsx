@@ -1,3 +1,5 @@
+import { TraditionalGuide } from "./TraditionalGuide";
+import { usesEditorialGuide } from "@/lib/questionnaires/editorialGuides";
 import { QuizArticleLink } from "@/components/tests/QuizArticleLink";
 import { getArchiveExperience } from "@/lib/entertainment/archiveExperience";
 import { ArchiveReadingSnapshot } from "@/components/questionnaires/ArchiveQuestionnaireExperience";
@@ -117,12 +119,14 @@ export async function ArchetypeQuestionnairePage({ slug, profile, take }: Stage)
   const bleach = slug === "bleach" ? bleachPresentation(result.id) : undefined;
   const philosopher = slug === "philosopher-personality-test";
   const portraitCopy = bleach || philosopher ? traditionalPortraitCopy(await loadTraditionalAssessmentText()) : undefined;
-  return <article className="mx-auto w-full max-w-3xl space-y-6 px-[var(--fm-container-gutter)] py-10">
-    {languages}
+  const editorial = result && usesEditorialGuide("zh-TW", slug, result.id);
+  return <TraditionalGuide slug={slug} entry={entry} quizTitle={quiz.title.zh}
+    profile={result} profiles={quiz.profiles} languages={languages}
+    originalIntro={<>
     <Link href={entry} className="inline-block min-h-11 py-2 underline">{quiz.title.zh}</Link>
     <p className="text-sm font-semibold">完整公開指南</p>
     <h1 className="text-3xl font-bold sm:text-4xl">{result.title.zh}</h1>
-    <p className="leading-8">{result.summary.zh}</p>
+    <p className="leading-8">{result.summary.zh}</p></>}>
     <ArchiveReadingSnapshot slug={slug} id={result.id} locale="zh-TW" />
     {(getArchiveExperience(slug) || ["cyberpunk-edgerunners", "aura-color"].includes(slug) || isModeABatchTwo(slug) || isModeABatchThree(slug) || isModeABatchFour(slug)) && <PublicGuideShare url={publicGuideUrl(questionnaireGuidePath("zh-TW", slug, result.id))} locale="zh-TW" />}
     {slug === "space-marine-chapter" && <SpaceMarineChapterGuideIntro profile={result} locale="zh" displayLocale="zh-TW" />}
@@ -156,20 +160,20 @@ export async function ArchetypeQuestionnairePage({ slug, profile, take }: Stage)
     <p className="text-sm leading-7">這份公開指南只提供閱讀參考，沒有任何人的作答紀錄。</p>
     <Link href={`${entry}/take`} className="inline-block min-h-11 py-2 font-semibold underline">開始免費測驗</Link>
     {slug === "aura-color" && <Link href={`${entry}#questionnaire-results`} className="inline-block min-h-11 py-2 underline">對照七種光環顏色</Link>}
-    <QuestionnaireResultReading quizSlug={slug} profile={result} locale="zh" traditional headingLevel={2} mode="guide" showSummary={false} />
+    <QuestionnaireResultReading navigation={editorial ? false : undefined} quizSlug={slug} profile={result} locale="zh" traditional headingLevel={2} mode="guide" showSummary={false} />
     <QuizArticleLink slug={slug} locale="zh-TW" guide={result.id} />
     <details>
       <summary className="min-h-11 cursor-pointer py-2 font-semibold">本指南的適用範圍與讀法</summary>
       <p className="leading-8">{quiz.description.zh}</p>
     </details>
-    {bleach ? <BleachCharacterDirectory quiz={quiz} locale="zh" displayLocale="zh-TW" copy={portraitCopy} publicGuide /> : <section className="space-y-4">
+    {!editorial && (bleach ? <BleachCharacterDirectory quiz={quiz} locale="zh" displayLocale="zh-TW" copy={portraitCopy} publicGuide /> : <section className="space-y-4">
       <h2 className="text-2xl font-semibold">其他公開結果指南</h2>
       <ul className="grid gap-3 sm:grid-cols-2">
         {quiz.profiles.filter(item => item.id !== profile).map(item => <li key={item.id}>
           <Link href={questionnaireGuidePath("zh-TW", slug, item.id)} className="inline-block min-h-11 py-2 underline">{item.title.zh}</Link>
         </li>)}
       </ul>
-    </section>}
+    </section>)}
     <section className="space-y-4">
       <h2 className="text-2xl font-semibold">計分方法與閱讀指引</h2>
       {quiz.guide.map(section => <section key={section.id} className="space-y-3">
@@ -184,5 +188,5 @@ export async function ArchetypeQuestionnairePage({ slug, profile, take }: Stage)
       </section>)}
     </section>
     <Link href={entry} className="inline-block min-h-11 py-2 font-semibold underline">返回測驗介紹</Link>
-  </article>;
+  </TraditionalGuide>;
 }

@@ -12,3 +12,6 @@
   .guide :global(.fm-article-related-title) { text-wrap: balance; }
   .guide :global(.fm-article-related) li + li { margin-top: 16px; }
 }
+/* The blog navigation already lists these same chapter anchors on both breakpoints. */
+.guide [data-birth-number-guide] > details:first-child:has(nav),
+.guide [data-reading-mode="guide"] > nav:has(a[href^="#natal-public-"]) { display: none; }

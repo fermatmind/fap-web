@@ -1,3 +1,4 @@
+import { EditorialGuide, GuideLinks } from "./EditorialGuide";
 import type { Questionnaire } from "@/lib/questionnaires/types";
 import { TraditionalQuestionnaireCopy } from "./TraditionalQuestionnaireCopy";
 import type { CulturalEditorial } from "@/lib/i18n/zh-TW/culturalSymbolQuestionnaires";
@@ -45,16 +46,21 @@ export function BirthNumberGuidePage({ quiz, profile, locale, traditionalCopy }:
   const displayLocale = traditionalCopy ? "zh-TW" : locale;
   const displayText = (text: string) => traditionalCopy?.(text) ?? text;
   const zh = locale === "zh", entry = questionnairePath(displayLocale, quiz.slug), path = questionnaireGuidePath(displayLocale, quiz.slug, profile.id);
-  return <main className="bg-slate-50 py-10 text-slate-950 [overflow-wrap:anywhere]"><Container className="max-w-3xl">
+  const reading = prepareResultProfile(quiz.slug, profile);
+  return <EditorialGuide
+    locale={displayLocale} title={profile.title[locale]} entry={entry} quizTitle={quiz.title[locale]}
+    guideLabel={zh ? displayText("原创符号故事 · 完整读法免费") : "Original symbolic story · Full guide, free"} sections={reading.sections} prefix={`birth-public-${profile.id}`}
+    schema={<>
     <JsonLd id="questionnaire-guide-breadcrumb" data={buildBreadcrumbJsonLd([{ name: "FermatMind", path: `/${displayLocale}` }, { name: quiz.title[locale], path: entry }, { name: profile.title[locale], path }])} />
     <JsonLd id="questionnaire-guide-page" data={buildWebPageJsonLd({ path, title: profile.title[locale], description: profile.seo!.description[locale], locale })} />
-    <nav aria-label={zh ? displayText("面包屑") : "Breadcrumb"} className="mb-6 text-sm"><Link prefetch={false} className="underline" href={entry}>{quiz.title[locale]}</Link></nav>
-    <p className="text-sm font-semibold text-violet-800">{zh ? displayText("原创符号故事 · 完整读法免费") : "Original symbolic story · Full guide, free"}</p>
-    <h1 className="mt-3 text-4xl font-semibold leading-tight">{profile.title[locale]}</h1>
+    </>}
+    related={<GuideLinks heading={zh ? displayText("其他符号指南") : "Other symbolic guides"} items={quiz.profiles.filter(item => item.id !== profile.id).map(item => ({
+      href: questionnaireGuidePath(displayLocale, quiz.slug, item.id), title: item.title[locale],
+    }))} />}
+  >
     <p className="my-5 leading-8 text-slate-600">{zh ? displayText("本篇公开指南不需要生日。运算规则说明标签怎样产生，故事、情境与问题由费马原创，不据此推断人格或未来。") : "This public guide needs no birth date. The rule explains how a label is produced; FermatMind wrote the story, scenes and questions without inferring personality or the future."}</p>
-    <BirthNumberGuideBody profile={{ ...profile, ...prepareResultProfile(quiz.slug, profile) }} locale={locale} headingLevel={2} idPrefix={`birth-public-${profile.id}`} displayCopy={traditionalCopy} />
+    <BirthNumberGuideBody profile={{ ...profile, ...reading }} locale={locale} headingLevel={2} idPrefix={`birth-public-${profile.id}`} displayCopy={traditionalCopy} />
     <BirthNumberAttribution quiz={quiz} locale={locale} displayCopy={traditionalCopy} />
     <Link prefetch={false} className="my-5 inline-block min-h-11 py-2 font-semibold underline" href={entry}>{zh ? displayText("查看两种规则并计算") : "See both rules and calculate"}</Link>
-    <nav aria-label={zh ? displayText("其他符号指南") : "Other symbolic guides"}><ul className="space-y-3">{quiz.profiles.filter(item => item.id !== profile.id).map(item => <li key={item.id}><Link prefetch={false} className="inline-block min-h-11 py-2 underline" href={questionnaireGuidePath(displayLocale, quiz.slug, item.id)}>{item.title[locale]}</Link></li>)}</ul></nav>
-  </Container></main>;
+  </EditorialGuide>;
 }
