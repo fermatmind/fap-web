@@ -34,7 +34,7 @@ function Languages({ path }: { path: string }) {
 export async function SevenSinsTraditionalPage({ path }: { path: string }) {
   if (path === `${entry}/take`) return <SevenSinsTake />;
   const profile = quiz.profiles.find(profile => path === `${entry}/results/${profile.id}`);
-  if (profile) return <Container as="main" className="space-y-6 py-10">{languageLinks("zh-TW",path.slice(6), await liveArticles())??<Languages path={path} />}<p>公開閱讀指南，不含任何人的作答或分數。</p><SevenSinsReading profile={profile} level={1} afterIntro={<SevenSinsExploreLink locale="zh-TW" />} /><SevenSinsExploreLink locale="zh-TW" /><div className="flex flex-wrap gap-5"><Link href={entry} className="min-h-11 py-2 underline">返回測試介紹</Link><Link href={`${entry}#questionnaire-results`} className="min-h-11 py-2 underline">比較全部七組</Link><Link href={`${entry}/take`} className="min-h-11 py-2 underline">開始免費測試</Link></div></Container>;
+  if (profile) return <><Container as="main" className="space-y-6 py-10"><p>公開閱讀指南，不含任何人的作答或分數。</p><SevenSinsReading profile={profile} level={1} afterIntro={<SevenSinsExploreLink locale="zh-TW" />} /><SevenSinsExploreLink locale="zh-TW" /><div className="flex flex-wrap gap-5"><Link href={entry} className="min-h-11 py-2 underline">返回測試介紹</Link><Link href={`${entry}#questionnaire-results`} className="min-h-11 py-2 underline">比較全部七組</Link><Link href={`${entry}/take`} className="min-h-11 py-2 underline">開始免費測試</Link></div></Container>{languageLinks("zh-TW",path.slice(6), await liveArticles())??<Languages path={path} />}</>;
   if (path !== entry) notFound();
-  return <>{languageLinks("zh-TW",path.slice(6), await liveArticles())}<SevenSinsLanding quiz={quiz} locale="zh-TW" /></>;
+  return <><SevenSinsLanding quiz={quiz} locale="zh-TW" />{languageLinks("zh-TW",path.slice(6), await liveArticles())}</>;
 }

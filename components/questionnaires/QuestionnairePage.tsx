@@ -847,7 +847,7 @@ return <QuestionnaireClient quiz={Object.keys(resultReadingProps).length ? quiz 
 })();
   if (take) return engine;
   if (hasCharacterLanding(slug)) return <CharacterQuizLanding quiz={quiz} locale={locale} slug={slug} />;
-  if (quiz.slug === "seven-sins-virtues-test") return <>{!take && languageLinks(locale,sinsTest, await liveArticles())}<SevenSinsLanding quiz={quiz} locale={locale} /></>;
+  if (quiz.slug === "seven-sins-virtues-test") return <><SevenSinsLanding quiz={quiz} locale={locale} />{!take && languageLinks(locale,sinsTest, await liveArticles())}</>;
   const gapEditorial = completionGapEditorial[slug];
   const resultGuide = quiz.slug === "delulu-test" ? prepareQuestionnaireResultReadings(quiz).guide : quiz.guide;
   const path = questionnairePath(locale, slug);

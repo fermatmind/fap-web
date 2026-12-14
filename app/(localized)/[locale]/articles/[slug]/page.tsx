@@ -275,10 +275,9 @@ export async function generateMetadata({
     : {
         ...metadata.alternates,
         canonical: passport.canonical,
-        languages: {
+        languages: cluster ?? {
           ...passport.languages,
           ...(traditionalAlternate ? { "zh-TW": traditionalAlternate } : {}),
-          ...(cluster ?? {}),
         },
       };
 
@@ -409,7 +408,7 @@ export default async function ArticleDetailPage({
     : [];
 
   return (
-    <ArticleEditorialLayout locale={locale} article={article} categoryLabel={categoryLabel} related={related} headings={headings}
+    <><ArticleEditorialLayout locale={locale} article={article} categoryLabel={categoryLabel} related={related} headings={headings}
       editorial={editorial.enabled} sourceChecked={editorial.sources && article.publicReview?.reviewState === "approved"}
       schema={<>
       {articleJsonLd ? <JsonLd id={`article-jsonld-${slug}`} data={articleJsonLd} /> : null}
@@ -417,7 +416,7 @@ export default async function ArticleDetailPage({
       {shouldRenderStandaloneFaqJsonLd ? <JsonLd id={`article-faq-${slug}`} data={buildFAQPageJsonLd(faqItems)} /> : null}
       </>}
       navigation={<>
-        {(slug===sinsSlug ? languageLinks(locale,sinsArticle, await liveArticles()):null) ?? <ArticleLanguageNavigation article={article} />}
+        {slug !== sinsSlug && <ArticleLanguageNavigation article={article} />}
         {introJumps.length > 0 ? (
           <nav aria-label="Quick jumps" className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
             {introJumps.map(({ href, label }) => (
@@ -500,5 +499,6 @@ export default async function ArticleDetailPage({
         ? <PublicReviewStatus review={article.publicReview} locale={locale} testId="article-public-review" /> : null}
       {!editorial.enabled && <BlogFeedLink locale={locale} />}
     </ArticleEditorialLayout>
+    {slug === sinsSlug && languageLinks(locale, sinsArticle, await liveArticles())}</>
   );
 }

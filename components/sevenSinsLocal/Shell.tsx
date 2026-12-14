@@ -1,4 +1,6 @@
 import { liveArticles } from "@/lib/sevenSinsLocal/article";
+import { LanguageButton } from "./Languages";
+import type { Lang } from "@/lib/sevenSinsLocal/registry";
 import Link from "next/link";
 import { languageLinks } from "@/lib/sevenSinsLocal/alternates";
 import s from "./local.module.css";
@@ -7,7 +9,7 @@ export async function Shell({
   suffix,
   children,
 }: {
-  lang: string;
+  lang: Lang;
   suffix: string;
   children: React.ReactNode;
 }) {
@@ -17,7 +19,7 @@ export async function Shell({
         <Link prefetch={false} href="/en" lang="en">
           FermatMind
         </Link>
-        <span>VII / VII</span>
+        {suffix ? <LanguageButton lang={lang} /> : <span>VII / VII</span>}
       </header>
       {children}
       {languageLinks(lang, suffix, suffix ? await liveArticles() : [])}
