@@ -160,6 +160,7 @@ export function Report({
                   <div className="vMeter">
                     <div style={{ width: s.percentage + "%", background: colors[k] }} />
                   </div>
+                  <div style={{ textAlign: "center", fontSize: 14 }}>50% · {t("中点", "中點", "Midpoint")}</div>
                   <p>{notes[k]}</p>
                   <b>
                     {t("净分", "淨分", "Net")}　{pos} − {pos - s.sum} = {signed(s.sum)}　·　M = {s.maximum}

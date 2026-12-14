@@ -29,10 +29,11 @@ for (const locale of ["zh", "zh-TW", "en"] as const) {
         expect.arrayContaining(["BreadcrumbList", suffix ? "WebPage" : "WebApplication"]),
       );
       if (suffix) {
+        await expect(page.locator('a[href^="' + entry + '#8V-"]')).toHaveCount(3);
         await expect(page.locator('a[href="' + entry + '"]').first()).toBeVisible();
         continue;
       }
-      await expect(page.locator(".vChapter")).toHaveCount(9);
+      await expect(page.locator(".vChapter")).toHaveCount(11);
       await expect(page.locator("#axes a")).toHaveCount(8);
       for (const p of bank.profiles)
         await expect(page.locator('#axes a[href="' + entry + "/results/" + p.id + '"]')).toHaveCount(1);
@@ -40,7 +41,7 @@ for (const locale of ["zh", "zh-TW", "en"] as const) {
         page.locator('#compare a[href="' + entry.replace("8-values-political", "political-coordinates") + '"]'),
       ).toHaveCount(1);
       const faqs = schema.find((e) => e["@type"] === "FAQPage").mainEntity;
-      expect(faqs).toHaveLength(5);
+      expect(faqs).toHaveLength(8);
       for (const [i, q] of faqs.entries()) {
         const dom = page.locator("#faq details").nth(i);
         await expect(dom.locator("summary")).toHaveText(q.name);
@@ -48,7 +49,15 @@ for (const locale of ["zh", "zh-TW", "en"] as const) {
       }
       await expect(page.locator("#example .vPair")).toContainText("51.3%");
       await expect(page.locator("#example .vPair")).toContainText("48.4%");
-      await page.locator("#example button").nth(2).click();
+      for (const [i, n] of [
+        [0, 1],
+        [2, 4],
+        [1, 2],
+      ]) {
+        await page.locator("#example button").nth(i).click();
+        await expect(page.locator("#example .vPair strong")).toHaveCount(n);
+      }
+      await page.locator("#example button").nth(5).click();
       await expect(page.locator("#example .vPair")).toContainText("50.0%");
     }
   });

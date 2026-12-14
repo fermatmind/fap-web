@@ -15,9 +15,9 @@ function checkFlagshipLanding(markup: string, slug: string, where: string) {
   expect(landing, where).not.toBeNull();
   if (slug === "8-values-political") {
     expect(landing!.querySelectorAll("h1"), where).toHaveLength(1);
-    expect(landing!.querySelectorAll(".vChapter"), where).toHaveLength(9);
+    expect(landing!.querySelectorAll(".vChapter"), where).toHaveLength(11);
     expect(landing!.querySelectorAll("#axes a[href*='/results/']"), where).toHaveLength(8);
-    expect(landing!.querySelectorAll("#faq details"), where).toHaveLength(5);
+    expect(landing!.querySelectorAll("#faq details"), where).toHaveLength(8);
     expect(landing!.querySelectorAll("#vFirst [role=radio]"), where).toHaveLength(5);
     expect(markup, where).not.toMatch(retiredDraftCopy);
     return;

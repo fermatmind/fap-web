@@ -487,3 +487,87 @@
 .vResultTop strong {
   color: #ffcf8c;
 }
+.vGallery {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 32px;
+  align-items: center;
+}
+.vSwitch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0 22px;
+}
+.vSwitch button {
+  border: 1px solid #b6cce0;
+  border-radius: 12px;
+  background: white;
+  padding: 9px 15px;
+  color: #183654;
+  cursor: pointer;
+  min-height: 44px;
+}
+.vSwitch button[aria-pressed="true"] {
+  background: #163558;
+  color: white;
+  border-color: #163558;
+}
+.vPage .vChart {
+  width: 100%;
+  table-layout: fixed;
+  text-align: left;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  margin: 20px 0;
+}
+.vChart :is(th, td) {
+  padding: 14px 18px;
+  border-bottom: 1px solid #d9e5ef;
+  vertical-align: top;
+}
+.vChart thead {
+  background: #123456;
+  color: white;
+}
+.vChart th:first-child {
+  width: 22%;
+}
+.vChart tbody tr:nth-child(even) {
+  background: #f0f6fb;
+}
+.vPage .vLead h1 {
+  margin-bottom: 0;
+}
+.vLead .vSubtitle {
+  font:
+    bold clamp(26px, 2.65vw, 42px) / 1.28 Georgia,
+    "Songti SC",
+    "Songti TC",
+    serif;
+  margin: 12px 0 24px;
+  color: #ffcf8c;
+  display: block;
+  text-wrap: balance;
+}
+@media (max-width: 790px) {
+  .vGallery {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  .vSwitch button {
+    font-size: 14px;
+    padding: 7px 10px;
+  }
+  .vChart :is(th, td) {
+    padding: 10px 6px;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+  }
+  .vChart th:first-child {
+    width: 25%;
+  }
+}

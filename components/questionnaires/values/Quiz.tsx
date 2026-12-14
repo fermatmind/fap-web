@@ -201,11 +201,19 @@ export function Example({ text }: { text: FormText }) {
     const frame = requestAnimationFrame(() => setReady(true));
     return () => cancelAnimationFrame(frame);
   }, []);
-  const points = contributions(5, id),
-    scores = compute(questions.map((_, j) => (j === 5 ? id : "3")))!;
+  const [item, setItem] = useState(5);
+  const points = contributions(item, id),
+    scores = compute(questions.map((_, j) => (j === item ? id : "3")))!;
   return (
     <div className="vPanel">
-      <h3>{text.prompts[5]}</h3>
+      <div className="vOptions">
+        {[1, 5, 17].map((i) => (
+          <button key={i} disabled={!ready} aria-pressed={i === item} onClick={() => setItem(i)}>
+            {copy(text.lang)("第 " + (i + 1) + " 题", "第 " + (i + 1) + " 題", "Question " + (i + 1))}
+          </button>
+        ))}
+      </div>
+      <h3>{text.prompts[item]}</h3>
       <div className="vOptions">
         {text.labels.map((label, j) => (
           <button key={j} disabled={!ready} aria-pressed={id === String(j + 1)} onClick={() => choose(String(j + 1))}>
@@ -214,17 +222,20 @@ export function Example({ text }: { text: FormText }) {
         ))}
       </div>
       <div className="vPair" aria-live="polite">
-        {[0, 2].map((k) => (
-          <div key={k}>
-            <b>
-              {text.titles[k]} · {text.poles[k][0]}
-            </b>
-            <strong>{scores[axes[k].axis].percentage.toFixed(1)}%</strong>
-            <p>
-              {points[k].multiplier} × ({signed(points[k].weight)}) = {signed(points[k].points)}
-            </p>
-          </div>
-        ))}
+        {points
+          .map((p, k) => (p.weight ? k : -1))
+          .filter((k) => k >= 0)
+          .map((k) => (
+            <div key={k}>
+              <b>
+                {text.titles[k]} · {text.poles[k][0]}
+              </b>
+              <strong>{scores[axes[k].axis].percentage.toFixed(1)}%</strong>
+              <p>
+                {points[k].multiplier} × ({signed(points[k].weight)}) = {signed(points[k].points)}
+              </p>
+            </div>
+          ))}
       </div>
     </div>
   );

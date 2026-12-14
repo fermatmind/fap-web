@@ -3,6 +3,8 @@ import { useId } from "react";
 import QRCode from "qrcode";
 import { axes, colors, copy, entry, cardCopy, type FormText, type Scores } from "./model";
 
+export const markerX = (complement: number) => 40 + complement * 5.2;
+
 function qr(url: string) {
   const m = QRCode.create(url, { errorCorrectionLevel: "M" }).modules;
   let d = "";
@@ -147,7 +149,7 @@ export function Poster({
         axes.map(({ axis }, j) => {
           const s = scores[axis],
             color = colors[j],
-            x = 40 + s.percentage * 5.2;
+            x = markerX(s.complement);
           return (
             <g key={axis} transform={"translate(0 " + (264 + dy * 0.42 + j * (94 + dy * 0.13)) + ")"}>
               <rect x="21" width="558" height="87" rx="14" fill="#050e21" opacity=".46" />

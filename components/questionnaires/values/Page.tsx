@@ -1,4 +1,6 @@
-import { eightValuesResultProfile } from "@/lib/questionnaires/result-content/8-values-political";
+import { Gallery } from "./Gallery";
+import { Spectrum, Bands, Compare } from "./Sections";
+import { guideSections } from "./Guides";
 import { notFound } from "next/navigation";
 import { CANONICAL_SITE_URL as origin } from "@/lib/site";
 import { loadTraditionalValuesOrientations } from "@/lib/i18n/zh-TW/valuesOrientationsQuestionnaires";
@@ -13,7 +15,6 @@ import {
   copy,
   entry,
   questions,
-  nicknameRule,
   sampleChoices,
   type FormText,
 } from "./model";
@@ -28,15 +29,15 @@ function prepare(locale: string) {
     path = entry(lang),
     url = origin + path;
   const title = t(
-    "8values 中文测试｜70 题政治倾向测试与四轴解读",
-    "8values 繁體中文測驗｜70 題政治價值觀測驗與四軸解讀",
-    "Free 8values Political Test | 70 Questions & Four Scores",
+    "8values 中文测试｜免费 70 题政治倾向与价值观测试 - 费马测试",
+    "8values 繁體中文測驗｜免費 70 題政治傾向與價值觀測試 - 費馬測試",
+    "Free 8values Test | Political Values Quiz – FermatMind",
   );
   const name = t("8values 中文测试", "8values 繁體中文測驗", "8values Political Test");
   const description = t(
-    "用简体中文完成 70 道政治价值观题，约 15 分钟，免注册。免费查看经济、外交、公民、社会四轴分数和逐题明细，试算一道关税题如何影响两条轴。",
-    "用繁體中文回答 70 題，約 15 分鐘，免註冊。免費查看經濟、外交、公民、社會四軸百分比和逐題明細，試算關稅題如何影響兩個分數。",
-    "Take the free 70-question 8values political quiz in about 15 minutes. Explore four pairs of scores, check each answer’s effect and save a card without signing up.",
+    "免注册完成 8values 中文版 70 道政治倾向测试题，免费查看经济、外交、公民、社会四轴百分比、58 种结果昵称和逐题得分。了解政治光谱与意识形态的区别。",
+    "免註冊完成 8values 中文版政治傾向測驗。回答 70 題，免費查看經濟、外交、公民與社會四軸百分比、58 種結果暱稱及逐題分析，認識政治光譜與意識形態的差異。",
+    "Take the free 70-question 8values quiz in about 15 minutes. Explore your political values across four axes, discover one of 58 profiles and see how each answer affects your scores.",
   );
   return { lang, t, path, url, title, name, description } as const;
 }
@@ -79,15 +80,15 @@ export async function valuesPage(locale: string, take: boolean) {
         <section id="vRead">
           <h2>{t("八个端点的完整解读", "八個端點的完整解讀", "All eight reading guides")}</h2>
           {bank.profiles.map((profile) => {
-            const reader = lang === "zh-TW" ? profile : eightValuesResultProfile(profile);
+            const reader = guideSections(lang, profile.id);
             return (
               <details key={profile.id}>
                 <summary>{profile.title[l]}</summary>
-                {reader.sections.map((s) => (
-                  <div key={s.id}>
-                    <h3>{s.title[l]}</h3>
-                    {s.paragraphs.map((p, i) => (
-                      <p key={i}>{p[l]}</p>
+                {reader.map((s) => (
+                  <div key={s.title}>
+                    <h3>{s.title}</h3>
+                    {s.body.map((p, i) => (
+                      <p key={i}>{p}</p>
                     ))}
                   </div>
                 ))}
@@ -99,72 +100,106 @@ export async function valuesPage(locale: string, take: boolean) {
     );
   const faq = [
     [
+      t("8values 中文测试免费吗？", "8values 繁體中文測驗免費嗎？", "Is the 8values quiz free?"),
       t(
-        "8values 中文测试免费吗？需要多长时间？",
-        "8values 繁體中文測驗免費嗎？要花多久？",
-        "Is 8values free, and how long does it take?",
+        "免注册，四轴分数、昵称、逐题明细和分享图都免费。",
+        "免註冊，四軸分數、暱稱、逐題明細與分享圖都免費。",
+        "No sign-up is required. Scores, the profile, individual answers and share cards are free.",
       ),
+    ],
+    [
+      t("70 题要多久？能改答案吗？", "70 題要多久？能改答案嗎？", "How long does it take? Can I change an answer?"),
       t(
-        "免注册，70 题约需 15 分钟，不限时。四轴结果、逐题明细和高清图片都可以免费查看或保存。",
-        "免註冊，70 題約需 15 分鐘，不限時。四軸結果、逐題明細與高畫質圖片都能免費查看或儲存。",
-        "Allow about 15 minutes for 70 untimed questions. All four scores, the answer breakdown and downloadable cards are free. No account is needed.",
+        "约 15 分钟，不限时。可以返回上一题，也能从报告明细改答并重新计分。刷新会清空进度。",
+        "約 15 分鐘，不限時。可回上一題，也能從報告明細修改答案並重新計分。重新整理會清除進度。",
+        "Allow about 15 minutes. There is no timer. Go back or edit an answer in the report to recalculate. Reloading clears progress.",
       ),
     ],
     [
       t(
-        "这是 8values 原版吗？为什么没有意识形态标签？",
-        "這是 8values 原版嗎？為什麼沒有意識形態標籤？",
-        "Is this the original 8values quiz? Why is there no ideology match?",
+        "这是 8values 官网或 GitHub 原版吗？",
+        "這是 8values 官網或 GitHub 原版嗎？",
+        "Is this the official 8values website?",
       ),
       t(
-        "这是费马根据开源题本制作的独立版本，沿用固定版的英文题目和权重。四组数字无法唯一对应一种政治身份，因此费马只解释各轴。",
-        "這是費馬依開源題本製作的獨立版本，保留固定版本的英文題目與權重。四組數字無法唯一對應一種政治身分，因此只解讀各軸。",
-        "FermatMind independently adapted a fixed edition of the English items and weights. Multiple sets of views can produce the same scores, so this version reports the axes without assigning an ideology.",
-      ),
-    ],
-    [
-      t("全选中立会怎样？50% 就是中间派吗？", "全部選中立會怎樣？50% 就是中間派嗎？", "Does 50% make me a centrist?"),
-      t(
-        "全选中立时四轴都是 50% 对 50%。赞成和反对带来的加权分也可能正好抵消。只看中点，无法区分这两种答卷。",
-        "全選中立時四軸都是 50% 對 50%。贊成與反對的加權分數也可能剛好抵銷，光看中點無法區分這兩種作答。",
-        "Choosing neutral throughout gives four 50–50 splits. Opposing contributions can also cancel out. A midpoint alone cannot tell these responses apart.",
+        "这是费马独立制作的中文版。原版在 8values.github.io，费马沿用 GitHub 版本 3971ed8 的英文题目与权重，另加中文翻译和结果解读。",
+        "這是費馬獨立製作的繁體中文版。原版在 8values.github.io，費馬沿用 GitHub 版本 3971ed8 的英文題目與權重，另加翻譯與解讀。",
+        "FermatMind is an independent adaptation. The original is at 8values.github.io. We use the English items and weights from GitHub revision 3971ed8 with our own reports.",
       ),
     ],
     [
       t(
-        "选错能改吗？刷新后能继续吗？",
-        "選錯能改嗎？重新整理後能繼續嗎？",
-        "Can I change answers or resume after a refresh?",
+        "8values 能测出我的政治意识形态吗？",
+        "8values 能測出我的政治意識形態嗎？",
+        "Can 8values identify my political ideology?",
       ),
       t(
-        "用上一题回看，完成后也可以在逐题明细里修改并重新计分。刷新会清空进度，建议一次答完。",
-        "可用上一題回看，完成後也能在明細修改並重新計分。重新整理會清除進度，建議一次完成。",
-        "Go back while answering or edit any item in the finished report to recalculate. Refreshing clears progress, so finish in one sitting.",
+        "四轴概括本次选择。不同理由可能得到相同分数，不能据此认定政治身份。",
+        "四軸呈現這次的選擇。不同的理由可能得到相同分數，無法據此認定政治身分。",
+        "Different reasons can lead to identical scores. A four-axis result cannot establish a political identity.",
       ),
     ],
     [
       t(
-        "邀请朋友时会公开我的分数吗？",
-        "邀請朋友時會公開我的分數嗎？",
-        "Can I invite friends without sharing my scores?",
+        "四轴百分比怎么看？50% 就是中间派吗？",
+        "四軸百分比怎麼看？50% 就是中間派嗎？",
+        "How do I read 50% on an axis?",
       ),
       t(
-        "默认邀请图不含个人分数。主动选“晒结果”才会显示四轴百分比。两种图片都不含逐题回答，二维码只打开公开测试页。",
-        "預設邀請圖不含個人分數。選擇「分享結果」才會顯示四軸百分比。兩種圖片都不含逐題回答，QR Code 只開啟公開測驗頁。",
-        "The default invitation omits your scores. Choose My scores to include the four pairs of percentages. Neither card contains individual answers. The QR code opens the public quiz.",
+        "同一轴两端合计 100%。全选中立或正负分抵消都能得到 50%，无法据此判断左右派。",
+        "同一軸兩端合計 100%。全選中立或正負分抵銷都會得到 50%，不能據此判定左右派。",
+        "Each pair totals 100%. Neutral answers and opposing contributions can both give 50%. Neither establishes that you are a centrist.",
+      ),
+    ],
+    [
+      t(
+        "为什么不同版本的结果不一样？",
+        "8values 和「社會資本」是同一份測驗嗎？",
+        "Why do versions give different results?",
+      ),
+      t(
+        "先对照题目、译文、权重与标签规则。即使四轴分数相同，不同版本的结果名称也可能不同。",
+        "本版只計經濟、外交、公民與社會四軸。其他網站的「社會資本」測驗另有題目與算法，不能直接換算成這裡的社會軸。",
+        "Check the edition, translation, weights and naming rules. Even identical percentages can produce different names across editions.",
+      ),
+    ],
+    [
+      t("58 个昵称为什么有时只差一道题？", "為什麼改一題就可能換暱稱？", "Why can one answer change my profile?"),
+      t(
+        "改答可能改变前两条轴的顺序，或让第二条轴跨过距中点 5 个百分点的门槛。请同时看分数变化。",
+        "改答可能改變前兩軸的順序，或讓第二軸跨過離中點 5 個百分點的門檻。請一併看分數變化。",
+        "One edit may switch the order of the leading axes or move the runner-up across the five-point threshold. Compare the scores as well.",
+      ),
+    ],
+    [
+      t("邀请朋友会公开我的答案吗？", "邀請朋友會公開我的答案嗎？", "Does inviting friends reveal my answers?"),
+      t(
+        "默认邀请图不含昵称和分数。选择晒结果才会显示昵称与分数。两种图片都不含逐题回答，二维码只打开公开测试页。",
+        "預設邀請圖不含暱稱和分數。選擇分享結果才會顯示暱稱與分數。兩種圖片都不含逐題回答，QR Code 只開啟公開測驗頁。",
+        "The default invitation omits your nickname and scores. Choose the score card to include them. Neither image reveals individual answers. The QR code opens the public test.",
       ),
     ],
   ];
   const headings = [
-    t("8values 政治价值观测试测什么？", "8values 政治價值觀測驗測什麼？", "What does the 8values quiz measure?"),
+    t(
+      "8values 政治价值观测试测什么？",
+      "8values 政治價值觀測驗測什麼？",
+      "What does the 8values Political Values Test measure?",
+    ),
+    t(
+      "政治意识形态、政治光谱和政治立场有什么区别？",
+      "政治意識形態、政治光譜與政治立場有何不同？",
+      "How does a political ideology test differ from a political spectrum test?",
+    ),
     t("四条轴、八个端点怎么看？", "四條軸、八個端點怎麼看？", "How do I read the eight values?"),
+    t("60%、75%、90% 分别表示什么？", "60%、75%、90% 各代表什麼？", "What do 60%, 75% and 90% mean?"),
     t(
       "为什么一道关税题会改变两条轴？",
       "為什麼一題關稅問題會改變兩條軸？",
       "Why does one tariff question move two scores?",
     ),
     t("70 道题怎样换算成百分比？", "70 題如何換算成百分比？", "How are 70 answers converted to percentages?"),
-    t("两个 50%，答案会一样吗？", "兩個 50%，答案會一樣嗎？", "Can different answers give the same score?"),
+    t("58 种结果昵称，你是哪一种？", "58 種結果暱稱，你是哪一種？", "Which of the 58 profiles fits your answers?"),
     t("8values 和政治坐标测试怎么选？", "8values 和政治羅盤測驗怎麼選？", "8values or a political compass test?"),
     t("拿到报告后，怎么和朋友对比？", "拿到報告後，怎麼和朋友比較？", "How can friends compare results?"),
     t(
@@ -174,7 +209,19 @@ export async function valuesPage(locale: string, take: boolean) {
     ),
     t("8values 常见问题", "8values 常見問題", "8values FAQ"),
   ];
-  const ids = ["meaning", "axes", "example", "method", "middle", "compare", "sample", "sources", "faq"];
+  const ids = [
+    "meaning",
+    "spectrum",
+    "axes",
+    "bands",
+    "example",
+    "method",
+    "roles",
+    "compare",
+    "sample",
+    "sources",
+    "faq",
+  ];
   const crumbs = [
     [t("首页", "首頁", "Home"), "/" + lang],
     [t("测试", "測驗", "Tests"), "/" + lang + "/tests"],
@@ -223,6 +270,11 @@ export async function valuesPage(locale: string, take: boolean) {
     <>
       <p key="overview">
         {t(
+          "70 道题、4 条轴、8 个端点，组合出 58 种结果昵称。",
+          "70 題、4 條軸、8 個端點，組合出 58 種結果暱稱。",
+          "The 70 questions yield four axes, eight endpoints and one of 58 profiles. ",
+        )}
+        {t(
           "8values（也写作 8 Values）把政治倾向拆成四个问题。公共资源如何分配？跨国议题由谁协商？个人选择和公共规则怎么平衡？社会改变时该保留什么？每条轴用两个互补百分比表示。",
           "8values（也寫作 8 Values）把政治傾向拆成四個問題。公共資源如何分配？跨國議題由誰協商？個人選擇和公共規則如何平衡？社會改變時該保留什麼？每一軸用兩個互補百分比呈現。",
           "8values, also written as 8 Values, asks four questions about your political views. Who distributes resources? How should countries cooperate? When should collective rules limit individual choices? Which traditions should endure? Each axis divides 100% between two ends.",
@@ -236,6 +288,15 @@ export async function valuesPage(locale: string, take: boolean) {
             "Why are there 116 contributions across 70 questions?",
           )}
         </h3>
+        <p>
+          {t(
+            "计入一、二、三、四条轴的题数依次为",
+            "計入一、二、三、四軸的題數依序為",
+            "Items scoring on one, two, three or four axes respectively",
+          )}{" "}
+          34 / 29 / 4 / 3
+        </p>
+        <b>34 × 1 + 29 × 2 + 4 × 3 + 3 × 4 = 116</b>
         {axes.map(({ axis }, j) => (
           <div className="vDots" key={axis}>
             <b>{text.titles[j]}</b>
@@ -256,6 +317,7 @@ export async function valuesPage(locale: string, take: boolean) {
         </p>
       </div>
     </>,
+    <Spectrum key="spectrum" lang={lang} />,
     <div key="axes" className="vGrid">
       {axes.map((a, k) => (
         <article key={a.axis}>
@@ -264,6 +326,9 @@ export async function valuesPage(locale: string, take: boolean) {
           </small>
           <h3>{text.poles[k].join("　↔　")}</h3>
           <p>{notes[k]}</p>
+          <p>
+            <b>#{[8, 26, 35, 44][k]}</b>　{text.prompts[[7, 25, 34, 43][k]]}
+          </p>
           <div className="vEnds">
             {[a.positive, a.negative].map((id, j) => (
               <a href={path + "/results/" + id} key={id}>
@@ -275,6 +340,7 @@ export async function valuesPage(locale: string, take: boolean) {
         </article>
       ))}
     </div>,
+    <Bands key="bands" lang={lang} />,
     <>
       <p>
         {t(
@@ -317,8 +383,9 @@ export async function valuesPage(locale: string, take: boolean) {
           "With strong agreement on tariffs alone, Equality is 100 × 200 ÷ 390 ≈ 51.3% and Liberty is 100 × 310 ÷ 640 ≈ 48.4%. A point has a different effect on each axis.",
         )}
       </p>
-    </>,
-    <>
+      <h3 id="middle">
+        {t("两个 50%，答案会一样吗？", "兩個 50%，答案會一樣嗎？", "Can different answers give the same score?")}
+      </h3>
       <div className="vGrid">
         {[0, 1].map((j) => (
           <article key={j}>
@@ -357,34 +424,8 @@ export async function valuesPage(locale: string, take: boolean) {
         )}
       </p>
     </>,
-    <>
-      <div className="vGrid">
-        <article>
-          <h3>8values · 70</h3>
-          <p>
-            {t(
-              "想看国际合作、个人自由、社会传统分别怎么选，用四条轴对照。每题评定一句话的认同程度。",
-              "想知道自己如何看待國際合作、個人自由與社會傳統，可以對照四軸。每題評估一句話的認同程度。",
-              "Use four pairs to separate international cooperation, civil liberties and social change. Rate one statement at a time.",
-            )}
-          </p>
-          <a href={path + "/take"}>{name} →</a>
-        </article>
-        <article>
-          <h3>{t("政治坐标", "政治座標", "Political Coordinates")} · 36</h3>
-          <p>
-            {t(
-              "想在四象限里找自己的落点，用 36 道公共事务情境题比较两个方案。社会轴关注共同参与，不能直接套用这里的传统与进步比例。",
-              "想看自己落在哪個象限，用 36 道公共事務情境題比較兩個方案。社會軸關注共同參與，不能換算成這裡的傳統與進步比例。",
-              "Compare two plans in 36 public-life scenarios to plot one point. Its social axis concerns participation and cannot be converted to the Tradition–Progress split here.",
-            )}
-          </p>
-          <a href={path.replace(form.slug, "political-coordinates")}>
-            {t("政治坐标测试", "政治羅盤測驗", "Political Compass Test")} →
-          </a>
-        </article>
-      </div>
-    </>,
+    <Gallery key="gallery" text={text} />,
+    <Compare key="compare" lang={lang} />,
     <>
       <p>
         {t(
@@ -393,10 +434,13 @@ export async function valuesPage(locale: string, take: boolean) {
           "Answer independently, then compare one axis. You might both value research but prefer different ways of paying for it. Talk through the reasoning before comparing the totals.",
         )}
       </p>
-      <details>
-        <summary>{t("58 种结果昵称怎么算？", "58 種結果暱稱怎麼算？", "How do the 58 nicknames work?")}</summary>
-        <p>{nicknameRule(lang)}</p>
-      </details>
+      <p>
+        {t(
+          "世界漫游者和随心背包客都偏向全球与公民自由。前者的全球端离中点更远，后者则是公民自由领先。",
+          "世界漫遊者與隨心背包客都偏向全球與公民自由。前者的全球端離中點較遠，後者則是公民自由領先。",
+          "World Wanderer and Backpacker both lean toward Globe and Liberty. Globe leads for World Wanderer, while Liberty leads for Backpacker.",
+        )}
+      </p>
       <div className="vGrid vSamples">
         {[false, true].map((show) => (
           <div key={String(show)}>
@@ -451,6 +495,18 @@ export async function valuesPage(locale: string, take: boolean) {
           </a>
         ))}
       </div>
+      <article>
+        <h3>
+          #{65}　{text.prompts[64]}
+        </h3>
+        <p>
+          {t(
+            "同意这句话的人可能担心的是“不惜一切代价”，同时仍然欢迎技术进步。第 6 题又会同时影响经济和公民两轴。比较两份报告时，先核对双方怎样理解这些词，再看同一道题影响了哪些分数。",
+            "同意這句話的人可能在意的是「不惜一切代價」，同時仍然歡迎科技進步。第 6 題還會同時影響經濟和公民兩軸。比較時先確認彼此如何理解用詞，再查看各題影響哪些分數。",
+            "Someone might object to the cost implied by this wording while welcoming new technology. A single response can also affect several scores, as item 6 does for economics and civil liberties. Compare how you read the wording before interpreting a gap.",
+          )}
+        </p>
+      </article>
       <details data-ent-boundary>
         <summary>{t("作答说明与计分细则", "作答說明與計分細節", "Instructions and scoring notes")}</summary>
         <p>{bank.instructions?.[l]}</p>
@@ -507,10 +563,10 @@ export async function valuesPage(locale: string, take: boolean) {
           </nav>
           <div className="vLead">
             <div>
-              <h1>
-                {name}
-                <em>{t("你的四轴偏向哪一端？", "你的四軸偏向哪一端？", "Where do you lean?")}</em>
-              </h1>
+              <h1>{t("免费 8values 中文测试", "免費 8values 繁體中文測驗", "Free 8values Political Test")}</h1>
+              <em className="vSubtitle">
+                {t("你的政治价值观，偏向哪一端？", "你的政治價值觀偏向哪一端？", "What shapes your political views?")}
+              </em>
               <p>
                 {t(
                   "研究经费靠公共资金还是市场投入？用 70 道题，看看你在资源分配、国际合作、公民自由和社会传统上的取舍。免费查看四对百分比，逐题核对每一分。",
@@ -520,7 +576,7 @@ export async function valuesPage(locale: string, take: boolean) {
               </p>
               <div className="vOptions">
                 {start}
-                <a href="#example">{t("先看一题怎么算", "先看一題怎麼算", "Try a scoring example")} ↓</a>
+                <a href="#roles">{t("查看 58 种结果", "查看 58 種結果", "Explore 58 profiles")} ↓</a>
               </div>
               <p className="vFine">
                 {t(
@@ -540,7 +596,7 @@ export async function valuesPage(locale: string, take: boolean) {
       <nav className="vWrap vIndex">
         {headings.map((h, i) => (
           <a href={"#" + ids[i]} key={h}>
-            <b>0{i + 1}</b> {h}
+            <b>{String(i + 1).padStart(2, "0")}</b> {h}
           </a>
         ))}
       </nav>
@@ -548,14 +604,16 @@ export async function valuesPage(locale: string, take: boolean) {
         <section className="vChapter" key={h} id={ids[i]}>
           <div className="vWrap">
             <small>
-              0{i + 1}　 /　
+              {String(i + 1).padStart(2, "0")}　 /　
               {
                 [
                   t("测量范围", "測驗範圍", "Scope"),
+                  t("政治概念", "政治概念", "Political views"),
                   t("四轴指南", "四軸指南", "Axis guides"),
+                  t("百分比读法", "百分比解讀", "Score ranges"),
                   t("单题试算", "單題試算", "Try one item"),
                   t("计分公式", "計分公式", "Scoring"),
-                  t("中点读法", "中點解讀", "Midpoints"),
+                  t("结果图鉴", "結果圖鑑", "Profile gallery"),
                   t("测试选择", "測驗比較", "Compare tests"),
                   t("报告与分享", "報告與分享", "Share cards"),
                   t("题本与局限", "題本與限制", "Sources"),
@@ -569,33 +627,5 @@ export async function valuesPage(locale: string, take: boolean) {
         </section>
       ))}
     </main>
-  );
-}
-
-export async function traditionalGuideSchema(id: string) {
-  const { url, name } = prepare("zh-TW");
-  const profile = (await loadTraditionalValuesOrientations(form.slug))?.quiz.profiles.find((p) => p.id === id);
-  if (!profile) notFound();
-  const target = url + "/results/" + id;
-  const graph = {
-    "@context": "https://schema.org",
-    "@graph": [
-      { "@type": "WebPage", name: profile.title.zh, url: target, inLanguage: "zh-TW" },
-      {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          ["首頁", origin + "/zh-TW"],
-          ["測驗", origin + "/zh-TW/tests"],
-          [name, url],
-          [profile.title.zh, target],
-        ].map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item })),
-      },
-    ],
-  };
-  return (
-    <script
-      type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(graph).replace(/</g, "\\u003c") }}
-    />
   );
 }

@@ -89,3 +89,24 @@ it("maps all 48 ordered pairs, eight single poles and two ties to distinct local
     line: "地图上有边界，好奇心没有。",
   });
 });
+
+import { markerX } from "@/components/questionnaires/values/Poster";
+import examples from "@/components/questionnaires/values/examples.json";
+
+it.each([
+  [0, 560],
+  [25, 430],
+  [50, 300],
+  [75, 170],
+  [100, 40],
+])("places a left share of %i at x=%i", (left, x) => {
+  expect(markerX(100 - left)).toBeCloseTo(x);
+});
+it("reproduces all gallery roles from complete sample ballots", () => {
+  expect(Object.keys(examples)).toHaveLength(58);
+  expect(examples["8V-15"]).toBe(sampleChoices().join(""));
+  for (const [code, picks] of Object.entries(examples)) {
+    const scores = compute(picks.split(""))!;
+    for (const lang of ["zh", "zh-TW", "en"] as const) expect(cardCopy(lang, scores).code).toBe(code);
+  }
+});

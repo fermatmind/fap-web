@@ -16,6 +16,7 @@ export async function generateMetadata(props: Props) {
   const pc = await props.params;
   if (pc.slug === "political-coordinates" && pc.profile === "take") notFound();
   if (pc.slug === "political-coordinates") return (await import("@/components/questionnaires/coordinates/Page")).coordinateMetadata(pc.locale, pc.profile);
+  if (pc.slug === "8-values-political") return (await import("@/components/questionnaires/values/Guides")).guideMeta(pc.locale, pc.profile);
   if (!isExplore((await props.params).slug))
     return { robots: { index: false, follow: false } };
   return buildMetadata(props);
@@ -24,6 +25,7 @@ export default async function ExplorePage(props: Props) {
   const pc = await props.params;
   if (pc.slug === "political-coordinates" && pc.profile === "take") notFound();
   if (pc.slug === "political-coordinates") return (await import("@/components/questionnaires/coordinates/Page")).coordinatePage(pc.locale, pc.profile);
+  if (pc.slug === "8-values-political") return (await import("@/components/questionnaires/values/Guides")).Guide({locale:pc.locale,id:pc.profile});
   if (!isExplore((await props.params).slug)) notFound();
   const { slug, profile, locale } = await props.params;
   return <ExploreTestShell guide>{await Page(props)}<ArchiveGuideShare slug={slug} id={profile} locale={resolveLocale(locale)} /></ExploreTestShell>;
