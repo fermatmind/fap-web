@@ -1,4 +1,4 @@
-import { expectGuideLanguages } from "./guideLanguageAssertions";
+import { expectGuideLanguages } from "../fixtures/questionnaires/guideLanguages";
 import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";

@@ -1,4 +1,4 @@
-import { expectGuideLanguages } from "./guideLanguageAssertions";
+import { expectGuideLanguages } from "../fixtures/questionnaires/guideLanguages";
 import { describe, expect, it, vi } from "vitest";
 import { readFileSync } from "node:fs";
 import { createRequire } from "node:module";
