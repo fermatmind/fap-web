@@ -15,6 +15,7 @@ const question = (x: Card, l: L) =>
 export function List({ l, deck }: Props) {
   const c = copy(l),
     t = language(l);
+  const [only, setOnly] = useState<number | null>(null);
   return (
     <section id="questions" className="google-anno-skip">
       <h2>
@@ -22,7 +23,7 @@ export function List({ l, deck }: Props) {
       </h2>
       <nav className={s.row}>
         {c.group.map((name, i) => (
-          <a key={name} href={"#group-" + i}>
+          <a key={name} href={"#group-" + i} onClick={() => setOnly(null)}>
             {name}
           </a>
         ))}
@@ -30,9 +31,16 @@ export function List({ l, deck }: Props) {
       {c.group.map((name, i) => {
         const qs = deck.filter((x) => x.group === i);
         return (
-          <article id={"group-" + i} key={name}>
+          <article hidden={only !== null && only !== i} id={"group-" + i} key={name}>
             <div className={s.row}>
               <h3>{name}</h3>
+              <button type="button" onClick={(e) => {
+                setOnly(only === i ? null : i);
+                const group = e.currentTarget.closest("article");
+                requestAnimationFrame(() => group?.scrollIntoView({block:"start"}));
+              }}>
+                {only === i ? t("Show all 120", "显示全部 120 题", "顯示全部 120 題") : t("Only this topic", "只看当前分类", "只看這個分類")}
+              </button>
               <CopyButton
                 l={l}
                 tool={2}
@@ -131,7 +139,7 @@ export function Game({ l, deck }: Props) {
     ? [...same.slice(0, 3), ...diff.slice(0, 3)]
     : answers.map((_, i) => i);
   return (
-    <section className={`${s.box} google-anno-skip`} ref={box}>
+    <section className={`${s.box} google-anno-skip`} ref={box} data-playing={step === "result" ? undefined : "pick"}>
       {step === "ask" && !answers.length && !first.length && (
         <div className={s.row}>
           <select
@@ -169,6 +177,7 @@ export function Game({ l, deck }: Props) {
               : ""}
             {idx + 1} / {total} · {c.group[x.group]}
           </p>
+          <div className={s.track} aria-hidden><span style={{width: ((idx+1)/total)*100+"%"}} /></div>
           <div className={s.choices}>
             {x.pair.slice(0, 2).map((v, n) => (
               <button key={x.id + n} onClick={() => choose(n)}>

@@ -36,7 +36,7 @@
     "itemBankVersion": "1.0.0",
     "scoringVersion": "1.0.0",
     "resultContentVersion": "1.0.0+copy.20261108",
-    "itemBankSha256": "7c4b13737b6954e4e05a5975c2922007f214d7d15b70ae88a2c744839f908f9e",
+    "itemBankSha256": "a8736c5c827dd7741d1456ff94fe92300abaeba5b71f35eb5cca7ed3914aa965",
     "resultContentSha256": "e656fecc9ab4f89c2d3f8ef21c502dfbd33ba751bfe1f0cc112d99cfb732c6d2",
     "psychometricValidationCompleted": false
   },
@@ -225,39 +225,39 @@
     {
       "id": "AURA_04",
       "prompt": {
-        "zh": "为自己的普通角落添一张便条，你更想写什么？",
-        "en": "You add a note to an ordinary corner of your own. What would you prefer to write?"
+        "zh": "你搬进新房间，最想先做哪件事？",
+        "en": "You’ve just moved into a new room. What would you do first?"
       },
       "options": [
         {
           "id": "A",
           "label": {
-            "zh": "提醒自己留意这个地方怎样使用，哪些条件值得保留。",
-            "en": "A reminder to notice how the place is used and which conditions are useful."
+            "zh": "试试桌子放哪里，白天看书不会反光。",
+            "en": "Find a spot for my desk where I can read without glare."
           },
           "directionId": "green"
         },
         {
           "id": "B",
           "label": {
-            "zh": "一句确实想对来访者说明、没有暗示的话。",
-            "en": "A direct message I actually want a visitor to understand, without hints."
+            "zh": "跟室友说清楚，什么时候我想自己待着。",
+            "en": "Tell my roommate when I’d like some time to myself."
           },
           "directionId": "blue"
         },
         {
           "id": "C",
           "label": {
-            "zh": "一个属于自己的图形，让它承载一段个人回忆。",
-            "en": "A shape of my own that carries a personal memory."
+            "zh": "挂一枚旧车票，纪念第一次独自旅行。",
+            "en": "Pin up a ticket from my first solo trip as a keepsake."
           },
           "directionId": "violet"
         },
         {
           "id": "D",
           "label": {
-            "zh": "邀请自愿参加的人轮流添画，让这里留一点玩心。",
-            "en": "An invitation for willing participants to take turns adding playful drawings."
+            "zh": "约朋友来，一起画张门牌。",
+            "en": "Invite a friend over to design a door sign together."
           },
           "directionId": "orange"
         }
@@ -266,39 +266,39 @@
     {
       "id": "AURA_05",
       "prompt": {
-        "zh": "朋友愿意听你介绍一项普通兴趣，你更想怎样开头？",
-        "en": "A friend wants to hear about an ordinary interest of yours. How would you prefer to begin?"
+        "zh": "朋友第一次跟你去听现场演出。开场前，你想怎么介绍这支乐队？",
+        "en": "You’re taking a friend to see a band for the first time. How would you introduce them before the show?"
       },
       "options": [
         {
           "id": "A",
           "label": {
-            "zh": "先说清自己想介绍什么、这次只聊到哪里。",
-            "en": "Say plainly what I want to introduce and how much I want to discuss now."
+            "zh": "用几句话讲清楚他们的音乐听起来是什么样。",
+            "en": "Describe their sound in a few plain words."
           },
           "directionId": "blue"
         },
         {
           "id": "B",
           "label": {
-            "zh": "带来一处自己细看过的细节，也允许先不作解释。",
-            "en": "Bring a detail I have examined closely, with room not to explain it yet."
+            "zh": "先自己听一遍前奏，再挑个小细节说给朋友听。",
+            "en": "Listen to the intro on my own first, then point out a subtle detail."
           },
           "directionId": "indigo"
         },
         {
           "id": "C",
           "label": {
-            "zh": "用一句自己愿意明确说出的话表明最在意的一点。",
-            "en": "Use a statement I want to voice clearly about the point that matters to me."
+            "zh": "直接放我最想让大家听到的那段独奏。",
+            "en": "Play the solo I most want everyone to hear."
           },
           "directionId": "red"
         },
         {
           "id": "D",
           "label": {
-            "zh": "抛出一个自己也在好奇的问题，比较已有解释。",
-            "en": "Offer a question I am curious about too and compare available explanations."
+            "zh": "聊聊为什么同一首歌换了节奏就像换了心情。",
+            "en": "Explore why a change of rhythm can shift the mood of the same song."
           },
           "directionId": "yellow"
         }
@@ -430,39 +430,39 @@
     {
       "id": "AURA_09",
       "prompt": {
-        "zh": "为自己喜欢的普通物品做一段说明，你更想怎样组织？",
-        "en": "You describe an ordinary object you like. How would you prefer to organise the description?"
+        "zh": "生日聚会快散了，只够再拍十秒视频。你会拍什么？",
+        "en": "The birthday party is winding down. You have ten seconds of video left. What do you film?"
       },
       "options": [
         {
           "id": "A",
           "label": {
-            "zh": "和愿意合作的人各添一个趣味用法，保留共同玩出的变化。",
-            "en": "Collect playful uses from willing collaborators and keep the variations we make together."
+            "zh": "大家接力编出来的一小段舞。",
+            "en": "A dance we make up together, one move each."
           },
           "directionId": "orange"
         },
         {
           "id": "B",
           "label": {
-            "zh": "从一个实际问题开始，说明自己查到和未查到的部分。",
-            "en": "Start with a practical question and distinguish what I found from what remains unknown."
+            "zh": "请寿星揭秘蛋糕里的夹心是怎么做的。",
+            "en": "The birthday host explaining how they made the cake filling."
           },
           "directionId": "yellow"
         },
         {
           "id": "C",
           "label": {
-            "zh": "写清它对自己的用途，让读者不用猜想我的意思。",
-            "en": "State what I use it for so readers do not have to guess my meaning."
+            "zh": "对着镜头把一直想说的感谢说清楚。",
+            "en": "Myself saying exactly what I want to thank everyone for."
           },
           "directionId": "blue"
         },
         {
           "id": "D",
           "label": {
-            "zh": "画一个只代表个人经历的记号，说明不必人人认同。",
-            "en": "Draw a sign for my own experience, noting that others need not agree with its meaning."
+            "zh": "那盏老灯，对我来说它就代表我们这群人。",
+            "en": "The old lamp that’s come to stand for our whole group to me."
           },
           "directionId": "violet"
         }
@@ -471,39 +471,39 @@
     {
       "id": "AURA_10",
       "prompt": {
-        "zh": "一段普通阅读结束后，你更想留下哪种回应？",
-        "en": "After an ordinary reading session, which response would you prefer to keep?"
+        "zh": "雨刚停，你走在回家的路上。什么最吸引你？",
+        "en": "The rain has just stopped. What catches your attention on the way home?"
       },
       "options": [
         {
           "id": "A",
           "label": {
-            "zh": "一个具体追问和一处需要再核对的解释。",
-            "en": "A specific follow-up question and one explanation needing another check."
+            "zh": "为什么同一条路上有的地方干得特别快。",
+            "en": "Why some stretches of the same street dry so much faster."
           },
           "directionId": "yellow"
         },
         {
           "id": "B",
           "label": {
-            "zh": "阅读地点怎样影响这次使用，例如书本是否容易放稳。",
-            "en": "How the reading place affected use, such as whether the book rested conveniently."
+            "zh": "哪段路有屋檐，下次能少淋点雨。",
+            "en": "Which stretch has enough cover to keep me dry next time."
           },
           "directionId": "green"
         },
         {
           "id": "C",
           "label": {
-            "zh": "自己注意到的一小处措辞，留待独自慢慢再看。",
-            "en": "A small wording detail I noticed and want to revisit privately."
+            "zh": "独自停下来，看水洼里的倒影一点点变清楚。",
+            "en": "A reflection in a puddle that I stop to watch slowly sharpen."
           },
           "directionId": "indigo"
         },
         {
           "id": "D",
           "label": {
-            "zh": "一句愿意明确标成“这是我现在看法”的话。",
-            "en": "A sentence I want to mark clearly as my current view."
+            "zh": "拍下最抢眼的一束光，让它占满画面。",
+            "en": "A striking shaft of light I’d make the focus of a photo."
           },
           "directionId": "red"
         }
@@ -635,39 +635,39 @@
     {
       "id": "AURA_14",
       "prompt": {
-        "zh": "把一段普通经历放进私人手账，你更想强调什么？",
-        "en": "You add an ordinary experience to a private journal. What would you prefer to emphasise?"
+        "zh": "约好的活动取消了，多出半小时。你最想怎么用？",
+        "en": "Your plans fall through and you have half an hour to spare. What would you enjoy doing?"
       },
       "options": [
         {
           "id": "A",
           "label": {
-            "zh": "一个由自己解释的记号，含义只需对这次经历有用。",
-            "en": "A sign I interpret myself, whose meaning need only fit this experience."
+            "zh": "折一只纸船，提醒自己偶尔也能随波漂一会儿。",
+            "en": "Fold a paper boat as a reminder that it’s fine to drift sometimes."
           },
           "directionId": "violet"
         },
         {
           "id": "B",
           "label": {
-            "zh": "一句愿意清楚呈现的个人主张，不需要别人赞同。",
-            "en": "A personal statement I want to present clearly without needing agreement."
+            "zh": "给正在做的海报加上最想让人记住的大标题。",
+            "en": "Give my poster a bold headline with the one idea I want people to remember."
           },
           "directionId": "red"
         },
         {
           "id": "C",
           "label": {
-            "zh": "当时出现的一个问题和可供以后查阅的说明线索。",
-            "en": "A question that arose and an explanation lead I can consult later."
+            "zh": "弄明白街角那座钟是怎么报时的。",
+            "en": "Figure out how the clock on the corner chimes."
           },
           "directionId": "yellow"
         },
         {
           "id": "D",
           "label": {
-            "zh": "一句把当时想说的事直接讲明的话。",
-            "en": "A plain sentence stating what I wanted to say at the time."
+            "zh": "打电话给朋友，把上次没讲清的意思说清楚。",
+            "en": "Call a friend to clarify something I didn’t explain well last time."
           },
           "directionId": "blue"
         }
@@ -758,39 +758,39 @@
     {
       "id": "AURA_17",
       "prompt": {
-        "zh": "给普通活动留一条“下次再看”的笔记，你更想记什么？",
-        "en": "You leave a note to revisit an ordinary activity. What would you prefer to record?"
+        "zh": "朋友说今天很累，想和你坐一会儿。你会先做什么？",
+        "en": "A friend has had a tiring day and wants to sit with you. What’s your first move?"
       },
       "options": [
         {
           "id": "A",
           "label": {
-            "zh": "一个尚未有答案的问题，和下一份想读的说明。",
-            "en": "An unanswered question and the next explanation I might read."
+            "zh": "问问是哪一段最累，和对方一起找原因。",
+            "en": "Ask which part felt hardest and explore why together."
           },
           "directionId": "yellow"
         },
         {
           "id": "B",
           "label": {
-            "zh": "一项实际环境条件，例如下次怎样让材料更易取。",
-            "en": "A surrounding condition such as making materials easier to reach next time."
+            "zh": "找个能靠着坐、又不会被打扰的地方。",
+            "en": "Find a quiet spot with a comfortable backrest."
           },
           "directionId": "green"
         },
         {
           "id": "C",
           "label": {
-            "zh": "一处想独自再看的具体细节，先不判断好坏。",
-            "en": "A detail I want to examine privately again, without judging it yet."
+            "zh": "先陪着坐一会儿，默默留意对方的神情变化。",
+            "en": "Sit quietly for a bit and notice small changes in their expression."
           },
           "directionId": "indigo"
         },
         {
           "id": "D",
           "label": {
-            "zh": "一句明确想表达的重点，提醒自己愿意展示什么。",
-            "en": "A clear point I want to express as a reminder of what I choose to display."
+            "zh": "把最想传达的支持放在第一句：“我站你这边。”",
+            "en": "Lead with the one thing I want them to hear most, “I’m on your side.”"
           },
           "directionId": "red"
         }
@@ -922,39 +922,39 @@
     {
       "id": "AURA_21",
       "prompt": {
-        "zh": "看完自己这段时间的普通记录，你更想怎样为它写个结尾？",
-        "en": "Looking over recent ordinary notes of your own, how would you prefer to close them?"
+        "zh": "忙完一周，你想给周末的第一顿早餐加点什么？",
+        "en": "After a busy week, what would you add to your first breakfast of the weekend?"
       },
       "options": [
         {
           "id": "A",
           "label": {
-            "zh": "选一个个人符号概括此刻含义，允许以后改写。",
-            "en": "Choose a personal symbol for its meaning now, allowing later revision."
+            "zh": "用旅行带回的杯子，给自己一点放假的感觉。",
+            "en": "A mug from a trip that means “holiday” to me."
           },
           "directionId": "violet"
         },
         {
           "id": "B",
           "label": {
-            "zh": "明确写下一处自己愿意呈现的重点，不要求成为长期形象。",
-            "en": "State a point I want to present without turning it into a lasting persona."
+            "zh": "把最得意的那道菜摆在正中间。",
+            "en": "The dish I’m proudest of, right in the middle of the table."
           },
           "directionId": "red"
         },
         {
           "id": "C",
           "label": {
-            "zh": "列一个仍想弄清的问题和已经有的解释。",
-            "en": "List a question I still want to understand alongside an available explanation."
+            "zh": "试试不同水温，看看咖啡的味道为什么会变。",
+            "en": "A coffee experiment to find out how water temperature affects taste."
           },
           "directionId": "yellow"
         },
         {
           "id": "D",
           "label": {
-            "zh": "用一句平实的话讲明自己想说的事，到这里结束也可以。",
-            "en": "Say plainly what I want to communicate and allow the record to end here."
+            "zh": "告诉同桌的人，这周我最想聊的是哪件事。",
+            "en": "A clear invitation to talk about what’s on my mind this week."
           },
           "directionId": "blue"
         }

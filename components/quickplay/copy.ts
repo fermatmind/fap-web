@@ -18,12 +18,12 @@ export function copy(l: L) {
       t(
         "Wait for green, then click, tap or press Space. See your median after five rounds.",
         "等绿色信号出现再点击或按空格，测出五轮反应时间的中位数。",
-        "等綠色訊號出現再點一下或按空白鍵，看看五回合的反應時間中位數。",
+        "想測反應力？等畫面變綠再點一下或按空白鍵，玩五回合就能看到反應時間中位數。",
       ),
       t(
-        "Click or tap to start. Track clicks per second and see how your pace changes.",
-        "第一下就开始计时。测每秒点击次数，看看你的速度如何变化。",
-        "從第一次點按開始計時，測量每秒點擊次數，看看速度怎麼變化。",
+        "How fast can you click? Pick a duration for the click speed test. Your first tap starts the timer.",
+        "一秒能点多少次？先选时长，第一次点击就开始计时，实时查看手速（CPS）。",
+        "一秒能點幾下？先選測驗時間，第一次點按就開始計時，隨時看每秒點擊次數（CPS）。",
       ),
       t(
         "Choose for yourself or compare answers on one device. Explore 120 questions for friends.",

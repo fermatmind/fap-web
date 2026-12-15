@@ -128,10 +128,25 @@ export function ToolPage({ locale, tool: i, adSlot }: { locale: string; tool: To
   ];
   const questions = i === 2 && <List l={l} deck={deck} />;
   return (
-    <main className={styles.page}>
+    <main className={styles.page} data-tool={tools[i]}>
+      <div className={styles.intro}>
       <a href={"/" + l + "/tests"}>FermatMind / {c.home}</a>
       <h1>{c.title[i]}</h1>
       <p>{c.description[i]}</p>
+      <div className={styles.hint}>
+        {i === 2 ? <a href="#questions">{t("Browse 120 Would You Rather questions", "浏览 6 类 120 道二选一问题", "瀏覽 6 類共 120 道二選一題目")} ↓</a> :
+          t("Touchscreens and mice can add different delays. Compare runs on the same device.", "触屏和鼠标的延迟不同，建议用同一设备比较成绩。", "觸控螢幕和滑鼠的延遲不同，建議用同一台裝置比較成績。")}
+      </div>
+      <svg className={styles.trace} viewBox="0 0 200 100" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="3">
+        {i === 0 ? <>
+          <circle cx="126" cy="50" r="44" opacity=".2"/><circle cx="126" cy="50" r="32" opacity=".4"/>
+          <path d="M0 70h54l10 -17 8 17h34l20 -57 14 57h60"/><circle cx="126" cy="13" r="6" fill="currentColor"/>
+        </> : i === 1 ? [28,44,41,60,72,65,88,78,69,60,54,44].map((v,n)=><rect key={n} x={n*16+5} y={94-v} width="10" height={v} rx="4" stroke="none" fill="currentColor" opacity={v/90}/>) :
+          ["A","B"].map((letter,n)=><g key={letter} transform={n?"translate(105 4) rotate(12 30 43)":"translate(36 4) rotate(-12 30 43)"}>
+            <rect width="62" height="86" rx="10"/><text x="31" y="57" fontSize="42" textAnchor="middle" fill="currentColor" stroke="none">{letter}</text>
+          </g>)}
+      </svg>
+      </div>
       {i === 2 ? (
         <Game l={l} deck={deck} />
       ) : (
