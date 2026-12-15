@@ -688,7 +688,7 @@ function IqScience({ locale, question }: { locale: IqAnLocale; question: string 
       </div>
       <aside>
         <h3>{t("费马的八类题型和 CHC 能力一一对应吗？", "Do FermatMind’s tasks map directly to CHC abilities?", "費馬的八類題型和 CHC 能力一一對應嗎？")}</h3>
-        <p>{t("不能直接对应。费马按 52 道原创题的任务类型汇总", "No. The report groups the 52 original questions by ", "不能直接對應。費馬按 52 道原創題的任務型別彙整")}<a href="#why-us">{t("八类题型表现", "eight task types", "八類題型表現")}</a>{t("，再用", " and uses an ", "，再用")}<a href="#iq52-scoring-formulas">{t("逐题计分模型", "item response model", "逐題計分模型")}</a>{t("估算 IQ 参考分。例如，公开样张中 8 道视觉空间题答对了 6 道，正确率是 75%，无法据此判断视觉加工能力在同龄人中排第几。", " to estimate IQ. In the sample, 6 of 8 spatial items were correct (75%). That tells you how the person did on those items without ranking their visual processing among peers.", "估算 IQ 參考分。例如，公開範例中 8 道視覺空間題答對了 6 道，答對率是 75%，無法據此判斷視覺處理能力在同齡者中排第幾。")}</p>
+        <p>{t("不能直接对应。费马按 52 道原创题的任务类型汇总", "No. The report groups the 52 original questions by ", "不能直接對應。費馬按 52 道原創題的任務類型彙整")}<a href="#why-us">{t("八类题型表现", "eight task types", "八類題型表現")}</a>{t("，再用", " and uses an ", "，再用")}<a href="#iq52-scoring-formulas">{t("逐题计分模型", "item response model", "逐題計分模型")}</a>{t("估算 IQ 参考分。例如，公开样张中 8 道视觉空间题答对了 6 道，正确率是 75%，无法据此判断视觉加工能力在同龄人中排第几。", " to estimate IQ. In the sample, 6 of 8 spatial items were correct (75%). That tells you how the person did on those items without ranking their visual processing among peers.", "估算 IQ 參考分。例如，公開範例中 8 道視覺空間題答對了 6 道，答對率是 75%，無法據此判斷視覺處理能力在同齡者中排第幾。")}</p>
       </aside>
     </div>
   </Section>;

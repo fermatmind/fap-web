@@ -268,7 +268,7 @@ export const enneagramTw = {
           type: "portraits",
           items: [
             {
-              personId: "li-shizhen",
+              personId: "li-shizhen", displayName: "李時珍",
               evidenceId: "e1",
               interest: "反覆查證",
               activity: "李時珍參考典籍、結合實際見聞，多次修訂稿本。",
@@ -284,7 +284,7 @@ export const enneagramTw = {
               prompt: "若暫時改變不了現狀，你還願意寫給誰看？",
             },
             {
-              personId: "sima-qian",
+              personId: "sima-qian", displayName: "司馬遷",
               evidenceId: "e1",
               interest: "留下未竟之作",
               activity: "司馬遷在《報任安書》中談到未完成的著作和完整留下它的心願。",

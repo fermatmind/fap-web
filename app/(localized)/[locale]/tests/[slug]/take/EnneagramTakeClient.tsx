@@ -1,5 +1,6 @@
 "use client";
 
+import { retryLabel, takeMessage } from "@/lib/tests/takeMessages";
 import { useCallback, useEffect, useMemo, useRef, useState, type KeyboardEvent } from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import takeStyles from "@/components/quiz/AssessmentTake.module.css";
@@ -35,7 +36,7 @@ import {
 } from "@/lib/enneagram/forms";
 import { getDictSync } from "@/lib/i18n/getDict";
 import { getLocaleFromPathname } from "@/lib/i18n/locales";
-import { assessmentChineseCopy, assessmentDisplayLocale, assessmentDisplayPath, projectTraditionalQuestionDisplay } from "@/lib/tests/traditionalAssessmentDisplay";
+import { assessmentChineseCopy, assessmentDisplayLocale, assessmentDisplayPath } from "@/lib/tests/traditionalAssessmentDisplay";
 import { classifyApiError } from "@/lib/observability/httpError";
 import { resolveResultAttemptId } from "@/lib/attempt/resolveResultAttemptId";
 import { isAmbiguousSubmissionError, recoverAcceptedSubmission, unconfirmedSubmissionMessage } from "@/lib/attempt/submissionRecovery";
@@ -293,7 +294,7 @@ function EnneagramTakeInner({
     Boolean(attemptId) && savedScaleCode === ENNEAGRAM_SCALE_CODE && savedFormCode === resolvedFormCode;
   const forceNewAttemptRequested = searchParams.get("force_new_attempt") === "1";
   const loadError = authBlockError ?? questionsError;
-  const progressText = locale === "zh"
+  const progressText = displayLocale === "zh-TW" ? `第 ${currentIndex + 1} 題 / 共 ${Math.max(total, 1)} 題` : locale === "zh"
     ? `第 ${currentIndex + 1} 题 / 共 ${Math.max(total, 1)} 题`
     : `Question ${currentIndex + 1} / ${Math.max(total, 1)}`;
   const shouldBlockStaleDraft = shouldBlockInvalidDraftOnTakePage({
@@ -370,12 +371,12 @@ function EnneagramTakeInner({
       setQuestionsError(null);
 
       try {
-        const rawResponse = await fetchEnneagramQuestions({
+        const response = await fetchEnneagramQuestions({
+            ...(displayLocale === "zh-TW" ? { displayLocale } : {}),
           locale: testKpiMetadata.apiLocale,
           anonId: anonId || undefined,
           formCode: testKpiMetadata.formCode,
         });
-        const response = await projectTraditionalQuestionDisplay(rawResponse, displayLocale);
         if (!active) return;
 
         const ordered = [...response.questions.items]
@@ -721,9 +722,9 @@ function EnneagramTakeInner({
   if (loadError) {
     return (
       <QuizShell>
-        <p className="m-0 text-red-700">{loadError}</p>
+        <p className="m-0 text-red-700">{takeMessage(displayLocale, "load", loadError)}</p>
         <Button type="button" variant="outline" onClick={() => window.location.reload()}>
-          Retry
+          {retryLabel(displayLocale)}
         </Button>
       </QuizShell>
     );
@@ -734,7 +735,8 @@ function EnneagramTakeInner({
       <QuizShell>
         <StaleDraftResetPrompt
           locale={locale}
-          message={staleDraftError}
+          traditional={displayLocale === "zh-TW"}
+        message={takeMessage(displayLocale, "draft", staleDraftError) ?? staleDraftError}
           onReset={() => {
             cancelPendingSubmitSideEffects();
             resetAttempt();
@@ -840,7 +842,7 @@ function EnneagramTakeInner({
           headerSlot={
             <QuizTakeHeaderV2
               appearance="focused"
-              brand={getAssessmentTakeUi(slug, locale)?.title ?? (locale === "zh" ? assessmentChineseCopy(displayLocale, "九型人格免费测试", "九型人格免費測試") : "Free Enneagram Test")}
+              brand={displayLocale === "zh-TW" ? "免費九型人格測驗" : getAssessmentTakeUi(slug, locale)?.title ?? (locale === "zh" ? assessmentChineseCopy(displayLocale, "九型人格免费测试", "九型人格免費測試") : "Free Enneagram Test")}
               completedPrefix={dict.header.completedPrefix}
               completedSuffix={dict.header.completedSuffix}
               estimatedTimeLabel={dict.quiz.estimatedTimeLabel}
@@ -880,8 +882,8 @@ function EnneagramTakeInner({
             ) : null}
             {optionNode}
             <div className={takeStyles.feedback}><p>{dict.quiz.answerTip}</p></div>
-            {attemptError ? <p className="m-0 text-sm text-red-700">{attemptError}</p> : null}
-            {submitError ? <p className="m-0 text-sm text-red-700">{submitError}</p> : null}
+            {attemptError ? <p className="m-0 text-sm text-red-700">{takeMessage(displayLocale, "start", attemptError)}</p> : null}
+            {submitError ? <p className="m-0 text-sm text-red-700">{takeMessage(displayLocale, "submit", submitError)}</p> : null}
           </article>
         </ImmersiveTakeLayout>
         <SubmitPhaseOverlay
@@ -896,7 +898,7 @@ function EnneagramTakeInner({
   return (
     <QuizShell>
       <QuizTakeHeaderV2
-        brand={getAssessmentTakeUi(slug, locale)?.title ?? (locale === "zh" ? assessmentChineseCopy(displayLocale, "九型人格免费测试", "九型人格免費測試") : "Free Enneagram Test")}
+        brand={displayLocale === "zh-TW" ? "免費九型人格測驗" : getAssessmentTakeUi(slug, locale)?.title ?? (locale === "zh" ? assessmentChineseCopy(displayLocale, "九型人格免费测试", "九型人格免費測試") : "Free Enneagram Test")}
         completedPrefix={dict.header.completedPrefix}
         completedSuffix={dict.header.completedSuffix}
         estimatedTimeLabel={dict.quiz.estimatedTimeLabel}
@@ -913,8 +915,8 @@ function EnneagramTakeInner({
           <h2 className="m-0 text-2xl font-semibold leading-9 text-[var(--fm-text)]">{question.text}</h2>
         ) : null}
         {optionNode}
-        {attemptError ? <p className="m-0 text-sm text-red-700">{attemptError}</p> : null}
-        {submitError ? <p className="m-0 text-sm text-red-700">{submitError}</p> : null}
+        {attemptError ? <p className="m-0 text-sm text-red-700">{takeMessage(displayLocale, "start", attemptError)}</p> : null}
+        {submitError ? <p className="m-0 text-sm text-red-700">{takeMessage(displayLocale, "submit", submitError)}</p> : null}
       </article>
 
       <div className="flex items-center gap-[var(--fm-gap-sm)]">

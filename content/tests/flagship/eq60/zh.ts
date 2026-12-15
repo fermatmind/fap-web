@@ -926,7 +926,7 @@ export const chapters = [
           ],
         ],
       },
-      { type: "links", items: [practice, link("想了解人格偏好？查看荣格人格测试", "/zh/tests/jung-test")] },
+      { type: "links", items: [practice, link("想知道自己常扮演哪些角色？查看荣格十二原型测试", "/zh/tests/jung-test")] },
     ],
   },
   {

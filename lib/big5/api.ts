@@ -66,11 +66,13 @@ function assertContract<T>(
 }
 
 export async function fetchBig5Questions({
+  displayLocale,
   locale,
   region,
   anonId,
   formCode,
 }: {
+  displayLocale?: "zh-TW";
   locale?: string;
   region?: string;
   anonId?: string;
@@ -82,6 +84,7 @@ export async function fetchBig5Questions({
     locale,
     run: () =>
       fetchScaleQuestions({
+        ...(displayLocale ? { displayLocale } : {}),
         scaleCode: BIG5_SCALE_CODE,
         formCode,
         locale,

@@ -825,7 +825,7 @@ export default async function TestLandingPage({
   const translate = traditional ? await loadTraditionalAssessmentText() : null;
   const displayText = (text: string) => {
     if (!translate) return text;
-    const localized = translate(text).replaceAll("型別", "類型");
+    const localized = translate(text).replaceAll("型別", "類型").replaceAll("測量質量", "測量品質");
     return slug === SCALE_CANONICAL_SLUG_MAP.RIASEC ? localized.replaceAll("程式碼", "代碼") : localized;
   };
   const displayHref = (href: string) => traditional && /^\/zh(?:[/?#]|$)/u.test(href)

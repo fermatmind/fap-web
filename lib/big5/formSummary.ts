@@ -24,5 +24,10 @@ export function buildBig5FormDisplayLabel(
   summary: Big5FormSummaryV1 | null | undefined,
   options?: { short?: boolean; includeScaleCode?: boolean; locale?: "en" | "zh" }
 ): string | null {
+  if (options?.locale === "zh" && summary && !options.short) {
+    const label = summary.formCode === "big5_90" ? "90题标准版"
+      : summary.formCode === "big5_120" ? "120题完整版" : summary.label;
+    return buildPublicFormDisplayLabel({ ...summary, label }, options);
+  }
   return buildPublicFormDisplayLabel(summary, options);
 }

@@ -101,7 +101,7 @@ export function MbtiCloneRail({
       <div className={reference.identity} data-testid="mbti-rail-profile-identity">
         {baseCode ? <div className={reference.avatar}><Image src={`/images/mbti/result-portraits/${baseCode}.webp`} alt="" width={90} height={130} unoptimized /></div> : null}
         <div>
-          <p className={reference.caption}>{locale === "zh" ? copy("你的人格类型是：") : "Your personality type is:"}</p>
+          <p className={reference.caption}>{traditional ? "你的人格類型是：" : locale === "zh" ? copy("你的人格类型是：") : "Your personality type is:"}</p>
           <p className={reference.name}>{copy(nameLine)}</p>
           <p className={reference.code}>{profileIdentity.code}</p>
         </div>

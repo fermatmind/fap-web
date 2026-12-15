@@ -70,11 +70,13 @@ function assertContract<T>(
 }
 
 export async function fetchEnneagramQuestions({
+  displayLocale,
   locale,
   region,
   anonId,
   formCode,
 }: {
+  displayLocale?: "zh-TW";
   locale?: string;
   region?: string;
   anonId?: string;
@@ -87,6 +89,7 @@ export async function fetchEnneagramQuestions({
     locale,
     run: () =>
       fetchScaleQuestions({
+        ...(displayLocale ? { displayLocale } : {}),
         scaleCode: ENNEAGRAM_SCALE_CODE,
         formCode: resolvedFormCode,
         locale,

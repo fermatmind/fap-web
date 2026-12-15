@@ -233,7 +233,7 @@ export const faq: FlagshipFaq = [
 
 export const stories = [
   {"personId": "c-v-raman", "sourceTitle": "1921 · 把航海所見帶回光學研究", "evidenceId": "e1", "interest": "追問原因", "activity": "航行途中，拉曼看見深藍的地中海，追問海水的顏色與光的散射有什麼關係。遇到沒見過的現象，你會當場查個究竟，還是先記下來，等它再出現？", "shortName": "錢德拉塞卡拉·文卡塔·拉曼"},
-  {"personId": "maria-sibylla-merian", "sourceTitle": "1705 · 把昆蟲與寄主植物畫在同一版", "evidenceId": "e1", "interest": "觀察與表達", "activity": "梅里安把菠蘿和蝴蝶不同發育階段畫在同一版上。整理觀察筆記時，你習慣逐項細寫，還是把幾次記錄並排放著找聯絡？", "shortName": "梅里安"},
+  {"personId": "maria-sibylla-merian", "sourceTitle": "1705 · 把昆蟲與寄主植物畫在同一版", "evidenceId": "e1", "interest": "觀察與表達", "activity": "梅里安把菠蘿和蝴蝶不同發育階段畫在同一版上。整理觀察筆記時，你習慣逐項細寫，還是把幾次記錄並排放著找出關聯？", "shortName": "梅里安"},
   {"personId": "ada-lovelace", "sourceTitle": "1843 · 用伯努利數展示分析機如何操作", "evidenceId": "e1", "interest": "組織步驟", "activity": "洛夫萊斯在附註 G 中，把計算伯努利數的步驟列成表。遇到複雜任務，你習慣先列步驟，還是先動手試一遍？", "shortName": "艾達·洛夫萊斯"},
   {"personId": "yi-sun-sin", "sourceTitle": "1592至1598年 · 在戰時持續保留日常觀察", "evidenceId": "e1", "interest": "持續記錄", "activity": "李舜臣在 1592 至 1598 年間幾乎每天寫日記，留下七卷《亂中日記》。忙起來時，你會每天記幾筆，還是到週末再集中回顧？", "shortName": "李舜臣"},
   {"personId": "nelson-mandela", "sourceTitle": "1990 · 獲釋當天以演說強調自己的服務角色", "evidenceId": "e1", "interest": "公開表達", "activity": "曼德拉站在開普敦市政廳的陽臺上向民眾演講。面對陌生聽眾，你會主動開場，還是等別人先介紹話題？", "shortName": "尼爾森·曼德拉"},

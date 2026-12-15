@@ -37,6 +37,26 @@ export function loadTraditionalAssessmentText(): Promise<Translate> {
   return traditionalConverter;
 }
 
+// Historical reports and public samples predate the independent result dictionaries.
+export async function loadTraditionalReportText(): Promise<Translate> {
+  const translate = await loadTraditionalAssessmentText();
+  return (source) => {
+    const text = translate(source)
+      .replaceAll("容易根據物件質量調整投入", "你會依雙方互動的情況調整投入程度")
+      .replaceAll("你的合作程度會隨物件質量和互動公平度變化", "你願意投入多少心力，會受到雙方互動是否公平的影響")
+      .replaceAll("相鄰型別各自優先保護的物件", "相鄰類型各自最想守護的是什麼")
+      .replaceAll("有明確物件的幫助", "有明確服務對象的協助")
+      .replaceAll("持續後續追蹤", "持續追蹤")
+      .replaceAll("互動質量", "互動品質")
+      .replaceAll("資訊質量", "資訊品質")
+      .replaceAll("提高了質量", "提升了品質")
+      .replaceAll("質量優勢", "品質優勢")
+      .replaceAll("型別", "類型")
+      .replaceAll("嚐試", "嘗試");
+    return source.includes("对象") && !source.includes("物件") ? text.replaceAll("物件", "對象") : text;
+  };
+}
+
 function record(value: unknown): value is TextRecord {
   return value !== null && typeof value === "object" && !Array.isArray(value);
 }
@@ -216,7 +236,7 @@ const shareTextLists = new Set(["public_tags", "publicTags"]);
 export async function projectTraditionalShareDisplay<T>(payload: T, displayLocale: DisplayLocale): Promise<T> {
   if (displayLocale !== "zh-TW" || !record(payload)) return payload;
   const messages = resultMessages(payload);
-  const translate = await (messages ? loadResultMessages(messages) : loadTraditionalAssessmentText());
+  const translate = await (messages ? loadResultMessages(messages) : loadTraditionalReportText());
   const project = (value: unknown, key: string): unknown => {
     if (reportProtectedBranches.has(key)) return value;
     if (typeof value === "string") {
@@ -253,7 +273,7 @@ export async function projectTraditionalResultDisplay<T>(payload: T, displayLoca
       && candidate.eq_report_mode === "self_report"
       && candidate.measurement_type === "self_report_trait_mixed_ei")) return payload;
   const messages = resultMessages(payload);
-  const translate = await (messages ? loadResultMessages(messages) : loadTraditionalAssessmentText());
+  const translate = await (messages ? loadResultMessages(messages) : loadTraditionalReportText());
   const result: TextRecord = { ...payload };
   for (const key of coreReportDisplayRoots) {
     if (Object.prototype.hasOwnProperty.call(payload, key)) result[key] = reportDisplayValue(payload[key], key, translate, false, key === "mbti_pdf_content");

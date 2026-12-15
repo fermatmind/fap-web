@@ -65,7 +65,7 @@ const HERO_DESCRIPTIONS: Partial<Record<string, Partial<Record<"zh" | "en" | "zh
   },
   [SCALE_CANONICAL_SLUG_MAP.MBTI]: {
     zh: "了解你的 16 型人格结果与四组偏好。时间有限，可以先做 93 题版。想比较自己在更多情境下的选择，可以做 144 题版。两版均可免费完成并查看基础结果，供自我了解与沟通参考。",
-    "zh-TW": "了解你的 16 型人格结果与四组偏好。93 题约 10 分钟，144 题约 15 分钟，两版均可免费完成并查看基础结果，完整报告可选付费解锁，用于自我了解与沟通参考。",
+    "zh-TW": "了解你的 16 型人格結果與四組偏好。93 題約 10 分鐘，144 題約 15 分鐘。兩個版本都可免費作答及查看基礎結果，完整報告可按次選購，供自我探索與溝通參考。",
     en: "Take a free MBTI-style personality test and see your four-letter type and scores for the four preference pairs. Choose 93 questions (about 10 minutes) or 144 (about 15 minutes). Both versions include free basic results.",
   },
   [SCALE_CANONICAL_SLUG_MAP.RIASEC]: {
