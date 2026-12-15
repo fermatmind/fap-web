@@ -1,3 +1,5 @@
+import {getAllTests} from "@/lib/content";
+import type {HubTestCardItem} from "@/lib/marketing/testsHubContent";
 import { ToolLinks } from "@/components/quickplay/ToolLinks";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -45,11 +47,22 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function TraditionalTestsDirectory() {
-  const [content, quizzes, practices] = await Promise.all([
+  const [content, quizzes, practices, catalog] = await Promise.all([
     loadDirectory(),
     Promise.all(relationshipQuestionnaireSlugs.map(loadTraditionalRelationshipQuestionnaire)),
     Promise.all(traditionalPracticeSlugs.map(loadTraditionalPractice)),
+    getAllTests("zh").catch(()=>[]),
   ]);
+  const cards:HubTestCardItem[]=[];
+  for(const test of catalog){
+    if(!test.is_active||!test.is_public||!["JUNG_COGNITIVE_FUNCTIONS","JUNG_ARCHETYPES"].includes(test.scale_code??""))continue;
+    const eight=test.scale_code==="JUNG_COGNITIVE_FUNCTIONS";
+    const key=eight?"jung-cognitive-functions-test":"jung-test";
+    cards.push({key,href:"/zh-TW/tests/"+key,title:eight?"榮格八維測驗":"榮格十二原型測驗",
+      description:eight?"看看你平常怎麼觀察與做決定。":"從十二種角色了解自己重視的事。",
+      questionsLabel:eight?"64 題":"48 題",durationLabel:eight?"約 13 分鐘":"約 10 分鐘",
+      outputLabel:eight?"八種認知功能":"十二原型分布",primaryLabel:"查看測驗",previewVariant:"bars"});
+  }
   const practiceSection = <section aria-labelledby="traditional-practice-quizzes" className="mt-8 space-y-4">
     <h2 id="traditional-practice-quizzes" className="text-2xl font-bold">知識與技能練習</h2>
     <div className="grid gap-4 sm:grid-cols-2">
@@ -59,11 +72,11 @@ export default async function TraditionalTestsDirectory() {
       </Link>)}
     </div>
   </section>;
-  if (!content) return <Container as="main" className="py-10"><TraditionalPilotTests /><ToolLinks locale="zh-TW" />{practiceSection}</Container>;
+  if (!content) return <Container as="main" className="py-10"><TraditionalPilotTests />{cards.map(c=><Link className="block py-3 underline" key={c.key} href={c.href}>{c.title}</Link>)}<ToolLinks locale="zh-TW" />{practiceSection}</Container>;
 
 
   return <main>
-    <TestsHubExperience content={content} locale="zh-TW" />
+    <TestsHubExperience content={content} locale="zh-TW" additionalCoreTests={cards} />
     <Container className="space-y-8 pb-16">
       <section aria-labelledby="traditional-interactive-stories" className="space-y-4">
         <h2 id="traditional-interactive-stories" className="text-2xl font-bold">互動故事</h2>

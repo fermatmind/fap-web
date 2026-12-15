@@ -22,6 +22,10 @@ export const ArchetypeFlagshipLanding = defineFlagshipLanding<{ locale?: Display
       label: t("免费开始 48 题荣格测试", "免費開始 48 題榮格測驗", "Start the free 48-item archetype test"),
       testId: "free-assessment-start-archetypes",
       unavailableLabel: t("暂时无法开始测试", "暫時無法開始測驗", "Test temporarily unavailable"),
+      switchLink: {
+        href: `/${locale}/tests/jung-cognitive-functions-test`,
+        label: t("找的是荣格八维认知功能？去测八维 →", "想測八種認知功能？前往榮格八維測驗 →", "Looking for the eight cognitive functions? Take the test →"),
+      },
       eventProperties: {
         test_slug: "jung-archetypes",
         landing_path: `/${locale}/tests/jung-test`,

@@ -8,7 +8,7 @@ export const FOCUSED_ASSESSMENT_SLUGS: readonly string[] = [
   SCALE_CANONICAL_SLUG_MAP.RIASEC,
   SCALE_CANONICAL_SLUG_MAP.EQ_60,
   SCALE_CANONICAL_SLUG_MAP.JUNG_ARCHETYPES,
-  SCALE_CANONICAL_SLUG_MAP.JUNG_COGNITIVE_FUNCTIONS,
+  "jung-cognitive-functions-test",
 ];
 
 export function getAssessmentTakeUi(slug: string, locale: "zh" | "en") {

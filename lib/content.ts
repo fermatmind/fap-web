@@ -210,7 +210,7 @@ function normalizeLookupPayload(payload: unknown, requestedSlug: string, locale:
 function normalizeCatalogItem(item: unknown): TestListItem | null {
   const row = toRecord(item);
   const scaleCode = normalizeSupportedScaleCode(toString(row.scale_code));
-  const slug = scaleCode ? SCALE_CANONICAL_SLUG_MAP[scaleCode] : resolveCanonicalSlug(toString(row.slug));
+  const slug = scaleCode === "JUNG_COGNITIVE_FUNCTIONS" ? "jung-cognitive-functions-test" : scaleCode ? SCALE_CANONICAL_SLUG_MAP[scaleCode] : resolveCanonicalSlug(toString(row.slug));
   const title = toString(row.title);
   if (!slug || !title) return null;
 

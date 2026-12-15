@@ -24,6 +24,8 @@ import { enneagramLanding } from "@/content/tests/flagship/enneagram-personality
 import { TrioLanding } from "@/components/tests/trio/TrioLanding";
 import { reviseTrioPublishedDetails, spaceTrioChineseCopy } from "@/lib/tests/trioPublishedDetails";
 import { findTrioKind, trioProfiles } from "@/lib/tests/trioLanding";
+import { CognitiveRecommendation } from "@/components/cognitive/Recommendation";
+import { CognitiveLanding, cognitiveMetadata } from "@/components/cognitive/Landing";
 import { isRetiredJungAssessment } from "@/lib/tests/publicTestEntryVisibility";
 import { FreeAssessmentLanding, freeAssessmentMetadata } from "@/components/tests/FreeAssessmentLanding";
 import { JUNG_TEST_PATH, JUNG_TEST_SLUG, jungAssessmentForSlug } from "@/lib/tests/freeAssessmentLanding";
@@ -677,6 +679,7 @@ export async function generateMetadata({
   const iqFiveMetadataPreview = displayLocale === "zh" && preview === "iq-five";
   const iqCopy = isIqLanding ? iqAnMetadataCopy(displayLocale) : null;
 
+  if (slug === "jung-cognitive-functions-test") return cognitiveMetadata(displayLocale);
   if (slug === JUNG_TEST_SLUG) {
     return freeAssessmentMetadata("jung", localeParam === "zh-TW" ? "zh-TW" : locale);
   }
@@ -813,6 +816,7 @@ export default async function TestLandingPage({
   }
 
   const displayLocale = traditional ? "zh-TW" : locale;
+  if (slug === "jung-cognitive-functions-test") return <CognitiveLanding locale={displayLocale} />;
   if (jungAssessmentForSlug(slug)) permanentRedirect(appendQuery(withLocale(JUNG_TEST_PATH), query));
   if (slug === JUNG_TEST_SLUG) {
     return <FreeAssessmentLanding assessment="jung" locale={displayLocale} />;
@@ -1663,6 +1667,7 @@ export default async function TestLandingPage({
           && !testDetailAuthority.shouldNoindexMissingMetadataAuthority}>
         {publishedDetails}
       </LocalizedAssessmentLanding>
+      {localizedKind==="mbti" && <CognitiveRecommendation locale={displayLocale}/>}
     </main>;
   }
 
@@ -1682,6 +1687,7 @@ export default async function TestLandingPage({
       <AnalyticsPageViewTracker eventName="landing_view" properties={landingTrackingProps} />
       <AssessmentEditorialLanding profile="mbti" choices={choices} faq={faq} fullMbtiReport={hasFreeFullReportAuthority}
         mbtiSample={await loadMbtiLandingPublicSample()} />
+      <CognitiveRecommendation locale={displayLocale}/>
       {publishedDetails}
     </main>;
   }

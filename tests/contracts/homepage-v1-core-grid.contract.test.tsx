@@ -203,11 +203,11 @@ describe("homepage v1 core grid contract", () => {
       [`/${locale}/tests/iq-test-intelligence-quotient-assessment`],
       [`/${locale}/tests/big-five-personality-test-ocean-model`],
       [`/${locale}/tests/enneagram-personality-test-nine-types`],
-      [`/${locale}/tests/jung-test`],
       [`/${locale}/tests/disc-behavioral-style-test`],
       [`/${locale}/tests/eq-test-emotional-intelligence-assessment`],
+      [`/${locale}/tests/jung-cognitive-functions-test`],
     ]);
-    [5, 5, 5, 5, 4, 4, 4, 4, 3].forEach((count, index) => {
+    [5, 5, 5, 5, 4, 4, 4, 3, 4].forEach((count, index) => {
       const stars = within(cards[index]).getByLabelText(locale === "zh"
         ? `推荐指数 ${count} 星`
         : `Recommended: ${count} out of 5 stars`);
@@ -215,8 +215,8 @@ describe("homepage v1 core grid contract", () => {
     });
     expect(cards[2]).toHaveTextContent(/94/);
     expect(cards[3]).toHaveTextContent(locale === "zh" ? "约 30 分钟" : "About 30 minutes");
-    expect(cards[6]).toHaveTextContent(/48 (?:questions|题)/);
-    expect(cards[6]).not.toHaveTextContent(/64/);
+    expect(cards[8]).toHaveTextContent(/64 (?:questions|题)/);
+    expect(cards[8]).not.toHaveTextContent(/48/);
     expect(within(fun).getAllByRole("heading", { level: 3 })).toHaveLength(9);
     expect(Array.from(fun.querySelectorAll("h3"), heading => heading.closest("a")?.getAttribute("href"))).toEqual([
       "explore/gta-6-character-quiz", "explore/friendship-quiz", "explore/seven-sins-virtues-test",

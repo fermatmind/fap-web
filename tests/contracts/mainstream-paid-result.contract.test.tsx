@@ -1,3 +1,4 @@
+import cognitive from "@/components/cognitive/sample.json";
 import { render, screen, within } from "@testing-library/react";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { MainstreamPaidResult } from "@/components/commerce/MainstreamPaidResult";
@@ -19,7 +20,7 @@ describe("mainstream per-attempt full report purchase", () => {
     scale => {
       const offers = [{ provider: "waffo", sku: "REPORT_USD", currency: "USD", amount_cents: 499 },
         { provider: "alipay", sku: "REPORT_CNY", currency: "CNY", amount_cents: 369 }] satisfies RiasecPurchase["offers"];
-      const { rerender } = render(<MainstreamPaidResult data={{ ok: true, meta: { scale_code: scale } }} purchase={{ ...purchase, offers }} locale="zh" />);
+      const { rerender } = render(<MainstreamPaidResult data={{ ok: true, meta: { scale_code: scale }, ...(scale==="JUNG_COGNITIVE_FUNCTIONS" ? { result:{cognitive_summary:cognitive.profile}} : {}) }} purchase={{ ...purchase, offers }} locale="zh" />);
       expect(screen.getByRole("link", { name: "¥3.69 解锁完整报告" })).toHaveAttribute("href", "#unlock-payment-options");
       expect(document.getElementById("unlock-payment-options")).toContainElement(screen.getByText("Checkout zh"));
       rerender(<MainstreamPaidResult data={{ ok: true, meta: { scale_code: scale } }} purchase={{ ...purchase, offers: [] }} locale="zh" />);

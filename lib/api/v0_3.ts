@@ -114,6 +114,7 @@ export type QuestionValidityItem = {
 };
 
 export type QuestionsMeta = {
+  content_manifest_hash?: string;
   validity_items?: QuestionValidityItem[];
   option_anchors?: Array<{
     code?: string;

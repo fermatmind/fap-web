@@ -30,10 +30,10 @@ describe("Assessment take chrome", () => {
     expect(screen.getByRole("link", { name: "隱私保護" })).toHaveAttribute("href", "/zh-TW/privacy");
   });
 
-  it.each(["jung-archetypes", "jung-cognitive-functions"])("uses the shared Jung landing for %s", (slug) => {
+  it.each(["jung-archetypes", "jung-cognitive-functions-test"])("uses the corresponding Jung landing for %s", (slug) => {
     route.pathname = `/zh/tests/${slug}/take`;
     render(<AssessmentSiteFrame locale="zh" header={null} footer={<footer>Full footer</footer>}><main>题目</main></AssessmentSiteFrame>);
-    expect(screen.getByRole("link", { name: "返回测评介绍" })).toHaveAttribute("href", "/zh/tests/jung-test");
+    expect(screen.getByRole("link", { name: "返回测评介绍" })).toHaveAttribute("href", slug === "jung-archetypes" ? "/zh/tests/jung-test" : "/zh/tests/jung-cognitive-functions-test");
     expect(screen.queryByText("Full footer")).not.toBeInTheDocument();
   });
 

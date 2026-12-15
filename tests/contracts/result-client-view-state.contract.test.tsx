@@ -420,6 +420,7 @@ describe("ResultClient view-state contract", () => {
   });
 
   afterEach(() => {
+    window.localStorage.removeItem("fm_account_session_v1");
     vi.useRealTimers();
     document
       .querySelectorAll('[data-pdf-placeholder="true"], [data-cookie-banner="true"], [data-pdf-content-ready]')
@@ -707,7 +708,20 @@ describe("ResultClient view-state contract", () => {
     expect(hoisted.search).not.toContain("access_token");
   });
 
-  it("links pending result attempts with an existing stored auth token", async () => {
+  it.each([null, "fm_previous_account"])("skips account linking for guest sessions with account marker %s", async marker => {
+    if (marker) window.localStorage.setItem("fm_account_session_v1", marker);
+    hoisted.getFmToken.mockReturnValue("fm_guest_session");
+    hoisted.pendingAnonLinkAttempts = ["attempt_pending_from_queue"];
+    hoisted.shouldLinkAnonAttemptsOnLoginSuccess.mockReturnValue(true);
+    hoisted.fetchAttemptReport.mockResolvedValue(cloneFixture(reportReadyMbtiProjectionFixture) as ReportResponse);
+    render(<ResultClient attemptId="attempt-123" rolloutEnv={{} as never} />);
+    await waitFor(() => expect(hoisted.fetchAttemptReport).toHaveBeenCalled());
+    expect(hoisted.shouldLinkAnonAttemptsOnLoginSuccess).not.toHaveBeenCalled();
+    expect(hoisted.linkAnonAttemptsOnceOnLoginSuccess).not.toHaveBeenCalled();
+  });
+
+  it("links pending result attempts with a matching signed-in account session", async () => {
+    window.localStorage.setItem("fm_account_session_v1", "fm_stored_result_link_123456");
     hoisted.pendingAnonLinkAttempts = ["attempt_pending_from_queue"];
     hoisted.getFmToken.mockReturnValue("fm_stored_result_link_123456");
     hoisted.shouldLinkAnonAttemptsOnLoginSuccess.mockReturnValue(true);

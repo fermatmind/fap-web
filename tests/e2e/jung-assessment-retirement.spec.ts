@@ -26,11 +26,11 @@ for (const locale of ["zh", "en", "zh-TW"] as const) {
     expect((await request.get(`${legacyResults}/unknown`, { maxRedirects: 0 })).status()).toBe(404);
   });
 
-  test(`${locale} retires cognitive function entry and questionnaire`, async ({ request }) => {
-    expect((await request.get(`/${locale}/reports/samples/cognitive`)).status()).toBe(404);
+  test(`${locale} migrates cognitive function entry and questionnaire`, async ({ request }) => {
+    expect((await request.get(`/${locale}/reports/samples/cognitive`)).status()).toBe(200);
     for (const path of ["jung-cognitive-functions", "explore/cognitive-functions-test"]) {
       for (const suffix of ["", "/take"]) {
-        expect((await request.get(`/${locale}/tests/${path}${suffix}`)).status()).toBe(404);
+        expect((await request.get(`/${locale}/tests/${path}${suffix}`, {maxRedirects:0})).status()).toBe(301);
       }
     }
   });

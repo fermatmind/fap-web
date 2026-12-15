@@ -111,8 +111,9 @@ export async function generateMetadata({
   const slug = resolveCanonicalSlug(requestedSlug);
   if (isRetiredJungAssessment(slug)) notFound();
   if (displayLocale === "zh-TW" && !isCoreAssessmentSlug(slug)) return { robots: NOINDEX_ROBOTS };
-  const test = slug === "jung-archetypes"
-    ? (await loadTestLandingData(locale, slug))?.test ?? null
+  const lookupSlug = slug === "jung-cognitive-functions-test" ? "jung-cognitive-functions" : slug;
+  const test = lookupSlug === "jung-archetypes" || lookupSlug === "jung-cognitive-functions"
+    ? (await loadTestLandingData(locale, lookupSlug))?.test ?? null
     : await getTestBySlug(slug, locale);
   const localizedTestTitle = test ? resolveTestTitleByLocale(test, locale) : slug;
   const startTitle = test
@@ -162,8 +163,9 @@ export default async function TakePage({
   if (slug !== requestedSlug) {
     permanentRedirect(appendQuery(withLocale(`/tests/${slug}/take`), query));
   }
-  const test = slug === "jung-archetypes"
-    ? (await loadTestLandingData(locale, slug))?.test ?? null
+  const lookupSlug = slug === "jung-cognitive-functions-test" ? "jung-cognitive-functions" : slug;
+  const test = lookupSlug === "jung-archetypes" || lookupSlug === "jung-cognitive-functions"
+    ? (await loadTestLandingData(locale, lookupSlug))?.test ?? null
     : await getTestBySlug(slug, locale);
 
   if (!test) return notFound();
@@ -217,9 +219,9 @@ export default async function TakePage({
     );
   }
 
-  const lookupRuntime = await fetchLookupRuntimeContext(slug, locale);
+  const lookupRuntime = await fetchLookupRuntimeContext(lookupSlug, locale);
   const capabilities = lookupRuntime.capabilities;
-  const isJung = test.scale_code === "JUNG_ARCHETYPES";
+  const isJung = test.scale_code === "JUNG_ARCHETYPES" || test.scale_code === "JUNG_COGNITIVE_FUNCTIONS";
   const jungForm = isJung && Array.isArray(lookupRuntime.forms)
     ? lookupRuntime.forms.find((form) => form?.is_default === true && typeof form.form_code === "string")
     : null;

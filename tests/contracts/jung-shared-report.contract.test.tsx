@@ -164,13 +164,14 @@ describe("shared Chinese Jung report and fixed public sample", () => {
     },
   );
   it.each(["zh", "en", "zh-TW"])(
-    "does not expose the retired cognitive sample in %s",
+    "renders the fixed cognitive sample in %s",
     async (locale) => {
-      await expect(
-        CanonicalSamplePage({
-          params: Promise.resolve({ locale, test: "cognitive" }),
-        }),
-      ).rejects.toThrow();
+      const markup=renderToStaticMarkup(await CanonicalSamplePage({
+        params: Promise.resolve({locale,test:"cognitive"}),
+      }));
+      expect(markup).toContain('data-report-mode="sample"');
+      expect(markup).toContain("87.5");
+      expect(markup).toContain(`/${locale}/tests/jung-cognitive-functions-test`);
     },
   );
   it("fails unavailable or inconsistent real payloads without falling back to the sample", () => {
