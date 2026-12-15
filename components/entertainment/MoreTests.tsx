@@ -1,3 +1,4 @@
+import { popularQuizzes, quickCards } from "./popularQuizzes";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { buildItemListJsonLd } from "@/lib/seo/generateSchema";
 import { TestDirectory } from "@/components/tests/TestDirectory";
@@ -137,12 +138,19 @@ export function MoreTests({
                             : `${q.minQuestionCount === q.questionCount ? q.questionCount : `${q.minQuestionCount}–${q.questionCount}`} questions · about ${q.minutes} min · fully free`,
     };
   });
+  const available = [...items, ...quickCards(locale)];
+  const popular = coreTests.length ? popularQuizzes.map(slug => {
+    const card = available.find(item => item.slug === slug);
+    if (!card) throw new Error(`Missing popular quiz: ${slug}`);
+    return card;
+  }) : [];
   const indexedItems = items.filter((item) => !isArchivedEntertainmentPath(item.href));
 
   return (
     <>
     {locale !== "zh-TW" && <JsonLd id={`exploration-tests-${locale}`} data={buildItemListJsonLd({ path: `/${locale}/tests`, idSuffix: "exploration-test-itemlist", title: locale === "zh" ? "测试与实用工具" : "Tests and practical tools", description: locale === "zh" ? "目录中的公开测试与实用工具。" : "Public tests and practical tools in this directory.", locale, items: indexedItems.sort((a, b) => Object.keys(FUN_CATEGORIES).indexOf(a.category) - Object.keys(FUN_CATEGORIES).indexOf(b.category)).map(item => ({ name: item.title, path: item.href, description: item.description })) })} />}
     <TestDirectory
+      popular={popular}
       items={items}
       categories={FUN_CATEGORIES}
       locale={locale}

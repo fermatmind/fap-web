@@ -51,6 +51,29 @@ describe("tests hub PR-UX-01 render contract", () => {
     );
   });
 
+  it.each(["en", "zh", "zh-TW"] as const)("features twelve quizzes without changing the %s catalog", async locale => {
+    const content = await getTestsHubContent(locale === "en" ? "en" : "zh");
+    const { container } = render(<TestsHubExperience locale={locale} content={content} />);
+    const prefix = `/${locale}/tests/explore/`;
+    const expected = [
+      "seven-sins-virtues-test", "tsundere-dere-type", "reaction-time-test", "cps-test",
+      "would-you-rather", "friendship-quiz", "spirit-animal", "mental-age",
+      "political-coordinates", "moral-alignment", "aura-color", "8-values-political",
+    ];
+    const section = container.querySelector("#core-tests + #popular-tests:has(+ #more-tests)");
+    expect(container.querySelector('nav button:first-child + a[href="#popular-tests"] small')).toHaveTextContent("12");
+    expect(Array.from(section!.querySelectorAll(".catalog-item-start"), link => link.getAttribute("href")))
+      .toEqual(expected.map(slug => prefix + slug));
+    expect(container.querySelector(`a[href="${prefix}global-history-quiz"]`)).not.toBeNull();
+    expect(container.querySelector(`#fun-fantasy a[href="${prefix}gta-6-character-quiz"]`)).not.toBeNull();
+    for (const slug of ["chiikawa", "cyberpunk-edgerunners", ...expected.slice(0, 2), ...expected.slice(5)]) {
+      expect(container.querySelectorAll(`#more-tests a.catalog-item-start[href="${prefix}${slug}"]`)).toHaveLength(1);
+    }
+    fireEvent.change(within(container.querySelector("[aria-labelledby=tests-hub-title]") as HTMLElement).getByRole("searchbox"), { target: { value: "tsundere-dere-type" } });
+    expect(container.querySelector("#popular-tests")).toBeNull();
+    expect(container.querySelectorAll("#more-tests .catalog-item")).toHaveLength(1);
+  });
+
   it("presents the DISC work-style assessment in Traditional Chinese core tests", async () => {
     const content = await getTestsHubContent("zh");
     const { container } = render(<TestsHubExperience locale="zh-TW" content={content} />);
