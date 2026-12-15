@@ -55,6 +55,8 @@ import {
 import { IQ_CANONICAL_SCALE_CODE, IQ_MERGED_40_BANK_ID, IQ_MIXED_52_BANK_ID, isIqCurrentQuestionForm, isIqScaleCode } from "@/lib/iq/constants";
 import { buildIqSubmitAnswers, type IqTakeQuestion, normalizeIqQuestionsForTake } from "@/lib/iq/take";
 import { normalizeQuizQuestions } from "@/lib/quiz/normalizeQuestions";
+import { consumeCognitiveAnswer, cognitiveForm, anchors, cognitiveHash } from "@/lib/quiz/cognitiveFirst";
+import taiwan from "@/lib/quiz/cognitiveTaiwan.json";
 import { consumeJungAnswer, jungForm } from "@/lib/quiz/jungFirst";
 import { QuizStoreProvider, useQuizStore } from "@/lib/quiz/store";
 import { useConstrainQuizUrlTokens } from "@/lib/quiz/urlTokenGuard";
@@ -910,7 +912,11 @@ function QuizTakeInner({
               locale: testKpiMetadata.apiLocale,
             })
           );
-          const response = await projectTraditionalQuestionDisplay(rawResponse, displayLocale);
+          const cognitiveTaiwan = scaleCode === "JUNG_COGNITIVE_FUNCTIONS" && displayLocale === "zh-TW";
+          if (cognitiveTaiwan && (rawResponse.meta?.content_manifest_hash !== cognitiveHash || rawResponse.form_code !== cognitiveForm)) {
+            throw new Error("題本版本不符");
+          }
+          const response = cognitiveTaiwan ? rawResponse : await projectTraditionalQuestionDisplay(rawResponse, displayLocale);
           payloadBytes = estimatePayloadBytes(rawResponse);
 
           if (!active) return;
@@ -919,14 +925,17 @@ function QuizTakeInner({
             (a, b) => (a.order ?? 0) - (b.order ?? 0)
           );
 
-          setQuestions(
-            normalizeQuizQuestions({
+          const displayed = normalizeQuizQuestions({
               items: orderedQuestions,
               locale,
               meta: response.meta,
               optionsFormat: response.options?.format,
-            })
-          );
+            });
+          setQuestions(cognitiveTaiwan ? displayed.map(item => {
+            const title = taiwan[item.id as keyof typeof taiwan];
+            if (!title || item.options.length !== 5 || displayed.length !== 64 || item.options.some((o,i)=>o.id!==String(i+1))) throw new Error("題本版本不符");
+            return {...item,title,options:item.options.map(o=>({...o,text:anchors[Number(o.id)-1]}))};
+          }) : displayed);
         }
         lastQuestionsLoadMetricsRef.current = {
           questionsMs: Date.now() - questionsStartedAt,
@@ -969,6 +978,7 @@ function QuizTakeInner({
       active = false;
     };
   }, [
+    scaleCode,
     anonId,
     attemptId,
     attribution,
@@ -1276,7 +1286,11 @@ function QuizTakeInner({
   }, [estimatedMinutes, fallbackQuestionCount]);
   const traditionalHolland60 = displayLocale === "zh-TW" && isRiasecScale && formCode === DEFAULT_RIASEC_FORM_CODE;
   const traditionalEq = displayLocale === "zh-TW" && scaleCode?.trim().toUpperCase() === "EQ_60";
-  const progressText = traditionalHolland60 || traditionalEq || (displayLocale === "zh-TW" && scaleCode === "JUNG_ARCHETYPES")
+  const cognitiveGroup = 1 + Math.floor(currentIndex / 8);
+  const progressText = scaleCode === "JUNG_COGNITIVE_FUNCTIONS"
+    ? (locale === "en" ? `Set ${cognitiveGroup}/8 · Question ${currentIndex + 1}/64`
+      : `第 ${cognitiveGroup} ${displayLocale === "zh-TW" ? "組" : "组"} · ${currentIndex + 1}/64`)
+    : traditionalHolland60 || traditionalEq || (displayLocale === "zh-TW" && scaleCode === "JUNG_ARCHETYPES")
     ? `第 ${currentIndex + 1} 題 / 共 ${Math.max(total, 1)} 題`
     : locale === "zh"
       ? `第 ${currentIndex + 1} 题 / 共 ${Math.max(total, 1)} 题`
@@ -1362,9 +1376,9 @@ function QuizTakeInner({
 
   // Use the normal first-selection path only after checking the delivered bank and draft.
   useEffect(() => {
-    if (scaleCode !== "JUNG_ARCHETYPES" || slug !== "jung-archetypes"
-      || formCode !== jungForm || !draftReady || questionsLoading || loadError || !questions.length) return;
-    const code = consumeJungAnswer(anonId, questions, Boolean(attemptId || currentIndex || answeredCount || forceNewAttemptRequested), displayLocale);
+    const cognitive = scaleCode === "JUNG_COGNITIVE_FUNCTIONS" && slug === "jung-cognitive-functions-test" && formCode === cognitiveForm;
+    if ((!cognitive && (scaleCode !== "JUNG_ARCHETYPES" || slug !== "jung-archetypes" || formCode !== jungForm)) || !draftReady || questionsLoading || loadError || !questions.length) return;
+    const code = (cognitive ? consumeCognitiveAnswer : consumeJungAnswer)(anonId, questions, Boolean(attemptId || currentIndex || answeredCount || forceNewAttemptRequested), displayLocale);
     if (!code) return;
     handleAnswerSelection(questions[0].id, code);
     jump(1, questions.length);

@@ -16,14 +16,14 @@ describe("Jung formal assessments", () => {
     expect(appendFunSitemapEntries([]).some(({ loc }) => /\/explore\/(jungian-archetype|cognitive-functions-test)(?:\/|$)/.test(loc))).toBe(false);
   });
 
-  it("retires cognitive functions even when environment and backend flags enable it", () => {
+  it("enables the formal bank while keeping retired slugs out of public listings", () => {
     const decision = resolveScaleRollout({
       scaleCode: "JUNG_COGNITIVE_FUNCTIONS",
       capabilities: { enabled_in_prod: true, paywall_mode: "full" },
       envSnapshot: createScaleRolloutEnvSnapshot({ ENABLE_JUNG_COGNITIVE_FUNCTIONS: "true", ROLLOUT_PERCENT_JUNG_COGNITIVE_FUNCTIONS: "100" }),
     });
-    expect(decision.assessmentEnabled).toBe(false);
-    expect(decision.commerceEnabled).toBe(false);
+    expect(decision.assessmentEnabled).toBe(true);
+    expect(decision.commerceEnabled).toBe(true);
     for (const slug of ["jung-cognitive-functions", "cognitive-functions-test"]) {
       expect(isPublicTestEntryVisible({ slug })).toBe(false);
     }

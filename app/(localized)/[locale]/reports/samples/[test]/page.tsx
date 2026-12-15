@@ -25,7 +25,10 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
  return { robots: { index: false, follow: false } };
 }
 export default async function Sample({params,searchParams}:{params:Promise<{locale:string,test:string}>,searchParams?:Promise<{lang?:string,result?:string,sample?:string,focus?:string,version?:string}>}) {
- const {locale,test}=await params;if(test === "cognitive")notFound();const query=await searchParams;
+ const {locale,test}=await params;if(test === "cognitive"){
+   const { SamplePage }=await import("@/components/cognitive/Sample");
+   return <SamplePage locale={locale==="zh-TW"||locale==="en"?locale:"zh"}/>;
+ }const query=await searchParams;
  const display=locale==="zh-TW" || query?.lang==="zh-TW"?"zh-TW":locale==="en"?"en":"zh";
  if(test==="disc" && query?.version==="2") {
    const {samples}=await import("@/components/disc60/samples");

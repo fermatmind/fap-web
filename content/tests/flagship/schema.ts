@@ -96,7 +96,7 @@ export type FlagshipHeroCopy<Badges extends readonly string[] = Three<string>> =
   secondaryCta: FlagshipLink;
   trustBadges: Badges;
 };
-export type FlagshipPrimaryCta = { href: string | null; label: string; unavailableLabel: string; testId?: string; eventProperties: Record<string, string>; prefetch?: false };
+export type FlagshipPrimaryCta = { switchLink?: FlagshipLink; href: string | null; label: string; unavailableLabel: string; testId?: string; eventProperties: Record<string, string>; prefetch?: false };
 
 
 export type Career94HeroSample = {
@@ -327,4 +327,29 @@ export type ArchetypeLandingContent = {
   examples: Three<ArchetypeExample>;
   faq: ProfileLandingContent["faq"];
   closing: FlagshipClosingCopy;
+};
+
+// Cognitive frequency profiles use fixed slots, with figures drawn from the public fixture.
+type CognitiveTile = {title:string;text:string};
+type EightItems<T> = readonly [...Three<T>, ...Three<T>, T, T];
+type CognitiveSlot<K extends string,V extends string,C extends readonly CognitiveTile[]> = ChapterHeading & {id:K;variant:V;lead:string;cards:C};
+type Duo = readonly [CognitiveTile,CognitiveTile];
+type Trio = Three<CognitiveTile>;
+export type CognitiveGuide = {
+ locale: DisplayLocale; intro:string;subtitle:string;end:string;endnote:string;
+ faq: EightItems<FlagshipFaq[number]>; portraits: EightItems<FlagshipPortrait>; examples: Readonly<Record<"Ni"|"Ne"|"Ti"|"Te"|"Fi"|"Fe"|"Si"|"Se",string>>;
+ chapters: readonly [
+ CognitiveSlot<"benefits","layeredReport",Duo>,
+ CognitiveSlot<"compare","moduleBreakdown",readonly [...Duo,...Duo]>,
+ CognitiveSlot<"functions","groupedDimensions",readonly []>,
+ CognitiveSlot<"balance","relationshipMap",Trio>,
+ CognitiveSlot<"sample","distributionCases",Trio>,
+ CognitiveSlot<"scenario","documentedActivity",readonly []>,
+ CognitiveSlot<"scoring","transformScore",Trio>,
+ CognitiveSlot<"retest","contextComparison",Trio>,
+ CognitiveSlot<"apply","assessmentBoundary",Trio>,
+ CognitiveSlot<"start","threeSteps",Trio>,
+ CognitiveSlot<"validity","stepRuler",Duo>,
+ CognitiveSlot<"limits","evidenceScope",Duo>,
+ CognitiveSlot<"faq","partiallyOpen",readonly []>]
 };

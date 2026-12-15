@@ -44,13 +44,29 @@ describe("proxy boundary contract", () => {
     }
   });
 
-  it("returns hard 404 for retired Jung cognitive tests before streaming or API reads", () => {
+  it("forwards all historical function profiles directly to the matching public guide", () => {
+    for (const locale of ["en", "zh", "zh-TW"]) {
+      for (const id of ["ni", "ne", "ti", "te", "fi", "fe", "si", "se"]) {
+        const source = `https://example.com/${locale}/tests/explore/cognitive-functions-test/results/${id}?legacy=1`;
+        const response = proxy(new NextRequest(source));
+        expect(response.status).toBe(301);
+        expect(response.headers.get("location")).toBe(`https://example.com/${locale}/tests/jung-cognitive-functions-test/results/${id}`);
+      }
+    }
+  });
+
+  it("redirects only known cognitive entry points without API reads", () => {
     const fetchMock = vi.fn();
     vi.stubGlobal("fetch", fetchMock);
     for (const locale of ["en", "zh", "zh-TW"]) {
       for (const path of ["jung-cognitive-functions", "explore/cognitive-functions-test", "play/cognitive-functions-test"]) {
         for (const suffix of ["", "/take", "/results/ni"]) {
           const response = proxy(new NextRequest(`https://example.com/${locale}/tests/${path}${suffix}`));
+          if (!suffix.includes("results") || path.startsWith("explore/")) {
+            expect(response.status).toBe(301);
+            expect(response.headers.get("location")).toContain(`/${locale}/tests/jung-cognitive-functions-test`);
+            continue;
+          }
           expect(response.status).toBe(404);
           expect(response.headers.get("x-robots-tag")).toContain("noindex");
           expect(response.headers.get("location")).toBeNull();

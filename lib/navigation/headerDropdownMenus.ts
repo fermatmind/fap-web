@@ -30,9 +30,9 @@ const HEADER_DROPDOWN_MENUS: Record<DisplayLocale, HeaderDropdownRegistry> = {
       { href: "/tests/iq-test-intelligence-quotient-assessment", label: getPublicIqEntry("zh-TW").title },
       { href: "/tests/big-five-personality-test-ocean-model", label: "大五人格測驗" },
       { href: "/tests/enneagram-personality-test-nine-types", label: "九型人格測驗" },
-      { href: "/tests/jung-test", label: "榮格十二原型測驗" },
       { href: DISC_LANDING_PATH, label: "DISC 行為測驗" },
       { href: "/tests/eq-test-emotional-intelligence-assessment", label: "情緒智力測驗" },
+      { href: "/tests/jung-cognitive-functions-test", label: "榮格八維測驗" },
       { href: "/tests/explore/mental-age", label: "心理年齡測驗" },
     ],
     articles: [
@@ -72,9 +72,9 @@ const HEADER_DROPDOWN_MENUS: Record<DisplayLocale, HeaderDropdownRegistry> = {
       { href: "/tests/iq-test-intelligence-quotient-assessment", label: getPublicIqEntry("en").title },
       { href: "/tests/big-five-personality-test-ocean-model", label: "Big Five personality test" },
       { href: "/tests/enneagram-personality-test-nine-types", label: "Enneagram test" },
-      { href: "/tests/jung-test", label: "Jung Archetype Test" },
       { href: DISC_LANDING_PATH, label: "DISC behavioral assessment" },
       { href: "/tests/eq-test-emotional-intelligence-assessment", label: "EQ assessment" },
+      { href: "/tests/jung-cognitive-functions-test", label: "Jungian Cognitive Functions Test" },
       { href: "/tests/explore/mental-age", label: "Mental Age Test" },
     ],
     articles: [
@@ -107,9 +107,9 @@ const HEADER_DROPDOWN_MENUS: Record<DisplayLocale, HeaderDropdownRegistry> = {
       { href: "/tests/iq-test-intelligence-quotient-assessment", label: getPublicIqEntry("zh").title },
       { href: "/tests/big-five-personality-test-ocean-model", label: "大五人格测试" },
       { href: "/tests/enneagram-personality-test-nine-types", label: "九型人格测试" },
-      { href: "/tests/jung-test", label: "荣格十二原型测试" },
       { href: DISC_LANDING_PATH, label: "DISC 行为测试" },
       { href: "/tests/eq-test-emotional-intelligence-assessment", label: "情商测试" },
+      { href: "/tests/jung-cognitive-functions-test", label: "荣格八维测试" },
       { href: "/tests/explore/mental-age", label: "心理年龄测试" },
     ],
     articles: [

@@ -437,6 +437,20 @@ function runProxy(request: NextRequest, checkPrestreamAuthority: boolean, career
       return createPublicAbsenceResponse(404);
     }
   }
+  const oldFunctions = pathname.match(/^\/(en|zh|zh-TW)\/tests\/(jung-cognitive-functions|(?:explore|play)\/cognitive-functions-test)(?:\/(take|results\/(ni|ne|ti|te|fi|fe|si|se)))?\/?$/i);
+  if (oldFunctions) {
+    const [, language, route, suffix, dimension] = oldFunctions;
+    const source = route.toLowerCase();
+    if (!dimension || source.startsWith("explore/")) {
+      const target = request.nextUrl.clone();
+      const locale = language.toLowerCase() === "zh-tw" ? "zh-TW" : language.toLowerCase();
+      const take = suffix && source === "jung-cognitive-functions";
+      target.pathname = `/${locale}/tests/jung-cognitive-functions-test${dimension ? "/results/" + dimension.toLowerCase() : take ? "/take" : ""}`;
+      target.search = "";
+      target.hash = (!dimension && !take && (suffix || source.startsWith("play/")) ? "start" : "");
+      return NextResponse.redirect(target, 301);
+    }
+  }
   if (/^\/(?:en|zh|zh-TW)\/tests\/(?:jung-cognitive-functions|(?:explore|play)\/cognitive-functions-test)(?:\/|$)/i.test(pathname)) {
     return createPublicAbsenceResponse(404);
   }

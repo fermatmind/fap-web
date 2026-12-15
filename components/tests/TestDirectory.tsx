@@ -140,7 +140,7 @@ function coreIdentity(item: HubTestCardItem) {
   }
   const raw = `${item.key} ${item.href} ${item.detailsHref}`;
   if (raw.includes("jung-test") || raw.includes("jung-archetypes") || raw.includes("jung-cognitive-functions")) {
-    const archetypes = raw.includes("jung-archetypes");
+    const archetypes = !raw.includes("jung-cognitive-functions");
     return {
       code: archetypes ? "12" : "8",
       label: { zh: "费马原创结构化自评", "zh-TW": "費馬原創結構化自評", en: "Original FermatMind self-assessment" },
@@ -165,6 +165,7 @@ function coreIdentity(item: HubTestCardItem) {
 }
 
 const VERIFIED_TAIWAN_TAKE_SLUGS = new Set<string>([
+  "jung-cognitive-functions-test",
   SCALE_CANONICAL_SLUG_MAP.MBTI,
   SCALE_CANONICAL_SLUG_MAP.BIG5_OCEAN,
   SCALE_CANONICAL_SLUG_MAP.RIASEC,

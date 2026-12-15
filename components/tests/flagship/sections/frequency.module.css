@@ -1,0 +1,245 @@
+.preview,
+.chapter {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  --forest: #144840;
+  --gold: #ffda9d;
+  --edge: #ceddd4;
+}
+.preview,
+.ink,
+.ruler {
+  border-radius: 22px;
+  padding: clamp(16px, 3vw, 34px);
+  margin: 0;
+  background: linear-gradient(140deg, #0f383a, #236456);
+  color: #fff;
+}
+.preview {
+  max-width: 32rem;
+  width: 100%;
+  margin: auto;
+  font-variant-numeric: tabular-nums;
+  box-shadow: 0 15px 45px #13382e20;
+}
+.bar,
+.rail,
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.bar {
+  justify-content: space-between;
+  border-bottom: 1px solid #ffffff40;
+  padding-bottom: 14px;
+  font-size: 0.86rem;
+}
+.preview strong {
+  display: block;
+  font: 500 clamp(3.4rem, 6vw, 5rem) / 1.15 var(--font-serif, Georgia, serif);
+  margin: 12px 0;
+  color: var(--gold);
+}
+.preview div[aria-live] p,
+.ruler p[aria-live] {
+  color: #f2fff8;
+  line-height: 1.65;
+  margin: 12px 0;
+  font-size: 1rem;
+}
+.tiles,
+.stack,
+.split,
+.grid,
+.three {
+  display: grid;
+  gap: clamp(12px, 1.5vw, 24px);
+  margin: 24px 0;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.tiles,
+.stack {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+.tiles button,
+.rail button {
+  background: #ffffff15;
+  border: 1px solid #ffffff56;
+  border-radius: 12px;
+  padding: 12px 4px;
+  min-height: 48px;
+  cursor: pointer;
+  font-size: 0.94rem;
+  color: white;
+}
+.tiles b {
+  display: block;
+}
+.rail button {
+  flex: 1;
+}
+.rail {
+  margin-top: 18px;
+}
+.tiles button[aria-pressed="true"],
+.rail button[aria-pressed="true"] {
+  background: var(--gold);
+  color: #123933;
+}
+.tiles button:hover,
+.rail button:hover {
+  border-color: white;
+}
+.tiles button:focus-visible,
+.rail button:focus-visible,
+.stack a:focus-visible {
+  outline: 3px solid #df9441;
+  outline-offset: 3px;
+}
+.tiles span,
+.bars span {
+  display: block;
+  background: #97b9a862;
+  height: 5px;
+  border-radius: 9px;
+  margin: 9px 6px 0;
+}
+.tiles i,
+.bars i {
+  display: block;
+  background: currentColor;
+  height: 100%;
+  border-radius: 9px;
+}
+.chapter > .lead {
+  font-size: clamp(1.06rem, 1.5vw, 1.25rem);
+  line-height: 1.85;
+  margin: 0 0 24px;
+  max-width: 78ch;
+}
+.chapter > :is(p, h3),
+.chapter :is(.grid, .three, .split) :is(h3, h4, p) {
+  line-height: 1.8;
+  margin: 12px 0;
+}
+.chapter :is(.grid, .three, .split) :is(h3, h4),
+.chapter > h3,
+.chapter > div:not(.embedded) > h3 {
+  font-size: clamp(1.2rem, 1.65vw, 1.52rem);
+  line-height: 1.4;
+  font-weight: 650;
+}
+.grid > article,
+.three > article,
+.stack a {
+  background: #ffffffbf;
+  border: 1px solid var(--edge);
+  border-radius: 18px;
+  padding: clamp(16px, 2vw, 28px);
+  color: #183832;
+  scroll-margin-top: 100px;
+}
+.three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.chapter :is(.grid, .three) small {
+  color: #367061;
+  font-weight: 600;
+}
+.chapter > a,
+.chapter :is(.grid, .split, .three) a,
+.preview a {
+  color: #166450;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  font-weight: 600;
+}
+.preview a,
+.split .ink a {
+  color: var(--gold);
+}
+.bars {
+  margin: 20px 0;
+  font-variant-numeric: tabular-nums;
+}
+.bars > div {
+  display: grid;
+  grid-template-columns: 2ch 1fr 5ch;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 0;
+}
+.bars span {
+  margin: 0;
+  height: 9px;
+  color: #347865;
+}
+.ink .bars span {
+  color: var(--gold);
+}
+.pair,
+.mean {
+  padding: 12px 0;
+  border-top: 1px solid var(--edge);
+  font-variant-numeric: tabular-nums;
+}
+.pair {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+}
+.pair span:last-child,
+.bars b:last-child {
+  text-align: right;
+}
+.stack a {
+  display: grid;
+  padding: 14px;
+  gap: 4px;
+}
+.stack a:hover {
+  background: #e2f2e7;
+}
+.stack span {
+  font-size: 0.9rem;
+}
+.embedded {
+  margin-top: 24px;
+}
+.embedded [class*="portrait"] h3 {
+  color: #ffda9d;
+  font-size: 3rem;
+}
+@media (max-width: 900px) {
+  .three {
+    grid-template-columns: 1fr;
+  }
+  .stack {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 720px) {
+  .split,
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .stack a {
+    padding: 10px;
+  }
+  .stack span {
+    font-size: 0.78rem;
+  }
+}
+@media (max-width: 370px) {
+  .tiles {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .stack {
+    grid-template-columns: 1fr;
+  }
+}
+.chapter[data-frequency-view="threeSteps"] > div > a[data-testid] {
+  color: #182f29;
+}

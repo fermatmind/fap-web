@@ -30,7 +30,7 @@ export function AssessmentSiteFrame({ children, header, footer, locale }: {
   const withLocale = (path: string) => displayNavigationPath(path, locale);
   const taiwan = locale === "zh-TW";
   const focusedSlug = FOCUSED_ASSESSMENT_SLUGS.find((slug) => pathname === withLocale(`/tests/${slug}/take`));
-  const jungTake = focusedSlug === SCALE_CANONICAL_SLUG_MAP.JUNG_ARCHETYPES || focusedSlug === SCALE_CANONICAL_SLUG_MAP.JUNG_COGNITIVE_FUNCTIONS;
+  const jungTake = focusedSlug === SCALE_CANONICAL_SLUG_MAP.JUNG_ARCHETYPES;
   const questionnaireTake = parseQuestionnaireTakePath(taiwan ? pathname.replace(/^\/zh-TW(?=\/)/u, "/zh") : pathname);
   const friendshipInvite = /^\/(?:en|zh|zh-TW)\/share\/friendship\/[a-f0-9-]+\/?$/i.test(pathname);
   const careerTake = pathname === withLocale("/career/assessment/take");

@@ -1,3 +1,4 @@
+import { cognitiveIds, cognitivePath } from "@/lib/tests/cognitiveRoutes";
 import { isExcludedResult } from "@/lib/seo/resultSearchPolicy";
 import { active,article as sinsArticle,test as sinsTest,match as sinsMatch,objects as sinsObjects,origin as sinsOrigin } from "@/lib/sevenSinsLocal/registry";
 import { peers } from "@/lib/sevenSinsLocal/alternates";
@@ -346,6 +347,16 @@ export function buildCompletePublicSitemapEntries(entries: PublicSitemapEntry[])
     ),
   );
   const byLocation = new Map(current.map(entry => [entry.loc, entry]));
+  const cognitive = (locale: string) => CANONICAL_SITE_URL + "/" + locale + "/tests/jung-cognitive-functions-test";
+  const alternates = {"zh-CN": cognitive("zh"), "zh-TW": cognitive("zh-TW"), en: cognitive("en"), "x-default": cognitive("en")};
+  if (Object.values(alternates).every(loc => byLocation.has(loc))) {
+    for (const loc of Object.values(alternates)) byLocation.set(loc, {...byLocation.get(loc), loc, alternates});
+    for (const id of cognitiveIds) {
+      const url = (locale: string) => CANONICAL_SITE_URL + cognitivePath(locale, id);
+      const links = { "zh-CN": url("zh"), "zh-TW": url("zh-TW"), en: url("en"), "x-default": url("en") };
+      for (const loc of new Set(Object.values(links))) byLocation.set(loc, { loc, alternates: links });
+    }
+  }
   const trilingualCareerPaths = ["/career/guides", ...traditionalCombinationCodes.map(code => "/career/interests/" + code)];
   for (const suffix of trilingualCareerPaths) {
     const link = (locale: string) => CANONICAL_SITE_URL + "/" + locale + suffix;

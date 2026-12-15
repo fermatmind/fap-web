@@ -16,6 +16,7 @@ export type SupportedScaleCode = keyof typeof SCALE_CANONICAL_SLUG_MAP;
 
 export const TEST_SLUG_ALIAS_MAP: Record<string, string> = {
   "jung-test": "jung-test",
+  "jung-cognitive-functions-test": "jung-cognitive-functions-test",
 
   "jung-archetypes": "jung-archetypes",
   "jung-cognitive-functions": "jung-cognitive-functions",

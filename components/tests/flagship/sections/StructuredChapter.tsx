@@ -1,3 +1,4 @@
+import { FrequencyChapter, type FrequencyChapterProps } from "./FrequencyChapter";
 import type {SelfReportBlock,SelfReportChapter} from "@/content/tests/flagship/schema";
 import { SelfReportBlocks } from "./SelfReportBlocks";
 import { EvidenceTimelineFigure } from "./MeasurementSections";
@@ -189,7 +190,8 @@ type ChapterProps = { primaryCta: FlagshipPrimaryCta } & (
   | { chapter: ProfileChapters[number]; copy: ProfileLandingContent; renderProfile: ProfileRenderer }
 );
 
-export function StructuredChapter(props: ChapterProps) {
+export function StructuredChapter(props: ChapterProps | FrequencyChapterProps) {
+  if ("cognitive" in props) return <FrequencyChapter {...props} />;
   const { chapter, copy, primaryCta, renderProfile } = props;
   return <div className={local.chapter}>
     {"aliases" in chapter && chapter.aliases?.map(id=><span key={id} id={id} className="absolute" />)}

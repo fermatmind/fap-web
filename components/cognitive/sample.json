@@ -1,0 +1,1371 @@
+{
+    "profile": {
+        "version": "jcf.v1",
+        "scores": {
+            "Ni": 87.5,
+            "Te": 75,
+            "Ti": 62.5,
+            "Ne": 50,
+            "Fe": 50,
+            "Fi": 37.5,
+            "Si": 25,
+            "Se": 12.5
+        },
+        "balance": {
+            "N/S": {
+                "left": 68.75,
+                "right": 18.75,
+                "difference": 50,
+                "close": false
+            },
+            "T/F": {
+                "left": 68.75,
+                "right": 43.75,
+                "difference": 25,
+                "close": false
+            },
+            "I/E": {
+                "left": 53.125,
+                "right": 46.875,
+                "difference": 6.25,
+                "close": false
+            }
+        },
+        "stability": "concentrated",
+        "candidates": [
+            {
+                "type": "INTJ",
+                "stack": [
+                    "Ni",
+                    "Te",
+                    "Fi",
+                    "Se"
+                ]
+            },
+            {
+                "type": "INFJ",
+                "stack": [
+                    "Ni",
+                    "Fe",
+                    "Ti",
+                    "Se"
+                ]
+            },
+            {
+                "type": "ENTJ",
+                "stack": [
+                    "Te",
+                    "Ni",
+                    "Se",
+                    "Fi"
+                ]
+            }
+        ]
+    },
+    "chapters": {
+        "en": [
+            [
+                "Your eight processes",
+                [
+                    "Ni · 87.5 / 100   Connect clues into a forecast.",
+                    "Te · 75 / 100   Organize work around observable outcomes.",
+                    "Ti · 62.5 / 100   Check whether the explanation holds together.",
+                    "Ne · 50 / 100   Open several possible paths.",
+                    "Fe · 50 / 100   Notice how a choice affects the group.",
+                    "Fi · 37.5 / 100   Check a choice against personal values.",
+                    "Si · 25 / 100   Compare today with a remembered baseline.",
+                    "Se · 12.5 / 100   Act on what is directly observable."
+                ]
+            ],
+            [
+                "Four pairs and three balances",
+                [
+                    "Ni / Se    75   Ni",
+                    "Ne / Si    25   Ne",
+                    "Ti / Fe    12.5   Ti",
+                    "Te / Fi    37.5   Te",
+                    "N/S    68.75 / 18.75   Δ 50",
+                    "T/F    68.75 / 43.75   Δ 25",
+                    "I/E    53.125 / 46.875   Δ 6.25",
+                    "Read each difference from left to right. Both sides can be high. A gap of 3.125 or less is marked close."
+                ]
+            ],
+            [
+                "Why your MBTI® result may differ",
+                [
+                    "The letters summarize preferences. A stack orders dominant, auxiliary, tertiary and inferior processes by theory. Your fourth score does not determine the last position.",
+                    "INTJ   Ni → Te → Fi → Se",
+                    "INFJ   Ni → Fe → Ti → Se",
+                    "ENTJ   Te → Ni → Se → Fi",
+                    "The leading pattern survives a one-point raw change. Check the second process in a recent decision."
+                ]
+            ],
+            [
+                "Shadow as an alternative",
+                [
+                    "A low frequency cannot establish a shadow. Try one less familiar move and note when it was already useful.",
+                    "Se · 12.5   Watch one person try the product without coaching."
+                ]
+            ],
+            [
+                "Under pressure",
+                [
+                    "This is a hypothesis. Discard it if your last deadline tells a different story.",
+                    "Ni · 87.5   One story may feel inevitable. Check the latest raw observation."
+                ]
+            ],
+            [
+                "At work",
+                [
+                    "Ni · 87.5   Write a prediction and a sign that would overturn it."
+                ]
+            ],
+            [
+                "In a conversation",
+                [
+                    "Ni · 87.5   Ask what the other person expects before finishing their story."
+                ]
+            ],
+            [
+                "A seven-day experiment",
+                [
+                    "Days 1–2: log your first move. Days 3–6: try one alternative above in the same setting. Day 7: compare rework and misunderstandings. Keep only what helped."
+                ]
+            ]
+        ],
+        "zh-CN": [
+            [
+                "八项认知过程",
+                [
+                    "Ni · 87.5 / 100   把零散线索连成趋势。",
+                    "Te · 75 / 100   以可观察的成果安排工作。",
+                    "Ti · 62.5 / 100   检查解释是否自洽。",
+                    "Ne · 50 / 100   从一个起点想出多条路径。",
+                    "Fe · 50 / 100   留意选择对周围人的影响。",
+                    "Fi · 37.5 / 100   拿选择与内心重视的原则对照。",
+                    "Si · 25 / 100   把眼前情形与熟悉的经验对照。",
+                    "Se · 12.5 / 100   捕捉眼前变化并立即回应。"
+                ]
+            ],
+            [
+                "四对功能与三组平衡",
+                [
+                    "Ni / Se    75   Ni",
+                    "Ne / Si    25   Ne",
+                    "Ti / Fe    12.5   Ti",
+                    "Te / Fi    37.5   Te",
+                    "N/S    68.75 / 18.75   Δ 50",
+                    "T/F    68.75 / 43.75   Δ 25",
+                    "I/E    53.125 / 46.875   Δ 6.25",
+                    "差值用左侧减右侧。两侧可以同时偏高，差距不超过 3.125 标为相近。"
+                ]
+            ],
+            [
+                "为何可能与 MBTI 结果不同",
+                [
+                    "四字母概括偏好，参考栈按理论列出主导、辅助、第三、劣势。实测第四名不决定劣势位。",
+                    "INTJ   Ni → Te → Fi → Se",
+                    "INFJ   Ni → Fe → Ti → Se",
+                    "ENTJ   Te → Ni → Se → Fi",
+                    "原始分变化一分时领先组合仍居首。回想最近的决定，核对第二项。"
+                ]
+            ],
+            [
+                "阴影功能与备选策略",
+                [
+                    "低频无法证实阴影。试一个不常用的动作，再找一次你已用好它的反例。",
+                    "Se · 12.5   观察一位用户操作产品，全程不提示。"
+                ]
+            ],
+            [
+                "压力下的退行假设",
+                [
+                    "这是待核对的假设。若上次赶工没有这种反应，就舍弃这条解释。",
+                    "Ni · 87.5   若只剩一种结局，回看最新的现场记录。"
+                ]
+            ],
+            [
+                "工作中的下一步",
+                [
+                    "Ni · 87.5   写下预测和一条能推翻它的迹象。"
+                ]
+            ],
+            [
+                "关系中的一次对话",
+                [
+                    "Ni · 87.5   先问对方预期怎样发展，再说自己的判断。"
+                ]
+            ],
+            [
+                "七天行动练习",
+                [
+                    "前两天记录第一反应。第 3–6 天在同一情境试一种备选策略。第 7 天对照返工次数与误会，只保留有帮助的做法。"
+                ]
+            ]
+        ],
+        "zh-TW": [
+            [
+                "八種認知歷程",
+                [
+                    "Ni · 87.5 / 100   從零散線索看出趨勢。",
+                    "Te · 75 / 100   依看得見的成果安排工作。",
+                    "Ti · 62.5 / 100   檢查前後說法能否相容。",
+                    "Ne · 50 / 100   從一個起點想到好幾條路。",
+                    "Fe · 50 / 100   留意決定對身邊的人有什麼影響。",
+                    "Fi · 37.5 / 100   把選擇和在乎的原則放在一起看。",
+                    "Si · 25 / 100   拿眼前的情況和熟悉的經驗比對。",
+                    "Se · 12.5 / 100   察覺現場變化，當下回應。"
+                ]
+            ],
+            [
+                "四對功能與三組平衡",
+                [
+                    "Ni / Se    75   Ni",
+                    "Ne / Si    25   Ne",
+                    "Ti / Fe    12.5   Ti",
+                    "Te / Fi    37.5   Te",
+                    "N/S    68.75 / 18.75   Δ 50",
+                    "T/F    68.75 / 43.75   Δ 25",
+                    "I/E    53.125 / 46.875   Δ 6.25",
+                    "差值是左邊減右邊。兩邊可以同時偏高，相差 3.125 以內標為接近。"
+                ]
+            ],
+            [
+                "為什麼可能跟 MBTI 結果不同",
+                [
+                    "四個字母概括偏好。參考順序依理論列出主導、輔助、第三與劣勢功能，分數第四名不能決定劣勢功能。",
+                    "INTJ   Ni → Te → Fi → Se",
+                    "INFJ   Ni → Fe → Ti → Se",
+                    "ENTJ   Te → Ni → Se → Fi",
+                    "原始分數變動一分後，領先組合仍排首位。回想最近的決定，核對第二項。"
+                ]
+            ],
+            [
+                "陰影功能與備用策略",
+                [
+                    "較少使用不能證明是陰影。試一個較陌生的做法，再找一次你已經用得很好的例子。",
+                    "Se · 12.5   看一位使用者操作產品，先別提示。"
+                ]
+            ],
+            [
+                "壓力下可能的反應",
+                [
+                    "這是待確認的假設。上次趕工若沒有這種反應，就不用套用。",
+                    "Ni · 87.5   若覺得結局已定，回頭看最新的現場紀錄。"
+                ]
+            ],
+            [
+                "工作上的下一步",
+                [
+                    "Ni · 87.5   寫下預測，也列一個能推翻它的跡象。"
+                ]
+            ],
+            [
+                "關係裡的一段對話",
+                [
+                    "Ni · 87.5   先問對方覺得事情會怎麼走，再說自己的判斷。"
+                ]
+            ],
+            [
+                "七天行動練習",
+                [
+                    "前兩天記下第一個反應。第 3–6 天在相同情境試一個替代做法。第 7 天比較重做次數和誤會，只留下有幫助的做法。"
+                ]
+            ]
+        ]
+    },
+    "document": {
+        "en": {
+            "version": "jcf.report.2",
+            "locale": "en",
+            "sample": true,
+            "profile": {
+                "state": "single",
+                "label": "Single leader",
+                "intro": "Ni · Single leader",
+                "pair": "Ni → Te · Trace a direction from several clues, then assign an owner, a deadline and a way to check the result.",
+                "scores": "Ni 87.5 · Te 75 · Ti 62.5 · Ne 50 · Fe 50 · Fi 37.5 · Si 25 · Se 12.5"
+            },
+            "dimensions": {
+                "pairs": [
+                    {
+                        "left": "Ni",
+                        "right": "Se",
+                        "difference": 75,
+                        "lean": "Ni"
+                    },
+                    {
+                        "left": "Ne",
+                        "right": "Si",
+                        "difference": 25,
+                        "lean": "Ne"
+                    },
+                    {
+                        "left": "Ti",
+                        "right": "Fe",
+                        "difference": 12.5,
+                        "lean": "Ti"
+                    },
+                    {
+                        "left": "Te",
+                        "right": "Fi",
+                        "difference": 37.5,
+                        "lean": "Te"
+                    }
+                ],
+                "limit": "Score order is separate from theory. The leading candidate is a reference only.",
+                "balance": {
+                    "N/S": {
+                        "left": 68.75,
+                        "right": 18.75,
+                        "difference": 50,
+                        "close": false
+                    },
+                    "T/F": {
+                        "left": 68.75,
+                        "right": 43.75,
+                        "difference": 25,
+                        "close": false
+                    },
+                    "I/E": {
+                        "left": 53.125,
+                        "right": 46.875,
+                        "difference": 6.25,
+                        "close": false
+                    }
+                },
+                "candidates": [
+                    {
+                        "type": "INTJ",
+                        "stack": [
+                            "Ni",
+                            "Te",
+                            "Fi",
+                            "Se"
+                        ]
+                    },
+                    {
+                        "type": "INFJ",
+                        "stack": [
+                            "Ni",
+                            "Fe",
+                            "Ti",
+                            "Se"
+                        ]
+                    },
+                    {
+                        "type": "ENTJ",
+                        "stack": [
+                            "Te",
+                            "Ni",
+                            "Se",
+                            "Fi"
+                        ]
+                    }
+                ]
+            },
+            "reading": {
+                "cards": {
+                    "Ni": {
+                        "role": "Your most frequently reported starting point · Trace a direction from several clues",
+                        "score": 87.5,
+                        "rank": 1,
+                        "title": "Read a direction in scattered changes",
+                        "signals": [
+                            "You notice a shift in several small decisions.",
+                            "You ask where a repeated pattern might lead.",
+                            "You can hold a hunch before naming its cause.",
+                            "You revise a forecast when an exception matters."
+                        ],
+                        "practice": [
+                            "Write the date beside your prediction.",
+                            "List two independent observations.",
+                            "Ask what else could explain both.",
+                            "Set a point at which you will change course."
+                        ],
+                        "start": "Trace a direction from several clues",
+                        "next": "predict what should happen next",
+                        "check": "If the forecast fails, which clue did you overvalue?",
+                        "alt": "A brass telescope traces a constellation",
+                        "question": "Where do these changes seem to lead?",
+                        "scene": "Three launches moved back and the team dropped two features. You suspect a shift in direction. Check the booking calendar first. If the venue fell through each time and the brief stayed intact, the delays say little about strategy.",
+                        "risk": "An early explanation can feel complete before anyone else has checked it.",
+                        "benefit": "A project log can make a hunch testable. Write down the dates when priorities shifted, then state what should happen next if the shifts share a cause. Keep the original note so that a later surprise is visible.",
+                        "hand": "A hunch can sound like a settled forecast. Label it a working explanation.",
+                        "say": "I have a guess about what happened. What am I missing?",
+                        "stress": "One story may feel inevitable. Check the latest raw observation.",
+                        "care": "Ask what the other person expects before finishing their story.",
+                        "environment": "A quiet hour to connect several reports can help. Before the meeting, flag which of your conclusions would change if one source were wrong.",
+                        "pressureCase": "You might hear a short reply and start predicting how the entire project will end. Quote the reply verbatim. Ask what decision the sender intended it to convey before changing the plan.",
+                        "repair": "After two cancelled dinners, “You’re pulling away” may sound like a verdict. Try “I miss our evenings together. How have the past two weeks been for you?” Wait for the answer before suggesting another date.",
+                        "experiment": "Write a forecast before a meeting and one detail that would count against it. Afterward, underline any detail you had to reinterpret to make the forecast fit.",
+                        "dispute": "When you sense a pattern, start with the last event. “I read the change as a sign we’re drifting. How did you see it?”",
+                        "space": "Planning months ahead can feel like a commitment the other person never made. “Can we just pick this weekend and leave next month open?”"
+                    },
+                    "Te": {
+                        "role": "Ni → Te · Trace a direction from several clues, then assign an owner, a deadline and a way to check the result.",
+                        "score": 75,
+                        "rank": 2,
+                        "title": "Give a plan a visible finish line",
+                        "signals": [
+                            "You ask what will count as done.",
+                            "You check who owns the next step.",
+                            "You reorder tasks when resources change.",
+                            "You look for a result others can verify."
+                        ],
+                        "practice": [
+                            "Choose one observable outcome.",
+                            "Agree who will do the work.",
+                            "Put a review date on the calendar.",
+                            "Check what the metric might miss."
+                        ],
+                        "start": "Organize work around a result",
+                        "next": "assign an owner, a deadline and a way to check the result",
+                        "check": "Could the measure improve while the real problem remains?",
+                        "alt": "A clipped plan with three ascending steps",
+                        "question": "What would count as progress and who can do what next?",
+                        "scene": "A neighborhood event keeps slipping. Mei will confirm the venue by Friday and share the booking receipt. If the booking is done but residents still disagree on the purpose, a tighter schedule will not settle it.",
+                        "risk": "Finishing quickly can take priority over checking whether the goal matters.",
+                        "benefit": "A visible checkpoint can turn agreement into action. After a meeting, ask each person what they will deliver, by when and how the next person will know it is ready. That last question often reveals a missing handoff.",
+                        "hand": "A deadline can sound like an order. Ask who has the time to meet it.",
+                        "say": "I can help make a plan. Would that be useful now?",
+                        "stress": "A tight schedule may crowd out feedback. Reserve a review slot.",
+                        "care": "Ask permission before turning a concern into a checklist.",
+                        "environment": "A visible handoff helps when several people share a deadline. Ask the next person what they need in order to start. A completed checklist may still leave them waiting.",
+                        "pressureCase": "Under time pressure you may count closed tickets while users keep reopening them. Read the last two reopened cases before setting a higher target.",
+                        "repair": "A partner mentions a difficult week. Assigning chores immediately can feel like taking over. “Would a plan help tonight, or would you like me to sit with you for a while?”",
+                        "experiment": "Before handing off a task, predict what the next person will ask. Count follow-up questions and change one acceptance criterion for the next handoff.",
+                        "dispute": "A deadline can sound like an ultimatum. “We have to book by Friday. What do you still need to know before deciding?”",
+                        "space": "Scheduling every free hour can leave little room for rest. “Let’s set a time for the visit and leave the rest of Sunday open.”"
+                    },
+                    "Ti": {
+                        "role": "Ni suggests a change in direction. Te checks a deadline. Ti asks whether meeting that deadline actually tests the explanation. Ti ranks third by score. INTJ places Fi third by convention.",
+                        "score": 62.5,
+                        "rank": 3,
+                        "title": "Check what the rule actually means",
+                        "signals": [
+                            "You ask what a key word includes.",
+                            "You notice when two examples conflict.",
+                            "You follow the steps behind a conclusion.",
+                            "An exception makes you reconsider a definition."
+                        ],
+                        "practice": [
+                            "Restate the rule in one sentence.",
+                            "Try a case right at its boundary.",
+                            "Separate the premise from the conclusion.",
+                            "Explain one exception without jargon."
+                        ],
+                        "start": "Examine how the explanation fits together",
+                        "next": "check the assumptions against an exception",
+                        "check": "Do the explanation and the success criterion use the same definition?",
+                        "alt": "A set square and interlocking shapes",
+                        "question": "Does the explanation hold together in an unusual case?",
+                        "scene": "A game allows one trade per turn. Does a bonus move start a new turn? Run both readings through the same play. If the rules already define a turn clearly, look for a missed move before rewriting them.",
+                        "risk": "A precise argument can leave the original practical question unanswered.",
+                        "benefit": "Shared definitions make a decision easier to explain. If two teams agree that an issue is resolved, ask whether that means a fix was sent or the customer confirmed it worked. Try a case where only one happened.",
+                        "hand": "Checking a definition may sound like opposition. Say which decision depends on the wording.",
+                        "say": "Could we compare what that word means to each of us?",
+                        "stress": "You may keep refining definitions. Agree on one working example.",
+                        "care": "Restate the concern before pointing out an inconsistency.",
+                        "environment": "A review where exceptions are welcome can be useful. Bring one example that passes the rule and one that almost passes. Ask the person doing the work to apply it unaided.",
+                        "pressureCase": "You might spend the last hour refining a term that changes no decisions. Try both definitions on the disputed case. If the outcome stays the same, record the ambiguity for later.",
+                        "repair": "Correcting the exact time someone arrived can sound like dismissing the wait. “I hear that you felt left on your own. Can we agree on when to send a message next time?”",
+                        "experiment": "Give a rule and two borderline examples to a colleague. Ask them to explain their choices. Revise only the phrase that produced a different decision.",
+                        "dispute": "A question about wording may feel like an interrogation. “When you say more notice, would a message the night before work?”",
+                        "space": "Going silent to sort out a contradiction may look like withdrawal. “I’m still thinking about what you said. Can we pick it up after my walk?”"
+                    }
+                },
+                "shadow": "Lower frequency cannot prove a shadow. Try a less familiar move and check when it helps. Se · Change just one thing."
+            },
+            "careers": [
+                {
+                    "slug": "project-management-specialists",
+                    "why": "Te checks who owns a late task. Ni traces which later commitments could slip as a result.",
+                    "name": "Project management specialists",
+                    "keys": [
+                        "Te",
+                        "Ni",
+                        "Fe"
+                    ],
+                    "task": "Reschedule resources and communicate changes to a team.",
+                    "trial": "Would you follow up after a missed deadline? Replan a small event after losing a day.",
+                    "interview": "When a delivery slips, can this role change scope or does it mainly collect updates and escalate decisions?",
+                    "connection": "Te checks who owns a late task. Ni traces which later commitments could slip as a result.",
+                    "evidence": "Shared · Ni + Te    /    Ask about · Ti"
+                },
+                {
+                    "slug": "survey-researchers",
+                    "why": "Ni proposes a reason for fewer visits. Ti checks whether the question separates cost from lack of time.",
+                    "name": "Survey researchers",
+                    "keys": [
+                        "Ni",
+                        "Ti",
+                        "Fe"
+                    ],
+                    "task": "Design questions that distinguish competing explanations.",
+                    "trial": "Will you inspect missing responses? Pilot one question with three people.",
+                    "interview": "When a pilot question confuses respondents, who can revise the wording and arrange a second trial?",
+                    "connection": "Ni proposes a reason for fewer visits. Ti checks whether the question separates cost from lack of time.",
+                    "evidence": "Shared · Ni + Ti    /    Ask about · Te"
+                },
+                {
+                    "slug": "urban-and-regional-planners",
+                    "why": "Ni suggests a shift in travel patterns. Si checks the same dates last year for a seasonal explanation.",
+                    "name": "Urban and Regional Planners",
+                    "keys": [
+                        "Ni",
+                        "Si",
+                        "Te"
+                    ],
+                    "task": "Compare population scenarios against recent transport records.",
+                    "trial": "Do you enjoy revising a map when the counts change? Mark one change on a familiar route.",
+                    "interview": "When residents disagree with a proposal, who revises the map and who explains the trade-offs at the public meeting?",
+                    "connection": "Ni suggests a shift in travel patterns. Si checks the same dates last year for a seasonal explanation.",
+                    "evidence": "Shared · Ni + Te    /    Ask about · Ti"
+                },
+                {
+                    "slug": "computer-systems-analysts",
+                    "why": "Ti separates a duplicate order from a repeat purchase. Te turns that distinction into a test the team can run.",
+                    "name": "Computer Systems Analysts",
+                    "keys": [
+                        "Ti",
+                        "Te",
+                        "Si"
+                    ],
+                    "task": "Turn an ambiguous request into rules and test exceptions.",
+                    "trial": "Can you tolerate repeated debugging? Write three cases for a checkout rule.",
+                    "interview": "When two teams describe the same requirement differently, who interviews users and who writes the acceptance cases?",
+                    "connection": "Ti separates a duplicate order from a repeat purchase. Te turns that distinction into a test the team can run.",
+                    "evidence": "Shared · Te + Ti    /    Ask about · Ni"
+                },
+                {
+                    "slug": "instructional-coordinators",
+                    "why": "Fe gathers teachers’ concerns about a lesson. Te assigns a revision and sets a date to try it in class.",
+                    "name": "Instructional Coordinator",
+                    "keys": [
+                        "Fe",
+                        "Te",
+                        "Si"
+                    ],
+                    "task": "Review teaching materials and coordinate changes with instructors.",
+                    "trial": "Do you like negotiating revisions? Ask two teachers how they would change one exercise.",
+                    "interview": "When a lesson misses its aim, does this role observe a class, coach teachers or revise materials? Ask for the last example.",
+                    "connection": "Fe gathers teachers’ concerns about a lesson. Te assigns a revision and sets a date to try it in class.",
+                    "evidence": "Shared · Te    /    Ask about · Ni + Ti"
+                }
+            ],
+            "work": {
+                "title": "Read a direction in scattered changes",
+                "items": {
+                    "Work together": "Ni → Te · Trace a direction from several clues, then assign an owner, a deadline and a way to check the result.",
+                    "Share a handoff": "Ni · A hunch can sound like a settled forecast. Label it a working explanation.",
+                    "Under pressure": "A possibility to check. Ni · One story may feel inevitable. Check the latest raw observation.",
+                    "Change the pace": "Ni · If the forecast fails, which clue did you overvalue? Pause for ten minutes and ask a teammate what changed.",
+                    "What is worth paying for?": "Try the task once with tools you own. What exactly would a purchase improve?",
+                    "Set a limit": "Check the trial period, renewal charge and the time you can actually spend.",
+                    "Conditions that help you work": "Ni · A quiet hour to connect several reports can help. Before the meeting, flag which of your conclusions would change if one source were wrong.",
+                    "Reverse the first two moves": "A delivery has slipped. Start with Te this time and assign an owner, a deadline and a way to check the result. Then use Ni to predict what should happen next. Compare the first question you ask with your usual one. Does a different person now need to be in the room?"
+                },
+                "keep": [
+                    "You notice a shift in several small decisions.",
+                    "You ask where a repeated pattern might lead.",
+                    "You can hold a hunch before naming its cause."
+                ],
+                "grow": [
+                    "Write the date beside your prediction.",
+                    "List two independent observations.",
+                    "Ask what else could explain both.",
+                    "Set a point at which you will change course."
+                ]
+            },
+            "relationships": {
+                "title": "Ask before interpreting",
+                "items": {
+                    "Showing care": "Ni · Ask what the other person expects before finishing their story. Advice may feel like a rush to fix things. Ni · I have a guess about what happened. What am I missing?",
+                    "Disagreement": "When you sense a pattern, start with the last event. “I read the change as a sign we’re drifting. How did you see it?”",
+                    "Space and closeness": "Planning months ahead can feel like a commitment the other person never made. “Can we just pick this weekend and leave next month open?”",
+                    "Repair a misunderstanding": "Ni · After two cancelled dinners, “You’re pulling away” may sound like a verdict. Try “I miss our evenings together. How have the past two weeks been for you?” Wait for the answer before suggesting another date."
+                },
+                "keep": [
+                    "Allow time to answer.",
+                    "Respect a request to pause.",
+                    "Reflect back what you heard."
+                ],
+                "grow": [
+                    "Ask before advising.",
+                    "Name your feeling.",
+                    "Invite a correction.",
+                    "Agree on a time to reconnect."
+                ]
+            },
+            "actions": [
+                [
+                    "This week",
+                    "Describe a recent choice",
+                    "Where do these changes seem to lead?",
+                    "Write one observable action."
+                ],
+                [
+                    "Next week",
+                    "Try a different process",
+                    "Se · Change just one thing.",
+                    "Compare the result with your first attempt."
+                ],
+                [
+                    "Weeks 3–4",
+                    "Find an exception",
+                    "Ni · Write a forecast before a meeting and one detail that would count against it. Afterward, underline any detail you had to reinterpret to make the forecast fit.",
+                    "Name one case where your starting point failed."
+                ],
+                [
+                    "Month two",
+                    "Complete a cycle",
+                    "Repeat the task with a partner.",
+                    "Count the handoffs that required another explanation."
+                ],
+                [
+                    "Quarterly",
+                    "Review the evidence",
+                    "Compare two notes from different months.",
+                    "Keep one change that helped and drop one that did not."
+                ]
+            ],
+            "method": {
+                "The theory": "Jung described psychological types. The reference stacks here use a later model. The orientation of the third process is debated.",
+                "What you rated": "64 frequency ratings over three months, eight per process. All eight can be high.",
+                "From answers to scores": "Subtract 8 from each sum and multiply by 3.125. 50 is the midpoint. We keep ties and mark gaps up to 3.125 as close. A total spread this small has no leader.",
+                "Evidence limits": "Self-reports have no population percentiles here. This instrument does not establish ability, diagnosis, job fit or an official MBTI result.",
+                "Check with experience": "Compare a matching situation with a counterexample. Check changes in your role and constraints."
+            },
+            "ai": "Fictional sample scores. These are not my own.\nNi 87.5 · Te 75 · Ti 62.5 · Ne 50 · Fe 50 · Fi 37.5 · Si 25 · Se 12.5\nNi · Single leader Score order is separate from theory. The leading candidate is a reference only.\nIf the forecast fails, which clue did you overvalue?\nAsk me about a recent decision, one question at a time. Separate observations from assumptions. Compare two processes, ask for a counterexample, then plan one small action and a review date. Do not assign a type."
+        },
+        "zh-CN": {
+            "version": "jcf.report.2",
+            "locale": "zh-CN",
+            "sample": true,
+            "profile": {
+                "state": "single",
+                "label": "单一领先",
+                "intro": "Ni · 单一领先",
+                "pair": "Ni → Te · 先从几条线索里找一个可能的方向，再落实负责人、期限和检查标准。",
+                "scores": "Ni 87.5 · Te 75 · Ti 62.5 · Ne 50 · Fe 50 · Fi 37.5 · Si 25 · Se 12.5"
+            },
+            "dimensions": {
+                "pairs": [
+                    {
+                        "left": "Ni",
+                        "right": "Se",
+                        "difference": 75,
+                        "lean": "Ni"
+                    },
+                    {
+                        "left": "Ne",
+                        "right": "Si",
+                        "difference": 25,
+                        "lean": "Ne"
+                    },
+                    {
+                        "left": "Ti",
+                        "right": "Fe",
+                        "difference": 12.5,
+                        "lean": "Ti"
+                    },
+                    {
+                        "left": "Te",
+                        "right": "Fi",
+                        "difference": 37.5,
+                        "lean": "Te"
+                    }
+                ],
+                "limit": "分数顺序与理论位置分别阅读。 首位候选只供对照。",
+                "balance": {
+                    "N/S": {
+                        "left": 68.75,
+                        "right": 18.75,
+                        "difference": 50,
+                        "close": false
+                    },
+                    "T/F": {
+                        "left": 68.75,
+                        "right": 43.75,
+                        "difference": 25,
+                        "close": false
+                    },
+                    "I/E": {
+                        "left": 53.125,
+                        "right": 46.875,
+                        "difference": 6.25,
+                        "close": false
+                    }
+                },
+                "candidates": [
+                    {
+                        "type": "INTJ",
+                        "stack": [
+                            "Ni",
+                            "Te",
+                            "Fi",
+                            "Se"
+                        ]
+                    },
+                    {
+                        "type": "INFJ",
+                        "stack": [
+                            "Ni",
+                            "Fe",
+                            "Ti",
+                            "Se"
+                        ]
+                    },
+                    {
+                        "type": "ENTJ",
+                        "stack": [
+                            "Te",
+                            "Ni",
+                            "Se",
+                            "Fi"
+                        ]
+                    }
+                ]
+            },
+            "reading": {
+                "cards": {
+                    "Ni": {
+                        "role": "最常自报的起点 · 从几条线索里找一个可能的方向",
+                        "score": 87.5,
+                        "rank": 1,
+                        "title": "从几处变化中看出方向",
+                        "signals": [
+                            "会留意几次小决定里相似的变化。",
+                            "想知道同一种迹象继续出现会怎样。",
+                            "有时先有预感，之后才说得出依据。",
+                            "一个关键例外会让你重想原来的趋势。"
+                        ],
+                        "practice": [
+                            "为自己的预判写上日期。",
+                            "列出两条互相独立的观察。",
+                            "找一个也能解释这些现象的原因。",
+                            "约定什么情况出现时就调整方向。"
+                        ],
+                        "start": "从几条线索里找一个可能的方向",
+                        "next": "推测接下来会出现的迹象",
+                        "check": "如果预测落空，哪条线索被高估了？",
+                        "alt": "黄铜望远镜与连成图案的星群",
+                        "question": "这些变化往下发展，可能指向哪里？",
+                        "scene": "三次活动接连改期，议程也一再缩短。你猜团队准备换方向，先去看原始计划和场地记录。如果只是场地连续被占用，目标和资源都没变，就有理由收回这个判断。",
+                        "risk": "太早认定只有一种解释，省略与他人核对的过程。",
+                        "benefit": "把多条线索收束为可以继续验证的方向。可以用具体记录来回看这种预感的来源，以及后来有哪些证据支持或修正了它。",
+                        "hand": "推测容易被听成定论。交接时标明哪些只是暂时解释。",
+                        "say": "我有个猜测，你看我漏掉了什么？",
+                        "stress": "若只剩一种结局，回看最新的现场记录。",
+                        "care": "先问对方预期怎样发展，再说自己的判断。",
+                        "environment": "给自己留一段不被打断的时间，把几份材料放在一起读。开会前圈出其中一条来源有误时会跟着改变的结论。",
+                        "pressureCase": "对方只回了一句，你可能已经在想整个项目会怎样收场。先抄下原话，问清这句话具体决定了哪件事，再改计划。",
+                        "repair": "两次晚饭取消后，说“你在疏远我”可能让对方忙着辩解。可以说“我有点想念一起吃饭的晚上，你这两周过得怎么样？”听完再约时间。",
+                        "experiment": "会前写下一个预判和一条能推翻它的迹象。会后圈出那些必须换个说法才符合预判的细节。",
+                        "dispute": "想把几件事串在一起时，先谈最近那件。“我把这次变动理解成我们在渐渐疏远。你当时怎么看？”",
+                        "space": "你已经想到几个月以后，对方可能觉得还没答应就被安排好了。“先约这个周末，下个月等你想好了再说，可以吗？”"
+                    },
+                    "Te": {
+                        "role": "Ni → Te · 先从几条线索里找一个可能的方向，再落实负责人、期限和检查标准。",
+                        "score": 75,
+                        "rank": 2,
+                        "title": "让计划有看得见的终点",
+                        "signals": [
+                            "会先问怎样才算完成。",
+                            "在意下一步由谁负责。",
+                            "资源变化时会重新排任务。",
+                            "希望结果能让别人核对。"
+                        ],
+                        "practice": [
+                            "选一个能直接观察的结果。",
+                            "和伙伴确认谁来执行。",
+                            "在日历上写下回看日期。",
+                            "查一项指标可能漏掉的变化。"
+                        ],
+                        "start": "围绕目标安排工作",
+                        "next": "落实负责人、期限和检查标准",
+                        "check": "有没有可能指标变好了，原来的问题却还在？",
+                        "alt": "夹板计划表和三级台阶",
+                        "question": "用什么标准判断进展，怎样把事情安排好？",
+                        "scene": "邻里活动一再延期。小周负责在周五前确认场地，以收到预约回执为准。如果场地已订好，大家却还没谈拢活动目的，再加一道截止时间也解决不了分歧。",
+                        "risk": "先追求完成速度，尚未确认目标是否值得做。",
+                        "benefit": "将目标拆为可执行步骤，让进度可见。这个策略能帮助关系中的共识落地，尤其适合把“大家都同意”转换成“谁在何时完成什么”。",
+                        "hand": "给出期限容易听成命令。先问谁有余力接手。",
+                        "say": "我可以陪你排个计划，现在需要吗？",
+                        "stress": "排期太紧时，留一个听取反馈的空档。",
+                        "care": "把烦恼拆成任务前，先问对方是否需要建议。",
+                        "environment": "几个人共用一个期限时，把交接条件写在大家看得到的地方。问下一个人拿到什么才能开工，清单打完勾也可能仍让人等。",
+                        "pressureCase": "赶时间时你可能只盯着结单数，用户却一再重开工单。提高目标之前，读一读最近两次重开的原因。",
+                        "repair": "伴侣说这周很难熬，马上分配家务可能让人觉得被接管了。试着问“今晚一起排个计划有用吗？还是想让我坐下来陪你一会儿？”",
+                        "experiment": "交接前猜一下对方会追问什么。记下实际追问次数，下一次只调整一条验收条件。",
+                        "dispute": "强调截止时间，听起来可能像在下最后通牒。“最晚周五要预订，你做决定前还想了解什么？”",
+                        "space": "把空闲都排满，可能挤掉对方休息的时间。“只定好去探望的时间，周日剩下的时间都留白，好吗？”"
+                    },
+                    "Ti": {
+                        "role": "Ni 猜测方向在变，Te 设下执行期限。Ti 会追问，按时交付这个标准，真的能验证方向是否改变吗？ 实测第三是 Ti，INTJ 的理论第三位是 Fi。",
+                        "score": 62.5,
+                        "rank": 3,
+                        "title": "弄清一条规则到底指什么",
+                        "signals": [
+                            "会问关键词包含哪些情况。",
+                            "能留意到两个例子互相矛盾。",
+                            "想顺着步骤看看结论是怎么来的。",
+                            "一个反例可能让你重新界定概念。"
+                        ],
+                        "practice": [
+                            "用一句话复述规则。",
+                            "找一个恰好落在边界的例子。",
+                            "把前提和结论分两行写。",
+                            "不用术语解释一个例外。"
+                        ],
+                        "start": "拆开解释，看它能否自洽",
+                        "next": "用一个例外核对前提",
+                        "check": "原来的解释和验收标准用的是同一个定义吗？",
+                        "alt": "三角尺与相扣的几何形状",
+                        "question": "这个解释自身是否一致，有没有例外？",
+                        "scene": "桌游允许每回合交换一次。奖励行动算新回合吗？你把同一局按两种定义各推演一次。要是规则已经写得很清楚，就该检查有谁漏走了一步，继续改定义帮不上忙。",
+                        "risk": "局部逻辑虽然严密，却没有回应当事人眼前的问题。",
+                        "benefit": "澄清概念、检验推理，让规则更容易解释。你可以把它当作一项可以选择使用的策略，在讨论已经形成共识时，再问一次定义和证据是否一致。例如，“已解决”指发出处理方法，还是用户确认有效？",
+                        "hand": "追问定义容易被当成反对。先说哪项决定会受影响。",
+                        "say": "这个词对我们各自意味着什么，能对一下吗？",
+                        "stress": "若反复推敲定义，先确定一个能用的例子。",
+                        "care": "指出矛盾前，先复述对方的顾虑。",
+                        "environment": "在允许讨论例外的评审里，带一个符合规则的例子和一个差一点的例子。让实际经办人独立判断一次。",
+                        "pressureCase": "你可能用最后一小时打磨一个对决定没影响的词。把两种定义套进争议案例，如果结论相同，先记下歧义，留到以后处理。",
+                        "repair": "急着纠正迟到几分钟，容易让对方觉得白等的感受被忽略了。可以说“我听到你说一个人等很难受。下次晚多久我们就发消息，好吗？”",
+                        "experiment": "把一条规则和两个边界案例交给同事，请他说明判断过程。只修改导致两人得出不同结论的那句话。",
+                        "dispute": "追问用词容易让人觉得被盘问。“你说希望我提前告诉你，前一晚发消息来得及吗？”",
+                        "space": "你沉默着想弄清矛盾，对方可能以为你不愿再谈。“你刚才说的我还在想，等我散完步接着聊好吗？”"
+                    }
+                },
+                "shadow": "低频不能证实阴影功能。试一种不常用的做法，核对它什么时候有帮助。 Se · 一次只改一件事。"
+            },
+            "careers": [
+                {
+                    "slug": "project-management-specialists",
+                    "why": "Te 确认延期任务由谁跟进，Ni 顺着依赖关系推测哪些承诺也会受影响。",
+                    "name": "项目管理专员",
+                    "keys": [
+                        "Te",
+                        "Ni",
+                        "Fe"
+                    ],
+                    "task": "协调资源，把进度变化传达给团队。",
+                    "trial": "愿意跟进延期吗？假设少了一天，重排一场小活动。",
+                    "interview": "交付延期时，这个岗位能调整范围吗？哪些决定需要汇总进度后交给上级？",
+                    "connection": "Te 确认延期任务由谁跟进，Ni 顺着依赖关系推测哪些承诺也会受影响。",
+                    "evidence": "高分重合 · Ni + Te    /    待核实 · Ti"
+                },
+                {
+                    "slug": "survey-researchers",
+                    "why": "Ni 提出到访减少的原因，Ti 检查问法能否区分费用太高和时间不够。",
+                    "name": "调查研究员",
+                    "keys": [
+                        "Ni",
+                        "Ti",
+                        "Fe"
+                    ],
+                    "task": "设计能区分不同解释的调查问题。",
+                    "trial": "也愿意检查漏答吗？找三个人试答同一道题。",
+                    "interview": "试填时有人误解题意，谁能修改措辞并安排第二轮试填？",
+                    "connection": "Ni 提出到访减少的原因，Ti 检查问法能否区分费用太高和时间不够。",
+                    "evidence": "高分重合 · Ni + Ti    /    待核实 · Te"
+                },
+                {
+                    "slug": "urban-and-regional-planners",
+                    "why": "Ni 推测出行路线在变，Si 调出去年同期记录，检查是否只是季节波动。",
+                    "name": "城乡与国土空间规划人员",
+                    "keys": [
+                        "Ni",
+                        "Si",
+                        "Te"
+                    ],
+                    "task": "用近期交通记录核对人口变化假设。",
+                    "trial": "愿意在数据变化时反复修图吗？在熟悉的路线图上标一处变化。",
+                    "interview": "居民对方案有分歧时，谁负责改图，谁在说明会上解释取舍？",
+                    "connection": "Ni 推测出行路线在变，Si 调出去年同期记录，检查是否只是季节波动。",
+                    "evidence": "高分重合 · Ni + Te    /    待核实 · Ti"
+                },
+                {
+                    "slug": "computer-systems-analysts",
+                    "why": "Ti 区分重复下单和主动复购，Te 把区别写成团队能执行的验收步骤。",
+                    "name": "计算机系统分析师",
+                    "keys": [
+                        "Ti",
+                        "Te",
+                        "Si"
+                    ],
+                    "task": "把含糊的需求写成规则，再检查例外。",
+                    "trial": "愿意重复排错吗？为一条结账规则写三个测试用例。",
+                    "interview": "两个团队对同一需求说法不同时，谁访谈用户，谁编写验收用例？",
+                    "connection": "Ti 区分重复下单和主动复购，Te 把区别写成团队能执行的验收步骤。",
+                    "evidence": "高分重合 · Te + Ti    /    待核实 · Ni"
+                },
+                {
+                    "slug": "instructional-coordinators",
+                    "why": "Fe 收集教师对一节课的顾虑，Te 确认由谁修改、哪天进课堂试用。",
+                    "name": "课程与教学协调员",
+                    "keys": [
+                        "Fe",
+                        "Te",
+                        "Si"
+                    ],
+                    "task": "审阅教学材料，与教师协调修改。",
+                    "trial": "愿意协调不同意见吗？请两位老师谈同一道练习怎么改。",
+                    "interview": "教学效果不及预期时，这个岗位要听课、辅导教师还是改教材？请对方讲一次最近的经历。",
+                    "connection": "Fe 收集教师对一节课的顾虑，Te 确认由谁修改、哪天进课堂试用。",
+                    "evidence": "高分重合 · Te    /    待核实 · Ni + Ti"
+                }
+            ],
+            "work": {
+                "title": "从几处变化中看出方向",
+                "items": {
+                    "做事与协作": "Ni → Te · 先从几条线索里找一个可能的方向，再落实负责人、期限和检查标准。",
+                    "沟通与交接": "Ni · 推测容易被听成定论。交接时标明哪些只是暂时解释。",
+                    "压力下的变化": "下列反应只是假设，请用一次赶工的经历核对。 Ni · 若只剩一种结局，回看最新的现场记录。",
+                    "调整节奏": "Ni · 如果预测落空，哪条线索被高估了？ 暂停十分钟，问同事哪条新信息会影响决定。",
+                    "金钱 · 投入的用途": "先用已有工具把任务做一遍，再指出新工具具体能改善哪一步。",
+                    "金钱 · 条件与边界": "核对试用期、续费和能真正用上的时间，给试用设一个结束日。",
+                    "什么样的工作条件值得争取": "Ni · 给自己留一段不被打断的时间，把几份材料放在一起读。开会前圈出其中一条来源有误时会跟着改变的结论。",
+                    "换个顺序处理同一次延期": "假设交付延期。这次先用 Te，落实负责人、期限和检查标准。再换到 Ni，推测接下来会出现的迹象。和你平常的第一句话对照。换个顺序后，最需要找谁来谈，有变化吗？"
+                },
+                "keep": [
+                    "会留意几次小决定里相似的变化。",
+                    "想知道同一种迹象继续出现会怎样。",
+                    "有时先有预感，之后才说得出依据。"
+                ],
+                "grow": [
+                    "为自己的预判写上日期。",
+                    "列出两条互相独立的观察。",
+                    "找一个也能解释这些现象的原因。",
+                    "约定什么情况出现时就调整方向。"
+                ]
+            },
+            "relationships": {
+                "title": "解释之前，先问一句",
+                "items": {
+                    "表达关心": "Ni · 先问对方预期怎样发展，再说自己的判断。 急着建议可能让对方觉得没被听见。 Ni · 我有个猜测，你看我漏掉了什么？",
+                    "面对分歧": "想把几件事串在一起时，先谈最近那件。“我把这次变动理解成我们在渐渐疏远。你当时怎么看？”",
+                    "亲近与个人空间": "你已经想到几个月以后，对方可能觉得还没答应就被安排好了。“先约这个周末，下个月等你想好了再说，可以吗？”",
+                    "误会发生后，怎样重新开口": "Ni · 两次晚饭取消后，说“你在疏远我”可能让对方忙着辩解。可以说“我有点想念一起吃饭的晚上，你这两周过得怎么样？”听完再约时间。"
+                },
+                "keep": [
+                    "给对方时间回答。",
+                    "尊重暂停的请求。",
+                    "复述你听见的重点。"
+                ],
+                "grow": [
+                    "建议前先征得同意。",
+                    "直接说出一种感受。",
+                    "请对方纠正误解。",
+                    "约好再谈的时间。"
+                ]
+            },
+            "actions": [
+                [
+                    "本周",
+                    "回看一次选择",
+                    "这些变化往下发展，可能指向哪里？",
+                    "写下一个看得见的动作。"
+                ],
+                [
+                    "下周",
+                    "换个过程试一次",
+                    "Se · 一次只改一件事。",
+                    "和第一次的结果对照。"
+                ],
+                [
+                    "第 3–4 周",
+                    "寻找反例",
+                    "Ni · 会前写下一个预判和一条能推翻它的迹象。会后圈出那些必须换个说法才符合预判的细节。",
+                    "举一个惯常起点不管用的例子。"
+                ],
+                [
+                    "第 2 个月",
+                    "做完一轮",
+                    "和伙伴再做一遍同一任务。",
+                    "数一数交接时需要补充说明几次。"
+                ],
+                [
+                    "每季度",
+                    "回看证据",
+                    "找出不同月份的两次记录。",
+                    "保留一个有用的调整，停掉一个无效尝试。"
+                ]
+            ],
+            "method": {
+                "概念与应用": "荣格用心理类型讨论感知与判断。这里采用后续的功能栈模型，第三功能的内外倾方向仍有不同解释。",
+                "题本询问什么": "回想近三个月的实际做法。64 道五档频率题，每项 8 题，八项可以同时偏高。",
+                "分数如何进入报告": "单项原始和减 8 再乘 3.125。50 是量尺中点。同分并列，相差不超过 3.125 视为接近。最高最低也在此范围内时不指定主导。",
+                "证据边界": "本题本没有可供换算人群百分位的常模。自评不能证明能力、诊断或职业适合度，也不提供官方 MBTI 结果。",
+                "用经历验证": "找一段符合解读的经历，再找一个反例，看看角色和条件怎样改变了做法。"
+            },
+            "ai": "这是固定虚构示例，不能当作我的真实测评结果。\nNi 87.5 · Te 75 · Ti 62.5 · Ne 50 · Fe 50 · Fi 37.5 · Si 25 · Se 12.5\nNi · 单一领先 分数顺序与理论位置分别阅读。 首位候选只供对照。\n如果预测落空，哪条线索被高估了？\n先问我最近一次具体决定，每次只问一个问题。分开事实和推测，对照两种认知过程，追问一个反例。最后选一个小行动并约定回看时间，不替我定型。"
+        },
+        "zh-TW": {
+            "version": "jcf.report.2",
+            "locale": "zh-TW",
+            "sample": true,
+            "profile": {
+                "state": "single",
+                "label": "單一領先",
+                "intro": "Ni · 單一領先",
+                "pair": "Ni → Te · 先把幾條線索串成一個可能的方向，再確認負責人、期限和檢查標準。",
+                "scores": "Ni 87.5 · Te 75 · Ti 62.5 · Ne 50 · Fe 50 · Fi 37.5 · Si 25 · Se 12.5"
+            },
+            "dimensions": {
+                "pairs": [
+                    {
+                        "left": "Ni",
+                        "right": "Se",
+                        "difference": 75,
+                        "lean": "Ni"
+                    },
+                    {
+                        "left": "Ne",
+                        "right": "Si",
+                        "difference": 25,
+                        "lean": "Ne"
+                    },
+                    {
+                        "left": "Ti",
+                        "right": "Fe",
+                        "difference": 12.5,
+                        "lean": "Ti"
+                    },
+                    {
+                        "left": "Te",
+                        "right": "Fi",
+                        "difference": 37.5,
+                        "lean": "Te"
+                    }
+                ],
+                "limit": "分數順序和理論位置分開看。 第一個候選僅供參考。",
+                "balance": {
+                    "N/S": {
+                        "left": 68.75,
+                        "right": 18.75,
+                        "difference": 50,
+                        "close": false
+                    },
+                    "T/F": {
+                        "left": 68.75,
+                        "right": 43.75,
+                        "difference": 25,
+                        "close": false
+                    },
+                    "I/E": {
+                        "left": 53.125,
+                        "right": 46.875,
+                        "difference": 6.25,
+                        "close": false
+                    }
+                },
+                "candidates": [
+                    {
+                        "type": "INTJ",
+                        "stack": [
+                            "Ni",
+                            "Te",
+                            "Fi",
+                            "Se"
+                        ]
+                    },
+                    {
+                        "type": "INFJ",
+                        "stack": [
+                            "Ni",
+                            "Fe",
+                            "Ti",
+                            "Se"
+                        ]
+                    },
+                    {
+                        "type": "ENTJ",
+                        "stack": [
+                            "Te",
+                            "Ni",
+                            "Se",
+                            "Fi"
+                        ]
+                    }
+                ]
+            },
+            "reading": {
+                "cards": {
+                    "Ni": {
+                        "role": "自評最常用的起手式 · 把幾條線索串成一個可能的方向",
+                        "score": 87.5,
+                        "rank": 1,
+                        "title": "從幾個變化看出走向",
+                        "signals": [
+                            "會留意幾次小決定裡相似的變化。",
+                            "想知道同樣的跡象持續下去會怎樣。",
+                            "有時先有預感，之後才說得出根據。",
+                            "遇到關鍵例外，會回頭想原來的推測。"
+                        ],
+                        "practice": [
+                            "在預測旁記下日期。",
+                            "列出兩個彼此獨立的觀察。",
+                            "試著找另一個說得通的原因。",
+                            "訂出需要改變方向的條件。"
+                        ],
+                        "start": "把幾條線索串成一個可能的方向",
+                        "next": "推想接下來會看到什麼跡象",
+                        "check": "如果沒猜中，哪個線索被看得太重？",
+                        "alt": "黃銅望遠鏡和連成圖案的星群",
+                        "question": "這幾次變動看起來會走向哪裡？",
+                        "scene": "活動接連改期，流程也愈排愈短。你猜團隊打算轉向，於是找出企畫書和場地借用紀錄。要是每次都剛好借不到教室，目標和人力也沒變，原先的推測就得調整。",
+                        "risk": "太早認定只有一種解釋，就省了向別人求證的步驟。",
+                        "benefit": "專案改了好幾次方向時，先把每次調整的日期記下來。如果這些變動有共同原因，下一次應該會看到什麼？保留原先的筆記，回頭看才知道哪些地方猜錯了。",
+                        "hand": "推測容易被當成定論。交接時註明哪些只是暫時的解釋。",
+                        "say": "我有個猜測，你覺得我漏了什麼？",
+                        "stress": "若覺得結局已定，回頭看最新的現場紀錄。",
+                        "care": "先問對方覺得事情會怎麼走，再說自己的判斷。",
+                        "environment": "找一段不會被打斷的時間，把幾份資料攤開來看。開會前先圈出哪些結論會因為一筆資料有誤而改變。",
+                        "pressureCase": "對方只回了一句，你可能已經想到整個案子會怎麼收尾。把原話寫下來，先問清楚這句話決定了什麼，再改計畫。",
+                        "repair": "晚餐兩度取消，直接說「你在疏遠我」很容易讓人急著解釋。試試「我有點想念一起吃飯的晚上，你這兩週過得怎麼樣？」聽完再約時間。",
+                        "experiment": "會前寫下一個預測和一個足以推翻它的跡象。會後圈出哪些細節得換個說法才符合預測。",
+                        "dispute": "想把幾件事串起來時，先聊最近那件。「我把這次變動看成我們漸漸疏遠的跡象。你當時怎麼想？」",
+                        "space": "你已經想到幾個月以後，對方可能覺得還沒答應就被排好行程了。「先約這週末，下個月等你想好再說，好嗎？」"
+                    },
+                    "Te": {
+                        "role": "Ni → Te · 先把幾條線索串成一個可能的方向，再確認負責人、期限和檢查標準。",
+                        "score": 75,
+                        "rank": 2,
+                        "title": "讓計畫有看得到的終點",
+                        "signals": [
+                            "會先問怎樣才算完成。",
+                            "在意下一步由誰負責。",
+                            "資源改變時會調整工作順序。",
+                            "希望成果讓別人也能核對。"
+                        ],
+                        "practice": [
+                            "挑一個看得到的成果。",
+                            "跟夥伴確認由誰執行。",
+                            "在行事曆上訂下回顧日期。",
+                            "找出指標可能漏掉的變化。"
+                        ],
+                        "start": "依照目標安排工作",
+                        "next": "確認負責人、期限和檢查標準",
+                        "check": "有沒有可能數字變好，原本的問題卻還在？",
+                        "alt": "夾板計畫表和三級階梯",
+                        "question": "怎麼知道有進度？接下來怎麼分工？",
+                        "scene": "社區活動一延再延。小周接下場地聯繫，週五前把租借確認信貼到群組。若場地早就敲定，大家對活動目的卻各有想法，多排一次進度也無法取得共識。",
+                        "risk": "一心趕進度，忘了先確認目標值不值得做。",
+                        "benefit": "大家都同意下一步時，請每個人說清楚何時交出什麼，接手的人又怎麼知道已經完成。最後這一問常能找出交接上的空缺。",
+                        "hand": "訂期限容易聽起來像命令。先問誰有餘力接手。",
+                        "say": "我可以陪你排個計畫，現在需要嗎？",
+                        "stress": "行程排滿時，空出一段時間聽意見。",
+                        "care": "先問對方需不需要建議，再把煩惱拆成待辦事項。",
+                        "environment": "幾個人共用一個期限時，把交接條件寫在大家看得到的地方。問下一位收到什麼才能動手，清單全打勾也可能還得等。",
+                        "pressureCase": "趕進度時可能只看結案數，使用者卻一再回報同一件事。調高目標以前，先看最近兩件重新開案的原因。",
+                        "repair": "另一半說這週很難熬，馬上分配家事可能讓人覺得你在作主。「今晚一起排一下會有幫助嗎？還是想要我坐著陪你一會兒？」",
+                        "experiment": "交接前猜猜對方會追問什麼。記下實際追問的次數，下次只調整一項驗收條件。",
+                        "dispute": "強調期限可能聽起來像在逼人表態。「最晚週五得訂位，你決定前還想知道什麼？」",
+                        "space": "把空檔都排滿，對方可能沒時間喘口氣。「我們只約好去探望的時間，週日其他時段先空著好嗎？」"
+                    },
+                    "Ti": {
+                        "role": "Ni 推測方向變了，Te 訂下完成期限。Ti 接著問，準時交件真的能驗證方向有沒有改變嗎？ 實測第三名是 Ti，INTJ 的理論第三位是 Fi。",
+                        "score": 62.5,
+                        "rank": 3,
+                        "title": "釐清一條規則究竟在說什麼",
+                        "signals": [
+                            "會問關鍵詞包含哪些情況。",
+                            "會注意到兩個例子互相矛盾。",
+                            "想沿著步驟看結論怎麼來。",
+                            "反例可能讓你重新界定概念。"
+                        ],
+                        "practice": [
+                            "用一句話重述規則。",
+                            "找一個剛好落在邊界的例子。",
+                            "把前提和結論分兩行寫。",
+                            "不用術語說明一個例外。"
+                        ],
+                        "start": "拆開說法，看看前後是否一致",
+                        "next": "用一個例外核對前提",
+                        "check": "原來的說法和驗收標準用的是同一個定義嗎？",
+                        "alt": "三角板和相扣的幾何圖形",
+                        "question": "這套說法前後一致嗎？有例外嗎？",
+                        "scene": "桌遊規定每回合只能交換一次。多走一步算新回合嗎？你用兩種解讀各玩一次。若說明書已經交代清楚，回頭查有沒有人漏走一步，可能更快找到原因。",
+                        "risk": "道理講得很完整，卻沒回答對方眼前的問題。",
+                        "benefit": "把定義說清楚，決定才容易解釋。兩組人都說問題已解決，究竟是已寄出做法，還是顧客也確認有用？找一件只符合前者的例子來試。",
+                        "hand": "追問定義容易讓人覺得你在反對。先說哪個決定會受影響。",
+                        "say": "我們可以對一下這個詞各自的意思嗎？",
+                        "stress": "如果一直琢磨定義，先約好一個可用的例子。",
+                        "care": "指出矛盾前，先說說你聽到的顧慮。",
+                        "environment": "在可以討論例外的審查會上，帶一個符合規則的例子和一個差一點的例子。請承辦人自己判斷看看。",
+                        "pressureCase": "最後一小時可能都花在斟酌一個詞。把兩種定義套進爭議案例，若結果相同，先記下疑義，留待下次處理。",
+                        "repair": "急著更正究竟晚了幾分鐘，對方可能覺得你沒聽見他的委屈。「我知道你自己等很難受。下次晚多久就要傳訊息，我們約一下好嗎？」",
+                        "experiment": "拿一條規則和兩個邊界案例請同事判斷，聽聽理由。只改那句讓兩人做出不同決定的話。",
+                        "dispute": "一直追問用詞，對方可能覺得被盤問。「你說希望我早點告訴你，前一天晚上傳訊息來得及嗎？」",
+                        "space": "你安靜下來想釐清矛盾，對方可能以為你不想談了。「你剛才說的我還在想，散步回來再聊好嗎？」"
+                    }
+                },
+                "shadow": "較少使用無法證明是陰影功能。試試不熟悉的做法，看看何時有幫助。 Se · 一次只改一件事。"
+            },
+            "careers": [
+                {
+                    "slug": "project-management-specialists",
+                    "why": "Te 確認延誤的工作由誰接手，Ni 順著工作先後順序推估哪些承諾也會受影響。",
+                    "name": "專案管理人員",
+                    "keys": [
+                        "Te",
+                        "Ni",
+                        "Fe"
+                    ],
+                    "task": "調度資源，讓團隊知道進度改變。",
+                    "trial": "願意追蹤延誤的工作嗎？假設少了一天，重排一場小活動。",
+                    "interview": "交付延誤時，這個職位能調整範圍嗎？哪些事得先彙整進度再請主管決定？",
+                    "connection": "Te 確認延誤的工作由誰接手，Ni 順著工作先後順序推估哪些承諾也會受影響。",
+                    "evidence": "高分重疊 · Ni + Te    /    待確認 · Ti"
+                },
+                {
+                    "slug": "survey-researchers",
+                    "why": "Ni 推想來訪人數減少的原因，Ti 檢查題目能不能分辨費用太高和時間不夠。",
+                    "name": "調查研究員",
+                    "keys": [
+                        "Ni",
+                        "Ti",
+                        "Fe"
+                    ],
+                    "task": "設計能區分不同解釋的調查問題。",
+                    "trial": "也願意檢查漏答嗎？找三個人試答同一題。",
+                    "interview": "預試時有人誤解題意，誰能改題目用語並安排下一輪預試？",
+                    "connection": "Ni 推想來訪人數減少的原因，Ti 檢查題目能不能分辨費用太高和時間不夠。",
+                    "evidence": "高分重疊 · Ni + Ti    /    待確認 · Te"
+                },
+                {
+                    "slug": "urban-and-regional-planners",
+                    "why": "Ni 推測通勤路線正在改變，Si 翻出去年同期的紀錄，看看是否只是季節因素。",
+                    "name": "都市與區域規劃人員",
+                    "keys": [
+                        "Ni",
+                        "Si",
+                        "Te"
+                    ],
+                    "task": "拿近期交通紀錄核對人口變化的推測。",
+                    "trial": "願意跟著數據反覆修圖嗎？在熟悉的路線圖上標出一處改變。",
+                    "interview": "居民對方案有不同意見時，誰負責改圖，誰在說明會上解釋取捨？",
+                    "connection": "Ni 推測通勤路線正在改變，Si 翻出去年同期的紀錄，看看是否只是季節因素。",
+                    "evidence": "高分重疊 · Ni + Te    /    待確認 · Ti"
+                },
+                {
+                    "slug": "computer-systems-analysts",
+                    "why": "Ti 釐清重複下單和再次購買的差別，Te 把差別寫成團隊能執行的驗收步驟。",
+                    "name": "系統分析師",
+                    "keys": [
+                        "Ti",
+                        "Te",
+                        "Si"
+                    ],
+                    "task": "把模糊的需求寫成規則，再檢查例外。",
+                    "trial": "願意反覆除錯嗎？替一條結帳規則寫三個測試案例。",
+                    "interview": "兩個團隊對需求說法不同時，誰訪談使用者，誰負責寫驗收案例？",
+                    "connection": "Ti 釐清重複下單和再次購買的差別，Te 把差別寫成團隊能執行的驗收步驟。",
+                    "evidence": "高分重疊 · Te + Ti    /    待確認 · Ni"
+                },
+                {
+                    "slug": "instructional-coordinators",
+                    "why": "Fe 聽老師說這堂課哪裡難教，Te 確認誰來改、哪天進班試教。",
+                    "name": "課程與教學統籌人員",
+                    "keys": [
+                        "Fe",
+                        "Te",
+                        "Si"
+                    ],
+                    "task": "檢視教材，和教師討論修訂方式。",
+                    "trial": "願意協調不同意見嗎？請兩位老師談同一題要怎麼改。",
+                    "interview": "教學成效未如預期時，這個職位要觀課、陪老師備課還是改教材？請對方舉最近的例子。",
+                    "connection": "Fe 聽老師說這堂課哪裡難教，Te 確認誰來改、哪天進班試教。",
+                    "evidence": "高分重疊 · Te    /    待確認 · Ni + Ti"
+                }
+            ],
+            "work": {
+                "title": "從幾個變化看出走向",
+                "items": {
+                    "做事與協作": "Ni → Te · 先把幾條線索串成一個可能的方向，再確認負責人、期限和檢查標準。",
+                    "溝通與交接": "Ni · 推測容易被當成定論。交接時註明哪些只是暫時的解釋。",
+                    "壓力下的變化": "以下反應只是假設，請用一次趕工經驗確認。 Ni · 若覺得結局已定，回頭看最新的現場紀錄。",
+                    "調整步調": "Ni · 如果沒猜中，哪個線索被看得太重？ 停十分鐘，問同事哪項新資訊會影響決定。",
+                    "金錢 · 花費的用途": "先用手邊工具做一次，再指出新工具能改善哪一步。",
+                    "金錢 · 條件和界線": "確認試用期、續費和實際可用的時間，替試用訂個結束日。",
+                    "哪些工作條件值得爭取": "Ni · 找一段不會被打斷的時間，把幾份資料攤開來看。開會前先圈出哪些結論會因為一筆資料有誤而改變。",
+                    "換個順序處理同一次延誤": "假設交期延後。這次先用 Te，確認負責人、期限和檢查標準。接著用 Ni，推想接下來會看到什麼跡象。比一比平常你會先問什麼。順序換了，最想先找誰談，有沒有改變？"
+                },
+                "keep": [
+                    "會留意幾次小決定裡相似的變化。",
+                    "想知道同樣的跡象持續下去會怎樣。",
+                    "有時先有預感，之後才說得出根據。"
+                ],
+                "grow": [
+                    "在預測旁記下日期。",
+                    "列出兩個彼此獨立的觀察。",
+                    "試著找另一個說得通的原因。",
+                    "訂出需要改變方向的條件。"
+                ]
+            },
+            "relationships": {
+                "title": "解釋之前，先問一句",
+                "items": {
+                    "表達關心": "Ni · 先問對方覺得事情會怎麼走，再說自己的判斷。 急著給建議可能讓對方覺得沒被聽見。 Ni · 我有個猜測，你覺得我漏了什麼？",
+                    "面對分歧": "想把幾件事串起來時，先聊最近那件。「我把這次變動看成我們漸漸疏遠的跡象。你當時怎麼想？」",
+                    "親近與個人空間": "你已經想到幾個月以後，對方可能覺得還沒答應就被排好行程了。「先約這週末，下個月等你想好再說，好嗎？」",
+                    "有了誤會，怎麼重新開口": "Ni · 晚餐兩度取消，直接說「你在疏遠我」很容易讓人急著解釋。試試「我有點想念一起吃飯的晚上，你這兩週過得怎麼樣？」聽完再約時間。"
+                },
+                "keep": [
+                    "留時間讓對方回答。",
+                    "尊重暫停的請求。",
+                    "重述聽見的重點。"
+                ],
+                "grow": [
+                    "給建議前先問意願。",
+                    "直接說出一種感受。",
+                    "請對方更正誤解。",
+                    "約好下次談的時間。"
+                ]
+            },
+            "actions": [
+                [
+                    "本週",
+                    "回顧一次選擇",
+                    "這幾次變動看起來會走向哪裡？",
+                    "寫下一個看得到的動作。"
+                ],
+                [
+                    "下週",
+                    "換個做法試一次",
+                    "Se · 一次只改一件事。",
+                    "跟第一次的結果比對。"
+                ],
+                [
+                    "第 3–4 週",
+                    "找出反例",
+                    "Ni · 會前寫下一個預測和一個足以推翻它的跡象。會後圈出哪些細節得換個說法才符合預測。",
+                    "舉一個慣用做法不管用的例子。"
+                ],
+                [
+                    "第 2 個月",
+                    "完成一輪",
+                    "跟夥伴再做一次同一件事。",
+                    "記下交接時需要補充幾次說明。"
+                ],
+                [
+                    "每季",
+                    "回顧證據",
+                    "找出不同月份的兩次紀錄。",
+                    "保留一個有用的調整，停掉一個無效嘗試。"
+                ]
+            ],
+            "method": {
+                "概念與應用": "榮格用心理類型討論感知與判斷。這裡採用後來的功能順序模型，第三功能的內外向仍有不同解釋。",
+                "題本詢問什麼": "回想近三個月的實際做法。64 題五級頻率題，每項 8 題，八項可以同時偏高。",
+                "分數如何進入報告": "單項總和減 8 再乘 3.125。50 是量尺中點。同分並列，差距在 3.125 以內視為接近。最高最低也在此範圍時不指定主導。",
+                "證據界線": "本題本沒有可換算百分等級的常模。自評無法證明能力、診斷或職業適配度，也不提供官方 MBTI 結果。",
+                "用經驗確認": "找一段符合解讀的經驗，再找一個反例，看看角色和條件怎麼改變了做法。"
+            },
+            "ai": "這是固定虛構範例，不能當作我的實際測驗結果。\nNi 87.5 · Te 75 · Ti 62.5 · Ne 50 · Fe 50 · Fi 37.5 · Si 25 · Se 12.5\nNi · 單一領先 分數順序和理論位置分開看。 第一個候選僅供參考。\n如果沒猜中，哪個線索被看得太重？\n先問我最近一次具體決定，一次只問一個問題。分開事實和推測，比較兩種認知歷程，再問一個反例。最後挑一個小行動並約好回顧時間，別替我定型。"
+        }
+    }
+}

@@ -4,6 +4,7 @@ import { isSavedCareerAssessmentPath } from "@/lib/career/privateAssessmentResul
 import { supportDetailPath } from "@/lib/support/publicPaths";
 import { DISC_LANDING_PATH } from "@/lib/questionnaires/discRoutes";
 import { CAREER_ASSESSMENT_LANDING_PATH } from "@/lib/career/assessmentEntry";
+import { cognitiveDetail } from "@/lib/tests/cognitiveRoutes";
 import { JUNG_TEST_PATH, jungAssessmentForSlug } from "@/lib/tests/freeAssessmentLanding";
 import { CAREER_INTEREST_PILOTS, isTraditionalCombinationInterestPath } from "@/lib/career/interestDirectoryRoutes";
 import { resolveCanonicalSlug } from "@/lib/assessmentSlugMap";
@@ -52,6 +53,7 @@ export function traditionalPath(pathname: string): string | null {
   if (/^\/reports\/samples\/(?:mbti|big5|enneagram|iq52|eq|archetypes|cognitive|disc|career94)$/u.test(path)) return `/zh-TW${path}`;
   if (process.env.NODE_ENV === "development" && prefix === "zh-TW"
     && (path === "/tests/holland-career-interest-test-riasec/preview" || path === "/career/assessment/preview-v2" || path === "/career/assessment/preview-v2/report.pdf" || path === "/dev/mainstream-unlock")) return `/zh-TW${path}`;
+  if (cognitiveDetail(path)) return `/zh-TW${path}`;
   if (path === "/career/assessment/take" || isSavedCareerAssessmentPath(path)) return `/zh-TW${path}`;
   if (ACCOUNT_DISPLAY_PATHS.some(entry => entry === path) || HISTORY_DISPLAY_PATHS.some(entry => entry === path)) return `/zh-TW${path}`;
   if (EMAIL_DISPLAY_PATHS.some(entry => entry === path)) return `/zh-TW${path}`;
@@ -113,6 +115,7 @@ export function hasTraditionalAssessmentSearchPath(path: string): boolean {
 
 export function traditionalEquivalent(pathname: string): string | null {
   const path = traditionalPath(pathname);
+  if (path && cognitiveDetail(path.slice(6))) return path;
   if (path === "/zh-TW" || path === "/zh-TW/tests") return path;
   if (path && /^\/zh-TW\/career\/jobs\/[a-z0-9]+(?:-[a-z0-9]+)*$/u.test(path)) return path;
   return path && [TRADITIONAL_QUIZ_PATH, TRADITIONAL_SEVEN_SINS_PATH].some(entry => path.startsWith(`/zh-TW${entry}`)) && !path.endsWith("/take") ? path : null;

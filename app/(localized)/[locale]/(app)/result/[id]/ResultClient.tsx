@@ -10,6 +10,8 @@ import { PdfDownloadButton } from "@/components/big5/pdf/PdfDownloadButton";
 
 import { RiasecPaidResult } from "@/components/result/riasec/RiasecPaidResult";
 
+import { CognitiveRecommendation } from "@/components/cognitive/Recommendation";
+import { CognitiveProfile } from "@/components/cognitive/Profile";
 import { JungResult } from "@/components/result/jung/JungResult";
 import { type FormEvent, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
@@ -825,7 +827,7 @@ export default function ResultClient({
       return;
     }
 
-    const authToken = getFmToken();
+    const authToken = isAccountSession() ? getFmToken() : null;
     if (!authToken) {
       return;
     }
@@ -2049,8 +2051,7 @@ export default function ResultClient({
   }
 
   if (reportData && resolvedScaleCode === "JUNG_COGNITIVE_FUNCTIONS") {
-    return localized(withPurchase(<>
-      {reportData.report?.jung && !printMode && accessView?.completePdfAvailable && canDownloadReportPdf(accessView)
+    return localized(withPurchase(<CognitiveProfile key={attemptId} mode="full" locale={displayLocale} value={reportData.report?.jung} pdfAction={reportData.report?.jung && !printMode && accessView?.completePdfAvailable && canDownloadReportPdf(accessView)
         ? <PdfDownloadButton
             attemptId={attemptId}
             locked={false}
@@ -2059,9 +2060,7 @@ export default function ResultClient({
             filenamePrefix={`FermatMind-${resolvedScaleCode}-report`}
             taiwanPdf={displayLocale === "zh-TW" && accessView.traditionalPdfAvailable ? { accessToken: null } : undefined}
           />
-        : null}
-      <JungResult scale={resolvedScaleCode} locale={locale} displayLocale={displayLocale} payload={reportData.report?.jung} />
-    </>));
+        : null} />));
   }
 
   if (reportData && resolvedScaleCode === "JUNG_ARCHETYPES") {
@@ -2150,7 +2149,7 @@ export default function ResultClient({
         {printMode ? richReport : <div ref={a4ReportRoot}>{richReport}</div>}
         {riasecExport ? <ResultExportPanel projection={riasecExport} locale={displayLocale} onDownloadPdf={onDownloadPdf} /> : null}
         {domainExport ? <ResultExportPanel projection={domainExport} locale={displayLocale} /> : null}
-        {resolvedScaleCode === "MBTI" && !printMode ? renderOptionalEmailRecoveryCard() : null}
+        {resolvedScaleCode === "MBTI" && !printMode ? <><CognitiveRecommendation locale={displayLocale}/>{renderOptionalEmailRecoveryCard()}</> : null}
         {renderPdfReadyMarker()}
       </div>
     ));

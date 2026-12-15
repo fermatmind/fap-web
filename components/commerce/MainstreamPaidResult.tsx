@@ -1,4 +1,5 @@
 "use client";
+import { CognitiveProfile } from "@/components/cognitive/Profile";
 import { DiscReport } from "@/components/disc60/DiscReport";
 import { discModel } from "@/components/disc60/model";
 import { findDiscProfileByCounts } from "@/components/result/disc/discPreviewProfiles";
@@ -45,7 +46,7 @@ const sections: Record<string, [string, string, string][]> = {
   IQ_RAVEN: [["本题本各类推理表现", "本題本各類推理表現", "Performance by reasoning category"], ["结果解读与报告导出", "結果解讀與報告匯出", "result readings and report export"]],
   EQ_60: [["四维详细解释", "四維詳細解釋", "Detailed readings of the four dimensions"], ["交叉解读与日常练习", "交叉解讀與日常練習", "Cross-dimension readings and everyday exercises"]],
   JUNG_ARCHETYPES: [["主导、辅助与接近原型", "主導、輔助與接近原型", "Primary, secondary and nearby archetypes"], ["原型动机、盲区与协作解读", "原型動機、盲區與協作解讀", "Archetype motives, blind spots and collaboration readings"]],
-  JUNG_COGNITIVE_FUNCTIONS: [["功能轴与功能栈候选", "功能軸與功能棧候選", "Function axes and stack-fit candidates"], ["功能解读与情境反思", "功能解讀與情境反思", "function readings and situational reflections"]],
+  JUNG_COGNITIVE_FUNCTIONS: [["四对功能、阴影与压力反应假设", "四對功能、陰影與壓力反應假設", "Four pairs, shadow patterns and stress hypotheses"], ["MBTI 差异、职场与关系练习及 PDF", "MBTI 差異、職場與人際練習及 PDF", "MBTI differences, work and relationship exercises, and PDF"]],
   DISC_BEHAVIOR: [["本次选择对应的完整解读", "本次選擇對應的完整解讀", "The complete reading for your choices"], ["行为例子、情境取舍与观察练习", "行為例子、情境取捨與觀察練習", "behavior examples, contextual trade-offs and observation exercises"]],
 };
 
@@ -262,7 +263,11 @@ export function MainstreamPaidResult({ data, purchase, locale, children, preview
     <MobileReportPurchaseEntry offer={offer} locale={locale} onClick={() => observe("entry_clicked")} />
   </div>;
   return <><div className={standardIq ? "w-full" : paid ? (scale === "JUNG_ARCHETYPES" && locale === "zh" ? "w-full space-y-6" : "mx-auto max-w-6xl px-4 py-8") : styles.page} data-result-visible-root data-testid="mainstream-paid-result" ref={root}>
-    {paid ? <>{!preview && <SavePaidReport attemptId={purchase.attempt_id} locale={locale} />}{children}</> : v2 ? <div className={styles.shell}>
+    {paid ? <>{!preview && <SavePaidReport attemptId={purchase.attempt_id} locale={locale} />}{children}</> : scale==="JUNG_COGNITIVE_FUNCTIONS" && !preview ? <div className={styles.shell}>
+        <CognitiveProfile key={purchase.attempt_id} locale={locale} value={raw?.cognitive_summary}/>
+        <a className="block py-4 text-center underline" href={samplePath}>{t("查看完整报告样张","查看完整報告範例","Open the sample report")} →</a>
+        {raw?.cognitive_summary ? <>{purchaseSection}{mobilePurchaseEntry}</> : null}
+      </div> : v2 ? <div className={styles.shell}>
         <DiscReport mode="free" payload={v2Data} locale={locale}/>
         {v2Data && (existing || v2Data.quality.level!=="low_information") && purchaseSection}
       </div> : showIqPurchaseFirst ? (

@@ -76,7 +76,8 @@ function normalizeCatalogItem(
   locale: Locale,
   iqSeoRampAuthority: Awaited<ReturnType<typeof getIqSeoRampAuthorityForLocale>>
 ): BackendDiscoverabilityTestEntry | null {
-  const slug = cleanString(item.slug).toLowerCase();
+  const raw = cleanString(item.slug).toLowerCase();
+  const slug = raw === "jung-cognitive-functions" && item.scale_code === "JUNG_COGNITIVE_FUNCTIONS" ? "jung-cognitive-functions-test" : raw;
   if (!slug || isRetiredJungAssessment(slug) || !isPublicIndexableCatalogItem(item)) {
     return null;
   }

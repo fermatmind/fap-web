@@ -102,6 +102,18 @@ export default async function TestsPage({
     primaryLabel: zh ? "查看十二原型测试" : "View archetype test",
     previewVariant: "bars",
   }] : [];
+  if (catalog.some(entry => entry.is_active && entry.is_public && entry.scale_code === "JUNG_COGNITIVE_FUNCTIONS")) {
+    jungCards.push({
+      key: "jung-cognitive-functions-test", href: `/${locale}/tests/jung-cognitive-functions-test`,
+      title: zh ? "荣格八维测试" : "Jungian Cognitive Functions Test",
+      description: zh ? "了解你如何获取信息并作出判断。" : "Explore how you take in information and decide.",
+      questionsLabel: zh ? "64 题" : "64 questions",
+      durationLabel: zh ? "约 13 分钟" : "About 13 min",
+      outputLabel: zh ? "八项认知功能" : "Eight scores",
+      primaryLabel: zh ? "查看八维测试" : "Explore cognitive functions",
+      previewVariant: "bars",
+    });
+  }
 
   if (!content) {
     return (

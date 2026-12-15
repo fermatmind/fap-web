@@ -19,9 +19,9 @@ describe("retired test categories", () => {
       "/tests/iq-test-intelligence-quotient-assessment",
       "/tests/big-five-personality-test-ocean-model",
       "/tests/enneagram-personality-test-nine-types",
-      "/tests/jung-test",
       "/tests/disc-behavioral-style-test",
       "/tests/eq-test-emotional-intelligence-assessment",
+      "/tests/jung-cognitive-functions-test",
       "/tests/explore/mental-age",
     ]);
     expect(tests?.items[3].label).toBe({

@@ -20,7 +20,7 @@ type Props = {
 export async function generateMetadata({ params, searchParams }: Props): Promise<Metadata> {
   const { slug } = await params;
   if (slug !== JUNG_TEST_SLUG && !isCoreAssessmentSlug(slug)) return { robots: NOINDEX_ROBOTS };
-  if (slug === JUNG_TEST_SLUG || jungAssessmentForSlug(resolveCanonicalSlug(slug))) {
+  if (slug === "jung-cognitive-functions-test" || slug === JUNG_TEST_SLUG || jungAssessmentForSlug(resolveCanonicalSlug(slug))) {
     return sourceMetadata({ params: Promise.resolve({ locale: "zh-TW", slug }) });
   }
   if (resolveCanonicalSlug(slug) === IQ_PUBLIC_SLUG) {

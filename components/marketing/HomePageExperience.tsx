@@ -721,13 +721,11 @@ function getAdditionalAssessmentCards(locale: DisplayLocale) {
     },
     {
       key: "jung",
-      duration: english ? "About 10 min" : traditional ? "約 10 分鐘" : "约 10 分钟",
-      title: english ? "Jungian Archetype Test" : traditional ? "榮格十二原型測驗" : "荣格十二原型测试",
-      description: english
-        ? "Explore which of the twelve archetypes reflect what motivates you lately."
-        : traditional ? "看看十二種原型中，哪些最貼近你近期的內在動機。" : "看看十二种原型中，哪些最贴近你近期的内在动机。",
-      meta: english ? "48 questions" : traditional ? "48 題" : "48 题",
-      links: [{ href: withLocale(locale, "/tests/jung-test"), label: english ? "View the free test" : traditional ? "查看免費測驗" : "查看免费测试" }],
+      duration: english ? "About 13 min" : traditional ? "約 13 分鐘" : "约 13 分钟",
+      title: english ? "Jungian Cognitive Functions Test" : traditional ? "榮格八維測驗" : "荣格八维测试",
+      description: english ? "See which of eight processes you use to notice patterns and make decisions." : traditional ? "從八種認知歷程，看看你怎麼觀察和做決定。" : "从八项认知功能，看你如何获取信息和做决定。",
+      meta: english ? "64 questions" : traditional ? "64 題" : "64 题",
+      links: [{ href: withLocale(locale, "/tests/jung-cognitive-functions-test"), label: english ? "View the free test" : traditional ? "查看免費測驗" : "查看免费测试" }],
     },
     {
       key: "disc",
@@ -800,9 +798,9 @@ function HomepageHighlightedTestsBanner({
     IQ_PUBLIC_SLUG,
     "big-five-personality-test-ocean-model",
     "enneagram-personality-test-nine-types",
-    "jung",
     "disc",
     "eq-test-emotional-intelligence-assessment",
+    "jung",
   ];
   const cards = [
     ...items.slice(0, 6).map((item, index) => ({
